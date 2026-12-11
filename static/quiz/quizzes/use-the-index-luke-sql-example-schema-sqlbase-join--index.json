@@ -18,6 +18,38 @@
         "1"
       ],
       "explanation": "«لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات Gupta/Unify SQLBase.»"
+    },
+    {
+      "id": "not-chronological",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بماذا يختلف سكربت SQLBase عن سكربتات قواعد البيانات الأخرى في الإدراج؟",
+      "options": [
+        "الصفوف لا تُدرَج زمنياً فيه",
+        "لا يستخدم مولّد صفوف إطلاقاً",
+        "يستثني مبيعات يوم الأحد صراحة",
+        "لا يُنشئ مفتاحاً أساسياً للجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الصفوف لا تُدرَج زمنياً»"
+    },
+    {
+      "id": "sqlbase-sale-id",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يُولَّد sale_id في سكربت SQLBase؟",
+      "options": [
+        "بتركيب من معرّف الموظف والفرع والمولّد",
+        "من rownum أو row_number في الاستعلام",
+        "من تسلسل تلقائي يعرّفه الجدول",
+        "من قيمة عشوائية تُحسب لكل صف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«gen.n *2000*30 + e.employee_id * 30 + e.subsidiary_id AS sale_id»"
     }
   ]
 }

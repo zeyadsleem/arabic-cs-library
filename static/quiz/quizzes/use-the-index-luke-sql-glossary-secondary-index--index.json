@@ -18,6 +18,38 @@
         "2"
       ],
       "explanation": "«**secondary index (الفهرس الثانوي)** فهرس يشير إلى [فهرس عنقودي](/book/use-the-index-luke/sql-glossary-clustered-index/index) (في SQL Server وMySQL/InnoDB) أو إلى [جدول منظَّم بالفهرس](/book/use-the-index-luke/sql-glossary-index-organized-table/index) (في Oracle). وبعبارة أخرى: فهرس على فهرس.»"
+    },
+    {
+      "id": "secondary-target-oracle",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا يشير الفهرس الثانوي في Oracle؟",
+      "options": [
+        "إلى جدول منظَّم بالفهرس",
+        "إلى جدول كومة مباشرة",
+        "إلى فهرس عنقودي آخر",
+        "إلى ملف بيانات منفصل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهرس يشير إلى فهرس عنقودي (في SQL Server وMySQL/InnoDB) أو إلى جدول منظَّم بالفهرس (في Oracle)»"
+    },
+    {
+      "id": "index-on-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُقال إن الفهرس الثانوي «فهرس على فهرس»؟",
+      "options": [
+        "لأنّه يشير إلى بنية فهرس لا إلى كومة",
+        "لأنّه يُبنى من فهرس آخر مباشرة",
+        "لأنّه يُخزَّن داخل بنية الفهرس الأول",
+        "لأنّه لا يحتوي أعمدة الجدول الأصلية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وبعبارة أخرى: فهرس على فهرس.»"
     }
   ]
 }

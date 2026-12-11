@@ -18,6 +18,70 @@
         "2"
       ],
       "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة» بفصل الفرز والتجميع في قاعدة بيانات SQL Server."
+    },
+    {
+      "id": "mixed-asc-desc",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث عند خلط ASC وDESC في order by مع فهرس مرتّب تصاعدياً؟",
+      "options": [
+        "يضيف SQL Server عملية فرز صريحة",
+        "يقرأ الفهرس بالاتجاه المعاكس له",
+        "يرفض تنفيذ الاستعلام بخطأ صريح",
+        "يتجاهل الترتيب المطلوب في الجملة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويسبّب خلط ASC وDESC فرزاً صريحاً»"
+    },
+    {
+      "id": "nulls-unsupported",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يفعل SQL Server 2008R2 بامتداد NULLS في order by؟",
+      "options": [
+        "لا يطبّق امتداد NULLS في order by",
+        "يطبّقه افتراضياً بـNULLS LAST",
+        "يطبّقه إن كان الفهرس كذلك",
+        "يرفض الجملة إن ورد NULLS فيها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يطبّق SQL Server 2008R2 امتداد NULLS في order by.»"
+    },
+    {
+      "id": "maxdop-one",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم MAXDOP 1 في استعلامات التجميع؟",
+      "options": [
+        "لقراءة خطة التنفيذ بوضوح",
+        "لتسريع التجميع على عدّة أنوية",
+        "لمنع استخدام خوارزمية التجزئة",
+        "لأنّ التوازي يمنع استخدام الفهرس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التوازي معطَّل لقراءة الخطة بوضوح»"
+    },
+    {
+      "id": "hash-aggregate-when",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى يستخدم SQL Server خوارزمية التجزئة في التجميع؟",
+      "options": [
+        "عند تجميع مجموعة أكبر من الصفوف",
+        "عند وجود فهرس يغطّي group by",
+        "عند تعطيل التوازي في الاستعلام",
+        "عند وجود شرط تساوٍ على sale_date"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتُستخدم خوارزمية التجزئة عند تجميع مجموعة أكبر»"
     }
   ]
 }

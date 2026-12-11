@@ -34,6 +34,38 @@
         "3"
       ],
       "explanation": "«تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم بنود `where` (المُسندات):»"
+    },
+    {
+      "id": "keylen-two-columns",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تعرف من خرج explain أن أول عمودين في الفهرس استُخدما كمُسندَي وصول؟",
+      "options": [
+        "من key_len يساوي 12 وref يحمل ثابتين",
+        "من ظهور Using index condition في Extra",
+        "من ظهور Using where في عمود Extra",
+        "من قيمة type التي تساوي index"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يؤكد طول المفتاح 12 أن أول عمودين في الفهرس مستخدمان كمُسندات وصول.»"
+    },
+    {
+      "id": "index-condition",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يعني ظهور Using index condition في MySQL 5.6 وما بعدها؟",
+      "options": [
+        "أنّ المُسند يُطبَّق أثناء اجتياز الأوراق",
+        "أنّ الجدول لا يُوصَل إليه إطلاقاً",
+        "أنّ المُسند يُقيَّم على مستوى الجدول",
+        "أنّ الفهرس بأكمله يُقرأ بلا حصر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُطبَّق مُسندات ترشيح الفهرس أثناء اجتياز العقد الورقية فقط»"
     }
   ]
 }

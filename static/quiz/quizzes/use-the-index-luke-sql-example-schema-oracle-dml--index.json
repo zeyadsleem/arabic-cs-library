@@ -18,6 +18,38 @@
         "1"
       ],
       "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    },
+    {
+      "id": "scale-write-indexes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تختلف جداول scale_write عن بعضها في سكربت الكتابة؟",
+      "options": [
+        "بعدد الفهارس على كل جدول",
+        "بعدد الصفوف المدرجة في كل جدول",
+        "بعدد الأعمدة في كل جدول",
+        "بنوع المفاتيح الأساسية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CREATE INDEX scale_write_3_3 on scale_write_3(id3, id2, id1);»"
+    },
+    {
+      "id": "update-one-vs-all",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين run_update_all وrun_update_one في السكربت؟",
+      "options": [
+        "الأولى تضبط أعمدة كثيرة، والثانية عموداً غير مفهرس",
+        "الأولى تحدّث صفاً واحداً، والثانية كل الصفوف",
+        "الأولى تعمل على الجداول المفهرسة وحدها",
+        "الأولى تلغي الإيداع والثانية تُودِع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«WHEN 1 THEN -- no index updated UPDATE scale_write_1 SET id2 = r WHERE id1=d1;»"
     }
   ]
 }

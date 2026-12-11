@@ -18,6 +18,54 @@
         "1"
       ],
       "explanation": "«وهو يتطلب الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`»"
+    },
+    {
+      "id": "nonclustered-pk",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُعرَّف المفتاح الأساسي بـNONCLUSTERED في جدول sales؟",
+      "options": [
+        "ليبقي الجدول كومة لا فهرساً عنقودياً",
+        "لأنّ sale_id ليس عموداً فريداً",
+        "لتسريع الإدراج في الفهرس العنقودي",
+        "لأنّ SQL Server يمنع العنقدة مع المفاتيح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CONSTRAINT sales_pk PRIMARY KEY NONCLUSTERED (sale_id)»"
+    },
+    {
+      "id": "mssql-weekday",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يُستثنى يوم الأحد من المبيعات في سكربت SQL Server؟",
+      "options": [
+        "بمقارنة رقم يوم الأسبوع بيوم تاريخ معلوم",
+        "بمقارنة DATEPART(day) بالرقم 1 في الشرط",
+        "بشرط DAYOFWEEK NOT IN (1,7) في السكربت",
+        "بمقارنة DATENAME بالاسم الأحد حرفياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«WHERE DATEPART(weekday, sale_date) <> DATEPART(weekday, '2012-01-01')»"
+    },
+    {
+      "id": "update-stats",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُنفَّذ sp_updatestats بعد الإدراج؟",
+      "options": [
+        "ليحدّث إحصاءات المُحسِّن على الجدول",
+        "لإعادة بناء الفهرس العنقودي للجدول",
+        "لعنقدة الجدول وفق العمود sale_date",
+        "لحذف الصفوف المكرّرة من الجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«EXEC sp_updatestats;»"
     }
   ]
 }
