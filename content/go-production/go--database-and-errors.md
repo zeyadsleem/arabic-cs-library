@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=2850s"
 ---
 
-## Configuration: what is forced and what is chosen (الإعدادات: ما يُفرَض وما يُختار)
+## Configuration: what is imposed and what is chosen (الإعدادات: ما يُفرَض وما يُختار)
 
 ملف الإعدادات في القالب يقرأ من متغيّرات البيئة عبر koanf، ويبني بنية واحدة تحتوي كل الأقسام: الخادم، وقاعدة البيانات، والتسجيل، والرصد.
 
@@ -39,7 +39,7 @@ const DatabasePingTimeout = 10
 
 حقلان فقط: المجمّع، ومسجّل غير مُصدَّر (`log`) لتوثيق ما يحدث عند الاتصال. و`DatabasePingTimeout` ثابت بالثواني يمنع انتظارًا لا نهائيًا حين تكون قاعدة البيانات غير متاحة؛ بعد عشر ثوانٍ يُبلَّغ عن الخطأ بدل أن يتعلّق الطلب.
 
-## Logging and tracing in one file (التسجيل والرصد في ملف واحد)
+## Logging and observability in one file (التسجيل والرصد في ملف واحد)
 
 ملف التسجيل في القالب أكبر ملف، لأنه لا يخصّ التسجيل وحده: التسجيل والرصد والتتبّع تُبنى معًا.
 

@@ -81,7 +81,7 @@ func BindAndValidate(c echo.Context, payload Validatable) error {
 
 هذه الرسائل تصل إلى الواجهة الأمامية حقلًا بحقل، فيستطيع المستخدم إصلاح الخطأ بنفسه بدل أن يرى «حدث خطأ». والقيمة الثانية في `NewBadRequestError` تُسمّى `override`: تسمح للرسالة العربية أن تحلّ محلّ النصّ الإنجليزي الافتراضي في الاستجابة.
 
-## Wiring the routes (تركيب المسارات)
+## Route composition (تركيب المسارات)
 
 ```go
 func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services) *echo.Echo {

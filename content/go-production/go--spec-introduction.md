@@ -30,7 +30,8 @@ source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=0s"
 - **محرف (rune)**: بين علامتي تنصيص مفردتين، مثل `'ع'` أو `'\n'`. والـ rune نقطة Unicode، وقد تشغل أكثر من بايت.
 - **نص**: بين علامتي تنصيص مزدوجتين، أو بين علامتي backtick لنصّ خام يمتد على أسطر ويحتفظ بكل ما فيه دون معالجة.
 
-## Constants (الثوابت والمتغيّرات)
+## Constants and variables (الثوابت والمتغيّرات)
+
 ```go
 const MaxUsers = 100
 const Pi = 3.14159

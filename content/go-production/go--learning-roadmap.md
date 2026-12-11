@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=1321s"
 ---
 
-## The order the video proposes (الترتيب الذي يقترحه الفيديو)
+## The order the video suggests (الترتيب الذي يقترحه الفيديو)
 
 الفيديو لا يعلّم Go، بل يرتّب المصادر الرسمية بترتيب يجعل التعلّم أسرع. الترتيب كالتالي.
 

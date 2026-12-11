@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=4430s"
 ---
 
-## Multiple tracers (تتبّع متعدّد)
+## Distributed tracing (تتبّع متعدّد)
 
 مشغّل pgx يسمح بتسجيل متتبّعات (tracers) تُستدعى عند بداية كل استعلام ونهايته. ولأننا نريد متتبّعًا للتطوير وآخر للإنتاج، نغلّفهما في واحد:
 
