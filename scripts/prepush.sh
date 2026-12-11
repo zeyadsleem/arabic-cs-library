@@ -113,6 +113,19 @@ for course in $touched; do
   fi
 done
 
+echo "==> glossary slices: one English headword, one Arabic name"
+# kinney's glossary is five files and each pass reads one, so the same English
+# term can be named two ways in two files and whichever slice merges last decides
+# what the course calls it. No page-level check can see that: both names sit in
+# the glossary, not on a page. A course this push touches must not carry two
+# names for one headword.
+for course in $touched; do
+  if ls content-src/"$course"-glossary*.json >/dev/null 2>&1; then
+    echo "    check-glossary-slices $course"
+    node scripts/check-glossary-slices.mjs "$course" || exit 1
+  fi
+done
+
 echo
 echo "==> staged by this script:"
 git diff --cached --name-status
