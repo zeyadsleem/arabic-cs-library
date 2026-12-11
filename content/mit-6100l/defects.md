@@ -10,3 +10,4 @@ Each row is the page and the exact string as it stands.
 | lecture-05--transcript.md | `فولأغراض التصوير فقط` | فولأغراض for ولأغراض |
 | lecture-05--notes.md | `التسلسل الثنائي اللانهائي المحتمل من البتات اللازم لتمثيلها` | اللازم does not agree with البتات; should be اللازمة |
 | lecture-05--notes.md | `**simple operators (عملات بسيطة)**` | عملات for عمليات. Repaired in this pass, because it is the Arabic half of a bold gloss and the terminology pass owns that half |
+| lecture-01--transcript.md | `ولديك قيمة على يمين علامة المساواة، وهي معامل الإسناد` | after operator settled as العامل, the bare repeat names the operand of the assignment, not the operator. Left as written: it is prose, not a gloss, and the pass does not rewrite prose |
