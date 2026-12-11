@@ -77,6 +77,9 @@ const selected = books.size ? books : new Set(Object.keys(entries).filter((k) =>
 const errors = [];
 const warnings = [];
 const checked = new Map();
+// Per-course shape of the answer: how often the correct option is the longest
+// of the four, and how far it sits from the mean distractor length.
+const shape = new Map();
 const expectedFiles = new Set();
 
 for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeCompare(b))) {
@@ -143,7 +146,11 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
         // LONGEST_MARGIN of its own length: that is a margin a reader can exploit.
         const longest = options[a].length;
         const LONGEST_MARGIN = 0.15;
-        if (longest - Math.max(...others) > longest * LONGEST_MARGIN) {
+        // A margin is only a tell when it is visible. Three characters on a
+        // three-character option is a 100% margin nobody can use, so the
+        // relative rule needs an absolute floor as well.
+        const LENGTH_FLOOR = 5;
+        if (longest - Math.max(...others) > longest * LONGEST_MARGIN && longest - Math.max(...others) > LENGTH_FLOOR) {
           warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
         }
         // The mirror defect: a correct option that is clearly shorter than every
@@ -151,7 +158,7 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
         // A course can sit at zero warnings under the one-way rule and still have
         // the answer as the shortest option in a third of its questions.
         const shortestOther = Math.min(...others);
-        if (shortestOther - longest > shortestOther * LONGEST_MARGIN) {
+        if (shortestOther - longest > shortestOther * LONGEST_MARGIN && shortestOther - longest > LENGTH_FLOOR) {
           warnings.push(`${where}: correct option is ${Math.round(((shortestOther - longest) / shortestOther) * 100)}% shorter than every distractor`);
         }
       }
@@ -182,6 +189,22 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
     warnings.push(`${key}: every answer sits at position ${positions[0]}`);
   }
   checked.set(book, (checked.get(book) ?? 0) + questions.length);
+  const sh = shape.get(book) ?? { n: 0, longest: 0, sum: 0 };
+  for (const q of questions) {
+    const opts = q.options;
+    const ans = q.answer;
+    if (!Array.isArray(opts) || opts.length !== 4) continue;
+    if (!Array.isArray(ans) || ans.length !== 1) continue;
+    const a = Number(ans[0]);
+    if (!(a >= 0 && a < 4)) continue;
+    const L = opts[a].length;
+    const others = opts.filter((_, j) => j !== a).map((o) => o.length);
+    const mean = others.reduce((x, y) => x + y, 0) / others.length;
+    sh.n += 1;
+    if (others.every((x) => L > x)) sh.longest += 1;
+    sh.sum += L - mean;
+  }
+  shape.set(book, sh);
 }
 
 if (fs.existsSync(QUIZ_DIR)) {
@@ -192,7 +215,18 @@ if (fs.existsSync(QUIZ_DIR)) {
   }
 }
 
-for (const book of [...selected].sort()) console.log(`${book}: ${checked.get(book) ?? 0} questions checked`);
+for (const book of [...selected].sort()) {
+  console.log(`${book}: ${checked.get(book) ?? 0} questions checked`);
+  // The length band is a proxy for a simpler tell: is the right answer
+  // reliably the longest option? Chance is 25%. Print the measurement rather
+  // than warn on it, so a course at chance is not nagged.
+  const m = shape.get(book);
+  if (m && m.n) {
+    const share = Math.round((100 * m.longest) / m.n);
+    const gap = (m.sum / m.n).toFixed(1);
+    console.log(`${book}: answer is the longest option in ${m.longest} of ${m.n} questions (${share}%, chance is 25%); mean gap to the distractor mean ${gap > 0 ? '+' : ''}${gap} characters`);
+  }
+}
 console.log(`errors: ${errors.length}`);
 for (const e of errors) console.log(`  ERROR ${e}`);
 console.log(`warnings: ${warnings.length}`);
