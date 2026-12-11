@@ -12727,6 +12727,12 @@
         "firstSection": "3.2"
       },
       {
+        "en": "cache memory",
+        "ar": "ذاكرة تخزين مؤقت",
+        "firstPage": "chapter_array_and_linkedlist--ram_and_cache",
+        "firstSection": "4.4"
+      },
+      {
         "en": "character set",
         "ar": "مجموعة محارف",
         "firstPage": "chapter_data_structure--character_encoding",
@@ -12769,6 +12775,12 @@
         "firstSection": "0.1"
       },
       {
+        "en": "disk",
+        "ar": "قرص صلب",
+        "firstPage": "chapter_array_and_linkedlist--ram_and_cache",
+        "firstSection": "4.4"
+      },
+      {
         "en": "dispersed-space storage",
         "ar": "تخزين في مساحة متناثرة",
         "firstPage": "chapter_data_structure--classification_of_data_structure",
@@ -12779,6 +12791,12 @@
         "ar": "تقسيم وتغلب",
         "firstPage": "chapter_preface--about_the_book",
         "firstSection": "0.1"
+      },
+      {
+        "en": "dynamic array",
+        "ar": "مصفوفة ديناميكية",
+        "firstPage": "chapter_array_and_linkedlist--list",
+        "firstSection": "4.3"
       },
       {
         "en": "dynamic data structure",
@@ -12823,6 +12841,12 @@
         "firstSection": "0.1"
       },
       {
+        "en": "index",
+        "ar": "فهرس",
+        "firstPage": "chapter_array_and_linkedlist--array",
+        "firstSection": "4.1"
+      },
+      {
         "en": "input data scale",
         "ar": "حجم بيانات الإدخال",
         "firstPage": "chapter_computational_complexity--performance_evaluation",
@@ -12859,6 +12883,12 @@
         "firstSection": "0.1"
       },
       {
+        "en": "list",
+        "ar": "قائمة",
+        "firstPage": "chapter_array_and_linkedlist--list",
+        "firstSection": "4.3"
+      },
+      {
         "en": "logical structure",
         "ar": "بنية منطقية",
         "firstPage": "chapter_data_structure--classification_of_data_structure",
@@ -12881,6 +12911,12 @@
         "ar": "بنية شبكية",
         "firstPage": "chapter_data_structure--classification_of_data_structure",
         "firstSection": "3.1"
+      },
+      {
+        "en": "node",
+        "ar": "عقدة",
+        "firstPage": "chapter_array_and_linkedlist--linked_list",
+        "firstSection": "4.2"
       },
       {
         "en": "non-linear data structure",
@@ -12917,6 +12953,18 @@
         "ar": "ترتيب جذري",
         "firstPage": "chapter_introduction--summary",
         "firstSection": "1.3"
+      },
+      {
+        "en": "random access",
+        "ar": "وصول عشوائي",
+        "firstPage": "chapter_array_and_linkedlist--array",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "random-access memory",
+        "ar": "ذاكرة وصول عشوائي",
+        "firstPage": "chapter_array_and_linkedlist--ram_and_cache",
+        "firstSection": "4.4"
       },
       {
         "en": "recursion",
