@@ -12,7 +12,7 @@ source: https://aosabook.org/en/v2/freertos.html
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).
 
-‏FreeRTOS (تُنطق "free-arr-toss") هو نظام **real-time operating system (RTOS، تشغيل وقت حقيقي)** مفتوح المصدر مخصّص للأنظمة الـ **embedded systems (المدمجة)**. ويدعم [FreeRTOS](http://www.freertos.org/index.html?http://www.freertos.org/FreeRTOS_Features.html) بُنى معماريات وسلاسل أدوات مترجم كثيرة مختلفة، وقد صُمّم ليكون «صغيرًا وبسيطًا وسهل الاستخدام».
+‏FreeRTOS (تُنطق "free-arr-toss") هو نظام **real-time operating system (RTOS، تشغيل وقت حقيقي)** مفتوح المصدر مخصّص للأنظمة الـ **embedded systems (الأنظمة المدمجة)**. ويدعم [FreeRTOS](http://www.freertos.org/index.html?http://www.freertos.org/FreeRTOS_Features.html) بُنى معماريات وسلاسل أدوات مترجم كثيرة مختلفة، وقد صُمّم ليكون «صغيرًا وبسيطًا وسهل الاستخدام».
 
 يخضع FreeRTOS للتطوير النشِط، وقد كان كذلك منذ أن بدأ ريتشارد باري العمل عليه عام 2002. أما أنا فلسـت مطوِّرًا لـFreeRTOS ولا مساهمًا فيه، إني مجرّد مستخدم ومُعجب به. وعليه، فإن هذا الفصل سيركّز على «ماذا» و«كيف» تتشكّل بنية FreeRTOS، أكثر من تركيزه على «لماذا» مقارنةً بالفصول الأخرى في هذا الكتاب.
 

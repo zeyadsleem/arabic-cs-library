@@ -311,7 +311,7 @@
     },
     {
       "en": "atomicity",
-      "ar": "ذرّية",
+      "ar": "الذرّية",
       "firstPage": "v2-puppet--index",
       "firstSection": "Transaction"
     },
@@ -605,7 +605,7 @@
     },
     {
       "en": "branch",
-      "ar": "تفريع",
+      "ar": "فرع",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.3"
     },
@@ -647,7 +647,7 @@
     },
     {
       "en": "buffering",
-      "ar": "تخزين مؤقت",
+      "ar": "التخزين الوسيط",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.6"
     },
@@ -695,7 +695,7 @@
     },
     {
       "en": "builtin",
-      "ar": "مدمجة",
+      "ar": "مدمج",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.5"
     },
@@ -875,7 +875,7 @@
     },
     {
       "en": "check-in",
-      "ar": "إيداع",
+      "ar": "تسجيل",
       "firstPage": "v1-integration--index",
       "firstSection": "9.1.1"
     },
@@ -1127,7 +1127,7 @@
     },
     {
       "en": "compile time",
-      "ar": "زمن التصريف",
+      "ar": "وقت التصريف",
       "firstPage": "v2-yesod--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1727,7 +1727,7 @@
     },
     {
       "en": "diff",
-      "ar": "فرق",
+      "ar": "فروق",
       "firstPage": "v2-git--index",
       "firstSection": "Distribution"
     },
@@ -1769,7 +1769,7 @@
     },
     {
       "en": "display",
-      "ar": "عرض",
+      "ar": "شاشة العرض",
       "firstPage": "v1-wesnoth--index",
       "firstSection": "25.1"
     },
@@ -1925,7 +1925,7 @@
     },
     {
       "en": "embedded Linux",
-      "ar": "مدمجة",
+      "ar": "لينكس المدمج",
       "firstPage": "v2-yocto--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1937,7 +1937,7 @@
     },
     {
       "en": "embedded systems",
-      "ar": "مدمجة",
+      "ar": "الأنظمة المدمجة",
       "firstPage": "v2-freertos--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -2489,7 +2489,7 @@
     },
     {
       "en": "handlers",
-      "ar": "معالجات",
+      "ar": "معالِجات الأحداث",
       "firstPage": "v1-riak--index",
       "firstSection": "15.1"
     },
@@ -3413,7 +3413,7 @@
     },
     {
       "en": "maintainers",
-      "ar": "مشرفين",
+      "ar": "القائمون على الصيانة",
       "firstPage": "v2-gdb--index",
       "firstSection": "Maintainers"
     },
@@ -3935,7 +3935,7 @@
     },
     {
       "en": "nodes",
-      "ar": "عقد",
+      "ar": "عُقَد",
       "firstPage": "v1-violet--index",
       "firstSection": "22.2"
     },
@@ -4049,7 +4049,7 @@
     },
     {
       "en": "off hook",
-      "ar": "خطّاف",
+      "ar": "رفع السماعة",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.4.1"
     },
@@ -4187,7 +4187,7 @@
     },
     {
       "en": "package feed",
-      "ar": "حزم",
+      "ar": "تغذية الحزم",
       "firstPage": "v2-yocto--index",
       "firstSection": "RunQueue"
     },
@@ -4205,7 +4205,7 @@
     },
     {
       "en": "packaging",
-      "ar": "تغليف",
+      "ar": "تحزيم",
       "firstPage": "v1-jitsi--index",
       "firstSection": "10.3"
     },
@@ -5021,7 +5021,7 @@
     },
     {
       "en": "replication",
-      "ar": "تكرار",
+      "ar": "النسخ المتماثل",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.9.2"
     },
@@ -5147,7 +5147,7 @@
     },
     {
       "en": "rollback",
-      "ar": "تراجع",
+      "ar": "استرجاع",
       "firstPage": "v1-packaging--index",
       "firstSection": "The Dependencies Issue"
     },
@@ -5873,7 +5873,7 @@
     },
     {
       "en": "stratum",
-      "ar": "طبقة",
+      "ar": "الطبقة الجيولوجية",
       "firstPage": "v2-gdb--index",
       "firstSection": "Target Vectors and the Target Stack"
     },
@@ -5945,7 +5945,7 @@
     },
     {
       "en": "subset",
-      "ar": "تجزئة",
+      "ar": "مجموعة جزئية",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.4.2"
     },
