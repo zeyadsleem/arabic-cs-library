@@ -120,7 +120,7 @@ Get (استرجاع)
 
 وهذا بسبب الطريقة التي نتعامل بها مع التصادمات. فالاستطلاع الخطي يختبر دائمًا المواضع المجاورة. وهناك حلول أفضل معروفة، مثل الاستطلاع التربيعي (quadratic probing) أو التجزئة المزدوجة (double hashing)، يخلط بينها بعض الألمان مع «Doppel-Häschen»…
 
-## روابط ومراجع خارجية
+## Links and References (روابط ومراجع خارجية)
 
 1. Wikipedia: MD5, SHA-1, Hash-Table.
 2. Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest. Introduction to Algorithms. 1184 pages, MIT Press, 2001, ISBN 0-262-53196-8.
