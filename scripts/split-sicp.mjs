@@ -60,7 +60,13 @@ const parseAnchor = (anchor) => {
 
 // --- 1) read, split into groups, harvest footnote defs ----------------------
 const groups = new Map(); // chapter key -> [{ slug, title, lines }]
-const footnotes = new Map(); // n -> { chapterKey, lines }
+// Keyed by chapter as well as number: SICP numbers its footnotes per chapter
+// (chapter 3 runs 1-76, chapter 5 1-54), so the same number means a different
+// note in each chapter. Keyed by number alone, the last chapter read overwrote
+// every earlier chapter's note and chapter 5's text was re-appended to pages in
+// chapters 1-4 that happened to use the same numbers.
+const footnoteKey = (chapterKey, n) => `${chapterKey}#${n}`;
+const footnotes = new Map(); // chapterKey#n -> { chapterKey, lines }
 const nonDefBody = new Map(); // chapter key -> body lines without def blocks
 
 for (const spec of FILES) {
@@ -77,7 +83,7 @@ for (const spec of FILES) {
     defRanges.push({ start, end, n: +body[start].match(/^\[\^(\d+)\]:/)[1] });
   }
   for (const r of defRanges) {
-    footnotes.set(r.n, { chapterKey: spec.key, lines: body.slice(r.start, r.end) });
+    footnotes.set(footnoteKey(spec.key, r.n), { chapterKey: spec.key, lines: body.slice(r.start, r.end) });
   }
   const skip = new Set(defRanges.flatMap((r) => {
     const idx = [];
@@ -122,7 +128,7 @@ for (const spec of FILES) {
 }
 
 // --- 2) redistribute footnote defs to the groups that reference them --------
-const footnoteHost = new Map(); // n -> chapter key where the def was re-appended
+const footnoteHost = new Map(); // chapterKey#n -> chapter key where the def was re-appended
 for (const [key, gs] of groups) {
   for (const g of gs) {
     const used = new Set();
@@ -132,19 +138,19 @@ for (const [key, gs] of groups) {
     if (!used.size) continue;
     const defs = [];
     for (const n of [...used].sort((a, b) => a - b)) {
-      const def = footnotes.get(n);
+      const def = footnotes.get(footnoteKey(key, n));
       if (!def) {
         note(`footnote [^${n}] referenced in ${key}/${g.slug} but undefined`);
         continue;
       }
       defs.push(def.lines.join('\n'));
-      if (!footnoteHost.has(n)) footnoteHost.set(n, key);
+      if (!footnoteHost.has(footnoteKey(key, n))) footnoteHost.set(footnoteKey(key, n), key);
     }
     if (defs.length) g.lines = [...g.lines, '', ...defs.join('\n\n').split('\n')];
   }
 }
-for (const [n, def] of footnotes) {
-  if (!footnoteHost.has(n)) note(`footnote [^${n}] defined in ${def.chapterKey} but never referenced`);
+for (const [id, def] of footnotes) {
+  if (!footnoteHost.has(id)) note(`footnote [^${id.split('#')[1]}] defined in ${def.chapterKey} but never referenced`);
 }
 
 // --- 3) rewrite legacy sarabander anchors -----------------------------------
@@ -174,8 +180,8 @@ for (const [key, gs] of groups) {
         } else if (t.kind === 'exercise' && CH[t.x]) {
           const slug = findGroupByText(CH[t.x], new RegExp(`(ال)?تمرين ${t.x}\\.${t.y}\\b`));
           if (slug) target = urlFor(CH[t.x], slug);
-        } else if (t.kind === 'footnote' && footnoteHost.has(t.n)) {
-          const host = footnoteHost.get(t.n);
+        } else if (t.kind === 'footnote' && footnoteHost.has(footnoteKey(key, t.n))) {
+          const host = footnoteHost.get(footnoteKey(key, t.n));
           const slug = findGroupByText(host, new RegExp(`^\\[\\^${t.n}\\]:`));
           if (slug) target = urlFor(host, slug);
         }
