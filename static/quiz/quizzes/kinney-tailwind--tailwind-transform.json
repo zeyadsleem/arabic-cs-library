@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا تتيح تحويلات CSS؟",
       "options": [
-        "تغيير الألوان",
-        "ضبط الخطوط",
-        "إضافة ظلال",
+        "تبديل الألوان والحدود عند تغيّر حالة العنصر",
+        "ضبط المسافات بين العناصر داخل الحاوية المرنة",
+        "قصّ العناصر وإخفاؤها عند تجاوز حدود الحاوية",
         "تدوير العناصر وتحجيمها وإمالتها وإزاحتها"
       ],
       "answer": [
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي دوال تُذكر في الخاصية `transform`؟",
       "options": [
-        "`blur()` و`grayscale()`",
-        "`calc()` و`var()`",
+        "`blur()` و`brightness()` و`contrast()` و`saturate()`",
+        "`translate()` و`rotate()` و`skew()` و`blur()` معًا في خاصية واحدة",
         "`rotate()` و`scale()` و`translate()` و`skew()`",
-        "`clamp()` و`min()`"
+        "`scale()` و`opacity()` و`filter()` و`backdrop()` معًا"
       ],
       "answer": [
         "2"
