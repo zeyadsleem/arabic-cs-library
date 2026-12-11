@@ -1012,6 +1012,15 @@ html[dir='ltr'] .press-header__rule {
   line-height: 1.25;
 }
 
+/* A bilingual heading is one left-to-right paragraph: English first, with the
+   Arabic gloss isolated after it, so its lines wrap in reading order instead of
+   the browser ordering the gloss between the wrapped lines. The page itself runs
+   right to left, so these headings keep the page's right edge. */
+.reader-sheet > h1[dir='auto'],
+.reader-content :is(h2, h3, h4, h5, h6)[dir='ltr'] {
+  text-align: right;
+}
+
 .reader-tools {
   display: flex;
   flex-wrap: wrap;

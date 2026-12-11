@@ -200,7 +200,7 @@
   </aside>
 
   <article class="reader-sheet" class:reader-sheet--lab={isInteractive}>
-    <h1><bdi>{section.title}</bdi></h1>
+    <h1 dir="auto">{section.title}</h1>
 
     {#if headings.length > 2 && headings.length <= 12}
       <nav class="toc-inline" aria-label="في هذا القسم">

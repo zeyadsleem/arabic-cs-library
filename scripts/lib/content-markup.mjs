@@ -205,13 +205,47 @@ export function readHeadingCallout(line) {
 
 const ARABIC = /[\u0600-\u06FF]/;
 
-/** A bilingual heading reads English first on an Arabic page, but a leading
- * section number ("3.6", "1.2.2") is a neutral run: inside the page's
- * right-to-left direction the browser detaches it from its words and moves it
- * to the other end, so "3.6 Combinatorial Proofs" renders as "Combinatorial
- * Proofs 3.6". Wrapping the Latin run in <bdi> keeps it one left-to-right unit,
- * the number stays with its words, and the Arabic gloss follows it in the
- * page's own direction. Arabic-only headings are left untouched.
+/** markdown-it escapes `&`, `<`, `>` and quotes inside heading text. The anchor
+ * id and the sidebar label are read back out of that escaped HTML, so they are
+ * decoded first: otherwise `=&gt;` slugifies as "gt" and the sidebar prints the
+ * entity as literal text.
+ * @param {string} text @returns {string}
+ */
+export function decodeHtmlEntities(text) {
+  return text
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#(?:39|x27);/gi, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&');
+}
+
+/** @param {string} html @returns {string} */
+const headingText = (html) =>
+  decodeHtmlEntities(html.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+
+/** The reader prints the page title above the body, so a body that opens with an
+ * <h1> repeating that title shows the title twice. Drop the body's opening
+ * heading only when it says the same thing as the title: a first heading that
+ * says something else is the page's own content and stays.
+ * @param {string} html @param {string} title @returns {string}
+ */
+export function dropRepeatedLeadingTitle(html, title) {
+  const match = html.match(/^\s*<h1[^>]*>([\s\S]*?)<\/h1>/);
+  if (!match || !title) return html;
+  if (headingText(match[1]) !== headingText(title)) return html;
+  return html.slice(match[0].length).replace(/^\s+/, '');
+}
+
+/** A bilingual heading reads English first on an Arabic page. The heading is
+ * made one left-to-right paragraph with the Arabic gloss isolated after it: in
+ * the page's right-to-left direction a long English run wraps and the browser
+ * orders the gloss between the wrapped lines, splicing Arabic into the middle
+ * of the English sentence. A left-to-right paragraph wraps in reading order,
+ * the gloss stays one run after the English, and the space before it sits
+ * outside the isolate where the isolate boundary cannot drop it. Arabic-only
+ * headings are left untouched.
  * @param {string} html rendered section HTML @returns {string}
  */
 export function isolateBilingualHeadings(html) {
@@ -240,8 +274,9 @@ export function isolateBilingualHeadings(html) {
       if (!ARABIC.test(tail) || !/[A-Za-z]/.test(head)) return match;
       if (!/^[\s\dA-Za-z]/.test(head)) return match;
       const cut = positions[open];
-      const latin = inner.slice(0, cut);
-      return `<h${level}${attrs}><bdi>${latin}</bdi>${inner.slice(cut)}</h${level}>`;
+      const latin = inner.slice(0, cut).replace(/\s+$/, '');
+      const arabic = inner.slice(cut);
+      return `<h${level}${attrs} dir="ltr">${latin} <bdi dir="rtl">${arabic}</bdi></h${level}>`;
     }
   );
 }
