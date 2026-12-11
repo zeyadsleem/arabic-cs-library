@@ -89,7 +89,7 @@ expect(leaked).toBe(false);
 
 واجهات Playwright المتقدمة المفيدة ليست تلك الطريفة. إنها تلك التي تجعل الإخفاقات أسهل في التفسير وفحوص التسريب أصعب في التملّص منها بالتّلويح باليد.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop)
 - [تسجيل ملفات HAR لعزل الشبكة](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation)

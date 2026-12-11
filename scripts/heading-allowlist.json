@@ -33,5 +33,12 @@
     "kind": "clipped-arabic",
     "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
     "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--the-problem-with-hardcoded-secrets.md",
+    "kind": "clipped-arabic",
+    "text": "Builds On (يبني على)",
+    "reason": "Recorded correction: the heading said ما يُبنى عليه while the other thirteen Builds On headings in the course say يبني على, and the section is a list of prerequisites under a verb-phrase title like its neighbours. The Arabic was aligned to the course's own form on purpose; the reason is in the commit that made it."
   }
 ]

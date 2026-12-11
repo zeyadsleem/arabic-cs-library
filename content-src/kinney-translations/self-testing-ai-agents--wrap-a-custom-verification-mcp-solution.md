@@ -210,7 +210,7 @@ ps aux | grep -i chromium | grep -v grep
 - **`finally` عنصر حامل.** تنظيف المتصفح في كتلة `finally` ليس برمجة دفاعية — إنه الفرق بين أداة تعمل مرة وأداة تعمل بموثوقية. عمليات Chromium المتسرّبة ستأكل ذاكرة جهازك وتسبب في النهاية إخفاقات غامضة.
 - **أداة واحدة، سؤال واحد.** تجيب `verify_shelf_page` عن «هل تُصيَّر صفحة رفّ هذا المستخدم صحيحًا؟». إنها لا تفحص الأداء أيضًا، ولا تشغّل تدقيقات إمكانية الوصول، ولا تتحقق من طبقة API. الإبقاء على الأدوات ضيقة يجعلها قابلة للتركيب.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [مخبر: غلّف تحققًا مخصصًا في MCP](https://stevekinney.com/courses/self-testing-ai-agents/lab-wrap-a-custom-verification-mcp)
 - [كتابة غلاف MCP مخصص](https://stevekinney.com/courses/self-testing-ai-agents/writing-a-custom-mcp-wrapper)

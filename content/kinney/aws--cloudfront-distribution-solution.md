@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-distribution-solution"
 
 هذا هو الحل الكامل لـ[تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise). وكل أمر معروض مع ناتجه المتوقع.
 
-## Why This Works (لماذا يعمل هذا)
+## Why This Works (لماذا ينجح هذا)
 
 - تُبقي **Origin Access Control (OAC)** حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات التي يحتاجها مستخدموك.
 - تجعل **custom error responses (استجابات الأخطاء المخصّصة)** تطبيق الصفحة الواحدة يتصرف كموجّه واجهة أمامية بدلًا من كومة أخطاء كائنات مفقودة.

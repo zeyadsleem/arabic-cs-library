@@ -192,7 +192,7 @@ gitleaks dir . --redact --config .gitleaks.toml
 
 CI هو المكان الذي تلتقي فيه حلقات يوم كامل من العمل للفحص الأخير قبل الدمج. ينبغي أن تقابل كل مهمة حلقة بنيتها خلال الورشة—[الطبقة الثابتة](https://stevekinney.com/courses/self-testing-ai-agents/the-static-layer-as-underlayment)، [اختبارات Playwright](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy)، [لقطات الشاشة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop)، [ملف الأدلة](https://stevekinney.com/courses/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build). وينبغي أن يكون كل فشل مقروءًا بما يكفي ليتمكن الوكيل من التعافي دونك. إذا كان CI يعمل ولا يستطيع الوكيل التعافي، فملف الأدلة ضعيف. وإذا كان الوكيل يستطيع التعافي لكن CI بطيء، فالتخزين المؤقت والتوازي لديك يحتاجان إلى عمل. اضبط الاثنين حتى تعمل الحلقة دونك.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/write-the-ci-workflow-from-scratch-solution)
 - [CI كحلقة الملاذ الأخير](https://stevekinney.com/courses/self-testing-ai-agents/ci-as-the-loop-of-last-resort)

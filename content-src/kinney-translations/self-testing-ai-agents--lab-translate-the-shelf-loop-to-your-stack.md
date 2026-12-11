@@ -100,7 +100,7 @@ title: "Lab (تمرين تطبيقي)"
 
 خريطة الترجمة قيّمة عندما تخبر المهندس التالي بالضبط أين تعيش كل حلقة وأي أمر يثبتها. وأي شيء أكثر ضبابية من ذلك يبقى مجرد إحساس.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/translate-the-shelf-loop-to-your-stack-solution)
 - [نقل حلقة Shelf إلى تقنية أخرى](https://stevekinney.com/courses/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack)

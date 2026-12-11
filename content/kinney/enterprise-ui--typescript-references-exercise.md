@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/enterprise-ui/typescript-references-exe
 
 يفحص TypeScript حاليًا كل حزمة باستقلال دون فحص تزايدي عبر حدود **packages (الحزم)**. وتغيير نوع في `@pulse/shared` يفرض إعادة فحص كاملة لكل حزمة تستوردها. وأنت ستضيف `composite: true` ومصفوفات `references` إلى ملف `tsconfig.json` لكل حزمة كي يستطيع TypeScript تتبّع الاعتمادات العابرة للحزم وتخطي إعادة فحص packages التي لم تتغيّر مدخلاتها.
 
-## Why it matters (لماذا يهمّ)
+## Why it matters (لماذا يهمّ هذا)
 
 في مستودع أحادي بخمس حزم، يستغرق فحص الأنواع الكامل ثوانٍ. وفي مستودع بخمسين حزمة يستغرق دقائق. وميزة **project references (مراجع المشاريع)** في TypeScript (تركيب `composite` مع `references`) تمكّن التصريف التزايدي: فيولّد TypeScript ملفات `.tsbuildinfo` تسجّل ما فُحص وما كانت النتائج. وفي التشغيل التالي، يعيد فحص packages التي تغيّرت ملفاتها المصدرية أو ملفات تعريفاتها الأعلى فقط. وهذا هو الفرق بين فحص أنواع يعطّل سير عملك وآخر تكاد لا تلاحظه.
 

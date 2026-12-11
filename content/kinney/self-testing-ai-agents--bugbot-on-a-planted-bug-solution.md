@@ -109,7 +109,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/bugbot-on-a-plan
 - **التسليم من الروبوت إلى الوكيل هو الاختبار الحقيقي.** عثور Bugbot على العلّة نصف الحلقة. وتصرّف الوكيل بناءً على ما وجده *دون أن تترجم أنت* هو النصف الآخر. إن اضطررت إلى شرح العلّة، فالتعليق لم يكن قابلًا للتنفيذ بما يكفي — اضبط قسم النبرة.
 - **«ما الذي تتركه» يمنع إجهاد الضجيج.** مراجع يعلّق على ملفات القفل والمخططات المولّدة يدرّبك على تجاهله. قائمة الاستبعاد لا تقلّ أهمية عن قائمة الإدراج.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [مخبر: Bugbot على علّة مزروعة](https://stevekinney.com/courses/self-testing-ai-agents/lab-bugbot-on-a-planted-bug)
 - [ضبط Bugbot لقاعدة شيفرتك](https://stevekinney.com/courses/self-testing-ai-agents/tuning-bugbot-for-your-codebase)

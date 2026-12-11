@@ -8,7 +8,7 @@ title: "Solution (الحل)"
 >
 > إن تحرّكت تسميات لوحة التحكم أثناء أدائك هذا التمرين، فأبقِ [درس موقع S3 الثابت](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) و[مرجع أمر `aws s3 sync`](https://docs.aws.amazon.com/cli/latest/reference/s3/sync.html) مفتوحين. فـ AWS تغيّر واجهة المستخدم أكثر مما تغيّر المفاهيم الأساسية.
 
-## Why This Works (لماذا يعمل هذا)
+## Why This Works (لماذا ينجح هذا)
 
 - تحوّل **static website hosting (استضافة المواقع الثابتة)** في S3 **bucket (حاوية)** مليئة بالكائنات إلى **HTTP origin (أصل HTTP)** له سلوك **index document (مستند الفهرسة)** و**error document (مستند الخطأ)**.
 - **public read bucket policy (سياسة الحاوية العامة للقراءة)** هي ما يجعل **website endpoint (نقطة نهاية الموقع)** قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.
