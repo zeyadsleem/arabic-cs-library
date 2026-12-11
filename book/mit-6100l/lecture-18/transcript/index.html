@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -101,7 +101,7 @@
 <p>وهذا، بين القوسين هنا، هو <strong>parent (عقدة الأب)</strong> لصنفنا. كل ما يستطيع كائن Python عادي فعله، الأشياء الأساسية جدًّا، يستطيع صنفنا فعله أيضًا. في المحاضرة الماضية ذكرت أن مثالًا على شيء أساسي كهذا هو أخذ اسم متغير وإسناده إلى نوع كائن ننشئه.</p>
 <p>أول تابع ينبغي أن نكتبه لنوع بيانات جديد ننشئه هو تابع <code>init</code>. وهذا سمّيته <strong>dunder method (طريقة dunder)</strong>، لأنه يبدأ بشرطتين سفليتين قبل <code>init</code> وينتهي بشرطتين سفليتين بعد <code>init</code>. وهذا هو الاسم الفعلي لهذا التابع، <code>__init__</code>.</p>
 <h2 id="source-page-2-صفحة-المصدر-2" dir="ltr">Source page 2 <bdi dir="rtl">(صفحة المصدر 2)</bdi></h2>
-<p>هذا التابع مثل <strong>constructor (منشئ)</strong> للصنف. يخبر Python كيف تنشئ كائنًا فعليًّا من هذا النوع. إنه دالة. مجرد دالة لا تعمل إلا مع كائنات من النوع <code>Coordinate</code>. وبصفته دالة، يأخذ <strong>parameters (معاملات)</strong>. ترون أنه يأخذ ثلاثة معاملات هنا — <code>self</code>، و<code>x</code>، و<code>y</code>.</p>
+<p>هذا التابع مثل <strong>constructor (الباني)</strong> للصنف. يخبر Python كيف تنشئ كائنًا فعليًّا من هذا النوع. إنه دالة. مجرد دالة لا تعمل إلا مع كائنات من النوع <code>Coordinate</code>. وبصفته دالة، يأخذ <strong>parameters (معاملات)</strong>. ترون أنه يأخذ ثلاثة معاملات هنا — <code>self</code>، و<code>x</code>، و<code>y</code>.</p>
 <p>والآن، عندما ننشئ كائنات من النوع <code>Coordinate</code> فعلًا، لا نمرّر إلا معاملات لكل ما عدا <code>self</code>، لأن <code>self</code> اسم متغير نستخدمه لوصف وجود نسخة من الصنف دون إنشاء واحد فعلًا بعد؛ فتذكّروا ما نفعله هنا في هذا التعريف. نخبر Python بأن نوع الكائن هذا موجود الآن. نكتبه ونحن نتحدث.</p>
 <p>لكن ليس لدينا بعد نسخة فعلية نتعامل معها. هذا هو التعريف فقط. لذلك يخبر <code>self</code> برنامج Python بأننا عندما نكتب هذا الكود، سنستخدم اسم المتغير <code>self</code> بوصفه اسمًا شكليًّا <span class="latin-unit" dir="ltr">(Formal Name)</span> لنتمكن من تشغيل هذا التابع عليه. سنرى في الشريحة القادمة ما الذي يرتبط بـ<code>self</code> بالضبط عندما نشغّله. لكن هذا ما يعنيه <code>self</code> داخل قائمة المعاملات هنا وهنا.</p>
 <p>ثم إلى جانب ذلك، نستخدم <code>self</code> داخل تابع <code>init</code> لإخبار Python أي هذه المتغيرات هي سمات بيانات فعلًا، مقابل أي هذه المتغيرات هي متغيرات عادية قديمة مثل التي عملنا معها. فأي متغير يُعرَّف باستخدام <code>self.</code> — هنا لدي <code>self.x</code> و<code>self.y</code> — هو سمة بيانات. يعني ذلك أنني أعرف أن أي كائن أنشئه من النوع <code>Coordinate</code> سيكون له متغير <code>x</code> ومتغير <code>y</code> مرتبطان به، لأنني عرّفت هذه الـ<code>x</code> وهذه الـ<code>y</code> باستخدام <code>self.x</code> و<code>self.y</code>.</p>
@@ -283,9 +283,9 @@
 <h2 id="source-page-11-صفحة-المصدر-11" dir="ltr">Source page 11 <bdi dir="rtl">(صفحة المصدر 11)</bdi></h2>
 <p>إذا استخدمت جملة الطباعة على كائن من نوع أنشأته — في هذه الحالة <code>SimpleFraction</code> — تُخرج Python هذا. تقول: كائنك كائن من النوع <code>SimpleFraction</code> عند <strong>memory location (موقع الذاكرة)</strong> هذا. لا، شكرًا. هذا ليس مفيدًا جدًّا لي، صحيح؟ ما أود معرفته ربما تمثيل لطيف لكائن الكسر عندي، مثل <code>3/4</code>. لا يهمني موقع الذاكرة الذي يوجد فيه.</p>
 <p>وهناك شيء آخر نود محاولة فعله — هذا صنف يمثّل شيئًا عدديًّا. فمن الأشياء التي قد يريد الناس فعلها بالفطرة استخدام <strong>operators (عوامل)</strong> مثل النجمة أو الزائد أو الشرطة المائلة للقسمة والجمع والضرب لهذه الأشياء الكسرية. لكن إذا شغّلنا عامل النجمة بين كائن من النوع <code>SimpleFraction</code> مضروبًا في كائن آخر من النوع <code>SimpleFraction</code>، تعطينا Python خطأ. وسأريكم حتى الخطأ، هنا.</p>
-<p>هنا أطبع كائني. فتُخرج هذا، وهو مقبول، لكنه ليس ما أريد. وهذه، بالطبع، رأيناها بالفعل، تطبع هذا. ثم إذا حاولت ضرب كائني <code>SimpleFraction</code> معًا، تقول: لا أعرف كيف أفعل ذلك. إذًا هي <strong>unsupported operand types (أنواع المعامَلات عليه غير المدعومة)</strong>. معاملا العملية <code>SimpleFraction</code> و<code>SimpleFraction</code> غير مدعومين مع عامل النجمة.</p>
+<p>هنا أطبع كائني. فتُخرج هذا، وهو مقبول، لكنه ليس ما أريد. وهذه، بالطبع، رأيناها بالفعل، تطبع هذا. ثم إذا حاولت ضرب كائني <code>SimpleFraction</code> معًا، تقول: لا أعرف كيف أفعل ذلك. إذًا هي <strong>unsupported operand types (أنواع معاملات غير مدعومة)</strong>. معاملا العملية <code>SimpleFraction</code> و<code>SimpleFraction</code> غير مدعومين مع عامل النجمة.</p>
 <p>حسنًا، لا مفاجأة في ذلك. كيف يُفترض لـPython أن تعرف كيف تضرب كائني <code>SimpleFraction</code> معًا؟ قبل أن أشغّل هذا البرنامج مباشرة، لم تكن تعرف حتى ما كائن كسر بسيط. لذلك نحتاج إلى إخبارها بكل هذه التفاصيل. وسنفعل ذلك بالضبط.</p>
-<p>كل هذه المعاملات — <code>print</code>، و<code>len</code> اللذان كنّا نستخدمهما، والنجمة، والجمع، وأصغر من، وأكبر من، وحتى الأقواس المربعة لفهرسة شيء — هي في الواقع <strong>shorthand notations (صيغ مختصرة)</strong>. إنها عمليات شائعة حقًّا تريد تنفيذها. وتتيح لكم Python استخدام هذه العمليات الشائعة بدلًا من كتابة أسماء الدوال المطوّلة جدًّا هذه.</p>
+<p>كل هذه المعاملات — <code>print</code>، و<code>len</code> اللذان كنّا نستخدمهما، والنجمة، والجمع، وأصغر من، وأكبر من، وحتى الأقواس المربعة لفهرسة شيء — هي في الواقع <strong>shorthand notations (ترميزات مختصرة)</strong>. إنها عمليات شائعة حقًّا تريد تنفيذها. وتتيح لكم Python استخدام هذه العمليات الشائعة بدلًا من كتابة أسماء الدوال المطوّلة جدًّا هذه.</p>
 <p>لكن في الواقع، وراء الكواليس، كل هذه العمليات المختصرة تشغّل تابعًا بالفعل. مرة أخرى، ليس سرًّا — لا أخفض صوتي لأنه سر، لكنه رائع حقًّا فقط. كل هذه العمليات، مثل الضرب أو جملة الطباعة، تُستبدَل بتابع فقط.</p>
 <p>وأسماء التوابع تبدو هكذا. إنها توابع دندر، تمامًا كما كان تابع <code>init</code> تابعًا خاصًّا تشغّله Python عندما يحدث شيء خاص، مثل أنك تنشئ كائنًا. حسنًا، عندما يحدث شيء خاص، مثل أنك تستخدم عامل الزائد بين كائن من نوعك وشيء آخر، ستشغّل Python أيضًا تابع دندر الخاص هذا وراء الكواليس.</p>
 <p>وكذلك هنا، إذا أردت ضرب كائني في شيء آخر، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. وإذا أردت طباعة كائن من نوعي، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. حتى شيء مثل <strong>casting (تحويل صريح)</strong>، إذا أردت تحويل كائني إلى عدد فاصلة عائمة، أو إلى سلسلة نصية، أو إلى شيء، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس.</p>
@@ -397,7 +397,7 @@
 <p>[غير مسموع]؟</p>
 <p><strong>آنا بيل:</strong></p>
 <p>أوه، نعم، بالضبط. قلنا بالفعل إننا لا نريده أن يكون 5 على 1. لكن هذا يستخدم في الواقع تابع <code>str</code> القديم، حيث لم نفعل ذلك التحقق. لذلك سيطبع 5 على 1. لكن إذا نفّذنا التحقق: إذا كان <code>self.denom == 1</code> فأرجِع <code>str</code> لـ<code>self.num</code> — إذا أضفنا ذلك، فلن يفعل ذلك، نعم. لكن هذا يستخدم فقط التابع القديم الذي لا ينفّذ لنا ذلك التنسيق اللطيف. أسئلة؟ حسنًا، عملنا كثيرًا على إرجاع كائنات جديدة من النوع نفسه الذي نكتبه. هذا شيء جديد اليوم.</p>
-<p>حسنًا. ما الغرض من هاتين المحاضرتين؟ آمل أنه يوضّح أن جمع البيانات والسلوكيات معًا مفيد جدًّا. الهدف النهائي عندما نكتب البرامج هو كتابة كود <strong>modular (مقسّم إلى وحدات)</strong> و<strong>organized (منظّم)</strong>، لأنك قد تريد في المستقبل البناء على هذا الكود.</p>
+<p>حسنًا. ما الغرض من هاتين المحاضرتين؟ آمل أنه يوضّح أن جمع البيانات والسلوكيات معًا مفيد جدًّا. الهدف النهائي عندما نكتب البرامج هو كتابة كود <strong>modular (وحدوية)</strong> و<strong>organized (منظّم)</strong>، لأنك قد تريد في المستقبل البناء على هذا الكود.</p>
 <p>في المستقبل قد تريد قراءة هذا الكود لاستخدامه لشيء آخر. وفي المستقبل قد يريد أشخاص آخرون قراءة هذا الكود أو استخدام هذا الكود، هذا الصنف الذي كتبته، لبناء أصناف أكثر تعقيدًا، مثلما استخدمنا صنف <code>Coordinate</code> لبناء صنف <code>Circle</code>.</p>
 <p>قد يستخدم أشخاص آخرون صنف <code>Circle</code> عندك لبناء — لا أعرف — <strong>sphere class (صنف كرة)</strong> أو شيء كهذا، شيء أكثر تعقيدًا. لذلك من اللطيف حقًّا إنشاء أنواع البيانات الصغيرة هذه التي هي منظّمة ومقسّمة إلى وحدات. نجمع أساسًا هذه البيانات — أي ممَّ يتكوّن كائنك — والسلوكيات معًا، حتى نستطيع استخدام هذه الكائنات بطريقة متسقة بصورة جميلة.</p>
 <p>تذكّروا أنه عندما كنّا نتعلّم الدوال، كانت فكرتا <strong>decomposition (التفكيك)</strong> و<strong>abstraction (التجريد)</strong> مهمتين جدًّا. الدوال أخذت أساسًا جزءًا من الكود وفكّكته إلى <strong>module (وحدة)</strong> نستطيع إعادة استخدامها في مواضع كثيرة، كثيرة، مختلفة. وجرّدنا تفاصيل الدالة عبر سلاسل التوثيق، حتى لا يضطر الناس إلى الخوض بصعوبة في مجموعة كاملة من الكود لمعرفة ما تفعله الدالة. كل ما فعلوه هو قراءة سلسلة التوثيق، وعرفوا بالضبط ما نريده.</p>
@@ -410,7 +410,7 @@
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -418,8 +418,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

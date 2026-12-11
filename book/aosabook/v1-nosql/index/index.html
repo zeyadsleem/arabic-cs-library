@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -169,7 +169,7 @@
 <p>تجمع Cassandra عدّة تحديثاتٍ متزامنةٍ ضمن نافذةٍ زمنية قصيرة في استدعاء <code>fsync</code> واحد. وهذا التصميم، المسمّى <strong>group commit (الالتزام الجماعي)</strong>، يؤدّي إلى ارتفاع <strong>latency (زمن الاستجابة)</strong> لكلّ تحديث، إذ يضطر المستخدمون إلى انتظار عدة تحديثاتٍ متزامنةٍ كي يتمّ الإقرار بتحديثهم. ويأتي ارتفاع الكمون مقابل زيادةٍ في الإنتاجية، إذ يمكن أن تتمّ عدة إضافاتٍ إلى السجلّ باستدعاء <code>fsync</code> واحد. وحتى تاريخ كتابة هذا النص، يُثبَت كلّ تحديثٍ في HBase في التخزين الأساسي الذي يوفّره نظام الملفات الموزّع لـ Hadoop <span class="latin-unit" dir="ltr">(HDFS)</span><sup class="footnote-ref"><a href="#fn15" id="fnref15">[15]</a></sup>، وقد شهد مؤخرًا ترقيعاتٍ تدعم الإلحاق مع احترام <code>fsync</code> والالتزام الجماعي.</p>
 <h3 id="1332-multi-server-durability-الديمومة-عبر-عدة-خوادم" dir="ltr">13.3.2. Multi-server Durability <bdi dir="rtl">(الديمومة عبر عدّة خوادم)</bdi></h3>
 <p>ولأنّ الأقراص الصلبة والآلات كثيرًا ما تتعطّل بصورةٍ لا يمكن إصلاحها، وجوبُ نسخ البيانات المهمّة عبر الآلات. وتوفّر كثيرٌ من أنظمة NoSQL ديمومةً للبيانات عبر <strong>multi-server durability (الديمومة عبر عدّة خوادم)</strong>.</p>
-<p>يتّبع Redis نهجًا تقليديًا <strong>master-slave (رئيسيًّا-تابعًا)</strong> في تكرار البيانات. فتُبلَّغ جميع العمليات التي تُنفَّذ ضدّ الخادم الرئيسي إلى الآلات التابعة بأسلوبٍ يشبه السجلّ، وهي تكرّر تلك العمليات على عتادها الخاص. وإذا تعطّل الخادم الرئيسي، فيمكن لتابعٍ أن يتولّى الخدمة ويقدّم البيانات من حالة سجلّ العمليات الذي تلقّاه من الرئيسي. وقد يؤدّي هذا التكوين إلى فقدانٍ في بعض البيانات، إذ لا يؤكّد الخادم الرئيسي أنّ تابعه قد ثبّت العملية في سجلّه قبل الإقرار بها للمستخدم. أمّا CouchDB فتُسهّل شكلًا مشابهًا من <strong>directional replication (التكرار الاتجاهي)</strong>، حيث يمكن ضبط الخوادم لتكرّر التغييرات في المستندات إلى مخازنَ أخرى.</p>
+<p>يتّبع Redis نهجًا تقليديًا <strong>master-slave (رئيسي/تابع)</strong> في تكرار البيانات. فتُبلَّغ جميع العمليات التي تُنفَّذ ضدّ الخادم الرئيسي إلى الآلات التابعة بأسلوبٍ يشبه السجلّ، وهي تكرّر تلك العمليات على عتادها الخاص. وإذا تعطّل الخادم الرئيسي، فيمكن لتابعٍ أن يتولّى الخدمة ويقدّم البيانات من حالة سجلّ العمليات الذي تلقّاه من الرئيسي. وقد يؤدّي هذا التكوين إلى فقدانٍ في بعض البيانات، إذ لا يؤكّد الخادم الرئيسي أنّ تابعه قد ثبّت العملية في سجلّه قبل الإقرار بها للمستخدم. أمّا CouchDB فتُسهّل شكلًا مشابهًا من <strong>directional replication (التكرار الاتجاهي)</strong>، حيث يمكن ضبط الخوادم لتكرّر التغييرات في المستندات إلى مخازنَ أخرى.</p>
 <p>تقدّم MongoDB مفهوم <strong>replica sets (مجموعات التكرارات)</strong>، حيث يكون عددٌ من الخوادم مسؤولًا عن تخزين كلّ مستند. وتمنح MongoDB المطوّرين خيار ضمان وصول جميع التكرارات إلى التحديثات، أو المتابعة دون التأكّد من امتلاك التكرارات لأحدث البيانات. وتدعم كثيرٌ من أنظمة تخزين NoSQL الموزّعة الأخرى التكرارَ متعدّد الخوادم للبيانات. أمّا HBase، المبنيّة فوق HDFS، فتحصل على ديمومةٍ متعدّدة الخوادم عبر HDFS. فتُكرَّر جميع عمليات الكتابة إلى عقدتين من عقد HDFS أو أكثر قبل إعادة التحكّم إلى المستخدم، ممّا يضمن الديمومة عبر عدّة خوادم.</p>
 <p>وتدعم Riak وCassandra وVoldemort أشكالًا أكثر قابليةً للضبط من التكرار. وبفروقٍ دقيقة، تسمح الأنظمةُ الثلاثة للمستخدم بتحديد <code>N</code>، وهو عدد الآلات التي ينبغي أن يكون لديهنّ في نهاية المطاف نسخةٌ من البيانات، و<code>W</code>&lt;<code>N</code>، وهو عدد الآلات التي ينبغي أن تؤكّد كتابة البيانات قبل إعادة التحكّم إلى المستخدم.</p>
 <p>ولمعالجة الحالات التي يخرج فيها مركز بياناتٍ كاملٌ عن الخدمة، يلزم التكرارُ متعدّد الخوادم عبر مراكز البيانات. ولكلٍّ من Cassandra وHBase وVoldemort إعداداتُ <strong>rack-aware (واعيةٍ بالرفوف)</strong>، تحدّد الرفّ أو مركز البيانات الذي تقع فيه الآلات المختلفة. وبوجهٍ عام، فإنّ حبس طلب المستخدم حتى يؤكّد خادمٌ بعيدٌ تحديثًا يسبّب كمونًا شديدًا. لذا تُبَثّ التحديثات دون تأكيدٍ عند تنفيذها عبر شبكات المساحة الواسعة نحو مراكز البيانات الاحتياطية.</p>
@@ -316,7 +316,7 @@
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -324,8 +324,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

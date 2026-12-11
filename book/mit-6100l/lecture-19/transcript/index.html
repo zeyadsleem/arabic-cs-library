@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -145,7 +145,7 @@
 <p>إذًا أنواع مفاتيحي هي <code>int</code>. والقيم المرتبطة بالمفاتيح ينبغي أن يكون نوعها <code>Animal</code>، هذا الكائن الذي أنشأته للتو، حسنًا؟ الكود إذًا واضح جدًّا. لدينا حلقة صغيرة تمر على كل عنصر في قائمتي واحدًا في كل مرة. هذا هو <code>for n in L</code>. ثم سأفعل شيئًا فقط للعناصر التي هي أعداد صحيحة وأكبر من أو تساوي الصفر، أي غير سالبة. وهذا سيستخرج 2 و5 و0 فقط بينما نمر في الحلقة على عناصر <code>L</code>.</p>
 <p>والسطر الرئيسي هنا هو هذا باللون الأحمر. سأقول: هذا السطر يضيف إدخالًا إلى قاموسي فقط، صحيح؟ هذه صيغة وضع شيء في قاموس، صحيح؟ لا يوجد <code>append</code> أو جمع في القاموس أو شيء من هذا القبيل. إنها <strong>indexing (فهرسة)</strong> مباشرة فقط. المفتاح الذي تريدونه هو <code>n</code>، أي إما 2 أو 5 أو 0. والقيمة التي أريد ربطها بذلك المفتاح هي حيوان عمره أيًّا كانت هذه القيمة، 2 أو 5 أو 0، أي ما كتبته هنا تمامًا.</p>
 <p>هل الجميع بخير حتى الآن؟ حسنًا، تستمر الحلقة حتى نهاية القائمة. ثم نكون قد أنشأنا قاموسنا. وانتهينا. أثناء كتابة هذا الكود كيف <strong>debug (تصحيحه)</strong>، أو كيف نفحص هل عمل؟ غريزتنا أن نقول: حسنًا، دعوني أفحص هل عملت هذه الدالة. هنا هذا السطر، <code>animals = animal_dict(L)</code>، سيشغّل هذه الدالة. ويشغّلها على هذه <code>L</code>. وفي النهاية تُرجع قاموسًا، شيئًا يبدو هكذا.</p>
-<p>إذًا غريزتنا أن نطبع ذلك القاموس المُرجع فقط. لكن لو طبعناه، ويمكنكم فعلًا تشغيل الكود في Python، فإن طبعتموه فستحصلون على شيء كهذا. وذلك لأن Python لا تتعمق في عناصر القواميس، أو حتى عناصر القوائم، لتشغّل الطباعة <strong>recursively (بصورة عودية)</strong>. إنها تشغّل الطباعة عند المستوى الأعلى فقط. والمشكلة أنها تعرف كيف تطبع الأعداد الصحيحة بلا مشكلة. لكنها لا تعرف كيف تطبع قاموسًا قيمه كائنات حيوانات.</p>
+<p>إذًا غريزتنا أن نطبع ذلك القاموس المُرجع فقط. لكن لو طبعناه، ويمكنكم فعلًا تشغيل الكود في Python، فإن طبعتموه فستحصلون على شيء كهذا. وذلك لأن Python لا تتعمق في عناصر القواميس، أو حتى عناصر القوائم، لتشغّل الطباعة <strong>recursively (بصورة استدعائية)</strong>. إنها تشغّل الطباعة عند المستوى الأعلى فقط. والمشكلة أنها تعرف كيف تطبع الأعداد الصحيحة بلا مشكلة. لكنها لا تعرف كيف تطبع قاموسًا قيمه كائنات حيوانات.</p>
 <p>وهكذا نصادف المشكلة نفسها؛ القيمة المرتبطة بالمفتاح 2 الآن هي كائن الحيوان هذا في موقع الذاكرة ذاك. لكن كيف أعرف أنني لم أخطئ في—أنشأت حيوانًا عمره خمسة حيث كان ينبغي أن يكون اثنين، صحيح؟ إذًا الحل، وربما تصادفونه في الاختبار القصير القادم إذا كنتم تنقّحون الكود، الحل أن نمر على القاموس بطريقة تشغّل عبارة الطباعة مباشرة على كائن من نوع الحيوان.</p>
 <p>Python تعرف كيف تفعل ذلك، صحيح؟ أخبرناها بأسلوب <code>__str__</code>، صحيح؟ لدينا أسلوب <code>__str__</code> هنا. لذلك تعرف كيف تشغّل الطباعة مباشرة على كائن حيوان. لكنها لا تعرف كيف تشغّل الطباعة عندما تكون قيمة في قاموس كائن حيوان. دعونا إذًا نستبدل طباعة القاموس هذه بحلقة صغيرة. تمر على عناصر القاموس، <code>items</code>، صحيح؟ ستكون <code>n</code> مفتاحي. وستكون <code>a</code> القيمة المرتبطة بذلك المفتاح.</p>
 <p>ولدي عبارة الطباعة هنا فقط. أستخدم هنا <strong>F-String (سلسلة منسّقة)</strong> تطبع المفتاح وأيًّا كانت قيمة ذلك المفتاح، مع <code>val</code>، وأيًّا كانت تلك القيمة، صحيح؟ إذًا الآن تُشغّل عبارة الطباعة مباشرة على كائن من نوع الحيوان. والآن ستكون نتيجة هذه الحلقة هذا: المفتاح 2 مع القيمة. ثم تستخدم عبارة الطباعة على كائن الحيوان الخاص بي. هل هذا مفهوم؟ هل الجميع بخير حتى الآن؟</p>
@@ -321,7 +321,7 @@
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -329,8 +329,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

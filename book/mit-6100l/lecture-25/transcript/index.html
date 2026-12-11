@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -200,7 +200,7 @@
 <p>تفتح الملف فقط، وتنشئ قائمتين فارغتين. ستحتوي إحداهما على التواريخ. والأخرى ستحتوي على أعداد السكان. تمرّ عبر كل سطر في الملف. لقد وضعت هنا في الأعلى ما يبدو عليه سطر في الملف تقريبًا. فيه عدد ما، ثم فراغ، ثم عدد آخر. لكن عندما نقرأ وملف — عندما نقرأ سطرًا من ملف، فإن Python تقرؤه فعلًا على أنه سلسلة نصية.</p>
 <p>ما يعنيه ذلك لنا هو أننا سنضطر إلى أخذ هذه السلسلة النصية، وكل سطر هو السلسلة النصية «1640 فراغ 26,634»، شيء من هذا القبيل، ونفصلها بطريقة ما، بحيث يكون لدينا التاريخ ثم عدد السكان، ثم نحفظ هذين الجزأين بطريقة ما في قوائم.</p>
 <p>أول شيء نلاحظه إذًا هو أن لدينا فاصلة مزعجة في قيم السكان. تلك القيم <strong>human-readable (مقروءة للبشر)</strong>، فتسهل قراءتها علينا، لكن الحاسوب ليس سعيدًا جدًّا بها.</p>
-<p>إذا كان لدي عدد مثل 11,345، أيًّا كان، فهو يُقرأ على أنه سلسلة نصية، أليس كذلك؟ وإذا حاولت فقط <strong>cast (تحويل النوع)</strong> إلى عدد صحيح، مباشرة دون إجراء أيّ معالجة عليه، فإن Python غير سعيدة جدًّا. لذا ما نحتاج إلى فعله هو إزالة تلك الفاصلة. لأنني ما دمت لا أملك فاصلة هناك، تستطيع Python تحويل ذلك العدد النصي إلى عدد صحيح عادي لنرسمه بعد ذلك.</p>
+<p>إذا كان لدي عدد مثل 11,345، أيًّا كان، فهو يُقرأ على أنه سلسلة نصية، أليس كذلك؟ وإذا حاولت فقط <strong>cast (التحويل)</strong> إلى عدد صحيح، مباشرة دون إجراء أيّ معالجة عليه، فإن Python غير سعيدة جدًّا. لذا ما نحتاج إلى فعله هو إزالة تلك الفاصلة. لأنني ما دمت لا أملك فاصلة هناك، تستطيع Python تحويل ذلك العدد النصي إلى عدد صحيح عادي لنرسمه بعد ذلك.</p>
 <p>هذا إذًا ما يفعله هذا الجزء من الكود. يفعله بطريقة غريبة. يقول: مهلًا، خذ سطر المحارف كله، واحتفظ فقط بالمحارف التي تكون إما رقمًا أو فراغًا. بذلك يزيل الفاصلة عمليًّا، لأنه ينشئ نسخة جديدة من ذلك السطر تحتوي فقط على الأرقام والفراغات. سيأخذ 2 و6، ثم 6 و3 و4 بعدها مباشرة. فينشئ فقط هذا السطر الجديد الذي يبدو هكذا.</p>
 <p>ثم بعد أن يحصل على هذا السطر الجديد، سنقسم عند الفراغ، لأننا نلاحظ أن كل — بعد كل تاريخ، كل سنة، لدينا فراغ يفصل قيمة السكان عن التاريخ. فإذا قسمنا عند الفراغ باستخدام أمر <code>split</code>، فإن الشيء قبل الفراغ، أي السطر عند الفهرس 0، يعطينا التاريخ. سنحوّله فقط إلى <code>int</code> ونلحقه بـ<code>dates</code>.</p>
 <p>ثم السطر عند الفهرس 1 هو الشيء بعد الفراغ، مجددًا دون الفاصلة لأننا نفّذنا تلك الحيلة. ثم نحوّل ذلك إلى عدد صحيح ونلحقه بقيم <code>populations</code> لدينا. هذا ما نفعله هناك. وهذا ما نفعله هناك. وبعد ذلك، نعيد التواريخ وأعداد السكان فحسب. تصبح التواريخ قيم <code>x</code> لرسمِي، وتصبح أعداد السكان قيم <code>y</code> لرسمِي.</p>
@@ -310,7 +310,7 @@
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -318,8 +318,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

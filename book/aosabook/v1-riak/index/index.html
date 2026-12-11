@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -243,10 +243,10 @@ handle_call({service_down, Id}, _From, State) -&gt;
 <h2 id="154-other-worker-behaviors-سلوكيات-عمال-أخرى" dir="ltr">15.4. Other Worker Behaviors <bdi dir="rtl">(سلوكيات عمّال أخرى)</bdi></h2>
 <p>يمكن تنفيذ عدد كبير من سلوكيات العمّال الأخرى، وقد نُفِّذت بالفعل، بالاعتماد على هذه الأفكار نفسها.</p>
 <h3 id="1541-finite-state-machines-آلات-الحالات-المنتهية" dir="ltr">15.4.1. Finite State Machines <bdi dir="rtl">(آلات الحالات المنتهية)</bdi></h3>
-<p><strong>finite state machines (FSMs، آلات الحالات المنتهية)</strong>، المنفَّذة في وحدة سلوك <code>gen_fsm</code>، مكوّن جوهري عند تنفيذ مكدّسات البروتوكولات في أنظمة الاتصالات (وهو مجال المشكلات الذي اخترع Erlang لأجله في الأصل). وتُعرَّف الحالات بوصفها دوال استدعاء راجعة مسمّاة باسم الحالة، تُعيد صفًّا يحتوي <code>State</code> التالية وبيانات الحلقة المحدَّثة. ويمكنك إرسال الأحداث إلى هذه الحالات بصورة متزامنة وغير متزامنة. وينبغي لوحدة الاستدعاء الراجعة لآلة الحالات المنتهية أن تصدّر أيضًا دوال الاستدعاء الراجعة القياسية مثل <code>init</code> و<code>terminate</code> و<code>handle_info</code>.</p>
+<p><strong>finite state machines (FSMs، آلات الحالات المنتهية)</strong>، المنفَّذة في وحدة سلوك <code>gen_fsm</code>، مكوّن جوهري عند تنفيذ مكدّسات البروتوكولات في أنظمة الاتصالات (وهو مجال المشكلات الذي اخترع Erlang لأجله في الأصل). وتُعرَّف الحالات بوصفها دوال استدعاء مسمّاة باسم الحالة، تُعيد صفًّا يحتوي <code>State</code> التالية وبيانات الحلقة المحدَّثة. ويمكنك إرسال الأحداث إلى هذه الحالات بصورة متزامنة وغير متزامنة. وينبغي لوحدة الاستدعاء الراجعة لآلة الحالات المنتهية أن تصدّر أيضًا دوال الاستدعاء الراجعة القياسية مثل <code>init</code> و<code>terminate</code> و<code>handle_info</code>.</p>
 <p>وبالطبع، فإنّ آلات الحالات المنتهية ليست خاصّة بالاتصالات. ففي Riak تُستعمل في معالجات الطلبات. فحين يصدر عميل طلبًا مثل <code>get</code> أو <code>put</code> أو <code>delete</code>، تنشئ العملية التي تستمع إلى ذلك الطلب عملية تطبّق سلوك <code>gen_fsm</code> المقابل. فمثلًا، تكون <code>riak_kv_get_fsm</code> مسؤولة عن معالجة طلب <code>get</code>، واسترجاع البيانات وإرسالها إلى عملية العميل. وسيمرّ عملية الآلة خلال حالات مختلفة وهي تحدّد أي العقد تسأل عن البيانات، وترسل الرسائل إلى تلك العقد، وتستقبل البيانات أو الأخطاء أو حالات انتهاء المهلة في المقابل.</p>
 <h3 id="1542-event-handlers-معالجات-الأحداث" dir="ltr">15.4.2. Event Handlers <bdi dir="rtl">(معالجات الأحداث)</bdi></h3>
-<p>معالجات الأحداث ومديراتها سلوكٌ آخر منفَّذ في وحدة المكتبة <code>gen_event</code>. وتتمثّل الفكرة في إنشاء نقطة مركزية تستقبل أحداثًا من نوع معيّن. ويمكن إرسال الأحداث بصورة متزامنة وغير متزامنة، مع تطبيق مجموعة محدّدة مسبقًا من الإجراءات عند استلامها. وتشمل الاستجابات الممكنة للأحداث تسجيلها في ملف، أو إرسال إنذار في صورة رسالة SMS، أو جمع إحصاءات. ويُعرَّف كل إجراء من هذه الإجراءات في وحدة استدعاء راجعة منفصلة لها بيانات حلقة خاصة بها تبقى محفوظة بين الاستدعاءات. ويمكن إضافة المعالجات أو إزالتها أو تحديثها لكل مدير أحداث محدّد. وعليه، عمليًّا، قد يكون لكل مدير أحداث وحدات استدعاء راجعة كثيرة، وقد توجد نسخ مختلفة من وحدات الاستدعاء الراجعة هذه في مديرين مختلفين. وتشمل معالجات الأحداث عمليات تستقبل الإنذارات، وبيانات التتبّع الحيّ، والأحداث المرتبطة بالمعدّات أو السجلّات البسيطة.</p>
+<p>معالجات الأحداث ومديراتها سلوكٌ آخر منفَّذ في وحدة المكتبة <code>gen_event</code>. وتتمثّل الفكرة في إنشاء نقطة مركزية تستقبل أحداثًا من نوع معيّن. ويمكن إرسال الأحداث بصورة متزامنة وغير متزامنة، مع تطبيق مجموعة محدّدة مسبقًا من الإجراءات عند استلامها. وتشمل الاستجابات الممكنة للأحداث تسجيلها في ملف، أو إرسال إنذار في صورة رسالة SMS، أو جمع إحصاءات. ويُعرَّف كل إجراء من هذه الإجراءات في دالة استدعاء منفصلة لها بيانات حلقة خاصة بها تبقى محفوظة بين الاستدعاءات. ويمكن إضافة المعالجات أو إزالتها أو تحديثها لكل مدير أحداث محدّد. وعليه، عمليًّا، قد يكون لكل مدير أحداث دوال استدعاء كثيرة، وقد توجد نسخ مختلفة من دوال الاستدعاء هذه في مديرين مختلفين. وتشمل معالجات الأحداث عمليات تستقبل الإنذارات، وبيانات التتبّع الحيّ، والأحداث المرتبطة بالمعدّات أو السجلّات البسيطة.</p>
 <p>ومن استعمالات سلوك <code>gen_event</code> في Riak إدارة الاشتراكات في «أحداث الحلقة» <span class="latin-unit" dir="ltr">(ring events)</span>، أي التغييرات في عضوية عنقود Riak أو في إسناد التقسيمات إليه. فعمليات ما على عقدة Riak يمكنها تسجيل دالة في نسخة من <code>riak_core_ring_events</code>، وهي نسخة تطبّق سلوك <code>gen_event</code>. وفي كلّما غيّرت العملية المركزية التي تدير الحلقة لتلك العقدة سجلّ العضوية الخاصّ بالعنقود ككلّ، فإنّها تُطلق حدثًا يدفع كل واحدة من وحدات الاستدعاء الراجعة تلك إلى استدعاء الدالة المسجَّلة. وبهذه الطريقة، يصعب على أجزاء مختلفة من Riak أن تستجيب للتغييرات في إحدى أكثر بنى Riak مركزيةً دون الحاجة إلى إضافة تعقيد إلى الإدارة المركزية لتلك البنية.</p>
 <p>وتُعالَج أنماط التزامن والاتصال الأكثر شيوعًا بسلوكيات OTP الثلاث الرئيسة التي ناقشناها للتوّ: <code>gen_server</code> و<code>gen_fsm</code> و<code>gen_event</code>. لكن في الأنظمة الكبيرة، تظهر مع الوقت أنماط خاصّة بكل تطبيق تستوجب إنشاء سلوكيات جديدة. وتتضمّن Riak أحد هذه السلوكيات، وهو <code>riak_core_vnode</code>، الذي ينظّف كيفية تنفيذ العُقد الافتراضية. والعُقد الافتراضية هي تجريد التخزين الرئيس في Riak، إذ تكشف واجهةً موحّدة لتخزين المفتاح-القيمة لآلات الحالات التي تقود الطلبات. وتُحدَّد واجهة وحدات الاستدعاء الراجعة باستعمال الدالة <code>behavior_info/1</code>، على النحو التالي:</p>
 <pre><code>behavior_info(callbacks) -&gt;
@@ -351,7 +351,7 @@ init([]) -&gt;
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -359,8 +359,8 @@ init([]) -&gt;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

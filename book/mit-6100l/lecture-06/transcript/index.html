@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -90,7 +90,7 @@
 <p>[حفيف]</p>
 <p>[نقر]</p>
 <p><strong>آنا بيل:</strong> لنبدأ محاضرة اليوم. تركتكم في المحاضرة الماضية بوعد بخوارزميات أكبر وأفضل لما نحاول فعله، أي تقريب الجذور التربيعية وما شابه. اليوم آخر خوارزمية لفترة، قبل العودة للمزيد من صياغة Python. نقدّم اليوم خوارزمية الـ <strong>bisection search (البحث بالتنصيف)</strong>.</p>
-<p>لكن قبل ذلك لنتذكر أين توقفنا. تحدثنا عن <strong>floating point numbers (أعداد الفاصلة العائمة)</strong> ثم <strong>approximation algorithms (خوارزميات التقريب)</strong>. تحدثنا عنها لأننا أردنا خوارزمية أفضل من <strong>guess and check (تخمين وتحقّق)</strong>، الذي كان محدودًا جدًا بمجموعة شاملة من الحلول المحتملة.</p>
+<p>لكن قبل ذلك لنتذكر أين توقفنا. تحدثنا عن <strong>floating point numbers (الأعداد ذات الفاصلة العائمة)</strong> ثم <strong>approximation algorithms (خوارزميات التقريب)</strong>. تحدثنا عنها لأننا أردنا خوارزمية أفضل من <strong>guess and check (تخمين وتحقّق)</strong>، الذي كان محدودًا جدًا بمجموعة شاملة من الحلول المحتملة.</p>
 <p>لم نرد مجموعة شاملة نبحث فيها فقط، بل تقريبًا يحل المسائل. قلنا بدل زيادات صحيحة مثلًا عند البحث عن جذور القيم، لنجرب زيادات أصغر: 0.1 أو 0.25 أو 0.001، ما نشاء.</p>
 <p>وبعدما بدأنا بهذه الأعداد كان مهمًا فهم ما يحدث خلف الكواليس. رأينا أنها لا تُمثَّل في الذاكرة مباشرة على نحو دقيق؛ غالبية الأعداد يحدث لها تقريب عند التخزين. وهو صغير جدًا، مثل 10 أس سالب 10 — عفوًا، 2 أس سالب 32، وهو تقريبًا 10 أس سالب 10. يبدو صغيرًا، لكن حتى حلقة تجمع 0.1 مع نفسها عشر مرات أعطت نتائج مفاجئة جدًا.</p>
 <p>قدّمت طريقة التقريب فكرة أننا نستطيع تقريب جذر عدد، لكن لا نفحص المساواة. لا نقول إن التقريب مربّعًا، أو ما نفعله لحل المسألة، يساوي العدد المطلوب تمامًا. نحتاج هامشًا صغيرًا، جاء في صورة <strong>epsilon (إبسيلون)</strong>. نقرّب الحل بالسؤال: هل يقع ضمن زائد أو ناقص إبسيلون من القيمة المطلوبة؟</p>
@@ -242,7 +242,7 @@
 <p>ولا بأس بـ3.000 وشيء. لا أتوقع 3 تمامًا مع أننا كبشر نعرفها، لأن الخوارزمية تقول توقف بمجرد بلوغ إبسيلون. يمكن جواب أفضل لو استمررنا، لكن لم نطلبه؛ طلبنا التوقف عند زائد أو ناقص إبسيلون.</p>
 <p><strong>طالب:</strong> هل يهم وضع الأعلى داخل <code>if</code> أو الأدنى؟</p>
 <p><strong>آنا بيل:</strong> لا، ما دمتم متسقين: مع أكبر من تعيدون إسناد الأعلى، ومع أصغر من الأدنى.</p>
-<p>سنرى خوارزمية أخرى لتقريب جذر عدد، لأريكم أن هناك شيئًا آخر. تعمل هذه فقط لإيجاد جذور <strong>polynomial (كثيرة حدود)</strong>. خوارزمية <strong>Newton-Raphson (نيوتن–رافسون)</strong>.</p>
+<p>سنرى خوارزمية أخرى لتقريب جذر عدد، لأريكم أن هناك شيئًا آخر. تعمل هذه فقط لإيجاد جذور <strong>polynomial (متعدّد الحدود)</strong>. خوارزمية <strong>Newton-Raphson (نيوتن–رافسون)</strong>.</p>
 <h2 id="source-page-14-صفحة-المصدر-14" dir="ltr">Source page 14 <bdi dir="rtl">(صفحة المصدر 14)</bdi></h2>
 <p><strong>آنا بيل:</strong> لا نحتاج إثباتها، لكن أثبتوا أنه إذا كانت كثيرة الحدود بهذا الشكل، <code>a*x**2 + b*x + c</code> أو <code>a*x**4 + b*x**3 + c*x + d</code> أو نحوها، تبدأون بأي تخمين تريدون.</p>
 <p>وتحصلون على تقريب أفضل للجذر بتخمين جديد: الحالي ناقص قيمة كثيرة الحدود عند التخمين — استبدلوا <code>x</code> بتخمينكم — مقسومة على قيمة مشتقتها عنده، أي اشتقوها واستبدلوا <code>x</code> بالتخمين.</p>
@@ -279,7 +279,7 @@
 <p><strong>آنا بيل:</strong> هذه أمثلة منخفضة المستوى نوعًا ما لاستخدامنا التفكيك والتجريد بالفعل. التفكيك كتابة أجزاء أصغر مكتفية بذاتها. إن أعطيتكم هذا — تحدثت عن الشيفرة المتشابكة، وهذه نسخة أبسط منها.</p>
 <p>هذا السطر فوضوي قليلًا: قيمة أعرف أهميتها، خصوصًا إن عرّفتها بمنازل عشرية كثيرة، وقيمتان أنسخهما هنا. ليس أسلوبًا أو ممارسة جيدة.</p>
 <p>لكن يمكن أخذ القيم وحفظها أو تفكيكها لأشياء قابلة لإعادة الاستخدام. <code>pi</code> تهمني فأحفظها في متغير. و<code>r</code>، قيمتها 2.2، أحفظها باسم <code>r</code> لاستخدامها في مواضع كثيرة. بدل نسخ ولصق 2.2 هنا وهنا واحتمال الخطأ عند كتابتها، أستخدم المتغير.</p>
-<p>فككت هذا الجزء الصغير إلى أجزاء <strong>modular (وحداتية)</strong> جميلة: <code>pi</code> وحدة، و<code>r</code> وحدة، ثم أجمعهما لهدف مشترك هو المساحة. سنرى ذلك على نطاق أكبر بالـ <strong>functions (الدوال)</strong> في المحاضرة المقبلة.</p>
+<p>فككت هذا الجزء الصغير إلى أجزاء <strong>modular (وحدوية)</strong> جميلة: <code>pi</code> وحدة، و<code>r</code> وحدة، ثم أجمعهما لهدف مشترك هو المساحة. سنرى ذلك على نطاق أكبر بالـ <strong>functions (الدوال)</strong> في المحاضرة المقبلة.</p>
 <p>التجريد فعلناه أيضًا، وآمل عبر الـ <strong>comments (التعليقات)</strong>. إذا أمضيتم وقتًا بمجموعة المسائل عند إصدارها وكتبتم شيفرة جيدة بطريقة رائعة، ثم بعد أسبوع نسيتم التفاصيل ولم تكتبوا تعليقات، فمشكلة كبيرة لأن عليكم اكتشاف ما تفعل الشيفرة مجددًا.</p>
 <p>لو كتبتم تعليقًا في البداية لطريقة مثيرة، أو «استخدمت التنصيف هنا» أو نحوها، لأخفيتم كثيرًا من التفاصيل مع تذكر ما تفعل الشيفرة. إذن إخفاء التفاصيل بالتعليقات، وفي المقبلة نرى إخفاء تفاصيل كتل أكبر أيضًا. هذا التجريد هنا.</p>
 <p>الفكرة الكبرى للمقبلة إيقاف كتابة كتل كبيرة ننسخ ونلصق فيها ما يفعل الشيء نفسه مرة بعد مرة، لأن هذا يسبب أخطاء: تغيّرون موضعًا وتنسون آخر. سنكتب وحدات صغيرة اسمها دوال، تكتبونها مرة وتنقّحونها مرة، وتستخدمونها مرة بعد مرة بعد مرة بإدخالات مختلفة لمخرجات مختلفة.</p>
@@ -290,7 +290,7 @@
 			
 			<script>
 				{
-					__sveltekit_1frqcse = {
+					__sveltekit_1j6bdch = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -298,8 +298,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
-						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
+						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
+						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
