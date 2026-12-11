@@ -143,7 +143,7 @@ const count = await env.DB.prepare('SELECT value FROM counter WHERE id = 1')
 
 لنثبّت الآن htmx.
 
-أضف هذا الوسم `` إلى `` في HTML الذي يُعيده `index.astro`:
+أضف هذا الوسم  إلى  في HTML الذي يُعيده `index.astro`:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/htmx.org@4.0.0"></script>
