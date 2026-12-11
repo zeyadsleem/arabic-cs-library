@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 // Check quiz files against the pages they belong to.
 //
+// Authoring rules (write the distractors first, the key last; a foil of the key's
+// weight; no padding, no containment, one defensible answer; positions independent
+// rather than cycled): QUIZ.md.
+//
 //   node scripts/check-quiz.mjs                       every book that has quiz files
 //   node scripts/check-quiz.mjs crafting-interpreters one book
 //
