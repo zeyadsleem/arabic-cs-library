@@ -129,6 +129,21 @@ without its sources says so before CI does.
 
 The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
 
+### Merging main, and the test that answers a different question mid-merge
+
+`npm run test:content` includes `tests/generated-content.test.mjs`, which rebuilds
+every generated course and then asks git whether the rebuild dirtied the tree. On
+a committed tree that answers "does content/ match a build from its sources". In
+the middle of an uncommitted merge it answers nothing useful: HEAD is still the
+pre-merge commit, so every file the incoming branch changed reads as dirty after
+the rebuild, and a healthy main looks broken. Commit the merge first, then run the
+test, then push. A merge that fails it before the commit has not been tested yet.
+
+To check a ref before you merge it, `bash scripts/premerge-check.sh [ref]` runs the
+same test against that ref in a throwaway worktree, where HEAD and the tree agree.
+It exits non-zero when the ref does not build its own content, which is the state
+where merging it drops a drift into your branch that your course cannot repair.
+
 ### A pull request with no CI run
 
 A pull request that conflicts with `main` gets no checks at all. GitHub cannot build `refs/pull/<n>/merge`, so the `pull_request` workflow never starts, and the pull request API reports `mergeable: null` and state `unknown` rather than `false`. Nothing goes red, nothing goes green, and the silence reads like a queue that has not reached you yet.
