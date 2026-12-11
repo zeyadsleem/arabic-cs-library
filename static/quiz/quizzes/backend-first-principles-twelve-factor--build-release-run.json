@@ -1,0 +1,71 @@
+{
+  "id": "backend-first-principles/twelve-factor/build-release-run",
+  "title": "build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يأخذ الـ build؟",
+      "options": [
+        "ملف إعداد الإنتاج كاملًا",
+        "قاعدة بيانات جاهزة للعمل",
+        "نسخة من سجلّات الخادم",
+        "شيفرة عند commit محدّد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الـ build يأخذ الشيفرة عند commit محدّد ويجلب الـ dependencies من الـ manifest ثم يُصرّف أو يجمع فيخرج بحزمة واحدة، وفي عالم الحاويات هذه الحزمة هي الصورة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا تحمل الحزمة؟",
+      "options": [
+        "الـ config",
+        "الشيفرة",
+        "التبعيات",
+        "الملف التنفيذي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "شرط الحزمة أن تحمل الشيفرة وتبعياتها فقط لا الـ config، فالـ config يُضاف في المرحلة التالية."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الـ release؟",
+      "options": [
+        "يشغّل العملية من الإصدار",
+        "يضيف config إلى الحزمة",
+        "يجلب التبعيات من الشبكة",
+        "يصرّف الشيفرة إلى تنفيذي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الـ release يأخذ تلك الحزمة ويضيف إليها config الخاص بـ deploy المعنيّة فينتج إصدارًا: حزمة بعينها مع config بعينه جاهزة للعمل."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الـ run؟",
+      "options": [
+        "يبني الحزمة من الشيفرة المصدرية",
+        "يضيف التهيئة إلى الحزمة المبنية",
+        "يُقلع process من الإصدار",
+        "ينسخ الشيفرة إلى خادم الإنتاج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الـ run يُقلع process من ذلك الإصدار، وهذا كل ما تفعله خطوط النشر: build ثم release ثم run."
+    }
+  ]
+}
