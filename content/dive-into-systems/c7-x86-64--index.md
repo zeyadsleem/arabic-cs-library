@@ -364,8 +364,8 @@ retq
 
 | الـ instruction | الترجمة | حسابية أم منطقية؟ |
 | --- | --- | --- |
-| `sal v, D` | D ` | حسابية |
-| `shl v, D` | D ` | منطقية |
+| `sal v, D` | D `<<` v → D | حسابية |
+| `shl v, D` | D `<<` v → D | منطقية |
 | `sar v, D` | D `>>` v → D | حسابية |
 | `shr v, D` | D `>>` v → D | منطقية |
 
@@ -384,7 +384,7 @@ retq
 | الـ instruction | الترجمة |
 | --- | --- |
 | `and S, D` | S `&` D → D |
-| `or S, D` | S `|` D → D |
+| `or S, D` | S `\|` D → D |
 | `xor S, D` | S `^` D → D |
 | `not D` | `~`D → D |
 
