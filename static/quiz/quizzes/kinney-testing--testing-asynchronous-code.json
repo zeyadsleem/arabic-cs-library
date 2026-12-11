@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-asynchronous-code",
-  "title": "اختبار الشيفرة غير المتزامنة",
+  "title": "Testing Asynchronous Code (اختبار الشيفرة غير المتزامنة)",
   "version": 1,
   "questions": [
     {

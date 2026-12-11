@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/lambda-execution-roles-and-permissions",
-  "title": "أدوار التنفيذ والأذونات",
+  "title": "Execution Roles and Permissions (أدوار التنفيذ والأذونات)",
   "version": 1,
   "questions": [
     {

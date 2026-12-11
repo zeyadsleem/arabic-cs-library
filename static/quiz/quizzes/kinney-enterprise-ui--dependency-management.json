@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/dependency-management",
-  "title": "إدارة الاعتماد في المستودعات الأحادية",
+  "title": "Dependency Management in Monorepos (إدارة الاعتماد في المستودعات الأحادية)",
   "version": 1,
   "questions": [
     {

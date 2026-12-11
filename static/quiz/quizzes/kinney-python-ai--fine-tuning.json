@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/fine-tuning",
-  "title": "الضبط الدقيق لنماذج المحوّلات (Transformer)",
+  "title": "Fine-Tuning Transformer Models (الضبط الدقيق لنماذج المحوّلات)",
   "version": 1,
   "questions": [
     {

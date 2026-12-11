@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/controls",
-  "title": "إضافة أدوات تحكم إلى قصة",
+  "title": "Adding Controls to a Story (إضافة أدوات تحكم إلى قصة)",
   "version": 1,
   "questions": [
     {

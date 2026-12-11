@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/dns-validation-vs-email-validation",
-  "title": "التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني",
+  "title": "DNS Validation vs. Email Validation (التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني)",
   "version": 1,
   "questions": [
     {

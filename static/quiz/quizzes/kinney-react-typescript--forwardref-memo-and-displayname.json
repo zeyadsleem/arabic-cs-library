@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/forwardref-memo-and-displayname",
-  "title": "`forwardRef` و`memo` و`displayName`",
+  "title": "forwardRef, memo, and displayName (`forwardRef` و`memo` و`displayName`)",
   "version": 1,
   "questions": [
     {

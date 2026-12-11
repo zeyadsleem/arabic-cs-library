@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/edge-ssr-and-runtime-types",
-  "title": "التصيير على الحافة وأنواع بيئات التشغيل",
+  "title": "Edge SSR and Runtime Types (التصيير على الحافة وأنواع بيئات التشغيل)",
   "version": 1,
   "questions": [
     {

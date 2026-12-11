@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/error-handling-and-edge-case-testing",
-  "title": "اختبار الحالات الحدّية",
+  "title": "Testing Edge Cases (اختبار الحالات الحدّية)",
   "version": 1,
   "questions": [
     {

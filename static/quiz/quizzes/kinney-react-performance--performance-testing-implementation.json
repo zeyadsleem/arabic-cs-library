@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/performance-testing-implementation",
-  "title": "دليل تنفيذ اختبارات الأداء",
+  "title": "Performance Testing Implementation Guide (دليل تنفيذ اختبارات الأداء)",
   "version": 1,
   "questions": [
     {

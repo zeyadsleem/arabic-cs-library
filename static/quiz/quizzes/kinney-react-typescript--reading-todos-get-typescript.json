@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/reading-todos-get-typescript",
-  "title": "قراءة المهام (todos) بواسطة TypeScript",
+  "title": "Reading Todos - GET Requests and Type Safety (قراءة المهام بواسطة TypeScript)",
   "version": 1,
   "questions": [
     {

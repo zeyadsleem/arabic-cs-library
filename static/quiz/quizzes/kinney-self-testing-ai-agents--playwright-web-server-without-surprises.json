@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/playwright-web-server-without-surprises",
-  "title": "تهيئة خادم الويب",
+  "title": "Configuring the Web Server (تهيئة خادم الويب)",
   "version": 1,
   "questions": [
     {

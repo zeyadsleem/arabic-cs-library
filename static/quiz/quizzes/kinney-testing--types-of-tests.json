@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/types-of-tests",
-  "title": "اختبارات الوحدات والتكامل ومن طرف إلى طرف",
+  "title": "Unit, Integration, and End-To-End Tests Explained (اختبارات الوحدات والتكامل ومن طرف إلى طرف)",
   "version": 1,
   "questions": [
     {

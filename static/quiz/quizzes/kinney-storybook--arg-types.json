@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/arg-types",
-  "title": "تحسين argTypes بالبيانات الوصفية",
+  "title": "Improving argTypes with Metadata (تحسين argTypes بالبيانات الوصفية)",
   "version": 1,
   "questions": [
     {

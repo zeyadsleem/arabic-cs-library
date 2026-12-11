@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/code-splitting-lazy-types",
-  "title": "تقسيم الشيفرة والأنواع الكسولة",
+  "title": "Code-Splitting and Lazy Types (تقسيم الشيفرة والأنواع الكسولة)",
   "version": 1,
   "questions": [
     {

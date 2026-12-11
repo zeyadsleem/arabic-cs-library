@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/edge-ssr-hydration",
-  "title": "الحوافّ، وSSR، وأنواع حمولات الترطيب",
+  "title": "Edge, SSR, and Hydration Payload Types (الحوافّ، وSSR، وأنواع حمولات الترطيب)",
   "version": 1,
   "questions": [
     {

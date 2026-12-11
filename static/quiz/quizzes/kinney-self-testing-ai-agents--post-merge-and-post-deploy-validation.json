@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/post-merge-and-post-deploy-validation",
-  "title": "التحقّق بعد الدمج وبعد النشر",
+  "title": "Post-Merge and Post-Deploy Validation (التحقّق بعد الدمج وبعد النشر)",
   "version": 1,
   "questions": [
     {

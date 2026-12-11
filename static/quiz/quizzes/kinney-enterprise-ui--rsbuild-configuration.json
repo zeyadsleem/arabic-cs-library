@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/rsbuild-configuration",
-  "title": "إعداد Rsbuild",
+  "title": "Configuring Rsbuild (إعداد Rsbuild)",
   "version": 1,
   "questions": [
     {

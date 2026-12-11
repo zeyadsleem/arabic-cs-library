@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/react-compiler-migration-guide",
-  "title": "دليل الانتقال إلى مصرّف React",
+  "title": "React Compiler Migration Guide (دليل الانتقال إلى مصرّف React)",
   "version": 1,
   "questions": [
     {

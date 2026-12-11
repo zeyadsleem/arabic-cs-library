@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/alias-records-vs-cname-records",
-  "title": "سجلات Alias مقابل سجلات CNAME",
+  "title": "Alias Records vs. CNAME Records (سجلات Alias مقابل سجلات CNAME)",
   "version": 1,
   "questions": [
     {

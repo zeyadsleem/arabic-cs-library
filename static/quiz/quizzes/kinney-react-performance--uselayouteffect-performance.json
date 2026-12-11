@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/uselayouteffect-performance",
-  "title": "خصائص الأداء في useLayoutEffect",
+  "title": "Performance Characteristics of useLayoutEffect (خصائص الأداء في useLayoutEffect)",
   "version": 1,
   "questions": [
     {

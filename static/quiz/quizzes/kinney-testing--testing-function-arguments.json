@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-function-arguments",
-  "title": "التجسس على وسائط الدوال (Spying on Function Arguments)",
+  "title": "Spying on Function Arguments (التجسس على وسائط الدوال)",
   "version": 1,
   "questions": [
     {

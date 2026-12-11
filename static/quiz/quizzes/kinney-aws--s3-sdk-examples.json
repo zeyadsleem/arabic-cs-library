@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/s3-sdk-examples",
-  "title": "أمثلة على SDK الخاص بـ S3",
+  "title": "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)",
   "version": 1,
   "questions": [
     {

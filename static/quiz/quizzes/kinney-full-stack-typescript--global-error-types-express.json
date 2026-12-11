@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/global-error-types-express",
-  "title": "أنواع الأخطاء العامة مع Express",
+  "title": "Global Error Types with Express (أنواع الأخطاء العامة مع Express)",
   "version": 1,
   "questions": [
     {

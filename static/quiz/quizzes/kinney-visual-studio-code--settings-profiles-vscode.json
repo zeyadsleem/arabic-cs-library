@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/settings-profiles-vscode",
-  "title": "ملفات تعريف الإعدادات",
+  "title": "Settings Profiles (ملفات تعريف الإعدادات)",
   "version": 1,
   "questions": [
     {

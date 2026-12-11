@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudwatch-log-groups-and-structured-logging",
-  "title": "مجموعات السجلات وتدفقاتها والتسجيل المهيكل",
+  "title": "Log Groups, Log Streams, and Structured Logging (مجموعات السجلات وتدفقاتها والتسجيل المهيكل)",
   "version": 1,
   "questions": [
     {

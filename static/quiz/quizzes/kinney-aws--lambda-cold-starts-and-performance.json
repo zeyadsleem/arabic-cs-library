@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/lambda-cold-starts-and-performance",
-  "title": "البدء البارد والأداء",
+  "title": "Cold Starts and Performance (البدء البارد والأداء)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/mock-service-worker",
-  "title": "التكامل مع Mock Service Worker",
+  "title": "Integration with Mock Service Worker (التكامل مع Mock Service Worker)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack",
-  "title": "نقل حلقة Shelf إلى تقنية أخرى",
+  "title": "Porting the Shelf Loop to Another Stack (نقل حلقة Shelf إلى تقنية أخرى)",
   "version": 1,
   "questions": [
     {

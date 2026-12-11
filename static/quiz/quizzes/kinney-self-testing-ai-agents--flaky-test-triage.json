@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/flaky-test-triage",
-  "title": "فرز الاختبارات المتذبذبة: حين تخدعك إعادة المحاولات",
+  "title": "Flaky-Test Triage: When Retries Are Lying to You (فرز الاختبارات المتذبذبة: حين تخدعك إعادة المحاولات)",
   "version": 1,
   "questions": [
     {

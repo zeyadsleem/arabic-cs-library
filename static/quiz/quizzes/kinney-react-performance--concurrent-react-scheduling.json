@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/concurrent-react-scheduling",
-  "title": "جدولة React المتزامنة (Concurrent Scheduling)",
+  "title": "Concurrent React Scheduling (جدولة React المتزامنة)",
   "version": 1,
   "questions": [
     {

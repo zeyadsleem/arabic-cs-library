@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/beyond-strict-equality",
-  "title": "مساواة المراجع",
+  "title": "Referential Equality (مساواة المراجع)",
   "version": 1,
   "questions": [
     {

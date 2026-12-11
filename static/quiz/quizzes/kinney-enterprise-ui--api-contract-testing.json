@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/api-contract-testing",
-  "title": "اختبار عقود الـ API (API Contract Testing)",
+  "title": "API Contract Testing (اختبار عقود الـ API)",
   "version": 1,
   "questions": [
     {

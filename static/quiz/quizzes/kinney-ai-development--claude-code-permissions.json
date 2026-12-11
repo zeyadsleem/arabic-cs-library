@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development/claude-code-permissions",
-  "title": "نظام صلاحيات Claude Code",
+  "title": "Claude Code's Permission System (نظام صلاحيات Claude Code)",
   "version": 1,
   "questions": [
     {

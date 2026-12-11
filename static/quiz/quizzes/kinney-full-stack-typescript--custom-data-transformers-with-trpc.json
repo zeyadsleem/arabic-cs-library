@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/custom-data-transformers-with-trpc",
-  "title": "مُحوّلات البيانات المخصّصة (Custom Data Transformers) في tRPC",
+  "title": "Custom Data Transformers with tRPC (مُحوّلات البيانات المخصّصة في tRPC)",
   "version": 1,
   "questions": [
     {

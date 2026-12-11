@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/image-generation",
-  "title": "توليد الصور من النص (Stable Diffusion)",
+  "title": "Text-to-Image Generation (Stable Diffusion) (توليد الصور من النص)",
   "version": 1,
   "questions": [
     {

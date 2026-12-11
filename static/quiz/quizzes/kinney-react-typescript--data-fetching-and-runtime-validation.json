@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/data-fetching-and-runtime-validation",
-  "title": "جلب البيانات والتحقّق وقت التشغيل",
+  "title": "Data Fetching and Runtime Validation (جلب البيانات والتحقّق وقت التشغيل)",
   "version": 1,
   "questions": [
     {

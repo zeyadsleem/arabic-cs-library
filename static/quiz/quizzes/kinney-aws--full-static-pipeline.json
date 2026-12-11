@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/full-static-pipeline",
-  "title": "خط أنابيب الموقع الثابت الكامل",
+  "title": "The Full Static Site Pipeline (خط أنابيب الموقع الثابت الكامل)",
   "version": 1,
   "questions": [
     {

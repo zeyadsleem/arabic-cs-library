@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/clearing-restoring-and-resetting-mocks",
-  "title": "مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها",
+  "title": "Clearing, Restoring, and Resetting Mocks (مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها)",
   "version": 1,
   "questions": [
     {

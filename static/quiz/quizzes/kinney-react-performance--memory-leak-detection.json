@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/memory-leak-detection",
-  "title": "كشف تسرّبات الذاكرة في تطبيقات React",
+  "title": "Memory Leak Detection in React Applications (كشف تسرّبات الذاكرة في تطبيقات React)",
   "version": 1,
   "questions": [
     {

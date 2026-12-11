@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/auto-mocking",
-  "title": "المحاكاة التلقائية في Vitest",
+  "title": "Auto-Mocking in Vitest (المحاكاة التلقائية في Vitest)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-with-mock-service-worker",
-  "title": "عامل الخدمة المُحاكى (Mock Service Worker)",
+  "title": "Mock Service Worker (عامل الخدمة المُحاكى)",
   "version": 1,
   "questions": [
     {

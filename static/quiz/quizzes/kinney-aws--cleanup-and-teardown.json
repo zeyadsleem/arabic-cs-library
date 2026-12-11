@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cleanup-and-teardown",
-  "title": "التنظيف وإزالة كل شيء",
+  "title": "Cleanup and Teardown (التنظيف وإزالة كل شيء)",
   "version": 1,
   "questions": [
     {

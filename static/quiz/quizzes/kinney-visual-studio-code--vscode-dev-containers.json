@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/vscode-dev-containers",
-  "title": "حاويات التطوير (Dev Containers)",
+  "title": "Dev Containers (حاويات التطوير)",
   "version": 1,
   "questions": [
     {

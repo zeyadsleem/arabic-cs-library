@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/request-and-response-mapping",
-  "title": "ربط الطلبات والاستجابات",
+  "title": "Request and Response Mapping (ربط الطلبات والاستجابات)",
   "version": 1,
   "questions": [
     {

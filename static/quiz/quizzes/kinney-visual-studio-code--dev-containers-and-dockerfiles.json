@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/dev-containers-and-dockerfiles",
-  "title": "حاويات التطوير وملفات Dockerfile",
+  "title": "Dev Containers and Dockerfiles (حاويات التطوير وملفات Dockerfile)",
   "version": 1,
   "questions": [
     {

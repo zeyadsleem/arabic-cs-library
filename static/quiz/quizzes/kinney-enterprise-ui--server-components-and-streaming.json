@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/server-components-and-streaming",
-  "title": "مكوّنات الخادم والتصيير المتدفّق من الخادم",
+  "title": "Server Components and Streaming SSR (مكوّنات الخادم والتصيير المتدفّق من الخادم)",
   "version": 1,
   "questions": [
     {

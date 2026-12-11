@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cicd-with-github-actions",
-  "title": "CI/CD باستخدام GitHub Actions",
+  "title": "CI/CD with GitHub Actions (CI/CD باستخدام GitHub Actions)",
   "version": 1,
   "questions": [
     {

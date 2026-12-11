@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/principle-of-least-privilege",
-  "title": "مبدأ الامتياز الأقل",
+  "title": "The Principle of Least Privilege (مبدأ الامتياز الأقل)",
   "version": 1,
   "questions": [
     {

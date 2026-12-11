@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/requesting-a-certificate-in-acm",
-  "title": "طلب شهادة في ACM",
+  "title": "Requesting a Certificate in ACM (طلب شهادة في ACM)",
   "version": 1,
   "questions": [
     {

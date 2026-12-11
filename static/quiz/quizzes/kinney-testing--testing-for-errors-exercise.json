@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-for-errors-exercise",
-  "title": "اختبار القسمة على صفر في JavaScript",
+  "title": "Testing Division By Zero in JavaScript (اختبار القسمة على صفر في JavaScript)",
   "version": 1,
   "questions": [
     {

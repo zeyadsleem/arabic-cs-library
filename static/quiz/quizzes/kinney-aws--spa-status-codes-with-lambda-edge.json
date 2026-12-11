@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/spa-status-codes-with-lambda-edge",
-  "title": "رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
+  "title": "SPA Status Codes with Lambda@Edge (رموز حالة تطبيقات SPA باستخدام Lambda@Edge)",
   "version": 1,
   "questions": [
     {

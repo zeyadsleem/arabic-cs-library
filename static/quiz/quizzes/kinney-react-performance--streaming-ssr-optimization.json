@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/streaming-ssr-optimization",
-  "title": "تحسين التدفق في التصيير على الخادم (SSR)",
+  "title": "Streaming SSR Optimization (تحسين التدفق في التصيير على الخادم)",
   "version": 1,
   "questions": [
     {

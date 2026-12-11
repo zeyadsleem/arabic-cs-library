@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/setting-up-and-tearing-down-with-hooks",
-  "title": "خطّافات قبل وبعد",
+  "title": "Before and After Hooks (خطّافات قبل وبعد)",
   "version": 1,
   "questions": [
     {

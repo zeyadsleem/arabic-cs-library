@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/task-list-example",
-  "title": "بناء قائمة مهام باستخدام Vitest",
+  "title": "Building a Task List with Vitest (بناء قائمة مهام باستخدام Vitest)",
   "version": 1,
   "questions": [
     {

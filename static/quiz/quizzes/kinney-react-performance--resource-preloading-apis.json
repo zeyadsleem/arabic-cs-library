@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/resource-preloading-apis",
-  "title": "واجهات التحميل المسبق للموارد",
+  "title": "Resource Preloading APIs (واجهات التحميل المسبق للموارد)",
   "version": 1,
   "questions": [
     {

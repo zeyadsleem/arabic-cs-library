@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/certificate-renewal-and-us-east-1",
-  "title": "تجديد الشهادات وشرط us-east-1",
+  "title": "Certificate Renewal and the us-east-1 Requirement (تجديد الشهادات وشرط us-east-1)",
   "version": 1,
   "questions": [
     {

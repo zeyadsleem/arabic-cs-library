@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/streaming-ssr-typescript",
-  "title": "التصيير من جانب الخادم المتدفق مع TypeScript",
+  "title": "Streaming SSR with TypeScript (التصيير من جانب الخادم المتدفق مع TypeScript)",
   "version": 1,
   "questions": [
     {

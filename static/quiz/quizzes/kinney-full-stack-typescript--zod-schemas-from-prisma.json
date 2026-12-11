@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/zod-schemas-from-prisma",
-  "title": "توليد مخططات Zod من Prisma",
+  "title": "Generate Zod Schemas from Prisma (توليد مخططات Zod من Prisma)",
   "version": 1,
   "questions": [
     {

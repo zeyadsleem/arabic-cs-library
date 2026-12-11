@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/api-gateway-cors-configuration",
-  "title": "تهيئة CORS",
+  "title": "CORS Configuration (تهيئة CORS)",
   "version": 1,
   "questions": [
     {

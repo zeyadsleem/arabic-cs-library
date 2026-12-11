@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudfront-distribution-exercise",
-  "title": "تمرين: إعداد توزيع CloudFront",
+  "title": "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)",
   "version": 1,
   "questions": [
     {

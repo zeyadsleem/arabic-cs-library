@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/api-gateway-stages-and-custom-domains",
-  "title": "المراحل والنشر والنطاقات المخصّصة",
+  "title": "Stages, Deployments, and Custom Domains (المراحل والنشر والنطاقات المخصّصة)",
   "version": 1,
   "questions": [
     {

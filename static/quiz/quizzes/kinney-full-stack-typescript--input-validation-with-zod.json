@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/input-validation-with-zod",
-  "title": "التحقق من المدخلات باستخدام Zod",
+  "title": "Input Validation with Zod (التحقق من المدخلات باستخدام Zod)",
   "version": 1,
   "questions": [
     {

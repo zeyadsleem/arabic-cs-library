@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/pointing-a-domain-to-cloudfront",
-  "title": "توجيه نطاق إلى CloudFront",
+  "title": "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/subscriptions-with-trpc",
-  "title": "الاشتراكات (Subscriptions) في tRPC",
+  "title": "Subscriptions with tRPC (الاشتراكات في tRPC)",
   "version": 1,
   "questions": [
     {

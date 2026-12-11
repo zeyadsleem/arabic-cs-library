@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/generating-types-from-open-api",
-  "title": "توليد الأنواع من مواصفة OpenAPI",
+  "title": "Generating Types from an OpenAPI Specification (توليد الأنواع من مواصفة OpenAPI)",
   "version": 1,
   "questions": [
     {

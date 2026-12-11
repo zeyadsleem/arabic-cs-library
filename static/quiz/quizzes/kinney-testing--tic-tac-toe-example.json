@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/tic-tac-toe-example",
-  "title": "بناء لعبة Tic Tac Toe باستخدام Vitest",
+  "title": "Building Tic Tac Toe with Vitest (بناء لعبة Tic Tac Toe باستخدام Vitest)",
   "version": 1,
   "questions": [
     {

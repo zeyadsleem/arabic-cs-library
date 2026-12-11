@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/suspense-for-data-fetching",
-  "title": "Suspense لجلب البيانات",
+  "title": "Suspense for Data Fetching (Suspense لجلب البيانات)",
   "version": 1,
   "questions": [
     {

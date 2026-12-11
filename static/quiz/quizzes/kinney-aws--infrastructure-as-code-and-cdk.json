@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/infrastructure-as-code-and-cdk",
-  "title": "البنية التحتية كشيفرة: متى تلجأ إلى CDK",
+  "title": "Infrastructure as Code: When to Reach for CDK (البنية التحتية كشيفرة: متى تلجأ إلى CDK)",
   "version": 1,
   "questions": [
     {

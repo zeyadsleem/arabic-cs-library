@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/test-runner",
-  "title": "إعداد مشغّل اختبارات",
+  "title": "Setting Up a Test Runner (إعداد مشغّل اختبارات)",
   "version": 1,
   "questions": [
     {

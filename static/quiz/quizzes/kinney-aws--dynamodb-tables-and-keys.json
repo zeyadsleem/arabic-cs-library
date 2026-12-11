@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/dynamodb-tables-and-keys",
-  "title": "الجداول ومفاتيح التقسيم ومفاتيح الفرز",
+  "title": "Tables, Partition Keys, and Sort Keys (الجداول ومفاتيح التقسيم ومفاتيح الفرز)",
   "version": 1,
   "questions": [
     {

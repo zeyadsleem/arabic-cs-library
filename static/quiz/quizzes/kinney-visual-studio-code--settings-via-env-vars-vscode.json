@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/settings-via-env-vars-vscode",
-  "title": "التحكّم في الإعدادات بمتغيّرات البيئة",
+  "title": "Controlling Settings With Environment Variables (التحكّم في الإعدادات بمتغيّرات البيئة)",
   "version": 1,
   "questions": [
     {

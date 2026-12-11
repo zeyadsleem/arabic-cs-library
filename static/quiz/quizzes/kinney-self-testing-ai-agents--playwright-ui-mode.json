@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/playwright-ui-mode",
-  "title": "وضع واجهة المستخدم في Playwright",
+  "title": "Playwright UI Mode (وضع واجهة المستخدم في Playwright)",
   "version": 1,
   "questions": [
     {

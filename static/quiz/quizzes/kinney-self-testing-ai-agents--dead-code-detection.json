@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/dead-code-detection",
-  "title": "كشف الشيفرة الميتة",
+  "title": "Dead Code Detection (كشف الشيفرة الميتة)",
   "version": 1,
   "questions": [
     {

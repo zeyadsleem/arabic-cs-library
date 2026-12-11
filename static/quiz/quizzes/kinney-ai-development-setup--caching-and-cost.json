@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development-setup/caching-and-cost",
-  "title": "التخزين المؤقت للطلبات والكلفة (Prompt Caching and Cost)",
+  "title": "Prompt Caching and Cost (التخزين المؤقت للطلبات والكلفة)",
   "version": 1,
   "questions": [
     {

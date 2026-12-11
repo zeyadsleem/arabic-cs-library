@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-safety-vs-runtime-validation",
-  "title": "أمان الأنواع مقابل التحقّق في وقت التشغيل",
+  "title": "Type Safety vs. Runtime Validation (أمان الأنواع مقابل التحقّق في وقت التشغيل)",
   "version": 1,
   "questions": [
     {

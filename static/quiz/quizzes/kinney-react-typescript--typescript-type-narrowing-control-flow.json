@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-type-narrowing-control-flow",
-  "title": "تضييق الأنواع وتحليل تدفّق التحكم",
+  "title": "Type Narrowing and Control Flow (تضييق الأنواع وتحليل تدفّق التحكم)",
   "version": 1,
   "questions": [
     {

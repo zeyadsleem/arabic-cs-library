@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development-setup/subagent-configuration",
-  "title": "تهيئة الوكلاء الفرعيين",
+  "title": "Configuring Subagents (تهيئة الوكلاء الفرعيين)",
   "version": 1,
   "questions": [
     {

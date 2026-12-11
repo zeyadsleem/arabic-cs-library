@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/structured-cli-output-as-pipeline-glue",
-  "title": "مخرجات سطر الأوامر المُهيكلة كغراء للخطوط الأنابيب",
+  "title": "Structured CLI Output as Pipeline Glue (مخرجات سطر الأوامر المُهيكلة كغراء للخطوط الأنابيب)",
   "version": 1,
   "questions": [
     {

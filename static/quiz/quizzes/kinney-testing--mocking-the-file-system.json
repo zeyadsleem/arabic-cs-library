@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/mocking-the-file-system",
-  "title": "محاكاة قراءة الملفات وكتابتها",
+  "title": "Mocking Reading And Writing Files (محاكاة قراءة الملفات وكتابتها)",
   "version": 1,
   "questions": [
     {

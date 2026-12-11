@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/dynamodb-reading-and-writing-data",
-  "title": "قراءة البيانات وكتابتها باستخدام SDK",
+  "title": "Reading and Writing Data with the SDK (قراءة البيانات وكتابتها باستخدام SDK)",
   "version": 1,
   "questions": [
     {

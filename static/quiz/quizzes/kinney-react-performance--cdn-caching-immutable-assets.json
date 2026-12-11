@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/cdn-caching-immutable-assets",
-  "title": "التخزين المؤقت في CDN والأصول غير القابلة للتغيير",
+  "title": "CDN Caching & Immutable Assets (التخزين المؤقت في CDN والأصول غير القابلة للتغيير)",
   "version": 1,
   "questions": [
     {

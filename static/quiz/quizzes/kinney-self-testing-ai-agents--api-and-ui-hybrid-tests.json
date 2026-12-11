@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/api-and-ui-hybrid-tests",
-  "title": "اختبارات API والواجهة المدمجة",
+  "title": "API and UI Hybrid Tests (اختبارات API والواجهة المدمجة)",
   "version": 1,
   "questions": [
     {

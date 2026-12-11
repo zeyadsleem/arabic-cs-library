@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/code-splitting-and-lazy-loading",
-  "title": "تقسيم الشيفرة والتحميل الكسول",
+  "title": "Code Splitting and Lazy Loading (تقسيم الشيفرة والتحميل الكسول)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/derived-vs-stored-state",
-  "title": "الحالة المشتقّة مقابل الحالة المخزّنة (Derived vs Stored State)",
+  "title": "Derived vs Stored State (الحالة المشتقّة مقابل الحالة المخزّنة)",
   "version": 1,
   "questions": [
     {

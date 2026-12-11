@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/parameter-store-hierarchical-configuration",
-  "title": "Parameter Store: التهيئة الهرمية",
+  "title": "Parameter Store: Hierarchical Configuration (Parameter Store: التهيئة الهرمية)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/updating-todos-optimistic",
-  "title": "التحديثات المتفائلة",
+  "title": "Optimistic Updates (التحديثات المتفائلة)",
   "version": 1,
   "questions": [
     {
