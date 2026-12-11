@@ -1,5 +1,5 @@
 ---
-title: "التكامل المستمرّ"
+title: "Continuous Integration (التكامل المستمرّ)"
 lang: ar
 source: https://aosabook.org/en/v1/integration.html
 ---

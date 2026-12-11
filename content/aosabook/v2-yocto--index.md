@@ -1,5 +1,5 @@
 ---
-title: "مشروع Yocto"
+title: "Yocto (مشروع Yocto)"
 lang: ar
 source: https://aosabook.org/en/v2/yocto.html
 ---

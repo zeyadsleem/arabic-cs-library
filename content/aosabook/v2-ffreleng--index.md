@@ -1,5 +1,5 @@
 ---
-title: "هندسة إصدارات فَيرفُكس"
+title: "Firefox Release Engineering (هندسة إصدارات فَيرفُكس)"
 lang: ar
 source: https://aosabook.org/en/v2/ffreleng.html
 ---

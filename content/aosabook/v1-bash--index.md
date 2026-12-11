@@ -1,5 +1,5 @@
 ---
-title: "صدفة بورن-أغين"
+title: "The Bourne-Again Shell (صدفة بورن-أغين)"
 lang: ar
 source: https://aosabook.org/en/v1/bash.html
 ---

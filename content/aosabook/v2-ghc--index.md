@@ -1,5 +1,5 @@
 ---
-title: "مُصرِّف غلاسكو لهاسكل"
+title: "The Glasgow Haskell Compiler (مُصرِّف غلاسكو لهاسكل)"
 lang: ar
 source: https://aosabook.org/en/v2/ghc.html
 ---

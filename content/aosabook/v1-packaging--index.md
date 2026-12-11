@@ -1,5 +1,5 @@
 ---
-title: "تحزيم حزم بايثون"
+title: "Python Packaging (تحزيم حزم بايثون)"
 lang: ar
 source: https://aosabook.org/en/v1/packaging.html
 ---

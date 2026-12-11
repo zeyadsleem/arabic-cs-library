@@ -1,5 +1,5 @@
 ---
-title: "نظام الملفات الموزّع Hadoop"
+title: "The Hadoop Distributed File System (نظام الملفات الموزّع Hadoop)"
 lang: ar
 source: https://aosabook.org/en/v1/hdfs.html
 ---

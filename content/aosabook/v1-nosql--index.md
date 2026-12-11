@@ -1,5 +1,5 @@
 ---
-title: "منظومة NoSQL"
+title: "The NoSQL Ecosystem (منظومة NoSQL)"
 lang: ar
 source: https://aosabook.org/en/v1/nosql.html
 ---

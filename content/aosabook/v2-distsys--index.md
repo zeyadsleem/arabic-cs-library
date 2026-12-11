@@ -1,5 +1,5 @@
 ---
-title: "بنية الويب القابلة للتوسّع والأنظمة الموزّعة"
+title: "Scalable Web Architecture and Distributed Systems (بنية الويب القابلة للتوسّع والأنظمة الموزّعة)"
 lang: ar
 source: https://aosabook.org/en/v2/distsys.html
 ---
