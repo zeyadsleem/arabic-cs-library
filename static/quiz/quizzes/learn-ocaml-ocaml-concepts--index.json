@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/ocaml-concepts/index",
+  "title": "OCaml Concepts: A Closer Look (مفاهيم OCaml)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/ocaml-concepts/index//infer-direction",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُحسب أنواع التعبير في خوارزمية التحقق؟",
+      "options": [
+        "من اليسار إلى اليمين",
+        "بعبور التعريف من اليمين إلى اليسار",
+        "بتجربة كل الأنواع الممكنة واحدًا واحدًا",
+        "بسؤال المبرمج عن نوع كل قيمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "اتجاه العبور: «مع تجميع قيود الأنواع»"
+    },
+    {
+      "id": "/book/learn-ocaml/ocaml-concepts/index//general-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أي نوع يبدأ الاستنتاج؟",
+      "options": [
+        "من النوع int دائمًا",
+        "من النوع العمومي",
+        "من النوع unit",
+        "من نوع الوسيط الأول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "نوع عمومي: «بدءًا من النوع الأكثر عمومية»"
+    },
+    {
+      "id": "/book/learn-ocaml/ocaml-concepts/index//condition-constraint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نستنتج من استعمال تعبير شرطًا في if؟",
+      "options": [
+        "أن نوعه int",
+        "أن نوعه قائمة",
+        "أن نوعه bool",
+        "أن نوعه وحدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "شرط من نوع bool: «يُستخدم شرطًا في بنية if»"
+    },
+    {
+      "id": "/book/learn-ocaml/ocaml-concepts/index//occurs-error",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا تفشل الدالة g في المثال؟",
+      "options": [
+        "لأن الدالة تأخذ وسيطين فقط",
+        "لأن القائمة تحتاج عناصر من النوع نفسه",
+        "لأن if لا تقبل قوائم",
+        "دوران متغيّر النوع على نفسه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فشل بسبب التكرار: «This expression has type»"
+    }
+  ]
+}

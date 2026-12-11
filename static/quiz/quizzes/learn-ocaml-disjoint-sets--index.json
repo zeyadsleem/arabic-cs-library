@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/disjoint-sets/index",
+  "title": "Disjoint Sets (المجموعات المنفصلة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/disjoint-sets/index//uf-ops",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما العمليتان اللتان تمنحان البنية اسمها؟",
+      "options": [
+        "الاتحاد والبحث",
+        "الإدراج والحذف",
+        "الدفع والسحب",
+        "الترتيب والمقارنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الاسمان: «وهاتان العمليتان هما ما يمنح البنية اسمها: union-find (اتحاد-بحث)»"
+    },
+    {
+      "id": "/book/learn-ocaml/disjoint-sets/index//representative",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يميّز ممثل الصنف في المصفوفة؟",
+      "options": [
+        "أنه أصغر عنصر في الصنف",
+        "أنه مرتبط بنفسه",
+        "أنه أول عنصر أُضيف",
+        "أنه العنصر الذي رتبته صفر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ممثل مرتبط بنفسه: «جميع المسارات إلى الممثل، وهو العنصر الوحيد المرتبط بنفسه»"
+    },
+    {
+      "id": "/book/learn-ocaml/disjoint-sets/index//path-compression",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله ضغط المسار؟",
+      "options": [
+        "يقلّل رتبة الممثل بعد كل اتحاد",
+        "يعيد ترتيب المصفوفة تصاعديًّا",
+        "ربط عناصر المسار بالممثل",
+        "يحذف العناصر غير المستعملة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ضغط المسار: «تُربط جميع العناصر الموجودة على المسار المسلوك للوصول إلى الممثل به مباشرةً»"
+    },
+    {
+      "id": "/book/learn-ocaml/disjoint-sets/index//rank-use",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تُستعمل مصفوفة الرتبة؟",
+      "options": [
+        "لتخزين قيم العناصر نفسها",
+        "لعدّ عمليات البحث",
+        "لحساب حجم الذاكرة",
+        "اختيار الممثل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "اختيار الممثل: «تُخزَّن هذه المعلومة في مصفوفة ثانية وتستعملها الدالة union لاختيار الممثل عند اتحاد الصنفين»"
+    }
+  ]
+}

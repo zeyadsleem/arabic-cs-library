@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/arithmetic/index",
+  "title": "Arithmetic (الحسابيات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/arithmetic/index//gcd-step",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي زوج تستبدل الخوارزمية الإقليدية الزوج (x,y)؟",
+      "options": [
+        "بالزوج (y, x mod y)",
+        "بالزوج (x mod y, y)",
+        "بالزوج (y, x - y)",
+        "بالزوج (x div y, y)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "خطوة الخوارزمية: «الخوارزمية الإقليدية تستبدل الزوج (x,y) بالزوج (y,x mod y)، وتستمر حتى تبلغ y الصفر»"
+    },
+    {
+      "id": "/book/learn-ocaml/arithmetic/index//gcd-base",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُعيد الخوارزمية عندما تبلغ y الصفر؟",
+      "options": [
+        "قيمة y لأن الصفر هو القاسم",
+        "قيمة x لأن x ∧ 0 = x",
+        "القيمة صفر دائمًا",
+        "خطأً لأن القسمة على صفر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الحالة الأساسية: «وعندما نبلغ y = 0، نُعيد x، أي x∧ 0»"
+    },
+    {
+      "id": "/book/learn-ocaml/arithmetic/index//gcd-termination",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تتوقف الخوارزمية؟",
+      "options": [
+        "لأن x يصبح سالبًا في كل تكرار",
+        "لأن عدد التكرارات محدود بمئة",
+        "لأن y يتناقص صارمًا",
+        "لأن الخوارزمية تحفظ نسخة من الوسائط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التوقف: «يتبع توقف الخوارزمية من كون y يتناقص تناقصًا صارمًا في كل تكرار، مع بقائه غير سالب طوال ذلك»"
+    },
+    {
+      "id": "/book/learn-ocaml/arithmetic/index//lame",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنص مبرهنة لاميه على تعقيد الخوارزمية؟",
+      "options": [
+        "أن التعقيد تربيعي في حجم الأعداد",
+        "أن التعقيد خطّي في قيمة x",
+        "أن التعقيد أُسّي في عدد البتّات",
+        "لوغاريتمي عبر فيبوناتشي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعقيد لوغاريتمي: «إذا نفّذت الخوارزمية s تكرارًا مع x > y > 0، فإن x ≥ Fs+1 و y ≥ Fs»"
+    }
+  ]
+}

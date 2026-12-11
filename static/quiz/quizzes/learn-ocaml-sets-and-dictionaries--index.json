@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/sets-and-dictionaries/index",
+  "title": "Sets and Dictionaries (المجموعات والقواميس)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/sets-and-dictionaries/index//bst-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما شرط شجرة البحث الثنائية؟",
+      "options": [
+        "ترتيب يفصل اليسرى عن اليمنى",
+        "كل عنصر أكبر من أبيه دائمًا",
+        "كل مستوى مرتّب تصاعديًّا",
+        "كل ورقة أصغر من الجذر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ترتيب الشجرة: «أكبر من كل عنصر في شجرتها الفرعية اليسرى وأصغر من كل عنصر في شجرتها الفرعية اليمنى»"
+    },
+    {
+      "id": "/book/learn-ocaml/sets-and-dictionaries/index//search-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بمَ يتناسب زمن البحث في شجرة البحث الثنائية؟",
+      "options": [
+        "مع عدد الأوراق",
+        "مع ارتفاع الشجرة",
+        "مع مربّع عدد العناصر",
+        "مع عدد مستويات الجذر فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ارتفاع الشجرة: «ويسمح هذا التنظيم بالبحث عن عنصر في زمن يتناسب مع ارتفاع الشجرة»"
+    },
+    {
+      "id": "/book/learn-ocaml/sets-and-dictionaries/index//compare-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تحتاج هذه البنية دالة compare؟",
+      "options": [
+        "لأن العناصر نصوص دائمًا",
+        "لحساب عدد العناصر",
+        "تفترض المقارنة",
+        "لتخصيص الذاكرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "حاجة المقارنة: «غير أن بنية الشجرة هذه تفترض إمكانية مقارنة العناصر بعضها ببعض»"
+    },
+    {
+      "id": "/book/learn-ocaml/sets-and-dictionaries/index//persistent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين الصيغة الدائمة والأمرية؟",
+      "options": [
+        "الدائمة أسرع في كل العمليات",
+        "الأمرية لا تسمح بالحذف",
+        "الدائمة تعمل على القوائم فقط",
+        "النسخ مقابل التعديل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صيغتان: «تُعرض بعض هذه بنى المعطيات بصيغة دائمة (persistent) وبعضها بصيغة أمرية (imperative)»"
+    }
+  ]
+}
