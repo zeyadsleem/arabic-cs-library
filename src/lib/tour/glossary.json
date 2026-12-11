@@ -158,10 +158,10 @@
     },
     {
       "en": "method",
-      "ar": "تابع",
+      "ar": "طريقة",
       "firstPage": "flowcontrol--p8",
       "firstSection": "p8",
-      "note": "طريقة is the course's word for \"way\" in prose, not the Go term"
+      "note": "library ruling, the OOP sense as mit-6100l settled it; طريقة is also the course's word for \"way\" in prose, which stays"
     },
     {
       "en": "module",
