@@ -334,6 +334,33 @@ export function demoteBodyHeadings(html) {
     .replace(/<\/h1>/g, '</h2>');
 }
 
+/** A Latin term in Arabic prose carries its parentheses as one unit: left to
+ * the line breaker, "(hexadecimal digit)" split into "(hexadecimal" and
+ * "digit)" at 390, which the reader sees as "digit)" opening the next line.
+ * Wrapping the whole parenthetical in a nowrap isolate keeps it together and
+ * the line breaks before it or after it. Code, math and quoted blocks are left
+ * alone, and so are parentheticals that contain Arabic.
+ * @param {string} html rendered section HTML @returns {string}
+ */
+export function keepLatinParentheticals(html) {
+  const wrap = (segment) =>
+    segment.replace(/(^|>)([^<]*)/g, (match, lead, text) =>
+      lead +
+      text.replace(/\(([^()<>]{1,80})\)/g, (unit, inner) => {
+        if (!/[A-Za-z]/.test(inner) || /[\u0600-\u06FF]/.test(inner)) return unit;
+        return `<span class="latin-unit" dir="ltr">${unit}</span>`;
+      })
+    );
+  const protectedBlocks = /<(pre|code|script|style|math|annotation)\b[^>]*>[\s\S]*?<\/\1>/gi;
+  let out = '';
+  let cursor = 0;
+  for (const part of html.matchAll(protectedBlocks)) {
+    out += wrap(html.slice(cursor, part.index)) + part[0];
+    cursor = part.index + part[0].length;
+  }
+  return out + wrap(html.slice(cursor));
+}
+
 /** A bilingual heading reads English first on an Arabic page. The heading is
  * made one left-to-right paragraph with the Arabic gloss isolated after it: in
  * the page's right-to-left direction a long English run wraps and the browser

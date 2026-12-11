@@ -1,0 +1,13 @@
+import { chromium } from '@playwright/test';
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+const page = await ctx.newPage();
+await page.goto('http://127.0.0.1:4179/arabic-cs-library/book/hono/getting-started/index/', { waitUntil: 'networkidle' });
+await page.waitForTimeout(700);
+const t = page.locator('.reader-content table');
+await t.screenshot({ path: '/home/sandbox/work/shots/after12-hono-390-rest.png' });
+const st = await page.evaluate(() => { const el = document.querySelector('.reader-content table'); el.scrollLeft = -(el.scrollWidth - el.clientWidth); return { scrollLeft: el.scrollLeft, max: el.scrollWidth - el.clientWidth, cls: el.className }; });
+await page.waitForTimeout(400);
+await t.screenshot({ path: '/home/sandbox/work/shots/after12-hono-390-end.png' });
+console.log(JSON.stringify(st));
+await browser.close();

@@ -1016,6 +1016,43 @@ html[dir='ltr'] .press-header__rule {
   line-height: 1.25;
 }
 
+/* A Latin term in Arabic prose keeps its parentheses attached: the unit is one
+   box, so the line breaks before it or after it, never inside it. The box is
+   its own max-content width capped at the column, which is what decides the
+   case where the phrase is wider than the column: then it wraps inside itself
+   instead of pushing the page sideways. Nothing here is decided by the kind of
+   container, so a list, a caption, a paper title and a table cell all behave
+   the same way. */
+.latin-unit {
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
+  unicode-bidi: isolate;
+  vertical-align: baseline;
+}
+
+/* A table cell's minimum width is one character under overflow-wrap: anywhere,
+   so the table never has to scroll and its columns are squeezed until words
+   break mid-word. break-word keeps the minimum at the longest word, so the
+   table keeps its natural width and the table's own scroll container does the
+   work. */
+.reader-content :is(td, th) {
+  overflow-wrap: break-word;
+}
+
+/* An identifier broken mid-word is worse than a wider table: the reader cannot
+   copy it and cannot tell whether the break is part of the name. Held whole,
+   the chip sets the cell's minimum width and the table's scroll container takes
+   the difference. Prose is left alone, because a paragraph has no scroller and
+   an inline code span there can run to hundreds of characters.
+   The :not(pre code) here matches the specificity of the inline-code rule
+   further down, which otherwise turns wrapping back on inside cells; without
+   it that rule wins and the chip splits mid-word. */
+.reader-content :is(td, th) code:not(pre code) {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
 /* A bilingual heading is one left-to-right paragraph: English first, with the
    Arabic gloss isolated after it, so its lines wrap in reading order instead of
    the browser ordering the gloss between the wrapped lines. The page itself runs
