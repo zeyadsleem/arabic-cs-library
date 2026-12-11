@@ -29,6 +29,23 @@ const courses = args.filter((arg) => !arg.startsWith('--'));
 /** @param {string} html @returns {Set<string>} */
 const readIds = (html) => new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id));
 
+/**
+ * Fragments that name a control a component handles rather than an element on
+ * the page. The link carries `data-tour-action`, and the tour player intercepts
+ * the click and runs the action, so the fragment is never followed and there is
+ * no id for it to reach. An entry is only honoured while the link still carries
+ * `data-tour-action`; a plain `#tour-run` link with nothing wired to it is
+ * reported like any other dead anchor.
+ *
+ * go-tour `#tour-run` and `#tour-format`: the Run and Format buttons of the tour
+ * player in `src/lib/tour/GoLab.svelte`, which the welcome page's prose names
+ * ("click the Run button now", "when you click on Format").
+ */
+const handledFragments = new Map([
+  ['go-tour#tour-run', 'the tour player (src/lib/tour/GoLab.svelte) runs the code through data-tour-action="run"'],
+  ['go-tour#tour-format', 'the tour player (src/lib/tour/GoLab.svelte) formats the code through data-tour-action="format"'],
+]);
+
 /** @param {string} html @returns {string} */
 const visibleText = (html) =>
   html
@@ -48,6 +65,7 @@ if (fs.existsSync(sectionsDir)) {
     for (const match of page.html.matchAll(/<a\b[^>]*\shref="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
       const fragment = match[1];
       if (!fragment || ids.has(fragment) || ids.has(decodeURIComponent(fragment))) continue;
+      if (handledFragments.has(`${page.book}#${fragment}`) && /\sdata-tour-action=/.test(match[0])) continue;
       dead.push({ fragment, text: visibleText(match[2]).slice(0, 80) });
     }
     if (!dead.length) continue;
