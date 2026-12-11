@@ -55,7 +55,8 @@
       "en": "Towers of Hanoi",
       "ar": "برج هانوي",
       "firstPage": "lecture-16--index",
-      "firstSection": "lecture 16 · overview"
+      "firstSection": "lecture 16 · overview",
+      "note": "pages wrote «أبراج هانوي»; replaced with this row's rendering"
     },
     {
       "en": "absence of a value",
@@ -67,8 +68,7 @@
       "en": "abstraction",
       "ar": "تجريد",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 36",
-      "note": ""
+      "firstSection": "lecture 6 · slide 36"
     },
     {
       "en": "actual parameter",
@@ -86,22 +86,20 @@
       "en": "algorithm",
       "ar": "خوارزمية",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 5",
-      "note": ""
+      "firstSection": "lecture 1 · slide 5"
     },
     {
       "en": "alias",
       "ar": "اسم مستعار",
       "firstPage": "lecture-11--notes",
-      "firstSection": "lecture 11 · slide 26",
-      "note": ""
+      "firstSection": "lecture 11 · slide 26"
     },
     {
       "en": "aliasing",
       "ar": "أسماء مستعارة",
       "firstPage": "lecture-09--notes",
       "firstSection": "lecture 9 · slide 14",
-      "note": ""
+      "note": "pages wrote «تعدد الأسماء للكائن نفسه»; replaced with this row's rendering"
     },
     {
       "en": "amortize",
@@ -132,7 +130,8 @@
       "en": "anonymous procedure",
       "ar": "إجراء مجهول",
       "firstPage": "lecture-09--notes",
-      "firstSection": "lecture 9 · slide 3"
+      "firstSection": "lecture 9 · slide 3",
+      "note": "pages wrote «procedure مجهولة»; replaced with this row's rendering"
     },
     {
       "en": "append",
@@ -150,8 +149,7 @@
       "en": "approximation",
       "ar": "تقريب",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 39",
-      "note": ""
+      "firstSection": "lecture 4 · slide 39"
     },
     {
       "en": "approximation algorithm",
@@ -169,8 +167,7 @@
       "en": "argument",
       "ar": "وسيط",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 28",
-      "note": ""
+      "firstSection": "lecture 8 · slide 28"
     },
     {
       "en": "arithmetic logic unit",
@@ -182,15 +179,14 @@
       "en": "assertion",
       "ar": "تحقّق",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 8",
-      "note": ""
+      "firstSection": "lecture 7 · slide 8"
     },
     {
       "en": "assignment",
       "ar": "إسناد",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 48",
-      "note": ""
+      "note": "pages wrote «عبارات الإسناد»، «عبارة إسناد»; replaced with this row's rendering"
     },
     {
       "en": "assignment statement",
@@ -232,8 +228,7 @@
       "en": "base case",
       "ar": "حالة أساسية",
       "firstPage": "lecture-15--notes",
-      "firstSection": "lecture 15 · slide 15",
-      "note": ""
+      "firstSection": "lecture 15 · slide 15"
     },
     {
       "en": "bell curve",
@@ -245,7 +240,8 @@
       "en": "best case",
       "ar": "حالة أفضل",
       "firstPage": "lecture-22--notes",
-      "firstSection": "lecture 22 · slide 42"
+      "firstSection": "lecture 22 · slide 42",
+      "note": "pages wrote «أفضل حالة»; replaced with this row's rendering"
     },
     {
       "en": "big-Oh",
@@ -299,8 +295,7 @@
       "en": "bisection search",
       "ar": "بحث بالتنصيف",
       "firstPage": "lecture-06--index",
-      "firstSection": "lecture 6 · overview",
-      "note": ""
+      "firstSection": "lecture 6 · overview"
     },
     {
       "en": "bisection square root method",
@@ -312,22 +307,20 @@
       "en": "bit",
       "ar": "بت",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 40",
-      "note": ""
+      "firstSection": "lecture 4 · slide 40"
     },
     {
       "en": "black box",
       "ar": "صندوق أسود",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 2",
-      "note": ""
+      "firstSection": "lecture 7 · slide 2"
     },
     {
       "en": "black box testing",
       "ar": "اختبار الصندوق الأسود",
       "firstPage": "lecture-12--notes",
       "firstSection": "lecture 12 · slide 37",
-      "note": ""
+      "note": "pages wrote «الصندوق الأسود»; replaced with this row's rendering"
     },
     {
       "en": "body of the function",
@@ -339,7 +332,8 @@
       "en": "bogo sort",
       "ar": "ترتيب عشوائي",
       "firstPage": "lecture-24--index",
-      "firstSection": "lecture 24 · overview"
+      "firstSection": "lecture 24 · overview",
+      "note": "pages wrote «فرز بوغو»; replaced with this row's rendering"
     },
     {
       "en": "boolean",
@@ -351,7 +345,8 @@
       "en": "boolean flag",
       "ar": "علم بولياني",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 25"
+      "firstSection": "lecture 4 · slide 25",
+      "note": "pages wrote «راية منطقية»; replaced with this row's rendering"
     },
     {
       "en": "boolean value",
@@ -375,15 +370,14 @@
       "en": "branch",
       "ar": "فرع",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · slide 40",
-      "note": ""
+      "firstSection": "lecture 12 · slide 40"
     },
     {
       "en": "branching",
       "ar": "تفرّع",
       "firstPage": "lecture-02--index",
       "firstSection": "lecture 2 · overview",
-      "note": ""
+      "note": "pages wrote «التفريع»; replaced with this row's rendering"
     },
     {
       "en": "brute force",
@@ -395,21 +389,20 @@
       "en": "brute force search",
       "ar": "بحث بالقوة الغاشمة",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 24",
-      "note": ""
+      "firstSection": "lecture 6 · slide 24"
     },
     {
       "en": "bubble sort",
       "ar": "ترتيب فقاعي",
       "firstPage": "lecture-24--index",
-      "firstSection": "lecture 24 · overview"
+      "firstSection": "lecture 24 · overview",
+      "note": "pages wrote «الفقاعات»; replaced with this row's rendering"
     },
     {
       "en": "bug",
       "ar": "خطأ برمجي",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 13",
-      "note": ""
+      "firstSection": "lecture 13 · slide 13"
     },
     {
       "en": "calc-complexity",
@@ -439,8 +432,7 @@
       "en": "casting",
       "ar": "تحويل صريح",
       "firstPage": "lecture-02--notes",
-      "firstSection": "lecture 2 · slide 20",
-      "note": ""
+      "firstSection": "lecture 2 · slide 20"
     },
     {
       "en": "chaining",
@@ -470,8 +462,7 @@
       "en": "class",
       "ar": "صنف",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 9",
-      "note": ""
+      "firstSection": "lecture 7 · slide 9"
     },
     {
       "en": "class attribute",
@@ -495,15 +486,13 @@
       "en": "clone",
       "ar": "نسخة",
       "firstPage": "lecture-11--notes",
-      "firstSection": "lecture 11 · slide 18",
-      "note": ""
+      "firstSection": "lecture 11 · slide 18"
     },
     {
       "en": "cloning",
       "ar": "استنساخ",
       "firstPage": "lecture-09--notes",
-      "firstSection": "lecture 9 · slide 14",
-      "note": ""
+      "firstSection": "lecture 9 · slide 14"
     },
     {
       "en": "code block",
@@ -515,15 +504,13 @@
       "en": "coercion",
       "ar": "تحويل ضمني",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 3",
-      "note": ""
+      "firstSection": "lecture 13 · slide 3"
     },
     {
       "en": "collision",
       "ar": "تصادم",
       "firstPage": "lecture-14--notes",
-      "firstSection": "lecture 14 · slide 19",
-      "note": ""
+      "firstSection": "lecture 14 · slide 19"
     },
     {
       "en": "colorblindness transformation matrix",
@@ -541,8 +528,7 @@
       "en": "complexity",
       "ar": "تعقيد",
       "firstPage": "lecture-21--index",
-      "firstSection": "lecture 21 · overview",
-      "note": ""
+      "firstSection": "lecture 21 · overview"
     },
     {
       "en": "complexity class",
@@ -573,7 +559,7 @@
       "ar": "حوسبة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 2",
-      "note": ""
+      "note": "pages wrote «تطبيق الحوسبة»; replaced with this row's rendering"
     },
     {
       "en": "computational thinking",
@@ -592,7 +578,7 @@
       "ar": "ضم",
       "firstPage": "lecture-10--notes",
       "firstSection": "lecture 10 · slide 35",
-      "note": ""
+      "note": "pages wrote «وصل»; replaced with this row's rendering"
     },
     {
       "en": "cone",
@@ -604,7 +590,8 @@
       "en": "console",
       "ar": "وحدة التحكم",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 6"
+      "firstSection": "lecture 8 · slide 6",
+      "note": "pages wrote «الطرفية»، «نافذة الأوامر»; replaced with this row's rendering"
     },
     {
       "en": "consonant",
@@ -622,8 +609,7 @@
       "en": "constant time",
       "ar": "زمن ثابت",
       "firstPage": "lecture-21--notes",
-      "firstSection": "lecture 21 · slide 13",
-      "note": ""
+      "firstSection": "lecture 21 · slide 13"
     },
     {
       "en": "constant time complexity",
@@ -647,8 +633,7 @@
       "en": "contract",
       "ar": "عقد",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 8",
-      "note": ""
+      "firstSection": "lecture 7 · slide 8"
     },
     {
       "en": "contrast",
@@ -672,8 +657,7 @@
       "en": "counter",
       "ar": "عدّاد",
       "firstPage": "lecture-03--notes",
-      "firstSection": "lecture 3 · slide 15",
-      "note": ""
+      "firstSection": "lecture 3 · slide 15"
     },
     {
       "en": "counting operations",
@@ -697,8 +681,7 @@
       "en": "cube root",
       "ar": "جذر تكعيبي",
       "firstPage": "lecture-04--exercises",
-      "firstSection": "lecture 4 · exercises",
-      "note": ""
+      "firstSection": "lecture 4 · exercises"
     },
     {
       "en": "data abstraction",
@@ -722,7 +705,8 @@
       "en": "data structure",
       "ar": "بنية البيانات",
       "firstPage": "lecture-26--notes",
-      "firstSection": "lecture 26 · slide 33"
+      "firstSection": "lecture 26 · slide 33",
+      "note": "pages wrote «هيكل بيانات»; replaced with this row's rendering"
     },
     {
       "en": "data type",
@@ -734,34 +718,33 @@
       "en": "debugging",
       "ar": "تنقيح",
       "firstPage": "lecture-08--transcript",
-      "firstSection": "lecture 8 · transcript"
+      "firstSection": "lecture 8 · transcript",
+      "note": "pages wrote «أخطاء الكود»، «تصحيح الأخطاء»; replaced with this row's rendering"
     },
     {
       "en": "decimal fraction",
       "ar": "كسر عشري",
       "firstPage": "lecture-05--notes",
-      "firstSection": "lecture 5 · slide 5",
-      "note": ""
+      "firstSection": "lecture 5 · slide 5"
     },
     {
       "en": "declarative knowledge",
       "ar": "معرفة تقريرية",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 7",
-      "note": ""
+      "firstSection": "lecture 1 · slide 7"
     },
     {
       "en": "decomposition",
       "ar": "تفكيك",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 36",
-      "note": ""
+      "firstSection": "lecture 6 · slide 36"
     },
     {
       "en": "decrease-and-conquer",
       "ar": "قلّص وتغلّب",
       "firstPage": "lecture-15--notes",
-      "firstSection": "lecture 15 · slide 20"
+      "firstSection": "lecture 15 · slide 20",
+      "note": "pages wrote «التصغير والحل»; replaced with this row's rendering"
     },
     {
       "en": "decrementing function",
@@ -773,8 +756,7 @@
       "en": "decryption",
       "ar": "فكّ التشفير",
       "firstPage": "problem-sets--ps4",
-      "firstSection": "problem set 4",
-      "note": ""
+      "firstSection": "problem set 4"
     },
     {
       "en": "deep copy",
@@ -792,8 +774,7 @@
       "en": "defensive programming",
       "ar": "برمجة دفاعية",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · slide 33",
-      "note": ""
+      "firstSection": "lecture 12 · slide 33"
     },
     {
       "en": "depth-first",
@@ -805,14 +786,14 @@
       "en": "dictionary",
       "ar": "قاموس",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 34",
-      "note": ""
+      "firstSection": "lecture 1 · slide 34"
     },
     {
       "en": "divide-and-conquer",
       "ar": "قسّم وتغلّب",
       "firstPage": "lecture-15--notes",
-      "firstSection": "lecture 15 · slide 20"
+      "firstSection": "lecture 15 · slide 20",
+      "note": "pages wrote «نهج التقسيم والحل»; replaced with this row's rendering"
     },
     {
       "en": "docstring",
@@ -836,7 +817,8 @@
       "en": "dot notation",
       "ar": "ترميز النقطة",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 17"
+      "firstSection": "lecture 17 · slide 17",
+      "note": "pages wrote «صياغة النقطة»، «صيغة النقطة»; replaced with this row's rendering"
     },
     {
       "en": "dunder method",
@@ -860,8 +842,7 @@
       "en": "efficiency",
       "ar": "كفاءة",
       "firstPage": "lecture-11--notes",
-      "firstSection": "lecture 11 · slide 41",
-      "note": ""
+      "firstSection": "lecture 11 · slide 41"
     },
     {
       "en": "element",
@@ -879,14 +860,14 @@
       "en": "environment",
       "ar": "بيئة",
       "firstPage": "lecture-08--index",
-      "firstSection": "lecture 8 · overview",
-      "note": ""
+      "firstSection": "lecture 8 · overview"
     },
     {
       "en": "epsilon",
       "ar": "إبسيلون",
       "firstPage": "lecture-05--notes",
-      "firstSection": "lecture 5 · slide 22"
+      "firstSection": "lecture 5 · slide 22",
+      "note": "pages wrote «$\\epsilon$، إبسيلون»، «إيبسيلون»; replaced with this row's rendering"
     },
     {
       "en": "equality test",
@@ -904,8 +885,7 @@
       "en": "exception",
       "ar": "استثناء",
       "firstPage": "lecture-13--index",
-      "firstSection": "lecture 13 · overview",
-      "note": ""
+      "firstSection": "lecture 13 · overview"
     },
     {
       "en": "exception handler",
@@ -924,14 +904,13 @@
       "ar": "تعداد شامل",
       "firstPage": "lecture-04--notes",
       "firstSection": "lecture 4 · slide 13",
-      "note": ""
+      "note": "pages wrote «العد الشامل»; replaced with this row's rendering"
     },
     {
       "en": "exhaustive search",
       "ar": "بحث شامل",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 7",
-      "note": ""
+      "firstSection": "lecture 6 · slide 7"
     },
     {
       "en": "expected outputs",
@@ -943,13 +922,15 @@
       "en": "exponential",
       "ar": "أُسّي",
       "firstPage": "lecture-22--notes",
-      "firstSection": "lecture 22 · slide 57"
+      "firstSection": "lecture 22 · slide 57",
+      "note": "pages wrote «زمن تشغيل أسي»; replaced with this row's rendering"
     },
     {
       "en": "expressions",
       "ar": "تعبيرات",
       "firstPage": "lecture-08--transcript",
-      "firstSection": "lecture 8 · transcript"
+      "firstSection": "lecture 8 · transcript",
+      "note": "pages wrote «التعابير»; replaced with this row's rendering"
     },
     {
       "en": "f-string",
@@ -961,8 +942,7 @@
       "en": "factorial",
       "ar": "مضروب",
       "firstPage": "lecture-03--notes",
-      "firstSection": "lecture 3 · slide 17",
-      "note": ""
+      "firstSection": "lecture 3 · slide 17"
     },
     {
       "en": "fail silently",
@@ -992,27 +972,27 @@
       "en": "flag",
       "ar": "عَلَم",
       "firstPage": "lecture-08--transcript",
-      "firstSection": "lecture 8 · transcript"
+      "firstSection": "lecture 8 · transcript",
+      "note": "pages wrote «الراية»; replaced with this row's rendering"
     },
     {
       "en": "float",
       "ar": "عدد عشري",
       "firstPage": "lecture-12--transcript",
-      "firstSection": "lecture 12 · transcript"
+      "firstSection": "lecture 12 · transcript",
+      "note": "pages wrote «الأعداد العشرية»; replaced with this row's rendering"
     },
     {
       "en": "floating point",
       "ar": "فاصلة عائمة",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 39",
-      "note": ""
+      "firstSection": "lecture 4 · slide 39"
     },
     {
       "en": "floor division",
       "ar": "قسمة صحيحة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 44",
-      "note": ""
+      "firstSection": "lecture 1 · slide 44"
     },
     {
       "en": "flow of control",
@@ -1024,8 +1004,7 @@
       "en": "formal parameter",
       "ar": "معامل شكلي",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 12",
-      "note": ""
+      "firstSection": "lecture 7 · slide 12"
     },
     {
       "en": "formatted string literal",
@@ -1037,8 +1016,7 @@
       "en": "frame",
       "ar": "إطار",
       "firstPage": "lecture-15--notes",
-      "firstSection": "lecture 15 · slide 25",
-      "note": ""
+      "firstSection": "lecture 15 · slide 25"
     },
     {
       "en": "frequency dictionary",
@@ -1050,8 +1028,7 @@
       "en": "function",
       "ar": "دالة",
       "firstPage": "lecture-02--notes",
-      "firstSection": "lecture 2 · slide 6",
-      "note": ""
+      "firstSection": "lecture 2 · slide 6"
     },
     {
       "en": "function call",
@@ -1075,14 +1052,14 @@
       "en": "functions as objects",
       "ar": "دوال ككائنات",
       "firstPage": "lecture-08--index",
-      "firstSection": "lecture 8 · overview",
-      "note": ""
+      "firstSection": "lecture 8 · overview"
     },
     {
       "en": "garbage collection",
       "ar": "جمع القمامة",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 3"
+      "firstSection": "lecture 17 · slide 3",
+      "note": "pages wrote «جامع القمامة»; replaced with this row's rendering"
     },
     {
       "en": "generative AI",
@@ -1101,21 +1078,19 @@
       "ar": "اختبار الصندوق الزجاجي",
       "firstPage": "lecture-12--notes",
       "firstSection": "lecture 12 · slide 37",
-      "note": ""
+      "note": "pages wrote «الصندوق الزجاجي»; replaced with this row's rendering"
     },
     {
       "en": "global environment",
       "ar": "بيئة عامة",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 16",
-      "note": ""
+      "firstSection": "lecture 8 · slide 16"
     },
     {
       "en": "global scope",
       "ar": "نطاق عام",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 18",
-      "note": ""
+      "firstSection": "lecture 8 · slide 18"
     },
     {
       "en": "global variable",
@@ -1127,8 +1102,7 @@
       "en": "grayscale",
       "ar": "تدرّج الرمادي",
       "firstPage": "problem-sets--ps5",
-      "firstSection": "problem set 5",
-      "note": ""
+      "firstSection": "problem set 5"
     },
     {
       "en": "grid lines",
@@ -1147,21 +1121,19 @@
       "ar": "تخمين وتحقّق",
       "firstPage": "lecture-04--index",
       "firstSection": "lecture 4 · overview",
-      "note": ""
+      "note": "pages wrote «التحقق والتخمين»، «خمن ثم افحص»; replaced with this row's rendering"
     },
     {
       "en": "guess-and-check",
       "ar": "تخمين وتحقّق",
       "firstPage": "recitations--rec3",
-      "firstSection": "recitation 3",
-      "note": ""
+      "firstSection": "recitation 3"
     },
     {
       "en": "handler",
       "ar": "معالج",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 4",
-      "note": ""
+      "firstSection": "lecture 13 · slide 4"
     },
     {
       "en": "hangman",
@@ -1221,8 +1193,7 @@
       "en": "hierarchy",
       "ar": "تسلسل هرمي",
       "firstPage": "lecture-19--index",
-      "firstSection": "lecture 19 · overview",
-      "note": ""
+      "firstSection": "lecture 19 · overview"
     },
     {
       "en": "hierarchy of frames",
@@ -1258,15 +1229,14 @@
       "en": "imperative knowledge",
       "ar": "معرفة أمرية",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 7",
-      "note": ""
+      "firstSection": "lecture 1 · slide 7"
     },
     {
       "en": "implementation",
       "ar": "تنفيذ",
       "firstPage": "lecture-07--notes",
       "firstSection": "lecture 7 · slide 2",
-      "note": ""
+      "note": "pages wrote «يخفي التنفيذ»; replaced with this row's rendering"
     },
     {
       "en": "implicit cast",
@@ -1278,21 +1248,22 @@
       "en": "increment",
       "ar": "مقدار الزيادة",
       "firstPage": "lecture-05--notes",
-      "firstSection": "lecture 5 · slide 17"
+      "firstSection": "lecture 5 · slide 17",
+      "note": "pages wrote «الزيادة»; replaced with this row's rendering"
     },
     {
       "en": "indentation",
       "ar": "إزاحة بادئة",
       "firstPage": "lecture-02--index",
       "firstSection": "lecture 2 · overview",
-      "note": ""
+      "note": "pages wrote «المسافات البادئة»، «المسافة البادئة»; replaced with this row's rendering"
     },
     {
       "en": "index",
       "ar": "فهرس",
       "firstPage": "lecture-02--notes",
       "firstSection": "lecture 2 · slide 7",
-      "note": ""
+      "note": "pages wrote «المؤشر»; replaced with this row's rendering"
     },
     {
       "en": "indexable",
@@ -1310,28 +1281,26 @@
       "en": "indexing",
       "ar": "فهرسة",
       "firstPage": "lecture-02--notes",
-      "firstSection": "lecture 2 · slide 7",
-      "note": ""
+      "firstSection": "lecture 2 · slide 7"
     },
     {
       "en": "indirection",
       "ar": "توجيه غير مباشر",
       "firstPage": "lecture-23--index",
-      "firstSection": "lecture 23 · overview"
+      "firstSection": "lecture 23 · overview",
+      "note": "pages wrote «الوصول غير المباشر»; replaced with this row's rendering"
     },
     {
       "en": "inductive reasoning",
       "ar": "استدلال استقرائي",
       "firstPage": "lecture-15--index",
-      "firstSection": "lecture 15 · overview",
-      "note": ""
+      "firstSection": "lecture 15 · overview"
     },
     {
       "en": "infinite loop",
       "ar": "حلقة لانهائية",
       "firstPage": "lecture-03--notes",
-      "firstSection": "lecture 3 · slide 13",
-      "note": ""
+      "firstSection": "lecture 3 · slide 13"
     },
     {
       "en": "information retrieval",
@@ -1343,15 +1312,13 @@
       "en": "inherent",
       "ar": "ترتيب طبيعي",
       "firstPage": "recitations--rec3",
-      "firstSection": "recitation 3",
-      "note": ""
+      "firstSection": "recitation 3"
     },
     {
       "en": "inheritance",
       "ar": "وراثة",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 7",
-      "note": ""
+      "firstSection": "lecture 17 · slide 7"
     },
     {
       "en": "input parameter",
@@ -1369,21 +1336,20 @@
       "en": "input/output",
       "ar": "إدخال/إخراج",
       "firstPage": "lecture-02--index",
-      "firstSection": "lecture 2 · overview",
-      "note": ""
+      "firstSection": "lecture 2 · overview"
     },
     {
       "en": "inputs",
       "ar": "مدخلات",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 15"
+      "firstSection": "lecture 8 · slide 15",
+      "note": "pages wrote «مدخلاته»; replaced with this row's rendering"
     },
     {
       "en": "instance",
       "ar": "نسخة",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 2",
-      "note": ""
+      "firstSection": "lecture 17 · slide 2"
     },
     {
       "en": "instance variable",
@@ -1425,8 +1391,7 @@
       "en": "interface",
       "ar": "واجهة",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 3",
-      "note": ""
+      "firstSection": "lecture 7 · slide 3"
     },
     {
       "en": "internal representation",
@@ -1438,15 +1403,13 @@
       "en": "interpreter",
       "ar": "مُفسِّر",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 31",
-      "note": ""
+      "firstSection": "lecture 1 · slide 31"
     },
     {
       "en": "invariant",
       "ar": "ثابت",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 23",
-      "note": ""
+      "firstSection": "lecture 13 · slide 23"
     },
     {
       "en": "irrational",
@@ -1458,21 +1421,20 @@
       "en": "iterable",
       "ar": "كائن قابل للتكرار",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · slide 3"
+      "firstSection": "lecture 12 · slide 3",
+      "note": "pages wrote «قابلا للتكرار»، «قابلة للتكرار»; replaced with this row's rendering"
     },
     {
       "en": "iterant",
       "ar": "عنصر مُكرَّر",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 26",
-      "note": ""
+      "firstSection": "lecture 4 · slide 26"
     },
     {
       "en": "iteration",
       "ar": "تكرار",
       "firstPage": "lecture-03--notes",
-      "firstSection": "lecture 3 · slide 1",
-      "note": ""
+      "firstSection": "lecture 3 · slide 1"
     },
     {
       "en": "iterative algorithm",
@@ -1490,8 +1452,7 @@
       "en": "key",
       "ar": "مفتاح",
       "firstPage": "lecture-14--index",
-      "firstSection": "lecture 14 · overview",
-      "note": ""
+      "firstSection": "lecture 14 · overview"
     },
     {
       "en": "keyword",
@@ -1527,7 +1488,8 @@
       "en": "linear",
       "ar": "خطّي",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 8"
+      "firstSection": "lecture 6 · slide 8",
+      "note": "pages wrote «النقاط الخطية»، «زمن تشغيل خطي»; replaced with this row's rendering"
     },
     {
       "en": "linear search",
@@ -1539,7 +1501,8 @@
       "en": "list comprehension",
       "ar": "استيعاب القوائم",
       "firstPage": "lecture-11--index",
-      "firstSection": "lecture 11 · overview"
+      "firstSection": "lecture 11 · overview",
+      "note": "pages wrote «إنشاء القوائم»، «قائمة الفهم»; replaced with this row's rendering"
     },
     {
       "en": "list operation",
@@ -1569,13 +1532,15 @@
       "en": "log-linear",
       "ar": "خطّي لوغاريتمي",
       "firstPage": "lecture-23--notes",
-      "firstSection": "lecture 23 · slide 5"
+      "firstSection": "lecture 23 · slide 5",
+      "note": "pages wrote «زمن تشغيل خطي لوغاريتمي»; replaced with this row's rendering"
     },
     {
       "en": "logarithmic",
       "ar": "لوغاريتمي",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 8"
+      "firstSection": "lecture 6 · slide 8",
+      "note": "pages wrote «زمن تشغيل لوغاريتمي»; replaced with this row's rendering"
     },
     {
       "en": "logic",
@@ -1587,15 +1552,13 @@
       "en": "lookup",
       "ar": "بحث في الجدول",
       "firstPage": "lecture-16--notes",
-      "firstSection": "lecture 16 · slide 7",
-      "note": ""
+      "firstSection": "lecture 16 · slide 7"
     },
     {
       "en": "loop",
       "ar": "حلقة",
       "firstPage": "lecture-03--index",
-      "firstSection": "lecture 3 · overview",
-      "note": ""
+      "firstSection": "lecture 3 · overview"
     },
     {
       "en": "loop variable",
@@ -1656,7 +1619,7 @@
       "ar": "ذاكرة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 17",
-      "note": ""
+      "note": "pages wrote «في الذاكرة»; replaced with this row's rendering"
     },
     {
       "en": "memory block",
@@ -1668,14 +1631,14 @@
       "en": "merge sort",
       "ar": "ترتيب بالدمج",
       "firstPage": "lecture-24--index",
-      "firstSection": "lecture 24 · overview"
+      "firstSection": "lecture 24 · overview",
+      "note": "pages wrote «الدمج»; replaced with this row's rendering"
     },
     {
       "en": "method",
       "ar": "دالة",
       "firstPage": "lecture-17--index",
-      "firstSection": "lecture 17 · overview",
-      "note": ""
+      "firstSection": "lecture 17 · overview"
     },
     {
       "en": "midpoint",
@@ -1712,14 +1675,14 @@
       "ar": "تنميط",
       "firstPage": "lecture-17--notes",
       "firstSection": "lecture 17 · slide 7",
-      "note": ""
+      "note": "pages wrote «الوحدوية»، «تعزيز الوحدوية»; replaced with this row's rendering"
     },
     {
       "en": "module",
       "ar": "وحدة",
       "firstPage": "lecture-07--notes",
       "firstSection": "lecture 7 · slide 9",
-      "note": ""
+      "note": "pages wrote «صغيرة جميلة»; replaced with this row's rendering"
     },
     {
       "en": "modulo",
@@ -1743,8 +1706,7 @@
       "en": "mutation",
       "ar": "تغيير في المكان",
       "firstPage": "lecture-10--index",
-      "firstSection": "lecture 10 · overview",
-      "note": ""
+      "firstSection": "lecture 10 · overview"
     },
     {
       "en": "name errors",
@@ -1798,14 +1760,14 @@
       "en": "object",
       "ar": "كائن",
       "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 28"
+      "firstSection": "lecture 8 · slide 28",
+      "note": "pages wrote «نوع الكائن»; replaced with this row's rendering"
     },
     {
       "en": "object oriented programming",
       "ar": "برمجة كائنية التوجه",
       "firstPage": "lecture-17--index",
-      "firstSection": "lecture 17 · overview",
-      "note": ""
+      "firstSection": "lecture 17 · overview"
     },
     {
       "en": "one function call",
@@ -1829,8 +1791,7 @@
       "en": "operator",
       "ar": "معامِل",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 40",
-      "note": ""
+      "firstSection": "lecture 1 · slide 40"
     },
     {
       "en": "optimization problem",
@@ -1848,8 +1809,7 @@
       "en": "override",
       "ar": "تجاوز",
       "firstPage": "lecture-19--notes",
-      "firstSection": "lecture 19 · slide 18",
-      "note": ""
+      "firstSection": "lecture 19 · slide 18"
     },
     {
       "en": "package",
@@ -1868,14 +1828,14 @@
       "ar": "معامل",
       "firstPage": "lecture-08--notes",
       "firstSection": "lecture 8 · slide 15",
-      "note": ""
+      "note": "pages wrote «مدخل»; replaced with this row's rendering"
     },
     {
       "en": "parent",
       "ar": "عقدة الأب",
       "firstPage": "problem-sets--ps4",
       "firstSection": "problem set 4",
-      "note": ""
+      "note": "pages wrote «الأب»; replaced with this row's rendering"
     },
     {
       "en": "parent class",
@@ -1899,8 +1859,7 @@
       "en": "perfect square",
       "ar": "مربع كامل",
       "firstPage": "lecture-04--notes",
-      "firstSection": "lecture 4 · slide 16",
-      "note": ""
+      "firstSection": "lecture 4 · slide 16"
     },
     {
       "en": "photoreceptive cell",
@@ -1930,7 +1889,8 @@
       "en": "pointer",
       "ar": "مؤشر",
       "firstPage": "lecture-26--notes",
-      "firstSection": "lecture 26 · slide 6"
+      "firstSection": "lecture 26 · slide 6",
+      "note": "pages wrote «فخذ المؤشر»; replaced with this row's rendering"
     },
     {
       "en": "precedence",
@@ -1942,8 +1902,7 @@
       "en": "precision",
       "ar": "دقة",
       "firstPage": "lecture-05--notes",
-      "firstSection": "lecture 5 · slide 13",
-      "note": ""
+      "firstSection": "lecture 5 · slide 13"
     },
     {
       "en": "primitive",
@@ -1973,8 +1932,7 @@
       "en": "private representation",
       "ar": "تمثيل خاص",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 5",
-      "note": ""
+      "firstSection": "lecture 17 · slide 5"
     },
     {
       "en": "procedural attribute",
@@ -1986,15 +1944,13 @@
       "en": "procedure",
       "ar": "إجراء",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 7",
-      "note": ""
+      "firstSection": "lecture 7 · slide 7"
     },
     {
       "en": "program",
       "ar": "برنامج",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 56",
-      "note": ""
+      "firstSection": "lecture 1 · slide 56"
     },
     {
       "en": "program counter",
@@ -2024,27 +1980,27 @@
       "en": "pseudocode",
       "ar": "شبه الشيفرة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide"
+      "firstSection": "lecture 1 · slide",
+      "note": "pages wrote «أبقيت الشيفرة الخوارزمية والشيفرة الكاذبة»; replaced with this row's rendering"
     },
     {
       "en": "quadratic",
       "ar": "تربيعي",
       "firstPage": "lecture-22--notes",
-      "firstSection": "lecture 22 · slide 23"
+      "firstSection": "lecture 22 · slide 23",
+      "note": "pages wrote «النقاط التربيعية»; replaced with this row's rendering"
     },
     {
       "en": "quadratic equation",
       "ar": "معادلة تربيعية",
       "firstPage": "lecture-07--exercises",
-      "firstSection": "lecture 7 · exercises",
-      "note": ""
+      "firstSection": "lecture 7 · exercises"
     },
     {
       "en": "queue",
       "ar": "طابور",
       "firstPage": "lecture-20--exercises",
-      "firstSection": "lecture 20 · exercises",
-      "note": ""
+      "firstSection": "lecture 20 · exercises"
     },
     {
       "en": "raise an exception",
@@ -2063,21 +2019,20 @@
       "ar": "نطاق",
       "firstPage": "lecture-03--exercises",
       "firstSection": "lecture 3 · exercises",
-      "note": ""
+      "note": "pages wrote «المدى»; replaced with this row's rendering"
     },
     {
       "en": "recursion",
       "ar": "استدعاء ذاتي",
       "firstPage": "lecture-15--index",
       "firstSection": "lecture 15 · overview",
-      "note": ""
+      "note": "pages wrote «العودية»، «ننفذ العودية»; replaced with this row's rendering"
     },
     {
       "en": "recursive case",
       "ar": "حالة عودية",
       "firstPage": "lecture-15--exercises",
-      "firstSection": "lecture 15 · exercises",
-      "note": ""
+      "firstSection": "lecture 15 · exercises"
     },
     {
       "en": "recursive function",
@@ -2090,7 +2045,7 @@
       "ar": "خطوة عودية",
       "firstPage": "lecture-15--notes",
       "firstSection": "lecture 15 · slide 14",
-      "note": ""
+      "note": "pages wrote «خطوتي العودية»; replaced with this row's rendering"
     },
     {
       "en": "regression testing",
@@ -2102,8 +2057,7 @@
       "en": "remainder",
       "ar": "باقي",
       "firstPage": "lecture-03--exercises",
-      "firstSection": "lecture 3 · exercises",
-      "note": ""
+      "firstSection": "lecture 3 · exercises"
     },
     {
       "en": "representation",
@@ -2115,8 +2069,7 @@
       "en": "rescale",
       "ar": "إعادة القياس",
       "firstPage": "problem-sets--ps5",
-      "firstSection": "problem set 5",
-      "note": ""
+      "firstSection": "problem set 5"
     },
     {
       "en": "return value",
@@ -2140,8 +2093,7 @@
       "en": "root",
       "ar": "عقدة الجذر",
       "firstPage": "problem-sets--ps4",
-      "firstSection": "problem set 4",
-      "note": ""
+      "firstSection": "problem set 4"
     },
     {
       "en": "rubber ducks",
@@ -2178,14 +2130,14 @@
       "en": "scatter plot",
       "ar": "رسم مبعثر",
       "firstPage": "lecture-25--notes",
-      "firstSection": "lecture 25 · slide 9"
+      "firstSection": "lecture 25 · slide 9",
+      "note": "pages wrote «مخططا مبعثرا»; replaced with this row's rendering"
     },
     {
       "en": "scope",
       "ar": "نطاق",
       "firstPage": "lecture-08--index",
-      "firstSection": "lecture 8 · overview",
-      "note": ""
+      "firstSection": "lecture 8 · overview"
     },
     {
       "en": "score",
@@ -2209,20 +2161,21 @@
       "en": "search space",
       "ar": "فضاء البحث",
       "firstPage": "lecture-06--notes",
-      "firstSection": "lecture 6 · slide 14"
+      "firstSection": "lecture 6 · slide 14",
+      "note": "pages wrote «مساحة البحث»; replaced with this row's rendering"
     },
     {
       "en": "selection sort",
       "ar": "ترتيب بالاختيار",
       "firstPage": "lecture-24--index",
-      "firstSection": "lecture 24 · overview"
+      "firstSection": "lecture 24 · overview",
+      "note": "pages wrote «الاختيار»; replaced with this row's rendering"
     },
     {
       "en": "semantics",
       "ar": "دلالات",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 29",
-      "note": ""
+      "firstSection": "lecture 1 · slide 29"
     },
     {
       "en": "sentence",
@@ -2235,7 +2188,7 @@
       "ar": "تسلسل",
       "firstPage": "lecture-03--notes",
       "firstSection": "lecture 3 · slide 16",
-      "note": ""
+      "note": "pages wrote «تتابع»; replaced with this row's rendering"
     },
     {
       "en": "sequence object",
@@ -2259,22 +2212,19 @@
       "en": "shell",
       "ar": "صدفة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 31",
-      "note": ""
+      "firstSection": "lecture 1 · slide 31"
     },
     {
       "en": "side effect",
       "ar": "أثر جانبي",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 8",
-      "note": ""
+      "firstSection": "lecture 7 · slide 8"
     },
     {
       "en": "significant digits",
       "ar": "أرقام دالّة",
       "firstPage": "lecture-05--notes",
-      "firstSection": "lecture 5 · slide 12",
-      "note": ""
+      "firstSection": "lecture 5 · slide 12"
     },
     {
       "en": "similar trace",
@@ -2286,8 +2236,7 @@
       "en": "simulation",
       "ar": "محاكاة",
       "firstPage": "lecture-26--index",
-      "firstSection": "lecture 26 · overview",
-      "note": ""
+      "firstSection": "lecture 26 · overview"
     },
     {
       "en": "single word frequencies",
@@ -2305,15 +2254,14 @@
       "en": "slice",
       "ar": "شريحة",
       "firstPage": "lecture-03--notes",
-      "firstSection": "lecture 3 · slide 2",
-      "note": ""
+      "firstSection": "lecture 3 · slide 2"
     },
     {
       "en": "slicing",
       "ar": "تقطيع",
       "firstPage": "lecture-03--notes",
       "firstSection": "lecture 3 · slide 24",
-      "note": ""
+      "note": "pages wrote «اقتطاع»، «الاقتطاع»; replaced with this row's rendering"
     },
     {
       "en": "sorting",
@@ -2325,8 +2273,7 @@
       "en": "space efficiency",
       "ar": "كفاءة مكانية",
       "firstPage": "lecture-21--notes",
-      "firstSection": "lecture 21 · slide 3",
-      "note": ""
+      "firstSection": "lecture 21 · slide 3"
     },
     {
       "en": "space inefficient",
@@ -2338,15 +2285,13 @@
       "en": "specification",
       "ar": "مواصفة",
       "firstPage": "lecture-07--index",
-      "firstSection": "lecture 7 · overview",
-      "note": ""
+      "firstSection": "lecture 7 · overview"
     },
     {
       "en": "stack",
       "ar": "مكدّس",
       "firstPage": "lecture-19--exercises",
-      "firstSection": "lecture 19 · exercises",
-      "note": ""
+      "firstSection": "lecture 19 · exercises"
     },
     {
       "en": "stack frame",
@@ -2370,8 +2315,7 @@
       "en": "statement",
       "ar": "جملة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 31",
-      "note": ""
+      "firstSection": "lecture 1 · slide 31"
     },
     {
       "en": "static semantic error",
@@ -2383,15 +2327,13 @@
       "en": "static semantics",
       "ar": "دلالات ساكنة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 28",
-      "note": ""
+      "firstSection": "lecture 1 · slide 28"
     },
     {
       "en": "steganography",
       "ar": "إخفاء داخل الصور",
       "firstPage": "problem-sets--ps5",
-      "firstSection": "problem set 5",
-      "note": ""
+      "firstSection": "problem set 5"
     },
     {
       "en": "stored program computer",
@@ -2404,7 +2346,7 @@
       "ar": "سلسلة نصية",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 26",
-      "note": ""
+      "note": "pages wrote «النص»، «عناصر سلسلة نصية»; replaced with this row's rendering"
     },
     {
       "en": "string object",
@@ -2416,15 +2358,13 @@
       "en": "structure",
       "ar": "بنية",
       "firstPage": "lecture-17--notes",
-      "firstSection": "lecture 17 · slide 18",
-      "note": ""
+      "firstSection": "lecture 17 · slide 18"
     },
     {
       "en": "subclass",
       "ar": "صنف فرعي",
       "firstPage": "lecture-19--index",
-      "firstSection": "lecture 19 · overview",
-      "note": ""
+      "firstSection": "lecture 19 · overview"
     },
     {
       "en": "sublibrary",
@@ -2460,15 +2400,13 @@
       "en": "successive approximation",
       "ar": "تقريب متتالي",
       "firstPage": "lecture-02--notes",
-      "firstSection": "lecture 2 · slide 26",
-      "note": ""
+      "firstSection": "lecture 2 · slide 26"
     },
     {
       "en": "superclass",
       "ar": "صنف أعلى",
       "firstPage": "lecture-19--notes",
-      "firstSection": "lecture 19 · slide 18",
-      "note": ""
+      "firstSection": "lecture 19 · slide 18"
     },
     {
       "en": "swap",
@@ -2487,7 +2425,7 @@
       "ar": "صياغة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 27",
-      "note": ""
+      "note": "pages wrote «اصطلاح اللغة»، «قواعد الصياغة»; replaced with this row's rendering"
     },
     {
       "en": "syntax error",
@@ -2499,15 +2437,13 @@
       "en": "term",
       "ar": "حدّ",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 2",
-      "note": ""
+      "firstSection": "lecture 7 · slide 2"
     },
     {
       "en": "testing",
       "ar": "اختبار",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · slide 3",
-      "note": ""
+      "firstSection": "lecture 12 · slide 3"
     },
     {
       "en": "theta notation",
@@ -2531,28 +2467,27 @@
       "en": "time efficiency",
       "ar": "كفاءة زمنية",
       "firstPage": "lecture-21--notes",
-      "firstSection": "lecture 21 · slide 3",
-      "note": ""
+      "firstSection": "lecture 21 · slide 3"
     },
     {
       "en": "timing programs",
       "ar": "قياس زمن البرامج",
       "firstPage": "lecture-21--index",
-      "firstSection": "lecture 21 · overview"
+      "firstSection": "lecture 21 · overview",
+      "note": "pages wrote «توقيت البرامج»; replaced with this row's rendering"
     },
     {
       "en": "tradeoff",
       "ar": "مقايضة",
       "firstPage": "lecture-05--notes",
       "firstSection": "lecture 5 · slide 35",
-      "note": ""
+      "note": "pages wrote «مفاضلة»; replaced with this row's rendering"
     },
     {
       "en": "tree",
       "ar": "شجرة",
       "firstPage": "problem-sets--ps4",
-      "firstSection": "problem set 4",
-      "note": ""
+      "firstSection": "problem set 4"
     },
     {
       "en": "triangular number",
@@ -2570,8 +2505,7 @@
       "en": "truncation",
       "ar": "اقتطاع",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 38",
-      "note": ""
+      "firstSection": "lecture 1 · slide 38"
     },
     {
       "en": "truth value",
@@ -2584,14 +2518,14 @@
       "ar": "صف",
       "firstPage": "lecture-09--index",
       "firstSection": "lecture 9 · overview",
-      "note": ""
+      "note": "pages wrote «في صف»، «مجموعة»; replaced with this row's rendering"
     },
     {
       "en": "type",
       "ar": "نوع",
       "firstPage": "lecture-01--index",
       "firstSection": "lecture 1 · overview",
-      "note": ""
+      "note": "pages wrote «اسم الصنف هو النوع»; replaced with this row's rendering"
     },
     {
       "en": "type errors",
@@ -2621,27 +2555,27 @@
       "en": "upper bound",
       "ar": "حدّ أعلى",
       "firstPage": "lecture-22--notes",
-      "firstSection": "lecture 22 · slide 37"
+      "firstSection": "lecture 22 · slide 37",
+      "note": "pages wrote «حدا أعلى»; replaced with this row's rendering"
     },
     {
       "en": "value",
       "ar": "قيمة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 40",
-      "note": ""
+      "firstSection": "lecture 1 · slide 40"
     },
     {
       "en": "variable",
       "ar": "متغيّر",
       "firstPage": "lecture-01--index",
-      "firstSection": "lecture 1 · overview",
-      "note": ""
+      "firstSection": "lecture 1 · overview"
     },
     {
       "en": "variation",
       "ar": "تباين",
       "firstPage": "lecture-25--notes",
-      "firstSection": "lecture 25 · slide 66"
+      "firstSection": "lecture 25 · slide 66",
+      "note": "pages wrote «نرى؟ التفاوت»; replaced with this row's rendering"
     },
     {
       "en": "vector",
@@ -2701,7 +2635,8 @@
       "en": "worst case",
       "ar": "حالة أسوأ",
       "firstPage": "lecture-22--notes",
-      "firstSection": "lecture 22 · slide 42"
+      "firstSection": "lecture 22 · slide 42",
+      "note": "pages wrote «أسوأ حالة»; replaced with this row's rendering"
     },
     {
       "en": "worst case analysis",
