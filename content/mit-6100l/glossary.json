@@ -1371,7 +1371,7 @@
     },
     {
       "en": "boundary case",
-      "ar": "حالة حدّية",
+      "ar": "حالة الحد",
       "firstPage": "lecture-12--notes",
       "firstSection": "lecture 12 · slide 41"
     },
@@ -2436,7 +2436,7 @@
     },
     {
       "en": "edge case",
-      "ar": "حالة طرفية",
+      "ar": "حالة حدية",
       "firstPage": "recitations--rec6",
       "firstSection": "recitation 6",
       "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
@@ -3205,9 +3205,9 @@
       "firstSection": "problem set 4"
     },
     {
-      "en": "hierarchy",
-      "ar": "تسلسل هرمي",
-      "firstPage": "lecture-19--index",
+      "en": "hierarchy of frames",
+      "ar": "تسلسل الإطارات",
+      "firstPage": "lecture-12--notes",
       "firstSection": "lecture 19 · overview"
     },
     {
@@ -4968,12 +4968,6 @@
       "ar": "تعليمة بدائية",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 16"
-    },
-    {
-      "en": "primitive operation",
-      "ar": "عملية بدائية",
-      "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 17"
     },
     {
       "en": "primitive ops",
