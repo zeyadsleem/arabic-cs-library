@@ -32,7 +32,7 @@ it. So the rule is narrowed, once, for that class of course.
   Interfaces, Interfaces and other types, Type assertions, Type switch, Range,
   Length and capacity, Conversions, Constants, Method sets, Type identity,
   Assignability, Struct types, Arrays, Function values.
-- 184 headings stay Arabic-only: the speaker's framing ("لماذا كُتبت التحية
+- 184 headings stay Arabic-only (the count is check-headings' own, not an estimate): the speaker's framing ("لماذا كُتبت التحية
   بالصينية", "المنطق وراء كل اختيار", "الحذف، وسؤال «هل المفتاح موجود؟»") and the
   "المراجع" heading that closes every page.
 - Reason: `content-src/go-production/*.md` are YouTube transcript pages with no
