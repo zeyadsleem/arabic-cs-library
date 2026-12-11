@@ -1,0 +1,122 @@
+{
+  "course": "hono",
+  "source": "Hono documentation",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "bindings",
+      "ar": "ارتباطات",
+      "firstPage": "getting-started--cloudflare-workers",
+      "firstSection": "الارتباطات"
+    },
+    {
+      "en": "cache",
+      "ar": "تخزين مؤقت",
+      "firstPage": "getting-started--index",
+      "firstSection": "البرمجيات الوسيطة والمساعدات"
+    },
+    {
+      "en": "callback",
+      "ar": "دالة الاستدعاء",
+      "firstPage": "helpers--streaming",
+      "firstSection": "معالجة الأخطاء"
+    },
+    {
+      "en": "cookie",
+      "ar": "ملف تعريف الارتباط",
+      "firstPage": "middleware-builtin--language",
+      "firstSection": "الاستخدام الأساسي",
+      "note": "also كوكيز in the glossary rows of the source; the site uses ملف تعريف الارتباط"
+    },
+    {
+      "en": "dispatch",
+      "ar": "إرسال",
+      "firstPage": "getting-started--webassembly-wasi",
+      "firstSection": "5. تشغيل"
+    },
+    {
+      "en": "flag",
+      "ar": "علامة",
+      "firstPage": "helpers--css",
+      "firstSection": "الأمان",
+      "note": "plural علامات"
+    },
+    {
+      "en": "full-stack",
+      "ar": "كامل المكدس",
+      "firstPage": "getting-started--index",
+      "firstSection": "حالات الاستخدام"
+    },
+    {
+      "en": "header",
+      "ar": "ترويسة",
+      "firstPage": "getting-started--index",
+      "firstSection": "البرمجيات الوسيطة والمساعدات",
+      "note": "plural ترويسات"
+    },
+    {
+      "en": "hook",
+      "ar": "خطاف",
+      "firstPage": "helpers--ssg",
+      "firstSection": "الإضافات",
+      "note": "plural خطافات"
+    },
+    {
+      "en": "initializer",
+      "ar": "مُهيِّئ",
+      "firstPage": "guides--create-hono",
+      "firstSection": "تمرير الوسائط:"
+    },
+    {
+      "en": "method",
+      "ar": "طريقة",
+      "firstPage": "middleware-builtin--index",
+      "firstSection": "الاستخدام",
+      "note": "HTTP method"
+    },
+    {
+      "en": "middleware",
+      "ar": "برمجية وسيطة",
+      "firstPage": "getting-started--index",
+      "firstSection": "البرمجيات الوسيطة والمساعدات",
+      "note": "the term is البرمجية الوسيطة, plural البرمجيات الوسيطة; وسيط survives only inside a compound (وسيط الترويسات الآمنة)"
+    },
+    {
+      "en": "preset",
+      "ar": "إعداد مسبق",
+      "firstPage": "getting-started--index",
+      "firstSection": "الميزات"
+    },
+    {
+      "en": "router",
+      "ar": "موجّه",
+      "firstPage": "getting-started--index",
+      "firstSection": "الميزات",
+      "note": "written موجّه everywhere, never موجه"
+    },
+    {
+      "en": "serverless",
+      "ar": "بدون خادم",
+      "firstPage": "getting-started--index",
+      "firstSection": "من يستخدم Hono؟"
+    },
+    {
+      "en": "trailing slash",
+      "ar": "شرطة مائلة زائدة",
+      "firstPage": "middleware-builtin--trailing-slash",
+      "firstSection": "وسيط الشرطة المائلة الزائدة"
+    },
+    {
+      "en": "typed",
+      "ar": "مُنمَّط",
+      "firstPage": "middleware-third-party--index",
+      "firstSection": "الأدوات المساعدة"
+    },
+    {
+      "en": "validator",
+      "ar": "مدقق",
+      "firstPage": "getting-started--index",
+      "firstSection": "تجربة المطوّر"
+    }
+  ]
+}
