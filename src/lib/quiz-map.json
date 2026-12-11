@@ -2724,6 +2724,8 @@
     "/book/dive-into-systems/c0-introduction/index/": "quizzes/dive-into-systems-c0-introduction--index.json",
     "/book/dive-into-systems/c10-asm-takeaways/index/": "quizzes/dive-into-systems-c10-asm-takeaways--index.json",
     "/book/dive-into-systems/c6-asm-intro/index/": "quizzes/dive-into-systems-c6-asm-intro--index.json",
-    "/book/kinney/react-typescript/componenttype-hocs-render-props/": "quizzes/kinney-react-typescript--componenttype-hocs-render-props.json"
+    "/book/kinney/react-typescript/componenttype-hocs-render-props/": "quizzes/kinney-react-typescript--componenttype-hocs-render-props.json",
+    "/book/dive-into-systems/c1-intro/index/": "quizzes/dive-into-systems-c1-intro--index.json",
+    "/book/dive-into-systems/c3-debug/index/": "quizzes/dive-into-systems-c3-debug--index.json"
   }
 }
