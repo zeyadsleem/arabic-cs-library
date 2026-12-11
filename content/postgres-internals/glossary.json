@@ -143,7 +143,7 @@
     },
     {
       "en": "buffer pool",
-      "ar": "مجمع المخازن المؤقتة",
+      "ar": "مجمّع المخازن المؤقتة",
       "firstPage": "pgsql08--index",
       "firstSection": "8.1.1. Buffer Manager Structure"
     },
@@ -947,7 +947,7 @@
     },
     {
       "en": "shared buffer pool",
-      "ar": "مجمع المخازن المؤقتة المشتركة",
+      "ar": "مجمّع المخازن المؤقتة المشتركة",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1.3. Background Processes"
     },
