@@ -6,7 +6,7 @@ lang: ar
 title: "Finger Exercises, dictionaries (المحاضرة 14: تمارين الأصابع وحلولها — القواميس)"
 ---
 
-# Finger Exercises Lecture 14 (المحاضرة 14: تمارين الأصابع وحلولها — المعاجم (Dictionaries))
+# Finger Exercises Lecture 14 (المحاضرة 14: تمارين الأصابع وحلولها — القواميس (Dictionaries))
 
 المصدر: آنا بيل (Ana Bell)، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام بايثون**، خريف 2022 (Fall 2022). هذه ترجمة وتكييف عربيان غير رسميان بموجب [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)، ولا تعنيان اعتماد MIT أو تأييده. [شروط الاستخدام والإسناد](https://ocw.mit.edu/terms/).
 
