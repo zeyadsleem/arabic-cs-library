@@ -500,7 +500,7 @@ print(L)
 
 ## Slide 35: **combining lists** (الشريحة 35: دمج القوائم)
 
-- الـ **concatenation (الضم)** عبر المشغّل `+` ينشئ قائمة جديدة **with copies (بنسخ)**.
+- الـ **concatenation (الضم)** عبر العامل `+` ينشئ قائمة جديدة **with copies (بنسخ)**.
 - لتغيير القائمة استعمل `L.extend(some_list)` (نسخة من `some_list`).
 
 ```python

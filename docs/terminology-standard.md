@@ -399,8 +399,8 @@ What the rows look like, as a reader sees them:
 | --- | --- | --- |
 | computational process | العمليّة الحسابيّة | chapter 1, introduction |
 | primitive expressions | التعابير الأوّليّة | 1.1 |
-| operator | المشغّل | 1.1.1 |
-| operands | العوامل | 1.1.1 |
+| operator | العامل | 1.1.1 |
+| operands | المعامَل | 1.1.1 |
 | arguments | المعطيات | 1.1.1 |
 | predicate | المسند | 1.1.6 |
 
@@ -410,6 +410,21 @@ Rules for the rows:
 - The Arabic column carries the spelling the page uses after the pass, so the glossary and the pages never disagree.
 - The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
 - The glossary carries the book's own phrases, not a cleaned-up textbook vocabulary. A phrase the source uses is a row even when it reads oddly; clean textbook terms go alongside, not instead.
+
+**Settled: operator is العامل, plural العوامل.** Not المشغّل, and not المعامل. The
+pages had three renderings of it (العوامل in about thirty sites, المشغّل in two
+page glosses and the glossary row, and العاملات once, a broken plural), and the
+plural the pages already used is the one that won. The argument that settled it is
+the collision, not a preference: on this course معاملات carries operands, in
+"unsupported operand types (أنواع معاملات غير مدعومة)", and a course that teaches
+both cannot call them the same word. So operands are المعاملات and operators are
+العوامل, and a pass that moves either one has to look at what the other is doing on
+the same page.
+
+The residual ambiguity is accepted knowingly: parameter and operand both read
+معامل. An operand only appears in a sentence that also names its operator, so the
+reader is never left to guess which one is meant. Do not "fix" that by moving
+either term.
 
 ## Build rules that fail silently
 

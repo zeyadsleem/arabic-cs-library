@@ -1020,7 +1020,7 @@
     },
     {
       "en": "assignment operator",
-      "ar": "معامل الإسناد",
+      "ar": "عامل الإسناد",
       "firstPage": "lecture-01--transcript",
       "firstSection": "lecture 01 · transcript"
     },
@@ -1440,7 +1440,7 @@
     },
     {
       "en": "built-in operator",
-      "ar": "معاملا مدمجا",
+      "ar": "عاملان مدمجان",
       "firstPage": "lecture-16--transcript",
       "firstSection": "lecture 16 · transcript"
     },
@@ -2394,7 +2394,7 @@
     },
     {
       "en": "dot operator",
-      "ar": "معامل النقطة",
+      "ar": "عامل النقطة",
       "firstPage": "lecture-17--transcript",
       "firstSection": "lecture 17 · transcript"
     },
@@ -4661,7 +4661,7 @@
     },
     {
       "en": "operator",
-      "ar": "مشغّل",
+      "ar": "العامل",
       "firstPage": "lecture-02--transcript",
       "firstSection": "lecture 02 · transcript",
       "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
@@ -5939,7 +5939,7 @@
     },
     {
       "en": "star operator",
-      "ar": "معامل النجمة",
+      "ar": "عامل النجمة",
       "firstPage": "lecture-15--transcript",
       "firstSection": "lecture 15 · transcript"
     },
