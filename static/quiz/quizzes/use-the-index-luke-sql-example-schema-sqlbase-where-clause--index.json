@@ -18,6 +18,54 @@
         "3"
       ],
       "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
+    },
+    {
+      "id": "sqlbase-key-limit",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا اقتُصر طول أعمدة الاسم على 200 محرف في سكربت SQLBase؟",
+      "options": [
+        "لتقليل حجم جدول employees",
+        "للبقاء تحت حدّ طول المفتاح في SQLBase",
+        "لأنّ الأسماء المولَّدة قصيرة أصلاً",
+        "لأنّ فهرس الدوال يحدّ طول العمود"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«نستخدم 200 محرف لنكون في الجانب الآمن فيما يخص حد SQLBase لطول المفتاح»"
+    },
+    {
+      "id": "sqlbase-pk-rebuild",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يُعاد إنشاء المفتاح الأساسي بترتيب أعمدة جديد في SQLBase؟",
+      "options": [
+        "بحذف الجدول وإعادة إنشائه من جديد",
+        "بإسقاط المفتاح وإنشاء فهرس فريد ثم ربط المفتاح به",
+        "بإنشاء فهرس فريد وترك المفتاح القديم كما هو",
+        "بتعديل ترتيب الأعمدة في الجدول مباشرة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«CREATE UNIQUE INDEX employees_pk ON employees (subsidiary_id, employee_id);»"
+    },
+    {
+      "id": "sqlbase-function-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُنشأ فهرس قائم على الدوال في SQLBase؟",
+      "options": [
+        "بعمود مولَّد يحمل الاسم كبيراً",
+        "بفهرس على العمود last_name وحده",
+        "بفهرس على التعبير @upper(last_name)",
+        "بترتيب محرّفي حسّاس لحالة الأحرف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«CREATE INDEX emp_name_up ON employees (@upper(last_name));»"
     }
   ]
 }

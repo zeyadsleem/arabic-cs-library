@@ -18,6 +18,38 @@
         "3"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `CREATE` و`INSERT` لتشغيل أمثلة «[معامل الربط](/book/use-the-index-luke/sql-join/index)» في قاعدة بيانات PostgreSQL.»"
+    },
+    {
+      "id": "pg-vacuum-analyze",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُنفَّذ VACUUM ANALYZE بعد الإدراج في سكربت PostgreSQL؟",
+      "options": [
+        "لإعادة بناء الفهارس بعد الإدراج",
+        "لتنظيف الجدول وجمع إحصاءات المُحسِّن",
+        "لتحرير مساحة القرص من الجدول",
+        "لعنقدة الجدول وفق الفهرس الجديد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ينظّف الأمر الجدول ويحدّث الإحصاءات التي يقدّر بها المُحسِّن عدد الصفوف: «VACUUM ANALYZE sales;»"
+    },
+    {
+      "id": "pg-sunday",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُستثنى يوم الأحد من المبيعات في سكربت PostgreSQL؟",
+      "options": [
+        "بمقارنة TO_DATE بتاريخ 2012-01-01 مباشرة",
+        "بمقارنة EXTRACT(DOW) بالقيمة 1 في الشرط",
+        "بشرط DAYOFWEEK NOT IN (1,7) في السكربت",
+        "بمقارنة TO_CHAR(sale_date,'D') بالقيمة 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«WHERE TO_CHAR(sale_date, 'D') <> '1';»"
     }
   ]
 }

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_stack_and_queue/exercises",
+  "title": "Exercises (تمارين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_stack_and_queue/exercises//stack-removal-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بعد إضافة A ثم B إلى مكدس، ثم إزالة عنصر وإضافة C، ما ترتيب الإزالة الكامل؟",
+      "options": [
+        "A ثم B ثم C، لأن الأقدم يُزال أولاً",
+        "B ثم C ثم A، لأن الأحدث يُزال أولاً",
+        "B ثم A ثم C، لأن C تُضاف بعد الإزالة",
+        "C ثم B ثم A، لأن المكدس يفرغ من قمته"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المكدس آخر ما يدخل يخرج أولاً، فيُزال B أولاً ثم C بعد إضافتها ثم A: «ترتيب الإزالة من المكدس S هو B, C, A»."
+    },
+    {
+      "id": "/book/hello-algo/chapter_stack_and_queue/exercises//circular-insert-index",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "طابور دائري طوله 5 وفيه front = 3 وsize = 2؛ عند إدخال C، عند أي فهرس يُخزَّن؟",
+      "options": [
+        "عند الفهرس 0، لأن (3 + 2) % 5 = 0",
+        "عند الفهرس 5، لأن المؤخرة تتجاوز النهاية",
+        "عند الفهرس 1، لأن المقدمة تتحرك أولاً",
+        "عند الفهرس 4، بعد آخر عنصر مباشرةً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المؤخرة موضع واحد بعد آخر عنصر، وباقي القسمة يلفّ الفهرس من 5 إلى 0 فلا يخرج عن حدود المصفوفة."
+    },
+    {
+      "id": "/book/hello-algo/chapter_stack_and_queue/exercises//no-shifting",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا تحتاج عملية الإخراج من الطابور الدائري إلى إزاحة العناصر؟",
+      "options": [
+        "لأن المصفوفة تُرتَّب تلقائياً بعد كل إخراج",
+        "لأن الإخراج يحذف العنصر من نهاية المصفوفة",
+        "لأن تغيير front وsize يكفي لتحديد المقدمة",
+        "لأن العناصر تُخزَّن في قائمة مترابطة داخلية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الترتيب المنطقي يقرأه مؤشرا front وsize، فالإخراج يقدّم المقدمة خطوةً: «فلا حاجة إلى إزاحة بقية العناصر إلى الأمام»."
+    },
+    {
+      "id": "/book/hello-algo/chapter_stack_and_queue/exercises//deque-necessary-ops",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي عمليتين في التمرين لا يستطيع طابور يضيف في المؤخرة ويزيل من المقدمة تنفيذهما؟",
+      "options": [
+        "pop_first() وحدها دون غيرها",
+        "push_last(A) وpush_last(B) معاً",
+        "push_first(C) وpop_last() معاً",
+        "push_last(D) وpop_first() معاً"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الأولى تحتاج إضافة في المقدمة والثانية إزالة من المؤخرة، وكلتاهما خارج ما يدعمه الطابور: «push_first(C)، تتطلب الإضافة في المقدمة»."
+    }
+  ]
+}

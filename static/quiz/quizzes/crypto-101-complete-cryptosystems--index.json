@@ -1,0 +1,39 @@
+{
+  "id": "crypto-101/complete-cryptosystems/index",
+  "title": "أنظمة تشفير متكاملة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/crypto-101/complete-cryptosystems/index//assembling-blocks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله هذا القسم باللبنات الأساسية؟",
+      "options": [
+        "يجمعها في ثلاثة أنظمة عملية",
+        "يقارنها بأنظمة لا تستخدمها",
+        "يستبدلها بخوارزميات أحدث منها",
+        "يشرحها مرة أخرى بترتيب معكوس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "القسم ينتقل من اللبنة المفردة إلى النظام: «نجمعها معًا في ثلاثة أنظمة تشفير متكاملة»."
+    },
+    {
+      "id": "/book/crypto-101/complete-cryptosystems/index//named-systems",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نظام مما يلي تذكره الصفحة ضمن الأنظمة الثلاثة؟",
+      "options": [
+        "معيار S/MIME للبريد",
+        "الرسائل التي لا تُخزَّن",
+        "بروتوكول IPsec لأمن الشبكات",
+        "بروتوكول SSH للخوادم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الأنظمة المذكورة هي SSL وTLS وOpenPGP وGPG والرسائل التي لا تُخزَّن، ولا يُذكر غيرها."
+    }
+  ]
+}

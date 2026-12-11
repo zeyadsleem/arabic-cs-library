@@ -18,6 +18,38 @@
         "0"
       ],
       "explanation": "«جاهزة للتشغيل وقد اختُبرت على PostgreSQL 9.» و«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
+    },
+    {
+      "id": "pg-immutable",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يفشل إنشاء فهرس على get_age(date_of_birth) في PostgreSQL؟",
+      "options": [
+        "لأنّ الدالة غير مُعلَنة IMMUTABLE",
+        "لأنّ العمود يحتوي قيماً فارغة",
+        "لأنّ المفتاح يتجاوز حدّ الطول",
+        "لأنّ الدالة تعيد نوعاً رقمياً للعمر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«functions in index expression must be marked IMMUTABLE»"
+    },
+    {
+      "id": "partial-index-match",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الشرط الذي يجعل الفهرس الجزئي messages_only_todo صالحاً للاستعلام؟",
+      "options": [
+        "أن يكون عمود receiver فريداً في الجدول",
+        "أن يُنشأ الفهرس بعد تحليل الجدول مرة",
+        "أن يطابق شرط الاستعلام شرط الفهرس نفسه",
+        "أن يكون الجدول صغيراً بما يكفي للفهرس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«CREATE INDEX messages_only_todo ON messages (receiver) WHERE processed = 'N';»"
     }
   ]
 }

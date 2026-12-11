@@ -18,6 +18,38 @@
         "1"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات Oracle 11gR2.»"
+    },
+    {
+      "id": "nls-weekday",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا تُقارَن نتيجة TO_CHAR(sale_date,'D') بنتيجة TO_CHAR لتاريخ 1 يناير 2012؟",
+      "options": [
+        "لأنّ 1 يناير 2012 أوّل يوم في الجدول",
+        "لتفادي أثر إعدادات NLS_TERRITORY على يوم الأسبوع",
+        "لأنّ TO_CHAR لا يعمل على العمود مباشرة",
+        "لتحويل التاريخ إلى صيغة نصية قابلة للفهرسة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«واستخدام TO_CHAR على الطرفين يلغي ذلك الأثر»"
+    },
+    {
+      "id": "gather-stats-after-insert",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُجمع إحصاءات الجدول بعد الإدراج في السكربت؟",
+      "options": [
+        "لأنّ الإدراج يعطّل الفهارس مؤقتاً",
+        "ليعرف المُحسِّن محتوى الجدول وحجمه",
+        "لإعادة بناء الفهرس بعد الإدراج",
+        "لتصحيح توزيع الفروع بين 1 و29"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«DBMS_STATS.GATHER_TABLE_STATS(null, 'SALES', METHOD_OPT=>'for all indexed columns', CASCADE => true)»"
     }
   ]
 }

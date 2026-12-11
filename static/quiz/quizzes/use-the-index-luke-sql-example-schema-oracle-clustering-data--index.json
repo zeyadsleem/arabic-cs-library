@@ -18,6 +18,38 @@
         "2"
       ],
       "explanation": "«ينشئ ما يلي جدول مبيعات ثانياً كجدول منظَّم بالفهرس. ويُنشأ فهرس ثانوي على `SALE_DATE`.»"
+    },
+    {
+      "id": "iot-syntax",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُنشأ sales_iot كجدول منظَّم بالفهرس في Oracle؟",
+      "options": [
+        "بإنشاء فهرس فريد على sale_id",
+        "ببند ORGANIZATION INDEX في تعريف الجدول",
+        "بتحويل الجدول بعد الإدراج بأمر ALTER",
+        "ببند CLUSTER على المفتاح الأساسي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ORGANIZATION INDEX»"
+    },
+    {
+      "id": "random-seed",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُستدعى DBMS_RANDOM.SEED(0) قبل الإدراج؟",
+      "options": [
+        "لتسريع الإدراج في الجدول المنظَّم بالفهرس",
+        "ليتكرّر توليد القيم العشوائية بالأرقام نفسها",
+        "لمنع تكرار المفاتيح الأساسية أثناء الإدراج",
+        "لأنّ Oracle يرفض الإدراج دون بذرة صريحة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«EXEC DBMS_RANDOM.SEED(0);» تثبّت البذرة فتتكرّر القيم العشوائية نفسها في كل تشغيل."
     }
   ]
 }

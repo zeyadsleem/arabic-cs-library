@@ -18,6 +18,38 @@
         "1"
       ],
       "explanation": "«ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات المعاملات.»"
+    },
+    {
+      "id": "rand-helper",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُنشأ العرض rand_helper في سكربت SQL Server؟",
+      "options": [
+        "لأنّ العرض يخزّن البذرة الثابتة",
+        "لأنّ الدالة تحتاج جدولاً مؤقتاً",
+        "لأنّ RAND لا يمكن استخدامه داخل دالة",
+        "لتسريع توليد الأرقام العشوائية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ويلزم عرض RAND_HELPER لتجاوز استخدام RAND() داخل دالة.»"
+    },
+    {
+      "id": "unique-constraint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيد الوحيد المفروض على جدول scale_data في سكربت SQL Server؟",
+      "options": [
+        "قيد مفتاح أجنبي على id2",
+        "مفتاح أساسي على العمود section",
+        "فهرس عنقودي على العمود id1",
+        "قيد تفرّد على section وid1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«UNIQUE (section, id1)»"
     }
   ]
 }

@@ -18,6 +18,38 @@
         "3"
       ],
       "explanation": "«لا يُظهر استعلام Top-N المفهرس عملية» `filesort` في عمود Extras."
+    },
+    {
+      "id": "topn-no-filesort",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا تظهر عملية filesort في استعلام Top-N المفهرس؟",
+      "options": [
+        "لأنّ الفهرس يوفّر الترتيب المطلوب مسبقاً",
+        "لأنّ LIMIT 10 يلغي الحاجة إلى الفرز",
+        "لأنّ sale_date مفتاح أساسي في الجدول",
+        "لأنّ MySQL يفرز في الذاكرة دائماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يقرأ الاستعلام الفهرس بترتيبه فيحصل على الصفوف العشرة الأولى دون فرز: «لا يُظهر استعلام Top-N المفهرس عملية»"
+    },
+    {
+      "id": "topn-reads-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينفّذ MySQL استعلام Top-N المفهرس؟",
+      "options": [
+        "يبني فهرساً مؤقتاً للترتيب",
+        "يفرز الجدول كاملاً ثم يأخذ عشرة صفوف",
+        "يقرأ الجدول من آخر كتلة إلى أولها",
+        "يقرأ الفهرس بترتيبه ويأخذ عشرة صفوف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«SELECT * FROM sales ORDER BY sale_date DESC LIMIT 10»"
     }
   ]
 }
