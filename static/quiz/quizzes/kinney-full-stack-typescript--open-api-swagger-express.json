@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
       "options": [
-        "ملف YAML",
-        "عميل fetch",
+        "ملف YAML للمواصفة الكاملة في المستودع",
+        "عميل fetch جاهز",
         "أنواع TypeScript المقابلة لمخططات OpenAPI",
-        "اختبارات"
+        "اختبارات تلقائية"
       ],
       "answer": [
         "2"

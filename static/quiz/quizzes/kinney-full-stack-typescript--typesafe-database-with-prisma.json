@@ -9,7 +9,7 @@
       "difficulty": 2,
       "prompt": "ماذا ينشئ أمر Prisma التمهيدي؟",
       "options": [
-        "قاعدة بيانات SQLite",
+        "قاعدة بيانات SQLite جاهزة",
         "مجلد `prisma/` فيه `schema.prisma`",
         "ملف `.env`",
         "مجلد `migrations/`"
@@ -26,9 +26,9 @@
       "prompt": "ماذا استُبدل بـ`PrismaClient`؟",
       "options": [
         "`TaskClient` المخصّص ونوع `Database` من SQLite",
-        "`express`",
-        "`zod`",
-        "`trpc`"
+        "`express` في الخادم كاملًا بلا أي استثناء يُذكر",
+        "`zod` في التحقّق",
+        "`trpc` في المسارات"
       ],
       "answer": [
         "0"

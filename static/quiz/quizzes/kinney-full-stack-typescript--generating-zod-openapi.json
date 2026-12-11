@@ -25,7 +25,7 @@
       "difficulty": 2,
       "prompt": "ما الأمر الذي يشغّل التوليد؟",
       "options": [
-        "`npx openapi-typescript`",
+        "`npx openapi-typescript --output`",
         "`npx tsc --build`",
         "`npx orval --config orval.config.cjs`",
         "`npx prisma generate`"
