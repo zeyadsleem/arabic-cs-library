@@ -5,17 +5,17 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-mod
 ---
 ## Key Terms (المصطلحات الأساسية)
 
-- **النموذج الهرمي (hierarchical model):** يمثّل البيانات بوصفها بنية شجرية هرمية
+- **hierarchical model (النموذج الهرمي)**: يمثّل البيانات بوصفها بنية شجرية هرمية
 
-- **النسخة (instance):** سجل داخل جدول
+- **instance (النسخة)**: سجل داخل جدول
 
-- **نموذج الشبكة (network model):** يمثّل البيانات بوصفها أنواعًا من السجلات
+- **network model (نموذج الشبكة)**: يمثّل البيانات بوصفها أنواعًا من السجلات
 
-- **العلاقة (relation):** مصطلح آخر للجدول
+- **relation (العلاقة)**: مصطلح آخر للجدول
 
-- **النموذج العلائقي (relational model):** يمثّل البيانات بوصفها علاقات أو جداول
+- **relational model (النموذج العلائقي)**: يمثّل البيانات بوصفها علاقات أو جداول
 
-- **نوع المجموعة (set type):** نوع محدود من علاقة واحد إلى متعدد
+- **set type (نوع المجموعة)**: نوع محدود من علاقة واحد إلى متعدد
 
 
 ## High-level Conceptual Data Models (نماذج البيانات المفاهيمية عالية المستوى)
@@ -61,7 +61,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-mod
 - ما هو الكيان (entity)؟ وما الخاصية (attribute)؟ وما العلاقة (relationship)؟
 - اذكر النماذج المنطقية المعتمدة على السجلات الشائعة وصفها بإيجاز.
 
-## Attribution (نسب العمل)
+## Attribution (الإسناد)
 
 هذا الفصل من كتاب Database Design هو نسخة مشتقة من [Database System Concepts](http://cnx.org/contents/b57b8760-6898-469d-a0f7-06e0537f6817@1) من تأليف Nguyen Kim Anh، بترخيص [Creative Commons Attribution License 3.0 license](http://creativecommons.org/licenses/by/3.0/)
 

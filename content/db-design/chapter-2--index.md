@@ -5,13 +5,13 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 ---
 ## Key Terms (المصطلحات الأساسية)
 
-- **عناصر البيانات (data elements):** حقائق تمثّل معلومات من العالم الحقيقي
+- **data elements (عناصر البيانات)**: حقائق تمثّل معلومات من العالم الحقيقي
 
-- **قاعدة البيانات (database):** مجموعة مشتركة من البيانات المترابطة تُستخدم لدعم أنشطة مؤسسة معيّنة
+- **database (قاعدة البيانات)**: مجموعة مشتركة من البيانات المترابطة تُستخدم لدعم أنشطة مؤسسة معيّنة
 
-- **نظام إدارة قواعد البيانات (database management system (DBMS)):** مجموعة برامج تتيح للمستخدمين إنشاء قواعد البيانات وصيانتها والتحكم في كل وسائل الوصول إليها
+- **database management system (نظام إدارة قواعد البيانات، DBMS)**: مجموعة برامج تتيح للمستخدمين إنشاء قواعد البيانات وصيانتها والتحكم في كل وسائل الوصول إليها
 
-- **الجدول (table):** تركيب من الحقول
+- **table (الجدول)**: تركيب من الحقول
 
 
 ## What Is a Database? (ما هي قاعدة البيانات؟)
@@ -63,7 +63,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 - ما هي خصائص نظام إدارة قواعد البيانات (DBMS)؟
 - قدّم ثلاثة أمثلة على قاعدة بيانات من العالم الحقيقي (مثل: تحتوي المكتبة على قاعدة بيانات من الكتب).
 
-## Attribution (نسب العمل)
+## Attribution (الإسناد)
 
 هذا الفصل من كتاب Database Design (بما في ذلك الصور، ما لم يُنص على خلاف ذلك) هو نسخة مشتقة من [Database System Concepts](http://cnx.org/contents/b57b8760-6898-469d-a0f7-06e0537f6817@1) من تأليف Nguyen Kim Anh، بترخيص [Creative Commons Attribution License 3.0 license](http://creativecommons.org/licenses/by/3.0/)
 

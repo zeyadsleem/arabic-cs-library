@@ -99,6 +99,6 @@ Assignment (StudentID, CourseCode, AssignmentNo, Grade)
 
 ![علاقة التسجيل إلى الواجب](/images/db-design/appendix-a-5-Ch_14_Enrollment_to_Assignment_300x118.webp)
 
-## Attribution (نسبة العمل)
+## Attribution (الإسناد)
 
 هذا العمل تكييف (adaptation) وليس اشتقاقًا (derivation)، لأن المؤلف كتب نصفه. المصدر: [http://openlearn.open.ac.uk/mod/oucontent/view.php?id=397581&section=8.2](http://openlearn.open.ac.uk/mod/oucontent/view.php?id=397581&section=8.2)
