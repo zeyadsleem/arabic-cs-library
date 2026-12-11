@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql10/index",
+  "title": "Base Backup and Point-In-Time Recovery (النسخ الاحتياطي الأساسي والاستعادة الزمنية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql10/index//backup-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوات الثلاث لأخذ نسخة احتياطية أساسية؟",
+      "options": [
+        "pg_backup_start ثم لقطة للعنقود ثم pg_backup_stop",
+        "إيقاف الخادم ثم نسخ الدليل ثم إعادة تشغيله",
+        "pg_dump ثم pg_restore ثم pg_verifybackup",
+        "نقطة تفتيش ثم حذف سجلات WAL ثم pg_basebackup"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "بدء ولقطة وإيقاف: «إصدار الأمر pg_backup_start (في الإصدار 14 أو أقدم، pg_start_backup)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql10/index//no-table-locks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يقفل النسخ الاحتياطي الأساسي الجداول؟",
+      "options": [
+        "نعم، يقفل كل الجداول حتى نهاية النسخ",
+        "لا، فيواصل المستخدمون استعلاماتهم دون انقطاع",
+        "نعم، لكن على مستوى الصفوف فقط",
+        "لا، لكنه يوقف الخادم عن قبول اتصالات جديدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بلا أقفال: «لا يتطلب هذا الإجراء أي أقفال على الجداول، لذا يواصل المستخدمون إصدار الاستعلامات دون انقطاع»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql10/index//start-checkpoint",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا ينفّذ pg_backup_start نقطة تفتيش؟",
+      "options": [
+        "لتحرير مساحة في مجمّع المخزن المؤقت",
+        "لحذف سجلات XLOG القديمة قبل النسخ",
+        "لإنشاء نقطة إعادة تنفيذ صريحة في بداية النسخ",
+        "لإيقاف المعاملات المفتوحة مؤقتًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "نقطة إعادة تنفيذ: «لذلك ينفّذ pg_backup_start نقطة تفتيش لإنشاء نقطة إعادة تنفيذ صراحةً في بداية النسخ الاحتياطي»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql10/index//backup-label",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحويه ملف backup_label؟",
+      "options": [
+        "نسخة كاملة من كتالوجات النظام",
+        "قائمة بكل ملفات WAL التي كُتبت بعد النسخ",
+        "أسماء الجداول التي تغيّرت أثناء النسخ",
+        "معلومات النسخة الاحتياطية ومنها موضع نقطة التفتيش"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "معلومات النسخة: «يحتوي هذا الملف، الموجود في المستوى الأعلى من الدليل الأساسي، على معلومات أساسية عن النسخة الاحتياطية، بما فيها موضع نقطة التفتيش»"
+    }
+  ]
+}
