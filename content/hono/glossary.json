@@ -1,0 +1,52 @@
+{
+  "course": "hono",
+  "source": "Hono documentation (hono.dev)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "adapter",
+      "ar": "المُكيّف",
+      "firstPage": "getting-started--basic"
+    },
+    {
+      "en": "base path",
+      "ar": "المسار الأساسي",
+      "firstPage": "api--routing"
+    },
+    {
+      "en": "bindings",
+      "ar": "الارتباطات",
+      "firstPage": "getting-started--cloudflare-pages"
+    },
+    {
+      "en": "callback",
+      "ar": "الاستدعاء",
+      "firstPage": "getting-started--lambda-edge"
+    },
+    {
+      "en": "client",
+      "ar": "العميل",
+      "firstPage": "concepts--stacks"
+    },
+    {
+      "en": "context",
+      "ar": "السياق",
+      "firstPage": "guides--jsx"
+    },
+    {
+      "en": "middleware",
+      "ar": "البرمجيات الوسيطة",
+      "firstPage": "helpers--ssg"
+    },
+    {
+      "en": "testing",
+      "ar": "الاختبار",
+      "firstPage": "getting-started--bun"
+    },
+    {
+      "en": "web standards",
+      "ar": "معايير الويب",
+      "firstPage": "getting-started--index"
+    }
+  ]
+}

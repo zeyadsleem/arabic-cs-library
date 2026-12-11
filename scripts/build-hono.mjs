@@ -20,6 +20,7 @@ const outputDir = path.join(root, 'content', 'hono');
 const structurePath = path.join(root, 'content', 'hono-structure.json');
 const catalogPath = path.join(sourceDir, 'hono.json');
 const translationsPath = path.join(sourceDir, 'hono-translations.json');
+const glossarySourcePath = path.join(root, 'content-src', 'hono-glossary.json');
 
 const FENCE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 /** VitePress container markers (`::: code-group`, `::: info`, closing `:::`). The
@@ -147,6 +148,37 @@ const run = () => {
 
   fs.writeFileSync(structurePath, `${JSON.stringify({ chapters: structure }, null, 2)}\n`);
   console.log(`hono: ${pages.length} pages built (${arabic} Arabic, ${pages.length - arabic} still English), ${tally.done}/${tally.total} text nodes translated`);
+  writeGlossary();
+};
+
+/** Write `content/hono/glossary.json` from the authored source, when there is one.
+ *
+ * `content/hono/` is wiped on every run, so the pairs cannot live there, and
+ * `scripts/build-content.mjs` reads `content/<course>/glossary.json` to build
+ * `src/lib/generated/glossaries.json`. The authored pairs therefore live in
+ * `content-src/hono-glossary.json`, in the same shape the other courses use.
+ * No source file means no glossary file, and nothing else changes.
+ */
+const writeGlossary = () => {
+  if (!fs.existsSync(glossarySourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      ...(term.note ? { note: term.note } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: 'hono',
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDir, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`hono: ${terms.length} glossary terms`);
 };
 
 run();
