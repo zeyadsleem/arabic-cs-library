@@ -1,4 +1,101 @@
 {
+  "ahastack": {
+    "course": "ahastack",
+    "source": "The AHA stack (ahastack.dev)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "application",
+        "ar": "تطبيق",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "browser",
+        "ar": "متصفّح",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "client",
+        "ar": "عميل",
+        "firstPage": "overview--index",
+        "firstSection": "Who is it for?"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "overview--index",
+        "firstSection": "Who is it for?"
+      },
+      {
+        "en": "data",
+        "ar": "بيانات",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "framework",
+        "ar": "إطار",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "hypermedia",
+        "ar": "وسائط تشعبية",
+        "firstPage": "faq-mobile--index",
+        "firstSection": ""
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "overview--index",
+        "firstSection": "Who is it for?"
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "overview--index",
+        "firstSection": ""
+      },
+      {
+        "en": "page",
+        "ar": "صفحة",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "request",
+        "ar": "طلب",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "response",
+        "ar": "استجابة",
+        "firstPage": "conclusion--index",
+        "firstSection": ""
+      },
+      {
+        "en": "server",
+        "ar": "خادم",
+        "firstPage": "overview--index",
+        "firstSection": "Who is it for?"
+      },
+      {
+        "en": "user",
+        "ar": "مستخدم",
+        "firstPage": "overview--index",
+        "firstSection": "What is it?"
+      },
+      {
+        "en": "value",
+        "ar": "قيمة",
+        "firstPage": "example-first--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "algorithms-unplugged": {
     "course": "algorithms-unplugged",
     "source": "Algorithms Unplugged",
@@ -10644,6 +10741,193 @@
       }
     ]
   },
+  "cryptopals": {
+    "course": "cryptopals",
+    "source": "The Cryptopals Crypto Challenges",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "AD",
+        "ar": "بيانات مرافقة",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
+        "en": "AEAD",
+        "ar": "تشفير مصادق ببيانات مرافقة",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
+        "en": "birational equivalence",
+        "ar": "تكافؤ ثنائي نسبي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "bits",
+        "ar": "بتات",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "block cipher",
+        "ar": "شيفرة كتل",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "bytes",
+        "ar": "بايتات",
+        "firstPage": "set-1--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cipher",
+        "ar": "شيفرة",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "ciphertext",
+        "ar": "نص مشفر",
+        "firstPage": "set-1--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "compression oracle",
+        "ar": "أوراكل ضغط",
+        "firstPage": "set-7--index",
+        "firstSection": ""
+      },
+      {
+        "en": "CRT",
+        "ar": "نظرية الباقي الصيني",
+        "firstPage": "set-5--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "set-1--index",
+        "firstSection": ""
+      },
+      {
+        "en": "elliptic curve cryptography",
+        "ar": "تشفير المنحنيات الإليلجية",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
+        "en": "frequency",
+        "ar": "تكرار المحارف",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "hash",
+        "ar": "تجزئة",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "isomorphism",
+        "ar": "تماثل بنيوي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "IV",
+        "ar": "متجه تهيئة",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "keystream",
+        "ar": "تيار مفاتيح",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "lattice",
+        "ar": "شبيكة",
+        "firstPage": "set-8--index",
+        "firstSection": "62"
+      },
+      {
+        "en": "MAC",
+        "ar": "رمز مصادقة",
+        "firstPage": "set-4--index",
+        "firstSection": ""
+      },
+      {
+        "en": "metacharacters",
+        "ar": "محارف وصفية",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "MITM",
+        "ar": "هجوم الوسيط",
+        "firstPage": "set-5--index",
+        "firstSection": ""
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "plaintext",
+        "ar": "نص صريح",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "PRNG",
+        "ar": "أعداد شبه عشوائية",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "quadratic twist",
+        "ar": "التواء تربيعي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "secret-prefix MAC",
+        "ar": "مصادقة بادئتها سرية",
+        "firstPage": "set-4--index",
+        "firstSection": ""
+      },
+      {
+        "en": "seed",
+        "ar": "بذرة",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stream cipher",
+        "ar": "شيفرة تيار",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tempering",
+        "ar": "طبع",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "user profile",
+        "ar": "ملف شخصي للمستخدم",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "database-foundations": {
     "course": "database-foundations",
     "source": "Database Foundations (UCLL) by Kristof Van den Bergh",
@@ -11794,6 +12078,709 @@
         "ar": "محرف بديل",
         "firstPage": "chapter-sql-dml--index",
         "firstSection": "Using wildcards in the LIKE clause"
+      }
+    ]
+  },
+  "db-performance-at-scale": {
+    "course": "db-performance-at-scale",
+    "source": "Database Performance at Scale",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "abstraction layers",
+        "ar": "طبقات التجريد",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "achieving balance",
+        "ar": "تحقيق توازن",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "acid transactions",
+        "ar": "معاملات ACID",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "administration",
+        "ar": "الإدارة",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "allocation",
+        "ar": "تخصيص",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "appending writes",
+        "ar": "كتابة بالإضافة",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "application complexity",
+        "ar": "تعقيد تطبيق",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "application kpis",
+        "ar": "مؤشّرات أداء التطبيق",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "backend",
+        "ar": "واجهة الخلفية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "backups",
+        "ar": "نسخ الاحتياطي",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "benchmarking",
+        "ar": "القياس مرجعي",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "benchmarking admin operations",
+        "ar": "قياس المرجعي للعمليات إدارية",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "best practices",
+        "ar": "أفضل الممارسات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "branch speculation",
+        "ar": "تنبؤ بالتفرّع",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "built-in aggregates",
+        "ar": "تجميعات المدمجة",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cautionary tale",
+        "ar": "حكاية تحذيرية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "column-oriented databases",
+        "ar": "قواعد البيانات الموجّهة بالأعمدة",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "compaction",
+        "ar": "ضغط",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "compactions",
+        "ar": "عمليات الدمج",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "comparing different databases",
+        "ar": "مقارنة قواعد بيانات مختلفة",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "components",
+        "ar": "مكوّنات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "concurrency",
+        "ar": "تزامن",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "connected technologies",
+        "ar": "تقنيات متصلة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "consensus algorithms",
+        "ar": "خوارزميات الإجماع",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "consistency expectations",
+        "ar": "توقعات اتساق",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "containerization and kubernetes",
+        "ar": "حاويات وKubernetes",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "contextual awareness",
+        "ar": "وعي بالسياق",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cpu",
+        "ar": "معالج",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "current load",
+        "ar": "حمل حالي",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "data models",
+        "ar": "نماذج البيانات",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "database cluster kpis",
+        "ar": "مؤشّرات عنقود قاعدة البيانات",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "dataset size",
+        "ar": "حجم مجموعة البيانات",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "delete-heavy workloads",
+        "ar": "أعباء العمل كثيفة حذف",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "demand fluctuations",
+        "ar": "تقلّبات الطلب",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "determinism",
+        "ar": "حتمية",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk setup",
+        "ar": "إعداد الأقراص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk size",
+        "ar": "حجم القرص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk types",
+        "ar": "أنواع الأقراص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "edge computing",
+        "ar": "حوسبة طرفية",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "error categories",
+        "ar": "فئات الأخطاء",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "examples",
+        "ar": "أمثلة",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "execution stages",
+        "ar": "مراحل التنفيذ",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "external caches",
+        "ar": "ذاكرات المؤقتة خارجية",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "first loss",
+        "ar": "أول خسارة",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "first spike",
+        "ar": "أول ارتفاع مفاجئ",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "frontend",
+        "ar": "واجهة الأمامية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "futures-promises",
+        "ar": "مستقبلات والوعود",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "gc",
+        "ar": "توقّفات جامع القمامة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "geographic distribution",
+        "ar": "توزيع جغرافي",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "getting data closer",
+        "ar": "تقريب بيانات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash",
+        "ar": "تجزئة القائمة على التلبيد",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "high-availability expectations",
+        "ar": "توقعات التوافر عالي",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "idempotence",
+        "ar": "خاصية العدم",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "impacts",
+        "ar": "آثار",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "implications for databases",
+        "ar": "تبعات على قواعد البيانات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "infrastructure/hardware kpis",
+        "ar": "مؤشّرات البنية التحتية والعتاد",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "interactive workloads",
+        "ar": "أحمال العمل تفاعلية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "introduction",
+        "ar": "مقدّمة الكتاب",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "irq binding",
+        "ar": "ربط مقاطعات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "item size",
+        "ar": "حجم العنصر",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "item type",
+        "ar": "نوع العنصر",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "latency",
+        "ar": "زمن وصول",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "latency expectations",
+        "ar": "توقعات زمن استجابة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "learning more",
+        "ar": "تعلّم أكثر",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "lfu",
+        "ar": "أقل استخداما تكرارا",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "load balancing",
+        "ar": "موازنة حمل",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "memory",
+        "ar": "ذاكرة",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "memory (ram)",
+        "ar": "ذاكرة",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "mixed workloads",
+        "ar": "أعباء العمل مختلطة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modern hardware",
+        "ar": "عتاد الحديث",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modern software",
+        "ar": "برمجيات الحديثة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monitoring",
+        "ar": "مراقبة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monitoring options",
+        "ar": "خيارات مراقبة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "network",
+        "ar": "شبكة",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "networking",
+        "ar": "شبكات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "optimization",
+        "ar": "تحسين",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "optimizing collections",
+        "ar": "تحسين مجموعات",
+        "firstPage": "ch04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "paging",
+        "ar": "ترقيم صفحي",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "performance",
+        "ar": "أداء",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "preparing for growth",
+        "ar": "استعداد للنمو",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "query locality",
+        "ar": "محلية استعلامات",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "rack configuration",
+        "ar": "تهيئة الرفوف",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "read-heavy workloads",
+        "ar": "أعباء العمل كثيفة قراءة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "record storage approach",
+        "ar": "نهج تخزين السجلات",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "replication",
+        "ar": "نسخ المتماثل",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "replication strategy",
+        "ar": "استراتيجية نسخ",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "request caching",
+        "ar": "تخزين الاستعلامات مؤقتا",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retiring",
+        "ar": "تقاعد",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retries",
+        "ar": "إعادة المحاولة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retry policies",
+        "ar": "سياسات إعادة محاولة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "row-oriented databases",
+        "ar": "قواعد البيانات الموجّهة بالصفوف",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "runtime",
+        "ar": "زمن التشغيل",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "scanning the tree",
+        "ar": "مسح شجرة",
+        "firstPage": "ch04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "serverless deployment models",
+        "ar": "نماذج النشر بلا خادم",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "setting realistic expectations",
+        "ar": "وضع توقعات واقعية",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sharding",
+        "ar": "تجزئة",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sharding and replication",
+        "ar": "تجزئة والنسخ متماثل",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spike strikes again",
+        "ar": "ضربة تقع مرة أخرى",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "storage",
+        "ar": "تخزين",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "summary",
+        "ar": "خلاصة",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "testing disaster recovery",
+        "ar": "اختبار استعادة كوارث",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "thread scheduling",
+        "ar": "جدولة خيوط",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "three industry-specific examples",
+        "ar": "ثلاثة أمثلة خاصّة بصناعات",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "throughput expectations",
+        "ar": "توقعات القدرة الإنتاجية",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "throughput vs goodput",
+        "ar": "إنتاجية مقابل الإنتاجية المفيدة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tiered storage",
+        "ar": "تخزين متدرّج",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "timeouts",
+        "ar": "مهلات الزمنية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "topology and metadata",
+        "ar": "طوبولوجيا والبيانات وصفية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "topology considerations",
+        "ar": "اعتبارات طوبولوجيا",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "traditional read/write",
+        "ar": "قراءة/الكتابة تقليدية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tuning",
+        "ar": "ضبط",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "understanding the tradeoffs",
+        "ar": "فهم مقايضات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workload isolation",
+        "ar": "عزل أحمال العمل",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workload types",
+        "ar": "أنواع أحمال العمل",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workloads",
+        "ar": "أحمال العمل",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "write-heavy workloads",
+        "ar": "أعباء العمل كثيفة كتابة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
       }
     ]
   },
@@ -15602,6 +16589,506 @@
         "ar": "واجهة عرض",
         "firstPage": "designing--entities-modules-and-components",
         "firstSection": "designing"
+      }
+    ]
+  },
+  "game-programming-patterns": {
+    "course": "game-programming-patterns",
+    "source": "Game Programming Patterns",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregating requests",
+        "ar": "تجميع الطلبات",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "artificial unintelligence",
+        "ar": "غباء اصطناعي",
+        "firstPage": "double-buffer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "buffered slaps",
+        "ar": "صفعات مخزَّنة",
+        "firstPage": "double-buffer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cached world transforms",
+        "ar": "تحويلات عالمية مخزَّنة",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "central event bus",
+        "ar": "ناقل أحداث مركزي",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "clash of swords",
+        "ar": "اشتباك السيوف",
+        "firstPage": "spatial-partition--index",
+        "firstSection": ""
+      },
+      {
+        "en": "concurrent state machines",
+        "ar": "آلات حالات متزامنة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "configuring input",
+        "ar": "ضبط الإدخال",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "contiguous arrays",
+        "ar": "مصفوفات متصلة",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "curse of fragmentation",
+        "ar": "لعنة التجزئة",
+        "firstPage": "object-pool--index",
+        "firstSection": ""
+      },
+      {
+        "en": "data warehouse",
+        "ar": "مستودع بيانات",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deferred recalculation",
+        "ar": "إعادة الحساب المؤجَّلة",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "defining entities",
+        "ar": "تعريف الكيانات",
+        "firstPage": "update-method--index",
+        "firstSection": ""
+      },
+      {
+        "en": "design decisions",
+        "ar": "قرارات التصميم",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "directions for actors",
+        "ar": "توجيهات للممثلين",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "drawing battle lines",
+        "ar": "رسم خطوط المعركة",
+        "firstPage": "spatial-partition--index",
+        "firstSection": ""
+      },
+      {
+        "en": "enums and switches",
+        "ar": "تعدادات وأوامر switch",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "event loops",
+        "ar": "حلقات الأحداث",
+        "firstPage": "game-loop--index",
+        "firstSection": ""
+      },
+      {
+        "en": "flyweight pattern",
+        "ar": "نمط الوزن الخفيف",
+        "firstPage": "flyweight--index",
+        "firstSection": ""
+      },
+      {
+        "en": "free list",
+        "ar": "قائمة متاحة",
+        "firstPage": "object-pool--index",
+        "firstSection": ""
+      },
+      {
+        "en": "gordian knot",
+        "ar": "عقدة الفردية",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hierarchical state machines",
+        "ar": "آلات الحالات الهرمية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hot/cold splitting",
+        "ar": "فصل الساخن/البارد",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "instantiated states",
+        "ar": "حالات مُنشأة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "intent",
+        "ar": "نية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "interpreter pattern",
+        "ar": "نمط المُفسِّر",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "logging decorator",
+        "ar": "ديكورور التسجيل",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "loose ends",
+        "ar": "أطراف السائبة",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "machine code, virtually",
+        "ar": "شيفرة الآلة، افتراضيا",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "magical api",
+        "ar": "واجهة سحرية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "magical instruction set",
+        "ar": "مجموعة تعليمات سحرية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monolithic class",
+        "ar": "صنف أحادي",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "motivation",
+        "ar": "دافع",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "null service",
+        "ar": "خدمة فارغة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observable physics",
+        "ar": "فيزياء قابلة للمراقبة",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observer",
+        "ar": "مراقب",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observers today",
+        "ar": "مراقبون اليوم",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observers tomorrow",
+        "ar": "مراقبون غدا",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "packed data",
+        "ar": "بيانات محشورة",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "passing time",
+        "ar": "تمرير الزمن",
+        "firstPage": "update-method--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pattern",
+        "ar": "نمط",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "patterns",
+        "ar": "أنماط",
+        "firstPage": "behavioral-patterns--index",
+        "firstSection": ""
+      },
+      {
+        "en": "performance and speed",
+        "ar": "أداء والسرعة",
+        "firstPage": "architecture-performance-and-games--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pushdown automata",
+        "ar": "مآلات الدفعية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pushdown automaton",
+        "ar": "مآلة الدفعية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "remaining problems",
+        "ar": "مشكلات المتبقية",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ring buffer",
+        "ar": "مخزن حلقي",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sample code",
+        "ar": "شيفرة نموذجية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "service",
+        "ar": "خدمة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "service provider",
+        "ar": "مزوّد الخدمة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "simple locator",
+        "ar": "محدّد بسيط",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "simplicity",
+        "ar": "بساطة",
+        "firstPage": "architecture-performance-and-games--index",
+        "firstSection": ""
+      },
+      {
+        "en": "singleton pattern",
+        "ar": "نمط المفرد",
+        "firstPage": "singleton--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spanning threads",
+        "ar": "امتداد عبر الخيوط",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spawn functions",
+        "ar": "دوال الإنشاء",
+        "firstPage": "prototype--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spellcasting tools",
+        "ar": "أدوات رمي التعاويذ",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stack machine",
+        "ar": "آلة مكدّس",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "state interface",
+        "ar": "واجهة للحالة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "state pattern",
+        "ar": "نمط الحالة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "static states",
+        "ar": "حالات ساكنة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "subject",
+        "ar": "موضوع",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "templates",
+        "ar": "قوالب",
+        "firstPage": "prototype--index",
+        "firstSection": ""
+      },
+      {
+        "en": "thousand instances",
+        "ar": "ألف نسخة",
+        "firstPage": "flyweight--index",
+        "firstSection": ""
+      },
+      {
+        "en": "undo and redo",
+        "ar": "تراجع والإعادة",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "unoptimized traversal",
+        "ar": "مرور غير مُحسَّن",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "virtual machine",
+        "ar": "آلة افتراضية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      }
+    ]
+  },
+  "go-tasker": {
+    "course": "go-tasker",
+    "source": "Go Tasker course",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "anonymous struct",
+        "ar": "بنية مجهولة",
+        "firstPage": "part3--attachment-endpoints",
+        "firstSection": "Download"
+      },
+      {
+        "en": "Cron",
+        "ar": "العمليات المجدولة",
+        "firstPage": "part3--index",
+        "firstSection": "What is left of the project"
+      },
+      {
+        "en": "dependency injection",
+        "ar": "حقن التبعية",
+        "firstPage": "part2--repository-pattern",
+        "firstSection": "The shape of every new repository"
+      },
+      {
+        "en": "DTOs",
+        "ar": "كائنات النقل",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "Handlers",
+        "ar": "المعالجات",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "migrations",
+        "ar": "الترحيلات",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "named parameters",
+        "ar": "معاملات مسمّاة",
+        "firstPage": "part2--sql-query",
+        "firstSection": "The query"
+      },
+      {
+        "en": "parameter",
+        "ar": "المعامل",
+        "firstPage": "part2--sql-query",
+        "firstSection": "The query"
+      },
+      {
+        "en": "positional parameters",
+        "ar": "معاملات الاستعلام الموضعية",
+        "firstPage": "part2--sql-query",
+        "firstSection": "The query"
+      },
+      {
+        "en": "query parameters",
+        "ar": "معاملات الاستعلام",
+        "firstPage": "part2--paginated-list",
+        "firstSection": "Signing"
+      },
+      {
+        "en": "Repositories",
+        "ar": "المستودعات",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "Routes",
+        "ar": "المسارات",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "Services",
+        "ar": "الخدمات",
+        "firstPage": "part2--index",
+        "firstSection": "Where do we start?"
+      },
+      {
+        "en": "transactions",
+        "ar": "المعاملات",
+        "firstPage": "part4--observability-and-final-review",
+        "firstSection": "The dashboard"
+      },
+      {
+        "en": "workers",
+        "ar": "عمّال",
+        "firstPage": "part3--index",
+        "firstSection": "What is left of the project"
       }
     ]
   },
@@ -29180,6 +30667,1123 @@
       }
     ]
   },
+  "learn-ocaml": {
+    "course": "learn-ocaml",
+    "source": "Learn Programming with OCaml",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "abstract types",
+        "ar": "أنواع المجرَّدة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.11"
+      },
+      {
+        "en": "acknowledgements",
+        "ar": "شكر وتقدير",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "additional information",
+        "ar": "معلومات إضافية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "adjacency dictionaries",
+        "ar": "قواميس تجاور",
+        "firstPage": "graphs--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "adjacency dictionary",
+        "ar": "قاموس تجاور",
+        "firstPage": "graphs--index",
+        "firstSection": "7.3"
+      },
+      {
+        "en": "adjacency lists",
+        "ar": "قوائم تجاور",
+        "firstPage": "graphs--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "adjacency matrices",
+        "ar": "مصفوفات تجاور",
+        "firstPage": "graphs--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "algebraic types",
+        "ar": "أنواع جَبْرية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.12"
+      },
+      {
+        "en": "aliasing",
+        "ar": "اسم مستعار",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "amortized",
+        "ar": "مطفأة",
+        "firstPage": "queues--index",
+        "firstSection": "6.4"
+      },
+      {
+        "en": "amortized complexity",
+        "ar": "تعقيد مطفأ",
+        "firstPage": "arrays--index",
+        "firstSection": "4.1",
+        "note": "pages also write: تعقيد المُطفَّأ"
+      },
+      {
+        "en": "anonymous functions",
+        "ar": "دوال مجهولة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "application",
+        "ar": "تطبيق",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "application: text editor",
+        "ar": "تطبيق: محرر نصوص",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "arcs",
+        "ar": "أقواس",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "arrays",
+        "ar": "مصفوفات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "automatic memory management",
+        "ar": "إدارة التلقائية للذاكرة",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "avl trees",
+        "ar": "أشجار AVL",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "backtracking",
+        "ar": "التتبّع الخلفي",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.14 Solving the N-Queens Problem"
+      },
+      {
+        "en": "balancing",
+        "ar": "موازنة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.2"
+      },
+      {
+        "en": "basic operations",
+        "ar": "عمليات أساسية",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "begin-end block",
+        "ar": "كتلة begin-end",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "bellman-ford algorithm",
+        "ar": "خوارزمية بلمان-فورد",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.3"
+      },
+      {
+        "en": "big o notation",
+        "ar": "ترميز O الكبير",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.3"
+      },
+      {
+        "en": "binary search trees",
+        "ar": "أشجار البحث ثنائية",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "binary trees",
+        "ar": "أشجار ثنائية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.13"
+      },
+      {
+        "en": "bit vectors",
+        "ar": "متجهات البتية",
+        "firstPage": "arrays--index",
+        "firstSection": "4.5"
+      },
+      {
+        "en": "book’s companion website",
+        "ar": "موقع المرافق للكتاب",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "breadth-first search",
+        "ar": "بحث بالعرض أولا",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.5"
+      },
+      {
+        "en": "breakout without bricks",
+        "ar": "بريك أوت دون الطوب",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "call stack",
+        "ar": "مكدس الاستدعاءات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.8"
+      },
+      {
+        "en": "command line",
+        "ar": "سطر الأوامر",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "comparison",
+        "ar": "مقارنة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.4"
+      },
+      {
+        "en": "comparison of sets",
+        "ar": "مقارنة المجموعات",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.2"
+      },
+      {
+        "en": "comparison operators",
+        "ar": "معامِلات المقارنة",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "compilation",
+        "ar": "ترجمة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "complexity",
+        "ar": "تعقيد",
+        "firstPage": "arrays--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "complexity analysis",
+        "ar": "تحليل تعقيد",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.3"
+      },
+      {
+        "en": "concatenation",
+        "ar": "دمج",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "constructor",
+        "ar": "الباني",
+        "firstPage": "first-steps--index",
+        "firstSection": "Exceptions"
+      },
+      {
+        "en": "constructors with records",
+        "ar": "بواني مع السجلّات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.13"
+      },
+      {
+        "en": "copying a file",
+        "ar": "نسخ ملف",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.15"
+      },
+      {
+        "en": "creation",
+        "ar": "إنشاء",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "cursor",
+        "ar": "مؤشّر",
+        "firstPage": "zippers--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "cursors",
+        "ar": "مؤشّرات",
+        "firstPage": "zippers--index",
+        "firstSection": "9.4"
+      },
+      {
+        "en": "cursors on lists",
+        "ar": "مؤشّرات على القوائم",
+        "firstPage": "zippers--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "cursors on trees",
+        "ar": "مؤشّرات على الأشجار",
+        "firstPage": "zippers--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "cycle",
+        "ar": "حلقة",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "declaration",
+        "ar": "تعريف",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "dense",
+        "ar": "كثيفة",
+        "firstPage": "graphs--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "depth-first search",
+        "ar": "بحث بالعمق أولا",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.5"
+      },
+      {
+        "en": "dictionaries",
+        "ar": "قواميس",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "dictionary",
+        "ar": "قاموس",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.2"
+      },
+      {
+        "en": "dijkstra’s algorithm",
+        "ar": "خوارزمية ديكسترا",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.3"
+      },
+      {
+        "en": "divide and conquer",
+        "ar": "تقسيم وتغلّب",
+        "firstPage": "sorting--index",
+        "firstSection": "12.2"
+      },
+      {
+        "en": "division",
+        "ar": "قسمة",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.3"
+      },
+      {
+        "en": "drawing a cardioid",
+        "ar": "رسم قلب",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.15"
+      },
+      {
+        "en": "drawing a curve",
+        "ar": "رسم منحنى",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.15"
+      },
+      {
+        "en": "edges",
+        "ar": "أضلاع",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "euclid’s algorithm",
+        "ar": "خوارزمية الإقليدية",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.5"
+      },
+      {
+        "en": "evaluation on arrays",
+        "ar": "تقييم على المصفوفات",
+        "firstPage": "sorting--index",
+        "firstSection": "12.6"
+      },
+      {
+        "en": "evaluation on lists",
+        "ar": "تقييم على القوائم",
+        "firstPage": "sorting--index",
+        "firstSection": "12.6"
+      },
+      {
+        "en": "evaluation order",
+        "ar": "ترتيب التقييم",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "evaluation protocol",
+        "ar": "بروتوكول التقييم",
+        "firstPage": "sorting--index",
+        "firstSection": "12.6"
+      },
+      {
+        "en": "exception",
+        "ar": "استثناء",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "exceptions",
+        "ar": "استثناءات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.7"
+      },
+      {
+        "en": "exclusive or",
+        "ar": "فصل حصري",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "extended euclidean algorithm",
+        "ar": "خوارزمية الإقليدية موسّعة",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.1"
+      },
+      {
+        "en": "extracting an element",
+        "ar": "استخراج عنصر",
+        "firstPage": "queues--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "Floyd-Warshall",
+        "ar": "فلويد-وارشال",
+        "firstPage": "graphs--index",
+        "firstSection": "Adjacency Matrices"
+      },
+      {
+        "en": "for",
+        "ar": "حلقة for",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "for loop",
+        "ar": "حلقة for",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "fun of programming",
+        "ar": "متعة برمجة",
+        "firstPage": "queues--index",
+        "firstSection": "6.4"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "function declarations",
+        "ar": "إعلانات الدوال",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.4"
+      },
+      {
+        "en": "functor",
+        "ar": "دالة وصفية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.11 Logo Turtle",
+        "note": "the page's ten earlier renderings were settled to this one: الدالّية المحدِّدة الوسائط, مُمَيِّز, المُبَرْمِجات, الفونكتور, دالة رافدة, دالة تصنيف, دالة دالية, دالة تصنيفية"
+      },
+      {
+        "en": "garbage collector",
+        "ar": "جامع القمامة",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "Automatic Memory Management"
+      },
+      {
+        "en": "genericity",
+        "ar": "عمومية",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "hash table",
+        "ar": "جدول تجزئة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.3 Hash Tables"
+      },
+      {
+        "en": "hash tables",
+        "ar": "جداول التجزئة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "hash-consing",
+        "ar": "تجزئة",
+        "firstPage": "dynamic-programming--index",
+        "firstSection": "11.5"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "queues--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "heap structures",
+        "ar": "بنى الأكوام",
+        "firstPage": "queues--index",
+        "firstSection": "6.5"
+      },
+      {
+        "en": "heapsort",
+        "ar": "ترتيب بالكومة",
+        "firstPage": "queues--index",
+        "firstSection": "6.5"
+      },
+      {
+        "en": "if-then",
+        "ar": "إذا-فإن",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "if-then-else",
+        "ar": "إذا-فإن-وإلا",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "imperative",
+        "ar": "أمرية",
+        "firstPage": "queues--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "indegree",
+        "ar": "درجة الدخول",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "infix",
+        "ar": "ترتيب داخلي",
+        "firstPage": "arrays--index",
+        "firstSection": "Ropes"
+      },
+      {
+        "en": "input/output",
+        "ar": "إدخال/الإخراج",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "input/output channels",
+        "ar": "قنوات الإدخال/الإخراج",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.7"
+      },
+      {
+        "en": "inserting an element",
+        "ar": "إدراج عنصر",
+        "firstPage": "queues--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "insertion and removal",
+        "ar": "إدراج والإزالة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.2"
+      },
+      {
+        "en": "interfaces",
+        "ar": "واجهات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.10"
+      },
+      {
+        "en": "interfaces and persistence",
+        "ar": "واجهات والدوام",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.14"
+      },
+      {
+        "en": "invariants",
+        "ar": "لوازم",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.13"
+      },
+      {
+        "en": "labeled graph",
+        "ar": "رسم بياني موسوم",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "library graphics",
+        "ar": "مكتبة رسوميات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "linked lists",
+        "ar": "قوائم مترابطة",
+        "firstPage": "queues--index",
+        "firstSection": "6.5"
+      },
+      {
+        "en": "list traversals",
+        "ar": "اجتياز القوائم",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.8"
+      },
+      {
+        "en": "lists",
+        "ar": "قوائم",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.8"
+      },
+      {
+        "en": "logical and",
+        "ar": "العطف المنطقي",
+        "firstPage": "arrays--index",
+        "firstSection": "Reading"
+      },
+      {
+        "en": "logical or",
+        "ar": "فصل منطقي",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "logo turtle",
+        "ar": "سلحفاة لوجو",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "mandelbrot set",
+        "ar": "مجموعة ماندلبروت",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.15"
+      },
+      {
+        "en": "marshalling",
+        "ar": "ترميز",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.7"
+      },
+      {
+        "en": "matrices",
+        "ar": "مصفوفات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "matrix calculus",
+        "ar": "حساب المصفوفات",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.5"
+      },
+      {
+        "en": "measuring execution time",
+        "ar": "قياس زمن تنفيذ",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.3"
+      },
+      {
+        "en": "merge sort",
+        "ar": "ترتيب بالدمج",
+        "firstPage": "sorting--index",
+        "firstSection": "12.3"
+      },
+      {
+        "en": "minimum spanning tree",
+        "ar": "شجرة الممتدة الدنيا",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.5"
+      },
+      {
+        "en": "modification operations",
+        "ar": "عمليات التعديل",
+        "firstPage": "zippers--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "modular arithmetic",
+        "ar": "حسابيات نمطية",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.5"
+      },
+      {
+        "en": "module",
+        "ar": "وحدة نمطية",
+        "firstPage": "first-steps--index",
+        "firstSection": "The Command Line",
+        "note": "module is الوحدة النمطية on every page; وحدة alone is unit, so the two are never confused"
+      },
+      {
+        "en": "module hashtbl",
+        "ar": "وحدة Hashtbl",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.3"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات النمطية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.10"
+      },
+      {
+        "en": "multi-set",
+        "ar": "مجموعة المتعددة",
+        "firstPage": "graphs--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "multiple edges",
+        "ar": "أضلاع المتعددة",
+        "firstPage": "graphs--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "multiplication",
+        "ar": "ضرب",
+        "firstPage": "arithmetic--index",
+        "firstSection": "10.3"
+      },
+      {
+        "en": "n-ary trees",
+        "ar": "أشجار المتعددة فروع",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.13"
+      },
+      {
+        "en": "navigation operations",
+        "ar": "عمليات التنقّل",
+        "firstPage": "zippers--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "negation",
+        "ar": "نفي",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "notation",
+        "ar": "ترميز",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "online environments",
+        "ar": "بيئات عبر الإنترنت",
+        "firstPage": "working-environment--index",
+        "firstSection": "1.3"
+      },
+      {
+        "en": "other generic functions",
+        "ar": "دوال عامة أخرى",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "outdegree",
+        "ar": "درجة الخروج",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "pairs of lists",
+        "ar": "أزواج القوائم",
+        "firstPage": "queues--index",
+        "firstSection": "6.5"
+      },
+      {
+        "en": "path",
+        "ar": "مسار",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "patricia trees",
+        "ar": "أشجار باتريشيا",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "pattern matching",
+        "ar": "مطابقة أنماط",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.8"
+      },
+      {
+        "en": "persistent",
+        "ar": "دائمة",
+        "firstPage": "queues--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "persistent array",
+        "ar": "مصفوفة دائمة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.4"
+      },
+      {
+        "en": "persistent arrays",
+        "ar": "مصفوفات دائمة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.5"
+      },
+      {
+        "en": "persistent graphs",
+        "ar": "رسوم البيانية مستدامة",
+        "firstPage": "graphs--index",
+        "firstSection": "7.3"
+      },
+      {
+        "en": "pivot",
+        "ar": "محور",
+        "firstPage": "sorting--index",
+        "firstSection": "12.2"
+      },
+      {
+        "en": "polymorphic",
+        "ar": "متعدّد الأشكال",
+        "firstPage": "first-steps--index",
+        "firstSection": "Polymorphism"
+      },
+      {
+        "en": "polymorphism",
+        "ar": "تعدد الأشكال",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.9"
+      },
+      {
+        "en": "posteriori",
+        "ar": "بعديًّا",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2",
+        "note": "pages also write: بعدية"
+      },
+      {
+        "en": "prefix trees",
+        "ar": "أشجار البادئة",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "priori",
+        "ar": "مبدئيًّا",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "priority queue",
+        "ar": "طابور أولوية",
+        "firstPage": "queues--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "priority queues",
+        "ar": "طوابير أولوية",
+        "firstPage": "queues--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "private types",
+        "ar": "أنواع الخاصة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.11"
+      },
+      {
+        "en": "quadtrees",
+        "ar": "أشجار رباعية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.15"
+      },
+      {
+        "en": "queues",
+        "ar": "طوابير",
+        "firstPage": "queues--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "quicksort",
+        "ar": "ترتيب السريع",
+        "firstPage": "sorting--index",
+        "firstSection": "12.7"
+      },
+      {
+        "en": "reading",
+        "ar": "قراءة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "rebalancing",
+        "ar": "إعادة موازنة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "records",
+        "ar": "سجلات",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "remark",
+        "ar": "ملاحظة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "removing an element",
+        "ar": "إزالة عنصر",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "representation of functions",
+        "ar": "تمثيل الدوال",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "resizeable arrays",
+        "ar": "مصفوفات القابلة لتغيير حجم",
+        "firstPage": "arrays--index",
+        "firstSection": "4.5"
+      },
+      {
+        "en": "rope",
+        "ar": "حبل",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "self-balancing",
+        "ar": "ذاتية موازنة",
+        "firstPage": "queues--index",
+        "firstSection": "6.4"
+      },
+      {
+        "en": "self-balancing heaps",
+        "ar": "أكوام ذاتية موازنة",
+        "firstPage": "queues--index",
+        "firstSection": "6.5"
+      },
+      {
+        "en": "sequence",
+        "ar": "تتابع",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "set-theoretic operations",
+        "ar": "عمليات المتعلقة بالمجموعات",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "sharing",
+        "ar": "مشاركة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.13"
+      },
+      {
+        "en": "shortest paths",
+        "ar": "مسارات الأقصر",
+        "firstPage": "graph-algorithms--index",
+        "firstSection": "13.5"
+      },
+      {
+        "en": "sieve of eratosthenes",
+        "ar": "غربال إراتوستينس",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "signature",
+        "ar": "توقيعة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.11 Logo Turtle"
+      },
+      {
+        "en": "smallest element",
+        "ar": "أصغر عنصر",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "sorting",
+        "ar": "الترتيب",
+        "firstPage": "sorting--index",
+        "firstSection": "12. Sorting Algorithms"
+      },
+      {
+        "en": "stack overflow",
+        "ar": "تجاوز سعة المكدس",
+        "firstPage": "first-steps--index",
+        "firstSection": "Right-to-Left and Left-to-Right Iterators on Lists"
+      },
+      {
+        "en": "subrope extraction",
+        "ar": "استخراج حبل فرعي",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "tail calls",
+        "ar": "استدعاءات الذيلية",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.8"
+      },
+      {
+        "en": "tail-recursive",
+        "ar": "عودية ذيلية",
+        "firstPage": "first-steps--index",
+        "firstSection": "Tail Calls"
+      },
+      {
+        "en": "title page",
+        "ar": "صفحة العنوان",
+        "firstPage": "frontmatter--index",
+        "firstSection": ""
+      },
+      {
+        "en": "type bool",
+        "ar": "نوع bool",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "type float",
+        "ar": "نوع float",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "type-checking",
+        "ar": "التحقق من الأنواع",
+        "firstPage": "first-steps--index",
+        "firstSection": "Type-Checking"
+      },
+      {
+        "en": "union",
+        "ar": "اتحاد",
+        "firstPage": "sets-and-dictionaries--index",
+        "firstSection": "5.5"
+      },
+      {
+        "en": "unit",
+        "ar": "وحدة",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.4 The Mandelbrot Set",
+        "note": "the type is written `unit` in code; وحدة is the word kept for it in prose, and module takes the qualifier نمطية"
+      },
+      {
+        "en": "update operations",
+        "ar": "عمليات التحديث",
+        "firstPage": "arrays--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "value representation",
+        "ar": "تمثيل القيم",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "vertices",
+        "ar": "رؤوس",
+        "firstPage": "graphs--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "well-typed",
+        "ar": "سليم النوع",
+        "firstPage": "working-environment--index",
+        "firstSection": "1.2 A First OCaml Program"
+      },
+      {
+        "en": "while",
+        "ar": "حلقة while",
+        "firstPage": "ocaml-concepts--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "while loop",
+        "ar": "حلقة while",
+        "firstPage": "first-steps--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "writing",
+        "ar": "كتابة",
+        "firstPage": "arrays--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "zipper",
+        "ar": "سحّاب",
+        "firstPage": "zippers--index",
+        "firstSection": "9",
+        "note": "pages also write: سحّابا"
+      },
+      {
+        "en": "zippers on lists",
+        "ar": "سحّابات على القوائم",
+        "firstPage": "zippers--index",
+        "firstSection": "9.4"
+      },
+      {
+        "en": "zippers on trees",
+        "ar": "سحّابات على الأشجار",
+        "firstPage": "zippers--index",
+        "firstSection": "9.4"
+      }
+    ]
+  },
   "mathematics-for-cs": {
     "course": "mathematics-for-cs",
     "source": "Mathematics for Computer Science (MIT 6.042, spring 2018)",
@@ -30144,6 +32748,142 @@
         "ar": "صفر",
         "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
         "firstSection": "3.4"
+      }
+    ]
+  },
+  "mckinsey-ar": {
+    "terms": [
+      {
+        "en": "adaptability",
+        "ar": "مرونة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "متطلبات المهارات صارت أكثر تحديدًا وتخصصًا"
+      },
+      {
+        "en": "adoption",
+        "ar": "تبني",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "agents",
+        "ar": "وكلاء",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "AI fluency",
+        "ar": "الطلاقة في الذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "AI-enabled agents",
+        "ar": "وكلاء مدعومون بالذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "AI-enabled robots",
+        "ar": "روبوتات مدعومة بالذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مسرد المصطلحات"
+      },
+      {
+        "en": "artificial intelligence",
+        "ar": "ذكاء اصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "الذكاء الاصطناعي يمسّ كل أنواع العمل"
+      },
+      {
+        "en": "automation",
+        "ar": "أتمتة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "automation potential",
+        "ar": "إمكان الأتمتة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مزيج البشر والوكلاء والروبوتات: سبعة أنماط"
+      },
+      {
+        "en": "capabilities",
+        "ar": "قدرات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "critical thinking",
+        "ar": "تفكير نقدي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "حالات تطبيقية: من شركة مرافق إلى بنك"
+      },
+      {
+        "en": "Gen Z",
+        "ar": "جيل Z",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "generative AI",
+        "ar": "ذكاء اصطناعي توليدي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "سرعة التغيّر التقني ترفع قيمة المهارات القابلة للنقل"
+      },
+      {
+        "en": "intellectual curiosity",
+        "ar": "فضول فكري",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "roles",
+        "ar": "أدوار",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "Skill Change Index",
+        "ar": "مؤشر تغيّر المهارات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "skills",
+        "ar": "مهارات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "soft skills",
+        "ar": "مهارات ناعمة",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "transferable skills",
+        "ar": "مهارات قابلة للنقل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "سرعة التغيّر التقني ترفع قيمة المهارات القابلة للنقل"
+      },
+      {
+        "en": "work activities",
+        "ar": "أنشطة العمل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "workflows",
+        "ar": "سير العمل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "workforce",
+        "ar": "قوى عاملة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مسرد المصطلحات"
       }
     ]
   },
@@ -37573,6 +40313,127 @@
       }
     ]
   },
+  "networks-systems-approach": {
+    "course": "networks-systems-approach",
+    "source": "Computer Networks: A Systems Approach",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "address",
+        "ar": "عنوان",
+        "firstPage": "ch01--index",
+        "firstSection": "1.1.1 Classes of Applications"
+      },
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "ch05--index",
+        "firstSection": "Problem: Getting Processes to Communicate"
+      },
+      {
+        "en": "bandwidth",
+        "ar": "عرض النطاق",
+        "firstPage": "ch01--index",
+        "firstSection": "1.5.1 Bandwidth and Latency"
+      },
+      {
+        "en": "congestion",
+        "ar": "ازدحام",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.3 Cost-Effective Resource Sharing"
+      },
+      {
+        "en": "delay",
+        "ar": "تأخير",
+        "firstPage": "ch01--index",
+        "firstSection": "1.1.1 Classes of Applications"
+      },
+      {
+        "en": "encryption",
+        "ar": "تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": "1.3.2 Encapsulation"
+      },
+      {
+        "en": "frame",
+        "ar": "إطار",
+        "firstPage": "ch01--index",
+        "firstSection": "Identify Common Communication Patterns"
+      },
+      {
+        "en": "host",
+        "ar": "مضيف",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "layer",
+        "ar": "طبقة",
+        "firstPage": "ch01--index",
+        "firstSection": "1.3.1 Layering and Protocols"
+      },
+      {
+        "en": "link",
+        "ar": "رابط",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "node",
+        "ar": "عقدة",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "packet",
+        "ar": "حزمة",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "payload",
+        "ar": "حمولة",
+        "firstPage": "ch02--index",
+        "firstSection": "2.3.1 Byte-Oriented Protocols"
+      },
+      {
+        "en": "port",
+        "ar": "منفذ",
+        "firstPage": "ch01--index",
+        "firstSection": "1.4.1 Socket API"
+      },
+      {
+        "en": "protocol",
+        "ar": "بروتوكول",
+        "firstPage": "ch01--index",
+        "firstSection": "1.1 Applications"
+      },
+      {
+        "en": "router",
+        "ar": "موجّه",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "socket",
+        "ar": "مقبس",
+        "firstPage": "ch01--index",
+        "firstSection": "1.4.1 Socket API"
+      },
+      {
+        "en": "switch",
+        "ar": "مبدّل",
+        "firstPage": "ch01--index",
+        "firstSection": "1.2.2 Scalable Connectivity"
+      },
+      {
+        "en": "throughput",
+        "ar": "إنتاجية",
+        "firstPage": "ch01--index",
+        "firstSection": "1.5.1 Bandwidth and Latency"
+      }
+    ]
+  },
   "ocaml-cs3110": {
     "course": "ocaml-cs3110",
     "source": "content/ocaml-cs3110",
@@ -37631,6 +40492,1304 @@
         "ar": "جيد الأنواع",
         "firstPage": "interp--index",
         "firstSection": "10.5"
+      }
+    ]
+  },
+  "ocaml-manual": {
+    "course": "ocaml-manual",
+    "source": "The OCaml Manual",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "# types",
+        "ar": "أنواع #",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "`ocamlparam`",
+        "ar": "متغيّر بيئة",
+        "firstPage": "ch13--index",
+        "firstSection": "13.2"
+      },
+      {
+        "en": "alias patterns",
+        "ar": "أنماط الكنى",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "ambiguities",
+        "ar": "التباسات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "array patterns",
+        "ar": "أنماط مصفوفات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "arrays",
+        "ar": "مصفوفات",
+        "firstPage": "ch11--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "assertion checking",
+        "ar": "فحص التأكيدات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.9"
+      },
+      {
+        "en": "availability",
+        "ar": "توفّر",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "blanks",
+        "ar": "فراغات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "boolean operators",
+        "ar": "معاملات المنطقية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "built-in types",
+        "ar": "أنواع المدمجة",
+        "firstPage": "ch29--index",
+        "firstSection": "29.1"
+      },
+      {
+        "en": "case expression",
+        "ar": "تعبير الحالة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "character literals",
+        "ar": "مكوّنات الحرفية للمحارف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "character strings",
+        "ar": "سلاسل المحارف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.2.1"
+      },
+      {
+        "en": "characters",
+        "ar": "محارف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.2.1"
+      },
+      {
+        "en": "class application",
+        "ar": "تطبيق الأصناف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "class body",
+        "ar": "جسم الصنف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "class body type",
+        "ar": "نوع جسم الصنف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "class definitions",
+        "ar": "تعريفات الأصناف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "class function",
+        "ar": "دالة الصنفية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "class function type",
+        "ar": "نوع الدالة الصنفية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "class specifications",
+        "ar": "تحديدات الأصناف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "class type definitions",
+        "ar": "تعريفات أنواع الأصناف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "class type specifications",
+        "ar": "تحديدات أنواع الأصناف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "comments",
+        "ar": "تعليقات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "compatibility",
+        "ar": "توافق",
+        "firstPage": "ch12--index",
+        "firstSection": "12.5.1",
+        "note": "pages also write: توافق"
+      },
+      {
+        "en": "conditional",
+        "ar": "شرط",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "constant patterns",
+        "ar": "أنماط ثوابت",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "constants",
+        "ar": "ثوابت",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "constructed types",
+        "ar": "أنواع مبنيّة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "consumption apis",
+        "ar": "واجهات الاستهلاك",
+        "firstPage": "ch26--index",
+        "firstSection": "26.2.2"
+      },
+      {
+        "en": "conventions",
+        "ar": "اصطلاحات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "custom tags",
+        "ar": "وسوم المخصّصة",
+        "firstPage": "ch19--index",
+        "firstSection": "19.2.5"
+      },
+      {
+        "en": "debugger",
+        "ar": "المنقّح",
+        "firstPage": "ch20--index",
+        "firstSection": "20",
+        "note": "the instrument, not the activity: debugging is تصحيح الأخطاء, and the ten تنقيح sites left in this course are type refinement, not debugging"
+      },
+      {
+        "en": "debugging",
+        "ar": "تصحيح الأخطاء",
+        "firstPage": "ch20--index",
+        "firstSection": "20.1"
+      },
+      {
+        "en": "environment variables",
+        "ar": "متغيّرات بيئة",
+        "firstPage": "ch26--index",
+        "firstSection": "26.3.1"
+      },
+      {
+        "en": "evaluation order",
+        "ar": "ترتيب التقييم",
+        "firstPage": "ch27--index",
+        "firstSection": "27"
+      },
+      {
+        "en": "example",
+        "ar": "مثال",
+        "firstPage": "ch23--index",
+        "firstSection": "23.13",
+        "note": "pages also write: مثال"
+      },
+      {
+        "en": "exception definitions",
+        "ar": "تعريفات الاستثناءات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "exception handling",
+        "ar": "معالجة الاستثناءات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "exception patterns",
+        "ar": "أنماط الاستثناءات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "exception specification",
+        "ar": "تحديد الاستثناء",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "explicit overriding",
+        "ar": "إلغاء صريح",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "fibers",
+        "ar": "ألياف",
+        "firstPage": "ch12--index",
+        "firstSection": "12.24.5"
+      },
+      {
+        "en": "floating-point literals",
+        "ar": "مكوّنات الحرفية للفاصلة العائمة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "floating-point numbers",
+        "ar": "أعداد الفاصلة العائمة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.2.1"
+      },
+      {
+        "en": "function application",
+        "ar": "تطبيق الدوال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "function definition",
+        "ar": "تعريف الدوال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "function types",
+        "ar": "أنواع الدوال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "functor application",
+        "ar": "تطبيق الموصِّل",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.3"
+      },
+      {
+        "en": "functor definition",
+        "ar": "تعريف الموصِّل",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.3"
+      },
+      {
+        "en": "functors",
+        "ar": "موصِّلات",
+        "firstPage": "ch24--index",
+        "firstSection": "24.3.3"
+      },
+      {
+        "en": "general design",
+        "ar": "تصميم عام",
+        "firstPage": "ch27--index",
+        "firstSection": "27"
+      },
+      {
+        "en": "general options",
+        "ar": "خيارات عامة",
+        "firstPage": "ch19--index",
+        "firstSection": "19.1.1"
+      },
+      {
+        "en": "harder example",
+        "ar": "مثال أعقد",
+        "firstPage": "ch24--index",
+        "firstSection": "24.9.3"
+      },
+      {
+        "en": "identifiers",
+        "ar": "معرّفات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "immediate object creation",
+        "ar": "إنشاء الكائن المباشر",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.6"
+      },
+      {
+        "en": "implementing control inversion",
+        "ar": "تنفيذ قلب تحكّم",
+        "firstPage": "ch12--index",
+        "firstSection": "12.24.4"
+      },
+      {
+        "en": "including a signature",
+        "ar": "تضمين توقيع",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "inheritance",
+        "ar": "وراثة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "initializers",
+        "ar": "مهيّئات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "instance variable definition",
+        "ar": "تعريف متغيّر النسخة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "instance variable specification",
+        "ar": "تحديد متغيّر النسخة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "integer literals",
+        "ar": "مكوّنات الحرفية للأعداد الصحيحة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "integer numbers",
+        "ar": "أعداد الصحيحة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.2.1"
+      },
+      {
+        "en": "keywords",
+        "ar": "كلمات المحجوزة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "lazy expressions",
+        "ar": "تعابير كسولة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.9"
+      },
+      {
+        "en": "lazy patterns",
+        "ar": "أنماط كسل",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "license",
+        "ar": "رخصة",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "limitation",
+        "ar": "قيد",
+        "firstPage": "ch09--index",
+        "firstSection": "9.7.2"
+      },
+      {
+        "en": "limitations",
+        "ar": "قيود",
+        "firstPage": "ch12--index",
+        "firstSection": "12.7.3"
+      },
+      {
+        "en": "line number directives",
+        "ar": "توجيهات أرقام الأسطر",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "linear continuations",
+        "ar": "استمرارات خطية",
+        "firstPage": "ch12--index",
+        "firstSection": "12.24.5"
+      },
+      {
+        "en": "local definitions",
+        "ar": "تعريفات محلية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "local exceptions",
+        "ar": "استثناءات محلية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.8"
+      },
+      {
+        "en": "local modules",
+        "ar": "وحدات محلية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.8"
+      },
+      {
+        "en": "local opens",
+        "ar": "فتح محلي",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.8"
+      },
+      {
+        "en": "local types",
+        "ar": "أنواع محلية",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.8"
+      },
+      {
+        "en": "loops",
+        "ar": "حلقات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "low-level interface",
+        "ar": "واجهة المنخفضة المستوى",
+        "firstPage": "ch23--index",
+        "firstSection": "23.4.4"
+      },
+      {
+        "en": "measuring gc latency",
+        "ar": "قياس كمون جامع قمامة",
+        "firstPage": "ch26--index",
+        "firstSection": "26.3.2"
+      },
+      {
+        "en": "message-passing",
+        "ar": "تمرير رسائل",
+        "firstPage": "ch10--index",
+        "firstSection": "10.3"
+      },
+      {
+        "en": "method definition",
+        "ar": "تعريف الدالة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "method invocation",
+        "ar": "استدعاء الدوال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.6"
+      },
+      {
+        "en": "method specification",
+        "ar": "تحديد الدالة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "module definitions",
+        "ar": "تعريفات الوحدات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "module specifications",
+        "ar": "تحديدات الوحدات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "module type definitions",
+        "ar": "تعريفات أنواع الوحدات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "module type specifications",
+        "ar": "تحديدات أنواع الوحدات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "naming labels",
+        "ar": "تسمية وسوم",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "naming objects",
+        "ar": "تسمية كائنات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.3"
+      },
+      {
+        "en": "nesting handlers",
+        "ar": "تداخل معالجات",
+        "firstPage": "ch12--index",
+        "firstSection": "12.24.5"
+      },
+      {
+        "en": "notations",
+        "ar": "اصطلاحات",
+        "firstPage": "ch11--index",
+        "firstSection": "11"
+      },
+      {
+        "en": "note",
+        "ar": "ملاحظة",
+        "firstPage": "ch22--index",
+        "firstSection": "22.1.1",
+        "note": "pages also write: ملاحظة"
+      },
+      {
+        "en": "notes",
+        "ar": "ملاحظات",
+        "firstPage": "ch24--index",
+        "firstSection": "24.2"
+      },
+      {
+        "en": "object creation",
+        "ar": "إنشاء الكائنات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.6"
+      },
+      {
+        "en": "object duplication",
+        "ar": "تكرار الكائنات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.6"
+      },
+      {
+        "en": "object types",
+        "ar": "أنواع الكائنات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "objects",
+        "ar": "كائنات",
+        "firstPage": "ch24--index",
+        "firstSection": "24.3.3"
+      },
+      {
+        "en": "or” patterns",
+        "ar": "أنماط «أو»",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "parenthesized expressions",
+        "ar": "تعابير بين قوسين",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "parenthesized patterns",
+        "ar": "أنماط بين قوسين",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "parenthesized types",
+        "ar": "أنواع بين قوسين",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "performance",
+        "ar": "أداء",
+        "firstPage": "ch27--index",
+        "firstSection": "27"
+      },
+      {
+        "en": "performance note",
+        "ar": "ملاحظة حول الأداء",
+        "firstPage": "ch09--index",
+        "firstSection": "9.7.2"
+      },
+      {
+        "en": "polymorphic syntax",
+        "ar": "تركيب متعدّد أشكال",
+        "firstPage": "ch12--index",
+        "firstSection": "12.4"
+      },
+      {
+        "en": "polymorphic variant patterns",
+        "ar": "أنماط المتغيّرات متعدّدة أشكال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "polymorphic variant types",
+        "ar": "أنواع المتغيّرات متعدّدة أشكال",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "polymorphic variants",
+        "ar": "متغيّرات متعدّدة أشكال",
+        "firstPage": "ch11--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "predefined exceptions",
+        "ar": "استثناءات المعرَّفة مسبقًا",
+        "firstPage": "ch29--index",
+        "firstSection": "29.1"
+      },
+      {
+        "en": "predefined tags",
+        "ar": "وسوم المعرَّفة مسبقًا",
+        "firstPage": "ch19--index",
+        "firstSection": "19.2.5"
+      },
+      {
+        "en": "predefined types",
+        "ar": "أنواع المعرَّفة مسبقًا",
+        "firstPage": "ch12--index",
+        "firstSection": "12.27"
+      },
+      {
+        "en": "products",
+        "ar": "جداءات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.4"
+      },
+      {
+        "en": "purely syntactic criterion",
+        "ar": "معيار نحوي محض",
+        "firstPage": "ch27--index",
+        "firstSection": "27.4"
+      },
+      {
+        "en": "range patterns",
+        "ar": "أنماط المدى",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "record patterns",
+        "ar": "أنماط السجلات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "records",
+        "ar": "سجلات",
+        "firstPage": "ch11--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "ring buffers",
+        "ar": "مخازن حلقية",
+        "firstPage": "ch26--index",
+        "firstSection": "26.2.2"
+      },
+      {
+        "en": "sequence",
+        "ar": "تتالي",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.3"
+      },
+      {
+        "en": "simple class expressions",
+        "ar": "تعابير الأصناف البسيطة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "simple example",
+        "ar": "مثال بسيط",
+        "firstPage": "ch24--index",
+        "firstSection": "24.9.3"
+      },
+      {
+        "en": "simple interface",
+        "ar": "واجهة البسيطة",
+        "firstPage": "ch23--index",
+        "firstSection": "23.4.4"
+      },
+      {
+        "en": "source file encoding",
+        "ar": "ترميز ملف المصدر",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "stack backtraces.",
+        "ar": "آثار المكدّس العكسية",
+        "firstPage": "ch23--index",
+        "firstSection": "23.7.6"
+      },
+      {
+        "en": "stacks",
+        "ar": "مكدّسات",
+        "firstPage": "ch08--index",
+        "firstSection": "8.2.1"
+      },
+      {
+        "en": "string literals",
+        "ar": "مكوّنات الحرفية للسّلاسل",
+        "firstPage": "ch11--index",
+        "firstSection": "11.1"
+      },
+      {
+        "en": "strings",
+        "ar": "سلاسل",
+        "firstPage": "ch11--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "tuple patterns",
+        "ar": "أنماط الصفوف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "tuple types",
+        "ar": "أنواع الصفوف",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "type definitions",
+        "ar": "تعريفات الأنواع",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "type parameters",
+        "ar": "معاملات الأنواع",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.3"
+      },
+      {
+        "en": "type specifications",
+        "ar": "تحديدات الأنواع",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "type variables",
+        "ar": "متغيّرات الأنواع",
+        "firstPage": "ch11--index",
+        "firstSection": "11.4"
+      },
+      {
+        "en": "type-checking options",
+        "ar": "خيارات فحص أنواع",
+        "firstPage": "ch19--index",
+        "firstSection": "19.1.1"
+      },
+      {
+        "en": "unhandled effects",
+        "ar": "آثار غير معالجة",
+        "firstPage": "ch12--index",
+        "firstSection": "12.24.5"
+      },
+      {
+        "en": "unix signal handling.",
+        "ar": "معالجة إشارات Unix",
+        "firstPage": "ch23--index",
+        "firstSection": "23.7.6"
+      },
+      {
+        "en": "use with camllocaln",
+        "ar": "استعمال مع CAMLlocalN",
+        "firstPage": "ch23--index",
+        "firstSection": "23.5.1"
+      },
+      {
+        "en": "value definitions",
+        "ar": "تعريفات القيم",
+        "firstPage": "ch11--index",
+        "firstSection": "11.11.2"
+      },
+      {
+        "en": "value paths",
+        "ar": "مسارات القيم",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.2"
+      },
+      {
+        "en": "value specifications",
+        "ar": "تحديدات القيم",
+        "firstPage": "ch11--index",
+        "firstSection": "11.10.2"
+      },
+      {
+        "en": "variable patterns",
+        "ar": "أنماط متغيّرات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "variance",
+        "ar": "تغاير",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.7"
+      },
+      {
+        "en": "variance and injectivity",
+        "ar": "تغاير والحقنية",
+        "firstPage": "ch12--index",
+        "firstSection": "12.27"
+      },
+      {
+        "en": "variant patterns",
+        "ar": "أنماط متغيّرات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.6"
+      },
+      {
+        "en": "variants",
+        "ar": "متغيّرات",
+        "firstPage": "ch11--index",
+        "firstSection": "11.7.4"
+      },
+      {
+        "en": "virtual class",
+        "ar": "صنف مجرّد",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.3"
+      },
+      {
+        "en": "virtual method definition",
+        "ar": "تعريف الدالة مجرّدة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.2"
+      },
+      {
+        "en": "virtual method specification",
+        "ar": "تحديد الدالة مجرّدة",
+        "firstPage": "ch11--index",
+        "firstSection": "11.9.1"
+      },
+      {
+        "en": "warning",
+        "ar": "تحذير",
+        "firstPage": "ch23--index",
+        "firstSection": "23.5.1"
+      }
+    ]
+  },
+  "open-data-structures": {
+    "course": "open-data-structures",
+    "source": "Open Data Structures (Pat Morin)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "addition",
+        "ar": "إضافة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.1 The Need for Efficiency"
+      },
+      {
+        "en": "argument",
+        "ar": "وسائط",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2",
+        "note": "exception to the library ruling parameter = معامل: the pages already use معامل for operator (المعامل $\\ddiv$, معامل XOR, معاملات), so a parameter row would give operator and parameter one word. The English here says arguments (what types of arguments each operation accepts), so argument stays وسائط, singular وسيط."
+      },
+      {
+        "en": "array",
+        "ar": "مصفوفة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.1 The Need for Efficiency"
+      },
+      {
+        "en": "balance",
+        "ar": "توازن",
+        "firstPage": "6_Binary_Trees--index",
+        "firstSection": "6.2 BinarySearchTree: شجرة بحث ثنائية غير م"
+      },
+      {
+        "en": "bit",
+        "ar": "بت",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.1.0.0.4 The solution:"
+      },
+      {
+        "en": "block store",
+        "ar": "مخزن الكتل",
+        "firstPage": "14_External_Memory_Searchin--index",
+        "firstSection": "14.1 The Block Store"
+      },
+      {
+        "en": "breadth-first search",
+        "ar": "بحث بالعرض أوّلًا",
+        "firstPage": "12_Graphs--index",
+        "firstSection": "12.3.1 Breadth-First Search"
+      },
+      {
+        "en": "byte",
+        "ar": "بايت",
+        "firstPage": "12_Graphs--index",
+        "firstSection": "12.1 AdjacencyMatrix: تمثيل الرسم البياني بمصفوفة"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.1.0.0.4 The solution:"
+      },
+      {
+        "en": "collision",
+        "ar": "تصادم",
+        "firstPage": "5_Hash_Tables--index",
+        "firstSection": "5.1 ChainedHashTable: التجزئة بالتسلسل"
+      },
+      {
+        "en": "comparison-based sorting",
+        "ar": "ترتيب مبني على المقارنات",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": "11.1 Comparison-Based Sorting"
+      },
+      {
+        "en": "complexity",
+        "ar": "تعقيد",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "counting sort",
+        "ar": "ترتيب عدّي",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": "11.2.1 Counting Sort"
+      },
+      {
+        "en": "delete",
+        "ar": "حذف",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": ""
+      },
+      {
+        "en": "depth-first search",
+        "ar": "بحث بالعمق أوّلًا",
+        "firstPage": "12_Graphs--index",
+        "firstSection": "12.3.2 Depth-First Search"
+      },
+      {
+        "en": "edge",
+        "ar": "ضلع",
+        "firstPage": "12_Graphs--index",
+        "firstSection": ""
+      },
+      {
+        "en": "footnotes",
+        "ar": "حواشي",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "Footnotes"
+      },
+      {
+        "en": "graph traversal",
+        "ar": "اجتياز الرسوم البيانية",
+        "firstPage": "12_Graphs--index",
+        "firstSection": "12.3 Graph Traversal"
+      },
+      {
+        "en": "hash function",
+        "ar": "دالة تجزئة",
+        "firstPage": "5_Hash_Tables--index",
+        "firstSection": "5.1 ChainedHashTable: التجزئة بالتسلسل"
+      },
+      {
+        "en": "hash table",
+        "ar": "جدول تجزئة",
+        "firstPage": "3_Linked_Lists--index",
+        "firstSection": "3.2.1 Adding and Removing"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "heap sort",
+        "ar": "ترتيب بالكومة",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "implementation",
+        "ar": "تنفيذ",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.1 The Need for Efficiency"
+      },
+      {
+        "en": "insert",
+        "ar": "إدراج",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": "2.6 ‏RootishArrayStack: مكدّس مصفوفات موفِّر للمساحة"
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "invariant",
+        "ar": "ثابت",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "leaf",
+        "ar": "ورقة",
+        "firstPage": "6_Binary_Trees--index",
+        "firstSection": ""
+      },
+      {
+        "en": "list",
+        "ar": "قائمة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "merge sort",
+        "ar": "ترتيب بالدمج",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": "11.1 Comparison-Based Sorting"
+      },
+      {
+        "en": "node",
+        "ar": "عقدة",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.3 Mathematical Background"
+      },
+      {
+        "en": "pointer",
+        "ar": "مؤشّر",
+        "firstPage": "4_Skiplists--index",
+        "firstSection": "4.4 Analysis of Skiplists"
+      },
+      {
+        "en": "queue",
+        "ar": "طابور",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "quicksort",
+        "ar": "ترتيب سريع",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": "11.1.2 Quicksort"
+      },
+      {
+        "en": "radix sort",
+        "ar": "ترتيب جذري",
+        "firstPage": "11_Sorting_Algorithms--index",
+        "firstSection": "11.2.2 Radix-Sort"
+      },
+      {
+        "en": "removal",
+        "ar": "حذف",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": ""
+      },
+      {
+        "en": "return value",
+        "ar": "قيمة الإرجاع",
+        "firstPage": "3_Linked_Lists--index",
+        "firstSection": "Discussion and Exercises"
+      },
+      {
+        "en": "root",
+        "ar": "جذر",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": "2.6 ‏RootishArrayStack: مكدّس مصفوفات موفِّر للمساحة"
+      },
+      {
+        "en": "search",
+        "ar": "بحث",
+        "firstPage": "1_Introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "searching",
+        "ar": "بحث",
+        "firstPage": "1_Introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sorting",
+        "ar": "ترتيب",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2 Interfaces"
+      },
+      {
+        "en": "stack",
+        "ar": "مكدّس",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": "2.1 ‏ArrayStack: عمليات"
+      },
+      {
+        "en": "tree",
+        "ar": "شجرة",
+        "firstPage": "4_Skiplists--index",
+        "firstSection": "4.5 Discussion and Exercises"
+      },
+      {
+        "en": "vertex",
+        "ar": "رأس",
+        "firstPage": "2_Array_Based_Lists--index",
+        "firstSection": "2.3 ‏ArrayQueue: طابور قائم على مصفوفة"
+      }
+    ]
+  },
+  "open-workbook-cryptology": {
+    "course": "open-workbook-cryptology",
+    "source": "The Open Workbook of Cryptology",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "asymmetric",
+        "ar": "غير متماثل",
+        "firstPage": "ch03--index",
+        "firstSection": "Symmetric, asymmetric, and salty cryptosystems: basics"
+      },
+      {
+        "en": "block cipher",
+        "ar": "شيفرة كتل",
+        "firstPage": "ch02--index",
+        "firstSection": "Block Ciphers"
+      },
+      {
+        "en": "blockchain",
+        "ar": "سلسلة الكتل",
+        "firstPage": "ch03--index",
+        "firstSection": "Conclusions; consider the blockchain"
+      },
+      {
+        "en": "cipher",
+        "ar": "شيفرة",
+        "firstPage": "ch01--index",
+        "firstSection": "Preliminaries"
+      },
+      {
+        "en": "confusion",
+        "ar": "تمويه",
+        "firstPage": "ch02--index",
+        "firstSection": "Why encrypt blocks of data: Shannon's confusion and diffusion"
+      },
+      {
+        "en": "cryptanalysis",
+        "ar": "تحليل شيفرة",
+        "firstPage": "ch01--index",
+        "firstSection": "Some speculative history"
+      },
+      {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptology",
+        "ar": "علم التشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptosystem",
+        "ar": "نظام تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decryption",
+        "ar": "فك تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "diffusion",
+        "ar": "انتشار",
+        "firstPage": "ch02--index",
+        "firstSection": "Why encrypt blocks of data: Shannon's confusion and diffusion"
+      },
+      {
+        "en": "digital signature",
+        "ar": "توقيع رقمي",
+        "firstPage": "ch03--index",
+        "firstSection": "Naive digital signatures"
+      },
+      {
+        "en": "encryption",
+        "ar": "تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": "Preliminaries"
+      },
+      {
+        "en": "frequency analysis",
+        "ar": "تحليل تكرارات",
+        "firstPage": "ch01--index",
+        "firstSection": "Frequency analysis"
+      },
+      {
+        "en": "initialization vector",
+        "ar": "متجه التهيئة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key",
+        "ar": "مفتاح",
+        "firstPage": "ch01--index",
+        "firstSection": "Some speculative history"
+      },
+      {
+        "en": "one-time pad",
+        "ar": "قرص واحد",
+        "firstPage": "ch01--index",
+        "firstSection": "Defending Caesar against frequency analysis: Vigenère and the one-time pad"
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "public key",
+        "ar": "مفتاح عام",
+        "firstPage": "ch03--index",
+        "firstSection": "Symmetric, asymmetric, and salty cryptosystems: basics"
+      },
+      {
+        "en": "symmetric",
+        "ar": "متماثل",
+        "firstPage": "ch03--index",
+        "firstSection": ""
       }
     ]
   },
@@ -41125,6 +45284,101 @@
         "ar": "خلاصة",
         "firstPage": "react--nextjs-vitals",
         "firstSection": ""
+      }
+    ]
+  },
+  "select-star-sql": {
+    "course": "select-star-sql",
+    "source": "Select Star SQL by Zi Chong Kao",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregate function",
+        "ar": "دالة تجميع",
+        "firstPage": "innocence--index",
+        "firstSection": "Aggregate Functions (دوال التجميع)",
+        "note": "دالة تجميعية retired"
+      },
+      {
+        "en": "clause",
+        "ar": "جملة",
+        "firstPage": "beazley--index",
+        "firstSection": "The WHERE Block (كتلة WHERE)",
+        "note": "shares the word with statement, told apart by the qualifier; the page's own gloss is (clause)"
+      },
+      {
+        "en": "client-side databases",
+        "ar": "قواعد بيانات تعمل في جانب العميل",
+        "firstPage": "frontmatter--index",
+        "firstSection": "Technicals (الجوانب التقنية)"
+      },
+      {
+        "en": "column",
+        "ar": "عمود",
+        "firstPage": "beazley--index",
+        "firstSection": "The SELECT Block (كتلة SELECT)"
+      },
+      {
+        "en": "expression",
+        "ar": "تعبير",
+        "firstPage": "beazley--index",
+        "firstSection": "The WHERE Block (كتلة WHERE)"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "innocence--index",
+        "firstSection": "Aggregate Functions (دوال التجميع)"
+      },
+      {
+        "en": "join",
+        "ar": "ربط",
+        "firstPage": "hiatuses--index",
+        "firstSection": "Types of Joins (أنواع JOIN)"
+      },
+      {
+        "en": "null",
+        "ar": "لا شيء",
+        "firstPage": "innocence--index",
+        "firstSection": "The COUNT Function (الدالة COUNT)",
+        "note": "the keyword stays NULL in code; لا شيء only in prose"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "frontmatter--index",
+        "firstSection": "Pedagogy (منهجية التعليم) {#pedagogy}"
+      },
+      {
+        "en": "row",
+        "ar": "صف",
+        "firstPage": "frontmatter--index",
+        "firstSection": "Dataset (مجموعة البيانات)"
+      },
+      {
+        "en": "sort",
+        "ar": "ترتيب",
+        "firstPage": "beazley--index",
+        "firstSection": "Quotes (علامات التنصيص)"
+      },
+      {
+        "en": "statement",
+        "ar": "جملة",
+        "firstPage": "beazley--index",
+        "firstSection": "Capitalization (حالة الأحرف)",
+        "note": "أمر and عبارة retired for the SQL statement"
+      },
+      {
+        "en": "table",
+        "ar": "جدول",
+        "firstPage": "beazley--index",
+        "firstSection": "The FROM Block (كتلة FROM)"
+      },
+      {
+        "en": "web components",
+        "ar": "مكوّنات الويب",
+        "firstPage": "frontmatter--index",
+        "firstSection": "Technicals (الجوانب التقنية)"
       }
     ]
   },
