@@ -53,7 +53,7 @@ source: https://introtcs.org/
 :::
 
 
-![/images/introtcs/lec_08_uncomputability-1.webp](/images/introtcs/original-universalchapoverview.webp){#universalchapoverviewfig}
+![مخطّط عام للفصل: بناء آلة تورينغ شاملة، ثم استخلاص وجود دالة غير قابلة للحساب، ثم عدم قابلية مسألة التوقّف للحساب، ثم الاختزال إلى مسائل أخرى](/images/introtcs/original-universalchapoverview.webp){#universalchapoverviewfig}
 
 
 
@@ -244,7 +244,7 @@ def EVAL(δ,x):
 $F^*(x) = 1 - G(x) = 1 - M(x)$،   مما ينتج تناقضًا.
 :::
 
-![/images/introtcs/lec_08_uncomputability-2.webp](/images/introtcs/original-diagonal_proof.webp){#diagonal-fig   }
+![جدول لا نهائي تُبنى فيه دالة غير قابلة للحساب بأخذ القُطر: قيمة الدالة عند كل سلسلة تساوي عكس ناتج الآلة المقابلة لها على السلسلة نفسها](/images/introtcs/original-diagonal_proof.webp){#diagonal-fig   }
 
 
 ::: { .bigidea #uncomputablefunctions}
@@ -474,7 +474,7 @@ def T(f,x):
 سنرى في هذا الفصل وفي التمارين عدة أمثلة لمثل هذه النتائج، لكن هناك نتائج أخرى كثيرة (انظر [haltreductions](#haltreductions){.ref}).
 
 
-![/images/introtcs/lec_08_uncomputability-4.webp](/images/introtcs/original-reductions_from_halting.webp){#haltreductions   }
+![مخطّط لنتائج عدم القابلية للحساب وأسهم الاختزال بينها، بدءًا من مسألة التوقّف HALT](/images/introtcs/original-reductions_from_halting.webp){#haltreductions   }
 
 
 الفكرة وراء نتائج عدم قابلية الحساب هذه بسيطة من الناحية المفاهيمية، لكنها قد تكون محيِّرة في البداية.
