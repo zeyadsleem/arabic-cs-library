@@ -72,7 +72,7 @@ source: https://introtcs.org/
 مثلًا، إذا رمينا ثلاث عملات، فإنّنا نحصل على كلٍّ من النتائج الثماني $000,001,010,011,100,101,110,111$ باحتمال $2^{-3}=1/8$ (انظر أيضًا [coinexperimentfig](#coinexperimentfig){.ref}).
 ويمكننا وصف تجربة رمي $n$ عملة بأنها اختيار سلسلة $x$ عشوائيًا بالتساوي من $\{0,1\}^n$، ولذلك سنستعمل الاختصار $x\sim \{0,1\}^n$ لكل $x$ مُختار وفق هذه التجربة.
 
-![/images/introtcs/lec_15_probability-1.webp](/images/introtcs/original-coinexperiment.webp){#coinexperimentfig .margin  }
+![تجربة رمي ثلاث قطع نقود تقابل ثمانية نتائج متساوية الاحتمال، والمجموعة الزرقاء حدث أن تكون القطعة الأولى 0 والوردية حدث أن تكون الثانية 1](/images/introtcs/original-coinexperiment.webp){#coinexperimentfig .margin  }
 
 _الحدث_ (event) هو ببساطة مجموعة جزئية $A$ من $\{0,1\}^n$.
 _احتمال $A$_، الذي يُرمز إليه بـ $\Pr_{x\sim \{0,1\}^n}[A]$ (أو $\Pr[A]$ اختصارًا، حين يُفهم فضاء العيّنات من السياق)، هو احتمال أن يكون $x$ المختار عشوائيًا بالتساوي مجموعًا في $A$.
@@ -82,7 +82,7 @@ _احتمال $A$_، الذي يُرمز إليه بـ $\Pr_{x\sim \{0,1\}^n}[A]
 (انظر [eventhreecoinsfig](#eventhreecoinsfig){.ref}).
 ويبدو أنّ هذا صحيح لكل $n$:
 
-![/images/introtcs/lec_15_probability-2.webp](/images/introtcs/original-even3coins.webp){#eventhreecoinsfig .margin }
+![حدث أن يكون مجموع نتائج رمي ثلاث قطع زوجيًا، واحتماله النصف لأنه يوافق أربع سلاسل من أصل ثماني](/images/introtcs/original-even3coins.webp){#eventhreecoinsfig .margin }
 
 > ### {.lemma #evenprob}
 لكل $n>0$، $$\Pr_{x\sim \{0,1\}^n}\left[ \text{$\sum_{i=0}^{n-1} x_i$ is even }\right] = 1/2 \;.$$
@@ -204,7 +204,7 @@ $$
 
 نستعمل هذه النتيجة كثيرًا في نظرية الحاسوب، فنُبرهن مثلًا أنّه إذا كان لدينا قائمة من 100 حدث سيّئ يمكن أن يقع، وكان احتمال وقوع كلٍّ منها على الأكثر $1/10000$، فإنّه باحتمال على الأقل $1-100/10000 = 0.99$ لا يقع أيّ حدث سيّئ.
 
-![/images/introtcs/lec_15_probability-3.webp](/images/introtcs/original-unionbound.webp){#unionboundfig .margin  }
+![مبرهنة الاتحاد: احتمال وقوع A أو B لا يزيد على مجموع احتماليهما، لأن حجم اتحاد مجموعتين لا يزيد على مجموع حجميهما](/images/introtcs/original-unionbound.webp){#unionboundfig .margin  }
 
 ### Distributions over strings (التوزيعات على السلاسل)
 
@@ -289,7 +289,7 @@ $$
 ومن الجهة الأخرى، فإنّ الأحداث $\{x_0 = 1 \}$ و $\{x_1 = 1\}$ و $\{ x_0 + x_1 = 0 \mod 2 \}$ _ليست_ مستقلّة متبادلًا، رغم أنّ كل زوجٍ من هذه الأحداث مستقلّ (هل ترى لماذا؟ انظر أيضًا [independencecoinsfig](#independencecoinsfig){.ref}).
 
 
-![/images/introtcs/lec_15_probability-4.webp](/images/introtcs/original-independencecoins.webp){#independencecoinsfig .margin  }
+![أمثلة على الاستقلال والارتباط بين أحداث في فضاء العيّنة: حدثان مستقلّان، وحدث موجب الارتباط بهما، وثلاثة أحداث غير مستقلة](/images/introtcs/original-independencecoins.webp){#independencecoinsfig .margin  }
 
 ### Independent random variables (المتغيّرات العشوائية المستقلّة)
 
@@ -381,7 +381,7 @@ $$
 لكن، إذا أعدنا هذه التجربة مرّة بعد أخرى (بعملات جديدة، وبالتالي _مستقلّة_)، فإنّنا على المدى البعيد نتوقّع أن يكون متوسط دخلك قريبًا من 90 دولارًا، وهذا هو السبب في قدرة الكازينوهات (_casinos_) على تحقيق الأرباح بطريقة يمكن التنبّؤ بها، رغم أنّ كل رهان منفرد عشوائي.
 مثلًا، إذا رمينا $n$ عملة مستقلّة غير مُتحيّزة، فإنّه مع نموّ $n$ يزداد عدد العملات التي تأتي وجهاً واحدًا تركّزًا (_concentrated_) أكثر فأكثر حول $n/2$، وفقًا لـ "منحنى الجرس" الشهير (انظر [bellfig](#bellfig){.ref}).
 
-![/images/introtcs/lec_15_probability-5.webp](/images/introtcs/original-binomial.webp){#bellfig .margin  }
+![توزيع احتمال مجموع رمي عدد من القطع يسير سريعًا نحو التوزيع الطبيعي، مع الرسوم لأعداد 10 و20 و100 و1000](/images/introtcs/original-binomial.webp){#bellfig .margin  }
 
 يشغل قدر كبير من نظرية الاحتمالات ما يُسمّى بحدود _التركيز_ (_concentration_) أو حدود _الذيل_ (tail bounds)، وهي حدود أعلى لاحتمال انحراف متغيّر عشوائي $X$ عن توقّعه بمقدار كبير.
 وأوّل هذه الحدود وأبسطها هو عدم مساواة ماركوف (Markov's inequality):
@@ -398,7 +398,7 @@ $$
 علينا أن نُثبت $\E[Y] \leq 1/k$.
 لكنّ ذلك ينبع عن أنّ  $\E[Y] \leq \E[X/k(\mu)] = \E[X]/(k\mu) = \mu/(k\mu)=1/k$.
 
-![/images/introtcs/lec_15_probability-6.webp](/images/introtcs/original-markovineq.webp){#markovfig .margin  }
+![مبرهنة ماركوف: احتمال أن يتجاوز متغيّر عشوائي غير سالب أربعة أمثال توقّعه لا يزيد على الربع](/images/introtcs/original-markovineq.webp){#markovfig .margin  }
 
 __مبدأ المتوسط.__ ومع أنّ توقّع متغيّر عشوائي $X$ ليس «القيمة النموذجية» في كل الأحوال، يمكننا أن نُثبت أنّ $X$ مضمون أن يبلغ قيمة لا تقلّ عن توقّعه، باحتمال موجب.
 مثلًا، إذا كان متوسط علامة في امتحان هو $87$ نقطة، فإنّ طالبًا واحدًا على الأقل حصل على علامة $87$ أو أكثر في الامتحان. تُسمّى هذه النتيجة _مبدأ المتوسط_ (_averaging principle_)، ورغم بساطتها فإنّها مفيدة على نحو مدهش.
@@ -468,7 +468,7 @@ $$
 
 
 
-![/images/introtcs/lec_15_probability-7.webp](/images/introtcs/original-sixsigma.webp){#empiricalbellfig   .margin  }
+![منحنى التوزيع الطبيعي: احتمال الانحراف بمقدار k انحرافًا معياريًا يتراجع أُسّيًا مع مربّع k، والخطوط تبيّن حدود الاحتمال](/images/introtcs/original-sixsigma.webp){#empiricalbellfig   .margin  }
 
 
 تبيّن النظرية التالية المفيدة جدًّا أنّ هذا الاضمحلال الأسّي يحدث كلّما كان لدينا مجموع متغيّرات مستقلّة محدودة. وتُسمّى هذه النظرية بأسماء متعدّدة في مختلف المجتمعات، لكنّها تُسمّى غالبًا في أدبيات علوم الحاسوب [حدّ تشرنوف](https://en.wikipedia.org/wiki/Chernoff_bound) (Chernoff bound):
