@@ -7586,7 +7586,7 @@
       },
       {
         "en": "binary operators",
-        "ar": "معاملات ثنائية",
+        "ar": "العوامل الثنائية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
@@ -7616,7 +7616,7 @@
       },
       {
         "en": "bitwise operators",
-        "ar": "معاملات بتّية",
+        "ar": "العوامل البتّية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -8270,7 +8270,7 @@
       },
       {
         "en": "equality operators",
-        "ar": "مشغّلات مساواة",
+        "ar": "عوامل المساواة",
         "firstPage": "strings--index",
         "firstSection": "Strings"
       },
@@ -9010,7 +9010,7 @@
       },
       {
         "en": "logical operators",
-        "ar": "معاملات منطقية",
+        "ar": "العوامل المنطقية",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
@@ -9286,7 +9286,7 @@
       },
       {
         "en": "operator",
-        "ar": "مشغّل",
+        "ar": "العامل",
         "firstPage": "scanning--index",
         "firstSection": "Scanning"
       },
@@ -9492,7 +9492,7 @@
       },
       {
         "en": "postfix operator",
-        "ar": "مشغّل لاحق",
+        "ar": "العامل اللاحق",
         "firstPage": "functions--index",
         "firstSection": "Functions"
       },
@@ -10494,7 +10494,7 @@
       },
       {
         "en": "unary and binary operators",
-        "ar": "معاملات أحادية والثنائية",
+        "ar": "العوامل الأحادية والثنائية",
         "firstPage": "appendix-i--index",
         "firstSection": "Appendix I"
       },
@@ -10506,7 +10506,7 @@
       },
       {
         "en": "unary operators",
-        "ar": "معاملات أحادية",
+        "ar": "العوامل الأحادية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
@@ -41115,6 +41115,19 @@
         "ar": "خلاصة",
         "firstPage": "react--nextjs-vitals",
         "firstSection": ""
+      }
+    ]
+  },
+  "postgres-internals": {
+    "course": "postgres-internals",
+    "source": "The Internals of PostgreSQL",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "zzz survival probe",
+        "ar": "اختبار البقاء",
+        "firstPage": "pgsql01--index",
+        "firstSection": "Logical Structure of Database Cluster"
       }
     ]
   },
