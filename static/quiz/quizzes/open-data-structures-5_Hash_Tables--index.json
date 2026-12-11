@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/5_Hash_Tables/index",
+  "title": "5. Hash Tables (5. جداول التجزئة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/5_Hash_Tables/index//chaining-store",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تخزّن التجزئة بالتسلسل العناصر؟",
+      "options": [
+        "مصفوفة من القوائم",
+        "في شجرة ثنائية متوازنة",
+        "في مصفوفة مرتّبة تصاعديًّا",
+        "في كومة صغرى"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مصفوفة قوائم: «لتخزين البيانات في صورة مصفوفة»"
+    },
+    {
+      "id": "/book/open-data-structures/5_Hash_Tables/index//load-invariant",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط الذي يُحفظ لمنع طول القوائم؟",
+      "options": [
+        "أن يكون كل عنصر في قائمة خاصة",
+        "عدد العناصر ≤ الطول",
+        "أن يكون طول المصفوفة عددًا أوّليًّا",
+        "أن تتساوى كل القوائم في الطول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شرط الحمل: «ولمنع أن تصير القوائم طويلة أكثر من اللازم»"
+    },
+    {
+      "id": "/book/open-data-structures/5_Hash_Tables/index//hash-code",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نفعل بالعناصر غير الصحيحة؟",
+      "options": [
+        "نحوّلها كلها إلى سلاسل نصية",
+        "نخزّنها في قائمة منفصلة",
+        "رمز تجزئة صحيح",
+        "نرفضها لأن الجدول للأعداد فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "رمز تجزئة: «يُسنَد إلى كل عنصر بيانات رمز تجزئة (hash code) صحيح يُستخدَم في جدول التجزئة»"
+    },
+    {
+      "id": "/book/open-data-structures/5_Hash_Tables/index//two-main",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التنفيذان الأكثر شيوعًا المذكوران؟",
+      "options": [
+        "الاستكشاف التربيعي والتجزئة المزدوجة",
+        "الشجرة الحمراء-السوداء والكومة",
+        "قائمة التخطي والجداول المرتّبة",
+        "التجزئة بالتسلسل والاستكشاف الخطي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تنفيذان: «التجزئة بالتسلسل (hashing with chaining) والاستكشاف الخطي (linear probing)»"
+    }
+  ]
+}

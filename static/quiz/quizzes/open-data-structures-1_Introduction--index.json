@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/1_Introduction/index",
+  "title": "1. Introduction (1. مقدّمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/1_Introduction/index//interface-vs-impl",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين الواجهة والتنفيذ؟",
+      "options": [
+        "الواجهة تصف ما تفعله البنية والتنفيذ يصف كيف",
+        "الواجهة للغات الثابتة والتنفيذ للغات الديناميكية",
+        "الواجهة أسرع دائمًا من التنفيذ",
+        "الواجهة خاصة والتنفيذ عام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعريف الفرق: «فالواجهة تصف ما تفعله بنية البيانات، بينما يصف التنفيذ كيف تفعله بنية البيانات»"
+    },
+    {
+      "id": "/book/open-data-structures/1_Introduction/index//many-impls",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تنفيذًا يمكن أن توجد لواجهة واحدة؟",
+      "options": [
+        "تنفيذ واحد فقط لكل واجهة",
+        "عدة تنفيذات",
+        "تنفيذان: مصفوفة وقائمة",
+        "تنفيذ واحد لكل لغة برمجة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعدّد التنفيذات: «يمكن أن توجد تنفيذات كثيرة لواجهة واحدة»"
+    },
+    {
+      "id": "/book/open-data-structures/1_Introduction/index//adt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي اسم آخر تُعرف الواجهة؟",
+      "options": [
+        "نموذج حساب",
+        "بنية أساسية",
+        "نوع مجرّد",
+        "رمز تنفيذي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مصطلح مرادف: «الواجهة، وتُسمى أحيانًا أيضًا بنوع بيانات مجرّد (abstract data type)»"
+    },
+    {
+      "id": "/book/open-data-structures/1_Introduction/index//efficiency-point",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا لا يكفي تنفيذ العمليات بشكل صحيح؟",
+      "options": [
+        "لأن الصحة مستحيلة دون ترتيب",
+        "لأن المصفوفات لا تقبل الحذف",
+        "لأن كل عملية تحتاج ذاكرة ثابتة",
+        "قد يكون بطيئًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الكفاءة: «هذا النوع من التنفيذ سهل، لكنه ليس فعّالًا جدًا»"
+    }
+  ]
+}

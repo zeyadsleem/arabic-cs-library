@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/3_Linked_Lists/index",
+  "title": "3. Linked Lists (3. القوائم المترابطة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/3_Linked_Lists/index//node-content",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ممَّ تتكوّن العقدة في القوائم المترابطة؟",
+      "options": [
+        "قيمة ومرجع للتالي",
+        "من فهرس وطول",
+        "من مفتاح وقيمة فقط",
+        "من مصفوفة داخلية وعدد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "بنية العقدة: «العقدة التالية في المتسلسلة»"
+    },
+    {
+      "id": "/book/open-data-structures/3_Linked_Lists/index//get-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عيب القوائم المترابطة مقابل المصفوفات؟",
+      "options": [
+        "أنها لا تستطيع تنفيذ Stack",
+        "فقدان الوصول المباشر",
+        "أنها تحتاج ذاكرة أكبر لكل عنصر دائمًا",
+        "أنها تمنع الحذف من الوسط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فقدان الوصول المباشر: «فقدان القدرة على الوصول إلى أي عنصر بواسطة»"
+    },
+    {
+      "id": "/book/open-data-structures/3_Linked_Lists/index//delete-advantage",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ميزة القوائم المترابطة؟",
+      "options": [
+        "البحث عن قيمة بزمن لوغاريتمي",
+        "تخزين العناصر مرتّبة تلقائيًّا",
+        "الحذف بزمن ثابت",
+        "الوصول إلى العنصر i مباشرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مرونة الحذف: «إدراج عقدة مجاورة»"
+    },
+    {
+      "id": "/book/open-data-structures/3_Linked_Lists/index//dll-deque",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي بنية تنفّذ عمليات Deque بزمن ثابت؟",
+      "options": [
+        "القوائم أحادية الوصل",
+        "المصفوفة الخلفية وحدها",
+        "قائمة التخطي",
+        "ثنائية الوصل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "ثنائية الوصل: «ثم ننتقل إلى القوائم المترابطة ثنائية الوصل (doubly-linked lists)، التي تستطيع تنفيذ عمليات Deque في زمن ثابت»"
+    }
+  ]
+}

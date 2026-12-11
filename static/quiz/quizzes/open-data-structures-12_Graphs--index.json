@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/12_Graphs/index",
+  "title": "12. Graphs (12. الرسوم البيانية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/12_Graphs/index//directed-edge",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الضلع في الرسم البياني الموجّه؟",
+      "options": [
+        "زوج مرتَّب من مصدر وهدف",
+        "زوج غير مرتَّب من رأسين",
+        "رأس واحد يشير إلى نفسه",
+        "مجموعة من الرؤوس المتجاورة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "زوج مرتَّب: «مجموعة أزواجٍ مرتَّبة من الرؤوس تُسمَّى أضلاعًا»"
+    },
+    {
+      "id": "/book/open-data-structures/12_Graphs/index//simple-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون المسار بسيطًا؟",
+      "options": [
+        "إذا كان طوله واحدًا",
+        "إذا كانت جميع رؤوسه فريدة",
+        "إذا بدأ من الجذر وانتهى بورقة",
+        "إذا كان جميع أضلاعه موجّهة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بساطة المسار: «ويكون المسار (أو الدورة) بسيطًا (simple) إذا كانت جميع رؤوسه فريدة»"
+    },
+    {
+      "id": "/book/open-data-structures/12_Graphs/index//cycle-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون المسار دورة؟",
+      "options": [
+        "إذا مرّ بكل رأس مرة واحدة",
+        "إذا كان طوله أكبر من اثنين",
+        "إذا عاد الضلع للأول",
+        "إذا كان الرسم البياني متصلًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعريف الدورة: «إضافةً إلى ذلك»"
+    },
+    {
+      "id": "/book/open-data-structures/12_Graphs/index//conflict-graph",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يمثّل الضلع في رسم تعارض الجداول؟",
+      "options": [
+        "وجود أستاذ في مقرّرين",
+        "ترتيب المقرّرين أبجديًّا",
+        "تشابه محتوى المقرّرين",
+        "وجود طالب يأخذ المقرّرين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعارض الجداول: «إذا وفقط إذا كان هناك طالبٌ واحدٌ على الأقلّ»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/7_Random_Binary_Search_Tree/index",
+  "title": "7. Random Binary Search Trees (7. أشجار البحث الثنائية العشوائية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/7_Random_Binary_Search_Tree/index//expected-time",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الزمن المتوقّع للعمليات في هذه الشجرة؟",
+      "options": [
+        "O(log n)",
+        "O(n) في المتوسط",
+        "O(1) في المتوسط",
+        "O(n log n) لكل عملية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "زمن متوقّع: «زمن متوقَّع»"
+    },
+    {
+      "id": "/book/open-data-structures/7_Random_Binary_Search_Tree/index//worst-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينتج أسوأ ترتيب إضافة؟",
+      "options": [
+        "بإضافة العناصر عشوائيًّا",
+        "إضافتها تصاعديًّا",
+        "بإضافة الوسيط أولًا",
+        "بحذف الجذر بعد كل إضافة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "قائمة من الإضافات المرتّبة: «الشجرة على اليسار تنتَج إذا ما بدأنا من BinarySearchTree فارغ وأضفنا التسلسل»"
+    },
+    {
+      "id": "/book/open-data-structures/7_Random_Binary_Search_Tree/index//balanced-height",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم ارتفاع الشجرة المتوازنة تمامًا في المثال؟",
+      "options": [
+        "أربعة عشر",
+        "سبعة",
+        "ثلاثة",
+        "واحد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ارتفاع صغير: «وارتفاع الشجرة على اليمين ثلاثة»"
+    },
+    {
+      "id": "/book/open-data-structures/7_Random_Binary_Search_Tree/index//perm-count",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كم تسلسل إضافة يولّد الشجرة المتوازنة في المثال؟",
+      "options": [
+        "تسلسل واحد فقط",
+        "لا يمكن توليدها بأي تسلسل",
+        "عدد مساوٍ لعدد عقدها",
+        "أكثر بكثير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تباين كبير: «تسلسل إضافات يولّد الشجرة على اليمين»"
+    }
+  ]
+}

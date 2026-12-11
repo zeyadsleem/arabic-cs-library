@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/8_Scapegoat_Trees/index",
+  "title": "8. Scapegoat Trees (8. أشجار الكبش الفداء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/8_Scapegoat_Trees/index//balance-method",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تحافظ الشجرة على توازنها؟",
+      "options": [
+        "إعادة بناء جزئية",
+        "بتدوير العقد عند كل إضافة",
+        "بتخزين رتبة كل عقدة",
+        "بإعادة توزيع المفاتيح على مستويات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إعادة بناء جزئية: «تحافظ ScapegoatTree على توازنها عبر عمليات إعادة البناء الجزئية (partial rebuilding)»"
+    },
+    {
+      "id": "/book/open-data-structures/8_Scapegoat_Trees/index//rebuild-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أبسط طريقة لإعادة البناء؟",
+      "options": [
+        "تدوير كل عقدة على حدة",
+        "جمعها ثم البناء المتوازن",
+        "إعادة إدراج العناصر عشوائيًّا",
+        "نسخ الشجرة كما هي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "جمع ثم بناء: «وجمع جميع عقدها في مصفوفة»"
+    },
+    {
+      "id": "/book/open-data-structures/8_Scapegoat_Trees/index//new-root",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي عنصر يصبح جذر الشجرة الفرعية الجديدة؟",
+      "options": [
+        "أصغر عنصر في المصفوفة",
+        "أول عنصر في المصفوفة",
+        "عنصر الوسط",
+        "العنصر الأخير في المصفوفة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عنصر الوسط: «يصبح جذر الشجرة الفرعية الجديدة»"
+    },
+    {
+      "id": "/book/open-data-structures/8_Scapegoat_Trees/index//pack-order",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بأي ترتيب تُجمع العقد في المصفوفة؟",
+      "options": [
+        "باجتياز المستويات من الجذر نزولًا",
+        "بترتيب عشوائي",
+        "بالانتقال من الورقة إلى الجذر",
+        "يسرى ثم العقدة ثم يمنى"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "ترتيب متتابع: «i = packIntoArray(u.left, a, i); a[i++] = u; return packIntoArray(u.right, a, i)»"
+    }
+  ]
+}

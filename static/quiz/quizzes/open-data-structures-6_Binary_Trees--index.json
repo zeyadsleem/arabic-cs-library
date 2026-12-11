@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/6_Binary_Trees/index",
+  "title": "6. Binary Trees (6. الأشجار الثنائية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/6_Binary_Trees/index//depth-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عمق العقدة في شجرة ثنائية؟",
+      "options": [
+        "طول المسار إلى الجذر",
+        "عدد أبنائها",
+        "طول أطول مسار إلى ورقة",
+        "عدد العقد في شجرتها الفرعية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعريف العمق: «في شجرة ثنائية هو طول المسار من»"
+    },
+    {
+      "id": "/book/open-data-structures/6_Binary_Trees/index//height-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ارتفاع العقدة؟",
+      "options": [
+        "عدد أسلافها",
+        "أطول مسار إلى ذرّية",
+        "عمقها في الشجرة",
+        "عدد أبنائها المباشرين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعريف الارتفاع: «هو طول أطول مسار من»"
+    },
+    {
+      "id": "/book/open-data-structures/6_Binary_Trees/index//ordered-tree",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يميّز الشجرة الثنائية المرتّبة؟",
+      "options": [
+        "أن عقدها مرتّبة تصاعديًّا",
+        "أن ارتفاعها لوغاريتمي",
+        "تمييز اليسرى من اليمنى",
+        "أن كل عقدة لها ابنتان"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ترتيب الأبناء: «ومعظم الأشجار الثنائية التي تهمّنا مرتّبة (ordered)، ولذلك نميّز بين الابنة اليسرى والابنة اليمنى»"
+    },
+    {
+      "id": "/book/open-data-structures/6_Binary_Trees/index//external-nodes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العقدة الخارجية؟",
+      "options": [
+        "عقدة بلا أب في الشجرة",
+        "أي ورقة في الشجرة",
+        "العقدة الجذر نفسها",
+        "بديل الابنة الغائبة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عقد خارجية: «فكل عقدة ليس لها ابنة يسرى تكون لها عقدة خارجية بوصفها الابنة اليسرى»"
+    }
+  ]
+}
