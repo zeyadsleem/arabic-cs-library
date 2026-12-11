@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-9/1-objects-and-references",
+  "title": "الكائنات والمراجع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//every-value-object",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل كل قيمة في بايثون كائن؟",
+      "options": [
+        "نعم، وكل قيمة كائن",
+        "لا، فالأعداد ليست كائنات",
+        "لا، فالكائنات ما ينشئه المبرمج فقط",
+        "نعم، لكن القوائم وحدها كائنات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كل قيمة كائن: «كل قيمة في Python هي كائن»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//objects-in-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن تخزين الكائنات في قائمة؟",
+      "options": [
+        "لا، فالقوائم للقيم البسيطة فقط",
+        "نعم، كائنات أصنافك تعمل كأي كائن عادي",
+        "نعم، لكن بعد تحويل كل كائن إلى نص",
+        "لا، إلا إذا كان الصنف مدمجًا في بايثون"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التخزين ممكن: «وعلى سبيل المثال، يمكن تخزين الكائنات في قائمة»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//fastest-car-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن تُرجع دالة fastest_car؟",
+      "options": [
+        "سرعة السيارة الأسرع في القائمة",
+        "قائمة مرتّبة بكل السيارات",
+        "العلامة المصنّعة للأسرع",
+        "عدد السيارات في القائمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العلامة لا السرعة: «يجب أن تُرجع الدالة العلامة المصنّعة للسيارة الأسرع»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//dont-modify-list",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الشرط المفروض على دالة fastest_car تجاه القائمة؟",
+      "options": [
+        "أن ترتّب القائمة تصاعديًّا",
+        "أن تضيف سيارة جديدة إلى القائمة",
+        "أن تحذف السيارات البطيئة منها",
+        "ألا تغيّر القائمة وسيطًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "دون تغيير: «لا تغيّر القائمة المُعطاة بوصفها وسيطًا»"
+    }
+  ]
+}
