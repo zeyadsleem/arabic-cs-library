@@ -441,6 +441,7 @@ function analyse(courses) {
       terms: kept.map((key) => ({
         en: terms.get(key).raw,
         ar: terms.get(key).rawAr,
+        examples: terms.get(key).sites.slice(0, 3).map((site) => `${site.file}:${site.line}`),
         sites: terms.get(key).sites.length,
         courses: [...new Set(terms.get(key).sites.map((site) => site.course))],
       })),
