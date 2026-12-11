@@ -42,32 +42,38 @@ const sameName = (used, allowed) => {
 
 /** Pairs the standard settles, read out of its own text. */
 export function settledPairs(standardText) {
-  const start = standardText.indexOf('## Terms settled');
   // No settled section yet is a missing input, not a clean library: say so and fail apart.
-  if (start < 0) return null;
-  const after = standardText.indexOf('\n## ', start + 3);
-  const section = standardText.slice(start, after < 0 ? undefined : after);
+  if (!standardText.includes('## Terms settled')) return null;
+  // The section is prose and its pairs are written "<english> is <arabic>". Reading the
+  // whole page keeps a ruling added further down from being silently skipped; a sentence
+  // that names no settled term simply never matches a gloss.
+  const section = standardText;
   const pairs = new Map();
   const record = (english, arabic) => {
     const term = english.trim().toLowerCase().replace(/\s+/g, ' ');
-    if (!term || !ARABIC.test(arabic)) return;
+    // A term is one to four words; longer captures are sentences that happen to say "is".
+    const prose = /^(the|this|it|and|which|a|an|that|there|they|we)\b/;
+    if (!term || term.split(' ').length > 4 || !/^[a-z][a-z -]*$/.test(term) || prose.test(term)) return;
+    if (!ARABIC.test(arabic)) return;
     // "العامل / العوامل" and "جملة, plural الجمل" both name allowed spellings.
+    // "العامل / العوامل", "جملة, plural الجمل" and "plural الطرائق and الطرق" all name
+    // allowed spellings. Everything after a parenthesis is commentary, not a name.
     const names = arabic
-      .split(/[/,]|\bplural\b/)
-      .map((part) => part.trim())
-      .filter((part) => ARABIC.test(part))
-      .map((part) => (part.match(/^[\u0600-\u06FF\s]+/) || [''])[0].trim())
-      .filter(Boolean);
+      .split(/[/,]|\bplural\b|\band\b/)
+      .map((part) => part.split('(')[0])
+      .flatMap((part) => part.match(/[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+){0,2}/g) || [])
+      .map((name) => name.trim())
+      .filter((name) => name.split(' ').length <= 3);
     if (!names.length) return;
     const existing = pairs.get(term) || [];
     pairs.set(term, [...new Set([...existing, ...names])]);
   };
   // "operator is العامل / العوامل", "parameter is المعامل", "statement is جملة, plural الجمل"
-  for (const match of section.matchAll(/([A-Za-z][A-Za-z ]{1,40}?)\s+is\s+([^.;*]*[\u0600-\u06FF][^.;*]*)/g)) {
+  for (const match of section.matchAll(/([A-Za-z][A-Za-z ]{1,40}?)\s+is\s+([^.;]*[\u0600-\u06FF][^.;]*)/g)) {
     record(match[1].replace(/^.*\b(?:is|that)\s+/i, ''), match[2]);
   }
   // "commands keeps الأوامر", "مشغّل stays runner" (the runner side is not a term pair)
-  for (const match of section.matchAll(/([A-Za-z][A-Za-z ]{1,40}?)\s+keeps\s+([^.;*]*[\u0600-\u06FF][^.;*]*)/g)) {
+  for (const match of section.matchAll(/([A-Za-z][A-Za-z ]{1,40}?)\s+keeps\s+([^.;]*[\u0600-\u06FF][^.;]*)/g)) {
     record(match[1], match[2]);
   }
   return pairs;
