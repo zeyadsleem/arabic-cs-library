@@ -541,7 +541,7 @@ $$
 
 
 
-## Bibliographical notes {#effalgnotes} (ملاحظات ببليوغرافية) {#effalgnotes}
+## Bibliographical notes {#effalgnotes} (ملاحظات مرجعية) {#effalgnotes}
 
 
 النصّ الكلاسيكي التمهيدي في الخوارزميات للطلاب الجامعيين هو [@CLRS]. وهناك نصّان أقلّ «موسوعية» هما Kleinberg وTardos [@KleinbergTardos06]، وDasgupta وPapadimitriou وVazirani [@DasguptaPV08].

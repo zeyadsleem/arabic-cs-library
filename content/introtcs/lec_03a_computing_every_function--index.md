@@ -908,7 +908,7 @@ _و_
 
 
 
-## Bibliographical notes { #computeeveryfunctionbibnotes } (ملاحظات ببليوغرافية { #computeeveryfunctionbibnotes  })
+## Bibliographical notes { #computeeveryfunctionbibnotes } (ملاحظات مرجعية { #computeeveryfunctionbibnotes  })
 
 
 انظر كتابَي Jukna وWegener [@Jukna12, @wegener1987complexity] لمناقشة أوسع بكثير للدوائر.
