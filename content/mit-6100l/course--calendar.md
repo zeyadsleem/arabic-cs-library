@@ -176,7 +176,7 @@ lang: ar
 **recitation:** لا توجد جلسة.
 
 ## Week 13 (الأسبوع 13)
-**الاثنين — المحاضرة 22: complexity.** **Big-Oh (ترميز أو الكبرى)**، **Big-Theta (ترميز ثيتا الكبرى)**، **complexity relations and classes (علاقات التعقيد وفئاته)**، وحساب الـ complexity.
+**الاثنين — المحاضرة 22: complexity.** **big-Oh notation (ترميز O الكبير)**، **big-Theta notation (ترميز ثيتا الكبير)**، **complexity relations and classes (علاقات التعقيد وأصنافه)**، وحساب الـ complexity.
 
 - readings: الفصل 11.
 - توزيع finger ex. المحاضرة 22.
@@ -197,7 +197,7 @@ lang: ar
 - تسليم finger ex. المحاضرة 23.
 - لا يوجد finger ex. للمحاضرة 24.
 
-**الأربعاء — المحاضرة 25: visualization library (مكتبة التصوير البياني).**
+**الأربعاء — المحاضرة 25: visualization library (مكتبة التمثيل المرئي).**
 
 - readings: الفصل 13.
 - تسليم PS 5.

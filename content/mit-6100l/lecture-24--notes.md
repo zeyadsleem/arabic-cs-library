@@ -39,11 +39,11 @@ $$\Rightarrow SORT < \Theta(n) - \Theta(\log n)$$
 
 «متى يكون الترتيب أصغر من $\Theta(n)$؟!؟ هذا لا يحدث أبدًا!»
 
-## Slide 3: amortized cost— `n` `len` (الشريحة 3: التكلفة المُطفَّرة (Amortized Cost) — حيث `n` هو `len(L)`)
+## Slide 3: amortized cost (الشريحة 3: التكلفة المُطفَّرة — حيث `n` هو `len(L)`)
 
 - لماذا نرتّب أولًا إذن؟
 - رتّب القائمة مرّة واحدة ثم أجرِ عمليات بحث كثيرة.
-- **amortize (نُطفئ)** كلفة الترتيب على عمليات البحث الكثيرة.
+- **amortize (توزيع الكلفة)** كلفة الترتيب على عمليات البحث الكثيرة.
 - $SORT + K * \Theta(\log n) < K * \Theta(n)$، أي إن كان `K` كبيرًا فإن زمن الترتيب يصبح غير ذي أثر.
 
 ## Slide 4: sorting algorithms (الشريحة 4: خوارزميات الترتيب)
@@ -82,7 +82,7 @@ def bogo_sort(L):
 > **إشعار حقوق في الشريحة الأصلية (نُقل نصًّا):**
 > © Nmnogueira at English Wikipedia. License: CC-BY-SA. All rights reserved. This content is excluded from our Creative Commons license. For more information, see https://ocw.mit.edu/help/faq-fair-use/
 
- quoting Donald Knuth في كتابه «The Art of Computer Programming»:
+قال Donald Knuth في كتابه «The Art of Computer Programming»:
 
 > «يبدو للترتيب الفقاعي **bubble sort (الترتيب الفقاعي)** أنه لا شيء يروّج له، إلا اسمًا سهل التلقّي وحقيقة أنه يقود إلى بعض المسائل النظرية المثيرة».
 
@@ -185,7 +185,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 | المستوى الثالث | ثلاث قوائم `sorted` و واحدة `unsorted` |
 | المستوى الرابع | `sorted` مع `merge` |
 
-- ادمج القوائم الفرعية المرتّبة؛ set صارت القوائم الفرعية مرتّبة بعد الدمج.
+- ادمج القوائم الفرعية المرتّبة؛ فصارت القوائم الفرعية مرتّبة بعد الدمج.
 
 > **ملاحظة المترجم:** الرقم التسلسلي الظاهر في نسخة نصّ هذه الشريحة هو بقايا الرسم ولا يمثّل جزءًا من الخوارزمية.
 
@@ -197,7 +197,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 | المستوى الثاني | `sorted` |
 | المستوى الثالث | `sorted` |
 
-- ادمج القوائم الفرعية المرتّبة؛ set صارت القوائم الفرعية مرتّبة بعد الدمج.
+- ادمج القوائم الفرعية المرتّبة؛ فصارت القوائم الفرعية مرتّبة بعد الدمج.
 
 ## Slide 17: merge sort: divide and conquer, done (الشريحة 17: الترتيب بالدمج — «اقسم وانتصر»: انتهى)
 
@@ -330,7 +330,7 @@ $\Theta(n \log n)$ هو أسرع ما يمكن أن يكون عليه أي تر�
 ## Slide 26: summary of complexity (الشريحة 26: خلاصة التعقيد)
 
 - **قارن كفاءة الخوارزميات:**
-  - **asymptotic order of growth (الرتبة الحتمية)** بالحرف **Big Theta (ثيتا الكبير)**.
+  - **asymptotic order of growth (رتبة النمو التقاربي)** بالحرف **Big Theta (ثيتا الكبير)**.
   - **worst case analysis (تحليل الحالة الأسوأ)**.
   - رأينا أصناف تعقيد مختلفة:
     - **Constant (ثابت)**
