@@ -1963,9 +1963,10 @@
     },
     {
       "en": "constructor",
-      "ar": "منشئ",
+      "ar": "الباني",
       "firstPage": "lecture-18--transcript",
-      "firstSection": "lecture 18 · transcript"
+      "firstSection": "lecture 18 · transcript",
+      "note": "two different words for one term; الباني has the page majority"
     },
     {
       "en": "constructor function",
