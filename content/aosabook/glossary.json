@@ -1649,7 +1649,7 @@
     },
     {
       "en": "demultiplexing",
-      "ar": "تعدّد الإرسال",
+      "ar": "فصل الإرسال",
       "firstPage": "v2-twisted--index",
       "firstSection": "The Reactor"
     },
@@ -4388,6 +4388,12 @@
       "ar": "إضافات",
       "firstPage": "v1-cmake--index",
       "firstSection": "5.1"
+    },
+    {
+      "en": "pointers",
+      "ar": "مؤشّرات الذاكرة",
+      "firstPage": "v1-bdb--index",
+      "firstSection": "4.5. The Underlying Components"
     },
     {
       "en": "POJO",
