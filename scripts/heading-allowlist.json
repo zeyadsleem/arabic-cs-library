@@ -33,5 +33,12 @@
     "kind": "clipped-arabic",
     "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
     "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
+  },
+  {
+    "course": "network-security",
+    "page": "content/network-security/infra--index.md",
+    "kind": "clipped-arabic",
+    "text": "8.2.3 Encrypted DNS (DoH, DoT, ODNS) (DNS المُعمّى) {#encrypted-dns-doh-dot-odns}",
+    "reason": "Recorded correction: the heading read 8.2.3 DNS المُعمّى (DoH وDoT وODNS), which put Arabic in the English half and the source's Latin acronym parenthetical in the Arabic half. The source heading is 8.2.3 Encrypted DNS (DoH, DoT, ODNS). The Arabic half keeps its words and drops only the DoH/DoT/ODNS parenthetical, every word of which now stands in the English half, which the standard permits."
   }
 ]
