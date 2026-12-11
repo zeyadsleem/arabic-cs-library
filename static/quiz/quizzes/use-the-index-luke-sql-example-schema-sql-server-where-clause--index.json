@@ -18,6 +18,54 @@
         "3"
       ],
       "explanation": "«ولتوليد بيانات عشوائية، يُستخدم زوج عرض/دالة لتجاوز ميزة SQL Server»"
+    },
+    {
+      "id": "key-length-900",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا خُفِّض طول العمود LAST_NAME إلى 900 في سكربت SQL Server؟",
+      "options": [
+        "لأنّ حدّ مفتاح الفهرس هو 900 بايت",
+        "لأنّ SQL Server يحدّ الأعمدة النصية",
+        "لتقليل حجم جدول employees",
+        "لأنّ الفهرس المرشَّح يتطلّب ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لـSQL Server 2008R2 قيد مفتاح فهرس بحجم 900 بايت؛ ولهذا خُفِّض LAST_NAME إلى 900.»"
+    },
+    {
+      "id": "filtered-index-shape",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يتضمّن الفهرس المرشَّح messages_only_todo؟",
+      "options": [
+        "receiver مفتاحاً وmessage مُضمَّناً مع شرط processed",
+        "receiver وprocessed مفتاحين مع message مُضمَّناً",
+        "message مفتاحاً وreceiver مُضمَّناً في الفهرس",
+        "كل أعمدة الجدول مع شرط receiver يساوي 4"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CREATE INDEX messages_only_todo ON messages (receiver) INCLUDE (message) WHERE processed = 'N';»"
+    },
+    {
+      "id": "no-pk-window",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُحذَّر من أن إعادة إنشاء المفتاح الأساسي غير مناسبة للتشغيل المتصل؟",
+      "options": [
+        "لأنّ الجدول يبقى بلا مفتاح أساسي مدة",
+        "لأنّ الفهرس المكرّر يبقى على الجدول",
+        "لأنّ الإحصاءات تُمسح أثناء التغيير",
+        "لأنّ المفتاح الجديد يمنع الإدراج فيه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يترك الإجراء الجدول بلا مفتاح أساسي مدة.»"
     }
   ]
 }

@@ -18,6 +18,54 @@
         "2"
       ],
       "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    },
+    {
+      "id": "mssql-timing",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يقيس الإجراء test_write_scalability الزمن في SQL Server؟",
+      "options": [
+        "بفارق SYSDATETIME بالمايكروثانية",
+        "بفارق SYSDATETIME بالثواني فقط",
+        "بعدد الصفوف المتأثّرة في كل أمر",
+        "بفارق CURRENT_TIMESTAMP بين الأمرين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«SET @dur = datediff(microsecond, @strt, SYSDATETIME());»"
+    },
+    {
+      "id": "mssql-delete-check",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يعيد run_delete القيمة NULL عندما لا تُحذف الصفوف المطلوبة كلها؟",
+      "options": [
+        "لأنّه يتحقّق من مطابقة الصفوف المتأثّرة للمطلوب",
+        "لأنّ الحذف فشل في المعاملة فتُلغى كلها",
+        "لأنّ الصفوف المحذوفة تُحسب مرّتين في العدّ",
+        "لأنّ الإجراء يُستدعى خارج المعاملة دائماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«SET @mode = CASE WHEN @aff = @n THEN 'delete' ELSE NULL END;»"
+    },
+    {
+      "id": "mssql-table-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم جدولاً ينشئ سكربت الكتابة في SQL Server، وكم فهرساً على آخرها؟",
+      "options": [
+        "ستة جداول وخمسة فهارس على الأخير",
+        "خمسة جداول وأربعة فهارس على الأخير",
+        "ستة جداول وستة فهارس على الأخير",
+        "عشرة جداول وخمسة فهارس على الأوّل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CREATE INDEX scale_write_5_5 on scale_write_5(id5, id4, id3 ,id2, id1);»"
     }
   ]
 }

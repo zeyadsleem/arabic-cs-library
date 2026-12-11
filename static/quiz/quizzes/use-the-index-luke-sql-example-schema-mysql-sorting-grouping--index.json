@@ -18,6 +18,54 @@
         "2"
       ],
       "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة» بفصل الفرز والتجميع في قاعدة بيانات MySQL."
+    },
+    {
+      "id": "eq-then-second-col",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا لا يظهر filesort عند الترتيب حسب product_id وحده مع شرط تساوٍ على sale_date؟",
+      "options": [
+        "لأنّ sale_date ثابت فترتيب product_id محفوظ",
+        "لأنّ product_id مفتاح أساسي في الجدول",
+        "لأنّ MySQL يفرز النتائج في الذاكرة دائماً",
+        "لأنّ الفهرس يحتوي عمود quantity أيضاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتُستخدم خطة التنفيذ نفسها عند الترتيب حسب PRODUCT_ID وحده»"
+    },
+    {
+      "id": "range-breaks-order",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يستلزم استبدال المساواة بـ>= فرزاً صريحاً عند الترتيب حسب product_id؟",
+      "options": [
+        "لأنّ النطاق يضم قيم sale_date كثيرة فيختل الترتيب",
+        "لأنّ علامة >= تمنع استخدام الفهرس في القراءة",
+        "لأنّ product_id لا يصلح للترتيب في MySQL",
+        "لأنّ الفهرس بُني على sale_date تنازلياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يعود السبب إلى تعدّد قيم sale_date داخل النطاق، فتظهر «Using filesort» في الخطة."
+    },
+    {
+      "id": "asc-desc-ignored",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يفعل MySQL بتحديد ASC وDESC في تعريف الفهرس؟",
+      "options": [
+        "يقبله لكنه يتجاهله عند التنفيذ",
+        "يطبّقه فيحذف الحاجة إلى الفرز",
+        "يرفض إنشاء الفهرس بخطأ صريح",
+        "يحوّله إلى فهرس تنازلي منفصل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقبل MySQL تحديد ASC وDESC في تعريف الفهرس، لكنه يتجاهله.»"
     }
   ]
 }

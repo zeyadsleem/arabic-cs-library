@@ -18,6 +18,38 @@
         "0"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة»"
+    },
+    {
+      "id": "sqlite-weekend",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ يومين يستثنيهما شرط strftime في سكربت SQLite؟",
+      "options": [
+        "السبت والأحد معاً",
+        "الأحد وحده دون سائر الأيام",
+        "الجمعة والسبت معاً",
+        "لا يستثني أي يوم من الأسبوع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«WHERE strftime('%w', sale_date) NOT IN (0,6)»"
+    },
+    {
+      "id": "sqlite-sale-id",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يُحسب sale_id في سكربت SQLite؟",
+      "options": [
+        "بتركيب معرّف الفرع والموظف ورقم المولّد",
+        "بتسلسل تلقائي يعرّفه الجدول نفسه",
+        "بقيمة عشوائية تُحسب لكل صف جديد",
+        "بعدد الصفوف المدرجة في الجدول سابقاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«((e.subsidiary_id * 10001 + e.employee_id) * 1801) + gen.n AS sale_id»"
     }
   ]
 }

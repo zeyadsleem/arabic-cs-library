@@ -18,6 +18,54 @@
         "0"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات MySQL.»"
+    },
+    {
+      "id": "mod-employee",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعنيه الشرط MOD(employee_id, 7) = 4 في سكربت المبيعات؟",
+      "options": [
+        "أنّ جزءاً صغيراً من الموظفين لديهم مبيعات",
+        "أنّ كل موظف سابع يُستثنى من المبيعات",
+        "أنّ المبيعات تُوزَّع على سبعة فروع",
+        "أنّ المعرّف يُقسَّم على سبع دفعات إدراج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جزء صغير فقط من الموظفين لديهم مبيعات أصلاً.»"
+    },
+    {
+      "id": "weekend-excluded",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا تحتوي البيانات المولَّدة مبيعات لنهايتي الأسبوع؟",
+      "options": [
+        "لأنّ الشرط يستثني يومَي 1 و7 من DAYOFWEEK",
+        "لأنّ المبيعات لا تُسجَّل إلا أيام العمل الرسمية",
+        "لأنّ RAND(0) لا يولّد قيماً في نهاية الأسبوع",
+        "لأنّ الفهرس على sale_date يمنع تلك القيم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«WHERE DAYOFWEEK(sale_date) NOT IN (1,7)»"
+    },
+    {
+      "id": "fk-columns",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "على أيّ عمودين يقوم المفتاح الأجنبي في جدول sales؟",
+      "options": [
+        "subsidiary_id وemployee_id",
+        "sale_id وemployee_id",
+        "subsidiary_id وsale_date",
+        "employee_id وproduct_id"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CONSTRAINT sales_emp_fk FOREIGN KEY (subsidiary_id, employee_id)»"
     }
   ]
 }
