@@ -17808,7 +17808,7 @@
       },
       {
         "en": "debugging",
-        "ar": "تنقيح الأخطاء",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "part-2--1-programming_terminology",
         "firstSection": "part 2 · 1 programming terminology"
       },
@@ -17910,13 +17910,13 @@
       },
       {
         "en": "getter",
-        "ar": "توابع جلب",
+        "ar": "جلب",
         "firstPage": "part-10--2-access-modifiers",
         "firstSection": "part 10 · 2 access modifiers"
       },
       {
         "en": "getter and setter",
-        "ar": "توابع الجلب والوضع",
+        "ar": "طرق الجلب والوضع",
         "firstPage": "part-10--1-class-hierarchies",
         "firstSection": "part 10 · 1 class hierarchies"
       },
@@ -18036,7 +18036,7 @@
       },
       {
         "en": "iteration",
-        "ar": "تغيّرات التكرار",
+        "ar": "التكرار",
         "firstPage": "part-3--1-loops-with-conditions",
         "firstSection": "part 3 · 1 loops with conditions"
       },
@@ -18108,7 +18108,7 @@
       },
       {
         "en": "methods",
-        "ar": "تابعات",
+        "ar": "طرق",
         "firstPage": "part-8--1-objects-and-methods",
         "firstSection": "part 8 · 1 objects and methods"
       },
