@@ -7,7 +7,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
@@ -63,7 +63,7 @@ const addHeadingIds = (html) =>
     /<h([2-3])([^>]*)>(.*?)<\/h\1>/gs,
     (match, level, attrs, inner) => {
       if (/id=/.test(attrs)) return match;
-      const text = inner.replace(/<[^>]+>/g, '').trim();
+      const text = decodeHtmlEntities(inner.replace(/<[^>]+>/g, '')).trim();
       const id = slugifyHeading(text);
       if (!id) return match;
       return `<h${level}${attrs} id="${id}">${inner}</h${level}>`;
@@ -268,7 +268,7 @@ const extractHeadings = (html) => {
     headings.push({
       depth,
       id,
-      text: match[3].replace(/<[^>]+>/g, '').trim(),
+      text: decodeHtmlEntities(match[3].replace(/<[^>]+>/g, '')).trim(),
     });
   }
   return headings;
@@ -387,14 +387,16 @@ const run = () => {
           untranslated.push(`${book.id}/${chapter.key}--${slug} (lang: ${data.lang})`);
         }
         currentSection = `${book.id}/${chapter.key}--${slug}`;
+        const title = data.title || section.title;
         let html = markdown.render(content);
+        html = dropRepeatedLeadingTitle(html, title);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = wrapExercises(html);
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, data.title || section.title, html);
+        emitSection(book, chapterEntry, slug, title, html);
         count += 1;
       }
 
@@ -434,7 +436,7 @@ const run = () => {
       const chapter = { key: lesson.id, title: lesson.title, sections: [] };
       lesson.pages.forEach((page, index) => {
         const slug = index === 0 ? 'index' : `p${index + 1}`;
-        emitSection(tour, chapter, slug, page.title, withBasePath(page.translation));
+        emitSection(tour, chapter, slug, page.title, dropRepeatedLeadingTitle(withBasePath(page.translation), page.title));
         // Retain both source prose and runnable examples in the book reader.
         {
           const file = path.join(generatedDir, 'sections', `${tour.id}__${chapter.key}--${slug}.json`);
