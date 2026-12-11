@@ -15123,6 +15123,142 @@
       }
     ]
   },
+  "mckinsey-ar": {
+    "terms": [
+      {
+        "en": "adaptability",
+        "ar": "مرونة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "متطلبات المهارات صارت أكثر تحديدًا وتخصصًا"
+      },
+      {
+        "en": "adoption",
+        "ar": "تبني",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "agents",
+        "ar": "وكلاء",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "AI fluency",
+        "ar": "الطلاقة في الذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "AI-enabled agents",
+        "ar": "وكلاء مدعومون بالذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "AI-enabled robots",
+        "ar": "روبوتات مدعومة بالذكاء الاصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مسرد المصطلحات"
+      },
+      {
+        "en": "artificial intelligence",
+        "ar": "ذكاء اصطناعي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "الذكاء الاصطناعي يمسّ كل أنواع العمل"
+      },
+      {
+        "en": "automation",
+        "ar": "أتمتة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "automation potential",
+        "ar": "إمكان الأتمتة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مزيج البشر والوكلاء والروبوتات: سبعة أنماط"
+      },
+      {
+        "en": "capabilities",
+        "ar": "قدرات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "critical thinking",
+        "ar": "تفكير نقدي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "حالات تطبيقية: من شركة مرافق إلى بنك"
+      },
+      {
+        "en": "Gen Z",
+        "ar": "جيل Z",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "generative AI",
+        "ar": "ذكاء اصطناعي توليدي",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "سرعة التغيّر التقني ترفع قيمة المهارات القابلة للنقل"
+      },
+      {
+        "en": "intellectual curiosity",
+        "ar": "فضول فكري",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "roles",
+        "ar": "أدوار",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "Skill Change Index",
+        "ar": "مؤشر تغيّر المهارات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "skills",
+        "ar": "مهارات",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "soft skills",
+        "ar": "مهارات ناعمة",
+        "firstPage": "gen-z-skills--index",
+        "firstSection": "مقدمة"
+      },
+      {
+        "en": "transferable skills",
+        "ar": "مهارات قابلة للنقل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "سرعة التغيّر التقني ترفع قيمة المهارات القابلة للنقل"
+      },
+      {
+        "en": "work activities",
+        "ar": "أنشطة العمل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "المقدمة"
+      },
+      {
+        "en": "workflows",
+        "ar": "سير العمل",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "نظرة سريعة"
+      },
+      {
+        "en": "workforce",
+        "ar": "قوى عاملة",
+        "firstPage": "agents-robots-us--index",
+        "firstSection": "مسرد المصطلحات"
+      }
+    ]
+  },
   "mit-6100l": {
     "course": "mit-6100l",
     "source": "6.100L Introduction to CS and Programming using Python",
