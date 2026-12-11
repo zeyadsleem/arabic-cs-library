@@ -21802,7 +21802,7 @@
       },
       {
         "en": "deterministic sort order",
-        "ar": "ترتيب فرز حتمي",
+        "ar": "ترتيب حتمي",
         "firstPage": "sql-partial-results-fetch-next-page",
         "firstSection": "7.2"
       },
@@ -21868,7 +21868,7 @@
       },
       {
         "en": "explicit sort operation",
-        "ar": "عملية فرز صريحة",
+        "ar": "عملية ترتيب صريحة",
         "firstPage": "sql-sorting-grouping-indexed-order-by",
         "firstSection": "6.1"
       },
@@ -22557,7 +22557,7 @@
       },
       {
         "en": "sort/group algorithm",
-        "ar": "خوارزمية الفرز/التجميع",
+        "ar": "خوارزمية الترتيب/التجميع",
         "firstPage": "sql-sorting-grouping-indexed-group-by",
         "firstSection": "6.3"
       },
