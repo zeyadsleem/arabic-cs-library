@@ -426,8 +426,15 @@ function analyse(courses) {
     }
 
     const raws = [...new Set(kept.map((key) => terms.get(key).rawAr))];
-    const diacriticsOnly =
-      raws.length > 1 && raws.every((raw) => withoutHarakat(raw) === withoutHarakat(raws[0]));
+    // Pairwise: any two of the terms whose spellings differ only by harakat.
+    let diacriticsOnly = false;
+    for (let i = 0; i < raws.length && !diacriticsOnly; i += 1) {
+      for (let j = i + 1; j < raws.length; j += 1) {
+        if (raws[i] !== raws[j] && withoutHarakat(raws[i]) === withoutHarakat(raws[j])) {
+          diacriticsOnly = true;
+        }
+      }
+    }
     const record = {
       ar: [...terms.values()][0].rawAr,
       key: ar,
