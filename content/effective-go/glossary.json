@@ -34,6 +34,12 @@
       "firstSection": "Constants"
     },
     {
+      "en": "constructors and composite literals",
+      "ar": "منشئات وقيم مركّبة",
+      "firstPage": "data--index",
+      "firstSection": "Allocation with new"
+    },
+    {
       "en": "conversions",
       "ar": "تحويلات",
       "firstPage": "interfaces-and-types--index",
@@ -72,6 +78,12 @@
     {
       "en": "interfaces",
       "ar": "واجهات",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Interfaces"
+    },
+    {
+      "en": "interfaces and methods",
+      "ar": "واجهات ودوال",
       "firstPage": "interfaces-and-types--index",
       "firstSection": "Interfaces"
     },
@@ -146,6 +158,12 @@
       "ar": "مبدِّل الأنواع",
       "firstPage": "control-structures--index",
       "firstSection": "if"
+    },
+    {
+      "en": "unused imports and variables",
+      "ar": "استيرادات ومتغيّرات غير مستعملة",
+      "firstPage": "the-blank-identifier--index",
+      "firstSection": "The blank identifier in multiple assignment"
     },
     {
       "en": "variables",
