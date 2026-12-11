@@ -34,7 +34,7 @@ source: https://introtcs.org/
 * إذا كانت لدينا مجموعة متناهية من التعليمات فحسب، بينما قد يكون مدخلنا بطول اعتباطي، فسنحتاج إلى _تكرار_ (_repeat_) التعليمات (أي، _العودة_ عبر الحلقة). ونحتاج إلى آلية تقرّر متى نكرّر ومتى نتوقّف.
 
 
-![/images/introtcs/lec_06_loops-1.webp](/images/introtcs/original-algcomponents.webp){#algcomponentfig .margin}
+![مكوّنات الخوارزمية: تعليمات تُنفَّذ، وحالة أو متغيّرات محلية، وذاكرة للمدخل والحسابات الوسيطة، وآليات لتحديد موضع الذاكرة ومتى تتكرّر التعليمات ومتى يتوقّف التنفيذ](/images/introtcs/original-algcomponents.webp){#algcomponentfig .margin}
 
 
 ::: {.nonmath}
@@ -71,7 +71,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_06_loops-2.webp](/images/introtcs/original-alan-turing-running.webp){#turingrunning .margin  }
+![صورة لآلان تورينغ عدّاءً للمسافات الطويلة، وقد كان قريبًا من الالتحاق بفريق إنجلترا الأولمبي](/images/introtcs/original-alan-turing-running.webp){#turingrunning .margin  }
 
 
 «جدّ» كل نماذج الحوسبة هو _آلة تورينج_.
@@ -161,7 +161,7 @@ State, Label
 
 
 
-![/images/introtcs/lec_06_loops-5.webp](/images/introtcs/original-turingmachine.webp){#turing-machine-fig   }
+![آلة تورينغ: شريط غير محدود الطول، تقرأ عنده رمزًا واحدًا في كل خطوة، وبناءً عليه وعلى حالتها تكتب رمزًا جديدًا وتقرّر الحركة يمينًا أو يسارًا أو البقاء أو التوقّف](/images/introtcs/original-turingmachine.webp){#turing-machine-fig   }
 
 
 التعريف الرسمي لآلات تورينج هو كما يلي:
@@ -555,7 +555,7 @@ MODANDJUMP(X_nonblank[i],X_nonblank[i])
 ونُثبّت __(2)__ باستخدام أفكار مشابهة جدًا. فإذا كان لدينا برنامج $P$ يستخدم $a$ متغيّر مصفوفة و$b$ متغيّرًا قياسيًا، فإننا سننشئ آلة تورينج لها نحو $2^b$ حالة لترميز قيم المتغيّرات القياسية، وأبجدية حجمها نحو $2^a$ حتى نتمكن من ترميز المصفوفات باستخدام شريطنا. (والسبب في أن الأحجام «نحو» $2^a$ و$2^b$ فقط هو أننا نحتاج إلى إضافة بعض الرموز والخطوات لأغراض المساءلة.) وتُحاكي آلة تورينج $M$ كل تكرار من تكرارات البرنامج $P$ بتحديث حالتها وشريطها تبعًا لذلك.
 :::
 
-![/images/introtcs/lec_06_loops-6.webp](/images/introtcs/original-turingmachinevsnandtm.webp){#tmvsnandppfig   }
+![مقارنة بين آلة تورينغ وبرنامج NAND-TM: ذاكرة غير محدودة (الشريط أو المصفوفات) وذاكرة محلية ثابتة (الحالة أو المتغيّرات العددية)، مع وصول إلى موضع واحد في كل خطوة](/images/introtcs/original-turingmachinevsnandtm.webp){#tmvsnandppfig   }
 
 :::  {.proof data-ref="TM-equiv-thm"}
 نبدأ بإثبات اتجاه «إذا» من [TM-equiv-thm](#TM-equiv-thm){.ref}. أي إننا سنبيّن أنه عند إعطائنا آلة تورينج $M$، يمكننا إيجاد برنامج NAND-TM $P_M$ بحيث لكل مدخل $x$، إذا توقّفت $M$ على المدخل $x$ بالخرج $y$ فإن $P_M(x)=y$.
@@ -757,7 +757,7 @@ do blah
 والطريقة التي نستخدم بها `GOTO` لتنفيذ وظيفة أعلى مستوى في NAND-TM تذكّرنا بالطريقة التي تُستخدم بها تعليمات القفز المختلفة هذه لتنفيذ بنيات حلقة أعلى مستوى.
 :::
 
-![/images/introtcs/lec_06_loops-7.webp](/images/introtcs/original-xkcdgoto.webp){#xkcdgotofig .margin  }
+![رسم كاريكاتيري من XKCD عن عبارة GOTO](/images/introtcs/original-xkcdgoto.webp){#xkcdgotofig .margin  }
 
 
 
