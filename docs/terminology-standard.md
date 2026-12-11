@@ -500,12 +500,20 @@ with it. Anything that disagrees is left out and listed after them.
   the ruling, and a checker that reports one as a second name for the other is
   missing the split, not finding a defect.
 
-Four pairs are deliberately absent, because the library does not agree with them
-yet and a ruling written in while the pages say otherwise only turns the check red:
-boolean (the glosses say منطقي in fourteen sites across six courses, while introtcs
-prose says البوليانية forty-seven times), NULL (القيمة الفارغة once, قيمة غير معروفة
-once), DEFAULT (its one gloss says مفتاح أساسي, a wrong gloss rather than a naming
-choice), and tuple (الصفوف and صف across twenty-four sites; no course glosses it زوج).
+Four more, each settled on the corpus rather than on a preference:
+
+- **boolean is منطقي in the computer-science courses and بوليانية in introtcs.** Two
+  spellings, one per book, and that is accepted: fourteen gloss sites say منطقي and
+  introtcs says البوليانية forty-seven times, so neither is a defect and neither book
+  moves. A course that mixes the two inside itself is the defect, not the split.
+- **NULL is the Latin keyword with its gloss, NULL (قيمة غير معروفة).** The keyword stays
+  Latin the way a SQL keyword does; only the gloss is Arabic.
+- **DEFAULT is القيمة الافتراضية.** One site glossed it مفتاح أساسي, which describes what
+  the option resolves to rather than what the word means; it is corrected and logged
+  in `content-src/postgres-internals/defects.md`.
+- **tuple is صف, plural الصفوف** (twenty-four sites). An earlier suggestion of زوج is
+  retired: no course in the library uses it, and a ruling nobody's pages follow is
+  not a ruling.
 
 ## What the tools cannot see
 
