@@ -167,7 +167,7 @@ UPDATE employees
    AND subsidiary_id = 30;
 ```
 
-العبارة اللازمة لإنشاء الفهرس القائم على الدوال:
+الجملة اللازمة لإنشاء الفهرس القائم على الدوال:
 
 ```sql
 CREATE INDEX emp_up_name

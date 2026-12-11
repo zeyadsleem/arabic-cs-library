@@ -1,10 +1,10 @@
 ---
-title: "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الترتيب والتجميع»)"
+title: "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.
 
 ## Indexed Order By (`order by` المفهرس)
 

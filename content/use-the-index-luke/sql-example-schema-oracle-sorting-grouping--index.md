@@ -1,10 +1,10 @@
 ---
-title: "Oracle Example Scripts for “Sorting and Grouping” (سكربتات أمثلة Oracle لـ«الترتيب والتجميع»)"
+title: "Oracle Example Scripts for “Sorting and Grouping” (سكربتات أمثلة Oracle لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/sorting-grouping
 ---
 
-يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.
+يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.
 
 ## Indexed Order By (`order by` المفهرس)
 
@@ -27,7 +27,7 @@ END;
 
 ## Indexed Group By (`group by` المفهرس)
 
-توجد مشكلة خاصة في قاعدة بيانات Oracle (من 11g إلى 19c على الأقل) تظهر عند ترتيب النتيجة المجمَّعة بترتيب الفهرس المعاكس:
+توجد مشكلة خاصة في قاعدة بيانات Oracle (من 11g إلى 19c على الأقل) تظهر عند فرز النتيجة المجمَّعة بترتيب الفهرس المعاكس:
 
 ```sql
 SELECT product_id, sum(eur_value)

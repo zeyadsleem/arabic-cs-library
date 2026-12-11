@@ -166,7 +166,7 @@ SELECT s.sale_date, s.eur_value
 
 اختر أعمدة أقل لتحسين أداء الربط بالتجزئة.
 
-ومع أن إزالة بضعة أعمدة من عبارة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية (ORM). فدعم ما يسمى **partial objects (الكائنات الجزئية)** نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط `FetchType.LAZY` في تعليمة `@Basic`، ويمكن تطبيقه على مستوى الخاصية:
+ومع أن إزالة بضعة أعمدة من جملة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية (ORM). فدعم ما يسمى **partial objects (الكائنات الجزئية)** نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط `FetchType.LAZY` في تعليمة `@Basic`، ويمكن تطبيقه على مستوى الخاصية:
 
 ```
 @Column(name="junk")
@@ -248,7 +248,7 @@ my @sales =
 
 ولا يمكن تحميل أعمدة مختارة فقط من الجدول الجذري — `SalesHead` في هذه الحالة.
 
-ويولّد DBIx::Class 0.08192 عبارة SQL التالية: فهو يجلب جميع الأعمدة من جدول `SALES` والخصائص المختارة من `EMPLOYEES`:
+ويولّد DBIx::Class 0.08192 جملة SQL التالية: فهو يجلب جميع الأعمدة من جدول `SALES` والخصائص المختارة من `EMPLOYEES`:
 
 ```sql
 SELECT me.sale_id,
@@ -280,7 +280,7 @@ $qb->select('partial s.{sale_id, sale_date, eur_value},'
    ->setParameter('dt', $dt, Type::DATETIME);
 ```
 
-تحتوي عبارة SQL المولَّدة الأعمدة المطلوبة، ومرة أخرى `SUBSIDIARY_ID` و`EMPLOYEE_ID` من جدول `SALES`.
+تحتوي جملة SQL المولَّدة الأعمدة المطلوبة، ومرة أخرى `SUBSIDIARY_ID` و`EMPLOYEE_ID` من جدول `SALES`.
 
 ```sql
 SELECT s0_.sale_id       AS sale_id0,
@@ -315,4 +315,4 @@ SELECT s0_.sale_id       AS sale_id0,
 #### Links (روابط)
 
 - [عينات Java وPerl وPHP الكاملة [ZIP]](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)
-- [عبارات `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)
+- [جمل `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)

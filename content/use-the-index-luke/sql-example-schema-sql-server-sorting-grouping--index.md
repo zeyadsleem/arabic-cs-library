@@ -1,10 +1,10 @@
 ---
-title: "SQL Server Scripts for “Sorting and Grouping” (سكربتات SQL Server لـ«الترتيب والتجميع»)"
+title: "SQL Server Scripts for “Sorting and Grouping” (سكربتات SQL Server لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.
 
 ## Indexed Order By (`order by` المفهرس)
 

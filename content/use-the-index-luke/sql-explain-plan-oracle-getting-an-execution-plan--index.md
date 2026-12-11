@@ -7,7 +7,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/oracle/getting-an-execut
 يتضمن عرض خطة تنفيذ، مع القياسات الفعلية، في قاعدة بيانات Oracle ثلاث خطوات:
 
 1. تفعيل القياسات (اختياري)
-2. تنفيذ عبارة SQL
+2. تنفيذ جملة SQL
 3. جلب خطة التنفيذ
 
 ## Activation of the Measurements (تفعيل القياسات)
@@ -18,7 +18,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/oracle/getting-an-execut
 alter session set statistics_level = 'ALL'
 ```
 
-## Executing the SQL Statement (تنفيذ عبارة SQL)
+## Executing the SQL Statement (تنفيذ جملة SQL)
 
 يؤدي تشغيل العبارة إلى تخزين خطة التنفيذ مؤقتاً (منطقة SQL). وإذا كنت قد فعّلت جمع إحصاءات زمن التشغيل، فستُضاف هناك أيضاً.
 

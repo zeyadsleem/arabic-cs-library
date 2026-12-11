@@ -1,5 +1,5 @@
 ---
-title: "Index Filter Predicates (مُسندات ترشيح الفهرس)"
+title: "Index Filter Predicates (مُسندات ترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-filter-predicates
 ---

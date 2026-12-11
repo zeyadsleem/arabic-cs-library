@@ -26,7 +26,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sqlite/operations
 
 ولا تشير التداخلات في خرج خطة الاستعلام إلى عمليات ربط بل إلى استعلامات متداخلة (بما فيها `union` و`except` و`intersect`).
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
 يحتاج SQLite دائماً إلى فهرس من أجل `order by` و`group by` و`distinct`. وإذا لم يوجد فهرس مناسب في النظام قبل تقييم الاستعلام، يُنشأ فهرس مؤقت.
 

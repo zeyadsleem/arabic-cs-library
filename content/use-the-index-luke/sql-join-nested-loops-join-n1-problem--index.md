@@ -150,7 +150,7 @@ SELECT e0_.employee_id AS employee_id0 -- MORE COLUMNS
 
 #### Enabling SQL Logging (تفعيل تسجيل SQL)
 
-فعّل تسجيل SQL أثناء التطوير وراجع عبارات SQL المولَّدة.
+فعّل تسجيل SQL أثناء التطوير وراجع جمل SQL المولَّدة.
 
 [DBIx::Class](https://metacpan.org/release/RIBASUSHI/DBIx-Class-0.082840/view/lib/DBIx/Class/Manual/FAQ.pod#misc)
 
@@ -181,7 +181,7 @@ JPA
 
 وتقدّم معظم أدوات ORM طريقة برمجية لتفعيل تسجيل SQL أيضاً، لكن ذلك ينطوي على خطر نشر الإعداد في الإنتاج عن غير قصد.
 
-ومع أن نهج «الاستعلامات المتداخلة» نمط مضاد، فإنه لا يزال يشرح ربط *الحلقات المتداخلة* شرحاً جيداً؛ فقاعدة البيانات تنفّذ الربط كما تفعله أدوات ORM أعلاه تماماً. ولذلك فإن الفهرسة من أجل ربط الحلقات المتداخلة تشبه الفهرسة من أجل عبارات `select` المعروضة أعلاه؛ أي [فهرس قائم على الدوال](/book/use-the-index-luke/sql-where-clause-functions/index) على جدول `EMPLOYEES` و[فهرس مُدمج](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index) لمُسندات الربط على جدول `SALES`:
+ومع أن نهج «الاستعلامات المتداخلة» نمط مضاد، فإنه لا يزال يشرح ربط *الحلقات المتداخلة* شرحاً جيداً؛ فقاعدة البيانات تنفّذ الربط كما تفعله أدوات ORM أعلاه تماماً. ولذلك فإن الفهرسة من أجل ربط الحلقات المتداخلة تشبه الفهرسة من أجل جمل `select` المعروضة أعلاه؛ أي [فهرس قائم على الدوال](/book/use-the-index-luke/sql-where-clause-functions/index) على جدول `EMPLOYEES` و[فهرس مُدمج](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index) لمُسندات الربط على جدول `SALES`:
 
 ```sql
 CREATE INDEX emp_up_name ON employees (UPPER(last_name))
@@ -227,7 +227,7 @@ q.distinct(true);
 List<Employees> emp = em.createQuery(q).getResultList();
 ```
 
-ويولّد Hibernate 3.6.0 عبارة SQL التالية:
+ويولّد Hibernate 3.6.0 جملة SQL التالية:
 
 ```sql
 select distinct 
@@ -285,7 +285,7 @@ my @employees =
                    });
 ```
 
-ويولّد DBIx::Class 0.08192 عبارة SQL التالية:
+ويولّد DBIx::Class 0.08192 جملة SQL التالية:
 
 ```sql
 SELECT me.employee_id, me.subsidiary_id, me.last_name
@@ -314,7 +314,7 @@ $qb->select('e,s')
 $r = $qb->getQuery()->getResult();
 ```
 
-ويولّد Doctrine 2.0.5 عبارة SQL التالية:
+ويولّد Doctrine 2.0.5 جملة SQL التالية:
 
 ```sql
 SELECT e0_.employee_id AS employee_id0
@@ -393,5 +393,5 @@ Predicate Information (identified by operation id):
 #### Links (روابط)
 
 - [عينات Java وPerl وPHP الكاملة [ZIP]](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)
-- [عبارات `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)
+- [جمل `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)
 - مقال: «[زمن الاستجابة: الأمان مقابل الأداء](https://blog.fatalmind.com/2009/12/22/latency-security-vs-performance/)» عن أزمنة استجابة الشبكة وتطبيقات SQL.

@@ -1,10 +1,10 @@
 ---
-title: "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الترتيب والتجميع»)"
+title: "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.
 
 ## Indexed Order By (`order by` المفهرس)
 
@@ -96,7 +96,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id DESC;
 ```
 
-يرتّب PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يفرز `DESC NULLS LAST` فرزاً صريحاً:
+يُفرز PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يُفرز `DESC NULLS LAST` فرزاً صريحاً:
 
 ```
 EXPLAIN
@@ -166,7 +166,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-يُقرأ الفهرس بالاتجاه المعاكس رغم أن عبارة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية جملة `order by` بالترتيب المعاكس.
+يُقرأ الفهرس بالاتجاه المعاكس رغم أن جملة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية جملة `order by` بالترتيب المعاكس.
 
 ```
 EXPLAIN
