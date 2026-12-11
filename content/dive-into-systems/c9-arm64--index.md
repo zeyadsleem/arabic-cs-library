@@ -582,6 +582,8 @@ Dump of assembler code for function getSmallest:
 
 **الجدول 1. ترجمة `getSmallest()` إلى صيغة goto في C و code C.**
 
+{#TranslateSmallesta64}
+
 **صيغة Goto**
 
 ```c
@@ -889,6 +891,8 @@ Dump of assembler code for function sumUp:
 ويعرض [الجدول 1](#ReverseSumUpa64) صيغتي التجميع و`goto` في C لدالة `sumUp` جنبًا إلى جنب:
 
 **الجدول 1. ترجمة `sumUp()` إلى صيغة goto في C.**
+
+{#ReverseSumUpa64}
 
 **لغة التجميع**
 
@@ -1305,6 +1309,8 @@ Dump of assembler code for function sumr:
 وُضع على كل سطر في شيفرة التجميع السابقة تعليق بترجمته. ويعرض [الجدول 2](#RecursiveTranslationa64) صيغة `goto` المقابلة (يسارًا) وبرنامج C من دون عبارات `goto` (يمينًا):
 
 **الجدول 2. صيغة C Goto وترجمة شيفرة تجميع `sumr()`.**
+
+{#RecursiveTranslationa64}
 
 **صيغة C goto**
 

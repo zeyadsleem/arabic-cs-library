@@ -510,6 +510,8 @@ cmp $0, %eax
 
 **الجدول 6. مقارنة بين function C وصيغة goto المرتبطة بها.**
 
+{#CGoTo32}
+
 **النسخة العادية بلغة C**
 
 ```c
@@ -628,6 +630,8 @@ Dump of assembler code for function getSmallest:
 وترجمة ذلك عكسيًا إلى code C تعطي:
 
 **الجدول 1. ترجمة `getSmallest` إلى صيغة goto بلغة C وإلى code C.**
+
+{#TranslateSmallest32}
 
 **صيغة goto**
 
@@ -901,6 +905,8 @@ Dump of assembler code for function sumUp:
 ويعرض [الجدول 1](#ReverseSumUp32) صيغتي التجميع وgoto بلغة C للدالة `sumUp`:
 
 **الجدول 1. ترجمة sumUp إلى صيغة goto بلغة C.**
+
+{#ReverseSumUp32}
 
 **لغة التجميع**
 
@@ -1324,6 +1330,8 @@ printf("x is %d\n", x);
 
 **الجدول 1. النسخة التكرارية (sumDown) والنسخة العودية (sumr)**
 
+{#RecursiveSum32}
+
 **تكرارية**
 
 ```c
@@ -1372,6 +1380,8 @@ int sumr(int n) {
 كل سطر في شيفرة التجميع السابقة مشروح بترجمته. ويعرض [الجدول 2](#RecursiveTranslation32) صيغة `goto` المقابلة وبرنامج C دون عبارات `goto`:
 
 **الجدول 2. صيغة goto بلغة C وترجمة شيفرة تجميع sumr**
+
+{#RecursiveTranslation32}
 
 **صيغة goto بلغة C**
 

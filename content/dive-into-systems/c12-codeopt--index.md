@@ -720,6 +720,8 @@ for (i = 0; i < rows; i++){
 
 **الجدول 3. مثال على الـ loop fission في الـ loop الخاصة بملء الـ matrices في `main`.**
 
+{#fission}
+
 **النسخة الأصلية**
 
 ```c
