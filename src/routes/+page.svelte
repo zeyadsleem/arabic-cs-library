@@ -2,6 +2,7 @@
   import { books, bookPath, library } from '$lib/content.js';
   import { withBasePath } from '$lib/html.js';
   import { readPosition } from '$lib/reading.js';
+  import { statusLabel, statusClass } from '$lib/status.js';
 
   const cloth = {
     foundations: '#31405a',
@@ -55,65 +56,52 @@
     });
   });
 
-  const statusLabel = (book) =>
-    book.statusText ||
-    ({
-      translated: 'مترجم',
-      'in-progress': 'قيد الإنجاز',
-      planned: 'قيد الترجمة',
-      blocked: 'غير قابل للترجمة',
-      reference: 'مرجع للقراءة',
-    })[book.status] || book.status;
-
-  const statusClass = (book) =>
-    ({
-      translated: 'badge--done',
-      'in-progress': 'badge--progress',
-      planned: 'badge--planned',
-      blocked: 'badge--blocked',
-      reference: 'badge--reference',
-    })[book.status] || 'badge--planned';
 </script>
 
 <svelte:head>
-  <title>{library.library} — مكتبة عربية لعلوم الحاسوب</title>
+  <title>{library.libraryEn || library.library} — Arabic Library for Computer Science</title>
 </svelte:head>
 
 <section class="intro">
   <div class="container">
-    <h1 class="intro__title">{library.library}</h1>
-    <p class="intro__lead">
-      {library.subtitle}: كل كتاب يُترجم كاملاً من مصدره المفتوح ويُنشر هنا
-      للقراءة من المتصفّح مباشرة، بلا حساب ولا إعلانات.
+    <h1 class="intro__title" dir="ltr">{library.libraryEn || library.library}</h1>
+    <p class="intro__title-ar">{library.library}</p>
+    <p class="intro__lead" dir="ltr">
+      {library.subtitleEn || library.subtitle}. Every book is translated in full from
+      its open source and published here to read in the browser, with no account and
+      no ads.
+    </p>
+    <p class="intro__lead intro__lead--ar">
+      {library.subtitle}: كل كتاب يُترجم كاملاً من مصدره المفتوح ويُنشر هنا للقراءة من المتصفّح مباشرة، بلا حساب ولا إعلانات.
     </p>
     <div class="intro__stats">
       <span class="stat"
-        ><b>{translated.length}</b><span>كتاباً مكتملاً</span></span
+        ><b>{translated.length}</b><span>books complete (كتاباً مكتملاً)</span></span
       >
       {#if inProgress.length}
         <span class="stat"
-          ><b>{inProgress.length}</b><span>كتاباً قيد الإنجاز</span></span
+          ><b>{inProgress.length}</b><span>books in progress (كتاباً قيد الإنجاز)</span></span
         >
       {/if}
       <span class="stat"
         ><b>{totalPages.toLocaleString('en-US')}</b
-        ><span>صفحة مترجمة</span></span
+        ><span>pages translated (صفحة مترجمة)</span></span
       >
       <span class="stat"
-        ><b>{library.sections.length}</b><span>قسماً للقراءة</span></span
+        ><b>{library.sections.length}</b><span>sections to read (قسماً للقراءة)</span></span
       >
       <span class="stat"
-        ><b>{queued.length}</b><span>مصدراً في الطابور</span></span
+        ><b>{queued.length}</b><span>sources queued (مصدراً في الطابور)</span></span
       >
     </div>
 
     {#if lastRead?.path}
       <div class="continue-card">
         <p>
-          <span class="continue-card__label">تابع القراءة</span>
+          <span class="continue-card__label">Continue reading (تابع القراءة)</span>
           {lastRead.title}
         </p>
-        <a class="button" href={withBasePath(lastRead.path)}>افتح الموضع</a>
+        <a class="button" href={withBasePath(lastRead.path)}>Open position (افتح الموضع)</a>
       </div>
     {/if}
   </div>
@@ -124,32 +112,32 @@
     <button
       class="chip"
       class:chip--on={filter === 'all'}
-      onclick={() => (filter = 'all')}>الكل ({books.length})</button
+      onclick={() => (filter = 'all')}>All ({books.length})</button
     >
     <button
       class="chip"
       class:chip--on={filter === 'done'}
       onclick={() => (filter = 'done')}
-      >متاح للقراءة ({openForReading.length})</button
+      >Available to read ({openForReading.length})</button
     >
     <button
       class="chip"
       class:chip--on={filter === 'queued'}
       onclick={() => (filter = 'queued')}
-      >قيد الترجمة ({queued.length})</button
+      >In translation ({queued.length})</button
     >
-    <select class="catalogue__sort" bind:value={sort} aria-label="الترتيب">
-      <option value="stage">ترتيب خارطة التعلّم</option>
-      <option value="pages">الأكثر صفحات</option>
-      <option value="title">أبجدياً</option>
+    <select class="catalogue__sort" bind:value={sort} aria-label="Sort (الترتيب)">
+      <option value="stage">Learning path order (ترتيب خارطة التعلّم)</option>
+      <option value="pages">Most pages (الأكثر صفحات)</option>
+      <option value="title">Alphabetical (أبجدياً)</option>
     </select>
     <button
       class="chip"
       onclick={() => (view = view === 'grid' ? 'list' : 'grid')}
-      aria-label="تبديل طريقة العرض"
-      >{view === 'grid' ? 'عرض قائمة' : 'عرض شبكة'}</button
+      aria-label="Switch view (تبديل طريقة العرض)"
+      >{view === 'grid' ? 'List view (عرض قائمة)' : 'Grid view (عرض شبكة)'}</button
     >
-    <span class="catalogue__count">{visible.length} كتاباً</span>
+    <span class="catalogue__count" dir="ltr">{visible.length} books (كتاباً)</span>
   </div>
 
   {#if view === 'grid'}
@@ -166,10 +154,10 @@
             <p class="book-card__author">{book.author}</p>
             <p class="book-card__description">{book.description}</p>
             <span class="book-card__foot">
-              {#if book.pages}<span>{book.pages} صفحة</span>{/if}
+              {#if book.pages}<span>{book.pages} pages (صفحة)</span>{/if}
               <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
               <span class="book-card__cta">
-                {readable(book) ? 'اقرأ ←' : 'التفاصيل ←'}
+                {readable(book) ? 'Read ←' : 'Details ←'}
               </span>
             </span>
           </a>
@@ -188,7 +176,7 @@
             <span class="book-list-row__title">{book.title}</span>
             <span class="book-list-row__author">{book.author}</span>
             <span class="book-list-row__meta"
-              >{book.pages ? `${book.pages} صفحة` : '—'}</span
+              >{book.pages ? `${book.pages} pages` : '—'}</span
             >
             <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
           </a>

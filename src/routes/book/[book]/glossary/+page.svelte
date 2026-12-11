@@ -4,11 +4,11 @@
 </script>
 
 <svelte:head>
-  <title>معجم {book.title}</title>
+  <title>Glossary (معجم) — {book.title}</title>
 </svelte:head>
 
 <article class="glossary">
-  <h1>Glossary / معجم</h1>
+  <h1 dir="ltr" class="glossary__title">Glossary / معجم</h1>
   <table>
     <thead>
       <tr><th>English</th><th>العربيّة</th><th>first appears</th></tr>

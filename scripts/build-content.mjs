@@ -487,7 +487,9 @@ const run = () => {
 
   const manifest = {
     library: library.title,
+    libraryEn: library.titleEn,
     subtitle: library.subtitle,
+    subtitleEn: library.subtitleEn,
     path: { title: learningPath.title, intro: learningPath.intro, stages },
     books,
     sections: flatSections,
