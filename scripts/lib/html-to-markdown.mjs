@@ -165,7 +165,10 @@ const convert = (html, images) => {
         if (value) chunks.push(value);
       } else if (tag === 'table') {
         const value = toTable(inner);
-        if (value) chunks.push(value);
+        // The source names its tables and the prose links to that name, so the
+        // id travels with the table and the renderer puts it on the <table>.
+        const id = match[0].match(/^<table\b[^>]*\sid="([^"]+)"/)?.[1];
+        if (value) chunks.push(id ? `${value}\n\n{#${id}}` : value);
       }
     }
     const tail = inline(segment.slice(cursor));

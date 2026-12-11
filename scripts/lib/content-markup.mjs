@@ -64,6 +64,31 @@ export function normalizeSourceMarkup(source) {
 
 /** @param {import('markdown-it')} markdown @returns {void} */
 export function installSourceAttributes(markdown) {
+  // A `{#id}` line on its own after a table names the table, the way `{#Fig...}`
+  // after an image names the image. Prose links point at that id, so it belongs on
+  // the <table> element; without this the id was dropped and every table
+  // cross-reference in the source pointed at nothing.
+  markdown.core.ruler.push('table_source_attributes', (state) => {
+    const tokens = state.tokens;
+    for (let index = 0; index < tokens.length; index += 1) {
+      if (tokens[index].type !== 'table_close') continue;
+      const next = tokens[index + 1];
+      if (!next || next.type !== 'paragraph_open') continue;
+      const inline = tokens[index + 2];
+      if (!inline || inline.type !== 'inline') continue;
+      const id = inline.content.trim().match(/^\{#([\w:.-]+)\}$/)?.[1];
+      if (!id) continue;
+      const close = tokens[index + 3];
+      if (!close || close.type !== 'paragraph_close') continue;
+      for (let back = index - 1; back >= 0; back -= 1) {
+        if (tokens[back].type !== 'table_open') continue;
+        if (!tokens[back].attrGet('id')) tokens[back].attrSet('id', id);
+        tokens.splice(index + 1, 3);
+        break;
+      }
+    }
+  });
+
   markdown.block.ruler.before('html_block', 'print_only_latex', (state, start, end, silent) => {
     if (state.sCount[start] - state.blkIndent >= 4) return false;
     const position = state.bMarks[start] + state.tShift[start];
