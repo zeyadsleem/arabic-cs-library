@@ -1,5 +1,5 @@
 ---
-title: "قرارات أسلوب Go (1 من 2)"
+title: "Go Style Decisions, part 1 (قرارات أسلوب Go (1 من 2))"
 lang: ar
 source: https://google.github.io/styleguide/go/decisions
 ---

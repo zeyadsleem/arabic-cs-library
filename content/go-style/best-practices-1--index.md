@@ -1,5 +1,5 @@
 ---
-title: "أفضل ممارسات أسلوب Go (1 من 2)"
+title: "Go Style Best Practices, part 1 (أفضل ممارسات أسلوب Go (1 من 2))"
 lang: ar
 source: https://google.github.io/styleguide/go/best-practices
 ---

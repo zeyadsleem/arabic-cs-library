@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على دليل أسلوب Go"
+title: "Go Style (نظرة عامة على دليل أسلوب Go)"
 lang: ar
 source: https://google.github.io/styleguide/go/
 ---
