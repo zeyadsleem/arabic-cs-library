@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/ghc.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)مُصرِّف غلاسكو للغة Haskell
-
-# The Architecture of Open Source Applications (Volume 2) The Glasgow Haskell Compiler (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) مُصرِّف غلاسكو للغة Haskell)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) مُصرِّف غلاسكو للغة Haskell</p>
 
 سايمون مارلو وسايمون بيتون-جونز
 

@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/thousandparsec.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Thousand Parsec
-
-# The Architecture of Open Source Applications (Volume 1) Thousand Parsec (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Thousand Parsec)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Thousand Parsec</p>
 
 Alan Laudicina and Aaron Mavrinac
 

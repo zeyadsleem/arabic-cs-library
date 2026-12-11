@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/mediawiki.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)MediaWiki
-
-# The Architecture of Open Source Applications (Volume 2) MediaWiki (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) MediaWiki)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) MediaWiki</p>
 
 Sumana Harihareswara و Guillaume Paumier
 

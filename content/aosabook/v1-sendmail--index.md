@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/sendmail.html
 ---
 
-هندسة تطبيقات البرمجيات مفتوحة المصدر (المجلد الأول)Sendmail
-
-# The Architecture of Open Source Applications (Volume 1) Sendmail (هندسة تطبيقات البرمجيات مفتوحة المصدر (المجلد الأول) Sendmail)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Sendmail</p>
 
 إريك ألمان
 

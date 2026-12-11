@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/intro1.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)مقدمة
-
-# The Architecture of Open Source Applications (Volume 1) Introduction (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: مقدمة)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) مقدمة</p>
 
 Amy Brown وGreg Wilson
 

@@ -1,5 +1,6 @@
 <script>
   import { books, bookPath, library as manifest } from '$lib/content.js';
+  import { countedNoun, formatCount, pageForms } from '$lib/arabic-count.js';
 
   const stages = $derived(manifest.path.stages);
   const booksById = new Map(books.map((book) => [book.id, book]));
@@ -78,7 +79,10 @@
                 <span class="stage-book__en">{book.titleEn}</span>
                 <p class="stage-book__description">{book.description}</p>
                 <p class="stage-book__facts">
-                  {#if book.pages}<span>{book.pages} صفحة</span>{/if}
+                  {#if book.pages}<span
+                      >{formatCount(book.pages)}
+                      {countedNoun(book.pages, pageForms)}</span
+                    >{/if}
                   {#if book.completeCourse}<span>كورس كامل</span>{/if}
                   <span>{book.author}</span>
                 </p>

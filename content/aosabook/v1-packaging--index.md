@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/packaging.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)حزمة بايثون
-
-# The Architecture of Open Source Applications (Volume 1) Python Packaging (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) حزمة بايثون)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) حزمة بايثون</p>
 
 Tarek Ziadé
 

@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/distsys.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2) هندسة الويب القابلة للتوسع والأنظمة الموزعة
-
-# The Architecture of Open Source Applications (Volume 2) Scalable Web Architecture and Distributed Systems (معمارية تطبيقات المصادر المفتوحة (المجلد 2) هندسة الويب القابلة للتوسع والأنظمة الموزعة)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) هندسة الويب القابلة للتوسع والأنظمة الموزعة</p>
 
 Kate Matsudaira
 

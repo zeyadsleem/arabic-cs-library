@@ -679,7 +679,7 @@
       },
       {
         "en": "acknowledgment",
-        "ar": "شكر وتقدير",
+        "ar": "إقرار بالاستلام",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.2.2"
       },
@@ -687,7 +687,7 @@
         "en": "acronym",
         "ar": "اختصار",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "activation bars",
@@ -759,7 +759,7 @@
         "en": "analogy",
         "ar": "تناظر",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "ancestry",
@@ -769,7 +769,7 @@
       },
       {
         "en": "annotate",
-        "ar": "سجل التغييرات",
+        "ar": "تعليقات توضيحية",
         "firstPage": "v1-mercurial--index",
         "firstSection": ""
       },
@@ -777,7 +777,7 @@
         "en": "annotation",
         "ar": "تعليق توضيحي",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "annotations",
@@ -849,7 +849,7 @@
         "en": "architectures",
         "ar": "بنى معمارية",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "archive",
@@ -879,7 +879,7 @@
         "en": "assets",
         "ar": "أصول",
         "firstPage": "v2-mediawiki--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "MediaWiki"
       },
       {
         "en": "AST",
@@ -1035,7 +1035,7 @@
         "en": "Battle for Wesnoth",
         "ar": "معركة ويسنوث",
         "firstPage": "v1-wesnoth--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Battle for Wesnoth"
       },
       {
         "en": "battle viewer",
@@ -1191,7 +1191,7 @@
         "en": "boot script",
         "ar": "سكربت إقلاع",
         "firstPage": "v1-riak--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Riak وErlang/OTP"
       },
       {
         "en": "bootstrapping",
@@ -1263,19 +1263,19 @@
         "en": "build system",
         "ar": "نظام بناء",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "build tool",
         "ar": "أداة بناء",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "building block",
         "ar": "لبنة بناء",
         "firstPage": "v1-riak--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Riak وErlang/OTP"
       },
       {
         "en": "buildmaster",
@@ -1311,7 +1311,7 @@
         "en": "bytecode",
         "ar": "شيفرة البايت",
         "firstPage": "v2-pypy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "PyPy"
       },
       {
         "en": "C wrappers",
@@ -1347,7 +1347,7 @@
         "en": "caching",
         "ar": "تخزين مؤقت",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "call graph",
@@ -1443,7 +1443,7 @@
         "en": "changeset",
         "ar": "مجموعة تغييرات",
         "firstPage": "v2-ffreleng--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "هندسة إصدارات Firefox"
       },
       {
         "en": "channel bridge",
@@ -1569,7 +1569,7 @@
         "en": "client",
         "ar": "عميل",
         "firstPage": "v1-intro1--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مقدّمة"
       },
       {
         "en": "client-server",
@@ -1617,7 +1617,7 @@
         "en": "clustering",
         "ar": "التجميع",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "co-processing",
@@ -1653,7 +1653,7 @@
         "en": "collaboration platform",
         "ar": "منصّة تعاون",
         "firstPage": "v1-vtk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VTK"
       },
       {
         "en": "collaborative code ownership",
@@ -1731,7 +1731,7 @@
         "en": "compile time",
         "ar": "وقت التصريف",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "compile-time latency",
@@ -1767,7 +1767,7 @@
         "en": "compiler toolkits",
         "ar": "حزم أدوات المُصرِّفات",
         "firstPage": "v1-intro1--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مقدّمة"
       },
       {
         "en": "compilers",
@@ -1905,7 +1905,7 @@
         "en": "content management systems",
         "ar": "أنظمة إدارة المحتوى، CMS",
         "firstPage": "v2-mediawiki--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "MediaWiki"
       },
       {
         "en": "context switch",
@@ -1917,13 +1917,13 @@
         "en": "continuous deployment",
         "ar": "نشر مستمر",
         "firstPage": "v1-integration--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "التكامل المستمر (Continuous Integration)"
       },
       {
         "en": "Continuous Integration",
         "ar": "تكامل مستمر",
         "firstPage": "v1-integration--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "التكامل المستمر (Continuous Integration)"
       },
       {
         "en": "contract",
@@ -2085,7 +2085,7 @@
         "en": "dashboards",
         "ar": "لوحات معلومات",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "data files",
@@ -2349,7 +2349,7 @@
         "en": "directly attached storage",
         "ar": "تخزين موصول مباشرة",
         "firstPage": "v1-hdfs--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "نظام هادوب الموزَّع للملفات (HDFS)"
       },
       {
         "en": "disk I/O bound",
@@ -2391,7 +2391,7 @@
         "en": "distributed version control system",
         "ar": "نظام تحكّم بالإصدارات الموزّع، VCS",
         "firstPage": "v1-mercurial--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Mercurial"
       },
       {
         "en": "distribution",
@@ -2403,7 +2403,7 @@
         "en": "distributions",
         "ar": "توزيعات",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "distro",
@@ -2463,13 +2463,13 @@
         "en": "dynamic languages",
         "ar": "لغات ديناميكية",
         "firstPage": "v2-pypy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "PyPy"
       },
       {
         "en": "dynamic nature",
         "ar": "طابع ديناميكي",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "dynamic root maps",
@@ -2487,13 +2487,13 @@
         "en": "dynamically typed",
         "ar": "ديناميكية الأنواع",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "e-commerce",
         "ar": "تجارة إلكترونية",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "edge cases",
@@ -2529,7 +2529,7 @@
         "en": "embedded Linux",
         "ar": "لينكس المدمج",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "embedded scripting",
@@ -2541,7 +2541,7 @@
         "en": "embedded systems",
         "ar": "الأنظمة المدمجة",
         "firstPage": "v2-freertos--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "FreeRTOS"
       },
       {
         "en": "encapsulation",
@@ -2797,9 +2797,9 @@
       },
       {
         "en": "Flagged Revisions",
-        "ar": "تنقيحات معلَّمة",
+        "ar": "مراجعات موسومة",
         "firstPage": "v2-mediawiki--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "MediaWiki"
       },
       {
         "en": "Fleet",
@@ -2859,7 +2859,7 @@
         "en": "framework",
         "ar": "إطار عمل",
         "firstPage": "v1-thousandparsec--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Thousand Parsec"
       },
       {
         "en": "Free Software Foundation",
@@ -2989,7 +2989,7 @@
       },
       {
         "en": "getter",
-        "ar": "توابع القراءة",
+        "ar": "طرق القراءة",
         "firstPage": "v2-puppet--index",
         "firstSection": "Resource Abstraction Layer"
       },
@@ -3015,7 +3015,7 @@
         "en": "GNU Debugger",
         "ar": "مصحِّح أخطاء GNU",
         "firstPage": "v2-gdb--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "GDB"
       },
       {
         "en": "gossip protocol",
@@ -3207,7 +3207,7 @@
         "en": "high concurrency",
         "ar": "تزامن عالي",
         "firstPage": "v2-nginx--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "nginx"
       },
       {
         "en": "histogram",
@@ -3279,13 +3279,13 @@
         "en": "hypertext",
         "ar": "نصية تشعبية",
         "firstPage": "v1-socialcalc--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "SocialCalc"
       },
       {
         "en": "I/O",
         "ar": "الإدخال/الإخراج",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "I/O latency",
@@ -3339,7 +3339,7 @@
         "en": "immutable",
         "ar": "غير قابلة للتغيير",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "impedance mismatch",
@@ -3555,7 +3555,7 @@
         "en": "interpreter",
         "ar": "مفسِّر",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "interpreters",
@@ -3669,7 +3669,7 @@
         "en": "Just-In-Time",
         "ar": "التصريف الفوري",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "just-in-time compiler",
@@ -3705,7 +3705,7 @@
         "en": "killer app",
         "ar": "تطبيق قاتل",
         "firstPage": "v1-socialcalc--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "SocialCalc"
       },
       {
         "en": "killer application",
@@ -3783,7 +3783,7 @@
         "en": "legacy",
         "ar": "قديمة",
         "firstPage": "v1-integration--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "التكامل المستمر (Continuous Integration)"
       },
       {
         "en": "let it crash",
@@ -3819,7 +3819,7 @@
         "en": "Linux Foundation",
         "ar": "مؤسسة لينكس",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "list",
@@ -3933,7 +3933,7 @@
         "en": "loosely-coupled",
         "ar": "مرتبطة ارتباط ضعيف",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "low latency",
@@ -4095,7 +4095,7 @@
         "en": "master/slave",
         "ar": "رئيسي/تابع",
         "firstPage": "v1-integration--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "التكامل المستمر (Continuous Integration)"
       },
       {
         "en": "MDI",
@@ -4141,7 +4141,7 @@
       },
       {
         "en": "messaging middleware",
-        "ar": "وسائط برمجية للمراسلة",
+        "ar": "طبقة وسيطة برمجية للمراسلة",
         "firstPage": "v2-intro2--index",
         "firstSection": "Contributors"
       },
@@ -4185,7 +4185,7 @@
         "en": "metaphor",
         "ar": "استعارة",
         "firstPage": "v1-socialcalc--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "SocialCalc"
       },
       {
         "en": "metaprogramming",
@@ -4203,11 +4203,11 @@
         "en": "method calls",
         "ar": "استدعاءات أساليب",
         "firstPage": "v1-telepathy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Telepathy"
       },
       {
         "en": "methods",
-        "ar": "دوالّ",
+        "ar": "طرق",
         "firstPage": "v1-violet--index",
         "firstSection": "22.1"
       },
@@ -4503,7 +4503,7 @@
         "en": "network service",
         "ar": "خدمة شبكية",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "network transparency",
@@ -4551,7 +4551,7 @@
         "en": "non-reciprocal",
         "ar": "متبادلية",
         "firstPage": "v1-vtk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VTK"
       },
       {
         "en": "non-regex",
@@ -4569,7 +4569,7 @@
         "en": "null pointer",
         "ar": "مؤشر فارغ",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "object",
@@ -4725,7 +4725,7 @@
         "en": "open source software",
         "ar": "برمجيات مفتوحة المصدر",
         "firstPage": "v2-distsys--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "بنية الويب القابلة للتوسّع والأنظمة الموزّعة"
       },
       {
         "en": "OperationSets",
@@ -4755,7 +4755,7 @@
         "en": "OTP behaviors",
         "ar": "سلوكيات OTP",
         "firstPage": "v1-riak--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Riak وErlang/OTP"
       },
       {
         "en": "overdesigned",
@@ -4833,13 +4833,13 @@
         "en": "parsec",
         "ar": "فرسخ",
         "firstPage": "v1-thousandparsec--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Thousand Parsec"
       },
       {
         "en": "parser",
         "ar": "مُحلِّل",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "parser functions",
@@ -4917,7 +4917,7 @@
         "en": "permissive",
         "ar": "متساهلة",
         "firstPage": "v1-vtk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VTK"
       },
       {
         "en": "persistence",
@@ -4935,7 +4935,7 @@
         "en": "petabyte",
         "ar": "بيتابايت",
         "firstPage": "v1-hdfs--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "نظام هادوب الموزَّع للملفات (HDFS)"
       },
       {
         "en": "pipeline",
@@ -4983,13 +4983,13 @@
         "en": "plugin",
         "ar": "إضافة",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "plugin mechanism",
         "ar": "آلية إضافات",
         "firstPage": "v1-intro1--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مقدّمة"
       },
       {
         "en": "plugins",
@@ -5259,7 +5259,7 @@
         "en": "PSTN",
         "ar": "شبكة الهاتف العمومية المحولة",
         "firstPage": "v1-asterisk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Asterisk"
       },
       {
         "en": "public class API",
@@ -5277,7 +5277,7 @@
         "en": "Python",
         "ar": "بايثون",
         "firstPage": "v2-pypy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "PyPy"
       },
       {
         "en": "Python packaging",
@@ -5289,7 +5289,7 @@
         "en": "QA",
         "ar": "ضمان الجودة",
         "firstPage": "v2-ffreleng--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "هندسة إصدارات Firefox"
       },
       {
         "en": "quality-of-service",
@@ -5361,7 +5361,7 @@
         "en": "rapid release",
         "ar": "نظام الإصدارات السريع",
         "firstPage": "v2-ffreleng--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "هندسة إصدارات Firefox"
       },
       {
         "en": "rationales",
@@ -5397,13 +5397,13 @@
         "en": "real-time",
         "ar": "فوري",
         "firstPage": "v1-graphite--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Graphite"
       },
       {
         "en": "real-time operating system",
         "ar": "RTOS، تشغيل وقت حقيقي",
         "firstPage": "v2-freertos--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "FreeRTOS"
       },
       {
         "en": "Real-time Transport Protocol",
@@ -5433,7 +5433,7 @@
         "en": "recipes",
         "ar": "وصفات",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "records",
@@ -5481,7 +5481,7 @@
         "en": "refactoring",
         "ar": "إعادة الهيكلة",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "reference counting",
@@ -5523,7 +5523,7 @@
         "en": "reflective reasoning",
         "ar": "استدلال انعكاسي",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "regeneration",
@@ -5565,7 +5565,7 @@
         "en": "regression tests",
         "ar": "اختبارات الانحدار",
         "firstPage": "v1-cmake--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "CMake"
       },
       {
         "en": "regressions",
@@ -5799,7 +5799,7 @@
         "en": "ruleset",
         "ar": "مجموعة قواعد",
         "firstPage": "v1-thousandparsec--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Thousand Parsec"
       },
       {
         "en": "run time error",
@@ -5829,7 +5829,7 @@
         "en": "runtime",
         "ar": "وقت التشغيل",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "runtime system",
@@ -5853,7 +5853,7 @@
         "en": "sanity-checking",
         "ar": "تحقّق من السلامة",
         "firstPage": "v2-ffreleng--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "هندسة إصدارات Firefox"
       },
       {
         "en": "scaffolding",
@@ -5901,7 +5901,7 @@
         "en": "scientific workflows",
         "ar": "سير العمل العلمي",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "Scope",
@@ -6021,7 +6021,7 @@
         "en": "server",
         "ar": "خادم",
         "firstPage": "v1-intro1--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مقدّمة"
       },
       {
         "en": "server processes",
@@ -6063,7 +6063,7 @@
         "en": "session bus",
         "ar": "ناقل الجلسة",
         "firstPage": "v1-telepathy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Telepathy"
       },
       {
         "en": "Session Description Protocol",
@@ -6303,7 +6303,7 @@
         "en": "software architecture",
         "ar": "معمارية البرمجيات",
         "firstPage": "v1-intro1--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مقدّمة"
       },
       {
         "en": "solid-state drives",
@@ -6327,7 +6327,7 @@
         "en": "stabilized branch",
         "ar": "فرع مستقر",
         "firstPage": "v2-yocto--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "مشروع Yocto"
       },
       {
         "en": "stack",
@@ -6393,7 +6393,7 @@
         "en": "static analysis",
         "ar": "تحليل ساكن",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "static class member",
@@ -6405,7 +6405,7 @@
         "en": "static compiler",
         "ar": "مترجَم ساكن",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "static files",
@@ -6417,7 +6417,7 @@
         "en": "static nature",
         "ar": "طابع ساكن",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "static single assignment",
@@ -6429,7 +6429,7 @@
         "en": "statically typed",
         "ar": "ساكنة الأنواع",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "stepping",
@@ -6477,7 +6477,7 @@
         "en": "stream",
         "ar": "يبثّ",
         "firstPage": "v1-hdfs--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "نظام هادوب الموزَّع للملفات (HDFS)"
       },
       {
         "en": "streaming",
@@ -6561,13 +6561,13 @@
         "en": "supervision trees",
         "ar": "أشجار إشراف",
         "firstPage": "v1-riak--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Riak وErlang/OTP"
       },
       {
         "en": "supervisors",
         "ar": "مشرفين",
         "firstPage": "v1-riak--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Riak وErlang/OTP"
       },
       {
         "en": "surface normals",
@@ -6639,7 +6639,7 @@
         "en": "system bus",
         "ar": "ناقل النظام",
         "firstPage": "v1-telepathy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Telepathy"
       },
       {
         "en": "system introspection",
@@ -6759,7 +6759,7 @@
         "en": "test driver",
         "ar": "أداة تشغيل اختبارات",
         "firstPage": "v1-cmake--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "CMake"
       },
       {
         "en": "test harness",
@@ -7017,7 +7017,7 @@
         "en": "Tubes",
         "ar": "أنابيب",
         "firstPage": "v1-telepathy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Telepathy"
       },
       {
         "en": "tuples",
@@ -7035,7 +7035,7 @@
         "en": "umbrella project",
         "ar": "مشروع ممبِّر",
         "firstPage": "v1-llvm--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "LLVM"
       },
       {
         "en": "Undo",
@@ -7119,7 +7119,7 @@
         "en": "user-facing API",
         "ar": "واجهة المستخدم",
         "firstPage": "v2-yesod--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Yesod"
       },
       {
         "en": "variable expansion",
@@ -7209,7 +7209,7 @@
         "en": "visualization",
         "ar": "تمثيل مرئي",
         "firstPage": "v1-vistrails--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "VisTrails"
       },
       {
         "en": "Visualization Toolkit",
@@ -7227,7 +7227,7 @@
         "en": "VoIP",
         "ar": "صوت عبر بروتوكول الإنترنت",
         "firstPage": "v1-asterisk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Asterisk"
       },
       {
         "en": "volume rendering",
@@ -7275,13 +7275,13 @@
         "en": "well-known names",
         "ar": "أسماء معروفة",
         "firstPage": "v1-telepathy--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Telepathy"
       },
       {
         "en": "Wesnoth Markup Language",
         "ar": "لغة ترميز ويسنوث",
         "firstPage": "v1-wesnoth--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Battle for Wesnoth"
       },
       {
         "en": "whitespace delimited",
@@ -7323,7 +7323,7 @@
         "en": "wiki",
         "ar": "ويكي",
         "firstPage": "v1-socialcalc--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "SocialCalc"
       },
       {
         "en": "wikitext",
@@ -7335,7 +7335,7 @@
         "en": "wildcard",
         "ar": "محرف البدل",
         "firstPage": "v1-asterisk--index",
-        "firstSection": "The Architecture of Open Source Applications"
+        "firstSection": "Asterisk"
       },
       {
         "en": "wire protocol",
@@ -37526,6 +37526,43 @@
       }
     ]
   },
+  "nand2tetris-2": {
+    "course": "nand2tetris-2",
+    "source": "The Elements of Computing Systems (Projects 7-12)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "API",
+        "ar": "واجهة برمجة تطبيقات",
+        "firstPage": "project07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "bootstrap",
+        "ar": "شيفرة التهيئة",
+        "firstPage": "project07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "CompilationEngine",
+        "ar": "مُحَلِّل نحوي",
+        "firstPage": "project10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "OS",
+        "ar": "نظام تشغيل",
+        "firstPage": "project12--index",
+        "firstSection": ""
+      },
+      {
+        "en": "parsing",
+        "ar": "تفكيك",
+        "firstPage": "project10--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "ocaml-cs3110": {
     "course": "ocaml-cs3110",
     "source": "content/ocaml-cs3110",
@@ -37829,8 +37866,8 @@
       {
         "en": "buffer cache",
         "ar": "مخزن التخزين المؤقت",
-        "firstPage": "file-implementation--index",
-        "firstSection": "40.7"
+        "firstPage": "file-journaling--index",
+        "firstSection": "42.1 A Detailed Example"
       },
       {
         "en": "buffer overflow",
@@ -37858,7 +37895,7 @@
       },
       {
         "en": "callback",
-        "ar": "استدعاء مرتد",
+        "ar": "استدعاء راجع",
         "firstPage": "dist-afs--index",
         "firstSection": "50.4"
       },
@@ -38013,7 +38050,7 @@
         "firstSection": "2"
       },
       {
-        "en": "CPU counters",
+        "en": "CPU meters",
         "ar": "عدّادات المعالج",
         "firstPage": "cpu-api--index",
         "firstSection": "5.6"
@@ -38375,8 +38412,8 @@
       {
         "en": "fragmentation",
         "ar": "تجزئة",
-        "firstPage": "file-ffs--index",
-        "firstSection": "41.1"
+        "firstPage": "vm-freespace--index",
+        "firstSection": "Chapter 17 Free-Space Management"
       },
       {
         "en": "frame pointer",
@@ -38401,12 +38438,6 @@
         "ar": "وسائط الدوال",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.1"
-      },
-      {
-        "en": "Gantt chart",
-        "ar": "مخطّط جانت",
-        "firstPage": "cpu-sched--index",
-        "firstSection": "7.5"
       },
       {
         "en": "garbage collection",
@@ -39570,8 +39601,8 @@
       {
         "en": "single sign-on",
         "ar": "دخول موحّد",
-        "firstPage": "security-distributed--index",
-        "firstSection": "57.7"
+        "firstPage": "security-crypto--index",
+        "firstSection": "56.7 At-Rest Data Encryption"
       },
       {
         "en": "solid-state drives",
@@ -39648,8 +39679,8 @@
       {
         "en": "starvation",
         "ar": "تجويع",
-        "firstPage": "cpu-sched--index",
-        "firstSection": "7.7"
+        "firstPage": "file-disks--index",
+        "firstSection": "Homework"
       },
       {
         "en": "state management",
@@ -39689,9 +39720,9 @@
       },
       {
         "en": "superblock",
-        "ar": "كتلة عليا",
-        "firstPage": "file-implementation--index",
-        "firstSection": "40.2"
+        "ar": "كتلة فائقة",
+        "firstPage": "file-ffs--index",
+        "firstSection": "Chapter 41 Locality and The Fast File System"
       },
       {
         "en": "superuser",
@@ -39869,19 +39900,19 @@
       },
       {
         "en": "TLB",
-        "ar": "مخزن الترجمة الجانبي",
+        "ar": "مخزن الترجمة المؤقت",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
       {
         "en": "TLB hit",
-        "ar": "إصابة في مخزن الترجمة المؤقت",
+        "ar": "إصابة في TLB",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.1"
       },
       {
         "en": "TLB miss",
-        "ar": "إخفاق في مخزن الترجمة المؤقت",
+        "ar": "إخفاق في TLB",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.1"
       },
@@ -40019,7 +40050,7 @@
       },
       {
         "en": "virtual runtime",
-        "ar": "زمن التشغيل الظاهري",
+        "ar": "زمن التشغيل الافتراضي",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.7"
       },

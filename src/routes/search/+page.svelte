@@ -1,6 +1,11 @@
 <script>
   import searchIndex from '$lib/generated/search-index.json';
   import { sectionPath } from '$lib/content.js';
+  import {
+    countedNoun,
+    formatCount,
+    sectionOnlyForms,
+  } from '$lib/arabic-count.js';
   import { page } from '$app/state';
   import { browser } from '$app/environment';
 
@@ -61,7 +66,9 @@
 <div class="container search-hero">
   <h1>البحث في الكتب</h1>
   <p class="page__lead">
-    ابحث في {searchIndex.sections.length} قسماً داخل كل الكتب المترجمة.
+    ابحث في {formatCount(searchIndex.sections.length)}
+    {countedNoun(searchIndex.sections.length, sectionOnlyForms)} داخل كل الكتب
+    المترجمة.
   </p>
 </div>
 

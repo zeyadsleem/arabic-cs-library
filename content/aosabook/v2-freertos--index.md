@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/freertos.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)FreeRTOS
-
-# The Architecture of Open Source Applications (Volume 2) FreeRTOS (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) FreeRTOS)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) FreeRTOS</p>
 
 كريستوفر سفيك
 
