@@ -33,5 +33,33 @@
     "kind": "clipped-arabic",
     "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
     "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c1-building-abstractions-with-procedures--index.md",
+    "kind": "clipped-arabic",
+    "text": "#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمحمولات) {#sec-1-1-6}",
+    "reason": "Recorded correction: the heading said المسندات while the course's glossary row and every page say محمول for predicate, and المسند appeared once in the whole course. The Arabic changed on purpose; the reason is in the commit message that made it."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c2-building-abstractions-with-data--2-2.md",
+    "kind": "clipped-arabic",
+    "text": "#### Mapping over trees (التعيين على الأشجار)",
+    "reason": "Recorded correction: the heading said الإسناد, which is this course's word for assignment; mapping is التعيين, the word 2.2.3's own prose uses for it four times. The Arabic changed on purpose and the reason is in the commit message that made it."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c4-metalinguistic-abstraction--index.md",
+    "kind": "clipped-arabic",
+    "text": "#### Sequences (التسلسلات)",
+    "reason": "Recorded correction: the heading said التتابعات while the course says تسلسل for sequence on 17 of its 19 pages, this page's own body included, and this heading's body is the one that says تتابع التعابير. The Arabic changed on purpose and the reason is in the commit message that made it."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c1-building-abstractions-with-procedures--1-3.md",
+    "kind": "clipped-arabic",
+    "text": "#### 1.3.1 Procedures as Arguments (الإجراءات كمعطيات) {#sec-1-3-1}",
+    "reason": "Recorded correction: the heading said كوسائط while argument is معطيات in the course's glossary and at every site on this page that the source calls an argument; وسيط is now the settled name for parameter. The Arabic changed on purpose and the reason is in the commit message that made it."
   }
 ]
