@@ -509,6 +509,7 @@
     "/book/hpbn/brief-history-of-http/index/": "quizzes/hpbn-brief-history-of-http--index.json",
     "/book/hpbn/building-blocks-of-udp/index/": "quizzes/hpbn-building-blocks-of-udp--index.json",
     "/book/hpbn/introduction-to-wireless-networks/index/": "quizzes/hpbn-introduction-to-wireless-networks--index.json",
+    "/book/hpbn/optimizing-for-mobile-networks/index/": "quizzes/hpbn-optimizing-for-mobile-networks--index.json",
     "/book/hpbn/primer-on-browser-networking/index/": "quizzes/hpbn-primer-on-browser-networking--index.json",
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": "quizzes/hpbn-primer-on-latency-and-bandwidth--index.json",
     "/book/hpbn/server-sent-events-sse/index/": "quizzes/hpbn-server-sent-events-sse--index.json",
