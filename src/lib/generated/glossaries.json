@@ -18539,6 +18539,30 @@
         "firstSection": "Some speculative history"
       },
       {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptology",
+        "ar": "علم التشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptosystem",
+        "ar": "نظام تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decryption",
+        "ar": "فك تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
         "en": "diffusion",
         "ar": "انتشار",
         "firstPage": "ch02--index",
@@ -18563,6 +18587,12 @@
         "firstSection": "Frequency analysis"
       },
       {
+        "en": "initialization vector",
+        "ar": "متجه التهيئة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
         "en": "key",
         "ar": "مفتاح",
         "firstPage": "ch01--index",
@@ -18573,6 +18603,12 @@
         "ar": "قرص واحد",
         "firstPage": "ch01--index",
         "firstSection": "Defending Caesar against frequency analysis: Vigenère and the one-time pad"
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "ch02--index",
+        "firstSection": ""
       },
       {
         "en": "public key",
