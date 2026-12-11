@@ -8,6 +8,7 @@ import {
   countArabicTokens,
   glossaryRowMatch,
   loadSenseSplits,
+  stripBookAsides,
   suspectTokens,
 } from '../scripts/lib/gloss-shapes.mjs';
 
@@ -96,4 +97,16 @@ test('a glossary row matches its page through the four folds, and a real gap sti
   // A real gap still misses: the page glosses the activity, not the term.
   assert.equal(glossaryRowMatch('مراقب التقاطع', page), null);
   assert.equal(glossaryRowMatch('كلمة', page), null);
+});
+
+test('a blockquote is the book talking about the term, not using it', () => {
+  const quoted = 'نكتب الشرط هكذا.\n> بالقابلية للقسمة على 4: أي أن الباقي صفر.\nثم نمضي.';
+  // The headword appears only inside the blockquote, so the page does not carry it.
+  assert.equal(glossaryRowMatch('القابلية للقسمة على 4', quoted), null);
+  // The same words in the page's own prose are a hit.
+  const prose = 'نكتب الشرط هكذا: بالقابلية للقسمة على 4، أي أن الباقي صفر.';
+  assert.ok(glossaryRowMatch('القابلية للقسمة على 4', prose));
+  // A footnote definition is the same kind of aside.
+  const footnote = 'نتحدث عن الأعداد.\n[^1]: بالقابلية للقسمة على 4 تعني الباقي صفر.';
+  assert.equal(glossaryRowMatch('القابلية للقسمة على 4', footnote), null);
 });

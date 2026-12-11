@@ -199,6 +199,23 @@ export function foldPronoun(key, known) {
 // A headword carrying a Latin token (واجهة Web Animations) is compared without
 // it, because the page writes the Latin name and the Arabic around it.
 
+// The book talking about a term is not the book using it. A translator's note in
+// a blockquote ("بالقابلية للقسمة على 4") was counted as the term's appearance and
+// moved a glossary row onto the wrong page, so asides come out before the
+// comparison.
+//
+// Blockquotes and footnote definitions come out. A caption and a parenthetical
+// aside are the same argument, but they are left in on purpose: a gloss lives
+// inside parentheses (**term (المصطلح)**), so stripping parentheses would delete
+// the very thing being looked for, and a caption cannot be told from a sentence
+// without reading the page. Blockquotes alone, as agreed.
+export function stripBookAsides(text) {
+  return String(text)
+    .split('\n')
+    .filter((line) => !/^\s*>/.test(line) && !/^\s*\[\^[^\]]+\]:/.test(line))
+    .join('\n');
+}
+
 // The consonants of a word: long vowels, the article, the taa marbuta and the
 // final haa come off, so وسائط and وسيط land on the same letters.
 export function arabicSkeleton(word) {
@@ -209,7 +226,7 @@ export function arabicSkeleton(word) {
 }
 
 export function glossaryRowMatch(headword, pageText) {
-  const page = arabicKey(pageText);
+  const page = arabicKey(stripBookAsides(pageText));
   if (!page) return null;
   const name = arabicKey(headword);
   if (name && page.includes(name)) return 'name';
