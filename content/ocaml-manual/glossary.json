@@ -203,6 +203,12 @@
       "firstSection": "19.2.5"
     },
     {
+      "en": "debugging",
+      "ar": "تصحيح الأخطاء",
+      "firstPage": "ch20--index",
+      "firstSection": "20.1"
+    },
+    {
       "en": "environment variables",
       "ar": "متغيّرات بيئة",
       "firstPage": "ch26--index",
