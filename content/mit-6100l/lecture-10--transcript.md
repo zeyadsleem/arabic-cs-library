@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-10
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير (Full transcript of lecture 10: Lists and Mutability)"
+title: "Full transcript of lecture 10: Lists and Mutability (التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير)"
 ---
 
 # Full transcript of lecture 10: Lists, Mutability (التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير)

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-08
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 8: الدوال بوصفها كائنات (Full transcript of lecture 8: Functions as Objects)"
+title: "Full transcript of lecture 8: Functions as Objects (التفريغ الكامل للمحاضرة 8: الدوال بوصفها كائنات)"
 ---
 
 # Full transcript of lecture 8: Functions as Objects (التفريغ الكامل للمحاضرة 8: الدوال بوصفها كائنات)

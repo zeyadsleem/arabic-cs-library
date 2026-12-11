@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-08
 slug: notes
 lang: ar
-title: "المحاضرة 8: الدوال ككائنات (Functions as Objects)"
+title: "Functions as Objects (المحاضرة 8: الدوال ككائنات)"
 ---
 
 # Functions as objects (المحاضرة 8: الدوال ككائنات)

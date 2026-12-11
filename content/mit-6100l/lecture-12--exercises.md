@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-12
 slug: exercises
 lang: ar
-title: "المحاضرة 12: تمرين الإصبع وحلّه الرسمي — عدّ الجذور التربيعية (Finger Exercises, count square roots)"
+title: "Finger Exercises, count square roots (المحاضرة 12: تمرين الإصبع وحلّه الرسمي — عدّ الجذور التربيعية)"
 ---
 
 # Finger Exercises Lecture 12 (المحاضرة 12: تمرين الإصبع وحلّه الرسمي — **count square roots (عدّ الجذور التربيعية)**)

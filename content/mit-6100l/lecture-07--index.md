@@ -3,7 +3,7 @@ title: "Lecture 7: Decomposition, abstraction, functions (المحاضرة 7: ا
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Qf6OVR8MLnU" title="المحاضرة 7: التفكيك (Decomposition) والتجريد (Abstraction) والدوال (Functions)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Qf6OVR8MLnU" title="Functions (المحاضرة 7: التفكيك (Decomposition) والتجريد (Abstraction) والدوال)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-12
 slug: notes
 lang: ar
-title: "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء (List Comprehension, Functions as Objects, Testing, and Debugging)"
+title: "List Comprehension, Functions as Objects, Testing, and Debugging (المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء)"
 ---
 
 # List comprehensions, functions as objects, testing, debugging (المحاضرة 12: قوائم الفهم (List Comprehensions)، والدوال ككائنات (Functions as Objects)، والاختبار (Testing)، وتصحيح الأخطاء)

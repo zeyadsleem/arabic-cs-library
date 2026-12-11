@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-11
 slug: exercises
 lang: ar
-title: "المحاضرة 11: تمرين الإصبع وحلّه الرسمي — الحذف ثم الترتيب (Finger Exercises, remove and sort)"
+title: "Finger Exercises, remove and sort (المحاضرة 11: تمرين الإصبع وحلّه الرسمي — الحذف ثم الترتيب)"
 ---
 
 # Finger Exercises Lecture 11 (المحاضرة 11: تمرين الإصبع وحلّه الرسمي — **remove and sort (الحذف ثم الترتيب)**)

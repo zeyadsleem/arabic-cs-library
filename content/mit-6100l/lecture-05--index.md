@@ -3,7 +3,7 @@ title: "Lecture 5: Floats and approximation methods (المحاضرة 5: الأ�
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/OF2sr5e7PrY" title="المحاضرة 5: الأعداد العشرية العائمة (Floats) وطرق التقريب (Approximation)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/OF2sr5e7PrY" title="Approximation (المحاضرة 5: الأعداد العشرية العائمة (Floats) وطرق التقريب)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

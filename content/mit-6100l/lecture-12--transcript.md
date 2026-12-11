@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-12
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء (Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging)"
+title: "Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging (النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء)"
 ---
 
 # Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging (النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء)

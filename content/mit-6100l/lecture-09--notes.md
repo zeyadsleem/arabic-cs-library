@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-09
 slug: notes
 lang: ar
-title: "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)"
+title: "Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)"
 ---
 
 # Lambda functions, tuples and lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists))

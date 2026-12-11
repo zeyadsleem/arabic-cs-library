@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)"
+title: "Cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/hpsp-LQurco" title="المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/hpsp-LQurco" title="Cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 
