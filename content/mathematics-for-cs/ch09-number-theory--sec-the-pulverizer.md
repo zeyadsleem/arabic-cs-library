@@ -1,10 +1,10 @@
 ---
-title: "المُسحِق"
+title: "9.2.2 The Pulverizer (المُسحِق)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# المُسحِق
+# 9.2.2 The Pulverizer (المُسحِق)
 
 سنستفيد كثيرًا من الحقيقة الأساسية التالية:
 

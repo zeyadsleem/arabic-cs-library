@@ -1,10 +1,10 @@
 ---
-title: "تقريب المجاميع"
+title: "14.3 Approximating Sums (تقريب المجاميع)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# تقريب المجاميع
+# 14.3 Approximating Sums (تقريب المجاميع)
 
 لسوء الحظ، ليس من الممكن دائمًا إيجاد تعبير مغلق لمجموع. فمثلًا، لا تُعرف صيغة مغلقة لـ
 

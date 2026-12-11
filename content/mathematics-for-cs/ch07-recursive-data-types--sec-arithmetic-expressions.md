@@ -1,10 +1,10 @@
 ---
-title: "التعبيرات الحسابية"
+title: "7.4 Arithmetic Expressions (التعبيرات الحسابية)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# التعبيرات الحسابية
+# 7.4 Arithmetic Expressions (التعبيرات الحسابية)
 
 تقييم التعبيرات خاصية مفتاحية من خصائص لغات البرمجة، وعدّ التعبيرات نوع بيانات عوديًّا مفتاحٌ لفهم كيف يمكن معالجتها.
 
