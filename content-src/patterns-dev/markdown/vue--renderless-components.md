@@ -16,7 +16,7 @@ Imagine you have a toggle UI element that needs to be used in different parts of
 
 We could just create three different toggle components for the example above, however, we can observe that each toggle element has the same logic and behavior. Each toggle has an inactive and active state that’s being tracked with a component data property (e.g. `checked`). When a toggle is clicked, its component state is switched from inactive to active and vice versa (i.e. `checked = !checked`).
 
-Here’s a visual that displays how each component’s `` and `` sections are constructed:
+Here’s a visual that displays how each component’s `<template>` and `<script>` sections are constructed:
 
 ![Visuals of different toggles](/images/patterns-dev/vue-renderless-components-1-renderless_toggles_visual.webp)
 
@@ -96,7 +96,7 @@ The ability to have the parent component dictate what should be rendered is made
 
 Slots allow the parent component to inject template content into a child component and can be considered to be like props but instead of passing down JavaScript values, they allow the passing of template fragments down to children components.
 
-Let’s begin creating our renderless toggle component. In the `` section of the component, we’ll have the stateful logic responsible in toggling a `checkbox` state value.
+Let’s begin creating our renderless toggle component. In the `<script>` section of the component, we’ll have the stateful logic responsible in toggling a `checkbox` state value.
 
 ```javascript
 <script setup>
@@ -118,7 +118,7 @@ Let’s begin creating our renderless toggle component. In the `` section of the
 </script>
 ```
 
-In the `` section of the component, we’ll use the special `` element to dictate that this is where the parent-provided template content will be.
+In the `<template>` section of the component, we’ll use the special `<slot>` element to dictate that this is where the parent-provided template content will be.
 
 ```javascript
 <template>
@@ -148,7 +148,7 @@ In the `` section of the component, we’ll use the special `` element to dictat
 </script>
 ```
 
-We’ll need the `checkbox` and `toggleCheckbox()` properties available in the parent when we declare the template we want to be rendered in the child. To do this, we can pass these properties to the `` outlet like we pass down props to a component.
+We’ll need the `checkbox` and `toggleCheckbox()` properties available in the parent when we declare the template we want to be rendered in the child. To do this, we can pass these properties to the `<slot></slot>` outlet like we pass down props to a component.
 
 ```javascript
 <template>
@@ -192,7 +192,7 @@ In the parent component, we’ll now attempt to render three different toggle el
 </script>
 ```
 
-Now, we can attempt to render the `` and whatever we place in the children of the component will be the template slot content rendered.
+Now, we can attempt to render the `<ToggleComponent>` and whatever we place in the children of the component will be the template slot content rendered.
 
 ```javascript
 <template>
@@ -216,7 +216,7 @@ Now, we can attempt to render the `` and whatever we place in the children of th
 </script>
 ```
 
-As we render the component slot content, we’ll need access to the properties in the child component scope (`checkbox` and `toggleCheckbox()`). Since we’ve passed these attributes to the slot outlet earlier (``), we can use the `v-slot` directive to receive these slot props.
+As we render the component slot content, we’ll need access to the properties in the child component scope (`checkbox` and `toggleCheckbox()`). Since we’ve passed these attributes to the slot outlet earlier (`<slot :checkbox="checkbox" :toggleCheckbox="toggleCheckbox"></slot>`), we can use the `v-slot` directive to receive these slot props.
 
 ```javascript
 <template>

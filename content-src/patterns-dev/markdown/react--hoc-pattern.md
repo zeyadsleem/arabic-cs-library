@@ -266,7 +266,7 @@ Reach for a different tool when:
 
 - **The behavior needs to be customised per call site.** A hook is more honest about that: it lives inside the component and the customisation reads top-to-bottom.
 - **You only need it in one or two places.** A HOC’s overhead (extra component, extra indirection) only pays off when reuse is real.
-- **The “shared logic” is just a styled wrapper.** That is what composition with children is for — `{...}` beats `withCard(...)` every time.
+- **The “shared logic” is just a styled wrapper.** That is what composition with children is for — `<Card>{...}</Card>` beats `withCard(...)` every time.
 - **You are reaching for it to share state.** Context plus a custom hook (`const { user } = useAuth()`) is almost always clearer than `withAuth(Component)`.
 
 ## The modern alternative: custom hooks

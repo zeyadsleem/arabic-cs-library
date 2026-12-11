@@ -38,7 +38,7 @@ React 18 ships most of this out of the box. The next sections show how to use it
 
 ## Selective hydration: the built-in baseline
 
-If you’re already using `hydrateRoot` with ``, you’re already doing the simplest form of progressive hydration. Any tree wrapped in `` hydrates *independently* of the rest of the page. And if the user clicks inside a region that hasn’t hydrated yet, React reprioritizes — that region jumps the queue.
+If you’re already using `hydrateRoot` with `<Suspense>`, you’re already doing the simplest form of progressive hydration. Any tree wrapped in `<Suspense>` hydrates *independently* of the rest of the page. And if the user clicks inside a region that hasn’t hydrated yet, React reprioritizes — that region jumps the queue.
 
 ```javascript
 import { Suspense, lazy } from "react";\n
@@ -88,13 +88,13 @@ The result on the wire:
 - The other three regions each fetch their own chunk and hydrate when it arrives.
 - If the user clicks “post a comment” before the comments chunk has loaded, React loads and hydrates *that* region first.
 
-This is enough for most sites. You don’t need a custom hydrator or a third-party library — `` plus `lazy()` plus `hydrateRoot` is the entire mechanism.
+This is enough for most sites. You don’t need a custom hydrator or a third-party library — `<Suspense>` plus `lazy()` plus `hydrateRoot` is the entire mechanism.
 
 ## Visibility-based hydration
 
 For below-the-fold content, you can do better than “load it eventually” — you can wait until the user actually scrolls it into view. This is the same idea as image lazy-loading, applied to JavaScript.
 
-A small `` wrapper using `IntersectionObserver` looks like this:
+A small `<LazyHydrate>` wrapper using `IntersectionObserver` looks like this:
 
 ```javascript
 "use client";

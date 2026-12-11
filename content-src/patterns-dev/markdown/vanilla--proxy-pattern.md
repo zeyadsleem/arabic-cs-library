@@ -58,7 +58,7 @@ const personProxy = new Proxy(person, {
 
   get: (obj, prop) => {
 
-    console.log(`The value of ${prop} is ${obj[prop]}`);
+    console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
 
   },
 
@@ -124,7 +124,7 @@ const personProxy = new Proxy(person, {
 
     } else {
 
-      console.log(`The value of ${prop} is ${obj[prop]}`);
+      console.log(`Changed ${prop} from ${obj[prop]} to ${value}.`);
 
     }
 
@@ -134,11 +134,11 @@ const personProxy = new Proxy(person, {
 
     if (prop === "age" && typeof value !== "number") {
 
-      console.log(`Sorry, you can only pass numeric values for age.`);
+      console.log(`Changed ${prop} from ${obj[prop]} to ${value}.`);
 
     } else if (prop === "name" && value.length < 2) {
 
-      console.log(`You need to provide a valid name.`);
+      console.log(`Changed ${prop} from ${obj[prop]} to ${value}.`);
 
     } else {
 
@@ -209,7 +209,7 @@ const personProxy = new Proxy(person, {
 
   get: (obj, prop) => {
 
-    console.log(`The value of ${prop} is ${Reflect.get(obj, prop)}`);
+    console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
 
   },
 

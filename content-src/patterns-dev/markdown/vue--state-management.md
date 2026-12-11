@@ -312,7 +312,7 @@ We can now have another component, called `NumberSubmit`, that will allow the us
 
 The `NumberSubmit` component has an `addNumber()` method that calls the `store.addNumber()` mutation and passes the expected payload.
 
-The store method receives the payload and directly mutates the `store.numbers` array. Thanks to Vue’s reactivity, whenever the `numbers` array in store state gets changed, the relevant DOM that depends on this value (`` of NumberDisplay) *automatically updates*.
+The store method receives the payload and directly mutates the `store.numbers` array. Thanks to Vue’s reactivity, whenever the `numbers` array in store state gets changed, the relevant DOM that depends on this value (`<template>` of NumberDisplay) *automatically updates*.
 
 JavaScript iconstore.js
 

@@ -14,7 +14,7 @@ The [View Transitions API](https://developer.chrome.com/docs/web-platform/view-t
 
 The JavaScript API centers around `document.startViewTransition(callback)`, where `callback` is a function that typically updates the DOM to the new state.
 
-Let’s take toggling a `` element as a simple example:
+Let’s take toggling a `<details>` element as a simple example:
 
 ```javascript
 if (document.startViewTransition) {
@@ -62,7 +62,7 @@ Take this [photo gallery](https://charming-crumble-af45ba.netlify.app/) as an ex
 
 
 
-The most obvious transition as the size and position of the photo, which is automatically achieved when the `` element on each page is given the same unique `view-transition-name`, and a CSS `containment` value of `layout`. In this demo, the `view-transition-name`s are hard-coded in the style attributes, but you could also add them dynamically (e.g. in a `onclick` handler), as long as they’re unique to the page and added before the transition is started.
+The most obvious transition as the size and position of the photo, which is automatically achieved when the `<img>` element on each page is given the same unique `view-transition-name`, and a CSS `containment` value of `layout`. In this demo, the `view-transition-name`s are hard-coded in the style attributes, but you could also add them dynamically (e.g. in a `onclick` handler), as long as they’re unique to the page and added before the transition is started.
 
 The photo details beneath require a little more styling. If you notice, there’s a stagerred slide-in/slide-out animation for each line of the details.
 
@@ -283,9 +283,9 @@ To implement this, we’ll need to hook into routing events, which will depend o
 
 **Note**: There are plans for the View Transition API to work for multi-page navigations, i.e. without JavaScript. However, the JavaScript API may still be needed for more advanced transitions.
 
-[Turbo](https://turbo.hotwired.dev/), part of the [Hotwire](https://hotwired.dev/) suite of libraries (not to be confused with [Vercel’s Turbo](https://turbo.build/)), offers a rendering approach that progressively enhances multi-page applications (MPAs). It aims to achieve SPA speeds without having to architect your code as a fully client-rendered application, and does so by capturing link clicks and form submissions, performing the request with JavaScript, and replacing the `` with the new `` from the response. In this way, it’s a hybrid approach: the HTML is generated on the server, but the DOM is updated via JavaScript.
+[Turbo](https://turbo.hotwired.dev/), part of the [Hotwire](https://hotwired.dev/) suite of libraries (not to be confused with [Vercel’s Turbo](https://turbo.build/)), offers a rendering approach that progressively enhances multi-page applications (MPAs). It aims to achieve SPA speeds without having to architect your code as a fully client-rendered application, and does so by capturing link clicks and form submissions, performing the request with JavaScript, and replacing the `<body>` with the new `<body>` from the response. In this way, it’s a hybrid approach: the HTML is generated on the server, but the DOM is updated via JavaScript.
 
-[Turn](https://github.com/domchristie/turn) is a library for animating page navigations using Turbo. It supports both animation approaches (although currently view transitions are experimental). Turn adds `turn-before-exit`, `turn-exit`, and `turn-enter` classes to the `` element at the appropriate times, providing a way for developers to customize the animations.
+[Turn](https://github.com/domchristie/turn) is a library for animating page navigations using Turbo. It supports both animation approaches (although currently view transitions are experimental). Turn adds `turn-before-exit`, `turn-exit`, and `turn-enter` classes to the `<html>` element at the appropriate times, providing a way for developers to customize the animations.
 
 To get it working, add `data-turn-exit` and `data-turn-enter` attributes to the elements you wish to animate, then apply your CSS styles. For example, for a fade-in/fade-out:
 

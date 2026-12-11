@@ -4,7 +4,7 @@ lang: en
 source: https://www.patterns.dev/vue/render-functions/
 ---
 
-Vue recommends for us to use templates (i.e. the `` syntax) to construct the markup of our Vue components. However, we’re also given the opportunity to directly use something known as **render functions** to build the markup of our components as well.
+Vue recommends for us to use templates (i.e. the `<template></template>` syntax) to construct the markup of our Vue components. However, we’re also given the opportunity to directly use something known as **render functions** to build the markup of our components as well.
 
 Vue, at build time, takes the templates we create for our components and compiles them to render functions. It’s at these compiled render functions, where Vue builds a virtual representation of nodes that make up the virtual DOM.
 
@@ -24,7 +24,7 @@ Outside of these unique cases, Vue’s template syntax should remain the go-to m
 
 ## Render functions
 
-Assume we had the following component that contains a `` element encompassing a `` element. The text content of the `` element simply displays the value of a `message` prop.
+Assume we had the following component that contains a `<div>` element encompassing a `<header>` element. The text content of the `<header>` element simply displays the value of a `message` prop.
 
 ```javascript
 <template>
@@ -68,7 +68,7 @@ The `h()` function takes three arguments of its own:
 - The props/attributes to be passed onto the element (event listeners, class attributes, etc.).
 - Child nodes of the parent node.
 
-The HTML tag name for the parent node we want to construct is a `` element. We’ll assign the result of the `h()` function to a constant labeled `render` and pass in a string of value `'div'` as the first argument:
+The HTML tag name for the parent node we want to construct is a `<div>` element. We’ll assign the result of the `h()` function to a constant labeled `render` and pass in a string of value `'div'` as the first argument:
 
 ```javascript
 <script setup>
@@ -90,7 +90,7 @@ The HTML tag name for the parent node we want to construct is a `` element. We�
 </script>
 ```
 
-We’ll be interested in applying a `.render-card` CSS class to the parent `` element. To do this, we’ll declare the data object in the second argument of the `h()` function to have a `class` property that has a string value of ‘render-card’:
+We’ll be interested in applying a `.render-card` CSS class to the parent `<div>` element. To do this, we’ll declare the data object in the second argument of the `h()` function to have a `class` property that has a string value of ‘render-card’:
 
 ```javascript
 <script setup>
@@ -118,7 +118,7 @@ We’ll be interested in applying a `.render-card` CSS class to the parent `` el
 
 > Though we won’t be doing much more for this example, there are numerous different ways of defining attributes with the second argument data object. If you’re interested, be sure to check out the [Vue documentation](https://vuejs.org/guide/extras/render-function.html#creating-vnodes) for a good summary.
 
-We’ll want the parent `` element to have a child `` element of its own. In the third argument of the `h()` function, we’re able to either specify a simple string to render text or an array to render more virtual nodes (i.e. more elements).
+We’ll want the parent `<div>` element to have a child `<header>` element of its own. In the third argument of the `h()` function, we’re able to either specify a simple string to render text or an array to render more virtual nodes (i.e. more elements).
 
 Since we’ll be rendering another generated element as the child, we’ll declare the `h()` function within the child nodes array and give it a string value of ‘header’:
 

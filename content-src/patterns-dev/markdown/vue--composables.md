@@ -162,9 +162,9 @@ Let’s take a look at a simple example of an `App` component that renders two i
 
 The code snippet above represents a Vue single-file component (SFC) named `App`.
 
-The `` section defines the markup of the component. In this case, it contains a `` element with the class “App” that wraps two child components: `` and ``. These child components are passed certain properties using Vue’s attribute binding syntax (`:count`, `:increment`, `:decrement`, and `:width`).
+The `<template>` section defines the markup of the component. In this case, it contains a `<div>` element with the class “App” that wraps two child components: `<Count>` and `<Width>`. These child components are passed certain properties using Vue’s attribute binding syntax (`:count`, `:increment`, `:decrement`, and `:width`).
 
-The `` section contains the JavaScript code for the component. It starts by importing the `Count` and `Width` components from their respective files. The `export default` statement is used to export the component definition. Within the component definition, we have:
+The `<script>` section contains the JavaScript code for the component. It starts by importing the `Count` and `Width` components from their respective files. The `export default` statement is used to export the component definition. Within the component definition, we have:
 
 - The `data` method which returns an object containing the initial data properties of the component, which are `count` and `width` initialized to 0.
 - The `mounted()` lifecycle hook is used to execute code after the component has been mounted in the DOM. In this case, it calls the `handleResize()` method and adds an event listener for the resize event.
@@ -222,7 +222,7 @@ JavaScript iconApp.vue
 
 [Open CodeSandbox](https://codesandbox.io/embed/composables-1-srzc9w)
 
-When the app is run, the current count and the window’s inner width are displayed in real-time. The user can interact with the component by incrementing and decrementing the count using the buttons in the `` component.
+When the app is run, the current count and the window’s inner width are displayed in real-time. The user can interact with the component by incrementing and decrementing the count using the buttons in the `<Count>` component.
 
 ![Incrementing and decrementing count](/images/patterns-dev/vue-composables-0-composables_count.gif)
 
@@ -380,7 +380,7 @@ With the Composition API, we can import standalone functions to help us access V
 </script>
 ```
 
-The `` of our component remains the same but in the `` section of our component, we now utilize the Composition API with the `setup()` function.
+The `<template>` of our component remains the same but in the `<script>` section of our component, we now utilize the Composition API with the `setup()` function.
 
 Inside the `setup()` function, we:
 

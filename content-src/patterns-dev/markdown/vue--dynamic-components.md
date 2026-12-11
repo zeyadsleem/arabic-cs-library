@@ -4,7 +4,7 @@ lang: en
 source: https://www.patterns.dev/vue/dynamic-components/
 ---
 
-Dynamic components constitute the ability to dynamically change (i.e. switch) between components by binding an `is` attribute to the reserved `` element.
+Dynamic components constitute the ability to dynamically change (i.e. switch) between components by binding an `is` attribute to the reserved `<component>` element.
 
 We’ll go through an example to best understand how dynamic components work. Assume we have separate components titled `Home`, `Feed`, and `History` that simply display text dictating what component it is.
 
@@ -64,7 +64,7 @@ In the parent `App` component of our app, we can first import the three individu
 
 Note that our `tabs` object references the actual component definitions and not just the component names.
 
-In the `App` component template, we’ll look to render three separate tab buttons — one for each component we intend to display. We’ll use the [`v-for` directive](https://vuejs.org/api/built-in-directives.html#v-for) to help achieve this. We’ll loop through the `tabs` list and render a list of `` elements. For each rendered ``, we’ll bind the tab value to the element’s `key` attribute, dynamically render an `.active` class if the tab is selected/active, and have a click handler to update the component `currentTab` value when the tab is selected.
+In the `App` component template, we’ll look to render three separate tab buttons — one for each component we intend to display. We’ll use the [`v-for` directive](https://vuejs.org/api/built-in-directives.html#v-for) to help achieve this. We’ll loop through the `tabs` list and render a list of `<button />` elements. For each rendered `<button />`, we’ll bind the tab value to the element’s `key` attribute, dynamically render an `.active` class if the tab is selected/active, and have a click handler to update the component `currentTab` value when the tab is selected.
 
 ```javascript
 <template>
@@ -124,7 +124,7 @@ With these changes, we’ll have three tab buttons displayed to us at the moment
 
 ![Dynamic tabs](/images/patterns-dev/vue-dynamic-components-1-dynamic_tabs_initial.webp)
 
-To dynamically render a certain child component, we’ll bind an `is` attribute to the reserved `` element. The value attached to the `is` attribute should correspond to the child component that we want to render dynamically. In our case, we’ll use `currentTab` data property to dictate which child component is selected at a certain time.
+To dynamically render a certain child component, we’ll bind an `is` attribute to the reserved `<component>` element. The value attached to the `is` attribute should correspond to the child component that we want to render dynamically. In our case, we’ll use `currentTab` data property to dictate which child component is selected at a certain time.
 
 ```javascript
 <template>
@@ -188,7 +188,7 @@ To dynamically render a certain child component, we’ll bind an `is` attribute 
 </script>
 ```
 
-With the dynamic `` element placed in our template, we’ll notice that the child components are now dynamically unmounted and mounted depending on which tab has been selected.
+With the dynamic `<component />` element placed in our template, we’ll notice that the child components are now dynamically unmounted and mounted depending on which tab has been selected.
 
 JavaScript iconApp.vue
 
@@ -228,9 +228,9 @@ const tabs = {
 
 ## Preserving state
 
-Preserving state can be an important consideration to keep in mind when using dynamic components. By default, when a component is unmounted, its state is lost. However, Vue provides a way to preserve the state of dynamic components using the `` component.
+Preserving state can be an important consideration to keep in mind when using dynamic components. By default, when a component is unmounted, its state is lost. However, Vue provides a way to preserve the state of dynamic components using the `<KeepAlive>` component.
 
-To preserve the state of dynamic components, we can wrap the `` element with the `<KeepAlive`> component.
+To preserve the state of dynamic components, we can wrap the `<component>` element with the `<KeepAlive`> component.
 
 ```javascript
 <template>
@@ -258,7 +258,7 @@ To preserve the state of dynamic components, we can wrap the `` element with the
 </script>
 ```
 
-With the `` component wrapping the `` element, the state of the dynamic components will be preserved when they are unmounted. This means that any data or component state will be maintained, and the component will retain its previous state when it is mounted again.
+With the `<KeepAlive>` component wrapping the `<component>` element, the state of the dynamic components will be preserved when they are unmounted. This means that any data or component state will be maintained, and the component will retain its previous state when it is mounted again.
 
 To see an example of this, we can update each of our child components to contain a simple counter that increments.
 
@@ -306,7 +306,7 @@ With these changes, we’ll notice the counter state for each respective child c
 
 ![Preserving state](/images/patterns-dev/vue-dynamic-components-2-dynamic_components_preserve.gif)
 
-By using the `` component, we can enhance the behavior of dynamic components by preserving their state and providing a smoother user experience when switching between tabs.
+By using the `<KeepAlive>` component, we can enhance the behavior of dynamic components by preserving their state and providing a smoother user experience when switching between tabs.
 
 JavaScript iconApp.vue
 

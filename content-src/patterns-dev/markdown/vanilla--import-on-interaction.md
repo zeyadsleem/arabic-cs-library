@@ -141,7 +141,7 @@ loginBtn.addEventListener("click", () => {
 
 ## React
 
-Let’s imagine we have a Chat application which has a ``, `` and an `` component (powered by [emoji-mart](https://bundlephobia.com/result?p=emoji-mart@3.0.0), which is 98KB minified and gzipped). It can be common to eagerly load all of these components on initial page-load.
+Let’s imagine we have a Chat application which has a `<MessageList>`, `<MessageInput>` and an `<EmojiPicker>` component (powered by [emoji-mart](https://bundlephobia.com/result?p=emoji-mart@3.0.0), which is 98KB minified and gzipped). It can be common to eagerly load all of these components on initial page-load.
 
 ```javascript
 import MessageList from './MessageList';
@@ -223,7 +223,7 @@ const Channel = () => {
 };
 ```
 
-We can extend this idea to only import code for the Emoji Picker component when the Emoji icon is clicked in a ``, rather than eagerly when the application initially loads:
+We can extend this idea to only import code for the Emoji Picker component when the Emoji icon is clicked in a `<MessageInput>`, rather than eagerly when the application initially loads:
 
 ```javascript
 import React, { useState, createElement } from "react";

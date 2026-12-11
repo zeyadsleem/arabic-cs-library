@@ -6,7 +6,7 @@ source: https://www.patterns.dev/react/streaming-ssr/
 
 Classic SSR has a buffering problem. The server runs the full render — including every async data fetch the page needs — and only then writes a single HTML response. If the slowest fetch on the page takes 800 ms, the user waits at least 800 ms for *any* content to paint. The page’s fastest parts are held hostage by its slowest.
 
-Streaming SSR fixes this by letting React send HTML to the browser as it becomes available. The shell (header, navigation, layout chrome, anything that doesn’t depend on async data) flushes immediately. The slow parts — wrapped in `` — stream in as later chunks of the same HTTP response, each replacing a fallback that was already visible.
+Streaming SSR fixes this by letting React send HTML to the browser as it becomes available. The shell (header, navigation, layout chrome, anything that doesn’t depend on async data) flushes immediately. The slow parts — wrapped in `<Suspense>` — stream in as later chunks of the same HTTP response, each replacing a fallback that was already visible.
 
 
 
@@ -19,7 +19,7 @@ React 18 redesigned the server APIs around streaming. There are two depending on
 - **`renderToPipeableStream`** — for Node.js. Returns a Pipeable stream you `pipe()` into the response. Uses `onShellReady` / `onAllReady` / `onError` callbacks.
 - **`renderToReadableStream`** — for Web/Edge runtimes (Cloudflare Workers, Vercel Edge, Deno, Bun). Returns a Promise of a Web `ReadableStream` you return as the response body.
 
-The older `renderToNodeStream` was removed in React 19. If you’re maintaining a server that still uses it, this is the migration to do — it does not support `` or any of the streaming guarantees described below.
+The older `renderToNodeStream` was removed in React 19. If you’re maintaining a server that still uses it, this is the migration to do — it does not support `<Suspense>` or any of the streaming guarantees described below.
 
 ## Streaming on Node with `renderToPipeableStream`
 
@@ -143,8 +143,8 @@ If the activity feed resolves in 80 ms and the chart in 600 ms, the user sees th
 
 These two callbacks model fundamentally different intents:
 
-- **`onShellReady`** fires the moment everything *outside* of any `` boundary can render. This is what you want for users — flush the shell ASAP and let the rest stream.
-- **`onAllReady`** fires only when the entire tree is rendered, including all `` content. Use this for clients that can’t or won’t process streamed updates: crawlers (some of them), email rendering, social-card preview fetchers, RSS exporters.
+- **`onShellReady`** fires the moment everything *outside* of any `<Suspense>` boundary can render. This is what you want for users — flush the shell ASAP and let the rest stream.
+- **`onAllReady`** fires only when the entire tree is rendered, including all `<Suspense>` content. Use this for clients that can’t or won’t process streamed updates: crawlers (some of them), email rendering, social-card preview fetchers, RSS exporters.
 
 A common pattern is to detect the user-agent and pick the right callback:
 
@@ -234,7 +234,7 @@ The Promise returned by `renderToReadableStream` resolves once the shell is read
 
 Hydration in a streaming world is the dual of rendering: as each chunk arrives, React on the client matches the new DOM nodes to component code and attaches their event listeners. This is **selective hydration**, and it has two important properties:
 
-- **Hydration happens in chunks.** A `` boundary hydrates independently of the rest of the page. The user can interact with the navigation while the chart is still loading.
+- **Hydration happens in chunks.** A `<Suspense>` boundary hydrates independently of the rest of the page. The user can interact with the navigation while the chart is still loading.
 - **User input wins.** If the user clicks a button in a region that hasn’t hydrated yet, React prioritizes hydrating *that* region first. Selective hydration prevents the worst form of the uncanny-valley — a click being silently dropped because hydration was busy elsewhere.
 
 On the client side, use `hydrateRoot`:
@@ -273,7 +273,7 @@ For graceful error recovery, the `onError` callback of `renderToPipeableStream` 
 
 ## Streaming in Next.js
 
-The App Router does all of this for you. Any `loading.tsx` file in a route segment becomes a `` boundary automatically; any async server component that suspends streams in when its data resolves.
+The App Router does all of this for you. Any `loading.tsx` file in a route segment becomes a `<Suspense>` boundary automatically; any async server component that suspends streams in when its data resolves.
 
 ```javascript
 app/dashboard/
@@ -301,7 +301,7 @@ Streaming isn’t free. A few things to be aware of:
 
 - **You can’t change response headers after the first chunk.** Status code, `Set-Cookie`, redirects, security headers — all decided before the first flush. If a deeper component would have triggered a 404, you can render an in-band error message, but the response status is locked at 200.
 - **Some middleware breaks.** Anything that buffers the full response (compression done wrong, certain WAF or CDN configurations) defeats streaming entirely. Verify by curling and watching `Transfer-Encoding: chunked` actually behave like a stream.
-- **TTFB looks lower than the actual experience.** The first byte arrives quickly, but it might be just the ``. Track LCP and INP, not TTFB alone, when comparing streaming SSR to non-streaming SSR.
+- **TTFB looks lower than the actual experience.** The first byte arrives quickly, but it might be just the `<head>`. Track LCP and INP, not TTFB alone, when comparing streaming SSR to non-streaming SSR.
 - **Suspense changes data fetching patterns.** A component that suspends must use a Suspense-compatible data layer — React’s `use()` hook, a framework primitive (Next.js `fetch`, Remix `useLoaderData`), or a library that adapts (TanStack Query’s `useSuspenseQuery`). Plain `useEffect` doesn’t suspend.
 
 ## When streaming SSR is the right call

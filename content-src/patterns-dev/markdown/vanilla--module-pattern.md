@@ -159,7 +159,7 @@ Build tools (tsup, unbuild, rollup) automate producing both bundles.
 
 ## ESM in the browser
 
-A `` tells the browser to parse the file as a module. Modules are deferred by default, executed in order, and fetched with CORS:
+A `<script type="module">` tells the browser to parse the file as a module. Modules are deferred by default, executed in order, and fetched with CORS:
 
 ```javascript
 <script type="module" src="/app.js"></script>
@@ -211,7 +211,7 @@ The big browser‑side improvement is **import maps**. They let you use bare spe
 
 ### Module preload
 
-A static `import` pauses execution while the dependency is fetched. For critical modules, `` warms the cache so the import resolves instantly:
+A static `import` pauses execution while the dependency is fetched. For critical modules, `<link rel="modulepreload">` warms the cache so the import resolves instantly:
 
 ```javascript
 <link rel="modulepreload" href="/app.js">

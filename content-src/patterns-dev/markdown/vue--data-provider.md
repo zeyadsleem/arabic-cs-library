@@ -38,7 +38,7 @@ Let’s illustrate the data provider pattern with an example. Consider a simple 
 }
 ```
 
-We’ll first create a data provider component called `DataProvider` that will hold the responsibility of fetching the joke from the API. In the `` section of the component, we’ll import the `ref()` and `reactive()` functions from the Vue library, assign the endpoint URL value to a constant, and set up `data` and `loading` reactive properties to capture the data and loading status of our API request.
+We’ll first create a data provider component called `DataProvider` that will hold the responsibility of fetching the joke from the API. In the `<script>` section of the component, we’ll import the `ref()` and `reactive()` functions from the Vue library, assign the endpoint URL value to a constant, and set up `data` and `loading` reactive properties to capture the data and loading status of our API request.
 
 ```javascript
 <script setup>
@@ -124,9 +124,9 @@ With these changes, our `fetchJoke()` function will look like the following:
 </script>
 ```
 
-Notice we trigger the `fetchJoke()` function at the end of the `` section? This ensures that the joke is fetched immediately when the `DataProvider` component is rendered.
+Notice we trigger the `fetchJoke()` function at the end of the `<script>` section? This ensures that the joke is fetched immediately when the `DataProvider` component is rendered.
 
-The last thing left for us to do is to make the `data` and `loading` properties available in the consumer of the `DataProvider` component. To do this, we can pass these properties to a `` element we’ll place in the `` section.
+The last thing left for us to do is to make the `data` and `loading` properties available in the consumer of the `DataProvider` component. To do this, we can pass these properties to a `<slot>` element we’ll place in the `<template>` section.
 
 ```javascript
 <template>
@@ -208,9 +208,9 @@ With our renderless data provider component complete, we can now utilize it in o
 </script>
 ```
 
-By simply rendering the `` component, we make a request to the endpoint to fetch a joke and can access the `data` and `loading` values of the request with the help of the `v-slot` directive.
+By simply rendering the `<DataProvider>` component, we make a request to the endpoint to fetch a joke and can access the `data` and `loading` values of the request with the help of the `v-slot` directive.
 
-Within the `` component declaration, we can create the UI that would show a loading message if the request is in the loading state or display the joke setup and punchline when the data is available.
+Within the `<DataProvider>` component declaration, we can create the UI that would show a loading message if the request is in the loading state or display the joke setup and punchline when the data is available.
 
 ```javascript
 <template>
@@ -244,7 +244,7 @@ When saving our changes, we’ll be presented with a brief loading message follo
 
 ![Data provider example](/images/patterns-dev/vue-data-provider-1-data_provider_example.gif)
 
-If we need to render another instance of a joke setup and punchline, perhaps even with a different template, we can simply reuse the `` component and create the new child elements we’d like to show.
+If we need to render another instance of a joke setup and punchline, perhaps even with a different template, we can simply reuse the `<DataProvider>` component and create the new child elements we’d like to show.
 
 ```javascript
 <template>
@@ -294,7 +294,7 @@ If we need to render another instance of a joke setup and punchline, perhaps eve
 </script>
 ```
 
-In our newly rendered UI, we’re now placing the punchline of the joke within a disclosure element with the help of the HTML `` and `` elements.
+In our newly rendered UI, we’re now placing the punchline of the joke within a disclosure element with the help of the HTML `<details>` and `<summary>` elements.
 
 ![Data provider example](/images/patterns-dev/vue-data-provider-2-data_provider_example_2.gif)
 

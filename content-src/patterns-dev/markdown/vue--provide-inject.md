@@ -99,7 +99,7 @@ provide("data", "Data from parent!");
 
 [Open CodeSandbox](https://codesandbox.io/embed/provide-inject-1-xqhxlm)
 
-With provide/inject, we would notice the same behavior as we’ve seen above even if we had numerous child components within the component hierarchy tree. As an example, assume we had ``, ``, ``, `` and `` components where each child component is a parent to the other.
+With provide/inject, we would notice the same behavior as we’ve seen above even if we had numerous child components within the component hierarchy tree. As an example, assume we had `<ChildComponent />`, `<ChildComponent2 />`, `<ChildComponent3 />`, `<ChildComponent4 />` and `<ChildComponent5 />` components where each child component is a parent to the other.
 
 ```javascript
 <!-- ChildComponent5 -->
@@ -237,7 +237,7 @@ With provide/inject, we would notice the same behavior as we’ve seen above eve
 <!--  ------------- -->
 ```
 
-Data from the parent `` component will be rendered in the `` component without the need to prop-drill data through every component in the tree, thanks to provide/inject!
+Data from the parent `<App />` component will be rendered in the `<ChildComponent5 />` component without the need to prop-drill data through every component in the tree, thanks to provide/inject!
 
 JavaScript iconApp.vue
 

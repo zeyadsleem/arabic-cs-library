@@ -48,7 +48,7 @@ The “render prop” doesn’t have to be called `render`. Any prop whose value
 
 ## A complete example: a reusable form validator
 
-Imagine a `` that owns the rules and the field state but lets the calling page decide what the inputs and error messages look like.
+Imagine a `<FormValidator>` that owns the rules and the field state but lets the calling page decide what the inputs and error messages look like.
 
 ```javascript
 import { useState } from "react";
@@ -264,27 +264,27 @@ function List<T>({ items, renderItem, renderEmpty, renderHeader }: ListProps<T>)
 }
 ```
 
-This style — small, well-typed render slots — has aged better than monolithic render-prop wrappers. It is essentially how React Native’s `` (`renderItem`, `ListEmptyComponent`, `ListHeaderComponent`) has worked for years.
+This style — small, well-typed render slots — has aged better than monolithic render-prop wrappers. It is essentially how React Native’s `<FlatList>` (`renderItem`, `ListEmptyComponent`, `ListHeaderComponent`) has worked for years.
 
 ## Where render props still shine
 
 In a 2025 codebase, render props are no longer the default tool for sharing logic — custom hooks are. But the pattern stays useful in a few situations where hooks struggle:
 
-- **Components that need to own a subtree and slot consumer JSX into it.** Think drag-and-drop wrappers like [`react-beautiful-dnd`](https://github.com/atlassian/react-beautiful-dnd), which gives you `provided` and `snapshot` arguments to wire into your own JSX. A hook can give you state, but it cannot wrap your JSX in ``/`` boundaries.
+- **Components that need to own a subtree and slot consumer JSX into it.** Think drag-and-drop wrappers like [`react-beautiful-dnd`](https://github.com/atlassian/react-beautiful-dnd), which gives you `provided` and `snapshot` arguments to wire into your own JSX. A hook can give you state, but it cannot wrap your JSX in `<Droppable>`/`<Draggable>` boundaries.
 - **Headless component libraries.** [Downshift](https://github.com/downshift-js/downshift), [React Aria](https://react-spectrum.adobe.com/react-aria/) (its `*Builder` APIs), and [TanStack Table](https://tanstack.com/table) all use render props or children-as-functions so they can ship the *behavior* (a11y, keyboard handling, focus management) without dictating the markup.
-- **Animation primitives.** [Framer Motion](https://www.framer.com/motion/)’s `` and React Spring’s `Transition` use children-as-functions to thread interpolated values into your JSX every frame.
+- **Animation primitives.** [Framer Motion](https://www.framer.com/motion/)’s `<AnimatePresence>` and React Spring’s `Transition` use children-as-functions to thread interpolated values into your JSX every frame.
 
 The common thread: render props win when the wrapper needs to *be* part of your tree (because it provides context, refs, or a portal) and *also* needs the consumer to author the JSX inside it.
 
 ## When NOT to use render props
 
-- **For pure data sharing.** If a wrapper component only exists to call `props.children(data)`, a custom hook is almost always cleaner. `const data = useThing()` beats `{(data) => ...}` for readability.
-- **When you’ll have to nest several of them.** Two `` components inside a `` quickly become the [callback-pyramid pain](https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)) that hooks were partly designed to solve.
+- **For pure data sharing.** If a wrapper component only exists to call `props.children(data)`, a custom hook is almost always cleaner. `const data = useThing()` beats `<Thing>{(data) => ...}</Thing>` for readability.
+- **When you’ll have to nest several of them.** Two `<Mutation>` components inside a `<Query>` quickly become the [callback-pyramid pain](https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)) that hooks were partly designed to solve.
 - **When the consumer always renders the same thing.** That is what a regular component plus props is for. Render props pay off only when the rendered output legitimately varies between call sites.
 
 ## Modernizing render props with hooks
 
-Most libraries that championed the render-props pattern have shipped a hooks API alongside it. Apollo’s `` and `` components are still exported, but the docs now lead with `useQuery` and `useMutation`. React Router replaced `` with `` and the `useParams`/`useLoaderData` hooks. Formik users have moved largely to React Hook Form’s hook-first API.
+Most libraries that championed the render-props pattern have shipped a hooks API alongside it. Apollo’s `<Query>` and `<Mutation>` components are still exported, but the docs now lead with `useQuery` and `useMutation`. React Router replaced `<Route render={...}>` with `<Outlet />` and the `useParams`/`useLoaderData` hooks. Formik users have moved largely to React Hook Form’s hook-first API.
 
 Here is the same `Geolocation` problem from the top of the article, this time as a custom hook:
 
@@ -356,7 +356,7 @@ Two fewer indirections, no extra node in the tree, no closure-over-arguments to 
 
 - **No naming collisions.** Unlike HOCs, render props pass data explicitly as function arguments. There is no implicit prop merge, and the data flow is visible at the call site.
 - **Maximum flexibility for the consumer.** The component owning the logic doesn’t dictate any markup, which is exactly why headless libraries love the pattern.
-- **Plays nicely with TypeScript generics.** A ` renderItem={item => ...}>` gets you a fully typed `item` parameter for free.
+- **Plays nicely with TypeScript generics.** A `<List<T> renderItem={item => ...}>` gets you a fully typed `item` parameter for free.
 
 **Weaknesses**
 

@@ -188,7 +188,7 @@ The HTML still ships pre-rendered. The recommendations widget hydrates and runs 
 
 ## Partial Prerendering: static shell + streamed dynamic holes
 
-Partial Prerendering (PPR) is an experimental Next.js feature that blends static and dynamic into a *single* render. The static parts of the page ship as a prerendered shell. Dynamic parts — wrapped in `` — stream in from the server runtime within the same response.
+Partial Prerendering (PPR) is an experimental Next.js feature that blends static and dynamic into a *single* render. The static parts of the page ship as a prerendered shell. Dynamic parts — wrapped in `<Suspense>` — stream in from the server runtime within the same response.
 
 ```javascript
 // app/page.tsx

@@ -25,7 +25,7 @@ SSR is best understood as a tradeoff against **static rendering** (faster TTFB, 
 
 ## A modern SSR pipeline with `renderToPipeableStream`
 
-React 18 replaced the older string-based server APIs with streaming variants. On Node runtimes you use `renderToPipeableStream`; on Web/Edge runtimes (Cloudflare Workers, Vercel Edge, Deno) you use `renderToReadableStream`. Both support `` for partial streaming and unlock React’s concurrent features on the server.
+React 18 replaced the older string-based server APIs with streaming variants. On Node runtimes you use `renderToPipeableStream`; on Web/Edge runtimes (Cloudflare Workers, Vercel Edge, Deno) you use `renderToReadableStream`. Both support `<Suspense>` for partial streaming and unlock React’s concurrent features on the server.
 
 The client counterpart for SSR is `hydrateRoot` (not `createRoot`, and not the old `ReactDOM.hydrate` which was removed in React 19).
 
@@ -78,7 +78,7 @@ app.listen(3000);
 
 A few details worth highlighting:
 
-- **`onShellReady`** fires as soon as the part *outside* any `` boundary is renderable. The server flushes that shell immediately, so the browser starts painting while slower data continues to resolve.
+- **`onShellReady`** fires as soon as the part *outside* any `<Suspense>` boundary is renderable. The server flushes that shell immediately, so the browser starts painting while slower data continues to resolve.
 - **`onAllReady`** is the alternative callback — wait for it instead when you need the complete HTML (crawlers that don’t execute streamed scripts, RSS feeds, email rendering).
 - **`bootstrapModules`** tells React which scripts to inject so hydration begins automatically when the shell arrives.
 - The `Reviews` component can throw a promise (via a Suspense-compatible data layer). When it resolves, React streams an additional HTML chunk *with* an inline script that swaps the fallback in place. No client-side polling needed.
@@ -91,7 +91,7 @@ This creates the “uncanny valley” of SSR: the page looks ready, but clicks a
 
 Three patterns reduce hydration cost:
 
-- **Streaming SSR + ``** lets parts of the page hydrate as their JS arrives, rather than blocking on the full bundle.
+- **Streaming SSR + `<Suspense>`** lets parts of the page hydrate as their JS arrives, rather than blocking on the full bundle.
 - **Selective hydration** (built into React 18+) prioritizes hydrating whichever component the user is currently interacting with.
 - **React Server Components** eliminate hydration for any component that doesn’t need to be interactive — their JS never ships at all.
 
@@ -158,7 +158,7 @@ Before shipping SSR to production, verify:
 - You’re using `renderToPipeableStream` (Node) or `renderToReadableStream` (edge), not the deprecated `renderToString` for primary rendering.
 - The client uses `hydrateRoot`, not `ReactDOM.hydrate`.
 - An `onError` handler logs streaming errors and at least one boundary catches render failures.
-- `` wraps slow data so the shell can stream first.
+- `<Suspense>` wraps slow data so the shell can stream first.
 - Long-running data fetches have request-scoped caching (per render) to avoid duplicate calls.
 - Your bundle is route-split — hydration only needs the JS for the current page.
 

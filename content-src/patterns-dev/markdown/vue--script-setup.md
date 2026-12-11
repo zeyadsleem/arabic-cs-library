@@ -4,7 +4,7 @@ lang: en
 source: https://www.patterns.dev/vue/script-setup/
 ---
 
-Before we delve into the `` syntax and what it is, let’s quickly recap two concepts — **single-file components** and the **Composition API**.
+Before we delve into the `<script setup>` syntax and what it is, let’s quickly recap two concepts — **single-file components** and the **Composition API**.
 
 In Vue, SFCs help couple logic by giving us the ability to define HTML/CSS and JS of a component all within a single **`.vue`** file. A single-file component consists of three parts:
 
@@ -32,7 +32,7 @@ In Vue, SFCs help couple logic by giving us the ability to define HTML/CSS and J
 </style>
 ```
 
-`` contains the component’s markup in plain HTML, `` exports the component object constructor that consists of all the JS logic within that component, and `` contains all the component styles.
+`<template>` contains the component’s markup in plain HTML, `<script>` exports the component object constructor that consists of all the JS logic within that component, and `<style>` contains all the component styles.
 
 The Composition API provides standalone functions representing Vue’s core capabilities. These functions are primarily used within a single `setup()` option which serves as the entry point for utilizing the Composition API.
 
@@ -64,11 +64,11 @@ The Composition API provides standalone functions representing Vue’s core capa
 
 > Be sure to read the [Composables](/vue/composables) guide for a deeper-dive into the advantages the Composition API provides over the traditional Options API syntax.
 
-## ``
+## `<script setup>`
 
-`` is compile-time syntactic sugar that allows for a more concise and efficient syntax in defining Vue options with the Composition API. According to the Vue documentation, it is the recommended syntax if [one is using both SFCs and the Composition API](https://vuejs.org/api/sfc-script-setup.html).
+`<script setup>` is compile-time syntactic sugar that allows for a more concise and efficient syntax in defining Vue options with the Composition API. According to the Vue documentation, it is the recommended syntax if [one is using both SFCs and the Composition API](https://vuejs.org/api/sfc-script-setup.html).
 
-By utilizing the `` block, we can condense our component logic into a single block, eliminating the need for an explicit `setup()` function. To use the `` syntax, we simply need to introduce the `setup` attribute to the `` block.
+By utilizing the `<script setup>` block, we can condense our component logic into a single block, eliminating the need for an explicit `setup()` function. To use the `<script setup>` syntax, we simply need to introduce the `setup` attribute to the `<script />` block.
 
 ```javascript
 <script setup>
@@ -78,11 +78,11 @@ By utilizing the `` block, we can condense our component logic into a single blo
 </script>
 ```
 
-Let’s explore some of the main differences in syntax the `` provides.
+Let’s explore some of the main differences in syntax the `<script setup>` provides.
 
 ### No return statement
 
-With the `` syntax, we no longer need to define a `return` statement at the end of our block. Bindings declared at the top level (functions, variables, imports, etc.) are readily accessible and usable in the template.
+With the `<script setup>` syntax, we no longer need to define a `return` statement at the end of our block. Bindings declared at the top level (functions, variables, imports, etc.) are readily accessible and usable in the template.
 
 #### Before
 
@@ -198,7 +198,7 @@ With the `` syntax, we no longer need to define a `return` statement at the end 
 
 ### No locally registered components
 
-Component imports are automatically recognized and resolved within the `` block without the need to explicitly declare the component within a `components` option.
+Component imports are automatically recognized and resolved within the `<script setup>` block without the need to explicitly declare the component within a `components` option.
 
 #### Before
 
@@ -254,9 +254,9 @@ Component imports are automatically recognized and resolved within the `` block 
 </script>
 ```
 
-### `defineProps()`
+### `defineEmits()`
 
-Props can be accessed directly within the `` block by using the `defineProps()` function.
+Props can be accessed directly within the `<script setup>` block by using the `defineProps()` function.
 
 #### Before
 
@@ -346,11 +346,11 @@ To provide default prop values in the type-only declaration we have above, we ca
 </script>
 ```
 
-`defineProps` is available only in `` and can be used without having to be imported.
+`defineProps` is available only in `<script setup>` and can be used without having to be imported.
 
 ### `defineEmits()`
 
-Similar to props, custom events can be emitted directly within the `` block by using the `defineEmits()` function in a component.
+Similar to props, custom events can be emitted directly within the `<script setup>` block by using the `defineEmits()` function in a component.
 
 #### Before
 
@@ -408,7 +408,7 @@ Similar to props, custom events can be emitted directly within the `` block by u
 </script>
 ```
 
-Like `defineProps`, `defineEmits` is a special keyword available only in `` and can also be used without having to be imported. It also allows us to pass in types directly when working within a TypeScript setting.
+Like `defineProps`, `defineEmits` is a special keyword available only in `<script setup>` and can also be used without having to be imported. It also allows us to pass in types directly when working within a TypeScript setting.
 
 ```javascript
 <template>
@@ -428,16 +428,16 @@ Like `defineProps`, `defineEmits` is a special keyword available only in `` and 
 </script>
 ```
 
-## `` vs. `setup()`
+## `<script setup>` vs. `setup()`
 
-For larger components that have a large number of returned options and many locally registered child components, the `` syntax helps remove a lot of boilerplate code which leads to cleaner and more focused component definitions that subsequently helps make the codebase more readable and maintainable.
+For larger components that have a large number of returned options and many locally registered child components, the `<script setup>` syntax helps remove a lot of boilerplate code which leads to cleaner and more focused component definitions that subsequently helps make the codebase more readable and maintainable.
 
 ![Flow chart](/images/patterns-dev/vue-script-setup-0-script_setup_breakdown.webp)
 
-Outside of reducing boilerplate, the `` syntax also provides better runtime performance, better IDE-type inference performance, and the ability to declare the shape of props and emitted events with TypeScript.
+Outside of reducing boilerplate, the `<script setup>` syntax also provides better runtime performance, better IDE-type inference performance, and the ability to declare the shape of props and emitted events with TypeScript.
 
-For a full list of changes that need to be kept in mind when working with the `` syntax, refer to the official Vue documentation shared below.
+For a full list of changes that need to be kept in mind when working with the `<script setup>` syntax, refer to the official Vue documentation shared below.
 
 ## Helpful Resources
 
-- [`` | Vue Documentation](https://vuejs.org/api/sfc-script-setup.html)
+- [`<script setup>` | Vue Documentation](https://vuejs.org/api/sfc-script-setup.html)

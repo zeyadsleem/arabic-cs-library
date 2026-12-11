@@ -53,7 +53,7 @@ root.render(
 
 
 
-The browser receives an empty ``, downloads `main.jsx` (and whatever it imports), then React mounts the tree. Every byte of UI, data, and behavior travels over the wire as JavaScript.
+The browser receives an empty `<div id="root">`, downloads `main.jsx` (and whatever it imports), then React mounts the tree. Every byte of UI, data, and behavior travels over the wire as JavaScript.
 
 ## The performance shape of a CSR page
 
@@ -87,8 +87,8 @@ When CSR is the right call, treat the JavaScript bundle as the budget that deter
 
 - **Set a real budget.** Aim for under ~170 KB of compressed JavaScript on the critical path for initial load. Measure on a throttled mid-tier device, not your laptop.
 - **Route-level code splitting.** Use `React.lazy` and dynamic `import()` so each route only ships what it needs. A bundle visualizer like `rollup-plugin-visualizer` or `webpack-bundle-analyzer` will tell you what is bloating each chunk.
-- **Suspense for declarative loading.** Wrap lazy boundaries with `` so loading states are explicit and predictable, and the rest of the page is unaffected.
-- **Preload the critical chain.** Use `` for entry chunks and `` for the first data request. Reduces the head-of-line latency that hurts LCP.
+- **Suspense for declarative loading.** Wrap lazy boundaries with `<Suspense fallback={...}>` so loading states are explicit and predictable, and the rest of the page is unaffected.
+- **Preload the critical chain.** Use `<link rel="modulepreload">` for entry chunks and `<link rel="preload" as="fetch">` for the first data request. Reduces the head-of-line latency that hurts LCP.
 - **Defer non-critical UI.** Below-the-fold widgets, chat bubbles, comments, third-party scripts — load them via `IntersectionObserver` or after the main content is interactive.
 - **App shell + service worker.** Cache the shell and static assets. Repeat visits become near-instant and work offline.
 - **Skeleton UI, not spinners.** A skeleton that matches the final layout prevents CLS and reads as faster than a centered spinner.

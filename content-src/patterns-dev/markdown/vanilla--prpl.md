@@ -12,9 +12,9 @@ This article keeps the original four-pillar framing because it is still a useful
 
 | Pillar | The 2016 intent | The current implementation |
 | --- | --- | --- |
-| **Push** | Deliver critical resources alongside the document via HTTP/2 server push | ``, ``, and HTTP `103 Early Hints` |
+| **Push** | Deliver critical resources alongside the document via HTTP/2 server push | `<link rel="preload">`, `<link rel="modulepreload">`, and HTTP `103 Early Hints` |
 | **Render** | Get the first route interactive as fast as possible | Optimize LCP and INP via SSR, streaming, and route-level code splitting |
-| **Pre-cache** | Use a service worker to fill the cache for likely-next routes | Workbox runtime caching, ``, framework-level prefetch (Next/Remix/SvelteKit) |
+| **Pre-cache** | Use a service worker to fill the cache for likely-next routes | Workbox runtime caching, `<link rel="prefetch">`, framework-level prefetch (Next/Remix/SvelteKit) |
 | **Lazy-load** | Defer everything that isn’t needed for the first paint | Dynamic `import()`, native lazy loading (`loading="lazy"`), priority hints (`fetchpriority`), `content-visibility` |
 
 ## Why PRPL existed in the first place
@@ -33,7 +33,7 @@ When PRPL was published, the recommendation was to push critical CSS and the ini
 
 What replaced it:
 
-**``** declares a high-priority fetch directly in the HTML. It is the workhorse for telling the browser, “you are going to need this font/script/image - don’t wait until you parse far enough to discover it.”
+**`<link rel="preload">`** declares a high-priority fetch directly in the HTML. It is the workhorse for telling the browser, “you are going to need this font/script/image - don’t wait until you parse far enough to discover it.”
 
 ```javascript
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -61,7 +61,7 @@ Content-Type: text/html
 
 Unlike server push, Early Hints keep the browser in charge: it can ignore the hint if the resource is already cached, so you don’t waste bytes. It is supported in Chrome, Edge, Firefox, and is exposed by Cloudflare, Fastly, and Vercel.
 
-**Priority hints** (`fetchpriority="high"`) and `` round out the toolkit. Use preconnect for cross-origin asset hosts; use `fetchpriority` to nudge the LCP image up the queue.
+**Priority hints** (`fetchpriority="high"`) and `<link rel="preconnect">` round out the toolkit. Use preconnect for cross-origin asset hosts; use `fetchpriority` to nudge the LCP image up the queue.
 
 ## Render: optimize for LCP, not “interactive”
 
@@ -72,7 +72,7 @@ Currently the relevant numbers are the Core Web Vitals: **LCP** (Largest Content
 Concrete tactics that move LCP today:
 
 - **Server-render the above-the-fold content** so the LCP element is in the initial HTML. Frameworks like Next.js, Remix, SvelteKit, Nuxt, and Astro do this by default.
-- **Stream the response** so the browser starts parsing and discovering assets before the server is done rendering. React 18’s `renderToPipeableStream` and `` boundaries make this incremental: the shell ships immediately and slower fragments arrive as they resolve.
+- **Stream the response** so the browser starts parsing and discovering assets before the server is done rendering. React 18’s `renderToPipeableStream` and `<Suspense>` boundaries make this incremental: the shell ships immediately and slower fragments arrive as they resolve.
 - **Inline critical CSS** for the above-the-fold styles so first paint isn’t blocked on a stylesheet round-trip.
 - **Self-host fonts and preload them** with `crossorigin`; web fonts are a common LCP regression.
 - **Give the LCP image `fetchpriority="high"`** and skip lazy-loading on it.
@@ -119,7 +119,7 @@ registerRoute(
 );
 ```
 
-**Framework-level link prefetch.** Next.js, Remix, SvelteKit, and Nuxt all prefetch the JS bundles for links in the viewport (or on hover) so navigation feels instant. You usually do not configure this - it is on by default. If you are hand-rolling, `` is the low-level primitive.
+**Framework-level link prefetch.** Next.js, Remix, SvelteKit, and Nuxt all prefetch the JS bundles for links in the viewport (or on hover) so navigation feels instant. You usually do not configure this - it is on by default. If you are hand-rolling, `<link rel="prefetch">` is the low-level primitive.
 
 **CDN edge caching.** A lot of what an app-shell + service-worker setup used to do is now handled by putting an edge cache (Cloudflare, Fastly, Vercel, Netlify) in front of the origin and caching the SSR HTML for as long as the data allows. ISR (Next.js) and stale-while-revalidate at the edge are the modern equivalents of “warm the next page in the background”.
 
@@ -128,7 +128,7 @@ registerRoute(
 Lazy-loading was the most labor-intensive pillar in 2016 - it meant route-based code splitting, manual dynamic imports, and intersection-observer-driven image loading. Most of that is now built into the platform.
 
 - **Dynamic `import()`** is the native way to split JavaScript at runtime. Bundlers turn each `import()` call into a separate chunk automatically.
-- **``** and **``** defer offscreen media without a single line of JavaScript. Combine with `decoding="async"` for images.
+- **`<img loading="lazy">`** and **`<iframe loading="lazy">`** defer offscreen media without a single line of JavaScript. Combine with `decoding="async"` for images.
 - **`content-visibility: auto`** lets the browser skip layout and paint for offscreen sections, which is a big win for long pages.
 - **Route-level splitting** is the default in every modern meta-framework; you rarely need to configure it.
 

@@ -225,7 +225,7 @@ The point of hooks isn’t `useState`; it’s the ability to extract any statefu
 
 Two examples that earn their place in almost every codebase.
 
-### `useLocalStorage`
+### `useMediaQuery`
 
 Mirror a piece of state in `localStorage` so it survives a page reload.
 
@@ -341,7 +341,7 @@ A few more hooks you will be glad you have on hand: `useDebounce`, `useOnlineSta
 
 ## React 19: hooks for async, forms, and Actions
 
-React 19 (stable December 2024) introduces several hooks that change how you handle async work and forms. They are designed to work together with **Actions** — async functions you pass directly to `` or call from a transition.
+React 19 (stable December 2024) introduces several hooks that change how you handle async work and forms. They are designed to work together with **Actions** — async functions you pass directly to `<form action={...}>` or call from a transition.
 
 ### `use()` — read promises and context conditionally
 

@@ -92,7 +92,7 @@ export default function LikeButton({ postId, initialCount }) {
 }
 ```
 
-The list renders entirely on the server. Its code — the database query, the `map` over posts, the JSX for each `` — never appears in the client bundle. The only JavaScript that ships is `LikeButton`, because it’s marked `'use client'`. If the list has 50 posts, you ship one button’s worth of code, not fifty.
+The list renders entirely on the server. Its code — the database query, the `map` over posts, the JSX for each `<li>` — never appears in the client bundle. The only JavaScript that ships is `LikeButton`, because it’s marked `'use client'`. If the list has 50 posts, you ship one button’s worth of code, not fifty.
 
 ## What changes inside a Server Component
 
@@ -315,13 +315,13 @@ The App Router builds RSC into the filesystem. A typical route has these special
 | --- | --- |
 | `page.tsx` | The route’s main UI. |
 | `layout.tsx` | Wraps `page.tsx` and any nested routes. Persists across navigations within its scope. |
-| `loading.tsx` | A `` fallback for `page.tsx`’s initial render. |
+| `loading.tsx` | A `<Suspense>` fallback for `page.tsx`’s initial render. |
 | `error.tsx` | An error boundary scoped to the route. Must be a Client Component. |
 | `not-found.tsx` | Renders when `notFound()` is called. |
 | `template.tsx` | Like `layout.tsx` but remounts on each navigation. |
 | `route.ts` | An HTTP handler (no rendering — for APIs, webhooks). |
 
-These conventions let the router stream layouts, parallel routes, and intercepted routes without you having to wire up `` or error boundaries by hand. The shell of the page is in `layout.tsx`; the slow data is in `page.tsx`; `loading.tsx` is the fallback. The framework composes them into a single streaming response.
+These conventions let the router stream layouts, parallel routes, and intercepted routes without you having to wire up `<Suspense>` or error boundaries by hand. The shell of the page is in `layout.tsx`; the slow data is in `page.tsx`; `loading.tsx` is the fallback. The framework composes them into a single streaming response.
 
 ## When to reach for what
 

@@ -60,7 +60,7 @@ Following are the time-tested best practices that can reduce the performance imp
 
 **Applicable to:** Non-critical scripts (tag managers, analytics)
 
-JavaScript download and execution is synchronous by default and can block the HTML parser and DOM construction on the main thread. Use of [async](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-async) or [defer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-defer) attributes in the [``](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) element tells the browser to download scripts asynchronously. You can use these to download any script that is not necessary for the critical rendering path (e.g., the main UI component)
+JavaScript download and execution is synchronous by default and can block the HTML parser and DOM construction on the main thread. Use of [async](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-async) or [defer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-defer) attributes in the [`<script>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) element tells the browser to download scripts asynchronously. You can use these to download any script that is not necessary for the critical rendering path (e.g., the main UI component)
 
 - **`defer`**: the script is fetched in parallel as the parser executes, and script execution is delayed till the parsing is complete. Defer should be the default choice for delaying execution until after DOM construction.
 - **`async`**: the script is fetched in parallel while parsing but executed as soon as it is available when it blocks the parser. For module scripts with dependencies, the script and all its dependencies are executed in the defer queue. Use `async` for scripts that need to run earlier in the loading process. For example, you may want to execute specific analytics scripts early without missing any early page-load data.
@@ -196,7 +196,7 @@ JavaScript proxies and a service worker handle communication between the web wor
 <script type="text/partytown">// Third-party analytics scripts</script>
 ```
 
-The library also provides a [React Partytown component](https://github.com/BuilderIO/partytown#react) that you can directly include in your React or Next.js projects. It can be included in the document `` as shown below for a Next.js document.
+The library also provides a [React Partytown component](https://github.com/BuilderIO/partytown#react) that you can directly include in your React or Next.js projects. It can be included in the document `<head>` as shown below for a Next.js document.
 
 ```javascript
 import { Partytown } from '@builder.io/partytown/react';
@@ -282,7 +282,7 @@ Next.js itself provides out-of-the-box optimization for third-party scripts thro
 
 Next.js 11 was released in mid-2021 with components based on the [Conformance](https://web.dev/conformance/) methodology introduced by Google’s Aurora team. Conformance is a system that provides well-designed solutions and rules to support optimal loading and Core Web Vitals. Conformance codifies best practices into rulesets that developers can easily implement. Strong defaults and actionable rules form the basis of this system. They make it easy for developers to do the right thing and prevent anti-patterns from creeping in.
 
-The [Next.js Script component](https://nextjs.org/docs/basic-features/script) uses conformance by providing a customizable template that improves loading performance. The Script component encapsulates the `` tag and allows you to set the loading priority for third-party scripts using the strategy attribute. The strategy attribute can take three values.
+The [Next.js Script component](https://nextjs.org/docs/basic-features/script) uses conformance by providing a customizable template that improves loading performance. The Script component encapsulates the `<script>` tag and allows you to set the loading priority for third-party scripts using the strategy attribute. The strategy attribute can take three values.
 
 - beforeInteractive: Use this for critical scripts that the browser should execute before the page becomes interactive. (e.g., bot detection)
 - afterInteractive: Use this for scripts that the browser can run after the page is interactive. (e.g., tag managers) This is the default strategy applied and is equivalent to loading the script with `defer`

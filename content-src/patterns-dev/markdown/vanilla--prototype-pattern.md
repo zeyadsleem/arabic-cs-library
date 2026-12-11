@@ -6,7 +6,7 @@ source: https://www.patterns.dev/vanilla/prototype-pattern/
 
 In the classical design-patterns literature, Prototype is about *cloning*: you keep a template object around and stamp out copies of it whenever you need a new one. That framing made sense in C++ and Smalltalk, where instantiating a class meant calling a constructor that re-ran setup code every time.
 
-JavaScript turns the pattern on its head. Cloning still matters — we’ll look at `structuredClone` and HTML `` further down — but the *language itself* is built on a prototype mechanism that does something a classical clone never could: **delegation**. An object can hand off lookups to another object at runtime, no copy required. That’s the engine that makes `class` work, and it’s the part of the pattern that’s specifically interesting in JavaScript.
+JavaScript turns the pattern on its head. Cloning still matters — we’ll look at `structuredClone` and HTML `<template>` further down — but the *language itself* is built on a prototype mechanism that does something a classical clone never could: **delegation**. An object can hand off lookups to another object at runtime, no copy required. That’s the engine that makes `class` work, and it’s the part of the pattern that’s specifically interesting in JavaScript.
 
 This article walks through both halves: prototype-as-delegation (the JS-native form) and prototype-as-template (the cloning form), with the modern APIs you’d actually reach for in 2025.
 
@@ -148,9 +148,9 @@ function cloneInstance(instance) {
 
 `Object.create(proto)` gives you a fresh object on the correct prototype chain so `instanceof` keeps working. `structuredClone({ ...instance })` deep-copies the own properties. Combine and you’ve reconstructed the original. This is the closest JavaScript gets to the GoF “prototype as template” idea, and it’s worth keeping in your back pocket for things like editor undo stacks or fixture builders.
 
-## HTML `` is the DOM’s prototype pattern
+## HTML `<template>` is the DOM’s prototype pattern
 
-The browser ships a built-in prototype pattern for DOM nodes. Put inert markup inside a ``, clone it whenever you need a new instance, and stamp the clone into the live tree:
+The browser ships a built-in prototype pattern for DOM nodes. Put inert markup inside a `<template>`, clone it whenever you need a new instance, and stamp the clone into the live tree:
 
 ```javascript
 <template id="card">
@@ -246,7 +246,7 @@ The [Records and Tuples proposal](https://github.com/tc39/proposal-record-tuple)
 | --- | --- |
 | Share behavior across many similar objects | `class` (or `Object.create`) — prototype chain delegation |
 | Make a tweaked variant of a configuration | Spread for one level, `structuredClone` for nested |
-| Reuse a DOM subtree many times | `` + `cloneNode(true)` |
+| Reuse a DOM subtree many times | `<template>` + `cloneNode(true)` |
 | Generate test data with sensible defaults | Builder function with spreadable overrides |
 | Build a safe key/value dictionary | `Object.create(null)` or `Map` |
 | Duplicate a class instance | `Object.create(getPrototypeOf(x))` + deep copy of own props |
@@ -255,6 +255,6 @@ The [Records and Tuples proposal](https://github.com/tc39/proposal-record-tuple)
 
 - [Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) - MDN
 - [structuredClone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone) - MDN
-- [HTML `` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) - MDN
+- [HTML `<template>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) - MDN
 - [Prototype pollution explained](https://snyk.io/blog/javascript-prototype-pollution/) - Snyk
 - [Records and Tuples proposal](https://github.com/tc39/proposal-record-tuple) - TC39

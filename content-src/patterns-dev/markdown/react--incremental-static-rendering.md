@@ -103,7 +103,7 @@ export async function POST(req: Request) {
 }
 ```
 
-Wire your CMS to call this endpoint on publish. Within a second or two, the next request to `/blog/` will get the fresh version.
+Wire your CMS to call this endpoint on publish. Within a second or two, the next request to `/blog/<slug>` will get the fresh version.
 
 **`revalidateTag`** invalidates *every* fetch that was tagged with the given string, no matter which page it lived on.
 

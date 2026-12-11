@@ -24,7 +24,7 @@ export default {
 
 The component has a `props` property defined, which accepts a single prop named `name`. Props are a way to pass data into a component from its parent component.
 
-The `template` property defines the HTML template for the component. In this case, it contains an `` heading tag that displays the text `"Hello, my name is"` followed by the value of the `name` prop, which is rendered using Vue’s double curly braces syntax `{{ }}`.
+The `template` property defines the HTML template for the component. In this case, it contains an `<h1>` heading tag that displays the text `"Hello, my name is"` followed by the value of the `name` prop, which is rendered using Vue’s double curly braces syntax `{{ }}`.
 
 ![Badge component](/images/patterns-dev/vue-components-0-badge.webp)
 
@@ -292,7 +292,7 @@ const decrement = () => {
 
 This article aims to be a simple introduction to the concept of components. In the other articles and guides, we’ll be taking a deeper dive into understanding common and important patterns when working with Vue and Vue components. This includes but is not limited to:
 
-- [Using the `` syntax](/vue/script-setup)
+- [Using the `<script setup>` syntax](/vue/script-setup)
 - [Creating composables to reuse stateful logic](/vue/composables)
 - [Passing data down multiple components with provide/inject](vue/provide-inject)
 - [Understanding application-wide state management](/vue/state-management)

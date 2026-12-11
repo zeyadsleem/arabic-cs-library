@@ -14,7 +14,7 @@ Not RenderedNot RenderedRenderedRenderedRenderedRenderedNot RenderedNot Rendered
 
 <ul> “Virtualizing” a list of items involves **maintaining a window** and **moving that window around your list**. Windowing in react-virtualized works by:
 
-- Having a small container DOM element (e.g ``) with relative positioning (window)
+- Having a small container DOM element (e.g `<ul>`) with relative positioning (window)
 - Having a big DOM element for scrolling
 - Absolutely positioning children inside the container, setting their styles for top, left, width and height.
 
