@@ -2625,6 +2625,10 @@
     "/book/go-tasker/part3/notification-jobs/": "quizzes/go-tasker-part3--notification-jobs.json",
     "/book/go-tasker/part3/reminder-email-job/": "quizzes/go-tasker-part3--reminder-email-job.json",
     "/book/go-tasker/part3/end-to-end-run/": "quizzes/go-tasker-part3--end-to-end-run.json",
-    "/book/go-tasker/part4/index/": "quizzes/go-tasker-part4--index.json"
+    "/book/go-tasker/part4/index/": "quizzes/go-tasker-part4--index.json",
+    "/book/go-tasker/part4/deployment-preparation/": "quizzes/go-tasker-part4--deployment-preparation.json",
+    "/book/go-tasker/part4/overview-and-testing-setup/": "quizzes/go-tasker-part4--overview-and-testing-setup.json",
+    "/book/go-tasker/part4/remaining-repository-tests/": "quizzes/go-tasker-part4--remaining-repository-tests.json",
+    "/book/go-tasker/part4/repository-integration-tests/": "quizzes/go-tasker-part4--repository-integration-tests.json"
   }
 }
