@@ -209,7 +209,7 @@ add    $0x2,%eax
 
 تشكّل الـ instructions الثلاث المعروضة في [الجدول 1](#Basic32) أيضًا اللبنات الأساسية للـ instructions التي تحافظ على تنظيم مكدّس الـ program (أي **مكدّس الاستدعاء**). وتذكّر أن السجلين `%ebp` و`%esp` يشيران إلى مؤشّر *الـ frame* ومؤشّر *المكدّس* على الترتيب، ويحتفظ بهما المترجم لإدارة مكدّس الاستدعاء. وتذكّر من مناقشتنا السابقة لـ[memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس الاستدعاء يخزّن الـ variables المحلية والـ operands ويساعد الـ program على تتبع تنفيذه (انظر [الشكل 1](#ProgramMemory32)).
 
-![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c8-ia32-0-memparts.webp) الشكل 1. أجزاء فضاء عنونة الـ program
+![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c8-ia32-0-memparts.webp){#ProgramMemory32} الشكل 1. أجزاء فضاء عنونة الـ program
 
 في أنظمة IA32، ينمو مكدّس الـ execution نحو الـ addresses *الأدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند "قمة" المكدّس. وتوفّر بنية x86 تعليمتين ([الجدول 2](#Stack32)) لتبسيط إدارة مكدّس الاستدعاء.
 
@@ -1693,7 +1693,7 @@ int sumMat(int *m, int rows, int cols) {
 
 تطبيق المصفوفة غير المتجاورة أعقد قليلًا. ويوضّح [الشكل 4](#DynamicMatrix632) كيف قد يكون `M2` مرتّبًا في الذاكرة.
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c8-ia32-3-dynamicMatrixLayout.webp) الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c8-ia32-3-dynamicMatrixLayout.webp){#DynamicMatrix632} الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
 
 لاحظ أن مصفوفة المؤشرات متجاورة، وأن كل مصفوفة يشير إليها عنصر من `M2` (مثل `M2[i]`) متجاورة. غير أن المصفوفات الفردية غير متجاورة مع بعضها.
 
