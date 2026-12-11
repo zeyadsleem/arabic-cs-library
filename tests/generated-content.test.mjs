@@ -20,7 +20,6 @@ const scriptsDir = path.join(root, 'scripts');
  */
 const GENERATORS_WITHOUT_CONTENT_OUTPUT = {
   content: 'builds every course from content/, it does not generate one',
-  english: 'writes src/lib/generated/english.json, not a content directory',
   'go-browser': 'writes src/lib/generated only',
   'tanstack-briefs': 'writes src/lib/generated only',
   tanstack: 'generates tanstack-router and tanstack-form from remote captures',
