@@ -13065,6 +13065,109 @@
       }
     ]
   },
+  "go-faq": {
+    "course": "go-faq",
+    "source": "Frequently Asked Questions (FAQ) (go.dev/doc/faq)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "channel",
+        "ar": "قناة",
+        "firstPage": "faq--index",
+        "firstSection": "What’s the difference between new and make?"
+      },
+      {
+        "en": "closure",
+        "ar": "إغلاق",
+        "firstPage": "faq--index",
+        "firstSection": "What happens with closures running as goroutines?"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "compiler",
+        "ar": "مُصرِّف",
+        "firstPage": "faq--index",
+        "firstSection": "What is the history of the project?"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have exceptions?"
+      },
+      {
+        "en": "goroutine",
+        "ar": "كوروتين",
+        "firstPage": "faq--index",
+        "firstSection": "Why goroutines instead of threads?"
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "faq--index",
+        "firstSection": "What is the history of the project?"
+      },
+      {
+        "en": "map",
+        "ar": "خريطة",
+        "firstPage": "faq--index",
+        "firstSection": "Why are map operations not defined to be atomic?"
+      },
+      {
+        "en": "method",
+        "ar": "دالة مرتبطة بنوع",
+        "firstPage": "faq--index",
+        "firstSection": "Why is `len` a function and not a method?"
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "faq--index",
+        "firstSection": "Why is there no type inheritance?"
+      },
+      {
+        "en": "pointer",
+        "ar": "مؤشّر",
+        "firstPage": "faq--index",
+        "firstSection": "How can I guarantee my type satisfies an interface?"
+      },
+      {
+        "en": "receiver",
+        "ar": "مستقبِل",
+        "firstPage": "faq--index",
+        "firstSection": "When are function parameters passed by value?"
+      },
+      {
+        "en": "slice",
+        "ar": "شريحة",
+        "firstPage": "faq--index",
+        "firstSection": "Can I convert a []T to an []interface{}?"
+      },
+      {
+        "en": "struct",
+        "ar": "بنية",
+        "firstPage": "faq--index",
+        "firstSection": "What other companies use Go?"
+      },
+      {
+        "en": "type",
+        "ar": "نوع",
+        "firstPage": "faq--index",
+        "firstSection": "What are Go’s ancestors?"
+      },
+      {
+        "en": "value",
+        "ar": "قيمة",
+        "firstPage": "faq--index",
+        "firstSection": "Why was Go initially released without generic types?"
+      }
+    ]
+  },
   "go-style": {
     "course": "go-style",
     "source": "Go Style (Google Style Guides)",
