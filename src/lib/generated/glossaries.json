@@ -10670,6 +10670,181 @@
       }
     ]
   },
+  "cryptopals": {
+    "course": "cryptopals",
+    "source": "The Cryptopals Crypto Challenges",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "birational equivalence",
+        "ar": "تكافؤ ثنائي نسبي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "bits",
+        "ar": "بتات",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "block cipher",
+        "ar": "شيفرة كتل",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "bytes",
+        "ar": "بايتات",
+        "firstPage": "set-1--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cipher",
+        "ar": "شيفرة",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "ciphertext",
+        "ar": "نص مشفر",
+        "firstPage": "set-1--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "compression oracle",
+        "ar": "أوراكل ضغط",
+        "firstPage": "set-7--index",
+        "firstSection": ""
+      },
+      {
+        "en": "CRT",
+        "ar": "نظرية الباقي الصيني",
+        "firstPage": "set-5--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "set-1--index",
+        "firstSection": ""
+      },
+      {
+        "en": "elliptic curve cryptography",
+        "ar": "تشفير المنحنيات الإليلجية",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
+        "en": "frequency",
+        "ar": "تكرار المحارف",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "hash",
+        "ar": "تجزئة",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "isomorphism",
+        "ar": "تماثل بنيوي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "IV",
+        "ar": "متجه تهيئة",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "keystream",
+        "ar": "تيار مفاتيح",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "lattice",
+        "ar": "شبيكة",
+        "firstPage": "set-8--index",
+        "firstSection": "62"
+      },
+      {
+        "en": "MAC",
+        "ar": "رمز مصادقة",
+        "firstPage": "set-4--index",
+        "firstSection": ""
+      },
+      {
+        "en": "metacharacters",
+        "ar": "محارف وصفية",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      },
+      {
+        "en": "MITM",
+        "ar": "هجوم الوسيط",
+        "firstPage": "set-5--index",
+        "firstSection": ""
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "plaintext",
+        "ar": "نص صريح",
+        "firstPage": "set-1--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "PRNG",
+        "ar": "أعداد شبه عشوائية",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "quadratic twist",
+        "ar": "التواء تربيعي",
+        "firstPage": "set-8--index",
+        "firstSection": "60"
+      },
+      {
+        "en": "secret-prefix MAC",
+        "ar": "مصادقة بادئتها سرية",
+        "firstPage": "set-4--index",
+        "firstSection": ""
+      },
+      {
+        "en": "seed",
+        "ar": "بذرة",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stream cipher",
+        "ar": "شيفرة تيار",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tempering",
+        "ar": "طبع",
+        "firstPage": "set-3--index",
+        "firstSection": ""
+      },
+      {
+        "en": "user profile",
+        "ar": "ملف شخصي للمستخدم",
+        "firstPage": "set-2--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
