@@ -60,6 +60,7 @@ def graph_bfs(graph: GraphAdjList, start_vet: Vertex) -> list[Vertex]:
 ```
 
 </div>
+
 الشيفرة مجرّدة نسبياً؛ ويُوصى بالرجوع إلى الشكل أدناه لتعميق الفهم.
 
 <div class="note">
@@ -101,6 +102,7 @@ def graph_dfs(graph: GraphAdjList, start_vet: Vertex) -> list[Vertex]:
 ```
 
 </div>
+
 يوضح الشكل أدناه سير خوارزمية البحث بالعمق أولاً.
 
 - **تمثّل الخطوط المتقطعة المستقيمة التعاود النازل**، ما يشير إلى بدء دالة تعاودية جديدة لزيارة رأس جديد.

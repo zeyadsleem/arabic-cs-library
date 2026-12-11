@@ -26,6 +26,7 @@ def sum_iter(n: int) -> int:
 ```
 
 </div>
+
 <!-- numbered-subquestions -->
 
 1. عند تشغيل الدالة التكرارية بقيمة `n = 4`، ما قيمة المجمّع `res` بعد كل دورة من دورات الحلقة؟
@@ -68,6 +69,7 @@ def linear_loop(n: int) -> int:
 ```
 
 </div>
+
 <div class="note">
 <p class="note__title">الإجابة</p>
 

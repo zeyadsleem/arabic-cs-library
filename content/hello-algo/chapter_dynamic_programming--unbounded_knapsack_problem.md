@@ -62,6 +62,7 @@ def unbounded_knapsack_dp(wgt: list[int], val: list[int], cap: int) -> int:
 ```
 
 </div>
+
 ### Space Optimization (تحسين المساحة)
 
 بما أن الحالة الحالية تنتقل من حالات على اليسار وفوق، **فبعد تحسين المساحة ينبغي اجتياز كل صف في جدول $dp$ بالترتيب الأمامي**.
@@ -93,6 +94,7 @@ def unbounded_knapsack_dp_comp(wgt: list[int], val: list[int], cap: int) -> int:
 ```
 
 </div>
+
 ## Coin Change Problem (مشكلة تغيير العملات)
 
 تمثل مشكلة الحقيبة صنفاً واسعاً من مسائل البرمجة الديناميكية، ولها متغيّرات كثيرة، مثل مشكلة تغيير العملات.
@@ -170,6 +172,7 @@ def coin_change_dp(coins: list[int], amt: int) -> int:
 ```
 
 </div>
+
 ### Space Optimization (تحسين المساحة)
 
 يُعالَج تحسين المساحة لمشكلة تغيير العملات بالطريقة نفسها المتبعة في مشكلة الحقيبة غير المحدودة:
@@ -199,6 +202,7 @@ def coin_change_dp_comp(coins: list[int], amt: int) -> int:
 ```
 
 </div>
+
 ## Coin Change Problem II (مشكلة تغيير العملات II)
 
 <div class="note">
@@ -248,6 +252,7 @@ def coin_change_ii_dp(coins: list[int], amt: int) -> int:
 ```
 
 </div>
+
 ### Space Optimization (تحسين المساحة)
 
 يُعالَج تحسين المساحة بالطريقة نفسها، إذ يكفي حذف بُعد العملات:

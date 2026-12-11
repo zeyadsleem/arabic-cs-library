@@ -49,6 +49,7 @@ def coin_change_greedy(coins: list[int], amt: int) -> int:
 ```
 
 </div>
+
 قد تجد نفسك تهتف: «ما أنظف هذا!». فخوارزمية الجشع تحل مسألة تغيير العملات بنحو عشرة أسطر من الشيفرة فقط.
 
 ## Advantages and Limitations of Greedy Algorithms (مزايا الخوارزميات الجشعة وقيودها)
