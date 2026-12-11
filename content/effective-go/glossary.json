@@ -34,12 +34,6 @@
       "firstSection": "switch"
     },
     {
-      "en": "constructors and composite literals",
-      "ar": "منشئات وقيم مركّبة",
-      "firstPage": "data--index",
-      "firstSection": "Allocation with new"
-    },
-    {
       "en": "conversions",
       "ar": "تحويلات",
       "firstPage": "interfaces-and-types--index",
@@ -80,12 +74,6 @@
       "ar": "واجهات",
       "firstPage": "names--index",
       "firstSection": "Interface names"
-    },
-    {
-      "en": "interfaces and methods",
-      "ar": "واجهات ودوال",
-      "firstPage": "interfaces-and-types--index",
-      "firstSection": "Interfaces"
     },
     {
       "en": "leaky buffer",
