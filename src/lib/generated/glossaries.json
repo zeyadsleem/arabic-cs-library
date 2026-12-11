@@ -12651,6 +12651,11 @@
         "firstPage": "getting-started--lambda-edge"
       },
       {
+        "en": "claim",
+        "ar": "مُطالَبة",
+        "firstPage": "middleware-builtin--jwk"
+      },
+      {
         "en": "client",
         "ar": "العميل",
         "firstPage": "concepts--stacks"
@@ -12661,14 +12666,55 @@
         "firstPage": "guides--jsx"
       },
       {
+        "en": "expiration time",
+        "ar": "وقت الانتهاء",
+        "firstPage": "middleware-builtin--jwk"
+      },
+      {
+        "en": "header",
+        "ar": "ترويسة",
+        "firstPage": "helpers--jwt",
+        "note": "the pages also say الرأس for header; ترويسة is the more frequent rendering"
+      },
+      {
+        "en": "issued at",
+        "ar": "وقت الإصدار",
+        "firstPage": "middleware-builtin--jwk"
+      },
+      {
+        "en": "metadata",
+        "ar": "بيانات وصفية",
+        "firstPage": "guides--jsx"
+      },
+      {
         "en": "middleware",
         "ar": "البرمجيات الوسيطة",
         "firstPage": "helpers--ssg"
       },
       {
+        "en": "payload",
+        "ar": "حمولة",
+        "firstPage": "helpers--jwt"
+      },
+      {
+        "en": "realm",
+        "ar": "نطاق مجال",
+        "firstPage": "middleware-builtin--bearer-auth"
+      },
+      {
+        "en": "serverless",
+        "ar": "بدون خادم",
+        "firstPage": "getting-started--ali-function-compute"
+      },
+      {
         "en": "testing",
         "ar": "الاختبار",
         "firstPage": "getting-started--bun"
+      },
+      {
+        "en": "token",
+        "ar": "رمز مميز",
+        "firstPage": "helpers--jwt"
       },
       {
         "en": "web standards",
