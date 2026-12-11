@@ -54,7 +54,7 @@ function usage(message) {
 }
 
 const args = process.argv.slice(2);
-const flags = { json: false, strict: false, all: false, limit: 200, file: null };
+const flags = { json: false, strict: false, all: false, limit: 200, file: null, skipSource: [] };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
@@ -63,6 +63,10 @@ for (let i = 0; i < args.length; i += 1) {
   else if (arg === '--all') flags.all = true;
   else if (arg === '--limit') flags.limit = Number(args[++i]);
   else if (arg === '--file') flags.file = args[++i];
+  // `--skip-source <dir>` ignores sources under a directory, so a run can count
+  // only what a clean clone holds: a course whose English arrives from a
+  // gitignored import would otherwise report a number nobody else can reproduce.
+  else if (arg === '--skip-source') flags.skipSource.push(args[++i]);
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
 }
@@ -150,6 +154,8 @@ function sourceFilesFor(course, pageFile) {
   const push = (candidate) => {
     const variants = candidate.endsWith('.md') ? [candidate, `${candidate.slice(0, -3)}.html`] : [candidate];
     for (const variant of variants) {
+      const relative = path.relative(root, variant).split(path.sep).join('/');
+      if (flags.skipSource.some((prefix) => relative.startsWith(prefix))) continue;
       if (fs.existsSync(variant) && !candidates.includes(variant)) candidates.push(variant);
     }
   };
