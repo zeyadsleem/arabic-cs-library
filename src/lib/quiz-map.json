@@ -2498,6 +2498,10 @@
     "/book/algorithms-unplugged/ch20_hashing/index/": "quizzes/algorithms-unplugged-ch20_hashing--index.json",
     "/book/algorithms-unplugged/ch21_codes/index/": "quizzes/algorithms-unplugged-ch21_codes--index.json",
     "/book/algorithms-unplugged/ch22_broadcasting/index/": "quizzes/algorithms-unplugged-ch22_broadcasting--index.json",
-    "/book/algorithms-unplugged/ch23_numbers_into_words/index/": "quizzes/algorithms-unplugged-ch23_numbers_into_words--index.json"
+    "/book/algorithms-unplugged/ch23_numbers_into_words/index/": "quizzes/algorithms-unplugged-ch23_numbers_into_words--index.json",
+    "/book/algorithms-unplugged/ch24_majority/index/": "quizzes/algorithms-unplugged-ch24_majority--index.json",
+    "/book/algorithms-unplugged/ch25_random_numbers/index/": "quizzes/algorithms-unplugged-ch25_random_numbers--index.json",
+    "/book/algorithms-unplugged/ch26_matchstick_game/index/": "quizzes/algorithms-unplugged-ch26_matchstick_game--index.json",
+    "/book/algorithms-unplugged/ch27_scheduling_tournaments/index/": "quizzes/algorithms-unplugged-ch27_scheduling_tournaments--index.json"
   }
 }
