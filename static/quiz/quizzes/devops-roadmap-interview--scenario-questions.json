@@ -1,0 +1,39 @@
+{
+  "id": "devops-roadmap/interview/scenario-questions",
+  "title": "DevOps Scenario Based Interview Questions (أسئلة المقابلات القائمة على السيناريو في DevOps)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/devops-roadmap/interview/scenario-questions//when-to-practice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُتدرَّب على أسئلة السيناريو بحسب الصفحة؟",
+      "options": [
+        "قبل أسئلة المقابلات الشائعة",
+        "بعد أول مقابلة عمل فعلية",
+        "بعد الانتهاء من الأسئلة الشائعة",
+        "في أثناء التحضير للأسئلة الشائعة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تجعلها الخطوة التالية: «حالما تنتهي من أسئلة المقابلات الشائعة» يبدأ التدريب عليها."
+    },
+    {
+      "id": "/book/devops-roadmap/interview/scenario-questions//why-later",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا تُعدّ أسئلة السيناريو أهم مع تقدّم المسيرة؟",
+      "options": [
+        "لأنها تُطرح في المقابلات الأولى فقط",
+        "لأنها أكثر ما يواجهه المتقدّم",
+        "لأنها لا تحتاج إلى خبرة سابقة",
+        "لأنها أسهل من الأسئلة الشائعة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "احتمال ظهورها يرتفع مع التقدّم في المسيرة، ولهذا تُؤجَّل إلى ما بعد إتقان الأسئلة الشائعة."
+    }
+  ]
+}

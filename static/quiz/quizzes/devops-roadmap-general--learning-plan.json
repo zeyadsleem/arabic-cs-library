@@ -1,0 +1,55 @@
+{
+  "id": "devops-roadmap/general/learning-plan",
+  "title": "Learning Plan (خطّة التعلّم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/devops-roadmap/general/learning-plan//approach-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي مقاربة تستند خطة التعلّم المقترحة؟",
+      "options": [
+        "التعلّم الرشيق (Agile Learning)",
+        "التعلّم القائم على مشاريع حقيقية",
+        "التعلّم بالتكرار المتباعد",
+        "التعلّم المتزامن في الصفوف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة تسمّي المقاربة صريحةً، وتصفها بأنها تعلّم تكرارى ومرن."
+    },
+    {
+      "id": "/book/devops-roadmap/general/learning-plan//agile-relation",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما علاقة التعلّم الرشيق بتطوير البرمجيات الرشيق بحسب الصفحة؟",
+      "options": [
+        "لا علاقة له به، والتشابه لفظي",
+        "يستبدل أفكاره بمنهجيات تعليمية",
+        "يطبّقه على إدارة الفرق فقط",
+        "يستخدم أفكاره نفسها في التعلّم"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الأفكار مستمدّة من التطوير الرشيق، لكنها موظَّفة في التعلّم: «لكنه يوظّف منهجياته في التعلّم»."
+    },
+    {
+      "id": "/book/devops-roadmap/general/learning-plan//plan-varies",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا قد تختلف الخطة من متعلّم لآخر؟",
+      "options": [
+        "لأنها تُحدَّث كل أسبوع بلا سبب",
+        "لأنها تُبنى بحسب خلفية المتعلّم",
+        "لأنها تعتمد على عدد المشاريع فقط",
+        "لأنها موحّدة ولا تختلف أصلاً"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تقول إن الخطّة «قد تختلف بحسب خلفيتك»، فالمقاربة واحدة والمسار يتشكّل بحسب نقطة البداية."
+    }
+  ]
+}
