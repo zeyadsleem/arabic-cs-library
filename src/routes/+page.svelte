@@ -38,6 +38,31 @@
   let sort = $state('stage');
   let view = $state('grid');
   let lastRead = $state(null);
+  let bar = $state(null);
+  let barEdges = $state({ start: false, end: false });
+
+  // The filter bar scrolls sideways on phones. The fade on each edge is driven
+  // by the real overflow, so it only shows on the side that still has controls
+  // behind it, in either text direction.
+  const syncBarEdges = () => {
+    if (!bar) return;
+    const max = bar.scrollWidth - bar.clientWidth;
+    if (max <= 1) {
+      barEdges = { start: false, end: false };
+      return;
+    }
+    const rtl = getComputedStyle(bar).direction === 'rtl';
+    const offset = rtl ? -bar.scrollLeft : bar.scrollLeft;
+    barEdges = { start: offset > 1, end: offset < max - 1 };
+  };
+
+  $effect(() => {
+    void visible.length;
+    if (!bar) return;
+    syncBarEdges();
+    window.addEventListener('resize', syncBarEdges);
+    return () => window.removeEventListener('resize', syncBarEdges);
+  });
 
   $effect(() => {
     lastRead = readPosition();
@@ -120,7 +145,13 @@
 </section>
 
 <div class="container catalogue">
-  <div class="catalogue__bar">
+  <div
+    class="catalogue__bar"
+    class:catalogue__bar--more-start={barEdges.start}
+    class:catalogue__bar--more-end={barEdges.end}
+    bind:this={bar}
+    onscroll={syncBarEdges}
+  >
     <button
       class="chip"
       class:chip--on={filter === 'all'}
