@@ -1,0 +1,143 @@
+{
+  "course": "pgexercises",
+  "source": "PG Exercises by Alisdair Owens",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "aggregate",
+      "ar": "دالة تجميع",
+      "firstPage": "aggregates",
+      "firstSection": "8",
+      "note": "the function; تجميع alone is the operation"
+    },
+    {
+      "en": "clause",
+      "ar": "جملة",
+      "firstPage": "basic",
+      "firstSection": "1",
+      "note": "shares the word with statement, told apart by the qualifier: جملة WHERE"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "basic",
+      "firstSection": "6",
+      "note": "حقل means a field, not a column"
+    },
+    {
+      "en": "constraint",
+      "ar": "قيد",
+      "firstPage": "updates",
+      "firstSection": "8"
+    },
+    {
+      "en": "expression",
+      "ar": "تعبير",
+      "firstPage": "joins",
+      "firstSection": "1"
+    },
+    {
+      "en": "foreign key",
+      "ar": "مفتاح أجنبي",
+      "firstPage": "updates",
+      "firstSection": "8"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "basic",
+      "firstSection": "11",
+      "note": "وظيفة retired"
+    },
+    {
+      "en": "index",
+      "ar": "فهرس",
+      "firstPage": "aggregates",
+      "firstSection": "6"
+    },
+    {
+      "en": "join",
+      "ar": "ربط",
+      "firstPage": "joins",
+      "firstSection": "1",
+      "note": "دمج kept only where it means merging data"
+    },
+    {
+      "en": "null",
+      "ar": "لا شيء",
+      "firstPage": "aggregates",
+      "firstSection": "15",
+      "note": "the keyword stays NULL in code; لا شيء only in prose"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "basic",
+      "firstSection": "4"
+    },
+    {
+      "en": "result set",
+      "ar": "مجموعة النتائج",
+      "firstPage": "joins",
+      "firstSection": "7"
+    },
+    {
+      "en": "row",
+      "ar": "صف",
+      "firstPage": "basic",
+      "firstSection": "7",
+      "note": "سطر is a line, سجل is a record"
+    },
+    {
+      "en": "schema",
+      "ar": "مخطط",
+      "firstPage": "basic",
+      "firstSection": "1"
+    },
+    {
+      "en": "sort",
+      "ar": "ترتيب",
+      "firstPage": "aggregates",
+      "firstSection": "15",
+      "note": "فرز retired"
+    },
+    {
+      "en": "statement",
+      "ar": "جملة",
+      "firstPage": "basic",
+      "firstSection": "1",
+      "note": "بيان is a report or a notice, never the SQL statement"
+    },
+    {
+      "en": "string",
+      "ar": "سلسلة نصية",
+      "firstPage": "basic",
+      "firstSection": "5",
+      "note": "qualified forms kept: سلاسل محارف"
+    },
+    {
+      "en": "subquery",
+      "ar": "استعلام فرعي",
+      "firstPage": "basic",
+      "firstSection": "7"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "basic",
+      "firstSection": "1"
+    },
+    {
+      "en": "transaction",
+      "ar": "معاملة",
+      "firstPage": "date",
+      "firstSection": "7"
+    },
+    {
+      "en": "view",
+      "ar": "عرض",
+      "firstPage": "aggregates",
+      "firstSection": "4"
+    }
+  ]
+}
