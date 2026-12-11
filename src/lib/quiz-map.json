@@ -2038,6 +2038,17 @@
     "/book/mckinsey-ar/agents-robots-us/index/": "quizzes/mckinsey-ar-agents-robots-us--index.json",
     "/book/mckinsey-ar/gen-z-skills/index/": "quizzes/mckinsey-ar-gen-z-skills--index.json",
     "/book/sql-mystery/index/index/": "quizzes/sql-mystery-index--index.json",
-    "/book/sql-mystery/walkthrough/index/": "quizzes/sql-mystery-walkthrough--index.json"
+    "/book/sql-mystery/walkthrough/index/": "quizzes/sql-mystery-walkthrough--index.json",
+    "/book/open-workbook-cryptology/ch01/index/": "quizzes/open-workbook-cryptology-ch01--index.json",
+    "/book/open-workbook-cryptology/ch02/index/": "quizzes/open-workbook-cryptology-ch02--index.json",
+    "/book/open-workbook-cryptology/ch03/index/": "quizzes/open-workbook-cryptology-ch03--index.json",
+    "/book/open-workbook-cryptology/preface/index/": "quizzes/open-workbook-cryptology-preface--index.json",
+    "/book/open-workbook-cryptology/release-notes/index/": "quizzes/open-workbook-cryptology-release-notes--index.json",
+    "/book/go-style/index/index/": "quizzes/go-style-index--index.json",
+    "/book/go-style/guide/index/": "quizzes/go-style-guide--index.json",
+    "/book/go-style/decisions-1/index/": "quizzes/go-style-decisions-1--index.json",
+    "/book/go-style/decisions-2/index/": "quizzes/go-style-decisions-2--index.json",
+    "/book/go-style/best-practices-1/index/": "quizzes/go-style-best-practices-1--index.json",
+    "/book/go-style/best-practices-2/index/": "quizzes/go-style-best-practices-2--index.json"
   }
 }
