@@ -15923,6 +15923,12 @@
         "firstSection": "0.1"
       },
       {
+        "en": "debugging",
+        "ar": "تصحيح الأخطاء",
+        "firstPage": "chapter_data_structure--character_encoding",
+        "firstSection": "3.4"
+      },
+      {
         "en": "degree",
         "ar": "درجة",
         "firstPage": "chapter_tree--binary_tree",

@@ -16,42 +16,6 @@
       "firstSection": "3.3"
     },
     {
-      "en": "AVL tree",
-      "ar": "شجرة AVL",
-      "firstPage": "chapter_tree--avl_tree",
-      "firstSection": "7.5"
-    },
-    {
-      "en": "CPU",
-      "ar": "معالج",
-      "firstPage": "chapter_introduction--algorithms_are_everywhere",
-      "firstSection": "1.1"
-    },
-    {
-      "en": "GPU",
-      "ar": "وحدة معالجة الرسومات",
-      "firstPage": "chapter_introduction--algorithms_are_everywhere",
-      "firstSection": "1.1"
-    },
-    {
-      "en": "UTF-16 encoding",
-      "ar": "ترميز UTF-16",
-      "firstPage": "chapter_data_structure--character_encoding",
-      "firstSection": "3.4"
-    },
-    {
-      "en": "UTF-32 encoding",
-      "ar": "ترميز UTF-32",
-      "firstPage": "chapter_data_structure--character_encoding",
-      "firstSection": "3.4"
-    },
-    {
-      "en": "XOR hash",
-      "ar": "تجزئة XOR",
-      "firstPage": "chapter_hashing--hash_algorithm",
-      "firstSection": "6.3"
-    },
-    {
       "en": "actual testing",
       "ar": "اختبار فعلي",
       "firstPage": "chapter_computational_complexity--performance_evaluation",
@@ -140,6 +104,12 @@
       "ar": "تأثير الانهيار الجليدي",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "AVL tree",
+      "ar": "شجرة AVL",
+      "firstPage": "chapter_tree--avl_tree",
+      "firstSection": "7.5"
     },
     {
       "en": "backtracking",
@@ -328,6 +298,12 @@
       "firstSection": "11.9"
     },
     {
+      "en": "CPU",
+      "ar": "معالج",
+      "firstPage": "chapter_introduction--algorithms_are_everywhere",
+      "firstSection": "1.1"
+    },
+    {
       "en": "data integrity check",
       "ar": "فحص سلامة البيانات",
       "firstPage": "chapter_hashing--hash_algorithm",
@@ -338,6 +314,12 @@
       "ar": "بنية بيانات",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "debugging",
+      "ar": "تصحيح الأخطاء",
+      "firstPage": "chapter_data_structure--character_encoding",
+      "firstSection": "3.4"
     },
     {
       "en": "degree",
@@ -447,6 +429,12 @@
       "ar": "شجرة ثنائية ممتلئة",
       "firstPage": "chapter_tree--binary_tree",
       "firstSection": "7.1"
+    },
+    {
+      "en": "GPU",
+      "ar": "وحدة معالجة الرسومات",
+      "firstPage": "chapter_introduction--algorithms_are_everywhere",
+      "firstSection": "1.1"
     },
     {
       "en": "graph",
@@ -1070,6 +1058,18 @@
       "firstSection": "11.1"
     },
     {
+      "en": "UTF-16 encoding",
+      "ar": "ترميز UTF-16",
+      "firstPage": "chapter_data_structure--character_encoding",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "UTF-32 encoding",
+      "ar": "ترميز UTF-32",
+      "firstPage": "chapter_data_structure--character_encoding",
+      "firstSection": "3.4"
+    },
+    {
       "en": "variable-length encoding",
       "ar": "ترميز متغير الطول",
       "firstPage": "chapter_data_structure--character_encoding",
@@ -1086,6 +1086,12 @@
       "ar": "رسوم بيانية موزونة",
       "firstPage": "chapter_graph--graph",
       "firstSection": "9.1"
+    },
+    {
+      "en": "XOR hash",
+      "ar": "تجزئة XOR",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
     }
   ]
 }
