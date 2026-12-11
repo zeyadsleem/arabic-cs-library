@@ -2144,6 +2144,23 @@
     "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
     "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
     "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
-    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json",
+    "/book/better-auth/concepts/cli/": "quizzes/better-auth-concepts--cli.json",
+    "/book/better-auth/concepts/client/": "quizzes/better-auth-concepts--client.json",
+    "/book/better-auth/concepts/cookies/": "quizzes/better-auth-concepts--cookies.json",
+    "/book/better-auth/concepts/database/": "quizzes/better-auth-concepts--database.json",
+    "/book/better-auth/concepts/email/": "quizzes/better-auth-concepts--email.json",
+    "/book/better-auth/concepts/hooks/": "quizzes/better-auth-concepts--hooks.json",
+    "/book/better-auth/concepts/index/": "quizzes/better-auth-concepts--index.json",
+    "/book/better-auth/concepts/oauth/": "quizzes/better-auth-concepts--oauth.json",
+    "/book/better-auth/concepts/plugins/": "quizzes/better-auth-concepts--plugins.json",
+    "/book/better-auth/concepts/rate-limit/": "quizzes/better-auth-concepts--rate-limit.json",
+    "/book/better-auth/concepts/session-management/": "quizzes/better-auth-concepts--session-management.json",
+    "/book/better-auth/concepts/typescript/": "quizzes/better-auth-concepts--typescript.json",
+    "/book/better-auth/concepts/users-accounts/": "quizzes/better-auth-concepts--users-accounts.json",
+    "/book/better-auth/getting-started/basic-usage/": "quizzes/better-auth-getting-started--basic-usage.json",
+    "/book/better-auth/getting-started/comparison/": "quizzes/better-auth-getting-started--comparison.json",
+    "/book/better-auth/getting-started/index/": "quizzes/better-auth-getting-started--index.json",
+    "/book/better-auth/getting-started/installation/": "quizzes/better-auth-getting-started--installation.json"
   }
 }

@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/getting-started/basic-usage",
+  "title": "الاستخدام الأساسي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الدعم المدمج في Better Auth؟",
+      "options": [
+        "شهادات فقط أيضًا أيضًا أيضًا أيضًا أيضًا",
+        "بلا مصادقة أيضًا أيضًا أيضًا أيضًا أيضًا",
+        "البريد وكلمة المرور والدخول الاجتماعي",
+        "LDAP فقط أيضًا أيضًا أيضًا أيضًا أيضًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يوفّر Better Auth دعمًا مدمجًا للمصادقة عبر البريد الإلكتروني وكلمة المرور ومزوّدي الدخول الاجتماعي مثل Google وGitHub وApple، ويمكن توسيعه بالإضافات."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُفعّل المصادقة بالبريد وكلمة المرور؟",
+      "options": [
+        "socialProviders أيضًا أيضًا",
+        "plugins أيضًا أيضًا أيضًا",
+        "advanced أيضًا أيضًا أيضًا",
+        "emailAndPassword.enabled"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لتفعيل المصادقة بالبريد الإلكتروني وكلمة المرور تُضاف emailAndPassword إلى إعدادات betterAuth وتُضبط enabled على true."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الدالة المستخدمة للتسجيل؟",
+      "options": [
+        "signUp.email",
+        "signIn.social",
+        "updateUser",
+        "getSession"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "لتسجيل مستخدم جديد تُستدعى طريقة العميل signUp.email مع معلومات المستخدم، فتعيد data وerror بحسب النتيجة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحدّ الأدنى لكلمة المرور افتراضيًّا؟",
+      "options": [
+        "بلا حدّ",
+        "ثمانية محارف",
+        "أربعة محارف",
+        "اثنا عشر محرفًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "في مثال التسجيل يُذكر أن كلمة المرور لا بد أن تكون ثمانية محارف على الأقل افتراضيًّا، وأن callbackURL اختياري للتوجيه بعد التحقّق."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/concepts/cookies",
+  "title": "ملفات تعريف الارتباط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تُستخدم ملفات تعريف الارتباط؟",
+      "options": [
+        "تخزين الصور أيضًا أيضًا",
+        "تسريع القرص أيضًا أيضًا",
+        "ضغط الردود أيضًا أيضًا",
+        "تخزين رموز الجلسة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تُستخدم ملفات تعريف الارتباط لتخزين بيانات مثل رموز الجلسة وبيانات الجلسة وحالة OAuth والمزيد."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ملف تعريف الارتباط الأساسية؟",
+      "options": [
+        "session_token",
+        "session_data أيضًا",
+        "oauth_state أيضًا",
+        "csrf_token أيضًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تظل ملف تعريف الارتباط الأساسية session_token معرّف جلسة مبهمًا وموقّعًا بالسر، ولا توجد session_data إلا عند تمكين session.cookieCache."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على ماذا يعتمد ترميز session_data؟",
+      "options": [
+        "على عدد المستخدمين أيضًا أيضًا",
+        "على الاستراتيجية المهيّأة",
+        "على المتصفّح وحده أيضًا أيضًا",
+        "على نوع قاعدة البيانات أيضًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يعتمد ترميز session_data على الاستراتيجية المهيّأة: compact بترميز base64url وHMAC بسرّ Better Auth، أو jwt بـHS256، أو jwe مشفّرة بالسرّ."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الصيغة الافتراضية لبادئة ملفات الارتباط؟",
+      "options": [
+        "my-app أيضًا",
+        "session أيضًا",
+        "better-auth",
+        "auth-app أيضًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تتبع ملفات الارتباط افتراضيًّا الصيغة prefix.cookie_name، والبادئة الافتراضية هي better-auth، ويمكن تغييرها عبر ضبط cookiePrefix في كائن advanced."
+    }
+  ]
+}
