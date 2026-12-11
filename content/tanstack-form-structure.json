@@ -7,107 +7,107 @@
       "sections": [
         {
           "slug": "index",
-          "title": "مقدمة إلى TanStack Form",
+          "title": "Introduction (مقدمة إلى TanStack Form)",
           "order": 0
         },
         {
           "slug": "installation",
-          "title": "تثبيت TanStack Form وإعداد أدوات التطوير",
+          "title": "Installation (تثبيت TanStack Form وإعداد أدوات التطوير)",
           "order": 1
         },
         {
           "slug": "first-form",
-          "title": "أوّل استمارة: مثيل النموذج وتوصيل الحقول",
+          "title": "First Form (أوّل استمارة: مثيل النموذج وتوصيل الحقول)",
           "order": 2
         },
         {
           "slug": "fields-meta-data",
-          "title": "بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟",
+          "title": "Fields Meta Data (بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟)",
           "order": 3
         },
         {
           "slug": "reactivity-and-listeners",
-          "title": "التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟",
+          "title": "Reactivity & Listeners (التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟)",
           "order": 4
         },
         {
           "slug": "objects-and-arrays",
-          "title": "الكائنات والمصفوفات والقيم المنطقية",
+          "title": "Objects & Arrays (الكائنات والمصفوفات والقيم المنطقية)",
           "order": 5
         },
         {
           "slug": "field-level-validations",
-          "title": "التحقّق من الصحة على مستوى الحقل (Field Level Validations)",
+          "title": "Field Level Validations (التحقّق من الصحة على مستوى الحقل)",
           "order": 6
         },
         {
           "slug": "form-level-validations",
-          "title": "التحقّق من الصحة على مستوى الاستمارة (Form Level Validations)",
+          "title": "Form Level Validations (التحقّق من الصحة على مستوى الاستمارة)",
           "order": 7
         },
         {
           "slug": "async-validations",
-          "title": "التحقّق غير المتزامن من الصحة (Async Validations)",
+          "title": "Async Validations (التحقّق غير المتزامن من الصحة)",
           "order": 8
         },
         {
           "slug": "dynamic-validations",
-          "title": "التحقّق الديناميكي من الصحة (Dynamic Validations)",
+          "title": "Dynamic Validations (التحقّق الديناميكي من الصحة)",
           "order": 9
         },
         {
           "slug": "linked-fields",
-          "title": "الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر",
+          "title": "Linked Fields (الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر)",
           "order": 10
         },
         {
           "slug": "validating-with-zod",
-          "title": "التحقّق من الصحة بمخطّط Zod (Validating with ZOD)",
+          "title": "Validating with ZOD (التحقّق من الصحة بمخطّط Zod)",
           "order": 11
         },
         {
           "slug": "validating-with-zod-refine-and-async",
-          "title": "التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن",
+          "title": "Validating with ZOD (Refine and Async) (التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن)",
           "order": 12
         },
         {
           "slug": "notes-on-form-submission",
-          "title": "ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية",
+          "title": "Notes on Form Submission (ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية)",
           "order": 13
         },
         {
           "slug": "using-shadcn-components",
-          "title": "استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد",
+          "title": "Using shadcn Components (استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد)",
           "order": 14
         },
         {
           "slug": "refactoring-our-form-and-using-useappform",
-          "title": "إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`",
+          "title": "Refactoring Our Form & Using useAppForm (إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`)",
           "order": 15
         },
         {
           "slug": "creating-reusable-field-components",
-          "title": "بناء مكوّنات حقول قابلة لإعادة الاستخدام",
+          "title": "Creating Reusable Field Components (بناء مكوّنات حقول قابلة لإعادة الاستخدام)",
           "order": 16
         },
         {
           "slug": "creating-reusable-form-components",
-          "title": "بناء مكوّنات نموذج قابلة لإعادة الاستعمال",
+          "title": "Creating Reusable Form Components (بناء مكوّنات نموذج قابلة لإعادة الاستعمال)",
           "order": 17
         },
         {
           "slug": "lazy-loading-form-components",
-          "title": "التحميل الكسول لمكوّنات النموذج",
+          "title": "Lazy Loading Form Components (التحميل الكسول لمكوّنات النموذج)",
           "order": 18
         },
         {
           "slug": "breaking-forms-into-smaller-pieces-with-withform-hoc",
-          "title": "تجزئة النموذج إلى أجزاء أصغر باستخدام `withForm`",
+          "title": "Breaking Forms into Smaller Pieces with withForm HOC (تجزئة النموذج إلى أجزاء أصغر باستخدام `withForm`)",
           "order": 19
         },
         {
           "slug": "creating-reusable-group-of-fields-with-withfieldgroup-hoc",
-          "title": "بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام `withFieldGroup`",
+          "title": "Creating Reusable Group of Fields with withFieldGroup HOC (بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام `withFieldGroup`)",
           "order": 20
         }
       ]

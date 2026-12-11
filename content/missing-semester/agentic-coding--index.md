@@ -1,5 +1,5 @@
 ---
-title: البرمجة بالوكلاء
+title: "Agentic Coding (البرمجة بالوكلاء)"
 lang: ar
 ---
 

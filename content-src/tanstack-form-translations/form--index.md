@@ -1,5 +1,5 @@
 ---
-title: "مقدمة إلى TanStack Form"
+title: "Introduction (مقدمة إلى TanStack Form)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

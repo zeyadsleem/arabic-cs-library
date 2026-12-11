@@ -1,5 +1,5 @@
 ---
-title: "اللبنات الأساسية"
+title: "Building blocks (اللبنات الأساسية)"
 lang: ar
 source: https://www.crypto101.io/
 ---

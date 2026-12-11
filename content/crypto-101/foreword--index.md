@@ -1,5 +1,5 @@
 ---
-title: "الكلمة التمهيدية"
+title: "Foreword (الكلمة التمهيدية)"
 lang: ar
 source: https://www.crypto101.io/
 ---

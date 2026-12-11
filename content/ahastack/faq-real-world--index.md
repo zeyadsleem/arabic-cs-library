@@ -1,5 +1,5 @@
 ---
-title: "هل يعمل في العالم الحقيقي؟"
+title: "Will it work in the real world? (هل يعمل في العالم الحقيقي؟)"
 lang: ar
 source: https://ahastack.dev/faq/1/
 ---

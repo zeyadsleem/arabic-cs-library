@@ -1,5 +1,5 @@
 ---
-title: مشروعك من منظور أداء قواعد البيانات
+title: "Your Project, Through the Lens of Database Performance (مشروعك من منظور أداء قواعد البيانات)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-1-4842-9711-7
 ---

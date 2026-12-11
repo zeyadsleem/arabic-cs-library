@@ -1,5 +1,5 @@
 ---
-title: "الملاحق"
+title: "Appendices (الملاحق)"
 lang: ar
 source: https://www.crypto101.io/
 ---

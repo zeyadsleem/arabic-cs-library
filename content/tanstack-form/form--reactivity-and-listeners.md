@@ -1,5 +1,5 @@
 ---
-title: "التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟"
+title: "Reactivity & Listeners (التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=1220s"
 ---

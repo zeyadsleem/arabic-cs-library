@@ -1,5 +1,5 @@
 ---
-title: "مثال أوّل"
+title: "A little example (مثال أوّل)"
 lang: ar
 source: https://ahastack.dev/examples/1-first/
 ---

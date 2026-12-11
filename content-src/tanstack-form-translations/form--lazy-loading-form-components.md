@@ -1,5 +1,5 @@
 ---
-title: "التحميل الكسول لمكوّنات النموذج"
+title: "Lazy Loading Form Components (التحميل الكسول لمكوّنات النموذج)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

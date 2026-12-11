@@ -1,5 +1,5 @@
 ---
-title: "مقدّمة"
+title: "Introduction (مقدّمة)"
 lang: ar
 source: https://aosabook.org/en/500L/introduction.html
 ---

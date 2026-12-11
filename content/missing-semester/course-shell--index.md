@@ -1,5 +1,5 @@
 ---
-title: نظرة عامة على المقرر + مقدمة إلى الصدفة
+title: "Course Overview + Introduction to the Shell (نظرة عامة على المقرر + مقدمة إلى الصدفة)"
 lang: ar
 ---
 

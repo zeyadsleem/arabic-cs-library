@@ -1,5 +1,5 @@
 ---
-title: "تثبيت TanStack Form وإعداد أدوات التطوير"
+title: "Installation (تثبيت TanStack Form وإعداد أدوات التطوير)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

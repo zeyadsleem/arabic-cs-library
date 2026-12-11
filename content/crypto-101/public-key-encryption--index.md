@@ -1,5 +1,5 @@
 ---
-title: "التشفير بالمفتاح العام"
+title: "Public-key encryption (التشفير بالمفتاح العام)"
 lang: ar
 source: https://www.crypto101.io/
 ---

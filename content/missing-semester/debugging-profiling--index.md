@@ -1,5 +1,5 @@
 ---
-title: تصحيح الأخطاء وتوصيف الأداء
+title: "Debugging & Profiling (تصحيح الأخطاء وتوصيف الأداء)"
 lang: ar
 ---
 

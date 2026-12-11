@@ -1,5 +1,5 @@
 ---
-title: "هل هو مثل Hotwire أو Livewire؟"
+title: "Is this like Hotwire or Livewire? (هل هو مثل Hotwire أو Livewire؟)"
 lang: ar
 source: https://ahastack.dev/comparisons/similar-things/
 ---

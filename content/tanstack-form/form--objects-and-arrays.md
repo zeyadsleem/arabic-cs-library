@@ -1,5 +1,5 @@
 ---
-title: "الكائنات والمصفوفات والقيم المنطقية"
+title: "Objects & Arrays (الكائنات والمصفوفات والقيم المنطقية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=1842s"
 ---

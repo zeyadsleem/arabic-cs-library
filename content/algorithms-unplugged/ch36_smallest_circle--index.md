@@ -1,10 +1,10 @@
 ---
-title: "أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟"
+title: "The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland? (أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 36: أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟
+# Chapter 36: The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland? (الفصل 36: أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟)
 
 **Emo Welzl**
 
@@ -54,7 +54,7 @@ ETH زيورخ (ETH Zürich)، زيورخ، سويسرا
 
 قد يبدو هذا مربكًا. لكن هكذا تكون الخوارزميات العشوائية: بسيطة في ذاتها — لكنها في الوقت نفسه ممتعة جدًّا في أنها تنجح فعلًا.
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. Kenneth L. Clarkson: A Las Vegas Algorithm for linear and integer programming when the dimension is small. Journal of the ACM 42(2): <span dir="ltr">488–499</span>, 1995. — هذا هو العمل الأصلي الذي وضع الإجراء الذي وصفناه هنا وحلّله.
 2. الفصل 25 (الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟) — هنا يمكنك أن تتعلّم كيفية توليد الأعداد العشوائية اللازمة لإجرائنا.

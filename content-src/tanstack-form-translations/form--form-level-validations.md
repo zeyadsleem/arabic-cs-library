@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة على مستوى الاستمارة (Form Level Validations)"
+title: "Form Level Validations (التحقّق من الصحة على مستوى الاستمارة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

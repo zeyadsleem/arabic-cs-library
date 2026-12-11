@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّنات حقول قابلة لإعادة الاستخدام"
+title: "Creating Reusable Field Components (بناء مكوّنات حقول قابلة لإعادة الاستخدام)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

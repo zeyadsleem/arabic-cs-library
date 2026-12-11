@@ -1,5 +1,5 @@
 ---
-title: "لماذا Astro؟"
+title: "Why Astro? (لماذا Astro؟)"
 lang: ar
 source: https://ahastack.dev/faq/4/
 ---

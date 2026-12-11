@@ -1,5 +1,5 @@
 ---
-title: أسئلة وأجوبة
+title: "Questions & Answers (أسئلة وأجوبة)"
 lang: ar
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "خوارزميات التوقيع"
+title: "Signature algorithms (خوارزميات التوقيع)"
 lang: ar
 source: https://www.crypto101.io/
 ---

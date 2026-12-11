@@ -1,5 +1,5 @@
 ---
-title: "وماذا عن تطبيقات الجوال؟"
+title: "What about mobile apps? (وماذا عن تطبيقات الجوال؟)"
 lang: ar
 source: https://ahastack.dev/faq/5/
 ---

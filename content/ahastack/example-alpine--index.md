@@ -1,5 +1,5 @@
 ---
-title: "إضافة Alpine"
+title: "Adding Alpine (إضافة Alpine)"
 lang: ar
 source: https://ahastack.dev/examples/alpine/
 ---

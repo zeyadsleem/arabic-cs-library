@@ -1,5 +1,5 @@
 ---
-title: "تجزئة النموذج إلى أجزاء أصغر باستخدام `withForm`"
+title: "Breaking Forms into Smaller Pieces with withForm HOC (تجزئة النموذج إلى أجزاء أصغر باستخدام `withForm`)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=7586s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: التحكم في الإصدارات وGit
+title: "Version Control (Git) (التحكم في الإصدارات وGit)"
 lang: ar
 ---
 
