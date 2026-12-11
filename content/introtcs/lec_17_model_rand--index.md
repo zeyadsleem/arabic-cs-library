@@ -30,7 +30,7 @@ source: https://introtcs.org/
 مثلًا، تأتي كثيرٌ من رقاقات Intel مدمجًا فيها [مولِّدُ أرقامٍ عشوائية](http://spectrum.ieee.org/computing/hardware/behind-intels-new-randomnumber-generator).
 بل ويمكن حتى بناءُ آلاتٍ ميكانيكيةٍ لقذف العملات (انظر [coinfig](#coinfig){.ref}).
 
-![/images/introtcs/lec_17_model_rand-1.webp](/images/introtcs/original-coin_tosser.webp){#coinfig .margin  }
+![آلة ميكانيكية لرمي قطعة النقود بُنيت لبيرسي دياكونيس في جامعة هارفارد](/images/introtcs/original-coin_tosser.webp){#coinfig .margin  }
 
 
 
@@ -142,7 +142,7 @@ Return "fail"
 أي أنّنا يمكننا أن نفكّر في خوارزميةٍ عشوائية $A$ على أنّها خوارزميةٌ _حتميةٌ_ $A'$ تأخذ _مدخلَين_ $x$ و$r$، حيث المدخلُ الثاني $r$ يُختار عشوائيًّا من $\{0,1\}^m$ لبعض $m\in \N$ (انظر [randomalgsviewsfig](#randomalgsviewsfig){.ref}).
 والتكافؤُ مع [BPPdef](#BPPdef){.ref} مبيَّنٌ في المبرهنة التالية:
 
-![/images/introtcs/lec_17_model_rand-2.webp](/images/introtcs/original-randomalgstwoviews.webp){#randomalgsviewsfig .margin  }
+![وجهان متكافئان للخوارزمية العشوائية: خوارزمية فيها عملية عشوائية داخلية، أو خوارزمية حتمية تتلقّى سلسلة عشوائية إلى جانب المدخل](/images/introtcs/original-randomalgstwoviews.webp){#randomalgsviewsfig .margin  }
 
 
 > ### {.theorem title="توصيفٌ بديل للصنف $\mathbf{BPP}$" #randextrainput}
@@ -227,7 +227,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_17_model_rand-3.webp](/images/introtcs/original-BPPamplification.webp){#amplificationfig   .margin  }
+![تضخيم احتمال النجاح: أغلبية الاختيارات العشوائية تعطي الناتج الصحيح، فيُعاد تشغيل الخوارزمية حتى يصبح الخطأ ضئيلًا](/images/introtcs/original-BPPamplification.webp){#amplificationfig   .margin  }
 
 
 
@@ -284,7 +284,7 @@ $$
 
 ولنستعرض الآن بعضَ العلاقات المعروفة بين $\mathbf{BPP}$ وبقية أصناف التعقيد التي صادفناها. (وانظر أيضًا [BPPscenariosfig](#BPPscenariosfig){.ref}.)
 
-![/images/introtcs/lec_17_model_rand-4.webp](/images/introtcs/original-BPPscenarios.webp){#BPPscenariosfig .margin  }
+![بعض الاحتمالات الممكنة للعلاقة بين الصنف BPP وبقية أصناف التعقيد، ومنها أن يكون BPP مساويًا لـP أو لـEXP](/images/introtcs/original-BPPscenarios.webp){#BPPscenariosfig .margin  }
 
 
 ### Solving $\mathbf{BPP}$ in exponential time (حلُّ $\mathbf{BPP}$ في زمنٍ أُسّيّ)
@@ -416,7 +416,7 @@ $$
 \left| \Pr_{s\sim \{0,1\}^\ell}[C(G(s))=1] - \Pr_{r \sim \{0,1\}^m}[C(r)=1] \right| < \epsilon \label{eq:prg}
 $$
 
-![/images/introtcs/lec_17_model_rand-5.webp](/images/introtcs/original-prg_experiment.webp){#pseudorandomgeneratorfig  .margin  }
+![مولّد شبه عشوائي يحوّل سلسلة قصيرة إلى سلسلة طويلة لا يستطيع برنامج صغير التمييز بينها وبين سلسلة عشوائية حقيقية](/images/introtcs/original-prg_experiment.webp){#pseudorandomgeneratorfig  .margin  }
 
 ::: { .pause }
 هذا تعريفٌ يستحق القراءةَ أكثرَ من مرّة، مع تخصيصِ بعض الوقت لاستيعابه.
@@ -675,7 +675,7 @@ $$
 وفعلًا، إذا جعلنا لكلِّ $i\in  [L]$ المتغيّرَ العشوائيَّ $X_i$ يساوي $P(y_i)$، فإنّ $y_0,\ldots,y_{L-1}$ يُختار باستقلالٍ وعشوائيًّا، وبذلك تكون هذه متغيّراتٍ عشوائيةً مستقلّةً ومتطابقةَ التوزيع ذاتِ متوسّطٍ $\E_{y \sim \{0,1\}^m}[P(y)]= \Pr_{y\sim \{0,1\}^m}[ P(y)=1]$، ومن ثمّ فإنّ احتمالَ انحرافها عن توقّعها بمقدار $\epsilon$ لا يتجاوز $2\cdot 2^{-\epsilon^2 L/2}$.
 :::
 
-![/images/introtcs/lec_17_model_rand-6.webp](/images/introtcs/original-bppcomplexitypicture.webp){#bppcomplexitypicturefig }
+![العلاقة بين الصنف BPP وبقية أصناف التعقيد: P داخل BPP داخل EXP، وBPP داخل poly/P، ولا يُعرف موقع BPP بالنسبة إلى NP](/images/introtcs/original-bppcomplexitypicture.webp){#bppcomplexitypicturefig }
 
 ::: { .recap }
 * يمكننا نمذجةُ الخوارزميات العشوائية إمّا بإضافة عمليةِ «قذفِ عملات» خاصّة، أو بافتراض مدخلٍ إضافيٍّ يُختار عشوائيًّا.
