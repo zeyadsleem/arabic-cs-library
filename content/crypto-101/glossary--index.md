@@ -33,7 +33,7 @@ source: https://www.crypto101.io/
       pseudorandom number generator)
 
    CSRF
-      `cross-site request forgery`
+      تزوير الطلب عبر المواقع (cross-site request forgery)
 
    DES
       معيار تشفير البيانات (Data Encryption Standard)
