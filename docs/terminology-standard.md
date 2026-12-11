@@ -383,9 +383,49 @@ Two residuals are accepted on purpose, and neither is a bug to be tidied later:
 - **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
 - **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
 
+**Accepted residual: متزامن for concurrent, تزامني for synchronous.** The two
+differ by one letter and a reader can blur them at a glance. The alternative is
+rewriting a chapter that says متزامن thirty-six times, so the distinction is
+accepted rather than fixed; what disambiguates it in practice is the sentence,
+which pairs synchronous with حاجِبة (blocking) at the point where the two would
+otherwise be confused (`content/ocaml-cs3110/conc--index.md:334`).
+
 Where a course had both words at once, both passes were run: sicp's operator prose moved to العامل in 46 places, and 7 occurrences of مشغّل stayed because they are the runner sense, six in the driver loop of 4.3 and one for مشغّل إحلال. The split followed the section each site sat in, not a word list, which is the check to make before assuming a remaining مشغّل is a miss.
 
 **operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
+
+## What the tools cannot see
+
+Four failure shapes have reached main while both checkers were green. Each is
+written here with the example that exposed it, because the next agent will meet
+the same shape and neither tool will say a word about it.
+
+**1. A gloss that is a sentence fragment.** mit-6100l's `lists` is glossed once as
+المتعلقة بالقوائم, "related to lists". It is a well-formed pair to both checkers:
+English on one side, Arabic on the other, inside a bold span. Only a reader sees
+that the Arabic is a phrase about the term rather than the term.
+
+**2. A number or a title prefix baked into the name.** `3.1. overview` and
+شريحة 1: عنوان المحاضرة are headings that arrived as glosses with their numbering
+still attached. Both checkers fold the prefix away, which is right for grouping
+and wrong for judging: a name that only ever appears with a number looks settled
+to the tool and looks like a title to a reader.
+
+**3. A collision the gate folds on purpose.** An acronym beside its expansion
+(mcv / most common values) and a term inside a longer title (assignment /
+assignment statements) are treated as one term, because otherwise the report is
+all headings. A real collision written in either shape will not be reported.
+
+**4. A negation placed outside the gloss.** `غير **immutable (قابلة للتغيير)**`
+says "not immutable (mutable)" and then explains that the value cannot be
+changed. The gloss is positive, the prose around it is negative, and neither
+checker compares a gloss with its sentence. This one was found only because the
+positive gloss collided with mutable on the same page
+(`content/mit-6100l/lecture-26--transcript.md:113`, and three recitation pages for
+immutable). The same bug on a term that collides with nothing is invisible to
+both tools, which is the reason it is written down here rather than left as a
+fixed defect: the shape will recur, and the fix is to read the sentence, not to
+run the gate again.
 
 ## Typos are not this pass
 
