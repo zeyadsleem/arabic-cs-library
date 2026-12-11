@@ -2428,6 +2428,18 @@
     "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
     "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
     "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
-    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json",
+    "/book/networks-systems-approach/ch01/index/": "quizzes/networks-systems-approach-ch01--index.json",
+    "/book/networks-systems-approach/ch02/index/": "quizzes/networks-systems-approach-ch02--index.json",
+    "/book/networks-systems-approach/ch03/index/": "quizzes/networks-systems-approach-ch03--index.json",
+    "/book/networks-systems-approach/ch04/index/": "quizzes/networks-systems-approach-ch04--index.json",
+    "/book/networks-systems-approach/ch05/index/": "quizzes/networks-systems-approach-ch05--index.json",
+    "/book/networks-systems-approach/ch06/index/": "quizzes/networks-systems-approach-ch06--index.json",
+    "/book/networks-systems-approach/ch07/index/": "quizzes/networks-systems-approach-ch07--index.json",
+    "/book/networks-systems-approach/ch08/index/": "quizzes/networks-systems-approach-ch08--index.json",
+    "/book/networks-systems-approach/ch09/index/": "quizzes/networks-systems-approach-ch09--index.json",
+    "/book/networks-systems-approach/foreword/index/": "quizzes/networks-systems-approach-foreword--index.json",
+    "/book/networks-systems-approach/foreword-1e/index/": "quizzes/networks-systems-approach-foreword-1e--index.json",
+    "/book/networks-systems-approach/preface/index/": "quizzes/networks-systems-approach-preface--index.json"
   }
 }
