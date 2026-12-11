@@ -1,5 +1,5 @@
 ---
-title: "برمجية وسيطة ETag"
+title: "ETag Middleware (برمجية وسيطة ETag)"
 book: hono
 chapter: middleware-builtin
 slug: etag

@@ -1,6 +1,6 @@
 {
   "id": "hono/helpers/jwt",
-  "title": "مساعد مصادقة JWT",
+  "title": "JWT Authentication Helper (مساعد مصادقة JWT)",
   "version": 1,
   "questions": [
     {

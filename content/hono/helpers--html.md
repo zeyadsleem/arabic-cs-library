@@ -1,5 +1,5 @@
 ---
-title: "مساعد `html`"
+title: "html Helper (مساعد `html`)"
 book: hono
 chapter: helpers
 slug: html
@@ -31,7 +31,7 @@ app.get('/:username', (c) => {
 })
 ```
 
-### إدراج المقتطفات في JSX
+### Insert snippets into JSX (إدراج المقتطفات في JSX)
 
 أدرِج السكربت المضمّن (inline script) في JSX:
 

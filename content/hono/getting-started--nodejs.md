@@ -167,7 +167,7 @@ serve({
 })
 ```
 
-## الوصول إلى واجهات Node.js الخام
+## Access the raw Node.js APIs (الوصول إلى واجهات Node.js الخام)
 
 يمكنك الوصول إلى واجهات Node.js من `c.env.incoming` و `c.env.outgoing`.
 

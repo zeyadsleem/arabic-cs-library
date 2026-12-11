@@ -1,5 +1,5 @@
 ---
-title: "الترحيل إلى v5"
+title: "Migrating to v5 (الترحيل إلى v5)"
 book: hono
 chapter: guides
 slug: index
@@ -191,7 +191,7 @@ app.get('/posts/:id', (c) => c.text(c.req.routePath))
 app.get('/posts/:id', (c) => c.text(routePath(c)))
 ```
 
-### خيارات خطاف SSG
+### SSG hook options (خيارات خطاف SSG)
 
 الـ `beforeRequestHook`, `afterResponseHook`، و `afterGenerateHook` خيارات `toSSG()` تُزال. مرّرها كإضافة (plugin) عبر `plugins` بدلاً من ذلك. `defaultPlugin()`، الذي يتخطى الاستجابات غير 200، يُطبَّق فقط عندما `plugins` مُحذوف، لذا أضفه صراحةً إذا احتجته.
 

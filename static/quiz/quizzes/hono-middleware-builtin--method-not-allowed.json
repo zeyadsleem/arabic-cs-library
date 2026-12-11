@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/method-not-allowed",
-  "title": "وسيط Method Not Allowed",
+  "title": "Method Not Allowed Middleware (وسيط Method Not Allowed)",
   "version": 1,
   "questions": [
     {

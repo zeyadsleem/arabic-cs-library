@@ -134,7 +134,7 @@ bun run deploy
 
 هذا كل شيء!
 
-## استخدام Hono مع معالجات أحداث أخرى
+## Using Hono with other event handlers (استخدام Hono مع معالجات أحداث أخرى)
 
 يمكنك دمج Hono مع معالجات أحداث (event handlers) أخرى (مثل `scheduled`) في _وضع Module Worker_.
 
@@ -239,7 +239,7 @@ app.put('/upload/:key', async (c, next) => {
 })
 ```
 
-### توليد أنواع الارتباطات (Bindings) تلقائيًا
+### Generating Bindings Types Automatically (توليد أنواع الارتباطات (Bindings) تلقائيًا)
 
 بدلًا من تعريف أنواع الروابط (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
 
@@ -287,7 +287,7 @@ app.use('/auth/*', async (c, next) => {
 
 ينطبق الأمر نفسه على وسيطة مصادقة Bearer ووسيطة مصادقة JWT، أو غيرها.
 
-## النشر من GitHub Actions
+## Deploy from GitHub Actions (النشر من GitHub Actions)
 
 قبل نشر الكود إلى Cloudflare عبر CI، تحتاج إلى رمز مميز خاص بـ Cloudflare. يمكنك إدارته من [رموز API للمستخدم](https://dash.cloudflare.com/profile/api-tokens).
 

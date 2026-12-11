@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/jwk",
-  "title": "البرمجية الوسيطة JWK Auth",
+  "title": "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)",
   "version": 1,
   "questions": [
     {

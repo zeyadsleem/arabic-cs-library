@@ -1,5 +1,5 @@
 ---
-title: "حماية CSRF"
+title: "CSRF Protection (حماية CSRF)"
 book: hono
 chapter: middleware-builtin
 slug: csrf

@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Cookie`"
+title: "Cookie Helper (مساعد `Cookie`)"
 book: hono
 chapter: helpers
 slug: cookie

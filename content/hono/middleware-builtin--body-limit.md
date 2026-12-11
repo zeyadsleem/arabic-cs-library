@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Body Limit"
+title: "Body Limit Middleware (البرمجية الوسيطة Body Limit)"
 book: hono
 chapter: middleware-builtin
 slug: body-limit
@@ -53,7 +53,7 @@ app.post(
 
 معالج الأخطاء (error handler) الذي سيتم استدعاؤه إذا تم تجاوز حجم الملف المحدد.
 
-## الاستخدام مع Bun للطلبات الكبيرة
+## Usage with Bun for large requests (الاستخدام مع Bun للطلبات الكبيرة)
 
 إذا تم استخدام وسيط حد النص (Body Limit Middleware) صراحةً للسماح بنص طلب أكبر من الافتراضي، فقد يكون من الضروري إجراء تغييرات على `Bun.serve` الإعدادات وفقًا لذلك. [وقت كتابة هذا](https://github.com/oven-sh/bun/blob/f2cfa15e4ef9d730fc6842ad8b79fb7ab4c71cb9/packages/bun-types/bun.d.ts#L2191), `Bun.serve`الحد الافتراضي لنص الطلب هو 128MiB. إذا قمت بتعيين وسيط حد النص (Body Limit Middleware) الخاص بـ Hono إلى قيمة أكبر من ذلك، ستظل طلباتك تفشل، بالإضافة إلى أن `onError` لن يتم استدعاء المعالج (handler) المحدد في الوسيط (middleware). وذلك لأن `Bun.serve()` سيضبط رمز الحالة إلى `413` وإنهاء الاتصال قبل تمرير الطلب إلى Hono.
 

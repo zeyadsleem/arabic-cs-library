@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Adapter`"
+title: "Adapter Helper (مساعد `Adapter`)"
 book: hono
 chapter: helpers
 slug: adapter

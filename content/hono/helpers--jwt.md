@@ -1,5 +1,5 @@
 ---
-title: "مساعد مصادقة JWT"
+title: "JWT Authentication Helper (مساعد مصادقة JWT)"
 book: hono
 chapter: helpers
 slug: jwt

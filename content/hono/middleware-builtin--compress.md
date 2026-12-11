@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Compress"
+title: "Compress Middleware (البرمجية الوسيطة Compress)"
 book: hono
 chapter: middleware-builtin
 slug: compress

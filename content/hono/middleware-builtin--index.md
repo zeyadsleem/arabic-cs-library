@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Basic Auth"
+title: "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)"
 book: hono
 chapter: middleware-builtin
 slug: index

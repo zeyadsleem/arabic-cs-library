@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Bearer Auth"
+title: "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)"
 book: hono
 chapter: middleware-builtin
 slug: bearer-auth

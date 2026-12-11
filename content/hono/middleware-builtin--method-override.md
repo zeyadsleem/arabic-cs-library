@@ -1,5 +1,5 @@
 ---
-title: "وسيط تجاوز الطريقة (Method Override)"
+title: "Method Override Middleware (وسيط تجاوز الطريقة (Method Override))"
 book: hono
 chapter: middleware-builtin
 slug: method-override

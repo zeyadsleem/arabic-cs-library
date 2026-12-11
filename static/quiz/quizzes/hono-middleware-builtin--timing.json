@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/timing",
-  "title": "البرمجية الوسيطة Server-Timing",
+  "title": "Server-Timing Middleware (البرمجية الوسيطة Server-Timing)",
   "version": 1,
   "questions": [
     {

@@ -14,7 +14,7 @@ lang: ar
 
 يعمل مع Azure Functions **V4** التي تعمل على Node.js 18 أو أحدث.
 
-## 1. تثبيت CLI
+## 1. Install CLI (1. تثبيت CLI)
 
 لإنشاء Azure Function، يجب أولًا تثبيت [Azure Functions Core Tools](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-cli-typescript?pivots=nodejs-model-v4#install-the-azure-functions-core-tools).
 

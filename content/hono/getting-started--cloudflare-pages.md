@@ -146,7 +146,7 @@ bun run deploy
 ```
 
 
-### النشر عبر لوحة تحكم Cloudflare باستخدام GitHub
+### Deploy via the Cloudflare dashboard with GitHub (النشر عبر لوحة تحكم Cloudflare باستخدام GitHub)
 
 1. سجّل الدخول إلى [لوحة تحكم Cloudflare](https://dash.cloudflare.com) واختر حسابك.
 2. في الصفحة الرئيسية للحساب (Account Home)، اختر Workers & Pages > إنشاء تطبيق > Pages > الاتصال بـ Git.
@@ -178,7 +178,7 @@ touch wrangler.toml
 MY_NAME = "Hono"
 ```
 
-### إنشاء KV
+### Create KV (إنشاء KV)
 
 بعد ذلك، أنشئ KV. شغّل الأمر التالي `wrangler` الأمر:
 
@@ -221,7 +221,7 @@ export default defineConfig({
 })
 ```
 
-### استخدام الارتباطات (Bindings) في تطبيقك
+### Use Bindings in your application (استخدام الارتباطات (Bindings) في تطبيقك)
 
 استخدم Variable وKV في تطبيقك. حدِّد الأنواع.
 
@@ -311,7 +311,7 @@ export default defineConfig(({ mode }) => {
 vite build --mode client && vite build
 ```
 
-## برمجية وسيطة لـ Cloudflare Pages
+## Cloudflare Pages Middleware (برمجية وسيطة لـ Cloudflare Pages)
 
 تستخدم Cloudflare Pages [الوسيط](https://developers.cloudflare.com/pages/functions/middleware/) نظام مختلف عن وسائط (middleware) Hono. يمكنك تفعيله عن طريق تصدير `onRequest` في ملف باسم `_middleware.ts` مثل هذا:
 

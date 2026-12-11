@@ -33,7 +33,7 @@ supabase init
 
 يقوم هذا الأمر بتهيئة مشروع Supabase جديد في الدليل الحالي.
 
-### إضافة دالة Edge
+### Adding an Edge Function (إضافة دالة Edge)
 
 3. داخل مشروع Supabase الخاص بك، أنشئ دالة Edge جديدة باسم `hello-world`:
 

@@ -56,7 +56,7 @@ render(<Component />, container)
 
 يمكنك رؤية كود المثال الكامل هنا: [مثال العدّاد](https://github.com/honojs/examples/tree/main/hono-vite-jsx).
 
-## خطافات متوافقة مع React
+## Hooks compatible with React (خطافات متوافقة مع React)
 
 يحتوي hono/jsx/dom على خطافات (Hooks) متوافقة أو متوافقة جزئيًا مع React. يمكنك التعرف على هذه الواجهات البرمجية (APIs) بالنظر إلى [وثائق React](https://react.dev/reference/react/hooks).
 

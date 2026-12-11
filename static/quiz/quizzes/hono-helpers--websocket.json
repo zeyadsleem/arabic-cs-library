@@ -1,6 +1,6 @@
 {
   "id": "hono/helpers/websocket",
-  "title": "مُساعد WebSocket",
+  "title": "WebSocket Helper (مُساعد WebSocket)",
   "version": 1,
   "questions": [
     {

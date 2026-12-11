@@ -10,7 +10,7 @@ lang: ar
 
 عند حدوث خطأ فادح (fatal error)، قد يُلقي Hono (والعديد من وسائط النظام البيئي) خطأً `HTTPException`. هذه برمجية Hono وسيطة مخصصة `Error` الذي يبسِّط [إرجاع استجابات الأخطاء](#handling-httpexceptions).
 
-## رمي HTTPExceptions
+## Throwing HTTPExceptions (رمي HTTPExceptions)
 
 يمكنك إلقاء استثناءات HTTP الخاصة بك (HTTPExceptions) عن طريق تحديد رمز حالة، وإما رسالة أو استجابة مخصصة.
 
@@ -62,7 +62,7 @@ app.post('/login', async (c) => {
 })
 ```
 
-## معالجة HTTPExceptions
+## Handling HTTPExceptions (معالجة HTTPExceptions)
 
 يمكنك معالجة HTTPExceptions غير المُلتقَطة باستخدام [`app.onError`](https://hono.dev/docs/api/hono#error-handling). تتضمن `getResponse` دالة تُعيد `Response` المُنشأة من الخطأ `status`، وإما الخطأ `message`، أو [استجابة مخصصة](#custom-response) المعيّن عند رفع الخطأ.
 

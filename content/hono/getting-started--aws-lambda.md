@@ -128,7 +128,7 @@ app.get('/binary', async (c) => {
 })
 ```
 
-## الوصول إلى كائن AWS Lambda
+## Access AWS Lambda Object (الوصول إلى كائن AWS Lambda)
 
 في Hono، يمكنك الوصول إلى أحداث (Events) وسياق (Context) AWS Lambda عن طريق ربط `LambdaEvent`, `LambdaContext` النوع وباستخدام `c.env`
 
@@ -154,7 +154,7 @@ app.get('/aws-lambda-info/', (c) => {
 export const handler = handle(app)
 ```
 
-## الوصول إلى RequestContext
+## Access RequestContext (الوصول إلى RequestContext)
 
 في Hono، يمكنك الوصول إلى سياق طلب AWS Lambda عن طريق ربط `LambdaEvent` النوع وباستخدام `c.env.event.requestContext`.
 
@@ -177,7 +177,7 @@ app.get('/custom-context/', (c) => {
 export const handler = handle(app)
 ```
 
-### قبل الإصدار v3.10.0 (مهمل)
+### Before v3.10.0 (deprecated) (قبل الإصدار v3.10.0 (مهمل))
 
 يمكنك الوصول إلى سياق طلب AWS Lambda (request context) عبر ربط `ApiGatewayRequestContext` النوع وباستخدام `c.env.`
 
@@ -200,7 +200,7 @@ app.get('/custom-context/', (c) => {
 export const handler = handle(app)
 ```
 
-## بث استجابات Lambda
+## Lambda response streaming (بث استجابات Lambda)
 
 عبر تغيير وضع الاستدعاء (invocation mode) في AWS Lambda، يمكنك تحقيق [استجابة البث](https://aws.amazon.com/blogs/compute/introducing-aws-lambda-response-streaming/).
 

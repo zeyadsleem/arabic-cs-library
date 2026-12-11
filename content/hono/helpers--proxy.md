@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Proxy`"
+title: "Proxy Helper (مساعد `Proxy`)"
 book: hono
 chapter: helpers
 slug: proxy

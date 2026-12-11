@@ -14,7 +14,7 @@ lang: ar
 
 يفترض هذا الدليل أن لديك بالفعل حساب Google Cloud وحساب فوترة.
 
-## 1. تثبيت CLI
+## 1. Install the CLI (1. تثبيت CLI)
 
 عند العمل مع Google Cloud Platform، من الأسهل التعامل مع [gcloud CLI](https://cloud.google.com/sdk/docs/install).
 

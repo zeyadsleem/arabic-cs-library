@@ -1,5 +1,5 @@
 ---
-title: "وسيط Method Not Allowed"
+title: "Method Not Allowed Middleware (وسيط Method Not Allowed)"
 book: hono
 chapter: middleware-builtin
 slug: method-not-allowed

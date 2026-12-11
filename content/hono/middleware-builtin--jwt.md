@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة JWT Auth"
+title: "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)"
 book: hono
 chapter: middleware-builtin
 slug: jwt

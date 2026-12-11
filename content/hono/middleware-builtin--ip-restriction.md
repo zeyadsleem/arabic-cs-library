@@ -1,5 +1,5 @@
 ---
-title: "وسيط تقييد IP"
+title: "IP Restriction Middleware (وسيط تقييد IP)"
 book: hono
 chapter: middleware-builtin
 slug: ip-restriction

@@ -26,7 +26,7 @@ lang: ar
 يمكننا تسمية مجموعة هذه المكوّنات بـ **Hono Stack**.
 الآن لننشئ خادم API وعميلًا باستخدامه.
 
-## كتابة API
+## Writing API (كتابة API)
 
 أولًا، اكتب نقطة نهاية (endpoint) تستقبل طلب GET وتُعيد JSON.
 
@@ -42,7 +42,7 @@ app.get('/hello', (c) => {
 })
 ```
 
-## التحقق باستخدام Zod
+## Validation with Zod (التحقق باستخدام Zod)
 
 تحقّق باستخدام Zod لتلقّي قيمة معامل الاستعلام (query parameter).
 
@@ -130,7 +130,7 @@ console.log(`${data.message}`)
 
 ![](/images/hono/ss03.png)
 
-## مع React
+## With React (مع React)
 
 يمكنك إنشاء تطبيقات على Cloudflare Workers باستخدام React.
 

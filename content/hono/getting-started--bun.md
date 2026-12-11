@@ -11,7 +11,7 @@ lang: ar
 [`Bun`](https://bun.com) هو وقت تشغيل JavaScript آخر. إنه ليس Node.js أو Deno. يتضمن Bun مترجمًا (transcompiler)، لذا يمكننا كتابة الكود بلغة TypeScript أو JavaScript عادية.
 يعمل Hono أيضًا على Bun.
 
-## 1. تثبيت Bun
+## 1. Install Bun (1. تثبيت Bun)
 
 لتثبيت `bun` الأمر، اتبع التعليمات في [الموقع الرسمي](https://bun.com).
 

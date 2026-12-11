@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/language",
-  "title": "البرمجية الوسيطة Language",
+  "title": "Language Middleware (البرمجية الوسيطة Language)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/ip-restriction",
-  "title": "وسيط تقييد IP",
+  "title": "IP Restriction Middleware (وسيط تقييد IP)",
   "version": 1,
   "questions": [
     {

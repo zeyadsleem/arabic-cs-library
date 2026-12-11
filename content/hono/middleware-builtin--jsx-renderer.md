@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة JSX Renderer"
+title: "JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)"
 book: hono
 chapter: middleware-builtin
 slug: jsx-renderer

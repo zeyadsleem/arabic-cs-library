@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Server-Timing"
+title: "Server-Timing Middleware (البرمجية الوسيطة Server-Timing)"
 book: hono
 chapter: middleware-builtin
 slug: timing

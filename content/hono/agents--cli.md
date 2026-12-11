@@ -133,7 +133,7 @@ hono request / --runtime bun
 echo 'app.get("/hello", (c) => c.json({ ok: true }))' | hono request /hello -
 ```
 
-#### ارتباطات Cloudflare
+#### Cloudflare bindings (ارتباطات Cloudflare)
 
 في مشروع يحتوي على إعدادات wrangler، `c.env` يحمل الارتباطات المحلية الحقيقية (KV و D1 و R2 و vars) تلقائيًا، بينما يعمل التطبيق على Node.js. يعمل هذا في `request`, `batch`, `snapshot`، و `ssg`. تخطَّه باستخدام `--no-bindings`. يحتاج [wrangler](https://developers.cloudflare.com/workers/wrangler/) المثبّتة في المشروع.
 

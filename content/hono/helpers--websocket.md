@@ -1,5 +1,5 @@
 ---
-title: "مُساعد WebSocket"
+title: "WebSocket Helper (مُساعد WebSocket)"
 book: hono
 chapter: helpers
 slug: websocket

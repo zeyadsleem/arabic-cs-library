@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/cors",
-  "title": "برمجية وسيطة CORS",
+  "title": "CORS Middleware (برمجية وسيطة CORS)",
   "version": 1,
   "questions": [
     {

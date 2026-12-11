@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Request ID"
+title: "Request ID Middleware (البرمجية الوسيطة Request ID)"
 book: hono
 chapter: middleware-builtin
 slug: request-id

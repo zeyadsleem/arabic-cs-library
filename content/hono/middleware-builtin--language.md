@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Language"
+title: "Language Middleware (البرمجية الوسيطة Language)"
 book: hono
 chapter: middleware-builtin
 slug: language

@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Factory`"
+title: "Factory Helper (مساعد `Factory`)"
 book: hono
 chapter: helpers
 slug: factory

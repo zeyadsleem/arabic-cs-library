@@ -137,7 +137,7 @@ bun run dev
 ```
 
 
-## إرجاع JSON
+## Return JSON (إرجاع JSON)
 
 إرجاع JSON سهل أيضًا. فيما يلي مثال على معالجة طلب GET إلى `/api/hello` وإرجاع `application/json` الاستجابة.
 
@@ -172,7 +172,7 @@ app.delete('/posts/:id', (c) =>
 )
 ```
 
-## إرجاع HTML
+## Return HTML (إرجاع HTML)
 
 يمكنك كتابة HTML باستخدام [مُساعد html](https://hono.dev/docs/helpers/html) أو باستخدام [`JSX`](https://hono.dev/docs/guides/jsx) الصيغة. إذا أردت استخدام JSX، فأعد تسمية الملف إلى `src/index.tsx` وقم بتهيئته (تحقق مع كل بيئة تشغيل لأنها تختلف). فيما يلي مثال باستخدام JSX.
 
@@ -192,7 +192,7 @@ app.get('/page', (c) => {
 })
 ```
 
-## إرجاع Response خام
+## Return raw Response (إرجاع Response خام)
 
 يمكنك أيضًا إرجاع المحتوى الخام [الاستجابة](https://developer.mozilla.org/en-US/docs/Web/API/Response).
 

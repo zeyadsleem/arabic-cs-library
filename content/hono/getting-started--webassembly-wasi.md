@@ -136,7 +136,7 @@ export default defineConfig({
 [rolldown]: https://rolldown.rs
 [spidermonkey]: https://spidermonkey.dev/
 
-## 2. إعداد واجهة WIT والتبعيات
+## 2. Set up WIT interface & dependencies (2. إعداد واجهة WIT والتبعيات)
 
 [WebAssembly Interface Types (WIT)][wit] هي لغة تعريف واجهات (Interface Definition Language) تحكم الوظائف التي يستخدمها مكون WebAssembly ("imports") وما يوفره ("exports").
 
@@ -184,7 +184,7 @@ wit
 [wit-world]: https://github.com/WebAssembly/component-model/blob/main/design/mvp/WIT.md#wit-worlds
 [wit]: https://github.com/WebAssembly/component-model/blob/main/design/mvp/WIT.md
 
-## 3. مرحبًا Wasm
+## 3. Hello Wasm (3. مرحبًا Wasm)
 
 لبناء خادم HTTP في WebAssembly، يمكننا الاستفادة من [`jco-std`][jco-std] مشروع، يحتوي على أدوات مساعدة تجعل التجربة مشابهة جدًا لتجربة Hono القياسية.
 

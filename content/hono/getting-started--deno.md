@@ -13,7 +13,7 @@ lang: ar
 
 يمكنك استخدام Hono، وكتابة الكود بلغة TypeScript، وتشغيل التطبيق باستخدام `deno` الأمر، ثم انشره إلى "Deno Deploy".
 
-## 1. تثبيت Deno
+## 1. Install Deno (1. تثبيت Deno)
 
 أولاً، ثبّت `deno` الأمر.
 يرجى الرجوع إلى [الوثيقة الرسمية](https://docs.deno.com/runtime/getting_started/installation/).

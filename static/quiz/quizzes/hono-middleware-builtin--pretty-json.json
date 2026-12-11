@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/pretty-json",
-  "title": "البرمجية الوسيطة Pretty JSON",
+  "title": "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)",
   "version": 1,
   "questions": [
     {

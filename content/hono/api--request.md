@@ -277,7 +277,7 @@ app.post('/posts', async (c) => {
 
 ## routePath
 
-**مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `routePath()` من [مساعد `Route`](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
+**مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `routePath()` من [Route Helper (مساعد `Route`)](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
 
 يمكنك استرجاع المسار المُسجَّل داخل المعالج (handler) على النحو التالي:
 
@@ -298,7 +298,7 @@ app.get('/posts/:id', (c) => {
 
 ## matchedRoutes
 
-**مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `matchedRoutes()` من [مساعد `Route`](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
+**مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `matchedRoutes()` من [Route Helper (مساعد `Route`)](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
 
 يعيد المسارات المتطابقة داخل المعالج (handler)، وهو أمر مفيد لتصحيح الأخطاء (debugging).
 

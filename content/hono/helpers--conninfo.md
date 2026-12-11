@@ -1,5 +1,5 @@
 ---
-title: "مُساعد ConnInfo"
+title: "ConnInfo Helper (مُساعد ConnInfo)"
 book: hono
 chapter: helpers
 slug: conninfo

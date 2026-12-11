@@ -11,7 +11,7 @@ lang: ar
 Hono مرن جداً. يمكنك كتابة تطبيقك كما تشاء.
 ومع ذلك، هناك أفضل الممارسات التي يُفضّل اتباعها.
 
-## لا تُنشئ "Controllers" عندما يكون ذلك ممكنًا
+## Don't make "Controllers" when possible (لا تُنشئ "Controllers" عندما يكون ذلك ممكنًا)
 
 عند الإمكان، يجب ألا تنشئ "وحدات تحكم (Controllers) شبيهة بـ Ruby on Rails".
 
@@ -120,7 +120,7 @@ app.route('/books', books)
 export default app
 ```
 
-### إذا كنت تريد استخدام ميزات RPC
+### If you want to use RPC features (إذا كنت تريد استخدام ميزات RPC)
 
 يعمل الكود أعلاه جيدًا لحالات الاستخدام العادية.
 ومع ذلك، إذا كنت تريد استخدام `RPC` ميزة، يمكنك الحصول على النوع الصحيح عبر التسلسل (chaining) كما يلي.
@@ -150,13 +150,13 @@ const client = hc<AppType>('http://localhost') // Typed correctly
 
 لمزيد من المعلومات التفصيلية، راجع [صفحة `RPC`](https://hono.dev/docs/guides/rpc#using-rpc-with-larger-applications).
 
-## أفضل ممارسات طلبات HEAD
+## HEAD Request Best Practices (أفضل ممارسات طلبات HEAD)
 
-### فهم معالجة HEAD في Hono
+### Understanding Hono's HEAD Handling (فهم معالجة HEAD في Hono)
 
 يتعامل Hono تلقائيًا مع طلبات HEAD بتحويلها إلى طلبات GET وإزالة نص الاستجابة. هذا السلوك مدمج في طبقة التوزيع (dispatch) الخاصة بالإطار ويحدث قبل إجراء مطابقة المسار.
 
-### ✅ افعل: استخدم مسارات GET لطلبات HEAD
+### ✅ Do: Use GET Routes for HEAD Requests (✅ افعل: استخدم مسارات GET لطلبات HEAD)
 
 ```typescript
 // GOOD: This GET route automatically handles HEAD requests
@@ -172,7 +172,7 @@ app.get('/api/users', async (c) => {
 // - No body (null)
 ```
 
-### ✅ افعل: استخدم برمجية وسيطة لمنطق خاص بـ HEAD
+### ✅ Do: Use Middleware for HEAD-Specific Logic (✅ افعل: استخدم برمجية وسيطة لمنطق خاص بـ HEAD)
 
 ```typescript
 // GOOD: Use middleware when HEAD needs different behavior
@@ -188,7 +188,7 @@ app.use('/api/resource', async (c, next) => {
 })
 ```
 
-### ❌ لا تفعل: محاولة إنشاء معالجات HEAD مخصّصة
+### ❌ Don't: Try to Create Dedicated HEAD Handlers (❌ لا تفعل: محاولة إنشاء معالجات HEAD مخصّصة)
 
 ```typescript
 // BAD: This won't work as expected
@@ -210,7 +210,7 @@ app.on('HEAD', '/api/users', (c) => {
 - **تعمل ترويسات التخزين المؤقت بشكل مماثل**: تحترم استجابات HEAD نفس قواعد التخزين المؤقت مثل GET
 - **توافق الوسائط (Middleware compatibility)**: تعمل معظم الوسائط مع HEAD، لكن وسائط معالجة النص (مثل الضغط) تتخطى طلبات HEAD تلقائيًا
 
-### اختبار طلبات HEAD
+### Testing HEAD Requests (اختبار طلبات HEAD)
 
 ```typescript
 // Always test both GET and HEAD responses

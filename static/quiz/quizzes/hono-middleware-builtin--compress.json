@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/compress",
-  "title": "البرمجية الوسيطة Compress",
+  "title": "Compress Middleware (البرمجية الوسيطة Compress)",
   "version": 1,
   "questions": [
     {

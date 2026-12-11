@@ -101,7 +101,7 @@ app.use(poweredBy())
 app.use(secureHeaders())
 ```
 
-## ضبط Content-Security-Policy
+## Setting Content-Security-Policy (ضبط Content-Security-Policy)
 
 ```ts
 const app = new Hono()
@@ -225,7 +225,7 @@ app.get('/', (c) => {
 })
 ```
 
-## ضبط Permission-Policy
+## Setting Permission-Policy (ضبط Permission-Policy)
 
 تسمح لك ترويسة Permission-Policy بالتحكم في الميزات وواجهات البرمجة (APIs) التي يمكن استخدامها في المتصفح. إليك مثالًا على كيفية تعيينها:
 

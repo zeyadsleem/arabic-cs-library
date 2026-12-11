@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Pretty JSON"
+title: "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)"
 book: hono
 chapter: middleware-builtin
 slug: pretty-json

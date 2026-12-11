@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة JWK Auth"
+title: "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)"
 book: hono
 chapter: middleware-builtin
 slug: jwk
@@ -116,7 +116,7 @@ const id_payload = await verifyWithJwks(
 )
 ```
 
-## ضبط خيارات طلب جلب JWKS
+## Configuring JWKS fetch request options (ضبط خيارات طلب جلب JWKS)
 
 لتكوين كيفية استرجاع JWKS من `jwks_uri`، مرِّر خيارات طلب fetch كوسيط ثانٍ لـ `jwk()`.
 

@@ -96,7 +96,7 @@ const routes: (Route & { name: string })[] = [
 
 لنرَ النتائج.
 
-### على Node.js
+### On Node.js (على Node.js)
 
 تُظهر لقطات الشاشة التالية النتائج على Node.js.
 
@@ -116,7 +116,7 @@ const routes: (Route & { name: string })[] = [
 
 ![](/images/hono/bench08.png)
 
-### على Bun
+### On Bun (على Bun)
 
 تُظهر اللقطات التالية النتائج على Bun.
 

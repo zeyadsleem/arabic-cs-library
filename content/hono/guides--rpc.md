@@ -510,7 +510,7 @@ url = client.api.posts[':id'].$url({
 console.log(url.pathname) // `/api/posts/123`
 ```
 
-### عنوان URL مُنمّط
+### Typed URL (عنوان URL مُنمّط)
 
 يمكنك تمرير عنوان URL الأساسي (base URL) كمعامل النوع (type parameter) الثاني لـ `hc` للحصول على أنواع URL أكثر دقة:
 
@@ -663,7 +663,7 @@ const result = await parseResponse(client.hello.$get()).catch(
 // parseResponse automatically throws an error if response is not ok
 ```
 
-## استخدام SWR
+## Using SWR (استخدام SWR)
 
 يمكنك أيضًا استخدام مكتبة React Hook مثل [`SWR`](https://swr.vercel.app).
 
@@ -701,7 +701,7 @@ const App = () => {
 export default App
 ```
 
-## استخدام RPC مع تطبيقات أكبر
+## Using RPC with larger applications (استخدام RPC مع تطبيقات أكبر)
 
 في حالة تطبيق أكبر، مثل المثال المذكور في [بناء تطبيق أكبر](https://hono.dev/docs/guides/best-practices#building-a-larger-application)، عليك الحذر بشأن نوع الاستنتاج (inference).
 طريقة بسيطة للقيام بذلك هي ربط المعالجات بحيث يتم دائمًا استنتاج الأنواع.
@@ -750,7 +750,7 @@ export type AppType = typeof routes
 
 ## Known issues (المشكلات المعروفة)
 
-### أداء IDE
+### IDE performance (أداء IDE)
 
 عند استخدام RPC، كلما زاد عدد المسارات لديك، أصبحت بيئة التطوير المتكاملة (IDE) خاصتك أبطأ. أحد الأسباب الرئيسية لذلك هو تنفيذ كميات هائلة من إنشاءات مثيلات الأنواع (type instantiations) لاستنتاج نوع تطبيقك.
 
@@ -779,13 +779,13 @@ export const app = Hono<BlankEnv, BlankSchema, '/'>().get<
 
 ومع ذلك، لدينا بعض النصائح للتخفيف من هذه المشكلة.
 
-#### عدم تطابق إصدار Hono
+#### Hono version mismatch (عدم تطابق إصدار Hono)
 
 إذا كانت الواجهة الخلفية (backend) منفصلة عن الواجهة الأمامية (frontend) وتعيش في دليل مختلف، فأنت بحاجة إلى التأكد من تطابق إصدارات Hono. إذا استخدمت إصدار Hono على الواجهة الخلفية وإصدارًا آخر على الواجهة الأمامية، فستواجه مشكلات مثل "_Type instantiation is excessively deep and possibly infinite_".
 
 ![](/images/hono/rpc-architecture.png)
 
-#### مراجع مشاريع TypeScript
+#### TypeScript project references (مراجع مشاريع TypeScript)
 
 كما في حالة [عدم تطابق إصدار Hono](#hono-version-mismatch)"، ستواجه مشكلات إذا كانت الواجهة الخلفية (backend) والواجهة الأمامية (frontend) منفصلتين. إذا كنت تريد الوصول إلى الكود من الواجهة الخلفية (`AppType`، على سبيل المثال) في الواجهة الأمامية، تحتاج إلى استخدام [مراجع المشروع](https://www.typescriptlang.org/docs/handbook/project-references.html). تسمح مراجع المشاريع (project references) في TypeScript لقاعدة كود TypeScript واحدة بالوصول إلى كود من قاعدة كود TypeScript أخرى واستخدامه. _(المصدر: [Hono RPC ومراجع مشروع TypeScript](https://catalins.tech/hono-rpc-in-monorepos/))_.
 

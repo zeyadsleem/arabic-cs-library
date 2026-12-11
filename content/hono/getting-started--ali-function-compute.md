@@ -67,7 +67,7 @@ app.get('/', (c) => c.text('Hello Hono!'))
 export const handler = handle(app)
 ```
 
-## 3. إعداد serverless-devs
+## 3. Setup serverless-devs (3. إعداد serverless-devs)
 
 > [serverless-devs](https://github.com/Serverless-Devs/Serverless-Devs) هي منصة تطوير بدون خادم (serverless) مفتوحة المصدر ومفتوحة، مخصصة لتزويد المطورين بنظام سلسلة أدوات (tool chain) قوي. من خلال هذه المنصة، لا يمكن للمطورين تجربة منتجات serverless متعددة السحابات بنقرة واحدة ونشر مشاريع serverless بسرعة فحسب، بل يمكنهم أيضًا إدارة المشاريع في دورة الحياة الكاملة لتطبيقات serverless، والجمع بين مطوري serverless والأدوات/المنصات الأخرى ببساطة وسرعة لزيادة كفاءة البحث والتطوير (R & D) والتشغيل والصيانة.
 

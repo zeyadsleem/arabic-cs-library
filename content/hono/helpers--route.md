@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Route`"
+title: "Route Helper (مساعد `Route`)"
 book: hono
 chapter: helpers
 slug: route
@@ -88,7 +88,7 @@ app.get('/posts/:id', (c) => {
 })
 ```
 
-### الاستخدام مع معامل index
+### Using with index parameter (الاستخدام مع معامل index)
 
 يمكنك اختياريًا تمرير معامل فهرس للحصول على مسار المسار عند موضع محدد، على غرار `Array.prototype.at()`.
 
@@ -117,7 +117,7 @@ subApp.get('/posts/:id', (c) => {
 app.route('/:sub', subApp)
 ```
 
-### الاستخدام مع معامل index
+### Using with index parameter (الاستخدام مع معامل index)
 
 يمكنك اختياريًا تمرير معامل فهرس (index) للحصول على مسار المسار الأساسي عند موضع محدد
 الموضع، على غرار `Array.prototype.at()`.

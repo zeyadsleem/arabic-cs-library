@@ -225,7 +225,7 @@ import { Hono } from 'hono'
 const app = new Hono({ strict: false })
 ```
 
-## خيار router
+## router option (خيار router)
 
 الـ `router` يحدِّد الخيار أي موجِّه (router) يُستخدم. الموجِّه الافتراضي هو `SmartRouter`. إذا كنت تريد استخدام `RegExpRouter`، مرّره إلى كائن جديد `Hono` النسخة:
 

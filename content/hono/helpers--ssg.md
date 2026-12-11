@@ -1,5 +1,5 @@
 ---
-title: "مساعد SSG"
+title: "SSG Helper (مساعد SSG)"
 book: hono
 chapter: helpers
 slug: ssg
@@ -65,7 +65,7 @@ ls ./static
 about.html  index.html
 ```
 
-### إضافة Vite
+### Vite Plugin (إضافة Vite)
 
 باستخدام `@hono/vite-ssg` Vite Plugin، يمكنك التعامل مع العملية بسهولة.
 
@@ -104,7 +104,7 @@ export interface FileSystemModule {
 }
 ```
 
-### استخدام المحوّلات لـ Deno و Bun
+### Using adapters for Deno and Bun (استخدام المحوّلات لـ Deno و Bun)
 
 إذا كنت تريد استخدام SSG على Deno أو Bun، فإن `toSSG` الدالة مُوفّرة من قِبل `@hono/deno` و `@hono/bun` الحزم.
 

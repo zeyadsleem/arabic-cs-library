@@ -174,7 +174,7 @@ function Component({ title, children }: PropsWithChildren<Post>) {
 }
 ```
 
-## إدراج HTML خام
+## Inserting Raw HTML (إدراج HTML خام)
 
 لإدراج HTML مباشرة، استخدم `dangerouslySetInnerHTML`:
 
@@ -388,7 +388,7 @@ app.get('/', (c) => {
 
 الـ `scriptNonce` ستُضاف القيمة تلقائيًا إلى أي `<script>` الوسوم المولَّدة بواسطة `Suspense` و `ErrorBoundary` المكوّنات.
 
-## التكامل مع البرمجية الوسيطة html
+## Integration with html Middleware (التكامل مع البرمجية الوسيطة html)
 
 اجمع بين وسيطتي JSX وHTML للحصول على قوالب (templating) قوية.
 للحصول على تفاصيل متعمقة، راجع [توثيق وسيط HTML](https://hono.dev/docs/helpers/html).
@@ -435,9 +435,9 @@ app.get('/:name', (c) => {
 export default app
 ```
 
-## مع برمجية وسيطة لعرض JSX
+## With JSX Renderer Middleware (مع برمجية وسيطة لعرض JSX)
 
-الـ [البرمجية الوسيطة JSX Renderer](https://hono.dev/docs/middleware/builtin/jsx-renderer) يتيح لك إنشاء صفحات HTML بسهولة أكبر باستخدام JSX.
+الـ [JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)](https://hono.dev/docs/middleware/builtin/jsx-renderer) يتيح لك إنشاء صفحات HTML بسهولة أكبر باستخدام JSX.
 
 ## Override type definitions (تجاوز تعريفات الأنواع)
 

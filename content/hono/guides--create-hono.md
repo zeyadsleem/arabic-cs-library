@@ -66,7 +66,7 @@ npm create hono@latest my-app
 
 سيسألك هذا عن القَالَب والخيارات.
 
-### غير تفاعلي، اختر القالب (template) ومدير الحزم (package manager)
+### Non-interactive, pick template and package manager (غير تفاعلي، اختر القالب (template) ومدير الحزم (package manager))
 
 ```bash
 npm create hono@latest my-app -- --template vercel --pm npm --install

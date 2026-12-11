@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Accepts`"
+title: "Accepts Helper (مساعد `Accepts`)"
 book: hono
 chapter: helpers
 slug: index

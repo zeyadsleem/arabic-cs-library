@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/csrf",
-  "title": "حماية CSRF",
+  "title": "CSRF Protection (حماية CSRF)",
   "version": 1,
   "questions": [
     {
