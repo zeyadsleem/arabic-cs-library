@@ -51,7 +51,10 @@ const readAnchors = () => {
       else if (exercise) anchors.push({ id: match[1], kind: 'exercise', label: exercise[1] });
     }
   }
-  return anchors;
+  // An exercise is linked through its own `rN` anchor; the bare-number anchor
+  // in front of the exercise block marks the block, and nothing links to it.
+  // Keeping it would take the paragraph the exercise anchor needs.
+  return anchors.filter((anchor) => /r\d+$/.test(anchor.id));
 };
 
 const anchors = readAnchors();
