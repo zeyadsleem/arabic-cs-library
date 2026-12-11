@@ -18497,6 +18497,97 @@
       }
     ]
   },
+  "open-workbook-cryptology": {
+    "course": "open-workbook-cryptology",
+    "source": "The Open Workbook of Cryptology",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "asymmetric",
+        "ar": "غير متماثل",
+        "firstPage": "ch03--index",
+        "firstSection": "Symmetric, asymmetric, and salty cryptosystems: basics"
+      },
+      {
+        "en": "block cipher",
+        "ar": "شيفرة كتل",
+        "firstPage": "ch02--index",
+        "firstSection": "Block Ciphers"
+      },
+      {
+        "en": "blockchain",
+        "ar": "سلسلة الكتل",
+        "firstPage": "ch03--index",
+        "firstSection": "Conclusions; consider the blockchain"
+      },
+      {
+        "en": "cipher",
+        "ar": "شيفرة",
+        "firstPage": "ch01--index",
+        "firstSection": "Preliminaries"
+      },
+      {
+        "en": "confusion",
+        "ar": "تمويه",
+        "firstPage": "ch02--index",
+        "firstSection": "Why encrypt blocks of data: Shannon's confusion and diffusion"
+      },
+      {
+        "en": "cryptanalysis",
+        "ar": "تحليل شيفرة",
+        "firstPage": "ch01--index",
+        "firstSection": "Some speculative history"
+      },
+      {
+        "en": "diffusion",
+        "ar": "انتشار",
+        "firstPage": "ch02--index",
+        "firstSection": "Why encrypt blocks of data: Shannon's confusion and diffusion"
+      },
+      {
+        "en": "digital signature",
+        "ar": "توقيع رقمي",
+        "firstPage": "ch03--index",
+        "firstSection": "Naive digital signatures"
+      },
+      {
+        "en": "encryption",
+        "ar": "تشفير",
+        "firstPage": "ch01--index",
+        "firstSection": "Preliminaries"
+      },
+      {
+        "en": "frequency analysis",
+        "ar": "تحليل تكرارات",
+        "firstPage": "ch01--index",
+        "firstSection": "Frequency analysis"
+      },
+      {
+        "en": "key",
+        "ar": "مفتاح",
+        "firstPage": "ch01--index",
+        "firstSection": "Some speculative history"
+      },
+      {
+        "en": "one-time pad",
+        "ar": "قرص واحد",
+        "firstPage": "ch01--index",
+        "firstSection": "Defending Caesar against frequency analysis: Vigenère and the one-time pad"
+      },
+      {
+        "en": "public key",
+        "ar": "مفتاح عام",
+        "firstPage": "ch03--index",
+        "firstSection": "Symmetric, asymmetric, and salty cryptosystems: basics"
+      },
+      {
+        "en": "symmetric",
+        "ar": "متماثل",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
