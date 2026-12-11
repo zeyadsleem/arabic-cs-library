@@ -62,7 +62,7 @@
     {
       "en": "constraint",
       "ar": "قيد",
-      "firstPage": "generics--p1",
+      "firstPage": "generics--index",
       "firstSection": "p1"
     },
     {
@@ -75,7 +75,7 @@
     {
       "en": "element",
       "ar": "عنصر",
-      "firstPage": "basics--p1",
+      "firstPage": "basics--index",
       "firstSection": "p1"
     },
     {
@@ -87,7 +87,7 @@
     {
       "en": "exercise",
       "ar": "تمرين",
-      "firstPage": "welcome--p1",
+      "firstPage": "welcome--index",
       "firstSection": "p1"
     },
     {
@@ -105,13 +105,13 @@
     {
       "en": "goroutine",
       "ar": "مسار التنفيذ الخفيف",
-      "firstPage": "concurrency--p1",
+      "firstPage": "concurrency--index",
       "firstSection": "p1"
     },
     {
       "en": "import",
       "ar": "استيراد",
-      "firstPage": "basics--p1",
+      "firstPage": "basics--index",
       "firstSection": "p1"
     },
     {
@@ -159,14 +159,14 @@
     {
       "en": "method",
       "ar": "طريقة",
-      "firstPage": "methods--p1",
+      "firstPage": "methods--index",
       "firstSection": "p1",
       "note": "library ruling, the OOP sense as mit-6100l settled it; طريقة is also the course's word for \"way\" in prose, which stays"
     },
     {
       "en": "module",
       "ar": "وحدة",
-      "firstPage": "welcome--p1",
+      "firstPage": "welcome--index",
       "firstSection": "p1"
     },
     {
@@ -178,14 +178,14 @@
     {
       "en": "operand",
       "ar": "مُعطى",
-      "firstPage": "moretypes--p1",
+      "firstPage": "moretypes--index",
       "firstSection": "p1",
       "note": "وسائط is argument and معامل is parameter, so operand needed its own name"
     },
     {
       "en": "package",
       "ar": "حزمة",
-      "firstPage": "basics--p1",
+      "firstPage": "basics--index",
       "firstSection": "p1"
     },
     {
@@ -203,13 +203,13 @@
     {
       "en": "pointer",
       "ar": "مؤشر",
-      "firstPage": "moretypes--p1",
+      "firstPage": "moretypes--index",
       "firstSection": "p1"
     },
     {
       "en": "receiver",
       "ar": "مستقبِل",
-      "firstPage": "methods--p1",
+      "firstPage": "methods--index",
       "firstSection": "p1"
     },
     {
@@ -221,14 +221,14 @@
     {
       "en": "slide",
       "ar": "شريحة العرض",
-      "firstPage": "welcome--p1",
+      "firstPage": "welcome--index",
       "firstSection": "p1",
       "note": "slice keeps شريحة; a tour slide is not a slice"
     },
     {
       "en": "statement",
       "ar": "تعليمة",
-      "firstPage": "basics--p1",
+      "firstPage": "basics--index",
       "firstSection": "p1"
     },
     {
@@ -246,13 +246,13 @@
     {
       "en": "type parameter",
       "ar": "معامل الأنواع",
-      "firstPage": "generics--p1",
+      "firstPage": "generics--index",
       "firstSection": "p1"
     },
     {
       "en": "underlying",
       "ar": "كامن",
-      "firstPage": "moretypes--p1",
+      "firstPage": "moretypes--index",
       "firstSection": "p1",
       "note": "used attributively: المصفوفة الكامنة, النوع الكامن"
     },

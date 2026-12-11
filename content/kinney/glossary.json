@@ -1061,7 +1061,7 @@
     {
       "en": "client-side router",
       "ar": "موجّه جهة العميل",
-      "firstPage": "tanstack-router--index"
+      "firstPage": "aws--custom-error-pages-and-spa-routing"
     },
     {
       "en": "Clock skew",
@@ -6969,7 +6969,7 @@
     {
       "en": "utility classes",
       "ar": "أصناف الأدوات",
-      "firstPage": "tailwind--utilities"
+      "firstPage": "tailwind--utility-first"
     },
     {
       "en": "utility type",
