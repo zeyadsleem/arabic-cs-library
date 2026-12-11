@@ -11145,7 +11145,7 @@
       },
       {
         "en": "core",
-        "ar": "نواة",
+        "ar": "نواة المعالج",
         "firstPage": "c15-parallel--index",
         "firstSection": "CUDA"
       },
@@ -11970,12 +11970,6 @@
         "ar": "هرم ذاكرة",
         "firstPage": "c11-memhierarchy--index",
         "firstSection": "11"
-      },
-      {
-        "en": "Memory Hierarchy",
-        "ar": "تسلسل هرمي للذاكرة",
-        "firstPage": "c0-introduction--index",
-        "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
       {
         "en": "memory leak",
@@ -13080,12 +13074,6 @@
         "ar": "زومبي",
         "firstPage": "c13-os--index",
         "firstSection": "exit وwait"
-      },
-      {
-        "en": "الجدول 1. النسخة التكرارية",
-        "ar": "sumDown) والنسخة العودية (sumr",
-        "firstPage": "c7-x86-64--index",
-        "firstSection": "7.5.3"
       }
     ]
   },
