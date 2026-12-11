@@ -95,10 +95,10 @@
     },
     {
       "en": "bubble sort",
-      "ar": "ترتيب بالفقاعة",
+      "ar": "خوارزمية الفقاعة",
       "firstPage": "ch03_fast_sorting--index",
       "firstSection": "3",
-      "note": "the page names it Bubblesort and adds خوارزمية الفقاعة"
+      "note": "the page names it Bubblesort and writes it خوارزمية الفقاعة"
     },
     {
       "en": "bulletin board",
