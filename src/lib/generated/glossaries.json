@@ -35947,6 +35947,13 @@
         "firstSection": "lecture 08 · transcript"
       },
       {
+        "en": "actual parameters",
+        "ar": "المعاملات الفعلية",
+        "firstPage": "lecture-11--transcript",
+        "firstSection": "",
+        "note": "المعاملات pairs with the formal parameters name the course settled on"
+      },
+      {
         "en": "Addition/Subtraction",
         "ar": "جمع والطرح",
         "firstPage": "lecture-15--notes",
@@ -35984,9 +35991,10 @@
       },
       {
         "en": "algorithmic complexity",
-        "ar": "تعقيد الخوارزمية",
+        "ar": "التعقيد الخوارزمي",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "the row carried a construct (تعقيد الخوارزمية) where the pages say التعقيد الخوارزمي"
       },
       {
         "en": "alias",
@@ -36130,6 +36138,13 @@
         "firstSection": "lecture 7 · slide 8"
       },
       {
+        "en": "assertions",
+        "ar": "التأكيدات",
+        "firstPage": "lecture-13--index",
+        "firstSection": "",
+        "note": "the pages wrote التحقّقات and التوكيدات beside التأكيدات (3 sites)"
+      },
+      {
         "en": "assignment",
         "ar": "إسناد",
         "firstPage": "lecture-01--notes",
@@ -36252,9 +36267,10 @@
       },
       {
         "en": "behaviors",
-        "ar": "يعرف السلوك",
+        "ar": "السلوكيات",
         "firstPage": "lecture-17--notes",
-        "firstSection": "lecture 17 · notes"
+        "firstSection": "lecture 17 · notes",
+        "note": "the row carried يعرف السلوك, a verb phrase lifted from one sentence rather than a lemma; the pages say السلوكيات"
       },
       {
         "en": "bell curve",
@@ -36322,7 +36338,8 @@
         "en": "binary",
         "ar": "النظام الثنائي",
         "firstPage": "course--calendar",
-        "firstSection": "course calendar"
+        "firstSection": "course calendar",
+        "note": "the lecture 4 index said العدد الثنائي against two sites saying النظام الثنائي"
       },
       {
         "en": "binary code",
@@ -36518,6 +36535,13 @@
         "firstSection": "course calendar"
       },
       {
+        "en": "branches",
+        "ar": "الفروع",
+        "firstPage": "lecture-12--notes",
+        "firstSection": "",
+        "note": "التفرعات is this course's word for branching (التفرع), not for branches"
+      },
+      {
         "en": "branching",
         "ar": "تفرّع",
         "firstPage": "lecture-02--index",
@@ -36576,9 +36600,10 @@
       },
       {
         "en": "built-in operator",
-        "ar": "عاملان مدمجان",
+        "ar": "عامل مدمج",
         "firstPage": "lecture-16--transcript",
-        "firstSection": "lecture 16 · transcript"
+        "firstSection": "lecture 16 · transcript",
+        "note": "operator is العامل in this library; the row carried a dual (عاملان مدمجان) and the page carried a case ending"
       },
       {
         "en": "Bureaucracy",
@@ -36654,9 +36679,10 @@
       },
       {
         "en": "cast",
-        "ar": "تحويلها",
+        "ar": "التحويل",
         "firstPage": "lecture-01--transcript",
-        "firstSection": "lecture 01 · transcript"
+        "firstSection": "lecture 01 · transcript",
+        "note": "two sites say التحويل; the row carried the fragment تحويلها"
       },
       {
         "en": "casting",
@@ -36829,6 +36855,13 @@
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
       },
       {
+        "en": "clones",
+        "ar": "الاستنساخات",
+        "firstPage": "lecture-11--transcript",
+        "firstSection": "",
+        "note": "النسخ already carries instances, so clone needs its own word"
+      },
+      {
         "en": "cloning",
         "ar": "استنساخ",
         "firstPage": "lecture-09--notes",
@@ -36857,6 +36890,13 @@
         "ar": "كتلة الشيفرة",
         "firstPage": "lecture-03--transcript",
         "firstSection": "lecture 03 · transcript"
+      },
+      {
+        "en": "code blocks",
+        "ar": "كتل الشيفرة",
+        "firstPage": "lecture-03--notes",
+        "firstSection": "",
+        "note": "the course writes الشيفرة everywhere else; no row"
       },
       {
         "en": "code editor",
@@ -37036,9 +37076,10 @@
       },
       {
         "en": "concatenate",
-        "ar": "نصله",
+        "ar": "وصل",
         "firstPage": "lecture-16--transcript",
-        "firstSection": "lecture 16 · transcript"
+        "firstSection": "lecture 16 · transcript",
+        "note": "the row carried a pronoun form lifted from one sentence; the page says وصل"
       },
       {
         "en": "concatenating",
@@ -37140,9 +37181,10 @@
       },
       {
         "en": "constructor",
-        "ar": "منشئ",
+        "ar": "الباني",
         "firstPage": "lecture-18--transcript",
-        "firstSection": "lecture 18 · transcript"
+        "firstSection": "lecture 18 · transcript",
+        "note": "two different words for one term; الباني has the page majority"
       },
       {
         "en": "constructor function",
@@ -37178,7 +37220,8 @@
         "en": "control flow",
         "ar": "تدفق التحكم",
         "firstPage": "course--calendar",
-        "firstSection": "course calendar"
+        "firstSection": "course calendar",
+        "note": "the course index called it التحكّم في المسار against six sites saying تدفق التحكم"
       },
       {
         "en": "control unit",
@@ -37220,7 +37263,8 @@
         "en": "correctness",
         "ar": "صحة النتائج",
         "firstPage": "lecture-21--notes",
-        "firstSection": "lecture 21 · notes"
+        "firstSection": "lecture 21 · notes",
+        "note": "السلامة reads as safety; two sites and the row say صحة النتائج"
       },
       {
         "en": "cosine",
@@ -37618,22 +37662,16 @@
       },
       {
         "en": "divide and conquer",
-        "ar": "فرق تسد",
+        "ar": "قسّم وتغلّب",
         "firstPage": "lecture-24--transcript",
-        "firstSection": "lecture 24 · transcript"
+        "firstSection": "lecture 24 · transcript",
+        "note": "the pages use قسّم وتغلّب 3x; the merged glossary row settles it"
       },
       {
         "en": "divide step",
         "ar": "خطوة التقسيم",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
-      },
-      {
-        "en": "divide-and-conquer",
-        "ar": "قسّم وتغلّب",
-        "firstPage": "lecture-15--notes",
-        "firstSection": "lecture 15 · slide 20",
-        "note": "pages wrote «نهج التقسيم والحل»; replaced with this row's rendering"
       },
       {
         "en": "docstring",
@@ -37986,9 +38024,10 @@
       },
       {
         "en": "extremes",
-        "ar": "تطرف",
+        "ar": "القيم القصوى",
         "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 12 · notes"
+        "firstSection": "lecture 12 · notes",
+        "note": "the row's التطرف means extremism; the pages' القيم القصوى is the term"
       },
       {
         "en": "f-string",
@@ -38169,15 +38208,10 @@
       },
       {
         "en": "floating point numbers",
-        "ar": "الأعداد العشرية",
-        "firstPage": "lecture-05--notes",
-        "firstSection": "lecture 05 · notes"
-      },
-      {
-        "en": "floating-point numbers",
         "ar": "الأعداد ذات الفاصلة العائمة",
-        "firstPage": "lecture-05--transcript",
-        "firstSection": "lecture 05 · transcript"
+        "firstPage": "lecture-05--notes",
+        "firstSection": "lecture 05 · notes",
+        "note": "الأعداد العشرية names decimal numbers, not floating point; the floats row and the floating point row both say الفاصلة العائمة"
       },
       {
         "en": "floats",
@@ -38234,6 +38268,13 @@
         "ar": "معامل شكلي",
         "firstPage": "lecture-07--transcript",
         "firstSection": "lecture 07 · transcript"
+      },
+      {
+        "en": "formal parameters",
+        "ar": "المعاملات الشكلية",
+        "firstPage": "lecture-07--notes",
+        "firstSection": "",
+        "note": "the pages wrote المعاملات الصورية once against المعاملات الشكلية four times"
       },
       {
         "en": "formatted string literal",
@@ -38402,7 +38443,8 @@
         "en": "getters and setters",
         "ar": "دوال الجلب والتعيين",
         "firstPage": "lecture-19--transcript",
-        "firstSection": "lecture 19 · transcript"
+        "firstSection": "lecture 19 · transcript",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "Getting Started",
@@ -38419,9 +38461,10 @@
       },
       {
         "en": "glass box/black box testing",
-        "ar": "الصندوق الشفاف والصندوق الأسود",
+        "ar": "اختبار الصندوق الزجاجي/الصندوق الأسود",
         "firstPage": "course--calendar",
-        "firstSection": "course calendar"
+        "firstSection": "course calendar",
+        "note": "two rows for one term (with and without the slash); the course names the technique الصندوق الزجاجي in thirteen places, so the calendar’s الشفاف was the odd one out"
       },
       {
         "en": "global environment",
@@ -38497,9 +38540,10 @@
       },
       {
         "en": "guess",
-        "ar": "تخمينا",
+        "ar": "التخمين",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "the row carried تخمينا, a case ending rather than a lemma"
       },
       {
         "en": "guess and check",
@@ -38632,12 +38676,6 @@
         "en": "hierarchy of frames",
         "ar": "تسلسل الإطارات",
         "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 19 · overview"
-      },
-      {
-        "en": "hierarchy of frames",
-        "ar": "تسلسل الإطارات",
-        "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 26"
       },
       {
@@ -38699,7 +38737,8 @@
         "en": "IDE",
         "ar": "بيئة التطوير المتكاملة",
         "firstPage": "lecture-03--notes",
-        "firstSection": "lecture 03 · notes"
+        "firstSection": "lecture 03 · notes",
+        "note": "the row carries the full name; the site dropped متكاملة"
       },
       {
         "en": "IDEA",
@@ -38878,7 +38917,8 @@
         "en": "indexable ordered sequences",
         "ar": "تتابعات مرتبة من الكائنات قابلة للفهرسة",
         "firstPage": "lecture-09--transcript",
-        "firstSection": "lecture 09 · transcript"
+        "firstSection": "lecture 09 · transcript",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "indexed sequence",
@@ -38979,9 +39019,10 @@
       },
       {
         "en": "input",
-        "ar": "مدخل",
+        "ar": "المدخل",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "two sites and the row say المدخل; the one الإدخال site is the minority"
       },
       {
         "en": "input and output",
@@ -39358,7 +39399,8 @@
         "en": "knowledge of concepts",
         "ar": "الفهم المفاهيمي",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "LA",
@@ -39648,10 +39690,18 @@
         "firstSection": "lecture 09 · notes"
       },
       {
+        "en": "loops",
+        "ar": "الحلقات",
+        "firstPage": "course--calendar",
+        "firstSection": "",
+        "note": "the lecture 3 index said التكرارات against three sites saying الحلقات"
+      },
+      {
         "en": "Lost Woods",
         "ar": "الغابة الضائعة",
         "firstPage": "lecture-03--notes",
-        "firstSection": "lecture 03 · notes"
+        "firstSection": "lecture 03 · notes",
+        "note": "a proper name with one site on either side; the row decides"
       },
       {
         "en": "low",
@@ -39945,7 +39995,8 @@
         "en": "modular",
         "ar": "وحدوية",
         "firstPage": "lecture-01--transcript",
-        "firstSection": "lecture 01 · transcript"
+        "firstSection": "lecture 01 · transcript",
+        "note": "four phrasings for one term with no majority; the glossary row was already وحدوية"
       },
       {
         "en": "modular program",
@@ -40204,9 +40255,10 @@
       },
       {
         "en": "not reduced",
-        "ar": "كسر لم يبسط",
+        "ar": "غير مختزَل",
         "firstPage": "lecture-18--notes",
-        "firstSection": "lecture 18 · notes"
+        "firstSection": "lecture 18 · notes",
+        "note": "the row's كسر لم يبسط is a sentence fragment; غير مختزَل is the term"
       },
       {
         "en": "notation",
@@ -40247,9 +40299,10 @@
       },
       {
         "en": "object oriented programming",
-        "ar": "برمجة كائنية التوجه",
+        "ar": "البرمجة كائنية التوجه",
         "firstPage": "lecture-17--index",
-        "firstSection": "lecture 17 · overview"
+        "firstSection": "lecture 17 · overview",
+        "note": "entered twice under a hyphen and a space; the pages write البرمجة كائنية التوجه 6x, so the two rows became one"
       },
       {
         "en": "Object State Dictionary",
@@ -40266,12 +40319,6 @@
       {
         "en": "object types",
         "ar": "أنواع الكائنات",
-        "firstPage": "lecture-17--transcript",
-        "firstSection": "lecture 17 · transcript"
-      },
-      {
-        "en": "object-oriented programming",
-        "ar": "البرمجة كائنية التوجه",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -40399,9 +40446,10 @@
       },
       {
         "en": "output",
-        "ar": "مخرج",
+        "ar": "المخرج",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "two sites and the row say المخرج; the one الإخراج site is the minority"
       },
       {
         "en": "outputs",
@@ -40505,13 +40553,8 @@
         "en": "path complete",
         "ar": "كاملة المسارات",
         "firstPage": "lecture-12--transcript",
-        "firstSection": "lecture 12 · transcript"
-      },
-      {
-        "en": "path-complete",
-        "ar": "كامل المسارات",
-        "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 12 · slide 40"
+        "firstSection": "lecture 12 · transcript",
+        "note": "the merged row says كاملة المسارات; the phrase describes مجموعة اختبارات"
       },
       {
         "en": "pattern",
@@ -40594,9 +40637,10 @@
       },
       {
         "en": "polynomial",
-        "ar": "متعدد الحدود",
+        "ar": "متعدّد الحدود",
         "firstPage": "lecture-02--notes",
-        "firstSection": "lecture 02 · notes"
+        "firstSection": "lecture 02 · notes",
+        "note": "the pages wrote كثيرة حدود and كثير الحدود beside متعدّد الحدود (6 sites); one name now"
       },
       {
         "en": "position",
@@ -40653,6 +40697,13 @@
         "firstSection": "lecture 01 · notes"
       },
       {
+        "en": "primitives",
+        "ar": "الأوليات",
+        "firstPage": "lecture-01--transcript",
+        "firstSection": "",
+        "note": "أوامر (commands) is not what a primitive is; الأوليات is the course's word, 5 sites"
+      },
+      {
         "en": "print statement",
         "ar": "جملة الطباعة",
         "firstPage": "lecture-16--transcript",
@@ -40685,9 +40736,10 @@
       },
       {
         "en": "problem solving",
-        "ar": "حل المشكلات",
+        "ar": "حل المسائل",
         "firstPage": "course--index",
-        "firstSection": "course index"
+        "firstSection": "course index",
+        "note": "the pages use حل المسائل 2x; مسألة is this course's word for a problem"
       },
       {
         "en": "procedural attribute",
@@ -40933,14 +40985,14 @@
         "ar": "جلسة التمارين",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · notes",
-        "note": "the course also writes حصة المراجعة and الجلسة التطبيقية; this is the first appearance"
+        "note": "the row note records the three names; the row decides the tie"
       },
       {
         "en": "recitation instructor",
-        "ar": "جلسات مراجعة",
+        "ar": "مدرّس الجلسة التطبيقية",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript",
-        "note": "the page gloss said جلسات مراجعة, which is review sessions and not the instructor; this name follows the course's own الجلسة التطبيقية"
+        "note": "the row carried جلسات مراجعة, which names sessions and not the person; the course writes الجلسة التطبيقية"
       },
       {
         "en": "recitations",
@@ -41008,7 +41060,8 @@
         "en": "recursively",
         "ar": "بصورة استدعائية",
         "firstPage": "lecture-19--notes",
-        "firstSection": "lecture 19 · notes"
+        "firstSection": "lecture 19 · notes",
+        "note": "recursion is الاستدعاء الذاتي in this course; عودي is a different word for it"
       },
       {
         "en": "red",
@@ -41171,13 +41224,15 @@
         "en": "running product",
         "ar": "حاصل ضرب تراكمي",
         "firstPage": "lecture-03--notes",
-        "firstSection": "lecture 03 · notes"
+        "firstSection": "lecture 03 · notes",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "running sum",
         "ar": "المجموع التراكمي",
         "firstPage": "lecture-03--notes",
-        "firstSection": "lecture 03 · notes"
+        "firstSection": "lecture 03 · notes",
+        "note": "two sites and the row say التراكمي"
       },
       {
         "en": "running time",
@@ -41189,7 +41244,8 @@
         "en": "runtime",
         "ar": "وقت التشغيل",
         "firstPage": "lecture-02--notes",
-        "firstSection": "lecture 02 · notes"
+        "firstSection": "lecture 02 · notes",
+        "note": "the row and one site say وقت التشغيل; زمن and وقت are two names"
       },
       {
         "en": "Runtime-wise",
@@ -41428,7 +41484,8 @@
         "en": "shorthand notations",
         "ar": "ترميزات مختصرة",
         "firstPage": "lecture-18--notes",
-        "firstSection": "lecture 18 · notes"
+        "firstSection": "lecture 18 · notes",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "side effect",
@@ -41480,6 +41537,13 @@
         "note": "also written simple operators"
       },
       {
+        "en": "simple operators",
+        "ar": "عوامل بسيطة",
+        "firstPage": "lecture-01--notes",
+        "firstSection": "lecture 1 · notes",
+        "note": "operator is العامل; عملات is a broken plural of it"
+      },
+      {
         "en": "simple programs",
         "ar": "البرامج البسيطة",
         "firstPage": "lecture-04--index",
@@ -41520,7 +41584,8 @@
         "en": "Size",
         "ar": "حجم",
         "firstPage": "lecture-25--notes",
-        "firstSection": "lecture 25 · notes"
+        "firstSection": "lecture 25 · notes",
+        "note": "the page gloss is a paraphrase of the argument, not a name"
       },
       {
         "en": "skeleton code",
@@ -41755,6 +41820,13 @@
         "firstSection": "lecture 1 · slide 28"
       },
       {
+        "en": "static semantic errors",
+        "ar": "أخطاء الدلالات الساكنة",
+        "firstPage": "lecture-01--notes",
+        "firstSection": "",
+        "note": "three phrasings, one site each; الدلالات الساكنة is the course's term for static semantics"
+      },
+      {
         "en": "static semantics",
         "ar": "دلالات ساكنة",
         "firstPage": "lecture-01--transcript",
@@ -41840,6 +41912,13 @@
         "firstSection": "lecture 05 · exercises"
       },
       {
+        "en": "strings",
+        "ar": "السلاسل النصية",
+        "firstPage": "course--calendar",
+        "firstSection": "",
+        "note": "the pages wrote النصوص twice and سلسلتان نصيتان once; the course's name is السلاسل النصية (11 sites)"
+      },
+      {
         "en": "Stroke Type",
         "ar": "نوع الضربة",
         "firstPage": "lecture-20--notes",
@@ -41888,6 +41967,13 @@
         "firstSection": "lecture 25 · slide 27"
       },
       {
+        "en": "subplots",
+        "ar": "الرسوم الفرعية",
+        "firstPage": "lecture-25--notes",
+        "firstSection": "",
+        "note": "الأجزاء الفرعية reads as sub-parts, not subplots"
+      },
+      {
         "en": "subset",
         "ar": "مجموعة جزئية",
         "firstPage": "lecture-23--notes",
@@ -41898,6 +41984,13 @@
         "ar": "سلسلة فرعية",
         "firstPage": "lecture-14--transcript",
         "firstSection": "lecture 14 · transcript"
+      },
+      {
+        "en": "substrings",
+        "ar": "السلاسل الفرعية",
+        "firstPage": "lecture-01--notes",
+        "firstSection": "",
+        "note": "no row; السلاسل الفرعية pairs with السلاسل النصية for strings"
       },
       {
         "en": "substructure",
@@ -41957,13 +42050,15 @@
         "en": "syntactic errors",
         "ar": "أخطاء الصياغة",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "syntax is الصياغة in this course; the row already says أخطاء الصياغة"
       },
       {
         "en": "syntactically valid",
-        "ar": "صحيحة صياغيا",
+        "ar": "صحيحة صياغيًا",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "syntax is الصياغة in this course; اصطلاحي is not it"
       },
       {
         "en": "syntax",
@@ -42039,6 +42134,13 @@
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 2",
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
+      },
+      {
+        "en": "terms",
+        "ar": "مصطلحات",
+        "firstPage": "lecture-22--transcript",
+        "firstSection": "",
+        "note": "الحدود carries bounds across the course; the sentence is about vocabulary"
       },
       {
         "en": "test",
@@ -42526,7 +42628,8 @@
         "en": "workout",
         "ar": "تمرين رياضي",
         "firstPage": "lecture-20--notes",
-        "firstSection": "lecture 20 · notes"
+        "firstSection": "lecture 20 · notes",
+        "note": "one site on either side; the row decides"
       },
       {
         "en": "worst case",

@@ -628,7 +628,7 @@ SEATTLE,4.45,19610104
 - **Labels (التسميات)**
 - تدريجات `x` و `y` (ticks)
 - **Scales of both axes (مقياسا المحورين)**
-- **Subplots (الأجزاء الفرعية)**
+- **Subplots (الرسوم الفرعية)**
 - **Text boxes (مربّعات النصّ)**
 - **Kind of plot (نوع الرسم)**:
   - **Scatter plots (الرسوم المبعثرة)**

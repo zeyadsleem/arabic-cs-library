@@ -433,6 +433,35 @@ Rules for the rows:
 - The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
 - The glossary carries the book's own phrases, not a cleaned-up textbook vocabulary. A phrase the source uses is a row even when it reads oddly; clean textbook terms go alongside, not instead.
 
+### When two names have the same number of sites
+
+The pages usually say which name wins: count the sites and the majority is the
+course's name. A tie is the case this section answers, and it has one rule.
+
+**On a tie, the glossary row wins.** A row records a decision that someone made;
+the pages only record usage, and a tie means the usage never settled. So the
+losing site moves to the row, not the row to the losing site. The ten families
+that made this rule in `mit-6100l` are the worked examples: `modular` (four
+renderings, one site each) settled on the row's وحدوية; `running product`
+(حاصل الضرب المتراكم against حاصل ضرب تراكمي), `ide` (بيئة التطوير against بيئة
+التطوير المتكاملة), `lost woods` (الغابة المفقودة against الغابة الضائعة),
+`shorthand notations` (صيغ مختصرة against ترميزات مختصرة), `getters and setters`
+(طرائق against دوال), `workout` (جلسة التمرين against تمرين رياضي), `size` (معامل
+للسعة against حجم), `knowledge of concepts` (معرفة المفاهيم against الفهم
+المفاهيمي) and `recitation` (حصة المراجعة against جلسة التمارين) each had one
+site on either side.
+
+**The exception: a row that is wrong for the term moves, and the pages keep
+theirs.** The tie-break is not a licence to keep a mistranslation. `floating
+point numbers` had a page majority for الأعداد العشرية and a row for الأعداد ذات
+الفاصلة العائمة; the majority was the losing side, because الأعداد العشرية says
+decimal numbers, which is a different term the same course already uses for
+decimal. `extremes` was the same shape from the other direction: the row said
+التطرف, which means extremism, and the pages' القيم القصوى was the term. A row
+that is not a lemma at all (a pronoun, a dual, a tanwin, a sentence fragment:
+تحويلها, تخمينا, عاملان مدمجان, موقعا في الذاكرة, نصله) also moves, for the reason
+this page gives elsewhere: a glossary is a list of terms.
+
 **Settled: operator is العامل, plural العوامل.** Not المشغّل, and not المعامل. The
 pages had three renderings of it (العوامل in about thirty sites, المشغّل in two
 page glosses and the glossary row, and العاملات once, a broken plural), and the

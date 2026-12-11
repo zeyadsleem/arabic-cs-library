@@ -251,7 +251,7 @@ my_sum = sum_odd(low, high)
 
 ## Slide 17: **Variable scope** (الشريحة 17: نطاق المتغيّرات)
 
-- **formal parameters (المعاملات الصورية)** تُربط بقيمة **input parameters (معاملات المدخلات)**.
+- **formal parameters (المعاملات الشكلية)** تُربط بقيمة **input parameters (معاملات المدخلات)**.
 - الـ **scope (النطاق)** هو **mapping (خريطة)** من الأسماء إلى **objects (الكائنات)**:
   - يعرّف الـ **context (السياق)** الذي يُقيَّم فيه جسم الدالة.
   - قيم المتغيّرات تُعطى بـ**bindings of names (ارتباطات الأسماء)**.
