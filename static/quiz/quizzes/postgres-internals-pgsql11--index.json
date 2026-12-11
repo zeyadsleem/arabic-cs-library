@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql11/index",
+  "title": "Streaming Replication (النسخ المتماثل المتدفّق)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql11/index//walsender-role",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما وظيفة عملية walsender؟",
+      "options": [
+        "إرسال بيانات WAL إلى الخادم الاحتياطي",
+        "استقبال بيانات WAL وإعادة تنفيذها",
+        "بدء عملية walreceiver على الاحتياطي",
+        "أخذ لقطة كاملة من تجمّع قاعدة البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مرسِل السجلات: «عملية walsender على الخادم الأساسي ترسل بيانات WAL إلى الخادم الاحتياطي»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql11/index//handshaking",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المصافحة (handshaking) في بدء النسخ المتدفّق؟",
+      "options": [
+        "تبادل كلمات المرور قبل إنشاء الاتصال",
+        "تبادل أحدث LSN بين الخادمين",
+        "إرسال ملفات التجمّع كاملة إلى الاحتياطي",
+        "إعادة تشغيل عملية startup على الاحتياطي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تبادل LSN: «ترسل عملية walreceiver أحدث LSN (رقم تسلسل السجل) لتجمّع قاعدة البيانات على الخادم الاحتياطي. وتُعرف هذه المبادلة بـالمصافحة (handshaking)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql11/index//catch-up",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني اللحاق (catch-up)؟",
+      "options": [
+        "أن يبدأ الخادم الأساسي إرسال الملفات كاملة",
+        "أن تنتهي عملية walsender من إرسال كل القطع",
+        "أن يعيد الاحتياطي تنفيذ WAL حتى يبلغ الأساسي",
+        "أن يتوقف الاحتياطي عن استقبال البيانات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "لحاق بالأساسي: «وفي هذه المرحلة، يلحق الخادم الاحتياطي بالخادم الأساسي، وهو ما يُسمى اللحاق (catch-up)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql11/index//backup-state",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما معنى الحالة backup لعملية walsender؟",
+      "options": [
+        "أنها تحتفظ بنسخة من سجلات WAL في الذاكرة",
+        "أنها أوقفت إرسال البيانات إلى الاحتياطي",
+        "أنها في مرحلة المصافحة قبل اللحاق",
+        "أنها ترسل ملفات التجمّع كاملة لأدوات النسخ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "إرسال التجمّع كاملًا: «backup - أثناء إرسال ملفات تجمّع قاعدة البيانات بأكمله لأدوات النسخ الاحتياطي مثل أداة pg_basebackup»"
+    }
+  ]
+}
