@@ -1,5 +1,5 @@
 ---
-title: "التعاود"
+title: "Recursion (التعاود)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-11/3-recursion"
 ---

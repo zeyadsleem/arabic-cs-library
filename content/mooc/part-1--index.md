@@ -1,16 +1,16 @@
 ---
-title: "الجزء 1"
+title: "Part 1 (الجزء 1)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1"
 ---
 
 **صفحات هذا القسم:**
 
-- [البدء](/book/mooc/part-1/1-getting-started)
-- [المعلومات من المستخدم](/book/mooc/part-1/2-information-from-the-user)
-- [المزيد عن المتغيّرات](/book/mooc/part-1/3-more-about-variables)
-- [العمليات الحسابية](/book/mooc/part-1/4-arithmetic-operations)
-- [الجمل الشرطية](/book/mooc/part-1/5-conditional-statements)
+- [Getting Started (البدء)](/book/mooc/part-1/1-getting-started)
+- [Information from the User (المعلومات من المستخدم)](/book/mooc/part-1/2-information-from-the-user)
+- [More About Variables (المزيد عن المتغيّرات)](/book/mooc/part-1/3-more-about-variables)
+- [Arithmetic Operations (العمليات الحسابية)](/book/mooc/part-1/4-arithmetic-operations)
+- [Conditional Statements (الجمل الشرطية)](/book/mooc/part-1/5-conditional-statements)
 
 **تمارين هذا القسم:**
 

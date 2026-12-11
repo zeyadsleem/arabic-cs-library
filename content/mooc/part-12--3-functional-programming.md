@@ -1,5 +1,5 @@
 ---
-title: "البرمجة الدالية"
+title: "Functional Programming (البرمجة الدالية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12/3-functional-programming"
 ---
@@ -218,7 +218,7 @@ Mary Millionaire
 clients = map(lambda t: t.name, accounts)
 ```
 
-وبالمثل، يُجمع رصيد كل BankAccount. وتبدو دالة lambda مختلفة قليلًا، لأن الرصيد يُسترجع باستدعاء تابع، وليس من الخاصية مباشرةً:
+وبالمثل، يُجمع رصيد كل BankAccount. وتبدو دالة lambda مختلفة قليلًا، لأن الرصيد يُسترجع باستدعاء طريقة، وليس من الخاصية مباشرةً:
 
 ```python
 balances = map(lambda t: t.get_balance(), accounts)

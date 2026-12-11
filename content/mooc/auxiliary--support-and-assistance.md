@@ -1,5 +1,5 @@
 ---
-title: "الدعم والمساعدة"
+title: "Support and Assistance (الدعم والمساعدة)"
 lang: ar
 source: "https://programming-26.mooc.fi/support-and-assistance"
 ---

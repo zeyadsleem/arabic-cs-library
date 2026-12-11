@@ -1,5 +1,5 @@
 ---
-title: "المزيد عن الجمل الشرطية"
+title: "Else Elif (المزيد عن الجمل الشرطية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-2/2-else-elif"
 ---

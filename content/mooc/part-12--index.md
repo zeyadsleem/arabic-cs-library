@@ -1,15 +1,15 @@
 ---
-title: "الجزء 12"
+title: "Part 12 (الجزء 12)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12"
 ---
 
 **صفحات هذا القسم:**
 
-- [الدوال كوسائط](/book/mooc/part-12/1-functions-as-arguments)
-- [المولّدات](/book/mooc/part-12/2-generators)
-- [البرمجة الدالية](/book/mooc/part-12/3-functional-programming)
-- [التعبيرات النمطية](/book/mooc/part-12/4-regular-expressions)
+- [Functions as Arguments (الدوال كوسائط)](/book/mooc/part-12/1-functions-as-arguments)
+- [Generators (المولّدات)](/book/mooc/part-12/2-generators)
+- [Functional Programming (البرمجة الدالية)](/book/mooc/part-12/3-functional-programming)
+- [Regular Expressions (التعبيرات النمطية)](/book/mooc/part-12/4-regular-expressions)
 
 **تمارين هذا القسم:**
 

@@ -1,5 +1,5 @@
 ---
-title: "اختبار 4.6."
+title: "Exam (اختبار 4.6.)"
 ---
 
 # Advanced Course in Programming (الدورة المتقدمة في البرمجة)

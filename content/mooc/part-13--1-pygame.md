@@ -1,5 +1,5 @@
 ---
-title: "مكتبة pygame"
+title: "Pygame (مكتبة pygame)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-13/1-pygame"
 ---

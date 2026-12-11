@@ -1,5 +1,5 @@
 ---
-title: "دمج الشروط"
+title: "Combining Conditions (دمج الشروط)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-2/3-combining-conditions"
 ---

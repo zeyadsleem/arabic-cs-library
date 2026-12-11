@@ -1,5 +1,5 @@
 ---
-title: "العشوائية"
+title: "Randomness (العشوائية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/2-randomness"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الروبوت والصناديق"
+title: "Robot and Boxes (الروبوت والصناديق)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-14/2-robot-and-boxes"
 ---

@@ -1,15 +1,15 @@
 ---
-title: "الجزء 5"
+title: "Part 5 (الجزء 5)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-5"
 ---
 
 **صفحات هذا القسم:**
 
-- [المزيد عن القوائم](/book/mooc/part-5/1-more-lists)
-- [المراجع](/book/mooc/part-5/2-references)
-- [القاموس](/book/mooc/part-5/3-dictionary)
-- [الصف](/book/mooc/part-5/4-tuple)
+- [More Lists (المزيد عن القوائم)](/book/mooc/part-5/1-more-lists)
+- [References (المراجع)](/book/mooc/part-5/2-references)
+- [Dictionary (القاموس)](/book/mooc/part-5/3-dictionary)
+- [Tuple (الصف)](/book/mooc/part-5/4-tuple)
 
 **تمارين هذا القسم:**
 
