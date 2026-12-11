@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذا الوسيط»، أما في غيرهما فيُركَّب compress()."
+      "explanation": "«في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذه البرمجية الوسيطة»، أما في غيرهما فيُركَّب compress()."
     },
     {
       "id": "threshold-default",

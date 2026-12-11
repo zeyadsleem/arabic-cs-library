@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«يمكنك الحصول على اسم الموجِّه (router) المستخدَم حالياً عبر getRouterName()»، ويُطبع ناتج console.log(getRouterName(app))."
+      "explanation": "«يمكنك الحصول على اسم الموجّه (router) المستخدَم حالياً عبر getRouterName()»، ويُطبع ناتج console.log(getRouterName(app))."
     },
     {
       "id": "show-routes",

@@ -49,7 +49,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«jwt() هي مجرد دالة وسيط (middleware). إذا أردت استخدام متغير بيئة (مثل: c.env.JWT_SECRET)»، فتُنشأ الوسيطة داخل app.use وتُستدعى بـ jwtMiddleware(c, next)."
+      "explanation": "«إذا أردت استخدام متغير بيئة (مثل:»، فتُنشأ الوسيطة داخل app.use وتُستدعى بـ jwtMiddleware(c, next)."
     },
     {
       "id": "verify-defaults",

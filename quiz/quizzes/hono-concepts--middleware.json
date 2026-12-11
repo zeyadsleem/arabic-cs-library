@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«يتم تنفيذ \"الوسيط\" (Middleware) قبل المعالج (Handler) وبعده، ويتولى معالجة Request و Response»، «إنه أشبه ببنية البصلة»."
+      "explanation": "«تُنفَّذ البرمجية الوسيطة (Middleware) قبل المعالج (Handler) وبعده، وتتولى معالجة Request و Response»، «إنه أشبه ببنية البصلة»."
     },
     {
       "id": "handler-primitive",

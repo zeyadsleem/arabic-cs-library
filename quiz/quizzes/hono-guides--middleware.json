@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«العملية قبل next من الوسيطة (Middleware) المسجَّلة أولاً يُنفَّذ أولاً، والعملية بعد next يُنفَّذ أخيرًا»، فتخرج البدايات بترتيب التسجيل والنهايات بعكسه حول handler."
+      "explanation": "«العملية قبل `next` من البرمجية الوسيطة (Middleware) المسجَّلة أولاً يُنفَّذ أولاً،»، فتخرج البدايات بترتيب التسجيل والنهايات بعكسه حول handler."
     },
     {
       "id": "next-no-throw",
@@ -49,7 +49,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«البرمجيات الوسيطة - ينبغي await next() وعدم إرجاع أي شيء لاستدعاء الوسيط (Middleware) التالي، أو إرجاع Response للخروج المبكر»، بخلاف المعالج الذي يعيد Response."
+      "explanation": "«البرمجيات الوسيطة - ينبغي `await next()` وعدم إرجاع أي شيء لاستدعاء البرمجية الوسيطة (Middleware) التالية، **أو** إرجاع `Response` للخروج المبكر»، بخلاف المعالج الذي يعيد Response."
     },
     {
       "id": "create-middleware",
@@ -65,7 +65,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«لضمان عدم فقدان تعريفات الأنواع لـ context و next، عند فصل الوسيط (middleware)، يمكننا استخدام createMiddleware() من مصنع (factory) Hono»، ومع .use() المتسلسل تتراكم أنواع Variables."
+      "explanation": "«لضمان عدم فقدان تعريفات الأنواع لـ `context` و `next`، عند فصل البرمجية الوسيطة (middleware)، يمكننا استخدام [`createMiddleware()`](https://hono.dev/docs/helpers/factory#createmiddleware) من مصنع (factory) Hono»، ومع .use() المتسلسل تتراكم أنواع Variables."
     }
   ]
 }
