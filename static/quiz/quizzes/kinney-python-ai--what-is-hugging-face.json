@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "بماذا تعمل منصة Hub على نحو مشابه؟",
       "options": [
-        "Docker Hub",
+        "Docker Hub للحزم الجاهزة",
         "GitHub في ما يخص أصول تعلّم الآلة",
-        "npm",
-        "PyPI"
+        "npm للحزم البرمجية",
+        "PyPI للحزم"
       ],
       "answer": [
         "1"
