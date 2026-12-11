@@ -33,15 +33,52 @@ function fold(text) {
     .replace(/ة/g, 'ه')
     .split(/[^\u0621-\u064A]+/)
     .filter(Boolean)
-    .map((word) =>
-      word
+    .map((word) => {
+      let w = word
         .replace(/^(?:و|ف)ال/, '')
         .replace(/^ال/, '')
         .replace(/[أإآٱ]/g, 'ا')
-        .replace(/ا$/, ''),
-    )
+        .replace(/ا$/, '')
+        .replace(/ه$/, '');
+      // Sound plurals only. Broken plurals are a different word and are
+      // handled by the skeleton check, reported apart.
+      if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
+      else if (w.length - 2 >= 3 && (w.endsWith('ون') || w.endsWith('ين'))) w = w.slice(0, -2);
+      return w;
+    })
     .filter(Boolean)
     .join(' ');
+}
+
+// Consonantal skeleton, for telling "the same name in another number" from a
+// name the page does not carry. Weak letters and the feminine ending carry the
+// number in Arabic, so removing them leaves the root letters: شجرة and الأشجار
+// both reduce to شجر, كومة and الأكوام to كوم.
+function skeleton(word) {
+  return String(word)
+    .replace(DIACRITICS, '')
+    .replace(/^(?:و|ف)?ال/, '')
+    .replace(/[اأإآٱوىيءة]/g, '');
+}
+
+function pageInflection(pageText, headword) {
+  const wanted = headword.split(' ').map(skeleton).filter((part) => part.length >= 2);
+  if (!wanted.length) return null;
+  const words = pageText.split(/[^\u0621-\u064A]+/).filter(Boolean);
+  const folded = new Set(words.map(fold));
+  // Every word of the headword has to have a counterpart on the page; they do
+  // not have to be the same word, because an إضافة inflects on more than one
+  // word at a time (قائمة مترابطة against القوائم المترابطة).
+  const hits = [];
+  for (const part of wanted) {
+    const hit = words.find((word) => {
+      const sk = skeleton(word);
+      return sk.length >= 2 && (sk.includes(part) || part.includes(sk));
+    });
+    if (!hit) return null;
+    hits.push(hit);
+  }
+  return folded.has(headword) ? null : hits.join(' ');
 }
 
 function arabicLetterCount(text) {
@@ -70,7 +107,7 @@ function checkCourse(course) {
   const data = JSON.parse(fs.readFileSync(glossaryPath, 'utf8'));
   const rows = data.terms || [];
   const pageCache = new Map();
-  const findings = { noFirstPage: [], pageMissing: [], stubPage: [], headwordMissing: [] };
+  const findings = { noFirstPage: [], pageMissing: [], stubPage: [], otherNumber: [], headwordMissing: [] };
 
   for (const row of rows) {
     const raw = String(row.firstPage || '').trim();
@@ -86,6 +123,7 @@ function checkCourse(course) {
     if (!pageCache.has(file)) {
       const text = fs.readFileSync(file, 'utf8');
       pageCache.set(file, {
+        raw: text,
         folded: fold(text),
         stub: Buffer.byteLength(text) < STUB_BYTES || arabicLetterCount(text) < STUB_ARABIC,
       });
@@ -97,7 +135,10 @@ function checkCourse(course) {
       if (!page.folded.includes(headword)) findings.stubPage.push({ row, raw });
       continue;
     }
-    if (!page.folded.includes(headword)) findings.headwordMissing.push({ row, raw });
+    if (page.folded.includes(headword)) continue;
+    const inflection = pageInflection(page.raw, headword);
+    if (inflection) findings.otherNumber.push({ row, raw, inflection });
+    else findings.headwordMissing.push({ row, raw });
   }
 
   return { course, rows: rows.length, findings };
@@ -109,13 +150,16 @@ function printResult(result) {
     findings.noFirstPage.length +
     findings.pageMissing.length +
     findings.stubPage.length +
+    findings.otherNumber.length +
     findings.headwordMissing.length;
   console.log(
-    `${course}: ${rows} rows, ${total} flagged — no firstPage ${findings.noFirstPage.length}, page missing ${findings.pageMissing.length}, stub page ${findings.stubPage.length}, headword not on page ${findings.headwordMissing.length}`,
+    `${course}: ${rows} rows, ${total} flagged — no firstPage ${findings.noFirstPage.length}, page missing ${findings.pageMissing.length}, stub page ${findings.stubPage.length}, other number ${findings.otherNumber.length}, headword absent ${findings.headwordMissing.length}`,
   );
   for (const row of findings.noFirstPage) console.log(`  no firstPage      ${row.en} = ${row.ar}`);
   for (const { row, raw } of findings.pageMissing) console.log(`  page missing      ${row.en} = ${row.ar} -> ${raw}`);
   for (const { row, raw } of findings.stubPage) console.log(`  stub page         ${row.en} = ${row.ar} -> ${raw}`);
+  for (const { row, raw, inflection } of findings.otherNumber)
+    console.log(`  other number      ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`);
   for (const { row, raw } of findings.headwordMissing)
     console.log(`  headword missing  ${row.en} = ${row.ar} -> ${raw}`);
 }
@@ -142,13 +186,14 @@ if (json) {
       acc.noFirstPage += r.findings.noFirstPage.length;
       acc.pageMissing += r.findings.pageMissing.length;
       acc.stubPage += r.findings.stubPage.length;
+      acc.otherNumber += r.findings.otherNumber.length;
       acc.headwordMissing += r.findings.headwordMissing.length;
       return acc;
     },
-    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, headwordMissing: 0 },
+    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, otherNumber: 0, headwordMissing: 0 },
   );
   console.log(
-    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, headword not on page ${totals.headwordMissing}`,
+    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, other number ${totals.otherNumber}, headword absent ${totals.headwordMissing}`,
   );
 }
 
