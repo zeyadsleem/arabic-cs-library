@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../quiz/arabic-quiz.css" />
+    <script src="../../quiz/arabic-quiz.js" defer></script>
+    <link href="../../_app/immutable/entry/start.p49w9dbn.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Hxz8YQi7.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/qXf_cMKS.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.LldsYh-5.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.BxVYNSD6.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BGJsT_ZZ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B2Tx9pOE.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BPxKWfZj.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/8._8vRlCo7.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CWc7BNNF.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DTIOKLai.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DObvGSFN.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1l3xrdh--><meta name="description" content="خطة مبنية على 81 إعلان وظيفة حقيقي في مصر والإمارات والسعودية: ما تطلبه الإعلانات بالأرقام، وما تتعلمه أولًا، وما تتخطاه."/><!----><title>خطة العمل: من المكتبة إلى شغل كمبرمج | المكتبة العربية لعلوم الحاسوب</title>
+		<link href="../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/8.Cy-kshZf.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../">المكتبة</a><a href="../../path">خارطة التعلّم</a><a href="../../path/career">خطة العمل</a><a href="../../about">عن المكتبة</a><!--]--> <a href="../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><section class="press-sheet"><div class="container"><h1 class="press-sheet__title">خطة العمل: من المكتبة إلى شغل كمبرمج</h1> <p class="press-sheet__lead">هذه ليست قائمة كورسات. قرأت 128 إعلان وظيفة حقيقيًا مفتوحًا يوم
+      2026-12-11، في ثلاث مجموعات منفصلة: مصر 54، الإمارات
+      37، السعودية 30، وعن بُعد 7 مفتوحًا
+      لمصر. ثم استخرجت من نص كل إعلان ما يطلبه، وفصلت «مطلوب» عن «ميزة إضافية»،
+      وبُنيت الخطة على التكرارات لا على الرأي. الأرقام كلها في <a href="../../path/career/data">جدول البيانات</a>، وكل إعلان فيه
+      رابطه وتاريخ قراءته.</p></div></section> <div class="container page"><h2>ما تقوله الإعلانات</h2> <p class="page__lead">النسب هي نسبة الإعلانات التي تذكر المهارة في نصها، مطلوبة أو كميزة إضافية.
+    المجموعات منفصلة لأنها لا تتشابه: مصر تسأل عن JavaScript وAzure، والسعودية عن
+    Python وGCP.</p> <div class="table-scroll svelte-1l3xrdh"><table class="data-table svelte-1l3xrdh"><thead><tr><th class="svelte-1l3xrdh">المطلوب</th><th class="svelte-1l3xrdh">مصر (54)</th><th class="svelte-1l3xrdh">الإمارات (37)</th><th class="svelte-1l3xrdh">السعودية (30)</th></tr></thead><tbody><!--[--><tr><td class="svelte-1l3xrdh">JavaScript</td><!--[--><td class="num svelte-1l3xrdh">65%</td><td class="num svelte-1l3xrdh">41%</td><td class="num svelte-1l3xrdh">47%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">Python</td><!--[--><td class="num svelte-1l3xrdh">35%</td><td class="num svelte-1l3xrdh">46%</td><td class="num svelte-1l3xrdh">53%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">PostgreSQL</td><!--[--><td class="num svelte-1l3xrdh">37%</td><td class="num svelte-1l3xrdh">46%</td><td class="num svelte-1l3xrdh">50%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">testing (any)</td><!--[--><td class="num svelte-1l3xrdh">69%</td><td class="num svelte-1l3xrdh">62%</td><td class="num svelte-1l3xrdh">47%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">CI/CD</td><!--[--><td class="num svelte-1l3xrdh">54%</td><td class="num svelte-1l3xrdh">49%</td><td class="num svelte-1l3xrdh">30%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">AWS</td><!--[--><td class="num svelte-1l3xrdh">43%</td><td class="num svelte-1l3xrdh">49%</td><td class="num svelte-1l3xrdh">27%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">Azure</td><!--[--><td class="num svelte-1l3xrdh">54%</td><td class="num svelte-1l3xrdh">35%</td><td class="num svelte-1l3xrdh">27%</td><!--]--></tr><tr><td class="svelte-1l3xrdh">GCP</td><!--[--><td class="num svelte-1l3xrdh">20%</td><td class="num svelte-1l3xrdh">19%</td><td class="num svelte-1l3xrdh">27%</td><!--]--></tr><!--]--></tbody></table></div> <h2>القرارات، وسبب كل واحد</h2> <ol class="decisions svelte-1l3xrdh"><li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">أولًا: JavaScript وTypeScript، لا Go.</strong> Go مذكور في
+      6% من إعلانات مصر و16% من
+      الإمارات و10% من السعودية. JavaScript في
+      65% من مصر، وTypeScript في
+      41%. تعلّم Go بعد أن يكون لديك شغل، لا قبله.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">قاعدة البيانات: PostgreSQL، لا MySQL.</strong> PostgreSQL في
+      37% من مصر و46%
+      من الإمارات و50% من السعودية؛ MySQL في
+      31% و30% و7%.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">الاختبارات ليست اختيارية.</strong> مذكورة في
+      69% من إعلانات مصر و
+      62% من الإمارات و
+      47% من السعودية. المكتبة تغطيه في
+      JavaScript بدورة «مدخل إلى الاختبارات» داخل كتاب كيني (81 درسًا)، وفي Go
+      بـ«تعلّم Go مع الاختبارات». لا تعتبره مادة اختيارية بعد اليوم.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">أدوات النشر: Docker وCI/CD قبل Kubernetes.</strong> Docker في
+      37% من مصر و43%
+      من الإمارات، وCI/CD في 54% و
+      49%، وKubernetes في
+      28% و22%.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">سحابة واحدة بعمق: AWS ثم Azure.</strong> AWS في
+      49% من الإمارات و43% من
+      مصر و27% من السعودية؛ Azure في
+      54% من مصر. GCP يظهر في السعودية
+      (27%) ولا يستحق أن تبدأ به.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">التصميم ليس مطلوبًا في إعلانات الخلفية، وهو مطلوب في دورك المستهدف.</strong> لا إعلان backend في العينة يطلب Figma أو نظام تصميم، وReact مطلوب في
+      46% من مصر. دورات كيني تُقرأ بعد أن تعمل، لا قبل.</li> <li class="svelte-1l3xrdh"><strong class="svelte-1l3xrdh">سوق المبتدئين موجود، وهو ضيّق جدًا.</strong> من 54 إعلانًا
+      في مصر، خمسة فقط بمسمّى مبتدئ (5 من 54)،
+      ومنها اثنان لمنصّة محددة (Salesforce) وواحد تدريب في Microsoft. في الإمارات
+      صفر من 37، وفي السعودية 2 من 30.
+      البحث المخصّص عن junior وfresh graduate وtrainee أعطى النتيجة نفسها: الإعلان
+      العام يعرض خبرة، والباب الضيق هو ما يستقبل الخريج. لذلك الخطة تُنتج عملًا
+      منشورًا لا شهادة كورس.</li></ol> <h2>المسار، بالاعتماد لا بالموضوع</h2> <p class="page__lead">كل مرحلة تحتاج ما قبلها، وكل مرحلة تنتهي بشيء يستخدمه شخص غيرك. الكورسات كلها
+    من المكتبة، وما لا يوجد فيها مذكور باسمه في <a href="../../path/career/data">صفحة البيانات</a>.</p> <!--[--><section class="stage"><span class="stage__num">01</span> <div><h3 class="stage__title">الأساس: Python والبيانات</h3> <p class="stage__description">Python مطلوب في 53% من إعلانات السعودية و46% من الإمارات و35% من مصر. PostgreSQL في 37% من مصر و46% من الإمارات و50% من السعودية، وهو الأعلى في كل مجموعة من MySQL.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/mit-6100l">مقدمة في علوم الحاسوب والبرمجة باستخدام Python</a> <span class="stage-book__en">MIT 6.100L — Introduction to CS and Programming Using Python (Fall 2022)</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/mooc">برمجة بايثون 2026 — جامعة هلسنكي</a> <span class="stage-book__en">Python Programming MOOC 2026 — University of Helsinki</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/select-star-sql">SELECT النجمة: تعلّم SQL بالقراءة والتمرين</a> <span class="stage-book__en">Select Star SQL</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/pgexercises">تمارين PostgreSQL التفاعلية</a> <span class="stage-book__en">PGExercises</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/database-foundations">أسس قواعد البيانات</a> <span class="stage-book__en">Database Foundations</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> سكربت يقرأ ملفًا حقيقيًا ويخرج تقريرًا يستخدمه صاحب عمل صغير</p> <p class="stage-note svelte-1l3xrdh">البيانات تُطلب في كل إعلان تقريبًا: PostgreSQL أولًا، ثم MySQL.</p></div></section><section class="stage"><span class="stage__num">02</span> <div><h3 class="stage__title">الأدوات: الطرفية وGit والتنقيح</h3> <p class="stage__description">Git مذكور في 31% من إعلانات مصر و32% من الإمارات. لا إعلان يطلبه وحده، وكل إعلان يفترضه، ولهذا لا يُحسب في السوق ويُحسب في أول مقابلة.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/missing-semester">الفصل المفقود في تعليم علوم الحاسوب</a> <span class="stage-book__en">The Missing Semester of Your CS Education</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> مستودع فيه أداة تعمل بأمر واحد على جهاز نظيف، مع اختبار</p> <p class="stage-note svelte-1l3xrdh">هذه المرحلة لا تُحسب في السوق كمتطلب مستقل، وتُحسب في المقابلة كأول ما يفرزه.</p></div></section><section class="stage"><span class="stage__num">03</span> <div><h3 class="stage__title">الخلفية: JavaScript وNode أو Python</h3> <p class="stage__description">JavaScript 65% في مصر و41% في الإمارات، TypeScript 41% و30%، Node.js 26% و27%. REST 59% و51%. الاختبارات 69% و62%. Docker 37% و43%. CI/CD 54% و49%.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/eloquent-javascript-ar">جافاسكربت بلغة eloquent</a> <span class="stage-book__en">Eloquent JavaScript — Arabic</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/fullstack-open-ar">Full Stack open — النسخة العربية</a> <span class="stage-book__en">Full Stack open: a comprehensive guide to modern web development</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/backend-first-principles">هندسة الخلفية من المبادئ الأولى</a> <span class="stage-book__en">Backend from First Principles</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/hono">Hono — إطار العمل للويب على معايير الويب</a> <span class="stage-book__en">Hono Docs</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/better-auth">Better Auth — مصادقة شاملة للـ TypeScript</a> <span class="stage-book__en">Better Auth Docs</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> API فيه مصادقة واختبارات وثلاثة مسارات، منشور على رابط، ومستخدمه غيرك</p> <p class="stage-note svelte-1l3xrdh">الاختبار في JavaScript: دورة «مدخل إلى الاختبارات» داخل كتاب كيني. وHono اختيار شخصي مقبول لكنه لا يظهر في أي إعلان؛ ما يظهر هو Node وExpress وREST. اقرأ Hono بعد أن تعرف ما يفعله الإطار.</p></div></section><section class="stage"><span class="stage__num">04</span> <div><h3 class="stage__title">النشر والتشغيل</h3> <p class="stage__description">AWS 49% في الإمارات و43% في مصر و27% في السعودية؛ Azure 54% في مصر؛ GCP 27% في السعودية وحدها. Kubernetes 28% في مصر و22% في الإمارات.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/kinney">دورات ستيف كيني التطبيقية</a> <span class="stage-book__en">Steve Kinney's Courses</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/go-production">برمجة Go الاحترافية من الصفر</a> <span class="stage-book__en">Production grade Go from scratch</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> التطبيق السابق يعمل على سحابة حقيقية، مع خط تكامل مستمر وتنبيه واحد</p> <p class="stage-note svelte-1l3xrdh">دورة نشر تطبيقات الويب على AWS في كتاب كيني تغطي IAM وS3 وCloudFront وLambda وAPI Gateway وDynamoDB وGitHub Actions.</p></div></section><section class="stage"><span class="stage__num">05</span> <div><h3 class="stage__title">الواجهة والتصميم</h3> <p class="stage__description">React 46% في مصر و38% في الإمارات. لا إعلان خلفية في العينة يطلب تصميمًا، والتصميم يخدم دور full-stack أو FDE لا دور backend.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/frontend-architecture">أساسيات معمارية الواجهات الأمامية</a> <span class="stage-book__en">Fundamentals of Frontend Architecture</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/kinney">دورات ستيف كيني التطبيقية</a> <span class="stage-book__en">Steve Kinney's Courses</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> شاشتان معاد تصميمهما لنفس التطبيق، بنموذج Figma ومكوّنات في Storybook</p> <p class="stage-note svelte-1l3xrdh">دورات كيني هنا: Figma، أنظمة التصميم في Storybook، واجهات المؤسسات، Tailwind. لا تبدأها قبل أن يكون لديك تطبيق تعيد تصميمه.</p></div></section><section class="stage"><span class="stage__num">06</span> <div><h3 class="stage__title">التشخيص وقراءة أنظمة الآخرين</h3> <p class="stage__description">المراقبة والملاحظة مطلوبة في 33% من إعلانات السعودية و27% من الإمارات. الأداء والفهرسة لا يُذكران بالاسم ويُسألان في المقابلة.</p> <ul class="stage__books"><!--[--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/500-lines">500 سطر أو أقل</a> <span class="stage-book__en">500 Lines or Less</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/aosabook">معمارية تطبيقات المصادر المفتوحة</a> <span class="stage-book__en">The Architecture of Open Source Applications</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/use-the-index-luke">استخدم الفهرس يا لوقا!</a> <span class="stage-book__en">Use The Index, Luke!</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/postgres-internals">داخل PostgreSQL</a> <span class="stage-book__en">The Internals of PostgreSQL</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/dive-into-systems">الغوص في الأنظمة</a> <span class="stage-book__en">Dive into Systems</span></div></li><!--]--><!--[0--><li class="stage-book"><div><a class="stage-book__title" href="../../book/hpbn">الأداء العالي لشبكات المتصفح</a> <span class="stage-book__en">High Performance Browser Networking</span></div></li><!--]--><!--]--></ul> <p class="stage-note svelte-1l3xrdh"><strong>المُخرَج:</strong> تقرير: استعلام بطيء قبل الفهرسة وبعدها، وخطأ سبّبته أنت، وملاحظة معمارية لمشروع مفتوح</p> <p class="stage-note svelte-1l3xrdh">هذه هي المهارة التي تفصل من «كتب كودًا» عن من «شغّل نظامًا».</p></div></section><!--]--> <h2>ما لا تدعمه البيانات</h2> <ul class="limits svelte-1l3xrdh"><li>العينة 128 إعلانًا، لا مئات. الفروق دون عشر نقاط في مجموعة من 17 إعلانًا ليست نتيجة، هي ضجيج.</li> <li>المجموعة عن بُعد ضعيفة: من 40 إعلانًا هندسيًا في المصادر عن بُعد، 7 فقط مفتوحة لمصر أو المنطقة. هذا يقول أين بحثت، أكثر مما يقول عن السوق.</li> <li>6 من 30 إعلانًا سعوديًا يشترط «سعودي الجنسية» صراحة، وهذا يقلّص المجموعة الفعلية.</li> <li>الاستخراج آلي على نص الإعلان: كلمة «testing» تُحسب حتى لو وردت عرضًا، لذلك نسبة الاختبارات مرتفعة على الأرجح.</li> <li>سنوات الخبرة المذكورة تتراوح بين 3 و5 في أغلب الإعلانات، وهذا لا يعني أنهم يرفضون من دونه، بل أنهم يكتبونه.</li></ul> <h2>الجانب القانوني، من المصادر الرسمية</h2> <p>هذا ما تأكد من صفحات حكومية، لا من مدونات. ما لم أتحقق منه مذكور بصراحة أسفله
+    ولا يُبنى عليه قرار.</p> <ul class="limits svelte-1l3xrdh"><li><strong>الإمارات: تصريح العمل يُقدّمه صاحب العمل، لا أنت.</strong> خدمة «إصدار
+      تصريح عمل جديد من خارج الدولة» في وزارة الموارد البشرية والتوطين تُقدَّم
+      للمنشآت، وتشترط حصة إلكترونية متاحة في المنشأة وأن يقدّمها المفوض بالتوقيع
+      فيها، ومدة التصريح سنتان، ورسومه تختلف بفئة المنشأة. معناها العملي: لا
+      تصريح قبل عرض عمل، وأول خطوة قانونية في مسارك هي العقد لا الشهادة. <a href="https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022" target="_blank" rel="noopener noreferrer">mohre.gov.ae</a></li> <li><strong>الإمارات: الشهادة تُصدَّق عبر بعثة الإمارات في مصر.</strong> تنص خدمة
+      التصديق في وزارة الخارجية على أن الوثائق الصادرة خارج الدولة تُصدَّق عبر
+      البعثات في الخارج، وأن الطريق (رقمي أو عبر شركة شحن معتمدة) تحدده الوزارة
+      حسب جهة الإصدار ونوع الوثيقة، ولا تختاره أنت. شهادة نظم المعلومات الإدارية (MIS) وثيقة تعليمية صادرة في مصر، فهي على هذا الطريق. <a href="https://www.mofa.gov.ae/en/services/attestation" target="_blank" rel="noopener noreferrer">mofa.gov.ae</a></li> <li><strong>السعودية: التحقق من الوثائق التعليمية عبر بوابة الخارجية.</strong> خدمة التصديق في وزارة الخارجية تشمل «التحقق من الوثائق التعليمية»، وتُقدَّم
+      الطلبات عبر بوابتها الإلكترونية. <a href="https://www.mofa.gov.sa/en/eservices/Pages/svc31.aspx" target="_blank" rel="noopener noreferrer">mofa.gov.sa</a></li> <li><strong>ما لم أتحقق منه:</strong> خطوات التأشيرة السعودية نفسها (بوابة
+      التأشيرات لم تُرجع صفحة قابلة للقراءة في هذه الجلسة)، وإجراءات التصديق من
+      الجانب المصري قبل البعثة، واعتماد نقابة المهندسين السعودية أو أي اعتماد
+      مهني لأصحاب نظم المعلومات الإدارية. هذه ثلاثة أسئلة تُسأل لجهة رسمية أو
+      لصاحب العمل، ولا تُحسم من الإنترنت.</li></ul> <h2>الزمن، بحساب لا بتشجيع</h2> <p>المراحل 1-4 وحدها (الأساس، الأدوات، الخلفية، النشر) نحو 700 ساعة، أي سنة
+    ونصف على 10 ساعات في الأسبوع، أو سنة على 14 ساعة. المراحل 5-6 تضيف نحو 300
+    ساعة. هذا مع دوام من 9 إلى 10 ساعات: 10 ساعات أسبوعيًا واقعية، و14 ليست.</p> <p>أول شغل بعد المراحل 1-4 ليس مهندس نشر ميداني: الإعلانات نفسها تطلب 3-5 سنوات
+    لمنصب الخلفية العادي. أول شغل واقعي هو مطوّر خلفية أو full-stack بمستوى
+    متوسط، أو مهندس تنفيذ/دعم فني عند بائع برمجيات. دور FDE يُبنى بعد سنة أو
+    سنتين من تسليم شغل حقيقي، لا من الكورسات.</p></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../">الكتب</a> <a href="../../path">خارطة التعلّم</a> <a href="../../search">البحث</a> <a href="../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_798tf5 = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.p49w9dbn.js"),
+						import("../../_app/immutable/entry/app.LldsYh-5.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
