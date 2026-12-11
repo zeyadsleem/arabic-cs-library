@@ -386,7 +386,7 @@ $$\exists C \exists N, \forall n \ge N, f (n ) \le Cg (n)$$
 
 #### Type-checking Algorithm (خوارزمية التحقق من الأنواع)
 
-**3.1** هل الدوال التالية جيدة الأنواع؟ وإن كانت كذلك، فما نوعها؟ وإن لم تكن، فاشرح السبب.
+{#x13-129001r1} **3.1** هل الدوال التالية جيدة الأنواع؟ وإن كانت كذلك، فما نوعها؟ وإن لم تكن، فاشرح السبب.
 
 ```ocaml
   let f1 x = let y = !x + 2 in y
@@ -399,7 +399,7 @@ $$\exists C \exists N, \forall n \ge N, f (n ) \le Cg (n)$$
   let f8 x y z = x y z
 ```
 
-**3.2** لنتأمل الدالتين أدناه:
+{#x13-129009r8} **3.2** لنتأمل الدالتين أدناه:
 
 ```ocaml
   let foo x = x.a := (snd x.b) + 1
@@ -415,8 +415,8 @@ $$\exists C \exists N, \forall n \ge N, f (n ) \le Cg (n)$$
 
 #### Analyzing the Execution Time of a Program (تحليل زمن تنفيذ برنامج)
 
-**3.3** اكتب دالة `time:(unit->unit)->float` تقيس زمن تنفيذ الدالة المُمرَّرة كوسيط. استخدم الدالة `Unix.times` كما شُرح أعلاه.
+{#x13-129017r3} **3.3** اكتب دالة `time:(unit->unit)->float` تقيس زمن تنفيذ الدالة المُمرَّرة كوسيط. استخدم الدالة `Unix.times` كما شُرح أعلاه.
 
-**3.4** اكتب دالة `time5:(unit->unit)->float` تفعل ما يلي: تنفّذ الدالة المُمرَّرة كوسيط خمس مرات، مع قياس زمن التنفيذ في كل مرة؛ وتحذف أصغر القيم الناتجة وأكبرها؛ وتُرجع متوسط القيم الثلاث المتبقية.
+{#x13-130002r4} **3.4** اكتب دالة `time5:(unit->unit)->float` تفعل ما يلي: تنفّذ الدالة المُمرَّرة كوسيط خمس مرات، مع قياس زمن التنفيذ في كل مرة؛ وتحذف أصغر القيم الناتجة وأكبرها؛ وتُرجع متوسط القيم الثلاث المتبقية.
 
-**3.5** اكتب برنامجًا يُنتج الجدول الوارد في الشكل [3.1](#execution-time-of-fn-operations-assuming-a-billion-operations-per-second-note-that-indicates-that-the-time-is-less-than-one-second-and-that-it-is-greater-than-one-year).
+{#x13-130003r5} **3.5** اكتب برنامجًا يُنتج الجدول الوارد في الشكل [3.1](#execution-time-of-fn-operations-assuming-a-billion-operations-per-second-note-that-indicates-that-the-time-is-less-than-one-second-and-that-it-is-greater-than-one-year).
