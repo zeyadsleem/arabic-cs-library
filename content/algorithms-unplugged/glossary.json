@@ -1,11 +1,11 @@
 {
   "course": "algorithms-unplugged",
   "source": "Algorithms Unplugged",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "en": "Quicksort",
-      "ar": "الترتيب السريع",
+      "ar": "ترتيب سريع",
       "firstPage": "ch03_fast_sorting--index",
       "firstSection": "3",
       "note": "the page glosses it as (Quicksort), capitalised as the book does"
@@ -19,21 +19,21 @@
     },
     {
       "en": "binary search",
-      "ar": "البحث الثنائي",
+      "ar": "بحث ثنائي",
       "firstPage": "ch01_binary_search--index",
       "firstSection": "1",
       "note": "the page glosses it inline as (binary search)"
     },
     {
       "en": "breadth-first search",
-      "ar": "البحث بالعرض أولًا",
+      "ar": "بحث بالعرض أولًا",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the counterpart the chapter closes with, the same search with a queue instead of a stack"
     },
     {
       "en": "comparator",
-      "ar": "المقارن",
+      "ar": "مقارن",
       "firstPage": "ch04_parallel_sorting--index",
       "firstSection": "4",
       "note": "the page glosses it inline as (Comparator), with the article"
@@ -54,7 +54,7 @@
     },
     {
       "en": "depth-first search",
-      "ar": "البحث بالعمق أولًا",
+      "ar": "بحث بالعمق أولًا",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the page's own term for the search; DepthFirstSearch appears in its pseudocode"
@@ -75,14 +75,14 @@
     },
     {
       "en": "insertion sort",
-      "ar": "الترتيب بالإدراج",
+      "ar": "ترتيب بالإدراج",
       "firstPage": "ch02_insertion_sort--index",
       "firstSection": "2",
       "note": "derived, the page carries no English gloss for it"
     },
     {
       "en": "long multiplication",
-      "ar": "الضرب الطويل",
+      "ar": "ضرب طويل",
       "firstPage": "ch11_long_integer_multiplication--index",
       "firstSection": "11",
       "note": "the page's own term for the schoolbook method Karatsuba's method is measured against"
@@ -96,28 +96,28 @@
     },
     {
       "en": "pivot",
-      "ar": "المحور",
+      "ar": "محور",
       "firstPage": "ch03_fast_sorting--index",
       "firstSection": "3",
       "note": "the page glosses it inline as (pivot), with the article"
     },
     {
       "en": "queue",
-      "ar": "الطابور",
+      "ar": "طابور",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the page's Arabic for the queue the breadth-first variant uses"
     },
     {
       "en": "recursion",
-      "ar": "التعاود",
+      "ar": "تعاود",
       "firstPage": "ch01_binary_search--index",
       "firstSection": "1",
       "note": "the page defines it in words, a function defined by or calling itself, and carries no English gloss of its own"
     },
     {
       "en": "sequential search",
-      "ar": "البحث التسلسلي",
+      "ar": "بحث تسلسلي",
       "firstPage": "ch01_binary_search--index",
       "firstSection": "1",
       "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
@@ -131,21 +131,21 @@
     },
     {
       "en": "stack",
-      "ar": "المكدس",
+      "ar": "مكدس",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the page's Arabic for the stack its pseudocode takes pairs off"
     },
     {
       "en": "strongly connected component",
-      "ar": "المكوّن المتصل بقوة",
+      "ar": "مكوّن متصل بقوة",
       "firstPage": "ch09_cycles_in_graphs--index",
       "firstSection": "9",
       "note": "the page's Arabic for the grouping its heading names; the prose discusses the same cycles"
     },
     {
       "en": "topological sorting",
-      "ar": "الترتيب الطوبولوجي",
+      "ar": "ترتيب طوبولوجي",
       "firstPage": "ch05_topological_sorting--index",
       "firstSection": "5",
       "note": "the page glosses it inline as (topological sorting)"
