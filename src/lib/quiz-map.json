@@ -2025,6 +2025,14 @@
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys--index.json",
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.json",
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator--index.json",
-    "/book/use-the-index-luke/sql-where-clause/index/": "quizzes/use-the-index-luke-sql-where-clause--index.json"
+    "/book/use-the-index-luke/sql-where-clause/index/": "quizzes/use-the-index-luke-sql-where-clause--index.json",
+    "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
+    "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
+    "/book/cryptopals/set-3/index/": "quizzes/cryptopals-set-3--index.json",
+    "/book/cryptopals/set-4/index/": "quizzes/cryptopals-set-4--index.json",
+    "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
+    "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
+    "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
+    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json"
   }
 }
