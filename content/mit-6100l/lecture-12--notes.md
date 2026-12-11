@@ -175,7 +175,7 @@ def bisection_root(x)
 
   - تغيير `epsilon` داخل الدالة (سيؤثّر في كل استدعاءات الدالة).
   - استخدام `epsilon` خارج الدالة (**global variables (المتغيّرات العامة)** سيّئة).
-  - إضافة `epsilon` **argument (كوسيط)** للدالة.
+  - إضافة `epsilon` **argument (وسيط)** للدالة.
 
 ## Slide 13: **epsilon as a parameter** (الشريحة 13: epsilon كمعامل)
 نُضيف `epsilon` إلى قائمة المعاملات:
