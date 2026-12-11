@@ -1,5 +1,5 @@
 ---
-title: "التعبيرات والجمل"
+title: "Selectors and expressions (التعبيرات والجمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=3718s"
 ---
@@ -70,8 +70,7 @@ greeting("hello", "Joe", "Ann", "Ellen")
 
 والمعاملات المنطقية `&&`, `||`, `!`، ومعاملات العنوان `&` و`*`، ومعامل الاستقبال `<-` للقنوات.
 
-## التحويلات
-
+## Conversions (التحويلات)
 لا تحويل خفي بين الأنواع، ولو كان النوع الأساسي واحدًا:
 
 ```go

@@ -1,5 +1,5 @@
 ---
-title: "مقدمة السلسلة ومنهج التعلّم"
+title: "Series introduction (مقدمة السلسلة ومنهج التعلّم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=inOiIpDHB-o&t=0s"
 ---

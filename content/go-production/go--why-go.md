@@ -1,5 +1,5 @@
 ---
-title: "لماذا Go؟"
+title: "Introduction to Go (لماذا Go؟)"
 lang: ar
 source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=0s"
 ---

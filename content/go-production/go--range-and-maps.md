@@ -1,5 +1,5 @@
 ---
-title: "المرور على القطاعات والقوائم"
+title: "loop over slices (ranges) (المرور على القطاعات والقوائم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=11853s"
 ---
@@ -55,8 +55,7 @@ if ok {
 
 `ok` منطقي يقول إن كان المفتاح موجودًا. وهذه الصيغة مستخدمة في Go أكثر مما تتوقّع: في قراءة القنوات، وفي تأكيد النوع، وفي فحص الأخطاء.
 
-## المرور على القائمة
-
+## Range (المرور على القائمة)
 ```go
 for key, value := range m {
 	fmt.Println(key, value)

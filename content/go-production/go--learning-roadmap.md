@@ -1,5 +1,5 @@
 ---
-title: "خريطة التعلّم ودراسة الشيفرة"
+title: "Learning roadmap (خريطة التعلّم ودراسة الشيفرة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=1321s"
 ---

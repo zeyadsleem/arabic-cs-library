@@ -1,5 +1,5 @@
 ---
-title: "الأجناس (Generics)"
+title: "generics (الأجناس (Generics))"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=17200s"
 ---
