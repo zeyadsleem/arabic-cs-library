@@ -250,5 +250,19 @@
     "kind": "clipped-arabic",
     "text": "Performance tuning (تحسين الأداء)",
     "reason": "Correction: تحسينات الأداء is the plural \"optimisations\" and five other Performance tuning headings say تحسين الأداء."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--graphql-react-performance.md",
+    "kind": "clipped-arabic",
+    "text": "Fragment colocation (تجاور الشظايا)",
+    "reason": "Correction: the heading prefixed نمط, which the English heading does not say; same treatment as the four نمط headings settled earlier."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--deleting-todos-state-cleanup.md",
+    "kind": "clipped-arabic",
+    "text": "Soft delete (الحذف الناعم)",
+    "reason": "Correction: same نمط prefix, removed for the same reason."
   }
 ]
