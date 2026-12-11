@@ -2556,6 +2556,9 @@
     "/book/go-tasker/part1/project-renaming/": "quizzes/go-tasker-part1--project-renaming.json",
     "/book/go-tasker/part1/data-models/": "quizzes/go-tasker-part1--data-models.json",
     "/book/go-tasker/part1/database-configuration/": "quizzes/go-tasker-part1--database-configuration.json",
-    "/book/go-tasker/part1/database-schema-design/": "quizzes/go-tasker-part1--database-schema-design.json"
+    "/book/go-tasker/part1/database-schema-design/": "quizzes/go-tasker-part1--database-schema-design.json",
+    "/book/go-tasker/part1/dto-and-validation/": "quizzes/go-tasker-part1--dto-and-validation.json",
+    "/book/go-tasker/part1/object-storage-setup/": "quizzes/go-tasker-part1--object-storage-setup.json",
+    "/book/go-tasker/part1/observability-and-email/": "quizzes/go-tasker-part1--observability-and-email.json"
   }
 }
