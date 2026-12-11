@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
+title: "Lecture 6: Bisection search (المحاضرة 6: البحث بالتنصيف)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/PJ_5VNvJGtA" title="المحاضرة 6: البحث بالتنصيف (Bisection Search)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/PJ_5VNvJGtA" title="Bisection Search (المحاضرة 6: البحث بالتنصيف)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

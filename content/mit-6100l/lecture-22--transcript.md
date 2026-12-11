@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-22
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 22: رمزا O الكبيرة وثيتا"
+title: "Full transcript of lecture 22: Big Oh and Theta (النص الكامل للمحاضرة 22: رمزا O الكبيرة وثيتا)"
 ---
 
 # Full transcript of lecture 22: Big Oh and Theta (النص الكامل للمحاضرة 22: رمزا O الكبيرة وثيتا)

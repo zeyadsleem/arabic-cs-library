@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-26
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام"
+title: "Full transcript of lecture 26: List Access, Hashing, Simulations, and Wrap-Up (النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام)"
 ---
 
 # Full transcript of lecture 26: List Access, Hashing, Simulations, and Wrap-Up (النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام)

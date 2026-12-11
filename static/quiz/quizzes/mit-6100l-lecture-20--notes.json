@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-20/notes",
-  "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة (Fitness Tracker)",
+  "title": "Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)",
   "questions": [
     {
       "id": "l20n-class-var",

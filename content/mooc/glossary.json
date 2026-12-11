@@ -1,17 +1,17 @@
 {
   "course": "mooc",
   "source": "Programming 1 (University of Helsinki MOOC)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "en": "actual",
-      "ar": "الفعلي",
+      "ar": "فعلي",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
     {
       "en": "add",
-      "ar": "الجمع",
+      "ar": "جمع",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
@@ -29,7 +29,7 @@
     },
     {
       "en": "argument",
-      "ar": "الوسيط",
+      "ar": "وسيط",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
@@ -41,7 +41,7 @@
     },
     {
       "en": "binary trees",
-      "ar": "الأشجار الثنائية",
+      "ar": "أشجار ثنائية",
       "firstPage": "part-11--4-more-recursion-examples",
       "firstSection": "part 11 · 4 more recursion examples"
     },
@@ -53,13 +53,13 @@
     },
     {
       "en": "Boolean",
-      "ar": "المنطقية",
+      "ar": "منطقية",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
       "en": "Boolean expression",
-      "ar": "تعبيرًا منطقيًا",
+      "ar": "تعبير منطقي",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
@@ -83,7 +83,7 @@
     },
     {
       "en": "client",
-      "ar": "العميل",
+      "ar": "عميل",
       "firstPage": "part-9--3-encapsulation",
       "firstSection": "part 9 · 3 encapsulation"
     },
@@ -107,7 +107,7 @@
     },
     {
       "en": "constructor",
-      "ar": "الباني",
+      "ar": "باني",
       "firstPage": "part-8--2-classes-and-objects",
       "firstSection": "part 8 · 2 classes and objects"
     },
@@ -137,7 +137,7 @@
     },
     {
       "en": "dictionary",
-      "ar": "القاموس",
+      "ar": "قاموس",
       "firstPage": "part-5--3-dictionary",
       "firstSection": "part 5 · 3 dictionary"
     },
@@ -161,19 +161,19 @@
     },
     {
       "en": "f-strings",
-      "ar": "السلاسل النصية ذات البادئة f",
+      "ar": "سلاسل نصية ذات البادئة f",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
     },
     {
       "en": "factorial",
-      "ar": "المضروب",
+      "ar": "مضروب",
       "firstPage": "part-6--3-errors",
       "firstSection": "part 6 · 3 errors"
     },
     {
       "en": "factorials",
-      "ar": "المضاريب",
+      "ar": "مضاريب",
       "firstPage": "part-11--1-list-comprehensions",
       "firstSection": "part 11 · 1 list comprehensions"
     },
@@ -203,7 +203,7 @@
     },
     {
       "en": "formal",
-      "ar": "الشكلي",
+      "ar": "شكلي",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
@@ -215,7 +215,7 @@
     },
     {
       "en": "functions",
-      "ar": "الدوال",
+      "ar": "دوال",
       "firstPage": "part-3--2-working-with-strings",
       "firstSection": "part 3 · 2 working with strings"
     },
@@ -251,7 +251,7 @@
     },
     {
       "en": "Global frame",
-      "ar": "الإطار العام",
+      "ar": "إطار عام",
       "firstPage": "part-5--2-references",
       "firstSection": "part 5 · 2 references"
     },
@@ -263,13 +263,13 @@
     },
     {
       "en": "hard-coded",
-      "ar": "ترميزًا ثابتًا",
+      "ar": "ترميز ثابت",
       "firstPage": "part-10--4-application-development",
       "firstSection": "part 10 · 4 application development"
     },
     {
       "en": "hard-coding",
-      "ar": "الترميز الثابت",
+      "ar": "ترميز ثابت",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
     },
@@ -287,7 +287,7 @@
     },
     {
       "en": "histogram",
-      "ar": "مخطّطًا تكرارًا",
+      "ar": "مخطّط تكرار",
       "firstPage": "part-5--3-dictionary",
       "firstSection": "part 5 · 3 dictionary"
     },
@@ -305,19 +305,19 @@
     },
     {
       "en": "indented",
-      "ar": "مزاحًا",
+      "ar": "مزاح",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
       "en": "inheritance",
-      "ar": "الوراثة",
+      "ar": "وراثة",
       "firstPage": "part-10--1-class-hierarchies",
       "firstSection": "part 10 · 1 class hierarchies"
     },
     {
       "en": "input",
-      "ar": "المُدخَل",
+      "ar": "مُدخَل",
       "firstPage": "part-1--2-information-from-the-user",
       "firstSection": "part 1 · 2 information from the user"
     },
@@ -335,7 +335,7 @@
     },
     {
       "en": "integers",
-      "ar": "الأعداد الصحيحة",
+      "ar": "أعداد صحيحة",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
     },
@@ -359,13 +359,13 @@
     },
     {
       "en": "iterator",
-      "ar": "المُتكرِّرات",
+      "ar": "مُتكرِّرات",
       "firstPage": "part-3--1-loops-with-conditions",
       "firstSection": "part 3 · 1 loops with conditions"
     },
     {
       "en": "keys",
-      "ar": "المفاتيح",
+      "ar": "مفاتيح",
       "firstPage": "part-5--3-dictionary",
       "firstSection": "part 5 · 3 dictionary"
     },
@@ -389,7 +389,7 @@
     },
     {
       "en": "list",
-      "ar": "القائمة",
+      "ar": "قائمة",
       "firstPage": "part-4--3-lists",
       "firstSection": "part 4 · 3 lists"
     },
@@ -401,7 +401,7 @@
     },
     {
       "en": "local",
-      "ar": "المحلي",
+      "ar": "محلي",
       "firstPage": "part-6--4-scope-of-variables",
       "firstSection": "part 6 · 4 scope of variables"
     },
@@ -413,25 +413,25 @@
     },
     {
       "en": "median",
-      "ar": "الوسيط",
+      "ar": "وسيط",
       "firstPage": "part-4--3-lists",
       "firstSection": "part 4 · 3 lists"
     },
     {
       "en": "method",
-      "ar": "الطريقة",
+      "ar": "طريقة",
       "firstPage": "part-14--3-finishing-the-game",
       "firstSection": "part 14 · 3 finishing the game"
     },
     {
       "en": "methods",
-      "ar": "التابعات",
+      "ar": "تابعات",
       "firstPage": "part-8--1-objects-and-methods",
       "firstSection": "part 8 · 1 objects and methods"
     },
     {
       "en": "module",
-      "ar": "الوحدة",
+      "ar": "وحدة",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
@@ -443,7 +443,7 @@
     },
     {
       "en": "multiply",
-      "ar": "الضرب",
+      "ar": "ضرب",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
@@ -461,25 +461,25 @@
     },
     {
       "en": "non-transitive dice",
-      "ar": "النرد غير المتعدّي",
+      "ar": "نرد غير متعدّي",
       "firstPage": "part-7--2-randomness",
       "firstSection": "part 7 · 2 randomness"
     },
     {
       "en": "object",
-      "ar": "كائنًا",
+      "ar": "كائن",
       "firstPage": "part-8--1-objects-and-methods",
       "firstSection": "part 8 · 1 objects and methods"
     },
     {
       "en": "object oriented programming",
-      "ar": "البرمجة الموجّهة بالكائنات",
+      "ar": "برمجة موجّهة بالكائنات",
       "firstPage": "part-9--1-objects-and-references",
       "firstSection": "part 9 · 1 objects and references"
     },
     {
       "en": "operators",
-      "ar": "المشغّلات",
+      "ar": "مشغّلات",
       "firstPage": "part-10--3-oo-programming-techniques",
       "firstSection": "part 10 · 3 oo programming techniques"
     },
@@ -491,25 +491,25 @@
     },
     {
       "en": "palindromes",
-      "ar": "المتناظرات",
+      "ar": "متناظرات",
       "firstPage": "part-4--4-definite-iteration",
       "firstSection": "part 4 · 4 definite iteration"
     },
     {
       "en": "parameter",
-      "ar": "المعامل",
+      "ar": "معامل",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
     {
       "en": "parameters",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
     {
       "en": "path",
-      "ar": "المسار",
+      "ar": "مسار",
       "firstPage": "part-13--1-pygame",
       "firstSection": "part 13 · 1 pygame"
     },
@@ -533,7 +533,7 @@
     },
     {
       "en": "properties",
-      "ar": "الخصائص",
+      "ar": "خصائص",
       "firstPage": "part-9--3-encapsulation",
       "firstSection": "part 9 · 3 encapsulation"
     },
@@ -557,7 +557,7 @@
     },
     {
       "en": "regular expressions",
-      "ar": "التعبيرات النمطية",
+      "ar": "تعبيرات نمطية",
       "firstPage": "part-12--4-regular-expressions",
       "firstSection": "part 12 · 4 regular expressions"
     },
@@ -581,7 +581,7 @@
     },
     {
       "en": "separator",
-      "ar": "الفاصل",
+      "ar": "فاصل",
       "firstPage": "part-4--5-print-statement-formatting",
       "firstSection": "part 4 · 5 print statement formatting"
     },
@@ -593,13 +593,13 @@
     },
     {
       "en": "side effect",
-      "ar": "أثرًا جانبيًا",
+      "ar": "أثر جانبي",
       "firstPage": "part-5--2-references",
       "firstSection": "part 5 · 2 references"
     },
     {
       "en": "sine",
-      "ar": "الجيب",
+      "ar": "جيب",
       "firstPage": "part-13--2-animation",
       "firstSection": "part 13 · 2 animation"
     },
@@ -629,7 +629,7 @@
     },
     {
       "en": "standard library",
-      "ar": "المكتبة القياسية",
+      "ar": "مكتبة قياسية",
       "firstPage": "part-7--1-modules",
       "firstSection": "part 7 · 1 modules"
     },
@@ -641,37 +641,37 @@
     },
     {
       "en": "strings",
-      "ar": "السلاسل النصية",
+      "ar": "سلاسل نصية",
       "firstPage": "part-1--1-getting-started",
       "firstSection": "part 1 · 1 getting started"
     },
     {
       "en": "subtract",
-      "ar": "الطرح",
+      "ar": "طرح",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
       "en": "tabulator",
-      "ar": "الجدولة",
+      "ar": "جدولة",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
       "en": "ternary operator",
-      "ar": "المعامل الثلاثي",
+      "ar": "معامل ثلاثي",
       "firstPage": "part-7--6-more-features",
       "firstSection": "part 7 · 6 more features"
     },
     {
       "en": "traits",
-      "ar": "السمات",
+      "ar": "سمات",
       "firstPage": "part-9--5-class-attributes",
       "firstSection": "part 9 · 5 class attributes"
     },
     {
       "en": "tuple",
-      "ar": "الصف",
+      "ar": "صف",
       "firstPage": "part-5--4-tuple",
       "firstSection": "part 5 · 4 tuple"
     },

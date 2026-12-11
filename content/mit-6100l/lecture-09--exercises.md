@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-09
 slug: exercises
 lang: ar
-title: "المحاضرة 9: تمرين الإصبع وحلّه الرسمي — حاصل الضرب النقطي"
+title: "Finger Exercises, dot product (المحاضرة 9: تمرين الإصبع وحلّه الرسمي — حاصل الضرب النقطي)"
 ---
 
 # Finger Exercises Lecture 9 (المحاضرة 9: تمرين الإصبع وحلّه الرسمي — **dot product (حاصل الضرب النقطي)**)

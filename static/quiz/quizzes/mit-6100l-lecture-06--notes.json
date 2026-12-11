@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-06/notes",
-  "title": "المحاضرة 6: البحث بالتنصيف (Bisection Search)",
+  "title": "Lecture 6: Bisection search (المحاضرة 6: البحث بالتنصيف)",
   "version": 1,
   "questions": [
     {
@@ -49,7 +49,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "الشريحة 7 تقول إنه يصلح «ذات ترتيب متأصّل»، فبدونه لا نعرف أي نصف نستبعد."
+      "explanation": "الشريحة 7 تقول إنه يصلح «inherent order (ترتيب متأصّل)»، فبدونه لا نعرف أي نصف نستبعد."
     },
     {
       "id": "l6n-small-x",

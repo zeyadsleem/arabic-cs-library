@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: lecture-15
 slug: exercises
 lang: ar
-title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعاء الذاتي"
+title: "Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15)"
 ---
 
-# Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15 (Finger Exercises Lecture 15))
+# Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-15-recursion/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex15_sol.pdf).
 

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-10
 slug: exercises
 lang: ar
-title: "المحاضرة 10: تمرين الإصبع وحلّه الرسمي — هل كلّ الدوال تُعيد True؟"
+title: "Finger Exercises, Lists and Mutability (المحاضرة 10: تمرين الإصبع وحلّه الرسمي — هل كلّ الدوال تُعيد True؟)"
 ---
 
 # Finger Exercises Lecture 10 (المحاضرة 10: تمرين الإصبع وحلّه الرسمي — هل كلّ الدوال تُعيد True؟)

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-12
 slug: notes
 lang: ar
-title: "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء"
+title: "List Comprehension, Functions as Objects, Testing, and Debugging (المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء)"
 ---
 
 # List comprehensions, functions as objects, testing, debugging (المحاضرة 12: قوائم الفهم (List Comprehensions)، والدوال ككائنات (Functions as Objects)، والاختبار (Testing)، وتصحيح الأخطاء)
@@ -208,7 +208,7 @@ def bisection_root(x, epsilon)
 - معظم الوقت نريد **standard value (قيمة معيارية)** وهي `0.01`.
 - وأحيانًا قد نريد قيمة أخرى.
 
-الحل: استخدم **keyword parameter (معاملًا مسمّى)** ويُعرف أيضًا بـ**default parameter (المعامل الافتراضي)**.
+الحل: استخدم **keyword parameter (معاملًا مسمّى)** ويُعرف أيضًا بـ **default parameter (المعامل الافتراضي)**.
 
 ## Slide 15: **epsilon as a keyword parameter** (الشريحة 15: epsilon كمعامل مسمّى)
 ```python
@@ -569,7 +569,7 @@ print(a)
 - **draw pictures, take a break (ارسم صورًا، وخذ استراحة)**.
 - اشرح الشيفرة:
   - لشخص آخر.
-  - أو لـ**a rubber ducky (بطة مطاطية)**.
+  - أو لـ **a rubber ducky (بطة مطاطية)**.
 
 ## Slide 45: **debugging steps** (الشريحة 45: خطوات تصحيح الأخطاء)
 - ادرس شيفرة البرنامج:
