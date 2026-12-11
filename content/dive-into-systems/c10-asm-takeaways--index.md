@@ -40,7 +40,7 @@ Security (الأمن)
 
 {#specifiersSummary}
 
-### Further reading (قراءة إضافية)
+### Further reading (قراءات إضافية)
 
 يقدّم هذا الكتاب مجرد تذوّق لبعض أشهر الـ assembly languages المستخدمة. ولمزيد من الفهم المتعمق للـ assembly، نشجعك على الاطلاع على مواصفات معماريات الـ ISA:
 
