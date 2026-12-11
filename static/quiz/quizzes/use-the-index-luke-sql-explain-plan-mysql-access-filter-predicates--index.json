@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تعرف من خرج explain أن أول عمودين في الفهرس استُخدما كمُسندَي وصول؟",
       "options": [
+        "من قيمة type التي تساوي index",
         "من key_len يساوي 12 وref يحمل ثابتين",
-        "من ظهور Using index condition في Extra",
         "من ظهور Using where في عمود Extra",
-        "من قيمة type التي تساوي index"
+        "من ظهور Using index condition في Extra"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يؤكد طول المفتاح 12 أن أول عمودين في الفهرس مستخدمان كمُسندات وصول.»"
     },
