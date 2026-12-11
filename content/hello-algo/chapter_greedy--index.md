@@ -1,5 +1,5 @@
 ---
-title: "الجشع"
+title: "Greedy (الجشع)"
 book: hello-algo
 chapter: chapter_greedy
 slug: index

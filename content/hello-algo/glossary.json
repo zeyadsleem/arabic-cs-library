@@ -58,6 +58,18 @@
       "firstSection": "2.1"
     },
     {
+      "en": "adaptive search",
+      "ar": "بحث تكيّفي",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "adaptive sorting",
+      "ar": "ترتيب تكيّفي",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "additive hash",
       "ar": "تجزئة جمعية",
       "firstPage": "chapter_hashing--hash_algorithm",
@@ -136,6 +148,12 @@
       "firstSection": "0.1"
     },
     {
+      "en": "backtracking algorithm",
+      "ar": "خوارزمية تتبّع رجعي",
+      "firstPage": "chapter_backtracking--backtracking_algorithm",
+      "firstSection": "13.1"
+    },
+    {
       "en": "balance factor",
       "ar": "معامل توازن",
       "firstPage": "chapter_tree--avl_tree",
@@ -202,10 +220,28 @@
       "firstSection": "7.2"
     },
     {
+      "en": "brute-force search",
+      "ar": "بحث بالقوة الغاشمة",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "bubble sort",
+      "ar": "ترتيب فقاعات",
+      "firstPage": "chapter_sorting--bubble_sort",
+      "firstSection": "11.3"
+    },
+    {
       "en": "bucket",
       "ar": "دلو",
       "firstPage": "chapter_hashing--hash_map",
       "firstSection": "6.1"
+    },
+    {
+      "en": "bucket sort",
+      "ar": "ترتيب دلاء",
+      "firstPage": "chapter_sorting--bucket_sort",
+      "firstSection": "11.8"
     },
     {
       "en": "byte",
@@ -232,6 +268,12 @@
       "firstSection": "3.4"
     },
     {
+      "en": "closed interval",
+      "ar": "مجال مغلق",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
       "en": "code",
       "ar": "شيفرة",
       "firstPage": "chapter_preface--index",
@@ -248,6 +290,12 @@
       "ar": "مقاومة التصادم",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "comparison-based sorting",
+      "ar": "ترتيب قائم على المقارنة",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
     },
     {
       "en": "complete binary tree",
@@ -272,6 +320,12 @@
       "ar": "تخزين في مساحة متجاورة",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
       "firstSection": "3.1"
+    },
+    {
+      "en": "counting sort",
+      "ar": "ترتيب بالعد",
+      "firstPage": "chapter_sorting--counting_sort",
+      "firstSection": "11.9"
     },
     {
       "en": "data integrity check",
@@ -346,6 +400,18 @@
       "firstSection": "0.1"
     },
     {
+      "en": "dp table",
+      "ar": "جدول dp",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "duplicate elements",
+      "ar": "عناصر مكررة",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
+    },
+    {
       "en": "dynamic array",
       "ar": "مصفوفة ديناميكية",
       "firstPage": "chapter_array_and_linkedlist--list",
@@ -369,6 +435,12 @@
       "firstPage": "chapter_tree--binary_tree",
       "firstSection": "7.1",
       "note": "the tree chapter glosses the singular edge (الضلع); the graph chapter glosses the plural edges (أضلاع)"
+    },
+    {
+      "en": "floating-point",
+      "ar": "فاصلة عائمة",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
     },
     {
       "en": "full binary tree",
@@ -425,6 +497,12 @@
       "firstSection": "0.1"
     },
     {
+      "en": "hash-based search",
+      "ar": "بحث قائم على التجزئة",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
       "en": "heap",
       "ar": "كومة",
       "firstPage": "chapter_preface--about_the_book",
@@ -461,16 +539,34 @@
       "firstSection": "9.1"
     },
     {
+      "en": "in-place sorting",
+      "ar": "ترتيب في المكان",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "index",
       "ar": "فهرس",
       "firstPage": "chapter_array_and_linkedlist--array",
       "firstSection": "4.1"
     },
     {
+      "en": "initial states",
+      "ar": "حالات ابتدائية",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
+    },
+    {
       "en": "input data scale",
       "ar": "حجم بيانات الإدخال",
       "firstPage": "chapter_computational_complexity--performance_evaluation",
       "firstSection": "2.1"
+    },
+    {
+      "en": "insertion point",
+      "ar": "نقطة إدراج",
+      "firstPage": "chapter_searching--binary_search_insertion",
+      "firstSection": "10.2"
     },
     {
       "en": "insertion sort",
@@ -491,6 +587,12 @@
       "firstSection": "0.3"
     },
     {
+      "en": "key-value pair",
+      "ar": "زوج مفتاح وقيمة",
+      "firstPage": "chapter_searching--replace_linear_by_hashing",
+      "firstSection": "10.4"
+    },
+    {
       "en": "lazy deletion",
       "ar": "حذف كسول",
       "firstPage": "chapter_hashing--hash_collision",
@@ -501,6 +603,12 @@
       "ar": "عقدة ورقية",
       "firstPage": "chapter_tree--binary_tree",
       "firstSection": "7.1"
+    },
+    {
+      "en": "left boundary",
+      "ar": "حد أيسر",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
     },
     {
       "en": "level",
@@ -525,6 +633,12 @@
       "ar": "فحص خطي",
       "firstPage": "chapter_hashing--hash_collision",
       "firstSection": "6.2"
+    },
+    {
+      "en": "linear search",
+      "ar": "بحث خطي",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
     },
     {
       "en": "linked list",
@@ -552,6 +666,12 @@
       "firstSection": "3.1"
     },
     {
+      "en": "lookup algorithms",
+      "ar": "خوارزميات الاسترجاع",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
       "en": "max heap",
       "ar": "كومة عظمى",
       "firstPage": "chapter_heap--heap",
@@ -568,6 +688,12 @@
       "ar": "عنوان ذاكرة",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
       "firstSection": "3.1"
+    },
+    {
+      "en": "merge sort",
+      "ar": "ترتيب دمج",
+      "firstPage": "chapter_sorting--merge_sort",
+      "firstSection": "11.6"
     },
     {
       "en": "min heap",
@@ -599,6 +725,12 @@
       "ar": "عقدة",
       "firstPage": "chapter_array_and_linkedlist--linked_list",
       "firstSection": "4.2"
+    },
+    {
+      "en": "non-comparison sorting",
+      "ar": "ترتيب غير قائم على المقارنة",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
     },
     {
       "en": "non-linear data structure",
@@ -680,6 +812,12 @@
       "firstSection": "0.1"
     },
     {
+      "en": "quick sort",
+      "ar": "ترتيب سريع",
+      "firstPage": "chapter_sorting--quick_sort",
+      "firstSection": "11.5"
+    },
+    {
       "en": "radix sort",
       "ar": "ترتيب جذري",
       "firstPage": "chapter_introduction--summary",
@@ -696,6 +834,12 @@
       "ar": "ذاكرة وصول عشوائي",
       "firstPage": "chapter_array_and_linkedlist--ram_and_cache",
       "firstSection": "4.4"
+    },
+    {
+      "en": "range queries",
+      "ar": "استعلامات النطاق",
+      "firstPage": "chapter_searching--summary",
+      "firstSection": "10.6"
     },
     {
       "en": "recursion",
@@ -728,10 +872,28 @@
       "firstSection": "2.3"
     },
     {
+      "en": "search interval",
+      "ar": "مجال بحث",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
       "en": "searching",
       "ar": "بحث",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "searching algorithms",
+      "ar": "خوارزميات البحث",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "selection sort",
+      "ar": "ترتيب اختيار",
+      "firstPage": "chapter_sorting--selection_sort",
+      "firstSection": "11.2"
     },
     {
       "en": "separate chaining",
@@ -758,6 +920,12 @@
       "firstSection": "0.1"
     },
     {
+      "en": "sorting algorithm",
+      "ar": "خوارزمية ترتيب",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "source code",
       "ar": "شيفرة مصدرية",
       "firstPage": "chapter_preface--about_the_book",
@@ -776,6 +944,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "stable sorting",
+      "ar": "ترتيب مستقر",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "stack",
       "ar": "مكدس",
       "firstPage": "chapter_preface--about_the_book",
@@ -792,6 +966,12 @@
       "ar": "تجاوز سعة المكدس",
       "firstPage": "chapter_computational_complexity--iteration_and_recursion",
       "firstSection": "2.2"
+    },
+    {
+      "en": "state transition equation",
+      "ar": "معادلة انتقال الحالة",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
     },
     {
       "en": "static data structure",
@@ -836,6 +1016,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "time-space trade-off",
+      "ar": "مقايضة زمنية-مكانية",
+      "firstPage": "chapter_searching--replace_linear_by_hashing",
+      "firstSection": "10.4"
+    },
+    {
       "en": "top-k problem",
       "ar": "مسألة أعلى k",
       "firstPage": "chapter_heap--top_k",
@@ -846,6 +1032,12 @@
       "ar": "شجرة",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "tree search",
+      "ar": "بحث بالشجرة",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
     },
     {
       "en": "tree structure",
@@ -870,6 +1062,12 @@
       "ar": "توزيع منتظم",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "unstable sorting",
+      "ar": "ترتيب غير مستقر",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
     },
     {
       "en": "variable-length encoding",

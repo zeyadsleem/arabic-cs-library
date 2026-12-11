@@ -1,5 +1,5 @@
 ---
-title: "المصطلحات"
+title: "Terminology (المصطلحات)"
 book: hello-algo
 chapter: chapter_appendix
 slug: terminology

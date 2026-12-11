@@ -1,5 +1,5 @@
 ---
-title: "التقسيم والتغلب"
+title: "Divide and Conquer (التقسيم والتغلب)"
 book: hello-algo
 chapter: chapter_divide_and_conquer
 slug: index
