@@ -594,7 +594,7 @@ import (
 var myThing = foo.Bar()
 ```
 
-## Errors (الأخطاء) {#documentation-conventions-errors}
+## Errors (الأخطاء) {#documentation-conventions-errors #errors}
 
 ### Returning errors (إرجاع الأخطاء)
 
