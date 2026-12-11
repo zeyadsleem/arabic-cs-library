@@ -1,0 +1,71 @@
+{
+  "id": "db-design/appendix-d/index",
+  "title": "SQL Lab with Solution (الملحق D: مختبر SQL مع الحلول)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "composite-pk",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما المفتاح الأساسي لجدول تفاصيل الطلب tblOrderDetails في الحلّ؟",
+      "options": [
+        "معرّف المنتج وحده لأنه يتكرّر في الطلبات",
+        "عمودٌ جديدٌ يُضاف تلقائيًّا لكلّ سطرٍ في الجدول",
+        "تركيبٌ من معرّف الطلب ومعرّف المنتج معًا",
+        "معرّف الطلب وحده لأنه يميّز كلّ سطر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "في الحلّ «Primary Key (OrderID, ProductID)»، فالسطر يتميّز بالطلب والمنتج معًا، وكلاهما مفتاحٌ أجنبيّ إلى جدولٍ آخر."
+    },
+    {
+      "id": "check-ship",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يفرضه القيد valid_ShipDate في جدول الطلبات؟",
+      "options": [
+        "أن تتساوى قيمة الشحن مع مجموع أسعار المنتجات",
+        "أن يكون تاريخ الشحن بعد تاريخ الطلب",
+        "أن يكون تاريخ الشحن قبل تاريخ التسليم المطلوب",
+        "ألّا يكون تاريخ الطلب في المستقبل إطلاقًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "القيد «Constraint valid_ShipDate CHECK (ShippedDate > OrderDate)»، فلا يُقبل سطرٌ يشحن فيه الطلب قبل أن يُطلب."
+    },
+    {
+      "id": "unique-default",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ قيدين أُضيفا على العمود Country في العملاء وCompanyName في الشاحنين؟",
+      "options": [
+        "قيمةٌ افتراضية Canada للأول وقيمةٌ فريدةٌ للثاني",
+        "قيمةٌ فريدةٌ للأول ومفتاحٌ أساسيٌّ مركّبٌ للثاني",
+        "تحقّقٌ من النوع للأول وقيدُ سلامةٍ مرجعيةٍ للثاني",
+        "حذفٌ تلقائيٌّ للأول وتشفيرٌ للثاني"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "في الحلّ يُضاف على Country قيدٌ افتراضيٌّ بقيمة Canada، وعلى CompanyName في جدول الشاحنين «CONSTRAINT uc_CompanyName UNIQUE (CompanyName)»."
+    },
+    {
+      "id": "fk-ship",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما وظيفة المفتاح الأجنبي ShipVia في جدول الطلبات؟",
+      "options": [
+        "يخزّن عنوان الشحن الكامل للعميل",
+        "يميّز كلّ طلبٍ عن غيره داخل الجدول",
+        "يحسب أجرة الشحن تلقائيًّا عند الإدخال",
+        "يربط الطلب بالشاحن الذي يتولّى توصيله"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "في التعريف «Foreign Key (ShipVia) References tblShippers»، فهو يحفظ السلامة المرجعية بين الطلب وسجلّ الشاحن، بينما عنوان الشحن محفوظٌ في أعمدةٍ مستقلة."
+    }
+  ]
+}
