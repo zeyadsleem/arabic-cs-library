@@ -2662,9 +2662,10 @@
     },
     {
       "en": "extremes",
-      "ar": "تطرف",
+      "ar": "القيم القصوى",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · notes"
+      "firstSection": "lecture 12 · notes",
+      "note": "the row's التطرف means extremism; the pages' القيم القصوى is the term"
     },
     {
       "en": "f-string",
