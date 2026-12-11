@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/command/index",
+  "title": "Configuring Input (الأمر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/command/index//one-liner",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملخّص اللاذع لنمط الأمر؟",
+      "options": [
+        "الأمر استدعاء دالة مُجسَّد",
+        "الأمر كائن يحمل بياناته فقط",
+        "الأمر حلقة تحديث تعمل كل إطار",
+        "الأمر مخزن مؤقت لنسخ الحالة السابقة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "استدعاء مُجسَّد: «الأمر هو استدعاء دالة مُجسَّد»"
+    },
+    {
+      "id": "/book/game-programming-patterns/command/index//reflection",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تتيح أنظمة الانعكاس؟",
+      "options": [
+        "توليد الشيفرة الأصلية من الشيفرة البايتية",
+        "التعامل مع الأنواع كقيم",
+        "ترجمة البرنامج أثناء كتابته",
+        "حذف الأصناف غير المستعملة تلقائيًّا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أنواع كقيم: «أنظمة الانعكاس (reflection) في بعض اللغات تتيح لك التعامل مع أنواع برنامجك أمراً وقت التشغيل»"
+    },
+    {
+      "id": "/book/game-programming-patterns/command/index//gof-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يعدّه وصف الرباعية من استخدامات النمط؟",
+      "options": [
+        "ضغط البيانات وتفريغها تلقائيًّا",
+        "توزيع العمل على عدّة معالجات",
+        "طابور وتسجيل وتراجع",
+        "تحميل الموارد عند بدء التشغيل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "طابور وتسجيل وتراجع: «وأن يضعوا الطلبات في طابور أو يسجّلوها، وأن يوفّروا عمليات قابلة للتراجع»"
+    },
+    {
+      "id": "/book/game-programming-patterns/command/index//ubiquity",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أين يظهر نمط الأمر عادةً؟",
+      "options": [
+        "في البرامج الصغيرة فقط",
+        "في الشيفرة الرسومية وحدها",
+        "في اختبارات الأداء فقط",
+        "في البرامج الكبيرة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "واسع الانتشار: «فمعظم البرامج الكبيرة التي أكتبها، سواء كانت ألعاباً أو غيرها، تنتهي إلى استخدامه في موضع ما»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/type-object/index",
+  "title": "Intent (كائن النوع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/type-object/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط كائن النوع؟",
+      "options": [
+        "أصناف جديدة عبر صنف واحد",
+        "تجميع كل أنواع الوحوش في صنف واحد ثابت",
+        "توليد رسوميات الوحوش وقت التشغيل",
+        "تخزين صفات الوحوش في ملف إعدادات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "صنف واحد ونسخ أنواع: «كل نسخة من نسخه تمثّل نوعاً مختلفاً من الكائنات»"
+    },
+    {
+      "id": "/book/game-programming-patterns/type-object/index//breed-defines",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحدّده السلالة؟",
+      "options": [
+        "سرعة الحركة ومسار الدوريات",
+        "صحة البداية وسلسلة الهجوم",
+        "لون الوحش وحجمه على الشاشة",
+        "عدد النسخ الموجودة في المشهد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "صحة وهجوم: «وتحدّد السلالة صحة البداية للوحش»"
+    },
+    {
+      "id": "/book/game-programming-patterns/type-object/index//is-a",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تجسّده الأصناف الفرعية في هذا المثال؟",
+      "options": [
+        "علاقة «has-a» بين الوحش وسلاحه",
+        "علاقة الوراثة المتعددة بين السلالات",
+        "علاقة «is-a» بين السلالة والوحش",
+        "علاقة التبعية بين الوحش والمشهد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "طريقة واحدة لا الوحيدة: «فالأصناف الفرعية ليست سوى طريقة واحدة لتجسيد علاقة مفاهيمية كهذه في الشيفرة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/type-object/index//get-attack",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تتيح دالة getAttack للقتال؟",
+      "options": [
+        "قيمة الصحة الحالية للوحش",
+        "مسار صورة الوحش في الموارد",
+        "عدد الهجمات المتبقّية للوحش",
+        "نص هجوم الوحش"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نص الهجوم: «تتيح دالة getAttack() العامة لشيفرة القتال أن تحصل على السلسلة التي ينبغي عرضها حين يهاجم الوحش البطل»"
+    }
+  ]
+}

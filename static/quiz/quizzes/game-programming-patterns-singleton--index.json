@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/singleton/index",
+  "title": "The Singleton Pattern (المفرد)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/singleton/index//chapter-stance",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعرض هذا الفصل بخلاف بقية الكتاب؟",
+      "options": [
+        "كيف لا تستخدم النمط",
+        "كيف تطبّق النمط في كل مشروع",
+        "كيف تُقارن النمط بنمط آخر",
+        "كيف تُنفّذ النمط بلغة C"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تحذير لا تعليم: «أما هذا الفصل فيريك كيف لا تستخدمه»"
+    },
+    {
+      "id": "/book/game-programming-patterns/singleton/index//pattern-promise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعد به نمط المفرد؟",
+      "options": [
+        "نسخة لكل خيط مع تزامن كامل",
+        "نسخة واحدة ونقطة وصول عامة إليها",
+        "نسخ غير محدودة مع تخزين مؤقّت",
+        "نسخة تُحذف تلقائيًّا بعد الاستخدام"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "نسخة واحدة وعالمية: «تأكّد أن للصنف نسخة واحدة، ووفّر نقطة وصول عامة إليها»"
+    },
+    {
+      "id": "/book/game-programming-patterns/singleton/index//when-justified",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون تقييد الصنف بنسخة واحدة مبرَّرًا؟",
+      "options": [
+        "حين يكون الصنف صغير الحجم في الذاكرة",
+        "حين يحتاج كل لاعب نسخة خاصة به",
+        "حين يتفاعل مع نظام خارجي",
+        "حين تُختبر الوحدة في اختبارات آلية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "نظام خارجي بحالة: «والحالة الشائعة هي أن يتفاعل الصنف مع نظام خارجي يحتفظ بحالته العامة الخاصة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/singleton/index//file-wrapper",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يحتاج غلاف نظام الملفات إلى نسخة واحدة؟",
+      "options": [
+        "لأن الملفات لا تُقرأ إلا بنسخة واحدة",
+        "لأن الغلاف يُترجم مرة واحدة فقط",
+        "لأن كل نسخة تحتاج مقبس شبكة خاصًّا",
+        "لأن النسخ لا تعرف عمليات بعضها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لا تنسيق بين النسخ: «وهنا يأتي المفرد»"
+    }
+  ]
+}

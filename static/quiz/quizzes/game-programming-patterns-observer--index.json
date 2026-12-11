@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/observer/index",
+  "title": "Achievement Unlocked (المراقب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/observer/index//observer-purpose",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا وُجد نمط المراقب؟",
+      "options": [
+        "إعلان حدث دون ارتباط",
+        "ليخزّن حالة اللعبة في ملف واحد",
+        "ليضغط موارد اللعبة في الذاكرة",
+        "ليوزّع العمل على عدّة معالجات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إعلان دون ارتباط: «هذا هو ما وُجد نمط المراقب من أجله»"
+    },
+    {
+      "id": "/book/game-programming-patterns/observer/index//java-core",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين وضعت Java نمط المراقب؟",
+      "options": [
+        "في مكتبة الرسوميات فقط",
+        "في مكتبتها الأساسية",
+        "في أدوات سطر الأوامر",
+        "في مترجم الشيفرة البايتية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "في المكتبة الأساسية: «Java وضعته في مكتبتها الأساسية (java.util.Observer)»"
+    },
+    {
+      "id": "/book/game-programming-patterns/observer/index//achievements-challenge",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما التحدّي في تنفيذ نظام الإنجازات؟",
+      "options": [
+        "أن الشارات تحتاج رسوماً كبيرة الحجم",
+        "أن اللاعبين لا يرون الشارات في الوقت المناسب",
+        "أن جوانب اللعب الكثيرة تُطلقها",
+        "أن كل شارة تحتاج ملفًا مستقلًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "جوانب متعددة: «والتحدّي هو أن الإنجازات تُطلقها جوانب مختلفة كثيرة من اللعب»"
+    },
+    {
+      "id": "/book/game-programming-patterns/observer/index//csharp-event",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي دمجته C# في اللغة نفسها؟",
+      "options": [
+        "الكلمة المفتاحية observer",
+        "الكلمة المفتاحية notify",
+        "الكلمة المفتاحية unlock",
+        "الكلمة المفتاحية event"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "دمج في اللغة: «ودجنت C# الفكرة في اللغة نفسها (الكلمة المفتاحية event)»"
+    }
+  ]
+}

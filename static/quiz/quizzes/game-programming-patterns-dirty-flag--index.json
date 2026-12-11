@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/dirty-flag/index",
+  "title": "Intent (علامة الوسخ)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/dirty-flag/index//scene-graph",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما شجرة المشهد؟",
+      "options": [
+        "بنية بيانات لكل كائنات العالم",
+        "قائمة بكل الإطارات المرسومة سابقًا",
+        "ملف يحفظ إعدادات محرّك العرض",
+        "صنف يمثّل الشاشة ومعالج الرسوم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كل الكائنات: «وهذه بنية بيانات ضخمة تحتوي كل الكائنات في العالم»"
+    },
+    {
+      "id": "/book/game-programming-patterns/dirty-flag/index//transform-desc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يصف التحويل (transform)؟",
+      "options": [
+        "سرعة الكائن واتجاه حركته",
+        "موضع الكائن ودورانه وحجمه",
+        "لون الكائن وملمس سطحه",
+        "عدد الرؤوس في نموذج الكائن"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "موضع ودوران وحجم: «يصف التحويل موضع الكائن ودورانه وحجمه في العالم»"
+    },
+    {
+      "id": "/book/game-programming-patterns/dirty-flag/index//hierarchy-benefit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فائدة الشجرة الهرمية؟",
+      "options": [
+        "أن الرسم يصبح أسرع بلا أي حساب",
+        "أن كل كائن يُرسم مرتين للتحقّق",
+        "أن الأبناء يتحرّكون مع الأصل",
+        "أن التحويلات تُحفظ في ملف منفصل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "حركة تلقائية: «حين يتحرّك كائن أصل، تتحرّك أبناؤه معه تلقائياً»"
+    },
+    {
+      "id": "/book/game-programming-patterns/dirty-flag/index//local-vs-world",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التحويل المحلي؟",
+      "options": [
+        "التحويل المطلق في العالم",
+        "التحويل الذي يُطبَّق على النموذج فقط",
+        "التحويل الناتج عن ضرب مصفوفتين",
+        "التحويل النسبي إلى كائن الأصل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نسبي للأصل: «وسأسمي التحويل النسبي إلى الأصل بـالتحويل المحلي للكائن»"
+    }
+  ]
+}

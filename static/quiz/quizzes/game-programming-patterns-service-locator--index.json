@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/service-locator/index",
+  "title": "Intent (محدّد الخدمات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/service-locator/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط محدّد الخدمات؟",
+      "options": [
+        "نقطة وصول عامة إلى خدمة",
+        "نسخة واحدة من كل خدمة تُنشأ عند الإقلاع",
+        "طابور رسائل بين الخدمات المختلفة",
+        "مخزن مؤقت لنتائج استدعاءات الخدمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "وصول دون ربط: «وفّر نقطة وصول عامة إلى خدمة دون ربط المستخدمين بالصنف الملموس الذي ينفّذها»"
+    },
+    {
+      "id": "/book/game-programming-patterns/service-locator/index//coupling-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مشكلة الاستدعاء المباشر لنظام الصوت؟",
+      "options": [
+        "أن الصوت يُشغَّل مرتين لكل حدث",
+        "الارتباط بالصنف الملموس",
+        "أن كل موضع يحتاج نسخة خاصة من النظام",
+        "أن الصوت لا يعمل إلا على منصّة واحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ترابط لزج: «فكل موضع في اللعبة يستدعي نظام الصوت مباشرةً يشير إلى الصنف الملموس AudioSystem وإلى آلية الوصول إليه»"
+    },
+    {
+      "id": "/book/game-programming-patterns/service-locator/index//phone-book",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحلّ الذي يمثّله دليل الهاتف؟",
+      "options": [
+        "إعطاء العنوان لكل من يطلبه",
+        "تغيير الرقم عند كل انتقال",
+        "البحث بالاسم",
+        "منع الغرباء من الاتصال"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بحث بالاسم: «فمن يحتاج إلى الاتصال بنا يستطيع أن يبحث عنا بالاسم ويحصل على عنواننا الحالي»"
+    },
+    {
+      "id": "/book/game-programming-patterns/service-locator/index//service-examples",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي الأنظمة تُعدّ خدمات في اللعبة؟",
+      "options": [
+        "الأصوات والرسوميات والفيزياء فقط",
+        "أصناف الوحوش وأصناف اللاعب",
+        "ملفات المستويات وملفات الإعدادات",
+        "الذاكرة والتسجيل والعشوائية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "أنظمة منتشرة: «لن يحتاج إلى مخصّص ذاكرة أو تسجيل (logging) أو أرقام عشوائية في وقت ما»"
+    }
+  ]
+}

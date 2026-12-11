@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/spatial-partition/index",
+  "title": "Intent (التقسيم المكاني)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/spatial-partition/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط التقسيم المكاني؟",
+      "options": [
+        "بنية منظّمة حسب المواضع",
+        "توزيع الكائنات على عدّة معالجات",
+        "ضغط إحداثيات الكائنات في الذاكرة",
+        "ترتيب الكائنات بحسب أهميتها للاعب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "بنية حسب الموضع: «حدّد مواقع الكائنات بكفاءة عبر تخزينها في بنية بيانات منظّمة حسب مواضعها»"
+    },
+    {
+      "id": "/book/game-programming-patterns/spatial-partition/index//pairwise-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينمو عدد اختبارات الأزواج في الطريقة الساذجة؟",
+      "options": [
+        "مع عدد الوحدات نفسه",
+        "مع مربّع عدد الوحدات",
+        "مع لوغاريتم عدد الوحدات",
+        "بشكل ثابت لا يتغيّر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "نمو تربيعي: «يزداد مع مربّع عدد الوحدات»"
+    },
+    {
+      "id": "/book/game-programming-patterns/spatial-partition/index//frequent-question",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما السؤال الذي يجيب عنه المحرّك كثيرًا؟",
+      "options": [
+        "كم عدد الكائنات في المستوى",
+        "ما نوع الكائن الذي يرسم أولًا",
+        "الكائنات القريبة من موقع",
+        "كم إطارًا يستغرق الإطار الواحد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الكائنات القريبة: «محرّك لعبتك يحتاج غالباً إلى الإجابة عن السؤال»"
+    },
+    {
+      "id": "/book/game-programming-patterns/spatial-partition/index//beyond-physics",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أين يهمّ الموقع غير الفيزياء؟",
+      "options": [
+        "في ضغط صور الوحدات على القرص",
+        "في اختيار خط النص في الواجهة",
+        "في ترتيب الأصوات في ملف الموارد",
+        "في خفض صوت المصادر البعيدة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصوت والشبكة: «فقد يأخذ محرّك الصوت في الحسبان موقع مصادر الصوت نسبةً إلى اللاعب حتى تكون الأصوات البعيدة أخفض»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/state/index",
+  "title": "We've All Been There (الحالة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/state/index//jump-bug",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخلل في شيفرة القفز البسيطة؟",
+      "options": [
+        "أن البطلة تقفز في الهواء",
+        "أن البطلة لا تستجيب لزر القفز إطلاقًا",
+        "أن القفز يستهلك كل ذاكرة اللعبة",
+        "أن البطلة تقفز مرتين في كل إطار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "قفز في الهواء: «فإذا واصلت الضغط على B أثناء وجودها في الهواء، فإنها ستبقى معلّقة إلى الأبد»"
+    },
+    {
+      "id": "/book/game-programming-patterns/state/index//simple-fix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإصلاح البسيط للخلل؟",
+      "options": [
+        "حذف زر القفز من المدخلات",
+        "إضافة حقل منطقي للقفز",
+        "زيادة سرعة الجاذبية في المشهد",
+        "نقل القفز إلى حلقة منفصلة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "حقل تتبّع: «والإصلاح البسيط هو إضافة حقل isJumping_ من النوع المنطقي إلى Heroine يتتبّع متى تكون قفزاً»"
+    },
+    {
+      "id": "/book/game-programming-patterns/state/index//fsm-name",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما آلة الحالات المنتهية؟",
+      "options": [
+        "حلقة تحديث تعمل كل إطار",
+        "مخزن مؤقت لنسخ الحالة السابقة",
+        "نموذج بحالات منتهية",
+        "صنف يحمل نسخة واحدة فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "حالات منتهية: «وهو آلة الحالات المنتهية (finite state machine)»"
+    },
+    {
+      "id": "/book/game-programming-patterns/state/index//other-machines",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي آلتين أخريين يقدّمهما الفصل؟",
+      "options": [
+        "آلات الحالات الخطية وآلات الدفع",
+        "المآلات الهرمية وآلات الحالات الدفعية",
+        "آلات التوقيت وآلات الحالات المنتهية",
+        "آلات الحالات الهرمية والمآلات الدفعية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "آلتان إضافيتان: «آلات الحالات الهرمية (hierarchical state machines) والمآلات الدفعية (pushdown automata)»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/data-locality/index",
+  "title": "Intent (محلية البيانات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/data-locality/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط محلية البيانات؟",
+      "options": [
+        "ترتيب البيانات لذاكرة المعالج",
+        "ضغط البيانات لتقليل حجمها في الذاكرة",
+        "توزيع البيانات على عدّة أنوية",
+        "تخزين البيانات في ملفات مؤقتة على القرص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الذاكرة المؤقتة: «سرّع الوصول إلى الذاكرة عبر ترتيب البيانات للاستفادة من الذاكرة المؤقتة في المعالج»"
+    },
+    {
+      "id": "/book/game-programming-patterns/data-locality/index//what-was-omitted",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لم يُذكر في رسوم سرعة المعالجات؟",
+      "options": [
+        "أن عدد الأنوية يزداد كل عامين",
+        "أن جلب البيانات لم يسرع",
+        "أن الذاكرة العشوائية صارت أرخص",
+        "أن قانون مور توقّف تمامًا في التسعينيات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فجوة السرعة: «صحيح أننا نستطيع معالجة البيانات أسرع من أي وقت مضى، لكننا لا نستطيع الحصول عليها أسرع»"
+    },
+    {
+      "id": "/book/game-programming-patterns/data-locality/index//fetch-latency",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم قد يستغرق جلب بايت واحد من الذاكرة العشوائية؟",
+      "options": [
+        "دورة واحدة",
+        "عشر دورات",
+        "مئات الدورات",
+        "ألفا دورة على الأقل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "زمن الجلب: «قد يستغرق جلب بايت واحد من الذاكرة العشوائية مئات الدورات»"
+    },
+    {
+      "id": "/book/game-programming-patterns/data-locality/index//registers",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يجب أن يحدث قبل أن يحسب المعالج؟",
+      "options": [
+        "نسخ البيانات إلى القرص الصلب",
+        "ترتيب البيانات أبجديًّا في الكومة",
+        "تحويل البيانات إلى شيفرة بايتية",
+        "نقل البيانات إلى السجلّات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نقل إلى السجلّات: «عليه في الواقع أن يُخرج البيانات من الذاكرة الأساسية إلى السجلّات»"
+    }
+  ]
+}
