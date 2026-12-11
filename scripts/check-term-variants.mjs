@@ -175,7 +175,10 @@ function foldPronoun(key, known) {
   const last = words[words.length - 1];
   for (const pronoun of AR_PRONOUNS) {
     if (last.length - pronoun.length < 3 || !last.endsWith(pronoun)) continue;
-    const candidate = [...words.slice(0, -1), last.slice(0, -pronoun.length)].join(' ');
+    // The word left behind goes back through the same normalisation: a
+    // possessive on a plural (عناوينها) has to meet عناوين, which folds to the
+    // same key as العناوين.
+    const candidate = [...words.slice(0, -1), arabicWordKey(last.slice(0, -pronoun.length))].join(' ');
     if (known.has(candidate)) return candidate;
   }
   return key;
