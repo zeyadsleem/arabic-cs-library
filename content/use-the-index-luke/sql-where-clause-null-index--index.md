@@ -32,7 +32,7 @@ SELECT first_name, last_name
  WHERE date_of_birth IS NULL
 ```
 
-ومع ذلك، يُدرَج السجل في **concatenated index (فهرس مُدمج)** إذا كان عمود واحد على الأقل غير `NULL`:
+ومع ذلك، يُدرَج السجل في **concatenated index (فهرس مُسلسل)** إذا كان عمود واحد على الأقل غير `NULL`:
 
 ```sql
 CREATE INDEX demo_null

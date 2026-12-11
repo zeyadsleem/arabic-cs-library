@@ -242,7 +242,7 @@ SQL Server ![](https://use-the-index-luke.com/images/use-the-index-luke/sql-test
           AND  scale_data.id2=1234) ORDERED FORWARD)
 ```
 
-تشير مُسندات `WHERE` في خطة التنفيذ الأولى إلى **filter predicates (مُسندات ترشيح الفهرس)** — فهي لا تضيّق نطاق الفهرس الممسوح. وتعرض خطة التنفيذ الثانية المُسندين معاً تحت `SEEK`، وهو مصطلح SQL Server لـ**access predicates (مُسندات الوصول)**.
+تشير مُسندات `WHERE` في خطة التنفيذ الأولى إلى **filter predicates (مُسندات ترشيح)** — فهي لا تضيّق نطاق الفهرس الممسوح. وتعرض خطة التنفيذ الثانية المُسندين معاً تحت `SEEK`، وهو مصطلح SQL Server لـ**access predicates (مُسندات الوصول)**.
 
 #### Note (ملاحظة)
 

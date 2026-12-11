@@ -53,13 +53,13 @@
     },
     {
       "en": "bind parameters",
-      "ar": "معاملات الربط",
+      "ar": "وسائط الربط",
       "firstPage": "sql-where-clause-bind-parameters",
       "firstSection": "2.3"
     },
     {
       "en": "bind peeking",
-      "ar": "تطلّع إلى معاملات الربط",
+      "ar": "تطلّع إلى وسائط الربط",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
     },
@@ -107,7 +107,7 @@
     },
     {
       "en": "clustering factor",
-      "ar": "عامل التجميع",
+      "ar": "عامل العنقدة",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
@@ -432,9 +432,10 @@
     },
     {
       "en": "function-based index",
-      "ar": "فهرس قائم على دالة، FBI",
+      "ar": "فهرس قائم على الدوال",
       "firstPage": "sql-where-clause-functions-case-insensitive-search",
-      "firstSection": "2.2.1"
+      "firstSection": "2.2.1",
+      "note": "the pages use FBI as the abbreviation"
     },
     {
       "en": "function-based indexing",
