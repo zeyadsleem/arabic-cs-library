@@ -424,11 +424,5 @@
     "page": "content/ostep/security-intro--index.md",
     "term": "Aside: Usability",
     "reason": "The English source's extraction lost the \"ASIDE: USABILITY\" heading: the source line at that point begins mid-sentence at \"usability.\". The Arabic heading restores structure the source has, so it is not a wrong gloss. Recorded here rather than repaired in content-src/ostep/src, which import-ostep.mjs rewrites."
-  },
-  {
-    "course": "crafting-interpreters",
-    "page": "content/crafting-interpreters/representing-code--index.md",
-    "term": "abstract method",
-    "reason": "The source writes the phrase with a <span> element between the two words (\"abstract <span name=\\\"interpreter-pattern\\\">...method on Expr\"), so the contiguous-phrase check cannot see it. The pair is right."
   }
 ]
