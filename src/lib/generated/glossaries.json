@@ -43382,19 +43382,19 @@
         "en": "access control",
         "ar": "تحكّم بالوصول",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "additional data",
         "ar": "بيانات إضافية",
         "firstPage": "tls--index",
-        "firstSection": "6.2 Record Protocol"
+        "firstSection": "6.2"
       },
       {
         "en": "Advanced Encryption Standard, AES",
         "ar": "معيار التشفير المتقدّم",
         "firstPage": "crypto--index",
-        "firstSection": "3.2 Secret-Key Ciphers"
+        "firstSection": "3.2"
       },
       {
         "en": "adversary",
@@ -43412,17 +43412,17 @@
         "en": "anonymous mode",
         "ar": "وضع مجهول",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
-        "en": "ap",
-        "ar": "نقطة صول",
+        "en": "AP",
+        "ar": "نقطة وصول",
         "firstPage": "systems--index",
         "firstSection": "7.6.1"
       },
       {
-        "en": "aspa",
-        "ar": "تفويض مزود نظام مستقل",
+        "en": "ASPA",
+        "ar": "تفويض مزوّد النظام المستقلّ",
         "firstPage": "infra--index",
         "firstSection": "8.1.5"
       },
@@ -43442,7 +43442,7 @@
         "en": "authenticated encryption",
         "ar": "تشفير مُصادَق عليه",
         "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.4"
       },
       {
         "en": "authentication",
@@ -43454,31 +43454,25 @@
         "en": "Authentication Header, AH",
         "ar": "ترويسة المصادقة",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
-        "en": "authentication server",
+        "en": "authentication server, AS",
         "ar": "خادم مصادقة",
         "firstPage": "authentication--index",
         "firstSection": "5.3"
       },
       {
-        "en": "Authentication Server, AS",
-        "ar": "خادم مصادقة",
-        "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
-      },
-      {
         "en": "availability",
-        "ar": "توافر",
-        "firstPage": "infra--index",
-        "firstSection": "8"
+        "ar": "توافرية",
+        "firstPage": "principles--index",
+        "firstSection": "2.1"
       },
       {
         "en": "Berkeley Packet Filters",
         "ar": "مرشِّحات حزم بيركلي",
         "firstPage": "firewall--index",
-        "firstSection": "9.5 Intrusion Detection and Prevention"
+        "firstSection": "9.5"
       },
       {
         "en": "bindings",
@@ -43496,7 +43490,7 @@
         "en": "birthday problem",
         "ar": "مسألة عيد الميلاد",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "bit vectors",
@@ -43508,7 +43502,7 @@
         "en": "block ciphers",
         "ar": "شيفرات كتليّة",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "bootstrap",
@@ -43517,40 +43511,22 @@
         "firstSection": "4.1"
       },
       {
-        "en": "border gateway protocol",
-        "ar": "بروتوكول بوابة حدودية",
+        "en": "Border Gateway Protocol",
+        "ar": "بروتوكول البوابة الحدودية",
         "firstPage": "infra--index",
         "firstSection": "8.1"
       },
       {
-        "en": "Border Gateway Protocol",
-        "ar": "بروتوكول البوابة الحدودية",
-        "firstPage": "infra--index",
-        "firstSection": "8.1 BGP وأمن التوجيه {#bgp-and-routing-security}"
-      },
-      {
         "en": "brute force",
-        "ar": "بحث شامل",
-        "firstPage": "tls--index",
-        "firstSection": "6.2"
-      },
-      {
-        "en": "brute-force",
-        "ar": "بحث شامل",
-        "firstPage": "systems--index",
-        "firstSection": "7.5"
+        "ar": "القوة الغاشمة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
       },
       {
         "en": "cache poisoning",
         "ar": "تسميم الذاكرة المؤقّتة",
         "firstPage": "infra--index",
-        "firstSection": "8.2 DNS and Naming Security"
-      },
-      {
-        "en": "cdn",
-        "ar": "شبكات توزيع",
-        "firstPage": "infra--index",
-        "firstSection": "8.2.3"
+        "firstSection": "8.2"
       },
       {
         "en": "certificate",
@@ -43562,25 +43538,25 @@
         "en": "certificate authorities, CAs",
         "ar": "سلطات الشهادات",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "certificate authority, CA",
         "ar": "سلطة الشهادات",
         "firstPage": "key-distro--index",
-        "firstSection": "4.1 Predistribution of Public Keys"
+        "firstSection": "4.1"
       },
       {
         "en": "certificate revocation list, CRL",
         "ar": "قائمة إبطال الشهادات",
         "firstPage": "key-distro--index",
-        "firstSection": "4.1.3 Certificate Revocation"
+        "firstSection": "4.1.3"
       },
       {
         "en": "Certificate Revocation Lists, CRLs",
         "ar": "قوائم إبطال الشهادات",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "certificates",
@@ -43589,16 +43565,22 @@
         "firstSection": "7.1"
       },
       {
+        "en": "certification authority",
+        "ar": "سلطة اعتماد الشهادات",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.1"
+      },
+      {
         "en": "chains of trust",
         "ar": "سلاسل ثقة",
         "firstPage": "key-distro--index",
-        "firstSection": "4.1.1 Certificate Authorities"
+        "firstSection": "4.1.1"
       },
       {
         "en": "challenge-response",
         "ar": "تحدٍّ واستجابة",
         "firstPage": "authentication--index",
-        "firstSection": "5.1 Freshness and Timeliness Techniques"
+        "firstSection": "5.1"
       },
       {
         "en": "checksum",
@@ -43616,13 +43598,13 @@
         "en": "chosen plaintext attack",
         "ar": "هجوم بالنصّ الصريح المختار",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "cipher block chaining, CBC",
         "ar": "سلسلة كتل الشيفرة",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "cipher suite",
@@ -43640,7 +43622,7 @@
         "en": "ciphertext only attack",
         "ar": "هجوم بالنصّ المشفَّر وحده",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "cleartext content",
@@ -43658,13 +43640,13 @@
         "en": "client hello",
         "ar": "مرحبًا من العميل",
         "firstPage": "tls--index",
-        "firstSection": "6.1 Handshake Protocol"
+        "firstSection": "6.1"
       },
       {
         "en": "collective action problem",
         "ar": "مشكلة العمل الجماعي",
         "firstPage": "infra--index",
-        "firstSection": "8.1.4 Path Validation"
+        "firstSection": "8.1.4"
       },
       {
         "en": "collisions",
@@ -43688,19 +43670,19 @@
         "en": "Content Distribution Network, CDN",
         "ar": "شبكة توزيع المحتوى",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.3"
       },
       {
         "en": "content distribution networks, CDNs",
         "ar": "شبكات توزيع المحتوى",
         "firstPage": "infra--index",
-        "firstSection": ""
+        "firstSection": "8.3"
       },
       {
-        "en": "counter mode",
+        "en": "counter mode, CTR",
         "ar": "وضع العدّاد",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "crls",
@@ -43730,7 +43712,7 @@
         "en": "cryptographic hash function",
         "ar": "دالة تجزئة تشفيرية",
         "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.4"
       },
       {
         "en": "cryptographic hashes",
@@ -43740,21 +43722,15 @@
       },
       {
         "en": "cryptography",
-        "ar": "تشفير",
+        "ar": "علم التشفير",
         "firstPage": "crypto--index",
         "firstSection": "3.1"
-      },
-      {
-        "en": "ctr",
-        "ar": "ضع عداد",
-        "firstPage": "systems--index",
-        "firstSection": "7.6.1"
       },
       {
         "en": "Customer Edge, CE",
         "ar": "موجّه حافة العميل",
         "firstPage": "systems--index",
-        "firstSection": "7.4.1 Software-Defined WANs"
+        "firstSection": "7.4.1"
       },
       {
         "en": "customer-to-provider",
@@ -43766,7 +43742,7 @@
         "en": "Data Encryption Standard, DES",
         "ar": "معيار تشفير البيانات",
         "firstPage": "crypto--index",
-        "firstSection": "3.2 Secret-Key Ciphers"
+        "firstSection": "3.2"
       },
       {
         "en": "datagram delivery",
@@ -43778,19 +43754,19 @@
         "en": "decryption",
         "ar": "فكّ التشفير",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "deep packet inspection, DPI",
         "ar": "فحص عميق للحزم",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       },
       {
         "en": "default closed",
         "ar": "مغلق افتراضيًّا",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       },
       {
         "en": "defense in depth",
@@ -43802,37 +43778,31 @@
         "en": "demilitarized zone, DMZ",
         "ar": "منطقة منزوعة السلاح",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       },
       {
         "en": "denial-of-service, DoS",
         "ar": "حجب الخدمة",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
-      },
-      {
-        "en": "diffie-hellman key exchange",
-        "ar": "تبادل مفاتيح بين ديفي هيلمان",
-        "firstPage": "key-distro--index",
-        "firstSection": "4.3"
+        "firstSection": "2.1"
       },
       {
         "en": "Diffie-Hellman key exchange",
         "ar": "تبادل المفاتيح بين ديفي وهيلمان",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
         "en": "digital signature",
         "ar": "توقيع رقمي",
         "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.4"
       },
       {
         "en": "discoverable credentials",
         "ar": "بيانات اعتماد قابلة للاكتشاف",
         "firstPage": "systems--index",
-        "firstSection": "7.5 Web Authentication and Passkeys"
+        "firstSection": "7.5"
       },
       {
         "en": "discrete logarithm problem",
@@ -43844,7 +43814,7 @@
         "en": "Distributed DoS, DDoS",
         "ar": "حجب خدمة موزّع",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.3"
       },
       {
         "en": "distributed firewalls",
@@ -43853,34 +43823,22 @@
         "firstSection": ""
       },
       {
-        "en": "dns",
-        "ar": "نظام أسماء نطاقات",
-        "firstPage": "infra--index",
-        "firstSection": "8"
-      },
-      {
-        "en": "DNS",
-        "ar": "أسماء نطاقات",
-        "firstPage": "foreword--index",
-        "firstSection": ""
-      },
-      {
         "en": "domain name system, DNS",
         "ar": "نظام أسماء النطاقات",
         "firstPage": "infra--index",
-        "firstSection": ""
+        "firstSection": "8"
       },
       {
         "en": "domain-validated certificates",
         "ar": "شهادات موثّقة بنطاق",
         "firstPage": "tls--index",
-        "firstSection": "6.5 A Systems View of TLS"
+        "firstSection": "6.5"
       },
       {
         "en": "downgrade",
         "ar": "هجوم التخفيض",
         "firstPage": "tls--index",
-        "firstSection": "6.1 Handshake Protocol"
+        "firstSection": "6.1"
       },
       {
         "en": "downstream",
@@ -43898,7 +43856,7 @@
         "en": "electronic codebook, ECB mode",
         "ar": "وضع الكتاب الإلكتروني",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "elliptic curve",
@@ -43910,7 +43868,7 @@
         "en": "elliptic curve cryptography",
         "ar": "تشفير بالمنحنيات البيضاوية",
         "firstPage": "crypto--index",
-        "firstSection": "3.3 Public-Key Ciphers"
+        "firstSection": "3.3"
       },
       {
         "en": "elliptic curves",
@@ -43922,7 +43880,7 @@
         "en": "encryption",
         "ar": "تشفير",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "end-system security",
@@ -43952,37 +43910,31 @@
         "en": "ephemeral Diffie-Hellman",
         "ar": "ديفي وهيلمان المؤقّت",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
         "en": "Extensible Authentication Protocol, EAP",
         "ar": "بروتوكول المصادقة القابل للتوسّع",
         "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+        "firstSection": "7.6.1"
       },
       {
         "en": "extract and expand",
         "ar": "استخلاص وتوسيع",
         "firstPage": "tls--index",
-        "firstSection": "6.2 Record Protocol"
+        "firstSection": "6.2"
       },
       {
         "en": "fast path",
         "ar": "مسار سريع",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
-      },
-      {
-        "en": "finite field diffie-hellman",
-        "ar": "ديفي-هيلمان ي حقول منتهية",
-        "firstPage": "tls--index",
-        "firstSection": "6.1"
+        "firstSection": "8.3"
       },
       {
         "en": "Finite Field Diffie-Hellman",
         "ar": "ديفي وهيلمان في الحقول المنتهية",
         "firstPage": "tls--index",
-        "firstSection": "6.1 Handshake Protocol"
+        "firstSection": "6.1"
       },
       {
         "en": "firewalls",
@@ -43994,7 +43946,7 @@
         "en": "fixed Diffie-Hellman",
         "ar": "ديفي وهيلمان الثابت",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
         "en": "flash crowd",
@@ -44006,13 +43958,13 @@
         "en": "forged-origin prefix hijacks",
         "ar": "اختطافات بادئات المصدر المزوَّر",
         "firstPage": "infra--index",
-        "firstSection": "8.1.5 AS Provider Authorization"
+        "firstSection": "8.1.5"
       },
       {
         "en": "forward secrecy",
         "ar": "سرية أمامية",
-        "firstPage": "tls--index",
-        "firstSection": "6.3"
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3"
       },
       {
         "en": "freshness",
@@ -44030,7 +43982,7 @@
         "en": "host-based authentication",
         "ar": "مصادقة مستنِدة إلى المضيف",
         "firstPage": "systems--index",
-        "firstSection": "7.2 Secure Shell"
+        "firstSection": "7.2"
       },
       {
         "en": "hub and spoke",
@@ -44042,13 +43994,7 @@
         "en": "identity",
         "ar": "هوية",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
-      },
-      {
-        "en": "ids",
-        "ar": "كشف تسلل",
-        "firstPage": "firewall--index",
-        "firstSection": "9.5"
+        "firstSection": "2.1"
       },
       {
         "en": "infrastructure",
@@ -44060,7 +44006,7 @@
         "en": "initialization vector, IV",
         "ar": "متجه التهيئة",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "initialization vectors",
@@ -44084,19 +44030,19 @@
         "en": "Internet exchange points, IXPs",
         "ar": "نقاط تبادل الإنترنت",
         "firstPage": "infra--index",
-        "firstSection": "8.1.1 Authentication and Integrity"
+        "firstSection": "8.1.1"
       },
       {
         "en": "Internet Key Exchange, IKE",
         "ar": "تبادل مفاتيح الإنترنت",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
         "en": "Internet Routing Registries, IRRs",
         "ar": "سجلّات توجيه الإنترنت",
         "firstPage": "infra--index",
-        "firstSection": "8.1.2 Correctness of Routing Information"
+        "firstSection": "8.1.2"
       },
       {
         "en": "Internet security",
@@ -44108,17 +44054,11 @@
         "en": "intrusion detection systems, IDS",
         "ar": "نظام كشف التسلّل",
         "firstPage": "firewall--index",
-        "firstSection": "9.5 Intrusion Detection and Prevention"
+        "firstSection": "9.5"
       },
       {
         "en": "intrusion prevention systems, IPS",
         "ar": "نظام منع التسلّل",
-        "firstPage": "firewall--index",
-        "firstSection": "9.5 Intrusion Detection and Prevention"
-      },
-      {
-        "en": "ips",
-        "ar": "منع تسلل",
         "firstPage": "firewall--index",
         "firstSection": "9.5"
       },
@@ -44126,19 +44066,19 @@
         "en": "isolation",
         "ar": "عزل",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "iteration",
         "ar": "تكرار",
         "firstPage": "principles--index",
-        "firstSection": "2.3.6 Design for Iteration"
+        "firstSection": "2.3.6"
       },
       {
         "en": "Kerberos",
         "ar": "كيربيروس",
         "firstPage": "key-distro--index",
-        "firstSection": "4.2 Distribution of Secret Keys"
+        "firstSection": "4.2"
       },
       {
         "en": "kernel",
@@ -44153,16 +44093,10 @@
         "firstSection": "3.1"
       },
       {
-        "en": "key distribution center",
-        "ar": "مركز توزيع مفاتيح",
-        "firstPage": "authentication--index",
-        "firstSection": "5.3"
-      },
-      {
-        "en": "Key Distribution Center, KDC",
+        "en": "key distribution center, KDC",
         "ar": "مركز توزيع المفاتيح",
         "firstPage": "key-distro--index",
-        "firstSection": "4.2 Distribution of Secret Keys"
+        "firstSection": "4.2"
       },
       {
         "en": "keyed-hash message authentication codes",
@@ -44180,7 +44114,7 @@
         "en": "known plaintext attack",
         "ar": "هجوم بالنصّ الصريح المعروف",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "latency",
@@ -44192,7 +44126,7 @@
         "en": "lateral movement",
         "ar": "حركة جانبية",
         "firstPage": "firewall--index",
-        "firstSection": "9.3 Distributed Firewalls"
+        "firstSection": "9.3"
       },
       {
         "en": "least common mechanism",
@@ -44216,7 +44150,7 @@
         "en": "longest-prefix match",
         "ar": "أطول مطابقة للبادئة",
         "firstPage": "infra--index",
-        "firstSection": "8.1.2 Correctness of Routing Information"
+        "firstSection": "8.1.2"
       },
       {
         "en": "malware",
@@ -44228,37 +44162,31 @@
         "en": "man-in-the-middle attack",
         "ar": "هجوم الوسيط",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
         "en": "master key",
         "ar": "مفتاح رئيسي",
         "firstPage": "authentication--index",
-        "firstSection": "5.3 Secret-Key Authentication Protocols"
+        "firstSection": "5.3"
       },
       {
         "en": "meet-in-the-middle attack",
         "ar": "هجوم اللقاء في المنتصف",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
-      },
-      {
-        "en": "message authentication code",
-        "ar": "رمز مصادقة الرسالة",
-        "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.1"
       },
       {
         "en": "Message Authentication Code, MAC",
-        "ar": "رمز مصادقة الرسائل",
-        "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+        "ar": "رمز مصادقة الرسالة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
       },
       {
         "en": "message digest",
         "ar": "بصمة الرسالة",
         "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.4"
       },
       {
         "en": "microsegmentation",
@@ -44268,7 +44196,7 @@
       },
       {
         "en": "middleboxes",
-        "ar": "سطاءات",
+        "ar": "وسطاءات",
         "firstPage": "tls--index",
         "firstSection": "6.4"
       },
@@ -44276,25 +44204,25 @@
         "en": "minimize secrets",
         "ar": "تقليل الأسرار",
         "firstPage": "principles--index",
-        "firstSection": "2.3.3 Open Design"
+        "firstSection": "2.3.3"
       },
       {
         "en": "Mobile Core",
         "ar": "نواة متنقّلة",
         "firstPage": "systems--index",
-        "firstSection": "7.6.2 Mobile Cellular Network"
+        "firstSection": "7.6.2"
       },
       {
         "en": "Mobile Network Operator, MNO",
         "ar": "مشغّل شبكة الهاتف المتنقّل",
         "firstPage": "systems--index",
-        "firstSection": "7.6.2 Mobile Cellular Network"
+        "firstSection": "7.6.2"
       },
       {
         "en": "modes of operation",
         "ar": "أنماط تشغيل",
         "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
+        "firstSection": "3.1.1"
       },
       {
         "en": "multi-factor authentication",
@@ -44310,21 +44238,15 @@
       },
       {
         "en": "name space",
-        "ar": "ضاء أسماء",
+        "ar": "فضاء أسماء",
         "firstPage": "key-distro--index",
         "firstSection": "4.1"
-      },
-      {
-        "en": "nat",
-        "ar": "ترجمة عناوين شبكة",
-        "firstPage": "systems--index",
-        "firstSection": "7.4.2"
       },
       {
         "en": "Network Address Translation, NAT",
         "ar": "ترجمة عناوين الشبكة",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       },
       {
         "en": "network protocols",
@@ -44345,16 +44267,16 @@
         "firstSection": "9.3"
       },
       {
-        "en": "nist",
-        "ar": "معهد طني للمعايير تقنية",
+        "en": "NIST",
+        "ar": "معهد وطني للمعايير والتقنية",
         "firstPage": "infra--index",
         "firstSection": "8.1.3"
       },
       {
         "en": "nonce",
-        "ar": "قيمة غيرية",
-        "firstPage": "tls--index",
-        "firstSection": "6.1"
+        "ar": "قيمة عشوائية وحيدة",
+        "firstPage": "authentication--index",
+        "firstSection": "5.1"
       },
       {
         "en": "nonrepudiation",
@@ -44405,34 +44327,16 @@
         "firstSection": "7.6.1"
       },
       {
-        "en": "Pairwise Master Key",
-        "ar": "مفتاح رئيس مزدوج مشترك",
-        "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
-      },
-      {
         "en": "pairwise transient key",
         "ar": "مفتاح عابر مزدوج",
         "firstPage": "systems--index",
         "firstSection": "7.6.1"
       },
       {
-        "en": "Pairwise Transient Key",
-        "ar": "مفتاح عابر مزدوج",
-        "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
-      },
-      {
         "en": "passkeys",
         "ar": "مفاتيح مرور",
-        "firstPage": "tls--index",
-        "firstSection": "6"
-      },
-      {
-        "en": "Passkeys",
-        "ar": "مفاتيح مرور",
-        "firstPage": "foreword--index",
-        "firstSection": ""
+        "firstPage": "systems--index",
+        "firstSection": "7.5"
       },
       {
         "en": "patching",
@@ -44474,31 +44378,31 @@
         "en": "perimeter security",
         "ar": "أمن المحيط",
         "firstPage": "firewall--index",
-        "firstSection": "9.4 Zero Trust Security"
+        "firstSection": "9.4"
       },
       {
         "en": "phishing attacks",
         "ar": "هجمات التصيّد",
         "firstPage": "systems--index",
-        "firstSection": "7.5 Web Authentication and Passkeys"
+        "firstSection": "7.5"
       },
       {
         "en": "plaintext",
         "ar": "نصّ صريح",
         "firstPage": "crypto--index",
-        "firstSection": "3.1 Principles of Ciphers"
+        "firstSection": "3.1"
       },
       {
         "en": "port forwarding",
         "ar": "إعادة توجيه المنافذ",
         "firstPage": "systems--index",
-        "firstSection": "7.2 Secure Shell"
+        "firstSection": "7.2"
       },
       {
         "en": "Pre-Shared Key, PSK",
         "ar": "مفتاح مشترك مسبقًا",
         "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+        "firstSection": "7.6.1"
       },
       {
         "en": "pre-shared public keys",
@@ -44516,19 +44420,19 @@
         "en": "prefixes",
         "ar": "بادئات",
         "firstPage": "infra--index",
-        "firstSection": "8.1 BGP وأمن التوجيه {#bgp-and-routing-security}"
+        "firstSection": "8.1"
       },
       {
         "en": "Pretty Good Privacy, PGP",
         "ar": "خصوصية جيّدة جدًّا",
         "firstPage": "systems--index",
-        "firstSection": "7.1 Pretty Good Privacy"
+        "firstSection": "7.1"
       },
       {
         "en": "primitive root",
         "ar": "جذر أوّلي",
         "firstPage": "key-distro--index",
-        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+        "firstSection": "4.3"
       },
       {
         "en": "principals",
@@ -44540,7 +44444,7 @@
         "en": "private key",
         "ar": "مفتاح خاصّ",
         "firstPage": "crypto--index",
-        "firstSection": "3.3 Public-Key Ciphers"
+        "firstSection": "3.3"
       },
       {
         "en": "protocol",
@@ -44558,7 +44462,7 @@
         "en": "Provider Edge, PE",
         "ar": "موجّه حافة المزوّد",
         "firstPage": "systems--index",
-        "firstSection": "7.4.1 Software-Defined WANs"
+        "firstSection": "7.4.1"
       },
       {
         "en": "proxy",
@@ -44576,7 +44480,7 @@
         "en": "public key certificate",
         "ar": "شهادة مفتاح عام",
         "firstPage": "key-distro--index",
-        "firstSection": "4.1 Predistribution of Public Keys"
+        "firstSection": "4.1"
       },
       {
         "en": "public key infrastructure, PKI",
@@ -44600,7 +44504,7 @@
         "en": "Radio Access Network, RAN",
         "ar": "شبكة الوصول الراديوي",
         "firstPage": "systems--index",
-        "firstSection": "7.6.2 Mobile Cellular Network"
+        "firstSection": "7.6.2"
       },
       {
         "en": "record protocol",
@@ -44618,13 +44522,13 @@
         "en": "Regional Internet Registries, RIRs",
         "ar": "سجلّات الإنترنت الإقليمية",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "replay attack",
         "ar": "هجوم إعادة الإرسال",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "replay attacks",
@@ -44636,13 +44540,13 @@
         "en": "replay prevention",
         "ar": "وقاية من إعادة الإرسال",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "Resource Public Key Infrastructure",
         "ar": "بنية تحتية للمفاتيح العامة للموارد",
         "firstPage": "infra--index",
-        "firstSection": "8.1.2 Correctness of Routing Information"
+        "firstSection": "8.1.2"
       },
       {
         "en": "rir",
@@ -44660,19 +44564,19 @@
         "en": "route leaks",
         "ar": "تسرّبات المسارات",
         "firstPage": "infra--index",
-        "firstSection": "8.1.4 Path Validation"
+        "firstSection": "8.1.4"
       },
       {
         "en": "Route Origin Authorization, ROA",
         "ar": "تفويض أصل المسار",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "Route Origin Validation, ROV",
         "ar": "تحقّق من أصل المسار",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "router",
@@ -44688,15 +44592,9 @@
       },
       {
         "en": "routing security",
-        "ar": "أمن توجيه",
-        "firstPage": "infra--index",
-        "firstSection": "8.3"
-      },
-      {
-        "en": "Routing Security",
         "ar": "أمن التوجيه",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.1"
       },
       {
         "en": "secret passphrase",
@@ -44714,19 +44612,19 @@
         "en": "Secure Hash Algorithm, SHA",
         "ar": "خوارزمية التجزئة الآمنة",
         "firstPage": "crypto--index",
-        "firstSection": "3.4 Message Authentication"
+        "firstSection": "3.4"
       },
       {
         "en": "Secure Shell, SSH",
         "ar": "بروتوكول الصدفة الآمنة",
         "firstPage": "systems--index",
-        "firstSection": "7.2 Secure Shell"
+        "firstSection": "7.2"
       },
       {
         "en": "Secure Socket Layer, SSL",
         "ar": "طبقة المقابس الآمنة",
         "firstPage": "key-distro--index",
-        "firstSection": "4.1.1 Certificate Authorities"
+        "firstSection": "4.1.1"
       },
       {
         "en": "security appliances",
@@ -44738,19 +44636,19 @@
         "en": "security association, SA",
         "ar": "جمعية الأمن",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
         "en": "Security Development Lifecycle, SDL",
         "ar": "دورة حياة التطوير الأمني",
         "firstPage": "principles--index",
-        "firstSection": "2.4 Best Practices"
+        "firstSection": "2.4"
       },
       {
         "en": "security parameters index, SPI",
         "ar": "فهرس معاملات الأمن",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
         "en": "security properties",
@@ -44762,7 +44660,7 @@
         "en": "server hello",
         "ar": "مرحبًا من الخادم",
         "firstPage": "tls--index",
-        "firstSection": "6.1 Handshake Protocol"
+        "firstSection": "6.1"
       },
       {
         "en": "session key",
@@ -44786,7 +44684,7 @@
         "en": "session ticket",
         "ar": "تذكرة جلسة",
         "firstPage": "tls--index",
-        "firstSection": "6.3 Session Resumption and Zero RTT Operation"
+        "firstSection": "6.3"
       },
       {
         "en": "shared secret",
@@ -44796,15 +44694,15 @@
       },
       {
         "en": "Site-to-Site VPNs",
-        "ar": "من موقع إلى موقع",
+        "ar": "شبكات VPN من موقع إلى موقع",
         "firstPage": "systems--index",
-        "firstSection": "7.4 Virtual Private Networks"
+        "firstSection": "7.4"
       },
       {
         "en": "slow path",
         "ar": "مسار بطيء",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.3"
       },
       {
         "en": "software-defined networks",
@@ -44816,11 +44714,11 @@
         "en": "Subscriber Identity Module, SIM",
         "ar": "وحدة هوية المشترك",
         "firstPage": "systems--index",
-        "firstSection": "7.6.2 Mobile Cellular Network"
+        "firstSection": "7.6.2"
       },
       {
         "en": "subsystems",
-        "ar": "أنظمة رعية",
+        "ar": "أنظمة فرعية",
         "firstPage": "systems--index",
         "firstSection": "7"
       },
@@ -44840,13 +44738,13 @@
         "en": "SYN cookie",
         "ar": "كعكة SYN",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.3"
       },
       {
         "en": "SYN Flood",
         "ar": "فيضان SYN",
         "firstPage": "infra--index",
-        "firstSection": "8.3 DoS Mitigation"
+        "firstSection": "8.3"
       },
       {
         "en": "systems approach",
@@ -44858,7 +44756,7 @@
         "en": "Temporal Key",
         "ar": "مفتاح زمني",
         "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+        "firstSection": "7.6.1"
       },
       {
         "en": "threats",
@@ -44876,25 +44774,19 @@
         "en": "ticket",
         "ar": "تذكرة",
         "firstPage": "authentication--index",
-        "firstSection": "5.3.1 Kerberos"
+        "firstSection": "5.3.1"
       },
       {
-        "en": "ticket granting server",
-        "ar": "خادم منح تذاكر",
-        "firstPage": "authentication--index",
-        "firstSection": "5.3"
-      },
-      {
-        "en": "Ticket Granting Server, TGS",
+        "en": "ticket granting server, TGS",
         "ar": "خادم منح التذاكر",
         "firstPage": "authentication--index",
-        "firstSection": "5.3.1 Kerberos"
+        "firstSection": "5.3.1"
       },
       {
         "en": "time to live, TTL",
         "ar": "مدة البقاء",
         "firstPage": "infra--index",
-        "firstSection": "8.2 DNS and Naming Security"
+        "firstSection": "8.2"
       },
       {
         "en": "timestamp",
@@ -44903,16 +44795,10 @@
         "firstSection": "5.1"
       },
       {
-        "en": "TLS",
-        "ar": "أمن طبقة النقل",
-        "firstPage": "infra--index",
-        "firstSection": "8.1"
-      },
-      {
         "en": "traffic confidentiality",
         "ar": "سرّية الحركة",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "Transport Layer Security, TLS",
@@ -44924,25 +44810,25 @@
         "en": "transport mode",
         "ar": "وضع النقل",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
         "en": "trust anchors",
         "ar": "مراسي الثقة",
         "firstPage": "infra--index",
-        "firstSection": "8.1.3 Route Origin Validation"
+        "firstSection": "8.1.3"
       },
       {
         "en": "Trusted Computing Base, TCB",
         "ar": "قاعدة الحوسبة الموثوقة",
         "firstPage": "principles--index",
-        "firstSection": "2.1 Security Requirements"
+        "firstSection": "2.1"
       },
       {
         "en": "tunnel mode",
         "ar": "وضع النفق",
         "firstPage": "systems--index",
-        "firstSection": "7.3 IP Security"
+        "firstSection": "7.3"
       },
       {
         "en": "two-factor authentication",
@@ -44960,7 +44846,7 @@
         "en": "valley-free",
         "ar": "خالٍ من الوديان",
         "firstPage": "infra--index",
-        "firstSection": "8.1.5 AS Provider Authorization"
+        "firstSection": "8.1.5"
       },
       {
         "en": "vm",
@@ -44969,16 +44855,10 @@
         "firstSection": "7.2"
       },
       {
-        "en": "vpn",
-        "ar": "شبكة خاصة افتراضية",
-        "firstPage": "systems--index",
-        "firstSection": "7.2"
-      },
-      {
         "en": "VPN",
         "ar": "شبكة خاصة افتراضية",
         "firstPage": "systems--index",
-        "firstSection": "7.1"
+        "firstSection": "7.4"
       },
       {
         "en": "vulnerabilities",
@@ -44990,25 +44870,19 @@
         "en": "Web Application Firewall",
         "ar": "جدار حماية تطبيقات الويب",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       },
       {
         "en": "web of trust",
         "ar": "شبكة الثقة",
         "firstPage": "systems--index",
-        "firstSection": "7.1 Pretty Good Privacy"
-      },
-      {
-        "en": "webauthn",
-        "ar": "مصادقة يب",
-        "firstPage": "systems--index",
-        "firstSection": "7.5"
+        "firstSection": "7.1"
       },
       {
         "en": "WebAuthn",
         "ar": "مصادقة الويب",
         "firstPage": "systems--index",
-        "firstSection": "7.5 Web Authentication and Passkeys"
+        "firstSection": "7.5"
       },
       {
         "en": "wildcards",
@@ -45020,7 +44894,7 @@
         "en": "Wired Equivalent Privacy, WEP",
         "ar": "خصوصية مكافئة للسلك",
         "firstPage": "systems--index",
-        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+        "firstSection": "7.6.1"
       },
       {
         "en": "world wide web",
@@ -45044,19 +44918,19 @@
         "en": "zero trust security",
         "ar": "أمن الثقة الصفرية",
         "firstPage": "firewall--index",
-        "firstSection": "9.4 Zero Trust Security"
+        "firstSection": "9.4"
       },
       {
         "en": "zones",
         "ar": "مناطق",
         "firstPage": "principles--index",
-        "firstSection": "2.3.2 Principle of Least Privilege"
+        "firstSection": "2.3.2"
       },
       {
         "en": "zones of trust",
         "ar": "مناطق ثقة",
         "firstPage": "firewall--index",
-        "firstSection": "9.1 Basic Principles of Firewalls"
+        "firstSection": "9.1"
       }
     ]
   },
