@@ -1,5 +1,5 @@
 ---
-title: "اختبار بقية دوال المستودع"
+title: "Testing remaining repository methods (اختبار بقية دوال المستودع)"
 ---
 
 ## The edit (التعديل)

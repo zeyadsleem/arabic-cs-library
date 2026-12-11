@@ -1,5 +1,5 @@
 ---
-title: "المعالجات (Handlers)"
+title: "Handlers and routes (المعالجات (Handlers))"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=4094s"
 ---

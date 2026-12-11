@@ -1,5 +1,5 @@
 ---
-title: "نسخ المشروع الأساسي (Boilerplate)"
+title: "Cloning the boilerplate (نسخ المشروع الأساسي (Boilerplate))"
 ---
 
 ## Why start from a ready-made project? (لماذا نبدأ من مشروع جاهز؟)

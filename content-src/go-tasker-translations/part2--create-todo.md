@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مهمة: من الخدمة إلى الاستعلام"
+title: "Create todo method (إنشاء مهمة: من الخدمة إلى الاستعلام)"
 ---
 
 ## The function signature (توقيع الدالة)

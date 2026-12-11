@@ -1,5 +1,5 @@
 ---
-title: "كائنات النقل والتحقّق (DTOs)"
+title: "DTO and validation (كائنات النقل والتحقّق (DTOs))"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=3230s"
 ---

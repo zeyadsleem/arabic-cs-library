@@ -1,5 +1,5 @@
 ---
-title: "نمط المستودع: الطبقات والمسؤوليات"
+title: "Repository pattern setup (نمط المستودع: الطبقات والمسؤوليات)"
 ---
 
 ## The shape of every new repository (شكل كل مستودع جديد)

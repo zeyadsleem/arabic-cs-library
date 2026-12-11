@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على الجزء الثاني"
+title: "Project overview (نظرة عامة على الجزء الثاني)"
 ---
 
 ## Where do we start? (من أين نبدأ؟)

@@ -1,5 +1,5 @@
 ---
-title: "المراقبة والبريد الإلكتروني"
+title: "Observability and email (المراقبة والبريد الإلكتروني)"
 ---
 
 ## Two services that do not run without an account (خدمتان لا تعملان بلا حساب)

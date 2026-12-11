@@ -1,5 +1,5 @@
 ---
-title: "تشغيل الواجهة الأمامية"
+title: "Frontend server launch (تشغيل الواجهة الأمامية)"
 ---
 
 ## One run for several servers (تشغيل واحد لعدّة خوادم)

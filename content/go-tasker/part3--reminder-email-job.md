@@ -1,5 +1,5 @@
 ---
-title: "مهمة بريد التذكير"
+title: "Reminder email job (مهمة بريد التذكير)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1980s"
 ---

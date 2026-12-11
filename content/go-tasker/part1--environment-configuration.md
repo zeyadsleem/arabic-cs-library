@@ -1,5 +1,5 @@
 ---
-title: "إعداد متغيّرات البيئة"
+title: "Environment configuration (إعداد متغيّرات البيئة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=643s"
 ---

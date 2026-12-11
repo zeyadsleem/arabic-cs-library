@@ -1,5 +1,5 @@
 ---
-title: "التعديل والحذف"
+title: "Update and delete (التعديل والحذف)"
 ---
 
 ## Partial update (التعديل الجزئي)

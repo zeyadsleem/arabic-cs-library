@@ -1,5 +1,5 @@
 ---
-title: "قوالب البريد بـ React Email"
+title: "Email templates with React Email (قوالب البريد بـ React Email)"
 ---
 
 ## The template as a component (القالب كمكوّن)

@@ -1,5 +1,5 @@
 ---
-title: "بناء النماذج (Models)"
+title: "Data model creation (بناء النماذج (Models))"
 ---
 
 ## What the model is here (ما هو النموذج هنا؟)

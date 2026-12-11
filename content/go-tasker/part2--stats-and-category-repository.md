@@ -1,5 +1,5 @@
 ---
-title: "الإحصاءات ومستودع التصنيفات"
+title: "Stats and category repository (الإحصاءات ومستودع التصنيفات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=2622s"
 ---
