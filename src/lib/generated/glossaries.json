@@ -7658,7 +7658,7 @@
       },
       {
         "en": "bound methods",
-        "ar": "دوال مربوطة",
+        "ar": "طرق مربوطة",
         "firstPage": "classes--index",
         "firstSection": "Classes"
       },
@@ -7927,12 +7927,6 @@
         "firstSection": "Welcome"
       },
       {
-        "en": "concurrent garbage collector",
-        "ar": "جامع القمامة متزامن",
-        "firstPage": "garbage-collection--index",
-        "firstSection": "Garbage Collection"
-      },
-      {
         "en": "constant folding",
         "ar": "طيّ ثوابت",
         "firstPage": "a-map-of-the-territory--index",
@@ -8132,7 +8126,7 @@
       },
       {
         "en": "diamond operator",
-        "ar": "عامل ماس",
+        "ar": "مشغّل الماس",
         "firstPage": "introduction--index",
         "firstSection": "Introduction"
       },
@@ -8420,7 +8414,7 @@
       },
       {
         "en": "forward declarations",
-        "ar": "تصاريح أمامية",
+        "ar": "تصريحات أمامية",
         "firstPage": "statements-and-state--index",
         "firstSection": "Statements and State"
       },
@@ -8727,12 +8721,6 @@
         "note": "The noun form used on the pages (10 uses). The adjective agrees with its noun, as in التعبيرات الوسطية; infix notation is الترميز الوسطي."
       },
       {
-        "en": "infix notation",
-        "ar": "الترميز الوسطي",
-        "firstPage": "the-lox-language--index",
-        "firstSection": "The Lox Language"
-      },
-      {
         "en": "infix subtraction",
         "ar": "طرح ثنائيّ",
         "firstPage": "scanning--index",
@@ -8776,7 +8764,7 @@
       },
       {
         "en": "instance method",
-        "ar": "دالة نسخة",
+        "ar": "طريقة النسخة",
         "firstPage": "functions--index",
         "firstSection": "Functions"
       },
@@ -9366,7 +9354,7 @@
       },
       {
         "en": "parent pointer tree",
-        "ar": "شجرة بمؤشّرات والدين",
+        "ar": "شجرة بمؤشّرات الوالدين",
         "firstPage": "statements-and-state--index",
         "firstSection": "Statements and State"
       },
@@ -9522,7 +9510,7 @@
       },
       {
         "en": "precise GC",
-        "ar": "جامع نفايات دقيق",
+        "ar": "جامع القمامة دقيق",
         "firstPage": "garbage-collection--index",
         "firstSection": "Garbage Collection"
       },
@@ -10362,13 +10350,13 @@
       },
       {
         "en": "tracing garbage collection",
-        "ar": "جامع نفايات تتبّعي",
+        "ar": "جمع النفايات بالتتبّع",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
       {
         "en": "tracing garbage collector",
-        "ar": "جامع القمامة التتبّعي",
+        "ar": "جامع النفايات المتتبّع",
         "firstPage": "garbage-collection--index",
         "firstSection": "Garbage Collection"
       },
@@ -10410,13 +10398,13 @@
       },
       {
         "en": "tricolor abstraction",
-        "ar": "تجريد ألوان ثلاثة",
+        "ar": "تجريد الألوان الثلاثة",
         "firstPage": "garbage-collection--index",
         "firstSection": "Garbage Collection"
       },
       {
         "en": "tricolor invariant",
-        "ar": "ثبات ألوان ثلاثة",
+        "ar": "ثبات الألوان الثلاثة",
         "firstPage": "garbage-collection--index",
         "firstSection": "Garbage Collection"
       },
