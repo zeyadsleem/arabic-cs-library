@@ -1,11 +1,11 @@
 {
  "course": "dive-into-systems",
  "source": "content/dive-into-systems",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "terms": [
   {
    "en": "access",
-   "ar": "الوصول",
+   "ar": "وصول",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "11. التخزين وهرم الذاكرة"
   },
@@ -125,7 +125,7 @@
   },
   {
    "en": "block",
-   "ar": "الكتلة",
+   "ar": "كتلة",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "Locality Examples in Code (11.3.1. أمثلة على المحلية في الشيفرة)"
   },
@@ -215,7 +215,7 @@
   },
   {
    "en": "cache",
-   "ar": "الذاكرة المؤقتة",
+   "ar": "ذاكرة مؤقتة",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "11. التخزين وهرم الذاكرة"
   },
@@ -329,7 +329,7 @@
   },
   {
    "en": "compilers",
-   "ar": "المصرّفات",
+   "ar": "مصرّفات",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "10. خلاصات أساسية في لغة التجميع"
   },
@@ -485,13 +485,13 @@
   },
   {
    "en": "dead code",
-   "ar": "الشيفرة الميتة",
+   "ar": "شيفرة ميتة",
    "firstPage": "c12-codeopt--index",
    "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
   },
   {
    "en": "dead code elimination",
-   "ar": "إزالة الشيفرة الميتة",
+   "ar": "إزالة شيفرة ميتة",
    "firstPage": "c12-codeopt--index",
    "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
   },
@@ -551,7 +551,7 @@
   },
   {
    "en": "disk",
-   "ar": "القرص",
+   "ar": "قرص",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "11. التخزين وهرم الذاكرة"
   },
@@ -605,7 +605,7 @@
   },
   {
    "en": "embedded systems",
-   "ar": "الأنظمة المدمجة",
+   "ar": "أنظمة مدمجة",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "10. خلاصات أساسية في لغة التجميع"
   },
@@ -647,7 +647,7 @@
   },
   {
    "en": "expression",
-   "ar": "التعبير",
+   "ar": "تعبير",
    "firstPage": "c12-codeopt--index",
    "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
   },
@@ -755,7 +755,7 @@
   },
   {
    "en": "function inlining",
-   "ar": "تضمين الدوال",
+   "ar": "تضمين دوال",
    "firstPage": "c12-codeopt--index",
    "firstSection": "Function inlining (تضمين الدوال)"
   },
@@ -827,7 +827,7 @@
   },
   {
    "en": "hot spots",
-   "ar": "نقاط السخونة",
+   "ar": "نقاط سخونة",
    "firstPage": "c12-codeopt--index",
    "firstSection": "References (المراجع)"
   },
@@ -851,7 +851,7 @@
   },
   {
    "en": "index",
-   "ar": "الفهرس",
+   "ar": "فهرس",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
   },
@@ -863,7 +863,7 @@
   },
   {
    "en": "inlining",
-   "ar": "التضمين",
+   "ar": "تضمين",
    "firstPage": "c12-codeopt--index",
    "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
   },
@@ -887,7 +887,7 @@
   },
   {
    "en": "instruction set architecture",
-   "ar": "معمارية مجموعة التعليمات، ISA",
+   "ar": "معمارية مجموعة التعليمات",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
@@ -977,7 +977,7 @@
   },
   {
    "en": "length specifiers",
-   "ar": "محدِّدات الطول",
+   "ar": "محدِّدات طول",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
@@ -989,7 +989,7 @@
   },
   {
    "en": "line",
-   "ar": "السطر",
+   "ar": "سطر",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
   },
@@ -1019,13 +1019,13 @@
   },
   {
    "en": "local variables",
-   "ar": "المتغيرات المحلية",
+   "ar": "متغيرات محلية",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
   {
    "en": "locality",
-   "ar": "المحلية",
+   "ar": "محلية",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "11. التخزين وهرم الذاكرة"
   },
@@ -1121,7 +1121,7 @@
   },
   {
    "en": "matrices",
-   "ar": "المصفوفات الرياضية",
+   "ar": "مصفوفات رياضية",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
@@ -1157,7 +1157,7 @@
   },
   {
    "en": "memory leaks",
-   "ar": "تسربات الذاكرة",
+   "ar": "تسربات ذاكرة",
    "firstPage": "c12-codeopt--index",
    "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
   },
@@ -1165,7 +1165,8 @@
    "en": "memory locality",
    "ar": "الـ locality في الـ memory",
    "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
+   "firstSection": "11. التخزين وهرم الذاكرة",
+   "note": "the page glosses the term as «الـ locality في الـ memory»; the row carries the headword"
   },
   {
    "en": "message passing",
@@ -1295,13 +1296,13 @@
   },
   {
    "en": "operation code",
-   "ar": "رمز عملية، opcode",
+   "ar": "رمز عملية",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
   {
    "en": "optimization flags",
-   "ar": "أعلام التحسين",
+   "ar": "أعلام تحسين",
    "firstPage": "c12-codeopt--index",
    "firstSection": "12. تحسين الشيفرة"
   },
@@ -1313,7 +1314,7 @@
   },
   {
    "en": "optimizing compiler",
-   "ar": "المصرّف المُحسِّن",
+   "ar": "مصرّف مُحسِّن",
    "firstPage": "c12-codeopt--index",
    "firstSection": "12. تحسين الشيفرة"
   },
@@ -1493,7 +1494,7 @@
   },
   {
    "en": "premature optimization",
-   "ar": "التحسين المبكر",
+   "ar": "تحسين مبكر",
    "firstPage": "c12-codeopt--index",
    "firstSection": "References (المراجع)"
   },
@@ -1505,7 +1506,7 @@
   },
   {
    "en": "process",
-   "ar": "العملية",
+   "ar": "عملية",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
@@ -1613,7 +1614,7 @@
   },
   {
    "en": "registers",
-   "ar": "السجلات",
+   "ar": "سجلات",
    "firstPage": "c10-asm-takeaways--index",
    "firstSection": "Common features (سمات مشتركة)"
   },
@@ -1721,7 +1722,7 @@
   },
   {
    "en": "side effects",
-   "ar": "آثارًا جانبية",
+   "ar": "آثار جانبية",
    "firstPage": "c12-codeopt--index",
    "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
   },
@@ -1907,7 +1908,7 @@
   },
   {
    "en": "tag",
-   "ar": "الوسم",
+   "ar": "وسم",
    "firstPage": "c11-memhierarchy--index",
    "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
   },
@@ -2078,6 +2079,102 @@
    "ar": "زومبي",
    "firstPage": "c13-os--index",
    "firstSection": "exit وwait"
+  },
+  {
+   "en": "cache data block",
+   "ar": "كتلة بيانات ذاكرة مؤقتة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.4.1"
+  },
+  {
+   "en": "cache set",
+   "ar": "مجموعة ذاكرة مؤقتة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.4.3"
+  },
+  {
+   "en": "capacity",
+   "ar": "سعة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2"
+  },
+  {
+   "en": "evicting",
+   "ar": "إخلاء",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.3.3"
+  },
+  {
+   "en": "fully associative",
+   "ar": "ترابطية كاملة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.4.2"
+  },
+  {
+   "en": "general purpose",
+   "ar": "عامة الغرض",
+   "firstPage": "c10-asm-takeaways--index",
+   "firstSection": "10"
+  },
+  {
+   "en": "memory hierarchy",
+   "ar": "هرم ذاكرة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11"
+  },
+  {
+   "en": "rotational latency",
+   "ar": "زمن وصول دوراني",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2.2"
+  },
+  {
+   "en": "seek time",
+   "ar": "زمن بحث",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2.2"
+  },
+  {
+   "en": "seeking",
+   "ar": "بحث",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2.2"
+  },
+  {
+   "en": "set associative",
+   "ar": "ترابط مجموعات",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.4.3"
+  },
+  {
+   "en": "snooping",
+   "ar": "تجسّس",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.6.3"
+  },
+  {
+   "en": "throughput",
+   "ar": "إنتاجية",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2"
+  },
+  {
+   "en": "transfer rate",
+   "ar": "معدل نقل",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2"
+  },
+  {
+   "en": "von Neumann bottleneck",
+   "ar": "عنق زجاجة فون نيومان",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.2.1"
+  },
+  {
+   "en": "write-invalidate protocol",
+   "ar": "بروتوكول إبطال عند الكتابة",
+   "firstPage": "c11-memhierarchy--index",
+   "firstSection": "11.6.3"
   }
  ]
 }
