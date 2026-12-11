@@ -9322,7 +9322,7 @@
       },
       {
         "en": "diamond operator",
-        "ar": "مشغّل الماس",
+        "ar": "عامل ماس",
         "firstPage": "introduction--index",
         "firstSection": "Introduction"
       },
@@ -47201,7 +47201,7 @@
       },
       {
         "en": "extent",
-        "ar": "مقطع",
+        "ar": "امتداد",
         "firstPage": "file-implementation--index",
         "firstSection": "40.3"
       },
@@ -48024,7 +48024,7 @@
       },
       {
         "en": "physical address",
-        "ar": "عنوان فيزيائي",
+        "ar": "عنوان مادي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
