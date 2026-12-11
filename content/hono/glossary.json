@@ -4,6 +4,19 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "agents",
+      "ar": "وكلاء",
+      "firstPage": "agents--index",
+      "firstSection": "AGENTS.md",
+      "note": "the page glosses تتبع الوكلاء (Agents); the term itself is وكلاء"
+    },
+    {
+      "en": "batteries included",
+      "ar": "بطاريات مشمولة",
+      "firstPage": "getting-started--index",
+      "firstSection": "الميزات"
+    },
+    {
       "en": "bindings",
       "ar": "ارتباطات",
       "firstPage": "getting-started--cloudflare-workers",
@@ -33,6 +46,19 @@
       "ar": "إرسال",
       "firstPage": "getting-started--webassembly-wasi",
       "firstSection": "5. تشغيل"
+    },
+    {
+      "en": "dx",
+      "ar": "تجربة مطور ممتعة",
+      "firstPage": "getting-started--index",
+      "firstSection": "الميزات",
+      "note": "developer experience"
+    },
+    {
+      "en": "elapsed time",
+      "ar": "وقت منقضي",
+      "firstPage": "middleware-builtin--logger",
+      "firstSection": "تفاصيل التسجيل"
     },
     {
       "en": "flag",
@@ -82,10 +108,31 @@
       "note": "the term is البرمجية الوسيطة, plural البرمجيات الوسيطة; وسيط survives only inside a compound (وسيط الترويسات الآمنة)"
     },
     {
+      "en": "middleware compatibility",
+      "ar": "توافق البرمجيات الوسيطة",
+      "firstPage": "guides--best-practices",
+      "firstSection": "أفضل الممارسات"
+    },
+    {
+      "en": "multi runtime",
+      "ar": "متعدد أوقات التشغيل",
+      "firstPage": "getting-started--index",
+      "firstSection": "الميزات",
+      "note": "source: Multi-runtime"
+    },
+    {
+      "en": "order",
+      "ar": "ترتيب",
+      "firstPage": "middleware-builtin--language",
+      "firstSection": "سير عمل الاكتشاف",
+      "note": "the order sources are checked in"
+    },
+    {
       "en": "preset",
       "ar": "إعداد مسبق",
       "firstPage": "getting-started--index",
-      "firstSection": "الميزات"
+      "firstSection": "الميزات",
+      "note": "plural إعدادات مسبقة (api--presets)"
     },
     {
       "en": "router",
@@ -117,6 +164,12 @@
       "ar": "مدقق",
       "firstPage": "getting-started--index",
       "firstSection": "تجربة المطوّر"
+    },
+    {
+      "en": "web standards",
+      "ar": "معايير الويب",
+      "firstPage": "getting-started--index",
+      "firstSection": "معايير الويب"
     }
   ]
 }
