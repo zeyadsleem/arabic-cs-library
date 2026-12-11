@@ -37581,22 +37581,16 @@
       },
       {
         "en": "divide and conquer",
-        "ar": "فرق تسد",
+        "ar": "قسّم وتغلّب",
         "firstPage": "lecture-24--transcript",
-        "firstSection": "lecture 24 · transcript"
+        "firstSection": "lecture 24 · transcript",
+        "note": "two rows carried this term (فرق تسد and قسّم وتغلّب); the pages use قسّم وتغلّب 3x against 1x, and the earlier pass had already settled on it"
       },
       {
         "en": "divide step",
         "ar": "خطوة التقسيم",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
-      },
-      {
-        "en": "divide-and-conquer",
-        "ar": "قسّم وتغلّب",
-        "firstPage": "lecture-15--notes",
-        "firstSection": "lecture 15 · slide 20",
-        "note": "pages wrote «نهج التقسيم والحل»; replaced with this row's rendering"
       },
       {
         "en": "docstring",
@@ -38132,15 +38126,10 @@
       },
       {
         "en": "floating point numbers",
-        "ar": "الأعداد العشرية",
-        "firstPage": "lecture-05--notes",
-        "firstSection": "lecture 05 · notes"
-      },
-      {
-        "en": "floating-point numbers",
         "ar": "الأعداد ذات الفاصلة العائمة",
-        "firstPage": "lecture-05--transcript",
-        "firstSection": "lecture 05 · transcript"
+        "firstPage": "lecture-05--notes",
+        "firstSection": "lecture 05 · notes",
+        "note": "two rows carried this term (الأعداد العشرية and الأعداد ذات الفاصلة العائمة); الأعداد العشرية names decimal numbers, so it is not this term, and the floats and floating point rows already say الفاصلة العائمة"
       },
       {
         "en": "floats",
@@ -38590,12 +38579,6 @@
         "ar": "بنية بيانات هرمية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
-      },
-      {
-        "en": "hierarchy of frames",
-        "ar": "تسلسل الإطارات",
-        "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 19 · overview"
       },
       {
         "en": "hierarchy of frames",
@@ -40210,9 +40193,10 @@
       },
       {
         "en": "object oriented programming",
-        "ar": "برمجة كائنية التوجه",
+        "ar": "البرمجة كائنية التوجه",
         "firstPage": "lecture-17--index",
-        "firstSection": "lecture 17 · overview"
+        "firstSection": "lecture 17 · overview",
+        "note": "entered twice under a hyphen and a space; the pages write البرمجة كائنية التوجه 6x, so the two rows became one"
       },
       {
         "en": "Object State Dictionary",
@@ -40229,12 +40213,6 @@
       {
         "en": "object types",
         "ar": "أنواع الكائنات",
-        "firstPage": "lecture-17--transcript",
-        "firstSection": "lecture 17 · transcript"
-      },
-      {
-        "en": "object-oriented programming",
-        "ar": "البرمجة كائنية التوجه",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -40468,13 +40446,8 @@
         "en": "path complete",
         "ar": "كاملة المسارات",
         "firstPage": "lecture-12--transcript",
-        "firstSection": "lecture 12 · transcript"
-      },
-      {
-        "en": "path-complete",
-        "ar": "كامل المسارات",
-        "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 12 · slide 40"
+        "firstSection": "lecture 12 · transcript",
+        "note": "two rows carried this term (كامل المسارات and كاملة المسارات); the phrase describes مجموعة اختبارات in its own sentence, so it takes feminine agreement"
       },
       {
         "en": "pattern",
