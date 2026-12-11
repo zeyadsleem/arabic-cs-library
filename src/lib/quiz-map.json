@@ -2357,6 +2357,13 @@
     "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
     "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
     "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
-    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json",
+    "/book/discrete-math/backmatter/index/": "quizzes/discrete-math-backmatter--index.json",
+    "/book/discrete-math/backmatter/secaddtops-genfun/": "quizzes/discrete-math-backmatter--secaddtops-genfun.json",
+    "/book/discrete-math/backmatter/secaddtops-numbth/": "quizzes/discrete-math-backmatter--secaddtops-numbth.json",
+    "/book/discrete-math/ch_counting/secadvpie/": "quizzes/discrete-math-ch_counting--secadvpie.json",
+    "/book/discrete-math/ch_intro/index/": "quizzes/discrete-math-ch_intro--index.json",
+    "/book/discrete-math/frontmatter/index/": "quizzes/discrete-math-frontmatter--index.json",
+    "/book/discrete-math/preface/index/": "quizzes/discrete-math-preface--index.json"
   }
 }
