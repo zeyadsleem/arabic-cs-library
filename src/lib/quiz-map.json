@@ -2320,6 +2320,9 @@
     "/book/devops-roadmap/interview/best-practices/": "quizzes/devops-roadmap-interview--best-practices.json",
     "/book/devops-roadmap/interview/common-questions/": "quizzes/devops-roadmap-interview--common-questions.json",
     "/book/devops-roadmap/projects/container-best-practices/": "quizzes/devops-roadmap-projects--container-best-practices.json",
-    "/book/devops-roadmap/projects/hivebox/": "quizzes/devops-roadmap-projects--hivebox.json"
+    "/book/devops-roadmap/projects/hivebox/": "quizzes/devops-roadmap-projects--hivebox.json",
+    "/book/algorithms-unplugged/frontmatter/index/": "quizzes/algorithms-unplugged-frontmatter--index.json",
+    "/book/algorithms-unplugged/part1/index/": "quizzes/algorithms-unplugged-part1--index.json",
+    "/book/algorithms-unplugged/preface/index/": "quizzes/algorithms-unplugged-preface--index.json"
   }
 }
