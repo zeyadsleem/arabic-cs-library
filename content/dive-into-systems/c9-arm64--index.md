@@ -184,7 +184,7 @@ add     w0, w0, #0x2
 
 وتساعد التعليمتان `add` و`sub` المعروضتان في [الجدول 1](#Basica64) أيضًا في الحفاظ على تنظيم مكدّس الـ program (أي **مكدّس النداء**). وتذكّر أن **pointer المكدّس** (`sp`) محجوز لدى المصرّف لإدارة مكدّس النداء. وتذكّر أيضًا من مناقشتنا السابقة عن [memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس النداء يخزّن عادةً الـ variables المحلية والمُعامِلات ويساعد الـ program في تتبّع تنفيذه (انظر [الشكل 1](#ProgramMemorya64)). وفي أنظمة ARM، ينمو مكدّس الـ execution نحو addresses *أدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند «قمة» مكدّس النداء؛ ولذلك «يشير» `sp` إلى قمة المكدّس، وقيمته هي address قمة المكدّس.
 
-![أجزاء فضاء address الـ program.](https://diveintosystems.org/images/dive-into-systems/c9-arm64-0-memparts.webp) الشكل 1. أجزاء فضاء address الـ program
+![أجزاء فضاء address الـ program.](https://diveintosystems.org/images/dive-into-systems/c9-arm64-0-memparts.webp){#ProgramMemorya64} الشكل 1. أجزاء فضاء address الـ program
 
 وتساعد التعليمتان `ldp` و`stp` المعروضتان في [الجدول 2](#Basic2) في نقل مواقع memory متعددة، وهي عادةً إما على مكدّس الـ program أو خارجه. وفي [الجدول 2](#Basic2)، يحمل الـ register `x0` address memory.
 
@@ -1647,7 +1647,7 @@ Dump of assembler code for function sumMat:
 
 تطبيق المصفوفة الرياضية غير المتتابعة أعقد قليلًا. ويوضح [الشكل 4](#DynamicMatrix6a64) كيف قد يُرتَّب `M2` في الذاكرة.
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-3-dynamicMatrixLayout.webp) الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-3-dynamicMatrixLayout.webp){#DynamicMatrix6a64} الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
 
 لاحظ أن مصفوفة المؤشرات في `M2` متتابعة، وأن كل مصفوفة يشير إليها عنصر ما من `M2` (مثل `M2[i]`) متتابعة. لكن المصفوفات الفردية غير متتابعة مع بعضها. ولأن `M2` مصفوفة مؤشرات، يشغل كل عنصر من `M2` ثمانية بايتات. وفي المقابل، لأن كل `M2[i]` مصفوفة `int`، تتباعد عناصر كل مصفوفة `M2[i]` أربعة بايتات.
 
@@ -1741,7 +1741,7 @@ Dump of assembler code for function sumMatrix:
 
 لنفكّر في مثال للوصول إلى `M2[1][2]` (الشكل معاد إدراجه أدناه).
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-4-dynamicMatrixLayout.webp)
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-4-dynamicMatrixLayout.webp){#DynamicMatrix6a64repro}
 
 لاحظ أن `M2` يبدأ عند موقع الذاكرة a0. ويحسب المصرّف أولًا عنوان `M2[1]` بضرب 1 في 8 (`sizeof(int *)`) وإضافته إلى عنوان `M2` (a0)، فينتج العنوان الجديد a8. ويؤدي إلغاء الإشارة عن هذا العنوان إلى العنوان المرتبط بـ `M2[1]`، أي a36. ثم يضرب المصرّف الفهرس 2 في 4 (`sizeof(int)`)، ويضيف الناتج (8) إلى a36، فينتج عنوان نهائي هو a44. ويُلغي إلغاء الإشارة عن العنوان a44 إلى القيمة 5. وبالفعل، فإن العنصر في [DynamicMatrix6a64repro](#DynamicMatrix6a64repro) المقابل لـ `M2[1][2]` له القيمة 5.
 
