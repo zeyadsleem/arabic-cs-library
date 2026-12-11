@@ -14,7 +14,7 @@ test('Asynchronous code accidentally passes', () => {
 });
 ```
 
-ليست المشكلة أن هذا الاختبار جيد بأي حال، بل إن **assertion (التحقّق)** لا يُنفَّذ أبدًا.
+ليست المشكلة أن هذا الاختبار جيد بأي حال، بل إن **assertion (التأكيد)** لا يُنفَّذ أبدًا.
 
 ```typescript
 test('Asynchronous code has zero expectations', () => {
