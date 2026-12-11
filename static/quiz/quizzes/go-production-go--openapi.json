@@ -1,0 +1,71 @@
+{
+  "id": "go-production/go/openapi",
+  "title": "OpenAPI وتوليد التوثيق",
+  "version": 1,
+  "questions": [
+    {
+      "id": "comments-fragile",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُعدّ توثيق OpenAPI في تعليقات المعالجات هشّاً؟",
+      "options": [
+        "لأن التعليقات لا تُترجم إلى openapi.json",
+        "لأنها تنفصل عن الشيفرة",
+        "لأن الموجّه لا يقرأ التعليقات وقت البناء",
+        "لأن كل معالج يحتاج ملفّ توثيق مستقلاً"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«هذا يعمل، لكنه هشّ. التعليق ينفصل عن الشيفرة بسهولة، ويُنسى عند تغيير الحقل، ويضيع في تعارض الدمج»"
+    },
+    {
+      "id": "the-cost",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما ثمن الطريقة المبنية على المستودع الأحادي؟",
+      "options": [
+        "تفقد أمان الأنواع في طبقة الباك-إند",
+        "تحتاج خادماً مستقلاً لتوليد الملف",
+        "تمنع توليد مكتبات العميل من المخطط",
+        "تكتب البنية مرتين في Go وفي Zod"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«والثمن معلن: تكتب البنية مرتين، مرة في Go ومرة في Zod. والمقابل أن المخطط صار مصدرًا واحدًا»"
+    },
+    {
+      "id": "script-output",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُخرج سكربت التوليد وأين يُوضع؟",
+      "options": [
+        "openapi.json في backend/static/",
+        "ملف schema.graphql في جذر المستودع",
+        "ملفّ TypeScript في packages/zod",
+        "ملفّ Markdown في مجلد docs"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ثم سكربت توليد يقرأ العقود، ويتحقق من الحالات الحدّية، ويُخرج openapi.json، ويضع نسخة منه في backend/static/»"
+    },
+    {
+      "id": "contracts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تصفه عقود ts-rest في packages/openapi؟",
+      "options": [
+        "بنية جداول قاعدة البيانات وعلاقاتها",
+        "إعدادات الموجّه والوسائط في الباك-إند",
+        "مدخلات ومخرجات كل مسار",
+        "قواعد التحقّق من الحقول في Go"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«packages/openapi/: عقود ts-rest: لكل مسار ملخّصه ووصفه ومدخلاته ومخرجاته»"
+    }
+  ]
+}
