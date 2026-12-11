@@ -9,9 +9,9 @@
       "difficulty": 1,
       "prompt": "ما البروتوكولان المدعومان مدمجًا؟",
       "options": [
-        "SAML وLDAP أيضًا أيضًا أيضًا",
-        "Kerberos وNTLM أيضًا أيضًا",
-        "SOAP وXML-RPC أيضًا أيضًا أيضًا",
+        "SAML 2.0 وLDAP المدمجان",
+        "Kerberos وNTLM للشبكات",
+        "SOAP وXML-RPC للخدمات",
         "OAuth 2.0 وOpenID Connect"
       ],
       "answer": [
@@ -57,10 +57,10 @@
       "difficulty": 2,
       "prompt": "ما الدالة المستخدمة لتسجيل الدخول الاجتماعي؟",
       "options": [
-        "getSession أيضًا",
-        "signOut أيضًا أيضًا",
+        "getSession",
+        "signOut",
         "signIn.social",
-        "signUp.email أيضًا"
+        "signUp.email"
       ],
       "answer": [
         "2"

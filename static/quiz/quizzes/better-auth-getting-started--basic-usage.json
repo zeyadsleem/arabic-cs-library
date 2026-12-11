@@ -9,10 +9,10 @@
       "difficulty": 1,
       "prompt": "ما الدعم المدمج في Better Auth؟",
       "options": [
-        "شهادات فقط أيضًا أيضًا أيضًا أيضًا أيضًا",
-        "بلا مصادقة أيضًا أيضًا أيضًا أيضًا أيضًا",
+        "الشهادات الرقمية ومفاتيح SSH فقط",
+        "التفويض بلا مصادقة إطلاقًا",
         "البريد وكلمة المرور والدخول الاجتماعي",
-        "LDAP فقط أيضًا أيضًا أيضًا أيضًا أيضًا"
+        "LDAP وActive Directory فقط"
       ],
       "answer": [
         "2"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "كيف تُفعّل المصادقة بالبريد وكلمة المرور؟",
       "options": [
-        "socialProviders أيضًا أيضًا",
-        "plugins أيضًا أيضًا أيضًا",
-        "advanced أيضًا أيضًا أيضًا",
+        "socialProviders.enabled",
+        "plugins.enabled",
+        "advanced.enabled",
         "emailAndPassword.enabled"
       ],
       "answer": [
