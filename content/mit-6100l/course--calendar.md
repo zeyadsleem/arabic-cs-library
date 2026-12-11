@@ -181,7 +181,7 @@ lang: ar
 - readings: الفصل 11.
 - توزيع finger ex. المحاضرة 22.
 
-**الأربعاء — المحاضرة 23: أمثلة الـ strings والـ lists، وتحليل الـ complexity، وsearch (البحث).** **indirection (توجيه غير مباشر)**، **linear search (البحث الخطي)**، والـ bisection search.
+**الأربعاء — المحاضرة 23: أمثلة الـ strings والـ lists، وتحليل الـ complexity، وsearch (البحث).** **indirection (الوصول غير المباشر)**، **linear search (البحث الخطي)**، والـ bisection search.
 
 - readings: القسم 12.1.
 - توزيع finger ex. المحاضرة 23؛ تسليم finger ex. المحاضرة 22.
@@ -190,7 +190,7 @@ lang: ar
 **recitation:** الجلسة 10.
 
 ## Week 14 (الأسبوع 14)
-**الاثنين — المحاضرة 24: sorting (الفرز).** **bogo sort (فرز بوغو)**، **bubble sort (الفقاعات)**، **selection sort (الاختيار)**، و**merge sort (الدمج)**.
+**الاثنين — المحاضرة 24: sorting (الفرز).** **bogo sort (ترتيب بوغو)**، **bubble sort (الفقاعات)**، **selection sort (الاختيار)**، و**merge sort (الدمج)**.
 
 - readings: القسم 12.2.
 - microquiz 10: 30 دقيقة داخل المحاضرة على حاسوبك.

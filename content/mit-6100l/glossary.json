@@ -330,7 +330,7 @@
     },
     {
       "en": "bogo sort",
-      "ar": "ترتيب عشوائي",
+      "ar": "ترتيب بوغو",
       "firstPage": "lecture-24--index",
       "firstSection": "lecture 24 · overview",
       "note": "pages wrote «فرز بوغو»; replaced with this row's rendering"
@@ -590,7 +590,7 @@
     },
     {
       "en": "console",
-      "ar": "وحدة التحكم",
+      "ar": "الطرفية",
       "firstPage": "lecture-08--notes",
       "firstSection": "lecture 8 · slide 6",
       "note": "pages wrote «الطرفية»، «نافذة الأوامر»; replaced with this row's rendering"
@@ -718,7 +718,7 @@
     },
     {
       "en": "debugging",
-      "ar": "تنقيح",
+      "ar": "تصحيح الأخطاء",
       "firstPage": "lecture-08--transcript",
       "firstSection": "lecture 8 · transcript",
       "note": "pages wrote «أخطاء الكود»، «تصحيح الأخطاء»; replaced with this row's rendering"
@@ -1294,7 +1294,7 @@
     },
     {
       "en": "indirection",
-      "ar": "توجيه غير مباشر",
+      "ar": "الوصول غير المباشر",
       "firstPage": "lecture-23--index",
       "firstSection": "lecture 23 · overview",
       "note": "pages wrote «الوصول غير المباشر»; replaced with this row's rendering"
@@ -2090,7 +2090,7 @@
     },
     {
       "en": "return value",
-      "ar": "قيمة الإعادة",
+      "ar": "قيمة الإرجاع",
       "firstPage": "recitations--rec3",
       "firstSection": "recitation 3"
     },
@@ -2589,7 +2589,7 @@
     },
     {
       "en": "variation",
-      "ar": "تباين",
+      "ar": "التفاوت",
       "firstPage": "lecture-25--notes",
       "firstSection": "lecture 25 · slide 66",
       "note": "pages wrote «نرى؟ التفاوت»; replaced with this row's rendering"

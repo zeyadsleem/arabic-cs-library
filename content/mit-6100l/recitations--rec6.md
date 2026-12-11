@@ -22,7 +22,7 @@ title: "Recitation 6 (الجلسة التطبيقية 6: الأسماء المس
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 12: إنشاء القوائم، والدوال ككائنات، والاختبار، وتنقيح الأخطاء (List Comprehension, Functions as Objects, Testing, Debugging)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/). ويعرض ملخّصها **aliasing (الأسماء المستعارة)** **Cloning (والاستنساخ)** في المحاضرة 11، ثم **List Comprehension (استيعاب القوائم)** **Default Parameters (والمعاملات الافتراضية)** **Testing (والاختبار)** **Debugging (وتنقيح الأخطاء)** في المحاضرة 12.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 12: إنشاء القوائم، والدوال ككائنات، والاختبار، وتنقيح الأخطاء (List Comprehension, Functions as Objects, Testing, Debugging)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/). ويعرض ملخّصها **aliasing (الأسماء المستعارة)** **Cloning (والاستنساخ)** في المحاضرة 11، ثم **List Comprehension (استيعاب القوائم)** **Default Parameters (والمعاملات الافتراضية)** **Testing (والاختبار)** **Debugging (تصحيح الأخطاء)** في المحاضرة 12.
 
 ## Reminders (تذكيرات)
 

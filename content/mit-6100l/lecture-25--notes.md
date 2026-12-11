@@ -539,7 +539,7 @@ SEATTLE,4.45,19610104
 
 ## Slide 66: but what is variation? (الشريحة 66: لكن ما معنى التباين (Variation)؟)
 
-![الشريحة 66: لكن ما **variation (التباين)**؟](/images/mit-6100l/lecture-25-slide-66.webp)
+![الشريحة 66: لكن ما **variation (التفاوت)**؟](/images/mit-6100l/lecture-25-slide-66.webp)
 
 الصورة تُظهر أعلى وأدنى ومتوسط الحرارة حسب السنة.
 

@@ -672,7 +672,7 @@ def sum_odd(a, b):
 
 ## Slide 49: **Python Tutor** (الشريحة 49: Python Tutor)
 
-- أيضًا أداة ممتازة لـ**debugging (تنقيح الأخطاء)**.
+- أيضًا أداة ممتازة لـ**debugging (تصحيح الأخطاء)**.
 
 ## Slide 50: **Big idea** (الشريحة 50: الفكرة الكبرى)
 
