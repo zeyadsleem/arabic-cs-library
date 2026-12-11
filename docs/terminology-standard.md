@@ -27,6 +27,36 @@ instead of translating it. `ocaml-cs3110` is the case that made this clear: its
 pages are authored Arabic prose, and a pass that replaces later mentions ends up
 rewriting sentences the author wrote correctly.
 
+## The library's own headings
+
+Every course shares a set of structural sections. Their English is the same in
+every book, so it is fixed here rather than left to each page's own vocabulary:
+a concept heading earns its English from the source, and these do not need one.
+
+| Arabic | English |
+| --- | --- |
+| مقدمة | Introduction |
+| مناقشة | Discussion |
+| الخلاصة | Conclusion |
+| المراجع | References |
+| قراءات إضافية | Further Reading |
+| شكر وتقدير | Acknowledgments |
+| ملاحظات | Notes |
+| الأسئلة الشائعة | FAQ |
+| تمارين | Exercises |
+
+The rule is the same one as for any heading, `English (عربي)`, and the English
+comes from this table rather than from the page's source: `## References
+(المراجع)`. A numbering prefix or trailing punctuation does not change the
+heading's identity (`## 3. المراجع` is References too).
+
+`check-headings` treats these as a class rather than as exceptions. A bare
+المراجع is reported as `structural`, with the English the table gives, and it
+fails the course the way any other missing English half does. That is on purpose:
+a course that translated ninety-nine headings and left المراجع bare has a visible
+seam on every page, and the mapping was never written down, so nothing caught it
+before `go-production` showed 37 of them.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
