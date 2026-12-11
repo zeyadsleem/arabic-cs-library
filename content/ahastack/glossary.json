@@ -1,0 +1,97 @@
+{
+  "course": "ahastack",
+  "source": "The AHA stack (ahastack.dev)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "application",
+      "ar": "تطبيق",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "browser",
+      "ar": "متصفّح",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "client",
+      "ar": "عميل",
+      "firstPage": "overview--index",
+      "firstSection": "Who is it for?"
+    },
+    {
+      "en": "code",
+      "ar": "شيفرة",
+      "firstPage": "overview--index",
+      "firstSection": "Who is it for?"
+    },
+    {
+      "en": "data",
+      "ar": "بيانات",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "framework",
+      "ar": "إطار",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "hypermedia",
+      "ar": "وسائط تشعبية",
+      "firstPage": "faq-mobile--index",
+      "firstSection": ""
+    },
+    {
+      "en": "interface",
+      "ar": "واجهة",
+      "firstPage": "overview--index",
+      "firstSection": "Who is it for?"
+    },
+    {
+      "en": "package",
+      "ar": "حزمة",
+      "firstPage": "overview--index",
+      "firstSection": ""
+    },
+    {
+      "en": "page",
+      "ar": "صفحة",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "request",
+      "ar": "طلب",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "response",
+      "ar": "استجابة",
+      "firstPage": "conclusion--index",
+      "firstSection": ""
+    },
+    {
+      "en": "server",
+      "ar": "خادم",
+      "firstPage": "overview--index",
+      "firstSection": "Who is it for?"
+    },
+    {
+      "en": "user",
+      "ar": "مستخدم",
+      "firstPage": "overview--index",
+      "firstSection": "What is it?"
+    },
+    {
+      "en": "value",
+      "ar": "قيمة",
+      "firstPage": "example-first--index",
+      "firstSection": ""
+    }
+  ]
+}

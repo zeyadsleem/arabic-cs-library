@@ -1,0 +1,121 @@
+{
+  "course": "networks-systems-approach",
+  "source": "Computer Networks: A Systems Approach",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "address",
+      "ar": "عنوان",
+      "firstPage": "ch01--index",
+      "firstSection": "1.1.1 Classes of Applications"
+    },
+    {
+      "en": "authentication",
+      "ar": "مصادقة",
+      "firstPage": "ch05--index",
+      "firstSection": "Problem: Getting Processes to Communicate"
+    },
+    {
+      "en": "bandwidth",
+      "ar": "عرض النطاق",
+      "firstPage": "ch01--index",
+      "firstSection": "1.5.1 Bandwidth and Latency"
+    },
+    {
+      "en": "congestion",
+      "ar": "ازدحام",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.3 Cost-Effective Resource Sharing"
+    },
+    {
+      "en": "delay",
+      "ar": "تأخير",
+      "firstPage": "ch01--index",
+      "firstSection": "1.1.1 Classes of Applications"
+    },
+    {
+      "en": "encryption",
+      "ar": "تشفير",
+      "firstPage": "ch01--index",
+      "firstSection": "1.3.2 Encapsulation"
+    },
+    {
+      "en": "frame",
+      "ar": "إطار",
+      "firstPage": "ch01--index",
+      "firstSection": "Identify Common Communication Patterns"
+    },
+    {
+      "en": "host",
+      "ar": "مضيف",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "layer",
+      "ar": "طبقة",
+      "firstPage": "ch01--index",
+      "firstSection": "1.3.1 Layering and Protocols"
+    },
+    {
+      "en": "link",
+      "ar": "رابط",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "node",
+      "ar": "عقدة",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "packet",
+      "ar": "حزمة",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "payload",
+      "ar": "حمولة",
+      "firstPage": "ch02--index",
+      "firstSection": "2.3.1 Byte-Oriented Protocols"
+    },
+    {
+      "en": "port",
+      "ar": "منفذ",
+      "firstPage": "ch01--index",
+      "firstSection": "1.4.1 Socket API"
+    },
+    {
+      "en": "protocol",
+      "ar": "بروتوكول",
+      "firstPage": "ch01--index",
+      "firstSection": "1.1 Applications"
+    },
+    {
+      "en": "router",
+      "ar": "موجّه",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "socket",
+      "ar": "مقبس",
+      "firstPage": "ch01--index",
+      "firstSection": "1.4.1 Socket API"
+    },
+    {
+      "en": "switch",
+      "ar": "مبدّل",
+      "firstPage": "ch01--index",
+      "firstSection": "1.2.2 Scalable Connectivity"
+    },
+    {
+      "en": "throughput",
+      "ar": "إنتاجية",
+      "firstPage": "ch01--index",
+      "firstSection": "1.5.1 Bandwidth and Latency"
+    }
+  ]
+}

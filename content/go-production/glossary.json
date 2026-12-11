@@ -1,0 +1,38 @@
+{
+  "course": "go-production",
+  "source": "Production grade Go from scratch",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "executable",
+      "ar": "برنامج تنفيذي",
+      "firstPage": "go--module-and-main",
+      "firstSection": "تنفيذي أم مكتبة"
+    },
+    {
+      "en": "general interfaces",
+      "ar": "واجهات عامة",
+      "firstPage": "go--spec-type-system",
+      "firstSection": "Interfaces and other types (الواجهات وأطقم الأنواع)"
+    },
+    {
+      "en": "module",
+      "ar": "اسم الوحدة",
+      "firstPage": "go--module-and-main",
+      "firstSection": "ملف go.mod",
+      "note": "the page glosses the module name, not the bare word"
+    },
+    {
+      "en": "package",
+      "ar": "حزمة",
+      "firstPage": "go--module-and-main",
+      "firstSection": "ملف go.mod"
+    },
+    {
+      "en": "rune",
+      "ar": "محرف",
+      "firstPage": "go--spec-introduction",
+      "firstSection": "الرموز والفواصل المنقوطة"
+    }
+  ]
+}

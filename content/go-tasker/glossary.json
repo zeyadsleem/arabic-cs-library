@@ -1,0 +1,97 @@
+{
+  "course": "go-tasker",
+  "source": "Go Tasker course",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "anonymous struct",
+      "ar": "بنية مجهولة",
+      "firstPage": "part3--attachment-endpoints",
+      "firstSection": "Download"
+    },
+    {
+      "en": "Cron",
+      "ar": "العمليات المجدولة",
+      "firstPage": "part3--index",
+      "firstSection": "What is left of the project"
+    },
+    {
+      "en": "dependency injection",
+      "ar": "حقن التبعية",
+      "firstPage": "part2--repository-pattern",
+      "firstSection": "The shape of every new repository"
+    },
+    {
+      "en": "DTOs",
+      "ar": "كائنات النقل",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "Handlers",
+      "ar": "المعالجات",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "migrations",
+      "ar": "الترحيلات",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "named parameters",
+      "ar": "معاملات مسمّاة",
+      "firstPage": "part2--sql-query",
+      "firstSection": "The query"
+    },
+    {
+      "en": "parameter",
+      "ar": "المعامل",
+      "firstPage": "part2--sql-query",
+      "firstSection": "The query"
+    },
+    {
+      "en": "positional parameters",
+      "ar": "معاملات الاستعلام الموضعية",
+      "firstPage": "part2--sql-query",
+      "firstSection": "The query"
+    },
+    {
+      "en": "query parameters",
+      "ar": "معاملات الاستعلام",
+      "firstPage": "part2--paginated-list",
+      "firstSection": "Signing"
+    },
+    {
+      "en": "Repositories",
+      "ar": "المستودعات",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "Routes",
+      "ar": "المسارات",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "Services",
+      "ar": "الخدمات",
+      "firstPage": "part2--index",
+      "firstSection": "Where do we start?"
+    },
+    {
+      "en": "transactions",
+      "ar": "المعاملات",
+      "firstPage": "part4--observability-and-final-review",
+      "firstSection": "The dashboard"
+    },
+    {
+      "en": "workers",
+      "ar": "عمّال",
+      "firstPage": "part3--index",
+      "firstSection": "What is left of the project"
+    }
+  ]
+}
