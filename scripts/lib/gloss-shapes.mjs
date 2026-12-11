@@ -108,13 +108,34 @@ export const AR_PRONOUNS = ['ها', 'هم', 'هن', 'كم', 'كن', 'نا', 'ي'
 // stripped only when what is left is already another name for the same term in
 // the same run, never on their own.
 
+// The conjunction and the article can sit in either order: the page writes
+// والقيم (وال + قيم once the article goes) and the headword is وقيم, so one
+// pass strips و and leaves القيم, and the article strip has already run. Loop
+// the two until the key stops changing, at most twice.
+export function foldKey(key, known) {
+  let current = key;
+  for (let round = 0; round < 2; round += 1) {
+    const before = current;
+    current = foldConjunction(foldPronoun(current, known), known);
+    if (current === before) break;
+  }
+  return current;
+}
+
 export function foldConjunction(key, known) {
-  if (known.has(key)) return key;
+  // No early return when the key is itself a known name: وقيم is a name in the
+  // run and still has to fold onto قيم, or the two never meet. Only the
+  // candidate has to be known, and a strip that leaves an unknown word is
+  // refused, which is what keeps ورقية from folding onto رقية.
   const words = key.split(' ');
   for (let i = 0; i < words.length; i += 1) {
     for (const conjunction of ['و', 'ف']) {
       const word = words[i];
-      if (word.length - 1 < 4 || !word.startsWith(conjunction)) continue;
+      // Only the known-set check keeps this honest: و and ف are the first letter
+      // of ordinary words (فيزيائية, ورقية), so a strip is allowed only when what
+      // is left is already a name for this term. A minimum length on top of that
+      // blocked real pairs: وقيم is four letters and never folded onto قيم.
+      if (word.length - 1 < 2 || !word.startsWith(conjunction)) continue;
       const candidate = [...words.slice(0, i), word.slice(1), ...words.slice(i + 1)].join(' ');
       if (known.has(candidate)) return candidate;
     }

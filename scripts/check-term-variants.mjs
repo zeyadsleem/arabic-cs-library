@@ -73,6 +73,7 @@ import {
   splitGloss,
   extractSites,
   foldConjunction,
+  foldKey,
   foldPronoun,
   loadStructurePatterns,
   setStructurePatterns,
@@ -251,7 +252,7 @@ function groupNames(records, termOf, arabicOf, whereOf) {
     const known = new Set(bucket.keys());
     const folded = new Map();
     for (const [name, entry] of bucket) {
-      const target = foldConjunction(foldPronoun(name, known), known);
+      const target = foldKey(name, known);
       if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), sites: [] });
       const into = folded.get(target);
       into.count += entry.count;
@@ -329,7 +330,7 @@ function analyse(course) {
     if (!entries) continue;
     glossed.add(matchKey(en));
     const entryNames = new Set(entries.map((entry) => arabicKey(entry.ar)));
-    const strays = names.filter((name) => !entryNames.has(foldConjunction(foldPronoun(name.key, entryNames), entryNames)));
+    const strays = names.filter((name) => !entryNames.has(foldKey(name.key, entryNames)));
     if (!strays.length) continue;
     const row = {
       en,
