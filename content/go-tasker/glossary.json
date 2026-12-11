@@ -41,25 +41,25 @@
     },
     {
       "en": "named parameters",
-      "ar": "وسائط مسمّاة",
+      "ar": "معاملات مسمّاة",
       "firstPage": "part2--sql-query",
       "firstSection": "The query"
     },
     {
       "en": "parameter",
-      "ar": "وسائط",
+      "ar": "المعامل",
       "firstPage": "part2--sql-query",
       "firstSection": "The query"
     },
     {
       "en": "positional parameters",
-      "ar": "الوسائط الموضعية",
+      "ar": "المعاملات الموضعية",
       "firstPage": "part2--sql-query",
       "firstSection": "The query"
     },
     {
       "en": "query parameters",
-      "ar": "وسائط الاستعلام",
+      "ar": "معاملات الاستعلام",
       "firstPage": "part2--paginated-list",
       "firstSection": "Signing"
     },
