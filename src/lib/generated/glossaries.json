@@ -13065,6 +13065,155 @@
       }
     ]
   },
+  "frontend-architecture": {
+    "course": "frontend-architecture",
+    "source": "Fundamentals of Frontend Architecture, Maxi Ferreira",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "API",
+        "ar": "واجهة برمجة",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations",
+        "note": "the pages write واجهة البرمجة الأساسية for Core API"
+      },
+      {
+        "en": "channel ID",
+        "ar": "معرّف قناة",
+        "firstPage": "designing--exercise-4-sequence-diagram",
+        "firstSection": "designing"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "foundations--index",
+        "firstSection": "foundations",
+        "note": "the introduction page used كود twice; every other page says شيفرة"
+      },
+      {
+        "en": "cognitive complexity",
+        "ar": "تعقيد معرفي",
+        "firstPage": "implementing--guardrails-and-constraints",
+        "firstSection": "implementing"
+      },
+      {
+        "en": "Core Web Vitals",
+        "ar": "مؤشرات الويب الأساسية",
+        "firstPage": "implementing--guardrails-and-constraints",
+        "firstSection": "implementing"
+      },
+      {
+        "en": "feature",
+        "ar": "ميزة",
+        "firstPage": "designing--component-hierarchy-and-breakdown",
+        "firstSection": "designing",
+        "note": "the hierarchy page names the level الميزات; المزايا on eight pages was the other plural"
+      },
+      {
+        "en": "global state",
+        "ar": "حالة عامة",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "hooks",
+        "ar": "خطافات",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "islands architecture",
+        "ar": "معمارية الجزر",
+        "firstPage": "foundations--software-design-vs-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "long polling",
+        "ar": "استقصاء طويل",
+        "firstPage": "designing--exercise-4-solution",
+        "firstSection": "designing"
+      },
+      {
+        "en": "micro-frontends",
+        "ar": "واجهات أمامية مصغّرة",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "microservices",
+        "ar": "خدمات مصغّرة",
+        "firstPage": "foundations--index",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "model",
+        "ar": "نموذج",
+        "firstPage": "designing--entities-modules-and-components",
+        "firstSection": "designing"
+      },
+      {
+        "en": "monorepo",
+        "ar": "مستودع أحادي",
+        "firstPage": "understanding--architectural-decisions",
+        "firstSection": "understanding",
+        "note": "the setup page names it المستودعات الأحادية; مستودع واحد described it"
+      },
+      {
+        "en": "orchestration",
+        "ar": "تنسيق وتشغيل",
+        "firstPage": "wrapping-up--goodbye",
+        "firstSection": "wrapping-up"
+      },
+      {
+        "en": "polling",
+        "ar": "استقصاء دوري",
+        "firstPage": "designing--exercise-4-sequence-diagram",
+        "firstSection": "designing"
+      },
+      {
+        "en": "promise",
+        "ar": "وعد",
+        "firstPage": "implementing--implementing-entities",
+        "firstSection": "implementing"
+      },
+      {
+        "en": "React Server Components",
+        "ar": "مكونات الخادم",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "route",
+        "ar": "مسار",
+        "firstPage": "designing--breaking-things-down",
+        "firstSection": "designing"
+      },
+      {
+        "en": "server actions",
+        "ar": "إجراءات الخادم",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "signals",
+        "ar": "إشارات",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "store",
+        "ar": "مخزن",
+        "firstPage": "foundations--what-is-frontend-architecture",
+        "firstSection": "foundations"
+      },
+      {
+        "en": "view",
+        "ar": "واجهة عرض",
+        "firstPage": "designing--entities-modules-and-components",
+        "firstSection": "designing"
+      }
+    ]
+  },
   "hello-algo": {
     "course": "hello-algo",
     "source": "Hello Algo",
