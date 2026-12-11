@@ -23,4 +23,4 @@ source: https://better-auth.com/docs/introduction
 
 ## موارد الذكاء الاصطناعي
 
-تعيش مصادقتك داخل قاعدة شيفرتك. يتكامل Better Auth جيدًا مع سير العمل القائم على الوكلاء (agentic workflows). راجع [موارد الذكاء الاصطناعي](https://better-auth.com/docs/ai-resources) للاطلاع على **Ask AI*&#x2A; في التوثيق، و&#x2A;*[LLMs.txt](https://www.better-auth.com/llms.txt)*&#x2A;، و&#x2A;*[خادم MCP للتوثيق](https://better-auth.com/docs/ai-resources/mcp)** (`https://mcp.better-auth.com/mcp&#x60;)، و&#x2A;*[المهارات](https://better-auth.com/docs/ai-resources/skills)** لمساعدي البرمجة.
+تعيش مصادقتك داخل قاعدة شيفرتك. يتكامل Better Auth جيدًا مع سير العمل القائم على الوكلاء (agentic workflows). راجع [موارد الذكاء الاصطناعي](https://better-auth.com/docs/ai-resources) للاطلاع على **Ask AI** في التوثيق، و[**LLMs.txt**](https://www.better-auth.com/llms.txt)، و[**خادم MCP للتوثيق**](https://better-auth.com/docs/ai-resources/mcp) (`https://mcp.better-auth.com/mcp`)، و[**المهارات**](https://better-auth.com/docs/ai-resources/skills) لمساعدي البرمجة.
