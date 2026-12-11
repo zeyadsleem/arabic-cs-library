@@ -17,8 +17,8 @@
   });
 </script>
 
-<svelte:head><title>جولة Go — الانتقال إلى الكتاب</title></svelte:head>
+<svelte:head><title>Go tour — moving into the book (جولة Go — الانتقال إلى الكتاب)</title></svelte:head>
 <div class="container page">
-  <p>الجولة أصبحت كتاباً داخل المكتبة.</p>
-  <a class="button" href={bookPath('go-tour')}>افتح كتاب جولة Go</a>
+  <p>The tour is now a book inside the library (الجولة أصبحت كتاباً داخل المكتبة).</p>
+  <a class="button" href={bookPath('go-tour')}>Open the Go tour book (افتح كتاب جولة Go)</a>
 </div>

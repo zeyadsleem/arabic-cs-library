@@ -33,7 +33,7 @@
         />
       {/if}
       <p class="video-block__fallback">
-        متصفحك لا يشغّل الفيديو. <a href={src}>نزّل الملف</a>.
+        Your browser cannot play the video (متصفحك لا يشغّل الفيديو). <a href={src}>Download the file (نزّل الملف)</a>.
       </p>
     </video>
   </div>
@@ -42,7 +42,7 @@
     {#if video.duration}<span>{video.duration}</span>{/if}
     {#if video.note}<span>{video.note}</span>{/if}
     {#if captions}
-      <a href={captions} download>النصّ الكامل</a>
+      <a href={captions} download>Full transcript (النصّ الكامل)</a>
     {/if}
   </div>
 </figure>
