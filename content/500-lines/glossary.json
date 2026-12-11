@@ -1,0 +1,1021 @@
+{
+  "course": "500-lines",
+  "source": "500 Lines or Less (Amy Brown & Greg Wilson, eds.)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "AABB",
+      "ar": "صندوق حدود محاذٍ للمحاور",
+      "firstPage": "modeller--index",
+      "firstSection": "Nodes"
+    },
+    {
+      "en": "Arglists",
+      "ar": "قوائم الوسائط",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "A DSL for Handlers"
+    },
+    {
+      "en": "BDFL",
+      "ar": "حاكم مستبدل خيّر مدى الحياة",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "BFS",
+      "ar": "بحث عريض",
+      "firstPage": "dagoba--index",
+      "firstSection": "Future Directions"
+    },
+    {
+      "en": "CI",
+      "ar": "تكامل مستمر",
+      "firstPage": "ci--index",
+      "firstSection": "What is a Continuous Integration System?"
+    },
+    {
+      "en": "CORS",
+      "ar": "تبادل الموارد عبر المصادر",
+      "firstPage": "same-origin-policy--index",
+      "firstSection": "JSON with Padding (JSONP)"
+    },
+    {
+      "en": "DAG",
+      "ar": "رسم بياني غير دوري",
+      "firstPage": "dagoba--index",
+      "firstSection": "Prologue"
+    },
+    {
+      "en": "Directed Acyclic Graphs",
+      "ar": "رسوم بيانية غير دورية موجّهة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "RAM",
+      "ar": "ذاكرة عشوائية",
+      "firstPage": "data-store--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "RDBMS",
+      "ar": "نظام إدارة قواعد بيانات علائقية",
+      "firstPage": "functionalDB--index",
+      "firstSection": "Indexing the Data"
+    },
+    {
+      "en": "Server-Sent Events",
+      "ar": "أحداث مُرسَلة من الخادم",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Server-Sent Events (SSE)"
+    },
+    {
+      "en": "Symbols",
+      "ar": "رموز",
+      "firstPage": "static-analysis--index",
+      "firstSection": "Introspection in Julia"
+    },
+    {
+      "en": "Turing machine",
+      "ar": "آلة تورينج",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "VCS",
+      "ar": "أنظمة إدارة إصدارات",
+      "firstPage": "ci--index",
+      "firstSection": "Project Limitations and Notes"
+    },
+    {
+      "en": "Visitor pattern",
+      "ar": "نمط الزائر",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "abstract data structure",
+      "ar": "بنية بيانات مجرّدة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "abstraction",
+      "ar": "تجريد",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "accumulator",
+      "ar": "مُراكِم",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "algorithms",
+      "ar": "خوارزميات",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "aliasing",
+      "ar": "أسماء مستعارة",
+      "firstPage": "cluster--index",
+      "firstSection": "reliably deliver local messages with no delay"
+    },
+    {
+      "en": "append-only",
+      "ar": "إلحاق فقط",
+      "firstPage": "data-store--index",
+      "firstSection": "Organisational Units"
+    },
+    {
+      "en": "assertions",
+      "ar": "تحققات",
+      "firstPage": "cluster--index",
+      "firstSection": "reliably deliver local messages with no delay"
+    },
+    {
+      "en": "asynchronous",
+      "ar": "غير متزامن",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take"
+    },
+    {
+      "en": "asynchronous I/O",
+      "ar": "إخراج غير متزامن",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "atomic",
+      "ar": "ذرّي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Persistence"
+    },
+    {
+      "en": "binary search",
+      "ar": "بحث ثنائي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Query Transformers"
+    },
+    {
+      "en": "blob",
+      "ar": "كتلة ثنائية",
+      "firstPage": "data-store--index",
+      "firstSection": "Organisational Units"
+    },
+    {
+      "en": "blocks",
+      "ar": "كتل",
+      "firstPage": "blockcode--index",
+      "firstSection": "Goals and Structure"
+    },
+    {
+      "en": "byte code",
+      "ar": "شيفرة بايت",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة مؤقتة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Unique"
+    },
+    {
+      "en": "callbacks",
+      "ar": "دوال استدعاء",
+      "firstPage": "blockcode--index",
+      "firstSection": "Web Applications"
+    },
+    {
+      "en": "carriage returns",
+      "ar": "محارف الرجوع",
+      "firstPage": "contingent--index",
+      "firstSection": "The Problem: Building Document Systems"
+    },
+    {
+      "en": "class",
+      "ar": "صنف",
+      "firstPage": "blockcode--index",
+      "firstSection": "`menu.js`"
+    },
+    {
+      "en": "closures",
+      "ar": "إغلاقات",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "clustered",
+      "ar": "مُجمَّعة",
+      "firstPage": "cluster--index",
+      "firstSection": "Multi-Paxos"
+    },
+    {
+      "en": "compiler",
+      "ar": "مُصرِّف",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "compiling",
+      "ar": "ترجمة",
+      "firstPage": "interpreter--index",
+      "firstSection": "A Python Interpreter"
+    },
+    {
+      "en": "constructor",
+      "ar": "باني",
+      "firstPage": "sampler--index",
+      "firstSection": "The `MultinomialDistribution` Class"
+    },
+    {
+      "en": "context",
+      "ar": "سياق",
+      "firstPage": "same-origin-policy--index",
+      "firstSection": "Same-Origin Policy"
+    },
+    {
+      "en": "copy-on-write",
+      "ar": "نسخ عند الكتابة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "coroutines",
+      "ar": "كوروتينات",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "critical section",
+      "ar": "قسم حرج",
+      "firstPage": "crawler--index",
+      "firstSection": "Return connection to pool."
+    },
+    {
+      "en": "data races",
+      "ar": "تسابق البيانات",
+      "firstPage": "crawler--index",
+      "firstSection": "Page is now downloaded."
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة بيانات",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "deadlock",
+      "ar": "تجمّد",
+      "firstPage": "cluster--index",
+      "firstSection": "Simple Paxos"
+    },
+    {
+      "en": "deep copying",
+      "ar": "نسخ عميق",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "dependency resolution",
+      "ar": "استرجاع التبعيات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Aliases"
+    },
+    {
+      "en": "destructuring",
+      "ar": "تفكيك البنى",
+      "firstPage": "functionalDB--index",
+      "firstSection": "Attributes"
+    },
+    {
+      "en": "deterministic",
+      "ar": "حتمي",
+      "firstPage": "cluster--index",
+      "firstSection": "Distributed State Machines"
+    },
+    {
+      "en": "dictionary",
+      "ar": "قاموس",
+      "firstPage": "cluster--index",
+      "firstSection": "Types and Constants"
+    },
+    {
+      "en": "dispatch",
+      "ar": "توجيه",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "CLOS and Generic Functions"
+    },
+    {
+      "en": "duck typing",
+      "ar": "توصيف هيكلي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "event loop",
+      "ar": "حلقة أحداث",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "exponential speedups",
+      "ar": "مكاسب أُسّية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Query Transformers"
+    },
+    {
+      "en": "factory function",
+      "ar": "دالة مصنِع",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "first-class functions",
+      "ar": "دوال الطبقة الأولى",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "fluent interface",
+      "ar": "واجهة سلسة",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "flush",
+      "ar": "إفراغ",
+      "firstPage": "data-store--index",
+      "firstSection": "dbdb/physical.py"
+    },
+    {
+      "en": "framework",
+      "ar": "إطار عمل",
+      "firstPage": "blockcode--index",
+      "firstSection": "Goals and Structure"
+    },
+    {
+      "en": "functional",
+      "ar": "وظيفي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "futures",
+      "ar": "أشياء مستقبلية",
+      "firstPage": "crawler--index",
+      "firstSection": "Building Coroutines With Generators"
+    },
+    {
+      "en": "generational garbage collectors",
+      "ar": "جامعات مهملات أجيالية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "generative testing",
+      "ar": "اختبارات توليدية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Query Transformers"
+    },
+    {
+      "en": "gossip",
+      "ar": "ثرثرة",
+      "firstPage": "cluster--index",
+      "firstSection": "Catching Up"
+    },
+    {
+      "en": "graph database",
+      "ar": "قاعدة بيانات رسومية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "handler functions",
+      "ar": "دوال معالجة",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Extending the Server Into a Web Framework"
+    },
+    {
+      "en": "handshake",
+      "ar": "مصافحة",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "WebSockets"
+    },
+    {
+      "en": "hash tables",
+      "ar": "جداول تجزئة",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Expanding a Handler"
+    },
+    {
+      "en": "headers",
+      "ar": "ترويسات",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "The Basics of HTTP Servers"
+    },
+    {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "cluster--index",
+      "firstSection": "Summary"
+    },
+    {
+      "en": "heuristic",
+      "ar": "استدلال تقريبي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "hierarchical model",
+      "ar": "نموذج هرمي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Prologue"
+    },
+    {
+      "en": "higher order functions",
+      "ar": "دوال عليا",
+      "firstPage": "functionalDB--index",
+      "firstSection": "Designing a Database Like an Archaeologist"
+    },
+    {
+      "en": "hit testing",
+      "ar": "اختبار الإصابة",
+      "firstPage": "blockcode--index",
+      "firstSection": "Small Experiments Make Failure OK"
+    },
+    {
+      "en": "hook",
+      "ar": "خطّاف",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Processing Connections Without Blocking"
+    },
+    {
+      "en": "hooks",
+      "ar": "خطّافات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Wrapping Up"
+    },
+    {
+      "en": "host application",
+      "ar": "تطبيق مضيف",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "idempotent",
+      "ar": "قابل للتكرار",
+      "firstPage": "dagoba--index",
+      "firstSection": "Aliases"
+    },
+    {
+      "en": "idle time",
+      "ar": "زمن خمول",
+      "firstPage": "flow-shop--index",
+      "firstSection": "Flow Shop Scheduling"
+    },
+    {
+      "en": "immutability",
+      "ar": "ثبات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "implicit coercion",
+      "ar": "إكراه ضمني",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take"
+    },
+    {
+      "en": "implicits",
+      "ar": "استدلال ضمني",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take"
+    },
+    {
+      "en": "interpreter",
+      "ar": "مفسّر",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "invariants",
+      "ar": "ثوابت",
+      "firstPage": "cluster--index",
+      "firstSection": "reliably deliver local messages with no delay"
+    },
+    {
+      "en": "iterators",
+      "ar": "مُكرَّرات",
+      "firstPage": "crawler--index",
+      "firstSection": "... connection logic from above, then:"
+    },
+    {
+      "en": "journaling",
+      "ar": "يوميات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Persistence"
+    },
+    {
+      "en": "kernel",
+      "ar": "نواة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Wrapping Up"
+    },
+    {
+      "en": "lazy evaluation",
+      "ar": "تقييم كسول",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Problem with Being Eager"
+    },
+    {
+      "en": "leaky abstraction",
+      "ar": "تجريد متسرّب",
+      "firstPage": "dagoba--index",
+      "firstSection": "Ramifications of Evaluation Strategy on our Mental Model"
+    },
+    {
+      "en": "lexer",
+      "ar": "مُرمِّز",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "libraries",
+      "ar": "مكتبات",
+      "firstPage": "blockcode--index",
+      "firstSection": "Goals and Structure"
+    },
+    {
+      "en": "linear time",
+      "ar": "زمن خطّي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Finding"
+    },
+    {
+      "en": "linear types",
+      "ar": "أنماط الخطّية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "load",
+      "ar": "حمل",
+      "firstPage": "ci--index",
+      "firstSection": "What is a Continuous Integration System?"
+    },
+    {
+      "en": "lock",
+      "ar": "قفل",
+      "firstPage": "cluster--index",
+      "firstSection": "Motivating Example"
+    },
+    {
+      "en": "lockfile",
+      "ar": "ملف قفل",
+      "firstPage": "data-store--index",
+      "firstSection": "How NodeRefs Save Memory"
+    },
+    {
+      "en": "macro",
+      "ar": "ماكرو",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "A DSL for Handlers"
+    },
+    {
+      "en": "master",
+      "ar": "مستودع رئيسي",
+      "firstPage": "ci--index",
+      "firstSection": "Project Limitations and Notes"
+    },
+    {
+      "en": "memoization",
+      "ar": "حفظ مؤقت",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "metadata",
+      "ar": "بيانات وصفية",
+      "firstPage": "functionalDB--index",
+      "firstSection": "Attributes"
+    },
+    {
+      "en": "method-chaining API",
+      "ar": "واجهة تسلسل الدوال",
+      "firstPage": "dagoba--index",
+      "firstSection": "Pipetypes"
+    },
+    {
+      "en": "module",
+      "ar": "وحدة",
+      "firstPage": "blockcode--index",
+      "firstSection": "`menu.js`"
+    },
+    {
+      "en": "modules",
+      "ar": "وحدات",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "multiplexed",
+      "ar": "موزَّع تعددياً",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Traditional HTTP Server Architecture"
+    },
+    {
+      "en": "multithreading",
+      "ar": "تزامن متعدد الخيوط",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "mutation",
+      "ar": "تغيير",
+      "firstPage": "functionalDB--index",
+      "firstSection": "The Bare Necessities"
+    },
+    {
+      "en": "mutex",
+      "ar": "كائن حِصانة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Persistence"
+    },
+    {
+      "en": "named tuples",
+      "ar": "صفوف مسمّاة",
+      "firstPage": "cluster--index",
+      "firstSection": "Types and Constants"
+    },
+    {
+      "en": "namespace",
+      "ar": "فضاء",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "network model",
+      "ar": "نموذج شبكي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Prologue"
+    },
+    {
+      "en": "non-strict semantics",
+      "ar": "دلالات غير صارمة",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "object",
+      "ar": "كائن",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "objects",
+      "ar": "كائنات",
+      "firstPage": "blockcode--index",
+      "firstSection": "`blocks.js`"
+    },
+    {
+      "en": "packet loss",
+      "ar": "فقد الحزم",
+      "firstPage": "cluster--index",
+      "firstSection": "so we've lost"
+    },
+    {
+      "en": "parameters",
+      "ar": "معاملات",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "The Basics of HTTP Servers"
+    },
+    {
+      "en": "parser",
+      "ar": "محلّل",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "partially applied function",
+      "ar": "دالة مطبَّقة جزئيًّا",
+      "firstPage": "dagoba--index",
+      "firstSection": "Enter the Query"
+    },
+    {
+      "en": "path-copying persistent data structure",
+      "ar": "بنية بيانات دائمة بنسخ المسارات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "permutation",
+      "ar": "تبادل",
+      "firstPage": "flow-shop--index",
+      "firstSection": "Flow Shop Scheduling"
+    },
+    {
+      "en": "phase separation",
+      "ar": "فصل بين المراحل",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "pointers",
+      "ar": "مؤشرات",
+      "firstPage": "data-store--index",
+      "firstSection": "Memory"
+    },
+    {
+      "en": "procedural",
+      "ar": "إجرائي",
+      "firstPage": "blockcode--index",
+      "firstSection": "Stepping Through the Code"
+    },
+    {
+      "en": "program counter",
+      "ar": "عدّاد برامج",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "proof-of-concept",
+      "ar": "إثبات للمفهوم",
+      "firstPage": "cluster--index",
+      "firstSection": "Introducing Cluster"
+    },
+    {
+      "en": "proposer",
+      "ar": "مقدِّم الاقتراع",
+      "firstPage": "cluster--index",
+      "firstSection": "Simple Paxos"
+    },
+    {
+      "en": "prototypal inheritance",
+      "ar": "وراثة نماذجية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "prototype",
+      "ar": "نموذج أولي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "push",
+      "ar": "دفع",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "queries",
+      "ar": "استعلامات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "query initializers",
+      "ar": "مُهيّئات الاستعلام",
+      "firstPage": "dagoba--index",
+      "firstSection": "Enter the Query"
+    },
+    {
+      "en": "query optimizer",
+      "ar": "مُحسِّن استعلامات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Query Transformers"
+    },
+    {
+      "en": "queue",
+      "ar": "طابور",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "reference counter",
+      "ar": "عدّاد مراجع",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "request",
+      "ar": "طلب",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "The Basics of HTTP Servers"
+    },
+    {
+      "en": "response",
+      "ar": "استجابة",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "The Basics of HTTP Servers"
+    },
+    {
+      "en": "run loop",
+      "ar": "حلقة تشغيل",
+      "firstPage": "blockcode--index",
+      "firstSection": "Web Applications"
+    },
+    {
+      "en": "scalars",
+      "ar": "قيم مفردة",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "serializer",
+      "ar": "مُسلسِل",
+      "firstPage": "dagoba--index",
+      "firstSection": "Persistence"
+    },
+    {
+      "en": "server push",
+      "ar": "دفع من الخادم",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "The Basics of HTTP Servers"
+    },
+    {
+      "en": "set",
+      "ar": "مجموعة",
+      "firstPage": "functionalDB--index",
+      "firstSection": "Indexing the Data"
+    },
+    {
+      "en": "sockets",
+      "ar": "مقابس",
+      "firstPage": "ci--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "spaghetti",
+      "ar": "شيفرة متشابكة",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "spatial performance",
+      "ar": "أداء مكاني",
+      "firstPage": "dagoba--index",
+      "firstSection": "The Interpreter's Nature"
+    },
+    {
+      "en": "statically typed",
+      "ar": "مُنمَّط الأنواع إحصائيًّا",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "storage events",
+      "ar": "أحداث التخزين",
+      "firstPage": "dagoba--index",
+      "firstSection": "Persistence"
+    },
+    {
+      "en": "strings",
+      "ar": "نصوص",
+      "firstPage": "interpreter--index",
+      "firstSection": "A Tiny Interpreter"
+    },
+    {
+      "en": "subquery",
+      "ar": "استعلام فرعي",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "substructural types",
+      "ar": "أنماط بنيوية فرعية",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "symbol",
+      "ar": "رمز",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "arg-exp"
+    },
+    {
+      "en": "synchronization",
+      "ar": "تزامن",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Traditional HTTP Server Architecture"
+    },
+    {
+      "en": "teleportation",
+      "ar": "انتقال فوري",
+      "firstPage": "dagoba--index",
+      "firstSection": "Future Directions"
+    },
+    {
+      "en": "test runner",
+      "ar": "مشغّل اختبارات",
+      "firstPage": "ci--index",
+      "firstSection": "Project Limitations and Notes"
+    },
+    {
+      "en": "thread",
+      "ar": "خيط",
+      "firstPage": "crawler--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "thread pool",
+      "ar": "مجموعة خيوط",
+      "firstPage": "crawler--index",
+      "firstSection": "The Traditional Approach"
+    },
+    {
+      "en": "threading",
+      "ar": "خيوط",
+      "firstPage": "ci--index",
+      "firstSection": "NOTE: usually we don't run this forever"
+    },
+    {
+      "en": "threads",
+      "ar": "خيوط",
+      "firstPage": "blockcode--index",
+      "firstSection": "Web Applications"
+    },
+    {
+      "en": "timers",
+      "ar": "مؤقتات",
+      "firstPage": "cluster--index",
+      "firstSection": "Summary"
+    },
+    {
+      "en": "tokens",
+      "ar": "رموز",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    },
+    {
+      "en": "transaction processing",
+      "ar": "معالجة معاملات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Prologue"
+    },
+    {
+      "en": "transactions",
+      "ar": "معاملات",
+      "firstPage": "dagoba--index",
+      "firstSection": "Updates"
+    },
+    {
+      "en": "tree shaking",
+      "ar": "هزّ الأشجار",
+      "firstPage": "dagoba--index",
+      "firstSection": "Aliases"
+    },
+    {
+      "en": "turtle graphics",
+      "ar": "رسومات السلحفاة",
+      "firstPage": "blockcode--index",
+      "firstSection": "Goals and Structure"
+    },
+    {
+      "en": "unary method",
+      "ar": "دالة أحادية",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "CLOS and Generic Functions"
+    },
+    {
+      "en": "uniqueness types",
+      "ar": "أنماط التفرّد",
+      "firstPage": "dagoba--index",
+      "firstSection": "Vertex"
+    },
+    {
+      "en": "validators",
+      "ar": "مدقّقات",
+      "firstPage": "event-web-framework--index",
+      "firstSection": "Expanding a Handler"
+    },
+    {
+      "en": "value objects",
+      "ar": "كائنات قيمية",
+      "firstPage": "data-store--index",
+      "firstSection": "dbdb/binary_tree.py"
+    },
+    {
+      "en": "variadic",
+      "ar": "متغيّر العدد",
+      "firstPage": "dagoba--index",
+      "firstSection": "Build a Better Graph"
+    },
+    {
+      "en": "vertices",
+      "ar": "رؤوس",
+      "firstPage": "dagoba--index",
+      "firstSection": "Take One"
+    },
+    {
+      "en": "virtual machine",
+      "ar": "آلة افتراضية",
+      "firstPage": "blockcode--index",
+      "firstSection": "The Nature of Scripts"
+    }
+  ]
+}
