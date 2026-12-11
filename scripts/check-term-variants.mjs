@@ -63,6 +63,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadSenseSplits, splitCovers } from './lib/gloss-shapes.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
@@ -446,6 +447,18 @@ function analyse(course) {
 
   const sites = extractSites(files, flags.maxWords, flags.headings);
 
+  // A term whose two Arabic names are two settled senses is not a variant. The
+  // table lives in docs/term-variants.md and is read here, so the doc and the
+  // tool cannot disagree.
+  const splitByTerm = new Map(loadSenseSplits(root).map((split) => [matchKey(split.en), split]));
+  const splitRows = [];
+  const settled = (en, names) => {
+    const split = splitByTerm.get(matchKey(en));
+    if (!splitCovers(split, names.map((name) => name.key))) return null;
+    if (!splitRows.some((row) => row.en === en)) splitRows.push({ en, names, split });
+    return split;
+  };
+
   // 1. The glossary against itself. Two entries for one English term under two
   // Arabic names is the conflict; two entries that say the same thing in another
   // form (with or without the article) is housekeeping, counted apart.
@@ -454,7 +467,7 @@ function analyse(course) {
   const glossaryRepeats = [];
   for (const [en, names] of glossaryGroups) {
     const entries = names.reduce((n, name) => n + name.count, 0);
-    if (names.length > 1) glossaryConflicts.push({ en, names });
+    if (names.length > 1 && !settled(en, names)) glossaryConflicts.push({ en, names });
     else if (entries > 1) glossaryRepeats.push({ en, ar: names[0].raw, entries });
   }
 
@@ -467,7 +480,7 @@ function analyse(course) {
   );
   const pageVariants = [];
   for (const [en, names] of pageGroups) {
-    if (names.length > 1) pageVariants.push({ en, names });
+    if (names.length > 1 && !settled(en, names)) pageVariants.push({ en, names });
   }
 
   // 3. The pages against the glossary.
@@ -487,7 +500,9 @@ function analyse(course) {
     if (!entries) continue;
     glossed.add(matchKey(en));
     const entryNames = new Set(entries.map((entry) => arabicKey(entry.ar)));
-    const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames)));
+    const split = splitByTerm.get(matchKey(en));
+    const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames))
+      && !(split && split.keys.has(name.key)));
     if (!strays.length) continue;
     const row = {
       en,
@@ -528,6 +543,7 @@ function analyse(course) {
     glossaryConflicts,
     glossaryRepeats,
     pageVariants,
+    senseSplits: splitRows,
     variantSites: pageVariants.reduce((n, row) => n + siteCount(row), 0),
     drift,
     driftSites: drift.reduce((n, row) => n + siteCount(row), 0),
@@ -577,6 +593,14 @@ function printReport(result) {
   if (result.glossaryTerms) console.log(`gloss sites that disagree with their glossary entry: ${result.driftSites} in ${result.drift.length} terms`);
   if (result.glossaryTerms) console.log(`  (plus ${result.numberSites} sites in ${result.numberForms.length} terms that write the entry's term in the other number, reported apart)`);
 
+  if (result.senseSplits.length) {
+    console.log(`\nSENSES THAT SPLIT: ${result.senseSplits.length} term(s) with two names by decision (docs/term-variants.md)`);
+    for (const row of result.senseSplits) {
+      const senses = row.split.senses.map((sense) => `${sense.ar} (${sense.sense})`).join('  /  ');
+      console.log(`   ${row.en}: ${senses}`);
+      if (flags.raw) for (const name of row.names) console.log(`      ${String(name.count).padStart(3)}x  ${name.raw}`);
+    }
+  }
   printRows('GLOSSARY CONFLICTS: one term, two names', result.glossaryConflicts, flags.limit, false, false);
   printRows('PAGE VARIANTS: one term, two names', result.pageVariants, flags.limit, flags.raw, true);
   printRows('DRIFT: the pages name it something the glossary does not', result.drift, flags.limit, true, true);

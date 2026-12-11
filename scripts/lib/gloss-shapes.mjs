@@ -318,6 +318,15 @@ export function loadSenseSplits(root) {
   }));
 }
 
+// True when every name a checker found for one English term is one of the
+// settled senses of that term. Two names are then not a variant, they are two
+// terms, and reporting them is a false positive nobody can clear: both pages are
+// right and the only thing that knows it is the table.
+export function splitCovers(split, keys) {
+  if (!split || !keys.length) return false;
+  return keys.every((key) => split.keys.has(key));
+}
+
 // ---------------------------------------------------- damaged tokens
 
 // A rename must be token-level with explicit affix handling, never a substring
