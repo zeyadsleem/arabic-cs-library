@@ -170,6 +170,19 @@ function resolvePages(course) {
     const files = listMarkdown(dir);
     if (files.length) return { dir, files };
   }
+  // Some courses keep their text outside content/: go-tour's Arabic lives in
+  // src/lib/tour/translations against English in src/lib/tour/source.json. No
+  // gloss shape exists there, so a reader would find nothing to compare, but the
+  // message should name the tree that was found rather than say "no pages".
+  const alternates = [
+    path.join(root, 'src', 'lib', 'tour', 'translations'),
+    path.join(sourceRoot, course, 'translations'),
+  ];
+  for (const dir of alternates) {
+    if (fs.existsSync(dir)) {
+      return { dir, files: [], alternate: path.relative(root, dir) };
+    }
+  }
   return { dir: path.join(contentRoot, course), files: [] };
 }
 
@@ -259,9 +272,14 @@ function groupNames(records, termOf, arabicOf, whereOf) {
 }
 
 function analyse(course) {
-  const { dir: pagesDir, files } = resolvePages(course);
+  const { dir: pagesDir, files, alternate } = resolvePages(course);
   const glossary = readGlossary(course);
-  if (!files.length) throw new Error(`no pages found for ${course}`);
+  if (!files.length) {
+    throw new Error(alternate
+      ? `no pages under content/${course}; this course keeps its text in ${alternate}/ instead,`
+        + ' which carries no gloss pairs, so there is nothing to compare'
+      : `no pages found for ${course}`);
+  }
 
   const { sites, stats } = extractSites(files, {
     maxWords: flags.maxWords,
