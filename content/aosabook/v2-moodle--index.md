@@ -305,7 +305,7 @@ $PAGE->set_url(new moodle_url('/local/greet/index.php'),
 
 إنّما أردت فقط أن ألفت الانتباه إلى صنف المساعد الصغير اللطيف الذي يجعل التعامل مع الروابط أسهل بكثير. ولعلّك تذكّر أنّ استدعاء دالة `add_to_log` أعلاه لم يستعمل صنف المساعد هذا. والحقيقة أنّ واجهة السجلّات البرمجية لا تقبل كائنات `moodle_url`. وهذا النوع من عدم الاتّساق من العلامات النموذجية على قاعدة شيفرة عريقة مثل قاعدة Moodle.
 
-### Line 10: Internationalisation (السطر 10: التعريب (Internationalisation))
+### Line 10: Internationalisation (السطر 10: التعريب)
 
 ```
 $PAGE->set_title(get_string('welcome', 'local_greet'));       // 10
