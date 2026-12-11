@@ -10,9 +10,9 @@
       "prompt": "ماذا تتيح ملفات تعريف الإعدادات؟",
       "options": [
         "إنشاء تهيئات مختلفة وإدارتها لمشاريع أو لغات مختلفة",
-        "حذف الإعدادات",
-        "مزامنة الملفات",
-        "توليد الأنواع"
+        "نسخ الإعدادات احتياطيًّا إلى السحابة",
+        "مزامنة الاختصارات بين أجهزة الفريق",
+        "بينما تتيح تثبيت الإضافات دفعة واحدة"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي أمر ينشئ ملف تعريف؟",
       "options": [
-        "Settings: Open",
+        "Preferences: Open Settings (JSON)",
         "Preferences: Create Settings Profile",
-        "Dev Containers: Add",
-        "Tasks: Run Task"
+        "Preferences: Open Default Settings (JSON)",
+        "بينما الأمر هو Profiles: Import Profile"
       ],
       "answer": [
         "1"

@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "أي فئة إعدادات تضبط تعامل المحرّر مع الملفات والمجلدات ومساحات العمل؟",
       "options": [
-        "Editor",
-        "Terminal",
-        "Extensions",
+        "Editor and Appearance في الإعدادات",
+        "Text Editor and Formatting في الإعدادات",
+        "بينما الفئة الصحيحة هي Workbench and Layout",
         "Files and Workspaces"
       ],
       "answer": [

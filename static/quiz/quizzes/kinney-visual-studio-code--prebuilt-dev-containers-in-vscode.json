@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا يوفّر Visual Studio Code والمجتمع؟",
       "options": [
-        "مشاريع كاملة",
-        "اختبارات جاهزة",
-        "خوادم",
+        "قالبًا واحدًا رسميًّا لا يمكن تعديله",
+        "قائمة إضافات موصى بها لكلّ لغة برمجة",
+        "بينما يوفّر ملفّات Dockerfile فقط بلا أيّ إعدادات",
         "مجموعة غنية من تعريفات حاويات التطوير الجاهزة"
       ],
       "answer": [
@@ -26,9 +26,9 @@
       "prompt": "أي أمر يعرض قائمة التعريفات المعرّفة مسبقًا؟",
       "options": [
         "Dev Containers: Add Dev Container Configuration Files…",
-        "Dev Containers: Rebuild",
-        "Preferences: Create Settings Profile",
-        "Tasks: Run Task"
+        "Dev Containers: Rebuild Container Without Cache",
+        "Dev Containers: Open Container Configuration File",
+        "بينما الأمر هو Dev Containers: Show Container Log"
       ],
       "answer": [
         "0"

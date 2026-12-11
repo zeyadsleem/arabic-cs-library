@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما هذه الصفحة؟",
       "options": [
-        "شرح Emmet",
-        "تمارين جديدة",
+        "شرحًا نظريًّا كاملًا لصيغة اختصارات Emmet",
+        "قائمة بكلّ اختصارات Emmet المتاحة في المحرّر",
         "بعض الحلول الممكنة لتمارين Emmet",
-        "ملخص"
+        "بينما تقدّم تمارين إضافية بلا أيّ حلول"
       ],
       "answer": [
         "2"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي اختصار Emmet ينتج صورة مع المصدر والنص البديل؟",
       "options": [
-        "img>src+alt",
+        "img[src=image.jpg][alt=Placeholder]",
         "img[src='image.jpg'][alt='Placeholder Image']",
-        "figure>img",
-        "picture>img"
+        "img{src='image.jpg',alt='Placeholder Image'}",
+        "بينما الاختصار هو img>src+alt مع النصّ"
       ],
       "answer": [
         "1"
