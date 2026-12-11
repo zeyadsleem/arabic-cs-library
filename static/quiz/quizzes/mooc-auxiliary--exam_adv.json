@@ -1,0 +1,71 @@
+{
+  "id": "mooc/auxiliary/exam_adv",
+  "title": "Exam Adv (اختبار الدورة المتقدمة في البرمجة 15.08.)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/auxiliary/exam_adv//tmc-course-name",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي دورة تُختار في قائمة TMC لجلب قوالب مهام هذا الاختبار؟",
+      "options": [
+        "Programming 2026, Online Exam 4, spring",
+        "Advanced Course in Programming exam 4.6.2022",
+        "Advanced Course in Programming, spring 2026, Online Exam 4",
+        "Advanced Course in Programming, autumn 2026, Online Exam 4"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "اسم الدورة في الخطوات يشمل الفصل ورقم الاختبار، وهو ما يميّزه عن اسم اختبار الدورة الأخرى في المكتبة."
+    },
+    {
+      "id": "/book/mooc/auxiliary/exam_adv//extra-time",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يترتّب على من مُنح وقتاً إضافياً بموجب ترتيبات خاصة؟",
+      "options": [
+        "خمس ساعات، ويجب البدء قبل 17:00",
+        "أربع ساعات، ويجب البدء قبل 18:00",
+        "خمس ساعات، ويجب البدء قبل 18:00",
+        "ست ساعات، ويجب البدء قبل 16:00"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الوقت الإضافي يرفع المدة إلى خمس ساعات ويزيح آخر بداية إلى الخامسة مساءً لا السادسة."
+    },
+    {
+      "id": "/book/mooc/auxiliary/exam_adv//start-button",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله زر START THE EXAM! في صفحة الاختبار؟",
+      "options": [
+        "يقدّم حلولك إلى الخادم مباشرةً",
+        "يفتح قوالب المهام في VS Code",
+        "يسجّلك في الاختبار تلقائياً",
+        "يبدأ وقت الاختبار المخصّص لك"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الوقت يبدأ بالضغط على الزر، ولهذا تُقرأ التعليمات وتُجلب القوالب قبل الوصول إليه."
+    },
+    {
+      "id": "/book/mooc/auxiliary/exam_adv//server-confirmation",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تتأكد أن مهامك وصلت إلى الخادم؟",
+      "options": [
+        "بظهور اسم القالب ووقت التقديم",
+        "بانتهاء وقت الاختبار المخصّص لك",
+        "بوصول بريد تأكيد لكل مهمة",
+        "بعلامة صحّ تظهر داخل VS Code"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة تُحيل إلى صفحة الخادم: «تكون مهمة البرمجة قد وصلت إلى الخادم إذا استطعت رؤية اسم قالب المهمة والوقت الذي قدّمت فيه المهمة»."
+    }
+  ]
+}
