@@ -474,6 +474,39 @@ The examples are what tell the three apart, which is why every row carries the
 file and line of each term. A count said twenty-one problems; the examples said
 about four.
 
+**The rest of the table, read off the glosses.** Each pair below was checked
+against every bold bilingual gloss in the library rather than taken on trust: the
+count is gloss sites, and a pair is written in only where the glosses already agree
+with it. Anything that disagrees is left out and listed after them.
+
+- **method is طريقة**, plural الطرائق and الطرق (29 glosses; no course uses another word).
+- **function is دالة**, plural الدوال (26 glosses).
+- **indirection is الوصول غير المباشر** (6 glosses; one crafting-interpreters site said
+  طبقة استدلال and is corrected on terms/tail-rejected-forms).
+- **debugging is تصحيح الأخطاء** (22 glosses, plus one التصحيح).
+- **return value is قيمة الإرجاع** (6 glosses).
+- **bogo sort is ترتيب بوغو** (4).
+- **hash is التجزئة** (3).
+- **throughput is الإنتاجية** (4).
+- **monitoring is المراقبة** (1).
+- **empty string is سلسلة فارغة** (2).
+- **acknowledgment is إقرار for a formal acknowledgment of receipt.** **acknowledgment
+  is شكر وتقدير for a book's acknowledgments section** (aosabook 8.6 is the second).
+- **instance is نسخة**, plural النسخ (11 glosses; three sites still say مثيلات in
+  mit-6100l and الموضوع in kinney, which the check reports rather than hides).
+- **backend is الواجهة الخلفية**, plural الواجهات الخلفية (5 glosses; one الخلفية).
+- **variation is تنويع for a variant of a proof or an argument.** **variation is
+  التفاوت for spread or dispersion.** Both are right in their own sense; the split is
+  the ruling, and a checker that reports one as a second name for the other is
+  missing the split, not finding a defect.
+
+Four pairs are deliberately absent, because the library does not agree with them
+yet and a ruling written in while the pages say otherwise only turns the check red:
+boolean (the glosses say منطقي in fourteen sites across six courses, while introtcs
+prose says البوليانية forty-seven times), NULL (القيمة الفارغة once, قيمة غير معروفة
+once), DEFAULT (its one gloss says مفتاح أساسي, a wrong gloss rather than a naming
+choice), and tuple (الصفوف and صف across twenty-four sites; no course glosses it زوج).
+
 ## What the tools cannot see
 
 Four failure shapes have reached main while both checkers were green. Each is
@@ -506,6 +539,12 @@ immutable). The same bug on a term that collides with nothing is invisible to
 both tools, which is the reason it is written down here rather than left as a
 fixed defect: the shape will recur, and the fix is to read the sentence, not to
 run the gate again.
+
+**5. A gloss split across a line.** `**Boolean (نوعاً منطقيّاً)**` wraps after
+نوعاً, and a reader of the rendered page sees the whole pair. A checker that cuts at
+the line break sees a gloss whose Arabic is نوعاً, which is a different word, and
+reports a mis-gloss that is not there. Read the rendered page before reporting one.
+
 
 ## Typos are not this pass
 
