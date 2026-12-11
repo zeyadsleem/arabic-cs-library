@@ -146,6 +146,14 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
         if (longest - Math.max(...others) > longest * LONGEST_MARGIN) {
           warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
         }
+        // The mirror defect: a correct option that is clearly shorter than every
+        // distractor is just as exploitable, so measure the other direction too.
+        // A course can sit at zero warnings under the one-way rule and still have
+        // the answer as the shortest option in a third of its questions.
+        const shortestOther = Math.min(...others);
+        if (shortestOther - longest > shortestOther * LONGEST_MARGIN) {
+          warnings.push(`${where}: correct option is ${Math.round(((shortestOther - longest) / shortestOther) * 100)}% shorter than every distractor`);
+        }
       }
     }
     const explanation = q.explanation ?? '';
