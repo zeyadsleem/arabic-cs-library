@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-pgadmin/index",
-  "title": "تثبيت pgAdmin",
+  "title": "Installation of pgAdmin (تثبيت pgAdmin)",
   "version": 1,
   "questions": [
     {
