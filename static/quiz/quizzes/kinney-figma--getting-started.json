@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر لوحة الأوامر؟",
       "options": [
-        "بـ`Shift-A`",
+        "بـ`Shift-A` على الإطار المحدّد في اللوحة اليمنى",
         "بـ`Control-Shift-?`",
-        "بـ`Space`",
+        "بمفتاح `Space`",
         "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`"
       ],
       "answer": [
