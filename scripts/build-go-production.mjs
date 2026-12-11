@@ -20,6 +20,37 @@ import {
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
+/** Write `content/go-production/glossary.json` from the authored source.
+ *
+ * `content/go-production/` is wiped on every run, so the pairs cannot live
+ * there, and `scripts/build-content.mjs` reads `content/<course>/glossary.json`
+ * to build `src/lib/generated/glossaries.json`. The pairs therefore live in
+ * `content-src/go-production-glossary.json`, in the same shape the other
+ * courses use. No source file means no glossary file.
+ */
+const writeGlossary = (outputDirectory) => {
+  const sourcePath = path.join(root, 'content-src', 'go-production-glossary.json');
+  if (!fs.existsSync(sourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      ...(term.note ? { note: term.note } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: BOOK_ID,
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`${BOOK_ID}: ${terms.length} glossary terms`);
+};
+
 const main = () => {
   const outputDirectory = path.join(root, 'content', BOOK_ID);
   const structurePath = path.join(root, 'content', `${BOOK_ID}-structure.json`);
@@ -58,6 +89,8 @@ const main = () => {
       if (section) section.title = translation.title;
     }
   }
+
+  writeGlossary(outputDirectory);
 
   fs.writeFileSync(structurePath, `${JSON.stringify(structure, null, 2)}\n`);
 
