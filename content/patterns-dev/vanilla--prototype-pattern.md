@@ -5,7 +5,7 @@ source: https://www.patterns.dev/vanilla/prototype-pattern/
 ---
 في أدبيات أنماط التصميم (design patterns) الكلاسيكية، يتعلق **النموذج الأولي (prototype)** بـ*الاستنساخ*: تحتفظ بكائن قالب، ثم تستخرج نسخًا منه كلما احتجت نسخة جديدة. كان هذا التصور منطقيًا في C++ وSmalltalk، حيث كان إنشاء كائن من صنف يعني استدعاء دالة منشئة تعيد تشغيل شيفرة الإعداد في كل مرة.
 
-يعكس JavaScript هذا النمط. فالاستنساخ ما زال مهمًا — سننظر لاحقًا إلى `structuredClone` وHTML `` — لكن *اللغة نفسها* مبنية على آلية نموذج أولي تفعل شيئًا لا يستطيع الاستنساخ الكلاسيكي فعله: **التفويض (delegation)**. يمكن للكائن أن يسلّل عمليات البحث إلى كائن آخر في وقت التشغيل، من دون أي نسخة. هذه هي الآلية التي تجعل `class` تعمل، وهي الجزء المحدد من النمط الذي يجعله مثيرًا للاهتمام في JavaScript.
+يعكس JavaScript هذا النمط. فالاستنساخ ما زال مهمًا — سننظر لاحقًا إلى `structuredClone` وHTML  — لكن *اللغة نفسها* مبنية على آلية نموذج أولي تفعل شيئًا لا يستطيع الاستنساخ الكلاسيكي فعله: **التفويض (delegation)**. يمكن للكائن أن يسلّل عمليات البحث إلى كائن آخر في وقت التشغيل، من دون أي نسخة. هذه هي الآلية التي تجعل `class` تعمل، وهي الجزء المحدد من النمط الذي يجعله مثيرًا للاهتمام في JavaScript.
 
 يستعرض هذا المقال جانبَي النمط: النموذج الأولي بوصفه تفويضًا (الشكل الأصلي في JavaScript)، والنموذج الأولي بوصفه قالبًا (شكل الاستنساخ)، مع واجهات برمجية حديثة ستستخدمها فعليًا في عام 2025.
 
@@ -101,9 +101,9 @@ return Object.assign(copy, structuredClone({ ...instance }));
 
 يمنحك `Object.create(proto)` كائنًا جديدًا على سلسلة النماذج الأولي الصحيحة، كي يستمر عمل `instanceof`. ويجري `structuredClone({ ...instance })` نسخًا عميقًا للخصائص الذاتية. وبدمجهما، تكون قد أعدت بناء الأصل. هذا أقرب ما يصل إليه JavaScript إلى فكرة «النموذج الأولي بوصفه قالبًا» في GoF، وهو مفيد للاحتفاظ به في جعبتك لأشياء مثل مكدسات التراجع في المحررات أو بانئات بيانات الاختبار.
 
-## HTML `` is the DOM’s prototype pattern (عنصر HTML `` هو نمط النموذج الأولي في DOM)
+## HTML  is the DOM’s prototype pattern (عنصر HTML  هو نمط النموذج الأولي في DOM)
 
-يأتي المتصفح بنمط نموذج أولي مدمج لعُقد DOM. ضع ترميزًا خاملًا داخل ``، واستنسخه كلما احتجت نسخة جديدة، ثم أدرجه في الشجرة الحية:
+يأتي المتصفح بنمط نموذج أولي مدمج لعُقد DOM. ضع ترميزًا خاملًا داخل ، واستنسخه كلما احتجت نسخة جديدة، ثم أدرجه في الشجرة الحية:
 
 ```javascript
 <template id="card">
@@ -169,7 +169,7 @@ headers["__proto__"] = "and this is just a string, not a security hole";
 | --- | --- |
 | مشاركة السلوك بين كائنات متشابهة كثيرة | `class` (أو `Object.create`) — تفويض عبر سلسلة النموذج الأولي |
 | إنشاء متغير معدل من تكوين | الانتشار بعمق واحد، و`structuredClone` للعناصر المتداخلة |
-| إعادة استخدام شجرة فرعية من DOM مرات كثيرة | `` + `cloneNode(true)` |
+| إعادة استخدام شجرة فرعية من DOM مرات كثيرة |  + `cloneNode(true)` |
 | توليد بيانات اختبار بقيم افتراضية منطقية | دالة باني مع استبدالات قابلة للنشر |
 | إنشاء قاموس آمن للمفتاح والقيمة | `Object.create(null)` أو `Map` |
 | تكرار نسخة من صنف | `Object.create(getPrototypeOf(x))` + نسخ عميق للخصائص الذاتية |
@@ -178,6 +178,6 @@ headers["__proto__"] = "and this is just a string, not a security hole";
 
 - [الوراثة وسلسلة النموذج الأولي](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) - MDN
 - [structuredClone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone) - MDN
-- [عنصر HTML ``](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) - MDN
+- [عنصر HTML ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) - MDN
 - [شرح تلوث النموذج الأولي](https://snyk.io/blog/javascript-prototype-pollution/) - Snyk
 - [اقتراح Records and Tuples](https://github.com/tc39/proposal-record-tuple) - TC39

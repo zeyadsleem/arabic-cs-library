@@ -3,7 +3,7 @@ title: "Prefetch (الجلب المسبق)"
 lang: ar
 source: https://www.patterns.dev/vanilla/prefetch/
 ---
-الجلب المسبق (prefetch) (``) هو تحسين للمتصفح يتيح لنا جلب الموارد التي قد تكون مطلوبة للمسارات (routes) أو الصفحات اللاحقة قبل أن نحتاج إليها. ويمكن تحقيق الجلب المسبق بعدة طرق. ويمكن تحقيق ذلك بشكل مصرَّح به في HTML (كما في المثال أدناه)، أو عبر ترويسة HTTP (`Link: ; rel=prefetch`)، أو عبر [Service Workers](https://googlechrome.github.io/samples/service-worker/prefetch/)، أو عبر وسائل أكثر تخصيصًا مثل Webpack.
+الجلب المسبق (prefetch) () هو تحسين للمتصفح يتيح لنا جلب الموارد التي قد تكون مطلوبة للمسارات (routes) أو الصفحات اللاحقة قبل أن نحتاج إليها. ويمكن تحقيق الجلب المسبق بعدة طرق. ويمكن تحقيق ذلك بشكل مصرَّح به في HTML (كما في المثال أدناه)، أو عبر ترويسة HTTP (`Link: ; rel=prefetch`)، أو عبر [Service Workers](https://googlechrome.github.io/samples/service-worker/prefetch/)، أو عبر وسائل أكثر تخصيصًا مثل Webpack.
 
 ```javascript
 <link rel="prefetch" href="/pages/next-page.html" />

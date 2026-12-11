@@ -63,7 +63,7 @@ source: https://www.patterns.dev/vanilla/third-party/
 
 **ينطبق على:** السكربتات غير الحرجة (مديرو الوسوم، التحليلات)
 
-تنزيل JavaScript وتنفيذه متزامن افتراضيًا، ويمكنه حجب محلّل HTML وبناء DOM في الخيط الرئيسي (main thread). ويؤدي استخدام سمتَي [async](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-async) أو [defer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-defer) في العنصر [``](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) إلى إخبار المتصفح بتنزيل السكربتات بشكل غير متزامن (async). ويمكنك استخدامهما لتنزيل أي سكربت ليس ضروريًا لمسار العرض الحرج (critical rendering path) (مثل المكوّن الرئيسي لواجهة المستخدم)
+تنزيل JavaScript وتنفيذه متزامن افتراضيًا، ويمكنه حجب محلّل HTML وبناء DOM في الخيط الرئيسي (main thread). ويؤدي استخدام سمتَي [async](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-async) أو [defer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-defer) في العنصر [](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) إلى إخبار المتصفح بتنزيل السكربتات بشكل غير متزامن (async). ويمكنك استخدامهما لتنزيل أي سكربت ليس ضروريًا لمسار العرض الحرج (critical rendering path) (مثل المكوّن الرئيسي لواجهة المستخدم)
 
 - **`defer`**: يُجلب السكربت بالتوازي أثناء تنفيذ المحلّل، ويصبح تنفيذ السكربت مؤجَّلًا (defer) حتى يكتمل التحليل (parse). وينبغي أن يكون التأجيل هو الخيار الافتراضي لتأجيل التنفيذ حتى ما بعد بناء DOM.
 - **`async`**: يُجلب السكربت بالتوازي أثناء التحليل، لكن يُنفَّذ فور توفره عندما يحجب المحلّل. أما سكربتات الوحدات ذات الاعتماديات، فيُنفَّذ السكربت وجميع اعتمادياته في طابور التأجيل (defer queue). استخدم `async` للسكربتات التي تحتاج إلى التشغيل مبكرًا في عملية التحميل. على سبيل المثال، قد ترغب في تنفيذ سكربتات تحليلات معيّنة مبكرًا دون فقدان أي بيانات تحميل مبكر للصفحة.
@@ -195,7 +195,7 @@ source: https://www.patterns.dev/vanilla/third-party/
 <script type="text/partytown">// Third-party analytics scripts</script>
 ```
 
-توفّر المكتبة أيضًا [مكوّن Partytown لـReact](https://github.com/BuilderIO/partytown#react) يمكنك تضمينه مباشرة في مشاريع React أو Next.js. ويمكن تضمينه في المستند `` كما هو موضح أدناه لمستند Next.js.
+توفّر المكتبة أيضًا [مكوّن Partytown لـReact](https://github.com/BuilderIO/partytown#react) يمكنك تضمينه مباشرة في مشاريع React أو Next.js. ويمكن تضمينه في المستند  كما هو موضح أدناه لمستند Next.js.
 
 ```javascript
 import { Partytown } from '@builder.io/partytown/react';
@@ -245,7 +245,7 @@ return (
 
 صدر Next.js 11 في منتصف عام 2021 مع مكوّنات قائمة على منهجية [Conformance](https://web.dev/conformance/) التي قدّمها فريق Aurora من Google. وConformance نظام يوفّر حلولًا وقواعد مصمَّمة بعناية لدعم التحميل الأمثل ومؤشرات Web Vitals الأساسية. ويحوّل Conformance أفضل الممارسات إلى مجموعات قواعد يمكن للمطورين تنفيذها بسهولة. وتشكل الإعدادات الافتراضية القوية والقواعد القابلة للتنفيذ أساس هذا النظام. فهي تجعل من السهل على المطورين فعل الصواب وتمنع تسلل الأنماط المضادة.
 
-ويستخدم [مكوّن Script في Next.js](https://nextjs.org/docs/basic-features/script) منهجية conformance من خلال توفير قالب قابل للتخصيص يحسّن أداء التحميل. ويغلّف مكوّن Script الوسم `` ويتيح لك ضبط أولوية التحميل لسكربتات الأطراف الثالثة باستخدام السمة strategy. ويمكن أن تأخذ السمة strategy ثلاث قيم.
+ويستخدم [مكوّن Script في Next.js](https://nextjs.org/docs/basic-features/script) منهجية conformance من خلال توفير قالب قابل للتخصيص يحسّن أداء التحميل. ويغلّف مكوّن Script الوسم  ويتيح لك ضبط أولوية التحميل لسكربتات الأطراف الثالثة باستخدام السمة strategy. ويمكن أن تأخذ السمة strategy ثلاث قيم.
 
 - beforeInteractive: استخدم هذا مع السكربتات الحرجة التي ينبغي أن ينفّذها المتصفح قبل أن تصبح الصفحة تفاعلية (interaction). (مثل الكشف عن الروبوتات)
 - afterInteractive: استخدم هذا مع السكربتات التي يمكن للمتصفح تشغيلها بعد أن تصبح الصفحة تفاعلية. (مثل مديري الوسوم) وهذه هي الاستراتيجية الافتراضية المطبَّقة، وهي مكافئة لتحميل السكربت باستخدام `defer`
