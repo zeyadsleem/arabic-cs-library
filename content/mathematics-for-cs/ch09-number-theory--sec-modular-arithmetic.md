@@ -1,10 +1,10 @@
 ---
-title: "الحساب النمطي"
+title: "9.6 Modular Arithmetic (الحساب النمطي)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# الحساب النمطي
+# 9.6 Modular Arithmetic (الحساب النمطي)
 
 في الصفحة الأولى من تحفته في علم الأعداد، *Disquisitiones Arithmeticae*، أدخل غاوس مفهوم «التطابق» (congruence). وغاوس رجل آخر من الذين كانوا يُخرجون بين الحين والحين فكرةً لا بأس بها، فلنلقِ نظرة على هذه الفكرة.
 

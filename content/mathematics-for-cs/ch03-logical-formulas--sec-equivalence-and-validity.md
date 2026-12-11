@@ -1,12 +1,12 @@
 ---
-title: "التكافؤ والصلاحية"
+title: "3.3 Equivalence and Validity (التكافؤ والصلاحية)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# التكافؤ والصلاحية
+# 3.3 Equivalence and Validity (التكافؤ والصلاحية)
 
-## الاستلزامات وعكس النقيض
+## 3.3.1 Implications and Contrapositives (الاستلزامات وعكس النقيض)
 
 هل تقول هاتان الجملتان الشيء نفسه؟
 
@@ -70,7 +70,7 @@ P & Q & P \Rightarrow Q & Q \Rightarrow P & (P \Rightarrow Q) \land (Q \Rightarr
 
 العمود الرابع الذي يعطي قيم الصدق لـ\((P \Rightarrow Q) \land (Q \Rightarrow P)\) هو نفسه العمود السادس الذي يعطي قيم الصدق لـ\(P \iff Q\)، وهذا يؤكّد أن عطف الاستلزامين مكافئ لعبارة على صورة «إذا وفقط إذا».
 
-## الصلاحية وقابلية الإرضاء
+## 3.3.2 Validity and Satisfiability (الصلاحية وقابلية الإرضاء)
 
 **الصيغة الصالحة** (valid) هي التي تكون صادقة دائمًا، أيًّا كانت قيم الصدق التي قد تأخذها متغيّراتها. وأبسط مثال على ذلك هو
 
