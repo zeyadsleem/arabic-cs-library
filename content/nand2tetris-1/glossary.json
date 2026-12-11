@@ -1,0 +1,61 @@
+{
+  "course": "nand2tetris-1",
+  "source": "The Elements of Computing Systems (Projects 1-6)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "API",
+      "ar": "واجهة برمجة تطبيقات",
+      "firstPage": "project06--index",
+      "firstSection": ""
+    },
+    {
+      "en": "assembler",
+      "ar": "مُجمِّع",
+      "firstPage": "project04--index",
+      "firstSection": ""
+    },
+    {
+      "en": "assembly",
+      "ar": "لغة تجميع",
+      "firstPage": "project04--index",
+      "firstSection": ""
+    },
+    {
+      "en": "demultiplexor",
+      "ar": "مُزاوِد عكسي",
+      "firstPage": "project01--index",
+      "firstSection": ""
+    },
+    {
+      "en": "flip-flop",
+      "ar": "قلب ثنائي",
+      "firstPage": "project03--index",
+      "firstSection": ""
+    },
+    {
+      "en": "hardware platform",
+      "ar": "منصة عتاد",
+      "firstPage": "project04--index",
+      "firstSection": ""
+    },
+    {
+      "en": "hardware simulator",
+      "ar": "محاكي العتاد",
+      "firstPage": "project01--index",
+      "firstSection": ""
+    },
+    {
+      "en": "instruction memory",
+      "ar": "ذاكرة تعليمات",
+      "firstPage": "project04--index",
+      "firstSection": ""
+    },
+    {
+      "en": "multiplexor",
+      "ar": "مُزاوِد",
+      "firstPage": "project01--index",
+      "firstSection": ""
+    }
+  ]
+}
