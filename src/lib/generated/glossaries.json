@@ -16326,6 +16326,139 @@
       }
     ]
   },
+  "ocaml-cs3110": {
+    "course": "ocaml-cs3110",
+    "source": "OCaml Programming: Correct + Efficient + Beautiful (cs3110.github.io)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "algebraic data types",
+        "ar": "أنواع البيانات الجبرية",
+        "firstPage": "intro--index",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "binary search tree, BST",
+        "ar": "شجرة البحث الثنائية",
+        "firstPage": "ds--index",
+        "firstSection": "9.3.1"
+      },
+      {
+        "en": "dynamic scope",
+        "ar": "قاعدة النطاق الديناميكي",
+        "firstPage": "interp--index",
+        "firstSection": "10.4.2"
+      },
+      {
+        "en": "exhaustiveness",
+        "ar": "شمول",
+        "firstPage": "data--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "garbage collection",
+        "ar": "جمع القمامة",
+        "firstPage": "intro--index",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "Generators",
+        "ar": "مولّدات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "Global Invariant",
+        "ar": "ثابت كلي",
+        "firstPage": "ds--index",
+        "firstSection": "9.3.2"
+      },
+      {
+        "en": "Interleaving",
+        "ar": "تداخل",
+        "firstPage": "conc--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "lexical scope",
+        "ar": "قاعدة النطاق المعجمي",
+        "firstPage": "interp--index",
+        "firstSection": "10.4.2"
+      },
+      {
+        "en": "Local Invariant",
+        "ar": "ثابت محلي",
+        "firstPage": "ds--index",
+        "firstSection": "9.3.2"
+      },
+      {
+        "en": "Manipulators",
+        "ar": "معالِجات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات",
+        "firstPage": "intro--index",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "Parallelism",
+        "ar": "توازي",
+        "firstPage": "conc--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "parametric polymorphism",
+        "ar": "تعدد الأشكال الوسيطي",
+        "firstPage": "intro--index",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "partial correctness",
+        "ar": "صحة جزئية",
+        "firstPage": "correctness--index",
+        "firstSection": "8.7.6"
+      },
+      {
+        "en": "Preservation",
+        "ar": "حفظ",
+        "firstPage": "interp--index",
+        "firstSection": "10.5.3"
+      },
+      {
+        "en": "Progress",
+        "ar": "تقدم",
+        "firstPage": "interp--index",
+        "firstSection": "10.5.3"
+      },
+      {
+        "en": "Queries",
+        "ar": "استعلامات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "total correctness",
+        "ar": "صحة كلية",
+        "firstPage": "correctness--index",
+        "firstSection": "8.7.6"
+      },
+      {
+        "en": "type inference",
+        "ar": "استدلال الأنواع",
+        "firstPage": "intro--index",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "well-typed",
+        "ar": "جيد الأنواع",
+        "firstPage": "interp--index",
+        "firstSection": "10.5"
+      }
+    ]
+  },
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
