@@ -22,7 +22,10 @@
 //   - every question in a file sharing the same answer position, in files of five or
 //     more questions: in a shorter file the pattern is ordinary chance (25% at two
 //     questions, 6.25% at three, 1.56% at four)
-//   - a correct option that is the longest of its four
+//   - a correct option that is clearly longer than every distractor
+//     (see LONGEST_MARGIN below: a strict "any character longer" rule
+//     rewards padding distractors with filler, which is the same defect
+//     wearing the other hat, so only a real margin is worth flagging)
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -133,7 +136,16 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
       positions.push(a);
       if (options.length === 4) {
         const others = options.filter((_, j) => j !== a).map((o) => o.length);
-        if (options[a].length > Math.max(...others)) warnings.push(`${where}: correct option is the longest`);
+        // A correct option that is merely a character or two longer than its
+        // distractors is not a tell. Flagging it invites padding the distractors
+        // with filler words, which hides the real problem and reads badly, so
+        // warn only when the answer is longer than every distractor by more than
+        // LONGEST_MARGIN of its own length: that is a margin a reader can exploit.
+        const longest = options[a].length;
+        const LONGEST_MARGIN = 0.15;
+        if (longest - Math.max(...others) > longest * LONGEST_MARGIN) {
+          warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
+        }
       }
     }
     const explanation = q.explanation ?? '';
