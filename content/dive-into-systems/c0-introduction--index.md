@@ -1,5 +1,5 @@
 ---
-title: "0. Introduction (مقدّمة)"
+title: "0. مقدّمة"
 lang: ar
 source: https://diveintosystems.org/book/introduction.html
 ---

@@ -1,5 +1,5 @@
 ---
-title: "11. Storage and the Memory Hierarchy (التخزين وهرم الذاكرة)"
+title: "11. التخزين وهرم الذاكرة"
 lang: ar
 source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 ---

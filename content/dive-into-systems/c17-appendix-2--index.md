@@ -1,5 +1,5 @@
 ---
-title: "17. Appendix 2: Using Unix (الملحق 2: استخدام Unix)"
+title: "17. الملحق 2: استخدام Unix"
 lang: ar
 source: https://diveintosystems.org/book/Appendix2/index.html
 ---

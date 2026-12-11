@@ -1,5 +1,5 @@
 ---
-title: "10. Key Assembly Takeaways (خلاصات أساسية في لغة التجميع)"
+title: "10. خلاصات أساسية في لغة التجميع"
 lang: ar
 source: https://diveintosystems.org/book/C10-asm_takeaways/index.html
 ---
