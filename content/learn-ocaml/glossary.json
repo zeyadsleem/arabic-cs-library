@@ -1,0 +1,112 @@
+{
+  "course": "learn-ocaml",
+  "source": "Learn Programming with OCaml",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "backtracking",
+      "ar": "التتبّع الخلفي",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.14 Solving the N-Queens Problem"
+    },
+    {
+      "en": "constructor",
+      "ar": "الباني",
+      "firstPage": "first-steps--index",
+      "firstSection": "Exceptions"
+    },
+    {
+      "en": "Floyd-Warshall",
+      "ar": "فلويد-وارشال",
+      "firstPage": "graphs--index",
+      "firstSection": "Adjacency Matrices"
+    },
+    {
+      "en": "functor",
+      "ar": "دالة وصفية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.11 Logo Turtle",
+      "note": "the page's ten earlier renderings were settled to this one: الدالّية المحدِّدة الوسائط, مُمَيِّز, المُبَرْمِجات, الفونكتور, دالة رافدة, دالة تصنيف, دالة دالية, دالة تصنيفية"
+    },
+    {
+      "en": "garbage collector",
+      "ar": "جامع القمامة",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "Automatic Memory Management"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.3 Hash Tables"
+    },
+    {
+      "en": "infix",
+      "ar": "ترتيب داخلي",
+      "firstPage": "arrays--index",
+      "firstSection": "Ropes"
+    },
+    {
+      "en": "logical and",
+      "ar": "العطف المنطقي",
+      "firstPage": "arrays--index",
+      "firstSection": "Reading"
+    },
+    {
+      "en": "module",
+      "ar": "وحدة نمطية",
+      "firstPage": "first-steps--index",
+      "firstSection": "The Command Line",
+      "note": "module is الوحدة النمطية on every page; وحدة alone is unit, so the two are never confused"
+    },
+    {
+      "en": "polymorphic",
+      "ar": "متعدّد الأشكال",
+      "firstPage": "first-steps--index",
+      "firstSection": "Polymorphism"
+    },
+    {
+      "en": "signature",
+      "ar": "توقيعة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.11 Logo Turtle"
+    },
+    {
+      "en": "sorting",
+      "ar": "الترتيب",
+      "firstPage": "sorting--index",
+      "firstSection": "12. Sorting Algorithms"
+    },
+    {
+      "en": "stack overflow",
+      "ar": "تجاوز سعة المكدس",
+      "firstPage": "first-steps--index",
+      "firstSection": "Right-to-Left and Left-to-Right Iterators on Lists"
+    },
+    {
+      "en": "tail-recursive",
+      "ar": "عودية ذيلية",
+      "firstPage": "first-steps--index",
+      "firstSection": "Tail Calls"
+    },
+    {
+      "en": "type-checking",
+      "ar": "التحقق من الأنواع",
+      "firstPage": "first-steps--index",
+      "firstSection": "Type-Checking"
+    },
+    {
+      "en": "unit",
+      "ar": "وحدة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.4 The Mandelbrot Set",
+      "note": "the type is written `unit` in code; وحدة is the word kept for it in prose, and module takes the qualifier نمطية"
+    },
+    {
+      "en": "well-typed",
+      "ar": "سليم النوع",
+      "firstPage": "working-environment--index",
+      "firstSection": "1.2 A First OCaml Program"
+    }
+  ]
+}
