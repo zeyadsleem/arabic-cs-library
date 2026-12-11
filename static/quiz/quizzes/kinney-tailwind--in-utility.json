@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (عنصر سلف)**.»"
     },
     {
       "id": "b-ancestor",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (عنصر سلف)**.»"
     }
   ]
 }
