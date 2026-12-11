@@ -1,5 +1,5 @@
 ---
-title: "defer والأنواع المرجعية"
+title: "defer (defer والأنواع المرجعية)"
 ---
 
 ## switch بلا تعبير

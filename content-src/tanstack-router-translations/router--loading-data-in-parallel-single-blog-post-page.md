@@ -1,5 +1,5 @@
 ---
-title: "التحميل المتوازي: صفحة التدوينة المفردة"
+title: "Loading Data in Parallel: Single Blog Post Page (التحميل المتوازي: صفحة التدوينة المفردة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

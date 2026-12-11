@@ -1,5 +1,5 @@
 ---
-title: "استعلام مركّب للمهمة المكتملة"
+title: "Complex query logic (استعلام مركّب للمهمة المكتملة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=1202s"
 ---

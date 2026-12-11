@@ -1,5 +1,5 @@
 ---
-title: "التثبيت (Installation)"
+title: "Installation (التثبيت (Installation))"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

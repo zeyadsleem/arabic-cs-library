@@ -1,5 +1,5 @@
 ---
-title: "التحميل المتوازي: صفحة التدوينة المفردة"
+title: "Loading Data in Parallel: Single Blog Post Page (التحميل المتوازي: صفحة التدوينة المفردة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=8507s"
 ---

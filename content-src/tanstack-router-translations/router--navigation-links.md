@@ -1,5 +1,5 @@
 ---
-title: "روابط التنقّل (Navigation Links)"
+title: "Navigation Links (روابط التنقّل)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

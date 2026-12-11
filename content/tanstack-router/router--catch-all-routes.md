@@ -1,5 +1,5 @@
 ---
-title: "المسارات الشاملة (Catch-All Routes)"
+title: "Catch-All Routes (المسارات الشاملة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=3786s"
 ---

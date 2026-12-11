@@ -22,7 +22,7 @@ title: "Recitation 8 (الجلسة التطبيقية 8: الاستدعاء ال
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 16: الاستدعاء الذاتي على **Recursion on Non-Numerics (غير الأعداد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/). ويعرض ملخّصها **Recursion (الاستدعاء الذاتي)** كما في المحاضرتين 15 و16.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 16: الاستدعاء الذاتي على **recursion on non-numerics (الاستدعاء الذاتي على غير الأعداد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/). ويعرض ملخّصها **Recursion (الاستدعاء الذاتي)** كما في المحاضرتين 15 و16.
 
 ## Reminders (تذكيرات)
 
@@ -49,7 +49,7 @@ title: "Recitation 8 (الجلسة التطبيقية 8: الاستدعاء ال
 ### Examples of tasks that can use recursion (أمثلة على مهام يمكن أن تستعمل الاستدعاء الذاتي)
 
 - **Fibonacci (فيبوناتشي)**.
-- **Towers of Hanoi (أبراج هانوي)**.
+- **Towers of Hanoi (برج هانوي)**.
 - المتتاليات (مثل الهندسية والحسابية إلخ…).
 - ضرب أو جمع أو طرح متتاليات.
 

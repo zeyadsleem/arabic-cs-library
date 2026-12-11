@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من معاملات البحث بـZod"
+title: "Validating Search Params with Zod (التحقّق من معاملات البحث بـZod)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

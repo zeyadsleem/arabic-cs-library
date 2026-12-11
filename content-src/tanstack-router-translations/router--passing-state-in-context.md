@@ -1,5 +1,5 @@
 ---
-title: "تمرير الحالة في السياق (Passing State in Context)"
+title: "Passing State in Context (تمرير الحالة في السياق)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

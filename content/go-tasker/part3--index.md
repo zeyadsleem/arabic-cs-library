@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على الجزء الثالث"
+title: "Attachments models and DTOs (نظرة عامة على الجزء الثالث)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=0s"
 ---

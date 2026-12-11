@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مهمة: من الخدمة إلى الاستعلام"
+title: "Create todo method (إنشاء مهمة: من الخدمة إلى الاستعلام)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=213s"
 ---

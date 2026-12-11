@@ -1,15 +1,15 @@
 ---
-title: "دور معماري الواجهات الأمامية"
+title: "The Frontend Architect Role (دور معماري الواجهات الأمامية)"
 lang: ar
 ---
 
 <p>الدرس 6 من 38 · الأساسيات · 6 دقيقة و31 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996079318?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="دور معماري الواجهات الأمامية — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996079318?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The Frontend Architect Role (دور معماري الواجهات الأمامية) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/the-frontend-architect-role/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/1.6%20The%20Frontend%20Architect%20Role.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><strong>كتاب:</strong> <a href="https://staffeng.com/book" target="_blank" rel="noopener noreferrer">Staff Engineer</a> بقلم ويل لارسون</li>
@@ -18,7 +18,7 @@ lang: ar
 <li><strong>مقال:</strong> <a href="https://noidea.dog/glue" target="_blank" rel="noopener noreferrer">أن تكون صمغًا</a> بقلم تانيا رايلي</li>
 <li><strong>محادثة:</strong> <a href="https://www.youtube.com/watch?v=KClAPipnKqw" target="_blank" rel="noopener noreferrer">القيادة التقنية وعمل الصمغ</a> بقلم تانيا رايلي</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> هذا هو السؤال الذي يخشاه كل معماري: ما الذي تقوله إنك تفعله هنا؟ وسبب صعوبة الإجابة عنه أنه لا يوجد وصف وظيفي جامع لما يُفترض أن يفعله المعماري. لكننا في هذا الفيديو سنتحدث عن أكثر المسؤوليات شيوعًا التي يمكنك توقعها ممن يعمل في هذا الدور.</p>
 <p><bdi dir="ltr">[00:23]</bdi> نحن بالطبع لا نتحدث عن المعماريين التقليديين، أولئك الذين يجلسون فوق البرج العاجي ويصوغون معماريات مصمّمة بإتقان لأشهر ثم يسلّمونها إلى فريق التطوير. هذا النموذج من المعمارية لا ينجح، فهو منهج الشلال، ونعرف أنه لا ينجح في بناء البرمجيات. لذلك لم يبق لهذا النوع من المعمارية وجود فعليًا.</p>
 <p><bdi dir="ltr">[00:46]</bdi> المعماريون المعاصرون مندمجون في فريق التطوير، يكتبون الشيفرة مع الفريق ويراجعونها معه ويتعاونون مع بقية الفريق في التكرار والتحسين. فإذا لم يكن الجلوس في البرج العاجي من مسؤولياتهم، فما الذي يفعلونه فعلًا؟</p>

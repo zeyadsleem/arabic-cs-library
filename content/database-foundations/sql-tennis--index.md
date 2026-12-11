@@ -1,5 +1,5 @@
 ---
-title: "تمارين SQL على قاعدة بيانات نادي التنس"
+title: "SQL Exercises on tennis club database (تمارين SQL على قاعدة بيانات نادي التنس)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_tennis/
 ---

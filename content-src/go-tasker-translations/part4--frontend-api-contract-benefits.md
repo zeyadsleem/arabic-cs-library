@@ -1,5 +1,5 @@
 ---
-title: "عقد الواجهة كما يراه العميل"
+title: "Frontend API contract benefits (عقد الواجهة كما يراه العميل)"
 ---
 
 ## A client built on the contract (عميل مبنيّ على العقد)

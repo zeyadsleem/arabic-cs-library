@@ -30,6 +30,15 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputDirectory = path.join(root, 'content', 'kinney');
 const structurePath = path.join(root, 'content', 'kinney-structure.json');
 const glossarySourcePath = path.join(root, 'content-src', 'kinney-glossary.json');
+// The authored pairs are reviewed in parts (kinney-glossary-part1.json ... ), so
+// the builder reads every part plus the single file when one exists. Splitting the
+// source keeps a 1500-term glossary reviewable; reading all parts keeps it emitted.
+const glossaryPartPaths = () =>
+  fs
+    .readdirSync(path.join(root, 'content-src'))
+    .filter((name) => /^kinney-glossary-part\d+\.json$/.test(name))
+    .sort()
+    .map((name) => path.join(root, 'content-src', name));
 
 const FENCE_LINE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 const HEADING_LINE = /^(#{1,6})[ \t]+(.*?)[ \t]*$/;
@@ -127,9 +136,25 @@ const restoreAnchors = (translated, source, anchors) => {
  * has not merged its pairs yet still builds exactly as before.
  */
 const writeGlossary = () => {
-  if (!fs.existsSync(glossarySourcePath)) return;
-  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
-  const terms = (Array.isArray(source.terms) ? source.terms : [])
+  const sources = [glossarySourcePath, ...glossaryPartPaths()].filter((file) => fs.existsSync(file));
+  if (!sources.length) return;
+  const parsed = sources.map((file) => JSON.parse(fs.readFileSync(file, 'utf8')));
+  const source = parsed[0];
+  const seen = new Set();
+  const allTerms = [];
+  let duplicates = 0;
+  for (const part of parsed) {
+    for (const term of Array.isArray(part.terms) ? part.terms : []) {
+      if (seen.has(term.en)) {
+        duplicates += 1;
+        continue;
+      }
+      seen.add(term.en);
+      allTerms.push(term);
+    }
+  }
+  if (duplicates) console.log(`kinney: ${duplicates} glossary term(s) already present in an earlier part, skipped`);
+  const terms = allTerms
     .map((term) => ({
       en: term.en,
       ar: term.ar,

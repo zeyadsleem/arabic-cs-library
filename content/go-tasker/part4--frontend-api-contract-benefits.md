@@ -1,5 +1,5 @@
 ---
-title: "عقد الواجهة كما يراه العميل"
+title: "Frontend API contract benefits (عقد الواجهة كما يراه العميل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=286s"
 ---

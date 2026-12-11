@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**object oriented programming (البرمجة كائنية التوجه)**: **dunder methods (دوال dunder)**، وأمثلة.
+**object oriented programming (البرمجة كائنية التوجه)**: **dunder methods (طرائق dunder)**، وأمثلة.
 
 ## Lecture materials (مواد المحاضرة)
 

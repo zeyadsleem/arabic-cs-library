@@ -1,5 +1,5 @@
 ---
-title: "معاملات البحث (Search Parameters)"
+title: "Search Parameters (معاملات البحث)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

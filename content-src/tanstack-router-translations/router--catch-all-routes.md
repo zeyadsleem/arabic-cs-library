@@ -1,5 +1,5 @@
 ---
-title: "المسارات الشاملة (Catch-All Routes)"
+title: "Catch-All Routes (المسارات الشاملة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

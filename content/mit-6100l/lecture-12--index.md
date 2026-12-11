@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-المزيد من «**functions as objects (الدوال ككائنات)**»، و**keyword arguments (الوسائط المسمّاة)**، و**default arguments (الوسائط الافتراضية)**، و**debugging (تصحيح الأخطاء)**: **glass box/black box testing (اختبار الصندوق الزجاجي/الصندوق الأسود)**، وأمثلة.
+المزيد من «**functions as objects (الدوال ككائنات)**»، و**keyword arguments (الوسائط المسمّاة)**، و**default arguments (الوسائط الافتراضية)**، و**debugging (تنقيح)**: **glass box/black box testing (اختبار الصندوق الزجاجي/الصندوق الأسود)**، وأمثلة.
 
 ## Lecture materials (مواد المحاضرة)
 

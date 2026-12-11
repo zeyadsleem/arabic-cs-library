@@ -1,5 +1,5 @@
 ---
-title: "تحميل البيانات في الخلفية"
+title: "Loading Data in the Background (تحميل البيانات في الخلفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=9022s"
 ---

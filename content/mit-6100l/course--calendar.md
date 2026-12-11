@@ -20,7 +20,7 @@ lang: ar
 **recitation:** الجلسة 1.
 
 ## Week 2 (الأسبوع 2)
-**الاثنين — المحاضرة 2: العناصر الأساسية للبرامج.** **strings (السلاسل النصية)**، **input/output (الإدخال والإخراج)**، سلاسل `f`، **operators (المعاملات)**، **branching (التفرع)**، و**indentation (المسافات البادئة)**.
+**الاثنين — المحاضرة 2: العناصر الأساسية للبرامج.** **strings (السلاسل النصية)**، **input/output (الإدخال/الإخراج)**، سلاسل `f`، **operators (المعاملات)**، **branching (التفرع)**، و**indentation (إزاحة بادئة)**.
 
 - readings: الأقسام 2.3–2.4.
 - توزيع finger ex. المحاضرة 2؛ تسليم finger ex. المحاضرة 1.
@@ -81,7 +81,7 @@ lang: ar
 ## Week 6 (الأسبوع 6)
 **الاثنين:** لا توجد محاضرة.
 
-**الأربعاء — المحاضرة 10: عمليات القوائم وmutability (قابلية التغيير).** **mutation (التغيير)**، **aliasing (تعدد الأسماء للكائن نفسه)**، وأمثلة خادعة لحلقات تمر على `L`.
+**الأربعاء — المحاضرة 10: عمليات القوائم وmutability (قابلية التغيير).** **mutation (التغيير)**، **aliasing (أسماء مستعارة)**، وأمثلة خادعة لحلقات تمر على `L`.
 
 - readings: الأقسام 5.3–5.5.
 - توزيع finger ex. المحاضرة 10؛ تسليم finger ex. المحاضرة 9.
@@ -164,7 +164,7 @@ lang: ar
 **recitation:** الجلسة 9.
 
 ## Week 12 (الأسبوع 12)
-**الاثنين — المحاضرة 21: complexity (التعقيد).** **measuring efficiency (قياس الكفاءة)**، **timing programs (توقيت البرامج)**، و**counting operations (عدّ العمليات)**.
+**الاثنين — المحاضرة 21: complexity (التعقيد).** **measuring efficiency (قياس الكفاءة)**، **timing programs (قياس زمن البرامج)**، و**counting operations (عدّ العمليات)**.
 
 - readings: الفصل 11.
 - microquiz 9: 45 دقيقة داخل المحاضرة على حاسوبك.
@@ -181,7 +181,7 @@ lang: ar
 - readings: الفصل 11.
 - توزيع finger ex. المحاضرة 22.
 
-**الأربعاء — المحاضرة 23: أمثلة الـ strings والـ lists، وتحليل الـ complexity، وsearch (البحث).** **indirection (الوصول غير المباشر)**، **linear search (البحث الخطي)**، والـ bisection search.
+**الأربعاء — المحاضرة 23: أمثلة الـ strings والـ lists، وتحليل الـ complexity، وsearch (البحث).** **indirection (توجيه غير مباشر)**، **linear search (البحث الخطي)**، والـ bisection search.
 
 - readings: القسم 12.1.
 - توزيع finger ex. المحاضرة 23؛ تسليم finger ex. المحاضرة 22.

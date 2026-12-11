@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات"
+title: "variables (المتغيّرات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=4152s"
 ---

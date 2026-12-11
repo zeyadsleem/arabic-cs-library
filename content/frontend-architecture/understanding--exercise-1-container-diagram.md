@@ -1,15 +1,15 @@
 ---
-title: "التمرين 1: مخطط الحاويات"
+title: "Exercise 1: Container Diagram (التمرين 1: مخطط الحاويات)"
 lang: ar
 ---
 
 <p>الدرس 10 من 38 · فهم المشكلة · 3 دقيقة و2 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996260947?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 1: مخطط الحاويات — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996260947?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 1: Container Diagram (التمرين 1: مخطط الحاويات) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/exercise-1-container-diagram/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/2.4%20Exercise%201.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/project-spec.md" target="_blank" rel="noopener noreferrer">مواصفات المشروع</a></li>
@@ -19,7 +19,7 @@ lang: ar
 <li><a href="https://www.lucidchart.com/" target="_blank" rel="noopener noreferrer">Lucidchart</a></li>
 <li><a href="https://www.structurizr.com/" target="_blank" rel="noopener noreferrer">Structurizr</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> حسنًا يا جماعة، حان وقت التمرين الأول في الكورس، وأرجو بصدق أن تجرّبوه. سيكون رسم مخطط الحاويات لنظام FullSnack. هذا هو مخطط الحاويات الذي رأيناه سابقًا، وهو المستوى الثاني في نموذج C4، وجوهره أن نأخذ مخطط سياق النظام ونقرّب إلى نظام البرمجيات نفسه. فنرى نظام البرمجيات ممثّلًا في هذا الصندوق هنا، ونرى كل الحاويات بداخله.</p>
 <p><bdi dir="ltr">[00:34]</bdi> والخبر الجيد أنك لا تحتاج إلى اختراع شيء في هذا التمرين، لأن كل المعلومات التي تحتاجها موجودة في مواصفات المشروع. فهذه هي مواصفات المشروع، ولديك رابط لها في وصف هذا الفيديو، وفيها مخطط سياق النظام الذي رأيناه سابقًا، ومعلومات عن حاويات النظام. فهذان الجزءان هما ما تحتاجه أساسًا لرسم هذا المخطط، أعني مخطط الحاويات.</p>
 <p><bdi dir="ltr">[01:05]</bdi> ويمكنك استخدام أي شيء تريد لرسم هذا المخطط: ورقة وقلم، أو Excalidraw، أو TL Draw، أو أي أداة تريدها لرسم المخططات. ويمكنك استخدام Figma إن أردت أن تتأنّق فعلًا بمخطط مخصص مثل الذي رسمته هنا، وسأشارك القالب الذي أستخدمه لرسم هذا المخطط تحديدًا، إن أردت نسخه. لكنني لا أنصح به لتمرين كهذا، فهو لا ينبغي أن يستغرق أكثر من ١٠ إلى ١٥ دقيقة على الأكثر.</p>

@@ -1,5 +1,5 @@
 ---
-title: "بنية الخادم والوسائط والمسارات"
+title: "Server architecture (بنية الخادم والوسائط والمسارات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=7510s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الختام: حصاد الدورة والمواضيع التالية"
+title: "More Topics & Outro (الختام: حصاد الدورة والمواضيع التالية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=13203s"
 ---

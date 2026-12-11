@@ -1,5 +1,5 @@
 ---
-title: "استعراض الميزات في الواجهة"
+title: "Frontend feature demonstration (استعراض الميزات في الواجهة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=111s"
 ---

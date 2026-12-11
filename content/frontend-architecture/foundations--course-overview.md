@@ -1,11 +1,11 @@
 ---
-title: "نظرة عامة على الكورس"
+title: "Course Overview (نظرة عامة على الكورس)"
 lang: ar
 ---
 
 <p>الدرس 2 من 38 · الأساسيات · 5 دقيقة و4 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1010879331?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="نظرة عامة على الكورس — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1010879331?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Course Overview (نظرة عامة على الكورس) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/course-overview/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
@@ -17,12 +17,12 @@ lang: ar
 <li>التنفيذ</li>
 <li>الختام</li>
 </ol>
-<h2 id="resources">الموارد</h2>
+<h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/1.2%20Course%20Overview.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://discord.gg/UjCpFCuzhV" target="_blank" rel="noopener noreferrer">قناة Discord</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> حسنًا يا جماعة، لنأخذ نظرة سريعة على محتوى الكورس.</p>
 <p><bdi dir="ltr">[00:07]</bdi> الكورس مقسّم إلى خمس وحدات. الوحدة الأولى هي وحدة الأساسيات، وهي التي تشاهدونها الآن.</p>
 <p><bdi dir="ltr">[00:13]</bdi> وفي هذه الوحدة سنجيب عن أسئلة ربما ينبغي أن نبدأ بها لأنها أساسية جدًا، مثل: ما معمارية البرمجيات؟ وما معمارية الواجهات الأمامية تحديدًا؟ هي أسئلة أساسية، لكنها بالتأكيد ليست سهلة الإجابة، ولا توجد لها إجابة واحدة متفق عليها.</p>

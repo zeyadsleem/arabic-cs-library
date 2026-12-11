@@ -1,5 +1,5 @@
 ---
-title: "المراقبة ومراجعة المشروع"
+title: "Observability and final review (المراقبة ومراجعة المشروع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=2473s"
 ---

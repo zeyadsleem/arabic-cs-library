@@ -1,5 +1,5 @@
 ---
-title: "النشر على المنصّة"
+title: "Deploying on Sevalla (النشر على المنصّة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1580s"
 ---

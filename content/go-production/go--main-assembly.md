@@ -1,5 +1,5 @@
 ---
-title: "المعالج الأساسي والتركيب النهائي"
+title: "Main entry and final assembly (المعالج الأساسي والتركيب النهائي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=10300s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "إعادة تسمية المشروع وتهيئته"
+title: "Project renaming and setup (إعادة تسمية المشروع وتهيئته)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=451s"
 ---

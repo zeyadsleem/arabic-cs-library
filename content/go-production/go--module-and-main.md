@@ -1,5 +1,5 @@
 ---
-title: "ملف go.mod وملف main.go"
+title: "go.mod file (ملف go.mod وملف main.go)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=1671s"
 ---

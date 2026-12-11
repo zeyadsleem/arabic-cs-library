@@ -1,5 +1,5 @@
 ---
-title: "defer والأنواع المرجعية"
+title: "defer (defer والأنواع المرجعية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=6600s"
 ---

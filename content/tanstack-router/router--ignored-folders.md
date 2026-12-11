@@ -1,5 +1,5 @@
 ---
-title: "المجلدات المتجاهلة ومجموعات المسارات"
+title: "Ignored Folders (المجلدات المتجاهلة ومجموعات المسارات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=2592s"
 ---

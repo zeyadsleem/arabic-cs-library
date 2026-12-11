@@ -1,22 +1,22 @@
 ---
-title: "التسلسل الهرمي للمكونات وتقسيمها"
+title: "Component Hierarchy & Breakdown (التسلسل الهرمي للمكونات وتقسيمها)"
 lang: ar
 ---
 
 <p>الدرس 30 من 38 · التنفيذ · 6 دقيقة و59 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844084?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التسلسل الهرمي للمكونات وتقسيمها — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844084?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Component Hierarchy &amp; Breakdown (التسلسل الهرمي للمكونات وتقسيمها) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/component-hierarchy-and-breakdown/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a></li>
 <li><strong>مصدر:</strong> <a href="https://feature-sliced.github.io/documentation/" target="_blank" rel="noopener noreferrer">Feature-Sliced Design</a></li>
 </ul>
-<h3 id="component-hierarchy">التسلسل الهرمي للمكونات</h3>
+<h3 id="component-hierarchy">Component Hierarchy (التسلسل الهرمي للمكونات)</h3>
 <p><img src="/images/frontend-architecture/component-hierarchy-ar.svg" alt="التسلسل الهرمي للمكونات" loading="lazy"></p>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> إن كنت تستخدم إطارًا قائمًا على المكونات مثل React أو Vue أو Svelte، فأنت تعرف على الأرجح مفهوم تقسيم الأمور إلى مكونات أو التفكير بالمكونات. وقد شاع هذا مع ظهور React، فهي أول إطار شائع قائم على المكونات، ومن مقالاتهم الكلاسيكية في التوثيق التي أبقوها هناك مقال عن التفكير في React، وفيه يقترحون شيئًا اعتدنا جميعًا على فعله حين ننفّذ شاشة جديدة أو تطبيقًا جديدًا، وهو تقسيم واجهة تطبيقنا إلى مكونات: أن نرسم بصريًا صناديق حول أجزاء الواجهة المختلفة ونعطي كل مكوّن اسمًا.</p>
 <p><bdi dir="ltr">[00:54]</bdi> وأنا أفعل هذا طوال الوقت. وأرى أنه منهج رائع للتوضيح ولتصميم طريقة تقسيم وحدات نظامك إلى مكونات. لكنني أحب أن أخطو خطوة أبعد وأن أنظّم هذه المكونات بتسلسل هرمي. وسأشارك تسلسلين هرميين يمكنك استخدامهما. الأول هو الأكثر استخدامًا عندي، وهو تسلسل هرمي بسيط جدًا أستخدمه في العمل وفي مشاريعي الشخصية، وجوهره أنك، وأنت تمرّ في عملية تقسيم الواجهة إلى مكونات، تضع كل مكوّن في واحدة من أربع سلال مختلفة.</p>
 <p><bdi dir="ltr">[01:40]</bdi> الأولى الشاشات، ثم الميزات، ثم المكونات، ثم سلة مشتركة تجمع أي شيء لا ينتمي إلى وحدة معينة. وقد يشمل ذلك أشياء من التخطيط العام أو مكونات من نظام تصميمك أو مكونات مشتركة وهكذا. فمثلًا لو كنت أقسّم هذا التطبيق أو هذه الواجهة لصفحة التوصيل، فلن أدرج الترويسة هنا أو سأسمّيها مكوّنًا مشتركًا لأنها لا تنتمي فعلًا إلى الشاشة، بل إلى التخطيط العام.</p>

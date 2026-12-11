@@ -1,5 +1,5 @@
 ---
-title: "إعداد قاعدة البيانات"
+title: "Database configuration (إعداد قاعدة البيانات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=1163s"
 ---

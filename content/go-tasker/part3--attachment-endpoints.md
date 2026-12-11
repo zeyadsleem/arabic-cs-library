@@ -1,5 +1,5 @@
 ---
-title: "نقاط الرفع والتنزيل والحذف"
+title: "Upload, download and delete endpoints (نقاط الرفع والتنزيل والحذف)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1140s"
 ---

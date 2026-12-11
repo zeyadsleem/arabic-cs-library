@@ -1,5 +1,5 @@
 ---
-title: "مكوّن حالة الانتظار وضبط توقيته"
+title: "Pending State Component (مكوّن حالة الانتظار وضبط توقيته)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

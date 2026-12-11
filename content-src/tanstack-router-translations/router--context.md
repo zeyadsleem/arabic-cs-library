@@ -1,5 +1,5 @@
 ---
-title: "السياق (Context)"
+title: "Context (السياق (Context))"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

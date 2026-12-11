@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من النشر"
+title: "Verifying the deployment (التحقّق من النشر)"
 ---
 
 ## After the build finishes (بعد انتهاء البناء)

@@ -1,5 +1,5 @@
 ---
-title: "مقدمة"
+title: "Introduction (مقدمة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على الجزء الثالث"
+title: "Attachments models and DTOs (نظرة عامة على الجزء الثالث)"
 ---
 
 ## What is left of the project (ما بقي من المشروع)
