@@ -179,13 +179,13 @@
     },
     {
       "en": "checkpoint",
-      "ar": "نقطة تحقق",
+      "ar": "نقطة التفتيش",
       "firstPage": "pgsql05--index",
       "firstSection": "5.4.3. Maintenance of the Clog"
     },
     {
       "en": "checkpointer",
-      "ar": "كاتب نقاط التحقق",
+      "ar": "كاتب نقاط التفتيش",
       "firstPage": "pgsql02--index",
       "firstSection": "2.2.2. Shared Memory Area"
     },
