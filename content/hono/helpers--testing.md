@@ -10,14 +10,14 @@ lang: ar
 
 توفر أداة الاختبار المساعدة (Testing Helper) دوالًا لتسهيل اختبار تطبيقات Hono.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { testClient } from 'hono/testing'
 ```
 
-## `testClient()`
+## `testClient()` {#testclient}
 
 الـ `testClient()` تأخذ الدالة مثيلًا من Hono كمعاملها الأول وتُرجع كائنًا مكتوبًا (typed) وفقًا لمسارات تطبيق Hono الخاص بك، على غرار [عميل `Hono`](https://hono.dev/docs/guides/rpc#client). يتيح لك هذا استدعاء مساراتك المعرّفة بطريقة آمنة من حيث الأنواع (type-safe) مع الإكمال التلقائي في المحرر داخل اختباراتك.
 

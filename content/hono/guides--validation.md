@@ -12,7 +12,7 @@ lang: ar
 ومع ذلك، يمكن أن يكون قويًا عند دمجه مع مدقق (Validator) من جهة خارجية.
 بالإضافة إلى ذلك، تتيح لك ميزة RPC مشاركة مواصفات API مع عملائك من خلال الأنواع (types).
 
-## Manual validator (مُدقّق يدوي)
+## Manual validator (مُدقّق يدوي) {#manual-validator}
 
 أولًا، قدّم طريقة للتحقق من القيم الواردة دون استخدام أداة التحقق (Validator) من طرف ثالث.
 
@@ -150,7 +150,7 @@ app.post(
 ```
 
 
-## Multiple validators (مُدقّقات متعددة)
+## Multiple validators (مُدقّقات متعددة) {#multiple-validators}
 
 يمكنك أيضًا تضمين عدة أدوات تحقق (validators) للتحقق من أجزاء مختلفة من الطلب:
 
@@ -166,7 +166,7 @@ app.post(
 )
 ```
 
-## With Zod (مع Zod)
+## With Zod (مع Zod) {#with-zod}
 
 يمكنك استخدام [`Zod`](https://zod.dev)، وهو أحد المدقّقات الخارجية.
 نوصي باستخدام مدقّق خارجي.
@@ -230,7 +230,7 @@ const route = app.post(
 )
 ```
 
-## Zod Validator Middleware (برمجية وسيطة للتحقق بـ Zod)
+## Zod Validator Middleware (برمجية وسيطة للتحقق بـ Zod) {#zod-validator-middleware}
 
 يمكنك استخدام [وسيط التحقق Zod](https://github.com/honojs/middleware/tree/main/packages/zod-validator) لجعله أسهل.
 
@@ -276,7 +276,7 @@ const route = app.post(
 )
 ```
 
-## Standard Schema Validator Middleware (برمجية وسيطة للتحقق بـ Standard Schema)
+## Standard Schema Validator Middleware (برمجية وسيطة للتحقق بـ Standard Schema) {#standard-schema-validator-middleware}
 
 [المخطط القياسي (Standard Schema)](https://standardschema.dev/) هي مواصفة توفر واجهة مشتركة لمكتبات التحقق في TypeScript. أنشأها القائمون على صيانة Zod و Valibot و ArkType للسماح لأدوات النظام البيئي بالعمل مع أي مكتبة تحقق دون الحاجة إلى محولات مخصصة.
 
@@ -306,7 +306,7 @@ bun add @hono/standard-validator
 import { sValidator } from '@hono/standard-validator'
 ```
 
-### With Zod (مع Zod)
+### With Zod (مع Zod) {#with-zod}
 
 يمكنك استخدام Zod مع مُدقّق Standard Schema:
 
@@ -346,7 +346,7 @@ app.post('/author', sValidator('json', schema), (c) => {
 })
 ```
 
-### With Valibot (مع Valibot)
+### With Valibot (مع Valibot) {#with-valibot}
 
 [Valibot](https://valibot.dev/) بديل خفيف الوزن لـ Zod بتصميم معياري (modular):
 
@@ -386,7 +386,7 @@ app.post('/author', sValidator('json', schema), (c) => {
 })
 ```
 
-### With ArkType (مع ArkType)
+### With ArkType (مع ArkType) {#with-arktype}
 
 [ArkType](https://arktype.io/) يوفّر صيغة أصلية في TypeScript للتحقق في وقت التشغيل:
 

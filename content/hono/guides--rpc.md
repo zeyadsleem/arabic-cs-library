@@ -17,7 +17,7 @@ lang: ar
 > [!NOTE]
 > لكي تعمل أنواع RPC بشكل صحيح في مستودع متعدد الحزم (monorepo)، في ملفي tsconfig.json لكل من العميل والخادم، اضبط `"strict": true` في `compilerOptions`. [اقرأ المزيد.](https://github.com/honojs/hono/issues/2270#issuecomment-2143745118)
 
-## Server (الخادم)
+## Server (الخادم) {#server}
 
 كل ما عليك فعله على جانب الخادم هو كتابة مدقق (validator) وإنشاء متغير `route`. المثال التالي يستخدم [مدقّق `Zod`](https://github.com/honojs/middleware/tree/main/packages/zod-validator).
 
@@ -53,7 +53,7 @@ const route = app.post(
 export type AppType = typeof route
 ```
 
-## Client (العميل)
+## Client (العميل) {#client}
 
 على جانب العميل (Client)، استورد `hc` و `AppType` أولاً.
 
@@ -88,7 +88,7 @@ if (res.ok) {
 }
 ```
 
-### Cookies (ملفات تعريف الارتباط)
+### Cookies (ملفات تعريف الارتباط) {#cookies}
 
 لجعل العميل يرسل ملفات تعريف الارتباط (cookies) مع كل طلب، أضِف `{ 'init': { 'credentials": 'include' } }` إلى الخيارات عند إنشاء العميل.
 
@@ -108,7 +108,7 @@ const res = await client.posts.$get({
 })
 ```
 
-## Status code (رمز الحالة)
+## Status code (رمز الحالة) {#status-code}
 
 إذا حدّدت رمز الحالة صراحةً، مثل `200` أو `404`، في `c.json()`، فسيُضاف كنوع لتمريره إلى العميل.
 
@@ -169,7 +169,7 @@ type ResponseType200 = InferResponseType<
 >
 ```
 
-## Global Response (استجابة عامة)
+## Global Response (استجابة عامة) {#global-response}
 
 لا يستنتج عميل RPC الخاص بـ Hono أنواع الاستجابات تلقائيًا من معالجات الأخطاء العامة مثل `app.onError()` أو برمجية وسيطة عامة. يمكنك استخدام `ApplyGlobalResponse` أداة مساعدة للأنواع (type helper) لدمج أنواع استجابات الأخطاء العامة في جميع المسارات (routes).
 
@@ -216,7 +216,7 @@ type AppWithErrors = ApplyGlobalResponse<
 >
 ```
 
-## Not Found (غير موجود)
+## Not Found (غير موجود) {#not-found}
 
 إذا أردت استخدام عميل، فلا ينبغي أن تستخدم `c.notFound()` لاستجابة "غير موجود" (Not Found). لا يمكن استنتاج البيانات التي يحصل عليها العميل من الخادم بشكل صحيح.
 
@@ -307,7 +307,7 @@ export type AppType = typeof app
 
 الآن يمكن للعميل استنتاج نوع استجابة 404 بشكل صحيح.
 
-## Path parameters (معاملات المسار)
+## Path parameters (معاملات المسار) {#path-parameters}
 
 يمكنك أيضًا التعامل مع المسارات التي تتضمن معاملات مسار (path parameters) أو قيم استعلام (query).
 
@@ -345,7 +345,7 @@ const res = await client.posts[':id'].$get({
 })
 ```
 
-### Multiple parameters (معاملات متعددة)
+### Multiple parameters (معاملات متعددة) {#multiple-parameters}
 
 تعامل مع المسارات ذات معاملات متعددة.
 
@@ -380,7 +380,7 @@ const res = await client.posts[':postId'][':authorId'].$get({
 })
 ```
 
-### Include slashes (تضمين الشرطات المائلة)
+### Include slashes (تضمين الشرطات المائلة) {#include-slashes}
 
 `hc` لا تُرمّز الدالة قيم ... بترميز URL `param`. لتضمين شرطات مائلة في المعاملات، استخدم [التعابير النمطية (regular expressions)](https://hono.dev/docs/api/routing#regexp).
 
@@ -414,7 +414,7 @@ const route = app.get(
 > [!NOTE]
 > معاملات المسار الأساسية بدون تعبيرات نمطية (regular expressions) لا تطابق الشرط المائلة. إذا مررت `param` تحتوي على شرط مائلة باستخدام دالة hc، فقد لا يوجّه الخادم الطلب كما هو مقصود. إن ترميز المعاملات باستخدام `encodeURIComponent` هو الأسلوب الموصى به لضمان التوجيه الصحيح.
 
-## Headers (الترويسات)
+## Headers (الترويسات) {#headers}
 
 يمكنك إلحاق الترويسات بالطلب.
 
@@ -442,7 +442,7 @@ const client = hc<AppType>('/api', {
 })
 ```
 
-## `init` option (`init` خيار)
+## `init` option (`init` خيار) {#init-option}
 
 يمكنك تمرير الخاصية الخاصة بـ `fetch` `RequestInit` الكائن إلى الطلب كـ `init` الخيار. أدناه مثال على إلغاء طلب (Request).
 
@@ -473,7 +473,7 @@ abortController.abort()
 
 A `RequestInit` الكائن المُعرَّف بواسطة `init` يحظى بأعلى أولوية. يمكن استخدامه لتجاوز الأشياء المحددة بواسطة خيارات أخرى مثل `body | method | headers`.
 
-## `$url()`
+## `$url()` {#url}
 
 يمكنك الحصول على `URL` كائن للوصول إلى نقطة النهاية باستخدام `$url()`.
 
@@ -510,7 +510,7 @@ url = client.api.posts[':id'].$url({
 console.log(url.pathname) // `/api/posts/123`
 ```
 
-### Typed URL (عنوان URL مُنمّط)
+### Typed URL (عنوان URL مُنمّط) {#typed-url}
 
 يمكنك تمرير عنوان URL الأساسي (base URL) كمعامل النوع (type parameter) الثاني لـ `hc` للحصول على أنواع URL أكثر دقة:
 
@@ -526,7 +526,7 @@ const url = client.api.posts.$url()
 
 هذا مفيد عندما تريد استخدام عنوان URL كمفتاح آمن من ناحية الأنواع (type-safe) للمكتبات مثل SWR.
 
-## `$path()`
+## `$path()` {#path}
 
 `$path()` مشابه لـ `$url()`، لكنه يُعيد سلسلة مسار بدلًا من `URL` الكائن. على عكس `$url()`، ولا يتضمن أصل (origin) عنوان URL الأساسي، لذا فهو يعمل بغض النظر عن عنوان URL الأساسي الذي تمرره إلى `hc`.
 
@@ -560,7 +560,7 @@ const path = client.api.posts.$path({
 console.log(path) // `/api/posts?page=1&limit=10`
 ```
 
-## File Uploads (رفع الملفات)
+## File Uploads (رفع الملفات) {#file-uploads}
 
 يمكنك رفع الملفات باستخدام جسم نموذج (form body):
 
@@ -589,7 +589,7 @@ const route = app.put(
 )
 ```
 
-## Custom `fetch` method (مخصص `fetch` الطريقة)
+## Custom `fetch` method (مخصص `fetch` الطريقة) {#custom-fetch-method}
 
 يمكنك ضبط المخصص `fetch` الطريقة.
 
@@ -609,7 +609,7 @@ const client = hc<CreateProfileType>('http://localhost', {
 })
 ```
 
-## Custom query serializer (مُسلسل استعلام مخصص)
+## Custom query serializer (مُسلسل استعلام مخصص) {#custom-query-serializer}
 
 يمكنك تخصيص طريقة تسلسل (serialize) معاملات الاستعلام (query parameters) باستخدام `buildSearchParams` خيار. هذا مفيد عندما تحتاج إلى تدوين الأقواس (bracket notation) للمصفوفات أو تنسيقات مخصصة أخرى:
 
@@ -632,7 +632,7 @@ const client = hc<AppType>('http://localhost', {
 })
 ```
 
-## Infer
+## Infer {#infer}
 
 استخدم `InferRequestType` و `InferResponseType` لمعرفة نوع الكائن المطلوب ونوع الكائن الذي سيتم إرجاعه.
 
@@ -647,7 +647,7 @@ type ReqType = InferRequestType<typeof $post>['form']
 type ResType = InferResponseType<typeof $post>
 ```
 
-## Parsing a Response with type-safety helper (تحليل استجابة باستخدام مساعد ضمان الأنواع)
+## Parsing a Response with type-safety helper (تحليل استجابة باستخدام مساعد ضمان الأنواع) {#parsing-a-response-with-type-safety-helper}
 
 يمكنك استخدام `parseResponse()` مساعد لتحليل Response بسهولة من `hc` مع أمان الأنواع.
 
@@ -663,7 +663,7 @@ const result = await parseResponse(client.hello.$get()).catch(
 // parseResponse automatically throws an error if response is not ok
 ```
 
-## Using SWR (استخدام SWR)
+## Using SWR (استخدام SWR) {#using-swr}
 
 يمكنك أيضًا استخدام مكتبة React Hook مثل [`SWR`](https://swr.vercel.app).
 
@@ -748,9 +748,9 @@ export type AppType = typeof routes
 
 يمكنك الآن إنشاء عميل جديد باستخدام AppType المسجل واستخدامه كما تفعل عادةً.
 
-## Known issues (المشكلات المعروفة)
+## Known issues (المشكلات المعروفة) {#known-issues}
 
-### IDE performance (أداء IDE)
+### IDE performance (أداء IDE) {#ide-performance}
 
 عند استخدام RPC، كلما زاد عدد المسارات لديك، أصبحت بيئة التطوير المتكاملة (IDE) خاصتك أبطأ. أحد الأسباب الرئيسية لذلك هو تنفيذ كميات هائلة من إنشاءات مثيلات الأنواع (type instantiations) لاستنتاج نوع تطبيقك.
 
@@ -785,11 +785,11 @@ export const app = Hono<BlankEnv, BlankSchema, '/'>().get<
 
 ![](/images/hono/rpc-architecture.png)
 
-#### TypeScript project references (مراجع مشاريع TypeScript)
+#### TypeScript project references (مراجع مشاريع TypeScript) {#typescript-project-references}
 
 كما في حالة [عدم تطابق إصدار Hono](#hono-version-mismatch)"، ستواجه مشكلات إذا كانت الواجهة الخلفية (backend) والواجهة الأمامية (frontend) منفصلتين. إذا كنت تريد الوصول إلى الكود من الواجهة الخلفية (`AppType`، على سبيل المثال) في الواجهة الأمامية، تحتاج إلى استخدام [مراجع المشروع](https://www.typescriptlang.org/docs/handbook/project-references.html). تسمح مراجع المشاريع (project references) في TypeScript لقاعدة كود TypeScript واحدة بالوصول إلى كود من قاعدة كود TypeScript أخرى واستخدامه. _(المصدر: [Hono RPC ومراجع مشروع TypeScript](https://catalins.tech/hono-rpc-in-monorepos/))_.
 
-#### Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)]
+#### Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)] {#compile-your-code-before-using-it-recommended}
 
 `tsc` يمكنه القيام بمهام ثقيلة مثل إنشاء الأنواع (type instantiation) في وقت الترجمة! ثم، `tsserver` لا تحتاج إلى إنشاء نسخ من جميع وسائط الأنواع في كل مرة تستخدمها. سيجعل ذلك بيئة التطوير (IDE) الخاصة بك أسرع بكثير!
 
@@ -823,7 +823,7 @@ const res = await client.posts.$post({
 
 يمكنك أيضًا تنسيق عملية البناء (build) يدويًا باستخدام أدوات مثل `concurrently` أو `npm-run-all`.
 
-#### Specify type arguments manually (تحديد وسائط النوع يدويًا)
+#### Specify type arguments manually (تحديد وسائط النوع يدويًا) {#specify-type-arguments-manually}
 
 هذا مرهق بعض الشيء، لكن يمكنك تحديد وسائط الأنواع يدويًا لتجنب إنشاء نسخ من الأنواع (type instantiation).
 
@@ -835,7 +835,7 @@ const app = new Hono().get<'foo/:id'>('foo/:id', (c) =>
 
 تحديد وسيطة نوع واحدة فقط يُحدث فرقًا في الأداء، بينما قد يستغرق منك الكثير من الوقت والجهد إذا كان لديك الكثير من المسارات.
 
-#### Split your app and client into multiple files (قسّم تطبيقك والعميل إلى ملفات متعددة)
+#### Split your app and client into multiple files (قسّم تطبيقك والعميل إلى ملفات متعددة) {#split-your-app-and-client-into-multiple-files}
 
 كما هو موضح في [استخدام RPC مع التطبيقات الأكبر](#using-rpc-with-larger-applications)، يمكنك تقسيم تطبيقك إلى تطبيقات متعددة. يمكنك أيضًا إنشاء عميل لكل تطبيق:
 
@@ -855,7 +855,7 @@ const booksClient = hc<typeof booksApp>('/books')
 
 بهذه الطريقة، `tsserver` لا يحتاج إلى إنشاء نسخ من الأنواع (types) لجميع المسارات دفعة واحدة.
 
-### Handlers that return a promise chain (المعالجات التي تُرجع سلسلة وعود)
+### Handlers that return a promise chain (المعالجات التي تُرجع سلسلة وعود) {#handlers-that-return-a-promise-chain}
 
 معالج يُعيد `.then()` السلسلة (chain) مباشرةً تفقد نوع استجابتها، لذا يستنتج العميل `unknown`:
 

@@ -20,7 +20,7 @@ lang: ar
 
 بشكل أساسي، يمكنك ببساطة استخدام أحدث إصدار من كل إصدار رئيسي (major release).
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفر قالب بداية لـ Node.js.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -71,7 +71,7 @@ bun i
 ```
 
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 تعديل `src/index.ts`:
 
@@ -108,7 +108,7 @@ process.on('SIGTERM', () => {
 
 على `Node.js`، `serve()` يلفّ `node:http` الوحدة ويُرجع مثيل الخادم الأساسي، لذا فإن إغلاقه يعود إليك. يقدم Bun و Deno معالجات Fetch أصليًا (natively) ويديران الخادم بأنفسهما، ولهذا لا تتضمن أدلتهما هذه الخطوة.
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:3000` في متصفح الويب الخاص بك.
 
@@ -126,7 +126,7 @@ pnpm dev
 ```
 
 
-## Change port number (تغيير رقم المنفذ)
+## Change port number (تغيير رقم المنفذ) {#change-port-number}
 
 يمكنك تحديد رقم المنفذ باستخدام `port` خيار.
 
@@ -137,7 +137,7 @@ serve({
 })
 ```
 
-## WebSocket
+## WebSocket {#websocket}
 
 دعم WebSocket مُدمج في `@hono/node-server`. ثبِّت `ws` وإذا كنت تستخدم TypeScript، `@types/ws`. ثم أنشئ `WebSocketServer` مع `{ noServer: true }` وتمريره إلى `serve()` مع `websocket` خيار.
 
@@ -167,7 +167,7 @@ serve({
 })
 ```
 
-## Access the raw Node.js APIs (الوصول إلى واجهات Node.js الخام)
+## Access the raw Node.js APIs (الوصول إلى واجهات Node.js الخام) {#access-the-raw-nodejs-apis}
 
 يمكنك الوصول إلى واجهات Node.js من `c.env.incoming` و `c.env.outgoing`.
 
@@ -191,7 +191,7 @@ app.get('/', (c) => {
 serve(app)
 ```
 
-## Serve static files (تقديم الملفات الثابتة)
+## Serve static files (تقديم الملفات الثابتة) {#serve-static-files}
 
 يمكنك استخدام `serveStatic` لتقديم الملفات الثابتة من نظام الملفات المحلي. على سبيل المثال، افترض أن بنية الدليل هي كما يلي:
 
@@ -239,7 +239,7 @@ app.use('/favicon.ico', serveStatic({ path: './favicon.ico' }))
 app.use('*', serveStatic({ root: './static' }))
 ```
 
-### `rewriteRequestPath`
+### `rewriteRequestPath` {#rewriterequestpath}
 
 إذا كنت تريد تعيين `http://localhost:3000/static/*` إلى `./statics`، يمكنك استخدام `rewriteRequestPath` option:
 
@@ -254,11 +254,11 @@ app.get(
 )
 ```
 
-## http2
+## http2 {#http2}
 
 يمكنك تشغيل hono على [خادم http2 في Node.js](https://nodejs.org/api/http2.html).
 
-### unencrypted http2 (http2 غير المشفّر)
+### unencrypted http2 (http2 غير المشفّر) {#unencrypted-http2}
 
 ```ts
 import { createServer } from 'node:http2'
@@ -269,7 +269,7 @@ const server = serve({
 })
 ```
 
-### encrypted http2 (http2 المشفّر)
+### encrypted http2 (http2 المشفّر) {#encrypted-http2}
 
 ```ts
 import { createSecureServer } from 'node:http2'
@@ -285,7 +285,7 @@ const server = serve({
 })
 ```
 
-## Building & Deployment (البناء والنشر)
+## Building & Deployment (البناء والنشر) {#building-deployment}
 
 
 ```sh [npm]
@@ -306,7 +306,7 @@ bun run build
 
 قد تحتاج التطبيقات التي تستخدم إطار عمل للواجهة الأمامية إلى استخدام [إضافات Vite الخاصة بـ Hono](https://github.com/honojs/vite-plugins).
 
-### Dockerfile
+### Dockerfile {#dockerfile}
 
 إليك مثالًا لـ Dockerfile الخاص بـ Node.js.
 

@@ -11,13 +11,13 @@ lang: ar
 [`Bun`](https://bun.com) هو وقت تشغيل JavaScript آخر. إنه ليس Node.js أو Deno. يتضمن Bun مترجمًا (transcompiler)، لذا يمكننا كتابة الكود بلغة TypeScript أو JavaScript عادية.
 يعمل Hono أيضًا على Bun.
 
-## 1. Install Bun (1. تثبيت Bun)
+## 1. Install Bun (1. تثبيت Bun) {#1-install-bun}
 
 لتثبيت `bun` الأمر، اتبع التعليمات في [الموقع الرسمي](https://bun.com).
 
-## 2. Setup (2. الإعداد)
+## 2. Setup (2. الإعداد) {#2-setup}
 
-### 2.1. Setup a new project (2.1. إعداد مشروع جديد)
+### 2.1. Setup a new project (2.1. إعداد مشروع جديد) {#21-setup-a-new-project}
 
 يتوفر مشروع بداية (starter) لـ Bun. ابدأ مشروعك بأمر "bun create".
 اختر `bun` قالب لهذا المثال.
@@ -33,7 +33,7 @@ cd my-app
 bun install
 ```
 
-### 2.2. Setup an existing project (2.2. إعداد مشروع موجود)
+### 2.2. Setup an existing project (2.2. إعداد مشروع موجود) {#22-setup-an-existing-project}
 
 في مشروع Bun موجود، نحتاج فقط إلى تثبيت `hono` الاعتماديات على الدليل الجذر للمشروع عبر
 
@@ -53,7 +53,7 @@ bun add hono
 
 انظر [قالب بدء سريع لـ Bun](https://github.com/honojs/starter/tree/main/templates/bun) لإعداد مثال بسيط (minimal). هذا هو ناتج تشغيل `bun create hono@latest`.
 
-## 3. Hello World (3. مرحبًا بالعالم)
+## 3. Hello World (3. مرحبًا بالعالم) {#3-hello-world}
 
 سكربت "Hello World" موضح أدناه. وهو مطابق تقريبًا للكتابة على المنصات الأخرى.
 
@@ -68,7 +68,7 @@ export default app
 
 إذا كنت تُعِدّ Hono على مشروع موجود، فإن `bun run dev` يتوقّع الأمر وضع سكربت "Hello World" في `src/index.ts`
 
-## 4. Run (4. تشغيل)
+## 4. Run (4. تشغيل) {#4-run}
 
 شغِّل الأمر.
 
@@ -78,7 +78,7 @@ bun run dev
 
 ثم، الوصول إلى `http://localhost:3000` في متصفحك.
 
-## Change port number (تغيير رقم المنفذ)
+## Change port number (تغيير رقم المنفذ) {#change-port-number}
 
 يمكنك تحديد رقم المنفذ بتصدير `port`.
 
@@ -96,7 +96,7 @@ export default { // [!code ++]
 } // [!code ++]
 ```
 
-## Serve static files (تقديم الملفات الثابتة)
+## Serve static files (تقديم الملفات الثابتة) {#serve-static-files}
 
 لخدمة الملفات الثابتة، استخدم `serveStatic` من `@hono/bun` الحزمة.
 
@@ -130,7 +130,7 @@ app.get('*', serveStatic({ path: './static/fallback.txt' }))
         └── dinotocat.png
 ```
 
-### `rewriteRequestPath`
+### `rewriteRequestPath` {#rewriterequestpath}
 
 إذا كنت تريد تعيين `http://localhost:3000/static/*` إلى `./statics`، يمكنك استخدام `rewriteRequestPath` option:
 
@@ -145,7 +145,7 @@ app.get(
 )
 ```
 
-### `mimes`
+### `mimes` {#mimes}
 
 يمكنك إضافة أنواع MIME باستخدام `mimes`:
 
@@ -161,7 +161,7 @@ app.get(
 )
 ```
 
-### `onFound`
+### `onFound` {#onfound}
 
 يمكنك تحديد المعالجة عند العثور على الملف المطلوب باستخدام `onFound`:
 
@@ -177,7 +177,7 @@ app.get(
 )
 ```
 
-### `onNotFound`
+### `onNotFound` {#onnotfound}
 
 يمكنك تحديد المعالجة عندما لا يتم العثور على الملف المطلوب باستخدام `onNotFound`:
 
@@ -192,7 +192,7 @@ app.get(
 )
 ```
 
-### `precompressed`
+### `precompressed` {#precompressed}
 
 الـ `precompressed` يتحقّق الخيار مما إذا كانت الملفات ذات امتدادات مثل `.br` أو `.gz` متاحة ويقدّمها بناءً على `Accept-Encoding` ترويسة. يعطي الأولوية لـ Brotli، ثم Zstd، ثم Gzip. إذا لم يتوفر أي منها، فإنه يقدم الملف الأصلي.
 
@@ -205,7 +205,7 @@ app.get(
 )
 ```
 
-## Testing (الاختبار)
+## Testing (الاختبار) {#testing}
 
 يمكنك استخدام `bun:test` للاختبار على Bun.
 

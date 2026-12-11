@@ -10,7 +10,7 @@ lang: ar
 
 يساعدك ConnInfo Helper في الحصول على معلومات الاتصال. على سبيل المثال، يمكنك الحصول على العنوان البعيد (remote address) للعميل بسهولة.
 
-## Import
+## Import {#import}
 
 محوّل كل بيئة تشغيل حزمة منفصلة (`@hono/cloudflare-workers`, `@hono/deno`, `@hono/bun`، ...). ثبّت الواحد المناسب لبيئة تشغيلك.
 
@@ -56,7 +56,7 @@ import { getConnInfo } from '@hono/node-server/conninfo'
 ```
 
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -67,7 +67,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Type Definitions (تعريفات الأنواع)
+## Type Definitions (تعريفات الأنواع) {#type-definitions}
 
 تعريفات أنواع القيم التي يمكنك الحصول عليها من `getConnInfo()` هي التالية:
 

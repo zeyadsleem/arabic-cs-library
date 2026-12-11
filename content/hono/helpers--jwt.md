@@ -10,7 +10,7 @@ lang: ar
 
 يوفر هذا المساعد دوالًا لترميز وفك ترميز وتوقيع والتحقق من رموز الويب JSON (JWTs). تُستخدم رموز JWT بشكل شائع لأغراض المصادقة والتفويض في تطبيقات الويب. يقدم هذا المساعد وظائف JWT قوية مع دعم لخوارزميات تشفير متنوعة.
 
-## Import
+## Import {#import}
 
 لاستخدام هذا المساعد، يمكنك استيراده كما يلي:
 
@@ -20,7 +20,7 @@ import { decode, sign, verify } from 'hono/jwt'
 
 [وسيط `JWT`](https://hono.dev/docs/middleware/builtin/jwt) أيضًا استيراد `jwt` دالة من `hono/jwt`.
 
-## `sign()`
+## `sign()` {#sign}
 
 تولّد هذه الدالة رمز JWT عن طريق ترميز الحمولة (payload) وتوقيعها باستخدام الخوارزمية والسر (secret) المحددين.
 
@@ -33,7 +33,7 @@ sign(
 ): Promise<string>;
 ```
 
-### Example (مثال)
+### Example (مثال) {#example}
 
 ```ts
 import { sign } from 'hono/jwt'
@@ -47,23 +47,23 @@ const secret = 'mySecretKey'
 const token = await sign(payload, secret)
 ```
 
-### Options (الخيارات)
+### Options (الخيارات) {#options}
 
 <br/>
 
-#### <Badge type="danger" text="required" /> payload: `unknown`
+#### <Badge type="danger" text="required" /> payload: `unknown` {#payload-unknown}
 
 حمولة JWT (payload) التي سيتم توقيعها. يمكنك تضمين مُطالَبات (claims) أخرى كما في [تحقق الحمولة](#payload-validation).
 
-#### <Badge type="danger" text="required" /> secret: `string`
+#### <Badge type="danger" text="required" /> secret: `string` {#secret-string}
 
 المفتاح السرّي المستخدَم للتحقّق من JWT أو توقيعه.
 
-#### <Badge type="info" text="optional" /> alg: [`AlgorithmTypes`](#supported-algorithmtypes)
+#### <Badge type="info" text="optional" /> alg: [`AlgorithmTypes`](#supported-algorithmtypes) {#alg-algorithmtypessupported-algorithmtypes}
 
 الخوارزمية المستخدمة لتوقيع JWT أو التحقق منه. الافتراضي هو HS256.
 
-## `verify()`
+## `verify()` {#verify}
 
 تتحقق هذه الدالة مما إذا كان رمز JWT أصليًا ولا يزال صالحًا. تضمن عدم تغيير الرمز وتتحقق من الصلاحية فقط إذا أضفت [تحقق الحمولة](#payload-validation).
 
@@ -78,7 +78,7 @@ verify(
 
 ```
 
-### Example (مثال)
+### Example (مثال) {#example}
 
 ```ts
 import { verify } from 'hono/jwt'
@@ -90,31 +90,31 @@ const decodedPayload = await verify(tokenToVerify, secretKey, 'HS256')
 console.log(decodedPayload)
 ```
 
-### Options (الخيارات)
+### Options (الخيارات) {#options}
 
 <br/>
 
-#### <Badge type="danger" text="required" /> token: `string`
+#### <Badge type="danger" text="required" /> token: `string` {#token-string}
 
 رمز JWT المراد التحقق منه.
 
-#### <Badge type="danger" text="required" /> secret: `string`
+#### <Badge type="danger" text="required" /> secret: `string` {#secret-string}
 
 المفتاح السرّي المستخدَم للتحقّق من JWT أو توقيعه.
 
-#### <Badge type="danger" text="required" /> alg: [`AlgorithmTypes`](#supported-algorithmtypes)
+#### <Badge type="danger" text="required" /> alg: [`AlgorithmTypes`](#supported-algorithmtypes) {#alg-algorithmtypessupported-algorithmtypes}
 
 الخوارزمية المستخدَمة لتوقيع JWT أو التحقّق منه.
 
-#### <Badge type="info" text="optional" /> issuer: `string | RegExp`
+#### <Badge type="info" text="optional" /> issuer: `string | RegExp` {#issuer-string-regexp}
 
 المُصدِر (issuer) المتوقّع المستخدَم للتحقّق من JWT.
 
-#### <Badge type="info" text="optional" /> aud: `string | string[] | RegExp`
+#### <Badge type="info" text="optional" /> aud: `string | string[] | RegExp` {#aud-string-string-regexp}
 
 الجمهور المتوقع المستخدم للتحقق من JWT. إذا تم تعيين ذلك، يجب أن يتضمن الرمز المميز `aud` المطلوب، ويجب أن تطابق قيمة جمهور (audience) واحدة على الأقل.
 
-## `decode()`
+## `decode()` {#decode}
 
 تفك هذه الدالة ترميز رمز JWT دون إجراء التحقق من التوقيع. تستخرج وتُرجع الترويسة (header) والحمولة (payload) من الرمز.
 
@@ -122,7 +122,7 @@ console.log(decodedPayload)
 decode(token: string): { header: any; payload: any };
 ```
 
-### Example (مثال)
+### Example (مثال) {#example}
 
 ```ts
 import { decode } from 'hono/jwt'
@@ -137,11 +137,11 @@ console.log('Decoded Header:', header)
 console.log('Decoded Payload:', payload)
 ```
 
-### Options (الخيارات)
+### Options (الخيارات) {#options}
 
 <br/>
 
-#### <Badge type="danger" text="required" /> token: `string`
+#### <Badge type="danger" text="required" /> token: `string` {#token-string}
 
 رمز JWT المراد فك ترميزه.
 
@@ -159,7 +159,7 @@ console.log('Decoded Payload:', payload)
 
 يرجى التأكد من أن حمولة JWT الخاصة بك تتضمن هذه الحقول، ككائن (object)، إذا كنت تنوي إجراء هذه الفحوصات أثناء التحقق.
 
-## Custom Error Types (أنواع أخطاء مخصصة)
+## Custom Error Types (أنواع أخطاء مخصصة) {#custom-error-types}
 
 يُعرّف هذا الوحدة أيضًا أنواع أخطاء مخصصة للتعامل مع الأخطاء المتعلقة بـ JWT.
 

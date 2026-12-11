@@ -11,7 +11,7 @@ lang: ar
 توجيه Hono مرن وبديهي.
 لنلقِ نظرة.
 
-## Basic (أساسي)
+## Basic (أساسي) {#basic}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -46,7 +46,7 @@ app.on('GET', ['/hello', '/ja/hello', '/en/hello'], (c) =>
 )
 ```
 
-## Path Parameter (معامل المسار)
+## Path Parameter (معامل المسار) {#path-parameter}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -72,7 +72,7 @@ app.get('/posts/:id/comment/:comment_id', async (c) => {
 })
 ```
 
-## Optional Parameter (معامل اختياري)
+## Optional Parameter (معامل اختياري) {#optional-parameter}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -82,7 +82,7 @@ const app = new Hono()
 app.get('/api/animal/:type?', (c) => c.text('Animal!'))
 ```
 
-## Regexp
+## Regexp {#regexp}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -95,7 +95,7 @@ app.get('/post/:date{[0-9]+}/:title{[a-z]+}', async (c) => {
 })
 ```
 
-## Including slashes (تضمين الشرطات المائلة)
+## Including slashes (تضمين الشرطات المائلة) {#including-slashes}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -106,7 +106,7 @@ app.get('/posts/:filename{.+\\.png}', async (c) => {
 })
 ```
 
-## Chained route (مسار متسلسل)
+## Chained route (مسار متسلسل) {#chained-route}
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -124,7 +124,7 @@ app
   })
 ```
 
-## Grouping (التجميع)
+## Grouping (التجميع) {#grouping}
 
 يمكنك تجميع المسارات مع نسخة Hono وإضافتها إلى التطبيق الرئيسي باستخدام طريقة route.
 
@@ -145,7 +145,7 @@ const app = new Hono()
 app.route('/book', book)
 ```
 
-## Grouping without changing base (التجميع دون تغيير المسار الأساسي)
+## Grouping without changing base (التجميع دون تغيير المسار الأساسي) {#grouping-without-changing-base}
 
 يمكنك أيضاً تجميع عدة نسخ (instances) مع الحفاظ على الأساس (base).
 
@@ -165,7 +165,7 @@ app.route('/', book) // Handle /book
 app.route('/', user) // Handle /user
 ```
 
-## Base path (المسار الأساسي)
+## Base path (المسار الأساسي) {#base-path}
 
 يمكنك تحديد المسار الأساسي.
 
@@ -176,7 +176,7 @@ const api = new Hono().basePath('/api')
 api.get('/book', (c) => c.text('List Books')) // GET /api/book
 ```
 
-## Routing with hostname (التوجيه باستخدام اسم المضيف)
+## Routing with hostname (التوجيه باستخدام اسم المضيف) {#routing-with-hostname}
 
 يعمل بشكل جيد إذا تضمّن اسم مضيف.
 
@@ -191,7 +191,7 @@ app.get('/www1.example.com/hello', (c) => c.text('hello www1'))
 app.get('/www2.example.com/hello', (c) => c.text('hello www2'))
 ```
 
-## Routing with `host` Header value (التوجيه باستخدام `host` قيمة الترويسة)
+## Routing with `host` Header value (التوجيه باستخدام `host` قيمة الترويسة) {#routing-with-host-header-value}
 
 يمكن لـ Hono التعامل مع `host` قيمة الترويسة إذا عيّنت `getPath()` الدالة في مُنشئ Hono.
 
@@ -215,7 +215,7 @@ app.get('/www1.example.com/hello', (c) => c.text('hello www1'))
 
 من خلال تطبيق هذا، على سبيل المثال، يمكنك تغيير التوجيه عبر `User-Agent` الترويسة.
 
-## Routing priority (أولوية التوجيه)
+## Routing priority (أولوية التوجيه) {#routing-priority}
 
 تُنفَّذ المعالجات (Handlers) أو البرمجيات الوسيطة (middleware) بترتيب التسجيل.
 
@@ -272,7 +272,7 @@ GET /bar ---> `bar`
 GET /foo ---> `fallback`
 ```
 
-## Grouping ordering (ترتيب التجميع)
+## Grouping ordering (ترتيب التجميع) {#grouping-ordering}
 
 لاحظ أن خطأ تجميع المسارات (routings) يصعب ملاحظته.
 الـ `route()` تأخذ الدالة التوجيه (routing) المخزَّن من الوسيطة الثانية (مثل `three` أو `two`) ويضيفه إلى الخاص به (`two` أو `app`) التوجيه.

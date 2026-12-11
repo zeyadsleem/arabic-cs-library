@@ -10,7 +10,7 @@ lang: ar
 
 في هذا القسم، نتحدث عن مفهوم Hono أو فلسفته.
 
-## Motivation (الدافع)
+## Motivation (الدافع) {#motivation}
 
 في البداية، أردت فقط إنشاء تطبيق ويب على Cloudflare Workers.
 لكن لم يكن هناك إطار عمل (framework) جيد يعمل على Cloudflare Workers.

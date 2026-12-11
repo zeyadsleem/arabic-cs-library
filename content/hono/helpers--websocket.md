@@ -11,7 +11,7 @@ lang: ar
 مساعد WebSocket (WebSocket Helper) هو أداة مساعدة لـ WebSockets من جانب الخادم في تطبيقات Hono.
 تتوفر حاليًا محولات (adapters) لـ Cloudflare Workers / Pages و Deno و Bun و Node.js.
 
-## Import
+## Import {#import}
 
 محوّل كل بيئة تشغيل حزمة منفصلة (`@hono/cloudflare-workers`, `@hono/deno`, `@hono/bun`، ...). ثبّت الواحد المناسب لبيئة تشغيلك.
 
@@ -49,7 +49,7 @@ import { WebSocketServer } from 'ws'
 
 `@hono/node-ws` مهمَل.
 
-## `upgradeWebSocket()`
+## `upgradeWebSocket()` {#upgradewebsocket}
 
 `upgradeWebSocket()` يُعيد معالجًا لمعالجة WebSocket.
 
@@ -85,7 +85,7 @@ app.get(
 لذلك، يرجى توخي الحذر إذا كنت تستخدم أداة WebSocket المساعدة والوسائط في الوقت نفسه.
 
 
-## RPC-mode
+## RPC-mode {#rpc-mode}
 
 المعالجات (Handlers) المعرَّفة باستخدام WebSocket Helper تدعم وضع RPC.
 
@@ -105,11 +105,11 @@ const client = hc<WebSocketApp>('http://localhost:8787')
 const socket = client.ws.$ws() // A WebSocket object for a client
 ```
 
-## Examples (أمثلة)
+## Examples (أمثلة) {#examples}
 
 اطّلع على الأمثلة التي تستخدم WebSocket Helper.
 
-### Server and Client (الخادم والعميل)
+### Server and Client (الخادم والعميل) {#server-and-client}
 
 ```ts
 // server.ts
@@ -145,7 +145,7 @@ ws.addEventListener('open', () => {
 })
 ```
 
-### Bun with JSX (Bun مع JSX)
+### Bun with JSX (Bun مع JSX) {#bun-with-jsx}
 
 ```tsx
 import { Hono } from 'hono'
@@ -199,7 +199,7 @@ export default {
 }
 ```
 
-### Node.js
+### Node.js {#nodejs}
 
 ```ts
 import { serve, upgradeWebSocket } from '@hono/node-server'

@@ -10,14 +10,14 @@ lang: ar
 
 يحدد وسيط كاشف اللغة (Language Detector) تلقائيًا اللغة المفضلة للمستخدم (locale) من مصادر مختلفة ويجعلها متاحة عبر `c.get('language')`. تشمل استراتيجيات الكشف معاملات الاستعلام (query parameters) وملفات تعريف الارتباط والترويسات ومقاطع مسار URL. مثالية للتدويل (i18n) والمحتوى الخاص باللغة (locale).
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { languageDetector } from 'hono/language'
 ```
 
-## Basic Usage (الاستخدام الأساسي)
+## Basic Usage (الاستخدام الأساسي) {#basic-usage}
 
 اكتشف اللغة من سلسلة الاستعلام (query string) وملف تعريف الارتباط والترويسة (بالترتيب الافتراضي)، مع الرجوع إلى الإنجليزية كبديل:
 
@@ -37,7 +37,7 @@ app.get('/', (c) => {
 })
 ```
 
-### Client Examples (أمثلة العميل)
+### Client Examples (أمثلة العميل) {#client-examples}
 
 ```sh
 # Via path
@@ -53,7 +53,7 @@ curl -H 'Cookie: language=ja' http://localhost:8787/
 curl -H 'Accept-Language: ar,en;q=0.9' http://localhost:8787/
 ```
 
-## Default Configuration (التكوين الافتراضي)
+## Default Configuration (التكوين الافتراضي) {#default-configuration}
 
 ```ts
 export const DEFAULT_OPTIONS: DetectorOptions = {
@@ -76,9 +76,9 @@ export const DEFAULT_OPTIONS: DetectorOptions = {
 }
 ```
 
-## Key Behaviors (السلوكيات الأساسية)
+## Key Behaviors (السلوكيات الأساسية) {#key-behaviors}
 
-### Detection Workflow (سير عمل الاكتشاف)
+### Detection Workflow (سير عمل الاكتشاف) {#detection-workflow}
 
 1. **الترتيب (Order)**: يفحص المصادر بهذا التسلسل افتراضياً:
    - معامل الاستعلام (?lang=ar)
@@ -89,9 +89,9 @@ export const DEFAULT_OPTIONS: DetectorOptions = {
 
 3. **الاحتياطي**: يستخدم `fallbackLanguage` إذا لم يكن هناك اكتشاف صالح (يجب أن يكون في `supportedLanguages`)
 
-## Advanced Configuration (التكوين المتقدم)
+## Advanced Configuration (التكوين المتقدم) {#advanced-configuration}
 
-### Custom Detection Order (ترتيب اكتشاف مخصص)
+### Custom Detection Order (ترتيب اكتشاف مخصص) {#custom-detection-order}
 
 أعطِ الأولوية لكشف مسار URL (مثل /en/about):
 
@@ -106,7 +106,7 @@ app.use(
 )
 ```
 
-### Progressive Locale Matching (المطابقة التدريجية للغة)
+### Progressive Locale Matching (المطابقة التدريجية للغة) {#progressive-locale-matching}
 
 عندما يكون رمز لغة مكتشف مثل `ja-JP` ليس في `supportedLanguages`، تقوم البرمجية الوسيطة (middleware) باقتطاع العلامات الفرعية (subtags) تدريجيًا للعثور على تطابق. على سبيل المثال، `zh-Hant-CN` سيحاول `zh-Hant`، ثم `zh`. تُفضَّل المطابقة التامة دائمًا.
 
@@ -122,7 +122,7 @@ app.use(
 // Accept-Language: zh-Hant-CN → matches 'zh-Hant'
 ```
 
-### Language Code Transformation (تحويل رمز اللغة)
+### Language Code Transformation (تحويل رمز اللغة) {#language-code-transformation}
 
 وحّد الرموز المعقّدة (مثل en-US → en):
 
@@ -136,7 +136,7 @@ app.use(
 )
 ```
 
-### Cookie Configuration (تكوين ملفات تعريف الارتباط)
+### Cookie Configuration (تكوين ملفات تعريف الارتباط) {#cookie-configuration}
 
 ```ts
 app.use(
@@ -163,7 +163,7 @@ languageDetector({
 })
 ```
 
-### Debugging (التصحيح)
+### Debugging (التصحيح) {#debugging}
 
 تسجيل خطوات الكشف:
 
@@ -173,9 +173,9 @@ languageDetector({
 })
 ```
 
-## Options Reference (مرجع الخيارات)
+## Options Reference (مرجع الخيارات) {#options-reference}
 
-### Basic Options (الخيارات الأساسية)
+### Basic Options (الخيارات الأساسية) {#basic-options}
 
 | الخيار (Option) | النوع (Type) | الافتراضي (Default) | مطلوب (Required) | الوصف (Description) |
 | :------------------- | :--------------- | :------------------------------------ | :------- | :--------------------- |
@@ -184,7 +184,7 @@ languageDetector({
 | `order`              | `DetectorType[]` | `['querystring', 'cookie', 'header']` | لا       | تسلسل الكشف            |
 | `debug`              | `boolean`        | `false`                               | لا       | تفعيل التسجيل          |
 
-### Detection Options (خيارات الاكتشاف)
+### Detection Options (خيارات الاكتشاف) {#detection-options}
 
 | الخيار                | النوع     | الافتراضي             | الوصف          |
 | :-------------------- | :------- | :------------------ | :------------------- |
@@ -193,7 +193,7 @@ languageDetector({
 | `lookupFromHeaderKey` | `string` | `'accept-language'` | اسم الترويسة          |
 | `lookupFromPathIndex` | `number` | `0`                 | فهرس مقطع المسار   |
 
-### Cookie Options (خيارات ملفات تعريف الارتباط)
+### Cookie Options (خيارات ملفات تعريف الارتباط) {#cookie-options}
 
 | الخيار                   | النوع                          | الافتراضي      | الوصف          |
 | :----------------------- | :---------------------------- | :----------- | :------------------- |
@@ -205,23 +205,23 @@ languageDetector({
 | `cookieOptions.httpOnly` | `boolean`                     | `true`       | إمكانية وصول JS     |
 | `cookieOptions.domain`   | `string`                      | `undefined`  | نطاق ملف تعريف الارتباط        |
 
-### Advanced Options (خيارات متقدمة)
+### Advanced Options (خيارات متقدمة) {#advanced-options}
 
 | الخيار                    | النوع                       | الافتراضي     | الوصف               |
 | :------------------------ | :------------------------- | :---------- | :------------------------ |
 | `ignoreCase`              | `boolean`                  | `true`      | المطابقة بغض النظر عن حالة الأحرف |
 | `convertDetectedLanguage` | `(lang: string) => string` | `undefined` | محوّل رمز اللغة |
 
-## Validation & Error Handling (التحقق ومعالجة الأخطاء)
+## Validation & Error Handling (التحقق ومعالجة الأخطاء) {#validation-error-handling}
 
 - `fallbackLanguage` يجب أن يكون في `supportedLanguages` (يرفع خطأً أثناء الإعداد)
 - `lookupFromPathIndex` يجب أن يكون ≥ 0
 - التكوينات غير الصالحة تُلقي أخطاءً أثناء تهيئة (initialization) البرمجية الوسيطة
 - تستخدم عمليات الكشف الفاشلة بصمت `fallbackLanguage`
 
-## Common Recipes (وصفات شائعة)
+## Common Recipes (وصفات شائعة) {#common-recipes}
 
-### Path-Based Routing (التوجيه على أساس المسار)
+### Path-Based Routing (التوجيه على أساس المسار) {#path-based-routing}
 
 ```ts
 app.get('/:lang/home', (c) => {
@@ -230,7 +230,7 @@ app.get('/:lang/home', (c) => {
 })
 ```
 
-### Multiple Supported Languages (لغات متعددة مدعومة)
+### Multiple Supported Languages (لغات متعددة مدعومة) {#multiple-supported-languages}
 
 ```ts
 languageDetector({

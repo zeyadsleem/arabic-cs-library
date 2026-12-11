@@ -12,7 +12,7 @@ lang: ar
 
 توضّح هذه الصفحة مثالاً على إنشاء مشروع باستخدام [Vite](https://vitejs.dev/).
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 أولًا، أنشئ دليل مشروعك وانتقل إليه:
 
@@ -73,7 +73,7 @@ bun add -D vite
 ```
 
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 تعديل `index.html`:
 
@@ -132,7 +132,7 @@ app.get('/', (c) => c.text('Hello World'))
 self.addEventListener('fetch', handle(app))
 ```
 
-### Using `fire()` (استخدام `fire()`)
+### Using `fire()` (استخدام `fire()`) {#using-fire}
 
 الـ `fire()` الدالة تستدعي تلقائيًا `addEventListener('fetch', handle(app))` نيابةً عنك، مما يجعل الكود أكثر إيجازًا.
 
@@ -146,7 +146,7 @@ app.get('/', (c) => c.text('Hello World'))
 fire(app)
 ```
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغّل خادم التطوير.
 

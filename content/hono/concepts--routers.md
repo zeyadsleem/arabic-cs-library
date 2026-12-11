@@ -12,7 +12,7 @@ lang: ar
 
 يمتلك Hono خمسة موجّهات.
 
-## RegExpRouter
+## RegExpRouter {#regexprouter}
 
 **RegExpRouter** هو أسرع موجّه (router) في عالم JavaScript.
 
@@ -31,7 +31,7 @@ lang: ar
 
 ومع ذلك، لا يدعم RegExpRouter جميع أنماط التوجيه، لذا يُستخدم عادةً مع أحد الموجهات الأخرى أدناه التي تدعم جميع أنماط التوجيه.
 
-## TrieRouter
+## TrieRouter {#trierouter}
 
 **TrieRouter** هو الموجّه (router) الذي يستخدم خوارزمية شجرة Trie.
 مثل RegExpRouter، فإنه لا يستخدم حلقات خطية.
@@ -41,7 +41,7 @@ lang: ar
 هذا الموجّه ليس بنفس سرعة RegExpRouter، لكنه أسرع بكثير من موجّه Express.
 يدعم الموجّه TrieRouter جميع الأنماط.
 
-## SmartRouter
+## SmartRouter {#smartrouter}
 
 **SmartRouter** مفيد عندما تستخدم عدة موجّهات (routers). يختار أفضل موجّه عن طريق الاستدلال من الموجّهات المسجلة.
 يستخدم Hono SmartRouter وRegExpRouter وTrieRouter افتراضياً:
@@ -55,7 +55,7 @@ readonly defaultRouter: Router = new SmartRouter({
 
 عند بدء تشغيل التطبيق، يكتشف SmartRouter أسرع موجّه بناءً على التوجيه ويستمر في استخدامه.
 
-## LinearRouter
+## LinearRouter {#linearrouter}
 
 RegExpRouter سريع، لكن مرحلة تسجيل المسارات قد تكون بطيئة بعض الشيء.
 لذا، فهو غير مناسب لبيئة تتم تهيئتها مع كل طلب.
@@ -82,7 +82,7 @@ summary for GET /user/lookup/username/hey
    33.24x faster than FindMyWay
 ```
 
-## PatternRouter
+## PatternRouter {#patternrouter}
 
 **PatternRouter** هو أصغر موجّه (router) بين موجّهات Hono.
 

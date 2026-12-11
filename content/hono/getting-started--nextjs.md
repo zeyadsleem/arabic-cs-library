@@ -13,7 +13,7 @@ Next.js هو إطار عمل React مرن يمنحك اللبنات الأساس
 يمكنك تشغيل Hono على Next.js عند استخدام بيئة تشغيل Node.js.\
 على Vercel، يعد نشر Hono مع Next.js أمرًا سهلًا باستخدام Vercel Functions.
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفر قالب بداية لـ Next.js.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -65,7 +65,7 @@ bun i
 ```
 
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 إذا كنت تستخدم App Router، فحرّر `app/api/[[...route]]/route.ts`. راجع [طرق HTTP المدعومة](https://nextjs.org/docs/app/building-your-application/routing/route-handlers#supported-http-methods) القسم لمزيد من الخيارات.
 
@@ -87,7 +87,7 @@ export const GET = handle(app)
 export const POST = handle(app)
 ```
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:3000` في متصفح الويب الخاص بك.
 
@@ -111,11 +111,11 @@ bun run dev
 
 الآن، `/api/hello` يعيد JSON فقط، لكن إذا كنت تبني واجهات React، يمكنك إنشاء تطبيق كامل المكدس (full-stack) باستخدام Hono.
 
-## 4. Deploy (4. النشر)
+## 4. Deploy (4. النشر) {#4-deploy}
 
 إذا كان لديك حساب Vercel، يمكنك النشر عن طريق ربط مستودع Git.
 
-## Pages Router
+## Pages Router {#pages-router}
 
 إذا كنت تستخدم Pages Router، فستحتاج إلى تثبيت محوّل (adapter) Node.js أولًا.
 

@@ -10,20 +10,20 @@ lang: ar
 
 توفر الأداة المساعدة Proxy (Proxy Helper) دوالًا مفيدة عند استخدام تطبيق Hono كوكيل (بروكسي عكسي).
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { proxy } from 'hono/proxy'
 ```
 
-## `proxy()`
+## `proxy()` {#proxy}
 
 `proxy()` هو `fetch()` غلاف API (wrapper) للوكيل (proxy). المعاملات وقيمة الإرجاع هي نفسها كما في `fetch()` (باستثناء الخيارات الخاصة بالوكيل (proxy)).
 
 الـ `Accept-Encoding` يتم استبدال الترويسة بترميز يمكن لوقت التشغيل الحالي التعامل معه. تتم إزالة ترويسات الاستجابة غير الضرورية، ويتم `Response` يُعاد كائن (object) يمكن إرساله من المعالج (handler).
 
-### Examples (أمثلة)
+### Examples (أمثلة) {#examples}
 
 استخدام بسيط:
 
@@ -79,7 +79,7 @@ app.get('/proxy', (c) => {
 })
 ```
 
-### Connection Header Processing (معالجة ترويسة الاتصال)
+### Connection Header Processing (معالجة ترويسة الاتصال) {#connection-header-processing}
 
 بشكل افتراضي، `proxy()` يتجاهل `Connection` ترويسة لمنع هجمات حقن الترويسات المتتابعة (Hop-by-Hop Header Injection). يمكنك تفعيل الامتثال الصارم لمعيار RFC 9110 باستخدام `strictConnectionProcessing` option:
 
@@ -98,7 +98,7 @@ app.get('/internal-proxy/:path', (c) => {
 })
 ```
 
-### `ProxyFetch`
+### `ProxyFetch` {#proxyfetch}
 
 نوع `proxy()` معرّف كـ `ProxyFetch` وكما يلي
 

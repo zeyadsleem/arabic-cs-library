@@ -10,14 +10,14 @@ lang: ar
 
 يتيح لك وسيط التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك.
 
-## Import
+## Import {#import}
 
 ```ts twoslash
 import { Hono } from 'hono'
 import { mount } from 'hono/mount'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 سجّل البرمجية الوسيطة بـ `app.all()` على مسار ينتهي بـ `/*`:
 
@@ -39,11 +39,11 @@ app.all('/itty-router/*', mount(ittyRouter.handle))
 
 يُستدعى التطبيق المُثبَّت (mounted) كـ `handler(request, c.env, c.executionCtx)`، نفس وسائط Cloudflare Workers `fetch` المعالج. استخدم `optionHandler` لتمرير وسائط مختلفة.
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
 يمكنك تمرير دالة أو كائن (object) كوسيط ثانٍ.
 
-### <Badge type="info" text="optional" /> `optionHandler`: `(c: Context) => unknown`
+### <Badge type="info" text="optional" /> `optionHandler`: `(c: Context) => unknown` {#optionhandler-c-context-unknown}
 
 يعيد الوسائط (arguments) الممرَّرة إلى التطبيق المُثبَّت (mounted) بعد `Request`. يتم توسيع المصفوفة إلى عدة وسائط. يمكنك تمرير الدالة مباشرة كوسيطة ثانية:
 
@@ -69,7 +69,7 @@ app.all(
 )
 ```
 
-### <Badge type="info" text="optional" /> replaceRequest: `((originalRequest: Request) => Request) | false`
+### <Badge type="info" text="optional" /> replaceRequest: `((originalRequest: Request) => Request) | false` {#replacerequest-originalrequest-request-request-false}
 
 يتحكم في أي `Request` يُمرَّر إلى التطبيق المُثبَّت:
 

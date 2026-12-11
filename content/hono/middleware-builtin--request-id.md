@@ -12,14 +12,14 @@ lang: ar
 
 **Node.js**: تستخدم هذه البرمجية الوسيطة `crypto.randomUUID()` لتوليد المعرّفات (IDs). أما العام `crypto` تم تقديمه في Node.js الإصدار 20 أو أحدث. لذلك، قد تحدث أخطاء في الإصدارات الأقدم من ذلك. في هذه الحالة، يرجى تحديد `generator`. ومع ذلك، إذا كنت تستخدم [مُهايئ Node.js](https://github.com/honojs/node-server)، فإنه يضبط تلقائيًا `crypto` عالميًا، لذا هذا ليس ضروريًا.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { requestId } from 'hono/request-id'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 يمكنك الوصول إلى معرّف الطلب (Request ID) عبر `requestId` متغير داخل المعالجات والوسائط التي تُطبَّق عليها برمجية وسيطة معرف الطلب (Request ID Middleware).
 
@@ -43,7 +43,7 @@ const app = new Hono<{
 }>()
 ```
 
-### Set Request ID (تعيين معرّف الطلب)
+### Set Request ID (تعيين معرّف الطلب) {#set-request-id}
 
 تعيّن معرّف طلب مخصّصًا في الترويسة (الافتراضي: `X-Request-Id`)، ستستخدم البرمجية الوسيطة (middleware) تلك القيمة بدلًا من توليد قيمة جديدة:
 
@@ -66,21 +66,21 @@ console.log(await res.text()) // your-custom-id
 
 إذا كنت تريد تعطيل هذه الميزة، اضبط [`headerName` خيار](#headername-string) إلى سلسلة نصية فارغة.
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> `limitLength`: `number`
+### <Badge type="info" text="optional" /> `limitLength`: `number` {#limitlength-number}
 
 الحد الأقصى لطول معرّف الطلب. الافتراضي هو `255`.
 
-### <Badge type="info" text="optional" /> `headerName`: `string`
+### <Badge type="info" text="optional" /> `headerName`: `string` {#headername-string}
 
 اسم الترويسة (header) المستخدَم لمعرّف الطلب (request ID). الافتراضي هو `X-Request-Id`.
 
-### <Badge type="info" text="optional" /> generator: `(c: Context) => string`
+### <Badge type="info" text="optional" /> generator: `(c: Context) => string` {#generator-c-context-string}
 
 دالة توليد معرّف الطلب (request ID). افتراضياً، تستخدم `crypto.randomUUID()`.
 
-## Platform specific Request IDs (معرّفات الطلبات الخاصة بكل منصة)
+## Platform specific Request IDs (معرّفات الطلبات الخاصة بكل منصة) {#platform-specific-request-ids}
 
 بعض المنصات (مثل AWS Lambda) تولّد بالفعل معرفات الطلبات الخاصة بها لكل طلب.
 بدون أي إعداد إضافي، لا تدرك هذه البرمجية الوسيطة معرفات الطلبات المحددة هذه
@@ -88,7 +88,7 @@ console.log(await res.text()) // your-custom-id
 
 توحيد هذه المعرّفات، استخدم `generator` دالة لالتقاط معرف الطلب الخاص بالمنصة واستخدامه في هذه البرمجية الوسيطة.
 
-### Platform specific links (روابط خاصة بالمنصّة)
+### Platform specific links (روابط خاصة بالمنصّة) {#platform-specific-links}
 
 - AWS Lambda
   - [وثائق AWS: كائن Context](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-context.html)

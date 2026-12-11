@@ -13,7 +13,7 @@ lang: ar
 
 هذه هي الطريقة الموصى بها لبدء مشروع كامل المكدس (full-stack) جديد على Cloudflare.
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفّر قالب بدء (starter) لـ Cloudflare Workers مع Vite.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -92,7 +92,7 @@ export default defineConfig({
 })
 ```
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 تعديل `src/index.tsx` مثل ما يلي:
 
@@ -130,7 +130,7 @@ export const renderer = jsxRenderer(({ children }) => {
 })
 ```
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:5173` في متصفح الويب الخاص بك.
 
@@ -152,7 +152,7 @@ bun run dev
 ```
 
 
-## 4. Deploy (4. النشر)
+## 4. Deploy (4. النشر) {#4-deploy}
 
 إذا كان لديك حساب Cloudflare، يمكنك النشر على Cloudflare. حيث `deploy` يقوم السكربت بالبناء باستخدام Vite ثم النشر باستخدام Wrangler.
 
@@ -174,7 +174,7 @@ bun run deploy
 ```
 
 
-## Bindings (الارتباطات)
+## Bindings (الارتباطات) {#bindings}
 
 يمكنك استخدام ارتباطات (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 قم بتكوينها في `wrangler.jsonc`. على سبيل المثال، لإضافة Variable باسم `MY_NAME`:
@@ -225,7 +225,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Client-side (من جهة العميل)
+## Client-side (من جهة العميل) {#client-side}
 
 `vite-ssr-components` يتيح لك تحميل سكربتات جانب العميل عبر Vite.
 أضف `Script` مكوّن يشير إلى نقطة دخول عميلك، وتتولى Vite عملية التجميع (bundling) لكل من بيئتي التطوير والإنتاج:

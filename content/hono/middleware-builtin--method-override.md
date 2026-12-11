@@ -10,14 +10,14 @@ lang: ar
 
 تنفذ هذه البرمجية الوسيطة معالج الطريقة المحددة، التي تختلف عن الطريقة الفعلية للطلب، اعتمادًا على قيمة النموذج (form) أو الترويسة أو الاستعلام (query)، وتُرجع استجابته.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { methodOverride } from 'hono/method-override'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -31,7 +31,7 @@ app.delete('/posts', (c) => {
 })
 ```
 
-## For example (على سبيل المثال)
+## For example (على سبيل المثال) {#for-example}
 
 نظرًا لأن نماذج HTML لا يمكنها إرسال طريقة DELETE، يمكنك وضع القيمة `DELETE` في الخاصية المسماة `_method` وأرسله. والمعالج الخاص بـ `app.delete()` سيتم تنفيذها.
 
@@ -68,21 +68,21 @@ app.use(
 app.use('/posts', methodOverride({ app, query: '_method' }))
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="danger" text="required" /> app: `Hono`
+### <Badge type="danger" text="required" /> app: `Hono` {#app-hono}
 
 نسخة من `Hono` مستخدم في تطبيقك.
 
-### <Badge type="info" text="optional" /> form: `string`
+### <Badge type="info" text="optional" /> form: `string` {#form-string}
 
 مفتاح النموذج بقيمة تحتوي على اسم الطريقة.
 القيمة الافتراضية هي `_method`.
 
-### <Badge type="info" text="optional" /> header: `boolean`
+### <Badge type="info" text="optional" /> header: `boolean` {#header-boolean}
 
 اسم ترويسة بقيمة تحتوي على اسم الطريقة.
 
-### <Badge type="info" text="optional" /> query: `boolean`
+### <Badge type="info" text="optional" /> query: `boolean` {#query-boolean}
 
 مفتاح معامل الاستعلام (query parameter) بقيمة تحتوي على اسم الطريقة.

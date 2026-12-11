@@ -10,14 +10,14 @@ lang: ar
 
 برمجية وسيطة تقييد IP (IP Restriction Middleware) هي برمجية وسيطة تحد من الوصول إلى الموارد بناءً على عنوان IP الخاص بالمستخدم.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { ipRestriction } from 'hono/ip-restriction'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 لتطبيقك الذي يعمل على Bun، إذا كنت تريد السماح بالوصول من المحلي (localhost) فقط، يمكنك كتابته كما يلي. حدد القواعد التي تريد رفضها في `denyList` والقواعد التي تريد السماح بها في `allowList`.
 
@@ -55,23 +55,23 @@ app.use(
 )
 ```
 
-## Rules (القواعد)
+## Rules (القواعد) {#rules}
 
 اتّبع التعليمات أدناه لكتابة القواعد.
 
-### IPv4
+### IPv4 {#ipv4}
 
 - `192.168.2.0` - عنوان IP ثابت
 - `192.168.2.0/24` - تدوين CIDR
 - `*` - جميع العناوين
 
-### IPv6
+### IPv6 {#ipv6}
 
 - `::1` - عنوان IP ثابت
 - `::1/10` - تدوين CIDR
 - `*` - جميع العناوين
 
-## Error handling (معالجة الأخطاء)
+## Error handling (معالجة الأخطاء) {#error-handling}
 
 لتخصيص الخطأ، أرجِع `Response` في الوسيط الثالث.
 

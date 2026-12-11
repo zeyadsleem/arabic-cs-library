@@ -20,7 +20,7 @@ const app = new Hono()
 export default app // for Cloudflare Workers or Bun
 ```
 
-## Methods (الطرق)
+## Methods (الطرق) {#methods}
 
 نسخة من `Hono` يمتلك الدوال التالية.
 
@@ -39,7 +39,7 @@ export default app // for Cloudflare Workers or Bun
 
 الجزء الأول منها يُستخدم للتوجيه (routing)، يُرجى الرجوع إلى [قسم التوجيه](https://hono.dev/docs/api/routing).
 
-## Not Found (غير موجود)
+## Not Found (غير موجود) {#not-found}
 
 `app.notFound` يتيح لك تخصيص استجابة Not Found.
 
@@ -54,7 +54,7 @@ app.notFound((c) => {
 
 الـ `notFound` تُستدعى الطريقة (method) فقط من التطبيق ذي المستوى الأعلى (top-level). لمزيد من المعلومات، راجع هذا [مشكلة](https://github.com/honojs/hono/issues/3465#issuecomment-2381210165).
 
-## Error Handling (معالجة الأخطاء)
+## Error Handling (معالجة الأخطاء) {#error-handling}
 
 `app.onError` يتيح لك التعامل مع الأخطاء غير الملتقطة (uncaught errors) وإرجاع استجابة (Response) مخصصة.
 
@@ -70,7 +70,7 @@ app.onError((err, c) => {
 
 إذا كان لكلٍّ من التطبيق الأب ومساراتِه `onError` المعالجات، تحصل معالجات مستوى المسار على الأولوية.
 
-## fire()
+## fire() {#fire}
 
 **`app.fire()` مهمَل**. استخدم `fire()` من `@hono/service-worker` بدلاً من ذلك. راجع [توثيق Service Worker](https://hono.dev/docs/getting-started/service-worker) لمزيد من التفاصيل.
 
@@ -86,7 +86,7 @@ addEventListener('fetch', (event: FetchEventLike): void => {
 })
 ```
 
-## fetch()
+## fetch() {#fetch}
 
 `app.fetch` ستكون نقطة الدخول لتطبيقك.
 
@@ -125,7 +125,7 @@ export default {  // [!code ++]
 } // [!code ++]
 ```
 
-## request()
+## request() {#request}
 
 `request` طريقة مفيدة للاختبار.
 
@@ -161,7 +161,7 @@ test('POST /message is ok', async () => {
 })
 ```
 
-## mount()
+## mount() {#mount}
 
 **`app.mount()` مهمَل**. استخدم [تركيب البرمجية الوسيطة](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
 
@@ -208,7 +208,7 @@ app.mount('/app', handler, {
 })
 ```
 
-## strict mode (الوضع الصارم)
+## strict mode (الوضع الصارم) {#strict-mode}
 
 الوضع الصارم افتراضيًا `true` ويميّز المسارات التالية.
 
@@ -225,7 +225,7 @@ import { Hono } from 'hono'
 const app = new Hono({ strict: false })
 ```
 
-## router option (خيار router)
+## router option (خيار router) {#router-option}
 
 الـ `router` هو الخيار الذي يحدِّد أي موجّه (router) يُستخدم. الموجّه الافتراضي هو `SmartRouter`. إذا كنت تريد استخدام `RegExpRouter`، مرّره إلى كائن جديد `Hono` النسخة:
 
@@ -237,7 +237,7 @@ import { RegExpRouter } from 'hono/router/reg-exp-router'
 const app = new Hono({ router: new RegExpRouter() })
 ```
 
-## Generics (الأنواع العامة)
+## Generics (الأنواع العامة) {#generics}
 
 يمكنك تمرير Generics لتحديد أنواع ارتباطات Cloudflare Workers والمتغيرات المستخدمة في `c.set`/`c.get`.
 

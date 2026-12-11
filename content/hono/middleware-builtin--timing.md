@@ -14,7 +14,7 @@ lang: ar
 ملاحظة: على Cloudflare Workers، قد لا تكون مقاييس المؤقت (timer metrics) دقيقة،
 منذ [تُظهر المؤقتات فقط وقت آخر إدخال/إخراج (I/O)](https://developers.cloudflare.com/workers/learning/security-model/#step-1-disallow-timers-and-multi-threading).
 
-## Import
+## Import {#import}
 
 ```ts [npm]
 import { Hono } from 'hono'
@@ -28,7 +28,7 @@ import {
 import type { TimingVariables } from 'hono/timing'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```js
 // Specify the variable types to infer the `c.get('metric')`:
@@ -61,7 +61,7 @@ app.get('/', async (c) => {
 });
 ```
 
-### Conditionally enabled (مُفعّلة شرطيًا)
+### Conditionally enabled (مُفعّلة شرطيًا) {#conditionally-enabled}
 
 ```ts
 const app = new Hono()
@@ -75,30 +75,30 @@ app.use(
 )
 ```
 
-## Result (النتيجة)
+## Result (النتيجة) {#result}
 
 ![](/images/hono/timing-example.png)
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> total: `boolean`
+### <Badge type="info" text="optional" /> total: `boolean` {#total-boolean}
 
 أظهر زمن الاستجابة الكلي. الافتراضي هو `true`.
 
-### <Badge type="info" text="optional" /> enabled: `boolean` | `(c: Context) => boolean`
+### <Badge type="info" text="optional" /> enabled: `boolean` | `(c: Context) => boolean` {#enabled-boolean-c-context-boolean}
 
 ما إذا كان يجب إضافة التوقيتات (timings) إلى الترويسات (headers) أم لا. الافتراضي هو `true`.
 
-### <Badge type="info" text="optional" /> totalDescription: `string`
+### <Badge type="info" text="optional" /> totalDescription: `string` {#totaldescription-string}
 
 وصف لإجمالي زمن الاستجابة. الافتراضي هو `Total Response Time`.
 
-### <Badge type="info" text="optional" /> autoEnd: `boolean`
+### <Badge type="info" text="optional" /> autoEnd: `boolean` {#autoend-boolean}
 
 إذا `startTime()` يجب أن تنتهي تلقائيًا في نهاية الطلب.
 إذا كان معطَّلاً، فلن تظهر المؤقتات (timers) التي لم تُنهَ يدوياً.
 
-### <Badge type="info" text="optional" /> `crossOrigin`: `boolean` | `string` | `(c: Context) => boolean | string`
+### <Badge type="info" text="optional" /> `crossOrigin`: `boolean` | `string` | `(c: Context) => boolean | string` {#crossorigin-boolean-string-c-context-boolean-string}
 
 الأصل الذي ينبغي أن تكون ترويسة التوقيتات هذه قابلة للقراءة منه.
 

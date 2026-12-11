@@ -17,14 +17,14 @@ lang: ar
 
 المتصفحات القديمة التي لا تُرسل `Origin` الترويسات، أو البيئات التي تستخدم خوادم وكيلة عكسية (reverse proxies) لإزالة هذه الترويسات، قد لا تعمل جيدًا. في مثل هذه البيئات، استخدم طرق رموز CSRF أخرى.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { csrf } from 'hono/csrf'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -79,9 +79,9 @@ app.use(
 )
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `Function`
+### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `Function` {#origin-string-string-function}
 
 حدّد الأصول المسموح بها لحماية CSRF.
 
@@ -93,7 +93,7 @@ app.use(
 
 يستقبل معالج الدالة `Origin` قيمة الترويسة وسياق الطلب، مما يسمح بالتحقق الديناميكي بناءً على خصائص الطلب مثل المسار أو الترويسات أو بيانات سياق أخرى.
 
-### <Badge type="info" text="optional" /> `secFetchSite`: `string` | `string[]` | `Function`
+### <Badge type="info" text="optional" /> `secFetchSite`: `string` | `string[]` | `Function` {#secfetchsite-string-string-function}
 
 حدد قيم ترويسة Sec-Fetch-Site المسموح بها للحماية من CSRF باستخدام [`Fetch Metadata`](https://web.dev/articles/fetch-metadata).
 

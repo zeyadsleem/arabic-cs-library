@@ -12,7 +12,7 @@ lang: ar
 
 على الرغم من `hono/jsx` يعمل على العميل، وستستخدمه غالبًا عند تصيير المحتوى على جانب الخادم. إليك بعض الأمور المتعلقة بـ JSX المشتركة بين الخادم والعميل.
 
-## Settings (الإعدادات)
+## Settings (الإعدادات) {#settings}
 
 لاستخدام JSX، عدّل `tsconfig.json`:
 
@@ -45,7 +45,7 @@ lang: ar
 }
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 إذا كنت قادمًا مباشرةً من [البدء السريع](https://hono.dev/docs/#quick-start)، يحتوي الملف الرئيسي على `.ts` الامتداد - تحتاج إلى تغييره إلى `.tsx` - وإلا فلن تتمكن من تشغيل التطبيق إطلاقًا. يجب عليك أيضًا تعديل `package.json` (أو `deno.json` إذا كنت تستخدم Deno) لتعكس ذلك التغيير (على سبيل المثال، بدلًا من وجود `bun run --hot src/index.ts` في نص التطوير (dev script)، ينبغي أن يكون لديك `bun run --hot src/index.tsx`).
 
@@ -88,7 +88,7 @@ app.get('/', (c) => {
 export default app
 ```
 
-## Metadata hoisting (رفع البيانات الوصفية)
+## Metadata hoisting (رفع البيانات الوصفية) {#metadata-hoisting}
 
 يمكنك كتابة وسوم البيانات الوصفية للمستند مثل `<title>`, `<link>`، و `<meta>` مباشرة داخل مكوناتك. سيتم رفع هذه الوسوم (tags) تلقائيًا إلى `<head>` قسم من المستند. يكون هذا مفيداً بشكل خاص عندما `<head>` يتم عرض العنصر بعيدًا عن المكوّن الذي يحدد البيانات الوصفية (metadata) المناسبة.
 
@@ -124,7 +124,7 @@ export default app
 
 عند حدوث الرفع (hoisting)، لا تتم إزالة العناصر الموجودة. تتم إضافة العناصر الظاهرة لاحقًا إلى النهاية. على سبيل المثال، إذا كان لديك `<title>Default</title>` في `<head>` ويُصيّر مكوّن `<title>Page Title</title>`، سيظهر كلا العنوانين في head.
 
-## Fragment
+## Fragment {#fragment}
 
 استخدم Fragment لتجميع عناصر متعددة دون إضافة عُقد (nodes) إضافية:
 
@@ -152,7 +152,7 @@ const List = () => (
 )
 ```
 
-## `PropsWithChildren`
+## `PropsWithChildren` {#propswithchildren}
 
 يمكنك استخدام `PropsWithChildren` لاستنتاج عنصر فرعي (child element) بشكل صحيح في مكوّن دالة (function component).
 
@@ -174,7 +174,7 @@ function Component({ title, children }: PropsWithChildren<Post>) {
 }
 ```
 
-## Inserting Raw HTML (إدراج HTML خام)
+## Inserting Raw HTML (إدراج HTML خام) {#inserting-raw-html}
 
 لإدراج HTML مباشرة، استخدم `dangerouslySetInnerHTML`:
 
@@ -185,7 +185,7 @@ app.get('/foo', (c) => {
 })
 ```
 
-## Memoization (الحفظ المؤقت)
+## Memoization (الحفظ المؤقت) {#memoization}
 
 حسِّن مكوّناتك عبر تخزين النصوص المحسوبة مؤقتاً (memoizing) باستخدام `memo`:
 
@@ -203,7 +203,7 @@ const Layout = (
 )
 ```
 
-## Context (السياق)
+## Context (السياق) {#context}
 
 باستخدام `useContext`، يمكنك مشاركة البيانات عالميًا عبر أي مستوى من شجرة المكونات دون تمرير القيم عبر الخصائص (props).
 
@@ -250,7 +250,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Async Component (مكوّن غير متزامن)
+## Async Component (مكوّن غير متزامن) {#async-component}
 
 `hono/jsx` يدعم مكوّنًا غير متزامن، لذا يمكنك استخدام `async`/`await` في مكوّنك.
 إذا قمت بعرضه باستخدام `c.html()`، سينتظر تلقائيًا.
@@ -272,7 +272,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Suspense <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## Suspense <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#suspense}
 
 الشبيه بـ `React` `Suspense` الميزة متاحة.
 إذا قمت بتغليف المكوّن غير المتزامن بـ `Suspense`، سيتم عرض المحتوى في الاحتياط (fallback) أولًا، وبمجرد حل الوعد (Promise)، سيتم عرض المحتوى المُنتظَر.
@@ -302,7 +302,7 @@ app.get('/', (c) => {
 })
 ```
 
-## ErrorBoundary <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## ErrorBoundary <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#errorboundary}
 
 يمكنك التقاط الأخطاء في المكوّنات الفرعية باستخدام `ErrorBoundary`.
 
@@ -351,7 +351,7 @@ app.get('/with-suspense', async (c) => {
 })
 ```
 
-## StreamingContext <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## StreamingContext <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#streamingcontext}
 
 يمكنك استخدام `StreamingContext` لتوفير تهيئة لمكوّنات البث (streaming) مثل `Suspense` و `ErrorBoundary`. هذا مفيد لإضافة قيم nonce إلى وسوم السكربت (script tags) الناتجة عن هذه المكونات لسياسة أمان المحتوى (CSP).
 
@@ -388,7 +388,7 @@ app.get('/', (c) => {
 
 الـ `scriptNonce` ستُضاف القيمة تلقائيًا إلى أي `<script>` الوسوم المولَّدة بواسطة `Suspense` و `ErrorBoundary` المكوّنات.
 
-## Integration with html Middleware (التكامل مع البرمجية الوسيطة html)
+## Integration with html Middleware (التكامل مع البرمجية الوسيطة html) {#integration-with-html-middleware}
 
 اجمع بين وسيطتي JSX وHTML للحصول على قوالب (templating) قوية.
 للحصول على تفاصيل متعمقة، راجع [توثيق وسيط HTML](https://hono.dev/docs/helpers/html).
@@ -435,11 +435,11 @@ app.get('/:name', (c) => {
 export default app
 ```
 
-## With JSX Renderer Middleware (مع برمجية وسيطة لعرض JSX)
+## With JSX Renderer Middleware (مع برمجية وسيطة لعرض JSX) {#with-jsx-renderer-middleware}
 
 الـ [البرمجية الوسيطة JSX Renderer](https://hono.dev/docs/middleware/builtin/jsx-renderer) يتيح لك إنشاء صفحات HTML بسهولة أكبر باستخدام JSX.
 
-## Override type definitions (تجاوز تعريفات الأنواع)
+## Override type definitions (تجاوز تعريفات الأنواع) {#override-type-definitions}
 
 يمكنك تجاوز تعريف النوع (type definition) لإضافة عناصرك وسماتك المخصصة.
 

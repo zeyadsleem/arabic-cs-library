@@ -10,7 +10,7 @@ lang: ar
 
 الـ `Context` يتم إنشاء مثيل للكائن لكل طلب والاحتفاظ به حتى يتم إرجاع الاستجابة. يمكنك وضع قيم فيه، وتعيين ترويسات ورمز حالة تريد إرجاعه، والوصول إلى كائنات HonoRequest و Response.
 
-## req
+## req {#req}
 
 `req` نسخة من HonoRequest. لمزيد من التفاصيل، راجع [`HonoRequest`](https://hono.dev/docs/api/request).
 
@@ -27,7 +27,7 @@ app.get('/hello', (c) => {
 })
 ```
 
-## status()
+## status() {#status}
 
 يمكنك ضبط رمز حالة HTTP بـ `c.status()`. القيمة الافتراضية هي `200`. لست مضطرًا لاستخدام `c.status()` إذا كان الكود هو `200`.
 
@@ -42,7 +42,7 @@ app.post('/posts', (c) => {
 })
 ```
 
-## header()
+## header() {#header}
 
 يمكنك تعيين ترويسات HTTP للاستجابة.
 
@@ -57,7 +57,7 @@ app.get('/', (c) => {
 })
 ```
 
-## body()
+## body() {#body}
 
 أعِد استجابة HTTP.
 
@@ -100,7 +100,7 @@ new Response('Thank you for coming', {
 })
 ```
 
-## text()
+## text() {#text}
 
 تقديم النص كـ `Content-Type: text/plain`.
 
@@ -113,7 +113,7 @@ app.get('/say', (c) => {
 })
 ```
 
-## json()
+## json() {#json}
 
 تقديم JSON كـ `Content-Type: application/json`.
 
@@ -126,7 +126,7 @@ app.get('/api', (c) => {
 })
 ```
 
-## html()
+## html() {#html}
 
 تقديم HTML كـ `Content-Type: text/html`.
 
@@ -139,7 +139,7 @@ app.get('/', (c) => {
 })
 ```
 
-## notFound()
+## notFound() {#notfound}
 
 أعِد `Not Found` Response. يمكنك تخصيصها بـ [`app.notFound()`](https://hono.dev/docs/api/hono#not-found).
 
@@ -152,7 +152,7 @@ app.get('/notfound', (c) => {
 })
 ```
 
-## redirect()
+## redirect() {#redirect}
 
 Redirect، رمز الحالة الافتراضي هو `302`.
 
@@ -168,7 +168,7 @@ app.get('/redirect-permanently', (c) => {
 })
 ```
 
-## res
+## res {#res}
 
 يمكنك الوصول إلى كائن [Response] الذي سيُعاد.
 
@@ -185,7 +185,7 @@ app.use('/', async (c, next) => {
 
 [Response]: https://developer.mozilla.org/en-US/docs/Web/API/Response
 
-## set() / get()
+## set() / get() {#set-get}
 
 احصل على أزواج مفاتيح-قيم عشوائية وعيّنها، بعمر يساوي عمر الطلب الحالي. يتيح هذا تمرير قيم محددة بين البرمجيات الوسيطة أو من البرمجيات الوسيطة إلى معالجات المسارات.
 
@@ -218,7 +218,7 @@ const app = new Hono<{ Variables: Variables }>()
 
 قيمة `c.set` / `c.get` تبقى محفوظة فقط داخل نفس الطلب. لا يمكن مشاركتها أو استمرارها عبر طلبات مختلفة.
 
-## var
+## var {#var}
 
 يمكنك أيضًا الوصول إلى قيمة متغيّر عبر `c.var`.
 
@@ -276,7 +276,7 @@ app.get('/echo', (c) => {
 })
 ```
 
-## render() / setRenderer()
+## render() / setRenderer() {#render-setrenderer}
 
 يمكنك تعيين تخطيط باستخدام `c.setRenderer()` داخل برمجية وسيطة مخصصة.
 
@@ -368,7 +368,7 @@ app.get('/pages/my-hobbies', (c) => {
 })
 ```
 
-## executionCtx
+## executionCtx {#executionctx}
 
 يمكنك الوصول إلى الميزات الخاصة بـ Cloudflare Workers [ExecutionContext](https://developers.cloudflare.com/workers/runtime-apis/context/).
 
@@ -401,7 +401,7 @@ declare module 'hono' {
 }
 ```
 
-## event
+## event {#event}
 
 يمكنك الوصول إلى الميزات الخاصة بـ Cloudflare Workers `FetchEvent`. كان هذا مستخدمًا في صيغة "Service Worker". لكنه غير موصى به الآن.
 
@@ -425,7 +425,7 @@ app.get('/foo', async (c) => {
 })
 ```
 
-## env
+## env {#env}
 
 في Cloudflare Workers، تُعرف متغيرات البيئة والأسرار ومساحات أسماء KV وقاعدة بيانات D1 وحاوية R2 bucket وما إلى ذلك المرتبطة بالعامل (worker) باسم الارتباطات (bindings).
 بغض النظر عن النوع، تتوفر الارتباطات (bindings) دائمًا كمتغيرات عامة ويمكن الوصول إليها عبر السياق `c.env.BINDING_KEY`.
@@ -448,7 +448,7 @@ app.get('/', async (c) => {
 })
 ```
 
-## error
+## error {#error}
 
 إذا رمى المعالج (Handler) خطأً، يوضع كائن الخطأ (error object) في `c.error`.
 يمكنك الوصول إليه في برمجيتك الوسيطة.
@@ -465,7 +465,7 @@ app.use(async (c, next) => {
 })
 ```
 
-## ContextVariableMap
+## ContextVariableMap {#contextvariablemap}
 
 `ContextVariableMap` يضيف الأنواع **عمومًا** إلى جميع السياقات، بغض النظر عما إذا كانت البرمجية الوسيطة التي تعيّن المتغير قد تم تشغيلها فعليًا. هذا يعني `c.get('result')` ستبدو آمنة من ناحية الأنواع حتى في المعالجات التي لم تُسجَّل فيها وسيطتك مطلقًا، مما قد يخفي `undefined` أخطاء أثناء التنفيذ.
 

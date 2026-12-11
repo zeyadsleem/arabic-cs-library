@@ -166,6 +166,21 @@ const composeGloss = (english, arabic) => {
 /** `English (عربي)` for a heading, or the Arabic alone when there is no pair. */
 const bilingualHeading = (heading) => (heading.paired ? composeGloss(heading.english, heading.arabic) : heading.arabic);
 
+/** The source page's own heading slug, which is what the docs' prose links use.
+ *
+ * The published page composes a bilingual heading, so the id the build derives
+ * from it contains the Arabic half and no longer answers a link written against
+ * the English source (`#payload-validation`, `#supported-algorithmtypes`). The
+ * source slug is carried beside it as `{#slug}` so those links resolve.
+ */
+const sourceHeadingSlug = (english) => english
+  .replace(/<[^>]+>/g, '')
+  .replace(/`/g, '')
+  .trim()
+  .toLowerCase()
+  .replace(/[^\w\s-]/g, '')
+  .replace(/\s+/g, '-');
+
 const run = () => {
   fs.rmSync(outputDir, { recursive: true, force: true });
   fs.mkdirSync(outputDir, { recursive: true });
@@ -193,7 +208,10 @@ const run = () => {
     // Only a page that is Arabic throughout carries the bilingual headings, so an
     // English page in progress stays plain English.
     if (language === 'ar') {
-      for (const heading of headings) lines[heading.index] = `${heading.level} ${bilingualHeading(heading)}`;
+      for (const heading of headings) {
+        const anchor = sourceHeadingSlug(heading.english);
+        lines[heading.index] = `${heading.level} ${bilingualHeading(heading)}${anchor ? ` {#${anchor}}` : ''}`;
+      }
       paired += headings.filter((heading) => heading.paired).length;
     }
     const translated = lines.join('\n');

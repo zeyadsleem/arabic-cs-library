@@ -10,7 +10,7 @@ lang: ar
 
 تعمل البرمجية الوسيطة قبل/بعد نقطة النهاية `Handler`. يمكننا الحصول على `Request` قبل الإرسال أو التلاعب بـ `Response` بعد الإرسال.
 
-## Definition of Middleware (تعريف البرمجيات الوسيطة)
+## Definition of Middleware (تعريف البرمجيات الوسيطة) {#definition-of-middleware}
 
 - المعالج - ينبغي أن يعيد `Response` كائن. سيُستدعى معالج واحد فقط.
 - البرمجيات الوسيطة - ينبغي `await next()` وعدم إرجاع أي شيء لاستدعاء البرمجية الوسيطة (Middleware) التالية، **أو** إرجاع `Response` للخروج المبكر.
@@ -40,7 +40,7 @@ app.post('/posts', (c) => c.text('Created!', 201))
 logger() -> cors() -> basicAuth() -> *handler*
 ```
 
-## Execution order (ترتيب التنفيذ)
+## Execution order (ترتيب التنفيذ) {#execution-order}
 
 يتم تحديد الترتيب الذي تُنفَّذ به البرمجيات الوسيطة حسب الترتيب الذي سُجّلت به.
 العملية قبل `next` من البرمجية الوسيطة (Middleware) المسجَّلة أولاً يُنفَّذ أولاً،
@@ -84,7 +84,7 @@ middleware 1 end
 
 لاحظ أنه إذا ألقى المعالج أو أي برمجية وسيطة استثناءً (throws)، فسيلتقطه hono ويمرره إما إلى [دالة الاستدعاء app.onError() الخاصة بك](https://hono.dev/docs/api/hono#error-handling) أو تحويله تلقائيًا إلى استجابة 500 قبل إرجاعه لأعلى سلسلة البرمجيات الوسيطة. هذا يعني أن next() لن يرمي خطأً أبدًا، لذا لا حاجة لالتفافه في try/catch/finally.
 
-## Built-in Middleware (البرمجيات الوسيطة المدمجة)
+## Built-in Middleware (البرمجيات الوسيطة المدمجة) {#built-in-middleware}
 
 يمتلك Hono برمجيات وسيطة مدمجة.
 
@@ -126,7 +126,7 @@ app.get(
 ```
 
 
-## Custom Middleware (برمجيات وسيطة مخصصة)
+## Custom Middleware (برمجيات وسيطة مخصصة) {#custom-middleware}
 
 يمكنك كتابة وسيطك الخاص مباشرةً داخل `app.use()`:
 
@@ -166,7 +166,7 @@ createMiddleware<{Bindings: Bindings}>(async (c, next) =>
 ```
 
 
-### Modify the Response After Next (تعديل الاستجابة بعد التالي)
+### Modify the Response After Next (تعديل الاستجابة بعد التالي) {#modify-the-response-after-next}
 
 بالإضافة إلى ذلك، يمكن تصميم البرمجيات الوسيطة (middleware) لتعديل الاستجابات عند الحاجة:
 
@@ -178,7 +178,7 @@ const stripRes = createMiddleware(async (c, next) => {
 })
 ```
 
-## Context access inside Middleware arguments (الوصول إلى السياق داخل البرمجية الوسيطة)
+## Context access inside Middleware arguments (الوصول إلى السياق داخل البرمجية الوسيطة) {#context-access-inside-middleware-arguments}
 
 للوصول إلى السياق (context) داخل البرمجية الوسيطة، استخدم مباشرة معامل السياق المقدم من `app.use`. راجع المثال أدناه للتوضيح.
 
@@ -193,7 +193,7 @@ app.use('*', async (c, next) => {
 })
 ```
 
-### Extending the Context in Middleware (توسيع السياق في البرمجيات الوسيطة)
+### Extending the Context in Middleware (توسيع السياق في البرمجيات الوسيطة) {#extending-the-context-in-middleware}
 
 لتوسيع السياق داخل البرمجية الوسيطة، استخدم `c.set`. يمكنك جعل هذا آمن الأنواع (type-safe) بتمرير `{ Variables: { yourVariable: YourVariableType } }` وسيط generic إلى `createMiddleware` الدالة.
 
@@ -214,7 +214,7 @@ app.get('/echo', echoMiddleware, (c) => {
 })
 ```
 
-### Type Inference Across Chained Middleware (استنتاج الأنواع عبر البرمجيات الوسيطة المتسلسلة)
+### Type Inference Across Chained Middleware (استنتاج الأنواع عبر البرمجيات الوسيطة المتسلسلة) {#type-inference-across-chained-middleware}
 
 عندما تُسلسِل عدة برمجيات وسيطة باستخدام `.use()`، يجمّع Hono تلقائيًا الـ `Variables` الأنواع. يمكن لمعالجات المسارات التي تتبع سلسلة البرمجيات الوسيطة الوصول إلى جميع المتغيرات من كل برمجية وسيطة سابقة بطريقة آمنة من حيث الأنواع (type-safe):
 
@@ -252,7 +252,7 @@ const app = new Hono()
 
 يعمل هذا لأن كل `.use()` يُرجع الاستدعاء مثيل Hono جديدًا بالنوع المدمج، لذا ينمو النوع مع تسلسل البرمجيات الوسيطة. هذا يلغي الحاجة إلى التصريح يدويًا بنوع مدمج `Env` النوع مسبقًا لمعظم حالات الاستخدام.
 
-## Third-party Middleware (برمجيات وسيطة من طرف ثالث)
+## Third-party Middleware (برمجيات وسيطة من طرف ثالث) {#third-party-middleware}
 
 لا تعتمد البرمجيات الوسيطة المدمجة على وحدات خارجية، لكن البرمجيات الوسيطة من طرف ثالث يمكن أن تعتمد على مكتبات خارجية. لذا معها، قد نصنع تطبيقًا أكثر تعقيدًا.
 

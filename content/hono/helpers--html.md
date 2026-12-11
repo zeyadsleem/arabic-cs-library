@@ -10,14 +10,14 @@ lang: ar
 
 تتيح لك الأداة المساعدة html كتابة HTML داخل قالب نصي JavaScript (template literal) باستخدام وسم باسم `html`. باستخدام `raw()`، سيتم عرض المحتوى كما هو. عليك تهريب (escape) هذه السلاسل النصية بنفسك.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { html, raw } from 'hono/html'
 ```
 
-## `html`
+## `html` {#html}
 
 ```ts
 const app = new Hono()
@@ -31,7 +31,7 @@ app.get('/:username', (c) => {
 })
 ```
 
-### Insert snippets into JSX (إدراج المقتطفات في JSX)
+### Insert snippets into JSX (إدراج المقتطفات في JSX) {#insert-snippets-into-jsx}
 
 أدرِج السكربت المضمّن (inline script) في JSX:
 
@@ -54,11 +54,11 @@ app.get('/', (c) => {
 })
 ```
 
-### Act as functional component (العمل كمكوّن وظيفي)
+### Act as functional component (العمل كمكوّن وظيفي) {#act-as-functional-component}
 
 منذ `html` يعيد HtmlEscapedString، ويمكنه العمل كمكوّن كامل الوظائف دون استخدام JSX.
 
-#### Use `html` to speed up the process instead of `memo` (استخدم `html` لتسريع العملية بدلًا من `memo`)
+#### Use `html` to speed up the process instead of `memo` (استخدم `html` لتسريع العملية بدلًا من `memo`) {#use-html-to-speed-up-the-process-instead-of-memo}
 
 ```typescript
 const Footer = () => html`
@@ -68,7 +68,7 @@ const Footer = () => html`
 `
 ```
 
-### Receives props and embeds values (يستقبل الخصائص ويضمّن القيم)
+### Receives props and embeds values (يستقبل الخصائص ويضمّن القيم) {#receives-props-and-embeds-values}
 
 ```typescript
 interface SiteData {
@@ -114,7 +114,7 @@ app.get('/', (c) => {
 })
 ```
 
-## `raw()`
+## `raw()` {#raw}
 
 ```ts
 app.get('/', (c) => {
@@ -123,7 +123,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Tips (نصائح)
+## Tips (نصائح) {#tips}
 
 بفضل هذه المكتبات، يفسر Visual Studio Code و vim أيضًا القوالب الحرفية (template literals) كـ HTML، مما يسمح بتطبيق تلوين بناء الجملة (syntax highlighting) والتنسيق.
 
