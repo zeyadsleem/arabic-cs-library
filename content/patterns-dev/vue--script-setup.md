@@ -258,6 +258,6 @@ const closeButton = () => emit("close");
 
 للاطلاع على القائمة الكاملة للتغييرات التي يجب وضعها في الاعتبار عند العمل مع صيغة ``، راجع توثيق Vue الرسمي أدناه.
 
-## Helpful Resources (موارد مفيدة)
+## Helpful Resources (مصادر مفيدة)
 
 - [`` — إعداد السكربت (script setup) | توثيق Vue](https://vuejs.org/api/sfc-script-setup.html)
