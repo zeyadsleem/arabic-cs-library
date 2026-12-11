@@ -40203,9 +40203,10 @@
       },
       {
         "en": "not reduced",
-        "ar": "كسر لم يبسط",
+        "ar": "غير مختزَل",
         "firstPage": "lecture-18--notes",
-        "firstSection": "lecture 18 · notes"
+        "firstSection": "lecture 18 · notes",
+        "note": "the row's كسر لم يبسط is a sentence fragment; غير مختزَل is the term"
       },
       {
         "en": "notation",
