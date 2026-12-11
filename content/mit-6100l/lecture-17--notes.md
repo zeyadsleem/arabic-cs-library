@@ -274,13 +274,13 @@ print(origin.x)
 | `c` | `Coordinate` | 3 | 4 |
 | `origin` | `Coordinate` | 0 | 0 |
 
-## Slide 21: **what is a method?** (الشريحة 21: ما هي الدالة؟)
+## Slide 21: **what is a method?** (الشريحة 21: ما هي الطريقة؟)
 - **procedural attribute (سمة إجرائية)**
 - تخيّلها كدالة تعمل مع هذا الصنف وحده
 - يمرّر Python دائمًا **the object as the first argument (الكائن كالمُدخَل الأول)**
 - العُرف أن نستخدم `self` كاسم المُدخَل الأول لكل الدوال
 
-## Slide 22: **define a method for the coordinate class** (الشريحة 22: عرّف دالة لصنف `Coordinate`)
+## Slide 22: **define a method for the coordinate class** (الشريحة 22: عرّف طريقة لصنف `Coordinate`)
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -295,7 +295,7 @@ class Coordinate(object):
 
 - بخلاف `self` وترميز النقطة، تتصرّف الدوال تمامًا كالدوال العادية (تأخذ مُدخَلات، وتنفّذ عمليات، وتُعيد قيمة)
 
-## Slide 23: **how to call a method?** (الشريحة 23: كيف تُستدعى الدالة؟)
+## Slide 23: **how to call a method?** (الشريحة 23: كيف تُستدعى الطريقة؟)
 - يُستخدم معامل `.` للوصول إلى أي سمة
   - سمة بيانات لكائن (رأينا `c.x`)
   - دالة لكائن
@@ -312,7 +312,7 @@ my_list.append(4)
 my_list.sort()
 ```
 
-## Slide 24: **how to use a method** (الشريحة 24: كيف تستخدم دالة)
+## Slide 24: **how to use a method** (الشريحة 24: كيف تستخدم طريقة)
 تذكّر تعريف دالة `distance`:
 
 ```python
@@ -362,7 +362,7 @@ orig = Coordinate(0,0)
   4) نبحث عن الربط (binding) لـ `distance` في صنف الكائن ذلك
   5) نُنادي تلك الدالة بحيث `c` هي `self` و `orig` هي `other`
 
-## Slide 27: **how to use a method** (الشريحة 27: طريقة استخدام الدالة)
+## Slide 27: **how to use a method** (الشريحة 27: كيفية استخدام الطريقة)
 - الطريقة المعتادة
 
 ```python

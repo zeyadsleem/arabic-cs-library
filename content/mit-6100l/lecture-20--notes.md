@@ -496,7 +496,7 @@ rw3 = RunWorkout('9/30/2021 2:20 PM','9/30/2021 2:50 PM',calories=300)
 
 > **ملاحظة المترجم:** سطرا `rw2` و`rw3` في نص الشريحة المستخرَج مختصران عند نهاية السطر في الملف الأصلي؛ نُقلا كما هما.
 
-## Slide 29: **demo: overriding superclass methods** (الشريحة 29: Demo — تجاوز دوال الصنف الأعلى)
+## Slide 29: **demo: overriding superclass methods** (الشريحة 29: Demo — تجاوز طرائق الصنف الأعلى)
 
 - تجاوز الصنف الأعلى — إضافة حساب للسعرات الحرارية اعتمادًا على المسافة
 
@@ -519,7 +519,7 @@ class RunWorkout(Workout):
 
 > **ملاحظة المترجم:** اسم السمة في شرط `if` هو `self.route_gps_points` بينما يُستعمل في بقية الدالة `self.routeGpsPoints`؛ هذا التعارض موجود في الأصل المطبوع وقد نُقل كما هو.
 
-## Slide 30: **overridden methods in memory** (الشريحة 30: الدوال المُتجاوَزة في الذاكرة)
+## Slide 30: **overridden methods in memory** (الشريحة 30: الطرائق المُتجاوَزة في الذاكرة)
 
 | صنف `Workout` (Class State) | صنف `RunWorkout` (Class State) | النسخة (Instance State) |
 | --- | --- | --- |
@@ -536,7 +536,7 @@ class RunWorkout(Workout):
 
 > **ملاحظة المترجم:** في هذه الشريحة يظهر `get_calories()` مرتين: مرة في صنف `Workout` (الأصل) ومرة في صنف `RunWorkout` (الدالة المُتجاوَزة، وبداخلها `super()`). هذا هو جوهر الشريحة.
 
-## Slide 31: **which method gets called?** (الشريحة 31: أي دالة ستُنادى؟)
+## Slide 31: **which method gets called?** (الشريحة 31: أي طريقة ستُنادى؟)
 
 - **Overriding (التجاوز):** دوال في الصنف الابن لها نفس اسم دوال في الصنف الأعلى
 - لنسخة من صنف ما، ابحث عن اسم الدالة في تعريف الصنف الحالي
