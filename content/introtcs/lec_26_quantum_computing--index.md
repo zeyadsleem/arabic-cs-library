@@ -41,7 +41,7 @@ source: https://introtcs.org/
 وإذا شقّدنا الآن شقًّا إضافيًّا في الحاجز المعدنيّ، ليمرّ عدد أكبر من الكرات، فيصبح الجدار البلاستيكيّ _متضرّسًا أكثر_.
 
 
-![/images/introtcs/lec_26_quantum_computing-1.webp](/images/introtcs/original-double_baseball2.webp){#doublebaseballfig .margin width=300px height=300px}
+![تجربة «كرة البيسبول المزدوجة»: قذف كرات على حائط رخو عبر حاجز بشقّ أو شقّين، وعمق الأثر عند فتح الشقّين يساوي مجموع عمقيه عند فتح كل شقّ وحده](/images/introtcs/original-double_baseball2.webp){#doublebaseballfig .margin width=300px height=300px}
 
 
 إلى هنا، كلّ هذا هو الحسّ السليم المجرّد، وهو بالفعل (حسب علمي) وصفٌ دقيق لما يحدث عندما نرمي كرات البيسبول على جدارٍ بلاستيكيّ.
@@ -51,7 +51,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_26_quantum_computing-2.webp](/images/introtcs/original-double-slit-setup.webp){#doubleslitfig .margin width=300px height=300px}
+![إعداد تجربة الشقّ المزدوج للفوتونات أو الإلكترونات، وفيها تداخل هدّام: مواضع على الحائط تصيبها الجسيمات أقلّ عند فتح الشقّين معًا](/images/introtcs/original-double-slit-setup.webp){#doubleslitfig .margin width=300px height=300px}
 
 
 يبدو وكأنّ كلّ فوتون يخرج من المدفع واعيًا بالتكوين العامّ للتجربة، ومتصرّفًا بشكلٍ مختلف إذا كان الشقّان مفتوحين عمّا يكون عليه إذا كان أحدهما مفتوحًا فقط.
@@ -599,7 +599,7 @@ $$
 
 
 
-![/images/introtcs/lec_26_quantum_computing-3.webp](/images/introtcs/original-googlequantum.webp){#googlequantumfig .margin width=300px height=300px}
+![نموذج أوّلي لحاسوب كمّي فائق التوصيل في مختبرات غوغل](/images/introtcs/original-googlequantum.webp){#googlequantumfig .margin width=300px height=300px}
 
 
 
@@ -626,7 +626,7 @@ $$
 في قلب نظرية شور تكمن خوارزميّة كمّية كَفئة لإيجاد _دوريّات_ دالّةٍ معطاة.
 على سبيل المثال، الدالّة $f:\R \rightarrow \R$ تكون _دوريّة_ إذا كان هناك $h>0$ بحيث $f(x+h)=f(x)$ لكلّ $x$ (انظر مثلًا [periodicfig](#periodicfig){.ref}).
 
-![/images/introtcs/lec_26_quantum_computing-4.webp](/images/introtcs/original-periodic_vs_aperiodic.webp){#periodicfig .margin width=300px height=300px}
+![منحنى دالة دورية في الأعلى، ومنحنى دالة غير دورية في الأسفل](/images/introtcs/original-periodic_vs_aperiodic.webp){#periodicfig .margin width=300px height=300px}
 
 
 _النوتات الموسيقية_ تعطي نوعًا من الدوالّ الدوريّة.
@@ -647,7 +647,7 @@ _النوتات الموسيقية_ تعطي نوعًا من الدوالّ ال
 ويجعل تحويل فورييه حسابَ دورة دالّةٍ معطاة أمرًا يسيرًا: فهي ببساطة المضاعف المشترك الأدنى لدوريات الموجات المكوّنة لها.
 
 
-![/images/introtcs/lec_26_quantum_computing-6.webp](/images/introtcs/original-quantum_fourier.webp){#qfourierfig .margin width=300px height=300px}
+![تحويل فورييه لدالة دورية: المعاملات المقابلة لأطوال موجية لا تقسم الدور قسمة تامة تكون صغيرة جدًا لأنها تتلاشى بالتداخل](/images/introtcs/original-quantum_fourier.webp){#qfourierfig .margin width=300px height=300px}
 
 ### Shor's Algorithm: A bird's eye view (خوارزمية شور: نظرة من مرتفع)
 
