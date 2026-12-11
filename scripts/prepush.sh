@@ -101,6 +101,20 @@ for course in $touched; do
 done
 
 echo
+echo "==> damaged-token check for the courses this push touches"
+# A rename that runs inside a word leaves a token that is not a word, and no
+# other gate reads a token: swapping تابع for طريقة inside التابعة produced
+# الطريقةة in kinney and every check passed it. Baseline mode, the same shape the
+# collision gate uses: the course's existing damage is printed as a backlog count
+# and does not fail the push, and a token this branch introduces does.
+for course in $touched; do
+  if [ -d "content/$course" ] || [ -d "content-src/$course-translations" ]; then
+    echo "    token-damage $course"
+    node scripts/check-token-damage.mjs "$course" || exit 1
+  fi
+done
+
+echo
 echo "==> staged by this script:"
 git diff --cached --name-status
 

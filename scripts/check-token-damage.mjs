@@ -21,7 +21,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { countArabicTokens, suspectTokens } from './lib/gloss-shapes.mjs';
+import { AR_TOKEN_SOURCE, countArabicTokens, suspectTokens } from './lib/gloss-shapes.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -32,7 +32,7 @@ function usage(message) {
 }
 
 const argv = process.argv.slice(2);
-const flags = { changed: false, json: false, limit: 40 };
+const flags = { changed: false, json: false, limit: 40, baseline: true, all: false };
 const positional = [];
 for (let i = 0; i < argv.length; i += 1) {
   const arg = argv[i];
@@ -80,6 +80,33 @@ if (flags.changed) {
   }
 }
 
+// Baseline mode, the shape the collision gate uses. The course's existing damage
+// is a backlog, not this branch's problem: a course halfway through a pass should
+// not be blocked by its own older typos. What fails is a token the branch
+// introduces, measured against the merge base, so a rename cannot ship a broken
+// word. One git grep reads the base corpus, so this stays cheap.
+function baseCounts() {
+  let base = null;
+  try {
+    base = execFileSync('git', ['merge-base', 'HEAD', 'origin/main'], { cwd: root, encoding: 'utf8' }).trim();
+  } catch {
+    try {
+      base = execFileSync('git', ['rev-parse', 'main'], { cwd: root, encoding: 'utf8' }).trim();
+    } catch {
+      return null;
+    }
+  }
+  const dirs = pageDirs.filter((dir) => fs.existsSync(dir)).map((dir) => path.relative(root, dir));
+  if (!dirs.length) return null;
+  try {
+    const tokens = execFileSync('git', ['grep', '-h', '-o', '-E', AR_TOKEN_SOURCE, base, '--', ...dirs],
+      { cwd: root, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024 });
+    return countArabicTokens([tokens]);
+  } catch {
+    return new Map();
+  }
+}
+
 const findings = [];
 for (const file of targets) {
   const lines = fs.readFileSync(file, 'utf8').split('\n');
@@ -90,15 +117,33 @@ for (const file of targets) {
   });
 }
 
+let introduced = findings;
+let backlog = 0;
+let base = null;
+if (flags.baseline) {
+  base = baseCounts();
+  if (base) {
+    introduced = findings.filter((finding) => !base.has(finding.token));
+    backlog = findings.length - introduced.length;
+  }
+}
+
 if (flags.json) {
-  console.log(JSON.stringify({ course, checked: targets.length, corpus: corpusFiles.length, findings }, null, 2));
+  console.log(JSON.stringify({
+    course, checked: targets.length, corpus: corpusFiles.length,
+    baseline: Boolean(base), introduced, backlog,
+  }, null, 2));
 } else if (!findings.length) {
   console.log(`${course}: ${targets.length} page(s) checked against ${corpusFiles.length}, no damaged token found`);
 } else {
-  console.log(`${course}: ${findings.length} damaged token(s) in ${targets.length} page(s) checked against ${corpusFiles.length}`);
-  for (const finding of findings.slice(0, flags.limit)) {
+  if (base) {
+    console.log(`${course}: ${introduced.length} damaged token(s) this branch introduces, ${backlog} already on the merge base (backlog)`);
+  } else {
+    console.log(`${course}: ${findings.length} damaged token(s) in ${targets.length} page(s) checked against ${corpusFiles.length}`);
+  }
+  for (const finding of introduced.slice(0, flags.limit)) {
     console.log(`   ${finding.file}:${finding.line}  ${finding.token} -> ${finding.repair} (${finding.repairCount} uses)`);
   }
-  if (findings.length > flags.limit) console.log(`   … ${findings.length - flags.limit} more (--limit)`);
+  if (introduced.length > flags.limit) console.log(`   … ${introduced.length - flags.limit} more (--limit)`);
 }
-process.exit(findings.length ? 1 : 0);
+process.exit(introduced.length ? 1 : 0);

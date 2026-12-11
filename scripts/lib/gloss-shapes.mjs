@@ -228,13 +228,20 @@ export function loadSenseSplits(root) {
 // course, and is one letter away from a word the course uses again and again, is
 // a broken swap or a typo, and there is no other way to find it.
 
-const AR_TOKEN = /[\u0600-\u06FF\u0750-\u077F]+/g;
+// Letters and the marks that sit on them. Arabic punctuation (، ؛ ؟) and the
+// Arabic-Indic digits live inside the same Unicode block, so a class written as
+// "the Arabic block" quietly glues a question mark onto the word before it, and
+// then every token at the end of a sentence is rare.
+export const AR_TOKEN_SOURCE = '[\\u0621-\\u063A\\u0640-\\u065F\\u0670-\\u06D3\\u06FA-\\u06FF]+';
+const AR_TOKEN = new RegExp(AR_TOKEN_SOURCE, 'g');
+
+const tokenKey = (token) => token.replace(DIACRITICS, '').replace(/\u0640/g, '');
 
 export function countArabicTokens(texts) {
   const counts = new Map();
   for (const text of texts) {
     for (const token of String(text).match(AR_TOKEN) || []) {
-      const key = token.replace(DIACRITICS, '');
+      const key = tokenKey(token);
       if (!key) continue;
       counts.set(key, (counts.get(key) || 0) + 1);
     }
@@ -242,16 +249,18 @@ export function countArabicTokens(texts) {
   return counts;
 }
 
-// The repairs worth trying: one letter too many, a doubled letter at the end, a
-// taa marbuta written twice, a taa marbuta where the article's haa belongs. Each
-// candidate has to be a word the corpus already uses.
+// Precision over recall, on purpose. A first version that dropped the last
+// letter of every rare token flagged 4614 tokens in kinney, almost all of them
+// ordinary inflections (مستقبلا against مستقبل), and a report nobody can read is
+// worse than no report. What is left is the damage a substring replace makes: a
+// word with a letter glued onto its end.
 export function repairCandidates(token) {
   const out = new Set();
-  if (token.length > 3) out.add(token.slice(0, -1));
+  // A doubled taa marbuta (الطريقةة), and a letter doubled at the end.
+  if (token.includes('ةة')) out.add(token.replace(/ةة/g, 'ة'));
   out.add(token.replace(/(.)\1$/, '$1'));
-  out.add(token.replace(/ةة$/, 'ة'));
-  out.add(token.replace(/هة$/, 'ة'));
-  if (token.endsWith('ة')) out.add(token.slice(0, -1));
+  // Dropping a trailing taa marbuta is not a repair: it is the feminine
+  // inflection, and متقدمة against متقدم is ordinary Arabic, not damage.
   out.delete(token);
   return [...out].filter((candidate) => candidate.length >= 3);
 }
@@ -260,7 +269,7 @@ export function suspectTokens(text, counts, { rare = 1, common = 3 } = {}) {
   const suspects = [];
   const seen = new Set();
   for (const token of String(text).match(AR_TOKEN) || []) {
-    const key = token.replace(DIACRITICS, '');
+    const key = tokenKey(token);
     if (!key || seen.has(key)) continue;
     seen.add(key);
     if ((counts.get(key) || 0) > rare) continue;
