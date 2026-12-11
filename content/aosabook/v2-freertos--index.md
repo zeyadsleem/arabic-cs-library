@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/freertos.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) FreeRTOS</p>
+
 كريستوفر سفيك
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

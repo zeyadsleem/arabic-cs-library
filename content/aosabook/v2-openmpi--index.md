@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/openmpi.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Open MPI</p>
+
 Jeffrey M. Squyres
 
 إن استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ[Software Design by Example in Python](https://third-bit.com/sdxpy/) و[Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

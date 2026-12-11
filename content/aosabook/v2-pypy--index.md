@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/pypy.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) PyPy</p>
+
 Benjamin Peterson
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

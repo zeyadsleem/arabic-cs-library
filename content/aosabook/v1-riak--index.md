@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v1/riak.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Riak وErlang/OTP</p>
+
 Francesco Cesarini وAndy Gross وJustin Sheehy
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

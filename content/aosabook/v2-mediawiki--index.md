@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/mediawiki.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) MediaWiki</p>
+
 Sumana Harihareswara و Guillaume Paumier
 
 إن استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

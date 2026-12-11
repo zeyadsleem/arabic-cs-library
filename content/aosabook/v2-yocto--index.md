@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/yocto.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Yocto Project</p>
+
 Elizabeth Flanagan
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ[التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/pjs.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Processing.js</p>
+
 Mike Kamermans
 
 إن كنت تستمتع بهذه الكتب، فقد يعجبك أيضًا [Software Design by Example in Python](https://third-bit.com/sdxpy/) و[Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

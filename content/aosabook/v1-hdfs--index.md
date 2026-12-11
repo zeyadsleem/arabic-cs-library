@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v1/hdfs.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) نظام الملفات الموزّع لـ Hadoop</p>
+
 Robert Chansler, Hairong Kuang, Sanjay Radia, Konstantin Shvachko, وSuresh Srinivas
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

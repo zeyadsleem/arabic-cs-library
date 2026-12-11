@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v1/vtk.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) VTK</p>
+
 Berk Geveci and Will Schroeder
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

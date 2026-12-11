@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v1/vistrails.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) VisTrails</p>
+
 Juliana Freire وDavid Koop وEmanuele Santos وCarlos Scheidegger وClaudio Silva وHuy T. Vo
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

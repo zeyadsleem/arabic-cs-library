@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/sqlalchemy.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) SQLAlchemy</p>
+
 مايكل باير
 
 إن استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

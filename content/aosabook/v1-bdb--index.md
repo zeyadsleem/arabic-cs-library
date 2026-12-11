@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v1/bdb.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Berkeley DB</p>
+
 Margo Seltzer و Keith Bostic
 
 إذا استمتعتُ بهذه الكتب، فقد تستمتع أيضًا بـ [Software Design by Example in Python](https://third-bit.com/sdxpy/) و [Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

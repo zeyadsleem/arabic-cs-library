@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/distsys.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) هندسة الويب القابلة للتوسع والأنظمة الموزعة</p>
+
 Kate Matsudaira
 
 إن استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ[تصميم البرمجيات بالأمثلة في Python](https://third-bit.com/sdxpy/) و[تصميم البرمجيات بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

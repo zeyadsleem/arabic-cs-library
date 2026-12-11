@@ -4,6 +4,8 @@ lang: ar
 source: https://aosabook.org/en/v2/nginx.html
 ---
 
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) nginx</p>
+
 Andrew Alexeev
 
 إذا استمتعت بهذه الكتب، فربما يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).
