@@ -17,7 +17,7 @@ title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 
 ## Implementing Auto-fit and Auto-fill in Tailwind CSS (تنفيذ النمطين في Tailwind)
 
-لا توفّر Tailwind **utilities (أدوات)** مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة **arbitrary values (القيم العشوائية)**: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
+لا توفّر Tailwind **utilities (أدوات)** مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة **arbitrary values (القيم التعسّفية)**: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
 
 ```css
 @theme {
@@ -46,7 +46,7 @@ title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 </div>
 ```
 
-يصبح `grid-cols-[repeat(auto-fill,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));`. ويكون عرض الـ columns `200px` على الأقل، وهي تنمو لتملأ المساحة. وقد تترك العناصر الأقل من عدد الـ columns المتّسع لها **gaps (فجوات)** بصرية.
+يصبح `grid-cols-[repeat(auto-fill,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));`. ويكون عرض الـ columns `200px` على الأقل، وهي تنمو لتملأ المساحة. وقد تترك العناصر الأقل من عدد الـ columns المتّسع لها **gaps (المسافات)** بصرية.
 
 ### Using `auto-fit` (استخدام `auto-fit`)
 

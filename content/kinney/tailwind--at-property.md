@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 
 ## What is `@property`? (ما هي `@property`؟)
 
-تسجّل قاعدة `@property` **custom properties (خصائص CSS المخصّصة)** مع:
+تسجّل قاعدة `@property` **custom properties (الخصائص المخصّصة)** مع:
 
 - **type definition (تعريف النوع)** (طول، لون، رقم، إلخ)
 - **initial value (القيمة الأولية)**

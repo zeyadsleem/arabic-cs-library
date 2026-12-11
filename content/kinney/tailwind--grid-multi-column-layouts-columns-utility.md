@@ -87,7 +87,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 
 ## Flexibility with Arbitrary Values (المرونة مع القيم العشوائية)
 
-تتيح صيغة **arbitrary values (القيم العشوائية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
+تتيح صيغة **arbitrary values (القيم التعسّفية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
 
 ### Arbitrary Column Count (عدد columns عشوائي)
 

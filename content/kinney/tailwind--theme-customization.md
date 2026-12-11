@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/tailwind/theme-customization"
 
 ## Understanding Theme Variables (فهم متغيّرات السمة)
 
-متغيّرات السمة في Tailwind 4 هي متغيّرات CSS خاصّة تُعرَّف باستخدام التوجيه `@theme`. وهي ليست متغيّرات CSS عادية فحسب—بل تطلب من Tailwind توليد **utilities (أصناف مساعدة)** مقابلة، فتُصبح أساس نظام التصميم لديك.
+متغيّرات السمة في Tailwind 4 هي متغيّرات CSS خاصّة تُعرَّف باستخدام التوجيه `@theme`. وهي ليست متغيّرات CSS عادية فحسب—بل تطلب من Tailwind توليد **utilities (أدوات)** مقابلة، فتُصبح أساس نظام التصميم لديك.
 
 ### The @theme Directive (التوجيه `@theme`)
 

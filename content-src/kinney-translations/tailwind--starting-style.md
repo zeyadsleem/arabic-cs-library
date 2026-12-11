@@ -2,7 +2,7 @@
 title: "@starting-style (بداية الأنماط)"
 ---
 
-يتيح **variant (مُبدّل)** الـ `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.
+يتيح **variant (النمط البديل)** الـ `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.
 
 ## The Problem (المشكلة)
 

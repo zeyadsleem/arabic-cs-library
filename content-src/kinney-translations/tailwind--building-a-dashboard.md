@@ -42,7 +42,7 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 </div>
 ```
 
-لدينا **dashboard (لوحة معلومات)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا. لنحوّلها إلى **layout (تخطيط)** متطوّر باستخدام **grid template areas (مناطق قوالب الشبكة)** في CSS — وهو نهج أكثر دلالية من التموضع التقليدي بـ grid columns وgrid rows.
+لدينا **dashboard (لوحة تحكّم)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا. لنحوّلها إلى **layout (تخطيط)** متطوّر باستخدام **grid template areas (مناطق قوالب الشبكة)** في CSS — وهو نهج أكثر دلالية من التموضع التقليدي بـ grid columns وgrid rows.
 
 ## Understanding Grid Template Areas (فهم مناطق قوالب الشبكة)
 
@@ -218,9 +218,9 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 </div>
 ```
 
-صيغة **arbitrary values (القيم العشوائية)** في Tailwind:
+صيغة **arbitrary values (القيم التعسّفية)** في Tailwind:
 
-- `[grid-template-areas:'header_header_header''sidebar_main_stats']`: يستخدم ترميز الأقواس المربّعة لـ CSS **custom properties (خصائص مخصّصة)**
+- `[grid-template-areas:'header_header_header''sidebar_main_stats']`: يستخدم ترميز الأقواس المربّعة لـ CSS **custom properties (الخصائص المخصّصة)**
 - `[grid-area:header]`: يُسند كل عنصر إلى منطقته في الشبكة
 - أُضيف `hover:bg-blue-500` و`transition-colors` لتوفير تغذية راجعة تفاعلية
 

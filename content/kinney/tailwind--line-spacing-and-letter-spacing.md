@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/line-spacing-and-letter-spacing"
 ---
 
-يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.
+يتولّى Tailwind إدارة **line height (ارتفاع السطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أدوات)** داخل HTML لديك.
 
 وتباعد الأسطر (`line-height` في CSS) هو المسافة الرأسية بين سطور النص، وتديرها utilities الـ `leading-*`. أمّا letter spacing (`letter-spacing` في CSS) فهو المسافة الأفقية بين المحارف، وتديرها utilities الـ `tracking-*`.
 
@@ -22,7 +22,7 @@ source: "https://stevekinney.com/courses/tailwind/line-spacing-and-letter-spacin
 
 ### Responsive Line Height (ارتفاع سطر استجابة)
 
-طَبِّق utilities ارتفاع السطر بشكل شرطي مع **responsive variants (مُبدّلات الاستجابة)** (مثل `md:leading-relaxed`) أو مُبدّلات استعلامات الحاوية (مثل `@md:leading-relaxed`).
+طَبِّق utilities ارتفاع السطر بشكل شرطي مع **responsive variants (المتغيّرات المتجاوبة)** (مثل `md:leading-relaxed`) أو مُبدّلات استعلامات الحاوية (مثل `@md:leading-relaxed`).
 
 ### Customizing the Line Height Scale (تخصيص مقياس ارتفاع السطر)
 

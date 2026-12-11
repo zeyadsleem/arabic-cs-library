@@ -10,9 +10,9 @@ source: "https://stevekinney.com/courses/storybook/setting-up"
 npx storybook@latest init
 ```
 
-عند تشغيل هذا الأمر، سيلقي Storybook نظرة على مشروعك ويحاول معرفة **framework (إطار العمل)** — إن وُجد — الذي تستخدمه إلى جانب **build tools (أدوات البناء)** التي تستخدمها. ولنفترض جدلًا أننا نستخدم React وTypeScript وVite.
+عند تشغيل هذا الأمر، سيلقي Storybook نظرة على مشروعك ويحاول معرفة **framework (إطار عمل)** — إن وُجد — الذي تستخدمه إلى جانب **build tools (أدوات البناء)** التي تستخدمها. ولنفترض جدلًا أننا نستخدم React وTypeScript وVite.
 
-سيثبّت Storybook **dependencies (الاعتمادات)** التالية:
+سيثبّت Storybook **dependencies (الاعتماديات)** التالية:
 
 - [`@chromatic-com/storybook`](https://npm.im/@chromatic-com/storybook)
 - [`@storybook/addon-essentials`](https://npm.im/@storybook/addon-essentials)

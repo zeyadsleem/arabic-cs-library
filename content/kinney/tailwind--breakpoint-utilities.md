@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/breakpoint-utilities"
 ---
 
-تستخدم Tailwind نهج «الجوال أولًا»: الـ **utilities (الأدوات)** بلا بادئة تنطبق على كل المقاسات، والـ utilities ذات البادئة تنطبق من **breakpoint (نقطة التوقف)** تلك فصاعدًا.
+تستخدم Tailwind نهج «الجوال أولًا»: الـ **utilities (الأدوات)** بلا بادئة تنطبق على كل المقاسات، والـ utilities ذات البادئة تنطبق من **breakpoint (نقطة توقف)** تلك فصاعدًا.
 
 ## Default Breakpoints (نقاط التوقف الافتراضية)
 

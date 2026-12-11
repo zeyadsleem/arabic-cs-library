@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/container-queries"
 ---
 
-تتيح لك **container queries (استعلامات الحاويات)** تنسيق العناصر بحسب حجم العنصر الأم لا بحسب إطار العرض. وهي مثالية للـ **components (المكوّنات)** القابلة لإعادة الاستخدام.
+تتيح لك **container queries (استعلامات الحاوية)** تنسيق العناصر بحسب حجم العنصر الأم لا بحسب إطار العرض. وهي مثالية للـ **components (المكوّنات)** القابلة لإعادة الاستخدام.
 
 ## Container Vs Viewport Queries (استعلامات الحاوية مقابل استعلامات إطار العرض)
 

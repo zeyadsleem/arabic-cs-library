@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 ---
 
-يوفّر Tailwind 4.0 **utilities (أصنافًا مساعدة)** للتحكّم في **caret color (لون المؤشّر)** و**accent color (لون التمييز)** مباشرةً داخل HTML لديك.
+يوفّر Tailwind 4.0 **utilities (أدوات)** للتحكّم في **caret color (لون المؤشّر)** و**accent color (لون التمييز)** مباشرةً داخل HTML لديك.
 
 ## Caret Color (لون المؤشّر)
 

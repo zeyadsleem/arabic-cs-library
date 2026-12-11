@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/in-utility"
 ---
 
-ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**. لا حاجة إلى صنف `group`!
+ينسّق **variant (النمط البديل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (عنصر سلف)**. لا حاجة إلى صنف `group`!
 
 ## Basic Usage (الاستخدام الأساسي) {#basic-usage}
 

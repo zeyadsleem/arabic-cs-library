@@ -2,6 +2,6 @@
 title: "Tailwind Plugins (ملحقات Tailwind)"
 ---
 
-- [`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج وحقول الإدخال
+- [`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (إضافة)** يوفّر أنماطًا افتراضية للنماذج وحقول الإدخال
 - [`@tailwindcss/typography`](https://github.com/tailwindlabs/tailwindcss-typography) — plugin يوفّر أنماطًا افتراضية لتنضيب النصوص
 - [`shadcn/ui`](https://ui.shadcn.com/docs/tailwind-v4) — مكتبة مكوّنات جاهزة للعمل مع Tailwind

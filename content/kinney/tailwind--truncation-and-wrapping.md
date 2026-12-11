@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 ---
 
-سلوك النص داخل الحاويات أمر أساسي للواجهات المهيكلة جيدًا. ويوفّر Tailwind **utilities (أصنافًا مساعدة)** للتحكّم في **wrapping (التفاف النص)** و**truncation (اقتطاعه)**.
+سلوك النص داخل الحاويات أمر أساسي للواجهات المهيكلة جيدًا. ويوفّر Tailwind **utilities (أدوات)** للتحكّم في **wrapping (التفاف النص)** و**truncation (البتر)**.
 
 ## Controlling Text Wrapping (التحكّم في التفاف النص)
 
