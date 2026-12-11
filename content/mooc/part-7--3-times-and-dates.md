@@ -77,7 +77,7 @@ pv2 = datetime(2021, 6, 30, 18, 45) # 30.6.2021 at 6.45PM
 
 ## Compare times and calculate differences between them (مقارنة الأوقات وحساب الفروق بينها)
 
-تعمل مشغّلات المقارنة المألوفة أيضًا على كائنات datetime:
+تعمل عوامل المقارنة المألوفة أيضًا على كائنات datetime:
 
 ```python
 from datetime import datetime
@@ -99,7 +99,7 @@ It is past Midsummer
 ```
 
 
-ويمكن حساب الفرق بين كائني datetime ببساطة بمشغّل الطرح:
+ويمكن حساب الفرق بين كائني datetime ببساطة بعامل الطرح:
 
 ```python
 from datetime import datetime
