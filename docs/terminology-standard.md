@@ -17,6 +17,8 @@ Read this page before touching any course. It is written so that two people (or 
 
    This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
 
+   **A slide title is a heading, not prose.** `## Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)` is a title a reader reads before the sentence under it, so it follows rule 5 like any other heading: English term first, Arabic gloss in parentheses, the structural label repeated in both halves. It does not get to keep an Arabic that disagrees with the prose two lines down, which is the seam this rule exists to close. A pass that changes the Arabic of a slide title, or of any heading the heading gate compares against the base commit, records the change in `scripts/heading-allowlist.json` with its reason: the gate sees the letters change and cannot tell a deliberate correction from a clipped heading, and the entry is matched on the title's exact current text so it cannot excuse a later, different title on the same line.
+
 **Rule 2 is for generated pages, where the library wrote the prose.** On an
 authored Arabic page the pass is the first-appearance gloss and nothing else: the
 Arabic stays exactly as the author wrote it, later mentions included. Swapping a
