@@ -20,6 +20,6 @@ title: "Quick Checklists — Pipelines, Attention, Generation (قوائم تحق
 ## Text generation defaults (الإعدادات الافتراضية لتوليد النص)
 
 - **Deterministic baseline (خط أساس حتمي)**: greedy أو **low-temperature beam (beam منخفض الحرارة)** (2–4 **beams (شُعب)**).
-- إبداع متوازن: top-p من 0.9 إلى 0.95، و**temperature (درجة الحرارة)** من 0.7 إلى 0.9.
+- إبداع متوازن: top-p من 0.9 إلى 0.95، و**temperature (الحرارة)** من 0.7 إلى 0.9.
 - تقليل الـ loops: **repetition penalty (عقوبة تكرار)** صغيرة أو no-repeat n-gram من 2 إلى 3.
 - استخدم **stop sequences (متتاليات إيقاف)** و**max tokens (عدد رموز أقصى)** مناسبين للمهمة.

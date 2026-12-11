@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«top-p من 0.9 إلى 0.95، و**temperature (درجة الحرارة)** من 0.7 إلى 0.9.»"
+      "explanation": "«متوازن: top-p من 0.9 إلى 0.95، و**temperature (الحرارة)** من 0.7 إلى 0.9.»"
     },
     {
       "id": "apc-ngram",

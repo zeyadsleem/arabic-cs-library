@@ -27,7 +27,18 @@ Fields, all required except `note`:
 
 - `en` — the English term exactly as the source uses it, lower case unless the source capitalises it.
 - `ar` — the settled Arabic rendering as a headword: the term itself, with no definite article and no case ending, whatever form the sentence on the page needed.
-- `firstPage` — the content file slug the term first appears on, without `content/<course>/` and without `.md`.
+- `firstPage` — the content file slug of the page that **defines or glosses** the
+  term, without `content/<course>/` and without `.md`. It is not literally the
+  first place the string appears: a glossary link sends a reader somewhere to
+  learn what the term means, and an incidental mention in an earlier chapter is a
+  worse answer than the page that settles it. Two corollaries follow, and both
+  have produced false reports in audits:
+  - An earlier mention that is a **different sense of the same spelling** does not
+    count at all. درجة as a grade in a course gradebook is not درجة as the degree
+    of a polynomial, and the second page is the one the row points at.
+  - A row whose page writes the term in another **number** is pointing at the right
+    page. The headword is a lemma, so it stays singular while the sentence needs
+    the plural: دالة التأكيد in the row and دوال التأكيد in a heading are one term.
 - `firstSection` — the section number a reader would look for it under (`1.1`, `4.3`), when the course numbers sections.
 - `note` — one line, only when the pair needs a warning: two renderings on the same page, an exception, a term that resists the rule.
 
@@ -56,7 +67,7 @@ Every course renders its glossary at one stable URL:
 /book/<course>/glossary/
 ```
 
-Two columns, English on the left and Arabic on the right, one row per term, sorted by English. The `firstPage` is a link to the page where the term appears. The Arabic column is set right-to-left in the site's Arabic face; the English column left-to-right in the Latin face. Nothing else on the page: no introduction, no counts, no filters.
+Two columns, English on the left and Arabic on the right, one row per term, sorted by English. The `firstPage` is a link to the page that defines the term. The Arabic column is set right-to-left in the site's Arabic face; the English column left-to-right in the Latin face. Nothing else on the page: no introduction, no counts, no filters.
 
 The page is generated from the course's `glossary.json` by `scripts/build-content.mjs`, which writes `src/lib/generated/glossaries.json`. Agents never edit the generated file, and never commit it.
 

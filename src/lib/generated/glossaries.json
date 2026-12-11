@@ -7436,7 +7436,7 @@
       },
       {
         "en": "actual parameter",
-        "ar": "وسيط فعليّ",
+        "ar": "المعامل الفعليّ",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -7586,7 +7586,7 @@
       },
       {
         "en": "binary operators",
-        "ar": "معاملات ثنائية",
+        "ar": "العوامل الثنائية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
@@ -7616,7 +7616,7 @@
       },
       {
         "en": "bitwise operators",
-        "ar": "معاملات بتّية",
+        "ar": "العوامل البتّية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -8270,7 +8270,7 @@
       },
       {
         "en": "equality operators",
-        "ar": "مشغّلات مساواة",
+        "ar": "عوامل المساواة",
         "firstPage": "strings--index",
         "firstSection": "Strings"
       },
@@ -8414,7 +8414,7 @@
       },
       {
         "en": "formal parameters",
-        "ar": "وسائط صورية",
+        "ar": "المعاملات الصورية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -9010,7 +9010,7 @@
       },
       {
         "en": "logical operators",
-        "ar": "معاملات منطقية",
+        "ar": "العوامل المنطقية",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
@@ -9268,13 +9268,13 @@
       },
       {
         "en": "operand",
-        "ar": "مُعامَل",
+        "ar": "المعامَل عليه",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
       {
         "en": "operands",
-        "ar": "مُعامَلات",
+        "ar": "المعامَل عليها",
         "firstPage": "chunks-of-bytecode--index",
         "firstSection": "Chunks of Bytecode"
       },
@@ -9286,7 +9286,7 @@
       },
       {
         "en": "operator",
-        "ar": "مشغّل",
+        "ar": "العامل",
         "firstPage": "scanning--index",
         "firstSection": "Scanning"
       },
@@ -9358,14 +9358,14 @@
       },
       {
         "en": "parameter",
-        "ar": "وسيط",
+        "ar": "المعامل",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
       },
       {
         "en": "parameters",
-        "ar": "وسائط",
+        "ar": "المعاملات",
         "firstPage": "resolving-and-binding--index",
         "firstSection": "Resolving and Binding",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
@@ -9492,7 +9492,7 @@
       },
       {
         "en": "postfix operator",
-        "ar": "مشغّل لاحق",
+        "ar": "العامل اللاحق",
         "firstPage": "functions--index",
         "firstSection": "Functions"
       },
@@ -10494,7 +10494,7 @@
       },
       {
         "en": "unary and binary operators",
-        "ar": "معاملات أحادية والثنائية",
+        "ar": "العوامل الأحادية والثنائية",
         "firstPage": "appendix-i--index",
         "firstSection": "Appendix I"
       },
@@ -10506,7 +10506,7 @@
       },
       {
         "en": "unary operators",
-        "ar": "معاملات أحادية",
+        "ar": "العوامل الأحادية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
@@ -22915,6 +22915,11 @@
         "firstPage": "react-performance--react-server-components-rsc"
       },
       {
+        "en": "client-side router",
+        "ar": "موجّه جهة العميل",
+        "firstPage": "tanstack-router--index"
+      },
+      {
         "en": "Clock skew",
         "ar": "انحراف الساعة",
         "firstPage": "aws--s3-sdk-examples"
@@ -23193,7 +23198,7 @@
       },
       {
         "en": "container queries",
-        "ar": "استعلامات الحاويات",
+        "ar": "استعلامات الحاوية",
         "firstPage": "tailwind--building-a-dashboard",
         "firstSection": "tailwind"
       },
@@ -23598,7 +23603,7 @@
       },
       {
         "en": "dependencies",
-        "ar": "الاعتماديات",
+        "ar": "اعتماديات",
         "firstPage": "enterprise-ui--architectural-linting-exercise"
       },
       {
@@ -24477,7 +24482,7 @@
       },
       {
         "en": "gaps",
-        "ar": "الفجوات",
+        "ar": "المسافات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -24681,7 +24686,7 @@
       },
       {
         "en": "harness",
-        "ar": "منصة الاختبار",
+        "ar": "المنصة",
         "firstPage": "ai-development-setup--sentinels"
       },
       {
@@ -25016,7 +25021,7 @@
       },
       {
         "en": "instance",
-        "ar": "الموضوع",
+        "ar": "النسخة",
         "firstPage": "python-ai--dreambooth"
       },
       {
@@ -25266,7 +25271,7 @@
       },
       {
         "en": "layout",
-        "ar": "التخطيط",
+        "ar": "تخطيط",
         "firstPage": "python-ai--image-to-image"
       },
       {
@@ -26089,6 +26094,11 @@
         "firstPage": "aws--what-is-a-cdn"
       },
       {
+        "en": "origin access control",
+        "ar": "التحكم في الوصول إلى الأصل",
+        "firstPage": "aws--pointing-a-domain-to-cloudfront"
+      },
+      {
         "en": "Origin Access Control",
         "ar": "التحكم في الوصول إلى الأصل",
         "firstPage": "aws--creating-and-configuring-a-bucket"
@@ -26585,7 +26595,7 @@
       },
       {
         "en": "prompts",
-        "ar": "التوجيه",
+        "ar": "الأوامر",
         "firstPage": "python-ai--image-generation"
       },
       {
@@ -28388,11 +28398,6 @@
         "firstPage": "react-typescript--concurrent-features-typing-patterns"
       },
       {
-        "en": "time-slicing",
-        "ar": "تقسيم الوقت",
-        "firstPage": "react-performance--virtual-dom-fiber-architecture"
-      },
-      {
         "en": "timeline",
         "ar": "الخط الزمني",
         "firstPage": "self-testing-ai-agents--playwright-ui-mode",
@@ -28440,7 +28445,7 @@
       },
       {
         "en": "tokens",
-        "ar": "الرموز",
+        "ar": "رموز",
         "firstPage": "figma--number-variable-tokens"
       },
       {
@@ -28816,6 +28821,11 @@
         "ar": "أدوات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
+      },
+      {
+        "en": "utility classes",
+        "ar": "أصناف الأدوات",
+        "firstPage": "tailwind--utilities"
       },
       {
         "en": "utility type",
@@ -30370,7 +30380,7 @@
       },
       {
         "en": "assignment operator",
-        "ar": "معامل الإسناد",
+        "ar": "عامل الإسناد",
         "firstPage": "lecture-01--transcript",
         "firstSection": "lecture 01 · transcript"
       },
@@ -30808,7 +30818,7 @@
       },
       {
         "en": "built-in operator",
-        "ar": "معاملا مدمجا",
+        "ar": "عاملان مدمجان",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -31906,7 +31916,7 @@
       },
       {
         "en": "dot operator",
-        "ar": "معامل النقطة",
+        "ar": "عامل النقطة",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -33039,7 +33049,7 @@
       },
       {
         "en": "import statement",
-        "ar": "عبارة الاستيراد",
+        "ar": "جملة الاستيراد",
         "firstPage": "lecture-25--transcript",
         "firstSection": "lecture 25 · transcript"
       },
@@ -33266,7 +33276,7 @@
       },
       {
         "en": "Instance of a Type",
-        "ar": "مثيلا لنوع",
+        "ar": "نسخة من نوع",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -34546,7 +34556,7 @@
       },
       {
         "en": "operator",
-        "ar": "مشغّل",
+        "ar": "عامل",
         "firstPage": "lecture-02--transcript",
         "firstSection": "lecture 02 · transcript",
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
@@ -34886,7 +34896,7 @@
       },
       {
         "en": "print statement",
-        "ar": "تعليمة طباعة",
+        "ar": "جملة الطباعة",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -35328,7 +35338,7 @@
       },
       {
         "en": "return statement",
-        "ar": "تعليمة إرجاع",
+        "ar": "جملة الإرجاع",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -35950,7 +35960,7 @@
       },
       {
         "en": "star operator",
-        "ar": "معامل النجمة",
+        "ar": "عامل النجمة",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
       },
@@ -35975,7 +35985,7 @@
       },
       {
         "en": "statement",
-        "ar": "تعليمة",
+        "ar": "جملة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 31",
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
@@ -37523,6 +37533,43 @@
         "ar": "أداة التصوير المرئي",
         "firstPage": "part-10--4-application-development",
         "firstSection": "part 10 · 4 application development"
+      }
+    ]
+  },
+  "nand2tetris-2": {
+    "course": "nand2tetris-2",
+    "source": "The Elements of Computing Systems (Projects 7-12)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "API",
+        "ar": "واجهة برمجة تطبيقات",
+        "firstPage": "project07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "bootstrap",
+        "ar": "شيفرة التهيئة",
+        "firstPage": "project07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "CompilationEngine",
+        "ar": "مُحَلِّل نحوي",
+        "firstPage": "project10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "OS",
+        "ar": "نظام تشغيل",
+        "firstPage": "project12--index",
+        "firstSection": ""
+      },
+      {
+        "en": "parsing",
+        "ar": "تفكيك",
+        "firstPage": "project10--index",
+        "firstSection": ""
       }
     ]
   },
@@ -42973,6 +43020,523 @@
         "ar": "دوال النوافذ",
         "firstPage": "sql-partial-results-window-functions--index",
         "firstSection": "7.3"
+      }
+    ]
+  },
+  "xv6": {
+    "course": "xv6",
+    "source": "xv6: a simple, Unix-like teaching operating system",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "absorption",
+        "ar": "امتصاص",
+        "firstPage": "log--index",
+        "firstSection": "Code: Logging"
+      },
+      {
+        "en": "address space",
+        "ar": "فضاء عناوين",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "atomic",
+        "ar": "ذرّي",
+        "firstPage": "lock--index",
+        "firstSection": "Code: Locks"
+      },
+      {
+        "en": "batching",
+        "ar": "تجميع",
+        "firstPage": "log--index",
+        "firstSection": "Log design"
+      },
+      {
+        "en": "bitmap",
+        "ar": "خريطة بِتّات",
+        "firstPage": "log--index",
+        "firstSection": "11 Logging"
+      },
+      {
+        "en": "bottom half",
+        "ar": "نصف سفلي",
+        "firstPage": "interrupt--index",
+        "firstSection": "6 Interrupts and device drivers"
+      },
+      {
+        "en": "cache line",
+        "ar": "سطر المخبأ",
+        "firstPage": "lock--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "child",
+        "ar": "ابن",
+        "firstPage": "unix--index",
+        "firstSection": "Processes and memory"
+      },
+      {
+        "en": "concurrency control",
+        "ar": "تحكّم التزامن",
+        "firstPage": "lock--index",
+        "firstSection": "7 Locking"
+      },
+      {
+        "en": "condition",
+        "ar": "شرط",
+        "firstPage": "sleep--index",
+        "firstSection": "9 Sleep and Wakeup"
+      },
+      {
+        "en": "condition lock",
+        "ar": "قفل الشرط",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "conditional synchronization",
+        "ar": "مزامنة شرطية",
+        "firstPage": "sleep--index",
+        "firstSection": "9 Sleep and Wakeup"
+      },
+      {
+        "en": "cooperative",
+        "ar": "تشاركيّ",
+        "firstPage": "first--index",
+        "firstSection": "Abstracting physical resources"
+      },
+      {
+        "en": "copy-on-write",
+        "ar": "نسخ عند الكتابة",
+        "firstPage": "unix--index",
+        "firstSection": "Processes and memory"
+      },
+      {
+        "en": "critical section",
+        "ar": "قسم حرج",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "current directory",
+        "ar": "مجلّد حالي",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "dangling references",
+        "ar": "مراجع معلّقة",
+        "firstPage": "mem--index",
+        "firstSection": "Code: Physical memory allocator"
+      },
+      {
+        "en": "deadlock",
+        "ar": "جمود ميت",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "demand paging",
+        "ar": "صفحات حسب الطلب",
+        "firstPage": "pgfault--index",
+        "firstSection": "Real world: Demand paging"
+      },
+      {
+        "en": "DMA",
+        "ar": "وصول مباشر إلى الذاكرة",
+        "firstPage": "interrupt--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "driver",
+        "ar": "مُشغّل",
+        "firstPage": "interrupt--index",
+        "firstSection": "6 Interrupts and device drivers"
+      },
+      {
+        "en": "exception",
+        "ar": "استثناء",
+        "firstPage": "trap--index",
+        "firstSection": "4 Traps and system calls"
+      },
+      {
+        "en": "fence",
+        "ar": "سيّاج",
+        "firstPage": "lock--index",
+        "firstSection": "Instruction and memory ordering"
+      },
+      {
+        "en": "file descriptor",
+        "ar": "واصف الملفّ",
+        "firstPage": "unix--index",
+        "firstSection": "I/O and File descriptors"
+      },
+      {
+        "en": "flags",
+        "ar": "رايات",
+        "firstPage": "unix--index",
+        "firstSection": "I/O and File descriptors"
+      },
+      {
+        "en": "free list",
+        "ar": "قائمة حرّة",
+        "firstPage": "mem--index",
+        "firstSection": "Code: Physical memory allocator"
+      },
+      {
+        "en": "group commit",
+        "ar": "تثبيت جماعي",
+        "firstPage": "log--index",
+        "firstSection": "Log design"
+      },
+      {
+        "en": "guard page",
+        "ar": "صفحة حراسة",
+        "firstPage": "mem--index",
+        "firstSection": "Kernel address space"
+      },
+      {
+        "en": "handler",
+        "ar": "معالج",
+        "firstPage": "trap--index",
+        "firstSection": "4 Traps and system calls"
+      },
+      {
+        "en": "hartid",
+        "ar": "معرّف قلب",
+        "firstPage": "trap--index",
+        "firstSection": "Traps from user space"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "fs--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "inode",
+        "ar": "عقدة الفهرس",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "interrupt",
+        "ar": "مقاطعة",
+        "firstPage": "trap--index",
+        "firstSection": "4 Traps and system calls"
+      },
+      {
+        "en": "isolation",
+        "ar": "عزل",
+        "firstPage": "first--index",
+        "firstSection": "2 Operating system organization"
+      },
+      {
+        "en": "kernel space",
+        "ar": "فضاء النواة",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "links",
+        "ar": "ارتباطات",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "lock",
+        "ar": "قفل",
+        "firstPage": "lock--index",
+        "firstSection": "7 Locking"
+      },
+      {
+        "en": "lock-free",
+        "ar": "خالٍ من الأقفال",
+        "firstPage": "lock--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "lost wake-up",
+        "ar": "إيقاظ مفقود",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "memory barrier",
+        "ar": "حاجز ذاكرة",
+        "firstPage": "lock--index",
+        "firstSection": "Instruction and memory ordering"
+      },
+      {
+        "en": "memory ordering",
+        "ar": "ترتيب ذاكرة",
+        "firstPage": "lock2--index",
+        "firstSection": "No locks at all"
+      },
+      {
+        "en": "memory-mapped",
+        "ar": "معيَّنة في الذاكرة",
+        "firstPage": "mem--index",
+        "firstSection": "Kernel address space"
+      },
+      {
+        "en": "metadata",
+        "ar": "بيانات وصفيّة",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "microkernel",
+        "ar": "نواة صغريّة",
+        "firstPage": "first--index",
+        "firstSection": "Kernel organization"
+      },
+      {
+        "en": "monolithic kernel",
+        "ar": "نواة أحاديّة",
+        "firstPage": "first--index",
+        "firstSection": "2 Operating system organization"
+      },
+      {
+        "en": "multiplexing",
+        "ar": "تعدّد الإتاحة",
+        "firstPage": "sched--index",
+        "firstSection": "8 Scheduling"
+      },
+      {
+        "en": "mutual exclusion",
+        "ar": "استبعاد متبادل",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "panic",
+        "ar": "هلع",
+        "firstPage": "mem--index",
+        "firstSection": "Kernel address space"
+      },
+      {
+        "en": "parent",
+        "ar": "أب",
+        "firstPage": "unix--index",
+        "firstSection": "Processes and memory"
+      },
+      {
+        "en": "path",
+        "ar": "مسار",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "persistence",
+        "ar": "ثبات",
+        "firstPage": "fs--index",
+        "firstSection": "10 File system"
+      },
+      {
+        "en": "physical address",
+        "ar": "عنوان فيزيائي",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "pipelines",
+        "ar": "خطوط الأنابيب",
+        "firstPage": "first--index",
+        "firstSection": "2 Operating system organization"
+      },
+      {
+        "en": "privileged instructions",
+        "ar": "تعليمات ذات الصلاحيّة",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "process",
+        "ar": "عمليّة",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "PTEs",
+        "ar": "مدخلة جدول صفحات",
+        "firstPage": "mem--index",
+        "firstSection": "Paging hardware"
+      },
+      {
+        "en": "race",
+        "ar": "حالة التسابق",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "RAM",
+        "ar": "ذاكرة الوصول العشوائي",
+        "firstPage": "first--index",
+        "firstSection": "2 Operating system organization"
+      },
+      {
+        "en": "re-entrant",
+        "ar": "قابلة لإعادة الدخول",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "recursive",
+        "ar": "تعاوديّة",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "reference count",
+        "ar": "عدد الإشارات",
+        "firstPage": "lock2--index",
+        "firstSection": "Locking patterns"
+      },
+      {
+        "en": "ROM",
+        "ar": "ذاكرة قراءة فقط",
+        "firstPage": "first--index",
+        "firstSection": "2 Operating system organization"
+      },
+      {
+        "en": "root",
+        "ar": "جذر",
+        "firstPage": "unix--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "round robin",
+        "ar": "تناوب دائري",
+        "firstPage": "sched--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "RPC",
+        "ar": "نداء إجراء بعيد",
+        "firstPage": "fs--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "sectors",
+        "ar": "قطاعات",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "sequence coordination",
+        "ar": "تنسيق التسلسل",
+        "firstPage": "sleep--index",
+        "firstSection": "9 Sleep and Wakeup"
+      },
+      {
+        "en": "shell",
+        "ar": "صدفة",
+        "firstPage": "unix--index",
+        "firstSection": "Operating system interfaces"
+      },
+      {
+        "en": "sleep-locks",
+        "ar": "أقفال النوم",
+        "firstPage": "lock--index",
+        "firstSection": "Code: Locks"
+      },
+      {
+        "en": "spinlocks",
+        "ar": "أقفال دورانية",
+        "firstPage": "lock--index",
+        "firstSection": "Code: Locks"
+      },
+      {
+        "en": "super pages",
+        "ar": "صفحات ضخمة",
+        "firstPage": "mem--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "superblock",
+        "ar": "كتلة فائقة",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "system call",
+        "ar": "نداء نظام",
+        "firstPage": "unix--index",
+        "firstSection": "Operating system interfaces"
+      },
+      {
+        "en": "thread",
+        "ar": "خيط",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "TLB",
+        "ar": "مخزن الترجمة الجانبيّ",
+        "firstPage": "mem--index",
+        "firstSection": "Code: Creating an address space"
+      },
+      {
+        "en": "top half",
+        "ar": "نصف علوي",
+        "firstPage": "interrupt--index",
+        "firstSection": "6 Interrupts and device drivers"
+      },
+      {
+        "en": "trampoline",
+        "ar": "ترامبولين",
+        "firstPage": "trap--index",
+        "firstSection": "Traps from user space"
+      },
+      {
+        "en": "transaction",
+        "ar": "معاملة",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "trap",
+        "ar": "مصيدة",
+        "firstPage": "trap--index",
+        "firstSection": "4 Traps and system calls"
+      },
+      {
+        "en": "undefined behavior",
+        "ar": "سلوك غير محدّد",
+        "firstPage": "lock2--index",
+        "firstSection": "Locking patterns"
+      },
+      {
+        "en": "user space",
+        "ar": "فضاء المستخدم",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "vector",
+        "ar": "ناقل",
+        "firstPage": "trap--index",
+        "firstSection": "4 Traps and system calls"
+      },
+      {
+        "en": "virtual address",
+        "ar": "عنوان افتراضي",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "virtual memory",
+        "ar": "ذاكرة افتراضية",
+        "firstPage": "mem--index",
+        "firstSection": "Paging hardware"
+      },
+      {
+        "en": "wait channel",
+        "ar": "قناة الانتظار",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
       }
     ]
   }

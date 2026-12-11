@@ -7,7 +7,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock, keepLatinParentheticals } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
@@ -393,6 +393,7 @@ const run = () => {
         html = demoteBodyHeadings(html);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
+        html = keepLatinParentheticals(html);
         html = wrapExercises(html);
         html = dedupeIds(html);
         html = withBasePath(html);
@@ -437,7 +438,7 @@ const run = () => {
       const chapter = { key: lesson.id, title: lesson.title, sections: [] };
       lesson.pages.forEach((page, index) => {
         const slug = index === 0 ? 'index' : `p${index + 1}`;
-        emitSection(tour, chapter, slug, page.title, demoteBodyHeadings(dropRepeatedLeadingTitle(withBasePath(page.translation), page.title)));
+        emitSection(tour, chapter, slug, page.title, keepLatinParentheticals(demoteBodyHeadings(dropRepeatedLeadingTitle(withBasePath(page.translation), page.title))));
         // Retain both source prose and runnable examples in the book reader.
         {
           const file = path.join(generatedDir, 'sections', `${tour.id}__${chapter.key}--${slug}.json`);

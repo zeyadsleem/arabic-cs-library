@@ -25,7 +25,7 @@ source: https://craftinginterpreters.com/
 
 ### Binary expression (تعبير ثنائي)
 
-**binary operators (المعاملات الثنائية)** مُقدَّمة في "[تمثيل
+**binary operators (العوامل الثنائية)** مُقدَّمة في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-binary
@@ -60,7 +60,7 @@ source: https://craftinginterpreters.com/
 
 ### Logical expression (تعبير منطقي)
 
-**logical operators (المعاملات المنطقية)** `and` و`or` مُقدَّمة في "[التحكّم في
+**logical operators (العوامل المنطقية)** `and` و`or` مُقدَّمة في "[التحكّم في
 المسار](/book/crafting-interpreters/control-flow/index#logical-operators-المشغلات-المنطقية)".
 
 ^code expr-logical
@@ -87,7 +87,7 @@ source: https://craftinginterpreters.com/
 
 ### Unary expression (تعبير أحادي)
 
-**unary operators (المعاملات الأحادية)** مُقدَّمة في "[تمثيل الشيفرة](/book/crafting-interpreters/representing-code/index)".
+**unary operators (العوامل الأحادية)** مُقدَّمة في "[تمثيل الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-unary
 

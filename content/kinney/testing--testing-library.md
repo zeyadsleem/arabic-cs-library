@@ -40,7 +40,7 @@ it('should store the value in localStorage', () => {
 بوجه عام، يمكنك أن تنظر إلى Testing Library على أنها جزآن:
 
 1. **A framework-specific flavor of helper methods (نسخة خاصة بإطار معيّن من التوابع المساعدة)**: على سبيل المثال، هناك الحزمة الأساسية [`@testing-library/dom`](https://npm.im/@testing-library/dom). لكن هناك أيضًا: [`@testing-library/react`](https://npm.im/@testing-library/react)، و[`@testing-library/vue`](https://npm.im/@testing-library/vue)، و[`@testing-library/svelte`](https://npm.im/@testing-library/svelte)، وغيرها.
-2. **User Event** (`@testing-library/user-event`): مكتبة مساعدة **framework-agnostic (مستقلة عن الإطار)** لمحاكاة أحداث المستخدم.
+2. **User Event** (`@testing-library/user-event`): مكتبة مساعدة **framework-agnostic (محايدة تجاه الأطر)** لمحاكاة أحداث المستخدم.
 
 ## Refactoring the Secret Input (إعادة هيكلة حقل الإدخال السرّي)
 

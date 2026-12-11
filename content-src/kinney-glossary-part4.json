@@ -179,7 +179,7 @@
     },
     {
       "en": "dependencies",
-      "ar": "الاعتماديات",
+      "ar": "اعتماديات",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
@@ -775,6 +775,12 @@
       "en": "workflow",
       "ar": "سير العمل",
       "firstPage": "self-testing-ai-agents--lab-generate-and-heal-with-playwright-agents",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "thresholds",
+      "ar": "العتبات",
+      "firstPage": "self-testing-ai-agents--lab-add-performance-budgets-to-shelf",
       "firstSection": "self-testing-ai-agents"
     }
   ]
