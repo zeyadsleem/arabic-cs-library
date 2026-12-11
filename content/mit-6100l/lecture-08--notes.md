@@ -116,7 +116,7 @@ def is_triangular(n):
     print(False)
 ```
 
-## Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التعدُّد الوحداتي)
+## Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التنميط)
 
 إليك **bisection square root method (طريقة الجذر التربيعي بالتنصيف)** بوصفها دالة:
 
@@ -138,7 +138,7 @@ def bisection_root(x):
     return ans
 ```
 
-## Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التقسيم إلى وحدات، تابع)
+## Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التنميط، تابع)
 
 ملاحظات الشريحة مربوطة بأسطر الشيفرة في الشريحة السابقة:
 
