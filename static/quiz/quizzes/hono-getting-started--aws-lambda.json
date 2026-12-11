@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«بمجرد تعيين النوع الثنائي إلى Content-Type الترويسة، يُرمّز Hono البيانات تلقائيًا إلى base64»، فتكفي ترويسة مثل image/png مع c.body(buffer)."
+      "explanation": "«بمجرد تعيين النوع الثنائي إلى الترويسة Content-Type ويُرمّز Hono البيانات تلقائيًا إلى base64»، فتكفي ترويسة مثل image/png مع c.body(buffer)."
     },
     {
       "id": "stream-handle",

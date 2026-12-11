@@ -84,7 +84,7 @@ bun add -D @bytecodealliance/jco @bytecodealliance/componentize-js @bytecodealli
 
 لضمان استخدام مشروعك لوحدات ES، تأكّد من `type` مضبوط على `"module"` في `package.json`
 
-بعد إدخال `my-app` المجلد، ثبِّت التبعيات، وتهيِّئ TypeScript:
+بعد إدخال المجلد `my-app` وثبِّت التبعيات، وتهيِّئ TypeScript:
 
 
 ```sh [npm]

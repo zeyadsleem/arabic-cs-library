@@ -104,7 +104,7 @@ console.log(data) // { key: 'value' }
 
 عندما تتحقق من `header`، تحتاج إلى استخدام اسم **بحروف صغيرة** كمفتاح.
 
-إذا أردت التحقق من `Idempotency-Key` الترويسة، تحتاج إلى استخدام `idempotency-key` كمفتاح.
+إذا أردت التحقق من الترويسة `Idempotency-Key` وتحتاج إلى استخدام `idempotency-key` كمفتاح.
 
 ```ts
 // ❌ this will not work

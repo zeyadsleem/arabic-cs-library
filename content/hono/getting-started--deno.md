@@ -11,7 +11,7 @@ lang: ar
 [Deno](https://deno.com/) هو بيئة تشغيل JavaScript مبنية على V8. إنها ليست Node.js.
 يعمل Hono أيضًا على Deno.
 
-يمكنك استخدام Hono، وكتابة الكود بلغة TypeScript، وتشغيل التطبيق باستخدام `deno` الأمر، ثم انشره إلى "Deno Deploy".
+يمكنك استخدام Hono، وكتابة الكود بلغة TypeScript، وتشغيل التطبيق باستخدام الأمر `deno` ثم انشره إلى "Deno Deploy".
 
 ## 1. تثبيت Deno
 
