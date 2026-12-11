@@ -8,7 +8,7 @@ source: https://hono.dev/docs/api/exception
 lang: ar
 ---
 
-عند حدوث خطأ فادح (fatal error)، قد يُلقي Hono (والعديد من وسائط النظام البيئي) خطأً `HTTPException`. هذه برمجية Hono وسيطة مخصصة `Error` الذي يبسِّط [إرجاع استجابات الأخطاء](#handling-httpexceptions).
+عند حدوث خطأ فادح (fatal error)، قد يُلقي Hono (والعديد من وسائط النظام البيئي) خطأً `HTTPException`. هذا خطأ `Error` مخصص من Hono يبسِّط [إرجاع استجابات الأخطاء](#handling-httpexceptions).
 
 ## رمي HTTPExceptions
 
@@ -16,7 +16,7 @@ lang: ar
 
 ### رسالة مخصصة
 
-للاستخدام الأساسي `text` الاستجابات، ما عليك سوى تعيين الخطأ `message`.
+لاستجابات `text` الأساسية، ما عليك سوى تعيين حقل الخطأ `message`.
 
 ```ts twoslash
 import { HTTPException } from 'hono/http-exception'
@@ -26,7 +26,7 @@ throw new HTTPException(401, { message: 'Unauthorized' })
 
 ### استجابة مخصصة
 
-لأنواع استجابات أخرى، أو لضبط ترويسات الاستجابة (response headers)، استخدم `res` خيار. _لاحظ أن الحالة التي يتم تمريرها إلى المُنشئ (constructor) هي المستخدمة لإنشاء الاستجابات._
+لأنواع استجابات أخرى، أو لضبط ترويسات الاستجابة (response headers)، استخدم `res` _ولاحظ أن الحالة التي تُمرَّر إلى المُنشئ (constructor) هي المستخدمة لإنشاء الاستجابات._
 
 ```ts twoslash
 import { HTTPException } from 'hono/http-exception'
@@ -43,7 +43,7 @@ throw new HTTPException(401, { res: errorResponse })
 
 ### السبب
 
-في كلتا الحالتين، يمكنك استخدام [`cause`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/cause) الخيار لإضافة بيانات عشوائية إلى HTTPException.
+في كلتا الحالتين، يمكنك استخدام خيار [`cause`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/cause) لإضافة بيانات اعتباطية إلى HTTPException.
 
 ```ts twoslash
 import { Hono, Context } from 'hono'
@@ -64,7 +64,7 @@ app.post('/login', async (c) => {
 
 ## معالجة HTTPExceptions
 
-يمكنك معالجة HTTPExceptions غير المُلتقَطة باستخدام [`app.onError`](https://hono.dev/docs/api/hono#error-handling). تتضمن `getResponse` دالة تُعيد `Response` المُنشأة من الخطأ `status`، وإما الخطأ `message`، أو [استجابة مخصصة](#custom-response) المعيّن عند رفع الخطأ.
+يمكنك معالجة HTTPExceptions غير المُلتقَطة باستخدام [`app.onError`](https://hono.dev/docs/api/hono#error-handling). وتتضمن دالة `getResponse` تُعيد `Response` منشأة من `status` الخاص بالخطأ، وإما `message` الخاص بالخطأ، أو [استجابة مخصصة](#custom-response) المعيّنة عند رفع الخطأ.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -85,4 +85,4 @@ app.onError((err, c) => {
 })
 ```
 
-**`HTTPException.getResponse` لا يعلم بـ `Context`**. لتضمين الترويسات المعيّنة مسبقًا في `Context`، يجب عليك تطبيقها على `Response`.
+**`HTTPException.getResponse` لا يدرك `Context`**. لتضمين الترويسات المعيّنة مسبقًا في `Context`، يجب عليك تطبيقها على كائن `Response`.

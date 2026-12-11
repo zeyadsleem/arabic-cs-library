@@ -193,7 +193,7 @@ app.get('/www2.example.com/hello', (c) => c.text('hello www2'))
 
 ## التوجيه باستخدام `host` قيمة الترويسة
 
-يمكن لـ Hono التعامل مع `host` قيمة الترويسة إذا عيّنت `getPath()` الدالة في مُنشئ Hono.
+يمكن لـ Hono التعامل مع قيمة الترويسة `host` إذا عيّنت دالة `getPath()` في مُنشئ Hono.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -275,7 +275,7 @@ GET /foo ---> `fallback`
 ## ترتيب التجميع
 
 لاحظ أن خطأ تجميع المسارات (routings) يصعب ملاحظته.
-الـ `route()` تأخذ الدالة التوجيه (routing) المخزَّن من الوسيطة الثانية (مثل `three` أو `two`) ويضيفه إلى الخاص به (`two` أو `app`) التوجيه.
+الـ `route()` تأخذ التوجيه (routing) المخزَّن من الوسيطة الثانية (مثل `three` أو `two`) وتضيفه إلى توجيهها الخاص (`two` أو `app`).
 
 ```ts
 three.get('/hi', (c) => c.text('hi'))
