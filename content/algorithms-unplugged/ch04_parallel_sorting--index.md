@@ -144,18 +144,18 @@ s(n) = n/2 · t(n) = ¼ · n · log₂ n · (log₂ n + 1) .
 
 ## Further Reading (قراءات إضافية)
 
-1. Friedhelm Meyer auf der Heide, Rolf Wanka: Von der Hollerith-Maschine zum Parallelrechner. Die alltägliche Aufgabe des Sortierens als Fortschrittsmotor für die Informatik. ForschungsForum Paderborn (FFP) 3 (2000) <span dir="ltr"><span dir="ltr">112–116</span></span> (بالألمانية).
+1. Friedhelm Meyer auf der Heide, Rolf Wanka: Von der Hollerith-Maschine zum Parallelrechner. Die alltägliche Aufgabe des Sortierens als Fortschrittsmotor für die Informatik. ForschungsForum Paderborn (FFP) 3 (2000) <span dir="ltr">112–116</span> (بالألمانية).
    http://www.upb.de/cs/ag-madh/WWW/wanka/pubs/abstracts/FFP00ABS.html
    يبيّن هذا البحث أن محطات كثيرة في تطوير علوم الحاسوب وثيقة الصلة بمسألة الترتيب، سواء أكانت آلة Hollerith، أم أول برنامج حاسوب كُتب في التاريخ، أم أول خوارزمية عشوائية.
 2. الفصل 3 (خوارزميات الترتيب السريعة).
    يعرض الفصل 3 منهج الترتيب بالدمج الذي يستخدمه المرتِّب البيتوني أيضًا.
-3. Kenneth E. Batcher: Sorting networks and their applications. In AFIPS Conf. Proc. 32, <span dir="ltr"><span dir="ltr">307–314</span></span>, 1968.
+3. Kenneth E. Batcher: Sorting networks and their applications. In AFIPS Conf. Proc. 32, <span dir="ltr">307–314</span>, 1968.
    http://www.cs.kent.edu/~batcher/
    http://www.cs.kent.edu/~batcher/sort.ps
    هذه هي الورقة التأسيسية لـ Kenneth Batcher التي قدّم فيها المرتِّب البيتوني وبرهانًا على صحته. وبما أن مبدأ <span dir="ltr">0-1</span> لم يكن قد اكتُشف بعد في عام 1968، فإن برهان Batcher أعقد قليلًا من برهاننا.
 4. Donald E. Knuth: The Art of Computer Programming, Vol. 3: Sorting and Searching. Addison-Wesley, 2nd edition, 1998.
    هذا هو النصّ الكلاسيكي في الترتيب عمومًا، وفي دوائر الترتيب خصوصًا. ويحتوي القسم 5.3.4 منه على ثروة من المعلومات عن دوائر الترتيب.
-5. Miklós Ajtai, János Komlós, Endre Szeméredi: Sorting in c · log n parallel steps. Combinatorica, 3:<span dir="ltr"><span dir="ltr">1–19</span></span>, 1983.
+5. Miklós Ajtai, János Komlós, Endre Szeméredi: Sorting in c · log n parallel steps. Combinatorica, 3:<span dir="ltr">1–19</span>, 1983.
    تصف هذه الورقة دائرة الترتيب «الأسرع» تقاربيًّا حتى الآن، وهي دائرة AKS الشهيرة. وللأسف فإن الثابت c في عنوان الورقة أكبر بكثير من أن يسمح بتطبيقات واقعية للدائرة. وقدّم Paterson (انظر البند 6) بناءً ينزل بالعامل إلى 6,200.
-6. Mike S. Paterson: Improved sorting networks with O(log n) depth. Algorithmica, 5:<span dir="ltr"><span dir="ltr">75–92</span></span>, 1990.
+6. Mike S. Paterson: Improved sorting networks with O(log n) depth. Algorithmica, 5:<span dir="ltr">75–92</span>, 1990.
    يُعرض هنا بناء مبسَّط إلى حدّ كبير لدائرة الترتيب AKS. وهذه الورقة مكتوبة بإتقان وممتعة في قراءتها (إن كنت عالم حاسوب نظريًّا). ولا يحتاج هذا البديل من دائرة AKS إلا إلى 6,200 · log₂ n خطوة متوازية «فقط».

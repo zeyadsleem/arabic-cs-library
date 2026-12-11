@@ -92,7 +92,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-sc
 
 **المفاهيم**: `.transform()`
 
-1. أنشئ مخططًا يقبل نصًا بصيغة `YYYY-MM-DD` (مثل «<span dir="ltr">2025-03</span>-20»).
+1. أنشئ مخططًا يقبل نصًا بصيغة `YYYY-MM-DD` (مثل «2025-03-20»).
 2. بعد التحقّق من الصيغة، حوّله إلى كائن `Date` في JavaScript.
 3. تأكّد أن ناتج .parse() النهائي فعلًا نوع `Date` (وليس نصًا).
 
@@ -131,7 +131,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-sc
 
 - يجب أن يكون نصًا
 - يجب أن يبدأ بـ `#`
-- ثم أن يحتوي 3 أو 6 أرقام سداسية عشرية صالحة (<span dir="ltr">0-9</span>، A-F)
+- ثم أن يحتوي 3 أو 6 أرقام سداسية عشرية صالحة (0-9، A-F)
 
 1. إذا فشل، أظهر خطأً: «Invalid hex color.»
 2. اختبر بنصوص صالحة/غير صالحة («#FFFFFF»، «#abc»، «#1234567»، «123456»).

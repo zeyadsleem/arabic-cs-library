@@ -1,5 +1,5 @@
 ---
-title: "<span dir="ltr">0-1</span> Knapsack Problem (مشكلة الحقيبة <span dir="ltr">0-1</span>)"
+title: "0-1 Knapsack Problem (مشكلة الحقيبة 0-1)"
 book: hello-algo
 chapter: chapter_dynamic_programming
 slug: knapsack_problem

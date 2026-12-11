@@ -33,7 +33,7 @@ source: "https://stevekinney.com/courses/aws/api-gateway-lambda-exercise"
 
 1. يستخدم النوع `APIGatewayProxyHandlerV2`
 2. يقرأ `event.requestContext.http.method` للتمييز بين GET وPOST
-3. لطلبات GET: يُرجع استجابة 200 بجسم JSON يحتوي مصفوفة `items` (اكتب <span dir="ltr">2-3</span> عناصر ثابتة، لكل منها حقول `id` و`name` و`price`)
+3. لطلبات GET: يُرجع استجابة 200 بجسم JSON يحتوي مصفوفة `items` (اكتب 2-3 عناصر ثابتة، لكل منها حقول `id` و`name` و`price`)
 4. لطلبات POST: يُحلّل `event.body` كـJSON، ويتحقّق من وجود `name` و`price`، ويولّد `id` باستخدام `crypto.randomUUID()`، ويُرجع استجابة 201 بالعنصر المنشأ
 5. يُرجع استجابة 405 لأي طريقة HTTP أخرى
 

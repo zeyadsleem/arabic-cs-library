@@ -56,5 +56,5 @@ ETH زيورخ (ETH Zürich)، زيورخ، سويسرا
 
 ## قراءات إضافية
 
-1. Kenneth L. Clarkson: A Las Vegas Algorithm for linear and integer programming when the dimension is small. Journal of the ACM 42(2): <span dir="ltr"><span dir="ltr">488–499</span></span>, 1995. — هذا هو العمل الأصلي الذي وضع الإجراء الذي وصفناه هنا وحلّله.
+1. Kenneth L. Clarkson: A Las Vegas Algorithm for linear and integer programming when the dimension is small. Journal of the ACM 42(2): <span dir="ltr">488–499</span>, 1995. — هذا هو العمل الأصلي الذي وضع الإجراء الذي وصفناه هنا وحلّله.
 2. الفصل 25 (الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟) — هنا يمكنك أن تتعلّم كيفية توليد الأعداد العشوائية اللازمة لإجرائنا.

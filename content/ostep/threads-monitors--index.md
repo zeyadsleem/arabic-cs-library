@@ -266,7 +266,7 @@ public class SynchronizedCounter { private int c = 0; public synchronized void i
 
 > C.A.R. Hoare
 
-> CACM، المجلد 17:10، الصفحات <span dir="ltr"><span dir="ltr">549—557</span></span>، أكتوبر 1974
+> CACM، المجلد 17:10، الصفحات <span dir="ltr">549—557</span>، أكتوبر 1974
 
 > مرجع مبكّر إلى المراقبات؛ غير أن برنك هانسن هو المخترع الحقيقي على الأرجح.
 
@@ -282,7 +282,7 @@ public class SynchronizedCounter { private int c = 0; public synchronized void i
 
 > B.W. Lampson and D.R. Redell
 
-> CACM، المجلد 23:2، الصفحات <span dir="ltr"><span dir="ltr">105—117</span></span>، فبراير 1980
+> CACM، المجلد 23:2، الصفحات <span dir="ltr">105—117</span>، فبراير 1980
 
 > ورقة مبكّرة ومهمة تُبرز الفروق بين النظرية والممارسة.
 

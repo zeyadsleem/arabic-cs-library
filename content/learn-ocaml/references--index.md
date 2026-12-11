@@ -21,7 +21,7 @@ lang: ar
 
 [5]   Hans-Juergen Boehm, Russell R. Atkinson, and Michael F. Plass.
  Ropes: An alternative to strings. *Software - Practice and Experience*,
- 25(12):<span dir="ltr"><span dir="ltr">1315–1330</span></span>, 1995.
+ 25(12):<span dir="ltr">1315–1330</span>, 1995.
 
 [6]   John Conway. Doomsday rule. 
 `http://en.wikipedia.org/wiki/Doomsday_algorithm`.
@@ -39,10 +39,10 @@ lang: ar
  Cornerstones in Computing. Palgrave, 2003.
 
 [11]   Jr. Henry G. Baker. Shallow binding in Lisp 1.5. *Commun. ACM*,
- 21(7):<span dir="ltr"><span dir="ltr">565–569</span></span>, 1978.
+ 21(7):<span dir="ltr">565–569</span>, 1978.
 
 [12]   Gérard Huet. The Zipper. *Journal of Functional Programming*,
- 7(5):<span dir="ltr"><span dir="ltr">549–554</span></span>, September 1997.
+ 7(5):<span dir="ltr">549–554</span>, September 1997.
 
 [13]   D. E. Knuth. *The Art of Computer Programming. Volume 1: Fundamental Algorithms*. Addison-Wesley, 1968.
 

@@ -19,4 +19,4 @@ lang: ar
 
 ## Readings (القراءة المرتبطة)
 
-- الفصلان <span dir="ltr"><span dir="ltr">٤.١–٤.٢</span></span> من كتاب John Guttag، *Introduction to Computation and Programming Using Python* (MIT Press). الكتاب ليس جزءًا من مادة MIT OpenCourseWare المرخّصة، لذا لم تُنشر هنا؛ الفصل والأرقام كما وردت في [صفحة القراءات الأصلية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/).
+- الفصلان <span dir="ltr">٤.١–٤.٢</span> من كتاب John Guttag، *Introduction to Computation and Programming Using Python* (MIT Press). الكتاب ليس جزءًا من مادة MIT OpenCourseWare المرخّصة، لذا لم تُنشر هنا؛ الفصل والأرقام كما وردت في [صفحة القراءات الأصلية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/).
