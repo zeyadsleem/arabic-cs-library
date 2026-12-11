@@ -1,5 +1,5 @@
 ---
-title: "8. تجميع x86 ذو 32 بت (IA32)"
+title: "8. 32-bit x86 Assembly (تجميع x86 ذو 32 بت (IA32))"
 lang: ar
 source: https://diveintosystems.org/book/C8-IA32/index.html
 ---

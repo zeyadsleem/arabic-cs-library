@@ -1,5 +1,5 @@
 ---
-title: "14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية"
+title: "14. Leveraging Shared Memory in the Multicore Era (استغلال الذاكرة المشتركة في عصر تعدد الأنوية)"
 lang: ar
 source: https://diveintosystems.org/book/C14-SharedMemory/index.html
 ---

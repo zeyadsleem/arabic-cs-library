@@ -1,5 +1,5 @@
 ---
-title: "3. أدوات تنقيح C"
+title: "3. C Debugging Tools (أدوات تنقيح C)"
 lang: ar
 source: https://diveintosystems.org/book/C3-C_debug/index.html
 ---

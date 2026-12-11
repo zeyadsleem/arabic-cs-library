@@ -1,5 +1,5 @@
 ---
-title: "9. تجميع ARM"
+title: "9. ARMv8 Assembly (تجميع ARM)"
 lang: ar
 source: https://diveintosystems.org/book/C9-ARM64/index.html
 ---

@@ -1,5 +1,5 @@
 ---
-title: "1. بلغة C، بلغة C، بلغة C الجميلة"
+title: "1. By the C, the Beautiful C (بلغة C، بلغة C، بلغة C الجميلة)"
 lang: ar
 source: https://diveintosystems.org/book/C1-C_intro/index.html
 ---

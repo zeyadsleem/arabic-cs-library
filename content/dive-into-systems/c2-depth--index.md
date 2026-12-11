@@ -1,5 +1,5 @@
 ---
-title: "2. غوص أعمق في البرمجة بلغة C"
+title: "2. A Deeper Dive Into C (غوص أعمق في البرمجة بلغة C)"
 lang: ar
 source: https://diveintosystems.org/book/C2-C_depth/index.html
 ---

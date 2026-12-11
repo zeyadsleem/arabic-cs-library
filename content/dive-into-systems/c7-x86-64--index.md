@@ -1,5 +1,5 @@
 ---
-title: "7. تجميع x86 ذو 64 بت (x86-64)"
+title: "7. 64-bit x86 Assembly (تجميع x86 ذو 64 بت (x86-64))"
 lang: ar
 source: https://diveintosystems.org/book/C7-x86_64/index.html
 ---

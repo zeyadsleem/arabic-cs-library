@@ -1,5 +1,5 @@
 ---
-title: "16. الملحق 1: الفصل 1 لمبرمجي Java"
+title: "16. Appendix 1: Chapter 1 for Java Programmers (الملحق 1: الفصل 1 لمبرمجي Java)"
 lang: ar
 source: https://diveintosystems.org/book/Appendix1/index.html
 ---

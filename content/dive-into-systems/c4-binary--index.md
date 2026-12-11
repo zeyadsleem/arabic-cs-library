@@ -1,5 +1,5 @@
 ---
-title: "4. الثنائي وتمثيل البيانات"
+title: "4. Binary and Data Representation (الثنائي وتمثيل البيانات)"
 lang: ar
 source: https://diveintosystems.org/book/C4-Binary/index.html
 ---
