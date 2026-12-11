@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار إنشاء مكوّن؟",
       "options": [
-        "`Ctrl/Cmd + Alt + K`",
         "`Shift-A`",
         "`Ctrl/Cmd + Alt + G`",
+        "`Ctrl/Cmd + Alt + K`",
         "`Shift-D`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«استخدم الاختصار `Ctrl/Cmd + Alt + K`»"
     },

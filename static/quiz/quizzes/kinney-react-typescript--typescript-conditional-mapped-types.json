@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُشبَّه الأنواع الشرطية والمنسوخة؟",
       "options": [
-        "بتدفق التحكم والحلقات في لغة برمجة",
         "بالمتغيّرات",
         "بالدوال",
-        "بالوحدات"
+        "بالوحدات",
+        "بتدفق التحكم والحلقات في لغة برمجة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«إذا كان نظام أنواع TypeScript لغة برمجة، فإن الأنواع الشرطية والمنسوخة هي تدفق التحكم (control flow) والحلقات (loops) فيها.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نوع يوضّح نمط الاستجابة في الشيفرة؟",
       "options": [
-        "`ApiResponse<T, E = Error>`",
         "`Promise<T>`",
         "`Record<K, V>`",
+        "`ApiResponse<T, E = Error>`",
         "`Partial<T>`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«type ApiResponse»"
     }

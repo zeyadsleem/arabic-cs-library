@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الذي ما زال يستحق الوجود؟",
       "options": [
-        "خطّافات Git المحلية",
         "سير عمل CI",
+        "خطّافات Git المحلية",
         "لقطات الشاشة",
         "اختبارات الوحدة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«المحلية ما زالت تستحق الوجود. أحبّ تهيئة سريعة لـ [`Lefthook`](https://github.com/evilmartians/lefthook) أو [`Husky`](https://typicode.github.io/husky/) لأنها تقصّر الحلقة»"
     }

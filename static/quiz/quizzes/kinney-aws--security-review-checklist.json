@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "إلى أي ARN يجب أن تشير سياسة الدور بدقة؟",
       "options": [
-        "ARN الجدول المحدّد لا `arn:...:table/*`",
         "`*`",
         "ARN الحساب",
+        "ARN الجدول المحدّد لا `arn:...:table/*`",
         "ARN الحاوية"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ينبغي أن تشير سياسة IAM لديك إلى `arn:aws:dynamodb:us-east-1:123456789012:table/my-frontend-app-data`»"
     },

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يوسّع وسيط `cookie-parser`؟",
       "options": [
-        "كائن الطلب",
         "كائن الاستجابة",
+        "كائن الطلب",
         "نوع الطلب في TypeScript",
         "ملف الإعداد"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ويوسّع وسيط `cookie-parser` الشائع كائن الطلب:»"
     },

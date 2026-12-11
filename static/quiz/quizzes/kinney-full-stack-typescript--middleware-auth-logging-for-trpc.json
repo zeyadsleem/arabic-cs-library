@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث في الوسيط إذا غاب `ctx.user`؟",
       "options": [
-        "يرمي `TRPCError`",
         "يكمل الطلب",
         "يعيد 200",
-        "يحذف السياق"
+        "يحذف السياق",
+        "يرمي `TRPCError`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«if (!ctx.user) throw new TRPCError»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ اسم تظهر مُسندات الوصول في خطط SQL Server؟",
       "options": [
-        "Seek Predicates",
         "Index Cond",
         "Filter",
-        "Using where"
+        "Using where",
+        "Seek Predicates"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«مُسند وصول («Seek Predicates»)»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تعبّر مُسندات الوصول في خطط SQL Server؟",
       "options": [
-        "شرطَي البدء والتوقف لاجتياز العقد الورقية",
         "عدد الصفوف المقدّرة",
+        "شرطَي البدء والتوقف لاجتياز العقد الورقية",
         "نوع الفهرس",
         "حجم الصفحة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تعبّر مُسندات الوصول عن شرطَي البدء والتوقف لـ[اجتياز العقد الورقية»"
     }

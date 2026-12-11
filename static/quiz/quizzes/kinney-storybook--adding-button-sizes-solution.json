@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الحجم الافتراضي في توقيع المكوّن؟",
       "options": [
-        "`medium`",
         "`small`",
         "`large`",
+        "`medium`",
         "`extra-small`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«export const Button = ({ variant = 'primary', size»"
     },

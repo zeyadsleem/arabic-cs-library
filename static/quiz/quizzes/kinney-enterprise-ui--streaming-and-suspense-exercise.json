@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تغلّف نقطة النهاية `/api/analytics/table?page=1`؟",
       "options": [
-        "الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`",
         "مصفوفة صفوف مسطّحة",
         "نصًا خامًا",
-        "ملف CSV"
+        "ملف CSV",
+        "الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تغلّف نقطة النهاية `/api/analytics/table?page=1` الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`.»"
     }

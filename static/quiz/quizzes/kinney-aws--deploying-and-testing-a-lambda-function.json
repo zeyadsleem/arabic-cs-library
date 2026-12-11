@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "إلى أيّ حجم ينتفخ ملف zip عند استيراد AWS SDK؟",
       "options": [
-        "37 MB",
         "50 MB",
         "3.7 MB",
-        "370 MB"
+        "370 MB",
+        "37 MB"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ينتفخ ملف zip إلى **37 MB**»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما حدّ الرفع في Lambda المذكور في الصفحة؟",
       "options": [
-        "50 MB",
         "37 MB",
+        "50 MB",
         "10 MB",
         "500 MB"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«حد الرفع البالغ 50 MB في Lambda.»"
     }

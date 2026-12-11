@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من يتولى مسارات التطبيق مثل `/notes/abc123`؟",
       "options": [
-        "JavaScript على جانب العميل",
         "S3 كملفات ثابتة",
         "API Gateway",
+        "JavaScript على جانب العميل",
         "Lambda"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«فكل مسار في التطبيق — `/` و`/notes/abc123` و`/not-found` — يتولاه JavaScript على جانب العميل.»"
     }

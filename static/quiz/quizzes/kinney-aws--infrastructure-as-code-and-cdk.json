@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تعرف أن درسًا يستورد حزم v1؟",
       "options": [
-        "إذا استورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda`",
         "إذا استخدم `aws-cdk-lib`",
         "إذا استخدم `constructs`",
+        "إذا استورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda`",
         "إذا استخدم TypeScript"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«إن صادفت دروسًا تستورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda` (حزمة واحدة لكل خدمة)، فذلك v1 — لا تنسخه.»"
     }

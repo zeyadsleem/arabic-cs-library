@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الكتلتان الموجودتان في `eslint.config.js`؟",
       "options": [
-        "كتلتان من `no-restricted-syntax`",
         "كتلتان من `no-unused-vars`",
         "كتلة Prettier فقط",
+        "كتلتان من `no-restricted-syntax`",
         "لا كتل مخصّصة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«افتح `eslint.config.js`. بعد كتل إعداد Svelte/TypeScript/Prettier القياسية، توجد كتلتان من `no-restricted-syntax`.»"
     }

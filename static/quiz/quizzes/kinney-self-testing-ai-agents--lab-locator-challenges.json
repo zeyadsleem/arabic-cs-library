@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما صفحة `/playground`؟",
       "options": [
-        "صفحة مبنية خصيصًا بأحد عشر قسمًا لتمرين المحدِّدات",
         "صفحة تسويقية",
         "صفحة خطأ",
-        "لوحة تحكم"
+        "لوحة تحكم",
+        "صفحة مبنية خصيصًا بأحد عشر قسمًا لتمرين المحدِّدات"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«هذا المختبر يعالج ذلك. يشحن Shelf صفحة `/playground` مبنية لهذا الغرض تحديدًا: أحد عشر قسمًا من أنماط واجهة المستخدم، كل واحد منها مصمَّم لتمرين جزء مختلف من عدّة **locators (المحدِّدات)**»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم ملف الاختبار المطلوب؟",
       "options": [
-        "`tests/playground.spec.ts`",
         "`tests/smoke.spec.ts`",
+        "`tests/playground.spec.ts`",
         "`tests/rate-book.spec.ts`",
         "`tests/index.spec.ts`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أنشئ ملف اختبار جديدًا في `tests/playground.spec.ts`. كل تحدٍّ كتلة `test()` واحدة.»"
     }

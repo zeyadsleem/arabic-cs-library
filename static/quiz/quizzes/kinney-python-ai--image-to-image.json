@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما قيمة `strength` في مثال نقل النمط؟",
       "options": [
-        "0.6",
         "0.4",
+        "0.6",
         "0.8",
         "1.0"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«strength=0.6»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما قيمة `strength` في مثال الحفاظ على اللون؟",
       "options": [
-        "0.4",
         "0.6",
         "0.8",
-        "0.2"
+        "0.2",
+        "0.4"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«strength=0.4»"
     }

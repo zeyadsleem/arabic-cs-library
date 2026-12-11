@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يعمل `class-validator` و`class-transformer` معًا؟",
       "options": [
-        "الأول يعرّف قواعد التحقق بالمزيّنات والثاني يتولّى تحويلات الكائنات",
         "كلاهما للتحقق فقط",
         "كلاهما للتحويل فقط",
+        "الأول يعرّف قواعد التحقق بالمزيّنات والثاني يتولّى تحويلات الكائنات",
         "لا علاقة بينهما"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يعمل `class-validator` و`class-transformer` معًا بشكل تآزري لتوفير تحقق كائني قوي.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب استيراده في أعلى ملف الدخول؟",
       "options": [
-        "`reflect-metadata`",
         "`zod`",
         "`superjson`",
-        "`express-zod-api`"
+        "`express-zod-api`",
+        "`reflect-metadata`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تأكد من استيراد `reflect-metadata` في أعلى ملف الدخول لديك (مثل `index.ts`):»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أيّ إصدارٍ من Gupta SQLBase اختُبرت السكربتات؟",
       "options": [
-        "11.7",
         "9.0",
         "12.1",
+        "11.7",
         "10.0"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«اختُبرت السكربتات التالية مع Gupta SQLBase 11.7.»"
     }

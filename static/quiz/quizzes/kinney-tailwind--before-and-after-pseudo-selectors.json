@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يضيف Tailwind افتراضيًا مع هذه الصيغ؟",
       "options": [
-        "`content: ''`",
         "`display: none`",
+        "`content: ''`",
         "`position: absolute`",
         "`z-index: 1`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يضيف Tailwind `content: ''` افتراضيًا عند استخدام هذه الصيغ.»"
     }

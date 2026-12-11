@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل `legacy-redirect`؟",
       "options": [
-        "تعيد توجيه `/old-path` إلى `/new-path` برمز 301",
         "تحذف المسار القديم",
+        "تعيد توجيه `/old-path` إلى `/new-path` برمز 301",
         "تعيد 404",
         "تعيد كتابة الترويسات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«**`legacy-redirect`**—دالة **viewer request (طلب مشاهد)** تعيد توجيه الطلبات إلى `/old-path` نحو `/new-path` برمز حالة 301.»"
     }

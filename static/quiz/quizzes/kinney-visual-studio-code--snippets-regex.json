@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "إلى أي شكل يُحوَّل `hello-world.ts`؟",
       "options": [
-        "`HELLO_WORLD`",
         "`helloworld`",
+        "`HELLO_WORLD`",
         "`HelloWorld`",
         "`hello_world`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«بتحويل `hello-world.ts` إلى `HELLO_WORLD»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما قصور المقتطف الحالي؟",
       "options": [
-        "يجعل اسم الملف بأحرف كبيرة دون التعامل مع الشرطات",
         "أنه لا يعمل",
         "أنه بطيء",
-        "أنه لا يدعم TypeScript"
+        "أنه لا يدعم TypeScript",
+        "يجعل اسم الملف بأحرف كبيرة دون التعامل مع الشرطات"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«هذا **snippet (المقتطف)** حاليًا يجعل اسم الملف كاملًا بأحرف كبيرة فقط دون التعامل مع الشرطات.»"
     }

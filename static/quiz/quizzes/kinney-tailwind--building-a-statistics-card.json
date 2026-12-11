@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بوصفها ماذا تُثبَّت الحاوية أولًا؟",
       "options": [
-        "سياق container query",
         "سياق grid",
         "سياق flex",
+        "سياق container query",
         "سياق طباعة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«لنثبّت حاويتنا بوصفها سياق **container query (استعلام حاوية)**، ونضيف تنسيقًا أساسيًا للـ card»"
     }

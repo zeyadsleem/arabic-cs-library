@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تُلزم قاعدة `react/jsx-key`؟",
       "options": [
-        "أن يكون للعناصر داخل المصفوفات والمكرِّرات خاصية `key` فريدة",
         "استخدام `displayName`",
         "منع الخصائص المكرّرة",
-        "منع المراجع النصّية"
+        "منع المراجع النصّية",
+        "أن يكون للعناصر داخل المصفوفات والمكرِّرات خاصية `key` فريدة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«**`react/jsx-key`: 2**: تُلزم بأن للعناصر داخل المصفوفات والمكرِّرات خاصية `key` فريدة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تحذّر قاعدة `react-hooks/exhaustive-deps`؟",
       "options": [
-        "عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo",
         "عند تكرار الخصائص",
         "عند استخدام `any`",
+        "عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo",
         "عند نقص الاختبارات"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«**`react-hooks/exhaustive-deps`: \"warn\"**: تحذّر عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo.»"
     }

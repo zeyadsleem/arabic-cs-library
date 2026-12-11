@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يُعدّل؟",
       "options": [
-        "`src/colors.mdx`",
         "`src/colors.ts`",
         "`src/theme.css`",
+        "`src/colors.mdx`",
         "`src/palette.mdx`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«أضف ما يلي إلى `src/colors.mdx`.»"
     }

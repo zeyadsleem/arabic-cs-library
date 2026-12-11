@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "أيّ الجامعات يذكر القسم أنّ Franklyn Turbak فيها الآن؟",
       "options": [
-        "Wellesley",
         "Oxford",
         "Cornell",
-        "Yale"
+        "Yale",
+        "Wellesley"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ونودّ أن نُخصّ بالشكر المساهمات التعليميّة البارزة لـFranklyn Turbak»، ويذكر القسم أنّه الآن في Wellesley."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "من يصفه القسم بأنّه كان قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme؟",
       "options": [
-        "Dan Friedman",
         "Guy Steele",
         "Chris Hanson",
+        "Dan Friedman",
         "Jim Miller"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«وكان Dan Friedman قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme»."
     }

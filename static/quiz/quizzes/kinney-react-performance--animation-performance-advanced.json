@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تساعدك هذه التقنيات المتقدّمة على إنشائه؟",
       "options": [
-        "رسوم متحركة عالية الأداء تتوسّع مع التطبيقات المعقّدة",
         "مكوّنات أقل",
         "اختبارات أسرع",
-        "حزم أصغر"
+        "حزم أصغر",
+        "رسوم متحركة عالية الأداء تتوسّع مع التطبيقات المعقّدة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ستساعدك هذه التقنيات المتقدّمة على إنشاء رسوم متحركة بالغة الرقي وعالية الأداء»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ واجهة تُستخدم لتفعيل الرسم عند ظهور العنصر؟",
       "options": [
-        "Intersection Observer",
         "ResizeObserver",
         "requestAnimationFrame",
+        "Intersection Observer",
         "MutationObserver"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«// Performance-conscious animation with Intersection Observer»"
     }

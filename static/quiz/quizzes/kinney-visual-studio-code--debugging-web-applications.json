@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نوع المُنقّح في الإعداد؟",
       "options": [
-        "`chrome`",
         "`node`",
+        "`chrome`",
         "`edge`",
         "`firefox`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«\"type\": \"chrome»"
     }

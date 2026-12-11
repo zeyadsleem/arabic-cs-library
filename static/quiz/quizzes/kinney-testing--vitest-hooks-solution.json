@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي خطّاف يُستخدم لإنشاء `Character` قبل كل اختبار؟",
       "options": [
-        "`beforeEach`",
         "`beforeAll`",
         "`afterEach`",
-        "`afterAll`"
+        "`afterAll`",
+        "`beforeEach`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«beforeEach»"
     },

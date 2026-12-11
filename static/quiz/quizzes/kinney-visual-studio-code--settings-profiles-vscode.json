@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أمر ينشئ ملف تعريف؟",
       "options": [
-        "Preferences: Create Settings Profile",
         "Settings: Open",
+        "Preferences: Create Settings Profile",
         "Dev Containers: Add",
         "Tasks: Run Task"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ونفّذ “Preferences: Create Settings Profile»"
     }

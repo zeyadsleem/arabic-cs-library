@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ معرّف HTTP API تفترضه الصفحة في الحل؟",
       "options": [
-        "`abc123def4`",
         "`123456789012`",
+        "`abc123def4`",
         "`E1A2B3C4D5E6F7`",
         "`d1234abcdef`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«بافتراض وجود HTTP API قائمة بمعرّف `abc123def4`»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ نوع يُخزَّن السر في Parameter Store؟",
       "options": [
-        "`SecureString`",
         "`String`",
         "`StringList`",
+        "`SecureString`",
         "`SecretBinary`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«باستخدام Parameter Store كـ`SecureString`»"
     }

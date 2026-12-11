@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ حقل في استجابة الاستدعاء يحتوي إخراج السجل مشفّرًا بـ base64؟",
       "options": [
-        "`LogResult`",
         "`Payload`",
         "`StatusCode`",
+        "`LogResult`",
         "`ExecutedVersion`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تتضمن الاستجابة حقل `LogResult` يحتوي إخراج سجل مشفّرًا بـ base64.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تفكّ ترميز السجل في استدعاء واحد؟",
       "options": [
-        "باستبدال `--output json` بـ `--query` ثم التمرير إلى `base64 --decode`",
         "بتشغيل `tail` على الملف",
+        "باستبدال `--output json` بـ `--query` ثم التمرير إلى `base64 --decode`",
         "بفتح وحدة تحكم AWS",
         "بإعادة نشر الدالة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«باستبدال `--output json` بـ `--query 'LogResult' --output text` — فهذا يوجّه سلسلة السجل مباشرة إلى `base64 --decode`»"
     }

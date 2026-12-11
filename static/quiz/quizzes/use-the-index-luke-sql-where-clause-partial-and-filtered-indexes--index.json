@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تتيح الفهارس الجزئية في PostgreSQL والمُرشَّحة في SQL Server؟",
       "options": [
-        "تحديد الصفوف التي تُفهرس لا الأعمدة وحدها",
         "تحديد الأعمدة وحدها",
+        "تحديد الصفوف التي تُفهرس لا الأعمدة وحدها",
         "تجاهل الفهارس",
         "تسريع الفرز فقط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ومع الفهارس **partial (الجزئية)** في PostgreSQL أو **filtered (المُرشَّحة)** في SQL Server، يمكنك أيضاً تحديد *الصفوف* التي تُفهرس.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "هل تدعم Db2 (LUW) الفهارس الجزئية؟",
       "options": [
-        "لا، لكن يمكن محاكاتها بميزة `EXCLUDE NULL KEYS`",
         "نعم بشكل كامل",
         "نعم باسم filtered indexes",
+        "لا، لكن يمكن محاكاتها بميزة `EXCLUDE NULL KEYS`",
         "لا، ولا يمكن محاكاتها"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ولا تدعم Db2 (LUW) الفهارس الجزئية، لكن يمكن [محاكاتها كما في قاعدة بيانات Oracle](https://use-the-index-luke.com/blog/2014-11/seven-surprising-findings-about-DB2#blog-db2intro-partialidx) عند استخدام ميزة `EXCLUDE NULL KEYS`.»"
     },

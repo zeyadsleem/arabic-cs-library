@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يتغيّر في الحاوية عند تحديد مربع الاختيار؟",
       "options": [
-        "خلفيتها تصبح `bg-green-50`",
         "حدودها تصبح رمادية",
+        "خلفيتها تصبح `bg-green-50`",
         "نصها يصبح أخضر",
         "تختفي"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«class=\"flex items-center gap-3 rounded-lg border border-slate-200 p-4 has-[input:checked]:bg-green-50»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي صنف يضبط لون الحدود عند التحديد؟",
       "options": [
-        "`has-[input:checked]:border-green-500`",
         "`has-[input:checked]:bg-green-50`",
         "`border-slate-200`",
+        "`has-[input:checked]:border-green-500`",
         "`border-green-100`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«has-[input:checked]:border-green-500»"
     }

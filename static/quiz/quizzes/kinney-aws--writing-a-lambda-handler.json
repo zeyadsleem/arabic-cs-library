@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نوع المعامل `event`؟",
       "options": [
-        "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API",
         "`S3Event`",
         "`SQSEvent`",
-        "`APIGatewayProxyEvent`"
+        "`APIGatewayProxyEvent`",
+        "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«المعامل `event` هو `APIGatewayProxyEventV2` — طلب HTTP من HTTP API في API Gateway.»"
     }

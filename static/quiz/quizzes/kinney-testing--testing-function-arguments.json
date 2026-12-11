@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "لماذا التحقق من الوسائط مهم؟",
       "options": [
-        "لأنه يضمن أن تمر شيفرتك بالبيانات الصحيحة",
         "لأنه يسرّع التنفيذ",
         "لأنه يقلّل الحزمة",
+        "لأنه يضمن أن تمر شيفرتك بالبيانات الصحيحة",
         "لأنه يضيف أنواعًا"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«من المهام الأساسية التحقق من أن الدوال تُستدعى بالوسائط الصحيحة. يضمن ذلك أن تمر شيفرتك البيان»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي ملف يُذكر؟",
       "options": [
-        "`examples/logjam/src/log.test.js`",
         "`examples/basic-math`",
+        "`examples/logjam/src/log.test.js`",
         "`examples/characters`",
         "`tests/smoke.spec.ts`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«إليك كيف تُنشئ جاسوسًا وتتحقق من الوسائط. لنلقِ نظرة على `examples/logjam/src/log.test.js`.»"
     }

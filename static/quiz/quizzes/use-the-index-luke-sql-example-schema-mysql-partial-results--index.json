@@ -9,13 +9,13 @@
       "difficulty": 3,
       "prompt": "ماذا لا يُظهره استعلام Top-N المفهرس في عمود Extras؟",
       "options": [
-        "عملية filesort",
         "مسح الفهرس فقط",
+        "عملية filesort",
         "مُسند ترشيح",
         "قراءة الجدول"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لا يُظهر استعلام Top-N المفهرس عملية» `filesort` في عمود Extras."
     }

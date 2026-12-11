@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما الشيفرة التي يحتويها هذا القسم؟",
       "options": [
-        "شيفرة `create` و`insert` لتشغيل أمثلة فصل عملية الربط",
         "شيفرة `explain` فقط",
         "إعدادات خادم MySQL",
+        "شيفرة `create` و`insert` لتشغيل أمثلة فصل عملية الربط",
         "أمثلة بلغة برمجة أخرى"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات MySQL.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يرجع `describe-table` للجدول الجاهز؟",
       "options": [
-        "`ACTIVE`",
         "`CREATING`",
+        "`ACTIVE`",
         "`UPDATING`",
         "`DELETED`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يُرجع `\"ACTIVE\"`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ سياسات يعرضها `list-attached-role-policies` بعد الإرفاق؟",
       "options": [
-        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة",
         "سياسة S3 فقط",
         "سياسة CloudFront",
-        "لا سياسات"
+        "لا سياسات",
+        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.»"
     }

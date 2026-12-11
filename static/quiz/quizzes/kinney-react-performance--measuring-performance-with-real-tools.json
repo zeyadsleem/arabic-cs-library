@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يكون تحسين الأداء بلا قياس؟",
       "options": [
-        "أمنيات مع خطوات إضافية",
         "تحسينًا مضمونًا",
         "أسرع دائمًا",
+        "أمنيات مع خطوات إضافية",
         "بلا قيمة على الإطلاق"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تحسين الأداء بلا **measurement (قياس)** ليس إلا أمنيات مع خطوات إضافية.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الأدوات التي تتيح تحديد موضع استهلاك الوقت؟",
       "options": [
-        "Profiler في React DevTools وتبويب Performance في Chrome ومخططات اللهب",
         "console.log فقط",
+        "Profiler في React DevTools وتبويب Performance في Chrome ومخططات اللهب",
         "Git blame",
         "Lighthouse وحده"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«فبين أداة **Profiler** في React DevTools وتبويب **Performance** في Chrome وأدوات **flamegraph (مخططات اللهب)** الحديثة، يمكنك تحديد الموضع الذي يستهلك فيه تطبيقك الوقت بدقة — والأهم من ذلك، الموضع الذي يهدره فيه.»"
     }

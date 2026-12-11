@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا لا يكتمل أي إعداد لـ TypeScript دونه؟",
       "options": [
-        "فحص ساكن سليم",
         "خادم سريع",
         "اختبارات شاملة",
-        "تنسيق الألوان"
+        "تنسيق الألوان",
+        "فحص ساكن سليم"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لا يكتمل أي إعداد لـ TypeScript دون فحص ساكن سليم.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حزم تُثبَّت في إعداد ESLint المذكور؟",
       "options": [
-        "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
         "prettier فقط",
+        "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
         "vite فقط",
         "react-dom فقط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«npm install -D eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin»"
     }

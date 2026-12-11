@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من مؤلّفو كتاب «Introduction to Algorithms» الصادر عام 1990 في هذه القائمة؟",
       "options": [
-        "توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست",
         "جون ألين",
+        "توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست",
         "آلان بورودين، وإيان مونرو",
         "أندرو دبليو. آبل"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست. 1990. «Introduction to Algorithms». كامبريدج، ماساتشوستس: MIT Press.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما عنوان مرجع ألونزو تشرتش الصادر عام 1941؟",
       "options": [
-        "The Calculi of Lambda-Conversion",
         "Anatomy of Lisp",
         "Negation as failure",
-        "Macros that work"
+        "Macros that work",
+        "The Calculi of Lambda-Conversion"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ألونزو تشرتش. 1941. «The Calculi of Lambda-Conversion». برينستون، نيو جيرسي: Princeton University Press.»"
     },

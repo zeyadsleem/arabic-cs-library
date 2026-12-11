@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي درسين يُحصَّلان هنا؟",
       "options": [
-        "قراءة التتبّع وفرز الاختبارات المتذبذبة",
         "التجهيزات والمحدِّدات",
         "CI والأداء",
-        "المراجعة والنشر"
+        "المراجعة والنشر",
+        "قراءة التتبّع وفرز الاختبارات المتذبذبة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«حان وقت تحصيل ما ادّخرته من الدرسين الأخيرين. [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) علّمك الألواح الأربعة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين المواصفات المعطوبة الثلاث؟",
       "options": [
-        "`tests/labs/broken-traces/`",
         "`tests/playground.spec.ts`",
         "`tests/smoke.spec.ts`",
+        "`tests/labs/broken-traces/`",
         "`tests/labs/fixtures/`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«المواصفات المعطوبة الثلاث تقيم في `tests/labs/broken-traces/`. وبادئ Shelf لا يتضمّن دالة المساعدة المولّدة للتتبّعات، وملف `playwright.config.ts` الجذري يتجاهل `tests/labs/**`»"
     }

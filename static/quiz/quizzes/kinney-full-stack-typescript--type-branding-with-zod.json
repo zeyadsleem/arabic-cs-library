@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الوسيط الثاني الاختياري لـ`.brand()`؟",
       "options": [
-        "`in` أو `out` أو `inout`",
         "`strict`",
         "`optional`",
-        "`readonly`"
+        "`readonly`",
+        "`in` أو `out` أو `inout`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«كما تقبل طريقة `.brand()` وسيطًا ثانيًا اختياريًا (`\"in\"` أو `\"out\"` أو `\"inout\"`) للتحكّم في موضع الوسم في النوع المستنتَج.»"
     }

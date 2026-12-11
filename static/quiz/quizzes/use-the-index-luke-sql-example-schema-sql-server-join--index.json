@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتطلب هذا القسم إضافةً إلى شيفرة `create` و`insert`؟",
       "options": [
-        "الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`",
         "إضافة `postgis`",
+        "الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`",
         "مستخدمًا بصلاحيات المدير",
         "لا شيء"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«وهو يتطلب الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`»"
     }

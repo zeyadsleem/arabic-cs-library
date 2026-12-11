@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يترجم Tailwind إلى أصناف موجزة؟",
       "options": [
-        "ميزات CSS الأصلية مثل `grid-template-columns`",
         "ملفات JavaScript",
+        "ميزات CSS الأصلية مثل `grid-template-columns`",
         "ملفات الأنواع",
         "الاختبارات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يتيح CSS Grid في Tailwind CSS بناء تخطيطات متجاوبة ومعقّدة داخل HTML. ويترجم Tailwind ميزات CSS الأصلية مثل `grid-template-columns` إلى أصناف موجزة.»"
     },

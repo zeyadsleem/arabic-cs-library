@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
       "options": [
-        "أنواع TypeScript المقابلة لمخططات OpenAPI",
         "ملف YAML",
         "عميل fetch",
+        "أنواع TypeScript المقابلة لمخططات OpenAPI",
         "اختبارات"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يولّد هذا الأمر ملف `src/types/api.d.ts` الذي يحتوي أنواع TypeScript المقابلة لمخططات OpenAPI لديك.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
       "options": [
-        "YAML أو JSON",
         "XML",
+        "YAML أو JSON",
         "CSV",
         "SQL"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يستخدم OpenAPI صيغة YAML أو JSON لوصف نقاط نهاية API وأجسام الطلبات والاستجابات وتفاصيل أخرى.»"
     }

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على أيّ شيء ينطبق `arn:aws:s3:::my-frontend-app-assets/*`؟",
       "options": [
-        "جميع objects داخل الحاوية",
         "الحاوية نفسها فقط",
         "سياسة الحساب",
+        "جميع objects داخل الحاوية",
         "توزيع CloudFront"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تنطبق على جميع objects داخل bucket.»"
     }

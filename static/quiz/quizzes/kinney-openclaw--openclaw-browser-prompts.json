@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم مستودعًا يطلب الطلب النموذجي؟",
       "options": [
-        "عشرة",
         "خمسة",
         "عشرون",
+        "عشرة",
         "ثلاثة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«Find the 10 most interesting repositories related to AI agents, developer tooling, or automation.»"
     }

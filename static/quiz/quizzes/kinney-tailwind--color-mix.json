@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نسبة اللون الأساسي في المثال؟",
       "options": [
-        "70%",
         "30%",
         "50%",
-        "100%"
+        "100%",
+        "70%"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«background: color-mix(in oklch, var(--color-primary) 70%»"
     }

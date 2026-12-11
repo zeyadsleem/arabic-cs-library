@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الشرط المسبق لاستخدام Storybook في Figma؟",
       "options": [
-        "أن يكون مشروعك منشورًا على Chromatic",
         "حساب Figma مدفوع",
         "ملف MDX",
+        "أن يكون مشروعك منشورًا على Chromatic",
         "ملحق ألوان"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ستحتاج إلى أن يكون مشروعك منشورًا على [Chromatic]»"
     },

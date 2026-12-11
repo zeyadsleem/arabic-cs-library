@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة `@tailwindcss/forms`؟",
       "options": [
-        "plugin يوفّر أنماطًا افتراضية للنماذج",
         "plugin للطباعة",
         "plugin للاختبار",
-        "plugin للألوان"
+        "plugin للألوان",
+        "plugin يوفّر أنماطًا افتراضية للنماذج"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«[`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج»"
     },

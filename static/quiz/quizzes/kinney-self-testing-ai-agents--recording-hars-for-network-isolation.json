@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أي واجهة يتحدّث Shelf للبحث عن الكتب؟",
       "options": [
-        "واجهة Open Library البرمجية",
         "Google Books",
         "GitHub API",
-        "Stripe"
+        "Stripe",
+        "واجهة Open Library البرمجية"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما مشكلة خط CI المذكورة؟",
       "options": [
-        "يشغّل اختبارًا يعتمد على واجهة Open Library الحقيقية",
         "لا يشغّل اختبارات",
         "يستخدم قاعدة بيانات خاطئة",
+        "يشغّل اختبارًا يعتمد على واجهة Open Library الحقيقية",
         "ينشر تلقائيًا"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«وها هي المشكلة. يشغّل خط CI اختبارًا يبحث عن «Station Eleven»»"
     }

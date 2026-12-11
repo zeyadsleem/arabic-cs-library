@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الملف المطلوب إنشاؤه؟",
       "options": [
-        "`LOOP_TRANSLATION.md` في جذر المستودع الهدف",
         "`CLAUDE.md`",
         "`playwright.config.ts`",
-        "`README.md`"
+        "`README.md`",
+        "`LOOP_TRANSLATION.md` في جذر المستودع الهدف"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أنشئ `LOOP_TRANSLATION.md` في جذر المستودع الهدف، أو في مجلد مؤقت إن كنت تفعل هذا كتمرين تخطيط.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أي دورة تُرافق هذه المواد؟",
       "options": [
-        "مقدمة إلى الاختبارات على Frontend Masters",
         "Tailwind 4",
         "Storybook",
-        "React && TypeScript"
+        "React && TypeScript",
+        "مقدمة إلى الاختبارات على Frontend Masters"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«المواد في هذه الدورة معدّة لتُرافق دورة [مقدمة إلى الاختبارات]»"
     },

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي قيمة لـ grid-template-columns تُعدّ مفتاحًا للتخطيطات المتداخلة المحاذاة؟",
       "options": [
-        "subgrid",
         "grid",
+        "subgrid",
         "inherit",
         "auto"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تُعدّ قيمة `subgrid` الخاصة بـ `grid-template-columns` مفتاحًا للتخطيطات المتداخلة المحاذاة.»"
     }

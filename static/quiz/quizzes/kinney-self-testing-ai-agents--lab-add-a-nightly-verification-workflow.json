@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يوجد هيكل YAML الكامل؟",
       "options": [
-        "في درس حلقات التحقق الليلي",
         "في هذا المختبر فقط",
+        "في درس حلقات التحقق الليلي",
         "في توثيق GitHub",
         "في ملف الإعداد"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يعرض قسم **الحد الأدنى لسير العمل الليلي** في درس [حلقات التحقق الليلي](https://stevekinney.com/courses/self-testing-ai-agents/nightly-verification-loops) هيكل YAML الكامل»"
     }
