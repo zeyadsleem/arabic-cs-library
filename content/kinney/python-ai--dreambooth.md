@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/python-ai/dreambooth"
 
 > **أهم الاستنتاجات**
 >
-> - جهّز من 3 إلى 10 **diverse images (صور متنوّعة)** للـ **instance (الموضوع)** و**unique identifier token (رمز معرّف فريدًا)**
+> - جهّز من 3 إلى 10 **diverse images (صور متنوّعة)** للـ **instance (نسخة)** و**unique identifier token (رمز معرّف فريدًا)**
 > - استخدم **prior preservation (الحفاظ على المقدّمات)** بـ**class images (صور الصف)** للحد من **overfitting (الإفراط في التخصيص)**
 > - ابدأ بـ**learning rates (معدّلات تعلّم)** وعدد خطوات متحفّظ، وراقب **periodic samples (عيّنات دورية)**
 > - فضّل **LoRA** لـ**lightweight composable adapters (مُوصِّلات خفيفة قابلة للتركيب)**؛ أمّا **full fine-tuning (الضبط الدقيق الكامل)** فيثقل

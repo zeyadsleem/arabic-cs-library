@@ -22915,6 +22915,11 @@
         "firstPage": "react-performance--react-server-components-rsc"
       },
       {
+        "en": "client-side router",
+        "ar": "موجّه جهة العميل",
+        "firstPage": "tanstack-router--index"
+      },
+      {
         "en": "Clock skew",
         "ar": "انحراف الساعة",
         "firstPage": "aws--s3-sdk-examples"
@@ -25016,7 +25021,7 @@
       },
       {
         "en": "instance",
-        "ar": "الموضوع",
+        "ar": "النسخة",
         "firstPage": "python-ai--dreambooth"
       },
       {
@@ -28816,6 +28821,11 @@
         "ar": "أدوات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
+      },
+      {
+        "en": "utility classes",
+        "ar": "أصناف الأدوات",
+        "firstPage": "tailwind--utilities"
       },
       {
         "en": "utility type",
