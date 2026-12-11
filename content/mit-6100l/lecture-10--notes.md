@@ -307,7 +307,7 @@ L.reverse()  # mutates L to be [9,6,5,3,0] and returns None
 | --- | --- | --- |
 | `L` | `[9,6,0,3]` | `[9,6,0,3,5]` |
 
-## Slide 20: **mutability: executing `sort` ** (الشريحة 20: قابلية التغيير — تنفيذ `sort()`)
+## Slide 20: **mutability: executing `sort`** (الشريحة 20: قابلية التغيير — تنفيذ `sort()`)
 
 نفس الشيفرة، وبعد تنفيذ `b = L.sort()`:
 
@@ -315,7 +315,7 @@ L.reverse()  # mutates L to be [9,6,5,3,0] and returns None
 | --- | --- |
 | `L` | `[0,3,5,6,9]` |
 
-## Slide 21: **mutability: executing `L.reverse` ** (الشريحة 21: قابلية التغيير — تنفيذ `L.reverse()`)
+## Slide 21: **mutability: executing `L.reverse`** (الشريحة 21: قابلية التغيير — تنفيذ `L.reverse()`)
 
 نفس الشيفرة. اسم جديد في النطاق العام قيمته `None`، و`L` ما زالت `[0,3,5,6,9]` قبل تنفيذ `reverse`:
 
@@ -324,7 +324,7 @@ L.reverse()  # mutates L to be [9,6,5,3,0] and returns None
 | `b` | `None` |
 | `L` | `[0,3,5,6,9]` |
 
-## Slide 22: **mutability: executing `a = sorted` ** (الشريحة 22: قابلية التغيير — تنفيذ `a = sorted(L)`)
+## Slide 22: **mutability: executing `a = sorted`** (الشريحة 22: قابلية التغيير — تنفيذ `a = sorted(L)`)
 
 نفس الشيفرة. ظهر اسم جديد `a` في النطاق العام، و`L` صارت `[9,6,5,3,0]` بعد `reverse`:
 
