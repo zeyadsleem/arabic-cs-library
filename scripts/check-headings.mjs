@@ -334,6 +334,34 @@ function levelSplit(violations) {
   return split;
 }
 
+// The library's own furniture. Every course has these sections, they carry the
+// same English in every book, and the mapping was never written down, so a course
+// translated ninety-nine headings and left المراجع bare and nothing said so. They
+// are a class rather than a list of exceptions: the Arabic is fixed, the English
+// is fixed, and a page needs no vocabulary of its own to get one.
+const STRUCTURAL_HEADINGS = new Map([
+  ['مقدمة', 'Introduction'],
+  ['مناقشة', 'Discussion'],
+  ['الخلاصة', 'Conclusion'],
+  ['المراجع', 'References'],
+  ['قراءات إضافية', 'Further Reading'],
+  ['شكر وتقدير', 'Acknowledgments'],
+  ['ملاحظات', 'Notes'],
+  ['الأسئلة الشائعة', 'FAQ'],
+  ['تمارين', 'Exercises'],
+]);
+
+function structuralName(text) {
+  // A structural heading may carry a numbering prefix or trailing punctuation and
+  // is still the same heading: "## المراجع", "## 3. المراجع", "### المراجع."
+  const bare = text
+    .replace(/^[#\s]+/, '')
+    .replace(/^[\u0660-\u0669\d]+(?:\.[\u0660-\u0669\d]+)*[.)]?\s*/, '')
+    .replace(/[.:\u060C\u061B]+$/, '')
+    .trim();
+  return STRUCTURAL_HEADINGS.get(bare) || null;
+}
+
 function checkCourse(course) {
   const dir = path.join(contentRoot, course);
   const files = walk(dir).sort();
@@ -361,8 +389,12 @@ function checkCourse(course) {
     for (const heading of found) {
       const first = firstScript(heading.text);
       if (first !== 'ar') continue;
+      // A structural heading is the library's furniture, not a concept: it has a
+      // fixed English in every course, so a bare one is a seam rather than a
+      // missing translation, and it is counted as its own class.
+      const structural = structuralName(heading.text);
       violations.push({
-        kind: 'no-latin',
+        kind: structural ? 'structural' : 'no-latin',
         level: heading.level,
         file: `content/${course}/${rel}`,
         line: heading.line,
@@ -537,6 +569,7 @@ if (json) {
           violations: r.violations.length,
           noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
           noLatinTitles: r.violations.filter((v) => v.kind === 'no-latin-title').length,
+          structural: r.violations.filter((v) => v.kind === 'structural').length,
           h1: r.levels.h1,
           deeper: r.levels.deeper,
           lostMarker: r.violations.filter((v) => v.kind === 'lost-marker').length,
@@ -556,6 +589,7 @@ if (json) {
     const noLatinTitles = result.violations.filter((v) => v.kind === 'no-latin-title').length;
     const lost = result.violations.filter((v) => v.kind === 'lost-marker').length;
     const clipped = result.violations.filter((v) => v.kind === 'clipped-arabic').length;
+    const structural = result.violations.filter((v) => v.kind === 'structural').length;
     const flag = result.violations.length ? 'FAIL' : 'ok  ';
     console.log(
       `${flag} ${result.course.padEnd(28)} ${String(result.files).padStart(4)} pages ${String(
@@ -564,7 +598,7 @@ if (json) {
         noLatin,
       ).padStart(4)}  no-latin-title ${String(noLatinTitles).padStart(3)}  lost-marker ${String(
         lost,
-      ).padStart(3)}  clipped-arabic ${String(clipped).padStart(4)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
+      ).padStart(3)}  clipped-arabic ${String(clipped).padStart(4)}  structural ${String(structural).padStart(3)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
         result.levels.deeper,
       ).padStart(4)}  warnings ${String(result.warnings.length).padStart(3)}`,
     );
