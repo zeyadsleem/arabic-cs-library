@@ -2490,6 +2490,10 @@
     "/book/frontend-architecture/designing/index/": "quizzes/frontend-architecture-designing--index.json",
     "/book/algorithms-unplugged/ch14_one_way_functions/index/": "quizzes/algorithms-unplugged-ch14_one_way_functions--index.json",
     "/book/algorithms-unplugged/ch15_one_time_pad/index/": "quizzes/algorithms-unplugged-ch15_one_time_pad--index.json",
-    "/book/algorithms-unplugged/ch16_public_key_cryptography/index/": "quizzes/algorithms-unplugged-ch16_public_key_cryptography--index.json"
+    "/book/algorithms-unplugged/ch16_public_key_cryptography/index/": "quizzes/algorithms-unplugged-ch16_public_key_cryptography--index.json",
+    "/book/algorithms-unplugged/ch17_share_a_secret/index/": "quizzes/algorithms-unplugged-ch17_share_a_secret--index.json",
+    "/book/algorithms-unplugged/ch18_poker_by_email/index/": "quizzes/algorithms-unplugged-ch18_poker_by_email--index.json",
+    "/book/algorithms-unplugged/ch19_fingerprinting/index/": "quizzes/algorithms-unplugged-ch19_fingerprinting--index.json",
+    "/book/algorithms-unplugged/part2/index/": "quizzes/algorithms-unplugged-part2--index.json"
   }
 }
