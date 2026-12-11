@@ -405,6 +405,26 @@ it cleared a collision.
 
 **operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
 
+## Cross-course spelling is not a collision
+
+The collision gate separates three things, and only the first is a defect:
+
+- **Same page.** One Arabic name for two English terms a reader meets together.
+  That fails the run.
+- **Same book, different pages.** One translation being inconsistent with
+  itself. Worth a pass; nobody meets both at once.
+- **Different books.** The same Arabic word used for different English terms in
+  two translations that never share a page. That is spelling, not a collision.
+  The gate reports it and counts it (165 names on main, against 19 that collide
+  on a page and 138 that disagree inside one book) and no one should act on it
+  alone: standardizing a word across the library is a separate job nobody has
+  scoped, and a course that is internally consistent is not improved by being
+  bent toward another book's habit.
+
+The examples are what tell the three apart, which is why every row carries the
+file and line of each term. A count said twenty-one problems; the examples said
+about four.
+
 ## What the tools cannot see
 
 Four failure shapes have reached main while both checkers were green. Each is
