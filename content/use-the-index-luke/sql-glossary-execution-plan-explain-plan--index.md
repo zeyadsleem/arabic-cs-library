@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/execution-plan-explain-plan
 ---
 
-**execution plan (خطة التنفيذ)** أو **explain plan (خطة الشرح)** تمثيل قابل للتنفيذ لجملة SQL. يولّدها [المُحسِّن](/book/use-the-index-luke/sql-glossary-query-optimizer-query-planner/index) وتحدد تسلسل عمليات قاعدة البيانات اللازمة لتنفيذ العبارة.
+**execution plan (خطة التنفيذ)** أو **explain plan (خطة الشرح)** تمثيل قابل للتنفيذ لجملة SQL. يولّدها [المُحسِّن](/book/use-the-index-luke/sql-glossary-query-optimizer-query-planner/index) وتحدد تسلسل عمليات قاعدة البيانات اللازمة لتنفيذ الجملة.
 
 #### Links (روابط)
 

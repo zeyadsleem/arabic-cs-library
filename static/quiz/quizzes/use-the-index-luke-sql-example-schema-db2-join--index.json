@@ -7,7 +7,7 @@
       "id": "db2-join-scripts",
       "type": "multiple-choice",
       "difficulty": 1,
-      "prompt": "ما العبارتان اللتان يحتويهما هذا القسم لتشغيل أمثلة فصل عملية الربط؟",
+      "prompt": "ما الجملتان اللتان يحتويهما هذا القسم لتشغيل أمثلة فصل عملية الربط؟",
       "options": [
         "`select` و`update`",
         "`create` و`insert`",

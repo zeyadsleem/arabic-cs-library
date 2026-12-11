@@ -1,5 +1,5 @@
 ---
-title: "Oracle Example Scripts for “The Where Clause” (سكربتات أمثلة Oracle لـ«جملة WHERE»)"
+title: "Oracle Example Scripts for “The Where Clause” (سكربتات أمثلة Oracle لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/where-clause
 ---
@@ -219,7 +219,7 @@ END;
 
 ### Slow Indexes, Part II (الفهارس البطيئة، الجزء الثاني)
 
-تحذف العبارة التالية بعض الإحصاءات ليعمل مثالي.
+تحذف الجملة التالية بعض الإحصاءات ليعمل مثالي.
 
 ```
 BEGIN
@@ -237,7 +237,7 @@ BEGIN
 END
 ```
 
-والعبارة الأخيرة لإنشاء الفهرس على العمود `LAST_NAME` وتحليله:
+والجملة الأخيرة لإنشاء الفهرس على العمود `LAST_NAME` وتحليله:
 
 ```sql
 CREATE INDEX emp_name ON employees (last_name)
@@ -275,7 +275,7 @@ DROP INDEX emp_name;;
 
 - أخرق أفضل ممارساتي عمداً بعدم إعادة تحليل الجدول وجميع الفهارس؛ إذ يُحلَّل الفهرس الجديد فقط (تلقائياً منذ 10g).
 
-وستجمع العبارة التالية تلقائياً، بدءاً من الإصدار 11g، الإحصاءات الموسّعة للفهرس القائم على الدوال.
+وستجمع الجملة التالية تلقائياً، بدءاً من الإصدار 11g، الإحصاءات الموسّعة للفهرس القائم على الدوال.
 
 ```javascript
 BEGIN

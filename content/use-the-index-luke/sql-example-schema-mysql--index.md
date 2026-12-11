@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/mysql
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-mysql-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-mysql-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-mysql-join/index)*
 3. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-mysql-clustering-data/index)*
 4. *[الفرز والتجميع](/book/use-the-index-luke/sql-example-schema-mysql-sorting-grouping/index)*

@@ -6,7 +6,7 @@ source: https://use-the-index-luke.com/sql/clustering/index-filter-predicates
 
 كثيراً ما تشير [**index filter predicates (مُسندات ترشيح الفهرس)**](/book/use-the-index-luke/sql-glossary-index-filter-predicates/index) إلى استخدام غير سليم للفهرس سببه ترتيب خاطئ للأعمدة في فهرس مُدمج. ومع ذلك، يمكن استخدام مُسندات ترشيح الفهرس لسبب وجيه أيضاً، لا لتحسين أداء مسح النطاق بل لتجميع البيانات التي يُوصَل إليها تتابعياً معاً.
 
-جمل شرط `Where` التي لا تصلح لتكون مُسند وصول مرشّح جيد لهذه التقنية:
+بنود شرط `Where` التي لا تصلح لتكون مُسند وصول مرشّح جيد لهذه التقنية:
 
 ```sql
 SELECT first_name, last_name, subsidiary_id, phone_number

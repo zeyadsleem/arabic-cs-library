@@ -1,5 +1,5 @@
 ---
-title: "SQLBase Example Scripts for “The Where Clause” (سكربتات أمثلة SQLBase لـ«جملة WHERE»)"
+title: "SQLBase Example Scripts for “The Where Clause” (سكربتات أمثلة SQLBase لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlbase/where-clause
 ---

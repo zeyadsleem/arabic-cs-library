@@ -1,13 +1,13 @@
 {
   "id": "use-the-index-luke/sql-where-clause/index",
-  "title": "The Where Clause (عبارة where)",
+  "title": "The Where Clause (بند where)",
   "version": 1,
   "questions": [
     {
       "id": "wc-what",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ماذا تحدّد عبارة `where` في SQL؟",
+      "prompt": "ماذا تحدّد بند `where` في SQL؟",
       "options": [
         "ترتيب النتائج",
         "أعمدة الإخراج",
@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«تحدّد عبارة `where` **search condition (شرط البحث)** في عبارة SQL، وبذلك تقع في المجال الوظيفي الأساسي للفهرس: العثور على البيانات بسرعة.»"
+      "explanation": "«يحدّد بند `where` **search condition (شرط البحث)** في جملة SQL، وبذلك يقع في المجال الوظيفي الأساسي للفهرس: العثور على البيانات بسرعة.»"
     },
     {
       "id": "wc-chapter-last",

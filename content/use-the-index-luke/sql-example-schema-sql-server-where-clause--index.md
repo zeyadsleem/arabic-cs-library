@@ -1,5 +1,5 @@
 ---
-title: "SQL Server Scripts for “The Where Clause” (سكربتات SQL Server لـ«جملة WHERE»)"
+title: "SQL Server Scripts for “The Where Clause” (سكربتات SQL Server لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/where-clause
 ---

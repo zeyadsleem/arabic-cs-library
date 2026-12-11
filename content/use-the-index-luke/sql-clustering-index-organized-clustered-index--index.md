@@ -104,7 +104,7 @@ MySQL
 
 Oracle
 
-تستخدم قاعدة بيانات Oracle جداول الكومة افتراضياً. ويمكن إنشاء جداول منظَّمة بالفهرس باستخدام جملة `ORGANIZATION INDEX`:
+تستخدم قاعدة بيانات Oracle جداول الكومة افتراضياً. ويمكن إنشاء جداول منظَّمة بالفهرس باستخدام بند `ORGANIZATION INDEX`:
 
 ```sql
 CREATE TABLE (
@@ -119,13 +119,13 @@ PostgreSQL
 
 يستخدم PostgreSQL جداول الكومة فقط.
 
-غير أنه يمكنك استخدام [جملة `CLUSTER` لمواءمة محتويات جدول الكومة مع فهرس](https://www.postgresql.org/docs/current/sql-cluster.html).
+غير أنه يمكنك استخدام [بند `CLUSTER` لمواءمة محتويات جدول الكومة مع فهرس](https://www.postgresql.org/docs/current/sql-cluster.html).
 
 SQL Server
 
 تستخدم SQL Server افتراضياً فهارس عنقودية (جداول منظَّمة بالفهرس) مستخدمةً المفتاح الأساسي مفتاحاً للعنقدة. ومع ذلك يمكنك استخدام أعمدة اعتباطية لمفتاح العنقدة — [حتى أعمدة غير فريدة](https://learn.microsoft.com/en-us/previous-versions/sql/sql-server-2008-r2/ms177484(v=sql.105)).
 
-ولإنشاء جدول كومة يجب استخدام جملة `NONCLUSTERED` في تعريف المفتاح الأساسي:
+ولإنشاء جدول كومة يجب استخدام بند `NONCLUSTERED` في تعريف المفتاح الأساسي:
 
 ```sql
 CREATE TABLE (

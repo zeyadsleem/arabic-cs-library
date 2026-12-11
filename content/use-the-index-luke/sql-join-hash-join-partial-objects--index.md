@@ -22,7 +22,7 @@ SELECT *
  WHERE s.sale_date > trunc(sysdate) - INTERVAL '6' MONTH
 ```
 
-مرشّح `SALE_DATE` هو جملة `where` المستقلة الوحيدة — أي إنه يشير إلى جدول واحد فقط ولا ينتمي إلى **join predicates (مُسندات الربط)**.
+مرشّح `SALE_DATE` هو بند `where` المستقل الوحيد — أي إنه يشير إلى جدول واحد فقط ولا ينتمي إلى **join predicates (مُسندات الربط)**.
 
 Db2 (LUW)
 
@@ -182,7 +182,7 @@ private String junk;
 
 ويطبّق Hibernate 3.6 الجلب الكسول للخصائص عبر [تجهيز شيفرة البايت في زمن الترجمة](https://docs.hibernate.org/orm/6.2/userguide/html_single/#BytecodeEnhancement-lazy-loading). ويضيف التجهيز شيفرة إضافية إلى الأصناف المترجمة لا تجلب خصائص `LAZY` إلا عند الوصول إليها. والنهج شفاف تماماً للتطبيق لكنه يفتح الباب لبُعد جديد من [مشكلات N+1](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index): استعلام `select` واحد لكل سجل *وخاصية*. وهذا خطير بوجه خاص لأن JPA لا يقدم تحكماً في زمن التشغيل للجلب الحريص عند الحاجة.
 
-وتحل لغة الاستعلام الأصلية لـHibernate، أي HQL، المشكلة بجملة `FETCH ALL PROPERTIES` (انظر [`FewerColumnsInstrumentedHibernate.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
+وتحل لغة الاستعلام الأصلية لـHibernate، أي HQL، المشكلة ببند `FETCH ALL PROPERTIES` (انظر [`FewerColumnsInstrumentedHibernate.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
 
 ```sql
 select s from Sales s FETCH ALL PROPERTIES
@@ -190,7 +190,7 @@ select s from Sales s FETCH ALL PROPERTIES
  where s.saleDate >:dt
 ```
 
-تُجبر جملة `FETCH ALL PROPERTIES` Hibernate على جلب الكيان جلباً حريصاً — حتى عند استخدام شيفرة مجهَّزة وتعليمة `LAZY`.
+يُجبر بند `FETCH ALL PROPERTIES` Hibernate على جلب الكيان جلباً حريصاً — حتى عند استخدام شيفرة مجهَّزة وتعليمة `LAZY`.
 
 وثمة خيار آخر لتحميل أعمدة مختارة فقط وهو استخدام **DTOs (كائنات نقل البيانات)** بدلاً من الكيانات. وتعمل هذه الطريقة بالطريقة نفسها في HQL وJPQL؛ أي تهيئ كائناً في الاستعلام (عينة [`FewerColumnsJPA.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
 

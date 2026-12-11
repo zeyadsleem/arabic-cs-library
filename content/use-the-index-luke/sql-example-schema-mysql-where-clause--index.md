@@ -1,5 +1,5 @@
 ---
-title: "MySQL Example Scripts for “The Where Clause” (سكربتات أمثلة MySQL لـ«جملة WHERE»)"
+title: "MySQL Example Scripts for “The Where Clause” (سكربتات أمثلة MySQL لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/where-clause
 ---

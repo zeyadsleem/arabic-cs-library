@@ -50,7 +50,7 @@ Sort / Sort Key ترتّب المجموعة على الأعمدة المذكور
 
 GroupAggregate
 
-تجمّع مجموعة مرتَّبة مسبقاً وفق جملة `group by`. ولا تخزّن هذه العملية كميات كبيرة من البيانات مؤقتاً (متدفقة). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
+تجمّع مجموعة مرتَّبة مسبقاً وفق بند `group by`. ولا تخزّن هذه العملية كميات كبيرة من البيانات مؤقتاً (متدفقة). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
 HashAggregate
 

@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/oracle
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-oracle-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-oracle-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-oracle-join/index)*
 4. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-oracle-clustering-data/index)*

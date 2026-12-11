@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/clustering-data
 ---
 
-يحتوي هذا القسم على شيفرة `create` و`insert` وT-SQL لتشغيل أمثلة [الفصل 5*تجميع البيانات: القوة الثانية للفهرسة*](/book/use-the-index-luke/sql-clustering/index) في قاعدة بيانات SQL Server. وهو يتطلب الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT` من [أمثلة جملة where](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index).
+يحتوي هذا القسم على شيفرة `create` و`insert` وT-SQL لتشغيل أمثلة [الفصل 5*تجميع البيانات: القوة الثانية للفهرسة*](/book/use-the-index-luke/sql-clustering/index) في قاعدة بيانات SQL Server. وهو يتطلب الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT` من [أمثلة بند where](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index).
 
 ## Index-Organized Table (Clustered Index) (الجدول المنظَّم بالفهرس (الفهرس العنقودي))
 
