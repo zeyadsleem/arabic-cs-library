@@ -1708,6 +1708,13 @@
       "firstSection": "lecture 03 · transcript"
     },
     {
+      "en": "code blocks",
+      "ar": "كتل الشيفرة",
+      "firstPage": "lecture-03--notes",
+      "firstSection": "",
+      "note": "the course writes الشيفرة everywhere else; no row"
+    },
+    {
       "en": "code editor",
       "ar": "محرر الشيفرة",
       "firstPage": "lecture-01--notes",
