@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/itk.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)ITK
-
-# The Architecture of Open Source Applications (Volume 2) ITK (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) ITK)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) ITK</p>
 
 Luis Ibáñez وBrad King
 

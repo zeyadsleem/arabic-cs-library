@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/zeromq.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)ZeroMQ
-
-# The Architecture of Open Source Applications (Volume 2) ZeroMQ (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) ZeroMQ)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) ZeroMQ</p>
 
 Martin Süstrik
 

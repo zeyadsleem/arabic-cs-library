@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/openmpi.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI
-
-# The Architecture of Open Source Applications (Volume 2) Open MPI (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Open MPI</p>
 
 Jeffrey M. Squyres
 

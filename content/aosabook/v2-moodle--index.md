@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/moodle.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)Moodle
-
-# The Architecture of Open Source Applications (Volume 2) Moodle (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Moodle)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Moodle</p>
 
 Tim Hunt
 
