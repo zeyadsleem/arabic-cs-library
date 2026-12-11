@@ -21507,6 +21507,100 @@
       }
     ]
   },
+  "sql-mystery": {
+    "course": "sql-mystery",
+    "source": "SQL Murder Mystery by NUKnightLab",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregate function",
+        "ar": "دالة تجميع",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)",
+        "note": "دالة تجميعية retired"
+      },
+      {
+        "en": "clause",
+        "ar": "جملة",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
+      },
+      {
+        "en": "column",
+        "ar": "عمود",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "data type",
+        "ar": "نوع بيانات",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)"
+      },
+      {
+        "en": "join",
+        "ar": "ربط",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "null",
+        "ar": "لا شيء",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)",
+        "note": "the keyword stays NULL in code"
+      },
+      {
+        "en": "primary key",
+        "ar": "مفتاح أساسي",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What is an ERD? (ما هو ERD؟)"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
+      },
+      {
+        "en": "row",
+        "ar": "صف",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "schema",
+        "ar": "مخطط",
+        "firstPage": "index--index",
+        "firstSection": "The rest is up to you! (والباقي متروك لك!)"
+      },
+      {
+        "en": "sort",
+        "ar": "ترتيب",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)"
+      },
+      {
+        "en": "statement",
+        "ar": "جملة",
+        "firstPage": "index--index",
+        "firstSection": "Exploring the Database Structure (استكشاف بنية قاعدة البيانات)",
+        "note": "أمر and أوامر retired for the SQL statement"
+      },
+      {
+        "en": "table",
+        "ar": "جدول",
+        "firstPage": "index--index",
+        "firstSection": "Exploring the Database Structure (استكشاف بنية قاعدة البيانات)"
+      }
+    ]
+  },
   "use-the-index-luke": {
     "course": "use-the-index-luke",
     "source": "Use The Index, Luke! by Markus Winand",
