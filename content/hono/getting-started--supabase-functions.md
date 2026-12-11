@@ -46,7 +46,7 @@ supabase functions new hello-world
 
 ## 2. مرحبًا بالعالم
 
-حرِّر `hello-world` الدالة عن طريق تعديل الملف `supabase/functions/hello-world/index.ts`:
+حرِّر `hello-world` عن طريق تعديل الملف `supabase/functions/hello-world/index.ts`:
 
 ```ts
 import { Hono } from 'jsr:@hono/hono'

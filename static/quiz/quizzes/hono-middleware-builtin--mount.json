@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«يُستدعى التطبيق المُثبَّت (mounted) كـ handler(request, c.env, c.executionCtx)، نفس وسائط Cloudflare Workers fetch المعالج»، ويُغيَّر ذلك بـ optionHandler."
+      "explanation": "«يُستدعى التطبيق المُثبَّت (mounted) كـ handler(request, c.env, c.executionCtx)، نفس وسائط معالج fetch في Cloudflare Workers»، ويُغيَّر ذلك بـ optionHandler."
     },
     {
       "id": "replace-request-false",

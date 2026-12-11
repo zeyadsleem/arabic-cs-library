@@ -55,7 +55,7 @@ app.get('/', (c) => c.text('Hello Hono!'))
 
 ### مثال
 
-إعداد مخصص لـ `PrintFunc` الدالة إلى برمجية Logger الوسيطة:
+إعداد مخصص للدالة `PrintFunc` في برمجية Logger الوسيطة:
 
 ```ts
 export const customLogger = (message: string, ...rest: string[]) => {

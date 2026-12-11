@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«يُعيد وسيط الطريقة غير المسموح بها (Method Not Allowed) 405 Method Not Allowed استجابة بـ Allow الترويسة»، والترويسة تسرد GET وHEAD وPOST في المثال."
+      "explanation": "«يُعيد وسيط الطريقة غير المسموح بها (Method Not Allowed) استجابة 405 Method Not Allowed مع ترويسة Allow»، والترويسة تسرد GET وHEAD وPOST في المثال."
     },
     {
       "id": "without-it",

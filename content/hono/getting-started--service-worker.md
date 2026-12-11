@@ -8,7 +8,7 @@ source: https://hono.dev/docs/getting-started/service-worker
 lang: ar
 ---
 
-[`Service Worker`](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) هو برنامج نصي يعمل في خلفية المتصفح للتعامل مع مهام مثل التخزين المؤقت والإشعارات الفورية (push notifications). باستخدام محول Service Worker، يمكنك تشغيل تطبيقات مبنية بـ Hono كـ [FetchEvent](https://developer.mozilla.org/en-US/docs/Web/API/FetchEvent) المعالج داخل المتصفح.
+[`Service Worker`](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) هو برنامج نصي يعمل في خلفية المتصفح للتعامل مع مهام مثل التخزين المؤقت والإشعارات الفورية (push notifications). باستخدام محول Service Worker، يمكنك تشغيل تطبيقات مبنية بـ Hono كمعالج [FetchEvent](https://developer.mozilla.org/en-US/docs/Web/API/FetchEvent) داخل المتصفح.
 
 توضّح هذه الصفحة مثالاً على إنشاء مشروع باستخدام [Vite](https://vitejs.dev/).
 
@@ -116,7 +116,7 @@ function start() {
 start()
 ```
 
-في `sw.ts`، أنشئ تطبيقاً باستخدام Hono وسجِّله في `fetch` الحدث باستخدام محوّل Service Worker `handle` دالة. وهذا يسمح لتطبيق Hono باعتراض الوصول إلى `/sw`.
+في `sw.ts`، أنشئ تطبيقاً باستخدام Hono وسجِّله في الحدث `fetch` باستخدام دالة `handle` الخاصة بمحوّل Service Worker. وهذا يسمح لتطبيق Hono باعتراض الوصول إلى `/sw`.
 
 ```ts
 // To support types

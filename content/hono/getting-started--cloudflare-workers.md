@@ -241,7 +241,7 @@ app.put('/upload/:key', async (c, next) => {
 
 ### توليد أنواع الارتباطات (Bindings) تلقائيًا
 
-بدلًا من تعريف أنواع الروابط (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
+بدلًا من تعريف أنواع الروابط (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` ثم استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
 
 ```sh
 wrangler types --env-interface CloudflareBindings
@@ -341,7 +341,7 @@ API_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 
 ثم نستخدم `c.env.*` للحصول على متغيّرات البيئة في شفرتنا.
 
-بشكل افتراضي، `process.env` غير متاح في Cloudflare Workers، لذا يُنصح بالحصول على متغيرات البيئة من `c.env`. إذا أردت استخدامه، فيجب عليك تمكين [`nodejs_compat_populate_process_env`](https://developers.cloudflare.com/workers/configuration/compatibility-flags/#enable-auto-populating-processenv) العلم. يمكنك أيضًا استيراد `env` من `cloudflare:workers`. لمزيد من التفاصيل، يُرجى الاطلاع على [كيفية الوصول إلى `env` في وثائق Cloudflare](https://developers.cloudflare.com/workers/runtime-apis/bindings/#how-to-access-env)
+بشكل افتراضي، `process.env` غير متاح في Cloudflare Workers، لذا يُنصح بالحصول على متغيرات البيئة من `c.env`إذا أردت استخدامه، فيجب عليك تمكين العلم [`nodejs_compat_populate_process_env`](https://developers.cloudflare.com/workers/configuration/compatibility-flags/#enable-auto-populating-processenv) ثم يمكنك أيضًا استيراد `env` من `cloudflare:workers`. لمزيد من التفاصيل، يُرجى الاطلاع على [كيفية الوصول إلى `env` في وثائق Cloudflare](https://developers.cloudflare.com/workers/runtime-apis/bindings/#how-to-access-env)
 
 ```ts
 type Bindings = {

@@ -37,7 +37,7 @@ app.all('/itty-router/*', mount(ittyRouter.handle))
 
 افتراضيًا، يستقبل التطبيق المُثبَّت `Request` مع إزالة بادئة المسار المطابقة (path prefix) من عنوان URL الخاص به. الطلب إلى `/itty-router/hello` يصل إلى itty-router كـ `/hello`.
 
-يُستدعى التطبيق المُثبَّت (mounted) كـ `handler(request, c.env, c.executionCtx)`، نفس وسائط Cloudflare Workers `fetch` المعالج. استخدم `optionHandler` لتمرير وسائط مختلفة.
+يُستدعى التطبيق المُثبَّت (mounted) كـ `handler(request, c.env, c.executionCtx)`، نفس وسائط معالج `fetch` في Cloudflare Workers. استخدم `optionHandler` لتمرير وسائط مختلفة.
 
 ## الخيارات
 

@@ -12,7 +12,7 @@ lang: ar
 
 يدعم وسيط Cache حاليًا مشاريع Cloudflare Workers التي تستخدم نطاقات مخصصة، ومشاريع Deno التي تستخدم [Deno 1.26+](https://github.com/denoland/deno/releases/tag/v1.26.0). متاح أيضًا مع Deno Deploy.
 
-يحترم Cloudflare Workers الـ `Cache-Control` الترويسة (header) وإرجاع الاستجابات المخزَّنة مؤقتاً. للتفاصيل، راجع [التخزين المؤقت في وثائق Cloudflare](https://developers.cloudflare.com/workers/runtime-apis/cache/). لا يحترم Deno الترويسات، لذا إذا كنت بحاجة إلى تحديث ذاكرة التخزين المؤقت (cache)، ستحتاج إلى تنفيذ آلية خاصة بك.
+يحترم Cloudflare Workers الترويسة `Cache-Control` (header) وإرجاع الاستجابات المخزَّنة مؤقتاً. للتفاصيل، راجع [التخزين المؤقت في وثائق Cloudflare](https://developers.cloudflare.com/workers/runtime-apis/cache/). لا يحترم Deno الترويسات، لذا إذا كنت بحاجة إلى تحديث ذاكرة التخزين المؤقت (cache)، ستحتاج إلى تنفيذ آلية خاصة بك.
 
 انظر [الاستخدام](#usage) أدناه للحصول على تعليمات لكل منصة.
 
@@ -65,7 +65,7 @@ app.get(
 
 ### <Badge type="info" text="optional" /> wait: `boolean`
 
-قيمة منطقية (boolean) تشير إلى ما إذا كان ينبغي لـ Hono انتظار Promise الخاص بـ `cache.put` الدالة لإكمال التنفيذ قبل المتابعة مع الطلب. _مطلوب أن يكون true لبيئة Deno_. الافتراضي هو `false`.
+قيمة منطقية (boolean) تشير إلى ما إذا كان ينبغي لـ Hono انتظار الدالة `cache.put` لإكمال التنفيذ قبل المتابعة مع الطلب. _مطلوب أن يكون true لبيئة Deno_. الافتراضي هو `false`.
 
 ### <Badge type="info" text="optional" /> `cacheControl`: `string`
 

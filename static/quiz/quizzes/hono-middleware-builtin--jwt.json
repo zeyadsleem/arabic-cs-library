@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«ستتحقق البرمجية الوسيطة من Authorization الترويسة إذا cookie لم يُضبط الخيار»، ويُغيَّر اسم الترويسة بخيار headerName."
+      "explanation": "«ستتحقق البرمجية الوسيطة من الترويسة Authorization إذا لم يُضبط الخيار cookie»، ويُغيَّر اسم الترويسة بخيار headerName."
     },
     {
       "id": "payload-access",
