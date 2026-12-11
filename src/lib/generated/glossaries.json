@@ -12,6 +12,13 @@
         "note": "the page glosses it inline as (array): a list of numbered data elements"
       },
       {
+        "en": "base 2 logarithm",
+        "ar": "لوغاريتم للأساس 2",
+        "firstPage": "ch01_binary_search--index",
+        "firstSection": "1",
+        "note": "the page writes it as اللوغاريتم للأساس 2 (base 2 logarithm)"
+      },
+      {
         "en": "binary search",
         "ar": "بحث ثنائي",
         "firstPage": "ch01_binary_search--index",
@@ -19,11 +26,38 @@
         "note": "the page glosses it inline as (binary search)"
       },
       {
+        "en": "bisection",
+        "ar": "تنصيف",
+        "firstPage": "ch01_binary_search--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "Bitonic Merger",
+        "ar": "دامج بيتوني",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the page writes it as دامج البيتوني (Bitonic Merger)"
+      },
+      {
+        "en": "Bitonic Sorter",
+        "ar": "مرتِّب بيتوني",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the page writes it as المرتِّب البيتوني (Bitonic Sorter)"
+      },
+      {
         "en": "breadth-first search",
         "ar": "بحث بالعرض أولًا",
         "firstPage": "ch07_depth_first_search--index",
         "firstSection": "7",
         "note": "the counterpart the chapter closes with, the same search with a queue instead of a stack"
+      },
+      {
+        "en": "bubble sort",
+        "ar": "ترتيب بالفقاعة",
+        "firstPage": "ch03_fast_sorting--index",
+        "firstSection": "3",
+        "note": "the page names it Bubblesort and adds خوارزمية الفقاعة"
       },
       {
         "en": "comparator",
@@ -40,6 +74,12 @@
         "note": "the page glosses it inline as (cycle)"
       },
       {
+        "en": "data structure",
+        "ar": "بنية بيانات",
+        "firstPage": "ch07_depth_first_search--index",
+        "firstSection": "7"
+      },
+      {
         "en": "deadlock",
         "ar": "حالة جمود",
         "firstPage": "ch05_topological_sorting--index",
@@ -54,11 +94,24 @@
         "note": "the page's own term for the search; DepthFirstSearch appears in its pseudocode"
       },
       {
+        "en": "directed edge",
+        "ar": "ضلع موجَّه",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page writes it as أضلاع موجَّهة (directed edges)"
+      },
+      {
         "en": "divide-and-conquer",
         "ar": "فرق تسد",
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page glosses it inline as (divide-and-conquer)"
+      },
+      {
+        "en": "edge",
+        "ar": "ضلع",
+        "firstPage": "ch07_depth_first_search--index",
+        "firstSection": "7"
       },
       {
         "en": "graph",
@@ -75,11 +128,39 @@
         "note": "derived, the page carries no English gloss for it"
       },
       {
+        "en": "key",
+        "ar": "مفتاح",
+        "firstPage": "ch01_binary_search--index",
+        "firstSection": "1",
+        "note": "the page glosses it as مفتاحًا (key) on chapter 6"
+      },
+      {
+        "en": "linear search",
+        "ar": "بحث خطي",
+        "firstPage": "ch01_binary_search--index",
+        "firstSection": "1",
+        "note": "the page pairs it with sequential search as a synonym"
+      },
+      {
         "en": "long multiplication",
         "ar": "ضرب طويل",
         "firstPage": "ch11_long_integer_multiplication--index",
         "firstSection": "11",
         "note": "the page's own term for the schoolbook method Karatsuba's method is measured against"
+      },
+      {
+        "en": "mergesort",
+        "ar": "ترتيب بالدمج",
+        "firstPage": "ch03_fast_sorting--index",
+        "firstSection": "3",
+        "note": "the page writes it as الترتيب بالدمج (Mergesort)"
+      },
+      {
+        "en": "node",
+        "ar": "عقدة",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page writes it as عُقد (nodes)"
       },
       {
         "en": "permutation",
@@ -117,11 +198,24 @@
         "note": "the page defines it in words, a function defined by or calling itself, and carries no English gloss of its own"
       },
       {
+        "en": "recursion step",
+        "ar": "خطوة تعاود",
+        "firstPage": "ch01_binary_search--index",
+        "firstSection": "1"
+      },
+      {
         "en": "sequential search",
         "ar": "بحث تسلسلي",
         "firstPage": "ch01_binary_search--index",
         "firstSection": "1",
         "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
+      },
+      {
+        "en": "sorting circuit",
+        "ar": "دائرة ترتيب",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the page also gives شبكة as the common synonym for the circuit"
       },
       {
         "en": "sorting network",
@@ -138,11 +232,30 @@
         "note": "the page's Arabic for the stack its pseudocode takes pairs off"
       },
       {
+        "en": "state",
+        "ar": "حالة",
+        "firstPage": "ch07_depth_first_search--index",
+        "firstSection": "7",
+        "note": "the per-junction mark the search keeps, not the general word for a situation"
+      },
+      {
+        "en": "string matching problem",
+        "ar": "مسألة مطابقة النصوص",
+        "firstPage": "ch06_searching_texts--index",
+        "firstSection": "6"
+      },
+      {
         "en": "strongly connected component",
         "ar": "مكوّن متصل بقوة",
         "firstPage": "ch09_cycles_in_graphs--index",
         "firstSection": "9",
         "note": "the page's Arabic for the grouping its heading names; the prose discusses the same cycles"
+      },
+      {
+        "en": "sympathy graph",
+        "ar": "رسم بياني للتعاطف",
+        "firstPage": "ch07_depth_first_search--index",
+        "firstSection": "7"
       },
       {
         "en": "topological sorting",
@@ -157,6 +270,18 @@
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page glosses it inline as (tree)"
+      },
+      {
+        "en": "vertex",
+        "ar": "رأس",
+        "firstPage": "ch07_depth_first_search--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "wait-for graph",
+        "ar": "رسم بياني للانتظار",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5"
       }
     ]
   },
