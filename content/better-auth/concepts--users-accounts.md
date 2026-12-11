@@ -541,7 +541,7 @@ export const auth = betterAuth({
 });
 ```
 
-#### Manually Linking Accounts (ربط الحسابات يدويًا)
+#### Manually Linking Accounts (ربط الحسابات يدويًا) {#manually-linking-accounts}
 
 يمكن للمستخدمين المسجّلين بالفعل ربط حساباتهم يدويًا بمزوّدي خدمات اجتماعية إضافيين أو بحسابات قائمة على بيانات الاعتماد.
 

@@ -380,7 +380,7 @@ export const auth = betterAuth({
 * `[key: string]` - البيانات `additionalData` التي مرّرتها. وهي مصدرها العميل، لذا تعامل معها على أنها غير موثوقة.
 :::
 
-#### Passing Server-Trusted Data (تمرير بيانات موثوقة من الخادم)
+#### Passing Server-Trusted Data (تمرير بيانات موثوقة من الخادم) {#passing-server-trusted-data}
 
 البيانات `additionalData` يوفّرها العميل، لذا يجب التحقق من صحتها قبل استخدامها في الاستدعاء. وعندما تحتاج إضافة (plugin) (أو خطاف `before` الخاص بك) إلى نقل بيانات مشتقّة من الخادم عبر إعادة التوجيه، استخدم `addOAuthServerContext`. فهي تكتب في خانة خاصة بالخادم وحده لا يستطيع العميل تعبئتها، ويمكن قراءة القيم في الاستدعاء ضمن `serverContext`.
 
