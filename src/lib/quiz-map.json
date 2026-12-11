@@ -940,6 +940,7 @@
     "/book/hono/middleware-builtin/timing/": "quizzes/hono-middleware-builtin--timing.json",
     "/book/hono/middleware-builtin/trailing-slash/": "quizzes/hono-middleware-builtin--trailing-slash.json",
     "/book/hono/middleware-third-party/index/": "quizzes/hono-middleware-third-party--index.json",
+    "/book/hono/guides/faq/": "quizzes/hono-guides--faq.json",
     "/book/how-to-write-go-code/code-organization/index/": "quizzes/how-to-write-go-code-code-organization--index.json",
     "/book/how-to-write-go-code/testing/index/": "quizzes/how-to-write-go-code-testing--index.json",
     "/book/how-to-write-go-code/your-first-program/index/": "quizzes/how-to-write-go-code-your-first-program--index.json",
