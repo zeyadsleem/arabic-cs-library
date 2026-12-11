@@ -13159,11 +13159,11 @@
         "firstSection": "designing"
       },
       {
-        "en": "monorepos",
-        "ar": "مستودعات أحادية",
+        "en": "monorepo",
+        "ar": "مستودع أحادي",
         "firstPage": "understanding--architectural-decisions",
         "firstSection": "understanding",
-        "note": "the page glosses the plural (monorepos); the singular مستودع أحادي is the same term"
+        "note": "the first page glosses the singular; implementing--project-setup writes the plural monorepos (مستودعات أحادية)"
       },
       {
         "en": "orchestration",
