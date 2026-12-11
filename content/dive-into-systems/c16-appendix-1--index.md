@@ -1,5 +1,5 @@
 ---
-title: "16. الملحق 1: الفصل 1 لمبرمجي Java"
+title: "16. Appendix 1: Chapter 1 for Java Programmers (16. الملحق 1: الفصل 1 لمبرمجي Java)"
 lang: ar
 source: https://diveintosystems.org/book/Appendix1/index.html
 ---
@@ -22,7 +22,7 @@ C لغة برمجة عالية المستوى مثل لغات أخرى قد تع
 
 لنبدأ بالنظر إلى program "hello world" يتضمّن مثالًا على استدعاء function من مكتبة الرياضيات. وفي [الجدول 1](#TabJavaC) نقارن نسخة C من هذا الـ program بنسخة Java. وقد توضع نسخة C في ملف اسمه `hello.c` (فاللاحقة `.c` هي الاصطلاح المتبع لملفات شيفرة C المصدرية)، بينما قد تكون نسخة Java في ملف اسمه `HelloWorld.java`.
 
-**الجدول 1. مقارنة الصياغة لـ program صغير بلغة Java وأخرى بلغة C. كلا [نسخة C](https://diveintosystems.org/book/Appendix1/_attachments/hello.c) و[نسخة Java](https://diveintosystems.org/book/Appendix1/_attachments/HelloWorld.java) متاحتان للتنزيل.**
+<span class="content-anchor" id="TabJavaC"></span> **الجدول 1. مقارنة الصياغة لـ program صغير بلغة Java وأخرى بلغة C. كلا [نسخة C](https://diveintosystems.org/book/Appendix1/_attachments/hello.c) و[نسخة Java](https://diveintosystems.org/book/Appendix1/_attachments/HelloWorld.java) متاحتان للتنزيل.**
 
 **نسخة Java ([HelloWorld.java](https://diveintosystems.org/book/Appendix1/_attachments/HelloWorld.java))**
 
@@ -253,7 +253,7 @@ varsin.c
 printf("this is a C string\n");
 ```
 
-تدعم Java وC كلتاهما values نوعي السلسلة والـ character. وعادةً تكون values `char` في Java values يونيكود ذات 16 bit، بينما تكون values C characters ASCII ذات 8 bits.
+تدعم Java وC كلتاهما values نوعي السلسلة والـ character. وعادةً تكون values `char` في Java values يونيكود ذات 16 bit، بينما تكون values C characters ASCII ذات 8 bit.
 
 وفي Java وC معًا، السلسلة و`char` نوعان مختلفان جدًا، ويُقيَّمان تقييمًا مختلفًا. ويتضح هذا الفرق بمقارنة سلسلة C حرفية تحتوي محرفًا واحدًا بـ character C حرفي. فمثلًا:
 
@@ -270,7 +270,7 @@ printf("this is a C string\n");
 
 وتختلف الـ types العددية في C أيضًا في نطاق الـ values التي يمكنها تمثيلها ودقتها. ويعتمد نطاق الـ value أو دقتها على عدد الـ bytes المرتبطة بنوعها. ويمكن للأنواع ذات الـ bytes الأكثر أن تمثّل نطاقًا أكبر من الـ values (للأنواع الصحيحة)، أو قيمًا أعلى دقة (للأنواع الحقيقية)، مقارنة بالـ types ذات الـ bytes الأقل.
 
-ويعرض [الجدول 2](#TabNumericCTypes) عدد bytes التخزين، ونوع الـ values العددية المخزّنة، وكيفية إعلان variable لمجموعة متنوعة من أنواع C العددية الشائعة (لاحظ أن هذه أحجام نموذجية — إذ يعتمد العدد الدقيق للبايتات على معمارية العتاد).
+ويعرض [الجدول 2](#TabNumericCTypes) عدد bytes التخزين، ونوع الـ values العددية المخزّنة، وكيفية إعلان variable لمجموعة متنوعة من أنواع C العددية الشائعة (لاحظ أن هذه أحجام نموذجية — إذ يعتمد العدد الدقيق للبايتات على معمارية العتاد). <span class="content-anchor" id="TabNumericCTypes"></span>
 
 | اسم النوع | الحجم المعتاد | الـ values المخزّنة | كيفية الإعلان |
 | --- | --- | --- | --- |
@@ -382,11 +382,11 @@ variable++;  // e.g., x++; assigns to x the value of x + 1
 
 تطبع الـ function `printf` في C الـ values إلى الطرفية، وتقرأ الـ function `scanf` الـ values التي يُدخلها المستخدم. وتنتمي الدالتان `printf` و`scanf` إلى مكتبة الإدخال/الإخراج القياسية في C، التي يجب تضمينها صراحةً في أعلى أي ملف `.c` يستخدم هاتين الدالتين باستخدام `#include `. ونقدّم في هذا القسم أساسيات استخدام `printf` و`scanf` في programs C. ويناقش [قسم "الإدخال/الإخراج" في الفصل 2](https://diveintosystems.org/book/C2-C_depth/IO.html#_io_in_c) functions الإدخال والإخراج في C بمزيد من التفصيل.
 
-### 16.2.1. printf {#_printf}
+### 16.2.1. printf (16.2.1. الدالة printf) {#_printf}
 
 تشبه الـ function `printf` في C الـ function `System.out.printf` في Java إلى حد كبير، حيث يحدّد المستدعي سلسلة تنسيق للطباعة. وغالبًا ما تحتوي سلسلة التنسيق على محدّدات تنسيق، مثل characters خاصة تطبع علامات جدولة (`\t`) أو أسطرًا جديدة (`\n`)، أو عناصر نائبة للقيم في الإخراج. وتتكوّن العناصر النائبة من `%` متبوعة بحرف محدّد type (فمثلًا `%d` يمثّل عنصرًا نائبًا لقيمة صحيحة). ولكل عنصر نائب في سلسلة التنسيق، تتوقع `printf` وسيطًا إضافيًا. ويحتوي [الجدول 1](#TabCSyntaxPrinting) على program نموذجي بلغة Java وأخرى بلغة C بإخراج منسّق:
 
-**الجدول 1. مقارنة الصياغة للطباعة في Java وC**
+<span class="content-anchor" id="TabCSyntaxPrinting"></span> **الجدول 1. مقارنة الصياغة للطباعة في Java وC**
 
 **نسخة Java**
 
@@ -467,13 +467,13 @@ ch value is 65 which is the ASCII value of  A
 ch value is 99 which is the ASCII value of  c
 ```
 
-### 16.2.2. scanf {#_scanf}
+### 16.2.2. scanf (16.2.2. الدالة scanf) {#_scanf}
 
 تمثّل الـ function `scanf` في C إحدى طرق قراءة الـ values التي يُدخلها المستخدم (عبر لوحة المفاتيح) وتخزينها في variables الـ program. وقد تكون الـ function `scanf` انتقائية بعض الشيء بشأن الصيغة الدقيقة التي يُدخل بها المستخدم الـ data، ما يعني أنها ليست متينة جدًا في وجه إدخال المستخدم المشوّه. وفي [قسم "الإدخال/الإخراج" في الفصل 2](https://diveintosystems.org/book/C2-C_depth/IO.html#_io_in_c)، نناقش طرقًا أكثر متانة لقراءة values الإدخال من المستخدم. في الوقت الحالي، تذكّر أنه إذا وقع برنامجك في loop لا نهائية بسبب إدخال مستخدم مشوّه، فيمكنك دائمًا ضغط **CTRL-C** لإنهائه.
 
 تُعالج قراءة الإدخال بشكل مختلف في Java وC: إذ تنشئ Java كائن `Scanner` جديدًا وتستخدم دواله لقراءة values من أنواع مختلفة وإعادتها، بينما تستخدم C الـ function `scanf` لقراءة values من أنواع مختلفة يحدّدها وسيط سلسلة التنسيق، وتخزينها في مواقع **memory (الذاكرة)** لـ variables الـ program (مثل `&num1`). ويعرض [الجدول 2](#TabInputJavaComparison) programs نموذجية لقراءة values إدخال المستخدم في Java وC:
 
-**الجدول 2. مقارنة طرق قراءة values الإدخال في Java وC**
+<span class="content-anchor" id="TabInputJavaComparison"></span> **الجدول 2. مقارنة طرق قراءة values الإدخال في Java وC**
 
 **نسخة Java**
 
@@ -556,7 +556,7 @@ scanf("%d%g", &x, &pi);
 
 يوضّح [الجدول 1](#TabJavaIfElseComparison) أن صياغة statements `if`-`else` ودلالاتها في C وJava متماثلة.
 
-**الجدول 1. مقارنة الصياغة لـ statements if-else في Java وC**
+<span class="content-anchor" id="TabJavaIfElseComparison"></span> **الجدول 1. مقارنة الصياغة لـ statements if-else في Java وC**
 
 **نسخة Java**
 
@@ -669,7 +669,7 @@ int main(void) {
 تأخذ **الـ operators العلائقية** معاملًا أو operators من النوع نفسه وتُقيَّم إلى صفر (خطأ) أو لا صفر (صحيح). ومجموعة الـ operators العلائقية هي:
 
 - المساواة (`==`) وعدم المساواة (لا يساوي، `!=`)
-- operators المقارنة: أصغر من (``)، وأكبر من أو يساوي (`>=`)
+- operators المقارنة: أصغر من (`<`)، وأكبر من أو يساوي (`>=`)
 
 وفيما يلي بعض مقاطع code C تعرض أمثلة على الـ operators العلائقية:
 
@@ -696,8 +696,8 @@ if (x >= y) {
 وتأخذ **الـ operators المنطقية** في C معاملًا أو operators "منطقية" صحيحة وتُقيَّم إما إلى صفر (خطأ) وإما إلى لا صفر (صحيح). ومجموعة الـ operators المنطقية هي:
 
 - النفي المنطقي (`!`)
-- العطف المنطقي and (`&&`): يتوقف عن التقييم عند أول expression خطأ (short-circuiting)
-- الفصل المنطقي or (`||`): يتوقف عن التقييم عند أول expression صحيح (short-circuiting)
+- العطف المنطقي (`&&`): يتوقف عن التقييم عند أول expression خطأ (short-circuiting)
+- الفصل المنطقي (`||`): يتوقف عن التقييم عند أول expression صحيح (short-circuiting)
 
 ويتوقف تقييم الـ operators المنطقية **short-circuit (قصير الدائرة)** في C عن تقييم expression منطقي بمجرد أن تصبح النتيجة معروفة. فمثلًا، إذا قُيِّم الـ operator الأول في expression العطف المنطقي (`&&`) إلى خطأ، وجب أن تكون نتيجة الـ expression `&&` خطأ. ونتيجة لذلك، لا حاجة لتقييم value الـ operator الثاني، ولا تُقيَّم فعلًا.
 
@@ -723,7 +723,7 @@ if ( (x > 10) && (y >= x) ) {
 
 صياغة loop `while` في C وJava متطابقة، وسلوكها واحد. ويعرض [الجدول 2](#TabWhileLoop) program C نموذجيًا بـ loop `while`.
 
-**الجدول 2. صياغة loop while في C**
+<span class="content-anchor" id="TabWhileLoop"></span> **الجدول 2. صياغة loop while في C**
 
 **مثال على loop while بلغة C**
 
@@ -1038,7 +1038,7 @@ The larger value of 13 and 100 is 100
 
 ### 16.4.1. The Stack (16.4.1. المكدّس) {#_the_stack}
 
-يتتبّع **execution stack (مكدّس التنفيذ)** حالة الـ functions النشطة في الـ program. وينشئ كل استدعاء function **frame مكدّس** جديدًا (يُسمّى أحيانًا **إطار تنشيط** أو **سجل تنشيط**) يحتوي values معاملاته ومتغيراته المحلية. والـ frame الموجود في قمة المكدّس هو الـ frame النشط؛ وهو يمثّل تنشيط الـ function قيد التنفيذ حاليًا، ولا تكون في النطاق إلا متغيراته المحلية ومعاملاته. وعند استدعاء function، يُنشأ لها frame مكدّس جديد (*يُدفع* إلى قمة المكدّس)، وتُخصَّص مساحة لمتغيراته المحلية ومعاملاته في الـ frame الجديد. وعند عودة function، يُزال frame مكدّسها من المكدّس (*يُسحب* من قمة المكدّس)، فيبقى frame مكدّس المستدعي في قمة المكدّس.
+يتتبّع **execution stack (مكدّس التنفيذ)** حالة الـ functions النشطة في الـ program. وينشئ كل استدعاء function **stack frame (إطار المكدّس)** جديدًا (يُسمّى أحيانًا **إطار تنشيط** أو **سجل تنشيط**) يحتوي values معاملاته ومتغيراته المحلية. والـ frame الموجود في قمة المكدّس هو الـ frame النشط؛ وهو يمثّل تنشيط الـ function قيد التنفيذ حاليًا، ولا تكون في النطاق إلا متغيراته المحلية ومعاملاته. وعند استدعاء function، يُنشأ لها frame مكدّس جديد (*يُدفع* إلى قمة المكدّس)، وتُخصَّص مساحة لمتغيراته المحلية ومعاملاته في الـ frame الجديد. وعند عودة function، يُزال frame مكدّسها من المكدّس (*يُسحب* من قمة المكدّس)، فيبقى frame مكدّس المستدعي في قمة المكدّس.
 
 وبالنسبة للـ program المثال السابق، عند نقطة في تنفيذه مباشرة قبل أن تنفّذ `max` statement `return`، سيبدو مكدّس التنفيذ كما في [الشكل 1](#FigCFunctionSimple). وتذكّر أن values الوسائط التي مرّرتها `main` إلى `max` *مُمرَّرة بالـ value*، أي أن المعاملين `x` و`y` في `max` يُسنَد إليهما values الوسيطين المقابلين، `a` و`b` من الاستدعاء في `main`. ورغم أن الـ function `max` تغيّر value `x`، فإن التغيير لا يؤثر في value `a` في `main`.
 
@@ -1135,7 +1135,7 @@ void print_table(int start, int stop) {
 
 وبشكل عام، توفّر Java واجهات عالية المستوى للمبرمج تخفي كثيرًا من تفاصيل التنفيذ منخفض المستوى. أما C، في المقابل، تكشف للمبرمج تنفيذًا منخفض المستوى للـ arrays وتترك له تنفيذ الوظائف عالية المستوى. وبـ statement أخرى، تمكّن الـ arrays من تخزين الـ data منخفض المستوى دون وظائف القوائم عالية المستوى مثل `length` و`compare` و`binarySearch` وهكذا. وتوفّر Java أيضًا عدة تجريدات قوائم أعلى مستوى في فئتي `List` و`ArrayList`، وكلتاهما تدعم تغيير حجم قائمة الـ values ديناميكيًا. وفي المقابل، يعود إلى مبرمج C تنفيذ هذه الـ types من التجريدات فوق مصفوفاته ثابتة الحجم.
 
-**الجدول 1. مقارنة الصياغة للـ arrays في Java وC**
+<span class="content-anchor" id="TabJavaArrayComparison"></span> **الجدول 1. مقارنة الصياغة للـ arrays في Java وC**
 
 **نسخة Java**
 
@@ -1325,7 +1325,7 @@ print_array(more, 10);   // prints all 10 values of "more"
 print_array(more, 8);    // prints just the first 8 values of "more"
 ```
 
-في C، يكافئ اسم variable الـ array **الـ address الأساسي** للـ array (أي موقع الذاكرة الخاص بعنصرها رقم 0). وبسبب دلالات الاستدعاء *بالـ value* في C، عندما تمرّر array إلى function، *لا* يُمرَّر كل عنصر من عناصر الـ array فرديًا إلى الـ function. وبـ statement أخرى، لا تتلقى الـ function نسخة من كل عنصر من عناصر الـ array. وبدلًا من ذلك، يحصل operator الـ array على *value الـ address الأساسي للـ array*. ويعني هذا السلوك أنه عندما تعدّل function عناصر array مُرّرت كـ operator، فإن التغييرات *ستبقى* بعد عودة الـ function. فمثلًا، تأمّل مقطع program C التالي:
+في C، يكافئ اسم variable الـ array **base address (عنوان الأساس)** للـ array (أي موقع الذاكرة الخاص بعنصرها رقم 0). وبسبب دلالات الاستدعاء *بالـ value* في C، عندما تمرّر array إلى function، *لا* يُمرَّر كل عنصر من عناصر الـ array فرديًا إلى الـ function. وبـ statement أخرى، لا تتلقى الـ function نسخة من كل عنصر من عناصر الـ array. وبدلًا من ذلك، يحصل operator الـ array على *value الـ address الأساسي للـ array*. ويعني هذا السلوك أنه عندما تعدّل function عناصر array مُرّرت كـ operator، فإن التغييرات *ستبقى* بعد عودة الـ function. فمثلًا، تأمّل مقطع program C التالي:
 
 ```c
 void test(int a[], int size) {
@@ -1465,7 +1465,7 @@ struct studentT student1, student2; // student1, student2 are struct studentT
 <variable name>.<field name>
 ```
 
-عند الوصول إلى البنى وحقولها، تأمّل بعناية أنواع الـ variables التي تستخدمها. فغالبًا ما يُدخل مبرمجو C المبتدئون أخطاءً في برامجهم لأنهم لا يراعون أنواع حقول البنى. ويعرض [الجدول 1](#TabCStructTypes) أنواع عدة expressions تتعلق بنوع `struct studentT` لدينا.
+عند الوصول إلى البنى وحقولها، تأمّل بعناية أنواع الـ variables التي تستخدمها. فغالبًا ما يُدخل مبرمجو C المبتدئون أخطاءً في برامجهم لأنهم لا يراعون أنواع حقول البنى. ويعرض [الجدول 1](#TabCStructTypes) أنواع عدة expressions تتعلق بنوع `struct studentT` لدينا. <span class="content-anchor" id="TabCStructTypes"></span>
 
 | الـ expression | type C |
 | --- | --- |
