@@ -439,18 +439,38 @@ __الدعوى:__ $INVALID_M$ خالية من السياق.
 فإذا أخذنا في الحسبان نماذج حوسبة _غير_ كاملة بحسب تورينج، فإننا نستطيع أحيانًا تجاوز نظرية Rice والإجابة على أسئلة دلالية معينة عن البرامج في مثل هذه النماذج.
 وفيما يلي ملخّص لبعض ما هو معروف عن الأسئلة الدلالية بالنسبة للنماذج المختلفة التي رأيناها.
 
-```table
----
-caption: 'Computability of semantic properties'
-alignment: ''
-table-width: ''
-id: semantictable
----
-_Model_, **Halting**, **Emptiness**, **Equivalence**
-_Regular expressions_, Computable, Computable,Computable
-_Context free grammars_, Computable, Computable, Uncomputable
-_Turing-complete models_, Uncomputable, Uncomputable, Uncomputable
-```
+**Computability of semantic properties**
+
+<table dir="ltr" id="semantictable">
+<thead>
+<tr>
+<th><em>Model</em></th>
+<th><strong>Halting</strong></th>
+<th><strong>Emptiness</strong></th>
+<th><strong>Equivalence</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Regular expressions</em></td>
+<td>Computable</td>
+<td>Computable</td>
+<td>Computable</td>
+</tr>
+<tr>
+<td><em>Context free grammars</em></td>
+<td>Computable</td>
+<td>Computable</td>
+<td>Uncomputable</td>
+</tr>
+<tr>
+<td><em>Turing-complete models</em></td>
+<td>Uncomputable</td>
+<td>Uncomputable</td>
+<td>Uncomputable</td>
+</tr>
+</tbody>
+</table>
 
 
 
