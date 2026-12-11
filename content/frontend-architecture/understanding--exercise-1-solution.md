@@ -1,19 +1,19 @@
 ---
-title: "التمرين 1: الحل"
+title: "Exercise 1: Solution (التمرين 1: الحل)"
 lang: ar
 ---
 
 <p>الدرس 11 من 38 · فهم المشكلة · 3 دقيقة و33 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996261225?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 1: الحل — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996261225?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 1: Solution (التمرين 1: الحل) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/exercise-1-solution/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/exercise-solutions/container-diagram-draft.png" target="_blank" rel="noopener noreferrer">مخطط الحاويات</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> حسنًا يا جماعة، أرجو بصدق أنكم جرّبتم التمرين. رسم المخططات أمر ستفعله كثيرًا في رحلتك المعمارية، فأرجو أن يكون هذا تمرينًا مفيدًا، خصوصًا أن مخططات الحاويات هذه يمكن أن تكون مفيدة جدًا. سأعرض عليكم نسختي من مخطط حاويات FullSnack.</p>
 <p><bdi dir="ltr">[00:23]</bdi> استخدمت TLdraw لهذا، وهو أقرب إلى مسودة لا إلى النسخة المصقولة التي أستخدمها في التوثيق، لكنه نقطة بداية جيدة. بدأت برسم النظام كصندوق فارغ هنا باستخدام صندوق منقّط، ووضعت المكونات التي رأيناها سابقًا: مستخدمو النظام في الأعلى والأنظمة الخارجية هنا في الأسفل.</p>
 <p><bdi dir="ltr">[00:46]</bdi> ثم أضفت الحاويات، وهي الحاويات التي رأيتها في الوصف في مواصفات المشروع. وأضفت أيضًا، بما أن التقنيات التي تستخدمها كانت معنا، هذه المعلومات هنا، لأن ذلك قد يكون مفيدًا جدًا لمن ليس ملمًّا بالمشروع. فمثلًا إذا كنت تُدخل عضوًا جديدًا إلى الفريق، فمعرفة التقنيات أو حزمة كل حاوية من الحاويات المختلفة قد تكون مفيدة جدًا. وهذه طريقة جيدة لإظهار ذلك على مستوى عالٍ جدًا.</p>

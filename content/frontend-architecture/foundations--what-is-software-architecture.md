@@ -1,22 +1,22 @@
 ---
-title: "ما معمارية البرمجيات؟"
+title: "What is Software Architecture? (ما معمارية البرمجيات؟)"
 lang: ar
 ---
 
 <p>الدرس 3 من 38 · الأساسيات · 11 دقيقة و53 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996077325?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="ما معمارية البرمجيات؟ — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996077325?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="What is Software Architecture? (ما معمارية البرمجيات؟) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/what-is-software-architecture/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/1.3%20What%20is%20Software%20Architecture.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://martinfowler.com/ieeeSoftware/whoNeedsArchitect.pdf" target="_blank" rel="noopener noreferrer">من يحتاج إلى معماري؟</a> بقلم مارتن فاولر</li>
 <li><strong>كتاب:</strong> <a href="https://pragprog.com/titles/mkdsa/design-it/" target="_blank" rel="noopener noreferrer">Design It!</a> بقلم مايكل كيلينغ</li>
 <li><strong>كتاب:</strong> <a href="https://www.oreilly.com/library/view/head-first-software/9781098134341/" target="_blank" rel="noopener noreferrer">Head First Software Architecture</a> بقلم راجو غاندي ومارك ريتشاردز ونيل فورد</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> لنجيب عن السؤال المليون: ما هي معمارية البرمجيات بالضبط؟ أو على الأقل سنتحدث عمّا نعنيه بالمعمارية في هذا الكورس. فإذا فكّرنا في المعمارية بطريقة بديهية، فالتعريف الذي قد يخطر ببالنا أن المعمارية تتعلق ببنية النظام. هذا منطقي، أليس كذلك؟ فكما أن معمارية البيت تتعلق ببنية البيت، فمعمارية البرنامج تتعلق بأساس البرنامج، بالوحدات البنائية التي تقف عليها بقية أجزاء البرنامج.</p>
 <p><bdi dir="ltr">[00:42]</bdi> أرى أن هذا تعريف صحيح، ويصعب الجدال فيه لأن المعمارية تتعلق بالتأكيد ببنية النظام. لكن هذا يقود إلى سؤال: ما هي بنية النظام بالضبط؟ وكيف نعرّف بنية برنامج ما، أماميًا كان أو خلفيًا؟ كثيرون يعانون مع هذا السؤال، حتى أفضل المعماريين يجدون صعوبة في تعريف ما هي المعمارية بالتحديد.</p>
 <p><bdi dir="ltr">[01:05]</bdi> ومن مقالاتي المفضّلة التي تحكي قصة أحد هذه الصراعات مقال لمارتن فاولر كتبه قبل أكثر من عقدين، حين كان يبحث عن تعريف للمعمارية لكتاب يؤلّفه يحمل المعمارية في عنوانه، فشعر أنه ملزم بالخروج بتعريف جيد. وهو يحكي في المقال محادثة جرت بينه وبين رالف جونسون، وهو معماري برمجيات أسطوري آخر، وربما تعرفونه كأحد مؤلفي كتاب Design Patterns الكلاسيكي، وكانا يتناقشان في تعريفات مختلفة للمعمارية.</p>

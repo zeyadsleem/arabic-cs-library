@@ -1,19 +1,19 @@
 ---
-title: "التعريف بالمشروع"
+title: "Project Introduction (التعريف بالمشروع)"
 lang: ar
 ---
 
 <p>الدرس 8 من 38 · فهم المشكلة · 5 دقيقة و45 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996080023?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التعريف بالمشروع — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996080023?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Project Introduction (التعريف بالمشروع) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/project-introduction/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/project-spec.md" target="_blank" rel="noopener noreferrer">مواصفات المشروع</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> صرنا أخيرًا جاهزين للبدء. نريد أن نبدأ بالنظر إلى المشروع الفعلي الذي سنعمل عليه على مدار هذا الكورس. سنستخدم مشروعًا افتراضيًا اسمه FullSnack، وهو تطبيق ويب لتوصيل الطعام. وسنستخدمه أساسًا كمثال، كشيء يساعدنا على توضيح وتصوّر كيف تنطبق كل هذه المفاهيم والتقنيات والأدوات التي سنتحدث عنها في الممارسة.</p>
 <p><bdi dir="ltr">[00:31]</bdi> قد تلاحظون أن هذا التطبيق يشبه كثيرًا Uber Eats، والسبب أنه في الحقيقة Uber Eats نفسه، لكن بشعار مختلف. وسبب رغبتي في استخدام تطبيق حقيقي لتوضيح مفاهيم الكورس أننا لو كان لدينا سؤال أثناء تصميم المعمارية أو تنفيذ شيء ما في مشروع حقيقي، لسألنا مدير منتج أو مصمّمًا لتوضيح كيف تعمل ميزة معينة. لكن ليس لدينا هنا أي من هذه الأدوار، ولن ألعب أنا دور المصمّم.</p>
 <p><bdi dir="ltr">[01:04]</bdi> فبدلًا من استخدام تطبيق افتراضي نضطر فيه إلى اختراع الأمور أثناء العمل، فكّرت أن نستخدم تطبيقًا حقيقيًا موجودًا، فإذا خطر لنا سؤال نستطيع الذهاب إلى التطبيق نفسه والتنقل فيه لمعرفة كيف يُفترض أن تعمل الأمور. فتنقّلوا في Uber Eats كما تشاؤون إن لم تكن قد اشتريتم من قبل أيًا من الطعام اللذيذ الذي يقدّمونه، وهو كما أظن معظمه وجبات سريعة، لكن لا بأس، تنقّلوا فيه.</p>
