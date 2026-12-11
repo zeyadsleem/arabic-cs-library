@@ -2663,6 +2663,10 @@
     "/book/patterns-dev/vanilla/dynamic-import/": "quizzes/patterns-dev-vanilla--dynamic-import.json",
     "/book/patterns-dev/vanilla/import-on-interaction/": "quizzes/patterns-dev-vanilla--import-on-interaction.json",
     "/book/patterns-dev/vanilla/import-on-visibility/": "quizzes/patterns-dev-vanilla--import-on-visibility.json",
-    "/book/patterns-dev/vanilla/prefetch/": "quizzes/patterns-dev-vanilla--prefetch.json"
+    "/book/patterns-dev/vanilla/prefetch/": "quizzes/patterns-dev-vanilla--prefetch.json",
+    "/book/patterns-dev/vanilla/bundle-splitting/": "quizzes/patterns-dev-vanilla--bundle-splitting.json",
+    "/book/patterns-dev/vanilla/preload/": "quizzes/patterns-dev-vanilla--preload.json",
+    "/book/patterns-dev/vanilla/prpl/": "quizzes/patterns-dev-vanilla--prpl.json",
+    "/book/patterns-dev/vanilla/tree-shaking/": "quizzes/patterns-dev-vanilla--tree-shaking.json"
   }
 }
