@@ -45,9 +45,9 @@
     {
       "en": "feature",
       "ar": "ميزة",
-      "firstPage": "designing--component-hierarchy-and-breakdown",
-      "firstSection": "designing",
-      "note": "the hierarchy page names the level الميزات; المزايا on eight pages was the other plural"
+      "firstPage": "understanding--index",
+      "firstSection": "understanding",
+      "note": "الميزات is the plural the pages use; المزايا on eight pages was the other plural"
     },
     {
       "en": "global state",
