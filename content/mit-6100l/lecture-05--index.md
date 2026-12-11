@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**simple algorithms (خوارزميات بسيطة)**: **approximation method (طريقة التقريب)**، و**floats (الأعداد العشرية العائمة)**.
+**simple algorithms (خوارزميات بسيطة)**: **approximation method (طريقة التقريب)**، و**floats (الأعداد ذات الفاصلة العائمة)**.
 
 ## Lecture materials (مواد المحاضرة)
 

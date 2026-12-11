@@ -14939,7 +14939,7 @@
       },
       {
         "en": "dunder method",
-        "ar": "دالة dunder",
+        "ar": "طريقة dunder",
         "firstPage": "lecture-18--index",
         "firstSection": "lecture 18 · overview"
       },
@@ -15116,6 +15116,13 @@
         "ar": "فاصلة عائمة",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 39"
+      },
+      {
+        "en": "floats",
+        "ar": "الأعداد ذات الفاصلة العائمة",
+        "firstPage": "course--calendar",
+        "firstSection": "course calendar",
+        "note": "the course used six names for it; this one is the most used and the only unambiguous one"
       },
       {
         "en": "floor division",
@@ -15777,9 +15784,10 @@
       },
       {
         "en": "method",
-        "ar": "دالة",
+        "ar": "طريقة",
         "firstPage": "lecture-17--index",
-        "firstSection": "lecture 17 · overview"
+        "firstSection": "lecture 17 · overview",
+        "note": "دالة belongs to function; the singular follows the methods row"
       },
       {
         "en": "methods",
