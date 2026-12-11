@@ -110,5 +110,33 @@
     "kind": "clipped-arabic",
     "text": "Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)",
     "reason": "Recorded correction: the heading said الأنواع المُحوَّلة while the course's row and the page that teaches the term say الأنواع المُسقطة, which is also what the other mapped-types gloss sites now say. One letter shorter on purpose."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--swc-speedy-web-compiler.md",
+    "kind": "clipped-arabic",
+    "text": "Migration strategy (استراتيجية الترحيل)",
+    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--react-compiler-migration-guide.md",
+    "kind": "clipped-arabic",
+    "text": "A gradual migration strategy (استراتيجية الترحيل التدريجي)",
+    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--react-compiler-migration-guide.md",
+    "kind": "clipped-arabic",
+    "text": "Assessing before you migrate (التقييم قبل الترحيل)",
+    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--react-server-components-rsc.md",
+    "kind": "clipped-arabic",
+    "text": "A real migration strategy (استراتيجية الترحيل في العالم الحقيقي)",
+    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
   }
 ]
