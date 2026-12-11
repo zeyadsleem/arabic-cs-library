@@ -12,6 +12,7 @@
     "build:go-browser": "node scripts/build-go-browser.mjs",
     "build:kinney": "node scripts/build-kinney.mjs",
     "audit:content": "node scripts/audit-content.mjs --check",
+    "verify": "node scripts/verify.mjs",
     "check:mooc": "node scripts/check-mooc.mjs",
     "check:kinney": "node scripts/check-kinney.mjs",
     "check:links": "node scripts/check-links.mjs",

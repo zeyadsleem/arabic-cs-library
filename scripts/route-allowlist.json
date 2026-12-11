@@ -1,0 +1,20 @@
+{
+  "note": "Route findings that are known and accepted, one entry each with the reason. scripts/check-routes.mjs reads this file: a matching finding is printed as allowed and does not fail the run, and an entry that no longer matches any finding is itself a failure, so the list cannot rot. Add a line only for a page that is correct as it stands, never to silence a page that needs writing.",
+  "allowed": [
+    {
+      "route": "hello-algo/chapter_appendix/index",
+      "kind": "empty-shell",
+      "reason": "the appendix chapter's index page is its cover image and nothing else, in the source too; the visible-text rule strips <img>, so the page reads as empty although the reader sees the cover and the chapter's own sections carry the text"
+    },
+    {
+      "route": "kinney/storybook/text-area-disabled-play-function-solution",
+      "kind": "empty-shell",
+      "reason": "the source's solution is a TypeScript code block with no prose, and the page says so in a translator note; the visible-text rule strips <pre><code>, so a code-only page reads as empty"
+    },
+    {
+      "route": "hono/guides/examples",
+      "kind": "empty-shell",
+      "reason": "the source page is one sentence pointing at hono.dev/examples, so 18 characters of prose is the whole page rather than a shell missing its text"
+    }
+  ]
+}
