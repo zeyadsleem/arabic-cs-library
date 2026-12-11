@@ -225,7 +225,7 @@ def is_in(L, x):
 
 فهنا رأينا حسابات يتغيّر فيها الزمن اختلافًا كبيرًا جدًا:
 
-- **Constant time (زمنًا ثابتًا)**
+- **Constant time (زمن ثابت)**
 - **Linear in size of argument (خطي في حجم الوسيط)**
 - شيء أقل من خطي؟ (Something less than linear?)
 

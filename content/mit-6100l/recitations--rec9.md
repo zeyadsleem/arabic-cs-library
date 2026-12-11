@@ -22,7 +22,7 @@ title: "Recitation 9 (الجلسة التطبيقية 9: البرمجة الكا
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 20: مثال البرمجة الكينونية الموجّهة بالكائنات — متتبّع اللياقة البدنية (Fitness Tracker Object-Oriented Programming Example)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-20-fitness-tracker-object-oriented-programming-example/). وهي مراجعة للأسبوعين الماضيين، وتغطّي البرمجة الكينونية الموجّهة بالكائنات (OOP) **classes (الأصناف)** **getter and setter (دوال القراءة والإسناد)** **inheritance (الوراثة)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 20: مثال البرمجة الكينونية الموجّهة بالكائنات — متتبّع اللياقة البدنية (Fitness Tracker Object-Oriented Programming Example)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-20-fitness-tracker-object-oriented-programming-example/). وهي مراجعة للأسبوعين الماضيين، وتغطّي البرمجة الكينونية الموجّهة بالكائنات (OOP) **classes (الأصناف)** **getter and setter (دالة القراءة ودالة الإسناد)** **inheritance (الوراثة)**.
 
 ## Reminders (تذكيرات)
 
@@ -120,7 +120,7 @@ c1.distance(c2)
 
 ### Getter and Setter Methods (دوال الإسناد)
 
-- ينبغي استعمال **Getter and Setter (دوال الإسناد)** خارج الأصناف للوصول إلى سمات البيانات.
+- ينبغي استعمال **Getter and Setter (دالة القراءة ودالة الإسناد)** خارج الأصناف للوصول إلى سمات البيانات.
 - الوصول إلى السمات بهذه الطريقة هو أسلوب أفضل، ويجعل الشيفرة أسهل في الصيانة ويساعد في منع الأخطاء.
 
 ### Inheritance & Hierarchies (الوراثة والتسلسلات)

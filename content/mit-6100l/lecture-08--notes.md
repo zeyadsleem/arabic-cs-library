@@ -57,7 +57,7 @@ def is_even( i ):
 - بايثون تُرجِع القيمة `None` إذا لم يُعطَ أي `return`.
 - تمثّل `None` **absence of a value (غياب القيمة)**.
 - إذا استدعيتَها في **shell (صدفة)** فلا يُطبع شيء.
-- لا يُولِّد ذلك **static semantic error (خطأً دلاليًّا ساكنًا)**.
+- لا يُولِّد ذلك **static semantic error (خطأ دلالي ساكن)**.
 
 ## Slide 4: **Adding `return None` explicitly** (الشريحة 4: إضافة `return None` صراحةً)
 
@@ -522,7 +522,7 @@ print(calc(add, 2, 3))
 
 ## Slide 42: **You try it!** (الشريحة 42: جرّب بنفسك!)
 
-نفّذ **similar trace (تتبّعًا مشابهًا)** لاستدعاء الدالة:
+نفّذ **similar trace (تتبّع مشابه)** لاستدعاء الدالة:
 
 ```python
 def calc(op, x, y):

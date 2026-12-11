@@ -22,7 +22,7 @@ title: "Recitation 10 (الجلسة التطبيقية 10: كفاءة البرا
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (كتابة البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
 
 ## Reminders (تذكيرات)
 
@@ -125,7 +125,7 @@ print(dt) # print time to run program
   - إجراء عمليات أساسيّة (`+` و`-` و`/` و`**` و`<` و`>` و`==` إلخ).
   - بعض طرائق بايثون المدمجة لبنى البيانات هي أيضًا ذات زمن ثابت، لكنّ كثيرًا منها ليس كذلك. وبرغم أنّنا لا ننظر إلى الآلية الداخلية لكثير من هذه الطرق المدمجة، فإنّ تعقيد تنفيذها يؤثّر في تحليل التعقيد لدوالنا هي.
 - **Dictionaries (القواميس)** — تعتمد على **hash function (دالة التجزئة)**:
-  - $O(1)$: **lookup (البحث)**، وفحص إن كان المفتاح في القاموس، والطول، والإدراج، والحذف.
+  - $O(1)$: **lookup (بحث في الجدول)**، وفحص إن كان المفتاح في القاموس، والطول، والإدراج، والحذف.
   - $O(n)$: `d.keys()` أو `d.values()` — إذ يجب توليد قائمة طولها $n$.
 - **Lists (القوائم)**:
   - $O(1)$: **append (الإلحاق)**، والطول.

@@ -61,7 +61,7 @@ my_new_string = my_string + ' ' + my_string
 ### Input (الإدخال)
 
 - انتهينا من الأمر `input`.
-- أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (سلسلة نصية)**!
+- أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (كائن السلسلة النصية)**!
 
 ```python
 x = input("Enter a string:  ")  # what the user inputs is assigned to x as a string

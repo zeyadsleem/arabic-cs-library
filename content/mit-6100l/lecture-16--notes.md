@@ -137,7 +137,7 @@ d = {1:1, 2:1}
 print(fib_efficient(6, d))
 ```
 
-- **lookup (بحث أولًا)** تحسّبًا لأن تكون القيمة قد حُسبت بالفعل
+- **lookup (بحث في الجدول)** تحسّبًا لأن تكون القيمة قد حُسبت بالفعل
 - نُعدّل القاموس أثناء تقدّمنا في استدعاءات الدالة
 
 ## Slide 8: **efficient fibonacci checks the dict first** (الشريحة 8: فيبوناتشي الكفؤ يتحقّق من القاموس أولًا)
@@ -387,7 +387,7 @@ test = [30, 40, 50]
 print(total_recur(test))
 ```
 
-- **Base case (حالة الأساس)**
+- **Base case (حالة أساسية)**
 - **Recursive step (الخطوة العودية)**
 
 ## Slide 31: **sum of list elements: the base case (one option)** (الشريحة 31: مجموع عناصر القائمة: حالة الأساس (خيار واحد))

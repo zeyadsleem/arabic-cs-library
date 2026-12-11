@@ -18,7 +18,7 @@ title: "Finger exercises, lecture 2 (المحاضرة ٢: تمرين الأصا�
 
 ### 1) Question 1 of 1 (السؤال 1 من 1)
 
-افترض أنك أُعطيت **variable (متغيرًا)** اسمه `number` وله **numerical value (قيمة عددية)**. اكتب قطعة من شفرة بايثون تطبع إحدى **strings (السلاسل النصية)** الآتية:
+افترض أنك أُعطيت **variable (متغيّر)** اسمه `number` وله **numerical value (قيمة عددية)**. اكتب قطعة من شفرة بايثون تطبع إحدى **strings (السلاسل النصية)** الآتية:
 
 - `positive` إذا كان الـ variable `number` موجبًا.
 - `negative` إذا كان الـ variable `number` سالبًا.

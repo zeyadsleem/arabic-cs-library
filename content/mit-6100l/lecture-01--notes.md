@@ -81,7 +81,7 @@ title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى 
 ## Slide 7: **Types of knowledge** (الشريحة 7: أنواع المعرفة)
 
 - **declarative knowledge (المعرفة التقريرية)** هي عبارات تذكر وقائع.
-- **imperative knowledge (المعرفة الفعلية/الأمرية)** هي وصفة أو «كيف تفعل هذا».
+- **imperative knowledge (معرفة أمرية)** هي وصفة أو «كيف تفعل هذا».
 - البرمجة هي كتابة وصفات لتوليد الوقائع.
 
 ## Slide 8: **Numerical example** (الشريحة 8: مثال عددي)
@@ -258,7 +258,7 @@ title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى 
 ## Slide 28: **Aspects of languages 3** (الشريحة 28: أوجه اللغات)
 
 - **static semantics (الدلالات الساكنة)**: أي السلاسل الصحيحة الصياغة لها معنى؟
-  - الإنجليزية: «I are hungry» ← syntactically valid، لكن فيها **static semantic error (خطأ في الدلالات الساكنة)**.
+  - الإنجليزية: «I are hungry» ← syntactically valid، لكن فيها **static semantic error (خطأ دلالي ساكن)**.
   - لغة البرمجة: `"hi"+5` ← syntactically valid، لكن فيها static semantic error.
 
 ## Slide 29: **Aspects of languages 4** (الشريحة 29: أوجه اللغات)
