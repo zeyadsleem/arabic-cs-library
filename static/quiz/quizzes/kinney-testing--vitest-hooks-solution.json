@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«beforeEach»"
+      "explanation": "الخطّاف beforeEach يُنشئ Character قبل كل اختبار، فيبدأ كل اختبار بحالة نظيفة لا تتسرّب إليها حالة الاختبار السابق."
     },
     {
       "id": "vhs-name",

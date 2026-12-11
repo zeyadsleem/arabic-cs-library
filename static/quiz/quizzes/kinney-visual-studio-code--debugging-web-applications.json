@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«\"type\": \"chrome»"
+      "explanation": "الإعداد يحدّد النوع chrome، أي أن المُنقّح هو متصفح Chrome عبر إضافة التنقيح المرفقة بـ Visual Studio Code."
     }
   ]
 }

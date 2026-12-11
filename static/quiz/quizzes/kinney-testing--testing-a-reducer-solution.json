@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«import reducer»"
+      "explanation": "المثال يستورد reducer وadd وremove وtoggle من ملف المخفّض، ثم يختبر كل انتقال حالة على حدة."
     },
     {
       "id": "trs-kinds",
