@@ -110,7 +110,7 @@
     },
     {
       "en": "cache behavior",
-      "ar": "سلوك الذاكرة المؤقتة",
+      "ar": "سلوك التخزين المؤقت",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
@@ -256,7 +256,7 @@
     },
     {
       "en": "dependencies",
-      "ar": "الاعتماديات",
+      "ar": "اعتماديات",
       "firstPage": "enterprise-ui--architectural-linting-exercise"
     },
     {
@@ -961,7 +961,7 @@
     },
     {
       "en": "tokens",
-      "ar": "الرموز",
+      "ar": "رموز",
       "firstPage": "figma--number-variable-tokens"
     },
     {
@@ -1082,6 +1082,16 @@
     {
       "en": "zone apex",
       "ar": "جذر المنطقة",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "observability",
+      "ar": "الرصدية",
+      "firstPage": "enterprise-ui--observability"
+    },
+    {
+      "en": "origin access control",
+      "ar": "التحكم في الوصول إلى الأصل",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     }
   ]

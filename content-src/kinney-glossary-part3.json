@@ -1475,7 +1475,7 @@
     },
     {
       "en": "layout",
-      "ar": "التخطيط",
+      "ar": "تخطيط",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     {
       "en": "prompts",
-      "ar": "التوجيه",
+      "ar": "الأوامر",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2905,7 +2905,7 @@
     },
     {
       "en": "tokens",
-      "ar": "الرموز",
+      "ar": "رموز",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -3232,6 +3232,16 @@
       "en": "yielding",
       "ar": "التنازل",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "Module Federation",
+      "ar": "اتحاد الوحدات",
+      "firstPage": "react-performance--micro-frontend-performance"
+    },
+    {
+      "en": "batching",
+      "ar": "التجميع",
+      "firstPage": "python-ai--decoders"
     }
   ],
   "notes": [

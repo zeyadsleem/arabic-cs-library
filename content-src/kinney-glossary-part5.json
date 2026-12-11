@@ -275,7 +275,7 @@
     },
     {
       "en": "container queries",
-      "ar": "استعلامات الحاويات",
+      "ar": "استعلامات الحاوية",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -365,7 +365,7 @@
     },
     {
       "en": "dependencies",
-      "ar": "الاعتماديات",
+      "ar": "اعتماديات",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -575,7 +575,7 @@
     },
     {
       "en": "gaps",
-      "ar": "الفجوات",
+      "ar": "المسافات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -701,7 +701,7 @@
     },
     {
       "en": "layout",
-      "ar": "التخطيط",
+      "ar": "تخطيط",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },

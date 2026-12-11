@@ -23198,7 +23198,7 @@
       },
       {
         "en": "container queries",
-        "ar": "استعلامات الحاويات",
+        "ar": "استعلامات الحاوية",
         "firstPage": "tailwind--building-a-dashboard",
         "firstSection": "tailwind"
       },
@@ -23603,7 +23603,7 @@
       },
       {
         "en": "dependencies",
-        "ar": "الاعتماديات",
+        "ar": "اعتماديات",
         "firstPage": "enterprise-ui--architectural-linting-exercise"
       },
       {
@@ -24482,7 +24482,7 @@
       },
       {
         "en": "gaps",
-        "ar": "الفجوات",
+        "ar": "المسافات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -25271,7 +25271,7 @@
       },
       {
         "en": "layout",
-        "ar": "التخطيط",
+        "ar": "تخطيط",
         "firstPage": "python-ai--image-to-image"
       },
       {
@@ -26094,6 +26094,11 @@
         "firstPage": "aws--what-is-a-cdn"
       },
       {
+        "en": "origin access control",
+        "ar": "التحكم في الوصول إلى الأصل",
+        "firstPage": "aws--pointing-a-domain-to-cloudfront"
+      },
+      {
         "en": "Origin Access Control",
         "ar": "التحكم في الوصول إلى الأصل",
         "firstPage": "aws--creating-and-configuring-a-bucket"
@@ -26590,7 +26595,7 @@
       },
       {
         "en": "prompts",
-        "ar": "التوجيه",
+        "ar": "الأوامر",
         "firstPage": "python-ai--image-generation"
       },
       {
@@ -28440,7 +28445,7 @@
       },
       {
         "en": "tokens",
-        "ar": "الرموز",
+        "ar": "رموز",
         "firstPage": "figma--number-variable-tokens"
       },
       {
