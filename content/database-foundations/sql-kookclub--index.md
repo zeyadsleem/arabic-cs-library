@@ -1,5 +1,5 @@
 ---
-title: "تمارين SQL على قاعدة بيانات نادٍ للطبخ"
+title: "Exercises SQL on database for a cooking club (تمارين SQL على قاعدة بيانات نادٍ للطبخ)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_kookclub/
 ---

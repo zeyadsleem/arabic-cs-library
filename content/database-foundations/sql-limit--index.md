@@ -1,5 +1,5 @@
 ---
-title: "جملة LIMIT"
+title: "The LIMIT clause (جملة LIMIT)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_limit/
 ---

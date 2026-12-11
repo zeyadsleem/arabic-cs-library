@@ -1,5 +1,5 @@
 ---
-title: "من السؤال إلى البيانات"
+title: "From question to data (من السؤال إلى البيانات)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_vraag_naar_data/
 ---

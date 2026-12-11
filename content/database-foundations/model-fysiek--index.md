@@ -1,5 +1,5 @@
 ---
-title: "نموذج البيانات الفيزيائي"
+title: "Physical data model (نموذج البيانات الفيزيائي)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_fysiek/
 ---

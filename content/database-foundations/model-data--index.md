@@ -1,5 +1,5 @@
 ---
-title: "البيانات والمعلومات"
+title: "Data and information (البيانات والمعلومات)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_data/
 ---
