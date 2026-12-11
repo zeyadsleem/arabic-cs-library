@@ -328,7 +328,7 @@ __حقائق أساسية عن الدوال:__
 
 * إذا كانت $S$ و$T$ مجموعتَين منتهيتين غير خاليتين، فإنّ الشروط التالية متكافئة فيما بينها: __(a)__ $|S| \leq |T|$، __(b)__ هناك دالة حقنة $F:S \rightarrow T$، و__(c)__ هناك دالة مغطّية $G:T \rightarrow S$. وهذه التكافئات تتحقّق في الحقيقة حتى لو كانت $S$ و$T$ _لا نهائيتين_. وفي حالة المجموعات اللانهائية يكون الشرط __(b)__ (أو بما يكافئه __(c)__) هو _التعريفَ_ المقبول عادةً لعبارة $|S| \leq |T|$.
 
-![/images/introtcs/lec_00_1_math_background-3.webp](/images/introtcs/original-functionsdiagram.webp){#functionsdiagrampng .margin  }
+![رسم موجَّه يمثّل ثلاث دوال منتهية F وG وH: F شاملة (onto)، وG متباينة (one-to-one)، وH ليست شاملة ولا متباينة](/images/introtcs/original-functionsdiagram.webp){#functionsdiagrampng .margin  }
 
 > ### { .pause }
 تجد براهين هذه النتائج في متون الرياضيات المتقطّعة، ومن بينها على سبيل المثال القسم 4.5 في [ملاحظات Lehman-Leighton-Meyer](https://cs121.boazbarak.org/LLM_data_types.pdf).
@@ -357,7 +357,7 @@ _الرسوم البيانية_ (graphs) حاضرة في كلّ مكان في ع
 
 للرسوم البيانية نوعان أساسيّان: _غير موجّهة_ (undirected) و_موجّهة_ (directed).^[من الممكن، وأحيانًا مفيد، أن نفكّر في الرسم البياني غير الموجّه على أنه الحالة الخاصّة من الرسم البياني الموجّه التي تملك خاصّيةً خاصة، هي أنّه لكلّ زوج $u,v$ إمّا كان الضلعان $(u,v)$ و$(v,u)$ حاضرين معًا أو لم يكن أيٌّ منهما حاضرًا. غير أنّ هناك فرقًا جوهريًا في كثير من السياقات بين الرسوم البيانية غير الموجّهة والموجّهة، ولذلك فإنّ الأفضل عادةً التفكير فيها بوصفها فئتين منفصلتين.]
 
-![/images/introtcs/lec_00_1_math_background-4.webp](/images/introtcs/original-graphsexampe.webp){#graphsexampefig .margin offset="1.5in"}
+![مثال على رسم غير موجَّه رؤوسه 1 و2 و3 و4، وعلى رسم موجَّه رؤوسه a وb وc](/images/introtcs/original-graphsexampe.webp){#graphsexampefig .margin offset="1.5in"}
 
 
 > ### {.definition title="الرسوم البيانية غير الموجّهة" #undirgraph}
@@ -394,7 +394,7 @@ _الرسوم البيانية_ (graphs) حاضرة في كلّ مكان في ع
 يمكن بيان [simplepathlem](#simplepathlem){.ref} بأنّنا «نختصر» أيّ مسار غير بسيط من $u$ إلى $v$ يتكرّر فيه الرأس $w$ نفسه مرّتين، فنزيل هذا التكرار (راجع [shortcutpathfig](#shortcutpathfig){.ref}).
 ويُعدّ تحويل هذا الاستدلال الحدسي إلى برهان رسميّ تمرينًا جيّدًا:
 
-![/images/introtcs/lec_00_1_math_background-5.webp](/images/introtcs/original-shortcutpath.webp){#shortcutpathfig}
+![مسار من u إلى v يمرّ بالرأس w مرتين، وكيف يُختصر بحذف الحلقة من w إلى نفسها ليصبح المسار يمرّ بها مرة واحدة](/images/introtcs/original-shortcutpath.webp){#shortcutpathfig}
 
 ::: {.solvedexercise title="للرؤوس المتّصلة مسارات بسيطة" #simplepathlemex}
 أثبت [simplepathlem](#simplepathlem){.ref}
@@ -602,7 +602,7 @@ for (int j=0 ; j<n ; j=j+1) {
 ونقول إنّ $F =\omega(G)$ إذا كانت $G=o(F)$.
 :::
 
-![/images/introtcs/lec_00_1_math_background-6.webp](/images/introtcs/original-nvsnsquared.webp){#nvsnsquaredfig .margin  }
+![مقارنة بين زمن تنفيذ خوارزميتين: A بزمن خطّي وB بزمن تربيعي، حيث تتفوّق B على المدخلات الصغيرة ثم يتجاوزها A عند المدخلات الكبيرة](/images/introtcs/original-nvsnsquared.webp){#nvsnsquaredfig .margin  }
 
 
 غالبًا ما يكون من الملائم استعمال «دوالّ مجهولة الاسم» في سياق ترميز $O$.
@@ -799,7 +799,7 @@ __«من دون خسارة عامّة» (w.l.o.g):__ قد يكون هذا الم
 وتُعرف هذه النتيجة بـ[الفرز الطوبولوجي](https://goo.gl/QUskBc)، وهي مستعملة في تطبيقات كثيرة، منها جدولة المهمّات، وأنظمة البناء، وإدارة حزم البرمجيات، وحسابات خلايا جداول البيانات، وكثير غيرها (راجع [topologicalsortfig](#topologicalsortfig){.ref}).
 والواقع أنّنا سنستعملها نحن أيضًا لاحقًا في هذا الكتاب.
 
-![/images/introtcs/lec_00_1_math_background-7.webp](/images/introtcs/original-topologicalsort.webp){#topologicalsortfig   }
+![رسم موجَّه لمتطلبات سابقة بين مقرّرات دراسية، مع ترتيبها الطبقي (topological sort) على فصول دراسية](/images/introtcs/original-topologicalsort.webp){#topologicalsortfig   }
 
 نبدأ بالتعريف التالي. الطبقيّة (layering) لرسم بياني موجّه هي وسيلة لإسناد كلّ رأس $v$ عددًا طبيعيًا (يقابل طبقته)، بحيث يكون جيران $v$ الواردون في طبقات ذات أرقام أصغر من طبقة $v$، ويكون جيران $v$ الصادرون في طبقات ذات أرقام أكبر.
 والتعريف الرسميّ هو على النحو التالي:
@@ -858,7 +858,7 @@ $$
 
 
 
-![/images/introtcs/lec_00_1_math_background-8.webp](/images/introtcs/original-topologicalsortexamples.webp){#topsortexamplesfig .margin  }
+![أمثلة على رسوم موجَّهة عديمة الحلقات من رأس واحد ورأسين وثلاثة رؤوس، مع توزيع صحيح لها على طبقات](/images/introtcs/original-topologicalsortexamples.webp){#topsortexamplesfig .margin  }
 
 
 _الحَث_ (induction) ليس سوى تطبيق [قاعدة الاستدلال modus ponens](https://en.wikipedia.org/wiki/Modus_ponens) البديهية، التي تقول إنّه إذا كان
