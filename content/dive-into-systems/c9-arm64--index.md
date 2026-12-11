@@ -636,6 +636,28 @@ int getSmallest(int x, int y) {
 
 **الجدول 2. تنسيق عبارة if القياسي وصيغة goto المكافئة لها.**
 
+<table id="StandardGotoIfa64">
+<thead>
+<tr><th>عبارة if في C</th><th>صيغة goto المكافئة من المصرّف</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>if (condition) {
+    then_statement;
+}
+else {
+    else_statement;
+}</code></pre></td><td><pre><code>if (!condition) {
+        goto else;
+    }
+    then_statement;
+    goto done;
+else:
+    else_statement;
+done:</code></pre></td></tr>
+</tbody>
+</table>
+
+
 **عبارة if في C**
 
 ```c
@@ -1078,6 +1100,8 @@ int sumUp(int n){
 | `blr R ` | تضع `x30 = pc + 4` وتضع `pc = R` |
 | `ret` | تعيد القيمة في `x0` وتضع `pc = x30` |
 
+{#FunctionManagementa64}
+
 وتؤدي التعليمتان `bl` و`ret` دورًا بارزًا في عملية استدعاء دالة لأخرى. فكلتا التعليمتين تعدّل مؤشر التعليمة (السجل `pc`). وعندما تنفّذ الدالة المستدعية التعليمة `bl`، تُحفظ قيمة `pc + 4` في السجل `x30` لتمثّل عنوان العودة، أي عنوان البرنامج الذي تستأنف عنده الدالة المستدعية تنفيذها بمجرد انتهاء الدالة المستدعاة. كما تستبدل التعليمة `bl` قيمة `pc` بعنوان الدالة المستدعاة.
 
 وتعيد التعليمة `ret` قيمة `pc` إلى القيمة المحفوظة في `x30`، فتضمن أن يستأنف البرنامج تنفيذه عند عنوان البرنامج المحدد في الدالة المستدعية. وتُخزَّن أي قيمة تعيدها الدالة المستدعاة في السجل `x0` أو السجل المكوّن `w0`. والتعليمة `ret` هي عادةً آخر تعليمة تُنفَّذ في أي دالة.
@@ -1270,6 +1294,29 @@ printf("x is %d\n", x);
 لنعد إلى مسألة جمع مجموعة الأعداد الصحيحة الموجبة من 1 إلى *n*. ناقشنا في أقسام سابقة دالة `sumUp` لإنجاز هذه المهمة. ويعرض [الجدول 1](#RecursiveSuma64) دالة مرتبطة تُسمى `sumDown` تجمع الأعداد بالترتيب العكسي (من *n* إلى 1)، ومكافئها العودي:
 
 **الجدول 1. النسخة التكرارية والنسخة العودية من دالة `sumDown`.**
+
+<table id="RecursiveSuma64">
+<thead>
+<tr><th>النسخة التكرارية</th><th>النسخة التعاودية</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>int sumDown(int n) {
+    int total = 0;
+    int i = n;
+    while (i > 0) {
+        total += i;
+        i--;
+    }
+    return total;
+}</code></pre></td><td><pre><code>int sumr(int n) {
+    if (n <= 0) {
+        return 0;
+    }
+    return n + sumr(n-1);
+}</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **تكرارية**
 
