@@ -2033,6 +2033,21 @@
     "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
     "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
     "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
-    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json"
+    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json",
+    "/book/how-to-write-go-code/code-organization/index/": "quizzes/how-to-write-go-code-code-organization--index.json",
+    "/book/how-to-write-go-code/testing/index/": "quizzes/how-to-write-go-code-testing--index.json",
+    "/book/how-to-write-go-code/your-first-program/index/": "quizzes/how-to-write-go-code-your-first-program--index.json",
+    "/book/nand2tetris-1/project01/index/": "quizzes/nand2tetris-1-project01--index.json",
+    "/book/nand2tetris-1/project02/index/": "quizzes/nand2tetris-1-project02--index.json",
+    "/book/nand2tetris-1/project03/index/": "quizzes/nand2tetris-1-project03--index.json",
+    "/book/nand2tetris-1/project04/index/": "quizzes/nand2tetris-1-project04--index.json",
+    "/book/nand2tetris-1/project05/index/": "quizzes/nand2tetris-1-project05--index.json",
+    "/book/nand2tetris-1/project06/index/": "quizzes/nand2tetris-1-project06--index.json",
+    "/book/nand2tetris-2/project07/index/": "quizzes/nand2tetris-2-project07--index.json",
+    "/book/nand2tetris-2/project08/index/": "quizzes/nand2tetris-2-project08--index.json",
+    "/book/nand2tetris-2/project09/index/": "quizzes/nand2tetris-2-project09--index.json",
+    "/book/nand2tetris-2/project10/index/": "quizzes/nand2tetris-2-project10--index.json",
+    "/book/nand2tetris-2/project11/index/": "quizzes/nand2tetris-2-project11--index.json",
+    "/book/nand2tetris-2/project12/index/": "quizzes/nand2tetris-2-project12--index.json"
   }
 }

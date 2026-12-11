@@ -1,0 +1,71 @@
+{
+  "id": "nand2tetris-1/project05/index",
+  "title": "Project 5: Computer Architecture (المشروع 5: معمارية الحاسوب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "top-level-chip",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي شريحة ينتهي البناء في هذا المشروع؟",
+      "options": [
+        "شريحة CPU",
+        "شريحة Computer",
+        "شريحة Memoryشريحة الذاكرة Memory",
+        "شريحة ROM32K"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أكمل بناء CPU Hack ومنصة Hack Hardware Platform، وصولاً إلى شريحة Computer الأعلى مستوىً»، وهي التي تجمع المعالجة والتخزين في منصة واحدة."
+    },
+    {
+      "id": "test-parts-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُنصح باختبار Memory وCPU منفصلتين قبل شريحة Computer؟",
+      "options": [
+        "لأنّ المحاكي لا يستطيع تحميل Computer.hdl قبل اختبارهما",
+        "لأنّ ملفات المقارنة الخاصة بهما تُستخدم لاحقًا في اختبار Computer",
+        "لأنّ Computer تُبنى منهما بالترتيب نفسه، فتصحيحهما يصحّحها",
+        "لأنّ عزل الأعطال قبل الدمج أسهل من تشخيصها في الشريحة الكلية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«من المهم اختبار هاتين الشريحتين على حدة قبل الانتقال إلى بناء شريحة Computer الكلية»، ثم تُختبر Computer بتشغيل برامج حقيقية بلغة آلة Hack."
+    },
+    {
+      "id": "max-program",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله برنامج Max.hack في اختبار Computer؟",
+      "options": [
+        "يحسب أكبر قيمة بين RAM[0] وRAM[1] ويكتبها في RAM[2]",
+        "يجمع ثابتَي 2 و3 ويكتب الناتج في RAM[0] ثم يتوقف عن التنفيذ",
+        "يرسم مستطيلًا عرضه 16 بكسل وطوله RAM[0]",
+        "ينسخ RAM[0] إلى RAM[1] ثم يصفّر RAM[0]"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجدول يصفه: «يحسب أكبر قيمة بين RAM[0] وRAM[1] ويكتب الناتج في RAM[2]»، ويُختبر بـComputerMax.tst وComputerMax.cmp."
+    },
+    {
+      "id": "external-tests",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يميّز اختبارات -external البديلة؟",
+      "options": [
+        "أنّها تعمل على عتاد حقيقي لا على المحاكي",
+        "أنّها تختبر ROM فقط دون RAM",
+        "أنّها أقل شمولًا وتعتمد على شرائح مدمجة",
+        "أنّها تحتاج نسخة معدّلة من ملف .cmp"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الاختبارات البديلة موصوفة بأنّها «أقل شمولاً لكنه يتطلب استخدام RAM16K المدمجة فقط»، وأحدها «لا يتطلب استخدام أي من الشرائح المدمجة»، أي إنّها مقايضة بين الشمول والاعتماد على المدمج."
+    }
+  ]
+}
