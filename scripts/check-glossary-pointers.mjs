@@ -61,24 +61,111 @@ function skeleton(word) {
     .replace(/[اأإآٱوىيءة]/g, '');
 }
 
+// Ratio of the longest common subsequence to the longer of the two strings.
+// A word and its own plural keep most of their consonants in order; a different
+// word that happens to share a root does not.
+function withinOneEdit(a, b) {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  let j = 0;
+  let edits = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) {
+      i += 1;
+      j += 1;
+      continue;
+    }
+    edits += 1;
+    if (edits > 1) return false;
+    if (a.length > b.length) i += 1;
+    else if (b.length > a.length) j += 1;
+    else {
+      i += 1;
+      j += 1;
+    }
+  }
+  if (i < a.length || j < b.length) edits += 1;
+  return edits <= 1;
+}
+
+// The first and last consonant of a word survive its inflection: هجوم / هجمات
+// both open on ه and close on م. A word that merely shares letters with another
+// usually does not, which is what separates مخطّط from فخطوط.
+function sameEnds(a, b) {
+  if (!a.length || !b.length) return false;
+  const end = (word) => {
+    const last = word[word.length - 1];
+    return last === 'ة' || last === 'ه' ? 'ت' : last;
+  };
+  return a[0] === b[0] && end(a) === end(b);
+}
+
+function similarity(a, b) {
+  if (!a || !b) return 0;
+  const rows = a.length + 1;
+  const cols = b.length + 1;
+  const table = Array.from({ length: rows }, () => new Array(cols).fill(0));
+  for (let i = 1; i < rows; i += 1) {
+    for (let j = 1; j < cols; j += 1) {
+      table[i][j] = a[i - 1] === b[j - 1] ? table[i - 1][j - 1] + 1 : Math.max(table[i - 1][j], table[i][j - 1]);
+    }
+  }
+  return table[rows - 1][cols - 1] / Math.max(a.length, b.length);
+}
+
+const INFLECTION = 0.6;
+
 function pageInflection(pageText, headword) {
   const wanted = headword.split(' ').map(skeleton).filter((part) => part.length >= 2);
   if (!wanted.length) return null;
   const words = pageText.split(/[^\u0621-\u064A]+/).filter(Boolean);
+  const plain = new Set(words.map((word) => word.replace(/[\u064B-\u0652\u0670\u0640]/g, '')));
   const folded = new Set(words.map(fold));
   // Every word of the headword has to have a counterpart on the page; they do
   // not have to be the same word, because an إضافة inflects on more than one
   // word at a time (قائمة مترابطة against القوائم المترابطة).
-  const hits = [];
-  for (const part of wanted) {
-    const hit = words.find((word) => {
-      const sk = skeleton(word);
-      return sk.length >= 2 && (sk.includes(part) || part.includes(sk));
-    });
-    if (!hit) return null;
-    hits.push(hit);
+  if (folded.has(headword)) return null;
+  // Two tiers. A word and another number of it share their consonants exactly
+  // once the weak letters are gone (هجوم / هجمات, مسألة / مسائل, وسيط /
+  // الوسائط), and that is closed. A word that only scores well on shared
+  // letters may be a different word altogether (مخطّط against فخطوط, تجويع
+  // against التجميع), so it is reported apart and named.
+  const skeletons = new Map();
+  for (const word of words) {
+    const sk = skeleton(word);
+    if (sk.length >= 2 && !skeletons.has(sk)) skeletons.set(sk, word);
   }
-  return folded.has(headword) ? null : hits.join(' ');
+  const exactHits = [];
+  const looseHits = [];
+  let weakest = 1;
+  for (const part of wanted) {
+    const exact = skeletons.get(part);
+    if (exact) {
+      exactHits.push(exact);
+      looseHits.push(exact);
+      continue;
+    }
+    let best = null;
+    let bestScore = 0;
+    for (const word of words) {
+      const sk = skeleton(word);
+      if (!sameEnds(part, sk) || !withinOneEdit(part, sk)) continue;
+      const score = similarity(part, sk);
+      if (score > bestScore) {
+        bestScore = score;
+        best = word;
+      }
+    }
+    if (!best || bestScore < INFLECTION) return null;
+    weakest = Math.min(weakest, bestScore);
+    looseHits.push(best);
+  }
+  const literal = headword
+    .split(' ')
+    .filter((part) => part.length >= 2)
+    .every((part) => plain.has(part));
+  return { words: looseHits.join(' '), exact: exactHits.length === wanted.length, literal, score: weakest };
 }
 
 function arabicLetterCount(text) {
@@ -107,7 +194,7 @@ function checkCourse(course) {
   const data = JSON.parse(fs.readFileSync(glossaryPath, 'utf8'));
   const rows = data.terms || [];
   const pageCache = new Map();
-  const findings = { noFirstPage: [], pageMissing: [], stubPage: [], otherNumber: [], headwordMissing: [] };
+  const findings = { noFirstPage: [], pageMissing: [], stubPage: [], otherNumber: [], suspicious: [], headwordMissing: [] };
 
   for (const row of rows) {
     const raw = String(row.firstPage || '').trim();
@@ -137,7 +224,9 @@ function checkCourse(course) {
     }
     if (page.folded.includes(headword)) continue;
     const inflection = pageInflection(page.raw, headword);
-    if (inflection) findings.otherNumber.push({ row, raw, inflection });
+    if (inflection && inflection.exact) findings.otherNumber.push({ row, raw, inflection: inflection.words });
+    else if (inflection)
+      findings.suspicious.push({ row, raw, inflection: inflection.words, score: inflection.score, literal: inflection.literal });
     else findings.headwordMissing.push({ row, raw });
   }
 
@@ -151,15 +240,20 @@ function printResult(result) {
     findings.pageMissing.length +
     findings.stubPage.length +
     findings.otherNumber.length +
+    findings.suspicious.length +
     findings.headwordMissing.length;
   console.log(
-    `${course}: ${rows} rows, ${total} flagged — no firstPage ${findings.noFirstPage.length}, page missing ${findings.pageMissing.length}, stub page ${findings.stubPage.length}, other number ${findings.otherNumber.length}, headword absent ${findings.headwordMissing.length}`,
+    `${course}: ${rows} rows, ${total} flagged — no firstPage ${findings.noFirstPage.length}, page missing ${findings.pageMissing.length}, stub page ${findings.stubPage.length}, other number ${findings.otherNumber.length}, suspicious ${findings.suspicious.length}, headword absent ${findings.headwordMissing.length}`,
   );
   for (const row of findings.noFirstPage) console.log(`  no firstPage      ${row.en} = ${row.ar}`);
   for (const { row, raw } of findings.pageMissing) console.log(`  page missing      ${row.en} = ${row.ar} -> ${raw}`);
   for (const { row, raw } of findings.stubPage) console.log(`  stub page         ${row.en} = ${row.ar} -> ${raw}`);
   for (const { row, raw, inflection } of findings.otherNumber)
     console.log(`  other number      ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`);
+  for (const { row, raw, inflection, score, literal } of findings.suspicious)
+    console.log(
+      `  suspicious ${score.toFixed(2)} ${literal ? 'literal ' : 'nofull  '} ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`,
+    );
   for (const { row, raw } of findings.headwordMissing)
     console.log(`  headword missing  ${row.en} = ${row.ar} -> ${raw}`);
 }
@@ -187,13 +281,14 @@ if (json) {
       acc.pageMissing += r.findings.pageMissing.length;
       acc.stubPage += r.findings.stubPage.length;
       acc.otherNumber += r.findings.otherNumber.length;
+      acc.suspicious += r.findings.suspicious.length;
       acc.headwordMissing += r.findings.headwordMissing.length;
       return acc;
     },
-    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, otherNumber: 0, headwordMissing: 0 },
+    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, otherNumber: 0, suspicious: 0, headwordMissing: 0 },
   );
   console.log(
-    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, other number ${totals.otherNumber}, headword absent ${totals.headwordMissing}`,
+    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, other number ${totals.otherNumber}, suspicious ${totals.suspicious}, headword absent ${totals.headwordMissing}`,
   );
 }
 
