@@ -57,7 +57,7 @@
       "difficulty": 3,
       "prompt": "لماذا تكون القيمة image.Rectangle؟",
       "options": [
-        "لأن At يعيد Rectangle أيضًا",
+        "لأن At يعيد Rectangle",
         "لأن التصريح داخل حزمة image",
         "لأن Rectangle اسم بديل لـ int",
         "لأن الواجهة تُنفَّذ خارج الحزمة"
