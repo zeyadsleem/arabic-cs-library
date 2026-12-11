@@ -2,7 +2,7 @@
 title: "Tracing and middleware setup (التتبّع والاتصال بقاعدة البيانات والترحيلات)"
 ---
 
-## تتبّع متعدّد
+## Multiple tracers (تتبّع متعدّد)
 
 مشغّل pgx يسمح بتسجيل متتبّعات (tracers) تُستدعى عند بداية كل استعلام ونهايته. ولأننا نريد متتبّعًا للتطوير وآخر للإنتاج، نغلّفهما في واحد:
 
@@ -35,7 +35,7 @@ func (mt *multiTracer) TraceQueryEnd(ctx context.Context, conn *pgx.Conn, data p
 
 و`TraceQueryStart` تُعيد سياقًا، وهذا هو بيت القصيد: البيانات التي يضيفها المتتبّع (معرّف التتبّع، ومعرّف النطاق) تُحمَل في السياق وتنتقل مع الطلب عبر المعالج والخدمة والمستودع، بلا تمرير يدوي لكل دالة. وهذا ما يجعل الخط الزمني لطلب واحد مرئيًا كاملًا في منصة الرصد.
 
-## بناء سلسلة الاتصال
+## Building the connection string (بناء سلسلة الاتصال)
 
 اسم المستخدم وكلمة المرور لا يُوضعان في الرابط كما هما. كلمة المرور تُرمَّز أولًا:
 
@@ -54,7 +54,7 @@ dsn := fmt.Sprintf("postgres://%s:%s@%s/%s?sslmode=%s",
 
 بدون `url.QueryEscape` يفشل الاتصال بكلمة مرور فيها `@` أو `/` أو `#`، والخطأ الناتج لا يقول السبب. و`net.JoinHostPort` يتولّى الحالة التي يكون فيها العنوان IPv6 ويحتاج أقواسًا.
 
-## المجمّع والمتتبّعات
+## The pool and the tracers (المجمّع والمتتبّعات)
 
 ```go
 if loggerService != nil && loggerService.GetApplication() != nil {
@@ -103,7 +103,7 @@ func (db *Database) Close() error {
 
 إغلاق العملية دون إغلاق المجمّع يُنتج اتصالات معلّقة على الخادم، ومع تكرار النشر تتراكم.
 
-## الترحيلات داخل التطبيق
+## Migrations inside the application (الترحيلات داخل التطبيق)
 
 أمر `tern` من الطرفية يعمل على جهازك، لكنه لا يعمل على خادم الإنتاج. لذلك تُضمَّن ملفات الترحيل في الملف التنفيذي نفسه:
 
@@ -128,13 +128,13 @@ func Migrate(ctx context.Context, logger *zerolog.Logger, cfg *config.Config) er
 
 `go:embed` تُضمّن محتوى المجلد في الملف التنفيذي وقت البناء، فيصل الترحيل مع النشر ويُطبَّق عند الإقلاع. ولا حاجة إلى اتصال SSH بالخادم ولا إلى تثبيت أداة عليه.
 
-## صعود فقط، بلا نزول
+## Up only, no down (صعود فقط، بلا نزول)
 
 ملف الترحيل يحتوي قسمين: صعود (up) وهبوط (down). والملاحظة من التجربة أن قسم الهبوط قلّ استخدامه كثيرًا. فإن أردت التراجع عن تغيير، اكتب ترحيلًا جديدًا يُصلح ما أفسده السابق، بدل العودة خطوة إلى الوراء. هذا أسلم لأن حالة قاعدة الإنتاج لا تعود كما كانت بعد كتابات جديدة، والتراجع يفترض أنها عادت.
 
 ![لقطة من الفيديو: التتبّع والمهام الخلفية والبريد](/images/go-production/tracing-jobs-email.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Production grade Go from scratch: Tracing, migrations](https://www.youtube.com/watch?v=E4CSP_KixPM&t=3600s)
 - [pgx tracers](https://pkg.go.dev/github.com/jackc/pgx/v5#QueryTracer) و[pgxpool](https://pkg.go.dev/github.com/jackc/pgx/v5/pgxpool)

@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=0s"
 ---
 
-## ما هذه الوثيقة ولماذا
+## What this document is and why (ما هذه الوثيقة ولماذا)
 
 [Effective Go](https://go.dev/doc/effective_go) كتبها فريق Go نفسه، لا مدرّب خارجي. سبب كتابتها أنّ الناس جاءوا إلى Go من لغات أخرى كثيرة، وبدأوا يطبّقون عليها أعراف لغاتهم السابقة، فأنتجوا شيفرة تعمل لكنها ليست Go. الوثيقة تقول كيف تُكتب Go على طريقتها.
 
@@ -31,7 +31,7 @@ source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=0s"
 
 ![لقطة من الفيديو: فلسفة Go وتنسيقها وأسماؤها](/images/go-production/effective-philosophy.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=177s) — أقسام «Philosophy and guidelines» و«Formatting with gofmt» و«Naming conventions»
 - [Effective Go](https://go.dev/doc/effective_go) — الوثيقة كاملة

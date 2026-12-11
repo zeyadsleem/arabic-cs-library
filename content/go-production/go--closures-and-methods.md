@@ -27,7 +27,7 @@ compute(math.Pow)   // 81
 
 لاحظ أنّ المعامل يُكتب بتوقيعه لا باسمه: `func(float64, float64) float64`. وأي دالة بهذا التوقيع تصلح، سواء كانت من كودك أو من المكتبة القياسية مثل `math.Pow`. هذا النوع من التركيب هو أساس كثير من أنماط Go: وسطاء الخادم (middleware) دوال تأخذ دالة وتُعيد دالة، ومعالجات الأخطاء، وخيارات التهيئة.
 
-## الإغلاق
+## Closures (الإغلاق)
 
 الإغلاق (closure) دالة داخلية تحتفظ بمتغيّرات الدالة الخارجية بعد أن تعود:
 
@@ -99,7 +99,7 @@ func (v *Vertex) Scale(f float64) { // مؤشر: التعديل يصل
 
 ![لقطة من الفيديو: الدوال المجهولة والإغلاقات والطرائق](/images/go-production/closures-and-methods.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=12850s) — أقسام «anonymous functions» و«closure» و«methods»
 - [A Tour of Go: Function values](https://go.dev/tour/moretypes/24) و[Methods](https://go.dev/tour/methods/1) و[Pointer receivers](https://go.dev/tour/methods/4)

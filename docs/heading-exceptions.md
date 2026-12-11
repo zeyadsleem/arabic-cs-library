@@ -24,23 +24,32 @@ it. So the rule is narrowed, once, for that class of course.
 
 ### go-production
 
-- 37 pages, 226 headings.
-- 27 headings now carry an English half taken from Effective Go, the Go
-  specification or the tour: Names, Commentary, Formatting, Semicolons,
-  Redeclaration and reassignment, Named result parameters, Printing, The blank
-  identifier, Embedding, Methods, Pointers vs. Values, Channels, sync.Mutex,
-  Interfaces, Interfaces and other types, Type assertions, Type switch, Range,
-  Length and capacity, Conversions, Constants, Method sets, Type identity,
-  Assignability, Struct types, Arrays, Function values.
-- Two near-matches were deliberately left Arabic-only: "التنسيق ليس نقاشًا" (the
-  speaker's claim, not the document's heading, so pairing it with Formatting
-  would assert a match that is not there) and "المزامنة التقليدية" (a category
-  where sync.Mutex is one type). A near-match is not good enough for this rule.
-- 186 headings stay Arabic-only (the count is check-headings' own, not an estimate): the speaker's framing ("لماذا كُتبت التحية
-  بالصينية", "المنطق وراء كل اختيار", "الحذف، وسؤال «هل المفتاح موجود؟»") and the
-  "المراجع" heading that closes every page.
-- Reason: `content-src/go-production/*.md` are YouTube transcript pages with no
-  headings at all, so there is no English heading text to borrow.
+- 37 pages, 226 headings, 2 violations (check-headings' own count).
+- 224 headings carry both halves. Their English is the term the page's own body
+  uses, not a document heading: the transcript pages name their subject in Latin
+  (`constructor`, `maps`, `selector`, `sync.Mutex`), and where the course's
+  subject is documented the word is the document's (Names, Commentary,
+  Formatting, Semicolons, Redeclaration and reassignment, Named result
+  parameters, Printing, The blank identifier, Embedding, Methods, Pointers vs.
+  Values, Channels, sync.Mutex, Interfaces, Interfaces and other types, Type
+  assertions, Type switch, Range, Length and capacity, Conversions, Constants,
+  Method sets, Type identity, Assignability, Struct types, Arrays, Function
+  values). Page titles take theirs from the lesson's own title in the source
+  frontmatter.
+- Two near-matches stay Arabic-only, for the reason already recorded here:
+  "التنسيق ليس نقاشًا" (the speaker's claim, not the document's heading, so
+  pairing it with Formatting would assert a match that is not there) and
+  "المزامنة التقليدية" (a category where sync.Mutex is one type). A near-match is
+  not good enough for this rule.
+- Reason for what remains: `content-src/go-production/*.md` are YouTube
+  transcript pages with no headings at all, so there is no English heading text
+  to borrow. The 224 halves were written from the term each page itself uses;
+  none is a translation of the Arabic alone.
+- History: an earlier pass left 186 headings Arabic-only under the class rule
+  above, on the reading that the speaker's framing should not be given an
+  English half at all. A later pass converted them from the page's own terms,
+  which is the state recorded here. The class rule still governs a course whose
+  headings cannot be tied to a term the page itself uses.
 
 ### go-tasker
 

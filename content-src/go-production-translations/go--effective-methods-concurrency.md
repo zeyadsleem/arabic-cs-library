@@ -2,7 +2,7 @@
 title: "Initialization and init (التهيئة والطرائق والتزامن)"
 ---
 
-## ترتيب التهيئة
+## Initialisation order (ترتيب التهيئة)
 
 قبل أن يعمل أي شيء في برنامج Go، يحدث ترتيب محدّد: تُهيَّأ الحزم المستوردة أولًا بحسب تسلسل اعتمادياتها، ثم تُقيَّم متغيّرات مستوى الحزمة، ثم تُنفَّذ دوال `init`. وكل ملف يمكن أن يملك `init` خاصة به، وتُستدعى قبل أي شيء في ذلك الملف.
 
@@ -33,7 +33,7 @@ import _ "github.com/lib/pq"
 
 هذا السطر لا يجلب أسماء إلى ملفك، لكنه ينفّذ `init` الحزمة، وهو ما تحتاجه لتسجيل السائق.
 
-## فحص الواجهة وقت الترجمة
+## Interface check at compile time (فحص الواجهة وقت الترجمة)
 
 للتأكد من أن نوعًا يُحقّق واجهة، تُكتب جملة تصريح فارغة:
 
@@ -71,7 +71,7 @@ defer func() {
 
 وهذا هو الاستخدام الصحيح: حماية حدود النظام، مثل معالج HTTP، حتى لا يُسقط خطأ في طلب واحد الخادم كله. أما داخل منطق العمل فالخطأ يُعاد كقيمة، لا يُرفع كـ `panic`. والقاعدة التي يكرّرها مجتمع Go: `panic` للأخطاء البرمجية التي لا يمكن الاستمرار بعدها، و`error` لكل ما يمكن توقّعه.
 
-## القنوات كقيم
+## Channels as values (القنوات كقيم)
 
 القناة نوع، فيمكن أن تحمل قناة:
 
@@ -91,7 +91,7 @@ func worker(in <-chan request) {
 
 ![لقطة من الفيديو: التهيئة والطرائق والتزامن](/images/go-production/effective-methods-concurrency.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=2414s) — أقسام «Initialization and init» و«Blank identifier» و«Interfaces and embedding» و«Concurrency and channels» و«Panic and recover»
 - [Effective Go: The blank identifier](https://go.dev/doc/effective_go#blank) و[Embedding](https://go.dev/doc/effective_go#embedding)

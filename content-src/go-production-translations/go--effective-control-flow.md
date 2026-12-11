@@ -2,7 +2,7 @@
 title: "Semicolon insertion rules (بنى التحكّم في Go الفعّالة)"
 ---
 
-## الأسماء: تفصيل أخير
+## Names: one last detail (الأسماء: تفصيل أخير)
 
 Go تستخدم `mixedCaps` أو `MixedCaps`، ولا تستخدم الشرطة السفلية. والاختيار بين الصيغتين ليس ذوقًا: الحرف الأول الكبير يعني التصدير، فما كان داخليًا بدأ صغيرًا، وما كان مصدَّرًا بدأ كبيرًا. ولا يوجد في Go اسم مثل `user_name`؛ تُكتب `userName`.
 
@@ -21,7 +21,7 @@ if err != nil {
 
 ويمكن أن يبدأ الشرط بعبارة تنفيذ، ونطاق متغيّرها هو الكتلة وما يليها من `else if` و`else`.
 
-## معالجة الأخطاء أولًا، ثم المسار السعيد
+## Handle the error first, then the happy path (معالجة الأخطاء أولًا، ثم المسار السعيد)
 
 هذا أهم عُرف في القسم كله. الشكل المعتاد في Go ليس «إن نجح فافعل، وإلا فافعل»، بل:
 
@@ -47,7 +47,7 @@ other, err := loadB()   // err جديدة؟ لا، إسناد
 
 في السطر الثاني، `:=` لا تُنشئ `err` جديدة، لأن `err` موجودة في النطاق نفسه؛ تُنشئ `other` وتُسند إلى `err` القيمة الجديدة. هذه القاعدة مقصودة، وتسمح بإعادة استخدام متغيّر خطأ واحد في دالة طويلة بدل تسمية `err1`, `err2`. الشرط: أن يكون أحد المتغيّرات على يسار `:=` جديدًا، وإلا رفض المترجم.
 
-## الحلقات والمفاتيح
+## Loops and switches (الحلقات والمفاتيح)
 
 `for` بثلاث صور: بالتهيئة والشرط والزيادة، وبشرط وحده (وهو `while`)، وبلا شيء (لانهائية تحتاج `break` أو `return`). و`range` للمرور على القطاعات والقوائم والقنوات والنصوص.
 
@@ -68,7 +68,7 @@ default:
 
 ![لقطة من الفيديو: بنى التحكّم في Go الفعّالة](/images/go-production/effective-control-flow.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=1144s) — أقسام «Semicolon insertion» و«Control structures» و«Redeclaration and reassignment» و«For loop variants» و«Switch and type switch»
 - [Effective Go: Control structures](https://go.dev/doc/effective_go#control-structures)

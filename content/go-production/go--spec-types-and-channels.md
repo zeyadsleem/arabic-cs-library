@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=1802s"
 ---
 
-## القوائم في المواصفة
+## Maps in the specification (القوائم في المواصفة)
 
 القائمة نوع تجزئة: مفتاح وقيمة. والمفتاح يجب أن يكون نوعه قابلًا للمقارنة بـ `==` و`!=`، وإن كان المفتاح واجهة وجب أن يكون نوعها الديناميكي قابلًا للمقارنة. والطول يُقرأ بـ `len`، والحذف بـ `delete`، وتفريغ الكل بـ `clear`.
 
@@ -52,7 +52,7 @@ recv := make(<-chan int)   // استقبال فقط
 
 ![لقطة من الفيديو: تطابق الأنواع والقنوات](/images/go-production/spec-types-and-channels.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=1802s) — أقسام «Maps and channels» و«Type identity and assignability» و«Method sets»
 - [المواصفة: Map types](https://go.dev/ref/spec#Map_types) و[Channel types](https://go.dev/ref/spec#Channel_types)

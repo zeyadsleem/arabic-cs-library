@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=10300s"
 ---
 
-## خطّ أنابيب الطلب
+## The request pipeline (خطّ أنابيب الطلب)
 
 كل معالج في المشروع يكرّر الخطوات نفسها: اقرأ الجسم، وحوّله إلى بنية، وتحقّق من الحقول، ونفّذ المنطق، وأعد الاستجابة. وكتابة هذه الخطوات في كل معالج تُنتج مئات الأسطر المتشابهة. الحل في القالب هو دالة واحدة عامّة تتولاها:
 
@@ -43,7 +43,7 @@ func registerSystemRoutes(r *echo.Echo, h *handler.Handlers) {
 
 وفي القالب ثلاث دوال تغليف بحسب شكل الاستجابة: `Handle` لما يعيد JSON، و`HandleNoContent` لما لا يعيد جسمًا، و`HandleFile` لما يعيد ملفًا يُنزَّل. كل واحدة تمرّ بالمسار نفسه، ويختلف المعالج الأخير فقط.
 
-## التحقق كجزء من النوع
+## Validation as part of the type (التحقق كجزء من النوع)
 
 ```go
 type Validatable interface {
@@ -81,7 +81,7 @@ func BindAndValidate(c echo.Context, payload Validatable) error {
 
 هذه الرسائل تصل إلى الواجهة الأمامية حقلًا بحقل، فيستطيع المستخدم إصلاح الخطأ بنفسه بدل أن يرى «حدث خطأ». والقيمة الثانية في `NewBadRequestError` تُسمّى `override`: تسمح للرسالة العربية أن تحلّ محلّ النصّ الإنجليزي الافتراضي في الاستجابة.
 
-## تركيب المسارات
+## Wiring the routes (تركيب المسارات)
 
 ```go
 func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services) *echo.Echo {
@@ -168,13 +168,13 @@ func main() {
 
 ترتيب الاعتماديات هو الخريطة نفسها: المستودع يحتاج الخادم (أي المجمّع)، والخدمة تحتاج المستودع، والمعالج يحتاج الخدمة، والموجّه يحتاج المعالج. ولأن كل وحدة تُبنى مرة في `main` وتُمرَّر، لا تحتاج أي حزمة أن تعرف كيف تُبنى الأخرى. والترحيلات تُشغَّل قبل الإقلاع في كل بيئة غير محلية، فتُطبَّق على الخادم نفسه بلا خطوة يدوية.
 
-## الإغلاق اللطيف
+## Graceful shutdown (الإغلاق اللطيف)
 
 الإشارة التي توقف العملية (Ctrl+C أو إشارة من منسّق الحاويات) لا تُنهي البرنامج فورًا. تُلغى سياق الانتظار، ثم يُمنح الخادم مهلة محدودة (`DefaultContextTimeout = 30`) ليُتمّ الطلبات الجارية، ثم تُغلق قاعدة البيانات ومهام الخلفية. بلا هذا الترتيب تُقطع الطلبات في منتصفها في كل نشر، ويظهر للمستخدم خطأ في عملية كانت ستنجح.
 
 ![لقطة من الفيديو: المعالج الأساسي والتركيب النهائي](/images/go-production/main-assembly.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Production grade Go from scratch: Handlers, main](https://www.youtube.com/watch?v=E4CSP_KixPM&t=6800s)
 - [Echo: Routing](https://echo.labstack.com/docs/routing) و[Binding](https://echo.labstack.com/docs/binding)

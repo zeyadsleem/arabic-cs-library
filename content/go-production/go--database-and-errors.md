@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=2850s"
 ---
 
-## الإعدادات: ما يُفرَض وما يُختار
+## Configuration: what is forced and what is chosen (الإعدادات: ما يُفرَض وما يُختار)
 
 ملف الإعدادات في القالب يقرأ من متغيّرات البيئة عبر koanf، ويبني بنية واحدة تحتوي كل الأقسام: الخادم، وقاعدة البيانات، والتسجيل، والرصد.
 
@@ -24,7 +24,7 @@ type Config struct {
 
 السبب أن هذه الإعدادات اختيارية، والمؤشّر يفرّق بين «لم تُمرَّر» (`nil`) و«مُرِّرت بقيمة صفرية». فإن لم تُمرَّر، يُنشأ هيكل افتراضي، ثم يُضبط اسم الخدمة من بيئة التشغيل، ثم تُطبَّق قواعد التحقق على الناتج. وهذا الجزء من المشروع يُكتب مرة ولا يُلمس بعدها.
 
-## مجمّع الاتصالات
+## The connection pool (مجمّع الاتصالات)
 
 قبل الشيفرة، المبدأ: قاعدة البيانات خادم آخر، والاتصال بها يمرّ عبر TCP. فتح اتصال جديد لكل طلب يعني مصافحة جديدة في كل مرة. والمجمّع (pool) يحتفظ بعدد من الاتصالات مفتوحة ويعيد استخدامها، فيصبح التطبيق أسرع وأثقل الحمل.
 
@@ -39,7 +39,7 @@ const DatabasePingTimeout = 10
 
 حقلان فقط: المجمّع، ومسجّل غير مُصدَّر (`log`) لتوثيق ما يحدث عند الاتصال. و`DatabasePingTimeout` ثابت بالثواني يمنع انتظارًا لا نهائيًا حين تكون قاعدة البيانات غير متاحة؛ بعد عشر ثوانٍ يُبلَّغ عن الخطأ بدل أن يتعلّق الطلب.
 
-## التسجيل والرصد في ملف واحد
+## Logging and tracing in one file (التسجيل والرصد في ملف واحد)
 
 ملف التسجيل في القالب أكبر ملف، لأنه لا يخصّ التسجيل وحده: التسجيل والرصد والتتبّع تُبنى معًا.
 
@@ -77,7 +77,7 @@ func NewLoggerService(cfg *config.ObservabilityConfig) *LoggerService {
 
 و`...` بعد الشريحة هي تفريغها: تُمرَّر عناصرها وسائطَ واحدًا واحدًا. و`Shutdown` على الخدمة تُستدعى من منطق الإغلاق اللطيف، فكل وحدة تُغلق نفسها بنفسها قبل أن تُغلق العملية.
 
-## مسجّل التطبيق
+## The application logger (مسجّل التطبيق)
 
 ```go
 func NewLoggerWithService(cfg *config.ObservabilityConfig, loggerService *LoggerService) zerolog.Logger {
@@ -124,7 +124,7 @@ func NewLoggerWithService(cfg *config.ObservabilityConfig, loggerService *Logger
 
 في الإنتاج تُرسل السجلات بصيغة JSON إلى منصة الرصد. وفي التطوير تُطبع في الطرفية بصيغة مقروءة. والحقل `env` في كل سطر يجعل التمييز بين بيئتين ممكنًا في لوحة واحدة.
 
-## مسجّل لقاعدة البيانات
+## A logger for the database (مسجّل لقاعدة البيانات)
 
 البناء نفسه يستحق القراءة: عنوان الخادم يُجمَع بـ `net.JoinHostPort`، وكلمة المرور تُرمَّز قبل وضعها في الرابط، ثم يُبنى DSN ويُمرَّر إلى `pgxpool.ParseConfig`:
 
@@ -170,7 +170,7 @@ func New(cfg *config.Config, logger *zerolog.Logger, loggerService *loggerConfig
 
 ولاحظ ترتيب المتتبّعات: متتبّع الرصد أولًا، ثم متتبّع التسجيل المحلي مغلّفًا في `multiTracer`. والتسجيل المحلي مشروط بأن تكون البيئة `local`، فلا تُثقل الطرفية في الإنتاج بما يُرسَل أصلًا إلى لوحة الرصد.
 
-## الأخطاء والوسطاء
+## Errors and middleware (الأخطاء والوسطاء)
 
 الخطأ في هذا القالب قيمة تحمل حالتها، لا نصًّا فقط:
 
@@ -214,7 +214,7 @@ func (global *GlobalMiddlewares) GlobalErrorHandler(err error, c echo.Context) {
 
 ![لقطة من الفيديو: قاعدة البيانات والأخطاء والوسطاء](/images/go-production/database-and-errors.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Production grade Go from scratch: Database, logger and errors](https://www.youtube.com/watch?v=E4CSP_KixPM&t=1450s)
 - [jackc/pgxpool](https://pkg.go.dev/github.com/jackc/pgx/v5/pgxpool) و[zerolog](https://github.com/rs/zerolog)
