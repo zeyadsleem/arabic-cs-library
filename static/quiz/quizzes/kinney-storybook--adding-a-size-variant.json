@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا نظرنا في القسم السابق؟",
       "options": [
-        "كتابة CSS يدويًا",
+        "استخدام `clsx` لدمج أصناف Tailwind في المكوّن برمجيًا",
         "استخدام Class Variance Authority لتطبيق أصناف Tailwind برمجيًا",
-        "إعداد Figma",
-        "اختبار القصص"
+        "كتابة أنماط CSS يدويًا لكلّ حالة من حالات المكوّن كلها",
+        "إعداد ملفّ Figma وربط مكوّناته بمكوّنات المشروع مباشرة"
       ],
       "answer": [
         "1"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ما القيم الافتراضية للوسيطين في المكوّن؟",
       "options": [
-        "`variant` بقيمة `small`",
-        "`size` بقيمة `large`",
-        "لا قيم افتراضية",
+        "`variant` بقيمة `small` و`size` بقيمة `large`",
+        "`size` بقيمة `large` و`variant` بقيمة `secondary`",
+        "لا قيم افتراضية للوسيطين في مكوّن الزر",
         "`variant` بقيمة `primary` و`size` بقيمة `medium`"
       ],
       "answer": [

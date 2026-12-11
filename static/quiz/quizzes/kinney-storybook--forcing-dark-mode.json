@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بأي ميزة تُفرض القصة في الوضع الداكن؟",
       "options": [
-        "decorators",
+        "decorators (المزيّنات)",
         "parameters (المعاملات)",
-        "argTypes",
-        "globals"
+        "argTypes (أنواع الوسائط)",
+        "globals (المتغيّرات العامة)"
       ],
       "answer": [
         "1"
