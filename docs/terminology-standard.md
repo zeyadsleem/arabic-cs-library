@@ -461,6 +461,15 @@ a pass that picks one and deletes the other is editing the source's usage, not
 labelling it. Leave the pair alone; a note here is the fix, so the next pass does
 not "correct" it back.
 
+**A glossary row is evidence of a decision, not proof of one.** The aosabook row
+for `workflow` said مسار العمل, and it had been written from the one chapter that
+glossed the term; the rest of the book said سير العمل in 72 places. A row written
+from a single page can lock in a name the book never uses, and once it is in the
+glossary the checker reports the 72 sites as the drift. When a row and the pages
+disagree, count the pages, not the row. `scripts/check-term-coverage.mjs` exists to
+make that cheap: it lists the English terms a page's source uses that the page
+never names the glossary's way, which is where a row written from one page shows up.
+
 **Settled: graph is رسم بياني.** Every course that names the mathematical object
 in its glossary says رسم بياني: `discrete-math`, `introtcs`, `hello-algo`,
 `algorithms-unplugged`, `learn-ocaml`, `kinney`. None of them enters it as مخطط,
