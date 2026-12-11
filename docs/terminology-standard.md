@@ -400,7 +400,7 @@ What the rows look like, as a reader sees them:
 | computational process | العمليّة الحسابيّة | chapter 1, introduction |
 | primitive expressions | التعابير الأوّليّة | 1.1 |
 | operator | العامل | 1.1.1 |
-| operands | المعامَل | 1.1.1 |
+| operands | المعامَل عليه | 1.1.1 |
 | arguments | المعطيات | 1.1.1 |
 | predicate | المسند | 1.1.6 |
 
@@ -421,10 +421,19 @@ both cannot call them the same word. So operands are المعاملات and oper
 العوامل, and a pass that moves either one has to look at what the other is doing on
 the same page.
 
-The residual ambiguity is accepted knowingly: parameter and operand both read
-معامل. An operand only appears in a sentence that also names its operator, so the
-reader is never left to guess which one is meant. Do not "fix" that by moving
-either term.
+**Operand is المعامَل عليه, not المعامَل, and the reason is orthography rather
+than taste.** These pages carry no diacritics, so parameter المعامل and operand
+المعامَل render identically in every sentence a reader actually sees: a
+distinction that exists only in the standard is not a distinction. المعامَل عليه
+is distinct in plain writing, which is the only test that matters. A term that
+needs vocalisation to be read correctly is the wrong term; the answer is a
+different word, never a harakat pass.
+
+The accepted residual ambiguity is that parameter reads المعامل and an operand in
+running prose can read المعاملين where the sentence has just named its operator
+("if both المعاملين are integers"). That is accepted knowingly: the operator is
+in the same sentence, so the reader is never left to guess. Do not "fix" either
+term by moving the other.
 
 ## Build rules that fail silently
 
