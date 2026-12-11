@@ -6182,7 +6182,8 @@
       "en": "syntactic errors",
       "ar": "أخطاء الصياغة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 01 · notes"
+      "firstSection": "lecture 01 · notes",
+      "note": "syntax is الصياغة in this course; the row already says أخطاء الصياغة"
     },
     {
       "en": "syntactically valid",
