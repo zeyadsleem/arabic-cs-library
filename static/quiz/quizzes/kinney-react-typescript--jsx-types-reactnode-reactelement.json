@@ -10,9 +10,9 @@
       "prompt": "ما الأنواع الثلاثة الأساسية التي يكمن المفتاح في فهمها؟",
       "options": [
         "ReactNode وReactFragment وReactPortal",
-        "ReactElement وReactComponent وJSX.Node",
+        "بينما الأنواع الثلاثة هي `Element` و`Node` و`Component`",
         "ReactNode وReactElement وJSX.Element",
-        "بينما الأنواع الثلاثة هي `Element` و`Node` و`Component`"
+        "ReactElement وReactComponent وJSX.Node"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نوع يُوصف بأنه الأوسع تسامحًا؟",
       "options": [
-        "ReactNode",
         "ReactElement",
+        "children",
         "JSX.Element",
-        "children"
+        "ReactNode"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ReactNode: أي شيء يستطيع React تصييره (الأوسع تسامحًا)»"
     }

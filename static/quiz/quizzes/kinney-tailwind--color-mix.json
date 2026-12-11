@@ -10,9 +10,9 @@
       "prompt": "ما `color-mix()`؟",
       "options": [
         "دالة CSS لخلط الألوان",
-        "متغيّر CSS",
+        "دالة JavaScript",
         "صنف Tailwind",
-        "دالة JavaScript"
+        "متغيّر CSS"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نسبة اللون الأساسي في المثال؟",
       "options": [
+        "70%",
         "30%",
-        "50%",
         "100%",
-        "70%"
+        "50%"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«background: color-mix(in oklch, var(--color-primary) 70%»"
     }

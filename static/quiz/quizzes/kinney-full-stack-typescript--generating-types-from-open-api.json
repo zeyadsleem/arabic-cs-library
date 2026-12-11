@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ أداة تولّد أنواع TypeScript من مواصفة OpenAPI؟",
       "options": [
-        "`orval`",
         "`openapi-typescript`",
-        "`zod-to-openapi`",
-        "`prisma-trpc-generator`"
+        "`orval`",
+        "`prisma-trpc-generator`",
+        "`zod-to-openapi`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«استخدام [`openapi-typescript`](https://npm.im/openapi-typescript) لتوليد الأنواع»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا نقول عن Zod بعد أن صارت لدينا الأنواع؟",
       "options": [
-        "لم نعد نحتاج إليه لأن الأنواع تُولَّد من المواصفة",
+        "لا علاقة له بالأمر",
         "نحتاج إليه أكثر من قبل في كل نقطة نهاية",
-        "يجب حذفه من الخادم",
-        "لا علاقة له بالأمر"
+        "لم نعد نحتاج إليه لأن الأنواع تُولَّد من المواصفة",
+        "يجب حذفه من الخادم"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«الآن وقد صارت لدينا الأنواع، يمكننا توليد عميل تلقائيًا. بل لم نعد نحتاج إلى Zod!»"
     }

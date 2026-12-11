@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل المزيّنات؟",
       "options": [
-        "تغلّف المكوّن في قصتك بمكوّن آخر",
-        "تحذف المكوّن من القصة نهائيًّا",
         "تغيّر الأنواع في ملفّ القصة",
-        "تولّد القصص تلقائيًّا من المكوّن"
+        "تولّد القصص تلقائيًّا من المكوّن",
+        "تحذف المكوّن من القصة نهائيًّا",
+        "تغلّف المكوّن في قصتك بمكوّن آخر"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تتيح لك **decorators (المزيّنات)** (decorators) تغليف المكوّن في قصتك بمكوّن آخر.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستخدم الـdecorators في مثال السمات؟",
       "options": [
+        "`@storybook/addon-docs`",
         "`@storybook/addon-a11y`",
         "`@storybook/addons-themes`",
-        "`@storybook/addon-docs`",
         "`@storybook/addon-actions`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«وإضافة إلى ذلك، يستخدم [`@storybook/addons-themes`](https://storybook.js.org/addons/@storybook/addon-themes/) الـ decorators لتطبيق السمات على قصصك.»"
     }

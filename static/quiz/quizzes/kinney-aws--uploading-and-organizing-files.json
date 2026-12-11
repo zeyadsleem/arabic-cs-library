@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "هل يوجد في SDK مكافئ مباشر لـ `aws s3 sync`؟",
       "options": [
-        "لا، فهي تسهيل على مستوى CLI يصدر `PutObject`/`DeleteObject` لكل ملف",
-        "نعم، عبر دالة `syncObjects` في SDK v3 تُقارن الحاوية بالدليل محليًا",
         "نعم، في SDK v2 فقط",
-        "نعم عبر `HeadObject` ومقارنة"
+        "نعم، عبر دالة `syncObjects` في SDK v3 تُقارن الحاوية بالدليل محليًا",
+        "نعم عبر `HeadObject` ومقارنة",
+        "لا، فهي تسهيل على مستوى CLI يصدر `PutObject`/`DeleteObject` لكل ملف"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لا يوجد في SDK مكافئ مباشر لـ `aws s3 sync`—فـ `sync` تسهيل على مستوى CLI يمشي عبر دليل، ويقارنه بـ bucket، ويصدر استدعاءات `PutObject`/`DeleteObject` لكل ملف.»"
     }

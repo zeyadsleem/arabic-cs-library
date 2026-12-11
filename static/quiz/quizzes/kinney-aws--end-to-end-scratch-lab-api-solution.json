@@ -11,8 +11,8 @@
       "options": [
         "`123456789012`",
         "`abc123def4`",
-        "`E1A2B3C4D5E6F7`",
-        "`d1234abcdef`"
+        "`d1234abcdef`",
+        "`E1A2B3C4D5E6F7`"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ نوع يُخزَّن السر في Parameter Store؟",
       "options": [
-        "`String`",
-        "`StringList`",
+        "`SecretBinary`",
         "`SecureString`",
-        "`SecretBinary`"
+        "`StringList`",
+        "`String`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«باستخدام Parameter Store كـ`SecureString`»"
     }

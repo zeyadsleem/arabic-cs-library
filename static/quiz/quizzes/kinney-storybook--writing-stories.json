@@ -10,12 +10,12 @@
       "prompt": "أين يفترض أن ملف الزرّ موجود؟",
       "options": [
         "`src/button.tsx`",
-        "`components/button.js`",
+        "`src/components/button.tsx`",
         "`src/ui/button.tsx`",
-        "`src/components/button.tsx`"
+        "`components/button.js`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«فكّر في هذا المكوّن البسيط جدًّا للزرّ. لنفترض أن هذا الملف موجود في `src/components/button.tsx`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نوعين يُستوردان أولًا؟",
       "options": [
-        "`Meta` و`StoryObj`",
         "`Story` و`Canvas`",
-        "`Args` و`ArgTypes`",
-        "`Component` و`Props`"
+        "`Meta` و`StoryObj`",
+        "`Component` و`Props`",
+        "`Args` و`ArgTypes`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أولًا، استورد النوعين `Meta` و`StoryObj` لتحصل على الإكمال التلقائي الرائع في **stories (القصص)** TypeScript وكذلك الأمان النوعي المسؤول.»"
     }

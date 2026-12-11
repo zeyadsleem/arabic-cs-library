@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أي أداة تُستخدم لوضع الشيفرة القالبية؟",
       "options": [
-        "Vite",
+        "Nx",
         "Webpack",
         "Yeoman",
-        "Nx"
+        "Vite"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بمساعدة أي أداة يُوضع الشيفرة القالبية للإضافة؟",
       "options": [
-        "Yeoman",
         "Vite",
-        "Webpack",
-        "Plop"
+        "Plop",
+        "Yeoman",
+        "Webpack"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«وضع الشيفرة القالبية (boilerplate) لإضافة أمر مباشر نسبيًا بمساعدة صديقنا القديم [Yeoman](https://yeoman.io/).»"
     }

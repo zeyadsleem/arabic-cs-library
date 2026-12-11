@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أي واجهة يتحدّث Shelf للبحث عن الكتب؟",
       "options": [
-        "واجهة Google Books البرمجية",
         "واجهة GitHub البرمجية",
+        "واجهة Open Library البرمجية",
         "واجهة Stripe للمدفوعات",
-        "واجهة Open Library البرمجية"
+        "واجهة Google Books البرمجية"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه»"
     },

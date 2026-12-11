@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هذه الصفحة؟",
       "options": [
-        "دليل تثبيت Tailwind 4 خطوة بخطوة في مشروع Vite جديد",
         "كل ملاحظات دورة Tailwind 4 في Frontend Masters",
+        "ملخّص فيديوهات الدورة دون روابط الأمثلة والتمارين",
         "مرجع كامل لأصناف Tailwind 4 مرتّب أبجديًّا مع أمثلة",
-        "ملخّص فيديوهات الدورة دون روابط الأمثلة والتمارين"
+        "دليل تثبيت Tailwind 4 خطوة بخطوة في مشروع Vite جديد"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«هذه هي *كل* ملاحظاتي لدورة [Tailwind 4 في Frontend Masters](https://frontendmasters.com/workshops/tailwind-css-v2/?utm_source=kinney&utm_medium=social&code=kinney). من المؤكد أنها أكثر بك»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "لمن صُمّمت الدورة؟",
       "options": [
-        "لمطوري الويب ذوي فهم أساسي لـHTML وCSS",
-        "لمصمّمي الواجهات الذين لا يعرفون HTML ولا CSS أصلًا",
         "لمهندسي الخوادم الذين يبنون واجهات برمجية وقواعد بيانات",
+        "لمصمّمي الواجهات الذين لا يعرفون HTML ولا CSS أصلًا",
+        "لمطوري الويب ذوي فهم أساسي لـHTML وCSS",
         "لمن يعرف JavaScript وإطارًا قائمًا على المكوّنات دون HTML"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«هذه الدورة مصمّمة لمطوري الويب الذين لديهم فهم أساسي لـ HTML وCSS. الإلمام بـ JavaScript وإطار قائم على المكوّنات (مثل Svelte أو React أو Vue)»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الأمر الذي يفحص التهيئة ويطبّق التعديلات اللازمة؟",
       "options": [
-        "`openclaw doctor` أو `openclaw doctor --fix`",
-        "`openclaw audit --verbose --all --json`",
+        "`openclaw serve`",
         "`openclaw init`",
-        "`openclaw serve`"
+        "`openclaw audit --verbose --all --json`",
+        "`openclaw doctor` أو `openclaw doctor --fix`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«نصيحتي في هذه المرحلة هي تشغيل `openclaw doctor` أو `openclaw doctor --fix` ليجري فحص تهيئتك ويطبّق أي تعديلات لازمة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "لأيّ غرض يُستخدم تطبيق سطح المكتب؟",
       "options": [
-        "لتحرير الملفات النصية في المستودع فقط لا غير",
-        "لتثبيت OpenClaw محليًا أو الاتصال ببوابة بعيدة",
+        "للتصدير إلى PDF",
         "لإدارة Tailscale",
-        "للتصدير إلى PDF"
+        "لتحرير الملفات النصية في المستودع فقط لا غير",
+        "لتثبيت OpenClaw محليًا أو الاتصال ببوابة بعيدة"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يمكنك استخدام التطبيق لتثبيت OpenClaw على حاسوبك أو للاتصال ببوابة OpenClaw بعيدة.»"
     }

@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
-        "من كتاب مطبوع عن TypeScript",
         "من دورة أداء React على المنصّة نفسها",
         "بينما من توثيق TypeScript الرسمي وحده",
+        "من كتاب مطبوع عن TypeScript",
         "من ورشة React && TypeScript على Frontend Masters"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على أي مستودع سنعمل في المحتوى؟",
       "options": [
-        "react-typescript-workshop",
-        "typescript-labs",
         "react-typescript-labs",
+        "typescript-labs",
+        "react-typescript-workshop",
         "react-labs"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«سنعمل على المحتوى في [هذا المستودع](https://github.com/stevekinney/react-typescript-labs).»"
     }

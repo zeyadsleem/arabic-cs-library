@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بماذا يُقاس مقياس `Duration` في Lambda؟",
       "options": [
-        "بالثواني",
+        "بالنانوثانية",
         "بالدقائق",
         "بالمللي ثانية",
-        "بالنانوثانية"
+        "بالثواني"
       ],
       "answer": [
         "2"
@@ -26,9 +26,9 @@
       "prompt": "بأيّ حالة يبدأ الإنذار الجديد؟",
       "options": [
         "`INSUFFICIENT_DATA`",
-        "`OK`",
         "`ALARM`",
-        "`DISABLED`"
+        "`DISABLED`",
+        "`OK`"
       ],
       "answer": [
         "0"

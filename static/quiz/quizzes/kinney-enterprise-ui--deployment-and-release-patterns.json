@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أيّ ترويسة تخزين تحصل عليها الأصول المجزّأة المحتوى؟",
       "options": [
+        "`must-revalidate` فقط",
         "`no-store, no-cache`",
-        "`max-age=0` مع `must-revalidate`",
         "`max-age=31536000, immutable`",
-        "`must-revalidate` فقط"
+        "`max-age=0` مع `must-revalidate`"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نسبة المرور التي تُوجَّه إلى الإصدار الجديد في النشر التدريجي؟",
       "options": [
+        "1% أو 5% أو 10%",
         "50%",
-        "100%",
         "لا شيء",
-        "1% أو 5% أو 10%"
+        "100%"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«وجّه نسبة صغيرة—1% أو 5% أو 10%—إلى الإصدار الجديد.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل استجابة الخطأ المخصّصة في CloudFront عند 403؟",
       "options": [
+        "تقدّم `/index.html` وتُرجع رمز الحالة 200",
         "تعيد 403 كما هو إلى المتصفح دون تغيير",
-        "تعيد توجيهًا إلى الجذر برمز 301",
         "تحذف الطلب ولا تعيد شيئًا",
-        "تقدّم `/index.html` وتُرجع رمز الحالة 200"
+        "تعيد توجيهًا إلى الجذر برمز 301"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«تعترض استجابة الخطأ المخصّصة في CloudFront الرمز 403، وتقدّم `/index.html` بدلًا منه، وتُرجع رمز الحالة 200.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ أذونات على الحاوية يحتاجها خط الأنابيب؟",
       "options": [
-        "`s3:GetObject` فقط للقراءة",
-        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`",
+        "`s3:*` على كل الموارد",
         "`s3:DeleteBucket` و`s3:CreateBucket` معًا",
-        "`s3:*` على كل الموارد"
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`",
+        "`s3:GetObject` فقط للقراءة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` على حاويتك.»"
     }

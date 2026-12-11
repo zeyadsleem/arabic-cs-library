@@ -10,9 +10,9 @@
       "prompt": "ماذا تتيح ملفات تعريف الإعدادات؟",
       "options": [
         "إنشاء تهيئات مختلفة وإدارتها لمشاريع أو لغات مختلفة",
-        "نسخ الإعدادات احتياطيًّا إلى السحابة",
         "مزامنة الاختصارات بين أجهزة الفريق",
-        "بينما تتيح تثبيت الإضافات دفعة واحدة"
+        "بينما تتيح تثبيت الإضافات دفعة واحدة",
+        "نسخ الإعدادات احتياطيًّا إلى السحابة"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أمر ينشئ ملف تعريف؟",
       "options": [
-        "Preferences: Open Settings (JSON)",
         "Preferences: Create Settings Profile",
+        "Preferences: Open Settings (JSON)",
         "Preferences: Open Default Settings (JSON)",
         "بينما الأمر هو Profiles: Import Profile"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«إنشاء تهيئات مختلفة»"
     }

@@ -11,8 +11,8 @@
       "options": [
         "`src/colors.mdx`",
         "`tailwind.config.js`",
-        "`package.json`",
-        "`vite.config.ts`"
+        "`vite.config.ts`",
+        "`package.json`"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يُعدّل؟",
       "options": [
-        "`src/colors.ts`",
-        "`src/theme.css`",
         "`src/colors.mdx`",
-        "`src/palette.mdx`"
+        "`src/colors.ts`",
+        "`src/palette.mdx`",
+        "`src/theme.css`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«أضف ما يلي إلى `src/colors.mdx`.»"
     }

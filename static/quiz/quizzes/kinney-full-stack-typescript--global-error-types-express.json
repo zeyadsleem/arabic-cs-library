@@ -10,12 +10,12 @@
       "prompt": "أين يُنصح بتعريف أنواع الأخطاء؟",
       "options": [
         "في كل ملف مسار",
-        "في موضع مركزي",
+        "في إعداد TypeScript",
         "في ملف الاختبار",
-        "في إعداد TypeScript"
+        "في موضع مركزي"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«عرّف أنواع الأخطاء في موضع مركزي:»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ رمز وحالة يمرّرهما خطأ `NotFoundError` إلى الأصل؟",
       "options": [
-        "`ErrorCode.VALIDATION_ERROR` و400",
-        "`ErrorCode.INTERNAL` و500",
         "`ErrorCode.NOT_FOUND` و404",
-        "لا شيء"
+        "لا شيء",
+        "`ErrorCode.INTERNAL` و500",
+        "`ErrorCode.VALIDATION_ERROR` و400"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«super(message, ErrorCode.NOT_FOUND, 404»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث إذا أغفلت `--payload-format-version`؟",
       "options": [
+        "قد يلجأ API Gateway إلى الصيغة 1.0",
         "يفشل النشر",
-        "تُلغى الدالة",
         "يتغيّر نوع الحدث إلى 3.0",
-        "قد يلجأ API Gateway إلى الصيغة 1.0"
+        "تُلغى الدالة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«إذا أغفلت `--payload-format-version`، فسيلجأ API Gateway إلى `1.0` في بعض إعدادات التكامل.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما شكل عنوان URL الذي تمنحه Lambda URLs؟",
       "options": [
-        "`https://<id>.execute-api.us-east-1.amazonaws.com`",
         "`https://<id>.lambda-url.us-east-1.on.aws`",
-        "`https://<id>.cloudfront.net`",
-        "`https://<id>.lambda.aws`"
+        "`https://<id>.execute-api.us-east-1.amazonaws.com`",
+        "`https://<id>.lambda.aws`",
+        "`https://<id>.cloudfront.net`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«وهي تمنحك عنوان URL بالشكل `https://<id>.lambda-url.us-east-1.on.aws` موصولًا مباشرة بدالة، مع مصادقة IAM اختيارية، دون تكلفة إضافية»"
     }

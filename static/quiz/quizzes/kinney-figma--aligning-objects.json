@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار التوزيع رأسيًا؟",
       "options": [
-        "`Ctrl + Alt/Option + H`",
         "`Shift + A`",
         "`Ctrl + Alt/Option + V`",
+        "`Ctrl + Alt/Option + H`",
         "`Ctrl + G`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«**التوزيع رأسيًا:** `Ctrl + Alt/Option + V`»"
     },

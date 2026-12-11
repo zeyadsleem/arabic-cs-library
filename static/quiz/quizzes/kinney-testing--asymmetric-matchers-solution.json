@@ -10,12 +10,12 @@
       "prompt": "ما المقاربة المستخدمة في الحل؟",
       "options": [
         "اللقطات",
-        "المحاكاة الكاملة",
         "المطابقات غير المتماثلة",
+        "المحاكاة الكاملة",
         "اختبارات Playwright"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«إليك طريقة واحدة لتنفيذ اختبارات لصنف `Character` لدينا»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي ملف يُستورد الصنف Character في هذا الحل؟",
       "options": [
-        "./character.js",
+        "character",
         "./character.ts",
         "../character",
-        "character"
+        "./character.js"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«import { Character } from './character.js';»"
     }

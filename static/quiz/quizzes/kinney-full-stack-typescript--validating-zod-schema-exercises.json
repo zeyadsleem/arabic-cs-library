@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "كم تحدّيًا في قائمة التمارين؟",
       "options": [
-        "خمسة",
+        "ثمانية",
         "عشرة",
         "عشرون",
-        "ثمانية"
+        "خمسة"
       ],
       "answer": [
         "1"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يضمن فحص `.refine()`؟",
       "options": [
-        "أن `quantity` موجب",
         "أن `quantity` نص",
+        "أن `quantity` اختياري",
         "أن `quantity` عدد أولي",
-        "أن `quantity` اختياري"
+        "أن `quantity` موجب"
       ],
       "answer": [
         "2"

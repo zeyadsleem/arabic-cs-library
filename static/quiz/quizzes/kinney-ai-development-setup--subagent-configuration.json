@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما المفتاح الذي أضافه 2.1.257 لاستعادة السلوك القديم؟",
       "options": [
-        "`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`",
         "`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`",
-        "`CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`",
-        "`subagentPromptCacheTtl`"
+        "`subagentPromptCacheTtl`",
+        "`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`",
+        "`CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«ولاستعادة السلوك القديم، أضاف 2.1.257 المفتاح `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`.»"
     },
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "ماذا يعرض `/tasks` منذ 2.1.243؟",
       "options": [
-        "قائمة الملفات التي عدّلها كل وكيل",
         "الميزانية المتبقية لكل وكيل فرعي",
+        "قائمة الملفات التي عدّلها كل وكيل",
         "الاختبارات الفاشلة في كل جولة",
         "النموذج الذي عمل عليه كل وكيل فرعي فعلًا"
       ],

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل بالأنماط التي لا يستطيع التحويل معالجتها تلقائيًا؟",
       "options": [
-        "تضيف `console.warn` وتراجع الفرق",
-        "تتجاهلها وتكمل التحويل",
         "تحذف الشيفرة التي لا تُحوَّل",
-        "تعيد تشغيل التحويل مرة أخرى من الصفر"
+        "تعيد تشغيل التحويل مرة أخرى من الصفر",
+        "تتجاهلها وتكمل التحويل",
+        "تضيف `console.warn` وتراجع الفرق"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أضف `console.warn` للأنماط التي لا تستطيع معالجتها تلقائيًا، وراجع الفرق (diff).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما العقدة التي يبحث عنها codemod عند البحث عن الاستيرادات؟",
       "options": [
-        "عُقد `JSXElement`",
-        "عُقد `VariableDeclarator`",
         "عُقد `ImportDeclaration`",
-        "عُقد `CallExpression`"
+        "عُقد `CallExpression`",
+        "عُقد `VariableDeclarator`",
+        "عُقد `JSXElement`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«فهو يبحث عن عُقد `ImportDeclaration` التي تطابق `source.value` فيها تلك السلسلة.»"
     }

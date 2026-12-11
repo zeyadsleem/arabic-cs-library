@@ -9,9 +9,9 @@
       "difficulty": 1,
       "prompt": "كيف تُسترجع خطة التنفيذ في MySQL؟",
       "options": [
-        "بتشغيل `show tables`",
         "بإعادة تشغيل الخادم",
         "بإنشاء فهرس جديد",
+        "بتشغيل `show tables`",
         "بوضع `explain` قبل عبارة SQL"
       ],
       "answer": [

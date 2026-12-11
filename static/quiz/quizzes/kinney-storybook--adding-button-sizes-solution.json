@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دالة تدمج أصناف الأنماط؟",
       "options": [
-        "`clsx`",
-        "`cva`",
         "`twMerge`",
-        "`styled`"
+        "`styled`",
+        "`cva`",
+        "`clsx`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«return <button className={clsx(»"
     }

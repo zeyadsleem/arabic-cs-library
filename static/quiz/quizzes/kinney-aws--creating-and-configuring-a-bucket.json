@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعني قيد الموقع `null` في S3؟",
       "options": [
+        "`us-east-1` وهو شذوذ تاريخي",
         "`us-west-2` وهي المنطقة الافتراضية",
         "لا منطقة محدّدة إطلاقًا",
-        "منطقة عالمية مشتركة",
-        "`us-east-1` وهو شذوذ تاريخي"
+        "منطقة عالمية مشتركة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«قيد الموقع `null` يعني `us-east-1` — وهي شذوذ تاريخي.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما أبسط أمر لإنشاء حاوية S3؟",
       "options": [
-        "`aws s3api create-bucket`",
-        "`aws s3 mb`",
         "`aws s3 sync`",
-        "`aws s3 cp`"
+        "`aws s3 mb`",
+        "`aws s3 cp`",
+        "`aws s3api create-bucket`"
       ],
       "answer": [
         "1"

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا اقترن Tailwind في هذه الصفحة؟",
       "options": [
-        "بـ`class-variance-authority` (CVA)",
         "بـ`clsx` وحدها دون مكتبة أخرى",
         "بـ`tailwind-merge` وحده دون غيره",
+        "بـ`class-variance-authority` (CVA)",
         "بينما بـ`styled-components` بدل Tailwind"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«اقترن Tailwind بـ `class-variance-authority` (CVA) لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع — لا مزيد من «حساء» الأصناف stringly-typed.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دالة تُستخدم لبناء مكوّن الزرّ في الشيفرة؟",
       "options": [
-        "`clsx`",
-        "`twMerge`",
         "`cva`",
-        "`styled`"
+        "`twMerge`",
+        "`styled`",
+        "`clsx`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«const button = cva(»"
     }

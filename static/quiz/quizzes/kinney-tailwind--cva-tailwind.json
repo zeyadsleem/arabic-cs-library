@@ -10,12 +10,12 @@
       "prompt": "هل تحتاج Tailwind لاستخدام CVA؟",
       "options": [
         "نعم، CVA تتعامل مع أصناف Tailwind وحدها دون غيرها",
-        "لا، CVA تعمل مع CSS خام فقط ولا تعرف الأصناف المساعدة",
         "لا، يمكنك استخدام أي utilities أو أصناف وحدات CSS",
-        "نعم، CVA تحتاج إضافة Vite تربطها بمحرّك Tailwind"
+        "نعم، CVA تحتاج إضافة Vite تربطها بمحرّك Tailwind",
+        "لا، CVA تعمل مع CSS خام فقط ولا تعرف الأصناف المساعدة"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«تعمل *بشكل ممتاز* مع Tailwind، لكنك لا تحتاج إلى استخدام Tailwind لاستخدام CVA.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي صنف يضبط سماكة الإطار الظاهر للتركيز؟",
       "options": [
-        "`focus-visible:outline-2`",
         "`focus:ring-4` الذي يرسم حلقة سميكة خارج الزرّ",
-        "`outline-none` الذي يزيل الإطار الظاهر عند التركيز",
-        "`focus:outline-none` الذي يزيل الإطار الظاهر عند التركيز"
+        "`focus:outline-none` الذي يزيل الإطار الظاهر عند التركيز",
+        "`focus-visible:outline-2`",
+        "`outline-none` الذي يزيل الإطار الظاهر عند التركيز"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«'font-semibold shadow-xs focus-visible:outline-2»"
     }

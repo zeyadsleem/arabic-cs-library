@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُكمل قراءة بقية العناصر؟",
       "options": [
-        "بزيادة حجم الصفحة إلى الحد الأقصى",
-        "بإرسال طلب آخر مع `LastEvaluatedKey` كـ `ExclusiveStartKey`",
         "بتكرار الطلب نفسه حتى ينتهي",
-        "باستخدام `Scan` بدلًا من `Query` في كل صفحة تالية لها"
+        "بزيادة حجم الصفحة إلى الحد الأقصى",
+        "باستخدام `Scan` بدلًا من `Query` في كل صفحة تالية لها",
+        "بإرسال طلب آخر مع `LastEvaluatedKey` كـ `ExclusiveStartKey`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«إذا تضمنت الاستجابة `LastEvaluatedKey`، فأرسل طلبًا آخر بتلك القيمة كـ `ExclusiveStartKey`»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ معامل يجب أن يستخدم `=` دائمًا؟",
       "options": [
-        "مفتاح الفرز",
+        "`FilterExpression`",
         "`Limit`",
-        "مفتاح القسم",
-        "`FilterExpression`"
+        "مفتاح الفرز",
+        "مفتاح القسم"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«أما مفتاح القسم فيجب أن يستخدم `=` دائمًا.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تغلق مجلدًا مفتوحًا؟",
       "options": [
+        "View > Close",
         "File > Exit",
         "File > Close Folder",
-        "View > Close",
         "Edit > Close"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«**أغلق أي مجلد أو مساحة عمل مفتوحة:** إن كانت لديك مساحة عمل أو مجلد مفتوح، فأغلقه بالانتقال إلى **File > Close Folder**»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تنشئ مساحة عمل فارغة؟",
       "options": [
-        "File > New Window",
-        "File > Open Folder",
         "File > Save Workspace As…",
-        "File > Add Folder"
+        "File > New Window",
+        "File > Add Folder",
+        "File > Open Folder"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«**أنشئ مساحة عمل فارغة:** انتقل إلى **File > Save Workspace As…**»"
     }

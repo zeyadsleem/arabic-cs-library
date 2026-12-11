@@ -10,12 +10,12 @@
       "prompt": "أي دالة تُستخدم للنقر في الاختبار؟",
       "options": [
         "`fireEvent.click`",
+        "`userEvent.click`",
         "`element.click`",
-        "`page.click`",
-        "`userEvent.click`"
+        "`page.click`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«await userEvent.click»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "إلى أي مقاربة بديلة تُحال الصفحة؟",
       "options": [
-        "استخدام snapshots",
         "استخدام user event",
+        "استخدام Playwright",
         "استخدام mocks",
-        "استخدام Playwright"
+        "استخدام snapshots"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يمكننا أيضًا إلقاء نظرة على مقاربة أخرى باستخدام [استخدام user event](https://stevekinney.com/courses/testing/accident-counter-with-user-event).»"
     }

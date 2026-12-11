@@ -26,8 +26,8 @@
       "prompt": "ما الأذونات التي يحتاجها الدور الذي يقرأ من DynamoDB؟",
       "options": [
         "`dynamodb:GetItem` و`dynamodb:Query` على الجدول المحدّد",
-        "`dynamodb:*` على `*`",
         "`s3:GetObject` على الحاوية",
+        "`dynamodb:*` على `*`",
         "`lambda:InvokeFunction` على الدالة نفسها في الحساب"
       ],
       "answer": [

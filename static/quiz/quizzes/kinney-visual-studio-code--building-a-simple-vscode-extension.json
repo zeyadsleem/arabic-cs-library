@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هدف الإضافة البسيطة؟",
       "options": [
-        "العثور على عبارات `TODO` وعدّها في شريط الحالة",
         "العثور على عبارات `FIXME` وتزيينها",
-        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ",
-        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا"
+        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا",
+        "العثور على عبارات `TODO` وعدّها في شريط الحالة",
+        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«لنبنِ إضافة بسيطة تعثر على جميع عبارات `FIXME` في ملف JavaScript ثم تُزيّنها بحيث يمكننا رؤيتها بسهولة.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "أي حدث يُستخدم لتشغيل التزيين؟",
       "options": [
         "`onDidSaveTextDocument`",
+        "`onDidChangeTextDocument`",
         "`onDidOpenTextDocument`",
-        "`onDidCloseTextDocument`",
-        "`onDidChangeTextDocument`"
+        "`onDidCloseTextDocument`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«vscode.workspace.onDidChangeTextDocument»"
     }

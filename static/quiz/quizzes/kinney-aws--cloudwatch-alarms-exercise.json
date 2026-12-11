@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما ARN موضوع SNS في التمرين؟",
       "options": [
-        "`arn:aws:sns:us-east-1:123456789012:my-frontend-app-api`",
-        "`arn:aws:sqs:us-east-1:123456789012:alerts`",
+        "`arn:aws:sns:us-west-2:123456789012:alerts`",
         "`arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts`",
-        "`arn:aws:sns:us-west-2:123456789012:alerts`"
+        "`arn:aws:sns:us-east-1:123456789012:my-frontend-app-api`",
+        "`arn:aws:sqs:us-east-1:123456789012:alerts`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«`arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts`»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ما معرّف الحساب والمنطقة المستخدمان في التمرين؟",
       "options": [
+        "لا معرّف محدد",
         "`123456789012` و`us-west-2`",
         "`111111111111` و`us-east-1`",
-        "لا معرّف محدد",
         "`123456789012` و`us-east-1`"
       ],
       "answer": [

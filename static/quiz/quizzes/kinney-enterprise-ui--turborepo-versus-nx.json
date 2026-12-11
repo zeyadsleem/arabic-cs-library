@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من تولّى رعاية Lerna في 2022؟",
       "options": [
-        "Turborepo",
         "Nx",
         "Rush",
-        "pnpm"
+        "pnpm",
+        "Turborepo"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تولّى Nx الرعاية في 2022، وLerna يستخدم Nx لاكتشاف packages والاعتمادات، ويفوّض Lerna إلى مشغّل مهام Nx للتنفيذ المتوازي وـ caching والتوزيع.»"
     }

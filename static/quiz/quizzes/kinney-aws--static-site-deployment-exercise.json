@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما أحد أسباب خطأ `403 Forbidden` لملفات موجودة؟",
       "options": [
-        "اسم الحاوية خاطئ أو محجوز",
         "سياسة الحاوية لا تثق بالتحكّم في الوصول إلى الأصل الخاص بالتوزيع",
         "الشهادة منتهية في us-east-1",
+        "اسم الحاوية خاطئ أو محجوز",
         "المنطقة غير مدعومة في الحساب أو غير مهيّأة لاستضافة الموقع الثابت"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة bucket S3 لا تثق بـ **origin access control (التحكّم في الوصول إلى الأصل)** الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً بشكل غير صحيح.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تفعّل حجب الوصول العام؟",
       "options": [
-        "`aws s3api put-bucket-policy`",
         "`aws s3 mb`",
         "`aws s3api put-public-access-block`",
-        "`aws s3api get-bucket-policy`"
+        "`aws s3api get-bucket-policy`",
+        "`aws s3api put-bucket-policy`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«فعّل حجب الوصول العام عبر `aws s3api put-public-access-block`.»"
     }

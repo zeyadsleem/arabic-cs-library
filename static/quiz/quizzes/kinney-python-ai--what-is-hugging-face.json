@@ -10,8 +10,8 @@
       "prompt": "أيّ مكتبتين ستُستخدمان غالبًا من Hugging Face؟",
       "options": [
         "`transformers` و`diffusers`",
-        "`datasets` و`tokenizers`",
         "`accelerate` و`peft`",
+        "`datasets` و`tokenizers`",
         "`gradio` و`spaces`"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بماذا تعمل منصة Hub على نحو مشابه؟",
       "options": [
+        "PyPI للحزم",
         "Docker Hub للحزم الجاهزة",
         "GitHub في ما يخص أصول تعلّم الآلة",
-        "npm للحزم البرمجية",
-        "PyPI للحزم"
+        "npm للحزم البرمجية"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«التي تعمل على نحو مشابه لـ GitHub في ما يخص أصول تعلّم الآلة.»"
     }

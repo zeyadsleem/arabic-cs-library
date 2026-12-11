@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الخدمة التي تجمع بيانات Lambda وAPI Gateway وDynamoDB وS3 وCloudFront في مكان واحد؟",
       "options": [
-        "CloudTrail",
+        "Config",
         "X-Ray",
         "CloudWatch",
-        "Config"
+        "CloudTrail"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ namespace يُستخدم لسرد مقاييس Lambda؟",
       "options": [
-        "`AWS/EC2`",
-        "`AWS/Lambda`",
         "`AWS/S3`",
-        "`AWS/DynamoDB`"
+        "`AWS/EC2`",
+        "`AWS/DynamoDB`",
+        "`AWS/Lambda`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«cloudwatch list-metrics \\ --namespace AWS/Lambda»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف ينبغي للسكربتات أن تسأل Git عن المسار بدلًا من افتراض أن `.git` مجلد؟",
       "options": [
-        "بقراءة `.git/config` واشتقاق المسار",
         "بـ `git status` وقراءة أول سطر",
-        "بـ `git rev-parse --show-toplevel` أو `--git-common-dir`",
-        "بـ `pwd` والاعتماد على دليل التشغيل الحالي دائمًا"
+        "بـ `pwd` والاعتماد على دليل التشغيل الحالي دائمًا",
+        "بقراءة `.git/config` واشتقاق المسار",
+        "بـ `git rev-parse --show-toplevel` أو `--git-common-dir`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«ينبغي للسكربتات أن تسأل Git بـ `git rev-parse --show-toplevel` أو `--git-common-dir` بدلًا من افتراض أن `.git` مجلد.»"
     },
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "ما الذي لا ينبغي إنشاؤه كرابط رمزي في أشجار العمل؟",
       "options": [
-        "مجلد البناء",
         "ذاكرة التنزيل المؤقتة",
+        "مجلد البناء",
         "مجلد الاختبارات",
         "`node_modules`"
       ],

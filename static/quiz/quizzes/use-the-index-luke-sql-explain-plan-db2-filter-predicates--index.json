@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ قاعدة بيانات تقول في خطة التنفيذ صراحةً هل يُستخدم المُسند كشرط بدء و/أو توقف أم كمُسند ترشيح محض؟",
       "options": [
-        "Db2",
         "MySQL",
         "PostgreSQL",
-        "SQL Server"
+        "SQL Server",
+        "Db2"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لا تقدّم أي قاعدة بيانات أخرى معلومات أفضل عن نمط تقييم المُسندات كما تفعل Db2»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعني اختصار SARG؟",
       "options": [
-        "Sort Argument",
-        "Search ARGument",
         "Scan Argument",
-        "Shared Argument"
+        "Sort Argument",
+        "Shared Argument",
+        "Search ARGument"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«لأن SARG اختصار لعبارة Search ARGument.»"
     }

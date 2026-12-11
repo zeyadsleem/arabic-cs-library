@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يُوصف وجود Git في Visual Studio Code؟",
       "options": [
-        "يحتاج ملحقًا دائمًا",
         "مدمج مباشرةً",
         "غير مدعوم",
+        "يحتاج ملحقًا دائمًا",
         "يعمل على لينكس فقط"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«Git مدمج في Visual Studio Code مباشرةً، ما يجعل التحكم في الإصدارات يبدو طبيعة ثانية.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الزر الذي يجهّز كل التغييرات دفعة واحدة؟",
       "options": [
-        "`Commit All`",
         "`Push`",
         "`Stage Changes`",
+        "`Commit All`",
         "`Sync Changes`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«staging (التجهيز): انقر أيقونة الزائد بجوار الملفات المتغيّرة، أو استخدم زر Stage Changes لتجهيز كل شيء دفعة واحدة.»"
     }

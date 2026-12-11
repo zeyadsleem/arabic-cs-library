@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما نمط AAA؟",
       "options": [
-        "Add-Assert-Apply",
         "Arrange-Apply-Assert",
+        "Arrange-Act-Assert",
         "Assert-Act-Add",
-        "Arrange-Act-Assert"
+        "Add-Assert-Apply"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«نمط Arrange-Act-Assert (AAA) مقاربة منظّمة لكتابة اختبارات الوحدات تعزّز القابلية للقراءة والصيانة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أداة تُستخدم لمحاكاة طلب الشبكة في المثال؟",
       "options": [
-        "JSDOM",
         "MSW",
+        "JSDOM",
         "Vitest",
         "Playwright"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«اختبار دالة تُجري طلبًا إلى واجهة برمجة تطبيقات، باستخدام MSW»"
     }

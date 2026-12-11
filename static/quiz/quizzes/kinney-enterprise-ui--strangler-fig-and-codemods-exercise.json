@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يتاح التطبيقان عبر نقطة دخول واحدة؟",
       "options": [
-        "`localhost:5174`",
-        "`localhost:3000`",
         "`localhost:3001`",
-        "`localhost:5173`"
+        "`localhost:3000`",
+        "`localhost:5173`",
+        "`localhost:5174`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«التطبيقان متاحان عبر نقطة دخول واحدة عند `localhost:5173`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "إلى ماذا يحوّل codemod أنماط التنسيق المضمّنة؟",
       "options": [
-        "إلى ملف CSS خارجي",
         "إلى أصناف Tailwind CSS",
         "إلى متغيّرات CSS",
+        "إلى ملف CSS خارجي",
         "إلى وحدات CSS"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«إلى أصناف Tailwind CSS (`className=\"text-gray-700\"`»"
     }

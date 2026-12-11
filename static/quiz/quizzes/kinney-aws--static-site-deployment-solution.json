@@ -10,12 +10,12 @@
       "prompt": "على أي عنوان أصبح الموقع مباشرًا؟",
       "options": [
         "`https://example.com`",
-        "`https://d1234abcdef.cloudfront.net`",
+        "`https://abc123def4.execute-api.us-east-1.amazonaws.com`",
         "`https://my-frontend-app-assets.s3.us-east-1.amazonaws.com`",
-        "`https://abc123def4.execute-api.us-east-1.amazonaws.com`"
+        "`https://d1234abcdef.cloudfront.net`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«موقعك الثابت الآن مباشر على `https://d1234abcdef.cloudfront.net`، مقدَّمًا عالميًا عبر CloudFront، ومخزَّنًا في bucket S3 خاصة، ومؤمَّنًا بـ HTTPS عبر **certificate (شهادة)** CloudFront الافتراضية.»"
     },
@@ -26,8 +26,8 @@
       "prompt": "ما اسم الملف الذي تُحفظ فيه إعدادات التوزيع؟",
       "options": [
         "`bucket-policy-oac.json`",
-        "`function.zip`",
         "`lambda-s3-policy.json`",
+        "`function.zip`",
         "`distribution-config.json`"
       ],
       "answer": [

@@ -9,9 +9,9 @@
       "difficulty": 1,
       "prompt": "ما العبارتان اللتان يحتويهما هذا القسم لتشغيل أمثلة فصل عملية الربط؟",
       "options": [
+        "`explain` و`analyze`",
         "`select` و`update`",
         "`grant` و`revoke`",
-        "`explain` و`analyze`",
         "`create` و`insert`"
       ],
       "answer": [

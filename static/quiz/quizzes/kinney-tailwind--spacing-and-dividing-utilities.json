@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الاتجاهان المذكوران؟",
       "options": [
-        "`space-t-{n}` و`space-b-{n}`",
-        "`gap-x` و`gap-y`",
         "`space-x-{n}` و`space-y-{n}`",
-        "`divide-x` و`divide-y`"
+        "`space-t-{n}` و`space-b-{n}`",
+        "`divide-x` و`divide-y`",
+        "`gap-x` و`gap-y`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«الاتجاه: space-x-{n}»"
     }

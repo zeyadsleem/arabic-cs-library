@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما اختصار التبديل إلى Dev Mode؟",
       "options": [
-        "`Shift-A`",
-        "`Shift+D`",
         "`Command-D`",
+        "`Shift+D`",
+        "`Shift-A`",
         "`Control-Shift-?`"
       ],
       "answer": [
@@ -26,8 +26,8 @@
       "prompt": "متى لا ترى مفتاح التبديل إلى Dev Mode؟",
       "options": [
         "إذا كنت على خطة مجانية",
-        "إذا لم تكن مالك الملف",
         "إذا كان الملف مقروءًا فقط",
+        "إذا لم تكن مالك الملف",
         "إذا كنت على خطة Enterprise"
       ],
       "answer": [

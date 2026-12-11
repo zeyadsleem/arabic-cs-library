@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تقدّم المحمّلات في Storybook؟",
       "options": [
-        "بديلًا كاملًا عن القصص في لوحة Storybook كلها",
         "طريقة لتحميل البيانات أو تنفيذ إجراءات قبل تصيير القصة",
+        "بديلًا كاملًا عن القصص في لوحة Storybook كلها",
         "أداة اختبار للقصص تعمل في التكامل المستمر فقط",
         "ملحق ألوان للوحة القصص في Storybook دون غيره"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تقدّم **loaders (المحمّلات)** (loaders) في Storybook طريقة لتحميل البيانات أو تنفيذ إجراءات *قبل* تصيير القصة بشكل غير متزامن.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تُعرَّف المحمّلات العالمية؟",
       "options": [
-        "`.storybook/preview.ts`",
-        "`package.json`",
         "`tailwind.config.js`",
+        "`package.json`",
+        "`.storybook/preview.ts`",
         "`src/colors.mdx`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تُعرَّف الـ loaders العالمية في `.storybook/preview.ts` وتُنفَّذ لكل قصة في Storybook لديك.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يمكن لتلميحات الموارد أن تخفض؟",
       "options": [
-        "حجم الحزمة النهائية إلى الربع",
         "زمن الوصول إلى التفاعل إلى النصف",
         "عدد طلبات الشبكة إلى الثلث",
-        "بينما ترفع درجة Lighthouse في الأداء عشرة أضعاف"
+        "بينما ترفع درجة Lighthouse في الأداء عشرة أضعاف",
+        "حجم الحزمة النهائية إلى الربع"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«بل أدوات دقيقة يمكنها، عند استخدامها على نحو صحيح، أن تخفض زمن الوصول إلى التفاعل (Time to Interactive) إلى النصف.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما ترتيب التحميل الذي يصفه النص؟",
       "options": [
-        "CSS ثم HTML ثم الصور ثم JavaScript ثم الخطوط ثم المزيد من JavaScript ثم استدعاءات API",
+        "HTML ثم CSS ثم JavaScript ثم الخطوط ثم الصور ثم المزيد من JavaScript ثم استدعاءات API",
         "JavaScript ثم CSS ثم HTML ثم الخطوط ثم الصور ثم استدعاءات API ثم المزيد من JavaScript",
-        "بينما الترتيب هو الخطوط ثم الصور ثم HTML ثم CSS ثم JavaScript ثم استدعاءات API",
-        "HTML ثم CSS ثم JavaScript ثم الخطوط ثم الصور ثم المزيد من JavaScript ثم استدعاءات API"
+        "CSS ثم HTML ثم الصور ثم JavaScript ثم الخطوط ثم المزيد من JavaScript ثم استدعاءات API",
+        "بينما الترتيب هو الخطوط ثم الصور ثم HTML ثم CSS ثم JavaScript ثم استدعاءات API"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«أولًا HTML، ثم CSS، ثم JavaScript، ثم الخطوط، ثم الصور، ثم مزيد من JavaScript، ثم استدعاءات API»"
     }

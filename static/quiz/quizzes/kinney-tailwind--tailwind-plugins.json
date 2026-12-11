@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة `@tailwindcss/forms`؟",
       "options": [
+        "plugin يوفّر أنماطًا افتراضية للنماذج",
         "plugin يولّد أصناف التحقّق من صحة الحقول تلقائيًّا",
-        "plugin يضغط ملفّات الأنماط ويحذف الأصناف غير المستعملة",
         "plugin يوفّر أنماطًا جاهزة لطباعة الصفحة على الورق",
-        "plugin يوفّر أنماطًا افتراضية للنماذج"
+        "plugin يضغط ملفّات الأنماط ويحذف الأصناف غير المستعملة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«[`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة `@tailwindcss/typography`؟",
       "options": [
-        "plugin يوفّر أنماطًا افتراضية لتنضيب النصوص",
-        "plugin يوفّر أنماطًا افتراضية للنماذج وعناصرها",
         "plugin يولّد تدرّجات لونية جاهزة للعناوين والفقرات",
-        "plugin يحوّل النصوص إلى صور عند بناء الموقع"
+        "plugin يحوّل النصوص إلى صور عند بناء الموقع",
+        "plugin يوفّر أنماطًا افتراضية لتنضيب النصوص",
+        "plugin يوفّر أنماطًا افتراضية للنماذج وعناصرها"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«[`@tailwindcss/typography`](https://github.com/tailwindlabs/tailwindcss-typography) — plugin يوفّر أنماطًا افتراضية لتنضيب النصوص»"
     }

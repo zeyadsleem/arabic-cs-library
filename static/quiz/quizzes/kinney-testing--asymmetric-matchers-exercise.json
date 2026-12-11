@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "إلى أي مجلد ننتقل؟",
       "options": [
-        "`examples/people`",
-        "`examples/characters`",
         "`tests/characters`",
-        "`src/characters`"
+        "`examples/characters`",
+        "`src/characters`",
+        "`examples/people`"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `roll-dice.js` في الأساس؟",
       "options": [
-        "مولّد تواريخ",
         "محاكي شبكة",
-        "أداة تنسيق",
-        "مولّد أرقام عشوائية"
+        "مولّد أرقام عشوائية",
+        "مولّد تواريخ",
+        "أداة تنسيق"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يمكنك إلقاء نظرة على `roll-dice.js`، لكنني سأحرق المفاجأة: إنه *في الأساس* مولّد أرقام عشوائية.»"
     }

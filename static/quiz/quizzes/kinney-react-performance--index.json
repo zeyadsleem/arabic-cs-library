@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
-        "من ورشة أداء React على Frontend Masters",
         "من كتاب مطبوع عن أداء الويب",
+        "من ورشة أداء React على Frontend Masters",
         "من دورة Tailwind على المنصّة نفسها",
         "بينما هذه الملاحظات من فيديوهات يوتيوب متفرّقة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«هذه ملاحظاتي من [ورشة أداء React](https://frontendmasters.com/workshops/react-performance-v2/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها على [Frontend Masters]»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "إلى أي فئتين تُصنَّف إعادات التصيير؟",
       "options": [
-        "سريعة وبطيئة",
+        "محلية وعالمية",
         "ضرورية وغير ضرورية",
         "متزامنة وغير متزامنة",
-        "محلية وعالمية"
+        "سريعة وبطيئة"
       ],
       "answer": [
         "1"

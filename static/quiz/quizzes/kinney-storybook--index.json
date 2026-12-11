@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أي دورة تسير هذه المواد جنبًا إلى جنب؟",
       "options": [
-        "دورة Testing JavaScript مع كينت",
+        "Design Systems with Storybook, v2",
         "دورة React && TypeScript",
-        "دورة Tailwind Fundamentals",
-        "Design Systems with Storybook, v2"
+        "دورة Testing JavaScript مع كينت",
+        "دورة Tailwind Fundamentals"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«المواد في هذه الدورة مُعدّة لتسير جنبًا إلى جنب مع دورة [Design Systems with Storybook, v2]»"
     },
@@ -26,9 +26,9 @@
       "prompt": "لمن تفيد الدورة حتى خارج فريق نظام التصميم؟",
       "options": [
         "لمن لا يستخدم React في مشروعه أصلًا",
-        "لمن يعمل على الخوادم وقواعد البيانات",
+        "لمن يكتب CSS فقط في كلّ مشروع",
         "لمن يعمل على نظام تصميم أو مكتبة مكوّنات",
-        "لمن يكتب CSS فقط في كلّ مشروع"
+        "لمن يعمل على الخوادم وقواعد البيانات"
       ],
       "answer": [
         "2"

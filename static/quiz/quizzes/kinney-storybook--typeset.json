@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُشبَّه كتلة Typeset؟",
       "options": [
-        "بلوحات الألوان ومعارض الأيقونات",
         "بأدوات التحكّم في اللوحة",
         "بالاختبارات في التكامل",
+        "بلوحات الألوان ومعارض الأيقونات",
         "بالملحقات في Storybook"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«مثل [لوحات الألوان](https://stevekinney.com/courses/storybook/color-palette) و[معارض الأيقونات](https://stevekinney.com/courses/storybook/icon-gallery)، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي حزمة يُستورد Meta وTypeset؟",
       "options": [
-        "@storybook/react",
         "@storybook/blocks",
+        "@storybook/react",
         "@storybook/addon-docs",
         "storybook"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«import { Meta, Typeset } from '@storybook/blocks'»"
     }

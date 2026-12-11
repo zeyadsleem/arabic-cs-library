@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أين يمكن أن تسكن الخوادم ذات النطاق المشروع؟",
       "options": [
-        "في `package.json`",
+        "في `CLAUDE.md` فقط",
         "في `.mcp.json`",
-        "في `.env`",
-        "في `CLAUDE.md` فقط"
+        "في `package.json`",
+        "في `.env`"
       ],
       "answer": [
         "1"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ما الناقلات التي يدعمها Claude Code؟",
       "options": [
+        "gRPC فقط",
         "`stdio` فقط",
         "WebSocket فقط",
-        "gRPC فقط",
         "`stdio` و HTTP و SSE"
       ],
       "answer": [

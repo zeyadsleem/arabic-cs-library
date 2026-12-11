@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر لوحة الأوامر؟",
       "options": [
-        "بـ`Shift-A` على الإطار المحدّد في اللوحة اليمنى",
-        "بـ`Control-Shift-?`",
         "بمفتاح `Space`",
-        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`"
+        "بـ`Shift-A` على الإطار المحدّد في اللوحة اليمنى",
+        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`",
+        "بـ`Control-Shift-?`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«الضغط على `Command-P`/`Control-P` *أو* `Command-/`/`Control-/` سيُظهر لك لوحة الأوامر»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر دليل الاختصارات؟",
       "options": [
-        "بـ`Shift-D`",
-        "بـ`Control-Shift-?`",
         "بـ`Command-P`",
-        "بـ`Space`"
+        "بـ`Control-Shift-?`",
+        "بـ`Space`",
+        "بـ`Shift-D`"
       ],
       "answer": [
         "1"

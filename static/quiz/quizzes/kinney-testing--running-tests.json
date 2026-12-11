@@ -10,8 +10,8 @@
       "prompt": "إلى أي مجلد ننتقل في المستودع المرافق؟",
       "options": [
         "`examples/basic-math`",
-        "`examples/characters`",
         "`examples/element-factory`",
+        "`examples/characters`",
         "`tests`"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين الأمر معرّف؟",
       "options": [
-        "في `vitest.config.ts`",
         "في `README`",
-        "في `Makefile`",
-        "في `package.json`"
+        "في `vitest.config.ts`",
+        "في `package.json`",
+        "في `Makefile`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«في حالتنا هذه، لدينا الأمر معرّفًا في `package.json`. على سبيل المثال، قد يكون لديك السكربت التالي في `package.json`.»"
     }

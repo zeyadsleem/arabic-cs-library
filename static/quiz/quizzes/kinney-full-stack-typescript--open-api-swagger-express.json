@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
       "options": [
+        "اختبارات تلقائية",
         "ملف YAML للمواصفة الكاملة في المستودع",
         "عميل fetch جاهز",
-        "أنواع TypeScript المقابلة لمخططات OpenAPI",
-        "اختبارات تلقائية"
+        "أنواع TypeScript المقابلة لمخططات OpenAPI"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يولّد هذا الأمر ملف `src/types/api.d.ts` الذي يحتوي أنواع TypeScript المقابلة لمخططات OpenAPI لديك.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
       "options": [
-        "XML",
+        "SQL",
         "YAML أو JSON",
         "CSV",
-        "SQL"
+        "XML"
       ],
       "answer": [
         "1"

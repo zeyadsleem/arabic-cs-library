@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "عند أي إصدارات متصفح ين collapses الدعم؟",
       "options": [
-        "أقدم من Internet Explorer 11 أو إصدارات Safari القديمة",
-        "أقدم من Firefox 78 أو إصدارات Chrome السابقة للإصدار 90",
         "أقدم من Edge 79 أو أيّ إصدار من Safari على الجوال",
+        "أقدم من Firefox 78 أو إصدارات Chrome السابقة للإصدار 90",
+        "أقدم من Internet Explorer 11 أو إصدارات Safari القديمة",
         "أقدم من Chrome 111 أو Safari الحديثة المذكورة"
       ],
       "answer": [

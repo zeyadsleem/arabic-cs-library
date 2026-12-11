@@ -10,12 +10,12 @@
       "prompt": "ماذا يفعل سكربت `build`؟",
       "options": [
         "يشغّل `vite build` ثم `tsc` للتحقّق بعد البناء",
+        "بينما يشغّل `eslint` ثم `vite build` بلا `tsc`",
         "يشغّل `vite build` وحده بلا فحص أنواع",
-        "يشغّل `tsc` ثم `vite build`",
-        "بينما يشغّل `eslint` ثم `vite build` بلا `tsc`"
+        "يشغّل `tsc` ثم `vite build`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«\"build\": \"tsc && vite build»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل سكربت `type-check`؟",
       "options": [
-        "يشغّل `tsc --build`",
         "يشغّل `tsc --noEmit`",
-        "يشغّل `vite build`",
-        "يشغّل `eslint --fix`"
+        "يشغّل `eslint --fix`",
+        "يشغّل `tsc --build`",
+        "يشغّل `vite build`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«\"type-check\": \"tsc --noEmit»"
     }

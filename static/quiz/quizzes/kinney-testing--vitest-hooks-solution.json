@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "أي خطّاف يُستخدم لإنشاء `Character` قبل كل اختبار؟",
       "options": [
-        "`beforeAll`",
-        "`afterEach`",
         "`afterAll`",
+        "`afterEach`",
+        "`beforeAll`",
         "`beforeEach`"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الشخصية في المثال؟",
       "options": [
-        "Ada Lovelace",
         "Grace Hopper",
-        "Alan Turing",
-        "Ada Byron"
+        "Ada Byron",
+        "Ada Lovelace",
+        "Alan Turing"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«character = new Character('Ada»"
     }

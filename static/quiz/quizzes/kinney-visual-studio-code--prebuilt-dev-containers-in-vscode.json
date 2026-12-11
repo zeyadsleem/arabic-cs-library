@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يوفّر Visual Studio Code والمجتمع؟",
       "options": [
-        "قالبًا واحدًا رسميًّا لا يمكن تعديله",
-        "قائمة إضافات موصى بها لكلّ لغة برمجة",
         "بينما يوفّر ملفّات Dockerfile فقط بلا أيّ إعدادات",
-        "مجموعة غنية من تعريفات حاويات التطوير الجاهزة"
+        "قالبًا واحدًا رسميًّا لا يمكن تعديله",
+        "مجموعة غنية من تعريفات حاويات التطوير الجاهزة",
+        "قائمة إضافات موصى بها لكلّ لغة برمجة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يوفّر Visual Studio Code والمجتمع مجموعة غنية من تعريفات حاويات التطوير الجاهزة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أمر يعرض قائمة التعريفات المعرّفة مسبقًا؟",
       "options": [
-        "Dev Containers: Add Dev Container Configuration Files…",
-        "Dev Containers: Rebuild Container Without Cache",
+        "بينما الأمر هو Dev Containers: Show Container Log",
         "Dev Containers: Open Container Configuration File",
-        "بينما الأمر هو Dev Containers: Show Container Log"
+        "Dev Containers: Add Dev Container Configuration Files…",
+        "Dev Containers: Rebuild Container Without Cache"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«سيعرض عليك Visual Studio Code قائمة من التعريفات المعرّفة مسبقًا.»"
     }

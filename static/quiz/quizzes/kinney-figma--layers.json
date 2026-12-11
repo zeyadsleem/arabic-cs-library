@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار إنشاء قسم؟",
       "options": [
-        "`F`",
         "`Shift-S`",
+        "`Shift-G`",
         "`Command-Option-G`",
-        "`Shift-G`"
+        "`F`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«لإنشاء قسم، اضغط `Shift-S` أو اختره من شريط الأدوات.»"
     }

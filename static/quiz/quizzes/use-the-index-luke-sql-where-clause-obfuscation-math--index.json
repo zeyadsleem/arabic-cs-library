@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تستخدم هذه الفئة من التعتيم بدل التعبيرات المنطقية؟",
       "options": [
-        "دالة تجميع",
-        "فهرس جزئي",
         "عملية حسابية",
-        "جملة `order by`"
+        "جملة `order by`",
+        "فهرس جزئي",
+        "دالة تجميع"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«فهي لا تستخدم تعبيرات منطقية بل عملية حسابية.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على أيّ عمود يعمل مثال تعتيم العمليات الحسابية في الصفحة؟",
       "options": [
-        "`NUMERIC_NUMBER`",
-        "`LAST_NAME`",
         "`SALE_DATE`",
-        "`EMPLOYEE_ID`"
+        "`EMPLOYEE_ID`",
+        "`NUMERIC_NUMBER`",
+        "`LAST_NAME`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«هل يمكنها استخدام فهرس على `NUMERIC_NUMBER`؟»"
     }

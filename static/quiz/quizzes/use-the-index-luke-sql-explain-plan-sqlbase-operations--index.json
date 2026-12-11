@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "في أيّ عمود يُعرض الفهرس المستخدم في خطة SQLBase؟",
       "options": [
-        "عمود `TYPE`",
         "عمود `Extra`",
-        "عمود `key_len`",
-        "عمود `INDEX`"
+        "عمود `INDEX`",
+        "عمود `TYPE`",
+        "عمود `key_len`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«سيُعرض الفهرس المستخدم أيضاً في عمود `INDEX`.»"
     },

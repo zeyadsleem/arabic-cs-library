@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي ينشئه السكربت في هذه الصفحة؟",
       "options": [
-        "جدول `SALES` بألف صف",
         "فهرسًا على `SALE_DATE`",
+        "جدول `EMPLOYEES` بألف صف",
         "دالة عشوائية",
-        "جدول `EMPLOYEES` بألف صف"
+        "جدول `SALES` بألف صف"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
     }

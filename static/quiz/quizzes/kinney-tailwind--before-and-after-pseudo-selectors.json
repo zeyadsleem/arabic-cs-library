@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تنسّق العناصر الزائفة في Tailwind؟",
       "options": [
+        "باستخدام الصيغة `group-before:` على عنصر أب معلَّم بالصنف `group`",
         "بإضافة البادئة `before:` أو `after:` إلى أي أداة",
         "بإضافة الصنف `content-['']` وحده إلى العنصر، فتتولّى الأداة الباقي",
-        "بتعريف قاعدة `::before` داخل `@layer components` في ملف الأنماط",
-        "باستخدام الصيغة `group-before:` على عنصر أب معلَّم بالصنف `group`"
+        "بتعريف قاعدة `::before` داخل `@layer components` في ملف الأنماط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أضف البادئة `before:` أو `after:` إلى أي أداة لتنسيق العناصر الزائفة:»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يضيف Tailwind افتراضيًا مع هذه الصيغ؟",
       "options": [
-        "`display: none`",
-        "`content: ''`",
         "`position: absolute`",
-        "`z-index: 1`"
+        "`content: ''`",
+        "`z-index: 1`",
+        "`display: none`"
       ],
       "answer": [
         "1"

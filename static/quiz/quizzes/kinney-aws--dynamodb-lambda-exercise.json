@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يرجع `describe-table` للجدول الجاهز؟",
       "options": [
+        "`UPDATING`",
         "`CREATING`",
         "`ACTIVE`",
-        "`UPDATING`",
         "`DELETED`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "أمر describe-table يعيد حالة الجدول، والجدول الجاهز حالته ACTIVE، وهو ما تتحقّق منه هذه الخطوة قبل الانتقال إلى الكتابة."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ سياسات يعرضها `list-attached-role-policies` بعد الإرفاق؟",
       "options": [
-        "سياسة S3 وحدها فقط",
+        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة",
         "سياسة CloudFront المرفقة",
         "لا سياسات إطلاقًا حتى أول استدعاء ناجح للدالة",
-        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة"
+        "سياسة S3 وحدها فقط"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.»"
     }

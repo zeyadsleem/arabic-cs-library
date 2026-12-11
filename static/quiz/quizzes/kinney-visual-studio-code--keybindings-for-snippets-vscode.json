@@ -10,9 +10,9 @@
       "prompt": "بماذا يمكنك ربط اختصارات مخصّصة؟",
       "options": [
         "المقتطفات والمهام المخصّصة",
+        "بينما تربط الاختصارات بأوامر المحرّر المدمجة فقط",
         "الإضافات وملفّات تعريف الإعدادات",
-        "حاويات التطوير وملفّات Dockerfile",
-        "بينما تربط الاختصارات بأوامر المحرّر المدمجة فقط"
+        "حاويات التطوير وملفّات Dockerfile"
       ],
       "answer": [
         "0"
@@ -26,12 +26,12 @@
       "prompt": "أي مقتطف يُشغّل بـ`Ctrl+Alt+R`؟",
       "options": [
         "`ReactComponent`",
-        "`ReactFunctionalComponent`",
         "`FunctionalComponent`",
-        "`ReactHooks`"
+        "`ReactHooks`",
+        "`ReactFunctionalComponent`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يشغّل هذا المقتطف مقتطفًا معرّفًا مسبقًا اسمه `ReactFunctionalComponent` كلما ضغطت `Ctrl+Alt+R`»"
     }

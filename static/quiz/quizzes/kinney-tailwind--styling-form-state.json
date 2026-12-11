@@ -10,12 +10,12 @@
       "prompt": "أي صنف يغيّر لون الإطار عند قيمة غير صالحة؟",
       "options": [
         "`disabled:bg-gray-100`",
-        "`invalid:outline-red-500`",
         "`placeholder:italic`",
+        "`invalid:outline-red-500`",
         "`outline-slate-400`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«class=\"rounded-md bg-white px-3 py-1.5 outline-2 outline-slate-400 invalid:outline-red-500»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `placeholder:italic`؟",
       "options": [
-        "يجعل الحقل مائلًا",
-        "يعطّل العنصر النائب",
         "يخفي العنصر النائب",
+        "يعطّل العنصر النائب",
+        "يجعل الحقل مائلًا",
         "يجعل نص العنصر النائب مائلًا"
       ],
       "answer": [

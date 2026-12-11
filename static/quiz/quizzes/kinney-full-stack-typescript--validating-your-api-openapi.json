@@ -10,12 +10,12 @@
       "prompt": "ماذا نريد فرضه على الخادم؟",
       "options": [
         "أن يكون أسرع",
-        "التزامه بالمواصفة",
         "أن يستخدم Zod فقط",
+        "التزامه بالمواصفة",
         "أن يعيد JSON"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«مرة أخرى، نريد فرض التزام خادمك بالمواصفة.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "كيف يُستخدم وسيط التحقق؟",
       "options": [
         "بتعديل كل مسار يدويًا في كل ملف من ملفات المسارات",
-        "بـ`app.listen` فقط",
         "بحذف المواصفة كليًا",
-        "بـ`app.use(OpenApiValidator.middleware({...}))` مع المواصفة"
+        "بـ`app.use(OpenApiValidator.middleware({...}))` مع المواصفة",
+        "بـ`app.listen` فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«OpenApiValidator.middleware({ apiSpec: './openapi.json',»"
     }

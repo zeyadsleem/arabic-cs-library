@@ -10,12 +10,12 @@
       "prompt": "ماذا تساعدك هذه التقنيات المتقدّمة على إنشائه؟",
       "options": [
         "رسوم متحركة تُشغَّل مرّة واحدة عند تحميل الصفحة",
-        "رسوم متحركة تعتمد على مكتبة خارجية إلزامية",
         "بينما تساعدك على تقليل حجم الحزمة بإزالة مكتبات الحركة",
-        "رسوم متحركة عالية الأداء تتوسّع مع التطبيقات المعقّدة"
+        "رسوم متحركة عالية الأداء تتوسّع مع التطبيقات المعقّدة",
+        "رسوم متحركة تعتمد على مكتبة خارجية إلزامية"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«ستساعدك هذه التقنيات المتقدّمة على إنشاء رسوم متحركة بالغة الرقي وعالية الأداء»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ واجهة تُستخدم لتفعيل الرسم عند ظهور العنصر؟",
       "options": [
-        "ResizeObserver",
-        "requestAnimationFrame",
         "Intersection Observer",
-        "MutationObserver"
+        "MutationObserver",
+        "requestAnimationFrame",
+        "ResizeObserver"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«// Performance-conscious animation with Intersection Observer»"
     }

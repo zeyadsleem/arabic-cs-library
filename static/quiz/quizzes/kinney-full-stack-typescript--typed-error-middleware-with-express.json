@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما رمز الحالة في صنف `ValidationError`؟",
       "options": [
-        "404",
+        "201",
         "500",
         "400",
-        "201"
+        "404"
       ],
       "answer": [
         "2"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ماذا يرمي المعالج إن لم يجد المستخدم؟",
       "options": [
-        "`ValidationError`",
         "استجابة 500",
         "قيمة فارغة",
+        "`ValidationError`",
         "`NotFoundError`"
       ],
       "answer": [

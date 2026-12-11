@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مفتاح تستخدمه Oracle مفتاحاً للعنقدة في الجدول المنظَّم بالفهرس؟",
       "options": [
-        "أول عمود في الجدول",
         "آخر عمود في الجدول",
-        "المفتاح الأساسي",
-        "لا مفتاح"
+        "لا مفتاح",
+        "أول عمود في الجدول",
+        "المفتاح الأساسي"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«وتستخدم قاعدة بيانات Oracle المفتاح الأساسي دائماً مفتاحاً للعنقدة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ جملة يُنشأ الجدول المنظَّم بالفهرس في Oracle؟",
       "options": [
+        "`INDEX ONLY`",
         "`ORGANIZATION INDEX`",
         "`CLUSTER BY`",
-        "`ORGANIZED TABLE`",
-        "`INDEX ONLY`"
+        "`ORGANIZED TABLE`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يُنشأ الجدول المنظَّم بالفهرس بجملة `ORGANIZATION INDEX`»"
     }

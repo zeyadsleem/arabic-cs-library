@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بماذا يُوصف ملف `tsconfig.json`؟",
       "options": [
+        "بينما بملفّ إعداد خاصّ بالاختبارات فقط",
         "بملفّ توثيق يشرح إعدادات المشروع",
-        "بملفّ مؤقّت لا يؤثّر في البناء",
         "بمركز القيادة لـ TypeScript في مشروعك",
-        "بينما بملفّ إعداد خاصّ بالاختبارات فقط"
+        "بملفّ مؤقّت لا يؤثّر في البناء"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من يترجم الشيفرة في مشروع React + Vite؟",
       "options": [
+        "Vite، ولهذا نستخدم `noEmit: true`",
         "`tsc`، ولهذا نستخدم `noEmit: false`",
-        "Webpack، ولهذا نستخدم `emitDeclarationOnly`",
         "بينما Babel، ولهذا نستخدم `noEmit: true`",
-        "Vite، ولهذا نستخدم `noEmit: true`"
+        "Webpack، ولهذا نستخدم `emitDeclarationOnly`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«في مشروع React + Vite، لا يترجم TypeScript شيفرتك فعليًا — بل يتولّى ذلك Vite. وبدلًا من ذلك، يوفّر TypeScript فحص الأنواع فقط. ولهذا نستخدم `noEmit: true`.»"
     }

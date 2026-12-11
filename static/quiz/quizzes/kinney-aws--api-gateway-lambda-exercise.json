@@ -26,12 +26,12 @@
       "prompt": "ماذا يقرأ المعالج للتمييز بين GET وPOST؟",
       "options": [
         "`event.httpMethod` كما في REST API القديم",
-        "`event.path` ويقارن اللاحقة",
         "`event.headers` ويقرأ الترويسة",
-        "`event.requestContext.http.method`"
+        "`event.requestContext.http.method`",
+        "`event.path` ويقارن اللاحقة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يقرأ `event.requestContext.http.method` للتمييز بين GET وPOST»"
     }

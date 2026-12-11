@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بأي لغة بُني Oxide؟",
       "options": [
-        "Go",
+        "JavaScript",
         "Rust",
-        "C++",
-        "JavaScript"
+        "Go",
+        "C++"
       ],
       "answer": [
         "1"
@@ -26,9 +26,9 @@
       "prompt": "كيف يقارن محلّل CSS المخصص بـPostCSS؟",
       "options": [
         "أبطأ",
-        "بمثل سرعته",
+        "لا يوجد محلّل",
         "أسرع مرتين",
-        "لا يوجد محلّل"
+        "بمثل سرعته"
       ],
       "answer": [
         "2"

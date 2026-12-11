@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تتضمّن رقصة خطّافات git المعتادة؟",
       "options": [
-        "Husky وlint-staged وسكربت pre-commit",
         "Lefthook وknip وسكربت pre-push",
-        "ESLint وPrettier وسكربت commit-msg",
-        "بينما Playwright وaxe-core وسكربت pre-merge"
+        "Husky وlint-staged وسكربت pre-commit",
+        "بينما Playwright وaxe-core وسكربت pre-merge",
+        "ESLint وPrettier وسكربت commit-msg"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«إن كنت قد جرّبت رقصة خطّافات git من قبل، فأنت تعرف كيف تسير عادةً: ثبّت [Husky](https://typicode.github.io/husky/)، وثبّت [lint-staged](https://github.com/lint-staged/lint-staged)، واربط سكربت صدفة `.husky/pre-commit` ينادي سكربتًا في `package.json`»"
     },
@@ -26,12 +26,12 @@
       "prompt": "ما الشكّ الذي يعبّر عنه الكاتب؟",
       "options": [
         "أنّ الالتفاف صغير مقابل تشغيل ESLint على المشروع",
-        "أنّ الخطّافات تُبطئ كلّ عملية دفع بشكل ملحوظ",
         "أن الالتفاف كبير مقابل تشغيل ESLint على الملفات قبل الالتزام",
-        "بينما أنّ ESLint لا يعمل داخل الخطّافات أصلًا"
+        "بينما أنّ ESLint لا يعمل داخل الخطّافات أصلًا",
+        "أنّ الخطّافات تُبطئ كلّ عملية دفع بشكل ملحوظ"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«إنه يعمل. وقد شحنته في كثير من المشاريع. لكن في كل مرة أُعِدّه أفكّر: هذا قدر كبير من الالتفاف مقابل «شغّل ESLint على الملفات التي أنا على وشك الالتزام بها».»"
     }

@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "منذ أي إصدار أصبح الإعداد المسطح افتراضيًا؟",
       "options": [
-        "ESLint v8",
-        "ESLint v7",
         "ESLint v10",
+        "ESLint v7",
+        "ESLint v8",
         "ESLint v9"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يُظهر `TIMING=1`؟",
       "options": [
-        "كل القواعد",
-        "الأخطاء فقط",
+        "عدد الملفات",
         "أبطأ عشر قواعد",
-        "عدد الملفات"
+        "كل القواعد",
+        "الأخطاء فقط"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«اضبط `TIMING=1` لترى أبطأ عشر قواعد، و`TIMING=all` لقائمة أطول، واجمعهما مع `--no-config-lookup --rule ...` عندما تريد عزل قاعدة واحدة.»"
     }

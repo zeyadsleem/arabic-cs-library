@@ -10,12 +10,12 @@
       "prompt": "أي ملحق يتيح تدقيق إمكانية الوصول؟",
       "options": [
         "`@storybook/addon-themes`",
-        "`@storybook/addon-docs`",
         "`@storybook/addon-a11y`",
+        "`@storybook/addon-docs`",
         "`@storybook/addon-actions`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«تتيح لك Storybook إجراء تدقيق لإمكانية الوصول على قصصك باستخدام الملحق [`@storybook/addon-a11y`»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي محرّك يعمل في الخفاء لإجراء التدقيق؟",
       "options": [
-        "`eslint`",
+        "`axe-core`",
         "`vitest`",
         "`prettier`",
-        "`axe-core`"
+        "`eslint`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«سيضيف هذا تبويبًا جديدًا إلى لوحة الملحقات لديك يعرض أي مشكلات قد تكون في مكوّنك. وهو يستخدم في الخفاء [`axe-core`](https://www.npmjs.com/package/axe-core) لتشغيل التدقيق.»"
     }

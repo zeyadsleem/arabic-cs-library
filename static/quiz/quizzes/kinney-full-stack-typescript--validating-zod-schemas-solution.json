@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تحلّ `z.uuid()` على المستوى الأعلى؟",
       "options": [
-        "محل `z.string().uuid()`",
+        "محل `z.brand()`",
         "محل `z.email()`",
         "محل `z.guid()`",
-        "محل `z.brand()`"
+        "محل `z.string().uuid()`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«وتحلّ `z.uuid()` على المستوى الأعلى محل `z.string().uuid()`، ويفرض `z.uuid()` في الإصدار الرابع تحققًا أكثر صرامة وفق RFC 9562.»"
     },
@@ -26,8 +26,8 @@
       "prompt": "كيف تُكتب صيغة الوسم في v4؟",
       "options": [
         "`z.string().uuid().brand()`",
-        "`z.brand('UserId')`",
         "لا يمكن الوسم في v4",
+        "`z.brand('UserId')`",
         "`z.uuid().brand<'UserId'>()`"
       ],
       "answer": [

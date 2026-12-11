@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا لا يشحن مشروع Shelf الأولي؟",
       "options": [
-        "ملف الإعداد",
+        "الحزم",
         "الاختبارات",
-        "ملفات سير العمل",
-        "الحزم"
+        "ملف الإعداد",
+        "ملفات سير العمل"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«لا يشحن مشروع Shelf الأولي ملفات سير العمل. مهمتك في هذا المختبر هي كتابتها من الصفر، باستخدام سطح الأوامر الحالي مصدرًا للحقيقة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما مسار ملف سير العمل المطلوب؟",
       "options": [
+        "`package.json`",
         "`.github/workflows/main.yml`",
-        "`.gitlab-ci.yml`",
         "`playwright.config.ts`",
-        "`package.json`"
+        "`.gitlab-ci.yml`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أنشئ `.github/workflows/main.yml` في مستودع Shelf، وتنقّل في كل مهمة مع إبقاء هذا الدرس مفتوحًا بجانبك.»"
     }

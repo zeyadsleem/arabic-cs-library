@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الجدول الذي ينشئه السكربت وبكم مدخل؟",
       "options": [
-        "جدول `EMPLOYEES` بألف مدخل",
+        "جدول `EMPLOYEES` بلا مدخلات",
         "جدول `SALES` بألف مدخل",
-        "جدول `EMPLOYEES` بعشرة مداخل",
-        "جدول `EMPLOYEES` بلا مدخلات"
+        "جدول `EMPLOYEES` بألف مدخل",
+        "جدول `EMPLOYEES` بعشرة مداخل"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
     }

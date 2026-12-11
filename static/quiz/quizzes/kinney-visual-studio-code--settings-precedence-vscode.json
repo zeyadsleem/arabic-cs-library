@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُنظَّم إعدادات VS Code؟",
       "options": [
-        "في ملفّ واحد لا يقبل التجاوز في أيّ نطاق",
-        "في ثلاثة ملفّات منفصلة لا تترابط بينها",
+        "بينما تُنظَّم في قاعدة بيانات يقرأها المحرّر عند الإقلاع",
         "في نظام هرمي يتيح تعريف التكوينات على نطاقات مختلفة",
-        "بينما تُنظَّم في قاعدة بيانات يقرأها المحرّر عند الإقلاع"
+        "في ملفّ واحد لا يقبل التجاوز في أيّ نطاق",
+        "في ثلاثة ملفّات منفصلة لا تترابط بينها"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«تُنظَّم إعدادات Visual Studio Code في نظام هرمي يتيح لك تعريف التكوينات على نطاقات مختلفة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تُخزَّن إعدادات المستخدم على Windows؟",
       "options": [
+        "%APPDATA%\\Code\\User\\settings.json",
         "~/.vscode/settings.json",
         "C:\\Program Files\\Code\\settings.json",
-        "%LOCALAPPDATA%\\Code\\settings.json",
-        "%APPDATA%\\Code\\User\\settings.json"
+        "%LOCALAPPDATA%\\Code\\settings.json"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«Windows: %APPDATA%\\Code\\User\\settings.json»"
     }

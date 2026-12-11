@@ -10,12 +10,12 @@
       "prompt": "ما أحدث مواصفة رسمية لـ OpenAPI؟",
       "options": [
         "3.1.0",
-        "3.0.3",
+        "3.2.0",
         "2.0",
-        "3.2.0"
+        "3.0.3"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«أحدث مواصفة رسمية لـ OpenAPI هي 3.2.0، وأضاف OpenAPI 3.1 توافقًا كاملًا مع JSON Schema 2020-12»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما عقد المخطط لأنظمة gRPC وProtobuf؟",
       "options": [
-        "ملف `.proto`",
-        "ملف `openapi.yaml`",
         "مخطط GraphQL",
-        "ملف `asyncapi.json`"
+        "ملف `asyncapi.json`",
+        "ملف `openapi.yaml`",
+        "ملف `.proto`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«بالنسبة إلى أنظمة gRPC وProtobuf، يكون عقد المخطط هو ملف `.proto`.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي قيمة يُضبط `session.dmScope` إن أمكن لآخرين التواصل مع الوكيل؟",
       "options": [
+        "`global` وحده",
         "`per-channel-peer`",
         "`shared` أو `global`",
-        "`global` وحده",
         "`none`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«فاضبط `session.dmScope` على `\"per-channel-peer\"`.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "من يستطيع التحكّم في الروبوت؟",
       "options": [
+        "لا أحد",
         "مالك الحساب فقط",
-        "المشرفون فقط",
         "كل من يملك رمزه",
-        "لا أحد"
+        "المشرفون فقط"
       ],
       "answer": [
         "2"
