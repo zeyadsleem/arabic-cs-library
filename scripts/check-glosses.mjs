@@ -195,7 +195,7 @@ function sourceFilesFor(course, pageFile) {
       // (sicp keeps footnotes only in its .xhtml), so a term may live in either.
       const sections = fs
         .readdirSync(chapterDir)
-        .filter((name) => /\.(md|html)$/.test(name) && !/^index\.(md|html)$/.test(name))
+        .filter((name) => /\.(md|html|xhtml)$/.test(name) && !/^index\.(md|html|xhtml)$/.test(name))
         .sort(naturalCompare);
       for (const section of sections) push(path.join(chapterDir, section));
     }
