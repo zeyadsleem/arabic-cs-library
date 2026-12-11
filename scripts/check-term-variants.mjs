@@ -404,13 +404,23 @@ function extractSites(files, maxWords, withHeadings, withPlain) {
     const lines = fs.readFileSync(file, 'utf8').split('\n');
     let fenced = false;
     for (let i = 0; i < lines.length; i += 1) {
-      const line = lines[i];
+      let line = lines[i];
       if (/^\s*(```|~~~)/.test(line)) {
         fenced = !fenced;
         continue;
       }
       if (fenced) continue;
       const where = { file: path.relative(root, file), line: i + 1 };
+      // Generated courses go through a markdown-to-HTML conversion, so a gloss
+      // that is bold in the source arrives as <strong>. The same text has to be
+      // read either way, or a converted course reports clean because nobody can
+      // see it.
+      const rendered = line
+        .replace(/<(strong|b)\b[^>]*>/gi, '**')
+        .replace(/<\/(strong|b)>/gi, '**')
+        .replace(/<(em|i)\b[^>]*>/gi, '*')
+        .replace(/<\/(em|i)>/gi, '*');
+      if (rendered !== line) line = rendered;
       const heading = HEADING.exec(line);
       if (heading) {
         if (!withHeadings) continue;
