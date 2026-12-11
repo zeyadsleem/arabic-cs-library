@@ -3004,6 +3004,12 @@
     },
     {
       "en": "Turing-complete",
+      "ar": "مكتملة تورنغ",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "Turing-completeness",
       "ar": "اكتمال تورنغ",
       "firstPage": "control-flow--index",
       "firstSection": "Control Flow"
