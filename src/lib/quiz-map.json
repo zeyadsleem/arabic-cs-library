@@ -227,6 +227,7 @@
     "/book/crypto-101/key-exchange/index/": "quizzes/crypto-101-key-exchange--index.json",
     "/book/crypto-101/off-the-record-messaging/index/": "quizzes/crypto-101-off-the-record-messaging--index.json",
     "/book/crypto-101/openpgp-and-gpg/index/": "quizzes/crypto-101-openpgp-and-gpg--index.json",
+    "/book/crypto-101/public-key-encryption/index/": "quizzes/crypto-101-public-key-encryption--index.json",
     "/book/crypto-101/signature-algorithms/index/": "quizzes/crypto-101-signature-algorithms--index.json",
     "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
     "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
