@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/concepts/oauth",
+  "title": "بروتوكول OAuth",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما البروتوكولان المدعومان مدمجًا؟",
+      "options": [
+        "SAML وLDAP أيضًا أيضًا أيضًا",
+        "Kerberos وNTLM أيضًا أيضًا",
+        "SOAP وXML-RPC أيضًا أيضًا أيضًا",
+        "OAuth 2.0 وOpenID Connect"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يأتي Better Auth بدعم مدمج لـOAuth 2.0 وOpenID Connect، وهذا يتيح مصادقة المستخدمين عبر مزوّدين شائعين مثل Google وFacebook وGitHub."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحتاج لتمكين مزوّد اجتماعي؟",
+      "options": [
+        "clientId وclientSecret",
+        "اسم المستخدم وكلمة المرور",
+        "مفتاح SSH",
+        "شهادة TLS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "لتمكين مزوّد اجتماعي تحتاج إلى توفير clientId وclientSecret الخاصّين بالمزوّد، ثم تُضاف في كائن socialProviders ضمن إعدادات المصادقة."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحلّ لمزوّد غير مدعوم مباشرة؟",
+      "options": [
+        "إلغاء المصادقة",
+        "إضافة OAuth العامة",
+        "كتابة بروتوكول جديد",
+        "تغيير قاعدة البيانات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "إذا لم يكن المزوّد الذي تريده مدعومًا مباشرة يمكنك استخدام إضافة OAuth العامة للتكاملات المخصّصة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الدالة المستخدمة لتسجيل الدخول الاجتماعي؟",
+      "options": [
+        "getSession أيضًا",
+        "signOut أيضًا أيضًا",
+        "signIn.social",
+        "signUp.email أيضًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "لتسجيل الدخول بمزوّد اجتماعي تُستخدم الدالة signIn.social مع authClient أو auth.api للاستخدام من جانب الخادم، فتمرّر إليها معرّف المزوّد."
+    }
+  ]
+}

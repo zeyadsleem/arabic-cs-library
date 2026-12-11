@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/concepts/session-management",
+  "title": "إدارة الجلسات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تدير Better Auth الجلسة؟",
+      "options": [
+        "بلا تخزين إطلاقًا أيضًا أيضًا",
+        "بقاعدة بيانات فقط أيضًا أيضًا",
+        "بإدارة قائمة على الكوكيز",
+        "بملف على القرص أيضًا أيضًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تدير Better Auth الجلسة بإدارة تقليدية قائمة على الكوكيز، فتُخزَّن الجلسة في كوكي وتُرسَل إلى الخادم مع كل طلب، ثم يتحقق الخادم منها ويعيد بيانات المستخدم إن كانت صالحة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الكوكي الرئيسي للجلسة؟",
+      "options": [
+        "session_data أيضًا",
+        "csrf_token أيضًا",
+        "oauth_state أيضًا",
+        "session_token"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يبقى الكوكي الرئيسي session_token معرّفًا للجلسة من جهة الخادم، وإذا فعّلت session.cookieCache تكتب Better Auth كوكي session_data منفصلًا لبيانات الجلسة المخزَّنة مؤقتًا."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بعد كم تنتهي صلاحية الجلسة افتراضيًّا؟",
+      "options": [
+        "بعد سبعة أيام",
+        "بعد ساعة واحدة",
+        "بعد ثلاثين يومًا",
+        "بعد سنة كاملة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تنتهي صلاحية الجلسة بعد 7 أيام افتراضيًّا، لكن كلما استُخدمت الجلسة وتم الوصول إلى updateAge يُحدَّث انتهاء الصلاحية إلى الوقت الحالي زائد قيمة expiresIn."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حقل يخزّن وكيل المستخدم؟",
+      "options": [
+        "userId",
+        "userAgent",
+        "ipAddress",
+        "expiresAt"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "جدول الجلسة يحتوي id وtoken وuserId وexpiresAt وipAddress وuserAgent، وحقل userAgent يخزّن ترويسة وكيل المستخدم من الطلب."
+    }
+  ]
+}
