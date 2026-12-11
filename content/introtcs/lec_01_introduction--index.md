@@ -136,7 +136,7 @@ return $result$
 ولنكتب $\overline{x}$ لـ«خانة العشرات» في $x$، و$\underline{x}$ لـ«خانة الآحاد»، بحيث $x = 10\overline{x} + \underline{x}$، ونكتب بالمثل $y = 10\overline{y} + \underline{y}$ حيث $\overline{x},\underline{x},\overline{y},\underline{y} \in [10]$.
 وخوارزمية المدرسة الابتدائية لضرب $x$ و$y$ موضَّحة في [gradeschoolmult](#gradeschoolmult){.ref}.
 
-![/images/introtcs/lec_01_introduction-1.webp](/images/introtcs/original-gradeschoolmult.webp){#gradeschoolmult .margin  }
+![خطوات ضرب عددين من رقمين بطريقة المدرسة الابتدائية، بتحويلهما إلى أربع عمليات ضرب لأرقام مفردة ثم جمع النواتج](/images/introtcs/original-gradeschoolmult.webp){#gradeschoolmult .margin  }
 
 
 ويمكن تصوّر خوارزمية المدرسة الابتدائية على أنها تحوّل مهمة ضرب زوجٍ من الأعداد ذات الرقمين إلى _أربع_ عمليات ضرب لأرقام مفردة، عبر الصيغة
@@ -164,7 +164,7 @@ $$
 وتفصيل عمليات خوارزمية كاراتسوبا معروض في [karatsubaalg](#karatsubaalg){.ref}، بينما تحليلها مقدَّم في [karatsubacorrect](#karatsubacorrect){.ref} و[karatsubaefficient](#karatsubaefficient){.ref}.
 
 
-![/images/introtcs/lec_01_introduction-2.webp](/images/introtcs/original-karatsubatwodigit.webp){#karatsubafig .margin  }
+![خطوات خوارزمية كاراتسوبا لضرب عددين من رقمين: حساب ثلاثة نواتج جزئية وجمعها وطرحها للوصول إلى الناتج](/images/introtcs/original-karatsubatwodigit.webp){#karatsubafig .margin  }
 
 
 ![زمن تشغيل خوارزمية كاراتسابا (Karatsuba) مقابل خوارزمية المدرسة الابتدائية. (تتوفر تنفيذات بايثون [على الإنترنت](https://goo.gl/zwzpYe).) لاحِث وجود طولٍ «عتبة» (cutoff)، بحيث يصبح كاراتسابا أكثر كفاءةً من خوارزمية المدرسة الابتدائية حين يكبر المدخل بما يكفي. وتختلف موضع العتبة الدقيق بحسب تفاصيل التنفيذ والمنصّة، لكنّه سيحدث لاحقًا على أيّ حال.](/images/introtcs/original-karastubavsgschoolv2.webp){#karatsubaruntimefig .margin  }
@@ -246,7 +246,7 @@ $$
 
 
 
-![/images/introtcs/lec_01_introduction-4.webp](/images/introtcs/original-karatsuba_analysis2.webp){#karatsuba-fig   }
+![شجرة ثلاثية تمثّل تكلفة خوارزمية كاراتسوبا: كل ضرب لعددين بطول n يُردّ إلى ثلاثة ضروب بطول n/2، حتى العمق log₂n](/images/introtcs/original-karatsuba_analysis2.webp){#karatsuba-fig   }
 
 
 
@@ -382,7 +382,7 @@ $$
 
 * __الجزء الخامس: مواضيع متقدّمة:__ علم التعمية، والبراهين والخوارزميات (البراهين التفاعلية وبراهين المعرفة الصفرية، وتطابق Curry-Howard)، والحوسبة الكمّية.
 
-![/images/introtcs/lec_01_introduction-5.webp](/images/introtcs/original-dependencystructure.webp){#dependencystructurefig   }
+![مخطّط يبيّن اعتماد أجزاء الكتاب بعضها على بعض: الجزء الأول عن دوائر بول، والثاني عن آلات تورينغ، والثالث يعتمد عليهما](/images/introtcs/original-dependencystructure.webp){#dependencystructurefig   }
 
 
 ويسير الكتاب إلى حدٍّ كبير بترتيبٍ خطّي، مع بناء كل فصلٍ على ما قبله، مع الاستثناءات التالية:
