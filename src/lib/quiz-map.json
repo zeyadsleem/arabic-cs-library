@@ -2685,6 +2685,21 @@
     "/book/patterns-dev/react/hooks-pattern/": "quizzes/patterns-dev-react--hooks-pattern.json",
     "/book/patterns-dev/react/presentational-container-pattern/": "quizzes/patterns-dev-react--presentational-container-pattern.json",
     "/book/patterns-dev/react/react-server-components/": "quizzes/patterns-dev-react--react-server-components.json",
-    "/book/patterns-dev/react/streaming-ssr/": "quizzes/patterns-dev-react--streaming-ssr.json"
+    "/book/patterns-dev/react/streaming-ssr/": "quizzes/patterns-dev-react--streaming-ssr.json",
+    "/book/patterns-dev/react/incremental-static-rendering/": "quizzes/patterns-dev-react--incremental-static-rendering.json",
+    "/book/patterns-dev/react/progressive-hydration/": "quizzes/patterns-dev-react--progressive-hydration.json",
+    "/book/patterns-dev/react/server-side-rendering/": "quizzes/patterns-dev-react--server-side-rendering.json",
+    "/book/patterns-dev/react/static-rendering/": "quizzes/patterns-dev-react--static-rendering.json",
+    "/book/game-programming-patterns/behavioral-patterns/index/": "quizzes/game-programming-patterns-behavioral-patterns--index.json",
+    "/book/game-programming-patterns/decoupling-patterns/index/": "quizzes/game-programming-patterns-decoupling-patterns--index.json",
+    "/book/game-programming-patterns/design-patterns-revisited/index/": "quizzes/game-programming-patterns-design-patterns-revisited--index.json",
+    "/book/game-programming-patterns/introduction/index/": "quizzes/game-programming-patterns-introduction--index.json",
+    "/book/game-programming-patterns/object-pool/index/": "quizzes/game-programming-patterns-object-pool--index.json",
+    "/book/game-programming-patterns/optimization-patterns/index/": "quizzes/game-programming-patterns-optimization-patterns--index.json",
+    "/book/game-programming-patterns/sequencing-patterns/index/": "quizzes/game-programming-patterns-sequencing-patterns--index.json",
+    "/book/patterns-dev/react/client-side-rendering/": "quizzes/patterns-dev-react--client-side-rendering.json",
+    "/book/patterns-dev/react/nextjs-vitals/": "quizzes/patterns-dev-react--nextjs-vitals.json",
+    "/book/patterns-dev/react/nextjs/": "quizzes/patterns-dev-react--nextjs.json",
+    "/book/patterns-dev/react/react-2026/": "quizzes/patterns-dev-react--react-2026.json"
   }
 }
