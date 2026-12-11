@@ -9376,13 +9376,15 @@
         "en": "parameter",
         "ar": "وسيط",
         "firstPage": "the-lox-language--index",
-        "firstSection": "The Lox Language"
+        "firstSection": "The Lox Language",
+        "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
       },
       {
         "en": "parameters",
         "ar": "وسائط",
         "firstPage": "resolving-and-binding--index",
-        "firstSection": "Resolving and Binding"
+        "firstSection": "Resolving and Binding",
+        "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
       },
       {
         "en": "parent pointer tree",

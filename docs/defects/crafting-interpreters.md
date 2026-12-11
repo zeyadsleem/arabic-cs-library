@@ -35,3 +35,9 @@ word; the fragment is left for a prose pass, since a terminology change does not
 
 This file lives here rather than under `content/crafting-interpreters/` because every `.md` in a
 course directory is treated as a page by `check-glosses.mjs` and the content build.
+
+Fragment glosses found in the same pass, batch 5:
+
+- `content/crafting-interpreters/a-map-of-the-territory--index.md`: `**declaration (تصريحٍ)**` — tanween on a gloss that should be the bare entry name; now `التصريح`.
+- `content/crafting-interpreters/appendix-ii--index.md`: `**scope (نطاقاً)**` — accusative adverbial where a name belongs; now `النطاق`.
+- `content/crafting-interpreters/representing-code--index.md`: `**instance methods (طُرقَ نسخ)**` — a two-word phrase with case endings where a name belongs; now `طرق النسخ`.

@@ -706,7 +706,7 @@ if (expr instanceof Expr.Binary) {
 
 [resolution]: /book/crafting-interpreters/resolving-and-binding/index
 
-لو أضفنا **instance methods (طُرقَ نسخ)** إلى أصناف التعبيرات لكلّ
+لو أضفنا **instance methods (طرق النسخ)** إلى أصناف التعبيرات لكلّ
 تلك العمليات، لسحقنا بذلك كومةً من المجالات المختلفة. وهذا
 يخالف [فصل المسؤوليات][] ويؤدي إلى شيفرةٍ يصعب صيانتها.
 
