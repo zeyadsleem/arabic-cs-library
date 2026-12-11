@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/slices-and-append",
-  "title": "القطاعات ودالة append",
+  "title": "Slices and the append function (القطاعات ودالة append)",
   "version": 1,
   "questions": [
     {

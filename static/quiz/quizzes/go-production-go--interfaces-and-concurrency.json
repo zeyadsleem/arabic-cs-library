@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/interfaces-and-concurrency",
-  "title": "الواجهات والتزامن: متى تحتاجهما فعلًا",
+  "title": "Interfaces and concurrency: when you actually need them (الواجهات والتزامن: متى تحتاجهما فعلًا)",
   "version": 1,
   "questions": [
     {

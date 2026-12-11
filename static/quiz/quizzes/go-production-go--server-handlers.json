@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/server-handlers",
-  "title": "بنية الخادم والوسائط والمسارات",
+  "title": "Server structure, middleware and routes (بنية الخادم والوسائط والمسارات)",
   "version": 1,
   "questions": [
     {

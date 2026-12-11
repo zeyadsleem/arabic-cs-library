@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/main-assembly",
-  "title": "المعالج الأساسي والتركيب النهائي",
+  "title": "The base handler and the final assembly (المعالج الأساسي والتركيب النهائي)",
   "version": 1,
   "questions": [
     {

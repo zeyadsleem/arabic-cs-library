@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/build-packages-functions",
-  "title": "البناء والحزم والدوال",
+  "title": "Build, packages and functions (البناء والحزم والدوال)",
   "version": 1,
   "questions": [
     {

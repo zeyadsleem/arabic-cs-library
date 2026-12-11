@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/effective-philosophy",
-  "title": "فلسفة Go وتنسيقها وأسماؤها",
+  "title": "Go's philosophy, formatting and names (فلسفة Go وتنسيقها وأسماؤها)",
   "version": 1,
   "questions": [
     {

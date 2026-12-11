@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/spec-scope",
-  "title": "النطاق والمعرّفات والتصريحات",
+  "title": "Scope, identifiers and declarations (النطاق والمعرّفات والتصريحات)",
   "version": 1,
   "questions": [
     {

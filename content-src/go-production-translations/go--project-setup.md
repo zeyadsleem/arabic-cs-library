@@ -1,8 +1,8 @@
 ---
-title: "إعداد المستودع وبنية المجلدات"
+title: "Setting up the repository and the folder structure (إعداد المستودع وبنية المجلدات)"
 ---
 
-## من مجلد فارغ
+## From an empty folder (من مجلد فارغ)
 
 يبدأ الإعداد بمجلد فارغ، ويُبنى في طبقتين: طبقة مستودع أحادي في الجذر، وطبقة وحدة Go في مجلد `apps/backend`.
 
@@ -25,7 +25,7 @@ go-boilerplate/
     openapi/
 ```
 
-## طبقة الجذر
+## The root layer (طبقة الجذر)
 
 ```bash
 npm init -y
@@ -36,7 +36,7 @@ bun add -d turbo typescript
 
 ثم `turbo.json` لتعريف المهام (بناء، تدقيق، تشغيل)، و`.gitignore` يستثني ما لا يُرفع، وأهمّه اسم الملف التنفيذي الذي يُنتجه البناء. والسبب عملي: مستودع باسم `go-boilerplate` سيُنتج ملفًا تنفيذيًا بالاسم نفسه، ودفعه إلى Git خطأ متكرّر.
 
-## طبقة الـ backend
+## The backend layer (طبقة الـ backend)
 
 البنية تتبع `golang-standards/project-layout` في أغلبه:
 
@@ -48,7 +48,7 @@ bun add -d turbo typescript
 - **`.golangci.yaml`**: إعداد التدقيق. التدقيق اختياري عمليًا، لكنه في قالب إنتاجي ضروري، ويمكن نسخ الإعداد الموصى به من التوثيق الرسمي بدل فهم كل خيار فيه.
 - **`Taskfile.yml`**: بديل حديث لـ Make، بصيغة أخفّ.
 
-## تهيئة وحدة Go
+## Initialising the Go module (تهيئة وحدة Go)
 
 ```bash
 cd backend
@@ -86,13 +86,13 @@ tasks:
 
 لاحظ `migrations:up`: أمره طويل، ويُنسى ترتيب وسائطه. ولهذا يُختصر، ولهذا أيضًا يُضاف تأكيد قبل تنفيذه، لأن تطبيق ترحيل خاطئ على قاعدة بيانات حقيقية لا رجعة فيه. وفي القالب مهمة `confirm` داخلية تسأل قبل التنفيذ، تُستدعى قبل أي مهمة لا رجعة فيها.
 
-## ما يُثبَّت الآن وما يُؤجَّل
+## What is installed now and what waits (ما يُثبَّت الآن وما يُؤجَّل)
 
 في هذه المرحلة لا شيفرة Go بعد. المستودع جاهز، والوحدة مهيّأة، والأوامر مختصرة. الحزم تُضاف عند الحاجة إليها في الدروس التالية، لا كلها في البداية، لأن كل حزمة تُضاف بلا سبب تصبح دَينًا تُدفعه في كل ترقية.
 
 ![لقطة من الفيديو: بنية المشروع وإعداد القالب](/images/go-production/project-setup.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Production grade Go from scratch: Project setup](https://www.youtube.com/watch?v=E4CSP_KixPM&t=397s)
 - [golang-standards/project-layout](https://github.com/golang-standards/project-layout)

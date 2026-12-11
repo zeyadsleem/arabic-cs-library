@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/control-flow",
-  "title": "الحلقات والشروط والمفاتيح",
+  "title": "Loops, conditions and switches (الحلقات والشروط والمفاتيح)",
   "version": 1,
   "questions": [
     {

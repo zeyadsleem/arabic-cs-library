@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/effective-methods-concurrency",
-  "title": "التهيئة والطرائق والتزامن",
+  "title": "Initialisation, methods and concurrency (التهيئة والطرائق والتزامن)",
   "version": 1,
   "questions": [
     {

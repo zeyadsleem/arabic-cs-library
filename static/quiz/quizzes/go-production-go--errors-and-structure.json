@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/errors-and-structure",
-  "title": "معالجة الأخطاء وبنية المشروع",
+  "title": "Error handling and project structure (معالجة الأخطاء وبنية المشروع)",
   "version": 1,
   "questions": [
     {

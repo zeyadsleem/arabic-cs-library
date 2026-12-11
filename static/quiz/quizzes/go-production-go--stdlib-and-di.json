@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/stdlib-and-di",
-  "title": "المكتبة القياسية وحقن الاعتماديات",
+  "title": "The standard library and dependency injection (المكتبة القياسية وحقن الاعتماديات)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/effective-functions",
-  "title": "الدوال والتخصيص",
+  "title": "Functions and allocation (الدوال والتخصيص)",
   "version": 1,
   "questions": [
     {

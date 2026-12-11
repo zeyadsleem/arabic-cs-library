@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/project-setup",
-  "title": "إعداد المستودع وبنية المجلدات",
+  "title": "Setting up the repository and the folder structure (إعداد المستودع وبنية المجلدات)",
   "version": 1,
   "questions": [
     {

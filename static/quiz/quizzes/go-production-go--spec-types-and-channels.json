@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/spec-types-and-channels",
-  "title": "تطابق الأنواع والقنوات",
+  "title": "Type identity and channels (تطابق الأنواع والقنوات)",
   "version": 1,
   "questions": [
     {

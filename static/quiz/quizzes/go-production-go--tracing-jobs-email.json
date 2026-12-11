@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/tracing-jobs-email",
-  "title": "التتبّع والاتصال بقاعدة البيانات والترحيلات",
+  "title": "Tracing, the database connection and migrations (التتبّع والاتصال بقاعدة البيانات والترحيلات)",
   "version": 1,
   "questions": [
     {

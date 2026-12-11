@@ -1,8 +1,8 @@
 ---
-title: "الدوال المجهولة والإغلاقات والطرائق"
+title: "Anonymous functions, closures and methods (الدوال المجهولة والإغلاقات والطرائق)"
 ---
 
-## الدوال قيم
+## Functions are values (الدوال قيم)
 
 في Go الدالة قيمة من الدرجة الأولى: تُسند إلى متغيّر، وتُمرَّر معاملًا، وتُعاد من دالة. ويمكن تعريفها بلا اسم:
 
@@ -26,7 +26,7 @@ compute(math.Pow)   // 81
 
 لاحظ أنّ المعامل يُكتب بتوقيعه لا باسمه: `func(float64, float64) float64`. وأي دالة بهذا التوقيع تصلح، سواء كانت من كودك أو من المكتبة القياسية مثل `math.Pow`. هذا النوع من التركيب هو أساس كثير من أنماط Go: وسطاء الخادم (middleware) دوال تأخذ دالة وتُعيد دالة، ومعالجات الأخطاء، وخيارات التهيئة.
 
-## الإغلاق
+## Closures (الإغلاق)
 
 الإغلاق (closure) دالة داخلية تحتفظ بمتغيّرات الدالة الخارجية بعد أن تعود:
 
@@ -48,7 +48,7 @@ next() // 2
 
 الفيديو يقول صراحةً: إن كنت تعرف الإغلاقات من JavaScript فالأمر نفسه؛ وإن لم تكن تعرفها فلا تتوقّف عندها. هي موجودة في المكتبات وتُستخدم ضمنيًا أكثر مما تُستخدم صراحةً، وفهمها يصبح ضروريًا حين تبدأ بوسطاء الخادم والمهام الخلفية.
 
-## الطرائق
+## Methods (الطرائق)
 
 الطريقة (method) دالة لها مستقبِل (receiver): معامل خاص يُكتب قبل اسم الدالة، ويحدّد النوع الذي تنتمي إليه:
 
@@ -76,7 +76,7 @@ func (f MyFloat) Abs() float64 {
 }
 ```
 
-## المستقبِل: قيمة أم مؤشر
+## The receiver: value or pointer (المستقبِل: قيمة أم مؤشر)
 
 هذا الفرق هو الأهم عمليًا:
 
@@ -100,7 +100,7 @@ func (v *Vertex) Scale(f float64) { // مؤشر: التعديل يصل
 
 ![لقطة من الفيديو: الدوال المجهولة والإغلاقات والطرائق](/images/go-production/closures-and-methods.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=12850s) — أقسام «anonymous functions» و«closure» و«methods»
 - [A Tour of Go: Function values](https://go.dev/tour/moretypes/24) و[Methods](https://go.dev/tour/methods/1) و[Pointer receivers](https://go.dev/tour/methods/4)
