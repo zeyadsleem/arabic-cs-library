@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-cs3110/data/index",
+  "title": "البيانات والأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-cs3110/data/index//list-repr",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنفَّذ قوائم OCaml؟",
+      "options": [
+        "قوائم مترابطة أحادية",
+        "كمصفوفات قابلة للتغيير",
+        "كأشجار ثنائية متوازنة",
+        "كجداول تجزئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تمثيل القوائم: «وهي منفّذة كقوائم مترابطة أحادية الاتجاه»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/data/index//adt-power",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نوع يوصف بأنه القوة الكامنة وراء كثير من الأنواع المدمجة؟",
+      "options": [
+        "السجلات",
+        "الأنواع الجبرية",
+        "الأزواج المرتّبة",
+        "الخيارات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أنواع جبرية: «أنواع البيانات الجبرية (algebraic data types)، وهي بحق أهم نوع من الأنواع في OCaml»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/data/index//assoc-lists",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي شيء تعتمد قوائم الترابط؟",
+      "options": [
+        "على المصفوفات والمراجع",
+        "على جداول التجزئة وحدها",
+        "القوائم والأزواج",
+        "على الأشجار الثنائية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تنفيذ الخرائط: «تنفيذ بسيط بشكل مدهش للخرائط (أي القواميس) بالاعتماد على القوائم والأزواج المرتّبة»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/data/index//exception-kind",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الاستثناءات في OCaml؟",
+      "options": [
+        "قيم منطقية مدمجة",
+        "أخطاء تصريف فقط",
+        "مصفوفات خاصة",
+        "نوع جبري خاص"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نوع خاص: «نوع خاص من أنواع البيانات الجبرية»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-cs3110/mut/index",
+  "title": "القابلية للتغيير",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-cs3110/mut/index//ref-meaning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المرجع في OCaml؟",
+      "options": [
+        "موقع ذاكرة متغيّر",
+        "اسم بديل لقيمة ثابتة",
+        "نسخة من قيمة أخرى",
+        "مؤشر لا يمكن تغييره"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعريف المرجع: «وهو موقع في الذاكرة قد يتغيّر محتواه»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/mut/index//deref-op",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تقرأ قيمة مرجع؟",
+      "options": [
+        "بعلامة يساوي بعده",
+        "بعلامة تعجّب قبل اسمه",
+        "بنقطتين قبل اسمه",
+        "بنداء الدالة contents"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فكّ المرجع: «!x;; - : int = 0»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/mut/index//assign-op",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تغيّر محتوى مرجع؟",
+      "options": [
+        "بالمعامل = بين الاسم والقيمة",
+        "بإعادة تعريفه بـ let",
+        "بالمعامل := بين الاسم والقيمة",
+        "بالمنادى ref على القيمة الجديدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الإسناد: «x := 1;; - : unit = ()»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/mut/index//mut-tradeoff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ثمن القابلية للتغيير؟",
+      "options": [
+        "أنها تمنع الإدخال والإخراج",
+        "أنها تبطئ كل العمليات دائمًا",
+        "أنها تلغي فحص الأنواع",
+        "صعوبة الاستدلال"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "ثمن التغيير: «لكن القابلية للتغيير تجعل الاستدلال على الشيفرة أكثر صعوبة، ومن ثمّ فهي مصدر للعديد من الأخطاء»"
+    }
+  ]
+}
