@@ -1,0 +1,39 @@
+{
+  "id": "devops-roadmap/growth/sre",
+  "title": "Site Reliability Engineering (SRE) - Advanced (هندسة موثوقية الموقع - متقدّم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/devops-roadmap/growth/sre//covered-topics",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي ثلاثة مواضيع تذكر الصفحة أنها ستُغطّى في هذا القسم؟",
+      "options": [
+        "تحوّل SRE وأمن الشبكات وقواعد البيانات",
+        "تخطيط السعة والحاويات والمراقبة",
+        "تحوّل SRE ومقاييس الخدمة وتخطيط السعة",
+        "مقاييس الخدمة والاختبار الآلي والنشر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تسمّي التحوّل ومقاييس الخدمة (SLA وSLO وSLI) وتخطيط السعة، ولا تذكر غيرها."
+    },
+    {
+      "id": "/book/devops-roadmap/growth/sre//two-resources",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفرق بين المصدرين المذكورين في الصفحة؟",
+      "options": [
+        "الأول كتاب والثاني قائمة موارد مقروءة",
+        "الأول قائمة موارد والثاني ممارسات",
+        "كلاهما قائمة موارد عن أدوات SRE",
+        "الأول ممارسات مؤسسات والثاني كتاب"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الأول قائمة منتقاة بالموارد، والثاني مجموعة موارد عمّا تفعله المؤسسات التقنية في ممارستها لـ SRE."
+    }
+  ]
+}
