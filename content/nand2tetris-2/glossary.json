@@ -1,0 +1,31 @@
+{
+  "course": "nand2tetris-2",
+  "source": "The Elements of Computing Systems, Part II: Software",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "API",
+      "ar": "واجهة برمجة تطبيقات",
+      "firstPage": "project07--index",
+      "firstSection": "Proposed Implementation"
+    },
+    {
+      "en": "bootstrap",
+      "ar": "شيفرة التهيئة",
+      "firstPage": "project07--index",
+      "firstSection": "Tips"
+    },
+    {
+      "en": "parsing",
+      "ar": "التفكيك",
+      "firstPage": "project10--index",
+      "firstSection": "Proposed Implementation"
+    },
+    {
+      "en": "VM Emulator",
+      "ar": "محاكي الآلة الافتراضية",
+      "firstPage": "project12--index",
+      "firstSection": "Resources"
+    }
+  ]
+}
