@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.41tP3w41.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/0R8MKxni.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DJ1ggSBg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B4tSPyxk.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.C77hts1V.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/3DxMt1n4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CiQEUl5d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7uRPsXY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CgI00XOt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C5paQDlB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -85,7 +85,7 @@
 <p>باختصار، السرعة ميزة. ولتقديمها، نحتاج إلى فهم العوامل والقيود الأساسية العديدة الماثلة. في هذا الفصل، سنركّز على المكوّنين الحرجين اللذين يحددان أداء كل حركة مرور في الشبكة: زمن الانتقال (latency) وعرض النطاق (bandwidth). (<a href="#bw-latency-fig">الشكل 1-1</a>)</p>
 <ul>
 <li><strong>زمن الانتقال (Latency)</strong>: الوقت من إرسال الحزمة من المصدر إلى وصولها إلى الوجهة.</li>
-<li><strong>عرض النطاق (Bandwidth)</strong>: الحد الأقصى لسعة تمرير مسار اتصال منطقي أو مادي.</li>
+<li><strong>Bandwidth (النطاق الترددي)</strong>: الحد الأقصى لسعة تمرير مسار اتصال منطقي أو مادي.</li>
 </ul>
 <span class="content-anchor" id="Fig1.1"></span><p id="fig-1-1"><img src="/arabic-cs-library/images/hpbn/primer-on-latency-and-bandwidth-9f12afe5ca29ba5c2ad555fcee5bd568.svg.svg" alt="" id="bw-latency-fig"> الشكل 1-1. زمن الانتقال وعرض النطاق</p>
 <p>مزوّدين بفهم أفضل لكيفية عمل عرض النطاق وزمن الانتقال معاً، سنمتلك بعد ذلك الأدوات للغوص أعمق في الأجزاء الداخلية وخصائص الأداء لـ TCP وUDP وجميع بروتوكولات التطبيق فوقهما.</p>
@@ -94,10 +94,10 @@
 <h2 id="the-many-components-of-latency-المكونات-المتعددة-لزمن-الانتقال"><bdi>The Many Components of Latency </bdi>(المكوّنات المتعددة لزمن الانتقال)</h2>
 <p>زمن الانتقال هو الوقت الذي يستغرقه رسالة، أو حزمة، للسفر من نقطة منشئها إلى نقطة وجهتها. هذا تعريف بسيط ومفيد، لكنه غالباً ما يخفي الكثير من المعلومات المفيدة — كل نظام يحتوي على مصادر متعددة، أو مكوّنات، تساهم في الوقت الإجمالي الذي تستغرقه رسالة للتسليم، ومن المهم فهم ما هي هذه المكوّنات وما يحدد أداؤها. لنلقِ نظرة أقرب على بعض المكوّنات المساهمة الشائعة لموجّه نموذجي على الإنترنت، والذي يكون مسؤولاً عن ترحيل رسالة بين العميل والخادم:</p>
 <ul>
-<li><strong>زمن الانتشار (Propagation delay)</strong>: المدة الزمنية المطلوبة لرسالة للسفر من المرسل إلى المستقبِل، وهي دالة للمسافة على سرعة انتشار الإشارة.</li>
-<li><strong>زمن الإرسال (Transmission delay)</strong>: المدة الزمنية المطلوبة لدفع جميع بتات الحزمة إلى الرابط، وهي دالة لطول الحزمة ومعدل بيانات الرابط.</li>
-<li><strong>زمن المعالجة (Processing delay)</strong>: المدة الزمنية المطلوبة لمعالجة ترويسة الحزمة، والتحقق من الأخطاء على مستوى البتات، وتحديد وجهة الحزمة.</li>
-<li><strong>زمن الانتظار في الطابور (Queuing delay)</strong>: المدة الزمنية التي تنتظر فيها الحزمة في الطابور حتى يمكن معالجتها.</li>
+<li><strong>Propagation delay (زمن الانتشار)</strong>: المدة الزمنية المطلوبة لرسالة للسفر من المرسل إلى المستقبِل، وهي دالة للمسافة على سرعة انتشار الإشارة.</li>
+<li><strong>Transmission delay (زمن الإرسال)</strong>: المدة الزمنية المطلوبة لدفع جميع بتات الحزمة إلى الرابط، وهي دالة لطول الحزمة ومعدل بيانات الرابط.</li>
+<li><strong>Processing delay (زمن المعالجة)</strong>: المدة الزمنية المطلوبة لمعالجة ترويسة الحزمة، والتحقق من الأخطاء على مستوى البتات، وتحديد وجهة الحزمة.</li>
+<li><strong>Queuing delay (زمن الانتظار في الطابور)</strong>: المدة الزمنية التي تنتظر فيها الحزمة في الطابور حتى يمكن معالجتها.</li>
 </ul>
 <p>الزمن الإجمالي لزمن الانتقال بين العميل والخادم هو مجموع جميع التأخيرات المذكورة أعلاه. زمن الانتشار محدد بالمسافة والوسط الذي تنتقل من خلاله الإشارة — كما سنرى، سرعة الانتشار عادة ما تكون ضمن عامل ثابت صغير من سرعة الضوء. من ناحية أخرى، زمن الإرسال محدد بمعدل البيانات المتاح للرابط الناقل ولا علاقة له بالمسافة بين العميل والخادم. كمثال، لنفترض أننا نريد إرسال ملف 10 Mb عبر رابطين: 1 Mbps و100 Mbps. ستستغرق 10 ثوانٍ لوضع الملف بأكمله &quot;على السلك&quot; عبر رابط 1 Mbps و0.1 ثانية فقط عبر رابط 100 Mbps. تُقاس معدلات بيانات الشبكة عادة بالبتات في الثانية (bps)، بينما تُقاس معدلات بيانات المعدات غير الشبكية عادة بالبايتات في الثانية (Bps). هذا مصدر شائع للالتباس، فانتبه جيداً للوحدات. على سبيل المثال، لوضع ملف 10 ميغابايت (MB) &quot;على السلك&quot; عبر رابط 1Mbps، سنحتاج 80 ثانية. 10MB يساوي 80Mb لأن هناك 8 بتات لكل بايت! بعد ذلك، بمجرد وصول الحزمة إلى الموجّه، يجب على الموجّه فحص ترويسة الحزمة لتحديد المسار الصادر وقد يجري فحوصات أخرى على البيانات — هذا يستغرق وقتاً أيضاً. كثير من هذا المنطق يُنفَّذ الآن غالباً في العتاد، لذا التأخيرات صغيرة جداً، لكنها موجودة. وأخيراً، إذا كانت الحزم تصل بمعدل أسرع مما الموجّه معالجته، فتُوضع الحزم في طابور داخل مخزن وارد. الوقت الذي تقضيه البيانات في الطابور داخل المخزن يُعرف، بشكل غير مفاجئ، بتأخير الانتظار في الطابور. كل حزمة تنتقل عبر الشبكة ستنطوي على حالات متعددة من كل من هذه التأخيرات. كلما زادت المسافة بين المصدر والوجهة، زاد الوقت اللازم للانتشار. وكلما واجهنا موجّهات وسيطة أكثر على طول الطريق، زادت تأخيرات المعالجة والإرسال لكل حزمة. وأخيراً، كلما ارتفع حمل حركة المرور على طول المسار، زادت احتمالية أن تُوضع حزمتنا في طابور وتتأخر داخل مخزن أو أكثر.</p>
 <h4><bdi>Bufferbloat in Your Local Router </bdi>(انتفاخ المخازن في الموجّه المحلي)</h4>
@@ -137,7 +137,7 @@
 			
 			<script>
 				{
-					__sveltekit_1s1hcgh = {
+					__sveltekit_1mrz8ey = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -145,8 +145,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
-						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
+						import("../../../../_app/immutable/entry/start.41tP3w41.js"),
+						import("../../../../_app/immutable/entry/app.B4tSPyxk.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.41tP3w41.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/0R8MKxni.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DJ1ggSBg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B4tSPyxk.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.C77hts1V.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/3DxMt1n4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CiQEUl5d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7uRPsXY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CgI00XOt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C5paQDlB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -199,7 +199,7 @@ ws.<span class="hljs-property">onopen</span> = <span class="hljs-keyword">functi
 </blockquote>
 </blockquote>
 <p>بروتوكول WebSocket بروتوكول مكتفٍ بذاته وقائم بذاته (fully functional, standalone) يمكن استخدامه خارج المتصفح. ومع ذلك، فإنّ تطبيقه الأساسي هو كونه وسيلة نقل ثنائية الاتجاه للتطبيقات القائمة على المتصفح.</p>
-<h3 id="binary-framing-layer-طبقة-التأطير-الثنائي"><bdi>Binary Framing Layer </bdi>(طبقة التأطير الثنائي)</h3>
+<h3 id="binary-framing-layer-طبقة-التأطير-الثنائية"><bdi>Binary Framing Layer </bdi>(طبقة التأطير الثنائية)</h3>
 <p>تتواصل تطبيقات WebSocket في جانبَي العميل والخادم عبر واجهة قائمة على الرسائل: يوفّر المرسِل حمولةً اعتباطية (arbitrary) بترميز UTF-8 أو ثنائية، ويُبلَّغ المستقبِل بوصولها عندما تتوفّر الرسالة كاملةً. ولتيسير ذلك، يستخدم WebSocket تنسيق تأطير ثنائيًا مخصّصًا (custom binary framing format) (الشكل 17-1)، يقسّم كلّ رسالة تطبيق إلى إطار واحد أو أكثر (<em>frames</em>)، وينقلها إلى الوجهة، ويعيد تجميعها، ثم يُبلّغ المستقبِل أخيرًا بعد استلام الرسالة كاملةً. <img src="/arabic-cs-library/images/hpbn/websocket-efb151be6600eb5555127c8652488f1f.svg.svg" alt=""> الشكل 17-1. إطار WebSocket: 2–14 بايت + الحمولة إطار (Frame) أصغر وحدة اتصال، يحتوي كلٌّ منها على ترويسة إطار متغيّرة الطول وحمولة قد تحمل كلّ رسالة التطبيق أو جزءًا منها. رسالة (Message) تسلسلٌ كامل من الإطارات يقابل رسالة تطبيق منطقية. أمّا قرار تقسيم رسالة التطبيق إلى عدة إطارات فيتّخذه التنفيذ الأساسي لشيفرة التأطير في جانبَي العميل والخادم. وبذلك تبقى التطبيقات غافلةً تمامًا عن إطارات WebSocket الفردية وعن كيفية تنفيذ التأطير. ومع ذلك، فمن المفيد أن نفهم أبرز النقاط حول كيفية تمثيل كلّ إطار WebSocket على السلك:</p>
 <p>مفتاح الإخفاء (masking key) يحتوي على قيمة بطول 32 بت تُستخدم لإخفاء الحمولة. وتحتوي الحمولة على بيانات التطبيق وبيانات الامتدادات المخصّصة إذا كان العميل والخادم قد تفاوضا على امتداد عند إنشاء الاتصال. وتُخفي حمولة جميع الإطارات التي يبدأها العميل (<em>masked</em>) باستخدام القيمة المحدَّدة في ترويسة الإطار: وهذا يمنع السكربتات الخبيثة التي تعمل في جانب العميل من تنفيذ هجوم تسميم ذاكرة التخزين المؤقت (cache poisoning attack) ضد الوسطاء الذين قد لا يفهمون بروتوكول WebSocket. وللتفاصيل الكاملة عن هذا الهجوم، انظر <a href="http://w2spconf.com/2011/papers/websocket.pdf">&quot;الحديث إلى نفسك متعةً وربحًا&quot;</a>، وهو بحث قُدِّم في W2SP 2011. ونتيجةً لذلك، يتحمّل كلُّ إطار WebSocket مُرسَل من الخادم من 2 إلى 10 بايت من الحمل الزائد للتأطير. ويجب على العميل أيضًا أن يرسل مفتاح إخفاء، ما يضيف 4 بايتات إضافية إلى الترويسة، فتكون النتيجة من 6 إلى 14 بايت من الحمل الزائد. ولا تتوفّر أيّ بيانات وصفية أخرى، مثل حقول الترويسة أو معلومات أخرى عن الحمولة: إذ يتمّ كلّ اتصال WebSocket عبر تبادل إطارات تتعامل مع الحمولة على أنها كتلة بيانات تطبيق معتمة (opaque blob).</p>
 <h4><bdi>WebSocket Multiplexing and Head-of-Line Blocking </bdi>(تعدُّد الإشارات لـ WebSocket وحجب رأس السطر)</h4>
@@ -284,7 +284,7 @@ Sec-WebSocket-Extensions: x-custom-extension
 			
 			<script>
 				{
-					__sveltekit_1s1hcgh = {
+					__sveltekit_1mrz8ey = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -292,8 +292,8 @@ Sec-WebSocket-Extensions: x-custom-extension
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
-						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
+						import("../../../../_app/immutable/entry/start.41tP3w41.js"),
+						import("../../../../_app/immutable/entry/app.B4tSPyxk.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

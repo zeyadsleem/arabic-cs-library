@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.41tP3w41.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/0R8MKxni.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DJ1ggSBg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B4tSPyxk.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.C77hts1V.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/3DxMt1n4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CiQEUl5d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7uRPsXY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CgI00XOt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C5paQDlB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -546,7 +546,7 @@ conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">fals
 <p>قد تتطلّب الخدماتُ متعددة الأطراف بنيةً تحتية مركزية تساعد في تحسين تسليم عددٍ كبيرٍ من المسارات وتقديم خدماتٍ إضافية كجزء من تجربة RTC. وفي بعض النواحي، تخدم البواباتُ متعددة الأطراف الدورَ نفسه الذي يؤديه TURN، لكن في هذه الحالة لأسبابٍ مختلفة. ومع ذلك، وعلى خلاف خوادم TURN التي تعمل كوكلاء بسيطين للحزم، قد تتطلّب «الوكيل الذكي» مواردَ من المعالج (CPU) ووحدة معالجة الرسوميات (GPU) أكبر بكثير لمعالجة كل مسارٍ على حدة قبل توجيه الناتج النهائي إلى كل طرفٍ متصل.</p>
 <h3 id="data-efficiency-and-compression-كفاءة-البيانات-والضغط"><bdi>Data Efficiency and Compression </bdi>(كفاءة البيانات والضغط)</h3>
 <p>ستضبط محرّكا الصوت والفيديو في WebRTC معدّلَ البِت لمسارات الوسائط ديناميكيًا بما يناسب ظروف وصلة الشبكة بين الأقران. ويستطيع التطبيق ضبطَ قيود الوسائط وتحديثَها (مثل دقة الفيديو ومعدّل الإطارات وما إلى ذلك)، وتتولّى المحرّكات الباقي—وهذا الجزء سهل. وللأسف، لا يمكن قول الشيء نفسه عن DataChannel التي صُمِّمت لنقل بيانات تطبيقات اعتباطية. فمثل WebSocket، تقبل واجهة DataChannel API بياناتِ التطبيق الثنائية والمُرمَّزة بترميز UTF-8، لكنّها لا تطبّق أيّ معالجةٍ إضافية لتقليل حجم البيانات المنقولة: فمسؤولية تحسين الحِمل الثنائي وضغط محتوى UTF-8 تقع على عاتق تطبيق WebRTC. وإضافةً إلى ذلك، وعلى خلاف WebSocket التي تعمل فوق نقلٍ موثوقٍ وبالترتيب، يجب أن تراعي تطبيقات WebRTC كلَّا من التكلفة الإضافية التي يتحمّلها بروتوكولات UDP وDTLS وSCTP، وخصوصيات تسليم البيانات فوق نقلٍ موثوقٍ جزئيًا؛ انظر «التسليم الموثوق جزئيًا وحجم الرسالة» (Partially Reliable Delivery and Message Size). وتوفّر WebSocket امتدادًا للبروتوكول يقدّر ضغطَ البيانات المنقولة تلقائيًا. وللأسف، لا يوجد ما يماثله في WebRTC؛ إذ تُنقل كلُّ الرسائل كما قدّمها التطبيق.</p>
-<h2 id="performance-checklist-قائمة-مراجعة-الأداء"><bdi>Performance Checklist </bdi>(قائمة مراجعة الأداء)</h2>
+<h2 id="performance-checklist-قائمة-تحقق-الأداء"><bdi>Performance Checklist </bdi>(قائمة تحقُّق الأداء)</h2>
 <p>تفرض بنى من نظير إلى نظير مجموعةً فريدةً من تحديات الأداء الخاصة بها على التطبيق. فالتواصلُ المباشر بين طرفين أمرٌ بسيط نسبيًا، لكنّ الأمور تصبح أكثرَ تعقيدًا بكثير عندما يشارك أكثرُ من طرفين، على الأقلّ من ناحية الأداء. وهذه قائمةٌ قصيرة بالمعايير التي ينبغي وضعها على جدول الأعمال: خدمة الإشارات</p>
 <p>اجتياز الجدار الناري وNAT</p>
 <p>توزيع البيانات</p>
@@ -558,7 +558,7 @@ conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">fals
 			
 			<script>
 				{
-					__sveltekit_1s1hcgh = {
+					__sveltekit_1mrz8ey = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -566,8 +566,8 @@ conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">fals
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
-						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
+						import("../../../../_app/immutable/entry/start.41tP3w41.js"),
+						import("../../../../_app/immutable/entry/app.B4tSPyxk.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
