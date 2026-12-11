@@ -1,0 +1,115 @@
+{
+  "course": "database-foundations",
+  "source": "Database Foundations (UCLL, df.webontwerp.ucll.be)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "candidate key",
+      "ar": "مفتاح مرشّح",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Keys"
+    },
+    {
+      "en": "composite key",
+      "ar": "مفتاح مركّب",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Keys"
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة البيانات",
+      "firstPage": "model-data--index",
+      "firstSection": "Databases and DBMS"
+    },
+    {
+      "en": "database models",
+      "ar": "نماذج قواعد البيانات",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "datasets",
+      "ar": "مجموعات البيانات",
+      "firstPage": "sql-csv--index",
+      "firstSection": "Existing data sets"
+    },
+    {
+      "en": "datatype",
+      "ar": "نوع البيانات",
+      "firstPage": "model-fysiek--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "Dimensional",
+      "ar": "أبعادي",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Other database models"
+    },
+    {
+      "en": "foreign key",
+      "ar": "مفتاح أجنبي",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Keys"
+    },
+    {
+      "en": "Graph",
+      "ar": "رسم بياني",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Other database models"
+    },
+    {
+      "en": "Hierarchical",
+      "ar": "هرمي",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Other database models"
+    },
+    {
+      "en": "natural key",
+      "ar": "مفتاح طبيعي",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Keys"
+    },
+    {
+      "en": "Network",
+      "ar": "شبكي",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Other database models"
+    },
+    {
+      "en": "normalize",
+      "ar": "تطبيع",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Normalize"
+    },
+    {
+      "en": "Object-oriented",
+      "ar": "كائني التوجّه",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Other database models"
+    },
+    {
+      "en": "PK",
+      "ar": "مفتاح أساسي",
+      "firstPage": "sql-eenopveel--index",
+      "firstSection": "Translation to relational model"
+    },
+    {
+      "en": "relational database model",
+      "ar": "نموذج قاعدة البيانات العلائقية",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Database models"
+    },
+    {
+      "en": "surrogate keys",
+      "ar": "مفتاح بديل",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Keys"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "model-logisch--index",
+      "firstSection": "Table"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "نموذج البيانات المنطقي: تمارين"
+title: "Logical data model: exercises (نموذج البيانات المنطقي: تمارين)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_logisch_oefeningen/
 ---

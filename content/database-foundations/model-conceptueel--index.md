@@ -1,5 +1,5 @@
 ---
-title: "نموذج البيانات المفاهيمي"
+title: "Conceptual data model (نموذج البيانات المفاهيمي)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_conceptueel/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "رسم النماذج باستخدام draw.io"
+title: "Draw models with draw.io (رسم النماذج باستخدام draw.io)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_drawio/
 ---
