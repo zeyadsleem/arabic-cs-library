@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّنات نموذج قابلة لإعادة الاستعمال"
+title: "Creating Reusable form Components (بناء مكوّنات نموذج قابلة لإعادة الاستعمال)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=7262s"
 ---

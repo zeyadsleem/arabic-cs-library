@@ -1,5 +1,5 @@
 ---
-title: "التحقّق غير المتزامن من الصحة (Async Validations)"
+title: "Async Validations (التحقّق غير المتزامن من الصحة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

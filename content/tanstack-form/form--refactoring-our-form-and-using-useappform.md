@@ -1,5 +1,5 @@
 ---
-title: "إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`"
+title: "Refactoring our form and using `useAppForm` (إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=6105s"
 ---

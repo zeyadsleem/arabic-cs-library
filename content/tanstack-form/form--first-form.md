@@ -1,5 +1,5 @@
 ---
-title: "أوّل استمارة: مثيل النموذج وتوصيل الحقول"
+title: "First form (أوّل استمارة: مثيل النموذج وتوصيل الحقول)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=313s"
 ---

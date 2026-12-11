@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة على مستوى الحقل (Field Level Validations)"
+title: "Field Level Validations (التحقّق من الصحة على مستوى الحقل)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -1,5 +1,5 @@
 ---
-title: "إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`"
+title: "Refactoring our form and using `useAppForm` (إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

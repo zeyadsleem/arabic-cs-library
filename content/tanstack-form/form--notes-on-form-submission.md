@@ -1,5 +1,5 @@
 ---
-title: "ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية"
+title: "Notes on form Submission (ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=5347s"
 ---

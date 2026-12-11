@@ -1,5 +1,5 @@
 ---
-title: "استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد"
+title: "Using shadcn components (استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

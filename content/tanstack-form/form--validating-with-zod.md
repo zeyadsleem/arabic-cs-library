@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة بمخطّط Zod (Validating with ZOD)"
+title: "Validating with ZOD (التحقّق من الصحة بمخطّط Zod)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=4367s"
 ---

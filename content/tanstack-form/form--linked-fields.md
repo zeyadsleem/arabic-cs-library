@@ -1,5 +1,5 @@
 ---
-title: "الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر"
+title: "Linked Fields (الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=4147s"
 ---

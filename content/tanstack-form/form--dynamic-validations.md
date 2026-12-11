@@ -1,5 +1,5 @@
 ---
-title: "التحقّق الديناميكي من الصحة (Dynamic Validations)"
+title: "Dynamic Validations (التحقّق الديناميكي من الصحة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=3934s"
 ---

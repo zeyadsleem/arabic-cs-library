@@ -1,5 +1,5 @@
 ---
-title: "بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟"
+title: "Fields Meta Data (بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=939s"
 ---

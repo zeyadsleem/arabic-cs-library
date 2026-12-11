@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة على مستوى الاستمارة (Form Level Validations)"
+title: "Form Level Validations (التحقّق من الصحة على مستوى الاستمارة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=3196s"
 ---
