@@ -9,7 +9,7 @@ let { examples = [], storageId, sourceUrl, onPrevious, onNext } = $props();
 
 let files = $state([]);
 let fileIndex = $state(0);
-let status = $state('عدّل الشيفرة ثم اضغط تشغيل.');
+let status = $state('Edit the code, then press Run (عدّل الشيفرة ثم اضغط تشغيل).');
 let error = $state('');
 let events = $state([]);
 let busy = $state(false);
@@ -39,7 +39,7 @@ function loadFiles() {
   fileIndex = 0;
   events = [];
   error = '';
-  status = 'عدّل الشيفرة ثم اضغط تشغيل.';
+  status = 'Edit the code, then press Run (عدّل الشيفرة ثم اضغط تشغيل).';
   try {
     const stored = localStorage.getItem(storageKey());
     if (!stored) return;
@@ -100,7 +100,7 @@ function reset() {
   files = examples.map((file) => ({ ...file }));
   events = [];
   error = '';
-  status = 'تمت استعادة المثال الأصلي.';
+  status = 'The original example was restored (تمت استعادة المثال الأصلي).';
   save();
   resetDialog.close();
 }
@@ -123,12 +123,12 @@ async function execute(action) {
   busy = true;
   error = '';
   if (action === 'run') events = [];
-  status = action === 'run' ? 'جارٍ تجميع البرنامج وتشغيله…' : 'جارٍ تنسيق الشيفرة…';
+  status = action === 'run' ? 'Compiling and running the program… (جارٍ تجميع البرنامج وتشغيله)' : 'Formatting the code… (جارٍ تنسيق الشيفرة)';
   const phase = (value) => {
     if (generation !== token) return;
     status = value === 'loading'
-      ? 'جارٍ تحميل محرك Go المحلي…'
-      : action === 'run' ? 'جارٍ تشغيل البرنامج داخل المتصفح…' : 'جارٍ تنسيق الشيفرة…';
+      ? 'Loading the local Go engine… (جارٍ تحميل محرك Go المحلي)'
+      : action === 'run' ? 'Running the program in the browser… (جارٍ تشغيل البرنامج داخل المتصفح)' : 'Formatting the code… (جارٍ تنسيق الشيفرة)';
   };
   try {
     if (action === 'run') {
@@ -139,35 +139,35 @@ async function execute(action) {
       events = result.events;
       error = result.errors;
       status = result.errors
-        ? 'تعذّر تجميع البرنامج. راجع الأخطاء أدناه.'
+        ? 'The program could not be compiled. See the errors below (تعذّر تجميع البرنامج. راجع الأخطاء أدناه).'
         : result.exitCode !== 0
-          ? `انتهى البرنامج برمز خروج ${result.exitCode}.`
-          : 'اكتمل التشغيل.';
-      if (programBody(files) !== source) status += ' النتائج تخص الشيفرة قبل آخر تعديل.';
+          ? `The program exited with code ${result.exitCode} (انتهى البرنامج برمز خروج ${result.exitCode}).`
+          : 'Run complete (اكتمل التشغيل).';
+      if (programBody(files) !== source) status += ' The results are for the code before your last edit (النتائج تخص الشيفرة قبل آخر تعديل).';
     } else {
       const formatted = engine === 'official'
         ? await format(source, request.signal, playgroundService)
         : await formatInBrowser(source, request.signal, phase);
       if (generation !== token) return;
       if (files[selected].Content !== snapshot) {
-        status = 'تغيّرت الشيفرة أثناء التنسيق؛ أعد المحاولة للحفاظ على تعديلاتك.';
+        status = 'The code changed while formatting; try again to keep your edits (تغيّرت الشيفرة أثناء التنسيق؛ أعد المحاولة للحفاظ على تعديلاتك).';
         return;
       }
       files = files.map((file, index) =>
         index === selected ? { ...file, Content: formatted } : file
       );
       save();
-      status = 'تم التنسيق باستخدام gofmt.';
+      status = 'Formatted with gofmt (تم التنسيق باستخدام gofmt).';
     }
   } catch (cause) {
     if (generation !== token) return;
     error =
       expired
-        ? 'انتهت مهلة الاتصال. حاول مجدداً.'
+        ? 'The connection timed out. Try again (انتهت مهلة الاتصال. حاول مجدداً).'
         : cause instanceof Error && cause.name !== 'AbortError'
           ? cause.message
-          : 'أُلغي الطلب.';
-    status = 'لم تكتمل العملية.';
+          : 'The request was cancelled (أُلغي الطلب).';
+    status = 'The operation did not complete (لم تكتمل العملية).';
   } finally {
     if (generation === token) {
       busy = false;
@@ -226,30 +226,30 @@ onMount(() => {
 {#if files.length}
   <div class="lab">
     <div class="lab-toolbar">
-      <label class="engine-label">التشغيل
-        <select aria-label="محرك تشغيل Go" value={engine} onchange={(event) => chooseEngine(event.currentTarget.value)} disabled={busy}>
+      <label class="engine-label">Run with (التشغيل)
+        <select aria-label="Go run engine (محرك تشغيل Go)" value={engine} onchange={(event) => chooseEngine(event.currentTarget.value)} disabled={busy}>
           <option value="official">Go Playground</option>
-          <option value="browser">داخل المتصفح</option>
+          <option value="browser">In the browser (داخل المتصفح)</option>
         </select>
       </label>
       <button class="run" disabled={busy} title="Shift+Enter" onclick={() => execute('run')}>
-        ▶ تشغيل
+        ▶ Run (تشغيل)
       </button>
-      <button disabled={busy} title="Ctrl+Enter أو Cmd+Enter" onclick={() => execute('format')}>
-        تنسيق
+      <button disabled={busy} title="Ctrl+Enter or Cmd+Enter (Ctrl+Enter أو Cmd+Enter)" onclick={() => execute('format')}>
+        Format (تنسيق)
       </button>
-      <button disabled={!hasEdits || busy} onclick={requestReset}>استعادة الأصل</button>
+      <button disabled={!hasEdits || busy} onclick={requestReset}>Reset (استعادة الأصل)</button>
       {#if busy}
         <button onclick={() => {
           cancel();
-            status = 'أُلغي التنفيذ.';
-        }}>إلغاء</button>
+            status = 'Execution cancelled (أُلغي التنفيذ).';
+        }}>Cancel (إلغاء)</button>
       {/if}
-      {#if !storageAvailable}<span class="lab-warning">التخزين المحلي غير متاح.</span>{/if}
+      {#if !storageAvailable}<span class="lab-warning">Local storage is unavailable (التخزين المحلي غير متاح).</span>{/if}
     </div>
 
     {#if files.length > 1}
-      <div class="file-tabs" role="group" aria-label="ملفات البرنامج">
+      <div class="file-tabs" role="group" aria-label="Program files (ملفات البرنامج)">
         {#each files as file, index}
           <button
             class:chosen={fileIndex === index}
@@ -269,13 +269,13 @@ onMount(() => {
       />
     {/key}
 
-    <div class="output-panel" aria-label="نتائج التنفيذ">
+    <div class="output-panel" aria-label="Run output (نتائج التنفيذ)">
       <p class="output-status" role="status">{status}</p>
       {#if error}<pre class="error" dir="ltr">{error}</pre>{/if}
       {#each events as event}
         {#each outputParts(event.message) as part}
           {#if part.type === 'image'}
-            <img class="program-image" src={part.value} alt="الصورة التي أنتجها برنامج Go" />
+            <img class="program-image" src={part.value} alt="The image the Go program produced (الصورة التي أنتجها برنامج Go)" />
           {:else}
             <pre class:error={event.kind === 'stderr'} dir="ltr">{part.value}</pre>
           {/if}
@@ -284,19 +284,19 @@ onMount(() => {
     </div>
 
     {#if sourceUrl}
-      <p class="lab-source"><a href={sourceUrl} target="_blank" rel="noopener noreferrer">مصدر هذا الدرس في الجولة الأصلية</a></p>
+      <p class="lab-source"><a href={sourceUrl} target="_blank" rel="noopener noreferrer">Source of this lesson in the original tour (مصدر هذا الدرس في الجولة الأصلية)</a></p>
     {/if}
   </div>
 {:else}
-  <p class="lab-empty">هذا الدرس للقراءة فقط؛ جرّب المثال في الدرس التالي.</p>
+  <p class="lab-empty">This lesson is read-only; try the example in the next lesson (هذا الدرس للقراءة فقط؛ جرّب المثال في الدرس التالي).</p>
 {/if}
 
 <dialog class="reset-dialog" bind:this={resetDialog} aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-description">
-  <h2 id="reset-dialog-title">استعادة المثال الأصلي؟</h2>
-  <p id="reset-dialog-description">ستُحذف تعديلاتك على شيفرة هذا الدرس، ويعود المثال كما ورد في الكتاب. لا يتغيّر اختيارك لمحرك التشغيل.</p>
+  <h2 id="reset-dialog-title">Restore the original example? (استعادة المثال الأصلي؟)</h2>
+  <p id="reset-dialog-description">Your edits to this lesson's code are removed and the example returns to how the book has it. Your choice of run engine is kept (ستُحذف تعديلاتك على شيفرة هذا الدرس، ويعود المثال كما ورد في الكتاب. لا يتغيّر اختيارك لمحرك التشغيل).</p>
   <div class="reset-dialog__actions">
-    <button type="button" class="button button--quiet" data-cancel-reset onclick={() => resetDialog.close()}>إلغاء</button>
-    <button type="button" class="button" onclick={reset}>استعادة الشيفرة الأصلية</button>
+    <button type="button" class="button button--quiet" data-cancel-reset onclick={() => resetDialog.close()}>Cancel (إلغاء)</button>
+    <button type="button" class="button" onclick={reset}>Restore the original code (استعادة الشيفرة الأصلية)</button>
   </div>
 </dialog>
 
