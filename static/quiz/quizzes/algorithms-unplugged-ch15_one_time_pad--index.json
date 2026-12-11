@@ -1,6 +1,6 @@
 {
   "id": "algorithms-unplugged/ch15_one_time_pad/index",
-  "title": "خوارزمية لوح المرة الواحدة — أبسط الطرق وأكثرها أمانًا لحفظ الأسرار",
+  "title": "The One-Time Pad Algorithm – The Simplest and Most Secure Way to Keep Secrets (خوارزمية لوح المرة الواحدة — أبسط الطرق وأكثرها أمانًا لحفظ الأسرار)",
   "version": 1,
   "questions": [
     {

@@ -1,10 +1,10 @@
 ---
-title: "الخوارزميات بدون حاسوب"
+title: "Algorithms Unplugged (الخوارزميات بدون حاسوب)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الخوارزميات بدون حاسوب
+# Algorithms Unplugged (الخوارزميات بدون حاسوب)
 
 **Algorithms Unplugged — إحدى وأربعون مقالة في أفكار الخوارزميات**
 
@@ -12,7 +12,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 الناشر: Springer-Verlag Berlin Heidelberg، 2011
 
-## ما في هذا الجزء
+## Contents (ما في هذا الجزء)
 
 - [تصدير](/book/algorithms-unplugged/preface/index) — كلمة المحرّرين عن الكتاب ومضمونه.
 - [الجزء الأول: البحث والترتيب](/book/algorithms-unplugged/part1/index) — البحث الثنائي، وترتيب البيانات بالإدراج وبالطرق السريعة والمتوازية، وترتيب المهام طوبولوجيًّا، والبحث في النصوص، واستكشاف المتاهات بالرسوم البيانية، وPageRank في الشبكة العنكبوتية العالمية.
@@ -21,7 +21,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 - [الجزء الرابع: التحسين](/book/algorithms-unplugged/part4/index) — أقصر المسارات، وأشجار الامتداد الدنيا، والتدفقات العظمى، ووسيط الزواج، وأصغر دائرة محيطة، والخوارزميات الفورية، والتعبئة في الصناديق، ومسألة حقيبة الظهر، ومسألة البائع المتجول، والتلدين المحاكى.
 - [تفاصيل المؤلفين](/book/algorithms-unplugged/backmatter/index) — نبذات عن محرّري الكتاب ومؤلفي المقالات.
 
-## بيانات النشر
+## Publication Details (بيانات النشر)
 
 - المحرّرون: Berthold Vöcking، Helmut Alt، Martin Dietzfelbinger، Rüdiger Reischuk، Christian Scheideler، Heribert Vollmer، Dorothea Wagner.
 - الناشر: Springer-Verlag Berlin Heidelberg، 2011.

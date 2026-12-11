@@ -2,7 +2,7 @@
   "algorithms-unplugged": {
     "course": "algorithms-unplugged",
     "source": "Algorithms Unplugged",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "array",
@@ -12,11 +12,39 @@
         "note": "the page glosses it inline as (array): a list of numbered data elements"
       },
       {
+        "en": "asymmetric cryptosystem",
+        "ar": "نظام تشفير غير متماثل",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page uses the plural أنظمة تشفير غير متماثلة"
+      },
+      {
+        "en": "auxiliary product",
+        "ar": "ناتج مساعد",
+        "firstPage": "ch11_long_integer_multiplication--index",
+        "firstSection": "11",
+        "note": "the page uses the plural النواتج المساعدة"
+      },
+      {
+        "en": "backward edge",
+        "ar": "ضلع خلفي",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the edge that closes a cycle in the page’s depth-first search"
+      },
+      {
         "en": "binary search",
         "ar": "البحث الثنائي",
         "firstPage": "ch01_binary_search--index",
         "firstSection": "1",
         "note": "the page glosses it inline as (binary search)"
+      },
+      {
+        "en": "bit array",
+        "ar": "مصفوفة بتات",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (bit array)"
       },
       {
         "en": "breadth-first search",
@@ -26,11 +54,46 @@
         "note": "the counterpart the chapter closes with, the same search with a queue instead of a stack"
       },
       {
+        "en": "bulletin board",
+        "ar": "لوحة إعلانات",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page glosses it inline as (bulletin board)"
+      },
+      {
+        "en": "ciphertext",
+        "ar": "نص مشفَّر",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page glosses it inline as (ciphertext)"
+      },
+      {
+        "en": "combination lock",
+        "ar": "قفل تركيبي",
+        "firstPage": "ch17_share_a_secret--index",
+        "firstSection": "17",
+        "note": "the page glosses it inline as (combination lock)"
+      },
+      {
         "en": "comparator",
         "ar": "المقارن",
         "firstPage": "ch04_parallel_sorting--index",
         "firstSection": "4",
         "note": "the page glosses it inline as (Comparator), with the article"
+      },
+      {
+        "en": "coprime",
+        "ar": "متعامد",
+        "firstPage": "ch12_euclidean_algorithm--index",
+        "firstSection": "12",
+        "note": "the page carries the dual متعامدان because it speaks of two numbers; the headword is singular"
+      },
+      {
+        "en": "cryptology",
+        "ar": "علم التشفير",
+        "firstPage": "ch15_one_time_pad--index",
+        "firstSection": "15",
+        "note": "settled as علم التشفير, the page’s own gloss at its first appearance; chapter 17’s single علم التعمية was brought to this spelling"
       },
       {
         "en": "cycle",
@@ -47,11 +110,25 @@
         "note": "the page glosses it inline as (deadlock)"
       },
       {
+        "en": "decryption help",
+        "ar": "معونة فك التشفير",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page glosses it inline as (decryption help)"
+      },
+      {
         "en": "depth-first search",
         "ar": "البحث بالعمق أولًا",
         "firstPage": "ch07_depth_first_search--index",
         "firstSection": "7",
         "note": "the page's own term for the search; DepthFirstSearch appears in its pseudocode"
+      },
+      {
+        "en": "directed graph",
+        "ar": "رسم بياني موجَّه",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the page glosses it inline as (directed graph)"
       },
       {
         "en": "divide-and-conquer",
@@ -61,11 +138,81 @@
         "note": "the page glosses it inline as (divide-and-conquer)"
       },
       {
+        "en": "double hashing",
+        "ar": "تجزئة مزدوجة",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (double hashing)"
+      },
+      {
+        "en": "endless loop",
+        "ar": "حلقة لا نهائية",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the page pairs it with deadlock as the two failures a cycle causes"
+      },
+      {
+        "en": "exclusive or",
+        "ar": "أو الحصرية",
+        "firstPage": "ch15_one_time_pad--index",
+        "firstSection": "15",
+        "note": "the page glosses it inline as (exclusive or)"
+      },
+      {
+        "en": "factorization problem",
+        "ar": "مسألة التحليل إلى عوامل",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page glosses it inline as (factorization problem)"
+      },
+      {
+        "en": "forward edge",
+        "ar": "ضلع أمامي",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the page lists the three edge kinds as plurals: أمامية، جانبية، خلفية"
+      },
+      {
         "en": "graph",
         "ar": "رسم بياني",
         "firstPage": "ch05_topological_sorting--index",
         "firstSection": "5",
         "note": "the page glosses it inline as (graph)"
+      },
+      {
+        "en": "greatest common divisor",
+        "ar": "قاسم مشترك أكبر",
+        "firstPage": "ch12_euclidean_algorithm--index",
+        "firstSection": "12",
+        "note": "the page glosses it inline as (greatest common divisor)"
+      },
+      {
+        "en": "hash function",
+        "ar": "دالة تجزئة",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page uses the plural دوال التجزئة"
+      },
+      {
+        "en": "hash table",
+        "ar": "جدول تجزئة",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page uses the plural جداول التجزئة"
+      },
+      {
+        "en": "heuristic",
+        "ar": "قاعدة استكشافية",
+        "firstPage": "ch10_pagerank--index",
+        "firstSection": "10",
+        "note": "the page uses the plural قواعد استكشافية"
+      },
+      {
+        "en": "information theory",
+        "ar": "نظرية المعلومات",
+        "firstPage": "ch17_share_a_secret--index",
+        "firstSection": "17",
+        "note": "the page attributes it to Shannon in 1948"
       },
       {
         "en": "insertion sort",
@@ -75,11 +222,53 @@
         "note": "derived, the page carries no English gloss for it"
       },
       {
+        "en": "inverted telephone book",
+        "ar": "دفتر هاتف معكوس",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page glosses it inline as (inverted telephone book)"
+      },
+      {
+        "en": "limited algebra",
+        "ar": "جبر مقيَّد",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page glosses it inline as (limited algebra); the heading follows it"
+      },
+      {
+        "en": "linked list",
+        "ar": "قائمة مترابطة",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (linked list)"
+      },
+      {
         "en": "long multiplication",
-        "ar": "الضرب الطويل",
+        "ar": "ضرب طويل",
         "firstPage": "ch11_long_integer_multiplication--index",
         "firstSection": "11",
         "note": "the page's own term for the schoolbook method Karatsuba's method is measured against"
+      },
+      {
+        "en": "network analysis",
+        "ar": "تحليل الشبكات",
+        "firstPage": "ch10_pagerank--index",
+        "firstSection": "10",
+        "note": "the page glosses it inline as (network analysis)"
+      },
+      {
+        "en": "one-time pad",
+        "ar": "لوح المرة الواحدة",
+        "firstPage": "ch15_one_time_pad--index",
+        "firstSection": "15",
+        "note": "the page glosses it inline as (one-time pad)"
+      },
+      {
+        "en": "one-way function",
+        "ar": "دالة أحادية الاتجاه",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page glosses it inline as (one-way function)"
       },
       {
         "en": "permutation",
@@ -96,6 +285,48 @@
         "note": "the page glosses it inline as (pivot), with the article"
       },
       {
+        "en": "plaintext",
+        "ar": "نص صريح",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page glosses it inline as (plaintext)"
+      },
+      {
+        "en": "polynomial",
+        "ar": "كثيرة حدود",
+        "firstPage": "ch17_share_a_secret--index",
+        "firstSection": "17",
+        "note": "the page uses the plural كثيرات الحدود"
+      },
+      {
+        "en": "prime number problem",
+        "ar": "مسألة العدد الأولي",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page calls it the simpler form of the factorization problem"
+      },
+      {
+        "en": "prime number table",
+        "ar": "جدول أعداد أولية",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page defines it as the list of all primes between 1 and n"
+      },
+      {
+        "en": "private key",
+        "ar": "مفتاح خاص",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page names the pair together; each takes its own row"
+      },
+      {
+        "en": "public key",
+        "ar": "مفتاح عام",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page names the pair together; each takes its own row"
+      },
+      {
         "en": "queue",
         "ar": "الطابور",
         "firstPage": "ch07_depth_first_search--index",
@@ -110,6 +341,20 @@
         "note": "the page glosses it as (Quicksort), capitalised as the book does"
       },
       {
+        "en": "random surfer",
+        "ar": "متصفّح عشوائي",
+        "firstPage": "ch10_pagerank--index",
+        "firstSection": "10",
+        "note": "the page glosses it inline as (random surfer), with the article"
+      },
+      {
+        "en": "random walk",
+        "ar": "تجوال عشوائي",
+        "firstPage": "ch10_pagerank--index",
+        "firstSection": "10",
+        "note": "the page glosses it inline as (random walk)"
+      },
+      {
         "en": "recursion",
         "ar": "التعاود",
         "firstPage": "ch01_binary_search--index",
@@ -117,11 +362,46 @@
         "note": "the page defines it in words, a function defined by or calling itself, and carries no English gloss of its own"
       },
       {
+        "en": "secret sharing",
+        "ar": "تشارك السرّ",
+        "firstPage": "ch17_share_a_secret--index",
+        "firstSection": "17",
+        "note": "the إضافة headword: تشارك bare, السرّ keeps its article; the page also writes تشارك الأسرار for several secrets"
+      },
+      {
         "en": "sequential search",
         "ar": "البحث التسلسلي",
         "firstPage": "ch01_binary_search--index",
         "firstSection": "1",
         "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
+      },
+      {
+        "en": "share",
+        "ar": "حصة",
+        "firstPage": "ch17_share_a_secret--index",
+        "firstSection": "17",
+        "note": "the page uses the plural الحصص"
+      },
+      {
+        "en": "short multiplication",
+        "ar": "ضرب قصير",
+        "firstPage": "ch11_long_integer_multiplication--index",
+        "firstSection": "11",
+        "note": "the page glosses it inline as (short multiplication), with the article"
+      },
+      {
+        "en": "sideward edge",
+        "ar": "ضلع جانبي",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the book’s own edge classification; the page keeps the plural"
+      },
+      {
+        "en": "Sieve of Eratosthenes",
+        "ar": "غربال إراتوستينس",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (Sieve of Eratosthenes)"
       },
       {
         "en": "sorting network",
@@ -138,11 +418,25 @@
         "note": "the page's Arabic for the stack its pseudocode takes pairs off"
       },
       {
+        "en": "step function",
+        "ar": "دالة درجات",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (step function)"
+      },
+      {
         "en": "strongly connected component",
-        "ar": "المكوّن المتصل بقوة",
+        "ar": "مكوّن متصل بقوة",
         "firstPage": "ch09_cycles_in_graphs--index",
         "firstSection": "9",
         "note": "the page's Arabic for the grouping its heading names; the prose discusses the same cycles"
+      },
+      {
+        "en": "symmetric cryptosystem",
+        "ar": "نظام تشفير متماثل",
+        "firstPage": "ch16_public_key_cryptography--index",
+        "firstSection": "16",
+        "note": "the page uses the plural أنظمة تشفير متماثلة"
       },
       {
         "en": "topological sorting",
@@ -152,11 +446,32 @@
         "note": "the page glosses it inline as (topological sorting)"
       },
       {
+        "en": "trapdoor function",
+        "ar": "دالة ذات فخّ",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page glosses it inline as (trapdoor function)"
+      },
+      {
         "en": "tree",
         "ar": "شجرة",
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page glosses it inline as (tree)"
+      },
+      {
+        "en": "twin prime",
+        "ar": "عدد أولي توأم",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page glosses it inline as (twin prime)"
+      },
+      {
+        "en": "wave front",
+        "ar": "جبهة موجة",
+        "firstPage": "ch09_cycles_in_graphs--index",
+        "firstSection": "9",
+        "note": "the breadth-first search’s frontier, named by the page"
       }
     ]
   },
