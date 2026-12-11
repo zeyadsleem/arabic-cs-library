@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 25: الرسم البياني (Plotting)"
+title: "Lecture 25: Plotting (المحاضرة 25: الرسم البياني)"
 lang: ar
 ---
 

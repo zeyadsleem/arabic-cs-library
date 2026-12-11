@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-22
 slug: exercises
 lang: ar
-title: "تمارين المحاضرة 22 وحلولها: أوه الكبرى وثيتا"
+title: "Finger Exercises Lecture 22 (تمارين المحاضرة 22 وحلولها: O الكبير وثيتا)"
 ---
 
 # Finger Exercises Lecture 22 (التمارين القصيرة للمحاضرة 22 وحلولها)
@@ -40,7 +40,7 @@ title: "تمارين المحاضرة 22 وحلولها: أوه الكبرى و�
 
 **الحل المنشور:** $\Theta(1)$.
 
-## **Attribution page in the source (صفحة النسبة في الأصل)**
+## Attribution page in the source (صفحة النسبة في الأصل)
 
 MIT OpenCourseWare — <https://ocw.mit.edu>.
 

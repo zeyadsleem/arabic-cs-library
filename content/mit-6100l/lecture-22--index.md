@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)"
+title: "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)"
 lang: ar
 ---
 
