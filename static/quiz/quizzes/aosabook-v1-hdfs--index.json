@@ -1,6 +1,6 @@
 {
   "id": "aosabook/v1-hdfs/index",
-  "title": "نظام الملفات الموزّع Hadoop",
+  "title": "The Hadoop Distributed File System (نظام الملفات الموزّع Hadoop)",
   "version": 1,
   "questions": [
     {

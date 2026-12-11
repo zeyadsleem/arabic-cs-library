@@ -1,6 +1,6 @@
 {
   "id": "aosabook/v1-packaging/index",
-  "title": "تحزيم حزم بايثون",
+  "title": "Python Packaging (تحزيم حزم بايثون)",
   "version": 1,
   "questions": [
     {

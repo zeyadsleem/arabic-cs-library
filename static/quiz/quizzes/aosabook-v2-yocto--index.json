@@ -1,6 +1,6 @@
 {
   "id": "aosabook/v2-yocto/index",
-  "title": "مشروع Yocto",
+  "title": "Yocto (مشروع Yocto)",
   "version": 1,
   "questions": [
     {
@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "الدور موصوف: «إن BitBake build tool (أداة بناء) مستوحاة من Gentoo-Portage، يستخدمها كلٌّ من مجتمعي Yocto وOpenEmbedded للاستفادة من الـ metadata (بيانات الوصف) في إنشاء صور لينكس من المصدر»"
+      "explanation": "الدور موصوف: «إن BitBake build tool (أداة بناء) مستوحاة من Gentoo-Portage، يستخدمها كلٌّ من مجتمعي Yocto وOpenEmbedded للاستفادة من الـ metadata (البيانات الوصفية) في إنشاء صور لينكس من المصدر»"
     },
     {
       "id": "poky-origin",
