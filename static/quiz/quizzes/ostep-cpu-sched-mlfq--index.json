@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«واحدة من أشهر مقاربات الـ **scheduling (الجدولة)**، المعروفة بـ**multi-level feedback queue (MLFQ) (قائمة الانتظار متعددة المستويات)**.»"
+      "explanation": "«scheduling (الجدولة)، المعروفة بـmulti-level feedback queue (MLFQ) (قائمة الانتظار متعددة المستويات).»"
     },
     {
       "id": "mlfq-first",
@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«تريد تحسين الـ **turnaround time (زمن الاستدارة)**، وهو ما يتحقّق، كما رأينا في الملاحظة السابقة، بتشغيل الـ **jobs (المهام)** الأقصر أولًا؛ لكن الـ operating system لا يعرف عمومًا كم »"
+      "explanation": "«turnaround time (زمن الاستدارة)، وهو ما يتحقّق، كما رأينا في الملاحظة السابقة، بتشغيل»"
     }
   ]
 }

@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«if (!req.headers[headerName]) {\n      return res.status(400).json({»"
+      "explanation": "«if (!req.headers[headerName]) { return res.status(400).json({»"
     }
   ]
 }

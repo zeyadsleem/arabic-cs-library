@@ -3,7 +3,7 @@ title: "Lecture 3: Iteration (المحاضرة 3: التكرار)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lzYrMcI92kw" title="المحاضرة 3: التكرار (Iteration)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lzYrMcI92kw" title="Iteration (المحاضرة 3: التكرار)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

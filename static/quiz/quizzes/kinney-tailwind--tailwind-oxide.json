@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«**مبني بـ Rust»"
+      "explanation": "محرّك Oxide الجديد في Tailwind «مبني بـ Rust»، وهو ما يفسّر سرعته مقارنة بالمحرّك السابق المكتوب بـ JavaScript."
     },
     {
       "id": "to-parser",

@@ -1,12 +1,12 @@
 ---
-title: "الجزء الأول: البحث والترتيب"
+title: "Part I: Searching and Sorting (الجزء الأول: البحث والترتيب)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الجزء الأول: البحث والترتيب
+# Part I: Searching and Sorting (الجزء الأول: البحث والترتيب)
 
-## نظرة عامة
+## Overview (نظرة عامة)
 
 **Martin Dietzfelbinger وChristian Scheideler**
 

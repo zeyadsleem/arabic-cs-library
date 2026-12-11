@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 8: الدوال ككائنات"
+title: "Functions as Objects (المحاضرة 8: الدوال ككائنات)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/0fEJFRKJN4U" title="المحاضرة 8: الدوال ككائنات" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/0fEJFRKJN4U" title="Functions as Objects (المحاضرة 8: الدوال ككائنات)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

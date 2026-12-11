@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«- **`ReactNode`**: أي شيء يستطيع React تصييره (الأوسع تسامحًا)»"
+      "explanation": "«ReactNode: أي شيء يستطيع React تصييره (الأوسع تسامحًا)»"
     }
   ]
 }

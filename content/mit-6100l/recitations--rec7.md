@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: recitations
 slug: rec7
 lang: ar
-title: "الجلسة التطبيقية 7: الاستثناءات والتأكيدات، والقواميس"
+title: "Recitation 7 (الجلسة التطبيقية 7: الاستثناءات والتأكيدات، والقواميس)"
 ---
 
-# **Recitation 7 (الجلسة التطبيقية 7)**
+# Recitation 7 (الجلسة التطبيقية 7)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -24,16 +24,16 @@ title: "الجلسة التطبيقية 7: الاستثناءات والتأكي
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 14: **Dictionaries (القواميس)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/). ويعرض ملخّصها **Exception Handling (معالجة الاستثناءات)** **Assertions (والتأكيدات)** في المحاضرة 13، **Dictionaries (ثم القواميس)** في المحاضرة 14.
 
-## **Reminders (تذكيرات)**
+## Reminders (تذكيرات)
 
 6.100L، الجلسة التطبيقية 7 — 28 أكتوبر 2022.
 
 - مسابقة MQ7 الاثنين المقبل 10/31.
 - مجموعة المسائل PS3 مستحقّة الأربعاء المقبل 11/2.
 
-## **Exceptions & Assertions (المحاضرة 13: الاستثناءات والتأكيدات)**
+## Exceptions & Assertions (المحاضرة 13: الاستثناءات والتأكيدات)
 
-### **Exception Handling (معالجة الاستثناءات)**
+### Exception Handling (معالجة الاستثناءات)
 
 **exceptions (تحدث الاستثناءات)** عندما **syntax (تكون الصياغة)** صحيحة، لكنّ الشيفرة تؤدّي عملية غير مسموح بها. ويمكننا معالجتها بطرق عدّة، وفيما يلي بضع خيارات.
 
@@ -101,7 +101,7 @@ assert <Boolean condition>
 assert <Boolean condition>, <assertion message>
 ```
 
-## **Dictionaries (المحاضرة 14: القواميس)**
+## Dictionaries (المحاضرة 14: القواميس)
 
 - مثال على قاموس: `my_dict = {'key1': 'value1', 'key2': 2}`
 - **dictionary (القاموس)** بنية بيانات أخرى **keys (تربط المفاتيح)** **values (بالقيم)**.

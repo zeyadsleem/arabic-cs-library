@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«userRoutes.forEach(({ path, handlers }) => {\n  app.get(path, …handlers);»"
+      "explanation": "«userRoutes.forEach(({ path, handlers }) =>»"
     }
   ]
 }

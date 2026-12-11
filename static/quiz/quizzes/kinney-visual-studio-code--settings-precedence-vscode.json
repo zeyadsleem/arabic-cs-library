@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«- **Windows:** `%APPDATA%\\Code\\User\\settings.json`»"
+      "explanation": "«Windows: %APPDATA%\\Code\\User\\settings.json»"
     }
   ]
 }

@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: recitations
 slug: rec10
 lang: ar
-title: "الجلسة التطبيقية 10: كفاءة البرامج والتعقيد"
+title: "Recitation 10 (الجلسة التطبيقية 10: كفاءة البرامج والتعقيد)"
 ---
 
-# **Recitation 10 (الجلسة التطبيقية 10)**
+# Recitation 10 (الجلسة التطبيقية 10)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -24,16 +24,16 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
 
-## **Reminders (تذكيرات)**
+## Reminders (تذكيرات)
 
 6.100L، الجلسة التطبيقية 10 — 2 ديسمبر.
 
 - مسابقة MQ10 يوم الاثنين 12/5.
 - مجموعة المسائل PSET 5 مستحقّة الأربعاء 12/7 الساعة 9 مساءً.
 
-## **Lecture recap: writing efficient programs and complexity** (مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد)
+## Lecture recap: writing efficient programs and complexity (مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد)
 
-### **Writing Efficient Programs (كتابة البرامج الكفؤة)**
+### Writing Efficient Programs (كتابة البرامج الكفؤة)
 
 - حتى الآن تكلّمنا غالبًا **correctness (عن السلامة)**، لكنّنا نحتاج أيضًا إلى التفكير **efficiency (في الكفاءة)** عند كتابة البرامج.
 - حين نتكلّم عن تحسين الكفاءة، فإنّنا نعني عادةً كتابة البرنامج بطريقة مختلفة بحيث يُنفَّذ أسرع.
@@ -66,7 +66,7 @@ print(dt) # print time to run program
 
 **3. تجريد **Abstraction of order of growth (رتبة النموّ)**** — انظر القسم التالي.
 
-### **Complexity/Order of Growth (التعقيد ورتبة النموّ)**
+### Complexity/Order of Growth (التعقيد ورتبة النموّ)
 
 - الترميز «Big-O».
 - يعطينا فكرة عن المدّة التي ستستغرقها خوارزمية ما لتعمل، بحسب حجم مدخلاتها (معاملاتها)، مهما كانت الآلة التي تعمل عليها.
@@ -132,7 +132,7 @@ print(dt) # print time to run program
   - $O(n)$: الإدراج، والحذف (تحريك العناصر)، والنسخ، وفحص إن كان العنصر موجودًا في قائمة غير مرتّبة.
   - $O(n \log(n))$: **sort (الترتيب)**.
 
-### **Strategies for Order-of-Growth Analysis (استراتيجيات تحليل رتبة النموّ)**
+### Strategies for Order-of-Growth Analysis (استراتيجيات تحليل رتبة النموّ)
 
 - الحلقات: عدد التكرارات مضروبًا في تكلفة كلّ تكرار.
 - الدوال ذات **Recursive functions (الاستدعاء الذاتي)**:
@@ -140,6 +140,6 @@ print(dt) # print time to run program
   - كم من العمل يأخذه كلّ استدعاء ذاتي؟
   - ارسم شجرة تصل المسائل الفرعية ببعضها.
 
-### **Helpful Big-O Complexity Chart (مخطط تعقيد Big-O المفيد)**
+### Helpful Big-O Complexity Chart (مخطط تعقيد Big-O المفيد)
 
 **ملاحظة المترجم:** في المستند الأصلي مخطط «Big-O Complexity Chart» محوره الأفقي **Elements (عدد العناصر)** ومحوره العمودي **Operations (عدد العمليات)**، وعليه المنحنيات $O(1)$ و$O(\log n)$ و$O(n)$ و$O(n \log n)$ و$O(n^2)$ و$O(2^n)$، ويتوزّع خلفه على أشرطة لونية متدرّجة من «فظيع» (Horrible) إلى «ممتاز» (Excellent)، ويذكر أسفله أنّه من محاضرة 6.s061 رقم 20.

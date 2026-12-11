@@ -1,13 +1,13 @@
 ---
-title: "المحاضرة 17: الأصناف في بايثون (Python Classes)"
+title: "Lecture 17: Python Classes (المحاضرة 17: الأصناف في بايثون)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/tsMrUdynbQQ" title="المحاضرة 17: الأصناف في بايثون (Python Classes)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/tsMrUdynbQQ" title="Lecture 17: Python Classes (المحاضرة 17: الأصناف في بايثون)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 
-**object oriented programming (البرمجة كائنية التوجه)**: **data abstraction (تجريد البيانات)**، و**class def (تعريف الصنف)**، و**class instances (نُسخ الصنف)**، و**methods (الطرائق)**.
+**object oriented programming (البرمجة كائنية التوجه)**: **data abstraction (تجريد البيانات)**، و**class def (تعريف الصنف)**، و**class instances (نُسخ الصنف)**، و**methods (الدوال)**.
 
 ## Lecture materials (مواد المحاضرة)
 

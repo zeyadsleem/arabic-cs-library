@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«generator trpc {»"
+      "explanation": "كتلة المولّد في مخطط Prisma تبدأ بالكلمة generator ويتبعها اسم المولّد، وهو هنا trpc، ثم إعداداته."
     }
   ]
 }

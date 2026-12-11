@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: recitations
 slug: rec6
 lang: ar
-title: "الجلسة التطبيقية 6: التشارك بالاسم والاستنساخ، وقوائم الفهم"
+title: "Recitation 6 (الجلسة التطبيقية 6: التشارك بالاسم والاستنساخ، وقوائم الفهم)"
 ---
 
-# **Recitation 6 (الجلسة التطبيقية 6)**
+# Recitation 6 (الجلسة التطبيقية 6)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -24,16 +24,16 @@ title: "الجلسة التطبيقية 6: التشارك بالاسم والا�
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 12: إنشاء القوائم، والدوال ككائنات، والاختبار، وتنقيح الأخطاء (List Comprehension, Functions as Objects, Testing, Debugging)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/). ويعرض ملخّصها **Aliasing (التشارك بالاسم)** **Cloning (والاستنساخ)** في المحاضرة 11، ثم **List Comprehension (إنشاء القوائم)** **Default Parameters (والمعاملات الافتراضية)** **Testing (والاختبار)** **Debugging (وتنقيح الأخطاء)** في المحاضرة 12.
 
-## **Reminders (تذكيرات)**
+## Reminders (تذكيرات)
 
 6.100L، الجلسة التطبيقية 6 — 21 أكتوبر 2022.
 
 - مسابقة MQ6 الاثنين المقبل 10/24.
 - التسليم المرحلي في منتصف مجموعة المسائل PS3 مستحقّ الأربعاء المقبل 10/26.
 
-## **Lecture 11: aliasing and cloning** (المحاضرة 11: التشارك بالاسم والاستنساخ)
+## Lecture 11: aliasing and cloning (المحاضرة 11: التشارك بالاسم والاستنساخ)
 
-### **Cloning (التشارك بالاسم (Aliasing) والاستنساخ)**
+### Cloning (التشارك بالاسم (Aliasing) والاستنساخ)
 
 - يمكن تغيير الكائنات القابلة للتغيير بعد إنشائها.
 - ما أنواع البيانات القابلة للتغيير التي نعرفها حتى الآن؟ القوائم.
@@ -97,7 +97,7 @@ copy.deepcopy(example_list)  # this is a deepcopy
 - `sort`: يغيّر القائمة، ولا يُعيد شيئًا.
 - `sorted`: لا يغيّر القائمة، ويُعيد قائمة جديدة مرتّبة.
 
-### **Useful List Methods (طرائق القوائم المفيدة)**
+### Useful List Methods (طرائق القوائم المفيدة)
 
 ```python
 my_list.copy()  # no mutation - returns copy
@@ -112,9 +112,9 @@ my_list.pop(2)  # pops 3rd element
 my_list.insert(1, 7)  # inserts 7 in the 2nd position - mutation
 ```
 
-## **Lecture 12 (المحاضرة 12)**
+## Lecture 12 (المحاضرة 12)
 
-### **List Comprehension (إنشاء القوائم)**
+### List Comprehension (إنشاء القوائم)
 
 - هذه طريقة أقصر لإنشاء قائمة جديدة انطلاقًا من قيم بنية بيانات موجودة.
 
@@ -131,7 +131,7 @@ for x in fruits: # standard for loop
 newlist = [x for x in fruits if "a" in x]
 ```
 
-### **Default Parameters in Functions (المعاملات الافتراضية في الدوال)**
+### Default Parameters in Functions (المعاملات الافتراضية في الدوال)
 
 **مثال:** هنا `y` معامل افتراضي.
 
@@ -144,7 +144,7 @@ print(multiply(3))  # outputs 6
 print(multiply(3,4))  # outputs 12
 ```
 
-### **Testing (الاختبار)**
+### Testing (الاختبار)
 
 - اكتب شيفرة يمكن تفكيكها إلى أجزاء ويمكن اختبارها بسهولة (بما في ذلك التعليقات والافتراضات).
 
@@ -160,7 +160,7 @@ print(multiply(3,4))  # outputs 12
 - الاختبار **Glass box testing (الصندوق الزجاجي)**: استخدم الشيفرة لتوجيه تصميم حالات الاختبار.
 - تذكّر باختبار **edge cases (الحالات الحديّة)**.
 
-### **Debugging (تنقيح الأخطاء)**
+### Debugging (تنقيح الأخطاء)
 
 **نصائح عامّة:**
 

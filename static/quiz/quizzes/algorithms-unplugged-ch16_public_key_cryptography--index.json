@@ -1,6 +1,6 @@
 {
   "id": "algorithms-unplugged/ch16_public_key_cryptography/index",
-  "title": "التشفير بالمفتاح العام",
+  "title": "Public-Key Cryptography (التشفير بالمفتاح العام)",
   "version": 1,
   "questions": [
     {

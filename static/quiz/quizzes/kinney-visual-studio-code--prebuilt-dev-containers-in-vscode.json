@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«عندما تستخدم الأمر “Dev Containers: Add Dev Container Configuration Files…“، سيعرض عليك Visual Studio Code قائمة من التعريفات المعرّفة مسبقًا.»"
+      "explanation": "«سيعرض عليك Visual Studio Code قائمة من التعريفات المعرّفة مسبقًا.»"
     }
   ]
 }

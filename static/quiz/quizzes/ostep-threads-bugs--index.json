@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«How To Handle Common Concurrency Bugs (جوهر المسألة: كيف نتعامل مع أخطاء التزامن الشائعة)**\n>\n> تميل أخطاء الـ concurrency إلى الظهور في أنماط شائعة متنوّعة.»"
+      "explanation": "«How To Handle Common Concurrency Bugs (جوهر المسألة: كيف نتعامل مع أخطاء التزامن»"
     }
   ]
 }

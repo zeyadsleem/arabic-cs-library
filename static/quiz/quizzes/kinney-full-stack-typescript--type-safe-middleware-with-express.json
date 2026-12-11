@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«if (!('user' in req)) {\n    return res.status(401).send('Unauthorized');»"
+      "explanation": "«if (!('user' in req))»"
     }
   ]
 }

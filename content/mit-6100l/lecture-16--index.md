@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 16: الاستدعاء الذاتي على غير الأعداد"
+title: "Lecture 16: Recursion on Non-Numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/2XxGplWqXVQ" title="المحاضرة 16: الاستدعاء الذاتي على غير الأعداد" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/2XxGplWqXVQ" title="Lecture 16: Recursion on Non-Numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

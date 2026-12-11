@@ -3,7 +3,7 @@ title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: ا�
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/UdEX0E9lIQM" title="المحاضرة 2: النصوص (Strings)، والإدخال/الإخراج، والتفرّع (Branching)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/UdEX0E9lIQM" title="Branching (المحاضرة 2: النصوص (Strings)، والإدخال/الإخراج، والتفرّع)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

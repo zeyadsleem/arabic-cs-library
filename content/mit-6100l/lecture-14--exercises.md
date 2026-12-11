@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-14
 slug: exercises
 lang: ar
-title: "المحاضرة 14: تمارين الأصابع وحلولها — القواميس"
+title: "Finger Exercises, dictionaries (المحاضرة 14: تمارين الأصابع وحلولها — القواميس)"
 ---
 
 # Finger Exercises Lecture 14 (المحاضرة 14: تمارين الأصابع وحلولها — المعاجم (Dictionaries))

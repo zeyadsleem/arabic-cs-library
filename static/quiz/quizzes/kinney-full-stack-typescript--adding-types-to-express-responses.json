@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«// This isn't ideal, as we're using res.send() with HTML\n  // but typing it as if it's JSON»"
+      "explanation": "«// This isn't ideal, as we're using res.send() with»"
     }
   ]
 }

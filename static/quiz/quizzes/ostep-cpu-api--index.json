@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«جوانب عملية من الأنظمة، بتركيز خاص على واجهات برمجة الـ operating system وكيفية استعمالها.»"
+      "explanation": "«جوانب عملية من الأنظمة، بتركيز خاص على واجهات برمجة»"
     },
     {
       "id": "api-fork",
@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«يُستعمل الـ system call `fork()` لإنشاء process جديدة [C63].»"
+      "explanation": "«بزوج من system calls (نداءات النظام): fork() وexec()»"
     }
   ]
 }

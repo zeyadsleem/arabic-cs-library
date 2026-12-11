@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«- `reveal`: إظهار اللوحة تلقائيًا أو عند وجود مشكلة فقط (`silent` و `never` وغيرها).»"
+      "explanation": "«reveal: إظهار اللوحة تلقائيًا أو عند وجود مشكلة فقط (silent و never وغيرها).»"
     }
   ]
 }

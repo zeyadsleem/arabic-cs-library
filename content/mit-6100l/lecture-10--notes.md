@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-10
 slug: notes
 lang: ar
-title: "المحاضرة 10: القوائم وقابلية التغيير (Lists, Mutability)"
+title: "Lists, Mutability (المحاضرة 10: القوائم وقابلية التغيير)"
 ---
 
 # Lists, mutability (المحاضرة 10: القوائم وقابلية التغيير)
@@ -65,8 +65,8 @@ L[1] = 5
 ## Slide 4: **mutability: a comparison** (الشريحة 4: قابلية التغيير — مقارنة)
 
 - قارن بين:
-  - إنشاء `L` بـ**mutating an element (تغيير عنصر)**، و
-  - إنشاء `t` بـ**creating a new object (إنشاء كائن جديد)**.
+  - إنشاء `L` بـ **mutating an element (تغيير عنصر)**، و
+  - إنشاء `t` بـ **creating a new object (إنشاء كائن جديد)**.
 
 ```python
 L = [2, 4, 3]
@@ -159,7 +159,7 @@ L = L1.append(L3)
 
 ## Slide 11: **big idea** (الشريحة 11: الفكرة الكبرى)
 
-> بعض الدوال تُغيّر القائمة ولا تُرجِع شيئًا. نستعمل هذه الدوال لـ**side effect (أثرها الجانبي)**.
+> بعض الدوال تُغيّر القائمة ولا تُرجِع شيئًا. نستعمل هذه الدوال لـ **side effect (أثرها الجانبي)**.
 
 ## Slide 12: **append: what does dot notation mean?** (الشريحة 12: عملية الإلحاق — ما هي النقطة؟)
 

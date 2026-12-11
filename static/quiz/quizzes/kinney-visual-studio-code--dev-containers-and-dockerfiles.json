@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«1. **أنشئ `Dockerfile`:** أنشئ ملفًا باسم `Dockerfile` داخل مجلد `.devcontainer` في مشروعك.»"
+      "explanation": "«أنشئ Dockerfile: أنشئ ملفًا باسم Dockerfile داخل مجلد .devcontainer في مشروعك.»"
     }
   ]
 }

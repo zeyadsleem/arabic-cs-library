@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: recitations
 slug: rec2
 lang: ar
-title: "الجلسة التطبيقية 2: النصوص، والتكرار"
+title: "Recitation 2 (الجلسة التطبيقية 2: النصوص، والتكرار)"
 ---
 
-# **Recitation 2 (الجلسة التطبيقية 2)**
+# Recitation 2 (الجلسة التطبيقية 2)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -24,7 +24,7 @@ title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (النصوص)** والإدخال/الإخراج (Input/Output) **Branching (والتفريع)**، ثم **Looping Mechanisms (آليات التكرار)**.
 
-## **Reminders (تذكيرات)**
+## Reminders (تذكيرات)
 
 6.100L، الجلسة التطبيقية 2 — 16 سبتمبر 2022.
 
@@ -32,9 +32,9 @@ title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 - التسليم المرحلي في منتصف مجموعة المسائل PS1 مستحقّ الأربعاء المقبل.
 - تمارين الإصبع قبل كلّ محاضرة.
 
-## **Lecture 2 recap: strings, input/output and branching** (مراجعة المحاضرة 2: النصوص، والإدخال/الإخراج، والتفريع)
+## Lecture 2 recap: strings, input/output and branching (مراجعة المحاضرة 2: النصوص، والإدخال/الإخراج، والتفريع)
 
-### **Strings (النصوص)**
+### Strings (النصوص)
 
 - نوع بيانات جديد — وهو تسلسل من المحارف.
 
@@ -58,7 +58,7 @@ my_string[1:3]  # outputs "el"
 my_new_string = my_string + ' ' + my_string
 ```
 
-### **Input (الإدخال)**
+### Input (الإدخال)
 
 - انتهينا من الأمر `input`.
 - أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (سلسلة نصية)**!
@@ -73,7 +73,7 @@ x = input("Enter a string:  ")  # what the user inputs is assigned to x as a str
 x_as_int = int(input("enter and int: "))  # here x will be an integer
 ```
 
-### **Output (الإخراج)**
+### Output (الإخراج)
 
 - انتهينا من الأمر `print`.
 
@@ -89,7 +89,7 @@ print(("x = ", x)
 
 - عبارات `print` مفيدة جدًّا في **debugging (تنقيح الأخطاء)**! وخصوصًا لرؤية ما يحدث داخل الحلقات.
 
-### **Branching (التفريع)**
+### Branching (التفريع)
 
 - الفكرة أنّنا نريد تنفيذ كتل معيّنة فقط إذا تحقّقت شروط محدّدة.
 - ننشئ بنية شيفرة تتحقّق من حاجتنا.
@@ -106,9 +106,9 @@ else:
     print("x is neither 2 or 3")
 ```
 
-## **Lecture 3 recap: loops and iteration** (مراجعة المحاضرة 3: الحلقات وطرق التكرار)
+## Lecture 3 recap: loops and iteration (مراجعة المحاضرة 3: الحلقات وطرق التكرار)
 
-### **Looping Mechanisms (آليات التكرار)**
+### Looping Mechanisms (آليات التكرار)
 
 - المرور على مجالات من الأعداد.
 - المرور على عناصر سلسلة نصية.

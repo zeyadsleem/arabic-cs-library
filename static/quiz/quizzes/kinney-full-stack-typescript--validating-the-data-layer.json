@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«await this.database.prepare('SELECT * FROM tasks WHERE completed = 1')\n      : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0');\n\n    return TasksSchema.parse(await query.all());\n  }\n\n  async getTask(id: number) {\n    const query = await this.database.prepare('SELECT * FROM tasks WHERE id = ?');\n    return TaskSchema.or(z.undefined()).parse(await query.get([id]));\n  }\n\n  async createTask({ task }: { task: NewTask }) {\n    const query = await this.database.prepare(\n      'INSERT INTO tasks (title, description) VALUES (?, ?)',\n    );\n    await query.run([task.title, task.description]);\n  }\n\n  async updateTask(id: number, task: NewTask) {\n    const previous = TaskSchema.parse(await this.getTask(id));\n    const updated = { ...previous, ...task };\n\n    const query = await this.database.prepare(\n      `UPDATE tasks SET title»"
+      "explanation": "«await this.database.prepare('SELECT * FROM tasks WHERE completed = 1') : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0'); return TasksSchema.parse(await query.all()); } async getTask(id: number) { const query = await this.database.prepare('SELECT * FROM tasks WHERE id = ?'); return TaskSchema.or(z.undefined()).parse(await query.get([id])); } async createTask({ task }: { task: NewTask }) { const query = await this.database.prepare( 'INSERT INTO tasks (title, description) VALUES (?, ?)', ); await query.run([task.title, task.description]); } async updateTask(id: number, task: NewTask) { const previous = TaskSchema.parse(await this.getTask(id)); const updated = { ...previous, ...task }; const query = await this.database.prepare( `UPDATE tasks SET title»"
     }
   ]
 }

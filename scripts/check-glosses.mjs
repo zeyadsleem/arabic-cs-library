@@ -109,6 +109,8 @@ function naturalCompare(a, b) {
 // tried as the page path, the page base, the slug and the chapter name, and a
 // value may be one path or a list of them.
 const sourceMaps = new Map();
+/** Mapped source paths that the map names but the repository does not contain. */
+const missingMapped = new Set();
 
 function sourceMapFor(course) {
   if (sourceMaps.has(course)) return sourceMaps.get(course);
@@ -189,6 +191,9 @@ function sourceFilesFor(course, pageFile) {
       for (const entry of mapped) {
         push(path.resolve(root, entry));
         push(path.resolve(sourceRoot, course, entry));
+        if (!fs.existsSync(path.resolve(root, entry)) && !fs.existsSync(path.resolve(sourceRoot, course, entry))) {
+          missingMapped.add(entry);
+        }
       }
       if (candidates.length) break;
     }
@@ -275,6 +280,8 @@ function checkCourse(course) {
     pages: files.length,
     pagesWithoutSource: [],
     glosses: 0,
+    glossesUnverified: 0,
+    arabicFirstUnverified: 0,
     misses: [],
     excused: [],
     arabicFirst: [],
@@ -285,6 +292,12 @@ function checkCourse(course) {
     const page = path.relative(root, file);
     if (!sources.length) {
       result.pagesWithoutSource.push(page);
+      // Count what could not be checked: a course reported as "0 glosses" reads
+      // like a course with nothing to verify, which is the opposite of the truth.
+      for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
+        result.glossesUnverified += 1;
+        if (gloss.arabicFirst) result.arabicFirstUnverified += 1;
+      }
       continue;
     }
     const sourceText = normalize(sources.map((s) => fs.readFileSync(s, 'utf8')).join('\n\n'));
@@ -332,7 +345,21 @@ function printCourse(result, label) {
     console.log(`  excused  ${item.page}:${item.line}  "${item.term}"  - ${item.reason}`);
   }
   if (misses.length > flags.limit) console.log(`  ... ${misses.length - flags.limit} more`);
+  if (result.glossesUnverified) {
+    console.log(
+      `  ${result.glossesUnverified} glosses on ${pagesWithoutSource.length} pages were NOT verified` +
+        (result.arabicFirstUnverified ? `, ${result.arabicFirstUnverified} of them Arabic-first bold` : ''),
+    );
+  }
   if (result.vacuous) console.log(`  NOT CHECKED: ${result.vacuous} - nothing was verified on this course`);
+  if (missingMapped.size) {
+    const [first] = [...missingMapped];
+    const importer = `scripts/import-${course}.mjs`;
+    console.log(
+      `  source-map.json names ${missingMapped.size} source files that are not in the repository, starting with ${first}` +
+        (fs.existsSync(path.join(root, importer)) ? `; they are build artifacts of ${importer}, so run it before checking this course` : ''),
+    );
+  }
   for (const page of pagesWithoutSource.slice(0, 5)) console.log(`  no source file found for ${page}`);
   if (pagesWithoutSource.length > 5) console.log(`  ... ${pagesWithoutSource.length - 5} more without a source file`);
   for (const item of arabicFirst.slice(0, flags.limit)) {
