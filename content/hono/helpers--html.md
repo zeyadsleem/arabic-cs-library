@@ -1,5 +1,5 @@
 ---
-title: "مساعد `html`"
+title: "html Helper (مساعد `html`)"
 book: hono
 chapter: helpers
 slug: html
@@ -31,7 +31,7 @@ app.get('/:username', (c) => {
 })
 ```
 
-### إدراج المقتطفات في JSX
+### Insert snippets into JSX (إدراج المقتطفات في JSX)
 
 أدرِج السكربت المضمّن (inline script) في JSX:
 
@@ -54,11 +54,11 @@ app.get('/', (c) => {
 })
 ```
 
-### العمل كمكوّن وظيفي
+### Act as functional component (العمل كمكوّن وظيفي)
 
 منذ `html` يعيد HtmlEscapedString، ويمكنه العمل كمكوّن كامل الوظائف دون استخدام JSX.
 
-#### استخدم `html` لتسريع العملية بدلًا من `memo`
+#### Use `html` to speed up the process instead of `memo` (استخدم `html` لتسريع العملية بدلًا من `memo`)
 
 ```typescript
 const Footer = () => html`
@@ -68,7 +68,7 @@ const Footer = () => html`
 `
 ```
 
-### يستقبل الخصائص ويضمّن القيم
+### Receives props and embeds values (يستقبل الخصائص ويضمّن القيم)
 
 ```typescript
 interface SiteData {
@@ -123,7 +123,7 @@ app.get('/', (c) => {
 })
 ```
 
-## نصائح
+## Tips (نصائح)
 
 بفضل هذه المكتبات، يفسر Visual Studio Code و vim أيضًا القوالب الحرفية (template literals) كـ HTML، مما يسمح بتطبيق تلوين بناء الجملة (syntax highlighting) والتنسيق.
 

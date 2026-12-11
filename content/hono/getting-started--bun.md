@@ -11,13 +11,13 @@ lang: ar
 [`Bun`](https://bun.com) هو وقت تشغيل JavaScript آخر. إنه ليس Node.js أو Deno. يتضمن Bun مترجمًا (transcompiler)، لذا يمكننا كتابة الكود بلغة TypeScript أو JavaScript عادية.
 يعمل Hono أيضًا على Bun.
 
-## 1. تثبيت Bun
+## 1. Install Bun (1. تثبيت Bun)
 
 لتثبيت `bun` الأمر، اتبع التعليمات في [الموقع الرسمي](https://bun.com).
 
-## 2. الإعداد
+## 2. Setup (2. الإعداد)
 
-### 2.1. إعداد مشروع جديد
+### 2.1. Setup a new project (2.1. إعداد مشروع جديد)
 
 يتوفر مشروع بداية (starter) لـ Bun. ابدأ مشروعك بأمر "bun create".
 اختر `bun` قالب لهذا المثال.
@@ -33,7 +33,7 @@ cd my-app
 bun install
 ```
 
-### 2.2. إعداد مشروع موجود
+### 2.2. Setup an existing project (2.2. إعداد مشروع موجود)
 
 في مشروع Bun موجود، نحتاج فقط إلى تثبيت `hono` الاعتماديات على الدليل الجذر للمشروع عبر
 
@@ -53,7 +53,7 @@ bun add hono
 
 انظر [قالب بدء سريع لـ Bun](https://github.com/honojs/starter/tree/main/templates/bun) لإعداد مثال بسيط (minimal). هذا هو ناتج تشغيل `bun create hono@latest`.
 
-## 3. مرحبًا بالعالم
+## 3. Hello World (3. مرحبًا بالعالم)
 
 سكربت "Hello World" موضح أدناه. وهو مطابق تقريبًا للكتابة على المنصات الأخرى.
 
@@ -68,7 +68,7 @@ export default app
 
 إذا كنت تُعِدّ Hono على مشروع موجود، فإن `bun run dev` يتوقّع الأمر وضع سكربت "Hello World" في `src/index.ts`
 
-## 4. تشغيل
+## 4. Run (4. تشغيل)
 
 شغِّل الأمر.
 
@@ -78,7 +78,7 @@ bun run dev
 
 ثم، الوصول إلى `http://localhost:3000` في متصفحك.
 
-## تغيير رقم المنفذ
+## Change port number (تغيير رقم المنفذ)
 
 يمكنك تحديد رقم المنفذ بتصدير `port`.
 
@@ -96,7 +96,7 @@ export default { // [!code ++]
 } // [!code ++]
 ```
 
-## تقديم الملفات الثابتة
+## Serve static files (تقديم الملفات الثابتة)
 
 لخدمة الملفات الثابتة، استخدم `serveStatic` من `@hono/bun` الحزمة.
 
@@ -205,7 +205,7 @@ app.get(
 )
 ```
 
-## الاختبار
+## Testing (الاختبار)
 
 يمكنك استخدام `bun:test` للاختبار على Bun.
 

@@ -1,5 +1,5 @@
 ---
-title: "WebAssembly (مع WASI)"
+title: "WebAssembly (w/ WASI) (مع WASI)"
 book: hono
 chapter: getting-started
 slug: webassembly-wasi
@@ -31,7 +31,7 @@ lang: ar
 [bca]: https://bytecodealliance.org/
 [wasi-http]: https://github.com/WebAssembly/wasi-http
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 يوفر النظام البيئي JavaScript الخاص بـ WebAssembly أدوات تسهّل البدء في بناء مكونات WebAssembly المفعّلة بـ WASI:
 
@@ -136,7 +136,7 @@ export default defineConfig({
 [rolldown]: https://rolldown.rs
 [spidermonkey]: https://spidermonkey.dev/
 
-## 2. إعداد واجهة WIT والتبعيات
+## 2. Set up WIT interface & dependencies (2. إعداد واجهة WIT والتبعيات)
 
 [WebAssembly Interface Types (WIT)][wit] هي لغة تعريف واجهات (Interface Definition Language) تحكم الوظائف التي يستخدمها مكون WebAssembly ("imports") وما يوفره ("exports").
 
@@ -184,7 +184,7 @@ wit
 [wit-world]: https://github.com/WebAssembly/component-model/blob/main/design/mvp/WIT.md#wit-worlds
 [wit]: https://github.com/WebAssembly/component-model/blob/main/design/mvp/WIT.md
 
-## 3. مرحبًا Wasm
+## 3. Hello Wasm (3. مرحبًا Wasm)
 
 لبناء خادم HTTP في WebAssembly، يمكننا الاستفادة من [`jco-std`][jco-std] مشروع، يحتوي على أدوات مساعدة تجعل التجربة مشابهة جدًا لتجربة Hono القياسية.
 
@@ -208,7 +208,7 @@ fire(app)
 export { incomingHandler } from '@bytecodealliance/jco-std/wasi/0.2.6/http/adapters/hono/server'
 ```
 
-## 4. البناء
+## 4. Build (4. البناء)
 
 بما أننا نستخدم Rolldown (وهو مُهيأ للتعامل مع تجميع TypeScript)، يمكننا استخدامه للبناء والتجميع (bundle):
 
@@ -254,7 +254,7 @@ bun run jco componentize -w wit -o dist/component.wasm dist/component.js
 ```
 
 
-## 5. تشغيل
+## 5. Run (5. تشغيل)
 
 لتشغيل خادم Hono WebAssembly HTTP الخاص بك، يمكنك استخدام أي بيئة تشغيل WebAssembly تدعم WASI:
 
@@ -306,7 +306,7 @@ Server listening @ localhost:8000...
 
 كيف `jco transpile` خارج نطاق هذا الدليل، يمكنك قراءة المزيد عنه في [كتاب Jco][jco-book]
 
-## مزيد من المعلومات
+## More information (مزيد من المعلومات)
 
 لمعرفة المزيد حول WASI ومكونات WebAssembly والمزيد، راجع الموارد التالية:
 

@@ -1,5 +1,5 @@
 ---
-title: "وسيط Method Not Allowed"
+title: "Method Not Allowed Middleware (وسيط Method Not Allowed)"
 book: hono
 chapter: middleware-builtin
 slug: method-not-allowed
@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { methodNotAllowed } from 'hono/method-not-allowed'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -45,7 +45,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> app: `Hono`
 

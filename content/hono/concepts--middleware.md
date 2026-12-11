@@ -1,5 +1,5 @@
 ---
-title: "الوسيط"
+title: "Middleware (الوسيط)"
 book: hono
 chapter: concepts
 slug: middleware

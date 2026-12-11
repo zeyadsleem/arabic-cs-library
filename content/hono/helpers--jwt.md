@@ -1,5 +1,5 @@
 ---
-title: "مساعد مصادقة JWT"
+title: "JWT Authentication Helper (مساعد مصادقة JWT)"
 book: hono
 chapter: helpers
 slug: jwt
@@ -33,7 +33,7 @@ sign(
 ): Promise<string>;
 ```
 
-### مثال
+### Example (مثال)
 
 ```ts
 import { sign } from 'hono/jwt'
@@ -47,7 +47,7 @@ const secret = 'mySecretKey'
 const token = await sign(payload, secret)
 ```
 
-### الخيارات
+### Options (الخيارات)
 
 <br/>
 
@@ -78,7 +78,7 @@ verify(
 
 ```
 
-### مثال
+### Example (مثال)
 
 ```ts
 import { verify } from 'hono/jwt'
@@ -90,7 +90,7 @@ const decodedPayload = await verify(tokenToVerify, secretKey, 'HS256')
 console.log(decodedPayload)
 ```
 
-### الخيارات
+### Options (الخيارات)
 
 <br/>
 
@@ -122,7 +122,7 @@ console.log(decodedPayload)
 decode(token: string): { header: any; payload: any };
 ```
 
-### مثال
+### Example (مثال)
 
 ```ts
 import { decode } from 'hono/jwt'
@@ -137,7 +137,7 @@ console.log('Decoded Header:', header)
 console.log('Decoded Payload:', payload)
 ```
 
-### الخيارات
+### Options (الخيارات)
 
 <br/>
 
@@ -147,7 +147,7 @@ console.log('Decoded Payload:', payload)
 
 > ال `decode` تتيح لك الدالة فحص الترويسة (header) والحمولة (payload) لرمز JWT _**دون**_ إجراء التحقق. يمكن أن يكون هذا مفيدًا لتصحيح الأخطاء أو استخراج المعلومات من رموز JWT.
 
-## التحقق من الحمولة
+## Payload Validation (التحقق من الحمولة)
 
 عند التحقق من رمز JWT المميز (token)، يتم تنفيذ عمليات التحقق التالية على الحمولة (payload):
 
@@ -159,7 +159,7 @@ console.log('Decoded Payload:', payload)
 
 يرجى التأكد من أن حمولة JWT الخاصة بك تتضمن هذه الحقول، ككائن (object)، إذا كنت تنوي إجراء هذه الفحوصات أثناء التحقق.
 
-## أنواع أخطاء مخصصة
+## Custom Error Types (أنواع أخطاء مخصصة)
 
 يُعرّف هذا الوحدة أيضًا أنواع أخطاء مخصصة للتعامل مع الأخطاء المتعلقة بـ JWT.
 
@@ -173,7 +173,7 @@ console.log('Decoded Payload:', payload)
 - `JwtTokenAudience`: يشير إلى أن `aud` لا يطابق الجمهور (audience) المتوقّع.
 - `JwtTokenSignatureMismatched`: يشير إلى عدم تطابق التوقيع في الرمز.
 
-## AlgorithmTypes المدعومة
+## Supported AlgorithmTypes (AlgorithmTypes المدعومة)
 
 يدعم هذا الوحدة خوارزميات التشفير التالية الخاصة بـ JWT (JSON Web Token):
 

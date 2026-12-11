@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Accepts`"
+title: "Accepts Helper (مساعد `Accepts`)"
 book: hono
 chapter: helpers
 slug: index
@@ -34,7 +34,7 @@ app.get('/', (c) => {
 })
 ```
 
-### `AcceptHeader` نوع
+### `AcceptHeader` type (`AcceptHeader` نوع)
 
 تعريف `AcceptHeader` النوع كما يلي.
 
@@ -49,13 +49,13 @@ export type AcceptHeader =
   | 'Accept-Ranges'
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> header: `AcceptHeader`
 
 ترويسة accept الهدف.
 
-### <Badge type="danger" text="required" /> يدعم: `string[]`
+### <Badge type="danger" text="required" /> supports: `string[]` (<Badge type="danger" text="required" /> يدعم: `string[]`)
 
 قيم الترويسة التي يدعمها تطبيقك.
 

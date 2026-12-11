@@ -1,5 +1,5 @@
 ---
-title: "مساعد css"
+title: "css Helper (مساعد css)"
 book: hono
 chapter: helpers
 slug: css
@@ -54,7 +54,7 @@ const buttonClass = css`
 `
 ```
 
-### التوسيع
+### Extending (التوسيع)
 
 يمكنك توسيع تعريف CSS عبر تضمين اسم الصنف (class name).
 
@@ -98,7 +98,7 @@ return c.render(
 )
 ```
 
-### الأنماط العامة
+### Global styles (الأنماط العامة)
 
 مُحدِّد زائف يُسمى `:-hono-global` يسمح لك بتعريف أنماط عامة.
 
@@ -183,7 +183,7 @@ const Button = () => (
 const Header = () => <a class={cx('h1', primaryClass)}>Hi</a>
 ```
 
-## الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) الوسيط
+## Usage in combination with [Secure Headers](https://hono.dev/docs/middleware/builtin/secure-headers) middleware (الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) الوسيط)
 
 إذا أردت استخدام مساعدات CSS (CSS helpers) مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) الوسيط، يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `<Style nonce={c.get('secureHeadersNonce')} />` لتجنّب Content-Security-Policy الناتج عن مساعدات CSS.
 
@@ -269,7 +269,7 @@ const { css, Style } = createCssContext({
 })
 ```
 
-## الأمان
+## Security (الأمان)
 
 أدوات CSS المساعدة هي واجهات برمجة لتأليف CSS: مثل مكتبات CSS-in-JS الأخرى، تُدرج القيم المُقحمة (interpolated) كـ **CSS خام**. تمنع الاختراق إلى HTML (علامات الاقتباس والخطوط المائلة العكسية و `</`)، لكن `{`, `}`، و `;` تمر مباشرةً لأنها CSS صالحة.
 
@@ -284,7 +284,7 @@ const headerClass = css`
 ```
 
 
-## نصائح
+## Tips (نصائح)
 
 إذا كنت تستخدم VS Code، فيمكنك استخدام [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=styled-components.vscode-styled-components) لتلوين الصيغة (Syntax highlighting) و IntelliSense للعبارات النصية الموسومة بـ CSS (tagged literals).
 

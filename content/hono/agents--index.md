@@ -1,5 +1,5 @@
 ---
-title: "Hono لوكلاء البرمجة"
+title: "Hono for Coding Agents (Hono لوكلاء البرمجة)"
 book: hono
 chapter: agents
 slug: index
@@ -10,7 +10,7 @@ lang: ar
 
 Hono مناسب جدًا للوكلاء البرمجيين (coding agents). الواجهة البرمجية (API) صغيرة ومبنية على معايير الويب، لذا يعرف الوكيل معظمها بالفعل. تسرد هذه الصفحة ما نقدمه لكي يعمل الوكلاء بشكل جيد مع Hono.
 
-## البدء
+## Getting started (البدء)
 
 أنشئ مشروعًا، ثم شغّل وكيلك فيه.
 
@@ -20,7 +20,7 @@ npm create hono@next my-app
 
 تأتي القوالب بما يحتاجه الوكيل: ملف `AGENTS.md` يخبر الوكيل بكيفية فحص التطبيق، و [Hono CLI](https://hono.dev/docs/agents/cli) كاعتمادية تطوير. لا شيء آخر لإعداده.
 
-## التوثيق للوكلاء (agents)
+## Documentation for agents (التوثيق للوكلاء (agents))
 
 كل صفحة في هذا الموقع متاحة بصيغة Markdown. يمكنك جلبها باستخدام `Accept: text/markdown` header:
 
@@ -30,7 +30,7 @@ curl -H 'Accept: text/markdown' https://hono.dev/docs/api/routing
 
 للعثور على الصفحة الصحيحة، ابدأ من [`/llms.txt`](https://hono.dev/llms.txt). يسرد كل صفحة مع وصف من سطر واحد. [`/llms-full.txt`](https://hono.dev/llms-full.txt) يحتوي على التوثيق بالكامل في ملف واحد، و [`/llms-small.txt`](https://hono.dev/llms-small.txt) نسخة أقصر.
 
-## مهارات Hono
+## Hono Skills (مهارات Hono)
 
 [مهارات `Hono`](https://github.com/honojs/skills) هي [مهارات الوكيل](https://agentskills.io) لـ `Hono`. إن `hono` تمنح المهارة الوكيل مرجعًا سطريًا لواجهة API وطريقة اختبار الطلبات باستخدام Hono CLI. `hono-jsx` تغطي المهارة واجهة المستخدم بـ `hono/jsx`.
 
@@ -71,6 +71,6 @@ Run `npx hono --help` first, and use the CLI instead of a dev server.
 
 أو قل ذلك للوكيل (agent) مباشرة. السطر نفسه يعمل كمطالَبة (prompt).
 
-## ما مدى جودة استخدام الوكلاء لـ Hono؟
+## How well do agents use Hono? (ما مدى جودة استخدام الوكلاء لـ Hono؟)
 
 نحن نقيسه. راجع [Agent DX](https://agent-dx.hono.dev) للنتائج.

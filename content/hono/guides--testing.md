@@ -1,5 +1,5 @@
 ---
-title: "الاختبار"
+title: "Testing (الاختبار)"
 book: hono
 chapter: guides
 slug: testing
@@ -17,7 +17,7 @@ lang: ar
 
 توصي Cloudflare باستخدام [Vitest] مع [@cloudflare/vitest-pool-workers](https://www.npmjs.com/package/@cloudflare/vitest-pool-workers). لمزيد من التفاصيل، يُرجى الرجوع إلى [تكامل Vitest](https://developers.cloudflare.com/workers/testing/vitest-integration/) في وثائق Cloudflare Workers.
 
-## الطلب والاستجابة
+## Request and Response (الطلب والاستجابة)
 
 كل ما عليك فعله هو إنشاء كائن Request وتمريره إلى تطبيق Hono للتحقق من Response. يمكنك بعد ذلك استخدام `app.request` الطريقة.
 

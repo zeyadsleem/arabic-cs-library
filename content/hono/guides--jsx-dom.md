@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات العميل"
+title: "Client Components (مكوّنات العميل)"
 book: hono
 chapter: guides
 slug: jsx-dom
@@ -14,7 +14,7 @@ lang: ar
 
 يقدّم هذا القسم ميزات خاصة بمكوّنات العميل (Client Components).
 
-## مثال العدّاد
+## Counter example (مثال العدّاد)
 
 فيما يلي مثال على عداد بسيط، نفس الكود يعمل كما في React.
 
@@ -56,7 +56,7 @@ render(<Component />, container)
 
 يمكنك رؤية كود المثال الكامل هنا: [مثال العدّاد](https://github.com/honojs/examples/tree/main/hono-vite-jsx).
 
-## خطافات متوافقة مع React
+## Hooks compatible with React (خطافات متوافقة مع React)
 
 يحتوي hono/jsx/dom على خطافات (Hooks) متوافقة أو متوافقة جزئيًا مع React. يمكنك التعرف على هذه الواجهات البرمجية (APIs) بالنظر إلى [وثائق React](https://react.dev/reference/react/hooks).
 
@@ -85,11 +85,11 @@ render(<Component />, container)
 - `useActionState()`
 - `useOptimistic()`
 
-## `startViewTransition()` العائلة
+## `startViewTransition()` family (`startViewTransition()` العائلة)
 
 الـ `startViewTransition()` تحتوي العائلة على خطافات (hooks) ودوال أصلية للتعامل مع [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) بسهولة. توضّح الأمثلة أدناه كيفية استخدامها.
 
-### 1. مثال بسيط جدًا
+### 1. A very simple example (1. مثال بسيط جدًا)
 
 يمكنك كتابة انتقال (transition) باستخدام `document.startViewTransition` قريبًا باستخدام `startViewTransition()`.
 
@@ -132,7 +132,7 @@ export default function App() {
 }
 ```
 
-### 2. استخدام `viewTransition()` مع `keyframes()`
+### 2. Using `viewTransition()` with `keyframes()` (2. استخدام `viewTransition()` مع `keyframes()`)
 
 الـ `viewTransition()` تسمح لك الدالة بالحصول على المعرّف الفريد `view-transition-name`.
 
@@ -198,7 +198,7 @@ export default function App() {
 }
 ```
 
-### 3. استخدام `useViewTransition`
+### 3. Using `useViewTransition` (3. استخدام `useViewTransition`)
 
 إذا أردت تغيير النمط (style) فقط أثناء الحركة (animation). يمكنك استخدام `useViewTransition()`. تُرجع هذه الخطافة `[boolean, (callback: () => void) => void]`، وهي `isUpdating` الخيار و `startViewTransition()` الدالة.
 
@@ -278,7 +278,7 @@ export default function App() {
 }
 ```
 
-## ال `hono/jsx/dom` بيئة التشغيل
+## The `hono/jsx/dom` runtime (ال `hono/jsx/dom` بيئة التشغيل)
 
 يوجد وقت تشغيل JSX صغير (JSX Runtime) لمكوّنات العميل (Client Components). استخدامه ينتج حزمًا (bundles) أصغر من استخدام `hono/jsx`. حدِّد `hono/jsx/dom` في `tsconfig.json`. بالنسبة إلى Deno، عدّل deno.json.
 
