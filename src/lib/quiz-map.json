@@ -2617,6 +2617,9 @@
     "/book/go-tasker/part3/cron-module-setup/": "quizzes/go-tasker-part3--cron-module-setup.json",
     "/book/go-tasker/part3/email-templates/": "quizzes/go-tasker-part3--email-templates.json",
     "/book/go-tasker/part3/index/": "quizzes/go-tasker-part3--index.json",
-    "/book/go-tasker/part3/job-queue-and-workers/": "quizzes/go-tasker-part3--job-queue-and-workers.json"
+    "/book/go-tasker/part3/job-queue-and-workers/": "quizzes/go-tasker-part3--job-queue-and-workers.json",
+    "/book/go-tasker/part3/attachment-endpoints/": "quizzes/go-tasker-part3--attachment-endpoints.json",
+    "/book/go-tasker/part3/attachment-repository/": "quizzes/go-tasker-part3--attachment-repository.json",
+    "/book/go-tasker/part3/s3-presigned-urls/": "quizzes/go-tasker-part3--s3-presigned-urls.json"
   }
 }
