@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_searching/searching_algorithm_revisited",
+  "title": "Searching Algorithms Revisited (إعادة النظر في خوارزميات البحث)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_searching/searching_algorithm_revisited//adaptive-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يتميّز البحث التكيّفي؟",
+      "options": [
+        "يستفيد من خصائص البيانات كالترتيب",
+        "يجتاز كل عنصر حتى يجد الهدف أو ينتهي",
+        "يخزّن نسخة من البيانات في جدول تجزئة دائمًا",
+        "يعيد ترتيب البيانات قبل كل عملية بحث"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخصائص هي الرصيد: «يستفيد البحث التكيّفي من خصائص البيانات نفسها (مثل الترتيب) لتحسين عملية البحث»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/searching_algorithm_revisited//brute-force-pro",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مزية البحث بالقوة الغاشمة؟",
+      "options": [
+        "يبلغ زمنه لوغاريتميًّا في كل الحالات",
+        "بسيط وعام لا يحتاج معالجة مسبقة",
+        "يعمل على البيانات المرتّبة وحدها بسرعة عالية",
+        "يحفظ فهارس العناصر لتسريع البحث اللاحق"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "البساطة والعومية: «ميزة البحث بالقوة الغاشمة أنه بسيط وذا عمومية جيدة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/searching_algorithm_revisited//binary-search-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي بنية ينطبق البحث الثنائي؟",
+      "options": [
+        "القوائم المترابطة وحدها",
+        "الأشجار والرسوم البيانية معًا",
+        "المصفوفات المرتّبة وحدها",
+        "أي بنية بيانات خطية كانت"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المصفوفات فقط: «ولا ينطبق إلا على المصفوفات»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/searching_algorithm_revisited//adaptive-cost",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما التكلفة التي تفرضها خوارزميات البحث التكيّفي؟",
+      "options": [
+        "زمن بحث خطّي في كل استعلام مهما صغرت البيانات",
+        "منع تحديث البيانات بعد بناء البنية المساعدة",
+        "حاجة كل بحث إلى اجتياز كامل للبنية",
+        "معالجة مسبقة للبيانات وبنى إضافية تحتاج صيانة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المعالجة المسبقة تكلفة: «غير أن استخدام هذه الخوارزميات يتطلب غالباً معالجة مسبقة للبيانات»"
+    }
+  ]
+}

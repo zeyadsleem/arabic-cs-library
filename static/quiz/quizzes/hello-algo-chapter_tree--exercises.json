@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_tree/exercises",
+  "title": "Exercises (تمارين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_tree/exercises//which-complete",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي المصفوفتين تمثّل شجرة ثنائية كاملة؟",
+      "options": [
+        "الشجرة A: [1, 2, 3, 4, 5, 6]",
+        "الشجرة B: [1, 2, 3, None, None, 6, 7]",
+        "كلتاهما، لأن كلًّا منهما بلا فراغات في الوسط",
+        "لا شيء منهما، لأن الكاملة تحتاج سبع عقد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "A هي الكاملة: «الشجرة A شجرة ثنائية كاملة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_tree/exercises//why-b-not-complete",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا تكون الشجرة B كاملة؟",
+      "options": [
+        "لأن عدد عقدها لا يساوي قوة من قوى الاثنين",
+        "لأن أدنى مستوى فيه فراغات يسارًا",
+        "لأن جذرها يحمل القيمة الأصغر في الشجرة",
+        "لأن إحدى عقدها لها ثلاثة أبناء"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الفراغ في غير موضعه: «والشجرة B ليست كاملة لأن في المستوى الأدنى مواضع فارغة على اليسار بينما تظهر عقد على اليمين»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_tree/exercises//which-full",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي الشجرتين ممتلئة، أي كل عقدة غير ورقية لها ابنان؟",
+      "options": [
+        "الشجرة A",
+        "كلتاهما معًا",
+        "الشجرة B",
+        "لا شيء منهما"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "B ممتلئة: «الشجرة B شجرة ثنائية ممتلئة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_tree/exercises//order-changes-search",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل يبحث الرقم 7 بالكفاءة نفسها في شجرتين بُنيتا من متتاليتين مختلفتين؟",
+      "options": [
+        "نعم، لأن البحث يعتمد على القيم لا على شكل الشجرة",
+        "نعم، لأن كلتيهما شجرة بحث ثنائية صحيحة",
+        "لا، لأن إحدى المتتاليتين تحتوي على تكرار",
+        "لا، فرتيب الإدراج يغيّر الشكل والارتفاع"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الشكل يتبع الإدراج: «فرتيب الإدراج يغيّر شكل شجرة البحث الثنائية وارتفاعها»"
+    }
+  ]
+}
