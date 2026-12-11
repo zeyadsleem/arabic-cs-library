@@ -98,6 +98,32 @@ function insideCodeSpan(line, index) {
 // mit-6100l alone carries hundreds of Python comments that way.
 const FENCE = /^[ \t]*(`{3,}|~{3,})/;
 
+// A recorded correction is not a defect. The clipped-arabic rule compares a
+// heading's Arabic against the base commit and cannot tell a deliberate
+// correction from a clipped one: both change the letters. Courses record those
+// in scripts/heading-allowlist.json, one entry per heading with the reason, and
+// the entry is matched on the heading's exact current text so it cannot excuse a
+// later, different heading on the same line.
+const headingAllowlistPath = path.join(root, 'scripts/heading-allowlist.json');
+
+function loadHeadingAllowlist(course) {
+  if (!fs.existsSync(headingAllowlistPath)) return new Map();
+  let entries = [];
+  try {
+    entries = JSON.parse(fs.readFileSync(headingAllowlistPath, 'utf8'));
+  } catch (error) {
+    console.error(`Ignoring unreadable scripts/heading-allowlist.json: ${error.message}`);
+    return new Map();
+  }
+  const scoped = new Map();
+  for (const entry of entries) {
+    const entryCourse = entry.course ?? (entry.page ?? '').split('/')[1];
+    if (entryCourse !== course) continue;
+    scoped.set(`${entry.page}::${entry.kind ?? 'clipped-arabic'}::${entry.text}`, entry.reason ?? '');
+  }
+  return scoped;
+}
+
 const args = process.argv.slice(2).filter((a, i, all) => a !== '--root' && all[i - 1] !== '--root' && a !== '--against' && all[i - 1] !== '--against');
 const json = args.includes('--json');
 const verbose = args.includes('--verbose');
@@ -450,15 +476,24 @@ function checkCourse(course) {
       });
     }
   }
+  const allowlist = loadHeadingAllowlist(course);
+  const excused = [];
+  const kept = [];
+  for (const violation of violations) {
+    const key = `${violation.file}::${violation.kind}::${violation.text}`;
+    if (allowlist.has(key)) excused.push({ ...violation, reason: allowlist.get(key) });
+    else kept.push(violation);
+  }
   return {
     course,
     files: files.length,
     headings,
     titles,
     sourced,
-    violations,
+    violations: kept,
+    excused,
     warnings,
-    levels: levelSplit(violations),
+    levels: levelSplit(kept),
   };
 }
 
@@ -534,6 +569,9 @@ if (json) {
       ).padStart(4)}  warnings ${String(result.warnings.length).padStart(3)}`,
     );
     if (!single) continue;
+    for (const excused of result.excused ?? []) {
+      console.log(`     EXCUSED ${excused.file}:${excused.line} ${excused.kind} — ${excused.reason}`);
+    }
     for (const violation of result.violations) {
       console.log(`     ${violation.file}:${violation.line} ${violation.kind}`);
       console.log(`       ${violation.text}`);

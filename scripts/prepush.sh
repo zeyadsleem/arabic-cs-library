@@ -100,6 +100,19 @@ for course in $touched; do
   fi
 done
 
+echo "==> quiz quotes for the courses this push touches"
+# A quiz that quotes a page is tied to that page's text, so a page edit that
+# changes the quoted span breaks the quiz and nothing else notices: the build
+# succeeds, the heading gate passes, and the quiz ships pointing at text that is
+# no longer there. check-quiz exits non-zero only on errors, never on warnings,
+# so a course's existing warnings do not block a push.
+for course in $touched; do
+  if ls static/quiz/quizzes/"$course"-*.json >/dev/null 2>&1; then
+    echo "    check-quiz $course"
+    node scripts/check-quiz.mjs "$course" || exit 1
+  fi
+done
+
 echo
 echo "==> staged by this script:"
 git diff --cached --name-status
