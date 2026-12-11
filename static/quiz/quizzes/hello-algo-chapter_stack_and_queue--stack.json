@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "المبدأ معلن: «المكدس (stack) بنية بيانات خطية تتبع مبدأ آخر ما يدخل يخرج أولاً (LIFO)»"
+      "explanation": "المبدأ معلن: «stack (المكدس) بنية بيانات خطية تتبع مبدأ last-in, first-out (آخر ما يدخل يخرج أولاً، LIFO)»"
     },
     {
       "id": "/book/hello-algo/chapter_stack_and_queue/stack//restricted-structure",

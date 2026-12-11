@@ -184,6 +184,12 @@
       "firstSection": "0.1"
     },
     {
+      "en": "double-ended queue",
+      "ar": "طابور مزدوج",
+      "firstPage": "chapter_stack_and_queue--deque",
+      "firstSection": "5.3"
+    },
+    {
       "en": "dynamic array",
       "ar": "مصفوفة ديناميكية",
       "firstPage": "chapter_array_and_linkedlist--list",
@@ -200,6 +206,12 @@
       "ar": "برمجة ديناميكية",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "first-in, first-out",
+      "ar": "أول ما يدخل يخرج أولاً",
+      "firstPage": "chapter_stack_and_queue--queue",
+      "firstSection": "5.2"
     },
     {
       "en": "graph",
@@ -254,6 +266,12 @@
       "ar": "مفهوم أساسي",
       "firstPage": "chapter_preface--summary",
       "firstSection": "0.3"
+    },
+    {
+      "en": "last-in, first-out",
+      "ar": "آخر ما يدخل يخرج أولاً",
+      "firstPage": "chapter_stack_and_queue--stack",
+      "firstSection": "5.1"
     },
     {
       "en": "linear data structure",
