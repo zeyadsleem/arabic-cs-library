@@ -39,7 +39,7 @@ source: https://introtcs.org/
 
 في تقريب أول، _الحوسبة_ هي عملية تنقل _مُدخَلًا_ (_input_) إلى _مُخرَج_ (_output_).
 
-![/images/introtcs/lec_02_representation-1.webp](/images/introtcs/original-input_output.webp){#computationinputtooutputfig .margin  }
+![مخطّط يبيّن الحساب بوصفه عملية تأخذ مدخلًا وتُخرج ناتجًا](/images/introtcs/original-input_output.webp){#computationinputtooutputfig .margin  }
 
 عند مناقشة الحوسبة، من الضروري فصل مسألة __ما__ هو المهمة التي نحتاج إلى إنجازها (أي _المواصفة_) عن مسألة __كيف__ نحقق هذه المهمة (أي _التنفيذ_).
 فمثلًا، كما رأينا، هناك أكثر من طريقة لتحقيق المهمة الحاسوبية الخاصة بحساب حاصل ضرب عددين صحيحين.
@@ -50,7 +50,7 @@ source: https://introtcs.org/
 فنحن لا نحسب على الأعداد فحسب، بل أيضًا على النصوص والصور والفيديوهات ورسوم اتصال الشبكات الاجتماعية ومسارات التصوير بالرنين المغناطيسي (MRI) وبيانات الجينات، بل وحتى على برامج أخرى.
 وسنمثّل كل هذه الكائنات بوصفها __سلاسل من الأصفار والواحدات__، أي كائنات مثل $0011101$ أو $1011$ أو أي قائمة منتهية أخرى من $1$ و$0$. (هذا الاختيار للتيسير: فلا شيء «مقدّس» في الأصفار والواحدات، وكان بإمكاننا استعمال أي مجموعة أخرى منتهية من الرموز.)
 
-![/images/introtcs/lec_02_representation-2.webp](/images/introtcs/original-zeroes-ones.webp){#zerosandonesgreenfig .margin  }
+![أعداد ونصوص وصور وشبكات ممثَّلة بسلاسل من الأصفار والآحاد](/images/introtcs/original-zeroes-ones.webp){#zerosandonesgreenfig .margin  }
 
 اليوم، اعتدنا إلى حدٍّ كبير على فكرة التمثيل الرقمي، حتى لا ندهش من وجود مثل هذا الترميز.
 لكنه في الحقيقة بصيرة عميقة ذات آثار بالغة.
@@ -260,7 +260,7 @@ $$
 ولهذا السبب، يمكن في بعض الأنظمة أن ينتج جمعُ عددين موجبين كبيرين عددًا _سالبًا_ (مثلًا، قد ينتج جمعُ $2^n-100$ مع $2^n-200$ عددًا $-300$ لأنّ $(2^{n+1}-300) \mod 2^{n+1} = -300$، انظر أيضًا [twoscomplementfig](#twoscomplementfig){.ref}).
 
 
-![/images/introtcs/lec_02_representation-4.webp](/images/introtcs/original-twoscomplement.webp){#twoscomplementfig .margin}
+![جدول تمثيل المتمّم الثنائي (two's complement) للأعداد الصحيحة الموجبة والسالبة، مع مثال على تجاوز السعة عند جمع 6 و5](/images/introtcs/original-twoscomplement.webp){#twoscomplementfig .margin}
 
 
 ### Rational numbers and representing pairs of strings (الأعداد النسبية وتمثيل أزواج السلاسل)
@@ -319,7 +319,7 @@ $$
 فمثلًا، يمكننا تمثيل $\pi$ بالعدد $22/7$ ضمن خطأٍ قدره نحو $10^{-3}$، وإن أردنا خطأً أصغر (مثلًا نحو $10^{-4}$) فاستخدم $311/99$، وهكذا وهكذا.
 
 
-![/images/introtcs/lec_02_representation-5.webp](/images/introtcs/original-floatingpoint.webp){#floatingpointfig}
+![تركيب تمثيل الفاصلة العائمة لعدد حقيقي: إشارة وأُسّ وكسر ثنائي بين 1 و2](/images/introtcs/original-floatingpoint.webp){#floatingpointfig}
 
 
 
@@ -331,7 +331,7 @@ $$
 وإنّ استعمال تمثيل الفاصلة العائمة هو سببُ ظهور النتيجة `0.30000000000000004` بدلًا من `0.3` عند طباعة التعبير `0.1+0.2` في كثيرٍ من أنظمة البرمجة، للمزيد انظر [هنا](http://floating-point-gui.de/)، و[هنا](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)، و[هنا](https://randomascii.wordpress.com/2012/04/05/floating-point-complexities/).
 
 
-![/images/introtcs/lec_02_representation-6.webp](/images/introtcs/original-e_to_the_pi_minus_pi.webp){#xkcdfloatingfig .margin  }
+![رسم كاريكاتيري من XKCD عن أخطاء حساب الفاصلة العائمة](/images/introtcs/original-e_to_the_pi_minus_pi.webp){#xkcdfloatingfig .margin  }
 
 ولعلّ القارئ أن يكون (محقًّا في) قلقه من أنّ تمثيل الفاصلة العائمة (أو تمثيل الأعداد النسبية) لا يستطيع تمثيلَ الأعداد الحقيقية إلا _تقريبًا_.
 في كثيرٍ من تطبيقات الحوسبة (لا في جميعها)، يمكن جعلُ الدقّة محكمةً بالقدر الكافي بحيث لا يؤثّر ذلك في النتيجة النهائية، وإن كان علينا أحيانًا أن نكون حذرين.
@@ -429,7 +429,7 @@ $C(0),C(1),C(2),\ldots$.
 
 
 
-![/images/introtcs/lec_02_representation-7.webp](/images/introtcs/original-diagonalization.webp){#diagrealsfig   }
+![جدول لا نهائي تُبنى فيه دالة قُطرية تختلف عن كل دالة في القائمة عند الموضع المقابل لترتيبها](/images/introtcs/original-diagonalization.webp){#diagrealsfig   }
 
 
 __تمهيد: «كانْتور الصغير».__ برهانُ [sequencestostrings](#sequencestostrings){.ref} دقيقٌّ إلى حدٍّ ما. ومن طرائق اكتساب الحدس له أن ندرِس العبارةَ المنتهية التالية: «لا توجد دالة شاملة $f:\{0,\ldots,99\} \rightarrow \{0,1\}^{100}$». ولنا نعلم بالطبع أنّها صادقة، إذ إنّ المجموعة $\{0,1\}^{100}$ أكبر من المجموعة $[100]$، لكنّنا لنرَ برهانًا مباشرًا. فلكلّ $f:\{0,\ldots,99\} \rightarrow \{0,1\}^{100}$ يمكننا تعريفُ السلسلة $\overline{d} \in \{0,1\}^{100}$ على النحو التالي: $\overline{d} = (1-f(0)_0, 1-f(1)_1 , \ldots, 1-f(99)_{99})$. وإن كانت $f$ شاملة، لَوُجدَ عددٌ $n\in [100]$ بحيث $f(n) =\overline{d}$، لكنّنا ندّعي أنّ مثل هذا $n$ غير موجود. بالفعل، إن وُجد مثل هذا $n$ لاتّسقَ الإحداثي رقم $n$ في $\overline{d}$ مع $f(n)_n$، بينما هو بالتعريف يساوي $1-f(n)_n$. وانظر أيضًا [«برهانًا بالشيفرة»](https://trinket.io/python/4cff7e58f4) لهذه العبارة.
@@ -696,7 +696,7 @@ $$
 
 
 
-![/images/introtcs/lec_02_representation-8.webp](/images/introtcs/original-repres_list.webp){#prefixfreerepconcat .margin  }
+![تمثيل زوج مرتّب من k كائنات بضمّ تمثيلاتها بعضها إلى بعض، اعتمادًا على كون التمثيل خاليًا من البادئات](/images/introtcs/original-repres_list.webp){#prefixfreerepconcat .margin  }
 
 > ### {.proofidea #proofidea-prefixfreethm data-ref="prefixfreethm"}
 الفكرةُ وراء البرهان بسيطة.
@@ -886,7 +886,7 @@ StL(LtS([234,12,5]))
 وهناك أنواعٌ متعدّدة من التمثيلات الخالية من البادئات لنقاط الترميز، ومن أشهرها [_UTF-8_](https://en.wikipedia.org/wiki/UTF-8) الذي يرمّز كلَّ نقطة ترميزٍ في سلسلةٍ طولها بين $8$ و$32$.
 <!-- (For example, the UTF-8 encoding for the "confused face" emoji 😕 is `11110000100111111001100010010101`) -->
 
-![/images/introtcs/lec_02_representation-9.webp](/images/introtcs/original-braille.webp){#braillefig .class .margin }
+![كلمة Binary مكتوبة بحروف برايل الإنجليزية الموحّدة غير المختصرة، بسبعة رموز أوّلها رمز يدلّ على أنّ الحرف الأول كبير](/images/introtcs/original-braille.webp){#braillefig .class .margin }
 
 
 ::: {.example title="تمثيل برايل" #braille}
@@ -943,7 +943,7 @@ double   132.0: 00000000 00000000 00000000 00000000 00000000 10000000 01100000 0
 وثمة تمثيلٌ آخر للرسوم البيانية، هو تمثيلُ _قائمة التجاور_ (_adjacency list_). أي إنّنا نُطابق مجموعةَ رؤوس $V$ للرسم البياني مع المجموعة $[n]$ حيث $n=|V|$، ونمثّل الرسمَ البياني $G=(V,E)$ كقائمةٍ من $n$ قائمة، تكون القائمةُ رقم $i$ تتألّف من الجيران الخارجيين للرأس $i$.
 ويكون الفرقُ بين هذين التمثيلين جوهريًّا في بعض التطبيقات، وإن كان لا يُذكر عادةً بالنسبة إلينا.
 
-![/images/introtcs/lec_02_representation-10.webp](/images/introtcs/original-representing_graphs.webp){#representinggraphsfig .margin  }
+![الرسم نفسه ممثَّلًا مرتين: بمصفوفة تجاور وبقائمة تجاور](/images/introtcs/original-representing_graphs.webp){#representinggraphsfig .margin  }
 
 
 ### Representing lists and nested lists (تمثيل القوائم والقوائم المتداخلة)
@@ -1008,7 +1008,7 @@ _إنّ $A$ خوارزميةٌ تحسب الدالةَ $F:\{0,1\}^* \rightarrow 
 وبالنسبة إلى أيّ دالة $F:\{0,1\}^* \rightarrow \{0,1\}$ و$x\in \{0,1\}^*$ فإنّ مهمةَ حساب $F(x)$ تقابل مهمةَ تحديد ما إذا كان $x\in L$ من عدمه، حيث $L = \{ x : F(x)=1 \}$ هي _اللغةُ_ (_language_) المقابلةُ للدالة $F$. (ويُعزى مصطلحُ «اللغة» إلى الروابط التاريخية بين نظرية الحوسبة واللغويات الصورية كما طوّرها نوام تشومسكي.)
 ولذلك تشير كثيرٌ من الكتب إلى مثل هذه المهمة الحاسوبية بأنّها _قرارُ لغةٍ ما_.
 
-![/images/introtcs/lec_02_representation-11.webp](/images/introtcs/original-booleanfunc.webp){#booleanlangfig .margin  }
+![مخطّط يبيّن أنّ مجموعة سلاسل ودالة بولية بناتج بت واحد وجهان للشيء نفسه: قرار الانتماء إلى اللغة هو حساب الدالة](/images/introtcs/original-booleanfunc.webp){#booleanlangfig .margin  }
 
 
 
@@ -1065,7 +1065,7 @@ print(mult2(12,7))
 وعليه، وإن كان هذان _برنامجان_ مختلفان، فإنّهما يحسبان الدالةَ الرياضيةَ نفسها.
 وهذا التمييزُ بين _برنامجٍ_ أو _خوارزميةٍ_ $A$ وبين الدالةِ $F$ التي _تحسبها_ $A$ سيكون حاسمًا بالنسبة إلينا إلى حدٍّ كبير في هذه المادة (انظر أيضًا [functionornotfig](#functionornotfig){.ref}).
 
-![/images/introtcs/lec_02_representation-12.webp](/images/introtcs/original-functionornot.webp){#functionornotfig .margin  }
+![مخطّط يفرّق بين الدالة بوصفها تقابلًا بين مدخلات ومخرجات، والبرنامج بوصفه تعليمات تحسب تلك الدالة](/images/introtcs/original-functionornot.webp){#functionornotfig .margin  }
 
 ::: { .bigidea #functionprogramidea }
 الدالةُ ليست هي البرنامج. فالبرنامج _يحسب_ الدالة.
