@@ -1012,6 +1012,13 @@ html[dir='ltr'] .press-header__rule {
   line-height: 1.25;
 }
 
+/* A Latin term in Arabic prose keeps its parentheses attached: the line breaks
+   before "(hexadecimal digit)" or after it, never inside it. */
+.latin-unit {
+  white-space: nowrap;
+  unicode-bidi: isolate;
+}
+
 /* A bilingual heading is one left-to-right paragraph: English first, with the
    Arabic gloss isolated after it, so its lines wrap in reading order instead of
    the browser ordering the gloss between the wrapped lines. The page itself runs
