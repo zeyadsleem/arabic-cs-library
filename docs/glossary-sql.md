@@ -13,7 +13,7 @@ The renderings below are standard database Arabic, checked against the Arabic th
 | query | استعلام | استفسار and سؤال are questions, طلب is a request; neither is the SQL object. |
 | row | صف | سطر is a typographic line; سجل is a record. |
 | column | عمود | حقل is a field, and in `database-foundations` it also names a form field. |
-| null | لا شيء in prose, `NULL` as code | The keyword stays `NULL` in code and in inline code, never translated. In running prose that describes an absent value, لا شيء. |
+| null | `NULL` in code, قيمة غير معروفة in prose | The keyword stays `NULL` in code and in inline code, never translated. In prose the value is unknown or absent, so the pair is written once at first mention as **NULL (قيمة غير معروفة)** and the keyword stays Latin after that. لا شيء was this row's word until it was retired: it says NULL means nothing, and a reader who takes it literally treats an empty column and a NULL one as the same thing. |
 | constraint | قيد | محدد in `use-the-index-luke` means "specific" (بترتيب محدد), not a constraint. |
 | primary key | مفتاح أساسي | مفتاح رئيسي appears once in `use-the-index-luke`; retired. |
 | foreign key | مفتاح أجنبي | |
@@ -30,7 +30,7 @@ The renderings below are standard database Arabic, checked against the Arabic th
 | expression | تعبير | |
 | predicate | مسند | Matches the `aosabook` glossary; `use-the-index-luke` already writes مُسند وصول for access predicate. |
 | data type | نوع البيانات | Matches the `mooc` and `mit-6100l` glossaries. |
-| string | سلسلة نصية | The headword for the type. A page that already qualifies the word keeps its qualifier: سلسلة من محرفين (`database-foundations`), سلاسل محارف (`pgexercises`). نص is text as in the text of a problem, not a string. |
+| string | سلسلة نصية | The headword for the type, and it stays the headword even where a course writes the bare word in running prose. `database-foundations` glosses it once as **string (سلسلة نصية)** at its first mention and then says سلسلة (سلسلة من محرفين); `pgexercises` qualifies it as سلاسل محارف. نص is text as in the text of a problem, not a string. |
 
 ## Terms added here because the courses split on them
 
