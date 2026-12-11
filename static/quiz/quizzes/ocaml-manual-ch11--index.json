@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch11/index",
+  "title": "11 The OCaml language (لغة OCaml)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch11/index//source-encoding",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي ترميز يجب أن تكون ملفات مصدر OCaml؟",
+      "options": [
+        "نصًّا يونيكوديًّا صحيحًا بترميز UTF-8",
+        "نصًّا بترميز ASCII صرفًا",
+        "نصًّا بترميز UTF-16 دائمًا",
+        "أي ترميز يختاره المبرمج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ترميز محدَّد: «يُفترض أن تكون ملفات مصدر OCaml نصًّا يونيكوديًا صحيحًا بترميز UTF-8»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch11/index//comment-syntax",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُكتب التعليقات في OCaml؟",
+      "options": [
+        "بين /* و*/ كما في لغة C",
+        "بين (* و*) دون فراغات فاصلة",
+        "بعلامة # في بداية السطر",
+        "بين -- و-- كما في SQL"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أقواس التعليق: «تُفتتح التعليقات بالحرفين (* دون فراغات فاصلة، وتُغلق بالحرفين *) دون فراغات فاصلة»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch11/index//square-brackets",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلامَ تدلّ الأقواس المربعة في ترميز الصياغة؟",
+      "options": [
+        "إلى تكرار صفر مرة أو أكثر",
+        "إلى تجميع المكوّنات",
+        "إلى مكوّنات اختيارية",
+        "إلى رموز طرفية في اللغة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "اختيارية: «وتدلّ الأقواس المربعة […] على مكوّنات اختيارية»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch11/index//nested-comments",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تُعالَج التعليقات المتشابكة؟",
+      "options": [
+        "لا، فيُغلق التعليق عند أول *)",
+        "لا، فالتشابك خطأ صياغة",
+        "نعم، لكن داخل السلاسل النصية فقط",
+        "نعم، تُعالَج على نحو صحيح"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تشابك مدعوم: «وتُعالَج التعليقات المتشابكة على نحو صحيح»"
+    }
+  ]
+}
