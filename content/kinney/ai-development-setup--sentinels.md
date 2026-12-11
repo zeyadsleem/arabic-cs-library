@@ -49,7 +49,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/sentinels"
 
 ## How completion sentinels work (كيف تعمل علامات الإتمام الحارسة) {#how-completion-sentinels-work}
 
-كل **harness (بيئة)** توصّل هذا على نحو مختلف قليلًا:
+كل **harness (المنصة)** توصّل هذا على نحو مختلف قليلًا:
 
 - **A bash loop (حلقة bash)**: عملية جديدة في كل دورة. شغّل الوكيل، وابحث في مخرجاته عن مطابقة جزئية للرمز، واخرج بقيمة غير صفرية عند بلوغ سقف التكرار. (وهذه هي [حلقة Ralph](https://stevekinney.com/courses/ai-development-setup/the-ralph-loop).)
 - **The `ralph-wiggum` plugin (إضافة `ralph-wiggum`)**: [إضافة حلقة Ralph من Anthropic](https://github.com/anthropics/claude-code/blob/main/plugins/ralph-wiggum/README.md). تبدأها بـ `/ralph-loop "<prompt>" --max-iterations <n> --completion-promise "<text>"`. ويعيد خُطّاف `Stop` الوسيط `{"decision":"block","reason":<the same prompt>}` حتى يطابق الوعد أو يُبلغ السقف.

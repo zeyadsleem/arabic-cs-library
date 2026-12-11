@@ -76,7 +76,7 @@ Jev رخيص بما يكفي ليكون الإغراء هو وصله في كل �
 - يقرأ الأسئلة حرفيًا ويعاني مع الإحالات غير المباشرة والنفي المزدوج.
 - ضعيف في الأرقام والتواريخ والقيم مثل الألوان السداسية (hex) أو RGB.
 - تنخفض الدقة عندما تُحشى الحالة بتفاصيل غير ذات صلة.
-- لا يعامل المحتوى العدائي كعدو، لذا قد توجّهه التعليمات المحقونة. (وهذا هو [**prompt injection (حقن الطلبات)**](https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder#blast-radius)، وهو ينطبق على Jev أيضًا.)
+- لا يعامل المحتوى العدائي كعدو، لذا قد توجّهه التعليمات المحقونة. (وهذا هو [**prompt injection (حقن الموجّه)**](https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder#blast-radius)، وهو ينطبق على Jev أيضًا.)
 - يميل أحيانًا إلى الخيار الأول في القائمة، ولهذا تخلط ترتيب الخيارات.
 
 ## Advanced techniques (تقنيات متقدمة) {#advanced-techniques}

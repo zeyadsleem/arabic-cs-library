@@ -74,7 +74,7 @@ type DivProps = PropsOf<'div'>;  // React.HTMLAttributes<HTMLDivElement>
 type CustomProps = PropsOf<typeof Button>;  // Button's props
 ```
 
-## Mapped types (الأنواع المنسوخة (Mapped Types): تحويل أنواع الكائنات)
+## Mapped types (الأنواع المُحوَّلة (Mapped Types): تحويل أنواع الكائنات)
 
 الأنواع المنسوخة تتيح لك إنشاء أنواع جديدة بتحويل خصائص أنواع موجودة:
 
@@ -631,7 +631,7 @@ type Test2 = Assert<IsString<number> extends false ? true : false>; // ✅
 الأنواع الشرطية والمنسوخة هي أدوات Power في TypeScript:
 
 1. **الأنواع الشرطية (Conditional Types)** - منطق if-then-else على مستوى الأنواع
-2. **الأنواع المنسوخة (Mapped Types)** - تحويل أنواع الكائنات بشكل منهجي
+2. **الأنواع المُحوَّلة (Mapped Types)** - تحويل أنواع الكائنات بشكل منهجي
 3. **الكلمة المفتاحية `infer`** - استخراج الأنواع من structures معقدة
 4. **إعادة تسمية المفاتيح (Key Remapping)** - إنشاء أسماء خصائص جديدة باستخدام template literals
 5. **الأنواع التكرارية (Recursive Types)** - معالجة structures متداخلة deeply
