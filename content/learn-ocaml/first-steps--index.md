@@ -7,7 +7,7 @@ lang: ar
 
 أفضل طريقة لتعلّم لغة برمجة هي البرمجة نفسها. لذلك نعرض أدناه أربعة عشر برنامجًا (صغيرًا) للبدء مع أوسمل (OCaml). والهدف هو تقديم البُنى والأفكار الأساسية للغة.
 
-### 2.1 Leap Years (السنوات الكبيسة)
+### 2.1 Leap Years (السنوات الكبيسة) {#leap-years}
 
 >
 
@@ -245,7 +245,7 @@ lang: ar
 
 أبسط دوال الإدخال/الإخراج هي تلك التي تطبع قيمًا من الأنواع الأساسية، مثل `print_string`، التي استُخدمت أعلاه لطباعة `Hello world`. ومن هذه الدوال أيضًا `print_char` و`print_int` و`print_float`؛ و`print_newline` لطباعة إرجاع عربة؛ و`print_endline` لطباعة سلسلة نصية يتبعها إرجاع عربة. وتكتب دوال الطباعة الست هذه إلى الخرج القياسي. أما الكتابة إلى الخطأ القياسي، فثمّ ست دوال أخرى: `prerr_char` و`prerr_string` وغيرها. وبالمثل، توجد دوال تقرأ من الدخل القياسي، وهي `read_int` و`read_float` و`read_line`. وهناك أيضًا صيغة من الدالة `printf` للكتابة إلى الخطأ القياسي، هي `Printf.eprintf`. وستجد مزيدًا من التفاصيل بشأن الإدخال/الإخراج في القسم [*2.7*](#copying-a-file) *نسخ ملف*.
 
-### 2.2 The Monte-Carlo Method (طريقة مونت كارلو)
+### 2.2 The Monte-Carlo Method (طريقة مونت كارلو) {#the-montecarlo-method}
 
 >
 
@@ -549,7 +549,7 @@ lang: ar
 
 لا يغيّر هذا سلوك حلقة `for` بأي شكل.
 
-### 2.3 Drawing a Cardioid (رسم قلب)
+### 2.3 Drawing a Cardioid (رسم قلب) {#drawing-a-cardioid}
 
 >
 
@@ -696,7 +696,7 @@ $$\begin{cases} x(\theta ) = a(1 - sin(\theta )) cos(\theta ) y(\theta ) = a(1 -
 
 هذه القائمة ليست شاملة.
 
-### 2.4 The Mandelbrot Set (مجموعة ماندلبروت)
+### 2.4 The Mandelbrot Set (مجموعة ماندلبروت) {#the-mandelbrot-set}
 
 >
 
@@ -893,7 +893,7 @@ $$\begin{cases} x(\theta ) = a(1 - sin(\theta )) cos(\theta ) y(\theta ) = a(1 -
 
 النوع الذي يستنتجه أوسمل لهذه الدالة هو `int->int->int`. وإضافة أقواس تُنتج النوع `int->(int->int)` (المعاملة `->` *ترابطية يمنى* (right-associative))، الذي يُقرأ على النحو التالي: «دالة تأخذ قيمة من النوع `int` وتُعيد دالة من النوع `int` إلى `int`». ولذلك تُرى الدالة `plus` على أنها دالة *بوسيط واحد* تُعيد دالة تنتظر *الوسيط الثاني*. وهكذا، بالمعنى الدقيق، لا تملك أوسمل دوالًا تأخذ عدة وسائط. فما توجد إلا دوال *عالية الرتبة* (higher-order) بوسيط واحد، أي دوال تأخذ *وسيطًا واحدًا* وتُعيد دالة أخرى. وسنتناول مثل هذه الدوال لاحقًا (القسم [*2.6*](#drawing-a-curve) *رسم منحنى*).
 
-### 2.5 Sieve of Eratosthenes (غربال إراتوستينس)
+### 2.5 Sieve of Eratosthenes (غربال إراتوستينس) {#sieve-of-eratosthenes}
 
 >
 
@@ -1072,7 +1072,7 @@ $$( ) 1 0 M = ( 2 3 )$$
 
 بطبيعة الحال، هذا ليس ما نريده، لأن لدينا أربعة عناصر فقط بدلًا من اثني عشر. ولبناء مصفوفة من المصفوفات بشكل صحيح، يمكنك استخدام الدالة `Array.make_matrix` من المكتبة القياسية، بكتابة `Array.make_matrix34v`، الذي يؤدي إلى بناء المصفوفة المطلوبة، أي:
 
-### 2.6 Drawing a Curve (رسم منحنى)
+### 2.6 Drawing a Curve (رسم منحنى) {#drawing-a-curve}
 
 >
 
@@ -1545,7 +1545,7 @@ $$( ) 1 0 M = ( 2 3 )$$
   val f : int -> int = <fun>
 ```
 
-### 2.7 Copying a File (نسخ ملف)
+### 2.7 Copying a File (نسخ ملف) {#copying-a-file}
 
 >
 
@@ -1840,7 +1840,7 @@ $$( ) 1 0 M = ( 2 3 )$$
 `assert` `e`، يقيّم تعبيرًا `e` من النوع `bool` ويُطلق الاستثناء
 `Assert_failure` إذا كان `e` هو `false`.
 
-### 2.8 Reversing the Order of Lines in a Text (عكس ترتيب الأسطر في نص)
+### 2.8 Reversing the Order of Lines in a Text (عكس ترتيب الأسطر في نص) {#reversing-the-order-of-lines-in-a-text}
 
 >
 
@@ -2160,7 +2160,7 @@ $$( ) 1 0 M = ( 2 3 )$$
   let length = length_term 0
 ```
 
-### 2.9 Converting Integers from an Arbitrary Base (تحويل الأعداد الصحيحة من أساس تعسّفي)
+### 2.9 Converting Integers from an Arbitrary Base (تحويل الأعداد الصحيحة من أساس تعسّفي) {#converting-integers-from-an-arbitrary-base}
 
 >
 
@@ -2419,7 +2419,7 @@ $$List.fold_right f l acc = f d0 (...(f dn-2 (f dn-1 acc) ...))$$
 
 غير أنه في هذه الحالة، فإن كتابة دالة عودية تنتهي عند مواجهتها 0 أبسط وأكثر أناقة.
 
-### 2.10 Breakout without Bricks (بريك أوت دون الطوب)
+### 2.10 Breakout without Bricks (بريك أوت دون الطوب) {#breakout-without-bricks}
 
 >
 
@@ -2703,7 +2703,7 @@ let get_paddle_pos () =
 
 ينفذ المترجم بعد ذلك العمليات نفسها كما لو كتبنا الواجهة `I` في ملف `m.mli` والوحدة النمطية `M` في ملف `m.ml`. وعلى وجه الخصوص، نصل إلى الثابت `a` بتدوين `M.a`، بينما لا يمكن الوصول إلى الثابت `b` خارج الوحدة النمطية `M`.
 
-### 2.11 Logo Turtle (السلحفاة لوجو)
+### 2.11 Logo Turtle (السلحفاة لوجو) {#logo-turtle}
 
 >
 
@@ -2891,7 +2891,7 @@ let get_paddle_pos () =
 
 تتيح لنا المُبَرْمِجات بناء بنى بيانات مبارَمة ببنى بيانات أخرى. فالمكتبة القياسية لأوسمل تحوي أربعة أمثلة على بنى بيانات مُعرَّفة على هيئة مُبَرْمِجات: `Hashtbl.Make` و`Set.Make` و`Map.Make` و`Weak.Make`. كما يحوي الجزء الثاني من هذا الكتاب أمثلة عديدة من هذا القبيل. ويمكن للمُبَرْمِجات أن تساعدنا أيضًا على كتابة خوارزميات مبارَمة ببنى بيانات أو حتى بخوارزميات أخرى (انظر الأمثلة المتنوعة في الجزء الثالث). وبصفة عامة، تُعدّ المُبَرْمِجات طريقة أنيقة لإعادة استخدام الشيفرة، عبر كتابتها بأكبر قدر ممكن من العمومية. ورغم الاختلافات العديدة بينهما، فإنها تُقارَن بـ*قوالب* C++ (templates).
 
-### 2.12 Playing a Musical Score (عزف مقطوعة موسيقية)
+### 2.12 Playing a Musical Score (عزف مقطوعة موسيقية) {#playing-a-musical-score}
 
 >
 
@@ -3198,7 +3198,7 @@ $$Note Frequency (Hz) - - - - - - - - - - for - octave 0 - - - - do 33 re 37 mi 
   - : int option = None
 ```
 
-### 2.13 Quadtrees (الأشجار الرباعية)
+### 2.13 Quadtrees (الأشجار الرباعية) {#quadtrees}
 
 >
 
@@ -3439,7 +3439,7 @@ let rec checker_board = function
 أردنا ذلك. ومثال على ذلك موجود في القسم
 [*5.4*](https://usr.lmf.cnrs.fr/lpo/mainch5.html#prefix-trees) *Prefix Trees*.
 
-### 2.14 Solving the N-Queens Problem (حلّ مسألة الملكات N)
+### 2.14 Solving the N-Queens Problem (حلّ مسألة الملكات N) {#solving-the-nqueens-problem}
 
 >
 
@@ -3879,7 +3879,7 @@ let () =
 
 **الشكل 2.15: أصناف مختلفة من بنى البيانات.**
 
-### 2.15 Exercises (تمارين)
+### 2.15 Exercises (تمارين) {#exercises}
 
 #### Drawing a Cardioid (رسم قلب)
 

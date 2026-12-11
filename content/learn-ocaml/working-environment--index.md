@@ -15,7 +15,7 @@ OCaml، ستتمكن من الوصول إلى الأدوات التالية: م�
 `ocamlc` و `ocamlopt`؛ ومدير حزم (package manager)، `opam`. سنقدّم باختصار
 هذه الأدوات الأربعة أدناه.
 
-### 1.1 The Compiler and the Interpreter (المصرِّف والمفسّر)
+### 1.1 The Compiler and the Interpreter (المصرِّف والمفسّر) {#the-compiler-and-the-interpreter}
 
 يتضمن نظام OCaml مصرِّفين: `ocamlc` و `ocamlopt`. يُنشئ الأول
 كودًا قابلاً للنقل (portable)، مستقلاً عن بنية الأجهزة؛ ويُنشئ الثاني
@@ -24,7 +24,7 @@ OCaml، ستتمكن من الوصول إلى الأدوات التالية: م�
 وهي البرنامج `ocaml`. هذا مفسّر (interpreter) أو *toplevel* (البيئة التفاعلية) ينفّذ
 حلقة قراءة-تقييم-طباعة (REPL).
 
-### 1.2 A First OCaml Program (برنامج OCaml أول)
+### 1.2 A First OCaml Program (برنامج OCaml أول) {#a-first-ocaml-program}
 
 نوضّح استخدام هذه الأدوات على مثال برنامج بسيط يعرض رسالة
 `Hello world!` على الشاشة. يمكن كتابته على النحو التالي:
@@ -112,7 +112,7 @@ OCaml، ستتمكن من الوصول إلى الأدوات التالية: م�
 
 طريقة أبسط هي الضغط على المفتاحين `ctrl` و `D` في آن واحد.
 
-### 1.3 Programming Environments (بيئات البرمجة)
+### 1.3 Programming Environments (بيئات البرمجة) {#programming-environments}
 
 كما هو الحال مع العديد من لغات البرمجة الأخرى، يمكنك العمل مع OCaml باستخدام محرر النصوص المفضّل لديك (Emacs، Visual Studio Code، etc.). يمكن تهيئة محرر النصوص لاستخدام تلوين نحو (syntax coloring) خاص بـ OCaml، وإبراز الأخطاء (error highlighting)، وما إلى ذلك.
 
@@ -136,7 +136,7 @@ OCaml، ستتمكن من الوصول إلى الأدوات التالية: م�
 
 الذي يوفر بيئات عبر الإنترنت لعدد من اللغات، ومن بينها OCaml.
 
-### 1.4 Installing OCaml Libraries (تثبيت مكتبات OCaml)
+### 1.4 Installing OCaml Libraries (تثبيت مكتبات OCaml) {#installing-ocaml-libraries}
 
 طوّرت مجتمع مستخدمي OCaml عددًا من مكتبات OCaml. أسهل طريقة لتثبيتها هي استخدام مدير الحزم `opam`. في الفصل التالي، سنستخدم مكتبة رسوميات (graphics)، يمكن تثبيتها على النحو التالي:
 
