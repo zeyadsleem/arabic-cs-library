@@ -1,0 +1,71 @@
+{
+  "id": "frontend-architecture/wrapping-up/index",
+  "title": "موارد للتعمّق",
+  "version": 1,
+  "questions": [
+    {
+      "id": "favourite",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع الموارد المفضّل عند المدرّب؟",
+      "options": [
+        "الكتب",
+        "الكورسات المدفوعة",
+        "المقالات القصيرة",
+        "محادثات المؤتمرات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا لدينا الكتب، وهي نوع الموارد المفضّل عندي»"
+    },
+    {
+      "id": "two-books",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقول عن كتابَي ريتشاردز وفورد؟",
+      "options": [
+        "يجب قراءتهما بالترتيب نفسه",
+        "أحدهما للواجهة الأمامية والآخر للخلفية",
+        "يكفي واحد منهما فمحتواهما متشابه",
+        "لا يوصي بهما للمبتدئين"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وهذان الكتابان يكفي أن تختار واحدًا منهما فقط لأن محتواهما متشابه جدًا»"
+    },
+    {
+      "id": "difference",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين الكتابين بحسب الفيديو؟",
+      "options": [
+        "لغة البرمجة التي يعتمدانها في الأمثلة",
+        "منهج التعليم الذي يستخدمه كل منهما",
+        "سنة النشر وعدد الصفحات",
+        "المجال الذي يغطّيه كل كتاب"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«والفرق في منهج التعليم الذي يستخدمه كل منهما»"
+    },
+    {
+      "id": "free",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي مورد ذكره مجانياً؟",
+      "options": [
+        "كورس على Frontend Masters",
+        "كورس على LinkedIn Learning",
+        "كتاب إلكتروني على موقعه",
+        "تخصص على Coursera"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تخصص Software Design and Architecture على Coursera (مجانًا)»"
+    }
+  ]
+}

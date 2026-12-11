@@ -2573,6 +2573,18 @@
     "/book/go-tasker/part1/observability-and-email/": "quizzes/go-tasker-part1--observability-and-email.json",
     "/book/go-tasker/part1/api-testing-and-docs/": "quizzes/go-tasker-part1--api-testing-and-docs.json",
     "/book/go-tasker/part2/index/": "quizzes/go-tasker-part2--index.json",
-    "/book/go-tasker/part2/repository-pattern/": "quizzes/go-tasker-part2--repository-pattern.json"
+    "/book/go-tasker/part2/repository-pattern/": "quizzes/go-tasker-part2--repository-pattern.json",
+    "/book/frontend-architecture/implementing/component-hierarchy-and-breakdown/": "quizzes/frontend-architecture-implementing--component-hierarchy-and-breakdown.json",
+    "/book/frontend-architecture/implementing/exercise-5-component-breakdown/": "quizzes/frontend-architecture-implementing--exercise-5-component-breakdown.json",
+    "/book/frontend-architecture/implementing/exercise-5-solution/": "quizzes/frontend-architecture-implementing--exercise-5-solution.json",
+    "/book/frontend-architecture/implementing/exercise-6-entities/": "quizzes/frontend-architecture-implementing--exercise-6-entities.json",
+    "/book/frontend-architecture/implementing/exercise-6-solution/": "quizzes/frontend-architecture-implementing--exercise-6-solution.json",
+    "/book/frontend-architecture/implementing/guardrails-and-constraints/": "quizzes/frontend-architecture-implementing--guardrails-and-constraints.json",
+    "/book/frontend-architecture/implementing/implementing-entities/": "quizzes/frontend-architecture-implementing--implementing-entities.json",
+    "/book/frontend-architecture/implementing/implementing-modules/": "quizzes/frontend-architecture-implementing--implementing-modules.json",
+    "/book/frontend-architecture/implementing/index/": "quizzes/frontend-architecture-implementing--index.json",
+    "/book/frontend-architecture/implementing/project-setup/": "quizzes/frontend-architecture-implementing--project-setup.json",
+    "/book/frontend-architecture/wrapping-up/goodbye/": "quizzes/frontend-architecture-wrapping-up--goodbye.json",
+    "/book/frontend-architecture/wrapping-up/index/": "quizzes/frontend-architecture-wrapping-up--index.json"
   }
 }

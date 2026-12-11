@@ -50,6 +50,22 @@
         "1"
       ],
       "explanation": "«وسنستخدمه أساسًا كمثال، كشيء يساعدنا على توضيح وتصوّر كيف تنطبق كل هذه المفاهيم والتقنيات والأدوات التي سنتحدث عنها في الممارسة»"
+    },
+    {
+      "id": "app-name",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما اسم التطبيق الافتراضي في الكورس؟",
+      "options": [
+        "FullSnack",
+        "FullStack Delivery",
+        "SnackHub",
+        "QuickBite"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فتراضيًا اسمه FullSnack، وهو تطبيق ويب لتوصيل الطعام»"
     }
   ]
 }
