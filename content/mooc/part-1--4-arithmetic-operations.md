@@ -43,7 +43,7 @@ print((2 + 3) * 3)
 ```
 
 
-## Operands, operators and data types (المُعاملات والعاملات وأنواع البيانات)
+## Operands, operators and data types (المُعاملات والعوامل وأنواع البيانات)
 
 تتكوّن العملية الحسابية عادةً من *مُعاملات* (operands) و*عوامل* (operators):
 
