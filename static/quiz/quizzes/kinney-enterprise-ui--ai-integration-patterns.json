@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أيّ معرّف نموذج يظهر في مثال الاستدعاء؟",
       "options": [
-        "`claude-opus-4`",
+        "`claude-opus-4-20250514`",
         "`claude-sonnet-4-5-20250929`",
-        "`gpt-4o`",
-        "`claude-haiku-3`"
+        "`gpt-4o-2024-11-20`",
+        "`claude-haiku-3-5-20241022`"
       ],
       "answer": [
         "1"

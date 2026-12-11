@@ -11,8 +11,8 @@
       "options": [
         "`client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`",
         "`client:always` فقط",
-        "`client:start` و`client:stop`",
-        "لا توجيهات"
+        "`client:start` و`client:stop` و`client:eager` و`client:lazy` و`client:defer` فقط",
+        "لا توجيهات عميل إطلاقًا"
       ],
       "answer": [
         "0"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "لماذا ينتظر `Carousel`؟",
       "options": [
-        "حتى ينتهي التحميل",
-        "حتى يُنقر",
-        "حتى تُغلق النافذة",
+        "حتى ينتهي تحميل الصفحة كاملة في المتصفح بالكامل",
+        "حتى ينقر المستخدم عليه",
+        "حتى تُغلق نافذة المتصفح",
         "حتى يصبح مرئيًا بدل إرسال JS لشيء لا يصل إليه المستخدم"
       ],
       "answer": [

@@ -10,9 +10,9 @@
       "prompt": "أيّ أوامر تفرض تثبيتًا مجمّدًا في CI؟",
       "options": [
         "`npm ci` و`pnpm install --frozen-lockfile` و`bun install --frozen-lockfile`",
-        "`npm install`",
-        "`pnpm add`",
-        "`bun run`"
+        "`npm install` و`pnpm add` و`bun add` معًا في كل خط تكامل مستمر في المستودع",
+        "تثبيت عادي بلا أي قفل مجمّد في خط CI",
+        "`bun run` فقط لا غير"
       ],
       "answer": [
         "0"

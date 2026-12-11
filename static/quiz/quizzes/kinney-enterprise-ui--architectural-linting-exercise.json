@@ -9,8 +9,8 @@
       "difficulty": 2,
       "prompt": "أيّ استيراد يحدث حاليًا دون أي منع؟",
       "options": [
-        "استيراد `@pulse/shared` من `apps/dashboard`",
-        "استيراد React من الحزمة",
+        "استيراد `@pulse/shared` من `apps/dashboard` مباشرةً في شيفرة تطبيق اللوحة",
+        "استيراد React من الحزمة مباشرة",
         "استيراد `packages/analytics` لمكوّن داخلي مباشرة من `@pulse/users/src/user-list`",
         "استيراد `@pulse/ui` من `@pulse/shared`"
       ],
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا ينبغي ألا تستورد الحزم في القاع أبدًا؟",
       "options": [
-        "حزمًا أدنى منها",
+        "حزمًا أدنى منها في سلّم الطبقات",
         "حزمًا أعلى منها مثل `apps/dashboard`",
-        "React",
-        "حزم مساحة العمل"
+        "React من خارج الحزمة",
+        "حزم مساحة العمل العامة"
       ],
       "answer": [
         "1"

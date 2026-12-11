@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أيّ ترويسة تخزين تحصل عليها الأصول المجزّأة المحتوى؟",
       "options": [
-        "`no-store`",
-        "`max-age=0`",
+        "`no-store, no-cache`",
+        "`max-age=0` مع `must-revalidate`",
         "`max-age=31536000, immutable`",
-        "`must-revalidate`"
+        "`must-revalidate` فقط"
       ],
       "answer": [
         "2"

@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "كيف تعطّل Husky في CI؟",
       "options": [
-        "بحذف مجلد `.husky`",
+        "بحذف مجلد `.husky` من المستودع",
         "بضبط `HUSKY=0` وتشغيل الأوامر الفعلية",
-        "بـ`--no-verify` فقط",
-        "بتعطيل lint-staged"
+        "بـ`--no-verify` فقط لا غير",
+        "بتعطيل lint-staged وحده"
       ],
       "answer": [
         "1"
