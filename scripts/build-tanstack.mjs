@@ -22,6 +22,38 @@ import {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const books = selectedBooks(process.argv.slice(2));
 
+/** Write `content/<book>/glossary.json` from the authored source, when there is one.
+ *
+ * `content/<book>/` is wiped on every run, so the term pairs cannot live there, and
+ * `scripts/build-content.mjs` reads `content/<course>/glossary.json` to build
+ * `src/lib/generated/glossaries.json`. The authored pairs live in
+ * `content-src/<book>-glossary.json`, in the same shape the other courses use.
+ * No source file means no glossary file, and nothing else changes: a book that
+ * has not merged its pairs yet still builds exactly as before.
+ */
+const writeGlossary = (bookId, outputDirectory) => {
+  const glossarySourcePath = path.join(root, 'content-src', `${bookId}-glossary.json`);
+  if (!fs.existsSync(glossarySourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      ...(term.note ? { note: term.note } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: bookId,
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`${bookId}: ${terms.length} glossary terms`);
+};
+
 const main = () => {
   let failures = 0;
 
@@ -70,6 +102,7 @@ const main = () => {
     }
 
     fs.writeFileSync(structurePath, `${JSON.stringify(structure, null, 2)}\n`);
+    writeGlossary(bookId, outputDirectory);
 
     console.log(`${bookId}: ${published}/${pages.length} lessons published`);
     for (const { key, problems } of invalid) {
