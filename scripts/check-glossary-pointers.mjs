@@ -58,6 +58,10 @@ function skeleton(word) {
   return String(word)
     .replace(DIACRITICS, '')
     .replace(/^(?:و|ف)?ال/, '')
+    // The sound plural and the broken plural both land on the same consonants
+    // once the ending goes: هجمات and هجوم are both هجم, لقطات and لقطة both
+    // لقط. Without this a real broken plural reads as an absent headword.
+    .replace(/(?:ات|ون|ين|ان)$/, '')
     .replace(/[اأإآٱوىيءة]/g, '');
 }
 
@@ -224,7 +228,8 @@ function checkCourse(course) {
     }
     if (page.folded.includes(headword)) continue;
     const inflection = pageInflection(page.raw, headword);
-    if (inflection && inflection.exact) findings.otherNumber.push({ row, raw, inflection: inflection.words });
+    if (inflection && inflection.exact)
+      findings.otherNumber.push({ row, raw, inflection: inflection.words, bySkeleton: !inflection.literal });
     else if (inflection)
       findings.suspicious.push({ row, raw, inflection: inflection.words, score: inflection.score, literal: inflection.literal });
     else findings.headwordMissing.push({ row, raw });
@@ -248,8 +253,10 @@ function printResult(result) {
   for (const row of findings.noFirstPage) console.log(`  no firstPage      ${row.en} = ${row.ar}`);
   for (const { row, raw } of findings.pageMissing) console.log(`  page missing      ${row.en} = ${row.ar} -> ${raw}`);
   for (const { row, raw } of findings.stubPage) console.log(`  stub page         ${row.en} = ${row.ar} -> ${raw}`);
-  for (const { row, raw, inflection } of findings.otherNumber)
-    console.log(`  other number      ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`);
+  for (const { row, raw, inflection, bySkeleton } of findings.otherNumber)
+    console.log(
+      `  other number ${bySkeleton ? '[skeleton]' : '[form]    '} ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`,
+    );
   for (const { row, raw, inflection, score, literal } of findings.suspicious)
     console.log(
       `  suspicious ${score.toFixed(2)} ${literal ? 'literal ' : 'nofull  '} ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`,
@@ -281,14 +288,15 @@ if (json) {
       acc.pageMissing += r.findings.pageMissing.length;
       acc.stubPage += r.findings.stubPage.length;
       acc.otherNumber += r.findings.otherNumber.length;
+      acc.bySkeleton += r.findings.otherNumber.filter((f) => f.bySkeleton).length;
       acc.suspicious += r.findings.suspicious.length;
       acc.headwordMissing += r.findings.headwordMissing.length;
       return acc;
     },
-    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, otherNumber: 0, suspicious: 0, headwordMissing: 0 },
+    { rows: 0, noFirstPage: 0, pageMissing: 0, stubPage: 0, otherNumber: 0, bySkeleton: 0, suspicious: 0, headwordMissing: 0 },
   );
   console.log(
-    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, other number ${totals.otherNumber}, suspicious ${totals.suspicious}, headword absent ${totals.headwordMissing}`,
+    `\nall: ${results.length} courses, ${totals.rows} rows — no firstPage ${totals.noFirstPage}, page missing ${totals.pageMissing}, stub page ${totals.stubPage}, other number ${totals.otherNumber} (${totals.bySkeleton} by skeleton), suspicious ${totals.suspicious}, headword absent ${totals.headwordMissing}`,
   );
 }
 
