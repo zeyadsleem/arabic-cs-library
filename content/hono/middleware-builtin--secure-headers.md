@@ -1,5 +1,5 @@
 ---
-title: "وسيط الرؤوس الآمنة"
+title: "Secure Headers Middleware (وسيط الرؤوس الآمنة)"
 book: hono
 chapter: middleware-builtin
 slug: secure-headers
@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { secureHeaders } from 'hono/secure-headers'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 يمكنك استخدام الإعدادات المثلى افتراضيًا.
 
@@ -54,7 +54,7 @@ app.use(
 )
 ```
 
-## الخيارات المدعومة
+## Supported Options (الخيارات المدعومة)
 
 يتوافق كل خيار مع أزواج المفتاح-القيمة (Key-Value) التالية للرؤوس (headers).
 
@@ -81,7 +81,7 @@ app.use(
 | xXssProtection                  | [X-XSS-Protection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection)                                                 | 0                                                                          | True       |
 | permissionPolicy                | [Permissions-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy)                                             | الاستخدام: [تعيين Permission-Policy](#setting-permission-policy)             | بدون إعداد |
 
-## تعارض البرمجيات الوسيطة
+## Middleware Conflict (تعارض البرمجيات الوسيطة)
 
 يرجى توخي الحذر بشأن ترتيب المواصفة عند التعامل مع وسائط تتعامل مع نفس الترويسة (header).
 

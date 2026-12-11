@@ -1,5 +1,5 @@
 ---
-title: "برمجية وسيطة للتخزين المؤقت"
+title: "Cache Middleware (برمجية وسيطة للتخزين المؤقت)"
 book: hono
 chapter: middleware-builtin
 slug: cache
@@ -23,7 +23,7 @@ import { Hono } from 'hono'
 import { cache } from 'hono/cache'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 
 ```ts [Cloudflare Workers]
@@ -57,7 +57,7 @@ app.get(
 
 لدعم ذلك، تُخزَّن الإدخالات المخزنة مؤقتًا (cached entries) تحت مفتاح داخلي بالصيغة `/.hono/cache?__hono_cache_key=...` بدلًا من عنوان URL للطلب نفسه. إذا قمت بمسح إدخالات ذاكرة التخزين المؤقت مباشرة عبر Cache API — على سبيل المثال، استدعاء `caches.delete()` مع عنوان URL الأصلي للطلب — ستحتاج إلى تحديث هذا المنطق. ينطبق هذا على جميع الأساليب، بما في ذلك GET.
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> cacheName: `string` | `(c: Context) => string` | `Promise<string>`
 

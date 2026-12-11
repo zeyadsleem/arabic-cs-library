@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/cache",
-  "title": "برمجية وسيطة للتخزين المؤقت",
+  "title": "Cache Middleware (برمجية وسيطة للتخزين المؤقت)",
   "version": 1,
   "questions": [
     {

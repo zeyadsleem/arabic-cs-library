@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/mount",
-  "title": "تركيب البرمجية الوسيطة",
+  "title": "Mount Middleware (تركيب البرمجية الوسيطة)",
   "version": 1,
   "questions": [
     {

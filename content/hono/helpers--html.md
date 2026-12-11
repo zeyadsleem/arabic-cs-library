@@ -54,7 +54,7 @@ app.get('/', (c) => {
 })
 ```
 
-### العمل كمكوّن وظيفي
+### Act as functional component (العمل كمكوّن وظيفي)
 
 منذ `html` يعيد HtmlEscapedString، ويمكنه العمل كمكوّن كامل الوظائف دون استخدام JSX.
 
@@ -68,7 +68,7 @@ const Footer = () => html`
 `
 ```
 
-### يستقبل الخصائص ويضمّن القيم
+### Receives props and embeds values (يستقبل الخصائص ويضمّن القيم)
 
 ```typescript
 interface SiteData {
@@ -123,7 +123,7 @@ app.get('/', (c) => {
 })
 ```
 
-## نصائح
+## Tips (نصائح)
 
 بفضل هذه المكتبات، يفسر Visual Studio Code و vim أيضًا القوالب الحرفية (template literals) كـ HTML، مما يسمح بتطبيق تلوين بناء الجملة (syntax highlighting) والتنسيق.
 

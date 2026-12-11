@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { methodNotAllowed } from 'hono/method-not-allowed'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -45,7 +45,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> app: `Hono`
 

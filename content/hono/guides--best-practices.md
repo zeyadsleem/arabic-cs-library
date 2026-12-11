@@ -1,5 +1,5 @@
 ---
-title: "أفضل الممارسات"
+title: "Best Practices (أفضل الممارسات)"
 book: hono
 chapter: guides
 slug: best-practices
@@ -71,7 +71,7 @@ const handlers = factory.createHandlers(logger(), middleware, (c) => {
 app.get('/api', ...handlers)
 ```
 
-## بناء تطبيق أكبر
+## Building a larger application (بناء تطبيق أكبر)
 
 استخدم `app.route()` لبناء تطبيق أكبر دون إنشاء "وحدات تحكم بأسلوب Ruby on Rails".
 
@@ -204,7 +204,7 @@ app.on('HEAD', '/api/users', (c) => {
 })
 ```
 
-### اعتبارات الأداء
+### Performance Considerations (اعتبارات الأداء)
 
 - **تجنب العمليات المكلفة في معالجات GET إذا كنت تتوقع العديد من طلبات HEAD**: استخدم وسيطًا لاكتشاف HEAD وتخطي توليد النص (body)
 - **تعمل ترويسات التخزين المؤقت بشكل مماثل**: تحترم استجابات HEAD نفس قواعد التخزين المؤقت مثل GET
@@ -226,7 +226,7 @@ it('handles HEAD requests correctly', async () => {
 })
 ```
 
-### ملاحظات
+### Notes (ملاحظات)
 
 - يضمن التحويل التلقائي إلى HEAD اتساق الترويسات بين استجابات GET و HEAD
 - هذا السلوك متسق عبر جميع بيئات تشغيل Hono (Cloudflare Workers و Deno و Bun و Node.js)

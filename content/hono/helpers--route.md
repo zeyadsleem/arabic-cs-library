@@ -22,9 +22,9 @@ import {
 } from 'hono/route'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
-### معلومات المسار الأساسية
+### Basic route information (معلومات المسار الأساسية)
 
 ```ts
 const app = new Hono()
@@ -40,7 +40,7 @@ app.get('/posts/:id', (c) => {
 })
 ```
 
-### العمل مع التطبيقات الفرعية
+### Working with sub-applications (العمل مع التطبيقات الفرعية)
 
 ```ts
 const app = new Hono()

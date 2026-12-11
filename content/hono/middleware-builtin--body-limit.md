@@ -20,7 +20,7 @@ import { Hono } from 'hono'
 import { bodyLimit } from 'hono/body-limit'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -43,7 +43,7 @@ app.post(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> maxSize: `number`
 

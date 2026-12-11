@@ -39,7 +39,7 @@ type Env = {
 const factory = createFactory<Env>()
 ```
 
-### الخيارات
+### Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> defaultAppOptions: `HonoOptions`
 

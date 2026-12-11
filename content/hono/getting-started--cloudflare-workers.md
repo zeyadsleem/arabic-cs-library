@@ -15,7 +15,7 @@ lang: ar
 
 لننشئ تطبيقك الأول لـ Cloudflare Workers باستخدام Hono.
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 يتوفر قالب بداية لـ Cloudflare Workers.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -67,7 +67,7 @@ bun i
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `src/index.ts` كما هو موضح أدناه.
 
@@ -80,7 +80,7 @@ app.get('/', (c) => c.text('Hello Cloudflare Workers!'))
 export default app
 ```
 
-## 3. تشغيل
+## 3. Run (3. تشغيل)
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:8787` في متصفح الويب الخاص بك.
 
@@ -102,7 +102,7 @@ bun run dev
 ```
 
 
-### تغيير رقم المنفذ
+### Change port number (تغيير رقم المنفذ)
 
 إذا كنت بحاجة إلى تغيير رقم المنفذ، يمكنك اتباع التعليمات هنا لتحديث `wrangler.toml` / `wrangler.json` / `wrangler.jsonc` files:
 [إعداد Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/#local-development-settings)
@@ -110,7 +110,7 @@ bun run dev
 أو، يمكنك اتباع التعليمات هنا لضبط خيارات CLI:
 [`Wrangler CLI`](https://developers.cloudflare.com/workers/wrangler/commands/#dev)
 
-## 4. النشر
+## 4. Deploy (4. النشر)
 
 إذا كان لديك حساب Cloudflare، يمكنك النشر على Cloudflare. في `package.json`, `$npm_execpath` يجب تغييره إلى مدير الحزم (package manager) الذي تختاره.
 
@@ -149,7 +149,7 @@ export default {
 }
 ```
 
-## تقديم الملفات الثابتة
+## Serve static files (تقديم الملفات الثابتة)
 
 إذا أردت تقديم ملفات ثابتة، يمكنك استخدام [ميزة الأصول الثابتة (Static Assets)](https://developers.cloudflare.com/workers/static-assets/) الخاصة بـ Cloudflare Workers. حدِّد دليل الملفات في `wrangler.jsonc`:
 
@@ -171,7 +171,7 @@ export default {
 └── wrangler.jsonc
 ```
 
-## الأنواع
+## Types (الأنواع)
 
 يجب عليك تثبيت `@cloudflare/workers-types` إذا كنت تريد الحصول على أنواع workers.
 
@@ -193,7 +193,7 @@ bun add --dev @cloudflare/workers-types
 ```
 
 
-## الاختبار
+## Testing (الاختبار)
 
 للاختبار، نوصي باستخدام `@cloudflare/vitest-pool-workers`.
 راجع [أمثلة](https://github.com/honojs/examples) لإعداده.
@@ -218,7 +218,7 @@ describe('Test the application', () => {
 })
 ```
 
-## الارتباطات
+## Bindings (الارتباطات)
 
 في Cloudflare Workers، يمكننا ربط قيم البيئة، أو مساحة أسماء KV namespace، أو حاوية R2 bucket، أو كائن Durable Object. يمكنك الوصول إليها في `c.env`. ستمتلك الأنواع (types) إذا مررت "_تعريف النوع_" للارتباطات (bindings) إلى `Hono` كأنواع عامة.
 
@@ -259,7 +259,7 @@ app.put('/upload/:key', async (c, next) => {
 })
 ```
 
-## استخدام المتغيرات في البرمجيات الوسيطة
+## Using Variables in Middleware (استخدام المتغيرات في البرمجيات الوسيطة)
 
 هذه هي الحالة الوحيدة لوضع Module Worker.
 إذا كنت تريد استخدام المتغيرات (Variables) أو المتغيرات السرية (Secret Variables) في الوسائط، على سبيل المثال، "username" أو "password" في وسيط المصادقة الأساسية (Basic Authentication Middleware)، فأنت بحاجة إلى الكتابة كما يلي.
@@ -326,7 +326,7 @@ jobs:
 
 كل شيء جاهز! الآن ادفع الشفرة واستمتع بها.
 
-## تحميل متغيرات البيئة أثناء التطوير المحلي
+## Load env when local development (تحميل متغيرات البيئة أثناء التطوير المحلي)
 
 لتكوين متغيرات البيئة (environment variables) للتطوير المحلي، أنشئ ملف `.dev.vars` ملف أو `.env` ملف في الدليل الجذر للمشروع.
 يجب تنسيق هذه الملفات باستخدام [dotenv](https://hexdocs.pm/dotenvy/dotenv-file-format.html) الصياغة. على سبيل المثال:

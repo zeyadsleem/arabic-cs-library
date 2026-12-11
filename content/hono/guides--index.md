@@ -10,7 +10,7 @@ lang: ar
 
 يبقي Hono v5 النواة صغيرة وينقل الباقي حولها. تسرد هذه الصفحة التغييرات الجذرية (breaking changes) منذ v4 وكيفية تحديث الكود.
 
-## جرّب الإصدار المرشح
+## Try the release candidate (جرّب الإصدار المرشح)
 
 ```sh
 npm install hono@next
@@ -22,7 +22,7 @@ npm install hono@next
 
 على Node.js، يُشترط الإصدار 22.12 أو أحدث. `require('hono')` لا يزال يعمل هناك، لأن Node.js 22.12 يمكنه `require()` وحدات `ES`.
 
-## محوّلات بيئة التشغيل حزم منفصلة
+## Runtime adapters are separate packages (محوّلات بيئة التشغيل حزم منفصلة)
 
 محوّلات بيئة التشغيل (runtime adapters) ضمن `hono/<runtime>` لم تعد مُضمّنة مع `hono`. ثبِّت الحزمة المقابلة واستورِد منها.
 
@@ -133,7 +133,7 @@ const body = await c.req.json<{ name: string }>()
 
 `c.json(undefined)` كان يُعيد جسمًا فارغًا. الآن يُطلق `TypeError`، مثل `Response.json()`. الأمر نفسه ينطبق على دالة أو رمز (symbol).
 
-## مطابقة أحرف البدل متطابقة في كل موجّه
+## Wildcard matching is the same in every router (مطابقة أحرف البدل متطابقة في كل موجّه)
 
 A `*` في نهاية المقطع يكون حرف بدل (wildcard) في كل موجّه (router)، وقد لا يطابق أي شيء. `*` في منتصف مقطع (segment)، مثل `/x*y`، ليس حرف بدل. المقطع الذي يكون فقط `*` يطابق مقطعًا واحدًا غير فارغ.
 
@@ -147,11 +147,11 @@ A `*` في نهاية المقطع يكون حرف بدل (wildcard) في كل �
 
 لم يطابق TrieRouter و PatternRouter `/x*/y` إلى `/xz/y` سابقًا. في RegExpRouter، `/x*/y` و `/x/*` لا يمكن تسجيلهما معًا ويُطلق `UnsupportedPathError`، لذلك يتراجع SmartRouter إلى TrieRouter.
 
-## إزالة الميزات المهملة
+## Removed deprecated features (إزالة الميزات المهملة)
 
 ### `app.mount()`
 
-استخدم [تركيب البرمجية الوسيطة](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
+استخدم [Mount Middleware (تركيب البرمجية الوسيطة)](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
 
 ```ts
 import { mount } from 'hono/mount'
@@ -205,7 +205,7 @@ toSSG(app, fs, { beforeRequestHook })
 toSSG(app, fs, { plugins: [{ beforeRequestHook }, defaultPlugin()] })
 ```
 
-### أخرى
+### Others (أخرى)
 
 - برمجيات Bearer Auth الوسيطة - `noAuthenticationHeaderMessage`, `invalidAuthenticationHeaderMessage`، و `invalidTokenMessage` أُزيلت. استخدم `noAuthenticationHeader.message`, `invalidAuthenticationHeader.message`، و `invalidToken.message` بدلاً من ذلك.
 - برمجية وسيطة لخدمة الملفات الثابتة - `pathResolve` أُزيل الخيار. لم يعد يُستخدم.

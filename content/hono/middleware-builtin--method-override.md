@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { methodOverride } from 'hono/method-override'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -31,7 +31,7 @@ app.delete('/posts', (c) => {
 })
 ```
 
-## على سبيل المثال
+## For example (على سبيل المثال)
 
 نظرًا لأن نماذج HTML لا يمكنها إرسال طريقة DELETE، يمكنك وضع القيمة `DELETE` في الخاصية المسماة `_method` وأرسله. والمعالج الخاص بـ `app.delete()` سيتم تنفيذها.
 
@@ -68,7 +68,7 @@ app.use(
 app.use('/posts', methodOverride({ app, query: '_method' }))
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> app: `Hono`
 

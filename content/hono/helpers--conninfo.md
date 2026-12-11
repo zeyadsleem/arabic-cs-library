@@ -56,7 +56,7 @@ import { getConnInfo } from '@hono/node-server/conninfo'
 ```
 
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -67,7 +67,7 @@ app.get('/', (c) => {
 })
 ```
 
-## تعريفات الأنواع
+## Type Definitions (تعريفات الأنواع)
 
 تعريفات أنواع القيم التي يمكنك الحصول عليها من `getConnInfo()` هي التالية:
 

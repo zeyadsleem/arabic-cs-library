@@ -12,7 +12,7 @@ lang: ar
 
 يستخدم هذا الدليل محوّلًا (adapter) من طرف ثالث [rwv/hono-alibaba-cloud-fc3-adapter](https://github.com/rwv/hono-alibaba-cloud-fc3-adapter) لتشغيل Hono على Alibaba Cloud Function Compute.
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 
 ```sh [npm]
@@ -52,7 +52,7 @@ touch src/index.ts
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `src/index.ts`.
 
@@ -114,7 +114,7 @@ resources:
 }
 ```
 
-## 4. النشر
+## 4. Deploy (4. النشر)
 
 أخيرًا، شغّل الأمر للنشر:
 

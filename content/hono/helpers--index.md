@@ -49,7 +49,7 @@ export type AcceptHeader =
   | 'Accept-Ranges'
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> header: `AcceptHeader`
 

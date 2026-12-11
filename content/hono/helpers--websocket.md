@@ -105,11 +105,11 @@ const client = hc<WebSocketApp>('http://localhost:8787')
 const socket = client.ws.$ws() // A WebSocket object for a client
 ```
 
-## أمثلة
+## Examples (أمثلة)
 
 اطّلع على الأمثلة التي تستخدم WebSocket Helper.
 
-### الخادم والعميل
+### Server and Client (الخادم والعميل)
 
 ```ts
 // server.ts

@@ -12,7 +12,7 @@
         },
         {
           "slug": "basic",
-          "title": "البدء",
+          "title": "Getting Started (البدء)",
           "order": 1
         },
         {
@@ -119,32 +119,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الفلسفة",
+          "title": "Philosophy (الفلسفة)",
           "order": 21
         },
         {
           "slug": "routers",
-          "title": "الموجِّهات",
+          "title": "Routers (الموجِّهات)",
           "order": 22
         },
         {
           "slug": "benchmarks",
-          "title": "معايير الأداء",
+          "title": "Benchmarks (معايير الأداء)",
           "order": 23
         },
         {
           "slug": "web-standard",
-          "title": "معايير الويب",
+          "title": "Web Standards (معايير الويب)",
           "order": 24
         },
         {
           "slug": "middleware",
-          "title": "الوسيط",
+          "title": "Middleware (الوسيط)",
           "order": 25
         },
         {
           "slug": "developer-experience",
-          "title": "تجربة المطور",
+          "title": "Developer Experience (تجربة المطور)",
           "order": 26
         },
         {
@@ -176,12 +176,12 @@
         },
         {
           "slug": "cache",
-          "title": "برمجية وسيطة للتخزين المؤقت",
+          "title": "Cache Middleware (برمجية وسيطة للتخزين المؤقت)",
           "order": 31
         },
         {
           "slug": "combine",
-          "title": "دمج البرمجيات الوسيطة",
+          "title": "Combine Middleware (دمج البرمجيات الوسيطة)",
           "order": 32
         },
         {
@@ -191,7 +191,7 @@
         },
         {
           "slug": "context-storage",
-          "title": "وسيط تخزين السياق",
+          "title": "Context Storage Middleware (وسيط تخزين السياق)",
           "order": 34
         },
         {
@@ -231,7 +231,7 @@
         },
         {
           "slug": "logger",
-          "title": "برمجية وسيطة للتسجيل",
+          "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
           "order": 42
         },
         {
@@ -251,7 +251,7 @@
         },
         {
           "slug": "mount",
-          "title": "تركيب البرمجية الوسيطة",
+          "title": "Mount Middleware (تركيب البرمجية الوسيطة)",
           "order": 46
         },
         {
@@ -266,12 +266,12 @@
         },
         {
           "slug": "secure-headers",
-          "title": "وسيط الرؤوس الآمنة",
+          "title": "Secure Headers Middleware (وسيط الرؤوس الآمنة)",
           "order": 49
         },
         {
           "slug": "timeout",
-          "title": "برمجية وسيطة للمهلة",
+          "title": "Timeout Middleware (برمجية وسيطة للمهلة)",
           "order": 50
         },
         {
@@ -281,7 +281,7 @@
         },
         {
           "slug": "trailing-slash",
-          "title": "وسيط الشرطة المائلة اللاحقة",
+          "title": "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)",
           "order": 52
         }
       ]
@@ -293,7 +293,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "برمجيات وسيطة من طرف ثالث",
+          "title": "Third-party Middleware (برمجيات وسيطة من طرف ثالث)",
           "order": 53
         }
       ]
@@ -330,7 +330,7 @@
         },
         {
           "slug": "dev",
-          "title": "مساعد التطوير",
+          "title": "Dev Helper (مساعد التطوير)",
           "order": 59
         },
         {
@@ -365,12 +365,12 @@
         },
         {
           "slug": "streaming",
-          "title": "مُساعد البث",
+          "title": "Streaming Helper (مُساعد البث)",
           "order": 66
         },
         {
           "slug": "testing",
-          "title": "مساعد الاختبار",
+          "title": "Testing Helper (مساعد الاختبار)",
           "order": 67
         },
         {
@@ -397,17 +397,17 @@
         },
         {
           "slug": "examples",
-          "title": "أمثلة",
+          "title": "Examples (أمثلة)",
           "order": 71
         },
         {
           "slug": "middleware",
-          "title": "الوسيط",
+          "title": "Middleware (الوسيط)",
           "order": 72
         },
         {
           "slug": "helpers",
-          "title": "المساعدات",
+          "title": "Helpers (المساعدات)",
           "order": 73
         },
         {
@@ -417,17 +417,17 @@
         },
         {
           "slug": "jsx-dom",
-          "title": "مكوّنات العميل",
+          "title": "Client Components (مكوّنات العميل)",
           "order": 75
         },
         {
           "slug": "testing",
-          "title": "الاختبار",
+          "title": "Testing (الاختبار)",
           "order": 76
         },
         {
           "slug": "validation",
-          "title": "التحقق",
+          "title": "Validation (التحقق)",
           "order": 77
         },
         {
@@ -437,17 +437,17 @@
         },
         {
           "slug": "best-practices",
-          "title": "أفضل الممارسات",
+          "title": "Best Practices (أفضل الممارسات)",
           "order": 79
         },
         {
           "slug": "others",
-          "title": "متفرقات",
+          "title": "Miscellaneous (متفرقات)",
           "order": 80
         },
         {
           "slug": "faq",
-          "title": "الأسئلة الشائعة",
+          "title": "Frequently Asked Questions (الأسئلة الشائعة)",
           "order": 81
         }
       ]
@@ -469,12 +469,12 @@
         },
         {
           "slug": "routing",
-          "title": "التوجيه",
+          "title": "Routing (التوجيه)",
           "order": 84
         },
         {
           "slug": "context",
-          "title": "السياق",
+          "title": "Context (السياق)",
           "order": 85
         },
         {
@@ -489,7 +489,7 @@
         },
         {
           "slug": "presets",
-          "title": "الإعدادات المسبقة",
+          "title": "Presets (الإعدادات المسبقة)",
           "order": 88
         }
       ]

@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/combine",
-  "title": "دمج البرمجيات الوسيطة",
+  "title": "Combine Middleware (دمج البرمجيات الوسيطة)",
   "version": 1,
   "questions": [
     {

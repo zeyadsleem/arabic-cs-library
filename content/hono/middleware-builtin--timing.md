@@ -28,7 +28,7 @@ import {
 import type { TimingVariables } from 'hono/timing'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```js
 // Specify the variable types to infer the `c.get('metric')`:
@@ -61,7 +61,7 @@ app.get('/', async (c) => {
 });
 ```
 
-### مُفعّلة شرطيًا
+### Conditionally enabled (مُفعّلة شرطيًا)
 
 ```ts
 const app = new Hono()
@@ -75,11 +75,11 @@ app.use(
 )
 ```
 
-## النتيجة
+## Result (النتيجة)
 
 ![](/images/hono/timing-example.png)
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> total: `boolean`
 

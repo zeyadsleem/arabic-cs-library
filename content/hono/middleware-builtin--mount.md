@@ -1,5 +1,5 @@
 ---
-title: "تركيب البرمجية الوسيطة"
+title: "Mount Middleware (تركيب البرمجية الوسيطة)"
 book: hono
 chapter: middleware-builtin
 slug: mount
@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { mount } from 'hono/mount'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 سجّل الوسيط بـ `app.all()` على مسار ينتهي بـ `/*`:
 
@@ -39,7 +39,7 @@ app.all('/itty-router/*', mount(ittyRouter.handle))
 
 يُستدعى التطبيق المُثبَّت (mounted) كـ `handler(request, c.env, c.executionCtx)`، نفس وسائط Cloudflare Workers `fetch` المعالج. استخدم `optionHandler` لتمرير وسائط مختلفة.
 
-## الخيارات
+## Options (الخيارات)
 
 يمكنك تمرير دالة أو كائن (object) كوسيط ثانٍ.
 

@@ -18,7 +18,7 @@ lang: ar
 أولاً، ثبّت `deno` الأمر.
 يرجى الرجوع إلى [الوثيقة الرسمية](https://docs.deno.com/runtime/getting_started/installation/).
 
-## 2. الإعداد
+## 2. Setup (2. الإعداد)
 
 يتوفر قالب بداية لـ Deno.
 ابدأ مشروعك باستخدام [`deno init`](https://docs.deno.com/runtime/reference/cli/init/) الأمر.
@@ -33,7 +33,7 @@ deno init --npm hono --template=deno my-app
 cd my-app
 ```
 
-## 3. مرحبًا بالعالم
+## 3. Hello World (3. مرحبًا بالعالم)
 
 تعديل `main.ts`:
 
@@ -47,7 +47,7 @@ app.get('/', (c) => c.text('Hello Deno!'))
 Deno.serve(app.fetch)
 ```
 
-## 4. تشغيل
+## 4. Run (4. تشغيل)
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:8000` في متصفح الويب الخاص بك.
 
@@ -55,7 +55,7 @@ Deno.serve(app.fetch)
 deno task start
 ```
 
-## تغيير رقم المنفذ
+## Change port number (تغيير رقم المنفذ)
 
 يمكنك تحديد رقم المنفذ (port) عبر تحديث وسائط (arguments) `Deno.serve` في `main.ts`:
 
@@ -64,7 +64,7 @@ Deno.serve(app.fetch) // [!code --]
 Deno.serve({ port: 8787 }, app.fetch) // [!code ++]
 ```
 
-## تقديم الملفات الثابتة
+## Serve static files (تقديم الملفات الثابتة)
 
 لخدمة الملفات الثابتة، استخدم `serveStatic` من `@hono/deno` الحزمة.
 
@@ -183,7 +183,7 @@ Deno Deploy هي منصة serverless لتشغيل تطبيقات JavaScript و T
 
 يعمل Hono أيضًا على Deno Deploy. يُرجى الرجوع إلى [الوثيقة الرسمية](https://docs.deno.com/deploy/manual/).
 
-## الاختبار
+## Testing (الاختبار)
 
 اختبار التطبيق على Deno أمر سهل.
 يمكنك الكتابة باستخدام `Deno.test` واستخدم `assert` أو `assertEquals` من [`@std/assert`](https://jsr.io/@std/assert).

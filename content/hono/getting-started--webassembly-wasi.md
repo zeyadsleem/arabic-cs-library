@@ -31,7 +31,7 @@ lang: ar
 [bca]: https://bytecodealliance.org/
 [wasi-http]: https://github.com/WebAssembly/wasi-http
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 يوفر النظام البيئي JavaScript الخاص بـ WebAssembly أدوات تسهّل البدء في بناء مكونات WebAssembly المفعّلة بـ WASI:
 
@@ -208,7 +208,7 @@ fire(app)
 export { incomingHandler } from '@bytecodealliance/jco-std/wasi/0.2.6/http/adapters/hono/server'
 ```
 
-## 4. البناء
+## 4. Build (4. البناء)
 
 بما أننا نستخدم Rolldown (وهو مُهيأ للتعامل مع تجميع TypeScript)، يمكننا استخدامه للبناء والتجميع (bundle):
 
@@ -254,7 +254,7 @@ bun run jco componentize -w wit -o dist/component.wasm dist/component.js
 ```
 
 
-## 5. تشغيل
+## 5. Run (5. تشغيل)
 
 لتشغيل خادم Hono WebAssembly HTTP الخاص بك، يمكنك استخدام أي بيئة تشغيل WebAssembly تدعم WASI:
 
@@ -306,7 +306,7 @@ Server listening @ localhost:8000...
 
 كيف `jco transpile` خارج نطاق هذا الدليل، يمكنك قراءة المزيد عنه في [كتاب Jco][jco-book]
 
-## مزيد من المعلومات
+## More information (مزيد من المعلومات)
 
 لمعرفة المزيد حول WASI ومكونات WebAssembly والمزيد، راجع الموارد التالية:
 

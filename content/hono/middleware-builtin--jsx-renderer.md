@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { jsxRenderer, useRequestContext } from 'hono/jsx-renderer'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```jsx
 const app = new Hono()
@@ -41,7 +41,7 @@ app.get('/page/about', (c) => {
 })
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> docType: `boolean` | `string`
 
@@ -132,7 +132,7 @@ app.get('/', (c) => {
 
 يمكنك تخصيص قيم الرؤوس (headers) عن طريق تحديد قيم السجل (Record).
 
-### خيارات قائمة على الدوال
+### Function-based Options (خيارات قائمة على الدوال)
 
 يمكنك تمرير دالة تستقبل `Context` كائنًا بدلًا من كائن خيارات ثابت. يتيح لك هذا تعيين الخيارات ديناميكيًا بناءً على سياق الطلب، مثل متغيرات البيئة أو معاملات الطلب.
 
@@ -176,7 +176,7 @@ app.use(
 )
 ```
 
-## التخطيطات المتداخلة
+## Nested Layouts (التخطيطات المتداخلة)
 
 الـ `Layout` تتيح المكوّنة (component) تعشيش التخطيطات (layouts).
 

@@ -14,7 +14,7 @@ lang: ar
 
 يمكنك إلقاء استثناءات HTTP الخاصة بك (HTTPExceptions) عن طريق تحديد رمز حالة، وإما رسالة أو استجابة مخصصة.
 
-### رسالة مخصصة
+### Custom Message (رسالة مخصصة)
 
 للاستخدام الأساسي `text` الاستجابات، ما عليك سوى تعيين الخطأ `message`.
 
@@ -24,7 +24,7 @@ import { HTTPException } from 'hono/http-exception'
 throw new HTTPException(401, { message: 'Unauthorized' })
 ```
 
-### استجابة مخصصة
+### Custom Response (استجابة مخصصة)
 
 لأنواع استجابات أخرى، أو لضبط ترويسات الاستجابة (response headers)، استخدم `res` خيار. _لاحظ أن الحالة التي يتم تمريرها إلى المُنشئ (constructor) هي المستخدمة لإنشاء الاستجابات._
 
@@ -41,7 +41,7 @@ const errorResponse = new Response('Unauthorized', {
 throw new HTTPException(401, { res: errorResponse })
 ```
 
-### السبب
+### Cause (السبب)
 
 في كلتا الحالتين، يمكنك استخدام [`cause`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/cause) الخيار لإضافة بيانات عشوائية إلى HTTPException.
 

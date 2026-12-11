@@ -14,13 +14,13 @@ lang: ar
 
 إليك كيف يمكنك البدء مع Supabase Edge Functions:
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
-### المتطلبات المسبقة
+### Prerequisites (المتطلبات المسبقة)
 
 قبل أن تبدأ، تأكد من تثبيت Supabase CLI. إذا لم تكن قد ثبّتته بعد، فاتبع التعليمات الواردة في [الوثائق الرسمية](https://supabase.com/docs/guides/cli/getting-started).
 
-### إنشاء مشروع جديد
+### Creating a New Project (إنشاء مشروع جديد)
 
 1. افتح الطرفية أو موجه الأوامر.
 
@@ -44,7 +44,7 @@ supabase functions new hello-world
 
 ينشئ هذا الأمر دالة حافة (Edge Function) جديدة بالاسم المحدد في مشروعك.
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 حرِّر `hello-world` الدالة عن طريق تعديل الملف `supabase/functions/hello-world/index.ts`:
 
@@ -60,7 +60,7 @@ app.get('/hello', (c) => c.text('Hello from hono-server!'))
 Deno.serve(app.fetch)
 ```
 
-## 3. تشغيل
+## 3. Run (3. تشغيل)
 
 لتشغيل الدالة محلياً، استخدم الأمر التالي:
 
@@ -81,7 +81,7 @@ curl  --location  'http://127.0.0.1:54321/functions/v1/hello-world/hello'
 
 يجب أن يُعيد هذا الطلب النص "Hello from hono-server!".
 
-## 4. النشر
+## 4. Deploy (4. النشر)
 
 يمكنك نشر جميع دوال Edge الخاصة بك في Supabase بأمر واحد:
 

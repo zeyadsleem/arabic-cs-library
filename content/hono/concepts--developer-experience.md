@@ -1,5 +1,5 @@
 ---
-title: "تجربة المطور"
+title: "Developer Experience (تجربة المطور)"
 book: hono
 chapter: concepts
 slug: developer-experience

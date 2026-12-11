@@ -1,5 +1,5 @@
 ---
-title: "برمجية وسيطة للتسجيل"
+title: "Logger Middleware (برمجية وسيطة للتسجيل)"
 book: hono
 chapter: middleware-builtin
 slug: logger
@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { logger } from 'hono/logger'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -26,7 +26,7 @@ app.use(logger())
 app.get('/', (c) => c.text('Hello Hono!'))
 ```
 
-## تفاصيل التسجيل
+## Logging Details (تفاصيل التسجيل)
 
 يسجل وسيط المسجّل (Logger Middleware) التفاصيل التالية لكل طلب:
 
@@ -46,14 +46,14 @@ app.get('/', (c) => c.text('Hello Hono!'))
 
 يقبل وسيط السجل (Logger Middleware) خيارًا اختياريًا `PrintFunc` كدالة كمعامل. تتيح لك هذه الدالة تخصيص المسجّل (logger) وإضافة سجلات إضافية.
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> `fn:` `PrintFunc(str: string, ...rest: string[])`
 
 - `str`: تم تمريره بواسطة المُسجِّل.
 - `...rest`: خصائص نصّية إضافية تُطبع إلى الطرفية.
 
-### مثال
+### Example (مثال)
 
 إعداد مخصص لـ `PrintFunc` الدالة إلى برمجية Logger الوسيطة:
 

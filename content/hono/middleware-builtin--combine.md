@@ -1,5 +1,5 @@
 ---
-title: "دمج البرمجيات الوسيطة"
+title: "Combine Middleware (دمج البرمجيات الوسيطة)"
 book: hono
 chapter: middleware-builtin
 slug: combine
@@ -21,7 +21,7 @@ import { Hono } from 'hono'
 import { some, every, except } from 'hono/combine'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 فيما يلي مثال على قواعد معقدة للتحكم في الوصول باستخدام وسيط الدمج (Combine Middleware).
 
@@ -50,7 +50,7 @@ app.use(
 app.get('/', (c) => c.text('Hello Hono!'))
 ```
 
-### بعض
+### some (بعض)
 
 يشغّل أول وسيط يُرجع true. تُطبق الوسائط بالترتيب، وإذا نجح أي وسيط، فلن تعمل الوسائط اللاحقة.
 

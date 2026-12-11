@@ -29,7 +29,7 @@ brew install azure-functions-core-tools@4
 
 - [ثبِّت Azure Functions Core Tools | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-cli-typescript?pivots=nodejs-model-v4#install-the-azure-functions-core-tools)
 
-## 2. الإعداد
+## 2. Setup (2. الإعداد)
 
 أنشئ مشروع TypeScript Node.js V4 في المجلد الحالي.
 
@@ -69,7 +69,7 @@ bun add @marplex/hono-azurefunc-adapter hono
 ```
 
 
-## 3. مرحبًا بالعالم
+## 3. Hello World (3. مرحبًا بالعالم)
 
 إنشاء `src/app.ts`:
 
@@ -105,7 +105,7 @@ app.http('httpTrigger', {
 })
 ```
 
-## 4. تشغيل
+## 4. Run (4. تشغيل)
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:7071` في متصفح الويب الخاص بك.
 
@@ -127,7 +127,7 @@ bun run start
 ```
 
 
-## 5. النشر
+## 5. Deploy (5. النشر)
 
 قبل أن تتمكن من النشر إلى Azure، تحتاج إلى إنشاء بعض الموارد في بنيتك التحتية السحابية. يرجى زيارة وثائق Microsoft حول [أنشئ موارد Azure الداعمة لدالتك](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-cli-typescript?pivots=nodejs-model-v4&tabs=windows%2Cazure-cli%2Cbrowser#create-supporting-azure-resources-for-your-function)
 

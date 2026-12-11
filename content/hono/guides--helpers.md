@@ -1,5 +1,5 @@
 ---
-title: "المساعدات"
+title: "Helpers (المساعدات)"
 book: hono
 chapter: guides
 slug: helpers
@@ -25,7 +25,7 @@ app.get('/cookie', (c) => {
 })
 ```
 
-## المساعدات المتاحة
+## Available Helpers (المساعدات المتاحة)
 
 - [يقبل](https://hono.dev/docs/helpers/accepts)
 - [المهايئ](https://hono.dev/docs/helpers/adapter)
@@ -37,5 +37,5 @@ app.get('/cookie', (c) => {
 - [`JWT`](https://hono.dev/docs/helpers/jwt)
 - [`SSG`](https://hono.dev/docs/helpers/ssg)
 - [البث](https://hono.dev/docs/helpers/streaming)
-- [الاختبار](https://hono.dev/docs/helpers/testing)
+- [Testing (الاختبار)](https://hono.dev/docs/helpers/testing)
 - [WebSocket](https://hono.dev/docs/helpers/websocket)

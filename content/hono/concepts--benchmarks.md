@@ -1,5 +1,5 @@
 ---
-title: "معايير الأداء"
+title: "Benchmarks (معايير الأداء)"
 book: hono
 chapter: concepts
 slug: benchmarks
@@ -10,7 +10,7 @@ lang: ar
 
 الاختبارات المعيارية (Benchmarks) مجرد اختبارات معيارية، لكنها مهمة لنا.
 
-## الموجهات
+## Routers (الموجهات)
 
 قمنا بقياس سرعات مجموعة من موجِّهات JavaScript.
 على سبيل المثال، `find-my-way` موجّه سريع جدًا يُستخدم داخل Fastify.

@@ -20,7 +20,7 @@ const app = new Hono()
 export default app // for Cloudflare Workers or Bun
 ```
 
-## الطرق
+## Methods (الطرق)
 
 نسخة من `Hono` يمتلك الدوال التالية.
 
@@ -39,7 +39,7 @@ export default app // for Cloudflare Workers or Bun
 
 الجزء الأول منها يُستخدم للتوجيه (routing)، يُرجى الرجوع إلى [قسم التوجيه](https://hono.dev/docs/api/routing).
 
-## غير موجود
+## Not Found (غير موجود)
 
 `app.notFound` يتيح لك تخصيص استجابة Not Found.
 
@@ -54,7 +54,7 @@ app.notFound((c) => {
 
 الـ `notFound` تُستدعى الطريقة (method) فقط من التطبيق ذي المستوى الأعلى (top-level). لمزيد من المعلومات، راجع هذا [مشكلة](https://github.com/honojs/hono/issues/3465#issuecomment-2381210165).
 
-## معالجة الأخطاء
+## Error Handling (معالجة الأخطاء)
 
 `app.onError` يتيح لك التعامل مع الأخطاء غير الملتقطة (uncaught errors) وإرجاع استجابة (Response) مخصصة.
 
@@ -163,7 +163,7 @@ test('POST /message is ok', async () => {
 
 ## mount()
 
-**`app.mount()` مهمَل**. استخدم [تركيب البرمجية الوسيطة](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
+**`app.mount()` مهمَل**. استخدم [Mount Middleware (تركيب البرمجية الوسيطة)](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
 
 الـ `mount()` تتيح لك تركيب (mount) تطبيقات مبنية بأطر عمل أخرى داخل تطبيق Hono الخاص بك.
 
@@ -208,7 +208,7 @@ app.mount('/app', handler, {
 })
 ```
 
-## الوضع الصارم
+## strict mode (الوضع الصارم)
 
 الوضع الصارم افتراضيًا `true` ويميّز المسارات التالية.
 
@@ -237,7 +237,7 @@ import { RegExpRouter } from 'hono/router/reg-exp-router'
 const app = new Hono({ router: new RegExpRouter() })
 ```
 
-## الأنواع العامة
+## Generics (الأنواع العامة)
 
 يمكنك تمرير Generics لتحديد أنواع ارتباطات Cloudflare Workers والمتغيرات المستخدمة في `c.set`/`c.get`.
 

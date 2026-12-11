@@ -19,7 +19,7 @@ import { Hono } from 'hono'
 import { compress } from 'hono/compress'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -27,7 +27,7 @@ const app = new Hono()
 app.use(compress())
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> encoding: `'gzip'` | `'deflate'`
 

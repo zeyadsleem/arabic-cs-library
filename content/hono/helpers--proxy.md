@@ -23,7 +23,7 @@ import { proxy } from 'hono/proxy'
 
 الـ `Accept-Encoding` يتم استبدال الترويسة بترميز يمكن لوقت التشغيل الحالي التعامل معه. تتم إزالة ترويسات الاستجابة غير الضرورية، ويتم `Response` يُعاد كائن (object) يمكن إرساله من المعالج (handler).
 
-### أمثلة
+### Examples (أمثلة)
 
 استخدام بسيط:
 
@@ -79,7 +79,7 @@ app.get('/proxy', (c) => {
 })
 ```
 
-### معالجة ترويسة الاتصال
+### Connection Header Processing (معالجة ترويسة الاتصال)
 
 بشكل افتراضي، `proxy()` يتجاهل `Connection` ترويسة لمنع هجمات حقن الترويسات المتتابعة (Hop-by-Hop Header Injection). يمكنك تفعيل الامتثال الصارم لمعيار RFC 9110 باستخدام `strictConnectionProcessing` option:
 

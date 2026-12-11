@@ -12,7 +12,7 @@ lang: ar
 
 يدعم Hono منصة Lambda@Edge مع بيئة Node.js 18+.
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 عند إنشاء التطبيق على Lambda@Edge،
 [`CDK`](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-cdk.html)
@@ -54,7 +54,7 @@ mkdir lambda
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `lambda/index_edge.ts`.
 
@@ -69,7 +69,7 @@ app.get('/', (c) => c.text('Hello Hono on Lambda@Edge!'))
 export const handler = handle(app)
 ```
 
-## 3. النشر
+## 3. Deploy (3. النشر)
 
 تعديل `bin/my-app.ts`.
 
@@ -134,7 +134,7 @@ export class MyAppStack extends cdk.Stack {
 cdk deploy
 ```
 
-## الاستدعاء
+## Callback (الاستدعاء)
 
 إذا كنت تريد إضافة المصادقة الأساسية (Basic Auth) ومواصلة معالجة الطلب بعد التحقق، يمكنك استخدام `c.env.callback()`
 

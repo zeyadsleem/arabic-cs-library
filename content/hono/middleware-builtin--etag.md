@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { etag } from 'hono/etag'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -28,7 +28,7 @@ app.get('/etag/abc', (c) => {
 })
 ```
 
-## الترويسات المحتفظ بها
+## The retained headers (الترويسات المحتفظ بها)
 
 يجب أن تتضمن استجابة 304 الترويسات التي كان سيتم إرسالها في استجابة 200 OK مكافئة. الترويسات الافتراضية هي Cache-Control و Content-Location و Date و ETag و Expires و Vary.
 
@@ -47,7 +47,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> weak: `boolean`
 

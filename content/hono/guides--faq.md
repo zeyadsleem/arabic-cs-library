@@ -1,5 +1,5 @@
 ---
-title: "الأسئلة الشائعة"
+title: "Frequently Asked Questions (الأسئلة الشائعة)"
 book: hono
 chapter: guides
 slug: faq

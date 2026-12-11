@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات العميل"
+title: "Client Components (مكوّنات العميل)"
 book: hono
 chapter: guides
 slug: jsx-dom
@@ -14,7 +14,7 @@ lang: ar
 
 يقدّم هذا القسم ميزات خاصة بمكوّنات العميل (Client Components).
 
-## مثال العدّاد
+## Counter example (مثال العدّاد)
 
 فيما يلي مثال على عداد بسيط، نفس الكود يعمل كما في React.
 
@@ -89,7 +89,7 @@ render(<Component />, container)
 
 الـ `startViewTransition()` تحتوي العائلة على خطافات (hooks) ودوال أصلية للتعامل مع [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) بسهولة. توضّح الأمثلة أدناه كيفية استخدامها.
 
-### 1. مثال بسيط جدًا
+### 1. A very simple example (1. مثال بسيط جدًا)
 
 يمكنك كتابة انتقال (transition) باستخدام `document.startViewTransition` قريبًا باستخدام `startViewTransition()`.
 

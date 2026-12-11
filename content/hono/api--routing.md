@@ -1,5 +1,5 @@
 ---
-title: "التوجيه"
+title: "Routing (التوجيه)"
 book: hono
 chapter: api
 slug: routing
@@ -11,7 +11,7 @@ lang: ar
 توجيه Hono مرن وبديهي.
 لنلقِ نظرة.
 
-## أساسي
+## Basic (أساسي)
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -46,7 +46,7 @@ app.on('GET', ['/hello', '/ja/hello', '/en/hello'], (c) =>
 )
 ```
 
-## معامل المسار
+## Path Parameter (معامل المسار)
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -72,7 +72,7 @@ app.get('/posts/:id/comment/:comment_id', async (c) => {
 })
 ```
 
-## معامل اختياري
+## Optional Parameter (معامل اختياري)
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -95,7 +95,7 @@ app.get('/post/:date{[0-9]+}/:title{[a-z]+}', async (c) => {
 })
 ```
 
-## تضمين الشرطات المائلة
+## Including slashes (تضمين الشرطات المائلة)
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -106,7 +106,7 @@ app.get('/posts/:filename{.+\\.png}', async (c) => {
 })
 ```
 
-## مسار متسلسل
+## Chained route (مسار متسلسل)
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -124,7 +124,7 @@ app
   })
 ```
 
-## التجميع
+## Grouping (التجميع)
 
 يمكنك تجميع المسارات مع نسخة Hono وإضافتها إلى التطبيق الرئيسي باستخدام طريقة route.
 
@@ -145,7 +145,7 @@ const app = new Hono()
 app.route('/book', book)
 ```
 
-## التجميع دون تغيير المسار الأساسي
+## Grouping without changing base (التجميع دون تغيير المسار الأساسي)
 
 يمكنك أيضاً تجميع عدة نسخ (instances) مع الحفاظ على الأساس (base).
 
@@ -165,7 +165,7 @@ app.route('/', book) // Handle /book
 app.route('/', user) // Handle /user
 ```
 
-## المسار الأساسي
+## Base path (المسار الأساسي)
 
 يمكنك تحديد المسار الأساسي.
 
@@ -176,7 +176,7 @@ const api = new Hono().basePath('/api')
 api.get('/book', (c) => c.text('List Books')) // GET /api/book
 ```
 
-## التوجيه باستخدام اسم المضيف
+## Routing with hostname (التوجيه باستخدام اسم المضيف)
 
 يعمل بشكل جيد إذا تضمّن اسم مضيف.
 
@@ -215,7 +215,7 @@ app.get('/www1.example.com/hello', (c) => c.text('hello www1'))
 
 من خلال تطبيق هذا، على سبيل المثال، يمكنك تغيير التوجيه عبر `User-Agent` الترويسة.
 
-## أولوية التوجيه
+## Routing priority (أولوية التوجيه)
 
 تُنفَّذ المعالجات (Handlers) أو الوسيطات (middleware) بترتيب التسجيل.
 
@@ -272,7 +272,7 @@ GET /bar ---> `bar`
 GET /foo ---> `fallback`
 ```
 
-## ترتيب التجميع
+## Grouping ordering (ترتيب التجميع)
 
 لاحظ أن خطأ تجميع المسارات (routings) يصعب ملاحظته.
 الـ `route()` تأخذ الدالة التوجيه (routing) المخزَّن من الوسيطة الثانية (مثل `three` أو `two`) ويضيفه إلى الخاص به (`two` أو `app`) التوجيه.

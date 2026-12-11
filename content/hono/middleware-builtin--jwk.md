@@ -10,7 +10,7 @@ lang: ar
 
 تصادق وسيطة مصادقة JWK (JWK Auth Middleware) على الطلبات عن طريق التحقق من الرموز المميزة باستخدام JWK (JSON Web Key). تتحقق من وجود `Authorization` الترويسة ومصادر أخرى مهيأة، مثل ملفات تعريف الارتباط، إذا تم تحديدها. يتحقق من الرموز المميزة باستخدام القيم المقدمة `keys`، يسترجع المفاتيح من `jwks_uri` إذا حُدِّد، ويدعم استخراج الرمز (token) من ملفات تعريف الارتباط (cookies) إذا `cookie` الخيار مُضبط.
 
-## ما تتحقق منه هذه البرمجية الوسيطة
+## What this middleware validates (ما تتحقق منه هذه البرمجية الوسيطة)
 
 لكل رمز، `jwk()`:
 
@@ -41,7 +41,7 @@ import { jwk } from 'hono/jwk'
 import { verifyWithJwks } from 'hono/jwt'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -141,7 +141,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> alg: `AsymmetricAlgorithm[]`
 
