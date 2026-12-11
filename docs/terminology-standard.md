@@ -372,6 +372,8 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 **3. The build exiting 0 proves nothing.** In kinney, `build-kinney.mjs` exits 0 and publishes the page in English when a rule trips; only `scripts/check-kinney.mjs` catches it. Find that course's checker, run it after every batch, and read its report. The build exit code tells you nothing about whether the page is right.
 
+**4. Measure a defect on the built page, not on its source.** The markdown and the rendered page disagree about in-page links, and the gap is large: 441 fragments in the sources name no id on their own page, the builder's `linkAcrossSections` repoints 274 of them at build time, and 183 are dead for a reader. A count taken on the sources would have sent someone to repair 258 links that work. Count a defect class on the built output, then look for the one cause that owns most of the number before treating the rows as independent work: in that same measurement 114 of the 183 dead fragments were ids like `x13-130001r3` that one course's import never emitted, so 62% of the population was a single conversion gap, and a per-link list hid it completely.
+
 ## Terms settled, and the residuals we accept
 
 Each line here is a decision, not a preference. Read it before you "fix" one of these words.
