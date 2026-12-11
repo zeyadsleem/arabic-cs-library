@@ -2607,6 +2607,9 @@
     "/book/effective-go/errors/index/": "quizzes/effective-go-errors--index.json",
     "/book/effective-go/interfaces-and-types/index/": "quizzes/effective-go-interfaces-and-types--index.json",
     "/book/effective-go/concurrency/index/": "quizzes/effective-go-concurrency--index.json",
-    "/book/effective-go/data/index/": "quizzes/effective-go-data--index.json"
+    "/book/effective-go/data/index/": "quizzes/effective-go-data--index.json",
+    "/book/go-tasker/part2/complex-query-logic/": "quizzes/go-tasker-part2--complex-query-logic.json",
+    "/book/go-tasker/part2/paginated-list/": "quizzes/go-tasker-part2--paginated-list.json",
+    "/book/go-tasker/part2/update-and-delete/": "quizzes/go-tasker-part2--update-and-delete.json"
   }
 }
