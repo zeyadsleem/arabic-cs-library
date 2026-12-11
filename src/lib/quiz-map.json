@@ -2585,6 +2585,9 @@
     "/book/frontend-architecture/implementing/index/": "quizzes/frontend-architecture-implementing--index.json",
     "/book/frontend-architecture/implementing/project-setup/": "quizzes/frontend-architecture-implementing--project-setup.json",
     "/book/frontend-architecture/wrapping-up/goodbye/": "quizzes/frontend-architecture-wrapping-up--goodbye.json",
-    "/book/frontend-architecture/wrapping-up/index/": "quizzes/frontend-architecture-wrapping-up--index.json"
+    "/book/frontend-architecture/wrapping-up/index/": "quizzes/frontend-architecture-wrapping-up--index.json",
+    "/book/go-tasker/part2/handlers-and-routes/": "quizzes/go-tasker-part2--handlers-and-routes.json",
+    "/book/go-tasker/part2/service-layer/": "quizzes/go-tasker-part2--service-layer.json",
+    "/book/go-tasker/part2/sql-query/": "quizzes/go-tasker-part2--sql-query.json"
   }
 }
