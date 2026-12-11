@@ -1,5 +1,5 @@
 ---
-title: "نموذج البيانات المنطقي"
+title: "Logical data model (نموذج البيانات المنطقي)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_logisch/
 ---

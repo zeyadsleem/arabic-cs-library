@@ -1,5 +1,5 @@
 ---
-title: "الاستعلامات الفرعية"
+title: "Subqueries (الاستعلامات الفرعية)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_subquery/
 ---

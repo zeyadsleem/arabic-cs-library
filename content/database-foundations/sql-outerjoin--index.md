@@ -1,5 +1,5 @@
 ---
-title: "دمج الجداول بواسطة OUTER JOIN"
+title: "Combining tables with OUTER JOIN (دمج الجداول بواسطة OUTER JOIN)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_outerjoin/
 ---

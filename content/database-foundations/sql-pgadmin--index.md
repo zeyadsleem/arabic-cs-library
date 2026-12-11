@@ -1,5 +1,5 @@
 ---
-title: "تثبيت pgAdmin"
+title: "Installation of pgAdmin (تثبيت pgAdmin)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_pgadmin/
 ---

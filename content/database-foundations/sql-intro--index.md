@@ -1,5 +1,5 @@
 ---
-title: "مقدمة إلى SQL"
+title: "Intro SQL (مقدمة إلى SQL)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_intro/
 ---
