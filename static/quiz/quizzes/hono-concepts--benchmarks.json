@@ -1,0 +1,71 @@
+{
+  "id": "hono/concepts/benchmarks",
+  "title": "معايير الأداء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fastify-router",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي موجّه يُذكر في الصفحة بوصفه سريعًا جدًا ويُستخدم داخل Fastify؟",
+      "options": [
+        "trek-router",
+        "express نفسه مع المعالجة",
+        "find-my-way",
+        "koa-tree-router"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«find-my-way موجّه سريع جدًا يُستخدم داخل Fastify»، وهو أحد الموجّهات التي قيست في المقارنة."
+    },
+    {
+      "id": "request-kinds",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما أنواع الطلبات التي أُرسلت إلى نقاط النهاية في هذا القياس؟",
+      "options": [
+        "مسارات من مستويين لا يزيد عدد مقاطعها على مقطعين",
+        "مسارات ثابتة وذات معامل ومزيج وwildcard",
+        "مسارات ثابتة فقط، لأن المعاملات تُقاس في اختبار منفصل",
+        "مسارات POST فقط، لأن GET لا يستهلك وقت توجيه يُذكر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الجدول يسمّي كل حالة: «short static» و«static with same radix» و«dynamic route» و«mixed static dynamic» و«post» و«long static» و«wildcard»، وهي مسجَّلة أولًا على كل موجّه."
+    },
+    {
+      "id": "workers-fastest",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "على Cloudflare Workers، ما نتيجة المقارنة كما تعرضها الصفحة؟",
+      "options": [
+        "sunder الأسرع، بنحو 297 ألف عملية في الثانية",
+        "itty-router الأسرع، بنحو 212 ألف عملية في الثانية",
+        "الموجّهات الأربعة متقاربة في حدود ثلاثة آلاف عملية",
+        "Hono الأسرع، بنحو 402 ألف عملية في الثانية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«Hono هو الأسرع، مقارنةً بالموجّهات (routers) الأخرى لـ Cloudflare Workers» بنتيجة Hono x 402,820 ops/sec مقابل sunder وitty-router وworktop."
+    },
+    {
+      "id": "deno-top",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في مقارنة Deno، أي إطار حلّ أولًا وبأي نتيجة؟",
+      "options": [
+        "Hono 3.0.0 بنحو 136 ألف طلب في الثانية",
+        "Fast 4.0.0-beta.1 بنحو 103 آلاف طلب في الثانية",
+        "Megalo 0.3.0 بنحو 64 ألف طلب في الثانية",
+        "oak 10.5.1 بنحو 43 ألف طلب في الثانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجدول يضع Hono 3.0.0 في القمة بـ«الطلبات/ثانية: 136112» ثم Fast ثم Megalo ثم Faster ثم oak ثم opine."
+    }
+  ]
+}

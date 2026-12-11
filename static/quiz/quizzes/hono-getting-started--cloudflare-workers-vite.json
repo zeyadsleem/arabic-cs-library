@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/cloudflare-workers-vite",
+  "title": "Cloudflare Workers + Vite",
+  "version": 1,
+  "questions": [
+    {
+      "id": "which-plugin",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أي إضافة تمنح خادم تطوير Vite وتصييرًا من جانب الخادم على Cloudflare Workers؟",
+      "options": [
+        "@cloudflare/vite-plugin وحدها",
+        "@hono/vite-dev-server وحده دون أي إضافات أخرى",
+        "wrangler pages dev مع إضافة React وحدها دون غيرها",
+        "@hono/node-server مع خادم Vite الافتراضي وإعداده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك بناء تطبيق متكامل (full-stack) على Cloudflare Workers مع Vite باستخدام @cloudflare/vite-plugin»، ويُجمع في vite.config.ts مع إضافة SSR."
+    },
+    {
+      "id": "cf-typegen",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يفعل السكربت cf-typegen في هذا الإعداد؟",
+      "options": [
+        "يولّد عميل Vite لجانب المتصفح من مسارات الخادم",
+        "يولّد واجهة CloudflareBindings لتمريرها إلى Hono",
+        "ينشئ ملف wrangler.jsonc من متغيرات البيئة الموجودة",
+        "يحوّل ارتباطات KV وD1 إلى ملفات JSON للاستخدام محليًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يولِّد هذا CloudflareBindings الواجهة. مرّرها إلى Hono كأنواع عامة»، فيصبح c.env.MY_NAME معروف النوع داخل المعالج."
+    },
+    {
+      "id": "server-entry",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نقطة الدخول من جانب الخادم في بنية الدليل المذكورة؟",
+      "options": [
+        "public/index.html مع وسيط Hono الذي يقرأ الملفات",
+        "vite.config.ts مع دالة fetch تُصدَّر منها مباشرة",
+        "src/index.tsx مع مُصيِّر في src/renderer.tsx",
+        "src/client.ts مع مُصيِّر jsxRenderer في الملف نفسه"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "البنية تضع src/index.tsx كنقطة دخول للخادم، وsrc/renderer.tsx يعرّف renderer بـ jsxRenderer ويُركَّب على التطبيق بـ app.use(renderer)."
+    },
+    {
+      "id": "client-scripts",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تُحمَّل سكربتات جانب العميل في هذا الإعداد؟",
+      "options": [
+        "بوسم script عادي في HTML يُبنى بـ esbuild قبل النشر",
+        "باستيراد الملف داخل renderer.tsx فيُضمَّن في حزمة الخادم",
+        "بملف منفصل في public يُنسخ كما هو إلى الإنتاج",
+        "بمكوّن Script يشير إلى /src/client.ts ويتولى Vite تجميعه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«vite-ssr-components يتيح لك تحميل سكربتات جانب العميل عبر Vite»، فيُضاف Script src='/src/client.ts' إلى المُصيِّر ويتولى Vite التجميع في التطوير والإنتاج."
+    }
+  ]
+}

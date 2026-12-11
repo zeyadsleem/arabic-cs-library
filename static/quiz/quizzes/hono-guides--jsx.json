@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/jsx",
+  "title": "`JSX`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tsconfig-setup",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يُضبط في tsconfig.json لاستخدام JSX مع Hono؟",
+      "options": [
+        "jsxFactory على h وjsxFragmentFactory على Fragment",
+        "target على esnext وmodule على commonjs فقط",
+        "jsx على react-jsx وjsxImportSource على hono/jsx",
+        "jsx على precompile وjsxImportSource على react"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لاستخدام JSX، عدّل tsconfig.json» بضبط jsx: react-jsx وjsxImportSource: hono/jsx، أو استخدم توجيهات pragma في أعلى الملف."
+    },
+    {
+      "id": "tsx-extension",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إن بقي الملف بامتداد .ts بدل .tsx؟",
+      "options": [
+        "لن يعمل التطبيق، فتحتاج إلى تغيير الامتداد",
+        "يعمل التطبيق لكن JSX يُطبع كنص خام",
+        "يعمل التطبيق ويحوّل esbuild الامتداد تلقائيًا",
+        "يُرفض البناء بخطأ في إعداد jsxImportSource"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي الملف الرئيسي على .ts الامتداد - تحتاج إلى تغييره إلى .tsx - وإلا فلن تتمكن من تشغيل التطبيق إطلاقًا»، ويُحدَّث نص التطوير في package.json وفقًا لذلك."
+    },
+    {
+      "id": "metadata-hoist",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أين تذهب وسوم title وmeta المكتوبة داخل المكوّن؟",
+      "options": [
+        "تبقى في موضعها داخل جسم الصفحة",
+        "تُحذف لأن التصيير على الخادم لا يدعمها",
+        "تُجمع في ملف منفصل يُحمَّل عند الطلب",
+        "تُرفع تلقائيًا إلى قسم head في المستند"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«سيتم رفع هذه الوسوم (tags) تلقائيًا» إلى قسم head، وهو مفيد حين يُصيَّر head بعيدًا عن المكوّن."
+    },
+    {
+      "id": "deno-config",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يُضبط في deno.json لاستخدام JSX على Deno؟",
+      "options": [
+        "لا شيء، فـ Deno يكتشف JSX تلقائيًا من الامتداد",
+        "precompile مع @hono/hono/jsx",
+        "jsx على react-jsx وjsxImportSource على hono/jsx",
+        "jsx على preserve وjsxImportSource على hono/jsx/dom"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بالنسبة إلى Deno، عليك تعديل deno.json بدلاً من tsconfig.json» بضبط jsx: precompile وjsxImportSource: @hono/hono/jsx."
+    }
+  ]
+}

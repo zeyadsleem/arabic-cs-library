@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/validation",
+  "title": "التحقق",
+  "version": 1,
+  "questions": [
+    {
+      "id": "form-validator",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يقرأ المعالج القيم التي تحقّق منها validator('form', ...)؟",
+      "options": [
+        "بـ c.req.raw.formData() مباشرة",
+        "بـ c.req.valid('form')",
+        "بـ c.req.parseBody() مرة أخرى",
+        "بـ c.get('form') من السياق"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«داخل المعالج (handler)، يمكنك الحصول على القيمة المتحقَّق منها عبر c.req.valid('form')»، ورد النداء يعيد القيم المتحقَّق منها أو استجابة خطأ."
+    },
+    {
+      "id": "content-type-required",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يعيد validator('json', ...) كائنًا فارغًا في اختبار بلا ترويسة؟",
+      "options": [
+        "لأن الطلب يحتاج Content-Type مطابقًا",
+        "لأن app.request لا يدعم الأجسام النصية في الاختبارات",
+        "لأن validator يقرأ الجسم مرة واحدة فقط قبل الاختبار",
+        "لأن JSON.stringify يحوّل الكائن إلى نص لا يُقرأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عندما تتحقق من json أو form، يجب أن يحتوي الطلب بالضرورة على مطابق content-type الترويسة»، وإلا «ستتلقى كائنًا فارغًا ({}) كقيمة في دالة الاستدعاء»، ومن المهم ضبط الترويسة عند الاختبار بـ app.request()."
+    },
+    {
+      "id": "header-key-case",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تقرأ ترويسة Idempotency-Key داخل validator('header', ...)؟",
+      "options": [
+        "بالمفتاح كما هو: value['Idempotency-Key']",
+        "بـ value.headers.get('Idempotency-Key') داخل الرد",
+        "بـ c.req.header('Idempotency-Key') قبل التحقق",
+        "بمفتاح بحروف صغيرة: value['idempotency-key']"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«عندما تتحقق من header، تحتاج إلى استخدام اسم بحروف صغيرة كمفتاح»، فالمفتاح Idempotency-Key يبقى undefined ويُعاد 400 دائمًا."
+    },
+    {
+      "id": "standard-schema",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يتيحه sValidator من @hono/standard-validator؟",
+      "options": [
+        "التحقق من الطلبات دون أي مكتبة خارجية إطلاقًا",
+        "تشغيل التحقق في المتصفح بدل الخادم",
+        "استخدام أي مكتبة تحقق متوافقة",
+        "تحويل مخططات Zod إلى JSON Schema تلقائيًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يتيح لك استخدام أي مكتبة تحقق متوافقة مع Standard Schema مع Hono»، فيعمل sValidator('json', schema) مع Zod وValibot وArkType بالصيغة نفسها."
+    }
+  ]
+}

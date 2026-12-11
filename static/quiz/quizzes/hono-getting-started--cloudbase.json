@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/cloudbase",
+  "title": "Tencent CloudBase",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cloudbase-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يستمع تطبيق Hono في دوال HTTP على CloudBase؟",
+      "options": [
+        "9000، وهو المنفذ الذي تتطلّبه CloudBase",
+        "3000، وهو المنفذ الافتراضي لكل قوالب Hono",
+        "8787، وهو منفذ wrangler في Cloudflare Workers",
+        "8080، وهو المنفذ الذي يحدده scf_bootstrap"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتطلّب CloudBase HTTP Cloud Functions المنفذ 9000»، فيُمرَّر serve({ fetch: app.fetch, port: 9000 }) من @hono/node-server."
+    },
+    {
+      "id": "no-adapter",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا لا تحتاج محوّلًا خاصًا لـ Hono على CloudBase؟",
+      "options": [
+        "لأن Hono يعمل على CloudBase عبر معايير الويب دون خادم",
+        "لأن scf_bootstrap يحوّل الطلبات إلى صيغة يفهمها Hono",
+        "لأن الدالة تعمل كعملية Node.js عادية",
+        "لأن CloudBase يوفّر محوّلًا مدمجًا في نواة Hono تلقائيًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«دوال HTTP السحابية يعمل كعملية Node.js عادية (plain process)»، و«@hono/node-server يعمل كما هو. لا حاجة لمحوّل (adapter) Hono إضافي»."
+    },
+    {
+      "id": "bootstrap-file",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يجب أن يكون في ملف scf_bootstrap؟",
+      "options": [
+        "ملف JSON يصف المنفذ والذاكرة المهيأة للدالة",
+        "ملف JavaScript يصدّر handler على نمط AWS Lambda",
+        "سكربت bash يشغّل npm run dev داخل بيئة CloudBase",
+        "سكربت bash يشغّل Node على dist/index.js"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الملف سكربت بلا امتداد في جذر المشروع ويُجعل قابلًا للتنفيذ، يشغّل /var/lang/node20/bin/node dist/index.js، ويجب أن يستخدم نهايات أسطر LF."
+    },
+    {
+      "id": "cloudbase-deploy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي ينشر دالة HTTP على CloudBase؟",
+      "options": [
+        "func azure functionapp publish <name>",
+        "tcb fn deploy <function-name> --httpFn",
+        "cdk deploy مع نوع الدالة HTTP داخل AWS",
+        "s deploy -y من serverless-devs إلى Alibaba Cloud"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ابنِ التطبيق، ثم انشر دالة HTTP (Node.js 20.19) باستخدام CloudBase CLI» بالأمر tcb fn deploy مع --httpFn."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/compress",
+  "title": "البرمجية الوسيطة Compress",
+  "version": 1,
+  "questions": [
+    {
+      "id": "no-need-cf",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أين لا تحتاج إلى وسيط Compress أصلًا؟",
+      "options": [
+        "في Workers وDeno Deploy",
+        "في Node.js وBun لأن الضغط يتم في الوسيط وحده",
+        "في كل البيئات إذا كان المحتوى من نوع JSON",
+        "في التطوير المحلي إذا كان الحجم أقل من 1024 بايت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذا الوسيط»، أما في غيرهما فيُركَّب compress()."
+    },
+    {
+      "id": "threshold-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحجم الأدنى الافتراضي للضغط؟",
+      "options": [
+        "4096 بايت",
+        "لا حد أدنى افتراضي",
+        "1024 بايت",
+        "512 بايت"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«أدنى حجم بالبايت للضغط. الافتراضي 1024 بايت»، وما دونه يُرسل كما هو."
+    },
+    {
+      "id": "gzip-priority",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إذا لم تحدّد encoding وقدّم العميل gzip وdeflate معًا؟",
+      "options": [
+        "يُختار deflate لأنه الأخف على المعالج",
+        "يُرفض الطلب لعدم تحديد المخطط",
+        "يُضغط الرد مرتين بكل مخطط",
+        "يُسمح بكليهما وتُقدَّم gzip"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الخيار encoding إما gzip أو deflate، «إذا لم يُحدَّد، يُسمح بكليهما»، و«gzip تحظى بالأولوية إذا لم يتم توفير هذا الخيار وقدّم العميل كليهما»."
+    },
+    {
+      "id": "content-type-filter",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تضغط نوع محتوى مخصّصًا إضافةً إلى الأنواع الافتراضية؟",
+      "options": [
+        "بتعيين threshold إلى صفر لكل الأنواع",
+        "بدالة contentTypeFilter",
+        "بتمرير نوع المحتوى نصًا في خيار encoding",
+        "بتركيب compress مرتين لكل نوع محتوى"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«المدمج COMPRESSIBLE_CONTENT_TYPE_REGEX يُصدَّر (exported) أيضاً حتى تتمكن من توسيع السلوك الافتراضي»، فيُمرَّر في دالة contentTypeFilter مع شرطك."
+    }
+  ]
+}

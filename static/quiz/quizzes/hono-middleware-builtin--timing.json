@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/timing",
+  "title": "البرمجية الوسيطة Server-Timing",
+  "version": 1,
+  "questions": [
+    {
+      "id": "setmetric-unit",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تضيف مقياسًا بزمن بالمللي ثانية إلى الترويسة؟",
+      "options": [
+        "بـ startTime(c, 'custom', 23.8) وحدها",
+        "بـ endTime(c, 'custom', 23.8) بعد المعالج",
+        "بـ setMetric(c, 'custom', 23.8)",
+        "بـ setMetric(c, 'custom', '23.8ms')"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المثال يضيف قيمة وصفية بـ setMetric(c, 'region', 'europe-west3')، ثم مقياسًا زمنيًا «must be in milliseconds» بـ setMetric(c, 'custom', 23.8, 'My custom Metric')."
+    },
+    {
+      "id": "wrap-time",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا توفّر wrapTime؟",
+      "options": [
+        "تحويل المقياس إلى صيغة مقروءة للبشر",
+        "تأخير بدء المؤقت حتى أول إدخال/إخراج",
+        "إضافة المقياس إلى جسم الاستجابة بدل الترويسة",
+        "لفّ وعد لقياس زمنه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التعليق في المثال: «...or you can also just wrap a Promise using this function: const data = await wrapTime(c, 'db', db.findMany(...))»، فتُقاس المدة وتُسجَّل تلقائيًا."
+    },
+    {
+      "id": "crossorigin-default",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما القيمة الافتراضية لخيار crossOrigin؟",
+      "options": [
+        "false، من الأصل الحالي فقط",
+        "true، فتُقرأ من جميع الأصول",
+        "سلسلة فارغة تعني كل الأصول",
+        "لا قيمة افتراضية، ويجب تعيينها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كانت false، فمن الأصل الحالي فقط. إذا كانت true، من جميع الأصول»، و«القيمة الافتراضية هي false»."
+    },
+    {
+      "id": "cf-accuracy",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما التحذير الخاص بدقة المقاييس على Cloudflare Workers؟",
+      "options": [
+        "تُضاعف الأزمنة المقيسة على Workers",
+        "قد لا تكون دقيقة على Workers",
+        "لا تعمل المقاييس إطلاقًا على Workers",
+        "تُضاف تلقائيًا مقاييس من Cloudflare إلى الترويسة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«على Cloudflare Workers، قد لا تكون مقاييس المؤقت (timer metrics) دقيقة، منذ تُظهر المؤقتات فقط وقت آخر إدخال/إخراج (I/O)»."
+    }
+  ]
+}

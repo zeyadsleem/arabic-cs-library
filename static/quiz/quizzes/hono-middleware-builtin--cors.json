@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/cors",
+  "title": "برمجية وسيطة CORS",
+  "version": 1,
+  "questions": [
+    {
+      "id": "before-route",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يُركَّب وسيط cors بالنسبة للمسارات؟",
+      "options": [
+        "داخل كل معالج على حدة عند الحاجة إلى CORS",
+        "على مسار OPTIONS وحده دون بقية الطرق",
+        "قبله، قبل تسجيل المعالجات",
+        "بعد تسجيل كل المسارات ليعمل على الاستجابة النهائية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التعليق في المثال: «CORS should be called before the route»، فيُركَّب app.use('/api/*', cors()) قبل معالجات /api."
+    },
+    {
+      "id": "dynamic-methods",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تجعل الطرق المسموحة تعتمد على الأصل؟",
+      "options": [
+        "بتعيين allowMethods إلى true في كائن الخيارات",
+        "بتركيب cors مرة لكل أصل ممكن في التطبيق",
+        "بتمرير مصفوفة الطرق في خيار origin",
+        "بتمرير دالة إلى allowMethods"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "allowMethods يقبل دالة أيضًا: «يمكنك أيضًا تمرير دالة استدعاء لتحديد الطرق المسموحة ديناميكيًا بناءً على الأصل (origin)»، كما في مثال /api5/*."
+    },
+    {
+      "id": "vite-cors",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يجب فعله عند استخدام Hono مع Vite؟",
+      "options": [
+        "تمرير أصل Vite في خيار origin إلزاميًا",
+        "بضبط server.cors على false",
+        "تعطيل وسيط cors في Hono وترك Vite يتولاه",
+        "تشغيل Vite على المنفذ نفسه الذي يعمل عليه Hono"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط server.cors إلى false في vite.config.ts. يمنع هذا التعارضات مع وسيطة CORS الخاصة بـ Hono»."
+    },
+    {
+      "id": "maxage-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الترويسة التي يضبطها الخيار maxAge؟",
+      "options": [
+        "Access-Control-Max-Age",
+        "Cache-Control",
+        "Access-Control-Allow-Credentials",
+        "Access-Control-Expose-Headers"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قيمة ترويسة CORS المسماة»، بينما credentials تخص Access-Control-Allow-Credentials."
+    }
+  ]
+}

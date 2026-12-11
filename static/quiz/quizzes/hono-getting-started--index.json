@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/index",
+  "title": "Hono",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what-is-hono",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تصف الصفحة الأولى Hono؟",
+      "options": [
+        "إطار ويب صغير وفائق السرعة مبني على معايير الويب",
+        "إطار عمل كامل المكدس يضم واجهة أمامية وخادمًا",
+        "موجّه HTTP فقط بلا وسائط ولا أدوات مساعدة",
+        "محوّل يشغّل تطبيقات Express على الحافة دون تغيير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هو إطار عمل ويب صغير وبسيط وفائق السرعة مبني على معايير الويب»، ويعمل على أي وقت تشغيل JavaScript من Workers إلى Node.js."
+    },
+    {
+      "id": "tiny-size",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كم يبلغ حجم hono/tiny عند التصغير، وبماذا تقارنه الصفحة؟",
+      "options": [
+        "أقل من 40KB مقابل 120KB لـ Express",
+        "أقل من 4KB مقابل 57KB لـ Express",
+        "أقل من 140KB مقابل 572KB لـ Express",
+        "أقل من 14KB مقابل 572KB لـ Express"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«مع hono/tiny الإعداد المسبق (preset)، حجمه أقل من 14KB عند التصغير (minified)»، و«للسياق، حجم Express هو 572KB»، والوسائط تُدمج فقط عند استخدامها."
+    },
+    {
+      "id": "regexp-dispatch",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يطابق RegExpRouter المسار؟",
+      "options": [
+        "بمقارنة كل مسار بنمط path-to-regexp خاص به",
+        "بـ Regex كبير واحد يُنشأ قبل التوزيع",
+        "بحلقة خطية على المسارات حتى يجد المطابق",
+        "بشجرة Trie تُبنى مع كل طلب جديد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يطابق المسار باستخدام Regex كبير واحد يُنشأ قبل التوزيع (dispatch)»، ومع SmartRouter يدعم جميع أنماط المسارات."
+    },
+    {
+      "id": "etag-logger",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل السطر app.use(etag(), logger())؟",
+      "options": [
+        "يضيف ETag للاستجابات دون تسجيل أي طلب",
+        "يمنع التخزين المؤقت ويعطّل السجلات في التطوير",
+        "يضيف وسيط ETag وتسجيل الطلبات معًا في سطر واحد",
+        "يسجّل الطلبات فقط، لأن etag يُركَّب تلقائيًا في Hono"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إضافة ETag وتسجيل الطلبات لا يتطلب سوى بضعة أسطر من الكود»، فالسطر يركّب الوسيطين المدمجين etag وlogger على كل الطلبات."
+    }
+  ]
+}

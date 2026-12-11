@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/bun",
+  "title": "`Bun`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bun-dev-script",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في مشروع Bun موجود، ماذا يضاف إلى package.json ليشتغل التطبيق مع إعادة التحميل؟",
+      "options": [
+        "سكربت dev بالأمر: bun serve src/index.ts --watch",
+        "سكربت start بالأمر: bun run src/index.ts --reload",
+        "سكربت dev بالأمر: bun build src/index.ts ثم bun run",
+        "سكربت dev بالأمر: bun run --hot src/index.ts"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصفحة تطلب إضافة «\"dev\": \"bun run --hot src/index.ts\"» إلى قسم scripts، ويُشغَّل بعدها بـ bun run dev على المنفذ 3000."
+    },
+    {
+      "id": "static-on-bun",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تُقدَّم الملفات الثابتة في تطبيق Hono على Bun؟",
+      "options": [
+        "بتمرير مجلد public إلى مُنشئ Hono في خيارات الجذر",
+        "بـ serveStatic من الحزمة @hono/bun على مسار مثل /static/*",
+        "بـ serveStatic من الحزمة @hono/node-server على المسار نفسه",
+        "بمُساعد c.file المدمج في نواة Hono دون أي حزمة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لخدمة الملفات الثابتة، استخدم serveStatic من @hono/bun الحزمة»، بعد bun add @hono/bun، مع root وpath بحسب الحالة."
+    },
+    {
+      "id": "precompressed-order",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "عند تفعيل precompressed، بأي ترتيب يفضّل serveStatic النسخ المضغوطة؟",
+      "options": [
+        "Brotli ثم Zstd ثم Gzip ثم الملف الأصلي",
+        "Gzip ثم Brotli ثم Zstd ثم الملف الأصلي",
+        "Zstd ثم Gzip ثم Brotli ثم الملف الأصلي",
+        "الأصغر حجمًا أولًا ثم ما يوافق ترويسة الترميز"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخيار «يعطي الأولوية لـ Brotli، ثم Zstd، ثم Gzip»، وإذا لم يتوفر أي منها «فإنه يقدم الملف الأصلي»، بحسب ترويسة Accept-Encoding."
+    },
+    {
+      "id": "bun-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تغيّر المنفذ في تطبيق Hono على Bun؟",
+      "options": [
+        "بتعيين متغير البيئة PORT قبل bun run dev",
+        "بتمرير المنفذ إلى app.get عند تسجيل المسار",
+        "بتصدير كائن فيه port وfetch: app.fetch",
+        "بتصدير التطبيق مع خيار { port: 3000 }"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يمكنك تحديد رقم المنفذ بتصدير port»، فيصبح التصدير كائنًا فيه port: 3000 وfetch: app.fetch بدل تصدير التطبيق وحده."
+    }
+  ]
+}
