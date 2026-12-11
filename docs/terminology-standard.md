@@ -474,6 +474,23 @@ The examples are what tell the three apart, which is why every row carries the
 file and line of each term. A count said twenty-one problems; the examples said
 about four.
 
+**parameter is المعامل, and in a database course the bare plural المعاملات belongs to
+transactions.** The two share a root and a spelling, so a sentence alone cannot tell
+them apart, and the library has both senses live in the same courses: postgres-internals
+writes المعاملات 119 times for transactions, go-tasker's observability page glosses
+transactions with it, and go-tasker's SQL pages use معاملات مسمّاة and المعاملات الموضعية
+for named and positional parameters. The scoped rule: where a course teaches
+transactions — postgres-internals, db-design, database-foundations,
+db-performance-at-scale, use-the-index-luke and go-tasker — المعاملات means transactions,
+and a parameter is written المعامل in the singular or with its owner in the plural,
+معاملات الاستعلام or معاملات الدالة, never bare المعاملات. Everywhere else parameter keeps
+المعامل and its plural المعاملات as the settled pair, unchanged.
+
+Moving parameter to وسائط is not the fix, and this is the reason to write the scope
+down: وسائط is argument, so that swap trades a collision inside one family of courses
+for a collision in every course that teaches functions. The spelling does not change
+here; only the owner of the bare plural does, and only where both senses are live.
+
 **The rest of the table, read off the glosses.** Each pair below was checked
 against every bold bilingual gloss in the library rather than taken on trust: the
 count is gloss sites, and a pair is written in only where the glosses already agree
