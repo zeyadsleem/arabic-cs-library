@@ -11,6 +11,8 @@
 // document; requiring the words to sit close together is what a real term does
 // and what an invented one usually does not.
 
+import { glossaryRowMatch } from './gloss-shapes.mjs';
+
 const KEEP = new Set([
   'news',
   'series',
@@ -92,4 +94,21 @@ export const DEFAULT_WINDOW = 6;
  */
 export function everyWordPresent(term, source, window = DEFAULT_WINDOW) {
   return closestSpan(term, source) <= window;
+}
+
+// The Arabic folds, for a glossary row checked against the page it points at.
+//
+// The row's Arabic is a lemma and the page writes whatever shape its sentence
+// needs: هجوم عدائي against هجمات عدائية, مخروط against المخاريط, عملية مرتبطة
+// against عمليات مرتبطة بها, كلفة مُطفَّرة against التكلفة المطفرة. Each of those is
+// the same term and none of them is a wrong headword, so the folds live in one
+// place (scripts/lib/gloss-shapes.mjs, glossaryRowMatch) and this is the name the
+// glossary-row test calls.
+//
+// tests/fixtures/gloss-arabic-normalisation.json on integration/mit-6100l carries
+// 29 real pairs, one per fold and one per combination, copied out of
+// content/mit-6100l and its glossary. That fixture is the acceptance test: a pair
+// that stops matching is a fold that got looser or a row that drifted.
+export function arabicHeadwordPresent(headword, pageText) {
+  return glossaryRowMatch(headword, pageText) !== null;
 }
