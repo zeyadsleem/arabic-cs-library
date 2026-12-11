@@ -22,7 +22,7 @@ npx playwright codegen http://localhost:5173
 
 ## What codegen gets right (ما يصيبه مولّد الشيفرة صوابًا)
 
-يفترض codegen الـ locators القائمة على الدور افتراضيًا. وهو يتبع التدرّج نفسه الذي غطّيناه في درس الـ locators: الدور أولًا، ثم النص، ثم **test id (معرّف الاختبار)**. وإن طابق عدة عناصر، فإنه يصقل **locator (المحدّد)** ليعرّف الهدف تعريفًا فريدًا — بإضافة مرشّح `{ name: '...' }` أو بتضييق النطاق إلى أب.
+يفترض codegen الـ locators القائمة على الدور افتراضيًا. وهو يتبع التدرّج نفسه الذي غطّيناه في درس الـ locators: الدور أولًا، ثم النص، ثم **test id (معرّف الاختبار)**. وإن طابق عدة عناصر، فإنه يصقل **locator (محدِّد الموقع)** ليعرّف الهدف تعريفًا فريدًا — بإضافة مرشّح `{ name: '...' }` أو بتضييق النطاق إلى أب.
 
 هذا في الحقيقة أفضل مما يكتبه معظم الناس يدويًا في محاولتهم الأولى. فقد رأيت كثيرًا من الاختبارات المكتوبة يدويًا تبدأ بـ`page.locator('.btn-primary')` لأن أحدهم فحص DOM وأخذ الصنف. codegen لا يفعل ذلك. بل يعطيك `page.getByRole('button', { name: 'Submit' })`، وهو الخيار الصحيح.
 
@@ -104,7 +104,7 @@ npx playwright codegen --load-storage=auth.json http://localhost:5173
 npx playwright codegen --device="iPhone 13" http://localhost:5173
 ```
 
-ويمكنك أيضًا ضبط **viewport (منفذ العرض)** ونظام الألوان كلًّا على حدة:
+ويمكنك أيضًا ضبط **viewport (إطار العرض)** ونظام الألوان كلًّا على حدة:
 
 ```bash
 npx playwright codegen --viewport-size="800,600" --color-scheme=dark http://localhost:5173

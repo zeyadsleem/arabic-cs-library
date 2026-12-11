@@ -43,7 +43,7 @@ test('shelf page matches visual baseline', async ({ page }) => {
 
 أنت تُودِع الأساس في git. وعندما تُجري تغييرًا بصريًا مقصودًا، تعيد توليد الأساس (`--update-snapshots`) في الالتزام نفسه. يرى المراجعون الأساس القديم يُستبدل بالأساس الجديد في الفرق، ويستطيعون الحكم بالنظر إن كان التغيير مقصودًا.
 
-بعد إكمال المختبر المرافق، سيصبح لدى Shelf الملف `tests/visual-authenticated.spec.ts` مستخدمًا `expect.toHaveScreenshot(...)`، مع **baselines (الأساسات)** المُودَعة تحت `tests/visual-authenticated.spec.ts-snapshots/`. الطريق المعتاد عبر الحلقة هو `npm run test`، والطريق المركّز هو `npm run test -- --grep visual`، ومسار تحديث الأساس المقصود هو `npm run test -- --update-snapshots`.
+بعد إكمال المختبر المرافق، سيصبح لدى Shelf الملف `tests/visual-authenticated.spec.ts` مستخدمًا `expect.toHaveScreenshot(...)`، مع **baselines (خطوط الأساس)** المُودَعة تحت `tests/visual-authenticated.spec.ts-snapshots/`. الطريق المعتاد عبر الحلقة هو `npm run test`، والطريق المركّز هو `npm run test -- --grep visual`، ومسار تحديث الأساس المقصود هو `npm run test -- --update-snapshots`.
 
 ## Making screenshot tests trustworthy (جعل اختبارات لقطات الشاشة موثوقة)
 

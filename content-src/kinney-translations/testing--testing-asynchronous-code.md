@@ -14,7 +14,7 @@ test('Asynchronous code accidentally passes', () => {
 });
 ```
 
-ليست المشكلة أن هذا الاختبار جيد بأي حال، بل إن **assertion (التحقّق)** لا يُنفَّذ أبدًا.
+ليست المشكلة أن هذا الاختبار جيد بأي حال، بل إن **assertion (التأكيد)** لا يُنفَّذ أبدًا.
 
 ```typescript
 test('Asynchronous code has zero expectations', () => {
@@ -58,7 +58,7 @@ test('Code inside of callback never runs', (done) => {
 
 ## Using `async`/`await` (استخدام `async`/`await`)
 
-لم نعد نعيش في عالم مليء بـ**callbacks (بردود النداء)**. في هذه الأيام، تستخدم معظم شيفرتنا غير المتزامنة إمّا `async`/`await` أو—على الأقل—**promises (الوعود)**.
+لم نعد نعيش في عالم مليء بـ**callbacks (دوال الاستدعاء المرتد)**. في هذه الأيام، تستخدم معظم شيفرتنا غير المتزامنة إمّا `async`/`await` أو—على الأقل—**promises (الوعود)**.
 
 تأمّل الاختبارين التاليين:
 

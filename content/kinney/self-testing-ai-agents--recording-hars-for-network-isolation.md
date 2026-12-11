@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation"
 ---
 
-يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه مجموعة اختباراتي من **end-to-end (طرف إلى طرف)**.
+يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه مجموعة اختباراتي من **end-to-end (من طرف إلى طرف)**.
 
 وها هي المشكلة. يشغّل خط CI اختبارًا يبحث عن «Station Eleven» عبر واجهة Open Library الحقيقية. في معظم الأيام ينجح. وفي بعض الأيام يكونون بطيئين، أو يغيّرون شكل الاستجابة، أو يحدّون من معدّل طلباتك. فيتحوّل فرع `main` إلى الأحمر ويقضي فريقك عشرين دقيقة ليكتشف أن العطل ليس في شيفرتك — بل في خادم شخص آخر.
 
