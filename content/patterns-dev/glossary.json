@@ -4,1011 +4,286 @@
   "updated": "2026-12-11",
   "terms": [
     {
-      "en": "actions",
-      "ar": "إجراءات",
-      "firstPage": "react--progressive-hydration",
-      "firstSection": ""
-    },
-    {
-      "en": "advanced features",
-      "ar": "ميزات متقدمة",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "after",
-      "ar": "بعد",
-      "firstPage": "vue--script-setup",
-      "firstSection": ""
-    },
-    {
-      "en": "alternatives worth knowing",
-      "ar": "بدائل تستحق معرفة",
-      "firstPage": "vanilla--singleton-pattern",
-      "firstSection": ""
-    },
-    {
       "en": "application logic",
-      "ar": "منطق تطبيق",
+      "ar": "منطق التطبيق",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "async iterators",
-      "ar": "متكررون غير المتزامنون",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "async transitions",
-      "ar": "انتقالات غير المتزامنة",
+      "ar": "انتقالات غير متزامنة",
       "firstPage": "react--progressive-hydration",
-      "firstSection": ""
-    },
-    {
-      "en": "auditing compression",
-      "ar": "تدقيق ضغط",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "authentication",
-      "ar": "مصادقة",
-      "firstPage": "vanilla--import-on-interaction",
-      "firstSection": ""
+      "firstSection": "React 19 transitions help here too"
     },
     {
       "en": "automatic batching",
-      "ar": "تجميع تلقائي",
+      "ar": "تجميع التلقائي",
       "firstPage": "react--client-side-rendering",
-      "firstSection": ""
-    },
-    {
-      "en": "before",
-      "ar": "قبل",
-      "firstPage": "vue--script-setup",
-      "firstSection": ""
+      "firstSection": "How React 18+ changed the picture"
     },
     {
       "en": "build tools",
       "ar": "أدوات البناء",
       "firstPage": "react--react-2026",
-      "firstSection": ""
-    },
-    {
-      "en": "build-time considerations",
-      "ar": "اعتبارات وقت البناء",
-      "firstPage": "react--static-rendering",
-      "firstSection": ""
-    },
-    {
-      "en": "built-in hooks, organised",
-      "ar": "خطافات المدمجة، مصنّفة",
-      "firstPage": "react--hooks-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "built-in optimizations",
-      "ar": "تحسينات المدمجة",
-      "firstPage": "react--nextjs-vitals",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "bundle",
       "ar": "حزمة",
       "firstPage": "vanilla--compression",
-      "firstSection": ""
+      "firstSection": "Bundling terminology"
     },
     {
       "en": "bundle splitting",
-      "ar": "تقسيم حزمة",
+      "ar": "تقسيم الحزمة",
       "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "bundling terminology",
-      "ar": "مصطلحات تجميع",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "caveats",
-      "ar": "محاذير",
-      "firstPage": "vanilla--flyweight-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "chat widgets",
-      "ar": "عناصر الدردشة",
-      "firstPage": "vanilla--import-on-interaction",
-      "firstSection": ""
-    },
-    {
-      "en": "chat-message renderer",
-      "ar": "عارض لرسائل المحادثة",
-      "firstPage": "vanilla--flyweight-pattern",
-      "firstSection": ""
+      "firstSection": "Bundling terminology"
     },
     {
       "en": "chunk",
       "ar": "جزء",
       "firstPage": "vanilla--compression",
-      "firstSection": "",
-      "note": "pages also write: جزءًا"
-    },
-    {
-      "en": "common pitfalls",
-      "ar": "مزالق الشائعة",
-      "firstPage": "vanilla--mediator-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "component events",
-      "ar": "أحداث مكوّنات",
-      "firstPage": "vue--state-management",
-      "firstSection": ""
-    },
-    {
-      "en": "composables",
-      "ar": "دوال التركيب",
-      "firstPage": "vue--composables",
-      "firstSection": ""
-    },
-    {
-      "en": "composing hocs",
-      "ar": "تركيب HOCs",
-      "firstPage": "react--hoc-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "composition api",
-      "ar": "واجهة التركيب",
-      "firstPage": "vue--composables",
-      "firstSection": ""
-    },
-    {
-      "en": "composition rules",
-      "ar": "قواعد التركيب",
-      "firstPage": "react--react-server-components",
-      "firstSection": ""
+      "firstSection": "Bundling terminology"
     },
     {
       "en": "compound component pattern",
       "ar": "نمط المكوّنات المركّبة",
       "firstPage": "react--compound-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "compression algorithms",
-      "ar": "خوارزميات الضغط",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "concepts",
-      "ar": "مفاهيم",
-      "firstPage": "vanilla--tree-shaking",
-      "firstSection": ""
-    },
-    {
-      "en": "conclusion",
-      "ar": "خلاصة",
-      "firstPage": "react--index",
-      "firstSection": "3"
-    },
-    {
-      "en": "conclusions",
-      "ar": "خلاصات",
-      "firstPage": "vanilla--import-on-interaction",
-      "firstSection": ""
-    },
-    {
-      "en": "cons",
-      "ar": "عيوب",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "container component",
       "ar": "مكوّن حاوية",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
+      "firstSection": "Container Components"
     },
     {
       "en": "container components",
       "ar": "مكوّنات الحاوية",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": "",
-      "note": "pages also write: مكوّنات الحاوية"
+      "firstSection": "Introduction"
     },
     {
       "en": "container/presentational pattern",
-      "ar": "نمط الحاوية/المكوّن تقديمي",
+      "ar": "نمط الحاوية/المكوّن التقديمي",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "context api",
-      "ar": "واجهة السياق",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "core architecture",
-      "ar": "بنية الأساسية",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "core shape",
-      "ar": "شكل الأساسي",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "current state",
-      "ar": "حالة حالية",
-      "firstPage": "vanilla--loading-sequence",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "data fetching",
-      "ar": "جلب بيانات",
+      "ar": "جلب البيانات",
       "firstPage": "react--nextjs",
-      "firstSection": ""
+      "firstSection": "App Router والتوجيه وتنظيم الشيفرة"
     },
     {
       "en": "data provider pattern",
       "ar": "نمط مزوّد البيانات",
       "firstPage": "vue--data-provider",
-      "firstSection": ""
-    },
-    {
-      "en": "decision tree",
-      "ar": "شجرة القرار",
-      "firstPage": "react--progressive-hydration",
-      "firstSection": ""
-    },
-    {
-      "en": "decorator angle",
-      "ar": "زاوية المزخرفات",
-      "firstPage": "vanilla--mixin-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "delegation",
       "ar": "تفويض",
       "firstPage": "vanilla--prototype-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "delete",
-      "ar": "حذف",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "dependency injection containers",
-      "ar": "حاويات حقن تبعيات",
-      "firstPage": "vanilla--singleton-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "discriminated union",
-      "ar": "اتحاد مميز",
+      "ar": "اتحاد المميز",
       "firstPage": "vanilla--factory-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "dynamic imports",
-      "ar": "استيرادات ديناميكية",
-      "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "edit",
-      "ar": "تعديل",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "enabling compression",
-      "ar": "تمكين ضغط",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "extracting components",
-      "ar": "استخراج مكوّنات",
-      "firstPage": "react--index",
-      "firstSection": "1"
-    },
-    {
-      "en": "font optimization",
-      "ar": "تحسين الخطوط",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "frameworks",
-      "ar": "أطر العمل",
-      "firstPage": "react--react-2026",
-      "firstSection": ""
-    },
-    {
-      "en": "full-stack capabilities",
-      "ar": "إمكانات المكدس الكامل",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "functional components",
-      "ar": "مكوّنات وظيفية",
-      "firstPage": "vue--render-functions",
-      "firstSection": ""
-    },
-    {
-      "en": "further reading",
-      "ar": "قراءة إضافية",
-      "firstPage": "vanilla--virtual-lists",
-      "firstSection": ""
-    },
-    {
-      "en": "getting started",
-      "ar": "بداية",
-      "firstPage": "react--index",
-      "firstSection": "3"
-    },
-    {
-      "en": "god-object mediator",
-      "ar": "وسيط الكائن الإلهي",
-      "firstPage": "vanilla--mediator-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "granularity trade-off",
-      "ar": "مقايضة دقة",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "grid",
-      "ar": "شبكة",
-      "firstPage": "vanilla--virtual-lists",
-      "firstSection": ""
-    },
-    {
-      "en": "helpful resources",
-      "ar": "مصادر مفيدة",
-      "firstPage": "vue--async-components",
-      "firstSection": ""
-    },
-    {
-      "en": "hidden coupling",
-      "ar": "اقتران مخفي",
-      "firstPage": "vanilla--singleton-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "hmr",
-      "ar": "استبدال الوحدات الساخنة",
-      "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
+      "firstSection": "Type-safe factories in TypeScript"
     },
     {
       "en": "hooks",
       "ar": "خطافات",
       "firstPage": "react--index",
-      "firstSection": "",
-      "note": "pages also write: خطّافات"
-    },
-    {
-      "en": "http compression",
-      "ar": "ضغط HTTP",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "hybrid rendering",
-      "ar": "عرض هجين",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "hydration with streaming",
-      "ar": "ترطيب مع بث",
-      "firstPage": "react--streaming-ssr",
-      "firstSection": ""
-    },
-    {
-      "en": "image handling",
-      "ar": "معالجة صور",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
+      "firstSection": "Terminology we will use"
     },
     {
       "en": "import attributes",
       "ar": "سمات الاستيراد",
       "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "import maps",
-      "ar": "خرائط الاستيراد",
-      "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "imports",
-      "ar": "استيرادات",
-      "firstPage": "vanilla--tree-shaking",
-      "firstSection": ""
-    },
-    {
-      "en": "isr",
-      "ar": "إعادة التوليد الساكن التزايدي",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "list",
-      "ar": "قائمة",
-      "firstPage": "vanilla--virtual-lists",
-      "firstSection": ""
+      "firstSection": "Import attributes"
     },
     {
       "en": "live bindings",
       "ar": "ارتباطات حية",
       "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "load analytics scripts",
-      "ar": "تحميل سكربتات التحليلات",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
-    },
-    {
-      "en": "load polyfills early",
-      "ar": "تحميل polyfills مبكرًا",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
-    },
-    {
-      "en": "loadable components",
-      "ar": "مكوّنات القابلة للتحميل",
-      "firstPage": "vanilla--dynamic-import",
-      "firstSection": ""
+      "firstSection": "Live bindings catch people out"
     },
     {
       "en": "loading granularity",
-      "ar": "دقة تحميل",
+      "ar": "دقة التحميل",
       "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "mediator vs. middleware",
-      "ar": "وسيط مقابل البرمجيات الوسيطة",
-      "firstPage": "vanilla--mediator-pattern",
-      "firstSection": ""
+      "firstSection": "Bundling terminology"
     },
     {
       "en": "memoization",
       "ar": "تخزين المؤقت",
       "firstPage": "react--react-2026",
-      "firstSection": ""
-    },
-    {
-      "en": "minification",
-      "ar": "تصغير",
-      "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "minimal factory function",
-      "ar": "دالة مصنع بسيطة",
-      "firstPage": "vanilla--factory-pattern",
-      "firstSection": ""
+      "firstSection": "State Management and Data Fetching Libraries"
     },
     {
       "en": "mixin",
       "ar": "مزيج",
       "firstPage": "vanilla--mixin-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "modern data fetching",
-      "ar": "جلب البيانات حديث",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "module",
       "ar": "وحدة",
       "firstPage": "vanilla--compression",
-      "firstSection": ""
-    },
-    {
-      "en": "module preload",
-      "ar": "تحميل المسبق للوحدات",
-      "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "next.js `script` component",
-      "ar": "مكوّن Next.js `Script`",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
-    },
-    {
-      "en": "notification order assumptions",
-      "ar": "افتراضات ترتيب الإشعارات",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "observer vs. pub/sub",
-      "ar": "مراقب مقابل النشر/الاشتراك",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
+      "firstSection": "Bundling terminology"
     },
     {
       "en": "observers",
       "ar": "مراقبين",
       "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "optimization strategies",
-      "ar": "استراتيجيات التحسين",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
-    },
-    {
-      "en": "options api",
-      "ar": "واجهة الخيارات",
-      "firstPage": "vue--composables",
-      "firstSection": ""
-    },
-    {
-      "en": "others",
-      "ar": "أخرى",
-      "firstPage": "vanilla--import-on-interaction",
-      "firstSection": ""
-    },
-    {
-      "en": "out-of-the-box optimization",
-      "ar": "تحسين الجاهز مسبقًا",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
-    },
-    {
-      "en": "page navigations",
-      "ar": "تنقل بين الصفحات",
-      "firstPage": "vanilla--view-transitions",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "partial prerendering",
-      "ar": "عرض الجزئي مسبق",
+      "ar": "عرض الجزئي المسبق",
       "firstPage": "react--streaming-ssr",
-      "firstSection": ""
-    },
-    {
-      "en": "pass data",
-      "ar": "تمرير البيانات",
-      "firstPage": "vue--container-presentational",
-      "firstSection": ""
-    },
-    {
-      "en": "performance optimization",
-      "ar": "تحسين الأداء",
-      "firstPage": "react--nextjs",
-      "firstSection": ""
-    },
-    {
-      "en": "performance shape",
-      "ar": "ملف الأداء",
-      "firstPage": "react--static-rendering",
-      "firstSection": ""
-    },
-    {
-      "en": "pitfalls and trade-offs",
-      "ar": "مزايا والتكاليف",
-      "firstPage": "vanilla--singleton-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "practical checklist",
-      "ar": "قائمة تحقق عملية",
-      "firstPage": "react--server-side-rendering",
-      "firstSection": ""
-    },
-    {
-      "en": "prefetch",
-      "ar": "جلب المسبق",
-      "firstPage": "vanilla--prefetch",
-      "firstSection": ""
-    },
-    {
-      "en": "presentational component",
-      "ar": "مكوّن عرضي",
-      "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
+      "firstSection": "When streaming SSR is the right call"
     },
     {
       "en": "presentational components",
       "ar": "مكوّنات عرضية",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "preserving state",
-      "ar": "حفاظ على حالة",
-      "firstPage": "vue--dynamic-components",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "progressive hydration",
-      "ar": "ترطيب تدريجي",
+      "ar": "ترطيب التدريجي",
       "firstPage": "react--streaming-ssr",
-      "firstSection": ""
-    },
-    {
-      "en": "prop name collisions",
-      "ar": "تعارضات أسماء الخصائص",
-      "firstPage": "react--hoc-pattern",
-      "firstSection": ""
+      "firstSection": "When streaming SSR is the right call"
     },
     {
       "en": "props",
       "ar": "خصائص",
       "firstPage": "vue--provide-inject",
-      "firstSection": ""
-    },
-    {
-      "en": "props vs state",
-      "ar": "خصائص مقابل الحالة",
-      "firstPage": "react--index",
-      "firstSection": "3"
-    },
-    {
-      "en": "props vs. provide/inject",
-      "ar": "خصائص مقابل التوفير/الحقن",
-      "firstPage": "vue--provide-inject",
-      "firstSection": ""
-    },
-    {
-      "en": "pros",
-      "ar": "مميزات",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "prototype",
       "ar": "نموذج الأولي",
       "firstPage": "vanilla--prototype-pattern",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "prototype pollution",
       "ar": "تلوث النموذج الأولي",
       "firstPage": "vanilla--prototype-pattern",
-      "firstSection": "3"
-    },
-    {
-      "en": "provide/inject",
-      "ar": "توفير/الحقن",
-      "firstPage": "vue--provide-inject",
-      "firstSection": ""
-    },
-    {
-      "en": "re-entrant notifications",
-      "ar": "إشعارات إعادة دخول",
-      "firstPage": "vanilla--mediator-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "react 19",
-      "ar": "نماذج والإجراءات",
-      "firstPage": "react--hooks-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "react component example",
-      "ar": "مثال مكون React",
-      "firstPage": "vanilla--view-transitions",
-      "firstSection": ""
-    },
-    {
-      "en": "react hooks",
-      "ar": "خطافات React",
-      "firstPage": "react--index",
-      "firstSection": "3"
+      "firstSection": "`Object.create(null)`: قواميس بلا نموذج أولي"
     },
     {
       "en": "react server components",
       "ar": "مكوّنات خادم React",
       "firstPage": "react--server-side-rendering",
-      "firstSection": "",
-      "note": "pages also write: مكوّنات React الخادمية"
-    },
-    {
-      "en": "reactive signals",
-      "ar": "إشارات تفاعلية",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "reactive state",
-      "ar": "حالة تفاعلية",
-      "firstPage": "vue--components",
-      "firstSection": ""
-    },
-    {
-      "en": "references",
-      "ar": "مراجع",
-      "firstPage": "react--compound-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "remote images",
-      "ar": "صور البعيدة",
-      "firstPage": "react--nextjs-vitals",
-      "firstSection": ""
-    },
-    {
-      "en": "render functions",
-      "ar": "دوال العرض",
-      "firstPage": "vue--render-functions",
-      "firstSection": ""
+      "firstSection": "Hydration, and why it is the expensive part"
     },
     {
       "en": "render props",
       "ar": "نمط خصائص العرض",
       "firstPage": "react--render-props-pattern",
-      "firstSection": ""
+      "firstSection": "A motivating scenario"
     },
     {
       "en": "rendering",
       "ar": "عرض",
       "firstPage": "vanilla--flyweight-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "rendering with jsx",
-      "ar": "عرض باستخدام JSX",
-      "firstPage": "react--index",
-      "firstSection": ""
-    },
-    {
-      "en": "renderless components",
-      "ar": "مكوّنات بلا عرض",
-      "firstPage": "vue--renderless-components",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "rsc",
       "ar": "مكوّنات React الخادمية",
       "firstPage": "react--react-2026",
-      "firstSection": ""
+      "firstSection": "Official Guidance and Evolving Best Practices"
     },
     {
       "en": "selective hydration",
       "ar": "ترطيب انتقائي",
       "firstPage": "react--client-side-rendering",
-      "firstSection": ""
+      "firstSection": "How React 18+ changed the picture"
     },
     {
       "en": "server components",
       "ar": "مكوّنات الخادم",
       "firstPage": "react--client-side-rendering",
-      "firstSection": "",
-      "note": "pages also write: مكوّنات React الخادمية"
-    },
-    {
-      "en": "server‑side state leakage",
-      "ar": "تسرّب الحالة على الخادم",
-      "firstPage": "vanilla--singleton-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "side effects",
-      "ar": "آثار الجانبية",
-      "firstPage": "vanilla--tree-shaking",
-      "firstSection": ""
+      "firstSection": "When you outgrow CSR"
     },
     {
       "en": "signal",
       "ar": "إشارة",
       "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "simple custom mediator",
-      "ar": "وسيط مخصص بسيط",
-      "firstPage": "vanilla--mediator-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "simple state management",
-      "ar": "إدارة حالة بسيطة",
-      "firstPage": "vue--state-management",
-      "firstSection": ""
-    },
-    {
-      "en": "simple store",
-      "ar": "مخزن بسيط",
-      "firstPage": "vue--state-management",
-      "firstSection": ""
+      "firstSection": "Reactive signals"
     },
     {
       "en": "single-file components",
       "ar": "مكوّنات أحادية الملف",
       "firstPage": "vue--script-setup",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "slots",
       "ar": "فتحات",
       "firstPage": "vue--renderless-components",
-      "firstSection": ""
-    },
-    {
-      "en": "social media embeds",
-      "ar": "تضمينات وسائل التواصل اجتماعي",
-      "firstPage": "vanilla--third-party",
-      "firstSection": ""
+      "firstSection": "Renderless components"
     },
     {
       "en": "ssg",
       "ar": "توليد المواقع الساكنة",
       "firstPage": "react--nextjs",
-      "firstSection": ""
+      "firstSection": "Hybrid Rendering"
     },
     {
       "en": "static rendering",
       "ar": "عرض ثابت",
       "firstPage": "react--server-side-rendering",
-      "firstSection": ""
+      "firstSection": "What SSR buys you"
     },
     {
       "en": "streaming",
       "ar": "بث",
       "firstPage": "react--nextjs",
-      "firstSection": ""
+      "firstSection": "App Router والتوجيه وتنظيم الشيفرة"
     },
     {
-      "en": "subclass-factory mixins",
-      "ar": "مزيجات مصنع الأصناف فرعية",
-      "firstPage": "vanilla--mixin-pattern",
-      "firstSection": ""
+      "en": "streaming ssr",
+      "ar": "بث من الخادم",
+      "firstPage": "react--client-side-rendering",
+      "firstSection": "When you outgrow CSR"
     },
     {
       "en": "subject",
       "ar": "موضوع",
       "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "summary",
-      "ar": "خلاصة",
-      "firstPage": "vanilla--view-transitions",
-      "firstSection": ""
-    },
-    {
-      "en": "synchronous notification storms",
-      "ar": "عواصف الإشعارات متزامنة",
-      "firstPage": "vanilla--observer-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "toggle, toggle, toggle",
-      "ar": "تبديل، تبديل، تبديل",
-      "firstPage": "vue--renderless-components",
-      "firstSection": ""
-    },
-    {
-      "en": "trade-offs",
-      "ar": "مقايضات",
-      "firstPage": "vanilla--factory-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "trade-offs and gotchas",
-      "ar": "مفاضلات والمخاطر",
-      "firstPage": "react--hooks-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "tradeoffs",
-      "ar": "مقايضات",
-      "firstPage": "react--incremental-static-rendering",
-      "firstSection": ""
-    },
-    {
-      "en": "tradeoffs worth naming",
-      "ar": "مقايضات تستحق تسمية",
-      "firstPage": "react--client-side-rendering",
-      "firstSection": ""
+      "firstSection": "Introduction"
     },
     {
       "en": "tree shaking",
-      "ar": "إزالة الشيفرة ميتة",
+      "ar": "إزالة الشيفرة الميتة",
       "firstPage": "vanilla--module-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "two directives",
-      "ar": "توجيهان",
-      "firstPage": "react--react-server-components",
-      "firstSection": ""
+      "firstSection": "Bundlers, tree-shaking, and build output"
     },
     {
       "en": "type inference",
       "ar": "استنتاج الأنواع",
       "firstPage": "vue--composables",
-      "firstSection": ""
+      "firstSection": "Composables"
     },
     {
       "en": "vibe coding",
       "ar": "«البرمجة vibes»",
       "firstPage": "react--react-2026",
-      "firstSection": ""
-    },
-    {
-      "en": "video player embeds",
-      "ar": "تضمينات مشغل الفيديو",
-      "firstPage": "vanilla--import-on-interaction",
-      "firstSection": ""
+      "firstSection": "React + الذكاء الاصطناعي: الواجهة الجديدة للبرمجة vibes"
     },
     {
       "en": "view",
       "ar": "عرض",
       "firstPage": "react--presentational-container-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "visibility-based hydration",
-      "ar": "ترطيب المعتمد على ظهور",
-      "firstPage": "react--progressive-hydration",
-      "firstSection": ""
-    },
-    {
-      "en": "vite",
-      "ar": "أو Parcel/RSBuild",
-      "firstPage": "react--react-2026",
-      "firstSection": ""
-    },
-    {
-      "en": "with props",
-      "ar": "مع الخصائص",
-      "firstPage": "vue--provide-inject",
-      "firstSection": ""
-    },
-    {
-      "en": "with provide/inject",
-      "ar": "مع التوفير/الحقن",
-      "firstPage": "vue--provide-inject",
-      "firstSection": ""
-    },
-    {
-      "en": "wrap up",
-      "ar": "خلاصة",
-      "firstPage": "vue--render-functions",
-      "firstSection": ""
-    },
-    {
-      "en": "wrapper hell",
-      "ar": "جحيم الغلّافات",
-      "firstPage": "react--hoc-pattern",
-      "firstSection": ""
-    },
-    {
-      "en": "wrapping up",
-      "ar": "خلاصة",
-      "firstPage": "react--nextjs-vitals",
-      "firstSection": ""
+      "firstSection": "Introduction"
     }
   ]
 }
