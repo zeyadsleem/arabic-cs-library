@@ -2323,6 +2323,19 @@
     "/book/devops-roadmap/projects/hivebox/": "quizzes/devops-roadmap-projects--hivebox.json",
     "/book/algorithms-unplugged/frontmatter/index/": "quizzes/algorithms-unplugged-frontmatter--index.json",
     "/book/algorithms-unplugged/part1/index/": "quizzes/algorithms-unplugged-part1--index.json",
-    "/book/algorithms-unplugged/preface/index/": "quizzes/algorithms-unplugged-preface--index.json"
+    "/book/algorithms-unplugged/preface/index/": "quizzes/algorithms-unplugged-preface--index.json",
+    "/book/select-star-sql/frontmatter/index/": "quizzes/select-star-sql-frontmatter--index.json",
+    "/book/select-star-sql/hiatuses/index/": "quizzes/select-star-sql-hiatuses--index.json",
+    "/book/select-star-sql/beazley/index/": "quizzes/select-star-sql-beazley--index.json",
+    "/book/select-star-sql/innocence/index/": "quizzes/select-star-sql-innocence--index.json",
+    "/book/select-star-sql/longtail/index/": "quizzes/select-star-sql-longtail--index.json",
+    "/book/select-star-sql/questions/index/": "quizzes/select-star-sql-questions--index.json",
+    "/book/pgexercises/basic/index/": "quizzes/pgexercises-basic--index.json",
+    "/book/pgexercises/date/index/": "quizzes/pgexercises-date--index.json",
+    "/book/pgexercises/recursive/index/": "quizzes/pgexercises-recursive--index.json",
+    "/book/pgexercises/arrays/index/": "quizzes/pgexercises-arrays--index.json",
+    "/book/pgexercises/aggregates/index/": "quizzes/pgexercises-aggregates--index.json",
+    "/book/pgexercises/joins/index/": "quizzes/pgexercises-joins--index.json",
+    "/book/pgexercises/updates/index/": "quizzes/pgexercises-updates--index.json"
   }
 }
