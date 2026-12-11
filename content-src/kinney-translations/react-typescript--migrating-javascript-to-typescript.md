@@ -223,7 +223,7 @@ const Form: React.FC<FormProps> = ({ onSubmit }) => {
 };
 ```
 
-### State management (ترحيل إدارة الحالة)
+### State management (إدارة الحالة)
 
 تحويل استدعاءات useState يسير عادة:
 

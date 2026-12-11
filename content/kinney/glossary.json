@@ -510,7 +510,7 @@
     },
     {
       "en": "backend",
-      "ar": "الخلفية",
+      "ar": "الواجهة الخلفية",
       "firstPage": "openclaw--acpx-runtime-plugin"
     },
     {
@@ -1080,7 +1080,7 @@
     },
     {
       "en": "CLS",
-      "ar": "الانزلاق التراكمي للتخطيط",
+      "ar": "الإزاحة التراكمية للتخطيط",
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
@@ -3862,7 +3862,7 @@
     },
     {
       "en": "mixed precision",
-      "ar": "الدقة المختلطة، fp16/bf16",
+      "ar": "الدقة المختلطة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5443,7 +5443,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق وقت التشغيل",
+      "ar": "التحقّق في وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {

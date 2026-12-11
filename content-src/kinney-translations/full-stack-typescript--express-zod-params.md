@@ -21,7 +21,7 @@ const TaskParamsSchema = TaskSchema.pick({ id: true });
 const { id } = TaskParamsSchema.parse(req.params);
 ```
 
-## Query parameters (معاملات البحث)
+## Query parameters (معاملات الاستعلام)
 
 تعمل الفكرة الأساسية نفسها مع معاملات البحث.
 

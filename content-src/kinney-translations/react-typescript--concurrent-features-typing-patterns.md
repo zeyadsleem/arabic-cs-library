@@ -756,7 +756,7 @@ function getPriorityForType(type: Activity['type']): number {
 
 تتبّع أثر الخصائص التزامنية بواسطة TypeScript.
 
-### The metrics (المقاييس التزامنية)
+### The metrics (المقاييس)
 
 ```typescript
 interface ConcurrentMetrics {

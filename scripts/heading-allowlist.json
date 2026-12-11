@@ -166,5 +166,33 @@
     "kind": "clipped-arabic",
     "text": "Examples in Practice (أمثلة عملية)",
     "reason": "Recorded correction: the heading said أمثلة في الممارسة, a literal calque of \"in practice\", while the three other Examples in Practice headings say أمثلة عملية. Shorter on purpose."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/ai-development--claude-code-mcp.md",
+    "kind": "clipped-arabic",
+    "text": "Permissions (الأذونات)",
+    "reason": "Recorded correction: the heading said الصلاحيات while the course's row and every other Permissions heading say الأذونات. Two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/ai-development--mcp-for-claude-code-and-cursor.md",
+    "kind": "clipped-arabic",
+    "text": "Permissions (الأذونات)",
+    "reason": "Recorded correction: same heading family, الصلاحيات -> الأذونات, one word for permissions across the course."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--concurrent-features-typing-patterns.md",
+    "kind": "clipped-arabic",
+    "text": "The metrics (المقاييس)",
+    "reason": "Recorded correction: the heading said المقاييس التزامنية, carrying a word the English heading does not and that the section is not about; the row says metrics = المقاييس."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--migrating-javascript-to-typescript.md",
+    "kind": "clipped-arabic",
+    "text": "State management (إدارة الحالة)",
+    "reason": "Recorded correction: the heading said ترحيل إدارة الحالة, the page's migration title leaking into a section heading whose English is just \"State management\"; the row says إدارة الحالة."
   }
 ]
