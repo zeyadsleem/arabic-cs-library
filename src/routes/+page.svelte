@@ -3,6 +3,7 @@
   import { withBasePath } from '$lib/html.js';
   import { readPosition } from '$lib/reading.js';
   import { scrollEdges } from '$lib/scroll-edges.js';
+  import { countedNoun } from '$lib/arabic-count.js';
 
   const cloth = {
     foundations: '#31405a',
@@ -74,6 +75,64 @@
       blocked: 'badge--blocked',
       reference: 'badge--reference',
     })[book.status] || 'badge--planned';
+
+  // The counts on this page change as the library grows, so the noun after each
+  // number is chosen from the number itself. "كتاباً" is right for 60 and wrong
+  // for 0, 1 and 2.
+  const completeBooks = $derived(
+    countedNoun(translated.length, {
+      zero: 'كتاب مكتمل',
+      one: 'كتاب واحد مكتمل',
+      two: 'كتابان مكتملان',
+      few: 'كتب مكتملة',
+      many: 'كتاباً مكتملاً',
+    })
+  );
+  const inProgressBooks = $derived(
+    countedNoun(inProgress.length, {
+      zero: 'كتاب قيد الإنجاز',
+      one: 'كتاب واحد قيد الإنجاز',
+      two: 'كتابان قيد الإنجاز',
+      few: 'كتب قيد الإنجاز',
+      many: 'كتاباً قيد الإنجاز',
+    })
+  );
+  const pageCount = $derived(
+    countedNoun(totalPages, {
+      zero: 'صفحة مترجمة',
+      one: 'صفحة مترجمة واحدة',
+      two: 'صفحتان مترجمتان',
+      few: 'صفحات مترجمة',
+      many: 'صفحة مترجمة',
+    })
+  );
+  const sectionCount = $derived(
+    countedNoun(library.sections.length, {
+      zero: 'قسم للقراءة',
+      one: 'قسم واحد للقراءة',
+      two: 'قسمان للقراءة',
+      few: 'أقسام للقراءة',
+      many: 'قسماً للقراءة',
+    })
+  );
+  const queuedSources = $derived(
+    countedNoun(queued.length, {
+      zero: 'مصدر في الطابور',
+      one: 'مصدر واحد في الطابور',
+      two: 'مصدران في الطابور',
+      few: 'مصادر في الطابور',
+      many: 'مصدراً في الطابور',
+    })
+  );
+  const visibleBooks = $derived(
+    countedNoun(visible.length, {
+      zero: 'لا كتاب',
+      one: 'كتاب واحد',
+      two: 'كتابان',
+      few: 'كتب',
+      many: 'كتاباً',
+    })
+  );
 </script>
 
 <svelte:head>
@@ -89,22 +148,22 @@
     </p>
     <div class="intro__stats">
       <span class="stat"
-        ><b>{translated.length}</b><span>كتاباً مكتملاً</span></span
+        ><b>{translated.length}</b><span>{completeBooks}</span></span
       >
       {#if inProgress.length}
         <span class="stat"
-          ><b>{inProgress.length}</b><span>كتاباً قيد الإنجاز</span></span
+          ><b>{inProgress.length}</b><span>{inProgressBooks}</span></span
         >
       {/if}
       <span class="stat"
         ><b>{totalPages.toLocaleString('en-US')}</b
-        ><span>صفحة مترجمة</span></span
+        ><span>{pageCount}</span></span
       >
       <span class="stat"
-        ><b>{library.sections.length}</b><span>قسماً للقراءة</span></span
+        ><b>{library.sections.length}</b><span>{sectionCount}</span></span
       >
       <span class="stat"
-        ><b>{queued.length}</b><span>مصدراً في الطابور</span></span
+        ><b>{queued.length}</b><span>{queuedSources}</span></span
       >
     </div>
 
@@ -150,7 +209,7 @@
       aria-label="تبديل طريقة العرض"
       >{view === 'grid' ? 'عرض قائمة' : 'عرض شبكة'}</button
     >
-    <span class="catalogue__count">{visible.length} كتاباً</span>
+    <span class="catalogue__count">{visible.length} {visibleBooks}</span>
   </div>
 
   {#if view === 'grid'}
