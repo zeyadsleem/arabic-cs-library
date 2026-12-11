@@ -43,6 +43,28 @@ test('a chapter page is checked against every section file beside its index', ()
   );
 });
 
+test('a section whose source ships as .xhtml as well as .md is read in both', () => {
+  // sicp keeps footnotes in the .xhtml only, so a page whose gloss is defined
+  // in a footnote missed when the checker stopped at the Markdown.
+  const result = check('sicp');
+  assert.equal(result.pagesWithoutSource.length, 8, 'front matter pages have no source');
+  assert.ok(
+    result.sourcesChecked >= 60,
+    `expected the .xhtml renderings to be read, got ${result.sourcesChecked} source files`,
+  );
+});
+
+test('a chapter kept flat beside the other chapters is read in full', () => {
+  // ocaml-cs3110 has no chapter directories: chapter--section.md sits beside
+  // the other chapters, so an index page had nothing to read.
+  const result = check('ocaml-cs3110');
+  assert.equal(result.pagesWithoutSource.length, 0, 'every chapter page should resolve its sections');
+  assert.ok(
+    result.glosses >= 40,
+    `expected the flat chapter files to be read, got ${result.glosses} glosses`,
+  );
+});
+
 test('a chapter whose sections are HTML is read in full too', () => {
   const result = check('pgexercises');
   assert.equal(result.pagesWithoutSource.length, 0, 'every page should resolve a source');
