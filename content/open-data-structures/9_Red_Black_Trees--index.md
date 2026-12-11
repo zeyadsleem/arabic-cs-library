@@ -171,7 +171,7 @@ $$
 
 وتأخذ طريقة $ \mathtt{insertFixup(u)}$ زمنًا ثابتًا في كل تكرار، وكل تكرار إما يُنهي العمل أو ينقل $ \mathtt{u}$ إلى قاعدة الشجرة. ومن ثمّ تنتهي طريقة $ \mathtt{insertFixup(u)}$ بعد $ O(\log \ensuremath{\mathtt{n}})$ تكرارًا في $ O(\log \ensuremath{\mathtt{n}})$ .
 
-## 9.2.4 Removal (الإزالة)
+## 9.2.4 Removal (الحذف)
 
 عملية $ \mathtt{remove(x)}$ في RedBlackTree هي أصعب العمليات تنفيذًا، وهذا ينطبق على جميع نسخ أشجار الأحمر والأسود المعروفة. ومثل عملية $ \mathtt{remove(x)}$ في BinarySearchTree تمامًا، تنحصر هذه العملية في العثور على عقدة $ \mathtt{w}$ ذات ابن واحد فقط، $ \mathtt{u}$ ، وإخراج العقدة $ \mathtt{w}$ من الشجرة بحيث يجعل $ \mathtt{w.parent}$ ابنه هو $ \mathtt{u}$ . والمشكلة هنا هي أن $ \mathtt{w}$ إذا كان أسود، فإن خاصية ارتفاع الأسود ستُخالف الآن عند $ \mathtt{w.parent}$ . يمكننا تفادي هذه المشكلة مؤقتًا بإضافة $ \mathtt{w.colour}$ إلى $ \mathtt{u.colour}$ . وبالطبع، فإن هذا يُدخل مشكلتين أخريين: (1) إذا كانت $ \mathtt{u}$ و$ \mathtt{w}$ كلتاهما سوداوين في البداية، فإن $ \ensuremath{\mathtt{u.colour}}+\ensuremath{\mathtt{w.colour}}=2$ (الأسود المزدوج، double black)، وهي صبغة غير صالحة. وإذا كان $ \mathtt{w}$ أحمر، فيستبدل بعقدة سوداء $ \mathtt{u}$ ، وقد تخالف خاصية الميل إلى اليسار عند $ \ensuremath{\mathtt{u.parent}}$ . ويمكن حل المشكلتين معًا باستدعاء طريقة $ \mathtt{removeFixup(u)}$ .
 

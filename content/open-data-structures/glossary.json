@@ -4,6 +4,12 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "addition",
+      "ar": "إضافة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1 The Need for Efficiency"
+    },
+    {
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "1_Introduction--index",
@@ -20,6 +26,18 @@
       "ar": "بت",
       "firstPage": "1_Introduction--index",
       "firstSection": "1.1.0.0.4 The solution:"
+    },
+    {
+      "en": "block store",
+      "ar": "مخزن الكتل",
+      "firstPage": "14_External_Memory_Searchin--index",
+      "firstSection": "14.1 The Block Store"
+    },
+    {
+      "en": "breadth-first search",
+      "ar": "بحث بالعرض أوّلًا",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3.1 Breadth-First Search"
     },
     {
       "en": "byte",
@@ -40,10 +58,22 @@
       "firstSection": "5.1 ChainedHashTable: التجزئة بالتسلسل"
     },
     {
+      "en": "comparison-based sorting",
+      "ar": "ترتيب مبني على المقارنات",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1 Comparison-Based Sorting"
+    },
+    {
       "en": "complexity",
       "ar": "تعقيد",
       "firstPage": "1_Introduction--index",
       "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "counting sort",
+      "ar": "ترتيب عدّي",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.2.1 Counting Sort"
     },
     {
       "en": "delete",
@@ -52,10 +82,28 @@
       "firstSection": ""
     },
     {
+      "en": "depth-first search",
+      "ar": "بحث بالعمق أوّلًا",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3.2 Depth-First Search"
+    },
+    {
       "en": "edge",
       "ar": "ضلع",
       "firstPage": "12_Graphs--index",
       "firstSection": ""
+    },
+    {
+      "en": "footnotes",
+      "ar": "حواشي",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "graph traversal",
+      "ar": "اجتياز الرسوم البيانية",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3 Graph Traversal"
     },
     {
       "en": "hash function",
@@ -74,6 +122,12 @@
       "ar": "كومة",
       "firstPage": "1_Introduction--index",
       "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "heap sort",
+      "ar": "ترتيب بالكومة",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": ""
     },
     {
       "en": "implementation",
@@ -112,6 +166,12 @@
       "firstSection": ""
     },
     {
+      "en": "merge sort",
+      "ar": "ترتيب بالدمج",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1 Comparison-Based Sorting"
+    },
+    {
       "en": "node",
       "ar": "عقدة",
       "firstPage": "1_Introduction--index",
@@ -130,6 +190,24 @@
       "firstSection": "1.2 Interfaces"
     },
     {
+      "en": "quicksort",
+      "ar": "ترتيب سريع",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1.2 Quicksort"
+    },
+    {
+      "en": "radix sort",
+      "ar": "ترتيب جذري",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.2.2 Radix-Sort"
+    },
+    {
+      "en": "removal",
+      "ar": "حذف",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": ""
+    },
+    {
       "en": "root",
       "ar": "جذر",
       "firstPage": "2_Array_Based_Lists--index",
@@ -137,6 +215,12 @@
     },
     {
       "en": "search",
+      "ar": "بحث",
+      "firstPage": "1_Introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "searching",
       "ar": "بحث",
       "firstPage": "1_Introduction--index",
       "firstSection": ""

@@ -261,7 +261,7 @@ source: https://opendatastructures.org/ods-java/12_Graphs.html
 
 [opendatastructures.org](http://opendatastructures.org/)
 
-## 12.4 Discussion and Exercises (نقاشٌ وتمارين)
+## 12.4 Discussion and Exercises (مناقشة والتمارين)
 
 تضخّم المبرهنتان 12.3 و12.4 نوعًا ما تقديرَ زمن تشغيل خوارزميتَي البحث بالعمق أوّلًا والبحث بالعرض أوّلًا. عرِّف $ \ensuremath{\mathtt{n}}_{\ensuremath{\mathtt{r}}}$ بأنّه عدد الرؤوس، $ \mathtt{i}$، في $ G$ التي يوجد مسارٌ من $ \mathtt{r}$ إلى $ \mathtt{i}$ . وعرِّف $ \ensuremath{\mathtt{m}}_\ensuremath{\mathtt{r}}$ بأنّه عدد الأضلاع التي تكون هذه الرؤوس مصادرَ لها. عندئذٍ تكون المبرهنة التالية بيانًا أدقّ لزمن تشغيل خوارزميتَي البحث بالعرض أوّلًا والبحث بالعمق أوّلًا. (وهذه الصياغةُ الأدقّ لزمن التشغيل مفيدةٌ في بعض التطبيقات لهاتين الخوارزميتين المبيَّنة في التمارين.) **المبرهنة 12.5** *إذا قُدِّم لها كمدخل رسمٌ بياني (Graph)، $ \mathtt{g}$، منفَّذ ببنية بيانات AdjacencyLists، فإنّ خوارزميات $ \mathtt{bfs(g,r)}$ و $ \mathtt{dfs(g,r)}$ و $ \mathtt{dfs2(g,r)}$ تعمل كلٌّ منها في $ O(\ensuremath{\mathtt{n}}_{\ensuremath{\mathtt{r}}}+\ensuremath{\mathtt{m}}_{\ensuremath{\mathtt{r}}})$ زمن.*
 
