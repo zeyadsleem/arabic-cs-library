@@ -33,7 +33,10 @@ const translate=text=>{
  if(!/[a-zA-Z]{2}/.test(trimmed))return text;
  const translated=translations[hash(trimmed)];
  if(!translated)throw new Error(`Missing translation: ${trimmed.slice(0,100)}`);
- return text.replace(trimmed,escape(translated));
+ // A gloss written **English (عربي)** becomes a structured strong tag; everything
+ // else stays escaped text, so a translation can never inject markup.
+ const html=escape(translated).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+ return text.replace(trimmed,html);
 };
 if(lessons.length!==38||titles.length!==38)throw new Error('The complete course must have 38 lessons');
 fs.rmSync(outputDir,{recursive:true,force:true});
@@ -103,5 +106,12 @@ for(const lesson of lessons){
  // Filenames follow the library's <chapter>--<section>.md convention.
  chapter.sections.push({slug,title,order:lesson.number-1});
 }
+// The glossary is a deliverable of the course, so the builder emits it from the
+// source file next to the translations rather than anyone hand-writing the built copy.
+const glossarySource=path.join(sourceDir,'glossary.json');
+if(!fs.existsSync(glossarySource))throw new Error('Missing glossary source: content-src/frontend-architecture/glossary.json');
+const glossary=JSON.parse(fs.readFileSync(glossarySource,'utf8'));
+glossary.terms=[...glossary.terms].sort((a,b)=>a.en.localeCompare(b.en));
+fs.writeFileSync(path.join(outputDir,'glossary.json'),JSON.stringify(glossary,null,2)+'\n');
 fs.writeFileSync(path.join(root,'content/frontend-architecture-structure.json'),JSON.stringify({chapters},null,2)+'\n');
 console.log(`frontend-architecture: ${lessons.length} complete lessons in ${chapters.length} modules`);
