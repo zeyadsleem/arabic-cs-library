@@ -147,7 +147,7 @@ return <ul>{todos.map(t => <li key={t.id}>{t.title}</li>)}</ul>;
 
 *(لمزيد من القراءة حول أنماط التطوير بمساعدة الذكاء الاصطناعي، راجع مقالة a16z حول أنماط المطوّرين الناشئة[54](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era/#:~:text=Now%2C%20that%20dynamic%20is%20shifting,intent%20and%20their%20chosen%20stack)[68](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era/#:~:text=composable%2C%20stack,both%20get%20working%20scaffolds%20instantly)، ولتنفيذ الذكاء الاصطناعي في واجهات React، راجع دليل Patterns.dev «أنماط واجهات الذكاء الاصطناعي»[62](https://www.patterns.dev/react/ai-ui-patterns/#:~:text=Building%20AI,for%20building%20polished%20chat%20UIs)[63](https://www.patterns.dev/react/ai-ui-patterns/#:~:text=AI,and%20stream%20responses%20in%20real).)*
 
-## Conclusion (الخاتمة)
+## Conclusion (الخلاصة)
 
 يقدّم React في عام 2026 وفرة من الخيارات، وقد تكون مثيرة ومرهقة في الوقت نفسه. وقد استعرض هذا الدليل ذات الرأي القرارات الرئيسية التي ستواجهها:
 

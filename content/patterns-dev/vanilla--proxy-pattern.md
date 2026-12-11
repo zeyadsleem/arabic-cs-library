@@ -198,7 +198,7 @@ personProxy.name = "Jane Doe";
 
 [افتح CodeSandbox](https://codesandbox.io/embed/gallant-violet-o1hjx)
 
-## Tradeoffs (المفاضلات)
+## Tradeoffs (المقايضات)
 
 الوسطاء طريقة قوية لإضافة التحكم في سلوك كائن ما. وللوسيط حالات استخدام متنوعة: فيمكنه المساعدة في التحقق من صحة البيانات، والتنسيق، والإشعارات، أو التصحيح الأخطاء.
 
