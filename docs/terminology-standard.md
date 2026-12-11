@@ -376,6 +376,16 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 The same lesson sits one layer below the built page, in the fragment itself. Of the 183 links that looked dead in the built html, 26 had a percent-encoded fragment (`#42-architectural-overview-%D9%86%D8%B8...`) while the id on the page is plain Arabic. The decoded form matched a real id every time, and a browser decodes a fragment before comparing it with ids, so those links work: the real population was 157. A string comparison is not the reader's experience. When a link "fails", check what the reader's browser would resolve before counting it, and do not repair an encoded fragment into a plain one for a checker's benefit.
 
+### A number pair reverses when Arabic precedes it, not when the separator is neutral
+
+This one is easy to get wrong from the algorithm alone, so the test is stated as a question: **is there an Arabic letter before the first number?** If yes, the pair renders reversed.
+
+The mechanism, in two lines. UBA rule W2 turns a European number into an Arabic number when the nearest preceding strong character is an Arabic letter. Once both numbers are Arabic numbers, W4's merge of two European numbers around a single separator never fires, so the separator resolves to the paragraph direction and the two numbers swap. When the preceding strong character is Latin, W2 does not apply, W4 does, and the pair stays left to right.
+
+Measured in Chrome, same characters throughout: `1-1000` after Latin renders 1-1000; after Arabic it renders 1000-1; `الشكل 2-1` renders `الشكل 1-2`; `2020-01-01` renders 01-01-2020; `1–5` with an en dash renders 5–1. So a tight hyphen is not safe in Arabic prose, and the separator is not the test. Latin identifiers that touch the digits (`x86-64`, `UTF-8`) are safe because the preceding strong character is Latin, which is why they stay out of any count.
+
+A count taken on the separator therefore measures the wrong thing. Count the pairs that Arabic precedes, then split them: a range, a date, a phone number, a figure or table number, and a section or version number are five different repairs, and a reversed date or phone number is a wrong fact on the page rather than an awkward read.
+
 ## Terms settled, and the residuals we accept
 
 Each line here is a decision, not a preference. Read it before you "fix" one of these words.
