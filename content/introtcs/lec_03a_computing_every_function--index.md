@@ -347,7 +347,7 @@ ADD([1,1,1,0,0],[1,0,0,0,0]);;
 لكل $n\in \N$، لتكن $ADD_n:\{0,1\}^{2n}\rightarrow \{0,1\}^{n+1}$ الدالة التي، عند إعطائها $x,x'\in \{0,1\}^n$، تحسب تمثيل مجموع العددين اللذين يمثّلهما $x$ و$x'$. عندئذٍ يوجد ثابت $c \leq 30$ بحيث لكل $n$ يوجد برنامج NAND-CIRC من $cn$ سطرًا على الأكثر يحسب $ADD_n$.^[يمكن تحسين قيمة $c$ إلى $9$، انظر [halffulladderex](#halffulladderex){.ref}.]
 
 
-![/images/introtcs/lec_03a_computing_every_function-1.webp](/images/introtcs/original-addnumberoflines.webp){#addnumoflinesfig .margin  }
+![منحنى يبيّن عدد أسطر برنامج NAND-CIRC الذي يجمع عددين من n بت بدلالة n، وينمو خطيًا](/images/introtcs/original-addnumberoflines.webp){#addnumoflinesfig .margin  }
 
 
 وبعد أن يتوفّر لدينا الجمع، يمكننا استعمال خوارزمية المدرسة الابتدائية للحصول على الضرب أيضًا، وبذلك نحصل على المبرهنة التالية:
@@ -451,7 +451,7 @@ $$
 $L(k) \leq 2\cdot 4 (2^{k-1}-1) + 4 = 4(2^k - 1)$ وهو ما كنا نريد إثباته.
 انظر [lookuplinesfig](#lookuplinesfig){.ref} لتجد رسمًا بيانيًا لعدد الأسطر الفعلي في تنقيذنا لدالة $LOOKUP_k$.
 
-![/images/introtcs/lec_03a_computing_every_function-2.webp](/images/introtcs/original-lookup_numlines.webp){#lookuplinesfig .margin  }
+![منحنى يبيّن عدد أسطر تنفيذ دالة LOOKUP بدلالة طول الفهرس k، وينمو بمقدار يقارب ثلاثة أمثال 2^k](/images/introtcs/original-lookup_numlines.webp){#lookuplinesfig .margin  }
 
 
 ## Computing _every_ function { #seccomputeallfunctions } (حساب _كل_ دالة { #seccomputeallfunctions })
@@ -585,7 +585,7 @@ $$
 g(a)_b = f(ab) \;. \label{eqcomputefusinggeffcircuit}
 $$
 
-![/images/introtcs/lec_03a_computing_every_function-3.webp](/images/introtcs/original-efficient_circuit_allfunc.webp){#efficient_circuit_allfuncfig}
+![طريقة حساب دالة على مدخل مقسوم إلى جزأين: يُحسب أوّلًا سلسلة طويلة تضمّ قيم الدالة على كل المدخلات التي تبدأ بالجزء الأول، ثم يُقرأ منها الموضع الذي يحدّده الجزء الثاني](/images/introtcs/original-efficient_circuit_allfunc.webp){#efficient_circuit_allfuncfig}
 
 
 تعني [eqcomputefusinggeffcircuit](#eqcomputefusinggeffcircuit){.eqref} أنّ لكل $x\in \{0,1\}^n$، إذا كتبنا $x=ab$ مع $a\in \{0,1\}^k$ و$b\in \{0,1\}^{n-k}$، فإننا نستطيع حساب $f(x)$ بحساب النص $T=g(a)$ الطويل من $2^{n-k}$ أولًا، ثم بحساب $LOOKUP_{n-k}(T\;,\; b)$ لاسترجاع العنصر من $T$ عند الموضع المقابل لـ $b$ (انظر [efficient_circuit_allfuncfig](#efficient_circuit_allfuncfig){.ref}).
@@ -609,7 +609,7 @@ $\{0,1\}^k$ على $\{0,1\}$.
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-4.webp](/images/introtcs/original-computemanyfunctions.webp){#computemanyfunctionsfig .margin }
+![حساب مجموعة من الدوال بكلفة أقل: تُحسب الدوال المختلفة مرة واحدة ثم تُنسخ قيمها إلى البقية](/images/introtcs/original-computemanyfunctions.webp){#computemanyfunctionsfig .margin }
 
 في حالتنا، ولأنّ عدد الدوال المتمايزة التي تُسقط $\{0,1\}^k$ على $\{0,1\}$ هو $2^{2^k}$ على الأكثر، يمكننا حساب الدالة $g$ (وبالتالي أيضًا $f$ بموجب [eqcomputefusinggeffcircuit](#eqcomputefusinggeffcircuit){.eqref}) باستعمال
 $$O(2^{2^k} \cdot 2^k + 2^{n-k}) \label{eqboundoncostg}$$
@@ -691,7 +691,7 @@ $$
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-5.webp](/images/introtcs/original-deltafunc.webp){#deltafuncfig .margin }
+![دائرة بسيطة بعدد خطّي من البوابات تحسب دالة تساوي سلسلة معيّنة: تُخرج 1 إذا كان المدخل هو تلك السلسلة بالضبط](/images/introtcs/original-deltafunc.webp){#deltafuncfig .margin }
 
 
 ## The class $SIZE_{n,m}(s)$ {#secdefinesizeclasses } (الصنف $SIZE_{n,m}$) {#secdefinesizeclasses }
@@ -735,7 +735,7 @@ $$
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-6.webp](/images/introtcs/original-cucumber.webp){#cucumberfig .margin  }
+![مثال على خطأ في التصنيف: سؤال لا معنى له من نوع «هل الخيار زوجي أم فردي؟»، ومثله الخلط بين الدوال والبرامج](/images/introtcs/original-cucumber.webp){#cucumberfig .margin  }
 
 
 يمكن صياغة النتائج التي رأيناها في هذا الفصل على صورة أنّ $ADD_n \in SIZE_{2n,n+1}(100 n)$
