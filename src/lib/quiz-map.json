@@ -516,6 +516,7 @@
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": "quizzes/hpbn-primer-on-latency-and-bandwidth--index.json",
     "/book/hpbn/primer-on-web-performance/index/": "quizzes/hpbn-primer-on-web-performance--index.json",
     "/book/hpbn/server-sent-events-sse/index/": "quizzes/hpbn-server-sent-events-sse--index.json",
+    "/book/hpbn/websocket/index/": "quizzes/hpbn-websocket--index.json",
     "/book/hpbn/wifi/index/": "quizzes/hpbn-wifi--index.json",
     "/book/hpbn/xmlhttprequest/index/": "quizzes/hpbn-xmlhttprequest--index.json",
     "/book/introtcs/lec_00_0_preface/index/": "quizzes/introtcs-lec_00_0_preface--index.json",
