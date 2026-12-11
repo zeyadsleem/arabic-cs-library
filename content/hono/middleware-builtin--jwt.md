@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/jwt
 lang: ar
 ---
 
-يوفر وسيط مصادقة JWT (JWT Auth Middleware) المصادقة عبر التحقق من الرمز المميز (token) باستخدام JWT.
+يوفر وسيط مصادقة JWT (JWT Auth Middleware) المصادقة عبر التحقق من token (الرمز المميز) باستخدام JWT.
 ستتحقق البرمجية الوسيطة من `Authorization` الترويسة إذا `cookie` لم يُضبط الخيار. يمكنك تخصيص اسم الترويسة (header) باستخدام `headerName` خيار.
 
 يجب أن يحتوي رأس التخويل (Authorization) المُرسل من العميل على مخطط (scheme) محدد.
@@ -99,7 +99,7 @@ app.use('/auth/*', (c, next) => {
 
 ### <Badge type="info" text="optional" /> `headerName`: `string`
 
-اسم الرأس (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
+اسم الرأس (header) الذي يُبحث فيه عن token (الرمز المميز) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
 ```ts
 app.use(
@@ -142,12 +142,12 @@ app.use(
 
 #### <Badge type="info" text="optional" /> VerifyOptions.nbf: `boolean`
 
-الـ `nbf` سيتم التحقق من مُطالَبة (claim) "عدم الاستخدام قبل" (not before) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `nbf` سيتم التحقق من claim (مُطالَبة) "عدم الاستخدام قبل" (not before) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
 #### <Badge type="info" text="optional" /> VerifyOptions.iat: `boolean`
 
-الـ `iat` سيتم التحقق من مُطالَبة (claim) وقت الإصدار (issued at) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `iat` سيتم التحقق من claim (مُطالَبة) issued at (وقت الإصدار) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
 #### <Badge type="info" text="optional" /> VerifyOptions.exp: `boolean`
 
-الـ `exp` سيتم التحقق من مُطالَبة (claim) وقت الانتهاء (expiration time) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `exp` سيتم التحقق من claim (مُطالَبة) expiration time (وقت الانتهاء) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.

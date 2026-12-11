@@ -84,7 +84,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> realm: `string`
 
-اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `"Secure Area"`.  
+اسم realm (نطاق المجال)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `"Secure Area"`.  
 اعرف المزيد: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate#directives
 
 ### <Badge type="info" text="optional" /> `hashFunction`: `Function`

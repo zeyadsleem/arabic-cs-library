@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«إذا أردت التحقق من قيمة الرمز المميز (token) بنفسك، فحدد verifyToken خيار؛ إرجاع true يعني أنه مقبول»، كما في مثال dynamic-token."
+      "explanation": "«إذا أردت التحقق من قيمة token (الرمز المميز) بنفسك، فحدد verifyToken خيار؛ إرجاع true يعني أنه مقبول»، كما في مثال dynamic-token."
     },
     {
       "id": "per-method-token",

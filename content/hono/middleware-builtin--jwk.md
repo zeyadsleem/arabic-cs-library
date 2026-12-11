@@ -145,7 +145,7 @@ app.use(
 
 ### <Badge type="danger" text="required" /> alg: `AsymmetricAlgorithm[]`
 
-مصفوفة من الخوارزميات غير المتماثلة (asymmetric) المسموح بها والمستخدمة للتحقق من الرمز المميز (token).
+مصفوفة من الخوارزميات غير المتماثلة (asymmetric) المسموح بها والمستخدمة للتحقق من token (الرمز المميز).
 
 الأنواع المتاحة هي `RS256` | `RS384` | `RS512` | `PS256` | `PS384` | `PS512` | `ES256` | `ES384` | `ES512` | `EdDSA`.
 
@@ -167,7 +167,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `headerName`: `string`
 
-اسم الرأس (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
+اسم الرأس (header) الذي يُبحث فيه عن token (الرمز المميز) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
 ### <Badge type="info" text="optional" /> realm: `string`
 
@@ -189,12 +189,12 @@ app.use(
 
 #### <Badge type="info" text="optional" /> VerifyOptions.nbf: `boolean`
 
-الـ `nbf` سيتم التحقق من مُطالَبة (claim) "عدم الاستخدام قبل" (not before) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `nbf` سيتم التحقق من claim (مُطالَبة) "عدم الاستخدام قبل" (not before) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
 #### <Badge type="info" text="optional" /> VerifyOptions.iat: `boolean`
 
-الـ `iat` سيتم التحقق من مُطالَبة (claim) وقت الإصدار (issued at) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `iat` سيتم التحقق من claim (مُطالَبة) issued at (وقت الإصدار) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
 #### <Badge type="info" text="optional" /> VerifyOptions.exp: `boolean`
 
-الـ `exp` سيتم التحقق من مُطالَبة (claim) وقت الانتهاء (expiration time) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
+الـ `exp` سيتم التحقق من claim (مُطالَبة) expiration time (وقت الانتهاء) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.

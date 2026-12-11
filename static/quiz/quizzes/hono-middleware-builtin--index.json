@@ -65,7 +65,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "realm: «اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة»، وقيمته الافتراضية Secure Area."
+      "explanation": "realm: «اسم realm (نطاق المجال)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة»، وقيمته الافتراضية Secure Area."
     }
   ]
 }

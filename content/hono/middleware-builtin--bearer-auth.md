@@ -80,7 +80,7 @@ app.on(privilegedMethods, '/api/page/*', async (c, next) => {
 // Define handlers for GET, POST, etc.
 ```
 
-إذا أردت التحقق من قيمة الرمز المميز (token) بنفسك، فحدد `verifyToken` خيار؛ إرجاع `true` يعني أنه مقبول.
+إذا أردت التحقق من قيمة token (الرمز المميز) بنفسك، فحدد `verifyToken` خيار؛ إرجاع `true` يعني أنه مقبول.
 
 ```ts
 const app = new Hono()
@@ -103,7 +103,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> realm: `string`
 
-اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `""`.
+اسم realm (نطاق المجال)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `""`.
 اعرف المزيد: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate#directives
 
 ### <Badge type="info" text="optional" /> prefix: `string`
