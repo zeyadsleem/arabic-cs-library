@@ -60,7 +60,7 @@ whileStmt      → "while" "(" expression ")" statement ;
 block          → "{" declaration* "}" ;
 ```
 
-لاحظ أنّ `block` قاعدة جملة، لكنها تُستخدم أيضاً ك**nonterminal (طرف غير طرفي)** في
+لاحظ أنّ `block` قاعدة جملة، لكنها تُستخدم أيضاً ك**nonterminal (رمز غير نهائي)** في
 بعض القواعد الأخرى لأشياء مثل أجسام الدوال.
 
 ### Expressions (التعبيرات)
