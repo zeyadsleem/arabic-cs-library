@@ -563,6 +563,9 @@ function printRecord(record, { verbose }) {
   console.log(`  ${record.ar}${tag}`);
   console.log(`      ${terms}`);
   if (!verbose) return;
+  for (const hit of record.prose_hits || []) {
+    console.log(`      ${hit.file}:${hit.line}   ${hit.term} glossed there, ${hit.other} named on the line`);
+  }
   for (const page of record.samePage) {
     for (const pair of page.pairs) {
       const lines = Object.entries(pair.lines)
@@ -595,6 +598,7 @@ function main() {
           courses,
           gloss_sites: siteCount,
           colliding_names: collisions.length,
+          prose_names: notes.filter((record) => record.class === 'prose').length,
           same_book_names: notes.filter((record) => record.class === 'course').length,
           cross_course_names: notes.filter((record) => record.class === 'cross').length,
           names_with_two_terms: collisions.length + notes.length,
@@ -617,8 +621,14 @@ function main() {
   for (const record of collisions.slice(0, limit)) printRecord(record, { verbose: true });
   if (collisions.length > limit) console.log(`  … ${collisions.length - limit} more`);
   console.log('');
+  const prose = notes.filter((record) => record.class === 'prose');
   const sameBook = notes.filter((record) => record.class === 'course');
   const crossCourse = notes.filter((record) => record.class === 'cross');
+  console.log(`SENSES THAT MEET IN THE PROSE OF ONE BOOK (${prose.length})`);
+  if (!prose.length) console.log('  none');
+  for (const record of prose.slice(0, limit)) printRecord(record, { verbose: true });
+  if (prose.length > limit) console.log(`  … ${prose.length - limit} more`);
+  console.log('');
   console.log(`TWO TERMS IN THE SAME BOOK, ON DIFFERENT PAGES (${sameBook.length})`);
   if (!sameBook.length) console.log('  none');
   for (const record of sameBook.slice(0, limit)) printRecord(record, { verbose: true });
