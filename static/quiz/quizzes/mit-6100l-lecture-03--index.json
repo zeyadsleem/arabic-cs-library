@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "الصفحة تضع تحت Topics: «program flow (مسار البرنامج): control flow (التحكّم في المسار)، وloops (التكرارات)»."
+      "explanation": "الصفحة تضع تحت Topics: «control flow (تدفق التحكم)» و«loops (الحلقات)» في مسار البرنامج."
     },
     {
       "id": "lecture-3-reading",
@@ -65,7 +65,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "الصفحة تضع المقابل العربي صراحة: «control flow (التحكّم في المسار)» إلى جانب loops (التكرارات)."
+      "explanation": "الصفحة تضع المقابل العربي صراحة: «control flow (تدفق التحكم)» إلى جانب loops (التكرارات)."
     }
   ]
 }
