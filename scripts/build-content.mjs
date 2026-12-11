@@ -508,6 +508,10 @@ const run = () => {
     const glossaryFile = path.join(contentDir, entry.name, 'glossary.json');
     if (!fs.existsSync(glossaryFile)) continue;
     const glossary = JSON.parse(fs.readFileSync(glossaryFile, 'utf8'));
+    // The authored file carries an "updated" date. It tells a reader nothing and
+    // it churns this shared generated file on every glossary edit, which is how a
+    // stale rebuild hid 391 corrected terms. Keep the date in content/, drop it here.
+    delete glossary.updated;
     glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
     glossaries[entry.name] = glossary;
   }

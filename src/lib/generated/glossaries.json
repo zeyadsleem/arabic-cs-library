@@ -2,7 +2,6 @@
   "algorithms-unplugged": {
     "course": "algorithms-unplugged",
     "source": "Algorithms Unplugged",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "array",
@@ -603,7 +602,6 @@
   "aosabook": {
     "course": "aosabook",
     "source": "The Architecture of Open Source Applications, Volumes 1 and 2",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "2D graphics",
@@ -7414,7 +7412,6 @@
   "crafting-interpreters": {
     "course": "crafting-interpreters",
     "source": "Crafting Interpreters",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstract method",
@@ -10673,7 +10670,6 @@
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstractions",
@@ -13068,7 +13064,6 @@
   "mit-6100l": {
     "course": "mit-6100l",
     "source": "6.100L Introduction to CS and Programming using Python",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "absence of a value",
@@ -15626,7 +15621,6 @@
   "mooc": {
     "course": "mooc",
     "source": "Programming 1 (University of Helsinki MOOC)",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "actual",
@@ -16329,7 +16323,6 @@
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstraction",
@@ -18815,7 +18808,6 @@
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "Ackermann function",
@@ -19452,7 +19444,6 @@
   "use-the-index-luke": {
     "course": "use-the-index-luke",
     "source": "Use The Index, Luke! by Markus Winand",
-    "updated": "2026-12-11",
     "terms": [
       {
         "en": "access predicate",
