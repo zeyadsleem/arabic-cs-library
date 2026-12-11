@@ -491,6 +491,58 @@ wrong for a duplicated Latin gloss. Until the gate learns the difference, the
 heading stays as it is: allowlisting it would also excuse the Arabic change in the
 same heading, which is worse than the nesting.
 
+## Open rulings, waiting on the owner
+
+These are the families the kinney pass could not settle from the source. Each one
+is written with its counts and with what I would pick, so a single sitting can
+close them; the sites are untouched until then.
+
+**locator against selector (kinney, 6 locator gloss sites).** The glossary carries
+two rows with one Arabic name: `locator = المحدِّد` and `selector = المحدِّد`. In the
+testing course a reader meets both, and 15 sites already write Playwright's
+locator as محدِّد الموقع while the CSS selector pages use المحدِّد. Proposed:
+locator = محدِّد الموقع, selector = المحدِّد, and the six locator gloss sites that say
+المحدِّد move to محدِّد الموقع. This is the collision the standard exists to catch,
+and the pages have already half-decided it.
+
+**microfrontends (32 sites الواجهات المصغّرة against 15 الواجهات الأمامية الدقيقة).**
+The row says the latter. Proposed: الواجهات المصغّرة, because micro is the head
+word being rendered and الأمامية الدقيقة reads as "precise front-end" to a reader
+who does not already know the English. The 15 sites would move.
+
+**React Compiler (2 المصرّف التلقائي against 6 مُصرّف React).** Proposed: مُصرّف
+React. It is a product name, and المصرّف التلقائي describes it rather than naming
+it.
+
+**closing (5 خاتمة against 1 الختام in kinney; 78 against 69 library-wide).**
+Proposed: خاتمة. The counts are too close to call on volume, but the five kinney
+headings and the feminine form are what the courses that write a closing section
+use, and الختام elsewhere is mostly "the ending" of something else.
+
+**third-party libraries (three phrasings, one site each).** Proposed: مكتبات الطرف
+الثالث, the singular الطرف being the standard Arabic for "third party". Two of the
+three sites also lead with a verb ("dealing with", "working with") the English
+does not have.
+
+**promise (كائن الوعد against وعدًا).** Proposed: the row becomes الوعد, with
+كائن الوعد where a sentence needs the object. وعدًا is a grammatical form inside a
+sentence, not a name.
+
+**panels (الألواح 24 against لوحات 136 library-wide).** Proposed: لوحات, the sound
+plural, since both are correct and the majority is the sound one.
+
+**spacing (التباعد against المسافة).** Proposed: a sense split rather than a
+choice. التباعد is the spacing scale a design system defines; المسافة is the
+distance between two things in a sentence. Tailwind's `space-*` utilities sit on
+the second, its spacing scale on the first.
+
+**Headings that lead with a verb the English does not have** ("Dealing with event
+handlers", "Understanding diffusion models", "Working with libraries without
+types", "Putting it all together"): the Arabic adds التعامل مع or فهم where the
+English is a bare noun. Proposed: the same treatment as the trailing clause, that
+is accepted heading style, because the shortened form reads worse than the extra
+verb. This is the one proposal that changes a rule rather than a row.
+
 ## Two English terms, one Arabic name
 
 The checkers ask whether one English term keeps one Arabic name. Neither asks the
