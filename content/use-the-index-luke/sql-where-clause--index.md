@@ -1,5 +1,5 @@
 ---
-title: "The Where Clause (عبارة where)"
+title: "The Where Clause (جملة where)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause
 ---

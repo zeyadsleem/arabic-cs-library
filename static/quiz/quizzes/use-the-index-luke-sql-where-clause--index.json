@@ -1,13 +1,13 @@
 {
   "id": "use-the-index-luke/sql-where-clause/index",
-  "title": "The Where Clause (عبارة where)",
+  "title": "The Where Clause (جملة where)",
   "version": 1,
   "questions": [
     {
       "id": "wc-what",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ماذا تحدّد عبارة `where` في SQL؟",
+      "prompt": "ماذا تحدّد جملة `where` في SQL؟",
       "options": [
         "ترتيب النتائج",
         "أعمدة الإخراج",

@@ -32,7 +32,7 @@ CREATE TABLE scale_data (
 CREATE INDEX scale_slow ON scale_data(section, id1, id2)
 ```
 
-وتختار العبارة العينية حسب `SECTION` و`ID2`:
+وتختار الجملة العينية حسب `SECTION` و`ID2`:
 
 ```sql
 SELECT count(*)

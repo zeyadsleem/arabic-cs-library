@@ -7,7 +7,7 @@
       "id": "update-cost",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "بماذا يعادل زمن استجابة عبارة `update`؟",
+      "prompt": "بماذا يعادل زمن استجابة جملة `update`؟",
       "options": [
         "زمن `select` وحده لا غير على نفس الجدول تمامًا",
         "زمن عبارتَي `delete` و`insert` المقابلتين مجتمعتين",
@@ -23,7 +23,7 @@
       "id": "update-affected-indexes",
       "type": "multiple-choice",
       "difficulty": 3,
-      "prompt": "أيّ الفهارس تتأثّر بعبارة `update`؟",
+      "prompt": "أيّ الفهارس تتأثّر بجملة `update`؟",
       "options": [
         "الفهرس الأوّليّ فقط",
         "تلك التي تحتوي على الأعمدة المحدَّثة فقط",

@@ -23,7 +23,7 @@
       "id": "insert-no-where",
       "type": "multiple-choice",
       "difficulty": 3,
-      "prompt": "لماذا لا تستفيد عبارة `insert` مباشرةً من الفهرسة؟",
+      "prompt": "لماذا لا تستفيد جملة `insert` مباشرةً من الفهرسة؟",
       "options": [
         "لأنّها تُنفَّذ خارج قاعدة البيانات",
         "لأنّها لا تحتوي على جملة `where`",

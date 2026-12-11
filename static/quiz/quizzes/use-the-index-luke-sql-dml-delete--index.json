@@ -7,7 +7,7 @@
       "id": "delete-like-select",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "كيف تعمل عبارة `delete` بالنسبة إلى الفهارس؟",
+      "prompt": "كيف تعمل جملة `delete` بالنسبة إلى الفهارس؟",
       "options": [
         "مثل `select` تتبعها خطوة إضافية لحذف الصفوف المحدَّدة",
         "بحذف الفهرس ثمّ الجدول",

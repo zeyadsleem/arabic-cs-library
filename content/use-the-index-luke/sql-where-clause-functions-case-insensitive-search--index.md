@@ -222,4 +222,4 @@ ALTER TABLE employees ADD last_name_up AS UPPER(last_name)
 CREATE INDEX emp_up_name ON employees (last_name_up)
 ```
 
-تستطيع SQL Server وMySQL استخدام هذا الفهرس كلما ظهر التعبير المفهرس في العبارة. وفي بعض الحالات البسيطة، يمكن لـSQL Server و[MySQL](https://dev.mysql.com/doc/refman/8.0/en/generated-column-index-optimizations.html) استخدام هذا الفهرس حتى إذا بقي الاستعلام دون تغيير. لكن في بعض الأحيان يجب تغيير الاستعلام ليشير إلى اسم العمود الجديد من أجل استخدام الفهرس. تحقق دائماً من خطة التنفيذ عند الشك.
+تستطيع SQL Server وMySQL استخدام هذا الفهرس كلما ظهر التعبير المفهرس في الجملة. وفي بعض الحالات البسيطة، يمكن لـSQL Server و[MySQL](https://dev.mysql.com/doc/refman/8.0/en/generated-column-index-optimizations.html) استخدام هذا الفهرس حتى إذا بقي الاستعلام دون تغيير. لكن في بعض الأحيان يجب تغيير الاستعلام ليشير إلى اسم العمود الجديد من أجل استخدام الفهرس. تحقق دائماً من خطة التنفيذ عند الشك.

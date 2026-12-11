@@ -20,7 +20,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sql-server/getting-an-ex
 
 ![](https://use-the-index-luke.com/images/use-the-index-luke/sql-explain-plan-sql-server-getting-an-execution-plan-0-mssql_ssms_explain_button.vqQzQh6C.webp){#article}
 
-يشرح الزر الأيسر العبارة المميزة مباشرةً، أما الأيمن فيلتقط الخطة في المرة التالية التي تُنفَّذ فيها جملة SQL.
+يشرح الزر الأيسر الجملة المميزة مباشرةً، أما الأيمن فيلتقط الخطة في المرة التالية التي تُنفَّذ فيها جملة SQL.
 
 وفي الحالتين، يظهر التمثيل الرسومي لخطة التنفيذ في تبويب «Execution plan» في لوحة «Results».
 
@@ -36,13 +36,13 @@ source: https://use-the-index-luke.com/sql/explain-plan/sql-server/getting-an-ex
 
 ## Tabular (جدولياً)
 
-يُسترجَع التمثيل الجدولي لخطة تنفيذ SQL Server بتنميط تنفيذ عبارة. ويُمكّنه الأمر التالي:
+يُسترجَع التمثيل الجدولي لخطة تنفيذ SQL Server بتنميط تنفيذ جملة. ويُمكّنه الأمر التالي:
 
 ```
 SET STATISTICS PROFILE ON
 ```
 
-وبمجرد تمكينه، تنتج كل عبارة تُنفَّذ مجموعة نتائج إضافية. فجمل `select` مثلاً تنتج مجموعتَي نتائج — نتيجة العبارة أولاً ثم خطة التنفيذ.
+وبمجرد تمكينه، تنتج كل جملة تُنفَّذ مجموعة نتائج إضافية. فجمل `select` مثلاً تنتج مجموعتَي نتائج — نتيجة الجملة أولاً ثم خطة التنفيذ.
 
 ويكاد التمثيل الجدولي لخطة التنفيذ يكون غير قابل للاستخدام في SQL Server Management Studio لأن `StmtText` أعرض من أن يتسع له أي شاشة.
 

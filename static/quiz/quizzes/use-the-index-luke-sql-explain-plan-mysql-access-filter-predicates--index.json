@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "مُسند ترشيح الفهرس ظهر في MySQL 5.6، ويُعرَض في عمود Extra بالعبارة Using index condition، ويُطبَّق أثناء اجتياز العقد الورقية فقط."
+      "explanation": "مُسند ترشيح الفهرس ظهر في MySQL 5.6، ويُعرَض في عمود Extra بالجملة Using index condition، ويُطبَّق أثناء اجتياز العقد الورقية فقط."
     },
     {
       "id": "mysql-three",
