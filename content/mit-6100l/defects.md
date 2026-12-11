@@ -8,7 +8,7 @@ Problems the labelling passes left in place. Each row is a fix for whoever does 
 | lecture-01--transcript.md:49 | `ولنفقل إننا نريد إيجاد الجذر التربيعي` | CLOSED. ولنفقل for ولنقل |
 | lecture-05--transcript.md:228 | `فولأغراض التصوير فقط` | CLOSED. فولأغراض for ولأغراض |
 | lecture-05--notes.md:150 | `التسلسل الثنائي اللانهائي المحتمل من البتات اللازم لتمثيلها` | CLOSED. اللازم now agrees with البتات: اللازمة. The sentence still reads awkwardly («على أيّ حال» wedged mid-phrase) and wants a content edit against the audio, not a guess |
-| lecture-05--notes.md | `**simple operators (عملات بسيطة)**` | CLOSED. عملات for عمليات, repaired in the terminology pass because it is the Arabic half of a bold gloss |
+| lecture-05--notes.md | `**simple operators (عوامل بسيطة)**` | CLOSED. عملات for عمليات, repaired in the terminology pass because it is the Arabic half of a bold gloss |
 | lecture-08--notes.md:119,141 | `modularity` was rendered «التعدُّد الوحداتي» on slide 8 and «التقسيم إلى وحدات» on slide 9 | CLOSED. Both headings now say التنميط, the term the course settled and the prose already uses. A correction, recorded here and in the commit message, not a heading pass |
 | lecture-13--notes.md:259 | `- يمكن أن تجعل تحديد **bug (خطأ برمجي)** أسهل.` | CLOSED, no change needed. The gloss now carries the row's word and the clause reads correctly as a sentence |
 | lecture-18--transcript.md:625 | `وفكّكته إلى **module (وحدة)** نستطيع إعادة استخدامها` | CLOSED, no change needed. With the gloss back to وحدة the clause reads correctly |
