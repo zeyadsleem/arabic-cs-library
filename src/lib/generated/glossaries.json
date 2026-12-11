@@ -10684,8 +10684,8 @@
       {
         "en": "alternate key",
         "ar": "مفتاح بديل",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-7--index",
+        "firstSection": "Terminology Key"
       },
       {
         "en": "analysis",
@@ -10696,14 +10696,14 @@
       {
         "en": "application programmer",
         "ar": "مبرمج التطبيقات",
-        "firstPage": "chapter-14--index",
-        "firstSection": "Database Administrators (DBA)"
+        "firstPage": "chapter-1--index",
+        "firstSection": "Data redundancy"
       },
       {
         "en": "application user",
         "ar": "مستخدم التطبيق",
-        "firstPage": "chapter-14--index",
-        "firstSection": "Application user"
+        "firstPage": "chapter-1--index",
+        "firstSection": "File-based System"
       },
       {
         "en": "Armstrong’s axioms",
@@ -10738,8 +10738,8 @@
       {
         "en": "business rules",
         "ar": "قواعد الأعمال",
-        "firstPage": "chapter-9--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-1--index",
+        "firstSection": "Database Approach"
       },
       {
         "en": "candidate key",
@@ -10768,8 +10768,8 @@
       {
         "en": "column",
         "ar": "عمود",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Logical data independence"
       },
       {
         "en": "composite attributes",
@@ -10786,8 +10786,8 @@
       {
         "en": "conceptual model",
         "ar": "نموذج مفاهيمي",
-        "firstPage": "chapter-5--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-4--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "conceptual schema",
@@ -10810,14 +10810,14 @@
       {
         "en": "connectivity",
         "ar": "ترابط",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Exercises"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "constraints",
         "ar": "قيود",
-        "firstPage": "chapter-3--index",
-        "firstSection": "Enforcement of integrity constraints"
+        "firstPage": "chapter-1--index",
+        "firstSection": "Integrity problems"
       },
       {
         "en": "conversion function",
@@ -10840,8 +10840,8 @@
       {
         "en": "data elements",
         "ar": "عناصر البيانات",
-        "firstPage": "chapter-2--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-1--index",
+        "firstSection": "The meaning of data"
       },
       {
         "en": "data inconsistency",
@@ -10871,7 +10871,7 @@
         "en": "data model",
         "ar": "نموذج البيانات",
         "firstPage": "chapter-4--index",
-        "firstSection": "Exercises"
+        "firstSection": "Key Terms"
       },
       {
         "en": "data modelling",
@@ -10894,7 +10894,7 @@
       {
         "en": "data type",
         "ar": "نوع البيانات",
-        "firstPage": "chapter-3--index",
+        "firstPage": "chapter-1--index",
         "firstSection": "Key Terms"
       },
       {
@@ -10907,13 +10907,13 @@
         "en": "database",
         "ar": "قاعدة البيانات",
         "firstPage": "chapter-1--index",
-        "firstSection": "Data redundancy"
+        "firstSection": "Key Terms"
       },
       {
         "en": "database administrator",
         "ar": "مدير قاعدة البيانات",
-        "firstPage": "chapter-14--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "database approach",
@@ -10960,14 +10960,14 @@
       {
         "en": "decomposition",
         "ar": "تفكيك",
-        "firstPage": "chapter-11--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-7--index",
+        "firstSection": "Column"
       },
       {
         "en": "degree",
         "ar": "درجة",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Degrees of Data Abstraction"
       },
       {
         "en": "DELETE statement",
@@ -10984,8 +10984,8 @@
       {
         "en": "dependent",
         "ar": "تابع",
-        "firstPage": "chapter-11--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-8--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "dependent entities",
@@ -11008,14 +11008,14 @@
       {
         "en": "design",
         "ar": "تصميم",
-        "firstPage": "chapter-5--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-3--index",
+        "firstSection": "Sharing of data and multiuser system"
       },
       {
         "en": "determinant",
         "ar": "محدِّد",
-        "firstPage": "chapter-11--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-1--index",
+        "firstSection": "Integrity problems"
       },
       {
         "en": "distributed database system",
@@ -11026,14 +11026,14 @@
       {
         "en": "domain",
         "ar": "نطاق",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-6--index",
+        "firstSection": "Classification Based on Data Model"
       },
       {
         "en": "end user",
         "ar": "مستخدم نهائي",
-        "firstPage": "chapter-14--index",
-        "firstSection": "Database Administrators (DBA)"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "entity",
@@ -11045,7 +11045,7 @@
         "en": "entity integrity",
         "ar": "سلامة الكيان",
         "firstPage": "chapter-8--index",
-        "firstSection": "Ternary Relationships"
+        "firstSection": "Exercises"
       },
       {
         "en": "entity relationship data model",
@@ -11068,8 +11068,8 @@
       {
         "en": "entity set",
         "ar": "مجموعة الكيانات",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Conceptual models"
       },
       {
         "en": "entity type",
@@ -11080,7 +11080,7 @@
       {
         "en": "establishing requirements",
         "ar": "تحديد المتطلبات",
-        "firstPage": "chapter-13--index",
+        "firstPage": "chapter-9--index",
         "firstSection": "Key Terms"
       },
       {
@@ -11099,13 +11099,13 @@
         "en": "field",
         "ar": "حقل",
         "firstPage": "chapter-1--index",
-        "firstSection": "Exercises"
+        "firstSection": "Key Terms"
       },
       {
         "en": "file",
         "ar": "ملف",
         "firstPage": "chapter-1--index",
-        "firstSection": "Exercises"
+        "firstSection": "Key Terms"
       },
       {
         "en": "file-based system",
@@ -11164,20 +11164,20 @@
       {
         "en": "identifying relationship",
         "ar": "علاقة معرِّفة",
-        "firstPage": "chapter-9--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-7--index",
+        "firstSection": "Relation"
       },
       {
         "en": "implementation",
         "ar": "تنفيذ",
-        "firstPage": "chapter-13--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "independent entity",
         "ar": "كيان مستقل",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Conceptual models"
       },
       {
         "en": "inner join",
@@ -11200,8 +11200,8 @@
       {
         "en": "instance",
         "ar": "نسخة",
-        "firstPage": "chapter-4--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-1--index",
+        "firstSection": "The meaning of data"
       },
       {
         "en": "integrity constraints",
@@ -11218,7 +11218,7 @@
       {
         "en": "join",
         "ar": "دمج",
-        "firstPage": "chapter-10--index",
+        "firstPage": "chapter-3--index",
         "firstSection": "Key Terms"
       },
       {
@@ -11230,8 +11230,8 @@
       {
         "en": "key",
         "ar": "مفتاح",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Terminology Key"
+        "firstPage": "chapter-3--index",
+        "firstSection": "Enforcement of integrity constraints"
       },
       {
         "en": "left outer join",
@@ -11260,8 +11260,8 @@
       {
         "en": "maintenance",
         "ar": "صيانة",
-        "firstPage": "chapter-13--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-1--index",
+        "firstSection": "Integrity problems"
       },
       {
         "en": "mandatory relationship",
@@ -11284,14 +11284,14 @@
       {
         "en": "multiuser database system",
         "ar": "نظام قاعدة بيانات متعدد المستخدمين",
-        "firstPage": "chapter-6--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-3--index",
+        "firstSection": "Support for multiple views of data"
       },
       {
         "en": "multivalued attributes",
         "ar": "سمات متعددة القيم",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-7--index",
+        "firstSection": "Properties of a Table"
       },
       {
         "en": "network model",
@@ -11375,7 +11375,7 @@
         "en": "record",
         "ar": "سجل",
         "firstPage": "chapter-1--index",
-        "firstSection": "Exercises"
+        "firstSection": "Key Terms"
       },
       {
         "en": "recursive relationship",
@@ -11387,7 +11387,7 @@
         "en": "referential integrity",
         "ar": "سلامة مرجعية",
         "firstPage": "chapter-8--index",
-        "firstSection": "Ternary Relationships"
+        "firstSection": "Exercises"
       },
       {
         "en": "relation",
@@ -11398,8 +11398,8 @@
       {
         "en": "relational database management system",
         "ar": "نظام إدارة قواعد البيانات العلائقية",
-        "firstPage": "chapter-9--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "relational model",
@@ -11416,19 +11416,19 @@
       {
         "en": "relationship type",
         "ar": "نوع العلاقة",
-        "firstPage": "chapter-9--index",
+        "firstPage": "chapter-8--index",
         "firstSection": "Key Terms"
       },
       {
         "en": "relationships",
         "ar": "علاقات",
         "firstPage": "chapter-3--index",
-        "firstSection": "Self-describing nature of a database system"
+        "firstSection": "Key Terms"
       },
       {
         "en": "requirements gathering",
         "ar": "جمع المتطلبات",
-        "firstPage": "chapter-13--index",
+        "firstPage": "chapter-9--index",
         "firstSection": "Key Terms"
       },
       {
@@ -11440,14 +11440,14 @@
       {
         "en": "row",
         "ar": "صف",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "schema",
         "ar": "مخطط",
-        "firstPage": "chapter-4--index",
-        "firstSection": "Record-based Logical Data Models"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "second normal form",
@@ -11482,8 +11482,8 @@
       {
         "en": "semantic rules",
         "ar": "قواعد دلالية",
-        "firstPage": "chapter-12--index",
-        "firstSection": "Key Terms and Abbreviations"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Conceptual models"
       },
       {
         "en": "set type",
@@ -11549,7 +11549,7 @@
         "en": "table",
         "ar": "جدول",
         "firstPage": "chapter-1--index",
-        "firstSection": "Data redundancy"
+        "firstSection": "Key Terms"
       },
       {
         "en": "ternary relationship",
@@ -11584,8 +11584,8 @@
       {
         "en": "tuple",
         "ar": "صف",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "unary relationship",
@@ -11609,7 +11609,7 @@
         "en": "UPDATE statement",
         "ar": "عبارة UPDATE",
         "firstPage": "chapter-sql-dml--index",
-        "firstSection": "Key Terms"
+        "firstSection": "SELECT Statement"
       },
       {
         "en": "view",
