@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-7/2-randomness",
+  "title": "العشوائية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-7/2-randomness//randint-range",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُعيد الدالة randint(a, b)؟",
+      "options": [
+        "عددًا صحيحًا عشوائيًّا بين a وb ضمنا",
+        "عددًا عشريًّا بين a وb لا يشمل الطرفين",
+        "عددًا صحيحًا بين a وb لا يشمل b",
+        "قائمة أعداد عشوائية طولها b ناقص a"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الطرفان مشمولان: «تُعيد الدالة randint(a, b) قيمة عدد صحيح عشوائية بين a وb ضمنا»"
+    },
+    {
+      "id": "/book/mooc/part-7/2-randomness//randint-vs-range",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بمَ يختلف randint(1, 6) عن range(1, 6)؟",
+      "options": [
+        "الأولى تنتهي عند 5 والثانية تشمل 6",
+        "الأولى تشمل 6 والثانية تنتهي عند 5",
+        "الاثنتان تنتجان القيم نفسها تمامًا",
+        "الأولى للأعداد العشرية والثانية للصحيحة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الفرق في الطرف: «أما استدعاء الدالة range(1, 6) فينتج نطاقًا من الأعداد من 1 إلى 5»"
+    },
+    {
+      "id": "/book/mooc/part-7/2-randomness//shuffle-in-place",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل الدالة shuffle؟",
+      "options": [
+        "تُعيد قائمة جديدة مرتّبة عشوائيًّا",
+        "تختار عنصرًا واحدًا من البنية",
+        "تخلط البنية الممرَّرة في مكانها",
+        "تحذف عنصرًا عشوائيًّا من البنية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الخلط في المكان: «ستخلط الدالة shuffle أي بنية بيانات تُمرَّر إليها كوسيط، في مكانها»"
+    },
+    {
+      "id": "/book/mooc/part-7/2-randomness//choice-returns",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تُعيد الدالة choice؟",
+      "options": [
+        "عددًا صحيحًا بين صفر وطول البنية",
+        "البنية نفسها بعد خلط عناصرها",
+        "فهرس العنصر الأول في البنية",
+        "عنصرًا عشوائيًّا من البنية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "اختيار عنصر: «تُعيد الدالة choice عنصرًا مختارًا عشوائيًّا من بنية بيانات»"
+    }
+  ]
+}

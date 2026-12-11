@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-8/3-defining-classes",
+  "title": "تعريف الأصناف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-8/3-defining-classes//class-keyword",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي كلمة مفتاحية يُعرَّف الصنف؟",
+      "options": [
+        "بالكلمة المفتاحية class",
+        "بالكلمة المفتاحية def",
+        "بالكلمة المفتاحية object",
+        "بالكلمة المفتاحية import"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "التعريف بـclass: «يُعرَّف الصنف بالكلمة المفتاحية class»"
+    },
+    {
+      "id": "/book/mooc/part-8/3-defining-classes//pascal-case",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي صيغة تُسمّى الأصناف عادةً؟",
+      "options": [
+        "بأحرف صغيرة كلها وبالشرطات السفلية",
+        "بصيغة PascalCase في كل كلمة",
+        "بأحرف كبيرة كلها بلا استثناء",
+        "بالأرقام في بداية الاسم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عرف التسمية: «وتُسمّى الأصناف عادةً بصيغة PascalCase»"
+    },
+    {
+      "id": "/book/mooc/part-8/3-defining-classes//attribute-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخاصية (attribute) في الصنف؟",
+      "options": [
+        "دالة تُعرَّف داخل الصنف وتُستدعى عليه",
+        "اسم الصنف كما يُكتب في سطر class",
+        "متغيّر مرتبط بكائن من الكائنات",
+        "وحدة تُستورد لإنشاء الكائن"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "متغيّر على كائن: «ويُسمّى أي متغيّر مرتبط بكائن خاصية من خصائصه»"
+    },
+    {
+      "id": "/book/mooc/part-8/3-defining-classes//own-values",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل تشترك كائنات الصنف نفسه في قيم الخصائص؟",
+      "options": [
+        "نعم، فالقيم تُخزَّن في الصنف وتُشارك بينها",
+        "نعم، إلى أن يُغيَّر أحدها فتتغيّر كلها",
+        "لا، إلا إذا أُسندت القيم داخل تعريف الصنف",
+        "لا، لكل كائن قيمه الخاصة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قيم مستقلة: «ولكل كائن BankAccount منشأ بناءً على الصنف BankAccount قيمه الخاصة المسنَدة إلى الخصائص البيانية»"
+    }
+  ]
+}
