@@ -41,7 +41,7 @@ title: "Lecture 4: Loops over strings, guess-and-check, binary (المحاضرة
   - يمكنها المرور على **ranges of numbers (نطاقات من الأعداد)**.
   - ولسوف نرى قريبًا أشياء أخرى كثيرة يسهل المرور عليها بالتكرار.
 
-## Slide 3: **break statement** (الشريحة 3: الأمر `break`)
+## Slide 3: **break statement** (الشريحة 3: جملة `break`)
 
 - يخرج فورًا من أي حلقة هو فيها.
 - يتخطّى بقية التعابير في كتلة الشيفرة.
@@ -56,7 +56,7 @@ while <condition_1>:
     <expression_c>
 ```
 
-## Slide 4: **break statement, continued** (الشريحة 4: الأمر `break`)
+## Slide 4: **break statement, continued** (الشريحة 4: جملة `break`)
 
 ```python
 mysum = 0

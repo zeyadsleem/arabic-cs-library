@@ -582,7 +582,7 @@ print(a)
   - نفّذ **repeatable experiments (تجارب قابلة للتكرار)**.
   - اختر أبسط مدخل للاختبار به.
 
-## Slide 46: **print statements** (الشريحة 46: تعليمة print)
+## Slide 46: **print statements** (الشريحة 46: جملة print)
 - طريقة جيدة لاختبار الفرضية.
 - متى نطبع؟
   - عند دخول الدالة.

@@ -588,7 +588,7 @@ def sum_odd(a, b):
 | | `    print(sum_odd(2,4))` |
 | الناتج | `5` |
 
-## Slide 44: **Debug! i.e. add print statements** (الشريحة 44: صحّح! أي أضف تعليمات طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد)
+## Slide 44: **Debug! i.e. add print statements** (الشريحة 44: صحّح! أي أضف جمل طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
