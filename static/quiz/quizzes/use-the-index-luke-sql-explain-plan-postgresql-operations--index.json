@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أيّ عملية تجميع في PostgreSQL لا تتطلّب مجموعة مرتّبة مسبقاً؟",
       "options": [
-        "HashAggregate لأنّها تستخدم جدول تجزئة",
         "GroupAggregate لأنّها متدفّقة بالكامل",
-        "Sort ثم GroupAggregate في خطوتين",
-        "Limit لأنّها توقف التجميع مبكراً"
+        "Limit لأنّها توقف التجميع مبكراً",
+        "HashAggregate لأنّها تستخدم جدول تجزئة",
+        "Sort ثم GroupAggregate في خطوتين"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ولا تتطلب عملية HashAggregate»"
     }

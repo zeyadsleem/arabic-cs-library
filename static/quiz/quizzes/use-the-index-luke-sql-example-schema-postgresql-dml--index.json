@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "كيف تقيس الدالة test_write_scalability زمن كل أمر في PostgreSQL؟",
       "options": [
-        "بفارق CLOCK_TIMESTAMP قبل الأمر وبعده",
+        "بفارق CURRENT_TIMESTAMP بين الأمرين",
         "بفارق NOW بين بداية المعاملة ونهايتها",
-        "بعدد الصفوف المتأثّرة في كل أمر",
-        "بفارق CURRENT_TIMESTAMP بين الأمرين"
+        "بفارق CLOCK_TIMESTAMP قبل الأمر وبعده",
+        "بعدد الصفوف المتأثّرة في كل أمر"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«strt := CLOCK_TIMESTAMP();»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "لماذا يعيد run_delete القيمة NULL عندما لا تُحذف الصفوف المطلوبة كلها؟",
       "options": [
-        "لأنّه يتحقّق من مطابقة الصفوف المتأثّرة للمطلوب",
+        "لأنّ الدالة تُستدعى خارج المعاملة دائماً",
         "لأنّ الحذف فشل في المعاملة فتُلغى كلها",
         "لأنّ الصفوف المحذوفة تُحسب مرّتين في العدّ",
-        "لأنّ الدالة تُستدعى خارج المعاملة دائماً"
+        "لأنّه يتحقّق من مطابقة الصفوف المتأثّرة للمطلوب"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«RETURN CASE WHEN aff = n THEN 'delete' ELSE NULL END;»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "أيّ عمود يُحدَّث في run_update_one على الجدول scale_write_3؟",
       "options": [
+        "id5، وهو عمود غير مفهرس",
         "id3، فيتأثّر فهرس واحد فقط",
         "id2، فيتأثّر فهران في الجدول",
-        "id1، وهو أوّل عمود في كل فهرس",
-        "id5، وهو عمود غير مفهرس"
+        "id1، وهو أوّل عمود في كل فهرس"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«WHEN 3 THEN -- one index updated UPDATE scale_write_3 SET id3 = r WHERE id1=d1;»"
     }
