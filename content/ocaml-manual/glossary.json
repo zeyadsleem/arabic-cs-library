@@ -1,0 +1,892 @@
+{
+  "course": "ocaml-manual",
+  "source": "The OCaml Manual",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "# types",
+      "ar": "أنواع #",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "`ocamlparam`",
+      "ar": "متغيّر بيئة",
+      "firstPage": "ch13--index",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "alias patterns",
+      "ar": "أنماط الكنى",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "ambiguities",
+      "ar": "الالتباسات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "array patterns",
+      "ar": "أنماط مصفوفات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "arrays",
+      "ar": "مصفوفات",
+      "firstPage": "ch11--index",
+      "firstSection": "0"
+    },
+    {
+      "en": "assertion checking",
+      "ar": "فحص التأكيدات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.9"
+    },
+    {
+      "en": "availability",
+      "ar": "توفّر",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "blanks",
+      "ar": "فراغات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "boolean operators",
+      "ar": "معاملات المنطقية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "built-in types",
+      "ar": "أنواع المدمجة",
+      "firstPage": "ch29--index",
+      "firstSection": "29.1"
+    },
+    {
+      "en": "case expression",
+      "ar": "تعبير الحالة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "character literals",
+      "ar": "مكوّنات الحرفية للمحارف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "character strings",
+      "ar": "سلاسل المحارف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.2.1"
+    },
+    {
+      "en": "characters",
+      "ar": "محارف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.2.1"
+    },
+    {
+      "en": "class application",
+      "ar": "تطبيق الأصناف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "class body",
+      "ar": "جسم الصنف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "class body type",
+      "ar": "نوع جسم الصنف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "class definitions",
+      "ar": "تعريفات الأصناف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "class function",
+      "ar": "دالة الصنفية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "class function type",
+      "ar": "نوع الدالة الصنفية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "class specifications",
+      "ar": "تحديدات الأصناف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "class type definitions",
+      "ar": "تعريفات أنواع الأصناف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "class type specifications",
+      "ar": "تحديدات أنواع الأصناف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "comments",
+      "ar": "تعليقات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "compatibility",
+      "ar": "توافق",
+      "firstPage": "ch12--index",
+      "firstSection": "12.5.1",
+      "note": "pages also write: توافق"
+    },
+    {
+      "en": "conditional",
+      "ar": "شرط",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "constant patterns",
+      "ar": "أنماط ثوابت",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "constants",
+      "ar": "ثوابت",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "constructed types",
+      "ar": "أنواع مبنيّة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "consumption apis",
+      "ar": "واجهات الاستهلاك",
+      "firstPage": "ch26--index",
+      "firstSection": "26.2.2"
+    },
+    {
+      "en": "conventions",
+      "ar": "اصطلاحات",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "custom tags",
+      "ar": "وسوم المخصّصة",
+      "firstPage": "ch19--index",
+      "firstSection": "19.2.5"
+    },
+    {
+      "en": "environment variables",
+      "ar": "متغيّرات بيئة",
+      "firstPage": "ch26--index",
+      "firstSection": "26.3.1"
+    },
+    {
+      "en": "evaluation order",
+      "ar": "ترتيب التقييم",
+      "firstPage": "ch27--index",
+      "firstSection": "27"
+    },
+    {
+      "en": "example",
+      "ar": "مثال",
+      "firstPage": "ch23--index",
+      "firstSection": "23.13",
+      "note": "pages also write: مثال"
+    },
+    {
+      "en": "exception definitions",
+      "ar": "تعريفات الاستثناءات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "exception handling",
+      "ar": "معالجة الاستثناءات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "exception patterns",
+      "ar": "أنماط الاستثناءات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "exception specification",
+      "ar": "تحديد الاستثناء",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "explicit overriding",
+      "ar": "الإلغاء الصريح",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "fibers",
+      "ar": "الألياف",
+      "firstPage": "ch12--index",
+      "firstSection": "12.24.5"
+    },
+    {
+      "en": "floating-point literals",
+      "ar": "مكوّنات الحرفية للفاصلة العائمة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "floating-point numbers",
+      "ar": "أعداد الفاصلة العائمة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.2.1"
+    },
+    {
+      "en": "function application",
+      "ar": "تطبيق الدوال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "function definition",
+      "ar": "تعريف الدوال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "function types",
+      "ar": "أنواع الدوال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "functor application",
+      "ar": "تطبيق الموصِّل",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.3"
+    },
+    {
+      "en": "functor definition",
+      "ar": "تعريف الموصِّل",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.3"
+    },
+    {
+      "en": "functors",
+      "ar": "موصِّلات",
+      "firstPage": "ch24--index",
+      "firstSection": "24.3.3"
+    },
+    {
+      "en": "general design",
+      "ar": "تصميم عام",
+      "firstPage": "ch27--index",
+      "firstSection": "27"
+    },
+    {
+      "en": "general options",
+      "ar": "خيارات عامة",
+      "firstPage": "ch19--index",
+      "firstSection": "19.1.1"
+    },
+    {
+      "en": "harder example",
+      "ar": "مثال أعقد",
+      "firstPage": "ch24--index",
+      "firstSection": "24.9.3"
+    },
+    {
+      "en": "identifiers",
+      "ar": "معرّفات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "immediate object creation",
+      "ar": "إنشاء الكائن المباشر",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.6"
+    },
+    {
+      "en": "implementing control inversion",
+      "ar": "تنفيذ قلب تحكّم",
+      "firstPage": "ch12--index",
+      "firstSection": "12.24.4"
+    },
+    {
+      "en": "including a signature",
+      "ar": "تضمين توقيع",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "inheritance",
+      "ar": "وراثة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "initializers",
+      "ar": "مهيّئات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "instance variable definition",
+      "ar": "تعريف متغيّر النسخة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "instance variable specification",
+      "ar": "تحديد متغيّر النسخة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "integer literals",
+      "ar": "مكوّنات الحرفية للأعداد الصحيحة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "integer numbers",
+      "ar": "أعداد الصحيحة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.2.1"
+    },
+    {
+      "en": "keywords",
+      "ar": "كلمات المحجوزة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "lazy expressions",
+      "ar": "تعابير كسولة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.9"
+    },
+    {
+      "en": "lazy patterns",
+      "ar": "أنماط كسل",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "license",
+      "ar": "رخصة",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "limitation",
+      "ar": "قيد",
+      "firstPage": "ch09--index",
+      "firstSection": "9.7.2"
+    },
+    {
+      "en": "limitations",
+      "ar": "قيود",
+      "firstPage": "ch12--index",
+      "firstSection": "12.7.3"
+    },
+    {
+      "en": "line number directives",
+      "ar": "توجيهات أرقام الأسطر",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "linear continuations",
+      "ar": "استمرارات خطية",
+      "firstPage": "ch12--index",
+      "firstSection": "12.24.5"
+    },
+    {
+      "en": "local definitions",
+      "ar": "تعريفات محلية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "local exceptions",
+      "ar": "استثناءات محلية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.8"
+    },
+    {
+      "en": "local modules",
+      "ar": "وحدات محلية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.8"
+    },
+    {
+      "en": "local opens",
+      "ar": "فتح محلي",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.8"
+    },
+    {
+      "en": "local types",
+      "ar": "أنواع محلية",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.8"
+    },
+    {
+      "en": "loops",
+      "ar": "حلقات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "low-level interface",
+      "ar": "واجهة المنخفضة المستوى",
+      "firstPage": "ch23--index",
+      "firstSection": "23.4.4"
+    },
+    {
+      "en": "measuring gc latency",
+      "ar": "قياس كمون جامع قمامة",
+      "firstPage": "ch26--index",
+      "firstSection": "26.3.2"
+    },
+    {
+      "en": "message-passing",
+      "ar": "تمرير رسائل",
+      "firstPage": "ch10--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "method definition",
+      "ar": "تعريف الدالة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "method invocation",
+      "ar": "استدعاء الدوال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.6"
+    },
+    {
+      "en": "method specification",
+      "ar": "تحديد الدالة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "module definitions",
+      "ar": "تعريفات الوحدات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "module specifications",
+      "ar": "تحديدات الوحدات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "module type definitions",
+      "ar": "تعريفات أنواع الوحدات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "module type specifications",
+      "ar": "تحديدات أنواع الوحدات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "naming labels",
+      "ar": "تسمية وسوم",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "naming objects",
+      "ar": "تسمية كائنات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "nesting handlers",
+      "ar": "تداخل معالجات",
+      "firstPage": "ch12--index",
+      "firstSection": "12.24.5"
+    },
+    {
+      "en": "notations",
+      "ar": "اصطلاحات",
+      "firstPage": "ch11--index",
+      "firstSection": "11"
+    },
+    {
+      "en": "note",
+      "ar": "ملاحظة",
+      "firstPage": "ch22--index",
+      "firstSection": "22.1.1",
+      "note": "pages also write: ملاحظة"
+    },
+    {
+      "en": "notes",
+      "ar": "ملاحظات",
+      "firstPage": "ch24--index",
+      "firstSection": "24.2"
+    },
+    {
+      "en": "object creation",
+      "ar": "إنشاء الكائنات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.6"
+    },
+    {
+      "en": "object duplication",
+      "ar": "تكرار الكائنات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.6"
+    },
+    {
+      "en": "object types",
+      "ar": "أنواع الكائنات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "objects",
+      "ar": "كائنات",
+      "firstPage": "ch24--index",
+      "firstSection": "24.3.3"
+    },
+    {
+      "en": "or” patterns",
+      "ar": "أنماط «أو»",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "parenthesized expressions",
+      "ar": "تعابير بين قوسين",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "parenthesized patterns",
+      "ar": "أنماط بين قوسين",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "parenthesized types",
+      "ar": "أنواع بين قوسين",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "performance",
+      "ar": "أداء",
+      "firstPage": "ch27--index",
+      "firstSection": "27"
+    },
+    {
+      "en": "performance note",
+      "ar": "ملاحظة حول الأداء",
+      "firstPage": "ch09--index",
+      "firstSection": "9.7.2"
+    },
+    {
+      "en": "polymorphic syntax",
+      "ar": "تركيب متعدّد أشكال",
+      "firstPage": "ch12--index",
+      "firstSection": "12.4"
+    },
+    {
+      "en": "polymorphic variant patterns",
+      "ar": "أنماط المتغيّرات متعدّدة أشكال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "polymorphic variant types",
+      "ar": "أنواع المتغيّرات متعدّدة أشكال",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "polymorphic variants",
+      "ar": "متغيّرات متعدّدة أشكال",
+      "firstPage": "ch11--index",
+      "firstSection": "0"
+    },
+    {
+      "en": "predefined exceptions",
+      "ar": "استثناءات المعرَّفة مسبقًا",
+      "firstPage": "ch29--index",
+      "firstSection": "29.1"
+    },
+    {
+      "en": "predefined tags",
+      "ar": "وسوم المعرَّفة مسبقًا",
+      "firstPage": "ch19--index",
+      "firstSection": "19.2.5"
+    },
+    {
+      "en": "predefined types",
+      "ar": "أنواع المعرَّفة مسبقًا",
+      "firstPage": "ch12--index",
+      "firstSection": "12.27"
+    },
+    {
+      "en": "products",
+      "ar": "جداءات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.4"
+    },
+    {
+      "en": "purely syntactic criterion",
+      "ar": "معيار نحوي محض",
+      "firstPage": "ch27--index",
+      "firstSection": "27.4"
+    },
+    {
+      "en": "range patterns",
+      "ar": "أنماط المدى",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "record patterns",
+      "ar": "أنماط السجلات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "records",
+      "ar": "سجلات",
+      "firstPage": "ch11--index",
+      "firstSection": "0"
+    },
+    {
+      "en": "ring buffers",
+      "ar": "مخازن حلقية",
+      "firstPage": "ch26--index",
+      "firstSection": "26.2.2"
+    },
+    {
+      "en": "sequence",
+      "ar": "تتالي",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.3"
+    },
+    {
+      "en": "simple class expressions",
+      "ar": "تعابير الأصناف البسيطة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "simple example",
+      "ar": "مثال بسيط",
+      "firstPage": "ch24--index",
+      "firstSection": "24.9.3"
+    },
+    {
+      "en": "simple interface",
+      "ar": "واجهة البسيطة",
+      "firstPage": "ch23--index",
+      "firstSection": "23.4.4"
+    },
+    {
+      "en": "source file encoding",
+      "ar": "ترميز ملف المصدر",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "stack backtraces.",
+      "ar": "آثار المكدّس العكسية",
+      "firstPage": "ch23--index",
+      "firstSection": "23.7.6"
+    },
+    {
+      "en": "stacks",
+      "ar": "مكدّسات",
+      "firstPage": "ch08--index",
+      "firstSection": "8.2.1"
+    },
+    {
+      "en": "string literals",
+      "ar": "مكوّنات الحرفية للسّلاسل",
+      "firstPage": "ch11--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "strings",
+      "ar": "سلاسل",
+      "firstPage": "ch11--index",
+      "firstSection": "0"
+    },
+    {
+      "en": "tuple patterns",
+      "ar": "أنماط الصفوف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "tuple types",
+      "ar": "أنواع الصفوف",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "type definitions",
+      "ar": "تعريفات الأنواع",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "type parameters",
+      "ar": "معاملات الأنواع",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.3"
+    },
+    {
+      "en": "type specifications",
+      "ar": "تحديدات الأنواع",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "type variables",
+      "ar": "متغيّرات الأنواع",
+      "firstPage": "ch11--index",
+      "firstSection": "11.4"
+    },
+    {
+      "en": "type-checking options",
+      "ar": "خيارات فحص أنواع",
+      "firstPage": "ch19--index",
+      "firstSection": "19.1.1"
+    },
+    {
+      "en": "unhandled effects",
+      "ar": "آثار غير معالجة",
+      "firstPage": "ch12--index",
+      "firstSection": "12.24.5"
+    },
+    {
+      "en": "unix signal handling.",
+      "ar": "معالجة إشارات Unix",
+      "firstPage": "ch23--index",
+      "firstSection": "23.7.6"
+    },
+    {
+      "en": "use with camllocaln",
+      "ar": "استعمال مع CAMLlocalN",
+      "firstPage": "ch23--index",
+      "firstSection": "23.5.1"
+    },
+    {
+      "en": "value definitions",
+      "ar": "تعريفات القيم",
+      "firstPage": "ch11--index",
+      "firstSection": "11.11.2"
+    },
+    {
+      "en": "value paths",
+      "ar": "مسارات القيم",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.2"
+    },
+    {
+      "en": "value specifications",
+      "ar": "تحديدات القيم",
+      "firstPage": "ch11--index",
+      "firstSection": "11.10.2"
+    },
+    {
+      "en": "variable patterns",
+      "ar": "أنماط متغيّرات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "variance",
+      "ar": "تغاير",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.7"
+    },
+    {
+      "en": "variance and injectivity",
+      "ar": "تغاير والحقنية",
+      "firstPage": "ch12--index",
+      "firstSection": "12.27"
+    },
+    {
+      "en": "variant patterns",
+      "ar": "أنماط متغيّرات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "variants",
+      "ar": "متغيّرات",
+      "firstPage": "ch11--index",
+      "firstSection": "11.7.4"
+    },
+    {
+      "en": "virtual class",
+      "ar": "صنف مجرّد",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.3"
+    },
+    {
+      "en": "virtual method definition",
+      "ar": "تعريف الدالة مجرّدة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.2"
+    },
+    {
+      "en": "virtual method specification",
+      "ar": "تحديد الدالة مجرّدة",
+      "firstPage": "ch11--index",
+      "firstSection": "11.9.1"
+    },
+    {
+      "en": "warning",
+      "ar": "تحذير",
+      "firstPage": "ch23--index",
+      "firstSection": "23.5.1"
+    }
+  ]
+}
