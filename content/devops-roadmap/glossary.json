@@ -23,7 +23,7 @@
     },
     {
       "en": "Backing services",
-      "ar": "خدمات الداعمة",
+      "ar": "خدمات داعمة",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
@@ -41,7 +41,7 @@
     },
     {
       "en": "Cache",
-      "ar": "تخزين المؤقّت",
+      "ar": "تخزين مؤقّت",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
@@ -131,13 +131,13 @@
     },
     {
       "en": "Hybrid Cloud",
-      "ar": "سحابة الهجينة",
+      "ar": "سحابة هجينة",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
     {
       "en": "IaC",
-      "ar": "بنية التحتية كشيفرة",
+      "ar": "بنية تحتية كشيفرة",
       "firstPage": "foundations--module-06",
       "firstSection": "What you need to know"
     },
@@ -149,7 +149,7 @@
     },
     {
       "en": "Infrastructure as a Service - IaaS",
-      "ar": "بنية التحتية كخدمة",
+      "ar": "بنية تحتية كخدمة",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
@@ -221,7 +221,7 @@
     },
     {
       "en": "Private Cloud",
-      "ar": "سحابة الخاصة",
+      "ar": "سحابة خاصة",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
@@ -233,7 +233,7 @@
     },
     {
       "en": "Public Cloud",
-      "ar": "سحابة العامة",
+      "ar": "سحابة عامة",
       "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
@@ -347,7 +347,7 @@
     },
     {
       "en": "scheduled actions",
-      "ar": "إجراءات المجدولة",
+      "ar": "إجراءات مجدولة",
       "firstPage": "growth--cloud",
       "firstSection": "What you need to know"
     }
