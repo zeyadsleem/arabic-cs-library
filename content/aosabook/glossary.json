@@ -1727,7 +1727,7 @@
     },
     {
       "en": "diff",
-      "ar": "فروق",
+      "ar": "اختلاف",
       "firstPage": "v2-git--index",
       "firstSection": "Distribution"
     },
@@ -6371,7 +6371,7 @@
     },
     {
       "en": "traits",
-      "ar": "سمات",
+      "ar": "خصائص",
       "firstPage": "v1-wesnoth--index",
       "firstSection": "25.3"
     },
