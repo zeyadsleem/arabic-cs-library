@@ -41,7 +41,7 @@ aws ssm put-parameter \
   --output json
 ```
 
-## 3. Execution Role Policy (3. سياسة دور التنفيذ)
+## 3. Execution Role Policy (سياسة دور التنفيذ)
 
 احفظها باسم `scratch-lab-api-policy.json` (وهي متاحة أيضًا باسم [`scratch-lab-api.json`](https://github.com/stevekinney/scratch-lab/blob/main/policies/iam-policies/scratch-lab-api.json) في مستودع Scratch Lab):
 
@@ -259,7 +259,7 @@ aws apigatewayv2 update-api \
   --region us-east-1
 ```
 
-## 6. Smoke Test (6. اختبار دخاني)
+## 6. Smoke Test (اختبار دخان)
 
 ```bash
 # Create

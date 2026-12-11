@@ -55,7 +55,7 @@ logging.set_verbosity_error()
 print("🤘 The setup is complete.")
 ```
 
-## Preparing the data (تحضير البيانات)
+## Preparing the data (تجهيز البيانات)
 
 جودة بياناتك التدريبية و**format (تنسيقها)** هما أهم عاملين لنجاح الـ fine-tuning. وفي مثالنا، سنعلّم نموذجًا توليد الاقتباسات:
 

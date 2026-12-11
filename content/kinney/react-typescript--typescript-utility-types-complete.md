@@ -550,7 +550,7 @@ type ColorValue = ValueOf<Colors>;
 // '#ff0000' | '#00ff00' | '#0000ff'
 ```
 
-## Advanced combinations (توليفات متقدمة)
+## Advanced combinations (تركيبات متقدمة)
 
 ### API Response Types (أنواع استجابات API)
 

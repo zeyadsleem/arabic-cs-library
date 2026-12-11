@@ -363,7 +363,7 @@ const logDetailedError = (error: Error, errorInfo: ErrorInfo) => {
 };
 ```
 
-## Common pitfalls and fixes (المآخذ الشائعة والحلول)
+## Common pitfalls and fixes (المزالق الشائعة والحلول)
 
 ### Do not catch everything (لا تلتقط كل شيء)
 

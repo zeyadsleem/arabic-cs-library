@@ -265,7 +265,7 @@ const query1 = new QueryBuilder<User>()
 const query2 = new QueryBuilder<User>().where({ age: 25, status: 'active' }).build();
 ```
 
-## Traps and best practices (الفخاخ وأفضل الممارسات)
+## Traps and best practices (مزالق شائعة وأفضل الممارسات)
 
 ### Handle every case (يجب أن يعالج التنفيذ جميع الحالات)
 

@@ -201,5 +201,54 @@
     "kind": "clipped-arabic",
     "text": "Placeholder text (النص النائب)",
     "reason": "Correction: the heading said نص العنصر النائب, a phrase rather than the name, while the two other placeholder-text headings and the row say النص النائب."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--end-to-end-scratch-lab-api-solution.md",
+    "kind": "clipped-arabic",
+    "text": "6. Smoke Test (اختبار دخان)",
+    "reason": "Correction: the Arabic gloss carried the section number and the adjective form (اختبار دخاني); the number belongs to the heading, not the name, and the course's row says اختبار دخان."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/python-ai--pipeline-basics.md",
+    "kind": "clipped-arabic",
+    "text": "Batching (التجميع)",
+    "reason": "Correction: المعالجة الدفعية appears twice in the library against 819 uses of التجميع, which is the row and the word the other batching headings use."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--concurrent-react-scheduling.md",
+    "kind": "clipped-arabic",
+    "text": "Progressive enhancement (التحسين التدريجي)",
+    "reason": "Correction: the heading prefixed نمط (\"a pattern of\"), which the English heading does not say and which changes what the section is."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--derived-vs-stored-state.md",
+    "kind": "clipped-arabic",
+    "text": "Form validation (التحقّق من النموذج)",
+    "reason": "Correction: the heading carried a نمط: label the English does not have, and named one form where the section is about validation in general."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--derived-vs-stored-state.md",
+    "kind": "clipped-arabic",
+    "text": "Conditional rendering (التصيير الشرطي)",
+    "reason": "Correction: same نمط: label, removed for the same reason."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--concurrent-features-typing-patterns.md",
+    "kind": "clipped-arabic",
+    "text": "Time slicing (تقسيم الوقت)",
+    "reason": "Correction: the heading prefixed نمط, which the English heading does not say; the row and the other time-slicing site say تقسيم الوقت."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--full-crud-todo-app.md",
+    "kind": "clipped-arabic",
+    "text": "Performance tuning (تحسين الأداء)",
+    "reason": "Correction: تحسينات الأداء is the plural \"optimisations\" and five other Performance tuning headings say تحسين الأداء."
   }
 ]

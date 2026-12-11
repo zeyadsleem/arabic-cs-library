@@ -795,7 +795,7 @@ describe('TodoApp', () => {
 });
 ```
 
-## Performance tuning (تحسينات الأداء)
+## Performance tuning (تحسين الأداء)
 
 ```typescript
 // Memoize expensive computations

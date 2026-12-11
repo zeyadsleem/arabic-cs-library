@@ -163,7 +163,7 @@ const handleSearch = (newQuery: string) => {
 
 ## Real scheduling patterns (أنماط جدولة واقعية)
 
-### Progressive enhancement (نمط التحسين التدريجي)
+### Progressive enhancement (التحسين التدريجي)
 
 أظهر استجابة فورية للتحديثات العاجلة مع تأجيل العمل الثانوي المكلف:
 
