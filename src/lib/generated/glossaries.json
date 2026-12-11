@@ -51746,7 +51746,7 @@
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "terms": [
       {
         "en": "Ackermann function",
@@ -52356,7 +52356,7 @@
       },
       {
         "en": "value",
-        "ar": "قيمتُهُ",
+        "ar": "قيمة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
       },
