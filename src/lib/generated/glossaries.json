@@ -18397,7 +18397,7 @@
       },
       {
         "en": "defense in depth",
-        "ar": "متعدد طبقات",
+        "ar": "دفاع متعدّد الطبقات",
         "firstPage": "firewall--index",
         "firstSection": "9.1"
       },
@@ -18451,7 +18451,7 @@
       },
       {
         "en": "secret-key cipher",
-        "ar": "مفاتيح سرية",
+        "ar": "شيفرة مفاتيح سرية",
         "firstPage": "crypto--index",
         "firstSection": "3.1"
       },
@@ -18469,19 +18469,19 @@
       },
       {
         "en": "TLS",
-        "ar": "طبقة نقل",
+        "ar": "أمن طبقة النقل",
         "firstPage": "infra--index",
         "firstSection": "8.1"
       },
       {
         "en": "upstream",
-        "ar": "اتجاه أعلى",
+        "ar": "اتجاه الأعلى",
         "firstPage": "infra--index",
         "firstSection": "8.1"
       },
       {
         "en": "VPN",
-        "ar": "خاصة افتراضية",
+        "ar": "شبكة خاصة افتراضية",
         "firstPage": "systems--index",
         "firstSection": "7.1"
       }
