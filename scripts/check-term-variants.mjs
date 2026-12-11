@@ -720,10 +720,13 @@ try {
           console.log(`${row.course.padEnd(24)} skipped: ${row.error}`);
           continue;
         }
+        // A zero that means "I could not look" and a zero that means "I looked
+        // and it is clean" must not print the same.
+        const seen = row.glossSites > 0 ? row.glossSites : 'unseen';
         console.log(
           row.course.padEnd(24)
           + pad(row.pages, 6)
-          + pad(row.glossSites, 9)
+          + pad(seen, 9)
           + pad(row.pageVariants.length, 7)
           + pad(row.variantSites, 7)
           + pad(row.driftSites, 7)
@@ -732,6 +735,8 @@ try {
       }
       console.log('\nterms and sites: one English term under two Arabic names. drift: gloss sites that'
         + ' disagree with their entry. glossary: terms entered twice under two names.');
+      console.log('unseen in the glosses column means no gloss site was found at all, so the course may'
+        + ' be untranslated, or its pairs may be in a shape this tool does not read.');
       if (headingsForced) console.log('Headings are included in this table (--all implies --headings).');
     }
     const failed = summary.filter((row) => !row.error && row.conflict);
