@@ -117,9 +117,22 @@ const DIACRITICS = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
 
 function normalizeArabic(text) {
   let out = '';
+  let tanwin = false;
   for (const ch of text.normalize('NFC')) {
+    // A tanwin is written on the letter before its alif (صفًّا, أصولاً): the
+    // alif belongs to the case ending, so it goes with the diacritic. A shadda
+    // may sit between the two, so the flag survives other marks.
+    if ('\u064B\u064C\u064D'.includes(ch)) {
+      tanwin = true;
+      continue;
+    }
     DIACRITICS.lastIndex = 0;
     if (DIACRITICS.test(ch)) continue;
+    if (tanwin && ch === 'ا') {
+      tanwin = false;
+      continue;
+    }
+    tanwin = false;
     if ('أإآٱ'.includes(ch)) out += 'ا';
     else if (ch === 'ى') out += 'ي';
     else if (ch === 'ة') out += 'ه';
@@ -141,7 +154,10 @@ const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
 function arabicWordKey(word) {
   let w = word;
   for (const prefix of AR_PREFIXES) {
-    if (w.length - prefix.length >= 3 && w.startsWith(prefix)) {
+    // The bare article is stripped down to two letters, because الصف is a
+    // three-letter word; the longer clitics need three left behind.
+    const floor = prefix === 'ال' ? 2 : 3;
+    if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
       w = w.slice(prefix.length);
       break;
     }
