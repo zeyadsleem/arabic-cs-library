@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-16
 slug: exercises
 lang: ar
-title: "تمرين المحاضرة 16 وحلّه: تسطيح قائمة"
+title: "Finger Exercises Lecture 16 (التمرين القصير للمحاضرة 16)"
 ---
 
 # Finger Exercises Lecture 16 (التمرين القصير للمحاضرة 16)
