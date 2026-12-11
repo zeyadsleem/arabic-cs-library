@@ -18396,6 +18396,13 @@
         "firstSection": "1.1 The Need for Efficiency"
       },
       {
+        "en": "argument",
+        "ar": "وسائط",
+        "firstPage": "1_Introduction--index",
+        "firstSection": "1.2",
+        "note": "exception to the library ruling parameter = معامل: the pages already use معامل for operator (المعامل $\\ddiv$, معامل XOR, معاملات), so a parameter row would give operator and parameter one word. The English here says arguments (what types of arguments each operation accepts), so argument stays وسائط, singular وسيط."
+      },
+      {
         "en": "array",
         "ar": "مصفوفة",
         "firstPage": "1_Introduction--index",
