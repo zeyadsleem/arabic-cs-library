@@ -1,20 +1,20 @@
 ---
-title: "المتطلبات المعمارية"
+title: "Architectural Requirements (المتطلبات المعمارية)"
 lang: ar
 ---
 
 <p>الدرس 13 من 38 · فهم المشكلة · 7 دقيقة و44 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996263556?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="المتطلبات المعمارية — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996263556?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Architectural Requirements (المتطلبات المعمارية) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/architectural-requirements/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/requirements.md" target="_blank" rel="noopener noreferrer">وثيقة المتطلبات المعمارية لمشروع FullSnack</a></li>
 <li><strong>قالب:</strong> <a href="https://charca.notion.site/Architectural-Requirements-Doc-f47fe67cd5ba408d840306e01eb38081" target="_blank" rel="noopener noreferrer">وثيقة المتطلبات المعمارية</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> لنتحدث عن المتطلبات المعمارية. وكما تحدثنا في فيديو سابق، فإن الدوافع المعمارية التي ناقشناها تؤثر فيها. ويمكنك التفكير في المتطلبات المعمارية كقائمة تحقّق تحتوي معايير نجاح معماريتك: كل ما تحتاج معماريتك إلى تحقيقه لتكون ناجحة.</p>
 <p><bdi dir="ltr">[00:24]</bdi> لذلك جمعت هذه الوثيقة بمتطلبات مشروع FullSnack المعمارية. وفي مشروع حقيقي ستحتاج على الأرجح إلى وثيقة منظّمة بهذا الشكل، لكنك ستضطر إلى استكشاف المتطلبات بنفسك. وهناك أمور كثيرة يمكنك فعلها لاستكشاف المتطلبات المعمارية لمشاريعك، وسنتحدث عنها في نهاية هذا الفيديو. أما الآن فأريد التركيز على المرور على بعض المتطلبات الأهم في معمارية FullSnack.</p>
 <p><bdi dir="ltr">[00:54]</bdi> وترتيب الوثيقة يستخدم الفئات نفسها وأنواع الدوافع المختلفة التي تحدثنا عنها في الفيديو السابق. فلدينا قسم لأهداف العمل، وقسم لبعض القيود، وبعض صفات الجودة، والمتطلبات الوظيفية المؤثرة، ومؤثرات أخرى ليست متطلبات بالمعنى الدقيق لكنها بالتأكيد ستؤثر في معماريتنا.</p>

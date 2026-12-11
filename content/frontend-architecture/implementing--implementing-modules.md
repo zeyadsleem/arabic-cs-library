@@ -1,20 +1,20 @@
 ---
-title: "تنفيذ الوحدات"
+title: "Implementing Modules (تنفيذ الوحدات)"
 lang: ar
 ---
 
 <p>الدرس 29 من 38 · التنفيذ · 4 دقيقة و50 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844021?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="تنفيذ الوحدات — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844021?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Implementing Modules (تنفيذ الوحدات) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/implementing-modules/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a></li>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/project-spec.md" target="_blank" rel="noopener noreferrer">مواصفات المشروع</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:02]</bdi> لنتحدث عن كيفية تنفيذ وحدات التطبيق المختلفة في قاعدة الشيفرة. وتذكيرًا، الوحدات هي الوحدات البنائية الرئيسية لتطبيقك، وهي التي عرّفناها في القسم السابق حين وضعنا مسودة وثيقة تصميمنا وحددنا أن لدينا وحدة الرئيسية ووحدة تسجيل الدخول ووحدة التوصيل وهكذا. وكثير من هذه الوحدات يقابل المسارات الرئيسية لنظامنا واحدًا لواحد.</p>
 <p><bdi dir="ltr">[00:31]</bdi> فمن الشائع جدًا حين ننفّذ قاعدة الشيفرة أن نخلط بين هذين المفهومين: المسارات والوحدات. فمثلًا في حالة تطبيق Next.js لدينا نظام توجيه قائم على الملفات: فكلما أنشأنا ملف page.tsx كنا نعرّف نقطة دخول رئيسية لمسار، وكلما أنشأنا مجلدًا فيه page.tsx كنا نعرّف اسم مسار جديدًا باسم المجلد. وهناك اصطلاحات كثيرة يمكننا اتباعها لتعريف مسارات فيها معاملات وهكذا.</p>
 <p><bdi dir="ltr">[01:08]</bdi> فلماذا لا نضع محتويات وحدتنا هنا؟ لماذا لا نبتكر كل المكونات التي تتكوّن منها وحدة التوصيل داخل مجلد مسار التوصيل؟ هناك أسباب تجعلني أحب فصل الأمور. فكما تلاحظ لديّ مجلد modules فيه وحداتي الفعلية. أولًا أحب أن أراها كلها في لمحة واحدة هنا، وهذا لن يتحقق لو كانت مبعثرة أحيانًا داخل مجلد app.</p>

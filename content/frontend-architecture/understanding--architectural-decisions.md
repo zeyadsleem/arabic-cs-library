@@ -1,22 +1,22 @@
 ---
-title: "القرارات المعمارية"
+title: "Architectural Decisions (القرارات المعمارية)"
 lang: ar
 ---
 
 <p>الدرس 16 من 38 · فهم المشكلة · 6 دقيقة و55 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996269270?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="القرارات المعمارية — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996269270?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Architectural Decisions (القرارات المعمارية) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/architectural-decisions/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/2.10%20Architectural%20Decisions.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><strong>قالب:</strong> <a href="https://github.com/joelparkerhenderson/architecture-decision-record/blob/main/locales/en/templates/decision-record-template-by-michael-nygard/index.md" target="_blank" rel="noopener noreferrer">قالب ADR مبسّط</a> بقلم مايكل نايغارد</li>
 <li><strong>مقال:</strong> <a href="https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions" target="_blank" rel="noopener noreferrer">توثيق قرارات المعمارية</a> بقلم مايكل نايغارد</li>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/adr.md" target="_blank" rel="noopener noreferrer">ADR 1: استخدام Next.js في تطبيق الويب للعملاء في FullSnack</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> آخر ما سنغطيه في هذه الوحدة مفهوم القرارات المعمارية. وكما تتذكرون، هذه هي القرارات التي تقع أقرب إلى طرف المعمارية من الطيف، وقد يكون ذلك لأنها تتعلق ببنية النظام، أو لأنها صعبة التغيير، أو لأن لها آثارًا بعيدة المدى.</p>
 <p><bdi dir="ltr">[00:24]</bdi> في هذه المرحلة، في هذه المراحل المبكرة من المشروع، معظم القرارات التي سنتخذها ستكون معمارية لأننا لا نملك معلومات كافية لاتخاذ قرار تصميمي بعد، وليس لدينا شيفرة ننظر إليها. فمثلًا قد نريد أن نقرر أي إطار واجهات أمامية نستخدم. وهذا أمر يكون أحيانًا تفصيلًا من تفاصيل التنفيذ، لكنه في حالات أخرى قرار معماري فعلًا لأنه سيقود بنية مشروعك. فكثير من هذه الأطر مثل Nuxt و Next.js و Remix تأتي ببنيتها الخاصة التي عليك اتباعها لتبني بقية تطبيقك فوق ذلك الإطار. فقد يكون قرارًا معماريًا كذلك.</p>
 <p><bdi dir="ltr">[01:04]</bdi> ثم لدينا مثلًا قرارات عن التحكم في الإصدارات: هل نريد استخدام مستودع واحد (monorepo) أم عددًا كبيرًا من المستودعات ننشرها إلى سجل NPM خاص مثلًا؟ هذه قرارات ربما نريد على الأقل أن نضعها في الحسبان في هذه المراحل المبكرة، فقد نريد اتخاذ قرارات عن كيفية إبقاء قاعدة الشيفرة منظّمة. وربما يكون هذا قرارًا نفضّل تأجيله، لكن في وقت ما علينا أن نحدد إن كنا نريد استخدام طريقة تنظيم معينة مثل التصميم المدفوع بالمجال أو المعمارية النظيفة، أم نريد استخدام تسلسل هرمي بسيط لإبقاء مكوناتنا منظّمة.</p>

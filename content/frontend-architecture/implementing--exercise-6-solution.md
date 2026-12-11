@@ -1,19 +1,19 @@
 ---
-title: "التمرين 6: الحل"
+title: "Exercise 6: Solution (التمرين 6: الحل)"
 lang: ar
 ---
 
 <p>الدرس 35 من 38 · التنفيذ · 4 دقيقة و15 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109807?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 6: الحل — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109807?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 6: Solution (التمرين 6: الحل) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/exercise-6-solution/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>. ألقِ نظرة على <code>restaurant-entities-reviews</code> فرع.</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:02]</bdi> حسنًا، سأعرض عليك حل هذا التمرين. بدأت بنوع ratings الذي شاركته في الفيديو السابق. وأول ما فعلته أنني أنشأت دالة جديدة في وحدة واجهة البرمجة لديّ، أستخدم فيها دالة جلب عادية تستدعي نقطة النهاية هذه. وهي تشبه الدوال الأخرى تمامًا، إلا أنني أستدعي نقطة نهاية المراجعات. فآمل ألا يكون هذا مشكلة كبيرة.</p>
 <p><bdi dir="ltr">[00:30]</bdi> ثم في وحدة restaurant.ts أنشأت هذه الدالة الجديدة التي تعطيني تقييمات المطعم. وهي أيضًا تأخذ معرّف مطعم وتعيد وعدًا يتوافق مع كائن التقييمات ونوع التقييمات الذي عرّفته. وهذه وحدة تجميع أخرى أستدعي فيها نقطتين مختلفتين: نقطة نهاية المطعم ونقطة نهاية مراجعات المطعم.</p>
 <p><bdi dir="ltr">[00:59]</bdi> وأعيد هذا الكائن: التقييم وعدد التقييمات من نقطة النهاية الأولى، أي نقطة نهاية المطعم، والمراجعات من نقطة نهاية المراجعات. لكنني أمرّ عليها أيضًا لأعيدها في هذه الصيغة المبسّطة.</p>

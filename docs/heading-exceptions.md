@@ -47,3 +47,8 @@ it. So the rule is narrowed, once, for that class of course.
 - 50 pages, 219 headings, 0 violations: every heading already carries both
   halves, so this course needs no exception. Its 50 page titles took their
   English half from the lesson source frontmatter.
+
+### frontend-architecture
+
+- Module titles (`الأساسيات`, `فهم المشكلة`, `التصميم`, `التنفيذ`, `الختام`) in `content/frontend-architecture-structure.json` stay Arabic-only: the frozen source in `content-src/frontend-architecture/source.json` names each module only by its key (`foundations`, `understanding`, …), so there is no English module name to copy and none was reconstructed.
+- `foundations--index`, `<h3 id="-join-the-discord-channel">`: the emoji appears in both halves, because the Arabic half is kept whole and the English half is the source's own heading. Cosmetic duplication only; nothing was dropped from either side.
