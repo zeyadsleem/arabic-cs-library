@@ -1,0 +1,595 @@
+{
+  "course": "postgres-internals",
+  "source": "The Internals of PostgreSQL",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "Access control mechanisms",
+      "ar": "آليات التحكم في الوصول",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "access path",
+      "ar": "مسار الوصول",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.3. Creating the Plan Tree of a Single-Table Query"
+    },
+    {
+      "en": "access predicate",
+      "ar": "مسند وصول",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.2.3. Total Cost"
+    },
+    {
+      "en": "Analyzer/Analyser",
+      "ar": "المحلل",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.1. Overview"
+    },
+    {
+      "en": "autovacuum",
+      "ar": "التفريغ التلقائي",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "backend",
+      "ar": "العملية الخلفية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "Backend processes",
+      "ar": "العمليات الخلفية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "Background processes",
+      "ar": "العمليات في الخلفية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "Background worker processes",
+      "ar": "عمليات العمال في الخلفية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "base directory",
+      "ar": "الدليل الأساسي",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2. Physical Structure of Database Cluster"
+    },
+    {
+      "en": "block number",
+      "ar": "رقم الكتلة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "block numbers",
+      "ar": "أرقام الكتل",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.3.1. Internal Page Layout"
+    },
+    {
+      "en": "blocks",
+      "ar": "كتل",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.3.1. Internal Page Layout"
+    },
+    {
+      "en": "Cardinality",
+      "ar": "العدد الأساسي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.4.1. Selectivity vs. Cardinality"
+    },
+    {
+      "en": "CC",
+      "ar": "التحكم بالتزامن",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "checkpointer",
+      "ar": "مسؤول نقاط التفتيش",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "checksum",
+      "ar": "المجموع الاختباري",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "client/server",
+      "ar": "نموذج عميل/خادم",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "CLOG",
+      "ar": "سجل الالتزام",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "CTE",
+      "ar": "تعبير جدول شائع",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.6.1. Preprocessing"
+    },
+    {
+      "en": "CTEs",
+      "ar": "تعبيرات الجداول الشائعة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.6.1. Preprocessing"
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة البيانات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "database cluster",
+      "ar": "عنقود قواعد البيانات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "databases",
+      "ar": "قواعد البيانات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "dirty pages",
+      "ar": "الصفحات المتسخة",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1.3. Background Processes"
+    },
+    {
+      "en": "DSM",
+      "ar": "الذاكرة المشتركة الديناميكية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.1. Local Memory Area"
+    },
+    {
+      "en": "equi-join",
+      "ar": "ربط تساو",
+      "firstPage": "pgsql03--index",
+      "firstSection": "Figure 3.36. The PlannerInfo and RelOptInfo after processing in Level 2."
+    },
+    {
+      "en": "executor",
+      "ar": "المنفذ",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.7. Sequential scan and index scan."
+    },
+    {
+      "en": "external merge sort",
+      "ar": "الفرز الدمجي الخارجي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.3. Sort"
+    },
+    {
+      "en": "forks",
+      "ar": "تفريعات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
+    },
+    {
+      "en": "free space",
+      "ar": "المساحة الحرة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "free space map",
+      "ar": "خريطة المساحة الحرة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
+    },
+    {
+      "en": "functions",
+      "ar": "الدوال",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "GQO",
+      "ar": "محسن الاستعلام الجيني",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.6.2. Determining the Cheapest Path"
+    },
+    {
+      "en": "GUCs",
+      "ar": "معاملات التهيئة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.7.1.2. Storing Shared Information"
+    },
+    {
+      "en": "HDDs",
+      "ar": "أقراص التخزين المغناطيسية التقليدية",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.2.3. Total Cost"
+    },
+    {
+      "en": "header data",
+      "ar": "بيانات الترويسة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "heap table",
+      "ar": "جدول الكومة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "heap tuples",
+      "ar": "صفوف الكومة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "Index Correlation",
+      "ar": "ارتباط الفهرس",
+      "firstPage": "pgsql03--index",
+      "firstSection": "Figure 3.7. Buckets and histogram_bounds."
+    },
+    {
+      "en": "index scan",
+      "ar": "مسح الفهرس",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.3.2.3. TOAST Table Content"
+    },
+    {
+      "en": "Index-Only-Scan",
+      "ar": "المسح بالفهرس فقط",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.7. Sequential scan and index scan."
+    },
+    {
+      "en": "indexes",
+      "ar": "الفهارس",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "item pointer",
+      "ar": "مؤشر العنصر",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "Leader",
+      "ar": "قائد",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.7. Parallel Query"
+    },
+    {
+      "en": "line pointers",
+      "ar": "مؤشرات السطر",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "Local memory area",
+      "ar": "منطقة الذاكرة المحلية",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2. Memory Architecture"
+    },
+    {
+      "en": "LSN",
+      "ar": "رقم تسلسل السجل",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "MCV",
+      "ar": "القيم الأكثر شيوعا",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.2.2. Run Cost"
+    },
+    {
+      "en": "MCVs",
+      "ar": "القيم الأكثر شيوعا",
+      "firstPage": "pgsql03--index",
+      "firstSection": "**Frequency Distribution**"
+    },
+    {
+      "en": "offset number",
+      "ar": "رقم الإزاحة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "OID",
+      "ar": "معرف الكائن",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.1. Logical structure of a database cluster."
+    },
+    {
+      "en": "OIDs",
+      "ar": "معرفات الكائنات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.1. Logical structure of a database cluster."
+    },
+    {
+      "en": "OS-Level Memory Management",
+      "ar": "إدارة الذاكرة على مستوى نظام التشغيل",
+      "firstPage": "pgsql02--index",
+      "firstSection": "Figure 2.1. An example of the process architecture in PostgreSQL."
+    },
+    {
+      "en": "page",
+      "ar": "الصفحة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
+    },
+    {
+      "en": "pages",
+      "ar": "صفحات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.3.1. Internal Page Layout"
+    },
+    {
+      "en": "Parser",
+      "ar": "المحلل النحوي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.1. Overview"
+    },
+    {
+      "en": "Partial Aggregate",
+      "ar": "تجميع جزئي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.7.3.2. Strategy 2: Partial/Finalize Aggregation"
+    },
+    {
+      "en": "plan nodes",
+      "ar": "عقد الخطة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "Figure 3.5. A simple plan tree and the relationship between the plan tree and the result of the EXPLAIN command."
+    },
+    {
+      "en": "Plan Tree Creation",
+      "ar": "إنشاء شجرة الخطة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.3. Creating the Plan Tree of a Single-Table Query"
+    },
+    {
+      "en": "Planner",
+      "ar": "المخطط",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.1. Overview"
+    },
+    {
+      "en": "POSIX Threads",
+      "ar": "خيوط POSIX",
+      "firstPage": "pgsql02--index",
+      "firstSection": "Figure 2.1. An example of the process architecture in PostgreSQL."
+    },
+    {
+      "en": "Postgres server process",
+      "ar": "عملية خادم Postgres",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "Preprocessing",
+      "ar": "المعالجة المسبقة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.3. Creating the Plan Tree of a Single-Table Query"
+    },
+    {
+      "en": "quicksort",
+      "ar": "الفرز السريع",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.3. Sort"
+    },
+    {
+      "en": "RDB",
+      "ar": "قواعد البيانات العلائقية",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.1. Logical structure of a database cluster."
+    },
+    {
+      "en": "relation",
+      "ar": "العلاقة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
+    },
+    {
+      "en": "Replication-associated processes",
+      "ar": "عمليات النسخ المتماثل",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "Rewriter",
+      "ar": "المعيد الكتابة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.1. Overview"
+    },
+    {
+      "en": "Robust Isolation",
+      "ar": "عزل متين",
+      "firstPage": "pgsql02--index",
+      "firstSection": "Figure 2.1. An example of the process architecture in PostgreSQL."
+    },
+    {
+      "en": "row",
+      "ar": "الصف",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.1. Logical structure of a database cluster."
+    },
+    {
+      "en": "Run cost",
+      "ar": "كلفة التشغيل",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2. Cost Estimation in Single-Table Query"
+    },
+    {
+      "en": "savepoints",
+      "ar": "نقاط الحفظ",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "Selectivity",
+      "ar": "الانتقائية",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.2.2. Run Cost"
+    },
+    {
+      "en": "semaphores",
+      "ar": "الإشارات",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "SeqScan",
+      "ar": "المسح التسلسلي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.4.1. How the Executor Performs"
+    },
+    {
+      "en": "sequences",
+      "ar": "التسلسلات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "shared buffer pool",
+      "ar": "مجمع المخازن المؤقتة المشتركة",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1.3. Background Processes"
+    },
+    {
+      "en": "Shared memory area",
+      "ar": "منطقة الذاكرة المشتركة",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2. Memory Architecture"
+    },
+    {
+      "en": "Sort",
+      "ar": "الفرز",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.4.1. How the Executor Performs"
+    },
+    {
+      "en": "SPI",
+      "ar": "واجهة برمجة الخادم",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.4.3.3. FOREIGN KEY Constraints"
+    },
+    {
+      "en": "SSDs",
+      "ar": "أقراص الحالة الصلبة",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.2.3. Total Cost"
+    },
+    {
+      "en": "Start-up cost",
+      "ar": "كلفة البدء",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2. Cost Estimation in Single-Table Query"
+    },
+    {
+      "en": "streaming replication",
+      "ar": "النسخ المتماثل المتدفق",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.1. Process Architecture"
+    },
+    {
+      "en": "table",
+      "ar": "الجدول",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "table-level filter predicate",
+      "ar": "مسند تصفية على مستوى الجدول",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2.1. Sequential Scan"
+    },
+    {
+      "en": "tablespaces",
+      "ar": "فضاءات الجداول",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2. Physical Structure of Database Cluster"
+    },
+    {
+      "en": "the hole",
+      "ar": "الفتحة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.4. Page layout of a heap table file."
+    },
+    {
+      "en": "threads",
+      "ar": "الخيوط",
+      "firstPage": "pgsql02--index",
+      "firstSection": "Figure 2.1. An example of the process architecture in PostgreSQL."
+    },
+    {
+      "en": "Total cost",
+      "ar": "الكلفة الإجمالية",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.2. Cost Estimation in Single-Table Query"
+    },
+    {
+      "en": "Transaction processing",
+      "ar": "معالجة المعاملات",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "transactions",
+      "ar": "المعاملات",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.1. Layout of a Database Cluster"
+    },
+    {
+      "en": "tuples",
+      "ar": "الصفوف",
+      "firstPage": "pgsql01--index",
+      "firstSection": "Figure 1.1. Logical structure of a database cluster."
+    },
+    {
+      "en": "two-phase commits",
+      "ar": "الالتزام على مرحلتين",
+      "firstPage": "pgsql02--index",
+      "firstSection": "2.2.2. Shared Memory Area"
+    },
+    {
+      "en": "views",
+      "ar": "طرق العرض",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.1. Logical Structure of Database Cluster"
+    },
+    {
+      "en": "visibility map",
+      "ar": "خريطة الرؤية",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
+    },
+    {
+      "en": "Volcano Model",
+      "ar": "نموذج البركان",
+      "firstPage": "pgsql03--index",
+      "firstSection": "Figure 3.5. A simple plan tree and the relationship between the plan tree and the result of the EXPLAIN command."
+    },
+    {
+      "en": "WAL",
+      "ar": "سجل ما قبل الكتابة",
+      "firstPage": "pgsql01--index",
+      "firstSection": "1.2.1. Layout of a Database Cluster"
+    }
+  ]
+}
