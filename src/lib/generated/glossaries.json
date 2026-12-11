@@ -10670,6 +10670,131 @@
       }
     ]
   },
+  "database-foundations": {
+    "course": "database-foundations",
+    "source": "Database Foundations (UCLL) by Kristof Van den Bergh",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregate function",
+        "ar": "دالة تجميع",
+        "firstPage": "sql-outerjoin--index",
+        "firstSection": "JOIN وGROUP BY"
+      },
+      {
+        "en": "clause",
+        "ar": "جملة",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Code for CREATE (شيفرة CREATE)"
+      },
+      {
+        "en": "column",
+        "ar": "عمود",
+        "firstPage": "sql-intro--index",
+        "firstSection": "What do you want to track? (ما الذي تريد تتبّعه؟)"
+      },
+      {
+        "en": "constraint",
+        "ar": "قيد",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Viewing data with SELECT (عرض البيانات بـ SELECT)"
+      },
+      {
+        "en": "data type",
+        "ar": "نوع البيانات",
+        "firstPage": "sql-intro--index",
+        "firstSection": "char()",
+        "note": "pages also write نوع بيانات, the same term with a bare complement; one entry, not two"
+      },
+      {
+        "en": "expression",
+        "ar": "تعبير",
+        "firstPage": "sql-groupby-having--index",
+        "firstSection": "Grouping on an expression (التجميع حسب تعبير)"
+      },
+      {
+        "en": "foreign key",
+        "ar": "مفتاح أجنبي",
+        "firstPage": "sql-eenopveel--index",
+        "firstSection": "Translation to relational model (الترجمة إلى النموذج العلائقي)"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "sql-select--index",
+        "firstSection": "Requesting something (طلب شيء ما)"
+      },
+      {
+        "en": "join",
+        "ar": "ربط",
+        "firstPage": "sql-innerjoin--index",
+        "firstSection": "JOIN الضمني",
+        "note": "دمج retired for the JOIN; it stays where it means merging data"
+      },
+      {
+        "en": "null",
+        "ar": "لا شيء",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Code for CREATE (شيفرة CREATE)",
+        "note": "the keyword stays NULL in code"
+      },
+      {
+        "en": "primary key",
+        "ar": "مفتاح أساسي",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Code for CREATE (شيفرة CREATE)"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Adjust data with UPDATE (تعديل البيانات بـ UPDATE)"
+      },
+      {
+        "en": "row",
+        "ar": "صف",
+        "firstPage": "sql-intro--index",
+        "firstSection": "What do you want to track? (ما الذي تريد تتبّعه؟)"
+      },
+      {
+        "en": "schema",
+        "ar": "مخطط",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Create schema (إنشاء المخطط)"
+      },
+      {
+        "en": "sort",
+        "ar": "ترتيب",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Sort rows with ORDER BY (ترتيب الصفوف بـ ORDER BY)"
+      },
+      {
+        "en": "statement",
+        "ar": "جملة",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Code for CREATE (شيفرة CREATE)"
+      },
+      {
+        "en": "string",
+        "ar": "سلسلة نصية",
+        "firstPage": "sql-csv--index",
+        "firstSection": "Create schema and table via pgAdmin (إنشاء المخطط والجدول عبر pgAdmin)",
+        "note": "the page qualifies the word itself: سلسلة من محرفين"
+      },
+      {
+        "en": "subquery",
+        "ar": "استعلام فرعي",
+        "firstPage": "sql-subquery--index",
+        "firstSection": "Who lives farther from a campus than the average distance? (من يسكن أبعد عن الحرم الجامعي من متوسط المسافة؟)"
+      },
+      {
+        "en": "table",
+        "ar": "جدول",
+        "firstPage": "sql-intro--index",
+        "firstSection": "Our first table: list of courses (جدولنا الأول: قائمة المقررات)"
+      }
+    ]
+  },
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
