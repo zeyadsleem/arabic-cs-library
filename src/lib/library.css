@@ -1267,6 +1267,14 @@ html[dir='ltr'] .press-header__rule {
   min-width: 0;
 }
 
+/* Each entry takes its direction from its own first strong character, so an
+   English heading signature is a left-to-right paragraph of its own: it wraps
+   in reading order and starts where an English line starts, instead of being
+   laid out and aligned by the card's right-to-left direction. */
+.toc-inline li[dir='auto'] {
+  text-align: start;
+}
+
 .toc-inline a {
   display: block;
   padding-block: var(--space-1);
