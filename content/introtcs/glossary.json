@@ -1450,6 +1450,12 @@
       "firstSection": "Functions {#functionsec }"
     },
     {
+      "en": "injective",
+      "ar": "الحقنة",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Mathematical background {#mathbackgroundsec }"
+    },
+    {
       "en": "inner loop",
       "ar": "الحلقة الداخلية",
       "firstPage": "lec_07_other_models--index",
@@ -1768,12 +1774,6 @@
       "firstSection": "Universality and uncomputability {#chapcomputable }"
     },
     {
-      "en": "meta-circular evaluator",
-      "ar": "المقيم المنداخي",
-      "firstPage": "lec_08_uncomputability--index",
-      "firstSection": "Universality or a meta-circular evaluator"
-    },
-    {
       "en": "miners",
       "ar": "العدناء",
       "firstPage": "lec_08a_restricted_models--index",
@@ -1970,12 +1970,6 @@
       "ar": "مخطط تشفير الوسادة لمرة واحدة",
       "firstPage": "lec_19_cryptography--index",
       "firstSection": "Cryptography"
-    },
-    {
-      "en": "one-to-one",
-      "ar": "حقنة",
-      "firstPage": "lec_00_1_math_background--index",
-      "firstSection": "Functions {#functionsec }"
     },
     {
       "en": "online",
