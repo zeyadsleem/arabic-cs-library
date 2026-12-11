@@ -2879,7 +2879,7 @@
     },
     {
       "en": "frequency",
-      "ar": "تكرار",
+      "ar": "معدل التكرار",
       "firstPage": "lecture-14--transcript",
       "firstSection": "lecture 14 · transcript"
     },
@@ -5842,7 +5842,7 @@
     },
     {
       "en": "sorting",
-      "ar": "ترتيب",
+      "ar": "فرز",
       "firstPage": "lecture-24--index",
       "firstSection": "lecture 24 · overview",
       "note": "sort and ordering also appear; sorting is kept as the name"
@@ -5955,12 +5955,6 @@
       "firstPage": "lecture-13--notes",
       "firstSection": "lecture 13 · notes",
       "note": "also written state of the computation"
-    },
-    {
-      "en": "state of the computation",
-      "ar": "حالة حساب",
-      "firstPage": "lecture-15--transcript",
-      "firstSection": "lecture 15 · transcript"
     },
     {
       "en": "state variable",
