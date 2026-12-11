@@ -2655,6 +2655,10 @@
     "/book/patterns-dev/vanilla/flyweight-pattern/": "quizzes/patterns-dev-vanilla--flyweight-pattern.json",
     "/book/patterns-dev/vanilla/loading-sequence/": "quizzes/patterns-dev-vanilla--loading-sequence.json",
     "/book/patterns-dev/vanilla/proxy-pattern/": "quizzes/patterns-dev-vanilla--proxy-pattern.json",
-    "/book/patterns-dev/vanilla/static-import/": "quizzes/patterns-dev-vanilla--static-import.json"
+    "/book/patterns-dev/vanilla/static-import/": "quizzes/patterns-dev-vanilla--static-import.json",
+    "/book/ocaml-manual/ch29/index/": "quizzes/ocaml-manual-ch29--index.json",
+    "/book/ocaml-manual/ch30/index/": "quizzes/ocaml-manual-ch30--index.json",
+    "/book/ocaml-manual/ch31/index/": "quizzes/ocaml-manual-ch31--index.json",
+    "/book/ocaml-manual/foreword/index/": "quizzes/ocaml-manual-foreword--index.json"
   }
 }
