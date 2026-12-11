@@ -2740,6 +2740,27 @@
     "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
     "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
     "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
-    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json",
+    "/book/tanstack-form/form/async-validations/": "quizzes/tanstack-form-form--async-validations.json",
+    "/book/tanstack-form/form/breaking-forms-into-smaller-pieces-with-withform-hoc/": "quizzes/tanstack-form-form--breaking-forms-into-smaller-pieces-with-withform-hoc.json",
+    "/book/tanstack-form/form/creating-reusable-field-components/": "quizzes/tanstack-form-form--creating-reusable-field-components.json",
+    "/book/tanstack-form/form/creating-reusable-form-components/": "quizzes/tanstack-form-form--creating-reusable-form-components.json",
+    "/book/tanstack-form/form/creating-reusable-group-of-fields-with-withfieldgroup-hoc/": "quizzes/tanstack-form-form--creating-reusable-group-of-fields-with-withfieldgroup-hoc.json",
+    "/book/tanstack-form/form/dynamic-validations/": "quizzes/tanstack-form-form--dynamic-validations.json",
+    "/book/tanstack-form/form/field-level-validations/": "quizzes/tanstack-form-form--field-level-validations.json",
+    "/book/tanstack-form/form/fields-meta-data/": "quizzes/tanstack-form-form--fields-meta-data.json",
+    "/book/tanstack-form/form/first-form/": "quizzes/tanstack-form-form--first-form.json",
+    "/book/tanstack-form/form/form-level-validations/": "quizzes/tanstack-form-form--form-level-validations.json",
+    "/book/tanstack-form/form/index/": "quizzes/tanstack-form-form--index.json",
+    "/book/tanstack-form/form/installation/": "quizzes/tanstack-form-form--installation.json",
+    "/book/tanstack-form/form/lazy-loading-form-components/": "quizzes/tanstack-form-form--lazy-loading-form-components.json",
+    "/book/tanstack-form/form/linked-fields/": "quizzes/tanstack-form-form--linked-fields.json",
+    "/book/tanstack-form/form/notes-on-form-submission/": "quizzes/tanstack-form-form--notes-on-form-submission.json",
+    "/book/tanstack-form/form/objects-and-arrays/": "quizzes/tanstack-form-form--objects-and-arrays.json",
+    "/book/tanstack-form/form/reactivity-and-listeners/": "quizzes/tanstack-form-form--reactivity-and-listeners.json",
+    "/book/tanstack-form/form/refactoring-our-form-and-using-useappform/": "quizzes/tanstack-form-form--refactoring-our-form-and-using-useappform.json",
+    "/book/tanstack-form/form/using-shadcn-components/": "quizzes/tanstack-form-form--using-shadcn-components.json",
+    "/book/tanstack-form/form/validating-with-zod-refine-and-async/": "quizzes/tanstack-form-form--validating-with-zod-refine-and-async.json",
+    "/book/tanstack-form/form/validating-with-zod/": "quizzes/tanstack-form-form--validating-with-zod.json"
   }
 }
