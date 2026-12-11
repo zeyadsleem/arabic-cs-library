@@ -348,8 +348,8 @@ What the rows look like, as a reader sees them:
 | --- | --- | --- |
 | computational process | العمليّة الحسابيّة | chapter 1, introduction |
 | primitive expressions | التعابير الأوّليّة | 1.1 |
-| operator | المشغّل | 1.1.1 |
-| operands | العوامل | 1.1.1 |
+| operator | العامل | 1.1.1 |
+| operands | المعامَل عليه | 1.1.1 |
 | arguments | المعطيات | 1.1.1 |
 | predicate | المسند | 1.1.6 |
 
@@ -381,7 +381,7 @@ Two residuals are accepted on purpose, and neither is a bug to be tidied later:
 - **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
 - **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
 
-**operand is unsettled, and must not be folded into معامل.** sicp glosses it العوامل (one gloss, 52 later mentions on its pages); crafting-interpreters writes مُعامل. Neither is a library standard yet. The reason it cannot wait for a quiet day is that معامل already carries parameter, so an operand that lands on معامل gives one course two meanings for one word, which is the defect this section exists to prevent.
+**operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its later mentions of العوامل stay as the author wrote them, per the authored-page rule above; a pass that swaps them mechanically breaks agreement (العوامل المقيَّمة does not become المعامَل عليها المقيَّمة without rewriting the sentence).
 
 ## Typos are not this pass
 
