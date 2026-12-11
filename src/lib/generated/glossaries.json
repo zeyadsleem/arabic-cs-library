@@ -14729,11 +14729,6 @@
       },
       {
         "en": "batching",
-        "ar": "الدفعات",
-        "firstPage": "python-ai--decoders"
-      },
-      {
-        "en": "Batching",
         "ar": "التجميع",
         "firstPage": "ai-development-setup--jev"
       },
@@ -18089,14 +18084,9 @@
         "firstPage": "react-typescript--assets-and-module-declarations"
       },
       {
-        "en": "module federation",
-        "ar": "اتحاد الوحدات",
-        "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
-      },
-      {
         "en": "Module Federation",
         "ar": "اتحاد الوحدات",
-        "firstPage": "react-performance--micro-frontend-performance"
+        "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
       },
       {
         "en": "module resolution",
@@ -18322,11 +18312,6 @@
       {
         "en": "observability",
         "ar": "الرصدية",
-        "firstPage": "enterprise-ui--observability"
-      },
-      {
-        "en": "Observability",
-        "ar": "الرصدية",
         "firstPage": "ai-development-setup--jev"
       },
       {
@@ -18404,11 +18389,6 @@
         "en": "origin",
         "ar": "الأصل",
         "firstPage": "aws--what-is-a-cdn"
-      },
-      {
-        "en": "origin access control",
-        "ar": "تحكّم وصول الأصل",
-        "firstPage": "aws--pointing-a-domain-to-cloudfront"
       },
       {
         "en": "Origin Access Control",
@@ -20676,12 +20656,6 @@
       },
       {
         "en": "thresholds",
-        "ar": "العتبات",
-        "firstPage": "self-testing-ai-agents--lab-add-performance-budgets-to-shelf",
-        "firstSection": "self-testing-ai-agents"
-      },
-      {
-        "en": "Thresholds",
         "ar": "العتبات",
         "firstPage": "ai-development-setup--jev"
       },
