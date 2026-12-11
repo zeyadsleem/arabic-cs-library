@@ -275,6 +275,13 @@ export function stripChrome(text) {
         : `^\\s*(?:${pattern})\\b`;
     try {
       out = out.replace(new RegExp(source, 'iu'), '').trim();
+      // A structural label is the same chrome with or without a number: the
+      // shared file writes "theorem \\d" for a numbered heading, and a course
+      // that writes "Testing" alone means the same furniture.
+      if (pattern.includes('\\s+\\d')) {
+        const relaxed = source.replace(/\\s\+\\d[^)]*/g, '');
+        out = out.replace(new RegExp(relaxed, 'iu'), '').trim();
+      }
     } catch {
       // A pattern the shared file wrote badly must not stop the run.
     }
