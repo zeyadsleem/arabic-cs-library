@@ -155,7 +155,7 @@
     },
     {
       "en": "component",
-      "ar": "المكوّن",
+      "ar": "مكوّن",
       "firstPage": "self-testing-ai-agents--visual-regression-as-a-feedback-loop",
       "firstSection": "self-testing-ai-agents"
     },
@@ -311,7 +311,7 @@
     },
     {
       "en": "headers",
-      "ar": "الترويسات",
+      "ar": "ترويسات",
       "firstPage": "self-testing-ai-agents--api-request-context-beyond-storage-state",
       "firstSection": "self-testing-ai-agents"
     },
@@ -341,7 +341,7 @@
     },
     {
       "en": "hook",
-      "ar": "الخطّاف",
+      "ar": "خُطّاف",
       "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
       "firstSection": "self-testing-ai-agents"
     },
@@ -407,7 +407,7 @@
     },
     {
       "en": "panels",
-      "ar": "الألواح",
+      "ar": "لوحات",
       "firstPage": "self-testing-ai-agents--reading-a-trace",
       "firstSection": "self-testing-ai-agents"
     },
@@ -467,7 +467,7 @@
     },
     {
       "en": "provider",
-      "ar": "المزوّد",
+      "ar": "مزوّد",
       "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
       "firstSection": "self-testing-ai-agents"
     },
@@ -539,7 +539,7 @@
     },
     {
       "en": "route",
-      "ar": "المسار",
+      "ar": "مسار",
       "firstPage": "self-testing-ai-agents--route-based-network-interception",
       "firstSection": "self-testing-ai-agents"
     },

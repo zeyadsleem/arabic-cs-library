@@ -190,7 +190,7 @@
     },
     {
       "en": "assets",
-      "ar": "أصولك",
+      "ar": "الأصول",
       "firstPage": "react-performance--index"
     },
     {
@@ -740,7 +740,7 @@
     },
     {
       "en": "dashboard",
-      "ar": "لوحة تحكّم",
+      "ar": "لوحة التحكم",
       "firstPage": "react-performance--lifting-state-intelligently"
     },
     {
@@ -1015,7 +1015,7 @@
     },
     {
       "en": "end-to-end",
-      "ar": "من طرف إلى طرف",
+      "ar": "طرف إلى طرف",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
@@ -1570,7 +1570,7 @@
     },
     {
       "en": "locator",
-      "ar": "محدِّد الموقع",
+      "ar": "المحدِّد",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
@@ -2405,7 +2405,7 @@
     },
     {
       "en": "retry",
-      "ar": "إعادة محاولة",
+      "ar": "إعادة المحاولة",
       "firstPage": "react-performance--index"
     },
     {
@@ -2575,7 +2575,7 @@
     },
     {
       "en": "skill",
-      "ar": "المهارة",
+      "ar": "مهارة",
       "firstPage": "self-testing-ai-agents--skills-rules-and-hooks"
     },
     {
@@ -2910,7 +2910,7 @@
     },
     {
       "en": "tokens",
-      "ar": "رموز",
+      "ar": "الرموز",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -2950,7 +2950,7 @@
     },
     {
       "en": "transition",
-      "ar": "انتقال",
+      "ar": "نقل",
       "firstPage": "react-performance--index"
     },
     {

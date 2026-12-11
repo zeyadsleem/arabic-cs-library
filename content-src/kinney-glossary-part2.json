@@ -171,7 +171,7 @@
     },
     {
       "en": "component",
-      "ar": "المكوّن",
+      "ar": "مكوّن",
       "firstPage": "enterprise-ui--error-boundaries-and-federation"
     },
     {
@@ -301,7 +301,7 @@
     },
     {
       "en": "distribution",
-      "ar": "التوزيع",
+      "ar": "توزيع",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "en": "environment",
-      "ar": "البيئة",
+      "ar": "بيئة",
       "firstPage": "enterprise-ui--github-actions"
     },
     {
@@ -501,7 +501,7 @@
     },
     {
       "en": "lifecycle",
-      "ar": "دورة الحياة",
+      "ar": "دورة حياة",
       "firstPage": "enterprise-ui--nanostores"
     },
     {
@@ -791,7 +791,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق في وقت التشغيل",
+      "ar": "التحقّق وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
@@ -1041,7 +1041,7 @@
     },
     {
       "en": "variables",
-      "ar": "المتغيّرات",
+      "ar": "متغيّرات",
       "firstPage": "figma--variables"
     },
     {

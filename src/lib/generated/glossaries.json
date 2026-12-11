@@ -19663,7 +19663,7 @@
       },
       {
         "en": "component",
-        "ar": "المكوّن",
+        "ar": "مكوّن",
         "firstPage": "enterprise-ui--error-boundaries-and-federation"
       },
       {
@@ -20099,7 +20099,7 @@
       },
       {
         "en": "dashboard",
-        "ar": "لوحة تحكّم",
+        "ar": "لوحة التحكم",
         "firstPage": "react-performance--lifting-state-intelligently"
       },
       {
@@ -20615,7 +20615,7 @@
       },
       {
         "en": "end-to-end",
-        "ar": "من طرف إلى طرف",
+        "ar": "طرف إلى طرف",
         "firstPage": "self-testing-ai-agents--index"
       },
       {
@@ -20655,12 +20655,12 @@
       },
       {
         "en": "environment",
-        "ar": "البيئة",
+        "ar": "بيئة",
         "firstPage": "enterprise-ui--github-actions"
       },
       {
         "en": "environment variable",
-        "ar": "متغيّر البيئة",
+        "ar": "متغيّر بيئة",
         "firstPage": "aws--setting-up-the-aws-cli"
       },
       {
@@ -20752,7 +20752,7 @@
       },
       {
         "en": "event history",
-        "ar": "سجل الأحداث",
+        "ar": "سجل أحداث",
         "firstPage": "aws--creating-and-securing-an-aws-account"
       },
       {
@@ -21721,7 +21721,7 @@
       },
       {
         "en": "invalidation",
-        "ar": "الإبطال",
+        "ar": "إبطال",
         "firstPage": "aws--creating-a-cloudfront-distribution"
       },
       {
@@ -21986,7 +21986,7 @@
       },
       {
         "en": "lifecycle",
-        "ar": "دورة الحياة",
+        "ar": "دورة حياة",
         "firstPage": "enterprise-ui--nanostores"
       },
       {
@@ -22063,7 +22063,7 @@
       },
       {
         "en": "locator",
-        "ar": "محدِّد الموقع",
+        "ar": "المحدِّد",
         "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
       },
       {
@@ -22643,7 +22643,7 @@
       },
       {
         "en": "objects",
-        "ar": "كائنات",
+        "ar": "الكائنات",
         "firstPage": "aws--what-is-s3"
       },
       {
@@ -22724,7 +22724,7 @@
       },
       {
         "en": "origin",
-        "ar": "الأصل",
+        "ar": "أصل",
         "firstPage": "aws--what-is-a-cdn"
       },
       {
@@ -22805,7 +22805,7 @@
       },
       {
         "en": "panels",
-        "ar": "الألواح",
+        "ar": "لوحات",
         "firstPage": "self-testing-ai-agents--reading-a-trace",
         "firstSection": "self-testing-ai-agents"
       },
@@ -23498,7 +23498,7 @@
       },
       {
         "en": "record",
-        "ar": "السجل",
+        "ar": "سجل",
         "firstPage": "ai-development-setup--the-ralph-loop"
       },
       {
@@ -23817,7 +23817,7 @@
       },
       {
         "en": "retry",
-        "ar": "إعادة محاولة",
+        "ar": "إعادة المحاولة",
         "firstPage": "react-performance--index"
       },
       {
@@ -23922,7 +23922,7 @@
       },
       {
         "en": "runtime validation",
-        "ar": "التحقّق في وقت التشغيل",
+        "ar": "التحقّق وقت التشغيل",
         "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
       },
       {
@@ -24696,7 +24696,7 @@
       },
       {
         "en": "subagent",
-        "ar": "وكيلًا فرعيًا",
+        "ar": "وكيل فرعي",
         "firstPage": "ai-development-setup--jev"
       },
       {
@@ -25518,7 +25518,7 @@
       },
       {
         "en": "variables",
-        "ar": "المتغيّرات",
+        "ar": "متغيّرات",
         "firstPage": "figma--variables"
       },
       {

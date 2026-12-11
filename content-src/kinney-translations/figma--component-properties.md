@@ -4,7 +4,7 @@ title: "Component Properties (خصائص المكوّن)"
 
 في Figma، هناك أربعة أنواع لخصائص المكوّن:
 
-- [الأنماط البديلة (Variants)](https://stevekinney.com/courses/figma/variants)
+- [المُبدّلات (Variants)](https://stevekinney.com/courses/figma/variants)
 - [منطقية (Boolean)](#boolean-properties)
 - [تبديل النسخة (Instance Swap)](#simplifying-component-instances)
 - [نصية (Text)](#text-properties)
@@ -58,11 +58,11 @@ properties المنطقية تضبط القيم `true` و`false`. وهذا يت�
 
 تتيح لك خاصية **instance swap** استبدال مكوّن معيّن بآخر. وعند تعريف هذه property، تحدّد قيمة نسخة افتراضية. ويمكنك أيضًا تعريف بعض التفضيلات للمكوّنات الأخرى التي تهتم بالتبديل بينها.
 
-تتيح لك **preferred values** هذه تعريف مجموعة من المكوّنات التي تريد التبديل بينها. وإن كان هذا يبدو نوعًا ما مثل [الأنماط البديلة](https://stevekinney.com/courses/figma/variants)، فأنت محق. وعادةً أستخدم مزيجًا من المقاربتين عندما أنشئ مكوّنات لتصميم ما.
+تتيح لك **preferred values** هذه تعريف مجموعة من المكوّنات التي تريد التبديل بينها. وإن كان هذا يبدو نوعًا ما مثل [المُبدّلات](https://stevekinney.com/courses/figma/variants)، فأنت محق. وعادةً أستخدم مزيجًا من المقاربتين عندما أنشئ مكوّنات لتصميم ما.
 
-> **الأنماط البديلة مقابل تبديل **instance (النسخة)****
+> **المُبدّلات مقابل تبديل **instance (النسخة)****
 >
-> قد تختلف تجربتك، ولك مطلق الحرية في أن تخالفني، لكنني عادةً أصنع [الأنماط البديلة](https://stevekinney.com/courses/figma/variants) لكل حالات الزر المختلفة (مثل hover وactive وdisabled وما إلى ذلك). لكنني أصنع مكوّنات مختلفة لكل نوع من الأزرار (مثل primary وsecondary وghost وما إلى ذلك). وهذا يتيح لي التبديل بين الحالات بـ [الأنماط البديلة](https://stevekinney.com/courses/figma/variants) عند [النمذجة الأولية (prototyping)](https://stevekinney.com/courses/figma/prototyping)، و[تبديل النسخة](#instance-swap) بسهولة بين الأنواع عند التصميم. وحشر *كل شيء* في الأنماط البديلة يجعل التنظيم فوضى.
+> قد تختلف تجربتك، ولك مطلق الحرية في أن تخالفني، لكنني عادةً أصنع [المُبدّلات](https://stevekinney.com/courses/figma/variants) لكل حالات الزر المختلفة (مثل hover وactive وdisabled وما إلى ذلك). لكنني أصنع مكوّنات مختلفة لكل نوع من الأزرار (مثل primary وsecondary وghost وما إلى ذلك). وهذا يتيح لي التبديل بين الحالات بـ [المُبدّلات](https://stevekinney.com/courses/figma/variants) عند [النمذجة الأولية (prototyping)](https://stevekinney.com/courses/figma/prototyping)، و[تبديل النسخة](#instance-swap) بسهولة بين الأنواع عند التصميم. وحشر *كل شيء* في المُبدّلات يجعل التنظيم فوضى.
 
 ## Simplifying Component Instances (تبسيط نسخ المكوّنات)
 
@@ -74,4 +74,4 @@ properties المنطقية تضبط القيم `true` و`false`. وهذا يت�
 
 ![تبسيط نسخ المكوّنات](/images/kinney/b1c1406cc771421a.gif)
 
-لنتحدّث بعد ذلك عن [الأنماط البديلة](https://stevekinney.com/courses/figma/variants).
+لنتحدّث بعد ذلك عن [المُبدّلات](https://stevekinney.com/courses/figma/variants).
