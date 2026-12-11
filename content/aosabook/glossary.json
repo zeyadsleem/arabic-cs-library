@@ -167,7 +167,7 @@
     },
     {
       "en": "annotate",
-      "ar": "سجل التغييرات",
+      "ar": "تعليقات توضيحية",
       "firstPage": "v1-mercurial--index",
       "firstSection": ""
     },
@@ -2195,7 +2195,7 @@
     },
     {
       "en": "Flagged Revisions",
-      "ar": "تنقيحات معلَّمة",
+      "ar": "مراجعات موسومة",
       "firstPage": "v2-mediawiki--index",
       "firstSection": "MediaWiki"
     },
@@ -3539,7 +3539,7 @@
     },
     {
       "en": "messaging middleware",
-      "ar": "وسائط برمجية للمراسلة",
+      "ar": "طبقة وسيطة برمجية للمراسلة",
       "firstPage": "v2-intro2--index",
       "firstSection": "Contributors"
     },

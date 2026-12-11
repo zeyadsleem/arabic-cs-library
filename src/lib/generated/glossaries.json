@@ -769,7 +769,7 @@
       },
       {
         "en": "annotate",
-        "ar": "سجل التغييرات",
+        "ar": "تعليقات توضيحية",
         "firstPage": "v1-mercurial--index",
         "firstSection": ""
       },
@@ -2797,7 +2797,7 @@
       },
       {
         "en": "Flagged Revisions",
-        "ar": "تنقيحات معلَّمة",
+        "ar": "مراجعات موسومة",
         "firstPage": "v2-mediawiki--index",
         "firstSection": "MediaWiki"
       },
@@ -4141,7 +4141,7 @@
       },
       {
         "en": "messaging middleware",
-        "ar": "وسائط برمجية للمراسلة",
+        "ar": "طبقة وسيطة برمجية للمراسلة",
         "firstPage": "v2-intro2--index",
         "firstSection": "Contributors"
       },
@@ -34317,8 +34317,8 @@
       {
         "en": "buffer cache",
         "ar": "مخزن التخزين المؤقت",
-        "firstPage": "file-implementation--index",
-        "firstSection": "40.7"
+        "firstPage": "file-journaling--index",
+        "firstSection": "42.1 A Detailed Example"
       },
       {
         "en": "buffer overflow",
@@ -34346,7 +34346,7 @@
       },
       {
         "en": "callback",
-        "ar": "استدعاء مرتد",
+        "ar": "استدعاء راجع",
         "firstPage": "dist-afs--index",
         "firstSection": "50.4"
       },
@@ -34501,7 +34501,7 @@
         "firstSection": "2"
       },
       {
-        "en": "CPU counters",
+        "en": "CPU meters",
         "ar": "عدّادات المعالج",
         "firstPage": "cpu-api--index",
         "firstSection": "5.6"
@@ -34863,8 +34863,8 @@
       {
         "en": "fragmentation",
         "ar": "تجزئة",
-        "firstPage": "file-ffs--index",
-        "firstSection": "41.1"
+        "firstPage": "vm-freespace--index",
+        "firstSection": "Chapter 17 Free-Space Management"
       },
       {
         "en": "frame pointer",
@@ -34889,12 +34889,6 @@
         "ar": "وسائط الدوال",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.1"
-      },
-      {
-        "en": "Gantt chart",
-        "ar": "مخطّط جانت",
-        "firstPage": "cpu-sched--index",
-        "firstSection": "7.5"
       },
       {
         "en": "garbage collection",
@@ -36058,8 +36052,8 @@
       {
         "en": "single sign-on",
         "ar": "دخول موحّد",
-        "firstPage": "security-distributed--index",
-        "firstSection": "57.7"
+        "firstPage": "security-crypto--index",
+        "firstSection": "56.7 At-Rest Data Encryption"
       },
       {
         "en": "solid-state drives",
@@ -36136,8 +36130,8 @@
       {
         "en": "starvation",
         "ar": "تجويع",
-        "firstPage": "cpu-sched--index",
-        "firstSection": "7.7"
+        "firstPage": "file-disks--index",
+        "firstSection": "Homework"
       },
       {
         "en": "state management",
@@ -36177,9 +36171,9 @@
       },
       {
         "en": "superblock",
-        "ar": "كتلة عليا",
-        "firstPage": "file-implementation--index",
-        "firstSection": "40.2"
+        "ar": "كتلة فائقة",
+        "firstPage": "file-ffs--index",
+        "firstSection": "Chapter 41 Locality and The Fast File System"
       },
       {
         "en": "superuser",
@@ -36357,19 +36351,19 @@
       },
       {
         "en": "TLB",
-        "ar": "مخزن الترجمة الجانبي",
+        "ar": "مخزن الترجمة المؤقت",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
       {
         "en": "TLB hit",
-        "ar": "إصابة في مخزن الترجمة المؤقت",
+        "ar": "إصابة في TLB",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.1"
       },
       {
         "en": "TLB miss",
-        "ar": "إخفاق في مخزن الترجمة المؤقت",
+        "ar": "إخفاق في TLB",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.1"
       },
@@ -36507,7 +36501,7 @@
       },
       {
         "en": "virtual runtime",
-        "ar": "زمن التشغيل الظاهري",
+        "ar": "زمن التشغيل الافتراضي",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.7"
       },
