@@ -2638,6 +2638,11 @@
     "/book/go-tasker/part4/frontend-feature-demonstration/": "quizzes/go-tasker-part4--frontend-feature-demonstration.json",
     "/book/go-tasker/part4/frontend-server-launch/": "quizzes/go-tasker-part4--frontend-server-launch.json",
     "/book/go-tasker/part4/observability-and-final-review/": "quizzes/go-tasker-part4--observability-and-final-review.json",
-    "/book/go-tasker/part4/post-deployment-validation/": "quizzes/go-tasker-part4--post-deployment-validation.json"
+    "/book/go-tasker/part4/post-deployment-validation/": "quizzes/go-tasker-part4--post-deployment-validation.json",
+    "/book/mooc/auxiliary/exam_intro/": "quizzes/mooc-auxiliary--exam_intro.json",
+    "/book/mooc/auxiliary/faq/": "quizzes/mooc-auxiliary--faq.json",
+    "/book/mooc/auxiliary/frontmatter-guide/": "quizzes/mooc-auxiliary--frontmatter-guide.json",
+    "/book/mooc/auxiliary/grading-and-exams/": "quizzes/mooc-auxiliary--grading-and-exams.json",
+    "/book/mooc/auxiliary/index/": "quizzes/mooc-auxiliary--index.json"
   }
 }
