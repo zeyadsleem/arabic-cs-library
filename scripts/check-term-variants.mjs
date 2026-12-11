@@ -309,6 +309,13 @@ function readGlossary(course) {
 // The closing parenthesis may be followed by the sentence's full stop inside the
 // bold: **الصياغة (Syntax).**
 const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)[.,؛]?\s*\*\*/g;
+// Italic is a gloss shape too: xv6 writes every pair as *العمليّة (process)*.
+// Single asterisk and single underscore, matched after the bold spans and the
+// inline code are taken out, so **bold** is not read a second time as italic.
+const ITALIC_GLOSSES = [
+  /(?<![*\w])\*([^*\n]{1,120}?)\*/g,
+  /(?<![_\w])_([^_\n]{1,120}?)_(?!_)/g,
+];
 const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
 
 function splitGloss(left, right, maxWords) {
@@ -361,9 +368,23 @@ function extractSites(files, maxWords, withHeadings) {
       }
       BOLD_GLOSS.lastIndex = 0;
       let match;
+      let rest = line;
       while ((match = BOLD_GLOSS.exec(line))) {
         const gloss = splitGloss(match[1], match[2], maxWords);
         if (gloss) sites.push({ ...gloss, ...where, kind: 'prose' });
+      }
+      // Everything the bold pass has already read, plus inline code, comes out
+      // before italics are looked for.
+      rest = line.replace(BOLD_GLOSS, ' ').replace(/`[^`\n]*`/g, ' ');
+      for (const pattern of ITALIC_GLOSSES) {
+        pattern.lastIndex = 0;
+        let italics;
+        while ((italics = pattern.exec(rest))) {
+          const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(italics[1]);
+          if (!paren) continue;
+          const gloss = splitGloss(paren[1], paren[2], maxWords);
+          if (gloss) sites.push({ ...gloss, ...where, kind: 'italic' });
+        }
       }
     }
   }
@@ -501,6 +522,7 @@ function analyse(course) {
     glossaryTerms: glossary.entries.length,
     glossSites: sites.length,
     proseSites: sites.filter((site) => site.kind === 'prose').length,
+    italicSites: sites.filter((site) => site.kind === 'italic').length,
     headingSites: sites.filter((site) => site.kind === 'heading').length,
     arabicFirstSites: sites.filter((site) => site.order === 'arabic-first').length,
     glossaryConflicts,
@@ -541,7 +563,8 @@ function printRows(title, rows, limit, withSites, withEntry) {
 
 function printReport(result) {
   console.log(`${result.course}: ${result.pages} pages in ${result.pagesDir}/, ${result.glossSites} gloss sites`
-    + ` (${result.proseSites} prose, ${result.headingSites} heading, ${result.arabicFirstSites} written Arabic-first)`);
+    + ` (${result.proseSites} bold, ${result.italicSites} italic, ${result.headingSites} heading,`
+    + ` ${result.arabicFirstSites} written Arabic-first)`);
   console.log(result.glossaryTerms
     ? `glossary: ${result.glossaryTerms} terms from ${result.glossaryFiles.join(', ')}`
     : 'glossary: none found, so only the page variants are checked (a course with no glossary has nothing to drift from yet)');
@@ -619,7 +642,11 @@ try {
     if (flags.json) console.log(JSON.stringify(result, null, 2));
     else printReport(result);
     if (!result.glossSites) {
-      console.error(`\nno gloss sites found in ${result.pages} pages: the matcher is looking at the wrong files`);
+      console.error(`\nno gloss sites found in ${result.pages} pages.`
+        + ' Looked for bold (**english (عربي)**), italic (*english (عربي)* and _english (عربي)_),'
+        + ' and the same two shapes written Arabic-first (**(عربي) english**).'
+        + (flags.headings ? ' Headings were included.' : ' Headings were not included; --headings adds them.')
+        + ' Either the course is not translated, or it glosses in a shape this tool does not read.');
       process.exitCode = 1;
     } else {
       process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) ? 1 : 0;

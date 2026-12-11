@@ -24,9 +24,19 @@ The pair the [terminology standard](terminology-standard.md) asks for, in bold:
 **computational process (العمليّة الحسابيّة)**
 ```
 
+Italic is the same claim and is counted the same way, with one asterisk or one underscore:
+
+```markdown
+*العمليّة (process)* · _process (العمليّة)_
+```
+
+`xv6` writes every pair that way, so a matcher that reads only bold reports it as having no glosses at all.
+
 Both orders are counted. `**الصياغة (Syntax).**` is the same claim about a term as `**syntax (الصياغة)**`, and `ocaml-cs3110` is written that way throughout, so the tool reads it the same way and reports how many sites were written Arabic-first.
 
 Headings carry the same shape, but a heading is a translated title rather than a term, so they are off by default. `--headings` brings them in.
+
+A course that yields no gloss site at all exits 1 and the message lists the shapes that were looked for, because the two possibilities are very different: the course may not be translated, or it may gloss in a shape this tool does not read. The count on the first line always splits bold, italic and heading sites, so a course that is mostly italic is visible as such.
 
 Nothing outside those shapes is counted. Free prose says the same thing in many words, and only a gloss is a claim about what the term is called: a search over prose finds synonyms of the translator's sentence, not two names for one term.
 
