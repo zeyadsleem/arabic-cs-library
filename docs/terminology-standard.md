@@ -435,6 +435,22 @@ running prose can read المعاملين where the sentence has just named its 
 in the same sentence, so the reader is never left to guess. Do not "fix" either
 term by moving the other.
 
+## Two English terms, one Arabic name
+
+The checkers ask whether one English term keeps one Arabic name. Neither asks the
+reverse, and the reverse is usually not a defect: two English terms for the same
+idea can share one Arabic name without misleading anyone.
+
+kinney's `additional reading` and `further reading` both take قراءات إضافية. They
+are near-synonyms naming the same kind of section, the two kinds of page never sit
+beside each other, and splitting them would invent a distinction the source does
+not make. Written down here so the next pass does not spend an hour rediscovering
+that and then split the pair to satisfy a count.
+
+The defect is one Arabic name for two terms a reader has to keep apart in one
+sentence: operator and operand, statement and instruction. The test is whether a
+reader can be misled, not whether the strings differ.
+
 ## Build rules that fail silently
 
 These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.

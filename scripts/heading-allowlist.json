@@ -40,5 +40,54 @@
     "kind": "clipped-arabic",
     "text": "Builds On (يبني على)",
     "reason": "Recorded correction: the heading said ما يُبنى عليه while the other thirteen Builds On headings in the course say يبني على, and the section is a list of prerequisites under a verb-phrase title like its neighbours. The Arabic was aligned to the course's own form on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--cloudfront-distribution-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--cloudfront-function-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--end-to-end-scratch-lab-api-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--lambda-function-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--s3-static-site-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--secrets-in-lambda-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure Diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--static-site-deployment-exercise.md",
+    "kind": "clipped-arabic",
+    "text": "Failure diagnosis (تشخيص الفشل)",
+    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   }
 ]

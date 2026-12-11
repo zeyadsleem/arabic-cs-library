@@ -125,7 +125,7 @@ VITE_API_URL=https://api.example.com npm run dev
 - يستطيع المتصفح نداء الواجهة البرمجية من أصل CloudFront الخاص بك دون خطأ CORS في طلب الفحص المسبق.
 - كل ARN لمورد في IAM على دور التنفيذ يشير إلى جدول أو مُعامل أو سرّ محدد، لا إلى `*`.
 
-## Failure Diagnosis (تشخيص الأعطال)
+## Failure Diagnosis (تشخيص الفشل)
 
 - **`AccessDeniedException: User is not authorized to perform: dynamodb:...`** — دور التنفيذ تفتقده صلاحية DynamoDB أو أن ARN المورد لا يطابق ARN الجدول الفعلي. نفّذ `aws dynamodb describe-table --table-name scratch-lab-notes --query 'Table.TableArn'` وقارن.
 - **خطأ CORS في المتصفح، وLambda لا يسجّل أي وصول** — طلب الفحص المسبق `OPTIONS` يفشل عند API Gateway، لا عند دالة Lambda. أصلح CORS على مستوى الواجهة البرمجية (وجّه `OPTIONS` أو فعّل CORS على الواجهة)، لا داخل المعالج.

@@ -147,7 +147,7 @@ aws logs describe-log-groups \
 - الاستدعاء دون اسم يعيد `"Hello, World!"`
 - مجموعة سجلات CloudWatch `/aws/lambda/my-frontend-app-api` موجودة ولديها أحداث سجل
 
-## Failure Diagnosis (تشخيص الأعطال)
+## Failure Diagnosis (تشخيص الفشل)
 
 - **يفشل `create-function` لأن Lambda لا تستطيع افتراض الدور:** سياسة الثقة خاطئة. يجب أن يثق الدور بأصل الخدمة `lambda.amazonaws.com`.
 - **يفشل الاستدعاء بخطأ `Runtime.ImportModuleError` أو `Cannot find module`:** بنية ملف zip خاطئة، أو مسار المعالج لا يطابق الملف المنشور، أو أن `dist/handler.js` لم يُبنَ قبل التضمين.
