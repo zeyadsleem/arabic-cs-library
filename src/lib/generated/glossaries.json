@@ -7436,7 +7436,7 @@
       },
       {
         "en": "actual parameter",
-        "ar": "وسيط فعليّ",
+        "ar": "المعامل الفعليّ",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -8414,7 +8414,7 @@
       },
       {
         "en": "formal parameters",
-        "ar": "وسائط صورية",
+        "ar": "المعاملات الصورية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -9358,14 +9358,14 @@
       },
       {
         "en": "parameter",
-        "ar": "وسيط",
+        "ar": "المعامل",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
       },
       {
         "en": "parameters",
-        "ar": "وسائط",
+        "ar": "المعاملات",
         "firstPage": "resolving-and-binding--index",
         "firstSection": "Resolving and Binding",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."

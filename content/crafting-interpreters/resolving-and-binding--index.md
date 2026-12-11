@@ -897,7 +897,7 @@ return "at top level";
 
 ^code pass-function-type (2 before, 1 after)
 
-وفي `resolveFunction()` نأخذ ذلك الوسيط ونخزّنه في الحقل قبل حلّ
+وفي `resolveFunction()` نأخذ ذلك المعامل ونخزّنه في الحقل قبل حلّ
 الجسم.
 
 ^code set-current-function (1 after)
