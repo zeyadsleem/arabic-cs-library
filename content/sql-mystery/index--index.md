@@ -1,5 +1,5 @@
 ---
-title: "New to SQL? (لغز جريمة SQL)"
+title: "The SQL Murder Mystery (لغز جريمة SQL)"
 lang: ar
 source: https://mystery.knightlab.com/
 ---
