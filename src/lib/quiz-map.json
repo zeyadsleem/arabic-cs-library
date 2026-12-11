@@ -1056,6 +1056,7 @@
     "/book/mit-6100l/lecture-26/transcript/": "quizzes/mit-6100l-lecture-26--transcript.json",
     "/book/mit-6100l/problem-sets/index/": "quizzes/mit-6100l-problem-sets--index.json",
     "/book/mit-6100l/problem-sets/ps1/": "quizzes/mit-6100l-problem-sets--ps1.json",
+    "/book/mit-6100l/problem-sets/ps2/": "quizzes/mit-6100l-problem-sets--ps2.json",
     "/book/ostep/cpu-api/index/": "quizzes/ostep-cpu-api--index.json",
     "/book/ostep/cpu-dialogue/index/": "quizzes/ostep-cpu-dialogue--index.json",
     "/book/ostep/cpu-intro/index/": "quizzes/ostep-cpu-intro--index.json",
