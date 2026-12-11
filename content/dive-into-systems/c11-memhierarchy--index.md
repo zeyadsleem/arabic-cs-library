@@ -10,6 +10,34 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 **الجدول 1. نسختان من function تصل إلى كل عنصر في matrix رياضية بحجم *N*x*N*. وتختلفان فقط في طريقة الفهرسة في الـ memory داخل الـ matrix الرياضية.**
 
+<table id="TabMatrixVersions" dir="ltr">
+<tbody>
+<tr><td><pre><code class="language-c">float averageMat_v1(int **mat, int n) {
+    int i, j, total = 0;
+&#10;
+    for (i = 0; i &lt; n; i++) {
+        for (j = 0; j &lt; n; j++) {
+            // Note indexing: [i][j]
+            total += mat[i][j];
+        }
+    }
+&#10;
+    return (float) total / (n * n);
+}</code></pre></td><td><pre><code class="language-c">float averageMat_v2(int **mat, int n) {
+    int i, j, total = 0;
+&#10;
+    for (i = 0; i &lt; n; i++) {
+        for (j = 0; j &lt; n; j++) {
+            // Note indexing: [j][i]
+            total += mat[j][i];
+        }
+    }
+&#10;
+    return (float) total / (n * n);
+}</code></pre></td></tr>
+</tbody>
+</table>
+
 تتميز مواقع **storage (التخزين)** مثل السجلات وprocessor caches وmain memory والملفات على **disk (القرص)** بأزمنة access ومعدلات نقل وسعات storage مختلفة اختلافًا ملحوظًا. وعند برمجة تطبيق عالي الأداء، من المهم مراعاة مكان storage الـ data وعدد مرات access الـ program إلى data كل جهاز. فمثلًا، الـ access إلى قرص بطيء مرة واحدة عند بدء الـ program نادرًا ما يكون مصدر قلق كبير. وفي المقابل، سيؤدي الـ access المتكرر إلى الـ disk إلى إبطاء الـ program بدرجة كبيرة.
 
 يوصّف هذا الفصل مجموعة متنوعة من أجهزة الـ memory ويصف كيفية تنظيمها في حاسوب شخصي حديث. وبهذا السياق، سنرى كيف يمكن دمج مجموعة من أجهزة الـ memory المتنوعة للاستفادة من **locality (المحلية)** الموجودة في أنماط access الـ program النموذجي إلى الـ memory.
@@ -96,9 +124,11 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 | الجهاز | السعة | زمن الـ access | معدل النقل |
 | --- | --- | --- | --- |
-| قرص فلاش | 0.5 - 2 terabytes | 0.1 - 1 ميليثانية | 200 - 3,000 megabytes / ثانية |
-| قرص صلب تقليدي | 0.5 - 10 terabytes | 5 - 10 ميليثانية | 100 - 200 megabytes / ثانية |
-| خادم شبكة بعيد | يتفاوت كثيرًا | 20 - 200 ميليثانية | يتفاوت كثيرًا |
+| قرص فلاش | <span dir="ltr">0.5 - 2</span> terabytes | <span dir="ltr">0.1 - 1</span> ميليثانية | <span dir="ltr">200 - 3,000</span> megabytes / ثانية |
+| قرص صلب تقليدي | <span dir="ltr">0.5 - 10</span> terabytes | <span dir="ltr">5 - 10</span> ميليثانية | <span dir="ltr">100 - 200</span> megabytes / ثانية |
+| خادم شبكة بعيد | يتفاوت كثيرًا | <span dir="ltr">20 - 200</span> ميليثانية | يتفاوت كثيرًا |
+
+{#TabSecondaryStorage}
 
 يوصّف [الجدول 2](#TabSecondaryStorage) أجهزة الـ storage الثانوي المتاحة عادةً لمحطات العمل اليوم. ويعرض [الشكل 3](#FigIOBus) كيف يمر المسار من الـ storage الثانوي إلى main memory عمومًا عبر عدة أجهزة تحكم وسيطة. فمثلًا، يتصل قرص صلب نموذجي بمتحكم Serial ATA، الذي يتصل بمتحكم الإدخال/الإخراج في النظام، الذي يتصل بدوره بـ memory bus. وتجعل هذه الأجهزة الوسيطة الـ disks أسهل استخدامًا بتجريد تفاصيل اتصال الـ disk عن نظام التشغيل والمبرمج. غير أنها تدخل أيضًا تأخيرات في النقل عند تدفق الـ data عبر الأجهزة الإضافية.
 
