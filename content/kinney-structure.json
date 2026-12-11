@@ -2570,7 +2570,7 @@
         },
         {
           "slug": "typescript-conditional-mapped-types",
-          "title": "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)",
+          "title": "Conditional and Mapped Types (الأنواع الشرطية والمُسقطة)",
           "order": 83
         },
         {
