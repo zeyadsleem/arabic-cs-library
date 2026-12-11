@@ -1,5 +1,5 @@
 ---
-title: "Lab (مخبر)"
+title: "Lab (مختبر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-bugbot-on-a-planted-bug"
 ---
