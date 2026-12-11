@@ -276,7 +276,7 @@ while n < 5:
 
 التعليقات التوضيحية في الشريحة:
 
-- اضبط الـ **loop variable (متغير الحلقة)** خارج الـ while loop: `n = 0`.
+- اضبط الـ **loop variable (متغيّر الحلقة)** خارج الـ while loop: `n = 0`.
 - اختبر الـ loop variable في الشرط: `n < 5`.
 - زِد الـ loop variable داخل الـ while loop: `n = n+1`.
 - `n = n+1` مكافئة لـ `n += 1`.

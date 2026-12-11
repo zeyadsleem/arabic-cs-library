@@ -375,7 +375,7 @@ def diameter(L):
 
 | الدالة | النمو |
 | --- | --- |
-| `is_in` | **linear (خطي)** |
+| `is_in` | **linear (خطّي)** |
 | `binary_search` | **logarithmic (لوغاريتمي)** |
 | `diameter` | تربيعي (quadratic) |
 
