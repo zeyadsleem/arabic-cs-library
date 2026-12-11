@@ -49,7 +49,7 @@ Next customer, please!
 
 تبيّن لنا هذه الأمثلة أن القيمة المعطاة كمُدخَل تؤثر في أجزاء البرنامج التي تُنفَّذ. فعلى البرنامج أن يحتوي على **conditional statement (جملة شرطية)** مع كتلة شيفرة لا تُنفَّذ إلا إذا كان الشرط في الجملة صحيحًا.
 
-![1_5_1.png](/images/mooc/part-1/1_5_1.png)
+![مخطّط سير لعبارة شرطية: إذا كان التعبير الشرطي صحيحًا نُفِّذت الكتلة ثم يتابع التنفيذ، وإذا كان خاطئًا تُخطّيت الكتلة](/images/mooc/part-1/1_5_1.png)
 
 في الجملة الشرطية يأتي الكلمة المفتاحية `if` متبوعةً بـ**condition (شرط)**، مثل مقارنة بين قيمتين. وكتلة الشيفرة التالية لهذا السطر الترويسي لا تُنفَّذ إلا إذا كان الشرط صحيحًا.
 
@@ -144,11 +144,11 @@ print("The program has finished its execution. Thanks and bye!")
 
 يمكنك استخدام مفتاح Tab، وهو اختصار عن مفتاح **tabulator (الجدولة)**، لإدراج كمية محدّدة من المسافات.
 
-![1_5_keyboard.png](/images/mooc/part-1/1_5_keyboard.png)
+![لوحة مفاتيح وعليها دائرة حمراء حول مفتاح Tab](/images/mooc/part-1/1_5_keyboard.png)
 
 تُزاح الكثير من محرّرات النصوص للسطر التالي تلقائيًا عند ضغط مفتاح Enter بعد محرف النقطتين. وحين تريد إنهاء كتلة شيفرة مزاحة يمكنك استخدام مفتاح `Backspace` للعودة إلى بداية السطر.
 
-![1_5_keyboard2.png](/images/mooc/part-1/1_5_keyboard2.png)
+![لوحة مفاتيح وعليها دائرة حمراء حول مفتاح Backspace](/images/mooc/part-1/1_5_keyboard2.png)
 <small><center>
 مصدر صور لوحة المفاتيح:
  <a href="https://pixabay.com/users/Clker-Free-Vector-Images-3736/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=311803">Clker-Free-Vector-Images</a> من <a href="https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=311803">Pixabay</a>
