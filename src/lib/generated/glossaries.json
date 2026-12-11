@@ -21608,5 +21608,330 @@
         "firstSection": "7.3"
       }
     ]
+  },
+  "xv6": {
+    "course": "xv6",
+    "source": "xv6: a simple, Unix-like teaching operating system",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "address space",
+        "ar": "فضاء عناوين",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "atomic",
+        "ar": "ذرّيّة",
+        "firstPage": "lock--index",
+        "firstSection": "Code: Locks"
+      },
+      {
+        "en": "bottom half",
+        "ar": "نصف سفليّ",
+        "firstPage": "interrupt--index",
+        "firstSection": "Interrupts and device drivers"
+      },
+      {
+        "en": "buf",
+        "ar": "مخزن مؤقت",
+        "firstPage": "fs--index",
+        "firstSection": "Buffer cache layer"
+      },
+      {
+        "en": "concurrency control",
+        "ar": "تحكّم التزامن",
+        "firstPage": "lock--index",
+        "firstSection": "Locking"
+      },
+      {
+        "en": "condition",
+        "ar": "شرط",
+        "firstPage": "sleep--index",
+        "firstSection": "Sleep and Wakeup"
+      },
+      {
+        "en": "condition lock",
+        "ar": "قفل الشرط",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "conditional synchronization",
+        "ar": "مزامنة شرطيّة",
+        "firstPage": "sleep--index",
+        "firstSection": "Sleep and Wakeup"
+      },
+      {
+        "en": "copy-on-write",
+        "ar": "استنساخ بالكتابة عند الحاجة",
+        "firstPage": "pgfault--index",
+        "firstSection": "Real world: Copy-On-Write"
+      },
+      {
+        "en": "critical section",
+        "ar": "قسم حرج",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "deadlock",
+        "ar": "جمود ميت",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "demand paging",
+        "ar": "صفحات حسب الطلب",
+        "firstPage": "pgfault--index",
+        "firstSection": "Real world: Demand paging"
+      },
+      {
+        "en": "direct memory access",
+        "ar": "وصول مباشر إلى الذاكرة",
+        "firstPage": "interrupt--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "driver",
+        "ar": "مُشغّل",
+        "firstPage": "interrupt--index",
+        "firstSection": "Interrupts and device drivers"
+      },
+      {
+        "en": "exception",
+        "ar": "استثناء",
+        "firstPage": "trap--index",
+        "firstSection": "Traps and system calls"
+      },
+      {
+        "en": "fence",
+        "ar": "سيّاج",
+        "firstPage": "lock--index",
+        "firstSection": "Instruction and memory ordering"
+      },
+      {
+        "en": "free list",
+        "ar": "قائمة حرّة",
+        "firstPage": "mem--index",
+        "firstSection": "Code: Physical memory allocator"
+      },
+      {
+        "en": "handler",
+        "ar": "معالج",
+        "firstPage": "trap--index",
+        "firstSection": "Traps and system calls"
+      },
+      {
+        "en": "inode",
+        "ar": "عقدة",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "interrupt",
+        "ar": "مقاطعة",
+        "firstPage": "trap--index",
+        "firstSection": "Traps and system calls"
+      },
+      {
+        "en": "kernel",
+        "ar": "نواة",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "kernel space",
+        "ar": "فضاء النواة",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "lock",
+        "ar": "قفل",
+        "firstPage": "lock--index",
+        "firstSection": "Locking"
+      },
+      {
+        "en": "lost wake-up",
+        "ar": "إيقاظ مفقود",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "memory barrier",
+        "ar": "حاجز ذاكرة",
+        "firstPage": "lock--index",
+        "firstSection": "Instruction and memory ordering"
+      },
+      {
+        "en": "memory-mapped",
+        "ar": "معيَّنة في الذاكرة",
+        "firstPage": "mem--index",
+        "firstSection": "Kernel address space"
+      },
+      {
+        "en": "multiplexing",
+        "ar": "تعدّد الإتاحة",
+        "firstPage": "sched--index",
+        "firstSection": "Scheduling"
+      },
+      {
+        "en": "mutual exclusion",
+        "ar": "استبعاد متبادل",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "page table entry",
+        "ar": "مدخلة جدول صفحات",
+        "firstPage": "mem--index",
+        "firstSection": "Paging hardware"
+      },
+      {
+        "en": "persistence",
+        "ar": "ثبات",
+        "firstPage": "fs--index",
+        "firstSection": "File system"
+      },
+      {
+        "en": "physical address",
+        "ar": "عنوان فيزيائيّ",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "privileged instructions",
+        "ar": "تعليمات ذات الصلاحيّة",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "process",
+        "ar": "عمليّة",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "race",
+        "ar": "حالة تسابق",
+        "firstPage": "lock--index",
+        "firstSection": "Races"
+      },
+      {
+        "en": "re-entrant",
+        "ar": "قابلة لإعادة الدخول",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "recursive",
+        "ar": "تعاوديّة",
+        "firstPage": "lock--index",
+        "firstSection": "Deadlock and lock ordering"
+      },
+      {
+        "en": "round robin",
+        "ar": "تناوب دائري",
+        "firstPage": "sched--index",
+        "firstSection": "Real world"
+      },
+      {
+        "en": "sector",
+        "ar": "قطاع",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "sequence coordination",
+        "ar": "تنسيق التسلسل",
+        "firstPage": "sleep--index",
+        "firstSection": "Sleep and Wakeup"
+      },
+      {
+        "en": "sleep-lock",
+        "ar": "قفل نوم",
+        "firstPage": "lock--index",
+        "firstSection": "Sleep locks"
+      },
+      {
+        "en": "superblock",
+        "ar": "كتلة فائقة",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "thread",
+        "ar": "خيط",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "top half",
+        "ar": "نصف علويّ",
+        "firstPage": "interrupt--index",
+        "firstSection": "Interrupts and device drivers"
+      },
+      {
+        "en": "trampoline",
+        "ar": "ترامبولين",
+        "firstPage": "trap--index",
+        "firstSection": "Traps from user space"
+      },
+      {
+        "en": "transaction",
+        "ar": "معاملة",
+        "firstPage": "fs--index",
+        "firstSection": "Overview"
+      },
+      {
+        "en": "translation look-aside buffer",
+        "ar": "مخزن الترجمة الجانبيّ",
+        "firstPage": "mem--index",
+        "firstSection": "Paging hardware"
+      },
+      {
+        "en": "trap",
+        "ar": "مصيدة",
+        "firstPage": "trap--index",
+        "firstSection": "Traps and system calls"
+      },
+      {
+        "en": "undefined behavior",
+        "ar": "سلوك غير محدّد",
+        "firstPage": "lock2--index",
+        "firstSection": "Locking patterns"
+      },
+      {
+        "en": "user space",
+        "ar": "فضاء المستخدم",
+        "firstPage": "first--index",
+        "firstSection": "User mode, supervisor mode, and system calls"
+      },
+      {
+        "en": "vector",
+        "ar": "ناقل",
+        "firstPage": "trap--index",
+        "firstSection": "Traps and system calls"
+      },
+      {
+        "en": "virtual address",
+        "ar": "عنوان افتراضي",
+        "firstPage": "first--index",
+        "firstSection": "Process overview"
+      },
+      {
+        "en": "virtual memory",
+        "ar": "ذاكرة افتراضيّة",
+        "firstPage": "mem--index",
+        "firstSection": "Paging hardware"
+      },
+      {
+        "en": "wait channel",
+        "ar": "قناة انتظار",
+        "firstPage": "sleep--index",
+        "firstSection": "Overview"
+      }
+    ]
   }
 }
