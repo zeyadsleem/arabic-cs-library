@@ -74,7 +74,7 @@ app.onError((err, c) => {
 
 **`app.fire()` مهمَل**. استخدم `fire()` من `@hono/service-worker` بدلاً من ذلك. راجع [توثيق Service Worker](https://hono.dev/docs/getting-started/service-worker) لمزيد من التفاصيل.
 
-`app.fire()` يضيف تلقائيًا مستمع الحدث العالمي `fetch` .
+`app.fire()` يضيف تلقائيًا مستمع الحدث `fetch` العالمي.
 
 يمكن أن يكون هذا مفيداً للبيئات التي تلتزم بـ [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)، مثل [Cloudflare Workers غير المعتمدة على وحدات ES](https://developers.cloudflare.com/workers/reference/migrate-to-module-workers/).
 
