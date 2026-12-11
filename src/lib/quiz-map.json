@@ -2685,6 +2685,10 @@
     "/book/patterns-dev/react/hooks-pattern/": "quizzes/patterns-dev-react--hooks-pattern.json",
     "/book/patterns-dev/react/presentational-container-pattern/": "quizzes/patterns-dev-react--presentational-container-pattern.json",
     "/book/patterns-dev/react/react-server-components/": "quizzes/patterns-dev-react--react-server-components.json",
-    "/book/patterns-dev/react/streaming-ssr/": "quizzes/patterns-dev-react--streaming-ssr.json"
+    "/book/patterns-dev/react/streaming-ssr/": "quizzes/patterns-dev-react--streaming-ssr.json",
+    "/book/patterns-dev/react/incremental-static-rendering/": "quizzes/patterns-dev-react--incremental-static-rendering.json",
+    "/book/patterns-dev/react/progressive-hydration/": "quizzes/patterns-dev-react--progressive-hydration.json",
+    "/book/patterns-dev/react/server-side-rendering/": "quizzes/patterns-dev-react--server-side-rendering.json",
+    "/book/patterns-dev/react/static-rendering/": "quizzes/patterns-dev-react--static-rendering.json"
   }
 }
