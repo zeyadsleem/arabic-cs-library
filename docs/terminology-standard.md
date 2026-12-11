@@ -435,6 +435,62 @@ running prose can read المعاملين where the sentence has just named its 
 in the same sentence, so the reader is never left to guess. Do not "fix" either
 term by moving the other.
 
+## Heading chrome: the clause after the name
+
+**Settled.** A heading whose Arabic is the settled name plus a trailing clause the
+English heading does not carry is accepted heading style, not a variant. It is not
+to be shortened, and a pass that shortens it is wrong.
+
+`Common pitfalls (المزالق الشائعة وكيف تتجنّبها)` carries the name and then a clause
+a title can afford: "and how to avoid them". A reader scanning a table of contents
+learns something from the clause that the bare name does not tell them, and the
+Arabic of a title is allowed to say more than the English when the English is
+terse. Shortening it to `المزالق الشائعة` to make a checker quieter is the trade
+this rule forbids.
+
+The measurement behind it, on kinney after the terminology pass: 375 remaining
+variant sites, of which 266 sit in 70 terms whose Arabic differs from the settled
+name only by a trailing clause or an inflection of the same head word. The count
+was the reason to write the rule down: three quarters of what looked like
+unfinished work was heading style.
+
+What is *not* covered: a clause that carries a different word for the term itself
+(`المآخذ` for pitfalls where the course says `المزالق`), or a prefix that changes
+what the section is (`نمط:` in front of a name). Those are terminology and are
+fixed like any other site.
+
+The checker cannot tell a clause from a second name, so it keeps reporting these.
+That is the same class as the two other gaps below: the tool is measuring a proxy
+and the reader is the one who knows the difference.
+
+## A Latin gloss inside the Arabic half
+
+**Settled, with a gate defect recorded.** Where the English half of a bilingual
+heading already carries a Latin term, a duplicate Latin gloss inside the Arabic
+half may be dropped. The heading gate must not read that as clipping; today it
+does, because it counts Latin letters and a dropped gloss lowers that count.
+
+The example, from kinney:
+
+```markdown
+## Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)
+```
+
+`Mapped Types` stands twice in one heading, once as the English half and once
+nested inside the Arabic half, which renders as a parenthesis inside a
+parenthesis. Dropping the inner one loses nothing and reads better:
+
+```markdown
+## Mapped types (الأنواع المُسقطة: تحويل أنواع الكائنات)
+```
+
+`check-headings.mjs --against origin/main` reports that change as `clipped-arabic`,
+because its test is `arabicCount(now) >= arabicCount(before) && latinCount(now) >=
+latinCount(before)` and the Latin count fell. The rule is right for Arabic and
+wrong for a duplicated Latin gloss. Until the gate learns the difference, the
+heading stays as it is: allowlisting it would also excuse the Arabic change in the
+same heading, which is worse than the nesting.
+
 ## Two English terms, one Arabic name
 
 The checkers ask whether one English term keeps one Arabic name. Neither asks the
