@@ -1,0 +1,253 @@
+{
+  "course": "pgexercises",
+  "source": "PGExercises (pgexercises.com)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "aggregate function",
+      "ar": "دالة تجميعية",
+      "firstPage": "aggregates--index",
+      "firstSection": "1. Count the number of facilities"
+    },
+    {
+      "en": "aggregate functions",
+      "ar": "دوال تجميعية",
+      "firstPage": "basic--index",
+      "firstSection": "11. Simple aggregation"
+    },
+    {
+      "en": "aggregation",
+      "ar": "تجميع",
+      "firstPage": "aggregates--index",
+      "firstSection": ""
+    },
+    {
+      "en": "alias",
+      "ar": "اسم مستعار",
+      "firstPage": "basic--index",
+      "firstSection": "7. Classify results into buckets"
+    },
+    {
+      "en": "anomalies",
+      "ar": "شذوذ",
+      "firstPage": "arrays--index",
+      "firstSection": ""
+    },
+    {
+      "en": "arrays",
+      "ar": "مصفوفة",
+      "firstPage": "arrays--index",
+      "firstSection": ""
+    },
+    {
+      "en": "boolean",
+      "ar": "منطق بولياني",
+      "firstPage": "basic--index",
+      "firstSection": "3. Control which rows are retrieved"
+    },
+    {
+      "en": "casts",
+      "ar": "تحويل",
+      "firstPage": "date--index",
+      "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "arrays--index",
+      "firstSection": ""
+    },
+    {
+      "en": "columns",
+      "ar": "أعمدة",
+      "firstPage": "basic--index",
+      "firstSection": "1. Retrieve everything from a table"
+    },
+    {
+      "en": "concatenate",
+      "ar": "دمج النصوص",
+      "firstPage": "joins--index",
+      "firstSection": "5. Produce a list of all members who have used a tennis court"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "arrays--index",
+      "firstSection": ""
+    },
+    {
+      "en": "correlated subquery",
+      "ar": "استعلام فرعي مترابط",
+      "firstPage": "joins--index",
+      "firstSection": "7. Produce a list of all members, along with their recommender, using no joins."
+    },
+    {
+      "en": "CTEs",
+      "ar": "تعبيرات جدولية شائعة",
+      "firstPage": "recursive--index",
+      "firstSection": "1. Find the upward recommendation chain for member ID 27"
+    },
+    {
+      "en": "Data Manipulation Language",
+      "ar": "لغة معالجة البيانات",
+      "firstPage": "updates--index",
+      "firstSection": ""
+    },
+    {
+      "en": "DB",
+      "ar": "قاعدة بيانات",
+      "firstPage": "joins--index",
+      "firstSection": "1. Retrieve the start times of members' bookings"
+    },
+    {
+      "en": "denormalisation",
+      "ar": "تفكيك تسوية",
+      "firstPage": "joins--index",
+      "firstSection": ""
+    },
+    {
+      "en": "foreign key constraint",
+      "ar": "قيد مفتاح أجنبي",
+      "firstPage": "updates--index",
+      "firstSection": "8. Delete a member from the cd.members table"
+    },
+    {
+      "en": "graph",
+      "ar": "بيانات رسومية",
+      "firstPage": "recursive--index",
+      "firstSection": ""
+    },
+    {
+      "en": "grouping",
+      "ar": "تجميع معياري",
+      "firstPage": "aggregates--index",
+      "firstSection": ""
+    },
+    {
+      "en": "inline views",
+      "ar": "عروض مضمّنة",
+      "firstPage": "joins--index",
+      "firstSection": "8. Produce a list of costly bookings, using a subquery"
+    },
+    {
+      "en": "INNER JOIN",
+      "ar": "ربط داخلي",
+      "firstPage": "joins--index",
+      "firstSection": "2. Work out the start times of bookings for tennis courts"
+    },
+    {
+      "en": "interval",
+      "ar": "فترة",
+      "firstPage": "date--index",
+      "firstSection": "6. Work out the number of days in each month of 2012"
+    },
+    {
+      "en": "INTERVALs",
+      "ar": "فترات",
+      "firstPage": "date--index",
+      "firstSection": "2. Subtract timestamps from each other"
+    },
+    {
+      "en": "joining",
+      "ar": "ربط",
+      "firstPage": "joins--index",
+      "firstSection": ""
+    },
+    {
+      "en": "non-null",
+      "ar": "غير فارغ",
+      "firstPage": "aggregates--index",
+      "firstSection": "1. Count the number of facilities"
+    },
+    {
+      "en": "normalisation",
+      "ar": "تسوية",
+      "firstPage": "arrays--index",
+      "firstSection": ""
+    },
+    {
+      "en": "pattern matching",
+      "ar": "مطابقة أنماط",
+      "firstPage": "basic--index",
+      "firstSection": "5. Basic string searches"
+    },
+    {
+      "en": "queries",
+      "ar": "استعلامات",
+      "firstPage": "basic--index",
+      "firstSection": "1. Retrieve everything from a table"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "joins--index",
+      "firstSection": ""
+    },
+    {
+      "en": "recursive queries",
+      "ar": "استعلامات تعاودية",
+      "firstPage": "recursive--index",
+      "firstSection": ""
+    },
+    {
+      "en": "regular expressions",
+      "ar": "تعبيرات نمطية",
+      "firstPage": "basic--index",
+      "firstSection": "5. Basic string searches"
+    },
+    {
+      "en": "rows",
+      "ar": "صفوف",
+      "firstPage": "basic--index",
+      "firstSection": "3. Control which rows are retrieved"
+    },
+    {
+      "en": "schema",
+      "ar": "مخطط",
+      "firstPage": "basic--index",
+      "firstSection": "1. Retrieve everything from a table"
+    },
+    {
+      "en": "subqueries",
+      "ar": "استعلامات فرعية",
+      "firstPage": "joins--index",
+      "firstSection": ""
+    },
+    {
+      "en": "subquery",
+      "ar": "استعلام فرعي",
+      "firstPage": "basic--index",
+      "firstSection": "6. Matching against multiple possible values"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "basic--index",
+      "firstSection": "1. Retrieve everything from a table"
+    },
+    {
+      "en": "timestamp",
+      "ar": "طابع زمني",
+      "firstPage": "basic--index",
+      "firstSection": "8. Working with dates"
+    },
+    {
+      "en": "timestamps",
+      "ar": "طوابع زمنية",
+      "firstPage": "basic--index",
+      "firstSection": "8. Working with dates"
+    },
+    {
+      "en": "UTC",
+      "ar": "التوقيت العالمي المنسّق",
+      "firstPage": "date--index",
+      "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
+    },
+    {
+      "en": "window functions",
+      "ar": "دوال النافذة",
+      "firstPage": "aggregates--index",
+      "firstSection": ""
+    }
+  ]
+}
