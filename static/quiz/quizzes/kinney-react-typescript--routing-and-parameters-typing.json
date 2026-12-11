@@ -10,9 +10,9 @@
       "prompt": "بماذا تُوصف عناوين URL؟",
       "options": [
         "بواجهة برمجة الويب (API) للويب",
-        "بمجرد نصوص غير مهمة",
-        "بملفات إعداد",
-        "بمسارات ثابتة"
+        "بواجهة برمجة التطبيقات للخادم",
+        "بملفّ إعداد التوجيه في المشروع",
+        "بينما بجدول مسارات في قاعدة البيانات"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي مكتبات توجيه حديثة تُذكر؟",
       "options": [
-        "Vue Router فقط",
-        "SvelteKit فقط",
+        "Redux وZustand وJotai مع أدواتها المساعدة",
+        "Vite وWebpack وParcel مع إضافاتها الرسمية",
         "React Router وTanStack Router وNext.js App Router",
-        "Angular Router فقط"
+        "بينما Jest وVitest وPlaywright مع تقاريرها"
       ],
       "answer": [
         "2"

@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
-        "من كتاب React",
-        "من توثيق TypeScript",
-        "من مؤتمر",
+        "من كتاب مطبوع عن TypeScript",
+        "من دورة أداء React على المنصّة نفسها",
+        "بينما من توثيق TypeScript الرسمي وحده",
         "من ورشة React && TypeScript على Frontend Masters"
       ],
       "answer": [

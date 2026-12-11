@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي واجهة تُستخدم في المثال؟",
       "options": [
-        "`api.github.com`",
-        "`example.com`",
+        "`api.example.com/todos`",
+        "`reqres.in/api/todos`",
         "`jsonplaceholder.typicode.com`",
-        "`localhost`"
+        "بينما الواجهة هي `localhost:3000/api/todos`"
       ],
       "answer": [
         "2"

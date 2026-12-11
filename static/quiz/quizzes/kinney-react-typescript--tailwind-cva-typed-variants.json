@@ -10,9 +10,9 @@
       "prompt": "بماذا اقترن Tailwind في هذه الصفحة؟",
       "options": [
         "بـ`class-variance-authority` (CVA)",
-        "بـstyled-components",
-        "بـSass",
-        "بـCSS Modules"
+        "بـ`clsx` وحدها دون مكتبة أخرى",
+        "بـ`tailwind-merge` وحده دون غيره",
+        "بينما بـ`styled-components` بدل Tailwind"
       ],
       "answer": [
         "0"

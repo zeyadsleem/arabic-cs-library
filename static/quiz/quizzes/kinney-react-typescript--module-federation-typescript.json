@@ -10,9 +10,9 @@
       "prompt": "ما اتحاد الوحدات (Module Federation)؟",
       "options": [
         "أسلوب لبناء تطبيقات React ونشرها في الشركات الكبيرة",
-        "أداة اختبار",
-        "مكتبة تنسيق",
-        "طريقة تخزين"
+        "أسلوب لضغط الحزم وتقليل حجمها عند النشر",
+        "أسلوب لإدارة الحالة العامة في التطبيقات",
+        "بينما أداة لبناء المكتبات ونشرها على npm"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما اسم الدالة التي تولّد إعلان الوحدة في الشيفرة؟",
       "options": [
-        "`generateModule`",
+        "`createModuleDeclaration`",
         "`generateModuleDeclaration`",
-        "`declareModule`",
-        "`writeModule`"
+        "`emitFederationTypes`",
+        "بينما اسم الدالة هو `buildRemoteDeclaration`"
       ],
       "answer": [
         "1"

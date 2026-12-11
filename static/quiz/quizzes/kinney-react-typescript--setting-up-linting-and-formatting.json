@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي حزم تُثبَّت في إعداد ESLint المذكور؟",
       "options": [
-        "prettier فقط",
+        "prettier وstylelint وcommitlint مع إعداد مشترك في الجذر",
         "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
-        "vite فقط",
-        "react-dom فقط"
+        "webpack وbabel وpostcss مع إضافاتها الرسمية",
+        "بينما الحزم هي jest وvitest وplaywright مع إعداداتها"
       ],
       "answer": [
         "1"

@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بماذا يُوصف ملف `tsconfig.json`؟",
       "options": [
-        "بملف تنسيق",
-        "بملف اختبار",
+        "بملفّ توثيق يشرح إعدادات المشروع",
+        "بملفّ مؤقّت لا يؤثّر في البناء",
         "بمركز القيادة لـ TypeScript في مشروعك",
-        "بملف نشر"
+        "بينما بملفّ إعداد خاصّ بالاختبارات فقط"
       ],
       "answer": [
         "2"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "من يترجم الشيفرة في مشروع React + Vite؟",
       "options": [
-        "TypeScript",
-        "SWC",
-        "esbuild",
+        "`tsc`، ولهذا نستخدم `noEmit: false`",
+        "Webpack، ولهذا نستخدم `emitDeclarationOnly`",
+        "بينما Babel، ولهذا نستخدم `noEmit: true`",
         "Vite، ولهذا نستخدم `noEmit: true`"
       ],
       "answer": [
