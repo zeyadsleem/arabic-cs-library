@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.»"
+      "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة» فصل الفرز والتجميع في قاعدة بيانات Oracle 11gR2."
     }
   ]
 }
