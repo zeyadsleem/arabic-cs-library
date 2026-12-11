@@ -1,0 +1,71 @@
+{
+  "id": "xv6/references/index",
+  "title": "References (المراجع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع محتوى هذه الصفحة؟",
+      "options": [
+        "جدول مقارنة أيضًا أيضًا أيضًا",
+        "فهرس أبجدي أيضًا أيضًا أيضًا",
+        "قائمة مراجع ببليوغرافية",
+        "شيفرة مصدرية أيضًا أيضًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "صفحة المراجع تسرد الأعمال التي استند إليها الكتاب، مرتّبة أبجديًّا بحسب اسم المؤلف، مثل كتاب كيرنيغان عن لغة C وتقرير ليونز عن الطبعة السادسة من يونكس."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المرجع المذكور لديكسترا؟",
+      "options": [
+        "The Art of Multiprocessor Programming",
+        "A New Solution of Dijkstra",
+        "Commentary on UNIX",
+        "Cooperating Sequential Processes"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يذكر المرجع إدسخر دايكسترا بكتابه Cooperating Sequential Processes سنة 1965، وهو عمل أساسي في التزامن."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما موضوع مرجع بوهم 2005؟",
+      "options": [
+        "الخيوط لا تُنفّذ كمكتبة",
+        "التحقق الشكلي للنواة أيضًا",
+        "إدارة الذاكرة أيضًا أيضًا",
+        "مقاطعات الأجهزة أيضًا أيضًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مرجع هانس-جوزيف بوهم سنة 2005 عنوانه Threads Cannot Be Implemented as a Library، وهو يناقش حدود تنفيذ الخيوط على مستوى المكتبة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المرجع المتعلّق بالتحقق الشكلي للنواة؟",
+      "options": [
+        "Redis",
+        "SeL4",
+        "PostgreSQL",
+        "Nginx"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المرجع المتعلّق بالتحقق الشكلي هو ورقة SeL4: Formal Verification of an OS Kernel لكلاين وإلفينستون وهايزر وآخرين سنة 2009."
+    }
+  ]
+}
