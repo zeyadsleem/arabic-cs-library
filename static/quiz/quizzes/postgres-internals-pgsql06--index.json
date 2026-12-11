@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "أي قفل يحصل عليه VACUUM للجدول؟",
       "options": [
-        "قفل AccessExclusiveLock",
-        "قفل ShareUpdateExclusiveLock",
+        "قفل AccessExclusiveLock الذي يمنع كل قراءة",
+        "قفل ShareUpdateExclusive",
         "قفل RowExclusiveLock",
         "قفل ShareLock"
       ],
@@ -43,7 +43,7 @@
       "options": [
         "تُقفل الصفحة حتى نهاية المعاملة",
         "تُنسخ الصفحة إلى ملف احتياطي قبل التنظيف",
-        "تُزال الصفوف الميتة وتُعاد توزيع الصفوف الحية",
+        "تُزال الميتة وتُعاد توزيع الحية",
         "تُبتر الصفحة إن كان فيها صفوف حية"
       ],
       "answer": [
