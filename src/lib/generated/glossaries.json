@@ -8680,7 +8680,7 @@
       },
       {
         "en": "assembly",
-        "ar": "تجميع",
+        "ar": "شيفرة التجميع",
         "firstPage": "a-map-of-the-territory--index",
         "firstSection": "A Map of the Territory"
       },
@@ -8830,7 +8830,7 @@
       },
       {
         "en": "boilerplate",
-        "ar": "شيفرة شكلية",
+        "ar": "شيفرة متكرّرة",
         "firstPage": "a-virtual-machine--index",
         "firstSection": "A Virtual Machine"
       },
@@ -8860,7 +8860,7 @@
       },
       {
         "en": "branching",
-        "ar": "متفرّع",
+        "ar": "تفرّع",
         "firstPage": "control-flow--index",
         "firstSection": "Control Flow"
       },
@@ -8878,7 +8878,7 @@
       },
       {
         "en": "bucket",
-        "ar": "حاوية",
+        "ar": "دلو",
         "firstPage": "scanning-on-demand--index",
         "firstSection": "Scanning on Demand"
       },
@@ -9586,7 +9586,7 @@
       },
       {
         "en": "floating point",
-        "ar": "عائمة",
+        "ar": "أعداد عشرية متحرّكة",
         "firstPage": "scanning--index",
         "firstSection": "Scanning"
       },
@@ -9700,7 +9700,7 @@
       },
       {
         "en": "generics",
-        "ar": "أصناف عامة",
+        "ar": "أنواع عامة",
         "firstPage": "representing-code--index",
         "firstSection": "Representing Code"
       },
@@ -9733,7 +9733,8 @@
         "en": "grouping",
         "ar": "أقواس",
         "firstPage": "representing-code--index",
-        "firstSection": "Representing Code"
+        "firstSection": "Representing Code",
+        "note": "الأقواس is the grouping node (a parenthesized expression); the act of grouping expressions is التجميع — see the senses table in docs/term-variants.md"
       },
       {
         "en": "growable array",
@@ -10652,7 +10653,7 @@
       },
       {
         "en": "polymorphism",
-        "ar": "تعدّد شكلّي",
+        "ar": "تعدّد أشكال",
         "firstPage": "representing-code--index",
         "firstSection": "Representing Code"
       },
@@ -10718,7 +10719,7 @@
       },
       {
         "en": "prefix",
-        "ar": "معاملات سابقة",
+        "ar": "سابقة",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -10778,7 +10779,7 @@
       },
       {
         "en": "profiler",
-        "ar": "محلّل ملفات تعريف",
+        "ar": "مُنمِّط",
         "firstPage": "chunks-of-bytecode--index",
         "firstSection": "Chunks of Bytecode"
       },
@@ -11402,7 +11403,7 @@
       },
       {
         "en": "superclass",
-        "ar": "صنف أعلى",
+        "ar": "صنف أب",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -11492,7 +11493,7 @@
       },
       {
         "en": "tagged union",
-        "ar": "اتّحاد مُوسَّم",
+        "ar": "اتّحاد موسوم",
         "firstPage": "types-of-values--index",
         "firstSection": "Types of Values"
       },
@@ -11624,6 +11625,12 @@
       },
       {
         "en": "Turing-complete",
+        "ar": "مكتملة تورنغ",
+        "firstPage": "control-flow--index",
+        "firstSection": "Control Flow"
+      },
+      {
+        "en": "Turing-completeness",
         "ar": "اكتمال تورنغ",
         "firstPage": "control-flow--index",
         "firstSection": "Control Flow"
@@ -11660,7 +11667,7 @@
       },
       {
         "en": "type punning",
-        "ar": "تنميط رقمي",
+        "ar": "ثنائية أنواع",
         "firstPage": "strings--index",
         "firstSection": "Strings"
       },
