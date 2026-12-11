@@ -10882,8 +10882,8 @@
       {
         "en": "Divisibility",
         "ar": "قابلية القسمة",
-        "firstPage": "ch_sequences--secsequences-conc",
-        "firstSection": "Chapter Review"
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Divisibility"
       },
       {
         "en": "Double Negation",
@@ -11325,7 +11325,7 @@
       },
       {
         "en": "The Principle of Inclusion/Exclusion",
-        "ar": "مبدأ الاحتواء/الاستبعاد",
+        "ar": "مبدأ الاحتواء والاستبعاد",
         "firstPage": "ch_counting--index",
         "firstSection": "Counting"
       },
