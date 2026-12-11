@@ -325,10 +325,25 @@ function analyse(course) {
     if (exactKeys.has(englishKey(en))) drift.push(row);
     else numberForms.push(row);
   }
+  // The gap is about terms, not titles: a section heading the structural list
+  // does not already strip ("Solution (الحل)", an exercise title) is not a term
+  // the glossary is missing. Prose gaps are counted, heading gaps are only sized.
+  const proseGroups = groupNames(
+    sites.filter((site) => site.kind !== 'heading'),
+    (site) => englishKey(site.en),
+    (site) => site.ar,
+    (site) => ({ file: site.file, line: site.line, raw: tidy(site.ar), kind: site.kind }),
+  );
   const unglossed = [];
-  for (const [en, names] of pageGroups) {
-    if (glossed.has(matchKey(en)) || byMatchKey.has(matchKey(en))) continue;
+  for (const [en, names] of proseGroups) {
+    if (byMatchKey.has(matchKey(en))) continue;
     unglossed.push({ en, names });
+  }
+  let headingUnglossed = 0;
+  for (const [en] of pageGroups) {
+    if (proseGroups.has(en)) continue;
+    if (byMatchKey.has(matchKey(en))) continue;
+    headingUnglossed += 1;
   }
 
   const siteCount = (row) => row.names.reduce((n, name) => n + name.count, 0);
@@ -362,6 +377,7 @@ function analyse(course) {
     numberForms,
     numberSites: numberForms.reduce((n, row) => n + siteCount(row), 0),
     unglossed,
+    headingUnglossed,
     conflict: glossaryConflicts.length > 0 || pageVariants.length > 0,
   };
 }
@@ -407,8 +423,12 @@ function printReport(result) {
   printRows('DRIFT: the pages name it something the glossary does not', result.drift, result.drift.length, true, true);
   printRows('NUMBER FORMS: the entry\'s term written in the other number', result.numberForms, flags.limit, flags.raw, true);
 
-  if (result.glossaryTerms && result.unglossed.length) {
-    console.log(`\nNOT IN THE GLOSSARY: ${result.unglossed.length} glossed terms have no entry (a gap, not a conflict)`);
+  if (result.glossaryTerms && (result.unglossed.length || result.headingUnglossed)) {
+    console.log(`\nNOT IN THE GLOSSARY: ${result.unglossed.length} prose terms have no entry (a gap, not a conflict)`);
+    if (result.headingUnglossed) {
+      console.log(`  (${result.headingUnglossed} heading-only pairs have no entry either; a heading is a title,`
+        + ' so those are sized here and not counted as a term gap)');
+    }
     if (flags.raw) {
       for (const row of result.unglossed.slice(0, flags.limit)) {
         console.log(`   ${row.en}: ${row.names.map((name) => `${name.raw} ${name.count}x`).join(' / ')}`);
