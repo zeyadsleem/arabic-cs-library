@@ -2689,6 +2689,13 @@
     "/book/patterns-dev/react/incremental-static-rendering/": "quizzes/patterns-dev-react--incremental-static-rendering.json",
     "/book/patterns-dev/react/progressive-hydration/": "quizzes/patterns-dev-react--progressive-hydration.json",
     "/book/patterns-dev/react/server-side-rendering/": "quizzes/patterns-dev-react--server-side-rendering.json",
-    "/book/patterns-dev/react/static-rendering/": "quizzes/patterns-dev-react--static-rendering.json"
+    "/book/patterns-dev/react/static-rendering/": "quizzes/patterns-dev-react--static-rendering.json",
+    "/book/game-programming-patterns/behavioral-patterns/index/": "quizzes/game-programming-patterns-behavioral-patterns--index.json",
+    "/book/game-programming-patterns/decoupling-patterns/index/": "quizzes/game-programming-patterns-decoupling-patterns--index.json",
+    "/book/game-programming-patterns/design-patterns-revisited/index/": "quizzes/game-programming-patterns-design-patterns-revisited--index.json",
+    "/book/game-programming-patterns/introduction/index/": "quizzes/game-programming-patterns-introduction--index.json",
+    "/book/game-programming-patterns/object-pool/index/": "quizzes/game-programming-patterns-object-pool--index.json",
+    "/book/game-programming-patterns/optimization-patterns/index/": "quizzes/game-programming-patterns-optimization-patterns--index.json",
+    "/book/game-programming-patterns/sequencing-patterns/index/": "quizzes/game-programming-patterns-sequencing-patterns--index.json"
   }
 }
