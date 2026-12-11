@@ -752,7 +752,7 @@ function getPriorityForType(type: Activity['type']): number {
 }
 ```
 
-## Performance monitoring (رصد الأداء للخصائص التزامنية)
+## Performance monitoring (مراقبة الأداء للخصائص التزامنية)
 
 تتبّع أثر الخصائص التزامنية بواسطة TypeScript.
 

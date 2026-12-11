@@ -1088,7 +1088,7 @@ function createDebouncedValidation(
 }
 ```
 
-### Caching action results (حفظ نتائج الإجرائات في الذاكرة)
+### Caching action results (تخزين نتائج إجراءات الخادم مؤقتًا)
 
 منع إعادة التصيير غير الضرورية حين لا تتغيّر حالة الإجرائية تغيّرًا ذا معنى:
 

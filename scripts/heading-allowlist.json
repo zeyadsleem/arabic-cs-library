@@ -89,5 +89,26 @@
     "kind": "clipped-arabic",
     "text": "Failure diagnosis (تشخيص الفشل)",
     "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--compound-components-and-slots-typing.md",
+    "kind": "clipped-arabic",
+    "text": "Common traps (المزالق الشائعة وحلولها)",
+    "reason": "Recorded correction: the heading said المَطبّات, a rare word for traps that appears nowhere else in the course, while the course's word for a pitfall is المزالق (المزالق الشائعة in the Common pitfalls headings). One letter shorter on purpose."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--utility-types-in-practice.md",
+    "kind": "clipped-arabic",
+    "text": "Patterns and traps (أنماط شائعة ومزالق)",
+    "reason": "Recorded correction: same heading family, المَطبّات -> مزالق, for the same reason: one word for traps across the course."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--typescript-conditional-mapped-types.md",
+    "kind": "clipped-arabic",
+    "text": "Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)",
+    "reason": "Recorded correction: the heading said الأنواع المُحوَّلة while the course's row and the page that teaches the term say الأنواع المُسقطة, which is also what the other mapped-types gloss sites now say. One letter shorter on purpose."
   }
 ]

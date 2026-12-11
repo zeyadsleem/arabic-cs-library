@@ -1,5 +1,5 @@
 ---
-title: "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)"
+title: "Conditional and Mapped Types (الأنواع الشرطية والمُسقطة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-conditional-mapped-types"
 ---
@@ -76,7 +76,7 @@ type DivProps = PropsOf<'div'>;  // React.HTMLAttributes<HTMLDivElement>
 type CustomProps = PropsOf<typeof Button>;  // Button's props
 ```
 
-## Mapped types (الأنواع المُحوَّلة (Mapped Types): تحويل أنواع الكائنات)
+## Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)
 
 الأنواع المنسوخة تتيح لك إنشاء أنواع جديدة بتحويل خصائص أنواع موجودة:
 

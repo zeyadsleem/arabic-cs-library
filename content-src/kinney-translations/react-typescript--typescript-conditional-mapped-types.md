@@ -1,5 +1,5 @@
 ---
-title: "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)"
+title: "Conditional and Mapped Types (الأنواع الشرطية والمُسقطة)"
 ---
 
 إذا كان نظام أنواع TypeScript لغة برمجة، فإن الأنواع الشرطية والمنسوخة هي تدفق التحكم (control flow) والحلقات (loops) فيها. تتيح لك تحويل الأنواع، وإنشاء أنواع جديدة بناءً على موجودة، وبناء منطق على مستوى الأنواع (type-level) متطور بشكل لا يصدق. هذه الأدوات التي تجعل مكتبات مثل React Hook Form وtRPC ممكنة. لنتقنها.
@@ -74,7 +74,7 @@ type DivProps = PropsOf<'div'>;  // React.HTMLAttributes<HTMLDivElement>
 type CustomProps = PropsOf<typeof Button>;  // Button's props
 ```
 
-## Mapped types (الأنواع المُحوَّلة (Mapped Types): تحويل أنواع الكائنات)
+## Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)
 
 الأنواع المنسوخة تتيح لك إنشاء أنواع جديدة بتحويل خصائص أنواع موجودة:
 

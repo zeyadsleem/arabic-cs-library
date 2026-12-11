@@ -342,7 +342,7 @@ function Dashboard({ userId }: { userId: string }) {
 }
 ```
 
-## Common pitfalls (المآخذ الشائعة وكيف تتجنّبها)
+## Common pitfalls (المزالق الشائعة وكيف تتجنّبها)
 
 ### Do not create promises while rendering (لا تنشئ وعودًا أثناء التصيير)
 

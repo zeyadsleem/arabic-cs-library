@@ -256,7 +256,7 @@ npm uninstall prop-types
 yarn remove prop-types
 ```
 
-## Common traps (فخاخ شائعة وحلولها)
+## Common traps (مزالق شائعة وحلولها)
 
 ### Children props (خصائص الأبناء)
 
