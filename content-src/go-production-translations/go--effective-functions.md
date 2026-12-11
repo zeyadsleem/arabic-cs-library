@@ -2,7 +2,7 @@
 title: "Functions and return values (الدوال والتخصيص)"
 ---
 
-## لماذا تُعيد Go أكثر من قيمة
+## Why Go returns more than one value (لماذا تُعيد Go أكثر من قيمة)
 
 في C، تُشير الدالة إلى فشلها بإرجاع `-1` أو رمز خاص، فيضطر المستدعي إلى التحقق من كل نداء بطريقة مختلفة حسب الدالة. Go حلّت ذلك بإرجاع قيمتين: القيمة والخطأ معًا. المستدعي يعرف دائمًا أين يبحث عن الخطأ، ويستطيع أن يقرّر المسار فورًا.
 
@@ -12,7 +12,8 @@ func readConfig(path string) (Config, error)
 
 التوقيع نفسه يعلن الاحتمالين. وهذا هو الفرق الجوهري عن الاستثناءات: لا شيء يحدث خلف ظهرك؛ الخطأ قيمة تُعاد وتُعالج.
 
-## Named result parameters (قيم الإرجاع المسمّاة)
+## Named return values (قيم الإرجاع المسمّاة)
+
 يمكن تسمية قيم الإرجاع، فتُهيّأ بقيمها الصفرية قبل التنفيذ، ويمكن أن تنتهي الدالة بـ `return` وحدها:
 
 ```go
@@ -25,7 +26,7 @@ func split(sum int) (x, y int) {
 
 الوثيقة تعرضها ثم ينصح الفيديو بتجنّبها، والسبب عملي: في دالة طويلة، `return` عارية تُخفي ما يُعاد، ويصبح على القارئ أن يتتبّع قيم `x` و`y` من أول الدالة. الأنواع في التوقيع و`return x, y` صريحة أوضح.
 
-## التخصيص: new وmake
+## Allocation: new and make (التخصيص: new وmake)
 
 هما أداتان مختلفتان، والخلط بينهما مصدر ارتباك دائم.
 
@@ -45,7 +46,7 @@ ch := make(chan int, 5)
 
 فـ `new([]int)` ممكنة نحويًا لكنها عديمة الفائدة: تُعيد مؤشرًا إلى قطاع `nil`. والقاعدة التي تُحفظ: **`new` لأي نوع، و`make` للثلاثة فقط**.
 
-## البانِي (constructor)
+## constructor (البانِي)
 
 لأن القيمة الصفرية ليست دائمًا حالة صالحة، تُكتب دالة إنشاء:
 
@@ -61,6 +62,7 @@ func NewFile(name string, perm os.FileMode) (*File, error) {
 العُرف أن تُسمّى `New` أو `NewX`، وأن تُعيد النوع والخطأ معًا، وأن ترفض المدخلات غير الصالحة قبل أن تُنشئ شيئًا. والقيمة الحرفية `&File{...}` تُغني عن `new` في أغلب الحالات.
 
 ## Printing (الطباعة)
+
 `fmt` توفر أربع دوال تختلف في الوجهة لا في التنسيق: `Printf` إلى المخرج القياسي، و`Fprintf` إلى `io.Writer` (ملف أو اتصال أو سجل)، و`Sprintf` تُعيد النص دون طباعة، و`Println` تطبع القيم وتضيف سطرًا.
 
 والأفعال: `%d` لعدد صحيح، و`%s` لنص، و`%q` لنص بين علامتي تنصيص، و`%T` لنوع القيمة، و`%v` فعل عام يطبع أي قيمة بصيغتها الافتراضية، و`%+v` يضيف أسماء الحقول في البنى. وهذا الأخير هو ما ستستخدمه في السجل والتشخيص.
@@ -81,7 +83,7 @@ func (m MyString) String() string {
 
 ![لقطة من الفيديو: الدوال والتخصيص](/images/go-production/effective-functions.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=1683s) — أقسام «Functions and return values» و«Allocation with new» و«Constructors» و«Allocation with make» و«Printing»
 - [Effective Go: Functions](https://go.dev/doc/effective_go#functions) و[Allocation with new](https://go.dev/doc/effective_go#allocation_new)
