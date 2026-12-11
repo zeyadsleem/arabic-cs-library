@@ -1013,7 +1013,7 @@
     },
     {
       "en": "clustering",
-      "ar": "عناقيد",
+      "ar": "التجميع",
       "firstPage": "v1-graphite--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1223,7 +1223,7 @@
     },
     {
       "en": "configuration",
-      "ar": "تهيئة",
+      "ar": "الإعدادات",
       "firstPage": "v2-git--index",
       "firstSection": "6.5"
     },
@@ -2177,7 +2177,7 @@
     },
     {
       "en": "finite state machines",
-      "ar": "FSMs، آلات الحالات المنتهية",
+      "ar": "آلات الحالات المنتهية",
       "firstPage": "v1-riak--index",
       "firstSection": "15.4.1"
     },
@@ -3677,7 +3677,7 @@
     },
     {
       "en": "miscompilation",
-      "ar": "ترجمة خاطئة",
+      "ar": "التصريف الخاطئ",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.6.3"
     },
@@ -4421,7 +4421,7 @@
     },
     {
       "en": "portability",
-      "ar": "قابلية نقل التطبيقات",
+      "ar": "القابلية للنقل",
       "firstPage": "v1-vtk--index",
       "firstSection": "24.2.1"
     },
@@ -5225,7 +5225,7 @@
     },
     {
       "en": "runtime system",
-      "ar": "نظام التشغيل الخاص به",
+      "ar": "نظام وقت التشغيل",
       "firstPage": "v2-intro2--index",
       "firstSection": "Contributors"
     },

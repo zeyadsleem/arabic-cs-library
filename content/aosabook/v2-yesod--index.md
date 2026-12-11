@@ -99,7 +99,7 @@ type Application = Request -> Iteratee ByteString IO Response
 
 تحت السطح، يستخدم GHC النظام الذي يوفّره نظام التشغيل المضيف، مثل `kqueue` و`epoll` و`select`. ومنح هذا كل أداء نظام الإدخال/الإخراج الـ **event-based (قائم على الأحداث)**، دون قلق بشأن مسائل قابلية النقل عبر المنصات أو الكتابة بأسلوب قائم على دوال النداء.
 
-### Middleware (الوسائط)
+### Middleware (الطبقة الوسيطة)
 
 بين الـ handlers والتطبيقات، لدينا `middleware` (الوسائط). تقنيًا، الـ middleware هي *application transformer (مُحوِّل تطبيقات)*: تأخذ `Application` واحدًا وتعيد واحدًا جديدًا. وهي مُعرَّفة كالتالي:
 
