@@ -679,7 +679,7 @@
       },
       {
         "en": "acknowledgment",
-        "ar": "إيذاك",
+        "ar": "شكر وتقدير",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.2.2"
       },
@@ -847,7 +847,7 @@
       },
       {
         "en": "architectures",
-        "ar": "بنى",
+        "ar": "بنى معمارية",
         "firstPage": "v2-yocto--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -4849,7 +4849,7 @@
       },
       {
         "en": "parsing",
-        "ar": "تحليل",
+        "ar": "التحليل النحوي",
         "firstPage": "v1-wesnoth--index",
         "firstSection": "25.1"
       },
@@ -5731,7 +5731,7 @@
       },
       {
         "en": "robustness",
-        "ar": "متانة البيانات",
+        "ar": "متانة",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.4"
       },
@@ -5821,7 +5821,7 @@
       },
       {
         "en": "runtime",
-        "ar": "وقت تشغيلها",
+        "ar": "وقت التشغيل",
         "firstPage": "v1-llvm--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -6475,7 +6475,7 @@
       },
       {
         "en": "streaming",
-        "ar": "متدفّق",
+        "ar": "البثّ",
         "firstPage": "v2-yesod--index",
         "firstSection": "22.5"
       },

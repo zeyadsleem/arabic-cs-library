@@ -22,7 +22,7 @@ Robert Chansler, Hairong Kuang, Sanjay Radia, Konstantin Shvachko, وSuresh Srin
 
 يخزّن HDFS **metadata (البيانات الوصفية)** لنظام الملفات وبيانات التطبيقات بصورة منفصلة. وكما في أنظمة الملفات الموزّعة الأخرى، مثل PVFS [CIRT00](https://aosabook.org/en/v1/bib1.html#bib:carns:pvfs)، وLustre[^2]، وGFS [GGL03](https://aosabook.org/en/v1/bib1.html#bib:ghemawat:gfs,bib:mckusick:gfs)، فإنّ HDFS يخزّن البيانات الوصفية على خادم مخصّص اسمه NameNode. أمّا بيانات التطبيقات فتُخزَّن على خوادم أخرى تُسمّى DataNodes. جميع الخوادم موصولة ببعضها تمامًا وتتبادل الرسائل فيما بينها عبر بروتوكولات قائمة على TCP. وبخلاف Lustre وPVFS، لا تعتمد DataNodes في HDFS على آليات حماية البيانات مثل RAID لجعل البيانات **durable (دائمة)**. بل إنّ محتوى الملف، كما في GFS، يُنسَّخ على عدّة DataNodes من أجل الموثوقية. فبينما تضمن هذه الاستراتيجية ديمومة البيانات، فإنّ لها ميزة إضافية وهي مضاعفة عرض نطاق نقل البيانات، وتقليل الفوارق بين مواضع الحساب والبيانات التي يحتاج إليها.
 
-## 8.2. Architecture (المعمارية)
+## 8.2. Architecture (البنية المعمارية)
 
 ### 8.2.1. NameNode
 
