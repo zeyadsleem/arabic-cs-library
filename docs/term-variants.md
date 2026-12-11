@@ -78,6 +78,8 @@ sense appears on that page.
 | --- | --- | --- | --- | --- |
 | acknowledgment | شكر وتقدير | a section of a book | شكر وتقدير | the heading of the back matter, and the prose around it is about the book rather than about data |
 | acknowledgment | إقرار | a packet or a write acknowledgment | إقرار بالاستلام | the sentence is about receiving data or about a write being acknowledged |
+| grouping | الأقواس | the grouping node, a parenthesized expression | الأقواس | the sentence names one node of the tree, the one the source calls `Grouping` and defines as a pair of parentheses |
+| grouping | التجميع | the act of grouping expressions with parentheses | التجميع | the sentence is about grouping expressions in general, not about one node |
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant
