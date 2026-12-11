@@ -171,7 +171,7 @@ connection[CONNECTION_INTERFACE_CONTACTS].GetContactAttributes(
 }
 ```
 
-## 20.3. Connections, Channels and Clients (الاتصالات والقنوات والعملاء)
+## 20.3. Connections, Channels and Clients (الاتصالات والقنوات والعملاء) {#sec.telepathy.ccc}
 
 ### 20.3.1. Connections (الاتصالات)
 
