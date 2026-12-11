@@ -651,7 +651,7 @@ num = little[8][4];  // get short value in row 8, column 4 of little
 
 يوضّح [الشكل 1](#FigAccessingMatrix) الـ array ثنائية الأبعاد كـ array (matrix) من الـ values الصحيحة، حيث يُفهرَس عنصر محدد في الـ array ثنائية الأبعاد بقيمتي فهرس الصف والعمود.
 
-![الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-matrix.webp) الشكل 1. array ثنائية الأبعاد ممثَّلة كـ array. الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.
+![الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-matrix.webp) الشكل 1. array ثنائية الأبعاد ممثَّلة كـ array. الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.{#FigAccessingMatrix}
 
 كثيراً ما تصل الـ programs إلى عناصر array ثنائية الأبعاد بالتكرار عبر loops متداخلة. فمثلاً، تهيّئ **loop (الحلقة)** المتداخلة التالية جميع العناصر في `matrix` إلى 0:
 
@@ -716,7 +716,7 @@ int arr[3][4];  // int array with 3 rows and 4 columns
 
 قد يبدو تخطيطها في الـ memory كما في [الشكل 2](#Fig2DMem).
 
-![إعلان array على شكل "int arr[3][4]" ينتج ثلاثة صفوف، لكل منها أربعة عناصر. ويتكوّن الصف 0 من arr[0][0] وarr[0][1] وarr[0][2] وarr[0][3]. ويتكوّن الصف 1 من arr[1][0] وarr[1][1] وما إلى ذلك.](https://diveintosystems.org/images/dive-into-systems/c2-depth-1-2Dmem.webp) الشكل 2. تخطيط array ثنائية الأبعاد بترتيب الصفوف.
+![إعلان array على شكل "int arr[3][4]" ينتج ثلاثة صفوف، لكل منها أربعة عناصر. ويتكوّن الصف 0 من arr[0][0] وarr[0][1] وarr[0][2] وarr[0][3]. ويتكوّن الصف 1 من arr[1][0] وarr[1][1] وما إلى ذلك.](https://diveintosystems.org/images/dive-into-systems/c2-depth-1-2Dmem.webp) الشكل 2. تخطيط array ثنائية الأبعاد بترتيب الصفوف.{#Fig2DMem}
 
 لاحظ أن جميع عناصر الـ array تُخصَّص على addresses memory متجاورة. أي أن address أساس الـ array ثنائية الأبعاد هو address memory العنصر `[0][0]` (`&arr[0][0]`)، وتُخزَّن العناصر التالية بشكل متجاور بترتيب الصفوف (مثلاً، يأتي الصف 1 بأكمله مباشرة بعد الصف 0 بأكمله، وهكذا).
 

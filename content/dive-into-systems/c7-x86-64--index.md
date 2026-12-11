@@ -110,6 +110,8 @@ $ less output
 | `%r14` | `%r14d` | `%r14w` | `%r14b` |
 | `%r15` | `%r15d` | `%r15w` | `%r15b` |
 
+{#RegisterList}
+
 الـ registers الثمانية الأولى (`%rax` و`%rbx` و`%rcx` و`%rdx` و`%rdi` و`%rsi` و`%rsp` و`%rbp`) هي امتدادات ذات 64 bit لـ registers 32 bit في x86، ولها آلية مشتركة للوصول إلى بتاتها الـ32 السفلى وبتاتها الـ16 السفلى وبايتها الأقل أهمية. وللوصول إلى الـ bits الـ32 السفلى من الـ registers الثمانية الأولى، ما عليك سوى استبدال حرف `r` في اسم الـ register بحرف `e`. وهكذا، فإن الـ register المقابل للـ bits الـ32 السفلى من الـ register `%rax` هو الـ register `%eax`. وللوصول إلى الـ bits الـ16 السفلى من كل register من هذه الـ registers الثمانية، أشر إلى الحرفين الأخيرين من اسم الـ register. لذا، فإن آلية الوصول إلى البايتين السفليين من الـ register `%rax` هي `%ax`.
 
 ![أسماء الـ register %rax للوصول إلى أجزاء فرعية من bits الـ register. يشير %eax إلى الـ bits الأدنى الـ32 منه، ويشير %ax إلى الـ bits الأدنى الـ16 منه، ويشير %al إلى الـ byte الأدنى (البتات 0-7)، ويشير %ah إلى الـ byte الثاني (البتات 8-15).](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-register.webp){#Register} الشكل 1. الأسماء التي تشير إلى مجموعات فرعية من bits الـ register %rax.
@@ -168,6 +170,8 @@ $ less output
 | 0x800(,%rdx,4) | memory | M[0x800 + %rdx*4] أو M[0x804] | 0xCA |
 | (%rax, %rdx, 8) | memory | M[%rax + %rdx*8] أو M[0x80c] | 0x12 |
 
+{#Operands}
+
 في [الجدول 2](#Operands)، يشير الترميز `%rcx` إلى الـ value المخزّنة في الـ register `%rcx`. وفي المقابل، يشير M[`%rax`] إلى أنه ينبغي معاملة الـ value الموجودة داخل `%rax` كـ address، وإلغاء الإشارة (البحث) عن الـ value في ذلك الـ address. ولذلك، يقابل الـ operand `(%rax)` الـ value M[0x804] التي تقابل الـ value 0xCA.
 
 ملاحظات مهمة قليلة قبل المتابعة. رغم أن [الجدول 2](#Operands) يعرض صيغًا صحيحة كثيرة للـ operands، لا يمكن استخدام جميع الصيغ بالتبادل في كل الظروف. وتحديدًا:
@@ -190,6 +194,8 @@ $ less output
 | s | `float` | 4 |
 | q | `long`, `unsigned long`, all pointers | 8 |
 | d | `double` | 8 |
+
+{#Suffixes}
 
 لاحظ أن الـ instructions المتعلقة بالـ execution الشرطي لها لواحق مختلفة حسب الشرط المُقيَّم. وسنغطي الـ instructions المرتبطة بالـ execution الشرطي في [قسم لاحق](https://diveintosystems.org/book/C7-x86_64/conditional_control_loops.html#_conditional_control_and_loops).
 
@@ -352,6 +358,8 @@ retq
 | `imul S, D` | S × D → D |
 | `idiv S` | `%rax` / S: خارج القسمة → `%rax`، والباقي → `%rdx` |
 
+{#OtherArithmetic}
+
 تقابل التعلميتان `add` و`sub` الجمع والطرح، وتأخذ كل منهما معاملين. وتعرض المدخلات الثلاثة التالية الـ instructions ذات الـ register الواحد لعمليات الزيادة (`x++`) والإنقاص (`x--`) والسالب (`-x`) في C. وتعمل instruction الضرب على معاملين وتضع حاصل الضرب في الهدف. وإذا كان حاصل الضرب يحتاج إلى أكثر من 64 bit لتمثيله، تُقتطع الـ value إلى 64 bit.
 
 تعمل instruction القسمة بطريقة مختلفة قليلًا. فقبل execution الـ instruction `idiv`، يُفترض أن الـ register `%rax` يحتوي على المقسوم. ويؤدي استدعاء `idiv` على الـ operand S إلى قسمة محتويات `%rax` على S ووضع خارج القسمة في الـ register `%rax` والباقي في الـ register `%rdx`.
@@ -388,6 +396,8 @@ retq
 | `xor S, D` | S `^` D → D |
 | `not D` | `~`D → D |
 
+{#Tab64Bitwise}
+
 تذكّر أن `not` على مستوى الـ bits تختلف عن السالب (`neg`). فالـ instruction `not` تقلب الـ bits لكنها لا تضيف 1. واحذر من الخلط بين هاتين التعلميتين.
 
 **تحذير — استخدم عمليات الـ bits فقط عند الحاجة في code C الخاصة بك!**
@@ -413,6 +423,8 @@ retq
 | `lea (,%rax,4), %rax` | `%rax` × 4 → `%rax` | 20 → `%rax` |
 | `lea -0x8(%rcx), %rax` | `%rcx` - 8 → `%rax` | 0x800 → `%rax` |
 | `lea -0x4(%rcx, %rdx, 2), %rax` | `%rcx` + `%rdx` × 2 - 4 → `%rax` | 0x80c → `%rax` |
+
+{#leaEx}
 
 في جميع الحالات، تنفّذ الـ instruction `lea` عمليات حسابية على الـ operand المحدّد بالمصدر S وتضع النتيجة في operand الهدف D. والـ instruction `mov` مطابقة للـ instruction `lea` *إلا* أن الـ instruction `mov` *ملزمة* بمعاملة محتويات الـ operand المصدر كموقع في الـ memory إذا كان بصيغة memory. وفي المقابل، تنفّذ `lea` الحسابات نفسها (المعقدة أحيانًا) على الـ operands *دون* البحث في الـ memory، ما يمكّن المترجم من استخدام `lea` بذكاء كبديل لبعض أنواع العمليات الحسابية.
 
@@ -506,6 +518,8 @@ cmp $0, %rax
 | `a` | above (تفسير غير موقّع) |
 | `b` | below (تفسير غير موقّع) |
 
+{#JmpSuffixes}
+
 وبنطقها، نرى أن `jg` تقابل *jump greater* (اقفز إذا كانت أكبر)، وأن مرادفها الموقّع `jnl` يعني *jump not less* (اقفز إذا لم تكن أصغر). وبالمثل، تعني النسخة غير الموقّعة `ja` *jump above* (اقفز إذا كانت أعلى)، بينما يعني مرادفها `jnbe` *jump not below or equal* (اقفز إذا لم تكن أدنى أو مساوية).
 
 وإذا نطقت الـ instructions، فهذا يساعد على تفسير سبب مقابلة مرادفات معينة لـ instructions بعينها. والأمر الآخر الذي يجب تذكّره هو أن المصطلحين *greater* و*less* يوجّهان وحدة المعالجة المركزية إلى تفسير المقارنة العددية كـ value موقّعة، بينما يشير *above* و*below* إلى أن المقارنة العددية غير موقّعة.
@@ -517,6 +531,8 @@ cmp $0, %rax
 تتكوّن عبارة `goto` من الكلمة المفتاحية `goto` متبوعة بـ**وسم goto**، وهو type من وسوم الـ program يشير إلى المكان الذي ينبغي أن يستمر منه الـ execution. لذا، تعني `goto done` أنه ينبغي أن يقفز execution الـ program إلى السطر المعلَّم بالوسم `done`. ومن الأمثلة الأخرى على وسوم الـ program في C [وسوم عبارة switch](https://diveintosystems.org/book/C2-C_depth/advanced_switch.html#_c_switch_stmt_) التي غطيناها سابقًا في الفصل 2.
 
 **الجدول 6. مقارنة بين function C وصيغة goto المرتبطة بها.**
+
+{#CGoTo}
 
 **النسخة العادية بلغة C**
 
@@ -644,6 +660,8 @@ Dump of assembler code for function getSmallest:
 وترجمة ذلك عكسيًا إلى code C تعطي:
 
 **الجدول 1. ترجمة `getSmallest()` إلى صيغة goto بلغة C وإلى code C.**
+
+{#TranslateSmallest}
 
 **صيغة goto**
 
@@ -781,6 +799,8 @@ int getSmallest_cmov(int x, int y) {
 | `cmovge` (`cmovnl`) | `cmovae` (`cmovnb`) | انقل إذا كانت أكبر من أو تساوي (>=) |
 | `cmovl` (`cmovnge`) | `cmovb` (`cmovnae`) | انقل إذا كانت أصغر (<) |
 | `cmovle` (`cmovng`) | `cmovbe` (`cmovna`) | انقل إذا كانت أصغر من أو تساوي (<=) |
+
+{#CmovInstr}
 
 وفي حالة الدالة `getSmallest` الأصلية، سيستبدل المحسِّن الداخلي في المترجم (انظر الفصل 12) تعليمات القفز بتعليمة `cmov` إذا فُعِّلت تحسينات المستوى الأول (أي `-O1`):
 
@@ -938,6 +958,8 @@ Dump of assembler code for function sumUp:
 ويعرض [الجدول 1](#ReverseSumUp) صيغتي التجميع وgoto بلغة C للدالة `sumUp`:
 
 **الجدول 1. ترجمة sumUp إلى صيغة goto بلغة C.**
+
+{#ReverseSumUp}
 
 **لغة التجميع**
 
@@ -1377,6 +1399,8 @@ pop %rbp
 
 **الجدول 1. النسخة التكرارية (sumDown) والنسخة العودية (sumr)**
 
+{#RecursiveSum}
+
 **تكرارية**
 
 ```c
@@ -1428,6 +1452,8 @@ Dump of assembler code for function sumr:
 كل سطر في شيفرة التجميع السابقة مشروح بترجمته. ويعرض [الجدول 2](#RecursiveTranslation) صيغة `goto` المقابلة وبرنامج C دون عبارات `goto`:
 
 **الجدول 2. صيغة goto بلغة C وترجمة شيفرة تجميع sumr**
+
+{#RecursiveTranslation}
 
 **صيغة goto بلغة C**
 
@@ -1485,6 +1511,8 @@ int sumr(int n) {
 | `x = &arr[3]` | `int *` | `lea 0xc(%rdx), %rax` |
 | `x = arr+3` | `int *` | `lea 0xc(%rdx), %rax` |
 | `x = *(arr+5)` | `int` | `mov 0x14(%rdx), %eax` |
+
+{#ArrayOps}
 
 انتبه جيدًا إلى *نوع* كل تعبير في [الجدول 1](#ArrayOps). وبشكل عام، يستخدم المترجم تعليمات `mov` لإلغاء إشارة المؤشرات، وتعليمة `lea` لحساب العناوين.
 
@@ -2221,6 +2249,8 @@ $ echo $?
 | `strcpy(buf2, buf)` | `strncpy(buf2, buf, 12)` |
 | `strcat(buf2, buf)` | `strncat(buf2, buf, 12)` |
 | `sprintf(buf, "%d", num)` | `snprintf(buf, 12, "%d", num)` |
+
+{#specifiers}
 
 لم يعد الملف التنفيذي `secret2` ([secret2x86-64.tar.gz](https://diveintosystems.org/book/C7-x86_64/_attachments/secret2x86-64.tar.gz)) يحمل ثغرة تجاوز المخزن المؤقت. وتظهر الدالة `main` لهذا الملف التنفيذي الجديد ([main2.c](https://diveintosystems.org/book/C7-x86_64/_attachments/main2.c)) أدناه:
 
