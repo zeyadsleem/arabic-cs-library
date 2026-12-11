@@ -140,8 +140,8 @@ opcode D, O1, O2
 | `[x0, #8]` | memory | *(`x0` + 8) أو *(0x80c) | 0x12 |
 | `[x0, x1]` | memory | *(`x0` + `x1`) أو *(0x810) | 0x1E |
 | `[x0, w3, SXTW]` | memory (توسيع الإشارة) | *(`x0` + SignExtend(`w3`)) أو *(0x808) | 0xFD |
-| `[x0, x2, LSL, #2]` | memory مُقاسة (Scaled Memory) | *(`x0` + (`x2 | 0x12 |
-| `[x0, w3, SXTW, #1]` | ذاكرة مُقاسة (توسيع الإشارة) (Sign-Extend) | *(`x0` + SignExtend(`w3 | 0x12 |
+| `[x0, x2, LSL, #2]` | ذاكرة مُقاسة (Scaled Memory) | *(`x0` + (`x2 << 2`)) أو *(0x80c) | 0x12 |
+| `[x0, w3, SXTW, #1]` | ذاكرة مُقاسة بتوسيع الإشارة (Sign-Extend) | *(`x0` + SignExtend(`w3 << 1`)) أو *(0x80c) | 0x12 |
 
 {#Operandsa64}
 
@@ -1096,8 +1096,8 @@ int sumUp(int n){
 
 | التعليمة | الترجمة |
 | --- | --- |
-| `bl addr ` | تضع `x30 = pc + 4` وتضع `pc = addr` |
-| `blr R ` | تضع `x30 = pc + 4` وتضع `pc = R` |
+| `bl addr <fname>` | تضع `x30 = pc + 4` وتضع `pc = addr` |
+| `blr R <fname>` | تضع `x30 = pc + 4` وتضع `pc = R` |
 | `ret` | تعيد القيمة في `x0` وتضع `pc = x30` |
 
 {#FunctionManagementa64}
