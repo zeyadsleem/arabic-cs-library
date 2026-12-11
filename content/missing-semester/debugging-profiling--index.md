@@ -1,9 +1,9 @@
 ---
-title: التنقيح وتوصيف الأداء
+title: تصحيح الأخطاء وتوصيف الأداء
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/8VYT9TcUmKs" title="التنقيح وتوصيف الأداء" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/8VYT9TcUmKs" title="تصحيح الأخطاء وتوصيف الأداء" loading="lazy" allowfullscreen></iframe></p>
 
 قاعدة ذهبية في البرمجة: الكود لا يفعل ما تتوقّعه منه، بل ما تُخبره به. وسدّ تلك الفجوة قد يكون أحيانًا مهمةً صعبةً للغاية. في هذه المحاضرة سنغطي تقنياتٍ مفيدة للتعامل مع الكود الذي يحتوي على أخطاء أو الذي يستهلك الموارد بكثرة: تصفّي الأخطاء والقياس.
 
