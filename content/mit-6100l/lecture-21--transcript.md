@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-21
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات"
+title: "Full transcript of lecture 21: Timing Programs, Counting Operations (النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات)"
 ---
 
 # Full transcript of lecture 21: Timing Programs, Counting Operations (النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات)

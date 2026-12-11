@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة (Fitness Tracker)"
+title: "Lecture 20: Fitness Tracker Object-Oriented Programming Example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/-wyc5FwzkcM" title="المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة (Fitness Tracker)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/-wyc5FwzkcM" title="Lecture 20: Fitness Tracker Object-Oriented Programming Example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 
