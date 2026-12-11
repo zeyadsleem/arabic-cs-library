@@ -169,7 +169,7 @@ aws iam attach-role-policy \
   --output json
 ```
 
-ينطبق **least privilege (مبدأ الامتياز الأقل)** من [مبدأ الامتياز الأقل](https://stevekinney.com/courses/aws/principle-of-least-privilege) هنا تمامًا كما انطبق مع مستخدمي IAM: امنح فقط الأذونات التي تحتاجها دالتك فعلًا، محدّدة النطاق إلى الموارد التي تصل إليها. لا ينبغي أن تحصل دالة Lambda تقرأ جدول DynamoDB واحدًا على `dynamodb:*` على `*`.
+ينطبق **least privilege (مبدأ أقل الامتيازات)** من [مبدأ الامتياز الأقل](https://stevekinney.com/courses/aws/principle-of-least-privilege) هنا تمامًا كما انطبق مع مستخدمي IAM: امنح فقط الأذونات التي تحتاجها دالتك فعلًا، محدّدة النطاق إلى الموارد التي تصل إليها. لا ينبغي أن تحصل دالة Lambda تقرأ جدول DynamoDB واحدًا على `dynamodb:*` على `*`.
 
 ## The Permissions Your Function Will Need (الأذونات التي ستحتاجها دالتك)
 

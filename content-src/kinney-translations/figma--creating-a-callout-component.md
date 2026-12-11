@@ -61,7 +61,7 @@ title: "Creating a Callout Component (إنشاء مكوّن صندوق توضي�
 
 ## Adding variants (إضافة الأنماط البديلة)
 
-نريد الآن إضافة **variants (الأنماط البديلة)** التالية:
+نريد الآن إضافة **variants (المُبدّلات)** التالية:
 
 - Primary
 - Secondary

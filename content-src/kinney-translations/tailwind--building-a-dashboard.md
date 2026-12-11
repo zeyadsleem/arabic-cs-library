@@ -42,7 +42,7 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 </div>
 ```
 
-لدينا **dashboard (لوحة معلومات)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا. لنحوّلها إلى **layout (تخطيط)** متطوّر باستخدام **grid template areas (مناطق قوالب الشبكة)** في CSS — وهو نهج أكثر دلالية من التموضع التقليدي بـ grid columns وgrid rows.
+لدينا **dashboard (لوحة التحكم)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا. لنحوّلها إلى **layout (تخطيط)** متطوّر باستخدام **grid template areas (مناطق قوالب الشبكة)** في CSS — وهو نهج أكثر دلالية من التموضع التقليدي بـ grid columns وgrid rows.
 
 ## Understanding Grid Template Areas (فهم مناطق قوالب الشبكة)
 
@@ -218,7 +218,7 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 </div>
 ```
 
-صيغة **arbitrary values (القيم العشوائية)** في Tailwind:
+صيغة **arbitrary values (القيم التعسّفية)** في Tailwind:
 
 - `[grid-template-areas:'header_header_header''sidebar_main_stats']`: يستخدم ترميز الأقواس المربّعة لـ CSS **custom properties (خصائص مخصّصة)**
 - `[grid-area:header]`: يُسند كل عنصر إلى منطقته في الشبكة
@@ -228,7 +228,7 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 
 ## Adding Container Query Responsiveness (إضافة الاستجابة عبر container queries)
 
-الآن لنجعل لوحتنا مستجيبة بحق باستخدام **container queries (استعلامات الحاوية)**، انطلاقًا من التقنيات التي تعلّمناها في [درس بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card):
+الآن لنجعل لوحتنا مستجيبة بحق باستخدام **container queries (استعلامات الحاويات)**، انطلاقًا من التقنيات التي تعلّمناها في [درس بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card):
 
 *إضافة الاستجابة عبر استعلامات الحاوية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d85de9e612583502b627aa9f9c92a6866d262dcaf7c5565008193aff775bc3c0.html)*
 

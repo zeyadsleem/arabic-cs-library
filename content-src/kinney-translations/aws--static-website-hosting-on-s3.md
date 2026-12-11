@@ -2,7 +2,7 @@
 title: "Static Website Hosting on S3 (استضافة موقع ثابت على S3)"
 ---
 
-لديك **S3 bucket (حاوية S3)** يحتوي على ملفات، و**bucket policy (سياسة حاوية)** تسمح بالقراءة العامة. لكن إذا انتقلت الآن إلى `https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/`، فستحصل على صفحة خطأ XML — لأن S3 لا يعرف أنك تريده أن يقدّم `index.html` عندما يصل أحدهم إلى عنوان الجذر. السبب أن السلوك الافتراضي لـ S3 هو تخزين objects، لا استضافة الويب. ولتحويل bucket إلى موقع فعلي، عليك تفعيل **static website hosting (استضافة الموقع الثابت)**.
+لديك **S3 bucket (حاوية S3)** يحتوي على ملفات، و**bucket policy (سياسة حاوية)** تسمح بالقراءة العامة. لكن إذا انتقلت الآن إلى `https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/`، فستحصل على صفحة خطأ XML — لأن S3 لا يعرف أنك تريده أن يقدّم `index.html` عندما يصل أحدهم إلى عنوان الجذر. السبب أن السلوك الافتراضي لـ S3 هو تخزين objects، لا استضافة الويب. ولتحويل bucket إلى موقع فعلي، عليك تفعيل **static website hosting (استضافة المواقع الثابتة)**.
 
 إذا أردت نسخة AWS الدقيقة من سير عمل استضافة الموقع، فإن [درس S3 لاستضافة المواقع الثابتة](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) هو الدليل الرسمي.
 

@@ -17,7 +17,7 @@ title: "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت ا�
 - [Node](https://nodejs.org/) 24+
 - [pnpm](https://pnpm.io/) 10+
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 ```bash
 pnpm install

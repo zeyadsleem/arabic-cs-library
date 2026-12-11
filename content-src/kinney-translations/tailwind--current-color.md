@@ -130,7 +130,7 @@ title: "currentColor (لون currentColor)"
 }
 ```
 
-## Arbitrary values (قيم عشوائية)
+## Arbitrary values (القيم التعسّفية)
 
 استخدم `currentColor` في صيغة القيم العشوائية:
 

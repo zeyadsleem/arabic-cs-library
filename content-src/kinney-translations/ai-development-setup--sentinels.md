@@ -8,7 +8,7 @@ title: "Sentinels (العلامات الحارسة)"
 
 ## What a sentinel is (ما هي العلامة الحارسة)
 
-وبشكل أدق، الـ **sentinel (العلامة الحارسة)** علامة يُنهي وجودُها حلقة أو يفتح إجراءً: نص في المخرجات أو ملف على القرص. وهي ترث عيب قيمة العلامة الحارسة الكلاسيكي. فإذا استطاعت بيانات حقيقية أن تبدو كالـ sentinel، توقفت الحلقة مبكرًا.
+وبشكل أدق، الـ **sentinel (شاهد)** علامة يُنهي وجودُها حلقة أو يفتح إجراءً: نص في المخرجات أو ملف على القرص. وهي ترث عيب قيمة العلامة الحارسة الكلاسيكي. فإذا استطاعت بيانات حقيقية أن تبدو كالـ sentinel، توقفت الحلقة مبكرًا.
 
 وذلك العيب هو الدرس كله مصغّرًا. والـ sentinel لا يكون موثوقًا إلا بقدر صعوبة إنتاجها عَرَضًا، أو عن قصد.
 
@@ -47,7 +47,7 @@ title: "Sentinels (العلامات الحارسة)"
 
 ## How completion sentinels work (كيف تعمل علامات الإتمام الحارسة)
 
-كل **harness (بيئة)** توصّل هذا على نحو مختلف قليلًا:
+كل **harness (منصة الاختبار)** توصّل هذا على نحو مختلف قليلًا:
 
 - **A bash loop (حلقة bash)**: عملية جديدة في كل دورة. شغّل الوكيل، وابحث في مخرجاته عن مطابقة جزئية للرمز، واخرج بقيمة غير صفرية عند بلوغ سقف التكرار. (وهذه هي [حلقة Ralph](https://stevekinney.com/courses/ai-development-setup/the-ralph-loop).)
 - **The `ralph-wiggum` plugin (إضافة `ralph-wiggum`)**: [إضافة حلقة Ralph من Anthropic](https://github.com/anthropics/claude-code/blob/main/plugins/ralph-wiggum/README.md). تبدأها بـ `/ralph-loop "<prompt>" --max-iterations <n> --completion-promise "<text>"`. ويعيد خُطّاف `Stop` الوسيط `{"decision":"block","reason":<the same prompt>}` حتى يطابق الوعد أو يُبلغ السقف.

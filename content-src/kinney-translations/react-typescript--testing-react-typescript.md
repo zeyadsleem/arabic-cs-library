@@ -642,7 +642,7 @@ describe('MemoizedExpensiveComponent', () => {
 
 ### Advanced topics worth exploring (مواضيع متقدّمة تستحقّ الاستكشاف)
 
-- **الاختبار البصري الارتدادي (visual regression testing)**: أدوات مثل Chromatic تعمل بشكل ممتاز مع مكوّنات TypeScript
+- **اختبار الانحدار البصري (visual regression testing)**: أدوات مثل Chromatic تعمل بشكل ممتاز مع مكوّنات TypeScript
 - **اختبار E2E**: كلٌّ من Playwright وCypress يوفّران دعمًا ممتازًا لـ TypeScript
 - **الاختبار القائم على الخصائص (property-based testing)**: مكتبات مثل `fast-check` تستطيع توليد بيانات اختبار مُنمَّطة
 - **اختبار المكوّنات**: اختبار المكوّنات بمعزل عن غيرها بأدوات مثل Storybook

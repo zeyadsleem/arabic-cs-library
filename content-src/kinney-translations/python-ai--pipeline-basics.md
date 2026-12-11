@@ -287,7 +287,7 @@ device = 0 if torch.cuda.is_available() else -1
 pipeline = pipeline("text-generation", model="gpt2", device=device)
 ```
 
-### Batching (التجميع)
+### Batching (المعالجة الدفعية)
 
 عالج مدخلات متعدّدة معًا للحصول على إنتاجية أفضل:
 

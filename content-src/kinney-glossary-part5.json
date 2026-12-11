@@ -65,7 +65,7 @@
     },
     {
       "en": "assertion",
-      "ar": "التحقّق",
+      "ar": "التأكيد",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -185,7 +185,7 @@
     },
     {
       "en": "callbacks",
-      "ar": "بردود النداء",
+      "ar": "دوال الاستدعاء المرتد",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -275,7 +275,7 @@
     },
     {
       "en": "container queries",
-      "ar": "استعلامات الحاوية",
+      "ar": "استعلامات الحاويات",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -341,7 +341,7 @@
     },
     {
       "en": "dashboard",
-      "ar": "لوحة معلومات",
+      "ar": "لوحة التحكم",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -365,7 +365,7 @@
     },
     {
       "en": "dependencies",
-      "ar": "اعتماديات",
+      "ar": "الاعتماديات",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -569,13 +569,13 @@
     },
     {
       "en": "gap",
-      "ar": "فاصلًا",
+      "ar": "الفجوة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "gaps",
-      "ar": "المسافات",
+      "ar": "الفجوات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -635,7 +635,7 @@
     },
     {
       "en": "hooks",
-      "ar": "الخطّافات",
+      "ar": "الخُطّافات",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -737,7 +737,7 @@
     },
     {
       "en": "markup",
-      "ar": "ترميزًا",
+      "ar": "الترميز",
       "firstPage": "tailwind--in-utility",
       "firstSection": "tailwind"
     },
@@ -779,7 +779,7 @@
     },
     {
       "en": "mocking",
-      "ar": "المضاهاة",
+      "ar": "المحاكاة",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -971,7 +971,7 @@
     },
     {
       "en": "refactor",
-      "ar": "أعد هيكلة",
+      "ar": "إعادة الهيكلة",
       "firstPage": "testing--basic-math",
       "firstSection": "testing"
     },
@@ -1025,7 +1025,7 @@
     },
     {
       "en": "responsive variants",
-      "ar": "المتغيّرات المتجاوبة",
+      "ar": "مُبدّلات الاستجابة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -1163,7 +1163,7 @@
     },
     {
       "en": "state variants",
-      "ar": "تنويعات الحالة",
+      "ar": "مُبدّلات الحالة",
       "firstPage": "tailwind--state-variants",
       "firstSection": "tailwind"
     },
@@ -1253,7 +1253,7 @@
     },
     {
       "en": "test suite",
-      "ar": "مجموعة اختباراتنا",
+      "ar": "مجموعة الاختبارات",
       "firstPage": "testing--the-basics",
       "firstSection": "testing"
     },
@@ -1325,7 +1325,7 @@
     },
     {
       "en": "typography",
-      "ar": "التنضيب",
+      "ar": "الطباعة",
       "firstPage": "tailwind--dark-mode",
       "firstSection": "tailwind"
     },
@@ -1385,13 +1385,13 @@
     },
     {
       "en": "variant",
-      "ar": "مُبدّل",
+      "ar": "النمط البديل",
       "firstPage": "tailwind--starting-style",
       "firstSection": "tailwind"
     },
     {
       "en": "variants",
-      "ar": "صيغ",
+      "ar": "الأنماط البديلة",
       "firstPage": "tailwind--inert-utility",
       "firstSection": "tailwind"
     },

@@ -15,7 +15,7 @@ title: "Exercise 5: TypeScript References (التمرين 5: مراجع TypeScri
 - Node.js 20+
 - pnpm 9+
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 ينبغي أن تكون مكملًا من حيث انتهى التمرين 4. وإن احتجت إلى اللحاق بالركب:
 

@@ -2,7 +2,7 @@
 title: "Custom Error Pages and SPA Routing (صفحات الأخطاء المخصّصة وتوجيه SPA)"
 ---
 
-إذا سبق أن نشرت **SPA (تطبيقًا أحادي الصفحة)** إلى Vercel أو Netlify، فأنت تعرف الروتين: تضيف قاعدة `rewrites` أو ملف `_redirects` بحيث يقدّم كل مسار الملف `index.html`، ويتولى **client-side router (موجّهك على جانب العميل)** (React Router أو Vue Router أو أيًّا كان) معالجة عنوان URL. ومن دون تلك القاعدة، يُرجع تحديث الصفحة على `/dashboard/settings` خطأ 404 لأنه لا يوجد ملف في ذلك المسار — فالخادم لا يعرف أن JavaScript لديك يتولى التوجيه.
+إذا سبق أن نشرت **SPA (تطبيق صفحة واحدة)** إلى Vercel أو Netlify، فأنت تعرف الروتين: تضيف قاعدة `rewrites` أو ملف `_redirects` بحيث يقدّم كل مسار الملف `index.html`، ويتولى **client-side router (موجّهك على جانب العميل)** (React Router أو Vue Router أو أيًّا كان) معالجة عنوان URL. ومن دون تلك القاعدة، يُرجع تحديث الصفحة على `/dashboard/settings` خطأ 404 لأنه لا يوجد ملف في ذلك المسار — فالخادم لا يعرف أن JavaScript لديك يتولى التوجيه.
 
 إذا أردت نسخة AWS من الميزة الأساسية أثناء القراءة، فإن [دليل صفحات الأخطاء المخصّصة في CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/creating-custom-error-pages.html) هو المرجع الرسمي.
 

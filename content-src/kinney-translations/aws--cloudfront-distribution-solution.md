@@ -326,7 +326,7 @@ aws s3api get-public-access-block \
 curl -I https://d1234abcdef.cloudfront.net/index.html
 ```
 
-ما زال `200 OK`. فسياسة **service principal (الخدمة الأساسية)** لـ CloudFront لا تُعد سياسة «عامة».
+ما زال `200 OK`. فسياسة **service principal (المبدأ الخدمي)** لـ CloudFront لا تُعد سياسة «عامة».
 
 ## Test SPA Routing (اختبار توجيه SPA)
 

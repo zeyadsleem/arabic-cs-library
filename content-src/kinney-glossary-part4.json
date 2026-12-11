@@ -125,7 +125,7 @@
     },
     {
       "en": "budgets",
-      "ar": "الميزانيات",
+      "ar": "الموازنات",
       "firstPage": "self-testing-ai-agents--performance-budgets-as-a-feedback-loop",
       "firstSection": "self-testing-ai-agents"
     },
@@ -167,7 +167,7 @@
     },
     {
       "en": "cookies",
-      "ar": "الكوكيز",
+      "ar": "ملفات تعريف الارتباط",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },
@@ -743,7 +743,7 @@
     },
     {
       "en": "viewport",
-      "ar": "منفذ العرض",
+      "ar": "إطار العرض",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },

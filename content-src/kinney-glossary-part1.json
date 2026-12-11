@@ -585,7 +585,7 @@
     },
     {
       "en": "harness",
-      "ar": "بيئة",
+      "ar": "منصة الاختبار",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "en": "principal",
-      "ar": "أصلًا",
+      "ar": "المبدأ",
       "firstPage": "aws--iam-policy-solution"
     },
     {
@@ -980,7 +980,7 @@
     },
     {
       "en": "prompt injection",
-      "ar": "حقن الطلبات",
+      "ar": "حقن التوجيه",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -1110,7 +1110,7 @@
     },
     {
       "en": "score",
-      "ar": "نتيجة",
+      "ar": "درجة",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1210,7 +1210,7 @@
     },
     {
       "en": "static website hosting",
-      "ar": "استضافة موقع S3 الثابت",
+      "ar": "استضافة المواقع الثابتة",
       "firstPage": "aws--bucket-policies-and-public-access"
     },
     {
@@ -1285,7 +1285,7 @@
     },
     {
       "en": "TTL",
-      "ar": "مدد الصلاحية",
+      "ar": "مدة الصلاحية",
       "firstPage": "aws--what-is-a-cdn"
     },
     {
@@ -1345,7 +1345,7 @@
     },
     {
       "en": "wildcards",
-      "ar": "أحرف البدل",
+      "ar": "أنماط البدل",
       "firstPage": "aws--writing-your-first-iam-policy"
     },
     {

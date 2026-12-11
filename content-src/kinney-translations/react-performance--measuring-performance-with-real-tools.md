@@ -14,7 +14,7 @@ title: "Measuring Performance (قياس الأداء)"
 
 أولًا، ثبّت [إضافة المتصفّح React Developer Tools](https://react.dev/learn/react-developer-tools). بعد التثبيت، سترى تبويب «Profiler» في أدوات تطوير المتصفّح عندما تعرض تطبيق React.
 
-إليك كيفية التقاط **profile (ملف تعريف للأداء)**:
+إليك كيفية التقاط **profile (ملف التعريف)**:
 
 ```typescript
 // Sample component that might have performance issues

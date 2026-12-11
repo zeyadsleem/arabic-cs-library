@@ -42,10 +42,10 @@ title: "Complex Grid Templates (قوالب Grid المعقّدة)"
 
 ## Responsive Grid Templates (قوالب grid متجاوبة)
 
-طبّق utilities قالب grid بشكل مشروط بحسب عرض نافذة العرض باستخدام **responsive variants (المتغيّرات المتجاوبة)** (`md:` و`lg:`).
+طبّق utilities قالب grid بشكل مشروط بحسب عرض نافذة العرض باستخدام **responsive variants (مُبدّلات الاستجابة)** (`md:` و`lg:`).
 
 مثال: ابدأ بتخطيط بعمود واحد، ثم انتقل إلى تعدّد الـ columns عند الـ **breakpoints (نقاط التوقّف)** الأكبر. فـ `grid-cols-1 md:grid-cols-2 lg:grid-cols-3` ينشئ عمودًا واحدًا افتراضيًا، وعمودين على الشاشات المتوسطة، وثلاثة أعمدة على الشاشات الكبيرة.
 
 وهذا ينطبق على جميع utilities قالب grid، بما فيها تلك ذات arbitrary values أو custom properties، ما يسمح ببنى grid معقّدة مختلفة عند الـ breakpoints المختلفة.
 
-وبعد تعريف قالب grid، ضع العناصر وحدّد مقاساتها عبر utilities مثل `col-span-*` و`row-span-*` و`col-start-*` وغيرها، وتحكّم في **gaps (المسافات)** عبر `gap-*`. وتعمل هذه الأدوات ضمن قالب grid المعرَّف.
+وبعد تعريف قالب grid، ضع العناصر وحدّد مقاساتها عبر utilities مثل `col-span-*` و`row-span-*` و`col-start-*` وغيرها، وتحكّم في **gaps (الفجوات)** عبر `gap-*`. وتعمل هذه الأدوات ضمن قالب grid المعرَّف.

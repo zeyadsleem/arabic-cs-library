@@ -67,7 +67,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 
 ### Controlling the Gap Between Columns (التحكم في الـ gap بين الـ columns)
 
-تضيف المتصفحات **gap (فاصلًا)** افتراضيًا صغيرًا بين الـ columns. وتحكّم في ذلك بـ utilities `gap-*` إلى جانب `columns-*`.
+تضيف المتصفحات **gap (الفجوة)** افتراضيًا صغيرًا بين الـ columns. وتحكّم في ذلك بـ utilities `gap-*` إلى جانب `columns-*`.
 
 *التحكم في الفاصل بين الأعمدة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2577a180fb3061d3df5775cfc199d941880430fc393b13774548f315baeff600.html)*
 
@@ -85,7 +85,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 
 ## Flexibility with Arbitrary Values (المرونة مع القيم العشوائية)
 
-تتيح صيغة **arbitrary values (القيم العشوائية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
+تتيح صيغة **arbitrary values (القيم التعسّفية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
 
 ### Arbitrary Column Count (عدد columns عشوائي)
 

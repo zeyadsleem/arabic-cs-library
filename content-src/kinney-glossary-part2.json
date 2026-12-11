@@ -20,7 +20,7 @@
     },
     {
       "en": "alias records",
-      "ar": "سجلات الاسم المستعار",
+      "ar": "سجلات Alias",
       "firstPage": "aws--route-53-dns-solution"
     },
     {
@@ -891,7 +891,7 @@
     },
     {
       "en": "streaming",
-      "ar": "البثّ",
+      "ar": "التدفق",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
@@ -1046,12 +1046,12 @@
     },
     {
       "en": "variant",
-      "ar": "النمط البديل",
+      "ar": "المُبدّل",
       "firstPage": "figma--variants"
     },
     {
       "en": "variants",
-      "ar": "الأنماط البديلة",
+      "ar": "المُبدّلات",
       "firstPage": "figma--creating-a-callout-component"
     },
     {

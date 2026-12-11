@@ -8,7 +8,7 @@ title: "Lab (مختبر)"
 >
 > أكمل [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop) أولًا. يفترض هذا المختبر إرشادات الحجب والحالة الثابتة وإعداد اللقطات من ذلك الدرس.
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 تأكّد أنك على نسخة Shelf المحصّنة من [مختبر: تحصين اختبار Rate-Book المتقلّب](https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test). ستحتاج إلى مصادقة حالة التخزين والزرع مهيّأين في مكانهما. والانحدار البصري بلا هذين كابوس.
 

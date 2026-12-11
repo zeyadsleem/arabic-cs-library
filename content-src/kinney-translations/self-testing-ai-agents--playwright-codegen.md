@@ -104,7 +104,7 @@ npx playwright codegen --load-storage=auth.json http://localhost:5173
 npx playwright codegen --device="iPhone 13" http://localhost:5173
 ```
 
-ويمكنك أيضًا ضبط **viewport (منفذ العرض)** ونظام الألوان كلًّا على حدة:
+ويمكنك أيضًا ضبط **viewport (إطار العرض)** ونظام الألوان كلًّا على حدة:
 
 ```bash
 npx playwright codegen --viewport-size="800,600" --color-scheme=dark http://localhost:5173

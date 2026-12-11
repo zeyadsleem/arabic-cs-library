@@ -104,7 +104,7 @@ aws s3api put-public-access-block \
 curl -I https://YOUR_DISTRIBUTION_DOMAIN/index.html
 ```
 
-لا يزال `200 OK`. فسياسة **service principal (أصل الخدمة)** لـCloudFront لا تتأثّر بحجب الوصول العام.
+لا يزال `200 OK`. فسياسة **service principal (المبدأ الخدمي)** لـCloudFront لا تتأثّر بحجب الوصول العام.
 
 ## Test SPA Routing (اختبار توجيه SPA)
 

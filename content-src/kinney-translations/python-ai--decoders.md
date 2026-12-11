@@ -85,7 +85,7 @@ print(f"Vocabulary size: {tokenizer.vocab_size}")
 
 **Autoregressive generation (التوليد الانحداري التلقائي)** مصطلح فخم لفكرة بسيطة: تنبؤ النموذج التالي يعتمد على تنبؤاته السابقة. وتتبع عملية التوليد حلقة خطوة بخطوة:
 
-1. ابدأ بـ**prompt (مطالبة)**
+1. ابدأ بـ**prompt (التوجيه)**
 2. يتنبأ النموذج بـ**probabilities for the next token (احتمالات الرمز التالي)**
 3. تختار الـ decoding strategy token واحدًا من **probability distribution (التوزيع الاحتمالي)**
 4. يُضاف الرمز المختار إلى متتالية المدخل

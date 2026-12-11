@@ -2,7 +2,7 @@
 title: "State Variants (تنويعات الحالة)"
 ---
 
-تطبّق **state variants (تنويعات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه. بادِئ أي utility باسم الـ variant متبوعًا بنقطتين: `hover:bg-blue-500`، `md:text-lg`.
+تطبّق **state variants (مُبدّلات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه. بادِئ أي utility باسم الـ variant متبوعًا بنقطتين: `hover:bg-blue-500`، `md:text-lg`.
 
 الفرق الأساسي عن CSS: يستخدم Tailwind utilities منفصلة لكل حالة بدلًا من تجميع عدة حالات في utility واحد. لا يُطبَّق variant إلا أثناء تلك الحالة تحديدًا.
 

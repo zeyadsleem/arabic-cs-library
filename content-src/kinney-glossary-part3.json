@@ -175,7 +175,7 @@
     },
     {
       "en": "architecture",
-      "ar": "معماريتها",
+      "ar": "المعمارية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "en": "compiler",
-      "ar": "المترجم",
+      "ar": "المصرّف",
       "firstPage": "react-performance--usememo-usecallback-in-react-19"
     },
     {
@@ -620,7 +620,7 @@
     },
     {
       "en": "content security policy",
-      "ar": "سياسة أمن المحتوى",
+      "ar": "سياسة أمان المحتوى",
       "firstPage": "react-typescript--security-and-escaping-types"
     },
     {
@@ -1185,7 +1185,7 @@
     },
     {
       "en": "full fine-tuning",
-      "ar": "الضبط الكامل",
+      "ar": "الضبط الدقيق الكامل",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1775,7 +1775,7 @@
     },
     {
       "en": "monorepo",
-      "ar": "المستودع الموحّد",
+      "ar": "مستودع أحادي",
       "firstPage": "react-typescript--monorepos-and-shared-ui-types"
     },
     {
@@ -1880,7 +1880,7 @@
     },
     {
       "en": "optimistic updates",
-      "ar": "التحديثات التفاؤلية",
+      "ar": "التحديثات المتفائلة",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -2000,7 +2000,7 @@
     },
     {
       "en": "pipeline",
-      "ar": "الأنبوب",
+      "ar": "خط الأنابيب",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2130,7 +2130,7 @@
     },
     {
       "en": "profile",
-      "ar": "ملف تعريف للأداء",
+      "ar": "ملف التعريف",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
@@ -2150,7 +2150,7 @@
     },
     {
       "en": "prompt",
-      "ar": "مطالبة",
+      "ar": "التوجيه",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     {
       "en": "prompts",
-      "ar": "الأوامر",
+      "ar": "التوجيه",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2170,7 +2170,7 @@
     },
     {
       "en": "props",
-      "ar": "خصائصه",
+      "ar": "الخصائص",
       "firstPage": "react-performance--index"
     },
     {
@@ -2965,7 +2965,7 @@
     },
     {
       "en": "tree shaking",
-      "ar": "إزالة الشيفرة غير المستخدمة",
+      "ar": "تقليم الشيفرة غير المستخدمة",
       "firstPage": "react-performance--avoiding-unnecessary-dependencies"
     },
     {

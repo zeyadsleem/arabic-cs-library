@@ -41,11 +41,11 @@ title: "Direction and Wrapping (الاتجاه والالتفاف)"
 </div>
 ```
 
-## Container queries (استعلامات الحاوية)
+## Container queries (استعلامات الحاويات)
 
 نسّق بناءً على حجم الحاوية الأب بدلًا من نافذة العرض:
 
-***container queries (استعلامات الحاوية)** — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2d6f7a9f17c988034bbe4aa3cf165f2c36bb81dc4e5f853a5e59158b82fd3670.html)*
+***container queries (استعلامات الحاويات)** — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2d6f7a9f17c988034bbe4aa3cf165f2c36bb81dc4e5f853a5e59158b82fd3670.html)*
 
 ```html
 <div class="@container">

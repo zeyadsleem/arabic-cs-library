@@ -86,7 +86,7 @@ title: "Building a Card Component (بناء مكوّن بطاقة)"
 
 `overflow-hidden`: يضمن أن تحترم الصورةُ الزوايا المستديرة للبطاقة.
 
-## Typography (الخطوط)
+## Typography (الطباعة)
 
 *الخطوط — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/9deb228b2331811db396274728cc725b62d750b1aae54f9ef3377fe7ed492bc6.html)*
 
