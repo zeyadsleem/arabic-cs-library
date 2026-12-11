@@ -531,6 +531,7 @@ with it. Anything that disagrees is left out and listed after them.
 - **indirection is الوصول غير المباشر** (6 glosses; one crafting-interpreters site said
   طبقة استدلال and is corrected on terms/tail-rejected-forms).
 - **debugging is تصحيح الأخطاء** (22 glosses, plus one التصحيح).
+- **discussion is مناقشة.** open-data-structures says مناقشة in 18 places and النقاش in 6, and the 6 are fixed on `terms/tail-rejected-forms`. Settled late and recorded here so the next pass does not have to rediscover it or guess.
 - **return value is قيمة الإرجاع** (6 glosses).
 - **bogo sort is ترتيب بوغو** (4).
 - **hash is التجزئة** (3).
