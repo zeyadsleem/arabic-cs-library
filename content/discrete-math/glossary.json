@@ -10,6 +10,12 @@
       "firstSection": "3.8 Advanced Counting Using PIE"
     },
     {
+      "en": "Argument",
+      "ar": "حجة",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Definition 1.1.2. Argument."
+    },
+    {
       "en": "Arithmetic Sequences",
       "ar": "متتاليات حسابية",
       "firstPage": "ch_sequences--secseq-growth",
@@ -238,6 +244,12 @@
       "firstSection": "Equivalence Classes and Partitions"
     },
     {
+      "en": "Equivalence Relation",
+      "ar": "علاقة تكافؤ",
+      "firstPage": "ch_intro--secintro-structures",
+      "firstSection": "Relations"
+    },
+    {
       "en": "Equivalence for Quantified Statements",
       "ar": "تكافؤ في العبارات المُكمَّمة",
       "firstPage": "ch_logic--seclogic-rules",
@@ -268,6 +280,12 @@
       "firstSection": "Geometric Sequences"
     },
     {
+      "en": "Graph",
+      "ar": "رسم بياني",
+      "firstPage": "ch_intro--secintro-intro",
+      "firstSection": "Investigate!"
+    },
+    {
       "en": "Graph Theory",
       "ar": "نظرية الرسوم البيانية",
       "firstPage": "ch_graphtheory--index",
@@ -292,6 +310,12 @@
       "firstSection": "Higher Degree Polynomials"
     },
     {
+      "en": "Implication",
+      "ar": "استلزام",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Definition 1.1.7. Logical Connectives."
+    },
+    {
       "en": "Implications",
       "ar": "استلزامات",
       "firstPage": "ch_logic--seclogic-implications",
@@ -314,6 +338,12 @@
       "ar": "مسارات الشبكية",
       "firstPage": "ch_counting--seccounting-pascal",
       "firstSection": "4"
+    },
+    {
+      "en": "Logical Connectives",
+      "ar": "روابط منطقية",
+      "firstPage": "ch_logic--seclogic-conc",
+      "firstSection": "Exercises: Chapter Review"
     },
     {
       "en": "Logical Equivalence",
@@ -368,6 +398,12 @@
       "ar": "مبدأ الاحتواء والاستبعاد للمجموعات المتعددة",
       "firstPage": "ch_counting--secadvpie",
       "firstSection": "PIE for Multisets"
+    },
+    {
+      "en": "Partial Sums",
+      "ar": "مجاميع جزئية",
+      "firstPage": "ch_sequences--secseqintro",
+      "firstSection": "Example 4.1.9."
     },
     {
       "en": "Pascal’s Arithmetical Triangle",
@@ -536,6 +572,12 @@
       "ar": "استدلال قوي",
       "firstPage": "ch_sequences--secseq-strong-induction",
       "firstSection": "4.6 Strong Induction"
+    },
+    {
+      "en": "Subgraphs",
+      "ar": "رسوم بيانية جزئية",
+      "firstPage": "ch_graphtheory--secgt-conc",
+      "firstSection": "Exercises: Chapter Review"
     },
     {
       "en": "Subsets and Pizzas",

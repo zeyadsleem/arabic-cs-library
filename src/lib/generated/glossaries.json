@@ -10682,6 +10682,12 @@
         "firstSection": "3.8 Advanced Counting Using PIE"
       },
       {
+        "en": "Argument",
+        "ar": "حجة",
+        "firstPage": "ch_logic--seclogic-statements",
+        "firstSection": "Definition 1.1.2. Argument."
+      },
+      {
         "en": "Arithmetic Sequences",
         "ar": "متتاليات حسابية",
         "firstPage": "ch_sequences--secseq-growth",
@@ -10916,6 +10922,12 @@
         "firstSection": "Equivalence for Quantified Statements"
       },
       {
+        "en": "Equivalence Relation",
+        "ar": "علاقة تكافؤ",
+        "firstPage": "ch_intro--secintro-structures",
+        "firstSection": "Relations"
+      },
+      {
         "en": "Euler’s Formula for Planar Graphs",
         "ar": "صيغة أويلر للرسوم البيانية المستوية",
         "firstPage": "ch_graphtheory--secgt-planar",
@@ -10938,6 +10950,12 @@
         "ar": "متتاليات هندسية",
         "firstPage": "ch_sequences--secseq-growth",
         "firstSection": "Geometric Sequences"
+      },
+      {
+        "en": "Graph",
+        "ar": "رسم بياني",
+        "firstPage": "ch_intro--secintro-intro",
+        "firstSection": "Investigate!"
       },
       {
         "en": "Graph Theory",
@@ -10964,6 +10982,12 @@
         "firstSection": "Higher Degree Polynomials"
       },
       {
+        "en": "Implication",
+        "ar": "استلزام",
+        "firstPage": "ch_logic--seclogic-statements",
+        "firstSection": "Definition 1.1.7. Logical Connectives."
+      },
+      {
         "en": "Implications",
         "ar": "استلزامات",
         "firstPage": "ch_logic--seclogic-implications",
@@ -10986,6 +11010,12 @@
         "ar": "مسارات الشبكية",
         "firstPage": "ch_counting--seccounting-pascal",
         "firstSection": "4"
+      },
+      {
+        "en": "Logical Connectives",
+        "ar": "روابط منطقية",
+        "firstPage": "ch_logic--seclogic-conc",
+        "firstSection": "Exercises: Chapter Review"
       },
       {
         "en": "Logical Equivalence",
@@ -11034,6 +11064,12 @@
         "ar": "تداخلات ومبدأ الضرب",
         "firstPage": "ch_counting--seccounting-non-disjoint",
         "firstSection": "Overlaps and the Product Principle"
+      },
+      {
+        "en": "Partial Sums",
+        "ar": "مجاميع جزئية",
+        "firstPage": "ch_sequences--secseqintro",
+        "firstSection": "Example 4.1.9."
       },
       {
         "en": "Pascal’s Arithmetical Triangle",
@@ -11208,6 +11244,12 @@
         "ar": "استدلال قوي",
         "firstPage": "ch_sequences--secseq-strong-induction",
         "firstSection": "4.6 Strong Induction"
+      },
+      {
+        "en": "Subgraphs",
+        "ar": "رسوم بيانية جزئية",
+        "firstPage": "ch_graphtheory--secgt-conc",
+        "firstSection": "Exercises: Chapter Review"
       },
       {
         "en": "Subsets and Pizzas",
