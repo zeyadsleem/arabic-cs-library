@@ -405,6 +405,25 @@ it cleared a collision.
 
 **operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
 
+## Known deviations, with sizes
+
+Recorded so the next pass has a number instead of a surprise, and so a later
+reader does not re-litigate a decision that was made with the evidence in front
+of it.
+
+**`dive-into-systems` says عبارات for statement.** Library-wide, statement is
+جملة. The course uses عبارات in roughly forty places, prose and headings, and it
+is internally consistent there. It is a temporary exception: the course moves to
+الجمل when its table-import pass finishes, because sweeping the same files
+during that import would cost more than the inconsistency does.
+
+**`mooc` says المشغّلات for operator.** Eight operator gloss sites (seven
+المشغّلات, one المعامل الثلاثي) and sixty-two occurrences of مشغّل in the prose. It
+is a known deviation rather than a collision: the course never uses مشغّل for a
+runner, so nothing a reader meets on one page is ambiguous. It moves when its
+quiz branch is done, and the size to plan for is eight glosses plus the prose
+around them.
+
 ## Cross-course spelling is not a collision
 
 The collision gate separates three things, and only the first is a defect:
