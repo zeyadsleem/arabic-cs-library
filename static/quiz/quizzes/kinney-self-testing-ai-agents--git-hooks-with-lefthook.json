@@ -10,9 +10,9 @@
       "prompt": "ماذا تتضمّن رقصة خطّافات git المعتادة؟",
       "options": [
         "Husky وlint-staged وسكربت pre-commit",
-        "Lefthook فقط",
-        "ESLint فقط",
-        "Prettier فقط"
+        "Lefthook وknip وسكربت pre-push",
+        "ESLint وPrettier وسكربت commit-msg",
+        "بينما Playwright وaxe-core وسكربت pre-merge"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الشكّ الذي يعبّر عنه الكاتب؟",
       "options": [
-        "أن الأدوات لا تعمل",
-        "أن الخطّافات بطيئة جدًا",
+        "أنّ الالتفاف صغير مقابل تشغيل ESLint على المشروع",
+        "أنّ الخطّافات تُبطئ كلّ عملية دفع بشكل ملحوظ",
         "أن الالتفاف كبير مقابل تشغيل ESLint على الملفات قبل الالتزام",
-        "أن git لا يدعمها"
+        "بينما أنّ ESLint لا يعمل داخل الخطّافات أصلًا"
       ],
       "answer": [
         "2"

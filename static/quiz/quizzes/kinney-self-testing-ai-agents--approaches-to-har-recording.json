@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي واجهة يستخدم الأسلوب الذي عرضه الدرس السابق؟",
       "options": [
-        "`page.route` فقط",
+        "`page.route` مع `update: true`",
         "`page.routeFromHAR` مع `update: true`",
-        "`request.get`",
-        "`context.addCookies`"
+        "`context.routeFromHAR` مع `update: false`",
+        "بينما `page.goto` مع `waitUntil: 'networkidle'`"
       ],
       "answer": [
         "1"
