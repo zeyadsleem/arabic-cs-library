@@ -26,3 +26,13 @@ test('a pair is settled only when every name it uses is a settled sense', () => 
   assert.equal(splitCovers(undefined, [arabicKey('بدل'), arabicKey('محرف')]), false);
   assert.equal(splitCovers(acknowledgment, []), false);
 });
+
+test('a section number baked into a gloss is not part of the name', () => {
+  // xv6 numbers its exercises and the number ends up inside the gloss: «1.6
+  // تمارين» and «10.13 تمارين» are one name, not two.
+  assert.equal(arabicKey('1.6 تمارين'), arabicKey('تمارين'));
+  assert.equal(arabicKey('10.13 تمارين'), arabicKey('تمارين'));
+  assert.equal(arabicKey('1.6 تمارين'), arabicKey('10.13 تمارين'));
+  // A number that is part of the term stays: 3D is a word, 3. is a section.
+  assert.notEqual(arabicKey('3D printing'), arabicKey('printing'));
+});

@@ -114,8 +114,19 @@ export function arabicWordKey(word) {
   return w;
 }
 
+// A section number is not part of a name. A course that numbers its sections and
+// bakes the number into the gloss ("1.6 تمارين", "10.13 تمارين") otherwise reads as
+// two names for one term, and the report can only be cleared by editing a heading
+// that is correct. The number comes off before anything is compared, the same way
+// a heading's numbering does in check-headings.
+const SECTION_NUMBER = /^[\s\u0660-\u0669\d]+(?:\.[\s\u0660-\u0669\d]+)*[.)]?\s+/;
+
+export function stripSectionNumber(text) {
+  return String(text).replace(SECTION_NUMBER, '');
+}
+
 export function arabicKey(text) {
-  return arabicTokens(text).map(arabicWordKey).join(' ');
+  return arabicTokens(stripSectionNumber(text)).map(arabicWordKey).join(' ');
 }
 
 // Pronouns are folded only against a name that already exists for the same
