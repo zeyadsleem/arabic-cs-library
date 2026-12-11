@@ -32,7 +32,7 @@ app.get('/etag/abc', (c) => {
 
 يجب أن تتضمن استجابة 304 الترويسات التي كان سيتم إرسالها في استجابة 200 OK مكافئة. الترويسات الافتراضية هي Cache-Control و Content-Location و Date و ETag و Expires و Vary.
 
-إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام `retainedHeaders` الخيار و `RETAINED_304_HEADERS` متغيّر مصفوفة النصوص الذي يتضمن الترويسات (headers) الافتراضية:
+إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام الخيار `retainedHeaders` و `RETAINED_304_HEADERS` متغيّر مصفوفة النصوص الذي يتضمن الترويسات (headers) الافتراضية:
 
 ```ts
 import { etag, RETAINED_304_HEADERS } from 'hono/etag'

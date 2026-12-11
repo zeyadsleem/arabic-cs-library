@@ -133,7 +133,7 @@ bun run deploy
 
 في Fastly Compute، يمكنك ربط موارد منصة Fastly، مثل KV Stores و Config Stores و Secret Stores و Backends وقوائم التحكم في الوصول (Access Control Lists) وتدفقات السجلات المسماة (Named Log Streams) ومتغيرات البيئة. يمكنك الوصول إليها من خلال `c.env`، وستكون لها أنواع SDK الخاصة بها.
 
-لاستخدام هذه الارتباطات (bindings)، استورد `buildFire` بدلاً من `fire` من `@fastly/hono-fastly-compute`. عرّف [الارتباطات](https://github.com/fastly/compute-js-context?tab=readme-ov-file#typed-bindings-with-buildcontextproxy) ومرِّرها إلى [`buildFire()`](https://github.com/fastly/hono-fastly-compute?tab=readme-ov-file#basic-example) للحصول على `fire`. ثم استخدم `fire.Bindings` لتعريف `Env` النوع عند إنشاء `Hono`.
+لاستخدام هذه الارتباطات (bindings)، استورد `buildFire` بدلاً من `fire` من `@fastly/hono-fastly-compute`. عرّف [الارتباطات](https://github.com/fastly/compute-js-context?tab=readme-ov-file#typed-bindings-with-buildcontextproxy) ومرِّرها إلى [`buildFire()`](https://github.com/fastly/hono-fastly-compute?tab=readme-ov-file#basic-example) للحصول على `fire`. ثم استخدم `fire.Bindings` لتعريف النوع `Env` عند إنشاء `Hono`.
 
 ```ts
 // src/index.ts

@@ -180,7 +180,7 @@ MY_NAME = "Hono"
 
 ### إنشاء KV
 
-بعد ذلك، أنشئ KV. شغّل الأمر التالي `wrangler` الأمر:
+بعد ذلك، أنشئ KV. شغّل الأمر `wrangler` كالتالي:
 
 ```sh
 wrangler kv namespace create MY_KV --preview
@@ -366,7 +366,7 @@ export const onRequest = [
 
 ### الوصول `EventContext`
 
-يمكنك الوصول إلى [`EventContext`](https://developers.cloudflare.com/pages/functions/api-reference/#eventcontext) الكائن عبر `c.env` في `handleMiddleware`.
+يمكنك الوصول إلى الكائن [`EventContext`](https://developers.cloudflare.com/pages/functions/api-reference/#eventcontext) عبر `c.env` في `handleMiddleware`.
 
 ```ts
 // functions/_middleware.ts

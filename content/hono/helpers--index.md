@@ -36,7 +36,7 @@ app.get('/', (c) => {
 
 ### `AcceptHeader` نوع
 
-تعريف `AcceptHeader` النوع كما يلي.
+تعريف النوع `AcceptHeader` كما يلي.
 
 ```ts
 export type AcceptHeader =

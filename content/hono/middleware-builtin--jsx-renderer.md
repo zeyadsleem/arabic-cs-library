@@ -45,7 +45,7 @@ app.get('/page/about', (c) => {
 
 ### <Badge type="info" text="optional" /> docType: `boolean` | `string`
 
-إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط `docType` الخيار إلى `false`.
+إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط الخيار `docType` إلى `false`.
 
 ```tsx
 app.use(

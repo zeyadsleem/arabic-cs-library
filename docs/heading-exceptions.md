@@ -30,3 +30,16 @@ in a reading pass.
 Each one is readable as an apposition and none is broken grammar. They are
 recorded because they are the same calque the rest of the pass removed, so the
 next reader sees a known limit rather than a miss.
+
+## A sentence joined with و instead of a full stop: hono
+
+`content/hono/api--hono.md`, the `exports` paragraph: "The
+`ExecutionContext` also has an `exports` field. To get autocomplete with
+Wrangler's generated types, you can use module augmentation:" reads in Arabic
+with the two source sentences joined by و.
+
+The catalogue fragment that follows the link begins with a space in the English
+(" field. To get autocomplete..."), and the build keeps that leading space, so a
+value that starts with a full stop renders as "`exports` ." with a period
+floating after the code span. That is a typo every reader sees; a و opening a
+sentence is ordinary Arabic. The join stays.

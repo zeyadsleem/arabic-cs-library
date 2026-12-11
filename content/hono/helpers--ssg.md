@@ -106,7 +106,7 @@ export interface FileSystemModule {
 
 ### استخدام المحوّلات لـ Deno و Bun
 
-إذا كنت تريد استخدام SSG على Deno أو Bun، فإن `toSSG` الدالة مُوفّرة من قِبل `@hono/deno` و `@hono/bun` الحزم.
+إذا كنت تريد استخدام SSG على Deno أو Bun، فإن الدالة `toSSG` مُوفّرة من قِبل `@hono/deno` و `@hono/bun` الحزم.
 
 لـ Deno:
 

@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط docType الخيار إلى false»، ويمكن أيضًا تحديد DOCTYPE نصًا."
+      "explanation": "«إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط الخيار docType إلى false»، ويمكن أيضًا تحديد DOCTYPE نصًا."
     },
     {
       "id": "stream-headers",

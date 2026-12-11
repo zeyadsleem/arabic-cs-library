@@ -41,7 +41,7 @@ bun install
 bun add hono
 ```
 
-ثم أضف `dev` الأمر إلى مشروعك الحالي `package.json`.
+ثم أضف الأمر `dev` إلى مشروعك الحالي `package.json`.
 
 ```json
 {

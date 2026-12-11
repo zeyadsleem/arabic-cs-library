@@ -29,7 +29,7 @@ import { testClient } from 'hono/testing'
 
 **مثال:**
 
-يعمل هذا المثال لأن `.get()` الطريقة مربوطة مباشرةً على `new Hono()` call:
+يعمل هذا المثال لأن الطريقة `.get()` مربوطة مباشرةً على `new Hono()` call:
 
 ```ts
 // index.ts

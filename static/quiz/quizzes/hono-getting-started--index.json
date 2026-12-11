@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«مع hono/tiny الإعداد المسبق (preset)، حجمه أقل من 14KB عند التصغير (minified)»، و«للسياق، حجم Express هو 572KB»، والوسائط تُدمج فقط عند استخدامها."
+      "explanation": "«مع الإعداد hono/tiny المسبق (preset)، حجمه أقل من 14KB عند التصغير (minified)»، و«للسياق، حجم Express هو 572KB»، والوسائط تُدمج فقط عند استخدامها."
     },
     {
       "id": "regexp-dispatch",

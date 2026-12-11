@@ -65,7 +65,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام retainedHeaders الخيار و RETAINED_304_HEADERS متغيّر مصفوفة النصوص»، مثل ['x-message', ...RETAINED_304_HEADERS]."
+      "explanation": "«إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام الخيار retainedHeaders و RETAINED_304_HEADERS متغيّر مصفوفة النصوص»، مثل ['x-message', ...RETAINED_304_HEADERS]."
     }
   ]
 }
