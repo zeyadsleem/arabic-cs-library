@@ -426,6 +426,34 @@ made a mechanical pass safe; the pass ran in `terms/mooc-operator`, edited in
 worth keeping: eight gloss sites looked like the size of the job, and the prose
 was nine times that.
 
+## Read the collision report, do not obey it
+
+The gate prints four classes, and three of them are not defects to fix:
+
+- **Same page.** Two terms glossed on one page. A reader meets them together;
+  this is the class that fails the run.
+- **Senses that meet in the prose of one book.** The glosses never matched
+  because one side was inside a compound name, but the page uses the same Arabic
+  word for both senses. `aosabook`'s nosql page glosses sharding as التجزئة and
+  writes hash functions (دوالّ التجزئة) twelve lines later: that is the case this
+  pass exists for, and nothing else in the toolchain sees it.
+- **Same book, different pages.** An inconsistency in one translation. Worth a
+  pass; no reader meets both at once.
+- **Different books.** Spelling. Standardizing across the library is a separate
+  job nobody has scoped.
+
+Read the third and fourth, and read the second before acting on it: about
+two-thirds of the prose hits on main are two English words for one idea
+(kernel/core, memory/cache, AST/syntax tree, assert library/assertion library),
+which is an English-side variant and not a collision at all. The output prints
+both English terms with the file and line so that judgement takes a second
+rather than a search. A curated synonym list would quieten it and would be wrong:
+a gate that needs maintenance to stay quiet stops being read.
+
+One number worth keeping: adding the prose pass and folding int/integer moved the
+same-page count from 19 to 18. The gate got better by getting quieter, which is
+the opposite of what usually happens when a check gets stricter.
+
 ## Cross-course spelling is not a collision
 
 The collision gate separates three things, and only the first is a defect:
