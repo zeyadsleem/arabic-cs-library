@@ -2708,6 +2708,10 @@
     "/book/ahastack/alpine/index/": "quizzes/ahastack-alpine--index.json",
     "/book/ahastack/faq-mobile/index/": "quizzes/ahastack-faq-mobile--index.json",
     "/book/ahastack/faq-scale/index/": "quizzes/ahastack-faq-scale--index.json",
-    "/book/ahastack/faq-too-simple/index/": "quizzes/ahastack-faq-too-simple--index.json"
+    "/book/ahastack/faq-too-simple/index/": "quizzes/ahastack-faq-too-simple--index.json",
+    "/book/patterns-dev/vue/async-components/": "quizzes/patterns-dev-vue--async-components.json",
+    "/book/patterns-dev/vue/dynamic-components/": "quizzes/patterns-dev-vue--dynamic-components.json",
+    "/book/patterns-dev/vue/provide-inject/": "quizzes/patterns-dev-vue--provide-inject.json",
+    "/book/patterns-dev/vue/state-management/": "quizzes/patterns-dev-vue--state-management.json"
   }
 }
