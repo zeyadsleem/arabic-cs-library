@@ -41118,19 +41118,6 @@
       }
     ]
   },
-  "postgres-internals": {
-    "course": "postgres-internals",
-    "source": "The Internals of PostgreSQL",
-    "updated": "2026-12-11",
-    "terms": [
-      {
-        "en": "zzz survival probe",
-        "ar": "اختبار البقاء",
-        "firstPage": "pgsql01--index",
-        "firstSection": "Logical Structure of Database Cluster"
-      }
-    ]
-  },
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
