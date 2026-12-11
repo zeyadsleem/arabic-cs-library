@@ -39112,7 +39112,7 @@
       },
       {
         "en": "null",
-        "ar": "لا شيء",
+        "ar": "قيمة غير معروفة",
         "firstPage": "sql-where-clause-null--index",
         "firstSection": "1",
         "note": "the keyword stays NULL in code"
