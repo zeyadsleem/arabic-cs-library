@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -312,7 +312,7 @@ one-through-four
   (<span class="hljs-name">iter</span> items nil))
 </code></pre>
 <p>للأسف، إنّ تعريف <code>square-list</code> بهذه الطريقة يُنتج قائمة الإجابة بترتيبٍ معكوسٍ عن المراد. لماذا؟</p>
-<p>ثم يحاول لويس إصلاح علّته بتبادل الوسيطين إلى <code>cons</code>:</p>
+<p>ثم يحاول لويس إصلاح علّته بتبادل المعطيين إلى <code>cons</code>:</p>
 <pre><code class="language-scheme">(<span class="hljs-name"><span class="hljs-built_in">define</span></span> (<span class="hljs-name">square-list</span> items)
   (<span class="hljs-name"><span class="hljs-built_in">define</span></span> (<span class="hljs-name">iter</span> things answer)
     (<span class="hljs-name"><span class="hljs-built_in">if</span></span> (<span class="hljs-name"><span class="hljs-built_in">null?</span></span> things)
@@ -324,7 +324,7 @@ one-through-four
   (<span class="hljs-name">iter</span> items nil))
 </code></pre>
 <p>وهذا لا ينجح أيضًا. فسّر.</p>
-<p><strong>التمرين 2.23:</strong><span class="content-anchor" id="ex-2-23"></span> الإجراء <code>for-each</code> شبيهٌ بـ<code>map</code>. وهو يأخذ كوسائطَ إجراءً وقائمةَ عناصر. غير أنّه، بدلًا من تكوين قائمةٍ بالنتائج، يُطبّق <code>for-each</code> الإجراء على كلّ عنصرٍ بدوره، من اليسار إلى اليمين. والقيم المُعادة من تطبيق الإجراء على العناصر لا تُستخدم إطلاقًا—يُستخدم <code>for-each</code> مع إجراءاتٍ تؤدّي فعلًا، كالطبع. فعلى سبيل المثال،</p>
+<p><strong>التمرين 2.23:</strong><span class="content-anchor" id="ex-2-23"></span> الإجراء <code>for-each</code> شبيهٌ بـ<code>map</code>. وهو يأخذ كمعطياتٍ إجراءً وقائمةَ عناصر. غير أنّه، بدلًا من تكوين قائمةٍ بالنتائج، يُطبّق <code>for-each</code> الإجراء على كلّ عنصرٍ بدوره، من اليسار إلى اليمين. والقيم المُعادة من تطبيق الإجراء على العناصر لا تُستخدم إطلاقًا—يُستخدم <code>for-each</code> مع إجراءاتٍ تؤدّي فعلًا، كالطبع. فعلى سبيل المثال،</p>
 <pre><code class="language-scheme">(<span class="hljs-name"><span class="hljs-built_in">for-each</span></span> 
  (<span class="hljs-name"><span class="hljs-built_in">lambda</span></span> (x) (<span class="hljs-name"><span class="hljs-built_in">newline</span></span>) (<span class="hljs-name"><span class="hljs-built_in">display</span></span> x))
  (<span class="hljs-name"><span class="hljs-built_in">list</span></span> <span class="hljs-number">57</span> <span class="hljs-number">321</span> <span class="hljs-number">88</span>))
@@ -442,8 +442,8 @@ x
   (<span class="hljs-name"><span class="hljs-built_in">cons</span></span> length structure))
 </code></pre>
 <p>فما القدر الذي يتعيّن عليك تغييره في برامجك للتحوّل إلى التمثيل الجديد؟</p>
-<h4 dir="ltr">Mapping over trees <bdi dir="rtl">(الإسناد على الأشجار)</bdi></h4>
-<p>فكما أنّ <code>map</code> تجريدٌ قويٌّ للتعامل مع التسلسلات، فإنّ <code>map</code> مع التعاوب تجريدٌ قويٌّ للتعامل مع الأشجار. فعلى سبيل المثال، يأخذ الإجراء <code>scale-tree</code>، النظير لـ<code>scale-list</code> في <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#sec-2-2-1">2.2.1</a>، كوسائطَ معاملًا عدديًّا وشجرةً أوراقها أعداد. وهو يُعيد شجرةً بالشكل نفسه، حيث يُضرب كلّ عددٍ في المعامل. والخطة التعاوديّة لـ<code>scale-tree</code> شبيهةٌ بتلك الخاصّة بـ<code>count-leaves</code>:</p>
+<h4 dir="ltr">Mapping over trees <bdi dir="rtl">(التعيين على الأشجار)</bdi></h4>
+<p>فكما أنّ <code>map</code> تجريدٌ قويٌّ للتعامل مع التسلسلات، فإنّ <code>map</code> مع التعاوب تجريدٌ قويٌّ للتعامل مع الأشجار. فعلى سبيل المثال، يأخذ الإجراء <code>scale-tree</code>، النظير لـ<code>scale-list</code> في <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#sec-2-2-1">2.2.1</a>، كمعطياتٍ معاملًا عدديًّا وشجرةً أوراقها أعداد. وهو يُعيد شجرةً بالشكل نفسه، حيث يُضرب كلّ عددٍ في المعامل. والخطة التعاوديّة لـ<code>scale-tree</code> شبيهةٌ بتلك الخاصّة بـ<code>count-leaves</code>:</p>
 <pre><code class="language-scheme">(<span class="hljs-name"><span class="hljs-built_in">define</span></span> (<span class="hljs-name">scale-tree</span> tree factor)
   (<span class="hljs-name"><span class="hljs-built_in">cond</span></span> ((<span class="hljs-name"><span class="hljs-built_in">null?</span></span> tree) nil)
         ((<span class="hljs-name"><span class="hljs-built_in">not</span></span> (<span class="hljs-name"><span class="hljs-built_in">pair?</span></span> tree)) 
@@ -526,12 +526,12 @@ x
 <li>يرشّحها، منتقيًا الزوجيّة منها؛ و</li>
 <li>يُراكم النتائج باستخدام <code>cons</code>، بدءًا من القائمة الفارغة.</li>
 </ul>
-<p>سيجد مهندسُ معالجة الإشارات من الطبيعيّ أن يُصوّر هذه العمليّات بدلالة إشاراتٍ تتدفّق عبر تتابعٍ من المراحل، كلٌّ منها ينفّذ جزءًا من خطة البرنامج، كما هو موضّح في <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#fig-2-7">الشكل 2.7</a>. ففي <code>sum-odd-squares</code>، نبدأ بـ<em>mُعَدِّد <span class="latin-unit" dir="ltr">(enumerator)</span></em>، الذي يُولّد «إشارة» تتكوّن من أوراق شجرةٍ معطاة. وهذه الإشارة تُمرَّر عبر <em>مرشّح <span class="latin-unit" dir="ltr">(filter)</span></em>، يُقصي جميع العناصر عدا الفرديّة. ثمّ تُمرَّر الإشارة الناتجة بدورها عبر <em>إسناد <span class="latin-unit" dir="ltr">(map)</span></em>، وهو «محوّلٌ» يُطبّق الإجراء <code>square</code> على كلّ عنصر. ثمّ يُغذّى خرج الإسناد إلى <em>مُراكم <span class="latin-unit" dir="ltr">(accumulator)</span></em>، الذي يجمع العناصر باستخدام <code>+</code>، بدءًا من 0 أوّليّة. أمّا خطة <code>even-fibs</code> فهي نظيرة.</p>
+<p>سيجد مهندسُ معالجة الإشارات من الطبيعيّ أن يُصوّر هذه العمليّات بدلالة إشاراتٍ تتدفّق عبر تتابعٍ من المراحل، كلٌّ منها ينفّذ جزءًا من خطة البرنامج، كما هو موضّح في <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#fig-2-7">الشكل 2.7</a>. ففي <code>sum-odd-squares</code>، نبدأ بـ<em>mُعَدِّد <span class="latin-unit" dir="ltr">(enumerator)</span></em>، الذي يُولّد «إشارة» تتكوّن من أوراق شجرةٍ معطاة. وهذه الإشارة تُمرَّر عبر <em>مرشّح <span class="latin-unit" dir="ltr">(filter)</span></em>، يُقصي جميع العناصر عدا الفرديّة. ثمّ تُمرَّر الإشارة الناتجة بدورها عبر <em>تعيين <span class="latin-unit" dir="ltr">(map)</span></em>، وهو «محوّلٌ» يُطبّق الإجراء <code>square</code> على كلّ عنصر. ثمّ يُغذّى خرج التعيين إلى <em>مُجمِّع <span class="latin-unit" dir="ltr">(accumulator)</span></em>، الذي يجمع العناصر باستخدام <code>+</code>، بدءًا من 0 أوّليّة. أمّا خطة <code>even-fibs</code> فهي نظيرة.</p>
 <p><img src="/arabic-cs-library/images/sicp/c2-building-abstractions-with-data-5-Fig2.7e.std.webp" alt=""></p>
 <p><strong>الشكل 2.7:</strong><span class="content-anchor" id="fig-2-7"></span> تكشف خطط تدفّق الإشارة الخاصّة بالإجراءين <code>sum-odd-squares</code> (أعلى) و<code>even-fibs</code> (أسفل) عن القاسم المشترك بين البرنامجين.</p>
-<p>وللأسف، فإنّ تعريفَي الإجراءين المذكورين أعلاه لا يُظهران بنية تدفّق الإشارة هذه. فعلى سبيل المثال، إذا فحصنا الإجراء <code>sum-odd-squares</code>، نجد أنّ الإعداد منفَّذٌ جزئيًّا باختبارَي <code>null?</code> و<code>pair?</code> وجزئيًّا بالبنية التعاوديّة الشجريّة للإجراء. وبشكلٍ مماثل، نجد التراكم جزءًا منه في الاختبارات وجزءًا منه في الجمع المستخدم في التعاوب. وبصورةٍ عامّة، ليس ثمّة أجزاءٌ متمايزةٌ في أيّ من الإجراءين تقابل العناصر في وصف تدفّق الإشارة. فإجراءانا يُفكّكان الاحتساب بطريقةٍ مختلفة، يبثّان الإعداد في البرنامج كله ويمزجانه بالإسناد والترشيح والتراكم. ولو كنّا قادرين على تنظيم برامجنا بحيث تصير بنية تدفّق الإشارة ظاهرةً في الإجراءات التي نكتبها، لَزاد ذلك وضوح الشيفرة الناتجة مفهوميًّا.</p>
+<p>وللأسف، فإنّ تعريفَي الإجراءين المذكورين أعلاه لا يُظهران بنية تدفّق الإشارة هذه. فعلى سبيل المثال، إذا فحصنا الإجراء <code>sum-odd-squares</code>، نجد أنّ الإعداد منفَّذٌ جزئيًّا باختبارَي <code>null?</code> و<code>pair?</code> وجزئيًّا بالبنية التعاوديّة الشجريّة للإجراء. وبشكلٍ مماثل، نجد التراكم جزءًا منه في الاختبارات وجزءًا منه في الجمع المستخدم في التعاوب. وبصورةٍ عامّة، ليس ثمّة أجزاءٌ متمايزةٌ في أيّ من الإجراءين تقابل العناصر في وصف تدفّق الإشارة. فإجراءانا يُفكّكان الاحتساب بطريقةٍ مختلفة، يبثّان الإعداد في البرنامج كله ويمزجانه بالتعيين والترشيح والتراكم. ولو كنّا قادرين على تنظيم برامجنا بحيث تصير بنية تدفّق الإشارة ظاهرةً في الإجراءات التي نكتبها، لَزاد ذلك وضوح الشيفرة الناتجة مفهوميًّا.</p>
 <h4 dir="ltr">Sequence Operations <bdi dir="rtl">(عمليّات التسلسلات)</bdi></h4>
-<p>ومفتاح تنظيم البرامج بحيث تعكس بنية تدفّق الإشارة على نحوٍ أوضح هو التركيز على «الإشارات» التي تتدفّق من مرحلةٍ في العمليّة إلى المرحلة التالية. فإذا مثّلنا هذه الإشارات كقوائم، أمكننا استخدام عمليّات القوائم لتنفيذ المعالجة في كلّ مرحلة. فعلى سبيل المثال، يمكننا تنفيذ مراحل الإسناد في مخطّطات تدفّق الإشارة باستخدام الإجراء <code>map</code> من <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#sec-2-2-1">2.2.1</a>:</p>
+<p>ومفتاح تنظيم البرامج بحيث تعكس بنية تدفّق الإشارة على نحوٍ أوضح هو التركيز على «الإشارات» التي تتدفّق من مرحلةٍ في العمليّة إلى المرحلة التالية. فإذا مثّلنا هذه الإشارات كقوائم، أمكننا استخدام عمليّات القوائم لتنفيذ المعالجة في كلّ مرحلة. فعلى سبيل المثال، يمكننا تنفيذ مراحل التعيين في مخطّطات تدفّق الإشارة باستخدام الإجراء <code>map</code> من <a href="/arabic-cs-library/book/sicp/c2-building-abstractions-with-data/2-2/#sec-2-2-1">2.2.1</a>:</p>
 <pre><code class="language-scheme">(<span class="hljs-name"><span class="hljs-built_in">map</span></span> square (<span class="hljs-name"><span class="hljs-built_in">list</span></span> <span class="hljs-number">1</span> <span class="hljs-number">2</span> <span class="hljs-number">3</span> <span class="hljs-number">4</span> <span class="hljs-number">5</span>))
 (<span class="hljs-name">1</span> <span class="hljs-number">4</span> <span class="hljs-number">9</span> <span class="hljs-number">16</span> <span class="hljs-number">25</span>)
 </code></pre>
@@ -1083,7 +1083,7 @@ x
 </li>
 <li id="fn9" class="footnote-item"><p><span class="content-anchor" id="fn-14"></span>هذا في الحقيقة هو بالضبط الإجراء <code>fringe</code> الوارد في <a href="#Exercise-2_002e28">التمرين 2.28</a>. وقد أعدنا هنا تسميته لإبراز أنّه جزءٌ من عائلة إجراءاتٍ عامّةٍ لمعالجة التسلسلات. <a href="#fnref9" class="footnote-backref">↩︎</a></p>
 </li>
-<li id="fn10" class="footnote-item"><p><span class="content-anchor" id="fn-15"></span>طوّر ريتشارد <a href="https://sarabander.github.io/sicp/html/References.xhtml#Waters-_00281979_0029">ووترز (1979)</a> برنامجًا يحلّل تحليلًا آليًّا برامج Fortran التقليديّة، نظرةً إليها من حيث التطبيقات والترشيحات والتراكمات. فقد وجد أنّ 90 بالمئة كاملةً من الشيفرة في حزمة Fortran Scientific Subroutine Package تتّسق اتّساقًا تامًّا مع هذا النموذج. وأحد أسباب نجاح Lisp لغةً للبرمجة هو أنّ القوائم توفّر وسطًا قياسيًّا للتعبير عن المجموعات المرتّبة بحيث يمكن معالجتها باستخدام عمليّاتٍ من رتبةٍ أعلى. وتَدِين لغة البرمجة APL بكثير من قوّتها وجاذبيّتها إلى اختيارٍ مشابه. ففي APL، جميع البيانات مُمثَّلةٌ بمصفوفات، وهناك مجموعةٌ شاملةٌ ومريحةٌ من المشغّلات العامّة لجميع أنواع عمليّات المصفوفات. <a href="#fnref10" class="footnote-backref">↩︎</a></p>
+<li id="fn10" class="footnote-item"><p><span class="content-anchor" id="fn-15"></span>طوّر ريتشارد <a href="https://sarabander.github.io/sicp/html/References.xhtml#Waters-_00281979_0029">ووترز (1979)</a> برنامجًا يحلّل تحليلًا آليًّا برامج Fortran التقليديّة، نظرةً إليها من حيث التطبيقات والترشيحات والتراكمات. فقد وجد أنّ 90 بالمئة كاملةً من الشيفرة في حزمة Fortran Scientific Subroutine Package تتّسق اتّساقًا تامًّا مع هذا النموذج. وأحد أسباب نجاح Lisp لغةً للبرمجة هو أنّ القوائم توفّر وسطًا قياسيًّا للتعبير عن المجموعات المرتّبة بحيث يمكن معالجتها باستخدام عمليّاتٍ من رتبةٍ أعلى. وتَدِين لغة البرمجة APL بكثير من قوّتها وجاذبيّتها إلى اختيارٍ مشابه. ففي APL، جميع البيانات مُمثَّلةٌ بمصفوفات، وهناك مجموعةٌ شاملةٌ ومريحةٌ من العوامل العامّة لجميع أنواع عمليّات المصفوفات. <a href="#fnref10" class="footnote-backref">↩︎</a></p>
 </li>
 <li id="fn11" class="footnote-item"><p><span class="content-anchor" id="fn-16"></span>وفقًا لـ<a href="https://sarabander.github.io/sicp/html/References.xhtml#Knuth-1981">كنوث 1981</a>، فقد صاغ هذه القاعدة W. G. هورنر في أوائل القرن التاسع عشر، لكنّ الطريقة استُخدمت فعلًا على يد نيوتن منذ أكثر من مئة سنةٍ قبل ذلك. وتُقيّم قاعدة هورنر كثير الحدود باستخدام عددٍ من الجمعات والضروبات أقلّ من الطريقة المباشرة التي تحتسب أوّلًا <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>f</mi><mi>i</mi><mi>n</mi><mi>e</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">undefined</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">u</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal">in</span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span></span></span></span> ثمّ تجمع <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>f</mi><mi>i</mi><mi>n</mi><mi>e</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">undefined</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">u</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal">in</span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span></span></span></span> وهكذا. في الحقيقة، يمكن إثبات أنّ أيّ خوارزميّةٍ لتقييم كثريات الحدود الاعتباطيّة ينبغي أن تستخدم عددًا من الجمعات والضروبات لا يقلّ عمّا تستخدمه قاعدة هورنر، وبالتالي فإنّ قاعدة هورنر خوارزميّةٌ أمثل لتقييم كثيرات الحدود. وقد أُثبت هذا (بالنسبة لعدد الجمعات) على يد A. M. أوستروفسكي في ورقةٍ عام 1954 أرست دراسة الخوارزميّات الأمثل دراسةً حديثة. أمّا القول المماثل بالنسبة للضروبات فقد أثبته V. Y. بان عام 1966. ويقدّم كتاب <a href="https://sarabander.github.io/sicp/html/References.xhtml#Borodin-and-Munro-_00281975_0029">بورودين ومونرو (1975)</a> نظرةً عامّة على هذه النتائج وغيرها من النتائج عن الخوارزميّات الأمثل. <a href="#fnref11" class="footnote-backref">↩︎</a></p>
 </li>
@@ -1125,7 +1125,7 @@ x
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1133,8 +1133,8 @@ x
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

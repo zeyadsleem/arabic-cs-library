@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -187,8 +187,8 @@ author: Yoav Rubin</p>
 </code></pre>
 <h3 id="indexing-the-data-فهرسة-البيانات" dir="ltr">Indexing the Data <bdi dir="rtl">(فهرسة البيانات)</bdi></h3>
 <p>الآن بعد أن عرّفنا العناصر الأساسية لقاعدة بياناتنا، يمكننا أن نبدأ في التفكير كيف سنستعلمها. وبفضل الطريقة التي هيكلنا بها بياناتنا، فإن أي استعلام من المحتمَل أن يهتم، على الأقل، بمعرّف كيان واحد وباسم وقيمة بعض خصائصه. وهذه الثلاثية <code>(entity-id, attribute-name, attribute-value)</code> مهمة إلى حدٍّ كبير في عملية الاستعلام لدرجة أن نعطيها اسمًا صريحًا: وهي <em>datom</em>.</p>
-<p>والـdatoms مهمة لأنها تمثل حقائق، وقاعدة بياناتنا تتراكم فيها الحقائق.</p>
-<p>ولن أكون قد استخدمت نظام قاعدة بيانات من قبل، فأنت على الأرجح على اطلاع بالفعل بمفهوم <em>الفهرس</em> <span class="latin-unit" dir="ltr">(_index)</span>، وهو بنية بيانات داعمة تستهلك مسافة إضافية بهدف تقليل متوسط زمن الاستعلام. وفي قاعدة بياناتنا، الفهرس بنية من ثلاثة مستويات تخزّن مكونات الـdatom بترتيب محدد. ويشتق كل فهرس اسمه من الترتيب الذي يخزّن به مكونات الـdatom.</p>
+<p>والـ datoms مهمة لأنها تمثل حقائق، وقاعدة بياناتنا تتراكم فيها الحقائق.</p>
+<p>ولن أكون قد استخدمت نظام قاعدة بيانات من قبل، فأنت على الأرجح على اطلاع بالفعل بمفهوم <em>الفهرس</em> <span class="latin-unit" dir="ltr">(_index)</span>، وهو بنية بيانات داعمة تستهلك مسافة إضافية بهدف تقليل متوسط زمن الاستعلام. وفي قاعدة بياناتنا، الفهرس بنية من ثلاثة مستويات تخزّن مكونات الـ datom بترتيب محدد. ويشتق كل فهرس اسمه من الترتيب الذي يخزّن به مكونات الـ datom.</p>
 <p>على سبيل المثال، لننظر في الفهرس المرسوم في eavt:</p>
 <ul>
 <li>المستوى الأول يخزّن معرّفات الكيانات</li>
@@ -205,7 +205,7 @@ author: Yoav Rubin</p>
 </ul>
 <p><img src="/arabic-cs-library/images/500-lines/functionalDB-2-image_2.webp" alt="فهرس AVET"></p>
 <p>تُنفَّذ فهارسنا على هيئة خريطة من خرائط، حيث مفاتيح الخريطة الجذرية تؤدّي دور المستوى الأول، ويشير كل مفتاح من هذه المفاتيح إلى خريطة مفاتيحها تؤدّي دور المستوى الثاني للفهرس، بينما القيم هي المستوى الثالث. وكل عنصر في المستوى الثالث مجموعة <span class="latin-unit" dir="ltr">(set)</span> تحمل أوراق الفهرس.</p>
-<p>ويخزّن كل فهرس مكونات الـdatom بوصفها تبادلًا ما <span class="latin-unit" dir="ltr">(permutation)</span> لترتيبه المعياري «EAV» <span class="latin-unit" dir="ltr">(entity_id, attribute-name, attribute-value)</span>. غير أن العمل مع الـdatoms <em>خارج</em> الفهرس يجري بمنتظرنا منها الصيغة المعيارية. ومن ثم نوفّر لكل فهرس الدالتين <code>from-eav</code> و<code>to-eav</code> للتحويل من وإلى هذه الترتيبات.</p>
+<p>ويخزّن كل فهرس مكونات الـ datom بوصفها تبادلًا ما <span class="latin-unit" dir="ltr">(permutation)</span> لترتيبه المعياري «EAV» <span class="latin-unit" dir="ltr">(entity_id, attribute-name, attribute-value)</span>. غير أن العمل مع الـ datoms <em>خارج</em> الفهرس يجري بمنتظرنا منها الصيغة المعيارية. ومن ثم نوفّر لكل فهرس الدالتين <code>from-eav</code> و<code>to-eav</code> للتحويل من وإلى هذه الترتيبات.</p>
 <p>وفي معظم أنظمة قواعد البيانات، تكون الفهارس مكوّنًا اختياريًا؛ فمثلًا في RDBMS (نظام إدارة قواعد البيانات العلائقية) مثل PostgreSQL أو MySQL، ستختار إضافة فهارس إلى أعمدة بعينها في جدول فقط. ونوفّر لكل فهرس الدالة <code>usage-pred</code> التي تحدد، بالنسبة لخاصية، ما إذا كان ينبغي تضمينها في هذا الفهرس أم لا.</p>
 <pre><code class="language-clojure">(<span class="hljs-keyword">defn</span> <span class="hljs-title">make-index</span> [from-eav to-eav usage-pred]
     (<span class="hljs-name"><span class="hljs-built_in">with-meta</span></span> {} {<span class="hljs-symbol">:from-eav</span> from-eav <span class="hljs-symbol">:to-eav</span> to-eav <span class="hljs-symbol">:usage-pred</span> usage-pred}))
@@ -608,7 +608,7 @@ author: Yoav Rubin</p>
 <h2 id="querying-the-database-الاستعلام-عن-قاعدة-البيانات" dir="ltr">Querying the Database <bdi dir="rtl">(الاستعلام عن قاعدة البيانات)</bdi></h2>
 <p>توفّر المكتبة الثانية التي نقدّمها قدرات الاستعلام، وهي الرئيسي اهتمام هذا القسم.
 ولا تقل قاعدة البيانات نفعًا لمستخدميها كثيرًا من دون آلية استعلام قوية. وعادة ما تُتاح هذه الميزة للمستخدمين عبر <em>لغة استعلام</em> (<em>query language</em>) تُستخدم لتحديد مجموعة البيانات محل الاهتمام تصريحيًا.</p>
-<p>يعتمد نموذج بياناتنا على تراكم الحقائق (أي الـdatoms) عبر الزمن. وبالنسبة لهذا النموذج، فإن المكان الطبيعي للبحث عن لغة الاستعلام الملائمة هو <em>البرمجة المنطقية</em> (<em>logic programming</em>). ومن لغات الاستعلام الشائعة التي تأثرت بالبرمجة المنطقية لغة <em>Datalog</em> التي، إضافة إلى ملاءمتها لنموذج بياناتنا، لديها تكيف أنيق جدًا مع صياغة Clojure. وستنفّذ محرّك الاستعلام لدينا مجموعة فرعية من لغة Datalog من <a href="http://docs.datomic.com/query.html">قاعدة بيانات Datomic</a>.</p>
+<p>يعتمد نموذج بياناتنا على تراكم الحقائق (أي الـ datoms) عبر الزمن. وبالنسبة لهذا النموذج، فإن المكان الطبيعي للبحث عن لغة الاستعلام الملائمة هو <em>البرمجة المنطقية</em> (<em>logic programming</em>). ومن لغات الاستعلام الشائعة التي تأثرت بالبرمجة المنطقية لغة <em>Datalog</em> التي، إضافة إلى ملاءمتها لنموذج بياناتنا، لديها تكيف أنيق جدًا مع صياغة Clojure. وستنفّذ محرّك الاستعلام لدينا مجموعة فرعية من لغة Datalog من <a href="http://docs.datomic.com/query.html">قاعدة بيانات Datomic</a>.</p>
 <h3 id="query-language-لغة-الاستعلام" dir="ltr">Query Language <bdi dir="rtl">(لغة الاستعلام)</bdi></h3>
 <p>لننظر في مثال استعلام بلغتنا المقترحة. هذا الاستعلام يسأل: «ما أسماء الكيانات وتواريخ ميلادها التي تحب البيتزا وتتحدث الإنجليزية ولديها عيد ميلاد في هذا الشهر؟»</p>
 <pre><code class="language-clojure">{  <span class="hljs-symbol">:find</span> [?nm ?bd ]
@@ -622,8 +622,8 @@ author: Yoav Rubin</p>
 <p>نستخدم صياغة البيانات الحرفية في Clojure مباشرة لتوفير الصياغة الأساسية لاستعلاماتنا. وهذا يتيح لنا تفادي الحاجة إلى كتابة محلّل <span class="latin-unit" dir="ltr">(parser)</span> متخصص، مع الاستمرار في توفير صورة مألوفة وسهلة القراءة للمبرمجين المعتادين على Clojure.</p>
 <p>والاستعلام خريطة بعنصرين:</p>
 <ul>
-<li>عنصر المفتاح فيه <code>:where</code> والقيمة <em>قاعدة</em> (<em>rule</em>). والقاعدة متجه من <em>جُمل</em> (<em>clauses</em>)، والجملة متجه مكوّن من ثلاثة <em>مسندات</em> (<em>predicates</em>)، كل مسند يعمل على مكوّن مختلف من الـdatom. وفي المثال أعلاه، <code>[?e  :likes &quot;pizza&quot;]</code> هي جملة. ويعرّف عنصر <code>:where</code> هذه قاعدة تؤدّي دور مُرشِّح على الـdatoms في قاعدة بياناتنا (مثل بند <code>WHERE</code> في SQL.)</li>
-<li>عنصر المفتاح فيه <code>:find</code> والقيمة متجه. ويحدّد المتجه مكوّنات الـdatom المختار التي ينبغي إسقاطها <span class="latin-unit" dir="ltr">(project)</span> في النتائج (مثل بند <code>SELECT</code> في SQL.)</li>
+<li>عنصر المفتاح فيه <code>:where</code> والقيمة <em>قاعدة</em> (<em>rule</em>). والقاعدة متجه من <em>جُمل</em> (<em>clauses</em>)، والجملة متجه مكوّن من ثلاثة <em>مسندات</em> (<em>predicates</em>)، كل مسند يعمل على مكوّن مختلف من الـ datom. وفي المثال أعلاه، <code>[?e  :likes &quot;pizza&quot;]</code> هي جملة. ويعرّف عنصر <code>:where</code> هذه قاعدة تؤدّي دور مُرشِّح على الـ datoms في قاعدة بياناتنا (مثل بند <code>WHERE</code> في SQL.)</li>
+<li>عنصر المفتاح فيه <code>:find</code> والقيمة متجه. ويحدّد المتجه مكوّنات الـ datom المختار التي ينبغي إسقاطها <span class="latin-unit" dir="ltr">(project)</span> في النتائج (مثل بند <code>SELECT</code> في SQL.)</li>
 </ul>
 <p>ويُغفل الوصف أعلاه متطلبًا بالغ الأهمية: كيفية جعل الجمل المختلفة متزامنة على قيمة (أي تنفيذ عملية دمج join بينها)، وكيفية تنظيم القيم الموجودة في المخرجات (المحدَّد في جزء <code>:find</code>).</p>
 <p>ونستوفي كلا المتطلبين باستخدام <em>المتغيرات</em> (<em>variables</em>) التي تُدوَّن بعلامة <code>?</code> في بدايتها. والاستثناء الوحيد لهذا التعريف هو المتغير «لا يهم» <code>_</code> (شرطة سفلية).</p>
@@ -636,12 +636,12 @@ author: Yoav Rubin</p>
   </tr>
   <tr>
     <td>ثابت</td>
-    <td>هل قيمة العنصر في الـdatom مساوية للثابت؟</td>
+    <td>هل قيمة العنصر في الـ datom مساوية للثابت؟</td>
     <td>:likes</td>
   </tr>
   <tr>
     <td>متغير</td>
-    <td>اربط قيمة العنصر في الـdatom بالمتغير وأعد true.</td>
+    <td>اربط قيمة العنصر في الـ datom بالمتغير وأعد true.</td>
     <td>?e</td>
   </tr>
   <tr>
@@ -651,17 +651,17 @@ author: Yoav Rubin</p>
   </tr>
   <tr>
     <td>عامل أحادي</td>
-    <td>عملية أحادية تأخذ متغيرًا كoperand لها.<br>
-        اربط قيمة عنصر الـdatom بالمتغير (ما لم يكن '_').<br>
-        استبدل المتغير بقيمة العنصر في الـdatom.<br>
+    <td>عملية أحادية تأخذ متغيرًا كـoperand لها.<br>
+        اربط قيمة عنصر الـ datom بالمتغير (ما لم يكن '_').<br>
+        استبدل المتغير بقيمة العنصر في الـ datom.<br>
         أعد نتيجة تطبيق العملية.</td>
     <td><span class="latin-unit" dir="ltr">(bday-mo? _)</span></td>
   </tr>
   <tr>
     <td>عامل ثنائي</td>
     <td>عملية ثنائية يجب أن يكون أحد operands لها متغيرًا.<br>
-        اربط قيمة عنصر الـdatom بالمتغير (ما لم يكن '_').<br>        
-        استبدل المتغير بقيمة العنصر في الـdatom.<br>
+        اربط قيمة عنصر الـ datom بالمتغير (ما لم يكن '_').<br>        
+        استبدل المتغير بقيمة العنصر في الـ datom.<br>
         أعد نتيجة العملية.</td>
     <td><span class="latin-unit" dir="ltr">(&gt; ?age 20)</span></td>
   </tr>
@@ -1020,7 +1020,7 @@ author: Yoav Rubin</p>
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1028,8 +1028,8 @@ author: Yoav Rubin</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

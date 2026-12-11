@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -663,7 +663,7 @@ try-again
 <h4 dir="ltr">Driver loop <bdi dir="rtl">(حلقة المشغّل)</bdi></h4>
 <p>حلقة المشغّل <span class="latin-unit" dir="ltr">(driver loop)</span> لمقيّم <code>amb</code> معقّدة، بسبب الآليّة التي تسمح للمستخدم بأن يُعيد المحاولة في تقييم تعبيرٍ ما. ويستخدم المشغّل إجراءً يُسمّى <code>internal-loop</code>، يأخذ كمعطىً إجراءً <code>try-again</code>. والمقصود أنّ نداء <code>try-again</code> ينبغي أن يمضي إلى البديل غير المُجرَّب التالي في التقييم غير الحتميّ. وإجراء <code>Internal-loop</code> إمّا أن يستدعي <code>try-again</code> استجابةً لكتابة المستخدم <code>try-again</code> في حلقة المشغّل، وإلّا فيبدأ تقييمًا جديدًا بنداء <code>ambeval</code>.</p>
 <p>تبلّغ استمراريّة الفشل الخاصة بهذا النداء لـ<code>ambeval</code> المستخدمَ بأنّه لا تعود هناك قيم، وتستدعي حلقة المشغّل من جديد.</p>
-<p>أمّا استمراريّة النجاح الخاصة بنداء <code>ambeval</code> فأخفى أثرًا. فنحن نطبع القيمة المتحصّلة ثمّ نستدعي الحلقة الداخليّة من جديد مع إجراء <code>try-again</code> يكون قادرًا على تجريب البديل التالي. وهذا الإجراء <code>next-alternative</code> هو الوسيط الثاني الذي مُرِّر إلى استمراريّة النجاح. واعتياديًّا، نفكّر في هذا الوسيط الثاني بوصفه استمراريّة فشلٍ تُستخدَم إن فشل فرع التقييم الحاليّ لاحقًا. لكن في هذه الحالة، يكون قد أُتمّ تقييمٌ ناجح، فيمكننا استدعاء فرع البديل «الفاشل» باحثين عن تقييماتٍ ناجحةٍ إضافيّة.</p>
+<p>أمّا استمراريّة النجاح الخاصة بنداء <code>ambeval</code> فأخفى أثرًا. فنحن نطبع القيمة المتحصّلة ثمّ نستدعي الحلقة الداخليّة من جديد مع إجراء <code>try-again</code> يكون قادرًا على تجريب البديل التالي. وهذا الإجراء <code>next-alternative</code> هو المعطى الثاني الذي مُرِّر إلى استمراريّة النجاح. واعتياديًّا، نفكّر في هذا المعطى الثاني بوصفه استمراريّة فشلٍ تُستخدَم إن فشل فرع التقييم الحاليّ لاحقًا. لكن في هذه الحالة، يكون قد أُتمّ تقييمٌ ناجح، فيمكننا استدعاء فرع البديل «الفاشل» باحثين عن تقييماتٍ ناجحةٍ إضافيّة.</p>
 <pre><code class="language-scheme">(<span class="hljs-name"><span class="hljs-built_in">define</span></span> input-prompt  <span class="hljs-string">&quot;;;; Amb-Eval input:&quot;</span>)
 (<span class="hljs-name"><span class="hljs-built_in">define</span></span> output-prompt <span class="hljs-string">&quot;;;; Amb-Eval value:&quot;</span>)
 
@@ -823,7 +823,7 @@ all-odd
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -831,8 +831,8 @@ all-odd
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

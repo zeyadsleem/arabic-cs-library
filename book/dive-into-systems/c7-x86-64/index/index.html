@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -122,15 +122,15 @@ $ less output
   400534:       c3                      retq
 </code></pre>
 <p>لا تقلق إن لم تفهم ما يجري بعد. سنغطي لغة التجميع بمزيد من التفصيل في أقسام لاحقة. في الوقت الحالي، لنفحص بنية كل instruction من هذه الـ instructions.</p>
-<p>يحتوي كل سطر في المثال السابق على address <strong>instruction (التعليمة)</strong> ذي 64 bit في memory <strong>program (البرنامج)</strong>، والـ bytes المقابلة للـ instruction، والتمثيل النصي للـ instruction نفسها. فمثلًا، <code>55</code> هو تمثيل code الآلة للـ instruction <code>push %rbp</code>، وتقع الـ instruction عند <strong>address (العنوان)</strong> <code>0x400526</code> في memory الـ program. لاحظ أن <code>0x400526</code> اختصار للـ address الكامل ذي 64 bit المرتبط بالـ instruction <code>push %rbp</code>؛ فقد أُهملت الأصفار البادئة للقراءة.</p>
-<p>من المهم ملاحظة أن سطرًا واحدًا من code C يُترجم غالبًا إلى instructions متعددة في لغة التجميع. فالعملية <code>a + 2</code> يمثّلها التعليمتان <code>mov -0x4(%rbp), %eax</code> و<code>add $0x2, %eax</code>.</p>
+<p>يحتوي كل سطر في المثال السابق على <strong>instruction (التعليمة)</strong> ذات 64 bit في <strong>program (البرنامج)</strong>، وعلى الـ bytes المقابلة لها، وعلى تمثيلها النصي. فمثلًا، <code>55</code> هو تمثيل شيفرة الآلة للـ instruction <code>push %rbp</code>، وتقع الـ instruction عند العنوان <code>0x400526</code> في ذاكرة البرنامج. لاحظ أن <code>0x400526</code> اختصار للـ address الكامل ذي 64 bit المرتبط بالـ instruction <code>push %rbp</code>؛ فقد أُهملت الأصفار البادئة للقراءة.</p>
+<p>من المهم ملاحظة أن سطرًا واحدًا من شيفرة C يُترجم غالبًا إلى تعليمات متعددة في لغة التجميع. فالعملية <code>a + 2</code> يمثّلها التعليمتان <code>mov -0x4(%rbp), %eax</code> و<code>add $0x2, %eax</code>.</p>
 <p><strong>تحذير — قد تبدو code التجميع لديك مختلفة!</strong></p>
 <blockquote>
 <p>إذا كنت تترجم شيفرتك معنا، فقد تلاحظ أن بعض أمثلة التجميع لديك تبدو مختلفة عما هو معروض في هذا الكتاب. فالـ instructions الدقيقة التي ينتجها أي مترجم تعتمد على إصدار ذلك المترجم ونظام التشغيل الأساسي. وقد أُنشئت معظم أمثلة التجميع في هذا الكتاب على أنظمة تعمل بـ Ubuntu أو Red Hat Enterprise Linux <span class="latin-unit" dir="ltr">(RHEL)</span>.</p>
 <p>في الأمثلة التالية، لا نستخدم أي رايات تحسين. فمثلًا، نترجم أي ملف مثال (<code>example.c</code>) باستخدام الأمر <code>gcc -o example example.c</code>. وبالتالي، توجد في الأمثلة التالية instructions كثيرة تبدو زائدة عن الحاجة. وتذكّر أن المترجم ليس &quot;ذكيًا&quot; — فهو يتبع ببساطة سلسلة من القواعد لترجمة الـ code المقروءة بشريًا إلى لغة الآلة. وأثناء عملية الترجمة هذه، ليس غريبًا أن تحدث بعض الزيادة. وتزيل المترجمات المحسِّنة كثيرًا من هذه الزوائد أثناء التحسين، وهو موضوع يُغطّى في <a href="https://diveintosystems.org/book/C12-CodeOpt/index.html#_code_optimization">فصل لاحق</a>.</p>
 </blockquote>
 <h3 id="711-registers-711-السجلات" dir="ltr">7.1.1. Registers <bdi dir="rtl">(7.1.1. السجلات) <span class="content-anchor" id="_registers"></span></bdi></h3>
-<p>تذكّر أن <strong>register (السجل)</strong> وحدة تخزين بحجم كلمة تقع مباشرة على وحدة المعالجة المركزية <span class="latin-unit" dir="ltr">(CPU)</span>. وقد توجد registers منفصلة للـ data والـ instructions والـ addresses. فمثلًا، يحتوي معالج Intel على 16 سجلًا إجمالًا لتخزين data 64 bit:</p>
+<p>تذكّر أن <strong>register (السجل)</strong> وحدة تخزين بحجم كلمة تقع مباشرة على وحدة المعالجة المركزية <span class="latin-unit" dir="ltr">(CPU)</span>. وقد توجد registers منفصلة للـ data والـ instructions والـ addresses. فمثلًا، يحتوي معالج Intel على 16 سجلًا إجمالًا لتخزين بيانات بحجم 64 bit:</p>
 <p><code>%rax</code> و<code>%rbx</code> و<code>%rcx</code> و<code>%rdx</code> و<code>%rdi</code> و<code>%rsi</code> و<code>%rsp</code> و<code>%rbp</code> و<code>%r8</code>-<code>%r15</code>. جميع الـ registers عدا <code>%rsp</code> و<code>%rbp</code> تحمل data عامة الغرض بحجم 64 bit. ومع أن الـ program قد يفسّر محتوى register ما على أنه، مثلًا، عدد صحيح أو address، فإن <strong>register (السجل)</strong> نفسه لا يميّز بينها. ويمكن للـ programs القراءة من جميع الـ registers الستة عشر والكتابة إليها.</p>
 <p>يُعرف السجلان <code>%rsp</code> و<code>%rbp</code> باسم <strong>stack pointer (مؤشّر المكدّس)</strong> و<strong>frame pointer (مؤشّر الإطار)</strong> (أو <strong>مؤشّر القاعدة</strong>، base pointer) على الترتيب. ويحتفظ المترجم بهذين السجلين لعمليات تحافظ على تخطيط مكدّس الـ program. فمثلًا، يشير الـ register <code>%rsp</code> دائمًا إلى قمة المكدّس. وفي أنظمة x86 الأقدم (مثل IA32)، كان مؤشّر الـ frame يتتبع عادةً قاعدة frame المكدّس النشط ويساعد في الإشارة إلى الـ operands. غير أن مؤشّر القاعدة أقل استخدامًا في أنظمة x86-64. ويخزّن المترجمون عادةً الـ operands الستة الأولى في الـ registers <code>%rdi</code> و<code>%rsi</code> و<code>%rdx</code> و<code>%rcx</code> و<code>%r8</code> و<code>%r9</code> على الترتيب. ويخزّن الـ register <code>%rax</code> value الإرجاع من الـ function.</p>
 <p>آخر register جدير بالذكر هو <code>%rip</code> أو <strong>instruction pointer (مؤشّر التعليمات)</strong>، ويُسمّى أحيانًا <strong>program counter, PC (عدّاد البرنامج)</strong>. وهو يشير إلى الـ instruction التالية التي ستُنفّذها وحدة المعالجة المركزية. وخلافًا للـ registers الستة عشر المذكورة سابقًا، لا يمكن للـ programs الكتابة مباشرة في الـ register <code>%rip</code>.</p>
@@ -249,7 +249,7 @@ $ less output
 <p>توفّر بنية ISA آلية منفصلة للوصول إلى المكوّنات ذات الثماني bits داخل الـ bits الـ16 السفلى من الـ registers الأربعة الأولى المذكورة. ويوضّح <a href="#Register">الشكل 1</a> آليات الوصول للسجل <code>%rax</code>. ويمكن الوصول إلى البايتين <em>العلوي</em> و<em>السفلي</em> داخل الـ bits الـ16 السفلى من الـ registers الأربعة الأولى المذكورة بأخذ الحرفين الأخيرين من اسم الـ register واستبدال الحرف الأخير إما بحرف <code>h</code> (لـ<em>الأعلى</em>) أو بحرف <code>l</code> (لـ<em>الأدنى</em>) حسب الـ byte المطلوب. فمثلًا، يشير <code>%al</code> إلى الـ bits الثماني السفلى من الـ register <code>%ax</code>، بينما يشير <code>%ah</code> إلى الـ bits الثماني العليا من الـ register <code>%ax</code>. وتُستخدم هذه الـ registers ذات الثماني bits عادةً لتخزين values byte واحد لعمليات معينة، مثل الـ offsets على مستوى الـ bits (فلا يمكن إزاحة سجل 32-بت أكثر من 32 موضعًا، والعدد 32 لا يحتاج إلا إلى بايت واحد للتخزين).</p>
 <p><strong>تحذير — قد يختار المترجم registers المكوّنات حسب النوع</strong></p>
 <blockquote>
-<p>عند قراءة code التجميع، ضع في اعتبارك أن المترجم يستخدم عادةً الـ registers ذات 64 bit عند التعامل مع values 64 bit (مثل المؤشرات أو أنواع <code>long</code>)، و registers المكوّنات ذات 32 bit عند التعامل مع أنواع 32 bit (مثل <code>int</code>). وفي x86-64، من الشائع جدًا رؤية registers مكوّنات 32-bit ممزوجة بالـ registers الكاملة ذات 64 bit. فمثلًا، في الـ function <code>adder2</code> المعروضة في المثال السابق، يشير المترجم إلى register المكوّن <code>%eax</code> بدلًا من <code>%rax</code> لأن أنواع <code>int</code> تشغل عادةً 32 bit (أربعة بايتات) من المساحة في الأنظمة ذات 64 bit. ولو كان للـ function <code>adder2</code> operand من type <code>long</code> بدلًا من <code>int</code>، لخزّن المترجم <code>a</code> في الـ register <code>%rax</code> بدلًا من الـ register <code>%eax</code>.</p>
+<p>عند قراءة شيفرة التجميع، ضع في اعتبارك أن المترجم يستخدم عادةً الـ registers ذات 64 bit عند التعامل مع values 64 bit (مثل المؤشرات أو أنواع <code>long</code>)، و registers المكوّنات ذات 32 bit عند التعامل مع أنواع 32 bit (مثل <code>int</code>). وفي x86-64، من الشائع جدًا رؤية registers مكوّنات 32-bit ممزوجة بالـ registers الكاملة ذات 64 bit. فمثلًا، في الـ function <code>adder2</code> المعروضة في المثال السابق، يشير المترجم إلى السجل المكوّن <code>%eax</code> بدلًا من <code>%rax</code> لأن أنواع <code>int</code> تشغل عادةً 32 bit (أربعة بايتات) من المساحة في الأنظمة ذات 64 bit. ولو كان للـ function <code>adder2</code> operand من type <code>long</code> بدلًا من <code>int</code>، لخزّن المترجم <code>a</code> في الـ register <code>%rax</code> بدلًا من الـ register <code>%eax</code>.</p>
 </blockquote>
 <p>الـ registers الثمانية الأخيرة (<code>%r8</code>-<code>%r15</code>) لم تكن جزءًا من بنية IA32. غير أن لها أيضًا آليات للوصول إلى مكوّناتها المختلفة من الـ bytes. وللوصول إلى الـ bits الـ32 السفلى أو الـ bits الـ16 أو الـ byte من الـ registers الثمانية الأخيرة، أضف الحرف <code>d</code> أو <code>w</code> أو <code>b</code> على الترتيب إلى نهاية اسم الـ register. وهكذا، يصل <code>%r9d</code> إلى الـ bits الـ32 السفلى من الـ register <code>%r9</code>، بينما يصل <code>%r9w</code> إلى الـ bits الـ16 السفلى، ويصل <code>%r9b</code> إلى الـ byte الأدنى من الـ register <code>%r9</code>.</p>
 <h3 id="713-instruction-structure-713-بنية-التعليمة" dir="ltr">7.1.3. Instruction Structure <bdi dir="rtl">(7.1.3. بنية التعليمة) <span class="content-anchor" id="_instruction_structure"></span></bdi></h3>
@@ -529,7 +529,7 @@ mov %rbp, (%rsp)
 <p><img src="/arabic-cs-library/images/dive-into-systems/c7-x86-64-3-ex1_3.webp" alt="الحالة 3 لمكدّس الـ execution">
 تذكّر أن بنية الـ instruction <code>mov</code> هي <code>mov S,D</code>، حيث S هو الموقع المصدر، وD هو الهدف. وهكذا، تحدّث الـ instruction التالية (<code>mov %rsp, %rbp</code>) value <code>%rbp</code> إلى 0xd20. ويتقدم الـ register <code>%rip</code> إلى address الـ instruction التالية المراد تنفيذها، أي 0x52a.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c7-x86-64-4-ex1_4.webp" alt="الحالة 4 لمكدّس الـ execution"></p>
-<p>بعد ذلك، تُنفَّذ الـ instruction <code>mov %edi, -0x4(%rbp)</code>. وهذه أعقد قليلًا من instruction <code>mov</code> السابقة. لنحلّلها قطعة قطعة. أولًا، تذكّر أن الـ operand الأول لأي function يُخزَّن في الـ register <code>%rdi</code>. وبما أن <code>a</code> من type <code>int</code>، يخزّن المترجم الـ operand الأول في register المكوّن <code>%edi</code>. بعد ذلك، يُترجم الـ operand <code>-0x4(%rbp)</code> إلى M[<code>%rbp</code> - 0x4]. وبما أن <code>%rbp</code> يحتوي على الـ value 0xd20، فإن طرح 4 منه يعطي 0xd1c. ولذلك، تنسخ الـ instruction <code>mov</code> value الـ register <code>%edi</code> (أو 0x28) إلى الموقع 0xd1c على المكدّس. ويتقدم مؤشّر الـ instructions إلى الـ address 0x52d، وهو الـ address التالي المراد تنفيذه.</p>
+<p>بعد ذلك، تُنفَّذ الـ instruction <code>mov %edi, -0x4(%rbp)</code>. وهذه أعقد قليلًا من instruction <code>mov</code> السابقة. لنحلّلها قطعة قطعة. أولًا، تذكّر أن الـ operand الأول لأي function يُخزَّن في الـ register <code>%rdi</code>. وبما أن <code>a</code> من النوع <code>int</code>، يخزّن المترجم الـ operand الأول في السجل المكوّن <code>%edi</code>. بعد ذلك، يُترجم الـ operand <code>-0x4(%rbp)</code> إلى M[<code>%rbp</code> - 0x4]. وبما أن <code>%rbp</code> يحتوي على الـ value 0xd20، فإن طرح 4 منه يعطي 0xd1c. ولذلك، تنسخ الـ instruction <code>mov</code> قيمة الـ register <code>%edi</code> (أو 0x28) إلى الموقع 0xd1c على المكدّس. ويتقدم مؤشّر الـ instructions إلى الـ address 0x52d، وهو الـ address التالي المراد تنفيذه.</p>
 <p>لاحظ أن تخزين الـ value 0x28 لا يؤثر على مؤشّر المكدّس (<code>%rsp</code>). ولذلك، وفيما يخص الـ program، فإن &quot;قمة&quot; هذا المكدّس لا تزال عند الـ address 0xd20.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c7-x86-64-5-ex1_5.webp" alt="الحالة 5 لمكدّس الـ execution"></p>
 <p>تنسخ الـ instruction <code>mov</code> التالية (<code>mov -0x4(%rbp), %eax</code>) الـ value الموجودة في موقع المكدّس 0xd1c (أي M[<code>%rbp</code> - 0x4] أو 0x28) وتخزّنها في الـ register <code>%eax</code>. ويتقدم الـ register <code>%rip</code> إلى الـ instruction التالية المراد تنفيذها، أي 0x530.</p>
@@ -540,7 +540,7 @@ mov %rbp, (%rsp)
 <pre><code>mov (%rsp), %rbp
 add $8, %rsp
 </code></pre>
-<p>تذكّر أن قمة المكدّس عند 0xd20، لأن هذه هي الـ value المخزّنة في <code>%rsp</code>. ولذلك، بمجرد execution هذه الـ instruction، تُنسخ الـ value <code>(%rsp)</code> (أي M[0xd20]) إلى الـ register <code>%rbp</code>. وهكذا، يحتوي <code>%rbp</code> الآن على الـ value 0xd40. و<em>يزداد</em> مؤشّر المكدّس بمقدار 8، لأن المكدّس ينمو نحو الـ addresses الأدنى (وبالتالي <em>يتقلص</em> نحو العناوين الأعلى). والـ value الجديدة لـ<code>%rsp</code> هي 0xd28، ويشير <code>%rip</code> الآن إلى address الـ instruction الأخيرة المراد تنفيذها (أي 0x534).</p>
+<p>تذكّر أن قمة المكدّس عند 0xd20، لأن هذه هي الـ value المخزّنة في <code>%rsp</code>. ولذلك، بمجرد execution هذه الـ instruction، تُنسخ الـ value <code>(%rsp)</code> (أي M[0xd20]) إلى الـ register <code>%rbp</code>. وهكذا، يحتوي <code>%rbp</code> الآن على الـ value 0xd40. و<em>يزداد</em> مؤشّر المكدّس بمقدار 8، لأن المكدّس ينمو نحو الـ addresses الأدنى (وبالتالي <em>يتقلص</em> نحو العناوين الأعلى). والـ value الجديدة لـ<code>%rsp</code> هي 0xd28، ويشير <code>%rip</code> الآن إلى عنوان الـ instruction الأخيرة المراد تنفيذها (أي 0x534).</p>
 <p>الـ instruction الأخيرة المنفَّذة هي <code>retq</code>. وسنتحدث أكثر عن ما يحدث مع <code>retq</code> في أقسام قادمة عندما نناقش استدعاءات الـ functions، لكن يكفي في الوقت الحالي معرفة أنها تهيّئ مكدّس الاستدعاء للعودة من function. وحسب الاصطلاح، يحتوي الـ register <code>%rax</code> دائمًا على value الإرجاع (إن وُجدت). وفي هذه الحالة، بما أن <code>adder2</code> من type <code>int</code>، تُخزَّن value الإرجاع في register المكوّن <code>%eax</code>، وتعيد الـ function الـ value 0x2A، أي 42.</p>
 <p>قبل أن نتابع، لاحظ أن الـ values النهائية في السجلين <code>%rsp</code> و<code>%rbp</code> هي 0xd28 و0xd40 على الترتيب، وهي <em>الـ values نفسها التي كانت عليها عند بدء execution الـ function</em>! وهذا سلوك طبيعي ومتوقع مع مكدّس الاستدعاء. فالغرض من مكدّس الاستدعاء هو تخزين الـ variables والـ data المؤقتة لكل function أثناء تنفيذها في سياق الـ program. وبمجرد أن تُكمل الـ function تنفيذها، يعود المكدّس إلى الحالة التي كان عليها قبل استدعاء الـ function. ونتيجة لذلك، من الشائع رؤية التعليمتين التاليتين في بداية الـ function:</p>
 <pre><code>push %rbp
@@ -660,9 +660,9 @@ retq
 </tbody>
 </table>
 <p>تذكّر أن <code>not</code> على مستوى الـ bits تختلف عن السالب (<code>neg</code>). فالـ instruction <code>not</code> تقلب الـ bits لكنها لا تضيف 1. واحذر من الخلط بين هاتين التعلميتين.</p>
-<p><strong>تحذير — استخدم عمليات الـ bits فقط عند الحاجة في code C الخاصة بك!</strong></p>
+<p><strong>تحذير — استخدم عمليات الـ bits فقط عند الحاجة في شيفرة C الخاصة بك!</strong></p>
 <blockquote>
-<p>بعد قراءة هذا القسم، قد يغريك استبدال العمليات الحسابية الشائعة في code C الخاصة بك بـ offsets الـ bits وعمليات أخرى. وهذا <em>غير</em> مُوصى به. فمعظم المترجمات الحديثة ذكية بما يكفي لاستبدال العمليات الحسابية البسيطة بعمليات الـ bits عندما يكون ذلك منطقيًا، ما يجعل قيام المبرمج بذلك غير ضروري. وكقاعدة عامة، ينبغي للمبرمجين إعطاء الأولوية لقابلية قراءة الـ code كلما أمكن وتجنّب التحسين المبكر.</p>
+<p>بعد قراءة هذا القسم، قد يغريك استبدال العمليات الحسابية الشائعة في شيفرة C الخاصة بك بـ offsets الـ bits وعمليات أخرى. وهذا <em>غير</em> مُوصى به. فمعظم المترجمات الحديثة ذكية بما يكفي لاستبدال العمليات الحسابية البسيطة بعمليات الـ bits عندما يكون ذلك منطقيًا، ما يجعل قيام المبرمج بذلك غير ضروري. وكقاعدة عامة، ينبغي للمبرمجين إعطاء الأولوية لقابلية قراءة الشيفرة كلما أمكن وتجنّب التحسين المبكر.</p>
 </blockquote>
 <h3 id="733-the-load-effective-address-instruction-733-تعليمة-تحميل-العنوان-الفعال" dir="ltr">7.3.3. The Load Effective Address Instruction <bdi dir="rtl">(7.3.3. تعليمة تحميل العنوان الفعّال) <span class="content-anchor" id="_the_load_effective_address_instruction"></span></bdi></h3>
 <p><em>ما شأن lea (ما شأنها) بذلك؟</em></p>
@@ -739,7 +739,7 @@ retq
 <p>في هذا المثال، تكون نتيجة AND على مستوى الـ bits لـ<code>%rax</code> مع نفسه صفرًا فقط عندما يحتوي <code>%rax</code> على الصفر. وبعبارة أخرى، هذا اختبار لـ value صفرية ويكافئ:</p>
 <pre><code>cmp $0, %rax
 </code></pre>
-<p>وخلافًا للـ instructions الحسابية التي غطيناها حتى الآن، لا تعدّل <code>cmp</code> و<code>test</code> register الهدف. وبدلًا من ذلك، تعدّل كلتا التعلميتين سلسلة من الـ values أحادية الـ bit تُعرف بـ<strong>condition code flags (رايات رمز الحالة)</strong>. فمثلًا، ستعدّل <code>cmp</code> رايات رمز الحالة بناءً على ما إذا كانت value R2 - R1 موجبة (أكبر) أو سالبة (أصغر) أو صفرية (متساوية). وتذكّر أن values <a href="https://diveintosystems.org/book/C5-Arch/cpu.html#_the_alu">رمز الحالة</a> ترمّز معلومات عن عملية في وحدة الحساب والمنطق. ورايات رمز الحالة جزء من الـ register <code>FLAGS</code> في أنظمة x86.</p>
+<p>وخلافًا للـ instructions الحسابية التي غطيناها حتى الآن، لا تعدّل <code>cmp</code> و<code>test</code> register الهدف. وبدلًا من ذلك، تعدّل كلتا التعليمتين سلسلة من القيم أحادية الـ bit تُعرف بـ<strong>condition code flags (رايات رمز الحالة)</strong>. فمثلًا، ستعدّل <code>cmp</code> رايات رمز الحالة بناءً على ما إذا كانت قيمة R2 - R1 موجبة (أكبر) أو سالبة (أصغر) أو صفرية (متساوية). وتذكّر أن values <a href="https://diveintosystems.org/book/C5-Arch/cpu.html#_the_alu">رمز الحالة</a> ترمّز معلومات عن عملية في وحدة الحساب والمنطق. ورايات رمز الحالة جزء من الـ register <code>FLAGS</code> في أنظمة x86.</p>
 <table id="ConditionFlags">
 <thead>
 <tr>
@@ -2394,7 +2394,7 @@ $ <span class="hljs-built_in">echo</span> $?
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2402,8 +2402,8 @@ $ <span class="hljs-built_in">echo</span> $?
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

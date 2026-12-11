@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -106,11 +106,11 @@ i686
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 }
 </code></pre>
-<p>لترجمة هذه الـ code، استخدم الأمر التالي:</p>
+<p>لترجمة هذه الشيفرة، استخدم الأمر التالي:</p>
 <pre><code class="language-bash">$ gcc -m32 -o modified modified.c
 </code></pre>
 <p>تُخبر الراية <code>-m32</code> المترجم GCC بترجمة الـ code إلى ملف تنفيذي ذي 32 bit. وقد يؤدي نسيان تضمين هذه الراية إلى code تجميع مختلفة جذريًا عن الأمثلة المعروضة في هذا الفصل؛ إذ يترجم GCC افتراضيًا إلى تجميع x86-64، أي الصورة ذات 64 bit من x86. غير أن جميع المعماريات ذات 64 bit تقريبًا تملك نمط تشغيل ذا 32 bit للتوافق مع الإصدارات السابقة. يغطي هذا الفصل IA32؛ وتغطي فصول أخرى x86-64 وARM. ورغم قِدَمه، لا تزال IA32 مفيدة للغاية لفهم كيفية عمل الـ programs وكيفية تحسين الـ code.</p>
-<p>بعد ذلك، لنعرض code التجميع المقابلة لهذه الـ code بكتابة الأمر التالي:</p>
+<p>بعد ذلك، لنعرض شيفرة التجميع المقابلة لهذه الشيفرة بكتابة الأمر التالي:</p>
 <pre><code class="language-bash">$ objdump -d modified &gt; output
 $ less output
 </code></pre>
@@ -125,9 +125,9 @@ $ less output
  8048415:       c3                      ret
 </code></pre>
 <p>لا تقلق إن لم تفهم ما يجري بعد. سنغطي لغة التجميع بمزيد من التفصيل في أقسام لاحقة. في الوقت الحالي، سنفحص بنية كل instruction من هذه الـ instructions.</p>
-<p>يحتوي كل سطر في المثال السابق على address <strong>instruction (التعليمة)</strong> في memory <strong>program (البرنامج)</strong>، والـ bytes المقابلة للـ instruction، والتمثيل النصي للـ instruction نفسها. فمثلًا، <code>55</code> هو تمثيل code الآلة للـ instruction <code>push %ebp</code>، وتقع الـ instruction عند <strong>address (العنوان)</strong> <code>0x804840b</code> في memory الـ program.</p>
-<p>من المهم ملاحظة أن سطرًا واحدًا من code C يُترجم غالبًا إلى instructions متعددة في لغة التجميع. فالعملية <code>a + 2</code> يمثّلها التعليمتان <code>mov 0x8(%ebp), %eax</code> و<code>add $0x2, %eax</code>.</p>
-<p><strong>تحذير — قد تبدو code التجميع لديك مختلفة!</strong></p>
+<p>يحتوي كل سطر في المثال السابق على <strong>instruction (التعليمة)</strong> في <strong>program (البرنامج)</strong>، وعلى الـ bytes المقابلة لها، وعلى تمثيلها النصي. فمثلًا، <code>55</code> هو تمثيل شيفرة الآلة للـ instruction <code>push %ebp</code>، وتقع الـ instruction عند العنوان <code>0x804840b</code> في ذاكرة البرنامج.</p>
+<p>من المهم ملاحظة أن سطرًا واحدًا من شيفرة C يُترجم غالبًا إلى تعليمات متعددة في لغة التجميع. فالعملية <code>a + 2</code> يمثّلها التعليمتان <code>mov 0x8(%ebp), %eax</code> و<code>add $0x2, %eax</code>.</p>
+<p><strong>تحذير — قد تبدو شيفرة التجميع لديك مختلفة!</strong></p>
 <blockquote>
 <p>إذا كنت تترجم شيفرتك معنا، فقد تلاحظ أن بعض أمثلة التجميع لديك تبدو مختلفة عما هو معروض في هذا الكتاب. فالـ instructions الدقيقة التي ينتجها أي مترجم تعتمد على إصدار ذلك المترجم ونظام التشغيل الأساسي. وقد أُنشئت معظم أمثلة التجميع في هذا الكتاب على أنظمة تعمل بـ Ubuntu أو Red Hat Enterprise Linux <span class="latin-unit" dir="ltr">(RHEL)</span>.</p>
 <p>في الأمثلة التالية، لا نستخدم أي رايات تحسين. فمثلًا، نترجم أي ملف مثال (<code>example.c</code>) باستخدام الأمر <code>gcc -m32 -o example example.c</code>. وبالتالي، توجد في الأمثلة التالية instructions كثيرة تبدو زائدة عن الحاجة. وتذكّر أن المترجم ليس &quot;ذكيًا&quot; — فهو يتبع ببساطة سلسلة من القواعد لترجمة الـ code المقروءة بشريًا إلى لغة الآلة. وأثناء عملية الترجمة هذه، ليس غريبًا أن تحدث بعض الزيادة. وتزيل المترجمات المحسِّنة كثيرًا من هذه الزوائد أثناء التحسين، وهو موضوع يُغطّى في <a href="https://diveintosystems.org/book/C12-CodeOpt/index.html#_code_optimization">فصل لاحق</a>.</p>
@@ -426,7 +426,7 @@ add $4, %esp
     <span class="hljs-keyword">return</span> a + <span class="hljs-number">2</span>;
 }
 </code></pre>
-<p>و code التجميع المقابلة لها:</p>
+<p>و شيفرة التجميع المقابلة لها:</p>
 <pre><code>0804840b &lt;adder2&gt;:
  804840b:       55                      push   %ebp
  804840c:       89 e5                   mov    %esp,%ebp
@@ -435,10 +435,10 @@ add $4, %esp
  8048414:       5d                      pop    %ebp
  8048415:       c3                      ret
 </code></pre>
-<p>تتكوّن code التجميع من instruction <code>push</code>، تليها تعلميتا <code>mov</code>، و instruction <code>add</code>، و instruction <code>pop</code>، وأخيرًا instruction <code>ret</code>. ولفهم كيفية execution وحدة المعالجة المركزية لهذه المجموعة من الـ instructions، علينا العودة إلى بنية <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a>. وتذكّر أنه في كل مرة ينفّذ فيها program ما، يخصّص نظام التشغيل فضاء عنونة الـ program الجديد (المعروف أيضًا بـ<strong>الذاكرة الظاهرية</strong>). وسنغطي <a href="https://diveintosystems.org/book/C13-OS/vm.html#_virtual_memory">الـ memory الظاهرية</a> والمفهوم المرتبط بها، أي <a href="https://diveintosystems.org/book/C13-OS/processes.html#_processes">العمليات</a>، بمزيد من التفصيل في الفصل 13؛ ويكفي في الوقت الحالي أن نتصور العملية كتجريد لـ program قيد الـ execution، والـ memory الظاهرية كالـ memory المخصّصة لعملية واحدة. ولكل عملية منطقة memory خاصة بها تُسمى <strong>مكدّس الاستدعاء</strong>. وضع في اعتبارك أن مكدّس الاستدعاء يقع في memory العملية/الظاهرية، بخلاف الـ registers (التي تقع على وحدة المعالجة المركزية).</p>
+<p>تتكوّن شيفرة التجميع من instruction <code>push</code>، تليها تعلميتا <code>mov</code>، و instruction <code>add</code>، و instruction <code>pop</code>، وأخيرًا instruction <code>ret</code>. ولفهم كيفية execution وحدة المعالجة المركزية لهذه المجموعة من الـ instructions، علينا العودة إلى بنية <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a>. وتذكّر أنه في كل مرة ينفّذ فيها program ما، يخصّص نظام التشغيل فضاء عنونة الـ program الجديد (المعروف أيضًا بـ<strong>الذاكرة الظاهرية</strong>). وسنغطي <a href="https://diveintosystems.org/book/C13-OS/vm.html#_virtual_memory">الـ memory الظاهرية</a> والمفهوم المرتبط بها، أي <a href="https://diveintosystems.org/book/C13-OS/processes.html#_processes">العمليات</a>، بمزيد من التفصيل في الفصل 13؛ ويكفي في الوقت الحالي أن نتصور العملية كتجريد لـ program قيد الـ execution، والـ memory الظاهرية كالـ memory المخصّصة لعملية واحدة. ولكل عملية منطقة memory خاصة بها تُسمى <strong>مكدّس الاستدعاء</strong>. وضع في اعتبارك أن مكدّس الاستدعاء يقع في memory العملية/الظاهرية، بخلاف الـ registers (التي تقع على وحدة المعالجة المركزية).</p>
 <p>يوضّح <a href="#InitialStep32">الشكل 2</a> حالة نموذجية لمكدّس الاستدعاء والـ registers قبل execution الـ function <code>adder2</code>.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c8-ia32-1-ex1_1.webp" alt="الحالة 1 لمكدّس الـ execution" id="InitialStep32"> الشكل 2. مكدّس الـ execution قبل الـ execution</p>
-<p>لاحظ أن المكدّس ينمو نحو الـ addresses <em>الأدنى</em>. ويحتوي السجلان <code>%eax</code> و<code>%edx</code> حاليًا على values غير ذات معنى. وقد اختُصرت الـ addresses المرتبطة بالـ instructions في مقطع الـ code من memory الـ program <span class="latin-unit" dir="ltr">(0x804840b-0x8048415)</span> إلى <span class="latin-unit" dir="ltr">(0x40b-0x415)</span> لتحسين قابلية قراءة الشكل. وبالمثل، اختُصرت الـ addresses المرتبطة بمقطع مكدّس الاستدعاء من memory الـ program إلى 0x108-0x110 من 0xffffd108-0xffffd110. وفي الحقيقة، تقع addresses مكدّس الاستدعاء عند addresses أعلى في memory الـ program من addresses مقطع الـ code.</p>
+<p>لاحظ أن المكدّس ينمو نحو الـ addresses <em>الأدنى</em>. ويحتوي السجلان <code>%eax</code> و<code>%edx</code> حاليًا على قيم غير ذات معنى. وقد اختُصرت الـ addresses المرتبطة بالـ instructions في مقطع الـ code من memory الـ program <span class="latin-unit" dir="ltr">(0x804840b-0x8048415)</span> إلى <span class="latin-unit" dir="ltr">(0x40b-0x415)</span> لتحسين قابلية قراءة الشكل. وبالمثل، اختُصرت الـ addresses المرتبطة بمقطع مكدّس الاستدعاء من memory الـ program إلى 0x108-0x110 من 0xffffd108-0xffffd110. وفي الحقيقة، تقع addresses مكدّس الاستدعاء عند addresses أعلى في memory الـ program من addresses مقطع الـ code.</p>
 <p>انتبه جيدًا إلى الـ values الأولية (المختلقة) للسجلين <code>%esp</code> و<code>%ebp</code>: فهما <code>0x10c</code> و<code>0x12a</code> على الترتيب. ويحتوي مكدّس الاستدعاء حاليًا على الـ value <code>0x28</code> (أو <code>40</code>) عند address المكدّس <code>0x110</code> (وسيُغطّى سبب وجودها وكيفية وصولها في مناقشتنا لـ<a href="https://diveintosystems.org/book/C8-IA32/functions.html#_functions_in_assembly">الـ functions</a>). ويشير السهم في أعلى اليسار في الأشكال التالية بصريًا إلى الـ instruction قيد الـ execution. ويعرض الـ register <code>%eip</code> (أو مؤشّر التعليمات) الـ instruction التالية المراد تنفيذها. في البداية، يحتوي <code>%eip</code> على الـ address <code>0x40b</code> الذي يقابل الـ instruction الأولى في الـ function <code>adder2</code>.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c8-ia32-2-ex1_2.webp" alt="الحالة 2 لمكدّس الـ execution"></p>
 <p>تضع الـ instruction الأولى (<code>push %ebp</code>) نسخة من الـ value الموجودة في <code>%ebp</code> (أو 0x12a) على قمة المكدّس. وبعد تنفيذها، يتقدم الـ register <code>%eip</code> إلى address الـ instruction التالية المراد تنفيذها (أو 0x40c). وتُنقص instruction <code>push</code> مؤشّر المكدّس بمقدار 4 (&quot;فتنمي&quot; المكدّس بمقدار 4 بايتات)، ما ينتج value جديدة لـ<code>%esp</code> هي <code>0x108</code>. وتذكّر أن الـ instruction <code>push %ebp</code> تكافئ:</p>
@@ -457,7 +457,7 @@ mov %ebp, (%esp)
 <pre><code>mov (%esp), %ebp
 add $4, %esp
 </code></pre>
-<p>بعد execution هذه الـ instruction، تُنسخ الـ value الموجودة في قمة المكدّس <code>(%esp)</code> أو <span class="latin-unit" dir="ltr">(M[0x108])</span> إلى الـ register <code>%ebp</code>. وهكذا، يحتوي <code>%ebp</code> الآن على الـ value 0x12a. و<em>يزداد</em> مؤشّر المكدّس بمقدار 4، لأن المكدّس ينمو نحو الـ addresses الأدنى (وبالتالي <em>يتقلص</em> نحو العناوين الأعلى). والـ value الجديدة لـ<code>%esp</code> هي 0x10c، ويشير <code>%eip</code> الآن إلى address الـ instruction الأخيرة المراد تنفيذها في مقطع الـ code هذا <span class="latin-unit" dir="ltr">(0x415)</span>.</p>
+<p>بعد execution هذه الـ instruction، تُنسخ الـ value الموجودة في قمة المكدّس <code>(%esp)</code> أو <span class="latin-unit" dir="ltr">(M[0x108])</span> إلى الـ register <code>%ebp</code>. وهكذا، يحتوي <code>%ebp</code> الآن على الـ value 0x12a. و<em>يزداد</em> مؤشّر المكدّس بمقدار 4، لأن المكدّس ينمو نحو الـ addresses الأدنى (وبالتالي <em>يتقلص</em> نحو العناوين الأعلى). والـ value الجديدة لـ<code>%esp</code> هي 0x10c، ويشير <code>%eip</code> الآن إلى عنوان الـ instruction الأخيرة المراد تنفيذها في مقطع الـ code هذا <span class="latin-unit" dir="ltr">(0x415)</span>.</p>
 <p>الـ instruction الأخيرة المنفَّذة هي <code>ret</code>. وسنتحدث أكثر عن ما يحدث مع <code>ret</code> في أقسام قادمة عندما نناقش استدعاءات الـ functions، لكن يكفي في الوقت الحالي معرفة أنها تهيّئ مكدّس الاستدعاء للعودة من function. وحسب الاصطلاح، يحتوي الـ register <code>%eax</code> دائمًا على value الإرجاع (إن وُجدت). وفي هذه الحالة، تعيد الـ function الـ value 0x2A، التي تقابل الـ value العشرية 42.</p>
 <p>قبل أن نتابع، لاحظ أن الـ values النهائية في السجلين <code>%esp</code> و<code>%ebp</code> هي 0x10c و0x12a على الترتيب، وهي <em>الـ values نفسها التي كانت عليها عند بدء execution الـ function</em>! وهذا سلوك طبيعي ومتوقع مع مكدّس الاستدعاء. فالغرض من مكدّس الاستدعاء هو تخزين الـ variables والـ data المؤقتة لكل function أثناء تنفيذها في سياق الـ program. وبمجرد أن تُكمل الـ function تنفيذها، يعود المكدّس إلى الحالة التي كان عليها قبل استدعاء الـ function. ونتيجة لذلك، سترى عادةً التعليمتين التاليتين في بداية الـ function:</p>
 <pre><code>push %ebp
@@ -577,9 +577,9 @@ ret
 </tbody>
 </table>
 <p>تذكّر أن <code>not</code> على مستوى الـ bits تختلف عن السالب (<code>neg</code>). فالـ instruction <code>not</code> تقلب الـ bits، لكنها لا تضيف 1. واحذر من الخلط بين هاتين التعلميتين.</p>
-<p><strong>تحذير — استخدم عمليات الـ bits فقط عند الحاجة في code C الخاصة بك!</strong></p>
+<p><strong>تحذير — استخدم عمليات الـ bits فقط عند الحاجة في شيفرة C الخاصة بك!</strong></p>
 <blockquote>
-<p>بعد قراءة هذا القسم، قد يغريك استبدال العمليات الحسابية الشائعة في code C الخاصة بك بـ offsets الـ bits وعمليات أخرى. وهذا <em>غير</em> مُوصى به. فمعظم المترجمات الحديثة ذكية بما يكفي لاستبدال العمليات الحسابية البسيطة بعمليات الـ bits عندما يكون ذلك منطقيًا، ما يجعل قيام المبرمج بذلك غير ضروري. وكقاعدة عامة، ينبغي للمبرمجين إعطاء الأولوية لقابلية قراءة الـ code كلما أمكن وتجنّب التحسين المبكر.</p>
+<p>بعد قراءة هذا القسم، قد يغريك استبدال العمليات الحسابية الشائعة في شيفرة C الخاصة بك بـ offsets الـ bits وعمليات أخرى. وهذا <em>غير</em> مُوصى به. فمعظم المترجمات الحديثة ذكية بما يكفي لاستبدال العمليات الحسابية البسيطة بعمليات الـ bits عندما يكون ذلك منطقيًا، ما يجعل قيام المبرمج بذلك غير ضروري. وكقاعدة عامة، ينبغي للمبرمجين إعطاء الأولوية لقابلية قراءة الشيفرة كلما أمكن وتجنّب التحسين المبكر.</p>
 </blockquote>
 <h3 id="833-the-load-effective-address-instruction-833-تعليمة-تحميل-العنوان-الفعال" dir="ltr">8.3.3. The Load Effective Address Instruction <bdi dir="rtl">(8.3.3. تعليمة تحميل العنوان الفعّال) <span class="content-anchor" id="_the_load_effective_address_instruction"></span></bdi></h3>
 <p><em>ما شأن lea (ما شأنها) بذلك؟</em></p>
@@ -692,7 +692,7 @@ ret
 </ul>
 <p>تُستخدم رايتا <code>SF</code> و<code>OF</code> لعمليات المقارنة على الأعداد الصحيحة الموقّعة، بينما تُستخدم راية <code>CF</code> للمقارنات على الأعداد الصحيحة غير الموقّعة. ومع أن مناقشة معمّقة لرايات رمز الحالة تتجاوز نطاق هذا الكتاب، فإن ضبط <code>cmp</code> و<code>test</code> لهذه الرايات يمكّن المجموعة التالية من الـ instructions التي نغطيها (تعليمات <em>القفز</em>) من العمل بشكل صحيح.</p>
 <h3 id="the-jump-instructions-تعليمات-القفز" dir="ltr">The Jump Instructions <bdi dir="rtl">(تعليمات القفز)</bdi></h3>
-<p>تتيح instruction القفز لـ execution الـ program أن &quot;يقفز&quot; إلى موضع جديد في الـ code. وفي programs التجميع التي تتبعناها حتى الآن، يشير <code>%eip</code> دائمًا إلى الـ instruction التالية في memory الـ program. وتتيح instructions القفز ضبط <code>%eip</code> إما على instruction جديدة لم تُنفَّذ بعد (كما في حالة عبارة <code>if</code>) وإما على instruction نُفِّذت سابقًا (كما في حالة الحلقة).</p>
+<p>تتيح instruction القفز أن &quot;يقفز&quot; تنفيذ البرنامج إلى موضع جديد في الـ code. وفي programs التجميع التي تتبعناها حتى الآن، يشير <code>%eip</code> دائمًا إلى الـ instruction التالية في memory الـ program. وتتيح instructions القفز ضبط <code>%eip</code> إما على instruction جديدة لم تُنفَّذ بعد (كما في حالة عبارة <code>if</code>) وإما على instruction نُفِّذت سابقًا (كما في حالة الحلقة).</p>
 <h4 dir="ltr">Direct jump instructions <bdi dir="rtl">(تعليمات القفز المباشر)</bdi></h4>
 <table id="DirectJmp32">
 <thead>
@@ -814,7 +814,7 @@ ret
 <p>وبنطقها، نرى أن <code>jg</code> تقابل <em>jump greater</em> (اقفز إذا كانت أكبر)، وأن مرادفها الموقّع <code>jnl</code> يعني <em>jump not less</em> (اقفز إذا لم تكن أصغر). وبالمثل، تعني النسخة غير الموقّعة <code>ja</code> <em>jump above</em> (اقفز إذا كانت أعلى)، بينما يعني مرادفها <code>jnbe</code> <em>jump not below or equal</em> (اقفز إذا لم تكن أدنى أو مساوية).</p>
 <p>وإذا نطقت الـ instructions، فهذا يساعد على تفسير سبب مقابلة مرادفات معينة لـ instructions بعينها. والأمر الآخر الذي يجب تذكّره هو أن المصطلحين <em>greater</em> و<em>less</em> يوجّهان وحدة المعالجة المركزية إلى تفسير المقارنة العددية كـ value موقّعة، بينما يشير <em>above</em> و<em>below</em> إلى أن المقارنة العددية غير موقّعة.</p>
 <h3 id="the-goto-statement-عبارة-goto" dir="ltr">The <code>goto</code> Statement <bdi dir="rtl">(عبارة <code>goto</code>)</bdi></h3>
-<p>في الأقسام الفرعية التالية، ننظر إلى التعبيرات الشرطية والـ loops في لغة التجميع ونعيد هندستها عكسيًا إلى C. وعند ترجمة code التجميع الخاصة بالتعبيرات الشرطية والـ loops إلى C، من المفيد فهم صيغ <code>goto</code> المقابلة في لغة C. وعبارة <code>goto</code> عنصر أولي في C يجبر execution الـ program على الانتقال إلى سطر آخر في الـ code. والـ instruction المرتبطة بعبارة <code>goto</code> هي <code>jmp</code>.</p>
+<p>في الأقسام الفرعية التالية، ننظر إلى التعبيرات الشرطية والـ loops في لغة التجميع ونعيد هندستها عكسيًا إلى C. وعند ترجمة شيفرة التجميع الخاصة بالتعبيرات الشرطية والـ loops إلى C، من المفيد فهم صيغ <code>goto</code> المقابلة في لغة C. وعبارة <code>goto</code> عنصر أولي في C يجبر execution الـ program على الانتقال إلى سطر آخر في الـ code. والـ instruction المرتبطة بعبارة <code>goto</code> هي <code>jmp</code>.</p>
 <p>تتكوّن عبارة <code>goto</code> من الكلمة المفتاحية <code>goto</code> متبوعة بـ<strong>وسم goto</strong>، وهو type من وسوم الـ program يشير إلى المكان الذي ينبغي أن يستمر منه الـ execution. لذا، تعني <code>goto done</code> أنه ينبغي أن يقفز execution الـ program إلى السطر المعلَّم بالوسم <code>done</code>. ومن الأمثلة الأخرى على وسوم الـ program في C <a href="https://diveintosystems.org/book/C2-C_depth/advanced_switch.html#_c_switch_stmt_">وسوم عبارة switch</a> التي غطيناها سابقًا في الفصل 2.</p>
 <span class="content-anchor" id="Tab6"></span><p id="tab-6"><strong>الجدول 6. مقارنة بين function C وصيغة goto المرتبطة بها.</strong></p>
 <p><span class="content-anchor" id="CGoTo32"></span></p>
@@ -876,7 +876,7 @@ done:
     <span class="hljs-keyword">return</span> smallest;
 }
 </code></pre>
-<p>وتبدو code التجميع المقابلة المستخرجة من GDB شبيهة بما يلي:</p>
+<p>وتبدو شيفرة التجميع المقابلة المستخرجة من GDB شبيهة بما يلي:</p>
 <pre><code class="language-javascript">(gdb) disas getSmallest
 <span class="hljs-title class_">Dump</span> <span class="hljs-keyword">of</span> assembler code <span class="hljs-keyword">for</span> <span class="hljs-keyword">function</span> <span class="hljs-attr">getSmallest</span>:
   <span class="hljs-number">0x8048411</span> &lt;+<span class="hljs-number">6</span>&gt;:   mov    <span class="hljs-number">0x8</span>(%ebp),%eax
@@ -887,8 +887,8 @@ done:
   <span class="hljs-number">0x8048421</span> &lt;+<span class="hljs-number">22</span>&gt;:  mov    <span class="hljs-number">0x8</span>(%ebp),%eax
   <span class="hljs-number">0x8048427</span> &lt;+<span class="hljs-number">28</span>&gt;:  ret
 </code></pre>
-<p>هذه رؤية مختلفة لـ code التجميع عن التي رأيناها سابقًا. فهنا يمكننا رؤية <em>الـ address</em> المرتبط بكل instruction، لكن ليس <em>الـ bytes</em>. لاحظ أن مقطع التجميع هذا حُرِّر تحريرًا طفيفًا من أجل التبسيط. وقد أُزيلت الـ instructions التي تكون عادةً جزءًا من إنشاء/إنهاء الـ function (أي <code>push %ebp</code> و<code>mov %esp, %ebp</code>) والمخصّصة لحجز مساحة على المكدّس. وحسب الاصطلاح، يضع GCC الـ operand الأول والثاني للـ function في الموقعين <code>%ebp+8</code> و<code>%ebp+0xc</code> (أو <code>%ebp+12</code>) على الترتيب. ولأجل الوضوح، نشير إلى هذين المعاملين بـ<code>x</code> و<code>y</code> على الترتيب.</p>
-<p>لنتتبع الأسطر القليلة الأولى من مقطع code التجميع السابق. لاحظ أننا لن نرسم المكدّس صراحةً في هذا المثال. نترك ذلك تمرينًا للقارئ، ونشجّعك على تدريب مهاراتك في تتبع المكدّس برسمه بنفسك.</p>
+<p>هذه رؤية مختلفة لشيفرة التجميع عن التي رأيناها سابقًا. فهنا يمكننا رؤية <em>العنوان</em> المرتبط بكل instruction، لكن ليس <em>الـ bytes</em>. لاحظ أن مقطع التجميع هذا حُرِّر تحريرًا طفيفًا من أجل التبسيط. وقد أُزيلت الـ instructions التي تكون عادةً جزءًا من إنشاء/إنهاء الـ function (أي <code>push %ebp</code> و<code>mov %esp, %ebp</code>) والمخصّصة لحجز مساحة على المكدّس. وحسب الاصطلاح، يضع GCC الـ operand الأول والثاني للـ function في الموقعين <code>%ebp+8</code> و<code>%ebp+0xc</code> (أو <code>%ebp+12</code>) على الترتيب. ولأجل الوضوح، نشير إلى هذين المعاملين بـ<code>x</code> و<code>y</code> على الترتيب.</p>
+<p>لنتتبع الأسطر القليلة الأولى من مقطع شيفرة التجميع السابق. لاحظ أننا لن نرسم المكدّس صراحةً في هذا المثال. نترك ذلك تمرينًا للقارئ، ونشجّعك على تدريب مهاراتك في تتبع المكدّس برسمه بنفسك.</p>
 <ul>
 <li>تنسخ الـ instruction <code>mov</code> الـ value الموجودة في الـ address <code>%ebp+8</code> (المعامل الأول، <code>x</code>) وتضعها في الـ register <code>%eax</code>. ويُضبط مؤشّر الـ instructions (<code>%eip</code>) على address الـ instruction التالية، أي 0x08048414.</li>
 <li>تقارن الـ instruction <code>cmp</code> الـ value الموجودة في الموقع <code>%ebp+12</code> (المعامل الثاني، <code>y</code>) بـ<code>x</code> وتضبط registers رايات رمز الحالة المناسبة. ويتقدم الـ register <code>%eip</code> إلى address الـ instruction التالية، أي 0x08048417.</li>
@@ -905,7 +905,7 @@ done:
 <li>الـ instruction <code>mov 0x8(%ebp),%eax</code> عند الـ address 0x8048421، التي تنسخ <code>x</code> إلى الـ register <code>%eax</code>. ويتقدم الـ register <code>%eip</code> إلى 0x8048427.</li>
 <li>الـ instruction الأخيرة التي تُنفَّذ هي <code>ret</code>، التي تدل على نهاية الـ function. وفي هذه الحالة، يحتوي <code>%eax</code> على <code>x</code>، وتعيد <code>getSmallest</code> الـ value <code>x</code>.</li>
 </ul>
-<p>يمكننا عندئذٍ شرح code التجميع السابقة بالتعليقات كما يلي:</p>
+<p>يمكننا عندئذٍ شرح شيفرة التجميع السابقة بالتعليقات كما يلي:</p>
 <pre><code class="language-javascript"><span class="hljs-number">0x8048411</span> &lt;+<span class="hljs-number">6</span>&gt;:  mov <span class="hljs-number">0x8</span>(%ebp),%eax             #copy x to %eax
 <span class="hljs-number">0x8048414</span> &lt;+<span class="hljs-number">9</span>&gt;:  cmp <span class="hljs-number">0xc</span>(%ebp),%eax             #compare x <span class="hljs-keyword">with</span> y
 <span class="hljs-number">0x8048417</span> &lt;+<span class="hljs-number">12</span>&gt;: jle <span class="hljs-number">0x8048421</span> &lt;getSmallest+<span class="hljs-number">22</span>&gt; #<span class="hljs-keyword">if</span> x&lt;=y goto&lt;getSmallest+<span class="hljs-number">22</span>&gt;
@@ -946,7 +946,7 @@ done:
 }
 </code></pre>
 <p>في <a href="#TranslateSmallest32">الجدول 1</a>، يقابل الـ variable <code>smallest</code> الـ register <code>%eax</code>. وإذا كان <code>x</code> أصغر من أو يساوي <code>y</code>، تنفّذ الـ code العبارة <code>smallest = x</code>، المرتبطة بوسم <code>goto</code> المسمّى <code>assign_x</code> في صيغة <code>goto</code> لهذه الـ function. وإلا، تُنفَّذ العبارة <code>smallest = y</code>. ويُستخدم وسم <code>goto</code> المسمّى <code>done</code> للإشارة إلى أنه ينبغي إرجاع الـ value الموجودة في <code>smallest</code>.</p>
-<p>لاحظ أن ترجمة code التجميع السابقة إلى C مختلفة قليلًا عن الـ function <code>getSmallest</code> الأصلية. ولا تهم هذه الفروق؛ فالتدقيق في كلتا الدالتين يكشف أن البرنامجين متكافئان منطقيًا. غير أن المترجم يحوّل أولًا أي عبارة <code>if</code> إلى صيغة <code>goto</code> مكافئة، ما ينتج النسخة المختلفة قليلًا لكن المكافئة. ويعرض <a href="#StandardGotoIf32">الجدول 2</a> صيغة عبارة <code>if</code> القياسية وصيغتها المكافئة بـ<code>goto</code>:</p>
+<p>لاحظ أن ترجمة شيفرة التجميع السابقة إلى C مختلفة قليلًا عن الـ function <code>getSmallest</code> الأصلية. ولا تهم هذه الفروق؛ فالتدقيق في كلتا الدالتين يكشف أن البرنامجين متكافئان منطقيًا. غير أن المترجم يحوّل أولًا أي عبارة <code>if</code> إلى صيغة <code>goto</code> مكافئة، ما ينتج النسخة المختلفة قليلًا لكن المكافئة. ويعرض <a href="#StandardGotoIf32">الجدول 2</a> صيغة عبارة <code>if</code> القياسية وصيغتها المكافئة بـ<code>goto</code>:</p>
 <p><strong>الجدول 2. صيغة عبارة <code>if</code> القياسية وصيغتها المكافئة بـ<code>goto</code>.</strong></p>
 <table id="StandardGotoIf32">
 <thead>
@@ -2191,7 +2191,7 @@ You are so wrong!
 $ <span class="hljs-built_in">echo</span> $?
 1
 </code></pre>
-<p>بالطبع، لا يزال بإمكان أي قارئ يملك مهارات أساسية في الهندسة العكسية الفوز بلعبة التخمين بتحليل code التجميع. وإذا لم تكن قد حاولت التغلّب على الـ program بعد بالهندسة العكسية، فنشجّعك على ذلك الآن.</p>
+<p>بالطبع، لا يزال بإمكان أي قارئ يملك مهارات أساسية في الهندسة العكسية الفوز بلعبة التخمين بتحليل شيفرة التجميع. وإذا لم تكن قد حاولت التغلّب على الـ program بعد بالهندسة العكسية، فنشجّعك على ذلك الآن.</p>
 <h3 id="references-المراجع-1" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h3>
 <ol>
 <li>Mohit Kumar. <a href="https://thehackernews.com/2017/06/skype-crash-bug.html">ثغرة حرجة في Skype تتيح للقراصنة execution code خبيثة عن بُعد</a>. 2017.</li>
@@ -2211,7 +2211,7 @@ $ <span class="hljs-built_in">echo</span> $?
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2219,8 +2219,8 @@ $ <span class="hljs-built_in">echo</span> $?
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

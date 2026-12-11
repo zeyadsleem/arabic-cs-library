@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -135,7 +135,7 @@
 <li>الموافقة عبر واجهة سطر الأوامر <span class="latin-unit" dir="ltr">(CLI)</span> تجعل <strong>الأول</strong> من الموافق عليهم مالك الأمر <span class="latin-unit" dir="ltr">(command owner)</span> إن لم يكن هناك مالك بعد. هذه هي النتيجة الصحيحة عندما يكون أول شخص أنت.</li>
 </ul>
 <blockquote>
-<p><strong>تحقق من whom توافق</strong></p>
+<p><strong>تحقق ممن توافق</strong></p>
 <p>رمز الإقران موثوق بقدر موافقتك. وافق فقط على الطلب الذي تتوقعه، مباشرة بعد أن أرسلت الرسالة بنفسك، وتأكد من أن معرّف المستخدم في الرد يطابق معرّفك. إن ظهر طلب لم تُشغّله، لا توافق عليه.</p>
 </blockquote>
 <h3 id="allowlist-قائمة-السماح" dir="ltr"><code>allowlist</code> <bdi dir="rtl">(قائمة السماح)</bdi></h3>
@@ -180,7 +180,7 @@
 <p>إضافة شخص إلى <code>allowFrom</code> يدويًا تمنحه وصول المحادثة ولا شيء أكثر. يمكنه التحدث إلى الوكيل لكن أوامر المالك فقط سترفضه. عندما يحدث ذلك، يرد الوكيل بالأمر الدقيق <code>openclaw config set commands.ownerAllowFrom</code> لتشغيله.</p>
 <p>الموافقة على طلب إقران عبر واجهة سطر الأوامر <span class="latin-unit" dir="ltr">(CLI)</span> هي الاستثناء: إن لم يكن هناك مالك بعد، تجعل ذلك الشخص الأول مالكًا. الموافقات اللاحقة تمنح وصول الرسائل المباشرة فقط.</p>
 <h2 id="a-different-dial-session-scope-معدل-آخر-نطاق-الجلسة-session-scope">A different dial: session scope (مُعدّل آخر: نطاق الجلسة <span class="latin-unit" dir="ltr">(Session Scope)</span>)</h2>
-<p>هناك إعداد آخر bearing &quot;DM&quot; في اسمه يسهل خلطه بالسياسة. <code>session.dmScope</code> لا يقرر <em>من</em> يدخل. يقرر ما إذا كان المرسلون المقبولون <strong>يشاركون محادثة</strong>.</p>
+<p>هناك إعداد آخر يحمل &quot;DM&quot; في اسمه يسهل خلطه بالسياسة. <code>session.dmScope</code> لا يقرر <em>من</em> يدخل. يقرر ما إذا كان المرسلون المقبولون <strong>يشاركون محادثة</strong>.</p>
 <table>
 <thead>
 <tr>
@@ -278,7 +278,7 @@
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -286,8 +286,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

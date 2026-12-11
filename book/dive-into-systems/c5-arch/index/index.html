@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -656,7 +656,7 @@ CARRY OUT:  A AND B                       # 1 when both A and B are 1
 <p>يعرض <a href="#Figpipeling">الشكل 2</a> مثالاً على تنفيذ الـ instructions بتخطيط خطوط الأنابيب عبر معالجنا. وبدءاً من دورة الساعة الرابعة يمتلئ خط الأنابيب، أي أن الـ processor يكمل تنفيذ instruction واحدة في كل دورة، محققاً CPI مقداره 1 (المعروض في الدائرة في <a href="#Figpipeling">الشكل 2</a>). ولاحظ أن العدد الكلي للدورات اللازمة لتنفيذ instruction واحدة (<strong>زمن كمون</strong> التعليمة) لم ينقص في التنفيذ بتخطيط خطوط الأنابيب — فما زال كل instruction يستغرق أربع دورات للتنفيذ. وبدلاً من ذلك، يزيد تخطيط خطوط الأنابيب <strong>إنتاجية</strong> الـ instructions <span class="latin-unit" dir="ltr">(throughput)</span>، أي عدد الـ instructions التي يستطيع الـ processor تنفيذها في مدة زمنية معينة، بتداخل تنفيذ الـ instructions المتتالية بطريقة متدرجة عبر مراحل خط الأنابيب المختلفة.</p>
 <p>ومنذ السبعينيات، استخدم معماريو الحواسيب تخطيط خطوط الأنابيب طريقةً لتحسين أداء الـ processors الدقيقة تحسيناً جذرياً. غير أن تخطيط خطوط الأنابيب يأتي بتكلفة تصميم processor أكثر تعقيداً من تصميم لا يدعم التنفيذ بتخطيط خطوط الأنابيب. إذ تلزم دوائر storage وتحكم إضافية لدعم التخطيط. فمثلاً، قد تلزم registers instructions متعددة لـ storage الـ instructions المتعددة الموجودة حالياً في خط الأنابيب. وهذا التعقيد الإضافي جدير دائماً تقريباً بتحسينات CPI الكبيرة التي يوفّرها التخطيط. ونتيجةً لذلك، تنفّذ معظم الـ processors الدقيقة الحديثة التنفيذ بتخطيط خطوط الأنابيب.</p>
 <p>وتُستخدم فكرة تخطيط خطوط الأنابيب في سياقات أخرى في علم الحاسوب أيضاً لتسريع التنفيذ، وتنطبق الفكرة على كثير من التطبيقات غير الحاسوبية كذلك. فمثلاً، تأمّل مهمة غسل عدة حمولات ملابس بغسالة واحدة. فإذا كان إكمال حمولة غسيل واحدة يتألف من أربع خطوات (الغسل والتجفيف والطي والترتيب)، فيمكن بعد غسل الحمولة الأولى وضع الحمولة الثانية في الغسالة بينما تكون الأولى في المجففة، بتداخل غسل حمولات الغسيل الفردية لتسريع الوقت الكلي لغسل أربع حمولات. وخطوط تجميع المصانع مثال آخر على تخطيط خطوط الأنابيب.</p>
-<p>استخدمنا في مناقشتنا لكيفية تنفيذ الـ processor لـ instructions الـ program وتخطيط خطوط أنابيبه خط أنابيب بسيطاً من أربع مراحل و instruction ADD مثالاً. ولتنفيذ الـ instructions التي تُحمّل وتخزّن قيماً بين الـ memory والـ registers، يُستخدم خط أنابيب من خمس مراحل. ويتضمن خط الأنابيب الخماسي مرحلة memory للوصول إلى الـ memory: الجلب-الفك-التنفيذ-الـ memory-الكتابة الخلفية. وقد يكون لـ processors مختلفة مراحل خط أنابيب أقل أو أكثر من خط الأنابيب الخماسي النموذجي. فمثلاً، كانت معمارية ARM الأولى بثلاث مراحل (الجلب والفك والتنفيذ، حيث كانت مرحلة التنفيذ تنفّذ وظيفتي تنفيذ وحدة الحساب والمنطق والكتابة الخلفية لملف السجلات). أما معماريات ARM الأحدث فلها أكثر من خمس مراحل في خطوط أنابيبها. وكانت معماريات Intel Pentium الأولى بخط أنابيب من خمس مراحل، لكن المعماريات اللاحقة كان لها مراحل أعلى بكثير. فمثلاً، لدى Intel Core i7 خط أنابيب من 14 مرحلة.</p>
+<p>استخدمنا في مناقشتنا لكيفية تنفيذ الـ processor لـ instructions الـ program وتخطيط خطوط أنابيبه خط أنابيب بسيطاً من أربع مراحل و instruction ADD مثالاً. ولتنفيذ الـ instructions التي تُحمّل وتخزّن قيماً بين الـ memory والـ registers، يُستخدم خط أنابيب من خمس مراحل. ويتضمن خط الأنابيب الخماسي مرحلة الذاكرة للوصول إلى الـ memory: الجلب-الفك-التنفيذ-الذاكرة-الكتابة الخلفية. وقد يكون لـ processors مختلفة مراحل خط أنابيب أقل أو أكثر من خط الأنابيب الخماسي النموذجي. فمثلاً، كانت معمارية ARM الأولى بثلاث مراحل (الجلب والفك والتنفيذ، حيث كانت مرحلة التنفيذ تنفّذ وظيفتي تنفيذ وحدة الحساب والمنطق والكتابة الخلفية لملف السجلات). أما معماريات ARM الأحدث فلها أكثر من خمس مراحل في خطوط أنابيبها. وكانت معماريات Intel Pentium الأولى بخط أنابيب من خمس مراحل، لكن المعماريات اللاحقة كان لها مراحل أعلى بكثير. فمثلاً، لدى Intel Core i7 خط أنابيب من 14 مرحلة.</p>
 <p>تذكّر أن <a href="https://diveintosystems.org/book/C5-Arch/pipelining.html#_pipelining_making_the_cpu_faster">تخطيط خطوط الأنابيب</a> يحسّن أداء الـ processor بتداخل تنفيذ instructions متعددة. وقد وصفنا في <a href="https://diveintosystems.org/book/C5-Arch/pipelining.html#_pipelining_making_the_cpu_faster">مناقشتنا السابقة</a> عن تخطيط خطوط الأنابيب خط أنابيب بسيطاً من أربع مراحل بالمراحل الأساسية: الجلب <span class="latin-unit" dir="ltr">(F)</span> والفك <span class="latin-unit" dir="ltr">(D)</span> والتنفيذ <span class="latin-unit" dir="ltr">(E)</span> والكتابة الخلفية <span class="latin-unit" dir="ltr">(W)</span>. وفي مناقشتنا التالية، ننظر أيضاً في مرحلة خامسة هي الـ memory <span class="latin-unit" dir="ltr">(M)</span> التي تمثّل وصولاً إلى memory الـ data. وبالتالي يتألف خط الأنابيب الخماسي لدينا من المراحل التالية:</p>
 <ul>
 <li><strong>fetch (الجلب) <span class="latin-unit" dir="ltr">(F)</span>:</strong> قراءة instruction من الـ memory (يشير إليها عدّاد البرنامج).</li>
@@ -741,7 +741,7 @@ L2:
 <p>الترانزستورات لبنات كل الدوائر في الدائرة المتكاملة (الرقاقة). وتُبنى وحدتا المعالجة والتحكم في processors اليوم من دوائر مبنية من دوائر فرعية وبوابات منطقية أساسية تُنفَّذ بترانزستورات. كما تنفّذ الترانزستورات دوائر الـ storage المستخدمة في registers الـ processor وفي الـ memory المؤقتة السريعة على الرقاقة التي تخزّن نسخاً من الـ data والـ instructions الموصول إليها حديثاً (نناقش الـ memory المؤقتة بالتفصيل في <a href="https://diveintosystems.org/book/C11-MemHierarchy/index.html#_storage_and_the_memory_hierarchy">الفصل 11</a>).</p>
 <p>عدد الترانزستورات التي يمكن أن تتسع في رقاقة مقياس تقريبي لأدائها. و<strong>Moore’s Law (قانون مور)</strong> ملاحظة قدّمها غوردون مور عام 1975 بأن عدد الترانزستورات لكل دائرة متكاملة يتضاعف كل سنتين تقريباً1,2. ويعني تضاعف عدد الترانزستورات لكل رقاقة كل سنتين أن معماريي الحواسيب يستطيعون تصميم رقاقة جديدة بمساحة تعادل ضعف مساحة دوائر الـ storage والحساب، ما يضاعف قوتها تقريباً. وتاريخياً، استخدم معماريو الحواسيب الترانزستورات الإضافية لتصميم processors مفردة أكثر تعقيداً باستخدام تقنيات ILP لتحسين الأداء العام.</p>
 <h3 id="591-instruction-level-parallelism-591-التوازي-على-مستوى-التعليمة" dir="ltr">5.9.1. Instruction-Level Parallelism <bdi dir="rtl">(5.9.1. التوازي على مستوى التعليمة) <span class="content-anchor" id="_instruction_level_parallelism"></span></bdi></h3>
-<p>التوازي على مستوى الـ instruction <span class="latin-unit" dir="ltr">(ILP)</span> مصطلح لمجموعة من تقنيات التصميم المستخدمة لدعم التنفيذ المتوازي لـ instructions program واحد على processor واحد. وتقنيات ILP شفافة للمبرمج، أي أن المبرمج يكتب program C تسلسلياً لكن الـ processor ينفّذ عدة instructions منه في وقت واحد، بالتوازي، على وحدة تنفيذ واحدة أو أكثر. وتخطيط خطوط الأنابيب مثال على ILP، حيث يُنفَّذ تسلسل من instructions الـ program في وقت واحد، كل منها في مرحلة مختلفة من خط الأنابيب. ويستطيع processor بتخطيط خطوط الأنابيب تنفيذ instruction واحدة في كل دورة (وتحقيق IPC مقداره 1). ويمكن لأنواع أخرى من تصاميم ILP للـ processors الدقيقة تنفيذ أكثر من instruction واحدة في دورة الساعة الواحدة وتحقيق قيم IPC أعلى من 1.</p>
+<p>التوازي على مستوى الـ instruction <span class="latin-unit" dir="ltr">(ILP)</span> مصطلح لمجموعة من تقنيات التصميم المستخدمة لدعم التنفيذ المتوازي لتعليمات برنامج واحد على processor واحد. وتقنيات ILP شفافة للمبرمج، أي أن المبرمج يكتب برنامج C تسلسليًا لكن الـ processor ينفّذ عدة instructions منه في وقت واحد، بالتوازي، على وحدة تنفيذ واحدة أو أكثر. وتخطيط خطوط الأنابيب مثال على ILP، حيث يُنفَّذ تسلسل من تعليمات البرنامج في وقت واحد، كل منها في مرحلة مختلفة من خط الأنابيب. ويستطيع processor بتخطيط خطوط الأنابيب تنفيذ instruction واحدة في كل دورة (وتحقيق IPC مقداره 1). ويمكن لأنواع أخرى من تصاميم ILP للـ processors الدقيقة تنفيذ أكثر من instruction واحدة في دورة الساعة الواحدة وتحقيق قيم IPC أعلى من 1.</p>
 <p>و<strong>vector processor (معالج المتجهات)</strong> معمارية تنفّذ ILP عبر instructions متجهية خاصة تأخذ مصفوفات أحادية البعد (متجهات) من الـ data كـ operands لها. وتُنفَّذ الـ instructions المتجهية بالتوازي بـ processor المتجهات على وحدات تنفيذ متعددة، وكل وحدة تنفّذ عملية حسابية على عناصر فردية من operands متجهاتها. وفي الماضي، كثيراً ما استُخدمت processors المتجهات في الحواسيب المتوازية الكبيرة. وكان Cray-1 عام 1976 أول حاسوب فائق قائم على processor متجهات، وواصلت Cray تصميم حواسيبها الفائقة بـ processors متجهات طوال التسعينيات. غير أن هذا التصميم لم يستطع في النهاية منافسة تصاميم الحواسيب الفائقة المتوازية الأخرى، وتظهر processors المتجهات اليوم أساساً في أجهزة التسريع مثل وحدات معالجة الرسومات <span class="latin-unit" dir="ltr">(GPU)</span> المحسَّنة بوجه خاص لإجراء الحسابات على data الصور المخزّنة في مصفوفات أحادية البعد.</p>
 <p>و<strong>superscalar (المعالج فائق التوسع)</strong> مثال آخر على تصميم processor بتقنية ILP. والـ processor فائق التوسع processor واحد بوحدات تنفيذ متعددة وخطوط أنابيب تنفيذ متعددة. ويجلب الـ processor فائق التوسع مجموعة instructions من تدفق instructions program تسلسلي، ويقسّمها إلى تدفقات متعددة مستقلة من الـ instructions تُنفَّذ بالتوازي بوحدات تنفيذه. والـ processor فائق التوسع <strong>out-of-order (معالج خارج الترتيب)</strong>، أي ينفّذ الـ instructions خارج الترتيب الذي تظهر به في تدفق الـ instructions التسلسلي. ويتطلب التنفيذ خارج الترتيب تحديد تسلسلات من الـ instructions بلا تبعيات يمكن تنفيذها بأمان بالتوازي. ويحتوي الـ processor فائق التوسع وظائف لإنشاء تدفقات متعددة من الـ instructions المستقلة ديناميكياً لتغذية وحدات تنفيذه المتعددة. ويجب أن تنفّذ هذه الوظائف تحليل تبعيات لضمان الترتيب الصحيح لأي instruction يعتمد تنفيذها على نتيجة instruction سابقة في هذه التدفقات التسلسلية. وكمثال، يستطيع processor فائق التوسع بخمس وحدات تنفيذ بتخطيط خطوط الأنابيب تنفيذ خمس instructions من program تسلسلي في دورة واحدة (وتحقيق IPC مقداره 5). غير أنه بسبب تبعيات الـ instructions، ليس صحيحاً دائماً أن يستطيع الـ processor فائق التوسع إبقاء كل خطوط أنابيبه ممتلئة.</p>
 <p>و<strong>VLIW (كلمة التعليمات الطويلة جداً)</strong> تصميم آخر من المعماريات الدقيقة بتقنية ILP يشبه فائق التوسع. غير أن المصرّف في معماريات VLIW هو المسؤول عن بناء تدفقات الـ instructions المستقلة المتعددة التي ينفّذها الـ processor بالتوازي. ويحلل مصرّف معمارية VLIW instructions الـ program ليبني ساكناً instruction VLIW تتألف من instructions متعددة، واحدة من كل تدفق مستقل. ويؤدي VLIW إلى تصميم processor أبسط من فائق التوسع لأن processor VLIW لا يحتاج إلى إجراء تحليل التبعيات لبناء تدفقات الـ instructions المستقلة المتعددة كجزء من تنفيذه لـ instructions الـ program. وبدلاً من ذلك، يحتاج processor VLIW فقط إلى دوائر إضافية لجلب instruction VLIW التالية وتقسيمها إلى تعليماتها المتعددة التي يغذّيها في كل من خطوط أنابيب تنفيذه. غير أن معماريات VLIW، بدفعها تحليل التبعيات إلى المصرّف، تتطلب مصرّفات متخصصة لتحقيق أداء جيد.</p>
@@ -797,7 +797,7 @@ L2:
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -805,8 +805,8 @@ L2:
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

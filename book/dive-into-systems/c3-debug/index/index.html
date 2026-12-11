@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -776,8 +776,8 @@ Segmentation fault (core dumped)
 <p>إضافةً إلى إيجاد access errors إلى memory الكومة، يستطيع Valgrind أيضاً إيجاد بعض الـ errors المتعلقة بالوصول إلى memory المكدّس، مثل استخدام متغيّرات محلية غير مهيّأة أو محاولة الوصول إلى مواقع memory مكدّس تتجاوز حدود المكدّس الحالي. غير أن Valgrind لا يكشف access errors إلى memory المكدّس بالتفصيل نفسه الذي يكشف به errors memory الكومة، ولا يكشف access errors إلى memory الـ data العامة.</p>
 <p>قد يكون في program errors وصول إلى memory المكدّس والـ memory العامة لا يستطيع Valgrind إيجادها. غير أن هذه الـ errors تؤدي إلى سلوك program خاطئ أو انهيار program شبيه بالسلوك الذي قد يحدث مع access errors إلى memory الكومة. فمثلاً، قد تؤدي الكتابة فوق مواقع memory تتجاوز حدود مصفوفة معلَنة ساكنةً على المكدّس إلى تغيير values متغيّرات محلية أخرى «بشكل غامض» أو إلى الكتابة فوق حالة محفوظة على المكدّس تُستخدم للعودة من استدعاء function، ما يؤدي إلى انهيار عند عودة الـ function. وقد تساعد خبرة استخدام Valgrind لerrors memory الكومة المبرمجَ على تحديد errors مشابهة في الوصول إلى memory المكدّس والـ memory العامة وإصلاحها.</p>
 <h3 id="332-how-to-use-memcheck-كيفية-استخدام-memcheck" dir="ltr">3.3.2. How to Use Memcheck <bdi dir="rtl">(كيفية استخدام Memcheck) <span class="content-anchor" id="_how_to_use_memcheck"></span></bdi></h3>
-<p>نوضح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على program مثال، <a href="https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c">valgrindbadprog.c</a>، يحتوي عدة errors سيئة في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع الخطأ). ويشغّل Valgrind أداة Memcheck افتراضياً؛ ونعتمد على هذا السلوك الافتراضي في مقتطفات الـ code التالية. ويمكنك تحديد أداة Memcheck صراحةً باستخدام الخيار <code>--tool=memcheck</code>. وفي أقسام لاحقة، سنستدعي أدوات تحليل أخرى من Valgrind باستدعاء الخيار <code>--tool</code>.</p>
-<p>لتشغيل Memcheck، صرّف program <code>valgrindbadprog.c</code> أولاً بالعلامة <code>-g</code> لإضافة معلومات debug إلى الملف التنفيذي (مثل ملف <code>a.out</code>). ثم شغّل الملف التنفيذي بـ <code>valgrind</code>. ولاحظ أنه في الـ programs غير التفاعلية، قد يكون من المفيد إعادة توجيه ناتج Valgrind إلى ملف لعرضه بعد خروج الـ program:</p>
+<p>نوضّح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على برنامج مثال، <a href="https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c">valgrindbadprog.c</a>، يحتوي على عدة أخطاء في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع كل خطأ). ويشغّل Valgrind أداة Memcheck افتراضيًا، ونعتمد على هذا السلوك الافتراضي في مقتطفات الشيفرة التالية. ويمكنك تحديد أداة Memcheck صراحةً بالخيار <code>--tool=memcheck</code>. وفي أقسام لاحقة سنستدعي أدوات تحليل أخرى من Valgrind بالخيار <code>--tool</code>.</p>
+<p>لتشغيل Memcheck، صرّف برنامج <code>valgrindbadprog.c</code> أولًا بالعلامة <code>-g</code> لتضيف معلومات التنقيح إلى الملف التنفيذي (مثل <code>a.out</code>). ثم شغّل الملف التنفيذي بـ <code>valgrind</code>. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:</p>
 <pre><code class="language-bash">$ gcc -g valgrindbadprog.c
 $ valgrind -v ./a.out
 
@@ -787,8 +787,8 @@ $ valgrind -v ./a.out &gt;&amp; output.txt
 <span class="hljs-comment"># view program and valgrind output saved to out file</span>
 $ vim output.txt
 </code></pre>
-<p>تطبع أداة Memcheck من Valgrind access errors إلى الـ memory وتحذيراتها عند وقوعها أثناء الـ program execution. وفي نهاية الـ program execution، تطبع Memcheck أيضاً ملخصاً عن أي تسريبات memory في الـ program. ورغم أن إصلاح تسريبات الـ memory مهم، فإن الأنواع الأخرى من access errors إلى الـ memory أكثر حرجاً بكثير لصحة الـ program. ونتيجةً لذلك، وما لم تكن تسريبات الـ memory تسبب نفاد مساحة memory الكومة من الـ program وانهياره، ينبغي للمبرمج أن يركّز أولاً على إصلاح هذه الأنواع الأخرى من access errors إلى الـ memory قبل التفكير في تسريبات الـ memory. ولعرض تفاصيل تسريبات الـ memory الفردية، استخدم الخيار <code>--leak-check=yes</code>.</p>
-<p>عند استخدام Valgrind أول مرة، قد يبدو ناتجه صعب التحليل بعض الشيء. غير أن الناتج كله يتبع الصيغة الأساسية نفسها، وبعد معرفتك بهذه الصيغة يصبح فهم المعلومات التي يعرضها Valgrind عن access errors إلى memory الكومة وتحذيراتها أسهل. وفيما يلي error Valgrind مثال من تشغيل program <code>valgrindbadprog.c</code>:</p>
+<p>تطبع أداة Memcheck من Valgrind أخطاء الوصول إلى الـ memory وتحذيراتها حين تقع في أثناء تنفيذ البرنامج. وفي نهاية التنفيذ تطبع Memcheck أيضًا ملخصًا عن أي تسريبات في الـ memory داخل البرنامج. ومع أن إصلاح تسريبات الـ memory مهم، فإن الأنواع الأخرى من أخطاء الوصول إلى الـ memory أخطر بكثير على صحة البرنامج. ولذلك ينبغي للمبرمج، ما لم تكن التسريبات هي التي تستنفد مساحة الكومة في البرنامج وتُنهيه، أن يبدأ بإصلاح هذه الأنواع الأخرى قبل أن يفكّر في التسريبات. ولعرض تفاصيل كل تسريب على حدة، استخدم الخيار <code>--leak-check=yes</code>.</p>
+<p>عند أول استخدام لـ Valgrind، قد يبدو ناتجه عسير التحليل بعض الشيء. غير أن الناتج كله يتبع الصيغة الأساسية نفسها، ومتى عرفتها صار فهم ما يعرضه Valgrind من أخطاء الوصول إلى كومة الـ memory وتحذيراتها أسهل. وفيما يلي خطأ مثال من Valgrind عند تشغيل برنامج <code>valgrindbadprog.c</code>:</p>
 <pre><code>==31059== Invalid write of size 1
 ==31059==    at 0x4006C5: foo (valgrindbadprog.c:29)
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
@@ -797,30 +797,30 @@ $ vim output.txt
 ==31059==    by 0x400660: foo (valgrindbadprog.c:18)
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 </code></pre>
-<p>كل سطر من ناتج Valgrind مسبوق برقم معرّف الـ process <span class="latin-unit" dir="ltr">(PID)</span> (31059 في هذا المثال):</p>
+<p>كل سطر من ناتج Valgrind مسبوق برقم معرّف الـ process <span class="latin-unit" dir="ltr">(PID)</span>، وهو 31059 في هذا المثال:</p>
 <pre><code>==31059==
 </code></pre>
-<p>لمعظم errors Valgrind وتحذيراته الصيغة التالية:</p>
+<p>ولمعظم أخطاء Valgrind وتحذيراته الصيغة التالية:</p>
 <ol>
-<li>نوع الـ error أو التحذير.</li>
-<li>مكان وقوع الـ error (تتبّع مكدّس عند نقطة تنفيذ البرنامج التي يقع فيها الخطأ.)</li>
-<li>مكان تخصيص memory الكومة حول الـ error (عادةً تخصيص الذاكرة المرتبط بالخطأ.)</li>
+<li>نوع الخطأ أو التحذير.</li>
+<li>موضع وقوع الخطأ (تتبّع للمكدّس عند النقطة التي يقع فيها الخطأ في تنفيذ البرنامج).</li>
+<li>موضع تخصيص كومة الـ memory حول الخطأ (وهو عادةً التخصيص المرتبط بالخطأ).</li>
 </ol>
-<p>في مثال الـ error السابق، يشير السطر الأول إلى كتابة غير صالحة إلى الـ memory (الكتابة إلى ذاكرة غير مخصَّصة في الكومة — خطأ سيئ جداً!):</p>
+<p>في مثال الخطأ السابق، يشير السطر الأول إلى كتابة غير صالحة إلى الـ memory، أي الكتابة إلى ذاكرة غير مخصَّصة في الكومة، وهو خطأ بالغ السوء:</p>
 <pre><code>==31059== Invalid write of size 1
 </code></pre>
-<p>تعرض الأسطر القليلة التالية تتبّع المكدّس حيث وقع الـ error. وتشير هذه الأسطر إلى وقوع كتابة غير صالحة عند السطر 29 في الـ function <code>foo()</code> التي استُدعيت من الـ function <code>main()</code> عند السطر 56:</p>
+<p>وتعرض الأسطر القليلة التالية تتبّع المكدّس عند موضع الخطأ. وهي تشير إلى أن كتابة غير صالحة وقعت عند السطر 29 في الـ function <code>foo()</code>، التي استُدعيت من الـ function <code>main()</code> عند السطر 56:</p>
 <pre><code>==31059== Invalid write of size 1
 ==31059==    at 0x4006C5: foo (valgrindbadprog.c:29)
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 </code></pre>
-<p>تشير الأسطر المتبقية إلى مكان تخصيص مساحة الكومة القريبة من الكتابة غير الصالحة في الـ program. ويقول هذا القسم من ناتج Valgrind إن الكتابة غير الصالحة حدثت مباشرة بعد (<code>0 bytes after</code>) كتلة من 5 bytes من مساحة memory الكومة خصّصها استدعاء <code>malloc()</code> عند السطر 18 في الـ function <code>foo()</code> التي استدعتها <code>main()</code> عند السطر 56:</p>
+<p>أما الأسطر المتبقية فتشير إلى موضع تخصيص مساحة الكومة القريبة من الكتابة غير الصالحة. ويقول هذا القسم من ناتج Valgrind إن الكتابة غير الصالحة وقعت مباشرةً بعد (<code>0 bytes after</code>) كتلة من 5 bytes في كومة الـ memory، خصّصها استدعاء <code>malloc()</code> عند السطر 18 في الـ function <code>foo()</code> التي استدعتها <code>main()</code> عند السطر 56:</p>
 <pre><code>==31059==  Address 0x52045c5 is 0 bytes after a block of size 5 alloc'd
 ==31059==    at 0x4C2DB8F: malloc (in /usr/lib/valgrind/...)
 ==31059==    by 0x400660: foo (valgrindbadprog.c:18)
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 </code></pre>
-<p>تحدد المعلومات من هذا الـ error وجود error كتابة إلى memory كومة غير مخصَّصة في الـ program، وتوجّه المستخدم إلى أجزاء محددة في الـ program يقع فيها الـ error (السطر 29) ويُخصَّص فيها الـ memory حول الـ error (السطر 18). وبالنظر إلى هاتين النقطتين في الـ program، قد يرى المبرمج سبب الـ error وإصلاحه:</p>
+<p>وتكشف معلومات هذا الخطأ وجود كتابة إلى كومة الـ memory غير مخصَّصة في البرنامج، وتوجّه المستخدم إلى موضعين محدّدين فيه: موضع وقوع الخطأ (السطر 29)، وموضع تخصيص الـ memory حوله (السطر 18). وبالنظر إلى هذين الموضعين قد يتبيّن للمبرمج سبب الخطأ وطريقة إصلاحه:</p>
 <pre><code class="language-c"> <span class="hljs-number">18</span>   c = (<span class="hljs-type">char</span> *)<span class="hljs-built_in">malloc</span>(<span class="hljs-keyword">sizeof</span>(<span class="hljs-type">char</span>) * <span class="hljs-number">5</span>);
  ...
  <span class="hljs-number">22</span>   <span class="hljs-built_in">strcpy</span>(c, <span class="hljs-string">&quot;cccc&quot;</span>);
@@ -829,9 +829,9 @@ $ vim output.txt
  <span class="hljs-number">29</span>       c[i] = str[i];
  <span class="hljs-number">30</span>   }
 </code></pre>
-<p>السبب أن loop <code>for</code> تُنفَّذ مرة زائدة، فتصل إلى <code>c[5]</code> الذي يتجاوز نهاية المصفوفة <code>c</code>. والإصلاح إما تغيير حدود الـ loop عند السطر 29 أو تخصيص مصفوفة أكبر عند السطر 18.</p>
-<p>إذا لم يكن فحص الـ code حول error Valgrind كافياً للمبرمج لفهم الـ error أو إصلاحه، فقد يكون استخدام GDB مفيداً. ويمكن أن يساعد ضبط نقاط توقّف حول النقاط في الـ code المرتبطة بـ errors Valgrind المبرمجَ على تقييم حالة الـ program وقت التشغيل وفهم سبب error Valgrind. فمثلاً، بوضع نقطة توقّف عند السطر 29 وطباعة قيمتي <code>i</code> و<code>str</code>، يستطيع المبرمج رؤية error تجاوز حدود المصفوفة عندما يكون <code>i</code> مساوياً 5. وفي هذه الحالة، يساعد الجمع بين استخدام Valgrind وGDB المبرمج على تحديد كيفية إصلاح access errors إلى الـ memory التي يجدها Valgrind.</p>
-<p>ورغم أن هذا الفصل ركّز على أداة Memcheck الافتراضية لـ Valgrind، فإننا نوصّف بعض قدرات Valgrind الأخرى لاحقاً في الكتاب، منها <a href="https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind">أداة تحليل الـ memory المؤقتة Cachegrind (الفصل 11)</a>، و<a href="https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile">أداة تحليل الـ code Callgrind (الفصل 12)</a>، و<a href="https://diveintosystems.org/book/C12-CodeOpt/memory_considerations.html#_memory_profiling_with_massif">أداة تحليل الـ memory Massif (الفصل 12)</a>. ولمزيد من المعلومات عن استخدام Valgrind، انظر <a href="http://valgrind.org">الصفحة الرئيسية لـ Valgrind</a> و<a href="http://valgrind.org/docs/manual/">دليلها الإلكتروني</a>.</p>
+<p>والسبب أن حلقة <code>for</code> تُنفَّذ مرة زائدة، فتبلغ <code>c[5]</code> الذي يتجاوز نهاية المصفوفة <code>c</code>. والإصلاح إما تغيير حدود الحلقة عند السطر 29، وإما تخصيص مصفوفة أكبر عند السطر 18.</p>
+<p>وإذا لم يكفِ فحص الشيفرة حول خطأ Valgrind لفهم الخطأ أو إصلاحه، فقد يفيد استخدام GDB. فضبط نقاط توقّف حول المواضع المرتبطة بأخطاء Valgrind يساعد المبرمج على تقييم حالة البرنامج وقت التشغيل وفهم سبب الخطأ. فمثلًا، بضبط نقطة توقّف عند السطر 29 وطباعة قيمتَي <code>i</code> و<code>str</code>، يرى المبرمج خطأ تجاوز حدود المصفوفة حين يكون <code>i</code> مساويًا 5. وفي هذه الحالة يساعده الجمع بين Valgrind وGDB على تحديد كيف يصلح أخطاء الوصول إلى الـ memory التي يجدها Valgrind.</p>
+<p>ومع أن هذا الفصل ركّز على أداة Memcheck الافتراضية لـ Valgrind، فإننا نعرض بعض قدرات Valgrind الأخرى لاحقًا في الكتاب، منها <a href="https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind">أداة تحليل الـ memory المؤقتة Cachegrind (الفصل 11)</a>، و<a href="https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile">أداة تحليل الـ code Callgrind (الفصل 12)</a>، و<a href="https://diveintosystems.org/book/C12-CodeOpt/memory_considerations.html#_memory_profiling_with_massif">أداة تحليل الـ memory Massif (الفصل 12)</a>. ولمزيد من المعلومات عن استخدام Valgrind، انظر <a href="http://valgrind.org">الصفحة الرئيسية لـ Valgrind</a> و<a href="http://valgrind.org/docs/manual/">دليلها الإلكتروني</a>.</p>
 <p>يعرض هذا القسم ميزات GDB المتقدمة، وقد لا يكون بعضها مفهوماً إلا بعد قراءة <a href="https://diveintosystems.org/book/C13-OS/index.html#_the_operating_system">فصل أنظمة التشغيل</a>.</p>
 <h3 id="341-gdb-and-make-gdb-وmake" dir="ltr">3.4.1. GDB and make <bdi dir="rtl">(GDB وmake) <span class="content-anchor" id="_gdb_and_make"></span></bdi></h3>
 <p>يقبل GDB الأمر <code>make</code> لإعادة بناء ملف تنفيذي أثناء جلسة debug، وإذا نجح البناء فسيشغّل الـ program المبني حديثاً (عند إصدار الأمر <code>run</code>).</p>
@@ -840,7 +840,7 @@ $ vim output.txt
 </code></pre>
 <p>البناء من داخل GDB ملائم للمستخدم الذي ضبط نقاط توقّف كثيرة وأصلح خطأً واحداً ويريد متابعة جلسة debugging. وفي هذه الحالة، بدلاً من الخروج من GDB وإعادة التصريف وإعادة تشغيل GDB بالملف التنفيذي الجديد وإعادة ضبط جميع نقاط التوقّف، يستطيع مستخدم GDB تشغيل <code>make</code> وبدء debug النسخة الجديدة من الـ program مع بقاء جميع نقاط التوقّف مضبوطة. لكن ضع في اعتبارك أن تعديل code C المصدرية وإعادة التصريف بتشغيل <code>make</code> من داخل GDB قد يؤدي إلى عدم وقوع نقاط التوقّف عند الموقع المنطقي نفسه في النسخة الجديدة من الـ program كما في النسخة القديمة إذا أُضيفت أسطر code مصدرية أو حُذفت. وعند حدوث هذه المشكلة، إما اخرج من GDB وأعد تشغيل جلسة GDB على الملف التنفيذي الجديد، أو استخدم <code>disable</code> أو <code>delete</code> لتعطيل نقاط التوقّف القديمة أو حذفها ثم <code>break</code> لضبط نقاط توقّف جديدة عند المواقع الصحيحة في النسخة المصرَّفة حديثاً من الـ program.</p>
 <h3 id="342-attaching-gdb-to-a-running-process-إرفاق-gdb-بعملية-قيد-التشغيل" dir="ltr">3.4.2. Attaching GDB to a Running Process <bdi dir="rtl">(إرفاق GDB بعملية قيد التشغيل) <span class="content-anchor" id="_attaching_gdb_to_a_running_process"></span></bdi></h3>
-<p>يدعم GDB debug program قيد التشغيل بالفعل (بدلاً من بدء برنامج ليعمل من داخل جلسة GDB) بـ<em>إرفاق</em> GDB بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى الحصول على value معرّف الـ process <span class="latin-unit" dir="ltr">(PID)</span>:</p>
+<p>يستطيع GDB أن ينقّح برنامجًا يعمل بالفعل، بدلًا من أن يبدأ هو تشغيله داخل جلسة GDB، بأن <em>يُرفَق</em> بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى معرفة قيمة معرّف الـ process <span class="latin-unit" dir="ltr">(PID)</span>:</p>
 <p>احصل على PID الـ process باستخدام أمر الصدفة <code>ps</code>:</p>
 <pre><code class="language-bash"><span class="hljs-comment"># ps to get process&#x27;s PID (lists all processes started in current shell):</span>
 $ ps
@@ -865,14 +865,14 @@ $ gdb attach 12345 a.out
 <pre><code>(gdb) signal SIGCONT
 </code></pre>
 <h3 id="343-following-a-process-on-a-fork-متابعة-عملية-عند-fork" dir="ltr">3.4.3. Following a Process on a Fork <bdi dir="rtl">(متابعة عملية عند fork) <span class="content-anchor" id="_following_a_process_on_a_fork"></span></bdi></h3>
-<p>عندما ينقّح GDB برنامجاً يستدعي الـ function <code>fork()</code> لإنشاء process فرعية جديدة، يمكن ضبط GDB لمتابعة (تصحيح) الـ process الأب أو الـ process الفرعية، مع ترك execution الـ process الأخرى دون تأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء <code>fork()</code>. ولضبط GDB ليتبع الـ process الفرعية بدلاً من ذلك، استخدم الأمر <code>set follow-fork-mode</code>:</p>
+<p>عندما ينقّح GDB برنامجًا يستدعي الـ function <code>fork()</code> لإنشاء process فرعية جديدة، يمكن ضبطه ليتبع الـ process الأب أو الـ process الفرعية عند التصحيح، تاركًا تنفيذ الـ process الأخرى دون أن يتأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء <code>fork()</code>. أما إن أردت أن يتبع الـ process الفرعية بدلًا من ذلك، فاستخدم الأمر <code>set follow-fork-mode</code>:</p>
 <pre><code>(gdb) set follow-fork-mode child    # Set gdb to follow child on fork
 
 (gdb) set follow-fork-mode parent   # Set gdb to follow parent on fork
 (gdb) show follow-fork-mode         # Display gdb's follow mode
 </code></pre>
-<p>ضبط نقاط توقّف عند استدعاءات <code>fork()</code> في الـ program مفيد عندما يريد المستخدم تغيير هذا السلوك أثناء جلسة GDB.</p>
-<p>يوضح مثال <a href="https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c">attach_example.c</a> طريقة لإتباع كلتا العمليتين عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة <code>SIGSTOP</code> لتوقف نفسها صراحةً بعد fork، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل متابعتها.</p>
+<p>ضبط نقاط توقّف عند استدعاءات <code>fork()</code> في البرنامج مفيد عندما يريد المستخدم تغيير هذا السلوك في أثناء جلسة GDB.</p>
+<p>ويوضح مثال <a href="https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c">attach_example.c</a> طريقة لإتباع العمليتين معًا عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة <code>SIGSTOP</code> لتوقف نفسها صراحةً بعده، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل أن تتابع.</p>
 <h3 id="344-signal-control-التحكم-في-الإشارات" dir="ltr">3.4.4. Signal Control <bdi dir="rtl">(التحكم في الإشارات) <span class="content-anchor" id="_signal_control"></span></bdi></h3>
 <p>تستطيع process GDB إرسال إشارات إلى الـ process الهدف التي ينقّحها واستقبال الإشارات التي تستقبلها الـ process الهدف.</p>
 <p>يستطيع GDB إرسال إشارات إلى الـ process التي ينقّحها باستخدام الأمر <code>signal</code>:</p>
@@ -913,7 +913,7 @@ $ ddd ./a.out
 <pre><code class="language-bash">$ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 </code></pre>
 <h3 id="351-using-gdb-to-examine-binary-code-استخدام-gdb-لفحص-الشيفرة-الثنائية" dir="ltr">3.5.1. Using GDB to Examine Binary Code <bdi dir="rtl">(استخدام GDB لفحص الشيفرة الثنائية) <span class="content-anchor" id="_using_gdb_to_examine_binary_code"></span></bdi></h3>
-<p>نعرض في هذا القسم بعض أوامر GDB المثالية لـ debug program C القصير على مستوى code لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:</p>
+<p>نعرض في هذا القسم بعض أوامر GDB المفيدة لتنقيح برنامج C قصير على مستوى شيفرة لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:</p>
 <table>
 <thead>
 <tr>
@@ -928,7 +928,7 @@ $ ddd ./a.out
 </tr>
 <tr>
 <td><code>break *0x0804851a</code></td>
-<td>ضبط نقطة توقّف عند address الـ memory 0x0804851a</td>
+<td>ضبط نقطة توقّف عند عنوان الـ memory 0x0804851a</td>
 </tr>
 <tr>
 <td><code>disass main</code></td>
@@ -936,11 +936,11 @@ $ ddd ./a.out
 </tr>
 <tr>
 <td><code>ni</code></td>
-<td>execution الـ instruction التالية</td>
+<td>تنفيذ التعليمة التالية</td>
 </tr>
 <tr>
 <td><code>si</code></td>
-<td>الدخول إلى استدعاء function (تعليمة الخطوة)</td>
+<td>الدخول إلى استدعاء function (تعليمة خطوة)</td>
 </tr>
 <tr>
 <td><code>info registers</code></td>
@@ -948,47 +948,47 @@ $ ddd ./a.out
 </tr>
 <tr>
 <td><code>p $eax</code></td>
-<td>طباعة الـ value المخزّنة في الـ register %eax</td>
+<td>طباعة القيمة المخزّنة في الـ register %eax</td>
 </tr>
 <tr>
 <td><code>p *(int *)($ebp+8)</code></td>
-<td>طباعة value عدد صحيح عند address <span class="latin-unit" dir="ltr">(%ebp+8)</span></td>
+<td>طباعة قيمة عدد صحيح عند العنوان <span class="latin-unit" dir="ltr">(%ebp+8)</span></td>
 </tr>
 <tr>
 <td><code>x/d $ebp+8</code></td>
-<td>فحص محتويات الـ memory عند address</td>
+<td>فحص محتويات الـ memory عند عنوان</td>
 </tr>
 </tbody>
 </table>
-<p>أولاً، صرّف إلى لغة تجميع IA32 وشغّل GDB على program IA32 التنفيذي <code>simpleops</code>:</p>
+<p>أولًا، صرّف البرنامج إلى لغة تجميع IA32، ثم شغّل GDB على الملف التنفيذي <code>simpleops</code>:</p>
 <pre><code class="language-bash">$ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 $ gdb ./simpleops
 </code></pre>
-<p>بعد ذلك، اضبط نقطة توقّف في <code>main</code>، ثم ابدأ تشغيل الـ program بالأمر <code>run</code>:</p>
+<p>بعد ذلك، اضبط نقطة توقّف في <code>main</code>، ثم ابدأ تشغيل البرنامج بالأمر <code>run</code>:</p>
 <pre><code>(gdb) break main
 (gdb) run
 </code></pre>
-<p>يفكّك الأمر <code>disass</code> (يسرد شيفرة لغة التجميع المرتبطة بـ) أجزاء من الـ program. فمثلاً، لعرض instructions لغة التجميع للـ function main:</p>
+<p>يفكّك الأمر <code>disass</code> أجزاء من البرنامج، أي يسرد شيفرة لغة التجميع المرتبطة بها. فمثلًا، لعرض تعليمات لغة التجميع للـ function <code>main</code>:</p>
 <pre><code>(gdb) disass main         # Disassemble the main function
 </code></pre>
-<p>يتيح GDB للمبرمج ضبط نقاط توقّف عند instructions لغة تجميع فردية بإلغاء الإشارة إلى address memory الـ instruction:</p>
+<p>ويتيح GDB للمبرمج ضبط نقاط توقّف عند تعليمات لغة تجميع فردية، بإلغاء الإشارة إلى عنوان الـ memory الذي تحمله التعليمة:</p>
 <pre><code>(gdb) break *0x080483c1   # Set breakpoint at instruction at 0x080483c1
 </code></pre>
-<p>يمكن الـ program execution instruction تجميع واحدة في كل مرة باستخدام <code>si</code> أو <code>ni</code> للدخول إلى الـ instruction التالية أو تنفيذها:</p>
+<p>ويمكن تنفيذ تعليمة تجميع واحدة في كل مرة باستخدام <code>si</code> أو <code>ni</code>، للدخول إلى التعليمة التالية أو تنفيذها:</p>
 <pre><code>(gdb) ni     # Execute the next instruction
 
 (gdb) si     # Execute next instruction; if it is a call instruction,
              # then step into the function
 </code></pre>
-<p>يدخل الأمر <code>si</code> إلى استدعاءات الـ functions، أي أن GDB سيوقف الـ program عند الـ instruction الأولى في الـ function المستدعاة. أما الأمر <code>ni</code> فيتجاوزها، أي أن GDB سيوقف الـ program عند الـ instruction التالية بعد instruction الاستدعاء (بعد أن تنفَّذ الدالة وتعود إلى المستدعي).</p>
-<p>يمكن للمبرمج طباعة الـ values المخزّنة في registers الآلة باستخدام الأمر <code>print</code> واسم الـ register مسبوقاً بـ <code>$</code>:</p>
+<p>يدخل الأمر <code>si</code> إلى استدعاءات الـ functions، أي أن GDB يوقف البرنامج عند التعليمة الأولى في الـ function المستدعاة. أما <code>ni</code> فيتجاوزها، أي أن GDB يوقف البرنامج عند التعليمة التالية لتعليمة الاستدعاء، بعد أن تنفَّذ الدالة وتعود إلى المستدعي.</p>
+<p>ويمكن للمبرمج طباعة القيم المخزّنة في registers الآلة بالأمر <code>print</code> واسم الـ register مسبوقًا بـ <code>$</code>:</p>
 <pre><code>(gdb) print $eax    # print the value stored in register eax
 </code></pre>
-<p>يعرض الأمر <code>display</code> الـ values تلقائياً عند الوصول إلى نقطة توقّف:</p>
+<p>ويعرض الأمر <code>display</code> القيم تلقائيًا عند الوصول إلى نقطة توقّف:</p>
 <pre><code>(gdb) display $eax
 (gdb) display $edx
 </code></pre>
-<p>يعرض الأمر <code>info registers</code> جميع الـ values المخزّنة في registers الآلة:</p>
+<p>ويعرض الأمر <code>info registers</code> جميع القيم المخزّنة في registers الآلة:</p>
 <pre><code>(gdb) info registers
 </code></pre>
 <h3 id="352-using-ddd-to-debug-at-the-assembly-level-استخدام-ddd-للتصحيح-على-مستوى-لغة-التجميع" dir="ltr">3.5.2. Using DDD to Debug at the Assembly Level <bdi dir="rtl">(استخدام DDD للتصحيح على مستوى لغة التجميع) <span class="content-anchor" id="_using_ddd_to_debug_at_the_assembly_level"></span></bdi></h3>
@@ -1000,15 +1000,15 @@ $ gdb ./simpleops
 <p>يعرض DDD عرض code لغة التجميع للـ program باختيار خيار القائمة <em>View</em> ← <em>Machine Code Window</em>. وينشئ هذا الخيار نافذة فرعية جديدة بها قائمة code لغة التجميع للـ program (قد ترغب على الأرجح في تغيير حجم هذه النافذة لتكبيرها).</p>
 <p>لعرض جميع values registers الـ program في نافذة منفصلة، فعّل خيار القائمة <em>Status</em> ← <em>Registers</em>.</p>
 <h3 id="353-gdb-assembly-code-debugging-commands-and-examples-أوامر-وأمثلة-تصحيح-شيفرة-لغة-التجميع-في-gdb" dir="ltr">3.5.3. GDB Assembly Code Debugging Commands and Examples <bdi dir="rtl">(أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) <span class="content-anchor" id="_gdb_assembly_code_debugging_commands_and_examples"></span></bdi></h3>
-<p>وفيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة للـ debug على مستوى code لغة التجميع (انظر <a href="https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands">قسم أوامر GDB الشائعة</a> لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصاً خيارات التنسيق <code>print</code> و<code>x</code>):</p>
-<p><code>disass</code>: تفكيك code function أو مجال addresses.</p>
+<p>فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند التنقيح على مستوى شيفرة لغة التجميع (انظر <a href="https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands">قسم أوامر GDB الشائعة</a> لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في <code>print</code> و<code>x</code>):</p>
+<p><code>disass</code>: تفكيك شيفرة function أو نطاق من العناوين.</p>
 <pre><code>disass &lt;func_name&gt;   # Lists assembly code for function
 disass &lt;start&gt; &lt;end&gt; # Lists assembly instructions between start &amp; end address
 
 disass main          # Disassemble main function
 disass 0x1234 0x1248 # Disassemble instructions between addr 0x1234 &amp; 0x1248
 </code></pre>
-<p><code>break</code>: ضبط نقطة توقّف عند address instruction.</p>
+<p><code>break</code>: ضبط نقطة توقّف عند عنوان تعليمة.</p>
 <pre><code>break *0x80dbef10  # Sets breakpoint at the instruction at address 0x80dbef10
 </code></pre>
 <p><code>stepi</code> (<code>si</code>)، <code>nexti</code> (<code>ni</code>):</p>
@@ -1017,12 +1017,12 @@ disass 0x1234 0x1248 # Disassemble instructions between addr 0x1234 &amp; 0x1248
 nexti,  ni         # <span class="hljs-title class_">Execute</span> next machine code instruction,
                    # treating <span class="hljs-keyword">function</span> call <span class="hljs-keyword">as</span> a single instruction
 </code></pre>
-<p><code>info registers</code>: يسرد جميع values الـ registers.</p>
-<p><code>print</code>: عرض value تعبير.</p>
+<p><code>info registers</code>: يسرد جميع قيم الـ registers.</p>
+<p><code>print</code>: عرض قيمة تعبير.</p>
 <pre><code>print $eax                # Print the value stored in the eax register
 print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 </code></pre>
-<p><code>x</code> عرض محتويات موقع الـ memory عند إعطاء address. وتذكّر أن صيغة <code>x</code> ثابتة، لذا يجب تغييرها صراحةً.</p>
+<p><code>x</code>: عرض محتويات موضع في الـ memory عند إعطاء عنوانه. وتذكّر أن صيغة <code>x</code> ثابتة، لذا يجب تغييرها صراحةً.</p>
 <pre><code>(gdb) x $ebp-4      # Examine memory at address: (contents of register ebp)-4
                     # if the location stores an address x/a, an int x/wd, ...
 
@@ -1039,7 +1039,7 @@ print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 (gdb) x/wd 0x400000 # Examine memory location 0x400000 as 4 bytes in decimal
 0x400000   100      # NOTE: units was 1 byte set, need to reset to w
 </code></pre>
-<p><code>set</code>: ضبط محتويات مواقع الـ memory والـ registers.</p>
+<p><code>set</code>: ضبط محتويات مواضع الـ memory والـ registers.</p>
 <pre><code>set $eax = 10                 Set the value of register eax to 10
 set $esp = $esp + 4           Pop a 4-byte value off the stack
 set *(int *)0x8ff4bc10 = 44   Store 44 at address 0x8ff4bc10
@@ -1228,7 +1228,7 @@ $6 = 1
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1236,8 +1236,8 @@ $6 = 1
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

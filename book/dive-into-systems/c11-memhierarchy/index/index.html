@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -305,14 +305,14 @@
 <p>ولكي ينتج البحث في الـ cache hit، يجب أن يطابق حقل الـ tag المخزَّن في الـ line جزء الـ tag (البتات العليا) من address الـ memory المطلوب في الـ program تطابقًا تامًا. ويشير عدم تطابق الـ tag إلى أن block data line الـ cache لا تحتوي الـ memory المطلوبة، حتى لو كان الـ line يخزّن data صالحة. ويوضح <a href="#FigAddressTag">الشكل 3</a> كيف تقسم الـ cache address memory إلى وسم وفهرس، وتستخدم بتات الـ index لاختيار line الـ cache المستهدف، وتتحقق من bit الصلاحية للسطر، وتفحص وسم الـ line بحثًا عن تطابق.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-2-AddressTag.webp" alt="ترسل الـ cache وسم الـ address إلى دائرة مقارنة للتحقق مما إذا كان يطابق الـ tag المخزّن في الـ line." id="FigAddressTag"> الشكل 3. بعد استخدام بتّات الفهرسة في address الـ memory المطلوب لتحديد line الـ cache المناسب، تتحقق الـ cache بشكل متزامن من بتّة صالحيّة الـ line وتقارن وسمه بوسم الـ address المطلوب. وإذا كان الـ line صالحاً بوسم مطابق، نجح البحث بوصفه hit.</p>
 <h4 dir="ltr">Retrieving Cached Data <bdi dir="rtl">(استرجاع البيانات المخزَّنة مؤقتًا) <span class="content-anchor" id="_retrieving_cached_data"></span></bdi></h4>
-<p>وأخيرًا، بعد استخدام address الـ memory المطلوب في الـ program لإيجاد line الـ cache المناسب، والتحقق من أن الـ line يحمل subset صالحة من الـ memory تحتوي ذلك الـ address، ترسل الـ cache الـ data المطلوبة إلى مكوّنات المعالج التي تحتاجها. ولأن حجم block data line الـ cache (مثلًا 64 بايتًا) أكبر عادةً بكثير من مقدار الـ data التي تطلبها الـ programs (مثلًا 4 bytes)، تستخدم الـ caches bits الدنيا من الـ address المطلوب كـ<strong>offset (إزاحة)</strong> داخل block الـ data المخزَّنة في الـ cache. ويوضح <a href="#FigAddressOffset">الشكل 4</a> كيف يحدد جزء offset من الـ address أي bytes من block الـ cache يتوقع الـ program استرجاعها.</p>
-<p><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-3-AddressOffset.webp" alt="تُظلَّل خلايا محددة من block data الـ cache بنفس لون الجزء الإزاحي من الـ address." id="FigAddressOffset"> الشكل 4. بالنسبة إلى block data cache، يحدّد الجزء الإزاحي من الـ address bytes التي يريد الـ program استرجاعها.</p>
+<p>وأخيرًا، بعد أن يستخدم البرنامج عنوان الـ memory المطلوب للعثور على سطر الـ cache المناسب، ويتحقق من أن السطر يحمل مجموعة جزئية صالحة من الـ memory تشمل ذلك العنوان، ترسل الـ cache البيانات المطلوبة إلى مكوّنات المعالج التي تحتاج إليها. ولأن حجم block البيانات في سطر الـ cache (64 بايتًا مثلًا) أكبر عادةً بكثير من مقدار البيانات التي تطلبها البرامج (4 bytes مثلًا)، تستخدم الـ caches البتات الدنيا من العنوان المطلوب كـ<strong>offset (إزاحة)</strong> داخل block البيانات المخزَّن في الـ cache. ويوضح <a href="#FigAddressOffset">الشكل 4</a> كيف يحدّد جزء الـ offset من العنوان أي bytes من block الـ cache يتوقع البرنامج استرجاعها.</p>
+<p><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-3-AddressOffset.webp" alt="تُظلَّل خلايا محددة من block data الـ cache بنفس لون الجزء الإزاحي من الـ address." id="FigAddressOffset"> الشكل 4. في block بيانات داخل الـ cache، يحدّد الجزء الإزاحي من العنوان الـ bytes التي يريد البرنامج استرجاعها.</p>
 <h4 dir="ltr">Memory Address Division <bdi dir="rtl">(تقسيم عنوان الذاكرة) <span class="content-anchor" id="_memory_address_division"></span></bdi></h4>
-<p>تحدد <em>أبعاد</em> الـ cache عدد bits التي تُفسَّر كأجزاء الـ offset والـ index والـ tag في address الـ memory. وبالتكافؤ، يوحي عدد bits في كل جزء من الـ address بما يجب أن تكون عليه أبعاد الـ cache. وعند تحديد bits التي تنتمي إلى كل جزء من الـ address، يفيد النظر إلى الـ address من اليمين إلى اليسار (أي من البت الأقل دلالة إلى الأكثر دلالة).</p>
-<p>الجزء الأيمن من الـ address هو <em>الـ offset</em>، ويعتمد طوله على بُعد حجم الـ block في الـ cache. ويجب أن يحتوي جزء الـ offset من الـ address بتات كافية للإشارة إلى كل byte ممكن داخل block data الـ cache. فمثلًا، لنفترض أن الـ cache تخزّن blocks data بحجم 32 بايتًا. ولأن الـ program قد يأتي طالبًا أيًا من هذه bytes الـ32، تحتاج الـ cache إلى بتات إزاحة كافية لوصف أي المواضع الـ32 الممكنة قد يريدها الـ program بدقة. وفي هذه الحالة، ستحتاج إلى خمس بتات للإزاحة لأن خمس بتات لازمة لتمثيل 32 قيمة فريدة <span class="latin-unit" dir="ltr">(log232 = 5)</span>. وفي الاتجاه المعاكس، على الـ cache التي تستخدم أربع بتات للإزاحة أن تخزّن blocks data بحجم 16 بايتًا (24 = 16).</p>
-<p>ويبدأ جزء <em>الـ index</em> من الـ address مباشرةً على يسار الـ offset. ولتحديد عدد بتات الـ index، فكّر في عدد الـ lines في الـ cache، بما أن الـ index يحتاج بتات كافية لتحديد كل line تحديدًا فريدًا. وبمنطق مشابه لمنطق الـ offset، تحتاج cache فيها 1,024 سطرًا إلى 10 بتات للفهرس <span class="latin-unit" dir="ltr">(log2 1,024 = 10)</span>. وبالمثل، على cache تستخدم 12 بتًا للفهرس أن تحتوي 4,096 سطرًا (212 = 4,096).</p>
-<span class="content-anchor" id="Fig5"></span><p id="fig-5"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-4-AddressBits.webp" alt="مع i بتّات فهرسة، يمكن للـ address أن يشير إلى 2^i^ سطراً. ومع f بتّات إزاحة، يمكن للـ address أن يشير إلى 2^f^ بايتاً في block data الـ cache." id="FigAddressBits"> الشكل 5. يحدّد الجزء الفهرسي من الـ address line cache بشكل فريد، ويحدّد الجزء الإزاحي موقعاً في block data الـ line بشكل فريد.</p>
-<p>وتشكّل بتات الـ address المتبقية الـ tag. ولأن الـ tag يجب أن يحدد بشكل فريد المجموعة الجزئية من الـ memory الموجودة داخل line الـ cache، يجب أن يستخدم الـ tag <em>كل</em> بتات الـ address المتبقية غير المطالب بها. فمثلًا، إذا استخدمت آلة addresses باثنين وثلاثين بتًا، فإن cache بخمس بتات إزاحة و10 بتات فهرس تستخدم bits الـ17 المتبقية من الـ address (32 - 15 = 17) لتمثيل الـ tag.</p>
+<p>تحدّد <em>أبعاد</em> الـ cache عدد البتات التي تُفسَّر كأجزاء offset وindex وtag في عنوان الـ memory. وبالمقابل، فإن عدد البتات في كل جزء من العنوان هو ما يفرض أبعاد الـ cache. وعند تحديد البتات التي تنتمي إلى كل جزء، يفيد النظر إلى العنوان من اليمين إلى اليسار، أي من البت الأقل دلالة إلى البت الأكثر دلالة.</p>
+<p>الجزء الأيمن من العنوان هو <em>الـ offset</em>، ويتوقف طوله على بُعد حجم الـ block في الـ cache. ويجب أن يحمل جزء الـ offset بتات تكفي للإشارة إلى كل byte ممكن داخل block البيانات في الـ cache. فمثلًا، لنفترض أن الـ cache تخزّن blocks بيانات بحجم 32 بايتًا. ولأن البرنامج قد يطلب أيًا من هذه الـ 32 bytes، تحتاج الـ cache إلى بتات إزاحة تكفي لتحديد أي المواضع الـ 32 الممكنة يريدها البرنامج تحديدًا. وفي هذه الحالة تحتاج إلى خمس بتات للإزاحة، لأن خمس بتات لازمة لتمثيل 32 قيمة مختلفة <span class="latin-unit" dir="ltr">(log2 32 = 5)</span>. وفي الاتجاه المعاكس، على الـ cache التي تستخدم أربع بتات للإزاحة أن تخزّن blocks بيانات بحجم 16 بايتًا (2^4 = 16).</p>
+<p>ويبدأ جزء <em>الـ index</em> من العنوان مباشرةً على يسار الـ offset. ولتحديد عدد بتات الـ index، انظر إلى عدد الـ lines في الـ cache، لأن الـ index يحتاج بتات تكفي لتحديد كل سطر تحديدًا فريدًا. وبمنطق مشابه لمنطق الـ offset، تحتاج cache فيها 1,024 سطرًا إلى 10 بتات للفهرس <span class="latin-unit" dir="ltr">(log2 1,024 = 10)</span>. وبالمثل، على cache تستخدم 12 بتًا للفهرس أن تحتوي 4,096 سطرًا (2^12 = 4,096).</p>
+<span class="content-anchor" id="Fig5"></span><p id="fig-5"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-4-AddressBits.webp" alt="مع i بتّات فهرسة، يمكن للـ address أن يشير إلى 2^i^ سطراً. ومع f بتّات إزاحة، يمكن للـ address أن يشير إلى 2^f^ بايتاً في block data الـ cache." id="FigAddressBits"> الشكل 5. يحدّد جزء الـ index من العنوان سطر الـ cache تحديدًا فريدًا، ويحدّد جزء الـ offset موضعًا داخل block بيانات ذلك السطر تحديدًا فريدًا.</p>
+<p>أما بتات العنوان المتبقية فتشكّل الـ tag. ولأن الـ tag يجب أن يحدد تحديدًا فريدًا المجموعة الجزئية من الـ memory الموجودة في سطر الـ cache، فعليه أن يستخدم <em>كل</em> بتات العنوان المتبقية غير المستخدمة. فمثلًا، إذا كانت الآلة تستخدم عناوين بطول 32 بتًا، فإن cache بخمس بتات إزاحة و10 بتات فهرس تستخدم البتات الـ 17 المتبقية من العنوان (32 - 15 = 17) لتمثيل الـ tag.</p>
 <h4 dir="ltr">Direct-Mapped Read Examples <bdi dir="rtl">(أمثلة قراءة في ذاكرة مُخطَّطة مباشرة) <span class="content-anchor" id="_direct_mapped_read_examples"></span></bdi></h4>
 <p>فكّر في معالج بالخصائص التالية:</p>
 <ul>
@@ -338,7 +338,7 @@
 <li>عند الـ hit، استخدم بتات الـ offset الدنيا من الـ address لاستخراج الـ data المطلوبة في الـ program من الـ block المخزَّنة. (غير معروض في المثال.)</li>
 </ol>
 <h4 dir="ltr">Address Division <bdi dir="rtl">(تقسيم العنوان) <span class="content-anchor" id="_address_division"></span></bdi></h4>
-<p>ابدأ بتحديد كيفية تقسيم addresses الـ memory إلى أجزاء <em>الـ offset</em> و<em>الـ index</em> و<em>الـ tag</em>. وانظر إلى أجزاء الـ address من bits الدنيا إلى العليا (من اليمين إلى اليسار):</p>
+<p>ابدأ بتحديد كيفية تقسيم عناوين الـ memory إلى أجزاء <em>الـ offset</em> و<em>الـ index</em> و<em>الـ tag</em>. وانظر إلى أجزاء العنوان من البتات الدنيا إلى العليا، أي من اليمين إلى اليسار:</p>
 <ul>
 <li><em>الـ offset</em>: حجم block 32 بايتًا يعني أن bits الخمس اليمنى من الـ address <span class="latin-unit" dir="ltr">(log2 32 = 5)</span> تشكّل جزء الـ offset. وبخمس بتات، تستطيع الـ offset تحديد أي من bytes الـ32 في الـ block تحديدًا فريدًا.</li>
 <li><em>الـ index</em>: cache فيها 128 سطرًا تعني أن bits السبعة التالية من الـ address <span class="latin-unit" dir="ltr">(log2 128 = 7)</span> تشكّل جزء الـ index. وبسبع بتات، يستطيع الـ index تحديد كل line cache تحديدًا فريدًا.</li>
@@ -359,26 +359,26 @@
 <p>وكما هي العادة، يكشف الفرق بين التصميمين عن مقايضة. فالـ caches بالكتابة المباشرة أقل تعقيدًا من memories الكتابة المرتجعة، وتتفادى storage data وصفية إضافية على شكل bit قذارة لكل line. وفي المقابل، تقلل memories الكتابة المرتجعة كلفة الكتابات المتكررة إلى الموقع نفسه في الـ memory.</p>
 <p>فمثلًا، لنفترض أن برنامجًا يحدّث متغيرًا واحدًا بتكرار دون أن يُخلَّى ذلك الـ variable من الـ cache أبدًا. ف memory الكتابة المباشرة تكتب إلى main memory عند كل تحديث، حتى لو كان كل تحديث لاحق سيكتب فوق السابق فقط، بينما لا تكتب memory الكتابة المرتجعة إلى الـ memory إلا عند إخلاء block الـ cache في النهاية. ولأن توزيع كلفة الـ access إلى الـ memory على كتابات كثيرة يحسّن الأداء تحسينًا كبيرًا، تختار معظم الـ caches الحديثة تصميم الكتابة المرتجعة.</p>
 <h4 dir="ltr">Direct-Mapped Write Examples <span class="latin-unit" dir="ltr">(Write-Back)</span> (أمثلة كتابة في memory مُخطَّطة مباشرة <bdi dir="rtl">(الكتابة المرتجعة)) <span class="content-anchor" id="_direct_mapped_write_examples_write_back"></span></bdi></h4>
-<p>تتصرف الكتابات إلى الـ cache مثل القراءات، إلا أنها تضبط أيضًا bit القذارة لسطر الـ cache المعدَّل. وعند إخلاء line قذر، يجب أن تكتب الـ cache block الـ data المعدَّلة إلى الـ memory قبل التخلص منها.</p>
-<p>لنفترض أن السيناريو الموصوف أعلاه يستمر بعمليتي access إضافيتين إلى الـ memory:</p>
+<p>تتصرف الكتابات إلى الـ cache كالقراءات، إلا أنها تضبط أيضًا بتّة القذارة في سطر الـ cache المعدَّل. وعند إخلاء سطر قذر، يجب على الـ cache أن تكتب block البيانات المعدَّل إلى الـ memory قبل أن تتخلص منه.</p>
+<p>ولنفترض أن السيناريو الموصوف أعلاه يتتابع بعمليتَي وصول إضافيتين إلى الـ memory:</p>
 <ol>
 <li>كتابة إلى الـ address: 1111000001100000</li>
 <li>كتابة إلى الـ address: 1010000001100100</li>
 </ol>
-<span class="content-anchor" id="Fig12"></span><p id="fig-12"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-11-DirectExample5.webp" alt="النتيجة: hit، الـ line صالح والـ tag يطابق. اضبط بتّة القذارة على 1 عند الكتابة." id="FigDirectExample5"> الشكل 12. كتابة إلى الـ address 1111000001100000. الـ index 0000011 (السطر 3) صالح والـ tag (1111) يطابق، لذا يصيب الطلب. وبما أن هذا الـ access كتابة، تضبط الـ cache بتّة قذارة الـ line على 1.</p>
-<span class="content-anchor" id="Fig13"></span><p id="fig-13"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-12-DirectExample6.webp" alt="النتيجة: miss، الـ line صالح لكن الـ tag لا يطابق. احفظ block data الـ cache في الـ memory قبل إقصائها. اضبط بتّة القذارة على 1 عند الكتابة (مرة أخرى)." id="FigDirectExample6"> الشكل 13. كتابة إلى الـ address 1010000001100100. الـ index 0000011 (السطر 3) صالح لكن الـ tag لا يطابق، لذا يخفق الطلب. وبما أن الـ line الهدف صالح وقذار في آن واحد، يجب على الـ cache حفظ block الـ data الحالية في main memory قبل تحميل الجديدة. وهذا الـ access كتابة، لذا تضبط الـ cache بتّة قذارة الـ line المحمّل حديثاً على 1.</p>
-<p>في عمليتي الـ access الرابعة والسادسة في المثال، تُخلي الـ cache data لأن منطقتين من الـ memory تتنافسان على line الـ cache نفسه. وبعد ذلك، سنستكشف تصميمًا آخر للـ cache يهدف إلى تقليل هذا النوع من التنافس.</p>
+<span class="content-anchor" id="Fig12"></span><p id="fig-12"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-11-DirectExample5.webp" alt="النتيجة: hit، الـ line صالح والـ tag يطابق. اضبط بتّة القذارة على 1 عند الكتابة." id="FigDirectExample5"> الشكل 12. كتابة إلى العنوان 1111000001100000. جزء الـ index 0000011 (السطر 3) صالح، والـ tag (1111) مطابق، فيصيب الطلب. ولأن هذا الوصول كتابة، تضبط الـ cache بتّة قذارة السطر على 1.</p>
+<span class="content-anchor" id="Fig13"></span><p id="fig-13"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-12-DirectExample6.webp" alt="النتيجة: miss، الـ line صالح لكن الـ tag لا يطابق. احفظ block data الـ cache في الـ memory قبل إقصائها. اضبط بتّة القذارة على 1 عند الكتابة (مرة أخرى)." id="FigDirectExample6"> الشكل 13. كتابة إلى العنوان 1010000001100100. جزء الـ index 0000011 (السطر 3) صالح، لكن الـ tag غير مطابق، فيخفق الطلب. ولأن السطر الهدف صالح وقذر في الوقت نفسه، يجب على الـ cache أن تحفظ block البيانات القائم في الـ memory الرئيسية قبل أن تحمّل الجديد. وهذا الوصول كتابة، فتضبط الـ cache بتّة قذارة السطر المحمَّل حديثًا على 1.</p>
+<p>وفي عمليتَي الوصول الرابعة والسادسة من المثال، تُخلي الـ cache بياناتها لأن منطقتين من الـ memory تتنافسان على سطر الـ cache نفسه. وسنستكشف بعد ذلك تصميمًا آخر للـ cache يهدف إلى تقليل هذا النوع من التنافس.</p>
 <h3 id="1142-cache-misses-and-associative-designs-1142-إخفاقات-الذاكرة-المؤقتة-والتصاميم-الترابطية" dir="ltr">11.4.2. Cache Misses and Associative Designs <bdi dir="rtl">(11.4.2. إخفاقات الذاكرة المؤقتة والتصاميم الترابطية) <span class="content-anchor" id="_cache_misses_and_associative_designs"></span></bdi></h3>
-<p>يهدف مصممو الـ caches إلى تعظيم معدل الـ hit فيها لضمان أن أكبر عدد ممكن من طلبات الـ memory يمكنه تجنّب الذهاب إلى main memory. ومع أن الـ locality تبعث الأمل في تحقيق معدل hit جيد، لا يمكن للـ caches الحقيقية أن تتوقع الـ hit في كل access لأسباب متنوعة:</p>
+<p>يهدف مصمّمو الـ caches إلى تعظيم معدل الـ hit فيها، حتى يتجنّب أكبر عدد ممكن من طلبات الـ memory الذهاب إلى الـ memory الرئيسية. ومع أن الـ locality تبثّ الأمل في الوصول إلى معدل hit جيد، فإن الـ caches الحقيقية لا تستطيع أن تصيب في كل وصول، لأسباب متنوعة:</p>
 <ul>
-<li><strong>الـ misses الإجبارية</strong> أو <strong>misses البداية الباردة</strong> <span class="latin-unit" dir="ltr">(compulsory/cold-start misses)</span>: إذا لم يصل program إلى موقع memory (أو أي موقع قريب منه) أبدًا، فليس لديه أمل كبير في إيجاد data ذلك الموقع في الـ cache. ولذلك كثيرًا ما لا تستطيع الـ programs تجنّب الـ cache misses عند الـ access الأول إلى addresses memory جديدة.</li>
-<li><strong>misses السعة</strong> <span class="latin-unit" dir="ltr">(capacity misses)</span>: تخزّن الـ cache subset من main memory، ومثاليًا تخزّن <em>بالضبط</em> المجموعة الجزئية من الـ memory التي يستخدمها الـ program فعليًا. لكن إذا كان الـ program يستخدم فعليًا memory تزيد على ما يتسع له الـ cache، فلا يمكنه أن يجد <em>كل</em> الـ data التي يريدها فيها، ما يؤدي إلى misses.</li>
-<li><strong>misses التعارض</strong> <span class="latin-unit" dir="ltr">(conflict misses)</span>: لتقليل تعقيد إيجاد الـ data، تحدّ بعض تصاميم الـ caches من المواضع التي يمكن أن تقيم فيها الـ data، وقد تؤدي هذه القيود إلى misses. فمثلًا، حتى لو لم تكن الـ cache المُخطَّطة مباشرة ممتلئة بنسبة 100%، فقد ينتهي المطاف بالـ program إلى تخطيط عنواني متغيرين مستخدمين بكثرة إلى موقع الـ cache نفسه. وفي هذه الحالات، يُخلي كل access إلى أحد المتغيرين الآخر من الـ cache لأنهما يتنافسان على الـ line نفسه.</li>
+<li><strong>الـ misses الإجبارية</strong> أو <strong>misses البداية الباردة</strong> <span class="latin-unit" dir="ltr">(compulsory/cold-start misses)</span>: إذا لم يصل البرنامج إلى موضع في الـ memory (أو إلى أي موضع قريب منه) من قبل، فليس لديه أمل يُذكر في أن يجد بيانات ذلك الموضع في الـ cache. ولذلك تعجز البرامج كثيرًا عن تجنّب الـ cache misses عند أول وصول إلى عناوين memory جديدة.</li>
+<li><strong>misses السعة</strong> <span class="latin-unit" dir="ltr">(capacity misses)</span>: تخزّن الـ cache مجموعة جزئية من الـ memory الرئيسية، والمثالي أن تخزّن <em>بالضبط</em> المجموعة الجزئية التي يستخدمها البرنامج فعلًا. لكن إذا كان البرنامج يستخدم من الـ memory أكثر مما يتّسع له الـ cache، فإنه لا يستطيع أن يجد <em>كل</em> البيانات التي يريدها فيها، فيقع في misses.</li>
+<li><strong>misses التعارض</strong> <span class="latin-unit" dir="ltr">(conflict misses)</span>: لتقليل تعقيد إيجاد الـ data، تحدّ بعض تصاميم الـ caches من المواضع التي يمكن أن تقيم فيها الـ data، وقد تؤدي هذه القيود إلى misses. فمثلًا، قد ينتهي الأمر ببرنامج، حتى لو لم تكن الـ cache المُخطَّطة مباشرة ممتلئة تمامًا، إلى أن يخطّط عنوانَي متغيّرين كثيرَي الاستخدام إلى الموضع نفسه في الـ cache. وفي هذه الحالات، يُخلي كل وصول إلى أحد المتغيّرين الآخر من الـ cache، لأنهما يتنافسان على سطر الـ cache نفسه.</li>
 </ul>
-<p>ويعتمد التكرار النسبي لكل نوع من الـ misses على نمط access الـ program إلى الـ memory. لكن عمومًا، ومن دون زيادة حجم الـ cache، يؤثر تصميم الـ cache أساسًا في معدل misses التعارض. ومع أن الـ caches المُخطَّطة مباشرة أقل تعقيدًا من التصاميم الأخرى، فإنها تعاني من التعارضات أكثر من غيرها.</p>
-<p>وبديل الـ cache المُخطَّطة مباشرة memory <em>ترابطية</em>. فالتصميم الترابطي يمنح الـ cache مرونة الاختيار بين أكثر من موقع لـ storage منطقة من الـ memory. وحدسيًا، يقلل وجود خيارات storage أكثر من احتمال التعارضات، لكنه يزيد التعقيد أيضًا لأن مواقع أكثر يجب فحصها في كل access.</p>
-<p>وتتيح الـ cache <strong>fully associative (الترابطية الكاملة)</strong> لأي منطقة memory أن تحتل أي موقع cache. وتقدم الـ memories الترابطية الكاملة أكبر قدر من المرونة، لكنها تملك أيضًا أعلى تعقيد في البحث والإخلاء لأن كل موقع يجب النظر فيه في الوقت نفسه في أي عملية. ومع أن الـ memories الترابطية الكاملة قيّمة في بعض التطبيقات الصغيرة المتخصصة (مثل <a href="https://diveintosystems.org/book/C13-OS/vm.html#_making_page_accesses_faster">TLB</a>)، فإن تعقيدها العالي يجعلها غير مناسبة عمومًا لـ memory معالج عامة الغرض.</p>
-<p>وتحتل memories <strong>set associative (ترابط المجموعات)</strong> موقعًا وسطًا بين التصميمين المُخطَّط مباشرة والترابطي الكامل، ما يجعلها مناسبة جيدًا للمعالجات عامة الغرض. وفي memory ترابط المجموعات، تخطّط كل منطقة memory إلى <strong>cache set (مجموعة ذاكرة مؤقتة)</strong> واحدة بالضبط، لكن كل مجموعة تخزّن عدة lines cache. وعدد الـ lines المسموح به في المجموعة بُعد ثابت من أبعاد الـ cache، وتخزّن memories ترابط المجموعات عادةً من سطرين إلى ثمانية lines في المجموعة.</p>
+<p>ويتوقف التكرار النسبي لكل نوع من الـ misses على نمط وصول البرنامج إلى الـ memory. لكن تصميم الـ cache، عمومًا، لا يؤثر أساسًا، ما لم يتغيّر حجمه، إلا في معدل misses التعارض. ومع أن الـ caches المُخطَّطة مباشرة أقل تعقيدًا من التصاميم الأخرى، فإنها أكثرها معاناة من التعارضات.</p>
+<p>وبديل الـ cache المُخطَّطة مباشرة هو الـ cache <em>الترابطية</em>. فالتصميم الترابطي يمنح الـ cache مرونة الاختيار بين أكثر من موضع لتخزين منطقة من الـ memory. وبديهيًا، يقلّل تعدّد مواضع التخزين احتمال التعارض، لكنه يزيد التعقيد أيضًا، لأن مواضع أكثر يجب فحصها في كل وصول.</p>
+<p>وتتيح الـ cache <strong>fully associative (الترابطية الكاملة)</strong> لأي منطقة من الـ memory أن تحتل أي موضع في الـ cache. وتقدّم الـ caches الترابطية الكاملة أكبر قدر من المرونة، لكنها أيضًا الأعلى تعقيدًا في البحث والإخلاء، لأن كل موضع يجب أن يُنظر فيه في الوقت نفسه في أي عملية. ومع أن الـ caches الترابطية الكاملة قيّمة في بعض التطبيقات الصغيرة المتخصصة (مثل <a href="https://diveintosystems.org/book/C13-OS/vm.html#_making_page_accesses_faster">TLB</a>)، فإن تعقيدها العالي يجعلها غير مناسبة عمومًا لـ cache معالج عامة الغرض.</p>
+<p>وتحتل الـ caches <strong>set associative (ترابط المجموعات)</strong> موقعًا وسطًا بين التصميمين المُخطَّط مباشرة والترابطي الكامل، ما يجعلها مناسبة جيدًا للمعالجات عامة الغرض. وفي cache ترابط المجموعات، تخطّط كل منطقة من الـ memory إلى <strong>cache set (مجموعة ذاكرة مؤقتة)</strong> واحدة بالضبط، لكن كل مجموعة تخزّن عدة سطور cache. وعدد السطور المسموح به في المجموعة بُعد ثابت من أبعاد الـ cache، وتخزّن الـ caches الترابطية للمجموعات عادةً من سطرين إلى ثمانية سطور في المجموعة.</p>
 <h3 id="1143-set-associative-caches-1143-ذاكرات-ترابط-المجموعات-المؤقتة" dir="ltr">11.4.3. Set Associative Caches <bdi dir="rtl">(11.4.3. ذاكرات ترابط المجموعات المؤقتة) <span class="content-anchor" id="_set_associative_caches"></span></bdi></h3>
 <p>يقدم تصميم ترابط المجموعات تسوية جيدة بين التعقيد والتعارضات. فعدد الـ lines في المجموعة يحدّ عدد المواضع التي تحتاج الـ cache إلى فحصها أثناء البحث، كما أن مناطق memory متعددة تخطّط إلى المجموعة نفسها لا تثير misses تعارض إلا إذا امتلأت المجموعة كلها.</p>
 <p>وفي memory ترابط المجموعات، يخطّط جزء <em>الـ index</em> من address الـ memory الـ address إلى مجموعة واحدة من lines الـ cache. وعند إجراء بحث عن address، تفحص الـ cache كل line في المجموعة في الوقت نفسه. ويوضح <a href="#FigAssocLookup">الشكل 14</a> فحصي الـ tag وبت الصلاحية في cache ترابط المجموعات من مسلكين.</p>
@@ -412,11 +412,11 @@
 <li>كتابة إلى الـ address 1010000001100100</li>
 </ol>
 <h4 dir="ltr">Address Division <bdi dir="rtl">(تقسيم العنوان) <span class="content-anchor" id="_address_division_2"></span></bdi></h4>
-<p>ابدأ بتحديد كيفية تقسيم addresses الـ memory إلى أجزاء <em>الـ offset</em> و<em>الـ index</em> و<em>الـ tag</em>. وانظر إلى أجزاء الـ address من bits الدنيا إلى العليا (من اليمين إلى اليسار):</p>
+<p>ابدأ بتحديد كيفية تقسيم عناوين الـ memory إلى أجزاء <em>الـ offset</em> و<em>الـ index</em> و<em>الـ tag</em>. وانظر إلى أجزاء العنوان من البتات الدنيا إلى العليا، أي من اليمين إلى اليسار:</p>
 <ul>
-<li><em>الـ offset</em>: حجم block 32 بايتًا يعني أن bits الخمس اليمنى من الـ address <span class="latin-unit" dir="ltr">(log2 32 = 5)</span> تشكّل جزء الـ offset. وتتيح خمس بتات للإزاحة تحديد أي byte في الـ block تحديدًا فريدًا.</li>
-<li><em>الـ index</em>: cache فيها 64 مجموعة تعني أن bits الست التالية من الـ address <span class="latin-unit" dir="ltr">(log2 64 = 6)</span> تشكّل جزء الـ index. وتتيح ست بتات للفهرس تحديد كل مجموعة في الـ cache تحديدًا فريدًا.</li>
-<li><em>الـ tag</em>: يتألف الـ tag من أي بتات متبقية في الـ address لا تنتمي إلى الـ offset أو الـ index. وهنا، تبقى للـ address خمس بتات للوسم (16 - (5 + 6) = 5).</li>
+<li><em>الـ offset</em>: حجم block يساوي 32 بايتًا يعني أن البتات الخمس اليمنى من العنوان <span class="latin-unit" dir="ltr">(log2 32 = 5)</span> تشكّل جزء الـ offset. وتكفي خمس بتات للإزاحة لتحديد أي byte في الـ block تحديدًا فريدًا.</li>
+<li><em>الـ index</em>: cache فيها 64 مجموعة تعني أن البتات الست التالية من العنوان <span class="latin-unit" dir="ltr">(log2 64 = 6)</span> تشكّل جزء الـ index. وتكفي ست بتات للفهرس لتحديد كل مجموعة في الـ cache تحديدًا فريدًا.</li>
+<li><em>الـ tag</em>: يتألف الـ tag من البتات المتبقية في العنوان التي لا تنتمي إلى الـ offset أو الـ index. وهنا تبقى للعنوان خمس بتات للوسم (16 - (5 + 6) = 5).</li>
 </ul>
 <span class="content-anchor" id="Fig17"></span><p id="fig-17"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-16-AssocExample1.webp" alt="miss، كلا السطرين في المجموعة 3 غير صالح قبل الـ access. حدّث بتّة LRU إلى 1." id="FigAssocExample1"> الشكل 17. قراءة من الـ address 1010000001100100. كلا السطرين عند الـ index 000011 (المجموعة 3) غير صالح، لذا يخفق الطلب وتحمّل الـ cache الـ data من main memory. بتّة LRU للمجموعة هي 0، لذا تحمّل الـ cache الـ data في الـ line الأيسر وتُحدّث بتّة LRU إلى 1.</p>
 <span class="content-anchor" id="Fig18"></span><p id="fig-18"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-17-AssocExample2.webp" alt="hit، أحد سطري المجموعة صالح ويحمل وسماً مطابقاً." id="FigAssocExample2"> الشكل 18. قراءة من الـ address 1010000001100111. الـ line الأيسر عند الـ index 000011 (المجموعة 3) يحمل وسماً مطابقاً، لذا يصيب الطلب.</p>
@@ -424,7 +424,7 @@
 <span class="content-anchor" id="Fig20"></span><p id="fig-20"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-19-AssocExample4.webp" alt="miss، وسم أحد السطرين لا يطابق، والآخر غير صالح. حدّث بتّة LRU إلى 0." id="FigAssocExample4"> الشكل 20. قراءة من الـ address 1111000001100101. عند الـ index 000011 (المجموعة 3)، وسم أحد السطرين لا يطابق والـ line الآخر غير صالح، لذا يخفق الطلب. بتّة LRU للمجموعة هي 1، لذا تحمّل الـ cache الـ data في الـ line الأيمن وتُحدّث بتّة LRU إلى 0.</p>
 <span class="content-anchor" id="Fig21"></span><p id="fig-21"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-20-AssocExample5.webp" alt="hit، أحد السطرين الصالحين يحمل وسماً مطابقاً. اضبط بتّة القذارة للسطر على 1." id="FigAssocExample5"> الشكل 21. كتابة إلى الـ address 1111000001100000. الـ line الأيمن عند الـ index 000011 (المجموعة 3) صالح ويحمل وسماً مطابقاً، لذا يصيب الطلب. وبما أن هذا الـ access كتابة، تضبط الـ cache بتّة قذارة الـ line على 1. وتبقى بتّة LRU عند 0 دلالةً على أن الـ line الأيسر يظل الأقل استخداماً مؤخراً.</p>
 <span class="content-anchor" id="Fig22"></span><p id="fig-22"><img src="/arabic-cs-library/images/dive-into-systems/c11-memhierarchy-21-AssocExample6.webp" alt="hit، أحد السطرين الصالحين يحمل وسماً مطابقاً. اضبط بتّة القذارة للسطر على 1. حدّث بتّة LRU إلى 1." id="FigAssocExample6"> الشكل 22. كتابة إلى الـ address 1010000001100100. الـ line الأيسر عند الـ index 000011 (المجموعة 3) صالح ويحمل وسماً مطابقاً، لذا يصيب الطلب. وبما أن هذا الـ access كتابة، تضبط الـ cache بتّة قذارة الـ line على 1. وبعد الـ access إلى الـ line الأيسر، تضبط الـ cache بتّة LRU للسطر إلى 1.</p>
-<p>في هذا المثال، تسلسل الـ access نفسه إلى الـ memory الذي أنتج إخفاقَي تعارض في memory مُخطَّطة مباشرة لا يعاني أي تعارض في memory ترابط المجموعات من مسلكين.</p>
+<p>وفي هذا المثال، لا يعاني تسلسل الوصول نفسه إلى الـ memory، الذي أنتج إخفاقَي تعارض في cache مُخطَّطة مباشرة، أي تعارض في cache ترابط المجموعات من مسلكين.</p>
 <p>ولأن الـ caches تؤثر تأثيرًا كبيرًا في أداء الـ program، توفر معظم الأنظمة أدوات تنميط لقياس استخدام الـ program للـ cache. ومن هذه الأدوات وضع <code>cachegrind</code> في Valgrind، ويستخدمه هذا القسم لتقييم أداء الـ cache.</p>
 <p>فكّر في الـ program التالي الذي يولّد matrix رياضية عشوائية بحجم <em>N</em>×<em>N</em>:</p>
 <pre><code class="language-c"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;stdio.h&gt;</span></span>
@@ -676,21 +676,21 @@ $ <span class="hljs-built_in">cat</span> /sys/devices/system/cpu/cpu0/cache/inde
 <ol>
 <li>من الاقتراحات «Computer Organization and Design: The Hardware and Software Interface» لـ David A. Patterson وJohn L. Hennessy.</li>
 </ol>
-<p>استكشف هذا الفصل خصائص أجهزة الـ storage الحاسوبي ومقايضاتها بالنسبة إلى مقاييس رئيسية مثل زمن access الـ access والسعة التخزينية وزمن النقل والتكلفة. ولأن الأجهزة تجسّد مقايضات تصميمية وأدائية متباينة كثيرة، فإنها تشكّل بطبيعتها هرم memory يرتبها بحسب سعتها وزمن وصولها. وفي قمة الهرم، توفّر أجهزة الـ storage الأساسي مثل processor caches وmain memory الـ data للمعالج بسرعة مباشرةً، لكن سعتها محدودة. وفي أسفل الهرم، توفّر أجهزة الـ storage الثانوي مثل محركات الـ disks ذات الحالة الصلبة والـ disks الصلبة تخزينًا ضخمًا كثيفًا مقابل التضحية بالأداء.</p>
-<p>ولأن الأنظمة الحديثة تحتاج إلى سعة عالية وأداء جيد معًا، يبني مصممو الأنظمة حواسيب بصور storage متعددة. والأهم أن النظام يجب أن يدير أي جهاز storage يحتفظ بأي جزء معين من الـ data. وتهدف الأنظمة إلى storage الـ data المستخدمة فعليًا في أجهزة storage أسرع، وتنقل الـ data قليلة الاستخدام إلى أجهزة storage أبطأ.</p>
-<p>ولتحديد الـ data المستخدمة، تعتمد الأنظمة على أنماط access الـ programs إلى الـ data المعروفة بالـ locality. وتُظهر الـ programs نوعين مهمين من الـ locality:</p>
+<p>استكشف هذا الفصل خصائص أجهزة التخزين في الحاسوب ومقايضاتها في مقاييس رئيسية مثل زمن الوصول والسعة التخزينية وزمن النقل والتكلفة. ولأن الأجهزة تجسّد مقايضات تصميمية وأدائية متباينة كثيرة، فإنها تشكّل بطبيعتها هرمًا للـ memory يرتّبها بحسب سعتها وزمن الوصول إليها. وفي قمة الهرم تقدّم أجهزة التخزين الأساسي، مثل الـ caches في المعالج والـ memory الرئيسية، البيانات إلى المعالج بسرعة مباشرةً، لكن سعتها محدودة. وفي أسفله تقدّم أجهزة التخزين الثانوي، مثل محركات الأقراص ذات الحالة الصلبة والأقراص الصلبة، تخزينًا كثيفًا ضخمًا مقابل التضحية بالأداء.</p>
+<p>ولأن الأنظمة الحديثة تحتاج إلى سعة عالية وأداء جيد معًا، يبني مصمّمو الأنظمة حواسيب بأشكال متعددة من التخزين. والأهم أن على النظام أن يدير أي جهاز تخزين يحتفظ بأي جزء بعينه من البيانات. وتحرص الأنظمة على تخزين البيانات المستخدمة فعلًا في أجهزة أسرع، وتنقل البيانات قليلة الاستخدام إلى أجهزة أبطأ.</p>
+<p>ولتحديد البيانات المستخدمة، تعتمد الأنظمة على أنماط وصول البرامج إلى البيانات، وهي ما يُعرف بالـ locality. وتُظهر البرامج نوعين مهمين من الـ locality:</p>
 <ul>
-<li><em>الـ locality الزمنية</em>: تميل الـ programs إلى الـ access إلى الـ data نفسها مرارًا مع مرور الوقت.</li>
-<li><em>الـ locality المكانية</em>: تميل الـ programs إلى الـ access إلى data قريبة من data سبق الـ access إليها.</li>
+<li><em>الـ locality الزمنية</em>: تميل البرامج إلى الوصول إلى البيانات نفسها مرارًا مع مرور الوقت.</li>
+<li><em>الـ locality المكانية</em>: تميل البرامج إلى الوصول إلى بيانات قريبة من بيانات سبق الوصول إليها.</li>
 </ul>
-<p>وتعمل الـ locality أساسًا لـ processor caches، التي تخزّن subset صغيرة من main memory في storage سريع على شريحة المعالج مباشرةً. وعندما يحاول program الـ access إلى main memory، يتحقق المعالج أولًا من وجود الـ data في الـ cache؛ فإذا وجدها هناك، أمكنه تجنّب الرحلة الأكثر كلفة إلى main memory.</p>
-<p>وعندما يصدر program طلبًا لقراءة الـ memory أو الكتابة فيها، يقدّم address موقع الـ memory الذي يريد الـ access إليه. وتستخدم processor caches ثلاثة أجزاء من بتات address الـ memory لتحديد أي subset من main memory يخزّنها line cache:</p>
+<p>وتقوم الـ caches في المعالج على الـ locality: فهي تخزّن مجموعة جزئية صغيرة من الـ memory الرئيسية في تخزين سريع على شريحة المعالج مباشرةً. وعندما يحاول برنامج الوصول إلى الـ memory الرئيسية، يتحقق المعالج أولًا من وجود البيانات في الـ cache؛ فإن وجدها هناك أمكنه أن يتجنّب الرحلة الأكثر كلفة إليها.</p>
+<p>وعندما يصدر برنامج طلبًا لقراءة الـ memory أو الكتابة فيها، فإنه يقدّم عنوان موضع الـ memory الذي يريد الوصول إليه. وتستخدم الـ caches في المعالج ثلاثة أجزاء من بتات عنوان الـ memory لتحديد أي مجموعة جزئية من الـ memory الرئيسية يخزّنها سطر الـ cache:</p>
 <ol>
-<li>بتات <em>الـ index</em> الوسطى في الـ address تخطّط الـ address إلى موقع storage في الـ cache.</li>
-<li>بتات <em>الـ tag</em> العليا تحدد بشكل فريد أي subset من الـ memory يخزّنها موقع الـ cache.</li>
-<li>بتات <em>الـ offset</em> الدنيا تحدد أي bytes من الـ data المخزَّنة يريد الـ program الـ access إليها.</li>
+<li>بتات <em>الـ index</em> الوسطى في العنوان تخطّط العنوان إلى موضع تخزين في الـ cache.</li>
+<li>بتات <em>الـ tag</em> العليا تحدّد تحديدًا فريدًا أي مجموعة جزئية من الـ memory يخزّنها موضع الـ cache.</li>
+<li>بتات <em>الـ offset</em> الدنيا تحدّد أي bytes من البيانات المخزَّنة يريد البرنامج الوصول إليها.</li>
 </ol>
-<p>وأخيرًا، اختتم هذا الفصل ببيان كيف يمكن لأداة Cachegrind تمكين تنميط أداء الـ cache لـ program قيد التشغيل. فيحاكي Cachegrind تفاعل الـ program مع هرم الـ cache ويجمع إحصاءات عن استخدام الـ program للـ cache (مثل معدلات الإصابة والإخفاق).</p>
+<p>وأخيرًا خُتم هذا الفصل ببيان كيف تمكّن أداة Cachegrind من تنميط أداء الـ cache لبرنامج قيد التشغيل. فيحاكي Cachegrind تفاعل البرنامج مع هرم الـ cache، ويجمع إحصاءات عن استخدامه للـ cache (مثل معدلات الإصابة والإخفاق).</p>
 <ul>
 <li><a href="https://diveintosystems.org/exercises/dive-into-systems-exercises-14.html">جميع تمارين الفصل 11</a></li>
 </ul>
@@ -700,7 +700,7 @@ $ <span class="hljs-built_in">cat</span> /sys/devices/system/cpu/cpu0/cache/inde
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -708,8 +708,8 @@ $ <span class="hljs-built_in">cat</span> /sys/devices/system/cpu/cpu0/cache/inde
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

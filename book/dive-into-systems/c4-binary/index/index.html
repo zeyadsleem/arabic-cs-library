@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,10 +85,10 @@
 <p>في النظام <strong>binary (الثنائي)</strong>، تقابل كل إشارة <strong>bit (بتّة)</strong> واحدة (رقم ثنائي) من المعلومات: صفر أو واحد. وقد يثير الدهشة أن جميع الـ data يمكن تمثيلها باستخدام الأصفار والآحاد فقط. وبالطبع، كلما زاد تعقيد المعلومات، زاد عدد الـ bits اللازمة لتمثيلها. ولحسن الحظ، يتضاعف عدد الـ values الفريدة مع كل bit إضافية في تسلسل الـ bits، لذا يستطيع تسلسل من <em>N</em> bit تمثيل 2<em>N</em> value فريدة.</p>
 <p>يوضح <a href="#FigNumberOfBitsValues">الشكل 1</a> نمو عدد الـ values القابلة للتمثيل مع زيادة طول تسلسل الـ bits. يمكن لـ bit واحدة تمثيل <em>قيمتين</em>: 0 و1. ويمكن لبتّتين تمثيل <em>أربع</em> values: قيمتا الـ bit الواحدة مع صفر بادئ (00 و01)، وقيمتا الـ bit الواحدة مع واحد بادئ (10 و11). وينطبق النمط نفسه على أي bit إضافية توسّع تسلسل bits موجوداً: فقد تكون الـ bit الجديدة 0 أو 1، وفي كلتا الحالتين تمثّل الـ bits المتبقية نطاق الـ values نفسه الذي كانت تمثله قبل إضافة الـ bit الجديدة. وبذلك، تؤدي إضافة bits إضافية إلى زيادة عدد الـ values التي يستطيع التسلسل الجديد تمثيلها زيادة أُسّية.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c4-binary-0-NumberOfBitsValues.webp" alt="بـ bit واحدة يمكننا تمثيل قيمتين، وببتّتين نحصل على أربع values، وبثلاث bits يمكننا تمثيل ثماني values، وأربع bits تنتج 16 value متميّزة. وبشكل عام يمكننا تمثيل 2^N^ value بـN bit." id="FigNumberOfBitsValues"> الشكل 1. الـ values التي يمكن تمثيلها بـ bit واحدة إلى أربع bits. والـ bits المسطّر تحتها تقابل البادئة الآتية من الصف أعلاه.</p>
-<p>ولأن الـ bit الواحدة لا تمثّل معلومات كثيرة، تجمع أنظمة التخزين الـ bits عادةً في تسلسلات أطول لتخزين values أكثر أهمية. والتجميع الأكثر انتشاراً هو <strong>byte (البايت)</strong>، وهو مجموعة من ثماني bits. ويمثّل <strong>byte (البايت)</strong> الواحد 28 = 256 value فريدة (<span dir="ltr">0-255</span>) — وهو عدد كافٍ لعدّ حروف اللغة الإنجليزية ورموز الترقيم الشائعة. والـ bytes أصغر وحدة memory قابلة للعنونة في نظام الحاسوب، أي أن <strong>program (البرنامج)</strong> لا يستطيع طلب أقل من ثماني bits لتخزين متغيّر.</p>
+<p>ولأن الـ bit الواحدة لا تمثّل معلومات كثيرة، تجمع أنظمة التخزين الـ bits عادةً في تسلسلات أطول لتخزين قيم أكثر أهمية. والتجميع الأكثر انتشاراً هو <strong>byte (البايت)</strong>، وهو مجموعة من ثماني bits. ويمثّل <strong>byte (البايت)</strong> الواحد 28 = 256 value فريدة (<span dir="ltr">0-255</span>) — وهو عدد كافٍ لعدّ حروف اللغة الإنجليزية ورموز الترقيم الشائعة. والـ bytes أصغر وحدة memory قابلة للعنونة في نظام الحاسوب، أي أن <strong>program (البرنامج)</strong> لا يستطيع طلب أقل من ثماني bits لتخزين متغيّر.</p>
 <p>وتعرّف المعالجات الحديثة أيضاً <strong>word (الكلمة)</strong> عادةً بأنها 32 bit أو 64 bit، بحسب تصميم العتاد. ويحدد حجم word الحجم «الافتراضي» الذي يستخدمه عتاد النظام لنقل الـ data من مكوّن إلى آخر (مثلاً بين الذاكرة والسجلات). وهذه التسلسلات الأكبر ضرورية لتخزين الأعداد، لأن الـ programs كثيراً ما تحتاج إلى العدّ بما يتجاوز 256!</p>
 <p>إذا كنت قد برمجت بلغة C، فأنت تعرف أنه يجب <a href="https://diveintosystems.org/book/C1-C_intro/getting_started.html#_variables_and_c_numeric_types">الإعلان عن متغيّر قبل استخدامه</a>. وتُخبر هذه الإعلانات مصرّف C بخاصيتين مهمتين تتعلقان بالتمثيل binary للمتغيّر: عدد الـ bits المطلوب تخصيصها له، والطريقة التي ينوي الـ program تفسير تلك الـ bits بها. ومن الناحية المفاهيمية، عدد الـ bits أمر مباشر، إذ يبحث المصرّف ببساطة عن <a href="https://diveintosystems.org/book/C1-C_intro/getting_started.html#_c_numeric_types">عدد الـ bits المرتبط بالنوع المعلَن</a> (مثلاً، <code>char</code> بايت واحد) ويربط ذلك المقدار من <strong>memory (الذاكرة)</strong> بالمتغيّر. أما تفسير تسلسل الـ bits فهو أكثر إثارة مفاهيمياً. فكل الـ data في memory الحاسوب تُخزَّن كـ bits، لكن الـ bits لا معنى <em>جوهري</em> لها. فمثلاً، حتى بـ bit واحدة فقط، يمكنك تفسير قيمتي الـ bit بطرق مختلفة كثيرة: أعلى وأسفل، أسود وأبيض، نعم ولا، مفتوح ومغلق، إلخ.</p>
-<p>وتوسيع طول تسلسل الـ bits يوسّع نطاق تفسيراته. فمثلاً، يستخدم متغيّر <code>char</code> معيار <strong>encoding (الترميز)</strong> الأمريكي لتبادل المعلومات <span class="latin-unit" dir="ltr">(ASCII)</span> الذي يحدد كيفية مقابلة value ثنائية من ثماني bits بحروف اللغة الإنجليزية ورموز الترقيم. ويعرض <a href="#TabAscii">الجدول 1</a> مجموعة فرعية صغيرة من معيار ASCII (وللمرجع الكامل، شغّل <code>man ascii</code> في سطر الأوامر). ولا يوجد سبب خاص لمقابلة <strong>character (المحرف)</strong> <code>'X'</code> للـ value 01011000، فلا تتكلف عناء حفظ الجدول. والمهم أن كل program يخزّن حروفاً يتفق على تفسير تسلسلها binary، ولهذا يُعرَّف ASCII من لجنة معايير.</p>
+<p>وتوسيع طول تسلسل الـ bits يوسّع نطاق تفسيراته. فمثلاً، يستخدم متغيّر <code>char</code> معيار <strong>encoding (الترميز)</strong> الأمريكي لتبادل المعلومات <span class="latin-unit" dir="ltr">(ASCII)</span> الذي يحدد كيفية مقابلة قيمة ثنائية من ثماني bits بحروف اللغة الإنجليزية ورموز الترقيم. ويعرض <a href="#TabAscii">الجدول 1</a> مجموعة فرعية صغيرة من معيار ASCII (وللمرجع الكامل، شغّل <code>man ascii</code> في سطر الأوامر). ولا يوجد سبب خاص لمقابلة <strong>character (المحرف)</strong> <code>'X'</code> للـ value 01011000، فلا تتكلف عناء حفظ الجدول. والمهم أن كل برنامج يخزّن حروفًا يتفق على تفسير تسلسلها binary، ولهذا يُعرَّف ASCII من لجنة معايير.</p>
 <table id="TabAscii">
 <thead>
 <tr>
@@ -125,9 +125,9 @@
 </tr>
 </tbody>
 </table>
-<p>يمكن encoding أي معلومات إلى ثنائي، بما في ذلك data غنية مثل الرسومات والصوت. فمثلاً، لنفترض أن مخطط encoding صورة ما يحدد أن 00 و01 و10 و11 تقابل الألوان الأبيض والبرتقالي والأزرق والأسود. ويوضح <a href="#FigImageRepresentation">الشكل 2</a> كيف قد نستخدم استراتيجية encoding البسيطة هذه ذات البتّتين لرسم صورة بدائية لسمكة باستخدام 12 بايتاً فقط. وفي الجزء <span class="latin-unit" dir="ltr">(a)</span>، تقابل كل خلية من الصورة تسلسلاً من بتّتين. ويعرض الجزءان <span class="latin-unit" dir="ltr">(b)</span> و<span class="latin-unit" dir="ltr">(c)</span> encoding binary المقابل كتسلسلات من بتّتين و bytes على الترتيب. ورغم أن مخطط encoding في هذا المثال مبسّط لأغراض التعلّم، فإن الفكرة العامة شبيهة بما تستخدمه أنظمة الرسومات الحقيقية، وإن كانت تستخدم bits أكثر بكثير لمجموعة أوسع من الألوان.</p>
+<p>يمكن ترميز أي معلومات إلى ثنائي، بما في ذلك بيانات غنية مثل الرسومات والصوت. فمثلاً، لنفترض أن مخطط ترميز صورة ما يحدد أن 00 و01 و10 و11 تقابل الألوان الأبيض والبرتقالي والأزرق والأسود. ويوضح <a href="#FigImageRepresentation">الشكل 2</a> كيف قد نستخدم استراتيجية الترميز البسيطة هذه ذات البتّتين لرسم صورة بدائية لسمكة باستخدام 12 بايتاً فقط. وفي الجزء <span class="latin-unit" dir="ltr">(a)</span>، تقابل كل خلية من الصورة تسلسلاً من بتّتين. ويعرض الجزءان <span class="latin-unit" dir="ltr">(b)</span> و<span class="latin-unit" dir="ltr">(c)</span> encoding binary المقابل كتسلسلات من بتّتين و bytes على الترتيب. ورغم أن مخطط encoding في هذا المثال مبسّط لأغراض التعلّم، فإن الفكرة العامة شبيهة بما تستخدمه أنظمة الرسومات الحقيقية، وإن كانت تستخدم bits أكثر بكثير لمجموعة أوسع من الألوان.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c4-binary-1-ImageRepresentation.webp" alt="صورة سمكة بخلفية زرقاء (10)، وعين بيضاء (00)، وبؤبؤ أسود (11)، وجسم برتقالي (01)." id="FigImageRepresentation"> الشكل 2. <span class="latin-unit" dir="ltr">(a)</span> تمثيل الصورة، و<span class="latin-unit" dir="ltr">(b)</span> تمثيل الخلايا ببتّتين، و<span class="latin-unit" dir="ltr">(c)</span> تمثيل الـ bytes لصورة سمكة بسيطة.</p>
-<p>وبعد أن قدّمنا مخططي encoding للتو، قد يعني التسلسل binary نفسه، 01011010، الـ character <code>'Z'</code> لمحرّر نصوص، بينما قد يفسّره program رسومات كجزء من زعنفة ذيل سمكة. وأي التفسيرين صحيح يعتمد على السياق. ورغم أن الـ bits الأساسية هي نفسها، كثيراً ما يجد البشر بعض التفسيرات أسهل بكثير في الفهم من غيرها (مثلاً إدراك السمكة كخلايا ملوّنة لا كجدول بايتات).</p>
+<p>وبعد أن قدّمنا مخططي encoding للتو، قد يعني التسلسل binary نفسه، 01011010، الـ character <code>'Z'</code> لمحرّر نصوص، بينما قد يفسّره برنامج رسومات كجزء من زعنفة ذيل سمكة. وأي التفسيرين صحيح يعتمد على السياق. ورغم أن الـ bits الأساسية هي نفسها، كثيراً ما يجد البشر بعض التفسيرات أسهل بكثير في الفهم من غيرها (مثلاً إدراك السمكة كخلايا ملوّنة لا كجدول بايتات).</p>
 <p>يتناول ما تبقى من هذا الفصل أساساً تمثيل الأعداد الثنائية والتلاعب بها، لكن النقطة العامة جديرة بالتكرار: كل المعلومات تُخزَّن في memory الحاسوب كأصفار وآحاد، ويعود تفسير معنى تلك الـ bits إلى الـ programs أو الأشخاص الذين يشغّلونها.</p>
 <p>بعد أن رأينا أن <a href="https://diveintosystems.org/book/C4-Binary/index.html#_binary_and_data_representation">التسلسلات الثنائية يمكن تفسيرها بجميع أنواع الطرق غير العددية</a>، لنحوّل اهتمامنا إلى الأعداد. وتحديداً، سنبدأ بالأعداد <strong>unsigned (غير المؤشّرة)</strong> التي يمكن تفسيرها كصفر أو موجبة، لكنها لا تكون سالبة أبداً (فليس لها <em>إشارة</em>).</p>
 <h3 id="411-decimal-numbers-411-الأعداد-العشرية" dir="ltr">4.1.1. Decimal Numbers <bdi dir="rtl">(4.1.1. الأعداد العشرية) <span class="content-anchor" id="_decimal_numbers"></span></bdi></h3>
@@ -237,7 +237,7 @@
 <p><img src="/arabic-cs-library/images/dive-into-systems/c4-binary-1-UnsignedLine.webp" alt="يبدأ خط الأعداد غير المؤشّر اللانهائي من الصفر ويزداد بلا نهاية. أمّا خط الأعداد غير المؤشّر المحدود فيبدأ من 0 وينتهي عند value قصوى، ومحاولة الانتقال خارج أحد الطرفين تُلتفّ إلى الطرف الآخر." id="FigUnsignedLine"> الشكل 2. توضيح <span class="latin-unit" dir="ltr">(a)</span> خط أعداد غير مؤشّر لانهائي و<span class="latin-unit" dir="ltr">(b)</span> خط أعداد غير مؤشّر محدود. و«يلتف» الأخير عند كلا الطرفين (تجاوز).</p>
 <p>تُعرف محاولة تخزين value أكبر في متغيّر مما تسمح به مساحته باسم <strong>integer overflow (تجاوز العدد الصحيح)</strong>. ويؤجّل هذا الفصل تفاصيل التجاوز إلى <a href="https://diveintosystems.org/book/C4-Binary/overflow.html#_integer_overflow">قسم لاحق</a>. والآن، فكّر فيه كمعدّاد مسافات سيارة «يلتف» عائداً إلى الصفر إذا حاول الزيادة بما يتجاوز قيمته العظمى. وبالمثل، طرح واحد من صفر يعطي الـ value العظمى.</p>
 <p>عند هذه النقطة، يطرح السؤال الطبيعي عن النظام binary غير المؤشّر نفسه: «<em>ما أكبر value موجبة يمكن لـ N bit تخزينها؟</em>» وبعبارة أخرى، بالنظر إلى تسلسل من <em>N</em> bit جميعها 1، ما الـ value التي يمثلها التسلسل؟ وبالتفكير غير الرسمي في هذا السؤال، يُظهر تحليل <a href="https://diveintosystems.org/book/C4-Binary/index.html#_binary_and_data_representation">القسم السابق</a> أن <em>N</em> bit تعطي 2N تسلسل bits فريداً. ولأن أحد هذه التسلسلات يجب أن يمثّل العدد 0، فإن ذلك يترك 2N - 1 value موجبة تتراوح من 1 إلى 2N - 1. وبذلك يجب أن تكون الـ value العظمى لعدد ثنائي غير مؤشّر من <em>N</em> bit هي 2N - 1.</p>
-<p>فمثلاً، توفّر 8 bits 28 = 256 تسلسلاً فريداً. وأحد هذه التسلسلات، 0b00000000، محجوز للعدد 0، ما يترك 255 تسلسلاً لتخزين values موجبة. لذا يمثّل متغيّر من 8 bits الـ values الموجبة من 1 إلى 255، وأكبرها 255.</p>
+<p>فمثلاً، توفّر 8 bits 28 = 256 تسلسلاً فريداً. وأحد هذه التسلسلات، 0b00000000، محجوز للعدد 0، ما يترك 255 تسلسلاً لتخزين قيم موجبة. لذا يمثّل متغيّر من 8 bits القيم الموجبة من 1 إلى 255، وأكبرها 255.</p>
 <p>يُرجَّح أن تصادف كل من أسس الأعداد الثلاثة التي قدّمناها في هذا الفصل في سياقات مختلفة. وفي بعض الحالات، قد تحتاج إلى التحويل من أساس إلى آخر. يبدأ هذا القسم بعرض كيفية التحويل بين binary والست عشري، لأن هذين يترابطان بسهولة. وبعد ذلك، سنستكشف التحويلات من العشري وإليه.</p>
 <h3 id="421-converting-between-binary-and-hexadecimal-421-التحويل-بين-الثنائي-والست-عشري" dir="ltr">4.2.1. Converting Between Binary and Hexadecimal <bdi dir="rtl">(4.2.1. التحويل بين الثنائي والست عشري) <span class="content-anchor" id="_converting_between_binary_and_hexadecimal"></span></bdi></h3>
 <p>ولأن أساسي binary والست عشري كلاهما قوة للعدد 2، فإن التحويل بينهما مباشر نسبياً. وتحديداً، يحمل كل رقم ست عشري إحدى 16 value فريدة، وتمثّل أربع bits أيضاً 24 = 16 value فريدة، ما يجعل قوتهما التعبيرية متكافئة. يعدّد <a href="#TabHexBinary">الجدول 1</a> المقابلة واحداً لواحد بين أي تسلسل من أربع bits وأي رقم ست عشري واحد.</p>
@@ -1142,7 +1142,7 @@ Address: 0x7ffc0a23492b, Value: AA
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1150,8 +1150,8 @@ Address: 0x7ffc0a23492b, Value: AA
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

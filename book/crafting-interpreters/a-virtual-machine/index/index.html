@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -481,11 +481,11 @@ print -a; // -1.2.
 <p>عدنا إلى حلقة الشيفرة بايت، فهي تنفّذ هكذا:</p>
 <p>^code op-binary <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>الفرق الوحيد بين هذه التعليمات الأربع هو مُعامَل C الأساسي الذي تستخدمه في النهاية
-لدمج المُعامَلين عليهما. وحول ذلك التعبير الحسابي الأساسي توجد <strong>boilerplate (شيفرة شكلية)</strong>
+لدمج المُعامَلين عليهما. وحول ذلك التعبير الحسابي الأساسي توجد <strong>boilerplate (شيفرة متكرّرة)</strong>
 تسحب القيم من المكدّس وتدفع النتيجة. وحين نضيف الأنواع الديناميكية لاحقًا، ستنمو تلك
-الشيفرة الشكلية. ولتجنّب تكرار تلك الشيفرة أربع مرات، لفّفتُها في ماكرو.</p>
+الشيفرة المتكرّرة. ولتجنّب تكرار تلك الشيفرة أربع مرات، لفّفتُها في ماكرو.</p>
 <p>^code binary-op <span class="latin-unit" dir="ltr">(1 before, 2 after)</span></p>
-<p>أعترف بأنّ هذا <span name="operator">استخدام مغامر</span> إلى حدٍّ ما لـ C <strong>preprocessor (المُعالِج الأولي)</strong>. تردّدت في فعل ذلك، لكنك
+<p>أعترف بأنّ هذا <span name="operator">استخدام مغامر</span> إلى حدٍّ ما لـ C <strong>preprocessor (المعالج المسبق)</strong>. تردّدت في فعل ذلك، لكنك
 ستكون شاكرًا في فصول لاحقة حين نحتاج إلى إضافة فحص النوع لكل معامَل عليه وأمورًا أخرى.
 سيكون عبئًا أن أمشي معك في الشيفرة نفسها أربع مرات.</p>
 <aside name="operator">
@@ -654,7 +654,7 @@ name="lua">Lua 5.0</span>، انتقل المنفّذون إلى مجموعة ت
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -662,8 +662,8 @@ name="lua">Lua 5.0</span>، انتقل المنفّذون إلى مجموعة ت
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

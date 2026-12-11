@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -857,7 +857,7 @@ two_d_array = <span class="hljs-built_in">malloc</span>(<span class="hljs-keywor
 <span class="hljs-comment">// space available in the dst array); size_t is an unsigned integer type</span>
 <span class="hljs-type">char</span> *<span class="hljs-title function_">strncpy</span><span class="hljs-params">(<span class="hljs-type">char</span> *dst, <span class="hljs-type">char</span> *src, <span class="hljs-type">size_t</span> size)</span>;
 </code></pre>
-<p>استخدام الـ function <code>strcpy</code> غير آمن في الحالات التي قد تكون فيها string المصدر أطول من السعة الكلية لstring الوجهة. وفي هذه الحالة، ينبغي استخدام <code>strncpy</code>. ويوقف الوسيط <code>size</code> الـ function <code>strncpy</code> عن نسخ أكثر من <code>size</code> محرفاً من string <code>src</code> إلى string <code>dst</code>. وعندما يكون طول string <code>src</code> أكبر من أو يساوي <code>size</code>، تنسخ <code>strncpy</code> الـ characters <code>size</code> الأولى من <code>src</code> إلى <code>dst</code> ولا تضيف محرفاً فارغاً إلى نهاية <code>dst</code>. ونتيجةً لذلك، ينبغي للمبرمج إضافة character فارغ صراحةً إلى نهاية <code>dst</code> بعد استدعاء <code>strncpy</code>.</p>
+<p>لا يُؤمَن استخدام الـ function <code>strcpy</code> عندما يكون string المصدر أطول من السعة الكلية لـ string الوجهة، وفي هذه الحالة ينبغي استخدام <code>strncpy</code>. فوسيط <code>size</code> في <code>strncpy</code> يمنعها من نسخ أكثر من <code>size</code> محرفًا من string المصدر <code>src</code> إلى string الوجهة <code>dst</code>. وعندما يكون طول <code>src</code> مساويًا لـ <code>size</code> أو أكبر منه، تنسخ <code>strncpy</code> المحارف الـ <code>size</code> الأولى من <code>src</code> إلى <code>dst</code>، لكنها لا تضيف محرفًا فارغًا في نهاية <code>dst</code>. لذلك ينبغي للمبرمج أن يضيف محرفًا فارغًا صراحةً إلى نهاية <code>dst</code> بعد استدعاء <code>strncpy</code>.</p>
 <p>وفيما يلي بعض الاستخدامات المثالية لهذه الـ functions في program:</p>
 <pre><code class="language-c"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;stdio.h&gt;</span></span>
 <span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;stdlib.h&gt;</span></span>
@@ -2643,7 +2643,7 @@ $ gcc -m32 -o myprog myfunc.o main.c
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2651,8 +2651,8 @@ $ gcc -m32 -o myprog myfunc.o main.c
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

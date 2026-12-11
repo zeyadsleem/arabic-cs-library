@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -158,7 +158,7 @@
 <blockquote>
 <p>الـ function <code>silly</code> عند تشغيلها بالقيمة <code>a = INT_MAX</code> مثال على السلوك غير المعرَّف. لاحظ أن المخرجات غير المتسقة التي ينتجها الـ compiler ليست عيبًا في تصميمه ولا نتيجة لاستخدام الـ optimization flags. فالـ compilers مصممة تحديدًا لاتباع مواصفة اللغة. ولا يحدد معيار لغة C ما ينبغي للـ compiler فعله عند مصادفته سلوكًا غير معرَّف؛ فقد ينهار البرنامج، أو يفشل في التصريف، أو يولّد نتائج غير متسقة أو غير صحيحة. وفي نهاية الأمر، المبرمج مسؤول عن تحديد السلوك غير المعرَّف في الشيفرة وإزالته. وما إذا كان ينبغي لـ <code>silly</code> أن تعيد 0 أو 1 أو قيمة أخرى قرار يجب أن يتخذه المبرمج في النهاية. ولمعرفة المزيد عن السلوك غير المعرَّف والمسائل المرتبطة به في برامج C، زر الأسئلة الشائعة حول C2 أو مدونة John Regehr1. يمكن أن تكون الـ pointers مشكِلة</p>
 </blockquote>
-<p>تذكّر أن الـ compiler يجري تحويلات تُبقي السلوك الجوهري للبرنامج المصدر دون تغيير. وإذا كان التحويل ينطوي على خطر تغيير سلوك البرنامج، فلن يجريه الـ compiler. ويصح هذا بصفة خاصة في حالة <strong>memory aliasing (تراكب أسماء الذاكرة)</strong> حيث يشير two pointers مختلفان إلى العنوان نفسه في الذاكرة. وكمثال، فكّر في الـ function التالية <code>shiftAdd</code> التي تأخذ pointerي عددين صحيحين كمُعامِليها. وتضرب الـ function العدد الأول في 10 وتضيف إليه العدد الثاني. فإذا مُرِّرت لـ function <code>shiftAdd</code> العددان 5 و6، كان الناتج 56.</p>
+<p>تذكّر أن الـ compiler يجري تحويلات تُبقي السلوك الجوهري للبرنامج المصدر دون تغيير. وإذا كان التحويل ينطوي على خطر تغيير سلوك البرنامج، فلن يجريه الـ compiler. ويصح هذا بصفة خاصة في حالة <strong>memory aliasing (تراكب أسماء الذاكرة)</strong> حيث يشير مؤشّران مختلفان إلى العنوان نفسه في الذاكرة. وكمثال، فكّر في الـ function التالية <code>shiftAdd</code> التي تأخذ pointerي عددين صحيحين كمُعامِليها. وتضرب الـ function العدد الأول في 10 وتضيف إليه العدد الثاني. فإذا مُرِّرت لـ function <code>shiftAdd</code> العددان 5 و6، كان الناتج 56.</p>
 <p><strong>الجدول 1. مقارنة بين two functions تضرب الأولى العدد الأول في 10 وتضيف إليه الثاني. متاح على <a href="https://diveintosystems.org/book/C12-CodeOpt/_attachments/shiftadd.c">هذا الرابط</a>.</strong></p>
 <p><strong>نسخة غير مُحسَّنة</strong></p>
 <pre><code class="language-c"><span class="hljs-type">void</span> <span class="hljs-title function_">shiftAdd</span><span class="hljs-params">(<span class="hljs-type">int</span> *a, <span class="hljs-type">int</span> *b)</span>{
@@ -299,7 +299,7 @@ shiftAddOpt produces: 55
 <li>John Regehr. &quot;A Guide to Undefined Behavior in C and C++, Part 1&quot;. <a href="https://blog.regehr.org/archives/213">https://blog.regehr.org/archives/213</a></li>
 <li>C FAQ. &quot;comp.lang.c FAQ list: Question 11.33&quot;. <a href="http://c-faq.com/ansi/undef.html">http://c-faq.com/ansi/undef.html</a></li>
 </ol>
-<p><em>«المشكلة الحقيقية أن المبرمجين أنفقوا وقتًا أطول مما ينبغي في القلق على الكفاءة في المواضع والأوقات الخطأ؛ فpremature optimization أصل كل الشرور (أو معظمه على الأقل) في البرمجة.»</em> - Don Knuth، <em>The Art of Computer Programming</em></p>
+<p><em>«المشكلة الحقيقية أن المبرمجين أنفقوا وقتًا أطول مما ينبغي في القلق على الكفاءة في المواضع والأوقات الخطأ؛ فالتحسين المبكّر <span class="latin-unit" dir="ltr">(premature optimization)</span> أصل كل الشرور (أو معظمه على الأقل) في البرمجة.»</em> - Don Knuth، <em>The Art of Computer Programming</em></p>
 <p>من أكبر مخاطر الـ code optimization مفهوم <strong>premature optimization (التحسين المبكر)</strong>. ويحدث premature optimization عندما يحاول المبرمج التحسين بناءً على «إحساس حدسي» بمكان حدوث أوجه قصور الأداء، لا بناءً على بيانات. وكلما أمكن، من المهم قياس زمن تشغيل أجزاء مختلفة من الشيفرة على مدخلات مختلفة <em>قبل</em> بدء التحسين لتحديد <strong>hot spots (نقاط السخونة)</strong>، أي المناطق في البرنامج التي تحدث فيها أكبر كمية من الـ instructions.</p>
 <p>لمعرفة كيفية تحسين <a href="https://diveintosystems.org/book/C12-CodeOpt/_attachments/optExample.c">optExample.c</a>، لنبدأ بإلقاء نظرة أقرب على الـ function <code>main</code>:</p>
 <pre><code class="language-c"><span class="hljs-type">int</span> <span class="hljs-title function_">main</span><span class="hljs-params">(<span class="hljs-type">int</span> argc, <span class="hljs-type">char</span> **argv)</span> {
@@ -893,7 +893,7 @@ Found 348513 primes (0.122245 s)
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -901,8 +901,8 @@ Found 348513 primes (0.122245 s)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

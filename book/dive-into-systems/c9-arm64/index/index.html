@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -105,14 +105,14 @@ aarch64
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 }
 </code></pre>
-<p>لتصريف هذه الـ code، استخدم الأمر التالي:</p>
+<p>لتصريف هذه الشيفرة، استخدم الأمر التالي:</p>
 <pre><code class="language-bash">$ gcc -o adder adder.c
 </code></pre>
-<p>بعد ذلك، لنعرض تجميع هذه الـ code المقابل باستخدام الأمر <code>objdump</code>:</p>
+<p>بعد ذلك، لنعرض تجميع هذه الشيفرة المقابل باستخدام الأمر <code>objdump</code>:</p>
 <pre><code class="language-bash">$ objdump -d adder &gt; output
 $ less output
 </code></pre>
-<p>ابحث عن مقطع الـ code المرتبط بـ <code>adder2</code> بكتابة <code>/adder</code> أثناء فحص الملف <code>output</code> باستخدام <code>less</code>. وينبغي أن يبدو المقطع المرتبط بـ <code>adder</code> مشابهًا لما يلي:</p>
+<p>ابحث عن مقطع الشيفرة المرتبط بـ <code>adder2</code> بكتابة <code>/adder</code> أثناء فحص الملف <code>output</code> باستخدام <code>less</code>. وينبغي أن يبدو المقطع المرتبط بـ <code>adder</code> مشابهًا لما يلي:</p>
 <p>مخرجات التجميع للـ function <code>adder2</code></p>
 <pre><code>0000000000000724 &lt;adder2&gt;:
  724:   d10043ff        sub     sp, sp, #0x10
@@ -123,8 +123,8 @@ $ less output
  738:   d65f03c0        ret
 </code></pre>
 <p>لا تقلق إن لم تفهم ما يجري بعد؛ فسنغطي لغة التجميع بمزيد من التفصيل في الأقسام القادمة. ولنفحص الآن بنية هذه الـ instructions الفردية.</p>
-<p>يحتوي كل سطر في المثال السابق على address <strong>instruction (التعليمة)</strong> ذي الستة وستين بتًا في memory <strong>program (البرنامج)</strong> (مختصرًا إلى أقل ثلاثة أرقام لتوفير المساحة)، والـ bytes المقابلة للـ instruction، والتمثيل النصي للـ instruction نفسها. فمثلًا، <code>d10043ff</code> هو تمثيل الـ code الآلية للـ instruction <code>sub sp, sp, #0x10</code>، وتقع الـ instruction عند <strong>address (العنوان)</strong> <code>0x724</code> في memory الـ code. لاحظ أن <code>0x724</code> اختصار للـ address الكامل بستة وستين بتًا المرتبط بـ instruction <code>sub sp, sp #0x10</code>؛ إذ يحذف <code>objdump</code> الأصفار البادئة تسهيلًا للقراءة.</p>
-<p>من المهم ملاحظة أن سطرًا واحدًا من code C كثيرًا ما يُترجَم إلى instructions متعددة في لغة التجميع. فالعملية <code>a + 2</code> ممثَّلة بالـ instructions الثلاث عند addresses memory الـ code <code>0x728</code> حتى <code>0x730</code>: <code>str w0, [sp, #12]</code> و<code>ldr w0, [sp, #12]</code> و<code>add w0, w0, #0x2</code>.</p>
+<p>يحتوي كل سطر في المثال السابق على <strong>instruction (التعليمة)</strong> ذات الستة وستين بتًا في <strong>program (البرنامج)</strong> (مختصرًا إلى أقل ثلاثة أرقام لتوفير المساحة)، وعلى الـ bytes المقابلة لها، وعلى تمثيلها النصي. فمثلًا، <code>d10043ff</code> هو تمثيل الـ code الآلية للـ instruction <code>sub sp, sp, #0x10</code>، وتقع الـ instruction عند <strong>address (العنوان)</strong> <code>0x724</code> في memory الـ code. لاحظ أن <code>0x724</code> اختصار للـ address الكامل بستة وستين بتًا المرتبط بـ instruction <code>sub sp, sp #0x10</code>؛ إذ يحذف <code>objdump</code> الأصفار البادئة تسهيلًا للقراءة.</p>
+<p>من المهم ملاحظة أن سطرًا واحدًا من شيفرة C كثيرًا ما يُترجَم إلى تعليمات متعددة في لغة التجميع. فالعملية <code>a + 2</code> ممثَّلة بالـ instructions الثلاث عند addresses memory الـ code <code>0x728</code> حتى <code>0x730</code>: <code>str w0, [sp, #12]</code> و<code>ldr w0, [sp, #12]</code> و<code>add w0, w0, #0x2</code>.</p>
 <p><strong>تحذير — قد يختلف التجميع الناتج لديك!</strong></p>
 <blockquote>
 <p>إذا كنت تصرّف شيفرتك معنا، فقد تلاحظ أن بعض أمثلة التجميع لديك تبدو مختلفة. فالـ instructions الدقيقة التي يُخرجها المصرّف تعتمد على إصدار المصرّف المولِّد، والمعمارية الدقيقة، ونظام التشغيل الأساسي. وقد أُنتجت معظم أمثلة التجميع في هذا الفصل على جهاز Raspberry Pi 3B+ يعمل بنظام Ubuntu Mate بستة وستين بتًا وباستخدام GCC. وإذا استخدمت نظام تشغيل مختلفًا أو مصرّفًا مختلفًا أو جهاز Raspberry Pi أو حاسوبًا أحادي اللوحة مختلفًا، فقد تختلف مخرجات التجميع لديك.</p>
@@ -134,10 +134,10 @@ $ less output
 <p>تذكّر أن <strong>register (السجل)</strong> وحدة تخزين بحجم الكلمة تقع مباشرة على المعالج. ويملك معالج ARMv8 ما مجموعه 31 سجلًا لتخزين data عامة الغرض بستة وستين بتًا: من <code>x0</code> إلى <code>x30</code>. ومع أن الـ program قد يفسّر محتويات <strong>register (السجل)</strong> أعدادًا صحيحة أو addresses، فإن الـ register نفسه لا يميّز بينها. ويمكن للـ programs القراءة من الـ registers الـ31 كلها والكتابة فيها.</p>
 <p>وتحدد معمارية ARMv8-A أيضًا registers خاصة الغرض. وأول سجلين جديران بالملاحظة هما register <strong>pointer المكدّس</strong> (<code>sp</code>) وسجل <strong>عدّاد الـ program</strong> (<code>pc</code>). ويحتفظ المصرّف بسجل <code>sp</code> للحفاظ على تخطيط مكدّس الـ program. ويشير register <code>pc</code> إلى الـ instruction التالية التي سينفذها المعالج؛ وخلافًا للـ registers الأخرى، لا يمكن للـ programs الكتابة مباشرة في register <code>pc</code>. ثم هناك <strong>register الصفر</strong> <code>zr</code> الذي يخزّن الـ value 0 بشكل دائم، ولا يفيد إلا كسجل مصدر.</p>
 <h3 id="912-advanced-register-notation-912-تدوين-السجلات-المتقدم" dir="ltr">9.1.2. Advanced Register Notation <bdi dir="rtl">(9.1.2. تدوين السجلات المتقدم) <span class="content-anchor" id="_advanced_register_notation"></span></bdi></h3>
-<p>ولأن ARMv8-A امتداد لمعمارية ARMv7-A باثنين وثلاثين بتًا، توفّر مجموعة instructions A64 آليات للوصول إلى الأجزاء الدنيا البالغة 32 بتًا من كل register من الـ registers عامة الغرض، أي من <code>w0</code> إلى <code>w30</code>. ويعرض <a href="#Registera64">الشكل 1</a> تخطيطًا نموذجيًا للسجل <code>x0</code>. وإذا خُزّنت data باثنين وثلاثين بتًا في الـ register المكوّن <code>w0</code>، فإن الجزء الأعلى البالغ 32 بتًا من الـ register يصبح غير قابل للوصول ويُصفَّر.</p>
+<p>ولأن ARMv8-A امتداد لمعمارية ARMv7-A باثنين وثلاثين بتًا، توفّر مجموعة تعليمات A64 آليات للوصول إلى الأجزاء الدنيا البالغة 32 بتًا من كل register من الـ registers عامة الغرض، أي من <code>w0</code> إلى <code>w30</code>. ويعرض <a href="#Registera64">الشكل 1</a> تخطيطًا نموذجيًا للسجل <code>x0</code>. وإذا خُزّنت data باثنين وثلاثين بتًا في الـ register المكوّن <code>w0</code>، فإن الجزء الأعلى البالغ 32 بتًا من الـ register يصبح غير قابل للوصول ويُصفَّر.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c9-arm64-0-register.webp" alt="الـ register المكوّن w0 باثنين وثلاثين بتًا وعلاقته بالـ register x0 بستة وستين بتًا" id="Registera64"> الشكل 1. تخطيط الـ registers المكوّنة للسجل %x0. <strong>تحذير — قد يختار المصرّف الـ registers المكوّنة بحسب النوع</strong></p>
 <blockquote>
-<p>عند قراءة code التجميع، تذكّر أن المصرّف يستخدم عادةً الـ registers بستة وستين بتًا عند التعامل مع values بستة وستين بتًا (مثل المؤشرات أو النوع <code>long</code>)، ويستخدم الـ registers المكوّنة باثنين وثلاثين بتًا عند التعامل مع أنواع باثنين وثلاثين بتًا (مثل <code>int</code>). وفي A64، من الشائع جدًا أن تختلط الـ registers المكوّنة باثنين وثلاثين بتًا بالـ registers الكاملة بستة وستين بتًا. فمثلًا، في function <code>adder2</code> المعروضة سابقًا، يشير المصرّف إلى الـ register المكوّن <code>w0</code> بدلًا من <code>x0</code> لأن النوع <code>int</code> يشغل عادةً 32 بتًا (أربعة بايتات) في الأنظمة بستة وستين بتًا. ولو كانت function <code>adder2</code> تملك مُعامِلًا من النوع <code>long</code> بدلًا من <code>int</code>، لخزّن المصرّف <code>a</code> في الـ register <code>x0</code> بدلًا من الـ register المكوّن <code>w0</code>.</p>
+<p>عند قراءة شيفرة التجميع، تذكّر أن المصرّف يستخدم عادةً الـ registers بستة وستين بتًا عند التعامل مع values بستة وستين بتًا (مثل المؤشرات أو النوع <code>long</code>)، ويستخدم الـ registers المكوّنة باثنين وثلاثين بتًا عند التعامل مع أنواع باثنين وثلاثين بتًا (مثل <code>int</code>). وفي A64، من الشائع جدًا أن تختلط الـ registers المكوّنة باثنين وثلاثين بتًا بالـ registers الكاملة بستة وستين بتًا. فمثلًا، في function <code>adder2</code> المعروضة سابقًا، يشير المصرّف إلى الـ register المكوّن <code>w0</code> بدلًا من <code>x0</code> لأن النوع <code>int</code> يشغل عادةً 32 بتًا (أربعة بايتات) في الأنظمة بستة وستين بتًا. ولو كانت function <code>adder2</code> تملك مُعامِلًا من النوع <code>long</code> بدلًا من <code>int</code>، لخزّن المصرّف <code>a</code> في الـ register <code>x0</code> بدلًا من الـ register المكوّن <code>w0</code>.</p>
 </blockquote>
 <p>وللقراء المطلعين سابقًا على مجموعة instructions A32، من المهم ملاحظة أن الـ registers عامة الغرض باثنين وثلاثين بتًا من <code>r0</code> إلى <code>r12</code> في A32 تقابل الـ registers المكوّنة في A64 من <code>w0</code> إلى <code>w12</code>. وتضاعف مجموعة instructions A64 عدد الـ registers المتاحة أكثر من الضعف.</p>
 <h3 id="913-instruction-structure-913-بنية-التعليمة" dir="ltr">9.1.3. Instruction Structure <bdi dir="rtl">(9.1.3. بنية التعليمة) <span class="content-anchor" id="_instruction_structure"></span></bdi></h3>
@@ -266,7 +266,7 @@ $ less output
 </tr>
 </tbody>
 </table>
-<p>في <a href="#Operandsa64">الجدول 1</a>، يشير التدوين <code>x0</code> إلى الـ value المخزَّنة في الـ register <code>x0</code> بستة وستين بتًا، بينما يشير <code>w3</code> إلى value باثنين وثلاثين بتًا مخزَّنة في الـ register المكوّن <code>w3</code>. ويشير المُعامِل <code>[x0]</code> إلى أنه ينبغي التعامل مع الـ value داخل <code>x0</code> كـ address، وإلغاء الإشارة (البحث) عن الـ value عند ذلك الـ address. لذلك يقابل المُعامِل <code>[x0]</code> التعبير *<span class="latin-unit" dir="ltr">(0x804)</span> أو الـ value 0xCA. ويمكن دمج عملية على register باثنين وثلاثين بتًا مع register بستة وستين بتًا باستخدام instruction توسيع إشارة الكلمة (<code>SXTW</code>). وعلى ذلك، يوسّع <code>[x0, w3, SXTW]</code> إشارة <code>w3</code> إلى value بستة وستين بتًا قبل إضافتها إلى <code>x0</code> وexecution بحث في الـ memory. وأخيرًا، تتيح أنواع الـ memory المُقاسة حساب الـ offsets باستخدام offset يسارية <span class="latin-unit" dir="ltr">(left shift)</span>.</p>
+<p>في <a href="#Operandsa64">الجدول 1</a>، يشير التدوين <code>x0</code> إلى القيمة المخزَّنة في الـ register <code>x0</code> بستة وستين بتًا، بينما يشير <code>w3</code> إلى قيمة باثنين وثلاثين بتًا مخزَّنة في السجل المكوّن <code>w3</code>. ويشير المُعامِل <code>[x0]</code> إلى أنه ينبغي التعامل مع الـ value داخل <code>x0</code> كـ address، وإلغاء الإشارة (البحث) عن الـ value عند ذلك الـ address. لذلك يقابل المُعامِل <code>[x0]</code> التعبير *<span class="latin-unit" dir="ltr">(0x804)</span> أو الـ value 0xCA. ويمكن دمج عملية على register باثنين وثلاثين بتًا مع register بستة وستين بتًا باستخدام instruction توسيع إشارة الكلمة (<code>SXTW</code>). وعلى ذلك، يوسّع <code>[x0, w3, SXTW]</code> إشارة <code>w3</code> إلى value بستة وستين بتًا قبل إضافتها إلى <code>x0</code> وexecution بحث في الـ memory. وأخيرًا، تتيح أنواع الـ memory المُقاسة حساب الـ offsets باستخدام offset يسارية <span class="latin-unit" dir="ltr">(left shift)</span>.</p>
 <p>وثمة ملاحظات مهمة قليلة قبل المتابعة. فعلى الرغم من أن <a href="#Operandsa64">الجدول 1</a> يعرض كثيرًا من صيغ المُعامِلات الصحيحة، فلا يمكن استخدام جميع الصيغ بالتبادل في كل الظروف.</p>
 <p>وبالتحديد:</p>
 <ul>
@@ -316,7 +316,7 @@ add     w0, w0, #0x2
 <li>تحميل الـ value <em>من</em> موقع الـ memory <code>sp</code> + 12 (أو <code>*(sp + 12)</code>) إلى الـ register <code>w0</code>.</li>
 <li>إضافة الـ value 0x2 إلى الـ register <code>w0</code>، وتخزين الناتج في الـ register <code>w0</code> (أو <code>w0</code> = <code>w0</code> + 0x2).</li>
 </ul>
-<p>وتساعد التعليمتان <code>add</code> و<code>sub</code> المعروضتان في <a href="#Basica64">الجدول 1</a> أيضًا في الحفاظ على تنظيم مكدّس الـ program (أي <strong>مكدّس النداء</strong>). وتذكّر أن <strong>pointer المكدّس</strong> (<code>sp</code>) محجوز لدى المصرّف لإدارة مكدّس النداء. وتذكّر أيضًا من مناقشتنا السابقة عن <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a> أن مكدّس النداء يخزّن عادةً الـ variables المحلية والمُعامِلات ويساعد الـ program في تتبّع تنفيذه (انظر <a href="#ProgramMemorya64">الشكل 1</a>). وفي أنظمة ARM، ينمو مكدّس الـ execution نحو addresses <em>أدنى</em>. وكما في جميع بنى data المكدّس، تحدث العمليات عند «قمة» مكدّس النداء؛ ولذلك «يشير» <code>sp</code> إلى قمة المكدّس، وقيمته هي address قمة المكدّس.</p>
+<p>وتساعد التعليمتان <code>add</code> و<code>sub</code> المعروضتان في <a href="#Basica64">الجدول 1</a> أيضًا في الحفاظ على تنظيم مكدّس البرنامج (أي <strong>مكدّس النداء</strong>). وتذكّر أن <strong>pointer المكدّس</strong> (<code>sp</code>) محجوز لدى المصرّف لإدارة مكدّس النداء. وتذكّر أيضًا من مناقشتنا السابقة عن <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a> أن مكدّس النداء يخزّن عادةً الـ variables المحلية والمُعامِلات ويساعد الـ program في تتبّع تنفيذه (انظر <a href="#ProgramMemorya64">الشكل 1</a>). وفي أنظمة ARM، ينمو مكدّس الـ execution نحو addresses <em>أدنى</em>. وكما في جميع بنى data المكدّس، تحدث العمليات عند «قمة» مكدّس النداء؛ ولذلك «يشير» <code>sp</code> إلى قمة المكدّس، وقيمته هي address قمة المكدّس.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c9-arm64-0-memparts.webp" alt="أجزاء فضاء address الـ program." id="ProgramMemorya64"> الشكل 1. أجزاء فضاء address الـ program</p>
 <p>وتساعد التعليمتان <code>ldp</code> و<code>stp</code> المعروضتان في <a href="#Basic2">الجدول 2</a> في نقل مواقع memory متعددة، وهي عادةً إما على مكدّس الـ program أو خارجه. وفي <a href="#Basic2">الجدول 2</a>، يحمل الـ register <code>x0</code> address memory.</p>
 <table id="Basic2">
@@ -362,7 +362,7 @@ add     w0, w0, #0x2
     <span class="hljs-keyword">return</span> a + <span class="hljs-number">2</span>;
 }
 </code></pre>
-<p>و code التجميع المقابلة لها:</p>
+<p>و شيفرة التجميع المقابلة لها:</p>
 <pre><code>0000000000000724 &lt;adder2&gt;:
  724:   d10043ff        sub     sp, sp, #0x10
  728:   b9000fe0        str     w0, [sp, #12]
@@ -371,7 +371,7 @@ add     w0, w0, #0x2
  734:   910043ff        add     sp, sp, #0x10
  738:   d65f03c0        ret
 </code></pre>
-<p>تتألف code التجميع من instruction <code>sub</code>، تليها تعليمتا <code>str</code> و<code>ldr</code>، ثم تعليمتا <code>add</code>، وأخيرًا instruction <code>ret</code>. وللفهم كيف ينفّذ المعالج هذه المجموعة من الـ instructions، نحتاج إلى إعادة النظر في بنية <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a>. تذكّر أنه في كل مرة ينفّذ فيها program، يخصص نظام التشغيل فضاء address الـ program الجديد (المعروف أيضًا بـ <strong>الذاكرة الافتراضية</strong>). ويُغطّى موضوع <a href="https://diveintosystems.org/book/C13-OS/vm.html#_virtual_memory">الـ memory الافتراضية</a> والمفهوم المرتبط به، أي <a href="https://diveintosystems.org/book/C13-OS/processes.html#_processes">العمليات</a>، بمزيد من التفصيل في الفصل 13؛ ويكفي في الوقت الحالي التفكير في العملية كتجريد لـ program قيد الـ execution، وفي الـ memory الافتراضية كالـ memory المخصصة لعملية واحدة. ولكل عملية منطقة memory خاصة بها تُسمّى <strong>مكدّس النداء</strong>. وتذكّر أن مكدّس النداء يقع في memory العملية/الـ memory الافتراضية، خلافًا للـ registers (التي تقع في المعالج).</p>
+<p>تتألف شيفرة التجميع من instruction <code>sub</code>، تليها تعليمتا <code>str</code> و<code>ldr</code>، ثم تعليمتا <code>add</code>، وأخيرًا instruction <code>ret</code>. وللفهم كيف ينفّذ المعالج هذه المجموعة من الـ instructions، نحتاج إلى إعادة النظر في بنية <a href="https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope">memory الـ program</a>. تذكّر أنه في كل مرة ينفّذ فيها program، يخصص نظام التشغيل فضاء address الـ program الجديد (المعروف أيضًا بـ <strong>الذاكرة الافتراضية</strong>). ويُغطّى موضوع <a href="https://diveintosystems.org/book/C13-OS/vm.html#_virtual_memory">الـ memory الافتراضية</a> والمفهوم المرتبط به، أي <a href="https://diveintosystems.org/book/C13-OS/processes.html#_processes">العمليات</a>، بمزيد من التفصيل في الفصل 13؛ ويكفي في الوقت الحالي التفكير في العملية كتجريد لـ program قيد الـ execution، وفي الـ memory الافتراضية كالـ memory المخصصة لعملية واحدة. ولكل عملية منطقة memory خاصة بها تُسمّى <strong>مكدّس النداء</strong>. وتذكّر أن مكدّس النداء يقع في memory العملية/الـ memory الافتراضية، خلافًا للـ registers (التي تقع في المعالج).</p>
 <p>ويعرض <a href="#InitialStepa64">الشكل 2</a> حالة نموذجية لمكدّس النداء والـ registers قبل execution function <code>adder2</code>.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c9-arm64-1-ex1_1.webp" alt="الحالة 1 لمكدّس النداء" id="InitialStepa64"> الشكل 2. مكدّس النداء قبل الـ execution</p>
 <p>لاحظ أن المكدّس ينمو نحو addresses <em>أدنى</em>. ويُخزَّن مُعامِل function <code>adder2</code> (أي <code>a</code>) في الـ register <code>x0</code> بحسب العُرف. ولأن <code>a</code> من النوع <code>int</code>، فإنه يُخزَّن في الـ register المكوّن <code>w0</code>، كما يظهر في <a href="#InitialStepa64">الشكل 2</a>. وبالمثل، لأن function <code>adder2</code> تعيد value من النوع <code>int</code>، يُستخدم الـ register المكوّن <code>w0</code> لـ value الإرجاع بدلًا من <code>x0</code>.</p>
@@ -884,7 +884,7 @@ done:
 }
 </code></pre>
 <p>في <a href="#TranslateSmallesta64">الجدول 1</a>، يقابل الـ variable <code>smallest</code> الـ register <code>w0</code>. وإذا كان <code>x</code> أصغر من <code>y</code> أو يساويه، تنفّذ الـ code العبارة <code>smallest = x</code> المرتبطة بلصيقة <code>goto</code> المسماة <code>assign_x</code> في صيغة <code>goto</code> لهذه الـ function. وإلا، تُنفَّذ العبارة <code>smallest = y</code>. وتُستخدم لصيقة <code>goto</code> المسماة <code>done</code> للإشارة إلى أنه ينبغي إرجاع الـ value في <code>smallest</code>.</p>
-<p>لاحظ أن ترجمة C السابقة لـ code التجميع تختلف قليلًا عن function <code>getSmallest</code> الأصلية. ولا تهم هذه الاختلافات؛ ففحص كلتا الدالتين عن قرب يكشف أن البرنامجين متكافئان منطقيًا. لكن المصرّف يحوّل أولًا كل عبارة if إلى صيغة <code>goto</code> مكافئة، ما ينتج نسخة مختلفة قليلًا لكنها مكافئة. ويعرض <a href="#StandardGotoIfa64">الجدول 2</a> تنسيق عبارة <code>if</code> القياسي وصيغة <code>goto</code> المكافئة لها.</p>
+<p>لاحظ أن ترجمة C السابقة لـ شيفرة التجميع تختلف قليلًا عن function <code>getSmallest</code> الأصلية. ولا تهم هذه الاختلافات؛ ففحص كلتا الدالتين عن قرب يكشف أن البرنامجين متكافئان منطقيًا. لكن المصرّف يحوّل أولًا كل عبارة if إلى صيغة <code>goto</code> مكافئة، ما ينتج نسخة مختلفة قليلًا لكنها مكافئة. ويعرض <a href="#StandardGotoIfa64">الجدول 2</a> تنسيق عبارة <code>if</code> القياسي وصيغة <code>goto</code> المكافئة لها.</p>
 <p><strong>الجدول 2. تنسيق عبارة if القياسي وصيغة goto المكافئة لها.</strong></p>
 <table id="StandardGotoIfa64">
 <thead>
@@ -2141,7 +2141,7 @@ You are so wrong!
 $ <span class="hljs-built_in">echo</span> $?
 1
 </code></pre>
-<p>وبالطبع، ما زال بإمكان أي قارئ يملك مهارات أساسية في الهندسة العكسية أن يفوز بلعبة التخمين بتحليل code التجميع. وإذا لم تكن قد حاولت بعد التغلب على الـ program بالهندسة العكسية، فنشجعك على ذلك الآن.</p>
+<p>وبالطبع، ما زال بإمكان أي قارئ يملك مهارات أساسية في الهندسة العكسية أن يفوز بلعبة التخمين بتحليل شيفرة التجميع. وإذا لم تكن قد حاولت بعد التغلب على الـ program بالهندسة العكسية، فنشجعك على ذلك الآن.</p>
 <h3 id="references-المراجع-1" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h3>
 <ol>
 <li>Mohit Kumar. <a href="https://thehackernews.com/2017/06/skype-crash-bug.html">Critical Skype Bug Lets Hackers Remotely Execute Malicious Code</a>. 2017.</li>
@@ -2161,7 +2161,7 @@ $ <span class="hljs-built_in">echo</span> $?
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2169,8 +2169,8 @@ $ <span class="hljs-built_in">echo</span> $?
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

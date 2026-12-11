@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -171,7 +171,7 @@ fib(<span class="hljs-number">1</span>) = <span class="hljs-number">1</span>
 $ ./fib_par1.exe 42
 Fatal error: exception Failure(&quot;failed to allocate domain&quot;)
 </code></pre>
-<p>لOCaml حدّ أقصى قدره 128 نطاقًا يمكن أن تكون نشطة في الوقت نفسه. ومحاولة توليد نطاقات أكثر ترفع استثناءً. فكيف إذن نستطيع موازاة دالة فيبوناتشي؟</p>
+<p>لـ OCaml حدّ أقصى قدره 128 نطاقًا يمكن أن تكون نشطة في الوقت نفسه. ومحاولة توليد نطاقات أكثر ترفع استثناءً. فكيف إذن نستطيع موازاة دالة فيبوناتشي؟</p>
 <h3 id="921-parallelising-fibonacci-using-domainslib-موازاة-فيبوناتشي-باستخدام-domainslib" dir="ltr">9.2.1 Parallelising Fibonacci using domainslib <bdi dir="rtl">(موازاة فيبوناتشي باستخدام domainslib)</bdi></h3>
 <p>لا توفّر المكتبة القياسية في OCaml إلا بدائيات منخفضة المستوى للبرمجة المتزامنة والمتوازية، وتترك المكتبات عالية المستوى لي تُطوَّر وتُوزَّع خارج توزيعة المترجم الأساسية. و<a href="https://github.com/ocaml-multicore/domainslib">Domainslib</a> مكتبة من هذا القبيل للبرمجة المتوازية المتشعّبة، التي يجسّدها التوازي المتاح في حساب فيبوناتشي العودي. لنستعمل domainslib لموازاة برنامج فيبوناتشي العودي. ويوصى بتثبيت domainslib باستعمال مدير الحزم <a href="https://opam.ocaml.org/">opam</a>. ويستعمل هذا الدرس domainslib بالإصدار 0.5.0.</p>
 <p>توفّر domainslib آلية async/await لتوليد المهام المتوازية وانتظار نتائجها. وفوق هذه الآلية، توفّر domainslib مكرّرات متوازية. ولها في جوهرها تنفيذ فعّال لـ<a href="https://en.wikipedia.org/wiki/Work_stealing">قوائم انتظار سرقة العمل</a> لتقاسم المهام بكفاءة مع النطاقات الأخرى. ويلي تنفيذ متوازٍ لبرنامج فيبوناتشي:</p>
@@ -574,7 +574,7 @@ Atomic ref count: 2000000
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -582,8 +582,8 @@ Atomic ref count: 2000000
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

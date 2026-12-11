@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DOfiV0y7.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CeKHUJi5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.C0lWZ73f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BnfHmRDx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DY1C3mER.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7ZZeN3H.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B04Ve-B5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.LfREj8WG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.ChSDMRdL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.mIKNtdWl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Cxj2UoDZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BZgUcoNy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BnN-x53H.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BL2lDyzx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Ck9ps3Aw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df66juNT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RnCVwup9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CrJNV3dJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BShkGJTV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AbXeYTKJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -346,7 +346,7 @@ Lisp-1.</p>
 المتغيّرات. فإعلانات الدوال، مثل المتغيّرات، تربط <span name="name">اسماً</span>
 جديداً. وهذا يعني أنها مسموحة فقط في المواضع التي يُسمح فيها بإعلان.</p>
 <aside name="name">
-<p>إعلان دالة مُسمّاة ليس في الواقع عملية أوّلية واحدة. إنه <strong>syntactic sugar (سكر نحوي)</strong> لخطوتين
+<p>إعلان دالة مُسمّاة ليس في الواقع عملية أوّلية واحدة. إنه <strong>syntactic sugar (السكّر الصياغوي)</strong> لخطوتين
 مختلفتين: (1) إنشاء كائن دالة جديد، و(2) ربط متغيّر جديد به. ولو كانت Lox تملك
 صياغة للـ<strong>anonymous functions (الدوال المجهولة)</strong>، لما احتجنا إلى جمل إعلان دوال. يمكن ببساطة أن
 تفعل:</p>
@@ -558,7 +558,7 @@ print result; // ?
 <h3 id="returning-from-calls-الإرجاع-من-الاستدعاءات" dir="ltr">Returning from calls <bdi dir="rtl">(الإرجاع من الاستدعاءات)</bdi></h3>
 <p>تفسير جملة <code>return</code> أمر معقّد. يمكنك الإرجاع من أيّ مكان داخل جسم دالة، حتى من أعماق
 التداخل داخل جمل أخرى. وحين تُنفَّذ جملة الإرجاع، يحتاج المفسّر إلى القفز إلى الخارج بعد الخروج
-من أيّ سياق هو فيه حالياً وإلى جعل الاستدعاء يكتمل، مثل نوع من <strong>control flow (باني المسار)</strong> مشوّه.</p>
+من أيّ سياق هو فيه حالياً وإلى جعل الاستدعاء يكتمل، مثل نوع من <strong>control flow (تدفّق التحكّم)</strong> مشوّه.</p>
 <p>مثلاً، لنفترض أننا نشغّل هذا البرنامج وقد أوشكت على تنفيذ جملة <code>return</code>:</p>
 <pre><code class="language-lox">fun count(n) {
   while (n &lt; 100) {
@@ -751,7 +751,7 @@ thrice(fun (a) {
 			
 			<script>
 				{
-					__sveltekit_7sxhlg = {
+					__sveltekit_1frqcse = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -759,8 +759,8 @@ thrice(fun (a) {
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DOfiV0y7.js"),
-						import("../../../../_app/immutable/entry/app.B04Ve-B5.js")
+						import("../../../../_app/immutable/entry/start.C0lWZ73f.js"),
+						import("../../../../_app/immutable/entry/app.LfREj8WG.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
