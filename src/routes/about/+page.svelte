@@ -17,12 +17,11 @@
 <section class="press-sheet">
   <div class="container">
     <h1 class="press-sheet__title">About the press (عن المطبعة)</h1>
-    <p class="press-sheet__lead">
-      {library.subtitle}: a non-profit project that translates open
-      computer-science sources into Arabic in full, with no abridging and no
-      simplifying, keeping each source's original text, code and figures (مشروع
-      غير ربحي يترجم مصادر علوم الحاسوب المفتوحة إلى العربية كاملةً، بلا اختصار
-      ولا تبسيط، ويحفظ لكل مصدر نصّه الأصلي وشيفرته وصوره).
+    <p class="press-sheet__lead" lang="en" dir="ltr">
+      A non-profit project that translates open computer-science sources into Arabic in full, with no abridging and no simplifying, keeping each source's original text, code and figures.
+    </p>
+    <p class="press-sheet__lead" lang="ar" dir="rtl">
+      {library.subtitle}: مشروع غير ربحي يترجم مصادر علوم الحاسوب المفتوحة إلى العربية كاملةً، بلا اختصار ولا تبسيط، ويحفظ لكل مصدر نصّه الأصلي وشيفرته وصوره.
     </p>
   </div>
 </section>
@@ -31,47 +30,38 @@
   <div class="colophon-grid">
     <section class="colophon-card">
       <h3>How the books are translated (كيف تُترجم الكتب)</h3>
-      <p>
-        Each book is imported from its official source (Markdown, HTML or
-        LaTeX), then its chapters are translated one by one with the code,
-        figures and links kept as they are, and then the book goes through an
-        automated check: every page in Arabic, every code block byte-identical to
-        the original, every figure local, and zero broken links. No book is
-        published that has not passed the check (يُستورد كل كتاب من مصدره
-        الرسمي، ثم تُترجم فصوله فصلاً فصلاً مع الحفاظ على الشيفرة والصور
-        والروابط كما هي، ثم يمرّ الكتاب على فحص آلي: كل صفحة عربية، وكل كتلة
-        شيفرة مطابقة للأصل بايتاً ببايت، وكل صورة محلية، وصفر روابط مكسورة. لا
-        يُنشر كتاب لم يجتز الفحص).
+      <p lang="en" dir="ltr">
+        Each book is imported from its official source (Markdown, HTML or LaTeX), then its chapters are translated one by one with the code, figures and links kept as they are, and then the book goes through an automated check: every page in Arabic, every code block byte-identical to the original, every figure local, and zero broken links. No book is published that has not passed the check.
+      </p>
+      <p lang="ar" dir="rtl">
+        يُستورد كل كتاب من مصدره الرسمي (Markdown أو HTML أو LaTeX)، ثم تُترجم فصوله فصلاً فصلاً مع الحفاظ على الشيفرة والصور والروابط كما هي، ثم يمرّ الكتاب على فحص آلي: كل صفحة عربية، وكل كتلة شيفرة مطابقة للأصل بايتاً ببايت، وكل صورة محلية، وصفر روابط مكسورة. لا يُنشر كتاب لم يجتز الفحص.
       </p>
     </section>
     <section class="colophon-card">
       <h3>The numbers now (الأرقام الآن)</h3>
-      <p>
-        {translated.length} completed books, {pages} translated pages, and
-        {queued.length} sources in the queue, between one being translated and
-        one waiting for a licence (كتاباً مكتملاً، وصفحة مترجمة، ومصدراً في
-        الطابور بين مترجمٍ قيد العمل ومصدرٍ ينتظر إذن الترخيص).
+      <p lang="en" dir="ltr">
+        {translated.length} completed books, {pages} translated pages, and {queued.length} sources in the queue, between one being translated and one waiting for a licence.
+      </p>
+      <p lang="ar" dir="rtl">
+        {translated.length} كتاباً مكتملاً، و{pages} صفحة مترجمة، و{queued.length} مصدراً في الطابور بين مترجمٍ قيد العمل ومصدرٍ ينتظر إذن الترخيص.
       </p>
     </section>
     <section class="colophon-card">
       <h3>Licences (التراخيص)</h3>
-      <p>
-        Every book keeps its original licence as its author stated it. Sources
-        whose licence forbids derivative works appear as read-only references,
-        with that stated on their page and a translation-ready alternative where
-        one exists (كل كتاب يحتفظ بترخيصه الأصلي كما ذكره مؤلفه. المصادر التي
-        يمنع ترخيصها الأعمال المشتقة تظهر كمراجع للقراءة فقط مع بيان ذلك في
-        صفحتها، ومعها بديل متاح للترجمة حيث وُجد).
+      <p lang="en" dir="ltr">
+        Every book keeps its original licence as its author stated it. Sources whose licence forbids derivative works appear as read-only references, with that stated on their page and a translation-ready alternative where one exists.
+      </p>
+      <p lang="ar" dir="rtl">
+        كل كتاب يحتفظ بترخيصه الأصلي كما ذكره مؤلفه. المصادر التي يمنع ترخيصها الأعمال المشتقة تظهر كمراجع للقراءة فقط مع بيان ذلك في صفحتها، ومعها بديل متاح للترجمة حيث وُجد.
       </p>
     </section>
     <section class="colophon-card">
       <h3>The learning map (خارطة التعلّم)</h3>
-      <p>
-        The books are arranged in a suggested path from foundations to
-        specialisation, with a list of prerequisites for each book. Start from the
-        <a href={withBasePath('/path')}>learning map (خارطة التعلّم)</a> if you do
-        not know where to begin (الكتب مرتبة في مسار مقترح من التأسيس إلى
-        التخصص، بقائمة متطلبات سابقة لكل كتاب).
+      <p lang="en" dir="ltr">
+        The books are arranged in a suggested path from foundations to specialisation, with a list of prerequisites for each book. Start from the <a href={withBasePath('/path')}>learning map</a> if you do not know where to begin.
+      </p>
+      <p lang="ar" dir="rtl">
+        الكتب مرتبة في مسار مقترح من التأسيس إلى التخصص، بقائمة متطلبات سابقة لكل كتاب. ابدأ من <a href={withBasePath('/path')}>خارطة التعلّم</a> إن لم تعرف من أين تبدأ.
       </p>
     </section>
   </div>
