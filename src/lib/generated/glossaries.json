@@ -13065,6 +13065,409 @@
       }
     ]
   },
+  "game-programming-patterns": {
+    "course": "game-programming-patterns",
+    "source": "Game Programming Patterns",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregating requests",
+        "ar": "تجميع الطلبات",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "artificial unintelligence",
+        "ar": "غباء اصطناعي",
+        "firstPage": "double-buffer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "buffered slaps",
+        "ar": "صفعات مخزَّنة",
+        "firstPage": "double-buffer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cached world transforms",
+        "ar": "تحويلات عالمية مخزَّنة",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "central event bus",
+        "ar": "ناقل أحداث مركزي",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "clash of swords",
+        "ar": "اشتباك السيوف",
+        "firstPage": "spatial-partition--index",
+        "firstSection": ""
+      },
+      {
+        "en": "concurrent state machines",
+        "ar": "آلات حالات متزامنة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "configuring input",
+        "ar": "ضبط الإدخال",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "contiguous arrays",
+        "ar": "مصفوفات متصلة",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "curse of fragmentation",
+        "ar": "لعنة التجزئة",
+        "firstPage": "object-pool--index",
+        "firstSection": ""
+      },
+      {
+        "en": "data warehouse",
+        "ar": "مستودع بيانات",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deferred recalculation",
+        "ar": "إعادة الحساب المؤجَّلة",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "defining entities",
+        "ar": "تعريف الكيانات",
+        "firstPage": "update-method--index",
+        "firstSection": ""
+      },
+      {
+        "en": "design decisions",
+        "ar": "قرارات التصميم",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "directions for actors",
+        "ar": "توجيهات للممثلين",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "drawing battle lines",
+        "ar": "رسم خطوط المعركة",
+        "firstPage": "spatial-partition--index",
+        "firstSection": ""
+      },
+      {
+        "en": "enums and switches",
+        "ar": "تعدادات وأوامر switch",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "event loops",
+        "ar": "حلقات الأحداث",
+        "firstPage": "game-loop--index",
+        "firstSection": ""
+      },
+      {
+        "en": "flyweight pattern",
+        "ar": "نمط الوزن الخفيف",
+        "firstPage": "flyweight--index",
+        "firstSection": ""
+      },
+      {
+        "en": "free list",
+        "ar": "قائمة متاحة",
+        "firstPage": "object-pool--index",
+        "firstSection": ""
+      },
+      {
+        "en": "gordian knot",
+        "ar": "عقدة الفردية",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hierarchical state machines",
+        "ar": "آلات الحالات الهرمية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hot/cold splitting",
+        "ar": "فصل الساخن/البارد",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "instantiated states",
+        "ar": "حالات مُنشأة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "intent",
+        "ar": "نية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "interpreter pattern",
+        "ar": "نمط المُفسِّر",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "logging decorator",
+        "ar": "ديكورور التسجيل",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "loose ends",
+        "ar": "أطراف السائبة",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "machine code, virtually",
+        "ar": "شيفرة الآلة، افتراضيا",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "magical api",
+        "ar": "واجهة سحرية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "magical instruction set",
+        "ar": "مجموعة تعليمات سحرية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monolithic class",
+        "ar": "صنف أحادي",
+        "firstPage": "component--index",
+        "firstSection": ""
+      },
+      {
+        "en": "motivation",
+        "ar": "دافع",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "null service",
+        "ar": "خدمة فارغة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observable physics",
+        "ar": "فيزياء قابلة للمراقبة",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observer",
+        "ar": "مراقب",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observers today",
+        "ar": "مراقبون اليوم",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "observers tomorrow",
+        "ar": "مراقبون غدا",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "packed data",
+        "ar": "بيانات محشورة",
+        "firstPage": "data-locality--index",
+        "firstSection": ""
+      },
+      {
+        "en": "passing time",
+        "ar": "تمرير الزمن",
+        "firstPage": "update-method--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pattern",
+        "ar": "نمط",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "patterns",
+        "ar": "أنماط",
+        "firstPage": "behavioral-patterns--index",
+        "firstSection": ""
+      },
+      {
+        "en": "performance and speed",
+        "ar": "أداء والسرعة",
+        "firstPage": "architecture-performance-and-games--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pushdown automata",
+        "ar": "مآلات الدفعية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pushdown automaton",
+        "ar": "مآلة الدفعية",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "remaining problems",
+        "ar": "مشكلات المتبقية",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ring buffer",
+        "ar": "مخزن حلقي",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sample code",
+        "ar": "شيفرة نموذجية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "service",
+        "ar": "خدمة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "service provider",
+        "ar": "مزوّد الخدمة",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "simple locator",
+        "ar": "محدّد بسيط",
+        "firstPage": "service-locator--index",
+        "firstSection": ""
+      },
+      {
+        "en": "simplicity",
+        "ar": "بساطة",
+        "firstPage": "architecture-performance-and-games--index",
+        "firstSection": ""
+      },
+      {
+        "en": "singleton pattern",
+        "ar": "نمط المفرد",
+        "firstPage": "singleton--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spanning threads",
+        "ar": "امتداد عبر الخيوط",
+        "firstPage": "event-queue--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spawn functions",
+        "ar": "دوال الإنشاء",
+        "firstPage": "prototype--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spellcasting tools",
+        "ar": "أدوات رمي التعاويذ",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stack machine",
+        "ar": "آلة مكدّس",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "state interface",
+        "ar": "واجهة للحالة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "state pattern",
+        "ar": "نمط الحالة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "static states",
+        "ar": "حالات ساكنة",
+        "firstPage": "state--index",
+        "firstSection": ""
+      },
+      {
+        "en": "subject",
+        "ar": "موضوع",
+        "firstPage": "observer--index",
+        "firstSection": ""
+      },
+      {
+        "en": "templates",
+        "ar": "قوالب",
+        "firstPage": "prototype--index",
+        "firstSection": ""
+      },
+      {
+        "en": "thousand instances",
+        "ar": "ألف نسخة",
+        "firstPage": "flyweight--index",
+        "firstSection": ""
+      },
+      {
+        "en": "undo and redo",
+        "ar": "تراجع والإعادة",
+        "firstPage": "command--index",
+        "firstSection": ""
+      },
+      {
+        "en": "unoptimized traversal",
+        "ar": "مرور غير مُحسَّن",
+        "firstPage": "dirty-flag--index",
+        "firstSection": ""
+      },
+      {
+        "en": "virtual machine",
+        "ar": "آلة افتراضية",
+        "firstPage": "bytecode--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "hello-algo": {
     "course": "hello-algo",
     "source": "Hello Algo",
