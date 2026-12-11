@@ -534,6 +534,18 @@ with it. Anything that disagrees is left out and listed after them.
   التفاوت for spread or dispersion.** Both are right in their own sense; the split is
   the ruling, and a checker that reports one as a second name for the other is
   missing the split, not finding a defect.
+- **variance is التباين, and it is a different term that shares the root.** A page
+  about round-trip-time estimation says التباين where the English says "the variance
+  of the sample RTTs", and that is correct Arabic doing a different job; a scan that
+  only knows the variation split flags it, because the page never writes the English
+  word it would have had to exclude. So: variance التباين, variation التفاوت (spread)
+  or تنويع (a variant), and تباين is not a form of variation at all. Where one English
+  sentence uses variance and variation for the same statistical quantity, which
+  networks-systems-approach ch05 does inside one paragraph, the Arabic keeps التباين
+  for the quantity and does not switch mid-sentence; التفاوت is for spread and
+  dispersion outside that statistical use. Any count of variation sites is an upper
+  bound until each site's English is read, because this is the collision the scan
+  cannot see.
 
 Four more, each settled on the corpus rather than on a preference:
 
