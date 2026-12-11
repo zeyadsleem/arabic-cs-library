@@ -1,5 +1,5 @@
 ---
-title: "الأصناف الآباء"
+title: "Superclasses (الأصناف الآباء)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

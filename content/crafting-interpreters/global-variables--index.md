@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات العامة"
+title: "Global Variables (المتغيّرات العامة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

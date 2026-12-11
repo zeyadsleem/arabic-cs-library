@@ -1,5 +1,5 @@
 ---
-title: "الحَلّ والربط"
+title: "Resolving and Binding (الحَلّ والربط)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات المحلّية"
+title: "Local Variables (المتغيّرات المحلّية)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "ترجمة التعبيرات"
+title: "Compiling Expressions (ترجمة التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

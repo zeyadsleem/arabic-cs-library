@@ -1,5 +1,5 @@
 ---
-title: "التحسين"
+title: "Optimization (التحسين)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

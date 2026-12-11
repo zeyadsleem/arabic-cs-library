@@ -1,5 +1,5 @@
 ---
-title: "تمثيل الشيفرة"
+title: "Representing Code (تمثيل الشيفرة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

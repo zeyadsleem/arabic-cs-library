@@ -1,5 +1,5 @@
 ---
-title: "تحليل التعبيرات"
+title: "Parsing Expressions (تحليل التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

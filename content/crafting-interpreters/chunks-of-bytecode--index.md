@@ -1,5 +1,5 @@
 ---
-title: "قطع الشيفرة بايت"
+title: "Chunks of Bytecode (قطع الشيفرة بايت)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

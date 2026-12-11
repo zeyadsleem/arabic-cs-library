@@ -1,5 +1,5 @@
 ---
-title: "التحكّم في المسار"
+title: "Control Flow (التحكّم في المسار)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

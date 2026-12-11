@@ -1,5 +1,5 @@
 ---
-title: "المسح عند الطلب"
+title: "Scanning on Demand (المسح عند الطلب)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

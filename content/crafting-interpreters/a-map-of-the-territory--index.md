@@ -1,5 +1,5 @@
 ---
-title: "خريطة الإقليم"
+title: "A Map of the Territory (خريطة الإقليم)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

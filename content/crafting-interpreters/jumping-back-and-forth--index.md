@@ -1,5 +1,5 @@
 ---
-title: "القفز ذهابًا وإيابًا"
+title: "Jumping Back and Forth (القفز ذهابًا وإيابًا)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

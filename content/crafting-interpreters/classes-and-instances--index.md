@@ -1,5 +1,5 @@
 ---
-title: "الأصناف والنسخ"
+title: "Classes and Instances (الأصناف والنسخ)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

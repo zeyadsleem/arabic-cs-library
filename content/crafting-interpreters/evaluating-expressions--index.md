@@ -1,5 +1,5 @@
 ---
-title: "تقييم التعبيرات"
+title: "Evaluating Expressions (تقييم التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

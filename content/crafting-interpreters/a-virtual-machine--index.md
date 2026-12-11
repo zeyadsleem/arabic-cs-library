@@ -1,5 +1,5 @@
 ---
-title: "آلة افتراضية"
+title: "A Virtual Machine (آلة افتراضية)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

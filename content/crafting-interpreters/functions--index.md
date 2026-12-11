@@ -1,5 +1,5 @@
 ---
-title: "الدوال"
+title: "Functions (الدوال)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

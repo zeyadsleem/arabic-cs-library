@@ -1,5 +1,5 @@
 ---
-title: "جمع النفايات"
+title: "Garbage Collection (جمع النفايات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "جداول التجزئة"
+title: "Hash Tables (جداول التجزئة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

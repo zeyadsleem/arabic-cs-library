@@ -1,5 +1,5 @@
 ---
-title: "الوراثة"
+title: "Inheritance (الوراثة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الجمل والحالة"
+title: "Statements and State (الجمل والحالة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

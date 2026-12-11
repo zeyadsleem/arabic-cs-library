@@ -1,5 +1,5 @@
 ---
-title: "النصوص"
+title: "Strings (النصوص)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

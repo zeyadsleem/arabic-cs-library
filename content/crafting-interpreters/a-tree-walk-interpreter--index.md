@@ -1,5 +1,5 @@
 ---
-title: "مفسّر يتجوّل على الشجرة"
+title: "A Tree-Walk Interpreter (مفسّر يتجوّل على الشجرة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

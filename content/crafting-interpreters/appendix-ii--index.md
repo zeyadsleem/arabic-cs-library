@@ -1,5 +1,5 @@
 ---
-title: "الملحق الثاني"
+title: "Appendix II: Generated Syntax Tree Classes (الملحق الثاني)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

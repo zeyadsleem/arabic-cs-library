@@ -1,5 +1,5 @@
 ---
-title: "الدوال والمُهيّئات"
+title: "Methods and Initializers (الدوال والمُهيّئات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

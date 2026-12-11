@@ -1,5 +1,5 @@
 ---
-title: "أنواع القيم"
+title: "Types of Values (أنواع القيم)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الاستدعاءات والدوال"
+title: "Calls and Functions (الاستدعاءات والدوال)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

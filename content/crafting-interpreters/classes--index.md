@@ -1,5 +1,5 @@
 ---
-title: "الأصناف"
+title: "Classes (الأصناف)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
