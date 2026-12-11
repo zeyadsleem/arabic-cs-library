@@ -40654,6 +40654,13 @@
         "firstSection": "lecture 01 · notes"
       },
       {
+        "en": "primitives",
+        "ar": "الأوليات",
+        "firstPage": "lecture-01--transcript",
+        "firstSection": "",
+        "note": "أوامر (commands) is not what a primitive is; الأوليات is the course's word, 5 sites"
+      },
+      {
         "en": "print statement",
         "ar": "جملة الطباعة",
         "firstPage": "lecture-16--transcript",
