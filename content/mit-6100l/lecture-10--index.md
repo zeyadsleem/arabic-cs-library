@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**list operations (عمليات القوائم)**، و**mutability (قابلية التغيير)**: الـ **mutation (التغيير)**، والـ **aliasing (الاسم المستعار)**، وأمثلة دقيقة مع **iteration (تكرارات)** على قائمة L.
+**list operations (عمليات القوائم)**، و**mutability (قابلية التغيير)**: الـ **mutation (التغيير في المكان)**، والـ **aliasing (الأسماء المستعارة)**، وأمثلة دقيقة مع **iteration (تكرارات)** على قائمة L.
 
 ## Lecture materials (مواد المحاضرة)
 

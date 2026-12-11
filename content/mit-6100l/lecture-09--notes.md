@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)"
 ---
 
-# Lambda functions, tuples and lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)
+# Lambda functions, tuples and lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists))
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -86,7 +86,7 @@ apply( is_even , 10 )
 apply( lambda x: x%2 == 0 , 10 )
 ```
 
-- دالة `lambda` لـ**one-time use (الاستعمال مرة واحدة)**. لا يمكن إعادة استعمالها لأنها بلا اسم!
+- دالة `lambda` لـ **one-time use (الاستعمال مرة واحدة)**. لا يمكن إعادة استعمالها لأنها بلا اسم!
 
 ## Slide 5: **you try it** (الشريحة 5: جرّب بنفسك!)
 

@@ -4,10 +4,22 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "absence of a value",
+      "ar": "غياب القيمة",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 3"
+    },
+    {
       "en": "abstraction",
       "ar": "تجريد",
       "firstPage": "lecture-06--notes",
       "firstSection": "lecture 6 · slide 36"
+    },
+    {
+      "en": "actual parameter",
+      "ar": "معامل فعلي",
+      "firstPage": "lecture-11--notes",
+      "firstSection": "lecture 11 · slide 16"
     },
     {
       "en": "adversarial attack",
@@ -136,6 +148,12 @@
       "firstSection": "problem set 4"
     },
     {
+      "en": "average",
+      "ar": "متوسط",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "average case",
       "ar": "حالة متوسطة",
       "firstPage": "lecture-22--notes",
@@ -202,10 +220,22 @@
       "firstSection": "lecture 23 · slide 50"
     },
     {
+      "en": "bindings of names",
+      "ar": "ارتباطات الأسماء",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 17"
+    },
+    {
       "en": "bisection search",
       "ar": "بحث بالتنصيف",
       "firstPage": "lecture-06--index",
       "firstSection": "lecture 6 · overview"
+    },
+    {
+      "en": "bisection square root method",
+      "ar": "طريقة الجذر التربيعي بالتنصيف",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 8"
     },
     {
       "en": "bit",
@@ -224,6 +254,12 @@
       "ar": "اختبار الصندوق الأسود",
       "firstPage": "lecture-12--notes",
       "firstSection": "lecture 12 · slide 37"
+    },
+    {
+      "en": "body of the function",
+      "ar": "جسم الدالة",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 15"
     },
     {
       "en": "bogo sort",
@@ -304,6 +340,12 @@
       "firstSection": "lecture 22 · overview"
     },
     {
+      "en": "calling function",
+      "ar": "دالة مستدعية",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 6"
+    },
+    {
       "en": "Cartesian grid",
       "ar": "إحداثيات كارتزية",
       "firstPage": "lecture-25--notes",
@@ -326,6 +368,12 @@
       "ar": "تحويل صريح",
       "firstPage": "lecture-02--notes",
       "firstSection": "lecture 2 · slide 20"
+    },
+    {
+      "en": "chaining",
+      "ar": "تسلسل",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "checkoff",
@@ -362,6 +410,12 @@
       "ar": "متغيّر الصنف",
       "firstPage": "lecture-19--notes",
       "firstSection": "lecture 19 · slide 30"
+    },
+    {
+      "en": "cleanup code",
+      "ar": "كود التنظيف",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "clone",
@@ -424,6 +478,12 @@
       "firstSection": "lecture 17 · slide 2"
     },
     {
+      "en": "compound data types",
+      "ar": "أنواع البيانات المركبة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
+    },
+    {
       "en": "compound interest",
       "ar": "فائدة مركبة",
       "firstPage": "problem-sets--ps1",
@@ -460,6 +520,12 @@
       "firstSection": "problem set 5"
     },
     {
+      "en": "console",
+      "ar": "وحدة التحكم",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 6"
+    },
+    {
       "en": "consonant",
       "ar": "حرف ساكن",
       "firstPage": "problem-sets--ps2",
@@ -488,6 +554,12 @@
       "ar": "عملية بزمن ثابت",
       "firstPage": "recitations--rec10",
       "firstSection": "recitation 10"
+    },
+    {
+      "en": "context",
+      "ar": "سياق",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 17"
     },
     {
       "en": "contract",
@@ -572,6 +644,12 @@
       "ar": "نوع البيانات",
       "firstPage": "lecture-03--notes",
       "firstSection": "lecture 3 · slide 2"
+    },
+    {
+      "en": "debugging",
+      "ar": "تنقيح",
+      "firstPage": "lecture-08--transcript",
+      "firstSection": "lecture 8 · transcript"
     },
     {
       "en": "decimal fraction",
@@ -718,10 +796,22 @@
       "firstSection": "lecture 2 · slide 30"
     },
     {
+      "en": "error",
+      "ar": "خطأ",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 26"
+    },
+    {
       "en": "exception",
       "ar": "استثناء",
       "firstPage": "lecture-13--index",
       "firstSection": "lecture 13 · overview"
+    },
+    {
+      "en": "exception handler",
+      "ar": "معالج استثناء",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "exception handling",
@@ -742,10 +832,22 @@
       "firstSection": "lecture 6 · slide 7"
     },
     {
+      "en": "expected outputs",
+      "ar": "مخرجات متوقعة",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "exponential",
       "ar": "أُسّي",
       "firstPage": "lecture-22--notes",
       "firstSection": "lecture 22 · slide 57"
+    },
+    {
+      "en": "expressions",
+      "ar": "تعبيرات",
+      "firstPage": "lecture-08--transcript",
+      "firstSection": "lecture 8 · transcript"
     },
     {
       "en": "f-string",
@@ -760,6 +862,12 @@
       "firstSection": "lecture 3 · slide 17"
     },
     {
+      "en": "fail silently",
+      "ar": "فشل بصمت",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "Fibonacci",
       "ar": "فيبوناتشي",
       "firstPage": "lecture-16--index",
@@ -772,10 +880,34 @@
       "firstSection": "lecture 16 · slide 2"
     },
     {
+      "en": "file system",
+      "ar": "نظام الملفات",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
+      "en": "first class objects",
+      "ar": "كائنات من الفئة الأولى",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 28"
+    },
+    {
       "en": "fixed program computer",
       "ar": "حاسوب البرنامج الثابت",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 15"
+    },
+    {
+      "en": "flag",
+      "ar": "عَلَم",
+      "firstPage": "lecture-08--transcript",
+      "firstSection": "lecture 8 · transcript"
+    },
+    {
+      "en": "float",
+      "ar": "عدد عشري",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "floating point",
@@ -824,6 +956,18 @@
       "ar": "دالة",
       "firstPage": "lecture-02--notes",
       "firstSection": "lecture 2 · slide 6"
+    },
+    {
+      "en": "function call",
+      "ar": "استدعاء دالة",
+      "firstPage": "lecture-08--transcript",
+      "firstSection": "lecture 8 · transcript"
+    },
+    {
+      "en": "function environments",
+      "ar": "بيئات الدوال",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "function object",
@@ -988,6 +1132,12 @@
       "firstSection": "lecture 9 · slide 23"
     },
     {
+      "en": "hypothesis",
+      "ar": "فرضية",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "immutable",
       "ar": "غير قابل للتغيير",
       "firstPage": "lecture-09--notes",
@@ -1090,10 +1240,22 @@
       "firstSection": "lecture 8 · slide 17"
     },
     {
+      "en": "input test cases",
+      "ar": "حالات اختبار مدخلة",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "input/output",
       "ar": "إدخال/إخراج",
       "firstPage": "lecture-02--index",
       "firstSection": "lecture 2 · overview"
+    },
+    {
+      "en": "inputs",
+      "ar": "مدخلات",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 15"
     },
     {
       "en": "instance",
@@ -1162,6 +1324,12 @@
       "firstSection": "lecture 13 · slide 23"
     },
     {
+      "en": "irrational",
+      "ar": "غير نسبي",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "Ishihara tests",
       "ar": "اختبارات إيشيهارا",
       "firstPage": "problem-sets--ps5",
@@ -1192,6 +1360,12 @@
       "firstSection": "lecture 15 · slide 2"
     },
     {
+      "en": "iterator",
+      "ar": "مكرّر",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "Jaccard index",
       "ar": "مؤشر جاكار",
       "firstPage": "problem-sets--ps3",
@@ -1204,10 +1378,22 @@
       "firstSection": "lecture 14 · overview"
     },
     {
+      "en": "keyword",
+      "ar": "كلمة مفتاحية",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "keyword argument",
       "ar": "وسيط مسمّى",
       "firstPage": "lecture-12--index",
       "firstSection": "lecture 12 · overview"
+    },
+    {
+      "en": "keyword parameters",
+      "ar": "معاملات بالكلمات المفتاحية",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "label",
@@ -1318,6 +1504,12 @@
       "firstSection": "problem set 3"
     },
     {
+      "en": "mapping",
+      "ar": "خريطة",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 17"
+    },
+    {
       "en": "marker",
       "ar": "علامة",
       "firstPage": "lecture-25--notes",
@@ -1378,6 +1570,12 @@
       "firstSection": "problem set 4"
     },
     {
+      "en": "mini program",
+      "ar": "برنامج مصغّر",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 15"
+    },
+    {
       "en": "minimum element",
       "ar": "عنصر أصغر",
       "firstPage": "lecture-24--notes",
@@ -1402,6 +1600,12 @@
       "firstSection": "lecture 7 · slide 9"
     },
     {
+      "en": "modulo",
+      "ar": "باقي القسمة",
+      "firstPage": "lecture-14--transcript",
+      "firstSection": "lecture 14 · transcript"
+    },
+    {
       "en": "mutability",
       "ar": "قابلية التغيير",
       "firstPage": "lecture-09--notes",
@@ -1420,10 +1624,22 @@
       "firstSection": "lecture 10 · overview"
     },
     {
+      "en": "name errors",
+      "ar": "أخطاء الأسماء",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "nested loop",
       "ar": "حلقة متداخلة",
       "firstPage": "lecture-23--notes",
       "firstSection": "lecture 23 · slide 22"
+    },
+    {
+      "en": "new environment",
+      "ar": "بيئة جديدة",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 15"
     },
     {
       "en": "Newton-Raphson",
@@ -1462,10 +1678,22 @@
       "firstSection": "problem set 1"
     },
     {
+      "en": "object",
+      "ar": "كائن",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 28"
+    },
+    {
       "en": "object oriented programming",
       "ar": "برمجة كائنية التوجه",
       "firstPage": "lecture-17--index",
       "firstSection": "lecture 17 · overview"
+    },
+    {
+      "en": "one function call",
+      "ar": "استدعاء دالة واحدة",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 11"
     },
     {
       "en": "one time pad",
@@ -1582,6 +1810,12 @@
       "firstSection": "lecture 26 · slide 6"
     },
     {
+      "en": "precedence",
+      "ar": "أسبقية",
+      "firstPage": "lecture-09--transcript",
+      "firstSection": "lecture 9 · transcript"
+    },
+    {
       "en": "precision",
       "ar": "دقة",
       "firstPage": "lecture-05--notes",
@@ -1642,6 +1876,12 @@
       "firstSection": "lecture 1 · slide 17"
     },
     {
+      "en": "program scope",
+      "ar": "نطاق البرنامج",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 11"
+    },
+    {
       "en": "programming language",
       "ar": "لغة البرمجة",
       "firstPage": "lecture-01--notes",
@@ -1658,6 +1898,12 @@
       "ar": "شبه الشيفرة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide"
+    },
+    {
+      "en": "Python interpreter",
+      "ar": "مفسّر بايثون",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 16"
     },
     {
       "en": "quadratic",
@@ -1750,6 +1996,12 @@
       "firstSection": "recitation 3"
     },
     {
+      "en": "reversing",
+      "ar": "عكس",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
+    },
+    {
       "en": "rod",
       "ar": "عصية",
       "firstPage": "problem-sets--ps5",
@@ -1781,9 +2033,10 @@
     },
     {
       "en": "scalar type",
-      "ar": "نوع مفرد",
+      "ar": "نوع قياسي",
       "firstPage": "lecture-09--notes",
-      "firstSection": "lecture 9 · slide 14"
+      "firstSection": "lecture 9 · slide 14",
+      "note": "scalar is قياسي course-wide, settled by the lectures 1-7 pass"
     },
     {
       "en": "scatter plot",
@@ -1834,6 +2087,12 @@
       "firstSection": "lecture 1 · slide 29"
     },
     {
+      "en": "sentence",
+      "ar": "جملة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
+    },
+    {
       "en": "sequence",
       "ar": "تسلسل",
       "firstPage": "lecture-03--notes",
@@ -1876,6 +2135,12 @@
       "firstSection": "lecture 5 · slide 12"
     },
     {
+      "en": "similar trace",
+      "ar": "تتبّع مشابه",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 42"
+    },
+    {
       "en": "simulation",
       "ar": "محاكاة",
       "firstPage": "lecture-26--index",
@@ -1916,6 +2181,12 @@
       "ar": "كفاءة مكانية",
       "firstPage": "lecture-21--notes",
       "firstSection": "lecture 21 · slide 3"
+    },
+    {
+      "en": "space inefficient",
+      "ar": "غير كفء في المساحة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
     },
     {
       "en": "specification",
@@ -2128,6 +2399,12 @@
       "firstSection": "problem set 4"
     },
     {
+      "en": "triangular number",
+      "ar": "عدد مثلثي",
+      "firstPage": "lecture-08--transcript",
+      "firstSection": "lecture 8 · transcript"
+    },
+    {
       "en": "trigram",
       "ar": "ثلاثي",
       "firstPage": "problem-sets--ps3",
@@ -2158,10 +2435,22 @@
       "firstSection": "lecture 1 · overview"
     },
     {
+      "en": "type errors",
+      "ar": "أخطاء النوع",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "uniform",
       "ar": "منتظم",
       "firstPage": "lecture-26--notes",
       "firstSection": "lecture 26 · slide 16"
+    },
+    {
+      "en": "unique",
+      "ar": "فريد",
+      "firstPage": "lecture-14--transcript",
+      "firstSection": "lecture 14 · transcript"
     },
     {
       "en": "unit testing",
