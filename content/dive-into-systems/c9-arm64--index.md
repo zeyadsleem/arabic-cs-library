@@ -334,11 +334,11 @@ int adder2(int a) {
 | التعليمة | الترجمة |
 | --- | --- |
 | `and D, O1, O2` | D = O1 `&` O2 |
-| `orr D, O1, O2` | D = O1 `|` O2 |
+| `orr D, O1, O2` | D = O1 `\|` O2 |
 | `eor D, O1, O2` | D = O1 `^` O2 |
 | `mvn D, O` | D = `~`O |
 | `bic D, O1, O2` | D = O1 `&` `~`O2 |
-| `orn D, O1, O2` | D = O1 `|` `~`O2 |
+| `orn D, O1, O2` | D = O1 `\|` `~`O2 |
 | `eon D, O1, O2` | D = O1 `^` `~`O2 |
 
 {#ARM64BitOps}
