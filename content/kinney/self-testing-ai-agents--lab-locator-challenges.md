@@ -102,7 +102,7 @@ npx playwright test tests/playground.spec.ts
 
 - `tests/playground.spec.ts` موجود ويحتوي 20 اختبارًا ناجحًا على الأقل.
 - كل اختبار يستخدم استراتيجية الـ locator الأعلى أولويةً المتاحة لهدفه.
-- لا اختبار يستخدم `page.locator()` بـ**selector (المحدِّد)** CSS خام قائم على الصنف. وselector `id` المشار إليه من `aria-controls` (انظر التحدّي 22) هو الاستثناء الطبيعي الوحيد.
+- لا اختبار يستخدم `page.locator()` بـ**selector (محدِّد CSS)** خام قائم على الصنف. وselector `id` المشار إليه من `aria-controls` (انظر التحدّي 22) هو الاستثناء الطبيعي الوحيد.
 - اختبارات المحتوى الديناميكي (14–16) لا تستخدم `page.waitForTimeout`.
 - تشغيل `npx playwright test tests/playground.spec.ts` يُنتج كل شيء أخضر.
 
