@@ -99,6 +99,16 @@
       hundred: 'كتاب قيد الإنجاز',
     })
   );
+  const pageLabel = (pages) =>
+    countedNoun(pages, {
+      zero: 'صفحة',
+      one: 'صفحة واحدة',
+      two: 'صفحتان',
+      few: 'صفحات',
+      many: 'صفحة',
+      hundred: 'صفحة',
+    });
+
   const pageCount = $derived(
     countedNoun(totalPages, {
       zero: 'صفحة مترجمة',
@@ -232,7 +242,7 @@
             <p class="book-card__author">{book.author}</p>
             <p class="book-card__description">{book.description}</p>
             <span class="book-card__foot">
-              {#if book.pages}<span>{book.pages} صفحة</span>{/if}
+              {#if book.pages}<span>{book.pages} {pageLabel(book.pages)}</span>{/if}
               <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
               <span class="book-card__cta">
                 {readable(book) ? 'اقرأ ←' : 'التفاصيل ←'}
@@ -254,7 +264,7 @@
             <span class="book-list-row__title">{book.title}</span>
             <span class="book-list-row__author">{book.author}</span>
             <span class="book-list-row__meta"
-              >{book.pages ? `${book.pages} صفحة` : '—'}</span
+              >{book.pages ? `${book.pages} ${pageLabel(book.pages)}` : '—'}</span
             >
             <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
           </a>

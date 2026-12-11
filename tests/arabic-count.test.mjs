@@ -33,6 +33,16 @@ test('exact multiples of a hundred take the singular genitive', () => {
   assert.equal(countedNoun(1200, sources), 'مصدر في الطابور');
 });
 
+test('past a hundred the last two digits still decide, all the way down', () => {
+  assert.equal(countedNoun(101, sources), 'مصدر في الطابور');
+  assert.equal(countedNoun(102, sources), 'مصدران في الطابور');
+  assert.equal(countedNoun(103, sources), 'مصادر في الطابور');
+  assert.equal(countedNoun(110, sources), 'مصادر في الطابور');
+  assert.equal(countedNoun(111, sources), 'مصدراً في الطابور');
+  assert.equal(countedNoun(201, sources), 'مصدر في الطابور');
+  assert.equal(countedNoun(302, sources), 'مصدران في الطابور');
+});
+
 test('a missing or nonsense count is read as zero rather than throwing', () => {
   assert.equal(countedNoun(undefined, sources), 'مصدر في الطابور');
   assert.equal(countedNoun('', sources), 'مصدر في الطابور');
