@@ -1873,6 +1873,7 @@
     "/book/learn-ocaml/sorting/index/": "quizzes/learn-ocaml-sorting--index.json",
     "/book/learn-ocaml/working-environment/index/": "quizzes/learn-ocaml-working-environment--index.json",
     "/book/learn-ocaml/zippers/index/": "quizzes/learn-ocaml-zippers--index.json",
+    "/book/learn-ocaml/references/index/": "quizzes/learn-ocaml-references--index.json",
     "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": "quizzes/mathematics-for-cs-ch01-what-is-a-proof--index.json",
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/": "quizzes/mathematics-for-cs-ch01-what-is-a-proof--sec-axiomatic-method.json",
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": "quizzes/mathematics-for-cs-ch01-what-is-a-proof--sec-good-proofs.json",
