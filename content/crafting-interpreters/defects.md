@@ -30,3 +30,13 @@
   تصريح / تصريحات. Statement is جملة / جمل and the pages already agree. Turning
   التصريحات into الجمل would erase the declaration/statement distinction the book
   is built on.
+
+## Garbled sentence: the arity challenge in calls-and-functions
+
+- `content/crafting-interpreters/calls-and-functions--index.md:1266` — the line
+  reads «ولكن يجب أن نفحقق: أستدعاء غير صحيح لملائم بالوسائط قد يُسببب أثر معامل
+  الاحتياج خاطئ بحد الوسائط قد يُسبب قراءة ذاكرة غير مهيأة.» It is the same
+  sentence twice, merged, with three misspellings (أستدعاء, يُسببب, لملائم) and
+  «أثر معامل الاحتياج» where the source says the wrong argument count. Found while
+  reading the site for the terminology pass; left as written, since fixing it is a
+  sentence rewrite and not a term change.
