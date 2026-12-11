@@ -1,12 +1,12 @@
 ---
-title: "Debugging Web Applications (تنقيح تطبيقات الويب)"
+title: "Debugging Web Applications (تصحيح تطبيقات الويب)"
 ---
 
 يمكنك أيضًا الإرفاق بتطبيقات الويب قيد التشغيل بسهولة عبر Visual Studio Code.
 
 ## Add the Configuration (إضافة الإعداد)
 
-**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`.
+**أضف إعداد تشغيل للتصحيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`.
 
 ```json
 {
@@ -28,27 +28,27 @@ title: "Debugging Web Applications (تنقيح تطبيقات الويب)"
 - في الطرفية، شغّل `npm run dev`.
 - في عرض Debug في Visual Studio Code، اختر “Launch Chrome against localhost” (أو “Launch Edge against localhost”) واضغط F5.
 
-## Example Debugging Scenarios (أمثلة على سيناريوهات التنقيح)
+## Example Debugging Scenarios (أمثلة على سيناريوهات التصحيح)
 
-### Debugging `addItem` (تنقيح `addItem`)
+### Debugging `addItem` (تصحيح `addItem`)
 
 - ضع نقطة توقّف داخل دالة `addItem`.
 - أضف عنصرًا إلى القائمة.
 - تقدّم في الشيفرة سطرًا بسطر وافحص المتغيّرات `newItem` و`items` و`setItems`.
 
-### Debugging `calculateTotal` (تنقيح `calculateTotal`)
+### Debugging `calculateTotal` (تصحيح `calculateTotal`)
 
 - ضع نقطة توقّف داخل دالة `calculateTotal`.
 - أضف عناصر أو احذفها لتحفيز إعادة الحساب.
 - افحص المتغيّرات `sum` و`items` و`total`.
 
-### Debugging `removeItem` (تنقيح `removeItem`)
+### Debugging `removeItem` (تصحيح `removeItem`)
 
 - ضع نقطة توقّف داخل دالة removeItem.
 - احذف عنصرًا من القائمة.
 - تحقّق من محتوى المصفوفة `newItems`.
 
-### Debugging the useEffect (تنقيح useEffect)
+### Debugging the useEffect (تصحيح useEffect)
 
 - ضع نقطة توقّف داخل دالة الاستدعاء الخاصة بـ useEffect.
 - أضف عناصر إلى القائمة أو احذفها، وتحقق من استدعاء useEffect.

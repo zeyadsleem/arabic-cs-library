@@ -199,9 +199,9 @@ Renovate هو عادةً الخيار الأفضل عندما تريد مزيد�
 
 دع الروبوتات تؤدي العمل الممل، لكن شكّل سيل طلبات السحب بحيث لا يضطر البشر إلى التفكير إلا عندما يكون التفكير مطلوبًا فعلًا. جمّع حسب النطاق. وادمج التحديثات منخفضة المخاطر تلقائيًا بعد نجاح الاختبارات. وأبقِ الترقيات الرئيسية أو الحساسة معماريًا مراجَعة بشريًا صراحةً. وتدعم [وثائق تحسين طلبات السحب في GitHub](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/optimizing-pr-creation-version-updates) وتهيئة Renovate معًا ذلك النمط.
 
-## Versioning and release management (التنقيح وإدارة الإصدار)
+## Versioning and release management (التصحيح وإدارة الإصدار)
 
-يغطّي قسم [التنقيح وإدارة الإصدار](https://stevekinney.com/courses/enterprise-ui/versioning-and-release-management) عقود semver، وتنقيح نظام تصميم قائم على الرموز (tokens)، وأساسيات Changesets بالتفصيل. أما هذا القسم فيركّز على آليات *أتمتة* الإصدار التي تجعل Changesets يعمل في CI.
+يغطّي قسم [التصحيح وإدارة الإصدار](https://stevekinney.com/courses/enterprise-ui/versioning-and-release-management) عقود semver، وتصحيح نظام تصميم قائم على الرموز (tokens)، وأساسيات Changesets بالتفصيل. أما هذا القسم فيركّز على آليات *أتمتة* الإصدار التي تجعل Changesets يعمل في CI.
 
 ### The changeset model (نموذج الـ changeset)
 
@@ -216,7 +216,7 @@ Renovate هو عادةً الخيار الأفضل عندما تريد مزيد�
 Add density tokens and expose the new compact button size.
 ```
 
-وهذا يلتقط نية التنقيح بجوار مراجعة الشيفرة التي أدخلت التغيير، بدلًا من ترك اختيار الإصدار لمهندس إصدار بعد ثلاثة أسابيع يحاول إعادة بناء التاريخ من عناوين الإيداعات.
+وهذا يلتقط نية التصحيح بجوار مراجعة الشيفرة التي أدخلت التغيير، بدلًا من ترك اختيار الإصدار لمهندس إصدار بعد ثلاثة أسابيع يحاول إعادة بناء التاريخ من عناوين الإيداعات.
 
 ### Fixed groups (المجموعات الثابتة)
 

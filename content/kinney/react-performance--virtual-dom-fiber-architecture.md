@@ -693,7 +693,7 @@ const ExpensiveChild = memo(() => {
 });
 ```
 
-## Debugging Fiber internals (تنقيح داخلية Fiber)
+## Debugging Fiber internals (تصحيح داخلية Fiber)
 
 ```typescript
 // Accessing Fiber internals (development only)

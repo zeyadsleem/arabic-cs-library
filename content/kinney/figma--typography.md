@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/figma/typography"
 
 ![إضافة Figma Typescale](/images/kinney/3149c1be0a387ceb.webp)
 
-تحتاج النتيجة النهائية إلى قليل من التنقيح، لكن يمكنك جعلها تبدو جميلة بسرعة باستخدام [Auto Layout](https://stevekinney.com/courses/figma/auto-layout).
+تحتاج النتيجة النهائية إلى قليل من التصحيح، لكن يمكنك جعلها تبدو جميلة بسرعة باستخدام [Auto Layout](https://stevekinney.com/courses/figma/auto-layout).
 
 ![أنماط Typescales المولّدة من إضافة Typescale](/images/kinney/a69c1912ce9091e6.webp)
 

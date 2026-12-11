@@ -39,4 +39,4 @@ source: "https://stevekinney.com/courses/visual-studio-code/creating-a-multi-roo
 }
 ```
 
-حين ننتقل إلى المهام والتنقيح، سنرى أنه يمكنك تعريفها أيضًا في ملف `.code-workspace`.
+حين ننتقل إلى المهام والتصحيح، سنرى أنه يمكنك تعريفها أيضًا في ملف `.code-workspace`.

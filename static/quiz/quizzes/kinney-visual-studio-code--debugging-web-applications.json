@@ -1,13 +1,13 @@
 {
   "id": "kinney/visual-studio-code/debugging-web-applications",
-  "title": "Debugging Web Applications (تنقيح تطبيقات الويب)",
+  "title": "Debugging Web Applications (تصحيح تطبيقات الويب)",
   "version": 1,
   "questions": [
     {
       "id": "dwa-file",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ما الملف الذي يُضاف إليه إعداد التنقيح؟",
+      "prompt": "ما الملف الذي يُضاف إليه إعداد التصحيح؟",
       "options": [
         "`tasks.json`",
         "`.vscode/launch.json`",
@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
+      "explanation": "«**أضف إعداد تشغيل للتصحيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
     },
     {
       "id": "dwa-type",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "الإعداد يحدّد النوع chrome، أي أن المُنقّح هو متصفح Chrome عبر إضافة التنقيح المرفقة بـ Visual Studio Code."
+      "explanation": "الإعداد يحدّد النوع chrome، أي أن المُنقّح هو متصفح Chrome عبر إضافة التصحيح المرفقة بـ Visual Studio Code."
     }
   ]
 }

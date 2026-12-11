@@ -295,7 +295,7 @@ class SmartTokenizer:
         return self.tokenizer.convert_tokens_to_ids(tokens)
 ```
 
-## Debugging tokenization (تنقيح الترميز)
+## Debugging tokenization (تصحيح الترميز)
 
 عندما تسوء الأمور، افحص عملية الـ tokenization:
 
@@ -321,7 +321,7 @@ def debug_tokenization(tokenizer, text):
 
 ## Conclusion (Conclusion (الخاتمة) {#conclusion})
 
-الـ tokenization هو أساس جميع مهام معالجة اللغة الطبيعية. وفهم كيف يتحوّل النص إلى أرقام، وكيف يعمل الـ padding والـ attention masks، وكيف تتصرّف الـ tokenizers المختلفة يساعدك على تنقيح المشكلات وتحسين الأداء وبناء تطبيقات أكثر تطورًا. فكل سلسلة نصية يعالجها نموذج لغوي تمرّ بهذا التحوّل الحاسم من نص مقروء بشريًا إلى **tensors (موتّرات)** جاهزة للنموذج.
+الـ tokenization هو أساس جميع مهام معالجة اللغة الطبيعية. وفهم كيف يتحوّل النص إلى أرقام، وكيف يعمل الـ padding والـ attention masks، وكيف تتصرّف الـ tokenizers المختلفة يساعدك على تصحيح المشكلات وتحسين الأداء وبناء تطبيقات أكثر تطورًا. فكل سلسلة نصية يعالجها نموذج لغوي تمرّ بهذا التحوّل الحاسم من نص مقروء بشريًا إلى **tensors (موتّرات)** جاهزة للنموذج.
 
 ## Further reading (قراءات إضافية)
 

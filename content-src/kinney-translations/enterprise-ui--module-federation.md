@@ -352,9 +352,9 @@ function App() {
 
 والخلاصة المعمارية بسيطة: افترض أن الـ remote modules *ستفشل*. صمّم قشرة المضيف بحيث تكلّف remote module ميتة لوحة فارغة واحدة، لا تطبيقًا ميتًا. والفرق بين معمارية اتحادية جيدة وأخرى سيئة ليس عادةً في كيف تعمل حين يكون كل شيء قائمًا، بل في ما يحدث عندما يسقط جزء واحد ويجب على بقية النظام أن يقرّر هل يهمّه الأمر.
 
-## Debugging and observability (التنقيح والرصد)
+## Debugging and observability (التصحيح والرصد)
 
-يأتي الإصدار 2.0 بقصة تنقيح جيدة على نحو مفاجئ. فـ[إضافة Chrome DevTools](https://module-federation.io/guide/debug/chrome-devtool) تستطيع تمرير الـ remote modules المتصلة إلى نظيراتها المحلية، وفحص معلومات الوحدات، وعرض مخططات الاعتمادات، وتحليل إعادة استخدام shared dependencies، بما في ذلك سلوك الأحادية النسخة والإصدار الصارم. وتذكر الوثائق أن قدرات العرض والتمرير تتطلب `mf-manifest.json`.
+يأتي الإصدار 2.0 بقصة تصحيح جيدة على نحو مفاجئ. فـ[إضافة Chrome DevTools](https://module-federation.io/guide/debug/chrome-devtool) تستطيع تمرير الـ remote modules المتصلة إلى نظيراتها المحلية، وفحص معلومات الوحدات، وعرض مخططات الاعتمادات، وتحليل إعادة استخدام shared dependencies، بما في ذلك سلوك الأحادية النسخة والإصدار الصارم. وتذكر الوثائق أن قدرات العرض والتمرير تتطلب `mf-manifest.json`.
 
 وثمة أيضًا [كائن `__FEDERATION__` العام](https://module-federation.io/guide/debug/variables) يُحقَن بعد التهيئة. وتقول الوثائق إنه يحتوي كل معلومات module federation للتطبيق الحالي، بما في ذلك `moduleInfo` المعالَج، وتوصي باستخدام لوحة Chrome DevTools لفحصه. ويتيح لك `__FEDERATION__.__INSTANCES__` فحص نسخ runtime المُنشأة.
 

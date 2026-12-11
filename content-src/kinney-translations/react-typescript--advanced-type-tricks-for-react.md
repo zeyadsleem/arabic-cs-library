@@ -578,7 +578,7 @@ interface ButtonProps {
 
 ### Watch excessive nesting (انتبه للتداخل المفرط)
 
-تصبح الأنواع الشرطية المتداخلة بعمق صعبة في التنقيح:
+تصبح الأنواع الشرطية المتداخلة بعمق صعبة في التصحيح:
 
 ```typescript
 // ❌ Hard to understand and maintain

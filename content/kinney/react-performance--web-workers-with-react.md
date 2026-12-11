@@ -1029,7 +1029,7 @@ export function useBackgroundSync() {
 }
 ```
 
-## Monitoring and debugging (مراقبة الأداء والتنقيح)
+## Monitoring and debugging (مراقبة الأداء والتصحيح)
 
 ```typescript
 // utils/workerPerformance.ts

@@ -699,9 +699,9 @@ async function getUser(id: string): Promise<User> {
 
 تضمن مقاربة الأنواع المشتركة هذه فرض عقد API الخاص بك باتساق في الواجهة الأمامية والخلفية معًا.
 
-## Debugging and troubleshooting: when types go wrong (التنقيح واستكشاف الأخطاء: عندما تسوء الأنواع)
+## Debugging and troubleshooting: when types go wrong (التصحيح واستكشاف الأخطاء: عندما تسوء الأنواع)
 
-حتى مع TypeScript، ستصادف أحيانًا مشكلات متعلقة بالأنواع. وإليك كيفية تنقيحها وحلها.
+حتى مع TypeScript، ستصادف أحيانًا مشكلات متعلقة بالأنواع. وإليك كيفية تصحيحها وحلها.
 
 ### Common type errors and their fixes (أخطاء الأنواع الشائعة وحلولها)
 
@@ -744,7 +744,7 @@ No overload matches this call.
 2. أعد الوعد صراحةً
 3. أضف معالجة أخطاء سليمة في الدالة اللامتزامنة
 
-### Debugging techniques (تقنيات التنقيح)
+### Debugging techniques (تقنيات التصحيح)
 
 #### Type inspection (فحص الأنواع)
 

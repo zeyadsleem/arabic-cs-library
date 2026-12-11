@@ -49,7 +49,7 @@ title: "Introduction to Testing (مقدمة إلى الاختبارات)"
 بالإضافة إلى ذلك، لديّ بعض القراءات الإضافية عن موضوعات أكثر تقدمًا تقع خارج نطاق هذه الدورة.
 
 - [تهيئة Vitest المتقدمة](https://stevekinney.com/courses/testing/advanced-test-configuration)
-- [التنقيح المتقدم في Vitest](https://stevekinney.com/courses/testing/debugging-vitest-tests)
+- [التصحيح المتقدم في Vitest](https://stevekinney.com/courses/testing/debugging-vitest-tests)
 - [إنشاء مُبلّغين مخصّصين في Vitest](https://stevekinney.com/courses/testing/vitest-reporters)
 - [إنشاء مُطابِقات مخصّصة في Vitest](https://stevekinney.com/courses/testing/custom-matchers)
 - [سياقات الاختبار في Vitest](https://stevekinney.com/courses/testing/test-context)

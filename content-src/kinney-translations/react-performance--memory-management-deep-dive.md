@@ -57,7 +57,7 @@ function createLeak() {
 
 ## Leak sources in React architecture (مصادر تسرّبات الذاكرة في معمارية React)
 
-تُنشئ دورة حياة مكوّنات React وخُطّافاتها أنماطًا محدّدة تحدث فيها تسرّبات الذاكرة عادةً. ولمعرفة سير عمل الكشف والتنقيح العملي، راجع [كشف تسرّبات الذاكرة](https://stevekinney.com/courses/react-performance/memory-leak-detection).
+تُنشئ دورة حياة مكوّنات React وخُطّافاتها أنماطًا محدّدة تحدث فيها تسرّبات الذاكرة عادةً. ولمعرفة سير عمل الكشف والتصحيح العملي، راجع [كشف تسرّبات الذاكرة](https://stevekinney.com/courses/react-performance/memory-leak-detection).
 
 ### React-specific memory concerns (اعتبارات ذاكرة خاصة بـ React)
 

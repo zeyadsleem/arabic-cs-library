@@ -1072,7 +1072,7 @@ module.exports = {
 
 ## Troubleshooting common issues (استكشاف المشكلات الشائعة وإصلاحها)
 
-### Debugging compiled components (تنقيح المكوّنات المصرَّفة)
+### Debugging compiled components (تصحيح المكوّنات المصرَّفة)
 
 ```typescript
 // Development utilities for debugging compiler output

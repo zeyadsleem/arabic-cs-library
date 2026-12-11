@@ -1,5 +1,5 @@
 ---
-title: "Debugging Running Node Processes (تنقيح عمليات Node قيد التشغيل)"
+title: "Debugging Running Node Processes (تصحيح عمليات Node قيد التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/debugging-running-node-processes"
 ---
@@ -16,4 +16,4 @@ source: "https://stevekinney.com/courses/visual-studio-code/debugging-running-no
 }
 ```
 
-عند بدء إعداد الإرفاق هذا (F5)، سيحاول Visual Studio Code الإرفاق بـ Node على ذلك المضيف والمنفذ. وهذا مفيد في سيناريوهات التنقيح التي تُطلَق فيها عملية Node خارج Visual Studio Code (مثل الإطلاق عبر طرفية أو عملية nodemon). ويستطيع Visual Studio Code أيضًا **الإرفاق التلقائي** بعمليات Node التي تعمل في الطرفية المدمجة إن مكّنت ذلك (وسنتناول هذا بمزيد من التفصيل في *الميزات الأقل شهرة*).
+عند بدء إعداد الإرفاق هذا (F5)، سيحاول Visual Studio Code الإرفاق بـ Node على ذلك المضيف والمنفذ. وهذا مفيد في سيناريوهات التصحيح التي تُطلَق فيها عملية Node خارج Visual Studio Code (مثل الإطلاق عبر طرفية أو عملية nodemon). ويستطيع Visual Studio Code أيضًا **الإرفاق التلقائي** بعمليات Node التي تعمل في الطرفية المدمجة إن مكّنت ذلك (وسنتناول هذا بمزيد من التفصيل في *الميزات الأقل شهرة*).

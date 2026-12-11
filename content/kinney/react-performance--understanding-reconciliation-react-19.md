@@ -368,7 +368,7 @@ function App() {
 
 عزل الحالة سريعة التغيّر يمنعها من إحداث عمليات إعادة تصيير غير ضرورية في مكوّنات لا علاقة لها بها.
 
-## Debugging reconciliation problems (تنقيح مشكلات المطابقة)
+## Debugging reconciliation problems (تصحيح مشكلات المطابقة)
 
 تقدّم React DevTools رؤى ممتازة في أداء المطابقة:
 

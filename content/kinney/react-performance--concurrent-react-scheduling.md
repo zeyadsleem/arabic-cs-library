@@ -274,7 +274,7 @@ async function processDataInChunks(data: any[], setResult: (data: any[]) => void
 }
 ```
 
-## Monitoring and debugging (مراقبة الأداء والتنقيح)
+## Monitoring and debugging (مراقبة الأداء والتصحيح)
 
 يساعدك مُنمّق React DevTools على فهم سلوك انتقالاتك:
 

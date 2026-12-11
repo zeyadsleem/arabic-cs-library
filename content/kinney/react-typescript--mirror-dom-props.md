@@ -437,9 +437,9 @@ function Button(props: ButtonProps) {
 }
 ```
 
-## Debugging tips (نصائح التنقيح)
+## Debugging tips (نصائح التصحيح)
 
-حين تسوء الأمور مع أنواع الخصائص، تساعدك هذه الأنماط على التنقيح:
+حين تسوء الأمور مع أنواع الخصائص، تساعدك هذه الأنماط على التصحيح:
 
 ```typescript
 // Add type assertions to understand what you're working with

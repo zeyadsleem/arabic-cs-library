@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/search-and-replace-v
 
 اضغط `Ctrl+Shift+F` (أو `Cmd+Shift+F` على macOS) لفتح عرض البحث، الذي يفحص مساحة عملك كلها افتراضيًا. اكتب استعلامك أو نمطك، وشاهد Visual Studio Code يمشّط كل الملفات ويعرض المطابقات في شجرة نتائج قابلة للطي.
 
-ويمكنك تنقيح هذا البحث بتحديد `Files to include` أو `Files to exclude`. فمثلًا، إن أردت البحث في ملفات TypeScript فقط، فاكتب `**/*.ts` في حقل التضمين. وإن أردت تجاوز مجلدات معيّنة (مثل `node_modules`)، فاستبعدها صراحةً بنمط مثل `**/node_modules`.
+ويمكنك تصحيح هذا البحث بتحديد `Files to include` أو `Files to exclude`. فمثلًا، إن أردت البحث في ملفات TypeScript فقط، فاكتب `**/*.ts` في حقل التضمين. وإن أردت تجاوز مجلدات معيّنة (مثل `node_modules`)، فاستبعدها صراحةً بنمط مثل `**/node_modules`.
 
 ## Search and Replace Across Files (البحث والاستبدال في الملفات)
 
