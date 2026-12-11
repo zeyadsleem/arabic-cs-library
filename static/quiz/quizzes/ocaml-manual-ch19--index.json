@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch19/index",
+  "title": "19 The documentation generator (ocamldoc) (مولّد التوثيق (ocamldoc))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch19/index//doc-comment-form",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما شكل التعليقات التي يستعملها OCamldoc؟",
+      "options": [
+        "تعليقات بين (** و*)",
+        "تعليقات بين (* و*) العادية",
+        "أسطر تبدأ بعلامة الخبز `",
+        "أسطر تبدأ بـ let rec"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "نجمتان مزدوجتان: «التعليقات التي يستعملها OCamldoc من الشكل (**…*)»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//output-formats",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صيغ توثيق يستطيع OCamldoc إنتاجها؟",
+      "options": [
+        "HTML وPDF وMarkdown فقط",
+        "HTML وLATEX وTeXinfo وصفحات man ومخطّطات dot",
+        "شيفرة بايتية وشيفرة أصلية",
+        "ملفات cmi وcmo وcma"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "صيغ متعدّدة: «يستطيع OCamldoc إنتاج التوثيق بصيغ متعدّدة: HTML، وLATEX، وTeXinfo، وصفحات man في Unix، ومخطّطات التبعيات بصيغة dot»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//latex-default-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُحفظ وثيقة LATEX افتراضيًّا؟",
+      "options": [
+        "في الملف ocamldoc.sty",
+        "في المجلد المحدَّد بالخيار -d",
+        "في الملف ocamldoc.out",
+        "في الملف style.css"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ocamldoc.out: «تُحفظ وثيقة LATEX المولّدة في الملف ocamldoc.out، أو في الملف المحدَّد بالخيار -o»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//d-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدّد الخيار -d؟",
+      "options": [
+        "اسم ملف الخرج المفرد",
+        "ورقة الأنماط المستعملة في الصفحات",
+        "صيغة التوثيق المطلوبة",
+        "المجلد الذي تُخزَّن فيه الصفحات المولّدة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "مجلد الخرج: «تُخزَّن صفحات HTML المولّدة في المجلد الحالي، أو في المجلد المحدَّد بالخيار -d»"
+    }
+  ]
+}
