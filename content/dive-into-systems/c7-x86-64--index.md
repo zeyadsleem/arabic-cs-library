@@ -229,6 +229,18 @@ add    $0x2,%eax
 
 **الجدول 2. instructions إدارة المكدّس**
 
+<table id="Stack">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>push S</code></td><td><pre><code>sub $0x8, %rsp
+mov S, (%rsp)</code></pre></td></tr>
+<tr><td><code>pop D</code></td><td><pre><code>mov (%rsp), D
+add $0x8, %rsp</code></pre></td></tr>
+</tbody>
+</table>
+
 **الـ instruction**
 
 `push S`
@@ -711,6 +723,27 @@ int getSmallest(int x, int y) {
 
 **الجدول 2. صيغة عبارة if القياسية وصيغتها المكافئة بـgoto.**
 
+<table id="StandardGotoIf">
+<thead>
+<tr><th>عبارة if في C</th><th>صيغة goto المكافئة من المصرّف</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>if (condition) {
+    then_statement;
+}
+else {
+    else_statement;
+}</code></pre></td><td><pre><code>if (!condition) {
+        goto else;
+    }
+    then_statement;
+    goto done;
+else:
+    else_statement;
+done:</code></pre></td></tr>
+</tbody>
+</table>
+
 **عبارة if في C**
 
 ```c
@@ -1126,6 +1159,19 @@ int sumUp(int n){
 يحتوي [الجدول 1](#FunctionManagement) على عدة تعليمات إضافية يستخدمها المترجم لإدارة الدوال الأساسية.
 
 **الجدول 1. تعليمات إدارة الدوال الشائعة**
+
+<table id="FunctionManagement">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>leaveq</code></td><td><pre><code>mov %rbp, %rsp
+pop %rbp</code></pre></td></tr>
+<tr><td><code>callq addr <fname></code></td><td><pre><code>push %rip
+mov addr, %rip</code></pre></td></tr>
+<tr><td><code>retq</code></td><td><pre><code>pop %rip</code></pre></td></tr>
+</tbody>
+</table>
 
 **التعليمة**
 
