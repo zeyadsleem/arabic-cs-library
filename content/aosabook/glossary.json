@@ -2195,7 +2195,7 @@
     },
     {
       "en": "standalone software appliance",
-      "ar": "جهاز برمجيات مستقلٍّ",
+      "ar": "جهاز برمجيات مستقلّ",
       "firstPage": "v1-packaging--index",
       "firstSection": "14.1"
     },
@@ -2585,7 +2585,7 @@
     },
     {
       "en": "industrial-grade",
-      "ar": "مستوى الصناعي",
+      "ar": "مستوى صناعي",
       "firstPage": "v1-riak--index",
       "firstSection": "15.3"
     },
@@ -3713,13 +3713,13 @@
     },
     {
       "en": "protected",
-      "ar": "محميًّا",
+      "ar": "محميّ",
       "firstPage": "v1-vtk--index",
       "firstSection": "24.2.1"
     },
     {
       "en": "private",
-      "ar": "خاصًّا",
+      "ar": "خاصّ",
       "firstPage": "v1-vtk--index",
       "firstSection": "24.2.1"
     },
@@ -4451,7 +4451,7 @@
     },
     {
       "en": "named branch",
-      "ar": "فرع مُسمًّى",
+      "ar": "فرع مُسمّى",
       "firstPage": "v2-ffreleng--index",
       "firstSection": "2.3"
     },
@@ -5777,7 +5777,7 @@
     },
     {
       "en": "Restricted Python",
-      "ar": "بايثون المقيّدة",
+      "ar": "بايثون مقيّدة",
       "firstPage": "v2-pypy--index",
       "firstSection": "19.2"
     },
@@ -5813,7 +5813,7 @@
     },
     {
       "en": "thunking",
-      "ar": "استدعاء المؤجَّل",
+      "ar": "استدعاء مؤجَّل",
       "firstPage": "v2-pypy--index",
       "firstSection": "19.3"
     },
@@ -5873,7 +5873,7 @@
     },
     {
       "en": "abstract interpretation",
-      "ar": "تفسير المجرّد",
+      "ar": "تفسير مجرّد",
       "firstPage": "v2-pypy--index",
       "firstSection": "19.4"
     },
@@ -6125,7 +6125,7 @@
     },
     {
       "en": "event-driven programming",
-      "ar": "برمجة المدفوعة بالأحداث",
+      "ar": "برمجة مدفوعة بالأحداث",
       "firstPage": "v2-twisted--index",
       "firstSection": "21.2"
     },
@@ -6257,13 +6257,13 @@
     },
     {
       "en": "null pointer",
-      "ar": "مؤشر الفارغ",
+      "ar": "مؤشر فارغ",
       "firstPage": "v2-yesod--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
     {
       "en": "immutable",
-      "ar": "غير القابلة للتغيير",
+      "ar": "غير قابلة للتغيير",
       "firstPage": "v2-yesod--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -6353,7 +6353,7 @@
     },
     {
       "en": "asynchronous I/O",
-      "ar": "إدخال/الإخراج اللامتزامن",
+      "ar": "إدخال/الإخراج لامتزامن",
       "firstPage": "v2-yesod--index",
       "firstSection": "Handlers"
     },
@@ -6437,7 +6437,7 @@
     },
     {
       "en": "raw queries",
-      "ar": "استعلامات الخام",
+      "ar": "استعلامات خام",
       "firstPage": "v2-yesod--index",
       "firstSection": "22.4"
     },
@@ -6515,7 +6515,7 @@
     },
     {
       "en": "static files",
-      "ar": "ملفات الساكنة",
+      "ar": "ملفات ساكنة",
       "firstPage": "v2-yesod--index",
       "firstSection": "22.5"
     },
