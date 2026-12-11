@@ -2553,6 +2553,9 @@
     "/book/go-tasker/part1/cloning-the-boilerplate/": "quizzes/go-tasker-part1--cloning-the-boilerplate.json",
     "/book/go-tasker/part1/environment-configuration/": "quizzes/go-tasker-part1--environment-configuration.json",
     "/book/go-tasker/part1/index/": "quizzes/go-tasker-part1--index.json",
-    "/book/go-tasker/part1/project-renaming/": "quizzes/go-tasker-part1--project-renaming.json"
+    "/book/go-tasker/part1/project-renaming/": "quizzes/go-tasker-part1--project-renaming.json",
+    "/book/go-tasker/part1/data-models/": "quizzes/go-tasker-part1--data-models.json",
+    "/book/go-tasker/part1/database-configuration/": "quizzes/go-tasker-part1--database-configuration.json",
+    "/book/go-tasker/part1/database-schema-design/": "quizzes/go-tasker-part1--database-schema-design.json"
   }
 }
