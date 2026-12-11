@@ -891,7 +891,7 @@ Invalid write
 
 نوضّح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على برنامج مثال، [valgrindbadprog.c](https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c)، يحتوي على عدة أخطاء في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع كل خطأ). ويشغّل Valgrind أداة Memcheck افتراضيًا، ونعتمد على هذا السلوك الافتراضي في مقتطفات الشيفرة التالية. ويمكنك تحديد أداة Memcheck صراحةً بالخيار `--tool=memcheck`. وفي أقسام لاحقة سنستدعي أدوات تحليل أخرى من Valgrind بالخيار `--tool`.
 
-لتشغيل Memcheck، صرّف برنامج `valgrindbadprog.c` أولًا بالعلامة `-g` لتضيف معلومات التنقيح إلى الملف التنفيذي (مثل `a.out`). ثم شغّل الملف التنفيذي بـ `valgrind`. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:
+لتشغيل Memcheck، صرّف برنامج `valgrindbadprog.c` أولًا بالعلامة `-g` لتضيف معلومات تصحيح الأخطاء إلى الملف التنفيذي (مثل `a.out`). ثم شغّل الملف التنفيذي بـ `valgrind`. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:
 
 ```bash
 $ gcc -g valgrindbadprog.c
@@ -1188,7 +1188,7 @@ $ ddd ./simpleops
 
 ### 3.5.3. GDB Assembly Code Debugging Commands and Examples (أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) {#_gdb_assembly_code_debugging_commands_and_examples}
 
-فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند التنقيح على مستوى شيفرة لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في `print` و`x`):
+فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند تصحيح الأخطاء على مستوى شيفرة لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في `print` و`x`):
 
 `disass`: تفكيك شيفرة function أو نطاق من العناوين.
 
