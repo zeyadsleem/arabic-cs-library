@@ -219,7 +219,7 @@ import { Button } from '../components/Button.tsx';
 
 ### `"noImplicitOverride": true` (منع التجاوز الضمني)
 
-**ما الذي يفعله:** يتطلّب كلمة المفتاح `override` عند تجاوز توابع الصنف الأساسي.
+**ما الذي يفعله:** يتطلّب كلمة المفتاح `override` عند تجاوز طرق الصنف الأساسي.
 
 ```typescript
 // Without this flag - silent bugs possible

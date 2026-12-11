@@ -128,7 +128,7 @@ const ProductList = ({ products, onProductClick, filters = {} }: ProductListProp
 
 ## Unions and enums (ترحيل الأنواع الاتحادية والتعدادات)
 
-كان لدى PropTypes التابع `PropTypes.oneOf()` لمجموعات القيم المقيَّدة. أما الأنواع الاتحادية (union types) في TypeScript فهي أكثر قوة:
+كان لدى PropTypes الطريقة `PropTypes.oneOf()` لمجموعات القيم المقيَّدة. أما الأنواع الاتحادية (union types) في TypeScript فهي أكثر قوة:
 
 ```typescript
 // ❌ `PropTypes` approach

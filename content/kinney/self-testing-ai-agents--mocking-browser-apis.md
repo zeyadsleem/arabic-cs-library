@@ -198,7 +198,7 @@ test('copies the invite link', async ({ clipboardRecorder, page }) => {
 
 ### Returning the value without the shape (إعادة القيمة بلا الشكل)
 
-غالبًا ما تتوقع شيفرة الأطر وجود توابع ونقاط تسجيل أحداث حتى لو لم يهتم الاختبار المعني بها. «إنها تعيد القيمة المنطقية الصحيحة» لا يكفي إن كان المكوّن ينادي `addEventListener` أيضًا.
+غالبًا ما تتوقع شيفرة الأطر وجود طرق ونقاط تسجيل أحداث حتى لو لم يهتم الاختبار المعني بها. «إنها تعيد القيمة المنطقية الصحيحة» لا يكفي إن كان المكوّن ينادي `addEventListener` أيضًا.
 
 ### Mocking auth through `localStorage` (محاكاة المصادقة عبر `localStorage`)
 

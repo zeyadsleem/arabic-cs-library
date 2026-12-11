@@ -22,7 +22,7 @@ it('should store the value in localStorage', () => {
 هذا الاختبار ينجح. لذا فهو يعمل من الناحية التقنية. لكن هناك بعض التحفّظات التي تجعله غير رائع جدًا لاختبار سلوك العالم الحقيقي:
 
 1. نضبط قيمة عنصر `input` يدويًا بدلًا من محاكاة كتابة المستخدم فيه.
-2. نستدعي تابعًا على الزر بدلًا من النقر عليه فعليًا.
+2. نستدعي طريقة على الزر بدلًا من النقر عليه فعليًا.
 
 أحد أهداف Testing Library هو مساعدتنا في محاكاة تفاعلات المستخدم الفعلية.
 
@@ -37,14 +37,14 @@ it('should store the value in localStorage', () => {
 
 بوجه عام، يمكنك أن تنظر إلى Testing Library على أنها جزآن:
 
-1. **A framework-specific flavor of helper methods (نسخة خاصة بإطار معيّن من التوابع المساعدة)**: على سبيل المثال، هناك الحزمة الأساسية [`@testing-library/dom`](https://npm.im/@testing-library/dom). لكن هناك أيضًا: [`@testing-library/react`](https://npm.im/@testing-library/react)، و[`@testing-library/vue`](https://npm.im/@testing-library/vue)، و[`@testing-library/svelte`](https://npm.im/@testing-library/svelte)، وغيرها.
+1. **A framework-specific flavor of helper methods (نسخة خاصة بإطار معيّن من الطرق المساعدة)**: على سبيل المثال، هناك الحزمة الأساسية [`@testing-library/dom`](https://npm.im/@testing-library/dom). لكن هناك أيضًا: [`@testing-library/react`](https://npm.im/@testing-library/react)، و[`@testing-library/vue`](https://npm.im/@testing-library/vue)، و[`@testing-library/svelte`](https://npm.im/@testing-library/svelte)، وغيرها.
 2. **User Event** (`@testing-library/user-event`): مكتبة مساعدة **framework-agnostic (مستقلة عن الإطار)** لمحاكاة أحداث المستخدم.
 
 ## Refactoring the Secret Input (إعادة هيكلة حقل الإدخال السرّي)
 
 > **User Event غير متزامن**
 >
-> التوابع التي يوفّرها `userEvent` غير متزامنة، وهذا يعني أن اختباراتك ستحتاج إلى استخدام `async`/`await`.
+> الطرق التي يوفّرها `userEvent` غير متزامنة، وهذا يعني أن اختباراتك ستحتاج إلى استخدام `async`/`await`.
 
 لننظر إلى هذا الاختبار وقد أُعيد تصوّره باستخدام Testing Library. سننظر إلى الأمر كله ثم نفكّكه قطعة قطعة.
 

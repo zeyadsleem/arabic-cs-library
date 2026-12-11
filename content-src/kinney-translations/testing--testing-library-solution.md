@@ -9,7 +9,7 @@ import { screen } from '@testing-library/dom';
 import userEvent from '@testing-library/user-event';
 ```
 
-بعد ذلك سنستخدم `user-event` للنقر على الزر بدلًا من نداء تابع على العنصر.
+بعد ذلك سنستخدم `user-event` للنقر على الزر بدلًا من نداء طريقة على العنصر.
 
 ```javascript
 it('should change the text to "Clicked!" when clicked', async () => {

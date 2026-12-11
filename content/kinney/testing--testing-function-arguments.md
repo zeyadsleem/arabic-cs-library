@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/testing/testing-function-arguments"
 
 ## Using Spies to Check Function Arguments (استخدام الجواسيس للتحقق من وسائط الدوال)
 
-[الجواسيس](https://stevekinney.com/courses/testing/spies) في Vitest يمكنها تتبع كيفية استدعاء دالة، بما في ذلك الوسائط الممرَّرة إليها. يتيح لك التابع `vi.spyOn()` مراقبة الدوال الموجودة والتحقق من وسائطها دون تعديل سلوكها.
+[الجواسيس](https://stevekinney.com/courses/testing/spies) في Vitest يمكنها تتبع كيفية استدعاء دالة، بما في ذلك الوسائط الممرَّرة إليها. تتيح لك الطريقة `vi.spyOn()` مراقبة الدوال الموجودة والتحقق من وسائطها دون تعديل سلوكها.
 
 إليك كيف تُنشئ جاسوسًا وتتحقق من الوسائط. لنلقِ نظرة على `examples/logjam/src/log.test.js`.
 

@@ -61,9 +61,9 @@ index bbdd593..53ee07a 100644
 +
 ```
 
-### Replacing CRUD Methods (استبدال توابع CRUD)
+### Replacing CRUD Methods (استبدال طرق CRUD)
 
-بدلًا من استدعاء توابع على عميلك المخصّص، تستخدم الآن توابع Prisma:
+بدلًا من استدعاء طرق على عميلك المخصّص، تستخدم الآن طرق Prisma:
 
 ### `GET /tasks`
 

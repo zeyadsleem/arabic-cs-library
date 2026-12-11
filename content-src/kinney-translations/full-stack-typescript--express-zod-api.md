@@ -71,7 +71,7 @@ app.listen(3000, () => {
 
 ### Key concepts (مفاهيم أساسية)
 
-- **`method`:** تابع HTTP المُستخدم في الطلب (مثل ‘get’ و‘post’ و‘put’ و‘delete’).
+- **`method`:** طريقة HTTP المُستخدمة في الطلب (مثل ‘get’ و‘post’ و‘put’ و‘delete’).
 - **`path`:** مسار الـ endpoint في واجهتك البرمجية.
 - **`request`:** يعرّف التحقق من المدخلات باستخدام مخططات Zod لكل من `body` و`query` و`params`.
 - **`response`:** يعرّف مخطط الخرج باستخدام Zod.

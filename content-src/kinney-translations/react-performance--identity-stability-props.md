@@ -115,7 +115,7 @@ const config = useMemo(
 );
 ```
 
-### Array methods that return new arrays (توابع المصفوفات التي تعيد مصفوفات جديدة)
+### Array methods that return new arrays (طرق المصفوفات التي تعيد مصفوفات جديدة)
 
 عمليات مثل `.filter()` و`.map()` و`.slice()` تعيد دائمًا مصفوفات جديدة، حتى لو كان المحتوى مطابقًا:
 

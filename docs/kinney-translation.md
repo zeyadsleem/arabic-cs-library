@@ -99,7 +99,7 @@ title: "الدوال كقيم (Functions as Values)"
   request = طلب | response = استجابة | endpoint = نقطة نهاية | middleware = وسيط |
   cache = ذاكرة مؤقتة | type = نوع | interface = واجهة | generic = عام |
   union type = نوع اتحادي | function = دالة | class = صنف | object = كائن |
-  module = وحدة | file = ملف | attribute = خاصية | method = تابع | index = فهرس |
+  module = وحدة | file = ملف | attribute = خاصية | method = طريقة | procedure = إجراء | index = فهرس |
   value = قيمة | iteration = تكرار.
 - الأرقام والحسابات تبقى كما هي. لا تغيّر أمثلة النتائج أو مخرجات الطرفية.
 - لا تدمج سطرين في سطر واحد ولا تفصل سطرًا؛ حافظ على بنية الفقرات والقوائم.

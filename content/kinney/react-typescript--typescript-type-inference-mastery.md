@@ -65,7 +65,7 @@ const Button = ({ onClick, children }: ButtonProps) => {
 };
 ```
 
-### Array methods and callbacks (توابع المصفوفات والدوال التمريرية)
+### Array methods and callbacks (طرق المصفوفات والدوال التمريرية)
 
 ```typescript
 const numbers = [1, 2, 3, 4, 5];
@@ -587,7 +587,7 @@ const TaskList = ({ initialTasks = [], onTaskComplete }: TaskListProps) => {
 
 1. تهيئة المتغيّرات بقيم
 2. أنواع إرجاع الدوال البسيطة
-3. معاملات الدوال التمريرية في توابع المصفوفات
+3. معاملات الدوال التمريرية في طرق المصفوفات
 4. معالِجات الأحداث في JSX
 5. معاملات الأنواع العامة ذات السياق الواضح
 6. القيم المحسوبة والتحويلات

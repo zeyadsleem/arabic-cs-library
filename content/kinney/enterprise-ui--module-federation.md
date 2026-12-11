@@ -263,7 +263,7 @@ export default function (): FederationRuntimePlugin {
 
 ## Public path and asset URL resolution (حلّ المسار العام وعناوين الموارد)
 
-عناوين الموارد من نقاط ألم الاتحاد الكلاسيكية، خصوصًا خلف الوكلاء العكسيين أو المسارات الفرعية. وتصف وثائق webpack الرسمية حلّين runtime. أحدهما كشف تابع من الـ remote module كي يضبط المضيف `__webpack_public_path__` قبل إقلاع بقية الـ remote module. والآخر استنتاج المسار العام من `document.currentScript.src`.
+عناوين الموارد من نقاط ألم الاتحاد الكلاسيكية، خصوصًا خلف الوكلاء العكسيين أو المسارات الفرعية. وتصف وثائق webpack الرسمية حلّين runtime. أحدهما كشف طريقة من الـ remote module كي يضبط المضيف `__webpack_public_path__` قبل إقلاع بقية الـ remote module. والآخر استنتاج المسار العام من `document.currentScript.src`.
 
 ويضيف الإصدار 2.0 أيضًا [`getPublicPath`](https://module-federation.io/configure/getpublicpath). وتقول وثائق التهيئة إنه يجب أن يكون دالة تُقدَّم كسلسلة، وتُنفَّذ بـ`new Function` للحصول على بادئة المسار العام. وإن استخدمت إضافة webpack وأردت سلوك مسار عام ديناميكي هناك، تقول الوثائق صراحةً إن تضبط `__webpack_public_path__ = window.cdn_prefix` داخل جسم تلك الدالة. ولأن هذه شيفرة تُنفَّذ حرفيًا، فتعامل معها كتهيئة موثوقة فقط، لا كمكان تضع فيه عبثًا يتحكم به المستخدم.
 

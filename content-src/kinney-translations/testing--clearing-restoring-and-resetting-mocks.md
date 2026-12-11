@@ -81,7 +81,7 @@ console.log(Math.random()); // Now we're back to good ol' randomness
 لنفترض للحظة أن `const fn = vi.fn()`.
 
 - `fn.mockClear()`: يمسح كل المعلومات عن كيفية استدعائه وما أعاده. هذا يعادل فعليًا إعادة ضبط `fn.mock.calls` و`fn.mock.results` إلى مصفوفتين فارغتين.
-- `fn.mockReset()`: إضافةً إلى فعل ما يفعله `fn.mockClear()`، يستبدل هذا التابع التنفيذ الداخلي بدالة فارغة.
+- `fn.mockReset()`: إضافةً إلى فعل ما يفعله `fn.mockClear()`، تستبدل هذه الطريقة التنفيذ الداخلي بدالة فارغة.
 - `fn.mockRestore()`: إضافةً إلى فعل ما يفعله `fn.mockReset()`، يستبدل التنفيذ بالدوال الأصلية.
 
 ## Mock Lifecycle Methods (توابع دورة حياة البدائل المُحاكاة)

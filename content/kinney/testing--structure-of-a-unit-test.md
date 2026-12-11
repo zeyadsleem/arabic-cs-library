@@ -162,7 +162,7 @@ test('adds two numbers correctly using Calculator class', () => {
 **الشرح:**
 
 - *الترتيب*: أنشئ نسخة من `Calculator` وجهّز الأعداد.
-- *التنفيذ*: استدعِ التابع `add` بالأعداد.
+- *التنفيذ*: استدعِ الطريقة `add` بالأعداد.
 - *التحقق*: تأكد من أن النتيجة تساوي المجموع المتوقع.
 
 #### Example 5: Testing a Function with Side Effects (المثال 5: اختبار دالة ذات تأثيرات جانبية)
@@ -196,10 +196,10 @@ test('logs the correct message to the console', () => {
 
 **الشرح:**
 
-- *الترتيب*: راقب التابع `console.log`.
+- *الترتيب*: راقب الطريقة `console.log`.
 - *التنفيذ*: نادِ `logMessage` برسالة اختبار.
 - *التحقق*: تأكد من أن `console.log` نُوديت بالرسالة الصحيحة.
-- *التنظيف*: استعد التابع الأصلي `console.log`.
+- *التنظيف*: استعد الطريقة الأصلية `console.log`.
 
 #### Example 6: Testing Edge Cases (المثال 6: اختبار الحالات الحدّية)
 

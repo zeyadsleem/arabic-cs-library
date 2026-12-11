@@ -68,7 +68,7 @@ describe('Counter app', () => {
 
 ## Mocking DOM Methods (محاكاة توابع DOM)
 
-أحيانًا تحتاج إلى محاكاة توابع DOM أو خدمات خارجية، وهي أمور تصبح أعقد قليلًا في الاختبارات. لنُحاكِ الدالة `getElementById` لنرى مدى سهولة ذلك في Vitest:
+أحيانًا تحتاج إلى محاكاة طرق DOM أو خدمات خارجية، وهي أمور تصبح أعقد قليلًا في الاختبارات. لنُحاكِ الدالة `getElementById` لنرى مدى سهولة ذلك في Vitest:
 
 ```javascript
 import { describe, it, vi } from 'vitest';

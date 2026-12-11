@@ -8,7 +8,7 @@ title: "Testing Library's Matchers (مُطابِقات Testing Library)"
 
 ## Setting Up Testing Library’s Matchers (تهيئة مُطابِقات Testing Library)
 
-في `examples/accident-counter/src/counter.test.jsx`، يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.
+في `examples/accident-counter/src/counter.test.jsx`، يمكننا توسيع الطرق التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.
 
 ```jsx
 import { render, screen } from '@testing-library/react';
@@ -19,7 +19,7 @@ import { Counter } from './counter';
 import '@testing-library/jest-dom/vitest';
 ```
 
-سيستدعي هذا `expect.extend()`، مما يتيح لنا إعداد [مُطابِقات مخصّصة](https://stevekinney.com/courses/testing/custom-matchers). وسيمنحنا التوابع الجديدة التالية على `expect`.
+سيستدعي هذا `expect.extend()`، مما يتيح لنا إعداد [مُطابِقات مخصّصة](https://stevekinney.com/courses/testing/custom-matchers). وسيمنحنا الطرق الجديدة التالية على `expect`.
 
 - `toBeDisabled`
 - `toBeEnabled`
@@ -72,7 +72,7 @@ it('renders with an initial count of 0', () => {
 });
 ```
 
-لاحظ التابع الجديد `toHaveTextContent`.
+لاحظ الطريقة الجديدة `toHaveTextContent`.
 
 يمكننا أيضًا التحقّق من أن زرّي `decrement` و`reset` معطّلان عندما يكون العدّاد عند الصفر.
 

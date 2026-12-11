@@ -565,7 +565,7 @@ export function BigTable(): React.ReactElement {
 
 ### Add Suspense boundaries (أضف حدود Suspense)
 
-والآن افتح `packages/analytics/src/analytics-dashboard.tsx` مرة أخيرة. وستضيف استيرادين وتلفّ كل مكوّن تابع في حدّ `<Suspense>`. أما بقية الملف فتبقى كما هي.
+والآن افتح `packages/analytics/src/analytics-dashboard.tsx` مرة أخيرة. وستضيف استيرادين وتلفّ كل مكوّن دالة في حدّ `<Suspense>`. أما بقية الملف فتبقى كما هي.
 
 حدّث الاستيرادات في أعلى الملف—أضف `Suspense` من React و`LoadingSkeleton` من `@pulse/ui`:
 

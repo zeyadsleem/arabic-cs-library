@@ -4,7 +4,7 @@ title: "Testing and Debugging with tRPC (الاختبار وتصحيح الأخ�
 
 ## Server-side unit tests (اختبارات الوحدة على جانب الخادم)
 
-يوفّر tRPC تابعًا مفيدًا هو `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express. اجمع ذلك مع قاعدة بيانات اختبارية أو مع بديل مُحاكى:
+يوفّر tRPC دالة مفيدة هي `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express. اجمع ذلك مع قاعدة بيانات اختبارية أو مع بديل مُحاكى:
 
 ```typescript
 // server/test/userRouter.test.ts

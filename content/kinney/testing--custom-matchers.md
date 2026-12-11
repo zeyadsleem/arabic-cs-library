@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/custom-matchers"
 ---
 
-لنفترض أنك لا تجد تابع `expect` الذي يُسعدك. يمكنك *بالفعل* أن توسّع المطابِقات في Vitest.
+لنفترض أنك لا تجد طريقة `expect` التي تُسعدك. يمكنك *بالفعل* أن توسّع المطابِقات في Vitest.
 
 ```javascript
 // vitest.setup.js

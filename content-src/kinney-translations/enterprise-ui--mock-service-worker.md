@@ -22,7 +22,7 @@ Mock Service Worker — ويُختصر عادةً إلى MSW — أسهل ما �
 
 معالجات requests هي عقد واجهتك البرمجية المُحاكاة. و`setupWorker()` و`setupServer()` مهايئات بيئة. والتجاوزات **runtime (وقت التشغيل)** انحرافات لكل اختبار أو لكل جلسة عن العقد الافتراضي. و[وثائق MSW نفسها توصي](https://mswjs.io/docs/) بالتفكير من حيث وصف network مرة واحدة وإعادة استخدام ذلك الوصف في كل مكان.
 
-وللمعالج جزءان. فـ**المُسند** (predicate) يقرّر أي requests تطابق. و**المُحلِّل** (resolver) يقرّر ما يُفعل بـ request المطابق. و[فضاء الأسماء `http`](https://mswjs.io/docs/api/http/) هو نقطة الدخول الرئيسية لعمل على نمط REST، وهو يحاكي توابع HTTP—`get` و`post` و`put` و`delete`:
+وللمعالج جزءان. فـ**المُسند** (predicate) يقرّر أي requests تطابق. و**المُحلِّل** (resolver) يقرّر ما يُفعل بـ request المطابق. و[فضاء الأسماء `http`](https://mswjs.io/docs/api/http/) هو نقطة الدخول الرئيسية لعمل على نمط REST، وهو يحاكي طرق HTTP—`get` و`post` و`put` و`delete`:
 
 ```typescript
 // src/mocks/handlers.ts

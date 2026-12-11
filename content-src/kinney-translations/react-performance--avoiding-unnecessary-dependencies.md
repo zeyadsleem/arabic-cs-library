@@ -97,7 +97,7 @@ import { format, isToday } from 'date-fns';
 const formatDate = (date: Date) => format(date, 'MM/dd/yyyy');
 ```
 
-### Utilities: Lodash to native (مكتبات الأدوات: من Lodash إلى التوابع الأصلية أو الاستيرادات الموجّهة)
+### Utilities: Lodash to native (مكتبات الأدوات: من Lodash إلى الدوال الأصلية أو الاستيرادات الموجّهة)
 
 Lodash مفيدة للغاية، لكن استيراد المكتبة كاملة من أجل بضع أدوات إسراف:
 
