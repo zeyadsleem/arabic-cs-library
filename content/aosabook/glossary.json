@@ -2507,7 +2507,7 @@
     },
     {
       "en": "handles",
-      "ar": "مُعرِّفات",
+      "ar": "مقابض",
       "firstPage": "v1-telepathy--index",
       "firstSection": "20.2.1"
     },
@@ -5506,6 +5506,12 @@
       "firstSection": "22.3"
     },
     {
+      "en": "sharding",
+      "ar": "تشظية",
+      "firstPage": "v1-nosql--index",
+      "firstSection": "13.4.1. Sharding Through Coordinators"
+    },
+    {
       "en": "shards",
       "ar": "شظايا",
       "firstPage": "v2-distsys--index",
@@ -6761,7 +6767,7 @@
     },
     {
       "en": "wizards",
-      "ar": "معالجات",
+      "ar": "مرشدات",
       "firstPage": "v1-jitsi--index",
       "firstSection": "10.4.2"
     },

@@ -320,7 +320,7 @@ foo x = <some big expression>
 - أداة توثيق، [Haddock](http://www.haskell.org/haddock/)، تقرأ الشيفرة المصدرية لهاسكل وتنتج توثيقًا بصيغة HTML.
 - إصدارات جديدة من الواجهة الأمامية لـ GHCi مع سمات إضافية؛ مثل [ghci-haskeline](http://hackage.haskell.org/package/ghci-haskeline) الذي أُدمج لاحقًا في GHC.
 - بيئات تطوير متكاملة توفّر تنقّلًا متقدمًا في الشيفرة المصدرية لهاسكل؛ مثل [Leksah](http://hackage.haskell.org/package/leksah).
-- [hint](http://hackage.haskell.org/package/hint)، وهي واجهة برمجية أبسط للتقييم **on-the-fly (الفوري)** للشيفرة المصدرية لهاسكل.
+- [hint](http://hackage.haskell.org/package/hint)، وهي واجهة برمجية أبسط للتقييم **on-the-fly (أثناء التشغيل)** للشيفرة المصدرية لهاسكل.
 
 ### The Package System (نظام الحِزَم)
 
