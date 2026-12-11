@@ -60,6 +60,8 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 | processor cache | 1 - 32 megabytes | 5 نانوثانية | SRAM |
 | main memory | 4 - 64 gigabytes | 100 نانوثانية | DRAM |
 
+{#TabPrimaryStorage}
+
 تخزّن SRAM الـ data في دوائر كهربائية صغيرة (مثل [المزالج](https://diveintosystems.org/book/C5-Arch/storagecircs.html#_rs_latch)). وSRAM هي عادةً أسرع أنواع الـ memory، ويدمجها المصممون مباشرة في المعالج لبناء [السجلات](https://diveintosystems.org/book/C5-Arch/storagecircs.html#_cpu_register) والـ caches. وSRAM مكلفة نسبيًا من حيث تكلفة البناء والتشغيل (استهلاك الطاقة) ومقدار المساحة التي تشغلها. ومجتمعةً، تحدّ هذه التكاليف من كمية storage SRAM التي يمكن أن يضمها المعالج.
 
 وتخزّن DRAM الـ data باستخدام مكوّنات كهربائية تُسمى *المكثفات* تحمل شحنة كهربائية. وسُمّيت «ديناميكية» لأن نظام DRAM يجب أن يجدّد شحنة مكثفاته بوتيرة متكررة للحفاظ على القيمة المخزَّنة. وتستخدم الأنظمة الحديثة DRAM لتنفيذ main memory على وحدات تتصل بالمعالج عبر وصلة عالية السرعة تُسمى **memory bus** (memory bus).

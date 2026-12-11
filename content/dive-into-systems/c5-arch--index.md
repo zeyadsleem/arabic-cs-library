@@ -173,6 +173,8 @@ source: https://diveintosystems.org/book/C5-Arch/index.html
 | 1 | 0 | 0 | 1 | 0 |
 | 1 | 1 | 1 | 1 | 0 |
 
+{#basiclogicops}
+
 يوضح [الشكل 1](#FIGandornot) كيف يمثّل معماريو الحواسيب هذه البوابات في رسومات الدوائر.
 
 ![بوابات AND وOR وNOT المنطقية.](https://diveintosystems.org/images/dive-into-systems/c5-arch-0-gates.webp){#FIGandornot} الشكل 1. بوابات AND وOR وNOT المنطقية لمدخلات من بتّة واحدة تُنتج خرجاً من بتّة واحدة.
@@ -314,6 +316,8 @@ A AND B   # is 1 when A and B are both 1
 | 0 | 1 | 1 | 0 |
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
+
+{#Table1bitadder}
 
 في الخطوة التالية، لكل خرج، أي المجموع SUM والحمل الخارج CARRY OUT، أنشئ تعبيرات منطقية عن وقت تكون فيه قيمة الخرج 1. وتُعبَّر هذه التعبيرات كفصول من اقترانات لكل صف من قيم الإدخال:
 
