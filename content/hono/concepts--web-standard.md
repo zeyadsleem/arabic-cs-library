@@ -39,7 +39,7 @@ export default {
 يعمل الكود نفسه على جميع المنصات.
 
 أطلقت Cloudflare Workers وDeno وShopify وغيرها [WinterCG](https://wintercg.org) لمناقشة إمكانية استخدام معايير الويب لتمكين "التوافقية عبر الويب (web-interoperability)".
-سيتبع Hono خطواتهم ويسير نحو **معيار معايير الويب (Web Standards)**.
+سيتبع Hono خطواتهم ويسير نحو **Web Standards (معيار معايير الويب)**.
 
 [wasi]: https://github.com/WebAssembly/wasi
 [wasi-http]: https://github.com/WebAssembly/wasi-http

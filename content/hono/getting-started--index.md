@@ -59,9 +59,9 @@ deno init --npm hono@latest
 
 - **فائق السرعة** 🚀 - الموجّه `RegExpRouter` سريع حقًا. لا يستخدم حلقات خطية. سريع.
 - **خفيف** 🪶 - الـ `hono/tiny` القالب الجاهز (preset) أقل من 14kB. لا يمتلك Hono أي تبعيات (dependencies) ولا يستخدم سوى معايير الويب.
-- **متعدد أوقات التشغيل (Multi-runtime)** 🌍 - يعمل على Cloudflare Workers و Fastly Compute و Deno و Bun و AWS Lambda أو Node.js. نفس الكود يعمل على جميع المنصات.
-- **بطاريات مشمولة (Batteries Included)** 🔋 - يمتلك Hono وسائط مدمجة ووسائط مخصصة ووسائط خارجية وأدوات مساعدة. كل شيء مشمول.
-- **تجربة مطور ممتعة (DX)** 😃 - واجهات API نظيفة للغاية. دعم TypeScript من الدرجة الأولى. الآن، لدينا "الأنواع".
+- **Multi-runtime (متعدد أوقات التشغيل)** 🌍 - يعمل على Cloudflare Workers و Fastly Compute و Deno و Bun و AWS Lambda أو Node.js. نفس الكود يعمل على جميع المنصات.
+- **Batteries Included (بطاريات مشمولة)** 🔋 - يمتلك Hono وسائط مدمجة ووسائط مخصصة ووسائط خارجية وأدوات مساعدة. كل شيء مشمول.
+- **DX (تجربة مطور ممتعة)** 😃 - واجهات API نظيفة للغاية. دعم TypeScript من الدرجة الأولى. الآن، لدينا "الأنواع".
 
 ## Use-cases (حالات الاستخدام)
 
@@ -144,7 +144,7 @@ Total Upload: 11.47 KiB / gzip: 4.34 KiB
 
 ## Web Standards (معايير الويب)
 
-بفضل استخدام **معايير الويب (Web Standards)**، يعمل Hono على الكثير من المنصات.
+بفضل استخدام **Web Standards (معايير الويب)**، يعمل Hono على الكثير من المنصات.
 
 - Cloudflare Workers
 - Fastly Compute
