@@ -44,7 +44,7 @@ Merge Join
 
 يجمع ربط الدمج (بالترتيب) قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
 Sort / Sort Key ترتّب المجموعة على الأعمدة المذكورة في `Sort Key`. وتحتاج عملية `Sort` إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 

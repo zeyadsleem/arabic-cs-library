@@ -383,7 +383,7 @@
     },
     {
       "en": "explicit sort operation",
-      "ar": "عملية ترتيب صريحة",
+      "ar": "عملية فرز صريحة",
       "firstPage": "sql-sorting-grouping-indexed-order-by",
       "firstSection": "6.1"
     },
@@ -1115,7 +1115,7 @@
     },
     {
       "en": "sort/group algorithm",
-      "ar": "خوارزمية الترتيب/التجميع",
+      "ar": "خوارزمية الفرز/التجميع",
       "firstPage": "sql-sorting-grouping-indexed-group-by",
       "firstSection": "6.3"
     },

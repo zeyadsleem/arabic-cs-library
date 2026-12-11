@@ -18,7 +18,7 @@ INDEX RANGE SCAN
 
 INDEX FULL SCAN
 
-تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب جملة `order by` مقابلة. وقد يستخدم المُحسِّن بدلاً من ذلك `INDEX FAST FULL SCAN` وينفّذ عملية ترتيب إضافية. انظر [الفصل 6، «*الترتيب والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index).
+تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب جملة `order by` مقابلة. وقد يستخدم المُحسِّن بدلاً من ذلك `INDEX FAST FULL SCAN` وينفّذ عملية فرز إضافية. انظر [الفصل 6، «*الفرز والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index).
 
 INDEX FAST FULL SCAN
 
@@ -50,7 +50,7 @@ MERGE JOIN
 
 يجمع ربط الدمج قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
 SORT ORDER BY ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 

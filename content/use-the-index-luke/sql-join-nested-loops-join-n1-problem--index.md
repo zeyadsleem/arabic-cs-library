@@ -298,7 +298,7 @@ SELECT me.employee_id, me.subsidiary_id, me.last_name
  ORDER BY sales.employee_id, sales.subsidiary_id
 ```
 
-لاحظ جملة `order by` — فالتطبيق لم يطلبها. ويجب على قاعدة البيانات ترتيب مجموعة النتائج وفقها، وقد يستغرق ذلك وقتاً.
+لاحظ جملة `order by` — فالتطبيق لم يطلبها. ويجب على قاعدة البيانات فرز مجموعة النتائج وفقها، وقد يستغرق ذلك وقتاً.
 
 PHP
 

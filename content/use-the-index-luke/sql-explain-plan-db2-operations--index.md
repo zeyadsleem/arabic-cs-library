@@ -28,7 +28,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 [RIDSCN](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021335.htm)
 
-تُستخدم هذه العملية في [دمج الفهارس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)، وربما أكثر من ذلك في الجلب المسبق لصفحات البيانات بعد ترتيبها.
+تُستخدم هذه العملية في [دمج الفهارس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)، وربما أكثر من ذلك في الجلب المسبق لصفحات البيانات بعد فرزها.
 
 ## Joins (عمليات الربط)
 
@@ -50,7 +50,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 ربط متعدد الجداول (أكثر من جدولين) مخصص لمستودعات البيانات التي تستخدم مخطط النجمة.
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
 [SORT](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021338.htm)
 
@@ -64,7 +64,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 [GRPBY](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021326.htm) {#apa-db2-ops-grpby}
 
-تجمّع مجموعة وفق جملة `group by`. وقد تُنفَّذ هذه العملية بخوارزمية ترتيب/تجميع أو بنهج قائم على التجزئة (منذ الإصدار 10.1). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
+تجمّع مجموعة وفق جملة `group by`. وقد تُنفَّذ هذه العملية بخوارزمية فرز/تجميع أو بنهج قائم على التجزئة (منذ الإصدار 10.1). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
 ويشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى نمط التجميع بين قوسين (مثل `GRPBY (HASH COMPLETE)`).
 

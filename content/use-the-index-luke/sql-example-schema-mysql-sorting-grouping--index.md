@@ -1,10 +1,10 @@
 ---
-title: "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الترتيب والتجميع»)"
+title: "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.
 
 ## Indexed Order By (`order by` المفهرس)
 
@@ -42,7 +42,7 @@ EXPLAIN
   ORDER BY product_id;
 ```
 
-ويستلزم استخدام «أكبر من أو يساوي» ترتيباً صريحاً:
+ويستلزم استخدام «أكبر من أو يساوي» فرزاً صريحاً:
 
 ```
 EXPLAIN
@@ -75,7 +75,7 @@ EXPLAIN
   ORDER BY sale_date DESC, product_id DESC;
 ```
 
-ويتطلب خلط `ASC` و`DESC` ترتيباً صريحاً:
+ويتطلب خلط `ASC` و`DESC` فرزاً صريحاً:
 
 ```
 EXPLAIN
@@ -101,7 +101,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id DESC;
 ```
 
-ولإثبات ذلك، لا يزال يتجنّب الترتيب عندما يكون العمودان مرتَّبين تصاعدياً.
+ولإثبات ذلك، لا يزال يتجنّب الفرز عندما يكون العمودان مرتَّبين تصاعدياً.
 
 ```
 EXPLAIN
@@ -113,7 +113,7 @@ EXPLAIN
 
 ## Indexing Group By (فهرسة `group by`)
 
-لا تُظهر `group by` المفهرسة أي عملية ترتيب في خطة التنفيذ:
+لا تُظهر `group by` المفهرسة أي عملية فرز في خطة التنفيذ:
 
 ```
 EXPLAIN
@@ -123,7 +123,7 @@ EXPLAIN
   GROUP BY product_id;
 ```
 
-وتُنفَّذ `group by` العادية بخوارزمية الترتيب/التجميع، لأن MySQL لا تطبّق التجميع بالتجزئة (Hash-Group) حتى الإصدار 5.6.
+وتُنفَّذ `group by` العادية بخوارزمية الفرز/التجميع، لأن MySQL لا تطبّق التجميع بالتجزئة (Hash-Group) حتى الإصدار 5.6.
 
 ```
 EXPLAIN

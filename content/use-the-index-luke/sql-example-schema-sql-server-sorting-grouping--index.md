@@ -1,10 +1,10 @@
 ---
-title: "SQL Server Scripts for “Sorting and Grouping” (سكربتات SQL Server لـ«الترتيب والتجميع»)"
+title: "SQL Server Scripts for “Sorting and Grouping” (سكربتات SQL Server لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.
 
 ## Indexed Order By (`order by` المفهرس)
 
@@ -26,7 +26,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY  sale_date, product_id;
 ```
 
-لا ينفّذ التنفيذ عملية ترتيب:
+لا ينفّذ التنفيذ عملية فرز:
 
 ```
 Nested Loops(Inner Join, OUTER REFERENCES:[Bmk1000])
@@ -82,7 +82,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY sale_date DESC, product_id DESC;
 ```
 
-ويسبّب خلط `ASC` و`DESC` ترتيباً صريحاً:
+ويسبّب خلط `ASC` و`DESC` فرزاً صريحاً:
 
 ```sql
 SELECT sale_date, product_id, quantity
@@ -127,7 +127,7 @@ SELECT product_id, SUM(eur_value)
  GROUP BY product_id;
 ```
 
-ترتيب/تجميع صريح عند استرجاع الإحصاءات ليومين (التوازي معطَّل لقراءة الخطة بوضوح):
+فرز/تجميع صريح عند استرجاع الإحصاءات ليومين (التوازي معطَّل لقراءة الخطة بوضوح):
 
 ```sql
 SELECT product_id, SUM(eur_value)

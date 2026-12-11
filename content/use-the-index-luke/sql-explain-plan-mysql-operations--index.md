@@ -36,9 +36,9 @@ PRIMARY (في عمود «key» أو «possible_keys»)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-mysql-op&utm_medium=web&utm_content=ap-plan-mysql-op-idx-tbl)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
-using filesort (في عمود «Extra»)تشير عبارة «using filesort» في عمود Extra إلى عملية ترتيب صريحة — بصرف النظر عن مكان الترتيب (الذاكرة الرئيسية أو القرص). وتحتاج «Using filesort» إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+using filesort (في عمود «Extra»)تشير عبارة «using filesort» في عمود Extra إلى عملية فرز صريحة — بصرف النظر عن مكان الترتيب (الذاكرة الرئيسية أو القرص). وتحتاج «Using filesort» إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 ## Top-N Queries (استعلامات Top-N)
 

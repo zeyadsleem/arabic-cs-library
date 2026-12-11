@@ -54,7 +54,7 @@ SELECT date_of_birth
 
 هل تساءلت يوماً إن كان هناك أي فرق بين اختيار عمود واحد أو جميع الأعمدة؟ إليك الإجابة—مع حيلة تحقق أداءً أفضل.
 
-[الفصل السادس - الترتيب والتجميع](/book/use-the-index-luke/sql-sorting-grouping/index)
+[الفصل السادس - الفرز والتجميع](/book/use-the-index-luke/sql-sorting-grouping/index)
 
 حتى `order by` و`group by` يمكن أن يستخدما الفهارس.
 

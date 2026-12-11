@@ -1,10 +1,10 @@
 ---
-title: "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الترتيب والتجميع»)"
+title: "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/sorting-grouping
 ---
 
-يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.
+يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.
 
 ## Indexed Order By (`order by` المفهرس)
 
@@ -19,7 +19,7 @@ EXPLAIN
   ORDER BY sale_date, product_id;
 ```
 
-لا ينفّذ التنفيذ عملية ترتيب:
+لا ينفّذ التنفيذ عملية فرز:
 
 ```
                          QUERY PLAN
@@ -71,7 +71,7 @@ EXPLAIN
   ORDER BY sale_date DESC, product_id DESC;
 ```
 
-ويسبّب خلط `ASC` و`DESC` ترتيباً صريحاً:
+ويسبّب خلط `ASC` و`DESC` فرزاً صريحاً:
 
 ```
 EXPLAIN
@@ -96,7 +96,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id DESC;
 ```
 
-يرتّب PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يرتّب `DESC NULLS LAST` ترتيباً صريحاً:
+يُفرز PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يُفرز `DESC NULLS LAST` فرزاً صريحاً:
 
 ```
 EXPLAIN
