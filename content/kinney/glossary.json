@@ -2830,7 +2830,7 @@
     },
     {
       "en": "harness",
-      "ar": "منصة الاختبار",
+      "ar": "المنصة",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -6535,11 +6535,6 @@
       "en": "time slicing",
       "ar": "تقسيم الوقت",
       "firstPage": "react-typescript--concurrent-features-typing-patterns"
-    },
-    {
-      "en": "time-slicing",
-      "ar": "تقسيم الوقت",
-      "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
       "en": "timeline",

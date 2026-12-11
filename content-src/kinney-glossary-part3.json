@@ -2874,11 +2874,6 @@
       "firstPage": "react-typescript--concurrent-features-typing-patterns"
     },
     {
-      "en": "time-slicing",
-      "ar": "تقسيم الوقت",
-      "firstPage": "react-performance--virtual-dom-fiber-architecture"
-    },
-    {
       "en": "token IDs",
       "ar": "معرّفات رموز",
       "firstPage": "python-ai--attention-mechanism"
