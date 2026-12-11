@@ -12625,6 +12625,169 @@
       }
     ]
   },
+  "hello-algo": {
+    "course": "hello-algo",
+    "source": "Hello Algo (hello-algo.com) by krahets",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "algorithm",
+        "ar": "خوارزمية",
+        "firstPage": "chapter_preface--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "algorithm beginner",
+        "ar": "مبتدئ في الخوارزميات",
+        "firstPage": "chapter_preface--summary",
+        "firstSection": "0.3"
+      },
+      {
+        "en": "array",
+        "ar": "مصفوفة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "backtracking",
+        "ar": "تتبّع رجعي",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "basic data type",
+        "ar": "نوع بيانات أساسي",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "chapter_preface--index",
+        "firstSection": "0"
+      },
+      {
+        "en": "complexity analysis",
+        "ar": "تحليل التعقيد",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "data structure",
+        "ar": "بنية بيانات",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "divide and conquer",
+        "ar": "تقسيم وتغلب",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "dynamic programming",
+        "ar": "برمجة ديناميكية",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "graph",
+        "ar": "رسم بياني",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "greedy algorithm",
+        "ar": "خوارزمية جشعة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "hash table",
+        "ar": "جدول تجزئة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "key concept",
+        "ar": "مفهوم أساسي",
+        "firstPage": "chapter_preface--summary",
+        "firstSection": "0.3"
+      },
+      {
+        "en": "linked list",
+        "ar": "قائمة مترابطة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "practice",
+        "ar": "تطبيق عملي",
+        "firstPage": "chapter_preface--summary",
+        "firstSection": "0.3"
+      },
+      {
+        "en": "queue",
+        "ar": "طابور",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "searching",
+        "ar": "بحث",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "sorting",
+        "ar": "ترتيب",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "source code",
+        "ar": "شيفرة مصدرية",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "space complexity",
+        "ar": "تعقيد مكاني",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "stack",
+        "ar": "مكدس",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "technical term",
+        "ar": "مصطلح تقني",
+        "firstPage": "chapter_preface--suggestions",
+        "firstSection": "0.2"
+      },
+      {
+        "en": "time complexity",
+        "ar": "تعقيد زمني",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      },
+      {
+        "en": "tree",
+        "ar": "شجرة",
+        "firstPage": "chapter_preface--about_the_book",
+        "firstSection": "0.1"
+      }
+    ]
+  },
   "mit-6100l": {
     "course": "mit-6100l",
     "source": "6.100L Introduction to CS and Programming using Python",
