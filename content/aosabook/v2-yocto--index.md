@@ -63,7 +63,7 @@ BBLAYERS = " \
 
 ملف طبقات BitBake، `bblayers`، يعرّف المتغير `BBLAYERS` الذي يستخدمه BitBake للبحث عن طبقات BitBake. ولفهم هذا الأمر فهمًا كاملًا، ينبغي أيضًا أن ننظر في كيفية بناء طبقاتنا فعليًا. وباستخدام `meta-baryon` ([git://git.yoctoproject.org/meta-baryon](https://aosabook.org/en/v2/git://git.yoctoproject.org/meta-baryon)) طبقةً مثالًا، نريد فحص ملف إعداد الطبقة. وهذا الملف، `conf/layer.conf`، هو ما يحلّله BitBake بعد تحليله الأولي لـ `bblayers.conf`. ومن هنا يضيف وصفات وأصنافًا وإعدادات إضافية إلى البناء.
 
-![](/images/aosabook/v2-yocto-aosa2.webp){#fig.yocto.layering} الشكل 23.2: مثال على تنقيح BitBake بالـ **layering (الطبقات)**
+![](/images/aosabook/v2-yocto-aosa2.webp){#fig.yocto.layering} الشكل 23.2: مثال على تحسين BitBake بالـ **layering (الطبقات)**
 
 إليك `layer.conf` الخاص بـ `meta-baryon`:
 

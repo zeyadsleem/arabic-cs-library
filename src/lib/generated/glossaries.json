@@ -2173,7 +2173,7 @@
       },
       {
         "en": "debugging",
-        "ar": "تنقيح",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "v1-asterisk--index",
         "firstSection": "1.3"
       },
@@ -2182,6 +2182,12 @@
         "ar": "كعب التنقيح",
         "firstPage": "v2-gdb--index",
         "firstSection": "The Remote Protocol"
+      },
+      {
+        "en": "decimation",
+        "ar": "تقليل",
+        "firstPage": "v1-vtk--index",
+        "firstSection": "19.3"
       },
       {
         "en": "declarative",
@@ -5710,6 +5716,12 @@
         "ar": "وكيل عكسي",
         "firstPage": "v2-distsys--index",
         "firstSection": "Proxies"
+      },
+      {
+        "en": "revision",
+        "ar": "مراجعة",
+        "firstPage": "v2-mediawiki--index",
+        "firstSection": "7"
       },
       {
         "en": "Revision Control System",
