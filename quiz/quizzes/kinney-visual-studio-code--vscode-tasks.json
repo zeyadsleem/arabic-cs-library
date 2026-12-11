@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«`tasks.json` ملف تهيئة في Visual Studio Code يعرّف **tasks (المهام المخصّصة)** يمكنك تشغيلها من المحرّر.»"
+      "explanation": "«`tasks.json` ملف تهيئة في Visual Studio Code يعرّف **tasks (مهامًا مؤتمتة)** يمكنك تشغيلها من المحرّر.»"
     },
     {
       "id": "tk-multi",

@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-dbschema/index",
-  "title": "DBSchema PostgreSQL client (عميل DBSchema لـ PostgreSQL)",
+  "title": "عميل DBSchema لـ PostgreSQL",
   "version": 1,
   "questions": [
     {

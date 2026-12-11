@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-csv/index",
-  "title": "Fetching information from a data file via SQL (جلب المعلومات من ملف بيانات عبر SQL)",
+  "title": "جلب المعلومات من ملف بيانات عبر SQL",
   "version": 1,
   "questions": [
     {

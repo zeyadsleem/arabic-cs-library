@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../quiz/arabic-quiz.css" />
+    <script src="../../quiz/arabic-quiz.js" defer></script>
+    <link href="../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/8.DPdy0lk_.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CZDbYrSP.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D0hjvhkI.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--qmk65n--><meta name="description" content="الأسئلة الشائعة عن Go كاملاً: 15 قسماً بالإجابات الرسمية عن اللغة والأنواع والتزامن والوحدات والأدوات."/><!----><title>The Go FAQ — مدرسة الإنجليزية | المكتبة العربية لعلوم الحاسوب</title>
+		<link href="../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/progress.BUsOPlN3.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/stars.twpIJjgK.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/8.BHsv6Zfl.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../">المكتبة</a><a href="../../path">خارطة التعلّم</a><a href="../../english">مدرسة الإنجليزية</a><a href="../../about">عن المكتبة</a><!--]--> <a href="../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><section class="intro"><div class="container intro__grid svelte-qmk65n"><div><p class="crumbs svelte-qmk65n"><a href="../../english" class="svelte-qmk65n">مدرسة الإنجليزية</a> <span aria-hidden="true">←</span> الأسئلة الشائعة عن Go</p> <h1 class="intro__title" dir="ltr">The Go FAQ</h1> <p class="intro__arabic-title svelte-qmk65n">الأسئلة الشائعة عن Go</p> <p class="intro__lead">الأسئلة الشائعة عن Go كاملاً: 15 قسماً بالإجابات الرسمية عن اللغة والأنواع والتزامن والوحدات والأدوات.</p> <p class="intro__books svelte-qmk65n" dir="ltr">The Go Authors</p> <a class="button" href="../../english/go-faq/go-faq--1">ابدأ من حيث توقفت</a></div> <div class="intro__scene svelte-qmk65n"><svg class="scene svelte-1pv6tmq" viewBox="0 0 200 140" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!--[5--><path d="M56 40c-14 0-14 60 0 60m88-60c14 0 14 60 0 60" stroke="var(--ink)"></path><path d="M84 52v36m32-36v36M84 70h32" stroke="var(--jade)"></path><circle cx="148" cy="34" r="16" fill="var(--paper-deep)"></circle><circle cx="148" cy="34" r="7"></circle><path d="M148 18v-6m0 66v-8m11-15h6m-66 0h-6" stroke="var(--ink)" stroke-width="1.6"></path><!--]--></svg><!----> <p class="intro__scene-caption svelte-qmk65n" dir="ltr"><span class="stars svelte-xaffm1" dir="ltr" aria-label="التقييم: 0 من 3"><!--[--><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><!--]--></span><!----> 1 lessons</p></div></div></section> <div class="container syllabus svelte-qmk65n"><ol class="syllabus__list svelte-qmk65n"><!--[--><li class="lesson svelte-qmk65n lesson--current"><span class="lesson__number svelte-qmk65n" aria-hidden="true">01</span> <div class="lesson__body svelte-qmk65n"><span class="lesson__title svelte-qmk65n">أسئلة Go الشائعة</span> <span class="lesson__meta svelte-qmk65n">5 جمل · مستوى
+            4
+            إلى 4</span></div> <div class="lesson__action svelte-qmk65n"><span class="stars svelte-xaffm1" dir="ltr" aria-label="التقييم: 0 من 3"><!--[--><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><svg class="stars__star svelte-xaffm1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.1L12 17l-5.6 3 1.3-6.1L3 9.6l6.3-.7z"></path></svg><!--]--></span><!----> <!--[0--><a class="button button--quiet" href="../../english/go-faq/go-faq--1">ابدأ</a><!--]--></div></li><!--]--></ol></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../">الكتب</a> <a href="../../path">خارطة التعلّم</a> <a href="../../english">مدرسة الإنجليزية</a> <a href="../../search">البحث</a> <a href="../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_tesno1 = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../_app/immutable/entry/app.CPKLne4h.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

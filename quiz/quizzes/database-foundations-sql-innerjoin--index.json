@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-innerjoin/index",
-  "title": "Combining tables with INNER JOIN (ربط الجداول بواسطة INNER JOIN)",
+  "title": "دمج الجداول بواسطة INNER JOIN",
   "version": 1,
   "questions": [
     {

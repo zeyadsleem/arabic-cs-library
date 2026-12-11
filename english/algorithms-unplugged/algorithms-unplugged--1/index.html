@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../../quiz/arabic-quiz.css" />
+    <script src="../../../quiz/arabic-quiz.js" defer></script>
+    <link href="../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
+		<link href="../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../_app/immutable/nodes/9.BX_PINVG.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CZDbYrSP.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DPtMl2pW.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/D0hjvhkI.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--j2zz78--><!----><title>algorithms-unplugged — Algorithms Unplugged | مدرسة الإنجليزية</title>
+		<link href="../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
+		<link href="../../../_app/immutable/assets/progress.BUsOPlN3.css" rel="stylesheet">
+		<link href="../../../_app/immutable/assets/drill.Cr16_6R4.css" rel="stylesheet">
+		<link href="../../../_app/immutable/assets/stars.twpIJjgK.css" rel="stylesheet">
+		<link href="../../../_app/immutable/assets/9.CCKK1mKL.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../">المكتبة</a><a href="../../../path">خارطة التعلّم</a><a href="../../../english">مدرسة الإنجليزية</a><a href="../../../about">عن المكتبة</a><!--]--> <a href="../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><!--[1--><div class="container lesson svelte-j2zz78"><p class="lesson__crumbs svelte-j2zz78" dir="rtl"><a href="../../../english" class="svelte-j2zz78">مدرسة الإنجليزية</a> ← <a href="../../../english/algorithms-unplugged" class="svelte-j2zz78">الخوارزميات بدون حاسوب</a> ←
+      درس 1</p> <header class="lesson__intro svelte-j2zz78"><div><h1 class="lesson__title svelte-j2zz78" dir="ltr">algorithms-unplugged</h1> <p class="lesson__facts svelte-j2zz78">5 جمل
+          · مستوى 2 إلى
+          2
+          · الخوارزميات بدون حاسوب</p> <p class="lesson__topics svelte-j2zz78"><!--[--><span class="chip svelte-j2zz78">خوارزميات</span><!--]--></p> <button type="button" class="lesson__start svelte-j2zz78">ابدأ البطاقات</button></div> <div class="lesson__cover svelte-j2zz78"><svg class="scene svelte-1pv6tmq" viewBox="0 0 200 140" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!--[0--><rect x="20" y="18" width="46" height="30" rx="4" fill="var(--jade-wash)"></rect><path d="M104 30h32v22"></path><path d="M66 33h38" stroke="var(--jade)"></path><path d="M98 29l8 4-8 4" stroke="var(--jade)"></path><path d="M100 52l24 20-24 20-24-20z" fill="var(--brass-wash)"></path><path d="M124 72h24"></path><path d="M142 68l8 4-8 4"></path><path d="M148 94v20" stroke="var(--rubric)"></path><path d="M144 108l4 8 4-8" stroke="var(--rubric)"></path><path d="M148 114c0 10-30 6-52 14" stroke="var(--rubric)" stroke-width="1.6"></path><circle cx="120" cy="94" r="10" stroke="var(--ink)"></circle><path d="M120 84v-6" stroke="var(--jade)"></path><!--]--></svg><!----></div></header></div><!--]--><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../">الكتب</a> <a href="../../../path">خارطة التعلّم</a> <a href="../../../english">مدرسة الإنجليزية</a> <a href="../../../search">البحث</a> <a href="../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_tesno1 = {
+						base: new URL("../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../_app/immutable/entry/app.CPKLne4h.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 9],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

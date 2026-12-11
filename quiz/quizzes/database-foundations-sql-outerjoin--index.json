@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-outerjoin/index",
-  "title": "Combining tables with OUTER JOIN (ربط الجداول بواسطة OUTER JOIN)",
+  "title": "دمج الجداول بواسطة OUTER JOIN",
   "version": 1,
   "questions": [
     {

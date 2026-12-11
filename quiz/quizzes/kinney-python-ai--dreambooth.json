@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«**DreamBooth** تقنية **personalization (تخصيص)** تضبط نموذج **text-to-image (التوليد من نص إلى صورة)** باستخدام قليل من **reference images (صور المرجع)** فحسب، عادةً من 3 إلى 5 صور. فمن»"
+      "explanation": "«**DreamBooth** تقنية **personalization (تخصيص)** تضبط نموذج **text-to-image (انتشار كامل من النص إلى صورة)** باستخدام قليل من **reference images (صور المرجع)** فحسب، عادةً من 3 إلى 5 صور.»"
     },
     {
       "id": "db-count",

@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«يمكنك بناء تطبيق كامل المكدس (full-stack) على [Cloudflare Workers](https://workers.cloudflare.com) مع [Vite](https://vite.dev) باستخدام [`@cloudflare/vite-plugin`](https://developers.cloudflare.com/workers/vite-plugin/)»، ويُجمع في vite.config.ts مع إضافة SSR."
+      "explanation": "«يمكنك بناء تطبيق متكامل (full-stack) على Cloudflare Workers مع Vite باستخدام @cloudflare/vite-plugin»، ويُجمع في vite.config.ts مع إضافة SSR."
     },
     {
       "id": "cf-typegen",
