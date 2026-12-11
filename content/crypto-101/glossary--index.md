@@ -23,7 +23,7 @@ source: https://www.crypto101.io/
       استغلال المتصفّح ضد SSL/TLS (Browser Exploit Against SSL/TLS)
 
    CBC
-      سَلْسَلة كتل الشيفرة (cipher block chaining)
+      تسلسل كتل الشيفرة (cipher block chaining)
 
    CDN
       شبكة توزيع المحتوى (content distribution network)
@@ -57,7 +57,7 @@ source: https://www.crypto101.io/
       أمن النقل الصارم لـ HTTP (HTTP Strict Transport Security)
 
    IV
-      `initialization vector`
+      متجه التهيئة (initialization vector)
 
    KDF
       دالة اشتقاق المفاتيح (key derivation function)
@@ -113,18 +113,17 @@ source: https://www.crypto101.io/
       تيارات ذات مقاس غير محدّد
 
    mode of operation
-   modes of operation
-      طريقة التشغيل (mode of operation): بناء عامّ يُعمّي ويفكّ تشفير
+      وضع التشغيل (mode of operation): بناء عامّ يُعمّي ويفكّ تشفير
       التيارات، مبنيٌّ على شيفرة كتل
 
    ECB mode
-      وضع ECB: وضع كتاب الشيفرات الإلكتروني (Electronic Codebook)؛ طريقة
+      وضع ECB: وضع كتاب الشيفرات الإلكتروني (Electronic Codebook)؛ وضع
       تشغيل تُقسَّم فيها النصّ الصريح إلى كتل تُعمَّى كلٌّ منها على حدة
       بالمفتاح نفسه. وهو الوضع الافتراضي في كثير من مكتبات التشفير، رغم
       وجود مشاكل أمنية كثيرة
 
    CBC mode
-      وضع CBC: تسلسل كتل الشيفرة (Cipher Block Chaining)؛ طريقة تشغيل
+      وضع CBC: تسلسل كتل الشيفرة (Cipher Block Chaining)؛ وضع تشغيل
       شائعة يُطبَّق فيها الأو الحصري على الكتلة المشفّرة السابقة مع
       الكتلة الصريحة أثناء التعمية. ويأخذ متجه تهيئة
       (initialization vector)، الذي يتولّى دور «الكتلة التي تسبق الكتلة
