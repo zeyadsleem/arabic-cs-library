@@ -35,6 +35,12 @@
 //   4. The source's own compounding. A term inside a longer English phrase in the
 //      source (`cache` in `cache line`) counts, and the page may legitimately
 //      render the whole phrase as one Arabic term.
+//   5. The broken plural. A row's headword is a singular (`رزمة`) and the page
+//      writes the broken plural (`الرُّزَم`), which is not the same string. The
+//      check therefore also accepts the headword with its final ة/ه dropped, which
+//      clears `bundles` on eclipse and `clones` on snowflock, and it can in
+//      principle accept a stem that appears inside a different word; that is the
+//      price of the fold and the reason this is a reading list.
 //
 // So read the flags as a reading list ordered by how often the source used the
 // term. The useful signal is the top of the list: a term with tens of source
@@ -136,7 +142,9 @@ function main() {
         const nEn = countEnglish(enText, t.en.toLowerCase());
         if (nEn < min) continue;
         const ar = stripArticle(normArabic(t.ar));
-        if (!arText.includes(ar)) flagsOut.push({ page: base, en: t.en, ar: t.ar, sourceMentions: nEn });
+        const stem = ar.replace(/ه$/, '');
+        const found = arText.includes(ar) || (stem.length >= 3 && arText.includes(stem));
+        if (!found) flagsOut.push({ page: base, en: t.en, ar: t.ar, sourceMentions: nEn });
       }
     }
     flagsOut.sort((a, b) => b.sourceMentions - a.sourceMentions);
