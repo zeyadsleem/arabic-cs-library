@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/moretypes/p2",
+  "title": "Structs (البنى)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/go-tour/moretypes/p2//literal-meaning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني Vertex{1, 2} في المثال؟",
+      "options": [
+        "نوع جديد اسمه Vertex بسعة عنصرين فقط",
+        "قيمة بنية Vertex بحقليها بالترتيب",
+        "دالة تُنشئ بنية من وسيطين",
+        "مصفوفة من عنصرين من نوع int"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الأقواس بعد اسم النوع تُنشئ قيمة منه، والقيمتان تُسندان إلى الحقلين بحسب ترتيبهما في التعريف."
+    },
+    {
+      "id": "/book/go-tour/moretypes/p2//declaration-shape",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُعرَّف بنية بحقلين كما في المثال؟",
+      "options": [
+        "بـ var ثم اسم البنية ثم الحقول وأنواعها",
+        "بـ type ثم اسم البنية ثم struct ثم الحقول",
+        "بـ func ثم اسم البنية ثم الحقول معاً",
+        "بـ struct ثم اسم البنية ثم type ثم الحقول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التعريف يبدأ بالكلمة type، ويأتي اسم النوع، ثم الكلمة struct، ثم الحقول بين قوسين معيّنين."
+    },
+    {
+      "id": "/book/go-tour/moretypes/p2//type-versus-value",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفرق بين type Vertex struct { X int; Y int } وVertex{1, 2}؟",
+      "options": [
+        "كلاهما تعريف لنوعين مختلفين من البنى",
+        "الأول إنشاء قيمة والثاني تعريف للنوع",
+        "كلاهما استدعاء لدالة تبني بنية",
+        "الأول تعريف للنوع والثاني إنشاء قيمة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التعريف يسمّي النوع ويحدّد حقوله مرة واحدة، ثم تُنشأ منه قيم بقيم محدّدة كما في main."
+    },
+    {
+      "id": "/book/go-tour/moretypes/p2//adding-field",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لو أردنا حقل Z في البنية، أين يُضاف؟",
+      "options": [
+        "داخل تعريف البنية بين قوسيها",
+        "في تعليمة الطباعة بجانب الحقلين",
+        "في دالة main قبل إنشاء القيمة",
+        "في اسم النوع نفسه بعد كلمة struct"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "حقول البنية تُعلن في تعريفها، وكل قيمة تُنشأ بعد ذلك تحمل الحقول الثلاثة جميعاً."
+    }
+  ]
+}
