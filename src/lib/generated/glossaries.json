@@ -32778,7 +32778,7 @@
       },
       {
         "en": "data structures",
-        "ar": "بناه البيانية",
+        "ar": "بنى البيانات",
         "firstPage": "intro--index",
         "firstSection": "2.2"
       },
@@ -32796,7 +32796,7 @@
       },
       {
         "en": "debugging",
-        "ar": "تنقيح",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "lab-tutorial--index",
         "firstSection": "F.7"
       },
@@ -32940,7 +32940,7 @@
       },
       {
         "en": "extent",
-        "ar": "مقطع",
+        "ar": "امتداد",
         "firstPage": "file-implementation--index",
         "firstSection": "40.3"
       },
@@ -33150,7 +33150,7 @@
       },
       {
         "en": "I/O",
-        "ar": "إدخال وإخراج",
+        "ar": "الإدخال/الإخراج",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
@@ -33769,7 +33769,7 @@
       },
       {
         "en": "physical address",
-        "ar": "عنوان فيزيائي",
+        "ar": "عنوان مادي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
@@ -33919,7 +33919,7 @@
       },
       {
         "en": "process states",
-        "ar": "حالات",
+        "ar": "حالات العملية",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.4"
       },
@@ -34225,13 +34225,13 @@
       },
       {
         "en": "semaphore",
-        "ar": "إشارة",
+        "ar": "سيمافور",
         "firstPage": "threads-sema--index",
         "firstSection": "31"
       },
       {
         "en": "semaphores",
-        "ar": "إشارات",
+        "ar": "سيمافورات",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -34411,7 +34411,7 @@
       },
       {
         "en": "synchronization",
-        "ar": "تزامن",
+        "ar": "مزامنة",
         "firstPage": "cpu-sched-multi--index",
         "firstSection": "10.2"
       },
@@ -34561,7 +34561,7 @@
       },
       {
         "en": "TLB",
-        "ar": "TLB",
+        "ar": "مخزن الترجمة الجانبي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
