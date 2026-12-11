@@ -1,0 +1,39 @@
+{
+  "id": "introtcs/lec_20_alg_society/index",
+  "title": "Algorithms and society (الخوارزميات والمجتمع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/introtcs/lec_20_alg_society/index//society-axes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي محاور تذكرها الخطة لتفاعل الخوارزميات مع المجتمع؟",
+      "options": [
+        "الأمان والتكلفة والزمن",
+        "الأداء والتوازي والتخزين المؤقت",
+        "الدقة والسرعة والسعة",
+        "الحوافز والخصوصية والعدالة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الخطة تسمّي ثلاثة محاور صريحة: الحوافز (incentives) والخصوصية (privacy) والعدالة (fairness)."
+    },
+    {
+      "id": "/book/introtcs/lec_20_alg_society/index//crypto-condition",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الشرط الذي تعلّقه الخطة على الحديث عن العملات المشفّرة؟",
+      "options": [
+        "أن يأتي بعد نظرية التعقيد",
+        "أن يسبق الحديث عن العدالة",
+        "أن يُؤجَّل إلى المحاضرة الأخيرة",
+        "ألا يكون قد جرى في فصل التشفير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الخطة تُبقي الموضوع مشروطاً: «ربما نتحدث عن العملات المشفّرة (cryptocurrencies) (إذا لم نتحدث عنها في فصل التشفير)»."
+    }
+  ]
+}
