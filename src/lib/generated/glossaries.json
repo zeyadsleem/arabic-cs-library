@@ -9268,13 +9268,13 @@
       },
       {
         "en": "operand",
-        "ar": "مُعامَل",
+        "ar": "المعامَل عليه",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
       {
         "en": "operands",
-        "ar": "مُعامَلات",
+        "ar": "المعامَل عليها",
         "firstPage": "chunks-of-bytecode--index",
         "firstSection": "Chunks of Bytecode"
       },
