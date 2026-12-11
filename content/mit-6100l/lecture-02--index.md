@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 2: النصوص (Strings)، والإدخال/الإخراج، والتفرّع (Branching)"
+title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع)"
 lang: ar
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
+title: "Lecture 6: Bisection search (المحاضرة 6: البحث بالتنصيف)"
 lang: ar
 ---
 

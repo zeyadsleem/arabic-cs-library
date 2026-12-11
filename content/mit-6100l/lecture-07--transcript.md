@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-07
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال"
+title: "Full transcript of lecture 7: Decomposition, abstraction, functions (التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال)"
 ---
 
 # Full transcript of lecture 7: Decomposition, Abstraction, Functions (التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال)

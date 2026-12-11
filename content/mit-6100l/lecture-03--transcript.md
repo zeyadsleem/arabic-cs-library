@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-03
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 3: التكرار"
+title: "Full transcript of lecture 3: Iteration (التفريغ الكامل للمحاضرة 3: التكرار)"
 ---
 
 # Full transcript of lecture 3: Iteration (التفريغ الكامل للمحاضرة 3: التكرار)

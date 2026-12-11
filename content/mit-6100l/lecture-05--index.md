@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 5: الأعداد العشرية العائمة (Floats) وطرق التقريب (Approximation)"
+title: "Lecture 5: Floats and approximation methods (المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب)"
 lang: ar
 ---
 

@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-01/transcript",
-  "title": "التفريغ الكامل للمحاضرة 1: مقدمة",
+  "title": "Full transcript of lecture 1: Introduction (التفريغ الكامل للمحاضرة 1: مقدمة)",
   "version": 1,
   "questions": [
     {
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«الأشياء الثلاثة الكبرى التي ستخرج بها من هذا الصف هي: معرفة المفاهيم (knowledge of concepts)» ومعها مهارة البرمجة وحل المسائل."
+      "explanation": "«الأشياء الثلاثة الكبرى التي ستخرج بها من هذا الصف هي: knowledge of concepts (معرفة المفاهيم)» ومعها مهارة البرمجة وحل المسائل."
     },
     {
       "id": "algorithm-needs",

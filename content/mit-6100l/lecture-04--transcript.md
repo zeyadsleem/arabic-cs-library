@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-04
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 4: الحلقات على السلاسل النصية والتخمين والتحقق والنظام الثنائي"
+title: "Full transcript of lecture 4: Loops over strings, guess-and-check, binary (التفريغ الكامل للمحاضرة 4: الحلقات على السلاسل النصية والتخمين والتحقق والنظام الثنائي)"
 ---
 
 # Full transcript of lecture 4: Loops over Strings, Guess-and-Check, Binary (التفريغ الكامل للمحاضرة 4: الحلقات على السلاسل النصية والتخمين والتحقق والنظام الثنائي)
