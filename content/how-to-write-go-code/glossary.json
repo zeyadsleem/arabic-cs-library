@@ -1,0 +1,85 @@
+{
+  "course": "how-to-write-go-code",
+  "source": "How to Write Go Code",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "command",
+      "ar": "أمر",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "constant",
+      "ar": "ثابت",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "testing--index",
+      "firstSection": ""
+    },
+    {
+      "en": "import path",
+      "ar": "مسار استيراد",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "module",
+      "ar": "وحدة",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "package",
+      "ar": "حزمة",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "packages",
+      "ar": "حزمة",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "repository",
+      "ar": "مستودع",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "source file",
+      "ar": "ملف مصدر",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "test",
+      "ar": "اختبار",
+      "firstPage": "testing--index",
+      "firstSection": ""
+    },
+    {
+      "en": "tool",
+      "ar": "أداة",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "type",
+      "ar": "نوع",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "variable",
+      "ar": "متغيّر",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    }
+  ]
+}

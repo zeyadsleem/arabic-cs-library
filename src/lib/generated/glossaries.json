@@ -1,4 +1,1055 @@
 {
+  "500-lines": {
+    "course": "500-lines",
+    "source": "500 Lines or Less (aosabook.org/en/500L)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "AABB",
+        "ar": "صندوق حدود محاذٍ للمحاور",
+        "firstPage": "modeller--index",
+        "firstSection": "Nodes"
+      },
+      {
+        "en": "abstract data structure",
+        "ar": "بنية بيانات مجرّدة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "abstraction",
+        "ar": "تجريد",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "accumulator",
+        "ar": "مُراكِم",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "algorithms",
+        "ar": "خوارزميات",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "aliasing",
+        "ar": "أسماء مستعارة",
+        "firstPage": "cluster--index",
+        "firstSection": "reliably deliver local messages with no delay"
+      },
+      {
+        "en": "append-only",
+        "ar": "إلحاق فقط",
+        "firstPage": "data-store--index",
+        "firstSection": "Organisational Units"
+      },
+      {
+        "en": "Arglists",
+        "ar": "قوائم الوسائط",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "A DSL for Handlers"
+      },
+      {
+        "en": "assertions",
+        "ar": "تحققات",
+        "firstPage": "cluster--index",
+        "firstSection": "reliably deliver local messages with no delay"
+      },
+      {
+        "en": "asynchronous",
+        "ar": "غير متزامن",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take"
+      },
+      {
+        "en": "asynchronous I/O",
+        "ar": "إخراج غير متزامن",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "atomic",
+        "ar": "ذرّي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Persistence"
+      },
+      {
+        "en": "BDFL",
+        "ar": "حاكم مستبدل خيّر مدى الحياة",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "BFS",
+        "ar": "بحث عريض",
+        "firstPage": "dagoba--index",
+        "firstSection": "Future Directions"
+      },
+      {
+        "en": "binary search",
+        "ar": "بحث ثنائي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Query Transformers"
+      },
+      {
+        "en": "blob",
+        "ar": "كتلة ثنائية",
+        "firstPage": "data-store--index",
+        "firstSection": "Organisational Units"
+      },
+      {
+        "en": "blocks",
+        "ar": "كتل",
+        "firstPage": "blockcode--index",
+        "firstSection": "Goals and Structure"
+      },
+      {
+        "en": "boilerplate",
+        "ar": "شيفرة قالبية",
+        "firstPage": "dagoba--index",
+        "firstSection": ""
+      },
+      {
+        "en": "buffer",
+        "ar": "مخزن مؤقت",
+        "firstPage": "ci--index",
+        "firstSection": ""
+      },
+      {
+        "en": "byte code",
+        "ar": "شيفرة بايت",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "cache",
+        "ar": "ذاكرة مؤقتة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Unique"
+      },
+      {
+        "en": "callbacks",
+        "ar": "دوال استدعاء",
+        "firstPage": "blockcode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "carriage returns",
+        "ar": "محارف الرجوع",
+        "firstPage": "contingent--index",
+        "firstSection": "The Problem: Building Document Systems"
+      },
+      {
+        "en": "CI",
+        "ar": "تكامل مستمر",
+        "firstPage": "ci--index",
+        "firstSection": "What is a Continuous Integration System?"
+      },
+      {
+        "en": "class",
+        "ar": "صنف",
+        "firstPage": "blockcode--index",
+        "firstSection": "`menu.js`"
+      },
+      {
+        "en": "closures",
+        "ar": "إغلاقات",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "cluster",
+        "ar": "مجموعة خوادم",
+        "firstPage": "cluster--index",
+        "firstSection": ""
+      },
+      {
+        "en": "clustered",
+        "ar": "مُجمَّعة",
+        "firstPage": "cluster--index",
+        "firstSection": "Multi-Paxos"
+      },
+      {
+        "en": "compiler",
+        "ar": "مُصرِّف",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "compiling",
+        "ar": "ترجمة",
+        "firstPage": "interpreter--index",
+        "firstSection": "A Python Interpreter"
+      },
+      {
+        "en": "constant time",
+        "ar": "زمن ثابت",
+        "firstPage": "dagoba--index",
+        "firstSection": ""
+      },
+      {
+        "en": "constructor",
+        "ar": "باني",
+        "firstPage": "sampler--index",
+        "firstSection": "The `MultinomialDistribution` Class"
+      },
+      {
+        "en": "context",
+        "ar": "سياق",
+        "firstPage": "same-origin-policy--index",
+        "firstSection": "Same-Origin Policy"
+      },
+      {
+        "en": "copy-on-write",
+        "ar": "نسخ عند الكتابة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "coroutines",
+        "ar": "كوروتينات",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "CORS",
+        "ar": "تبادل الموارد عبر المصادر",
+        "firstPage": "same-origin-policy--index",
+        "firstSection": ""
+      },
+      {
+        "en": "critical section",
+        "ar": "قسم حرج",
+        "firstPage": "crawler--index",
+        "firstSection": "Return connection to pool."
+      },
+      {
+        "en": "DAG",
+        "ar": "رسم بياني غير دوري",
+        "firstPage": "dagoba--index",
+        "firstSection": "Prologue"
+      },
+      {
+        "en": "data races",
+        "ar": "تسابق البيانات",
+        "firstPage": "crawler--index",
+        "firstSection": "Page is now downloaded."
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "functionalDB--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deadlock",
+        "ar": "تجمّد",
+        "firstPage": "cluster--index",
+        "firstSection": "Simple Paxos"
+      },
+      {
+        "en": "deep copying",
+        "ar": "نسخ عميق",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "dependency resolution",
+        "ar": "استرجاع التبعيات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Aliases"
+      },
+      {
+        "en": "destructuring",
+        "ar": "تفكيك البنى",
+        "firstPage": "functionalDB--index",
+        "firstSection": "Attributes"
+      },
+      {
+        "en": "deterministic",
+        "ar": "حتمي",
+        "firstPage": "cluster--index",
+        "firstSection": "Distributed State Machines"
+      },
+      {
+        "en": "dictionary",
+        "ar": "قاموس",
+        "firstPage": "cluster--index",
+        "firstSection": "Types and Constants"
+      },
+      {
+        "en": "Directed Acyclic Graphs",
+        "ar": "رسوم بيانية غير دورية موجّهة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "dispatch",
+        "ar": "توجيه",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "CLOS and Generic Functions"
+      },
+      {
+        "en": "duck typing",
+        "ar": "توصيف هيكلي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "event loop",
+        "ar": "حلقة أحداث",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "exponential speedups",
+        "ar": "مكاسب أُسّية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Query Transformers"
+      },
+      {
+        "en": "factory function",
+        "ar": "دالة مصنِع",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "first-class functions",
+        "ar": "دوال الطبقة الأولى",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "fluent interface",
+        "ar": "واجهة سلسة",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "flush",
+        "ar": "إفراغ",
+        "firstPage": "data-store--index",
+        "firstSection": "dbdb/physical.py"
+      },
+      {
+        "en": "framework",
+        "ar": "إطار عمل",
+        "firstPage": "blockcode--index",
+        "firstSection": "Goals and Structure"
+      },
+      {
+        "en": "functional",
+        "ar": "وظيفي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "futures",
+        "ar": "أشياء مستقبلية",
+        "firstPage": "crawler--index",
+        "firstSection": "Building Coroutines With Generators"
+      },
+      {
+        "en": "generational garbage collectors",
+        "ar": "جامعات مهملات أجيالية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "generative testing",
+        "ar": "اختبارات توليدية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Query Transformers"
+      },
+      {
+        "en": "gossip",
+        "ar": "ثرثرة",
+        "firstPage": "cluster--index",
+        "firstSection": "Catching Up"
+      },
+      {
+        "en": "graph database",
+        "ar": "قاعدة بيانات رسومية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "handler functions",
+        "ar": "دوال معالجة",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Extending the Server Into a Web Framework"
+      },
+      {
+        "en": "handshake",
+        "ar": "مصافحة",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "WebSockets"
+      },
+      {
+        "en": "hash tables",
+        "ar": "جداول تجزئة",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Expanding a Handler"
+      },
+      {
+        "en": "headers",
+        "ar": "ترويسات",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "The Basics of HTTP Servers"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "cluster--index",
+        "firstSection": "Summary"
+      },
+      {
+        "en": "heuristic",
+        "ar": "استدلال تقريبي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "hierarchical model",
+        "ar": "نموذج هرمي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Prologue"
+      },
+      {
+        "en": "higher order functions",
+        "ar": "دوال عليا",
+        "firstPage": "functionalDB--index",
+        "firstSection": "Designing a Database Like an Archaeologist"
+      },
+      {
+        "en": "hit testing",
+        "ar": "اختبار الإصابة",
+        "firstPage": "blockcode--index",
+        "firstSection": "Small Experiments Make Failure OK"
+      },
+      {
+        "en": "hook",
+        "ar": "خطّاف",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Processing Connections Without Blocking"
+      },
+      {
+        "en": "hooks",
+        "ar": "خطّافات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Wrapping Up"
+      },
+      {
+        "en": "host application",
+        "ar": "تطبيق مضيف",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "IDE",
+        "ar": "بيئة تطوير متكاملة",
+        "firstPage": "blockcode--index",
+        "firstSection": ""
+      },
+      {
+        "en": "idempotent",
+        "ar": "قابل للتكرار",
+        "firstPage": "dagoba--index",
+        "firstSection": "Aliases"
+      },
+      {
+        "en": "idle time",
+        "ar": "زمن خمول",
+        "firstPage": "flow-shop--index",
+        "firstSection": "Flow Shop Scheduling"
+      },
+      {
+        "en": "immutability",
+        "ar": "ثبات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "implicit coercion",
+        "ar": "إكراه ضمني",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take"
+      },
+      {
+        "en": "implicits",
+        "ar": "استدلال ضمني",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take"
+      },
+      {
+        "en": "interpreter",
+        "ar": "مفسّر",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "invariants",
+        "ar": "ثوابت",
+        "firstPage": "cluster--index",
+        "firstSection": "reliably deliver local messages with no delay"
+      },
+      {
+        "en": "iterators",
+        "ar": "مُكرَّرات",
+        "firstPage": "crawler--index",
+        "firstSection": "... connection logic from above, then:"
+      },
+      {
+        "en": "journaling",
+        "ar": "يوميات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Persistence"
+      },
+      {
+        "en": "kernel",
+        "ar": "نواة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Wrapping Up"
+      },
+      {
+        "en": "lazy evaluation",
+        "ar": "تقييم كسول",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Problem with Being Eager"
+      },
+      {
+        "en": "leaky abstraction",
+        "ar": "تجريد متسرّب",
+        "firstPage": "dagoba--index",
+        "firstSection": "Ramifications of Evaluation Strategy on our Mental Model"
+      },
+      {
+        "en": "lexer",
+        "ar": "مُرمِّز",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "libraries",
+        "ar": "مكتبات",
+        "firstPage": "blockcode--index",
+        "firstSection": "Goals and Structure"
+      },
+      {
+        "en": "linear time",
+        "ar": "زمن خطّي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Finding"
+      },
+      {
+        "en": "linear types",
+        "ar": "أنماط الخطّية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "load",
+        "ar": "حمل",
+        "firstPage": "ci--index",
+        "firstSection": "What is a Continuous Integration System?"
+      },
+      {
+        "en": "lock",
+        "ar": "قفل",
+        "firstPage": "cluster--index",
+        "firstSection": "Motivating Example"
+      },
+      {
+        "en": "lockfile",
+        "ar": "ملف قفل",
+        "firstPage": "data-store--index",
+        "firstSection": "How NodeRefs Save Memory"
+      },
+      {
+        "en": "macro",
+        "ar": "ماكرو",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "A DSL for Handlers"
+      },
+      {
+        "en": "master",
+        "ar": "مستودع رئيسي",
+        "firstPage": "ci--index",
+        "firstSection": "Project Limitations and Notes"
+      },
+      {
+        "en": "memoization",
+        "ar": "حفظ مؤقت",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "metadata",
+        "ar": "بيانات وصفية",
+        "firstPage": "functionalDB--index",
+        "firstSection": "Attributes"
+      },
+      {
+        "en": "method-chaining API",
+        "ar": "واجهة تسلسل الدوال",
+        "firstPage": "dagoba--index",
+        "firstSection": "Pipetypes"
+      },
+      {
+        "en": "module",
+        "ar": "وحدة",
+        "firstPage": "blockcode--index",
+        "firstSection": "`menu.js`"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "multiplexed",
+        "ar": "موزَّع تعددياً",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Traditional HTTP Server Architecture"
+      },
+      {
+        "en": "multithreading",
+        "ar": "تزامن متعدد الخيوط",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "mutation",
+        "ar": "تغيير",
+        "firstPage": "functionalDB--index",
+        "firstSection": "The Bare Necessities"
+      },
+      {
+        "en": "mutex",
+        "ar": "كائن حِصانة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Persistence"
+      },
+      {
+        "en": "named tuples",
+        "ar": "صفوف مسمّاة",
+        "firstPage": "cluster--index",
+        "firstSection": "Types and Constants"
+      },
+      {
+        "en": "namespace",
+        "ar": "فضاء",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "network model",
+        "ar": "نموذج شبكي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Prologue"
+      },
+      {
+        "en": "non-strict semantics",
+        "ar": "دلالات غير صارمة",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "object",
+        "ar": "كائن",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "objects",
+        "ar": "كائنات",
+        "firstPage": "blockcode--index",
+        "firstSection": "`blocks.js`"
+      },
+      {
+        "en": "packet loss",
+        "ar": "فقد الحزم",
+        "firstPage": "cluster--index",
+        "firstSection": "so we've lost"
+      },
+      {
+        "en": "parameters",
+        "ar": "معاملات",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "The Basics of HTTP Servers"
+      },
+      {
+        "en": "parser",
+        "ar": "محلّل",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "partially applied function",
+        "ar": "دالة مطبَّقة جزئيًّا",
+        "firstPage": "dagoba--index",
+        "firstSection": "Enter the Query"
+      },
+      {
+        "en": "path-copying persistent data structure",
+        "ar": "بنية بيانات دائمة بنسخ المسارات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "permutation",
+        "ar": "هيئة تبادل",
+        "firstPage": "flow-shop--index",
+        "firstSection": ""
+      },
+      {
+        "en": "phase separation",
+        "ar": "فصل بين المراحل",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "pointers",
+        "ar": "مؤشرات",
+        "firstPage": "data-store--index",
+        "firstSection": "Memory"
+      },
+      {
+        "en": "procedural",
+        "ar": "إجرائي",
+        "firstPage": "blockcode--index",
+        "firstSection": "Stepping Through the Code"
+      },
+      {
+        "en": "program counter",
+        "ar": "عدّاد برامج",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "proof-of-concept",
+        "ar": "إثبات للمفهوم",
+        "firstPage": "cluster--index",
+        "firstSection": "Introducing Cluster"
+      },
+      {
+        "en": "proposer",
+        "ar": "مقدِّم الاقتراع",
+        "firstPage": "cluster--index",
+        "firstSection": "Simple Paxos"
+      },
+      {
+        "en": "prototypal inheritance",
+        "ar": "وراثة نماذجية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "prototype",
+        "ar": "نموذج أولي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "push",
+        "ar": "دفع",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "queries",
+        "ar": "استعلامات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "query initializers",
+        "ar": "مُهيّئات الاستعلام",
+        "firstPage": "dagoba--index",
+        "firstSection": "Enter the Query"
+      },
+      {
+        "en": "query optimizer",
+        "ar": "مُحسِّن استعلامات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Query Transformers"
+      },
+      {
+        "en": "queue",
+        "ar": "طابور",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "RAM",
+        "ar": "ذاكرة عشوائية",
+        "firstPage": "data-store--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "RDBMS",
+        "ar": "نظام إدارة قواعد بيانات علائقية",
+        "firstPage": "functionalDB--index",
+        "firstSection": "Indexing the Data"
+      },
+      {
+        "en": "reference counter",
+        "ar": "عدّاد مراجع",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "request",
+        "ar": "طلب",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "The Basics of HTTP Servers"
+      },
+      {
+        "en": "response",
+        "ar": "استجابة",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "The Basics of HTTP Servers"
+      },
+      {
+        "en": "run loop",
+        "ar": "حلقة تشغيل",
+        "firstPage": "blockcode--index",
+        "firstSection": "Web Applications"
+      },
+      {
+        "en": "scalars",
+        "ar": "قيم مفردة",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "serializer",
+        "ar": "مُسلسِل",
+        "firstPage": "dagoba--index",
+        "firstSection": "Persistence"
+      },
+      {
+        "en": "server push",
+        "ar": "دفع من الخادم",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "The Basics of HTTP Servers"
+      },
+      {
+        "en": "Server-Sent Events",
+        "ar": "أحداث مُرسَلة من الخادم",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Server-Sent Events (SSE)"
+      },
+      {
+        "en": "set",
+        "ar": "مجموعة",
+        "firstPage": "functionalDB--index",
+        "firstSection": "Indexing the Data"
+      },
+      {
+        "en": "sockets",
+        "ar": "مقابس",
+        "firstPage": "ci--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "spaghetti",
+        "ar": "شيفرة متشابكة",
+        "firstPage": "crawler--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spatial performance",
+        "ar": "أداء مكاني",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "statically typed",
+        "ar": "مُنمَّط الأنواع إحصائيًّا",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "storage events",
+        "ar": "أحداث التخزين",
+        "firstPage": "dagoba--index",
+        "firstSection": "Persistence"
+      },
+      {
+        "en": "strings",
+        "ar": "نصوص",
+        "firstPage": "interpreter--index",
+        "firstSection": "A Tiny Interpreter"
+      },
+      {
+        "en": "subquery",
+        "ar": "استعلام فرعي",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "substructural types",
+        "ar": "أنماط بنيوية فرعية",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "symbol",
+        "ar": "رمز",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "arg-exp"
+      },
+      {
+        "en": "Symbols",
+        "ar": "رموز",
+        "firstPage": "static-analysis--index",
+        "firstSection": "Introspection in Julia"
+      },
+      {
+        "en": "synchronization",
+        "ar": "تزامن",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Traditional HTTP Server Architecture"
+      },
+      {
+        "en": "teleportation",
+        "ar": "انتقال فوري",
+        "firstPage": "dagoba--index",
+        "firstSection": "Future Directions"
+      },
+      {
+        "en": "test runner",
+        "ar": "مشغّل اختبارات",
+        "firstPage": "ci--index",
+        "firstSection": "Project Limitations and Notes"
+      },
+      {
+        "en": "thread",
+        "ar": "خيط",
+        "firstPage": "crawler--index",
+        "firstSection": "Introduction"
+      },
+      {
+        "en": "thread pool",
+        "ar": "مجموعة خيوط",
+        "firstPage": "crawler--index",
+        "firstSection": "The Traditional Approach"
+      },
+      {
+        "en": "threading",
+        "ar": "خيوط",
+        "firstPage": "ci--index",
+        "firstSection": "NOTE: usually we don't run this forever"
+      },
+      {
+        "en": "threads",
+        "ar": "خيوط",
+        "firstPage": "blockcode--index",
+        "firstSection": "Web Applications"
+      },
+      {
+        "en": "timers",
+        "ar": "مؤقتات",
+        "firstPage": "cluster--index",
+        "firstSection": "Summary"
+      },
+      {
+        "en": "tokens",
+        "ar": "رموز",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "transaction processing",
+        "ar": "معالجة معاملات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Prologue"
+      },
+      {
+        "en": "transactions",
+        "ar": "معاملات",
+        "firstPage": "dagoba--index",
+        "firstSection": "Updates"
+      },
+      {
+        "en": "tree shaking",
+        "ar": "هزّ الأشجار",
+        "firstPage": "dagoba--index",
+        "firstSection": "Aliases"
+      },
+      {
+        "en": "Turing machine",
+        "ar": "آلة تورينج",
+        "firstPage": "dagoba--index",
+        "firstSection": "The Interpreter's Nature"
+      },
+      {
+        "en": "turtle graphics",
+        "ar": "رسومات السلحفاة",
+        "firstPage": "blockcode--index",
+        "firstSection": "Goals and Structure"
+      },
+      {
+        "en": "unary method",
+        "ar": "دالة أحادية",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "CLOS and Generic Functions"
+      },
+      {
+        "en": "uniqueness types",
+        "ar": "أنماط التفرّد",
+        "firstPage": "dagoba--index",
+        "firstSection": "Vertex"
+      },
+      {
+        "en": "validators",
+        "ar": "مدقّقات",
+        "firstPage": "event-web-framework--index",
+        "firstSection": "Expanding a Handler"
+      },
+      {
+        "en": "value objects",
+        "ar": "كائنات قيمية",
+        "firstPage": "data-store--index",
+        "firstSection": "dbdb/binary_tree.py"
+      },
+      {
+        "en": "variadic",
+        "ar": "متغيّر العدد",
+        "firstPage": "dagoba--index",
+        "firstSection": "Build a Better Graph"
+      },
+      {
+        "en": "VCS",
+        "ar": "أنظمة إدارة إصدارات",
+        "firstPage": "ci--index",
+        "firstSection": "Project Limitations and Notes"
+      },
+      {
+        "en": "vertices",
+        "ar": "رؤوس",
+        "firstPage": "dagoba--index",
+        "firstSection": "Take One"
+      },
+      {
+        "en": "virtual machine",
+        "ar": "آلة افتراضية",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      },
+      {
+        "en": "Visitor pattern",
+        "ar": "نمط الزائر",
+        "firstPage": "blockcode--index",
+        "firstSection": "The Nature of Scripts"
+      }
+    ]
+  },
   "ahastack": {
     "course": "ahastack",
     "source": "The AHA stack (ahastack.dev)",
@@ -10741,6 +11792,1231 @@
       }
     ]
   },
+  "crypto-101": {
+    "course": "crypto-101",
+    "source": "Crypto 101",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "Abelian group",
+        "ar": "زمرة أبدية",
+        "firstPage": "appendices--index",
+        "firstSection": "Elliptic curves"
+      },
+      {
+        "en": "about this book",
+        "ar": "عن هذا الكتاب",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "abstract diffie-hellman",
+        "ar": "ديفي-هيلمان المجرّد",
+        "firstPage": "key-exchange--index",
+        "firstSection": ""
+      },
+      {
+        "en": "acknowledgments",
+        "ar": "شكر وتقدير",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "addition and subtraction",
+        "ar": "جمع والطرح",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "AddRoundKey",
+        "ar": "إضافة مفتاح الجولة",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "Advanced Encryption Standard",
+        "ar": "معيار التشفير المتقدّم",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "AES"
+      },
+      {
+        "en": "advanced sections",
+        "ar": "أقسام متقدّمة",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "aes cache timing",
+        "ar": "توقيت ذاكرة AES مؤقّتة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "affine transformation",
+        "ar": "تحويل تآلُفيّ",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "AKE",
+        "ar": "تبادل المفاتيح المصادَق عليه",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": "Key exchange"
+      },
+      {
+        "en": "appendices",
+        "ar": "ملاحق",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "asymptotic",
+        "ar": "تعقيد مقارب",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Diffie-Hellman with elliptic curves"
+      },
+      {
+        "en": "attacks",
+        "ar": "هجمات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "attacks on sha-2",
+        "ar": "هجمات على SHA-2",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticate-and-encrypt",
+        "ar": "صادِق وشفِّر معًا",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticate-then-encrypt",
+        "ar": "صادِق ثمّ شفِّر",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticated encryption modes",
+        "ar": "أوضاع التشفير مصادَق",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticated key exchange",
+        "ar": "تبادل المفاتيح الموثَّق",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "authenticating alice",
+        "ar": "توثيق Alice",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "background",
+        "ar": "خلفية",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "base color",
+        "ar": "لون أساسي",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Abstract Diffie-Hellman"
+      },
+      {
+        "en": "bias",
+        "ar": "انحياز",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Attacks"
+      },
+      {
+        "en": "binary exponentiation",
+        "ar": "أُسّ ثنائيّ",
+        "firstPage": "appendices--index",
+        "firstSection": "Exponentiation by squaring"
+      },
+      {
+        "en": "binary operator",
+        "ar": "معامِل ثنائي",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "block cipher",
+        "ar": "شيفرة كتل",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "block ciphers",
+        "ar": "شيفرات الكتل",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Boolean",
+        "ar": "منطقي",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "breaking prefix-mac",
+        "ar": "كسر بادئة-MAC",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "breaking rsa",
+        "ar": "كسر RSA",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "building blocks",
+        "ar": "لبنات أساسية",
+        "firstPage": "building-blocks--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cbc mode",
+        "ar": "وضع CBC",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cbc padding attacks",
+        "ar": "هجمات حشو CBC",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "certificate authorities",
+        "ar": "جهات إصدار الشهادات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "certificate pinning",
+        "ar": "تثبيت شهادات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cipher block chaining",
+        "ar": "سَلْسَلة كتل الشيفرة",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "ciphertext",
+        "ar": "نصّ مشفَّر",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "client certificates",
+        "ar": "شهادات عملاء",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "collision attack",
+        "ar": "هجوم تصادم",
+        "firstPage": "hash-functions--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "collisions",
+        "ar": "تصادمات",
+        "firstPage": "hash-functions--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "commit message",
+        "ar": "رسالة الالتزام",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "complete cryptosystems",
+        "ar": "أنظمة تشفير متكاملة",
+        "firstPage": "complete-cryptosystems--index",
+        "firstSection": ""
+      },
+      {
+        "en": "conclusion",
+        "ar": "خلاصة",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "constant time",
+        "ar": "زمن ثابت",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Decrypting subsequent bytes"
+      },
+      {
+        "en": "content distribution network",
+        "ar": "شبكة توزيع المحتوى",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "counter mode",
+        "ar": "وضع العدّاد",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "CTR mode"
+      },
+      {
+        "en": "crib-dragging",
+        "ar": "جرّ حثّات",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cross-site request forgery",
+        "ar": "انتحال الطلب عبر المواقع",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "cryptographer",
+        "ar": "خبير في التشفير",
+        "firstPage": "foreword--index",
+        "firstSection": "About this book"
+      },
+      {
+        "en": "cryptographic hash functions",
+        "ar": "دوالّ تجزئة تشفيرية",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "OAEP"
+      },
+      {
+        "en": "cryptographic security",
+        "ar": "أمن تشفيريّ",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "foreword--index",
+        "firstSection": "About this book"
+      },
+      {
+        "en": "cryptosystems",
+        "ar": "أنظمة تشفير",
+        "firstPage": "foreword--index",
+        "firstSection": "About this book"
+      },
+      {
+        "en": "ctr mode",
+        "ar": "وضع CTR",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cycles",
+        "ar": "دورات المعالج",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "DES و3DES"
+      },
+      {
+        "en": "Data Encryption Standard",
+        "ar": "معيار تشفير البيانات",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "data exchange",
+        "ar": "تبادل البيانات",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decrypting one byte",
+        "ar": "فكّ تشفير بايت واحد",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decrypting subsequent bytes",
+        "ar": "فكّ تشفير البايتات تالية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deriving the ladder",
+        "ar": "اشتقاق سلّم",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "description",
+        "ar": "وصف",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deterministic",
+        "ar": "حتميّ",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Not using truly random data"
+      },
+      {
+        "en": "development",
+        "ar": "تطوير",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Diffie-Hellman",
+        "ar": "ديفي-هيلمان",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "diffusion",
+        "ar": "انتشار",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "Digital Signature Algorithm, DSA",
+        "ar": "خوارزمية التوقيع الرقمي",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": "DSA"
+      },
+      {
+        "en": "discrete logarithm",
+        "ar": "لوغاريتم المتقطّع",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "downgrade attacks",
+        "ar": "هجمات تخفيض المستوى",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "eavesdropper",
+        "ar": "مستقِعة",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "One-time pads"
+      },
+      {
+        "en": "Electronic Codebook",
+        "ar": "كتاب الشيفرات الإلكتروني",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "elliptic curve cryptography",
+        "ar": "تشفير بالمنحنيات إهليلجية",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "elliptic curves",
+        "ar": "منحنيات إهليلجية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "encryption and decryption",
+        "ar": "تشفير وفكّ التشفير",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "encryption oracle",
+        "ar": "آلة إجابة تشفيرية",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "encryption oracle attack",
+        "ar": "هجوم آلة الإجابة التشفيرية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exclusive or",
+        "ar": "أو حصري",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exponential",
+        "ar": "أُسّي",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Diffie-Hellman with elliptic curves"
+      },
+      {
+        "en": "exponentiation",
+        "ar": "أُسّ",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exponentiation by squaring",
+        "ar": "أُسّ بالتربيع",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "extended euclidean algorithm",
+        "ar": "خوارزمية أوكليد مُمتدّة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "freestart collisions",
+        "ar": "تصادمات بدء حرّة",
+        "firstPage": "hash-functions--index",
+        "firstSection": "SHA-1"
+      },
+      {
+        "en": "Galois Counter Mode",
+        "ar": "وضع عدّاد غالوا",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "Galois field",
+        "ar": "حقل غالوا",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "gcm mode",
+        "ar": "وضع GCM",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "glossary",
+        "ar": "مسرد",
+        "firstPage": "glossary--index",
+        "firstSection": ""
+      },
+      {
+        "en": "handshakes",
+        "ar": "مصافحات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash function",
+        "ar": "دالة تجزئة",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "hash functions",
+        "ar": "دوالّ التجزئة",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash tables",
+        "ar": "جداول التجزئة",
+        "firstPage": "hash-functions--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "hash trees",
+        "ar": "شجرات التجزئة",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hexadecimal digit",
+        "ar": "رقم ست عشري",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "implementation pitfalls",
+        "ar": "مزالق التنفيذ",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "initialization function",
+        "ar": "دالة التهيئة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "initialization vector",
+        "ar": "متجه التهيئة",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "CTR mode"
+      },
+      {
+        "en": "introduction",
+        "ar": "مقدّمة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "IV",
+        "ar": "متجه تهيئة",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "CBC mode"
+      },
+      {
+        "en": "KDF",
+        "ar": "دالة اشتقاق المفاتيح",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": "HKDF"
+      },
+      {
+        "en": "key agreement",
+        "ar": "اتّفاق المفاتيح",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "Why not use public-key encryption for everything?"
+      },
+      {
+        "en": "key derivation function",
+        "ar": "دالة اشتقاق المفاتيح",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "key derivation functions",
+        "ar": "دوال اشتقاق مفاتيح",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key exchange",
+        "ar": "تبادل المفاتيح",
+        "firstPage": "key-exchange--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key generation",
+        "ar": "توليد مفاتيح",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key message",
+        "ar": "رسالة مفتاح",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key scheduling algorithm",
+        "ar": "خوارزمية جدولة مفاتيح",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "keyspace",
+        "ar": "فضاء المفاتيح",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "keystream",
+        "ar": "تدفّق المفاتيح",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Native stream ciphers"
+      },
+      {
+        "en": "length extension attacks",
+        "ar": "هجمات تمديد الطول",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "MAC",
+        "ar": "رمز مصادقة الرسالة",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "man-in-the-middle",
+        "ar": "وسيط في المنتصف",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "message authentication code",
+        "ar": "رمز مصادقة الرسالة",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "message authentication codes",
+        "ar": "رموز مصادقة الرسائل",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "MixColumns",
+        "ar": "مزج الأعمدة",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "mode of operation",
+        "ar": "طريقة التشغيل",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "modular addition",
+        "ar": "جمع نمطي",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "An in-depth look at RC4"
+      },
+      {
+        "en": "modular arithmetic",
+        "ar": "الحساب المعياريّ",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modular inverse",
+        "ar": "معكوس معياري",
+        "firstPage": "appendices--index",
+        "firstSection": "Division and modular inverses"
+      },
+      {
+        "en": "modulus",
+        "ar": "مقياس",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "Why not use public-key encryption for everything?"
+      },
+      {
+        "en": "Montgomery ladder",
+        "ar": "سلّم مونتغومري",
+        "firstPage": "appendices--index",
+        "firstSection": "Montgomery ladder exponentiation"
+      },
+      {
+        "en": "montgomery ladder exponentiation",
+        "ar": "أُسّ عبر سلّم مونتغومري",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "multiplication",
+        "ar": "ضرب",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "multiplicative inverse",
+        "ar": "مقلوب ضربيّ",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "multiplicative order",
+        "ar": "رتبة ضربّية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "native stream ciphers",
+        "ar": "شيفرات التيار أصلية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "nonce",
+        "ar": "قيمة عشوائية وحيدة",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": "The trouble with :math:`k`"
+      },
+      {
+        "en": "nyquist noise",
+        "ar": "ضجيج نايكوست",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ocb mode",
+        "ar": "وضع OCB",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "off-the-record",
+        "ar": "خارج السجلّ",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "off-the-record messaging",
+        "ar": "مراسلة خارج السجلّ",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "offset codebook",
+        "ar": "كتاب الشيفرات بالإزاحة",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "one-time pad",
+        "ar": "وسادة المرّة الواحدة",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "One-time pads"
+      },
+      {
+        "en": "one-time pads",
+        "ar": "وسادات المرّة الواحدة",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "oracle",
+        "ar": "آلة إجابة",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "parameter generation",
+        "ar": "توليد المعاملات",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "parity check",
+        "ar": "فحص التكافؤ",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "DES و3DES"
+      },
+      {
+        "en": "password storage",
+        "ar": "تخزين كلمات المرور",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "password strength",
+        "ar": "قوّة كلمات المرور",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "perfect forward secrecy",
+        "ar": "سرّية الأماميّة تامّة",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pkcs#5/pkcs#7 padding",
+        "ar": "حشو PKCS#5/PKCS#7",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "plaintext",
+        "ar": "نصّ صريح",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "polynomial",
+        "ar": "متعدّد حدود",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Diffie-Hellman with elliptic curves"
+      },
+      {
+        "en": "power measurement attacks",
+        "ar": "هجمات قياس القدرة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pre-master secret",
+        "ar": "سرّ أوّلي",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": "Perfect forward secrecy"
+      },
+      {
+        "en": "prime",
+        "ar": "عدد أوّلي",
+        "firstPage": "key-exchange--index",
+        "firstSection": "Diffie-Hellman with discrete logarithms"
+      },
+      {
+        "en": "prime numbers",
+        "ar": "أعداد الأولية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "primitive",
+        "ar": "بناء تشفيري",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "Remaining problem: unauthenticated encryption"
+      },
+      {
+        "en": "primitives",
+        "ar": "لبنات",
+        "firstPage": "building-blocks--index",
+        "firstSection": "Building blocks"
+      },
+      {
+        "en": "pseudorandom function",
+        "ar": "دالة شبه عشوائية",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": "HMAC"
+      },
+      {
+        "en": "pseudorandom generator",
+        "ar": "مولّد شبه العشوائي",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pseudorandom number generator",
+        "ar": "مولّد أرقام شبه عشوائية",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "pseudorandom permutation",
+        "ar": "تبديل شبه عشوائي",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "public-key algorithm",
+        "ar": "خوارزمية المفتاح العام",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "public-key encryption",
+        "ar": "تشفير بالمفتاح العام",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "radioactive decay",
+        "ar": "اضمحلال إشعاعي",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "rainbow tables",
+        "ar": "جداول قوس قزح",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "random number generators",
+        "ar": "مولّدات الأعداد العشوائية",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "reduced-round",
+        "ar": "مخفَّضة الجولات",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "AES"
+      },
+      {
+        "en": "related-key attacks",
+        "ar": "هجمات على مفاتيح ذات صلة",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "AES"
+      },
+      {
+        "en": "remaining issues",
+        "ar": "مشكلات متبقّية",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "remaining problems",
+        "ar": "مشكلات متبقّية",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "repudiable authenticators",
+        "ar": "مصادقات القابلة للإنكار",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "reveal signature message",
+        "ar": "رسالة كشف توقيع",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Rivest Shamir Adleman",
+        "ar": "ريفست-شامير-أدلمان",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "round function",
+        "ar": "دالة جولة",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "AES"
+      },
+      {
+        "en": "rounds",
+        "ar": "جولات",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Salsa20"
+      },
+      {
+        "en": "rsa-based signatures",
+        "ar": "توقيعات المعتمدة على RSA",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "S-box",
+        "ar": "صندوق استبدال",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "salt",
+        "ar": "ملح",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "salts",
+        "ar": "أملاح",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "secret-key encryption",
+        "ar": "تشفير بالمفتاح السرّي",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "secure configurations",
+        "ar": "إعدادات الآمنة",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "secure macs",
+        "ar": "رموز MAC الآمنة",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "self-signed certificates",
+        "ar": "شهادات الموقّعة ذاتيًا",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ShiftRows",
+        "ar": "إزاحة الصفوف",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "shot noise",
+        "ar": "ضجيج اللقطات",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "side-channel attacks",
+        "ar": "هجمات القنوات الجانبية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signature",
+        "ar": "توقيع",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": "Remaining problem: unauthenticated encryption"
+      },
+      {
+        "en": "signature algorithm",
+        "ar": "خوارزمية التوقيع",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "signature algorithms",
+        "ar": "خوارزميات التوقيع",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signature message",
+        "ar": "رسالة التوقيع",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signing a message",
+        "ar": "توقيع رسالة",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "snake oil",
+        "ar": "زيت ثعابين",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Attacks on “one-time pads”"
+      },
+      {
+        "en": "social engineering",
+        "ar": "هندسة اجتماعية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Attacks on CBC mode with predictable IVs"
+      },
+      {
+        "en": "socialist millionaire protocol",
+        "ar": "بروتوكول المليونير الاشتراكي",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "sponge functions",
+        "ar": "دوالّ الإسفنجة",
+        "firstPage": "hash-functions--index",
+        "firstSection": "Keccak وSHA-3"
+      },
+      {
+        "en": "state array",
+        "ar": "مصفوفة حالة",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "An in-depth look at RC4"
+      },
+      {
+        "en": "state regeneration function",
+        "ar": "دالة إعادة توليد الحالة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stream cipher",
+        "ar": "شيفرة تيار",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Description"
+      },
+      {
+        "en": "stream ciphers",
+        "ar": "شيفرات التيار",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "SubBytes",
+        "ar": "استبدال البتّات",
+        "firstPage": "block-ciphers--index",
+        "firstSection": "A closer look at Rijndael"
+      },
+      {
+        "en": "substitution-permutation network",
+        "ar": "شبكة الاستبدال والتبديل",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "synchronous",
+        "ar": "متزامن",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Native stream ciphers"
+      },
+      {
+        "en": "synchronous stream cipher",
+        "ar": "شيفرة تيار متزامنة",
+        "firstPage": "exclusive-or--index",
+        "firstSection": "Not using truly random data"
+      },
+      {
+        "en": "tag",
+        "ar": "وسم",
+        "firstPage": "glossary--index",
+        "firstSection": "Glossary"
+      },
+      {
+        "en": "tempering function",
+        "ar": "دالة تقويم",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "timing attack",
+        "ar": "هجوم توقيت",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": "Decrypting subsequent bytes"
+      },
+      {
+        "en": "timing attacks",
+        "ar": "هجمات توقيت",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "using euler's theorem",
+        "ar": "استعمال مبرهنة أويلر",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "variants",
+        "ar": "تنويعات",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "web of trust",
+        "ar": "شبكة الثقة",
+        "firstPage": "openpgp-and-gpg--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Web of Trust",
+        "ar": "شبكة الثقة",
+        "firstPage": "openpgp-and-gpg--index",
+        "firstSection": "The web of trust"
+      },
+      {
+        "en": "XOR",
+        "ar": "أو حصري",
+        "firstPage": "building-blocks--index",
+        "firstSection": "Building blocks"
+      }
+    ]
+  },
   "cryptopals": {
     "course": "cryptopals",
     "source": "The Cryptopals Crypto Challenges",
@@ -16995,6 +19271,550 @@
       }
     ]
   },
+  "go-faq": {
+    "course": "go-faq",
+    "source": "Frequently Asked Questions (FAQ) (go.dev/doc/faq)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "array",
+        "ar": "مصفوفة",
+        "firstPage": "faq--index",
+        "firstSection": "Why do zero-size types behave oddly?"
+      },
+      {
+        "en": "assertions",
+        "ar": "تأكيدات",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have assertions?"
+      },
+      {
+        "en": "bookkeeping",
+        "ar": "أعمال مكتبية",
+        "firstPage": "faq--index",
+        "firstSection": "What are the guiding principles in the design?"
+      },
+      {
+        "en": "build",
+        "ar": "بناء",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "channel",
+        "ar": "قناة",
+        "firstPage": "faq--index",
+        "firstSection": "What’s the difference between new and make?"
+      },
+      {
+        "en": "channels",
+        "ar": "قنوات",
+        "firstPage": "faq--index",
+        "firstSection": "Why build concurrency on the ideas of CSP?"
+      },
+      {
+        "en": "closure",
+        "ar": "إغلاق",
+        "firstPage": "faq--index",
+        "firstSection": "What happens with closures running as goroutines?"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "Communicating Sequential Processes",
+        "ar": "العمليات التسلسلية المتواصلة",
+        "firstPage": "faq--index",
+        "firstSection": "Why build concurrency on the ideas of CSP?"
+      },
+      {
+        "en": "compilation",
+        "ar": "تصريف",
+        "firstPage": "faq--index",
+        "firstSection": "Why did you create a new language?"
+      },
+      {
+        "en": "compiler",
+        "ar": "مُصرِّف",
+        "firstPage": "faq--index",
+        "firstSection": "What is the history of the project?"
+      },
+      {
+        "en": "concepts",
+        "ar": "مفاهيم",
+        "firstPage": "faq--index",
+        "firstSection": "How do generics in Go compare to generics in other languages?"
+      },
+      {
+        "en": "concurrency",
+        "ar": "تزامن",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "covariant result types",
+        "ar": "أنواع نتائج متغايرة",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have covariant result types?"
+      },
+      {
+        "en": "debugging",
+        "ar": "تصحيح الأخطاء",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have exceptions?"
+      },
+      {
+        "en": "descriptors",
+        "ar": "واصفات",
+        "firstPage": "faq--index",
+        "firstSection": "When are function parameters passed by value?"
+      },
+      {
+        "en": "embedding",
+        "ar": "تضمين",
+        "firstPage": "faq--index",
+        "firstSection": "Is Go an object-oriented language?"
+      },
+      {
+        "en": "error handling",
+        "ar": "معالجة الأخطاء",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have exceptions?"
+      },
+      {
+        "en": "FAQ",
+        "ar": "أسئلة شائعة",
+        "firstPage": "faq--index",
+        "firstSection": "Frequently Asked Questions (FAQ)"
+      },
+      {
+        "en": "front end",
+        "ar": "واجهة أمامية",
+        "firstPage": "faq--index",
+        "firstSection": "What is the history of the project?"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have exceptions?"
+      },
+      {
+        "en": "garbage collection",
+        "ar": "جمع النفايات",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "generic",
+        "ar": "عامة",
+        "firstPage": "faq--index",
+        "firstSection": "When did Go get generic types?",
+        "note": "the page renders it «متعددة الأشكال أو العامة»"
+      },
+      {
+        "en": "goroutine",
+        "ar": "كوروتين",
+        "firstPage": "faq--index",
+        "firstSection": "Why goroutines instead of threads?"
+      },
+      {
+        "en": "goroutine scheduler",
+        "ar": "جدولة الكوروتينات",
+        "firstPage": "faq--index",
+        "firstSection": "How can I control the number of CPUs?"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "faq--index",
+        "firstSection": "How do I know whether a variable is allocated on the heap or the stack?"
+      },
+      {
+        "en": "IDEs",
+        "ar": "بيئات التطوير المتكاملة",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "faq--index",
+        "firstSection": "What is the history of the project?"
+      },
+      {
+        "en": "interfaces",
+        "ar": "واجهات",
+        "firstPage": "faq--index",
+        "firstSection": "What are the guiding principles in the design?"
+      },
+      {
+        "en": "JIT",
+        "ar": "التصريف في وقت التنفيذ",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not support methods with type parameters?"
+      },
+      {
+        "en": "linker",
+        "ar": "رابط",
+        "firstPage": "faq--index",
+        "firstSection": "Why is my trivial program such a large binary?"
+      },
+      {
+        "en": "map",
+        "ar": "خريطة",
+        "firstPage": "faq--index",
+        "firstSection": "Why are map operations not defined to be atomic?"
+      },
+      {
+        "en": "maps",
+        "ar": "خرائط",
+        "firstPage": "faq--index",
+        "firstSection": "Why are map operations not defined to be atomic?"
+      },
+      {
+        "en": "mark-and-sweep",
+        "ar": "علام-وكنس",
+        "firstPage": "faq--index",
+        "firstSection": "Why do garbage collection? Won’t it be too expensive?"
+      },
+      {
+        "en": "method",
+        "ar": "طريقة",
+        "firstPage": "faq--index",
+        "firstSection": "Why is `len` a function and not a method?"
+      },
+      {
+        "en": "method set",
+        "ar": "مجموعة دوال الواجهة",
+        "firstPage": "faq--index",
+        "firstSection": "How can I guarantee my type satisfies an interface?"
+      },
+      {
+        "en": "methods",
+        "ar": "دوال",
+        "firstPage": "faq--index",
+        "firstSection": "What are the guiding principles in the design?"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات",
+        "firstPage": "faq--index",
+        "firstSection": "How should I manage package versions using “go get”?"
+      },
+      {
+        "en": "multicore CPUs",
+        "ar": "وحدات المعالجة المركزية متعددة الأنوية",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "operator overloading",
+        "ar": "تحميل العوامل",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not support overloading of methods and operators?"
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "faq--index",
+        "firstSection": "Why is there no type inheritance?"
+      },
+      {
+        "en": "packages",
+        "ar": "حزم",
+        "firstPage": "faq--index",
+        "firstSection": "What are Go’s ancestors?"
+      },
+      {
+        "en": "parallelism",
+        "ar": "توازي",
+        "firstPage": "faq--index",
+        "firstSection": "What is the purpose of the project?"
+      },
+      {
+        "en": "parameter",
+        "ar": "وسائط",
+        "firstPage": "faq--index",
+        "firstSection": "When are function parameters passed by value?",
+        "note": "exception to the library ruling parameter = معامل: on this page معامل already means operator (المعامل `?:`, المعامل `+`, معامل تساوٍ), so parameter stays وسائط and argument keeps وسيط. The page also says وسائط الأنواع for type parameters."
+      },
+      {
+        "en": "pointer",
+        "ar": "مؤشّر",
+        "firstPage": "faq--index",
+        "firstSection": "How can I guarantee my type satisfies an interface?"
+      },
+      {
+        "en": "pretty-printer",
+        "ar": "أداة تنسيق",
+        "firstPage": "faq--index",
+        "firstSection": "Is there a Go programming style guide?"
+      },
+      {
+        "en": "receiver",
+        "ar": "مستقبِل",
+        "firstPage": "faq--index",
+        "firstSection": "When are function parameters passed by value?"
+      },
+      {
+        "en": "recursive descent",
+        "ar": "محلل نزولي تعاودي",
+        "firstPage": "faq--index",
+        "firstSection": "What compiler technology is used to build the compilers?"
+      },
+      {
+        "en": "release",
+        "ar": "إصدار",
+        "firstPage": "faq--index",
+        "firstSection": "When did Go get generic types?"
+      },
+      {
+        "en": "segmented stacks",
+        "ar": "مكدّسات مُجزَّأة",
+        "firstPage": "faq--index",
+        "firstSection": "How is the run-time support implemented?"
+      },
+      {
+        "en": "slice",
+        "ar": "شريحة",
+        "firstPage": "faq--index",
+        "firstSection": "Can I convert a []T to an []interface{}?"
+      },
+      {
+        "en": "SRE",
+        "ar": "هندسة موثوقية المواقع",
+        "firstPage": "faq--index",
+        "firstSection": "Is Google using Go internally?"
+      },
+      {
+        "en": "stack",
+        "ar": "مكدّس",
+        "firstPage": "faq--index",
+        "firstSection": "How do I know whether a variable is allocated on the heap or the stack?"
+      },
+      {
+        "en": "standard library",
+        "ar": "مكتبة قياسية",
+        "firstPage": "faq--index",
+        "firstSection": "Why isn’t *X* in the standard library?"
+      },
+      {
+        "en": "struct",
+        "ar": "بنية",
+        "firstPage": "faq--index",
+        "firstSection": "What other companies use Go?"
+      },
+      {
+        "en": "structs",
+        "ar": "بنى",
+        "firstPage": "faq--index",
+        "firstSection": "What are the guiding principles in the design?"
+      },
+      {
+        "en": "subtyping",
+        "ar": "أنواع فرعية",
+        "firstPage": "faq--index",
+        "firstSection": "Why doesn’t type T satisfy the Equal interface?"
+      },
+      {
+        "en": "toolchain",
+        "ar": "سلسلة أدوات",
+        "firstPage": "faq--index",
+        "firstSection": "Do Go programs link with C/C++ programs?"
+      },
+      {
+        "en": "trait bounds",
+        "ar": "حدود السمات",
+        "firstPage": "faq--index",
+        "firstSection": "How do generics in Go compare to generics in other languages?"
+      },
+      {
+        "en": "type",
+        "ar": "نوع",
+        "firstPage": "faq--index",
+        "firstSection": "What are Go’s ancestors?"
+      },
+      {
+        "en": "type parameters",
+        "ar": "وسائط الأنواع",
+        "firstPage": "faq--index",
+        "firstSection": "When did Go get generic types?"
+      },
+      {
+        "en": "type switch",
+        "ar": "مبدّل نوع",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have variant types?"
+      },
+      {
+        "en": "untagged unions",
+        "ar": "اتحادات بلا وسوم",
+        "firstPage": "faq--index",
+        "firstSection": "Why are there no untagged unions, as in C?"
+      },
+      {
+        "en": "value",
+        "ar": "قيمة",
+        "firstPage": "faq--index",
+        "firstSection": "Why was Go initially released without generic types?"
+      },
+      {
+        "en": "variant types",
+        "ar": "أنواع متغيرة",
+        "firstPage": "faq--index",
+        "firstSection": "Why does Go not have variant types?"
+      }
+    ]
+  },
+  "go-style": {
+    "course": "go-style",
+    "source": "Go Style (Google Style Guides)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "assertion helpers",
+        "ar": "دوال التأكيد المساعدة",
+        "firstPage": "best-practices-2--index",
+        "firstSection": "Leave testing to the `Test` function"
+      },
+      {
+        "en": "caller",
+        "ar": "مستدعي",
+        "firstPage": "decisions-1--index",
+        "firstSection": "Named result parameters"
+      },
+      {
+        "en": "canonical",
+        "ar": "مرجعي",
+        "firstPage": "index--index",
+        "firstSection": "Definitions"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "index--index",
+        "firstSection": "About"
+      },
+      {
+        "en": "comment",
+        "ar": "تعليق",
+        "firstPage": "index--index",
+        "firstSection": "Documents"
+      },
+      {
+        "en": "context",
+        "ar": "سياق",
+        "firstPage": "index--index",
+        "firstSection": "Definitions"
+      },
+      {
+        "en": "flag",
+        "ar": "علم",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "formatting",
+        "ar": "تنسيق",
+        "firstPage": "decisions-1--index",
+        "firstSection": "About"
+      },
+      {
+        "en": "goroutine",
+        "ar": "كوروتين",
+        "firstPage": "decisions-2--index",
+        "firstSection": "Goroutine lifetimes"
+      },
+      {
+        "en": "idiomatic",
+        "ar": "متوافق مع أعراف اللغة",
+        "firstPage": "index--index",
+        "firstSection": "Definitions"
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "guide--index",
+        "firstSection": "Why is the code doing what it does?"
+      },
+      {
+        "en": "line length",
+        "ar": "طول السطر",
+        "firstPage": "decisions-1--index",
+        "firstSection": "About"
+      },
+      {
+        "en": "literal",
+        "ar": "حرفي",
+        "firstPage": "decisions-1--index",
+        "firstSection": "Receiver names"
+      },
+      {
+        "en": "method",
+        "ar": "طريقة",
+        "firstPage": "guide--index",
+        "firstSection": "Style principles"
+      },
+      {
+        "en": "MixedCaps",
+        "ar": "أسماء الحروف المختلطة",
+        "firstPage": "decisions-1--index",
+        "firstSection": "About"
+      },
+      {
+        "en": "normative",
+        "ar": "معياري",
+        "firstPage": "index--index",
+        "firstSection": "Definitions"
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "guide--index",
+        "firstSection": "Why is the code doing what it does?"
+      },
+      {
+        "en": "panic",
+        "ar": "ذعر",
+        "firstPage": "decisions-2--index",
+        "firstSection": "Don’t panic"
+      },
+      {
+        "en": "receiver",
+        "ar": "مستقبِل",
+        "firstPage": "guide--index",
+        "firstSection": "Maintainability"
+      },
+      {
+        "en": "slice",
+        "ar": "شريحة",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "struct",
+        "ar": "بنية",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "test double",
+        "ar": "بديل اختباري",
+        "firstPage": "best-practices-2--index",
+        "firstSection": "Use real transports"
+      },
+      {
+        "en": "test helpers",
+        "ar": "دوال الاختبار المساعدة",
+        "firstPage": "best-practices-2--index",
+        "firstSection": "Leave testing to the `Test` function"
+      }
+    ]
+  },
   "go-tasker": {
     "course": "go-tasker",
     "source": "Go Tasker course",
@@ -18356,6 +21176,91 @@
         "firstPage": "getting-started--index",
         "firstSection": "معايير الويب",
         "note": "the concepts pages name the ambition \"the Standard for Web Standards\"; معايير الويب is the term there too"
+      }
+    ]
+  },
+  "how-to-write-go-code": {
+    "course": "how-to-write-go-code",
+    "source": "How to Write Go Code",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "command",
+        "ar": "أمر",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "constant",
+        "ar": "ثابت",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "testing--index",
+        "firstSection": ""
+      },
+      {
+        "en": "import path",
+        "ar": "مسار استيراد",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "module",
+        "ar": "وحدة",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "packages",
+        "ar": "حزمة",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "repository",
+        "ar": "مستودع",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "source file",
+        "ar": "ملف مصدر",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "test",
+        "ar": "اختبار",
+        "firstPage": "testing--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tool",
+        "ar": "أداة",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "type",
+        "ar": "نوع",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
+      },
+      {
+        "en": "variable",
+        "ar": "متغيّر",
+        "firstPage": "code-organization--index",
+        "firstSection": ""
       }
     ]
   },
@@ -40276,6 +43181,85 @@
       }
     ]
   },
+  "nand2tetris-1": {
+    "course": "nand2tetris-1",
+    "source": "The Elements of Computing Systems (Projects 1-6)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "API",
+        "ar": "واجهة برمجة تطبيقات",
+        "firstPage": "project06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "assembler",
+        "ar": "مُجمِّع",
+        "firstPage": "project04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "assembly",
+        "ar": "لغة التجميع",
+        "firstPage": "project04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "CPU Emulator",
+        "ar": "محاكي CPU",
+        "firstPage": "project04--index",
+        "firstSection": "Tools"
+      },
+      {
+        "en": "demultiplexor",
+        "ar": "مُزاوِد عكسي",
+        "firstPage": "project01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "flip-flop",
+        "ar": "قلب ثنائي",
+        "firstPage": "project03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hardware platform",
+        "ar": "منصة عتاد",
+        "firstPage": "project04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hardware simulator",
+        "ar": "محاكي العتاد",
+        "firstPage": "project01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Hardware Simulator",
+        "ar": "محاكي العتاد",
+        "firstPage": "project01--index",
+        "firstSection": "Contract"
+      },
+      {
+        "en": "instruction memory",
+        "ar": "ذاكرة تعليمات",
+        "firstPage": "project04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Instruction Memory",
+        "ar": "ذاكرة التعليمات",
+        "firstPage": "project04--index",
+        "firstSection": "Tools"
+      },
+      {
+        "en": "multiplexor",
+        "ar": "مُزاوِد",
+        "firstPage": "project01--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "nand2tetris-2": {
     "course": "nand2tetris-2",
     "source": "The Elements of Computing Systems (Projects 7-12)",
@@ -40310,6 +43294,1693 @@
         "ar": "تفكيك",
         "firstPage": "project10--index",
         "firstSection": ""
+      }
+    ]
+  },
+  "network-security": {
+    "course": "network-security",
+    "source": "",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "access control",
+        "ar": "تحكّم بالوصول",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "additional data",
+        "ar": "بيانات إضافية",
+        "firstPage": "tls--index",
+        "firstSection": "6.2 Record Protocol"
+      },
+      {
+        "en": "Advanced Encryption Standard, AES",
+        "ar": "معيار التشفير المتقدّم",
+        "firstPage": "crypto--index",
+        "firstSection": "3.2 Secret-Key Ciphers"
+      },
+      {
+        "en": "adversary",
+        "ar": "خصم",
+        "firstPage": "key-distro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "alert",
+        "ar": "تنبيه",
+        "firstPage": "tls--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "anonymous mode",
+        "ar": "وضع مجهول",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "ap",
+        "ar": "نقطة صول",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1"
+      },
+      {
+        "en": "aspa",
+        "ar": "تفويض مزود نظام مستقل",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.5"
+      },
+      {
+        "en": "asymmetric-key ciphers",
+        "ar": "شيفرات مفاتيح غير متماثلة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "attacker",
+        "ar": "مهاجم",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "authenticated encryption",
+        "ar": "تشفير مُصادَق عليه",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "authentication--index",
+        "firstSection": "5"
+      },
+      {
+        "en": "Authentication Header, AH",
+        "ar": "ترويسة المصادقة",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "authentication server",
+        "ar": "خادم مصادقة",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3"
+      },
+      {
+        "en": "Authentication Server, AS",
+        "ar": "خادم مصادقة",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "availability",
+        "ar": "توافر",
+        "firstPage": "infra--index",
+        "firstSection": "8"
+      },
+      {
+        "en": "Berkeley Packet Filters",
+        "ar": "مرشِّحات حزم بيركلي",
+        "firstPage": "firewall--index",
+        "firstSection": "9.5 Intrusion Detection and Prevention"
+      },
+      {
+        "en": "bindings",
+        "ar": "ربط",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3"
+      },
+      {
+        "en": "birthday attacks",
+        "ar": "هجمات عيد الميلاد",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1"
+      },
+      {
+        "en": "birthday problem",
+        "ar": "مسألة عيد الميلاد",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "bit vectors",
+        "ar": "متجهات بت",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.3"
+      },
+      {
+        "en": "block ciphers",
+        "ar": "شيفرات كتليّة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "bootstrap",
+        "ar": "تهيئة",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "border gateway protocol",
+        "ar": "بروتوكول بوابة حدودية",
+        "firstPage": "infra--index",
+        "firstSection": "8.1"
+      },
+      {
+        "en": "Border Gateway Protocol",
+        "ar": "بروتوكول البوابة الحدودية",
+        "firstPage": "infra--index",
+        "firstSection": "8.1 BGP وأمن التوجيه {#bgp-and-routing-security}"
+      },
+      {
+        "en": "brute force",
+        "ar": "بحث شامل",
+        "firstPage": "tls--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "brute-force",
+        "ar": "بحث شامل",
+        "firstPage": "systems--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "cache poisoning",
+        "ar": "تسميم الذاكرة المؤقّتة",
+        "firstPage": "infra--index",
+        "firstSection": "8.2 DNS and Naming Security"
+      },
+      {
+        "en": "cdn",
+        "ar": "شبكات توزيع",
+        "firstPage": "infra--index",
+        "firstSection": "8.2.3"
+      },
+      {
+        "en": "certificate",
+        "ar": "شهادة",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "certificate authorities, CAs",
+        "ar": "سلطات الشهادات",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "certificate authority, CA",
+        "ar": "سلطة الشهادات",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1 Predistribution of Public Keys"
+      },
+      {
+        "en": "certificate revocation list, CRL",
+        "ar": "قائمة إبطال الشهادات",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.3 Certificate Revocation"
+      },
+      {
+        "en": "Certificate Revocation Lists, CRLs",
+        "ar": "قوائم إبطال الشهادات",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "certificates",
+        "ar": "شهادات",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "chains of trust",
+        "ar": "سلاسل ثقة",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.1 Certificate Authorities"
+      },
+      {
+        "en": "challenge-response",
+        "ar": "تحدٍّ واستجابة",
+        "firstPage": "authentication--index",
+        "firstSection": "5.1 Freshness and Timeliness Techniques"
+      },
+      {
+        "en": "checksum",
+        "ar": "قيمة التحقّق",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
+      },
+      {
+        "en": "choke-point",
+        "ar": "نقاط الاختناق",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "chosen plaintext attack",
+        "ar": "هجوم بالنصّ الصريح المختار",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "cipher block chaining, CBC",
+        "ar": "سلسلة كتل الشيفرة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "cipher suite",
+        "ar": "مجموعة الشيفرات",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "ciphers",
+        "ar": "شيفرات",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "ciphertext only attack",
+        "ar": "هجوم بالنصّ المشفَّر وحده",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "cleartext content",
+        "ar": "محتوى صريح",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "client certificates",
+        "ar": "شهادات العميل",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "client hello",
+        "ar": "مرحبًا من العميل",
+        "firstPage": "tls--index",
+        "firstSection": "6.1 Handshake Protocol"
+      },
+      {
+        "en": "collective action problem",
+        "ar": "مشكلة العمل الجماعي",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.4 Path Validation"
+      },
+      {
+        "en": "collisions",
+        "ar": "تصادمات",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
+      },
+      {
+        "en": "concatenation",
+        "ar": "دمج",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
+      },
+      {
+        "en": "confidentiality",
+        "ar": "سرّية",
+        "firstPage": "tls--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "Content Distribution Network, CDN",
+        "ar": "شبكة توزيع المحتوى",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "content distribution networks, CDNs",
+        "ar": "شبكات توزيع المحتوى",
+        "firstPage": "infra--index",
+        "firstSection": ""
+      },
+      {
+        "en": "counter mode",
+        "ar": "وضع العدّاد",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "crls",
+        "ar": "قوائم إبطال",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.3"
+      },
+      {
+        "en": "cryptographic algorithms",
+        "ar": "خوارزميات تشفيرية",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptographic building blocks",
+        "ar": "لبنات التشفير",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptographic hash",
+        "ar": "تجزئة تشفيرية",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "cryptographic hash function",
+        "ar": "دالة تجزئة تشفيرية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "cryptographic hashes",
+        "ar": "دوالّ التجزئة التشفيرية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "cryptography",
+        "ar": "تشفير",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "ctr",
+        "ar": "ضع عداد",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1"
+      },
+      {
+        "en": "Customer Edge, CE",
+        "ar": "موجّه حافة العميل",
+        "firstPage": "systems--index",
+        "firstSection": "7.4.1 Software-Defined WANs"
+      },
+      {
+        "en": "customer-to-provider",
+        "ar": "من عميل إلى مزود",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.5"
+      },
+      {
+        "en": "Data Encryption Standard, DES",
+        "ar": "معيار تشفير البيانات",
+        "firstPage": "crypto--index",
+        "firstSection": "3.2 Secret-Key Ciphers"
+      },
+      {
+        "en": "datagram delivery",
+        "ar": "تسليم مخططات بيانات",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.4"
+      },
+      {
+        "en": "decryption",
+        "ar": "فكّ التشفير",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "deep packet inspection, DPI",
+        "ar": "فحص عميق للحزم",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
+      },
+      {
+        "en": "default closed",
+        "ar": "مغلق افتراضيًّا",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
+      },
+      {
+        "en": "defense in depth",
+        "ar": "دفاع متعدّد الطبقات",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "demilitarized zone, DMZ",
+        "ar": "منطقة منزوعة السلاح",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
+      },
+      {
+        "en": "denial-of-service, DoS",
+        "ar": "حجب الخدمة",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "diffie-hellman key exchange",
+        "ar": "تبادل مفاتيح بين ديفي هيلمان",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "Diffie-Hellman key exchange",
+        "ar": "تبادل المفاتيح بين ديفي وهيلمان",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "digital signature",
+        "ar": "توقيع رقمي",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "discoverable credentials",
+        "ar": "بيانات اعتماد قابلة للاكتشاف",
+        "firstPage": "systems--index",
+        "firstSection": "7.5 Web Authentication and Passkeys"
+      },
+      {
+        "en": "discrete logarithm problem",
+        "ar": "مسألة اللوغاريتم المتقطّع",
+        "firstPage": "crypto--index",
+        "firstSection": "3.3"
+      },
+      {
+        "en": "Distributed DoS, DDoS",
+        "ar": "حجب خدمة موزّع",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "distributed firewalls",
+        "ar": "جدران حماية موزّعة",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "dns",
+        "ar": "نظام أسماء نطاقات",
+        "firstPage": "infra--index",
+        "firstSection": "8"
+      },
+      {
+        "en": "DNS",
+        "ar": "أسماء نطاقات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "domain name system, DNS",
+        "ar": "نظام أسماء النطاقات",
+        "firstPage": "infra--index",
+        "firstSection": ""
+      },
+      {
+        "en": "domain-validated certificates",
+        "ar": "شهادات موثّقة بنطاق",
+        "firstPage": "tls--index",
+        "firstSection": "6.5 A Systems View of TLS"
+      },
+      {
+        "en": "downgrade",
+        "ar": "هجوم التخفيض",
+        "firstPage": "tls--index",
+        "firstSection": "6.1 Handshake Protocol"
+      },
+      {
+        "en": "downstream",
+        "ar": "اتجاه أسفل",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.2"
+      },
+      {
+        "en": "eavesdropper",
+        "ar": "متنصّت",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "electronic codebook, ECB mode",
+        "ar": "وضع الكتاب الإلكتروني",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "elliptic curve",
+        "ar": "منحنى بيضاوي",
+        "firstPage": "crypto--index",
+        "firstSection": "3.3"
+      },
+      {
+        "en": "elliptic curve cryptography",
+        "ar": "تشفير بالمنحنيات البيضاوية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.3 Public-Key Ciphers"
+      },
+      {
+        "en": "elliptic curves",
+        "ar": "منحنيات إهليلجية",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "encryption",
+        "ar": "تشفير",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "end-system security",
+        "ar": "أمن الأنظمة الطرفية",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "end-to-end",
+        "ar": "طرف إلى طرف",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "end-to-end argument",
+        "ar": "حجّة طرفية إلى طرف",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.5"
+      },
+      {
+        "en": "ephemeral",
+        "ar": "عابر",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "ephemeral Diffie-Hellman",
+        "ar": "ديفي وهيلمان المؤقّت",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "Extensible Authentication Protocol, EAP",
+        "ar": "بروتوكول المصادقة القابل للتوسّع",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "extract and expand",
+        "ar": "استخلاص وتوسيع",
+        "firstPage": "tls--index",
+        "firstSection": "6.2 Record Protocol"
+      },
+      {
+        "en": "fast path",
+        "ar": "مسار سريع",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "finite field diffie-hellman",
+        "ar": "ديفي-هيلمان ي حقول منتهية",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "Finite Field Diffie-Hellman",
+        "ar": "ديفي وهيلمان في الحقول المنتهية",
+        "firstPage": "tls--index",
+        "firstSection": "6.1 Handshake Protocol"
+      },
+      {
+        "en": "firewalls",
+        "ar": "جدران الحماية",
+        "firstPage": "firewall--index",
+        "firstSection": "9"
+      },
+      {
+        "en": "fixed Diffie-Hellman",
+        "ar": "ديفي وهيلمان الثابت",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "flash crowd",
+        "ar": "اندفاع مفاجئ",
+        "firstPage": "principles--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "forged-origin prefix hijacks",
+        "ar": "اختطافات بادئات المصدر المزوَّر",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.5 AS Provider Authorization"
+      },
+      {
+        "en": "forward secrecy",
+        "ar": "سرية أمامية",
+        "firstPage": "tls--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "freshness",
+        "ar": "طزاجة",
+        "firstPage": "authentication--index",
+        "firstSection": ""
+      },
+      {
+        "en": "handshake",
+        "ar": "مصافحة",
+        "firstPage": "tls--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "host-based authentication",
+        "ar": "مصادقة مستنِدة إلى المضيف",
+        "firstPage": "systems--index",
+        "firstSection": "7.2 Secure Shell"
+      },
+      {
+        "en": "hub and spoke",
+        "ar": "نمط المحور والأذرع",
+        "firstPage": "systems--index",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "identity",
+        "ar": "هوية",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "ids",
+        "ar": "كشف تسلل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.5"
+      },
+      {
+        "en": "infrastructure",
+        "ar": "بنية تحتية",
+        "firstPage": "infra--index",
+        "firstSection": "8"
+      },
+      {
+        "en": "initialization vector, IV",
+        "ar": "متجه التهيئة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "initialization vectors",
+        "ar": "متجهات تهيئة",
+        "firstPage": "tls--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "integrity",
+        "ar": "سلامة",
+        "firstPage": "tls--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "interdomain routing",
+        "ar": "توجيه بين النطاقات",
+        "firstPage": "infra--index",
+        "firstSection": "8"
+      },
+      {
+        "en": "Internet exchange points, IXPs",
+        "ar": "نقاط تبادل الإنترنت",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.1 Authentication and Integrity"
+      },
+      {
+        "en": "Internet Key Exchange, IKE",
+        "ar": "تبادل مفاتيح الإنترنت",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "Internet Routing Registries, IRRs",
+        "ar": "سجلّات توجيه الإنترنت",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.2 Correctness of Routing Information"
+      },
+      {
+        "en": "Internet security",
+        "ar": "أمن الإنترنت",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "intrusion detection systems, IDS",
+        "ar": "نظام كشف التسلّل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.5 Intrusion Detection and Prevention"
+      },
+      {
+        "en": "intrusion prevention systems, IPS",
+        "ar": "نظام منع التسلّل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.5 Intrusion Detection and Prevention"
+      },
+      {
+        "en": "ips",
+        "ar": "منع تسلل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.5"
+      },
+      {
+        "en": "isolation",
+        "ar": "عزل",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "iteration",
+        "ar": "تكرار",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.6 Design for Iteration"
+      },
+      {
+        "en": "Kerberos",
+        "ar": "كيربيروس",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.2 Distribution of Secret Keys"
+      },
+      {
+        "en": "kernel",
+        "ar": "نواة",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.5"
+      },
+      {
+        "en": "key distribution",
+        "ar": "توزيع المفاتيح",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "key distribution center",
+        "ar": "مركز توزيع مفاتيح",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3"
+      },
+      {
+        "en": "Key Distribution Center, KDC",
+        "ar": "مركز توزيع المفاتيح",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.2 Distribution of Secret Keys"
+      },
+      {
+        "en": "keyed-hash message authentication codes",
+        "ar": "مصادقة رسائل بتجزئة مفتاحية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
+      },
+      {
+        "en": "keys",
+        "ar": "مفاتيح",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "known plaintext attack",
+        "ar": "هجوم بالنصّ الصريح المعروف",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "latency",
+        "ar": "زمن استجابة",
+        "firstPage": "principles--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "lateral movement",
+        "ar": "حركة جانبية",
+        "firstPage": "firewall--index",
+        "firstSection": "9.3 Distributed Firewalls"
+      },
+      {
+        "en": "least common mechanism",
+        "ar": "مبدأ أقلّ آليّة مشتركة",
+        "firstPage": "principles--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "least privilege",
+        "ar": "مبدأ أقلّ الامتياز",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "library oses",
+        "ar": "أنظمة تشغيل مكتبية",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.5"
+      },
+      {
+        "en": "longest-prefix match",
+        "ar": "أطول مطابقة للبادئة",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.2 Correctness of Routing Information"
+      },
+      {
+        "en": "malware",
+        "ar": "برمجيات خبيثة",
+        "firstPage": "firewall--index",
+        "firstSection": "9"
+      },
+      {
+        "en": "man-in-the-middle attack",
+        "ar": "هجوم الوسيط",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "master key",
+        "ar": "مفتاح رئيسي",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3 Secret-Key Authentication Protocols"
+      },
+      {
+        "en": "meet-in-the-middle attack",
+        "ar": "هجوم اللقاء في المنتصف",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "message authentication code",
+        "ar": "رمز مصادقة الرسالة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "Message Authentication Code, MAC",
+        "ar": "رمز مصادقة الرسائل",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "message digest",
+        "ar": "بصمة الرسالة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "microsegmentation",
+        "ar": "تجزئة دقيقة",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.4"
+      },
+      {
+        "en": "middleboxes",
+        "ar": "سطاءات",
+        "firstPage": "tls--index",
+        "firstSection": "6.4"
+      },
+      {
+        "en": "minimize secrets",
+        "ar": "تقليل الأسرار",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.3 Open Design"
+      },
+      {
+        "en": "Mobile Core",
+        "ar": "نواة متنقّلة",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.2 Mobile Cellular Network"
+      },
+      {
+        "en": "Mobile Network Operator, MNO",
+        "ar": "مشغّل شبكة الهاتف المتنقّل",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.2 Mobile Cellular Network"
+      },
+      {
+        "en": "modes of operation",
+        "ar": "أنماط تشغيل",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
+      },
+      {
+        "en": "multi-factor authentication",
+        "ar": "مصادقة متعدّدة العوامل",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.1"
+      },
+      {
+        "en": "name resolution",
+        "ar": "حلّ الأسماء",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "name space",
+        "ar": "ضاء أسماء",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "nat",
+        "ar": "ترجمة عناوين شبكة",
+        "firstPage": "systems--index",
+        "firstSection": "7.4.2"
+      },
+      {
+        "en": "Network Address Translation, NAT",
+        "ar": "ترجمة عناوين الشبكة",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
+      },
+      {
+        "en": "network protocols",
+        "ar": "بروتوكولات الشبكة",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "network security",
+        "ar": "أمن الشبكات",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "network underlay",
+        "ar": "طبقة الشبكة السفلية",
+        "firstPage": "firewall--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "nist",
+        "ar": "معهد طني للمعايير تقنية",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3"
+      },
+      {
+        "en": "nonce",
+        "ar": "قيمة غيرية",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "nonrepudiation",
+        "ar": "عدم الإنكار",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4"
+      },
+      {
+        "en": "open design",
+        "ar": "مبدأ التصميم المفتوح",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "out of band",
+        "ar": "خارج النطاق",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "overlay networks",
+        "ar": "شبكات متداخلة",
+        "firstPage": "infra--index",
+        "firstSection": "8.3"
+      },
+      {
+        "en": "packet filter",
+        "ar": "مرشِّح الحزم",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "packet headers",
+        "ar": "ترويسات الحزم",
+        "firstPage": "principles--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "systems--index",
+        "firstSection": "7.3"
+      },
+      {
+        "en": "pairwise master key",
+        "ar": "مفتاح رئيس مزدوج مشترك",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1"
+      },
+      {
+        "en": "Pairwise Master Key",
+        "ar": "مفتاح رئيس مزدوج مشترك",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "pairwise transient key",
+        "ar": "مفتاح عابر مزدوج",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1"
+      },
+      {
+        "en": "Pairwise Transient Key",
+        "ar": "مفتاح عابر مزدوج",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "passkeys",
+        "ar": "مفاتيح مرور",
+        "firstPage": "tls--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "Passkeys",
+        "ar": "مفاتيح مرور",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "patching",
+        "ar": "رقع إصلاح",
+        "firstPage": "infra--index",
+        "firstSection": "8.3"
+      },
+      {
+        "en": "path validation",
+        "ar": "تحقّق من المسارات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "payloads",
+        "ar": "حمولات",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "peer-to-peer",
+        "ar": "من نظير إلى نظير",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.5"
+      },
+      {
+        "en": "perimeter firewall",
+        "ar": "جدار حماية محيط",
+        "firstPage": "firewall--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "perimeter firewalls",
+        "ar": "جدران حماية المحيط",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "perimeter security",
+        "ar": "أمن المحيط",
+        "firstPage": "firewall--index",
+        "firstSection": "9.4 Zero Trust Security"
+      },
+      {
+        "en": "phishing attacks",
+        "ar": "هجمات التصيّد",
+        "firstPage": "systems--index",
+        "firstSection": "7.5 Web Authentication and Passkeys"
+      },
+      {
+        "en": "plaintext",
+        "ar": "نصّ صريح",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1 Principles of Ciphers"
+      },
+      {
+        "en": "port forwarding",
+        "ar": "إعادة توجيه المنافذ",
+        "firstPage": "systems--index",
+        "firstSection": "7.2 Secure Shell"
+      },
+      {
+        "en": "Pre-Shared Key, PSK",
+        "ar": "مفتاح مشترك مسبقًا",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "pre-shared public keys",
+        "ar": "مفاتيح عامة مشتركة مسبقا",
+        "firstPage": "systems--index",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "predistributed keys",
+        "ar": "مفاتيح مُوزَّعة مسبقًا",
+        "firstPage": "key-distro--index",
+        "firstSection": ""
+      },
+      {
+        "en": "prefixes",
+        "ar": "بادئات",
+        "firstPage": "infra--index",
+        "firstSection": "8.1 BGP وأمن التوجيه {#bgp-and-routing-security}"
+      },
+      {
+        "en": "Pretty Good Privacy, PGP",
+        "ar": "خصوصية جيّدة جدًّا",
+        "firstPage": "systems--index",
+        "firstSection": "7.1 Pretty Good Privacy"
+      },
+      {
+        "en": "primitive root",
+        "ar": "جذر أوّلي",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.3 Diffie-Hellman Key Exchange"
+      },
+      {
+        "en": "principals",
+        "ar": "جهات",
+        "firstPage": "systems--index",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "private key",
+        "ar": "مفتاح خاصّ",
+        "firstPage": "crypto--index",
+        "firstSection": "3.3 Public-Key Ciphers"
+      },
+      {
+        "en": "protocol",
+        "ar": "بروتوكول",
+        "firstPage": "key-distro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "protocols",
+        "ar": "بروتوكولات",
+        "firstPage": "crypto--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Provider Edge, PE",
+        "ar": "موجّه حافة المزوّد",
+        "firstPage": "systems--index",
+        "firstSection": "7.4.1 Software-Defined WANs"
+      },
+      {
+        "en": "proxy",
+        "ar": "وكيل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.4"
+      },
+      {
+        "en": "public key",
+        "ar": "مفتاح عام",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "public key certificate",
+        "ar": "شهادة مفتاح عام",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1 Predistribution of Public Keys"
+      },
+      {
+        "en": "public key infrastructure, PKI",
+        "ar": "بنية تحتية للمفاتيح العامة",
+        "firstPage": "infra--index",
+        "firstSection": ""
+      },
+      {
+        "en": "public-key cipher",
+        "ar": "شيفرة المفاتيح العامة",
+        "firstPage": "key-distro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "quantum computing",
+        "ar": "حوسبة كمية",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.6"
+      },
+      {
+        "en": "Radio Access Network, RAN",
+        "ar": "شبكة الوصول الراديوي",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.2 Mobile Cellular Network"
+      },
+      {
+        "en": "record protocol",
+        "ar": "بروتوكول السجلات",
+        "firstPage": "tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "redundancy",
+        "ar": "تكرار",
+        "firstPage": "infra--index",
+        "firstSection": "8.3"
+      },
+      {
+        "en": "Regional Internet Registries, RIRs",
+        "ar": "سجلّات الإنترنت الإقليمية",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "replay attack",
+        "ar": "هجوم إعادة الإرسال",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "replay attacks",
+        "ar": "هجمات إعادة",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "replay prevention",
+        "ar": "وقاية من إعادة الإرسال",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "Resource Public Key Infrastructure",
+        "ar": "بنية تحتية للمفاتيح العامة للموارد",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.2 Correctness of Routing Information"
+      },
+      {
+        "en": "rir",
+        "ar": "سجل إقليمي للإنترنت",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3"
+      },
+      {
+        "en": "route dissemination",
+        "ar": "نشر المسارات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "route leaks",
+        "ar": "تسرّبات المسارات",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.4 Path Validation"
+      },
+      {
+        "en": "Route Origin Authorization, ROA",
+        "ar": "تفويض أصل المسار",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "Route Origin Validation, ROV",
+        "ar": "تحقّق من أصل المسار",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "router",
+        "ar": "موجه",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "routers",
+        "ar": "موجّهات",
+        "firstPage": "infra--index",
+        "firstSection": "8"
+      },
+      {
+        "en": "routing security",
+        "ar": "أمن توجيه",
+        "firstPage": "infra--index",
+        "firstSection": "8.3"
+      },
+      {
+        "en": "Routing Security",
+        "ar": "أمن التوجيه",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "secret passphrase",
+        "ar": "عبارة مرور سرية",
+        "firstPage": "systems--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "secret-key cipher",
+        "ar": "شيفرة المفاتيح السرّية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "Secure Hash Algorithm, SHA",
+        "ar": "خوارزمية التجزئة الآمنة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
+      },
+      {
+        "en": "Secure Shell, SSH",
+        "ar": "بروتوكول الصدفة الآمنة",
+        "firstPage": "systems--index",
+        "firstSection": "7.2 Secure Shell"
+      },
+      {
+        "en": "Secure Socket Layer, SSL",
+        "ar": "طبقة المقابس الآمنة",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1.1 Certificate Authorities"
+      },
+      {
+        "en": "security appliances",
+        "ar": "أجهزة الأمن",
+        "firstPage": "firewall--index",
+        "firstSection": ""
+      },
+      {
+        "en": "security association, SA",
+        "ar": "جمعية الأمن",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "Security Development Lifecycle, SDL",
+        "ar": "دورة حياة التطوير الأمني",
+        "firstPage": "principles--index",
+        "firstSection": "2.4 Best Practices"
+      },
+      {
+        "en": "security parameters index, SPI",
+        "ar": "فهرس معاملات الأمن",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "security properties",
+        "ar": "خصائص الأمان",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "server hello",
+        "ar": "مرحبًا من الخادم",
+        "firstPage": "tls--index",
+        "firstSection": "6.1 Handshake Protocol"
+      },
+      {
+        "en": "session key",
+        "ar": "مفتاح جلسة",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "session keys",
+        "ar": "مفاتيح جلسات",
+        "firstPage": "key-distro--index",
+        "firstSection": ""
+      },
+      {
+        "en": "session resumption",
+        "ar": "استئناف الجلسة",
+        "firstPage": "tls--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "session ticket",
+        "ar": "تذكرة جلسة",
+        "firstPage": "tls--index",
+        "firstSection": "6.3 Session Resumption and Zero RTT Operation"
+      },
+      {
+        "en": "shared secret",
+        "ar": "سرّ مشترك",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "Site-to-Site VPNs",
+        "ar": "من موقع إلى موقع",
+        "firstPage": "systems--index",
+        "firstSection": "7.4 Virtual Private Networks"
+      },
+      {
+        "en": "slow path",
+        "ar": "مسار بطيء",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "software-defined networks",
+        "ar": "شبكات معرفة ببرمجيات",
+        "firstPage": "firewall--index",
+        "firstSection": "9.3"
+      },
+      {
+        "en": "Subscriber Identity Module, SIM",
+        "ar": "وحدة هوية المشترك",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.2 Mobile Cellular Network"
+      },
+      {
+        "en": "subsystems",
+        "ar": "أنظمة رعية",
+        "firstPage": "systems--index",
+        "firstSection": "7"
+      },
+      {
+        "en": "suppress-replay attack",
+        "ar": "هجوم كبح الإعادة",
+        "firstPage": "authentication--index",
+        "firstSection": ""
+      },
+      {
+        "en": "symmetric-key ciphers",
+        "ar": "شيفرات المفاتيح المتماثلة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.2"
+      },
+      {
+        "en": "SYN cookie",
+        "ar": "كعكة SYN",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "SYN Flood",
+        "ar": "فيضان SYN",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
+        "en": "systems approach",
+        "ar": "المنهج المنظومي",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Temporal Key",
+        "ar": "مفتاح زمني",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "threats",
+        "ar": "تهديدات",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "three-way handshake",
+        "ar": "مصافحة ثلاثية",
+        "firstPage": "tls--index",
+        "firstSection": "6.4"
+      },
+      {
+        "en": "ticket",
+        "ar": "تذكرة",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3.1 Kerberos"
+      },
+      {
+        "en": "ticket granting server",
+        "ar": "خادم منح تذاكر",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3"
+      },
+      {
+        "en": "Ticket Granting Server, TGS",
+        "ar": "خادم منح التذاكر",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3.1 Kerberos"
+      },
+      {
+        "en": "time to live, TTL",
+        "ar": "مدة البقاء",
+        "firstPage": "infra--index",
+        "firstSection": "8.2 DNS and Naming Security"
+      },
+      {
+        "en": "timestamp",
+        "ar": "ختم زمني",
+        "firstPage": "authentication--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "TLS",
+        "ar": "أمن طبقة النقل",
+        "firstPage": "infra--index",
+        "firstSection": "8.1"
+      },
+      {
+        "en": "traffic confidentiality",
+        "ar": "سرّية الحركة",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "Transport Layer Security, TLS",
+        "ar": "أمن طبقة النقل",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "transport mode",
+        "ar": "وضع النقل",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "trust anchors",
+        "ar": "مراسي الثقة",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.3 Route Origin Validation"
+      },
+      {
+        "en": "Trusted Computing Base, TCB",
+        "ar": "قاعدة الحوسبة الموثوقة",
+        "firstPage": "principles--index",
+        "firstSection": "2.1 Security Requirements"
+      },
+      {
+        "en": "tunnel mode",
+        "ar": "وضع النفق",
+        "firstPage": "systems--index",
+        "firstSection": "7.3 IP Security"
+      },
+      {
+        "en": "two-factor authentication",
+        "ar": "مصادقة ثنائية العامل",
+        "firstPage": "firewall--index",
+        "firstSection": "9.4"
+      },
+      {
+        "en": "upstream",
+        "ar": "اتجاه الأعلى",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.2"
+      },
+      {
+        "en": "valley-free",
+        "ar": "خالٍ من الوديان",
+        "firstPage": "infra--index",
+        "firstSection": "8.1.5 AS Provider Authorization"
+      },
+      {
+        "en": "vm",
+        "ar": "آلة افتراضية",
+        "firstPage": "systems--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "vpn",
+        "ar": "شبكة خاصة افتراضية",
+        "firstPage": "systems--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "VPN",
+        "ar": "شبكة خاصة افتراضية",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "vulnerabilities",
+        "ar": "ثغرات",
+        "firstPage": "preface--index",
+        "firstSection": ""
+      },
+      {
+        "en": "Web Application Firewall",
+        "ar": "جدار حماية تطبيقات الويب",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
+      },
+      {
+        "en": "web of trust",
+        "ar": "شبكة الثقة",
+        "firstPage": "systems--index",
+        "firstSection": "7.1 Pretty Good Privacy"
+      },
+      {
+        "en": "webauthn",
+        "ar": "مصادقة يب",
+        "firstPage": "systems--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "WebAuthn",
+        "ar": "مصادقة الويب",
+        "firstPage": "systems--index",
+        "firstSection": "7.5 Web Authentication and Passkeys"
+      },
+      {
+        "en": "wildcards",
+        "ar": "محارف بديلة",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "Wired Equivalent Privacy, WEP",
+        "ar": "خصوصية مكافئة للسلك",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi {#wi-fi}"
+      },
+      {
+        "en": "world wide web",
+        "ar": "شبكة عنكبوتية عالمية",
+        "firstPage": "tls--index",
+        "firstSection": "6"
+      },
+      {
+        "en": "zero trust",
+        "ar": "ثقة صفرية",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.2"
+      },
+      {
+        "en": "zero trust networking",
+        "ar": "شبكات خالية من ثقة",
+        "firstPage": "systems--index",
+        "firstSection": "7.4.2"
+      },
+      {
+        "en": "zero trust security",
+        "ar": "أمن الثقة الصفرية",
+        "firstPage": "firewall--index",
+        "firstSection": "9.4 Zero Trust Security"
+      },
+      {
+        "en": "zones",
+        "ar": "مناطق",
+        "firstPage": "principles--index",
+        "firstSection": "2.3.2 Principle of Least Privilege"
+      },
+      {
+        "en": "zones of trust",
+        "ar": "مناطق ثقة",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1 Basic Principles of Firewalls"
       }
     ]
   },
@@ -45287,6 +49958,365 @@
       }
     ]
   },
+  "pgexercises": {
+    "course": "pgexercises",
+    "source": "PG Exercises by Alisdair Owens",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregate",
+        "ar": "دالة تجميع",
+        "firstPage": "aggregates",
+        "firstSection": "8",
+        "note": "the function; تجميع alone is the operation"
+      },
+      {
+        "en": "aggregate function",
+        "ar": "دالة تجميعية",
+        "firstPage": "aggregates--index",
+        "firstSection": "1. Count the number of facilities"
+      },
+      {
+        "en": "aggregate functions",
+        "ar": "دوال تجميعية",
+        "firstPage": "basic--index",
+        "firstSection": "11. Simple aggregation"
+      },
+      {
+        "en": "aggregation",
+        "ar": "تجميع",
+        "firstPage": "aggregates--index",
+        "firstSection": ""
+      },
+      {
+        "en": "alias",
+        "ar": "اسم مستعار",
+        "firstPage": "basic--index",
+        "firstSection": "7. Classify results into buckets"
+      },
+      {
+        "en": "anomalies",
+        "ar": "شذوذ",
+        "firstPage": "arrays--index",
+        "firstSection": ""
+      },
+      {
+        "en": "arrays",
+        "ar": "مصفوفة",
+        "firstPage": "arrays--index",
+        "firstSection": ""
+      },
+      {
+        "en": "boolean",
+        "ar": "منطق بولياني",
+        "firstPage": "basic--index",
+        "firstSection": "3. Control which rows are retrieved"
+      },
+      {
+        "en": "casts",
+        "ar": "تحويل",
+        "firstPage": "date--index",
+        "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
+      },
+      {
+        "en": "clause",
+        "ar": "جملة",
+        "firstPage": "basic",
+        "firstSection": "1",
+        "note": "shares the word with statement, told apart by the qualifier: جملة WHERE"
+      },
+      {
+        "en": "column",
+        "ar": "عمود",
+        "firstPage": "basic",
+        "firstSection": "6",
+        "note": "حقل means a field, not a column"
+      },
+      {
+        "en": "columns",
+        "ar": "أعمدة",
+        "firstPage": "basic--index",
+        "firstSection": "1. Retrieve everything from a table"
+      },
+      {
+        "en": "concatenate",
+        "ar": "دمج النصوص",
+        "firstPage": "joins--index",
+        "firstSection": "5. Produce a list of all members who have used a tennis court"
+      },
+      {
+        "en": "concurrency",
+        "ar": "تزامن",
+        "firstPage": "arrays--index",
+        "firstSection": ""
+      },
+      {
+        "en": "constraint",
+        "ar": "قيد",
+        "firstPage": "updates",
+        "firstSection": "8"
+      },
+      {
+        "en": "correlated subquery",
+        "ar": "استعلام فرعي مترابط",
+        "firstPage": "joins--index",
+        "firstSection": "7. Produce a list of all members, along with their recommender, using no joins."
+      },
+      {
+        "en": "CTEs",
+        "ar": "تعبيرات جدولية شائعة",
+        "firstPage": "recursive--index",
+        "firstSection": "1. Find the upward recommendation chain for member ID 27"
+      },
+      {
+        "en": "Data Manipulation Language",
+        "ar": "لغة معالجة البيانات",
+        "firstPage": "updates--index",
+        "firstSection": ""
+      },
+      {
+        "en": "DB",
+        "ar": "قاعدة بيانات",
+        "firstPage": "joins--index",
+        "firstSection": "1. Retrieve the start times of members' bookings"
+      },
+      {
+        "en": "denormalisation",
+        "ar": "تفكيك تسوية",
+        "firstPage": "joins--index",
+        "firstSection": ""
+      },
+      {
+        "en": "expression",
+        "ar": "تعبير",
+        "firstPage": "joins",
+        "firstSection": "1"
+      },
+      {
+        "en": "foreign key",
+        "ar": "مفتاح أجنبي",
+        "firstPage": "updates",
+        "firstSection": "8"
+      },
+      {
+        "en": "foreign key constraint",
+        "ar": "قيد مفتاح أجنبي",
+        "firstPage": "updates--index",
+        "firstSection": "8. Delete a member from the cd.members table"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "basic",
+        "firstSection": "11",
+        "note": "وظيفة retired"
+      },
+      {
+        "en": "graph",
+        "ar": "بيانات رسومية",
+        "firstPage": "recursive--index",
+        "firstSection": ""
+      },
+      {
+        "en": "grouping",
+        "ar": "تجميع معياري",
+        "firstPage": "aggregates--index",
+        "firstSection": ""
+      },
+      {
+        "en": "index",
+        "ar": "فهرس",
+        "firstPage": "aggregates",
+        "firstSection": "6"
+      },
+      {
+        "en": "inline views",
+        "ar": "عروض مضمّنة",
+        "firstPage": "joins--index",
+        "firstSection": "8. Produce a list of costly bookings, using a subquery"
+      },
+      {
+        "en": "INNER JOIN",
+        "ar": "ربط داخلي",
+        "firstPage": "joins--index",
+        "firstSection": "2. Work out the start times of bookings for tennis courts"
+      },
+      {
+        "en": "interval",
+        "ar": "فترة",
+        "firstPage": "date--index",
+        "firstSection": "6. Work out the number of days in each month of 2012"
+      },
+      {
+        "en": "INTERVALs",
+        "ar": "فترات",
+        "firstPage": "date--index",
+        "firstSection": "2. Subtract timestamps from each other"
+      },
+      {
+        "en": "join",
+        "ar": "ربط",
+        "firstPage": "joins",
+        "firstSection": "1",
+        "note": "دمج kept only where it means merging data"
+      },
+      {
+        "en": "joining",
+        "ar": "ربط",
+        "firstPage": "joins--index",
+        "firstSection": ""
+      },
+      {
+        "en": "non-null",
+        "ar": "غير فارغ",
+        "firstPage": "aggregates--index",
+        "firstSection": "1. Count the number of facilities"
+      },
+      {
+        "en": "normalisation",
+        "ar": "تسوية",
+        "firstPage": "arrays--index",
+        "firstSection": ""
+      },
+      {
+        "en": "null",
+        "ar": "لا شيء",
+        "firstPage": "aggregates",
+        "firstSection": "15",
+        "note": "the keyword stays NULL in code; لا شيء only in prose"
+      },
+      {
+        "en": "pattern matching",
+        "ar": "مطابقة أنماط",
+        "firstPage": "basic--index",
+        "firstSection": "5. Basic string searches"
+      },
+      {
+        "en": "queries",
+        "ar": "استعلامات",
+        "firstPage": "basic--index",
+        "firstSection": "1. Retrieve everything from a table"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "basic",
+        "firstSection": "4"
+      },
+      {
+        "en": "recursive queries",
+        "ar": "استعلامات تعاودية",
+        "firstPage": "recursive--index",
+        "firstSection": ""
+      },
+      {
+        "en": "regular expressions",
+        "ar": "تعبيرات نمطية",
+        "firstPage": "basic--index",
+        "firstSection": "5. Basic string searches"
+      },
+      {
+        "en": "result set",
+        "ar": "مجموعة النتائج",
+        "firstPage": "joins",
+        "firstSection": "7"
+      },
+      {
+        "en": "row",
+        "ar": "صف",
+        "firstPage": "basic",
+        "firstSection": "7",
+        "note": "سطر is a line, سجل is a record"
+      },
+      {
+        "en": "rows",
+        "ar": "صفوف",
+        "firstPage": "basic--index",
+        "firstSection": "3. Control which rows are retrieved"
+      },
+      {
+        "en": "schema",
+        "ar": "مخطط",
+        "firstPage": "basic",
+        "firstSection": "1"
+      },
+      {
+        "en": "sort",
+        "ar": "ترتيب",
+        "firstPage": "aggregates",
+        "firstSection": "15",
+        "note": "فرز retired"
+      },
+      {
+        "en": "statement",
+        "ar": "جملة",
+        "firstPage": "basic",
+        "firstSection": "1",
+        "note": "بيان is a report or a notice, never the SQL statement"
+      },
+      {
+        "en": "string",
+        "ar": "سلسلة نصية",
+        "firstPage": "basic",
+        "firstSection": "5",
+        "note": "qualified forms kept: سلاسل محارف"
+      },
+      {
+        "en": "subqueries",
+        "ar": "استعلامات فرعية",
+        "firstPage": "joins--index",
+        "firstSection": ""
+      },
+      {
+        "en": "subquery",
+        "ar": "استعلام فرعي",
+        "firstPage": "basic",
+        "firstSection": "7"
+      },
+      {
+        "en": "table",
+        "ar": "جدول",
+        "firstPage": "basic",
+        "firstSection": "1"
+      },
+      {
+        "en": "timestamp",
+        "ar": "طابع زمني",
+        "firstPage": "basic--index",
+        "firstSection": "8. Working with dates"
+      },
+      {
+        "en": "timestamps",
+        "ar": "طوابع زمنية",
+        "firstPage": "basic--index",
+        "firstSection": "8. Working with dates"
+      },
+      {
+        "en": "transaction",
+        "ar": "معاملة",
+        "firstPage": "date",
+        "firstSection": "7"
+      },
+      {
+        "en": "UTC",
+        "ar": "التوقيت العالمي المنسّق",
+        "firstPage": "date--index",
+        "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
+      },
+      {
+        "en": "view",
+        "ar": "عرض",
+        "firstPage": "aggregates",
+        "firstSection": "4"
+      },
+      {
+        "en": "window functions",
+        "ar": "دوال النافذة",
+        "firstPage": "aggregates--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "select-star-sql": {
     "course": "select-star-sql",
     "source": "Select Star SQL by Zi Chong Kao",
@@ -46016,6 +51046,155 @@
         "ar": "متغيّرات",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.1"
+      }
+    ]
+  },
+  "sql-mystery": {
+    "course": "sql-mystery",
+    "source": "SQL Murder Mystery by NUKnightLab",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "aggregate function",
+        "ar": "دالة تجميعية",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)",
+        "note": "دالة تجميعية retired"
+      },
+      {
+        "en": "clause",
+        "ar": "جملة",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
+      },
+      {
+        "en": "clue",
+        "ar": "دليل",
+        "firstPage": "walkthrough--index"
+      },
+      {
+        "en": "column",
+        "ar": "عمود",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "crime scene report",
+        "ar": "تقرير مسرح الجريمة",
+        "firstPage": "index--index"
+      },
+      {
+        "en": "data type",
+        "ar": "نوع بيانات",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "index--index"
+      },
+      {
+        "en": "entity relationship diagram",
+        "ar": "مخطط الكيانات والعلاقات",
+        "firstPage": "walkthrough--index"
+      },
+      {
+        "en": "foreign key",
+        "ar": "مفتاح أجنبي",
+        "firstPage": "walkthrough--index"
+      },
+      {
+        "en": "function",
+        "ar": "دالة",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)"
+      },
+      {
+        "en": "join",
+        "ar": "ربط",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "keyword",
+        "ar": "كلمة مفتاحية",
+        "firstPage": "walkthrough--index"
+      },
+      {
+        "en": "null",
+        "ar": "لا شيء",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)",
+        "note": "the keyword stays NULL in code"
+      },
+      {
+        "en": "primary key",
+        "ar": "مفتاح أساسي",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What is an ERD? (ما هو ERD؟)"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "walkthrough--index",
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
+      },
+      {
+        "en": "row",
+        "ar": "صف",
+        "firstPage": "walkthrough--index",
+        "firstSection": "Wait, what is a relational database? (مهلاً، ما هي قاعدة البيانات العلائقية؟)"
+      },
+      {
+        "en": "schema",
+        "ar": "مخطط",
+        "firstPage": "index--index",
+        "firstSection": "The rest is up to you! (والباقي متروك لك!)"
+      },
+      {
+        "en": "schema diagram",
+        "ar": "مخطط البنية",
+        "firstPage": "index--index"
+      },
+      {
+        "en": "sort",
+        "ar": "ترتيب",
+        "firstPage": "walkthrough--index",
+        "firstSection": "SQL Aggregate Functions (دوال التجميع)"
+      },
+      {
+        "en": "SQL Murder Mystery",
+        "ar": "لغز جريمة SQL",
+        "firstPage": "index--index"
+      },
+      {
+        "en": "statement",
+        "ar": "جملة",
+        "firstPage": "index--index",
+        "firstSection": "Exploring the Database Structure (استكشاف بنية قاعدة البيانات)",
+        "note": "أمر and أوامر retired for the SQL statement"
+      },
+      {
+        "en": "table",
+        "ar": "جدول",
+        "firstPage": "index--index",
+        "firstSection": "Exploring the Database Structure (استكشاف بنية قاعدة البيانات)"
+      },
+      {
+        "en": "walkthrough",
+        "ar": "شرح تفصيلي",
+        "firstPage": "index--index"
+      },
+      {
+        "en": "wildcard",
+        "ar": "محرف بديل",
+        "firstPage": "walkthrough--index"
+      },
+      {
+        "en": "witness",
+        "ar": "شاهد",
+        "firstPage": "walkthrough--index"
       }
     ]
   },
