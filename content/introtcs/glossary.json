@@ -1,0 +1,265 @@
+{
+  "course": "introtcs",
+  "source": "Introduction to Theoretical Computer Science (Boaz Barak)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "binary digits",
+      "ar": "رقم ثنائي",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Integer multiplication: an example of an algorithm"
+    },
+    {
+      "en": "bit",
+      "ar": "بت",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "bitmap",
+      "ar": "صورة نقطية",
+      "firstPage": "lec_02_representation--index",
+      "firstSection": "Representing natural numbers"
+    },
+    {
+      "en": "bug",
+      "ar": "علّة",
+      "firstPage": "lec_16_randomized_alg--index",
+      "firstSection": "Probabilistic computation"
+    },
+    {
+      "en": "cellular automata",
+      "ar": "آليات خلوية",
+      "firstPage": "lec_07_other_models--index",
+      "firstSection": "Equivalent models of computation"
+    },
+    {
+      "en": "clause",
+      "ar": "بند",
+      "firstPage": "lec_12_NP--index",
+      "firstSection": "Reducing 3SAT to zero one and quadratic equations"
+    },
+    {
+      "en": "combinatorics",
+      "ar": "عدّاديات أساسية",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "A quick overview of mathematical prerequisites"
+    },
+    {
+      "en": "concatenation",
+      "ar": "دمج",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Special sets"
+    },
+    {
+      "en": "conditional statements",
+      "ar": "جمل شرطية",
+      "firstPage": "lec_03a_computing_every_function--index",
+      "firstSection": "Syntactic sugar, and computing every function"
+    },
+    {
+      "en": "cut",
+      "ar": "قطع",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "NP, NP completeness, and the Cook-Levin Theorem"
+    },
+    {
+      "en": "cycle",
+      "ar": "دورة",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Graphs"
+    },
+    {
+      "en": "Diophantine equations",
+      "ar": "معادلات دوفانتي",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Diophantine equations and the MRDP Theorem"
+    },
+    {
+      "en": "exponential",
+      "ar": "أسّي",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability theory 101"
+    },
+    {
+      "en": "fairness",
+      "ar": "عدالة",
+      "firstPage": "lec_20_alg_society--index",
+      "firstSection": "Algorithms and society"
+    },
+    {
+      "en": "gates",
+      "ar": "بوابات",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "Code as Data, Data as Code"
+    },
+    {
+      "en": "Gaussian",
+      "ar": "غاوصيّ",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability theory 101"
+    },
+    {
+      "en": "geometric",
+      "ar": "هندسي",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability theory 101"
+    },
+    {
+      "en": "incentives",
+      "ar": "حوافز",
+      "firstPage": "lec_20_alg_society--index",
+      "firstSection": "Algorithms and society"
+    },
+    {
+      "en": "independent set",
+      "ar": "مجموعة مستقلّة",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "Examples of functions in $\\mathbf$"
+    },
+    {
+      "en": "induction",
+      "ar": "استدلال",
+      "firstPage": "lec_03a_computing_every_function--index",
+      "firstSection": "User-defined procedures"
+    },
+    {
+      "en": "interactive proofs",
+      "ar": "براهين تفاعلية",
+      "firstPage": "lec_24_proofs--index",
+      "firstSection": "Proofs and algorithms"
+    },
+    {
+      "en": "interpreter",
+      "ar": "مُفسِّر",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Proofs and programs"
+    },
+    {
+      "en": "intractable",
+      "ar": "عسيرة",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Roadmap to the rest of this book"
+    },
+    {
+      "en": "lambda calculus",
+      "ar": "حساب لامدا",
+      "firstPage": "lec_07_other_models--index",
+      "firstSection": "Equivalent models of computation"
+    },
+    {
+      "en": "layering",
+      "ar": "طبقيّة",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Extended example: Topological Sorting"
+    },
+    {
+      "en": "noise",
+      "ar": "ضجيج",
+      "firstPage": "lec_16_randomized_alg--index",
+      "firstSection": "Probabilistic computation"
+    },
+    {
+      "en": "overhead",
+      "ar": "حمولة إضافية",
+      "firstPage": "lec_11_running_time--index",
+      "firstSection": "Modeling running time using RAM Machines / NAND-RAM"
+    },
+    {
+      "en": "parity",
+      "ar": "تكافؤ",
+      "firstPage": "lec_08_uncomputability--index",
+      "firstSection": "Proving the existence of a universal Turing Machine"
+    },
+    {
+      "en": "path",
+      "ar": "مسار",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "A quick overview of mathematical prerequisites"
+    },
+    {
+      "en": "Poisson",
+      "ar": "بواسون",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability theory 101"
+    },
+    {
+      "en": "prime",
+      "ar": "عدد أولي",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Defining \"Proof Systems\""
+    },
+    {
+      "en": "privacy",
+      "ar": "خصوصية",
+      "firstPage": "lec_20_alg_society--index",
+      "firstSection": "Algorithms and society"
+    },
+    {
+      "en": "program",
+      "ar": "برنامج",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "Code as Data, Data as Code"
+    },
+    {
+      "en": "proof",
+      "ar": "برهان",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Defining \"Proof Systems\""
+    },
+    {
+      "en": "pumping lemma",
+      "ar": "لمّة الضخّ",
+      "firstPage": "lec_08a_restricted_models--index",
+      "firstSection": "Restricted computational models"
+    },
+    {
+      "en": "regression",
+      "ar": "انحدار",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability theory 101"
+    },
+    {
+      "en": "replication",
+      "ar": "تكرار",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Integer multiplication: an example of an algorithm"
+    },
+    {
+      "en": "satisfiable",
+      "ar": "مرضية",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "The class $\\mathbf$"
+    },
+    {
+      "en": "simple path",
+      "ar": "مسار بسيط",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Graphs"
+    },
+    {
+      "en": "sound",
+      "ar": "سليم",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Hilbert's Program and Gödel's Incompleteness Theorem"
+    },
+    {
+      "en": "string",
+      "ar": "سلسلة",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Random coins"
+    },
+    {
+      "en": "tuple",
+      "ar": "معطوف",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Sets"
+    },
+    {
+      "en": "well-defined",
+      "ar": "معرَّف جيدًا",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Functions"
+    }
+  ]
+}
