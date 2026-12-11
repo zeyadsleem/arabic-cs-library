@@ -12,7 +12,7 @@
     },
     {
       "en": "Bitonic Sorter",
-      "ar": "مرتِّب بيتوني",
+      "ar": "مرتب بيتوني",
       "firstPage": "ch04_parallel_sorting--index",
       "firstSection": "4",
       "note": "the page writes it as المرتِّب البيتوني (Bitonic Sorter)"
@@ -88,7 +88,7 @@
     },
     {
       "en": "breadth-first search",
-      "ar": "بحث بالعرض أولًا",
+      "ar": "بحث بالعرض أولا",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the counterpart the chapter closes with, the same search with a queue instead of a stack"
@@ -109,7 +109,7 @@
     },
     {
       "en": "ciphertext",
-      "ar": "نص مشفَّر",
+      "ar": "نص مشفر",
       "firstPage": "ch16_public_key_cryptography--index",
       "firstSection": "16",
       "note": "the page glosses it inline as (ciphertext)"
@@ -171,21 +171,21 @@
     },
     {
       "en": "depth-first search",
-      "ar": "بحث بالعمق أولًا",
+      "ar": "بحث بالعمق أولا",
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the page's own term for the search; DepthFirstSearch appears in its pseudocode"
     },
     {
       "en": "directed edge",
-      "ar": "ضلع موجَّه",
+      "ar": "ضلع موجه",
       "firstPage": "ch05_topological_sorting--index",
       "firstSection": "5",
       "note": "the page writes it as أضلاع موجَّهة (directed edges)"
     },
     {
       "en": "directed graph",
-      "ar": "رسم بياني موجَّه",
+      "ar": "رسم بياني موجه",
       "firstPage": "ch09_cycles_in_graphs--index",
       "firstSection": "9",
       "note": "the page glosses it inline as (directed graph)"
@@ -303,7 +303,7 @@
     },
     {
       "en": "limited algebra",
-      "ar": "جبر مقيَّد",
+      "ar": "جبر مقيد",
       "firstPage": "ch16_public_key_cryptography--index",
       "firstSection": "16",
       "note": "the page glosses it inline as (limited algebra); the heading follows it"
@@ -429,7 +429,7 @@
     },
     {
       "en": "random surfer",
-      "ar": "متصفّح عشوائي",
+      "ar": "متصفح عشوائي",
       "firstPage": "ch10_pagerank--index",
       "firstSection": "10",
       "note": "the page glosses it inline as (random surfer), with the article"
@@ -456,7 +456,7 @@
     },
     {
       "en": "secret sharing",
-      "ar": "تشارك السرّ",
+      "ar": "تشارك السر",
       "firstPage": "ch17_share_a_secret--index",
       "firstSection": "17",
       "note": "the إضافة headword: تشارك bare, السرّ keeps its article; the page also writes تشارك الأسرار for several secrets"
@@ -532,7 +532,7 @@
     },
     {
       "en": "strongly connected component",
-      "ar": "مكوّن متصل بقوة",
+      "ar": "مكون متصل بقوة",
       "firstPage": "ch09_cycles_in_graphs--index",
       "firstSection": "9",
       "note": "the page's Arabic for the grouping its heading names; the prose discusses the same cycles"
@@ -559,7 +559,7 @@
     },
     {
       "en": "trapdoor function",
-      "ar": "دالة ذات فخّ",
+      "ar": "دالة ذات فخ",
       "firstPage": "ch14_one_way_functions--index",
       "firstSection": "14",
       "note": "the page glosses it inline as (trapdoor function)"
