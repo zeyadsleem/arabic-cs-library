@@ -7436,7 +7436,7 @@
       },
       {
         "en": "actual parameter",
-        "ar": "وسيط فعليّ",
+        "ar": "المعامل الفعليّ",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -7586,7 +7586,7 @@
       },
       {
         "en": "binary operators",
-        "ar": "معاملات ثنائية",
+        "ar": "العوامل الثنائية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
@@ -7616,7 +7616,7 @@
       },
       {
         "en": "bitwise operators",
-        "ar": "معاملات بتّية",
+        "ar": "العوامل البتّية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -8270,7 +8270,7 @@
       },
       {
         "en": "equality operators",
-        "ar": "مشغّلات مساواة",
+        "ar": "عوامل المساواة",
         "firstPage": "strings--index",
         "firstSection": "Strings"
       },
@@ -8414,7 +8414,7 @@
       },
       {
         "en": "formal parameters",
-        "ar": "وسائط صورية",
+        "ar": "المعاملات الصورية",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -9010,7 +9010,7 @@
       },
       {
         "en": "logical operators",
-        "ar": "معاملات منطقية",
+        "ar": "العوامل المنطقية",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
@@ -9268,13 +9268,13 @@
       },
       {
         "en": "operand",
-        "ar": "مُعامَل",
+        "ar": "المعامَل عليه",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
       {
         "en": "operands",
-        "ar": "مُعامَلات",
+        "ar": "المعامَل عليها",
         "firstPage": "chunks-of-bytecode--index",
         "firstSection": "Chunks of Bytecode"
       },
@@ -9286,7 +9286,7 @@
       },
       {
         "en": "operator",
-        "ar": "مشغّل",
+        "ar": "العامل",
         "firstPage": "scanning--index",
         "firstSection": "Scanning"
       },
@@ -9358,14 +9358,14 @@
       },
       {
         "en": "parameter",
-        "ar": "وسيط",
+        "ar": "المعامل",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
       },
       {
         "en": "parameters",
-        "ar": "وسائط",
+        "ar": "المعاملات",
         "firstPage": "resolving-and-binding--index",
         "firstSection": "Resolving and Binding",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
@@ -9492,7 +9492,7 @@
       },
       {
         "en": "postfix operator",
-        "ar": "مشغّل لاحق",
+        "ar": "العامل اللاحق",
         "firstPage": "functions--index",
         "firstSection": "Functions"
       },
@@ -10494,7 +10494,7 @@
       },
       {
         "en": "unary and binary operators",
-        "ar": "معاملات أحادية والثنائية",
+        "ar": "العوامل الأحادية والثنائية",
         "firstPage": "appendix-i--index",
         "firstSection": "Appendix I"
       },
@@ -10506,7 +10506,7 @@
       },
       {
         "en": "unary operators",
-        "ar": "معاملات أحادية",
+        "ar": "العوامل الأحادية",
         "firstPage": "appendix-ii--index",
         "firstSection": "Appendix Ii"
       },
