@@ -2738,6 +2738,7 @@
     "/book/dive-into-systems/c14-sharedmemory/index/": "quizzes/dive-into-systems-c14-sharedmemory--index.json",
     "/book/dive-into-systems/c15-parallel/index/": "quizzes/dive-into-systems-c15-parallel--index.json",
     "/book/dive-into-systems/c16-appendix-1/index/": "quizzes/dive-into-systems-c16-appendix-1--index.json",
-    "/book/dive-into-systems/c17-appendix-2/index/": "quizzes/dive-into-systems-c17-appendix-2--index.json"
+    "/book/dive-into-systems/c17-appendix-2/index/": "quizzes/dive-into-systems-c17-appendix-2--index.json",
+    "/book/dive-into-systems/c2-depth/index/": "quizzes/dive-into-systems-c2-depth--index.json"
   }
 }
