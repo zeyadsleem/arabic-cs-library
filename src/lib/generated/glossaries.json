@@ -43103,12 +43103,6 @@
         "firstSection": "Processes and memory"
       },
       {
-        "en": "COW",
-        "ar": "نسخ عند الكتابة",
-        "firstPage": "pgfault--index",
-        "firstSection": "Real world: Copy-On-Write"
-      },
-      {
         "en": "critical section",
         "ar": "قسم حرج",
         "firstPage": "lock--index",
