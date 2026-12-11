@@ -114,8 +114,19 @@ export function arabicWordKey(word) {
   return w;
 }
 
+// A section number is not part of a name. A course that numbers its sections and
+// bakes the number into the gloss ("1.6 تمارين", "10.13 تمارين") otherwise reads as
+// two names for one term, and the report can only be cleared by editing a heading
+// that is correct. The number comes off before anything is compared, the same way
+// a heading's numbering does in check-headings.
+const SECTION_NUMBER = /^[\s\u0660-\u0669\d]+(?:\.[\s\u0660-\u0669\d]+)*[.)]?\s+/;
+
+export function stripSectionNumber(text) {
+  return String(text).replace(SECTION_NUMBER, '');
+}
+
 export function arabicKey(text) {
-  return arabicTokens(text).map(arabicWordKey).join(' ');
+  return arabicTokens(stripSectionNumber(text)).map(arabicWordKey).join(' ');
 }
 
 // Pronouns are folded only against a name that already exists for the same
@@ -316,6 +327,15 @@ export function loadSenseSplits(root) {
     ...split,
     keys: new Set(split.senses.map((sense) => sense.key)),
   }));
+}
+
+// True when every name a checker found for one English term is one of the
+// settled senses of that term. Two names are then not a variant, they are two
+// terms, and reporting them is a false positive nobody can clear: both pages are
+// right and the only thing that knows it is the table.
+export function splitCovers(split, keys) {
+  if (!split || !keys.length) return false;
+  return keys.every((key) => split.keys.has(key));
 }
 
 // ---------------------------------------------------- damaged tokens
