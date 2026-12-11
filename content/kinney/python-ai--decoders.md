@@ -26,7 +26,7 @@ source: "https://stevekinney.com/courses/python-ai/decoders"
 
 الفرق الجوهري بين نماذج توليد النص (**decoders، المفكّكات**) ونماذج فهم النص (**encoders، المشفّرات**) هو طريقة رؤيتها للمدخل:
 
-**The encoder (المشفّر، مثل BERT)** يستخدم **bidirectional attention (انتباهًا ثنائي الاتجاه)**. فعند تحليل «sat» في «the cat sat on the mat»، يرى كلًا من «the cat» (قبلها) و«on the mat» (بعدها). مثالي لفهم السياق الكامل.
+**The encoder (المشفّر، مثل BERT)** يستخدم **bidirectional attention (الأقنعة ثنائية الاتجاه)**. فعند تحليل «sat» في «the cat sat on the mat»، يرى كلًا من «the cat» (قبلها) و«on the mat» (بعدها). مثالي لفهم السياق الكامل.
 
 **The decoder (المفكّك، مثل GPT)** يستخدم الـ causal attention. فعند توليد «sat»، لا يرى إلا «the cat» التي سبقتها. ولا يستطيع رؤية المستقبل لأن تلك الكلمات لم توجد بعد.
 
@@ -310,7 +310,7 @@ beam_output = model.generate(
 
 **Batching (التجميع)**: جمّع الـ prompts المتقاربة في الطول لتعظيم الإنتاجية وتقليل هدر الحشو.
 
-**Mixed precision (الدقة المختلطة)**: استخدم fp16/bf16 لاستدلال أسرع على وحدات GPU الحديثة:
+**Mixed precision (الدقة المختلطة، fp16/bf16)**: استخدم fp16/bf16 لاستدلال أسرع على وحدات GPU الحديثة:
 
 ```python
 model = model.half()  # Convert to fp16

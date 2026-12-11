@@ -76,7 +76,7 @@ head_view(attention, tokens=tokenizer.convert_ids_to_tokens(inputs['input_ids'][
 Attention(Q, K, V) = softmax(QK^T / √d_k) V
 ```
 
-يمنع عامل القياس `√d_k` **dot products (مضاريب النقاط)** من النمو إلى حدّ كبير، وهو ما قد يجعل softmax يتشبّع. وبعد الانتباه، تمرّ المخرجات عبر **residual connections (وصلات متبقية)** و**feed-forward networks (شبكات تغذية أمامية)** لمزيد من العمق واللاخطية.
+يمنع عامل القياس `√d_k` **dot products (مضاريب النقاط)** من النمو إلى حدّ كبير، وهو ما قد يجعل softmax يتشبّع. وبعد الانتباه، تمرّ المخرجات عبر **residual connections (الوصلات المتبقية)** و**feed-forward networks (شبكات تغذية أمامية)** لمزيد من العمق واللاخطية.
 
 ## Multi-head attention (الانتباه متعدد الرؤوس)
 
@@ -99,7 +99,7 @@ output = Concat(head_outputs) @ W_O
 
 يتحكّم الـ **masking (إخفاء)** في الـ tokens التي يمكن لكل token أن ينتبه إليها:
 
-**Padding mask (قناع الحشو)** يمنع الـ attention من الوصول إلى الـ tokens المحشوّة في الـ sequences المجمّعة في batches. و**the causal mask (القناع السببي)** يضمن ألا يرى الرمز t الرموز المستقبلية (t+1، t+2، …)، وهو أمر جوهري لـ**autoregressive decoders (فاكّات الترميز الانحدارية التلقائية)**. و**bidirectional attention (الانتباه ثنائي الاتجاه)** يتيح للرموز الانتباه بحرية في الاتجاهين، ويُستخدم في **encoder models (نماذج المشفّرات)** لمهام الفهم.
+**Padding mask (قناع الحشو)** يمنع الـ attention من الوصول إلى الـ tokens المحشوّة في الـ sequences المجمّعة في batches. و**the causal mask (القناع السببي)** يضمن ألا يرى الرمز t الرموز المستقبلية (t+1، t+2، …)، وهو أمر جوهري لـ**autoregressive decoders (فاكّات الترميز الانحدارية التلقائية)**. و**bidirectional attention (الأقنعة ثنائية الاتجاه)** يتيح للرموز الانتباه بحرية في الاتجاهين، ويُستخدم في **encoder models (نماذج المشفّرات)** لمهام الفهم.
 
 يُنفَّذ الـ causal mask بوضع المواضع المستقبلية عند سالب ما لا نهاية قبل تطبيق softmax:
 
@@ -147,7 +147,7 @@ final: [B, T, D]  # After concatenation and projection
 
 **Causal attention (الانتباه السببي)** يقيّد كل موضع بالانتباه إلى نفسه والرموز السابقة فقط، وهو جوهري لنماذج اللغة المعتمدة على **decoder-only (المفكّك فقط)** التي تولّد النص من اليسار إلى اليمين.
 
-**Bidirectional attention (الانتباه ثنائي الاتجاه)** يتيح لكل token رؤية الـ sequence كاملة، وهو معتاد في **encoder stacks (مكدّسات المشفّرات)** في مهام الفهم مثل BERT.
+**Bidirectional attention (الأقنعة ثنائية الاتجاه)** يتيح لكل token رؤية الـ sequence كاملة، وهو معتاد في **encoder stacks (مكدّسات المشفّرات)** في مهام الفهم مثل BERT.
 
 **Cross-attention (الانتباه المتقاطع)** ينتبه من sequence (المفكّك) إلى أخرى (مخرجات المشفّر)، وهو حاسم في **sequence-to-sequence models (نماذج متتالية-إلى-متتالية)** للترجمة أو في النماذج متعددة الوسائط التي تربط النص بالصور.
 

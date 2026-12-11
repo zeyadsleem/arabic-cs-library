@@ -5,14 +5,14 @@ title: "DreamBooth — Personalizing Text-to-Image Models (DreamBooth — تخص
 > **أهم الاستنتاجات**
 >
 > - جهّز من 3 إلى 10 **diverse images (صور متنوّعة)** للـ **instance (الموضوع)** و**unique identifier token (رمز معرّف فريدًا)**
-> - استخدم **prior preservation (الحفاظ على المقدّمات)** بـ**class images (صور الصف)** للحد من **overfitting (فرط التأقلم)**
+> - استخدم **prior preservation (الحفاظ على المقدّمات)** بـ**class images (صور الصف)** للحد من **overfitting (الإفراط في التخصيص)**
 > - ابدأ بـ**learning rates (معدّلات تعلّم)** وعدد خطوات متحفّظ، وراقب **periodic samples (عيّنات دورية)**
 > - فضّل **LoRA** لـ**lightweight composable adapters (مُوصِّلات خفيفة قابلة للتركيب)**؛ أمّا **full fine-tuning (الضبط الدقيق الكامل)** فيثقل
 > - عرّف **evaluation prompts (أوامر التقييم)** عبر الأساليب والوضعيات، وأبقِ البذور ثابتة لضمان عدالة المقارنات
 
 ## Overview (نظرة عامة)
 
-**DreamBooth** تقنية **personalization (تخصيص)** تضبط نموذج **text-to-image (انتشار كامل من النص إلى صورة)** باستخدام قليل من **reference images (صور المرجع)** فحسب، عادةً من 3 إلى 5 صور. فمن خلال ربط رمز معرّف فريد بـ**subject's class (صنف الموضوع)** — مثل «صورة لـ [XYZ] كلب» — يتعلّم النموذج توليد ذلك الموضوع بدقّة في سياقات ووضعيات وإضاءات جديدة. وهذا يتيح تركيب صور عالية الولاء يقودها الموضوع حتى مع بيانات تدريب محدودة جدًّا.
+**DreamBooth** تقنية **personalization (تخصيص)** تضبط نموذج **text-to-image (التوليد من نص إلى صورة)** باستخدام قليل من **reference images (صور المرجع)** فحسب، عادةً من 3 إلى 5 صور. فمن خلال ربط رمز معرّف فريد بـ**subject's class (صنف الموضوع)** — مثل «صورة لـ [XYZ] كلب» — يتعلّم النموذج توليد ذلك الموضوع بدقّة في سياقات ووضعيات وإضاءات جديدة. وهذا يتيح تركيب صور عالية الولاء يقودها الموضوع حتى مع بيانات تدريب محدودة جدًّا.
 
 ## Notebook (دفتر الملاحظات)
 
@@ -246,7 +246,7 @@ print(f"Total number of class images: {len(list(class_images_dir.iterdir()))}")
 
 ### Text encoder (مُرمِّز النص، CLIP)
 
-يعالج الـ **text prompts (الأوامر النصية)** ويضمّها:
+يعالج الـ **text prompts (أوامر نصية)** ويضمّها:
 
 ```python
 text_encoder = CLIPTextModel.from_pretrained(
@@ -391,7 +391,7 @@ def training_function(text_encoder, vae, unet):
 
 يكرّر **training loop (حلقة التدريب)** ما يلي:
 
-1. ترميز الصور إلى الـ **latents (التمثيلات الكامنة)**
+1. ترميز الصور إلى الـ **latents (الكوامن)**
 2. إضافة الضوضاء
 3. التنبّؤ بالضوضاء باستخدام U-Net
 4. حساب الـ **loss (الفقد)** مع الحفاظ على المقدّمات
@@ -470,7 +470,7 @@ image
 
 ### LoRA (التكيّف من الرتبة المنخفضة)
 
-يضيف **matrices (مصفوفات)** صغيرة قابلة للتدريب إلى جانب **frozen weights (الأوزان المجمّدة)**:
+يضيف **matrices (مصفوفتين)** صغيرة قابلة للتدريب إلى جانب **frozen weights (الأوزان المجمّدة)**:
 
 ```python
 from peft import LoraConfig, get_peft_model
