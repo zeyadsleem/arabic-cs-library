@@ -13266,9 +13266,10 @@
       },
       {
         "en": "clause",
-        "ar": "جملة",
-        "firstPage": "sql-intro--index",
-        "firstSection": "Code for CREATE (شيفرة CREATE)"
+        "ar": "بند",
+        "firstPage": "sql-select--index",
+        "firstSection": "1",
+        "note": "a clause is a part of a statement, and the statement is جملة; the two shared one word until it made بند where indistinguishable from a statement"
       },
       {
         "en": "column",
@@ -13346,7 +13347,7 @@
       },
       {
         "en": "null",
-        "ar": "لا شيء",
+        "ar": "قيمة غير معروفة",
         "firstPage": "sql-intro--index",
         "firstSection": "Code for CREATE (شيفرة CREATE)",
         "note": "the keyword stays NULL in code"
@@ -13366,8 +13367,8 @@
       {
         "en": "relationship",
         "ar": "علاقة",
-        "firstPage": "model-vraag-naar-data--index",
-        "firstSection": "Logical data model (نموذج البيانات المنطقي)"
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "1"
       },
       {
         "en": "row",
@@ -13391,7 +13392,8 @@
         "en": "statement",
         "ar": "جملة",
         "firstPage": "sql-intro--index",
-        "firstSection": "Code for CREATE (شيفرة CREATE)"
+        "firstSection": "Code for CREATE (شيفرة CREATE)",
+        "note": "a whole statement; its parts are بنود (clause)"
       },
       {
         "en": "string",
