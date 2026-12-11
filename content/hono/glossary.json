@@ -148,6 +148,13 @@
       "firstSection": "من يستخدم Hono؟"
     },
     {
+      "en": "third-party",
+      "ar": "طرف ثالث",
+      "firstPage": "getting-started--basic",
+      "firstSection": "Using Middleware (استخدام البرمجيات الوسيطة)",
+      "note": "rendered من طرف ثالث; التابع لجهة خارجية was the drift"
+    },
+    {
       "en": "trailing slash",
       "ar": "شرطة مائلة زائدة",
       "firstPage": "middleware-builtin--trailing-slash",
