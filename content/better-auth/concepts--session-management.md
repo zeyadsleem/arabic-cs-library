@@ -510,7 +510,7 @@ export const auth = betterAuth({
 * يستخدم Redis لتخزين بيانات الجلسة وتحديث التخزين المؤقت للكوكيز قبل انتهاء الصلاحية
 * يمكنك إبطال الجلسات من التخزين الثانوي وسيُبطَل التخزين المؤقت للكوكيز عند التحديث
 
-## Customizing Session Response (تخصيص استجابة الجلسة)
+## Customizing Session Response (تخصيص استجابة الجلسة) {#customizing-session-response}
 
 عند استدعاء `getSession` أو `useSession`، تُعاد بيانات الجلسة ككائنَي `user` و`session`. يمكنك تخصيص هذه الاستجابة باستخدام إضافة `customSession`.
 
