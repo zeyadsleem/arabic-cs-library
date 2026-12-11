@@ -22,7 +22,7 @@ source: https://craftinginterpreters.com/
 [part ii]: /book/crafting-interpreters/a-tree-walk-interpreter/index
 [previous chapter]: /book/crafting-interpreters/classes/index
 
-تظهر الـ inheritance في **object-oriented languages (لغات البرمجة الموجّهة للكائنات)** منذ <span
+تظهر الـ inheritance في **object-oriented languages (اللّغات الموجّهة نحو الأشياء)** منذ <span
 name="inherited">أولى</span> لغة منها، وهي [Simula][]. في البداية لاحظ
 كريستن نيغارد وأول يوهان داهل أوجه التشابه بين الأصناف في برامج المحاكاة التي
 كتباها. منحتهما الوراثة وسيلة لإعادة استخدام شيفرة تلك الأجزاء المتشابهة.
