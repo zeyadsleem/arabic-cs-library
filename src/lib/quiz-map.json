@@ -2440,6 +2440,8 @@
     "/book/networks-systems-approach/ch09/index/": "quizzes/networks-systems-approach-ch09--index.json",
     "/book/networks-systems-approach/foreword/index/": "quizzes/networks-systems-approach-foreword--index.json",
     "/book/networks-systems-approach/foreword-1e/index/": "quizzes/networks-systems-approach-foreword-1e--index.json",
-    "/book/networks-systems-approach/preface/index/": "quizzes/networks-systems-approach-preface--index.json"
+    "/book/networks-systems-approach/preface/index/": "quizzes/networks-systems-approach-preface--index.json",
+    "/book/algorithms-unplugged/ch03_fast_sorting/index/": "quizzes/algorithms-unplugged-ch03_fast_sorting--index.json",
+    "/book/algorithms-unplugged/ch04_parallel_sorting/index/": "quizzes/algorithms-unplugged-ch04_parallel_sorting--index.json"
   }
 }
