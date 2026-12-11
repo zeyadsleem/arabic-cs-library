@@ -1028,7 +1028,7 @@ char *strcpy(char *dst, char *src);
 char *strncpy(char *dst, char *src, size_t size);
 ```
 
-استخدام الـ function `strcpy` غير آمن في الحالات التي قد تكون فيها string المصدر أطول من السعة الكلية لstring الوجهة. وفي هذه الحالة، ينبغي استخدام `strncpy`. ويوقف الوسيط `size` الـ function `strncpy` عن نسخ أكثر من `size` محرفاً من string `src` إلى string `dst`. وعندما يكون طول string `src` أكبر من أو يساوي `size`، تنسخ `strncpy` الـ characters `size` الأولى من `src` إلى `dst` ولا تضيف محرفاً فارغاً إلى نهاية `dst`. ونتيجةً لذلك، ينبغي للمبرمج إضافة character فارغ صراحةً إلى نهاية `dst` بعد استدعاء `strncpy`.
+لا يُؤمَن استخدام الـ function `strcpy` عندما يكون string المصدر أطول من السعة الكلية لـ string الوجهة، وفي هذه الحالة ينبغي استخدام `strncpy`. فوسيط `size` في `strncpy` يمنعها من نسخ أكثر من `size` محرفًا من string المصدر `src` إلى string الوجهة `dst`. وعندما يكون طول `src` مساويًا لـ `size` أو أكبر منه، تنسخ `strncpy` المحارف الـ `size` الأولى من `src` إلى `dst`، لكنها لا تضيف محرفًا فارغًا في نهاية `dst`. لذلك ينبغي للمبرمج أن يضيف محرفًا فارغًا صراحةً إلى نهاية `dst` بعد استدعاء `strncpy`.
 
 وفيما يلي بعض الاستخدامات المثالية لهذه الـ functions في program:
 

@@ -1024,7 +1024,7 @@ $ gdb attach 12345 a.out
 
 ### 3.4.3. Following a Process on a Fork (متابعة عملية عند fork) {#_following_a_process_on_a_fork}
 
-عندما ينقّح GDB برنامجاً يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبط GDB لمتابعة (تصحيح) الـ process الأب أو الـ process الفرعية، مع ترك execution الـ process الأخرى دون تأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. ولضبط GDB ليتبع الـ process الفرعية بدلاً من ذلك، استخدم الأمر `set follow-fork-mode`:
+عندما ينقّح GDB برنامجًا يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبطه ليتبع الـ process الأب أو الـ process الفرعية عند التصحيح، تاركًا تنفيذ الـ process الأخرى دون أن يتأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. أما إن أردت أن يتبع الـ process الفرعية بدلًا من ذلك، فاستخدم الأمر `set follow-fork-mode`:
 
 ```
 (gdb) set follow-fork-mode child    # Set gdb to follow child on fork
@@ -1033,9 +1033,9 @@ $ gdb attach 12345 a.out
 (gdb) show follow-fork-mode         # Display gdb's follow mode
 ```
 
-ضبط نقاط توقّف عند استدعاءات `fork()` في الـ program مفيد عندما يريد المستخدم تغيير هذا السلوك أثناء جلسة GDB.
+ضبط نقاط توقّف عند استدعاءات `fork()` في البرنامج مفيد عندما يريد المستخدم تغيير هذا السلوك في أثناء جلسة GDB.
 
-يوضح مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c) طريقة لإتباع كلتا العمليتين عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة `SIGSTOP` لتوقف نفسها صراحةً بعد fork، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل متابعتها.
+ويوضح مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c) طريقة لإتباع العمليتين معًا عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة `SIGSTOP` لتوقف نفسها صراحةً بعده، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل أن تتابع.
 
 ### 3.4.4. Signal Control (التحكم في الإشارات) {#_signal_control}
 
