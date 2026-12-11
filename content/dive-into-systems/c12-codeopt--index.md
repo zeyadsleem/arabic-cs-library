@@ -1,5 +1,5 @@
 ---
-title: "12. تحسين الشيفرة"
+title: "12. Code Optimization (12. تحسين الشيفرة)"
 lang: ar
 source: https://diveintosystems.org/book/C12-CodeOpt/index.html
 ---
