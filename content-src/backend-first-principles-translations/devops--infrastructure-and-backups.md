@@ -1,5 +1,5 @@
 ---
-title: "الآلات والنسخ الاحتياطي وحالة النظام"
+title: "Machine setup, install scripts and backups (الآلات والنسخ الاحتياطي وحالة النظام)"
 ---
 
 ## The one-in-the-morning question (سؤال الساعة الواحدة)

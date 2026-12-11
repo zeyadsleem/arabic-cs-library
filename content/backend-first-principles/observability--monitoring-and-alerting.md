@@ -1,5 +1,5 @@
 ---
-title: "لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا"
+title: "Dashboards, alerts and what deserves a page (لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=720s"
 ---

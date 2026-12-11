@@ -1,5 +1,5 @@
 ---
-title: "الكلفة وخلاصة الجزء الثاني"
+title: "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)"
 ---
 
 ## The limit that decides the design (الحدّ الذي يقرّر التصميم)

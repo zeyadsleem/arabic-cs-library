@@ -1,5 +1,5 @@
 ---
-title: "حلقة الأحداث: خيط واحد لا ينتظر"
+title: "Event loops and callbacks (حلقة الأحداث: خيط واحد لا ينتظر)"
 ---
 
 ## The idea of the event loop (فكرة الحلقة)

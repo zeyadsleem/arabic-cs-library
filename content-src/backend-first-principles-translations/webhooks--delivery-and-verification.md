@@ -1,5 +1,5 @@
 ---
-title: "التسليم والرؤوس والتوقيع"
+title: "Delivery, headers and signatures (التسليم والرؤوس والتوقيع)"
 ---
 
 ## What actually arrives (ما الذي يصل فعلًا)

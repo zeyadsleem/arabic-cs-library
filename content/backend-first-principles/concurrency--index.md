@@ -1,5 +1,5 @@
 ---
-title: "التزامن ليس التوازي"
+title: "Concurrency versus parallelism, IO bound versus CPU bound (التزامن ليس التوازي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=0s"
 ---

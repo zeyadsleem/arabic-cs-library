@@ -1,5 +1,5 @@
 ---
-title: "أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد"
+title: "DNS, the CDN, the browser and the OS (أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد)"
 ---
 
 ## Three levels you keep meeting (ثلاثة مستويات تتكرّر أمامك)

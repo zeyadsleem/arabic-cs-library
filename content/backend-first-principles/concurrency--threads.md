@@ -1,5 +1,5 @@
 ---
-title: "الخيوط: ما تدفعه مقابل التزامن"
+title: "Threads: how the OS schedules them and what they cost (الخيوط: ما تدفعه مقابل التزامن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=1200s"
 ---

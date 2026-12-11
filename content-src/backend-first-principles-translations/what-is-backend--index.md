@@ -1,5 +1,5 @@
 ---
-title: "ما الخلفية، وكيف يصل إليها الطلب"
+title: "What a backend is and how it works (ما الخلفية، وكيف يصل إليها الطلب)"
 ---
 
 ## A simple definition, then the whole picture (تعريفٌ بسيط، ثم صورةٌ كاملة)

@@ -1,5 +1,5 @@
 ---
-title: "الكتابة المشروطة تمنع المحو الصامت"
+title: "Conditional writes and silent overwrites (الكتابة المشروطة تمنع المحو الصامت)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=3800s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الفهارس وثمن القراءة"
+title: "Indexes and the cost of reading (الفهارس وثمن القراءة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=7400s"
 ---

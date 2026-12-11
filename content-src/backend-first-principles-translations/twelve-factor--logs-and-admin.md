@@ -1,5 +1,5 @@
 ---
-title: "logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة"
+title: "Logs as a stream, admin as one-off (logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة)"
 ---
 
 ## The file was only an output format (الملف كان مجرّد صيغة إخراج)

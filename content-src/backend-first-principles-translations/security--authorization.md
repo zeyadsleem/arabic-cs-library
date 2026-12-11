@@ -1,5 +1,5 @@
 ---
-title: "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا"
+title: "Authorization: ownership, roles and default deny (الصلاحيات: الملكية والأدوار والمنع افتراضيًّا)"
 ---
 
 ## Rate limiting authentication is not enough (الحدّ على المصادقة لا يكفي)

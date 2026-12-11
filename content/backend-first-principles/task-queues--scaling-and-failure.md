@@ -1,5 +1,5 @@
 ---
-title: "توسيع العاملين ومعالجة الفشل"
+title: "Scaling workers and handling failure (توسيع العاملين ومعالجة الفشل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=2880s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "رموز حالة الردّ"
+title: "Response status codes (رموز حالة الردّ)"
 lang: ar
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=2331s"
 ---

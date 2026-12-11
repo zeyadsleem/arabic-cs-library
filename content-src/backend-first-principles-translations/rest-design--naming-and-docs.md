@@ -1,5 +1,5 @@
 ---
-title: "الاتساق: أهم صفة في واجهتك"
+title: "Naming, consistency and documentation (الاتساق: أهم صفة في واجهتك)"
 ---
 
 ## Paths that look alike because the meaning is alike (مسارات تتشابه لأن المعنى يتشابه)

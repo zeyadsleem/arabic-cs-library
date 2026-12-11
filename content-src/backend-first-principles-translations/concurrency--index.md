@@ -1,5 +1,5 @@
 ---
-title: "التزامن ليس التوازي"
+title: "Concurrency versus parallelism, IO bound versus CPU bound (التزامن ليس التوازي)"
 ---
 
 ## Waiting is most of the work (الانتظار هو العمل الغالب)

@@ -1,5 +1,5 @@
 ---
-title: "خط الأنابيب داخل المستودع"
+title: "The pipeline in the repository (خط الأنابيب داخل المستودع)"
 ---
 
 ## CI is a practice, not a server (الـ CI ممارسة لا خادم)

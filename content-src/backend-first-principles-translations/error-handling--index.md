@@ -1,5 +1,5 @@
 ---
-title: "أنواع الأخطاء التي تقابل الخلفية"
+title: "The kinds of errors a backend meets (أنواع الأخطاء التي تقابل الخلفية)"
 ---
 
 ## The mindset before the tools (العقلية قبل الأدوات)

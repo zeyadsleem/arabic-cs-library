@@ -1,5 +1,5 @@
 ---
-title: "build، ثم release، ثم run: ثلاث مراحل لا تُخلط"
+title: "Build, release, run (build، ثم release، ثم run: ثلاث مراحل لا تُخلط)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=2900s"
 ---

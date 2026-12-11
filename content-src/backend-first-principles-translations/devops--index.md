@@ -1,5 +1,5 @@
 ---
-title: "من الكود إلى نظام يعمل"
+title: "From code to a running system (من الكود إلى نظام يعمل)"
 ---
 
 ## The gap people call DevOps (الفجوة التي يسمّيها الناس DevOps)

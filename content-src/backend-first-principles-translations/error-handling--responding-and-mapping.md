@@ -1,5 +1,5 @@
 ---
-title: "ما تقوله للمستخدم وما لا تقوله أبدًا"
+title: "Mapping errors to responses, and what not to reveal (ما تقوله للمستخدم وما لا تقوله أبدًا)"
 ---
 
 ## Why one handler: less to forget and less repetition (لماذا معالج واحد: أقل نسيانًا وأقل تكرارًا)

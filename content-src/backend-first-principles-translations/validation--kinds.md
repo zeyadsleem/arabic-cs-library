@@ -1,5 +1,5 @@
 ---
-title: "قيد قاعدة البيانات وحده لا يكفي"
+title: "Syntactic, semantic and type validation (قيد قاعدة البيانات وحده لا يكفي)"
 ---
 
 ## What happens without validation (ما يحدث بلا تحقق)

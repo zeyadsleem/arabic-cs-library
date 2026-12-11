@@ -1,5 +1,5 @@
 ---
-title: "توسيع العاملين ومعالجة الفشل"
+title: "Scaling workers and handling failure (توسيع العاملين ومعالجة الفشل)"
 ---
 
 ## What you must watch (ما يجب أن تراقبه)

@@ -1,5 +1,5 @@
 ---
-title: "من الكود إلى نظام يعمل"
+title: "From code to a running system (من الكود إلى نظام يعمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=0s"
 ---

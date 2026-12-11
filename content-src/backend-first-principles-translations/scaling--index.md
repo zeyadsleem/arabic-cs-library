@@ -1,5 +1,5 @@
 ---
-title: "الزمن والتدفّق والنسب المئوية"
+title: "Latency, throughput and percentiles (الزمن والتدفّق والنسب المئوية)"
 ---
 
 ## The journey of a request (رحلة الطلب)

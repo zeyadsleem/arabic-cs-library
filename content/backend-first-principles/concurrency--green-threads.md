@@ -1,5 +1,5 @@
 ---
-title: "الخيوط الخضراء: مخطِّط اللغة"
+title: "Green threads and the Go runtime scheduler (الخيوط الخضراء: مخطِّط اللغة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=3450s"
 ---

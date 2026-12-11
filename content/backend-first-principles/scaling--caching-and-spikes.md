@@ -1,5 +1,5 @@
 ---
-title: "الكاش والذروة وإبطال ما خزّنته"
+title: "Caching, spikes and invalidation (الكاش والذروة وإبطال ما خزّنته)"
 lang: ar
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=4500s"
 ---

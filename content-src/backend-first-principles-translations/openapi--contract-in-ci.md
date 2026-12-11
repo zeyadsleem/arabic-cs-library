@@ -1,5 +1,5 @@
 ---
-title: "العقد كفحص في خط البناء"
+title: "The contract as a build check (العقد كفحص في خط البناء)"
 ---
 
 ## Six stages from a single file (ست مراحل من ملف واحد)

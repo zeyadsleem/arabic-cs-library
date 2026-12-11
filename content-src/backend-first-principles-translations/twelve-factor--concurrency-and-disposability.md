@@ -1,5 +1,5 @@
 ---
-title: "processes بلا ذاكرة، وdisposability في أي لحظة"
+title: "Processes, scaling and crash-only (processes بلا ذاكرة، وdisposability في أي لحظة)"
 ---
 
 ## Stateless processes (process لا تتذكّر)

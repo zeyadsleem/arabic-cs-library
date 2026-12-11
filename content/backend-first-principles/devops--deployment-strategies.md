@@ -1,5 +1,5 @@
 ---
-title: "بلا توقّف ومع تراجع"
+title: "Zero downtime and rollback (بلا توقّف ومع تراجع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=4100s"
 ---

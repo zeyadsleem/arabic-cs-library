@@ -1,5 +1,5 @@
 ---
-title: "الصيغ النصية والثنائية، وقواعد JSON"
+title: "Text and binary formats, and the rules of JSON (الصيغ النصية والثنائية، وقواعد JSON)"
 lang: ar
 source: "https://www.youtube.com/watch?v=vzg90tY3uM0&t=620s"
 ---
