@@ -123,7 +123,7 @@ classDecl      → "class" IDENTIFIER ( "<" IDENTIFIER )?
 ^code construct-class-ast (2 before, 1 after)
 
 إن لم نحلّل بند صنف أب، فسيكون تعبير الصنف الأب هو `null`. علينا أن نتأكّد من أن
-الجولات اللاحقة تفحص ذلك. وأولى تلك الجولات هي **resolver (المحلّل)**.
+الجولات اللاحقة تفحص ذلك. وأولى تلك الجولات هي **resolver (الحالّ)**.
 
 ^code resolve-superclass (1 before, 2 after)
 
