@@ -347,6 +347,8 @@
     "/book/crypto-101/signature-algorithms/index/": "quizzes/crypto-101-signature-algorithms--index.json",
     "/book/crypto-101/ssl-and-tls/index/": "quizzes/crypto-101-ssl-and-tls--index.json",
     "/book/crypto-101/stream-ciphers/index/": "quizzes/crypto-101-stream-ciphers--index.json",
+    "/book/crypto-101/building-blocks/index/": "quizzes/crypto-101-building-blocks--index.json",
+    "/book/crypto-101/complete-cryptosystems/index/": "quizzes/crypto-101-complete-cryptosystems--index.json",
     "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
     "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
     "/book/cryptopals/set-3/index/": "quizzes/cryptopals-set-3--index.json",
