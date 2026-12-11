@@ -941,6 +941,13 @@
       "firstSection": "3.4"
     },
     {
+      "en": "variation",
+      "ar": "تنويع",
+      "firstPage": "ch05-induction--sec-strong-induction",
+      "firstSection": "5.2",
+      "note": "a variant of a proof or an argument is تنويع, which is what this course means by variation; spread or dispersion is التفاوت, so the five تنويع sites in ch05, ch14 and ch22 are correct as they stand"
+    },
+    {
       "en": "walk",
       "ar": "مشي",
       "firstPage": "ch10-directed-graphs--sec-walks-and-paths",
