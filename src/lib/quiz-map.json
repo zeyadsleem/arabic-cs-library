@@ -1809,6 +1809,7 @@
     "/book/ocaml-manual/ch19/index/": "quizzes/ocaml-manual-ch19--index.json",
     "/book/ocaml-manual/ch20/index/": "quizzes/ocaml-manual-ch20--index.json",
     "/book/ocaml-manual/ch21/index/": "quizzes/ocaml-manual-ch21--index.json",
+    "/book/ocaml-manual/ch22/index/": "quizzes/ocaml-manual-ch22--index.json",
     "/book/ostep/cpu-api/index/": "quizzes/ostep-cpu-api--index.json",
     "/book/ostep/cpu-dialogue/index/": "quizzes/ostep-cpu-dialogue--index.json",
     "/book/ostep/cpu-intro/index/": "quizzes/ostep-cpu-intro--index.json",
