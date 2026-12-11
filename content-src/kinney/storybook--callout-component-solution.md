@@ -1,5 +1,5 @@
 ---
-title: "Implementing a Calllout Component"
+title: "Implementing a Callout Component"
 lang: "en"
 chapter: "storybook"
 slug: "callout-component-solution"
