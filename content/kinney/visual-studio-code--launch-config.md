@@ -174,7 +174,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "runtimeExecutable": "/Users/me/.nvm/versions/node/v16.14.0/bin/node"
 ```
 
-## `attach` Request Type (Specific Properties)** (نوع الطلب `attach` (خصائص خاصة)**)
+## `attach` Request Type (Specific Properties) (نوع الطلب `attach` (خصائص خاصة))
 
 عند استخدام `request: "attach"`، تختلف بعض الخصائص أو يتغيّر معناها:
 

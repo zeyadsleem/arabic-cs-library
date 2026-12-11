@@ -82,13 +82,13 @@ source: https://www.interdb.jp/pg/pgsql06/index.html
 
 وتُوجز هذه الكتل فيما يلي.
 
-** خيار PARALLEL
+**خيار PARALLEL**
 
 يدعم [أمر VACUUM](https://www.postgresql.org/docs/current/sql-vacuum.html) خيار PARALLEL منذ الإصدار 13. وإذا حُدِّد هذا الخيار ووُجدت فهارس متعددة، تُعالَج مرحلتا تفريغ الفهارس وتنظيف الفهارس على التوازي.
 
 تسري هذه الميزة على أمر VACUUM فقط ولا يدعمها التفريغ التلقائي (autovacuum).
 
-** مراحل معالجة التفريغ
+**مراحل معالجة التفريغ**
 
 يحدّد عمود phase في عرض [pg_stat_progress_vacuum](https://www.postgresql.org/docs/current/progress-reporting.html#VACUUM-PROGRESS-REPORTING) المرحلة الحالية لعملية تفريغ نشطة.
 
@@ -144,7 +144,7 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 
 عند اكتمال معالجة التفريغ، يحدّث PostgreSQL جميع الإحصاءات وكتالوجات النظام. كما يزيل الأجزاء غير الضرورية من سجل الالتزام إن أمكن (القسم 6.4).
 
-** المخزن المؤقت الحلقي
+**المخزن المؤقت الحلقي**
 
 تستخدم معالجة التفريغ **مخزناً مؤقتاً حلقياً (ring buffer)**، موضّحاً في القسم 8.4.3. لذلك لا تُخزَّن الصفحات المعالَجة في المخازن المؤقتة المشتركة.
 
@@ -186,7 +186,7 @@ $ ls -la base/16384/18751*
 
 لعملية التجميد، الموضّحة في القسم 5.10.2، نمطان. وللتبسيط، يُشار إلى هذين النمطين بـ**النمط الكسول (lazy mode)** و**النمط المتلهّف (eager mode)**. وينفّذ PostgreSQL العملية بأحد النمطين حسب شروط معيّنة.
 
-** ملاحظة
+**ملاحظة**
 
 يُسمى VACUUM غالباً داخلياً «Lazy VACUUM». غير أن النمط الكسول المعرّف في هذا التوثيق هو نمط من أنماط عملية التجميد.
 
@@ -279,7 +279,7 @@ $$ \begin{align*} 1821 < (150002000 - 150000000) \end{align*} $$
 
 #### Figure 6.7. Relationship between pg_database.datfrozenxid and pg_class.relfrozenxid(s). (الشكل 6.7. العلاقة بين pg_database.datfrozenxid وقيم pg_class.relfrozenxid.)
 
-** كيفية عرض pg_class.relfrozenxid وpg_database.datfrozenxid.
+**كيفية عرض pg_class.relfrozenxid وpg_database.datfrozenxid.**
 
 يعرض الاستعلام الأول أدناه قيم relfrozenxid لجميع العلاقات المرئية في قاعدة البيانات ’testdb’.
 
@@ -315,7 +315,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 (1 row)
 ```
 
-** خيار FREEZE
+**خيار FREEZE**
 
 يجبر أمر VACUUM المزوَّد بخيار FREEZE PostgreSQL على تجميد جميع معرّفات المعاملات في الجداول المحدّدة. ويحدث ذلك في النمط المتلهّف، لكن تُضبط قيمة freezeLimit على OldestXmin (وليس ‘OldestXmin - vacuum_freeze_min_age’).
 
@@ -343,7 +343,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 
 #### Figure 6.9. Removing unnecessary clog files and pages. (الشكل 6.9. إزالة ملفات وصفحات سجل الالتزام غير الضرورية.)
 
-** pg_database.datfrozenxid وملف سجل الالتزام
+**pg_database.datfrozenxid وملف سجل الالتزام**
 
 فيما يلي المخرجات الفعلية لقيمة pg_database.datfrozenxid وملفات سجل الالتزام:
 
@@ -443,7 +443,7 @@ $$ \begin{align*} \text{mod_since_analyze} > \text{autovacuum_analyze_threshold}
 
 فمثلاً، إذا كان في جدول 10,000 صف و1,100 صف معدَّل منذ آخر تحليل، يعمل التفريغ التلقائي لأن:
 
-$$ \begin{align*} 1100 > 50 + 0.1 \times 10000. \end{align*} $$ ** معلومات
+$$ \begin{align*} 1100 > 50 + 0.1 \times 10000. \end{align*} $$ **معلومات**
 
 تحدّد الدالة [relation_needs_vacanalyze()](https://github.com/postgres/postgres/blob/master/src/backend/postmaster/autovacuum.c) ما إذا كانت الجداول الهدف تحتاج إلى عمليات تفريغ أو تحليل.
 
@@ -510,7 +510,7 @@ testdb=# VACUUM tbl;
 - 6.6.1. REPACK (VACUUM FULL)
 - 6.6.2. REPACK CONCURRENTLY
 
-** ملاحظة
+**ملاحظة**
 
 يستخدم REPACK CONCURRENTLY آلية **فك ترميز WAL (WAL decoding)** المستخدمة في النسخ المنطقي (logical replication).
 

@@ -98,7 +98,7 @@ source: "https://stevekinney.com/courses/react-typescript/tsconfig-deep-dive-rea
 **البدائل:**
 
 - `"ESNext"`: أحدث الميزات دائمًا (أقلّ قابلية للتنبّؤ)
-- `"ES2020": أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
+- `"ES2020"`: أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
 
 ### `"lib": ["DOM", "DOM.Iterable", "ES2022"]` (المكتبات)
 
