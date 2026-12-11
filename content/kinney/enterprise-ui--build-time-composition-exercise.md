@@ -155,7 +155,7 @@ graph TD
 
 ## Compare with runtime composition (المقارنة مع التركيب وقت التنفيذ)
 
-فكّر في الفروق بين هذه التهيئة ونهج **federation (الاتحاد)** (federation) من التمرين 1:
+فكّر في الفروق بين هذه التهيئة ونهج **federation (الاتحاد)** من التمرين 1:
 
 | الأمر | runtime (federation) | build time (workspace) |
 | --- | --- | --- |

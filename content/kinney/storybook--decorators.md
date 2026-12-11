@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/storybook/decorators"
 ---
 
-تتيح لك **decorators (المزيّنات)** (decorators) تغليف المكوّن في قصتك بمكوّن آخر. وهذا مفيد في جملة من الحالات.
+تتيح لك **decorators (المزيّنات)** تغليف المكوّن في قصتك بمكوّن آخر. وهذا مفيد في جملة من الحالات.
 
 - أنت تستخدم React ومكوّنك يتوقع أن يُغلَّف في [مزوّد سياق](https://react.dev/learn/passing-data-deeply-with-context#step-3-provide-the-context).
 - تريد تغليف مكوّن ابن داخل مكوّن أب (مثلًا: أنت تصيّر مكوّن عنصر قائمة، لكنك تريد تغليف كل منها في مكوّن القائمة).

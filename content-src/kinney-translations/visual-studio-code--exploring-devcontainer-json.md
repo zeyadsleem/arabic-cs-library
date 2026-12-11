@@ -12,7 +12,7 @@ title: "Exploring devcontainer.json (استكشاف devcontainer.json)"
 
 ## `context`
 
-عند استخدام `dockerFile`، تحدّد هذه الخاصية الاختيارية **build context (سياق البناء)** (build context) لعملية بناء Docker. وهي افتراضيًا المجلد نفسه الذي يضمّ `dockerFile`. ويمكنك تغييرها عند الحاجة.
+عند استخدام `dockerFile`، تحدّد هذه الخاصية الاختيارية **build context (سياق البناء)** لعملية بناء Docker. وهي افتراضيًا المجلد نفسه الذي يضمّ `dockerFile`. ويمكنك تغييرها عند الحاجة.
 
 ## Extensions (الإضافات)
 

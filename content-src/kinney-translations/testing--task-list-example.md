@@ -79,7 +79,7 @@ title: "Building a Task List with Vitest (بناء قائمة مهام باست�
 4. **أعد الهيكلة**: حسّن الشيفرة مع إبقاء الاختبارات ناجحة.
 5. **كرّر**: تابع مع الوظيفة التالية.
 
-غالبًا ما تُسمّى هذه الدورة **Red-Green-Refactor (الأحمر-الأخضر-إعادة الهيكلة)** (Red-Green-Refactor).
+غالبًا ما تُسمّى هذه الدورة **Red-Green-Refactor (الأحمر-الأخضر-إعادة الهيكلة)**.
 
 ### Setting Up React with Vitest (تهيئة React للعمل مع Vitest)
 

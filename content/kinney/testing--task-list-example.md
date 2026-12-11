@@ -81,7 +81,7 @@ source: "https://stevekinney.com/courses/testing/task-list-example"
 4. **أعد الهيكلة**: حسّن الشيفرة مع إبقاء الاختبارات ناجحة.
 5. **كرّر**: تابع مع الوظيفة التالية.
 
-غالبًا ما تُسمّى هذه الدورة **Red-Green-Refactor (الأحمر-الأخضر-إعادة الهيكلة)** (Red-Green-Refactor).
+غالبًا ما تُسمّى هذه الدورة **Red-Green-Refactor (الأحمر-الأخضر-إعادة الهيكلة)**.
 
 ### Setting Up React with Vitest (تهيئة React للعمل مع Vitest) {#setting-up-react-with-vitest}
 
