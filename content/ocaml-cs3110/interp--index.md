@@ -110,7 +110,7 @@ source: https://cs3110.github.io/textbook/chapters/interp/intro.html
 
 *يمكن* أن تكتب محلّلك المعجمي ومحلّلك النحوي بنفسك من الصفر. لكن لغات كثيرة تتضمن أدوات لتوليد المحلّلات المعجمية والنحوية تلقائيًا من أوصاف صورية لصياغة اللغة. وأسلاف كثير من تلك الأدوات هما [lex](https://en.wikipedia.org/wiki/Lex_(software)) و[yacc](https://en.wikipedia.org/wiki/Yacc)، اللذان يولّدان المحلّلات المعجمية والنحوية على الترتيب؛ وقد طوّر lex وyacc في السبعينيات لـ C.
 
-وتوفر OCaml، كجزء من التوزيع القياسي، مولّدي محلّلات معجمية ونحوية يُسميان [ocamllex وocamlyacc](https://ocaml.org/manual/lexyacc.html). وهناك مولّد محلّلات نحوية أحدث يُسمى [menhir](http://gallium.inria.fr/~fpottier/menhir/) متاح عبر opam؛ وهو «متوافق بنسبة 90%» مع ocamlyacc ويوفر دعمًا محسّنًا محسّنًا كثيرًا لتنقيح المحلّلات النحوية المولَّدة.
+وتوفر OCaml، كجزء من التوزيع القياسي، مولّدي محلّلات معجمية ونحوية يُسميان [ocamllex وocamlyacc](https://ocaml.org/manual/lexyacc.html). وهناك مولّد محلّلات نحوية أحدث يُسمى [menhir](http://gallium.inria.fr/~fpottier/menhir/) متاح عبر opam؛ وهو «متوافق بنسبة 90%» مع ocamlyacc ويوفر دعمًا محسّنًا محسّنًا كثيرًا لتصحيح المحلّلات النحوية المولَّدة.
 
 ### 10.2.1. Lexers (المحلّلات المعجمية) {#lexers}
 
