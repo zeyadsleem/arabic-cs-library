@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أيّ سياسات يعرضها `list-attached-role-policies` بعد الإرفاق؟",
       "options": [
-        "سياسة S3 فقط",
-        "سياسة CloudFront",
-        "لا سياسات",
+        "سياسة S3 وحدها فقط",
+        "سياسة CloudFront المرفقة",
+        "لا سياسات إطلاقًا حتى أول استدعاء ناجح للدالة",
         "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة"
       ],
       "answer": [

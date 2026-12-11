@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "إلى أي ARN يجب أن تشير سياسة الدور بدقة؟",
       "options": [
-        "`*`",
-        "ARN الحساب",
+        "`*` لكل الموارد",
+        "ARN الحساب كله",
         "ARN الجدول المحدّد لا `arn:...:table/*`",
-        "ARN الحاوية"
+        "ARN الحاوية وحدها بلا الجدول"
       ],
       "answer": [
         "2"
@@ -27,8 +27,8 @@
       "options": [
         "`dynamodb:GetItem` و`dynamodb:Query` على الجدول المحدّد",
         "`dynamodb:*` على `*`",
-        "`s3:GetObject`",
-        "`lambda:InvokeFunction`"
+        "`s3:GetObject` على الحاوية",
+        "`lambda:InvokeFunction` على الدالة نفسها في الحساب"
       ],
       "answer": [
         "0"

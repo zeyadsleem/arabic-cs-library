@@ -12,7 +12,7 @@
         "سماحًا في كل من identity-based policy وresource-based policy",
         "سماحًا في identity-based فقط",
         "سماحًا في resource-based فقط",
-        "لا سماح على الإطلاق"
+        "لا سماح على الإطلاق بين الحسابات مهما كانت السياسة"
       ],
       "answer": [
         "0"

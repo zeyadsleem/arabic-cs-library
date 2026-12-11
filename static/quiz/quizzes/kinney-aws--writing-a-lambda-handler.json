@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ما نوع المعامل `event`؟",
       "options": [
-        "`S3Event`",
-        "`SQSEvent`",
-        "`APIGatewayProxyEvent`",
+        "`S3Event` من حدث S3",
+        "`SQSEvent` من طابور SQS",
+        "`APIGatewayProxyEvent` لأنه طلب من REST API",
         "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API"
       ],
       "answer": [

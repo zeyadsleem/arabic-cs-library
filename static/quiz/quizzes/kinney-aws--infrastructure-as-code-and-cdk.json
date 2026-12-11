@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "كيف تعرف أن درسًا يستورد حزم v1؟",
       "options": [
-        "إذا استخدم `aws-cdk-lib`",
-        "إذا استخدم `constructs`",
+        "إذا استخدم `aws-cdk-lib` فقط",
+        "إذا استخدم `constructs` وحدها",
         "إذا استورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda`",
-        "إذا استخدم TypeScript"
+        "إذا استخدم TypeScript بلا أي أنواع صريحة في الملف كله"
       ],
       "answer": [
         "2"

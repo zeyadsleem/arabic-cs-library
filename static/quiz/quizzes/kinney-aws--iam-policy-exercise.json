@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "إلى أي معرّف يجب أن تشير distribution ARNs؟",
       "options": [
-        "إلى `Z2FDTNDATAQYW2`",
-        "إلى اسم الحاوية",
+        "إلى `Z2FDTNDATAQYW2` المستخدم في CloudFront",
+        "إلى اسم الحاوية في الحساب",
         "إلى `E1A2B3C4D5E6F7` في الحساب `123456789012`",
-        "إلى `us-east-1` فقط"
+        "إلى `us-east-1` فقط بلا معرّف"
       ],
       "answer": [
         "2"

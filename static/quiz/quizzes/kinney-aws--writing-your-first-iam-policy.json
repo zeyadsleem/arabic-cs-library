@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "على أي مستوى يعمل `s3:ListBucket`؟",
       "options": [
-        "على object ARN",
-        "على الحساب كله",
-        "على التوزيع",
+        "على object ARN لكل كائن على حدة",
+        "على الحساب كله بلا تحديد",
+        "على التوزيع في CloudFront",
         "على bucket ARN لا على objects داخله"
       ],
       "answer": [

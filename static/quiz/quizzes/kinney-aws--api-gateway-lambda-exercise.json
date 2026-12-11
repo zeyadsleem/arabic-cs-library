@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ماذا يقرأ المعالج للتمييز بين GET وPOST؟",
       "options": [
-        "`event.httpMethod`",
-        "`event.path`",
-        "`event.headers`",
+        "`event.httpMethod` كما في REST API القديم",
+        "`event.path` ويقارن اللاحقة",
+        "`event.headers` ويقرأ الترويسة",
         "`event.requestContext.http.method`"
       ],
       "answer": [

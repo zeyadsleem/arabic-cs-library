@@ -26,9 +26,9 @@
       "prompt": "هل يوجد في SDK مكافئ مباشر لـ `aws s3 sync`؟",
       "options": [
         "لا، فهي تسهيل على مستوى CLI يصدر `PutObject`/`DeleteObject` لكل ملف",
-        "نعم، `syncObjects`",
+        "نعم، عبر دالة `syncObjects` في SDK v3 تُقارن الحاوية بالدليل محليًا",
         "نعم، في SDK v2 فقط",
-        "نعم عبر `HeadObject`"
+        "نعم عبر `HeadObject` ومقارنة"
       ],
       "answer": [
         "0"
