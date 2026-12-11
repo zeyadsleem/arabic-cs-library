@@ -551,6 +551,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "input space",
+      "ar": "مساحة إدخال",
+      "firstPage": "chapter_computational_complexity--space_complexity",
+      "firstSection": "2.4"
+    },
+    {
       "en": "insertion point",
       "ar": "نقطة إدراج",
       "firstPage": "chapter_searching--binary_search_insertion",
@@ -561,6 +567,12 @@
       "ar": "ترتيب الإدراج",
       "firstPage": "chapter_introduction--algorithms_are_everywhere",
       "firstSection": "1.1"
+    },
+    {
+      "en": "instruction space",
+      "ar": "مساحة تعليمات",
+      "firstPage": "chapter_computational_complexity--space_complexity",
+      "firstSection": "2.4"
     },
     {
       "en": "iteration",
@@ -737,6 +749,12 @@
       "ar": "درجة خارجية",
       "firstPage": "chapter_graph--graph",
       "firstSection": "9.1"
+    },
+    {
+      "en": "output space",
+      "ar": "مساحة إخراج",
+      "firstPage": "chapter_computational_complexity--space_complexity",
+      "firstSection": "2.4"
     },
     {
       "en": "password storage",
@@ -950,6 +968,12 @@
       "firstSection": "7.2"
     },
     {
+      "en": "stack frame space",
+      "ar": "مساحة إطار مكدس",
+      "firstPage": "chapter_computational_complexity--space_complexity",
+      "firstSection": "2.4"
+    },
+    {
       "en": "stack overflow",
       "ar": "تجاوز سعة المكدس",
       "firstPage": "chapter_computational_complexity--iteration_and_recursion",
@@ -978,6 +1002,12 @@
       "ar": "مصطلح تقني",
       "firstPage": "chapter_preface--suggestions",
       "firstSection": "0.2"
+    },
+    {
+      "en": "temporary space",
+      "ar": "مساحة مؤقتة",
+      "firstPage": "chapter_computational_complexity--space_complexity",
+      "firstSection": "2.4"
     },
     {
       "en": "theoretical estimation",
