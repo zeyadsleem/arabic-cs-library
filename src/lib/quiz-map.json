@@ -1919,6 +1919,7 @@
     "/book/postgres-internals/pgsql10/index/": "quizzes/postgres-internals-pgsql10--index.json",
     "/book/postgres-internals/pgsql11/index/": "quizzes/postgres-internals-pgsql11--index.json",
     "/book/postgres-internals/pgsql12/index/": "quizzes/postgres-internals-pgsql12--index.json",
+    "/book/postgres-internals/pgsqlappendix/index/": "quizzes/postgres-internals-pgsqlappendix--index.json",
     "/book/sicp/c0-frontmatter/index/": "quizzes/sicp-c0-frontmatter--index.json",
     "/book/sicp/c0-frontmatter/shukr-taqdir/": "quizzes/sicp-c0-frontmatter--shukr-taqdir.json",
     "/book/sicp/c0-frontmatter/tamhida-1st/": "quizzes/sicp-c0-frontmatter--tamhida-1st.json",
