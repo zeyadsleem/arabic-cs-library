@@ -1,5 +1,5 @@
 ---
-title: "Initialization and init (التهيئة والطرائق والتزامن)"
+title: "Initialization, Methods and Concurrency (التهيئة والطرائق والتزامن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=2414s"
 ---

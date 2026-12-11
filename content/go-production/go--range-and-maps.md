@@ -1,5 +1,5 @@
 ---
-title: "loop over slices (ranges) (المرور على القطاعات والقوائم)"
+title: "Ranges, Slices and Maps (المرور على القطاعات والقوائم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=11853s"
 ---

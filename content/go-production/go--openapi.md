@@ -1,5 +1,5 @@
 ---
-title: "Introduction (OpenAPI وتوليد التوثيق)"
+title: "OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wqL6h5n0tq0&t=0s"
 ---

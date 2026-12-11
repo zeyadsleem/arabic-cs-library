@@ -1,5 +1,5 @@
 ---
-title: "go.mod file (ملف go.mod وملف main.go)"
+title: "go.mod and main.go (ملف go.mod وملف main.go)"
 ---
 
 ## The first run (أول تشغيل)

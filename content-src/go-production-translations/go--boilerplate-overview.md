@@ -1,5 +1,5 @@
 ---
-title: "Project goal and overview (مشروع القالب: الخطة والحزم)"
+title: "Boilerplate Project: Goal and Packages (مشروع القالب: الخطة والحزم)"
 ---
 
 ## What the boilerplate is, and why we build it (ما هو القالب ولماذا نبنيه)

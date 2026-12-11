@@ -1,5 +1,5 @@
 ---
-title: "Tracing and middleware setup (التتبّع والاتصال بقاعدة البيانات والترحيلات)"
+title: "Tracing, Database Connection and Migrations (التتبّع والاتصال بقاعدة البيانات والترحيلات)"
 ---
 
 ## Distributed tracing (تتبّع متعدّد)

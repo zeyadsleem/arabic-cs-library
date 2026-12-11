@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/database-and-errors",
-  "title": "Database and migration logic (الإعدادات وقاعدة البيانات والتسجيل)",
+  "title": "Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)",
   "version": 1,
   "questions": [
     {

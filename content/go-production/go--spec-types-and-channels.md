@@ -1,5 +1,5 @@
 ---
-title: "Maps and channels (تطابق الأنواع والقنوات)"
+title: "Type Identity and Channels (تطابق الأنواع والقنوات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=1802s"
 ---

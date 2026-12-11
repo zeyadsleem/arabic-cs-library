@@ -1,5 +1,5 @@
 ---
-title: "struct (البنى والمصفوفات)"
+title: "Structs and Arrays (البنى والمصفوفات)"
 ---
 
 ## Defining a struct (تعريف البنية)

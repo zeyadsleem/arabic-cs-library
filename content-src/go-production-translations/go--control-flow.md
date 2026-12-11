@@ -1,5 +1,5 @@
 ---
-title: "loops (الحلقات والشروط والمفاتيح)"
+title: "Loops, Conditions and Switch (الحلقات والشروط والمفاتيح)"
 ---
 
 ## One loop is enough (حلقة واحدة تكفي)

@@ -1,5 +1,5 @@
 ---
-title: "struct (البنى والمصفوفات)"
+title: "Structs and Arrays (البنى والمصفوفات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=7800s"
 ---

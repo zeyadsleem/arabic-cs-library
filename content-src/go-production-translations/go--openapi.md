@@ -1,5 +1,5 @@
 ---
-title: "Introduction (OpenAPI وتوليد التوثيق)"
+title: "OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)"
 ---
 
 ## The first obstacle (العقبة الأولى)

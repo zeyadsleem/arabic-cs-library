@@ -1,5 +1,5 @@
 ---
-title: "anonymous functions (الدوال المجهولة والإغلاقات والطرائق)"
+title: "Anonymous Functions, Closures and Methods (الدوال المجهولة والإغلاقات والطرائق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=12850s"
 ---

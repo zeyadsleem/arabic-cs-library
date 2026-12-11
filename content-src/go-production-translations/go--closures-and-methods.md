@@ -1,5 +1,5 @@
 ---
-title: "anonymous functions (الدوال المجهولة والإغلاقات والطرائق)"
+title: "Anonymous Functions, Closures and Methods (الدوال المجهولة والإغلاقات والطرائق)"
 ---
 
 ## Functions are values (الدوال قيم)

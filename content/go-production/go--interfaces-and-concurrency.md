@@ -1,5 +1,5 @@
 ---
-title: "When to use interfaces (الواجهات والتزامن: متى تحتاجهما فعلًا)"
+title: "When You Need Interfaces and Concurrency (الواجهات والتزامن: متى تحتاجهما فعلًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wqL6h5n0tq0&t=1051s"
 ---

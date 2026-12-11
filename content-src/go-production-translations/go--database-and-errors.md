@@ -1,5 +1,5 @@
 ---
-title: "Database and migration logic (الإعدادات وقاعدة البيانات والتسجيل)"
+title: "Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)"
 ---
 
 ## Configuration: what is imposed and what is chosen (الإعدادات: ما يُفرَض وما يُختار)

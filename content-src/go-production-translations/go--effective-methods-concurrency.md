@@ -1,5 +1,5 @@
 ---
-title: "Initialization and init (التهيئة والطرائق والتزامن)"
+title: "Initialization, Methods and Concurrency (التهيئة والطرائق والتزامن)"
 ---
 
 ## Initialisation order (ترتيب التهيئة)

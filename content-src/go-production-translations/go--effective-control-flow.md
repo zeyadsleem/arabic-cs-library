@@ -1,5 +1,5 @@
 ---
-title: "Semicolon insertion rules (بنى التحكّم في Go الفعّالة)"
+title: "Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)"
 ---
 
 ## Names: a final detail (الأسماء: تفصيل أخير)

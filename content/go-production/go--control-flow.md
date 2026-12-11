@@ -1,5 +1,5 @@
 ---
-title: "loops (الحلقات والشروط والمفاتيح)"
+title: "Loops, Conditions and Switch (الحلقات والشروط والمفاتيح)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=5824s"
 ---

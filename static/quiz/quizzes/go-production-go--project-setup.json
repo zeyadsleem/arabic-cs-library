@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/project-setup",
-  "title": "Project structure and monorepo (إعداد المستودع وبنية المجلدات)",
+  "title": "Project Setup and Folder Structure (إعداد المستودع وبنية المجلدات)",
   "version": 1,
   "questions": [
     {

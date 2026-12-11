@@ -1,5 +1,5 @@
 ---
-title: "Semicolon insertion rules (بنى التحكّم في Go الفعّالة)"
+title: "Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=1072s"
 ---

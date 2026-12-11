@@ -1,5 +1,5 @@
 ---
-title: "Project structure and monorepo (إعداد المستودع وبنية المجلدات)"
+title: "Project Setup and Folder Structure (إعداد المستودع وبنية المجلدات)"
 ---
 
 ## From an empty folder (من مجلد فارغ)

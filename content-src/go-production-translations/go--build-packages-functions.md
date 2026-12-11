@@ -1,5 +1,5 @@
 ---
-title: "UTF - 8 (البناء والحزم والدوال)"
+title: "Build, Packages and Functions (البناء والحزم والدوال)"
 ---
 
 ## Why the greeting is written in Chinese (لماذا كُتبت التحية بالصينية)

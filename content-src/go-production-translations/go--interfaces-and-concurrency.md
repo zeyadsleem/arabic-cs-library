@@ -1,5 +1,5 @@
 ---
-title: "When to use interfaces (الواجهات والتزامن: متى تحتاجهما فعلًا)"
+title: "When You Need Interfaces and Concurrency (الواجهات والتزامن: متى تحتاجهما فعلًا)"
 ---
 
 ## Squeezing the boilerplate (ضغط «الشيفرة الاصطلاحية»)

@@ -1,5 +1,5 @@
 ---
-title: "Database and migration logic (الإعدادات وقاعدة البيانات والتسجيل)"
+title: "Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=2850s"
 ---

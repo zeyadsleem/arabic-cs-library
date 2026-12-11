@@ -1,5 +1,5 @@
 ---
-title: "loop over slices (ranges) (المرور على القطاعات والقوائم)"
+title: "Ranges, Slices and Maps (المرور على القطاعات والقوائم)"
 ---
 
 ## range على القطاع

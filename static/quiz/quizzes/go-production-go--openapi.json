@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/openapi",
-  "title": "Introduction (OpenAPI وتوليد التوثيق)",
+  "title": "OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)",
   "version": 1,
   "questions": [
     {

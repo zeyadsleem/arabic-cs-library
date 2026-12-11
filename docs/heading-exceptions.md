@@ -25,8 +25,15 @@ it. So the rule is narrowed, once, for that class of course.
 ### go-production
 
 - 37 pages, 226 headings, 0 violations: every heading now carries both halves, so
-  this course no longer needs the exception. Page titles take their English half
-  from the lesson's own title in the source frontmatter.
+  this course no longer needs the exception.
+- Page titles: 20 take their English half from the lesson's own title in the
+  source frontmatter. In 17 the source's title slot holds a caption fragment
+  ("UTF - 8" on the build, packages and functions lesson; "Semicolon insertion
+  rules" on the effective-control-flow one) or names one of the page's three
+  subjects ("struct", "defer"). Those 17 are written from the lesson's own Arabic
+  title and the page's own vocabulary, under two rules: every English word in the
+  title appears in that page's body, and the title names every subject the Arabic
+  half names.
 - Where the English comes from: the term each page's own body uses (`constructor`,
   `maps`, `selector`, `sync.Mutex`), and, where the course's subject is documented,
   the document's own heading (Names, Commentary, Formatting, Semicolons,

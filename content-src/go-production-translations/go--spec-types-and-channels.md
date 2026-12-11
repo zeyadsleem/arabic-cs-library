@@ -1,5 +1,5 @@
 ---
-title: "Maps and channels (تطابق الأنواع والقنوات)"
+title: "Type Identity and Channels (تطابق الأنواع والقنوات)"
 ---
 
 ## Maps in the specification (القوائم في المواصفة)
