@@ -1118,7 +1118,8 @@
       "en": "grouping",
       "ar": "أقواس",
       "firstPage": "representing-code--index",
-      "firstSection": "Representing Code"
+      "firstSection": "Representing Code",
+      "note": "الأقواس is the grouping node (a parenthesized expression); the act of grouping expressions is التجميع — see the senses table in docs/term-variants.md"
     },
     {
       "en": "growable array",
