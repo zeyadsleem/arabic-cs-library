@@ -627,45 +627,45 @@ FROM Authors CROSS JOIN Publishers
 
 ## Key Terms (المصطلحات الأساسية)
 
-- **aggregate function (الدالة التجميعية):** تُعيد قيمًا تلخيصية
+- **aggregate function (الدالة التجميعية)**: تُعيد قيمًا تلخيصية
 
 - **ASC:** الترتيب التصاعدي
 
-- **conversion function (دالة التحويل):** تحوّل نوع بيانات إلى آخر
+- **conversion function (دالة التحويل)**: تحوّل نوع بيانات إلى آخر
 
-- **cross join (الدمج التقاطعي):** حاصل ضرب يجمع جدولين
+- **cross join (الدمج التقاطعي)**: حاصل ضرب يجمع جدولين
 
-- **date function (دالة التاريخ):** تعرض معلومات عن التواريخ والأوقات
+- **date function (دالة التاريخ)**: تعرض معلومات عن التواريخ والأوقات
 
-- **DELETE statement (عبارة DELETE):** تحذف صفوفًا من مجموعة سجلات
+- **DELETE statement (عبارة DELETE)**: تحذف صفوفًا من مجموعة سجلات
 
 - **DESC:** الترتيب التنازلي
 
-- **full outer join (الدمج الخارجي الكامل):** ينص على إرجاع الصفوف حتى إن لم يستوفِ صف من أي من الجدولين معايير الاختيار
+- **full outer join (الدمج الخارجي الكامل)**: ينص على إرجاع الصفوف حتى إن لم يستوفِ صف من أي من الجدولين معايير الاختيار
 
 - **GROUP BY:** يُستخدم لإنشاء صف مخرَج واحد لكل مجموعة، وينتج قيمًا تلخيصية للأعمدة المختارة
 
-- **inner join (الدمج الداخلي):** يربط جدولين على عمود من نوع البيانات نفسه
+- **inner join (الدمج الداخلي)**: يربط جدولين على عمود من نوع البيانات نفسه
 
-- **INSERT statement (عبارة INSERT):** تضيف صفوفًا إلى جدول
+- **INSERT statement (عبارة INSERT)**: تضيف صفوفًا إلى جدول
 
-- **left outer join (الدمج الخارجي الأيسر):** ينص على إرجاع كل الصفوف الخارجية اليسرى
+- **left outer join (الدمج الخارجي الأيسر)**: ينص على إرجاع كل الصفوف الخارجية اليسرى
 
-- **mathematical function (الدالة الرياضية):** تنفّذ عمليات على بيانات عددية
+- **mathematical function (الدالة الرياضية)**: تنفّذ عمليات على بيانات عددية
 
-- **right outer join (الدمج الخارجي الأيمن):** يشمل كل الصفوف من الجدول الأيمن التي لم تستوفِ الشرط المحدَّد
+- **right outer join (الدمج الخارجي الأيمن)**: يشمل كل الصفوف من الجدول الأيمن التي لم تستوفِ الشرط المحدَّد
 
-- **SELECT statement (عبارة SELECT):** تُستخدم للاستعلام عن البيانات في قاعدة البيانات
+- **SELECT statement (عبارة SELECT)**: تُستخدم للاستعلام عن البيانات في قاعدة البيانات
 
-- **string function (دالة النصوص):** تنفّذ عمليات على سلاسل المحارف أو البيانات الثنائية أو التعبيرات
+- **string function (دالة النصوص)**: تنفّذ عمليات على سلاسل المحارف أو البيانات الثنائية أو التعبيرات
 
-- **system function (دالة النظام):** تُعيد قطعة معلومات خاصة من قاعدة البيانات
+- **system function (دالة النظام)**: تُعيد قطعة معلومات خاصة من قاعدة البيانات
 
-- **text and image functions (دوال النصوص والصور):** تنفّذ عمليات على بيانات النصوص والصور
+- **text and image functions (دوال النصوص والصور)**: تنفّذ عمليات على بيانات النصوص والصور
 
-- **UPDATE statement (عبارة UPDATE):** تغيّر البيانات في الصفوف القائمة إما بإضافة بيانات جديدة وإما بتعديل بيانات قائمة
+- **UPDATE statement (عبارة UPDATE)**: تغيّر البيانات في الصفوف القائمة إما بإضافة بيانات جديدة وإما بتعديل بيانات قائمة
 
-- **wildcard (المحرف البديل):** يتيح للمستخدم مطابقة الحقول التي تحتوي حروفًا معيّنة
+- **wildcard (المحرف البديل)**: يتيح للمستخدم مطابقة الحقول التي تحتوي حروفًا معيّنة
 
 
 SELECT type AS ‘Type’, MIN(price) AS ‘Minimum Price’ FROM Books WHERE royalty > 10 GROUP BY type
@@ -1007,7 +1007,7 @@ SELECT Price, (price * 1.1) AS ‘New Price’, title FROM Books SELECT ‘Squar
 
 وعلى رغم أن المقارنة تكون عادةً بالتساوي – أي بقيم متطابقة تماماً – فإنه يمكن أيضاً تحديد أنواع أخرى من عمليات الضمّ. وفيما يلي وصف لجميع عمليات الضمّ المختلفة، مثل الضمّ الخارجي الأيسر (left outer join) والأيمن (right outer join) والمتقاطع (cross join).
 
-## Inner join (الضمّ الداخلي)
+## Inner join (الدمج الداخلي)
 
 يربط الضمّ الداخلي جدولين على عمود لهما نوع البيانات نفسه. ولا تُعاد إلا الصفوف التي تتطابق فيها قيم العمودين؛ أما الصفوف غير المتطابقة فتُهمَل.
 
@@ -1019,7 +1019,7 @@ SELECT jobs.job_id, job_desc FROM jobs INNER JOIN Employees ON employee.job_id =
 
 SELECT authors.au_fname, authors.au_lname, books.royalty, title FROM authorsINNER JOIN titleauthor ON authors.au_id=titleauthor.au_id INNER JOIN books ON titleauthor.title_id=books.title_id GROUP BY authors.au_lname, authors.au_fname, title, title.royalty ORDER BY authors.au_lname
 
-## Left outer join (الضمّ الخارجي الأيسر)
+## Left outer join (الدمج الخارجي الأيسر)
 
 يحدد الضمّ الخارجي الأيسر أن جميع الصفوف الخارجية اليسرى ستُعاد. وتُدرَج في مجموعة النتائج جميع الصفوف من الجدول الأيسر التي لم تستوفِ الشرط المحدَّد، وتضبط أعمدة الإخراج من الجدول الآخر على NULL.
 
@@ -1031,7 +1031,7 @@ SELECT publishers.pub_name, books.title FROM Publishers LEFT OUTER JOIN Books On
 
 SELECT publishers.pub_name, books.title FROM Publishers, Books WHERE publishers.pub_id *= books.pub_id
 
-## Right outer join (الضمّ الخارجي الأيمن)
+## Right outer join (الدمج الخارجي الأيمن)
 
 يشمل الضمّ الخارجي الأيمن في مجموعة نتائجه جميع الصفوف من الجدول الأيمن التي لم تستوفِ الشرط المحدّد. وتضبط أعمدة الإخراج المقابلة للجدول الآخر على NULL.
 
@@ -1043,7 +1043,7 @@ SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor
 
 SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor, authors WHERE titleauthor.au_id =* authors.au_id ORDERY BY au_lname
 
-## Full outer join (الضمّ الخارجي الكامل)
+## Full outer join (الدمج الخارجي الكامل)
 
 يحدد الضمّ الخارجي الكامل أنه إذا لم يطابق صف من أي من الجدولين معايير الاختيار، فإن الصف يُدرَج في مجموعة النتائج، وتضبط أعمدة الإخراج فيه المقابلة للجدول الآخر على NULL.
 
@@ -1051,7 +1051,7 @@ SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor
 
 SELECT books.title, publishers.pub_name, publishers.province FROM Publishers FULL OUTER JOIN Books ON books.pub_id = publishers.pub_id WHERE (publishers.province <> “BC” and publishers.province <> “ON”) ORDER BY books.title_id
 
-## Cross join (الضمّ المتقاطع)
+## Cross join (الدمج التقاطعي)
 
 الضمّ المتقاطع هو حاصل ضرب يجمع جدولين. وتعيد هذه العملية الضمّ نفس الصفوف التي لو لم تُحدَّد جملة WHERE. فمثلًا:
 
