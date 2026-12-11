@@ -117,26 +117,60 @@ source: https://introtcs.org/
 
 في حالتنا، ستستخدم $M$ الأبجدية $\{ 0,1,\triangleright, \varnothing, \times \}$ وستكون لها $k=11$ حالة. ورغم أن الحالات أرقام بين $0$ و$k-1$ فحسب، فسنعطيها التسميات التالية لتسهيل القراءة:
 
-```table
----
-caption: ''
-alignment: ''
-table-width: ''
-id: ''
----
-State, Label
-0, `START`
-1,`RIGHT_0`
-2,`RIGHT_1`
-3,`LOOK_FOR_0`
-4,`LOOK_FOR_1`
-5,`RETURN`
-6,`OUTPUT_0`
-7,`OUTPUT_1`
-8,`0_AND_BLANK`
-9,`1_AND_BLANK`
-10,`BLANK_AND_STOP`
-```
+<table dir="ltr">
+<thead>
+<tr>
+<th>State</th>
+<th>Label</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td><code>START</code></td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>RIGHT_0</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>RIGHT_1</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>LOOK_FOR_0</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>LOOK_FOR_1</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>RETURN</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>OUTPUT_0</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>OUTPUT_1</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>0_AND_BLANK</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>1_AND_BLANK</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>BLANK_AND_STOP</code></td>
+</tr>
+</tbody>
+</table>
 
 
 
@@ -440,20 +474,38 @@ __القيم الافتراضية.__ نحتاج إلى عرفٍ إضافي وا�
 وسنُظهر التكافؤ أدناه، لكن يمكنك أن ترى بالفعل كيف تقابل مكوّنات آلات تورينج مكوّنات برامج NAND-TM بعضها ببعض:
 
 
-```table
----
-caption: 'Turing Machine and NAND-TM analogs'
-alignment: 'LL'
-table-width: '1/1'
-id: TMvsNANDTMtable
----
-**Turing Machine** | **NAND-TM program**
-*State:* single register that takes values in $[k]$ | *Scalar variables:* Several variables such as `foo`, `bar` etc.. each taking values in $\{0,1\}$.
-*Tape:* One tape containing values in a finite set $\Sigma$. Potentially infinite but $T[t]$ defaults to $\varnothing$ for all locations $t$ that have not been accessed. | *Arrays:* Several arrays such as `Foo`, `Bar` etc.. for each such array `Arr` and index $j$, the value of `Arr` at position $j$ is either $0$ or $1$. The value defaults to $0$ for position that have not been written to.
-*Head location:* A number $i\in \mathbb{N}$ that encodes the position of the head. | *Index variable:* The variable `i` that can be used to access the arrays.
-*Accessing memory:* At every step the Turing machine has access to its local state, but can only access the tape at the position of the current head location. | *Accessing memory:* At every step a NAND-TM program has access to all the scalar variables, but can only access the arrays at the location `i` of the index variable
-*Control of location:* In each step the machine can move the head location by at most one position. | *Control of index variable:* In each iteration of its main loop the program can modify the index `i` by at most one.
-```
+**Turing Machine and NAND-TM analogs**
+
+<table dir="ltr" id="TMvsNANDTMtable">
+<thead>
+<tr>
+<th><strong>Turing Machine</strong></th>
+<th><strong>NAND-TM program</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>State:</em> single register that takes values in $[k]$</td>
+<td><em>Scalar variables:</em> Several variables such as <code>foo</code>, <code>bar</code> etc.. each taking values in $\{0,1\}$.</td>
+</tr>
+<tr>
+<td><em>Tape:</em> One tape containing values in a finite set $\Sigma$. Potentially infinite but $T[t]$ defaults to $\varnothing$ for all locations $t$ that have not been accessed.</td>
+<td><em>Arrays:</em> Several arrays such as <code>Foo</code>, <code>Bar</code> etc.. for each such array <code>Arr</code> and index $j$, the value of <code>Arr</code> at position $j$ is either $0$ or $1$. The value defaults to $0$ for position that have not been written to.</td>
+</tr>
+<tr>
+<td><em>Head location:</em> A number $i\in \mathbb{N}$ that encodes the position of the head.</td>
+<td><em>Index variable:</em> The variable <code>i</code> that can be used to access the arrays.</td>
+</tr>
+<tr>
+<td><em>Accessing memory:</em> At every step the Turing machine has access to its local state, but can only access the tape at the position of the current head location.</td>
+<td><em>Accessing memory:</em> At every step a NAND-TM program has access to all the scalar variables, but can only access the arrays at the location <code>i</code> of the index variable</td>
+</tr>
+<tr>
+<td><em>Control of location:</em> In each step the machine can move the head location by at most one position.</td>
+<td><em>Control of index variable:</em> In each iteration of its main loop the program can modify the index <code>i</code> by at most one.</td>
+</tr>
+</tbody>
+</table>
 
 
 ### Examples (أمثلة)
@@ -624,17 +676,29 @@ MODANDJUMP(X_nonblank[i],X_nonblank[i])
 وسنتنقّل بحرّية بين وصف خوارزمية على أنها آلة تورينج أو أنها برنامج NAND-TM (وكذلك بعض نماذج الحوسبة المكافئة الأخرى التي سنراها في [chapequivalentmodels](#chapequivalentmodels){.ref} وما بعدها).
 
 
-```table
----
-caption: 'Specification vs Implementation formalisms'
-alignment: 'LL'
-table-width: ''
-id: specvsimp
----
-*Setting* ; *Specification* ; *Implementation*
-_Finite computation_ ; __Functions__ mapping $\{0,1\}^n$ to $\{0,1\}^m$ ; __Circuits__, __Straightline programs__
-_Infinite computation_ ; __Functions__ mapping $\{0,1\}^*$ to $\{0,1\}$ or to $\{0,1\}^*$. ; __Algorithms__, __Turing Machines__, __Programs__
-```
+**Specification vs Implementation formalisms**
+
+<table dir="ltr" id="specvsimp">
+<thead>
+<tr>
+<th><em>Setting</em></th>
+<th><em>Specification</em></th>
+<th><em>Implementation</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Finite computation</em></td>
+<td><strong>Functions</strong> mapping $\{0,1\}^n$ to $\{0,1\}^m$</td>
+<td><strong>Circuits</strong>, <strong>Straightline programs</strong></td>
+</tr>
+<tr>
+<td><em>Infinite computation</em></td>
+<td><strong>Functions</strong> mapping $\{0,1\}^*$ to $\{0,1\}$ or to $\{0,1\}^*$.</td>
+<td><strong>Algorithms</strong>, <strong>Turing Machines</strong>, <strong>Programs</strong></td>
+</tr>
+</tbody>
+</table>
 
 
 ## NAND-TM syntactic sugar (السكر النحوي في NAND-TM)

@@ -1025,29 +1025,70 @@ $$f(v) = \begin{cases}f'(v)+1 & v \neq v_0 \\ 0 & v=v_0 \end{cases}\;.$$
 كما أنّ هذه الاصطلاحات لا تُغني عن الحاجة إلى التصريح بنوع الشيء الذي يشيره كلّ متغيّر جديد صراحةً.
 
 
-```table
----
-caption: 'Conventions for identifiers in this book'
-alignment: LL
-table-width: 1/3
-id: notationtable
----
-*Identifier*	*Often denotes object of type*
-$i$,$j$,$k$,$\ell$,$m$,$n$	Natural numbers (i.e., in $\mathbb{N} = \{0,1,2,\ldots \}$)
-$\epsilon,\delta$	Small positive real numbers  (very close to $0$)
-$x,y,z,w$	Typically strings in $\{0,1\}^*$ though sometimes numbers or other objects. We often identify an object with its representation as a string.
-$G$	A _graph_. The set of $G$'s vertices is typically denoted by $V$. Often $V=[n]$. The set of $G$'s edges is typically denoted by $E$.
-$S$	Set
-$f,g,h$	Functions. We often (though not always) use lowercase identifiers for _finite functions_, which map  $\{0,1\}^n$ to $\{0,1\}^m$ (often $m=1$).
-$F,G,H$	Infinite (unbounded input) functions mapping $\{0,1\}^*$ to $\{0,1\}^*$ or $\{0,1\}^*$ to $\{0,1\}^m$ for some $m$. Based on context, the identifiers $G,H$ are sometimes used to denote functions and sometimes graphs.
-$A,B,C$	Boolean circuits
-$M,N$	Turing machines
-$P,Q$	Programs
-$T$	A function mapping $\mathbb{N}$ to $\mathbb{N}$ that corresponds to a time bound.
-$c$	A positive number (often an unspecified constant; e.g.,  $T(n)=O(n)$ corresponds to the existence of $c$ s.t. $T(n) \leq c \cdot n$ every $n>0$). We sometimes use $a,b$ in a similar way.
-$\Sigma$	Finite set (often used as the _alphabet_ for a set of strings).
-```
-{#notationtable}
+**Conventions for identifiers in this book**
+
+<table dir="ltr" id="notationtable">
+<thead>
+<tr>
+<th><em>Identifier</em></th>
+<th><em>Often denotes object of type</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$i$,$j$,$k$,$\ell$,$m$,$n$</td>
+<td>Natural numbers (i.e., in $\mathbb{N} = \{0,1,2,\ldots \}$)</td>
+</tr>
+<tr>
+<td>$\epsilon,\delta$</td>
+<td>Small positive real numbers  (very close to $0$)</td>
+</tr>
+<tr>
+<td>$x,y,z,w$</td>
+<td>Typically strings in $\{0,1\}^*$ though sometimes numbers or other objects. We often identify an object with its representation as a string.</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>A <em>graph</em>. The set of $G$'s vertices is typically denoted by $V$. Often $V=[n]$. The set of $G$'s edges is typically denoted by $E$.</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>Set</td>
+</tr>
+<tr>
+<td>$f,g,h$</td>
+<td>Functions. We often (though not always) use lowercase identifiers for <em>finite functions</em>, which map  $\{0,1\}^n$ to $\{0,1\}^m$ (often $m=1$).</td>
+</tr>
+<tr>
+<td>$F,G,H$</td>
+<td>Infinite (unbounded input) functions mapping $\{0,1\}^*$ to $\{0,1\}^*$ or $\{0,1\}^*$ to $\{0,1\}^m$ for some $m$. Based on context, the identifiers $G,H$ are sometimes used to denote functions and sometimes graphs.</td>
+</tr>
+<tr>
+<td>$A,B,C$</td>
+<td>Boolean circuits</td>
+</tr>
+<tr>
+<td>$M,N$</td>
+<td>Turing machines</td>
+</tr>
+<tr>
+<td>$P,Q$</td>
+<td>Programs</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>A function mapping $\mathbb{N}$ to $\mathbb{N}$ that corresponds to a time bound.</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>A positive number (often an unspecified constant; e.g.,  $T(n)=O(n)$ corresponds to the existence of $c$ s.t. $T(n) \leq c \cdot n$ every $n>0$). We sometimes use $a,b$ in a similar way.</td>
+</tr>
+<tr>
+<td>$\Sigma$</td>
+<td>Finite set (often used as the <em>alphabet</em> for a set of strings).</td>
+</tr>
+</tbody>
+</table>
 
 
 
