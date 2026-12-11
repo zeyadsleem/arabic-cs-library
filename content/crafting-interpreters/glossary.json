@@ -95,7 +95,7 @@
     },
     {
       "en": "associativity",
-      "ar": "ارتباطية",
+      "ar": "الارتباطية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -149,7 +149,7 @@
     },
     {
       "en": "benchmarks",
-      "ar": "معايير",
+      "ar": "مقاييس الأداء",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -587,7 +587,7 @@
     },
     {
       "en": "control flow",
-      "ar": "تحكّم في التنفيذ",
+      "ar": "تدفّق التحكّم",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2829,7 +2829,7 @@
     },
     {
       "en": "syntactic sugar",
-      "ar": "سكّر صياغوي",
+      "ar": "السكّر الصياغوي",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
