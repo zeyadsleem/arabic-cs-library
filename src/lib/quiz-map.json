@@ -2728,6 +2728,7 @@
     "/book/dive-into-systems/c1-intro/index/": "quizzes/dive-into-systems-c1-intro--index.json",
     "/book/dive-into-systems/c3-debug/index/": "quizzes/dive-into-systems-c3-debug--index.json",
     "/book/dive-into-systems/c4-binary/index/": "quizzes/dive-into-systems-c4-binary--index.json",
-    "/book/dive-into-systems/c5-arch/index/": "quizzes/dive-into-systems-c5-arch--index.json"
+    "/book/dive-into-systems/c5-arch/index/": "quizzes/dive-into-systems-c5-arch--index.json",
+    "/book/dive-into-systems/c7-x86-64/index/": "quizzes/dive-into-systems-c7-x86-64--index.json"
   }
 }
