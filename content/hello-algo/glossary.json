@@ -178,6 +178,24 @@
       "firstSection": "6"
     },
     {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "heap sort",
+      "ar": "ترتيب كومة",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "heapify",
+      "ar": "تعديل كومة",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
       "en": "height",
       "ar": "ارتفاع",
       "firstPage": "chapter_tree--binary_tree",
@@ -227,6 +245,18 @@
       "note": "the chapter's own rendering is عامل الحِمل; the summary and hash_collision used معامل الحمولة and السبر for probing, and were brought onto this rendering"
     },
     {
+      "en": "max heap",
+      "ar": "كومة عظمى",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "min heap",
+      "ar": "كومة صغرى",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
       "en": "multiple hashing",
       "ar": "تجزئة متعددة",
       "firstPage": "chapter_hashing--hash_collision",
@@ -256,6 +286,12 @@
       "ar": "شجرة ثنائية تامة",
       "firstPage": "chapter_tree--binary_tree",
       "firstSection": "7.1"
+    },
+    {
+      "en": "priority queue",
+      "ar": "طابور أولوية",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
     },
     {
       "en": "probing",
@@ -293,6 +329,12 @@
       "ar": "إطار مكدس",
       "firstPage": "chapter_tree--binary_tree_traversal",
       "firstSection": "7.2"
+    },
+    {
+      "en": "top-k problem",
+      "ar": "مسألة أعلى k",
+      "firstPage": "chapter_heap--top_k",
+      "firstSection": "8.3"
     },
     {
       "en": "unidirectionality",
