@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/python-ai/attention-mechanism"
 
 يتيح الـ **attention (الانتباه)** للنماذج موازنة العلاقات بين الرموز لبناء **context-aware representations (تمثيلات واعية بالسياق)**. فحين تقرأ «The cat sat on the mat»، يعرف دماغك فورًا أن «sat» مرتبطة بـ«cat» (الفاعل الذي جلس) وبـ«mat» (المكان الذي جلس عليه). وتمنح آلية الـ attention النماذج القدرة نفسها على فهم العلاقات بين الكلمات، مهما تباعدت.
 
-## Notebook (الدفتر)
+## Notebook (دفتر الملاحظات)
 
 اطّلع على الدفتر المرافق: [آلية الانتباه](https://colab.research.google.com/drive/1m9LFBM2Ncl_k-wMHUYJ-7ltxyhLpM7Br?usp=sharing)
 

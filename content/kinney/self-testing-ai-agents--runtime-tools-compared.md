@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/runtime-tools-co
 
 كلها تتيح للوكيل التفاعل مع متصفّح. وهي ليست قابلة للتبادل. وهذا الدرس دليل ميداني لأي واحدة تمدّ يدك إليها.
 
-## The short version (النسخة القصيرة)
+## The short version (النسخة المختصرة)
 
 إن أردت جدولًا تلقى عليه نظرة:
 
