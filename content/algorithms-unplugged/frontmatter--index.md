@@ -12,7 +12,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 الناشر: Springer-Verlag Berlin Heidelberg، 2011
 
-## In This Book (ما في هذا الجزء)
+## Contents (ما في هذا الجزء)
 
 - [تصدير](/book/algorithms-unplugged/preface/index) — كلمة المحرّرين عن الكتاب ومضمونه.
 - [الجزء الأول: البحث والترتيب](/book/algorithms-unplugged/part1/index) — البحث الثنائي، وترتيب البيانات بالإدراج وبالطرق السريعة والمتوازية، وترتيب المهام طوبولوجيًّا، والبحث في النصوص، واستكشاف المتاهات بالرسوم البيانية، وPageRank في الشبكة العنكبوتية العالمية.
