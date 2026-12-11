@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/loader-functions-posts-page",
+  "title": "دوالّ التحميل: صفحة المنشورات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-loader",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُجلب البيانات في loader بدل useEffect؟",
+      "options": [
+        "لأن useEffect لا يعمل إلا في المكوّنات المعرَّفة داخل ملفّات المسارات",
+        "لأن الدالّة تُستدعى قبل التصيير فتكون البيانات جاهزة عند أول رسم",
+        "لأن loader يعيد البيانات إلى المتصفّح فيخزّنها بين الجلسات تلقائياً",
+        "لأن useEffect يمنع تقسيم الشيفرة على مستوى المسار في الموجّه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الخيار loader في تعريف المسار، وهو دالّة تُستدعى قبل التصيير وتعيد ما يحتاجه المسار من بيانات» ثم «البيانات تُطلب في أقرب وقت ممكن، فتكون جاهزة عند أول تصيير»"
+    },
+    {
+      "id": "loader-input",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي لا تستقبله دالّة التحميل؟",
+      "options": [
+        "سياق الموجّه الذي مرّره مسار الجذر",
+        "معاملات المسار المقروءة من العنوان مثل postId",
+        "معلومات عن المسار نفسه من نوعه ومساره",
+        "معاملات البحث (search params)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أما معاملات البحث (search params) فلا تصل إلى الدالّة. لو فكّكت الكائن وكتبت search لما وجدت له»"
+    },
+    {
+      "id": "before-load",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما دور beforeLoad في هذا الدرس؟",
+      "options": [
+        "إعادة التوجيه وبناء سياق خاصّ بالمسار",
+        "جلب بيانات الصفحة قبل تصيير مكوّنها",
+        "التحقّق من معاملات البحث قبل وصولها للمُحمِّل",
+        "تسجيل زمن كل تنقّل في أدوات المطوّر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ثم على beforeLoad ودورها في إعادة التوجيه وفي بناء سياق خاصّ بالمسار»"
+    },
+    {
+      "id": "read-output",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي خُطّاف يُقرأ ناتج المُحمِّل في المكوّن؟",
+      "options": [
+        "Route.useRouteContext()",
+        "useSearch() من حزمة الموجّه",
+        "Route.useLoaderData()",
+        "useParams() من مكتبة React Router"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وأخيرًا نربطها بمسار /posts ونقرأ ناتجها في المكوّن بالخُطّاف Route.useLoaderData()»"
+    }
+  ]
+}
