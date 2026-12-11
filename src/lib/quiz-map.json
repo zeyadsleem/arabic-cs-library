@@ -1858,6 +1858,7 @@
     "/book/ostep/vmm-intro/index/": "quizzes/ostep-vmm-intro--index.json",
     "/book/postgres-internals/pgsql01/index/": "quizzes/postgres-internals-pgsql01--index.json",
     "/book/postgres-internals/pgsql02/index/": "quizzes/postgres-internals-pgsql02--index.json",
+    "/book/postgres-internals/pgsql03/index/": "quizzes/postgres-internals-pgsql03--index.json",
     "/book/postgres-internals/pgsql04/index/": "quizzes/postgres-internals-pgsql04--index.json",
     "/book/postgres-internals/pgsql05/index/": "quizzes/postgres-internals-pgsql05--index.json",
     "/book/postgres-internals/pgsql06/index/": "quizzes/postgres-internals-pgsql06--index.json",
