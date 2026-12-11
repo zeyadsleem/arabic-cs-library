@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«**execution plan (خطة التنفيذ)** أو **explain plan (خطة الشرح)** تمثيل قابل للتنفيذ لعبارة SQL.»"
+      "explanation": "«**execution plan (خطة التنفيذ)** أو **explain plan (خطة الشرح)** تمثيل قابل للتنفيذ لجملة SQL.»"
     }
   ]
 }

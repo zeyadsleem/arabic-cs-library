@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«سبق أي عبارة SQL بـ`explain plan for` لتخزين تفاصيل خطة التنفيذ في جداول الشرح.»"
+      "explanation": "«سبق أي جملة SQL بـ`explain plan for` لتخزين تفاصيل خطة التنفيذ في جداول الشرح.»"
     },
     {
       "id": "db2-systools",

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-mysql-sorting-grouping/index",
-  "title": "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الترتيب والتجميع»)",
+  "title": "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الفرز والتجميع»)",
   "version": 1,
   "questions": [
     {
@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.»"
+      "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الفرز والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.»"
     }
   ]
 }
