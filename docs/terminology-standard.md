@@ -143,6 +143,11 @@ To check a ref before you merge it, `bash scripts/premerge-check.sh [ref]` runs 
 same test against that ref in a throwaway worktree, where HEAD and the tree agree.
 It exits non-zero when the ref does not build its own content, which is the state
 where merging it drops a drift into your branch that your course cannot repair.
+The worktree has no dependencies of its own: the script links the current
+checkout's `node_modules` into it, and refuses to report a verdict at all when
+there is none, because a worktree without dependencies fails every build and would
+read as a broken ref. Exit 2 means the script could not answer, not that the ref
+is bad.
 
 ### A pull request with no CI run
 

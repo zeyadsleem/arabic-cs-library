@@ -32,6 +32,15 @@ if ! git rev-parse --verify --quiet "$ref" >/dev/null; then
   exit 2
 fi
 
+# The worktree has no node_modules of its own and the build scripts cannot run
+# without one. Without this guard a fresh clone produces a fake red that looks
+# exactly like a ref that does not build its own content, which is the one
+# answer this script must never get wrong.
+if [ ! -d node_modules ]; then
+  echo "premerge: no node_modules in $(pwd). Run pnpm install --frozen-lockfile first; a worktree without dependencies fails every build and would read as a broken ref." >&2
+  exit 2
+fi
+
 sha="$(git rev-parse --short "$ref")"
 tree="$(mktemp -d "${TMPDIR:-/tmp}/premerge-XXXXXX")"
 cleanup() {
@@ -41,9 +50,14 @@ cleanup() {
 trap cleanup EXIT
 
 git worktree add --detach "$tree" "$ref" >/dev/null 2>&1
-# The worktree has no node_modules of its own. Pointing it at this checkout's
-# keeps the run to a few seconds; the test only reads the tree it is given.
+# Point the worktree at this checkout's dependencies instead of installing a
+# second copy: the test only reads the tree it is given, and the lockfile is the
+# same one this checkout was installed from.
 ln -s "$(pwd)/node_modules" "$tree/node_modules"
+if [ ! -e "$tree/node_modules" ]; then
+  echo "premerge: linking node_modules into $tree failed; refusing to report a verdict" >&2
+  exit 2
+fi
 
 echo "==> $ref ($sha): do the generated pages match a build from their sources?"
 if ( cd "$tree" && node --test tests/generated-content.test.mjs ); then
