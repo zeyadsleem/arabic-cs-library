@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -111,7 +111,7 @@ python setup.py <span class="hljs-built_in">test</span> || \
 <ul>
 <li><em>سحب الشيفرة وتحديثها:</em> في المشاريع الكبيرة، قد يكون سحب نسخة جديدة من شيفرة المصدر مكلفًا من حيث عرض النطاق والوقت. وعادةً تحدّث أنظمة التكامل المستمر نسخة عمل قائمة في مكانها، في لا يُرسَل سوى الفروق منذ التحديث السابق. ومقابلًا لهذا التوفير، على النظام أن يتابع نسخة العمل ويعرف كيف يحدّثها، وهو ما يعني عادةً تكاملًا لا يقلّ عن الحد الأدنى مع نظام تحكّم بالإصدارات.</li>
 <li><em>build recipes المجرّدة:</em> يجب كتابة <strong>configure/build/test (ضبط/بناء/اختبار)</strong> للبرمجية المعنية. وستكون الأوامر الأساسية مختلفة في الغالب بين أنظمة التشغيل المختلفة، مثل Mac OS X مقابل Windows مقابل UNIX، ما يعني إمّا الحاجة إلى كتابة وصفات متخصّصة (وهي تسبّب أخطاء محتملة أو انفصالًا عن بيئة البناء الفعلية) أو إلزام نظام إعداد التكامل المستمر بتوفير مستوى مناسب من التجريد للوصفات.</li>
-<li><em>تخزين حالة السحب/البناء/الاختبار:</em> قد يكون من المرغوب تخزين تفاصيل السحب (الملفات المحدَّثة، وإصدار الشيفرة) والبناء (التحذيرات أو الأخطاء) والاختبار (تغطية الشيفرة، والأداء، واستهلاك الذاكرة) واستخدامها في تحليل لاحق. ويمكن استخدام هذه النتائج للإجابة عن أسئلة عبر معماريات البناء المختلفة (هل أثّر آخر <strong>check-in (إيداع)</strong> تأثيرًا ملموسًا في الأداء على معمارية بعينها؟) أو عبر الزمن (هل تغيّرت تغطية الشيفرة تغيّرًا كبيرًا خلال الشهر الماضي؟). وكما في وصفة البناء، فإن آليات هذا النوع من الاستبطان وأنواع بياناته تكون خاصة عادةً بالمنصّة أو بنظام البناء.</li>
+<li><em>تخزين حالة السحب/البناء/الاختبار:</em> قد يكون من المرغوب تخزين تفاصيل السحب (الملفات المحدَّثة، وإصدار الشيفرة) والبناء (التحذيرات أو الأخطاء) والاختبار (تغطية الشيفرة، والأداء، واستهلاك الذاكرة) واستخدامها في تحليل لاحق. ويمكن استخدام هذه النتائج للإجابة عن أسئلة عبر معماريات البناء المختلفة (هل أثّر آخر <strong>check-in (تسجيل)</strong> تأثيرًا ملموسًا في الأداء على معمارية بعينها؟) أو عبر الزمن (هل تغيّرت تغطية الشيفرة تغيّرًا كبيرًا خلال الشهر الماضي؟). وكما في وصفة البناء، فإن آليات هذا النوع من الاستبطان وأنواع بياناته تكون خاصة عادةً بالمنصّة أو بنظام البناء.</li>
 <li><em>حزم الإصدار:</em> قد تنتج البناءات حزمًا ثنائية أو غيرها من النواتج التي يجب إتاحتها خارجيًا. فمثلًا قد يريد المطوّرون الذين لا يملكون وصولًا مباشرًا إلى آلة البناء اختبار آخر بناء على معمارية محدّدة؛ ولغرض ذلك يحتاج نظام التكامل المستمر إلى القدرة على نقل نواتج البناء إلى مستودع مركزي.</li>
 <li><em>بناء معماريات متعدّدة:</em> لأن أحد أهداف التكامل المستمر هو البناء على معماريات متعدّدة لاختبار الوظائف عبر المنصّات، قد تحتاج برمجيات التكامل المستمر إلى تتبّع المعمارية الخاصة بكل آلة بناء، وربط البناءات ونتائجها بكل عميل.</li>
 <li><em>إدارة الموارد:</em> إذا كانت خطوة بناء ما كثيفة الاستهلاك للموارد على آلة واحدة، فقد يفضّل نظام التكامل المستمر تشغيلها بشروط. فمثلًا قد تنتظر البناءات حتى خلوّ الآلة من بناءات أو مستخدمين آخرين، أو تؤجَّل حتى يبلغ حِمل المعالج أو الذاكرة حدًّا معيّنًا.</li>
@@ -209,7 +209,7 @@ python setup.py <span class="hljs-built_in">test</span> || \
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -217,8 +217,8 @@ python setup.py <span class="hljs-built_in">test</span> || \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

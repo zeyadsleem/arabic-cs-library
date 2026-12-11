@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -84,7 +84,7 @@
 <p><strong>أهم الاستنتاجات</strong></p>
 <ul>
 <li>يزيل Stable Diffusion <strong>noise (التشويش)</strong> من الـ <strong>latents (الكوامن)</strong> المشروطة بالنص؛ ويفكّ <strong>VAE</strong> ترميزها إلى <strong>pixels (بكسلات)</strong></li>
-<li>يوازن <strong>classifier-free guidance (التوجيه بلا مصنّف)</strong> بين الالتزام بالـ <strong>prompts (الأوامر)</strong> والواقعية (اضبط <strong>CFG</strong>)</li>
+<li>يوازن <strong>classifier-free guidance (التوجيه بلا مصنّف)</strong> بين الالتزام بالـ <strong>prompts (التوجيه)</strong> والواقعية (اضبط <strong>CFG</strong>)</li>
 <li>تقايض الـ <strong>schedulers (المجدولات)</strong> بين السرعة والتفاصيل؛ وعدد الخطوات يتفاعل مع اختيار المجدول</li>
 <li>استخدم <strong>valid latent resolutions (دقّات كامنة صالحة، مضاعفات)</strong>، وصُغ <strong>positive/negative prompts (أوامر إيجابية/سلبية)</strong>، واضبط الـ <strong>seeds (البذور)</strong></li>
 <li>حسّن الذاكرة: <strong>efficient attention (انتباه فعّال)</strong>، والـ <strong>slicing (التقطيع)</strong>، وصيغة channels-last، والـ <strong>mixed precision (دقة مختلطة)</strong></li>
@@ -149,7 +149,7 @@ image
 <p>تُنشئ نماذج الانتشار الصور بإزالة الضوضاء تدريجيًا من أنماط عشوائية:</p>
 <p><strong>Forward process (العملية الأمامية)</strong>: خذ صورة واضحة وأضف إليها الضوضاء تدريجيًا حتى تصبح ضوضاء عشوائية خالصة.</p>
 <p><strong>Reverse process (العملية العكسية)</strong>: درّب نموذجًا على عكس ذلك—ابدأ بالضوضاء وأزلها تدريجيًا لإنشاء صورة.</p>
-<p>سُمّيت شبكة U-Net بهذا الاسم بسبب <strong>architecture (معماريتها)</strong> على شكل حرف U: فلديها <strong>downsampling path (مسار لتقليل الدقة)</strong> (يحلّل الصورة المشوّشة على <strong>scales (مقاييس)</strong> متعدّدة)، و<strong>bottleneck (عنق زجاجة)</strong> (يفهم السياق الكلي)، و<strong>upsampling path (مسار لزيادة الدقة)</strong> (يعيد بناء الصورة محسّنًا إياها خطوة بخطوة).</p>
+<p>سُمّيت شبكة U-Net بهذا الاسم بسبب <strong>architecture (المعمارية)</strong> على شكل حرف U: فلديها <strong>downsampling path (مسار لتقليل الدقة)</strong> (يحلّل الصورة المشوّشة على <strong>scales (مقاييس)</strong> متعدّدة)، و<strong>bottleneck (عنق زجاجة)</strong> (يفهم السياق الكلي)، و<strong>upsampling path (مسار لزيادة الدقة)</strong> (يعيد بناء الصورة محسّنًا إياها خطوة بخطوة).</p>
 <h2 id="key-parameters-المعاملات-الرئيسية"><bdi>Key parameters </bdi>(المعاملات الرئيسية)</h2>
 <h3 id="quality-versus-speed-الجودة-مقابل-السرعة"><bdi>Quality versus speed </bdi>(الجودة مقابل السرعة)</h3>
 <p>تحكّم في المقايضة بين جودة التوليد والسرعة:</p>
@@ -172,7 +172,7 @@ generator = torch.Generator(device).manual_seed(<span class="hljs-number">1337</
 <span class="hljs-comment"># Same seed = same initial noise = same final image</span>
 <span class="hljs-comment"># Different seed = different image</span>
 </code></pre>
-<p>مرّر هذا الـ generator إلى الـ <strong>pipeline (الأنبوب)</strong> للحصول على نتائج متطابقة عبر التشغيلات. واحذف البذرة أو غيّرها للحصول على تنوّع.</p>
+<p>مرّر هذا الـ generator إلى الـ <strong>pipeline (خط الأنابيب)</strong> للحصول على نتائج متطابقة عبر التشغيلات. واحذف البذرة أو غيّرها للحصول على تنوّع.</p>
 <h2 id="prompt-engineering-هندسة-الأوامر"><bdi>Prompt engineering </bdi>(هندسة الأوامر)</h2>
 <p>تعتمد جودة الصور المولَّدة اعتمادًا كبيرًا على طريقة كتابتك للأوامر. ويتضمّن الـ prompt الجيد عادةً:</p>
 <ol>
@@ -421,7 +421,7 @@ merged_model = merge_models(
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -429,8 +429,8 @@ merged_model = merge_models(
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/bearer-auth",
-  "title": "البرمجية الوسيطة Bearer Auth",
+  "title": "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)",
   "version": 1,
   "questions": [
     {

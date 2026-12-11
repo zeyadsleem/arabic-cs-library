@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -300,7 +300,7 @@ ETAG=$(jq -r <span class="hljs-string">&#x27;.ETag&#x27;</span> distribution-con
 <ol>
 <li>يطلب المستخدم <code>https://d1234abcdef.cloudfront.net/index.html</code>.</li>
 <li>يفحص CloudFront ذاكرته المؤقتة على الحافة.</li>
-<li>عند <strong>cache miss (غياب الكائن من الذاكرة المؤقتة)</strong>، يرسل CloudFront طلبًا موقّعًا إلى S3 باستخدام بيانات اعتماد SigV4 الخاصة بـ OAC.</li>
+<li>عند <strong>cache miss (غياب في الذاكرة المؤقتة)</strong>، يرسل CloudFront طلبًا موقّعًا إلى S3 باستخدام بيانات اعتماد SigV4 الخاصة بـ OAC.</li>
 <li>تفحص S3 سياسة الحاوية، وترى أن الطلب من <code>cloudfront.amazonaws.com</code> مع ARN التوزيع الصحيح، فتُرجع الكائن.</li>
 <li>يخزّن CloudFront الكائن مؤقتًا ويعيده إلى المستخدم.</li>
 <li>أي طلب مباشر إلى S3 (دون توقيع CloudFront) يُرفض.</li>
@@ -310,14 +310,14 @@ ETAG=$(jq -r <span class="hljs-string">&#x27;.ETag&#x27;</span> distribution-con
 <p><strong>نصيحة</strong></p>
 <p>إن احتجت يومًا إلى تصحيح مشكلات OAC، فافحص ثلاثة أشياء: (1) أن معرّف OAC على أصل التوزيع يطابق OAC الذي أنشأته، (2) أن سياسة الحاوية تمنح <code>s3:GetObject</code> للمبدأ الخدمي <code>cloudfront.amazonaws.com</code> مع شرط على ARN توزيعك، (3) أن حقل <code>S3OriginConfig.OriginAccessIdentity</code> سلسلة فارغة (لا محذوف — فارغة).</p>
 </blockquote>
-<p>محتواك مقفل خلف CloudFront ومؤمّن بشكل صحيح. في الدرس التالي، ستتعلم كيف يخزّن CloudFront محتواك مؤقتًا — كيف تعمل <strong>cache behaviors (سلوكيات التخزين المؤقت)</strong> ومدد <strong>TTL</strong> وعمليات <strong>invalidation (الإبطال)</strong> — حتى تتحكّم فيما يُخزَّن مؤقتًا، وكم من الوقت، وكيف تفرض تحديثًا بعد عمليات النشر.</p>
+<p>محتواك مقفل خلف CloudFront ومؤمّن بشكل صحيح. في الدرس التالي، ستتعلم كيف يخزّن CloudFront محتواك مؤقتًا — كيف تعمل <strong>cache behaviors (سلوكات الذاكرة المؤقتة)</strong> ومدد <strong>TTL</strong> وعمليات <strong>invalidation (الإبطال)</strong> — حتى تتحكّم فيما يُخزَّن مؤقتًا، وكم من الوقت، وكيف تفرض تحديثًا بعد عمليات النشر.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-aws--origin-access-control-for-s3.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/aws/creating-a-cloudfront-distribution"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Creating a CloudFront Distribution (إنشاء توزيع CloudFront)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/aws/cache-behaviors-and-invalidations"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Cache Behaviors and Invalidations (سلوكات التخزين المؤقت وعمليات الإبطال)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -325,8 +325,8 @@ ETAG=$(jq -r <span class="hljs-string">&#x27;.ETag&#x27;</span> distribution-con
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

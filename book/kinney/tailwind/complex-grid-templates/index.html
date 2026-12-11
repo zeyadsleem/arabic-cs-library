@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -100,17 +100,17 @@
 <p>عرّف قوالب grid معقّدة عبر custom properties في CSS (المتغيّرات) وأشِر إليها في أصناف Tailwind: <code>grid-cols-(&lt;custom-property&gt;)</code> للأعمدة و<code>grid-rows-(&lt;custom-property&gt;)</code> للصفوف. فتُدار تعريفات grid المعقّدة في CSS وتُطبَّق عبر Tailwind.</p>
 <p>عرّف custom properties في CSS لديك (مثلًا في <code>@theme</code> أو <code>:root</code>) وطبّقها عبر <code>grid-cols-(...)</code> أو <code>grid-rows-(...)</code>.</p>
 <h2 id="responsive-grid-templates-قوالب-grid-متجاوبة"><bdi>Responsive Grid Templates </bdi>(قوالب grid متجاوبة)</h2>
-<p>طبّق utilities قالب grid بشكل مشروط بحسب عرض نافذة العرض باستخدام <strong>responsive variants (المتغيّرات المتجاوبة)</strong> (<code>md:</code> و<code>lg:</code>).</p>
+<p>طبّق utilities قالب grid بشكل مشروط بحسب عرض نافذة العرض باستخدام <strong>responsive variants (مُبدّلات الاستجابة)</strong> (<code>md:</code> و<code>lg:</code>).</p>
 <p>مثال: ابدأ بتخطيط بعمود واحد، ثم انتقل إلى تعدّد الـ columns عند الـ <strong>breakpoints (نقاط التوقّف)</strong> الأكبر. فـ <code>grid-cols-1 md:grid-cols-2 lg:grid-cols-3</code> ينشئ عمودًا واحدًا افتراضيًا، وعمودين على الشاشات المتوسطة، وثلاثة أعمدة على الشاشات الكبيرة.</p>
 <p>وهذا ينطبق على جميع utilities قالب grid، بما فيها تلك ذات arbitrary values أو custom properties، ما يسمح ببنى grid معقّدة مختلفة عند الـ breakpoints المختلفة.</p>
-<p>وبعد تعريف قالب grid، ضع العناصر وحدّد مقاساتها عبر utilities مثل <code>col-span-*</code> و<code>row-span-*</code> و<code>col-start-*</code> وغيرها، وتحكّم في <strong>gaps (المسافات)</strong> عبر <code>gap-*</code>. وتعمل هذه الأدوات ضمن قالب grid المعرَّف.</p>
+<p>وبعد تعريف قالب grid، ضع العناصر وحدّد مقاساتها عبر utilities مثل <code>col-span-*</code> و<code>row-span-*</code> و<code>col-start-*</code> وغيرها، وتحكّم في <strong>gaps (الفجوات)</strong> عبر <code>gap-*</code>. وتعمل هذه الأدوات ضمن قالب grid المعرَّف.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-tailwind--complex-grid-templates.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/tailwind/grid-arbitrary-column-counts"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Arbitrary Column Counts (أعداد الأعمدة التعسّفية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/tailwind/building-a-dashboard"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Building a Dashboard (بناء لوحة معلومات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -118,8 +118,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

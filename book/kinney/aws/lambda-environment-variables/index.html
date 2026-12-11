@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -248,7 +248,7 @@ aws lambda get-function-configuration \
 </code></pre>
 <blockquote>
 <p><strong>ماذا يحدث لـ warm containers (الحاويات الدافئة)؟</strong></p>
-<p>إخبار Lambda بتحديث متغيرات البيئة يعني استبدال بيئة تنفيذ جديدة في الاستدعاء التالي—تُلتقط القيمة الجديدة فورًا، لا تدريجيًا. أي حاويات دافئة تعمل بالقيم القديمة تُسحب في الخلفية. لا تحتاج إلى إعادة نشر الكود لدفع تغيير إعداد، ولا تحتاج إلى انتظار <strong>rollout (طرح تدريجي)</strong>: الطلب التالي يحصل على الإعداد الجديد.</p>
+<p>إخبار Lambda بتحديث متغيرات البيئة يعني استبدال بيئة تنفيذ جديدة في الاستدعاء التالي—تُلتقط القيمة الجديدة فورًا، لا تدريجيًا. أي حاويات دافئة تعمل بالقيم القديمة تُسحب في الخلفية. لا تحتاج إلى إعادة نشر الكود لدفع تغيير إعداد، ولا تحتاج إلى انتظار <strong>rollout (الإطلاق التدريجي)</strong>: الطلب التالي يحصل على الإعداد الجديد.</p>
 </blockquote>
 <h2 id="environment-variables-and-cold-starts-متغيرات-البيئة-والبدايات-الباردة"><bdi>Environment Variables and Cold Starts </bdi>(متغيرات البيئة والبدايات الباردة)</h2>
 <p>تكون متغيرات البيئة متاحة أثناء مرحلة التهيئة، ما يعني أنه يمكنك قراءتها بأمان في كود الوحدة النمطية في المستوى الأعلى. هذا هو النمط الموصى به فعليًا: اقرأ الإعدادات مرة واحدة أثناء التهيئة وأعد استخدامها عبر الاستدعاءات. لا تقرأ <code>process.env</code> داخل معالجك في كل طلب—فهو يعمل، لكنه يهدر الوقت في شيء يحتاج إلى الحدوث مرة واحدة فقط.</p>
@@ -273,7 +273,7 @@ aws lambda get-function-configuration \
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -281,8 +281,8 @@ aws lambda get-function-configuration \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

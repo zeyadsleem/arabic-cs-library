@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -89,7 +89,7 @@
 <p>نظام Erlang كامل مثل Riak هو مجموعة تطبيقات مترابطة ربطًا ضعيفًا تتفاعل فيما بينها. فبعض هذه التطبيقات كتبه المطوّر، وبعضها جزء من توزيع Erlang/OTP القياسي، وبعضها الآخر قد يكون مكوّنات مفتوحة المصدر أخرى. وتُحمَّل هذه التطبيقات وتُشغَّل بالتسلسل بواسطة <strong>boot script (سكربت إقلاع)</strong> مُولَّد من قائمة من التطبيقات وإصداراتها.</p>
 <p>ما <em>يختلف</em> بين الأنظمة هو التطبيقات التي يتضمّنها الإصدار الذي يُشغَّل. ففي توزيع Erlang القياسي، تشغّل ملفات الإقلاع تطبيقي <em>Kernel</em> و<em>StdLib</em> (المكتبة القياسية). وفي بعض التثبيتات، يُشغَّل أيضًا تطبيق <em>SASL</em> (Systems Architecture Support Library). ويحتوي SASL على أدوات الإصدار وترقية البرمجيات إضافةً إلى إمكانات التسجيل. ولا يختلف Riak عن ذلك، إلا بأنّه يشغّل تطبيقات Riak إضافةً إلى تبعياتها وقت التشغيل، ومنها <em>Kernel</em> و<em>StdLib</em> و<em>SASL</em>. والبناء الكامل الجاهز للتشغيل من Riak يضمّ فعليًا هذه العناصر القياسية من توزيع Erlang/OTP ويشغّلها جميعًا في الوقت نفسه عند استدعاء <code>riak start</code> من سطر الأوامر. وتتألّف Riak من تطبيقات معقّدة كثيرة، لذا لا ينبغي تفسير هذا الفصل بوصفه دليلًا كاملًا، بل ينبغي رؤيته مقدّمةً إلى OTP تستعين بأمثلة من شيفرة مصدر Riak. وقد اختُصرت الأشكال والأمثلة وقُصِّرت لأغراض العرض.</p>
 <h2 id="151-an-abridged-introduction-to-erlang-مقدمة-مختصرة-إلى-erlang"><bdi>15.1. An Abridged Introduction to Erlang </bdi>(مقدّمة مختصرة إلى Erlang)</h2>
-<p>Erlang لغة برمجة وظيفية متزامنة تُصرَّف (<strong>compile</strong>) إلى <strong>byte code (شيفرة بايتية)</strong> وتعمل داخل <strong>virtual machine (آلة افتراضية)</strong>. وتتكوّن البرامج من دوال تستدعي بعضها بعضًا، ممّا ينتج غالبًا <strong>side effects (آثارًا جانبية)</strong> مثل تمرير الرسائل بين العمليات وعمليات الإدخال والإخراج (I/O) وعمليات قواعد البيانات. ومتغيّرات Erlang <strong>single assignment (أحادية الإسناد)</strong>، أي أنّها إذا أُعطيت قيمًا فإنّها لا يمكن تحديثها بعدها. وتستخدم اللغة على نطاقٍ واسع <strong>pattern matching (مطابقة الأنماط)</strong>، كما يوضّح مثال <strong>factorial (مضروب)</strong> أدناه:</p>
+<p>Erlang لغة برمجة وظيفية متزامنة تُصرَّف (<strong>compile</strong>) إلى <strong>byte code (شيفرة البايت)</strong> وتعمل داخل <strong>virtual machine (آلة افتراضية)</strong>. وتتكوّن البرامج من دوال تستدعي بعضها بعضًا، ممّا ينتج غالبًا <strong>side effects (آثارًا جانبية)</strong> مثل تمرير الرسائل بين العمليات وعمليات الإدخال والإخراج (I/O) وعمليات قواعد البيانات. ومتغيّرات Erlang <strong>single assignment (أحادية الإسناد)</strong>، أي أنّها إذا أُعطيت قيمًا فإنّها لا يمكن تحديثها بعدها. وتستخدم اللغة على نطاقٍ واسع <strong>pattern matching (مطابقة الأنماط)</strong>، كما يوضّح مثال <strong>factorial (مضروب)</strong> أدناه:</p>
 <pre><code>-module(factorial).
 -export([fac/1]).
 fac(0) -&gt; 1;
@@ -100,7 +100,7 @@ fac(N) when N&gt;0 -&gt;
 <p>هنا يعطي <strong>clause (البند)</strong> الأول عامل الضرب للصفر، ويعطي الثاني عامل الضرب للأعداد الموجبة. وجسم كل بند هو سلسلة من التعبيرات، والتعبير الأخير في الجسم هو نتيجة ذلك البند. واستدعاء الدالة بعدد سالب سيؤدي إلى <strong>run time error (خطأ وقت التشغيل)</strong>، لأنّ أياّ من البنود لن تطابق. وعدم معالجة هذه الحالة مثال على <strong>non-defensive programming (البرمجة غير الدفاعية)</strong>، وهي ممارسة مُشجَّعة في Erlang.</p>
 <p>داخل الـ<strong>module (وحدة)</strong>، تُستدعى الدوال بالطريقة المعتادة، وخارجها يُسبق اسم الوحدة، كما في <code>factorial:fac(3)</code>. ومن الممكن تعريف دوال بالاسم نفسه وبأعداد وسائط مختلفة—ويُسمّى هذا العدد <em>arity</em> الخاص بها. وفي <strong>export directive (تعليمة التصدير)</strong> في الوحدة <code>factorial</code>، تُدلَّل الدالة <code>fac</code> ذات الـ arity واحد بالقيمة <code>fac/1</code>.</p>
 <p>تدعم Erlang الـ<strong>tuples (الثنائيات)</strong> (وتُسمّى أيضًا أنواع المنتجات) والقوائم. وتُحاط الثنائيات بأقواس معقوفة، كما في <code>{ok,37}</code>. وفي الثنائيات، نصل إلى العناصر بالموضع. و<strong>records (السجلات)</strong> نوع بيانات آخر؛ فهي تتيح لنا تخزين عدد ثابت من العناصر التي يُشار إليها بعد ذلك ويُتعامل معها بالاسم. ونعرّف سجلًا بالتعبير <code>-record(state, {id, msg_list=[]}).</code> ولإنشاء نسخة منه، نستخدم التعبير <code>Var = #state{id=1}</code>، ونفحص محتوياته باستخدام <code>Var#state.id</code>. ولمتغيّر عدد من العناصر، نستخدم القوائم المعرَّفة بأقواس مربّعة مثل <code>{[}23,34{]}</code>. وتطابق الصيغة <code>{[}X|Xs{]}</code> قائمة غير فارغة رأسُها <code>X</code> وذيلُها <code>Xs</code>. وتشير المعرّفات التي تبدأ بحرف لاتيني صغير إلى <strong>atoms (الذرّات)</strong>، التي لا تقف في مكانها إلّا هي نفسها؛ و<code>ok</code> في الثنائي <code>{ok,37}</code> مثال على ذرّة. وتُستعمل الذرّات بهذه الطريقة غالبًا للتمييز بين أنواع مختلفة لنتائج الدوال: فإلى جانب نتائج <code>ok</code>، قد تكون هناك نتائج من الشكل <code>{error, &quot;Error String&quot;}</code>.</p>
-<p>العمليات في أنظمة Erlang تعمل بالتوازي في ذواكر منفصلة، وتتواصل فيما بينها بتمرير الرسائل. ويمكن استخدام العمليات في مجموعة واسعة من التطبيقات، منها <strong>gateways (البوابات)</strong> نحو قواعد البيانات، و<strong>handlers (المعالجات)</strong> لمكدّسات البروتوكولات، وإدارة تسجيل <strong>trace messages (رسائل التتبّع)</strong> الصادرة عن العمليات الأخرى. ورغم أنّ هذه العمليات تعالج طلبات مختلفة، فإنّ هناك أوجه تشابه في كيفية معالجة تلك الطلبات.</p>
+<p>العمليات في أنظمة Erlang تعمل بالتوازي في ذواكر منفصلة، وتتواصل فيما بينها بتمرير الرسائل. ويمكن استخدام العمليات في مجموعة واسعة من التطبيقات، منها <strong>gateways (البوابات)</strong> نحو قواعد البيانات، و<strong>handlers (معالِجات الأحداث)</strong> لمكدّسات البروتوكولات، وإدارة تسجيل <strong>trace messages (رسائل التتبّع)</strong> الصادرة عن العمليات الأخرى. ورغم أنّ هذه العمليات تعالج طلبات مختلفة، فإنّ هناك أوجه تشابه في كيفية معالجة تلك الطلبات.</p>
 <p>ولأنّ العمليات توجد داخل الآلة الافتراضية وحدها، يمكن لآلة افتراضية واحدة أن تشغّل في الوقت نفسه ملايين العمليات، وهي ميزة يستثمرها Riak استثمارًا واسعًا. فمثلًا، يُنمذَج كل طلب على قاعدة البيانات—قراءات وكتابات وحذوف—في عملية منفصلة، وهو نهج يستحيل تنفيذه مع معظم تطبيقات خيوط نظام التشغيل على مستوى النظام.</p>
 <p>تُعرَّف العمليات بـ<strong>process identifiers (معرّفات العمليات)</strong> المعروفة بـ PIDs، لكن يمكن أيضًا تسجيلها تحت <strong>alias (اسم مستعار)</strong>؛ ولا ينبغي استعمال ذلك إلا مع العمليات طويلة العمر «الثابتة». ويسمح تسجيل عملية باسمها المستعار للعمليات الأخرى أن ترسل إليها الرسائل دون معرفة PID الخاص بها. وتُنشأ العمليات باستخدام الـ<strong>built-in function (الدالة المدمجة)</strong> <code>spawn(Module, Function, Arguments)</code>. والدوال المدمجة (BIFs) هي دوال مدمجة في الآلة الافتراضية تُستعمل لتنفيذ ما يستحيل تنفيذه أو يكون بطيئًا في Erlang الخالص. وتأخذ الدالة المدمجة <code>spawn/3</code> المعاملات <code>Module</code> و<code>Function</code> وقائمة <code>Arguments</code>. وتُعيد الاستدعاء PID العملية المُنشَأة حديثًا، وكأثر جانبي تُنشئ عملية جديدة تبدأ بتنفيذ الدالة في الوحدة بالمعاملات المذكورة آنفًا.</p>
 <p>تُرسَل الرسالة <code>Msg</code> إلى العملية ذات المعرّف <code>Pid</code> باستخدام <code>Pid ! Msg</code>. ويمكن للعملية أن تعرف PID الخاص بها باستدعاء الدالة المدمجة <code>self</code>، ثمّ يُرسَل هذا المعرّف إلى عمليات أخرى لتستخدمه في التواصل مع العملية الأصلية. ولنفترض أنّ عملية تنتظر استقبال رسائل من الشكل <code>{ok, N}</code> و<code>{error, Reason}</code>. ولمعالجتها تستخدم تعليمة <strong>receive (استقبال)</strong>:</p>
@@ -230,11 +230,11 @@ handle_call({service_down, Id}, _From, State) -&gt;
 </code></pre>
 <p>لاحظ قيمة إعادة دالة الاستدعاء الراجعة. فالثنائي يحتوي ذرّة التحكّم <code>reply</code>، التي تخبر الشيفرة العامّة في <code>gen_server</code> بأنّ العنصر الثاني من الثنائي (وهو في الحالتين ذرّة <code>ok</code>) هو الردّ المُرسَل إلى العميل. أمّا العنصر الثالث من الثنائي فهو <code>State</code> الجديدة، التي في دورة جديدة من دورات الخادم تُمرَّر كمعامل ثالث إلى الدالة <code>handle_call/3</code>؛ وفي الحالتين هنا تكون محدَّثة لتعبّر عن مجموعة الخدمات المتوافرة الجديدة. أمّا المعامل <code>_From</code> فهو ثنائي يحتوي مرجع رسالة فريدًا ومعرّف عملية العميل. ويُستعمل الثنائي ككلّ في دوال مكتبية لن نتناولها في هذا الفصل. وفي أغلب الحالات، لن تحتاج إليه.</p>
 <p>وتحتوي وحدة المكتبة <code>gen_server</code> على عدد من الآليات وحواجز الأمان المدمجة التي تعمل في الخلفية. فإذا أرسل عميلك رسالة متزامنة إلى خادمك ولم تحصل على استجابة خلال خمس ثوانٍ، فإنّ العملية التي تنفّذ الدالة <code>call/2</code> تُنهى. ويمكنك تجاوز ذلك باستعمال <code>gen_server:call(Name, Message, Timeout)</code> حيث <code>Timeout</code> قيمة بالمللي ثانية أو الذرّة <code>infinity</code>.</p>
-<p>وُضعت آلية المهلة في الأصل لغرض منع الـ<strong>deadlock (حالة تعارض مميت)</strong>، بما يضمن إنهاء الخوادم التي تستدعي بعضها بعضًا بالخطأ بعد انقضاء المهلة الافتراضية. وسجِّل تقرير الانهيار، ويُرجى أن يؤدّي ذلك إلى تنقيح الخطأ وإصلاحه. وستعمل معظم التطبيقات على نحو سليم مع مهلة خمس ثوانٍ، لكنّ تحت الأحمال شديدة الثقل قد تضطر إلى ضبط القيمة بدقة، بل وقد تضطر حتى إلى استعمال <code>infinity</code>؛ وهذا الخيار يعتمد على التطبيق. وجميع الشيفرة الحرجة في Erlang/OTP تستعمل <code>infinity</code>. وتستعمل مواضع مختلفة في Riak قيمًا مختلفة للمهلة: فـ <code>infinity</code> شائعة بين القطع المترابطة من البنية الداخلية، بينما تُضبط <code>Timeout</code> بناءً على معامل يمرّره المستخدم في الحالات التي يحدّد فيها شيفرة العميل المتحدّثة مع Riak أنّه يُسمح للعملية بأن تنتهي بمهلة.</p>
+<p>وُضعت آلية المهلة في الأصل لغرض منع الـ<strong>deadlock (حالة تعارض مميت)</strong>، بما يضمن إنهاء الخوادم التي تستدعي بعضها بعضًا بالخطأ بعد انقضاء المهلة الافتراضية. وسجِّل تقرير الانهيار، ويُرجى أن يؤدّي ذلك إلى تصحيح الخطأ وإصلاحه. وستعمل معظم التطبيقات على نحو سليم مع مهلة خمس ثوانٍ، لكنّ تحت الأحمال شديدة الثقل قد تضطر إلى ضبط القيمة بدقة، بل وقد تضطر حتى إلى استعمال <code>infinity</code>؛ وهذا الخيار يعتمد على التطبيق. وجميع الشيفرة الحرجة في Erlang/OTP تستعمل <code>infinity</code>. وتستعمل مواضع مختلفة في Riak قيمًا مختلفة للمهلة: فـ <code>infinity</code> شائعة بين القطع المترابطة من البنية الداخلية، بينما تُضبط <code>Timeout</code> بناءً على معامل يمرّره المستخدم في الحالات التي يحدّد فيها شيفرة العميل المتحدّثة مع Riak أنّه يُسمح للعملية بأن تنتهي بمهلة.</p>
 <p>ومن سائر حواجز الأمان عند استعمال الدالة <code>gen_server:call/2</code> حالة إرسال رسالة إلى خادم غير موجود، وحالة انهيار الخادم قبل إرسال ردّه. وفي الحالتين، تنتهي العملية المستدعية. وفي Erlang الخام، فإنّ إرسال رسالة لا يطابقها أي نمط في بند استقبال هو خطأ قد يسبّب تسريبًا في الذاكرة. ويُستعمل في Riak استراتيجيتان مختلفتان للتقليل من ذلك، كلتاهما تضمّ بنود مطابقة «<strong>catchall (شاملة)</strong>». وفي المواضع التي قد تأتي فيها الرسالة من المستخدم، قد تُطرح الرسالة غير المطابقة بصمت. أمّا في المواضع التي لا يمكن أن تأتي فيها هذه الرسالة إلّا من البنية الداخلية لـ Riak، فإنّها تمثّل خطأً، ولذلك تُستعمل لتوليد تقرير انهيار داخلي يُنبّه إلى الخطأ، مع إعادة تشغيل عملية العامل التي استلمتها.</p>
 <p>ويجري إرسال الرسائل غير المتزامنة بطريقة مماثلة. فإنّ الرسائل تُرسَل بصورة غير متزامنة إلى الخادم العامّ وتُعالَج في دالة الاستدعاء الراجعة <code>handle_cast/2</code>. ويجب أن تُعيد الدالة ثنائيًا بصيغة <code>{reply, NewState}</code>. وتُستعمل الاستدعاءات غير المتزامنة حين لا نكون مهتمّين باستجابة الخادم ولست قلقين من إنتاج رسائل أكثر مما يستطيع الخادم استهلاكه. وفي الحالات التي لا نكون فيها مهتمّين باستجابة لكنّنا نرغب في الانتظار حتى تُعالَج الرسالة قبل إرسال الطلب التالي، نستعمل <code>gen_server:call/2</code> التي تُعيد الذرّة <code>ok</code> في الردّ. وتخيّل عملية تُنتج مُدخلات قاعدة بيانات بمعدّل أسرع مما يستطيع Riak استهلاكه. فباستعمال الاستدعاءات غير المتزامنة نخاطر بملء صندوق بريد العملية وجعل العقدة تفتقر إلى الذاكرة. وتستعمل Riak خصائص تسلسل الرسائل في الاستدعاءات المتزامنة لـ <code>gen_server</code> لتنظيم الحمل، فتُعالج الطلب التالي فقط بعد أن يُعالَج سابقه. ويُلغي هذا النهج الحاجة إلى شيفرة اختناق أعقد: فإلى جانب تمكين التزامن، يمكن أيضًا استعمال عمليات <code>gen_server</code> لإدخال نقاط تسلسل.</p>
 <h3 id="1535-stopping-the-server-إيقاف-الخادم"><bdi>15.3.5. Stopping the Server </bdi>(إيقاف الخادم)</h3>
-<p>كيف توقف الخادم؟ في دالتَي الاستدعاء الراجع <code>handle_call/3</code> و<code>handle_cast/2</code>، بدلًا من إعادة <code>{reply, Reply, NewState}</code> أو <code>{noreply, NewState}</code>، يمكنك إعادة <code>{stop, Reason, Reply, NewState}</code> أو <code>{stop, Reason, NewState}</code> على التوالي. ويجب أن يُطلق هذا قيمة الإعادة، وغالبًا ما تكون رسالة إيقاف مُرسَلة إلى الخادم. وحين يستقبل ثنائي الإيقاف الذي يحتوي <code>Reason</code> و<code>State</code>، تنفّذ الشيفرة العامّة دالة الاستدعاء الراجعة <code>terminate(Reason, State)</code>.</p>
+<p>كيف توقف الخادم؟ في دالتَي الاستدعاء الراجع <code>handle_call/3</code> و<code>handle_cast/2</code>، بدلًا من إعادة <code>{reply, Reply, NewState}</code> أو <code>{noreply, NewState}</code>، يمكنك إعادة <code>{stop, Reason, Reply, NewState}</code> أو <code>{stop, Reason, NewState}</code> على التوالي. ويجب أن يُطلق هذا قيمة الإرجاع، وغالبًا ما تكون رسالة إيقاف مُرسَلة إلى الخادم. وحين يستقبل ثنائي الإيقاف الذي يحتوي <code>Reason</code> و<code>State</code>، تنفّذ الشيفرة العامّة دالة الاستدعاء الراجعة <code>terminate(Reason, State)</code>.</p>
 <p>وتُعدّ الدالة <code>terminate</code> المكان الطبيعي لإدراج الشيفرة اللازمة لتنظيف <code>State</code> الخاص بالخادم وأي بيانات دائمة أخرى يستعملها النظام. وفي مثالنا، نُرسِل رسالة أخيرة واحدة إلى أقراننا كي يعرفوا أنّ مراقب العُقد هذا لم يعد يعمل ويراقب. وفي هذا المثال، يحتوي المتغيّر <code>State</code> على سجل بالحقلين <code>status</code> و<code>peers</code>:</p>
 <pre><code>terminate(_Reason, State) -&gt;
     %% Let our peers know that we are shutting down
@@ -352,7 +352,7 @@ init([]) -&gt;
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -360,8 +360,8 @@ init([]) -&gt;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -89,12 +89,12 @@
 <p>يوفّر Hadoop<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> نظام ملفات موزّعًا وإطار عمل لتحليل وتحويل مجموعات البيانات الضخمة باستخدام نموذج MapReduce <a href="https://aosabook.org/en/v1/bib1.html#bib:dean:mapreduce">DG04</a>. ومع أنّ واجهة HDFS مستوحاة من نظام ملفات Unix، فإنّ الالتزام بالمعايير قد أُضحّي به لصالح أداء أفضل للتطبيقات المعنيّة.</p>
 <p>من السمات المهمّة في Hadoop تقسيم البيانات والحساب على أعداد هائلة من الأجهزة — بل على آلاف الـ <strong>hosts (المضيفين)</strong> — وتنفيذ حسابات التطبيق على التوازي بالقرب من بياناتها. يوسّع عنقود Hadoop القدرة الحسابية وسعة التخزين وعرض نطاق الإدخال/الإخراج (I/O) بمجرّد إضافة <strong>commodity servers (خوادم تجارية)</strong>. تمتدّ عناقيد Hadoop في Yahoo! على 40,000 خادم، وتخزّن 40 بيتابايت من بيانات التطبيقات، وأكبر عنقود فيها يتألّف من 4000 خادم. وتفيد مئة مؤسسة أخرى حول العالم بأنها تستخدم Hadoop.</p>
 <p>يخزّن HDFS <strong>metadata (البيانات الوصفية)</strong> لنظام الملفات وبيانات التطبيقات بصورة منفصلة. وكما في أنظمة الملفات الموزّعة الأخرى، مثل PVFS <a href="https://aosabook.org/en/v1/bib1.html#bib:carns:pvfs">CIRT00</a>، وLustre<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>، وGFS <a href="https://aosabook.org/en/v1/bib1.html#bib:ghemawat:gfs,bib:mckusick:gfs">GGL03</a>، فإنّ HDFS يخزّن البيانات الوصفية على خادم مخصّص اسمه NameNode. أمّا بيانات التطبيقات فتُخزَّن على خوادم أخرى تُسمّى DataNodes. جميع الخوادم موصولة ببعضها تمامًا وتتبادل الرسائل فيما بينها عبر بروتوكولات قائمة على TCP. وبخلاف Lustre وPVFS، لا تعتمد DataNodes في HDFS على آليات حماية البيانات مثل RAID لجعل البيانات <strong>durable (دائمة)</strong>. بل إنّ محتوى الملف، كما في GFS، يُنسَّخ على عدّة DataNodes من أجل الموثوقية. فبينما تضمن هذه الاستراتيجية ديمومة البيانات، فإنّ لها ميزة إضافية وهي مضاعفة عرض نطاق نقل البيانات، وتقليل الفوارق بين مواضع الحساب والبيانات التي يحتاج إليها.</p>
-<h2 id="82-architecture-المعمارية"><bdi>8.2. Architecture </bdi>(المعمارية)</h2>
+<h2 id="82-architecture-البنية-المعمارية"><bdi>8.2. Architecture </bdi>(البنية المعمارية)</h2>
 <h3 id="821-namenode">8.2.1. NameNode</h3>
 <p>مساحة الأسماء (namespace) في HDFS هي تدرّج هرمي من الملفات والمجلّدات. وتمثَّل الملفات والمجلّدات على NameNode بـ<strong>inodes (عُقد فهرسة)</strong>. وتسجّل العُقد سماتٍ مثل الأذونات، وأوقات التعديل والوصول، و<strong>namespace and disk space quotas (حصص مساحة الأسماء والقرص)</strong>. يُقسَّم محتوى الملف إلى كتل كبيرة (عادةً 128 ميغابايت، لكنّ اختيار المستخدم يتمّ لكل ملف على حدة)، ويُنسَّخ كلّ كتلة من الملف بشكل مستقلّ على عدّة DataNodes (عادةً ثلاث، لكنّ اختيار المستخدم يتمّ لكل ملف على حدة). يحتفظ NameNode بشجرة مساحة الأسماء وبخريطة الكتل إلى DataNodes. ويقوم التصميم الحالي على NameNode واحد لكلّ عنقود. وقد يحتوي العنقود على آلاف من DataNodes وعشرات الآلاف من عملاء HDFS، إذ يمكن لكلّ DataNode أن ينفّذ مهامّ تطبيق متعدّدة على التوازي.</p>
 <h3 id="822-image-and-journal-الصورة-والمجلة"><bdi>8.2.2. Image and Journal </bdi>(الصورة والمجلّة)</h3>
 <p>العُقد وقائمة الكتل التي تُعرّف البيانات الوصفية لنظام الأسماء تُسمّى <em>image (الصورة)</em>. يحتفظ NameNode بالصورة الكاملة لمساحة الأسماء في الذاكرة العشوائية (RAM). أمّا السجلّ الدائم للصورة المخزَّن في نظام الملفات الأصليّ (native filesystem) المحليّ الخاصّ بـ NameNode فيُسمّى <strong>checkpoint (نقطة تفتيش)</strong>. ويسجّل NameNode التغييرات على HDFS في <strong>write-ahead log (سجلّ كتابة أماميّة)</strong> يُسمّى <strong>journal (المجلّة)</strong> في نظام الملفات الأصليّ المحليّ الخاصّ به. أمّا مواضع نسخ الكتل فلا تشكّل جزءًا من نقطة التفتيش الدائمة.</p>
-<p>تُسجَّل كلّ معاملة يبدأها العميل في المجلّة، ثمّ يُفرَّغ ملفّ المجلّة إلى القرص ويُزامَن (synced) قبل إرسال الـ <strong>acknowledgment (الإيذاك)</strong> إلى العميل. لا يغيّر NameNode ملفّ نقطة التفتيش إطلاقًا؛ بل يُكتب ملفٌّ جديد عند إنشاء نقطة تفتيش أثناء إعادة التشغيل، أو عند طلب مدير النظام لها، أو بواسطة CheckpointNode الموصوف في القسم التالي. وأثناء بدء التشغيل، يهيّئ NameNode صورة مساحة الأسماء من نقطة التفتيش، ثمّ يعيد تشغيل التغييرات الواردة في المجلّة. وتُكتب نقطة تفتيش جديدة ومجلّة فارغة إلى مجلّدات التخزين قبل أن يبدأ NameNode في خدمة العملاء.</p>
+<p>تُسجَّل كلّ معاملة يبدأها العميل في المجلّة، ثمّ يُفرَّغ ملفّ المجلّة إلى القرص ويُزامَن (synced) قبل إرسال الـ <strong>acknowledgment (شكر وتقدير)</strong> إلى العميل. لا يغيّر NameNode ملفّ نقطة التفتيش إطلاقًا؛ بل يُكتب ملفٌّ جديد عند إنشاء نقطة تفتيش أثناء إعادة التشغيل، أو عند طلب مدير النظام لها، أو بواسطة CheckpointNode الموصوف في القسم التالي. وأثناء بدء التشغيل، يهيّئ NameNode صورة مساحة الأسماء من نقطة التفتيش، ثمّ يعيد تشغيل التغييرات الواردة في المجلّة. وتُكتب نقطة تفتيش جديدة ومجلّة فارغة إلى مجلّدات التخزين قبل أن يبدأ NameNode في خدمة العملاء.</p>
 <p>لتحسين الديمومة، تُخزَّن عادةً نسخٌ زائدة من نقطة التفتيش والمجلّة على عدّة وحدات تخزين محلّية مستقلّة وعلى خوادم NFS بعيدة. فالخيار الأول يمنع الفقدان الناتج عن تعطّل وحدة تخزين واحدة، والخيار الثاني يحمي من تعطّل العقدة بأكملها. وإذا واجه NameNode خطأً أثناء كتابة المجلّة في أحد مجلّدات التخزين، فإنّه يستبعد ذلك المجلّد تلقائيًّا من قائمة مجلّدات التخزين. ويوقف NameNode نفسه تلقائيًّا إذا لم يتوفّر أيّ مجلّد تخزين.</p>
 <p>يُعدّ NameNode نظامًا <strong>multithreaded (متعدّد الخيوط)</strong>، ويعالج الطلبات في الوقت نفسه من عدّة عملاء. ويصبح حفظ المعاملة على القرص عنق زجاجة، إذ تنتظر بقية الخيوط حتى تكتمل إجراء التفخير والمزامنة المتزامنة التي بدأتها إحدى الخيوط. ولتحسين هذه العملية، يقوم NameNode بتجميع عدّة معاملات في <strong>batch (دفعة واحدة)</strong>. وحين تبدأ إحدى خيوط NameNode عملية تفخير ومزامنة، تُثبَّت جميع المعاملات المجمَّعة في تلك اللحظة معًا. أمّا الخيوط المتبقّية فلا تكفيها التحقّق من أنّ معاملاتها قد حُفظت، ولا تحتاج إلى بدء عملية تفخير ومزامنة.</p>
 <h3 id="823-datanodes">8.2.3. DataNodes</h3>
@@ -176,7 +176,7 @@
 <p>تضمّ عناقيد HDFS الكبيرة في Yahoo! نحو 4000 عقدة. تتضمّن العقدة النموذجية في العنقود معالجَي Xeon رباعيّ النواة يعملان بتردّد 2.5 غيغاهرتز، و4–12 قرص SATA موصولًا مباشرةً (كلّ منها يسع تيرابايتين)، و24 غيغابايت من الذاكرة العشوائية، واتصال إيثرنت بسرعة 1 غيغابت. ويُخصَّص سبعون بالمئة من مساحة القرص لـ HDFS. أمّا الباقي فيُحجَز لنظام التشغيل (Red Hat Linux)، والسجلّات، والمساحة الفارغة لتفريغ مخرجات مهام map (فإنّ البيانات الوسيطة لـ MapReduce لا تُخزَّن في HDFS).</p>
 <p>تتشارك أربعون عقدةً في رفّ واحد مفتاح تبديل IP. وترتبط مفاتيح تبديل الرفوف بكلّ واحد من ثمانية مفاتيح تبديل أساسية. وتوفّر مفاتيح التبديل الأساسية الاتصال بين الرفوف ومع الموارد خارج العنقود. وفي كلّ عنقود، تكون مضيفي NameNode وBackupNode مجهَّزين على وجه الخصوص بما يصل إلى 64 غيغابايت من الذاكرة العشوائية؛ ولا تُسنَد مهامّ التطبيقات إلى هذين المضيفين إطلاقًا. وفي المجموع، يتوفّر في عنقود من 4000 عقدة ما مقداره 11 بيتابايت (بيتا؛ 1000 تيرابايت) من التخزين المتاح ككتلات تُنسَّخ ثلاث مرّات، ممّا ينتج صافيًا 3.7 بيتابايت من التخزين لتطبيقات المستخدم. وخلال السنوات التي استُخدم فيها HDFS، استفاد المضيفات المختارة كعقد عناقيد من التحسّنات التقنية. فالعقد الجديدة في العنقود تملك دائمًا معالجات أسرع وأقراصًا أكبر وذاكرة عشوائية أوفر. أمّا العُقد الأبطأ والأصغر فتُسحب من الخدمة أو تُخصَّص للعناقيد المحجوزة لتطوير Hadoop واختباره.</p>
 <p>في عنقود كبير نموذجيّ (4000 عقدة)، توجد نحو 65 مليون ملفّ و80 مليون كتلة. وبما أنّ كلّ كتلة تُنسَّخ عادةً ثلاث مرّات، تستضيف كلّ عقدة بيانات 60 000 نسخة كتلة. ويوميًا، ستنشئ تطبيقات المستخدم ملفّين جديدين على العنقود — أي مليونَي ملفّ. وتوفّر العقد الـ 40 000 في عناقيد Hadoop لدى Yahoo! تخزينًا متّصلًا (on-line) بسعة 40 بيتابايت.</p>
-<p>أصبح HDFS مكوّنًا رئيسيًّا في حزمة تقنيات Yahoo!، ما يعني التصدّي للمشكلات التقنية التي تفصل بين مشروع بحثي وبين أن يكون وصيًّا على بيتابايتات من بيانات الشركة. وأبرز هذه المشكلات مسألة <strong>robustness (متانة البيانات)</strong> وديمومتها. لكنّ الأداء الاقتصادي، وتهيئة المشاركة في الموارد بين أعضاء مجتمع المستخدم، وسهولة الإدارة من قِبل مشغّلي النظام لا تقلّ أهمية.</p>
+<p>أصبح HDFS مكوّنًا رئيسيًّا في حزمة تقنيات Yahoo!، ما يعني التصدّي للمشكلات التقنية التي تفصل بين مشروع بحثي وبين أن يكون وصيًّا على بيتابايتات من بيانات الشركة. وأبرز هذه المشكلات مسألة <strong>robustness (المتانة)</strong> وديمومتها. لكنّ الأداء الاقتصادي، وتهيئة المشاركة في الموارد بين أعضاء مجتمع المستخدم، وسهولة الإدارة من قِبل مشغّلي النظام لا تقلّ أهمية.</p>
 <h3 id="841-durability-of-data-ديمومة-البيانات"><bdi>8.4.1. Durability of Data </bdi>(ديمومة البيانات)</h3>
 <p>النسخ ثلاث مرّات أداة متينة تحمي البيانات من الفقدان الناتج عن أعطال العُقد غير المرتبطة ببعضها. ومن المستبعد تمامًا أن يكون Yahoo! قد فقد كتلةً بهذه الطريقة؛ فبالنسبة إلى عنقود كبير، تقلّ احتمال فقدان كتلة في السنة الواحدة عن 0.005. والفهم المفتاح هنا هو أنّ نحو 0.8 بالمئة من العُقد تتعطّل كلّ شهر. (حتى إذا استُعيدت العقدة لاحقًا، لا يُبذل أيّ جهد لاسترجاع البيانات التي كانت قد استضافتها.) لذلك، في العنقود الكبير النموذجي الموصوف أعلاه، تُفقد عقدة أو عقدتان يوميًا. ويعيد العنقود نفسه إنشاء نسخ الكتل الـ 60 000 التي كانت تستضيفها العقدة المتعطّلة في نحو دقيقتين: فالنسخ من جديد سريع لأنّه مسألة متوازية تتوسّع مع حجم العنقود. احتمال أن تتعطّل عدّة عقد خلال دقيقتين بحيث تضيع جميع نسخ كتلة ما هو احتمال صغير فعلًا.</p>
 <p>يعتبر <strong>correlated failure (تعطّل العُقد المترابط)</strong> تهديدًا مختلفًا. والخلل الأكثر شيوعًا في هذا الصدد هو تعطّل رفّ أو مفتاح تبديل أساسي. ويستطيع HDFS تحمّل فقدان مفتاح تبديل رفّ (فلكلّ كتلة نسخة على رفّ آخر). أمّا بعض أعطال مفاتيح التبديل الأساسية فقد تفصل فعليًّا شريحة من العنقود عن عدّة رفوف، وعندئذٍ يُحتمل أن تصبح بعض الكتل غير متاحة. وفي الحالتين، فإنّ إصلاح مفتاح التبديل يعيد النسخ غير المتاحة إلى العنقود. ومن أنواع التعطّل المترابط أخرى فقدان التغذية الكهربائية للعنقود عن طريق الخطأ أو عن قصد. فإذا امتدّ فقدان الطاقة عبر عدّة رفوف، فيُحتمل أن تصبح بعض الكتل غير متاحة. لكنّ استعادة الطاقة قد لا تكون علاجًا، لأنّ نصف العُقد إلى واحد بالمئة لن تنجو من إعادة تشغيل كاملة بعد عودة التيار. وإحصائيًّا وعمليًّا، سيفقد العنقود الكبير حفنة من الكتل أثناء إعادة التشغيل بعد عودة التيار.</p>
@@ -216,7 +216,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -224,8 +224,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

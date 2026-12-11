@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -166,7 +166,7 @@
 <p>تُبنى مكتبات عميل Integrator عبر <code>wsdl2java</code>، الذي ينشئ مجموعة أصناف تمثّل أنواع البيانات المناسبة التي يتواصل بها خدمة الويب. وهناك أصناف لكل نوع بيانات، وكذلك أصناف تمثّل المفاتيح لكل واحد من أنواع البيانات هذه.</p>
 <p>يُخرج وصف كيفية بناء مكتبة عميل Integrator من نطاق هذا الفصل. والمهمّ أن معرفته هي أنّه بعد بناء المكتبة، يجب إدراجها مع بقية ملفات JAR في OSCAR. ويحتوي ملف JAR هذا على كل ما يلزم لإعداد اتصال Integrator والوصول إلى جميع أنواع البيانات التي سيعيدها خادم Integrator إلى OSCAR، مثل CachedDemographic و CachedDemographicNote و CachedProvider، وغير ذلك كثير. وإلى جانب أنواع البيانات المُعادة، هناك أصناف «WS» تُستخدم أصلًا في استرجاع قوائم البيانات من هذا النوع— وأكثرها استخدامًا هو DemographicWs.</p>
 <p>قد يكون التعامل مع بيانات Integrator عسيرًا أحيانًا. فلا يملك OSCAR أي شيء مدمج فعليًا للتعامل مع هذا النوع من البيانات، لذا ما يحدث عادةً هو أنه عند استرجاع نوع معيّن من بيانات المريض (مثل ملاحظات ملف المريض) يُطلب من عميل Integrator استرجاع البيانات من الخادم. ثم تُحوَّل تلك البيانات يدويًا إلى صنف محلي يمثّلها (في حالة الملاحظات، يكون <code>CaseManagementNote</code>). وتُضبط علامة منطقية داخل الصنف للدلالة على أن المحتوى من مصدر بعيد، وتُستخدم تلك العلامة لتغيير طريقة عرض البيانات للمستخدم على الشاشة. وفي الطرف المقابل، تتولّى <code>CaisiIntegratorUpdateTask</code> أخذ بيانات OSCAR المحلية، وتحويلها إلى صيغة بيانات Integrator، ثم إرسال تلك البيانات إلى خادم Integrator.</p>
-<p>قد لا يكون هذا التصميم بكفاءة أو نظافة ما يمكن أن يكون عليه، لكنه يتيح فعلًا للأجزاء الأقدم من النظام أن تصبح «متوافقة» مع بيانات Integrator دون تعديل يُذكر. وإلى جانب ذلك، فإنّ إبقاء المشاهدة بأبسط صورة ممكنة عبر الإشارة إلى نوع واحد فقط من الأصناف يحسّن وضوح ملف JSP ويسهّل التنقيح عند حدوث خطأ.</p>
+<p>قد لا يكون هذا التصميم بكفاءة أو نظافة ما يمكن أن يكون عليه، لكنه يتيح فعلًا للأجزاء الأقدم من النظام أن تصبح «متوافقة» مع بيانات Integrator دون تعديل يُذكر. وإلى جانب ذلك، فإنّ إبقاء المشاهدة بأبسط صورة ممكنة عبر الإشارة إلى نوع واحد فقط من الأصناف يحسّن وضوح ملف JSP ويسهّل التصحيح عند حدوث خطأ.</p>
 <h2 id="167-lessons-learned-الدروس-المستفادة"><bdi>16.7. Lessons Learned </bdi>(الدروس المستفادة)</h2>
 <p>كما يمكنك أن تتخيّل على الأرجح، لا يخلو OSCAR من نصيبه من المشكلات فيما يتعلق بالتصميم العام. لكنّه يقدّم مجموعة متكاملة من الميزات لن يعثر معظم المستخدمين فيها على أي مشكلات. وفي نهاية المطاف، هذا هو هدف المشروع: تقديم حلٍّ جيد يعمل في معظم المواقف.</p>
 <p>لا أستطيع التحدث نيابةً عن مجتمع OSCAR بأكمله، لذا سيكون هذا القسم ذاتيًا إلى حدٍّ كبير ومن منظوري الشخصي. وأنا أرى أنّ هناك بعض الخلاصات المهمّة من النقاش المعماري حول المشروع.</p>
@@ -185,7 +185,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -193,8 +193,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

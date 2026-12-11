@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -90,7 +90,7 @@
 <p>[حفيف]</p>
 <p>[نقر]</p>
 <p><strong>آنا بيل:</strong> لنبدأ محاضرة اليوم. تركتكم في المحاضرة الماضية بوعد بخوارزميات أكبر وأفضل لما نحاول فعله، أي تقريب الجذور التربيعية وما شابه. اليوم آخر خوارزمية لفترة، قبل العودة للمزيد من صياغة Python. نقدّم اليوم خوارزمية الـ <strong>bisection search (البحث بالتنصيف)</strong>.</p>
-<p>لكن قبل ذلك لنتذكر أين توقفنا. تحدثنا عن <strong>floating point numbers (أعداد الفاصلة العائمة)</strong> ثم <strong>approximation algorithms (خوارزميات التقريب)</strong>. تحدثنا عنها لأننا أردنا خوارزمية أفضل من <strong>guess and check (التخمين والتحقق)</strong>، الذي كان محدودًا جدًا بمجموعة شاملة من الحلول المحتملة.</p>
+<p>لكن قبل ذلك لنتذكر أين توقفنا. تحدثنا عن <strong>floating point numbers (أعداد الفاصلة العائمة)</strong> ثم <strong>approximation algorithms (خوارزميات التقريب)</strong>. تحدثنا عنها لأننا أردنا خوارزمية أفضل من <strong>guess and check (تخمين وتحقّق)</strong>، الذي كان محدودًا جدًا بمجموعة شاملة من الحلول المحتملة.</p>
 <p>لم نرد مجموعة شاملة نبحث فيها فقط، بل تقريبًا يحل المسائل. قلنا بدل زيادات صحيحة مثلًا عند البحث عن جذور القيم، لنجرب زيادات أصغر: 0.1 أو 0.25 أو 0.001، ما نشاء.</p>
 <p>وبعدما بدأنا بهذه الأعداد كان مهمًا فهم ما يحدث خلف الكواليس. رأينا أنها لا تُمثَّل في الذاكرة مباشرة على نحو دقيق؛ غالبية الأعداد يحدث لها تقريب عند التخزين. وهو صغير جدًا، مثل 10 أس سالب 10 — عفوًا، 2 أس سالب 32، وهو تقريبًا 10 أس سالب 10. يبدو صغيرًا، لكن حتى حلقة تجمع 0.1 مع نفسها عشر مرات أعطت نتائج مفاجئة جدًا.</p>
 <p>قدّمت طريقة التقريب فكرة أننا نستطيع تقريب جذر عدد، لكن لا نفحص المساواة. لا نقول إن التقريب مربّعًا، أو ما نفعله لحل المسألة، يساوي العدد المطلوب تمامًا. نحتاج هامشًا صغيرًا، جاء في صورة <strong>epsilon (إبسيلون)</strong>. نقرّب الحل بالسؤال: هل يقع ضمن زائد أو ناقص إبسيلون من القيمة المطلوبة؟</p>
@@ -131,7 +131,7 @@
 <p>[هتاف]</p>
 <p>ليس 100، لكن فيه 1 و0، فها أنت. رائع، سعيدة جدًا أنك لعبت. استغرقت فعليًا سبعة تخمينات فقط. كان يمكنني التلاعب أفضل قليلًا، لأن فرصة فوزك بهذه اللعبة نحو 1 من 3. أحسنت جدًا.</p>
 <p>ما طريقة تفكيرك؟ أظن بعد بعضها فهم من لم يفكر هكذا. كنت تخمّن المنتصف في كل مرة أخبرك أعلى أو أقل.</p>
-<p>البحث بالتنصيف طريقة لمسائل فيها ترتيب لما تبحثون فيه. نعرف الـ <strong>interval (المجال)</strong>، في الكتاب من 1 إلى 448؛ <strong>low (حد أدنى)</strong> عند 1 و<strong>high (حد أعلى)</strong> عند 448، والإجابة بينهما. يمكن أعدادًا صحيحة كالكتاب أو أجزاء كسرية. الفكرة تخمين الـ <strong>midpoint (نقطة المنتصف)</strong>، تخمين جيد كأي آخر.</p>
+<p>البحث بالتنصيف طريقة لمسائل فيها ترتيب لما تبحثون فيه. نعرف الـ <strong>interval (المجال)</strong>، في الكتاب من 1 إلى 448؛ <strong>low (منخفض)</strong> عند 1 و<strong>high (مرتفع)</strong> عند 448، والإجابة بينهما. يمكن أعدادًا صحيحة كالكتاب أو أجزاء كسرية. الفكرة تخمين الـ <strong>midpoint (نقطة المنتصف)</strong>، تخمين جيد كأي آخر.</p>
 <p>لكن بناء على إجابتي، لأنني أعطي الآن هل أعلى أو أقل، تستبعد نصف <strong>search space (فضاء البحث)</strong>. عند تخمين 244 استبعدت هذا النصف كله من الكتاب. كأنني آخذ 448 صفحة وأجد الوسط وأمزّقه نصفين وأرمي الصفحات العليا. صار كتابًا أنحف، وهو ما تبحث فيه الآن.</p>
 <p>ثم تكرر العملية. الحد الأدنى يبقى الصفحة 1، لا معلومات عن مدى النزول، والحد الأعلى يصبح تخمينك الأخير 224. ثم تخمّن المنتصف في هذا الكتاب الأنحف.</p>
 <p>ينبغي أن يحرّك هذا في أذهانكم فكرة الحوسبة وما تعلمناه. بمجرد قول نكرر التخمين في نسخة أصغر من الكتاب، فلدينا حلقة؛ ينبغي التفكير في ذلك.</p>
@@ -290,7 +290,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -298,8 +298,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

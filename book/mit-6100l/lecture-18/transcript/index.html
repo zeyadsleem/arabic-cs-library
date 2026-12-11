@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -153,7 +153,7 @@
 <p>عندما ننشئ مثيلات فعلية، فهذا حين يبدأ استخدام مخططنا، تعريفنا المجرد. والآن أنشئ كائنات فعلية يمكنني أخذ قيم <code>x</code> منها، وتغيير قيم <code>x</code> لها، والحصول على مسافات بينها وبين كائنات أخرى، وهكذا وهكذا.</p>
 <p>حسنًا. ما أود فعله تاليًا هو أخذ صنف النقطة الإحداثية هذا وبناء صنف دائرة به. وهذا يسير جنبًا إلى جنب مع فكرة أنك عندما تقرر كيف تنشئ صنفًا، تملك اتخاذ قرار التصميم. عندما كان <strong>Finger Exercise (تمرين الأصابع)</strong> لمحاضرة الاثنين — اليوم الأربعاء، نعم. محاضرة الاثنين — كان عليكم إنشاء مركز — آسفة، صنف دائرة.</p>
 <p>لكن الطريقة التي عرّفنا بها صنف الدائرة في تمرين الأصابع ذاك كانت أساسًا ب<strong>radius (نصف قطر)</strong> تلك الدائرة. كانت تلك الطريقة الوحيدة التي جرّدنا بها تلك الدائرة. لكن الآن، في هذه المحاضرة، سنتخذ قرار تصميم مختلفًا ونقول إن الدائرة ستُعرَّف الآن باستخدام شيئين.</p>
-<p>الأول نصف القطر. سأقول إن ذلك <strong>integer (عدد صحيح)</strong>. والثاني سيكون <strong>center (مركز الدائرة)</strong>. كما في الصورة هناك، سأقول إن الدائرة تعتمد على المركز ونصف القطر هذا. ولن يكون المركز <strong>float (عدد فاصلة عائمة)</strong>. ولن يكون صفًّا (Tuple). ولن يكون <code>int</code>. سيكون كائنًا إحداثيًّا (Coordinate Object)، نوع البيانات الذي كنّا نكتبه للتو.</p>
+<p>الأول نصف القطر. سأقول إن ذلك <strong>integer (عدد صحيح)</strong>. والثاني سيكون <strong>center (مركز الدائرة)</strong>. كما في الصورة هناك، سأقول إن الدائرة تعتمد على المركز ونصف القطر هذا. ولن يكون المركز <strong>float (عدد ذو فاصلة عائمة)</strong>. ولن يكون صفًّا (Tuple). ولن يكون <code>int</code>. سيكون كائنًا إحداثيًّا (Coordinate Object)، نوع البيانات الذي كنّا نكتبه للتو.</p>
 <h2 id="source-page-5-صفحة-المصدر-5"><bdi>Source page 5 </bdi>(صفحة المصدر 5)</h2>
 <p>حسنًا، جيد. ليس هذا سرًّا. لم أخفض صوتي عمدًا. أردت فقط أن تستقر هذه الفكرة في أذهانكم. إحدى سمات البيانات عندنا لصنف الدائرة كائن إحداثي. نستخدم إذًا كائنًا كتبناه للتو لإنشاء كائن أكثر تعقيدًا، دائرة.</p>
 <p>ها هو تعريف صنفي. نوع البيانات اسمه <code>Circle</code>. مرة أخرى، يرث كل — الأب لـ<code>Circle</code> مجرد كائن Python عام. أول تابع يجب أن نكتبه هو تابع <code>init</code>. المعامل الأول <code>self</code>، أي هذا الشيء الذي أنشئه الآن. وأقول إنه لإنشاء دائرة، يجب أن أعطيها مركزًا، ويجب أن أعطيها نصف قطر.</p>
@@ -279,7 +279,7 @@
 <p><strong>ملاحظة المترجم:</strong> المداخلة الأخيرة غير مسموعة بالكامل، وتُذكر فيها فقط <code>self.num = self.denom</code>. هذه التعليمة وحدها لا تبدّل القيمتين؛ يلزم حفظ القيمة القديمة أو استخدام إسناد متزامن مثل <code>self.num, self.denom = self.denom, self.num</code>. لا يمكن استنتاج بقية حل الطالب من التفريغ، ونُقل رد المتحدثة كما ورد.</p>
 </blockquote>
 <p>فلنجرّبه قليلًا أكثر. هنا لدي عمليتا الجمع هاتان. هذا بالضبط ما كان لدينا سابقًا، الكود نفسه تمامًا. لكن الغريب — وربما استغربتم أنتم أيضًا ذلك عندما شغّلناه أول مرة — هو أنني أجري عمليات بكائني كسر، ومع ذلك يعطيني تابعا <code>plus</code> و<code>times</code> أعداد فاصلة عائمة، وهذا غريب قليلًا، صحيح؟</p>
-<p>من الناحية المثالية، إذا كنّا نعمل مع كائنات كسور، أود أن يكون الإرجاع أيضًا كائن كسر، حتى أستطيع بعد ذلك العمل مع المزيد من كائنات الكسور لاحقًا. هذا شيء غريب. وشيء غريب آخر هو أننا إذا طبعنا بعد ذلك أحد الكائنات التي أنشأناها، <code>f1</code> في هذه الحالة — نستخدم تعليمات الطباعة كثيرًا ل<strong>debugging (تنقيح الأخطاء)</strong> وما شابه.</p>
+<p>من الناحية المثالية، إذا كنّا نعمل مع كائنات كسور، أود أن يكون الإرجاع أيضًا كائن كسر، حتى أستطيع بعد ذلك العمل مع المزيد من كائنات الكسور لاحقًا. هذا شيء غريب. وشيء غريب آخر هو أننا إذا طبعنا بعد ذلك أحد الكائنات التي أنشأناها، <code>f1</code> في هذه الحالة — نستخدم تعليمات الطباعة كثيرًا ل<strong>debugging (تصحيح الأخطاء)</strong> وما شابه.</p>
 <h2 id="source-page-11-صفحة-المصدر-11"><bdi>Source page 11 </bdi>(صفحة المصدر 11)</h2>
 <p>إذا استخدمت تعليمة الطباعة على كائن من نوع أنشأته — في هذه الحالة <code>SimpleFraction</code> — تُخرج Python هذا. تقول: كائنك كائن من النوع <code>SimpleFraction</code> عند <strong>memory location (موقع الذاكرة)</strong> هذا. لا، شكرًا. هذا ليس مفيدًا جدًّا لي، صحيح؟ ما أود معرفته ربما تمثيل لطيف لكائن الكسر عندي، مثل <code>3/4</code>. لا يهمني موقع الذاكرة الذي يوجد فيه.</p>
 <p>وهناك شيء آخر نود محاولة فعله — هذا صنف يمثّل شيئًا عدديًّا. فمن الأشياء التي قد يريد الناس فعلها بالفطرة استخدام <strong>operators (معاملات)</strong> مثل النجمة أو الزائد أو الشرطة المائلة للقسمة والجمع والضرب لهذه الأشياء الكسرية. لكن إذا شغّلنا معامل النجمة بين كائن من النوع <code>SimpleFraction</code> مضروبًا في كائن آخر من النوع <code>SimpleFraction</code>، تعطينا Python خطأ. وسأريكم حتى الخطأ، هنا.</p>
@@ -288,7 +288,7 @@
 <p>كل هذه المعاملات — <code>print</code>، و<code>len</code> اللذان كنّا نستخدمهما، والنجمة، والجمع، وأصغر من، وأكبر من، وحتى الأقواس المربعة لفهرسة شيء — هي في الواقع <strong>shorthand notations (صيغ مختصرة)</strong>. إنها عمليات شائعة حقًّا تريد تنفيذها. وتتيح لكم Python استخدام هذه العمليات الشائعة بدلًا من كتابة أسماء الدوال المطوّلة جدًّا هذه.</p>
 <p>لكن في الواقع، وراء الكواليس، كل هذه العمليات المختصرة تشغّل تابعًا بالفعل. مرة أخرى، ليس سرًّا — لا أخفض صوتي لأنه سر، لكنه رائع حقًّا فقط. كل هذه العمليات، مثل الضرب أو تعليمة الطباعة، تُستبدَل بتابع فقط.</p>
 <p>وأسماء التوابع تبدو هكذا. إنها توابع دندر، تمامًا كما كان تابع <code>init</code> تابعًا خاصًّا تشغّله Python عندما يحدث شيء خاص، مثل أنك تنشئ كائنًا. حسنًا، عندما يحدث شيء خاص، مثل أنك تستخدم معامل الزائد بين كائن من نوعك وشيء آخر، ستشغّل Python أيضًا تابع دندر الخاص هذا وراء الكواليس.</p>
-<p>وكذلك هنا، إذا أردت ضرب كائني في شيء آخر، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. وإذا أردت طباعة كائن من نوعي، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. حتى شيء مثل <strong>casting (تحويل النوع)</strong>، إذا أردت تحويل كائني إلى عدد فاصلة عائمة، أو إلى سلسلة نصية، أو إلى شيء، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس.</p>
+<p>وكذلك هنا، إذا أردت ضرب كائني في شيء آخر، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. وإذا أردت طباعة كائن من نوعي، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس. حتى شيء مثل <strong>casting (تحويل صريح)</strong>، إذا أردت تحويل كائني إلى عدد فاصلة عائمة، أو إلى سلسلة نصية، أو إلى شيء، ستشغّل Python تابع دندر الخاص هذا وراء الكواليس.</p>
 <p>ثم هناك مجموعة كاملة من التوابع الأخرى، حتى الفهرسة في قائمة — أو آسفة، ليست قائمة، الفهرسة في كائن من نوعك. إذا أنشأت كائنًا مثل <strong>queue (طابور)</strong> أو <strong>stack (مكدّس)</strong>، حيث تعرف أن لديك مجموعة تسلسلات من الكائنات، تستطيع إخبار Python كيف تفهرس كائنًا من نوعك، كائنًا هو طابور.</p>
 <p>كل هذه الأشياء — كل هذه التوابع يجب أن تُنفَّذ في موضع ما. معظمها الآن غير منفّذ في كائن Python الأساسي، باستثناء <code>str</code>. تابع <code>str</code> في الواقع يطبع موقع الذاكرة لهذا الكائن فقط. هذا بالضبط ما رأيناه من <strong>default behavior (السلوك الافتراضي)</strong>. لكن لا شيء من هذه الأخرى منفّذ فعلًا.</p>
 <h2 id="source-page-12-صفحة-المصدر-12"><bdi>Source page 12 </bdi>(صفحة المصدر 12)</h2>
@@ -400,7 +400,7 @@
 <p>حسنًا. ما الغرض من هاتين المحاضرتين؟ آمل أنه يوضّح أن جمع البيانات والسلوكيات معًا مفيد جدًّا. الهدف النهائي عندما نكتب البرامج هو كتابة كود <strong>modular (مقسّم إلى وحدات)</strong> و<strong>organized (منظّم)</strong>، لأنك قد تريد في المستقبل البناء على هذا الكود.</p>
 <p>في المستقبل قد تريد قراءة هذا الكود لاستخدامه لشيء آخر. وفي المستقبل قد يريد أشخاص آخرون قراءة هذا الكود أو استخدام هذا الكود، هذا الصنف الذي كتبته، لبناء أصناف أكثر تعقيدًا، مثلما استخدمنا صنف <code>Coordinate</code> لبناء صنف <code>Circle</code>.</p>
 <p>قد يستخدم أشخاص آخرون صنف <code>Circle</code> عندك لبناء — لا أعرف — <strong>sphere class (صنف كرة)</strong> أو شيء كهذا، شيء أكثر تعقيدًا. لذلك من اللطيف حقًّا إنشاء أنواع البيانات الصغيرة هذه التي هي منظّمة ومقسّمة إلى وحدات. نجمع أساسًا هذه البيانات — أي ممَّ يتكوّن كائنك — والسلوكيات معًا، حتى نستطيع استخدام هذه الكائنات بطريقة متسقة بصورة جميلة.</p>
-<p>تذكّروا أنه عندما كنّا نتعلّم الدوال، كانت فكرتا <strong>decomposition (التفكيك)</strong> و<strong>abstraction (التجريد)</strong> مهمتين جدًّا. الدوال أخذت أساسًا جزءًا من الكود وفكّكته إلى <strong>module (وحدة واحدة)</strong> نستطيع إعادة استخدامها في مواضع كثيرة، كثيرة، مختلفة. وجرّدنا تفاصيل الدالة عبر سلاسل التوثيق، حتى لا يضطر الناس إلى الخوض بصعوبة في مجموعة كاملة من الكود لمعرفة ما تفعله الدالة. كل ما فعلوه هو قراءة سلسلة التوثيق، وعرفوا بالضبط ما نريده.</p>
+<p>تذكّروا أنه عندما كنّا نتعلّم الدوال، كانت فكرتا <strong>decomposition (التفكيك)</strong> و<strong>abstraction (التجريد)</strong> مهمتين جدًّا. الدوال أخذت أساسًا جزءًا من الكود وفكّكته إلى <strong>module (وحدة)</strong> نستطيع إعادة استخدامها في مواضع كثيرة، كثيرة، مختلفة. وجرّدنا تفاصيل الدالة عبر سلاسل التوثيق، حتى لا يضطر الناس إلى الخوض بصعوبة في مجموعة كاملة من الكود لمعرفة ما تفعله الدالة. كل ما فعلوه هو قراءة سلسلة التوثيق، وعرفوا بالضبط ما نريده.</p>
 <h2 id="source-page-19-صفحة-المصدر-19"><bdi>Source page 19 </bdi>(صفحة المصدر 19)</h2>
 <p>الآن، البرمجة كائنية التوجه في أصناف Python لها تلك القوة الكبيرة نفسها في التفكيك والتجريد، صحيح؟ فيها مجموعة من الوحدات التي ننشئها هنا، حيث نجمع البيانات والسلوكيات، حتى نستطيع إنشاء مجموعة كاملة من الكائنات التي تتصرف بالطريقة نفسها تمامًا — متسقة بصورة جميلة — بحيث نعرف أنني إذا أنشأت كائنًا إحداثيًّا هنا، فستكون له قيمة <code>x</code> وقيمة <code>y</code>. وإذا أنشأت كائنًا إحداثيًّا آخر، فستكون له أيضًا قيمة <code>x</code> وقيمة <code>y</code>. لن تكون له فجأة قيم <code>x</code> و<code>y</code> و<code>z</code>.</p>
 <p>إنشاء هذه الكائنات التي تعمل بطريقة متسقة هو شيء — التفكيك والتجريد يعملان مع أفكار التفكيك والتجريد، تمامًا كما فعلت الدوال. حسنًا. في المحاضرة القادمة سنبدأ بـ — سنقدّم قليلًا أكثر عن هذه الأصناف. ثم سنبدأ ب<strong>inheritance (الوراثة)</strong>، أي جعل الآباء كائنات أنشأناها. حسنًا.</p>
@@ -410,7 +410,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -418,8 +418,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

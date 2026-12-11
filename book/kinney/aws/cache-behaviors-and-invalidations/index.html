@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -98,10 +98,10 @@
     Purge --&gt; Hit
 </code></pre>
 <h2 id="how-cloudfront-decides-what-to-cache-كيف-تقرر-cloudfront-ما-تخزنه-مؤقتا"><bdi>How CloudFront Decides What to Cache </bdi>(كيف تقرّر CloudFront ما تخزّنه مؤقتًا)</h2>
-<p>يُقيَّم كل طلب إلى توزيع CloudFront لديك وفق مجموعة قواعد تُسمّى <strong>cache behaviors (سلوكات التخزين المؤقت)</strong>. ويحدّد كل سلوك:</p>
+<p>يُقيَّم كل طلب إلى توزيع CloudFront لديك وفق مجموعة قواعد تُسمّى <strong>cache behaviors (سلوكات الذاكرة المؤقتة)</strong>. ويحدّد كل سلوك:</p>
 <ul>
 <li><strong>path pattern (نمط المسار)</strong>: عناوين URL التي ينطبق عليها هذا السلوك (مثل <code>*.html</code> أو <code>/api/*</code> أو <code>*</code> لكل شيء).</li>
-<li><strong>cache policy (سياسة التخزين المؤقت)</strong>: مدة تخزين المحتوى مؤقتًا والعوامل التي تجعل الاستجابة المخزّنة فريدة.</li>
+<li><strong>cache policy (سياسة الذاكرة المؤقتة)</strong>: مدة تخزين المحتوى مؤقتًا والعوامل التي تجعل الاستجابة المخزّنة فريدة.</li>
 <li><strong>origin (الأصل)</strong>: الأصل الذي تُجلب منه المحتوى عند عدم وجوده في ذاكرة التخزين المؤقت.</li>
 <li><strong>viewer protocol policy (سياسة بروتوكول المشاهد)</strong>: هل يُسمح بـ HTTP أو HTTPS أو إعادة توجيه HTTP إلى HTTPS.</li>
 </ul>
@@ -161,7 +161,7 @@ aws s3 <span class="hljs-built_in">sync</span> ./build/assets s3://my-frontend-a
   --region us-east-1
 </code></pre>
 <h2 id="cache-keys-مفاتيح-التخزين-المؤقت"><bdi>Cache Keys </bdi>(مفاتيح التخزين المؤقت)</h2>
-<p>تستخدم CloudFront <strong>cache key (مفتاح تخزين مؤقت)</strong> لتحديد ما إذا كانت استجابة مخزّنة تستطيع خدمة طلب معين. وافتراضيًا يتكون مفتاح التخزين المؤقت من مسار URL وترويسة <code>Host</code>. فالطلبان إلى المسار نفسه ينتجان مفتاح التخزين المؤقت نفسه ويحصلان على الاستجابة المخزّنة نفسها.</p>
+<p>تستخدم CloudFront <strong>cache key (مفتاح الذاكرة المؤقتة)</strong> لتحديد ما إذا كانت استجابة مخزّنة تستطيع خدمة طلب معين. وافتراضيًا يتكون مفتاح التخزين المؤقت من مسار URL وترويسة <code>Host</code>. فالطلبان إلى المسار نفسه ينتجان مفتاح التخزين المؤقت نفسه ويحصلان على الاستجابة المخزّنة نفسها.</p>
 <p>ويمكنك توسيع مفتاح التخزين المؤقت ليشمل:</p>
 <ul>
 <li><strong>query strings (سلاسل الاستعلام)</strong>: <code>?v=2</code> و<code>?v=3</code> تُخزَّنان مؤقتًا بشكل منفصل.</li>
@@ -203,7 +203,7 @@ aws s3 <span class="hljs-built_in">sync</span> ./build/assets s3://my-frontend-a
 <p>تقيّم CloudFront السلوكات بالترتيب، من الأكثر تحديدًا إلى الأقل. فأول سلوك يطابق نمط مساره الطلب هو الفائز، ويُقيَّم السلوك الافتراضي (<code>*</code>) دائمًا أخيرًا.</p>
 <p>ولمعظم عمليات نشر الواجهة الأمامية، لا تحتاج إلى سلوكات تخزين مؤقت مخصّصة. فمزيج سياسة التخزين المؤقت CachingOptimized مع ترويسات <code>Cache-Control</code> لكل ملف على كائنات S3 يمنحك تحكمًا كافيًا. وتصبح السلوكات المخصّصة مفيدة عندما تبدأ في توجيه مسارات مختلفة إلى أصول مختلفة (مثلًا يذهب <code>/api/*</code> إلى API Gateway بينما يذهب <code>/*</code> إلى S3).</p>
 <h2 id="cache-invalidations-عمليات-إبطال-ذاكرة-التخزين-المؤقت"><bdi>Cache Invalidations </bdi>(عمليات إبطال ذاكرة التخزين المؤقت)</h2>
-<p>عندما تنشر محتوى جديدًا إلى S3، قد تظل النسخ القديمة مخزّنة مؤقتًا في مواقع حافة CloudFront. ولديك خياران لإيصال المحتوى الجديد إلى المستخدمين: <strong>cache invalidation (إبطال ذاكرة التخزين المؤقت)</strong> و<strong>cache busting (كسر التخزين المؤقت)</strong>.</p>
+<p>عندما تنشر محتوى جديدًا إلى S3، قد تظل النسخ القديمة مخزّنة مؤقتًا في مواقع حافة CloudFront. ولديك خياران لإيصال المحتوى الجديد إلى المستخدمين: <strong>cache invalidation (إبطال الذاكرة المؤقتة)</strong> و<strong>cache busting (كسر الذاكرة المؤقتة)</strong>.</p>
 <h3 id="invalidation-tell-cloudfront-to-drop-cached-copies-الإبطال-اطلب-من-cloudfront-إسقاط-النسخ-المخزنة"><bdi>Invalidation: Tell CloudFront to Drop Cached Copies </bdi>(الإبطال: اطلب من CloudFront إسقاط النسخ المخزّنة)</h3>
 <p>يعلّم <strong>invalidation (الإبطال)</strong> الكائنات المخزّنة مؤقتًا بأنها قديمة. وعند الطلب التالي لذلك الكائن في كل موقع حافة (بعد أن يستقبل الموقع الإبطال)، تجلب CloudFront أحدث نسخة من الأصل. ولا تُزال النسخ المخزّنة القائمة فعليًا — بل تُوسم فقط بأنها لم تعد صالحة.</p>
 <pre><code class="language-bash">aws cloudfront create-invalidation \
@@ -329,7 +329,7 @@ aws cloudfront create-invalidation \
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -337,8 +337,8 @@ aws cloudfront create-invalidation \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

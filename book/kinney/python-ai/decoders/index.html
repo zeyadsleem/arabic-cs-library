@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -143,7 +143,7 @@ model = AutoModelForCausalLM.from_pretrained(model_name)
 <h2 id="autoregressive-generation-التوليد-الانحداري-التلقائي"><bdi>Autoregressive generation </bdi>(التوليد الانحداري التلقائي)</h2>
 <p><strong>Autoregressive generation (التوليد الانحداري التلقائي)</strong> مصطلح فخم لفكرة بسيطة: تنبؤ النموذج التالي يعتمد على تنبؤاته السابقة. وتتبع عملية التوليد حلقة خطوة بخطوة:</p>
 <ol>
-<li>ابدأ بـ<strong>prompt (مطالبة)</strong></li>
+<li>ابدأ بـ<strong>prompt (التوجيه)</strong></li>
 <li>يتنبأ النموذج بـ<strong>probabilities for the next token (احتمالات الرمز التالي)</strong></li>
 <li>تختار الـ decoding strategy token واحدًا من <strong>probability distribution (التوزيع الاحتمالي)</strong></li>
 <li>يُضاف الرمز المختار إلى متتالية المدخل</li>
@@ -311,7 +311,7 @@ out = model.generate(
 <p>يحتفظ الـ beam search بـk فرضيات جزئية، ويوسّعها، ويطبّق تطبيع الطول لتجنّب تفضيل المتتاليات القصيرة. وهو ينتج مخرجات أعلى جودة لكن أكثر استهلاكًا للحساب.</p>
 <h2 id="performance-tips-نصائح-الأداء"><bdi>Performance tips </bdi>(نصائح الأداء)</h2>
 <p><strong>Caching (التخزين المؤقت)</strong>: استخدم <strong>KV cache</strong> لتجنّب إعادة حساب الانتباه للرموز السابقة في التوليدات الطويلة. فعّله بـ<code>model.config.use_cache = True</code>.</p>
-<p><strong>Batching (الدفعات)</strong>: جمّع الـ prompts المتقاربة في الطول لتعظيم الإنتاجية وتقليل هدر الحشو.</p>
+<p><strong>Batching (التجميع)</strong>: جمّع الـ prompts المتقاربة في الطول لتعظيم الإنتاجية وتقليل هدر الحشو.</p>
 <p><strong>Mixed precision (الدقة المختلطة)</strong>: استخدم fp16/bf16 لاستدلال أسرع على وحدات GPU الحديثة:</p>
 <pre><code class="language-python">model = model.half()  <span class="hljs-comment"># Convert to fp16</span>
 <span class="hljs-comment"># or</span>
@@ -345,7 +345,7 @@ output = model.generate(
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -353,8 +353,8 @@ output = model.generate(
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

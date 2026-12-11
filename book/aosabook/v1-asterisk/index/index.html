@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -190,7 +190,7 @@ exten =&gt; 1234,1,Answer()
 <p>تقدّم وحدات مُحوِّل الترميز تنفيذًا واحدًا أو أكثر لواجهة <code>ast_translator</code>. ويمتلك الـ <strong>translator (المترجم)</strong> سمات للصيغة المصدرية وصيغة الوجهة. كما يوفّر callback يُستخدم لتحويل جزء من الوسائط من الصيغة المصدرية إلى صيغة الوجهة. وهو لا يعرف شيئًا عن مفهوم المكالمة الهاتفية. فهو لا يعرف سوى كيفية تحويل الوسائط من صيغة إلى أخرى.</p>
 <p>لمزيد من المعلومات التفصيلية حول واجهة برمجة تطبيقات المترجم، راجع <code>include/asterisk/translate.h</code> و<code>main/translate.c</code>. ويمكن العثور على تنفيذات تجريد المترجم في المجلد <code>codecs</code>.</p>
 <h2 id="13-threads-الخيوط"><bdi>1.3. Threads </bdi>(الخيوط)</h2>
-<p>Asterisk تطبيق كثيف الخيوط إلى حد بعيد. فهو يستخدم واجهة برمجة تطبيقات الخيوط في POSIX لإدارة الخيوط والخدمات المرتبطة بها مثل الـ <strong>locking (الأقفال)</strong>. وكل شيفرة Asterisk التي تتفاعل مع الخيوط تفعل ذلك عبر مجموعة من الـ <strong>wrappers (أغلفة)</strong> المستخدمة لأغراض الـ <strong>debugging (التنقيح)</strong>. ويمكن تصنيف معظم خيوط Asterisk إما كـ <strong>Network Monitor Thread (خيط مراقبة شبكة)</strong> أو كـ <strong>Channel Thread (خيط قناة)</strong> (ويُشار إليه أحيانًا أيضًا باسم خيط PBX، لأن غرضه الأساسي هو تشغيل PBX لقناة ما).</p>
+<p>Asterisk تطبيق كثيف الخيوط إلى حد بعيد. فهو يستخدم واجهة برمجة تطبيقات الخيوط في POSIX لإدارة الخيوط والخدمات المرتبطة بها مثل الـ <strong>locking (الأقفال)</strong>. وكل شيفرة Asterisk التي تتفاعل مع الخيوط تفعل ذلك عبر مجموعة من الـ <strong>wrappers (أغلفة)</strong> المستخدمة لأغراض الـ <strong>debugging (تصحيح الأخطاء)</strong>. ويمكن تصنيف معظم خيوط Asterisk إما كـ <strong>Network Monitor Thread (خيط مراقبة شبكة)</strong> أو كـ <strong>Channel Thread (خيط قناة)</strong> (ويُشار إليه أحيانًا أيضًا باسم خيط PBX، لأن غرضه الأساسي هو تشغيل PBX لقناة ما).</p>
 <h3 id="131-network-monitor-threads-خيوط-مراقبة-الشبكة"><bdi>1.3.1. Network Monitor Threads </bdi>(خيوط مراقبة الشبكة)</h3>
 <p>توجد خيوط مراقبة الشبكة في كل مشغّل قنوات رئيسي في Asterisk. وهي مسؤولة عن مراقبة الشبكة التي تتصل بها (سواء كانت شبكة إنترنت أو PSTN أو غير ذلك)، ومراقبة المكالمات الواردة أو أنواع أخرى من الطلبات الواردة. وهي تتولى خطوات الاتصال الأولية مثل المصادقة والتحقق من الرقم المُطلب. وبمجرد اكتمال إعداد المكالمة، ستنشئ خيوط المراقبة instance من قناة Asterisk (<code>ast_channel</code>)، وتبدأ خيط قناة للتعامل مع المكالمة طوال ما تبقّى من مدتها.</p>
 <h3 id="132-channel-threads-خيوط-القنوات"><bdi>1.3.2. Channel Threads </bdi>(خيوط القنوات)</h3>
@@ -207,7 +207,7 @@ exten =&gt; 1234,1,Answer()
 <pre><code>exten =&gt; *123,1,Answer()
     same =&gt; n,VoicemailMain()
 </code></pre>
-<p>عندما ينفّذ خيط القناة تطبيق <code>Answer</code>، سيرد Asterisk على المكالمة الواردة. ويتطلب الرد على مكالمة معالجة خاصة بالتقنية، لذا إلى جانب بعض المعالجة العامة للرد، تُستدعى الدالة <code>answer</code> في البنية <code>ast_channel_tech</code> المرتبطة للتعامل مع الرد على المكالمة. وقد ينطوي ذلك على إرسال حزمة خاصة عبر شبكة إنترنت، أو رفع خط تماثلي من الـ <strong>off hook (الخطّاف)</strong>، إلخ.</p>
+<p>عندما ينفّذ خيط القناة تطبيق <code>Answer</code>، سيرد Asterisk على المكالمة الواردة. ويتطلب الرد على مكالمة معالجة خاصة بالتقنية، لذا إلى جانب بعض المعالجة العامة للرد، تُستدعى الدالة <code>answer</code> في البنية <code>ast_channel_tech</code> المرتبطة للتعامل مع الرد على المكالمة. وقد ينطوي ذلك على إرسال حزمة خاصة عبر شبكة إنترنت، أو رفع خط تماثلي من الـ <strong>off hook (رفع السماعة)</strong>، إلخ.</p>
 <p>الخطوة التالية هي أن ينفّذ خيط القناة <code>VoicemailMain</code> (<a href="#fig.asterisk.blockDiagramVoicemail">الشكل 1.6</a>). ويوفّر هذا التطبيق الوحدة <code>app_voicemail</code>. ومن الأمور المهمة ملاحظتها أن شيفرة البريد الصوتي، رغم تعاملها مع قدر كبير من تفاعلات المكالمة، لا تعرف شيئًا عن التقنية المستخدمة لإيصال المكالمة إلى نظام Asterisk. فتجريد قناة Asterisk يخفي هذه التفاصيل عن تنفيذ البريد الصوتي.</p>
 <p>هناك ميزات عديدة مشمولة في توفير وصول المتصل إلى بريده الصوتي. غير أن جميعها منفذ أساسًا في قراءة ملفات صوتية وكتابتها استجابةً لمدخلات المتصل، ولا سيما في صورة ضغطات المفاتيح. ويمكن تسليم أرقام DTMF إلى Asterisk بطرق عديدة مختلفة. ومرة أخرى، تُتعامل هذه التفاصيل بواسطة مشغّلات القنوات. وبمجرد وصول ضغطة مفتاح إلى Asterisk، تُحوَّل إلى حدث ضغط مفتاح عام ثم تُمرَّر إلى شيفرة البريد الصوتي.</p>
 <p>من أهم الواجهات في Asterisk التي ناقشناها هي واجهة مُحوِّل الترميز. وهذه التنفيذات للمُحوِّلات مهمة جدًا لسيناريو المكالمة هذا. فعندما تريد شيفرة البريد الصوتي تشغيل ملف صوتي للمتصل، فقد لا تكون صيغة الصوت في الملف الصوتي مطابقة للصيغة المستخدمة في الاتصال بين نظام Asterisk والمتصل. وإذا تطلّب الأمر إعادة ترميز الصوت، فسيبني <strong>translation path (مسار ترجمة)</strong> من مُحوِّل ترميز واحد أو أكثر للانتقال من الصيغة المصدرية إلى صيغة الوجهة.</p>
@@ -246,7 +246,7 @@ exten =&gt; 1234,1,Answer()
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -254,8 +254,8 @@ exten =&gt; 1234,1,Answer()
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

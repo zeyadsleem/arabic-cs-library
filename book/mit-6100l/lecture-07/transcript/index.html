@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -117,7 +117,7 @@
 <p>تُسمى هذه الأجزاء القابلة لإعادة الاستخدام دوال أو إجراءات. سنحاول أساسًا التعبير عن نوع من الحساب، مهمة مفيدة جدًا تريد أداءها مرارًا. وسنرى بعض التفاصيل عن كتابة الدوال، لكنها في الجوهر شيفرة كنتم تكتبونها بالفعل، مكتوبة فقط بطريقة خاصة تجعلها قابلة لإعادة الاستخدام. لذا سنحتاج الآن إلى تغيير طريقتنا في التفكير في الشيفرة قليلًا، مع تقديم الدوال.</p>
 <p>لأننا حتى الآن، حين كنا نكتب دوال في ملف، نكتب أساسًا بعض الشيفرة من الأعلى إلى الأسفل، ثم نفكر فيها على أنها تُنفّذ سطرًا سطرًا من الأعلى إلى الأسفل. لكن بما أننا ننشئ الآن أشياء تسمى دوال، كتلًا صغيرة من الشيفرة يمكن استخدامها مرات كثيرة في أماكن مختلفة من الشيفرة، فسندخل فكرة تعريف الدالة (Defining a function). أي سنكتب جزءًا من الشيفرة، وكل ما يفعله هذا الجزء هو إخبار Python أن هذه وحدة أو دالة موجودة في برنامجي. كل ما نفعله هو تعريف الدالة.</p>
 <p>لكننا لن نشغّل الدالة بالفعل حين نعرّفها. وهذا هو الاختلاف الذي سنحتاج إلى تغيير تفكيرنا بشأنه. عندما تعرّف دالة، فأنت تخبر Python فقط أن هنا جزءًا مفيدًا من الشيفرة موجودًا ويفعل شيئًا، لكنه لا يُشغّل بالفعل حتى تستدعي الدالة.</p>
-<p>والرائع في كتابة الدالة أنك بعد كتابتها مرة واحدة، تستطيع إجراء 100 <strong>function call (استدعاء للدالة)</strong> مختلف إلى قطعة الشيفرة الوحيدة التي كتبتها، لاحقًا في برنامجك. تستطيع استدعاء الدالة مرات كثيرة بمدخلات مختلفة لتعطيك مخرجات مختلفة، لكنك لم تحتج إلى كتابتها إلا مرة واحدة. وسأقارن هذا بكتابة الشيفرة في ملف.</p>
+<p>والرائع في كتابة الدالة أنك بعد كتابتها مرة واحدة، تستطيع إجراء 100 <strong>function call (استدعاء دالة)</strong> مختلف إلى قطعة الشيفرة الوحيدة التي كتبتها، لاحقًا في برنامجك. تستطيع استدعاء الدالة مرات كثيرة بمدخلات مختلفة لتعطيك مخرجات مختلفة، لكنك لم تحتج إلى كتابتها إلا مرة واحدة. وسأقارن هذا بكتابة الشيفرة في ملف.</p>
 <h2 id="source-page-4-صفحة-المصدر-4"><bdi>Source page 4 </bdi>(صفحة المصدر 4)</h2>
 <p>حين نكتب الشيفرة في ملف، نعم، يمكننا كتابة مجموعة كبيرة من الأسطر، لكن الشيفرة لا تعمل أثناء كتابتنا لها. علينا بالفعل الضغط على زر التشغيل لتشغيل الملف. وبالمثل، حين نخبر Python أنني سأنشئ هذه الدالة التي تفعل شيئًا مفيدًا، فهي لا تُشغّل تلك الأسطر بالفعل. علينا إخبار Python أننا نريد تشغيل هذه الدالة.</p>
 <p>لذلك أول ما سنفعله في المحاضرة هو إنشاء دالة بالفعل. سأريكم كيف تعرّفون دالة، أي تخبرون Python أن هذه الدالة موجودة. ثم سنرى كيف نشغّل الدالة بالفعل لتعطينا بعض القيم المفيدة.</p>
@@ -163,7 +163,7 @@
 <p>وهذا هو شكل الشيفرة: مجرد تعريف <code>is_even</code>، ثم تشغيل استدعاء دالة. هذا كل ما سيكون في ملفنا. هنا تعريف الدالة، ثم، عند مستوى المسافة البادئة نفسه، استدعاء الدالة، لأن الاستدعاء ليس جزءًا من الدالة. الاستدعاء يستخدم الدالة التي كتبناها فحسب.</p>
 <p>ما الذي يحدث بالضبط؟ سنمضي الآن قليلًا خطوة خطوة، بتفصيل أكبر عما يحدث بالضبط حين نستدعي الدالة. حين نجري الاستدعاء— مرة أخرى، تعريف الدالة يخبر Python فقط أن لدينا هذه الدالة التي تفعل شيئًا في برنامجنا، ثم هنا لدينا استدعاء الدالة.</p>
 <p>بمجرد أن ترى Python استدعاء الدالة، تبدأ فعل شيء مفيد. أما هنا في الأعلى، فتخزن هذا في الذاكرة نوعًا ما. بمجرد أن ترى استدعاء <code>is_even</code> مع <code>3</code>، تنظر إلى معامل الإدخال في الاستدعاء. وترون هنا قيمة. إنها كائن فعلي ملموس. ليست متغيرًا عشوائيًا، ولا شيئًا مجردًا، بل العدد <code>3</code>.</p>
-<p>أما <code>i</code> هنا في تعريف الدالة فيُسمى <strong>formal parameter (معاملًا شكليًا)</strong>. إنه مجرد. كتبنا جسم الدالة بافتراض أن المستخدم سيعطينا في النهاية قيمة لـ<code>i</code>. لكن داخل جسم الدالة نفسه، <code>i</code> مجرد متغير نستخدمه.</p>
+<p>أما <code>i</code> هنا في تعريف الدالة فيُسمى <strong>formal parameter (معامل شكلي)</strong>. إنه مجرد. كتبنا جسم الدالة بافتراض أن المستخدم سيعطينا في النهاية قيمة لـ<code>i</code>. لكن داخل جسم الدالة نفسه، <code>i</code> مجرد متغير نستخدمه.</p>
 <p>يشبه ذلك ما في الاختبارات القصيرة. كنت أقول حتى الآن: افترض أن لديك عددًا <code>n</code> معرّفًا لك، واكتب الشيفرة بافتراض هذا العدد. إنه الشيء نفسه بالضبط. نكتب شيفرة جسم الدالة بافتراض أننا نعرف قيمة لـ<code>i</code>.</p>
 <p>حين ترى Python استدعاء الدالة مع <code>3</code>، تدخل جسم الدالة وتقول: حسنًا، ما معاملاتي؟ يوجد واحد فقط، وهو <code>i</code>. وستطابقها واحدًا واحدًا مع كل المعاملات الفعلية (Actual parameters) المعطاة في الاستدعاء. أي تطابق <code>i</code> مع <code>3</code> ببساطة.</p>
 <p>ثم تنفّذ جسم الدالة. فتستبدل كل موضع ترون فيه <code>i</code>. قد تكون لدينا قطعة أطول من الشيفرة هنا، لكن لدينا سطر واحد فقط. تستبدل <code>i</code> بـ<code>3</code>، فيكون لدينا <code>3%2==0</code>. الآن لدينا قيمة ملموسة، <code>False</code>.</p>
@@ -246,7 +246,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -254,8 +254,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

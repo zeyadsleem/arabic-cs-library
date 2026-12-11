@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -421,7 +421,7 @@ remove_dups(L1, L2)
 </table>
 <h2 id="slide-18-mutation-and-iteration-with-clone-الشريحة-18-التغيير-والتكرار-مع-نسخة"><bdi>Slide 18: <strong>mutation and iteration with clone</strong> </bdi>(الشريحة 18: التغيير والتكرار مع نسخة)</h2>
 <ul>
-<li>اصنع <strong>clone (نسخة)</strong> بـ <code>[:]</code>.</li>
+<li>اصنع <strong>clone (نسخة مستنسخة)</strong> بـ <code>[:]</code>.</li>
 </ul>
 <table>
 <thead>
@@ -673,7 +673,7 @@ remove_dups(L1, L2)
 <h2 id="slide-26-mutation-and-iteration-with-an-alias-الشريحة-26-التغيير-والتكرار-مع-اسم-مستعار"><bdi>Slide 26: <strong>mutation and iteration with an alias</strong> </bdi>(الشريحة 26: التغيير والتكرار مع اسم مستعار)</h2>
 <p><code>L1_copy = L1</code></p>
 <ul>
-<li>علامة الإسناد <code>=</code> على كائن قابل للتغيير تنشئ <strong>alias (اسمًا مستعارًا)</strong>، لا <strong>clone (نسخة)</strong>.</li>
+<li>علامة الإسناد <code>=</code> على كائن قابل للتغيير تنشئ <strong>alias (اسم مستعار)</strong>، لا <strong>clone (نسخة مستنسخة)</strong>.</li>
 </ul>
 <table>
 <thead>
@@ -753,7 +753,7 @@ remove_dups(L1, L2)
 <p><strong>ملاحظة المترجم:</strong> <code>L1_copy</code> و<code>L1</code> اسمان لكائن واحد، ولذلك لا تظهر لقيمة <code>L1_copy</code> قوسان مربّعان منفصلة في الأصل.</p>
 <h2 id="slide-28-big-idea-الشريحة-28-الفكرة-الكبرى"><bdi>Slide 28: <strong>big idea</strong> </bdi>(الشريحة 28: الفكرة الكبرى)</h2>
 <blockquote>
-<p>عندما تمرّر قائمة كـ <strong>parameter (معامل)</strong> إلى دالة، فأنت تصنع اسمًا مستعارًا. <strong>actual parameter (المعامل الفعلي)</strong>، من استدعاء الدالة هو اسم مستعار لـ <strong>formal parameter (المعامل الصوري)</strong>، من تعريف الدالة.</p>
+<p>عندما تمرّر قائمة كـ <strong>parameter (معامل)</strong> إلى دالة، فأنت تصنع اسمًا مستعارًا. <strong>actual parameter (المعامل الفعلي)</strong>، من استدعاء الدالة هو اسم مستعار لـ <strong>formal parameter (معامل شكلي)</strong>، من تعريف الدالة.</p>
 </blockquote>
 <h2 id="slide-29-aliases-in-a-function-call-الشريحة-29-الأسماء-المستعارة-في-نداء-الدالة"><bdi>Slide 29: <strong>aliases: in a function call</strong> </bdi>(الشريحة 29: الأسماء المستعارة — في نداء الدالة)</h2>
 <pre><code class="language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">remove_dups</span>(<span class="hljs-params">L1, L2</span>):
@@ -937,7 +937,7 @@ old_list[<span class="hljs-number">1</span>][<span class="hljs-number">1</span>]
 </ul>
 <h2 id="slide-41-why-lists-and-tuples-الشريحة-41-لماذا-القوائم-والصفوف"><bdi>Slide 41: <strong>why lists and tuples?</strong> </bdi>(الشريحة 41: لماذا القوائم والصفوف؟)</h2>
 <ul>
-<li>إذا كان الـ <strong>mutation (التغيير)</strong> يسبب كل هذه المشاكل، فلماذا نريد القوائم أصلًا؟ أليست الصفوف تكفي؟
+<li>إذا كان الـ <strong>mutation (تغيير في المكان)</strong> يسبب كل هذه المشاكل، فلماذا نريد القوائم أصلًا؟ أليست الصفوف تكفي؟
 <ul>
 <li><strong>efficiency (الكفاءة):</strong> إذا كنّا نجرّسل تسلسلات كبيرة جدًا، فلا نريد نسخَها كاملة في كل مرة نغيّر فيها عنصرًا.</li>
 </ul>
@@ -1032,7 +1032,7 @@ old_list[<span class="hljs-number">1</span>][<span class="hljs-number">1</span>]
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1040,8 +1040,8 @@ old_list[<span class="hljs-number">1</span>][<span class="hljs-number">1</span>]
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

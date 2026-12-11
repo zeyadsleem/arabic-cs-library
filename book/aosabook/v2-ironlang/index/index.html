@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -103,7 +103,7 @@
 <p>ولعلّ من اللافت أن DLR منفَّذة بالكامل كمجموعة مكتبات، ويمكن بناؤها وتشغيلها على ‎.NET 2.0 أيضًا. ولا يلزم أي تغيير على CLR لتنفيذها.</p>
 <h2 id="83-language-implementation-details-تفاصيل-تنفيذ-اللغات"><bdi>8.3. Language Implementation Details </bdi>(تفاصيل تنفيذ اللغات)</h2>
 <p>لكل تنفيذ لغة مرحلتان أساسيتان—<em>التحليل النحوي</em> (الواجهة الأمامية) و<em>توليد الشيفرة</em> (الواجهة الخلفية). في DLR، تنفّذ كل لغة واجهتها الأمامية الخاصة، وفيها محلّل اللغة ومولّد شجرة الصياغة؛ وتوفّر DLR واجهة خلفية مشتركة تأخذ أشجار التعبيرات لتُنتج اللغة الوسيطة (Intermediate Language، أو IL) يستهلكها CLR؛ ثم يمرّر CLR الـ IL إلى مصرّف في الوقت المناسب (Just-In-Time، أو JIT) ينتج شيفرة آلة تُنفَّذ على المعالج. أما الشيفرة المُعرَّفة في وقت التشغيل (وتُنفَّذ باستخدام <code>eval</code>) فتُعالَج بطريقة مماثلة، باستثناء أن كل شيء يحدث عند موقع استدعاء <code>eval</code> بدلًا من أن يحدث عند تحميل الملف.</p>
-<p>هناك بضع طرق مختلفة لتنفيذ الأجزاء الجوهرية للواجهة الأمامية للغة، وعلى الرغم من أن IronPython وIronRuby متشابهتان جدًا (فقد طُوِّرتا جنبًا إلى جنب، بعد كل شيء)، فإنهما تختلفان في بضع مجالات جوهرية. ولكل من IronPython وIronRuby تصاميم محلّلات قياسية إلى حد كبير—فكلاهما يستخدم <em>tokenizer (المُرمِّز)</em> (المعروف أيضًا بـ <em>lexer (المُحلِّل اللفظي)</em>) لتقسيم النص إلى رموز (<strong>tokens</strong>)، ثم يحوّل <em>المحلّل</em> تلك الرموز إلى <em>Abstract Syntax Tree (شجرة صياغة مجرّدة)، أو AST</em> تمثّل البرنامج. غير أن اللغات تختلف اختلافًا تامًّا في تنفيذ هذه الأجزاء.</p>
+<p>هناك بضع طرق مختلفة لتنفيذ الأجزاء الجوهرية للواجهة الأمامية للغة، وعلى الرغم من أن IronPython وIronRuby متشابهتان جدًا (فقد طُوِّرتا جنبًا إلى جنب، بعد كل شيء)، فإنهما تختلفان في بضع مجالات جوهرية. ولكل من IronPython وIronRuby تصاميم محلّلات قياسية إلى حد كبير—فكلاهما يستخدم <em>tokenizer (المُجزِّئ)</em> (المعروف أيضًا بـ <em>lexer (المُحلِّل اللفظي)</em>) لتقسيم النص إلى رموز (<strong>tokens</strong>)، ثم يحوّل <em>المحلّل</em> تلك الرموز إلى <em>Abstract Syntax Tree (شجرة صياغة مجرّدة)، أو AST</em> تمثّل البرنامج. غير أن اللغات تختلف اختلافًا تامًّا في تنفيذ هذه الأجزاء.</p>
 <h2 id="84-parsing-التحليل-النحوي"><bdi>8.4. Parsing </bdi>(التحليل النحوي)</h2>
 <p>رمّز IronPython موجود في الصنف <code>IronPython.Compiler.Tokenizer</code>، ومحلّلها في الصنف <code>IronPython.Compiler.Parser</code>. الرمّز آلة حالات مكتوبة يدويًا تتعرّف على الكلمات المفتاحية وعوامل التشغيل وأسماء بايثون وتُنتج الرموز المقابلة. ويحمل كل رمز معه أي معلومات إضافية (مثل قيمة ثابت أو اسم)، وكذلك الموضع الذي وُجد عنده الرمز في المصدر، للمساعدة في التصحيح. ثم يأخذ المحلّل مجموعة الرموز هذه ويقارنها بقواعد بايثون (<strong>grammar</strong>) ليتبيّن ما إذا كانت تطابق بنى بايثون مشروعة.</p>
 <p>محلّل IronPython هو <em>محلّل تنازلي تعاوُضي</em> من نوع LL(1). ينظر المحلّل في الرمز الوارد، ويستدعي دالة إذا كان الرمز مسموحًا به ويعيد خطأً إن لم يكن. ويُبنى المحلّل التنازلي التعاوُضي من مجموعة دوال متداخلة معًا تعاوشيًا؛ وهذه الدوال تنفّذ في النهاية آلة حالات، بحيث إن كل رمز جديد يُطلق انتقالًا بين الحالات. ومثل الرمّز، فإن محلّل IronPython مكتوب يدويًا.</p>
@@ -191,7 +191,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -199,8 +199,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

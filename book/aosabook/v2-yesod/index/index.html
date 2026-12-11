@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -120,7 +120,7 @@
 <p>حلّ هاسكل هو <em>builder (الباني)</em>. والـ builder تعليمة حول كيفية ملء مخزن ذاكرة، مثل: ضع البايتات الخمسة «hello» في الموضع المفتوح التالي. وبدلًا من تمرير تدفّق من مخازن الذاكرة إلى الخادم، تمرِّر تطبيق WAI تدفّقًا من هذه التعليمات. يأخذ الخادم التدفّق ويستخدمه لملء مخازن ذاكرة بأحجام مثلى. ومع امتلاء كل مخزن، يُجري الخادم استدعاء نظام لإرسال البيانات عبر الشبكة، ثم يبدأ في ملء المخزن التالي.</p>
 <p>(الحجم الأمثل للمخزن سيعتمد على عوامل كثيرة مثل حجم الـ <strong>cache (الذاكرة المؤقتة)</strong>. وقد خضعت مكتبة blaze-builder الأساسية لاختبارات أداء واسعة لتحديد أفضل مقايضة.)</p>
 <p>نظريًا يمكن إجراء هذا النوع من التحسين داخل التطبيق نفسه. لكن، بترميز هذا النهج في الواجهة، نتمكن ببساطة من إلحاق ترويسات الاستجابة في بداية جسم الاستجابة. والنتيجة أنه، بالنسبة للاستجابات الصغيرة إلى المتوسطة الحجم، يمكن إرسال الاستجابة كاملةً باستدعاء نظام واحد، مع نسخ الذاكرة مرة واحدة فقط.</p>
-<h3 id="handlers-المعالجات"><bdi>Handlers </bdi>(المعالِجات)</h3>
+<h3 id="handlers-معالجات-الأحداث"><bdi>Handlers </bdi>(معالِجات الأحداث)</h3>
 <p>الآن وقد صار لدينا تطبيق، نحتاج إلى وسيلة ما لتشغيله. وبلغة WAI، هذا هو <em>handler (المعالِج)</em>. ولدى WAI بعض المعالِجات الأساسية القياسية، مثل خادم Warp المستقل (المُناقَش أدناه)، وFastCGI وSCGI وCGI. ويتيح هذا الطيف تشغيل تطبيقات WAI على أي شيء، من خوادم مخصَّصة إلى الاستضافة المشتركة. لكن إلى جانب هذه، فلدى WAI بعض الـ backends الأكثر إثارة للاهتمام:</p>
 <ul>
 <li><strong>Webkit:</strong> تُضمر هذه الواجهة الخلفية خادم Warp وتستدعي QtWebkit. وبتشغيل خادم، ثم فتح نافذة متصفح مستقلّة جديدة، نحصل على تطبيقات سطح مكتب وهمية.</li>
@@ -133,7 +133,7 @@
 <p>معظم أسباب سرعة Warp سبق بيانها في الوصف العام لـWAI: الـ enumerators والـ builders وأنواع البيانات المحزومة. والقطعة الأخيرة في اللغز تأتي من بيئة تشغيل مُصرِّف غلاسكو للغة هاسكل متعدّدة الخيوط (GHC). فـGHC، مُصرِّف هاسكل الرئيسي، يملك <strong>light-weight green threads (خيوطًا خضراء خفيفة الوزن)</strong>. وبخلاف خيوط النظام، من الممكن إطلاق آلاف منها دون عقوبات أداء كبيرة. لذا في Warp يتولّى كل اتصال خيطه الأخضر الخاص.</p>
 <p>الحيلة التالية هي <strong>asynchronous I/O (الإدخال/الإخراج اللامتزامن)</strong>. فأي خادم ويب يطمح في التوسّع إلى عشرات الآلاف من الطلبات في الثانية سيحتاج إلى شكل من أشكال الاتصال اللامتزامن. وفي معظم اللغات ينطوي هذا على برمجة معقّدة تتضمّن <strong>callbacks (دوالّ استدعاء)</strong>. أما GHC فيتيح لنا الغشّ: نبرمج وكأننا نستخدم <strong>synchronous API (واجهة متزامنة)</strong>، ويبدّل GHC تلقائيًا بين الخيوط الخضراء المختلفة التي تنتظر النشاط.</p>
 <p>تحت السطح، يستخدم GHC النظام الذي يوفّره نظام التشغيل المضيف، مثل <code>kqueue</code> و<code>epoll</code> و<code>select</code>. ومنح هذا كل أداء نظام الإدخال/الإخراج الـ <strong>event-based (قائم على الأحداث)</strong>، دون قلق بشأن مسائل قابلية النقل عبر المنصات أو الكتابة بأسلوب قائم على دوال النداء.</p>
-<h3 id="middleware-الوسائط"><bdi>Middleware </bdi>(الوسائط)</h3>
+<h3 id="middleware-الطبقة-الوسيطة"><bdi>Middleware </bdi>(الطبقة الوسيطة)</h3>
 <p>بين الـ handlers والتطبيقات، لدينا <code>middleware</code> (الوسائط). تقنيًا، الـ middleware هي <em>application transformer (مُحوِّل تطبيقات)</em>: تأخذ <code>Application</code> واحدًا وتعيد واحدًا جديدًا. وهي مُعرَّفة كالتالي:</p>
 <pre><code>type Middleware = Application -&gt; Application
 </code></pre>
@@ -142,7 +142,7 @@
 <li><code>gzip</code> يضغط استجابة التطبيق تلقائيًا.</li>
 <li><code>jsonp</code> يحوّل استجابات JSON إلى استجابات JSON-P تلقائيًا عندما يزوّد العميل بـ<strong>callback (دالة استدعاء)</strong>.</li>
 <li><code>autohead</code> يولّد استجابات HEAD المناسبة بناءً على استجابة GET الخاصة بالتطبيق.</li>
-<li><code>debug</code> يطبع معلومات التنقيح إلى الطرفية أو إلى سجل عند كل طلب.</li>
+<li><code>debug</code> يطبع معلومات التصحيح إلى الطرفية أو إلى سجل عند كل طلب.</li>
 </ul>
 <p>الفكرة هنا هي استخراج الشيفرة المشتركة من التطبيقات وجعلها قابلة للمشاركة بسهولة. ولاحظ أنه بناءً على تعريف الـ middleware، يمكننا تكديس هذه الأشياء بسهولة. وسير العمل العام للـ middleware هو:</p>
 <ol>
@@ -277,7 +277,7 @@ render (Fib i) = &quot;/fib/&quot; ++ show i
 <p>ويتكرّر هذا المفهوم الخاص بنوع بيانات المعرّف في كل مكان في Persistent وYesod. يمكنك الـ <strong>dispatch (التفريق)</strong> استنادًا إلى معرّف. وفي هذه الحالة، سيحوّل Yesod تلقائيًا التمثيل النصي للمعرّف إلى التمثيل الداخلي، مع التقاط أي أخطاء تحليل في الطريق. وتُستخدم هذه المعرّفات للبحث والحذف عبر الدالتين <code>get</code> و<code>delete</code>، وتعيدها دالتا الإدراج والاستعلام <code>insert</code> و<code>selectList</code>.</p>
 <h2 id="225-yesod">22.5. Yesod</h2>
 <p>إذا كنا ننظر إلى نموذج Model-View-Controller (MVC) المعتاد، فإن Persistent هو الـ <strong>model (النموذج)</strong> وShakespeare هو الـ <strong>view (العرض)</strong>. وهذا يترك Yesod بوصفه الـ <strong>controller (المتحكّم)</strong>.</p>
-<p>وأكثر ميزات Yesod أهمية هو الـ routing. فهو يقدّم صياغة <strong>declarative (تصريحية)</strong> وتفويضًا <strong>type-safe dispatch (آمنًا أنويعيًا)</strong>. وفوق ذلك كله، يوفّر Yesod ميزات أخرى كثيرة: توليد محتوى <strong>streaming (متدفّق)</strong>، والـ <strong>widgets (الودجتات)</strong>، والتدويل (i18n)، والـ <strong>static files (الملفات الساكنة)</strong>، والـ <strong>forms (النماذج)</strong>، والـ <strong>authentication (المصادقة)</strong>. لكن الميزة الجوهرية التي تضيفها Yesod هي في الحقيقة التوجيه.</p>
+<p>وأكثر ميزات Yesod أهمية هو الـ routing. فهو يقدّم صياغة <strong>declarative (تصريحية)</strong> وتفويضًا <strong>type-safe dispatch (آمنًا أنويعيًا)</strong>. وفوق ذلك كله، يوفّر Yesod ميزات أخرى كثيرة: توليد محتوى <strong>streaming (البثّ)</strong>، والـ <strong>widgets (الودجتات)</strong>، والتدويل (i18n)، والـ <strong>static files (الملفات الساكنة)</strong>، والـ <strong>forms (النماذج)</strong>، والـ <strong>authentication (المصادقة)</strong>. لكن الميزة الجوهرية التي تضيفها Yesod هي في الحقيقة التوجيه.</p>
 <p>ويجعل هذا النهج الطبقي من الأسهل على المستخدمين استبدال مكوّنات مختلفة من النظام. فبعض الأشخاص لا يهمّهم استخدام Persistent. بالنسبة لهم، لا يذكر حتى جوهر النظام شيئًا عن Persistent. وعلى نحو مماثل، رغم أن المصادقة وتقديم الملفات الساكنة ميزات مستخدَمة على نطاق واسع، لا يحتاجها كل أحد.</p>
 <p>ومن جهة أخرى، سيرغب كثير من المستخدمين <em>في</em> تكامل كل هذه الميزات. وتنفيذ ذلك، مع تفعيل جميع التحسينات المتاحة في Yesod، ليس دائمًا مباشرًا. ولتبسيط العملية، يوفّر Yesod أيضًا أداة <strong>scaffolding (توليد هياكل)</strong> تُنشئ موقعًا أساسيًا بأكثر الميزات استخدامًا.</p>
 <h3 id="routes-المسارات"><bdi>Routes </bdi>(المسارات)</h3>
@@ -311,7 +311,7 @@ redirect RedirectTemporary (EntryR entryId)
 <pre><code>&lt;a href=@{AddEntryR}&gt;Create a new entry.
 </code></pre>
 <p>وأفضل جزء؟ إننا، تمامًا كما مع كيانات Persistent، سيُبقيك المُصرِّف صادقًا. فإذا غيّرت أيًّا من مساراتك (مثلًا، أردت تضمين السنة والشهر في مسارات المدخلات)، سيُجبر Yesod على تحديث كل مرجع في شيفرتك بالكامل.</p>
-<h3 id="handlers-المعالجات-1"><bdi>Handlers </bdi>(المعالِجات)</h3>
+<h3 id="handlers-معالجات-الأحداث-1"><bdi>Handlers </bdi>(معالِجات الأحداث)</h3>
 <p>بمجرد أن تُعرّف مساراتك، تحتاج إلى إخبار Yesod كيف تريد الاستجابة للطلبات. وهنا يأتي دور <em>handler functions (دوال المعالجة)</em>. والإعداد بسيط: لكل مورد (مثل <code>HomepageR</code>) وطريقة طلب، أنشئ دالة باسم <code>methodResourceR</code>. وفي مثالنا السابق، سنحتاج إلى أربع دوال: <code>getHomepageR</code> و<code>getAddEntryR</code> و<code>postAddEntryR</code> و<code>getEntryR</code>.</p>
 <p>وتُمرَّر كل المعاملات المجموعة من المسار كوسائط إلى دالة المعالجة. فستأخذ <code>getEntryR</code> معاملًا أول من النوع <code>EntryId</code>، في حين لا تأخذ الدوال الأخرى أي وسائط.</p>
 <p>وتعمل دوال المعالجة داخل <strong>Handler monad (مؤنِّث المعالِج)</strong>، وهو ما يوفّر قدرًا كبيرًا من الوظائف، مثل إعادة التوجيه، والوصول إلى الـ <strong>sessions (الجلسات)</strong>، وتشغيل استعلامات قاعدة البيانات. وبالنسبة للأخير، فإن طريقة نموذجية لبدء دالة <code>getEntryR</code> تكون:</p>
@@ -367,7 +367,7 @@ toWidget [julius|alert(&quot;Some special Javascript to play with my navbar&quot
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -375,8 +375,8 @@ toWidget [julius|alert(&quot;Some special Javascript to play with my navbar&quot
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

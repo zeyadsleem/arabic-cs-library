@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -143,12 +143,12 @@
 <li>نموذج موزّع (Distributed model): حيث تتوفّر غالبًا مستودعات متاحة للعامة يمكن للمتعاونين أن «يدفعوا» إليها، مع إمكان إصدار التغييرات محلّيًا ثمّ دفعها لاحقًا إلى هذه العُقد العامة، ما يسمح بالعمل دون اتصال.</li>
 </ul>
 <p>ولبيان فوائد وحدود كل خيار تصميم رئيسي، سننظر في مستودع Subversion ومستودع Git (على خادم) ذاتَي محتوى متكافئ (أي أنّ HEAD للفرع الافتراضي في مستودع Git يحمل المحتوى نفسه الذي تحمله أحدث مراجعة في trunk الخاص بمستودع Subversion). ولدى مطوّر اسمه Alex نسخة مُستخرَجة محلّيًا من مستودع Subversion ونسخة مُستنسَخة محلّيًا (clone) من مستودع Git.</p>
-<p>ولنفترض أنّ Alex يُجري تغييرًا على ملف حجمه 1 ميغابايت في النسخة المحلّية المُستخرَجة من Subversion، ثمّ يُصدر هذا التغيير. محلّيًا، تتبع النسخة المُستخرَجة من الملف التغيير الأخير وتُحدَّث الـ metadata المحلّية. وأثناء إصدار Alex للتغيير في مستودع Subversion المركزي، يُولَّد <strong>diff (فرق)</strong> بين لقطة الملفات السابقة والتغييرات الجديدة، ويُخزَّن هذا الفرق في المستودع.</p>
+<p>ولنفترض أنّ Alex يُجري تغييرًا على ملف حجمه 1 ميغابايت في النسخة المحلّية المُستخرَجة من Subversion، ثمّ يُصدر هذا التغيير. محلّيًا، تتبع النسخة المُستخرَجة من الملف التغيير الأخير وتُحدَّث الـ metadata المحلّية. وأثناء إصدار Alex للتغيير في مستودع Subversion المركزي، يُولَّد <strong>diff (اختلاف)</strong> بين لقطة الملفات السابقة والتغييرات الجديدة، ويُخزَّن هذا الفرق في المستودع.</p>
 <p>قارن ذلك بطريقة عمل Git. عندما يُجري Alex التعديل نفسه على الملف المكافئ في النسخة المحلّية المستنسخة من Git، يُسجَّل التغيير محلّيًا أولًا، ثمّ يستطيع Alex أن «يدفع» (push) الإصدارات المعلّقة محلّيًا إلى مستودع عام كي تتشارك العمل مع بقية المتعاونين في المشروع. ويُخزَّن تغيير المحتوى بالطريقة نفسها في كل مستودع Git موجود فيه الإصدار. وعند الإصدار المحلّي (الحالة الأبسط)، ينشئ مستودع Git المحلّي كائنًا جديدًا يمثّل ملفًا للملف المتغيّر (مع كامل محتواه). ولكل دليل يقع أعلى الملف المتغيّر (إضافةً إلى دليل جذر المستودع)، يُنشأ كائن شجرة (tree) جديد بمُعرِّف جديد. ويُنشأ DAG انطلاقًا من كائن شجرة الجذر المُنشأ حديثًا، الذي يشير إلى الـ <strong>blobs (الكائنات الثنائية)</strong> (مع إعادة استخدام مراجع الكائنات الثنائية الموجودة حيث لم يتغيّر محتوى الملفات في هذا الإصدار) ويشير إلى الكائن الثنائي المُنشأ حديثًا بدلًا من كائن الملف الثنائي السابق ضمن التسلسل الهرمي للأشجار السابق. (ويمثّل <em>blob</em>، أي الكائن الثنائي، ملفًا مخزَّنًا في المستودع.)</p>
 <p>في هذه اللحظة يبقى الإصدار محلّيًا في النسخة المحلّية الحالية على جهاز Alex. وعندما «يدفع» Alex هذا الإصدار إلى مستودع Git متاح للعامة، يُرسَل الإصدار إلى ذلك المستودع. وبعد أن يتحقّق المستودع العام من إمكان تطبيق الإصدار على الفرع، تُخزَّن في المستودع العام الكائنات نفسها التي أُنشئت أصلًا في مستودع Git المحلّي.</p>
 <p>هناك مزيدٌ كثير من القِطع المتحرّكة في سيناريو Git، سواء تحت الغطاء أو من منظور المستخدم، إذ يتطلّب ذلك منه التعبير صراحةً عن نيّته مشاركة التغييرات مع المستودع البعيد، بمعزل عن تتبّع التغيير بوصفه إصدارًا محلّيًا. غير أنّ مستويي التعقيد المضافين كلاهما يمنحان الفريق مرونةً أكبر فيما يخصّ سير العمل وقدراته على النشر، كما هو موضَّح في قسم «نشأة Git» أعلاه.</p>
 <p>في سيناريو Subversion، لم يكن على المتعاون أن يتذكّر الدفع إلى المستودع البعيد العام حين يصبح جاهزًا ليرى الآخرون التغييرات التي أُجريت. وعندما يُرسَل تعديل صغير على ملف كبير إلى مستودع Subversion المركزي، يكون الـ <strong>delta (الفرق)</strong> المخزَّن أكثر كفاءةً بكثير من تخزين كامل محتويات الملف لكل نسخة. غير أنّنا، كما سنرى لاحقًا، ثمّة حلّ وسط لهذا يستفيد منه Git في بعض السيناريوهات.</p>
-<h2 id="64-the-toolkit-مجموعة-الأدوات"><bdi>6.4. The Toolkit </bdi>(مجموعة الأدوات)</h2>
+<h2 id="64-the-toolkit-أدوات"><bdi>6.4. The Toolkit </bdi>(أدوات)</h2>
 <p>يضمّ النظام البيئي لـ Git اليوم أدوات سطر أوامر وواجهات مستخدم كثيرة على عددٍ من أنظمة التشغيل (بما فيها Windows، التي كانت في الأصل مدعومة بالكاد). ومعظم هذه الأدوات مبنيّة إلى حدٍّ كبير فوق مجموعة أدوات Git الأساسية.</p>
 <p>ولأنّ Git كُتب في الأصل بأسلوب Linus، وانطلق داخل مجتمع Linux، فقد كُتب وفق فلسفة تصميم <strong>toolkit (أدوات)</strong> تجسّد إلى حدٍّ بعيد تقاليد Unix في أدوات سطر الأوامر.</p>
 <p>تنقسم مجموعة أدوات Git إلى جزأين: plumbing وporcelain. ويتكوّن plumbing من أوامر منخفضة المستوى تتيح تتبّع المحتوى الأساسي والتعامل مع DAGs (DAG). أمّا porcelain فهو المجموعة الأصغر من أوامر <code>git</code> التي يُرجَّح أن يحتاج إليها معظم المستخدمين النهائيين لـ Git لصيانة المستودعات والتواصل بين المستودعات بغرض التعاون.</p>
@@ -190,7 +190,7 @@
 </code></pre>
 <p>مجلّد <code>.git</code> أعلاه هو، افتراضيًا، مجلّدًا فرعيًا ضمن مجلّد العمل الجذري، <code>testgit</code>. وهو يحتوي على عدة أنواع مختلفة من الملفات والأدلّة:</p>
 <ul>
-<li>*الـ <strong>configuration (التهيئة)</strong>: تساعد ملفات <code>.git/config</code> و<code>.git/description</code> و<code>.git/info/exclude</code> عمليًا على تهيئة المستودع المحلّي.</li>
+<li>*الـ <strong>configuration (الإعدادات)</strong>: تساعد ملفات <code>.git/config</code> و<code>.git/description</code> و<code>.git/info/exclude</code> عمليًا على تهيئة المستودع المحلّي.</li>
 <li>*الـ <strong>hooks (الخطّافات)</strong>: يحتوي مجلّد <code>.git/hooks</code> على سكربتات يمكن تشغيلها عند أحداث معيّنة في دورة حياة المستودع.</li>
 <li><em><strong>staging area (منطقة التهيئة المرحلية)</strong></em>: يوفّر الملف <code>.git/index</code> (الذي لم يظهر بعد في قائمة الشجرة أعلاه) منطقة تهيئة مرحلية لمجلّد العمل.</li>
 <li><em><strong>object database (قاعدة بيانات الكائنات)</strong></em>: مجلّد <code>.git/objects</code> هو قاعدة بيانات كائنات Git الافتراضية، وهي تحتوي على كامل المحتوى أو على مؤشّرات إليه. وتصبح جميع الكائنات غير قابلة للتغيير بمجرّد إنشائها.</li>
@@ -286,7 +286,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -294,8 +294,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

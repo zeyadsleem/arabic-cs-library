@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/etag",
-  "title": "برمجية وسيطة ETag",
+  "title": "ETag Middleware (برمجية وسيطة ETag)",
   "version": 1,
   "questions": [
     {

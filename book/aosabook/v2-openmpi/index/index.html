@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -114,7 +114,7 @@
 <li>لم يكن أعضاء مجموعات التطوير الأربع قد عملوا معًا مباشرة من قبل. والبدء بقاعدة شيفرة جديدة تمامًا (بدلًا من تطوير إحدى القواعد القائمة) يضع جميع المطورين على قدم المساواة.</li>
 </ul>
 <p>وهكذا وُلد Open MPI. وكان أول التزام (<strong>commit</strong>) في Subversion يوم 22 نوفمبر 2003.</p>
-<h2 id="152-architecture-البنية"><bdi>15.2. Architecture </bdi>(البنية)</h2>
+<h2 id="152-architecture-البنية-المعمارية"><bdi>15.2. Architecture </bdi>(البنية المعمارية)</h2>
 <p>لأسباب عديدة (تتعلق في معظمها بالأداء أو بقابلية النقل)، لم يكن هناك سوى خيارين ممكنين كلغة التنفيذ الأساسية: C وC++. وقد استُبعدت C++ في النهاية لأن مُصرِّفات C++ المختلفة تميل إلى ترتيب الهياكل (<strong>structs</strong>) والأصناف (<strong>classes</strong>) في الذاكرة وفق خوارزميات تحسين مختلفة، مما يؤدي إلى تمثيلات شبكية مختلفة على السلك (<strong>on-the-wire</strong>). لذلك اختيرت C كلغة التنفيذ الأساسية، وهو ما أثّر في عدة قرارات في التصميم المعماري.</p>
 <p>وعُدنا بُدء Open MPI، كنا نعلم أنه سيكون قاعدة شيفرة كبيرة ومعقّدة:</p>
 <ul>
@@ -131,14 +131,14 @@
 <h3 id="abstraction-layer-architecture-بنية-طبقات-التجريد"><bdi>Abstraction Layer Architecture </bdi>(بنية طبقات التجريد)</h3>
 <p>يمتلك Open MPI ثلاث طبقات تجريد رئيسية، كما هو مبين في <a href="#fig.openmpi.layers">الشكل 15.1</a>:</p>
 <ul>
-<li><em>طبقة الوصول المفتوحة المحمولة (<strong>Open, Portable Access Layer — OPAL</strong>)</em>: OPAL هي الطبقة السفلى من تجريدات Open MPI. وتركز تجريداتها على العمليات المفردة (بدلًا من المهام المتوازية). وهي تقدّم شيفرة خدمات وشفرة لاصقة (<strong>glue code</strong>) مثل القوائم المترابطة العامة، ومعالجة النصوص، وضوابط التنقيح، وغيرها من الوظائف العادية—والمفيدة مع ذلك—. كما تقدّم OPAL قابلية النقل الأساسية لـOpen MPI بين أنظمة التشغيل المختلفة، مثل اكتشاف واجهات IP، ومشاركة الذاكرة بين العمليات على الخادم نفسه، وتثبيت المعالج والذاكرة (<strong>affinity</strong>)، والمؤقتات عالية الدقة، وغيرها.</li>
+<li><em>طبقة الوصول المفتوحة المحمولة (<strong>Open, Portable Access Layer — OPAL</strong>)</em>: OPAL هي الطبقة السفلى من تجريدات Open MPI. وتركز تجريداتها على العمليات المفردة (بدلًا من المهام المتوازية). وهي تقدّم شيفرة خدمات وشفرة لاصقة (<strong>glue code</strong>) مثل القوائم المترابطة العامة، ومعالجة النصوص، وضوابط التصحيح، وغيرها من الوظائف العادية—والمفيدة مع ذلك—. كما تقدّم OPAL قابلية النقل الأساسية لـOpen MPI بين أنظمة التشغيل المختلفة، مثل اكتشاف واجهات IP، ومشاركة الذاكرة بين العمليات على الخادم نفسه، وتثبيت المعالج والذاكرة (<strong>affinity</strong>)، والمؤقتات عالية الدقة، وغيرها.</li>
 <li><em>بيئة تشغيل Open MPI (<strong>Open MPI Run-Time Environment — ORTE</strong>)</em> (تُنطق «or-tay»): يجب أن يوفّر تنفيذ MPI، ليس فقط واجهة تمرير الرسائل المطلوبة، بل أيضًا نظام تشغيل مرافقًا لإطلاق المهام المتوازية ومراقبتها وإنهائها. وفي حالة Open MPI، تتألف المهمة المتوازية من عملية واحدة أو أكثر قد تمتد عبر نسخ متعددة من أنظمة التشغيل، وتُربط معًا لتعمل كوحدة واحدة متماسكة. وفي البيئات البسيطة التي تفتقر إلى دعم حوسبة موزّعة أو تكتفي به، تستخدم ORTE الأداتين <code>rsh</code> أو <code>ssh</code> لإطلاق العمليات الفردية في المهام المتوازية. أما البيئات الأكثر تقدّمًا والمخصّصة لـHPC فعادةً ما تملك مجدوِلَات (<strong>schedulers</strong>) ومديري موارد لتوزيع الموارد الحسابية بإنصاف بين عدد كبير من المستخدمين. وتوفّر هذه البيئات عادةً واجهات برمجية متخصّصة لإطلاق العمليات وتنظيمها على خوادم الحوسبة. تدعم ORTE تشكيلة واسعة من هذه البيئات المُدارة، مثل (على سبيل المثال لا الحصر): Torque/PBS Pro وSLURM وOracle Grid Engine وLSF.</li>
 <li><em>Open MPI (OMPI)</em>: طبقة MPI هي أعلى طبقات التجريد، وهي الوحيدة المكشوفة للتطبيقات. تُنفَّذ واجهة MPI البرمجية في هذه الطبقة، وكذلك كل دلالات تمرير الرسائل التي يعرّفها معيار MPI. وبما أن قابلية النقل متطلب أساسي، فإن طبقة MPI تدعم تشكيلة واسعة من أنواع الشبكات والبروتوكولات الكامنة. فبعض الشبكات متشابه في خصائصها وتجريداتها الكامنة، وبعضها لا.</li>
 </ul>
 <span class="content-anchor" id="Fig15.1"></span><p id="fig-15-1"><img src="/arabic-cs-library/images/aosabook/v2-openmpi-open-mpi-layers.webp" alt="" id="fig.openmpi.layers"> الشكل 15.1: منظور معماري بطبقات التجريد لـOpen MPI يُظهر طبقاته الرئيسية الثلاث: OPAL وORTE وOMPI</p>
 <p>رغم أن كل طبقة تجريد مبنية فوق التي تليها، فإن طبقي ORTE وOMPI بإمكانهما، لأسباب تتعلق بالأداء، تجاوز طبقات التجريد الكامنة والتفاعل مباشرة مع نظام التشغيل و/أو العتاد عند الحاجة (كما هو مبين في <a href="#fig.openmpi.layers">الشكل 15.1</a>). فمثلًا تستخدم طبقة OMPI أساليب تجاوز نظام التشغيل (<strong>OS-bypass</strong>) للتواصل مع أنواع معينة من عتاد بطاقات الشبكة (<strong>NIC</strong>) بغية تحقيق أقصى أداء شبكي.</p>
 <p>تُبنى كل طبقة في مكتبة مستقلة قائمة بذاتها. تعتمد مكتبة ORTE على مكتبة OPAL؛ تعتمد مكتبة OMPI على مكتبة ORTE. وقد أثبت فصل الطبقات في مكتبات خاصة بها أنه أداة ممتازة لمنع انتهاكات التجريد. وتحديدًا، سيفشل التطبيق في الربط (<strong>link</strong>) إذا حاولت إحدى الطبقات على خطأ استخدام رمز (<strong>symbol</strong>) في طبقة أعلى. وعلى مدى السنوات، حمت هذه الآليةُ لفرض التجريد كثيرًا من المطورين من تمويه حدود الطبقات الثلاث دون قصد.</p>
-<h3 id="plugin-architecture-بنية-الإضافات"><bdi>Plugin Architecture </bdi>(بنية الإضافات)</h3>
+<h3 id="plugin-architecture-معمارية-إضافات"><bdi>Plugin Architecture </bdi>(معمارية إضافات)</h3>
 <p>رغم أن الأعضاء الأوائل في تعاون Open MPI تشتركوا في هدف أساسي مماثل (إنتاج تنفيذ محمول عالي الأداء لمعيار MPI)، فإن خلفياتنا التنظيمية وآرائنا وجداول أعمالنا كانت—ولا تزال—متباينة إلى حد بعيد. لذلك أمضينا وقتًا لا بأس به في تصميم بنية تتيح لنا أن نختلف، حتى مع تشاركنا في قاعدة شيفرة مشتركة.</p>
 <p>كانت <em>المكوّنات</em> (<strong>components</strong>) القابلة للتحميل في وقت التشغيل خيارًا طبيعيًا (بمعنى آخر: كائنات مشتركة ديناميكية (<strong>dynamic shared objects</strong>)، أو «DSOs»، أو «إضافات»). تفرض المكوّنات واجهة برمجية مشتركة لكنها تضع قيودًا قليلة على تنفيذ تلك الواجهة. وتحديدًا: يمكن تنفيذ سلوك الواجهة نفسها بطرق متعددة مختلفة. ثم يستطيع المستخدمون أن يختاروا، في وقت التشغيل، أي إضافة (أو إضافات) يستخدمونها. وهذا يتيح حتى لأطراف أخرى تطوير إضافات Open MPI الخاصة بها وتوزيعها بصورة مستقلة خارج حزمة Open MPI الأساسية. والسماح بقابلية التوسّع العشوائية سياسة مُحرِّرة إلى حد كبير، سواء داخل مجموعة مطوّري Open MPI المباشرة أو في مجتمع Open MPI الأوسع.</p>
 <p>هذه المرونة في وقت التشغيل عنصر أساسي في فلسفة تصميم Open MPI، وهي مدمجة بعمق في البنية بأكملها. ومن أوضح الأمثلة أن سلسلة Open MPI v1.5 تضم 155 إضافة. ولعدّ أمثلة قليلة فحسب، هناك إضافات لتطبيقات <code>memcpy()</code> المختلفة، وإضافات لكيفية إطلاق العمليات على الخوادم البعيدة، وإضافات لكيفية التواصل عبر مختلف أنواع الشبكات الكامنة.</p>
@@ -170,7 +170,7 @@
 <p><strong>Component struct (هيكل المكوّن).</strong></p>
 <p>بغضّ النظر عن الإطار، يحتوي كل مكوّن على هيكل مكوّن معروف جيدًا ومُوزَّع بشكل ساكن ومُهيّأ كذلك. ويجب أن يكون اسم الهيكل وفق القالب <code>mca___component</code>. فمثلًا، هيكل مكوّن مشغّل شبكة TCP في إطار BTL يسمى <code>mca_btl_tcp_component</code>.</p>
 <p>استخدام رموز المكوّنات وفق قالب يضمن عدم وقوع تصادم في الأسماء بين المكوّنات، ويتيح في الوقت نفسه لنواة MCA العثور على أي هيكل مكوّن اعتباطي عبر <code>dlsym(2)</code> (أو ما يماثله في كل نظام تشغيل مدعوم).</p>
-<p>يحتوي هيكل المكوّن الأساسي على بعض المعلومات اللوجستية، مثل الاسم الرسمي للمكوّن، وإصداره، والتزامه بإصدار الإطار، إلخ. وتُستخدم هذه البيانات لأغراض التنقيح، ولإعداد الجرد، وللفحص في وقت التشغيل من حيث الامتثال والتوافق.</p>
+<p>يحتوي هيكل المكوّن الأساسي على بعض المعلومات اللوجستية، مثل الاسم الرسمي للمكوّن، وإصداره، والتزامه بإصدار الإطار، إلخ. وتُستخدم هذه البيانات لأغراض التصحيح، ولإعداد الجرد، وللفحص في وقت التشغيل من حيث الامتثال والتوافق.</p>
 <pre><code>struct mca_base_component_2_0_0_t {
     /* Component struct version number */
     int mca_major_version, mca_minor_version, mca_release_version;
@@ -300,7 +300,7 @@
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -308,8 +308,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

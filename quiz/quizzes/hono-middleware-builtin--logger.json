@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/logger",
-  "title": "برمجية وسيطة للتسجيل",
+  "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
   "version": 1,
   "questions": [
     {

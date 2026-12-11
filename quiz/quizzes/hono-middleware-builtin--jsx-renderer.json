@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/jsx-renderer",
-  "title": "البرمجية الوسيطة JSX Renderer",
+  "title": "JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)",
   "version": 1,
   "questions": [
     {

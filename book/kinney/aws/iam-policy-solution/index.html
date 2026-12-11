@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -84,8 +84,8 @@
 <h2 id="why-this-works-لماذا-ينجح-هذا"><bdi>Why this works </bdi>(لماذا ينجح هذا)</h2>
 <ul>
 <li>تفصل policy بين أذونات مستوى bucket وأذونات مستوى objects، وهي حيلة IAM الأساسية التي تجعل التحكّم في وصول S3 يبدو أقل اعتباطية.</li>
-<li>إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع <strong>deploy bot (روبوت النشر)</strong> تحديث cache التي يملكها فعلًا فقط.</li>
-<li>فحص <code>get-caller-identity</code> الأخير يثبت أنك لم تُنشئ JSON لـ policy فحسب، بل أنشأت <strong>principal (أصلًا)</strong> يمكنه المصادقة ضمن الحدود التي أردتها.</li>
+<li>إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع <strong>deploy bot (بوت نشر)</strong> تحديث cache التي يملكها فعلًا فقط.</li>
+<li>فحص <code>get-caller-identity</code> الأخير يثبت أنك لم تُنشئ JSON لـ policy فحسب، بل أنشأت <strong>principal (المبدأ)</strong> يمكنه المصادقة ضمن الحدود التي أردتها.</li>
 </ul>
 <blockquote>
 <p><strong>نصيحة</strong></p>
@@ -284,14 +284,14 @@
   <span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<p>statement <code>DenyBucketDeletion</code> زائد تقنيًا هنا—فـ deploy bot لا يملك أي Allow لـ<code>s3:DeleteBucket</code>، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في <a href="https://stevekinney.com/courses/aws/principle-of-least-privilege">مبدأ أقل امتياز</a>، تعمل statements المنع الصريح كـ<strong>guardrails (حواجز أمان)</strong>. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف <code>s3:*</code> إلى statement Allow بالخطأ، فسيظل المنع الصريح يمنع حذف bucket. دفاع في العمق.</p>
+<p>statement <code>DenyBucketDeletion</code> زائد تقنيًا هنا—فـ deploy bot لا يملك أي Allow لـ<code>s3:DeleteBucket</code>، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في <a href="https://stevekinney.com/courses/aws/principle-of-least-privilege">مبدأ أقل امتياز</a>، تعمل statements المنع الصريح كـ<strong>guardrails (حواجز الحماية)</strong>. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف <code>s3:*</code> إلى statement Allow بالخطأ، فسيظل المنع الصريح يمنع حذف bucket. دفاع في العمق.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-aws--iam-policy-solution.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/aws/iam-policy-exercise"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Exercise: IAM Policy for a Deploy Bot (تمرين: سياسة IAM لبوت النشر)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/aws/what-is-s3"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>What is S3? (ما هو S3؟)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -299,8 +299,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

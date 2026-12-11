@@ -1,6 +1,6 @@
 {
   "id": "hono/getting-started/webassembly-wasi",
-  "title": "WebAssembly (مع WASI)",
+  "title": "WebAssembly (w/ WASI) (مع WASI)",
   "version": 1,
   "questions": [
     {

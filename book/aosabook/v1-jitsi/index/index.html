@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BIjz8qzu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRAvRnL6.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6lueBLb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bj-PKLAN.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Df4_TLgd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQEKKAMH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B4XaHNyT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKdaY-Nf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Ch59OaZw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWiZ7SWa.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -170,7 +170,7 @@ public <span class="hljs-keyword">class</span> <span class="hljs-title class_">R
 <p><img src="/arabic-cs-library/images/aosabook/v1-jitsi-PKGs.webp" alt="بنية الخدمات" id="fig.jit.pkgs"></p>
 <span class="content-anchor" id="Fig10.2"></span><p id="fig-10-2">الشكل 10.2: بنية الخدمات</p>
 <h2 id="103-building-and-running-a-bundle-بناء-الحزمة-وتشغيلها"><bdi>10.3. Building and Running a Bundle </bdi>(بناء الحزمة وتشغيلها)</h2>
-<p>الآن وقد رأينا كيفية كتابة الشيفرة داخل حزمة، حان وقت الحديث عن الـ <strong>packaging (التغليف)</strong>. وعند التشغيل، تحتاج جميع الحزم إلى الإشارة إلى ثلاثة أمور مختلفة لبيئة OSGi: حزم Java التي تتيحها للآخرين (أي الحزم المصدَّرة export)، وتلك التي تودّ استخدامها من الآخرين (أي الحزم المستوردة import)، واسم صنف BundleActivator الخاص بها. وتقوم الحزم بذلك عبر <strong>manifest (بيان)</strong> ملف JAR الذي ستُنشر داخله.</p>
+<p>الآن وقد رأينا كيفية كتابة الشيفرة داخل حزمة، حان وقت الحديث عن الـ <strong>packaging (تحزيم)</strong>. وعند التشغيل، تحتاج جميع الحزم إلى الإشارة إلى ثلاثة أمور مختلفة لبيئة OSGi: حزم Java التي تتيحها للآخرين (أي الحزم المصدَّرة export)، وتلك التي تودّ استخدامها من الآخرين (أي الحزم المستوردة import)، واسم صنف BundleActivator الخاص بها. وتقوم الحزم بذلك عبر <strong>manifest (بيان)</strong> ملف JAR الذي ستُنشر داخله.</p>
 <p>وبالنسبة إلى الخدمة <code>ConfigurationService</code> التي عرّفناها أعلاه، فيمكن أن يبدو ملف البيان كالتالي:</p>
 <pre><code>Bundle-Activator: net.java.sip.communicator.impl.configuration.ConfigActivator
 Bundle-Name: Configuration Service Implementation
@@ -244,7 +244,7 @@ public &lt;T extends OperationSet&gt; T getOperationSet(Class&lt;T&gt; opsetClas
 <p>ومكما في حالة الأجهزة، يمكن أن يكون التيار مسؤولًا عن MediaType واحدة فقط. وهذا يعني أنه في حالة مكالمة صوت/فيديو، يقوم Jitsi بإنشاء تدفّقَي وسائط منفصلين ثم يربط كلًا منهما بجهاز الوسائط الصوتي أو المرئي المقابل.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-jitsi-Media.webp" alt="تدفّقات وسائط لأجهزة مختلفة" id="fig.jit.media"></p>
 <span class="content-anchor" id="Fig10.4"></span><p id="fig-10-4">الشكل 10.4: تدفّقات وسائط لأجهزة مختلفة</p>
-<h3 id="1052-codecs-المرمزات-الفاككات"><bdi>10.5.2. Codecs </bdi>(المُرمِّزات-الفاكِّكات)</h3>
+<h3 id="1052-codecs-مرمزات"><bdi>10.5.2. Codecs </bdi>(مرمِّزات)</h3>
 <p>مفهوم آخر مهم في بثّ الوسائط هو MediaFormats، المعروف أيضًا بالـ <strong>codecs (مرمِّزات)</strong>. فبحسب الافتراض، تسمح معظم أنظمة التشغيل بالتقاط الصوت بصيغة PCM بتردد 48 كيلوهرتز أو ما شابه. وهذا ما نشار إليه غالبًا بـ«الصوت الخام»، وهو نوع الصوت الذي تحصل عليه في ملفات WAV: جودة رائعة وحجم هائل. ومن غير العملي إطلاقًا محاولة نقل الصوت عبر الإنترنت بصيغة PCM.</p>
 <p>وهذا هو ما وُجدت المُرمِّزات-الفاكِّكات من أجله: فهي تتيح لك تمثيل ونقل الصوت أو الفيديو بطرق متنوعة. فبعض مُرمِّزات الصوت مثل iLBC أو Speex بتردد 8 كيلوهرتز أو G.729، متطلباتها من عرض النطاق منخفضة لكن صوتها مكبوح إلى حدٍّ ما. أما أُخرى مثل Speex عريض النطاق وG.722 فتمنحك جودة صوت رائعة لكنها تتطلب عرض نطاق أكبر. وهناك مُرمِّزات-فاكِّكات تحاول تسليم جودة جيدة مع إبقاء متطلبات عرض النطاق عند مستوى معقول. وH.264، وهو مُرمِّز الفيديو الرائج، مثال جيد على ذلك. والمقايضة هنا تكمن في مقدار الحساب المطلوب أثناء التحويل. فإذا استخدمت Jitsi في مكالمة فيديو بصيغة H.264، فسترى صورة ذات جودة جيدة وستكون متطلبات عرض النطاق لديك معقولة إلى حدٍّ كبير، لكن <strong>CPU (وحدة المعالجة المركزية)</strong> سيعمل بأقصى طاقتها.</p>
 <p>وككل ما سبق تبسيط مُبالَغ فيه، لكن الفكرة هي أن اختيار المُرمِّز-الفاكِّك يدور حول المفاضلة في كل الأحوال. فإما أن تضحّى بعرض النطاق، أو بالجودة، أو بحمل المعالج، أو بأي مزيج من ذلك. ونادرًا ما يحتاج العاملون مع VoIP إلى معرفة المزيد عن المُرمِّزات-الفاكِّكات.</p>
@@ -377,7 +377,7 @@ for (int i = 0; i &lt; serRefs.length; i ++)
 			
 			<script>
 				{
-					__sveltekit_cdvvh1 = {
+					__sveltekit_1s1hcgh = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -385,8 +385,8 @@ for (int i = 0; i &lt; serRefs.length; i ++)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
-						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
+						import("../../../../_app/immutable/entry/start.BIjz8qzu.js"),
+						import("../../../../_app/immutable/entry/app.Bj-PKLAN.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

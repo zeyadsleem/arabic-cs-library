@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-third-party/index",
-  "title": "برمجيات وسيطة من طرف ثالث",
+  "title": "Third-party Middleware (برمجيات وسيطة من طرف ثالث)",
   "version": 1,
   "questions": [
     {
