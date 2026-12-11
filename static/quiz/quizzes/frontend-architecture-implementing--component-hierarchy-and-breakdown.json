@@ -1,6 +1,6 @@
 {
   "id": "frontend-architecture/implementing/component-hierarchy-and-breakdown",
-  "title": "التسلسل الهرمي للمكونات وتقسيمها",
+  "title": "Component Hierarchy & Breakdown (التسلسل الهرمي للمكونات وتقسيمها)",
   "version": 1,
   "questions": [
     {

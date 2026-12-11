@@ -1,19 +1,19 @@
 ---
-title: "تصميم البرمجيات مقابل المعمارية"
+title: "Software Design vs Architecture (تصميم البرمجيات مقابل المعمارية)"
 lang: ar
 ---
 
 <p>الدرس 5 من 38 · الأساسيات · 4 دقيقة و47 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996078641?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="تصميم البرمجيات مقابل المعمارية — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996078641?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Software Design vs Architecture (تصميم البرمجيات مقابل المعمارية) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/software-design-vs-architecture/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/1.5%20Architecture%20vs%20Software%20Design.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> المعمارية مقابل تصميم البرمجيات. هل هناك فرق حقيقي بين المصطلحين أم أنهما الشيء نفسه تقريبًا؟ هناك بالتأكيد تداخل كبير، ولا أرى مشكلة في استخدام المصطلحين بالتبادل. لكن هناك فرق واحد، وأرى أنه من المهم أن نتحدث عنه.</p>
 <p><bdi dir="ltr">[00:18]</bdi> فحين نفكّر في العلاقة بين المعمارية والتصميم، يمكننا أيضًا رؤيتها كطيف: عند طرف المعمارية نجد أمورًا تتعلق ببنية النظام، وعند طرف التصميم نجد أمورًا أقرب إلى الشيفرة، وإلى أنماط التصميم التي نستخدمها، وإلى القرارات الكبيرة التي نتخذها في تسمية الدوال أو في كيفية تنظيم الشيفرة وهكذا.</p>
 <p><bdi dir="ltr">[00:44]</bdi> ولمعرفة موقع قرار ما على هذا الطيف، يفيد تحليله عبر عدة عدسات. إحداها مدى صعوبة أو سهولة تغيير القرار: فكلما صعب تغييره كان أقرب إلى المعمارية في طبيعته. وأخرى مدى استراتيجية القرار أو تكتيكيته: فالقرارات المعمارية تشمل عادةً فرقًا متعددة، ولها آثار بعيدة المدى، أو تفرض علينا التفكير بطريقة أكثر استراتيجية في كيفية اتخاذها، بينما قرارات التصميم أقرب إلى العمل اليومي وإلى كيفية تعاملنا مع فرقنا المباشرة.</p>

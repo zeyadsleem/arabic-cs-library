@@ -1,15 +1,15 @@
 ---
-title: "مخططات مفيدة"
+title: "Useful Diagrams (مخططات مفيدة)"
 lang: ar
 ---
 
 <p>الدرس 23 من 38 · التصميم · 4 دقيقة و51 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288601?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="مخططات مفيدة — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288601?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Useful Diagrams (مخططات مفيدة) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/useful-diagrams/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://creately.com/guides/flowchart-guide-flowchart-tutorial/" target="_blank" rel="noopener noreferrer">مخططات التدفق</a></li>
 <li><a href="https://mermaid.js.org/syntax/flowchart.html" target="_blank" rel="noopener noreferrer">مخططات التدفق: صيغة Mermaid</a></li>
@@ -20,7 +20,7 @@ lang: ar
 <li><a href="https://creately.com/guides/sequence-diagram-tutorial/" target="_blank" rel="noopener noreferrer">مخططات التسلسل</a></li>
 <li><a href="https://mermaid.js.org/syntax/sequenceDiagram.html" target="_blank" rel="noopener noreferrer">مخططات التسلسل: صيغة Mermaid</a></li>
 </ul>
-<h2 id="transcripts">التفريغات النصية</h2>
+<h2 id="transcripts">Transcripts (التفريغات النصية)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> أريد في هذا الفيديو أن أتحدث عن أنواع مختلفة من المخططات يمكن أن تكون مفيدة جدًا في مرحلة التصميم هذه. وخلافًا للمخططات التي رأيناها سابقًا، هذه أدنى مستوى بكثير وأقرب إلى الشيفرة، فلا أستخدمها في التوثيق لأنها تتغير بسرعة أو تتقادم بسرعة كبيرة. لكنها جيدة لتوضيح أفكارك، وهي جيدة جدًا للتواصل أيضًا.</p>
 <p><bdi dir="ltr">[00:28]</bdi> من أول ما أفعله حين يكون عليّ التعامل مع وظيفة جديدة أو تنفيذ ميزة جديدة في منتجي أن آخذ ورقة وقلمًا وأرسم صناديق وأسهمًا حتى أفهم ما هو الشيء الذي عليّ فعله بالضبط. وحين يصير لديّ فهم جيد أنظّف مخططي وأنشئ نسخة رقمية منه، وأستخدمها وأضعها في وثيقة أشاركها مع فريقي وأحصل منها على ملاحظات.</p>
 <p><bdi dir="ltr">[00:54]</bdi> فهذان هما الغرضان الرئيسيان لهذه المخططات التي سنراها الآن: أن تتضح أفكارك في ذهنك، وأن تتواصل بها مع بقية فريقك. أريد المرور على بعض أنواع المخططات الأكثر شيوعًا التي أستخدمها عادةً، وسأمر عليها بسرعة، لكنني سأضع روابط في وصف هذا الفيديو لبعض المصادر التي تتعلم منها المزيد عن كل واحد منها.</p>

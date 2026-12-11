@@ -1,15 +1,15 @@
 ---
-title: "وثيقة التصميم"
+title: "The Design Document (وثيقة التصميم)"
 lang: ar
 ---
 
 <p>الدرس 26 من 38 · التصميم · 4 دقيقة و40 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288820?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="وثيقة التصميم — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288820?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The Design Document (وثيقة التصميم) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/the-design-document/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/3.10%20Design%20Docs.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/design-doc.md" target="_blank" rel="noopener noreferrer">وثيقة التصميم عالية المستوى لمشروع FullSnack</a></li>
@@ -17,7 +17,7 @@ lang: ar
 <li><strong>مقال:</strong> <a href="https://www.joelonsoftware.com/2000/10/02/painless-functional-specifications-part-1-why-bother/" target="_blank" rel="noopener noreferrer">مواصفات وظيفية بلا عناء</a> بقلم جويل سبولسكي</li>
 <li><strong>مقال:</strong> <a href="https://www.freecodecamp.org/news/how-to-write-a-good-software-design-document-66fcf019569c/" target="_blank" rel="noopener noreferrer">كيف تكتب وثيقة تصميم برمجيات جيدة</a> بقلم أنجيلا تشانغ</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> سننهي هذه الوحدة بالحديث قليلًا عن وثائق التصميم. وهذه الوثائق أشبه بوثائق غير رسمية نصف فيها حلّنا لمشكلة بمستوى من التفصيل، ثم نستطيع مشاركتها مع مختلف أصحاب المصلحة أو مع فريقنا والحصول على ملاحظات عن الحل. وهناك في جوهرها مستويان من التفصيل: وثائق التصميم عالية المستوى ووثائق التصميم منخفضة المستوى. وهي متشابهة جدًا في البنية، لكن الوثائق عالية المستوى أنسب حين تريد وصف معمارية كاملة أو أمر يحتاج إلى سياق أكبر، والوثائق منخفضة المستوى رائعة حين تحاول وصف كيفية تنفيذ ميزة معينة.</p>
 <p><bdi dir="ltr">[00:46]</bdi> وفي هذا النوع من الوثائق قد تُدرج شيفرة زائفة، أو واجهات برمجة وهمية أو أنواع بيانات وهمية وهكذا. والشركة التي تعمل فيها لديها على الأرجح قالب أو بنية تفضّل استخدامها في وثائق تصميمكم، وإن لم يكن لديكم واحد فأستطيع أن أوصي بواحد بسيط جدًا. وله بضعة أقسام مختلفة، لكنه بنية بسيطة جدًا لوثيقة تصميمنا، وأقسامه الرئيسية: نظرة عامة نبدأ فيها بوصف موضوع الوثيقة في فقرة أو فقرتين على الأكثر.</p>
 <p><bdi dir="ltr">[01:18]</bdi> ثم قسم السياق، وفيه نشرح كل ما يلزم لفهم الوثيقة، وقد يشمل مخططات سياق النظام كالتي رأيناها في الوحدة السابقة. ثم أهداف الحل وما ليس من أهدافه، فيصف هذا ما هو داخل نطاق هذه المشكلة وما هو خارجها. ثم تصميم عالي المستوى، وفي حالة المعمارية يمكننا إدراج مخطط الحاويات، ويمكننا أيضًا وصف المعمارية بالأبعاد الأربعة التي رأيناها في الفيديو السابق، ثم أي بدائل ربما نظرنا فيها ونحن نضع هذا التصميم.</p>

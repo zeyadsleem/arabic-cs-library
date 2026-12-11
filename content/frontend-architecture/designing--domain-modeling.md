@@ -1,22 +1,22 @@
 ---
-title: "نمذجة المجال"
+title: "Domain Modeling (نمذجة المجال)"
 lang: ar
 ---
 
 <p>الدرس 19 من 38 · التصميم · 8 دقيقة و55 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285437?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="نمذجة المجال — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285437?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Domain Modeling (نمذجة المجال) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/domain-modeling/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/3.3%20Domain%20Modeling.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/documents/project-spec.md" target="_blank" rel="noopener noreferrer">مواصفات المشروع</a></li>
 <li><a href="https://www.figma.com/design/cKot2kO0cg2PpR3QwgppXm/FullSnack-Spec?node-id=0-1&#x26;t=WZTyl5KhUdk21WtA-0" target="_blank" rel="noopener noreferrer">مواصفات Figma</a></li>
 <li><strong>مقال:</strong> <a href="https://frontendatscale.com/issues/25/" target="_blank" rel="noopener noreferrer">نمذجة المجال لبناء واجهات المستخدم</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> لنتحدث عن واحدة من أقوى الأدوات في صندوق أدوات مصمّم البرمجيات، وهي نمذجة المجال. فنمذجة المجال طريقة لاكتشاف كيانات نظامنا ووصف سماتها وعملياتها. وسبب قوة هذه الأداة أنها مرنة جدًا: فمثلًا لو كنا نبني طبقة البيانات في تطبيقنا، يمكننا استخدامها لوصف مخطط قاعدة بياناتنا، أي لتحديد الجداول التي نحتاجها والأعمدة التي نحتاجها في تلك الجداول وأنواع الأعمدة وهكذا. وفي البرمجة الكائنية التوجّه مفيدة جدًا لتعريف الفئات والواجهات الرئيسية في نظامنا. وفي تطوير الواجهات الأمامية، وهو الأقرب إلينا، تساعدنا على تنظيم بنيتنا ومواءمتها مع واجهة المستخدم.</p>
 <p><bdi dir="ltr">[00:51]</bdi> هناك أماكن كثيرة نجد فيها كيانات نظامنا، لكن في أنظمة الواجهات الأمامية تحديدًا هناك طرق أحب أن أبدأ بها: المتطلبات الوظيفية لنظامنا، ومواصفات واجهة المستخدم. فإذا نظرنا إلى مواصفات المشروع، وستجدون رابطها في وصف هذا الفيديو، سنجد هنا قائمة المتطلبات الوظيفية، وهي نفسها التي رأيناها في الوحدة السابقة. وإذا قرأناها سنجد أن فيها أسماءً كثيرة تتكرر، ولها أفعال كثيرة مرتبطة بها.</p>
 <p><bdi dir="ltr">[01:25]</bdi> فالأسماء في هذه القائمة، في وصف التطبيق أو وصف متطلب وظيفي، تُمثّل عادةً كيانًا، والأفعال تُمثّل ما يستطيع ذلك الكيان فعله. وهنا سنرى أن كثيرًا من عمليات النظام ومزاياه مرتبطة بالعملاء، ما يعني أن العملاء على الأرجح أحد الكيانات الأساسية في نظامنا. ونرى أيضًا بعضها مرتبطًا بالمطاعم وأصناف الطعام، ما قد يعني أنها كيانات مهمة أيضًا في نظامنا. ويمكننا قراءة القائمة لنكتشف أي كيانات أخرى قد تكون لدينا.</p>

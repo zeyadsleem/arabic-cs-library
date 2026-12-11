@@ -1,19 +1,19 @@
 ---
-title: "تقسيم التطبيق"
+title: "Breaking Things Down (تقسيم التطبيق)"
 lang: ar
 ---
 
 <p>الدرس 22 من 38 · التصميم · 4 دقيقة و37 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288482?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="تقسيم التطبيق — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996288482?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Breaking Things Down (تقسيم التطبيق) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/breaking-things-down/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/3.6%20Breaking%20Things%20Down.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> في الوحدة السابقة تحدثنا عن نموذج C4 لتصوّر معمارية البرمجيات، ورأينا المستويين الأولين من النموذج: مخططات سياق النظام ومخططات الحاويات. والآن حان وقت التقريب أكثر إلى المستوى الثالث لنرى المحتويات الفعلية ووحدات البناء داخل حاويتنا، وهي في حالتنا التطبيق الذي نبنيه. وفي نموذج C4 نسمي وحدات البناء هذه «مكونات».</p>
 <p><bdi dir="ltr">[00:30]</bdi> لكن في أنظمة الواجهات الأمامية أحب استخدام كلمة «وحدات» بدلًا منها، لوجود بعض الفروق الطفيفة بين الوحدات والمكونات، ولأننا في تطوير الواجهات الأمامية نستخدم عادةً كلمة «مكوّن» للإشارة إلى مكونات واجهة المستخدم مثل مكونات React وغيرها. ولتجنّب الالتباس أفضّل تسميتها وحدات. ويمكنك التفكير في الوحدات كالاهتمامات العليا في تطبيقك.</p>
 <p><bdi dir="ltr">[00:51]</bdi> فحين نبدأ تقسيم التطبيق إلى أجزاء أصغر أو تطبيقات صغيرة أو مشكلات صغيرة، تكون الطبقة الأولى من هذا التقسيم هي تقسيمه إلى وحدات. والطريقة التي أحب اكتشاف وحدات نظامي بها أن أنظر إلى المسارات (routes). وليست لدينا مسارات بعد، فهي غير موجودة، لكنني أرى أن من الجيد أن نتخيّل قليلًا شكلها بالنظر إلى مواصفات واجهة المستخدم مثلًا، أو إلى بعض التعريفات في مواصفات المشروع، ونخرج بقائمة أولية بالمسارات التي قد تكون لدينا.</p>

@@ -1,22 +1,22 @@
 ---
-title: "نموذج C4"
+title: "The C4 Model (نموذج C4)"
 lang: ar
 ---
 
 <p>الدرس 9 من 38 · فهم المشكلة · 7 دقيقة و29 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996260726?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="نموذج C4 — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996260726?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The C4 Model (نموذج C4) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/the-c4-model/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/2.3%20The%20C4%20Model.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 <li><a href="https://c4model.com" target="_blank" rel="noopener noreferrer">نموذج C4</a></li>
 <li><strong>محادثة:</strong> <a href="https://www.youtube.com/watch?v=x2-rSnhpw0g" target="_blank" rel="noopener noreferrer">تصوّر معمارية البرمجيات باستخدام نموذج C4</a> بقلم سيمون براون</li>
 <li><strong>مقال:</strong> <a href="https://frontendatscale.com/issues/17/" target="_blank" rel="noopener noreferrer">تصوّر معمارية الواجهات الأمامية</a> بقلم ماكسي فيريرا</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> نموذج C4 سلسلة من المخططات نستطيع بها تصوّر معمارية مشروعنا بمستويات مختلفة من التفصيل. طوّره سيمون براون، وهو كاتب ومعماري ومتحدث، ويتحدث كثيرًا عن نموذج C4 ويعلّمه، وكتب كتابًا رائعًا عن معمارية البرمجيات للمطوّرين وستجدونه مذكورًا في نهاية الكورس. وهو أيضًا أفضل من يشرح نموذج C4. لذلك سأضع رابطًا لمصدر آخر نتعلّم منه المزيد عن نموذج C4 من مصدره مباشرة.</p>
 <p><bdi dir="ltr">[00:40]</bdi> جوهر نموذج C4، وهذه أيضًا طريقة سيمون المفضّلة في شرحه، أن تفكّر فيه كخرائط Google للشيفرة الخاصة بك. فكما تستخدم خرائط Google للتقريب والتبعيد في منطقة معينة لترى سياقًا أكبر أو تفصيلًا أكثر، تفعل الشيء نفسه بمستويات نموذج C4 الأربعة، أي الأنواع الأربعة من المخططات التي تعرض معماريتنا بمستويات مختلفة من التفصيل.</p>
 <p><bdi dir="ltr">[01:04]</bdi> والمستويات الأربعة باختصار: مخطط السياق في المستوى الأول، وهو الذي رأيناه في الفيديو السابق حيث رأينا مخطط سياق النظام لنظام FullSnack. ثم في المستوى الثاني نقرّب إلى نظام معين أو نظام برمجي معين لنرى محتوياته، وهذا هو مخطط الحاويات، فنرى كل الحاويات داخل ذلك النظام البرمجي. وفي المستوى الثالث نقرّب إلى حاوية معينة لنرى مكوناتها، وهذا هو مخطط المكونات. وفي المستوى الرابع نفعل الشيء نفسه فنقرّب إلى مكوّن معين لنرى كيف يُمثَّل كشيفرة.</p>

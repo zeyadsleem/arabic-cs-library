@@ -1,15 +1,15 @@
 ---
-title: "ضوابط الحماية والقيود"
+title: "Guardrails and Constraints (ضوابط الحماية والقيود)"
 lang: ar
 ---
 
 <p>الدرس 36 من 38 · التنفيذ · 8 دقيقة و1 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109881?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="ضوابط الحماية والقيود — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109881?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Guardrails and Constraints (ضوابط الحماية والقيود) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/guardrails-and-constraints/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>. ألقِ نظرة على <code>constraints</code> فرع.</li>
 <li><a href="https://github.com/sverweij/dependency-cruiser" target="_blank" rel="noopener noreferrer">Dependency Cruiser</a></li>
@@ -19,7 +19,7 @@ lang: ar
 <li><a href="https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode" target="_blank" rel="noopener noreferrer">SonarLint</a></li>
 <li><strong>محادثة:</strong> <a href="https://gitnation.com/contents/conquering-complexity-refactoring-javascript-projects?timecode" target="_blank" rel="noopener noreferrer">التغلب على التعقيد</a> بقلم فيل ناش</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:02]</bdi> قد تكون النسخة الأولى من مشروعنا بمعمارية نظيفة جدًا وتصميم محدد جيدًا. لكن مع استمرار نمو قاعدة الشيفرة ومساهمة مزيد من الناس فيها، فمن المرجح جدًا أن تصير فوضوية ويزيد تعقيدها كذلك. لذلك من المهم أن تصرف وقتًا في تحديد بعض الضوابط والقيود، خصوصًا في بداية المشروع إن أمكن، لنحمي المعمارية مع نموها بمرور الوقت.</p>
 <p><bdi dir="ltr">[00:32]</bdi> أريد أن أشارك في هذا الفيديو بعض أدواتي المفضّلة التي استخدمتها في الماضي لتطبيق هذا النوع من القيود على قاعدة الشيفرة. الأولى اسمها Dependency Cruiser، وهي مكتبة تعمل في أي مشروع JavaScript أو TypeScript، ونستطيع استخدامها للتحقق من تبعيات قاعدة شيفرتنا وفق مجموعة من القواعد.</p>
 <p><bdi dir="ltr">[00:55]</bdi> فمثلًا من أكثر القواعد شيوعًا التي قد نريد تعريفها لتطبيقنا أن الوحدات لا يمكنها، أو لا ينبغي لها، أن تعتمد على بعضها. وأحد أسباب تعريفنا للوحدات من الأصل أن نبقي الأمور منفصلة ومنظّمة. فمثلًا لديّ هنا وحدة المطعم ووحدة التوصيل ووحدة الخادم، وأريدها مستقلة قدر الإمكان.</p>

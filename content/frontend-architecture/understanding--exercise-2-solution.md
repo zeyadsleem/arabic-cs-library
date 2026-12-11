@@ -1,19 +1,19 @@
 ---
-title: "التمرين 2: الحل"
+title: "Exercise 2: Solution (التمرين 2: الحل)"
 lang: ar
 ---
 
 <p>الدرس 15 من 38 · فهم المشكلة · 2 دقيقة و50 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996267024?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 2: الحل — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996267024?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 2: Solution (التمرين 2: الحل) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/exercise-2-solution/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/exercise-solutions/requirements-final.md" target="_blank" rel="noopener noreferrer">وثيقة المتطلبات المعمارية لمشروع FullSnack (مع المتطلبات الوظيفية المؤثرة)</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> حسنًا يا جماعة، سأعرض عليكم نسختي من حل هذا التمرين. وتذكّروا أن حلكم وحلّي قد يبدوان مختلفين تمامًا، وهذا مقبول تمامًا.</p>
 <p><bdi dir="ltr">[00:14]</bdi> فأول متطلبين مؤثرين لديّ هما المتطلبان من المثال الذي رأيناه سابقًا، عن ضرورة تتبّع أفعال العملاء وعن أننا لا نستطيع افتراض وجود عميل مسجّل دائمًا. فقد نحتاج إلى ابتكار مفهوم العميل الزائر، وربما إلى تتبّع أفعاله. ولديّ سؤال تالٍ هنا عن مدى حاجتنا إلى الاحتفاظ بمحتويات سلة الشراء حين يصبح الزائر مستخدمًا مسجّلًا: هل هناك تفكير علينا القيام به عند هذه النقطة؟</p>
 <p><bdi dir="ltr">[00:46]</bdi> ثم لدينا متطلبان عن البحث، وأضع هنا سؤالين فقط عن مدى وجود واجهة إكمال تلقائي، وإن وُجدت فهل لدينا نقطة نهاية في واجهة البرمجة لميزة الإكمال التلقائي؟ فقد تدخل هذه في الحسبان حين نبدأ بناء هذه المزايا، فأردت الإشارة إليها. وقد تثير أيضًا سؤالًا لفريق التطوير لاحقًا عن مدى رغبتنا في تصميم وظيفة إكمال تلقائي أكثر عمومية، حسب عدد أجزاء التطبيق التي تستخدم هذه الوظيفة.</p>

@@ -1,19 +1,19 @@
 ---
-title: "تنفيذ الكيانات"
+title: "Implementing Entities (تنفيذ الكيانات)"
 lang: ar
 ---
 
 <p>الدرس 33 من 38 · التنفيذ · 8 دقيقة و16 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109667?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="تنفيذ الكيانات — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007109667?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Implementing Entities (تنفيذ الكيانات) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/implementing-entities/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>. ألقِ نظرة على <code>restaurant-entities</code> فرع.</li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> لنتحدث عن كيفية تمثيل كيانات مجالنا في قاعدة الشيفرة. وكما ناقشنا سابقًا، الكيانات هي الوحدات البنائية الرئيسية لمجالك. وفي مجال FullSnack تشمل بعض كياناتنا المطاعم والعملاء وسلات الشراء وأصناف القائمة وهكذا. ولأنها جوهرية في المجال كله فهي تظهر في النظام كله، لا في واجهة المستخدم فقط، بل في قواعد بياناتك وجداولها مثلًا، وفي نقاط نهاية واجهة البرمجة.</p>
 <p><bdi dir="ltr">[00:36]</bdi> فلدينا هنا مثال لواجهة البرمجة الأساسية: نقطة نهاية منها كنا نستخدمها لجلب معلومات عن مطعم معين. فهذه نقطة نهاية المطعم، تأخذ معرّفًا وتعطينا معلومات عن ذلك المطعم، وهذا شائع جدًا: تعطينا مجموعة بيانات عن المعرّف وعن المطعم. ويمكننا استخدام نقاط النهاية هذه، أي استدعاءها من تطبيقنا بشيء كهذا: لديّ دالة جلب بسيطة جدًا تستدعي تلك النقطة وتمرّر المعرّف ثم تعيد بعض JSON.</p>
 <p><bdi dir="ltr">[01:13]</bdi> ولديّ أيضًا بعض دوال الجلب الإضافية هنا لجلب قائمة المطعم وفئات المطعم. ومن الشائع جدًا أن نستخدم دوال الجلب هذه مباشرة في تطبيقنا وفي مكوناتنا. وأرى أن هذا لا بأس به إطلاقًا في الحالات البسيطة: حين تعيد نقطة النهاية قدرًا صغيرًا جدًا من البيانات، أو حين تُستخدم في موضع واحد فقط، فاستدعاء دالة الجلب مباشرة لا بأس به على الأرجح.</p>

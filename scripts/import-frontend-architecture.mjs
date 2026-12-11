@@ -22,6 +22,12 @@ const titles=[
 const modules={foundations:'الأساسيات',understanding:'فهم المشكلة',designing:'التصميم',implementing:'التنفيذ','wrapping-up':'الختام'};
 const hash=text=>createHash('sha256').update(text).digest('hex');
 const escape=text=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+// The book's own contents name each lesson in the source's lesson list, e.g.
+// "03 What is Software Architecture? 11m 53s". The English half of a page title
+// comes from there, never from a reconstruction.
+const englishTitle=lesson=>lesson.label.replace(/^\d+\s+/,'').replace(/\s+\d+m\s+\d+s$/,'').trim();
+// A heading a reader sees carries both languages: English first, the Arabic
+// translation the page already had in parentheses after it.
 const translate=text=>{
  const trimmed=text.trim();
  if(!/[a-zA-Z]{2}/.test(trimmed))return text;
@@ -34,12 +40,17 @@ fs.rmSync(outputDir,{recursive:true,force:true});
 fs.mkdirSync(outputDir,{recursive:true});
 const chapters=[];
 for(const lesson of lessons){
- const title=titles[lesson.number-1];
+ const title=`${englishTitle(lesson)} (${titles[lesson.number-1]})`;
  const slug=lessons.findIndex(item=>item.module===lesson.module)===lesson.number-1?'index':lesson.slug;
  if(!modules[lesson.module]||!lesson.video?.startsWith('https://player.vimeo.com/video/'))throw new Error('Invalid lesson '+lesson.key);
  const dom=parse(lesson.html,{blockTextElements:{script:true,noscript:true,style:true,pre:false}});
  function visit(node){
   if(node.nodeType===1&&['CODE','PRE','SCRIPT','STYLE'].includes(node.tagName))return;
+  if(node.nodeType===1&&/^H[1-6]$/.test(node.tagName)){
+   const kids=node.childNodes||[];
+   const arabic=kids.length===1&&kids[0].nodeType===3?translations[hash(kids[0].textContent.trim())]:null;
+   if(arabic){node.set_content(`${escape(kids[0].textContent.trim())} (${escape(arabic)})`);return;}
+  }
   if(node.nodeType===3)node.rawText=translate(node.textContent);
   for(const child of node.childNodes||[])visit(child);
  }

@@ -1,19 +1,19 @@
 ---
-title: "ما معمارية الواجهات الأمامية؟"
+title: "What is Frontend Architecture? (ما معمارية الواجهات الأمامية؟)"
 lang: ar
 ---
 
 <p>الدرس 4 من 38 · الأساسيات · 5 دقيقة و39 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996078152?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="ما معمارية الواجهات الأمامية؟ — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996078152?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="What is Frontend Architecture? (ما معمارية الواجهات الأمامية؟) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/what-is-frontend-architecture/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/1.4%20What%20is%20Frontend%20Architecture.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> هذا سؤال المليون آخر: ما معمارية الواجهات الأمامية؟ لدينا هنا التعريف الذي استخدمناه سابقًا للحديث عن معمارية البرمجيات، ومن حسناته أنه يصلح أيضًا للحديث عن معمارية الواجهات الأمامية بمجرد إضافة كلمة «الواجهة الأمامية» في موضعين، فنعرّف معمارية الواجهات الأمامية بأنها مجموعة القرارات المتعلقة بكيفية تنظيم طبقة الواجهة الأمامية لدينا لتعزيز صفات الجودة العليا هذه.</p>
 <p><bdi dir="ltr">[00:29]</bdi> أعرف أن هذه كلمات كثيرة، وقد زادت الآن. فإن أردتم النسخة الأقصر، يمكننا استحضار رالف جونسون الذي بداخلنا ونقول إن معمارية الواجهات الأمامية تتعلق بالأمور المهمة في الواجهة الأمامية، أيًا كانت.</p>
 <p><bdi dir="ltr">[00:43]</bdi> والمهم الآن أن نتحدث عن كيف نعرّف كلمة «الواجهة الأمامية». كان الحديث عن الواجهة الأمامية والخلفية بسيطًا جدًا قبل عشر أو خمس عشرة سنة، فما يعمل على العميل كان هو الواجهة الأمامية، وما يعمل على الخادم كان الواجهة الخلفية. كانت المسألة بهذا الوضوح.</p>
