@@ -8,7 +8,7 @@
       "ar": "وكلاء",
       "firstPage": "agents--index",
       "firstSection": "AGENTS.md",
-      "note": "the page glosses تتبع الوكلاء (Agents); the term itself is وكلاء"
+      "note": "the page uses تتبع الوكلاء with تتبع as a verb; the term itself is وكلاء, so the sentence carries no gloss"
     },
     {
       "en": "batteries included",
@@ -169,7 +169,8 @@
       "en": "web standards",
       "ar": "معايير الويب",
       "firstPage": "getting-started--index",
-      "firstSection": "معايير الويب"
+      "firstSection": "معايير الويب",
+      "note": "the concepts pages name the ambition \"the Standard for Web Standards\"; معايير الويب is the term there too"
     }
   ]
 }
