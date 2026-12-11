@@ -107,6 +107,8 @@ $ less output
 | `%edi` | `%di` |  |  |
 | `%esi` | `%si` |  |  |
 
+{#RegisterList32}
+
 يمكن الوصول إلى الـ bits الـ16 السفلى من أي register من الـ registers المذكورة آنفًا بالإشارة إلى الحرفين الأخيرين في اسم الـ register. فمثلًا، استخدم `%ax` للوصول إلى الـ bits الـ16 السفلى من `%eax`.
 
 يمكن الوصول إلى البايتين *العلوي* و*السفلي* داخل الـ bits الـ16 السفلى من الـ registers الأربعة الأولى المذكورة بأخذ الحرفين الأخيرين من اسم الـ register واستبدال الحرف الأخير إما بحرف `h` (لـ*الأعلى*) أو بحرف `l` (لـ*الأدنى*) حسب الـ byte المطلوب. فمثلًا، يشير `%al` إلى الـ bits الثماني السفلى من الـ register `%ax`، بينما يشير `%ah` إلى الـ bits الثماني العليا من الـ register `%ax`. ويستخدم المترجم هذه الـ registers ذات الثماني bits عادةً لتخزين values byte واحد لعمليات معينة، مثل الـ offsets على مستوى الـ bits (فلا يمكن إزاحة سجل 32-بت أكثر من 32 موضعًا، والعدد 32 لا يحتاج إلا إلى بايت واحد للتخزين). وبشكل عام، سيستخدم المترجم أصغر register مكوّن لازم لإكمال العملية.
@@ -155,6 +157,8 @@ $ less output
 | 0x800(,%edx,4) | memory | M[0x800 + %edx*4] أو M[0x804] | 0xCA |
 | (%eax, %edx, 8) | memory | M[%eax + %edx*8] أو M[0x80c] | 0x12 |
 
+{#Operands32}
+
 في [الجدول 2](#Operands32)، يشير الترميز `%ecx` إلى الـ value المخزّنة في الـ register `%ecx`. وفي المقابل، يشير M[`%eax`] إلى أنه ينبغي معاملة الـ value الموجودة داخل `%eax` كـ address، وإلغاء الإشارة (البحث) عن الـ value في ذلك الـ address. ولذلك، يقابل الـ operand `(%eax)` الـ value M[0x804] التي تقابل الـ value 0xCA.
 
 ملاحظات مهمة قليلة قبل المتابعة. رغم أن [الجدول 2](#Operands32) يعرض صيغًا صحيحة كثيرة للـ operands، لا يمكن استخدام جميع الصيغ بالتبادل في كل الظروف.
@@ -176,6 +180,8 @@ $ less output
 | b | `char` | 1 |
 | w | `short` | 2 |
 | l | `int`, `long`, `unsigned` | 4 |
+
+{#Suffixes32}
 
 لاحظ أن الـ instructions المتعلقة بالـ execution الشرطي لها لواحق مختلفة حسب الشرط المُقيَّم. وسنغطي الـ instructions المرتبطة بالـ instructions الشرطية في [قسم لاحق](https://diveintosystems.org/book/C8-IA32/conditional_control_loops.html#_conditional_control_and_loops).
 
@@ -330,6 +336,8 @@ ret
 | `imul S, D` | S × D → D |
 | `idiv S` | `%eax` / S : خارج القسمة (Q) → `%eax`، والباقي (R) → `%edx` |
 
+{#OtherArithmetic32}
+
 تقابل التعلميتان `add` و`sub` الجمع والطرح، وتأخذ كل منهما معاملين. وتعرض المدخلات الثلاثة التالية الـ instructions ذات الـ register الواحد لعمليات الزيادة (`x++`) والإنقاص (`x--`) والسالب (`-x`) في C. وتعمل instruction الضرب على معاملين وتضع حاصل الضرب في الهدف. وإذا كان حاصل الضرب يحتاج إلى أكثر من 32 bit لتمثيله، فستُقتطع الـ value إلى 32 bit.
 
 تعمل instruction القسمة بطريقة مختلفة قليلًا. فقبل execution الـ instruction `idiv`، يُفترض أن الـ register `%eax` يحتوي على المقسوم. ويؤدي استدعاء `idiv` على الـ operand S إلى قسمة محتويات `%eax` على S ووضع خارج القسمة في الـ register `%eax` والباقي في الـ register `%edx`.
@@ -366,6 +374,8 @@ ret
 | `xor S, D` | S `^` D → D |
 | `not D` | `~`D → D |
 
+{#Tab32Bitwise}
+
 تذكّر أن `not` على مستوى الـ bits تختلف عن السالب (`neg`). فالـ instruction `not` تقلب الـ bits، لكنها لا تضيف 1. واحذر من الخلط بين هاتين التعلميتين.
 
 **تحذير — استخدم عمليات الـ bits فقط عند الحاجة في code C الخاصة بك!**
@@ -391,6 +401,8 @@ ret
 | `lea (,%eax,4), %eax` | `%eax` × 4 → `%eax` | 20 → `%eax` |
 | `lea -0x8(%ecx), %eax` | `%ecx` - 8 → `%eax` | 0x800 → `%eax` |
 | `lea -0x4(%ecx, %edx, 2), %eax` | `%ecx` + `%edx` × 2 - 4 → `%eax` | 0x80c → `%eax` |
+
+{#leaEx32}
 
 في جميع الحالات، تنفّذ الـ instruction `lea` عمليات حسابية على الـ operand المحدّد بالمصدر S وتضع النتيجة في operand الهدف D. والـ instruction `mov` مطابقة للـ instruction `lea` *إلا* أن الـ instruction `mov` *ملزمة* بمعاملة محتويات الـ operand المصدر كموقع في الـ memory إذا كان بصيغة memory. وفي المقابل، تنفّذ `lea` الحسابات نفسها (المعقدة أحيانًا) على الـ operands *دون* البحث في الـ memory، ما يمكّن المترجم من استخدام `lea` بذكاء كبديل لبعض أنواع العمليات الحسابية.
 
@@ -483,6 +495,8 @@ cmp $0, %eax
 | `l` | less (تفسير موقّع) |
 | `a` | above (تفسير غير موقّع) |
 | `b` | below (تفسير غير موقّع) |
+
+{#JmpSuffixes32}
 
 وبنطقها، نرى أن `jg` تقابل *jump greater* (اقفز إذا كانت أكبر)، وأن مرادفها الموقّع `jnl` يعني *jump not less* (اقفز إذا لم تكن أصغر). وبالمثل، تعني النسخة غير الموقّعة `ja` *jump above* (اقفز إذا كانت أعلى)، بينما يعني مرادفها `jnbe` *jump not below or equal* (اقفز إذا لم تكن أدنى أو مساوية).
 
@@ -749,6 +763,8 @@ int getSmallest_cmov(int x, int y) {
 | `cmovge` (`cmovnl`) | `cmovae` (`cmovnb`) | انقل إذا كانت أكبر من أو تساوي (>=) |
 | `cmovl` (`cmovnge`) | `cmovb` (`cmovnae`) | انقل إذا كانت أصغر (<) |
 | `cmovle` (`cmovng`) | `cmovbe` (`cmovna`) | انقل إذا كانت أصغر من أو تساوي (<=) |
+
+{#CmovInstr32}
 
 يتحلى المترجم بحذر شديد في تحويل تعليمات القفز إلى تعليمات `cmov`، خصوصًا في الحالات التي تتضمن آثارًا جانبية وقيم مؤشرات. ويعرض [الجدول 4](#incrementX32) طريقتين متكافئتين لكتابة دالة، `incrementX`:
 
@@ -1413,6 +1429,8 @@ int sumr(int n) {
 | `x = &arr[3]` | `int *` | `leal 0xc(%edx), %eax` |
 | `x = arr+3` | `int *` | `leal 0xc(%edx), %eax` |
 | `x = *(arr+3)` | `int` | `movl 0xc(%edx), %eax` |
+
+{#ArrayOps32}
 
 انتبه جيدًا إلى *نوع* كل تعبير في [ArrayOps](#ArrayOps). وبشكل عام، يستخدم المترجم تعليمات `movl` لإلغاء إشارة المؤشرات، وتعليمة `leal` لحساب العناوين.
 
@@ -2117,6 +2135,8 @@ $ echo $?
 | `strcpy(buf2, buf)` | `strncpy(buf2, buf, 12)` |
 | `strcat(buf2, buf)` | `strncat(buf2, buf, 12)` |
 | `sprintf(buf, "%d", num)` | `snprintf(buf, 12, "%d", num)` |
+
+{#specifiers32}
 
 لم يعد الملف التنفيذي `secret2` ([secret2.tar.gz](https://diveintosystems.org/book/C8-IA32/_attachments/secret2.tar.gz)) يحمل ثغرة تجاوز المخزن المؤقت. وإليك الدالة `main` لهذا الملف التنفيذي الجديد ([main2.c](https://diveintosystems.org/book/C8-IA32/_attachments/main2.c)):
 

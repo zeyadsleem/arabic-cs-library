@@ -38,6 +38,8 @@ Security (الأمن)
 | `strcat(buf2, buf)` | `strncat(buf2, buf, 12)` |
 | `sprintf(buf, "%d", num)` | `snprintf(buf, 12, "%d", num)` |
 
+{#specifiersSummary}
+
 ### Further reading (قراءة إضافية)
 
 يقدّم هذا الكتاب مجرد تذوّق لبعض أشهر الـ assembly languages المستخدمة. ولمزيد من الفهم المتعمق للـ assembly، نشجعك على الاطلاع على مواصفات معماريات الـ ISA:

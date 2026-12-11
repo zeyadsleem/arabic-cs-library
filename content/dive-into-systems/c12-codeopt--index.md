@@ -366,6 +366,8 @@ int genPrimeSequence(int *array, int limit) {
 | --- | --- | --- | --- |
 | 1 | *k*+1 | *k* | *k* |
 
+{#LoopExecution}
+
 يشير فحصنا اليدوي للشيفرة إلى أن البرنامج يقضي معظم وقته في الـ function `isPrime`، وأن الـ function `sqrt` هي الأكثر تنفيذًا. ولنستخدم بعد ذلك تنميط الشيفرة للتحقق من هذه الفرضية.
 
 ### 12.1.1. Using Callgrind to profile (استخدام Callgrind للتنميط) {#_using_callgrind_to_profile}
@@ -619,6 +621,8 @@ int isPrime(int x) {
 | مع `-funroll-loops` ([optExample2.c](https://diveintosystems.org/book/C12-CodeOpt/_attachments/optExample2.c)) | 1.82 | 1.48 | 1.46 | 1.46 |
 | مع `-funroll-all-loops` ([optExample2.c](https://diveintosystems.org/book/C12-CodeOpt/_attachments/optExample2.c)) | 1.81 | 1.47 | 1.47 | 1.46 |
 
+{#NextTimes}
+
 ومع أن الـ manual loop unrolling يؤدي فعلًا إلى بعض التحسن في الأداء، فإن أعلام الـ loop unrolling المدمجة في الـ compiler، عند دمجها بالـ optimization flags الأخرى، تحقق أداءً مماثلًا. وإذا أراد المبرمج إدراج تحسينات الـ loop unrolling في شيفرته، فينبغي أن يعتمد افتراضيًا على أعلام الـ compiler المناسبة، وألا يالـ loop unrolling يدويًا بنفسه.
 
 وينبغي للمبرمجين إيلاء اهتمام خاص لاستخدام الذاكرة، خصوصًا عند استخدام بنى بيانات كثيفة الذاكرة مثل الـ matrices والـ arrays. ومع أن الـ compilers تقدّم ميزات تحسين قوية، لا يستطيع الـ compiler دائمًا إجراء تحسينات تحسّن استخدام البرنامج للذاكرة. ونستخدم في هذا القسم تطبيقًا لبرنامج ضرب array في متجه ([matrixVector.c](https://diveintosystems.org/book/C12-CodeOpt/_attachments/matrixVector.c)) لتوجيه مناقشة تقنيات تحسين استخدام الذاكرة وأدواته.
@@ -685,6 +689,8 @@ void matrixVectorMultiply(int **m,
 | --- | --- | --- | --- | --- | --- |
 | الأصلية | `matrixVector` | 2.01 | 2.05 | 2.07 | 2.08 |
 | مع الـ loop interchange | `matrixVector2` | 0.27 | 0.08 | 0.06 | 0.06 |
+
+{#MatBench}
 
 وأداة Valgrind المسماة `cachegrind` (المناقشة في [الفصل 11](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind)) طريقة ممتازة لتحديد مشكلات محلية البيانات، وهي تكشف الفروق في الوصول إلى الذاكرة المؤقتة بين نسختي الـ function `matrixVectorMultiply` المعروضتين في المثال السابق.
 
