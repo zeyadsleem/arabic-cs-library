@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/etag",
+  "title": "برمجية وسيطة ETag",
+  "version": 1,
+  "questions": [
+    {
+      "id": "retained-default",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أي الترويسات تُحتفظ بها استجابة 304 افتراضيًا؟",
+      "options": [
+        "كل ترويسات استجابة 200 كما هي دون استثناء",
+        "Cache-Control وDate وETag وExpires وVary",
+        "Set-Cookie وContent-Type وETag وDate",
+        "ETag وLast-Modified وContent-Length فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يجب أن تتضمن استجابة 304 الترويسات التي كان سيتم إرسالها في استجابة 200 OK مكافئة. الترويسات الافتراضية هي Cache-Control و Content-Location و Date و ETag و Expires و Vary»."
+    },
+    {
+      "id": "weak-flag",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يفعل الخيار weak عند ضبطه على true؟",
+      "options": [
+        "يضيف w/ إلى بادئة قيمة ETag",
+        "يحذف ترويسة ETag من الاستجابة",
+        "يخزّن البصمة في الذاكرة بدل الاستجابة",
+        "يمنع إرجاع 304 نهائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حدّد باستخدام أو دون استخدام تحقق ضعيف. إذا true مُضبط، فإن w/ يُضاف إلى بادئة القيمة. الافتراضي هو false»."
+    },
+    {
+      "id": "digest-default",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أي خوارزمية تستخدم لتوليد البصمة افتراضيًا، وما نوع الوسيط؟",
+      "options": [
+        "MD5، وتستقبل الجسم كنص وتعيد سلسلة hex",
+        "SHA-256، وتستقبل Response كاملًا وتعيد Headers",
+        "لا خوارزمية افتراضية، بل يجب تمرير generateDigest دائمًا",
+        "SHA-1، وتستقبل الجسم كـ Uint8Array وتعيد ArrayBuffer"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«دالة مخصّصة لتوليد البصمة (digest). افتراضياً، تستخدم SHA-1. تُستدعى هذه الدالة مع جسم الاستجابة (response body) كـ Uint8Array ويجب أن تُعيد قيمة تجزئة (hash) كـ ArrayBuffer»."
+    },
+    {
+      "id": "custom-retained",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تضيف ترويسة مخصّصة إلى استجابة 304؟",
+      "options": [
+        "بتعيين generateDigest إلى دالة تعيد الترويسة",
+        "بإضافة الترويسة داخل المعالج قبل etag()",
+        "بتمريرها في retainedHeaders",
+        "بضبط weak على true لتُحفظ كل الترويسات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام retainedHeaders الخيار و RETAINED_304_HEADERS متغيّر مصفوفة النصوص»، مثل ['x-message', ...RETAINED_304_HEADERS]."
+    }
+  ]
+}

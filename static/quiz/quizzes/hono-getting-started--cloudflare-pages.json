@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/cloudflare-pages",
+  "title": "Cloudflare Pages",
+  "version": 1,
+  "questions": [
+    {
+      "id": "deprecated",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا تقول الصفحة عن محوّل Cloudflare Pages في Hono؟",
+      "options": [
+        "مستقر ولن يتغيّر في v5",
+        "مهمل وسيُزال في Hono v5",
+        "موصى به لكل مشروع جديد",
+        "بديل Cloudflare Workers في v5"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الـ hono/cloudflare-pages المحوّل مهمل وسيُزال في Hono v5»، و«للمشاريع الجديدة، توصي Cloudflare الآن باستخدام Cloudflare Workers بدلًا من Cloudflare Pages»."
+    },
+    {
+      "id": "pages-middleware",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تستخدم وسيطة Hono كوسيطة Cloudflare Pages؟",
+      "options": [
+        "بتصدير default app من src/index.tsx وحده",
+        "بتركيب الوسيطة في vite.config.ts",
+        "بتعريف onRequest داخل المعالج نفسه",
+        "بتصدير onRequest عبر handleMiddleware"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تستخدم Cloudflare Pages الوسيط نظام مختلف عن وسائط (middleware) Hono. يمكنك تفعيله عن طريق تصدير onRequest في ملف باسم _middleware.ts»، ومع handleMiddleware تُستخدم وسيطة Hono، وتُصفّ في مصفوفة للوسائط المتعددة."
+    },
+    {
+      "id": "event-context",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تصل إلى EventContext في وسيط Pages؟",
+      "options": [
+        "عبر c.env.eventContext",
+        "عبر c.req.raw.eventContext بعد التمرير",
+        "بتصدير كائن pagesContext من الوسيطة",
+        "بتمريره في خيار app عند التركيب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك الوصول إلى EventContext الكائن عبر c.env في handleMiddleware»، ثم يُقرأ c.env.eventContext.data.user في المعالج بعد ربط نوعه في Bindings."
+    },
+    {
+      "id": "pages-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يعمل خادم التطوير في مثال Pages؟",
+      "options": [
+        "3000",
+        "8888",
+        "5173",
+        "8787"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بعد npm run dev «ادخل إلى http://localhost:5173 في متصفح الويب الخاص بك»، والنشر بـ npm run deploy."
+    }
+  ]
+}

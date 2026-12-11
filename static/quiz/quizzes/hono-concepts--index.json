@@ -1,0 +1,71 @@
+{
+  "id": "hono/concepts/index",
+  "title": "الفلسفة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-hono",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي دفع المؤلف إلى بناء Hono في البداية؟",
+      "options": [
+        "غياب إطار عمل جيد يعمل على Cloudflare Workers",
+        "رغبة في إعادة كتابة Express بلغة TypeScript من الصفر",
+        "طلب من Cloudflare لبناء موجّه بديل لـ RegExpRouter",
+        "الحاجة إلى خادم GraphQL يعمل على Node.js دون محوّل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن لم يكن هناك إطار عمل (framework) جيد يعمل على Cloudflare Workers. لذا، بدأت في بناء Hono»، وكانت الفرصة لتعلم بناء موجّه بأشجار Trie."
+    },
+    {
+      "id": "web-standards-portability",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي مكّن Hono من العمل على Deno وBun معًا؟",
+      "options": [
+        "المحوّل الخاص بـ Node.js الذي يترجم الطلبات إليهما",
+        "موجّه RegExpRouter لأنه لا يعتمد على أي بيئة تشغيل",
+        "حزمة Express التي تعمل على Bun فورًا دون تعديل",
+        "اقتصاره على واجهات برمجة تطبيقات الويب القياسية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«باستخدام واجهات برمجة تطبيقات الويب القياسية (Web Standard APIs) فقط، تمكنا من جعله يعمل على Deno و Bun»، فالكود نفسه يعمل في البيئتين."
+    },
+    {
+      "id": "express-for-bun",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا كان الجواب حين سأل الناس \"هل يوجد Express لـ Bun؟\"",
+      "options": [
+        "لا، ولا يوجد بديل بعد على Bun",
+        "نعم، بعد تمرير طلباته عبر محوّل Node.js",
+        "لا، لكن يوجد Hono",
+        "نعم، Express يعمل على Bun دون تغيير"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "كان الجواب «لا، لكن يوجد Hono»، لأن ما بُني على معايير الويب وحدها يعمل على البيئات التي تدعمها."
+    },
+    {
+      "id": "regexp-router-origin",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "من أين جاء RegExpRouter في حكاية الصفحة؟",
+      "options": [
+        "من مكتبة WinterCG التي اعتمدها Hono معيارًا للموجّهات",
+        "من صديق قدّمه، بعد موجّه أول بأشجار Trie",
+        "من فريق Cloudflare ضمن حزم workerd الأساسية",
+        "من Express، بعد نقله إلى TypeScript وإعادة تسميته"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ثم جاء صديق بموجّه (router) سريع للغاية اسمه \"RegExpRouter\"»، بينما كان الموجّه الأول ثمرة تعلم بناء موجّه بأشجار Trie."
+    }
+  ]
+}

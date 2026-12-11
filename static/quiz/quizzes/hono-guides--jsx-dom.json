@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/jsx-dom",
+  "title": "مكوّنات العميل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bundle-size",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي حجم يقارن النص برنامج العدّاد في hono/jsx/dom؟",
+      "options": [
+        "28KB بضغط Brotli مقابل 47.8KB لـ React",
+        "2.8KB بضغط Brotli مقابل 4.78KB لـ React",
+        "47.8KB بضغط Brotli مقابل 2.8KB لـ React",
+        "2.8KB بضغط Brotli مقابل 47.8KB لـ React"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«برنامج العدّاد في hono/jsx/dom بحجم 2.8KB فقط مع ضغط Brotli، لكن 47.8KB لـ React»، ولهذا يوصف بأنه سريع وصغير جدًا."
+    },
+    {
+      "id": "render-mount",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُدرج مكوّنًا في عنصر HTML في مكوّنات العميل؟",
+      "options": [
+        "بـ c.render(<App />) من داخل المعالج",
+        "بـ render(<App />, root) حيث root عنصر من DOM",
+        "بـ createRoot(root).render(<App />) كما في React",
+        "بـ app.fetch مع كائن Request من المتصفح"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إدراج مكوّنات JSX داخل عنصر»، بعد document.getElementById('root')."
+    },
+    {
+      "id": "use-view-transition",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي تعيده useViewTransition؟",
+      "options": [
+        "isUpdating ودالة startViewTransition",
+        "اسم الانتقال الفريد وحده",
+        "دالة keyframes واسم الفئة الناتج",
+        "وعدًا ينتهي عند اكتمال الحركة الانتقالية فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُرجع هذه الخطافة [boolean, (callback: () => void) => void]، وهي isUpdating الخيار و startViewTransition() الدالة»، ويُعاد تقييم المكوّن داخل النداء وعند إنجاز الوعد."
+    },
+    {
+      "id": "jsx-import-source",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تحصل على حزم أصغر لمكوّنات العميل؟",
+      "options": [
+        "باستيراد hono/jsx بدل hono/jsx/dom",
+        "بتعطيل esbuild في vite.config.ts",
+        "بضبط jsxImportSource",
+        "بضبط jsx على precompile في tsconfig"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«استخدامه ينتج حزمًا (bundles) أصغر من استخدام hono/jsx. حدِّد hono/jsx/dom في tsconfig.json»، أو في خيارات esbuild داخل vite.config.ts."
+    }
+  ]
+}

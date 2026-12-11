@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/index",
+  "title": "الترحيل إلى v5",
+  "version": 1,
+  "questions": [
+    {
+      "id": "esm-node",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما أقل إصدار Node.js يشترطه Hono v5 بعد أن صار ESM فقط؟",
+      "options": [
+        "16.0 أو أحدث، مع بنية CommonJS باقية للتوافق",
+        "22.12 أو أحدث، وفيه يعمل require('hono') أيضًا",
+        "18.14 أو أحدث، وفيه يعمل require('hono') أيضًا",
+        "20.0 أو أحدث، ولا يعمل require('hono') فيه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«hono يُنشَر كـ ESM فقط. تمت إزالة بنية CommonJS»، و«على Node.js، يُشترط الإصدار 22.12 أو أحدث»، و«require('hono') لا يزال يعمل هناك» لأن Node.js 22.12 يستطيع require وحدات ES."
+    },
+    {
+      "id": "adapters-moved",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي تغيّر في محوّلات بيئة التشغيل في v5؟",
+      "options": [
+        "صارت حزمًا منفصلة تُثبَّت وتُستورد بدل hono/<runtime>",
+        "انتقلت كلها إلى نواة hono بدل الاستيراد من مسارات فرعية",
+        "أُزيلت جميعها وأصبحت الأصول الثابتة مدمجة في النواة",
+        "بقيت كما هي، لكن أسماء الحزم تغيّرت إلى نطاق @hono/core"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "، فيُستورد serveStatic من @hono/bun بدل hono/bun مثلًا، وhono/cloudflare-pages أُزيل دون بديل."
+    },
+    {
+      "id": "onerror-signature",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تغيّرت واجهة app.onError في v5؟",
+      "options": [
+        "صارت تُستدعى قبل المعالج لا بعده عند حدوث خطأ",
+        "أُزيلت ونُقلت مسؤولية الأخطاء إلى app.notFound",
+        "صارت تأخذ (c) وتقرأ الخطأ من c.error بدل (err, c)",
+        "صارت تأخذ (err, c, next) لتتمكن من التفويض إلى وسيط آخر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«onError() يقبل الآن البرمجيات الوسيطة (middleware) باستخدام (c, next) التوقيع بدلاً من (err, c). اقرأ الخطأ من c.error»، فيصبح app.onError((c) => { console.error(c.error) ... })."
+    },
+    {
+      "id": "json-unknown",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يُرجع await c.req.json() في v5؟",
+      "options": [
+        "Promise<any> كما في v4 دون أي تغيير في الأنواع",
+        "Promise<Record<string, string>> دائمًا بعد التحقق الداخلي",
+        "Promise<never>، لأن التحقق صار إلزاميًا قبل القراءة",
+        "Promise<unknown> فتمرّر النوع صراحةً"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«c.req.json() يُرجع Promise<unknown> بدلاً من Promise<any>»، فتُمرَّر النوع صراحةً مثل c.req.json<{ name: string }>() أو يُستخدم c.req.valid() مع مُدقِّق."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/rpc",
+  "title": "`RPC`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "notfound-inference",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا لا يُستحسن c.notFound() عند استخدام عميل RPC؟",
+      "options": [
+        "لأن العميل يحوّل 404 إلى استجابة نصية دائمًا",
+        "لأن c.notFound() لا يعمل إلا في التطبيق الجذر",
+        "لأن النوع لا يُستنتج فيصير unknown",
+        "لأن c.notFound() يرمي خطأً في عميل hc قبل قراءة الرد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عند استخدام c.notFound()، فيُستخدم c.json({ error: 'not found' }, 404) أو توسيع NotFoundResponse بـ module augmentation."
+    },
+    {
+      "id": "param-strings",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "بأي نوع تُمرَّر معاملات المسار والاستعلام إلى عميل hc؟",
+      "options": [
+        "بالنوع الأصلي كما في مخطط المدقق",
+        "كأرقام للمعاملات ونصوص للاستعلام",
+        "كما يعيدها InferRequestType دون تحويل",
+        "كسلسلة نصية دائمًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فـ page: '1' يُحوَّل إلى رقم بواسطة المدقق على الخادم."
+    },
+    {
+      "id": "url-vs-path",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين $url() و$path()؟",
+      "options": [
+        "الاثنتان تعيدان نصًا، والفرق في ترميز المعاملات",
+        "الأولى كائن URL والثانية سلسلة مسار",
+        "الأولى تعيد مسارًا نسبيًا، والثانية عنوانًا مطلقًا كاملًا",
+        "الاثنتان تعيدان كائن URL، والفرق في اسم الحقل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "في $url()، وإلا رمى Failed to construct 'URL'، أما $path() فيعيد سلسلة مسار لا تتضمن أصل عنوان URL."
+    },
+    {
+      "id": "then-chain",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يفقد المعالج الذي يعيد سلسلة .then() نوع استجابته؟",
+      "options": [
+        "لأن TypeScript لا يستنتج عبر then",
+        "لأن hc لا يدعم إلا المعالجات المتزامنة",
+        "لأن .then() يحوّل الاستجابة إلى Promise غير منمّطة",
+        "لأن المدقق لا يعمل مع المعالجات المتسلسلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "والحل async/await أو تعليق then()."
+    }
+  ]
+}

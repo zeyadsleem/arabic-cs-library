@@ -1,0 +1,71 @@
+{
+  "id": "hono/api/presets",
+  "title": "الإعدادات المسبقة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "quick-for-per-request",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي إعداد مسبق تختار لبيئة تُهيَّأ فيها نسخة التطبيق مع كل طلب؟",
+      "options": [
+        "hono",
+        "hono/tiny",
+        "لا فرق بينها في هذه الحالة، فجميعها تُسجّل المسارات بالطريقة نفسها",
+        "hono/quick"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«هذا الإعداد المسبق مصمم للبيئات التي تتم فيها تهيئة التطبيق لكل طلب»، لأن تسجيل المسار فيه أسرع من hono."
+    },
+    {
+      "id": "tiny-router",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي إعداد مسبق يُبنى على PatternRouter؟",
+      "options": [
+        "hono/tiny",
+        "hono",
+        "hono/quick",
+        "الثلاثة جميعًا، كلٌّ منها في موضعه داخل SmartRouter"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "hono/tiny يستخدم PatternRouter، و«هذه هي أصغر حزمة موجه (router) وهي مناسبة للبيئات ذات الموارد المحدودة»."
+    },
+    {
+      "id": "hono-routers",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الموجّهان اللذان يضمّهما hono الافتراضي داخل SmartRouter؟",
+      "options": [
+        "LinearRouter وRegExpRouter",
+        "RegExpRouter وTrieRouter",
+        "LinearRouter وTrieRouter",
+        "PatternRouter وRegExpRouter"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "في hono يُبنى SmartRouter على RegExpRouter ثم TrieRouter: «routers: [new RegExpRouter(), new TrieRouter()]»، أما hono/quick فيبدأ بـ LinearRouter."
+    },
+    {
+      "id": "same-class",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفرق بين ما تستورده من hono وhono/quick وhono/tiny؟",
+      "options": [
+        "hono/tiny يفتقد توجيه المعاملات، وhono/quick يفتقد الوسيطة",
+        "hono/quick لا يوفّر app.request() الذي تستخدمه في الاختبار",
+        "لا فرق في الكلاس، والفرق الوحيد هو الموجّه المستخدم داخله",
+        "لكل منها كلاس Hono مستقل بواجهة برمجية مختلفة قليلًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الـ Hono الكلاس المستورد من جميع القوالب الجاهزة (presets) هو نفسه، والفرق الوحيد هو الموجّه»، ولهذا تستخدمها بالتبادل."
+    }
+  ]
+}
