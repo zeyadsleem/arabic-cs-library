@@ -160,30 +160,6 @@
       "firstSection": "Counting with Functions"
     },
     {
-      "en": "Definition 1.1.2. Argument",
-      "ar": "حجة",
-      "firstPage": "ch_logic--seclogic-statements",
-      "firstSection": "Investigate!"
-    },
-    {
-      "en": "Definition 1.2.1. Implication",
-      "ar": "استلزام",
-      "firstPage": "ch_logic--seclogic-statements",
-      "firstSection": "Truth Conditions for Connectives"
-    },
-    {
-      "en": "Definition 2.1.1. Graph",
-      "ar": "رسم بياني",
-      "firstPage": "ch_intro--secintro-intro",
-      "firstSection": "Investigate!"
-    },
-    {
-      "en": "Definition 2.1.6. Subgraphs",
-      "ar": "رسوم بيانية جزئية",
-      "firstPage": "ch_graphtheory--secgt-intro",
-      "firstSection": "Subgraphs"
-    },
-    {
       "en": "Degree sequence",
       "ar": "تتابع الدرجات",
       "firstPage": "ch_graphtheory--secgt-intro",
@@ -460,6 +436,12 @@
       "firstSection": "Planar Graphs"
     },
     {
+      "en": "Polynomial Fitting",
+      "ar": "ملاءمة متعدّدة الحدود",
+      "firstPage": "ch_sequences--secseq-polynomial",
+      "firstSection": "Polynomial Fitting"
+    },
+    {
       "en": "Polynomial Sequences",
       "ar": "متتاليات متعدّدة الحدود",
       "firstPage": "ch_sequences--index",
@@ -474,8 +456,8 @@
     {
       "en": "Proofs",
       "ar": "براهين",
-      "firstPage": "ch_logic--index",
-      "firstSection": "Logic and Proofs"
+      "firstPage": "preface--index",
+      "firstSection": "Improvements to the 4th Edition"
     },
     {
       "en": "Proofs about Discrete Structures",
@@ -686,12 +668,6 @@
       "ar": "مبدأا الجمع والضرب",
       "firstPage": "ch_counting--seccounting-combine-outcomes",
       "firstSection": "The Sum and Product Principles"
-    },
-    {
-      "en": "Theorem 4.3.5. Polynomial Fitting",
-      "ar": "ملاءمة متعدّدة الحدود",
-      "firstPage": "ch_sequences--secseq-polynomial",
-      "firstSection": "Polynomial Fitting"
     },
     {
       "en": "Trees",
