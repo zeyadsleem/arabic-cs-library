@@ -1,0 +1,71 @@
+{
+  "id": "devops-roadmap/foundations/module-05",
+  "title": "Module 5: Transform - Finishing the Structure (التحوّل - إتمام البنية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "working-project",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ينبغي أن يكون لديك قبل بدء الصقل؟",
+      "options": [
+        "مشروع عامل ولو لم يكن مثالياً",
+        "مشروع مكتمل بكل المتطلّبات",
+        "خطة تفصيلية لستة أشهر قادمة",
+        "فريق كامل من المطوّرين والعمليات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في هذه المرحلة، ينبغي أن يكون لديك مشروع عامل. قد لا يكون مثاليًّا لكنه جيّد بما يكفي كبداية»"
+    },
+    {
+      "id": "business-balance",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما أوّل ما توازنه عند صقل الأهداف؟",
+      "options": [
+        "أداء الشيفرة: هل تستجيب الطلبات بسرعة كافية؟",
+        "عدد الاختبارات: هل تغطّي كل فروع الشيفرة؟",
+        "أهداف العمل: هل ما زال المشروع ذا صلة؟",
+        "حجم الحزمة: هل يمكن تقليله قبل الإصدار؟"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«أوّلًا وقبل كل شيء، تحتاج إلى الموازنة مع أهداف العمل. هل ما زال المشروع ذا صلة؟»"
+    },
+    {
+      "id": "user-feedback",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تُجمع ملاحظات المستخدمين النهائيين؟",
+      "options": [
+        "عبر تذاكر الدعم الفني في الشركة",
+        "عبر مستودع الشيفرة وتعليقات المراجعة",
+        "عبر لوحة المقاييس في أدوات الرصد",
+        "عبر مالكي المنتج أو مديريه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في الغالب، مستخدمو مهندسي DevOps هم فرق أخرى في المؤسسة، لكن قد يكون مفيدًا أيضًا الحصول على ملاحظات المستخدمين النهائيين عبر مالكي المنتج/مديريه»"
+    },
+    {
+      "id": "iac-topics",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي أدوات البنية التحتية تُذكر في هذه الوحدة؟",
+      "options": [
+        "Ansible وPuppet وChef",
+        "Terraform وHelm وKustomize",
+        "Docker وPodman وcontainerd",
+        "Prometheus وGrafana وLoki"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«استخدام البنية التحتية كشيفرة (Infrastructure as Code)، وتعلّم أساسيات Terraform وإدارة إعدادات Kubernetes مثل Helm وKustomize»"
+    }
+  ]
+}

@@ -2302,6 +2302,24 @@
     "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
     "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
     "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
-    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json",
+    "/book/devops-roadmap/foundations/introduction/": "quizzes/devops-roadmap-foundations--introduction.json",
+    "/book/devops-roadmap/foundations/module-01/": "quizzes/devops-roadmap-foundations--module-01.json",
+    "/book/devops-roadmap/foundations/module-02/": "quizzes/devops-roadmap-foundations--module-02.json",
+    "/book/devops-roadmap/foundations/module-03/": "quizzes/devops-roadmap-foundations--module-03.json",
+    "/book/devops-roadmap/foundations/module-04/": "quizzes/devops-roadmap-foundations--module-04.json",
+    "/book/devops-roadmap/foundations/module-05/": "quizzes/devops-roadmap-foundations--module-05.json",
+    "/book/devops-roadmap/foundations/module-06/": "quizzes/devops-roadmap-foundations--module-06.json",
+    "/book/devops-roadmap/foundations/module-07/": "quizzes/devops-roadmap-foundations--module-07.json",
+    "/book/devops-roadmap/foundations/next-steps/": "quizzes/devops-roadmap-foundations--next-steps.json",
+    "/book/devops-roadmap/general/faq/": "quizzes/devops-roadmap-general--faq.json",
+    "/book/devops-roadmap/getting-started/index/": "quizzes/devops-roadmap-getting-started--index.json",
+    "/book/devops-roadmap/growth/cloud/": "quizzes/devops-roadmap-growth--cloud.json",
+    "/book/devops-roadmap/growth/devsecops/": "quizzes/devops-roadmap-growth--devsecops.json",
+    "/book/devops-roadmap/growth/platform/": "quizzes/devops-roadmap-growth--platform.json",
+    "/book/devops-roadmap/interview/best-practices/": "quizzes/devops-roadmap-interview--best-practices.json",
+    "/book/devops-roadmap/interview/common-questions/": "quizzes/devops-roadmap-interview--common-questions.json",
+    "/book/devops-roadmap/projects/container-best-practices/": "quizzes/devops-roadmap-projects--container-best-practices.json",
+    "/book/devops-roadmap/projects/hivebox/": "quizzes/devops-roadmap-projects--hivebox.json"
   }
 }
