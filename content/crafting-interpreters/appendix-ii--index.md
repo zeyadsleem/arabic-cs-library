@@ -23,7 +23,7 @@ source: https://craftinginterpreters.com/
 
 ^code expr-assign
 
-### Binary expression (الوسطية)
+### Binary expression (تعبير ثنائي)
 
 **binary operators (المعاملات الثنائية)** مُقدَّمة في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
