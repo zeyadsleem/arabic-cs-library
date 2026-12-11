@@ -14,4 +14,4 @@ source: https://introtcs.org/
 
 
 
-## Bibliographical notes (ملاحظات ببليوغرافية)
+## Bibliographical notes (ملاحظات مرجعية)

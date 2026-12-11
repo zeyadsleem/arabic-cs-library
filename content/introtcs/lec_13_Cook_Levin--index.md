@@ -572,7 +572,7 @@ $\varphi = (x_5 \vee x_2 \vee x_1) \wedge (x_1 \vee x_3 \vee x_0) \wedge (x_2 \v
 
 
 
-## Bibliographical notes (ملاحظات ببليوغرافية)
+## Bibliographical notes (ملاحظات مرجعية)
 
 استعراض أَرونسون ([@aaronson2016p]) ذو الـ 120 صفحة هو عرضٌ جميل ومفصّل لمسألة $\mathbf{P}$ مقابل $\mathbf{NP}$، ولأهميّتها وحالتها. وانظر كذلك الفصل 3 من كتاب فيغدرسون الرائع ([@wigderson2017mathematics]).
 
