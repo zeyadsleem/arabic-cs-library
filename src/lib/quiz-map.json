@@ -221,6 +221,14 @@
     "/book/crafting-interpreters/the-lox-language/index/": "quizzes/crafting-interpreters-the-lox-language--index.json",
     "/book/crafting-interpreters/types-of-values/index/": "quizzes/crafting-interpreters-types-of-values--index.json",
     "/book/crafting-interpreters/welcome/index/": "quizzes/crafting-interpreters-welcome--index.json",
+    "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
+    "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
+    "/book/cryptopals/set-3/index/": "quizzes/cryptopals-set-3--index.json",
+    "/book/cryptopals/set-4/index/": "quizzes/cryptopals-set-4--index.json",
+    "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
+    "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
+    "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
+    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json",
     "/book/go-tour/basics/index/": "quizzes/go-tour-basics--index.json",
     "/book/go-tour/basics/p10/": "quizzes/go-tour-basics--p10.json",
     "/book/go-tour/basics/p11/": "quizzes/go-tour-basics--p11.json",
@@ -1789,6 +1797,7 @@
     "/book/mooc/part-9/4-scope-of-methods/": "quizzes/mooc-part-9--4-scope-of-methods.json",
     "/book/mooc/part-9/5-class-attributes/": "quizzes/mooc-part-9--5-class-attributes.json",
     "/book/mooc/part-9/6-more-examples-with-classes/": "quizzes/mooc-part-9--6-more-examples-with-classes.json",
+    "/book/ocaml-manual/ch01/index/": "quizzes/ocaml-manual-ch01--index.json",
     "/book/ostep/cpu-api/index/": "quizzes/ostep-cpu-api--index.json",
     "/book/ostep/cpu-dialogue/index/": "quizzes/ostep-cpu-dialogue--index.json",
     "/book/ostep/cpu-intro/index/": "quizzes/ostep-cpu-intro--index.json",
@@ -2025,14 +2034,6 @@
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys--index.json",
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.json",
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": "quizzes/use-the-index-luke-sql-where-clause-the-equals-operator--index.json",
-    "/book/use-the-index-luke/sql-where-clause/index/": "quizzes/use-the-index-luke-sql-where-clause--index.json",
-    "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
-    "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
-    "/book/cryptopals/set-3/index/": "quizzes/cryptopals-set-3--index.json",
-    "/book/cryptopals/set-4/index/": "quizzes/cryptopals-set-4--index.json",
-    "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
-    "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
-    "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
-    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json"
+    "/book/use-the-index-luke/sql-where-clause/index/": "quizzes/use-the-index-luke-sql-where-clause--index.json"
   }
 }
