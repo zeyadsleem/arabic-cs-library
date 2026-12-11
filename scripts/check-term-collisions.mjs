@@ -450,7 +450,25 @@ function analyse(courses) {
       diacritics_only: diacriticsOnly,
       samePage,
     };
-    if (samePage.length) collisions.push(record);
+    // Three classes, and only the first is a defect a reader meets.
+    //   page   - two terms glossed on the same page: the reader sees one word
+    //            for two things in front of them.
+    //   course - two terms in the same book on different pages: a real
+    //            inconsistency inside one translation, worth fixing.
+    //   cross  - the terms live in different books. That is spelling, not a
+    //            collision; standardizing it across the library is a separate
+    //            job nobody has scoped.
+    const coursesOf = (key) => new Set(terms.get(key).sites.map((site) => site.course));
+    let sameBook = false;
+    for (let i = 0; i < kept.length && !sameBook; i += 1) {
+      for (let j = i + 1; j < kept.length; j += 1) {
+        const a = coursesOf(kept[i]);
+        const b = coursesOf(kept[j]);
+        if ([...a].some((course) => b.has(course))) sameBook = true;
+      }
+    }
+    record.class = samePage.length ? 'page' : sameBook ? 'course' : 'cross';
+    if (record.class === 'page') collisions.push(record);
     else notes.push(record);
   }
 
@@ -503,6 +521,8 @@ function main() {
           courses,
           gloss_sites: siteCount,
           colliding_names: collisions.length,
+          same_book_names: notes.filter((record) => record.class === 'course').length,
+          cross_course_names: notes.filter((record) => record.class === 'cross').length,
           names_with_two_terms: collisions.length + notes.length,
           collisions: collisions.slice(0, limit),
           notes: notes.slice(0, limit),
@@ -523,10 +543,17 @@ function main() {
   for (const record of collisions.slice(0, limit)) printRecord(record, { verbose: true });
   if (collisions.length > limit) console.log(`  … ${collisions.length - limit} more`);
   console.log('');
-  console.log(`NAMES WITH TWO TERMS THAT NEVER MEET ON A PAGE (${notes.length})`);
-  if (!notes.length) console.log('  none');
-  for (const record of notes.slice(0, limit)) printRecord(record, { verbose: false });
-  if (notes.length > limit) console.log(`  … ${notes.length - limit} more`);
+  const sameBook = notes.filter((record) => record.class === 'course');
+  const crossCourse = notes.filter((record) => record.class === 'cross');
+  console.log(`TWO TERMS IN THE SAME BOOK, ON DIFFERENT PAGES (${sameBook.length})`);
+  if (!sameBook.length) console.log('  none');
+  for (const record of sameBook.slice(0, limit)) printRecord(record, { verbose: true });
+  if (sameBook.length > limit) console.log(`  … ${sameBook.length - limit} more`);
+  console.log('');
+  console.log(`TWO TERMS IN DIFFERENT BOOKS: spelling, not a collision (${crossCourse.length})`);
+  if (!crossCourse.length) console.log('  none');
+  for (const record of crossCourse.slice(0, limit)) printRecord(record, { verbose: false });
+  if (crossCourse.length > limit) console.log(`  … ${crossCourse.length - limit} more`);
   process.exit(collisions.length ? 1 : 0);
 }
 
