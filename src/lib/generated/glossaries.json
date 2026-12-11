@@ -35103,7 +35103,7 @@
       },
       {
         "en": "directed acyclic graph",
-        "ar": "مخطط موجه لادوري",
+        "ar": "رسم بياني موجه لادوري",
         "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
         "firstSection": "10.5"
       },
@@ -35301,7 +35301,7 @@
       },
       {
         "en": "Invariant Principle",
-        "ar": "مبدأ اللاتغير",
+        "ar": "مبدأ الثبات",
         "firstPage": "ch05-induction--index",
         "firstSection": "5"
       },
@@ -35337,7 +35337,7 @@
       },
       {
         "en": "line graph",
-        "ar": "رسم خطي",
+        "ar": "رسم بياني خطي",
         "firstPage": "ch12-simple-graphs--sec-some-common-graphs",
         "firstSection": "12.3"
       },
@@ -35391,7 +35391,7 @@
       },
       {
         "en": "minor",
-        "ar": "رسم ثانوي",
+        "ar": "رسم بياني ثانوي",
         "firstPage": "ch13-planar-graphs--sec-another-characterization",
         "firstSection": "13.8"
       },
@@ -35403,7 +35403,7 @@
       },
       {
         "en": "multigraphs",
-        "ar": "مخططات متعددة",
+        "ar": "رسوم بيانية متعددة",
         "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
         "firstSection": "12.1"
       },
@@ -35613,7 +35613,7 @@
       },
       {
         "en": "spanning subgraph",
-        "ar": "رسم جزئي ممتد",
+        "ar": "رسم بياني جزئي ممتد",
         "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
         "firstSection": "12.11"
       },
@@ -35637,7 +35637,7 @@
       },
       {
         "en": "subgraph",
-        "ar": "رسم جزئي",
+        "ar": "رسم بياني جزئي",
         "firstPage": "ch12-simple-graphs--sec-walks-in-simple-graphs",
         "firstSection": "12.7"
       },
