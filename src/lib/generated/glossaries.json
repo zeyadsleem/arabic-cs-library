@@ -21531,6 +21531,12 @@
         "firstSection": "3.2"
       },
       {
+        "en": "access type",
+        "ar": "نوع الوصول",
+        "firstPage": "sql-explain-plan-mysql-getting-an-execution-plan",
+        "firstSection": "1"
+      },
+      {
         "en": "adaptive cursor sharing",
         "ar": "مشاركة المؤشرات التكيّفية",
         "firstPage": "sql-where-clause-obfuscation-smart-logic",
@@ -21577,6 +21583,12 @@
         "ar": "فهرس نقطي",
         "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
         "firstSection": "2.4.3"
+      },
+      {
+        "en": "bitmap scan",
+        "ar": "مسح البتات",
+        "firstPage": "sql-explain-plan-postgresql-operations",
+        "firstSection": "Index and Table Access (الوصول إلى الفهرس والجدول)"
       },
       {
         "en": "CAP theorem",
@@ -21861,6 +21873,18 @@
         "firstSection": "2.3"
       },
       {
+        "en": "explain plan",
+        "ar": "خطة الشرح",
+        "firstPage": "sql-glossary-execution-plan-explain-plan",
+        "firstSection": "1"
+      },
+      {
+        "en": "explain tables",
+        "ar": "جداول الشرح",
+        "firstPage": "sql-explain-plan-db2-getting-an-execution-plan",
+        "firstSection": "Create required tables (once) (إنشاء الجداول المطلوبة (مرة و"
+      },
+      {
         "en": "explicit range condition",
         "ar": "شرط نطاق صريح",
         "firstPage": "sql-where-clause-obfuscation-dates",
@@ -21963,6 +21987,12 @@
         "ar": "مفتاح التجميع",
         "firstPage": "sql-sorting-grouping-indexed-group-by",
         "firstSection": "6.3"
+      },
+      {
+        "en": "Hard Parsing",
+        "ar": "تحليل صلب",
+        "firstPage": "sql-glossary-parsing-query-planning-compiling",
+        "firstSection": "1"
       },
       {
         "en": "hash algorithm",
@@ -22083,6 +22113,12 @@
         "ar": "مسح الفهرس فقط",
         "firstPage": "sql-clustering-index-only-scan-covering-index",
         "firstSection": "5.2"
+      },
+      {
+        "en": "Index-Organized Table",
+        "ar": "جدول منظَّم بالفهرس",
+        "firstPage": "sql-glossary-index-organized-table",
+        "firstSection": "1"
       },
       {
         "en": "index-organized tables",
@@ -22333,6 +22369,12 @@
         "firstSection": "4"
       },
       {
+        "en": "plan cache",
+        "ar": "ذاكرة مؤقتة لخطط التنفيذ",
+        "firstPage": "sql-explain-plan-sqlbase",
+        "firstSection": "Contents (المحتويات)"
+      },
+      {
         "en": "predicate",
         "ar": "مسند",
         "firstPage": "sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index",
@@ -22382,6 +22424,12 @@
         "firstSection": "2.1.3"
       },
       {
+        "en": "query plan",
+        "ar": "خطة الاستعلام",
+        "firstPage": "sql-explain-plan-sqlite-getting-an-execution-plan",
+        "firstSection": "EXPLAIN QUERY PLAN"
+      },
+      {
         "en": "query planner",
         "ar": "مخطِّط الاستعلام",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
@@ -22392,6 +22440,12 @@
         "ar": "شروط النطاق",
         "firstPage": "sql-where-clause-searching-for-ranges",
         "firstSection": "2.4"
+      },
+      {
+        "en": "redo logs",
+        "ar": "سجلات الإعادة",
+        "firstPage": "sql-example-schema-db2-performance-testing-scalability",
+        "firstSection": "1"
       },
       {
         "en": "redundancy",
@@ -22454,6 +22508,12 @@
         "firstSection": "2.7.3"
       },
       {
+        "en": "Rule Based Optimizer",
+        "ar": "محسِّن قائم على القواعد، RBO",
+        "firstPage": "sql-glossary-query-optimizer-query-planner",
+        "firstSection": "1"
+      },
+      {
         "en": "rule-based optimizers",
         "ar": "مُحسِّنات قائمة على القواعد، RBO",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
@@ -22464,6 +22524,12 @@
         "ar": "زمن التشغيل",
         "firstPage": "sql-where-clause-obfuscation-smart-logic",
         "firstSection": "2.7.4"
+      },
+      {
+        "en": "sargable predicates",
+        "ar": "مُسندات قابلة للبحث",
+        "firstPage": "sql-explain-plan-db2-filter-predicates",
+        "firstSection": "1"
       },
       {
         "en": "scalability",
@@ -22610,6 +22676,12 @@
         "en": "table",
         "ar": "جدول",
         "firstPage": "sql-anatomy-slow-indexes--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "table level filter predicate",
+        "ar": "مُسند ترشيح على مستوى الجدول",
+        "firstPage": "sql-explain-plan-mysql-access-filter-predicates",
         "firstSection": "1"
       },
       {
