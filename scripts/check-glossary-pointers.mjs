@@ -149,14 +149,14 @@ function pageInflection(pageText, headword) {
   }
   const exactHits = [];
   const looseHits = [];
-  const folded = [];
+  const foldPairs = [];
   let weakest = 1;
   for (const part of wanted) {
     const exact = skeletons.get(part);
     if (exact) {
       exactHits.push(exact);
       looseHits.push(exact);
-      folded.push(`${part}=${skeleton(exact)}`);
+      foldPairs.push(`${part}=${skeleton(exact)}`);
       continue;
     }
     let best = null;
@@ -182,7 +182,7 @@ function pageInflection(pageText, headword) {
     words: looseHits.join(' '),
     exact: exactHits.length === wanted.length,
     literal,
-    skeleton: folded.join(' '),
+    skeleton: foldPairs.join(' '),
     score: weakest,
   };
 }
