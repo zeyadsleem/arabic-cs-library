@@ -10233,7 +10233,7 @@
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "access",
@@ -10249,39 +10249,39 @@
       },
       {
         "en": "address",
-        "ar": "العنوان",
+        "ar": "عنوان",
         "firstPage": "c5-arch--index",
-        "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
+        "firstSection": "5.2.6"
       },
       {
         "en": "address operator",
         "ar": "معامل العنوان",
         "firstPage": "c2-depth--index",
-        "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
+        "firstSection": "Rules for Using Pointer Variables"
       },
       {
         "en": "address space",
         "ar": "فضاء العناوين",
         "firstPage": "c2-depth--index",
-        "firstSection": "2. غوص أعمق في البرمجة بلغة C"
+        "firstSection": ""
       },
       {
         "en": "ALU",
         "ar": "وحدة الحساب والمنطق",
         "firstPage": "c5-arch--index",
-        "firstSection": "The Processing Unit (5.2.2. وحدة المعالجة)"
+        "firstSection": "5.2.2"
       },
       {
         "en": "arithmetic right shift",
-        "ar": "الإزاحة اليمنى الحسابية",
+        "ar": "إزاحة اليمنى الحسابية",
         "firstPage": "c4-binary--index",
-        "firstSection": "Bit Shifting (4.6.5. إزاحة البتّات)"
+        "firstSection": "Shifting Right"
       },
       {
         "en": "array",
-        "ar": "المصفوفة",
+        "ar": "مصفوفة",
         "firstPage": "c1-intro--index",
-        "firstSection": "The Stack (1.4.1. المكدّس)"
+        "firstSection": "1.4.1"
       },
       {
         "en": "ASICs",
@@ -10297,9 +10297,9 @@
       },
       {
         "en": "assembly language",
-        "ar": "التجميع",
+        "ar": "تجميع",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "6. تحت السطح: الغوص في لغة التجميع"
+        "firstSection": ""
       },
       {
         "en": "assignments",
@@ -10323,7 +10323,7 @@
         "en": "base address",
         "ar": "عنوان الأساس",
         "firstPage": "c1-intro--index",
-        "firstSection": "Arrays and Functions (1.5.3. المصفوفات والدوال)"
+        "firstSection": "1.5.3"
       },
       {
         "en": "base pointer",
@@ -10335,7 +10335,7 @@
         "en": "binary",
         "ar": "ثنائية",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "binary machine code",
@@ -10347,13 +10347,13 @@
         "en": "bit",
         "ar": "بتّة",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "bitwise operators",
-        "ar": "المعاملات البتّية",
+        "ar": "معاملات بتّية",
         "firstPage": "c4-binary--index",
-        "firstSection": "Overflow Consequences (4.5.4. عواقب التجاوز)"
+        "firstSection": "4.5.4"
       },
       {
         "en": "block",
@@ -10383,7 +10383,7 @@
         "en": "boot sequence",
         "ar": "تسلسلات الإقلاع",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "4"
       },
       {
         "en": "booting",
@@ -10401,19 +10401,19 @@
         "en": "bound",
         "ar": "ربط",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "disassemble functions in a.out with objdump:"
       },
       {
         "en": "branch predictor",
         "ar": "متنبّئ التفرّع",
         "firstPage": "c5-arch--index",
-        "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
+        "firstSection": "5.8.2"
       },
       {
         "en": "breakpoints",
         "ar": "نقاط توقّف",
         "firstPage": "c3-debug--index",
-        "firstSection": "3. أدوات تنقيح C"
+        "firstSection": ""
       },
       {
         "en": "buffer overflows",
@@ -10423,21 +10423,21 @@
       },
       {
         "en": "bus",
-        "ar": "الناقل",
+        "ar": "ناقل",
         "firstPage": "c5-arch--index",
-        "firstSection": "References (5.1.4. المراجع)"
+        "firstSection": "5.1.4"
       },
       {
         "en": "by value",
         "ar": "بالقيمة",
         "firstPage": "c1-intro--index",
-        "firstSection": "Loops in C (1.3.2. الحلقات في C)"
+        "firstSection": "call the main function:"
       },
       {
         "en": "byte",
-        "ar": "البايت",
+        "ar": "بايت",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "byte offset",
@@ -10455,37 +10455,37 @@
         "en": "call stack",
         "ar": "مكدّس الاستدعاء",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
+        "firstSection": "What you will learn in the coming chapters"
       },
       {
         "en": "carry",
         "ar": "يُحمَل",
         "firstPage": "c4-binary--index",
-        "firstSection": "Decimal Numbers (4.1.1. الأعداد العشرية)"
+        "firstSection": "4.1.1"
       },
       {
         "en": "carry in",
-        "ar": "حملاً داخلاً",
+        "ar": "حملا داخلا",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Sign Extension"
       },
       {
         "en": "carry out",
-        "ar": "الحمل الخارج",
+        "ar": "حمل الخارج",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Sign Extension"
       },
       {
         "en": "central processing unit",
         "ar": "وحدة المعالجة المركزية، CPU",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "character",
-        "ar": "المحرف",
+        "ar": "محرف",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "child",
@@ -10497,7 +10497,7 @@
         "en": "CISC",
         "ar": "حاسوب مجموعة التعليمات المعقّدة",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "client/server model",
@@ -10509,7 +10509,7 @@
         "en": "clock edge",
         "ar": "حافة الساعة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
+        "firstSection": "The Clock Circuit"
       },
       {
         "en": "cloud",
@@ -10519,9 +10519,9 @@
       },
       {
         "en": "code",
-        "ar": "الشيفرة",
+        "ar": "شيفرة",
         "firstPage": "c1-intro--index",
-        "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
+        "firstSection": ""
       },
       {
         "en": "code optimization",
@@ -10560,6 +10560,12 @@
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
       {
+        "en": "compiler",
+        "ar": "مصرّف",
+        "firstPage": "c1-intro--index",
+        "firstSection": "1.1.1"
+      },
+      {
         "en": "compilers",
         "ar": "المصرّفات",
         "firstPage": "c10-asm-takeaways--index",
@@ -10569,13 +10575,13 @@
         "en": "complement",
         "ar": "متمّمها",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Negation"
       },
       {
         "en": "computer architecture",
         "ar": "معمارية الحاسوب",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "computer hardware",
@@ -10599,19 +10605,19 @@
         "en": "condition code flags",
         "ar": "رايات رمز الحالة",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Conditional Comparison Instructions (تعليمات المقارنة الشرطية)"
+        "firstSection": "Conditional Comparison Instructions"
       },
       {
         "en": "condition codes",
         "ar": "رموز الحالة",
         "firstPage": "c5-arch--index",
-        "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
+        "firstSection": "5.5.1"
       },
       {
         "en": "constant",
-        "ar": "الثابت",
+        "ar": "ثابت",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "C Constants"
       },
       {
         "en": "constant folding",
@@ -10641,13 +10647,13 @@
         "en": "control hazard",
         "ar": "مخاطر التحكم",
         "firstPage": "c5-arch--index",
-        "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
+        "firstSection": "5.8.2"
       },
       {
         "en": "control path",
         "ar": "مسار التحكم",
         "firstPage": "c5-arch--index",
-        "firstSection": "The CPU (5.5.3. المعالج)"
+        "firstSection": "5.5.3"
       },
       {
         "en": "core",
@@ -10657,9 +10663,9 @@
       },
       {
         "en": "CPI",
-        "ar": "الدورات لكل تعليمة",
+        "ar": "دورات لكل تعليمة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
+        "firstSection": "The Clock Circuit"
       },
       {
         "en": "CPU",
@@ -10668,10 +10674,16 @@
         "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
       },
       {
+        "en": "CPU",
+        "ar": "وحدة المعالجة المركزية",
+        "firstPage": "c5-arch--index",
+        "firstSection": "CPU Register"
+      },
+      {
         "en": "CPU registers",
         "ar": "سجلات وحدة المعالجة المركزية",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
+        "firstSection": "What you will learn in the coming chapters"
       },
       {
         "en": "CPU time",
@@ -10693,21 +10705,21 @@
       },
       {
         "en": "data",
-        "ar": "البيانات",
+        "ar": "بيانات",
         "firstPage": "c1-intro--index",
-        "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
+        "firstSection": "1.1.2"
       },
       {
         "en": "data hazard",
         "ar": "مخاطر البيانات",
         "firstPage": "c5-arch--index",
-        "firstSection": "Pipelining Consideration: Data Hazards (5.8.1. اعتبار في تخطيط خطوط الأنابيب: مخاطر البيانات)"
+        "firstSection": "5.8.1"
       },
       {
         "en": "data path",
         "ar": "مسار البيانات",
         "firstPage": "c5-arch--index",
-        "firstSection": "The CPU (5.5.3. المعالج)"
+        "firstSection": "5.5.3"
       },
       {
         "en": "data race",
@@ -10735,9 +10747,9 @@
       },
       {
         "en": "debugger",
-        "ar": "المنقّح",
+        "ar": "منقّح",
         "firstPage": "c3-debug--index",
-        "firstSection": "3. أدوات تنقيح C"
+        "firstSection": ""
       },
       {
         "en": "debugging",
@@ -10749,25 +10761,25 @@
         "en": "decimal number system",
         "ar": "نظام الأعداد العشرية",
         "firstPage": "c4-binary--index",
-        "firstSection": "Decimal Numbers (4.1.1. الأعداد العشرية)"
+        "firstSection": "4.1.1"
       },
       {
         "en": "decoder",
-        "ar": "المفكّك",
+        "ar": "مفكّك",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "demultiplexer, DMUX",
         "ar": "مفكّك التضميم",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "dereference operator",
         "ar": "معامل إلغاء الإشارة",
         "firstPage": "c2-depth--index",
-        "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
+        "firstSection": "Rules for Using Pointer Variables"
       },
       {
         "en": "dirty bit",
@@ -10777,9 +10789,9 @@
       },
       {
         "en": "disjunction",
-        "ar": "فصلاً",
+        "ar": "فصلا",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "5.3.2"
       },
       {
         "en": "disk",
@@ -10803,7 +10815,7 @@
         "en": "DRAM",
         "ar": "memory ذات الـ access العشوائي الديناميكية",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "dual inline memory modules",
@@ -10813,15 +10825,15 @@
       },
       {
         "en": "dynamic linking",
-        "ar": "الربط الديناميكي",
+        "ar": "ربط ديناميكي",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "disassemble functions in a.out with objdump:"
       },
       {
         "en": "dynamic memory allocation",
-        "ar": "التخصيص الديناميكي للذاكرة",
+        "ar": "تخصيص ديناميكي للذاكرة",
         "firstPage": "c2-depth--index",
-        "firstSection": "2. غوص أعمق في البرمجة بلغة C"
+        "firstSection": ""
       },
       {
         "en": "edge",
@@ -10843,33 +10855,33 @@
       },
       {
         "en": "encoding",
-        "ar": "الترميز",
+        "ar": "ترميز",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "enumerated type",
-        "ar": "النوع المعدود",
+        "ar": "نوع المعدود",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "Enumerated Types"
       },
       {
         "en": "error",
-        "ar": "الخطأ",
+        "ar": "خطأ",
         "firstPage": "c3-debug--index",
-        "firstSection": "Example GDB Sessions (جلستا GDB مثاليتان)"
+        "firstSection": "Example Using GDB to Debug a Program"
       },
       {
         "en": "execution",
-        "ar": "التنفيذ",
+        "ar": "تنفيذ",
         "firstPage": "c3-debug--index",
-        "firstSection": "Example GDB Sessions (جلستا GDB مثاليتان)"
+        "firstSection": "3.1.2"
       },
       {
         "en": "execution stack",
         "ar": "مكدّس التنفيذ",
         "firstPage": "c1-intro--index",
-        "firstSection": "The Stack (1.4.1. المكدّس)"
+        "firstSection": "1.4.1"
       },
       {
         "en": "Exited",
@@ -10887,7 +10899,7 @@
         "en": "extents",
         "ar": "امتدادات",
         "firstPage": "c2-depth--index",
-        "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
+        "firstSection": "2.4.3"
       },
       {
         "en": "false sharing",
@@ -10905,25 +10917,25 @@
         "en": "fetch-decode-execute-store",
         "ar": "جلب-فك-تنفيذ-تخزين",
         "firstPage": "c5-arch--index",
-        "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
+        "firstSection": "5.2.6"
       },
       {
         "en": "file",
-        "ar": "الملف",
+        "ar": "ملف",
         "firstPage": "c2-depth--index",
-        "firstSection": "File Input/Output (2.8.2. إدخال/إخراج الملفات)"
+        "firstSection": "2.8.2"
       },
       {
         "en": "floating-point",
         "ar": "تمثيل الفاصلة العائمة",
         "firstPage": "c4-binary--index",
-        "firstSection": "Floating-Point Representation (4.8.2. تمثيل الفاصلة العائمة)"
+        "firstSection": "4.8.2"
       },
       {
         "en": "flushed",
         "ar": "تفريغها",
         "firstPage": "c5-arch--index",
-        "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
+        "firstSection": "5.8.2"
       },
       {
         "en": "Flynn's taxonomy",
@@ -10941,7 +10953,7 @@
         "en": "fragmented",
         "ar": "مفتّتة",
         "firstPage": "c2-depth--index",
-        "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
+        "firstSection": "2.4.3"
       },
       {
         "en": "frame",
@@ -10959,7 +10971,7 @@
         "en": "frame pointer",
         "ar": "مؤشّر الإطار",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Registers (7.1.1. السجلات)"
+        "firstSection": "7.1.1"
       },
       {
         "en": "frames",
@@ -10971,13 +10983,13 @@
         "en": "free list",
         "ar": "قائمة حرة",
         "firstPage": "c2-depth--index",
-        "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
+        "firstSection": "2.4.3"
       },
       {
         "en": "function",
-        "ar": "الدالة",
+        "ar": "دالة",
         "firstPage": "c1-intro--index",
-        "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
+        "firstSection": "call the main function:"
       },
       {
         "en": "function call",
@@ -10995,7 +11007,7 @@
         "en": "gated D latch",
         "ar": "مزلاج D المسوَّر",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Gated D Latch"
       },
       {
         "en": "General Purpose GPU, GPGPU",
@@ -11007,7 +11019,7 @@
         "en": "global variable",
         "ar": "متغيّر عام",
         "firstPage": "c2-depth--index",
-        "firstSection": "2. غوص أعمق في البرمجة بلغة C"
+        "firstSection": ""
       },
       {
         "en": "GNU C Compiler",
@@ -11031,7 +11043,7 @@
         "en": "hardware multithreading",
         "ar": "تعدد الخيوط في العتاد",
         "firstPage": "c5-arch--index",
-        "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
+        "firstSection": "5.9.2"
       },
       {
         "en": "heterogeneous computing",
@@ -11041,9 +11053,9 @@
       },
       {
         "en": "hexadecimal",
-        "ar": "النظام الست عشري",
+        "ar": "نظام الست عشري",
         "firstPage": "c4-binary--index",
-        "firstSection": "Hexadecimal (4.1.3. النظام الست عشري)"
+        "firstSection": "4.1.3"
       },
       {
         "en": "high-end data analysis, HDA",
@@ -11077,9 +11089,9 @@
       },
       {
         "en": "ILP",
-        "ar": "التوازي على مستوى التعليمة",
+        "ar": "توازي على مستوى التعليمة",
         "firstPage": "c5-arch--index",
-        "firstSection": "References (المراجع)"
+        "firstSection": "References"
       },
       {
         "en": "index",
@@ -11089,9 +11101,9 @@
       },
       {
         "en": "indexing",
-        "ar": "الفهرسة",
+        "ar": "فهرسة",
         "firstPage": "c1-intro--index",
-        "firstSection": "Introduction to Arrays (1.5.1. مقدمة إلى المصفوفات)"
+        "firstSection": "call the main function:"
       },
       {
         "en": "inlining",
@@ -11107,15 +11119,15 @@
       },
       {
         "en": "instruction",
-        "ar": "التعليمة",
+        "ar": "تعليمة",
         "firstPage": "c5-arch--index",
-        "firstSection": "The Control Unit (5.2.3. وحدة التحكم)"
+        "firstSection": "5.2.3"
       },
       {
         "en": "instruction pointer",
         "ar": "مؤشّر التعليمات",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Registers (7.1.1. السجلات)"
+        "firstSection": "7.1.1"
       },
       {
         "en": "instruction set architecture",
@@ -11130,16 +11142,22 @@
         "firstSection": "0. مقدّمة"
       },
       {
+        "en": "instructions",
+        "ar": "تعليمات",
+        "firstPage": "c6-asm-intro--index",
+        "firstSection": ""
+      },
+      {
         "en": "integer overflow",
         "ar": "تجاوز العدد الصحيح",
         "firstPage": "c4-binary--index",
-        "firstSection": "Storage Limitations (4.1.4. حدود التخزين)"
+        "firstSection": "4.1.4"
       },
       {
         "en": "interleaved multithreading",
         "ar": "تعدد الخيوط المتشابك",
         "firstPage": "c5-arch--index",
-        "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
+        "firstSection": "5.9.2"
       },
       {
         "en": "Internet of Things, IoT",
@@ -11161,15 +11179,21 @@
       },
       {
         "en": "IPC",
-        "ar": "التعليمات لكل دورة",
+        "ar": "تعليمات لكل دورة",
         "firstPage": "c5-arch--index",
-        "firstSection": "References (المراجع)"
+        "firstSection": "References"
+      },
+      {
+        "en": "IR",
+        "ar": "سجل التعليمات",
+        "firstPage": "c5-arch--index",
+        "firstSection": "5.2.3"
       },
       {
         "en": "ISA",
         "ar": "معمارية مجموعة التعليمات",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "5.3.2"
       },
       {
         "en": "join",
@@ -11215,9 +11239,9 @@
       },
       {
         "en": "library",
-        "ar": "المكتبة",
+        "ar": "مكتبة",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "typedef {#_typedef}"
       },
       {
         "en": "line",
@@ -11227,9 +11251,9 @@
       },
       {
         "en": "linked list",
-        "ar": "القائمة المترابطة",
+        "ar": "قائمة المترابطة",
         "firstPage": "c2-depth--index",
-        "firstSection": "Self-Referential Structs (2.7.5. البنى ذاتية الإشارة)"
+        "firstSection": "2.7.5"
       },
       {
         "en": "load balancing",
@@ -11241,7 +11265,7 @@
         "en": "load effective address",
         "ar": "تحميل العنوان الفعّال",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "The Load Effective Address Instruction (7.3.3. تعليمة تحميل العنوان الفعّال)"
+        "firstSection": "7.3.3"
       },
       {
         "en": "loadable kernel modules",
@@ -11263,21 +11287,21 @@
       },
       {
         "en": "logic gates",
-        "ar": "البوابات المنطقية",
+        "ar": "بوابات منطقية",
         "firstPage": "c5-arch--index",
-        "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
+        "firstSection": "5.2.6"
       },
       {
         "en": "logical right shift",
-        "ar": "الإزاحة اليمنى المنطقية",
+        "ar": "إزاحة اليمنى المنطقية",
         "firstPage": "c4-binary--index",
-        "firstSection": "Bit Shifting (4.6.5. إزاحة البتّات)"
+        "firstSection": "Shifting Right"
       },
       {
         "en": "loop",
-        "ar": "الحلقة",
+        "ar": "حلقة",
         "firstPage": "c1-intro--index",
-        "firstSection": "Loops in C (1.3.2. الحلقات في C)"
+        "firstSection": "call the main function:"
       },
       {
         "en": "loop fission",
@@ -11311,27 +11335,27 @@
       },
       {
         "en": "loops",
-        "ar": "الحلقات",
+        "ar": "حلقات",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
+        "firstSection": "What you will learn in the coming chapters"
       },
       {
         "en": "lvalue",
-        "ar": "القيمة اليسارية",
+        "ar": "قيمة يسارية",
         "firstPage": "c1-intro--index",
-        "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
+        "firstSection": "1.6.3"
       },
       {
         "en": "lvalues",
         "ar": "قيم يسارية",
         "firstPage": "c1-intro--index",
-        "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
+        "firstSection": "1.6.3"
       },
       {
         "en": "machine code",
         "ar": "شيفرة الآلة",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "6. تحت السطح: الغوص في لغة التجميع"
+        "firstSection": ""
       },
       {
         "en": "macro expansion",
@@ -11341,9 +11365,9 @@
       },
       {
         "en": "main memory",
-        "ar": "الذاكرة الرئيسية",
+        "ar": "ذاكرة رئيسية",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "manycore",
@@ -11365,9 +11389,9 @@
       },
       {
         "en": "memory",
-        "ar": "الذاكرة",
+        "ar": "ذاكرة",
         "firstPage": "c1-intro--index",
-        "firstSection": "scanf"
+        "firstSection": "1.2.2"
       },
       {
         "en": "memory aliasing",
@@ -11385,7 +11409,7 @@
         "en": "memory leak",
         "ar": "تسريب الذاكرة",
         "firstPage": "c3-debug--index",
-        "firstSection": "Common GDB Commands (أوامر GDB الشائعة)"
+        "firstSection": "Commands for Examining and Evaluating Program State and Expressions"
       },
       {
         "en": "memory leaks",
@@ -11413,9 +11437,9 @@
       },
       {
         "en": "microarchitecture",
-        "ar": "المعمارية الدقيقة",
+        "ar": "معمارية دقيقة",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "microcontroller",
@@ -11425,33 +11449,33 @@
       },
       {
         "en": "microcontrollers",
-        "ar": "المتحكمات الدقيقة",
+        "ar": "متحكمات دقيقة",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "2"
       },
       {
         "en": "modular arithmetic",
-        "ar": "حساباً معيارياً",
+        "ar": "حسابا معياريا",
         "firstPage": "c4-binary--index",
-        "firstSection": "Odometer Analogy (4.5.1. تشبيه عدّاد المسافات)"
+        "firstSection": "4.5.1"
       },
       {
         "en": "Moore’s Law",
         "ar": "قانون مور",
         "firstPage": "c5-arch--index",
-        "firstSection": "References (المراجع)"
+        "firstSection": "References"
       },
       {
         "en": "most significant bit",
-        "ar": "البتّة الأكثر أهمية",
+        "ar": "بتّة الأكثر أهمية",
         "firstPage": "c4-binary--index",
-        "firstSection": "Converting from Decimal (4.2.3. التحويل من العشري)"
+        "firstSection": "Decimal to Binary: Repeated Division"
       },
       {
         "en": "multiplexer, MUX",
         "ar": "مضمِّم الإشارة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "multiprogramming",
@@ -11467,57 +11491,57 @@
       },
       {
         "en": "null character",
-        "ar": "المحرف الفارغ",
+        "ar": "محرف الفارغ",
         "firstPage": "c1-intro--index",
-        "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
+        "firstSection": "1.5.4"
       },
       {
         "en": "null pointer",
-        "ar": "المؤشّر الفارغ",
+        "ar": "مؤشّر الفارغ",
         "firstPage": "c2-depth--index",
-        "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
+        "firstSection": "Rules for Using Pointer Variables"
       },
       {
         "en": "null-terminated",
         "ar": "منتهية بمحرف فارغ",
         "firstPage": "c1-intro--index",
-        "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
+        "firstSection": "1.5.4"
       },
       {
         "en": "offset",
-        "ar": "الإزاحة",
+        "ar": "إزاحة",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Bit Shifting Instructions (7.3.1. تعليمات إزاحة البتات)"
+        "firstSection": "7.3.1"
       },
       {
         "en": "offsets",
         "ar": "إزاحات",
         "firstPage": "c1-intro--index",
-        "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
+        "firstSection": "1.6.3"
       },
       {
         "en": "opcode",
         "ar": "رمز التشغيل",
         "firstPage": "c5-arch--index",
-        "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
+        "firstSection": "5.5.1"
       },
       {
         "en": "operand",
-        "ar": "المعامل",
+        "ar": "معامل",
         "firstPage": "c5-arch--index",
-        "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
+        "firstSection": "5.5.1"
       },
       {
         "en": "operand forwarding",
         "ar": "تمرير المعاملات",
         "firstPage": "c5-arch--index",
-        "firstSection": "Pipelining Consideration: Data Hazards (5.8.1. اعتبار في تخطيط خطوط الأنابيب: مخاطر البيانات)"
+        "firstSection": "5.8.1"
       },
       {
         "en": "operands",
         "ar": "معاملات",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
+        "firstSection": "What you will learn in the coming chapters"
       },
       {
         "en": "operating system",
@@ -11553,13 +11577,13 @@
         "en": "out-of-order",
         "ar": "معالج خارج الترتيب",
         "firstPage": "c5-arch--index",
-        "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
+        "firstSection": "5.9.1"
       },
       {
         "en": "overflowed",
         "ar": "يتجاوز",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": ""
       },
       {
         "en": "page",
@@ -11611,9 +11635,9 @@
       },
       {
         "en": "parameters",
-        "ar": "الوسائط",
+        "ar": "وسائط",
         "firstPage": "c1-intro--index",
-        "firstSection": "Loops in C (1.3.2. الحلقات في C)"
+        "firstSection": "call the main function:"
       },
       {
         "en": "parent",
@@ -11623,9 +11647,9 @@
       },
       {
         "en": "pass by pointer",
-        "ar": "وسائط «التمرير بالمؤشّر»",
+        "ar": "وسائط التمرير بالمؤشّر",
         "firstPage": "c2-depth--index",
-        "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
+        "firstSection": "2.2.1"
       },
       {
         "en": "passed by value",
@@ -11638,6 +11662,12 @@
         "ar": "اسم مسار",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "Unix File System (17.1.1. نظام ملفات Unix)"
+      },
+      {
+        "en": "PC",
+        "ar": "عدّاد البرنامج",
+        "firstPage": "c5-arch--index",
+        "firstSection": "5.2.3"
       },
       {
         "en": "peer-to-peer",
@@ -11667,19 +11697,19 @@
         "en": "pipeline stall",
         "ar": "عثرة خط الأنابيب",
         "firstPage": "c5-arch--index",
-        "firstSection": "Footnotes (5.6.3. الحواشي)"
+        "firstSection": "5.6.3"
       },
       {
         "en": "pointer variable",
         "ar": "متغيّر المؤشّر",
         "firstPage": "c2-depth--index",
-        "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
+        "firstSection": "2.2.1"
       },
       {
         "en": "pointers",
-        "ar": "المؤشّرات",
+        "ar": "مؤشّرات",
         "firstPage": "c2-depth--index",
-        "firstSection": "2. غوص أعمق في البرمجة بلغة C"
+        "firstSection": ""
       },
       {
         "en": "policies",
@@ -11697,7 +11727,7 @@
         "en": "position independent code",
         "ar": "شيفرة مستقلة عن الموقع",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "Library Details by Example"
       },
       {
         "en": "POSIX thread library",
@@ -11709,7 +11739,7 @@
         "en": "power wall",
         "ar": "جدار الطاقة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
+        "firstSection": "5.6.1"
       },
       {
         "en": "pragmas",
@@ -11733,7 +11763,7 @@
         "en": "preprocessor directives",
         "ar": "توجيهات المعالج الأولي",
         "firstPage": "c2-depth--index",
-        "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
+        "firstSection": "Compilation Steps"
       },
       {
         "en": "process",
@@ -11761,27 +11791,27 @@
       },
       {
         "en": "processor",
-        "ar": "المعالج",
+        "ar": "معالج",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "program",
-        "ar": "البرنامج",
+        "ar": "برنامج",
         "firstPage": "c1-intro--index",
-        "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
+        "firstSection": ""
       },
       {
         "en": "program counter, PC",
         "ar": "عدّاد البرنامج",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Registers (7.1.1. السجلات)"
+        "firstSection": "7.1.1"
       },
       {
         "en": "propagation delay",
         "ar": "تأخير الانتشار",
         "firstPage": "c5-arch--index",
-        "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
+        "firstSection": "The Clock Circuit"
       },
       {
         "en": "protocol",
@@ -11791,9 +11821,9 @@
       },
       {
         "en": "prototype",
-        "ar": "النموذج الأولي",
+        "ar": "نموذج أولي",
         "firstPage": "c1-intro--index",
-        "firstSection": "Loops in C (1.3.2. الحلقات في C)"
+        "firstSection": "call the main function:"
       },
       {
         "en": "race condition",
@@ -11833,15 +11863,15 @@
       },
       {
         "en": "register",
-        "ar": "السجل",
+        "ar": "سجل",
         "firstPage": "c5-arch--index",
-        "firstSection": "The Processing Unit (5.2.2. وحدة المعالجة)"
+        "firstSection": "5.2.2"
       },
       {
         "en": "register file",
         "ar": "ملف السجلات",
         "firstPage": "c5-arch--index",
-        "firstSection": "The Register File (5.5.2. ملف السجلات)"
+        "firstSection": "5.5.2"
       },
       {
         "en": "registers",
@@ -11863,27 +11893,27 @@
       },
       {
         "en": "reverse engineering",
-        "ar": "الهندسة العكسية",
+        "ar": "هندسة عكسية",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "3"
       },
       {
         "en": "ripple carry adder",
         "ar": "جامع الحمل المتموّج",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "RISC",
         "ar": "حاسوب مجموعة التعليمات المختزلة",
         "firstPage": "c5-arch--index",
-        "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
+        "firstSection": ""
       },
       {
         "en": "row-major order",
         "ar": "بترتيب الصفوف",
         "firstPage": "c2-depth--index",
-        "firstSection": "Two-Dimensional Arrays (2.5.2. المصفوفات ثنائية الأبعاد)"
+        "firstSection": "Two-Dimensional Array Memory Layout"
       },
       {
         "en": "Running",
@@ -11901,7 +11931,7 @@
         "en": "scope",
         "ar": "نطاق",
         "firstPage": "c1-intro--index",
-        "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
+        "firstSection": "1.1.2"
       },
       {
         "en": "secondary storage devices",
@@ -11911,15 +11941,15 @@
       },
       {
         "en": "Select, S",
-        "ar": "التحديد",
+        "ar": "تحديد",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "sensors",
-        "ar": "المستشعرات",
+        "ar": "مستشعرات",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "2"
       },
       {
         "en": "shared memory",
@@ -11949,7 +11979,7 @@
         "en": "short-circuit",
         "ar": "قصير الدائرة",
         "firstPage": "c1-intro--index",
-        "firstSection": "Boolean Values in C (1.3.1. القيم المنطقية في C)"
+        "firstSection": "1.3.1"
       },
       {
         "en": "side effects",
@@ -11967,7 +11997,7 @@
         "en": "sign extension",
         "ar": "امتداد الإشارة",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Sign Extension"
       },
       {
         "en": "signal",
@@ -11977,9 +12007,9 @@
       },
       {
         "en": "signed magnitude",
-        "ar": "المقدار المؤشّر",
+        "ar": "مقدار المؤشّر",
         "firstPage": "c4-binary--index",
-        "firstSection": "Signed Magnitude (4.3.1. المقدار المؤشّر)"
+        "firstSection": "4.3.1"
       },
       {
         "en": "single instruction/multiple thread, SIMT",
@@ -11997,7 +12027,7 @@
         "en": "SMT",
         "ar": "تعدد الخيوط المتزامن",
         "firstPage": "c5-arch--index",
-        "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
+        "firstSection": "5.9.2"
       },
       {
         "en": "snoopy cache",
@@ -12027,7 +12057,7 @@
         "en": "SRAM",
         "ar": "memory ذات الـ access العشوائي الساكنة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
+        "firstSection": "Arithmetic Circuits"
       },
       {
         "en": "SSA",
@@ -12037,9 +12067,9 @@
       },
       {
         "en": "stack",
-        "ar": "المكدّس",
+        "ar": "مكدّس",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
+        "firstSection": "What you will learn in the coming chapters"
       },
       {
         "en": "stack frame",
@@ -12051,13 +12081,13 @@
         "en": "stack frames",
         "ar": "إطارات المكدّس",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "1"
       },
       {
         "en": "stack pointer",
         "ar": "مؤشّر المكدّس",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "Registers (7.1.1. السجلات)"
+        "firstSection": "7.1.1"
       },
       {
         "en": "statements",
@@ -12067,9 +12097,9 @@
       },
       {
         "en": "storage",
-        "ar": "التخزين",
+        "ar": "تخزين",
         "firstPage": "c5-arch--index",
-        "firstSection": "The Control Unit (5.2.3. وحدة التحكم)"
+        "firstSection": "5.2.3"
       },
       {
         "en": "stream",
@@ -12085,15 +12115,15 @@
       },
       {
         "en": "struct",
-        "ar": "البنية",
+        "ar": "بنية",
         "firstPage": "c2-depth--index",
-        "firstSection": "Review of the C struct Type (2.7.1. مراجعة نوع البنية struct في C)"
+        "firstSection": "2.7.1"
       },
       {
         "en": "structs",
-        "ar": "البنى",
+        "ar": "بنى",
         "firstPage": "c1-intro--index",
-        "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
+        "firstSection": "1.5.4"
       },
       {
         "en": "supercomputer",
@@ -12109,15 +12139,15 @@
       },
       {
         "en": "superscalar",
-        "ar": "المعالج فائق التوسع",
+        "ar": "معالج فائق التوسع",
         "firstPage": "c5-arch--index",
-        "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
+        "firstSection": "5.9.1"
       },
       {
         "en": "symbolic label",
         "ar": "وسم رمزي",
         "firstPage": "c7-x86-64--index",
-        "firstSection": "The Jump Instructions (تعليمات القفز)"
+        "firstSection": "Direct jump instructions"
       },
       {
         "en": "system call",
@@ -12150,6 +12180,12 @@
         "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
       },
       {
+        "en": "thread",
+        "ar": "خيط",
+        "firstPage": "c5-arch--index",
+        "firstSection": "5.9.2"
+      },
+      {
         "en": "thread safe",
         "ar": "آمنة للخيوط",
         "firstPage": "c14-sharedmemory--index",
@@ -12175,9 +12211,9 @@
       },
       {
         "en": "token",
-        "ar": "الرمز",
+        "ar": "رمز",
         "firstPage": "c2-depth--index",
-        "firstSection": "Libraries for Manipulating C Strings and Characters (2.6.3. مكتبات التلاعب بسلاسل C والمحارف)"
+        "firstSection": "strtok وstrtok_r {#_strtok_strtok_r}"
       },
       {
         "en": "traps",
@@ -12189,31 +12225,31 @@
         "en": "truncates",
         "ar": "يقتطعها",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Sign Extension"
       },
       {
         "en": "truth table",
         "ar": "جدول الحقيقة",
         "firstPage": "c5-arch--index",
-        "firstSection": "Basic Logic Gates (5.3.1. البوابات المنطقية الأساسية)"
+        "firstSection": "5.3.1"
       },
       {
         "en": "two's complement",
-        "ar": "المتمّم الثنائي",
+        "ar": "متمّم ثنائي",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "4.3.2"
       },
       {
         "en": "type",
         "ar": "نوعها",
         "firstPage": "c1-intro--index",
-        "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
+        "firstSection": "1.1.2"
       },
       {
         "en": "unsigned",
         "ar": "غير المؤشّرة",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "user mode",
@@ -12229,21 +12265,21 @@
       },
       {
         "en": "value",
-        "ar": "القيمة",
+        "ar": "قيمة",
         "firstPage": "c1-intro--index",
-        "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
+        "firstSection": "call the main function:"
       },
       {
         "en": "variable",
         "ar": "متغير",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "1"
       },
       {
         "en": "vector processor",
         "ar": "معالج المتجهات",
         "firstPage": "c5-arch--index",
-        "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
+        "firstSection": "5.9.1"
       },
       {
         "en": "virtual addresses",
@@ -12253,15 +12289,15 @@
       },
       {
         "en": "VLIW",
-        "ar": "كلمة التعليمات الطويلة جداً",
+        "ar": "كلمة التعليمات الطويلة جدا",
         "firstPage": "c5-arch--index",
-        "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
+        "firstSection": "5.9.1"
       },
       {
         "en": "vulnerabilities",
-        "ar": "الثغرات",
+        "ar": "ثغرات",
         "firstPage": "c6-asm-intro--index",
-        "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
+        "firstSection": "3"
       },
       {
         "en": "wall time",
@@ -12295,21 +12331,27 @@
       },
       {
         "en": "word",
-        "ar": "الكلمة",
+        "ar": "كلمة",
         "firstPage": "c4-binary--index",
-        "firstSection": "4. الثنائي وتمثيل البيانات"
+        "firstSection": ""
       },
       {
         "en": "zero extension",
         "ar": "امتداد الصفر",
         "firstPage": "c4-binary--index",
-        "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
+        "firstSection": "Sign Extension"
       },
       {
         "en": "zombie",
         "ar": "زومبي",
         "firstPage": "c13-os--index",
         "firstSection": "exit وwait"
+      },
+      {
+        "en": "الجدول 1. النسخة التكرارية",
+        "ar": "sumDown) والنسخة العودية (sumr",
+        "firstPage": "c7-x86-64--index",
+        "firstSection": "7.5.3"
       }
     ]
   },
