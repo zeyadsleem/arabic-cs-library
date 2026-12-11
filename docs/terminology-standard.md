@@ -27,6 +27,8 @@ instead of translating it. `ocaml-cs3110` is the case that made this clear: its
 pages are authored Arabic prose, and a pass that replaces later mentions ends up
 rewriting sentences the author wrote correctly.
 
+**One exception, and it is narrow.** Where a settled term *collides* — one Arabic word carrying two terms a reader must keep apart — the later mentions on an authored page are converted too, one sentence at a time, each read against its source. The exception covers a collision, not authored prose in general: a pass that only wants a term spelled one way still stops at the first-appearance gloss. `sicp`'s operands are the case that forced it. The gloss said المعامَل عليه while 52 later mentions said العوامل, and العوامل was at the same moment being used for operator, so a reader met two words for one thing and one word for two inside one book. That is worse than either the sweep or the untouched page. The test for using the exception is the collision, not the size of the mismatch.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
@@ -381,7 +383,7 @@ Two residuals are accepted on purpose, and neither is a bug to be tidied later:
 - **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
 - **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
 
-**operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its later mentions of العوامل stay as the author wrote them, per the authored-page rule above; a pass that swaps them mechanically breaks agreement (العوامل المقيَّمة does not become المعامَل عليها المقيَّمة without rewriting the sentence).
+**operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
 
 ## Typos are not this pass
 
