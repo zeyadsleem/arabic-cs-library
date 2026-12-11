@@ -65,13 +65,13 @@
     },
     {
       "en": "distributed systems",
-      "ar": "أنظمة موزعة",
+      "ar": "أنظمة موزّعة",
       "firstPage": "v1-intro1--index",
       "firstSection": "Contributors"
     },
     {
       "en": "compilers",
-      "ar": "مترجمين",
+      "ar": "مصرّفات",
       "firstPage": "v1-intro1--index",
       "firstSection": "Contributors"
     },
@@ -83,7 +83,7 @@
     },
     {
       "en": "committer",
-      "ar": "مندوبة",
+      "ar": "مندوب",
       "firstPage": "v1-intro1--index",
       "firstSection": "Contributors"
     },
@@ -197,13 +197,13 @@
     },
     {
       "en": "modular",
-      "ar": "معياري بدرجة عالية",
+      "ar": "معياري",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.2"
     },
     {
       "en": "module registry",
-      "ar": "سجلّ وحدات",
+      "ar": "سجلّ الوحدات",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.2"
     },
@@ -227,7 +227,7 @@
     },
     {
       "en": "callback",
-      "ar": "استدعاء",
+      "ar": "دالة استدعاء",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.2.1"
     },
@@ -299,13 +299,13 @@
     },
     {
       "en": "wrappers",
-      "ar": "أغلاف",
+      "ar": "أغلفة",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.3"
     },
     {
       "en": "debugging",
-      "ar": "تشخيص",
+      "ar": "تنقيح",
       "firstPage": "v1-asterisk--index",
       "firstSection": "1.3"
     },
@@ -455,7 +455,7 @@
     },
     {
       "en": "regression testing",
-      "ar": "اختبار انحداري شامل",
+      "ar": "اختبارات الانحدار",
       "firstPage": "v1-bash--index",
       "firstSection": "3.7.1"
     },
@@ -617,7 +617,7 @@
     },
     {
       "en": "backwards compatibility",
-      "ar": "توافق مع الإصدارات السابقة",
+      "ar": "توافق خلفي",
       "firstPage": "v1-cmake--index",
       "firstSection": "5.3.1"
     },
@@ -659,7 +659,7 @@
     },
     {
       "en": "caching",
-      "ar": "تخزين مؤقّت",
+      "ar": "تخزين مؤقت",
       "firstPage": "v1-graphite--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -677,7 +677,7 @@
     },
     {
       "en": "daemon",
-      "ar": "برنامج خدمي",
+      "ar": "برنامج خفي",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.1"
     },
@@ -749,7 +749,7 @@
     },
     {
       "en": "overhead",
-      "ar": "تحميل زائد",
+      "ar": "حمولة زائدة",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.2"
     },
@@ -851,7 +851,7 @@
     },
     {
       "en": "buffering",
-      "ar": "تخزين مؤقّت",
+      "ar": "تخزين مؤقت",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.6"
     },
@@ -953,7 +953,7 @@
     },
     {
       "en": "CPU",
-      "ar": "وحدة المعالجة",
+      "ar": "وحدة المعالجة المركزية",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.10"
     },
@@ -1349,7 +1349,7 @@
     },
     {
       "en": "Visualization Toolkit",
-      "ar": "أدوات التصوير المرئي",
+      "ar": "حزمة أدوات التصوير المرئي",
       "firstPage": "v1-integration--index",
       "firstSection": "9.1"
     },
@@ -1385,7 +1385,7 @@
     },
     {
       "en": "ad hoc",
-      "ar": "عفوية",
+      "ar": "ارتجالية",
       "firstPage": "v1-integration--index",
       "firstSection": "9.1.2"
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "en": "deadlock",
-      "ar": "حالة مسدّ",
+      "ar": "حالة تعارض مميت",
       "firstPage": "v1-integration--index",
       "firstSection": "9.2.4"
     },
@@ -1511,7 +1511,7 @@
     },
     {
       "en": "parser",
-      "ar": "محلِّل لغوي",
+      "ar": "مُحلِّل",
       "firstPage": "v1-llvm--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1529,7 +1529,7 @@
     },
     {
       "en": "refactoring",
-      "ar": "إعادة هيكلة",
+      "ar": "إعادة الهيكلة",
       "firstPage": "v1-llvm--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1541,7 +1541,7 @@
     },
     {
       "en": "interpreter",
-      "ar": "مفسِّرها",
+      "ar": "مفسِّر",
       "firstPage": "v1-llvm--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1565,7 +1565,7 @@
     },
     {
       "en": "Abstract Syntax Tree",
-      "ar": "شجرة تجريد",
+      "ar": "شجرة الصياغة المجرّدة",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.1"
     },
@@ -1811,7 +1811,7 @@
     },
     {
       "en": "assembly",
-      "ar": "إخراج التجميع",
+      "ar": "شيفرة تجميع",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.5"
     },
@@ -1895,7 +1895,7 @@
     },
     {
       "en": "constant folding",
-      "ar": "طي الثوابت",
+      "ar": "طيّ الثوابت",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.6.2"
     },
@@ -2177,7 +2177,7 @@
     },
     {
       "en": "audit trail",
-      "ar": "مسارات التدقيق",
+      "ar": "مسار تدقيق",
       "firstPage": "v1-mercurial--index",
       "firstSection": "12.5.2"
     },
@@ -2285,7 +2285,7 @@
     },
     {
       "en": "release candidate",
-      "ar": "مرشَّح إصدار",
+      "ar": "نسخة مرشّحة للإصدار",
       "firstPage": "v1-packaging--index",
       "firstSection": "Version"
     },
@@ -2315,13 +2315,13 @@
     },
     {
       "en": "interoperability",
-      "ar": "توافقية",
+      "ar": "توافق بينيّ",
       "firstPage": "v1-packaging--index",
       "firstSection": "14.4.2"
     },
     {
       "en": "mapping",
-      "ar": "خريطة",
+      "ar": "ربط",
       "firstPage": "v1-packaging--index",
       "firstSection": "14.4.2"
     },
@@ -2453,7 +2453,7 @@
     },
     {
       "en": "factorial",
-      "ar": "عامل الضرب",
+      "ar": "مضروب",
       "firstPage": "v1-riak--index",
       "firstSection": "15.1"
     },
@@ -2591,7 +2591,7 @@
     },
     {
       "en": "callbacks",
-      "ar": "دوال الاستدعاء الراجعة",
+      "ar": "دوالّ استدعاء",
       "firstPage": "v1-riak--index",
       "firstSection": "15.3.1"
     },
@@ -2723,7 +2723,7 @@
     },
     {
       "en": "view",
-      "ar": "طبقة العرض",
+      "ar": "عرض",
       "firstPage": "v1-socialcalc--index",
       "firstSection": "19.2"
     },
@@ -3209,13 +3209,13 @@
     },
     {
       "en": "GUI",
-      "ar": "لوحة تكوين رسومية",
+      "ar": "واجهة المستخدم الرسومية",
       "firstPage": "v1-thousandparsec--index",
       "firstSection": "21.2.5"
     },
     {
       "en": "persistence",
-      "ar": "آلية حفظ",
+      "ar": "استمرارية",
       "firstPage": "v1-thousandparsec--index",
       "firstSection": "21.3.1"
     },
@@ -4109,7 +4109,7 @@
     },
     {
       "en": "interpreters",
-      "ar": "مفسّرين",
+      "ar": "مفسّرات",
       "firstPage": "v2-intro2--index",
       "firstSection": "Contributors"
     },
@@ -4643,13 +4643,13 @@
     },
     {
       "en": "blocking",
-      "ar": "حاجبة",
+      "ar": "حجب",
       "firstPage": "v2-freertos--index",
       "firstSection": "3.6"
     },
     {
       "en": "non-blocking",
-      "ar": "غير الحاجبة",
+      "ar": "غير حاجب",
       "firstPage": "v2-freertos--index",
       "firstSection": "3.6"
     },
@@ -5105,7 +5105,7 @@
     },
     {
       "en": "upstream",
-      "ar": "واردة",
+      "ar": "مصدر أصلي",
       "firstPage": "v2-git--index",
       "firstSection": "6.8"
     },
@@ -5231,7 +5231,7 @@
     },
     {
       "en": "test-driven development",
-      "ar": "تطوير مُوجَّه بالاختبارات، TDD",
+      "ar": "تطوير مُوجَّه بالاختبارات",
       "firstPage": "v2-mailman--index",
       "firstSection": "10.10"
     },
@@ -5537,7 +5537,7 @@
     },
     {
       "en": "ABI",
-      "ar": "واجهة ثنائية الاستدعاء",
+      "ar": "واجهة تطبيقات ثنائية",
       "firstPage": "v2-nginx--index",
       "firstSection": "Code Structure"
     },
