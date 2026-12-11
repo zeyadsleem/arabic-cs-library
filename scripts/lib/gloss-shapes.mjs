@@ -347,7 +347,13 @@ export function stripChrome(text) {
   // A label is often followed by a colon or by a section number's full stop, in
   // either digit set (2.6.13. and ٢.٦.١٣.).
   out = out.replace(/^[:.،؛]+\s*/u, '');
-  out = out.replace(ENUMERATION, '').trim();
+  // A step number is often followed by a dash or a bracket, and the separator
+  // belongs to the numbering, not to the name: "2- مرحبًا", "2) مرحبًا" and
+  // "مرحبًا" are one name, and leaving the dash behind made three.
+  const numbering = out.match(ENUMERATION);
+  if (numbering) {
+    out = out.slice(numbering[0].length).replace(/^[-\u2013\u2014\u0640:.)\]]+\s*/u, '').trim();
+  }
   out = out.replace(/^[:.،؛]+\s*/u, '');
   return out.replace(/[:.،؛!?]+$/u, '').trim();
 }
