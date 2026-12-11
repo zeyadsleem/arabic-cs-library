@@ -3323,7 +3323,7 @@
     },
     {
       "en": "import statement",
-      "ar": "عبارة الاستيراد",
+      "ar": "جملة الاستيراد",
       "firstPage": "lecture-25--transcript",
       "firstSection": "lecture 25 · transcript"
     },
@@ -4977,7 +4977,7 @@
     },
     {
       "en": "print statement",
-      "ar": "تعليمة طباعة",
+      "ar": "جملة الطباعة",
       "firstPage": "lecture-16--transcript",
       "firstSection": "lecture 16 · transcript"
     },
@@ -5371,7 +5371,7 @@
     },
     {
       "en": "return statement",
-      "ar": "تعليمة إرجاع",
+      "ar": "جملة الإرجاع",
       "firstPage": "lecture-16--transcript",
       "firstSection": "lecture 16 · transcript"
     },
@@ -5958,7 +5958,7 @@
     },
     {
       "en": "statement",
-      "ar": "تعليمة",
+      "ar": "جملة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 31",
       "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"

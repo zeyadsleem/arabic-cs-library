@@ -19,5 +19,19 @@
     "kind": "clipped-arabic",
     "text": "Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)",
     "reason": "Recorded correction: the slide title said مسائل الكلمات, a literal calque, while the glossary row and the prose on the same page say مسألة كلامية. The Arabic changed on purpose."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-07--notes.md",
+    "kind": "clipped-arabic",
+    "text": "Slide 44: **Debug! i.e. add print statements** (الشريحة 44: صحّح! أي أضف جمل طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد)",
+    "reason": "Recorded correction: the heading said تعليمات طباعة, which is the word this course keeps for instructions. Statements are الجمل, settled library-wide, so the heading follows its own glossary."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-12--notes.md",
+    "kind": "clipped-arabic",
+    "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
+    "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
   }
 ]
