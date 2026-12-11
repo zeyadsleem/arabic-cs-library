@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/timeout",
-  "title": "برمجية وسيطة للمهلة",
+  "title": "Timeout Middleware (برمجية وسيطة للمهلة)",
   "version": 1,
   "questions": [
     {

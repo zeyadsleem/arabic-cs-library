@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/body-limit",
-  "title": "البرمجية الوسيطة Body Limit",
+  "title": "Body Limit Middleware (البرمجية الوسيطة Body Limit)",
   "version": 1,
   "questions": [
     {

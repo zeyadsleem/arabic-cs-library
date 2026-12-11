@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/request-id",
-  "title": "البرمجية الوسيطة Request ID",
+  "title": "Request ID Middleware (البرمجية الوسيطة Request ID)",
   "version": 1,
   "questions": [
     {

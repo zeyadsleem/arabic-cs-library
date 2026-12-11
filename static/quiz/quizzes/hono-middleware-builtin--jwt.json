@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/jwt",
-  "title": "البرمجية الوسيطة JWT Auth",
+  "title": "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)",
   "version": 1,
   "questions": [
     {

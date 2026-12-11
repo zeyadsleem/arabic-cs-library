@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/index",
-  "title": "البرمجية الوسيطة Basic Auth",
+  "title": "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)",
   "version": 1,
   "questions": [
     {

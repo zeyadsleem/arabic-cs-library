@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/context-storage",
-  "title": "وسيط تخزين السياق",
+  "title": "Context Storage Middleware (وسيط تخزين السياق)",
   "version": 1,
   "questions": [
     {
