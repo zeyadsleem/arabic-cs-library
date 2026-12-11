@@ -27,7 +27,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_08a_restricted_models-1.webp](/images/introtcs/original-restrictedoverview.webp){#restrictedmodelsoverviewfig}
+![نظرة عامة على نماذج حسابية مقيَّدة: التعبيرات النمطية والمحرّكات المنتهية، والقواعد النحوية الخالية من السياق، وأدوات لإثبات ما لا يمكن حسابه فيها](/images/introtcs/original-restrictedoverview.webp){#restrictedmodelsoverviewfig}
 
 
 
