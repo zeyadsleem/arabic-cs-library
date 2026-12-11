@@ -21,7 +21,7 @@ source: https://craftinginterpreters.com/
 [vm]: /book/crafting-interpreters/a-virtual-machine/index
 [next chapter]: /book/crafting-interpreters/compiling-expressions/index
 
-<img src="/images/crafting-interpreters/scanning-on-demand-1.webp" alt="الشيفرة المصدرية &rarr; الماسح &rarr; الرموز &rarr; المصرّف &rarr; قطعة شيفرة البايت &rarr; الآلة الافتراضية." />
+<img src="/images/crafting-interpreters/scanning-on-demand-1.webp" alt="الشيفرة المصدرية &rarr; المُحلِّل المعجمي &rarr; الرموز &rarr; المصرّف &rarr; قطعة شيفرة البايت &rarr; الآلة الافتراضية." />
 
 سأعترف بأنّ هذا ليس أكثر الفصول إثارةً في الكتاب. فمع وجود
 تنفيذين لنفس اللّغة، لا بدّ من بعض التكرار. لكنّني تسلّلت

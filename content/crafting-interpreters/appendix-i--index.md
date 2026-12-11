@@ -102,7 +102,7 @@ arguments      → expression ( "," expression )* ;
 
 ## Lexical Grammar (القواعد المِعجمية)
 
-تستخدم **lexical grammar (القواعد المِعجمية)** الـ **scanner (الماسح الضوئي)** لتجميع المحارف في tokens.
+تستخدم **lexical grammar (القواعد المِعجمية)** الـ **scanner (المُحلِّل المعجمي)** لتجميع المحارف في tokens.
 وحيث تكون الصياغة [**context free (خالية من السياق)**][context free]، فإنّ القواعد المِعجمية
 [**regular (منتظمة)**][regular] -- لاحظ أنّها لا تضمّ أيّ قواعد متكرّرة.
 
