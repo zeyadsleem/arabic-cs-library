@@ -53,6 +53,12 @@
       "firstSection": "Interface conversions and type assertions"
     },
     {
+      "en": "CPU",
+      "ar": "معالج",
+      "firstPage": "concurrency--index",
+      "firstSection": ""
+    },
+    {
       "en": "CSP",
       "ar": "العمليات التسلسلية المتواصلة",
       "firstPage": "concurrency--index",
@@ -113,6 +119,12 @@
       "firstSection": "Generality"
     },
     {
+      "en": "I/O",
+      "ar": "إدخال/إخراج",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
       "en": "identifier",
       "ar": "مُعرِّف",
       "firstPage": "semicolons--index",
@@ -153,6 +165,12 @@
       "ar": "ترميز",
       "firstPage": "the-blank-identifier--index",
       "firstSection": "Interface checks"
+    },
+    {
+      "en": "matrices",
+      "ar": "مصفوفات",
+      "firstPage": "data--index",
+      "firstSection": "Slices"
     },
     {
       "en": "mutex",
