@@ -4,6 +4,18 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "AD",
+      "ar": "بيانات مرافقة",
+      "firstPage": "set-8--index",
+      "firstSection": ""
+    },
+    {
+      "en": "AEAD",
+      "ar": "تشفير مصادق ببيانات مرافقة",
+      "firstPage": "set-8--index",
+      "firstSection": ""
+    },
+    {
       "en": "CRT",
       "ar": "نظرية الباقي الصيني",
       "firstPage": "set-5--index",

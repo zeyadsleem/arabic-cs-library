@@ -10676,6 +10676,18 @@
     "updated": "2026-12-11",
     "terms": [
       {
+        "en": "AD",
+        "ar": "بيانات مرافقة",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
+        "en": "AEAD",
+        "ar": "تشفير مصادق ببيانات مرافقة",
+        "firstPage": "set-8--index",
+        "firstSection": ""
+      },
+      {
         "en": "birational equivalence",
         "ar": "تكافؤ ثنائي نسبي",
         "firstPage": "set-8--index",
