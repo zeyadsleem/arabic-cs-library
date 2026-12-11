@@ -1,6 +1,6 @@
 {
   "course": "hello-algo",
-  "source": "Hello Algo (hello-algo.com) by krahets",
+  "source": "Hello Algo",
   "updated": "2026-12-11",
   "terms": [
     {
@@ -14,6 +14,12 @@
       "ar": "متمم الاثنين",
       "firstPage": "chapter_data_structure--number_encoding",
       "firstSection": "3.3"
+    },
+    {
+      "en": "AVL tree",
+      "ar": "شجرة AVL",
+      "firstPage": "chapter_tree--avl_tree",
+      "firstSection": "7.5"
     },
     {
       "en": "CPU",
@@ -40,10 +46,40 @@
       "firstSection": "3.4"
     },
     {
+      "en": "XOR hash",
+      "ar": "تجزئة XOR",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
       "en": "actual testing",
       "ar": "اختبار فعلي",
       "firstPage": "chapter_computational_complexity--performance_evaluation",
       "firstSection": "2.1"
+    },
+    {
+      "en": "additive hash",
+      "ar": "تجزئة جمعية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "adjacency",
+      "ar": "تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "adjacency list",
+      "ar": "قائمة تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "adjacency matrix",
+      "ar": "مصفوفة تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "algorithm",
@@ -88,10 +124,34 @@
       "firstSection": "2.3"
     },
     {
+      "en": "avalanche effect",
+      "ar": "تأثير الانهيار الجليدي",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
       "en": "backtracking",
       "ar": "تتبّع رجعي",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "balance factor",
+      "ar": "معامل توازن",
+      "firstPage": "chapter_tree--avl_tree",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "balanced binary search tree",
+      "ar": "شجرة بحث ثنائية متوازنة",
+      "firstPage": "chapter_tree--avl_tree",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "balanced binary tree",
+      "ar": "شجرة ثنائية متوازنة",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
     },
     {
       "en": "basic data type",
@@ -112,16 +172,52 @@
       "firstSection": "1.1"
     },
     {
+      "en": "binary search tree",
+      "ar": "شجرة بحث ثنائية",
+      "firstPage": "chapter_tree--binary_search_tree",
+      "firstSection": "7.4"
+    },
+    {
+      "en": "binary tree",
+      "ar": "شجرة ثنائية",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
       "en": "bit",
       "ar": "بت",
       "firstPage": "chapter_data_structure--basic_data_types",
       "firstSection": "3.2"
     },
     {
+      "en": "breadth-first search",
+      "ar": "بحث بالعرض أولاً",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "breadth-first traversal",
+      "ar": "اجتياز بالعرض أولاً",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "bucket",
+      "ar": "دلو",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
       "en": "byte",
       "ar": "بايت",
       "firstPage": "chapter_data_structure--basic_data_types",
       "firstSection": "3.2"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة تخزين مؤقت",
+      "firstPage": "chapter_tree--array_representation_of_tree",
+      "firstSection": "7.3"
     },
     {
       "en": "cache memory",
@@ -148,10 +244,28 @@
       "firstSection": "3.4"
     },
     {
+      "en": "collision resistance",
+      "ar": "مقاومة التصادم",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "complete binary tree",
+      "ar": "شجرة ثنائية كاملة",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
       "en": "complexity analysis",
       "ar": "تحليل التعقيد",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "connected graphs",
+      "ar": "رسوم بيانية متصلة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "contiguous-space storage",
@@ -160,10 +274,58 @@
       "firstSection": "3.1"
     },
     {
+      "en": "data integrity check",
+      "ar": "فحص سلامة البيانات",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
       "en": "data structure",
       "ar": "بنية بيانات",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "degree",
+      "ar": "درجة",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "depth",
+      "ar": "عمق",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "depth-first search",
+      "ar": "بحث بالعمق أولاً",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "depth-first traversal",
+      "ar": "اجتياز بالعمق أولاً",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "determinism",
+      "ar": "حتمية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "directed graphs",
+      "ar": "رسوم بيانية موجّهة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "disconnected graphs",
+      "ar": "رسوم بيانية غير متصلة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "disk",
@@ -202,6 +364,19 @@
       "firstSection": "0.1"
     },
     {
+      "en": "edge",
+      "ar": "ضلع",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1",
+      "note": "the tree chapter glosses the singular edge (الضلع); the graph chapter glosses the plural edges (أضلاع)"
+    },
+    {
+      "en": "full binary tree",
+      "ar": "شجرة ثنائية ممتلئة",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
       "en": "graph",
       "ar": "رسم بياني",
       "firstPage": "chapter_preface--about_the_book",
@@ -214,6 +389,36 @@
       "firstSection": "0.1"
     },
     {
+      "en": "hash algorithm",
+      "ar": "خوارزمية تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash collision",
+      "ar": "تصادم تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash function",
+      "ar": "دالة تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash map",
+      "ar": "خريطة تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash set",
+      "ar": "مجموعة تجزئة",
+      "firstPage": "chapter_graph--graph_traversal",
+      "firstSection": "9.2"
+    },
+    {
       "en": "hash table",
       "ar": "جدول تجزئة",
       "firstPage": "chapter_preface--about_the_book",
@@ -224,6 +429,36 @@
       "ar": "كومة",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "heap sort",
+      "ar": "ترتيب كومة",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "heapify",
+      "ar": "تعديل كومة",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "height",
+      "ar": "ارتفاع",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "high efficiency",
+      "ar": "كفاءة عالية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "in-degree",
+      "ar": "درجة داخلية",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "index",
@@ -256,10 +491,40 @@
       "firstSection": "0.3"
     },
     {
+      "en": "lazy deletion",
+      "ar": "حذف كسول",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "leaf node",
+      "ar": "عقدة ورقية",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "level",
+      "ar": "مستوى",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "level-order traversal",
+      "ar": "اجتياز بالمستويات",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
+    },
+    {
       "en": "linear data structure",
       "ar": "بنية بيانات خطية",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
       "firstSection": "3.1"
+    },
+    {
+      "en": "linear probing",
+      "ar": "فحص خطي",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
     },
     {
       "en": "linked list",
@@ -274,10 +539,23 @@
       "firstSection": "4.3"
     },
     {
+      "en": "load factor",
+      "ar": "عامل حِمل",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1",
+      "note": "the chapter's own rendering is عامل الحِمل; the summary and hash_collision used معامل الحمولة and السبر for probing, and were brought onto this rendering"
+    },
+    {
       "en": "logical structure",
       "ar": "بنية منطقية",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
       "firstSection": "3.1"
+    },
+    {
+      "en": "max heap",
+      "ar": "كومة عظمى",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
     },
     {
       "en": "memory",
@@ -290,6 +568,25 @@
       "ar": "عنوان ذاكرة",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
       "firstSection": "3.1"
+    },
+    {
+      "en": "min heap",
+      "ar": "كومة صغرى",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "multiple hashing",
+      "ar": "تجزئة متعددة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2",
+      "note": "the summary called it التجزئة المزدوجة (double hashing); corrected to the book's term"
+    },
+    {
+      "en": "multiplicative hash",
+      "ar": "تجزئة ضربية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
     },
     {
       "en": "network structure",
@@ -310,6 +607,36 @@
       "firstSection": "3.1"
     },
     {
+      "en": "open addressing",
+      "ar": "عنونة مفتوحة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "out-degree",
+      "ar": "درجة خارجية",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "password storage",
+      "ar": "تخزين كلمات المرور",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "path",
+      "ar": "مسار",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "perfect binary tree",
+      "ar": "شجرة ثنائية تامة",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
       "en": "physical structure",
       "ar": "بنية فيزيائية",
       "firstPage": "chapter_data_structure--classification_of_data_structure",
@@ -322,10 +649,29 @@
       "firstSection": "0.3"
     },
     {
+      "en": "priority queue",
+      "ar": "طابور أولوية",
+      "firstPage": "chapter_heap--heap",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "probing",
+      "ar": "فحص",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2",
+      "note": "the chapter says الفحص; the summary said السبر, corrected to الفحص"
+    },
+    {
       "en": "programming language",
       "ar": "لغة برمجة",
       "firstPage": "chapter_introduction--what_is_dsa",
       "firstSection": "1.2"
+    },
+    {
+      "en": "quadratic probing",
+      "ar": "فحص تربيعي",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
     },
     {
       "en": "queue",
@@ -364,6 +710,18 @@
       "firstSection": "2.2"
     },
     {
+      "en": "root node",
+      "ar": "عقدة جذر",
+      "firstPage": "chapter_tree--binary_tree",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "rotating hash",
+      "ar": "تجزئة دوارة",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
       "en": "running time",
       "ar": "زمن التشغيل",
       "firstPage": "chapter_computational_complexity--time_complexity",
@@ -374,6 +732,12 @@
       "ar": "بحث",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "separate chaining",
+      "ar": "سلسلة منفصلة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
     },
     {
       "en": "sign-magnitude",
@@ -416,6 +780,12 @@
       "ar": "مكدس",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "stack frame",
+      "ar": "إطار مكدس",
+      "firstPage": "chapter_tree--binary_tree_traversal",
+      "firstSection": "7.2"
     },
     {
       "en": "stack overflow",
@@ -466,6 +836,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "top-k problem",
+      "ar": "مسألة أعلى k",
+      "firstPage": "chapter_heap--top_k",
+      "firstSection": "8.3"
+    },
+    {
       "en": "tree",
       "ar": "شجرة",
       "firstPage": "chapter_preface--about_the_book",
@@ -478,10 +854,40 @@
       "firstSection": "3.1"
     },
     {
+      "en": "undirected graphs",
+      "ar": "رسوم بيانية غير موجّهة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "unidirectionality",
+      "ar": "أحادية الاتجاه",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "uniform distribution",
+      "ar": "توزيع منتظم",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
       "en": "variable-length encoding",
       "ar": "ترميز متغير الطول",
       "firstPage": "chapter_data_structure--character_encoding",
       "firstSection": "3.4"
+    },
+    {
+      "en": "vertices",
+      "ar": "رؤوس",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "weighted graphs",
+      "ar": "رسوم بيانية موزونة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     }
   ]
 }

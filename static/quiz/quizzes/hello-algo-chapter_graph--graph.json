@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "رؤوس وأضلاع: «الرسم البياني (graph) بنية بيانات غير خطية تتكوّن من رؤوس (vertices) وأضلاع (edges)»"
+      "explanation": "رؤوس وأضلاع: «graph (الرسم البياني) بنية بيانات غير خطية تتكوّن من vertices (رؤوس) وedges (أضلاع)»"
     },
     {
       "id": "/book/hello-algo/chapter_graph/graph//directed-vs-undirected",
