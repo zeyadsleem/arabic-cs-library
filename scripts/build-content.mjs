@@ -476,6 +476,16 @@ const run = () => {
     }
   }
 
+  // A caption id derived just above exists only now, so a page in another
+  // section of the same book that links to it still addresses nothing: xv6's
+  // first chapter links to `#fig:api`, and that id is minted from the figure
+  // caption in the chapter that holds the figure. Repoint those too. A link the
+  // first pass already moved is an absolute URL by now and cannot match here.
+  for (const book of books) {
+    const repointed = linkAcrossSections(path.join(generatedDir, 'sections'), book.id, basePath);
+    if (repointed) console.log(`Repointed ${repointed} cross-section links in ${book.id} after caption ids`);
+  }
+
   const stageIds = new Set(learningPath.stages.map((stage) => stage.id));
   for (const book of books) {
     if (book.stage && !stageIds.has(book.stage)) {
