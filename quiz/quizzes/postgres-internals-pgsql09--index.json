@@ -7,7 +7,7 @@
       "id": "/book/postgres-internals/pgsql09/index//dirty-page",
       "type": "multiple-choice",
       "difficulty": 1,
-      "prompt": "ما الصفحة القذرة (dirty page)؟",
+      "prompt": "ما الصفحة المعدَّلة (dirty page)؟",
       "options": [
         "صفحة معدَّلة في تجمّع المخزن المؤقت",
         "صفحة كُتبت إلى القرص قبل تعديلها",
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "معدَّلة في الذاكرة: «وتُسمى هذه الصفحة المعدَّلة صفحة قذرة (dirty page)»"
+      "explanation": "معدَّلة في الذاكرة: «وتُسمى هذه الصفحة المعدَّلة صفحة معدَّلة (dirty page)»"
     },
     {
       "id": "/book/postgres-internals/pgsql09/index//no-wal-risk",

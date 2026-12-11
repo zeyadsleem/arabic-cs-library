@@ -1,6 +1,6 @@
 {
   "id": "database-foundations/sql-eenopveel/index",
-  "title": "علاقات واحد إلى متعدد",
+  "title": "One-to-many relationships (علاقات واحد إلى متعدد)",
   "version": 1,
   "questions": [
     {
