@@ -10,8 +10,8 @@
       "options": [
         "['hello world hello']",
         "['hello', 'world', 'hello']",
-        "['hello', 'hello'] لأن التكرار يُحذف",
-        "('hello', 'world', 'hello') كصف لا قائمة"
+        "('hello', 'world', 'hello') كصف لا قائمة",
+        "['hello', 'hello'] لأن التكرار يُحذف"
       ],
       "answer": [
         "1"
@@ -24,13 +24,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعطي get_frequencies(['hello', 'world', 'hello'])؟",
       "options": [
-        "{'hello': 1, 'world': 1}",
-        "{'hello': 1, 'world': 2}",
         "{'hello': 2, 'world': 2}",
-        "{'hello': 2, 'world': 1}"
+        "{'hello': 1, 'world': 1}",
+        "{'hello': 2, 'world': 1}",
+        "{'hello': 1, 'world': 2}"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "المثال الثاني في التعليمات يعطي {'hello': 2, 'world': 1}، فالقاموس يجعل كل عنصر فريد مفتاحًا وعدد مرات وروده قيمة."
     },
@@ -40,13 +40,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعطي get_letter_frequencies('that')؟",
       "options": [
+        "{'t': 1, 'h': 2, 'a': 1}",
         "{'t': 1, 'h': 1, 'a': 1}",
         "{'t': 2, 'h': 1, 'a': 1}",
-        "{'t': 2, 'h': 1, 'a': 2}",
-        "{'t': 1, 'h': 2, 'a': 1}"
+        "{'t': 2, 'h': 1, 'a': 2}"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "المثال في التعليمات يعطي {'t': 2, 'h': 1, 'a': 1}، ويشترط أن تستدعي get_letter_frequencies الدالة get_frequencies داخلها للحصول على الدرجة كاملة."
     },
@@ -56,13 +56,13 @@
       "difficulty": 1,
       "prompt": "ما الدرجة التي تعطيها calculate_similarity_score لنصين متطابقين؟",
       "options": [
-        "طول النص المشترك بينهما",
         "0",
         "1",
+        "طول النص المشترك بينهما",
         "0.5 لأن الدرجة تتوزّع على النصين"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "التعليمات تقول إن الدرجة بين 0 و1، «إذا كانت الكلمات أو المستندات متطابقة فستحصل على درجة 1»، وإذا اختلفت تمامًا فستحصل على 0."
     }

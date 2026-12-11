@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الخدمة التي تجمع بيانات Lambda وAPI Gateway وDynamoDB وS3 وCloudFront في مكان واحد؟",
       "options": [
-        "Config",
         "X-Ray",
-        "CloudWatch",
-        "CloudTrail"
+        "Config",
+        "CloudTrail",
+        "CloudWatch"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«CloudWatch هي خدمة المراقبة والرصد التي تجمع البيانات من كل خدمة AWS بنيتها في هذه الدورة — Lambda وAPI Gateway وDynamoDB وS3 وCloudFront — وتمنحك مكانًا واحدًا تراقب فيه ما يجري.»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "`AWS/S3`",
         "`AWS/EC2`",
-        "`AWS/DynamoDB`",
-        "`AWS/Lambda`"
+        "`AWS/Lambda`",
+        "`AWS/DynamoDB`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«cloudwatch list-metrics \\ --namespace AWS/Lambda»"
     }

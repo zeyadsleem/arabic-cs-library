@@ -11,11 +11,11 @@
       "options": [
         "`SameSite=None` فقط بلا HttpOnly",
         "بلا أي وسوم إطلاقًا",
-        "`Secure` و`HttpOnly` فقط",
-        "`HttpOnly` و`Secure` و`SameSite=Strict`"
+        "`HttpOnly` و`Secure` و`SameSite=Strict`",
+        "`Secure` و`HttpOnly` فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يُوسَم ملف تعريف ارتباط **session (الجلسة)** بـ `HttpOnly` (لا تستطيع JavaScript قراءته)، و`Secure` (يُرسَل فقط عبر HTTPS)، و`SameSite=Strict` (لا يُرسَل في **requests (الطلبات)** عابرة الأصل).»"
     },

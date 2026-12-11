@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تحذف مجموعة سجلات CloudWatch للدالة؟",
       "options": [
-        "`aws apigatewayv2 delete-api` على نفس المنطقة",
         "`aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api`",
-        "`aws cloudwatch delete-alarm --alarm-name`",
-        "`aws lambda delete-function` مع انتظار انتهاء نسخ الحافة قبل الحذف"
+        "`aws lambda delete-function` مع انتظار انتهاء نسخ الحافة قبل الحذف",
+        "`aws apigatewayv2 delete-api` على نفس المنطقة",
+        "`aws cloudwatch delete-alarm --alarm-name`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api»"
     },
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث لمجموعة سجلات CloudWatch بعد حذفها؟",
       "options": [
-        "تُنقل إلى حساب آخر تلقائيًا عند الحذف",
         "تُؤرشف في S3 بعد 30 يومًا",
+        "تُنقل إلى حساب آخر تلقائيًا عند الحذف",
         "تعيد Lambda إنشاءها عند النشر",
         "تُحذف نهائيًا بلا أثر"
       ],

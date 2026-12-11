@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي دالة تُستخدم للنقر في الاختبار؟",
       "options": [
-        "`fireEvent.click`",
-        "`userEvent.click`",
         "`element.click`",
-        "`page.click`"
+        "`page.click`",
+        "`userEvent.click`",
+        "`fireEvent.click`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«await userEvent.click»"
     },
@@ -26,9 +26,9 @@
       "prompt": "إلى أي مقاربة بديلة تُحال الصفحة؟",
       "options": [
         "استخدام user event",
+        "استخدام snapshots",
         "استخدام Playwright",
-        "استخدام mocks",
-        "استخدام snapshots"
+        "استخدام mocks"
       ],
       "answer": [
         "0"

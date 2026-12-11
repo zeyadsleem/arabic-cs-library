@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تتيح ملفات تعريف الإعدادات؟",
       "options": [
-        "إنشاء تهيئات مختلفة وإدارتها لمشاريع أو لغات مختلفة",
         "مزامنة الاختصارات بين أجهزة الفريق",
-        "بينما تتيح تثبيت الإضافات دفعة واحدة",
-        "نسخ الإعدادات احتياطيًّا إلى السحابة"
+        "إنشاء تهيئات مختلفة وإدارتها لمشاريع أو لغات مختلفة",
+        "نسخ الإعدادات احتياطيًّا إلى السحابة",
+        "بينما تتيح تثبيت الإضافات دفعة واحدة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تتيح لك **Settings Profiles (ملفات تعريف الإعدادات)** إنشاء تهيئات مختلفة لـ Visual Studio Code وإدارتها لمشاريع أو مهام أو لغات برمجة مختلفة.»"
     },
@@ -26,9 +26,9 @@
       "prompt": "أي أمر ينشئ ملف تعريف؟",
       "options": [
         "Preferences: Create Settings Profile",
-        "Preferences: Open Settings (JSON)",
         "Preferences: Open Default Settings (JSON)",
-        "بينما الأمر هو Profiles: Import Profile"
+        "بينما الأمر هو Profiles: Import Profile",
+        "Preferences: Open Settings (JSON)"
       ],
       "answer": [
         "0"

@@ -26,12 +26,12 @@
       "prompt": "أين يوضع ملف دالة الحافة في مشروع Netlify كما في المثال؟",
       "options": [
         "src/functions/index.ts",
+        "netlify/edge-functions/index.ts",
         "public/edge-functions/index.ts في مجلد الأصول",
-        "edge/index.ts في جذر المشروع",
-        "netlify/edge-functions/index.ts"
+        "edge/index.ts في جذر المشروع"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "الخطوة الثانية تعدّل netlify/edge-functions/index.ts، ومنه يقرأ Netlify الدالة ويشغّلها على حافته."
     },
@@ -42,9 +42,9 @@
       "prompt": "كيف تقرأ بلد الزائر من سياق Netlify؟",
       "options": [
         "بـ c.env.context.geo.country",
+        "باستيراد context من jsr:@hono/netlify داخل المعالج",
         "بـ c.req.header('x-country') الذي يعبّئه Netlify تلقائيًا",
-        "بـ c.env.geo مباشرة دون تعريف أي نوع",
-        "باستيراد context من jsr:@hono/netlify داخل المعالج"
+        "بـ c.env.geo مباشرة دون تعريف أي نوع"
       ],
       "answer": [
         "0"
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يعمل خادم Netlify المحلي؟",
       "options": [
+        "8787",
         "7676",
         "8888",
-        "3000",
-        "8787"
+        "3000"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "بعد netlify dev «ادخل إلى http://localhost:8888 في متصفح الويب الخاص بك»، والنشر بـ netlify deploy --prod."
     }

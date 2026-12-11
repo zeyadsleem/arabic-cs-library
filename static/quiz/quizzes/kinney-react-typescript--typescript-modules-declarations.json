@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بأي خطأ يصطدم كل مشروع React في النهاية؟",
       "options": [
-        "«Out of memory»",
-        "«Cannot find module»",
         "«Type mismatch»",
-        "«Unexpected token»"
+        "«Cannot find module»",
+        "«Unexpected token»",
+        "«Out of memory»"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أكثر ملفات التعريف شيوعًا في React؟",
       "options": [
-        "الخاصة بالخوادم",
-        "الخاصة بالشبكة",
         "الخاصة بالأصول",
+        "الخاصة بالشبكة",
+        "الخاصة بالخوادم",
         "الخاصة بالاختبارات"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«أكثر ملفات التعريف التي ستكتبها في React شيوعًا هي الخاصة بالأصول. لا يعرف TypeScript ما الذي ينبغي فعله عند `import logo from './logo.svg'`، وعليك أن تخبره.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما الدعم المدمج في Better Auth؟",
       "options": [
-        "الشهادات الرقمية ومفاتيح SSH فقط",
-        "التفويض بلا مصادقة إطلاقًا",
         "LDAP وActive Directory فقط",
-        "البريد وكلمة المرور والدخول الاجتماعي"
+        "البريد وكلمة المرور والدخول الاجتماعي",
+        "الشهادات الرقمية ومفاتيح SSH فقط",
+        "التفويض بلا مصادقة إطلاقًا"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "يوفّر Better Auth دعمًا مدمجًا للمصادقة عبر البريد الإلكتروني وكلمة المرور ومزوّدي الدخول الاجتماعي مثل Google وGitHub وApple، ويمكن توسيعه بالإضافات."
     },
@@ -26,8 +26,8 @@
       "prompt": "كيف تُفعّل المصادقة بالبريد وكلمة المرور؟",
       "options": [
         "plugins.enabled",
-        "socialProviders.enabled",
         "advanced.enabled",
+        "socialProviders.enabled",
         "emailAndPassword.enabled"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الدالة المستخدمة للتسجيل؟",
       "options": [
-        "signIn.social",
-        "getSession",
+        "signUp.email",
         "updateUser",
-        "signUp.email"
+        "signIn.social",
+        "getSession"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "لتسجيل مستخدم جديد تُستدعى طريقة العميل signUp.email مع معلومات المستخدم، فتعيد data وerror بحسب النتيجة."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما الحدّ الأدنى لكلمة المرور افتراضيًّا؟",
       "options": [
-        "أربعة محارف",
-        "ثمانية محارف",
         "بلا حدّ",
-        "اثنا عشر محرفًا"
+        "اثنا عشر محرفًا",
+        "ثمانية محارف",
+        "أربعة محارف"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "في مثال التسجيل يُذكر أن كلمة المرور لا بد أن تكون ثمانية محارف على الأقل افتراضيًّا، وأن callbackURL اختياري للتوجيه بعد التحقّق."
     }

@@ -26,12 +26,12 @@
       "prompt": "بعد نجاح المصادقة الأساسية، كيف تُكمل معالجة الطلب على Lambda@Edge؟",
       "options": [
         "بترك المعالج ينتهي دون استدعاء أي دالة، فيكمل الطلب",
+        "بإرجاع c.text('ok') ليكمل CloudFront المعالجة تلقائيًا",
         "باستدعاء c.env.callback(null, c.env.request)",
-        "بتمرير الطلب إلى app.fetch مرة أخرى داخل المعالج",
-        "بإرجاع c.text('ok') ليكمل CloudFront المعالجة تلقائيًا"
+        "بتمرير الطلب إلى app.fetch مرة أخرى داخل المعالج"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«إذا كنت تريد إضافة المصادقة الأساسية (Basic Auth) ومواصلة معالجة الطلب بعد التحقق، يمكنك استخدام c.env.callback()»، فتُمرَّر الاستجابة null والطلب الأصلي."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "في إعداد CDK، أي نوع حدث يُربط به تطبيق الحافة؟",
       "options": [
-        "LambdaEdgeEventType.VIEWER_RESPONSE على الحافة نفسها",
-        "LambdaEdgeEventType.VIEWER_REQUEST على سلوك التوزيع",
         "API Gateway event من نوع REQUEST بلا CloudFront",
-        "LambdaEdgeEventType.ORIGIN_RESPONSE على دالة S3"
+        "LambdaEdgeEventType.ORIGIN_RESPONSE على دالة S3",
+        "LambdaEdgeEventType.VIEWER_RESPONSE على الحافة نفسها",
+        "LambdaEdgeEventType.VIEWER_REQUEST على سلوك التوزيع"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "الإعداد يضع edgeLambdas داخل defaultBehavior مع eventType: cloudfront.LambdaEdgeEventType.VIEWER_REQUEST وfunctionVersion: edgeFn.currentVersion."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما بيئة Node.js التي يدعمها Hono على Lambda@Edge؟",
       "options": [
-        "Node.js 20 أو أحدث حصرًا",
         "Node.js 16 أو أحدث",
-        "Node.js 18 أو أحدث",
-        "لا يشترط إصدارًا محددًا من Node.js"
+        "Node.js 20 أو أحدث حصرًا",
+        "لا يشترط إصدارًا محددًا من Node.js",
+        "Node.js 18 أو أحدث"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يدعم Hono منصة Lambda@Edge مع بيئة Node.js 18+»، وفي مثال CDK يُستخدم NODEJS_20_X."
     }

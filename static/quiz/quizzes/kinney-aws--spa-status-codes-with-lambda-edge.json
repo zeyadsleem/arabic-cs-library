@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعيد المسار الوهمي `/totally-fake-path` في التطبيق؟",
       "options": [
-        "404",
+        "200",
         "403",
         "500",
-        "200"
+        "404"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«فـ `/notes/abc123` يعيد 200، و`/totally-fake-path` يعيد 200، و`/admin/secret/please` يعيد 200.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "بماذا ينتهي ARN المنسوخ من الاستجابة؟",
       "options": [
-        "بـ `:v2`",
-        "بـ `:1`",
         "بـ `:LATEST`",
+        "بـ `:1`",
+        "بـ `:v2`",
         "بـ `:prod`"
       ],
       "answer": [

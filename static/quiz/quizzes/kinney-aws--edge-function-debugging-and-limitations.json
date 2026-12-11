@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين تظهر سجلات دالة Lambda@Edge التي أطلقها مستخدم في طوكيو؟",
       "options": [
+        "في مجموعة سجلات CloudWatch في `ap-northeast-1`",
         "لا تظهر إطلاقًا في أي منطقة",
-        "في `eu-west-2` الأقرب للحساب",
         "في `us-east-1` حيث تُنشر الدالة دائمًا",
-        "في مجموعة سجلات CloudWatch في `ap-northeast-1`"
+        "في `eu-west-2` الأقرب للحساب"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«فإذا أطلق مستخدم في طوكيو دالتك، ظهرت السجلات في مجموعة سجلات CloudWatch في `ap-northeast-1`.»"
     },

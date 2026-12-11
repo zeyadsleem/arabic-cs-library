@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يُوصف أداء WebAssembly؟",
       "options": [
+        "مساوٍ لـJavaScript تمامًا",
         "غير قابل للقياس",
         "قريب من الأصلي في المتصفح",
-        "أبطأ من JavaScript",
-        "مساوٍ لـJavaScript تمامًا"
+        "أبطأ من JavaScript"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«هنا يأتي WebAssembly — أداء قريب من الأصلي في المتصفح.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي لغات يمكن تجميع شيفرة إلى WASM؟",
       "options": [
+        "Java فقط",
         "PHP فقط",
         "Python فقط",
-        "Rust أو C++ أو Go",
-        "Java فقط"
+        "Rust أو C++ أو Go"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يتيح لك WebAssembly (WASM) تشغيل شيفرة مجمّعة من لغات مثل Rust أو C++ أو Go مباشرة في المتصفح بسرعات قريبة من الأصلية.»"
     }

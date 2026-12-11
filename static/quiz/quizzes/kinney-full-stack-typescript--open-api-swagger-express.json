@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
       "options": [
+        "عميل fetch جاهز",
         "اختبارات تلقائية",
         "ملف YAML للمواصفة الكاملة في المستودع",
-        "عميل fetch جاهز",
         "أنواع TypeScript المقابلة لمخططات OpenAPI"
       ],
       "answer": [
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
       "options": [
-        "SQL",
+        "XML",
         "YAML أو JSON",
-        "CSV",
-        "XML"
+        "SQL",
+        "CSV"
       ],
       "answer": [
         "1"

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يضمن فحص `.refine()`؟",
       "options": [
+        "أن `quantity` موجب",
         "أن `quantity` نص",
         "أن `quantity` اختياري",
-        "أن `quantity` عدد أولي",
-        "أن `quantity` موجب"
+        "أن `quantity` عدد أولي"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«أضف فحص `.refine()` يضمن أن quantity عدد أولي (مثل 2 و3 و5 و7 وغيرها).»"
     }

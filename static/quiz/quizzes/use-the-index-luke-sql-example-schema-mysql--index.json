@@ -10,9 +10,9 @@
       "prompt": "على أيّ إصدارٍ من MySQL اختُبرت السكربتات؟",
       "options": [
         "MySQL 4.0",
-        "MySQL 8.0",
+        "MySQL 5.7",
         "MySQL 5.1",
-        "MySQL 5.7"
+        "MySQL 8.0"
       ],
       "answer": [
         "2"

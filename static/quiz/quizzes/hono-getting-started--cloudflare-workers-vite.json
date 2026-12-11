@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "أي إضافة تمنح خادم تطوير Vite وتصييرًا من جانب الخادم على Cloudflare Workers؟",
       "options": [
-        "@hono/node-server مع خادم Vite الافتراضي وإعداده",
         "@hono/vite-dev-server وحده دون أي إضافات أخرى",
-        "@cloudflare/vite-plugin وحدها",
-        "wrangler pages dev مع إضافة React وحدها دون غيرها"
+        "@hono/node-server مع خادم Vite الافتراضي وإعداده",
+        "wrangler pages dev مع إضافة React وحدها دون غيرها",
+        "@cloudflare/vite-plugin وحدها"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يمكنك بناء تطبيق متكامل (full-stack) على Cloudflare Workers مع Vite باستخدام @cloudflare/vite-plugin»، ويُجمع في vite.config.ts مع إضافة SSR."
     },
@@ -26,8 +26,8 @@
       "prompt": "ماذا يفعل السكربت cf-typegen في هذا الإعداد؟",
       "options": [
         "ينشئ ملف wrangler.jsonc من متغيرات البيئة الموجودة",
-        "يحوّل ارتباطات KV وD1 إلى ملفات JSON للاستخدام محليًا",
         "يولّد عميل Vite لجانب المتصفح من مسارات الخادم",
+        "يحوّل ارتباطات KV وD1 إلى ملفات JSON للاستخدام محليًا",
         "يولّد واجهة CloudflareBindings لتمريرها إلى Hono"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما نقطة الدخول من جانب الخادم في بنية الدليل المذكورة؟",
       "options": [
-        "vite.config.ts مع دالة fetch تُصدَّر منها مباشرة",
         "src/index.tsx مع مُصيِّر في src/renderer.tsx",
         "src/client.ts مع مُصيِّر jsxRenderer في الملف نفسه",
+        "vite.config.ts مع دالة fetch تُصدَّر منها مباشرة",
         "public/index.html مع وسيط Hono الذي يقرأ الملفات"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "البنية تضع src/index.tsx كنقطة دخول للخادم، وsrc/renderer.tsx يعرّف renderer بـ jsxRenderer ويُركَّب على التطبيق بـ app.use(renderer)."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "كيف تُحمَّل سكربتات جانب العميل في هذا الإعداد؟",
       "options": [
-        "بوسم script عادي في HTML يُبنى بـ esbuild قبل النشر",
-        "بملف منفصل في public يُنسخ كما هو إلى الإنتاج",
+        "بمكوّن Script يشير إلى /src/client.ts ويتولى Vite تجميعه",
         "باستيراد الملف داخل renderer.tsx فيُضمَّن في حزمة الخادم",
-        "بمكوّن Script يشير إلى /src/client.ts ويتولى Vite تجميعه"
+        "بملف منفصل في public يُنسخ كما هو إلى الإنتاج",
+        "بوسم script عادي في HTML يُبنى بـ esbuild قبل النشر"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«vite-ssr-components يتيح لك تحميل سكربتات جانب العميل عبر Vite»، فيُضاف Script src='/src/client.ts' إلى المُصيِّر ويتولى Vite التجميع في التطوير والإنتاج."
     }

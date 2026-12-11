@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الملف المستخدم لتهيئة بيئة Cursor السحابية؟",
       "options": [
-        "`.cursor/environment.json`",
-        "`.cursor/rules/*.mdc`",
         "`.cursor/hooks.json`",
-        "`.devcontainer/devcontainer.json`"
+        "`.cursor/rules/*.mdc`",
+        "`.devcontainer/devcontainer.json`",
+        "`.cursor/environment.json`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«استخدم `.cursor/environment.json` للتهيئة الخاصة بالسحابة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث إذا اعتمدت التهيئة على حاسوبك المحمول؟",
       "options": [
-        "يفشل وكيل السحابة أو يختلق حلًا ملتويًا",
         "يزداد السياق فيضغط على نافذة النموذج",
         "تُلغى صلاحيات الوكيل في البيئة السحابية",
-        "يعمل أسرع لأنه لا ينتظر تثبيت الاعتماديات"
+        "يعمل أسرع لأنه لا ينتظر تثبيت الاعتماديات",
+        "يفشل وكيل السحابة أو يختلق حلًا ملتويًا"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«وإذا اعتمدت التهيئة على حاسوبك المحمول، فسيفشل وكيل السحابة أو يختلق حلًا ملتويًا.»"
     }

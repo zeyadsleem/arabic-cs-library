@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حجم هو الافتراضي؟",
       "options": [
+        "`extra-small`",
         "`medium`",
-        "`small`",
         "`large`",
-        "`extra-small`"
+        "`small`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«عندما تكون مستعدًا، يمكننا أن نمضي معًا في [حل](https://stevekinney.com/courses/storybook/adding-button-sizes-solution).»"
     }

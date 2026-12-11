@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي ملف يُستورد الصنف Character في هذا الحل؟",
       "options": [
+        "./character.js",
         "character",
-        "./character.ts",
         "../character",
-        "./character.js"
+        "./character.ts"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«import { Character } from './character.js';»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "بعد تسجيل ثلاثة وسائط تطبع start وend ثم معالج يطبع handler، ما ترتيب السطور؟",
       "options": [
+        "1 start ثم handler ثم 1 end ثم 2 start ثم 2 end ثم 3 start ثم 3 end",
         "1 start ثم 2 start ثم 3 start ثم 1 end ثم 2 end ثم 3 end ثم handler",
         "1 start ثم 2 start ثم 3 start ثم handler ثم 3 end ثم 2 end ثم 1 end",
-        "1 start ثم handler ثم 1 end ثم 2 start ثم 2 end ثم 3 start ثم 3 end",
         "3 start ثم 2 start ثم 1 start ثم handler ثم 1 end ثم 2 end ثم 3 end"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«العملية قبل next من الوسيطة (Middleware) المسجَّلة أولاً يُنفَّذ أولاً، والعملية بعد next يُنفَّذ أخيرًا»، فتخرج البدايات بترتيب التسجيل والنهايات بعكسه حول handler."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "لماذا لا تحتاج إلى try/catch حول await next() في الوسيط؟",
       "options": [
-        "لأن try/catch يمنع onError من العمل في v5",
-        "لأن next() لا يرمي أبدًا، فالخطأ يذهب إلى onError أو يصير 500",
         "لأن Hono يلغي الوسيط تلقائيًا عند أي خطأ قبل next",
-        "لأن الأخطاء تُخزَّن في c.error وتُقرأ في المعالج لا في الوسيط"
+        "لأن الأخطاء تُخزَّن في c.error وتُقرأ في المعالج لا في الوسيط",
+        "لأن try/catch يمنع onError من العمل في v5",
+        "لأن next() لا يرمي أبدًا، فالخطأ يذهب إلى onError أو يصير 500"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«فسيلتقطه hono ويمرره إما إلى دالة الاستدعاء app.onError()»، و«next() لن يرمي خطأً أبدًا»."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما شرط الوسيط كي يستدعي ما بعده؟",
       "options": [
-        "أن ينتظر next() ولا يعيد شيئًا",
+        "أن يسجَّل بـ app.get لا بـ app.use ليعمل بالترتيب",
         "أن يستدعي next() دون await ليُكمل التنفيذ في الخلفية",
-        "أن يعيد Response دائمًا بعد next() وإلا توقفت السلسلة",
-        "أن يسجَّل بـ app.get لا بـ app.use ليعمل بالترتيب"
+        "أن ينتظر next() ولا يعيد شيئًا",
+        "أن يعيد Response دائمًا بعد next() وإلا توقفت السلسلة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«البرمجيات الوسيطة - ينبغي await next() وعدم إرجاع أي شيء لاستدعاء الوسيط (Middleware) التالي، أو إرجاع Response للخروج المبكر»، بخلاف المعالج الذي يعيد Response."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "لماذا يُستخدم createMiddleware عند فصل الوسيط في ملف آخر؟",
       "options": [
-        "لأن createMiddleware تسجّل الوسيط تلقائيًا على كل المسارات",
-        "لأن app.use لا يقبل وسيطًا معرَّفًا خارج الملف نفسه",
         "لحفظ أنواع السياق وnext والوصول الآمن إلى Variables",
-        "لأنها تحوّل الوسيط إلى معالج يعيد Response بنفسه"
+        "لأنها تحوّل الوسيط إلى معالج يعيد Response بنفسه",
+        "لأن app.use لا يقبل وسيطًا معرَّفًا خارج الملف نفسه",
+        "لأن createMiddleware تسجّل الوسيط تلقائيًا على كل المسارات"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«لضمان عدم فقدان تعريفات الأنواع لـ context و next، عند فصل الوسيط (middleware)، يمكننا استخدام createMiddleware() من مصنع (factory) Hono»، ومع .use() المتسلسل تتراكم أنواع Variables."
     }

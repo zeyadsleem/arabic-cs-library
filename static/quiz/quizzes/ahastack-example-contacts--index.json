@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "أي كتاب يُنصح به عند بدء استخدام htmx؟",
       "options": [
-        "كتاب Hypermedia Systems",
-        "كتاب Refactoring UI",
+        "كتاب Design Patterns",
         "كتاب The Pragmatic Programmer",
-        "كتاب Design Patterns"
+        "كتاب Refactoring UI",
+        "كتاب Hypermedia Systems"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الكتاب الضروري: «كتاب Hypermedia Systems هو الكتاب الضروري الذي يجب أن تقرأه عندما تبدأ باستخدام htmx»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي حزمة بُني المستودع بدل حزمة الكتاب؟",
       "options": [
-        "Astro وhtmx وPocketBase",
         "React وNode مع MongoDB",
         "Django وAlpine مع PostgreSQL",
+        "Astro وhtmx وPocketBase",
         "Flask وhtmx كما في الكتاب"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "تبديل الحزمة: «أنشأت مستودعًا يتبع الكتاب باستخدام Astro و htmx بدلًا من ذلك، مع استخدام PocketBase كواجهة خلفية»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي حقول تحوي مجموعة PocketBase؟",
       "options": [
-        "id وprice وquantity وtotal",
-        "title وbody وtags وdate",
         "first وlast وphone وemail",
-        "name وrole وstatus وnotes"
+        "title وbody وtags وdate",
+        "name وrole وstatus وnotes",
+        "id وprice وquantity وtotal"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "أربعة حقول: «تحتوي مجموعة PocketBase على خمسة حقول: first وlast وphone وemail»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أي إصدار من htmx يستخدمه المستودع؟",
       "options": [
-        "لا يستخدم htmx إطلاقًا",
-        "الإصدار الرابع نفسه",
+        "الإصدار الثاني فقط",
         "الإصدار الأول",
-        "الإصدار الثاني فقط"
+        "لا يستخدم htmx إطلاقًا",
+        "الإصدار الرابع نفسه"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "إصدار أقدم: «لاحظ أن المستودع يستخدم htmx 1. والمفاهيم نفسها في htmx 4»"
     }

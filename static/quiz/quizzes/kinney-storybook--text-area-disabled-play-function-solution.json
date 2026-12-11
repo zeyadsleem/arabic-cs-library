@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما اسم القصة في المثال؟",
       "options": [
-        "`Error`",
         "`Default`",
+        "`Enabled`",
         "`Disabled`",
-        "`Enabled`"
+        "`Error`"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتحقق السطر `expect(textArea).toBeDisabled()`؟",
       "options": [
-        "أن حقل النص معطّل",
-        "أن الحقل مرئي",
+        "أن الحقل مكتوب",
         "أن الحقل فارغ",
-        "أن الحقل مكتوب"
+        "أن حقل النص معطّل",
+        "أن الحقل مرئي"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«expect(textArea).toBeDisabled»"
     }

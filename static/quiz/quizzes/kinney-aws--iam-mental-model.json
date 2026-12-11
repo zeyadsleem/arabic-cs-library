@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتطلّب الوصول بين الحسابات؟",
       "options": [
+        "سماحًا في كل من identity-based policy وresource-based policy",
         "سماحًا في identity-based فقط",
         "لا سماح على الإطلاق بين الحسابات مهما كانت السياسة",
-        "سماحًا في resource-based فقط",
-        "سماحًا في كل من identity-based policy وresource-based policy"
+        "سماحًا في resource-based فقط"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«أما resource-based policies (مثل سياسات S3 bucket) فتتفاعل مع هذا التقييم بطريقة مختلفة — ولا سيما الوصول بين الحسابات الذي يتطلّب سماحًا في كل من identity-based policy وresource-based policy.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ سياسة مُدارة يجب تجنّب استخدامها خارج مستخدم المسؤول؟",
       "options": [
-        "`AWSLambdaBasicExecutionRole`",
-        "`ReadOnlyAccess`",
         "`AdministratorAccess`",
-        "`AmazonS3ReadOnlyAccess`"
+        "`AmazonS3ReadOnlyAccess`",
+        "`AWSLambdaBasicExecutionRole`",
+        "`ReadOnlyAccess`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«تجنّب استخدام AWS managed policy `AdministratorAccess` في أي شيء عدا admin user الخاص بك.»"
     }

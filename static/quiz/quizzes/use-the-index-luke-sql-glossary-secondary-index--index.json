@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الفهرس الثانوي؟",
       "options": [
-        "فهرس على عمودين",
-        "فهرس يشير إلى فهرس عنقودي أو جدول منظَّم بالفهرس",
         "فهرس فريد على المفتاح الأساسي",
-        "جدول كومة بلا أي فهرس عليه على الإطلاق له"
+        "جدول كومة بلا أي فهرس عليه على الإطلاق له",
+        "فهرس يشير إلى فهرس عنقودي أو جدول منظَّم بالفهرس",
+        "فهرس على عمودين"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«**secondary index (الفهرس الثانوي)** فهرس يشير إلى [فهرس عنقودي](/book/use-the-index-luke/sql-glossary-clustered-index/index) (في SQL Server وMySQL/InnoDB) أو إلى [جدول منظَّم بالفهرس](/book/use-the-index-luke/sql-glossary-index-organized-table/index) (في Oracle). وبعبارة أخرى: فهرس على فهرس.»"
     }

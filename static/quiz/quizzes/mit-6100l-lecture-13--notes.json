@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي استثناء ينتج عن test[4] وtest هي [1,7,4]؟",
       "options": [
-        "NameError لأن الاسم test غير معرّف",
+        "IndexError لأن الفهرس خارج حدود القائمة",
         "ValueError لأن القيمة 4 ليست في القائمة",
         "TypeError لأن العنصر الرابع غير موجود",
-        "IndexError لأن الفهرس خارج حدود القائمة"
+        "NameError لأن الاسم test غير معرّف"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "الشريحة 3 تسجّل أن test[4] يعطي IndexError، وتعلّق بأن سببه محاولة الوصول إلى ما وراء حدود القائمة."
     },
@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "متى يُنفَّذ جسم finally في بنية try؟",
       "options": [
-        "فقط عندما يكتمل جسم try دون أي استثناء يذكر",
-        "دائمًا بعد try وelse وexcept حتى لو رفعت استثناءً",
+        "فقط عندما تكون كتلة except فارغة تمامًا من الشيفرة",
         "فقط عندما يُرفع استثناء داخل كتلة except نفسها",
-        "فقط عندما تكون كتلة except فارغة تمامًا من الشيفرة"
+        "دائمًا بعد try وelse وexcept حتى لو رفعت استثناءً",
+        "فقط عندما يكتمل جسم try دون أي استثناء يذكر"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "الشريحة 8 تقول إن finally يُنفَّذ «دائمًا بعد عبارات try وelse وexcept، حتى لو رفعت هي نفسها خطأً»، ولهذا تُستخدم لشيفرة التنظيف."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما صيغة عبارة assert كما تعرضها المحاضرة؟",
       "options": [
-        "try assert <statement> except AssertionError ثم الرسالة بعدها",
         "assert <statement> else \"message if not true\" في نهاية السطر نفسه",
-        "assert \"message if not true\" ثم الشرط في السطر الذي يليه في الملف",
-        "assert <statement that should be true>, \"message if not true\""
+        "try assert <statement> except AssertionError ثم الرسالة بعدها",
+        "assert <statement that should be true>, \"message if not true\"",
+        "assert \"message if not true\" ثم الشرط في السطر الذي يليه في الملف"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "الشريحة 13 تعرض الصيغة assert <statement that should be true>, \"message if not true\"، وتصفها بأنها أداة برمجة دفاعية توقف التنفيذ عند عدم تحقّق الافتراض."
     },
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "ما التأكيد الذي تضيفه المحاضرة إلى sum_digits؟",
       "options": [
+        "assert len(s) > 1, \"s is too short\"",
         "assert len(s) != 0, \"s is empty\"",
         "assert s != \"\", \"s has no digits\"",
-        "assert type(s) == str, \"s is not a string\"",
-        "assert len(s) > 1, \"s is too short\""
+        "assert type(s) == str, \"s is not a string\""
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "الشريحة 14 تضيف assert len(s) != 0, \"s is empty\"، لأن المواصفة تنصّ على أن s سلسلة غير فارغة، فتوقف التنفيذ إن خالفت المدخلات الافتراض."
     }

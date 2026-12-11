@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا لا يكتمل أي إعداد لـ TypeScript دونه؟",
       "options": [
-        "خادم سريع",
         "تنسيق الألوان",
+        "فحص ساكن سليم",
         "اختبارات شاملة",
-        "فحص ساكن سليم"
+        "خادم سريع"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«لا يكتمل أي إعداد لـ TypeScript دون فحص ساكن سليم.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي حزم تُثبَّت في إعداد ESLint المذكور؟",
       "options": [
-        "webpack وbabel وpostcss مع إضافاتها الرسمية",
+        "prettier وstylelint وcommitlint مع إعداد مشترك في الجذر",
         "بينما الحزم هي jest وvitest وplaywright مع إعداداتها",
         "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
-        "prettier وstylelint وcommitlint مع إعداد مشترك في الجذر"
+        "webpack وbabel وpostcss مع إضافاتها الرسمية"
       ],
       "answer": [
         "2"

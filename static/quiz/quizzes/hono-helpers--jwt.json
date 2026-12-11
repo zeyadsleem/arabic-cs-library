@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الخوارزمية الافتراضية في sign(payload, secret)؟",
       "options": [
-        "EdDSA",
         "ES256",
+        "RS256",
         "HS256",
-        "RS256"
+        "EdDSA"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما الفرق بين decode وverify؟",
       "options": [
-        "decode بلا تحقق، وverify يتحقق من التوقيع",
-        "الاثنان يتحققان، والفرق أن decode يعيد الحمولة وحدها",
         "decode يعمل على الرموز المنتهية وverify على الصالحة",
-        "decode يتحقق من التوقيع، وverify يفك الترميز فقط"
+        "الاثنان يتحققان، والفرق أن decode يعيد الحمولة وحدها",
+        "decode يتحقق من التوقيع، وverify يفك الترميز فقط",
+        "decode بلا تحقق، وverify يتحقق من التوقيع"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تفك هذه الدالة ترميز رمز JWT دون إجراء التحقق من التوقيع»، بينما verify «تضمن عدم تغيير الرمز وتتحقق من الصلاحية فقط إذا أضفت تحقق الحمولة»."
     },
@@ -42,9 +42,9 @@
       "prompt": "أي المطالبات تُفحص عند التحقق من الحمولة؟",
       "options": [
         "header وpayload وsignature كلها",
-        "exp وnbf فقط دون بقية المطالبات",
+        "exp وsub وrole وscope وjti",
         "exp وnbf وiat وiss وaud",
-        "exp وsub وrole وscope وjti"
+        "exp وnbf فقط دون بقية المطالبات"
       ],
       "answer": [
         "2"
@@ -58,12 +58,12 @@
       "prompt": "أي نوع خطأ يشير إلى أن الرمز قد انتهت صلاحيته؟",
       "options": [
         "JwtTokenNotBefore",
-        "JwtTokenExpired",
+        "JwtTokenIssuedAt",
         "JwtTokenInvalid",
-        "JwtTokenIssuedAt"
+        "JwtTokenExpired"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«JwtTokenExpired: يشير إلى أن الرمز (token) قد انتهت صلاحيته»، أما NotBefore فللاستخدام قبل الوقت وIssuedAt لادّعاء iat غير الصحيح."
     }

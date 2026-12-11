@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي صنف يغيّر لون الإطار عند قيمة غير صالحة؟",
       "options": [
-        "`disabled:bg-gray-100`",
         "`placeholder:italic`",
-        "`invalid:outline-red-500`",
-        "`outline-slate-400`"
+        "`disabled:bg-gray-100`",
+        "`outline-slate-400`",
+        "`invalid:outline-red-500`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«class=\"rounded-md bg-white px-3 py-1.5 outline-2 outline-slate-400 invalid:outline-red-500»"
     },

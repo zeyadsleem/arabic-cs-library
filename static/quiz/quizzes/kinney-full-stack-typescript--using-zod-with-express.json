@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الصيغة المفضّلة للبريد في Zod v4؟",
       "options": [
-        "`z.string().email()`",
-        "`z.format('email')`",
         "`z.mail()`",
-        "`z.email()`"
+        "`z.format('email')`",
+        "`z.email()`",
+        "`z.string().email()`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«في Zod v4، يُفضَّل استخدام `z.email()` بدلًا من `z.string().email()`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ دالة تحافظ على سلوك v3 الأكثر تسامحًا مع uuid؟",
       "options": [
-        "`z.guid()`",
-        "`z.string()`",
+        "`z.uuid()`",
         "`z.id()`",
-        "`z.uuid()`"
+        "`z.string()`",
+        "`z.guid()`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«فاستخدم `z.guid()` للحصول على السلوك المتوافق مع v3.»"
     }

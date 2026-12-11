@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي استيفاء يعزّز Tailwind 4 التدرّجات؟",
       "options": [
-        "LAB",
-        "RGB",
         "OKLCH",
-        "HSL"
+        "RGB",
+        "HSL",
+        "LAB"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«يعزّز Tailwind 4 التدرّجات باستيفاء OKLCH لانتقالات أكثر سلاسة والقدرة على تحريك مواضع التدرّج.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي لون يبدأ التدرّج في المثال؟",
       "options": [
-        "`from-pink-500`",
         "`from-purple-500`",
-        "`to-blue-500`",
-        "`from-blue-500`"
+        "`from-blue-500`",
+        "`from-pink-500`",
+        "`to-blue-500`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«class=\"bg-linear-to-r from-blue-500»"
     }

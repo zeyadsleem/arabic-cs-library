@@ -10,9 +10,9 @@
       "prompt": "ماذا يفقد المستخدمون عند التغيّر الفجائي للصفحة؟",
       "options": [
         "السرعة فيرون الصفحة الجديدة بعد ثوانٍ",
-        "بينما يفقدون إمكانية الرجوع إلى الصفحة السابقة",
+        "الحالة فيفقدون البيانات التي كتبوها",
         "السياق فلا يرون كيف ترتبط الصفحة القديمة بالجديدة",
-        "الحالة فيفقدون البيانات التي كتبوها"
+        "بينما يفقدون إمكانية الرجوع إلى الصفحة السابقة"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الواجهة التي تجلب انتقالات سلسة إلى الويب؟",
       "options": [
-        "View Transitions API",
         "Navigation API",
-        "Speculation Rules API",
-        "Resource Preloading API"
+        "View Transitions API",
+        "Resource Preloading API",
+        "Speculation Rules API"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«والآن، تجلب واجهة انتقالات العرض (View Transitions API) القوة نفسها إلى الويب.»"
     }

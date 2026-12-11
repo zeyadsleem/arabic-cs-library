@@ -9,9 +9,9 @@
       "difficulty": 4,
       "prompt": "أي الترويسات تُحتفظ بها استجابة 304 افتراضيًا؟",
       "options": [
+        "Set-Cookie وContent-Type وETag وDate",
         "كل ترويسات استجابة 200 كما هي دون استثناء",
         "ETag وLast-Modified وContent-Length فقط",
-        "Set-Cookie وContent-Type وETag وDate",
         "Cache-Control وDate وETag وExpires وVary"
       ],
       "answer": [
@@ -25,9 +25,9 @@
       "difficulty": 4,
       "prompt": "ماذا يفعل الخيار weak عند ضبطه على true؟",
       "options": [
+        "يمنع إرجاع 304 نهائيًا",
         "يحذف ترويسة ETag من الاستجابة",
         "يخزّن البصمة في الذاكرة بدل الاستجابة",
-        "يمنع إرجاع 304 نهائيًا",
         "يضيف w/ إلى بادئة قيمة ETag"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "أي خوارزمية تستخدم لتوليد البصمة افتراضيًا، وما نوع الوسيط؟",
       "options": [
-        "SHA-1، وتستقبل الجسم كـ Uint8Array وتعيد ArrayBuffer",
         "لا خوارزمية افتراضية، بل يجب تمرير generateDigest دائمًا",
         "SHA-256، وتستقبل Response كاملًا وتعيد Headers",
-        "MD5، وتستقبل الجسم كنص وتعيد سلسلة hex"
+        "MD5، وتستقبل الجسم كنص وتعيد سلسلة hex",
+        "SHA-1، وتستقبل الجسم كـ Uint8Array وتعيد ArrayBuffer"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«دالة مخصّصة لتوليد البصمة (digest). افتراضياً، تستخدم SHA-1. تُستدعى هذه الدالة مع جسم الاستجابة (response body) كـ Uint8Array ويجب أن تُعيد قيمة تجزئة (hash) كـ ArrayBuffer»."
     },
@@ -58,12 +58,12 @@
       "prompt": "كيف تضيف ترويسة مخصّصة إلى استجابة 304؟",
       "options": [
         "بإضافة الترويسة داخل المعالج قبل etag()",
-        "بضبط weak على true لتُحفظ كل الترويسات",
         "بتعيين generateDigest إلى دالة تعيد الترويسة",
-        "بتمريرها في retainedHeaders"
+        "بتمريرها في retainedHeaders",
+        "بضبط weak على true لتُحفظ كل الترويسات"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«إذا أردت إضافة الترويسة (header) التي تُرسَل، يمكنك استخدام retainedHeaders الخيار و RETAINED_304_HEADERS متغيّر مصفوفة النصوص»، مثل ['x-message', ...RETAINED_304_HEADERS]."
     }

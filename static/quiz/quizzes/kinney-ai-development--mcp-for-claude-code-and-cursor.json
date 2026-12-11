@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يعامل توثيق Claude Code ناقلة SSE؟",
       "options": [
-        "كناقلة وحيدة متاحة للخوادم المحلية",
-        "كأنها غير مدعومة في أي إصدار",
         "كأنها مهجورة مع أنها ما زالت مدعومة",
+        "كأنها غير مدعومة في أي إصدار",
+        "كناقلة وحيدة متاحة للخوادم المحلية",
         "كناقلة موصى بها للخوادم البعيدة الجديدة"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«ولا يزال Claude Code يدعم SSE، لكن توثيقه يعامل SSE كأنها مهجورة.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أيّ مسارات OAuth يدعمها Claude Code من سطر الأوامر؟",
       "options": [
-        "`claude mcp oauth` و`claude mcp token`",
-        "`claude auth` و`claude auth refresh`",
         "لا يدعم OAuth من سطر الأوامر إطلاقًا",
+        "`claude auth` و`claude auth refresh`",
+        "`claude mcp oauth` و`claude mcp token`",
         "`claude mcp login` و`claude mcp logout`"
       ],
       "answer": [

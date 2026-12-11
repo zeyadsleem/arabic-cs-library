@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ الأذونات يجب أن تسمح بها السياسة في سير العمل؟",
       "options": [
-        "لا أذونات مطلوبة لأن اتحاد OIDC يمنح صلاحيات الكتابة والإبطال تلقائيًا عند التشغيل",
         "`s3:*` على كل الموارد دون تحديد",
-        "`iam:*` فقط لتوليد المفاتيح",
-        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation`"
+        "لا أذونات مطلوبة لأن اتحاد OIDC يمنح صلاحيات الكتابة والإبطال تلقائيًا عند التشغيل",
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation`",
+        "`iam:*` فقط لتوليد المفاتيح"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«تحقّق من أن السياسة تسمح بـ `s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation` على الموارد الصحيحة.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يعرض مخرَج `aws s3 sync`؟",
       "options": [
-        "سجل الأخطاء",
         "الشهادات المنتهية",
+        "قائمة التوزيعات",
         "الملفات المرفوعة والمحذوفة",
-        "قائمة التوزيعات"
+        "سجل الأخطاء"
       ],
       "answer": [
         "2"

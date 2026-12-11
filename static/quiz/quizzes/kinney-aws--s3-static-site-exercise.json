@@ -10,12 +10,12 @@
       "prompt": "بأيّ أمر تتحقق من ظهور الحاوية في القائمة؟",
       "options": [
         "`aws s3api put-public-access-block`",
+        "`aws s3 sync`",
         "`aws s3 ls --region us-east-1`",
-        "`aws s3api get-bucket-policy`",
-        "`aws s3 sync`"
+        "`aws s3api get-bucket-policy`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«شغّل `aws s3 ls --region us-east-1` وتأكد من ظهور bucket في القائمة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم ملفًا يجب أن ترى عند سرد محتوى الحاوية؟",
       "options": [
-        "ملف واحد فقط هو index.html",
-        "ملفان فقط",
         "عشرة ملفات كاملة",
-        "الملفات الأربعة كلها"
+        "ملفان فقط",
+        "الملفات الأربعة كلها",
+        "ملف واحد فقط هو index.html"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«شغّل `aws s3 ls s3://my-frontend-app-assets/ --region us-east-1` وتأكد من رؤية الملفات الأربعة كلها»"
     }

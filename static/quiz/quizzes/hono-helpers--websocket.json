@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يلزم لتفعيل WebSocket على Node.js؟",
       "options": [
-        "كائن websocket يُصدَّر مع التطبيق كما في Bun",
         "لا شيء، فالدعم مدمج في @hono/node-server وحده",
-        "حزمة @hono/node-ws التي لم تُهمَل بعد",
-        "حزمة ws وWebSocketServer بـ noServer"
+        "كائن websocket يُصدَّر مع التطبيق كما في Bun",
+        "حزمة ws وWebSocketServer بـ noServer",
+        "حزمة @hono/node-ws التي لم تُهمَل بعد"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«على Node.js، دعم WebSocket مدمج في @hono/node-server»، ويُثبَّت ws ثم يُنشأ WebSocketServer({ noServer: true }) ويُمرَّر عبر خيار websocket، و«@hono/node-ws مهمَل»."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي الأحداث لا يدعمه Cloudflare Workers حاليًا؟",
       "options": [
-        "onClose",
+        "onError",
         "onMessage",
-        "onOpen",
-        "onError"
+        "onClose",
+        "onOpen"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "الأحداث المتاحة onOpen وonMessage وonClose وonError، والملاحظة: «onOpen - حاليًا، لا يدعمه Cloudflare Workers»."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "لماذا قد يحدث خطأ عند الجمع بين وسيط يعدّل الترويسات وupgradeWebSocket؟",
       "options": [
+        "لأن upgradeWebSocket يغيّر الترويسات داخليًا",
         "لأن onMessage يعمل بعد إرسال الترويسات فيتجاهلها",
         "لأن CORS يحذف ترويسة Upgrade قبل الترقية",
-        "لأن الوسائط لا تعمل على مسارات WebSocket إطلاقًا",
-        "لأن upgradeWebSocket يغيّر الترويسات داخليًا"
+        "لأن الوسائط لا تعمل على مسارات WebSocket إطلاقًا"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«إذا استخدمت وسيطًا يعدل الترويسات (مثل تطبيق CORS) على مسار يستخدم WebSocket Helper، فقد تواجه خطأً يفيد بأنه لا يمكنك تعديل الترويسات غير القابلة للتغيير (immutable headers). هذا لأن upgradeWebSocket() يغيّر أيضًا الترويسات داخليًا»."
     },
@@ -57,10 +57,10 @@
       "difficulty": 4,
       "prompt": "كيف تحصل على كائن WebSocket في العميل بوضع RPC؟",
       "options": [
-        "باستدعاء new WebSocket() على مسار التطبيق",
-        "بتصدير نوع التطبيق ثم client.ws.$ws() من hc",
         "بتمرير upgradeWebSocket إلى hc في العميل",
-        "بتصدير websocket من ملف الخادم واستيراده في العميل"
+        "بتصدير نوع التطبيق ثم client.ws.$ws() من hc",
+        "بتصدير websocket من ملف الخادم واستيراده في العميل",
+        "باستدعاء new WebSocket() على مسار التطبيق"
       ],
       "answer": [
         "1"

@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث بلا `strictVersion`؟",
       "options": [
-        "يُلغى المشاركة كليًا",
+        "يُثبَّت الإصدار الأقدم دائمًا بلا أي تحذير في الطرفية له",
         "يُستخدم أعلى تطابق دلالي وقد تحصل الوحدة البعيدة على React 18",
         "يفشل البناء في وقت الترجمة",
-        "يُثبَّت الإصدار الأقدم دائمًا بلا أي تحذير في الطرفية له"
+        "يُلغى المشاركة كليًا"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإضافة الأصلية المدمجة في webpack 5 لاتحاد الوحدات؟",
       "options": [
+        "`webpack.container.ModuleFederationPlugin`",
         "`federation-webpack`",
         "`ModuleFederationPluginV2`",
-        "`@module-federation/enhanced`",
-        "`webpack.container.ModuleFederationPlugin`"
+        "`@module-federation/enhanced`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«يملك webpack 5 الإضافة الأصلية المدمجة `webpack.container.ModuleFederationPlugin`.»"
     }

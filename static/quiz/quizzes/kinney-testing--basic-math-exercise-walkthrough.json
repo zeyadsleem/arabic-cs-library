@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هذه الصفحة؟",
       "options": [
+        "مرجع مختصر لدوالّ Vitest المستعملة في القسم كله",
         "جولة عملية لتمرين نهاية القسم",
         "ملخّص نظري لمفاهيم المطابقات في نهاية القسم",
-        "مرجع مختصر لدوالّ Vitest المستعملة في القسم كله",
         "قائمة بأخطاء شائعة في كتابة أوّل اختبار وكيف تتجنّبها"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«إليك جولة عملية لتمرين نهاية القسم الخاص بـ [تنفيذ بعض الاختبارات الأساسية]»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "في أي ملف تُضاف اختبارات subtract؟",
       "options": [
-        "examples/basic-math/src/arithmetic.test.js",
         "examples/math/test.js",
         "src/arithmetic.test.js",
-        "examples/basic-math/src/calculator.js"
+        "examples/basic-math/src/calculator.js",
+        "examples/basic-math/src/arithmetic.test.js"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أضف اختبارات للدالة `subtract` في `examples/basic-math/src/arithmetic.test.js`:»"
     }

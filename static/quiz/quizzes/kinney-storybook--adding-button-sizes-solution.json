@@ -10,12 +10,12 @@
       "prompt": "ما الحجم الافتراضي في توقيع المكوّن؟",
       "options": [
         "`small`",
-        "`large`",
         "`medium`",
-        "`extra-small`"
+        "`extra-small`",
+        "`large`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«export const Button = ({ variant = 'primary', size»"
     },
@@ -26,8 +26,8 @@
       "prompt": "أي دالة تدمج أصناف الأنماط؟",
       "options": [
         "`twMerge`",
-        "`styled`",
         "`cva`",
+        "`styled`",
         "`clsx`"
       ],
       "answer": [

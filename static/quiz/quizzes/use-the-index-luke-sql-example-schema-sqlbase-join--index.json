@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "لأيّ قاعدة بيانات كُتبت شيفرة `create` و`insert` في هذا القسم؟",
       "options": [
-        "SQL Server",
         "PostgreSQL",
         "Gupta/Unify SQLBase",
-        "MySQL"
+        "MySQL",
+        "SQL Server"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات Gupta/Unify SQLBase.»"
     }

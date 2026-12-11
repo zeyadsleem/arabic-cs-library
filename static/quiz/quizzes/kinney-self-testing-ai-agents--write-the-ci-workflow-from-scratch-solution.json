@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإذن الوحيد الذي يطلبه سير العمل؟",
       "options": [
-        "لا أذونات",
-        "`packages: read`",
         "`contents: write`",
-        "`contents: read`"
+        "لا أذونات",
+        "`contents: read`",
+        "`packages: read`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«افتح `.github/workflows/main.yml`. يعمل سير العمل عند كل `push` و`pull_request` ويطلب فقط `contents: read`.»"
     }

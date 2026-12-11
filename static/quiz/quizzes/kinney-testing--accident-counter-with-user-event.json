@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الفرق بين `fireEvent` و`userEvent`؟",
       "options": [
-        "`userEvent` يطلق الأحداث مباشرة بينما `fireEvent` يحاكي التأخير بين الضغطات",
-        "الاثنان متطابقان، والفرق في الاسم وحده بحسب إصدار المكتبة المستعمل",
         "`fireEvent` يعمل في المتصفّح الحقيقي بينما `userEvent` يعمل في بيئة معزولة",
-        "`fireEvent` يطلق الأحداث مباشرة ولا يحاكي سلوك المستخدم بواقعية"
+        "`fireEvent` يطلق الأحداث مباشرة ولا يحاكي سلوك المستخدم بواقعية",
+        "`userEvent` يطلق الأحداث مباشرة بينما `fireEvent` يحاكي التأخير بين الضغطات",
+        "الاثنان متطابقان، والفرق في الاسم وحده بحسب إصدار المكتبة المستعمل"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يطلق `fireEvent` الأحداث مباشرة على عناصر DOM، لكنه لا يحاكي سلوك المستخدم بواقعية `userEvent`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حدث يُستخدم في الشيفرة؟",
       "options": [
-        "`userEvent.click`",
-        "`userEvent.type`",
+        "`fireEvent.change`",
         "`fireEvent.click`",
-        "`fireEvent.change`"
+        "`userEvent.type`",
+        "`userEvent.click`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«await userEvent.click»"
     }

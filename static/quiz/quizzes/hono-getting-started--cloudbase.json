@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يستمع تطبيق Hono في دوال HTTP على CloudBase؟",
       "options": [
-        "9000، وهو المنفذ الذي تتطلّبه CloudBase",
         "3000، وهو المنفذ الافتراضي لكل قوالب Hono",
+        "9000، وهو المنفذ الذي تتطلّبه CloudBase",
         "8080، وهو المنفذ الذي يحدده scf_bootstrap",
         "8787، وهو منفذ wrangler في Cloudflare Workers"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تتطلّب CloudBase HTTP Cloud Functions المنفذ 9000»، فيُمرَّر serve({ fetch: app.fetch, port: 9000 }) من @hono/node-server."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "لماذا لا تحتاج محوّلًا خاصًا لـ Hono على CloudBase؟",
       "options": [
-        "لأن CloudBase يوفّر محوّلًا مدمجًا في نواة Hono تلقائيًا",
         "لأن scf_bootstrap يحوّل الطلبات إلى صيغة يفهمها Hono",
-        "لأن الدالة تعمل كعملية Node.js عادية",
-        "لأن Hono يعمل على CloudBase عبر معايير الويب دون خادم"
+        "لأن CloudBase يوفّر محوّلًا مدمجًا في نواة Hono تلقائيًا",
+        "لأن Hono يعمل على CloudBase عبر معايير الويب دون خادم",
+        "لأن الدالة تعمل كعملية Node.js عادية"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«دوال HTTP السحابية يعمل كعملية Node.js عادية (plain process)»، و«@hono/node-server يعمل كما هو. لا حاجة لمحوّل (adapter) Hono إضافي»."
     },
@@ -41,10 +41,10 @@
       "difficulty": 4,
       "prompt": "ما الذي يجب أن يكون في ملف scf_bootstrap؟",
       "options": [
-        "ملف JavaScript يصدّر handler على نمط AWS Lambda",
-        "سكربت bash يشغّل Node على dist/index.js",
         "ملف JSON يصف المنفذ والذاكرة المهيأة للدالة",
-        "سكربت bash يشغّل npm run dev داخل بيئة CloudBase"
+        "سكربت bash يشغّل Node على dist/index.js",
+        "سكربت bash يشغّل npm run dev داخل بيئة CloudBase",
+        "ملف JavaScript يصدّر handler على نمط AWS Lambda"
       ],
       "answer": [
         "1"
@@ -58,12 +58,12 @@
       "prompt": "ما الأمر الذي ينشر دالة HTTP على CloudBase؟",
       "options": [
         "cdk deploy مع نوع الدالة HTTP داخل AWS",
-        "tcb fn deploy <function-name> --httpFn",
         "func azure functionapp publish <name>",
+        "tcb fn deploy <function-name> --httpFn",
         "s deploy -y من serverless-devs إلى Alibaba Cloud"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«ابنِ التطبيق، ثم انشر دالة HTTP (Node.js 20.19) باستخدام CloudBase CLI» بالأمر tcb fn deploy مع --httpFn."
     }

@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "بأي لغة بُني العميل والخادم؟",
       "options": [
-        "Flow",
         "Python",
-        "JavaScript دون أنواع",
-        "TypeScript"
+        "Flow",
+        "TypeScript",
+        "JavaScript دون أنواع"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "صُمّم Better Auth ليكون آمنًا من حيث الأنواع، وبُني كل من العميل والخادم باستخدام TypeScript ما يتيح استنتاج الأنواع بسهولة."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الوضع الذي يُوصى بتمكينه؟",
       "options": [
+        "وضع التصحيح",
         "وضع التطوير",
         "الوضع الصارم",
-        "الوضع السريع",
-        "وضع التصحيح"
+        "الوضع السريع"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "صُمّم Better Auth ليعمل مع الوضع الصارم في TypeScript، ويُوصى بتمكين strict في ملف تكوين TypeScript، وإن لم يمكن فتمكين strictNullChecks."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الخاصية المستخدمة لاستنتاج الأنواع؟",
       "options": [
-        "$Types",
-        "infer",
         "typeof",
-        "$Infer"
+        "infer",
+        "$Infer",
+        "$Types"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "يقدّم كل من SDK العميل والخادم أنواعًا يمكن استنتاجها باستخدام الخاصية $Infer، ويمكن للإضافات توسيع الأنواع الأساسية مثل User وSession ثم استنتاجها بها."
     },

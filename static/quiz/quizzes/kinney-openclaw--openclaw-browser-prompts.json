@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفترض هذه الطلبات؟",
       "options": [
-        "أن الوكيل بلا أدوات",
         "أن المتصفح مُهيّأ بالفعل",
+        "أن الوكيل بلا أدوات",
         "أن البوابة محلية",
         "أن الشبكة معطّلة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تفترض هذه الطلبات أن المتصفح مُهيّأ بالفعل.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم مستودعًا يطلب الطلب النموذجي؟",
       "options": [
-        "عشرة",
+        "ثلاثة",
         "خمسة",
-        "عشرون",
-        "ثلاثة"
+        "عشرة",
+        "عشرون"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«Find the 10 most interesting repositories related to AI agents, developer tooling, or automation.»"
     }

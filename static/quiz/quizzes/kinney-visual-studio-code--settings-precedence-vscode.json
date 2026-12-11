@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تُخزَّن إعدادات المستخدم على Windows؟",
       "options": [
+        "%LOCALAPPDATA%\\Code\\settings.json",
         "%APPDATA%\\Code\\User\\settings.json",
-        "~/.vscode/settings.json",
         "C:\\Program Files\\Code\\settings.json",
-        "%LOCALAPPDATA%\\Code\\settings.json"
+        "~/.vscode/settings.json"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«Windows: %APPDATA%\\Code\\User\\settings.json»"
     }

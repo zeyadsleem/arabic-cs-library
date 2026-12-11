@@ -10,12 +10,12 @@
       "prompt": "ماذا يقول العامل السادس؟",
       "options": [
         "قرص مشترك بين العمليات",
-        "process بلا state",
         "ذاكرة مشتركة بين النسخ",
+        "process بلا state",
         "process واحدة دائمة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "العامل السادس: نفّذ تطبيقك كـ process أو أكثر بلا state، لا تحتفظ بشيء بين طلب وطلب، وكل ما يجب أن يبقى يذهب إلى backing service معلّقة."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما خرق صريح للعامل السادس؟",
       "options": [
-        "الـ process القابلة للإقلاع",
-        "الـ logging إلى stdout",
+        "الـ config في البيئة",
         "sticky session",
-        "الـ config في البيئة"
+        "الـ process القابلة للإقلاع",
+        "الـ logging إلى stdout"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "حين تخزّن الـ session الدخول في ذاكرة process ثم توسّعها إلى ثلاث خلف الـ load balancer فيُطرد المستخدم، والحلّ الملتوِي أن يثبّته موازن الحمل على نسخة: هذه هي الـ sticky session، والوثيقة ترفضها رفضًا صريحًا."
     },

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الفكرة الشائعة في كل تطبيق تقريبًا؟",
       "options": [
-        "أن الرابط قد يبدو كزرّ",
+        "أن القصص لا تفيد",
         "أن الأنواع تُحذف",
         "أن الأزرار غير ضرورية",
-        "أن القصص لا تفيد"
+        "أن الرابط قد يبدو كزرّ"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«في كل تطبيق تقريبًا عملت عليه توجد فكرة أن الرابط قد يبدو كزرّ.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم نوع الخصائص في المثال؟",
       "options": [
+        "`LinkProps`",
         "`VariantProps`",
         "`ButtonOrLinkProps`",
-        "`ButtonProps`",
-        "`LinkProps`"
+        "`ButtonProps`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«export const Button = ({ variant = 'primary', size = 'medium', ...props }: ButtonOrLinkProps»"
     }

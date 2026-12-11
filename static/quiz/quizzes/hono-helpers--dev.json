@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تعرف اسم الموجّه المستخدم في تطبيقك؟",
       "options": [
+        "بـ showRoutes(app) دون خيارات",
         "بـ getRuntimeKey() من hono/adapter",
-        "بـ getRouterName(app) من hono/dev",
         "بـ app.router.name بعد إنشاء التطبيق",
-        "بـ showRoutes(app) دون خيارات"
+        "بـ getRouterName(app) من hono/dev"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يمكنك الحصول على اسم الموجِّه (router) المستخدَم حالياً عبر getRouterName()»، ويُطبع ناتج console.log(getRouterName(app))."
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الذي تطبعه showRoutes(app, { verbose: true })؟",
       "options": [
-        "أسماء الموجّهات المدعومة وترتيب اختيارها",
+        "قائمة الوسائط المدمجة المتاحة في Hono",
         "المسارات المسجّلة مع معلومات مفصّلة",
         "سجل الطلبات الواردة أثناء التشغيل",
-        "قائمة الوسائط المدمجة المتاحة في Hono"
+        "أسماء الموجّهات المدعومة وترتيب اختيارها"
       ],
       "answer": [
         "1"
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "تطبيق مبنى بـ basePath('/v1') فيه GET /posts وGET /posts/:id وPOST /posts. ماذا تعرض showRoutes؟",
       "options": [
-        "المسار /v1 وحده لأن البادئة تجمع المسارات تحته",
-        "GET /posts وGET /posts/:id وPOST /posts دون البادئة",
         "المسارات مع أسماء الموجّهات بدلًا من الطرق",
-        "GET /v1/posts وGET /v1/posts/:id وPOST /v1/posts"
+        "GET /v1/posts وGET /v1/posts/:id وPOST /v1/posts",
+        "GET /posts وGET /posts/:id وPOST /posts دون البادئة",
+        "المسار /v1 وحده لأن البادئة تجمع المسارات تحته"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "المخرجات المذكورة في الصفحة تبدأ بالبادئة: GET /v1/posts ثم GET /v1/posts/:id ثم POST /v1/posts."
     },
@@ -57,10 +57,10 @@
       "difficulty": 2,
       "prompt": "من أي مسار تُستورد getRouterName وshowRoutes؟",
       "options": [
-        "من hono/utils",
+        "من hono/adapter",
         "من hono/dev",
-        "من hono/factory",
-        "من hono/adapter"
+        "من hono/utils",
+        "من hono/factory"
       ],
       "answer": [
         "1"

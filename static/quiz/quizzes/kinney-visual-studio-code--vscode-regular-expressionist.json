@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "في أي مستودع توجد الشيفرة القالبية الجاهزة؟",
       "options": [
-        "`webview-demo`",
         "`regex-examples`",
-        "`vscode-examples`",
-        "`vscode-samples`"
+        "`vscode-samples`",
+        "`webview-demo`",
+        "`vscode-examples`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«لدينا بعض الشيفرة القالبية الجاهزة في مجلد `regular-expressionist` في مستودع `vscode-examples`.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "ماذا يفعله الخيار enableScripts في هذا العرض؟",
       "options": [
-        "يعطّل الحماية من الشيفرة داخل الإطار",
-        "بينما يحدّد لغة العرض الافتراضية للمستند",
         "يمكّن تحميل الصور من مصادر خارجية",
+        "بينما يحدّد لغة العرض الافتراضية للمستند",
+        "يعطّل الحماية من الشيفرة داخل الإطار",
         "يمكّن JavaScript في عرض الويب"
       ],
       "answer": [

@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما البروتوكولان المدعومان مدمجًا؟",
       "options": [
-        "SAML 2.0 وLDAP المدمجان",
-        "Kerberos وNTLM للشبكات",
         "SOAP وXML-RPC للخدمات",
-        "OAuth 2.0 وOpenID Connect"
+        "OAuth 2.0 وOpenID Connect",
+        "Kerberos وNTLM للشبكات",
+        "SAML 2.0 وLDAP المدمجان"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "يأتي Better Auth بدعم مدمج لـOAuth 2.0 وOpenID Connect، وهذا يتيح مصادقة المستخدمين عبر مزوّدين شائعين مثل Google وFacebook وGitHub."
     },
@@ -26,12 +26,12 @@
       "prompt": "ماذا تحتاج لتمكين مزوّد اجتماعي؟",
       "options": [
         "شهادة TLS",
+        "مفتاح SSH",
         "اسم المستخدم وكلمة المرور",
-        "clientId وclientSecret",
-        "مفتاح SSH"
+        "clientId وclientSecret"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "لتمكين مزوّد اجتماعي تحتاج إلى توفير clientId وclientSecret الخاصّين بالمزوّد، ثم تُضاف في كائن socialProviders ضمن إعدادات المصادقة."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الحلّ لمزوّد غير مدعوم مباشرة؟",
       "options": [
-        "إضافة OAuth العامة",
-        "كتابة بروتوكول جديد",
         "تغيير قاعدة البيانات",
-        "إلغاء المصادقة"
+        "إلغاء المصادقة",
+        "كتابة بروتوكول جديد",
+        "إضافة OAuth العامة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "إذا لم يكن المزوّد الذي تريده مدعومًا مباشرة يمكنك استخدام إضافة OAuth العامة للتكاملات المخصّصة."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما الدالة المستخدمة لتسجيل الدخول الاجتماعي؟",
       "options": [
+        "signOut",
         "getSession",
         "signUp.email",
-        "signIn.social",
-        "signOut"
+        "signIn.social"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "لتسجيل الدخول بمزوّد اجتماعي تُستخدم الدالة signIn.social مع authClient أو auth.api للاستخدام من جانب الخادم، فتمرّر إليها معرّف المزوّد."
     }

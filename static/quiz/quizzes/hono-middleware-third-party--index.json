@@ -10,8 +10,8 @@
       "prompt": "ما الذي يجعل الوسيطة من طرف ثالث؟",
       "options": [
         "أنها غير مضمّنة في حزمة Hono",
-        "أنها مكتوبة بلغة أخرى غير TypeScript",
         "أنها تُركَّب بعد الوسائط المدمجة دائمًا",
+        "أنها مكتوبة بلغة أخرى غير TypeScript",
         "أنها تُنشر على JSR دون npm"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي الوسائط تنتمي إلى المراقبة والتتبع في القائمة؟",
       "options": [
-        "Sentry وOpenTelemetry",
-        "oRPC وtRPC وGraphQL Server",
         "Zod وValibot وTypeBox",
-        "Scalar وSwagger UI"
+        "Scalar وSwagger UI",
+        "Sentry وOpenTelemetry",
+        "oRPC وtRPC وGraphQL Server"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "تحت «المراقبة / التتبع» تُسرد Apitally وHighlight.io وLogTape وOpenTelemetry و«مقاييس Prometheus» وSentry وPino."
     },
@@ -42,9 +42,9 @@
       "prompt": "أي مجموعة كلها مدقّقات (validators) كما في القائمة؟",
       "options": [
         "Zod وValibot وArkType",
+        "Sentry وPrometheus وLogTape",
         "GlideMQ وIntlayer وStitchAPI",
-        "Qwik City وReact Renderer",
-        "Sentry وPrometheus وLogTape"
+        "Qwik City وReact Renderer"
       ],
       "answer": [
         "0"
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "أي الوسائط تُصنَّف خادمًا أو مهايئًا؟",
       "options": [
-        "GraphQL Server وoRPC وtRPC",
+        "Pino وLogTape وHighlight.io",
         "Swagger UI وScalar ومحرّر Swagger",
-        "tsyringe وInferDI وHono Simple DI",
-        "Pino وLogTape وHighlight.io"
+        "GraphQL Server وoRPC وtRPC",
+        "tsyringe وInferDI وHono Simple DI"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "تحت «الخادم / المهايئ» تُسرد خادم GraphQL وoRPC وخادم tRPC وmcp-use، أما Swagger وScalar فتحت OpenAPI والأدوات المساعدة تضم DI وغيرها."
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "في أي منطقة يجب أن تكون شهادات CloudFront؟",
       "options": [
-        "`us-west-2`",
-        "أي منطقة",
         "منطقة التوزيع",
-        "`us-east-1`"
+        "`us-east-1`",
+        "أي منطقة",
+        "`us-west-2`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«شهادات CloudFront **يجب** أن تكون في `us-east-1`.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أيّ نطاقات فرعية تُذكر كأمثلة قد تحتاجها؟",
       "options": [
-        "`dev` و`test` و`qa`",
         "`admin` و`mail` و`ftp`",
         "`blog` و`shop` و`cdn`",
+        "`dev` و`test` و`qa`",
         "`staging` و`api` و`docs`"
       ],
       "answer": [

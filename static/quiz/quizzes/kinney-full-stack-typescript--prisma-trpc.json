@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة يستخدم الدرس لتوليد موجهات tRPC من Prisma؟",
       "options": [
-        "`orval`",
-        "`superjson`",
         "`zod-to-openapi`",
-        "`prisma-trpc-generator`"
+        "`prisma-trpc-generator`",
+        "`orval`",
+        "`superjson`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«هذه المرة، سنستخدم قطعة تقنية أخرى مُسمّاة جيدًا: [prisma-trpc-generator](https://github.com/omar-dulaimi/prisma-trpc-generator).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم كتلة المولّد في مخطط Prisma؟",
       "options": [
-        "`generator trpc`",
         "`datasource trpc`",
+        "`provider trpc`",
         "`generator client`",
-        "`provider trpc`"
+        "`generator trpc`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "كتلة المولّد في مخطط Prisma تبدأ بالكلمة generator ويتبعها اسم المولّد، وهو هنا trpc، ثم إعداداته."
     }

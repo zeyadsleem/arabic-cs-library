@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من الذي أعاد تنظيم منهج MIT التمهيدي، كما يذكر القسم؟",
       "options": [
-        "Franklyn Turbak",
-        "Jack Wozencraft",
+        "Robert Fano",
         "Dan Friedman",
-        "Robert Fano"
+        "Franklyn Turbak",
+        "Jack Wozencraft"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«ونحن مدينةٌ بفضلٍ كبيرٍ لـRobert Fano»، الذي أعاد تنظيم منهج MIT التمهيدي."
     },
@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "أيّ الجامعات يذكر القسم أنّ Franklyn Turbak فيها الآن؟",
       "options": [
-        "Oxford",
         "Yale",
         "Cornell",
-        "Wellesley"
+        "Wellesley",
+        "Oxford"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«ونودّ أن نُخصّ بالشكر المساهمات التعليميّة البارزة لـFranklyn Turbak»، ويذكر القسم أنّه الآن في Wellesley."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "من يصفه القسم بأنّه كان قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme؟",
       "options": [
-        "Chris Hanson",
         "Dan Friedman",
+        "Guy Steele",
         "Jim Miller",
-        "Guy Steele"
+        "Chris Hanson"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«وكان Dan Friedman قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme»."
     }

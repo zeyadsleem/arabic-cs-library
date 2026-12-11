@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا توفّر مكتبة runtime_events؟",
       "options": [
-        "طبقة تحميل دينامي للملحقات",
-        "دوال للتعابير النمطية على السلاسل",
         "أدوات لتحليل وسائط سطر الأوامر",
-        "واجهة لقراءة التتبّع والمقاييس"
+        "طبقة تحميل دينامي للملحقات",
+        "واجهة لقراءة التتبّع والمقاييس",
+        "دوال للتعابير النمطية على السلاسل"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«توفّر مكتبة runtime_events واجهة برمجية لاستهلاك معلومات تتبّع زمن التشغيل ومقاييسه»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 3,
       "prompt": "ما الخيار اللازم عند ترجمة الوحدات المستعملة للمكتبة؟",
       "options": [
-        "-ppx مع compiler-libs",
-        "-I +runtime_events",
         "-I +unix دون غيره",
-        "-I +str مع str.cma"
+        "-I +runtime_events",
+        "-I +str مع str.cma",
+        "-ppx مع compiler-libs"
       ],
       "answer": [
         "1"
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي مكتبة أخرى تُربط معها عند البناء؟",
       "options": [
-        "مكتبة dynlink",
         "مكتبة unix",
+        "مكتبة dynlink",
         "مكتبة str",
         "مكتبة threads"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«ocamlc -I +runtime_events other options unix.cma runtime_events.cma other files»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 1,
       "prompt": "ما اسم وحدة المكتبة؟",
       "options": [
-        "Runtime_events",
-        "Tracing_runtime",
         "Events_runtime",
-        "Runtime_core"
+        "Runtime_core",
+        "Runtime_events",
+        "Tracing_runtime"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«الوحدة Runtime_events: نظام التتبّع»"
     }

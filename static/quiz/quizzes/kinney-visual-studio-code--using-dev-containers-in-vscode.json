@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما قلب حاويات التطوير؟",
       "options": [
-        "ملف `settings.json`",
-        "ملف `Dockerfile`",
         "ملف `launch.json`",
-        "ملف `devcontainer.json`"
+        "ملف `devcontainer.json`",
+        "ملف `settings.json`",
+        "ملف `Dockerfile`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«قلب حاويات التطوير هو ملف `devcontainer.json`»"
     },

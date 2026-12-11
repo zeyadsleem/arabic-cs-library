@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يضع وسيط تخزين السياق كائن Context؟",
       "options": [
-        "في ترويسة استجابة خاصة تُقرأ في الوسائط التالية",
         "في AsyncLocalStorage",
+        "في ترويسة استجابة خاصة تُقرأ في الوسائط التالية",
         "في ذاكرة تخزين مؤقت مشتركة بين الطلبات",
         "في متغير عام على globalThis يُمسح بعد كل طلب"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يخزّن وسيط تخزين السياق (Context Storage) Context في AsyncLocalStorage، لجعله متاحًا على الصعيد العالمي»، ويشترط أن تدعمه بيئة التشغيل."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يجب إضافته على Cloudflare Workers لتفعيل AsyncLocalStorage؟",
       "options": [
-        "وسيط cors قبل contextStorage في التطبيق",
         "خيار nodejs_compat أو nodejs_als في wrangler.toml",
+        "متغير بيئة باسم ASYNC_LOCAL_STORAGE",
         "استيراد hono/context-storage من @hono/node-server",
-        "متغير بيئة باسم ASYNC_LOCAL_STORAGE"
+        "وسيط cors قبل contextStorage في التطبيق"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«Cloudflare Workers: لتفعيل AsyncLocalStorage، أضف nodejs_compat أو nodejs_als خيار إلى wrangler.toml ملف»، وإلا لم يعمل الوسيط."
     },
@@ -41,8 +41,8 @@
       "difficulty": 2,
       "prompt": "ما الفرق بين getContext وtryGetContext؟",
       "options": [
-        "لا فرق، والثانية مجرد اسم قديم للأولى",
         "getContext يعمل في الوسائط وtryGetContext في المعالجات",
+        "لا فرق، والثانية مجرد اسم قديم للأولى",
         "يعيد undefined بدل رمي خطأ",
         "tryGetContext يعيد نسخة من السياق لا تشمل env"
       ],
@@ -58,12 +58,12 @@
       "prompt": "ما الذي يتيحه الوسيط خارج المعالج؟",
       "options": [
         "قراءة جسم الطلب في أي وقت بعد انتهائه",
+        "تمرير السياق إلى عملية أخرى عبر الشبكة",
         "تشغيل معالجات جديدة بعد إرسال الاستجابة",
-        "الوصول إلى السياق خارج المعالج",
-        "تمرير السياق إلى عملية أخرى عبر الشبكة"
+        "الوصول إلى السياق خارج المعالج"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«على Cloudflare Workers، يمكنك الوصول إلى الروابط (bindings) خارج المعالج (handler)»، فيُكتب getContext<Env>().env.KV.put في دالة عادية."
     }

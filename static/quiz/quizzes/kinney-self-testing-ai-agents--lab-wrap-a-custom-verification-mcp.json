@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الأداة التي لا تأتي بها النسخة الابتدائية؟",
       "options": [
+        "`trace`",
         "`verify_shelf_page`",
         "`resetShelfContent`",
-        "`trace`",
         "`seed`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«النسخة الابتدائية من Shelf لا تأتي بأداة `verify_shelf_page`. وبنهاية هذا الشرح التفصيلي تكون قد بنيتها بنفسك»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "تحت أي مشغّل يعمل الخادم؟",
       "options": [
-        "`ts-node` مع البناء",
-        "`vite`",
+        "`tsx` بلا خطوة بناء",
         "`node` بعد البناء",
-        "`tsx` بلا خطوة بناء"
+        "`vite`",
+        "`ts-node` مع البناء"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«لاحظ أنه يعمل تحت `tsx` (TypeScript مباشرةً، بلا خطوة بناء) ويمرّر عنوان URL الأساسي عبر البيئة، لا كوسيط في سطر الأوامر.»"
     }

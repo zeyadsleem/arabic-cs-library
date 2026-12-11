@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الذي يغنيك عنه jsxRenderer؟",
       "options": [
+        "استخدام c.html لعرض مكوّنات JSX",
         "تصدير التخطيط من ملف منفصل",
-        "تركيب وسيط آخر لكل صفحة",
         "استخدام c.setRenderer",
-        "استخدام c.html لعرض مكوّنات JSX"
+        "تركيب وسيط آخر لكل صفحة"
       ],
       "answer": [
         "2"
@@ -26,9 +26,9 @@
       "prompt": "كيف تمنع إضافة DOCTYPE في بداية HTML؟",
       "options": [
         "بضبط docType على false",
-        "بتعريف ContextRenderer من نوع string",
+        "بتمرير stream: true في الخيارات",
         "بحذف الترويسة Content-Type",
-        "بتمرير stream: true في الخيارات"
+        "بتعريف ContextRenderer من نوع string"
       ],
       "answer": [
         "0"
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الترويسات التي تُضاف عند ضبط stream على true؟",
       "options": [
-        "chunked وtext/html وIdentity",
         "Transfer-Encoding: gzip وtext/plain",
+        "chunked وtext/html وIdentity",
         "Content-Length وtext/html وgzip",
         "chunked وapplication/json وno-cache"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "مع stream: true تُضاف Transfer-Encoding: chunked وContent-Type: text/html; charset=UTF-8 وContent-Encoding: Identity، ويمكن تخصيص قيمها بتسجيل (Record)."
     },

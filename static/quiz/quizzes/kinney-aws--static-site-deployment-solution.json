@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي عنوان أصبح الموقع مباشرًا؟",
       "options": [
-        "`https://example.com`",
         "`https://abc123def4.execute-api.us-east-1.amazonaws.com`",
+        "`https://d1234abcdef.cloudfront.net`",
         "`https://my-frontend-app-assets.s3.us-east-1.amazonaws.com`",
-        "`https://d1234abcdef.cloudfront.net`"
+        "`https://example.com`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«موقعك الثابت الآن مباشر على `https://d1234abcdef.cloudfront.net`، مقدَّمًا عالميًا عبر CloudFront، ومخزَّنًا في bucket S3 خاصة، ومؤمَّنًا بـ HTTPS عبر **certificate (شهادة)** CloudFront الافتراضية.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الملف الذي تُحفظ فيه إعدادات التوزيع؟",
       "options": [
-        "`bucket-policy-oac.json`",
-        "`lambda-s3-policy.json`",
+        "`distribution-config.json`",
         "`function.zip`",
-        "`distribution-config.json`"
+        "`bucket-policy-oac.json`",
+        "`lambda-s3-policy.json`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«احفظ ما يلي باسم `distribution-config.json`»"
     }

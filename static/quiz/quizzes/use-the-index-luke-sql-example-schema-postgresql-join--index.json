@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الشيفرة التي يحتويها القسم؟",
       "options": [
-        "شيفرة `CREATE` و`INSERT` لتشغيل أمثلة معامل الربط",
         "شيفرة `EXPLAIN` فقط",
         "إعدادات الخادم",
-        "دوالّ PL/pgSQL فقط دون أي شيفرة CREATE"
+        "دوالّ PL/pgSQL فقط دون أي شيفرة CREATE",
+        "شيفرة `CREATE` و`INSERT` لتشغيل أمثلة معامل الربط"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `CREATE` و`INSERT` لتشغيل أمثلة «[معامل الربط](/book/use-the-index-luke/sql-join/index)» في قاعدة بيانات PostgreSQL.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما أول خطوة عند إضافة ملحق يدويًا؟",
       "options": [
-        "نشر القصص",
+        "تثبيت الملحق المعني",
         "حذف الإعداد",
-        "تشغيل البناء",
-        "تثبيت الملحق المعني"
+        "نشر القصص",
+        "تشغيل البناء"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«إذا احتجت إلى إضافة ملحق يدويًا في Storybook، فيمكنك اتباع هذه الخطوات للبدء.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "إلى أي ملف نضيف الملحق في مصفوفة الملحقات؟",
       "options": [
-        ".storybook/preview.ts",
-        ".storybook/main.ts",
+        "package.json",
         "vite.config.ts",
-        "package.json"
+        ".storybook/main.ts",
+        ".storybook/preview.ts"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«ننتقل إلى `.storybook/main.ts` ونضيفه إلى مصفوفة الملحقات.»"
     }

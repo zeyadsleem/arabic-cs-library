@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما العبارتان اللتان يحتويهما هذا القسم لتشغيل أمثلة فصل عملية الربط؟",
       "options": [
-        "`explain` و`analyze`",
         "`select` و`update`",
+        "`create` و`insert`",
         "`grant` و`revoke`",
-        "`create` و`insert`"
+        "`explain` و`analyze`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يحتوي هذا القسم على عبارتَي `create` و`insert`»"
     }

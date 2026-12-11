@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ماذا أُنجز في هذه الصفحة؟",
       "options": [
+        "أنهيت درس moretypes",
         "أنهيت وحدة methods",
-        "ثبّتت الجولة محليًّا",
         "أنهيت الجولة كلها",
-        "أنهيت درس moretypes"
+        "ثبّتت الجولة محليًّا"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "الصفحة تقول إنك أنهيت هذا الدرس، أي درس moretypes."
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الخياران اللذان تذكرهما الصفحة؟",
       "options": [
-        "تثبيت الجولة أو إلغاء تثبيتها",
+        "إعادة الدرس من أوله أو حذفه",
         "فتح ساحة التجارب أو إغلاقها",
         "قائمة الوحدات أو الدرس التالي",
-        "إعادة الدرس من أوله أو حذفه"
+        "تثبيت الجولة أو إلغاء تثبيتها"
       ],
       "answer": [
         "2"
@@ -41,13 +41,13 @@
       "difficulty": 1,
       "prompt": "أيّ وحدة تنتهي بهذه الصفحة؟",
       "options": [
-        "basics في كل الحالات",
         "moretypes",
         "generics في الوحدة السابقة",
+        "basics في كل الحالات",
         "methods في الدرس التالي"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "هذه آخر صفحة في وحدة moretypes، وتأتي بعد تمرين إغلاق فيبوناتشي."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما الوحدة التالية بعد moretypes؟",
       "options": [
-        "flowcontrol",
+        "methods",
         "welcome",
-        "concurrency",
-        "methods"
+        "flowcontrol",
+        "concurrency"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "ترتيب الوحدات بعد moretypes هو methods، ثم generics، ثم concurrency."
     }

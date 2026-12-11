@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي تقدّمه هذه الصفحة؟",
       "options": [
+        "بينما تقدّم تمارين إضافية بلا أيّ حلول",
         "حلولًا ممكنة لتمارين إنشاء المقاطع",
-        "قائمة بكلّ المقتطفات المدمجة في المحرّر",
         "شرحًا نظريًّا لصيغة ملفّات المقتطفات",
-        "بينما تقدّم تمارين إضافية بلا أيّ حلول"
+        "قائمة بكلّ المقتطفات المدمجة في المحرّر"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«في ما يلي بعض الحلول الممكنة [لهذه التمارين حول إنشاء المقاطع في Visual Studio Code](https://stevekinney.com/courses/visual-studio-code/vscode-snippet-exercises).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما البادئة المستخدمة في مقطع الدالة السهمية؟",
       "options": [
+        "arrfunc",
         "func",
-        "class",
         "asyncfunc",
-        "arrfunc"
+        "class"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«\"prefix\": \"arrfunc\"»"
     }

@@ -10,12 +10,12 @@
       "prompt": "أي خطّاف يُستخدم لإنشاء `Character` قبل كل اختبار؟",
       "options": [
         "`afterAll`",
-        "`afterEach`",
+        "`beforeEach`",
         "`beforeAll`",
-        "`beforeEach`"
+        "`afterEach`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "الخطّاف beforeEach يُنشئ Character قبل كل اختبار، فيبدأ كل اختبار بحالة نظيفة لا تتسرّب إليها حالة الاختبار السابق."
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما اسم الشخصية في المثال؟",
       "options": [
-        "Grace Hopper",
         "Ada Byron",
+        "Alan Turing",
         "Ada Lovelace",
-        "Alan Turing"
+        "Grace Hopper"
       ],
       "answer": [
         "2"

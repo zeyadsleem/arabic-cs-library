@@ -11,8 +11,8 @@
       "options": [
         "رسائل عامّة وضياع معلومات التشخيص واستحالة التعافي",
         "تعارض في الأنواع وتكرار الشيفرة وصعوبة الاختبار",
-        "بطء في الاستجابة وتكرار الطلبات وزيادة الحمل",
-        "بينما المشكلات هي غياب السجلات وتأخّر النشر"
+        "بينما المشكلات هي غياب السجلات وتأخّر النشر",
+        "بطء في الاستجابة وتكرار الطلبات وزيادة الحمل"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أنواع الخطأ في نوع `AppError`؟",
       "options": [
-        "TypeError وRangeError وSyntaxError وReferenceError",
         "بينما نوع `AppError` اتحاد نصّي لا يحمل حالات محدّدة",
         "NetworkError وValidationError وBusinessError وSystemError",
-        "ClientError وServerError وTimeoutError وUnknownError"
+        "ClientError وServerError وTimeoutError وUnknownError",
+        "TypeError وRangeError وSyntaxError وReferenceError"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«export type AppError = NetworkError | ValidationError | BusinessError | SystemError;»"
     }

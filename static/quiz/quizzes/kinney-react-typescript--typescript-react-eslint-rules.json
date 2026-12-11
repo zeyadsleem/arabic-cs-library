@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تحذّر قاعدة `react-hooks/exhaustive-deps`؟",
       "options": [
+        "عند استعمال الخُطّاف داخل شرط في المكوّن",
         "عند زيادة الاعتماديات عن الحاجة في الخُطّاف",
-        "عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo",
         "بينما عند استدعاء الخُطّاف من دالّة عادية خارج المكوّن",
-        "عند استعمال الخُطّاف داخل شرط في المكوّن"
+        "عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«**`react-hooks/exhaustive-deps`: \"warn\"**: تحذّر عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo.»"
     }

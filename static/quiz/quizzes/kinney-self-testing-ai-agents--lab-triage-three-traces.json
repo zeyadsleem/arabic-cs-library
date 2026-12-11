@@ -10,9 +10,9 @@
       "prompt": "أي درسين يُحصَّلان هنا؟",
       "options": [
         "قراءة التتبّع وفرز الاختبارات المتذبذبة",
-        "كتابة التتبّع وفرز الاختبارات السريعة",
         "قراءة التتبّع وإصلاح كلّ الاختبارات",
-        "بينما فرز الاختبارات وحذف التتبّعات"
+        "بينما فرز الاختبارات وحذف التتبّعات",
+        "كتابة التتبّع وفرز الاختبارات السريعة"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين المواصفات المعطوبة الثلاث؟",
       "options": [
-        "`tests/playground.spec.ts`",
         "`tests/smoke.spec.ts`",
         "`tests/labs/fixtures/`",
-        "`tests/labs/broken-traces/`"
+        "`tests/labs/broken-traces/`",
+        "`tests/playground.spec.ts`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«المواصفات المعطوبة الثلاث تقيم في `tests/labs/broken-traces/`. وبادئ Shelf لا يتضمّن دالة المساعدة المولّدة للتتبّعات، وملف `playwright.config.ts` الجذري يتجاهل `tests/labs/**`»"
     }

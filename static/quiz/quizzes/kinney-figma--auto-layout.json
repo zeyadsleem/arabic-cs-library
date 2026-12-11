@@ -10,9 +10,9 @@
       "prompt": "ما اختصار تحويل إطار إلى Auto Layout؟",
       "options": [
         "`Shift-A`",
-        "`Ctrl-A`",
         "`Option/Alt-Shift-A`",
-        "`Shift-D`"
+        "`Shift-D`",
+        "`Ctrl-A`"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار إزالة Auto Layout من الإطار؟",
       "options": [
-        "`Shift-A`",
         "`Command-Shift-A`",
         "`Option/Alt-Shift-A`",
-        "`Ctrl-Shift-A`"
+        "`Ctrl-Shift-A`",
+        "`Shift-A`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«**`Option/Alt-Shift-A`** يزيل Auto Layout من الإطار.»"
     }

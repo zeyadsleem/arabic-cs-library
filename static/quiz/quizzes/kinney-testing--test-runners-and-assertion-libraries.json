@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي أطر تدمج مشغّل اختبارات مع مكتبة تحقّق؟",
       "options": [
-        "Jasmine وJest وVitest",
-        "Playwright فقط",
         "Mocha وChai",
+        "Playwright فقط",
+        "Jasmine وJest وVitest",
         "Cypress فقط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«بعض أطر الاختبار الحديثة (وهي: [Jasmine](https://jasmine.github.io/) و[Jest](https://jestjs.io/) و[Vitest](https://vitest.dev/)) تدمج مشغّل اختبارات مع مكتبة تحقّق.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإضافة المفيدة لمستخدمي Vitest وVS Code؟",
       "options": [
-        "Jest Runner",
         "Playwright Extension",
-        "Vitest Explorer",
-        "Test Explorer"
+        "Jest Runner",
+        "Test Explorer",
+        "Vitest Explorer"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«إن كنت تستخدم Vitest وVisual Studio Code، فهناك [إضافة مفيدة لـ Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ZixuanChen.vitest-explorer) تجعل تشغيل اختبار»"
     }

@@ -9,8 +9,8 @@
       "difficulty": 4,
       "prompt": "ماذا يستخدم Cloud Run لبناء تطبيق Hono إن لم توفّر Dockerfile؟",
       "options": [
-        "حزمة بناء Deno لأن Hono يعمل على معايير الويب",
         "ملف cloudbuild.yaml الذي يولّده create-hono",
+        "حزمة بناء Deno لأن Hono يعمل على معايير الويب",
         "صورة Node.js رسمية تُسحب تلقائيًا من Docker Hub",
         "حزمة البناء الافتراضية لـ Node.js"
       ],
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يُضبط serve في تطبيق Hono المنشور على Cloud Run؟",
       "options": [
-        "3000",
         "9000",
+        "3000",
         "8080",
         "8787"
       ],
@@ -41,9 +41,9 @@
       "difficulty": 4,
       "prompt": "ما أمر النشر إلى Cloud Run في هذا الدليل؟",
       "options": [
-        "gcloud functions deploy my-app --runtime nodejs20",
-        "gcloud app deploy app.yaml مع --promote في النهاية",
         "gcloud builds submit --tag ثم gcloud run services create في الخطوة التالية",
+        "gcloud app deploy app.yaml مع --promote في النهاية",
+        "gcloud functions deploy my-app --runtime nodejs20",
         "gcloud run deploy my-app --source . --allow-unauthenticated"
       ],
       "answer": [
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "ما الواجهتان اللتان تُفعَّلان قبل النشر؟",
       "options": [
-        "compute.googleapis.com وstorage.googleapis.com",
         "run.googleapis.com وcloudbuild.googleapis.com",
-        "appengine.googleapis.com وcloudfunctions.googleapis.com",
-        "container.googleapis.com وartifactregistry.googleapis.com"
+        "container.googleapis.com وartifactregistry.googleapis.com",
+        "compute.googleapis.com وstorage.googleapis.com",
+        "appengine.googleapis.com وcloudfunctions.googleapis.com"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«فعّل واجهات API المطلوبة» بالأمر gcloud services enable run.googleapis.com cloudbuild.googleapis.com قبل منح صلاحية roles/run.builder لحساب الخدمة."
     }

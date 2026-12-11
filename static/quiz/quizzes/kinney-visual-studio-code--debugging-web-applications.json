@@ -10,12 +10,12 @@
       "prompt": "ما الملف الذي يُضاف إليه إعداد التنقيح؟",
       "options": [
         "`tasks.json`",
-        "`package.json`",
+        "`.vscode/launch.json`",
         "`settings.json`",
-        "`.vscode/launch.json`"
+        "`package.json`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
     },
@@ -26,8 +26,8 @@
       "prompt": "ما نوع المُنقّح في الإعداد؟",
       "options": [
         "`edge`",
-        "`firefox`",
         "`node`",
+        "`firefox`",
         "`chrome`"
       ],
       "answer": [

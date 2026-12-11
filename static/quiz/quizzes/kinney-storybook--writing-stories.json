@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يفترض أن ملف الزرّ موجود؟",
       "options": [
-        "`src/button.tsx`",
         "`src/components/button.tsx`",
         "`src/ui/button.tsx`",
-        "`components/button.js`"
+        "`components/button.js`",
+        "`src/button.tsx`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«فكّر في هذا المكوّن البسيط جدًّا للزرّ. لنفترض أن هذا الملف موجود في `src/components/button.tsx`.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أي نوعين يُستوردان أولًا؟",
       "options": [
-        "`Story` و`Canvas`",
-        "`Meta` و`StoryObj`",
         "`Component` و`Props`",
+        "`Meta` و`StoryObj`",
+        "`Story` و`Canvas`",
         "`Args` و`ArgTypes`"
       ],
       "answer": [

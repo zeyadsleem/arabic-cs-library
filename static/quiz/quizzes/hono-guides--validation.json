@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يقرأ المعالج القيم التي تحقّق منها validator('form', ...)؟",
       "options": [
-        "بـ c.req.raw.formData() مباشرة",
-        "بـ c.req.valid('form')",
         "بـ c.get('form') من السياق",
-        "بـ c.req.parseBody() مرة أخرى"
+        "بـ c.req.parseBody() مرة أخرى",
+        "بـ c.req.valid('form')",
+        "بـ c.req.raw.formData() مباشرة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«داخل المعالج (handler)، يمكنك الحصول على القيمة المتحقَّق منها عبر c.req.valid('form')»، ورد النداء يعيد القيم المتحقَّق منها أو استجابة خطأ."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "لماذا يعيد validator('json', ...) كائنًا فارغًا في اختبار بلا ترويسة؟",
       "options": [
-        "لأن JSON.stringify يحوّل الكائن إلى نص لا يُقرأ",
-        "لأن الطلب يحتاج Content-Type مطابقًا",
         "لأن validator يقرأ الجسم مرة واحدة فقط قبل الاختبار",
-        "لأن app.request لا يدعم الأجسام النصية في الاختبارات"
+        "لأن JSON.stringify يحوّل الكائن إلى نص لا يُقرأ",
+        "لأن app.request لا يدعم الأجسام النصية في الاختبارات",
+        "لأن الطلب يحتاج Content-Type مطابقًا"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«عندما تتحقق من json أو form، يجب أن يحتوي الطلب بالضرورة على مطابق content-type الترويسة»، وإلا «ستتلقى كائنًا فارغًا ({}) كقيمة في دالة الاستدعاء»، ومن المهم ضبط الترويسة عند الاختبار بـ app.request()."
     },
@@ -41,10 +41,10 @@
       "difficulty": 4,
       "prompt": "كيف تقرأ ترويسة Idempotency-Key داخل validator('header', ...)؟",
       "options": [
-        "بـ c.req.header('Idempotency-Key') قبل التحقق",
-        "بمفتاح بحروف صغيرة: value['idempotency-key']",
         "بـ value.headers.get('Idempotency-Key') داخل الرد",
-        "بالمفتاح كما هو: value['Idempotency-Key']"
+        "بمفتاح بحروف صغيرة: value['idempotency-key']",
+        "بالمفتاح كما هو: value['Idempotency-Key']",
+        "بـ c.req.header('Idempotency-Key') قبل التحقق"
       ],
       "answer": [
         "1"
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يتيحه sValidator من @hono/standard-validator؟",
       "options": [
-        "تشغيل التحقق في المتصفح بدل الخادم",
         "تحويل مخططات Zod إلى JSON Schema تلقائيًا",
-        "التحقق من الطلبات دون أي مكتبة خارجية إطلاقًا",
-        "استخدام أي مكتبة تحقق متوافقة"
+        "تشغيل التحقق في المتصفح بدل الخادم",
+        "استخدام أي مكتبة تحقق متوافقة",
+        "التحقق من الطلبات دون أي مكتبة خارجية إطلاقًا"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يتيح لك استخدام أي مكتبة تحقق متوافقة مع Standard Schema مع Hono»، فيعمل sValidator('json', schema) مع Zod وValibot وArkType بالصيغة نفسها."
     }

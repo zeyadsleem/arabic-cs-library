@@ -9,8 +9,8 @@
       "difficulty": 2,
       "prompt": "أي محوّل يُستخدم في هذا الدليل لتشغيل Hono على Alibaba Cloud Function Compute؟",
       "options": [
-        "المحوّل نفسه المستخدم في AWS Lambda دون تغيير",
         "محوّل Alibaba Cloud المدمج في نواة Hono",
+        "المحوّل نفسه المستخدم في AWS Lambda دون تغيير",
         "rwv/hono-alibaba-cloud-fc3-adapter من طرف ثالث",
         "المحوّل الرسمي @hono/alibaba-cloud-fc الذي يُصان داخل مستودع hono"
       ],
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ماذا يُصدَّر من src/index.ts ليعمل التطبيق على Function Compute؟",
       "options": [
+        "بـ handle(app): export const handler = handle(app)",
         "التطبيق نفسه: export default app كما في Cloudflare Workers",
-        "كائن فيه app وhandle معًا ليختار المنصة ما يناسبها",
         "دالة fetch تحمل التوقيع (request, env, ctx) صراحةً",
-        "بـ handle(app): export const handler = handle(app)"
+        "كائن فيه app وhandle معًا ليختار المنصة ما يناسبها"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "الملف يستورد handle من المحوّل ثم يصدّر const handler = handle(app)، فتستدعي المنصة هذا المُصدَّر مع كل حدث."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الذي ينفّذه npm run build قبل النشر في هذا الدليل؟",
       "options": [
+        "يحزم TypeScript بـ esbuild إلى ./dist/index.js",
         "يرفع الكود مباشرة إلى Function Compute بلا بناء",
         "يشغّل الخادم المحلي ليختبر الدالة قبل الرفع",
-        "يحزم TypeScript بـ esbuild إلى ./dist/index.js",
         "يترجم المشروع بـ tsc إلى مجلد dist دون حزم الاعتماديات"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "سكربت build يستخدم esbuild بحزم كامل وبهدف node20 إلى ./dist/index.js، وسكربت deploy يشغّل s deploy -y على ما بناه."
     },
@@ -57,10 +57,10 @@
       "difficulty": 4,
       "prompt": "في s.yaml يظهر code: ./dist وhandler: index.handler. ماذا يعني ذلك؟",
       "options": [
-        "أن المنصة ترفع مجلد src وتستدعي dist.handler منه",
         "أن handler هو اسم ملف الشيفرة لا اسم الدالة المُصدَّرة",
+        "أن الحزمة تُبنى على خوادم Alibaba من المصدر لا محليًا",
         "أن المنصة ترفع مجلد البناء وتستدعي index.handler",
-        "أن الحزمة تُبنى على خوادم Alibaba من المصدر لا محليًا"
+        "أن المنصة ترفع مجلد src وتستدعي dist.handler منه"
       ],
       "answer": [
         "2"

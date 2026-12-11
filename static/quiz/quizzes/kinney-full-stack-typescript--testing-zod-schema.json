@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ دوال يُنصح باختبارها اختبارًا شاملًا؟",
       "options": [
-        "`.brand()` فقط",
+        "`.refine()` و`.superRefine()` و`.transform()`",
         "`.describe()` فقط",
         "`.optional()` فقط لا غير في كل مخطط لديك",
-        "`.refine()` و`.superRefine()` و`.transform()`"
+        "`.brand()` فقط"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«اختبر دوالك `.refine()` و`.superRefine()` و`.transform()` اختبارًا شاملًا للتأكد من أن منطق validation والتحويل المخصّص لديك يعمل كما هو متوقع.»"
     }

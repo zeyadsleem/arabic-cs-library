@@ -10,9 +10,9 @@
       "prompt": "ما الذي يتغيّر في الحاوية عند تحديد مربع الاختيار؟",
       "options": [
         "خلفيتها تصبح `bg-green-50`",
+        "حدودها تصبح رمادية",
         "تختفي",
-        "نصها يصبح أخضر",
-        "حدودها تصبح رمادية"
+        "نصها يصبح أخضر"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي صنف يضبط لون الحدود عند التحديد؟",
       "options": [
-        "`has-[input:checked]:bg-green-50`",
+        "`border-slate-200`",
         "`has-[input:checked]:border-green-500`",
         "`border-green-100`",
-        "`border-slate-200`"
+        "`has-[input:checked]:bg-green-50`"
       ],
       "answer": [
         "1"

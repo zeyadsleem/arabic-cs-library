@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "إلى أي لون ينتقل خلفية الزر ذي الحدود عند التمرير؟",
       "options": [
-        "`bg-gray-900`",
+        "`bg-gray-300`",
         "`bg-white`",
         "`bg-gray-50`",
-        "`bg-gray-300`"
+        "`bg-gray-900`"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما صنف خلفية زر الحذف؟",
       "options": [
-        "`bg-white`",
-        "`bg-red-500`",
+        "`bg-red-600`",
         "`bg-gray-50`",
-        "`bg-red-600`"
+        "`bg-red-500`",
+        "`bg-white`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«class=\"rounded-md bg-red-600»"
     }

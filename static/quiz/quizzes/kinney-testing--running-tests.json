@@ -10,9 +10,9 @@
       "prompt": "إلى أي مجلد ننتقل في المستودع المرافق؟",
       "options": [
         "`examples/basic-math`",
+        "`tests`",
         "`examples/element-factory`",
-        "`examples/characters`",
-        "`tests`"
+        "`examples/characters`"
       ],
       "answer": [
         "0"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أين الأمر معرّف؟",
       "options": [
-        "في `README`",
+        "في `Makefile`",
         "في `vitest.config.ts`",
         "في `package.json`",
-        "في `Makefile`"
+        "في `README`"
       ],
       "answer": [
         "2"

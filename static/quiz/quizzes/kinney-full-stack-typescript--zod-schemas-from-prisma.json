@@ -11,11 +11,11 @@
       "options": [
         "أن Prisma غير مدعوم",
         "أن Zod لا يلزم",
-        "أن العمل انتهى",
-        "أن الجزء التالي سهل"
+        "أن الجزء التالي سهل",
+        "أن العمل انتهى"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«الآن وقد أعددنا Prisma، الجزء التالي سهل.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الأداة المستخدمة لتوليد المخططات؟",
       "options": [
-        "zod-prisma-types",
         "prisma-types",
         "prisma-zod",
+        "zod-prisma-types",
         "zodgen"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«سنستخدم أداة مُسمّاة aptly، تُدعى [`zod-prisma-types`](https://www.npmjs.com/package/zod-prisma-types).»"
     }

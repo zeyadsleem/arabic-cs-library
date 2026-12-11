@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تحتاج لتثبيته صراحةً عند إعداد مشروع Hono على Deno؟",
       "options": [
-        "لا شيء، فـ Hono يُستورد دون تثبيت صريح",
-        "حزمة hono وحزمة @std/assert معًا",
         "حزمة jsr:@hono/hono وحدها دون غيرها",
-        "حزمة hono من npm ثم @hono/deno للوسائط"
+        "حزمة hono وحزمة @std/assert معًا",
+        "حزمة hono من npm ثم @hono/deno للوسائط",
+        "لا شيء، فـ Hono يُستورد دون تثبيت صريح"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "المشروع يبدأ بـ deno init --npm hono --template=deno، و«بالنسبة إلى Deno، لست بحاجة إلى تثبيت Hono صراحةً»، وإنما تُضاف الحزم عند الحاجة كـ jsr:@hono/deno."
     },
@@ -26,12 +26,12 @@
       "prompt": "كيف تغيّر منفذ الخادم في تطبيق Deno؟",
       "options": [
         "بتعديل deno.json في حقل port داخل imports",
+        "بتصدير كائن فيه port وfetch بدل Deno.serve",
         "بتعيين DENO_PORT في متغيرات البيئة قبل التشغيل",
-        "بتمرير { port: 8787 } إلى Deno.serve أولًا",
-        "بتصدير كائن فيه port وfetch بدل Deno.serve"
+        "بتمرير { port: 8787 } إلى Deno.serve أولًا"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يمكنك تحديد رقم المنفذ (port) عبر تحديث وسائط (arguments) Deno.serve في main.ts»، فيصبح Deno.serve({ port: 8787 }, app.fetch)."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي حزمة توفّر serveStatic على Deno؟",
       "options": [
-        "@hono/deno وتُضاف من JSR",
-        "نواة hono وحدها دون أي حزمة إضافية",
         "@hono/bun وتُضاف بالأمر deno add jsr:@hono/bun",
-        "@hono/node-server مع خادم Deno المدمج"
+        "@hono/node-server مع خادم Deno المدمج",
+        "نواة hono وحدها دون أي حزمة إضافية",
+        "@hono/deno وتُضاف من JSR"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لخدمة الملفات الثابتة، استخدم serveStatic من @hono/deno الحزمة»، وتُضاف بـ deno add jsr:@hono/deno."
     },
@@ -57,10 +57,10 @@
       "difficulty": 4,
       "prompt": "لماذا يجب أن يأتي Hono من السجل نفسه الذي تأتي منه وسيطة الطرف الثالث؟",
       "options": [
-        "لأن الوسائط لا تعمل إلا إذا كان Hono من JSR",
+        "لأن Deno يرفض تحميل حزمتين من سجلين مختلفين",
         "لاستنتاج أنواع TypeScript بشكل صحيح",
-        "لأن نسخة JSR أسرع في التشغيل من نسخة npm",
-        "لأن Deno يرفض تحميل حزمتين من سجلين مختلفين"
+        "لأن الوسائط لا تعمل إلا إذا كان Hono من JSR",
+        "لأن نسخة JSR أسرع في التشغيل من نسخة npm"
       ],
       "answer": [
         "1"

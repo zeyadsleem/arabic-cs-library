@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تعيد الدالة accepts(c, {...})؟",
       "options": [
-        "ترويسة Accept كما وصلت دون تحليل",
+        "القيمة المناسبة من ترويسة Accept",
         "قائمة كل القيم المذكورة في ترويسة Accept",
-        "كائن Request كاملًا بعد تفكيك ترويسة Accept",
-        "القيمة المناسبة من ترويسة Accept"
+        "ترويسة Accept كما وصلت دون تحليل",
+        "كائن Request كاملًا بعد تفكيك ترويسة Accept"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«الـ accepts() تنظر الدالة إلى ترويسة Accept، مثل Accept-Encoding و Accept-Language، وتعيد القيمة المناسبة»، كما في مثال Accept-Language الذي يعيد en أو ja أو zh."
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما وظيفة الخيار default في accepts؟",
       "options": [
+        "القيمة التي تُعاد مع كل طلب بلا استثناء",
         "القيمة الأولى في مصفوفة supports دائمًا",
-        "اسم الترويسة الافتراضية عند حذف header",
         "ما يُعاد إذا لم تتحقق أي قيمة",
-        "القيمة التي تُعاد مع كل طلب بلا استثناء"
+        "اسم الترويسة الافتراضية عند حذف header"
       ],
       "answer": [
         "2"
@@ -41,10 +41,10 @@
       "difficulty": 4,
       "prompt": "ما وظيفة الخيار match؟",
       "options": [
-        "تحديد اسم الترويسة التي تُقرأ منها القيمة",
+        "تعطيل المطابقة وإرجاع default دائمًا",
         "دالة مطابقة مخصصة",
         "ترتيب القيم المدعومة قبل المطابقة",
-        "تعطيل المطابقة وإرجاع default دائمًا"
+        "تحديد اسم الترويسة التي تُقرأ منها القيمة"
       ],
       "answer": [
         "1"
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "أي الترويسات يقبلها النوع AcceptHeader؟",
       "options": [
+        "Accept وAccept-Language وAccept-Ranges",
         "Content-Type وContent-Language وContent-Encoding",
-        "Cache-Control وVary وETag",
         "Authorization وCookie وUser-Agent",
-        "Accept وAccept-Language وAccept-Ranges"
+        "Cache-Control وVary وETag"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "تعريف AcceptHeader يضم Accept وAccept-Charset وAccept-Encoding وAccept-Language وAccept-Patch وAccept-Post وAccept-Ranges."
     }

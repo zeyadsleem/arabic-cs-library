@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي لغة بُني Oxide؟",
       "options": [
-        "JavaScript",
-        "Rust",
         "Go",
-        "C++"
+        "C++",
+        "Rust",
+        "JavaScript"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "محرّك Oxide الجديد في Tailwind «مبني بـ Rust»، وهو ما يفسّر سرعته مقارنة بالمحرّك السابق المكتوب بـ JavaScript."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف يقارن محلّل CSS المخصص بـPostCSS؟",
       "options": [
-        "أبطأ",
         "لا يوجد محلّل",
         "أسرع مرتين",
-        "بمثل سرعته"
+        "بمثل سرعته",
+        "أبطأ"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«**محلّل CSS مخصص:** أسرع مرتين»"
     }

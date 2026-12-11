@@ -25,10 +25,10 @@
       "difficulty": 4,
       "prompt": "لماذا يتجاهل proxy() ترويسة Connection افتراضيًا؟",
       "options": [
-        "لأن Connection تُحذف تلقائيًا في HTTP/2 وحدها",
+        "لتسريع الاستجابة بإسقاط كل ترويسات الوسيط",
         "لمنع هجمات حقن الترويسات المتتابعة (hop-by-hop)",
         "لأن fetch يرفض الترويسات التي تبدأ بـ Connection",
-        "لتسريع الاستجابة بإسقاط كل ترويسات الوسيط"
+        "لأن Connection تُحذف تلقائيًا في HTTP/2 وحدها"
       ],
       "answer": [
         "1"
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تمنع تمرير ترويسة Authorization إلى الخادم الأصلي في مثال الصفحة؟",
       "options": [
-        "بتمرير replaceRequest: false إلى proxy",
         "بضبط Authorization: undefined",
-        "بتمرير c.req وحده دون أي ترويسات إضافية",
-        "بحذفها من c.req.header() قبل نشر الكائن"
+        "بحذفها من c.req.header() قبل نشر الكائن",
+        "بتمرير replaceRequest: false إلى proxy",
+        "بتمرير c.req وحده دون أي ترويسات إضافية"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "المثال ينشر ترويسات الطلب ثم يضع Authorization: undefined مع تعليق «do not propagate request headers contained in c.req.header('Authorization')»."
     },
@@ -58,12 +58,12 @@
       "prompt": "كيف تستبدل دالة fetch العامة داخل proxy؟",
       "options": [
         "بتعيين globalThis.fetch قبل الاستدعاء",
-        "بتمرير دالة fetch بدل مسار الوكيل",
+        "بخيار customFetch",
         "بتمرير Request كامل بدل عنوان نصي",
-        "بخيار customFetch"
+        "بتمرير دالة fetch بدل مسار الوكيل"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يمكنك تجاوز الافتراضي العام fetch دالة بـ customFetch option»، وهو معرَّف في ProxyRequestInit مع raw وstrictConnectionProcessing."
     }

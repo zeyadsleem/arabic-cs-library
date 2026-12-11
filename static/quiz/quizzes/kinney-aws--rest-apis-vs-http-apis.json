@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ أمر CLI تستخدمه REST APIs؟",
       "options": [
-        "`aws lambda`",
-        "`aws apigateway` بلا «v2»",
         "`aws apigatewayv2`",
-        "`aws cloudfront`"
+        "`aws cloudfront`",
+        "`aws lambda`",
+        "`aws apigateway` بلا «v2»"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«فتستخدم REST APIs الأمر `aws apigateway` (بلا «v2»»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى أُطلقت HTTP APIs؟",
       "options": [
-        "في 2015 كنسخة مبسّطة من REST",
-        "في 2024 مع واجهات v3",
+        "في 2021 بلا سابقتها",
         "في 2019 كبديل مبسّط لـ REST APIs",
-        "في 2021 بلا سابقتها"
+        "في 2024 مع واجهات v3",
+        "في 2015 كنسخة مبسّطة من REST"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«أُطلقت **HTTP APIs** (وتُسمّى أحيانًا واجهات «v2») في 2019 كبديل مبسّط لـ REST APIs.»"
     }

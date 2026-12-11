@@ -10,12 +10,12 @@
       "prompt": "أيّ أداة تولّد مخططات Zod من مواصفة OpenAPI؟",
       "options": [
         "`openapi-typescript`",
-        "`zod-fixture`",
         "`orval`",
+        "`zod-fixture`",
         "`superagent`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«يمكننا استخدام أداة تسمى [`orval`](https://npm.im/orval) لتوليد مخططات Zod من مواصفة OpenAPI.»"
     },
@@ -26,9 +26,9 @@
       "prompt": "ما الأمر الذي يشغّل التوليد؟",
       "options": [
         "`npx orval --config orval.config.cjs`",
+        "`npx openapi-typescript --output`",
         "`npx prisma generate`",
-        "`npx tsc --build`",
-        "`npx openapi-typescript --output`"
+        "`npx tsc --build`"
       ],
       "answer": [
         "0"

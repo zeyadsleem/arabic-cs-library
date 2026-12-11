@@ -10,12 +10,12 @@
       "prompt": "أين يوجد أبسط اختبار؟",
       "options": [
         "`examples/basic-math/index.test.js` في الأمثلة",
-        "`examples/scratchpad/index.test.js`",
         "`examples/scratchpad/index.js` نفسه في المجلّد",
+        "`examples/scratchpad/index.test.js`",
         "بينما يوجد أبسط اختبار في ملفّ `setup.test.js`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«لديّ مثال على هذه الشيفرة في `examples/scratchpad/index.test.js`»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي أمر تشغّل الاختبار؟",
       "options": [
-        "`npm start`",
-        "`npm lint`",
+        "`npm build`",
         "`npm test`",
-        "`npm build`"
+        "`npm start`",
+        "`npm lint`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«يمكنك *أن* تشغّل هذا الاختبار بتنفيذ `npm test` من سطر الأوامر، لكن لا تتوقّع أي مفاجآت.»"
     }

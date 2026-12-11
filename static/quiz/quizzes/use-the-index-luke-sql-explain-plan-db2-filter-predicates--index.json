@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "أيّ قاعدة بيانات تقول في خطة التنفيذ صراحةً هل يُستخدم المُسند كشرط بدء و/أو توقف أم كمُسند ترشيح محض؟",
       "options": [
-        "MySQL",
-        "PostgreSQL",
         "SQL Server",
+        "PostgreSQL",
+        "MySQL",
         "Db2"
       ],
       "answer": [
@@ -26,12 +26,12 @@
       "prompt": "ماذا يعني اختصار SARG؟",
       "options": [
         "Scan Argument",
-        "Sort Argument",
         "Shared Argument",
-        "Search ARGument"
+        "Search ARGument",
+        "Sort Argument"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«لأن SARG اختصار لعبارة Search ARGument.»"
     }

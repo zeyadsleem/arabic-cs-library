@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتوقع المعاملان `--start-time` و`--end-time`؟",
       "options": [
-        "تواريخ ISO 8601 كاملة",
-        "نصوص حرّة يفهمها CLI",
         "ميلي ثانية بنظام epoch فقط لا ثواني",
-        "طوابع زمنية بنظام epoch بالثواني"
+        "تواريخ ISO 8601 كاملة",
+        "طوابع زمنية بنظام epoch بالثواني",
+        "نصوص حرّة يفهمها CLI"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يتوقع المعاملان `--start-time` و`--end-time` طوابع زمنية بنظام epoch (الثواني منذ 1 يناير 1970).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تحصل على «قبل ساعة» كطابع زمني على macOS؟",
       "options": [
+        "بـ `date -v-1H +%s`",
         "بـ `date +%s`",
-        "بـ `date -d '1 hour ago' +%s`",
         "بـ `uptime`",
-        "بـ `date -v-1H +%s`"
+        "بـ `date -d '1 hour ago' +%s`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«على macOS، يعطيك `date -v-1H +%s` «قبل ساعة» كطابع زمني بنظام epoch.»"
     }

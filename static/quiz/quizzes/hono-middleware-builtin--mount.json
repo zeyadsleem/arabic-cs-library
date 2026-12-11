@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "كيف يصل /itty-router/hello إلى تطبيق itty-router المركَّب؟",
       "options": [
-        "كـ /itty-router فقط دون بقية المسار",
         "كـ /hello بعد إزالة البادئة",
-        "كـ /itty-router/hello كما هو دون تغيير",
-        "كـ /hello مع إضافة ترويسة بالبادئة"
+        "كـ /itty-router فقط دون بقية المسار",
+        "كـ /hello مع إضافة ترويسة بالبادئة",
+        "كـ /itty-router/hello كما هو دون تغيير"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«افتراضيًا، يستقبل التطبيق المُثبَّت Request مع إزالة بادئة المسار المطابقة (path prefix) من عنوان URL الخاص به. الطلب إلى /itty-router/hello يصل إلى itty-router كـ /hello»."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "كيف يُستدعى التطبيق المركَّب افتراضيًا؟",
       "options": [
-        "كـ handler(c) بكائن السياق كاملًا كما في المعالج",
-        "كـ handler(request) وحده دون وسائط أخرى",
         "كـ handler(request, c.env, c.executionCtx)",
-        "كـ handler(request, c.req.header())"
+        "كـ handler(request, c.req.header())",
+        "كـ handler(c) بكائن السياق كاملًا كما في المعالج",
+        "كـ handler(request) وحده دون وسائط أخرى"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«يُستدعى التطبيق المُثبَّت (mounted) كـ handler(request, c.env, c.executionCtx)، نفس وسائط Cloudflare Workers fetch المعالج»، ويُغيَّر ذلك بـ optionHandler."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ماذا يفعل replaceRequest: false؟",
       "options": [
-        "يعيد بناء الطلب من جسمه فقط",
-        "يحذف الترويسات قبل تمرير الطلب",
         "يمرّر الطلب الأصلي دون أي تغيير في عنوانه",
-        "يمنع تركيب التطبيق إذا كان الطلب معدَّلًا"
+        "يحذف الترويسات قبل تمرير الطلب",
+        "يمنع تركيب التطبيق إذا كان الطلب معدَّلًا",
+        "يعيد بناء الطلب من جسمه فقط"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«لتمرير الأصلي Request دون تغيير، اضبطه على false كاختصار لـ (req) => req»، ويُستخدم أيضًا لتمرير دالة تعيد Request معدَّلًا."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة وسيط mount؟",
       "options": [
-        "تركيب تطبيق Hono داخل تطبيق Hono آخر",
-        "تحويل التطبيق إلى دالة fetch قابلة للنشر",
+        "تركيب تطبيق من إطار آخر",
         "تسجيل مسارات التطبيق في موجّه خارجي",
-        "تركيب تطبيق من إطار آخر"
+        "تحويل التطبيق إلى دالة fetch قابلة للنشر",
+        "تركيب تطبيق Hono داخل تطبيق Hono آخر"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«تتيح لك وسيطة التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك»، كما في itty-router."
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يلزم قبل استخدام FDW؟",
       "options": [
+        "إعادة تشغيل الخادم بمحرّك تخزين آخر",
         "تعطيل المخطِّط أثناء الاستعلامات",
         "تثبيت الإضافة وتنفيذ أوامر الإعداد",
-        "إعادة تشغيل الخادم بمحرّك تخزين آخر",
         "نسخ الجداول البعيدة إلى القرص المحلي"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "إضافة وإعداد: «يجب تثبيت الإضافة المناسبة، وتنفيذ أوامر الإعداد مثل CREATE FOREIGN TABLE وCREATE SERVER وCREATE USER MAPPING»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما فك التحليل (deparsing)؟",
       "options": [
-        "حذف الجداول الخارجية من الكتالوج",
-        "تقدير كلفة المسار بأوامر EXPLAIN البعيدة",
         "توليد عبارة SQL نصية من شجرة الخطة",
+        "تقدير كلفة المسار بأوامر EXPLAIN البعيدة",
+        "حذف الجداول الخارجية من الكتالوج",
         "تحويل SQL إلى شجرة استعلام في المحلّل"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "من الخطة إلى نص: «يولّد المخطِّط عبارة SQL نصية من شجرة الخطة؛ وتُسمى هذه العملية داخليًا فك التحليل (deparsing)»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي مكتبة يستخدمها postgres_fdw للاتصال؟",
       "options": [
-        "مكتبة libcurl",
-        "مكتبة libmysqlclient",
         "مكتبة libpq",
-        "مكتبة libsqlite3"
+        "مكتبة libmysqlclient",
+        "مكتبة libsqlite3",
+        "مكتبة libcurl"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "libpq لخوادم PostgreSQL: «يستخدم postgres_fdw مكتبة libpq للاتصال بخوادم PostgreSQL البعيدة»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أين تُخزَّن تعريفات الجداول الخارجية؟",
       "options": [
-        "في pg_class وpg_foreign_table",
-        "في مجمّع المخزن المؤقت فقط",
+        "في ملفات النسخ الاحتياطي الأساسي",
         "في pg_database وpg_user_mapping",
-        "في ملفات النسخ الاحتياطي الأساسي"
+        "في pg_class وpg_foreign_table",
+        "في مجمّع المخزن المؤقت فقط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "كتالوجان: «وتُخزَّن هذه التعريفات في كتالوجي pg_catalog.pg_class وpg_catalog.pg_foreign_table»"
     }

@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أين يُركَّب وسيط cors بالنسبة للمسارات؟",
       "options": [
-        "داخل كل معالج على حدة عند الحاجة إلى CORS",
-        "قبله، قبل تسجيل المعالجات",
         "بعد تسجيل كل المسارات ليعمل على الاستجابة النهائية",
-        "على مسار OPTIONS وحده دون بقية الطرق"
+        "قبله، قبل تسجيل المعالجات",
+        "على مسار OPTIONS وحده دون بقية الطرق",
+        "داخل كل معالج على حدة عند الحاجة إلى CORS"
       ],
       "answer": [
         "1"
@@ -25,9 +25,9 @@
       "difficulty": 4,
       "prompt": "كيف تجعل الطرق المسموحة تعتمد على الأصل؟",
       "options": [
+        "بتمرير مصفوفة الطرق في خيار origin",
         "بتركيب cors مرة لكل أصل ممكن في التطبيق",
         "بتعيين allowMethods إلى true في كائن الخيارات",
-        "بتمرير مصفوفة الطرق في خيار origin",
         "بتمرير دالة إلى allowMethods"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يجب فعله عند استخدام Hono مع Vite؟",
       "options": [
-        "تمرير أصل Vite في خيار origin إلزاميًا",
-        "تعطيل وسيط cors في Hono وترك Vite يتولاه",
         "بضبط server.cors على false",
-        "تشغيل Vite على المنفذ نفسه الذي يعمل عليه Hono"
+        "تمرير أصل Vite في خيار origin إلزاميًا",
+        "تشغيل Vite على المنفذ نفسه الذي يعمل عليه Hono",
+        "تعطيل وسيط cors في Hono وترك Vite يتولاه"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط server.cors إلى false في vite.config.ts. يمنع هذا التعارضات مع وسيطة CORS الخاصة بـ Hono»."
     },
@@ -58,12 +58,12 @@
       "prompt": "ما الترويسة التي يضبطها الخيار maxAge؟",
       "options": [
         "Cache-Control",
+        "Access-Control-Expose-Headers",
         "Access-Control-Allow-Credentials",
-        "Access-Control-Max-Age",
-        "Access-Control-Expose-Headers"
+        "Access-Control-Max-Age"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«قيمة ترويسة CORS المسماة»، بينما credentials تخص Access-Control-Allow-Credentials."
     }

@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بماذا اقترن Tailwind في هذه الصفحة؟",
       "options": [
-        "بـ`clsx` وحدها دون مكتبة أخرى",
+        "بينما بـ`styled-components` بدل Tailwind",
         "بـ`tailwind-merge` وحده دون غيره",
         "بـ`class-variance-authority` (CVA)",
-        "بينما بـ`styled-components` بدل Tailwind"
+        "بـ`clsx` وحدها دون مكتبة أخرى"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دالة تُستخدم لبناء مكوّن الزرّ في الشيفرة؟",
       "options": [
+        "`clsx`",
         "`cva`",
-        "`twMerge`",
         "`styled`",
-        "`clsx`"
+        "`twMerge`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«const button = cva(»"
     }

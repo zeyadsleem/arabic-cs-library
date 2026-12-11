@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "كيف تحاكي ارتباطات Cloudflare Workers في اختبارك؟",
       "options": [
-        "بتعيين process.env قبل استدعاء app.request",
         "بتمرير كائن البيئة كمعامل ثالث إلى app.request",
-        "باستخدام app.env(MOCK_ENV) قبل كل اختبار",
-        "بتمرير الكائن في خيار env داخل كائن الطلب الثاني"
+        "بتمرير الكائن في خيار env داخل كائن الطلب الثاني",
+        "بتعيين process.env قبل استدعاء app.request",
+        "باستخدام app.env(MOCK_ENV) قبل كل اختبار"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«لتعيين c.env للاختبار، يمكنك تمريره كمعامل ثالث إلى app.request»، فيُمرَّر مثل { API_HOST: 'example.com', DB: {...} } لمحاكاة Bindings."
     },
@@ -27,11 +27,11 @@
       "options": [
         "يُرفض لأن app.request يقبل المسار النصي وحده",
         "يُحوَّل تلقائيًا إلى FormData قبل التمرير",
-        "يُعاد بناء المسار منه وتُهمل ترويساته وجسمه",
-        "يُستخدم الطلب كما هو في اختبار شامل"
+        "يُستخدم الطلب كما هو في اختبار شامل",
+        "يُعاد بناء المسار منه وتُهمل ترويساته وجسمه"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يمكنك أيضًا تمرير نسخة من صنف Request»، فيُبنى الطلب خارج التطبيق ثم يُمرَّر، و«يمكنك اختباره كاختبار شامل (End-to-End)»."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الذي توصي به Cloudflare للاختبار على Workers؟",
       "options": [
-        "Vitest مع @cloudflare/vitest-pool-workers",
         "bun:test كما في دليل Bun دون إضافات",
+        "Jest مع محوّل @hono/jest-environment",
         "Deno.test مع @std/assert كما في دليل Deno",
-        "Jest مع محوّل @hono/jest-environment"
+        "Vitest مع @cloudflare/vitest-pool-workers"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«توصي Cloudflare باستخدام Vitest مع @cloudflare/vitest-pool-workers»، مع الرجوع إلى تكامل Vitest في وثائق Workers."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "كيف تتحقق من ترويسة مخصّصة وجسم JSON في اختبار POST؟",
       "options": [
-        "بـ res.headers.get('X-Custom') وres.json()",
         "بقراءة res.text() ثم تحويله يدويًا إلى JSON",
-        "بـ res.headers.X-Custom وres.body مباشرة",
-        "بـ expect(res).toHaveHeader('X-Custom') وحدها"
+        "بـ expect(res).toHaveHeader('X-Custom') وحدها",
+        "بـ res.headers.get('X-Custom') وres.json()",
+        "بـ res.headers.X-Custom وres.body مباشرة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "المثال يتحقق بـ expect(res.headers.get('X-Custom')).toBe('Thank you') ثم expect(await res.json()).toEqual({ message: 'Created' }) بعد expect(res.status).toBe(201)."
     }

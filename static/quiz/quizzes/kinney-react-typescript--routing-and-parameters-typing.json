@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُوصف عناوين URL؟",
       "options": [
+        "بواجهة برمجة الويب (API) للويب",
         "بينما بجدول مسارات في قاعدة البيانات",
         "بواجهة برمجة التطبيقات للخادم",
-        "بواجهة برمجة الويب (API) للويب",
         "بملفّ إعداد التوجيه في المشروع"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«عناوين URL هي واجهة برمجة الويب (API) للويب — تحمل البيانات والحالة والنوايا. لكنها افتراضيًا مجرد سلاسل نصية، ما يعني أن معامل `userId` عندك قد يكون `\"definitely-not-a-number\"` بينما يسمح لك TypeScript مرتاحًا أن تمرّره إلى دالة تتوقع عددًا.»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "Vite وWebpack وParcel مع إضافاتها الرسمية",
         "بينما Jest وVitest وPlaywright مع تقاريرها",
-        "React Router وTanStack Router وNext.js App Router",
-        "Redux وZustand وJotai مع أدواتها المساعدة"
+        "Redux وZustand وJotai مع أدواتها المساعدة",
+        "React Router وTanStack Router وNext.js App Router"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع.»"
     }

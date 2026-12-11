@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يعيش الطلب في حدث Lambda@Edge؟",
       "options": [
-        "في `event.body` كما في CloudFront",
-        "في `event.Records[0].cf.request`",
         "في `event.request` مباشرة",
-        "في `event.headers` فقط"
+        "في `event.headers` فقط",
+        "في `event.body` كما في CloudFront",
+        "في `event.Records[0].cf.request`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يعيش الطلب في `event.Records[0].cf.request` — لا في `event.request` كما في CloudFront Functions.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم مجموعة سجلات ينشئ Lambda@Edge؟",
       "options": [
-        "لا مجموعات إطلاقًا",
         "مجموعة لكل منطقة نُفّذت فيها الدالة لا في `us-east-1` فقط",
-        "مجموعة واحدة في `us-east-1` لكل توزيع وكل نسخة حافة",
-        "مجموعتان لكل توزيع"
+        "لا مجموعات إطلاقًا",
+        "مجموعتان لكل توزيع",
+        "مجموعة واحدة في `us-east-1` لكل توزيع وكل نسخة حافة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«فـ Lambda@Edge ينشئ مجموعة سجلات لكل منطقة، لا في `us-east-1` فقط:»"
     }

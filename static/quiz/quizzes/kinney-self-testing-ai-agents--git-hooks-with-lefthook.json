@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا تتضمّن رقصة خطّافات git المعتادة؟",
       "options": [
-        "Lefthook وknip وسكربت pre-push",
-        "Husky وlint-staged وسكربت pre-commit",
         "بينما Playwright وaxe-core وسكربت pre-merge",
-        "ESLint وPrettier وسكربت commit-msg"
+        "Husky وlint-staged وسكربت pre-commit",
+        "ESLint وPrettier وسكربت commit-msg",
+        "Lefthook وknip وسكربت pre-push"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الشكّ الذي يعبّر عنه الكاتب؟",
       "options": [
-        "أنّ الالتفاف صغير مقابل تشغيل ESLint على المشروع",
         "أن الالتفاف كبير مقابل تشغيل ESLint على الملفات قبل الالتزام",
         "بينما أنّ ESLint لا يعمل داخل الخطّافات أصلًا",
+        "أنّ الالتفاف صغير مقابل تشغيل ESLint على المشروع",
         "أنّ الخطّافات تُبطئ كلّ عملية دفع بشكل ملحوظ"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«إنه يعمل. وقد شحنته في كثير من المشاريع. لكن في كل مرة أُعِدّه أفكّر: هذا قدر كبير من الالتفاف مقابل «شغّل ESLint على الملفات التي أنا على وشك الالتزام بها».»"
     }

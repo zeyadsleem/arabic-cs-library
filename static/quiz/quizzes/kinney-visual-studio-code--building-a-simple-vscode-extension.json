@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هدف الإضافة البسيطة؟",
       "options": [
+        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ",
         "العثور على عبارات `FIXME` وتزيينها",
-        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا",
         "العثور على عبارات `TODO` وعدّها في شريط الحالة",
-        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ"
+        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لنبنِ إضافة بسيطة تعثر على جميع عبارات `FIXME` في ملف JavaScript ثم تُزيّنها بحيث يمكننا رؤيتها بسهولة.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي حدث يُستخدم لتشغيل التزيين؟",
       "options": [
-        "`onDidSaveTextDocument`",
-        "`onDidChangeTextDocument`",
         "`onDidOpenTextDocument`",
-        "`onDidCloseTextDocument`"
+        "`onDidChangeTextDocument`",
+        "`onDidCloseTextDocument`",
+        "`onDidSaveTextDocument`"
       ],
       "answer": [
         "1"

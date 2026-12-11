@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الفرق بين المساعدات والوسائط كما تصفه الصفحة؟",
       "options": [
+        "المساعدات تُركَّب بـ app.use، والوسائط تُستدعى داخل المعالج",
         "المساعدات تعمل كمعالجات، والوسائط توفر دوالًا فقط",
-        "لا فرق بينهما إلا في الاسم الذي يختاره المستخدم",
         "المساعدات لا تعمل كمعالجات، بل توفر دوالًا مفيدة",
-        "المساعدات تُركَّب بـ app.use، والوسائط تُستدعى داخل المعالج"
+        "لا فرق بينهما إلا في الاسم الذي يختاره المستخدم"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أين تُستورد getCookie وsetCookie؟",
       "options": [
-        "من hono/helper/cookie",
         "من hono/cookie",
-        "من نواة hono مباشرة",
-        "من @hono/cookie-server"
+        "من @hono/cookie-server",
+        "من hono/helper/cookie",
+        "من نواة hono مباشرة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "المثال يستورد «import { getCookie, setCookie } from 'hono/cookie'»، ثم يستخدمهما داخل معالج على مسار /cookie."
     },
@@ -41,8 +41,8 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل setCookie(c, 'delicious_cookie', 'macha')؟",
       "options": [
-        "يقرأ قيمة ملف تعريف ارتباط قائم من الطلب",
         "يحذف ملف تعريف الارتباط من متصفح العميل",
+        "يقرأ قيمة ملف تعريف ارتباط قائم من الطلب",
         "يسجّل قيمة ملف تعريف الارتباط في سجل الخادم",
         "يضبط ملف ارتباط بهذا الاسم والقيمة"
       ],
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "أيٌّ من التالي يظهر في قائمة المساعدات المتاحة في الصفحة؟",
       "options": [
+        "SSG وStreaming وTesting",
         "Serve Static وBasic Auth وLogger",
         "Bearer Auth وJWT Middleware وCSRF",
-        "Cache وCompress وCORS",
-        "SSG وStreaming وTesting"
+        "Cache وCompress وCORS"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "القائمة تضم Cookie وcss وDev وFactory وhtml وJWT وSSG وStreaming وTesting وWebSocket، أما Cache وCompress وCORS فهي وسائط لا مساعدات."
     }

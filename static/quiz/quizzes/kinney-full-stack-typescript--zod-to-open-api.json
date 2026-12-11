@@ -10,9 +10,9 @@
       "prompt": "ما الملف الجديد الذي يُنشأ لتحويل المخططات إلى OpenAPI؟",
       "options": [
         "`openapi.ts`",
-        "`zod.ts`",
+        "`swagger.ts`",
         "`api.ts`",
-        "`swagger.ts`"
+        "`zod.ts`"
       ],
       "answer": [
         "0"
@@ -26,9 +26,9 @@
       "prompt": "أين تُقدَّم مواصفة OpenAPI الخام؟",
       "options": [
         "على المسار `/api-docs`",
-        "على `/openapi.yaml`",
+        "على `/swagger`",
         "على الجذر",
-        "على `/swagger`"
+        "على `/openapi.yaml`"
       ],
       "answer": [
         "0"

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تضمّن Testing Library؟",
       "options": [
-        "مطابقات مفيدة لعناصر DOM",
-        "بينما تضمّن مكتبةً لبناء المكوّنات داخل الاختبار",
         "دوالّ لقياس تغطية الشيفرة بعد كلّ تشغيل",
-        "أدوات لمحاكاة طلبات الشبكة داخل الاختبار"
+        "مطابقات مفيدة لعناصر DOM",
+        "أدوات لمحاكاة طلبات الشبكة داخل الاختبار",
+        "بينما تضمّن مكتبةً لبناء المكوّنات داخل الاختبار"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تضمّن Testing Library أيضًا بعض **matchers (المُطابِقات)** المفيدة لإصدار توقّعات على عناصر DOM.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "أي حزمة تُجلب لتوسيع `expect`؟",
       "options": [
         "`vitest-dom`",
-        "`@testing-library/react`",
         "`jest-dom`",
-        "`@testing-library/jest-dom/vitest`"
+        "`@testing-library/jest-dom/vitest`",
+        "`@testing-library/react`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.»"
     }

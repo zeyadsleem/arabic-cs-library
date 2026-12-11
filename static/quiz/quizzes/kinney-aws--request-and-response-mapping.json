@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أيّ حقل يُعدّ من الإصدار 1.0 في حدث HTTP API؟",
       "options": [
-        "`event.headers`",
-        "`event.httpMethod`",
         "`event.requestContext.http.method`",
-        "`event.rawPath`"
+        "`event.httpMethod`",
+        "`event.rawPath`",
+        "`event.headers`"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإصدار الافتراضي لـ HTTP APIs المنشأة بـ `--payload-format-version 2.0`؟",
       "options": [
-        "لا إصدار افتراضي",
-        "الإصدار 1.0",
         "كلاهما",
-        "الإصدار 2.0"
+        "الإصدار 1.0",
+        "الإصدار 2.0",
+        "لا إصدار افتراضي"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«الإصدار 2.0 هو الافتراضي لـ HTTP APIs المنشأة بـ `--payload-format-version 2.0`.»"
     }

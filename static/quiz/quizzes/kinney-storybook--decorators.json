@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستخدم الـdecorators في مثال السمات؟",
       "options": [
-        "`@storybook/addon-docs`",
-        "`@storybook/addon-a11y`",
         "`@storybook/addons-themes`",
-        "`@storybook/addon-actions`"
+        "`@storybook/addon-actions`",
+        "`@storybook/addon-docs`",
+        "`@storybook/addon-a11y`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«وإضافة إلى ذلك، يستخدم [`@storybook/addons-themes`](https://storybook.js.org/addons/@storybook/addon-themes/) الـ decorators لتطبيق السمات على قصصك.»"
     }

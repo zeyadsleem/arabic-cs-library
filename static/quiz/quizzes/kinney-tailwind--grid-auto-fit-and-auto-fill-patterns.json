@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "فيمَ يتيح Tailwind تحكمًا دقيقًا؟",
       "options": [
-        "الألوان",
         "الظلال",
-        "الخطوط",
-        "تخطيطات grid"
+        "الألوان",
+        "تخطيطات grid",
+        "الخطوط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يتيح Tailwind CSS تحكمًا دقيقًا في تخطيطات **grid (الشبكة)**.»"
     },
@@ -26,9 +26,9 @@
       "prompt": "أي كلمتين مفتاحيتين تُستخدمان مع `repeat()` لقوائم مسارات ديناميكية؟",
       "options": [
         "`fr` و`px`",
-        "`minmax` و`fit-content`",
+        "`span` و`start`",
         "`auto-fill` و`auto-fit`",
-        "`span` و`start`"
+        "`minmax` و`fit-content`"
       ],
       "answer": [
         "2"
