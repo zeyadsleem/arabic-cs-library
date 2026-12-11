@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "لماذا التحقق من الوسائط مهم؟",
       "options": [
-        "لأنه يسرّع التنفيذ",
-        "لأنه يقلّل الحزمة",
+        "لأنّه يقلّل عدد الاختبارات المطلوبة في الملفّ",
+        "لأنّه يمنع الأخطاء من الظهور في بيئة الإنتاج",
         "لأنه يضمن أن تمر شيفرتك بالبيانات الصحيحة",
-        "لأنه يضيف أنواعًا"
+        "بينما يضمن أن تُستدعى الدالّة مرّة واحدة فقط"
       ],
       "answer": [
         "2"
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي ملف يُذكر؟",
       "options": [
-        "`examples/basic-math`",
+        "`examples/logjam/src/log.js` نفسه في المجلّد",
         "`examples/logjam/src/log.test.js`",
-        "`examples/characters`",
-        "`tests/smoke.spec.ts`"
+        "`examples/scratchpad/index.test.js` في الأمثلة",
+        "بينما يُشار إلى ملفّ `log.test.ts` في المجلّد نفسه"
       ],
       "answer": [
         "1"
