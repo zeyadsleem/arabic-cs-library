@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 19: الوراثة (Inheritance)"
+title: "Lecture 19: Inheritance (المحاضرة 19: الوراثة)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/rgM7Z9BNm1s" title="المحاضرة 19: الوراثة (Inheritance)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/rgM7Z9BNm1s" title="Lecture 19: Inheritance (المحاضرة 19: الوراثة)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

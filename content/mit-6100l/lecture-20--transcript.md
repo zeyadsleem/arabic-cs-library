@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-20
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه"
+title: "Full transcript of lecture 20: Fitness Tracker Object-Oriented Programming Example (النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه)"
 ---
 
 # Full transcript of lecture 20: Fitness Tracker Object-Oriented Programming Example (النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه)
