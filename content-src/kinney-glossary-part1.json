@@ -585,7 +585,7 @@
     },
     {
       "en": "harness",
-      "ar": "بيئة",
+      "ar": "المنصة",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -980,7 +980,7 @@
     },
     {
       "en": "prompt injection",
-      "ar": "حقن الطلبات",
+      "ar": "حقن الموجّه",
       "firstPage": "ai-development-setup--jev"
     },
     {

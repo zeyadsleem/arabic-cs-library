@@ -15,7 +15,7 @@
     },
     {
       "en": "CLS",
-      "ar": "الانزلاق التراكمي للتخطيط",
+      "ar": "الإزاحة التراكمية للتخطيط",
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
@@ -1640,7 +1640,7 @@
     },
     {
       "en": "mapped types",
-      "ar": "الأنواع المُسقطة",
+      "ar": "الأنواع المُحوَّلة",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
@@ -2810,7 +2810,7 @@
     },
     {
       "en": "template literal types",
-      "ar": "القوالب النصّية",
+      "ar": "أنواع القوالب النصّية",
       "firstPage": "react-typescript--typescript-template-literal-types"
     },
     {
@@ -2882,11 +2882,6 @@
       "en": "time slicing",
       "ar": "تقطيع الوقت",
       "firstPage": "react-typescript--concurrent-features-typing-patterns"
-    },
-    {
-      "en": "time-slicing",
-      "ar": "تقسيم الوقت",
-      "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
       "en": "token IDs",
