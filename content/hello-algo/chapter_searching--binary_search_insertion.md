@@ -50,6 +50,7 @@ def binary_search_insertion_simple(nums: list[int], target: int) -> int:
 ```
 
 </div>
+
 ## Case with Duplicate Elements (حالة وجود عناصر مكررة)
 
 <div class="note">
@@ -100,6 +101,7 @@ def binary_search_insertion(nums: list[int], target: int) -> int:
 ```
 
 </div>
+
 <div class="note">
 
 تستخدم شيفرة هذا القسم نهج «المجال المغلق» في كل مواضعها. ويمكن للقارئ المهتم تنفيذ نهج «مغلق من اليسار، مفتوح من اليمين» بنفسه.

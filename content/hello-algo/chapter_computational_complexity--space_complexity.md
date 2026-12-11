@@ -54,6 +54,7 @@ def algorithm(n) -> int:  # Input data
 ```
 
 </div>
+
 ## Calculation Method (طريقة الحساب)
 
 طريقة حساب التعقيد المكاني مماثلة تقريباً لطريقة حساب التعقيد الزمني، إلا أن ما نقيسه يتغير من «عدد العمليات» إلى «مقدار المساحة المستخدمة».
@@ -77,6 +78,7 @@ def algorithm(n: int):
 ```
 
 </div>
+
 **وفي الدوال التعاودية، يلزم إحصاء مساحة إطار المكدس**. تأمل الشيفرة التالية:
 
 <div class="lang-tab">
@@ -100,6 +102,7 @@ def recur(n: int):
 ```
 
 </div>
+
 التعقيد الزمني لكل من الدالتين `loop()` و`recur()` هو $O(n)$، لكن التعقيد المكاني لكل منهما مختلف.
 
 - تستدعي الدالة `loop()` الدالة `function()` عدد $n$ من المرات في حلقة. وفي كل تكرار، تعود `function()` وتحرّر مساحة إطار مكدسها، لذا يبقى التعقيد المكاني $O(1)$.
@@ -143,6 +146,7 @@ def constant(n: int):
 ```
 
 </div>
+
 ### Linear Order $O(n)$ (الترتيب الخطي $O$)
 
 الترتيب الخطي شائع في المصفوفات والقوائم المترابطة والمكدسات والطوابير وغيرها، حيث يتناسب عدد العناصر مع $n$:
@@ -162,6 +166,7 @@ def linear(n: int):
 ```
 
 </div>
+
 وكما يوضح الشكل التالي، فإن عمق التعاود لهذه الدالة هو $n$، أي أن هناك $n$ من دوال `linear_recur()` غير العائدة موجودة في الوقت نفسه، وتستخدم مساحة إطارات مكدس $O(n)$:
 
 <div class="lang-tab">
@@ -177,6 +182,7 @@ def linear_recur(n: int):
 ```
 
 </div>
+
 ![تعقيد مكاني من الترتيب الخطي ناتج عن دالة تعاودية](/images/hello-algo/chapter_computational_complexity--space_complexity_recursive_linear.png)
 
 ### Quadratic Order $O(n^2)$ (الترتيب التربيعي $O$)
@@ -194,6 +200,7 @@ def quadratic(n: int):
 ```
 
 </div>
+
 وكما يوضح الشكل التالي، فإن عمق التعاود لهذه الدالة هو $n$، وتُهيَّأ مصفوفة في كل دالة تعاودية بأطوال $n$ و$n-1$ و$\dots$ و$2$ و$1$، بمتوسط طول $n / 2$، وبذلك تشغل في الإجمال مساحة $O(n^2)$:
 
 <div class="lang-tab">
@@ -210,6 +217,7 @@ def quadratic_recur(n: int) -> int:
 ```
 
 </div>
+
 ![تعقيد مكاني من الترتيب التربيعي ناتج عن دالة تعاودية](/images/hello-algo/chapter_computational_complexity--space_complexity_recursive_quadratic.png)
 
 ### Exponential Order $O(2^n)$ (الترتيب الأسي $O$)
@@ -231,6 +239,7 @@ def build_tree(n: int) -> TreeNode | None:
 ```
 
 </div>
+
 ![تعقيد مكاني من الترتيب الأسي ناتج عن شجرة ثنائية كاملة](/images/hello-algo/chapter_computational_complexity--space_complexity_exponential.png)
 
 ### Logarithmic Order $O(\log n)$ (الترتيب اللوغاريتمي $O$)

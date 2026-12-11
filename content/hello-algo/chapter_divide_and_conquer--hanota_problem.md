@@ -72,6 +72,7 @@ def solve_hanota(A: list[int], B: list[int], C: list[int]):
 ```
 
 </div>
+
 وكما يوضح الشكل أدناه، تشكّل مسألة أبراج هانوي شجرة تعاود بارتفاع $n$، حيث تمثّل كل عقدة مسألة فرعية تقابل استدعاءً للدالة `dfs()`، **لذا يكون التعقيد الزمني $O(2^n)$ والتعقيد المكاني $O(n)$**.
 
 ![شجرة التعاود لمسألة أبراج هانوي](/images/hello-algo/chapter_divide_and_conquer--hanota_recursive_tree.png)
