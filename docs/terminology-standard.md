@@ -491,6 +491,20 @@ down: وسائط is argument, so that swap trades a collision inside one family 
 for a collision in every course that teaches functions. The spelling does not change
 here; only the owner of the bare plural does, and only where both senses are live.
 
+**A configuration parameter is معاملات التهيئة, and an adjective is not an owner.**
+Two follow-ons, settled here because they are the shapes the rule meets first.
+postgres-internals writes معاملات التهيئة four times (pgsql01 twice, pgsql03 twice) and
+معاملات التخزين once, on the same pages where المعاملات means transactions, so the owner
+form is the one that already survives there: a GUC parameter is معاملات التهيئة, never
+bare المعاملات, and a page that lists settings and says "المعاملات التالية" (pgsql08)
+is the shape this sentence is for. An adjective does not own the noun either:
+go-tasker's المعاملات الموضعية for `$1` and `$2`, and خريطة المعاملات for a map of
+parameters passed to a count query, still hand the bare plural to a reader who met
+المعاملات as transactions in the same course. In the courses this rule scopes, the
+owner is the thing the parameter belongs to: معاملات الاستعلام الموضعية, خريطة معاملات
+الاستعلام, معاملات الدالة. Outside those courses nothing changes, and a course that
+mentions no transaction keeps the plain plural.
+
 **The rest of the table, read off the glosses.** Each pair below was checked
 against every bold bilingual gloss in the library rather than taken on trust: the
 count is gloss sites, and a pair is written in only where the glosses already agree
