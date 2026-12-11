@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-17
 slug: exercises
 lang: ar
-title: "تمرين المحاضرة 17 وحلّه: صنف الدائرة"
+title: "Finger Exercises Lecture 17 (التمرين القصير للمحاضرة 17)"
 ---
 
 # Finger Exercises Lecture 17 (التمرين القصير للمحاضرة 17)
