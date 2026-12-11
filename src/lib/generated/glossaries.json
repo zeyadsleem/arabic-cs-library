@@ -10730,6 +10730,12 @@
         "firstSection": "Characteristic Roots."
       },
       {
+        "en": "collatz conjecture",
+        "ar": "حدسية كولاتز",
+        "firstPage": "ch_structures--secstructures-functions",
+        "firstSection": "11"
+      },
+      {
         "en": "Coloring",
         "ar": "تلوين",
         "firstPage": "ch_graphtheory--seccoloring",
@@ -10856,6 +10862,12 @@
         "firstSection": "2"
       },
       {
+        "en": "derivative",
+        "ar": "مشتقة",
+        "firstPage": "backmatter--secaddtops-genfun",
+        "firstSection": "\\(1,1,1,\\ldots\\)."
+      },
+      {
         "en": "Describing Functions",
         "ar": "وصف الدوال",
         "firstPage": "ch_structures--secstructures-functions",
@@ -10946,6 +10958,18 @@
         "firstSection": "Function Definitions."
       },
       {
+        "en": "general solution",
+        "ar": "حل عام",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Solving Congruences"
+      },
+      {
+        "en": "generating series",
+        "ar": "متسلسلة مولِّدة",
+        "firstPage": "backmatter--secaddtops-genfun",
+        "firstSection": "Example 6.1.1."
+      },
+      {
         "en": "Geometric Sequences",
         "ar": "متتاليات هندسية",
         "firstPage": "ch_sequences--secseq-growth",
@@ -11030,6 +11054,12 @@
         "firstSection": "Matching Condition"
       },
       {
+        "en": "mathematical logic",
+        "ar": "منطق رياضي",
+        "firstPage": "ch_sequences--secsequences-conc",
+        "firstSection": "Investigate!"
+      },
+      {
         "en": "Mathematical Statements",
         "ar": "عبارات رياضية",
         "firstPage": "ch_logic--seclogic-statements",
@@ -11070,6 +11100,12 @@
         "ar": "مجاميع جزئية",
         "firstPage": "ch_sequences--secseqintro",
         "firstSection": "Example 4.1.9."
+      },
+      {
+        "en": "partition",
+        "ar": "تقسيم",
+        "firstPage": "ch_graphtheory--secgt-relations",
+        "firstSection": "Objectives"
       },
       {
         "en": "Pascal’s Arithmetical Triangle",
@@ -11168,10 +11204,22 @@
         "firstSection": "Quantifier deductions."
       },
       {
+        "en": "racetrack principle",
+        "ar": "مبدأ مضمار السباق",
+        "firstPage": "ch_sequences--secseq-induction",
+        "firstSection": "Proof."
+      },
+      {
         "en": "Recursive Reasoning",
         "ar": "تفكير تعاودي",
         "firstPage": "ch_sequences--secseq-induction",
         "firstSection": "Recursive Reasoning"
+      },
+      {
+        "en": "recursively",
+        "ar": "تعاوديًا",
+        "firstPage": "ch_structures--secstructures-functions",
+        "firstSection": "Example 5.2.3."
       },
       {
         "en": "Recursively Defined Functions.",
@@ -11196,6 +11244,12 @@
         "ar": "أشجار جذورية",
         "firstPage": "ch_graphtheory--sectrees",
         "firstSection": "Definition 2.2.1. Trees and Forests."
+      },
+      {
+        "en": "rule of four",
+        "ar": "قاعدة الأربع",
+        "firstPage": "ch_structures--secstructures-functions",
+        "firstSection": "Describing Functions"
       },
       {
         "en": "Rules of Logic",

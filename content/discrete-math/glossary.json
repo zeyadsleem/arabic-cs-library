@@ -656,6 +656,60 @@
       "ar": "فهم جدول الصدق",
       "firstPage": "ch_logic--seclogic-implications",
       "firstSection": "Understanding the Truth Table"
+    },
+    {
+      "en": "collatz conjecture",
+      "ar": "حدسية كولاتز",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "11"
+    },
+    {
+      "en": "derivative",
+      "ar": "مشتقة",
+      "firstPage": "backmatter--secaddtops-genfun",
+      "firstSection": "\\(1,1,1,\\ldots\\)."
+    },
+    {
+      "en": "general solution",
+      "ar": "حل عام",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "Solving Congruences"
+    },
+    {
+      "en": "generating series",
+      "ar": "متسلسلة مولِّدة",
+      "firstPage": "backmatter--secaddtops-genfun",
+      "firstSection": "Example 6.1.1."
+    },
+    {
+      "en": "mathematical logic",
+      "ar": "منطق رياضي",
+      "firstPage": "ch_sequences--secsequences-conc",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "partition",
+      "ar": "تقسيم",
+      "firstPage": "ch_graphtheory--secgt-relations",
+      "firstSection": "Objectives"
+    },
+    {
+      "en": "racetrack principle",
+      "ar": "مبدأ مضمار السباق",
+      "firstPage": "ch_sequences--secseq-induction",
+      "firstSection": "Proof."
+    },
+    {
+      "en": "recursively",
+      "ar": "تعاوديًا",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Example 5.2.3."
+    },
+    {
+      "en": "rule of four",
+      "ar": "قاعدة الأربع",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Describing Functions"
     }
   ]
 }
