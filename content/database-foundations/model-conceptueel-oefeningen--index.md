@@ -1,5 +1,5 @@
 ---
-title: "نموذج البيانات المفاهيمي: تمارين"
+title: "Conceptual data model: exercises (نموذج البيانات المفاهيمي: تمارين)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/model_conceptueel_oefeningen/
 ---

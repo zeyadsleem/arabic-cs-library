@@ -1,5 +1,5 @@
 ---
-title: "منح الصلاحيات"
+title: "Allocation of PRIVILEGES (منح الصلاحيات)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_privileges/
 ---

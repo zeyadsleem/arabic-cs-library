@@ -1,5 +1,5 @@
 ---
-title: "جملة SELECT بالتفصيل"
+title: "The SELECT clause in detail (جملة SELECT بالتفصيل)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_select/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "عميل DBSchema لـ PostgreSQL"
+title: "DBSchema PostgreSQL client (عميل DBSchema لـ PostgreSQL)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_DBschema/
 ---

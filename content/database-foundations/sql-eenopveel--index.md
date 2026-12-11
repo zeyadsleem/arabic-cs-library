@@ -1,5 +1,5 @@
 ---
-title: "علاقات واحد إلى متعدد"
+title: "One-to-many relationships (علاقات واحد إلى متعدد)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_eenopveel/
 ---

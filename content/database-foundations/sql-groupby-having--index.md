@@ -1,5 +1,5 @@
 ---
-title: "جملتا GROUP BY وHAVING بالتفصيل"
+title: "The GROUP BY and HAVING clauses in detail (جملتا GROUP BY وHAVING بالتفصيل)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_groupby_having/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "جلب المعلومات من ملف بيانات عبر SQL"
+title: "Fetching information from a data file via SQL (جلب المعلومات من ملف بيانات عبر SQL)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_CSV/
 ---

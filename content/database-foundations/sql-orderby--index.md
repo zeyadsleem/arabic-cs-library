@@ -1,5 +1,5 @@
 ---
-title: "جملة ORDER BY بالتفصيل"
+title: "The ORDER BY clause in detail (جملة ORDER BY بالتفصيل)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_orderby/
 ---

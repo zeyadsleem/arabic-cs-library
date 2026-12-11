@@ -1,5 +1,5 @@
 ---
-title: "جملة WHERE بالتفصيل"
+title: "The WHERE clause in detail (جملة WHERE بالتفصيل)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_where/
 ---
