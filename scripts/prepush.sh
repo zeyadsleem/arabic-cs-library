@@ -88,6 +88,23 @@ if [ -n "$touched" ]; then
   fi
 fi
 
+echo "==> collision gate (new shared Arabic names for the courses this push touches)"
+# Two English terms under one Arabic name is the other half of the terminology
+# rule, and it is how use-the-index-luke came to call both statement and clause
+# جملة. The library carries a backlog, so this compares against the base commit
+# and fails only a collision this push adds: a course with debt can still land
+# progress, and the backlog line shows how much is left.
+node scripts/check-term-collisions.mjs --all --against "$base" 2>/dev/null | tail -2 || true
+for course in $touched; do
+  # The checker exits 1 on exactly the collisions this push adds, so its status
+  # is the gate; the lines above it name the term pair.
+  if ! node scripts/check-term-collisions.mjs "$course" --against "$base"; then
+    echo
+    echo "FAIL $course: an Arabic name that is new to more than one English term (see the NEW lines above)"
+    exit 1
+  fi
+done
+
 echo "==> course validity checks for the courses this push touches"
 # A heading conversion can push a page under its course's Arabic-ratio rule,
 # which publishes that page in English instead of Arabic. The reader then loses

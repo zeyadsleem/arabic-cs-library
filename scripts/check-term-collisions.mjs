@@ -22,19 +22,30 @@
 //
 // A collision that is deliberate can be excused by an entry in
 // scripts/term-collision-allowlist.json (course, ar, en pair, reason). Excused
-// collisions are printed, never silent.
+// collisions are printed, never silent. Only true synonyms belong there: one
+// concept the source itself names two ways, never a collision that "looks
+// fine".
+//
+// The library starts with a backlog, so the gate is baseline-based. With
+// --against <ref> every glossary is read twice, once from the working tree and
+// once at that commit, and only a collision that is not already in the base
+// fails the run. The base's collisions are printed as a backlog with a count,
+// so they stay visible and shrink as courses are fixed. Without --against every
+// collision counts, which is the right mode for the one course you are cleaning
+// up.
 //
 // Usage:
-//   node scripts/check-term-collisions.mjs <course>
-//   node scripts/check-term-collisions.mjs --all [--json]
+//   node scripts/check-term-collisions.mjs <course> [<course>...]
+//   node scripts/check-term-collisions.mjs --all [--against <ref>] [--json]
 //   node scripts/check-term-collisions.mjs <course> --glossary <file>
 //
-// Exit code is 1 when an unexcused collision exists in the selected scope, so
-// it can gate a push.
+// Exit code is 1 when an unexcused, non-baseline collision exists in the
+// selected scope, so it can gate a push.
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
@@ -43,19 +54,20 @@ const allowlistPath = path.join(root, 'scripts/term-collision-allowlist.json');
 
 function usage(message) {
   if (message) console.error(message + '\n');
-  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--json]
-       node scripts/check-term-collisions.mjs --all [--json]`);
+  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--against <ref>] [--json]
+       node scripts/check-term-collisions.mjs --all [--against <ref>] [--json]`);
   process.exit(2);
 }
 
 const args = process.argv.slice(2);
-const flags = { json: false, all: false, glossary: null };
+const flags = { json: false, all: false, glossary: null, against: null };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
   if (arg === '--json') flags.json = true;
   else if (arg === '--all') flags.all = true;
   else if (arg === '--glossary') flags.glossary = args[++i];
+  else if (arg === '--against') flags.against = args[++i];
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
 }
@@ -95,21 +107,46 @@ function glossaryFiles(course) {
     .map((name) => path.join(sourceRoot, name));
 }
 
+function parseEntries(data, file) {
+  let parsed;
+  try {
+    parsed = typeof data === 'string' ? JSON.parse(data) : data;
+  } catch (error) {
+    console.error(`could not read ${file}: ${error.message}`);
+    return [];
+  }
+  const terms = Array.isArray(parsed) ? parsed : parsed.terms ?? parsed.entries ?? [];
+  const entries = [];
+  for (const term of terms) {
+    if (!term || typeof term.en !== 'string' || typeof term.ar !== 'string') continue;
+    entries.push({ en: term.en, ar: term.ar, firstPage: term.firstPage ?? null });
+  }
+  return entries;
+}
+
 function readEntries(files) {
   const entries = [];
+  for (const file of files) entries.push(...parseEntries(fs.readFileSync(file, 'utf8'), file));
+  return entries;
+}
+
+// The same glossaries as they were at a commit, so a course's existing
+// collisions can be told apart from the ones this push adds.
+function readEntriesAt(ref, files) {
+  const entries = [];
   for (const file of files) {
+    const rel = path.relative(root, file).split(path.sep).join('/');
     let data;
     try {
-      data = JSON.parse(fs.readFileSync(file, 'utf8'));
-    } catch (error) {
-      console.error(`could not read ${file}: ${error.message}`);
-      continue;
+      data = execFileSync('git', ['show', `${ref}:${rel}`], {
+        cwd: root,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore'],
+      });
+    } catch {
+      continue; // a course or a glossary that does not exist at the base
     }
-    const terms = Array.isArray(data) ? data : data.terms ?? data.entries ?? [];
-    for (const term of terms) {
-      if (!term || typeof term.en !== 'string' || typeof term.ar !== 'string') continue;
-      entries.push({ en: term.en, ar: term.ar, firstPage: term.firstPage ?? null });
-    }
+    entries.push(...parseEntries(data, `${ref}:${rel}`));
   }
   return entries;
 }
@@ -152,9 +189,7 @@ function courses() {
   return [...names].sort();
 }
 
-function scan(course) {
-  const files = glossaryFiles(course);
-  const entries = readEntries(files);
+function collisionsOf(course, entries) {
   const byArabic = new Map();
   for (const entry of entries) {
     const key = arabicKey(entry.ar);
@@ -169,8 +204,10 @@ function scan(course) {
   for (const [arKey, english] of byArabic) {
     if (english.size < 2) continue;
     const englishKeys = [...english.keys()].sort();
-    const item = {
+    collisions.push({
+      id: `${course}\u0000${arKey}\u0000${englishKeys.join('|')}`,
       course,
+      arKey,
       ar: [...english.values()][0].ar,
       terms: [...english.values()]
         .map((value) => ({
@@ -179,28 +216,55 @@ function scan(course) {
           firstPage: [...value.pages].sort()[0] ?? null,
         }))
         .sort((a, b) => a.en.localeCompare(b.en)),
-    };
-    const excuse = excused(course, arKey, englishKeys);
-    if (excuse) item.excused = excuse.reason ?? true;
-    collisions.push(item);
+      excused: excused(course, arKey, englishKeys)?.reason ?? null,
+    });
   }
-  collisions.sort((a, b) => b.terms.length - a.terms.length || a.ar.localeCompare(b.ar));
-  return { course, files, terms: entries.length, collisions };
+  return collisions.sort((a, b) => b.terms.length - a.terms.length || a.ar.localeCompare(b.ar));
+}
+
+if (flags.against) {
+  try {
+    execFileSync('git', ['rev-parse', '--verify', '--quiet', `${flags.against}^{commit}`], {
+      cwd: root,
+      stdio: ['ignore', 'ignore', 'ignore'],
+    });
+  } catch {
+    usage(`--against ${flags.against} is not a commit in this repository`);
+  }
+}
+
+function scan(course) {
+  const files = glossaryFiles(course);
+  const entries = readEntries(files);
+  const collisions = collisionsOf(course, entries);
+  let baseline = null;
+  if (flags.against) {
+    const baselineIds = new Set(collisionsOf(course, readEntriesAt(flags.against, files)).map((item) => item.id));
+    baseline = collisions.filter((item) => baselineIds.has(item.id));
+    for (const item of collisions) item.isNew = !baselineIds.has(item.id);
+  }
+  return { course, files, terms: entries.length, collisions, baseline };
 }
 
 const selected = flags.all ? courses() : positional;
 const results = selected.map(scan);
-const failing = results.filter((result) => result.collisions.some((item) => !item.excused));
+const isFailing = (item) => !item.excused && (!flags.against || item.isNew);
+const failing = results.filter((result) => result.collisions.some(isFailing));
+const backlog = results.reduce((sum, result) => sum + (result.baseline?.length ?? 0), 0);
+const added = results.reduce((sum, result) => sum + result.collisions.filter((item) => item.isNew).length, 0);
 
 if (flags.json) {
   console.log(
     JSON.stringify(
       {
+        against: flags.against,
         courses: results.map((result) => ({
           course: result.course,
           terms: result.terms,
           collisions: result.collisions,
         })),
+        backlog,
+        added,
         failing: failing.map((result) => result.course),
       },
       null,
@@ -217,12 +281,19 @@ if (flags.json) {
       console.log(`${result.course}: ${result.terms} terms, one Arabic name per English term`);
       continue;
     }
-    console.log(`${result.course}: ${result.terms} terms, ${result.collisions.length} shared Arabic name(s)`);
+    const newCount = result.collisions.filter((item) => item.isNew).length;
+    const head = flags.against
+      ? `${result.terms} terms, ${result.collisions.length} shared Arabic name(s), ${newCount} not in ${flags.against}`
+      : `${result.terms} terms, ${result.collisions.length} shared Arabic name(s)`;
+    console.log(`${result.course}: ${head}`);
     for (const item of result.collisions) {
-      const mark = item.excused ? 'ok  ' : 'FAIL';
+      const mark = item.excused ? 'ok  ' : item.isNew === false ? 'base' : 'NEW ';
       const terms = item.terms.map((term) => `${term.en}${term.firstPage ? ` (${term.firstPage})` : ''}`).join(' / ');
       console.log(`  ${mark} ${item.ar} ← ${terms}${item.excused ? `  [${item.excused}]` : ''}`);
     }
+  }
+  if (flags.against) {
+    console.log(`\nbacklog at ${flags.against}: ${backlog} collision(s) across the courses read; ${added} new in this tree.`);
   }
 }
 
