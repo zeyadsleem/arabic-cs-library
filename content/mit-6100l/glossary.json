@@ -3410,8 +3410,8 @@
     },
     {
       "en": "indirection",
-      "ar": "الوصول غير المباشر",
-      "firstPage": "course--calendar",
+      "ar": "وصول غير مباشر",
+      "firstPage": "lecture-23--index",
       "firstSection": "course calendar",
       "note": "pages wrote «الوصول غير المباشر»; replaced with this row's rendering"
     },
@@ -4277,7 +4277,7 @@
     {
       "en": "method",
       "ar": "طريقة",
-      "firstPage": "course--calendar",
+      "firstPage": "lecture-02--transcript",
       "firstSection": "course calendar",
       "note": "دالة belongs to function; the singular follows the methods row"
     },
@@ -5843,7 +5843,7 @@
     {
       "en": "sorting",
       "ar": "فرز",
-      "firstPage": "course--calendar",
+      "firstPage": "lecture-10--transcript",
       "firstSection": "course calendar",
       "note": "sort and ordering also appear; sorting is kept as the name"
     },
@@ -6411,7 +6411,7 @@
     {
       "en": "type",
       "ar": "نوع",
-      "firstPage": "instructor-insights--index",
+      "firstPage": "lecture-01--transcript",
       "firstSection": "instructor-insights index",
       "note": "pages wrote «اسم الصنف هو النوع»; replaced with this row's rendering"
     },
