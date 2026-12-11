@@ -1,5 +1,6 @@
 <script>
   import { books, bookPath, sectionPath } from '$lib/content.js';
+  import { countedNoun, formatCount, pageForms } from '$lib/arabic-count.js';
   import { readPosition } from '$lib/reading.js';
   import VideoPlayer from '$lib/VideoPlayer.svelte';
 
@@ -80,7 +81,9 @@
     >
       <span class="book-cover__title">{book.title}</span>
       {#if book.pages}
-        <span class="book-cover__pages">{book.pages} pp</span>
+        <span class="book-cover__pages"
+          >{formatCount(book.pages)} {countedNoun(book.pages, pageForms)}</span
+        >
       {/if}
     </div>
 

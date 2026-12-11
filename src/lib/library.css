@@ -524,11 +524,9 @@ html[dir='ltr'] .press-header__rule {
 }
 
 .book-list-row__author {
-  overflow: hidden;
   color: var(--ink-3);
   font-size: var(--text-xs);
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .book-list-row__meta {
@@ -650,7 +648,6 @@ html[dir='ltr'] .press-header__rule {
 .book-cover__pages {
   font-family: var(--font-mono);
   font-size: var(--text-3xs);
-  direction: ltr;
   opacity: 0.8;
 }
 
@@ -1825,6 +1822,13 @@ html[dir='ltr'] .press-header__rule {
 
 .page {
   padding-block: var(--space-7) var(--space-9);
+}
+
+/* A section heading after a block of cards needs the same gap the rest of the
+   page uses. Without it the heading sits flush on the cards above and reads as
+   a collision. */
+.page > h2 {
+  margin-top: var(--space-7);
 }
 
 .page__lead {

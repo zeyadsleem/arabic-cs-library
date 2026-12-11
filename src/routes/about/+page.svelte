@@ -1,6 +1,13 @@
 <script>
   import { books, library } from '$lib/content.js';
   import { withBasePath } from '$lib/html.js';
+  import {
+    bookForms,
+    countedNoun,
+    formatCount,
+    pageTotalForms,
+    sourceForms,
+  } from '$lib/arabic-count.js';
 
   const translated = books.filter((book) => book.status === 'translated');
   const inProgress = books.filter((book) => book.status === 'in-progress');
@@ -8,6 +15,12 @@
     (book) => book.status !== 'translated' && book.status !== 'in-progress'
   );
   const pages = translated.reduce((sum, book) => sum + (book.pages || 0), 0);
+
+  // These counts move as the library grows, so the noun after each number is
+  // chosen from the number itself, from the same forms the home page uses.
+  const bookCount = countedNoun(translated.length, bookForms);
+  const pageCount = countedNoun(pages, pageTotalForms);
+  const sourceCount = countedNoun(queued.length, sourceForms);
 </script>
 
 <svelte:head>
@@ -39,8 +52,9 @@
     <section class="colophon-card">
       <h3>الأرقام الآن</h3>
       <p>
-        {translated.length} كتاباً مكتملاً، و{pages} صفحة مترجمة، و{queued.length}
-        مصدراً في الطابور بين مترجمٍ قيد العمل ومصدرٍ ينتظر إذن الترخيص.
+        {formatCount(translated.length)} {bookCount}، و{formatCount(pages)}
+        {pageCount}، و{formatCount(queued.length)} {sourceCount} بين مترجمٍ قيد
+        العمل ومصدرٍ ينتظر إذن الترخيص.
       </p>
     </section>
     <section class="colophon-card">
@@ -71,7 +85,9 @@
         >
           <span class="book-list-row__title">{book.title}</span>
           <span class="book-list-row__author">{book.author}</span>
-          <span class="book-list-row__meta">{book.pages ?? '—'}</span>
+          <span class="book-list-row__meta"
+            >{book.pages ? formatCount(book.pages) : '—'}</span
+          >
           <span class="badge badge--done">مترجم</span>
         </a>
       </li>
@@ -86,7 +102,9 @@
           <a class="book-list-row" href={withBasePath(`/book/${book.id}`)}>
             <span class="book-list-row__title">{book.title}</span>
             <span class="book-list-row__author">{book.author}</span>
-            <span class="book-list-row__meta">{book.pages ?? '—'}</span>
+            <span class="book-list-row__meta"
+              >{book.pages ? formatCount(book.pages) : '—'}</span
+            >
             <span class="badge badge--progress">قيد الإنجاز</span>
           </a>
         </li>
