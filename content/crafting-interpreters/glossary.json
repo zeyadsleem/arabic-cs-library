@@ -2085,7 +2085,7 @@
     },
     {
       "en": "precise GC",
-      "ar": "جامع القمامة دقيق",
+      "ar": "جامع القمامة الدقيق",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -3210,6 +3210,12 @@
       "ar": "نسخة",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
+    },
+    {
+      "en": "concurrent garbage collector",
+      "ar": "جامع القمامة المتزامن",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Introduction"
     }
   ]
 }

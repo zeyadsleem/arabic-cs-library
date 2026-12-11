@@ -7927,6 +7927,12 @@
         "firstSection": "Welcome"
       },
       {
+        "en": "concurrent garbage collector",
+        "ar": "جامع القمامة المتزامن",
+        "firstPage": "garbage-collection--index",
+        "firstSection": "Introduction"
+      },
+      {
         "en": "constant folding",
         "ar": "طيّ ثوابت",
         "firstPage": "a-map-of-the-territory--index",
@@ -9510,7 +9516,7 @@
       },
       {
         "en": "precise GC",
-        "ar": "جامع القمامة دقيق",
+        "ar": "جامع القمامة الدقيق",
         "firstPage": "garbage-collection--index",
         "firstSection": "Garbage Collection"
       },
