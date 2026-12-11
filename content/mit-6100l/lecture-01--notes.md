@@ -314,7 +314,7 @@ title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى 
 
 - **scalar (قياسية)** — لا يمكن تقسيمها:
   - أعداد: `8.3`، `2`.
-  - **truth value (قيمة بوليانية)**: `True`، `False`.
+  - **truth value (قيمة صوابية)**: `True`، `False`.
 - **non-scalar (غير قياسية)** — لها بنية داخلية يمكن الوصول إليها:
   - **lists (القوائم)**.
   - **dictionaries (القواميس)**.

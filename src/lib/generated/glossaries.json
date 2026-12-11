@@ -14440,22 +14440,24 @@
       },
       {
         "en": "boolean",
-        "ar": "بولياني",
+        "ar": "قيمة منطقية",
         "firstPage": "lecture-02--notes",
-        "firstSection": "lecture 2 · slide 31"
+        "firstSection": "lecture 2 · slide 31",
+        "note": "the pages write قيمة منطقية; the transliteration بولياني is gone from this course"
       },
       {
         "en": "boolean flag",
-        "ar": "علم بولياني",
+        "ar": "علم منطقي",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 25",
-        "note": "pages wrote «راية منطقية»; replaced with this row's rendering"
+        "note": "the pages write علم منطقي; follows the boolean row"
       },
       {
         "en": "boolean value",
-        "ar": "قيمة بوليانية",
+        "ar": "قيمة منطقية",
         "firstPage": "lecture-04--notes",
-        "firstSection": "lecture 4 · slide 25"
+        "firstSection": "lecture 4 · slide 25",
+        "note": "the pages write قيمة منطقية; follows the boolean row"
       },
       {
         "en": "boundary case",
@@ -15778,6 +15780,13 @@
         "ar": "دالة",
         "firstPage": "lecture-17--index",
         "firstSection": "lecture 17 · overview"
+      },
+      {
+        "en": "methods",
+        "ar": "طرائق",
+        "firstPage": "course--calendar",
+        "firstSection": "course calendar",
+        "note": "its own row because دالة belongs to function; the pages had drifted to الدوال, الطرق and دالتان"
       },
       {
         "en": "midpoint",

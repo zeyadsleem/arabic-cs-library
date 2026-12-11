@@ -283,7 +283,7 @@ for i in range(1,11):
 
 ## Slide 25: **Big idea** (الشريحة 25: الفكرة الكبرى)
 
-يمكن استخدام **boolean values (القيم البوليانية)** كـ**signals (إشارات)** إلى أن شيئًا قد حدث. ونسمّيها **boolean flags (أعلامًا بوليانية)**.
+يمكن استخدام **boolean values (قيم منطقية)** كـ**signals (إشارات)** إلى أن شيئًا قد حدث. ونسمّيها **boolean flags (أعلامًا منطقية)**.
 
 ## Slide 26: **while loop or for loop?** (الشريحة 26: `while` loop أم `for` loop؟)
 

@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**object oriented programming (البرمجة كائنية التوجه)**: **data abstraction (تجريد البيانات)**، و**class def (تعريف الصنف)**، و**class instances (نُسخ الصنف)**، و**methods (الدوال)**.
+**object oriented programming (البرمجة كائنية التوجه)**: **data abstraction (تجريد البيانات)**، و**class def (تعريف الصنف)**، و**class instances (نُسخ الصنف)**، و**methods (الطرائق)**.
 
 ## Lecture materials (مواد المحاضرة)
 
