@@ -1,5 +1,5 @@
 ---
-title: "ما الخلفية، وكيف يصل إليها الطلب"
+title: "What a backend is and how it works (ما الخلفية، وكيف يصل إليها الطلب)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6Ss4dJD9Kzg&t=0s"
 ---

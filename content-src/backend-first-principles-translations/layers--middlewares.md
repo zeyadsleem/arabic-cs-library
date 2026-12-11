@@ -1,5 +1,5 @@
 ---
-title: "البرمجيات الوسيطة: دوالّ بين المراحل"
+title: "Middlewares and why their order matters (البرمجيات الوسيطة: دوالّ بين المراحل)"
 ---
 
 ## Functions in the middle (دوالّ في المنتصف)

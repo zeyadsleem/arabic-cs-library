@@ -1,5 +1,5 @@
 ---
-title: "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة"
+title: "Cookies, stateful and stateless auth, and API keys (ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة)"
 ---
 
 ## The two pieces: stateful and stateless (القطعتان: ذات حالة وبلا حالة)

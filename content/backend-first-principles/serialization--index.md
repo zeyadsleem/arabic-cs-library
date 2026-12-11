@@ -1,5 +1,5 @@
 ---
-title: "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات"
+title: "What serialization is and why both sides need it (التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=vzg90tY3uM0&t=0s"
 ---

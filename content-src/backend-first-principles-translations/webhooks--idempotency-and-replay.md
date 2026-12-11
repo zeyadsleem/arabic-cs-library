@@ -1,5 +1,5 @@
 ---
-title: "معرّفات التسليم والتكرار وإعادة الإرسال"
+title: "Delivery ids, duplicates and replay (معرّفات التسليم والتكرار وإعادة الإرسال)"
 ---
 
 ## The 200 that got lost (الـ 200 التي ضاعت)

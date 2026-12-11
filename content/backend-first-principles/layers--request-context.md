@@ -1,5 +1,5 @@
 ---
-title: "سياق الطلب: ذاكرة تعيش بقدر الطلب"
+title: "Request context (سياق الطلب: ذاكرة تعيش بقدر الطلب)"
 lang: ar
 source: "https://www.youtube.com/watch?v=hyc-7w3pee8&t=3074s"
 ---

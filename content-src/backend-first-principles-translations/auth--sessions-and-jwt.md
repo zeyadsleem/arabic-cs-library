@@ -1,5 +1,5 @@
 ---
-title: "HTTP بلا حالة، والجلسات، والرموز JWT"
+title: "Stateless HTTP, sessions and JWTs (HTTP بلا حالة، والجلسات، والرموز JWT)"
 ---
 
 ## The memory problem (مشكلة الذاكرة)

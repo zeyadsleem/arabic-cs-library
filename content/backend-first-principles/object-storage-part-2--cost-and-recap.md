@@ -1,5 +1,5 @@
 ---
-title: "الكلفة وخلاصة الجزء الثاني"
+title: "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)"
 lang: ar
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=2700s"
 ---

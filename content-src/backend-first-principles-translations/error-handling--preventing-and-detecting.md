@@ -1,5 +1,5 @@
 ---
-title: "أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ"
+title: "Preventing errors and catching them early (أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ)"
 ---
 
 ## Failing at startup beats failing on a request (أن تسقط عند الإقلاع أفضل من أن تسقط في الطلب)

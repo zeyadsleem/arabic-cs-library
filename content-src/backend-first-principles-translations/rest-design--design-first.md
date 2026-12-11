@@ -1,5 +1,5 @@
 ---
-title: "صمّم العقد قبل أن تكتب الشيفرة"
+title: "Design the contract before the code (صمّم العقد قبل أن تكتب الشيفرة)"
 ---
 
 ## The interface is an interface (الواجهة واجهة)

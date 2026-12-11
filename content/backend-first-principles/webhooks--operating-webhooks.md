@@ -1,5 +1,5 @@
 ---
-title: "الكمون وإعادة المحاولات والرصد"
+title: "Latency, retries and observability (الكمون وإعادة المحاولات والرصد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=2800s"
 ---

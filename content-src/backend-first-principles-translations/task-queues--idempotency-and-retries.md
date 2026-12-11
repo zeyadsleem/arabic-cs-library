@@ -1,5 +1,5 @@
 ---
-title: "إعادة المحاولة وأمان التكرار"
+title: "Retries, timeouts and idempotency (إعادة المحاولة وأمان التكرار)"
 ---
 
 ## The recurring job: cleaning up what is unused (المهمة المتكرّرة: تنظيف ما لا يُستخدم)

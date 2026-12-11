@@ -1,5 +1,5 @@
 ---
-title: "الحجم المناسب: التوسيع التلقائي والدوال"
+title: "Autoscaling, serverless and where to start (الحجم المناسب: التوسيع التلقائي والدوال)"
 ---
 
 ## Manual sizing: too few or too many (التقدير اليدوي: نقص أو فائض)

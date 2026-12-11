@@ -1,5 +1,5 @@
 ---
-title: "البرمجيات الوسيطة: دوالّ بين المراحل"
+title: "Middlewares and why their order matters (البرمجيات الوسيطة: دوالّ بين المراحل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=hyc-7w3pee8&t=1660s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الملفات وصيغها وأي قيمة تفوز عند التعارض"
+title: "Files, formats and which value wins (الملفات وصيغها وأي قيمة تفوز عند التعارض)"
 ---
 
 ## The path from storage to the application (الطريق من المخزن إلى التطبيق)

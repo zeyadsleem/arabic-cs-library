@@ -1,5 +1,5 @@
 ---
-title: "بناء المسارات وشكل الاستجابة"
+title: "Building endpoints and their responses (بناء المسارات وشكل الاستجابة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=3420s"
 ---

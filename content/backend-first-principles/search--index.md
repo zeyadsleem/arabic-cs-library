@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا تكون استعلامات قاعدة البيانات بحثًا"
+title: "Why a database query is not search (لماذا لا تكون استعلامات قاعدة البيانات بحثًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=7_sovzAhRSM&t=0s"
 ---

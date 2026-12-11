@@ -1,5 +1,5 @@
 ---
-title: "المستويات والسياق الذي يحمله كل سطر"
+title: "Levels, JSON and the context of each line (المستويات والسياق الذي يحمله كل سطر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=1980s"
 ---

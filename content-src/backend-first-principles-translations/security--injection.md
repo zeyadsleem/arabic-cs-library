@@ -1,5 +1,5 @@
 ---
-title: "حين يصير المدخل شيفرة: الحقن"
+title: "When input becomes code: injection (حين يصير المدخل شيفرة: الحقن)"
 ---
 
 ## Two languages in one application (لغتان في تطبيق واحد)

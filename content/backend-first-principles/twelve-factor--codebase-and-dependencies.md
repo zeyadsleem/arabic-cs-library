@@ -1,5 +1,5 @@
 ---
-title: "codebase واحدة، وdependencies مُعلنة ومعزولة"
+title: "One codebase, declared dependencies (codebase واحدة، وdependencies مُعلنة ومعزولة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=900s"
 ---

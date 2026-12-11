@@ -1,5 +1,5 @@
 ---
-title: "قيد قاعدة البيانات وحده لا يكفي"
+title: "Syntactic, semantic and type validation (قيد قاعدة البيانات وحده لا يكفي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=qedj_JjjL-U&t=660s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "موازن الحِمل: من يستلم الطلب التالي"
+title: "Load balancer algorithms and health checks (موازن الحِمل: من يستلم الطلب التالي)"
 ---
 
 ## The balancer at the front of the road (الموازن في مقدّمة الطريق)

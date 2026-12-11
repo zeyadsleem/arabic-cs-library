@@ -1,5 +1,5 @@
 ---
-title: "قناة ذات اتجاهين: مصافحة الويب سوكيت"
+title: "WebSocket: an HTTP upgrade (قناة ذات اتجاهين: مصافحة الويب سوكيت)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=1050s"
 ---

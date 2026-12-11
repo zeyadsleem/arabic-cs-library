@@ -1,5 +1,5 @@
 ---
-title: "الكاش والذروة وإبطال ما خزّنته"
+title: "Caching, spikes and invalidation (الكاش والذروة وإبطال ما خزّنته)"
 ---
 
 ## The cache: not repeating the expensive computation (الكاش: أن لا تعيد الحساب الباهظ)

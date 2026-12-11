@@ -1,5 +1,5 @@
 ---
-title: "الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة"
+title: "Invalidation, staleness and the tradeoffs (الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة)"
 ---
 
 ## Why we do not put everything in memory (لماذا لا نضع كل شيء في الذاكرة)

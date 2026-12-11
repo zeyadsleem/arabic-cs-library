@@ -1,5 +1,5 @@
 ---
-title: "طريق المهندس: ثلاث مراحل"
+title: "Expectations, story, implementation, production (طريق المهندس: ثلاث مراحل)"
 ---
 
 ## A contract before we start (عقدٌ قبل أن نبدأ)

@@ -1,5 +1,5 @@
 ---
-title: "الاتساق: أهم صفة في واجهتك"
+title: "Naming, consistency and documentation (الاتساق: أهم صفة في واجهتك)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=5940s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المستويات والسياق الذي يحمله كل سطر"
+title: "Levels, JSON and the context of each line (المستويات والسياق الذي يحمله كل سطر)"
 ---
 
 ## Five levels, each with a meaning (خمس درجات، ولكل درجة معنى)

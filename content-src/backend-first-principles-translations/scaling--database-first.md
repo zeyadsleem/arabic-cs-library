@@ -1,5 +1,5 @@
 ---
-title: "قاعدة البيانات هي العنق عادة"
+title: "The database is usually the bottleneck (قاعدة البيانات هي العنق عادة)"
 ---
 
 ## The repeated-call pattern (نمط النداء المتكرّر)

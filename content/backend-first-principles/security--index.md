@@ -1,5 +1,5 @@
 ---
-title: "الأمن طريقة تفكير لا قائمة تحقّق"
+title: "Security as a way of thinking, not a checklist (الأمن طريقة تفكير لا قائمة تحقّق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=0s"
 ---

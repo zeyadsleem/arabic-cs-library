@@ -1,5 +1,5 @@
 ---
-title: "رفع الملفات الكبيرة من المتصفّح"
+title: "Uploading straight from the browser (رفع الملفات الكبيرة من المتصفّح)"
 ---
 
 ## Five parts at once (الأجزاء الخمسة في وقت واحد)

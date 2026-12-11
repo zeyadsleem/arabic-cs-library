@@ -1,5 +1,5 @@
 ---
-title: "الأمن طريقة تفكير لا قائمة تحقّق"
+title: "Security as a way of thinking, not a checklist (الأمن طريقة تفكير لا قائمة تحقّق)"
 ---
 
 ## Why the list is not enough (لماذا لا تكفي القائمة)

@@ -1,5 +1,5 @@
 ---
-title: "المتانة والاتساق"
+title: "Durability, erasure coding and strong consistency (المتانة والاتساق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=2900s"
 ---

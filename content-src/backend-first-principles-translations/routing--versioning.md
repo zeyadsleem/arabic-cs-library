@@ -1,5 +1,5 @@
 ---
-title: "نسخ المسار والتخلّص التدريجي، والمسار الجامع"
+title: "Route versioning and deprecation (نسخ المسار والتخلّص التدريجي، والمسار الجامع)"
 ---
 
 ## Why paths get copied (لماذا تُنسخ المسارات)

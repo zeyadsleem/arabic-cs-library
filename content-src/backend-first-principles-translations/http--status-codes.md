@@ -1,5 +1,5 @@
 ---
-title: "رموز حالة الردّ"
+title: "Response status codes (رموز حالة الردّ)"
 ---
 
 ## Why we need a status code (لماذا نحتاج رمز الحالة؟)

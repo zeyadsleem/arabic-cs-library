@@ -1,5 +1,5 @@
 ---
-title: "OAuth 2.0 والتصريح"
+title: "OAuth 2.0 and authorization (OAuth 2.0 والتصريح)"
 lang: ar
 source: "https://www.youtube.com/watch?v=A95rliroC8Q&t=3540s"
 ---

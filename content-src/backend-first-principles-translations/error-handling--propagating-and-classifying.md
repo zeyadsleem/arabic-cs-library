@@ -1,5 +1,5 @@
 ---
-title: "رفع الخطأ إلى الأعلى دون أن يفقد معناه"
+title: "Carrying an error up without losing its meaning (رفع الخطأ إلى الأعلى دون أن يفقد معناه)"
 ---
 
 ## Error boundaries between services (حدود الخطأ بين الخدمات)

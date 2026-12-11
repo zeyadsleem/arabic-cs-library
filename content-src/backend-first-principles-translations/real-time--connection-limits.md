@@ -1,5 +1,5 @@
 ---
-title: "حدود الاتصالات المفتوحة"
+title: "Frames, ping/pong and the limits of one machine (حدود الاتصالات المفتوحة)"
 ---
 
 ## A socket is a file (مقبس هو ملف)

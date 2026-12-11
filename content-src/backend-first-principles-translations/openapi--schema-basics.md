@@ -1,5 +1,5 @@
 ---
-title: "وصف المسارات والـ schemas والحقول المطلوبة"
+title: "Describing paths, schemas and required fields (وصف المسارات والـ schemas والحقول المطلوبة)"
 ---
 
 ## The smallest valid file (أصغر ملف صالح)
