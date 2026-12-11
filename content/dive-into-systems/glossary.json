@@ -1,7 +1,7 @@
 {
  "course": "dive-into-systems",
  "source": "content/dive-into-systems",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "terms": [
   {
    "en": "access",
@@ -320,6 +320,12 @@
    "ar": "نمط الأوامر أو الهروب",
    "firstPage": "c17-appendix-2--index",
    "firstSection": "The Vim Editor (17.4.1. محرر Vim)"
+  },
+  {
+   "en": "commodity off-the-shelf, COTS",
+   "ar": "المنتجات الجاهزة التجارية",
+   "firstPage": "c15-parallel--index",
+   "firstSection": "15.1.6. References (15.1.6. المراجع)"
   },
   {
    "en": "compiler",
@@ -790,6 +796,12 @@
    "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
   },
   {
+   "en": "graphics processing unit",
+   "ar": "وحدة معالجة الرسوميات",
+   "firstPage": "c14-sharedmemory--index",
+   "firstSection": "14. Leveraging Shared Memory in the Multicore Era (14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية)"
+  },
+  {
    "en": "grid",
    "ar": "شبكة",
    "firstPage": "c15-parallel--index",
@@ -860,6 +872,12 @@
    "ar": "الفهرسة",
    "firstPage": "c1-intro--index",
    "firstSection": "Introduction to Arrays (1.5.1. مقدمة إلى المصفوفات)"
+  },
+  {
+   "en": "Infrastructure as a service, IaaS",
+   "ar": "البنية التحتية كخدمة",
+   "firstPage": "c15-parallel--index",
+   "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
   },
   {
    "en": "inlining",
@@ -976,6 +994,12 @@
    "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
   },
   {
+   "en": "least recently used",
+   "ar": "الأقل استخدامًا مؤخرًا",
+   "firstPage": "c13-os--index",
+   "firstSection": "13.3.4. Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+  },
+  {
    "en": "length specifiers",
    "ar": "محدِّدات الطول",
    "firstPage": "c10-asm-takeaways--index",
@@ -1016,6 +1040,12 @@
    "ar": "وحدات نواة قابلة للتحميل",
    "firstPage": "c13-os--index",
    "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+  },
+  {
+   "en": "local area network",
+   "ar": "شبكة محلية",
+   "firstPage": "c13-os--index",
+   "firstSection": "13. نظام التشغيل"
   },
   {
    "en": "local variables",
@@ -1168,6 +1198,12 @@
    "firstSection": "11. التخزين وهرم الذاكرة"
   },
   {
+   "en": "memory management unit",
+   "ar": "وحدة إدارة الـ memory",
+   "firstPage": "c13-os--index",
+   "firstSection": "13.3.2. Virtual Address to Physical Address Translation (13.3.2. ترجمة العنوان الافتراضي إلى عنوان فيزيائي)"
+  },
+  {
    "en": "message passing",
    "ar": "تمرير الرسائل",
    "firstPage": "c13-os--index",
@@ -1216,6 +1252,12 @@
    "firstSection": "Converting from Decimal (4.2.3. التحويل من العشري)"
   },
   {
+   "en": "multicore",
+   "ar": "متعددة الأنوية",
+   "firstPage": "c14-sharedmemory--index",
+   "firstSection": "14. Leveraging Shared Memory in the Multicore Era (14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية)"
+  },
+  {
    "en": "multiplexer, MUX",
    "ar": "مضمِّم الإشارة",
    "firstPage": "c5-arch--index",
@@ -1232,6 +1274,12 @@
    "ar": "قفل التبادل المتبادل",
    "firstPage": "c14-sharedmemory--index",
    "firstSection": "Data Races (حالات سباق البيانات)"
+  },
+  {
+   "en": "network interface card",
+   "ar": "بطاقة واجهة الشبكة",
+   "firstPage": "c13-os--index",
+   "firstSection": "13.1.2. Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
   },
   {
    "en": "null character",
@@ -1360,6 +1408,12 @@
    "firstSection": "Paging (13.3.3. الترقيم)"
   },
   {
+   "en": "page table base register",
+   "ar": "سجل قاعدة جدول الـ pages",
+   "firstPage": "c13-os--index",
+   "firstSection": "13.3.3. Paging (13.3.3. الترقيم)"
+  },
+  {
    "en": "paged virtual memory",
    "ar": "الذاكرة الافتراضية المرقَّمة",
    "firstPage": "c13-os--index",
@@ -1370,6 +1424,12 @@
    "ar": "الصفحات",
    "firstPage": "c13-os--index",
    "firstSection": "Paging (13.3.3. الترقيم)"
+  },
+  {
+   "en": "parallel execution",
+   "ar": "التنفيذ المتوازي",
+   "firstPage": "c14-sharedmemory--index",
+   "firstSection": "14.1.1. The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
   },
   {
    "en": "parallelism",
@@ -1436,6 +1496,12 @@
    "ar": "عثرة خط الأنابيب",
    "firstPage": "c5-arch--index",
    "firstSection": "Footnotes (5.6.3. الحواشي)"
+  },
+  {
+   "en": "Platform as a service, PaaS",
+   "ar": "المنصة كخدمة",
+   "firstPage": "c15-parallel--index",
+   "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
   },
   {
    "en": "pointer variable",
@@ -1780,6 +1846,12 @@
    "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
   },
   {
+   "en": "Software as a service, SaaS",
+   "ar": "البرمجيات كخدمة",
+   "firstPage": "c15-parallel--index",
+   "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
+  },
+  {
    "en": "special purpose",
    "ar": "خاصة الغرض",
    "firstPage": "c10-asm-takeaways--index",
@@ -1918,6 +1990,12 @@
    "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
   },
   {
+   "en": "thread",
+   "ar": "الخيط",
+   "firstPage": "c13-os--index",
+   "firstSection": "13. نظام التشغيل"
+  },
+  {
    "en": "thread safe",
    "ar": "آمنة للخيوط",
    "firstPage": "c14-sharedmemory--index",
@@ -1946,6 +2024,12 @@
    "ar": "الرمز",
    "firstPage": "c2-depth--index",
    "firstSection": "Libraries for Manipulating C Strings and Characters (2.6.3. مكتبات التلاعب بسلاسل C والمحارف)"
+  },
+  {
+   "en": "translation look-aside buffer",
+   "ar": "مخزن الترجمة الجانبي",
+   "firstPage": "c13-os--index",
+   "firstSection": "13.3.4. Memory Efficiency (13.3.4. كفاءة الذاكرة)"
   },
   {
    "en": "traps",
@@ -2018,6 +2102,12 @@
    "ar": "العناوين الافتراضية",
    "firstPage": "c13-os--index",
    "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
+  },
+  {
+   "en": "virtual memory",
+   "ar": "الذاكرة الافتراضية",
+   "firstPage": "c13-os--index",
+   "firstSection": "13. نظام التشغيل"
   },
   {
    "en": "VLIW",
