@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«type ApiResponse»"
+      "explanation": "النوع ApiResponse<T, E = Error> يوضّح نمط الاستجابة: قيمة من النوع T، وخطأ اختياري من النوع E افتراضًا."
     }
   ]
 }

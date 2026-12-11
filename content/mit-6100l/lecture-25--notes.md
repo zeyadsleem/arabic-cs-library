@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-25
 slug: notes
 lang: ar
-title: "المحاضرة 25: الرسم البياني (Plotting)"
+title: "Plotting (المحاضرة 25: الرسم البياني)"
 ---
 
 # Plotting (المحاضرة 25: الرسم البياني)
@@ -22,13 +22,13 @@ title: "المحاضرة 25: الرسم البياني (Plotting)"
 
 **منهج الترجمة:** نُقلت هذه المحاضرة ترجمةً عربية كاملة أمينة لشرائح MIT الأصلية تحت رخصة CC BY-NC-SA 4.0، التي تسمح بإعادة التوزيع مع الإسناد وذكر التغييرات وبشرط الاستخدام غير التجاري وأن تُوزَّع كل ترجمة مشتقّة تحت الرخصة نفسها. ملف هذه المحاضرة لا يحمل أي إشعار حقوق طرف ثالث؛ لذلك تُعرض أسفل كل عنوان صورة الشريحة الأصلية كاملةً كما وردت في ملف MIT، ويليها النصّ العربي لمحتواها. أُبقيت الشيفرة وأسماء دوال matplotlib بالإنجليزية كما هي، وأُلحق في نهاية الصفحة ملف الشيفرة الكامل `lec25.py` كما نشرته MIT؛ إذ إن الشيفرة المعروضة داخل الشرائح جزءٌ من صورها لا نصًّا مستخرَجًا. أسماء ملفات البيانات في الشرائح (`USPopulation.txt` و`countryPops.txt` و`temperatures.csv`) تظهر داخل حزمة الشيفرة بالأسماء `lec25_USPopulation.txt` و`lec25_countryPops.txt` و`lec25_temperatures.csv`.
 
-## Slide 1: **Plotting** (الشريحة 1: الرسم البياني)
+## Slide 1: Plotting (الشريحة 1: الرسم البياني)
 
 ![الشريحة 1: **Plotting (الرسم البياني)**](/images/mit-6100l/lecture-25-slide-01.webp)
 
 هذه المحاضرة عن الرسم البياني. يُرفق ملف الشرائح وملفات `.py` للمتابعة جنبًا إلى جنب.
 
-## Slide 2: **why plotting?** (الشريحة 2: لماذا نرسم؟)
+## Slide 2: why plotting? (الشريحة 2: لماذا نرسم؟)
 
 ![الشريحة 2: لماذا نرسم؟](/images/mit-6100l/lecture-25-slide-02.webp)
 
@@ -43,7 +43,7 @@ title: "المحاضرة 25: الرسم البياني (Plotting)"
   - **Stochastic computation (الحساب العشوائي)**
   - وغيرها كثير.
 
-## Slide 3: **the matplotlib library** (الشريحة 3: مكتبة Matplotlib)
+## Slide 3: the matplotlib library (الشريحة 3: مكتبة Matplotlib)
 
 ![الشريحة 3: مكتبة Matplotlib](/images/mit-6100l/lecture-25-slide-03.webp)
 
@@ -58,13 +58,13 @@ import matplotlib.pyplot as plt
 - سنعرض اليوم بعض الأمثلة البسيطة فقط، ومعلومات إضافية كثيرة متاحة في التوثيق المرتبط بـ matplotlib.
 - سترى أمثلة وتفاصيل أخرى كثيرة لهذه الأفكار إن أخذت مقرر 6.100B.
 
-## Slide 4: **a simple example** (الشريحة 4: مثال بسيط)
+## Slide 4: a simple example (الشريحة 4: مثال بسيط)
 
 ![الشريحة 4: مثال بسيط](/images/mit-6100l/lecture-25-slide-04.webp)
 
 الفكرة: أنشئ دوالًا مختلفة لمتغيّر `n`، ثم صوّر الفروق بينها.
 
-## Slide 5: **plotting the data** (الشريحة 5: رسم البيانات)
+## Slide 5: plotting the data (الشريحة 5: رسم البيانات)
 
 ![الشريحة 5: رسم البيانات](/images/mit-6100l/lecture-25-slide-05.webp)
 
@@ -82,38 +82,38 @@ plt.plot(<x values>, <y values>)
   - مضمّنة **Inline in the console (داخل السطر)**.
   - في **In a new window (نافذة جديدة)**.
 
-## Slide 6: **an example** (الشريحة 6: مثال)
+## Slide 6: an example (الشريحة 6: مثال)
 
 ![الشريحة 6: مثال](/images/mit-6100l/lecture-25-slide-06.webp)
 
 لاحظ كيف يملأ `matplotlib` **frame (الإطار)** تلقائيًا.
 
-## Slide 7: **the order of the points matters** (الشريحة 7: ترتيب النقاط مهم)
+## Slide 7: the order of the points matters (الشريحة 7: ترتيب النقاط مهم)
 
 ![الشريحة 7: ترتيب النقاط مهم](/images/mit-6100l/lecture-25-slide-07.webp)
 
 - لنفرض أنني أنشأت مجموعة قيم لـ `n` و لـ `n2`، لكن بترتيب عشوائي.
 - ترسم Python باستخدام ترتيب النقاط وتوصيل النقاط المتتالية.
 
-## Slide 8: **an unordered example** (الشريحة 8: مثال غير مرتّب)
+## Slide 8: an unordered example (الشريحة 8: مثال غير مرتّب)
 
 ![الشريحة 8: مثال غير مرتّب](/images/mit-6100l/lecture-25-slide-08.webp)
 
 صورة تُظهر كيف يبدو الرسم حين تكون نقاط `n` غير مرتّبة.
 
-## Slide 9: **scatter plot, it does not connect the data points** (الشريحة 9: الرسم المبعثر (Scatter Plot) لا يوصّل نقاط البيانات)
+## Slide 9: scatter plot, it does not connect the data points (الشريحة 9: الرسم المبعثر (Scatter Plot) لا يوصّل نقاط البيانات)
 
 ![الشريحة 9: **Scatter Plot (الرسم المبعثر)** لا يوصّل نقاط البيانات](/images/mit-6100l/lecture-25-slide-09.webp)
 
 صورة توضّح الفرق: `plt.scatter` يرسم النقاط فقط بلا خطوط وصل.
 
-## Slide 10: **showing all the data on one plot** (الشريحة 10: إظهار كل البيانات على رسم واحد)
+## Slide 10: showing all the data on one plot (الشريحة 10: إظهار كل البيانات على رسم واحد)
 
 ![الشريحة 10: إظهار كل البيانات على رسم واحد](/images/mit-6100l/lecture-25-slide-10.webp)
 
 صورة تُظهر ما يحدث عند جمع كل البيانات في رسم بياني واحد.
 
-## Slide 11: **producing several plots** (الشريحة 11: إنتاج عدّة رسوم بيانية)
+## Slide 11: producing several plots (الشريحة 11: إنتاج عدّة رسوم بيانية)
 
 ![الشريحة 11: إنتاج عدّة رسوم بيانية](/images/mit-6100l/lecture-25-slide-11.webp)
 
@@ -126,67 +126,67 @@ plt.figure(<arg>)
 - ينشئ عرضًا جديدًا بهذا الاسم إن لم يكن موجودًا.
 - وإذا كان هناك عرض بهذا الاسم، فإعادة فتحه لمعالجة إضافية.
 
-## Slide 12: **the example code** (الشريحة 12: شيفرة المثال)
+## Slide 12: the example code (الشريحة 12: شيفرة المثال)
 
 ![الشريحة 12: شيفرة المثال](/images/mit-6100l/lecture-25-slide-12.webp)
 
 تعرض الشريحة شيفرة المثال الكاملة التي تُنتج الرسوم الأربعة التالية، وهي ضمن ملف `lec25.py` الملحق في نهاية الصفحة.
 
-## Slide 13: **plotting `quad`** (الشريحة 13: عرض `quad`)
+## Slide 13: plotting `quad` (الشريحة 13: عرض `quad`)
 
 ![الشريحة 13: عرض `quad`](/images/mit-6100l/lecture-25-slide-13.webp)
 
 صورة الرسم البياني للدالة التربيعية.
 
-## Slide 14: **plotting `cube`** (الشريحة 14: عرض `cube`)
+## Slide 14: plotting `cube` (الشريحة 14: عرض `cube`)
 
 ![الشريحة 14: عرض `cube`](/images/mit-6100l/lecture-25-slide-14.webp)
 
 صورة الرسم البياني للدالة التكعيبية.
 
-## Slide 15: **plotting `lin`** (الشريحة 15: عرض `lin`)
+## Slide 15: plotting `lin` (الشريحة 15: عرض `lin`)
 
 ![الشريحة 15: عرض `lin`](/images/mit-6100l/lecture-25-slide-15.webp)
 
 صورة الرسم البياني للدالة الخطّية.
 
-## Slide 16: **plotting `expo`** (الشريحة 16: عرض `expo`)
+## Slide 16: plotting `expo` (الشريحة 16: عرض `expo`)
 
 ![الشريحة 16: عرض `expo`](/images/mit-6100l/lecture-25-slide-16.webp)
 
 لاحظ كيف يوسّع `matplotlib` المقياس تلقائيًا ليلائم الرسمين داخل الإطار.
 
-## Slide 17: **a "realistic" example** (الشريحة 17: مثال «واقعي»)
+## Slide 17: a "realistic" example (الشريحة 17: مثال «واقعي»)
 
 ![الشريحة 17: مثال «واقعي»](/images/mit-6100l/lecture-25-slide-17.webp)
 
 اختارت `matplotlib` تلقائيًا مقياسَي `x` و `y` الأنسب للبيانات.
 
-## Slide 18: **a "realistic" example, continued** (الشريحة 18: مثال «واقعي»)
+## Slide 18: a "realistic" example, continued (الشريحة 18: مثال «واقعي»)
 
 ![الشريحة 18: مثال «واقعي»](/images/mit-6100l/lecture-25-slide-18.webp)
 
 صورة تالية من تسلسل المثال الواقعي.
 
-## Slide 19: **a "realistic" example, continued** (الشريحة 19: مثال «واقعي»)
+## Slide 19: a "realistic" example, continued (الشريحة 19: مثال «واقعي»)
 
 ![الشريحة 19: مثال «واقعي»](/images/mit-6100l/lecture-25-slide-19.webp)
 
 صورة تالية من تسلسل المثال الواقعي.
 
-## Slide 20: **a "realistic" example, continued** (الشريحة 20: مثال «واقعي»)
+## Slide 20: a "realistic" example, continued (الشريحة 20: مثال «واقعي»)
 
 ![الشريحة 20: مثال «واقعي»](/images/mit-6100l/lecture-25-slide-20.webp)
 
 صورة تالية من تسلسل المثال الواقعي.
 
-## Slide 21: **a "realistic" example, continued** (الشريحة 21: مثال «واقعي»)
+## Slide 21: a "realistic" example, continued (الشريحة 21: مثال «واقعي»)
 
 ![الشريحة 21: مثال «واقعي»](/images/mit-6100l/lecture-25-slide-21.webp)
 
 صورة تالية من تسلسل المثال الواقعي.
 
-## Slide 22: **adding grid lines** (الشريحة 22: إضافة خطوط الشبكة)
+## Slide 22: adding grid lines (الشريحة 22: إضافة خطوط الشبكة)
 
 ![الشريحة 22: إضافة خطوط الشبكة](/images/mit-6100l/lecture-25-slide-22.webp)
 
@@ -196,31 +196,31 @@ plt.figure(<arg>)
 plt.grid()
 ```
 
-## Slide 23: **let us add another city** (الشريحة 23: لنضف مدينة أخرى)
+## Slide 23: let us add another city (الشريحة 23: لنضف مدينة أخرى)
 
 ![الشريحة 23: لنضف مدينة أخرى](/images/mit-6100l/lecture-25-slide-23.webp)
 
 تعرض الشريحة شيفرة إضافة مدينة ثانية إلى الرسم بوسم (`label`) خاص بها.
 
-## Slide 24: **but where am I?** (الشريحة 24: لكن أين أنا؟)
+## Slide 24: but where am I? (الشريحة 24: لكن أين أنا؟)
 
 ![الشريحة 24: لكن أين أنا؟](/images/mit-6100l/lecture-25-slide-24.webp)
 
 صورة الرسم بعد إضافة المدينة الثانية، مع إبراز السؤال: أين الأشهر على المحور الأفقي، وأين درجات الحرارة على المحور الرأسي؟
 
-## Slide 25: **let us add another city, continued** (الشريحة 25: لنضف مدينة أخرى)
+## Slide 25: let us add another city, continued (الشريحة 25: لنضف مدينة أخرى)
 
 ![الشريحة 25: لنضف مدينة أخرى](/images/mit-6100l/lecture-25-slide-25.webp)
 
 تعرض الشريحة شيفرة إضافة مدينة ثالثة ثم تحديد موضع مفتاح الرسم (`legend`).
 
-## Slide 26: **a plot with two curves** (الشريحة 26: رسم بمنحنيين)
+## Slide 26: a plot with two curves (الشريحة 26: رسم بمنحنيين)
 
 ![الشريحة 26: رسم بمنحنيين](/images/mit-6100l/lecture-25-slide-26.webp)
 
 لاحظ: اختارت Python ألوانًا مختلفة لكل رسم؛ يمكننا تحديدها إن أردنا.
 
-## Slide 27: **controlling the parameters** (الشريحة 27: التحكّم في المعاملات)
+## Slide 27: controlling the parameters (الشريحة 27: التحكّم في المعاملات)
 
 ![الشريحة 27: التحكّم في المعاملات](/images/mit-6100l/lecture-25-slide-27.webp)
 
@@ -233,31 +233,31 @@ plt.grid()
 - يمكن تخطّي أيّ من هذه الاختيارات، فيأخذ `plot` القيمة الافتراضية.
 - الترتيب لا يهمّ، إذ لا التباس بين الرموز.
 
-## Slide 28: **controlling colour and style** (الشريحة 28: التحكّم في اللون والنمط)
+## Slide 28: controlling colour and style (الشريحة 28: التحكّم في اللون والنمط)
 
 ![الشريحة 28: التحكّم في اللون والنمط](/images/mit-6100l/lecture-25-slide-28.webp)
 
 تعرض الشريحة شيفرة تغيير اللون والنمط بمعاملات موضعية مختصرة (`'b-'` و`'r--'` و`'g-.'`).
 
-## Slide 29: **controlling colour and style, continued** (الشريحة 29: التحكّم في اللون والنمط)
+## Slide 29: controlling colour and style, continued (الشريحة 29: التحكّم في اللون والنمط)
 
 ![الشريحة 29: التحكّم في اللون والنمط](/images/mit-6100l/lecture-25-slide-29.webp)
 
 صورة أخرى للتحكّم في اللون والأسلوب.
 
-## Slide 30: **using keyword arguments** (الشريحة 30: استخدام الكلمات المفتاحية)
+## Slide 30: using keyword arguments (الشريحة 30: استخدام الكلمات المفتاحية)
 
 ![الشريحة 30: استخدام الكلمات المفتاحية](/images/mit-6100l/lecture-25-slide-30.webp)
 
 تعرض الشريحة الشيفرة نفسها بوسائط مسمّاة بالكلمات المفتاحية (`color` و`linestyle` و`label`).
 
-## Slide 31: **controlling colour and style, continued** (الشريحة 31: التحكّم في اللون والنمط)
+## Slide 31: controlling colour and style, continued (الشريحة 31: التحكّم في اللون والنمط)
 
 ![الشريحة 31: التحكّم في اللون والنمط](/images/mit-6100l/lecture-25-slide-31.webp)
 
 صورة أخرى للتحكّم في اللون والنمط.
 
-## Slide 32: **line, colour and marker options** (الشريحة 32: خيارات الخط واللون والعلامة)
+## Slide 32: line, colour and marker options (الشريحة 32: خيارات الخط واللون والعلامة)
 
 ![الشريحة 32: خيارات الخط واللون والعلامة](/images/mit-6100l/lecture-25-slide-32.webp)
 
@@ -293,73 +293,73 @@ plt.grid()
 | `^` | مثلث **triangle up (متجه لأعلى)** |
 | `*` | **star (نجمة)** |
 
-## Slide 33: **controlling colour and style, continued** (الشريحة 33: التحكّم في اللون والنمط)
+## Slide 33: controlling colour and style, continued (الشريحة 33: التحكّم في اللون والنمط)
 
 ![الشريحة 33: التحكّم في اللون والنمط](/images/mit-6100l/lecture-25-slide-33.webp)
 
 تعرض الشريحة الشيفرة نفسها بمعاملات موضعية مختصرة مع العلامات (`'.b-'` و`'or--'` و`'*g-.'`).
 
-## Slide 34: **with markers** (الشريحة 34: مع العلامات)
+## Slide 34: with markers (الشريحة 34: مع العلامات)
 
 ![الشريحة 34: مع العلامات](/images/mit-6100l/lecture-25-slide-34.webp)
 
 لاحظ كيف صارت النقاط الفعلية المرسومة مُعلَّمة الآن.
 
-## Slide 35: **controlling the line width** (الشريحة 35: التحكّم في عرض الخط)
+## Slide 35: controlling the line width (الشريحة 35: التحكّم في عرض الخط)
 
 ![الشريحة 35: التحكّم في عرض الخط](/images/mit-6100l/lecture-25-slide-35.webp)
 
 تعرض الشريحة شيفرة تغيير عرض الخط بكلمة `linewidth` المفتاحية (2 و10 و20).
 
-## Slide 36: **many other options** (الشريحة 36: خيارات أخرى كثيرة)
+## Slide 36: many other options (الشريحة 36: خيارات أخرى كثيرة)
 
 ![الشريحة 36: خيارات أخرى كثيرة](/images/mit-6100l/lecture-25-slide-36.webp)
 
 تُظهر الشريحة الرسم بعد تغيير عرض الخطوط.
 
-## Slide 37: **plots inside plots** (الشريحة 37: رسوم داخل رسوم)
+## Slide 37: plots inside plots (الشريحة 37: رسوم داخل رسوم)
 
 ![الشريحة 37: رسوم داخل رسوم](/images/mit-6100l/lecture-25-slide-37.webp)
 
 تعرض الشريحة شيفرة رسمين فوق بعضهما في نافذة واحدة، بدءًا بالجزء الأول `plt.subplot(2,1,1)`.
 
-## Slide 38: **and the plot thickens** (الشريحة 38: ويتّسع الرسم)
+## Slide 38: and the plot thickens (الشريحة 38: ويتّسع الرسم)
 
 ![الشريحة 38: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-38.webp)
 
 لكن هل يمكن أن يكون هذا مضلِّلًا؟ مقاييس `Y` مختلفة!
 
-## Slide 39: **plots inside plots, continued** (الشريحة 39: رسوم داخل رسوم)
+## Slide 39: plots inside plots, continued (الشريحة 39: رسوم داخل رسوم)
 
 ![الشريحة 39: رسوم داخل رسوم](/images/mit-6100l/lecture-25-slide-39.webp)
 
 تعرض الشريحة الجزء الثاني من الشيفرة نفسها (`plt.subplot(2,1,2)`).
 
-## Slide 40: **and the plot thickens, continued** (الشريحة 40: ويتّسع الرسم)
+## Slide 40: and the plot thickens, continued (الشريحة 40: ويتّسع الرسم)
 
 ![الشريحة 40: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-40.webp)
 
 تُظهر الشريحة الرسم البياني بعد تقسيم النافذة إلى جزأين فوق بعضهما.
 
-## Slide 41: **many subplots** (الشريحة 41: كثير من الأجزاء الفرعية)
+## Slide 41: many subplots (الشريحة 41: كثير من الأجزاء الفرعية)
 
 ![الشريحة 41: كثير من الأجزاء الفرعية](/images/mit-6100l/lecture-25-slide-41.webp)
 
 تعرض الشريحة شيفرة شبكة من الأجزاء الفرعية بأربع نوافذ، من `plt.subplot(2,2,1)` إلى `plt.subplot(2,2,3)`.
 
-## Slide 42: **and the plot thickens, continued** (الشريحة 42: ويتّسع الرسم)
+## Slide 42: and the plot thickens, continued (الشريحة 42: ويتّسع الرسم)
 
 ![الشريحة 42: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-42.webp)
 
 تُظهر الشريحة الشبكة النهائية بأربعة أجزاء فرعية في نافذة واحدة.
 
-## Slide 43: **the population of the United States: an example** (الشريحة 43: سكان الولايات المتحدة — مثال)
+## Slide 43: the population of the United States: an example (الشريحة 43: سكان الولايات المتحدة — مثال)
 
 ![الشريحة 43: سكان الولايات المتحدة — مثال](/images/mit-6100l/lecture-25-slide-43.webp)
 
 شريحة فاصلة تعلن مثالًا جديدًا.
 
-## Slide 44: **a more interesting example** (الشريحة 44: مثال أكثر إثارة للاهتمام)
+## Slide 44: a more interesting example (الشريحة 44: مثال أكثر إثارة للاهتمام)
 
 ![الشريحة 44: مثال أكثر إثارة للاهتمام](/images/mit-6100l/lecture-25-slide-44.webp)
 
@@ -369,19 +369,19 @@ plt.grid()
 - نستخدم الرسم للمساعدة على تصوّر الاتجاهات فيها.
 - نستخدم الرسم لطرح أسئلة يمكن اختبارها حسابيًا (وسترى المزيد من هذا إن أخذت مقرر 6.100B).
 
-## Slide 45: **the input file** (الشريحة 45: ملف الإدخال)
+## Slide 45: the input file (الشريحة 45: ملف الإدخال)
 
 ![الشريحة 45: ملف الإدخال](/images/mit-6100l/lecture-25-slide-45.webp)
 
 اسم الملف `USPopulation.txt`، ويحتوي على قائمة بأرقام السكان.
 
-## Slide 46: **plotting the data** (الشريحة 46: رسم البيانات)
+## Slide 46: plotting the data (الشريحة 46: رسم البيانات)
 
 ![الشريحة 46: رسم البيانات](/images/mit-6100l/lecture-25-slide-46.webp)
 
 تعرض الشريحة شيفرة قراءة الملف ورسم بياناته.
 
-## Slide 47: **population growth** (الشريحة 47: نمو السكان)
+## Slide 47: population growth (الشريحة 47: نمو السكان)
 
 ![الشريحة 47: نمو السكان](/images/mit-6100l/lecture-25-slide-47.webp)
 
@@ -391,57 +391,57 @@ plt.grid()
 - أثر الحرب العالمية الثانية.
 - أثر الحرب الأهلية.
 
-## Slide 48: **changing the scale** (الشريحة 48: تغيير المقياس)
+## Slide 48: changing the scale (الشريحة 48: تغيير المقياس)
 
 ![الشريحة 48: تغيير المقياس](/images/mit-6100l/lecture-25-slide-48.webp)
 
 **log scale (المقياس اللوغاريتمي)** يعني أن كل زيادة على المحور تقابل زيادة أُسّية في الحجم، بينما في المقياس العادي كل زيادة تقابل زيادة خطّية في الحجم.
 
-## Slide 49: **population growth, continued** (الشريحة 49: نمو السكان)
+## Slide 49: population growth, continued (الشريحة 49: نمو السكان)
 
 ![الشريحة 49: نمو السكان](/images/mit-6100l/lecture-25-slide-49.webp)
 
 - «ماذا يعني النمو الخطّي على مقياس لوغاريتمي؟»
 - «يمكننا الآن أن نرى أن نموًّا حدث في وقت مبكّر، وسرعته كانت في الواقع أسرع من السنوات اللاحقة.»
 
-## Slide 50: **which did you find more useful?** (الشريحة 50: أيّهما وجدته أكثر إفادة؟)
+## Slide 50: which did you find more useful? (الشريحة 50: أيّهما وجدته أكثر إفادة؟)
 
 ![الشريحة 50: أيّهما وجدته أكثر إفادة؟](/images/mit-6100l/lecture-25-slide-50.webp)
 
 - تغيير **visualization (طريقة التصوّر)** قد يكشف اتجاهات في البيانات لا تُرى بالرسم القياسي.
 - التصوّر يطرح أسئلة، مثل: بالنظر إلى العين، يبدو أن هناك ثلاث فترات نمو أُسّية مختلفة.
 
-## Slide 51: **the population of countries: an example** (الشريحة 51: سكان الدول — مثال)
+## Slide 51: the population of countries: an example (الشريحة 51: سكان الدول — مثال)
 
 ![الشريحة 51: سكان الدول — مثال](/images/mit-6100l/lecture-25-slide-51.webp)
 
 شريحة فاصلة.
 
-## Slide 52: **the data file** (الشريحة 52: ملف البيانات)
+## Slide 52: the data file (الشريحة 52: ملف البيانات)
 
 ![الشريحة 52: ملف البيانات](/images/mit-6100l/lecture-25-slide-52.webp)
 
 اسم الملف `countryPops.txt`. مهتمّون بتحليل أرقام السكان، ولا نهتمّ بالترتيب أو الدولة أو السنة.
 
-## Slide 53: **loading and plotting the data** (الشريحة 53: تحميل البيانات ورسمها)
+## Slide 53: loading and plotting the data (الشريحة 53: تحميل البيانات ورسمها)
 
 ![الشريحة 53: تحميل البيانات ورسمها](/images/mit-6100l/lecture-25-slide-53.webp)
 
 تعرض الشريحة شيفرة قراءة الملف ثم رسمه.
 
-## Slide 54: **population sizes** (الشريحة 54: أحجام السكان)
+## Slide 54: population sizes (الشريحة 54: أحجام السكان)
 
 ![الشريحة 54: أحجام السكان](/images/mit-6100l/lecture-25-slide-54.webp)
 
 صورة رسم بياني لأحجام سكان الدول.
 
-## Slide 55: **a strange finding: the first digits** (الشريحة 55: تحقيق غريب: الخانات الأولى)
+## Slide 55: a strange finding: the first digits (الشريحة 55: تحقيق غريب: الخانات الأولى)
 
 ![الشريحة 55: تحقيق غريب: الخانات الأولى](/images/mit-6100l/lecture-25-slide-55.webp)
 
 صورة تُظهر توزيع الخانات الأولى لأرقام السكان.
 
-## Slide 56: **the frequency of each digit** (الشريحة 56: تكرار كل خانة)
+## Slide 56: the frequency of each digit (الشريحة 56: تكرار كل خانة)
 
 ![الشريحة 56: تكرار كل خانة](/images/mit-6100l/lecture-25-slide-56.webp)
 
@@ -458,13 +458,13 @@ $$P_d = \log_{10}\left(1 + \frac{1}{d}\right)$$
 - ارتفاعات المباني
 - الضرائب المدفوعة
 
-## Slide 57: **comparing cities: an example** (الشريحة 57: مقارنة المدن — مثال)
+## Slide 57: comparing cities: an example (الشريحة 57: مقارنة المدن — مثال)
 
 ![الشريحة 57: مقارنة المدن — مثال](/images/mit-6100l/lecture-25-slide-57.webp)
 
 شريحة فاصلة.
 
-## Slide 58: **an extended example** (الشريحة 58: مثال موسّع)
+## Slide 58: an extended example (الشريحة 58: مثال موسّع)
 
 ![الشريحة 58: مثال موسّع](/images/mit-6100l/lecture-25-slide-58.webp)
 
@@ -474,13 +474,13 @@ $$P_d = \log_{10}\left(1 + \frac{1}{d}\right)$$
   - متوسط درجة الحرارة اليومية لكل يوم على مدى 55 سنة لـ 21 مدينة أمريكية مختلفة.
 - نودّ استكشاف التغيّرات عبر السنين، وعبر المدن.
 
-## Slide 59: **the data file** (الشريحة 59: ملف البيانات)
+## Slide 59: the data file (الشريحة 59: ملف البيانات)
 
 ![الشريحة 59: ملف البيانات](/images/mit-6100l/lecture-25-slide-59.webp)
 
 اسم الملف `temperatures.csv`.
 
-## Slide 60: **`temperatures.csv`: extracting the data** (الشريحة 60: `temperatures.csv` — استخراج البيانات)
+## Slide 60: `temperatures.csv`: extracting the data (الشريحة 60: `temperatures.csv` — استخراج البيانات)
 
 ![الشريحة 60: `temperatures.csv` — استخراج البيانات](/images/mit-6100l/lecture-25-slide-60.webp)
 
@@ -500,7 +500,7 @@ SEATTLE,4.45,19610104
 - نريد حرارة **مدينة معيّنة فقط**، فنرشّح على `CITY`.
 - الملف يخزّن **str (نصّ)**، فنحتاج إلى التحويل.
 
-## Slide 61: **average temperatures** (الشريحة 61: متوسطات الحرارة)
+## Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)
 
 ![الشريحة 61: متوسطات الحرارة](/images/mit-6100l/lecture-25-slide-61.webp)
 
@@ -510,13 +510,13 @@ SEATTLE,4.45,19610104
 - باستخدام أول **label (التسمية)**.
 - ارسم النقاط فقط كـ scatter plot (بلا خطوط وصل).
 
-## Slide 62: **and the temperature is…** (الشريحة 62: ودرجة الحرارة هي …)
+## Slide 62: and the temperature is… (الشريحة 62: ودرجة الحرارة هي …)
 
 ![الشريحة 62: ودرجة الحرارة هي …](/images/mit-6100l/lecture-25-slide-62.webp)
 
 صورة تُظهر أسماء المدن على المحور الرأسي، ومنها: San Juan، Miami، Phoenix ثم Detroit، Chicago، Boston.
 
-## Slide 63: **but the more interesting thing is change over time** (الشريحة 63: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن)
+## Slide 63: but the more interesting thing is change over time (الشريحة 63: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن)
 
 ![الشريحة 63: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن](/images/mit-6100l/lecture-25-slide-63.webp)
 
@@ -525,31 +525,31 @@ SEATTLE,4.45,19610104
 - استعمل الشيفرة السابقة.
 - احصل على بيانات الحرارة لتلك السنة.
 
-## Slide 64: **but the more interesting thing is change over time, continued** (الشريحة 64: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن)
+## Slide 64: but the more interesting thing is change over time, continued (الشريحة 64: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن)
 
 ![الشريحة 64: لكن الأكثر إثارة هو النظر في التغيّر عبر الزمن](/images/mit-6100l/lecture-25-slide-64.webp)
 
 اختر بعض المدن لترسم 55 حرارة (المتوسط السنوي لكل سنة).
 
-## Slide 65: **"the kid is cold outside!"** (الشريحة 65: «الطفل بارد في الخارج!»)
+## Slide 65: "baby it's cold outside!" (الشريحة 65: «الطفل بارد في الخارج!»)
 
 ![الشريحة 65: «الطفل بارد في الخارج!»](/images/mit-6100l/lecture-25-slide-65.webp)
 
 صورة تُظهر عدد الأيام التي كانت فيها الحرارة اليومية أقلّ من 30 درجة فهرنهايت عبر الزمن لكل مدينة.
 
-## Slide 66: **but what is variation?** (الشريحة 66: لكن ما معنى التباين (Variation)؟)
+## Slide 66: but what is variation? (الشريحة 66: لكن ما معنى التباين (Variation)؟)
 
 ![الشريحة 66: لكن ما **variation (معنى التباين)**؟](/images/mit-6100l/lecture-25-slide-66.webp)
 
 الصورة تُظهر أعلى وأدنى ومتوسط الحرارة حسب السنة.
 
-## Slide 67: **but what is variation? continued** (الشريحة 67: لكن ما معنى التباين؟)
+## Slide 67: but what is variation? continued (الشريحة 67: لكن ما معنى التباين؟)
 
 ![الشريحة 67: لكن ما معنى التباين؟](/images/mit-6100l/lecture-25-slide-67.webp)
 
 الصورة نفسها مع توضيح مدرّجات أعلى/أدنى/متوسط.
 
-## Slide 68: **examples from some cities** (الشريحة 68: أمثلة على بعض المدن)
+## Slide 68: examples from some cities (الشريحة 68: أمثلة على بعض المدن)
 
 ![الشريحة 68: أمثلة على بعض المدن](/images/mit-6100l/lecture-25-slide-68.webp)
 
@@ -559,13 +559,13 @@ SEATTLE,4.45,19610104
   - المحور الرأسي في Miami من 40 إلى 90.
   - المحور الرأسي في San Diego من 50 إلى 90.
 
-## Slide 69: **use the same range on the vertical axis for all the plots** (الشريحة 69: استخدم المدى نفسه على المحور الرأسي لكل الرسوم)
+## Slide 69: use the same range on the vertical axis for all the plots (الشريحة 69: استخدم المدى نفسه على المحور الرأسي لكل الرسوم)
 
 ![الشريحة 69: استخدم المدى نفسه على المحور الرأسي لكل الرسوم](/images/mit-6100l/lecture-25-slide-69.webp)
 
 ثبِّت مدى العرض للمحور الرأسي (`ylim`).
 
-## Slide 70: **a better comparison between cities** (الشريحة 70: مقارنة أفضل بين المدن)
+## Slide 70: a better comparison between cities (الشريحة 70: مقارنة أفضل بين المدن)
 
 ![الشريحة 70: مقارنة أفضل بين المدن](/images/mit-6100l/lecture-25-slide-70.webp)
 
@@ -573,7 +573,7 @@ SEATTLE,4.45,19610104
 - يمكن رؤية أن مدى التباين مختلف جدًّا في Boston مقارنةً بـ Miami أو San Diego.
 - ويمكن أيضًا رؤية أن المتوسط في Miami أقرب بكثير إلى الحدّ الأقصى منه إلى الحدّ الأدنى، بخلاف Boston و San Diego.
 
-## Slide 71: **how many days was it…? in 1961?** (الشريحة 71: كم يومًا كانت حرارته…؟ في 1961؟)
+## Slide 71: how many days was it…? in 1961? (الشريحة 71: كم يومًا كانت حرارته…؟ في 1961؟)
 
 ![الشريحة 71: كم يومًا كانت حرارته…؟ في 1961؟](/images/mit-6100l/lecture-25-slide-71.webp)
 
@@ -585,13 +585,13 @@ SEATTLE,4.45,19610104
 - أنشئ قائمة بدرجات الحرارة لسنة معيّنة.
 - عُدّ عدد أيام سنة معيّنة التي كانت فيها حرارة معيّنة هي المتوسط اليومي.
 
-## Slide 72: **how many days was it…? in 1961? continued** (الشريحة 72: كم يومًا كانت حرارته…؟ في 1961؟)
+## Slide 72: how many days was it…? in 1961? continued (الشريحة 72: كم يومًا كانت حرارته…؟ في 1961؟)
 
 ![الشريحة 72: كم يومًا كانت حرارته…؟ في 1961؟](/images/mit-6100l/lecture-25-slide-72.webp)
 
 صورة تُظهر المدرّج التكراري لدرجة الحرارة في سنة 1961.
 
-## Slide 73: **is San Diego boring?** (الشريحة 73: هل San Diego مملّة؟)
+## Slide 73: is San Diego boring? (الشريحة 73: هل San Diego مملّة؟)
 
 ![الشريحة 73: هل San Diego مملّة؟](/images/mit-6100l/lecture-25-slide-73.webp)
 
@@ -599,25 +599,25 @@ SEATTLE,4.45,19610104
 
 سؤال على الشريحة: هل يمكننا **curve (المنحنى)** لأجزاء من هذه البيانات؟ هل التوزيع منتظم؟ أم هل **bell curve (منحنى جرسي، أي غاوسي)**؟
 
-## Slide 74: **change over time?** (الشريحة 74: التغيّر عبر الزمن؟)
+## Slide 74: change over time? (الشريحة 74: التغيّر عبر الزمن؟)
 
 ![الشريحة 74: التغيّر عبر الزمن؟](/images/mit-6100l/lecture-25-slide-74.webp)
 
 ارسم توزيعين، أحدهما لسنة 1961 والآخر لسنة 2015.
 
-## Slide 75: **overlay bar charts** (الشريحة 75: تراكب الأعمدة)
+## Slide 75: overlay bar charts (الشريحة 75: تراكب الأعمدة)
 
 ![الشريحة 75: **Overlay Bar Charts (تراكب الأعمدة)**](/images/mit-6100l/lecture-25-slide-75.webp)
 
 صورة تُظهر الأعمدة فوق بعضها.
 
-## Slide 76: **or you can plot them separately** (الشريحة 76: أو يمكن الرسم على حدة)
+## Slide 76: or you can plot them separately (الشريحة 76: أو يمكن الرسم على حدة)
 
 ![الشريحة 76: أو يمكن الرسم على حدة](/images/mit-6100l/lecture-25-slide-76.webp)
 
 صورة تُظهر الرسم المنفصل للتوزيعين.
 
-## Slide 77: **many other things can be controlled** (الشريحة 77: يمكن التحكّم في أشياء كثيرة أخرى)
+## Slide 77: many other things can be controlled (الشريحة 77: يمكن التحكّم في أشياء كثيرة أخرى)
 
 ![الشريحة 77: يمكن التحكّم في أشياء كثيرة أخرى](/images/mit-6100l/lecture-25-slide-77.webp)
 
@@ -638,7 +638,7 @@ SEATTLE,4.45,19610104
 
 «لقد كشطنا سطح الموضوع اليوم!»
 
-## Slide 78: **MIT OpenCourseWare** (الشريحة 78: MIT OpenCourseWare)
+## Slide 78: MIT OpenCourseWare (الشريحة 78: MIT OpenCourseWare)
 
 ![الشريحة 78: MIT OpenCourseWare](/images/mit-6100l/lecture-25-slide-78.webp)
 
@@ -652,7 +652,7 @@ Fall 2022
 For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.
 ```
 
-## **The full code file, lec25.py (ملف الشيفرة الكامل)**
+## The full code file, lec25.py (ملف الشيفرة الكامل)
 
 هذا ملف الشيفرة الكامل كما نشرته MIT ضمن حزمة المحاضرة، منقولًا حرفيًا دون تغيير.
 
@@ -730,7 +730,7 @@ testValues =  [0,25,9,36,225,4,1,16,625,400,49,441,484,529,81,64,576,100,144,121
 # plt.plot(nVals, cubic)
 # newExpo = []
 # for i in range(30):
-#     newExpo.append(1.6**i)
+#     newExpo.append(1.6i)
 # plt.figure('expo')
 # plt.plot(nVals, newExpo)
 

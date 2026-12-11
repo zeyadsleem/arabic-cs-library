@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-23
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد"
+title: "Full transcript of lecture 23: Complexity Classes Examples (النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد)"
 ---
 
 # Full transcript of lecture 23: Complexity Classes Examples (النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد)

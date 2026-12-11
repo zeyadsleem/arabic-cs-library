@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«يُرجع `\"ACTIVE\"`.»"
+      "explanation": "أمر describe-table يعيد حالة الجدول، والجدول الجاهز حالته ACTIVE، وهو ما تتحقّق منه هذه الخطوة قبل الانتقال إلى الكتابة."
     },
     {
       "id": "ddbx-policies",

@@ -1,13 +1,13 @@
 ---
-title: "المحاضرة 10: القوائم وقابلية التغيير (Mutability)"
+title: "Mutability (المحاضرة 10: القوائم وقابلية التغيير)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Z4bm7xzYpKM" title="المحاضرة 10: القوائم وقابلية التغيير (Mutability)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Z4bm7xzYpKM" title="Mutability (المحاضرة 10: القوائم وقابلية التغيير)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 
-**list operations (عمليات القوائم)**، و**mutability (قابلية التغيير)**: الـ **mutation (التغيير)**، والـ **aliasing (الاسم المستعار)**، وأمثلة دقيقة مع **iteration (تكرارات)** على قائمة L.
+**list operations (عمليات القوائم)**، و**mutability (قابلية التغيير)**: الـ **mutation (التغيير في المكان)**، والـ **aliasing (الأسماء المستعارة)**، وأمثلة دقيقة مع **iteration (تكرارات)** على قائمة L.
 
 ## Lecture materials (مواد المحاضرة)
 

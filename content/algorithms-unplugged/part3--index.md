@@ -1,12 +1,12 @@
 ---
-title: "الجزء الثالث: التخطيط والتنسيق والمحاكاة"
+title: "Part III: Planning, Coordination and Simulation (الجزء الثالث: التخطيط والتنسيق والمحاكاة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الجزء الثالث: التخطيط والتنسيق والمحاكاة
+# Part III: Planning, Coordination and Simulation (الجزء الثالث: التخطيط والتنسيق والمحاكاة)
 
-## نظرة عامة
+## Overview (نظرة عامة)
 
 **Helmut Alt وRüdiger Reischuk**
 

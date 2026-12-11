@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-18
 slug: notes
 lang: ar
-title: "المحاضرة 18: المزيد من دوال الأصناف في Python (More Python Class Methods)"
+title: "More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)"
 ---
 
 # More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)
@@ -434,7 +434,7 @@ print(b)
 # prints 3
 ```
 
-## Slide 29: **implementing `+ - * /` and `float`** (الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()` (IMPLEMENTING `+ - * /` `float()`))
+## Slide 29: **implementing `+ - * /` and `float`** (الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()`)
 
 فاصل: ننتقل الآن من الطباعة إلى العمليات الحسابية على الكسور.
 
@@ -618,7 +618,7 @@ print(f1.reduce())
 # not 5
 ```
 
-## Slide 40: **why oop and bundling the data in this way?** (الشريحة 40: لماذا البرمجة الكينونية وتجميع البيانات بهذه الطريقة؟)
+## Slide 40: **why oop and bundling the data in this way?** (الشريحة 40: لماذا البرمجة كائنية التوجه وتجميع البيانات بهذه الطريقة؟)
 - الشيفرة منظّمة و**modular (قابلة للتقسيم إلى وحدات)**
 - الشيفرة سهلة الصيانة
 - من السهل البناء على الكائنات للحصول على كائنات أكثر تعقيدًا

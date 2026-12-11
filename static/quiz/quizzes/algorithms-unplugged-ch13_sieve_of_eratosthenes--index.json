@@ -1,6 +1,6 @@
 {
   "id": "algorithms-unplugged/ch13_sieve_of_eratosthenes/index",
-  "title": "غربال إراتوستينس — ما أسرع طريقة لحساب جدول الأعداد الأولية؟",
+  "title": "The Sieve of Eratosthenes – How Fast Can We Compute a Prime Number Table? (غربال إراتوستينس — ما أسرع طريقة لحساب جدول الأعداد الأولية؟)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-26/notes",
-  "title": "المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة (Hashing)، والمحاكاة، والختام",
+  "title": "List Access, Hashing, Simulations, and Wrap-Up (المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام)",
   "questions": [
     {
       "id": "l26n-list-access",

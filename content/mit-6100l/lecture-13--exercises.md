@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-13
 slug: exercises
 lang: ar
-title: "المحاضرة 13: تمرين أطوال السلاسل النصية وحله"
+title: "Finger Exercises, string lengths (المحاضرة 13: تمرين أطوال السلاسل النصية وحله)"
 ---
 
 # Finger Exercises Lecture 13 (تمارين التطبيق القصيرة — المحاضرة 13)

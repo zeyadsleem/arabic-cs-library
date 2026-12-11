@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-07
 slug: exercises
 lang: ar
-title: "المحاضرة ٧: التمارين القصيرة وحلولها"
+title: "Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)"
 ---
 
 # Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)
@@ -12,7 +12,7 @@ title: "المحاضرة ٧: التمارين القصيرة وحلولها"
 
 تُترك الشيفرة والتعليقات الإنجليزية كما في المصدر، وتُترجم المواصفات خارج كتل الشيفرة. النص الموجود أصلًا مثل `# Your code here` هو جزء من مطلب التمرين، وليس موضعًا ناقصًا في الترجمة.
 
-## **Source page 1: question 1 of 2** (صفحة المصدر ١ — السؤال ١ من ٢)
+## Source page 1: question 1 of 2 (صفحة المصدر ١ — السؤال ١ من ٢)
 
 **finger exercises, lecture 7 (تمارين المحاضرة ٧ القصيرة).** موعد تسليم الأسئلة أدناه، كما ورد في المصدر التاريخي: الاثنين ٣ أكتوبر ٢٠٢٢، الساعة 03:00:00 مساءً.
 
@@ -50,7 +50,7 @@ def eval_quadratic(a,b,c,x):
     return a*x*x + b*x + c
 ```
 
-## **Source page 2: question 2 of 2** (صفحة المصدر ٢ — السؤال ٢ من ٢)
+## Source page 2: question 2 of 2 (صفحة المصدر ٢ — السؤال ٢ من ٢)
 
 نفّذ الدالة التي تحقق المواصفات أدناه:
 
@@ -93,7 +93,7 @@ def two_quadratics(a1, b1, c1, x1, a2, b2, c2, x2):
     print(eval_quadratic(a1, b1, c1, x1) + eval_quadratic(a2, b2, c2, x2))
 ```
 
-## **Source page 3: publication data** (صفحة المصدر ٣ — بيانات النشر)
+## Source page 3: publication data (صفحة المصدر ٣ — بيانات النشر)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 
@@ -101,7 +101,7 @@ MIT OpenCourseWare — https://ocw.mit.edu
 
 للحصول على معلومات عن الاستشهاد بهذه المواد أو شروط استخدامها، زر: https://ocw.mit.edu/terms
 
-## **Attribution and licence (النسبة والترخيص)**
+## Attribution and licence (النسبة والترخيص)
 
 آنا بيل (Ana Bell)، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، خريف ٢٠٢٢ (Fall 2022)، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. [المقرر الأصلي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/). الترخيص: [CC BY-NC-SA 4.0 — النسبة، غير تجاري، المشاركة بالمثل](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 

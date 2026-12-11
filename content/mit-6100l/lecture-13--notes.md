@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-13
 slug: notes
 lang: ar
-title: "المحاضرة 13: الاستثناءات والتأكيدات"
+title: "Exceptions and Assertions (المحاضرة 13: الاستثناءات والتأكيدات)"
 ---
 
 # Exceptions, assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)

@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-17/notes",
-  "title": "المحاضرة 17: الأصناف في Python (Python Classes)",
+  "title": "Python classes (المحاضرة 17: الأصناف في Python)",
   "questions": [
     {
       "id": "l17n-self-dot",
@@ -64,7 +64,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "الشريحة تقول «يمرّر Python دائمًا argument (الكائن كالمُدخَل) الأول»، ولذلك لا نمرّر self بأنفسنا عند الاستدعاء بالترميز النقطي."
+      "explanation": "الشريحة تقول «يمرّر Python دائمًا the object as the first argument (الكائن كالمُدخَل الأول)»، ولذلك لا نمرّر self بأنفسنا عند الاستدعاء بالترميز النقطي."
     }
   ],
   "version": 1

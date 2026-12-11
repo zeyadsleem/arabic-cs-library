@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-21
 slug: notes
 lang: ar
-title: "شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات"
+title: "Timing programs, counting operations (شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات)"
 ---
 
 # Timing programs, counting operations (شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات)

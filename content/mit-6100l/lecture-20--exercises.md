@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-20
 slug: exercises
 lang: ar
-title: "تمرين المحاضرة 20 وحلّه: الحاوية والطابور"
+title: "Finger Exercises Lecture 20 (التمرين القصير للمحاضرة 20)"
 ---
 
 # Finger Exercises Lecture 20 (التمرين القصير للمحاضرة 20)

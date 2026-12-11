@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-22/notes",
-  "title": "المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
+  "title": "Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)",
   "questions": [
     {
       "id": "l22n-theta-vs-o",

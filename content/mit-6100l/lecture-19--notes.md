@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-19
 slug: notes
 lang: ar
-title: "المحاضرة 19: الوراثة (Inheritance)"
+title: "Inheritance (المحاضرة 19: الوراثة)"
 ---
 
 # Inheritance (المحاضرة 19: الوراثة)
@@ -69,7 +69,7 @@ class Animal(object):
 myanimal = Animal(3)
 ```
 
-## Slide 6: **getters and setters** (الشريحة 6: دوال الجلب (Getters) ودوال التعيين)
+## Slide 6: **getters and setters** (الشريحة 6: دوال الجلب ودوال التعيين)
 
 ```python
 class Animal(object):
@@ -109,7 +109,7 @@ class Animal(object):
 
 - يجب استخدام دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## Slide 8: **instance and dot notation** (الشريحة 8: النسخة (instance) وصيغة النقطة (مراجعة))
+## Slide 8: **instance and dot notation** (الشريحة 8: النسخة وصيغة النقطة (مراجعة))
 
 - **instantiation (إنشاء نسخة)** يُنشئ نسخة من كائن:
 
@@ -457,7 +457,7 @@ class Student(Person):
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS RABBIT". التعريف الكامل يظهر على الشريحة التالية.
 
-## Slide 30: **class variables** `Rabbit` (الشريحة 30: متغيّرات الصنف (Class Variables) والصنف الابن `Rabbit`)
+## Slide 30: **class variables** `Rabbit` (الشريحة 30: متغيّرات الصنف والصنف الابن `Rabbit`)
 
 - **class variables (متغيّرات الصنف)** وقيمها مشتركة بين كل نسخ الصنف
 

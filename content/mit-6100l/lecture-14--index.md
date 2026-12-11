@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 14: القواميس (Dictionaries)"
+title: "Dictionaries (المحاضرة 14: القواميس)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lTgLOuaQsvk" title="المحاضرة 14: القواميس (Dictionaries)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lTgLOuaQsvk" title="Dictionaries (المحاضرة 14: القواميس)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

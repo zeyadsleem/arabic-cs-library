@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء"
+title: "List Comprehension, Functions as Objects, Testing, and Debugging (المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/AZBxs3OvFrY" title="المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/AZBxs3OvFrY" title="List Comprehension, Functions as Objects, Testing, and Debugging (المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

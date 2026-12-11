@@ -1,7 +1,7 @@
 {
   "course": "ostep",
   "source": "Operating Systems: Three Easy Pieces",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "en": "B-trees",
@@ -17,7 +17,7 @@
     },
     {
       "en": "CPU",
-      "ar": "المعالج",
+      "ar": "معالج",
       "firstPage": "intro--index",
       "firstSection": "2"
     },
@@ -41,13 +41,13 @@
     },
     {
       "en": "DMA",
-      "ar": "الوصول المباشر إلى الذاكرة",
+      "ar": "وصول مباشر إلى الذاكرة",
       "firstPage": "file-devices--index",
       "firstSection": "36.5"
     },
     {
       "en": "FIFO",
-      "ar": "الوارد أولًا يخرج أولًا",
+      "ar": "وارد أولًا يخرج أولًا",
       "firstPage": "vm-beyondphys-policy--index",
       "firstSection": "22.3"
     },
@@ -71,7 +71,7 @@
     },
     {
       "en": "LRU",
-      "ar": "الأقل استخدامًا مؤخرًا",
+      "ar": "أقل استخدامًا مؤخرًا",
       "firstPage": "vm-beyondphys-policy--index",
       "firstSection": "22.5"
     },
@@ -95,7 +95,7 @@
     },
     {
       "en": "RAID",
-      "ar": "المصفوفة المتكرّرة من الأقراص الرخيصة",
+      "ar": "مصفوفة متكرّرة من الأقراص الرخيصة",
       "firstPage": "file-raid--index",
       "firstSection": "38"
     },
@@ -131,19 +131,19 @@
     },
     {
       "en": "abstraction",
-      "ar": "التجريد",
+      "ar": "تجريد",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
     {
       "en": "abstractions",
-      "ar": "التجريدات",
+      "ar": "تجريدات",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
     {
       "en": "access control",
-      "ar": "التحكّم في الوصول",
+      "ar": "تحكّم في الوصول",
       "firstPage": "security-access--index",
       "firstSection": "55"
     },
@@ -185,7 +185,7 @@
     },
     {
       "en": "algorithm",
-      "ar": "الخوارزمية",
+      "ar": "خوارزمية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.3"
     },
@@ -197,7 +197,7 @@
     },
     {
       "en": "amortization",
-      "ar": "الإطفاء",
+      "ar": "إطفاء",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
     },
@@ -209,13 +209,13 @@
     },
     {
       "en": "applications",
-      "ar": "التطبيقات",
+      "ar": "تطبيقات",
       "firstPage": "intro--index",
       "firstSection": "2"
     },
     {
       "en": "arguments",
-      "ar": "الوسائط",
+      "ar": "وسائط",
       "firstPage": "cpu-api--index",
       "firstSection": "5.3"
     },
@@ -227,7 +227,7 @@
     },
     {
       "en": "asynchronous I/O",
-      "ar": "الإدخال/الإخراج اللامتزامن",
+      "ar": "إدخال/إخراج لامتزامن",
       "firstPage": "threads-events--index",
       "firstSection": "33.6"
     },
@@ -251,19 +251,19 @@
     },
     {
       "en": "authentication",
-      "ar": "المصادقة",
+      "ar": "مصادقة",
       "firstPage": "security-authentication--index",
       "firstSection": "54"
     },
     {
       "en": "automatic memory",
-      "ar": "الذاكرة التلقائية",
+      "ar": "ذاكرة تلقائية",
       "firstPage": "vm-api--index",
       "firstSection": "14.1"
     },
     {
       "en": "base and bounds",
-      "ar": "القاعدة والحدود",
+      "ar": "قاعدة وحدود",
       "firstPage": "vm-mechanism--index",
       "firstSection": "15.3"
     },
@@ -275,19 +275,19 @@
     },
     {
       "en": "base/bounds",
-      "ar": "القاعدة/الحدود",
+      "ar": "قاعدة/حدود",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
     },
     {
       "en": "batch processing",
-      "ar": "المعالجة بالدفعات",
+      "ar": "معالجة بالدفعات",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
     {
       "en": "best fit",
-      "ar": "الملاءمة الأفضل",
+      "ar": "ملاءمة أفضل",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
     },
@@ -323,7 +323,7 @@
     },
     {
       "en": "bounded buffer",
-      "ar": "المخزن المؤقت المحدود",
+      "ar": "مخزن مؤقت محدود",
       "firstPage": "threads-cv--index",
       "firstSection": "30.2"
     },
@@ -335,13 +335,13 @@
     },
     {
       "en": "broadcast",
-      "ar": "البثّ",
+      "ar": "بثّ",
       "firstPage": "threads-monitors--index",
       "firstSection": "D.6"
     },
     {
       "en": "buddy allocation",
-      "ar": "التخصيص الرفيقي",
+      "ar": "تخصيص رفيقي",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.4"
     },
@@ -383,7 +383,7 @@
     },
     {
       "en": "callback",
-      "ar": "الاستدعاء المرتد",
+      "ar": "استدعاء مرتد",
       "firstPage": "dist-afs--index",
       "firstSection": "50.4"
     },
@@ -401,13 +401,13 @@
     },
     {
       "en": "checksum",
-      "ar": "المجموع الاختباري",
+      "ar": "مجموع اختباري",
       "firstPage": "file-integrity--index",
       "firstSection": "45.3"
     },
     {
       "en": "child",
-      "ar": "الابن",
+      "ar": "ابن",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
     },
@@ -425,13 +425,13 @@
     },
     {
       "en": "client-side caching",
-      "ar": "التخزين المؤقت في جهة العميل",
+      "ar": "تخزين مؤقت في جهة العميل",
       "firstPage": "dist-nfs--index",
       "firstSection": "49.8"
     },
     {
       "en": "coalescing",
-      "ar": "الالتئام",
+      "ar": "التئام",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.2"
     },
@@ -443,19 +443,19 @@
     },
     {
       "en": "compare-and-swap",
-      "ar": "المقارنة والتبديل",
+      "ar": "مقارنة وتبديل",
       "firstPage": "threads-locks--index",
       "firstSection": "28.9"
     },
     {
       "en": "compilation",
-      "ar": "الترجمة",
+      "ar": "ترجمة",
       "firstPage": "lab-tutorial--index",
       "firstSection": "F.2"
     },
     {
       "en": "completely fair scheduler (CFS)",
-      "ar": "المجدول العادل تمامًا",
+      "ar": "مجدول عادل تمامًا",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.7"
     },
@@ -467,7 +467,7 @@
     },
     {
       "en": "concurrency",
-      "ar": "التزامن",
+      "ar": "تزامن",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -485,7 +485,7 @@
     },
     {
       "en": "concurrent programming",
-      "ar": "البرمجة المتزامنة",
+      "ar": "برمجة متزامنة",
       "firstPage": "threads-monitors--index",
       "firstSection": "D"
     },
@@ -515,7 +515,7 @@
     },
     {
       "en": "copy-on-write",
-      "ar": "النسخ عند الكتابة",
+      "ar": "نسخ عند الكتابة",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
@@ -533,13 +533,13 @@
     },
     {
       "en": "crash consistency",
-      "ar": "الاتساق بعد الانهيار",
+      "ar": "اتساق بعد الانهيار",
       "firstPage": "file-journaling--index",
       "firstSection": "42"
     },
     {
       "en": "critical section",
-      "ar": "القسم الحرج",
+      "ar": "قسم حرج",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
     },
@@ -551,7 +551,7 @@
     },
     {
       "en": "cryptography",
-      "ar": "التعمية",
+      "ar": "تعمية",
       "firstPage": "security-crypto--index",
       "firstSection": "56"
     },
@@ -563,7 +563,7 @@
     },
     {
       "en": "data",
-      "ar": "البيانات",
+      "ar": "بيانات",
       "firstPage": "intro--index",
       "firstSection": "2.2"
     },
@@ -593,7 +593,7 @@
     },
     {
       "en": "deadlock",
-      "ar": "الجمود",
+      "ar": "جمود",
       "firstPage": "threads-sema--index",
       "firstSection": "31.4"
     },
@@ -605,7 +605,7 @@
     },
     {
       "en": "debugging",
-      "ar": "التنقيح",
+      "ar": "تنقيح",
       "firstPage": "lab-tutorial--index",
       "firstSection": "F.7"
     },
@@ -635,7 +635,7 @@
     },
     {
       "en": "direct execution",
-      "ar": "التنفيذ المباشر",
+      "ar": "تنفيذ مباشر",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.1"
     },
@@ -647,13 +647,13 @@
     },
     {
       "en": "discretionary access control",
-      "ar": "التحكّم التقديري في الوصول",
+      "ar": "تحكّم تقديري في الوصول",
       "firstPage": "security-access--index",
       "firstSection": "55.5"
     },
     {
       "en": "disk",
-      "ar": "القرص",
+      "ar": "قرص",
       "firstPage": "intro--index",
       "firstSection": "2"
     },
@@ -665,7 +665,7 @@
     },
     {
       "en": "disks",
-      "ar": "الأقراص",
+      "ar": "أقراص",
       "firstPage": "dialogue-threeeasy--index",
       "firstSection": "chapter 1 dialogue"
     },
@@ -713,13 +713,13 @@
     },
     {
       "en": "event-based concurrency",
-      "ar": "التزامن القائم على الأحداث",
+      "ar": "تزامن قائم على الأحداث",
       "firstPage": "threads-events--index",
       "firstSection": "33"
     },
     {
       "en": "exception",
-      "ar": "الاستثناء",
+      "ar": "استثناء",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.2"
     },
@@ -749,13 +749,13 @@
     },
     {
       "en": "external fragmentation",
-      "ar": "التجزئة الخارجية",
+      "ar": "تجزئة خارجية",
       "firstPage": "vm-freespace--index",
       "firstSection": "17"
     },
     {
       "en": "fairness",
-      "ar": "العدالة",
+      "ar": "عدالة",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
     },
@@ -779,7 +779,7 @@
     },
     {
       "en": "fetch-and-add",
-      "ar": "الجلب والجمع",
+      "ar": "جلب وجمع",
       "firstPage": "threads-locks--index",
       "firstSection": "28.11"
     },
@@ -833,13 +833,13 @@
     },
     {
       "en": "first fit",
-      "ar": "الملاءمة الأولى",
+      "ar": "ملاءمة أولى",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
     },
     {
       "en": "flash",
-      "ar": "الوميض",
+      "ar": "وميض",
       "firstPage": "file-ssd--index",
       "firstSection": "44"
     },
@@ -863,7 +863,7 @@
     },
     {
       "en": "fragmentation",
-      "ar": "التجزئة",
+      "ar": "تجزئة",
       "firstPage": "file-ffs--index",
       "firstSection": "41.1"
     },
@@ -875,7 +875,7 @@
     },
     {
       "en": "free list",
-      "ar": "القائمة الحرة",
+      "ar": "قائمة حرة",
       "firstPage": "vm-mechanism--index",
       "firstSection": "15.4"
     },
@@ -899,7 +899,7 @@
     },
     {
       "en": "hard disk",
-      "ar": "القرص الصلب",
+      "ar": "قرص صلب",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
@@ -911,7 +911,7 @@
     },
     {
       "en": "hardware",
-      "ar": "العتاد",
+      "ar": "عتاد",
       "firstPage": "intro--index",
       "firstSection": "2.1"
     },
@@ -929,7 +929,7 @@
     },
     {
       "en": "hypervisor",
-      "ar": "المراقب الفائق",
+      "ar": "مراقب فائق",
       "firstPage": "vmm-intro--index",
       "firstSection": "B.1"
     },
@@ -989,13 +989,13 @@
     },
     {
       "en": "interludes",
-      "ar": "الاستراحات",
+      "ar": "استراحات",
       "firstPage": "cpu-api--index",
       "firstSection": "5"
     },
     {
       "en": "internal fragmentation",
-      "ar": "التجزئة الداخلية",
+      "ar": "تجزئة داخلية",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.1"
     },
@@ -1013,7 +1013,7 @@
     },
     {
       "en": "interrupts",
-      "ar": "المقاطعات",
+      "ar": "مقاطعات",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
@@ -1025,19 +1025,19 @@
     },
     {
       "en": "isolation",
-      "ar": "العزل",
+      "ar": "عزل",
       "firstPage": "intro--index",
       "firstSection": "2.5"
     },
     {
       "en": "join",
-      "ar": "الضم",
+      "ar": "ضم",
       "firstPage": "threads-api--index",
       "firstSection": "27.2"
     },
     {
       "en": "journaling",
-      "ar": "السجلّات",
+      "ar": "سجلّات",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
@@ -1109,7 +1109,7 @@
     },
     {
       "en": "limited direct execution",
-      "ar": "التنفيذ المباشر المحدود",
+      "ar": "تنفيذ مباشر محدود",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.1"
     },
@@ -1121,7 +1121,7 @@
     },
     {
       "en": "linker",
-      "ar": "الرابط",
+      "ar": "رابط",
       "firstPage": "lab-tutorial--index",
       "firstSection": "F.4"
     },
@@ -1133,7 +1133,7 @@
     },
     {
       "en": "load-linked",
-      "ar": "التحميل المرتبط",
+      "ar": "تحميل مرتبط",
       "firstPage": "threads-locks--index",
       "firstSection": "28.10"
     },
@@ -1145,7 +1145,7 @@
     },
     {
       "en": "local variables",
-      "ar": "المتغيّرات المحلية",
+      "ar": "متغيّرات محلية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
     },
@@ -1175,7 +1175,7 @@
     },
     {
       "en": "lottery scheduling",
-      "ar": "الجدولة بالقرعة",
+      "ar": "جدولة بالقرعة",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9"
     },
@@ -1187,19 +1187,19 @@
     },
     {
       "en": "mandatory access control",
-      "ar": "التحكّم الإلزامي في الوصول",
+      "ar": "تحكّم إلزامي في الوصول",
       "firstPage": "security-access--index",
       "firstSection": "55.5"
     },
     {
       "en": "mechanisms",
-      "ar": "الآليات",
+      "ar": "آليات",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
     {
       "en": "memory",
-      "ar": "الذاكرة",
+      "ar": "ذاكرة",
       "firstPage": "intro--index",
       "firstSection": "2"
     },
@@ -1223,7 +1223,7 @@
     },
     {
       "en": "memory-mapping",
-      "ar": "المقابلة إلى الذاكرة",
+      "ar": "مقابلة إلى الذاكرة",
       "firstPage": "vm-complete--index",
       "firstSection": "23.2"
     },
@@ -1235,13 +1235,13 @@
     },
     {
       "en": "metric",
-      "ar": "المقياس",
+      "ar": "مقياس",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
     },
     {
       "en": "mirroring",
-      "ar": "النسخ المعكوس",
+      "ar": "نسخ معكوس",
       "firstPage": "file-raid--index",
       "firstSection": "38.5"
     },
@@ -1253,13 +1253,13 @@
     },
     {
       "en": "monitor",
-      "ar": "المراقب",
+      "ar": "مراقب",
       "firstPage": "threads-monitors--index",
       "firstSection": "D"
     },
     {
       "en": "mount",
-      "ar": "التركيب",
+      "ar": "تركيب",
       "firstPage": "file-intro--index",
       "firstSection": "39.17"
     },
@@ -1296,13 +1296,13 @@
     },
     {
       "en": "multiprocessor scheduling",
-      "ar": "الجدولة على معالجات متعددة",
+      "ar": "جدولة على معالجات متعددة",
       "firstPage": "cpu-sched-multi--index",
       "firstSection": "10"
     },
     {
       "en": "multiprocessors",
-      "ar": "المعالجات المتعدّدة",
+      "ar": "معالجات متعدّدة",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.4"
     },
@@ -1314,7 +1314,7 @@
     },
     {
       "en": "mutual exclusion",
-      "ar": "الاستبعاد المتبادل",
+      "ar": "استبعاد متبادل",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
     },
@@ -1326,31 +1326,31 @@
     },
     {
       "en": "next fit",
-      "ar": "الملاءمة التالية",
+      "ar": "ملاءمة تالية",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
     },
     {
       "en": "niceness",
-      "ar": "اللطف",
+      "ar": "لطف",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.7"
     },
     {
       "en": "non-determinism",
-      "ar": "اللاحتمية",
+      "ar": "لاحتمية",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
     },
     {
       "en": "non-preemptive",
-      "ar": "غير الاستباقية",
+      "ar": "غير استباقية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.4"
     },
     {
       "en": "object-oriented programming",
-      "ar": "البرمجة كائنية التوجّه",
+      "ar": "برمجة كائنية التوجّه",
       "firstPage": "threads-monitors--index",
       "firstSection": "D"
     },
@@ -1386,7 +1386,7 @@
     },
     {
       "en": "oracle",
-      "ar": "العرّاف",
+      "ar": "عرّاف",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.9"
     },
@@ -1398,13 +1398,13 @@
     },
     {
       "en": "overheads",
-      "ar": "النفقات العامة",
+      "ar": "نفقات عامة",
       "firstPage": "intro--index",
       "firstSection": "2.5"
     },
     {
       "en": "overlap",
-      "ar": "التداخل",
+      "ar": "تداخل",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
     },
@@ -1416,7 +1416,7 @@
     },
     {
       "en": "page cache",
-      "ar": "المخزن المؤقت للصفحات",
+      "ar": "مخزن مؤقت للصفحات",
       "firstPage": "vm-complete--index",
       "firstSection": "23.2"
     },
@@ -1476,25 +1476,25 @@
     },
     {
       "en": "paging",
-      "ar": "الترقيم الصفحي",
+      "ar": "ترقيم صفحي",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
     },
     {
       "en": "para-virtualization",
-      "ar": "الافتراضية الجزئية",
+      "ar": "افتراضية جزئية",
       "firstPage": "vmm-intro--index",
       "firstSection": "B.4"
     },
     {
       "en": "parent",
-      "ar": "الأب",
+      "ar": "أب",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
     },
     {
       "en": "parity",
-      "ar": "التكافؤ",
+      "ar": "تكافؤ",
       "firstPage": "file-raid--index",
       "firstSection": "38.6"
     },
@@ -1506,13 +1506,13 @@
     },
     {
       "en": "performance",
-      "ar": "الأداء",
+      "ar": "أداء",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
     },
     {
       "en": "persistence",
-      "ar": "الاستمرارية",
+      "ar": "استمرارية",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -1524,7 +1524,7 @@
     },
     {
       "en": "personal computer",
-      "ar": "الحاسوب الشخصي",
+      "ar": "حاسوب شخصي",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
@@ -1548,7 +1548,7 @@
     },
     {
       "en": "physical memory",
-      "ar": "الذاكرة المادية",
+      "ar": "ذاكرة مادية",
       "firstPage": "intro--index",
       "firstSection": "2.2"
     },
@@ -1572,7 +1572,7 @@
     },
     {
       "en": "policies",
-      "ar": "السياسات",
+      "ar": "سياسات",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -1584,19 +1584,19 @@
     },
     {
       "en": "polling",
-      "ar": "الاستقصاء",
+      "ar": "استقصاء",
       "firstPage": "file-devices--index",
       "firstSection": "36.3"
     },
     {
       "en": "preemptive",
-      "ar": "الاستباقية",
+      "ar": "استباقية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.4"
     },
     {
       "en": "premature optimization",
-      "ar": "التحسين المبكر",
+      "ar": "تحسين مبكر",
       "firstPage": "threads-locks-usage--index",
       "firstSection": "29.5"
     },
@@ -1608,7 +1608,7 @@
     },
     {
       "en": "priority",
-      "ar": "الأولوية",
+      "ar": "أولوية",
       "firstPage": "cpu-sched-mlfq--index",
       "firstSection": "8.1"
     },
@@ -1644,7 +1644,7 @@
     },
     {
       "en": "process",
-      "ar": "العملية",
+      "ar": "عملية",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -1686,7 +1686,7 @@
     },
     {
       "en": "producer/consumer",
-      "ar": "المنتج/المستهلك",
+      "ar": "منتج/مستهلك",
       "firstPage": "threads-cv--index",
       "firstSection": "30.2"
     },
@@ -1704,19 +1704,19 @@
     },
     {
       "en": "programmed I/O (PIO)",
-      "ar": "الإدخال/الإخراج المبرمج",
+      "ar": "إدخال/إخراج مبرمج",
       "firstPage": "file-devices--index",
       "firstSection": "36.5"
     },
     {
       "en": "proportional share",
-      "ar": "الحصة التناسبية",
+      "ar": "حصة تناسبية",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9"
     },
     {
       "en": "protection",
-      "ar": "الحماية",
+      "ar": "حماية",
       "firstPage": "intro--index",
       "firstSection": "2.5"
     },
@@ -1728,13 +1728,13 @@
     },
     {
       "en": "public key cryptography",
-      "ar": "التعمية بالمفتاح العام",
+      "ar": "تعمية بالمفتاح العام",
       "firstPage": "security-crypto--index",
       "firstSection": "56.3"
     },
     {
       "en": "queue",
-      "ar": "الطابور",
+      "ar": "طابور",
       "firstPage": "cpu-sched-mlfq--index",
       "firstSection": "8.1"
     },
@@ -1770,7 +1770,7 @@
     },
     {
       "en": "red-black tree",
-      "ar": "الشجرة الحمراء-السوداء",
+      "ar": "شجرة حمراء-سوداء",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.7"
     },
@@ -1794,13 +1794,13 @@
     },
     {
       "en": "registers",
-      "ar": "السجلات",
+      "ar": "سجلات",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
     },
     {
       "en": "reliability",
-      "ar": "الموثوقية",
+      "ar": "موثوقية",
       "firstPage": "intro--index",
       "firstSection": "2.5"
     },
@@ -1848,13 +1848,13 @@
     },
     {
       "en": "return-from-trap",
-      "ar": "العودة من الفخّ",
+      "ar": "عودة من الفخّ",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.2"
     },
     {
       "en": "root",
-      "ar": "الجذر",
+      "ar": "جذر",
       "firstPage": "cpu-api--index",
       "firstSection": "5.6"
     },
@@ -1866,7 +1866,7 @@
     },
     {
       "en": "round robin",
-      "ar": "الجولة المستديرة",
+      "ar": "جولة مستديرة",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
     },
@@ -1890,7 +1890,7 @@
     },
     {
       "en": "scalable counting",
-      "ar": "العدّ المتوسّع",
+      "ar": "عدّ متوسّع",
       "firstPage": "threads-locks-usage--index",
       "firstSection": "29.1"
     },
@@ -1902,7 +1902,7 @@
     },
     {
       "en": "scheduling",
-      "ar": "الجدولة",
+      "ar": "جدولة",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
@@ -1914,7 +1914,7 @@
     },
     {
       "en": "scrubbing",
-      "ar": "الكشط",
+      "ar": "كشط",
       "firstPage": "file-integrity--index",
       "firstSection": "45.7"
     },
@@ -1956,7 +1956,7 @@
     },
     {
       "en": "segmentation",
-      "ar": "التقطيع",
+      "ar": "تقطيع",
       "firstPage": "vm-segmentation--index",
       "firstSection": "16"
     },
@@ -1980,7 +1980,7 @@
     },
     {
       "en": "semaphores",
-      "ar": "الإشارات",
+      "ar": "إشارات",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -1992,7 +1992,7 @@
     },
     {
       "en": "signal",
-      "ar": "الإشارة",
+      "ar": "إشارة",
       "firstPage": "threads-cv--index",
       "firstSection": "30.1"
     },
@@ -2010,7 +2010,7 @@
     },
     {
       "en": "single sign-on",
-      "ar": "الدخول الموحّد",
+      "ar": "دخول موحّد",
       "firstPage": "security-distributed--index",
       "firstSection": "57.7"
     },
@@ -2028,13 +2028,13 @@
     },
     {
       "en": "space sharing",
-      "ar": "المشاركة المكانية",
+      "ar": "مشاركة مكانية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
     },
     {
       "en": "spatial locality",
-      "ar": "المحلية المكانية",
+      "ar": "محلية مكانية",
       "firstPage": "vm-tlbs--index",
       "firstSection": "19.2"
     },
@@ -2046,13 +2046,13 @@
     },
     {
       "en": "splitting",
-      "ar": "التقسيم",
+      "ar": "تقسيم",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.2"
     },
     {
       "en": "stack",
-      "ar": "المكدّس",
+      "ar": "مكدّس",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
     },
@@ -2076,13 +2076,13 @@
     },
     {
       "en": "standard output",
-      "ar": "المخرج القياسي",
+      "ar": "مخرج قياسي",
       "firstPage": "cpu-api--index",
       "firstSection": "5.4"
     },
     {
       "en": "starvation",
-      "ar": "التجويع",
+      "ar": "تجويع",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
     },
@@ -2100,19 +2100,19 @@
     },
     {
       "en": "store-conditional",
-      "ar": "التخزين الشرطي",
+      "ar": "تخزين شرطي",
       "firstPage": "threads-locks--index",
       "firstSection": "28.10"
     },
     {
       "en": "stride scheduling",
-      "ar": "الجدولة بالخطوة",
+      "ar": "جدولة بالخطوة",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.6"
     },
     {
       "en": "striping",
-      "ar": "التخطيط",
+      "ar": "تخطيط",
       "firstPage": "file-raid--index",
       "firstSection": "38.4"
     },
@@ -2124,13 +2124,13 @@
     },
     {
       "en": "superblock",
-      "ar": "الكتلة العليا",
+      "ar": "كتلة عليا",
       "firstPage": "file-implementation--index",
       "firstSection": "40.2"
     },
     {
       "en": "superuser",
-      "ar": "المستخدم الخارق",
+      "ar": "مستخدم خارق",
       "firstPage": "cpu-api--index",
       "firstSection": "5.6"
     },
@@ -2142,7 +2142,7 @@
     },
     {
       "en": "swapping",
-      "ar": "التبديل",
+      "ar": "تبديل",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
     },
@@ -2154,7 +2154,7 @@
     },
     {
       "en": "synchronization",
-      "ar": "التزامن",
+      "ar": "تزامن",
       "firstPage": "cpu-sched-multi--index",
       "firstSection": "10.2"
     },
@@ -2166,19 +2166,19 @@
     },
     {
       "en": "temporal locality",
-      "ar": "المحلية الزمنية",
+      "ar": "محلية زمنية",
       "firstPage": "vm-tlbs--index",
       "firstSection": "19.2"
     },
     {
       "en": "test-and-set",
-      "ar": "الاختبار والضبط",
+      "ar": "اختبار وضبط",
       "firstPage": "threads-locks--index",
       "firstSection": "28.7"
     },
     {
       "en": "thrashing",
-      "ar": "التراجع",
+      "ar": "تراجع",
       "firstPage": "vm-beyondphys-policy--index",
       "firstSection": "22.11"
     },
@@ -2220,19 +2220,19 @@
     },
     {
       "en": "threads",
-      "ar": "الخيوط",
+      "ar": "خيوط",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
     {
       "en": "thundering herd",
-      "ar": "القطيع الهادر",
+      "ar": "قطيع هادر",
       "firstPage": "threads-monitors--index",
       "firstSection": "D.6"
     },
     {
       "en": "ticket",
-      "ar": "التذكرة",
+      "ar": "تذكرة",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.1"
     },
@@ -2256,7 +2256,7 @@
     },
     {
       "en": "time sharing",
-      "ar": "المشاركة الزمنية",
+      "ar": "مشاركة زمنية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
     },
@@ -2274,7 +2274,7 @@
     },
     {
       "en": "timeout",
-      "ar": "المهلة",
+      "ar": "مهلة",
       "firstPage": "dist-intro--index",
       "firstSection": "48.3"
     },
@@ -2340,7 +2340,7 @@
     },
     {
       "en": "traps",
-      "ar": "الفخاخ",
+      "ar": "فخاخ",
       "firstPage": "cpu-dialogue--index",
       "firstSection": "11"
     },
@@ -2358,7 +2358,7 @@
     },
     {
       "en": "user",
-      "ar": "المستخدم",
+      "ar": "مستخدم",
       "firstPage": "cpu-api--index",
       "firstSection": "5.5"
     },
@@ -2370,13 +2370,13 @@
     },
     {
       "en": "utilization",
-      "ar": "الاستغلال",
+      "ar": "استغلال",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
     },
     {
       "en": "virtual CPUs",
-      "ar": "المعالجات الافتراضية",
+      "ar": "معالجات افتراضية",
       "firstPage": "intro--index",
       "firstSection": "2.1"
     },
@@ -2406,7 +2406,7 @@
     },
     {
       "en": "virtual memory",
-      "ar": "الذاكرة الافتراضية",
+      "ar": "ذاكرة افتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
@@ -2436,13 +2436,13 @@
     },
     {
       "en": "virtualization",
-      "ar": "الافتراضية",
+      "ar": "افتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
     {
       "en": "weakest link",
-      "ar": "الحلقة الأضعف",
+      "ar": "حلقة أضعف",
       "firstPage": "security-intro--index",
       "firstSection": "53.5"
     },
@@ -2472,13 +2472,13 @@
     },
     {
       "en": "worst fit",
-      "ar": "الملاءمة الأسوأ",
+      "ar": "ملاءمة أسوأ",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
     },
     {
       "en": "write-ahead logging",
-      "ar": "التسجيل المسبق للكتابة",
+      "ar": "تسجيل مسبق للكتابة",
       "firstPage": "file-journaling--index",
       "firstSection": "42.3"
     }

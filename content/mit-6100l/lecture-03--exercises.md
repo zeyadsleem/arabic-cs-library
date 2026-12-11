@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-03
 slug: exercises
 lang: ar
-title: "المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية"
+title: "Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)"
 ---
 
 # Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)
@@ -51,7 +51,7 @@ MIT OpenCourseWare — https://ocw.mit.edu
 
 للحصول على معلومات عن الاستشهاد بهذه المواد أو شروط استخدامها، تفضل بزيارة https://ocw.mit.edu/terms.
 
-## **Translation of the lecture code file instructions (ترجمة تعليمات ملف شيفرة المحاضرة)**
+## Translation of the lecture code file instructions (ترجمة تعليمات ملف شيفرة المحاضرة)
 
 **ملاحظة المترجم:** هذه ترجمة للنصوص الإرشادية في الملف، وليست تعديلًا لتعليقاته في النسخة الحرفية أدناه.
 
@@ -73,7 +73,7 @@ MIT OpenCourseWare — https://ocw.mit.edu
 
 يضم الملف حلول التدريبين المنزليين، وحلّي تمريني المحاضرة: عدّاد الوجه الحزين، ومجموع الطرفين باستخدام `end+1`. جميعها محفوظة كاملة بالتعليقات الأصلية في النسخة التالية.
 
-## **The original Python file in full, unchanged (ملف Python الأصلي كاملًا، دون تغيير)**
+## The original Python file in full, unchanged (ملف Python الأصلي كاملًا، دون تغيير)
 
 ```python
 ###################

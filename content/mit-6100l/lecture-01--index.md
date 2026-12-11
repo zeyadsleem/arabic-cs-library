@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 1: مقدمة"
+title: "Lecture 1: Introduction (المحاضرة 1: مقدمة)"
 lang: ar
 ---
 
