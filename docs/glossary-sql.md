@@ -18,6 +18,7 @@ The renderings below are standard database Arabic, checked against the Arabic th
 | primary key | مفتاح أساسي | مفتاح رئيسي appears once in `use-the-index-luke`; retired. |
 | foreign key | مفتاح أجنبي | |
 | aggregate | دالة تجميع | The pages currently say دالة تجميعية in 7 places; this row retires that form. تجميع on its own is the operation (aggregation), not the function. |
+| aggregate function | دالة تجميع | Same row as aggregate, so the two English spellings cannot drift apart. |
 | result set | مجموعة النتائج | نتيجة on its own is a result, not the set. |
 | join | ربط | `database-foundations` says دمج in 14 places for the JOIN itself; retired. دمج stays correct where it means merging data. |
 | index | فهرس | مؤشر in `use-the-index-luke` is a cursor. |
@@ -27,7 +28,9 @@ The renderings below are standard database Arabic, checked against the Arabic th
 | table | جدول | طاولة appears in 3 places in `database-foundations`; retired. |
 | view | عرض | |
 | expression | تعبير | |
+| predicate | مسند | Matches the `aosabook` glossary; `use-the-index-luke` already writes مُسند وصول for access predicate. |
 | data type | نوع البيانات | Matches the `mooc` and `mit-6100l` glossaries. |
+| string | سلسلة نصية | The headword for the type. A page that already qualifies the word keeps its qualifier: سلسلة من محرفين (`database-foundations`), سلاسل محارف (`pgexercises`). نص is text as in the text of a problem, not a string. |
 
 ## Terms added here because the courses split on them
 
@@ -35,24 +38,26 @@ Each of these is used three or more different ways across the five courses.
 
 | English | Arabic | evidence |
 | --- | --- | --- |
-| statement | عبارة | عبارة: 163 sites (pgexercises 54, select-star-sql 5, sql-mystery 1, use-the-index-luke 102, database-foundations 1). جملة: 182 sites (use-the-index-luke 148, database-foundations 34). بيان: 16 sites. The two leaders are close, so this is the one row worth a second opinion before it is applied to the two large courses; عبارة is kept because it is what `pgexercises` settled and what the standard's authored pages use for the SQL object. |
-| clause | شرط | شرط: 65 sites (pgexercises 1, use-the-index-luke 45, database-foundations 19). The same courses also call a clause جملة ("جملة `select`", "جملة `where`"), which is the statement word doing double duty. A clause is شرط, a statement is عبارة. |
-| string | سلسلة نصية | نصّ: 13 sites (pgexercises 3, sql-mystery 2, database-foundations 8). سلسلة: 46 sites (pgexercises 8, use-the-index-luke 23, database-foundations 15). Matches the `mooc` and `mit-6100l` glossaries; سلسلة alone is ambiguous with a chain or a series. |
+| statement | جملة | جملة: 182 sites before this pass (use-the-index-luke 148, database-foundations 34). عبارة: 163 sites (pgexercises 54, select-star-sql 5, sql-mystery 1, use-the-index-luke 102, database-foundations 1). بيان: 16 sites. جملة wins on count and on the library's own rule elsewhere: a statement is جملة and a declaration is تصريح, settled in another course when one chapter had collapsed the two. بيان stays only where it means a report or a notice. |
+| clause | جملة | The clause and the statement share the word, told apart by the qualifier: جملة WHERE, جملة SELECT, جملة ORDER BY. There is no separate clause word in these courses: شرط is a condition (`use-the-index-luke` writes شرط `where` for the WHERE condition, `database-foundations` for a normal-form condition), and it stays that. |
 | sort | ترتيب | ترتيب: 97 sites across all five courses. فرز: 38 sites, all in `use-the-index-luke`. ترتيب is also what ORDER BY is described with everywhere else. |
 | transaction | معاملة | معاملة appears in `pgexercises` (2) and `use-the-index-luke` (1, already in that course's glossary); صفقة nowhere. عملية is an operation, and is used that way. |
 
 ## Words that look like disagreements and are not
 
-These pairs were checked in context before being left alone. Retiring them would break correct Arabic, not fix it.
+These were checked in context before being left alone. Retiring them would break correct Arabic, not fix it.
 
+- شرط is a condition, not a clause: شرط `where` in `use-the-index-luke`, and the normal-form conditions in `database-foundations`.
 - محدد in `use-the-index-luke` is "specific" (بترتيب محدد), never "constraint".
 - عدم is absence (عدم وجود سجلات); it is not the null value.
 - فارغ is "empty", used for an empty string or result, not for null.
 - دمج is merging (دمج البيانات), a different operation from a JOIN, except in the 14 `database-foundations` sites this file retires.
 - مؤشر is a cursor, which is a different object from an index.
 - سجل is a record, a row's worth of data in a form or a file, and stays.
+- سلسلة on its own is a chain: سلسلة عقد الأوراق (leaf node chain) in `use-the-index-luke`, سلسلة التوصيات (recommendation chain) in `pgexercises`. It is not the string word unless the page qualifies it.
 - سؤال and طلب are a question and a request; استعلام is the SQL object.
-- جملة is the ordinary Arabic word for a sentence and stays wherever a page means a sentence rather than a SQL statement.
+- نص is the text of a problem or a document in `database-foundations`; only its "format string" sense in `pgexercises` is a string.
+- بيان is a report or a notice; it is not the SQL statement word.
 
 ## Applying this
 
