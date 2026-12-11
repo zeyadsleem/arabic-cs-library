@@ -1,0 +1,102 @@
+{
+  "course": "sql-mystery",
+  "source": "The SQL Murder Mystery",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "SQL Murder Mystery",
+      "ar": "لغز جريمة SQL",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "aggregate function",
+      "ar": "دالة تجميعية",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "clue",
+      "ar": "دليل",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "crime scene report",
+      "ar": "تقرير مسرح الجريمة",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "data type",
+      "ar": "نوع بيانات",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة بيانات",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "entity relationship diagram",
+      "ar": "مخطط الكيانات والعلاقات",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "foreign key",
+      "ar": "مفتاح أجنبي",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "join",
+      "ar": "ربط",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "keyword",
+      "ar": "كلمة مفتاحية",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "primary key",
+      "ar": "مفتاح أساسي",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "row",
+      "ar": "صف",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "schema diagram",
+      "ar": "مخطط البنية",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "walkthrough",
+      "ar": "شرح تفصيلي",
+      "firstPage": "index--index"
+    },
+    {
+      "en": "wildcard",
+      "ar": "محرف بديل",
+      "firstPage": "walkthrough--index"
+    },
+    {
+      "en": "witness",
+      "ar": "شاهد",
+      "firstPage": "walkthrough--index"
+    }
+  ]
+}
