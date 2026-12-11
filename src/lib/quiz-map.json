@@ -2681,6 +2681,10 @@
     "/book/patterns-dev/react/compound-pattern/": "quizzes/patterns-dev-react--compound-pattern.json",
     "/book/patterns-dev/react/hoc-pattern/": "quizzes/patterns-dev-react--hoc-pattern.json",
     "/book/patterns-dev/react/index/": "quizzes/patterns-dev-react--index.json",
-    "/book/patterns-dev/react/render-props-pattern/": "quizzes/patterns-dev-react--render-props-pattern.json"
+    "/book/patterns-dev/react/render-props-pattern/": "quizzes/patterns-dev-react--render-props-pattern.json",
+    "/book/patterns-dev/react/hooks-pattern/": "quizzes/patterns-dev-react--hooks-pattern.json",
+    "/book/patterns-dev/react/presentational-container-pattern/": "quizzes/patterns-dev-react--presentational-container-pattern.json",
+    "/book/patterns-dev/react/react-server-components/": "quizzes/patterns-dev-react--react-server-components.json",
+    "/book/patterns-dev/react/streaming-ssr/": "quizzes/patterns-dev-react--streaming-ssr.json"
   }
 }
