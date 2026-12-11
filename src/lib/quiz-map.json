@@ -1909,6 +1909,7 @@
     "/book/ostep/vmm-intro/index/": "quizzes/ostep-vmm-intro--index.json",
     "/book/postgres-internals/pgsql01/index/": "quizzes/postgres-internals-pgsql01--index.json",
     "/book/postgres-internals/pgsql02/index/": "quizzes/postgres-internals-pgsql02--index.json",
+    "/book/postgres-internals/pgsql07/index/": "quizzes/postgres-internals-pgsql07--index.json",
     "/book/sicp/c0-frontmatter/index/": "quizzes/sicp-c0-frontmatter--index.json",
     "/book/sicp/c0-frontmatter/shukr-taqdir/": "quizzes/sicp-c0-frontmatter--shukr-taqdir.json",
     "/book/sicp/c0-frontmatter/tamhida-1st/": "quizzes/sicp-c0-frontmatter--tamhida-1st.json",
