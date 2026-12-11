@@ -33,6 +33,7 @@
 
 import fs from 'node:fs';
 import { everyWordPresent } from './lib/gloss-match.mjs';
+import { extractSites, loadStructurePatterns, setStructurePatterns } from './lib/gloss-shapes.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -247,36 +248,14 @@ function latinRatio(text) {
 // standard's `**English term (العربيّة)**`, or the same written the wrong way
 // round. Bold text with a parenthetical that is not a translation is emphasis
 // or a cross-reference and is skipped, so the check does not drown in noise.
-function glossesOf(pageText) {
-  const found = [];
-  SPAN.lastIndex = 0;
-  let match;
-  while ((match = SPAN.exec(pageText)) !== null) {
-    const content = match[1].trim();
-    let term = content;
-    let gloss = '';
-    const open = content.indexOf('(');
-    const close = content.lastIndexOf(')');
-    if (open > 0 && close > open) {
-      term = content.slice(0, open).trim();
-      gloss = content.slice(open + 1, close);
-    } else {
-      // **term** (gloss) with the parentheses just outside the bold.
-      const after = pageText.slice(match.index + match[0].length);
-      const paren = /^\s*\(([^)]{1,80})\)/.exec(after);
-      if (!paren) continue;
-      gloss = paren[1];
-    }
-    // Bold link text ([term][ref]) is a cross-reference, not a gloss.
-    if (!term || term.startsWith('[') || term.includes('][')) continue;
-    const line = pageText.slice(0, match.index).split('\n').length;
-    if (latinRatio(term) >= 0.8 && latinRatio(gloss) < 0.2) {
-      found.push({ term, line, arabicFirst: false });
-    } else if (latinRatio(term) < 0.2 && latinRatio(gloss) >= 0.8) {
-      found.push({ term, line, arabicFirst: true });
-    }
-  }
-  return found;
+function glossesOf(pageFile) {
+  const { sites } = extractSites([pageFile], { maxWords: 5, withHeadings: true, withPlain: true, root });
+  return sites.map((site) => ({
+    term: site.en,
+    line: site.line,
+    arabicFirst: site.order === 'arabic-first',
+    kind: site.kind,
+  }));
 }
 
 function pageFiles(course) {
@@ -335,7 +314,11 @@ function checkCourse(course) {
       result.pagesWithoutSource.push(page);
       // Count what could not be checked: a course reported as "0 glosses" reads
       // like a course with nothing to verify, which is the opposite of the truth.
-      for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
+      for (const gloss of glossesOf(file)) {
+        if (gloss.kind === 'heading') {
+          result.headings += 1;
+          continue;
+        }
         result.glossesUnverified += 1;
         if (gloss.arabicFirst) result.arabicFirstUnverified += 1;
       }
@@ -343,7 +326,14 @@ function checkCourse(course) {
     }
     const sourceText = normalize(sources.map((s) => fs.readFileSync(s, 'utf8')).join('\n\n'));
     const sourceLoose = loose(sourceText);
-    for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
+    for (const gloss of glossesOf(file)) {
+      // A heading is a translated title, and a title legitimately differs from
+      // the source's wording; only a term gloss is a claim the source has to
+      // support. Headings are counted apart and never fail the run.
+      if (gloss.kind === 'heading') {
+        result.headings += 1;
+        continue;
+      }
       result.glosses += 1;
       if (gloss.arabicFirst) {
         const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
@@ -377,6 +367,7 @@ function printCourse(result, label) {
   const { course, pages, pagesWithoutSource, glosses, misses, excused, arabicFirst } = result;
   console.log(
     `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first bold terms` +
+      (result.headings ? `, ${result.headings} heading pairs counted apart` : '') +
       (excused.length ? `, ${excused.length} excused by scripts/gloss-allowlist.json` : '') +
       (pagesWithoutSource.length ? `, ${pagesWithoutSource.length} pages with no source file` : ''),
   );
