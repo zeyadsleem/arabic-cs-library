@@ -1,0 +1,273 @@
+{
+  "course": "go-tour",
+  "source": "A Tour of Go (go.dev/tour)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "argument",
+      "ar": "وسيط",
+      "firstPage": "basics--p4",
+      "firstSection": "p4",
+      "note": "parameter keeps معامل; وسائط is the plural the pages use"
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "moretypes--p6",
+      "firstSection": "p6"
+    },
+    {
+      "en": "buffer",
+      "ar": "المخزن المؤقت",
+      "firstPage": "concurrency--p3",
+      "firstSection": "p3"
+    },
+    {
+      "en": "byte",
+      "ar": "بايت",
+      "firstPage": "methods--p21",
+      "firstSection": "p21"
+    },
+    {
+      "en": "cache",
+      "ar": "الذاكرة الوسيطة",
+      "firstPage": "welcome--p4",
+      "firstSection": "p4",
+      "note": "buffer keeps المخزن المؤقت"
+    },
+    {
+      "en": "capacity",
+      "ar": "سعة",
+      "firstPage": "moretypes--p11",
+      "firstSection": "p11"
+    },
+    {
+      "en": "channel",
+      "ar": "قناة",
+      "firstPage": "concurrency--p2",
+      "firstSection": "p2"
+    },
+    {
+      "en": "closure",
+      "ar": "إغلاق",
+      "firstPage": "moretypes--p25",
+      "firstSection": "p25"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "concurrency--p7",
+      "firstSection": "p7"
+    },
+    {
+      "en": "constraint",
+      "ar": "قيد",
+      "firstPage": "generics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "defer",
+      "ar": "تأجيل التنفيذ",
+      "firstPage": "flowcontrol--p12",
+      "firstSection": "p12",
+      "note": "the keyword itself stays inside a code span on the page"
+    },
+    {
+      "en": "element",
+      "ar": "عنصر",
+      "firstPage": "basics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "error",
+      "ar": "خطأ",
+      "firstPage": "basics--p3",
+      "firstSection": "p3"
+    },
+    {
+      "en": "exercise",
+      "ar": "تمرين",
+      "firstPage": "welcome--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "field",
+      "ar": "حقل",
+      "firstPage": "moretypes--p2",
+      "firstSection": "p2"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "basics--p4",
+      "firstSection": "p4"
+    },
+    {
+      "en": "goroutine",
+      "ar": "مسار التنفيذ الخفيف",
+      "firstPage": "concurrency--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "import",
+      "ar": "استيراد",
+      "firstPage": "basics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "index",
+      "ar": "فهرس",
+      "firstPage": "moretypes--p16",
+      "firstSection": "p16"
+    },
+    {
+      "en": "interface",
+      "ar": "واجهة",
+      "firstPage": "methods--p9",
+      "firstSection": "p9"
+    },
+    {
+      "en": "keyword",
+      "ar": "كلمة محجوزة",
+      "firstPage": "basics--p10",
+      "firstSection": "p10"
+    },
+    {
+      "en": "length",
+      "ar": "طول",
+      "firstPage": "moretypes--p6",
+      "firstSection": "p6"
+    },
+    {
+      "en": "lesson",
+      "ar": "درس",
+      "firstPage": "welcome--p5",
+      "firstSection": "p5"
+    },
+    {
+      "en": "literal",
+      "ar": "حرفي",
+      "firstPage": "moretypes--p5",
+      "firstSection": "p5"
+    },
+    {
+      "en": "map",
+      "ar": "خريطة",
+      "firstPage": "moretypes--p16",
+      "firstSection": "p16"
+    },
+    {
+      "en": "method",
+      "ar": "تابع",
+      "firstPage": "flowcontrol--p8",
+      "firstSection": "p8",
+      "note": "طريقة is the course's word for \"way\" in prose, not the Go term"
+    },
+    {
+      "en": "module",
+      "ar": "وحدة",
+      "firstPage": "welcome--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "mutual exclusion",
+      "ar": "التنافي المتبادل",
+      "firstPage": "concurrency--p9",
+      "firstSection": "p9"
+    },
+    {
+      "en": "operand",
+      "ar": "مُعطى",
+      "firstPage": "moretypes--p1",
+      "firstSection": "p1",
+      "note": "وسائط is argument and معامل is parameter, so operand needed its own name"
+    },
+    {
+      "en": "package",
+      "ar": "حزمة",
+      "firstPage": "basics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "panic",
+      "ar": "ذعر",
+      "firstPage": "methods--p15",
+      "firstSection": "p15"
+    },
+    {
+      "en": "playground",
+      "ar": "ساحة التجارب",
+      "firstPage": "welcome--p4",
+      "firstSection": "p4"
+    },
+    {
+      "en": "pointer",
+      "ar": "مؤشر",
+      "firstPage": "moretypes--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "receiver",
+      "ar": "مستقبِل",
+      "firstPage": "methods--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "slice",
+      "ar": "شريحة",
+      "firstPage": "moretypes--p7",
+      "firstSection": "p7"
+    },
+    {
+      "en": "slide",
+      "ar": "شريحة العرض",
+      "firstPage": "welcome--p1",
+      "firstSection": "p1",
+      "note": "slice keeps شريحة; a tour slide is not a slice"
+    },
+    {
+      "en": "statement",
+      "ar": "تعليمة",
+      "firstPage": "basics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "string",
+      "ar": "سلسلة نصية",
+      "firstPage": "basics--p6",
+      "firstSection": "p6"
+    },
+    {
+      "en": "struct",
+      "ar": "بنية",
+      "firstPage": "moretypes--p2",
+      "firstSection": "p2"
+    },
+    {
+      "en": "type parameter",
+      "ar": "معامل الأنواع",
+      "firstPage": "generics--p1",
+      "firstSection": "p1"
+    },
+    {
+      "en": "underlying",
+      "ar": "كامن",
+      "firstPage": "moretypes--p1",
+      "firstSection": "p1",
+      "note": "used attributively: المصفوفة الكامنة, النوع الكامن"
+    },
+    {
+      "en": "variable",
+      "ar": "متغير",
+      "firstPage": "basics--p4",
+      "firstSection": "p4",
+      "note": "one spelling; the shadda form متغيّر was unified to this one"
+    },
+    {
+      "en": "zero value",
+      "ar": "القيمة الصفرية",
+      "firstPage": "basics--p12",
+      "firstSection": "p12"
+    }
+  ]
+}

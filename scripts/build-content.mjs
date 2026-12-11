@@ -524,6 +524,16 @@ const run = () => {
     glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
     glossaries[entry.name] = glossary;
   }
+  // go-tour keeps its Arabic in src/lib/tour rather than under content/, so its
+  // glossary is read from there and merged under the same key the content
+  // courses use. Written here, not in build-go-tour.mjs, because this is the
+  // file that writes glossaries.json and it runs after that builder.
+  const tourGlossaryFile = path.join(root, 'src/lib/tour/glossary.json');
+  if (fs.existsSync(tourGlossaryFile)) {
+    const glossary = JSON.parse(fs.readFileSync(tourGlossaryFile, 'utf8'));
+    glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+    glossaries['go-tour'] = glossary;
+  }
   fs.writeFileSync(
     path.join(generatedDir, 'glossaries.json'),
     JSON.stringify(glossaries, null, 2)
