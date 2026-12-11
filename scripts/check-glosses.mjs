@@ -167,11 +167,14 @@ function sourceFilesFor(course, pageFile) {
     const chapterDir = path.join(sourceRoot, course, parts.slice(0, -1).join('/'));
     if (parts[parts.length - 1] === 'index' && fs.existsSync(chapterDir) && fs.statSync(chapterDir).isDirectory()) {
       push(path.join(chapterDir, 'index.md'));
+      // A chapter is merged from every section file beside its index, so a term
+      // can live in any of them. Reading only the first reported terms that the
+      // chapter does define as misses, which is the wrong direction for a gate.
       const sections = fs
         .readdirSync(chapterDir)
         .filter((name) => name.endsWith('.md') && name !== 'index.md')
         .sort(naturalCompare);
-      if (sections.length) push(path.join(chapterDir, sections[0]));
+      for (const section of sections) push(path.join(chapterDir, section));
     }
   }
   if (candidates.length) return candidates;
