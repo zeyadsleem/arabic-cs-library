@@ -363,13 +363,13 @@ x₃ = (rand-update x₂)
 ((make-decrementer 25) 20)
 ```
 
-نبدأ ببساطة مشغّل التركيب باستبدال 25 مكان `balance` في جسم `make-decrementer`. وهذا يُختزل التعبير إلى
+نبدأ ببساطة عامل التركيب باستبدال 25 مكان `balance` في جسم `make-decrementer`. وهذا يُختزل التعبير إلى
 
 ```scheme
 ((lambda (amount) (- 25 amount)) 20)
 ```
 
-والآن نُطبّق المشغّل باستبدال 20 مكان `amount` في جسم تعبير `lambda`:
+والآن نُطبّق العامل باستبدال 20 مكان `amount` في جسم تعبير `lambda`:
 
 ```scheme
 (- 25 20)
@@ -383,7 +383,7 @@ x₃ = (rand-update x₂)
 ((make-simplified-withdraw 25) 20)
 ```
 
-نبدأ ببساطة المشغّل باستبدال 25 مكان `balance` في جسم `make-simplified-withdraw`. وهذا يُختزل التعبير إلى[^9]
+نبدأ ببساطة العامل باستبدال 25 مكان `balance` في جسم `make-simplified-withdraw`. وهذا يُختزل التعبير إلى[^9]
 
 ```scheme
 ((lambda (amount) 
@@ -391,7 +391,7 @@ x₃ = (rand-update x₂)
  20)
 ```
 
-والآن نُطبّق المشغّل باستبدال 20 مكان `amount` في جسم تعبير `lambda`:
+والآن نُطبّق العامل باستبدال 20 مكان `amount` في جسم تعبير `lambda`:
 
 ```scheme
 (set! balance (- 25 20)) 25

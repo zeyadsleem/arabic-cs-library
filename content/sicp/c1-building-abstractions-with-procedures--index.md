@@ -78,7 +78,7 @@ lang: ar
 
 والتعابير كهذه، المشكّلة بتحديد قائمةٍ من التعابير داخل قوسين للإشارة إلى تطبيق الإجراء، تُسمّى **combinations (التركيبات)**. ويُسمّى العنصر الأيسر في القائمة **operator (العامل)**، وتُسمّى العناصر الأخرى **operands (المعامَل عليه)**. وقيمة الـ combination تُحصَل بتطبيق الـ procedure الذي يُحدّده الـ operator على **arguments (المعطيات)** التي هي قيم الـ operands.
 
-ويُعرف اصطلاح وضع المشغّل إلى يسار المعامَل عليها باسم **prefix notation (الترميز البادئ)**، وقد يكون مربكًا بعض الشيء في البداية لأنّه يبتعد ابتعادًا جوهريًّا عن الاصطلاح الرياضيّ المعتاد. غير أنّ الـ prefix notation له عدّة مزايا، منها أنّه يقبل procedures قد تأخذ عددًا اعتباطيًّا من الـ arguments، كما في الأمثلة التالية:
+ويُعرف اصطلاح وضع العامل إلى يسار المعامَل عليها باسم **prefix notation (الترميز البادئ)**، وقد يكون مربكًا بعض الشيء في البداية لأنّه يبتعد ابتعادًا جوهريًّا عن الاصطلاح الرياضيّ المعتاد. غير أنّ الـ prefix notation له عدّة مزايا، منها أنّه يقبل procedures قد تأخذ عددًا اعتباطيًّا من الـ arguments، كما في الأمثلة التالية:
 
 ```scheme
 (+ 21 35 12 7)
@@ -267,7 +267,7 @@ circumference
 
 #### 1.1.5 The substitution model for procedure application (نموذج الاستبدال لتطبيق الإجراء) {#sec-1-1-5}
 
-ولتقييم combination مشغّلها compound procedure، يتبع الـ interpreter العمليّةَ ذاتها التي يتبعها من أجل الـ combinations التي مشغّلاتها إجراءاتٌ أوّليّة (primitive procedures)، والتي وصفناها في [1.1.3](/book/sicp/c1-building-abstractions-with-procedures/index/#sec-1-1-3). أي أنّ الـ interpreter يقيّم عناصر الـ combination ثم يطبّق الـ procedure (وهو قيمة operator الـ combination) على الـ arguments (وهي قيم operands الـ combination).
+ولتقييم combination عاملها compound procedure، يتبع الـ interpreter العمليّةَ ذاتها التي يتبعها من أجل الـ combinations التي عواملها إجراءاتٌ أوّليّة (primitive procedures)، والتي وصفناها في [1.1.3](/book/sicp/c1-building-abstractions-with-procedures/index/#sec-1-1-3). أي أنّ الـ interpreter يقيّم عناصر الـ combination ثم يطبّق الـ procedure (وهو قيمة operator الـ combination) على الـ arguments (وهي قيم operands الـ combination).
 
 ويمكننا أن نفترض أنّ آليّة تطبيق الـ primitive procedures على الـ arguments مدمجةٌ في الـ interpreter. وأمّا بالنسبة للـ compound procedures، فعملية التطبيق تكون كما يلي:
 
