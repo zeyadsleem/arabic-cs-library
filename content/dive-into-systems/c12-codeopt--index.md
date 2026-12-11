@@ -1,5 +1,5 @@
 ---
-title: "12. تحسين الشيفرة"
+title: "12. Code Optimization (تحسين الشيفرة)"
 lang: ar
 source: https://diveintosystems.org/book/C12-CodeOpt/index.html
 ---
@@ -283,7 +283,7 @@ $ gcc -o optExample optExample.c -lm
 1. John Regehr. "A Guide to Undefined Behavior in C and C++, Part 1". [https://blog.regehr.org/archives/213](https://blog.regehr.org/archives/213)
 2. C FAQ. "comp.lang.c FAQ list: Question 11.33". [http://c-faq.com/ansi/undef.html](http://c-faq.com/ansi/undef.html)
 
-*«المشكلة الحقيقية أن المبرمجين أنفقوا وقتًا أطول مما ينبغي في القلق على الكفاءة في المواضع والأوقات الخطأ؛ فpremature optimization أصل كل الشرور (أو معظمه على الأقل) في البرمجة.»* - Don Knuth، *The Art of Computer Programming*
+*«المشكلة الحقيقية أن المبرمجين أنفقوا وقتًا أطول مما ينبغي في القلق على الكفاءة في المواضع والأوقات الخطأ؛ فـ premature optimization أصل كل الشرور (أو معظمه على الأقل) في البرمجة.»* - Don Knuth، *The Art of Computer Programming*
 
 من أكبر مخاطر الـ code optimization مفهوم **premature optimization (التحسين المبكر)**. ويحدث premature optimization عندما يحاول المبرمج التحسين بناءً على «إحساس حدسي» بمكان حدوث أوجه قصور الأداء، لا بناءً على بيانات. وكلما أمكن، من المهم قياس زمن تشغيل أجزاء مختلفة من الشيفرة على مدخلات مختلفة *قبل* بدء التحسين لتحديد **hot spots (نقاط السخونة)**، أي المناطق في البرنامج التي تحدث فيها أكبر كمية من الـ instructions.
 

@@ -1,5 +1,5 @@
 ---
-title: "11. التخزين وهرم الذاكرة"
+title: "11. Storage and the Memory Hierarchy (التخزين وهرم الذاكرة)"
 lang: ar
 source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 ---
@@ -28,7 +28,7 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 يصنّف مصممو الأنظمة الأجهزة في [الـ memory hierarchy](https://diveintosystems.org/book/C11-MemHierarchy/mem_hierarchy.html#_the_memory_hierarchy) بحسب طريقة access الـ programs إلى بياناتها. ويمكن للـ program الـ access إلى أجهزة **الـ storage الأساسي** (primary storage) مباشرةً على المعالج. أي أن instructions التجميع في المعالج ترمّز الموقع الدقيق للـ data التي ينبغي أن تسترجعها الـ instructions. ومن أمثلة الـ storage الأساسي سجلات المعالج وmain memory (RAM)، التي تشير إليها instructions التجميع مباشرة (مثلًا، في تجميع IA32 بالصيغتين `%reg` و`(%reg)` على الترتيب).
 
-وفي المقابل، لا تستطيع instructions المعالج الإشارة مباشرة إلى أجهزة **الـ storage الثانوي** (secondary storage). وللـ access إلى محتويات جهاز storage ثانوي، يجب على الـ program أولًا أن يطلب من الجهاز نسخ بياناته إلى الـ storage الأساسي (الـ memory عادةً). وأكثر أنواع أجهزة الـ storage الثانوي ألفة هي أجهزة الـ disks مثل محركات الـ disks الصلبة ومحركات الـ disks ذات الحالة الصلبة، التي تخزّن data الملفات بشكل دائم. ومن الأمثلة الأخرى الـ disks المرنة وأشرطة الCartridge المغناطيسية أو حتى خوادم الملفات البعيدة.
+وفي المقابل، لا تستطيع instructions المعالج الإشارة مباشرة إلى أجهزة **الـ storage الثانوي** (secondary storage). وللـ access إلى محتويات جهاز storage ثانوي، يجب على الـ program أولًا أن يطلب من الجهاز نسخ بياناته إلى الـ storage الأساسي (الـ memory عادةً). وأكثر أنواع أجهزة الـ storage الثانوي ألفة هي أجهزة الـ disks مثل محركات الـ disks الصلبة ومحركات الـ disks ذات الحالة الصلبة، التي تخزّن data الملفات بشكل دائم. ومن الأمثلة الأخرى الـ disks المرنة وأشرطة الـ Cartridge المغناطيسية أو حتى خوادم الملفات البعيدة.
 
 ومع أنك ربما لم تفكر من قبل في التمييز بين الـ storage الأساسي والثانوي بهذه المصطلحات، فمن المرجح أنك صادفت الفروق بينهما في الـ programs بالفعل. فمثلًا، بعد تعريف متغيرات عادية وإسناد قيم إليها (primary storage)، يستطيع الـ program استخدامها فورًا في عمليات حسابية. وعند التعامل مع data ملفات (secondary storage)، يجب على الـ program [قراءة القيم من الملف إلى متغيرات في الـ memory](https://diveintosystems.org/book/C2-C_depth/IO.html#_file_inputoutput) قبل أن يستطيع الـ access إليها.
 
@@ -66,7 +66,7 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 ويوضح [الشكل 1](#FigMemoryBus) مواضع أجهزة الـ storage الأساسي نسبةً إلى memory bus. ولاسترجاع قيمة من الـ memory، يضع المعالج address الـ data التي يريد استرجاعها على memory bus ويشير إلى أنه ينبغي لوحدات الـ memory تنفيذ قراءة. وبعد تأخير قصير، ترسل وحدة الـ memory القيمة المخزَّنة عند **address (العنوان)** المطلوب عبر الناقل إلى المعالج.
 
-![يقع السجلات ووحدة الحساب والمنطق بالقرب من بعضهما على المعالج. ويتصل المعالج بmain memory عبر ناقل memory يتكون من عدة مجموعات من الأسلاك لتبادل الـ addresses والـ data وإشارات التحكم بين المعالج والـ memory.](https://diveintosystems.org/images/dive-into-systems/c11-memhierarchy-0-MemoryBus.webp){#FigMemoryBus} الشكل 1. معمارية الـ storage الأساسي وmemory bus
+![يقع السجلات ووحدة الحساب والمنطق بالقرب من بعضهما على المعالج. ويتصل المعالج بـ main memory عبر ناقل memory يتكون من عدة مجموعات من الأسلاك لتبادل الـ addresses والـ data وإشارات التحكم بين المعالج والـ memory.](https://diveintosystems.org/images/dive-into-systems/c11-memhierarchy-0-MemoryBus.webp){#FigMemoryBus} الشكل 1. معمارية الـ storage الأساسي وmemory bus
 
 ومع أن المعالج وmain memory يفصل بينهما بضع بوصات فقط فيزيائيًا، فإن الـ data يجب أن تمر عبر memory bus عند انتقالها بين المعالج وmain memory. وتزيد المسافة الإضافية والدوائر بينهما من زمن الـ access وتقلل معدل نقل main memory مقارنةً بالـ storage الموجود على المعالج. ونتيجة لذلك، يُشار إلى memory bus أحيانًا بـ **عنق زجاجة فون نيومان** (von Neumann bottleneck). وبالطبع، على الرغم من أدائها الأدنى، تظل main memory مكوّنًا جوهريًا لأنها تخزّن data تزيد عدة مرات من حيث الرتبة على ما يمكن أن يتسع له المعالج. واتساقًا مع صور الـ storage الأخرى، ثمة مقايضة واضحة بين السعة والسرعة.
 
@@ -78,7 +78,7 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 **ملاحظة**
 
-> إذا كانت أحجام الـ caches وmain memory على نظامك تثير فضولك، فإن الأمر `lscpu` يطبع معلومات عن المعالج (بما في ذلك سعات ذاكراته المؤقتة). ويظهر تشغيل `free -m` سعة main memory للنظام بالmegabytes.
+> إذا كانت أحجام الـ caches وmain memory على نظامك تثير فضولك، فإن الأمر `lscpu` يطبع معلومات عن المعالج (بما في ذلك سعات ذاكراته المؤقتة). ويظهر تشغيل `free -m` سعة main memory للنظام بالـ megabytes.
 
 ### 11.2.2. Secondary Storage (11.2.2. التخزين الثانوي) {#_secondary_storage}
 
