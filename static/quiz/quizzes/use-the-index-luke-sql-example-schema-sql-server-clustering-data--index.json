@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-clustering-data/index",
+  "title": "SQL Server Scripts for “Clustering Data” (سكربتات SQL Server لـ«تجميع البيانات»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-cluster",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُنشأ جدول المبيعات الثاني في سكربت SQL Server؟",
+      "options": [
+        "بفهرس عنقودي وفهرس ثانوي على `SALE_DATE`",
+        "بفهرس مُدمج على ثلاثة أعمدة",
+        "كجدول مؤقّت",
+        "بلا فهارس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينشئ ما يلي جدول مبيعات ثانياً بفهرس عنقودي وفهرس ثانوي على `SALE_DATE`.»"
+    }
+  ]
+}

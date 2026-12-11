@@ -1,5 +1,5 @@
 ---
-title: "حرّاس الأنواع والتحقّق عبر المخططات"
+title: "Type Guards and Schema Validation (حرّاس الأنواع والتحقّق عبر المخططات)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-guards-vs-schema-validation"
 ---

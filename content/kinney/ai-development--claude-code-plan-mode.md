@@ -1,5 +1,5 @@
 ---
-title: "وضع الخطة"
+title: "Plan Mode (وضع الخطة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-plan-mode"
 ---

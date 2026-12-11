@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-settings-for-managing-files",
+  "title": "Settings for Managing Files (إعدادات إدارة الملفات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sf-cat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي فئة إعدادات تضبط تعامل المحرّر مع الملفات والمجلدات ومساحات العمل؟",
+      "options": [
+        "Text Editor and Formatting في الإعدادات",
+        "Files and Workspaces",
+        "Editor and Appearance في الإعدادات",
+        "بينما الفئة الصحيحة هي Workbench and Layout"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تتيح لك فئة الإعدادات **Files and Workspaces** ضبط طريقة تعامل Visual Studio Code مع الملفات والمجلدات ومساحات العمل، ما يبسّط إدارة المشاريع وربط أنواع الملفات.»"
+    },
+    {
+      "id": "sf-glob",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل النمط \"**/*.conf\": \"ini\"؟",
+      "options": [
+        "يحذف ملفات .conf",
+        "ينشئ ملفات .conf",
+        "يمنع تعديل ملفات .conf",
+        "يعامل كل ملفات .conf كملفات INI"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«\"**/*.conf\": \"ini\" // Treat all .conf files as INI files»"
+    }
+  ]
+}

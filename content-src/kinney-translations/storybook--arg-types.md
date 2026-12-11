@@ -1,5 +1,5 @@
 ---
-title: "تحسين argTypes بالبيانات الوصفية"
+title: "Improving argTypes with Metadata (تحسين argTypes بالبيانات الوصفية)"
 ---
 
 ## Adding metadata to `argTypes` (إضافة بيانات وصفية إلى `argTypes`)

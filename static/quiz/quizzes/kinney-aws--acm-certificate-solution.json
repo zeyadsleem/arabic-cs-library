@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/acm-certificate-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acmsol-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُبقى الشهادة في `us-east-1`؟",
+      "options": [
+        "لأنها أرخص في تلك المنطقة",
+        "لأن Route 53 يطلب ذلك صراحةً دائمًا",
+        "لتوافقها مع شرط CloudFront الإقليمي",
+        "لأنها أسرع في إصدار الشهادات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إبقاء الـ certificate في `us-east-1` يجعلها متوافقة مع شرط CloudFront الإقليمي، بدلًا من إنشاء certificate لا تستطيع ربطها لاحقًا.»"
+    },
+    {
+      "id": "acmsol-pending",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني حالة `PENDING`؟",
+      "options": [
+        "أن الشهادة جاهزة",
+        "أن الشهادة فشلت",
+        "أن Route 53 ينشر التغيير",
+        "أن النطاق محجوز"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تعني حالة `PENDING` أن Route 53 ينشر التغيير.»"
+    }
+  ]
+}

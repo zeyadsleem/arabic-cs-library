@@ -1,5 +1,5 @@
 ---
-title: "متغيرات البيئة والإعدادات"
+title: "Environment Variables and Configuration (متغيرات البيئة والإعدادات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/lambda-environment-variables"
 ---

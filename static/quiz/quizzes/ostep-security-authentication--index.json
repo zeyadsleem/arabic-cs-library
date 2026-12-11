@@ -1,0 +1,39 @@
+{
+  "id": "ostep/security-authentication/index",
+  "title": "Chapter 54 Authentication (الفصل 54: المصادقة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "au-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي نحتاجه من نظام التشغيل بحسب بداية الفصل؟",
+      "options": [
+        "قرص أكبر",
+        "معرفة من يطلب الخدمة",
+        "شبكة أسرع",
+        "سرعة أكبر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فما الذي نحتاجه من الـ operating system؟ تقدّم أنظمة التشغيل خدماتٍ للـ **processes (العمليات)**، وبعض تلك الخدمات له تبعات أمنية.»"
+    },
+    {
+      "id": "au-context",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أهم عنصر في سياق قرار نظام التشغيل؟",
+      "options": [
+        "وقت الطلب",
+        "سرعة المعالج",
+        "حجم الذاكرة",
+        "مَن يطلب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ولعلّ أهم عنصر في ذلك السياق هو مَن يطلب.»"
+    }
+  ]
+}

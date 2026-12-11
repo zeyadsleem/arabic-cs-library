@@ -1,5 +1,5 @@
 ---
-title: "التحقّق والأدلة"
+title: "Verification and Evidence (التحقّق والأدلة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/verification-and-evidence"
 ---

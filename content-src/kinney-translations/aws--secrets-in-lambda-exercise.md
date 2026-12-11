@@ -1,5 +1,5 @@
 ---
-title: "تمرين: تخزين سرّ واسترجاعه في Lambda"
+title: "Exercise: Store and Retrieve a Secret in Lambda (تمرين: تخزين سرّ واسترجاعه في Lambda)"
 ---
 
 ستخزّن سرًّا في Parameter Store، وتكتب دالة Lambda تقرأه عند بدء التشغيل، وتمنح دور تنفيذ الدالة الصلاحيات المناسبة، وتتحقق من أن السلسلة كاملة تعمل عبر API Gateway.

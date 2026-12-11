@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/subscriptions-with-trpc",
+  "title": "Subscriptions with tRPC (الاشتراكات في tRPC)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sub-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يدعم tRPC التحديثات الفورية؟",
+      "options": [
+        "عبر الاشتراكات باستخدام SSE أو WebSockets",
+        "عبر البريد الإلكتروني",
+        "عبر التصيير على الخادم في كل طلب",
+        "عبر ملفات ساكنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت بحاجة إلى تحديثات فورية (مثل الدردشة أو الإشعارات)، فإن tRPC يدعم الاشتراكات (عبر SSE أو WebSockets).»"
+    },
+    {
+      "id": "sub-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُعرَّف إجراءات `.subscription()`؟",
+      "options": [
+        "في ملف الإعداد",
+        "في قاعدة البيانات",
+        "على الخادم",
+        "على العميل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ستُعدّ رابطًا خاصًا على العميل وتُعرّف إجراءات `.subscription()` على الخادم.»"
+    }
+  ]
+}

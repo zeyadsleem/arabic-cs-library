@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/creating-a-callout-component",
+  "title": "Creating a Callout Component (إنشاء مكوّن صندوق توضيحي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "callout-al",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الضغط على `Shift-A` على المكوّن؟",
+      "options": [
+        "يحذفه من الصفحة",
+        "ينشئ نمطًا بديلًا جديدًا",
+        "يفتح Dev Mode",
+        "يحوّله إلى إطار تخطيط تلقائي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الضغط على **Shift-A** على المكوّن سيحوّله إلى إطار تخطيط تلقائي.»"
+    },
+    {
+      "id": "callout-space",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ تباعد يُستخدم بين الأيقونة والعنوان؟",
+      "options": [
+        "بلا تباعد",
+        "التباعد الطفيف",
+        "التباعد الكبير",
+        "التباعد الأساسي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«سنستخدم ذلك التباعد **الطفيف** بين الأيقونة والعنوان، ثم التباعد **الأساسي** لحشو الصندوق التوضيحي والمسافة بين العنوان والمتن.»"
+    }
+  ]
+}

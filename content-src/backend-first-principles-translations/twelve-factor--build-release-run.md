@@ -1,5 +1,5 @@
 ---
-title: "build، ثم release، ثم run: ثلاث مراحل لا تُخلط"
+title: "Build, release, run (build، ثم release، ثم run: ثلاث مراحل لا تُخلط)"
 ---
 
 ## Three stages with explicit boundaries (ثلاث مراحل بحدود صريحة)

@@ -1,5 +1,5 @@
 ---
-title: "تحرير الإعدادات عبر JSON"
+title: "Editing Settings via JSON (تحرير الإعدادات عبر JSON)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/editing-settings-through-json"
 ---

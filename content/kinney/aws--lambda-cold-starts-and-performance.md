@@ -1,5 +1,5 @@
 ---
-title: "البدء البارد والأداء"
+title: "Cold Starts and Performance (البدء البارد والأداء)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/lambda-cold-starts-and-performance"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مهارات Cursor"
+title: "Cursor Skills (مهارات Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-skills"
 ---

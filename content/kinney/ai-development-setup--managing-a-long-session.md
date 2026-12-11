@@ -1,5 +1,5 @@
 ---
-title: "إدارة جلسة طويلة"
+title: "Managing a Long Session (إدارة جلسة طويلة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/managing-a-long-session"
 ---

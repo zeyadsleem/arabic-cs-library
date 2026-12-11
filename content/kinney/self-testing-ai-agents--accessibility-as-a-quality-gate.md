@@ -1,5 +1,5 @@
 ---
-title: "إمكانية الوصول كبوابة جودة"
+title: "Accessibility as a Quality Gate (إمكانية الوصول كبوابة جودة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/accessibility-as-a-quality-gate"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تجاوز خصائص الكائنات"
+title: "Overriding Object Properties (تجاوز خصائص الكائنات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/overriding-object-properties"
 ---

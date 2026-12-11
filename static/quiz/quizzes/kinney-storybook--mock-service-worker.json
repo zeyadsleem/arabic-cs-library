@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/mock-service-worker",
+  "title": "Integration with Mock Service Worker (التكامل مع Mock Service Worker)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "msw-alt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما البديل المذكور عن تشغيل خادم محلي؟",
+      "options": [
+        "المحمّلات لجلب البيانات في القصص",
+        "الاختبارات في التكامل المستمر",
+        "لقطات الشاشة في قصص المكوّن",
+        "ملفات JSON ثابتة في المشروع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك أن تجعل قصصك تجلب بيانات من API باستخدام [المحمّلات]»"
+    },
+    {
+      "id": "msw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل MSW؟",
+      "options": [
+        "يشغّل قاعدة بيانات محلية لكلّ قصّة في اللوحة",
+        "يضغط الحزمة عند كلّ بناء للإنتاج في التكامل المستمر",
+        "يولّد الأنواع من مخطّطات الواجهة البرمجية كلها",
+        "يعترض الطلبات على مستوى المتصفح ويعيد بيانات محاكاة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ومن الحلول الممكنة استخدام [Mock Server Worker](https://mswjs.io/) لاعتراض الطلبات على مستوى المتصفح»"
+    }
+  ]
+}

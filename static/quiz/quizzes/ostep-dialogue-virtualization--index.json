@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-virtualization/index",
+  "title": "Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: الافتراضية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dv-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أولى القطع الثلاث في أنظمة التشغيل بحسب الحوار؟",
+      "options": [
+        "التزامن",
+        "الاستمرارية",
+        "الافتراضية",
+        "الأمن"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وهكذا نصل إلى أولى قطعنا الثلاث في **operating systems (أنظمة التشغيل)**: **virtualization (الافتراضية)**.»"
+    },
+    {
+      "id": "dv-peach",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الخوخة في استعارة الأستاذ؟",
+      "options": [
+        "الخوخة الرقمية",
+        "الخوخة المشتركة",
+        "الخوخة المادية",
+        "الخوخة الافتراضية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لنسمّها الخوخة المادية.»"
+    }
+  ]
+}

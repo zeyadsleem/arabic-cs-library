@@ -1,0 +1,55 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-null-index/index",
+  "title": "Indexing `NULL` (فهرسة `NULL`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "null-index-partial",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يمكن القول إن كل فهرس في Oracle فهرس جزئي؟",
+      "options": [
+        "لأنه يخزّن الصفوف كلها دائماً",
+        "لأن الصفوف التي كل أعمدتها المفهرسة `NULL` لا تُدرج فيه",
+        "لأنه لا يخزّن `NULL` أبداً في أي عمود",
+        "لأنه يُنشأ بجملة `where`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود جملة `where`:»"
+    },
+    {
+      "id": "null-index-null-query",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يدعم فهرس `EMP_DOB` استعلاماً عن السجلات التي `DATE_OF_BIRTH` فيها `IS NULL`؟",
+      "options": [
+        "نعم إذا كان العمود رقمياً فقط",
+        "لا، لأن تلك الصفوف لا تُضاف إلى الفهرس",
+        "نعم في Oracle 12",
+        "نعم دائماً"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لا يستطيع الفهرس دعم استعلام عن السجلات التي تحقق `DATE_OF_BIRTH` `IS NULL`:»"
+    },
+    {
+      "id": "null-index-concat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُدرَج السجل في فهرس مُدمج في Oracle؟",
+      "options": [
+        "إذا كان العمود الأول `NULL`",
+        "لا يُدرَج أبداً",
+        "إذا كانت كل الأعمدة `NULL`",
+        "إذا كان عمود واحد على الأقل غير `NULL`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يُدرَج السجل في **concatenated index (فهرس مُدمج)** إذا كان عمود واحد على الأقل غير `NULL`:»"
+    }
+  ]
+}

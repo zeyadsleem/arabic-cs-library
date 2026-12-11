@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/deploying-and-testing-a-lambda-function",
+  "title": "Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lam-zip",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أيّ حجم ينتفخ ملف zip عند استيراد AWS SDK؟",
+      "options": [
+        "50 MB",
+        "37 MB",
+        "3.7 MB",
+        "370 MB"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ينتفخ ملف zip إلى **37 MB**»"
+    },
+    {
+      "id": "lam-limit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حدّ الرفع في Lambda المذكور في الصفحة؟",
+      "options": [
+        "37 MB",
+        "50 MB",
+        "500 MB",
+        "10 MB"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«حد الرفع البالغ 50 MB في Lambda.»"
+    }
+  ]
+}

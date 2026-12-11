@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/how-tailwind-detects-classes",
+  "title": "How Tailwind Detects Classes (كيف يكتشف Tailwind الأصناف)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "htd-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفحص Tailwind في مشروعك؟",
+      "options": [
+        "أصناف الأدوات المساعدة ليولّد CSS بالحد الأدنى",
+        "كلّ ملفّات المشروع بما فيها ملفّات القفل والصور",
+        "الملفّات الثنائية والصور ليستخرج منها أسماء الأصناف",
+        "ملفّات CSS المستوردة فيه ليدمجها في حزمة واحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يفحص Tailwind مشروعك بحثًا عن أصناف الأدوات المساعدة ليولّد CSS بالحد الأدنى.»"
+    },
+    {
+      "id": "htd-source",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحل للملفات التي يفوتها الاكتشاف التلقائي؟",
+      "options": [
+        "تشغيل البناء مع متغيّر بيئة يفعّل الاكتشاف اليدويّ للمسارات",
+        "إضافة المسار إلى `content` في ملفّ `tailwind.config.js`",
+        "كتابة الأصناف داخل `@layer components` في ملفّ الأنماط",
+        "استخدام `@source` لتسجيل المسارات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«للملفات التي يفوتها الاكتشاف التلقائي (مثل المكتبات الخارجية)، استخدم `@source` لتسجيل المسارات:»"
+    }
+  ]
+}

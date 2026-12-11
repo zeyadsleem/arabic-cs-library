@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/error-handling-and-edge-case-testing",
+  "title": "Testing Edge Cases (اختبار الحالات الحدّية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ehe-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُسمّى الحالات المعرّضة للأخطاء؟",
+      "options": [
+        "الحالات الحدّية (edge cases)",
+        "اختبارات التكامل (integration tests) التي تجمع الوحدات",
+        "اختبارات اللقطات (snapshots) التي تحفظ المخرجات",
+        "المسارات السعيدة (happy paths) التي تمرّ بلا أخطاء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنتحدّث عن هؤلاء المشاغبين الخفيّين المعرّضين للأخطاء والذين نحب أن نسمّيهم *edge cases (الحالات الحدّية)*.»"
+    },
+    {
+      "id": "ehe-murphy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المسلّمة التي يبدأ بها الحديث؟",
+      "options": [
+        "أن شيفرتك ستتعطّل",
+        "أن الأخطاء نادرة",
+        "أن الشيفرة مثالية",
+        "أن الاختبارات كافية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحدث الأخطاء. [قانون مورفي](https://en.wikipedia.org/wiki/Murphy%27s_law) يأتي للجميع. الفكرة هي: شيفرتك *ستتعطّل*.»"
+    }
+  ]
+}

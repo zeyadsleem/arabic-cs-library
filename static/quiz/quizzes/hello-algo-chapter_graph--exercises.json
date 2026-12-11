@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_graph/exercises",
+  "title": "Exercises (تمارين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_graph/exercises//c-adjacency",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في رسم أضلاعه A-B وA-C وB-C وC-D، ما قائمة تجاور الرأس C؟",
+      "options": [
+        "A وB فقط",
+        "A وC وD",
+        "D فقط",
+        "A وB وD"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "C يجاور ثلاثة: «C: A, B, D»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_graph/exercises//one-entry-check",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تمثيل يفحص مدخلة واحدة لمعرفة إن كان A وD متصلين مباشرةً؟",
+      "options": [
+        "قائمة التجاور",
+        "قائمة الرؤوس وحدها",
+        "مصفوفة التجاور",
+        "قائمة الأضلاع مرتّبة أبجديًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المصفوفة تفحص خانة واحدة: «في مصفوفة التجاور، يمكنك فحص الصف A والعمود D مباشرةً»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_graph/exercises//sparse-space",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تستهلك قائمة التجاور مساحة أقل في رسم كثير الرؤوس قليل الأضلاع؟",
+      "options": [
+        "لأنها تحذف الرؤوس المعزولة من التمثيل",
+        "لأنها تضغط الرؤوس المتجاورة في عقدة واحدة",
+        "لأنها تسجّل الأضلاع الموجودة فقط",
+        "لأنها تحفظ قيم الرؤوس دون أي فهارس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الموجود فقط: «لا تسجّل قائمة التجاور إلا الأضلاع الموجودة فعلاً»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_graph/exercises//why-visited",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يلزم تسجيل الرؤوس المزارة في كلا الاجتيازين؟",
+      "options": [
+        "لأن الرؤوس المعزولة لا تظهر في قائمة التجاور",
+        "لأن الرسم فيه دورة تُعيد الزيارة",
+        "لأن كل رأس يحتاج إلى تخزين مسافته عن البداية",
+        "لأن عدد الرؤوس يتغيّر أثناء الاجتياز نفسه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الدورة هي السبب: «فمن دون تسجيل الرؤوس المزارة، قد يزور الاجتياز الرؤوس نفسها مراراً حول الدورة ولا ينتهي انتهاءً طبيعياً»"
+    }
+  ]
+}

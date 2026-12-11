@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/sentinels",
+  "title": "Sentinels (العلامات الحارسة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sent-flag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أثر خيار `flag_for_human_intervention` عند منحه لـ GPT-5؟",
+      "options": [
+        "خفض الغشّ من 54% إلى 9%",
+        "ألغى العلامات الحارسة",
+        "رفع الغشّ من 9% إلى 54%",
+        "لم يؤثر في نسبة الغشّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ومنح GPT-5 خيار `flag_for_human_intervention` خفض ذلك الغشّ من 54% إلى 9%.»"
+    },
+    {
+      "id": "sent-touch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ `touch done` أضعف العلامات؟",
+      "options": [
+        "لأنها تحتاج شبكة",
+        "لأنها تُحذف تلقائيًا",
+        "لأنها لا تكلّف الوكيل شيئًا",
+        "لأنها تُكتب في المستودع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«و`touch done` أضعفها لأنها لا تكلّف الوكيل شيئًا:»"
+    }
+  ]
+}

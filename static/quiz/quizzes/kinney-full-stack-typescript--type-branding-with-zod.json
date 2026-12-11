@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/type-branding-with-zod",
+  "title": "Type Branding with Zod (وسم الأنواع مع Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbz-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما طبيعة الوسم في TypeScript؟",
+      "options": [
+        "حيلة وقت ترجمة تجعل الأنواع فريدة رغم أنها نصوص أو أعداد في وقت التشغيل",
+        "تحقق من صيغة النص",
+        "تحويل حقيقي في وقت التشغيل يغيّر القيمة نفسها لا نوعها فقط",
+        "تشفير للقيم الحسّاسة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الوسم مجرّد حيلة في TypeScript وقت الترجمة، لكنه يساعدك على تجنّب تمرير نص عادي — مثلًا — حيث يُطلب `EmailAddress`.»"
+    },
+    {
+      "id": "tbz-pos",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوسيط الثاني الاختياري لـ`.brand()`؟",
+      "options": [
+        "`in` أو `out` أو `inout`",
+        "`readonly`",
+        "`optional`",
+        "`strict` أو `loose`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كما تقبل طريقة `.brand()` وسيطًا ثانيًا اختياريًا (`\"in\"` أو `\"out\"` أو `\"inout\"`) للتحكّم في موضع الوسم في النوع المستنتَج.»"
+    }
+  ]
+}

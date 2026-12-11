@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-postgresql/index",
+  "title": "PostgreSQL Example Scripts (سكربتات أمثلة PostgreSQL)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ إصدارٍ من PostgreSQL اختُبرت السكربتات؟",
+      "options": [
+        "9.6",
+        "9.0.3",
+        "8.4",
+        "12"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«جاهزة للتشغيل وقد اختُبرت على قاعدة بيانات PostgreSQL الإصدار 9.0.3.»"
+    }
+  ]
+}

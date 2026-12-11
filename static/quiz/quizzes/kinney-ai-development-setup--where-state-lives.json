@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/where-state-lives",
+  "title": "Where State Lives (أين تعيش الحالة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "state-verified",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُفصل `verified_at` عن `updated` في الملاحظات الدائمة؟",
+      "options": [
+        "لأن `updated` يسجّل آخر تعديل فقط لا آخر تحقّق",
+        "لأن `verified_at` حقل للتنسيق والعرض فقط",
+        "لأنهما مترادفان ولا فرق بينهما",
+        "لأن `updated` يُحذف عند كل تحقّق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«امنح كل ملاحظة دائمة (قرار، أو قطعة بحث) تاريخ `verified_at` منفصلًا عن `updated`، الذي يسجّل آخر تعديل فقط.»"
+    },
+    {
+      "id": "state-old",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينبغي أن يفعل الوكيل حين يقرأ ملاحظة بتاريخ تحقّق قديم؟",
+      "options": [
+        "ينسخها إلى المحادثة كحقيقة مسلَّمة",
+        "يحذفها من ملف الحالة",
+        "يعيد فحص الادعاء قبل الاعتماد عليه",
+        "يعتمد عليها فورًا لأنها موثّقة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وحين يقرأ وكيل ملاحظة بتاريخ `verified_at` قديم، ينبغي أن يعيد فحص الادعاء قبل الاعتماد عليه.»"
+    }
+  ]
+}

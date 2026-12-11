@@ -1,5 +1,5 @@
 ---
-title: "فهم سياق الاختبار"
+title: "Understanding Test Context (فهم سياق الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/test-context"
 ---

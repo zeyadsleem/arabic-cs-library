@@ -1,5 +1,5 @@
 ---
-title: "اختبار التخزين المحلي"
+title: "Testing Local Storage (اختبار التخزين المحلي)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-local-storage"
 ---

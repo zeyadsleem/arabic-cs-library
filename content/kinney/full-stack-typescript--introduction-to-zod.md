@@ -1,5 +1,5 @@
 ---
-title: "مقدّمة إلى Zod"
+title: "Introduction to Zod (مقدّمة إلى Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/introduction-to-zod"
 ---

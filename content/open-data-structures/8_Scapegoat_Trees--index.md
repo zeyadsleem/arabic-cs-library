@@ -188,7 +188,7 @@ $$
 
 ومن ثمّ فإنّ عددًا من الأرصدة لا يقلّ عن هذا العدد مخزَّنٌ عند $ \mathtt{u}$ ، ومتاح لدفع الزمن $ O(\ensuremath{\mathtt{size(u)}})$ الذي يستغرقه استدعاء $ \mathtt{rebuild(u)}$ .
 
-أمّا إذا استدعينا $ \mathtt{rebuild(u)}$ أثناء حذف، فإنّ ذلك لأنّ $ \ensuremath{\mathtt{q}} > 2\ensuremath{\mathtt{n}}$ . في هذه الحالة لدينا $ \ensuremath{\mathtt{q}}-\ensuremath{\mathtt{n}}> \ensuremath{\mathtt{n}}$ من الأرصدة المخزَّنة ``مُدَّخرة إلى جانب،'' ونستخدمها لدفع الزمن $ O(\ensuremath{\mathtt{n}})$ الذي يلزم لإعادة بناء الجذر. وبهذا يكتمل البرهان. $\qedsymbol$
+أمّا إذا استدعينا $ \mathtt{rebuild(u)}$ أثناء حذف، فإنّ ذلك لأنّ $ \ensuremath{\mathtt{q}} > 2\ensuremath{\mathtt{n}}$ . في هذه الحالة لدينا $ \ensuremath{\mathtt{q}}-\ensuremath{\mathtt{n}}> \ensuremath{\mathtt{n}}$ من الأرصدة المخزَّنة مُدَّخرة إلى جانب،'' ونستخدمها لدفع الزمن $ O(\ensuremath{\mathtt{n}})$ الذي يلزم لإعادة بناء الجذر. وبهذا يكتمل البرهان. $\qedsymbol$
 
 8.1.2 الخلاصة تلخّص المبرهنة التالية أداء بنية بيانات ScapegoatTree: **المبرهنة 8.1** *تُنفِّذ ScapegoatTree واجهة SSet. وإذا أهملنا كلفة عمليات $ \mathtt{rebuild(u)}$ ، فإنّ ScapegoatTree تدعم العمليات $ \mathtt{add(x)}$ و$ \mathtt{remove(x)}$ و$ \mathtt{find(x)}$ في زمنٍ قدره $ O(\log \ensuremath{\mathtt{n}})$ لكل عملية. * *وإضافةً إلى ذلك، فإنّ البدء من ScapegoatTree فارغة يُسبّب أي تسلسلٍ من $ m$ عملية من نوعَي $ \mathtt{add(x)}$ و$ \mathtt{remove(x)}$ إنفاقًا إجماليًا قدره $ O(m\log m)$ من الزمن خلال جميع الاستدعاءات إلى $ \mathtt{rebuild(u)}$ .*
 

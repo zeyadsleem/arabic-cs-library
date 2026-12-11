@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-conditional-mapped-types",
+  "title": "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tcm-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه الأنواع الشرطية والمنسوخة؟",
+      "options": [
+        "بينما بالمعالجة والاستثناءات في البرمجة الوظيفية",
+        "بالصنف والوراثة في البرمجة الكائنية",
+        "بتدفق التحكم والحلقات في لغة برمجة",
+        "بالتزامن والانتظار في البرمجة غير المتزامنة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إذا كان نظام أنواع TypeScript لغة برمجة، فإن الأنواع الشرطية والمنسوخة هي تدفق التحكم (control flow) والحلقات (loops) فيها.»"
+    },
+    {
+      "id": "tcm-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نوع يوضّح نمط الاستجابة في الشيفرة؟",
+      "options": [
+        "`ApiResult<T, E extends Error>`",
+        "`ApiResponse<T, E = Error>`",
+        "`ApiResponse<T | E>`",
+        "بينما النوع هو `Response<T, E = Error>`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "النوع ApiResponse<T, E = Error> يوضّح نمط الاستجابة: قيمة من النوع T، وخطأ اختياري من النوع E افتراضًا."
+    }
+  ]
+}

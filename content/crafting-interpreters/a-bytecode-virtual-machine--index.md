@@ -1,5 +1,5 @@
 ---
-title: "آلة افتراضية لشيفرة البايت"
+title: "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

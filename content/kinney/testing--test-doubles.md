@@ -1,5 +1,5 @@
 ---
-title: "البدائل الاختبارية"
+title: "Test Doubles (البدائل الاختبارية)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/test-doubles"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "رموز حالة تطبيقات SPA باستخدام Lambda@Edge"
+title: "SPA Status Codes with Lambda@Edge (رموز حالة تطبيقات SPA باستخدام Lambda@Edge)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/spa-status-codes-with-lambda-edge"
 ---

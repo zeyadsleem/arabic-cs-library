@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/tag-and-step-annotate-the-shelf-suite-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tss-files",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي ملفين يبدأ منهما الحل؟",
+      "options": [
+        "`playground.spec.ts` و`smoke.spec.ts`",
+        "`rate-book.spec.ts` و`smoke.spec.ts`",
+        "ملف الإعداد والتشغيل",
+        "ملفان جديدان"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«هذا مسار معقول واحد من الحالة الابتدائية للملفّين `rate-book.spec.ts` و`smoke.spec.ts` إلى نسخة أفضل تجهيزًا بالأدوات.»"
+    },
+    {
+      "id": "tss-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مرحلة طبيعية في التدفق؟",
+      "options": [
+        "ست",
+        "خمس",
+        "ثلاث",
+        "أربع"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أربع مراحل طبيعية في التدفق: الوصول إلى الرف، وفتح النافذة الحوارية، وإرسال التقييم، والتحقق من بقاء التقييم. كل واحدة منها تصبح `test.step`.»"
+    }
+  ]
+}

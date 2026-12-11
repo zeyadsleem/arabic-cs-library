@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/static-website-hosting-on-s3",
+  "title": "Static Website Hosting on S3 (استضافة موقع ثابت على S3)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "site-xml",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحصل عليه عند زيارة جذر الحاوية قبل تهيئة استضافة الموقع؟",
+      "options": [
+        "صفحة 404 المخصّصة من الحاوية بلا أي تنسيق أو نمط",
+        "صفحة `index.html` تلقائيًا",
+        "إعادة توجيه إلى HTTPS",
+        "صفحة خطأ XML لأن S3 لا يعرف أنه يجب تقديم `index.html`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فستحصل على صفحة خطأ XML — لأن S3 لا يعرف أنك تريده أن يقدّم `index.html` عندما يصل أحدهم إلى عنوان الجذر.»"
+    },
+    {
+      "id": "site-rest",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يدعم REST endpoint؟",
+      "options": [
+        "لا شيء على الإطلاق",
+        "HTTP فقط بلا HTTPS",
+        "HTTPS واستدعاءات SDK لكنه لا يحترم تهيئة استضافة الموقع الثابت",
+        "تهيئة استضافة الموقع الثابت كاملة مع مستندات الفهرس والخطأ"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فهي نقطة نهاية واجهة S3 الكاملة — تدعم HTTPS واستدعاءات SDK، لكنها لا تحترم تهيئة static website hosting.»"
+    }
+  ]
+}

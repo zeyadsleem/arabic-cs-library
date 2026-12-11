@@ -1,5 +1,5 @@
 ---
-title: "لماذا تحتاج الخلفية إلى قاعدة بيانات"
+title: "Why backends lean on databases (لماذا تحتاج الخلفية إلى قاعدة بيانات)"
 ---
 
 ## What survives after the application closes (ما يبقى بعد أن تُغلق التطبيق)

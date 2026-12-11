@@ -1,5 +1,5 @@
 ---
-title: "استخدام useLayoutEffect وتحديد أنواع التأثيرات"
+title: "Use Layout Effect And Effect Typing (استخدام useLayoutEffect وتحديد أنواع التأثيرات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/use-layout-effect-and-effect-typing"
 ---

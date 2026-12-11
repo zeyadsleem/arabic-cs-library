@@ -1,5 +1,5 @@
 ---
-title: "دقّة تقسيم المكوّنات"
+title: "Component Granularity Splitting (دقّة تقسيم المكوّنات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/component-granularity-splitting"
 ---

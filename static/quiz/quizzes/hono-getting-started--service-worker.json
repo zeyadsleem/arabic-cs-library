@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/service-worker",
+  "title": "`Service Worker`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fire-vs-handle",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يوفّره fire(app) مقارنةً بـ self.addEventListener('fetch', handle(app))؟",
+      "options": [
+        "يستدعي addEventListener نيابةً عنك",
+        "يمنح التطبيق صلاحية التخزين المؤقت في المتصفح",
+        "يسجّل عامل الخدمة تلقائيًا عند أول زيارة للصفحة",
+        "يحوّل الاستجابات إلى FetchEvent قبل تمريرها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ fire() الدالة تستدعي تلقائيًا addEventListener('fetch', handle(app)) نيابةً عنك، مما يجعل الكود أكثر إيجازًا»، وكلاهما من @hono/service-worker."
+    },
+    {
+      "id": "sw-basepath",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يُستخدم basePath('/sw') في تطبيق عامل الخدمة؟",
+      "options": [
+        "لأن عامل الخدمة لا يعمل إلا على مسار الجذر /",
+        "ليقتصر اعتراض الطلبات على المسار /sw وحده",
+        "لتسجيل عامل الخدمة في نطاق المتصفح الأعلى",
+        "لتحويل الطلبات إلى نطاق آخر قبل الاستجابة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التطبيق يُبنى بـ basePath('/sw')، و«هذا يسمح لتطبيق Hono باعتراض الوصول إلى /sw»، ويُسجَّل العامل بنطاق scope: '/sw'."
+    },
+    {
+      "id": "sw-register",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُسجَّل عامل الخدمة في main.ts؟",
+      "options": [
+        "باستدعاء fire(app) في الصفحة بدل السكربت",
+        "بـ self.addEventListener('install', ...) داخل sw.ts وحده",
+        "بـ navigator.serviceWorker.register('/sw.ts')",
+        "بوسم script في index.html يشير إلى sw.ts مباشرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "main.ts يستدعي navigator.serviceWorker.register('/sw.ts', { scope: '/sw', type: 'module' })، ويلغي التسجيلات القديمة قبل إعادة التسجيل."
+    },
+    {
+      "id": "sw-dev-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يعمل خادم التطوير في مثال عامل الخدمة؟",
+      "options": [
+        "8787",
+        "5173",
+        "8888",
+        "3000"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«افتراضيًا، سيعمل خادم التطوير على المنفذ 5173»، ثم يُزار /sw لرؤية استجابة تطبيق Hono."
+    }
+  ]
+}

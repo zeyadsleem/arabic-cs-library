@@ -1,0 +1,193 @@
+#!/usr/bin/env node
+// Check quiz files against the pages they belong to.
+//
+// Authoring rules (write the distractors first, the key last; a foil of the key's
+// weight; no padding, no containment, one defensible answer; positions independent
+// rather than cycled): QUIZ.md.
+//
+//   node scripts/check-quiz.mjs                       every book that has quiz files
+//   node scripts/check-quiz.mjs crafting-interpreters one book
+//
+// Errors (exit 1):
+//   - a map entry whose quiz file is missing, or a quiz file with no map entry
+//   - a quiz file that does not parse, or that breaks the repo's schema
+//     (id, title, version, four distinct options, one answer in 0-3, explanation)
+//   - an id that does not match the page path its map entry claims
+//   - a «...» span in an explanation that does not appear verbatim in the page
+//     text (diacritic- and Markdown-insensitive, so Arabic spelling variants match)
+//   - a page path with no generated section file
+//
+// Warnings, because the older courses differ:
+//   - quiz title that is not the page's own rendered title
+//   - every question in a file sharing the same answer position, in files of five or
+//     more questions: in a shorter file the pattern is ordinary chance (25% at two
+//     questions, 6.25% at three, 1.56% at four)
+//   - a correct option that is clearly longer than every distractor
+//     (see LONGEST_MARGIN below: a strict "any character longer" rule
+//     rewards padding distractors with filler, which is the same defect
+//     wearing the other hat, so only a real margin is worth flagging)
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+const QUIZ_DIR = 'static/quiz/quizzes';
+const MAP_PATH = 'src/lib/quiz-map.json';
+const SECTIONS = 'src/lib/generated/sections';
+
+const DIAC = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
+
+const norm = (s) => s.replace(/\s+/g, ' ').trim();
+
+// Diacritic- and variant-insensitive form, so «أ»/«ا» and «ة»/«ه» compare equal.
+function skel(s) {
+  // A rendered page keeps a link's words and drops its target, and drops the
+  // marks of headings, tables and emphasis. Compare on the same footing.
+  s = s.replace(/\]\([^)]*\)/g, ']');
+  let out = '';
+  for (const ch of s.normalize('NFC')) {
+    if (DIAC.test(ch)) continue;
+    DIAC.lastIndex = 0;
+    if ('`*#|[]'.includes(ch)) continue; // Markdown marks the renderer drops
+    if ('أإآٱ'.includes(ch)) out += 'ا';
+    else if (ch === 'ى') out += 'ي';
+    else if (ch === 'ة') out += 'ه';
+    else out += ch;
+  }
+  return norm(out);
+}
+
+function pageText(book, chapter, slug) {
+  const file = path.join(SECTIONS, `${book}__${chapter}--${slug}.json`);
+  const d = JSON.parse(fs.readFileSync(file, 'utf8'));
+  let h = d.html;
+  h = h.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, '');
+  h = h.replace(/<br\s*\/?>/g, '\n');
+  h = h.replace(/<\/(p|div|li|h[1-6]|pre|blockquote|tr|figcaption)>/g, '\n');
+  h = h.replace(/<[^>]+>/g, '');
+  h = h.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&#x27;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)));
+  return { text: norm(h), title: d.title };
+}
+
+const books = new Set(process.argv.slice(2));
+const map = JSON.parse(fs.readFileSync(MAP_PATH, 'utf8'));
+const entries = map.quizzes ?? {};
+const selected = books.size ? books : new Set(Object.keys(entries).filter((k) => k.startsWith('/book/')).map((k) => k.split('/')[2]));
+
+const errors = [];
+const warnings = [];
+const checked = new Map();
+const expectedFiles = new Set();
+
+for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeCompare(b))) {
+  const parts = key.replace(/^\/|\/$/g, '').split('/');
+  if (parts.length !== 4 || parts[0] !== 'book') {
+    errors.push(`${key}: unexpected map key shape`);
+    continue;
+  }
+  const [book, chapter, slug] = [parts[1], parts[2], parts[3]];
+  if (!selected.has(book)) continue;
+
+  const file = path.join(QUIZ_DIR, rel.split('/').pop());
+  expectedFiles.add(path.basename(file));
+  if (!fs.existsSync(file)) {
+    errors.push(`${key}: map entry points at missing file ${rel}`);
+    continue;
+  }
+
+  let quiz;
+  try {
+    quiz = JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (e) {
+    errors.push(`${key}: does not parse (${e.message})`);
+    continue;
+  }
+
+  let page;
+  try {
+    page = pageText(book, chapter, slug);
+  } catch {
+    errors.push(`${key}: no generated section for this page`);
+    continue;
+  }
+  const pageBody = skel(page.text);
+
+  const wantId = `${book}/${chapter}/${slug}`;
+  if (quiz.id !== wantId) errors.push(`${key}: id is ${JSON.stringify(quiz.id)}, expected ${JSON.stringify(wantId)}`);
+  if (quiz.version !== 1) errors.push(`${key}: version is ${JSON.stringify(quiz.version)}`);
+  if (quiz.title !== page.title) warnings.push(`${key}: quiz title ${JSON.stringify(quiz.title)} is not the page title ${JSON.stringify(page.title)}`);
+
+  const questions = quiz.questions ?? [];
+  if (!questions.length) errors.push(`${key}: no questions`);
+  const positions = [];
+
+  questions.forEach((q, i) => {
+    const where = `${key}#${i}`;
+    const options = q.options ?? [];
+    if (q.type !== 'multiple-choice') errors.push(`${where}: type is ${JSON.stringify(q.type)}`);
+    if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 5) errors.push(`${where}: difficulty is ${JSON.stringify(q.difficulty)}`);
+    if (options.length !== 4) errors.push(`${where}: ${options.length} options`);
+    if (new Set(options).size !== options.length) errors.push(`${where}: duplicate options`);
+    const answer = q.answer;
+    if (!(Array.isArray(answer) && answer.length === 1 && ['0', '1', '2', '3'].includes(answer[0]))) {
+      errors.push(`${where}: answer is ${JSON.stringify(answer)}`);
+    } else {
+      const a = Number(answer[0]);
+      positions.push(a);
+      if (options.length === 4) {
+        const others = options.filter((_, j) => j !== a).map((o) => o.length);
+        // A correct option that is merely a character or two longer than its
+        // distractors is not a tell. Flagging it invites padding the distractors
+        // with filler words, which hides the real problem and reads badly, so
+        // warn only when the answer is longer than every distractor by more than
+        // LONGEST_MARGIN of its own length: that is a margin a reader can exploit.
+        const longest = options[a].length;
+        const LONGEST_MARGIN = 0.15;
+        if (longest - Math.max(...others) > longest * LONGEST_MARGIN) {
+          warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
+        }
+      }
+    }
+    const explanation = q.explanation ?? '';
+    if (explanation.length < 20) warnings.push(`${where}: explanation shorter than 20 characters`);
+    for (const m of explanation.matchAll(/«([^»]+)»/g)) {
+      const span = skel(m[1]);
+      if (span && !pageBody.includes(span)) errors.push(`${where}: quoted span not in page text: ${JSON.stringify(m[1].slice(0, 50))}`);
+    }
+    const dump = JSON.stringify(q);
+    for (const ch of ['“', '”', '’']) {
+      if (dump.includes(ch)) errors.push(`${where}: curly quote in content`);
+    }
+  });
+
+  // A shared position is expected by chance in a short file: with k questions the
+  // chance that all k land on the same one of four positions is 4^(1-k), which is 25%
+  // at k=2, 6.25% at k=3 and 1.56% at k=4 — about 26 files per run across the 1,656
+  // four-question pages. Warn only where the pattern is improbable by chance, k >= 5
+  // (0.39%).
+  const SHARED_POSITION_MIN_QUESTIONS = 5;
+  if (
+    positions.length === questions.length &&
+    questions.length >= SHARED_POSITION_MIN_QUESTIONS &&
+    new Set(positions).size === 1
+  ) {
+    warnings.push(`${key}: every answer sits at position ${positions[0]}`);
+  }
+  checked.set(book, (checked.get(book) ?? 0) + questions.length);
+}
+
+if (fs.existsSync(QUIZ_DIR)) {
+  for (const f of fs.readdirSync(QUIZ_DIR).sort()) {
+    if (expectedFiles.has(f)) continue;
+    const book = [...selected].find((b) => f.startsWith(`${b}-`));
+    if (book) errors.push(`${f}: quiz file with no map entry`);
+  }
+}
+
+for (const book of [...selected].sort()) console.log(`${book}: ${checked.get(book) ?? 0} questions checked`);
+console.log(`errors: ${errors.length}`);
+for (const e of errors) console.log(`  ERROR ${e}`);
+console.log(`warnings: ${warnings.length}`);
+for (const w of warnings) console.log(`  warn  ${w}`);
+
+process.exit(errors.length ? 1 : 0);

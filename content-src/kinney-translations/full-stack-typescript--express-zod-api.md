@@ -1,5 +1,5 @@
 ---
-title: "بناء واجهة برمجية مع Express Zod API"
+title: "Express Zod API (بناء واجهة برمجية مع Express Zod API)"
 ---
 
 [`express-zod-api`](https://www.npmjs.com/package/express-zod-api) مكتبة قوية تجمع أمان الأنواع الذي يوفّره Zod مع مرونة Express، وتمكّنك من تعريف **endpoints (نقاط نهاية)** واجهتك البرمجية والتحقق منها بسهولة. وسيرشدك هذا الدليل خلال إعداد واستخدام `express-zod-api` لبناء واجهات برمجية متينة وآمنة الأنواع.

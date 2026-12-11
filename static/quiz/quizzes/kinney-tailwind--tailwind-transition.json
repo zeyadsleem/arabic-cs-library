@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/tailwind-transition",
+  "title": "Transitions (الانتقالات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل انتقالات CSS؟",
+      "options": [
+        "تضغط خصائص CSS المتكرّرة في قاعدة واحدة عند البناء",
+        "تُخفي العناصر حتى يصل ملفّ الأنماط كاملًا إلى المتصفّح",
+        "تخزّن قيم الخصائص في متغيّرات تُقرأ عند التصيير",
+        "تُحرّك تغيّرات خصائص CSS بمرور الوقت"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تُحرّك انتقالات CSS تغيّرات خصائص CSS بمرور الوقت، فتُنتج تأثيرات سلسة مثل تلاشي العناصر أو تغيّر الألوان أو تغيّر التخطيط.»"
+    },
+    {
+      "id": "tr-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي utility يطبّق الانتقالات؟",
+      "options": [
+        "`animate`",
+        "`duration`",
+        "`transition`",
+        "`ease`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«طَبِّق الانتقالات باستخدام utility الـ `transition`»"
+    }
+  ]
+}

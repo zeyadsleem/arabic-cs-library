@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/custom-equality-checks-areequal",
+  "title": "Custom Equality Checks with areEqual (فحوصات التساوي المخصّصة عبر areEqual)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ceq-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُعدّ فهم فحوصات التساوي المخصّصة حاسمًا؟",
+      "options": [
+        "لتقليل عدد الأسطر في ملفّات المكوّنات",
+        "لبناء تطبيقات تبقى سريعة مع نموّها",
+        "لتجنّب استخدام `useMemo` في كلّ الحالات",
+        "بينما لأنّها شرط لتفعيل المصرّف في React 19"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وإن فهم متى تكتب فحوصات التساوي المخصّصة وكيفية كتابتها أمر حاسم لبناء تطبيقات React تبقى سريعة مع نموّها.»"
+    },
+    {
+      "id": "ceq-bool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني القيمة `true` التي تعيدها دالة `areEqual`؟",
+      "options": [
+        "احذف المكوّن",
+        "انتظر",
+        "أعِد التصيير",
+        "لا تُعِد التصيير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فالقيمة `true` تعني «لا تُعِد التصيير» والقيمة `false` تعني «أعِد التصيير».»"
+    }
+  ]
+}

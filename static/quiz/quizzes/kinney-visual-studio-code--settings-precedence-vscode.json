@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/settings-precedence-vscode",
+  "title": "Settings Precedence in Visual Studio Code (أسبقية الإعدادات في Visual Studio Code)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "spv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنظَّم إعدادات VS Code؟",
+      "options": [
+        "بينما تُنظَّم في قاعدة بيانات يقرأها المحرّر عند الإقلاع",
+        "في نظام هرمي يتيح تعريف التكوينات على نطاقات مختلفة",
+        "في ملفّ واحد لا يقبل التجاوز في أيّ نطاق",
+        "في ثلاثة ملفّات منفصلة لا تترابط بينها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تُنظَّم إعدادات Visual Studio Code في نظام هرمي يتيح لك تعريف التكوينات على نطاقات مختلفة.»"
+    },
+    {
+      "id": "b-win",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُخزَّن إعدادات المستخدم على Windows؟",
+      "options": [
+        "%LOCALAPPDATA%\\Code\\settings.json",
+        "%APPDATA%\\Code\\User\\settings.json",
+        "C:\\Program Files\\Code\\settings.json",
+        "~/.vscode/settings.json"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«Windows: %APPDATA%\\Code\\User\\settings.json»"
+    }
+  ]
+}

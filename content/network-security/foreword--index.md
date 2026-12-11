@@ -1,5 +1,5 @@
 ---
-title: "الكلمة الافتتاحية"
+title: "Foreword (الكلمة الافتتاحية)"
 lang: ar
 source: https://security.systemsapproach.org/foreword.html
 ---

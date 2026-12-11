@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/dynamodb-reading-and-writing-data",
+  "title": "Reading and Writing Data with the SDK (قراءة البيانات وكتابتها باستخدام SDK)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rw-empty",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني تمرير كائن فارغ إلى `DynamoDBClient`؟",
+      "options": [
+        "تعطيل العميل حتى تُمرّر إعدادًا صريحًا له",
+        "استخدام الإعداد الافتراضي للمنطقة وبيانات الاعتماد",
+        "استخدام منطقة ثابتة في الكود",
+        "إلغاء المصادقة على الطلبات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الكائن الفارغ `{}` الذي يُمرّر إلى `DynamoDBClient` يعني «استخدم الإعداد الافتراضي»—المنطقة من بيئة تنفيذ Lambda، وبيانات الاعتماد من دور التنفيذ.»"
+    },
+    {
+      "id": "rw-reserved",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم كلمة محجوزة لدى DynamoDB تقريبًا؟",
+      "options": [
+        "أكثر من 500",
+        "لا كلمات محجوزة",
+        "أكثر من 50",
+        "أكثر من 5000"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لدى DynamoDB أكثر من 500 كلمة محجوزة—منها كلمات شائعة مثل `status` و`name` و`data` و`type` و`count`.»"
+    }
+  ]
+}

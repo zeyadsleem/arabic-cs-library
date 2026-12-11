@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)"
+title: "Lecture 23: Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/loX34ct0hxs" title="المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/loX34ct0hxs" title="Complexity Classes (المحاضرة 23: أمثلة على أصناف التعقيد)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

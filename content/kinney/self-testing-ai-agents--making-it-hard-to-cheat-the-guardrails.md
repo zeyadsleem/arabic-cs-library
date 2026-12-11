@@ -1,5 +1,5 @@
 ---
-title: "جعل التلاعب بالقضبان صعبًا"
+title: "Making It Hard to Cheat the Guardrails (جعل التلاعب بالقضبان صعبًا)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/making-it-hard-to-cheat-the-guardrails"
 ---

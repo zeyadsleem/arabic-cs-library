@@ -1,5 +1,5 @@
 ---
-title: "الأنماط البديلة وأوضاع المتغيّرات للنص المتجاوب"
+title: "Variants and Variable Modes for Responsive Text (الأنماط البديلة وأوضاع المتغيّرات للنص المتجاوب)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/variables-variants-responsive-text"
 ---

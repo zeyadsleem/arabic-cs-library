@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-multi-column-layouts-columns-utility",
+  "title": "Multi-Column Layouts (التخطيطات متعددة الأعمدة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gmc-useful",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ التخطيطات متعددة الأعمدة مفيدة؟",
+      "options": [
+        "للقوائم المنسدلة التي تحتاج ترتيبًا أبجديًّا للعناصر",
+        "للمحتوى الغنيّ بالنص مثل المقالات",
+        "لجداول البيانات الكثيفة التي تحتاج محاذاة أرقام دقيقة",
+        "للصور المتساوية العرض التي تُعرض في صفّ واحد أفقي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُعدّ **multi-column layouts (التخطيطات متعددة الأعمدة)** في CSS مفيدة للمحتوى الغنيّ بالنص مثل المقالات.»"
+    },
+    {
+      "id": "gmc-utilities",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنشئ utilities الخاصة بخاصية `columns`؟",
+      "options": [
+        "شبكات من أعمدة متساوية تُحسب من عرض الحاوية",
+        "حاويات متعددة الأعمدة",
+        "صفوف من عناصر مرنة تتوزّع بحسب محتواها",
+        "أعمدة تُحسب من محتوى أطول كلمة في الحاوية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ حاويات متعددة الـ columns. ويمكنك تحديد عدد الـ columns أو عرض الـ column المثالي.»"
+    }
+  ]
+}

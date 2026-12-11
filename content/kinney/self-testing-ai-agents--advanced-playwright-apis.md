@@ -1,5 +1,5 @@
 ---
-title: "واجهات Playwright المتقدمة"
+title: "Advanced Playwright APIs (واجهات Playwright المتقدمة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/advanced-playwright-apis"
 ---

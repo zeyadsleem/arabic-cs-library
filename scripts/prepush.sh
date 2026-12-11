@@ -67,7 +67,10 @@ if [ -n "$touched" ]; then
     # comparison and the validity checks after it never ran.
     node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" 2>/dev/null \
       | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt" || true
-    node "$PWD/scripts/check-headings.mjs" "$course" 2>/dev/null \
+    # --against is what makes the comparison see a shortened Arabic: without it
+    # the check only lists shape violations and a pass that trims an existing
+    # heading to a word or two passes silently.
+    node "$PWD/scripts/check-headings.mjs" --against "$base" "$course" 2>/dev/null \
       | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt" || true
     worse="$(comm -13 "$tmp/base.txt" "$tmp/now.txt")"
     if [ -n "$worse" ]; then

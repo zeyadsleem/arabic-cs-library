@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/openclaw-browser-prompts",
+  "title": "OpenClaw Browser Prompts (طلبات متصفح OpenClaw)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bp-assume",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفترض هذه الطلبات؟",
+      "options": [
+        "أن المتصفح مُهيّأ بالفعل",
+        "أن الوكيل بلا أدوات",
+        "أن البوابة محلية",
+        "أن الشبكة معطّلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تفترض هذه الطلبات أن المتصفح مُهيّأ بالفعل.»"
+    },
+    {
+      "id": "bp-ten",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مستودعًا يطلب الطلب النموذجي؟",
+      "options": [
+        "ثلاثة",
+        "خمسة",
+        "عشرة",
+        "عشرون"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«Find the 10 most interesting repositories related to AI agents, developer tooling, or automation.»"
+    }
+  ]
+}

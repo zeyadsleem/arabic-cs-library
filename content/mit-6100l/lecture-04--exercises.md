@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-04
 slug: exercises
 lang: ar
-title: "المحاضرة ٤: تمرين الأصابع وحلّه الرسمي"
+title: "Finger exercises, lecture 4 (المحاضرة ٤: تمرين الأصابع وحلّه الرسمي)"
 ---
 
 # Finger exercises, lecture 4 (المحاضرة ٤: تمرين الأصابع وحلّه الرسمي)

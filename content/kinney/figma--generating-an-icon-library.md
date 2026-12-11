@@ -1,5 +1,5 @@
 ---
-title: "توليد مكتبة أيقونات"
+title: "Generating an Icon Library (توليد مكتبة أيقونات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/generating-an-icon-library"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/input-validation-with-zod",
+  "title": "Input Validation with Zod (التحقق من المدخلات باستخدام Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ivz-ux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحسّن التحقق على جانب العميل؟",
+      "options": [
+        "تجربة المستخدم بالتقاط الأخطاء مبكرًا بدل انتظار رحلة إلى الخادم",
+        "أداء الخادم في أوقات الذروة بشكل ملموس في بيئة الإنتاج",
+        "أمان قاعدة البيانات",
+        "حجم الحزمة النهائية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بالتحقق على جانب العميل تحسّن تجربة المستخدم بالتقاط الأخطاء مبكرًا (مثل إظهار «يجب أن تتكوّن كلمة المرور من 8 أحرف على الأقل» بمجرد فشل الفحص) بدلًا من انتظار رحلة ذهاب وإياب إلى الخاد»"
+    },
+    {
+      "id": "ivz-resolver",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يخبر `zodResolver(FormSchema)` مكتبة React Hook Form؟",
+      "options": [
+        "أن تستخدم fetch بدلًا منه",
+        "أن تُرسل النموذج تلقائيًا بعد نجاح التحقق منه",
+        "أن تستخدم Zod للتحقق من قيم النموذج وفق `FormSchema`",
+        "أن تحذف الأخطاء كلها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يخبر `zodResolver(FormSchema)` مكتبة React Hook Form بأن تستخدم Zod للتحقق من قيم النموذج وفق `FormSchema`.»"
+    }
+  ]
+}

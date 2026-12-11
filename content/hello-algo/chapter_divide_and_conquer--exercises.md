@@ -49,6 +49,7 @@ def fast_pow(x: int, n: int) -> int:
 ```
 
 </div>
+
 اضبط `x = 3` و`n = 5`، واستخدم هذه الدالة لحساب النتيجة:
 
 <!-- numbered-subquestions -->

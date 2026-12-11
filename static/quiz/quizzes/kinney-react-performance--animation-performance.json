@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/animation-performance",
+  "title": "Animation Performance in React (أداء الرسوم المتحركة في React)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "anp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يميّز تطبيقات React الاحترافية عن غيرها؟",
+      "options": [
+        "عدد الاختبارات",
+        "حجم الحزمة",
+        "عدد المكوّنات",
+        "الرسوم المتحركة السلسة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الرسوم المتحركة السلسة هي ما يميّز تطبيقات React الاحترافية عن غيرها.»"
+    },
+    {
+      "id": "anp-challenge",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التحدّي في تحريك الأشياء في React؟",
+      "options": [
+        "تحريكها بسلاسة مع الحفاظ على نموذج React التصريحي",
+        "تحريكها بلا أيّ تأثير على معدّل الإطارات",
+        "بينما التحدّي هو تقليل عدد المكوّنات في الشجرة",
+        "تحريكها من CSS وحده دون أيّ حالة في React"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التحدّي ليس مجرّد تحريك الأشياء، بل تحريكها بسلاسة مع الحفاظ على نموذج React التصريحي.»"
+    }
+  ]
+}

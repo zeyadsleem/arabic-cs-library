@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/advanced-playwright-apis",
+  "title": "Advanced Playwright APIs (واجهات Playwright المتقدمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "apa-not",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ليس هذا الملحق؟",
+      "options": [
+        "قائمة بكل واجهات Playwright المثيرة في التجريد",
+        "قائمة بكلّ الأخطاء الشائعة في Playwright",
+        "دليلًا مرجعيًّا لكلّ دوالّ Playwright المتاحة",
+        "بينما شرحًا لكيفية تثبيت Playwright في المشاريع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تضم Playwright عددًا كبيرًا من الواجهات البرمجية التي تبدو مثيرة للاهتمام في التجريد، لكنها لا صلة لها إطلاقًا بمجموعة اختبارات حقيقية.»"
+    },
+    {
+      "id": "apa-short",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف الملحق؟",
+      "options": [
+        "بأنه قديم",
+        "بأنه مسودة",
+        "بأنه شامل",
+        "بأنه قصير عمدًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وهو قصير عمدًا الآن.»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-15/exercises",
+  "title": "Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "l15ex-output",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يطبع print(recur_power(2,5))؟",
+      "options": [
+        "16",
+        "10",
+        "32",
+        "25"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الحل يضرب base في النتيجة العودية حتى تصل الأس إلى صفر، فيكون 2×2×2×2×2 أي 32، وهو ما يعلنه تعليق المثال."
+    },
+    {
+      "id": "l15ex-base-case",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُرجع الدالة عندما يكون exp مساويًا صفرًا؟",
+      "options": [
+        "None لأن الحالة الأساسية لم تُعرَّف",
+        "0 لأن الحلقة لم تبدأ بعد",
+        "1 لأن أي عدد أُسّه صفر يساوي واحدًا",
+        "base لأن الضرب بالواحد لا يغيّر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الحل الرسمي يبدأ بـ if exp <= 0: return 1، وهذه هي الحالة الأساسية التي يذكرها التلميح عند exp = 0، وبها يتوقف الاستدعاء الذاتي."
+    },
+    {
+      "id": "l15ex-recursive-step",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي تُرجعه الدالة في الحالة العودية؟",
+      "options": [
+        "مجموع base والنتيجة العودية للأس السابق",
+        "exp مضروبًا في recur_power(exp, base) في الحالة العودية",
+        "base مضروبًا في recur_power(base, exp - 1)",
+        "base مضروبًا في الأس نفسه exp في كل مرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التلميح ينصّ على أن الحالة العودية ترجع حاصل ضرب base في base مرفوعة إلى الأس exp-1، والحل يكتب return base * recur_power(base, exp - 1)."
+    },
+    {
+      "id": "l15ex-missing-paren",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملاحظة التحريرية على سطر المثال في صفحة التمرين؟",
+      "options": [
+        "أنه يطبع 32 لأن الأس يساوي خمسة",
+        "أنه يرفع ValueError لأن الأس كبير",
+        "أنه يعيد كتابة الدالة بدل استدعائها",
+        "أنه ينقصه قوس إغلاق في الأصل نفسه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصفحة تنبّه إلى أن سطر المثال ينقصه قوس إغلاق في الأصل نفسه، وأُبقي كما هو ولم يُصحَّح في الترجمة."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/the-basics",
+  "title": "Writing Your First Tests (كتابة اختباراتك الأولى)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tb-simple",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يوجد أبسط اختبار؟",
+      "options": [
+        "`examples/basic-math/index.test.js` في الأمثلة",
+        "`examples/scratchpad/index.js` نفسه في المجلّد",
+        "`examples/scratchpad/index.test.js`",
+        "بينما يوجد أبسط اختبار في ملفّ `setup.test.js`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لديّ مثال على هذه الشيفرة في `examples/scratchpad/index.test.js`»"
+    },
+    {
+      "id": "tb-run",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أمر تشغّل الاختبار؟",
+      "options": [
+        "`npm build`",
+        "`npm test`",
+        "`npm start`",
+        "`npm lint`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يمكنك *أن* تشغّل هذا الاختبار بتنفيذ `npm test` من سطر الأوامر، لكن لا تتوقّع أي مفاجآت.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "أسبقية الإعدادات في Visual Studio Code"
+title: "Settings Precedence in Visual Studio Code (أسبقية الإعدادات في Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/settings-precedence-vscode"
 ---

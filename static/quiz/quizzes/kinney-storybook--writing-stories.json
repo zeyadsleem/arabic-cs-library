@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/writing-stories",
+  "title": "How to Write a Story (كيف تكتب قصة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ws-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يفترض أن ملف الزرّ موجود؟",
+      "options": [
+        "`src/components/button.tsx`",
+        "`src/ui/button.tsx`",
+        "`components/button.js`",
+        "`src/button.tsx`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فكّر في هذا المكوّن البسيط جدًّا للزرّ. لنفترض أن هذا الملف موجود في `src/components/button.tsx`.»"
+    },
+    {
+      "id": "ws-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نوعين يُستوردان أولًا؟",
+      "options": [
+        "`Component` و`Props`",
+        "`Meta` و`StoryObj`",
+        "`Story` و`Canvas`",
+        "`Args` و`ArgTypes`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أولًا، استورد النوعين `Meta` و`StoryObj` لتحصل على الإكمال التلقائي الرائع في **stories (القصص)** TypeScript وكذلك الأمان النوعي المسؤول.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الأصناف"
+title: "Classes (الأصناف)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -22,7 +22,7 @@ programming (البرمجة الموجّهة للكائنات)**. وإضافته
 المستخدمين مجموعة أدوات مألوفة لكتابة برامج أكبر. وحتى إن كنتَ شخصياً لا
 <span name="hate">تحبّ</span> البرمجة الموجّهة للكائنات، فإن هذا الفصل
 [والفصل التالي][inheritance] سيساعدانك على فهم كيف يصمّم الآخرون أنظمة الكائنات
-ويبونها.
+ويبنونها.
 
 [inheritance]: /book/crafting-interpreters/inheritance/index
 
@@ -110,7 +110,7 @@ classDecl      → "class" IDENTIFIER "{" function* "}" ;
 تعتمد قاعدة `classDecl` الجديدة على قاعدة `function` التي عرّفناها
 [سابقًا][function rule]. ولِتُذكّر ذاكرتك:
 
-[function rule]: /book/crafting-interpreters/functions/index#إعلانات-الدوال
+[function rule]: /book/crafting-interpreters/functions/index#function-declarations-إعلانات-الدوال
 
 ```ebnf
 function       → IDENTIFIER "(" parameters? ")" block ;
@@ -153,7 +153,7 @@ name="class-ast">عقدة</span> جملة خاصة بها.
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-class].
 
-[appendix-class]: /book/crafting-interpreters/appendix-ii/index#جملة-الصنف-class
+[appendix-class]: /book/crafting-interpreters/appendix-ii/index#class-statement-جملة-الصنف
 
 </aside>
 
@@ -228,8 +228,7 @@ print DevonshireCream; // Prints "DevonshireCream".
 الفائدة. وبذلك تكون النسخ هي الخطوة التالية.
 
 بينما تكون بعض الصياغة والدلالات موحّدة إلى حدٍّ كبير عبر لغات البرمجة الموجّهة
-للكائنات، فإن الطريقة التي تنشئ بها نسخاً جديدة ليست كذلك. فعن Ruby، تتبّعاً
-لـ Smalltalk، تُنشَأ النسخ باستدعاء دالة على كائن الصنف نفسه، وهو نهج
+للكائنات، فإن الطريقة التي تنشئ بها نسخاً جديدة ليست كذلك. فعند Ruby، تتبّعاً لـ Smalltalk، تُنشَأ النسخ باستدعاء دالة على كائن الصنف نفسه، وهو نهج
 <span name="turtles">رشيق</span> بشكل **recursive (متكرر)**. وبعضها، مثل C++
 وJava، لديه الكلمة المفتاحية `new` المخصّصة لإخراج كائن جديد إلى الوجود. أمّا
 Python فتجعلك «تستدعي» الصنف نفسه كأنه دالة. (وJavaScript، الشاذّة المراوغة،
@@ -291,7 +290,7 @@ print bagel; // Prints "Bagel instance".
 ## Properties on Instances (الخصائص على النسخ)
 
 لدينا نسخ، لذا يجدر بنا جعلها مفيدة. نحن عند مفترق طرق. يمكننا إضافة السلوك
-أولاً — الدوال — أو أن نبدأ بالحالة — الخصائص. سناخذ بالخيار الثاني، لأنه كما
+أولاً — الدوال — أو أن نبدأ بالحالة — الخصائص. سنأخذ بالخيار الثاني، لأنه كما
 سنرى، يتشابك الاثنان بطريقة مثيرة للاهتمام، وسيكون فهمهما أسهل إن جعلنا الخصائص
 تعمل أولاً.
 
@@ -327,7 +326,7 @@ call           → primary ( "(" arguments? ")" | "." IDENTIFIER )* ;
 ```
 
 بعد التعبير الأولي، نسمح بسلسلة من أي مزيج من استدعاءات محاطة بأقواس للوصولات
-إلى خصائص بنقطة. «الوصول إلى خاصية» عبارة مُرهِقة، لذا من هذه النقطة فصاعداً
+إلى خصائص بنقطة. «الوصول إلى خاصية» عبارة طويلة، لذا من هذه النقطة فصاعداً
 سنسميها **get expressions (تعبيرات get)**.
 
 ### Get expressions (تعبيرات get)
@@ -340,12 +339,12 @@ call           → primary ( "(" arguments? ")" | "." IDENTIFIER )* ;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-get].
 
-[appendix-get]: /book/crafting-interpreters/appendix-ii/index#تعبير-الجلب-get
+[appendix-get]: /book/crafting-interpreters/appendix-ii/index#get-expression-تعبير-الجلب
 
 </aside>
 
-متبعةً للقواعد اللغوية، تذهب شيفرة التحليل الجديدة إلى دالة `call()` القائمة
-لديّ.
+اتباعاً للقواعد اللغوية، تذهب شيفرة التحليل الجديدة إلى دالة `call()` القائمة
+لدينا.
 
 ^code parse-property (3 before, 4 after)
 
@@ -396,7 +395,7 @@ JavaScript تحسينات متطوّرة مثل [**hidden classes (الأصنا�
 تقوم على الملاحظة بأن معظم الشيفرة — حتى في تلك اللغات — ساكنة إلى حدٍّ كبير من
 ناحية الأنواع التي تعمل بها وحقولها.
 
-[hidden classes]: http://richardartoul.github.io/jekyll/update/2015/04/26/hidden-/book/crafting-interpreters/classes/index
+https://richardartoul.github.io/jekyll/update/2015/04/26/hidden-classes.html
 
 </aside>
 
@@ -446,7 +445,7 @@ assignment     → ( call "." )? IDENTIFIER "=" assignment
 
 <img src="/images/crafting-interpreters/classes-3.webp" alt="breakfast.omelette.filling.meat = ham" />
 
-لاحظ هنا أن *الجزء الأخير* فقط، أي `.meat`، هو الـ *setter*. أما جزآ `.omelette`
+لاحظ هنا أن *الجزء الأخير* فقط، أي `.meat`، هو الـ *setter*. أما جزءا `.omelette`
 و`.filling` فكلاهما تعبيرا *get*.
 
 تمامًا كما لدينا عقدتان منفصلتان في AST للوصول إلى المتغيّر وإسناد المتغيّر، نحتاج
@@ -458,7 +457,7 @@ assignment     → ( call "." )? IDENTIFIER "=" assignment
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-set].
 
-[appendix-set]: /book/crafting-interpreters/appendix-ii/index#تعبير-الضبط-set
+[appendix-set]: /book/crafting-interpreters/appendix-ii/index#set-expression-تعبير-الضبط
 
 </aside>
 
@@ -853,11 +852,11 @@ callback();
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-this].
 
-[appendix-this]: /book/crafting-interpreters/appendix-ii/index#تعبير-this
+[appendix-this]: /book/crafting-interpreters/appendix-ii/index#this-expression-تعبير-this
 
 </aside>
 
-التحليل بسيط لأنها رمز مفرد يتعرّف عليه محلّلنا المعجمي الـ**scanner** أصلاً ككلمة
+التحليل بسيط لأنها رمز مفرد يتعرّف عليه محلّلنا المعجمي **scanner** أصلاً ككلمة
 محجوزة.
 
 ^code parse-this (2 before, 2 after)
@@ -866,8 +865,7 @@ callback();
 
 ^code resolver-visit-this
 
-نحلّه تماماً كما نفعل مع أي متغيّر محلّي آخر باستخدام "this" كاسم «للمتغيّر». Of
-course، لن ينجح ذلك الآن، لأن "this" *ليس* معلناً في أي نطاق. لنُصلح ذلك في
+نحلّه تماماً كما نفعل مع أي متغيّر محلّي آخر باستخدام "this" كاسم «للمتغيّر». وبطبيعة الحال، لن ينجح ذلك الآن، لأن "this" *ليس* معلناً في أي نطاق. لنُصلح ذلك في
 `visitClassStmt()`.
 
 ^code resolver-begin-this-scope (2 before, 1 after)

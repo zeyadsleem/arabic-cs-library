@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch22/index",
+  "title": "22 Profiling (ocamlprof, perf) (قياس الأداء (ocamlprof, perf))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch22/index//profiling-frontends",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أداتين تُترجم الوحدات لقياس الأداء؟",
+      "options": [
+        "ocamldebug وocamlrun على الشيفرة البايتية",
+        "ocamlcp وocamloptp",
+        "ocamllex وocamlyacc بدل المترجمين",
+        "ocamldep وocamldoc للمترجمين نفسيهما"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "واجهتان أماميتان: «باستعمال الواجهة الأمامية ocamlcp للمترجم ocamlc (انظر الفصل 13) أو الواجهة الأمامية ocamloptp للمترجم ocamlopt»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch22/index//p-flag-f",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقيس الحرف f في الخيار -P؟",
+      "options": [
+        "فروع match في المطابقة النمطية",
+        "استدعاءات الدوال",
+        "فروع try مع with عند الاستثناءات",
+        "حلقات while وfor في البرنامج"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عدّ الدوال: «استدعاءات الدوال: تُوضع نقطة عدّ في بداية جسم كل دالة»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch22/index//default-p",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يعادل استدعاء ocamlcp بلا الخيار -P؟",
+      "options": [
+        "الخيار -P fm",
+        "الخيار -P a",
+        "إيقاف القياس كليًّا",
+        "الخيار -P i"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الافتراضي fm: «استدعاء ocamlcp أو ocamloptp بلا الخيار -P يعادل -P fm»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch22/index//mli-needed",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُستحسن أن يكون لكل ملف ml ملف mli عند القياس؟",
+      "options": [
+        "لأن ocamlcp يرفض الملفات التي بلا واجهة",
+        "لأن القياس يحتاج إلى تصريح أنواع صريح",
+        "لأن ملفات الكائن قد تتعارض",
+        "لأن ملفات mli تحمل عدّادات القياس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عدم توافق: «فإن ترجمتها بـ ocamlcp ستنتج ملفّات كائن (.cmi و.cmo) غير متوافقة مع تلك التي ينتجها ocamlc»"
+    }
+  ]
+}

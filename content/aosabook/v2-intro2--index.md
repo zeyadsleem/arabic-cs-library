@@ -1,5 +1,5 @@
 ---
-title: "مقدّمة"
+title: "Introduction (مقدّمة)"
 lang: ar
 source: https://aosabook.org/en/v2/intro2.html
 ---
@@ -62,7 +62,7 @@ Amy Brown وGreg Wilson
 
 *Guillaume Paumier ([MediaWiki](/book/aosabook/v2-mediawiki/index))*: Guillaume Paumier مدير الاتصالات التقنية (Technical Communications Manager) في مؤسسة Wikimedia Foundation، وهي المؤسسة غير الربحية التي تقف خلف Wikipedia وMediaWiki. وهو مصوّر ومحرّر في Wikipedia منذ عام 2005، ومؤلف دليلٍ لـ Wikipedia باللغة الفرنسية. كما يحمل درجة الهندسة في الفيزياء ودرجة الدكتوراه في الأنظمة الدقيقة (microsystems) للعلوم الحيوية. وصفحته على الإنترنت في [http://guillaumepaumier.com](http://guillaumepaumier.com).
 
-*Benjamin Peterson ([PyPy](/book/aosabook/v2-pypy/index))*: يساهم Benjamin في CPython وPyPy وكذلك في عدة مكتبات بايثون. وهو مهتمٌّ عمومًا بـ**compilers (المترجّمين)** و**interpreters (المفسّرين)**، ولا سيما الخاصة باللغات الديناميكية. وخارج البرمجة، يستمتع بالموسيقى (الكلارينيت، والبيانو، والتأليف)، والرياضيات المجرّدة، والأدب الألماني، والطعام الرائع. وموقعه هو [http://benjamin-peterson.org](http://benjamin-peterson.org).
+*Benjamin Peterson ([PyPy](/book/aosabook/v2-pypy/index))*: يساهم Benjamin في CPython وPyPy وكذلك في عدة مكتبات بايثون. وهو مهتمٌّ عمومًا بـ**compilers (المصرّفات)** و**interpreters (المفسّرات)**، ولا سيما الخاصة باللغات الديناميكية. وخارج البرمجة، يستمتع بالموسيقى (الكلارينيت، والبيانو، والتأليف)، والرياضيات المجرّدة، والأدب الألماني، والطعام الرائع. وموقعه هو [http://benjamin-peterson.org](http://benjamin-peterson.org).
 
 *Simon Peyton Jones ([The Glasgow Haskell Compiler](/book/aosabook/v2-ghc/index))*: Simon Peyton Jones باحث في Microsoft Research Cambridge، وقد كان قبل ذلك أستاذ علوم الحاسوب في جامعة غلاسكو. وإلهامًا من أناقة **purely functional programming (البرمجة الوظيفية الخالصة)** حين كان طالبًا، أمضى Simon قرابة ثلاثين عامًا من البحث في متابعة تلك الفكرة ليرى إلى أين تقود. وHaskell هو أول ما أنجب، ولا يزال يمثّل المنصّة التي تقوم عليها كثير من أبحاثه. [http://research.microsoft.com/~simonpj](http://research.microsoft.com/~simonpj)
 
@@ -80,7 +80,7 @@ Amy Brown وGreg Wilson
 
 *Martin S&uacute;strik ([ZeroMQ](/book/aosabook/v2-zeromq/index))*: Martin S&uacute;strik خبير في مجال **messaging middleware (الوسائط البرمجية للمراسلة)**، وقد شارك في إنشاء المعيار AMQP وفي تنفيذه المرجعي. وقد شارك في مشاريع مراسلة مختلفة في صناعة التمويل. وهو أحد مؤسسي مشروع &Oslash;MQ، وهو يعمل حاليًا على التكامل بين تقنيات المراسلة وأنظمة التشغيل و**Internet stack (حزمة الإنترنت)**. ويمكن التواصل معه على `sustrik@250bpm.com`، و[http://www.250bpm.com](http://www.250bpm.com)، وعلى Twitter باسم `@sustrik`.
 
-*Christopher Svec ([FreeRTOS](/book/aosabook/v2-freertos/index))*: Chris مهندس برمجيات **embedded (مضمّنة)**، ويطوّر حاليًا برمجيات **firmware (ثابتة)** للرقائق اللاسلكية منخفضة الاستهلاك. وفي حياة سابقة كان يصمّم معالجات x86، وهو أمر مفيد أكثر مما تظنّ عند العمل على معالجات غير x86. ويحمل Chris درجتي البكالوريوس والماجستير في الهندسة الكهربائية وهندسة الحاسوب، كلتاهما من جامعة بوردو. ويُقيم في بوسطن مع زوجته وكلب من فصيلة Golden Retriever. ويمكنك العثور عليه على الويب في [http://saidsvec.com](http://saidsvec.com).
+*Christopher Svec ([FreeRTOS](/book/aosabook/v2-freertos/index))*: Chris مهندس برمجيات **embedded (مضمَّن)**، ويطوّر حاليًا برمجيات **firmware (ثابتة)** للرقائق اللاسلكية منخفضة الاستهلاك. وفي حياة سابقة كان يصمّم معالجات x86، وهو أمر مفيد أكثر مما تظنّ عند العمل على معالجات غير x86. ويحمل Chris درجتي البكالوريوس والماجستير في الهندسة الكهربائية وهندسة الحاسوب، كلتاهما من جامعة بوردو. ويُقيم في بوسطن مع زوجته وكلب من فصيلة Golden Retriever. ويمكنك العثور عليه على الويب في [http://saidsvec.com](http://saidsvec.com).
 
 *Barry Warsaw ([GNU Mailman](/book/aosabook/v2-mailman/index))*: Barry Warsaw قائد مشروع GNU Mailman. وهو مطوّر أساسي في Python منذ عام 1995، ومدير إصدار لعدة إصدارات من Python. وهو يعمل حاليًا في Canonical بوصفه مهندس برمجيات في فريق «Ubuntu Platform Foundations». ويمكن التواصل معه على `barry@python.org` أو `@pumpichank` على Twitter. وصفحته الرئيسية هي [http://barry.warsaw.us](http://barry.warsaw.us).
 

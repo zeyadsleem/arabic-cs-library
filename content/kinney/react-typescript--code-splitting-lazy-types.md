@@ -1,5 +1,5 @@
 ---
-title: "تقسيم الشيفرة والأنواع الكسولة"
+title: "Code-Splitting and Lazy Types (تقسيم الشيفرة والأنواع الكسولة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/code-splitting-lazy-types"
 ---

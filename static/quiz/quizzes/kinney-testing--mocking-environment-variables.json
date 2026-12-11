@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-environment-variables",
+  "title": "Mocking Environment Variables (محاكاة متغيرات البيئة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mev-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا قد تريد التأكد منه؟",
+      "options": [
+        "أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة",
+        "لا تحتاج إلى محاكاة متغيّرات البيئة لأنّها ثابتة في كلّ البيئات",
+        "أنّ متغيّرات البيئة لا تتغيّر بين بيئة التطوير والإنتاج",
+        "أنّ ملفّ الإعداد يقرأ متغيّرات البيئة قبل تشغيل الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ربما تريد التأكد من أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة.»"
+    },
+    {
+      "id": "b-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ملف الاختبار المستخدم في المثال؟",
+      "options": [
+        "examples/logjam/log.js",
+        "examples/logjam/src/log.test.js",
+        "src/log.test.js",
+        "log.test.ts"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تأمل هذا المثال في `examples/logjam/src/log.test.js`.»"
+    }
+  ]
+}

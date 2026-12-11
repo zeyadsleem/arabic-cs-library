@@ -1,5 +1,5 @@
 ---
-title: "قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة"
+title: "Read replicas, replication lag and sharding (قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة)"
 ---
 
 ## Why the database stumbles first (لماذا تتعثّر قاعدة البيانات أولًا)

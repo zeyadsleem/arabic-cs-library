@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/colors-and-css-variables",
+  "title": "CSS Variable Integration (تكامل متغيّرات CSS)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ccv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينقل Tailwind الإعداد من JavaScript إلى CSS؟",
+      "options": [
+        "قواعد `@apply` من ملفّ الأنماط إلى خصائص مضمّنة في HTML",
+        "منطق اكتشاف الأصناف من ملفّات المشروع إلى المتصفّح",
+        "قواعد التجاوب من استعلامات الوسائط إلى استعلامات الحاوية",
+        "الألوان والإعداد عبر `@theme` ومتغيّرات CSS"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ينقل Tailwind الإعداد من JavaScript إلى CSS باستخدام توجيه `@theme` ومتغيّرات CSS.»"
+    },
+    {
+      "id": "b-theme",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي توجيه تُضاف الألوان في ملف CSS؟",
+      "options": [
+        "@apply",
+        "@layer",
+        "@import",
+        "@theme"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أضف ألوانًا في ملف CSS باستخدام `@theme`»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الانحدار البصري كحلقة تغذية راجعة"
+title: "Visual Regression as a Feedback Loop (الانحدار البصري كحلقة تغذية راجعة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تعيين الوسائط الافتراضية"
+title: "Setting Default Arguments (تعيين الوسائط الافتراضية)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/default-args"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أداء React"
+title: "React Performance (أداء React)"
 ---
 
 هذه ملاحظاتي من [ورشة أداء React](https://frontendmasters.com/workshops/react-performance-v2/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها على [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).

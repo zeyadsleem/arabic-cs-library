@@ -59,7 +59,7 @@ const collectHeadings = (markdown) => {
     headings.push({
       line: index,
       level: heading[1].length,
-      text: heading[2].replace(ATTRIBUTE_BLOCK, '').replace(/`[^`]*`/g, '').trim(),
+      text: heading[2].replace(ATTRIBUTE_BLOCK, '').replace(/`([^`]*)`/g, '$1').trim(),
     });
   });
   return headings;

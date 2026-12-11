@@ -1,5 +1,5 @@
 ---
-title: "تمرين"
+title: "Exercise (تمرين)"
 ---
 
 لننتقل إلى `examples/characters` ونقضي لحظة في التأمل في صنف `Character` هذا، وهو مجموعة فرعية من صنف `Person` الذي نظرنا إليه للتو.

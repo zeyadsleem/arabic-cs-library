@@ -1,5 +1,5 @@
 ---
-title: "استقرار المفاتيح في القوائم"
+title: "Key Stability in Lists (استقرار المفاتيح في القوائم)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/key-stability-in-lists"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/nextjs",
+  "title": "Next.js",
+  "version": 1,
+  "questions": [
+    {
+      "id": "app-router-file",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أين يوضع تطبيق Hono مع App Router في Next.js؟",
+      "options": [
+        "في app/api/[[...route]]/route.ts",
+        "في src/index.ts مع Deno.serve(app.fetch) في نهايته",
+        "في pages/api/[[...route]].ts مع handle من @hono/vercel",
+        "في app/route.ts مع تصدير default للتطبيق وحده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت تستخدم App Router، فحرّر app/api/[[...route]]/route.ts»، ثم يصدّر GET وPOST بـ handle(app) من @hono/vercel مع basePath('/api')."
+    },
+    {
+      "id": "pages-router-listener",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يلزم إضافته لاستخدام Hono مع Pages Router؟",
+      "options": [
+        "وسيط bodyParser مدمج في Next.js دون إعداد",
+        "محوّل @hono/vercel وحده دون أي حزمة أخرى",
+        "محوّل @hono/node-server مع getRequestListener",
+        "دالة Deno.serve بدل التصدير الافتراضي في الصفحة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إذا كنت تستخدم Pages Router، فستحتاج إلى تثبيت محوّل (adapter) Node.js أولًا»، ثم يصدّر الملف getRequestListener(app.fetch) من @hono/node-server."
+    },
+    {
+      "id": "helpers-off",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يُضبط NODEJS_HELPERS=0 مع Pages Router؟",
+      "options": [
+        "لتشغيل bodyParser الافتراضي بدل تعطيله في إعداد الصفحة",
+        "لتعطيل أدوات Vercel المساعدة",
+        "لتحويل صفحات Pages Router إلى دوال حافة على CloudFront",
+        "لتعطيل فحص الأنواع في TypeScript أثناء البناء على Vercel"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تذكر أنه «من المهم تعطيل أدوات Vercel Node.js المساعدة عن طريق إعداد متغير بيئة»، فتُضبط NODEJS_HELPERS=0 في لوحة التحكم أو في ملف .env."
+    },
+    {
+      "id": "nextjs-runtime",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما شرط تشغيل Hono على Next.js؟",
+      "options": [
+        "بيئة تشغيل Node.js",
+        "بيئة workerd من Cloudflare",
+        "لا شرط، فهو يعمل على أي وقت تشغيل",
+        "وقت تشغيل Deno كما في Supabase"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك تشغيل Hono على Next.js عند استخدام بيئة تشغيل Node.js»، وعلى Vercel يتم النشر عبر Vercel Functions."
+    }
+  ]
+}

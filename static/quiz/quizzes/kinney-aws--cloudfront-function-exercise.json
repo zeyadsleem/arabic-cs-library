@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudfront-function-exercise",
+  "title": "Exercise: Add a CloudFront Function (تمرين: إضافة دالة CloudFront)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cfn-runtime",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما بيئة التشغيل التي تستخدمها دالة `security-headers`؟",
+      "options": [
+        "`python3.12`",
+        "`cloudfront-js-2.0`",
+        "`cloudfront-js-1.0`",
+        "`nodejs22.x`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تستخدم بيئة التشغيل `cloudfront-js-2.0`»"
+    },
+    {
+      "id": "cfn-redirect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل `legacy-redirect`؟",
+      "options": [
+        "تحذف المسار القديم من التوزيع نهائيًا بعد النشر",
+        "تعيد كتابة الترويسات على كل استجابة",
+        "تعيد توجيه `/old-path` إلى `/new-path` برمز 301",
+        "تعيد 404 بدلًا من المسار الجديد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«**`legacy-redirect`**—دالة **viewer request (طلب مشاهد)** تعيد توجيه الطلبات إلى `/old-path` نحو `/new-path` برمز حالة 301.»"
+    }
+  ]
+}

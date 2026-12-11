@@ -1,5 +1,5 @@
 ---
-title: "إنشاء توزيع CloudFront"
+title: "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution"
 ---

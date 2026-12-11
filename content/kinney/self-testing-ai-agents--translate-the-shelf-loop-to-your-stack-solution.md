@@ -1,5 +1,5 @@
 ---
-title: "الحل: نقل حلقة Shelf إلى مكدّسك التقني"
+title: "Solution (الحل: نقل حلقة Shelf إلى مكدّسك التقني)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/translate-the-shelf-loop-to-your-stack-solution"
 ---

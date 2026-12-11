@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/basic",
+  "title": "Getting Started (البدء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "text-status",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد app.post('/posts', (c) => c.text('Created!', 201))؟",
+      "options": [
+        "JSON بحالة 201 وترويسة application/json",
+        "نصًا بحالة 201 وترويسة text/plain",
+        "استجابة فارغة بحالة 201 دون جسم",
+        "نصًا بحالة 200 لأن c.text لا تقبل حالة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الوسيط الثاني في c.text هو رمز الحالة، فيصل النص Created! بحالة 201 وترويسة text/plain."
+    },
+    {
+      "id": "raw-response",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يصح أن يعيد المعالج new Response('Good morning!') مباشرة؟",
+      "options": [
+        "لا، لأن كل معالج يجب أن يعيد نتيجة من دوال c وحدها",
+        "نعم، لكن Hono يلفّها في Response ثانية قبل الإرجاع",
+        "نعم، فالمعالج يعيد Response خامًا كما يعيد c.text",
+        "لا، إلا إذا مرّرت الحالة والترويسات إلى app.get"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مثال الصفحة يعيد «return new Response('Good morning!')» من المعالج، فالكائن Response مقبول مباشرة."
+    },
+    {
+      "id": "jsx-setup",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الخطوة التي تذكرها الصفحة لاستخدام JSX في تطبيق Hono؟",
+      "options": [
+        "استخدام c.html مع سلاسل HTML، لأن JSX غير مدعوم في Hono",
+        "إعادة تسمية الملف إلى src/index.tsx وتهيئته",
+        "تحويل JSX إلى HTML مسبقًا في خطوة بناء منفصلة",
+        "تثبيت حزمة JSX فقط دون تغيير اسم الملف أو إعداده"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إذا أردت استخدام JSX، فأعد تسمية الملف إلى src/index.tsx وقم بتهيئته (تحقق مع كل بيئة تشغيل لأنها تختلف)»، ثم يعيد المعالج c.html(<View />)."
+    },
+    {
+      "id": "adapter-packages",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد محوّلات المنصات مثل معالجة الملفات الثابتة وWebSocket؟",
+      "options": [
+        "في حزمة @hono/aws-lambda وحدها لكل المنصات",
+        "داخل كل قالب بداية جاهزة ولا تُنشر منفصلة",
+        "داخل نواة hono وتُستورد من hono/websocket مباشرة",
+        "في حزم منفصلة مثل @hono/cloudflare-workers"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تُنشر كحزم منفصلة. على سبيل المثال، للتعامل مع WebSocket في Cloudflare Workers، ثبّت واستورد @hono/cloudflare-workers»، ومنه upgradeWebSocket."
+    }
+  ]
+}

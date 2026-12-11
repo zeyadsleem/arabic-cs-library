@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/testing-components-with-storybook",
+  "title": "Testing Components (اختبار المكوّنات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tcs-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة الشائعة في كل تطبيق تقريبًا؟",
+      "options": [
+        "أن القصص لا تفيد",
+        "أن الأنواع تُحذف",
+        "أن الأزرار غير ضرورية",
+        "أن الرابط قد يبدو كزرّ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في كل تطبيق تقريبًا عملت عليه توجد فكرة أن الرابط قد يبدو كزرّ.»"
+    },
+    {
+      "id": "tcs-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم نوع الخصائص في المثال؟",
+      "options": [
+        "`LinkProps`",
+        "`VariantProps`",
+        "`ButtonOrLinkProps`",
+        "`ButtonProps`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«export const Button = ({ variant = 'primary', size = 'medium', ...props }: ButtonOrLinkProps»"
+    }
+  ]
+}

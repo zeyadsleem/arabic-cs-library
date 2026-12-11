@@ -1,10 +1,10 @@
 ---
-title: "حدّ عدد الحواف"
+title: "13.4 Bounding the Number of Edges in a Planar Graph (حدّ عدد الحواف)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# حدّ عدد الحواف
+# 13.4 Bounding the Number of Edges in a Planar Graph (حدّ عدد الحواف)
 
 مثل صيغة أويلر، تتبع اللمّتان الآتيتان بالاستقراء البنيوي مباشرة من التعريف ١٣.٢.٢.
 

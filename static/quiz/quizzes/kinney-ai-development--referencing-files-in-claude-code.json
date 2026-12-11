@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/referencing-files-in-claude-code",
+  "title": "Referencing Files (الإشارة إلى الملفات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ref-at",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشار إلى الملفات والمجلدات في Claude Code؟",
+      "options": [
+        "بعلامة `#`",
+        "بعلامة `!`",
+        "بعلامة `@`",
+        "بـ `/`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«استخدم `@` للإشارة إلى الملفات والمجلدات:»"
+    },
+    {
+      "id": "ref-not-all",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينبغي ألّا تُرفق حين يكفي ملفان واختبار واحد؟",
+      "options": [
+        "التعليمات",
+        "المستودع بأكمله",
+        "الاختبار",
+        "الملفان"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لا تُرفق المستودع بأكمله حين يكفي ملفان واختبار واحد لتحديد المهمة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/working-backwards-from-types-with-zod",
+  "title": "Working Backwards from Types with Zod (العمل عكسيًا من الأنواع مع Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wbz-sat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نستخدم للتأكد من مطابقة المخطط للنوع؟",
+      "options": [
+        "`extends`",
+        "`as any`",
+        "`instanceof`",
+        "`satisfies`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكننا استخدام `satisfies` للتأكّد من مطابقة مخططنا.»"
+    },
+    {
+      "id": "wbz-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تغيّر في `z.ZodType`؟",
+      "options": [
+        "أضيف وسيط رابع إلى النوع العام له",
+        "حُذف كليًا",
+        "انتقل من ثلاثة وسائط إلى اثنين بحذف `Def`",
+        "أصبح واجهة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وقد تغيّر type العام `z.ZodType` من ثلاثة وسائط إلى اثنين (حُذف وسيط `Def`)، لكن `satisfies z.ZodType<Task>` ما زال يعمل لأنه يستخدم الوسيط الأول فقط.»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "backend-first-principles/openapi/schema-basics",
+  "title": "وصف المسارات والـ schemas والحقول المطلوبة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الحقول الثلاثة التي يبدأ بها الملف؟",
+      "options": [
+        "openapi وinfo وpaths",
+        "servers وtags وsecurity",
+        "title وversion وurl",
+        "components وwebhooks وinfo"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الملف يبدأ بثلاثة حقول: openapi الذي يقول أي إصدار من المواصفة يتبع الملف، وinfo وفيه عنوان وإصدار، وpaths الذي يسرد endpoints الخدمة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإلزامي في الجذر؟",
+      "options": [
+        "كل الحقول بلا أي استثناء",
+        "paths وservers وtags فقط",
+        "openapi وinfo وأحد ثلاثة",
+        "info وsecurity وtags معًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "في الجذر ثلاثة حقول إلزامية هي openapi وinfo وواحد على الأقل من paths أو components أو webhooks، ثم اختياريًا servers وsecurity وtags."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإصداران المختلفان؟",
+      "options": [
+        "المسار والمورد في الخدمة",
+        "المواصفة والـ API",
+        "الخادم والعميل في المشروع",
+        "الطلب والردّ في النقل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "انتبه إلى إصدارين مختلفين: إصدار المواصفة نفسها، وإصدار الـ API داخل info وهو إصدار خدمتك أنت."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُكتب الجزء المتغيّر من المسار؟",
+      "options": [
+        "بشرطة مائلة قبله",
+        "بين قوسين معقوفين",
+        "بنقطة في آخره",
+        "بعد علامة استفهام"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الجزء المتغيّر من المسار مثل معرّف المهمة يُكتب بين قوسين معقوفين لأنه لا يُعرف قبل النداء."
+    }
+  ]
+}

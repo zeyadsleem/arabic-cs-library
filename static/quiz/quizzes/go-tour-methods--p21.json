@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p21",
+  "title": "القرّاء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الواجهة التي تحدّدها حزمة io؟",
+      "options": [
+        "io.Reader",
+        "io.Closer",
+        "io.Seeker",
+        "io.Writer"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تحدّد حزمة io واجهة io.Reader التي تمثّل طرف القراءة لتدفّق من البيانات."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ تنفيذات لهذه الواجهة توجد في المكتبة القياسية؟",
+      "options": [
+        "الملفات وحدها دون سواها في المكتبة",
+        "لا يوجد أيّ تنفيذ جاهز في المكتبة",
+        "اتصالات الشبكة وحدها فقط دون غيرها",
+        "الملفات والشبكة والضغط"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تحتوي المكتبة القياسية على تنفيذات كثيرة، منها الملفات واتصالات الشبكة وأدوات الضغط والتشفير."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما توقيع تابع Read في الواجهة؟",
+      "options": [
+        "Read(b []byte) error في الواجهة المدمجة كلها",
+        "Read(n int) []byte في الواجهة المدمجة",
+        "Read() (n int) بلا شريحة بايتات إطلاقًا",
+        "Read(b []byte) (n int, err error)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لواجهة io.Reader تابع Read بتوقيع func (T) Read(b []byte) (n int, err error)."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يفعل Read بالشريحة المعطاة؟",
+      "options": [
+        "يملؤها بالبيانات",
+        "يعيد ترتيب عناصرها ترتيبًا عكسيًّا",
+        "يطبعها على الشاشة بدلًا من قراءتها",
+        "يحذف محتواها بالكامل عند كل قراءة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "Read يملأ شريحة البايتات المعطاة بالبيانات ويُرجع عدد البايتات المقروءة وحالة الخطأ."
+    }
+  ]
+}

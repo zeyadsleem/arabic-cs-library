@@ -1,5 +1,5 @@
 ---
-title: "دمج WebAssembly في React"
+title: "WebAssembly Integration in React (دمج WebAssembly في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/webassembly-integration"
 ---

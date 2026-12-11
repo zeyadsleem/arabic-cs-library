@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-14/1-game-project",
+  "title": "مشروع اللعبة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-14/1-game-project//sokoban-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هدف اللعبة في هذا المشروع؟",
+      "options": [
+        "تجنّب الروبوتات الأخرى في متاهة متغيّرة",
+        "دفع الصناديق إلى مواضعها",
+        "ترتيب الصناديق بحسب ألوانها لا مواضعها",
+        "جمع أكبر عدد من العناصر قبل انتهاء الوقت"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "دفع الصناديق: «يحرّك فيها اللاعب روبوتًا على شبكة ويَدفع الصناديق إلى مواضعها الصحيحة بأقل عدد ممكن من الحركات»"
+    },
+    {
+      "id": "/book/mooc/part-14/1-game-project//class-gathers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجمع الصنف Sokoban؟",
+      "options": [
+        "كل الوظائف اللازمة للعب",
+        "كل الصور المستخدمة في ملف واحد",
+        "كل اللاعبين المتصلين باللعبة",
+        "كل الخرائط الممكنة للعبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كل الوظائف: «تُنفَّذ اللعبة في الصنف Sokoban، والذي يجمع كل الوظائف اللازمة للعب»"
+    },
+    {
+      "id": "/book/mooc/part-14/1-game-project//scale-value",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من أين تُشتق قيمة scale؟",
+      "options": [
+        "من ارتفاع نافذة اللعبة الكلي",
+        "من عدد أعمدة خريطة اللعبة",
+        "من حجم الخط المستخدم في النص",
+        "من عرض الصورة الأولى"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عرض الصورة الأولى: «self.scale = self.images[0].get_width()»"
+    },
+    {
+      "id": "/book/mooc/part-14/1-game-project//map-height",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُحسب ارتفاع الخريطة؟",
+      "options": [
+        "بعدد الصور المحمّلة في القائمة",
+        "بعرض النافذة مقسومًا على مئة",
+        "بعدد الحركات التي نفّذها اللاعب",
+        "بعدد الصفوف في قائمة الخريطة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عدد الصفوف: «self.height = len(self.map)»"
+    }
+  ]
+}

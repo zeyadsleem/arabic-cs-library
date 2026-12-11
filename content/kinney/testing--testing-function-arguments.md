@@ -1,5 +1,5 @@
 ---
-title: "التجسس على وسائط الدوال (Spying on Function Arguments)"
+title: "Spying on Function Arguments (التجسس على وسائط الدوال)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-function-arguments"
 ---
@@ -8,9 +8,9 @@ source: "https://stevekinney.com/courses/testing/testing-function-arguments"
 
 ## Why Check Function Arguments? (لماذا نتحقق من وسائط الدوال؟)
 
-- **verifying correct data flow (التحقق من تدفق البيانات الصحيح)**: ضمان أن دوالك تستقبل وتمرر الوسائط الصحيحة في كل مرحلة.
+- **verification of correct data flow (التحقق من تدفق البيانات الصحيح)**: ضمان أن دوالك تستقبل وتمرر الوسائط الصحيحة في كل مرحلة.
 - **callbacks (الدوال المرجعة)**: التحقق من أن الدوال المرجعة تُستدعى بالبيانات الصحيحة، خصوصًا في الشيفرة غير المتزامنة.
-- **ensuring correct use of external services (ضمان الاستخدام الصحيح للخدمات الخارجية)**: عندما تتفاعل شيفرتك مع واجهات برمجة التطبيقات (APIs) أو قواعد البيانات أو الخدمات الخارجية، فإن التحقق من الوسائط يضمن تكاملًا سليمًا.
+- **Ensuring Correct Usage of External Services (ضمان الاستخدام الصحيح للخدمات الخارجية)**: عندما تتفاعل شيفرتك مع واجهات برمجة التطبيقات (APIs) أو قواعد البيانات أو الخدمات الخارجية، فإن التحقق من الوسائط يضمن تكاملًا سليمًا.
 
 ## Using Spies to Check Function Arguments (استخدام الجواسيس للتحقق من وسائط الدوال)
 

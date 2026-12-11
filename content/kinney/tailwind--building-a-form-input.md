@@ -1,5 +1,5 @@
 ---
-title: "بناء حقل نموذج"
+title: "Building a Form Input (بناء حقل نموذج)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 ---

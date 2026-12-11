@@ -1,5 +1,5 @@
 ---
-title: "اختبار الأخطاء غير المتزامنة"
+title: "Testing Asynchronous Errors (اختبار الأخطاء غير المتزامنة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-asynchronous-errors"
 ---

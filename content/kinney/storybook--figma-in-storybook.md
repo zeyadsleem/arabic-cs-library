@@ -1,5 +1,5 @@
 ---
-title: "Figma في Storybook"
+title: "Figma in Storybook (Figma في Storybook)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/figma-in-storybook"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/settings-profiles-vscode",
+  "title": "Settings Profiles (ملفات تعريف الإعدادات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "spr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح ملفات تعريف الإعدادات؟",
+      "options": [
+        "مزامنة الاختصارات بين أجهزة الفريق",
+        "إنشاء تهيئات مختلفة وإدارتها لمشاريع أو لغات مختلفة",
+        "نسخ الإعدادات احتياطيًّا إلى السحابة",
+        "بينما تتيح تثبيت الإضافات دفعة واحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تتيح لك **Settings Profiles (ملفات تعريف الإعدادات)** إنشاء تهيئات مختلفة لـ Visual Studio Code وإدارتها لمشاريع أو مهام أو لغات برمجة مختلفة.»"
+    },
+    {
+      "id": "spr-cmd",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أمر ينشئ ملف تعريف؟",
+      "options": [
+        "Preferences: Create Settings Profile",
+        "Preferences: Open Default Settings (JSON)",
+        "بينما الأمر هو Profiles: Import Profile",
+        "Preferences: Open Settings (JSON)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنشاء تهيئات مختلفة»"
+    }
+  ]
+}

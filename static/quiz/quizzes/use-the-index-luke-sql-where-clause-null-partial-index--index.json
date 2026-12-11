@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-null-partial-index/index",
+  "title": "Emulating Partial Indexes in the Oracle Database (محاكاة الفهارس الجزئية في قاعدة بيانات Oracle)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "null-simulate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُحاكى الفهارس الجزئية في Oracle؟",
+      "options": [
+        "باستخدام `NULL` للصفوف التي لا ينبغي فهرستها",
+        "بحذف الصفوف من الجدول نهائيًا أولًا",
+        "بإنشاء جدول ثانٍ",
+        "باستخدام فهرس فريد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن استخدام الطريقة الغريبة التي تتعامل بها قاعدة بيانات Oracle مع `NULL` في الفهارس لمحاكاة **partial indexes (الفهارس الجزئية)**؛ إذ يكفي أن نستخدم `NULL` للصفوف التي لا ينبغي فهرستها.»"
+    },
+    {
+      "id": "null-partial-fn",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما أول خطوة في محاكاة فهرس جزئي في Oracle؟",
+      "options": [
+        "إنشاء جدول ثانٍ",
+        "استخدام `order by` على العمود في الاستعلام نفسه",
+        "إضافة قيد فريد",
+        "دالة تعيد قيمة العمود فقط عند تحقّق الشرط وإلا `NULL`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أولاً، نحتاج إلى دالة تعيد قيمة `RECEIVER` فقط إذا كانت قيمة `PROCESSED` تساوي»"
+    }
+  ]
+}

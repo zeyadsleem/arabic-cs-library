@@ -1,5 +1,5 @@
 ---
-title: "بناء حقل إدخال مركّب"
+title: "Building a Compound Input (بناء حقل إدخال مركّب)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-compound-input"
 ---

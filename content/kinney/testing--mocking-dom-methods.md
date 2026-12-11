@@ -1,5 +1,5 @@
 ---
-title: "محاكاة توابع DOM"
+title: "Mocking DOM Methods (محاكاة توابع DOM)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-dom-methods"
 ---

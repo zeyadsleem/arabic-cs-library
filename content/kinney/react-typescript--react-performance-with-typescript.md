@@ -1,5 +1,5 @@
 ---
-title: "أداء React مع TypeScript"
+title: "React Performance with TypeScript (أداء React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/react-performance-with-typescript"
 ---

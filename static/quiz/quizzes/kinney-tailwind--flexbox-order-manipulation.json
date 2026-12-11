@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/flexbox-order-manipulation",
+  "title": "Order Manipulation (التلاعب بالترتيب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fom-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح خاصية `order` في CSS؟",
+      "options": [
+        "تحديد عدد الأعمدة التي يشغلها العنصر داخل الشبكة",
+        "تعديل الترتيب البصري دون تغيير بنية HTML",
+        "تغيير بنية HTML بحيث تنتقل العناصر بين الحاويات",
+        "ضبط المسافة بين العناصر على المحور الرئيسي وحده"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«التحكّم في الترتيب البصري للعناصر داخل حاويات Flexbox أو Grid أمر شائع. تتيح خاصية `order` في CSS تعديل ذلك دون تغيير بنية HTML.»"
+    },
+    {
+      "id": "fom-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي حاويات تُستخدم أدوات `order`؟",
+      "options": [
+        "الصور فقط",
+        "النصوص فقط",
+        "الجدول فقط",
+        "Flex أو Grid"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يوفّر Tailwind أدوات مقابلة لخاصية `order` في CSS، تتيح لك تعريف سياق تكديس العناصر في حاويات Flex أو Grid.»"
+    }
+  ]
+}

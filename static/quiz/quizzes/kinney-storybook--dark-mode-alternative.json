@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/dark-mode-alternative",
+  "title": "An Alternative Approach to Dark Mode (أسلوب بديل للوضع الداكن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dma-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يختلف هذا النهج؟",
+      "options": [
+        "يستخدم ملفّ سمة منفصلًا لكلّ وضع ويبدّله عند الحاجة إليه في التطبيق",
+        "لا يشير إلى الألوان إطلاقًا بل يستخدم ألوانًا دلالية تشير إلى متغيّرات CSS",
+        "يستخدم صورًا لكلّ وضع لوني بدل الألوان في كلّ مكوّن من مكوّنات التطبيق",
+        "يشير إلى الألوان مباشرة ويستخدم أصناف `dark:` في كلّ مكوّن من المكوّنات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«نحن نفعل شيئًا مختلفًا قليلًا. فلا نشير إلى الألوان إطلاقًا في شيفرتنا. بل لدينا ألوان دلالية للعناصر تشير إلى متغيّرات CSS تُبدَّل إلى قيم مختلفة في الوضع الداكن.»"
+    },
+    {
+      "id": "dma-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الذي يُشار إليه كمثال؟",
+      "options": [
+        "`vite.config.ts`",
+        "`src/colors.mdx`",
+        "`src/lib/theme/plugin.ts`",
+        "`tailwind.config.js`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لنلقِ نظرة على [هذا الملف](https://github.com/temporalio/ui/blob/main/src/lib/theme/plugin.ts).»"
+    }
+  ]
+}

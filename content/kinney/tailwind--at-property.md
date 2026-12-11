@@ -1,5 +1,5 @@
 ---
-title: "قاعدة @property"
+title: "@property (قاعدة @property)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/at-property"
 ---

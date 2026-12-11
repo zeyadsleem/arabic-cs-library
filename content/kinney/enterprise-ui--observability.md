@@ -1,5 +1,5 @@
 ---
-title: "الرصدية"
+title: "Observability (الرصدية)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/observability"
 ---

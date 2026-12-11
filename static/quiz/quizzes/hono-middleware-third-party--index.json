@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-third-party/index",
+  "title": "Third-party Middleware (برمجيات وسيطة من طرف ثالث)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "definition",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يجعل الوسيطة من طرف ثالث؟",
+      "options": [
+        "أنها غير مضمّنة في حزمة Hono",
+        "أنها تُركَّب بعد الوسائط المدمجة دائمًا",
+        "أنها مكتوبة بلغة أخرى غير TypeScript",
+        "أنها تُنشر على JSR دون npm"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يشير مصطلح الوسائط من طرف ثالث (third-party middleware) إلى الوسائط غير المضمّنة داخل حزمة Hono»، و«يعتمد معظم هذه الوسيطة (middleware) على مكتبات خارجية»."
+    },
+    {
+      "id": "monitoring",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي الوسائط تنتمي إلى المراقبة والتتبع في القائمة؟",
+      "options": [
+        "Zod وValibot وTypeBox",
+        "Scalar وSwagger UI",
+        "Sentry وOpenTelemetry",
+        "oRPC وtRPC وGraphQL Server"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تحت «المراقبة / التتبع» تُسرد Apitally وHighlight.io وLogTape وOpenTelemetry و«مقاييس Prometheus» وSentry وPino."
+    },
+    {
+      "id": "validators",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مجموعة كلها مدقّقات (validators) كما في القائمة؟",
+      "options": [
+        "Zod وValibot وArkType",
+        "Sentry وPrometheus وLogTape",
+        "GlideMQ وIntlayer وStitchAPI",
+        "Qwik City وReact Renderer"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "قسم المدقّقات يضم Ajv وArkType وClass وConform وEffect Schema وStandard Schema وTypeBox وTypia وunknownutil وValibot وZod."
+    },
+    {
+      "id": "servers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي الوسائط تُصنَّف خادمًا أو مهايئًا؟",
+      "options": [
+        "Pino وLogTape وHighlight.io",
+        "Swagger UI وScalar ومحرّر Swagger",
+        "GraphQL Server وoRPC وtRPC",
+        "tsyringe وInferDI وHono Simple DI"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تحت «الخادم / المهايئ» تُسرد خادم GraphQL وoRPC وخادم tRPC وmcp-use، أما Swagger وScalar فتحت OpenAPI والأدوات المساعدة تضم DI وغيرها."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الاختبار وتصحيح الأخطاء في tRPC"
+title: "Testing and Debugging with tRPC (الاختبار وتصحيح الأخطاء في tRPC)"
 ---
 
 ## Server-side unit tests (اختبارات الوحدة على جانب الخادم)

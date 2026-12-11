@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/dynamodb-lambda-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ddbsol-400",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ترجع الاستجابة عند غياب معامل `userId`؟",
+      "options": [
+        "إعادة توجيه",
+        "رمز 400 مع جسم يذكر الخطأ",
+        "رمز 200 مع مصفوفة فارغة",
+        "رمز 500"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«400` مع الجسم `{\"error\":\"Missing userId parameter\"}`.»"
+    },
+    {
+      "id": "ddbsol-itemid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُستبدل قيمة `itemId` في المثال؟",
+      "options": [
+        "بقيمة `itemId` الفعلية من استجابة POST",
+        "بمعرّف الحساب في ARN",
+        "بـ `userId` المأخوذ من الترويسة",
+        "باسم جدول DynamoDB"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استبدل `a1b2c3d4-e5f6-7890-abcd-ef1234567890` بقيمة `itemId` الفعلية من استجابة POST.»"
+    }
+  ]
+}

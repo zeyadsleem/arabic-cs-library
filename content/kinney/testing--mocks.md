@@ -1,5 +1,5 @@
 ---
-title: "البدائل المُحاكاة (Mocks)"
+title: "Mocks (البدائل المُحاكاة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocks"
 ---

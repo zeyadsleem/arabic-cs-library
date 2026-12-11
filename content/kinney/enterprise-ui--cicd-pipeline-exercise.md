@@ -1,5 +1,5 @@
 ---
-title: "التمرين 7: خط أنابيب CI/CD"
+title: "Exercise 7: CI/CD Pipeline (التمرين 7: خط أنابيب CI/CD)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/cicd-pipeline-exercise"
 ---

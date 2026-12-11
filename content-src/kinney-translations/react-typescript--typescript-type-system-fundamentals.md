@@ -1,5 +1,5 @@
 ---
-title: "أساسيات نظام أنواع TypeScript"
+title: "TypeScript Type System Fundamentals (أساسيات نظام أنواع TypeScript)"
 ---
 
 قبل أن تتقن React مع TypeScript، تحتاج إلى فهم كيف يفكّر TypeScript في الأنواع. ليس كـ Java أو C# حيث الأنواع تدور حول الأصناف والوراثة. يستخدم TypeScript التصنيف البنيوي (structural typing) — إن مشى كبطّة وصوّت كبطّة، يقول TypeScript إنها بطّة. هذا الاختلاف الأساسي يغيّر كل شيء في كيفية كتابة الأنواع والتفكير فيها.

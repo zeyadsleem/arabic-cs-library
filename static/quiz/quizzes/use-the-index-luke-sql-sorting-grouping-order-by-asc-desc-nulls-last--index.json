@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-order-by-asc-desc-nulls-last/index",
+  "title": "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST` (فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ascdesc-fix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تقدّم معظم قواعد البيانات حين يمنع `ASC`/`DESC` التنفيذ المتدفق؟",
+      "options": [
+        "حذف الفهرس وإعادة إنشائه بالترتيب المعاكس دائمًا",
+        "طريقة بسيطة لتغيير ترتيب الفهرس ليصبح قابلاً للاستخدام",
+        "تعطيل جملة `order by`",
+        "إعادة تشغيل الخادم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ومع أن مُعدِّلَي `ASC` و`DESC` في جملة `order by` قد يمنعان التنفيذ المتدفق، تقدّم معظم قواعد البيانات طريقة بسيطة لتغيير ترتيب الفهرس ليصبح قابلاً للاستخدام»"
+    },
+    {
+      "id": "ascdesc-both",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تستطيع قواعد البيانات قراءة الفهارس في الاتجاهين؟",
+      "options": [
+        "فقط بعد إعادة بناء الفهرس",
+        "في Oracle فقط",
+        "نعم",
+        "لا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تستطيع قواعد البيانات قراءة الفهارس في الاتجاهين.»"
+    }
+  ]
+}

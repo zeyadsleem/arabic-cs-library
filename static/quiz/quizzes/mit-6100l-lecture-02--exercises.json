@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-02/exercises",
+  "title": "Finger exercises, lecture 2 (المحاضرة ٢: تمرين الأصابع وحلّه الرسمي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zero-case",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تطبع الشيفرة إذا كانت number تساوي صفرًا؟",
+      "options": [
+        "zero",
+        "positive",
+        "negative",
+        "لا تطبع شيئًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الشرطان > 0 و< 0 لا يتحققان، فيصل التنفيذ إلى «else:» ويطبع zero."
+    },
+    {
+      "id": "why-else",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يكفي else في آخر الشيفرة بدل شرط ثالث؟",
+      "options": [
+        "لأن الشيفرة تطلب ثلاث حالات فقط لا أكثر ولا أقل",
+        "لأن الحالتين الموجبة والسالبة استُبعدتا قبلها",
+        "لأن بايثون تشترط else في كل if وelif تقريبًا",
+        "لأن else أسرع في التنفيذ من elif في بايثون"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«else:» يغطي ما بقي بعد شرطي > 0 و< 0، فلا حاجة إلى اختبار التساوي بصفر صراحة."
+    },
+    {
+      "id": "no-code-file",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نُسخت الشيفرة من ملف PDF بدل ملف شيفرة أصلي؟",
+      "options": [
+        "لأن ملف الشيفرة الأصلي تالف ولا يُقرأ",
+        "لأن الشيفرة كُتبت داخل المحاضرة على الشاشة",
+        "لأنه لا يوجد ملف شيفرة مستقل لهذا الحل",
+        "لأن ملف الشيفرة بالإنجليزية دون ترجمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا يوجد ملف شفرة مستقل لهذا الحل في ارتباطات المحاضرة» فنُسخت من الـ PDF مع حفظ الـ indentation."
+    },
+    {
+      "id": "positive-value",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي قيمة لـ number تجعل الشيفرة تطبع positive؟",
+      "options": [
+        "0",
+        "None",
+        "-7",
+        "7"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«if number > 0:» هو الفرع الوحيد الذي يطبع positive، فتلزمه قيمة أكبر من صفر."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية"
+title: "What Lambda Is and Why Frontend Engineers Care (ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/what-is-lambda"
 ---

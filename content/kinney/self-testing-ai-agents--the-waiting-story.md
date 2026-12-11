@@ -1,5 +1,5 @@
 ---
-title: "حكاية الانتظار"
+title: "The Waiting Story (حكاية الانتظار)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-waiting-story"
 ---

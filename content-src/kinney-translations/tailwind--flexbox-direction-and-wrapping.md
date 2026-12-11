@@ -1,5 +1,5 @@
 ---
-title: "الاتجاه والالتفاف"
+title: "Direction and Wrapping (الاتجاه والالتفاف)"
 ---
 
 استخدم `flex` لإنشاء حاوية flex. تحكّم في اتجاه التخطيط والالتفاف بأدوات Flexbox في Tailwind.

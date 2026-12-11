@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-wire-visual-regression-into-the-dev-loop",
+  "title": "Lab (مختبر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lwv-parts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم شطرًا في المختبر؟",
+      "options": [
+        "شطر واحد",
+        "أربعة",
+        "ثلاثة",
+        "شطران"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«مختبر قصير. شطران. يربط الشطر الأول بوابة لقطات الشاشة بـ Shelf. ويكسر الشطر الثاني مكوّنًا عمدًا ويراقب الحلقة تنطلق.»"
+    },
+    {
+      "id": "lwv-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحتاج قبل البدء؟",
+      "options": [
+        "قاعدة بيانات جديدة تُزرع ببيانات تجريبية جاهزة",
+        "مشروعًا جديدًا يُنشأ من البداية بلا أيّ ملفّ",
+        "نسخة نظيفة من Shelf قبل أيّ تحصين أو تعديل",
+        "نسخة Shelf المحصّنة من مختبر تحصين اختبار Rate-Book"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تأكّد أنك على نسخة Shelf المحصّنة من [مختبر: تحصين اختبار Rate-Book المتقلّب]»"
+    }
+  ]
+}

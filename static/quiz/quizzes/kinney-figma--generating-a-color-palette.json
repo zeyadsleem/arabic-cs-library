@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/generating-a-color-palette",
+  "title": "Generating a Color Palette (توليد لوحة ألوان)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pal-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ تسمية يُفضّل استخدامها بدل `red` في كل مكان؟",
+      "options": [
+        "`brand` أو `primary`",
+        "`danger`",
+        "`accent`",
+        "`color1` و`color2`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستكون أكثر سعادة كشخص أو كفريق إذا استخدمت `brand` أو `primary` بدلًا من `red` في كل مكان.»"
+    },
+    {
+      "id": "pal-tech",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تقنية أساسية لإنشاء لوحة ألوان تُذكر؟",
+      "options": [
+        "ثلاث تقنيات أساسية مختلفة",
+        "أربع تقنيات",
+        "تقنيتان — بل واحدة ونصف في الحقيقة",
+        "خمس تقنيات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«هناك تقنيتان أساسيتان — بل واحدة ونصف في الحقيقة — لإنشاء لوحة ألوان:»"
+    }
+  ]
+}

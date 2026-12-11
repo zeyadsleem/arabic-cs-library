@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/usestate-typescript-basics",
+  "title": "useState with TypeScript: The Basics (useState مع TypeScript: الأساسيات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "utb-pair",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحصل عليه حين تجمع `useState` مع TypeScript؟",
+      "options": [
+        "ثنائيًا قويًّا يلتقط الأخطاء قبل وقوعها",
+        "ثنائيًا يعمل في مكوّنات الأصناف فقط",
+        "بينما ثنائيًا يستبدل إدارة الحالة كاملة",
+        "ثنائيًا يزيد الشيفرة دون فائدة تُذكر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حين تجمع خُطّاف `useState` في React مع TypeScript، تحصل على ثنائيٍّ قويّ يلتقط الأخطاء قبل وقوعها.»"
+    },
+    {
+      "id": "utb-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي واجهة تُستخدم مثالًا في الدليل؟",
+      "options": [
+        "Reqres لقوائم المهام",
+        "JSONPlaceholder لقوائم المهام",
+        "بينما واجهة محلّية على المنفذ 3000",
+        "GitHub API للمستخدمين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في هذا الدليل، سنبني تدريجيًا من أبسط أنماط useState إلى التعامل مع أشكال الحالة المعقّدة، مستخدمين واجهة JSONPlaceholder لقوائم المهام مثالًا واقعيًا في كلّ مراحل الشرح.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "توليد مخططات Zod من Prisma"
+title: "Generate Zod Schemas from Prisma (توليد مخططات Zod من Prisma)"
 ---
 
 الآن وقد أعددنا Prisma، الجزء التالي سهل. سنستخدم أداة مُسمّاة aptly، تُدعى [`zod-prisma-types`](https://www.npmjs.com/package/zod-prisma-types).

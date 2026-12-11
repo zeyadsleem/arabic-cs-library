@@ -1,5 +1,5 @@
 ---
-title: "ملحقات Tailwind"
+title: "Tailwind Plugins (ملحقات Tailwind)"
 ---
 
 - [`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج وحقول الإدخال

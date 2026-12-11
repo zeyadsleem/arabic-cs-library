@@ -1,5 +1,5 @@
 ---
-title: "flushSync في react-dom"
+title: "Flushsync In React Dom (flushSync في react-dom)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/flushsync-in-react-dom"
 ---

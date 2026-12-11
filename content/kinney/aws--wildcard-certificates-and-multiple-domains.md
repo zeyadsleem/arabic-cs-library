@@ -1,5 +1,5 @@
 ---
-title: "الشهادات الشاملة والنطاقات المتعددة"
+title: "Wildcard Certificates and Multiple Domains (الشهادات الشاملة والنطاقات المتعددة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/wildcard-certificates-and-multiple-domains"
 ---

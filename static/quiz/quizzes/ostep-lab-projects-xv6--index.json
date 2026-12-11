@@ -1,0 +1,39 @@
+{
+  "id": "ostep/lab-projects-xv6/index",
+  "title": "Laboratory: Projects (xv6) (المعمل: مشاريع xv6)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lpx-kernel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي نواة تتعلّق مشاريع هذا الفصل؟",
+      "options": [
+        "نواة xv6",
+        "نواة ويندوز",
+        "نواة ماك",
+        "نواة لينكس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعض الأفكار لمشاريع تتعلّق بـ **kernel (النواة)** xv6.»"
+    },
+    {
+      "id": "lpx-from",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تُتاح النواة؟",
+      "options": [
+        "من بيركلي",
+        "من كارنيغي ميلون",
+        "من ستانفورد",
+        "من MIT"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«متاحة من MIT، واللعب بها ممتع جدًا؛ كما أن إنجاز هذه المشاريع يجعل المادة المقدَّمة في الصف أكثر صلة مباشرة بالمشاريع.»"
+    }
+  ]
+}

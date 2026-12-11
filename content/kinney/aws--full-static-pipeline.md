@@ -1,5 +1,5 @@
 ---
-title: "خط أنابيب الموقع الثابت الكامل"
+title: "The Full Static Site Pipeline (خط أنابيب الموقع الثابت الكامل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/full-static-pipeline"
 ---

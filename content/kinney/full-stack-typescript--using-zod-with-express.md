@@ -1,5 +1,5 @@
 ---
-title: "استخدام Zod مع Express"
+title: "Using Zod with Express (استخدام Zod مع Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/using-zod-with-express"
 ---

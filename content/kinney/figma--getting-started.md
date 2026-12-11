@@ -1,5 +1,5 @@
 ---
-title: "البدء"
+title: "Getting Started (البدء)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/getting-started"
 ---

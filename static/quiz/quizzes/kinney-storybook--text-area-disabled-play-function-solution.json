@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/text-area-disabled-play-function-solution",
+  "title": "Solution: Checking a Disabled Text Area (الحل: التحقق من منطقة نص معطّلة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tad-story",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم القصة في المثال؟",
+      "options": [
+        "`Default`",
+        "`Enabled`",
+        "`Disabled`",
+        "`Error`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«export const Disabled»"
+    },
+    {
+      "id": "tad-assert",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتحقق السطر `expect(textArea).toBeDisabled()`؟",
+      "options": [
+        "أن الحقل مكتوب",
+        "أن الحقل فارغ",
+        "أن حقل النص معطّل",
+        "أن الحقل مرئي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«expect(textArea).toBeDisabled»"
+    }
+  ]
+}

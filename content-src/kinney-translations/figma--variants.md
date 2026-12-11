@@ -1,5 +1,5 @@
 ---
-title: "الأنماط البديلة (Variants)"
+title: "Variants (الأنماط البديلة)"
 ---
 
 ![Loki وأنماطه البديلة](/images/kinney/ae03dc996bfe4806.webp)

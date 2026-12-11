@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-05/exercises",
+  "title": "Finger exercises, lecture 5 (المحاضرة ٥: تمرين الأصابع وحلّه الرسمي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "l5ex-output",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تطبع الشيفرة الرسمية إذا كان my_str = \"abcdefg\"؟",
+      "options": [
+        "aceg",
+        "ace",
+        "bdf",
+        "abcdefg"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحلقة تبدأ من الفهرس 0 وتزيد بمقدار 2، فتجمع المحارف a وc وe وg في السلسلة s، ثم تطبعها: aceg."
+    },
+    {
+      "id": "l5ex-range-step",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفهارس التي تمرّ عليها range(0,len(my_str),2) حين يكون my_str = \"abcdefg\"؟",
+      "options": [
+        "1 و3 و5 و7",
+        "0 و1 و2 و3 و4 و5 و6",
+        "0 و2 و4 و6",
+        "0 و2 و4 و6 و8"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الوسيط الثالث في range هو الخطوة، فالخطوة 2 تعني 0 ثم 2 ثم 4 ثم 6، وتقف قبل len(my_str) الذي يساوي 7."
+    },
+    {
+      "id": "l5ex-accumulator",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُنشأ s = '' قبل الحلقة؟",
+      "options": [
+        "ليكون s سلسلة تُضاف إليها المحارف",
+        "لطباعة السلسلة الأصلية دون تغيير",
+        "لتحديد طول السلسلة الناتجة مسبقًا",
+        "لتخزين عدد المحارف الزوجية في متغيّر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "s هو المُجمِّع: يبدأ سلسلة فارغة، وكل دورة تضيف إليه محرفًا بـ s += my_str[i]، ولو لم يُنشأ لرفعت أول إضافة NameError."
+    },
+    {
+      "id": "l5ex-append-char",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي تُضيفه كل دورة إلى s في الحل البرمجي؟",
+      "options": [
+        "طول my_str حتى تلك الدورة",
+        "الفهرس i نفسه بوصفه عددًا صحيحًا",
+        "المحرف الواقع في الفهرس i+1 من my_str",
+        "المحرف الواقع في الفهرس i من my_str"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "السطر s += my_str[i] يقرأ المحرف الذي فهرسه i ويضيفه إلى الناتج، فالناتج سلسلة محارف لا أرقام فهارس."
+    }
+  ]
+}

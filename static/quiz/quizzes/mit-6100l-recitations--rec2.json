@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/recitations/rec2",
+  "title": "Recitation 2 (الجلسة التطبيقية 2: النصوص، والتكرار)",
+  "questions": [
+    {
+      "id": "lrec2-slice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعطي my_string[1:3] إذا كانت my_string = \"Hello world!\"؟",
+      "options": [
+        "He",
+        "ell",
+        "el",
+        "lo"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المثال في الجلسة يعطي el: التقطيع يأخذ من الفهرس 1 حتى ما قبل 3، أي المحرفين e وl دون المحرف الثالث."
+    },
+    {
+      "id": "lrec2-input",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع القيمة التي يعيدها input قبل أي تحويل؟",
+      "options": [
+        "قيمة منطقية بحسب ما يدخله المستخدم",
+        "عدد صحيح",
+        "عدد ذو فاصلة عائمة",
+        "سلسلة نصية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الجلسة تقول إنه «أيّ شيء يدخله المستخدم يُقرأ ككائن string object»، وللحصول على عدد صحيح يُغلَّف النداء بـ int كما في المثال."
+    },
+    {
+      "id": "lrec2-range",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما مجال i في for i in range(x)؟",
+      "options": [
+        "من 0 إلى x-1",
+        "من 0 إلى x",
+        "من 1 إلى x",
+        "من 1 إلى x-1"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجلسة تقول إن i في for i in range(x) «يمرّ من 0 إلى x-1»، ولهذا يكون عدد التكرارات x لا x+1."
+    },
+    {
+      "id": "lrec2-related",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي محاضرة ترتبط الجلسة التطبيقية 2؟",
+      "options": [
+        "المحاضرة 5: الأصناف والكائنات",
+        "المحاضرة 7: الاختبار والتصحيح",
+        "المحاضرة 3: التكرار",
+        "المحاضرة 1: مقدمة إلى بايثون"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الجلسة تقول إنها «تُرافق هذه الجلسة التطبيقية المحاضرة 3: Iteration»، وتعرض مراجعة لما في المحاضرتين 2 و3 ثم آليات التكرار."
+    }
+  ],
+  "version": 1
+}

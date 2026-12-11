@@ -1,5 +1,5 @@
 ---
-title: "test.step والوسوم والتعليقات التوضيحية"
+title: "test.step, Tags, and Annotations (test.step والوسوم والتعليقات التوضيحية)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/test-step-tags-annotations"
 ---

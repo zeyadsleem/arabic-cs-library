@@ -1,5 +1,5 @@
 ---
-title: "إضافة متغيّر الحجم باستخدام CVA"
+title: "Adding a Size Variant with CVA (إضافة متغيّر الحجم باستخدام CVA)"
 ---
 
 في [القسم السابق](https://stevekinney.com/courses/storybook/class-variance-authority)، نظرنا في استخدام [Class Variance Authority](https://cva.style/) لتطبيق أصناف Tailwind المساعدة برمجيًا بناءً على الخصائص (props) المُمرَّرة. والآن نريد أن نفعل ذلك للنمط (style) أيضًا.

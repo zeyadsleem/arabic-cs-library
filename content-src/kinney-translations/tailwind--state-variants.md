@@ -1,5 +1,5 @@
 ---
-title: "تنويعات الحالة"
+title: "State Variants (تنويعات الحالة)"
 ---
 
 تطبّق **state variants (تنويعات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه. بادِئ أي utility باسم الـ variant متبوعًا بنقطتين: `hover:bg-blue-500`، `md:text-lg`.

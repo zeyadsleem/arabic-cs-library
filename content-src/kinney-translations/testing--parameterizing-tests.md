@@ -1,5 +1,5 @@
 ---
-title: "توليد الاختبارات باستخدام test.each وdescribe.each"
+title: "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each وdescribe.each)"
 ---
 
 يمكننا استخدام test.each وdescribe.each لتوليد اختبارات ومجموعات اختبارات برمجيًا نيابةً عنا. تأمّل المثال التالي:

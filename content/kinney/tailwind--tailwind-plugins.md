@@ -1,5 +1,5 @@
 ---
-title: "ملحقات Tailwind"
+title: "Tailwind Plugins (ملحقات Tailwind)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-plugins"
 ---

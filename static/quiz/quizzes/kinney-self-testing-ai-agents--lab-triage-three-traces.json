@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-triage-three-traces",
+  "title": "Lab (مختبر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ltr-lessons",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي درسين يُحصَّلان هنا؟",
+      "options": [
+        "قراءة التتبّع وفرز الاختبارات المتذبذبة",
+        "قراءة التتبّع وإصلاح كلّ الاختبارات",
+        "بينما فرز الاختبارات وحذف التتبّعات",
+        "كتابة التتبّع وفرز الاختبارات السريعة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حان وقت تحصيل ما ادّخرته من الدرسين الأخيرين. [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) علّمك الألواح الأربعة.»"
+    },
+    {
+      "id": "ltr-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين المواصفات المعطوبة الثلاث؟",
+      "options": [
+        "`tests/smoke.spec.ts`",
+        "`tests/labs/fixtures/`",
+        "`tests/labs/broken-traces/`",
+        "`tests/playground.spec.ts`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«المواصفات المعطوبة الثلاث تقيم في `tests/labs/broken-traces/`. وبادئ Shelf لا يتضمّن دالة المساعدة المولّدة للتتبّعات، وملف `playwright.config.ts` الجذري يتجاهل `tests/labs/**`»"
+    }
+  ]
+}

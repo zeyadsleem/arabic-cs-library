@@ -1,5 +1,5 @@
 ---
-title: "تمارين"
+title: "Exercises (تمارين)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-emmet-exercises"
 ---

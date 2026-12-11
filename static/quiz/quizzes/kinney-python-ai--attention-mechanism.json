@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/attention-mechanism",
+  "title": "The Attention Mechanism (آلية الانتباه)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "att-causal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يضمن القناع السببي؟",
+      "options": [
+        "أن يتضاعف وزن الانتباه",
+        "أن تُحذف الرموز السابقة",
+        "ألا يرى الرمز t الرموز المستقبلية",
+        "أن يرى كل الرموز التالية له"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«و**the causal mask (القناع السببي)** يضمن ألا يرى الرمز t الرموز المستقبلية (t+1، t+2، …)، وهو أمر جوهري لـ**autoregressive decoders (فاكّات الترميز الانحدارية التلقائية)**.»"
+    },
+    {
+      "id": "att-scale",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمنع عامل القياس `√d_k`؟",
+      "options": [
+        "توليد الرموز الجديدة",
+        "حساب القناع السببي",
+        "زيادة عدد الرؤوس في الطبقة الواحدة منها",
+        "نمو مضاريب النقاط إلى حدّ يجعل softmax يتشبّع"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمنع عامل القياس `√d_k` **dot products (مضاريب النقاط)** من النمو إلى حدّ كبير، وهو ما قد يجعل softmax يتشبّع.»"
+    }
+  ]
+}

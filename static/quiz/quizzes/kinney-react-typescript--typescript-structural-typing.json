@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-structural-typing",
+  "title": "Structural Typing (الأنواع البنيوية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tst-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يهمّ TypeScript في الأنواع؟",
+      "options": [
+        "بنيتها لا اسمها",
+        "ملف تعريفها",
+        "اسمها لا بنيتها",
+        "ترتيب تعريفها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يهم TypeScript ما تسمّي به أنواعك — كل ما يهمه هو بنيتها. هذه هي الكتابة البنيوية (structural typing)»"
+    },
+    {
+      "id": "tst-duck",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط في مثال البطة؟",
+      "options": [
+        "أن يستطيع السباحة والصفير",
+        "أن يكون بطة حقيقية",
+        "أن يكون في الماء",
+        "أن يكون مصنوعًا من مطاط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فكّر في الأمر هكذا: إن طلبت مني بطة، فلا يهمني إن أعطيتني بطةً حقيقية أو بطةً مطاطية أو حتى إنسانًا يرتدي زي البطة — ما دام يستطيع السباحة والصفير، فإن TypeScript يكون راضيًا.»"
+    }
+  ]
+}

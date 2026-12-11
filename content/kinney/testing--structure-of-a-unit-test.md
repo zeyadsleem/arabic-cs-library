@@ -1,5 +1,5 @@
 ---
-title: "نمط الترتيب والتنفيذ والتحقق (AAA)"
+title: "Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/structure-of-a-unit-test"
 ---

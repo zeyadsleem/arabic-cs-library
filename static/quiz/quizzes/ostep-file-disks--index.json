@@ -1,0 +1,39 @@
+{
+  "id": "ostep/file-disks/index",
+  "title": "Chapter 37 Hard Disk Drives (الفصل 37: محرّكات الأقراص الصلبة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "disk-focus",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عن أي جهاز يغوص هذا الفصل في تفاصيله؟",
+      "options": [
+        "محرّك القرص الصلب",
+        "الشبكة",
+        "الذاكرة الرئيسية",
+        "الشاشة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نغوص في تفاصيل أكثر عن جهاز واحد بعينه: محرّك»"
+    },
+    {
+      "id": "disk-crux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال جوهر المسألة في هذا الفصل؟",
+      "options": [
+        "كيف ندير الذاكرة",
+        "كيف نجدول العمليات",
+        "كيف نخزّن البيانات على القرص ونصل إليها",
+        "كيف ندمج الإدخال/الإخراج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«How To Store And Access Data On Disk (جوهر المسألة: كيف نخزّن البيانات على القرص ونصل إليها)**»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/asymmetric-matchers-exercise",
+  "title": "Exercise (تمرين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ame-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي مجلد ننتقل؟",
+      "options": [
+        "`examples/people`",
+        "`examples/characters`",
+        "`tests/characters`",
+        "`src/characters`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لننتقل إلى `examples/characters` ونقضي لحظة في التأمل في صنف `Character` هذا»"
+    },
+    {
+      "id": "ame-dice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `roll-dice.js` في الأساس؟",
+      "options": [
+        "أداة تنسيق",
+        "مولّد تواريخ",
+        "مولّد أرقام عشوائية",
+        "محاكي شبكة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يمكنك إلقاء نظرة على `roll-dice.js`، لكنني سأحرق المفاجأة: إنه *في الأساس* مولّد أرقام عشوائية.»"
+    }
+  ]
+}

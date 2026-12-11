@@ -1,5 +1,5 @@
 ---
-title: "خصائص المكوّن"
+title: "Component Properties (خصائص المكوّن)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/component-properties"
 ---

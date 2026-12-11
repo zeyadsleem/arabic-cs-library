@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-clustered-index/index",
+  "title": "Clustered Index / Non-Clustered Index (فهرس عنقودي / فهرس غير عنقودي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-clustered-slow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقال عن الوصول إلى البيانات عبر فهرس ثانوي؟",
+      "options": [
+        "لا يحدث إطلاقاً",
+        "لا فرق بينهما",
+        "أبطأ من استعلام مشابه على جدول كومة",
+        "أسرع دائماً من جدول الكومة نفسه"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الوصول إلى بيانات الجدول عبر [فهرس ثانوي](/book/use-the-index-luke/sql-glossary-secondary-index/index) (فهرس على فهرس عنقودي) أبطأ من استعلام مشابه»"
+    },
+    {
+      "id": "gl-clustered",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفهرس العنقودي في SQL Server وMySQL/InnoDB؟",
+      "options": [
+        "جدول مخزّن في بنية شجرة B للفهرس بلا بنية بيانات ثانية",
+        "جدول بلا أي فهارس",
+        "فهرس يشير إلى جدول كومة منفصل عنه تمامًا دائمًا",
+        "فهرس على فهرس آخر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**clustered index (الفهرس العنقودي)** في SQL Server وMySQL/InnoDB جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية»"
+    }
+  ]
+}

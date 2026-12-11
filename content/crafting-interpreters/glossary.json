@@ -1,0 +1,3259 @@
+{
+  "course": "crafting-interpreters",
+  "source": "Crafting Interpreters",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "abstract method",
+      "ar": "طريقة مجرّدة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "abstract syntax tree",
+      "ar": "شجرة صياغة مجرّدة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "actual parameter",
+      "ar": "وسيط فعليّ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "algorithms",
+      "ar": "خوارزميّات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "aligned",
+      "ar": "محاذاة",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "amortized analysis",
+      "ar": "تحليل تخميد مُقسَّط",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "anonymous functions",
+      "ar": "دوال مجهولة",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "application scripting languages",
+      "ar": "لغات برمجة نصوص تطبيقات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "argument",
+      "ar": "وسيلة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "arguments",
+      "ar": "معاملات",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "arity",
+      "ar": "عدد وسائط",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "assembler",
+      "ar": "مُجمِّع",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "assembly",
+      "ar": "تجميع",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "assignment",
+      "ar": "إسناد",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "associative arrays",
+      "ar": "مصفوفات ترابطية",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "associativity",
+      "ar": "ارتباطية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "AST",
+      "ar": "شجرة تركيب",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "ASTs",
+      "ar": "أشجار مجرّدة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "attributes",
+      "ar": "سمات",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "back end",
+      "ar": "واجهة خلفيّة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "backpatching",
+      "ar": "ترقيع خلفي",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "base",
+      "ar": "صنف أساسي",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "base class",
+      "ar": "صنف أساس",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "base pointer",
+      "ar": "مؤشّر قاعدة",
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
+    },
+    {
+      "en": "benchmarking",
+      "ar": "قياس بنيوي",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "benchmarks",
+      "ar": "معايير",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "binary",
+      "ar": "معاملات ثنائيّة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "binary expressions",
+      "ar": "تعبيرات ثنائيّة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "binary operators",
+      "ar": "معاملات ثنائية",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "binding",
+      "ar": "ربط",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "bindings",
+      "ar": "ربطات",
+      "firstPage": "appendix-i--index",
+      "firstSection": "Appendix I"
+    },
+    {
+      "en": "bit masking",
+      "ar": "قناع بتات",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "bitwise",
+      "ar": "معاملات ثنائية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "bitwise operators",
+      "ar": "معاملات ثنائية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "block",
+      "ar": "كتلة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "block scope",
+      "ar": "نطاق كتل",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "blocks",
+      "ar": "كتل",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "body",
+      "ar": "جسم",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "boilerplate",
+      "ar": "شيفرة شكلية",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "Boolean",
+      "ar": "قيمة منطقيّة",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "bootstrapping",
+      "ar": "تمهيد",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "bound methods",
+      "ar": "دوال مربوطة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "boxed",
+      "ar": "نسخ مغلّفة",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "branching",
+      "ar": "متفرّع",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "branching control flow",
+      "ar": "تحكّم شرطي",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "breadth",
+      "ar": "اتساع",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "bucket",
+      "ar": "حاوية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "built-in types",
+      "ar": "أنواع بيانات مدمجة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "bytecode",
+      "ar": "شيفرة بايت",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "bytecode VM",
+      "ar": "آلة افتراضية بشيفرة بايت",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة مخبّأة",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "caching",
+      "ar": "تخزين مؤقّت",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "cactus stack",
+      "ar": "مكدّس صبّار",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "calculus",
+      "ar": "تكامل لانهائي",
+      "firstPage": "a-tree-walk-interpreter--index",
+      "firstSection": "A Tree Walk Interpreter"
+    },
+    {
+      "en": "call frame",
+      "ar": "إطار استدعاء",
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
+    },
+    {
+      "en": "call frames",
+      "ar": "إطارات استدعاء",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "call stack",
+      "ar": "مكدّس استدعاءات",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "callbacks",
+      "ar": "استرجاع",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "callee",
+      "ar": "مُستدعى",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "chunk",
+      "ar": "قطعة",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "chunks of bytecode",
+      "ar": "قطع شيفرة بايت",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "class",
+      "ar": "صنف",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "class declarations",
+      "ar": "إعلانات أصناف",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "classes",
+      "ar": "أصناف",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "closed hashing",
+      "ar": "تجزئة مغلقة",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "closed upvalue",
+      "ar": "قيمة عليا مُغلَقة",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "closure",
+      "ar": "إغلاق",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "closures",
+      "ar": "إغلاقات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "CLR",
+      "ar": "بيئة تشغيل",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "clustering",
+      "ar": "تكتّل",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "code",
+      "ar": "شيفرة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "code generation",
+      "ar": "توليد شيفرة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "code points",
+      "ar": "نقاط شيفرة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "collide",
+      "ar": "تتصادم",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "collisions",
+      "ar": "تصادمات",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "combining characters",
+      "ar": "محارف مركّبة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "comments",
+      "ar": "تعليقات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "compilation",
+      "ar": "تصريف",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "compile error",
+      "ar": "خطأ تصريف",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "compile-time",
+      "ar": "وقت تصريف",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "compiler",
+      "ar": "مصرّف",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "compilers",
+      "ar": "مصرّفات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "compiling",
+      "ar": "تصريف",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "complexity",
+      "ar": "تعقيد",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "compound",
+      "ar": "مركّبة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "concept",
+      "ar": "مفهوم",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "concepts",
+      "ar": "مفاهيم",
+      "firstPage": "welcome--index",
+      "firstSection": "Welcome"
+    },
+    {
+      "en": "concurrent garbage collector",
+      "ar": "جامع نفايات متزامن",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "constant folding",
+      "ar": "طيّ ثوابت",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "constant pool",
+      "ar": "مجمّع ثوابت",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "constant strings",
+      "ar": "نصوص ثابتة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "constant table",
+      "ar": "جدول ثوابت قطعة",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "constant time",
+      "ar": "زمن ثابت",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "constants",
+      "ar": "ثوابت",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "constructor",
+      "ar": "مُنشئ",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "constructor call",
+      "ar": "استدعاء مُنشئ",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "constructors",
+      "ar": "مُنشئَات",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "context free",
+      "ar": "خالية من السياق",
+      "firstPage": "appendix-i--index",
+      "firstSection": "Appendix I"
+    },
+    {
+      "en": "contextual keywords",
+      "ar": "كلمات مفتاحية سياقية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "control flow",
+      "ar": "تحكّم في التنفيذ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "copy-down inheritance",
+      "ar": "وراثة بالنسخ نازل",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "copying collector",
+      "ar": "جامع نسخ",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "cover grammar",
+      "ar": "قاعدة غطاء",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "currying",
+      "ar": "تجعيد",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "cycles",
+      "ar": "دورات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "data structures",
+      "ar": "بنى بيانات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "dead code elimination",
+      "ar": "إزالة شيفرة ميتة",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "debug info",
+      "ar": "معلومات تنقيب",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "debugger",
+      "ar": "مصحّح",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "declaration",
+      "ar": "تصريح",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "declarations",
+      "ar": "تصريحات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "decoding",
+      "ar": "فكّ ترميز",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "defining",
+      "ar": "تعريف",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "delegation",
+      "ar": "تفويض",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "derivations",
+      "ar": "مشتقّات",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "derived",
+      "ar": "صنف مشتقّ",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "derived class",
+      "ar": "صنف مشتق",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "design patterns",
+      "ar": "أنماط تصميم",
+      "firstPage": "a-tree-walk-interpreter--index",
+      "firstSection": "A Tree Walk Interpreter"
+    },
+    {
+      "en": "designated initializer",
+      "ar": "مُهيّئ مُسمّى",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "desugaring",
+      "ar": "نزع سكر",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "deterministic finite automaton",
+      "ar": "آلة محدّدة حتمية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "diamond operator",
+      "ar": "عامل ماس",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "dictionaries",
+      "ar": "قاموسات",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "disassembler",
+      "ar": "مفكّك",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "dispatch",
+      "ar": "توجيه",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "dispatch loop",
+      "ar": "حلقة توجيه تعليمات",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "distance",
+      "ar": "مسافة",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "domain-specific languages",
+      "ar": "لغات تخصّصية للمجال",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "double",
+      "ar": "أعداد عشرية",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "doubly linked list",
+      "ar": "قائمة مترابطة مزدوجة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "duck punching",
+      "ar": "لكز بط",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "dynamic allocation on the heap",
+      "ar": "تخصيص ديناميكي في الكومة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "dynamic dispatch",
+      "ar": "توجيه ديناميكي",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "dynamic scope",
+      "ar": "نطاق ديناميكي",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "dynamically typed",
+      "ar": "مُنمَّطة ديناميكياً",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "ease",
+      "ar": "سهولة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "emulator",
+      "ar": "محاكي",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "encapsulation",
+      "ar": "تغليف",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "end-of-file",
+      "ar": "نهاية ملف",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "entry",
+      "ar": "مُدخل",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "enum",
+      "ar": "تعداد",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "environment",
+      "ar": "بيئة",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "environments",
+      "ar": "بيئات",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "EOF",
+      "ar": "نهاية ملف",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "equality operators",
+      "ar": "مشغّلات مساواة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "error productions",
+      "ar": "انتاجات أخطاء",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "error recovery",
+      "ar": "استعادة أخطاء",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "escape sequences",
+      "ar": "تسلسلات هروب",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "exceptions",
+      "ar": "استثناءات",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "exercises",
+      "ar": "تمارين",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "exponent",
+      "ar": "أس",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "expression",
+      "ar": "تعبير",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "expression evaluator",
+      "ar": "مُقيِّم تعبيرات",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "expression statement",
+      "ar": "جملة تعبيرية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "expressions",
+      "ar": "تعبيرات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "extended grapheme cluster",
+      "ar": "عقدة رسومية ممتدة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "factory function",
+      "ar": "دالة مصنع",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "fallthrough",
+      "ar": "سقوط تسلسلي",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "falsey",
+      "ar": "خاطئ",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "falsiness",
+      "ar": "\"الكاذبية\"",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "fields",
+      "ar": "حقول",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "finite state machine",
+      "ar": "آلة حالات منتهية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "first-class functions",
+      "ar": "دوال من الدرجة الأولى",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "first-class value",
+      "ar": "قيمة من الدرجة الأولى",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "flag",
+      "ar": "علم",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "floating point",
+      "ar": "عائمة",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "foreign function interface",
+      "ar": "واجهة دوال أجنبية",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "formal parameters",
+      "ar": "وسائط صورية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "formals",
+      "ar": "صوريّات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "forward declarations",
+      "ar": "تصاريح أمامية",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "fragmentation",
+      "ar": "تجزئة",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "frame pointer",
+      "ar": "مؤشّر إطار",
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
+    },
+    {
+      "en": "front end",
+      "ar": "واجهة أماميّة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "function call expressions",
+      "ar": "تعبيرات استدعاء دوال",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "function declarations",
+      "ar": "إعلانات دوال",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "function literal",
+      "ar": "دالة حرفية",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "functional paradigm",
+      "ar": "نمط وظيفي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "functions",
+      "ar": "دوالّ",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "garbage collector",
+      "ar": "جامع نفايات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "general-purpose",
+      "ar": "عامة غرض",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "general-purpose language",
+      "ar": "لغة برمجة عامّة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "generational collector",
+      "ar": "جامع جيليّ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "generational garbage collection",
+      "ar": "جمع نفايات بالأجيال",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "generational hypothesis",
+      "ar": "فرضية أجيال",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "generics",
+      "ar": "أصناف عامة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "global variable",
+      "ar": "متغيّر عامّ",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "global variables",
+      "ar": "متغيّرات عامة",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "grain",
+      "ar": "حبيبات",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "grammar",
+      "ar": "قواعد",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "grouping",
+      "ar": "أقواس",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "growable array",
+      "ar": "مصفوفة قابلة للنمو",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "hash code",
+      "ar": "رمز تجزئة",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "hash function",
+      "ar": "دالة تجزئة",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "hash tables",
+      "ar": "جداول تجزئة",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "hashes",
+      "ar": "تجزئات",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "head",
+      "ar": "رأس",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "hidden classes",
+      "ar": "أصناف مخفية",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "high-level",
+      "ar": "عالية مستوى",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "higher-order functions",
+      "ar": "دوالّ راقية طرافة",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "hoisting",
+      "ar": "رفع تصريحات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "hot spots",
+      "ar": "نقاط ساخنة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "identifier",
+      "ar": "معرِّف",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "identifiers",
+      "ar": "معرّفات",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "identity",
+      "ar": "هوية",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "IDEs",
+      "ar": "بيئات تطوير برمجي",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "idiosyncrasy credit",
+      "ar": "رصيد طرافة",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "immediate instructions",
+      "ar": "تعليمات فورية",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "immutable",
+      "ar": "غير قابلة للتغيير",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "imperative",
+      "ar": "أمر",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "imperative programming",
+      "ar": "برمجة أمرية",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "implementation",
+      "ar": "تنفيذ",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "implicit conversions",
+      "ar": "تحويلات ضمنية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "implicit returns",
+      "ar": "إرجاعات ضمنيّة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "implicit variable declaration",
+      "ar": "تصريح ضمني بالمتغيّرات",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "incremental garbage collector",
+      "ar": "جامع نفايات تزايديّ",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "indirection",
+      "ar": "طبقة استدلال",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "infant mortality",
+      "ar": "وفيات رضّع",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "infix",
+      "ar": "معاملات وَسطيّة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "infix subtraction",
+      "ar": "طرح ثنائيّ",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "inheritance",
+      "ar": "وراثة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "initializer",
+      "ar": "مُهيّئ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "initializers",
+      "ar": "مهيّئات",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "inline function",
+      "ar": "دالة سطرية",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "inlining",
+      "ar": "تضمين",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "instance method",
+      "ar": "دالة نسخة",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "instance methods",
+      "ar": "طُرق نسخ",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "instances",
+      "ar": "نسخ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "instruction format",
+      "ar": "صيغة تعليمات",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "interface",
+      "ar": "واجهة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "interpreter",
+      "ar": "مفسّر",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "interpreters",
+      "ar": "مفسّرات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "introspection",
+      "ar": "ذاتي",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "intrusive list",
+      "ar": "قائمة مُضمَّنة داخلياً",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "invariants",
+      "ar": "ثوابت",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "iterator",
+      "ar": "مُكرِّر",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "just-in-time",
+      "ar": "تجميع فوري",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "just-in-time compilation",
+      "ar": "تصريف في آخر لحظة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "keys",
+      "ar": "مفاتيح",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "keyword",
+      "ar": "كلمة مفتاحية",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "lambda calculus",
+      "ar": "حساب لامدا",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "language virtual machines",
+      "ar": "آلات افتراضية للّغات",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "late bound",
+      "ar": "مرتبطة ربطًا متأخرًا",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
+    },
+    {
+      "en": "latency",
+      "ar": "كمون",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "left-associative",
+      "ar": "ترتبط من اليسار",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "left-recursive",
+      "ar": "متعاود يساراً",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "lexeme",
+      "ar": "رمز نصّي",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "lexer",
+      "ar": "محلّل معجمي",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "lexical grammar",
+      "ar": "قواعدها معجمية",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "lexical hygiene",
+      "ar": "نظافة معجمية",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
+    },
+    {
+      "en": "lexical scope",
+      "ar": "نطاق معجمي",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "lexical scoping",
+      "ar": "نطاق معجمي",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "lexing",
+      "ar": "تحليل معجمي",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "linear probing",
+      "ar": "سبر خطّي",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "linear scan",
+      "ar": "مسح خطّي",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "lingo",
+      "ar": "مصطلحات هذه لغة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "linked list",
+      "ar": "قائمة مرتبطة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "literal",
+      "ar": "قيمة حرفية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "literal value expressions",
+      "ar": "تعبيرات قيم حرفية",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "literals",
+      "ar": "حرفية",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "little languages",
+      "ar": "لغات صغيرة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "load factor",
+      "ar": "معامل حشو",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "local functions",
+      "ar": "دوال محلّية",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "local variables",
+      "ar": "متغيّرات محلّية",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "logical operators",
+      "ar": "معاملات منطقية",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "lookahead",
+      "ar": "نظرة تقدّمية",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "looping control flow",
+      "ar": "تحكّم حلقوي",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "loops",
+      "ar": "حلقات",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "macro",
+      "ar": "ماكرو",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "macros",
+      "ar": "ماكروهات",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "managed language",
+      "ar": "مُدارة",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "map",
+      "ar": "خريطة",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "maps",
+      "ar": "خُرائط",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "mark-and-sweep",
+      "ar": "بالتحديد والمسح",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "mark-sweep",
+      "ar": "بالتحديد والتسوي",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "maximal munch",
+      "ar": "أقصى مضغ",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "memory leak",
+      "ar": "تسريب ذاكرة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "memory management",
+      "ar": "إدارة ذاكرة",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "memory safe",
+      "ar": "آمن ذاكرة",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "metaclasses",
+      "ar": "أصناف فوقية",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "metaprogramming",
+      "ar": "برمجة بينية",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "metasyntax",
+      "ar": "صياغة فوق الصياغة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "methods",
+      "ar": "دوالّ",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "middle end",
+      "ar": "واجهة وسطى",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "mixfix",
+      "ar": "مختلطة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "mixins",
+      "ar": "خلط",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "modulo",
+      "ar": "باق",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "monkey patching",
+      "ar": "ترقيع قرود",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "Monte Carlo algorithms",
+      "ar": "خوارزميات مونت كارلو",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "multimethods",
+      "ar": "طرق متعدّدة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "mutable",
+      "ar": "ليّنّة",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "NaN",
+      "ar": "«ليس رقماً»",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "native code",
+      "ar": "شيفرة أصلية",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "native functions",
+      "ar": "دوال أصلية",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "negation",
+      "ar": "نفي",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "niche",
+      "ar": "لغة تخصّصية",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "node",
+      "ar": "عقدة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "non-terminal",
+      "ar": "طرف غير نهائي",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "nonterminal",
+      "ar": "رمز لا ختامي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "number",
+      "ar": "عدد",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "Numbers",
+      "ar": "أعداد",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "object",
+      "ar": "كائن",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "object-oriented languages",
+      "ar": "لغات موجّهة نحو الأشياء",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "object-oriented programming",
+      "ar": "برمجة موجّهة للكائنات",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "offset",
+      "ar": "إزاحة",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "opcode",
+      "ar": "رمز تشغيل",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "open addressing",
+      "ar": "عنونة مفتوحة",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "open upvalue",
+      "ar": "قيمة عليا مفتوحة",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "operand",
+      "ar": "مُعامل",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "operands",
+      "ar": "مُعاملات",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "operation code",
+      "ar": "رمز تشغيل",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "operator",
+      "ar": "معامل",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "optimization",
+      "ar": "تحسين",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "optimize",
+      "ar": "نُحسّن",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "overload",
+      "ar": "حِمل زائد",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "overloaded",
+      "ar": "مُحمَّل",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "overloading",
+      "ar": "تحميل زائد",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "override",
+      "ar": "تَتجاوز",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "overriding",
+      "ar": "تحميل تجاوزي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "ownership",
+      "ar": "ملكية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "padding",
+      "ar": "حشو",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "panic mode",
+      "ar": "وضع ذعر",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "panic mode error recovery",
+      "ar": "وضع هلع في استعادة أخطاء",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "parameter",
+      "ar": "وسيط",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "parameters",
+      "ar": "وسائطه",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "parent pointer tree",
+      "ar": "شجرة بمؤشّرات والدين",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "parenthesized expression",
+      "ar": "تعبير بين قوسين",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "parse tree",
+      "ar": "شجرة تحليل",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "parser",
+      "ar": "محلّل",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "parser combinators",
+      "ar": "مُركِّبات محلّل",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "parsers",
+      "ar": "محلّلات",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "parsing",
+      "ar": "تحليل نحوي",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "pass",
+      "ar": "بقيّة",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "passes",
+      "ar": "بقايا",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "pattern matching",
+      "ar": "مطابقة أنماط",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "payload",
+      "ar": "حمولة",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "peephole",
+      "ar": "رؤية ضيّقة",
+      "firstPage": "compiling-expressions--index",
+      "firstSection": "Compiling Expressions"
+    },
+    {
+      "en": "persistent data structures",
+      "ar": "بنى بيانات دائمة",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "pipelines",
+      "ar": "مسارات معالجة معقّدة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "PL",
+      "ar": "لغات برمجية",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "pointer",
+      "ar": "مؤشّر",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "pointer tagging",
+      "ar": "وسم مؤشّرات",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "pointers",
+      "ar": "مؤشّرات",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "polymorphism",
+      "ar": "تعدّد شكلّي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "portability",
+      "ar": "قابلية نقل",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "post-order traversal",
+      "ar": "مرور ما بعد الترتيب",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "postfix",
+      "ar": "لاحقة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "postfix operator",
+      "ar": "مشغّل لاحق",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "postorder traversal",
+      "ar": "اجتياز لاحق",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "Pratt parser",
+      "ar": "محلّلنا نحوي معتمد على جداول",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "pre-order traversal",
+      "ar": "اجتياز مُسبق",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "precedence",
+      "ar": "أسبقية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "precise garbage collector",
+      "ar": "جامع قمامة دقيق",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "precise GC",
+      "ar": "جامع نفايات دقيق",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "predictive parsers",
+      "ar": "محلّلات تنبّؤية",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "prefix",
+      "ar": "معاملات سابقة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "preprocessor",
+      "ar": "معالج مسبق",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "pretty printing",
+      "ar": "طباعة جميلة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "primitive",
+      "ar": "أوّلية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "probe sequence",
+      "ar": "تسلسل سبر",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "probing",
+      "ar": "سبر",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "procedural",
+      "ar": "إجرائية",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "procedures",
+      "ar": "إجراءات",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "process virtual machines",
+      "ar": "آلات افتراضية للعملية",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "productions",
+      "ar": "إنتاجات",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "profiler",
+      "ar": "محلّل ملفات تعريف",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "profiling hooks",
+      "ar": "خطّافات تنميط",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "program",
+      "ar": "برنامج",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "program counter",
+      "ar": "عدّاد برنامج",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "programming languages",
+      "ar": "لغات برمجية",
+      "firstPage": "welcome--index",
+      "firstSection": "Welcome"
+    },
+    {
+      "en": "programs",
+      "ar": "برامج",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "properties",
+      "ar": "خصائص",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "property",
+      "ar": "خاصية",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "property access",
+      "ar": "وصول إلى الخصائص",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "property assignment",
+      "ar": "إسناد خصائص",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "prototypes",
+      "ar": "نماذج أوّلية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "railroad diagram",
+      "ar": "مخطّط سكك حديدية",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "RAM",
+      "ar": "ذاكرة عشوائية",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
+    },
+    {
+      "en": "reachable",
+      "ar": "قابلة للوصول",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "receiver",
+      "ar": "مُستقبِل",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
+    },
+    {
+      "en": "record type",
+      "ar": "نوع سجلّ",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "recursion",
+      "ar": "تعاود",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "recursive",
+      "ar": "متكرر",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "recursive descent",
+      "ar": "نزول تكرّاري",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "reference counting",
+      "ar": "عدّ بالمراجع",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "regex",
+      "ar": "تعبير منظَّم مختصر",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "regular",
+      "ar": "منتظمة",
+      "firstPage": "appendix-i--index",
+      "firstSection": "Appendix I"
+    },
+    {
+      "en": "regular expression",
+      "ar": "تعبير منظَّم",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "regular expressions",
+      "ar": "تعبيرات نمطية",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "regular language",
+      "ar": "لغة منظَّمة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "remainder",
+      "ar": "مشغّل باقي",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "REPL",
+      "ar": "مطرِب تفاعلي",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "reserved word",
+      "ar": "كلمة محجوزة",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "resolution",
+      "ar": "حَلّ",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "resolver",
+      "ar": "حالّ",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "retain",
+      "ar": "استدعاءات احتفاظ",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "return address",
+      "ar": "عنوان إرجاع",
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
+    },
+    {
+      "en": "return value",
+      "ar": "قيمة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "reverse Polish notation",
+      "ar": "ترميز بولندي عكسي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "robustness",
+      "ar": "متانة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "roots",
+      "ar": "جذور",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "runtime",
+      "ar": "بيئة تشغيل",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "runtime error",
+      "ar": "خطأ زمني",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "runtime errors",
+      "ar": "أخطاء زمن تشغيلي",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "scanner",
+      "ar": "مُحلِّل معجمي",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "scanning",
+      "ar": "مسح معجمي",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "scatter tables",
+      "ar": "جداول تشتيت",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "scope",
+      "ar": "نطاق",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "scope depth",
+      "ar": "عمق نطاق",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "script",
+      "ar": "نصّ برمجيّ",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "scripting",
+      "ar": "برمجة نصّية",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "scripting languages",
+      "ar": "لغات نصوص",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "self-hosting",
+      "ar": "استضافة ذاتيّة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "semantics",
+      "ar": "دلالة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "sentinel",
+      "ar": "قيمة حارسة",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "separate chaining",
+      "ar": "تسلسل منفصل",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "setter",
+      "ar": "معيّن",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
+    },
+    {
+      "en": "shadow",
+      "ar": "يحجب",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "shadowing",
+      "ar": "حجب",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "shared intermediate representation",
+      "ar": "تمثيل وسيط مشترك",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "shift",
+      "ar": "إزاحة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "short-circuit",
+      "ar": "يتحقّقان شرطاً ويقفان مبكّراً",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "side effect",
+      "ar": "أثر جانبي",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "side effects",
+      "ar": "آثار جانبية",
+      "firstPage": "appendix-i--index",
+      "firstSection": "Appendix I"
+    },
+    {
+      "en": "side table",
+      "ar": "جدول جانبي",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "single inheritance",
+      "ar": "وراثة مفردة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "single-pass",
+      "ar": "أحادي تمريرة",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "snippet",
+      "ar": "مقتطف",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "source code",
+      "ar": "شيفرة مصدرية",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "source language",
+      "ar": "لغة مصدر",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "source-to-source compiler",
+      "ar": "مصرّف من مصدر إلى مصدر",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "stack",
+      "ar": "مكدّس",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "stack effect",
+      "ar": "أثر على المكدّس",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
+    },
+    {
+      "en": "stack offsets",
+      "ar": "إزاحات مكدّس",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "stack overflow",
+      "ar": "تجاوز مكدّس",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "stack trace",
+      "ar": "تتبّع كامل للمكدّس",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "stack traces",
+      "ar": "تتبّع مكدّس",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "standard library",
+      "ar": "مكتبة معياريّة",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "state machine",
+      "ar": "آلة حالات",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "statement",
+      "ar": "جملة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "statements",
+      "ar": "جمل",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "states",
+      "ar": "حالات",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "static",
+      "ar": "ساكنة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
+    },
+    {
+      "en": "static array",
+      "ar": "مصفوفة ساكنة",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "static dispatch",
+      "ar": "توجيه ساكن",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "static errors",
+      "ar": "أخطاء ساكنة",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "static import",
+      "ar": "استيراد ساكن",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "static type system",
+      "ar": "نظام أنواع ساكن",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "static type systems",
+      "ar": "أنظمة أنواع ساكنة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "static types",
+      "ar": "أنواع ساكنة",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "static VM instance",
+      "ar": "نسخة ساكنة",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "statically typed",
+      "ar": "مُنمَّطة ساكناً",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "stop-the-world GC",
+      "ar": "جامع يوقف عالم",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "strangeness budget",
+      "ar": "ميزانية غرابة",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "strict aliasing",
+      "ar": "تطابق صارم في الأنواع",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "strict mode",
+      "ar": "وضع صارم",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "string",
+      "ar": "نصّ",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "string encoding",
+      "ar": "ترميز نصّ",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "string interning",
+      "ar": "تدويل نصوص",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "string interpolation",
+      "ar": "استبدال نصوص",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "string literal",
+      "ar": "قيمة نصّية حرفية",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "string literals",
+      "ar": "نصوص حرفية",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "Strings",
+      "ar": "نصوص",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "struct",
+      "ar": "بنية",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
+    },
+    {
+      "en": "struct inheritance",
+      "ar": "وراثة بنى",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "structured programming",
+      "ar": "برمجة مهيكلة",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "subclass",
+      "ar": "صنف فرعي",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "subset",
+      "ar": "مجموعة جزئية",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "subtypes",
+      "ar": "أنواع فرعية",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "superclass",
+      "ar": "صنف أعلى",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "superinstruction",
+      "ar": "تعليمة فائقة",
+      "firstPage": "methods-and-initializers--index",
+      "firstSection": "Methods and Initializers"
+    },
+    {
+      "en": "superset",
+      "ar": "مجموعة كبرى فائقة",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "supertypes",
+      "ar": "أنواع فائقة",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "symbol table",
+      "ar": "جدول رموز",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "synchronization",
+      "ar": "تزامن",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
+    },
+    {
+      "en": "syntactic analysis",
+      "ar": "تحليل صياغيّ",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "syntactic sugar",
+      "ar": "سكّر صياغوي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "syntax",
+      "ar": "صياغة",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "syntax diagram",
+      "ar": "مخطّط صياغة",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "syntax tree",
+      "ar": "شجرة صياغة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "syntax tree classes",
+      "ar": "أصناف شجرة تحليل",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "syntax trees",
+      "ar": "أشجار صياغة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "system virtual machine",
+      "ar": "آلة افتراضية للنظام",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "tables",
+      "ar": "جداول",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "tagged union",
+      "ar": "اتّحاد مُوسَّم",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "temporaries",
+      "ar": "مؤقّتات",
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
+    },
+    {
+      "en": "terminal",
+      "ar": "رمز ختامي",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "terminology",
+      "ar": "مصطلحات",
+      "firstPage": "a-tree-walk-interpreter--index",
+      "firstSection": "A Tree Walk Interpreter"
+    },
+    {
+      "en": "throttling",
+      "ar": "خنق معالج",
+      "firstPage": "optimization--index",
+      "firstSection": "Optimization"
+    },
+    {
+      "en": "throughput",
+      "ar": "إنتاجية",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "token",
+      "ar": "رمز",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "tokens",
+      "ar": "رموز",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "tombstones",
+      "ar": "شواهد قبر",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
+    },
+    {
+      "en": "tracing garbage collection",
+      "ar": "جامع نفايات تتبّعي",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "tracing garbage collector",
+      "ar": "جامع نفايات متتبّع",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "traits",
+      "ar": "صفات",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
+      "en": "transcompiler",
+      "ar": "مصرّف عابر للّغات",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "transitions",
+      "ar": "انتقالات",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "transitive closures",
+      "ar": "إغلاقات متعدّية",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "tree-walk",
+      "ar": "مفسّر تجوّل على الشجرة",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "tree-walk interpreter",
+      "ar": "مفسّر مشي على الشجرة",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "trees",
+      "ar": "أشجار",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "tricolor abstraction",
+      "ar": "تجريد ألوان ثلاثة",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "tricolor invariant",
+      "ar": "ثبات ألوان ثلاثة",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "trie",
+      "ar": "جذر شجري",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "truthy",
+      "ar": "صحيحة",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
+    },
+    {
+      "en": "Turing machine",
+      "ar": "آلة تورنغ",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "Turing-complete",
+      "ar": "اكتمال تورنغ",
+      "firstPage": "control-flow--index",
+      "firstSection": "Control Flow"
+    },
+    {
+      "en": "type",
+      "ar": "نوع",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "type checker",
+      "ar": "فاحص أنواع",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "type checking",
+      "ar": "فحص أنواع",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "type erasure",
+      "ar": "محو ساكن",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "type error",
+      "ar": "خطأ نوع",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "type punning",
+      "ar": "تنميط رقمي",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "type tag",
+      "ar": "وسم نوع",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "unary and binary operators",
+      "ar": "معاملات أحادية والثنائية",
+      "firstPage": "appendix-i--index",
+      "firstSection": "Appendix I"
+    },
+    {
+      "en": "unary expressions",
+      "ar": "تعبيرات أحادية",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "unary operators",
+      "ar": "معاملات أحادية",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "union",
+      "ar": "اتّحاد",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
+    },
+    {
+      "en": "unityped",
+      "ar": "أحاديّة نوع",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "unreachable",
+      "ar": "غير قابلة للوصول",
+      "firstPage": "garbage-collection--index",
+      "firstSection": "Garbage Collection"
+    },
+    {
+      "en": "upvalue",
+      "ar": "قيمة عليا",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
+    },
+    {
+      "en": "upvalues",
+      "ar": "قيم أعلى",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "value",
+      "ar": "قيمة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "value equality",
+      "ar": "مساواة بالقيمة",
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
+    },
+    {
+      "en": "value stack",
+      "ar": "مكدّس قيم",
+      "firstPage": "superclasses--index",
+      "firstSection": "Superclasses"
+    },
+    {
+      "en": "values",
+      "ar": "قيم",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "variable",
+      "ar": "متغيّر",
+      "firstPage": "scanning--index",
+      "firstSection": "Scanning"
+    },
+    {
+      "en": "variable access expressions",
+      "ar": "تعبيرات وصول إلى المتغيّرات",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "variable declaration",
+      "ar": "جملة تصريح متغيّر",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "variable expression",
+      "ar": "تعبير متغيّر",
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
+    },
+    {
+      "en": "variables",
+      "ar": "متغيّرات",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "variadic",
+      "ar": "متغيّرة وسائط",
+      "firstPage": "types-of-values--index",
+      "firstSection": "Types of Values"
+    },
+    {
+      "en": "virtual machine",
+      "ar": "آلة افتراضية",
+      "firstPage": "introduction--index",
+      "firstSection": "Introduction"
+    },
+    {
+      "en": "virtual methods",
+      "ar": "دوالّ افتراضية",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "Visitor",
+      "ar": "نمط زائر",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
+    },
+    {
+      "en": "visitor abstraction",
+      "ar": "تجريد زائر",
+      "firstPage": "resolving-and-binding--index",
+      "firstSection": "Resolving and Binding"
+    },
+    {
+      "en": "visitor interface",
+      "ar": "واجهة زائر",
+      "firstPage": "appendix-ii--index",
+      "firstSection": "Appendix Ii"
+    },
+    {
+      "en": "Visitor pattern",
+      "ar": "نمط زائر",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
+    },
+    {
+      "en": "VM",
+      "ar": "آلة افتراضية",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
+      "en": "write barriers",
+      "ar": "حاجزَا كتابة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    }
+  ]
+}

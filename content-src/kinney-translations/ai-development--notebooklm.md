@@ -1,5 +1,5 @@
 ---
-title: "NotebookLM: مساحة بحث وتدوين ملاحظات"
+title: "NotebookLM (NotebookLM: مساحة بحث وتدوين ملاحظات)"
 ---
 
 ![NotebookLM](/images/kinney/7f9240bdf105ff88.webp)

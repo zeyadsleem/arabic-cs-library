@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/component/index",
+  "title": "Intent (المكوّن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/component/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط المكوّن؟",
+      "options": [
+        "توزيع الكيان على عدّة خيوط متوازية",
+        "امتداد كيان عبر مجالات دون ربطها",
+        "تخزين مجالات اللعبة في ملف واحد",
+        "تجميع كل مجالات اللعبة في صنف واحد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "امتداد دون ربط: «اسمح لكيان واحد بامتداد عبر مجالات متعدّدة دون ربط تلك المجالات ببعضها»"
+    },
+    {
+      "id": "/book/game-programming-patterns/component/index//domains-touched",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مجالات تلمسها شيفرة اللاعب؟",
+      "options": [
+        "الإدخال والفيزياء والعرض والصوت",
+        "الشبكة وقاعدة البيانات والواجهة",
+        "التحميل والحفظ والضغط",
+        "الاختبار والبناء والتوثيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مجالات متعدّدة: «بما أن اللاعب يتحكّم به، فهذا يعني قراءة إدخال ذراع التحكّم وتحويل ذلك الإدخال إلى حركة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/component/index//worse-than-size",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأسوأ من حجم الصنف الكبير؟",
+      "options": [
+        "كثرة الملفات في المشروع",
+        "بطء الترجمة في كل تعديل",
+        "الترابط بين أنظمة اللعبة",
+        "نقص التعليقات في الشيفرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الترابط: «أسوأ من مشكلة الحجم البسيط هي مسألة الترابط»"
+    },
+    {
+      "id": "/book/game-programming-patterns/component/index//isolation-rule",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تقول قاعدة هندسة البرمجيات في هذا الباب؟",
+      "options": [
+        "أن كل المجالات تُجمع في صنف واحد",
+        "أن المجالات تبقى معزولة",
+        "أن الشيفرة الأطول أفضل من المقسّمة",
+        "أن الفيزياء تُنفَّذ قبل العرض دائمًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عزل المجالات: «تخبرنا أن المجالات المختلفة في البرنامج ينبغي أن تبقى معزولة عن بعضها»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/monoliths-microfrontends-and-monorepos",
+  "title": "Monoliths, Microfrontends, Monorepos, and the Real Tradeoffs (الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mmm-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا ينبغي لمعظم الفرق أن تبدأ؟",
+      "options": [
+        "بإعادة كتابة كاملة",
+        "بمستودعات متعددة",
+        "بواجهات أمامية دقيقة من اليوم الأول",
+        "بنظام أحادي معياري داخل monorepo"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ينبغي لمعظم الفرق أن تبدأ بـ **modular monolith (نظام أحادي معياري)**»"
+    },
+    {
+      "id": "mmm-diff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين microfrontend وmonorepo؟",
+      "options": [
+        "الـmonorepo بديل عن Git نفسه في إدارة الشيفرة المصدرية لكل التطبيقات والمكتبات في المنظمة كلها",
+        "لا فرق بينهما إطلاقًا",
+        "الأولى نمط معماري لتركيب تطبيقات قابلة للتسليم باستقلالية والثاني مستودع Git واحد يضم تطبيقات ومكتبات",
+        "الاثنان نمط نشر واحد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الـ microfrontend هي «نمط معماري تُركَّب فيه تطبيقات واجهة أمامية قابلة للتسليم باستقلالية في كلّ أكبر»، بينما الـ monorepo ليس إلا مستودع Git واحدًا يضم تطبيقات ومكتبات متعددة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/api-gateway-lambda-exercise",
+  "title": "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lamx-ids",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معرّف الحساب والمنطقة اللذان تُستخدم بهما الأوامر؟",
+      "options": [
+        "`123456789012` و`us-west-2`",
+        "`123456789012` و`us-east-1`",
+        "لا معرّف محدد",
+        "`111111111111` و`us-east-1`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«استخدم معرّف الحساب `123456789012`، والمنطقة `us-east-1`، واسم الدالة `my-frontend-app-api`، و`--output json` في كل الأوامر.»"
+    },
+    {
+      "id": "lamx-method",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقرأ المعالج للتمييز بين GET وPOST؟",
+      "options": [
+        "`event.httpMethod` كما في REST API القديم",
+        "`event.headers` ويقرأ الترويسة",
+        "`event.path` ويقارن اللاحقة",
+        "`event.requestContext.http.method`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يقرأ `event.requestContext.http.method` للتمييز بين GET وPOST»"
+    }
+  ]
+}

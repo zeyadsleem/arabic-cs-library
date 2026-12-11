@@ -1,5 +1,5 @@
 ---
-title: "قواعد Cursor"
+title: "Cursor Rules (قواعد Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-rules"
 ---

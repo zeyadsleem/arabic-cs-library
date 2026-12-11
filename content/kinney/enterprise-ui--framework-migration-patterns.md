@@ -1,5 +1,5 @@
 ---
-title: "أنماط ترحيل أطر العمل"
+title: "Framework Migration Patterns (أنماط ترحيل أطر العمل)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/framework-migration-patterns"
 ---

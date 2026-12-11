@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/what-is-lambda",
+  "title": "What Lambda Is and Why Frontend Engineers Care (ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lam-ver",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ إصدار Node.js تستخدمه هذه الدورة؟",
+      "options": [
+        "Node.js 22 (`nodejs22.x`)",
+        "Node.js 20 (`nodejs20.x`)",
+        "Node.js 18 (`nodejs18.x`)",
+        "Node.js 24 (`nodejs24.x`)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وفي هذه الدورة ستستخدم **Node.js 22** ‏(`nodejs22.x`).»"
+    },
+    {
+      "id": "lam-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تثبّت الدورة على `nodejs22.x` مع دعم AWS لـ `nodejs24.x`؟",
+      "options": [
+        "لأنه أرخص في حساب الفاتورة",
+        "لأنه أسرع في التنفيذ عند البدء البارد",
+        "لأنه يحظى بتبنٍّ أوسع في المنظومة وقت الكتابة",
+        "لأنه الوحيد المدعوم من AWS"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وتثبّت هذه الدورة على `nodejs22.x` لأنه يحظى بتبنٍّ أوسع في المنظومة وقت الكتابة — فمعظم قواعد الشيفرة الإنتاجية التي ستنضم إليها ما زالت تستهدف Node 22 أو أقل.»"
+    }
+  ]
+}

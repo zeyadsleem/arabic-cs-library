@@ -1,5 +1,5 @@
 ---
-title: "مساعدات createContext أكثر أمانًا"
+title: "Safer createContext Helpers (مساعدات createContext أكثر أمانًا)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/safer-createcontext-helpers"
 ---

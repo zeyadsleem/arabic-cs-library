@@ -1,5 +1,5 @@
 ---
-title: "أعداد الأعمدة التعسّفية"
+title: "Arbitrary Column Counts (أعداد الأعمدة التعسّفية)"
 ---
 
 يتيح CSS Grid في Tailwind CSS بناء تخطيطات متجاوبة ومعقّدة داخل HTML. ويترجم Tailwind ميزات CSS الأصلية مثل `grid-template-columns` إلى أصناف موجزة.

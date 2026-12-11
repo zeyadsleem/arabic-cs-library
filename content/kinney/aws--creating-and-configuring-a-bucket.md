@@ -1,5 +1,5 @@
 ---
-title: "إنشاء حاوية S3 وإعدادها"
+title: "Creating and Configuring a Bucket (إنشاء حاوية S3 وإعدادها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/creating-and-configuring-a-bucket"
 ---

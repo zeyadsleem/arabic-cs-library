@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/method-override",
+  "title": "Method Override Middleware (وسيط تجاوز الطريقة (Method Override))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-forms",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا نحتاج تجاوز الطريقة مع نماذج HTML؟",
+      "options": [
+        "لأن HTML يرسل GET دائمًا مهما كانت الطريقة",
+        "لأن نماذج HTML لا تستطيع إرسال DELETE",
+        "لأن Hono لا يقبل DELETE من المتصفح",
+        "لأن النماذج ترسل الطريقة في جسم الطلب"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«نظرًا لأن نماذج HTML لا يمكنها إرسال طريقة DELETE، يمكنك وضع القيمة DELETE في الخاصية المسماة _method»، فيعمل معالج app.delete."
+    },
+    {
+      "id": "default-key",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المفتاح الافتراضي الذي يقرأ منه الوسيط الطريقة في النموذج؟",
+      "options": [
+        "_override",
+        "X-HTTP-Method",
+        "method",
+        "_method"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«مفتاح النموذج بقيمة تحتوي على اسم الطريقة»، ويُغيَّر بخيار form."
+    },
+    {
+      "id": "sources",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أي مصادر يمكن للوسيط أن يأخذ الطريقة؟",
+      "options": [
+        "الترويسة وجسم JSON فقط",
+        "النموذج ومسار URL فقط",
+        "ملف تعريف الارتباط ومعامل الاستعلام في الرابط",
+        "النموذج أو الترويسة أو الاستعلام"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التعليق في المثال يوضح أن القيمة تؤخذ من النموذج أو الترويسة أو الاستعلام: methodOverride({ app, header: 'X-METHOD-OVERRIDE' }) وquery: '_method'."
+    },
+    {
+      "id": "registration",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أين يُسجَّل وسيط تجاوز الطريقة بالنسبة لمعالج المسار؟",
+      "options": [
+        "على مسار * قبل كل المسارات في التطبيق ليعمل أولًا",
+        "داخل معالج app.delete نفسه قبل تنفيذ المنطق",
+        "على مسار /_method وحده ثم يُترك الباقي",
+        "على مسار المعالج نفسه قبل تعريفه بـ app.delete"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المثال يسجّل app.use('/posts', methodOverride({ app })) ثم يعرّف app.delete('/posts')، فالوسيط على مسار المعالج نفسه وقبل تعريفه ليعمل قبل وصول الطلب إليه."
+    }
+  ]
+}

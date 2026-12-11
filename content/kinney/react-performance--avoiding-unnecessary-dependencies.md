@@ -1,5 +1,5 @@
 ---
-title: "تجنّب الاعتمادات غير الضرورية"
+title: "Avoiding Unnecessary Dependencies (تجنّب الاعتمادات غير الضرورية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/avoiding-unnecessary-dependencies"
 ---

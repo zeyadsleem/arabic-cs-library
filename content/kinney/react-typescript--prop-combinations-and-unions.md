@@ -1,5 +1,5 @@
 ---
-title: "تركيبات الخصائص والأنواع الاتحادية"
+title: "Prop Combinations and Unions (تركيبات الخصائص والأنواع الاتحادية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/prop-combinations-and-unions"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/14_External_Memory_Searchin/index",
+  "title": "14. External Memory Searching (14. البحث في الذاكرة الخارجية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/14_External_Memory_Searchin/index//block-read",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند قراءة بايت واحد من القرص؟",
+      "options": [
+        "تُقرأ أربع بايتات دائمًا",
+        "يُقرأ البايت وحده",
+        "تُقرأ كتلة كاملة من القرص",
+        "تُقرأ كل البيانات المخزّنة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "كتلة كاملة: «فحين نقرأ بايتًا من قرص صلب أو قرص حالة، تُقرأ في الواقع كتلة كاملة من القرص»"
+    },
+    {
+      "id": "/book/open-data-structures/14_External_Memory_Searchin/index//model-blocks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُقسَّم التخزين في نموذج الذاكرة الخارجية؟",
+      "options": [
+        "إلى كتل كل منها B كلمة",
+        "إلى صفحات كل منها n كلمة",
+        "إلى مصفوفات صغيرة متجاورة",
+        "إلى مستويات متداخلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كتل بحجم B: «وتُقسَّم هذه الذاكرة إلى كتل ذاكرة»"
+    },
+    {
+      "id": "/book/open-data-structures/14_External_Memory_Searchin/index//slow-access",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يهمّ تنظيم الوصول في هذا النموذج؟",
+      "options": [
+        "لأن الكتل تُقرأ بترتيب عشوائي",
+        "لأن القرص لا يخزّن إلا الأعداد",
+        "لأن التخزين الخارجي بالغ البطء",
+        "لأن الذاكرة الداخلية غير موثوقة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بطء الوصول: «والوصول إلى عنصر في التخزين الخارجي بالغ البطء»"
+    },
+    {
+      "id": "/book/open-data-structures/14_External_Memory_Searchin/index//block-benefit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فائدة تنظيم بنية البيانات بعناية؟",
+      "options": [
+        "أن الوصول يصير أسرع من RAM",
+        "الكتلة الكاملة تفيد العملية",
+        "أن الكتل تصغر تلقائيًّا",
+        "أن الذاكرة الخارجية تصير داخلية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "استغلال الكتلة: «هذا يعني أن كل وصول إلى القرص يمكن أن يمنحنا 4096 بايت تفيد في إتمام العملية»"
+    }
+  ]
+}

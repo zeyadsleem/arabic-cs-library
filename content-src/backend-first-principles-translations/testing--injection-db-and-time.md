@@ -1,5 +1,5 @@
 ---
-title: "حقن التبعيات وقاعدة البيانات والزمن"
+title: "Dependency injection, the database and time (حقن التبعيات وقاعدة البيانات والزمن)"
 ---
 
 ## What you lose when you replace the database (ما تخسره حين تستبدل قاعدة البيانات)

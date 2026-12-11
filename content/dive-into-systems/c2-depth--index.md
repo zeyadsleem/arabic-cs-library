@@ -1,5 +1,5 @@
 ---
-title: "2. غوص أعمق في البرمجة بلغة C"
+title: "2. A Deeper Dive Into C (غوص أعمق في البرمجة بلغة C)"
 lang: ar
 source: https://diveintosystems.org/book/C2-C_depth/index.html
 ---
@@ -651,7 +651,7 @@ num = little[8][4];  // get short value in row 8, column 4 of little
 
 يوضّح [الشكل 1](#FigAccessingMatrix) الـ array ثنائية الأبعاد كـ array (matrix) من الـ values الصحيحة، حيث يُفهرَس عنصر محدد في الـ array ثنائية الأبعاد بقيمتي فهرس الصف والعمود.
 
-![الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-matrix.webp) الشكل 1. array ثنائية الأبعاد ممثَّلة كـ array. الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.
+![الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-matrix.webp) الشكل 1. array ثنائية الأبعاد ممثَّلة كـ array. الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.{#FigAccessingMatrix}
 
 كثيراً ما تصل الـ programs إلى عناصر array ثنائية الأبعاد بالتكرار عبر loops متداخلة. فمثلاً، تهيّئ **loop (الحلقة)** المتداخلة التالية جميع العناصر في `matrix` إلى 0:
 
@@ -716,7 +716,7 @@ int arr[3][4];  // int array with 3 rows and 4 columns
 
 قد يبدو تخطيطها في الـ memory كما في [الشكل 2](#Fig2DMem).
 
-![إعلان array على شكل "int arr[3][4]" ينتج ثلاثة صفوف، لكل منها أربعة عناصر. ويتكوّن الصف 0 من arr[0][0] وarr[0][1] وarr[0][2] وarr[0][3]. ويتكوّن الصف 1 من arr[1][0] وarr[1][1] وما إلى ذلك.](https://diveintosystems.org/images/dive-into-systems/c2-depth-1-2Dmem.webp) الشكل 2. تخطيط array ثنائية الأبعاد بترتيب الصفوف.
+![إعلان array على شكل "int arr[3][4]" ينتج ثلاثة صفوف، لكل منها أربعة عناصر. ويتكوّن الصف 0 من arr[0][0] وarr[0][1] وarr[0][2] وarr[0][3]. ويتكوّن الصف 1 من arr[1][0] وarr[1][1] وما إلى ذلك.](https://diveintosystems.org/images/dive-into-systems/c2-depth-1-2Dmem.webp) الشكل 2. تخطيط array ثنائية الأبعاد بترتيب الصفوف.{#Fig2DMem}
 
 لاحظ أن جميع عناصر الـ array تُخصَّص على addresses memory متجاورة. أي أن address أساس الـ array ثنائية الأبعاد هو address memory العنصر `[0][0]` (`&arr[0][0]`)، وتُخزَّن العناصر التالية بشكل متجاور بترتيب الصفوف (مثلاً، يأتي الصف 1 بأكمله مباشرة بعد الصف 0 بأكمله، وهكذا).
 
@@ -909,9 +909,9 @@ int main(void) {
 
 قدّمنا في الفصل السابق [الـ arrays والـ strings النصية في C](https://diveintosystems.org/book/C1-C_intro/arrays_strings.html#_arrays_and_strings). ونناقش في هذا الفصل strings C المخصَّصة ديناميكياً واستخدامها مع مكتبة strings C. ونقدّم أولاً نظرة موجزة على الـ strings النصية المعلَنة ساكنةً.
 
-### 2.6.1. C’s Support for Statically Allocated Strings (Arrays of char) (2.6.1. دعم C للstrings النصية المخصَّصة ساكنةً (مصفوفات char)) {#_cs_support_for_statically_allocated_strings_arrays_of_char}
+### 2.6.1. C’s Support for Statically Allocated Strings (Arrays of char) (2.6.1. دعم C للـ strings النصية المخصَّصة ساكنةً (مصفوفات char)) {#_cs_support_for_statically_allocated_strings_arrays_of_char}
 
-لا تدعم C نوعاً منفصلاً للstrings النصية، لكن يمكن تنفيذ string نصية في programs C باستخدام array من values `char` تنتهي بـ value character فارغ خاصة `'\0'`. ويحدد الـ character الفارغ في النهاية نهاية تسلسل values الـ characters التي تتكوّن منها الـ string النصية. وليست كل array characters string C، لكن كل string C array من values `char`.
+لا تدعم C نوعاً منفصلاً للـ strings النصية، لكن يمكن تنفيذ string نصية في programs C باستخدام array من values `char` تنتهي بـ value character فارغ خاصة `'\0'`. ويحدد الـ character الفارغ في النهاية نهاية تسلسل values الـ characters التي تتكوّن منها الـ string النصية. وليست كل array characters string C، لكن كل string C array من values `char`.
 
 ولأن الـ strings النصية تظهر كثيراً في الـ programs، توفّر C مكتبات بها functions للتلاعب بالـ strings. ويجب على الـ programs التي تستخدم مكتبة strings C تضمين `string.h`. وتتطلب معظم functions مكتبة الـ strings أن يخصّص المبرمج مساحة لـ array الـ characters التي تتلاعب بها الـ functions. وعند طباعة value string نصية، استخدم العنصر النائب `%s`.
 
@@ -1000,7 +1000,7 @@ int main(void) {
 
 توفّر C عدة مكتبات بها functions للتلاعب بالـ strings النصية والـ characters. وتُعدّ مكتبة الـ strings (`string.h`) مفيدة بوجه خاص عند كتابة programs تستخدم strings C. وتحتوي مكتبتا `stdlib.h` و`stdio.h` أيضاً على functions للتلاعب بالـ strings، وتحتوي مكتبة `ctype.h` على functions للتلاعب بقيم الـ characters الفردية.
 
-عند استخدام functions مكتبة strings C، من المهم تذكّر أن معظمها لا يخصّص مساحة للstrings التي يتلاعب بها، ولا يتحقق من أنك تمرّر strings صالحة؛ فيجب على برنامجك تخصيص مساحة للstrings التي ستستخدمها مكتبة strings C. وزيادةً على ذلك، إذا عدّلت function المكتبة الـ string الممرَّرة، فعلى المستدعي ضمان أن تكون الـ string منسّقة بشكل صحيح (أي أن يكون لها محرف `\0` في نهايتها). وكثيراً ما يؤدي استدعاء functions مكتبة الـ strings بقيم وسائط arrays سيئة إلى انهيار الـ program. وتحدد وثائق functions المكتبات المختلفة (مثل صفحات الدليل) ما إذا كانت function المكتبة تخصّص مساحة أم أن المستدعي مسؤول عن تمرير مساحة مخصَّصة إلى function المكتبة.
+عند استخدام functions مكتبة strings C، من المهم تذكّر أن معظمها لا يخصّص مساحة للـ strings التي يتلاعب بها، ولا يتحقق من أنك تمرّر strings صالحة؛ فيجب على برنامجك تخصيص مساحة للـ strings التي ستستخدمها مكتبة strings C. وزيادةً على ذلك، إذا عدّلت function المكتبة الـ string الممرَّرة، فعلى المستدعي ضمان أن تكون الـ string منسّقة بشكل صحيح (أي أن يكون لها محرف `\0` في نهايتها). وكثيراً ما يؤدي استدعاء functions مكتبة الـ strings بقيم وسائط arrays سيئة إلى انهيار الـ program. وتحدد وثائق functions المكتبات المختلفة (مثل صفحات الدليل) ما إذا كانت function المكتبة تخصّص مساحة أم أن المستدعي مسؤول عن تمرير مساحة مخصَّصة إلى function المكتبة.
 
 **ملاحظة — وسائط `char[]` و`char *` ونوع الإرجاع `char *`**
 
@@ -1275,7 +1275,7 @@ int main(void) {
 
 #### sprintf {#_sprintf}
 
-توفّر مكتبة `stdio` في C أيضاً دوالاً تتلاعب بstrings C. وربما يكون أكثرها فائدة الـ function `sprintf`، التي «تطبع» إلى string نصية بدلاً من طباعة الإخراج إلى طرفية:
+توفّر مكتبة `stdio` في C أيضاً دوالاً تتلاعب بـ strings C. وربما يكون أكثرها فائدة الـ function `sprintf`، التي «تطبع» إلى string نصية بدلاً من طباعة الإخراج إلى طرفية:
 
 ```c
 // like printf(), the format string allows for placeholders like %d, %f, etc.
@@ -2203,7 +2203,7 @@ int scanf(char *format, ...);
 
 قد يكون من الصعب ضبط string تنسيق `fscanf` بشكل صحيح، خصوصاً عند قراءة مزيج من الـ types العددية والسلسلية أو المحرفية من ملف.
 
-وفيما يلي بضعة استدعاءات مثالية لـ `fscanf` (وواحد لـ `fprintf`) بstrings تنسيق مختلفة (لنفترض أن استدعاءات `fopen` أعلاه نُفِّذت بنجاح):
+وفيما يلي بضعة استدعاءات مثالية لـ `fscanf` (وواحد لـ `fprintf`) بـ strings تنسيق مختلفة (لنفترض أن استدعاءات `fopen` أعلاه نُفِّذت بنجاح):
 
 ```c
 int x;
@@ -2317,7 +2317,7 @@ int main(void) {
 
 #### Switch statements (عبارات switch) {#_c_switch_}
 
-يمكن استخدام عبارة `switch` في C بدلاً من بعض تسلسلات code `if`-`else if` المتstring، لا كلها. ورغم أن `switch` لا توفّر قدرة تعبيرية إضافية للغة البرمجة C، فإنها كثيراً ما تعطي تسلسلات تفرّع code أكثر إيجازاً. وقد تتيح أيضاً للمصرّف إنتاج code تفرّع تنفَّذ بكفاءة أعلى من code `if`-`else if` المتstring المكافئة.
+يمكن استخدام عبارة `switch` في C بدلاً من بعض تسلسلات code `if`-`else if`، لا كلها. ورغم أن `switch` لا توفّر قدرة تعبيرية إضافية للغة البرمجة C، فإنها كثيراً ما تعطي تسلسلات تفرّع code أكثر إيجازاً. وقد تتيح أيضاً للمصرّف إنتاج code تفرّع تنفَّذ بكفاءة أعلى من code `if`-`else if`  المكافئة.
 
 تبدو صياغة عبارة `switch` في C هكذا:
 
@@ -2861,7 +2861,7 @@ numbers[9] = 27
 1. *واجهة برمجة التطبيقات* (API) للمكتبة، وهي تُعرَّف في ملف ترويسة واحد أو أكثر (ملفات `.h`) يجب تضمينها في ملفات code C المصدرية التي تخطط لاستخدام المكتبة. وتعرّف الترويسات ما تصدّره المكتبة لمستخدميها. وتشمل هذه التعريفات عادةً نماذج functions المكتبة، وقد تشمل أيضاً إعلانات أنواع أو ثوابت أو متغيّرات عامة.
 2. *تنفيذ* وظائف المكتبة، ويُتاح للـ programs غالباً بصيغة ثنائية مصرَّفة مسبقاً تُ**ربط** (تضاف) إلى الملف التنفيذي الثنائي الذي ينشئه `gcc`. وقد تكون code المكتبة المصرَّفة مسبقاً في ملف أرشيف (`libsomelib.a`) يحتوي عدة ملفات `.o` يمكن ربطها ربطاً ساكناً في الملف التنفيذي وقت التصريف. أو قد تتألف بدلاً من ذلك من ملف كائن مشترك (`libsomelib.so`) يمكن ربطه ربطاً ديناميكياً وقت التشغيل في program قيد التشغيل.
 
-فمثلاً، تطبّق مكتبة strings C مجموعة من الـ functions للتلاعب بstrings C. ويعرّف ملف الترويسة `string.h` واجهتها، لذا يجب على أي program يريد استخدام functions مكتبة الـ strings أن يضمّن `#include `. وتنفيذ مكتبة strings C جزء من مكتبة C القياسية الأكبر (`libc`) التي يربطها مصرّف `gcc` تلقائياً في كل ملف تنفيذي ينشئه.
+فمثلاً، تطبّق مكتبة strings C مجموعة من الـ functions للتلاعب بـ strings C. ويعرّف ملف الترويسة `string.h` واجهتها، لذا يجب على أي program يريد استخدام functions مكتبة الـ strings أن يضمّن `#include `. وتنفيذ مكتبة strings C جزء من مكتبة C القياسية الأكبر (`libc`) التي يربطها مصرّف `gcc` تلقائياً في كل ملف تنفيذي ينشئه.
 
 يتألف تنفيذ المكتبة من وحدة أو أكثر (ملفات `.c`)، وقد يتضمن إضافةً إلى ذلك ملفات ترويسة داخلية لتنفيذ المكتبة؛ وملفات الترويسة الداخلية ليست جزءاً من واجهة برمجة تطبيقات المكتبة بل من code مكتبة جيدة التصميم ومعيارية. وكثيراً ما لا يُصدَّر التنفيذ المصدري بلغة C للمكتبة إلى مستخدمها. وبدلاً من ذلك، تُتاح المكتبة بصيغة ثنائية مصرَّفة مسبقاً. وهذه الصيغ الثنائية ليست programs تنفيذية (لا يمكن تشغيلها وحدها)، لكنها توفّر code تنفيذية يمكن **ربطها** (إضافتها) في ملف تنفيذي بواسطة `gcc` وقت التصريف.
 

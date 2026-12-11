@@ -23,4 +23,4 @@ Better Auth aims to be the most comprehensive auth library. It provides a wide r
 
 ## AI resources
 
-Your auth lives in your codebase. Better Auth fits well into agentic workflows. See [AI Resources](https://better-auth.com/docs/ai-resources) for **Ask AI*&#x2A; in the docs, &#x2A;*[LLMs.txt](https://www.better-auth.com/llms.txt)*&#x2A;, the &#x2A;*[documentation MCP server](https://better-auth.com/docs/ai-resources/mcp)** (`https://mcp.better-auth.com/mcp&#x60;), and &#x2A;*[Skills](https://better-auth.com/docs/ai-resources/skills)** for coding assistants.
+Your auth lives in your codebase. Better Auth fits well into agentic workflows. See [AI Resources](https://better-auth.com/docs/ai-resources) for **Ask AI** in the docs, **[LLMs.txt](https://www.better-auth.com/llms.txt)**, the **[documentation MCP server](https://better-auth.com/docs/ai-resources/mcp)** (`https://mcp.better-auth.com/mcp`), and **[Skills](https://better-auth.com/docs/ai-resources/skills)** for coding assistants.

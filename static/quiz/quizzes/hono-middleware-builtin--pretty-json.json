@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/pretty-json",
+  "title": "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trigger",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يجعل الاستجابة تُنسَّق بتنسيق جميل افتراضيًا؟",
+      "options": [
+        "نوع المحتوى application/json وحده",
+        "طول الاستجابة إذا تجاوز حده معينًا",
+        "معامل استعلام اسمه pretty",
+        "ترويسة Accept تشير إلى JSON منسّق"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إضافة ?pretty إلى وسيط استعلام url، تُنسَّق سلاسل JSON بشكل جميل»، واسم المعامل يُغيَّر بخيار query."
+    },
+    {
+      "id": "space-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عدد المسافات الافتراضي للإزاحة؟",
+      "options": [
+        "4",
+        "لا إزاحة افتراضية",
+        "1",
+        "2"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«عدد المسافات للإزاحة. الافتراضي هو 2»، ويُغيَّر بتمرير prettyJSON({ space: 4 })."
+    },
+    {
+      "id": "force",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يفعل الخيار force عند ضبطه على true؟",
+      "options": [
+        "يجعل التنسيق يعمل على الاستجابات النصية",
+        "يمنع التنسيق حتى مع وجود معامل pretty",
+        "يفرض إزاحة من أربع مسافات دائمًا",
+        "ينسّق JSON دائمًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«عند الضبط على true، يتم دائمًا تنسيق استجابات JSON بغض النظر عن معامل الاستعلام. القيمة الافتراضية هي false»."
+    },
+    {
+      "id": "space-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تجعل التنسيق يستخدم أربع مسافات للإزاحة؟",
+      "options": [
+        "بتمرير الخيار إلى الوسيط: prettyJSON({ space: 4 })",
+        "بتعيين space في ترويسة الطلب قبل إرساله إلى الخادم",
+        "بإضافة ?space=4 إلى كل رابط في التطبيق",
+        "بتمرير 4 كوسيط ثانٍ إلى app.get"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«app.use(prettyJSON())»، فالإزاحة تُضبط في خيارات الوسيط."
+    }
+  ]
+}

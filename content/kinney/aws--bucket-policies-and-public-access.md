@@ -1,5 +1,5 @@
 ---
-title: "سياسات الحاويات والوصول العام"
+title: "Bucket Policies and Public Access (سياسات الحاويات والوصول العام)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/bucket-policies-and-public-access"
 ---

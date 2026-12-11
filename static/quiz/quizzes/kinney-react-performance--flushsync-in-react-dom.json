@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/flushsync-in-react-dom",
+  "title": "Flushsync In React Dom (flushSync في react-dom)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fsx-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مرة تحتاج إلى `flushSync` في معظم الأوقات؟",
+      "options": [
+        "دائمًا",
+        "لا تحتاج إليه",
+        "في كل نموذج",
+        "في كل تأثير"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في معظم الأوقات، لا تحتاج إلى `flushSync`.»"
+    },
+    {
+      "id": "fsx-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُشبَّه `flushSync`؟",
+      "options": [
+        "بينما يُشبَّه بمسرّع يجبر التصيير على الإسراع",
+        "بمؤقّت يعيد المحاولة بعد كلّ فشل",
+        "بمفتاح إيقاف يوقف التطبيق عند أوّل خطأ",
+        "بفرامل الطوارئ في نظام التصيير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تخيّل `flushSync` كفرامل الطوارئ في نظام التصيير لدى React. إنه مفيد للغاية عندما تحتاج إلى التنسيق مع واجهات برمجية أمرية»"
+    }
+  ]
+}

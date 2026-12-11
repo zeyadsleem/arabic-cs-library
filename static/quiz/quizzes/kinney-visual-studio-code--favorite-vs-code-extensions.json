@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/favorite-vs-code-extensions",
+  "title": "A Tour of Extensions (جولة في الإضافات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fve-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هذه القائمة؟",
+      "options": [
+        "بينما هي قائمة إضافات حُذفت بعد تجربتها",
+        "قائمة إضافات مثبّتة تلقائيًّا مع المحرّر",
+        "قائمة إضافات أحبّها أو وجدتها بالبحث",
+        "قائمة إضافات موصى بها من فريق VS Code"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«هذه قائمة بالإضافات التي أحبّها، أو التي وجدتها عندما بحثت في Google عن *best vscode extensions*.»"
+    },
+    {
+      "id": "fve-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف رُتّبت القائمة؟",
+      "options": [
+        "بحسب الشهرة",
+        "عشوائيًا",
+        "أبجديًا",
+        "بحسب الحجم"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وقد رتّبت القائمة أبجديًا حتى لا أبدو وكأ»"
+    }
+  ]
+}

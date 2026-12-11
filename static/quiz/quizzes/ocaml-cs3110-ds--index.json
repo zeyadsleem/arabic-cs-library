@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-cs3110/ds/index",
+  "title": "بنى البيانات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-cs3110/ds/index//hash-mutability",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي شيء يعتمد أداء جدول التجزئة؟",
+      "options": [
+        "على ترتيب الإدخال",
+        "على نوع المفاتيح وحده",
+        "على عدد الوحدات",
+        "على القابلية للتغيير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "اعتماد على التغيير: «جدول التجزئة (hash table) بنية بيانات واسعة الاستخدام يعتمد أداؤها على القابلية للتغيير»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/ds/index//map-names",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أسماء أخرى تُعرف الخريطة؟",
+      "options": [
+        "السجل والنوع المتغاير والخيار",
+        "المتتالية والثنكة والقائمة الكسولة",
+        "القاموس وجدول الرموز",
+        "المكدس والطابور والمجموعة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "أسماء الخريطة: «يُعرف بأسماء أخرى كثيرة، منها المصفوفة الترابطية (associative array) والقاموس (dictionary) وجدول الرموز (symbol table)»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/ds/index//thunk",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنفَّذ المتتاليات؟",
+      "options": [
+        "بمراجع قابلة للتغيير",
+        "بدوال تُسمى الثنكات",
+        "بمصفوفات دائمة",
+        "بجداول تجزئة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ثنكات: «المتتاليات (sequences)، وهي قوائم لا نهائية منفَّذة بدوال تُسمى الثنكات (thunks)»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/ds/index//amortized",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي تقنية تحليل يُعلّمها الفصل؟",
+      "options": [
+        "التحليل الرياضي للأنواع",
+        "التحليل المُستهلَك",
+        "تحليل التغطية",
+        "تحليل أسوأ الحالات فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تحليل مستهلَك: «ونتعلّم تقنية التحليل المُستهلَك (amortized analysis)»"
+    }
+  ]
+}

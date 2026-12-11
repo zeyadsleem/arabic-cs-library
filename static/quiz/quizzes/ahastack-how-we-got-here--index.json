@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/how-we-got-here/index",
+  "title": "كيف وصلنا إلى هنا",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/how-we-got-here/index//classic-model",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف كانت تطبيقات الويب تُبنى لسنوات؟",
+      "options": [
+        "بصفحات ثابتة تُحرَّر يدويًّا",
+        "بتطبيقات JavaScript تعمل كلها في المتصفّح",
+        "باستدعاءات JSON من خادم إلى خادم",
+        "HTML من الخادم وروابط ونماذج"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "HTML من الخادم: «باستعمال منصّة الويب (Web Platform) كما قُصد لها»"
+    },
+    {
+      "id": "/book/ahastack/how-we-got-here/index//ajax-meaning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني AJAX؟",
+      "options": [
+        "توليد HTML على الخادم دون JavaScript",
+        "ضغط الصفحة قبل إرسالها إلى المتصفّح",
+        "تحميل الصفحة كاملة من جديد بعد كل إجراء",
+        "طلب بلا إعادة تحميل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "طلب بلا إعادة تحميل: «يعني AJAX أننا نتمكّن من إرسال طلب إلى عنوان URL باستعمال JavaScript والحصول على بعض البيانات في المقابل»"
+    },
+    {
+      "id": "/book/ahastack/how-we-got-here/index//jquery-apis",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة قدّمت واجهات سهلة لـ AJAX؟",
+      "options": [
+        "مكتبة jQuery",
+        "مكتبة React بواجهة useState",
+        "مكتبة Astro بواجهة defineConfig",
+        "مكتبة Alpine بواجهة x-data"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "واجهات jQuery: «لكن مكتبات مثل jQuery قدّمت واجهات برمجية (APIs) جيّدة مثل $.ajax() أو $.post()»"
+    },
+    {
+      "id": "/book/ahastack/how-we-got-here/index//browser-app-idea",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفكرة التي ظهرت لمّا قويت JavaScript؟",
+      "options": [
+        "تطبيق JS يصيّر HTML",
+        "إلغاء المتصفّح لصالح تطبيقات سطح المكتب",
+        "الاستغناء عن HTML كليًّا",
+        "نقل قواعد البيانات إلى جهة العميل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تصيير في العميل: «ماذا لو أنشأنا تطبيق JavaScript يعمل داخل المتصفّح، ومهمّته تصيير HTML يعرضه المتصفّح للمستخدم؟»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "بناء أنظمة التصميم في Storybook"
+title: "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook"
 ---

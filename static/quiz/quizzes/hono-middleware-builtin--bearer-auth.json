@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/bearer-auth",
+  "title": "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "token-regex",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إن كان الرمز لا يطابق التعبير النمطي الذي يشترطه الوسيط؟",
+      "options": [
+        "يُعاد خطأ 401 لأن الرمز غير صالح",
+        "يُمرَّر الطلب ويُترك التحقق إلى verifyToken",
+        "يُحذف الرمز وتُقرأ الترويسة مرة أخرى",
+        "يُعاد خطأ 400 قبل أي تحقق من قيمته"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الرمز يجب أن يطابق /[A-Za-z0-9._~+/-]+=*/ «وإلا سيتم إرجاع خطأ 400»، ولا يلزم أن يكون JWT بل يكفي مطابقته للتعبير."
+    },
+    {
+      "id": "verify-token-option",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تتحقق من الرمز بمنطقك الخاص؟",
+      "options": [
+        "بتركيب الوسيط مرتين، مرة لكل رمز ممكن",
+        "بتعيين hashFunction إلى دالة المقارنة الخاصة بك",
+        "بتمرير دالة بدل الرمز في خيار token",
+        "بخيار verifyToken"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«إذا أردت التحقق من قيمة الرمز المميز (token) بنفسك، فحدد verifyToken خيار؛ إرجاع true يعني أنه مقبول»، كما في مثال dynamic-token."
+    },
+    {
+      "id": "per-method-token",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تسمح بالقراءة بأي رمز صالح وتقصر الكتابة على رمز مميز؟",
+      "options": [
+        "بتمرير مصفوفة الرموز في token وضبط privilegedMethods",
+        "بتعيين headerName مختلف لكل طريقة في الوسيط نفسه",
+        "باستخدام verifyToken وتجاهل الطريقة داخل الدالة",
+        "بتركيب bearerAuth مختلف على مسار كل طريقة عبر app.on"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المثال يركّب bearerAuth({ token: [readToken, privilegedToken] }) على GET، وbearerAuth({ token: privilegedToken }) على privilegedMethods عبر app.on."
+    },
+    {
+      "id": "defaults",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيم الافتراضية لاسم الترويسة والبادئة في الوسيط؟",
+      "options": [
+        "Authorization للاسم وBearer للبادئة",
+        "Authorization للاسم وToken للبادئة",
+        "Bearer للاسم وAuthorization للبادئة",
+        "Authentication للاسم وToken للبادئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«القيمة الافتراضية هي Authorization» وقيمتها Bearer."
+    }
+  ]
+}

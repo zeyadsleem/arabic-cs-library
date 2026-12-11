@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-time",
+  "title": "Testing Time (اختبار الوقت)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mt-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا نريد اختبارات متسقة بشأن الوقت؟",
+      "options": [
+        "لأنّ الاختبارات تفشل إن اختلفت منطقة الجهاز الزمنية عن الخادم",
+        "لأنّ المحاكاة تجعل الاختبارات أسرع في كلّ الحالات بلا استثناء",
+        "لأنّ التواريخ تختلف بين المتصفّح وخادم Node في بيئة الإنتاج",
+        "لأن كثيرًا من الواجهات تعرض الوقت والتواريخ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«كثير من واجهات المستخدم تميل إلى عرض أشياء مثل الوقت والتواريخ. وكما ناقشنا سابقًا، نريد أن تكون اختباراتنا متسقة.»"
+    },
+    {
+      "id": "mt-lib",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة يستخدمها Vitest في العمق؟",
+      "options": [
+        "`luxon`",
+        "`@sinonjs/fake-timers`",
+        "`date-fns`",
+        "`jest-fake-timers`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في العمق، يستخدم Vitest [`@sinonjs/fake-timers`]»"
+    }
+  ]
+}

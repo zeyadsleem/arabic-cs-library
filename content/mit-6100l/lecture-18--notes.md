@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-18
 slug: notes
 lang: ar
-title: "المحاضرة 18: المزيد من دوال الأصناف في Python (More Python Class Methods)"
+title: "More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)"
 ---
 
 # More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)
@@ -434,7 +434,7 @@ print(b)
 # prints 3
 ```
 
-## Slide 29: **implementing `+ - * /` and `float`** (الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()` (IMPLEMENTING `+ - * /` `float()`))
+## Slide 29: **implementing `+ - * /` and `float`** (الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()`)
 
 فاصل: ننتقل الآن من الطباعة إلى العمليات الحسابية على الكسور.
 
@@ -471,7 +471,7 @@ print(Fraction.__mul__(a, b))
 
 - كل عملية في Python تعود في النهاية إلى استدعاء دالة
 - النسخة الأولى تجعل العملية واضحة دون أن نهتمّ بالتفاصيل الداخلية!
-- **abstraction (التجريد)** في العمل**
+- **abstraction (التجريد) في العمل**
 
 ## Slide 33: **big idea** (الشريحة 33: الفكرة الكبرى)
 - العمليات الخاصة التي كنا نستخدمها ليست سوى دوال في الكواليس.
@@ -500,7 +500,7 @@ print(float(c))
 | الأمر | النتيجة |
 |---|---|
 | `print(c)` | `3/16` |
-| `print(float(c)) | `0.1875` |
+| `print(float(c))` | `0.1875` |
 
 ## Slide 35: **lets try it out some more** (الشريحة 35: لنجرّبها أكثر)
 ```python
@@ -618,11 +618,11 @@ print(f1.reduce())
 # not 5
 ```
 
-## Slide 40: **why oop and bundling the data in this way?** (الشريحة 40: لماذا البرمجة الكينونية وتجميع البيانات بهذه الطريقة؟)
+## Slide 40: **why oop and bundling the data in this way?** (الشريحة 40: لماذا البرمجة كائنية التوجه وتجميع البيانات بهذه الطريقة؟)
 - الشيفرة منظّمة و**modular (قابلة للتقسيم إلى وحدات)**
 - الشيفرة سهلة الصيانة
 - من السهل البناء على الكائنات للحصول على كائنات أكثر تعقيدًا
-- **decomposition (التفكيك)** والتجريد (abstraction) في العمل مع أصناف Python**
+- **decomposition (التفكيك) والتجريد (abstraction) في العمل مع أصناف Python**
 - تجميع البيانات والسلوكيات يعني أنّك تستطيع استخدام الكائنات باتّساق
 - دوال «dunder» مُجرَّدة خلف عمليات مشتركة، لكنّها دوال في الكواليس!
 

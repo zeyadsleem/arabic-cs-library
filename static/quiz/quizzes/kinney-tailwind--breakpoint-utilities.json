@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/breakpoint-utilities",
+  "title": "Breakpoint Utilities (أدوات نقاط التوقف)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbu-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني الأدوات بلا بادئة في نهج الجوال أولًا؟",
+      "options": [
+        "تنطبق على الشاشات الكبيرة فقط",
+        "تنطبق على كل المقاسات",
+        "تنطبق على الجوال فقط",
+        "لا تنطبق إطلاقًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تستخدم Tailwind نهج «الجوال أولًا»: الـ **utilities (الأدوات)** بلا بادئة تنطبق على كل المقاسات»"
+    },
+    {
+      "id": "tbu-prefix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تبدأ الأدوات ذات البادئة؟",
+      "options": [
+        "من نقطة التوقف المحددة فما فوق",
+        "من الصفر",
+        "من الشاشات الصغيرة فقط",
+        "لا تبدأ إطلاقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والـ utilities ذات البادئة تنطبق من **breakpoint (نقطة التوقف)**»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "1. بلغة C، بلغة C، بلغة C الجميلة"
+title: "1. By the C, the Beautiful C (بلغة C، بلغة C، بلغة C الجميلة)"
 lang: ar
 source: https://diveintosystems.org/book/C1-C_intro/index.html
 ---
@@ -19,6 +19,8 @@ C لغة برمجة عالية المستوى مثل اللغات الأخرى �
 لنبدأ بالنظر إلى program «hello world» يتضمن مثالاً على استدعاء function من مكتبة الرياضيات. وفي [الجدول 1](#TabPythonC) نقارن نسخة C من هذا الـ program بنسخته بلغة Python. وقد تُوضع نسخة C في ملف باسم `hello.c` (حيث `.c` هي اللاحقة الاصطلاحية لملفات شيفرة C المصدرية)، بينما قد تكون نسخة Python في ملف باسم `hello.py`.
 
 **الجدول 1. مقارنة صياغة program صغير بلغتي Python وC. تتوفر كلٌّ من [نسخة C](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.c) و[نسخة Python](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.py) للتنزيل.**
+
+{#TabPythonC}
 
 **نسخة Python ([hello.py](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.py))**
 
@@ -534,6 +536,8 @@ scanf("%d%g", &x, &pi);
 
 **الجدول 1. مقارنة صياغة عبارات if-else في Python وC**
 
+{#TabIfElseComparison}
+
 **نسخة Python**
 
 ```python
@@ -691,6 +695,8 @@ if ( (x > 10) && (y >= x) ) {
 
 **الجدول 2. مقارنة صياغة loop while في Python وC**
 
+{#TabWhileComparison}
+
 **نسخة Python**
 
 ```python
@@ -773,6 +779,8 @@ do {
 تختلف loop `for` في C عنها في Python. ففي Python، loops `for` تكرارات على متتاليات، بينما في C تكون loops `for` تراكيب حلقية أعم. ويعرض [الجدول 3](#TabForComparison) programs مثالية تستخدم loops `for` لطباعة كل الـ values بين 0 ورقم إدخال يقدمه المستخدم:
 
 **الجدول 3. مقارنة صياغة loop for في Python وC**
+
+{#TabForComparison}
 
 **نسخة Python**
 
@@ -1171,6 +1179,8 @@ void print_table(int start, int stop) {
 بشكل عام، توفّر Python للمبرمج واجهة قائمة عالية المستوى تخفي كثيراً من تفاصيل التنفيذ منخفض المستوى. أما C، في المقابل، فتكشف للمبرمج تنفيذاً منخفض المستوى للـ array وتترك له تنفيذ الوظائف عالية المستوى. وبعبارة أخرى، تتيح الـ arrays تخزيناً منخفض المستوى للـ data دون وظائف القوائم عالية المستوى، مثل `len` و`append` و`insert` وهكذا.
 
 **الجدول 1. مقارنة صياغة القوائم في Python والـ arrays في C**
+
+{#TabArrayComparison}
 
 **نسخة Python**
 

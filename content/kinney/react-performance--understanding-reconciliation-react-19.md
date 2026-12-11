@@ -1,5 +1,5 @@
 ---
-title: "فهم المطابقة (Reconciliation) في React 19"
+title: "Understanding Reconciliation in React 19 (فهم المطابقة في React 19)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/understanding-reconciliation-react-19"
 ---

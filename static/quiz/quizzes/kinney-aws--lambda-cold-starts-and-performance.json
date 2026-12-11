@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/lambda-cold-starts-and-performance",
+  "title": "Cold Starts and Performance (البدء البارد والأداء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cold-init",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أيّ زمن قد يصل البدء البارد لدالة ذات `node_modules` كبير وعدة عملاء SDK؟",
+      "options": [
+        "10-20 ثانية",
+        "1-3 ثوانٍ",
+        "أقل من 50 مللي ثانية",
+        "100-200 مللي ثانية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أما الدالة التي تحتوي على دليل `node_modules` كبير وعدة عملاء AWS SDK ومنطق تهيئة معقّد، فقد يصل زمن البدء البارد فيها إلى **1-3 ثوانٍ**.»"
+    },
+    {
+      "id": "cold-arch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ معماريتين تدعمهما Lambda؟",
+      "options": [
+        "`arm64` فقط",
+        "`x86_64` فقط",
+        "`x86` و`riscv`",
+        "`x86_64` و`arm64`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تدعم Lambda المعماريتين `x86_64` (الافتراضية) و`arm64` (AWS Graviton2).»"
+    }
+  ]
+}

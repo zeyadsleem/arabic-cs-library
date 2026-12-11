@@ -1,5 +1,5 @@
 ---
-title: "غاية الاختبار: منع الارتداد"
+title: "The point of a test: catching regressions (غاية الاختبار: منع الارتداد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=0s"
 ---

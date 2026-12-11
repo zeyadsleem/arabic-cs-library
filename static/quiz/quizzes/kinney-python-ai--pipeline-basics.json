@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/pipeline-basics",
+  "title": "Pipeline Basics (Hugging Face) (أساسيات خطوط الأنابيب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "plb-sent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التصنيفات التي يُخرجها نموذج المشاعر الافتراضي؟",
+      "options": [
+        "`LABEL_0` فقط لا غير",
+        "خمسة تصنيفات مختلفة",
+        "`POSITIVE` أو `NEGATIVE` فقط",
+        "درجات مستمرة بينهما"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا يُخرج نموذج المشاعر الافتراضي سوى `POSITIVE` أو `NEGATIVE`.»"
+    },
+    {
+      "id": "plb-device",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُحدَّد الجهاز في مثال توليد النص؟",
+      "options": [
+        "دائمًا `-1`",
+        "بلا تحديد إطلاقًا في الكود",
+        "`0` إن توفّر CUDA وإلا `-1`",
+        "دائمًا `0`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«device = 0 if torch.cuda.is_available() else»"
+    }
+  ]
+}

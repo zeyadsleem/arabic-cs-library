@@ -1,5 +1,5 @@
 ---
-title: "استيراد الخطوط من Fontsource"
+title: "Importing Fonts from Fontsource (استيراد الخطوط من Fontsource)"
 ---
 
 هناك طرق كثيرة لتضمين خطوط خارجية. لكن دعني أخبرك بـ**المفضّلة** لدي: تثبيتها من npm من [Fontsource](https://fontsource.org/).

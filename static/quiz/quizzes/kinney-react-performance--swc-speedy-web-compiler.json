@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/swc-speedy-web-compiler",
+  "title": "Speedy Web Compiler (SWC) for React Apps (مُجمِّع الويب السريع لتطبيقات React)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "swc-speed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي سرعة يصل SWC مقارنة بالأدوات التقليدية؟",
+      "options": [
+        "ضعفين",
+        "100 ضعف",
+        "20 ضعفًا",
+        "5 أضعاف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«بسرعة تصل إلى 20 ضعفًا مقارنة بالأدوات التقليدية»"
+    },
+    {
+      "id": "swc-lang",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي لغة كُتب SWC؟",
+      "options": [
+        "Go",
+        "C++",
+        "Zig",
+        "Rust"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«SWC مُجمِّع JavaScript/TypeScript من الجيل التالي مكتوب بـ Rust.»"
+    }
+  ]
+}

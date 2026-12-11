@@ -1,5 +1,5 @@
 ---
-title: "بناء لعبة Tic Tac Toe باستخدام Vitest"
+title: "Building Tic Tac Toe with Vitest (بناء لعبة Tic Tac Toe باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
 ---

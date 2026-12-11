@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_greedy/max_capacity_problem",
+  "title": "Max Capacity Problem (مسألة السعة القصوى)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_greedy/max_capacity_problem//height-rule",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحدّد ارتفاع الحاوية؟",
+      "options": [
+        "الحاجز الأقصر بين الحاجزين المختارين",
+        "متوسط ارتفاع الحاجزين معًا",
+        "الحاجز الأطول بين الحاجزين المختارين",
+        "ارتفاع أول حاجز في المصفوفة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الأقصر يحدّد الارتفاع: «حيث يتحدد الارتفاع بالحاجز الأقصر»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/max_capacity_problem//brute-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تكلفة الحلّ باستنفاد جميع أزواج الحواجز؟",
+      "options": [
+        "ثابتة، لأن السعة تُحسب بصيغة مباشرة",
+        "خطية، لأن كل حاجز يُزار مرة واحدة فقط",
+        "لوغاريتمية، لأن البحث يقلّص النطاق نصفين",
+        "تربيعية، لأن عدد الأزواج كبير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الاستنفاد مكلف: «الطريقة الأكثر مباشرة هي استنفاد جميع الحالات تعدداً للعثور على السعة القصوى»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/max_capacity_problem//moving-longer",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث عند تحريك الحاجز الأطول نحو الأقصر؟",
+      "options": [
+        "تبقى السعة كما هي لأن الارتفاع لا يتغيّر",
+        "تنقص السعة حتمًا لأن العرض ينقص",
+        "تزداد السعة لأن الارتفاع يصبح أكبر بعد الحركة",
+        "تنقص السعة فقط إذا تجاوزت الحركة نصف المصفوفة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الحركة تضرّ: «فستنقص السعة حتماً»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/max_capacity_problem//state-pair",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما حالة هذه المسألة؟",
+      "options": [
+        "فهرسا الحاجزين المختارين في المصفوفة",
+        "عدد الحواجز التي تفوق الارتفاع الحالي",
+        "مجموع أطوال الحواجز المتبقية في المصفوفة",
+        "ارتفاع الحاجز الأقصر وعرض الحاوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحالة زوج فهارس: «فإن حالة هذه المسألة هي فهرسا الحاجزين»"
+    }
+  ]
+}

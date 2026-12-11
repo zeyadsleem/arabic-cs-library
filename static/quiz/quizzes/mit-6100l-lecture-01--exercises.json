@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-01/exercises",
+  "title": "Finger exercises, lecture 1 (المحاضرة 1: التمرين القصير والحل والشيفرة الأصلية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "total-expression",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "التمرين يطلب جمع a وb ثم ضرب الناتج في c. أي تعبير يحقق ذلك؟",
+      "options": [
+        "(a+b)*c",
+        "a+(b*c)",
+        "a*b+c",
+        "a+b*c"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الأقواس تفرض الجمع أولًا، والحل المنشور هو «total = (a+b)*c» ثم يُطبع الناتج بالأمر print(total)."
+    },
+    {
+      "id": "buggy-swap",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا تعمل الشيفرة y = x ثم x = y على تبديل القيمتين؟",
+      "options": [
+        "لأن x وy من النوع نفسه",
+        "لأن الإسناد يُقرأ من اليسار إلى اليمين",
+        "لأن y تأخذ قيمة x قبل أن تأخذ x قيمة y",
+        "لأن بايثون تنفّذ السطرين معًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الملف يوسم الكتلة بأنها «#Buggy example»: السطر الأول يمحو قيمة y الأصلية، فينسخ السطر الثاني القيمة نفسها إلى x."
+    },
+    {
+      "id": "first-console-task",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يطلب الملف تنفيذه في وحدة الطرفية أولًا؟",
+      "options": [
+        "معرفة نوع الكائنات",
+        "تحويل الأنواع",
+        "طباعة مساحة الدائرة",
+        "تبديل قيم متغيّرين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "العنوان الأول في الملف هو «## TYPE THIS IN THE CONSOLE - CHECK THE TYPE OF OBJECTS ##» ويليه type(5) وtype(3.0)."
+    },
+    {
+      "id": "area-line",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي سطر في الملف يحسب مساحة الدائرة؟",
+      "options": [
+        "area = pi*(radius**2)",
+        "pi = 355/113",
+        "circumference = pi*(radius*2)",
+        "radius = 2.2"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«area = pi*(radius**2)» تضرب pi في مربّع نصف القطر، بينما السطر الآخر يحسب المحيط."
+    }
+  ]
+}

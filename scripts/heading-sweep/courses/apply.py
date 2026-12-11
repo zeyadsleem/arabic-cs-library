@@ -31,6 +31,23 @@ def fm_title(path):
     return None
 
 
+def fm_title_line(path):
+    """1-based line number of the `title:` key inside the frontmatter.
+
+    Not every page keeps the title on line 2: the generated courses carry other
+    keys first (mit-6100l has `book: mit-6100l` there), so writing at a fixed
+    line would overwrite a real key.
+    """
+    txt = open(path, encoding='utf-8').read()
+    m = re.match(r'^---\n(.*?)\n---\n', txt, re.S)
+    if not m:
+        return None
+    for n, line in enumerate(m.group(1).split('\n'), start=2):
+        if line.startswith('title:'):
+            return n
+    return None
+
+
 def source_title(spec):
     if spec is None:
         return None
@@ -169,47 +186,61 @@ def build(course):
                                 flag=flag, src=src))
         # frontmatter title
         t = fm_title(f)
+        tline = fm_title_line(f) or 2
         if t and is_violation(t):
             manual = MANUAL.get('%s|title' % base)
             st = manual or source_title(spec)
             if not st:
-                changes.append(dict(file=f, kind='title', line=2, old=t, new=None,
+                changes.append(dict(file=f, kind='title', line=tline, old=t, new=None,
                                     en=None, flag='no-source-title', src=''))
             else:
                 new, gloss = compose(t, st)
                 if new is None:
-                    changes.append(dict(file=f, kind='title', line=2, old=t, new=None,
+                    changes.append(dict(file=f, kind='title', line=tline, old=t, new=None,
                                         en=st, flag='no-arabic', src='manual' if manual else 'source'))
                 else:
-                    changes.append(dict(file=f, kind='title', line=2, old=t,
+                    changes.append(dict(file=f, kind='title', line=tline, old=t,
                                         new='"%s"' % new, en=st, flag='',
                                         src='manual' if manual else 'source'))
     return changes
 
 
 def apply(course, changes):
+    """Write the planned edits. Returns (written, skipped).
+
+    A line that no longer looks like the heading the plan was built from is a
+    skip, and a skip is a failure: the caller must not report success for a run
+    that quietly left part of a page unconverted.
+    """
     byfile = {}
     for c in changes:
         if c['new'] is None:
             continue
         byfile.setdefault(c['file'], []).append(c)
     n = 0
+    skipped = []
     for f, cs in byfile.items():
         lines = open(f, encoding='utf-8').read().split('\n')
         for c in cs:
             i = c['line'] - 1
+            if i >= len(lines):
+                skipped.append((f, c['line'], 'line past the end of the file'))
+                continue
             line = lines[i]
             if c['kind'] == 'heading':
                 m = re.match(r'^(#{1,6}\s+)(.*)$', line)
                 if not m:
-                    print('SKIP (shape changed): %s:%d' % (f, c['line']))
+                    skipped.append((f, c['line'], 'shape changed'))
                     continue
                 lines[i] = m.group(1) + c['new']
             else:
+                if not line.startswith('title:'):
+                    skipped.append((f, c['line'], 'title key moved'))
+                    continue
                 lines[i] = 'title: ' + c['new']
             n += 1
         open(f, 'w', encoding='utf-8').write('\n'.join(lines))
-    return n
+    return n, skipped
 
 
 if __name__ == '__main__':
@@ -234,4 +265,10 @@ if __name__ == '__main__':
         print('BLOCKED %s:%d %s | %s' % (c['file'].split('/')[-1], c['line'],
                                          c['old'][:70], c['flag']))
     if do_apply:
-        print('applied %d line edits' % apply(course, changes))
+        written, skipped = apply(course, changes)
+        print('applied %d line edits' % written)
+        if skipped:
+            print('SKIPPED %d line(s) that no longer match the plan:' % len(skipped))
+            for f, line, why in skipped:
+                print('   %s:%d %s' % (f, line, why))
+            sys.exit(1)

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/utility-types-in-practice",
+  "title": "Utility Types in Practice (أنواع الأدوات في التطبيق العملي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "utp-not",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُوصف أنواع الأدوات هنا؟",
+      "options": [
+        "بأنها أدوات عملية لبناء مكوّنات أنظف لا بنيات أكاديمية فاخرة",
+        "بأنها بنيات أكاديمية لا تُستعمل في المشاريع",
+        "بينما بأنها إضافات محرّر لتحسين الكتابة",
+        "بأنها بدائل لخُطّافات الحالة في React"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنواع أدوات TypeScript ليست مجرّد بنيات أكاديميّة فاخرة — إنها أدوات عملية لبناء مكوّنات React أنظف وأسهل في الصيانة.»"
+    },
+    {
+      "id": "utp-which",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أنواع أدوات تُذكر بالاسم؟",
+      "options": [
+        "`Partial` و`Pick` و`Omit` و`Record`",
+        "بينما `Array` و`Object` و`String` و`Number`",
+        "`Promise` و`Proxy` و`Reflect` و`Symbol`",
+        "`Map` و`Set` و`WeakMap` و`WeakSet`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فاستخدامها بعناية يُمكِّن Partial وPick وOmit وRecord من تحويل واجهات خصائص فوضوية وإدارة حالة معقّدة إلى واجهات أنيقة آمنة من حيث الأنواع تجعل العمل مع مكوّناتك»"
+    }
+  ]
+}

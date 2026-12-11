@@ -1,10 +1,10 @@
 ---
-title: "برهان وحدة التحليل"
+title: "9.4.1 Proving Unique Factorization (برهان وحدة التحليل)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# برهان وحدة التحليل
+# 9.4.1 Proving Unique Factorization (برهان وحدة التحليل)
 
 المبرهنة الأساسية ليست صعبة البرهان، لكننا سنحتاج إلى حقيقتين تمهيديتين.
 

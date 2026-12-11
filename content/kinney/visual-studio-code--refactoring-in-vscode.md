@@ -1,5 +1,5 @@
 ---
-title: "إعادة الهيكلة في Visual Studio Code"
+title: "Refactoring (إعادة الهيكلة في Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/refactoring-in-vscode"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-monitors/index",
+  "title": "Dialogue: Monitors (حوار: المراقبات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dm-age",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم يبلغ الأستاذ من العمر بحسب قوله؟",
+      "options": [
+        "في الستين",
+        "في الثلاثين",
+        "في الخمسين",
+        "أتمّ الأربعين للتوّ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«لقد أتممت الأربعين للتوّ، في الواقع.»"
+    },
+    {
+      "id": "dm-guess",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يخمّن الطالب عن عمر الأستاذ؟",
+      "options": [
+        "أنه في الخمسين",
+        "أنه في الستين",
+        "أنه في الأربعين",
+        "أنه في الثلاثين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مع أن الخمسين ليست بالعمر الكبير حقًا.»"
+    }
+  ]
+}

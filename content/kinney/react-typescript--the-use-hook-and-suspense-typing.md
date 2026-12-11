@@ -1,5 +1,5 @@
 ---
-title: "الخُطّاف use وحدود Suspense: تحديد الأنواع"
+title: "The use Hook and Suspense Typing (الخُطّاف use وحدود Suspense: تحديد الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/the-use-hook-and-suspense-typing"
 ---

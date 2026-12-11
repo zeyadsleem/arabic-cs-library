@@ -1,5 +1,5 @@
 ---
-title: "الحلقة كاملة، من طرف إلى طرف"
+title: "The Whole Loop, End to End (الحلقة كاملة، من طرف إلى طرف)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/capstone-the-whole-loop-end-to-end"
 ---

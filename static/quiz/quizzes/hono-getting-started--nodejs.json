@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/nodejs",
+  "title": "Node.js",
+  "version": 1,
+  "questions": [
+    {
+      "id": "graceful-shutdown",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يظهر إغلاق الخادم بأناقة في دليل Node.js ولا يظهر في دليل Bun أو Deno؟",
+      "options": [
+        "لأن Bun وDeno لا يدعمان إشارتي SIGINT وSIGTERM إطلاقًا",
+        "لأن @hono/node-server يفتقد دالة close في مثيل الخادم",
+        "لأن Hono يتولى الإغلاق تلقائيًا في Node.js دون كود منك",
+        "لأن serve() يُرجع مثيل خادم node:http لك"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«serve() يلفّ node:http الوحدة ويُرجع مثيل الخادم الأساسي، لذا فإن إغلاقه يعود إليك»، بينما Bun وDeno «معالجات Fetch أصليًا (natively) ويديران الخادم بأنفسهما»."
+    },
+    {
+      "id": "node-websocket",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يُفعَّل WebSocket على @hono/node-server؟",
+      "options": [
+        "بتركيب وسيط ws مدمج على كل مسار في التطبيق",
+        "بإنشاء WebSocketServer بـ noServer وتمريره إلى serve",
+        "باستخدام Deno.serve مع خيار websocket داخل serve",
+        "بتثبيت @hono/node-ws وتمرير التطبيق إلى upgradeWebSocket"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«دعم WebSocket مُدمج في @hono/node-server»، فيُنشأ WebSocketServer({ noServer: true }) ويُمرَّر إلى serve في خيار websocket، و@hono/node-ws مهمَل."
+    },
+    {
+      "id": "static-root-cwd",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا قد يفشل serveStatic({ root: './' }) عند تشغيل الخادم من دليل آخر؟",
+      "options": [
+        "لأن root يُحلّ نسبةً إلى process.cwd()",
+        "لأن serveStatic يقرأ الملفات مرة واحدة عند بدء التشغيل",
+        "لأن root لا يقبل المسارات النسبية إلا في وضع التطوير",
+        "لأن root يحتاج مسارًا مطلقًا منذ الإصدار 18 من Node.js"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ root يحلّ الخيار المسارات بشكل نسبي إلى دليل العمل الحالي (process.cwd())»، ولحلّ ثابت يُستخدم fileURLToPath(new URL('./', import.meta.url))."
+    },
+    {
+      "id": "raw-node-apis",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تصل إلى واجهات Node.js الخام مثل عنوان الاتصال البعيد؟",
+      "options": [
+        "من c.env.node الذي يمرّره @hono/node-server تلقائيًا",
+        "من globalThis.server داخل المعالج بعد serve(app)",
+        "من c.req.raw.socket الذي يوفّره Hono على Node.js",
+        "من c.env.incoming وc.env.outgoing"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكنك الوصول إلى واجهات Node.js من c.env.incoming و c.env.outgoing»، بعد ربط نوع HttpBindings في Bindings، فيُقرأ c.env.incoming.socket.remoteAddress."
+    }
+  ]
+}

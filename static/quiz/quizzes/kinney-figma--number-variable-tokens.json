@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/number-variable-tokens",
+  "title": "Using Variables for Tokens (استخدام المتغيّرات للرموز)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "num-ex",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التمرين المقترح في نهاية الصفحة؟",
+      "options": [
+        "فعل شيء مشابه لمتغيّرات border radius وborder width",
+        "إنشاء مكتبة جديدة للرموز ونشرها لكل الفريق",
+        "تصدير الرموز",
+        "حذف المتغيّرات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هل يمكنك فعل شيء مشابه لمتغيّرات **border radius** و**border width**؟»"
+    },
+    {
+      "id": "num-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي سننشئه لأغراض الدرس؟",
+      "options": [
+        "مكتبة أيقونات",
+        "مكوّن زر",
+        "لوحة ألوان كاملة",
+        "مجموعة محدودة من الرموز"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«بالنسبة إلى أغراضنا، سننشئ مجموعة محدودة من **tokens (الرموز)**.»"
+    }
+  ]
+}

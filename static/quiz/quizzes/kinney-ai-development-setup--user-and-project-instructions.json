@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/user-and-project-instructions",
+  "title": "User and Project Instructions (تعليمات المستخدم والمشروع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "upi-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يقرأ Claude Code ملف `CLAUDE.md`؟",
+      "options": [
+        "عند نهاية الجلسة",
+        "في بداية كل جلسة",
+        "مرة كل ساعة",
+        "عند كل رسالة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يقرأ Claude Code ملف Markdown اسمه `CLAUDE.md` في بداية كل جلسة.»"
+    },
+    {
+      "id": "upi-nested",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُحمَّل ملفات `CLAUDE.md` التابعة؟",
+      "options": [
+        "لا تُحمَّل أبدًا ولا تدخل السياق على الإطلاق",
+        "بعد كل أمر صدفي يشغّله الوكيل",
+        "في بداية كل جلسة قبل أي عمل",
+        "عند الطلب حين يقرأ Claude ملفات في تلك المجلدات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أما ملفات `CLAUDE.md` التابعة فتُحمَّل عند الطلب، حين يقرأ Claude ملفات في تلك المجلدات، فهي ليست كلها حاضرة أثناء التخطيط الأولي أو الاستكشاف بـ Bash وحده.»"
+    }
+  ]
+}

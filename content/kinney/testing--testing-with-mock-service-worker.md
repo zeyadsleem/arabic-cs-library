@@ -1,5 +1,5 @@
 ---
-title: "عامل الخدمة المُحاكى (Mock Service Worker)"
+title: "Mock Service Worker (عامل الخدمة المُحاكى)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-with-mock-service-worker"
 ---

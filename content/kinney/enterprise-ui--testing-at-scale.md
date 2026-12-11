@@ -1,5 +1,5 @@
 ---
-title: "استراتيجية الاختبار للتطبيقات الكبيرة"
+title: "Testing Strategy for Large Applications (استراتيجية الاختبار للتطبيقات الكبيرة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/testing-at-scale"
 ---

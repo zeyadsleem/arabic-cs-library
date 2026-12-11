@@ -1,5 +1,5 @@
 ---
-title: "توليد مخططات Zod من OpenAPI"
+title: "Generating Zod Schemas from OpenAPI (توليد مخططات Zod من OpenAPI)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/generating-zod-openapi"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/getting-started/basic-usage",
+  "title": "الاستخدام الأساسي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الدعم المدمج في Better Auth؟",
+      "options": [
+        "LDAP وActive Directory فقط",
+        "البريد وكلمة المرور والدخول الاجتماعي",
+        "الشهادات الرقمية ومفاتيح SSH فقط",
+        "التفويض بلا مصادقة إطلاقًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يوفّر Better Auth دعمًا مدمجًا للمصادقة عبر البريد الإلكتروني وكلمة المرور ومزوّدي الدخول الاجتماعي مثل Google وGitHub وApple، ويمكن توسيعه بالإضافات."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُفعّل المصادقة بالبريد وكلمة المرور؟",
+      "options": [
+        "plugins.enabled",
+        "advanced.enabled",
+        "socialProviders.enabled",
+        "emailAndPassword.enabled"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لتفعيل المصادقة بالبريد الإلكتروني وكلمة المرور تُضاف emailAndPassword إلى إعدادات betterAuth وتُضبط enabled على true."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الدالة المستخدمة للتسجيل؟",
+      "options": [
+        "signUp.email",
+        "updateUser",
+        "signIn.social",
+        "getSession"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "لتسجيل مستخدم جديد تُستدعى طريقة العميل signUp.email مع معلومات المستخدم، فتعيد data وerror بحسب النتيجة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحدّ الأدنى لكلمة المرور افتراضيًّا؟",
+      "options": [
+        "بلا حدّ",
+        "اثنا عشر محرفًا",
+        "ثمانية محارف",
+        "أربعة محارف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "في مثال التسجيل يُذكر أن كلمة المرور لا بد أن تكون ثمانية محارف على الأقل افتراضيًّا، وأن callbackURL اختياري للتوجيه بعد التحقّق."
+    }
+  ]
+}

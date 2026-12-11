@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/secure-headers",
+  "title": "Secure Headers Middleware (وسيط الرؤوس الآمنة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mute-headers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تكتم ترويسة أمان لا تريدها؟",
+      "options": [
+        "بضبط خيارها على false",
+        "بتمرير سلسلة فارغة مكان اسمها",
+        "بحذف الترويسة من الاستجابة بعد الوسيط",
+        "بتركيب الوسيط على مسار واحد فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك كتم الترويسات (headers) غير الضرورية بضبطها على false»، كما في secureHeaders({ xFrameOptions: false, xXssProtection: false })."
+    },
+    {
+      "id": "order-matters",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إذا ركّبت secureHeaders ثم poweredBy بعده؟",
+      "options": [
+        "تُحذف ترويسة X-Powered-By",
+        "يرفض Hono ترتيب الوسيطين معًا",
+        "تُضاف X-Powered-By وتبقى ترويسات الأمان كلها",
+        "يُعاد ترتيب الوسيطين تلقائيًا عند البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المثالان يوضحان أن الترتيب يحدد النتيجة: secureHeaders ثم poweredBy فيُحذف X-Powered-By، وعكسه فيُضاف، ولهذا «يرجى توخي الحذر بشأن ترتيب المواصفة»."
+    },
+    {
+      "id": "nonce",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تربط قيمة nonce في وسم script بسياسة CSP؟",
+      "options": [
+        "بتمرير nonce إلى app.use كوسيط ثانٍ",
+        "بإضافة NONCE إلى scriptSrc",
+        "بتعيين nonce نصًا عشوائيًا في كل معالج",
+        "بتعطيل contentSecurityPolicy ليعمل nonce"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يُستورد NONCE من hono/secure-headers ويوضع في scriptSrc، ثم يُقرأ c.get('secureHeadersNonce') في الوسم، أو يُولَّد بـ ContentSecurityPolicyOptionHandler مخصّص."
+    },
+    {
+      "id": "permissions-policy",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يعني camera: false في خيار permissionsPolicy؟",
+      "options": [
+        "تُترجم إلى camera=none في الترويسة",
+        "تُترجم إلى camera=(self) في الترويسة",
+        "تمنع الوسيط من إضافة الترويسة كاملة",
+        "تُحذف الكاميرا من قائمة الخيارات المفحوصة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أمثلة الصفحة تبيّن الترجمة: camera: false تصير camera=none، وmicrophone: true تصير microphone=*، وfullscreen: ['self'] تصير fullscreen=(self)."
+    }
+  ]
+}

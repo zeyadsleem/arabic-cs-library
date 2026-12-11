@@ -1,5 +1,5 @@
 ---
-title: "الخطّافات عمليًا"
+title: "Hooks in Practice (الخطّافات عمليًا)"
 ---
 
 قد ينجح خطّاف في طرفيتك ومع ذلك يفشل حيث يهم الأمر: داخل وكيل فرعي، أو في نمط صلاحيات مختلف، أو بعد ترقية المنصة، أو على المدخل الوحيد الذي لم تجرّبه. يفترض هذا الدرس أنك قرأت [الخطّافات](https://stevekinney.com/courses/ai-development-setup/hooks) و[كتابة خطّافات جيدة](https://stevekinney.com/courses/ai-development-setup/writing-good-hooks).

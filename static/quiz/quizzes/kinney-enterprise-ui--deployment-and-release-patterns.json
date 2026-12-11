@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/deployment-and-release-patterns",
+  "title": "Deployment and Release Patterns (أنماط النشر والإطلاق)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rel-cache",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ترويسة تخزين تحصل عليها الأصول المجزّأة المحتوى؟",
+      "options": [
+        "`max-age=31536000, immutable`",
+        "`no-store, no-cache`",
+        "`must-revalidate` فقط",
+        "`max-age=0` مع `must-revalidate`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحصل الأصول المجزّأة على `max-age=31536000, immutable`.»"
+    },
+    {
+      "id": "rel-canary",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نسبة المرور التي تُوجَّه إلى الإصدار الجديد في النشر التدريجي؟",
+      "options": [
+        "100%",
+        "لا شيء",
+        "1% أو 5% أو 10%",
+        "50%"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وجّه نسبة صغيرة—1% أو 5% أو 10%—إلى الإصدار الجديد.»"
+    }
+  ]
+}

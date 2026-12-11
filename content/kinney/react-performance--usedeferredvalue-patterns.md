@@ -1,5 +1,5 @@
 ---
-title: "أنماط useDeferredValue"
+title: "useDeferredValue Patterns (أنماط useDeferredValue)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/usedeferredvalue-patterns"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "وكلاء Cursor الفرعيون"
+title: "Cursor Subagents (وكلاء Cursor الفرعيون)"
 ---
 
 [الوكلاء الفرعيون في Cursor](https://cursor.com/docs/subagents) وكلاء متخصصون لهم سياقهم الخاص. ويستطيعون العمل في المحرّر وواجهة سطر الأوامر ووكلاء السحابة.

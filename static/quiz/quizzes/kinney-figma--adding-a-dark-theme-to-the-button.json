@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/adding-a-dark-theme-to-the-button",
+  "title": "Adding a Dark Mode (إضافة الوضع الداكن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dark-modes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم وضعًا لكل مجموعة في خطّتي Professional وOrganization؟",
+      "options": [
+        "أربعة أوضاع",
+        "40 وضعًا",
+        "عشرة أوضاع",
+        "وضعان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك الحصول على ما يصل إلى أربعة أوضاع لكل مجموعة في خطّتي Professional وOrganization، ثم ما يصل إلى 40 في خطة Enterprise.»"
+    },
+    {
+      "id": "dark-free",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل أوضاع المتغيّرات متاحة في الخطة المجانية؟",
+      "options": [
+        "نعم للقراءة فقط",
+        "نعم لوضعين فقط",
+        "نعم، في كل الخطط بلا استثناء",
+        "لا، فهي تتطلّب خطة مدفوعة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أوضاع Figma غير متاحة في خطتها المجانية.»"
+    }
+  ]
+}

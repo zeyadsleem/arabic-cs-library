@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-write-the-ci-workflow-from-scratch",
+  "title": "Lab (مختبر: اكتب سير عمل CI من الصفر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lwc-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا يشحن مشروع Shelf الأولي؟",
+      "options": [
+        "الاختبارات",
+        "ملف الإعداد",
+        "ملفات سير العمل",
+        "الحزم"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا يشحن مشروع Shelf الأولي ملفات سير العمل. مهمتك في هذا المختبر هي كتابتها من الصفر، باستخدام سطح الأوامر الحالي مصدرًا للحقيقة.»"
+    },
+    {
+      "id": "lwc-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسار ملف سير العمل المطلوب؟",
+      "options": [
+        "`package.json`",
+        "`.github/workflows/main.yml`",
+        "`playwright.config.ts`",
+        "`.gitlab-ci.yml`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أنشئ `.github/workflows/main.yml` في مستودع Shelf، وتنقّل في كل مهمة مع إبقاء هذا الدرس مفتوحًا بجانبك.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/passing-dispatch-and-context",
+  "title": "Passing Dispatch and Context (تمرير dispatch واستخدام Context)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pdc-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدأ تمرير `dispatch` عادةً؟",
+      "options": [
+        "بتمريرها عبر أربعة مكوّنات",
+        "بتخزينها عالميًا",
+        "بتمريرها نزولًا مستوى واحد فقط",
+        "بحذفها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«بنيت تطبيق React بحجم معقول باستخدام TypeScript، وفي مرحلة ما بدأت تمرّر دوال dispatch عبر عدّة طبقات من المكوّنات.»"
+    },
+    {
+      "id": "pdc-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي حلّ تنتقل الرحلة؟",
+      "options": [
+        "حلّ بلا أنواع",
+        "حلّ يعتمد على props أكثر",
+        "حلّ يعتمد على التخزين المحلي",
+        "حلّ نظيف مكتوب الأنواع يعتمد على Context"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«سنمرّ معًا على رحلة إعادة الهيكلة من دوال dispatch المنقولة عبر الخصائص (prop drilling) إلى حلٍّ نظيف ومكتوب الأنواع يعتمد على Context.»"
+    }
+  ]
+}

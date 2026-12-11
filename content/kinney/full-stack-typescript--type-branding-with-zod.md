@@ -1,5 +1,5 @@
 ---
-title: "وسم الأنواع مع Zod"
+title: "Type Branding with Zod (وسم الأنواع مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-branding-with-zod"
 ---

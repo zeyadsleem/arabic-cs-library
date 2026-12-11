@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-promises",
+  "title": "Testing Promises (اختبار الوعود)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tp-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُتحقق من قيمة وعد مُحلّ عادةً؟",
+      "options": [
+        "باستخدام اللقطات",
+        "باستخدام المؤقّتات",
+        "باستخدام `try/catch`",
+        "باستخدام `async` و`await`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في Vitest، يتم ذلك عادةً باستخدام `async` و`await` أو بإعادة»"
+    },
+    {
+      "id": "tp-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعيد دالة `fetchBandData`؟",
+      "options": [
+        "بينما تعيد دالّة نداء تُستدعى عند كلّ تغيير",
+        "مصفوفة من الأغاني تُعاد مباشرة بلا وعد",
+        "كائنًا يحمل رسالة خطأ فقط عند الفشل",
+        "وعدًا يُحلّ ببيانات الفرقة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في هذا المثال، تعيد دالة `fetchBandData` وعدًا يُحلّ ببيانات الفرقة الموسيقية.»"
+    }
+  ]
+}

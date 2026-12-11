@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/tag-and-step-annotate-the-shelf-suite-solution"
 ---

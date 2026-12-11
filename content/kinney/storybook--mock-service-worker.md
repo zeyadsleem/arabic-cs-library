@@ -1,5 +1,5 @@
 ---
-title: "التكامل مع Mock Service Worker"
+title: "Integration with Mock Service Worker (التكامل مع Mock Service Worker)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/mock-service-worker"
 ---

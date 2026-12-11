@@ -1,5 +1,5 @@
 ---
-title: "موازن الحِمل: من يستلم الطلب التالي"
+title: "Load balancer algorithms and health checks (موازن الحِمل: من يستلم الطلب التالي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=1000s"
 ---

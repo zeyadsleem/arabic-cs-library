@@ -1,5 +1,5 @@
 ---
-title: "كتابة تعليمات جيدة"
+title: "Writing Good Instructions (كتابة تعليمات جيدة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/instructions-that-wire-the-agent-in"
 ---

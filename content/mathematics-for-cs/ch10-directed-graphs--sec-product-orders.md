@@ -1,10 +1,10 @@
 ---
-title: "ترتيبات الجداء"
+title: "10.9 Product Orders (ترتيبات الجداء)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# ترتيبات الجداء
+# 10.9 Product Orders (ترتيبات الجداء)
 
 أخذ جداء علاقتين طريقة مفيدة لبناء علاقات جديدة من علاقات قديمة.
 

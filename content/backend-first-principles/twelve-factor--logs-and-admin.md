@@ -1,5 +1,5 @@
 ---
-title: "logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة"
+title: "Logs as a stream, admin as one-off (logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=4800s"
 ---

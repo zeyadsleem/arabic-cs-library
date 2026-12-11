@@ -1,5 +1,5 @@
 ---
-title: "خصائص الأداء في useLayoutEffect"
+title: "Performance Characteristics of useLayoutEffect (خصائص الأداء في useLayoutEffect)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/uselayouteffect-performance"
 ---

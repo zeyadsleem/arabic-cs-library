@@ -1,5 +1,5 @@
 ---
-title: "تمرين: تخزين سرّ واسترجاعه في Lambda"
+title: "Exercise: Store and Retrieve a Secret in Lambda (تمرين: تخزين سرّ واسترجاعه في Lambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/secrets-in-lambda-exercise"
 ---

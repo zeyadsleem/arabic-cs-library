@@ -1,0 +1,39 @@
+{
+  "id": "ostep/cpu-sched-multi/index",
+  "title": "Chapter 10 Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "multi-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقدّم هذا الفصل؟",
+      "options": [
+        "أساسيات الجدولة على المعالجات المتعددة",
+        "أمن الشبكات",
+        "أساسيات الذاكرة الافتراضية",
+        "نظم الملفات الموزّعة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقدّم هذا الفصل أساسيات»"
+    },
+    {
+      "id": "multi-issue",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أبرز صعوبة مع مجيء أكثر من CPU واحد؟",
+      "options": [
+        "أن التطبيق النمطي لا يستخدم إلا CPU واحدًا",
+        "أن الملفات تتلف",
+        "أن الذاكرة تصبح أبطأ",
+        "أن الشبكة تنقطع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأبرزها أن التطبيق النمطي (أي program (البرنامج) C كتبته أنت) لا يستخدم إلا»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-asynchronous-errors",
+  "title": "Testing Asynchronous Errors (اختبار الأخطاء غير المتزامنة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tae-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مطابق يوفّره Vitest لاختبار وعد مرفوض؟",
+      "options": [
+        "`.rejects`",
+        "`.catch`",
+        "`.throws`",
+        "`.resolves`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفر Vitest مطابق `.rejects` لاختبار ما إذا كان وعد ما مرفوضًا بخطأ.»"
+    },
+    {
+      "id": "tae-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا `.rejects` مفيد؟",
+      "options": [
+        "يحوّل الوعود إلى دوالّ متزامنة داخل الاختبار",
+        "يقلّل زمن تنفيذ الاختبارات غير المتزامنة في الملفّ",
+        "بينما يفحص الأخطاء المتزامنة فقط ويترك غير المتزامنة",
+        "يفحص الأخطاء غير المتزامنة دون كتل `try/catch`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«هذه طريقة موجزة لفحص الأخطاء غير المتزامنة دون الحاجة إلى كتل `try/»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "ما هو S3؟"
+title: "What is S3? (ما هو S3؟)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/what-is-s3"
 ---

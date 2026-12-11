@@ -1,0 +1,39 @@
+{
+  "id": "ostep/vm-freespace/index",
+  "title": "Chapter 17 Free-Space Management (الفصل 17: إدارة المساحة الحرة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vf-topic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجانب الذي يناقشه هذا الفصل؟",
+      "options": [
+        "بناء المعالجات",
+        "إدارة المساحة الحرة",
+        "الأقفال",
+        "الجدولة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«سواء أكان مكتبة malloc (تدير صفحات كومة process (العملية) ما) أم»"
+    },
+    {
+      "id": "vf-paging",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عند أي مفهوم تصير إدارة المساحة الحرة سهلة؟",
+      "options": [
+        "التزامن",
+        "الاستمرارية",
+        "التقطيع",
+        "الترقيم الصفحي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«كما سنرى حين نناقش مفهوم»"
+    }
+  ]
+}

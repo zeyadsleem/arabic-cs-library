@@ -1,5 +1,5 @@
 ---
-title: "تحديد أنواع الترويسات وملفات تعريف الارتباط"
+title: "Typing Headers and Cookies (تحديد أنواع الترويسات وملفات تعريف الارتباط)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typing-headers-and-cookies-in-express"
 ---

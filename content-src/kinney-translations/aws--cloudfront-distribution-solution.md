@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 ---
 
 هذا هو الحل الكامل لـ[تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise). وكل أمر معروض مع ناتجه المتوقع.

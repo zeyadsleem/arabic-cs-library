@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-type-level-programming",
+  "title": "Type-Level Programming (البرمجة على مستوى الأنواع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tlp-react",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ردّ الفعل الطبيعي إن جعلك الدرس ترغب في البكاء؟",
+      "options": [
+        "أن ذلك ردّ فعل طبيعي",
+        "أن الأنواع معطّلة",
+        "أنك أخطأت في الإعداد",
+        "أن المشروع تالف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مرحبًا بك في العمق (deep end) of TypeScript. إذا جعلك أي شيء في هذا الدرس ترغب في البكاء، فذلك على الأرجح ردّ فعل طبيعي.»"
+    },
+    {
+      "id": "tlp-turing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُوصف نظام أنواع TypeScript؟",
+      "options": [
+        "بينما بأنه مجرّد طبقة تعليقات على JavaScript",
+        "بأنه غير قابل للتوسيع خارج المكتبة",
+        "بأنه محدود لا يقبل الحلقات",
+        "بأنه كامل (Turing complete)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نظام أنواع TypeScript كامل (Turing complete)، مما يعني أنه يمكنك نظريًا حساب أي شيء على مستوى الأنواع — ضمن حدود التكرار (recursion limits)، بالطبع.»"
+    }
+  ]
+}

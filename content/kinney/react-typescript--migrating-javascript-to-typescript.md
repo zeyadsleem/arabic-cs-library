@@ -1,5 +1,5 @@
 ---
-title: "ترحيل تطبيق React من JavaScript إلى TypeScript"
+title: "Migrating a React App from JS to TS (ترحيل تطبيق React من JavaScript إلى TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/migrating-javascript-to-typescript"
 ---

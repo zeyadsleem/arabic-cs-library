@@ -1,5 +1,5 @@
 ---
-title: "ترحيب"
+title: "Welcome (ترحيب)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

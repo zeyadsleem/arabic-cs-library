@@ -1,5 +1,5 @@
 ---
-title: "جلب البيانات باستخدام `useState` و`useEffect`"
+title: "Fetching Data with useState and useEffect (جلب البيانات باستخدام `useState` و`useEffect`)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/fetching-data-usestate"
 ---

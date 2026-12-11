@@ -1,5 +1,5 @@
 ---
-title: "التنظيف والمهل والإشارة الثانية"
+title: "Cleanup, timeouts and the second signal (التنظيف والمهل والإشارة الثانية)"
 ---
 
 ## A ceiling on waiting: thirty seconds or sixty (سقف للانتظار: ثلاثون ثانية أم ستون)

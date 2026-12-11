@@ -1,5 +1,5 @@
 ---
-title: "استراتيجيات الزمن الحقيقي على نطاق واسع"
+title: "Real-Time at Scale Strategies (استراتيجيات الزمن الحقيقي على نطاق واسع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/real-time-scale-strategies"
 ---

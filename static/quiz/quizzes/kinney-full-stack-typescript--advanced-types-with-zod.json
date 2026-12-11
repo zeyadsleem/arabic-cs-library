@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/advanced-types-with-zod",
+  "title": "Advanced Types with Zod (أنواع متقدمة مع Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zod-strict",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقاربة المفضّلة في v4 بدل `.strict()` و`.passthrough()`؟",
+      "options": [
+        "استخدام `.merge()` بدلًا من كليهما في كل مخطط",
+        "استخدام `z.any()` في كل مكان",
+        "استخدام البانيين `z.strictObject` و`z.looseObject`",
+        "حذف المخطط كليًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ما زال `.strict()` و`.passthrough()` يعملان، لكن المقاربة المفضّلة هي استخدام البانيين على المستوى الأعلى `z.strictObject({...})` و`z.looseObject({...})` عند تعريف مخططات ج»"
+    },
+    {
+      "id": "zod-never",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني رؤية `z.never()`؟",
+      "options": [
+        "أن تلك الخاصية لا يمكن أن توجد بصورة صالحة أبدًا",
+        "أن الحقل نصي فقط",
+        "أن المخطط فارغ تمامًا بلا أي حقول فيه إطلاقًا",
+        "أن القيمة اختيارية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإذا رأيت `z.never()`، فذلك الخاصية لا يمكن أن توجد بصورة صالحة *أبدًا*.»"
+    }
+  ]
+}

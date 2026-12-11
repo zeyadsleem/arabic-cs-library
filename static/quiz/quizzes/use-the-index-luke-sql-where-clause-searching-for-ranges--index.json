@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges/index",
+  "title": "Searching for Ranges (البحث عن النطاقات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "range-ops",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن لمعاملات عدم التساوي استخدام الفهارس؟",
+      "options": [
+        "نعم، تماماً كما يفعل معامل التساوي",
+        "فقط في Oracle",
+        "فقط مع `between`",
+        "لا، أبداً في أي قاعدة بيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن لـ**inequality operators (معاملات عدم التساوي)** مثل `<` و`>` و`between` أن تستخدم الفهارس تماماً كما يفعل معامل التساوي»"
+    }
+  ]
+}

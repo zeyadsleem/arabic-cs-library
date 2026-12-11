@@ -1,5 +1,5 @@
 ---
-title: "بناء لعبة «خمّن الرقم» باستخدام Vitest"
+title: "Building a Guess the Number Game with Vitest (بناء لعبة «خمّن الرقم» باستخدام Vitest)"
 ---
 
 ## Building a “Guess the Number” Game Using Test-Driven Development with Vitest (بناء لعبة «خمّن الرقم» باستخدام التطوير الموجّه بالاختبارات مع Vitest)

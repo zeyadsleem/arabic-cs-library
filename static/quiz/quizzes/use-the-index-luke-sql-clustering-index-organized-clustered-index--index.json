@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-clustering-index-organized-clustered-index/index",
+  "title": "Index-Organized Tables and Clustered Indexes (الجداول المنظَّمة بالفهرس والفهارس العنقودية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-term",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسمٍ تسمّي Oracle الجدول الذي يُخزَّن في الفهرس نفسه؟",
+      "options": [
+        "الجداول المنظَّمة بالفهرس (IOT)",
+        "جداول الكومة",
+        "الفهارس المُدمجة",
+        "الجداول العنقودية (cluster)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتسمّي قاعدة بيانات Oracle هذا المفهوم **index-organized tables (الجداول المنظَّمة بالفهرس، IOT)»"
+    },
+    {
+      "id": "heap-need",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "إذا وُضعت جميع الأعمدة في الفهرس، فما السؤال الذي يطرحه القسم؟",
+      "options": [
+        "لماذا نحتاج إلى جدول الكومة أصلًا",
+        "كيف نُلغي التكرار",
+        "كيف نُسرّع الإدراج",
+        "لماذا نحتاج إلى الفهرس أصلًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فقد تتساءل عن سبب حاجتنا إلى جدول الكومة أصلاً.»"
+    }
+  ]
+}

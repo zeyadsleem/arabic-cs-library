@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/figma-in-storybook",
+  "title": "Figma in Storybook (Figma في Storybook)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fis-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا نتكامل مع Figma؟",
+      "options": [
+        "لنرى ما ننفّذه في المكان نفسه الذي نراجع فيه التنفيذ",
+        "لننشر التطبيق من Figma مباشرة إلى بيئة الإنتاج",
+        "لنختبر القصص في Figma قبل كلّ نشر للمكوّنات",
+        "لنصمّم المكوّنات من الصفر في Figma قبل البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في كثير من الأحيان يكون جميلًا أن نرى ما ننفّذه في المكان نفسه الذي نراجع فيه تنفيذنا. فإن كنت تستخدم Figma، فيمكنك التكامل مع قصصك لتجعل حياتك أسهل قليلًا.»"
+    },
+    {
+      "id": "fis-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوتان المذكورتان؟",
+      "options": [
+        "زر Edit ثم Duplicate",
+        "زر Share ثم Copy Link",
+        "زر Export ثم Save",
+        "زر File ثم New"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«انتقل إلى Figma وانقر على زر **Share** نحو اليمين في شريط الأدوات، ثم اختر **Copy Link**.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "Comlink: واجهة RPC لعمال الويب"
+title: "Comlink (Comlink: واجهة RPC لعمال الويب)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/comlink"
 ---

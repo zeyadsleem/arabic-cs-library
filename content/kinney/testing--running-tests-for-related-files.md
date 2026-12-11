@@ -1,5 +1,5 @@
 ---
-title: "تشغيل اختبارات الملفات ذات الصلة فقط"
+title: "Only Running Tests For Related Files (تشغيل اختبارات الملفات ذات الصلة فقط)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/running-tests-for-related-files"
 ---

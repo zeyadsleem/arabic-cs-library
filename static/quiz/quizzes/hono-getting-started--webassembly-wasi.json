@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/webassembly-wasi",
+  "title": "WebAssembly (w/ WASI) (مع WASI)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-wasi",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يضيفه WASI إلى WebAssembly الأساسي؟",
+      "options": [
+        "مترجمًا يحوّل JavaScript إلى ملفات wasm",
+        "طبقة شبكة تعمل داخل المتصفح دون خادم",
+        "وصولًا إلى نظام الملفات والمآخذ وغيرها",
+        "نظام أنواع يمنع الأخطاء وقت الترجمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "WebAssembly الأساسي لا يملك وصولًا إلى نظام الملفات المحلي أو المقابس، وWASI تتدخل لتمكين تعريف منصة ضمن أعباء عمل WebAssembly، فيعمل Hono على تلك البيئات."
+    },
+    {
+      "id": "tooling-roles",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما وظيفة componentize-js؟",
+      "options": [
+        "يشغّل مكونات WebAssembly في Node.js والمتصفح",
+        "يبني الأنواع من واجهات WIT فقط",
+        "يجمع ملفات المشروع في حزمة واحدة",
+        "يحوّل وحدات ES إلى مكونات WebAssembly"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الأدوات كما تسردها الصفحة: StarlingMonkey فرع من SpiderMonkey يُترجم إلى WebAssembly، و، وjco يبني المكونات ويولّد الأنواع ويشغّلها."
+    },
+    {
+      "id": "module-type",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يجب ضبطه لضمان استخدام المشروع لوحدات ES؟",
+      "options": [
+        "لا شيء، فالأدوات تكتشف النوع من الامتداد",
+        "type على module وmodule على nodenext",
+        "type على commonjs وmodule على esnext في tsconfig",
+        "target على es5 وحذف tsconfig كليًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ويُضبط compilerOptions.module على \"nodenext\" في tsconfig.json."
+    },
+    {
+      "id": "bundling-need",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يُستخدم rolldown في هذا الإعداد؟",
+      "options": [
+        "لأن Hono لا يعمل إلا بعد تصغير الشيفرة",
+        "لأن componentize-js يقبل ملفًا واحدًا",
+        "لأن jco يرفض المشاريع غير المجمَّعة",
+        "لأن rolldown هو وقت تشغيل ملفات wasm الوحيد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فيُستخدم rolldown بملف إعداد يُخرِج dist/component.js ويستثني /wasi:.*/."
+    }
+  ]
+}

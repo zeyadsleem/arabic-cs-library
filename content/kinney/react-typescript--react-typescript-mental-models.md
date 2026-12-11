@@ -1,5 +1,5 @@
 ---
-title: "النماذج الذهنية لـ React مع TypeScript"
+title: "React 19 + TypeScript Mental Models (النماذج الذهنية لـ React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/react-typescript-mental-models"
 ---

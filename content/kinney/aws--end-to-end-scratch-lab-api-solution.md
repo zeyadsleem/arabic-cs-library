@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-solution"
 ---
@@ -252,7 +252,7 @@ aws lambda add-permission \
   --region us-east-1
 ```
 
-فعّل CORS على الـAPI:
+فعّل CORS على الـ API:
 
 ```bash
 aws apigatewayv2 update-api \
@@ -289,7 +289,7 @@ curl -sS -X DELETE https://api.example.com/notes/note-1 \
 
 ## 7. Connect the Frontend (7. ربط الواجهة الأمامية)
 
-استنسخ Scratch Lab ووجّهه إلى الـAPI الخاص بك:
+استنسخ Scratch Lab ووجّهه إلى الـ API الخاص بك:
 
 ```bash
 git clone https://github.com/stevekinney/scratch-lab.git

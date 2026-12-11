@@ -14,6 +14,14 @@
 // renders, the anchor disappears, and the table of contents loses an entry.
 // Nothing else in the toolchain notices.
 //
+// Two more places a page carries its structure were invisible to this checker
+// until they were added: the frontmatter `title:` and HTML `<h1>`-`<h6>` tags.
+// frontend-architecture writes every heading as `<h2 id="resources">` and has no
+// `#` heading at all, so it used to report "0 headings" and pass while all 86 of
+// its headings were Arabic-only. Titles matter for the same reason: a page whose
+// headings were converted but whose `title:` was not still shows Arabic alone in
+// the nav and the browser tab.
+//
 // This is a shape check, not a translation check. It says a heading has no
 // Latin run in it, or that a line matches a source heading but is not marked as
 // one. Whether the English is the right English is still the reviewer's call.
@@ -55,6 +63,36 @@ const sourceRoot = path.join(root, 'content-src');
 const LATIN = /[A-Za-z]/;
 const ARABIC = /[\u0600-\u06FF]/;
 const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
+// HTML headings, possibly more than one on a line.
+const HTML_HEADING = /<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi;
+const HTML_OPEN = /<h([1-6])\b([^>]*)>/i;
+
+// Inline code spans on one line, as [start, end) pairs. A tag written inside
+// backticks is being quoted, not used: `the <h1>` in a sentence about markup is
+// prose, and treating it as a heading makes the scan run on to a closing tag it
+// may never find, swallowing the rest of the page including the fences in it.
+function codeSpans(line) {
+  const spans = [];
+  let i = 0;
+  while (i < line.length) {
+    if (line[i] !== '`') {
+      i += 1;
+      continue;
+    }
+    let run = 0;
+    while (line[i + run] === '`') run += 1;
+    const fence = '`'.repeat(run);
+    const close = line.indexOf(fence, i + run);
+    if (close === -1) break;
+    spans.push([i, close + run]);
+    i = close + run;
+  }
+  return spans;
+}
+
+function insideCodeSpan(line, index) {
+  return codeSpans(line).some(([start, end]) => index >= start && index < end);
+}
 // A fence can sit at any indent: inside a list item it is four spaces in, and a
 // scan that only accepts up to three reads the code inside it as page structure.
 // mit-6100l alone carries hundreds of Python comments that way.
@@ -105,9 +143,21 @@ function scan(file) {
 function scanText(text) {
   const lines = text.split('\n');
   let i = 0;
+  let title = null;
   if (lines[0] === '---') {
     i = 1;
-    while (i < lines.length && lines[i] !== '---') i += 1;
+    for (; i < lines.length && lines[i] !== '---'; i += 1) {
+      const match = /^title:[ \t]*(.*)$/.exec(lines[i]);
+      if (!match || title) continue;
+      let value = match[1].trim();
+      if (
+        (value.startsWith('"') && value.endsWith('"')) ||
+        (value.startsWith("'") && value.endsWith("'"))
+      ) {
+        value = value.slice(1, -1);
+      }
+      title = { line: i + 1, text: value };
+    }
     i += 1;
   }
   let fence = null;
@@ -126,10 +176,55 @@ function scanText(text) {
       continue;
     }
     const match = HEADING.exec(line);
-    if (match) headings.push({ line: i + 1, level: match[1].length, text: match[2] });
-    else body.push({ line: i + 1, text: line });
+    if (match) {
+      headings.push({ line: i + 1, level: match[1].length, text: match[2] });
+      continue;
+    }
+    // HTML headings count as headings: a page can carry all of its structure
+    // this way and no `#` line at all. The text may wrap onto following lines,
+    // so the scan runs to the closing tag rather than stopping at the newline,
+    // and the `id` is kept: it is what pairs a heading with its base copy.
+    const open = HTML_OPEN.exec(line);
+    if (open && !insideCodeSpan(line, open.index)) {
+      const level = Number(open[1]);
+      const idMatch = /\bid\s*=\s*["']([^"']+)["']/.exec(open[2] || '');
+      const close = new RegExp(`</h${level}\\s*>`, 'i');
+      let rest = line.slice(open.index + open[0].length);
+      const parts = [];
+      let last = i;
+      let closed = false;
+      for (;;) {
+        const end = close.exec(rest);
+        if (end) {
+          parts.push(rest.slice(0, end.index));
+          rest = rest.slice(end.index + end[0].length);
+          closed = true;
+          break;
+        }
+        parts.push(rest);
+        last += 1;
+        if (last >= lines.length) break;
+        rest = lines[last];
+      }
+      const inner = parts.join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (inner) {
+        headings.push({
+          line: i + 1,
+          level,
+          text: inner,
+          html: true,
+          ...(idMatch ? { id: idMatch[1] } : {}),
+        });
+      }
+      if (closed) {
+        i = last;
+        if (rest.trim()) body.push({ line: last + 1, text: rest });
+      }
+      continue;
+    }
+    body.push({ line: i + 1, text: line });
   }
-  return { headings, body };
+  return { headings, body, title };
 }
 
 function sourceHeadings(course, relPath) {
@@ -170,12 +265,37 @@ function arabicLetters(text) {
   return text.replace(/[^\u0600-\u06FF]/g, '');
 }
 
-/** Headings of a file at a git revision, or null when the file did not exist. */
-function headingsAtRef(ref, file) {
+/** How much Arabic a heading carries, in letters. */
+function arabicCount(text) {
+  return (text.match(/[\u0600-\u06FF]/g) || []).length;
+}
+
+/** How much Latin a heading carries, in letters. */
+function latinCount(text) {
+  return (text.match(/[A-Za-z]/g) || []).length;
+}
+
+/**
+ * A heading may have its Arabic re-worded: an agent who finds the wrong term has
+ * to be able to fix it. What it may not do is lose Arabic, or lose the English it
+ * already had. Counting letters rather than matching the old string is what lets
+ * a correction through while still failing a heading that was gutted.
+ */
+function keepsBothLanguages(before, now) {
+  return arabicCount(now) >= arabicCount(before) && latinCount(now) >= latinCount(before);
+}
+
+/** A page as it stood at a git revision, or null when the file did not exist. */
+function scanAtRef(ref, file) {
   const shown = spawnSync('git', ['show', `${ref}:${file}`], { cwd: root, encoding: 'utf8' });
   if (shown.status !== 0) return null;
-  const { headings: found } = scanText(shown.stdout);
-  return found;
+  return scanText(shown.stdout);
+}
+
+/** Headings of a file at a git revision, or null when the file did not exist. */
+function headingsAtRef(ref, file) {
+  const scanned = scanAtRef(ref, file);
+  return scanned ? scanned.headings : null;
 }
 
 function levelSplit(violations) {
@@ -194,11 +314,24 @@ function checkCourse(course) {
   const violations = [];
   const warnings = [];
   let headings = 0;
+  let titles = 0;
   let sourced = 0;
   for (const file of files) {
     const rel = path.relative(dir, file);
-    const { headings: found, body } = scan(file);
+    const { headings: found, body, title } = scan(file);
     headings += found.length;
+    if (title) {
+      titles += 1;
+      if (firstScript(title.text) === 'ar') {
+        violations.push({
+          kind: 'no-latin-title',
+          level: 0,
+          file: `content/${course}/${rel}`,
+          line: title.line,
+          text: title.text,
+        });
+      }
+    }
     for (const heading of found) {
       const first = firstScript(heading.text);
       if (first !== 'ar') continue;
@@ -208,6 +341,7 @@ function checkCourse(course) {
         file: `content/${course}/${rel}`,
         line: heading.line,
         text: heading.text,
+        ...(heading.html ? { note: 'html heading' } : {}),
       });
     }
 
@@ -217,20 +351,63 @@ function checkCourse(course) {
     // and only where the heading count matches, so a shifted page is skipped
     // rather than misread.
     if (against) {
-      const base = headingsAtRef(against, `content/${course}/${rel}`);
-      if (base && base.length === found.length) {
-        for (let i = 0; i < found.length; i += 1) {
-          const before = arabicLetters(base[i].text);
-          const now = arabicLetters(found[i].text);
-          if (!before) continue;
-          if (now.includes(before)) continue;
+      const base = scanAtRef(against, `content/${course}/${rel}`);
+      if (base) {
+        // The title takes the same rule as a heading: a pass may add English in
+        // front and may move the Arabic, but it may not shorten or drop it.
+        if (title) {
+          const beforeTitle = base.title ? base.title.text : '';
+          if (beforeTitle && arabicCount(beforeTitle) && !keepsBothLanguages(beforeTitle, title.text)) {
+            violations.push({
+              kind: 'clipped-arabic',
+              level: 0,
+              file: `content/${course}/${rel}`,
+              line: title.line,
+              text: title.text,
+              note: `title at ${against}: ${base.title.text}`,
+            });
+          }
+        }
+        // Markdown headings pair by position, and only when the count matches:
+        // a shifted page is skipped rather than misread.
+        const marked = found.filter((h) => !h.html);
+        const baseMarked = base.headings.filter((h) => !h.html);
+        if (baseMarked.length === marked.length) {
+          for (let i = 0; i < marked.length; i += 1) {
+            const before = baseMarked[i].text;
+            const now = marked[i].text;
+            if (!arabicCount(before)) continue;
+            if (keepsBothLanguages(before, now)) continue;
+            violations.push({
+              kind: 'clipped-arabic',
+              level: marked[i].level,
+              file: `content/${course}/${rel}`,
+              line: marked[i].line,
+              text: marked[i].text,
+              note: `at ${against}: ${baseMarked[i].text}`,
+            });
+          }
+        }
+        // HTML headings pair by `id`. Position cannot be used: a page that gains
+        // or loses a heading shifts every line after it, and a wrapped heading
+        // moves every position without changing what the page says.
+        const baseHtml = new Map(
+          base.headings.filter((h) => h.html && h.id).map((h) => [h.id, h]),
+        );
+        for (const heading of found.filter((h) => h.html && h.id)) {
+          const previous = baseHtml.get(heading.id);
+          if (!previous) continue;
+          const before = previous.text;
+          const now = heading.text;
+          if (!arabicCount(before)) continue;
+          if (keepsBothLanguages(before, now)) continue;
           violations.push({
             kind: 'clipped-arabic',
-            level: found[i].level,
+            level: heading.level,
             file: `content/${course}/${rel}`,
-            line: found[i].line,
-            text: found[i].text,
-            note: `at ${against}: ${base[i].text}`,
+            line: heading.line,
+            text: heading.text,
+            note: `html heading #${heading.id} at ${against}: ${previous.text}`,
           });
         }
       }
@@ -264,7 +441,7 @@ function checkCourse(course) {
       }
     }
 
-    const published = found.length;
+    const published = found.filter((h) => !h.html).length;
     if (source.headings.length && published < source.headings.length) {
       warnings.push({
         kind: 'heading-count',
@@ -277,6 +454,7 @@ function checkCourse(course) {
     course,
     files: files.length,
     headings,
+    titles,
     sourced,
     violations,
     warnings,
@@ -318,10 +496,12 @@ if (json) {
           course: r.course,
           pages: r.files,
           headings: r.headings,
+          titles: r.titles,
           sourced: r.sourced,
           unaudited: !r.sourced,
           violations: r.violations.length,
           noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
+          noLatinTitles: r.violations.filter((v) => v.kind === 'no-latin-title').length,
           h1: r.levels.h1,
           deeper: r.levels.deeper,
           lostMarker: r.violations.filter((v) => v.kind === 'lost-marker').length,
@@ -338,13 +518,16 @@ if (json) {
   const single = named.length > 0 || verbose;
   for (const result of results) {
     const noLatin = result.violations.filter((v) => v.kind === 'no-latin').length;
+    const noLatinTitles = result.violations.filter((v) => v.kind === 'no-latin-title').length;
     const lost = result.violations.filter((v) => v.kind === 'lost-marker').length;
     const clipped = result.violations.filter((v) => v.kind === 'clipped-arabic').length;
     const flag = result.violations.length ? 'FAIL' : 'ok  ';
     console.log(
       `${flag} ${result.course.padEnd(28)} ${String(result.files).padStart(4)} pages ${String(
         result.headings,
-      ).padStart(5)} headings  no-latin ${String(noLatin).padStart(4)}  lost-marker ${String(
+      ).padStart(5)} headings ${String(result.titles).padStart(4)} titles  no-latin ${String(
+        noLatin,
+      ).padStart(4)}  no-latin-title ${String(noLatinTitles).padStart(3)}  lost-marker ${String(
         lost,
       ).padStart(3)}  clipped-arabic ${String(clipped).padStart(4)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
         result.levels.deeper,

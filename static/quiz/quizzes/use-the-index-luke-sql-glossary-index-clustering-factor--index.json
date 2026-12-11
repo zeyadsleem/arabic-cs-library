@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-clustering-factor/index",
+  "title": "Index Clustering Factor (عامل العنقدة في الفهرس)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-factor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عامل العنقودية في الفهرس؟",
+      "options": [
+        "عدد الأعمدة في الفهرس",
+        "نسبة حجم الفهرس إلى حجم الجدول نفسه في كل لحظة من التشغيل",
+        "معيار يعبّر عن الارتباط بين ترتيب صفوف الفهرس وترتيب صفوف الجدول",
+        "عمق شجرة B"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«**index clustering factor (عامل العنقودي)** معيار يعبّر عن الارتباط بين ترتيب صفوف الفهرس وترتيب صفوف الجدول.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "تحليل الحزم بعمق"
+title: "Bundle Analysis Deep Dive (تحليل الحزم بعمق)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/bundle-analysis-deep-dive"
 ---

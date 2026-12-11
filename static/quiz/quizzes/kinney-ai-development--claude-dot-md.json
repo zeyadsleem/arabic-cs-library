@@ -1,0 +1,55 @@
+{
+  "id": "kinney/ai-development/claude-dot-md",
+  "title": "CLAUDE.md (ملف CLAUDE.md)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "claudemd-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما `CLAUDE.md`؟",
+      "options": [
+        "ملف اختبارات يفرض السياسة بدل التعليمات",
+        "ملف ذاكرة تلقائية يكتبه Claude في كل جلسة جديدة",
+        "ملف إعداد يُولّده سكربت البناء من القواعد",
+        "ملف تعليمات المشروع الرئيسي الذي يكتبه الإنسان"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«`CLAUDE.md` هو ملف تعليمات المشروع الرئيسي الذي يكتبه الإنسان.»"
+    },
+    {
+      "id": "claudemd-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يمكن أن تسكن تعليمات المستوى الشخصي؟",
+      "options": [
+        "في `~/.claude/CLAUDE.md`",
+        "في `.cursor/rules`",
+        "في `.mcp.json`",
+        "في `package.json`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويمكن أن تسكن التعليمات على مستوى المستخدم في `~/.claude/CLAUDE.md`.»"
+    },
+    {
+      "id": "claudemd-skill",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون موضع التعليمة مهارة لا قاعدة؟",
+      "options": [
+        "عندما تكون لها مراحل وسكربتات ومراجع وموجودات",
+        "عندما تكون تفضيلًا شخصيًا في ~/.claude/CLAUDE.md",
+        "عندما تكون أمرًا مؤقتًا يخص جلسة واحدة فقط",
+        "عندما تكون سطرًا واحدًا يخص مسار ملفات محدّدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإذا كانت التعليمة لها مراحل وسكربتات ومراجع وموجودات، فالأرجح أن موضعها `.claude/skills/<name>/SKILL.md` لا قاعدة.»"
+    }
+  ]
+}

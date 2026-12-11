@@ -1,5 +1,5 @@
 ---
-title: "العناصر النائبة والمتغيّرات"
+title: "Placeholders and Variables (العناصر النائبة والمتغيّرات)"
 ---
 
 ## Placeholder Navigation (التنقّل في العناصر النائبة)

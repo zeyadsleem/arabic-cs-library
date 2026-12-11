@@ -1,5 +1,5 @@
 ---
-title: "التحويلات والإكراه مع Zod"
+title: "Transforms and Coercion with Zod (التحويلات والإكراه مع Zod)"
 ---
 
 ## Using transforms to build custom types (الاستفادة من التحويل لإنشاء أنواع متخصّصة)

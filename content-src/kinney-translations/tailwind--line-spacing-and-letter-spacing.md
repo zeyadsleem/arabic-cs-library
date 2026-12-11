@@ -1,5 +1,5 @@
 ---
-title: "تباعد الأسطر وتباعد الأحرف"
+title: "Line Spacing and Letter Spacing (تباعد الأسطر وتباعد الأحرف)"
 ---
 
 يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.

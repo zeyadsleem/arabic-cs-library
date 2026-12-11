@@ -1,5 +1,5 @@
 ---
-title: "اختصارات لوحة المفاتيح (Keybindings)"
+title: "Keybindings (اختصارات لوحة المفاتيح)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/keybindings"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المكوّنات"
+title: "Components (المكوّنات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/components"
 ---

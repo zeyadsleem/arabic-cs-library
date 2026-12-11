@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«عملية الربط»"
+title: "Oracle Example Scripts for “The Join Operation” (سكربتات أمثلة Oracle لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/join
 ---

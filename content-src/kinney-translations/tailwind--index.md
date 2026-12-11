@@ -1,5 +1,5 @@
 ---
-title: "Tailwind CSS: التنسيق بأدوات مساعدة"
+title: "Tailwind (Tailwind CSS: التنسيق بأدوات مساعدة)"
 ---
 
 هذه هي *كل* ملاحظاتي لدورة [Tailwind 4 في Frontend Masters](https://frontendmasters.com/workshops/tailwind-css-v2/?utm_source=kinney&utm_medium=social&code=kinney). من المؤكد أنها أكثر بكثير مما يمكننا أن نأمل في تغطيته في يوم واحد، لذا يمكنك اعتبار بعض هذه المادة بحثًا إضافيًا. لكن الأهم من ذلك — أن معظم الموضوعات التي *أغطّيها* في الدورة موضّحة هنا أيضًا خطوة بخطوة لمرجعك.

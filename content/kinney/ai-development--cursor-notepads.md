@@ -1,5 +1,5 @@
 ---
-title: "ترحيل الدفتر (Notepads)"
+title: "Notepads Migration (ترحيل الدفتر)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-notepads"
 ---

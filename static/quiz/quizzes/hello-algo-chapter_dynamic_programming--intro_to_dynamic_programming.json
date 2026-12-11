@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming",
+  "title": "Introduction to Dynamic Programming (مقدمة في البرمجة الديناميكية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming//store-subproblems",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تتجنّب البرمجة الديناميكية الحساب المكرّر؟",
+      "options": [
+        "بترتيب المسائل الفرعية حسب حجمها قبل الحل",
+        "بتخزين حلول المسائل الفرعية",
+        "بتحويل المسألة إلى مسألة تتبّع رجعي أسرع",
+        "بحذف المسائل الفرعية التي لا تظهر في الحل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التخزين هو الحيلة: «ويتجنّب الحساب المكرر بتخزين حلول المسائل الفرعية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming//stairs-transition",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يجمع حل صعود الدرج حالتين فقط في كل درجة؟",
+      "options": [
+        "لأن كل درجة تُزار مرة واحدة في الحل",
+        "لأن الدرج لا يقبل أكثر من ثلاث درجات",
+        "لأن الصعود درجة أو درجتين كل جولة",
+        "لأن الحل يبدأ من القمة نحو الأرض"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "خطوة واحدة أو درجتان: «وبما أننا لا نستطيع الصعود إلا درجة أو درجتين في كل جولة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming//backtracking-view",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تعالج خوارزميات التتبّع الرجعي المسألة بدل التحليل الصريح؟",
+      "options": [
+        "كجدول يُملأ من أعلى إلى أسفل دون قرارات",
+        "كمعادلة رياضية تُحلّ بالتعويض المباشر",
+        "كخطوات قرار تُجرَّب وتُشذَّب",
+        "كشجرة تُرتَّب عقدها حسب قيمها قبل البحث"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "خطوات قرار: «بل تعالج حل المسألة كسلسلة من خطوات القرار، وتبحث عن جميع الحلول الممكنة بالتجربة والتشذيب»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming//prune-over-top",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يشذّب حل صعود الدرج بالتتبّع الرجعي؟",
+      "options": [
+        "حين يصبح عدد الطرق أكبر من عدد الدرجات",
+        "حين تُستهلك كل خطوات الصعود الممكنة",
+        "حين يبلغ العدّاد نصف عدد الدرجات",
+        "حين يتجاوز العدّاد قمة الدرج"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تجاوز القمة: «ونشذّب عند تجاوز القمة»"
+    }
+  ]
+}

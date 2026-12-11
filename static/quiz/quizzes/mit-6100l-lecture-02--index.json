@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-02/index",
+  "title": "Lecture 2: Strings, input/output, and branching (المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lecture-2-topics",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي مما يلي من موضوعات المحاضرة 2؟",
+      "options": [
+        "السلاسل النصية والتفرّع",
+        "القواميس وقابلية التغيير",
+        "الاستدعاء الذاتي على القوائم",
+        "الأصناف والوراثة في Python"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«core elements of programs (العناصر الأساسية للبرامج): strings (السلاسل النصية)» ثم الإدخال والإخراج والتفرّع."
+    },
+    {
+      "id": "lecture-2-reading",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما القراءة المقررة للمحاضرة 2؟",
+      "options": [
+        "الأقسام 2.3–2.4",
+        "الفصل ١ فقط",
+        "الأقسام 2.5–2.8",
+        "الأقسام 5.1–5.3"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الفصلان ٢.٣–٢.٤ من كتاب John Guttag» هي قراءة المحاضرة الثانية."
+    },
+    {
+      "id": "lecture-2-assignment",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التكليف الذي يُوزَّع مع المحاضرة 2 إلى جانب تمارين الإصبع؟",
+      "options": [
+        "مجموعة المسائل 0",
+        "تمرين المحاضرة 1",
+        "مجموعة المسائل 1",
+        "الجلسة التطبيقية 2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "صفحة المحاضرة تذكر «مجموعة المسائل 1» بين موادها، بعد تمارين الإصبع وحلولها."
+    },
+    {
+      "id": "first-data-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي نوع بيانات تفتح المحاضرة موضوعاتها؟",
+      "options": [
+        "القواميس dictionaries",
+        "السلاسل النصية strings",
+        "المجموعات sets",
+        "الصفوف tuples والقوائم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "قائمة الموضوعات تبدأ بـ«strings (السلاسل النصية)» قبل input/output وf-strings."
+    }
+  ]
+}

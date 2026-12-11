@@ -1,5 +1,5 @@
 ---
-title: "Comlink: واجهة RPC لعمال الويب"
+title: "Comlink (Comlink: واجهة RPC لعمال الويب)"
 ---
 
 [Comlink](https://github.com/GoogleChromeLabs/comlink) مكتبة صغيرة تحوّل التواصل بأسلوب `postMessage` إلى واجهة برمجية شبيهة بـ RPC مبنية على `Proxy` في ES6. فبدلًا من أن تُسلسل الطلبات يدويًا، وتربط معرّفات الرسائل، وتقرن الاستجابات بالدوّال الراجعة كأنه نوع من العذاب الطقوسي، تُتيح لك `expose()` قيمةً في طرف و`wrap()`ها في الطرف الآخر. وتصفها [وثائق Comlink](https://github.com/GoogleChromeLabs/comlink) بهذه الطريقة نفسها: تطبيق RPC من أجل `postMessage` والوكلاء (proxies)، بُني لتسهيل استخدام Web Workers. وهي تعتمد أيضًا على `Proxy`؛ فالمتصفحات التي لا تدعم `Proxy` أصلًا تحتاج إلى polyfill.

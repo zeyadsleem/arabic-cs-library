@@ -1,5 +1,5 @@
 ---
-title: "الأنماط المضادة"
+title: "Anti-Patterns (الأنماط المضادة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-anti-patterns"
 ---

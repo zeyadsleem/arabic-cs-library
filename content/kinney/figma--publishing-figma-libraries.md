@@ -1,5 +1,5 @@
 ---
-title: "نشر المكتبات"
+title: "Publishing Libraries (نشر المكتبات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/publishing-figma-libraries"
 ---

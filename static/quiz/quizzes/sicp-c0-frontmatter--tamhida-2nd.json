@@ -1,0 +1,55 @@
+{
+  "id": "sicp/c0-frontmatter/tamhida-2nd",
+  "title": "Preface to the Second Edition (تمهيد للطبعة الثانية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "course-since",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "منذ أيّ عامٍ كانت مادّة هذا الكتاب أساسًا للمقرّر التمهيديّ في علوم الحاسوب في MIT؟",
+      "options": [
+        "1980",
+        "1978",
+        "1972",
+        "1990"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لقد كانت مادّة هذا الكتاب أساسًا للمقرّر التمهيديّ في علوم الحاسوب في MIT منذ عام 1980.»"
+    },
+    {
+      "id": "second-edition-theme",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الموضوع الجديد الذي تصفه هذه الطبعة بأنّه الأهمّ؟",
+      "options": [
+        "إضافة تمارين برمجيّة لكلّ قسم",
+        "الانتقال من Scheme إلى لغةٍ أخرى",
+        "الدور المركزيّ للمقاربات المختلفة للتعامل مع الزمن في نماذج الاحتساب",
+        "الاستغناء عن محاكي آلة السجلات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وأهمّها الدور المركزيّ الذي تلعبه المقاربات المختلفة للتعامل مع الزمن في نماذج الاحتساب»"
+    },
+    {
+      "id": "ieee-scheme",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "مع أيّ معيارٍ لـScheme حرص المؤلفون على أن تتوافق أمثلة البرامج؟",
+      "options": [
+        "معيار Scheme الحديث R7RS",
+        "معيار IEEE Scheme",
+        "لا معيار محدّد",
+        "معيار R⁴RS فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وأعدنا كتابة جميع أمثلة البرامج لضمان أنّ أيّ تنفيذٍ لـScheme متوافقٌ مع معيار IEEE Scheme ([IEEE 1990](https://sarabander.github.io/sicp/html/References.xhtml#IEEE-1990)) يكون قادرًا على تشغيل الشيفرة.»"
+    }
+  ]
+}

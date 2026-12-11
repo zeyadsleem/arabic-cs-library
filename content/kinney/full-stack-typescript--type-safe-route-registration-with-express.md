@@ -1,5 +1,5 @@
 ---
-title: "تسجيل المسارات الآمنة الأنواع"
+title: "Type Safe Route Registration (تسجيل المسارات الآمنة الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safe-route-registration-with-express"
 ---

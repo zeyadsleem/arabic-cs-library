@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-local-storage",
+  "title": "Testing Local Storage (اختبار التخزين المحلي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tls-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة مع `localStorage` في الاختبارات؟",
+      "options": [
+        "أنها ليست في Node",
+        "أنها غير مدعومة في المتصفح",
+        "أنها بطيئة",
+        "أنها تحتاج شبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عادةً تعمل اختباراتنا في Node، لكن `localStorage` ليست في Node.»"
+    },
+    {
+      "id": "tls-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يوجد المثال؟",
+      "options": [
+        "`examples/logjam/src/log.js` في المجلّد نفسه",
+        "`examples/element-factory/src/secret-input.test.js`",
+        "بينما يُشار إلى ملفّ `local-storage.js` في جذر الأمثلة",
+        "`examples/element-factory/src/secret-input.js`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكنك العثور على هذا المثال في `examples/element-factory/src/secret-input.js`.»"
+    }
+  ]
+}

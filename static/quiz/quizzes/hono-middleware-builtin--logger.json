@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/logger",
+  "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what-logged",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يسجّله وسيط logger لكل طلب؟",
+      "options": [
+        "محتوى جسم الطلب والاستجابة كاملين",
+        "الطلب الوارد والاستجابة الصادرة",
+        "أخطاء التطبيق وحدها دون الطلبات الناجحة",
+        "أسماء الوسائط التي عملت في الطلب"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يسجل وسيط المسجّل (Logger Middleware) التفاصيل التالية لكل طلب»: الطلب الوارد، والاستجابة الصادرة مع رمز الحالة، والوقت المنقضي بالمللي ثانية أو الثواني."
+    },
+    {
+      "id": "no-color",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تعطّل تلوين رموز الحالة في السجل؟",
+      "options": [
+        "باستخدام PrintFunc يطبع نصًا عاديًا",
+        "بتمرير colorize: false إلى logger",
+        "بتعيين متغير البيئة NO_COLOR",
+        "بضبط NODE_ENV على production"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لتعطيل تلوين رموز الحالة، يمكنك تعيين NO_COLOR متغير بيئة»، وهي طريقة شائعة لإيقاف رموز ANSI في مكتبات التسجيل."
+    },
+    {
+      "id": "cf-no-process-env",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا تخرج السجلات نصًا عاديًا على Cloudflare Workers؟",
+      "options": [
+        "لأن NO_COLOR مضبوط افتراضيًا في Workers",
+        "لأن Workers ليس لديها process.env",
+        "لأن وسيط secureHeaders يمنع رموز ANSI",
+        "لأن logger لا يعمل على Workers إلا بنص عادي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لاحظ أن Cloudflare Workers ليس لديها process.env كائن، لذا سيتحوّل افتراضيًا إلى مخرجات سجل نصية عادية»، فلا تُقرأ NO_COLOR منه."
+    },
+    {
+      "id": "printfunc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تخصص شكل السجل؟",
+      "options": [
+        "بتعيين app.logger إلى دالة مخصّصة",
+        "بتركيب logger مرتين بأسماء مختلفة",
+        "بتمرير دالة PrintFunc إلى logger",
+        "بتمرير كائن خيارات فيه format نصي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يقبل وسيط السجل (Logger Middleware) خيارًا اختياريًا PrintFunc كدالة كمعامل»، وتوقيعه (str: string, ...rest: string[]) كما في customLogger."
+    }
+  ]
+}

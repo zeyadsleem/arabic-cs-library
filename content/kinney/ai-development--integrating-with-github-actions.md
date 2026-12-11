@@ -1,5 +1,5 @@
 ---
-title: "التكامل مع GitHub Actions"
+title: "Integrating with GitHub Actions (التكامل مع GitHub Actions)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/integrating-with-github-actions"
 ---

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-17
 slug: notes
 lang: ar
-title: "المحاضرة 17: الأصناف في Python (Python Classes)"
+title: "Python classes (المحاضرة 17: الأصناف في Python)"
 ---
 
 # Python classes (المحاضرة 17: الأصناف في Python)
@@ -47,7 +47,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - `1234` نسخة من `int`
   - `"hello"` نسخة من `str`
 
-## Slide 3: **object oriented programming**— OOP (الشريحة 3: البرمجة الكينونية)
+## Slide 3: **object oriented programming (OOP)** (الشريحة 3: البرمجة كائنية التوجه)
 - **كل شيء في Python كائن** (وله نوع)
 - يمكن إنشاء كائنات جديدة من نوع ما
 - يمكن التعامل مع الكائنات
@@ -92,11 +92,11 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - يمثَّل المكدّس كقائمة `str`
   - تُضاف الفطيرة إلى النهاية وتُزال من النهاية
 
-## Slide 7: **advantages of oop** (الشريحة 7: مزايا البرمجة الكينونية)
+## Slide 7: **advantages of oop** (الشريحة 7: مزايا البرمجة كائنية التوجه)
 - تجميع البيانات في حزم مع الإجراءات التي تعمل عليها عبر واجهات محدّدة بوضوح
 - تطوير على مبدأ «قسِّم وغلب» (divide-and-conquer)
   - ننفّذ ونختبر سلوك كل صنف على حدة
-  - **modularity (زيادة الوحدات النمطية)** تُقلّل التعقيد
+  - **modularity (التنميط)** تُقلّل التعقيد
 - الأصناف تجعل إعادة استخدام الشيفرة سهلة
   - كثير من وحدات Python (modules) تُعرِّف أصنافًا جديدة
   - لكل صنف بيئة منفصلة (لا تعارض في أسماء الدوال)
@@ -108,7 +108,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
 - أنت تقرّر ما العمليات التي يستطيع المستخدم إجراؤها على الصنف.
 
 ## Slide 9: **creating and using your own types with classes** (الشريحة 9: إنشاء أنواعك الخاصة واستخدامها بالأصناف)
-نميّز بين **class (إنشاء صنف)** و**instance (استخدام نسخة)** من ذلك الصنف.
+نميّز بين **creating a class (إنشاء صنف)** و**using an instance (استخدام نسخة)** من ذلك الصنف.
 
 - إنشاء الصنف ينطوي على:
   - تعريف اسم الصنف
@@ -274,13 +274,13 @@ print(origin.x)
 | `c` | `Coordinate` | 3 | 4 |
 | `origin` | `Coordinate` | 0 | 0 |
 
-## Slide 21: **what is a method?** (الشريحة 21: ما هي الدالة (method)؟)
+## Slide 21: **what is a method?** (الشريحة 21: ما هي الدالة؟)
 - **procedural attribute (سمة إجرائية)**
 - تخيّلها كدالة تعمل مع هذا الصنف وحده
-- يمرّر Python دائمًا **argument (الكائن كالمُدخَل)** الأول
+- يمرّر Python دائمًا **the object as the first argument (الكائن كالمُدخَل الأول)**
 - العُرف أن نستخدم `self` كاسم المُدخَل الأول لكل الدوال
 
-## Slide 22: **define a method for the coordinate class** (الشريحة 22: عرّف دالة (method) لصنف `Coordinate`)
+## Slide 22: **define a method for the coordinate class** (الشريحة 22: عرّف دالة لصنف `Coordinate`)
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -384,7 +384,7 @@ Coordinate.distance(c, zero)
 - سمات البيانات تُعرَّف بـ `self.something`
 - الدوال هي دوال مُعرَّفة داخل الصنف مع `self` كأول مُدخَل.
 
-## Slide 29: **the power of oop** (الشريحة 29: قوة البرمجة الكينونية)
+## Slide 29: **the power of oop** (الشريحة 29: قوة البرمجة كائنية التوجه)
 - نجمع معًا كائنات تتشارك:
   - سمات مشتركة
   - إجراءات تعمل على تلك السمات

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/flushsync-and-imperative-dom",
+  "title": "flushSync and Imperative DOM with Types (`flushSync` والـ DOM الأمْرِيّ مع الأنواع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fsi-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجبر `flushSync` React على فعله؟",
+      "options": [
+        "إلغاء التحديثات المعلّقة عند مغادرة الصفحة",
+        "تفريغ التحديثات تزامنيًّا بدل تجميعها",
+        "بينما إجبار React على إعادة تحميل المكوّن كاملًا",
+        "تجميع التحديثات وتأجيلها إلى ما بعد الرسم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يُجبِر `flushSync` React على تفريغ التحديثات تزامنيًّا بدلًا من تجميعها معًا»"
+    },
+    {
+      "id": "fsi-escape",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف `flushSync` وأنماط DOM الأمْرِيّة؟",
+      "options": [
+        "بدائل للنموذج الإعلاني تُستخدم في كلّ مكوّن",
+        "مخارج هروب من النموذج الإعلاني تُستخدم باقتصاد",
+        "حلول مؤقّتة تُحذف قبل الإنتاج",
+        "بينما أنماط أساسية يجب استعمالها في كلّ مشروع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وكلاهما مخارج هروب من النموذج الإعلاني لـ React—أدوات قوية ينبغي استخدامها باقتصاد ودواعٍ وجيهة.»"
+    }
+  ]
+}

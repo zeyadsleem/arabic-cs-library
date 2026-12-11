@@ -1,5 +1,5 @@
 ---
-title: "نقل حلقة Shelf إلى تقنية أخرى"
+title: "Porting the Shelf Loop to Another Stack (نقل حلقة Shelf إلى تقنية أخرى)"
 ---
 
 Shelf تطبيق تعليمي، لا دين.

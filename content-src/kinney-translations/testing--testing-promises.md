@@ -1,5 +1,5 @@
 ---
-title: "اختبار الوعود (Promises)"
+title: "Testing Promises (اختبار الوعود)"
 ---
 
 *يمكنك* استخدام الاستراتيجيات من [اختبار الشيفرة غير المتزامنة](https://stevekinney.com/courses/testing/testing-asynchronous-code)، لكن دعنا نتعمّق قليلًا أكثر في الوعود (promises) تحديدًا.

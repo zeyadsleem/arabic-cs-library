@@ -1,0 +1,71 @@
+{
+  "id": "backend-first-principles/twelve-factor/concurrency-and-disposability",
+  "title": "processes بلا ذاكرة، وdisposability في أي لحظة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يقول العامل السادس؟",
+      "options": [
+        "قرص مشترك بين العمليات",
+        "ذاكرة مشتركة بين النسخ",
+        "process بلا state",
+        "process واحدة دائمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العامل السادس: نفّذ تطبيقك كـ process أو أكثر بلا state، لا تحتفظ بشيء بين طلب وطلب، وكل ما يجب أن يبقى يذهب إلى backing service معلّقة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المسموح من الذاكرة المؤقّتة؟",
+      "options": [
+        "بين كل الطلبات",
+        "على القرص المشترك",
+        "عبر كل النسخ",
+        "داخل معاملة واحدة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يُسمح بشيء واحد: الذاكرة والقرص المؤقّت داخل معاملة واحدة، تنزّل ملفًا وتعالجه وتكتب النتيجة فالملف المؤقّت جزء من تلك المعاملة."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما خرق صريح للعامل السادس؟",
+      "options": [
+        "الـ config في البيئة",
+        "sticky session",
+        "الـ process القابلة للإقلاع",
+        "الـ logging إلى stdout"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "حين تخزّن الـ session الدخول في ذاكرة process ثم توسّعها إلى ثلاث خلف الـ load balancer فيُطرد المستخدم، والحلّ الملتوِي أن يثبّته موازن الحمل على نسخة: هذه هي الـ sticky session، والوثيقة ترفضها رفضًا صريحًا."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا الـ sticky session خرق؟",
+      "options": [
+        "لأنها تحتاج قاعدة بيانات كبيرة",
+        "لأنها تُبطئ كل الخدمة دائمًا",
+        "لأنها تعتمد على ذاكرة نسخة",
+        "لأنها تكشف الأسرار في الشبكة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الـ sticky session خرق لأنها تعتمد على ذاكرة نسخة بعينها، والنمط يقتضي أن أي طلب قد تخدمه أي process وأن أي process قد تختفي في أي لحظة."
+    }
+  ]
+}

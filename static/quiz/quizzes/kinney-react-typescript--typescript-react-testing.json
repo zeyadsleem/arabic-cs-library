@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-react-testing",
+  "title": "TypeScript React Testing (اختبار React مع TypeScript)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trt2-layer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يضيف اختبار مكوّنات React مع TypeScript؟",
+      "options": [
+        "طبقة إضافية من الثقة في مجموعة اختباراتك",
+        "بديلًا كاملًا عن اختبارات الوحدة",
+        "بينما أداة لقياس سرعة التصيير",
+        "طبقة إضافية من التعقيد تحتاج صيانة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اختبار مكوّنات React مع TypeScript يضيف طبقة إضافية من الثقة إلى مجموعة اختباراتك. لا تتحقق من السلوك فحسب، بل تضمن أيضًا سلامة الأنواع طوال الاختبارات.»"
+    },
+    {
+      "id": "trt2-cov",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملفات المستثناة من جمع التغطية في الإعداد؟",
+      "options": [
+        "بينما مكوّنات الصفحات وملفات التوجيه",
+        "ملفات التعريف وملفات القصص (stories)",
+        "ملفات الاختبار وملفات الأنواع",
+        "ملفات الإعداد وملفات الأنماط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«collectCoverageFrom: ['src/**/*.{ts,tsx}', '!src/**/*.d.ts', '!src/**/*.stories.tsx»"
+    }
+  ]
+}

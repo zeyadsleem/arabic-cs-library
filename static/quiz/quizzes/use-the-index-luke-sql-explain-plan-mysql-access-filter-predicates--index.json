@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql-access-filter-predicates/index",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-icp",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "منذ أيّ إصدارٍ ظهر مُسند ترشيح الفهرس في MySQL؟",
+      "options": [
+        "8.0",
+        "5.6",
+        "4.1",
+        "5.0"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مُسند ترشيح الفهرس ظهر في MySQL 5.6، ويُعرَض في عمود Extra بالعبارة Using index condition، ويُطبَّق أثناء اجتياز العقد الورقية فقط."
+    },
+    {
+      "id": "mysql-three",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم طريقة تستخدمها MySQL لتقييم جمل `where`؟",
+      "options": [
+        "أربع طرق",
+        "طريقة واحدة",
+        "طريقتان",
+        "ثلاث طرق"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم جمل `where` (المُسندات):»"
+    }
+  ]
+}

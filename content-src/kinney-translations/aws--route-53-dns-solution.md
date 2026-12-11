@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 ---
 
 هذا هو حل [تمرين DNS في Route 53](https://stevekinney.com/courses/aws/route-53-dns-exercise). وتتضمن كل خطوة الأوامر الدقيقة، والمخرجات المتوقعة، وإرشادات استكشاف الأخطاء.

@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/dev",
+  "title": "Dev Helper (مساعد التطوير)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "router-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تعرف اسم الموجّه المستخدم في تطبيقك؟",
+      "options": [
+        "بـ showRoutes(app) دون خيارات",
+        "بـ getRuntimeKey() من hono/adapter",
+        "بـ app.router.name بعد إنشاء التطبيق",
+        "بـ getRouterName(app) من hono/dev"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكنك الحصول على اسم الموجِّه (router) المستخدَم حالياً عبر getRouterName()»، ويُطبع ناتج console.log(getRouterName(app))."
+    },
+    {
+      "id": "show-routes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تطبعه showRoutes(app, { verbose: true })؟",
+      "options": [
+        "قائمة الوسائط المدمجة المتاحة في Hono",
+        "المسارات المسجّلة مع معلومات مفصّلة",
+        "سجل الطلبات الواردة أثناء التشغيل",
+        "أسماء الموجّهات المدعومة وترتيب اختيارها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«showRoutes() تعرض الدالة المسارات المسجَّلة في وحدة التحكم (console) لديك»، وخيار verbose يعرض معلومات مفصّلة، وcolorize: false يلغي التلوين."
+    },
+    {
+      "id": "basepath-in-output",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "تطبيق مبنى بـ basePath('/v1') فيه GET /posts وGET /posts/:id وPOST /posts. ماذا تعرض showRoutes؟",
+      "options": [
+        "المسارات مع أسماء الموجّهات بدلًا من الطرق",
+        "GET /v1/posts وGET /v1/posts/:id وPOST /v1/posts",
+        "GET /posts وGET /posts/:id وPOST /posts دون البادئة",
+        "المسار /v1 وحده لأن البادئة تجمع المسارات تحته"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المخرجات المذكورة في الصفحة تبدأ بالبادئة: GET /v1/posts ثم GET /v1/posts/:id ثم POST /v1/posts."
+    },
+    {
+      "id": "dev-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أي مسار تُستورد getRouterName وshowRoutes؟",
+      "options": [
+        "من hono/adapter",
+        "من hono/dev",
+        "من hono/utils",
+        "من hono/factory"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المثال يستورد «import { getRouterName, showRoutes } from 'hono/dev'»، وهو مساعد مخصّص لأثناء التطوير."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "توجيه نطاق إلى CloudFront"
+title: "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/pointing-a-domain-to-cloudfront"
 ---

@@ -65,6 +65,7 @@ def min_cost_climbing_stairs_dp(cost: list[int]) -> int:
 ```
 
 </div>
+
 ![عملية البرمجة الديناميكية لصعود الدرج بأقل تكلفة](/images/hello-algo/chapter_dynamic_programming--min_cost_cs_dp.png)
 
 يمكن أيضاً تحسين هذه المسألة مكانياً، بالضغط من بُعد واحد إلى صفر بُعد، مما يقلل التعقيد المكاني من $O(n)$ إلى $O(1)$:
@@ -85,6 +86,7 @@ def min_cost_climbing_stairs_dp_comp(cost: list[int]) -> int:
 ```
 
 </div>
+
 ## No Aftereffects (انعدام التأثير اللاحق)
 
 انعدام التأثير اللاحق أحد الخصائص المهمة التي تمكّن البرمجة الديناميكية من حل المسائل بفعالية. وتعريفه: **بمعطى حالة معينة، فإن تطورها المستقبلي يرتبط بالحالة الحالية فقط ولا علاقة له بجميع الحالات السابقة**.
@@ -143,6 +145,7 @@ def climbing_stairs_constraint_dp(n: int) -> int:
 ```
 
 </div>
+
 ![علاقة التعاود مع مراعاة القيود](/images/hello-algo/chapter_dynamic_programming--climbing_stairs_constraint_state_transfer.png)
 
 وأخيراً، أعِد $dp[n, 1] + dp[n, 2]$، حيث يمثّل مجموعهما العدد الإجمالي لطرق الصعود إلى الدرجة $n$:

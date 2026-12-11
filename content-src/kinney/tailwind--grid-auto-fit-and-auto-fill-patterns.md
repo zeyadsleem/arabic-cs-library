@@ -74,7 +74,7 @@ For grids where items expand to fill container width by collapsing empty tracks:
 
 Define `minmax` values with any CSS unit or CSS variables.
 
-*Flexibility with Arbitrary Values — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/b95e3ff4811bb0c88e936daa0f7ec74ac93810346a0d17c3ddd3f1e346d404ac.html)[CSS](#playground-css-grid-vars)*
+*Flexibility with Arbitrary Values — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/b95e3ff4811bb0c88e936daa0f7ec74ac93810346a0d17c3ddd3f1e346d404ac.html)*
 
 ```html
 <div
@@ -99,7 +99,7 @@ Tailwind offers `grid-cols-(<custom-property>)` for arbitrary values that are so
 }
 ```
 
-*Arbitrary Values and CSS Variables Shorthand — Example 4 — [Open example](https://stevekinney.com/generated/playgrounds/9c81b8417b82f54365c20909b494c5e336d708732f5c989b7df9ac005ab275ab.html)[CSS](#playground-css-grid-vars)*
+*Arbitrary Values and CSS Variables Shorthand — Example 4 — [Open example](https://stevekinney.com/generated/playgrounds/9c81b8417b82f54365c20909b494c5e336d708732f5c989b7df9ac005ab275ab.html)*
 
 ```html
 <div class="grid grid-cols-(--auto-grid-cols) gap-4 rounded-lg bg-gray-100 p-4">

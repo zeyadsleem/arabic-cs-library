@@ -1,5 +1,5 @@
 ---
-title: "محاكاة الاعتماديات (Mocking Dependencies)"
+title: "Mocking Dependencies (محاكاة الاعتماديات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-dependencies"
 ---

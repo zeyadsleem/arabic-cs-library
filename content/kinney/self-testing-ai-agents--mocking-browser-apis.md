@@ -1,5 +1,5 @@
 ---
-title: "محاكاة واجهات المتصفح البرمجية"
+title: "Mocking Browser APIs (محاكاة واجهات المتصفح البرمجية)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/mocking-browser-apis"
 ---

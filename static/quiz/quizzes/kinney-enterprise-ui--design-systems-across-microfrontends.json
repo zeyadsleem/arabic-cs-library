@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/design-systems-across-microfrontends",
+  "title": "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات الأمامية الدقيقة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mf-names",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أسماء متغيّرات يُفضّل استخدامها؟",
+      "options": [
+        "أسماء حرفية للون مثل `--ds-blue-500` في كل حالات الاستخدام",
+        "أسماء رقمية مرتّبة مثل `--ds-1`",
+        "أسماء دلالية مثل `--ds-color-primary` لا حرفية مثل `--ds-blue-500`",
+        "بلا متغيّرات إطلاقًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«استخدم أسماء دلالية (`--ds-color-primary`) لا حرفية (`--ds-blue-500`).»"
+    },
+    {
+      "id": "mf-req",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل `requiredVersion`؟",
+      "options": [
+        "تحدّث الحزم تلقائيًا عند إقلاع التطبيق في المتصفح",
+        "تختار أعلى إصدار متاح تلقائيًا",
+        "تجعل اختلافات الإصدارات تفشل سريعًا بدل أخطاء وقت تشغيل غامضة",
+        "تتجاهل اختلافات الإصدارات كليًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وتجعل `requiredVersion` حالات اختلاف الإصدارات تفشل سريعًا بدل إنتاج أخطاء وقت تشغيل غامضة على عمق ثلاث طبقات.»"
+    }
+  ]
+}

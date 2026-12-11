@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/dev-containers-and-dockerfiles",
+  "title": "Dev Containers and Dockerfiles (حاويات التطوير وملفات Dockerfile)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dcd-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا توفّر حاويات التطوير؟",
+      "options": [
+        "بينما توفّر توافقًا مع إضافات المحرّر القديمة فقط",
+        "درجة عالية من التخصيص لاحتياجات مشروعك",
+        "عزلًا كاملًا عن الشبكة بلا أيّ إعداد إضافيّ",
+        "نسخًا احتياطيًّا تلقائيًّا لمجلّد المشروع كلّه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«توفّر حاويات التطوير درجة عالية من التخصيص لتلائم احتياجات مشروعك وتفضيلاتك الشخصية تمامًا.»"
+    },
+    {
+      "id": "dcd-step1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة مذكورة؟",
+      "options": [
+        "بينما تبدأ بتثبيت Docker Desktop على الجهاز المضيف",
+        "إنشاء `Dockerfile` داخل مجلد `.devcontainer`",
+        "إنشاء ملفّ `devcontainer.json` في جذر المشروع",
+        "تشغيل أمر `Dev Containers: Reopen in Container` أوّلًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أنشئ Dockerfile: أنشئ ملفًا باسم Dockerfile داخل مجلد .devcontainer في مشروعك.»"
+    }
+  ]
+}

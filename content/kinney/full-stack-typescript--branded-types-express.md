@@ -1,5 +1,5 @@
 ---
-title: "الأنواع الموسومة مع Express"
+title: "Branded Types with Express (الأنواع الموسومة مع Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/branded-types-express"
 ---

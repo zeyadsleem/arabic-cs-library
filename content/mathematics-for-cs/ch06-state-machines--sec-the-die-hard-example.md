@@ -1,10 +1,10 @@
 ---
-title: "مثال Die Hard"
+title: "6.2.3 The Die Hard Example (مثال Die Hard)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# مثال Die Hard
+# 6.2.3 The Die Hard Example (مثال Die Hard)
 
 يتضمّن فيلم Die Hard 3: With a Vengeance مثالًا طريفًا على آلة حالة. فعلى الشخصيتين الرئيسيتين، اللتين يؤدي دورهما Samuel L. Jackson وBruce Willis، أن تُبطلا قنبلة زرعها الشرّير Simon Gruber:
 
@@ -36,7 +36,7 @@ source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 
 لحسن الحظ يجدان حلًّا في اللحظة الأخيرة. ويمكنك أن تكتشف بنفسك كيف.
 
-## آلة حالة Die Hard 3
+## The Die Hard 3 State Machine (آلة حالة Die Hard 3)
 
 يمكن نمذجة مشهد ملء الجرّتين بآلة حالة تتعقّب كمية الماء \(b\) في الجرّة الكبيرة، وكمية الماء \(l\) في الجرّة الصغيرة. وبالجرّتين ذات السعة ٣ و٥ جالونات، تكون الحالات على وجه الدقّة أزواجًا \((b,l)\) من الأعداد الحقيقية بحيث \(0 \le b \le 5\) و\(0 \le l \le 3\). (نستطيع أن نبرهن على أن القيم القابلة للبلوغ لـ\(b\) و\(l\) أعداد صحيحة غير سالبة، لكننا لن نفترض ذلك.) وحالة البداية هي \((0,0)\)، لأن الجرّتين تبدأان فارغتين.
 
@@ -70,7 +70,7 @@ source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 
 وتُبطَل قنبلة Die Hard 3 بنجاح لأن الحالة \((4,3)\) قابلة للبلوغ.
 
-## Die Hard إلى الأبد
+## Die Hard Forever (Die Hard إلى الأبد)
 
 بدأت سلسلة Die Hard تتعب، فنقترح فيلمًا أخيرًا عنوانه Die Hard Permanently.
 

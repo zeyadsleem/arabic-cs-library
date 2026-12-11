@@ -1,5 +1,5 @@
 ---
-title: "استخدام المزيّنات (Decorators) للسياق"
+title: "Using Decorators for Context (استخدام المزيّنات للسياق)"
 ---
 
 تتيح لك **decorators (المزيّنات)** (decorators) تغليف المكوّن في قصتك بمكوّن آخر. وهذا مفيد في جملة من الحالات.

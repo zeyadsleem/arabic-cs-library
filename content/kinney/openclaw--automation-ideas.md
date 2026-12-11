@@ -1,5 +1,5 @@
 ---
-title: "أفكار أتمتة يمكنك تجربتها"
+title: "Automation Ideas to Try (أفكار أتمتة يمكنك تجربتها)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/automation-ideas"
 ---

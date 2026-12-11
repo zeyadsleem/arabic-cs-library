@@ -1,5 +1,5 @@
 ---
-title: "حلول تحديات أدوات has-*"
+title: "Solutions for `has-*` Challenges (حلول تحديات أدوات has-*)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/has-solutions"
 ---

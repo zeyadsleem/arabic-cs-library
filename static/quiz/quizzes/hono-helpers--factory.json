@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/factory",
+  "title": "Factory Helper (مساعد `Factory`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "env-once",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يوفّره الجمع بين createFactory<Env>() وfactory.createApp()؟",
+      "options": [
+        "تحويل المتغيرات إلى ارتباطات مكتوبة في Bindings",
+        "تسجيل الوسائط تلقائيًا على كل المسارات",
+        "ضبط نوع Env في مكان واحد",
+        "إنشاء نسخة تطبيق مستقلة لكل طلب تلقائيًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بدون المصنع يُضبط Env مرتين: في new Hono<Env>() وفي createMiddleware<Env>()، أما «باستخدام createFactory() و createApp()، يمكنك ضبط Env في مكان واحد فقط»."
+    },
+    {
+      "id": "create-handlers",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تُركَّب المعالجات التي أنشأها factory.createHandlers() على مسار؟",
+      "options": [
+        "بتمريرها إلى app.use وحدها دون app.get",
+        "بنشرها في app.get: ...handlers",
+        "باستدعاء كل معالج يدويًا داخل معالج واحد",
+        "بتسجيلها عبر factory.mount على المسار"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المثال: const handlers = factory.createHandlers(logger(), middleware, (c) => ...) ثم app.get('/api', ...handlers)، فيُعرَّف المعالج بعيدًا عن تعريف المسار مع بقاء الأنواع."
+    },
+    {
+      "id": "create-middleware-shortcut",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما علاقة createMiddleware() بـ factory.createMiddleware()؟",
+      "options": [
+        "createMiddleware() تُنشئ مصنعًا جديدًا في كل استدعاء",
+        "كلاهما مستقل، والفرق أن الأولى لا تحفظ الأنواع",
+        "createMiddleware() اختصار لـ factory.createMiddleware()",
+        "factory.createMiddleware() مهجورة لصالح createMiddleware()"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«createMiddleware() اختصار لـ factory.createMiddleware()»، وكلاهما ينشئ وسيطًا مخصّصًا مع الحفاظ على الأنواع."
+    },
+    {
+      "id": "initapp",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما وظيفة خيار initApp في createFactory؟",
+      "options": [
+        "تهيئة التطبيق الذي أنشأه createApp",
+        "تحميل متغيرات البيئة قبل إنشاء المصنع",
+        "تشغيل التطبيق على منفذ محدد عند الاستيراد",
+        "تسجيل معالجات الأخطاء في التطبيق الجديد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«createFactory() يمكنه استقبال initApp خيار لتهيئة app أنشأه createApp()»، كما في مثال factory-with-db الذي يضيف وسيطًا يضبط c.set('db', ...)."
+    }
+  ]
+}

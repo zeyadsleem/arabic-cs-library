@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsqlappendix/index",
+  "title": "Appendix: Derivation of Variance Calculation Formulas (الملحق: اشتقاق صيغ حساب التباين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsqlappendix/index//yc-vs-welford",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما علاقة طريقة يونغز وكرامر بطريقة وِلفورد؟",
+      "options": [
+        "هي الطريقة الأصلية التي بُنيت عليها وِلفورد",
+        "هي طريقة بديلة تعتمد على حساب المتوسط مرتين",
+        "هي طريقة لا علاقة لها بحساب التباين",
+        "هي تحسينٌ لطريقة وِلفورد المتّصلة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تحسين عليها: «طريقة يونغز وكرامر (Youngs and Cramer method) تحسينٌ لطريقة وِلفورد المتّصلة»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsqlappendix/index//parallel-combine",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تجمع عملية القائد في حساب التباين المتوازي؟",
+      "options": [
+        "سجلات WAL المرتبطة بحساب التباين",
+        "خطط الاستعلام من كل عامل على حدة",
+        "كل صفوف الجدول من عمليات العمال",
+        "النتائج الجزئية من العمال"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نتائج جزئية: «تجمع عملية القائد (leader process) النتائج الجزئية التي حسبتها عمليات العمال (worker processes) لتوليد النتيجة النهائية»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsqlappendix/index//vn1-meaning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمثّل الرمز V_n1؟",
+      "options": [
+        "تباين الجزء الأول",
+        "مجموع الجزء الأول من البيانات",
+        "عدد عناصر الجزء الثاني",
+        "المتوسط الإجمالي لمجموعة البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تباين الجزء الأول: «تباين الجزء الأول»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsqlappendix/index//sn1-meaning",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يمثّل الرمز S_n1؟",
+      "options": [
+        "المتوسط الحسابي للجزء الأول",
+        "مجموع الجزء الأول",
+        "تباين الجزء الأول من البيانات",
+        "عدد عناصر الجزء الأول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مجموع الجزء الأول: «مجموع الجزء الأول من مجموعة البيانات»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/vitest-hooks-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vhs-hook",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خطّاف يُستخدم لإنشاء `Character` قبل كل اختبار؟",
+      "options": [
+        "`afterAll`",
+        "`beforeEach`",
+        "`beforeAll`",
+        "`afterEach`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الخطّاف beforeEach يُنشئ Character قبل كل اختبار، فيبدأ كل اختبار بحالة نظيفة لا تتسرّب إليها حالة الاختبار السابق."
+    },
+    {
+      "id": "vhs-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الشخصية في المثال؟",
+      "options": [
+        "Ada Byron",
+        "Alan Turing",
+        "Ada Lovelace",
+        "Grace Hopper"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«character = new Character('Ada»"
+    }
+  ]
+}

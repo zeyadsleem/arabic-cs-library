@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-persistence/index",
+  "title": "Chapter 35 A Dialogue on Persistence (الفصل 35: حوار حول الاستمرارية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dp-pillar",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي عمود يبدأ به هذا الحوار؟",
+      "options": [
+        "الافتراضية",
+        "الأمن",
+        "التزامن",
+        "الاستمرارية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وهكذا نصل إلى الثالث من أعمدة أنظمة التشغيل الأربعة.»"
+    },
+    {
+      "id": "dp-fourth",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال الطالب عن عدد الأعمدة؟",
+      "options": [
+        "لماذا لا توجد أعمدة",
+        "ما معنى الاستمرارية",
+        "هل هي ثلاثة أم أربعة وما العمود الرابع",
+        "كم عدد الفصول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«هل قلت إنها ثلاثة أعمدة أم أربعة؟ وما العمود»"
+    }
+  ]
+}

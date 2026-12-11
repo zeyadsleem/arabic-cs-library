@@ -1,5 +1,5 @@
 ---
-title: "المهارات"
+title: "Skills (المهارات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/skills"
 ---

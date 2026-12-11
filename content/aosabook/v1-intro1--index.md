@@ -1,5 +1,5 @@
 ---
-title: "مقدّمة"
+title: "Introduction (مقدّمة)"
 lang: ar
 source: https://aosabook.org/en/v1/intro1.html
 ---
@@ -38,7 +38,7 @@ Amy Brown وGreg Wilson
 
 *Francesco Cesarini (Riak)*: يستخدم Francesco Cesarini لغة Erlang يوميًا منذ عام 1995، بعد أن عمل في مشاريع متكاملة (turnkey) مختلفة في Ericsson، منها إصدار OTP R1. وهو مؤسس شركة Erlang Solutions ومؤلف مشارك لكتاب *Erlang Programming* الصادر عن O'Reilly. وهو يعمل حاليًا مديرًا تقنيًا في Erlang Solutions، لكنه لا يزال يجد وقتًا للتدريس للمتدرّسين من طلبة الدراسات العليا وطلبة البكالوريوس على السواء في جامعة أكسفورد بالمملكة المتحدة وجامعة IT في غوتنبرغ بالسمويد.
 
-*Robert Chansler (HDFS)*: Robert مدير أول لتطوير البرمجيات في Yahoo!. وبعد دراساته العليا في **distributed systems (الأنظمة الموزعة)** بجامعة كارنيغي-ميلون، عمل على **compilers (المترجمين)** (Tartan Labs)، وأنظمة الطباعة والتصوير (Adobe Systems)، والتجارة الإلكترونية (Adobe Systems, Impresse)، وإدارة شبكات مناطق التخزين (SAN) (SanNavigator, McDATA). وعندما عاد إلى distributed systems وHDFS، وجد Rob مشكلات مألوفة كثيرة، لكن كل الأرقام كانت قد نالت صفرين أو ثلاثة أصفار إضافية.
+*Robert Chansler (HDFS)*: Robert مدير أول لتطوير البرمجيات في Yahoo!. وبعد دراساته العليا في **distributed systems (أنظمة موزّعة)** بجامعة كارنيغي-ميلون، عمل على **compilers (المصرّفات)** (Tartan Labs)، وأنظمة الطباعة والتصوير (Adobe Systems)، والتجارة الإلكترونية (Adobe Systems, Impresse)، وإدارة شبكات مناطق التخزين (SAN) (SanNavigator, McDATA). وعندما عاد إلى distributed systems وHDFS، وجد Rob مشكلات مألوفة كثيرة، لكن كل الأرقام كانت قد نالت صفرين أو ثلاثة أصفار إضافية.
 
 *James Crook (Audacity)*: James مطوّر برمجيات متعاقد مقيم في دبلن، أيرلندا. وهو يعمل حاليًا على أدوات لتصميم الإلكترونيات، وإن كان في حياة سابقة له قد طوّر برمجيات للمعلوماتية الحيوية. ولديه خطط جريئة كثيرة لـ Audacity، وهو يأمل أن يرى بعضُها على الأقل النور.
 
@@ -58,7 +58,7 @@ Amy Brown وGreg Wilson
 
 *David Koop (VisTrails)*: David مرشّح لنيل درجة الدكتوراه في علوم الحاسوب بجامعة يوتا (ومن المتوقّع أن يتخرّج في صيف عام 2011). وتشمل اهتماماته البحثية التصوّر البصري، و**provenance (تتبُّع المصدر)**، وإدارة البيانات العلمية. وهو مطوّر رئيسي في نظام VisTrails، ومعماري برمجيات أول في شركة VisTrails, Inc.
 
-*Hairong Kuang (HDFS)* مساهمة و**committer (مندوبة)** قديمة في مشروع Hadoop، وقد عملت عليه بشغف، وهي حاليًا في Facebook وسابقًا في Yahoo!. وقبل عملها في الصناعة، كانت أستاذة مساعدة في جامعة كاليفورنيا للعلوم والتكنولوجيا في بومونا (California State Polytechnic University, Pomona). ونالت درجة الدكتوراه في علوم الحاسوب من جامعة كاليفورنيا في إرفاين (University of California at Irvine). وتشمل اهتماماتها cloud computing، و**mobile agents (الوكلاء المتنقلين)**، والحوسبة المتوازية، وdistributed systems.
+*Hairong Kuang (HDFS)* مساهمة و**committer (مندوب)** قديمة في مشروع Hadoop، وقد عملت عليه بشغف، وهي حاليًا في Facebook وسابقًا في Yahoo!. وقبل عملها في الصناعة، كانت أستاذة مساعدة في جامعة كاليفورنيا للعلوم والتكنولوجيا في بومونا (California State Polytechnic University, Pomona). ونالت درجة الدكتوراه في علوم الحاسوب من جامعة كاليفورنيا في إرفاين (University of California at Irvine). وتشمل اهتماماتها cloud computing، و**mobile agents (الوكلاء المتنقلين)**، والحوسبة المتوازية، وdistributed systems.
 
 *H. Andr&eacute;s Lagar-Cavilla (Snowflock)*: Andr&eacute;s باحث في أنظمة البرمجيات، يُجري أعمالًا تجريبية في الـ virtualization، وأنظمة التشغيل، والأمن، والحوسبة التكتلية (cluster computing)، والحوسبة المتنقلة. وقد نال درجة البكالوريوس من الأرجنتين، ودرجتي الماجستير والدكتوراه في علوم الحاسوب من جامعة تورونتو، ويمكن العثور عليه على الإنترنت في [http://lagarcavilla.org](http://lagarcavilla.org).
 

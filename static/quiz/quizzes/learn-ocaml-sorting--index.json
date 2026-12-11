@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/sorting/index",
+  "title": "Sorting Algorithms (خوارزميات الترتيب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/sorting/index//lower-bound",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التعقيد الأمثل لخوارزمية ترتيب تُجري مقارنات فقط؟",
+      "options": [
+        "O(log N) على القوائم",
+        "O(N) لكل الحالات",
+        "O(N²) في كل الحالات",
+        "O(N log N)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "حدّ أدنى: «التعقيد الأمثل لخوارزمية ترتيب لا تُجري إلا مقارنات بين العناصر هو O(N log N)»"
+    },
+    {
+      "id": "/book/learn-ocaml/sorting/index//insertion-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ يتمثل الترتيب بالإدراج؟",
+      "options": [
+        "الإدراج ضمن الجزء المرتّب",
+        "في اختيار الأصغر ووضعه في مكانه",
+        "في تبادل كل زوج متجاور",
+        "في تقسيم القائمة نصفين وترتيب كل نصف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إدراج تباعًا: «يتمثل الترتيب بالإدراج في إدراج كل عنصر تباعًا ضمن مجموعة العناصر المرتّبة بالفعل»"
+    },
+    {
+      "id": "/book/learn-ocaml/sorting/index//stack-overflow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة المحتملة في الدالة insert غير الذيلية؟",
+      "options": [
+        "أنها لا تقبل القوائم الفارغة",
+        "أنها قد تتجاوز سعة المكدس",
+        "أنها تُنتج قائمة غير مرتّبة",
+        "أنها تحتاج ذاكرة تربيعية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "سعة المكدس: «فلأن الدالة insert ليست عودية ذيلية (tail recursive)، فإنها قد تتجاوز سعة المكدس (stack overflow)»"
+    },
+    {
+      "id": "/book/learn-ocaml/sorting/index//average-assumption",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفرض في حساب الحالة المتوسطة؟",
+      "options": [
+        "أن الطول قوة للعدد اثنين",
+        "أن العناصر مرتّبة مسبقًا",
+        "تباديل متساوية الاحتمال",
+        "أن العناصر أعداد صحيحة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "فرض التباديل: «نفترض أن العناصر المطلوب ترتيبها متمايزة وأن التباديل (permutations) الممكنة N! للمُدخل كلها متساوية الاحتمال»"
+    }
+  ]
+}

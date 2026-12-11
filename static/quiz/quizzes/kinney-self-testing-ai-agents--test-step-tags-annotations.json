@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/test-step-tags-annotations",
+  "title": "test.step, Tags, and Annotations (test.step والوسوم والتعليقات التوضيحية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tst-message",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف الاختبار الفاشل برسالة `expected 5, got 0`؟",
+      "options": [
+        "بتحذير من الأنواع لا يوقف تشغيل الحزمة",
+        "بتقرير خطأ كتبه شخص لا يريد أن يكون مفيدًا",
+        "بخطأ أنواع يظهر في المحرّر وحده",
+        "بتقرير مثالي يشرح السبب بوضوح تام"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الاختبار الفاشل الذي يقول `Error: expected 5, got 0` هو تقرير خطأ كتبه شخص لا يريد أن يكون مفيدًا.»"
+    },
+    {
+      "id": "tst-step",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما `test.step`؟",
+      "options": [
+        "طريقة لكتابة اختبارات فاشلة تُقرأ كتقارير حوادث",
+        "سير عمل يعمل كلّ ليلة على المستودع كاملًا",
+        "أداة نشر تُشغَّل بعد كلّ دفع ناجح للفريق",
+        "نوع بيانات يمثّل خطوة واحدة من الاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`test.step` هو الطريقة التي تكتب بها اختبارات فاشلة تُقرأ كتقارير حوادث.»"
+    }
+  ]
+}

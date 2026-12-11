@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index",
+  "title": "Index Merge (دمج الفهارس)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "merge-answer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل الأفضل فهرس لكل عمود أم فهرس واحد متعدد الأعمدة؟",
+      "options": [
+        "فهرس واحد متعدد الأعمدة أفضل في معظم الحالات",
+        "فهرس لكل عمود أفضل دائماً",
+        "لا فرق بينهما",
+        "لا فهرس أفضل من الفهرسين في أي حالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الجواب بسيط جداً في معظم الحالات: فهرس واحد متعدد الأعمدة أفضل»"
+    },
+    {
+      "id": "merge-impossible",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل يمكن لفهرس شجرة B واحد أن يدعم استعلاماً بشرطي نطاق مستقلين دون مُسندات ترشيح؟",
+      "options": [
+        "نعم إذا كان الفهرس فريداً",
+        "لا، من المستحيل ذلك",
+        "نعم دائماً",
+        "نعم في Oracle فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«من المستحيل تعريف **B-tree index (فهرس شجرة B)** يدعم هذا الاستعلام دون **filter predicates (مُسندات ترشيح)**.»"
+    }
+  ]
+}

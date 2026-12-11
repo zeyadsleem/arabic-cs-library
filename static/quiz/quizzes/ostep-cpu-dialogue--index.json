@@ -1,0 +1,39 @@
+{
+  "id": "ostep/cpu-dialogue/index",
+  "title": "Chapter 11 Dialogue: Scheduling (الفصل 11: حوار: الجدولة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dlg-answer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما جواب الطالب عن سؤال الأستاذ في بداية الحوار؟",
+      "options": [
+        "أنه يرفض الإجابة",
+        "أنه لا يفهم السؤال",
+        "أنه يريد أن يقول «نعم»",
+        "أنه يريد الخروج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يبدو أن سؤالك محمَّل بالمقاصد.»"
+    },
+    {
+      "id": "dlg-honest",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يصف الأستاذ سؤاله؟",
+      "options": [
+        "بأنه سؤال محرَّم",
+        "بأنه سؤال صادق رغم ذلك",
+        "بأنه مزحة",
+        "بأنه سؤال خاطئ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لكنه يبقى سؤالًا صادقًا مع ذلك.»"
+    }
+  ]
+}

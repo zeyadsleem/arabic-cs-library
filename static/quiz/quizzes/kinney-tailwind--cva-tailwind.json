@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/cva-tailwind",
+  "title": "Class Variance Authority (أداة Class Variance Authority)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cvt-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تحتاج Tailwind لاستخدام CVA؟",
+      "options": [
+        "نعم، CVA تتعامل مع أصناف Tailwind وحدها دون غيرها",
+        "لا، CVA تعمل مع CSS خام فقط ولا تعرف الأصناف المساعدة",
+        "لا، يمكنك استخدام أي utilities أو أصناف وحدات CSS",
+        "نعم، CVA تحتاج إضافة Vite تربطها بمحرّك Tailwind"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تعمل *بشكل ممتاز* مع Tailwind، لكنك لا تحتاج إلى استخدام Tailwind لاستخدام CVA.»"
+    },
+    {
+      "id": "cvt-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف يضبط سماكة الإطار الظاهر للتركيز؟",
+      "options": [
+        "`focus:outline-none` الذي يزيل الإطار الظاهر عند التركيز",
+        "`focus:ring-4` الذي يرسم حلقة سميكة خارج الزرّ",
+        "`focus-visible:outline-2`",
+        "`outline-none` الذي يزيل الإطار الظاهر عند التركيز"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«'font-semibold shadow-xs focus-visible:outline-2»"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "sicp/c0-frontmatter/shukr-taqdir",
+  "title": "Acknowledgments (شكر وتقدير)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fano",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من الذي أعاد تنظيم منهج MIT التمهيدي، كما يذكر القسم؟",
+      "options": [
+        "Robert Fano",
+        "Dan Friedman",
+        "Franklyn Turbak",
+        "Jack Wozencraft"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ونحن مدينةٌ بفضلٍ كبيرٍ لـRobert Fano»، الذي أعاد تنظيم منهج MIT التمهيدي."
+    },
+    {
+      "id": "turbak",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ الجامعات يذكر القسم أنّ Franklyn Turbak فيها الآن؟",
+      "options": [
+        "Yale",
+        "Cornell",
+        "Wellesley",
+        "Oxford"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ونودّ أن نُخصّ بالشكر المساهمات التعليميّة البارزة لـFranklyn Turbak»، ويذكر القسم أنّه الآن في Wellesley."
+    },
+    {
+      "id": "friedman",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يصفه القسم بأنّه كان قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme؟",
+      "options": [
+        "Dan Friedman",
+        "Guy Steele",
+        "Jim Miller",
+        "Chris Hanson"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وكان Dan Friedman قائدًا منذ زمنٍ طويلٍ لمجتمع Scheme»."
+    }
+  ]
+}

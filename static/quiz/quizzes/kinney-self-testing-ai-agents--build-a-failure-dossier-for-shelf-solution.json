@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/build-a-failure-dossier-for-shelf-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bfd-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا يوفّر مشروع Shelf الابتدائي؟",
+      "options": [
+        "بينما تقارير تغطية تُرفع تلقائيًّا إلى التكامل",
+        "بنية تحتية لحفظ المخرجات وملف إخفاق منظّم",
+        "بنية تحتية لحفظ المخرجات وتشغيل الاختبارات",
+        "ملفّ إخفاق منظّم وسير عمل ليليّ جاهز"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لا يوفّر مشروع Shelf الابتدائي هذه البنية التحتية. وهذا التمرين يعيد وصلها: إعداد Playwright يحتفظ بالمخرجات الصحيحة، وبديل (fixture) يمرّر ضجيج وحدة تحكّم المتصفح، وسكربت يقرأ تقرير JSON»"
+    },
+    {
+      "id": "bfd-json",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مُبلِّغ يقرأه سكربت failure dossier؟",
+      "options": [
+        "`list`",
+        "`junit`",
+        "`json`",
+        "`html`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«مُبلِّغ `json` هو ما يقرأه سكربت failure dossier. وبدونه لا يوجد تقرير قابل للقراءة آليًا لتلخيصه.»"
+    }
+  ]
+}

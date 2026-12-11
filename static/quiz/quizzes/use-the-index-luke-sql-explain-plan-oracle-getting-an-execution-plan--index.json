@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-oracle-getting-an-execution-plan/index",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خطوة يتضمنها عرض خطة تنفيذ مع القياسات الفعلية في Oracle؟",
+      "options": [
+        "خطوة واحدة",
+        "خطوتان",
+        "ثلاث خطوات",
+        "خمس خطوات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يتضمن عرض خطة تنفيذ، مع القياسات الفعلية، في قاعدة بيانات Oracle ثلاث خطوات:»"
+    },
+    {
+      "id": "oracle-gather",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوة الأولى (الاختيارية) لعرض إحصاءات زمن التشغيل في Oracle؟",
+      "options": [
+        "تشغيل `explain plan` فقط",
+        "إعادة تشغيل الخادم",
+        "تفعيل جمع القياسات",
+        "حذف الفهرس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«للحصول على جميع إحصاءات زمن التشغيل، مثل زمن كل عملية، يجب تفعيل جمع هذه القيم أولاً.»"
+    }
+  ]
+}

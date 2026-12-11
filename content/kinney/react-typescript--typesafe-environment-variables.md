@@ -1,5 +1,5 @@
 ---
-title: "متغيّرات بيئة آمنة الأنواع"
+title: "Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typesafe-environment-variables"
 ---

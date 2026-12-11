@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/vite-react-typescript-optimization",
+  "title": "Vite + React TypeScript Optimization (تحسين Vite مع React وTypeScript)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vrt-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بفضل ماذا أحدثت Vite ثورة في تطوير React؟",
+      "options": [
+        "بينما الضغط التلقائي للصور عند البناء",
+        "البناءات المحسّنة وحدها دون استبدال ساخن",
+        "الاستبدال الساخن وحده دون تحسين البناء",
+        "الاستبدال الساخن السريع والبناءات المحسّنة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أحدثت Vite ثورة في تطوير React بفضل الاستبدال الساخن السريع كالبرق والبناءات المحسّنة.»"
+    },
+    {
+      "id": "vrt-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُشبَّه Vite؟",
+      "options": [
+        "بينما بشاحنة تنقل السيارات بين الحلبات",
+        "بسائق يستطيع إصلاح سيارته بنفسه",
+        "بمصنع سيارات يبني السيارات من الصفر",
+        "بفريق صيانة في سباقات الفورمولا 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فكّر في Vite كفريق صيانة في سباقات الفورمولا 1 لتطبيق React الخاص بك. إنه سريع بالفعل، لكن مع الضبط الصحيح وإعدادات TypeScript المناسبة، يمكنك جعله يطير حقًا.»"
+    }
+  ]
+}

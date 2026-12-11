@@ -1,5 +1,5 @@
 ---
-title: "طلبات متصفح OpenClaw"
+title: "OpenClaw Browser Prompts (طلبات متصفح OpenClaw)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/openclaw-browser-prompts"
 ---

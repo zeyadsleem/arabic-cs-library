@@ -1,5 +1,5 @@
 ---
-title: "محاكاة خصائص DOM"
+title: "Mirroring DOM Props (محاكاة خصائص DOM)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/mirror-dom-props"
 ---

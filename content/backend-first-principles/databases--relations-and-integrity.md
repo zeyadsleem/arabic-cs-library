@@ -1,5 +1,5 @@
 ---
-title: "العلاقات وسلامة المراجع"
+title: "Normalization, enums and referential integrity (العلاقات وسلامة المراجع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=4620s"
 ---

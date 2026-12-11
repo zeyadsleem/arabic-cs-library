@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/versioning-and-release-management",
+  "title": "Versioning and Release Management (إدارة الإصدارات والنشر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ver-changeset",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل المطوّر عند تشغيل `npx changeset`؟",
+      "options": [
+        "يحذف الفرع بعد الدمج",
+        "يرفع رقم الإصدار مباشرةً في كل ملف package.json في المستودع",
+        "ينشر الحزمة إلى npm",
+        "يصف تغييره كتصحيحي أو ثانوي أو رئيسي مع ملخّص يقرأه الإنسان"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يُجري مطوّر تغييرًا ويشغّل `npx changeset` لوصفه—تصحيحي أو ثانوي أو رئيسي، مع ملخّص يقرأه الإنسان.»"
+    },
+    {
+      "id": "ver-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `npx changeset version`؟",
+      "options": [
+        "ينشئ فرعًا جديدًا للإصدار",
+        "يحذف ملفات changeset المعلّقة بلا تحديث أي إصدار أو سجل تغيير في أي حزمة منها",
+        "ينشر إلى npm مباشرة",
+        "يستهلك كل التغييرات المعلّقة ويرفع الإصدارات ويحدّث الاعتمادات ويكتب سجلات التغيير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يستهلك `npx changeset version` كل التغييرات المعلّقة، ويرفع الإصدارات، ويحدّث الاعتمادات بين packages، ويكتب سجلات التغييرات.»"
+    }
+  ]
+}

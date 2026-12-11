@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مكوّن أيقونة"
+title: "Creating an Icon Component (إنشاء مكوّن أيقونة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/creating-an-icon-component"
 ---

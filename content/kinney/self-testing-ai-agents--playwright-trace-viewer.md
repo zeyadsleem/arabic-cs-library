@@ -1,5 +1,5 @@
 ---
-title: "عارض تتبّع Playwright"
+title: "The Playwright Trace Viewer (عارض تتبّع Playwright)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/playwright-trace-viewer"
 ---

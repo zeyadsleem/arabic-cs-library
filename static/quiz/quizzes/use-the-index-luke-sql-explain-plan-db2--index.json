@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-db2/index",
+  "title": "Working With Execution Plans in Db2 (LUW) (العمل مع خطط التنفيذ في Db2 (LUW))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يقدّم الكتاب أداته الخاصة لعرض خطط التنفيذ في Db2؟",
+      "options": [
+        "لأن الأداة أسرع من الخادم",
+        "لأن Db2 لا يعرض خطط التنفيذ على الإطلاق في نسخه",
+        "لأن IBM أوقفت دعم Db2",
+        "لأن أدوات IBM تعيد الخطة بصيغة غير مريحة إلى حد كبير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فالأدوات التي تقدّمها IBM تعيد خطة التنفيذ بصيغة غير مريحة إلى حد كبير.»"
+    }
+  ]
+}

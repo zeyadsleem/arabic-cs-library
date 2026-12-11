@@ -1,5 +1,5 @@
 ---
-title: "تهيئة حاويات التطوير"
+title: "Setting Up Dev Containers (تهيئة حاويات التطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/setting-up-dev-containers"
 ---

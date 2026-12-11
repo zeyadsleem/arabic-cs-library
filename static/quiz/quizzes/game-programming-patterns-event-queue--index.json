@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/event-queue/index",
+  "title": "Intent (طابور الأحداث)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/event-queue/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط طابور الأحداث؟",
+      "options": [
+        "ترتيب الأحداث أبجديًّا قبل معالجتها",
+        "تسريع معالجة الأحداث على عدّة خيوط",
+        "ضغط الرسائل لتقليل حجمها في الذاكرة",
+        "فصل إرسال الحدث عن معالجته"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فصل زمني: «افصل لحظة إرسال رسالة أو حدث عن لحظة معالجته»"
+    },
+    {
+      "id": "/book/game-programming-patterns/event-queue/index//get-next-event",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الاستدعاء إلى getNextEvent؟",
+      "options": [
+        "يرسل حدثًا جديدًا إلى نظام التشغيل",
+        "يسحب الإدخال غير المعالَج",
+        "يوقف التطبيق حتى يصل حدث جديد",
+        "يفرّغ الطابور من كل الأحداث دفعة واحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "سحب الإدخال: «الاستدعاء إلى getNextEvent() يسحب شيئاً من إدخال المستخدم غير المعالَج إلى تطبيقك»"
+    },
+    {
+      "id": "/book/game-programming-patterns/event-queue/index//interrupt-contrast",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تختلف المقاطعات عن حلقة الأحداث؟",
+      "options": [
+        "أن المقاطعات تصل من داخل التطبيق نفسه",
+        "أن المقاطعات لا تمرّ عبر الطابور أبدًا",
+        "أن المعالجات تُنفَّذ بعد انتهاء التطبيق",
+        "أن نظام التشغيل يوقف التطبيق"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قفز مفروض: «فحين تقع مقاطعة، يوقف نظام التشغيل ما كان تطبيقك يفعله ويفرض عليه القفز إلى معالج المقاطعة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/event-queue/index//why-queue",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يلزم وجود طابور للإدخال؟",
+      "options": [
+        "لأن الطابور يمنع المقاطعات كليًّا",
+        "لتقليل عدد الأحداث التي يولّدها المستخدم",
+        "لكيلا يفقده نظام التشغيل",
+        "لترتيب الإدخالات بحسب أهميتها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "حفظ الإدخال: «فإن عليه أن يذهب إلى مكان ما حتى لا يفقده نظام التشغيل بين لحظة إبلاغ سائق الجهاز عنه»"
+    }
+  ]
+}

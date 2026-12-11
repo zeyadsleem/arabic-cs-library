@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/search-and-replace-vscode",
+  "title": "Search and Replace (البحث والاستبدال)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sr-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه ميزات البحث والاستبدال؟",
+      "options": [
+        "بمرآة",
+        "بخريطة",
+        "بمفكّ براغي",
+        "بكرية بلورية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ميزات البحث والاستبدال في Visual Studio Code أشبه بكرية بلورية ترى كل شيء في قاعدة شيفرتك — فهي تحدّد الأسطر التي تحتاج إلى تعديل، ثم تغيّرها على نطاق واسع بأقل عناء.»"
+    },
+    {
+      "id": "sr-files",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الاختصار الذي يفتح عرض البحث؟",
+      "options": [
+        "`F12`",
+        "`Ctrl+Shift+F`",
+        "`Ctrl+B`",
+        "`Ctrl+P`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«اضغط `Ctrl+Shift+F` (أو `Cmd+Shift+F` على macOS) لفتح عرض البحث، الذي يفحص مساحة عملك كلها افتراضيًا.»"
+    }
+  ]
+}

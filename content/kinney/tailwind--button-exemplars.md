@@ -1,5 +1,5 @@
 ---
-title: "نماذج الأزرار"
+title: "Button Exemplars (نماذج الأزرار)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 ---

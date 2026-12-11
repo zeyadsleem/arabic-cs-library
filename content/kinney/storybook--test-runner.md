@@ -1,5 +1,5 @@
 ---
-title: "إعداد مشغّل اختبارات"
+title: "Setting Up a Test Runner (إعداد مشغّل اختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/test-runner"
 ---

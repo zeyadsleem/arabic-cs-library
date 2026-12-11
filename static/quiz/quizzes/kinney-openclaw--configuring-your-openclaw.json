@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/configuring-your-openclaw",
+  "title": "Configuring Your OpenClaw (تهيئة OpenClaw لديك)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cfg-user",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حد الحقن الذي يمنحه OpenClaw لـ`USER.md`؟",
+      "options": [
+        "4000 حرف",
+        "10000 حرف",
+        "1000 حرف",
+        "بلا حد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويمنح OpenClaw حاليًا `USER.md` حدًّا منفصلًا للحقن قدره 4000 حرف، لذا إبقاؤه مركّزًا مهمّ جدًا.»"
+    },
+    {
+      "id": "cfg-soul",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يشرح `SOUL.md`؟",
+      "options": [
+        "كيف تُنفَّذ المهام خطوة بخطوة",
+        "كيف تُدار القنوات",
+        "أيّ نوع من المساعدين تريد أن تكون",
+        "كيف تُحفظ الذاكرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إذا شرح `AGENTS.md` ما الذي يجب فعله، فإن `SOUL.md` يشرح أيّ نوع من المساعدين تريد أن تكون.»"
+    }
+  ]
+}

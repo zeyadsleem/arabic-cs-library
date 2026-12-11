@@ -1,5 +1,5 @@
 ---
-title: "دعم الوضع الداكن"
+title: "Supporting Dark Mode (دعم الوضع الداكن)"
 ---
 
 هناك عدد من الطرق التي يمكننا بها إضافة الوضع الداكن إلى مكوّننا، لكن لنبدأ بسلوك المسار الأقل مقاومة باستخدام Tailwind، فقد أرسينا الأساس [سابقًا](https://stevekinney.com/courses/storybook/setting-up-tailwind).

@@ -1,5 +1,5 @@
 ---
-title: "تشغيل العمل بلا إشراف"
+title: "Running Unattended Work (تشغيل العمل بلا إشراف)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-running-unattended-work"
 ---

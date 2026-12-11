@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/codemods-at-scale",
+  "title": "Codemods at Scale (Codemods على نطاق واسع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cm-warn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل بالأنماط التي لا يستطيع التحويل معالجتها تلقائيًا؟",
+      "options": [
+        "تتجاهلها وتكمل التحويل",
+        "تعيد تشغيل التحويل مرة أخرى من الصفر",
+        "تحذف الشيفرة التي لا تُحوَّل",
+        "تضيف `console.warn` وتراجع الفرق"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أضف `console.warn` للأنماط التي لا تستطيع معالجتها تلقائيًا، وراجع الفرق (diff).»"
+    },
+    {
+      "id": "cm-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العقدة التي يبحث عنها codemod عند البحث عن الاستيرادات؟",
+      "options": [
+        "عُقد `JSXElement`",
+        "عُقد `VariableDeclarator`",
+        "عُقد `CallExpression`",
+        "عُقد `ImportDeclaration`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فهو يبحث عن عُقد `ImportDeclaration` التي تطابق `source.value` فيها تلك السلسلة.»"
+    }
+  ]
+}

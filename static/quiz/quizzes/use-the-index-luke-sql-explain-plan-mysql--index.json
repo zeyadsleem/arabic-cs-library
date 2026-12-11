@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql/index",
+  "title": "MySQL (قاعدة بيانات MySQL)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-versions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "على أيّ إصدارات MySQL تنطبق الطريقة الموصوفة؟",
+      "options": [
+        "5.7 وما قبله",
+        "5.6 فقط",
+        "جميع إصدارات MySQL",
+        "8.0 فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تنطبق الطريقة الموصوفة في هذا القسم على جميع إصدارات MySQL.»"
+    }
+  ]
+}

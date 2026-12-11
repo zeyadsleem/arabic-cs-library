@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/moretypes/p17",
+  "title": "التكرار على النطاق، تتمّة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأيّ رمز نتجاهل الفهرس أو القيمة؟",
+      "options": [
+        "بالرمز & قبل المتغيّر",
+        "بالكلمة nil في الموضع",
+        "بالشرطة السفلية _",
+        "بالرمز * في الموضع الأول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يمكنك تجاهل الفهرس أو القيمة بالإسناد إلى _."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تحصل على الفهرس وحده؟",
+      "options": [
+        "بكتابة _ في الموضع الأول",
+        "بحذف المتغيّر الثاني",
+        "باستعمال len وحدها",
+        "بحذف المتغيّر الأول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "إذا كنت تريد الفهرس فقط فيمكنك حذف المتغيّر الثاني، كما في for i := range pow."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ صيغة تأخذ القيمة وحدها؟",
+      "options": [
+        "for value := range pow تمامًا",
+        "for i := range pow وحدها",
+        "for i, _ := range pow نفسها",
+        "for _, value := range pow"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصيغة for _, value := range pow تتجاهل الفهرس وتأخذ القيمة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل يمكن استعمال range على خريطة؟",
+      "options": [
+        "نعم، لكن بلا فهرس إطلاقًا",
+        "لا، على الشرائح فقط",
+        "لا، إلا في الحلقات اللانهائية",
+        "نعم، كما على الشريحة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صيغة range تمرّ على عناصر شريحة أو خريطة."
+    }
+  ]
+}

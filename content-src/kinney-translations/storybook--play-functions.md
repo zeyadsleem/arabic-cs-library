@@ -1,5 +1,5 @@
 ---
-title: "دوال التشغيل (Play Functions)"
+title: "Play Functions (دوال التشغيل)"
 ---
 
 تأمّل منطقة النص هذه لحظة.

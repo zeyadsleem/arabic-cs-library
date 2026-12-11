@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/decorators",
+  "title": "Using Decorators for Context (استخدام المزيّنات للسياق)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dec-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل المزيّنات؟",
+      "options": [
+        "تغيّر الأنواع في ملفّ القصة",
+        "تولّد القصص تلقائيًّا من المكوّن",
+        "تحذف المكوّن من القصة نهائيًّا",
+        "تغلّف المكوّن في قصتك بمكوّن آخر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تتيح لك **decorators (المزيّنات)** (decorators) تغليف المكوّن في قصتك بمكوّن آخر.»"
+    },
+    {
+      "id": "dec-use",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يستخدم الـdecorators في مثال السمات؟",
+      "options": [
+        "`@storybook/addons-themes`",
+        "`@storybook/addon-actions`",
+        "`@storybook/addon-docs`",
+        "`@storybook/addon-a11y`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإضافة إلى ذلك، يستخدم [`@storybook/addons-themes`](https://storybook.js.org/addons/@storybook/addon-themes/) الـ decorators لتطبيق السمات على قصصك.»"
+    }
+  ]
+}

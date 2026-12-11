@@ -1,5 +1,5 @@
 ---
-title: "المعاملات (Parameters)"
+title: "Parameters (المعاملات)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/parameters"
 ---

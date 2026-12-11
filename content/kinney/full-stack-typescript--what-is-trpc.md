@@ -1,5 +1,5 @@
 ---
-title: "ما هو tRPC؟"
+title: "What is tRPC? (ما هو tRPC؟)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/what-is-trpc"
 ---

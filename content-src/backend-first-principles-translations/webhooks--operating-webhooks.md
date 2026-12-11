@@ -1,5 +1,5 @@
 ---
-title: "الكمون وإعادة المحاولات والرصد"
+title: "Latency, retries and observability (الكمون وإعادة المحاولات والرصد)"
 ---
 
 ## A webhook is a notification, not a copy (الـ webhook إشعار لا نسخة)

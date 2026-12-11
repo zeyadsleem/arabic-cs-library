@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/using-dev-containers-in-vscode",
+  "title": "Setting Up a Dev Container (إعداد حاوية تطوير)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "udc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما قلب حاويات التطوير؟",
+      "options": [
+        "ملف `launch.json`",
+        "ملف `devcontainer.json`",
+        "ملف `settings.json`",
+        "ملف `Dockerfile`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«قلب حاويات التطوير هو ملف `devcontainer.json`»"
+    },
+    {
+      "id": "udc-shift",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الانتقال الذي تصفه الصفحة؟",
+      "options": [
+        "من CLI إلى GUI",
+        "من الاختبار إلى النشر",
+        "من JavaScript إلى TypeScript",
+        "من «لماذا» إلى «كيف» نهيّئ حاويات التطوير"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«بعد أن فهمنا «لماذا»، لننتقل إلى الجانب العملي ونتعلّم «كيف» نُهيّئ **Dev Containers (حاويات التطوير)** في Visual Studio Code.»"
+    }
+  ]
+}

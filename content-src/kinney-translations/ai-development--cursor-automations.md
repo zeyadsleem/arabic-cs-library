@@ -1,5 +1,5 @@
 ---
-title: "أتمتات Cursor"
+title: "Cursor Automations (أتمتات Cursor)"
 ---
 
 تشغّل [أتمتات Cursor](https://cursor.com/docs/cloud-agent/automations) وكلاء السحابة وفق جدول أو حدث. واعتبارًا من [Cursor 3.8](https://cursor.com/changelog)، يمكن أيضًا إنشاء الأتمتات من مهارة `/automate`.

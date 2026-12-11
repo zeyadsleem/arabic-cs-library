@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/dp_solution_pipeline",
+  "title": "Dynamic Programming Problem-Solving Approach (منهج حل مسائل البرمجة الديناميكية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline//three-properties",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخصائص الثلاث التي تشير إلى مسألة برمجة ديناميكية؟",
+      "options": [
+        "مسائل فرعية مستقلة وبنية خطية وقيود صارمة",
+        "مسائل متداخلة وبنية مثلى وانعدام التأثيرات",
+        "قرارات متسلسلة وشجرة ثنائية وحالات محدودة",
+        "مصفوفة ثنائية الأبعاد وترتيب تصاعدي وشروط حدية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الثلاث معًا: «إذا كانت المسألة تتضمن مسائل فرعية متداخلة وبنية فرعية مثلى وتخلو من التأثيرات اللاحقة (no aftereffects)»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline//decision-tree",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما نموذج شجرة القرار في هذه المسائل؟",
+      "options": [
+        "كل عقدة مسألة فرعية وكل مسار ترتيب تنفيذ",
+        "كل عقدة قيمة وكل مسار مجموع تلك القيم",
+        "كل عقدة قرار وكل مسار تسلسل من القرارات",
+        "كل عقدة حالة نهائية وكل مسار حل كامل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العقد قرارات والمسارات تسلسلات: «حيث تمثّل كل عقدة قراراً ويمثّل كل مسار تسلسلاً من القرارات»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline//negative-signal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي هدف يشير إلى أن المسألة ليست من البرمجة الديناميكية؟",
+      "options": [
+        "أن يكون المطلوب كل الحلول لا الأمثل",
+        "أن تُوصف المسألة بشبكة ثنائية الأبعاد",
+        "أن يكون المطلوب أقل تكلفة ممكنة في المسار",
+        "أن تتضمّن المسألة قرارات متسلسلة متعددة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كل الحلول لا الأمثل: «هدف المسألة إيجاد جميع الحلول الممكنة، لا إيجاد الحل الأمثل»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline//solution-steps",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الخطوات العامة لحل مسألة برمجة ديناميكية؟",
+      "options": [
+        "وصف القرارات وتحديد الحالات وبناء الجدول",
+        "تعداد الحلول كلها ثم اختيار أقلها تكلفة",
+        "ترتيب المدخلات ثم البحث الثنائي عن الحل الأمثل",
+        "بناء شجرة قرار ثم اجتيازها بالعرض أولًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخطوات معروفة: «لكنها تتبع عموماً هذه الخطوات»"
+    }
+  ]
+}

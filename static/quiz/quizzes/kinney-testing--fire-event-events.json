@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/fire-event-events",
+  "title": "List of Events You Can Fire (قائمة الأحداث التي يمكنك إطلاقها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fee-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد قائمة الأحداث الكاملة؟",
+      "options": [
+        "في ملفّ `package.json` داخل قسم التبعيات بالمشروع",
+        "في الشيفرة المصدرية التي بحث عنها الكاتب",
+        "في صفحة التوثيق الرسمية على موقع المكتبة وحدها",
+        "في ملفّ `package.json` ضمن حقل `events` الخاصّ بالمكتبة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إن كنت ترغب في رؤية قائمة كاملة بالأحداث التي يمكنك إطلاقها، فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك]»"
+    },
+    {
+      "id": "b-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين بحث المؤلف عن قائمة الأحداث الكاملة؟",
+      "options": [
+        "في ملفّ إعداد TypeScript الذي يحمل تعريفات الأنواع",
+        "في الشيفرة المصدرية لمكتبة dom-testing-library",
+        "في ملفّ إعداد Vitest داخل مجلّد المشروع نفسه",
+        "في توثيق المتصفّح الخاصّ بواجهة الأحداث الأصلية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك](https://raw.githubusercontent.com/testing-library/dom-testing-library/main/src/event-map.js).»"
+    }
+  ]
+}

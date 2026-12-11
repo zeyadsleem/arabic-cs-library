@@ -1,5 +1,5 @@
 ---
-title: "مختبر (اختياري)"
+title: "Lab (Optional) [مختبر (اختياري)]"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-rewrite-the-bad-claude-md"
 ---

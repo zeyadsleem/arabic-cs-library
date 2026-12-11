@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-the-dom",
+  "title": "The Setup (التهيئة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "td-node",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفتقد Node في سياق الاختبار؟",
+      "options": [
+        "الملفات",
+        "المؤقّتات",
+        "DOM",
+        "الشبكة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لكنه يفتقد أيضًا مجموعة من الأشياء التي تجدها عادةً في متصفحك المفضّل—وهي DOM.»"
+    },
+    {
+      "id": "td-jsdom",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُستخدم JSDOM؟",
+      "options": [
+        "بتثبيت متصفح",
+        "بتشغيل خادم",
+        "بضبطها كبيئة لاختباراتك",
+        "بتحويل الشيفرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لاستخدام [JSDOM](https://www.npmjs.com/package/jsdom)، يمكنك ضبطها كـ**environment (بيئة)** لاختباراتك.»"
+    }
+  ]
+}

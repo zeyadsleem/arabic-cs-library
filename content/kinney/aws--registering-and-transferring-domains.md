@@ -1,5 +1,5 @@
 ---
-title: "تسجيل النطاقات ونقلها"
+title: "Registering and Transferring Domains (تسجيل النطاقات ونقلها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/registering-and-transferring-domains"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p20",
+  "title": "تمرين: الأخطاء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يُطلب في التمرين؟",
+      "options": [
+        "تحويل Sqrt إلى بنية جديدة",
+        "حذف Sqrt من الملف كلّه",
+        "تعديل Sqrt لترجع error",
+        "تغيير اسم Sqrt إلى Abs"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "انسخ دالتك Sqrt من التمرين السابق وعدّلها لتُرجع قيمة من النوع error."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُرجع Sqrt قيمة خطأ غير معدومة؟",
+      "options": [
+        "عند إعطائها عددًا صحيحًا",
+        "عند إعطائها عددًا سالبًا",
+        "عند إعطائها عددًا كسريًّا",
+        "عند إعطائها صفرًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تُرجع Sqrt قيمة خطأ غير معدومة عند إعطائها عددًا سالبًا، لأنها لا تدعم الأعداد المركّبة."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النوع الجديد المطلوب إنشاؤه؟",
+      "options": [
+        "SqrtError من نوع bool فقط لا غير",
+        "ErrSqrt من نوع int في الملف الجديد",
+        "ErrNegativeSqrt من نوع float64",
+        "NegativeSqrt من نوع string نصّي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يُنشأ نوع جديد بالصيغة type ErrNegativeSqrt float64."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن ينفّذ هذا النوع؟",
+      "options": [
+        "واجهة error بتابع Error",
+        "لا شيء إطلاقًا",
+        "واجهة io.Reader بتابع Read",
+        "واجهة Stringer بتابع String"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يُجعَل النوع ينفّذ error بإعطائه تابعًا func (e ErrNegativeSqrt) Error() string."
+    }
+  ]
+}

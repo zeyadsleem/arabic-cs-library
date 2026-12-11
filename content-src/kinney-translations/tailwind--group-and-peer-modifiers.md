@@ -1,5 +1,5 @@
 ---
-title: "معدِّلات group وpeer"
+title: "Group and Peer Modifiers (معدِّلات group وpeer)"
 ---
 
 معدِّلا `group` و`peer` من أقوى ميزات Tailwind لإنشاء مكوّنات تفاعلية دون كتابة CSS مخصص. يتيحان لك تنسيق العناصر بناءً على حالة العناصر الأب (`group`) أو الأشقاء (`peer`).

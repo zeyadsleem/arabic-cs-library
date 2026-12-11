@@ -1,5 +1,5 @@
 ---
-title: "مزالق أداء Context API"
+title: "Context API Performance Pitfalls (مزالق أداء Context API)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/context-api-performance-pitfalls"
 ---

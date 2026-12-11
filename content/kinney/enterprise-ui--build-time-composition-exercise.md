@@ -1,5 +1,5 @@
 ---
-title: "التمرين 2: التركيب وقت البناء"
+title: "Exercise 2: Build-Time Composition (التمرين 2: التركيب وقت البناء)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/build-time-composition-exercise"
 ---
@@ -122,7 +122,7 @@ import { AnalyticsDashboard } from '@pulse/analytics';
 
 ينبغي أن ترى لوحة المعلومات تعمل على `http://localhost:5173` مع:
 
-- شريط جانبي يعرض **“Pulse”** كاسم التطبيق و**“Grace Hopper”** وتحتها **“admin”**
+- شريط جانبي يعرض **“Pulse”** كاسم التطبيق و<strong>“Grace Hopper”</strong> وتحتها **“admin”**
 - عرض التحليلات مع بطاقات إحصائية (12,847 / 3,291 / $284,100 / 3.2%)
 - مخطط أعمدة مع مفاتيح تبديل النطاق الزمني (7d / 30d / 90d)
 - جدول **“النشاط الأخير”** أسفل المخطط

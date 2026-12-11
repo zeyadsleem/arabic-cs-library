@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p17",
+  "title": "أنواع التمثيل النصي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما أشهر واجهة تعرّفها حزمة fmt؟",
+      "options": [
+        "Reader في حزمة fmt",
+        "Writer في حزمة fmt",
+        "Stringer",
+        "Abser في حزمة fmt"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "من أكثر الواجهات انتشارًا واجهة Stringer التي تعرّفها حزمة fmt."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التابع الوحيد في واجهة Stringer؟",
+      "options": [
+        "Abs() float64",
+        "String() string",
+        "Write(p []byte)",
+        "Read(p []byte)"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "واجهة Stringer تعرّف تابعًا واحدًا هو String() string."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يستطيع النوع الذي ينفّذ Stringer؟",
+      "options": [
+        "نسخ نفسه إلى ملف",
+        "تحويل نفسه إلى مؤشر",
+        "وصف نفسه بسلسلة نصية",
+        "حذف حقوله من الذاكرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "النوع الذي ينفّذ Stringer هو نوع يمكنه وصف نفسه بسلسلة نصية."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يبحث عن هذه الواجهة؟",
+      "options": [
+        "حزمة fmt وحدها دون سواها",
+        "حزمة الاختبار وحدها دون غيرها",
+        "fmt وحزم كثيرة غيرها",
+        "حزمة main فقط دون غيرها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تبحث حزمة fmt وحزم كثيرة غيرها عن هذه الواجهة لطباعة القيم."
+    }
+  ]
+}

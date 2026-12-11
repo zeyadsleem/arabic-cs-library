@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/requesting-a-certificate-in-acm",
+  "title": "Requesting a Certificate in ACM (طلب شهادة في ACM)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acm-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يجب أن تُنشأ شهادات CloudFront دائمًا؟",
+      "options": [
+        "في `us-west-2`",
+        "في منطقة التوزيع",
+        "في أي منطقة",
+        "في `us-east-1`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أنشئ دائمًا شهادات CloudFront في `us-east-1`.»"
+    },
+    {
+      "id": "acm-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لمن تكون الشهادة الموفَّرة في `us-west-2` متاحة؟",
+      "options": [
+        "فقط للخدمات العاملة في `us-west-2`",
+        "لمنطقة `us-east-1` وحدها",
+        "لكل الخدمات العالمية بلا أي استثناء",
+        "لـ CloudFront فقط لا غير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فالشهادة الموفَّرة في `us-west-2` متاحة فقط للخدمات العاملة في `us-west-2`.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "أداء البيانات الزمنية الحقيقية في React"
+title: "Real-Time Data Performance in React (أداء البيانات الزمنية الحقيقية في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/real-time-data-performance"
 ---

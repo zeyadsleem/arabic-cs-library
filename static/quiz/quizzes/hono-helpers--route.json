@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/route",
+  "title": "Route Helper (مساعد `Route`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "routepath-pattern",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد routePath(c) داخل معالج مسار /posts/:id؟",
+      "options": [
+        "مصفوفة بكل المسارات التي طابقت الطلب",
+        "اسم الدالة handler المسجَّلة على المسار",
+        "نمط المسار المسجَّل كما هو: /posts/:id",
+        "المسار الفعلي للطلب مع قيمة المعامل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يعيد نمط المسار (route path pattern) المُسجَّل للمعالج (handler) الحالي»، فيظهر /posts/:id لا /posts/123."
+    },
+    {
+      "id": "matchedroutes-content",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يعيده matchedRoutes(c)؟",
+      "options": [
+        "كل المسارات المطابقة للطلب بما فيها الوسائط",
+        "أسماء الموجّهات التي اختبرها SmartRouter",
+        "المسار المطابق الأخير وحده دون الوسائط",
+        "المسارات المسجّلة في التطبيق كلها بلا تصفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعيد مصفوفة بجميع المسارات التي تطابقت مع الطلب الحالي، بما في ذلك الوسائط»، كما في مثال /api/* ثم /api/users/:id."
+    },
+    {
+      "id": "baseroute-vs-base",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين baseRoutePath(c) وbasePath(c)؟",
+      "options": [
+        "الأولى المسار الفعلي، والثانية نمط المسار المسجَّل",
+        "الأولى النمط، والثانية مع المعاملات الفعلية",
+        "الأولى للتطبيقات الفرعية، والثانية للتطبيق الجذر وحده",
+        "لا فرق، والاثنتان تعيدان المسار الأساسي نفسه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "baseRoutePath تعيد النمط كما في التوجيه مثل /:sub، أما basePath فتعيد «المسار الأساسي (base path) مع المعاملات المضمّنة من الطلب الفعلي» مثل /api."
+    },
+    {
+      "id": "index-argument",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "في مسار يليه وسيط /api/*، ماذا يعيد routePath(c, -1)؟",
+      "options": [
+        "المسار الأساسي للتطبيق دون أي معاملات",
+        "نمط آخر مسار مطابق، أي مسار المعالج نفسه",
+        "أول مسار مطابق في السلسلة، أي نمط الوسيط",
+        "خطأً لأن المعامل يجب أن يكون صفرًا أو أكبر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "معامل الفهرس يعمل «على غرار Array.prototype.at()»، فـ routePath(c, 0) يعيد /api/* وroutePath(c, -1) يعيد /api/users/:id."
+    }
+  ]
+}

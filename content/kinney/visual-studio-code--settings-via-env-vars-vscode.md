@@ -1,5 +1,5 @@
 ---
-title: "التحكّم في الإعدادات بمتغيّرات البيئة"
+title: "Controlling Settings With Environment Variables (التحكّم في الإعدادات بمتغيّرات البيئة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/settings-via-env-vars-vscode"
 ---

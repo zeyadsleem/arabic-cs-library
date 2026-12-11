@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/4_Skiplists/index",
+  "title": "4. Skiplists (4. قوائم التخطّي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/4_Skiplists/index//layers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُبنى القائمة Lr من Lr−1؟",
+      "options": [
+        "بأخذ أصغر نصف العناصر",
+        "رمي عملة لكل عنصر",
+        "بأخذ كل عاشر عنصر",
+        "بنقل كل العناصر دون استثناء"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "رمي العملة: «إذا ظهر وجه العملة»"
+    },
+    {
+      "id": "/book/open-data-structures/4_Skiplists/index//search-length",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الطول المتوقع لمسار البحث في قائمة تخطٍ؟",
+      "options": [
+        "log log n",
+        "الجذر التربيعي لـ n",
+        "2 log n + O(1)",
+        "n / 2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مسار قصير: «الطول المتوقع لمسار البحث عن أي عقدة»"
+    },
+    {
+      "id": "/book/open-data-structures/4_Skiplists/index//randomness",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي شيء تعتمد كفاءة قائمة التخطي؟",
+      "options": [
+        "على العشوائية",
+        "على ترتيب إدخال العناصر",
+        "على عدد مستويات الشجرة",
+        "على نوع العناصر المخزّنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "عشوائية: «وتعتمد كفاءة قوائم التخطي على استخدامها للعشوائية»"
+    },
+    {
+      "id": "/book/open-data-structures/4_Skiplists/index//stop-rule",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تتوقف عملية بناء المستويات؟",
+      "options": [
+        "عند الوصول إلى مستوى log n",
+        "عند إنشاء قائمة فارغة",
+        "عند بقاء عنصر واحد",
+        "بعد عشر رميات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شرط التوقف: «عند إنشاء قائمة»"
+    }
+  ]
+}

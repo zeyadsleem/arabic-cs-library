@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/module-federation",
+  "title": "Module Federation (اتحاد الوحدات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mf-strict",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث بلا `strictVersion`؟",
+      "options": [
+        "يُثبَّت الإصدار الأقدم دائمًا بلا أي تحذير في الطرفية له",
+        "يُستخدم أعلى تطابق دلالي وقد تحصل الوحدة البعيدة على React 18",
+        "يفشل البناء في وقت الترجمة",
+        "يُلغى المشاركة كليًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وبلا `strictVersion`، يستخدم أعلى تطابق دلالي، ما يعني أن الـ remote module ستحصل على React 18 شاءت أم أبت.»"
+    },
+    {
+      "id": "mf-plugin",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإضافة الأصلية المدمجة في webpack 5 لاتحاد الوحدات؟",
+      "options": [
+        "`webpack.container.ModuleFederationPlugin`",
+        "`federation-webpack`",
+        "`ModuleFederationPluginV2`",
+        "`@module-federation/enhanced`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يملك webpack 5 الإضافة الأصلية المدمجة `webpack.container.ModuleFederationPlugin`.»"
+    }
+  ]
+}

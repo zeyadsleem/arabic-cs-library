@@ -1,5 +1,5 @@
 ---
-title: "التخطيط التلقائي (Auto Layout)"
+title: "Auto Layout (التخطيط التلقائي)"
 ---
 
 ضبط كل شيء يدويًا أمر صعب، ونحن بالتأكيد لا نرتّب واجهاتنا بالبكسل في المتصفّح. تخيّل لو كان كل ما تعرفه وتحبّه في [flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox) متاحًا لك. حسنًا، إنه متاح. لكنه يُعرف باسم التخطيط التلقائي (auto layout).

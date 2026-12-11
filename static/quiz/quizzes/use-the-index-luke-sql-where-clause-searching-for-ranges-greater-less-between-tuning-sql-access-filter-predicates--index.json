@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index",
+  "title": "Greater, Less and `BETWEEN` (أكبر وأصغر و`BETWEEN`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "range-golden",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القاعدة الذهبية في الفهرسة عند استخدام `INDEX RANGE SCAN`؟",
+      "options": [
+        "إبقاء نطاق الفهرس الممسوح أصغر ما يمكن",
+        "تجنّب الفهارس المُدمجة",
+        "فهرسة كل الأعمدة في الجدول دائمًا",
+        "استخدام `between` دائماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لذا فالقاعدة الذهبية في الفهرسة هي إبقاء **scanned index range (نطاق الفهرس الممسوح)** أصغر ما يمكن.»"
+    },
+    {
+      "id": "range-dob-scan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُمسح فهرس على `DATE_OF_BIRTH` في استعلام نطاق؟",
+      "options": [
+        "يبدأ المسح عند التاريخ الأول وينتهي عند الثاني",
+        "يُمسح الفهرس كاملاً في كل استعلام من هذا النوع",
+        "لا يُستخدم الفهرس",
+        "يُمسح الجدول كاملاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يُمسح فهرس على `DATE_OF_BIRTH` إلا في النطاق المحدَّد. فيبدأ المسح عند التاريخ الأول وينتهي عند الثاني.»"
+    }
+  ]
+}

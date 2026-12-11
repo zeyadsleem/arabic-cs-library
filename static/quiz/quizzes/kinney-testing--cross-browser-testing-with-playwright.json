@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/cross-browser-testing-with-playwright",
+  "title": "Cross-Browser Tests with Playwright (الاختبارات عبر المتصفحات مع Playwright)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cbt-odds",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما احتمال أن يستخدم تطبيقك أحدث نسخة Chrome فقط؟",
+      "options": [
+        "يقارب احتمال إن",
+        "أنه مؤكد",
+        "أنه صفر",
+        "أنه مرتفع جدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احتمال أن يستخدم تطبيقك نسخة Chrome الأحدث فقط طوال الوقت»"
+    },
+    {
+      "id": "cbt-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الهدف من الإعداد السريع؟",
+      "options": [
+        "إلغاء الاختبارات",
+        "التعامل مع غرائب المتصفحات دون إحباط",
+        "تقليل التغطية",
+        "تشغيل كل المتصفحات دائمًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لنستكشف طريقة سريعة وعملية لإعداد الاختبار عبر المتصفحات حتى تتعامل مع غرائب المتصفحات دون النقر بغضب إلى النسيان.»"
+    }
+  ]
+}

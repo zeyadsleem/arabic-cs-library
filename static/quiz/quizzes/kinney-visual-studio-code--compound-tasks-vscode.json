@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/compound-tasks-vscode",
+  "title": "Compound Tasks (المهام المركّبة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ctv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح المهام المركّبة؟",
+      "options": [
+        "تشغيل مهمة واحدة على عدّة مجلّدات جذور",
+        "تشغيل مهام متعددة بالتتابع",
+        "تشغيل مهام متعددة بالتوازي في الوقت نفسه",
+        "بينما تربط المهام باختصارات لوحة المفاتيح وحدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تتيح لك **compound tasks (المهام المركّبة)** تشغيل مهام متعددة بالتتابع. ويفيد ذلك في تنسيق مسارات عمل معقّدة.»"
+    },
+    {
+      "id": "ctv-props",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خاصيتين تتحكّمان في التشغيل؟",
+      "options": [
+        "`command` و`args`",
+        "`dependsOn` و`dependsOrder`",
+        "`group` و`problemMatcher`",
+        "`label` و`type`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تحتاج إلى التحكّم في المهام التي تُشغَّل (`dependsOn`) وفي طريقة تشغيلها بالنسبة إلى بعضها (`dependsOrder`)»"
+    }
+  ]
+}

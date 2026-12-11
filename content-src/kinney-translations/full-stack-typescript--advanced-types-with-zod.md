@@ -1,5 +1,5 @@
 ---
-title: "أنواع متقدمة مع Zod"
+title: "Advanced Types with Zod (أنواع متقدمة مع Zod)"
 ---
 
 ## Literals (القيم الحرفية)

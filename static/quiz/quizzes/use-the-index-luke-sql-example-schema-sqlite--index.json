@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sqlite/index",
+  "title": "SQLite (أمثلة SQLite)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlite-links",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الصفحتان المحلّيّتان اللتان يرتبط بهما ملحق SQLite؟",
+      "options": [
+        "الترتيب والتجميع والنتائج الجزئية",
+        "جملة where وعملية الربط",
+        "الإدراج والحذف والتحديث فقط",
+        "لا وصلات محلّيّة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تسرد الصفحة وصلات: جملة where، وعملية الربط، ثم اختبار الثلاث دقائق على موقع الكتاب."
+    }
+  ]
+}

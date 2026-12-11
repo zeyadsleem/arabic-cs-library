@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql01/index",
+  "title": "Database Cluster, Databases, and Tables (عنقود قواعد البيانات والجداول)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql01/index//cluster-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عنقود قواعد البيانات في PostgreSQL؟",
+      "options": [
+        "نسخة احتياطية كاملة تُستعاد عند الفشل",
+        "مجموعة قواعد يديرها خادم واحد على مضيف واحد",
+        "فهرس يجمع جداول قاعدة البيانات كلها",
+        "مجموعة خوادم قواعد بيانات موزّعة على مضيفين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خادم واحد لا خوادم: «يعمل خادم PostgreSQL على مضيف واحد ويدير عنقود قواعد بيانات واحدًا»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql01/index//oid-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معرّف الكائن (OID)؟",
+      "options": [
+        "عدد صحيح غير مُوقَّع بطول 4 بايت لكل كائن",
+        "رقم صف متسلسل يبدأ من الواحد داخل الجدول",
+        "معرّف فريد يُسنَد إلى كل صف في الإصدار 11",
+        "سلسلة نصية بطول 16 محرفًا لكل جدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أربعة بايت غير موقّعة: «تُدار جميع كائنات قاعدة البيانات في PostgreSQL داخليًا بواسطة معرّفات الكائنات (OIDs) الخاصة بكل منها، وهي أعداد صحيحة غير مُوقَّعة بطول 4 بايت»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql01/index//oid-catalogs",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أين تُخزَّن معرّفات قواعد البيانات وجداول الكومة؟",
+      "options": [
+        "في pg_oid وpg_table على التوالي",
+        "في ملفات البيانات نفسها لا في كتالوجات",
+        "في pg_database وpg_class على التوالي",
+        "في pg_class لكل الكائنات بلا تمييز"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "كتالوجان مختلفان: «تُخزَّن معرّفات OIDs الخاصة بقواعد البيانات وجداول الكومة في pg_database وpg_class على التوالي»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql01/index//row-oids-ended",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا توقّف في الإصدار 11 من PostgreSQL؟",
+      "options": [
+        "إسناد OID تلقائيًّا لكل صف",
+        "إسناد معرّف OID للجداول والفهارس",
+        "استخدام معرّفات OID داخل قاعدة البيانات",
+        "تخزين معرّفات OID في كتالوجات النظام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "صفوف بلا OID: «كانت قاعدة البيانات قادرة على إسناد معرّف كائن»"
+    }
+  ]
+}

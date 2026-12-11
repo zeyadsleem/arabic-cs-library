@@ -1,5 +1,5 @@
 ---
-title: "تنظيم القصص والتوثيق"
+title: "Organizing Stories and Documentation (تنظيم القصص والتوثيق)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/naming-and-hierarchy"
 ---

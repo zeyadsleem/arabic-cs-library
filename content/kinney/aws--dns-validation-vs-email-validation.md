@@ -1,5 +1,5 @@
 ---
-title: "التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني"
+title: "DNS Validation vs. Email Validation (التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dns-validation-vs-email-validation"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/ai-agents/index",
+  "title": "حزمة AHA للوكلاء الذكيين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/ai-agents/index//why-skill",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا كُتبت قواعد الحزمة بصيغة يقرأها الوكيل؟",
+      "options": [
+        "لأن الوكلاء لا يستطيعون قراءة HTML",
+        "لأن الملف يُستخدم بدلًا من التوثيق الرسمي",
+        "لأن الوكلاء يرفضون العمل مع Astro",
+        "لأنهم يميلون إلى JSON"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عادة الوكلاء: «ويميلون بدافع من العادة إلى واجهة برمجية بصيغة JSON وإلى استدعاء fetch()»"
+    },
+    {
+      "id": "/book/ahastack/ai-agents/index//skill-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ملف المهارة؟",
+      "options": [
+        "ملف Markdown",
+        "ملف إعدادات لمحرّر VS Code",
+        "قاعدة بيانات صغيرة للتجارب",
+        "حزمة npm تحوي شيفرة المكتبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ملف Markdown: «إنها مهارة (skill): ملف Markdown يضمّ النموذج الذهني، وتفاصيل Astro، وسمات htmx 4 وكيف تختلف عن htmx 2»"
+    },
+    {
+      "id": "/book/ahastack/ai-agents/index//state-owner",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من يملك الحالة حسب قواعد الحزمة؟",
+      "options": [
+        "العميل، ويحفظ الحالة في المتصفّح",
+        "الوكيل، ويولّد الصفحات عند الطلب",
+        "قاعدة D1 وحدها بلا خادم",
+        "الخادم، ويُرجع HTML"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الخادم يملك الحالة: «The server owns the state. Endpoints return HTML fragments, never JSON.»"
+    },
+    {
+      "id": "/book/ahastack/ai-agents/index//install-cli",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي أمر تُثبَّت المهارة عبر Skills CLI؟",
+      "options": [
+        "npx skills add",
+        "npm install ahastack-skill",
+        "curl -O ahastack.dev/SKILL.md",
+        "npx astro add aha-stack"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أمر التثبيت: «npx skills add flaviocopes/ahastack.dev@aha-stack»"
+    }
+  ]
+}

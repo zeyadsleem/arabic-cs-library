@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-obfuscation/index",
+  "title": "Obfuscated Conditions (الشروط المُعتَّمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "obf-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشروط المُعتَّمة؟",
+      "options": [
+        "عبارات `where` بلا فهرس",
+        "شروط تُنفَّذ على مستوى التطبيق فقط لا على قاعدة البيانات",
+        "شروط لا تحتوي `null`",
+        "عبارات `where` تُصاغ بطريقة تمنع الاستخدام السليم للفهرس"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«و**obfuscated conditions (الشروط المُعتَّمة)** هي عبارات `where` تُصاغ بطريقة تمنع الاستخدام السليم للفهرس.»"
+    }
+  ]
+}

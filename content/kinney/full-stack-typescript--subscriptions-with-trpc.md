@@ -1,5 +1,5 @@
 ---
-title: "الاشتراكات (Subscriptions) في tRPC"
+title: "Subscriptions with tRPC (الاشتراكات في tRPC)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/subscriptions-with-trpc"
 ---

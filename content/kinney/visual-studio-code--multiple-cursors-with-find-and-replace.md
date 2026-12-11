@@ -1,5 +1,5 @@
 ---
-title: "المؤشرات المتعددة مع البحث والاستبدال"
+title: "Multiple Cursors with Find and Replace (المؤشرات المتعددة مع البحث والاستبدال)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/multiple-cursors-with-find-and-replace"
 ---

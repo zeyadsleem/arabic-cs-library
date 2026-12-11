@@ -1,5 +1,5 @@
 ---
-title: "إضافة Telegram بوصفها قناة"
+title: "Adding Telegram as a Channel (إضافة Telegram بوصفها قناة)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/adding-telegram-as-a-channel"
 ---

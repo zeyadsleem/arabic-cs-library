@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/s3-sdk-examples",
+  "title": "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sdk-ctype",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إذا لم تطابق ترويسة `Content-Type` في طلب PUT ما وُقّع؟",
+      "options": [
+        "يُغيَّر النوع تلقائيًا إلى النوع الصحيح",
+        "يُعاد توجيه الطلب إلى منطقة أخرى",
+        "يُخزَّن الملف كما هو بلا تحقّق",
+        "يرفض S3 الطلب بـ `SignatureDoesNotMatch`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يجب أن تطابق ترويسة `Content-Type` في طلب `PUT` ما وُقّع، وإلا رفض S3 الطلب بـ `SignatureDoesNotMatch`.»"
+    },
+    {
+      "id": "sdk-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إذا اختلفت منطقة العميل عن منطقة الحاوية؟",
+      "options": [
+        "تحصل على خطأ 500 من S3",
+        "تحصل على `PermanentRedirect` أو 301",
+        "يعمل الطلب عادةً بلا مشكلة",
+        "يُعاد المحاولة تلقائيًا في الخلفية بلا خطأ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يجب أن تطابق منطقة العميل منطقة الـ bucket، وإلا حصلت على `PermanentRedirect` / 301.»"
+    }
+  ]
+}

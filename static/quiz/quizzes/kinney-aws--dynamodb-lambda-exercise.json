@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/dynamodb-lambda-exercise",
+  "title": "Exercise: Build a Data API with DynamoDB (تمرين: بناء واجهة API للبيانات باستخدام DynamoDB)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ddbx-status",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يرجع `describe-table` للجدول الجاهز؟",
+      "options": [
+        "`ACTIVE`",
+        "`CREATING`",
+        "`DELETED`",
+        "`UPDATING`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أمر describe-table يعيد حالة الجدول، والجدول الجاهز حالته ACTIVE، وهو ما تتحقّق منه هذه الخطوة قبل الانتقال إلى الكتابة."
+    },
+    {
+      "id": "ddbx-policies",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ سياسات يعرضها `list-attached-role-policies` بعد الإرفاق؟",
+      "options": [
+        "سياسة CloudFront المرفقة",
+        "لا سياسات إطلاقًا حتى أول استدعاء ناجح للدالة",
+        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة",
+        "سياسة S3 وحدها فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.»"
+    }
+  ]
+}

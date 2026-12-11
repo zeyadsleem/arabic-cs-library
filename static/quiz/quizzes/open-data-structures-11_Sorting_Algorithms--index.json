@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/11_Sorting_Algorithms/index",
+  "title": "11. Sorting Algorithms (11. خوارزميات الترتيب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/11_Sorting_Algorithms/index//comparison-bound",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحدّ الأدنى للمقارنات في أي خوارزمية ترتيب بالمقارنات؟",
+      "options": [
+        "نحو n² مقارنة في الحالة المتوسطة",
+        "n log n مقارنة",
+        "لا حدّ أدنى معروف",
+        "نحو n مقارنة في أسوأ الحالات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "حدّ المقارنات: «مقارنة في أسوأ الحالات بل وحتى في الحالة المتوسطة»"
+    },
+    {
+      "id": "/book/open-data-structures/11_Sorting_Algorithms/index//three-optimal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يبيّن الفصل عن الخوارزميات الثلاث؟",
+      "options": [
+        "أنها الأسرع في كل الحالات",
+        "أنها تعمل بزمن خطّي",
+        "أنها مثلى سلوكًا تقاربيًا",
+        "أنها لا تحتاج ذاكرة إضافية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مثلى تقاربيًّا: «يبيّن في النهاية أن هذه الخوارزميات الثلاث كلها مثلى سلوكًا تقاربيًا»"
+    },
+    {
+      "id": "/book/open-data-structures/11_Sorting_Algorithms/index//bst-sort",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف نرتّب باستخدام شجرة بحث ثنائية؟",
+      "options": [
+        "بمقارنة كل عنصرين متجاورين",
+        "بإضافة العناصر بالترتيب العشوائي فقط",
+        "بإضافة العناصر ثم حذف الجذر",
+        "الاجتياز الوسطي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "اجتياز وسطي: «اجتياز بالترتيب الوسطي»"
+    },
+    {
+      "id": "/book/open-data-structures/11_Sorting_Algorithms/index//beyond-comparison",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يسمح بتجاوز حدّ المقارنات؟",
+      "options": [
+        "تكرار المقارنة مرتين لكل زوج",
+        "استعمال مقارنات أكثر ذكاءً",
+        "ترتيب عناصر أقل",
+        "فهرسة المصفوفات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عمليات إضافية: «ما إن نسمح بعمليات أخرى إلى جانب المقارنات حتى تصير تلك الحدود لا محل سريان»"
+    }
+  ]
+}

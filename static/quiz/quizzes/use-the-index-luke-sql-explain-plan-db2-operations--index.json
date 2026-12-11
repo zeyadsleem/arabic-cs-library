@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-db2-operations/index",
+  "title": "Db2 (LUW) Execution Plan Operations (عمليات خطة التنفيذ في Db2 (LUW))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-fetch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تسترجع عملية `FETCH` صفاً من الجدول؟",
+      "options": [
+        "بمسح الجدول كاملاً",
+        "بقراءة سجل المعاملات من جديد في كل مرة",
+        "باستخدام `RID` المسترجع من بحث الفهرس السابق",
+        "بإعادة بناء الفهرس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تسترجع صفاً من الجدول باستخدام `RID` المسترجع من بحث الفهرس السابق.»"
+    },
+    {
+      "id": "db2-ixscan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنفّذ عملية `IXSCAN`؟",
+      "options": [
+        "قراءة الجدول بأكمله من القرص مرة",
+        "اجتياز شجرة B وتتبع سلسلة العقد الورقية",
+        "ربط جدولين معًا",
+        "فرز النتائج النهائية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تنفّذ `IXSCAN` اجتياز شجرة B *و* تتبع سلسلة العقد الورقية للعثور على جميع المدخلات المطابقة.»"
+    }
+  ]
+}

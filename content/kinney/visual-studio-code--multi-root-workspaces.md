@@ -1,5 +1,5 @@
 ---
-title: "مساحات العمل متعدّدة الجذور"
+title: "Multi-Root Workspaces (مساحات العمل متعدّدة الجذور)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/multi-root-workspaces"
 ---

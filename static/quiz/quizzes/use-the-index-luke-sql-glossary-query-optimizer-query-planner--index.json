@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-query-optimizer-query-planner/index",
+  "title": "Optimizer - Query Optimizer - Query Planner (المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-rbo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تبني المُحسِّنات القائمة على القواعد خطة التنفيذ؟",
+      "options": [
+        "بسؤال المستخدم",
+        "بالتجربة العشوائية",
+        "بحساب التكلفة من الإحصاءات",
+        "باتّباع مجموعة صارمة من القواعد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تتبع المُحسِّنات القائمة على القواعد مجموعة صارمة من القواعد لإنشاء خطة التنفيذ — مثل استخدام فهرس دائماً إذا أمكن.»"
+    },
+    {
+      "id": "gl-two-types",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم نوعاً من المُحسِّنات يوجد عموماً؟",
+      "options": [
+        "ثلاثة",
+        "نوع واحد",
+        "أربعة",
+        "نوعان"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وهناك عموماً نوعان من المُحسِّنات:»"
+    }
+  ]
+}

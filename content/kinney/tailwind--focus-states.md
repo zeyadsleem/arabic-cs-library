@@ -1,5 +1,5 @@
 ---
-title: "حالات التركيز"
+title: "Focus States (حالات التركيز)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/focus-states"
 ---

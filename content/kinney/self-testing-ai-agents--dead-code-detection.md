@@ -1,5 +1,5 @@
 ---
-title: "كشف الشيفرة الميتة"
+title: "Dead Code Detection (كشف الشيفرة الميتة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/dead-code-detection"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبار المصادقة باستخدام Vitest"
+title: "Testing Authentication with Vitest (اختبار المصادقة باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/authentication-example"
 ---

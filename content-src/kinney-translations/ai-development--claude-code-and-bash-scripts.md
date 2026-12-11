@@ -1,5 +1,5 @@
 ---
-title: "Claude Code وسكربتات Bash"
+title: "Claude Code and Bash Scripts (Claude Code وسكربتات Bash)"
 ---
 
 في أول مرة يشغّل فيها الوكيل أمر صدفة خاطئًا بثقة، تتعلم لماذا يحتاج مخرَج الطرفية إلى أن يكون دليلًا لا انطباعًا.

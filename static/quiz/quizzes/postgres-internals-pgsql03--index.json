@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql03/index",
+  "title": "Query Processing (معالجة الاستعلامات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql03/index//parser-output",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يُنشئ المحلّل النحوي (Parser)؟",
+      "options": [
+        "شجرة استعلام بعد التحليل الدلالي",
+        "شجرة خطة جاهزة للتنفيذ",
+        "جدولًا مؤقّتًا بنتائج الاستعلام",
+        "شجرة تحليل من عبارة SQL نصية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "شجرة تحليل: «المحلّل النحوي (Parser): يُنشئ شجرة تحليل من عبارة SQL نصية»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql03/index//rewriter-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة المُعيد الكتابة (Rewriter)؟",
+      "options": [
+        "تحويل شجرة الاستعلام بالقواعد",
+        "توليد شجرة التحليل من نص SQL",
+        "قراءة الصفحات من مجمّع المخزن المؤقت",
+        "اختيار المسار الأقل كلفة للتنفيذ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "القواعد المخزَّنة: «المُعيد الكتابة (Rewriter): يحوّل شجرة الاستعلام وفقًا للقواعد المخزَّنة في نظام القواعد»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql03/index//planner-output",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُنشئ المخطِّط (Planner)؟",
+      "options": [
+        "قائمة بالجداول والفهارس المتاحة",
+        "شجرة تحليل مطابقة لنص SQL",
+        "شجرة خطة هي الأكثر كفاءة",
+        "شجرة استعلام بعد إعادة الكتابة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "خطة كفوءة: «المخطِّط (Planner): يُنشئ شجرة خطة هي الأكثر كفاءة من شجرة الاستعلام»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql03/index//analyzer-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل المحلّل (Analyzer)؟",
+      "options": [
+        "يحوّل شجرة الاستعلام وفق القواعد",
+        "يقدّر كلفة كل مسار في الخطة",
+        "ينفّذ الاستعلام بالوصول إلى الفهارس",
+        "تحليل دلالي وشجرة استعلام"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تحليل دلالي: «المحلّل (Analyzer/Analyser): يجري تحليلًا دلاليًا لشجرة التحليل ويُنشئ شجرة استعلام»"
+    }
+  ]
+}

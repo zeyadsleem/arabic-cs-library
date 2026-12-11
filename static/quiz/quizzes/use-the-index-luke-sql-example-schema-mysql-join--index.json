@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-mysql-join/index",
+  "title": "MySQL Example Scripts for “The Join Operation” (سكربتات أمثلة MySQL لـ«عملية الربط»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-join-scripts",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الشيفرة التي يحتويها هذا القسم؟",
+      "options": [
+        "شيفرة `create` و`insert` لتشغيل أمثلة فصل عملية الربط",
+        "أمثلة بلغة برمجة أخرى غير SQL في كل الحالات",
+        "إعدادات خادم MySQL",
+        "شيفرة `explain` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات MySQL.»"
+    }
+  ]
+}

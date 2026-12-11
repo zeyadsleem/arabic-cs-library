@@ -1,5 +1,5 @@
 ---
-title: "أنماط النبض ومؤشّرات التحميل"
+title: "Pulse and Loading Indicator Patterns (أنماط النبض ومؤشّرات التحميل)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/pulse-and-loading-indicator-patterns"
 ---

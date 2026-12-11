@@ -1,5 +1,5 @@
 ---
-title: "التحقق من واجهتك (API) باستخدام OpenAPI"
+title: "Validating Your API with OpenAPI (التحقق من واجهتك باستخدام OpenAPI)"
 ---
 
 مرة أخرى، نريد فرض التزام خادمك بالمواصفة. لحسن الحظ، لدينا وسيط (middleware) أنيق سيضمن تطابق طلباتنا واستجاباتنا مع المواصفة. لِنستخدم [`express-openapi-validator`](https://www.npmjs.com/package/express-openapi-validator).

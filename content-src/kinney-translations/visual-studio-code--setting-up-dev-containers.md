@@ -1,5 +1,5 @@
 ---
-title: "تهيئة حاويات التطوير"
+title: "Setting Up Dev Containers (تهيئة حاويات التطوير)"
 ---
 
 ![تهيئة حاويات التطوير](/images/kinney/75da7687ea1671cb.webp)

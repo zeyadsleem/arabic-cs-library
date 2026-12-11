@@ -1,5 +1,5 @@
 ---
-title: "المزيد عن النطاقات متعدّدة الجذور"
+title: "More on Multi-Root Namespaces (المزيد عن النطاقات متعدّدة الجذور)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/more-on-multi-root-namespaces"
 ---

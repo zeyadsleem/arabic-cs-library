@@ -1,5 +1,5 @@
 ---
-title: "التثبيت والتهيئة"
+title: "Installation and Configuration (التثبيت والتهيئة)"
 ---
 
 [Claude Code](https://code.claude.com/docs/en/overview) هي أداة التطوير الوكيلية من [Anthropic](https://www.anthropic.com/). وهي تعمل في الطرفية وبيئات التطوير المتكاملة وأسطح سطح المكتب والويب وسياقات الأتمتة.

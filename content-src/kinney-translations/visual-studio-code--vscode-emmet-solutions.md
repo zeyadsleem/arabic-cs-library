@@ -1,5 +1,5 @@
 ---
-title: "Emmet في Visual Studio Code: الحلول"
+title: "Emmet in Visual Studio Code: Solutions (Emmet في Visual Studio Code: الحلول)"
 ---
 
 إليك بعض الحلول الممكنة [لهذه التمارين](https://stevekinney.com/courses/visual-studio-code/vscode-emmet-exercises).

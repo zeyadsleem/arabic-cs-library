@@ -238,7 +238,7 @@ Let’s build a comprehensive design system for a SaaS application, step by step
 
 Now let’s build components using our design system:
 
-*Step 2: Build Core Components — Example 1 — [Open example](https://stevekinney.com/generated/playgrounds/ea200cc4e9c144557021d94f7c5599ff9f6739791e28bb28c7a3669f41e61d22.html)[CSS](#playground-css-brand)*
+*Step 2: Build Core Components — Example 1 — [Open example](https://stevekinney.com/generated/playgrounds/ea200cc4e9c144557021d94f7c5599ff9f6739791e28bb28c7a3669f41e61d22.html)*
 
 ```html
 <!-- Button Component -->
@@ -291,7 +291,7 @@ Extend your theme to support dark mode elegantly:
 
 Now you can use these semantic colors that automatically adapt:
 
-*Step 3: Handle Dark Mode — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/35e6351f181e719231025f2f391524479931706c74f6c7d895ecb280d0fe4fe5.html)[CSS](#playground-css-brand)*
+*Step 3: Handle Dark Mode — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/35e6351f181e719231025f2f391524479931706c74f6c7d895ecb280d0fe4fe5.html)*
 
 ```html
 <div class="bg-surface border-border text-text border">
@@ -349,7 +349,7 @@ Create specialized themes for specific components:
 
 Let’s build a comprehensive dashboard card using our design system:
 
-*Building Complex Components — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/dffbec5e8d57d180e01784ceedde6ea387ad5137c6efd493b938c497bdeabeb8.html)[CSS](#playground-css-brand)*
+*Building Complex Components — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/dffbec5e8d57d180e01784ceedde6ea387ad5137c6efd493b938c497bdeabeb8.html)*
 
 ```html
 <article class="bg-surface border-border shadow-card overflow-hidden rounded-lg border">

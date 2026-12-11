@@ -1,5 +1,5 @@
 ---
-title: "تحسين الأنواع مع Zod"
+title: "Refining Types with Zod (تحسين الأنواع مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/refining-types-with-zod"
 ---

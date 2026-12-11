@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/swarms",
+  "title": "Swarms (الأسراب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "swr-settled",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم `Promise.allSettled` لا `Promise.all`؟",
+      "options": [
+        "لأن `all` غير مدعوم",
+        "لأنه أسرع في التنفيذ من `all` دائمًا",
+        "لأن `all` يُهدر كل نتيجة أخرى عند فشل ابن واحد",
+        "لأنه أقل استهلاكًا للرموز"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«**استخدم `Promise.allSettled` لا `Promise.all`.** فمع `all`، يُهدر ابن فاشل واحد كل نتيجة أخرى.»"
+    },
+    {
+      "id": "swr-one",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن يقدّم الابن ليُحلّ `agents.run` إلى قيمته؟",
+      "options": [
+        "جوابًا يطابق المخطط",
+        "لا شيء",
+        "ملفًا",
+        "سجلًا كاملًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ومع واحد، يجب أن يقدّم الابن جوابًا يطابقه، فتُحلّ `agents.run` إلى تلك القيمة.»"
+    }
+  ]
+}

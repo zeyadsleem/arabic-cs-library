@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-12
 slug: notes
 lang: ar
-title: "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء"
+title: "List Comprehension, Functions as Objects, Testing, and Debugging (المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء)"
 ---
 
 # List comprehensions, functions as objects, testing, debugging (المحاضرة 12: قوائم الفهم (List Comprehensions)، والدوال ككائنات (Functions as Objects)، والاختبار (Testing)، وتصحيح الأخطاء)
@@ -208,7 +208,7 @@ def bisection_root(x, epsilon)
 - معظم الوقت نريد **standard value (قيمة معيارية)** وهي `0.01`.
 - وأحيانًا قد نريد قيمة أخرى.
 
-الحل: استخدم **keyword parameter (معاملًا مسمّى)** ويُعرف أيضًا بـ**default parameter (المعامل الافتراضي)**.
+الحل: استخدم **keyword parameter (معاملًا مسمّى)** ويُعرف أيضًا بـ **default parameter (المعامل الافتراضي)**.
 
 ## Slide 15: **epsilon as a keyword parameter** (الشريحة 15: epsilon كمعامل مسمّى)
 ```python
@@ -319,7 +319,7 @@ print(val)
 - ولأن `g` مرتبطة في هذا الإطار، فلا يمكن الوصول إليها بالتقييم داخل الإطار العام.
 - يمكن الوصول إلى `g` فقط **داخل الاستدعاء لـ `make_prod`**، وكل استدعاء يُنشئ نسخة داخلية جديدة من `g`.
 
-## Slide 24: **scope details for way 1: calling `make_prod` ** (الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة)
+## Slide 24: **scope details for way 1: calling `make_prod`** (الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة)
 
 نصّ الشريحة: تقييم `make_prod(2)` قد أعاد **anonymous procedure (procedure مجهولة)**، أي مؤشّرًا إلى شيفرة `g`.
 
@@ -350,7 +350,7 @@ print(val)
 
 الفرق الجوهري: في الشريحة `val` صارت الآن تشير إلى نتيجة الاستدعاء الثاني (`doubler(3)`) لا إلى نتيجة الاستدعاء المتسلسل.
 
-## Slide 28: **scope details for way 2: after `doubler = make_prod` ** (الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`)
+## Slide 28: **scope details for way 2: after `doubler = make_prod`** (الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`)
 
 الشريحة نفسها، ومعها الرسم الذي فيه:
 
@@ -569,7 +569,7 @@ print(a)
 - **draw pictures, take a break (ارسم صورًا، وخذ استراحة)**.
 - اشرح الشيفرة:
   - لشخص آخر.
-  - أو لـ**a rubber ducky (بطة مطاطية)**.
+  - أو لـ **a rubber ducky (بطة مطاطية)**.
 
 ## Slide 45: **debugging steps** (الشريحة 45: خطوات تصحيح الأخطاء)
 - ادرس شيفرة البرنامج:

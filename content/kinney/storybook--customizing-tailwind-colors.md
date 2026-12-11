@@ -1,5 +1,5 @@
 ---
-title: "تخصيص ألوان Tailwind"
+title: "Customizing Tailwind Colors (تخصيص ألوان Tailwind)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/customizing-tailwind-colors"
 ---

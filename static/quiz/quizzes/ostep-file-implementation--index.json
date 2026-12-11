@@ -1,0 +1,39 @@
+{
+  "id": "ostep/file-implementation/index",
+  "title": "Chapter 40 File System Implementation (الفصل 40: تنفيذ نظم الملفات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fsi-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نظام الملفات البسيط جدًا الذي يُقدَّم في هذا الفصل؟",
+      "options": [
+        "ffs",
+        "lfs",
+        "nfs",
+        "vsfs"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نقدّم في هذا الفصل تنفيذًا بسيطًا لنظام ملفات يُعرف»"
+    },
+    {
+      "id": "fsi-soft",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُقال إن نظام الملفات برمجيات خالصة؟",
+      "options": [
+        "لأنه لا يضيف ميزات عتادية كما في محاكاة المعالج والذاكرة",
+        "لأنه يعمل بلا قرص",
+        "لأنه لا يحتاج نظام تشغيل",
+        "لأنه مكتوب بلغة واحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فنظام الملفات برمجيات خالصة؛ وخلافًا لتطوّرنا في محاكاة CPU (المعالج) وmemory (الذاكرة)، لن نضيف هنا ميزات عتادية تجعل جانبًا من»"
+    }
+  ]
+}

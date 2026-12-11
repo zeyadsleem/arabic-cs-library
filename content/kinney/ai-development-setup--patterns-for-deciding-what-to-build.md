@@ -1,5 +1,5 @@
 ---
-title: "تقرير ما تبنيه"
+title: "Deciding What to Build (تقرير ما تبنيه)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-deciding-what-to-build"
 ---

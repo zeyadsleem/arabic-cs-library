@@ -1,5 +1,5 @@
 ---
-title: "المنتج والمستهلك والتأكيد"
+title: "Producers, consumers and acknowledgement (المنتج والمستهلك والتأكيد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=1200s"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/13_Data_Structures_Integers/index",
+  "title": "13. Data Structures for Integers (13. بنى بيانات الأعداد الصحيحة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/13_Data_Structures_Integers/index//btrie-time",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما زمن عمليات BinaryTrie؟",
+      "options": [
+        "O(w) لكل العمليات",
+        "O(n) لكل العمليات",
+        "O(1) لكل العمليات",
+        "O(log w) لكل العمليات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "زمن w: «تنفّذ عمليات SSet الثلاث جميعها بزمن O(w)»"
+    },
+    {
+      "id": "/book/open-data-structures/13_Data_Structures_Integers/index//xfast-find",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يسرّعه XFastTrie؟",
+      "options": [
+        "البحث عبر التجزئة",
+        "الحذف فيصير فوريًّا",
+        "المساحة فتصير خطّية",
+        "الإضافة فيصير زمنها ثابتًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تسريع البحث: «تُسرّع البحث»"
+    },
+    {
+      "id": "/book/open-data-structures/13_Data_Structures_Integers/index//yfast-sample",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تخزّن YFastTrie في XFastTrie؟",
+      "options": [
+        "العناصر الصغرى فقط",
+        "عيّنة من كلّ w عناصر",
+        "كل العناصر دون استثناء",
+        "نصف العناصر عشوائيًّا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عيّنة: «لتخزين عيّنة فقط»"
+    },
+    {
+      "id": "/book/open-data-structures/13_Data_Structures_Integers/index//space-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مساحة XFastTrie؟",
+      "options": [
+        "O(w)",
+        "O(n)",
+        "O(n · w)",
+        "O(log n)"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مساحة أكبر: «والمساحة التي يستعملها XFastTrie هي O(n⋅w)»"
+    }
+  ]
+}

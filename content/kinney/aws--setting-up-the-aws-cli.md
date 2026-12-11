@@ -1,5 +1,5 @@
 ---
-title: "إعداد AWS CLI"
+title: "Setting Up the AWS CLI (إعداد AWS CLI)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/setting-up-the-aws-cli"
 ---

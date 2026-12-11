@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/color-palette",
+  "title": "Color Palette (لوحة الألوان)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي توفّره Storybook لتصيير لوحة الألوان؟",
+      "options": [
+        "أداة اختبار",
+        "كتلة توثيق",
+        "ملحق شبكة",
+        "سير عمل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«توفّر Storybook كتلة توثيق لتصيير لوحة ألوان نظام تصميمك. فمثلًا، يمكنك إنشاء ملف `.mdx` يشبه هذا.»"
+    },
+    {
+      "id": "cp-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يمكن تصيير اللوحة برمجيًا؟",
+      "options": [
+        "لأن Tailwind يفرضها",
+        "لأن Storybook يولّدها",
+        "لأن كامل قوة JSX تحت تصرفك",
+        "لأنها مكوّن جاهز"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والأفضل من ذلك أنك تستطيع تصيير لوحة الألوان برمجيًا، لأن كامل قوة JSX تحت تصرفك. وهذا يتيح لك توليد لوحة ألوان بسهولة بناءً على سمتك.»"
+    }
+  ]
+}

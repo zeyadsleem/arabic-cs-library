@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/tic-tac-toe-example",
+  "title": "Building Tic Tac Toe with Vitest (بناء لعبة Tic Tac Toe باستخدام Vitest)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ttt-step1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في تنفيذ منطق اللعبة؟",
+      "options": [
+        "وضع نقلة",
+        "إعادة التشغيل",
+        "التحقق من الفوز",
+        "إنشاء لوحة اللعبة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تنفيذ منطق اللعبة بالتطوير المدفوع بالاختبارات 1. إنشاء لوحة اللعبة»"
+    },
+    {
+      "id": "ttt-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اللعبة التي تُبنى؟",
+      "options": [
+        "Tic Tac Toe",
+        "خمّن الرقم",
+        "قائمة مهام",
+        "حاسبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في هذا الدليل سنبني لعبة **Tic Tac Toe** الكلاسيكية باستخدام **TDD (التطوير المدفوع بالاختبارات)** مع **Vitest**، إطار اختبار JavaScript سريع وح»"
+    }
+  ]
+}

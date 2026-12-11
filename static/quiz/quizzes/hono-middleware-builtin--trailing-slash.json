@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/trailing-slash",
+  "title": "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "when-redirect",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "متى يعيد الوسيط التوجيه افتراضيًا؟",
+      "options": [
+        "مع طلبات POST وPUT",
+        "عند طلب GET تكون حالته 404",
+        "مع كل طلب GET مهما كانت حالته",
+        "عند كل طلب لا يجد معالجًا بأي طريقة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«افتراضيًا، لا يعيد وسيط الشرطة المائلة الزائدة (trailing slash) التوجيه إلا عندما تكون حالة الاستجابة 404»، و«سيُفعّل عندما تكون طريقة الطلب GET وحالة الاستجابة هي 404»."
+    },
+    {
+      "id": "always-redirect",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يفيد alwaysRedirect مع المسارات الجامعة؟",
+      "options": [
+        "لأنه يعيد التوجيه قبل المعالجات",
+        "لأنه يمنع إعادة التوجيه نهائيًا في هذه المسارات",
+        "لأنه يعطّل المسارات الجامعة كي لا تلتقط كل شيء",
+        "لأنه يحوّل المسار الجامع إلى مسار ثابت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقوم الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات»، وهذا مفيد للمسارات الجامعة (wildcard routes) حيث لا يعمل السلوك الافتراضي."
+    },
+    {
+      "id": "skip-option",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تستبعد مسارات لها امتدادات ملفات من إعادة التوجيه؟",
+      "options": [
+        "بتعيين strict: false في مُنشئ Hono",
+        "بدالة skip تعيد true لهذه المسارات",
+        "بتركيب الوسيط على مسار آخر بدل *",
+        "بضبط alwaysRedirect على true"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إذا أرجعت الدالة true، سيتم تخطي إعادة التوجيه»، كاستبعاد المسارات ذات امتدادات الملفات."
+    },
+    {
+      "id": "which-helper",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي وسيط يزيل الشرطة المائلة الزائدة من عنوان URL؟",
+      "options": [
+        "trimTrailingSlash",
+        "stripTrailingSlashes",
+        "appendTrailingSlash",
+        "normalizeTrailingSlash"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«trimTrailingSlash سيزيل الشرطة المائلة الزائدة (Trailing Slash)»، بينما appendTrailingSlash يضيفها ثم يعيد التوجيه إليها."
+    }
+  ]
+}

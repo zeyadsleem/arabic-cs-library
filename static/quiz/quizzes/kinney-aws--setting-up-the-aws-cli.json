@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/setting-up-the-aws-cli",
+  "title": "Setting Up the AWS CLI (إعداد AWS CLI)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cli-east",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُستخدم `us-east-1` في كل هذه الدورة؟",
+      "options": [
+        "لأنها الأقرب إلى مستخدميك",
+        "لأن S3 لا يعمل في أي منطقة أخرى غيرها إطلاقًا في هذه الدورة",
+        "لأنها الأرخص في الفاتورة",
+        "لأنها المنطقة التي يجب إنشاء شهادات CloudFront وLambda@Edge فيها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نستخدم `us-east-1` في كل هذه الدورة لأنها المنطقة التي يجب إنشاء شهادات CloudFront وLambda@Edge functions فيها.»"
+    },
+    {
+      "id": "cli-json",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُتجاهل `--output json` مع أوامر `aws s3` عالية المستوى؟",
+      "options": [
+        "لأنها تُشغّل عبر SDK مباشرة",
+        "لأنها أوامر قديمة مهجورة في CLI",
+        "لأنها أغلفة مريحة لا تنتج إخراج JSON",
+        "لأنها لا تدعم تحديد المنطقة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«أوامر `aws s3` عالية المستوى (`ls`، `sync`، `cp`، `rm`) هي أغلفة مريحة لا تنتج إخراج JSON — يتم تجاهل `--output json` بصمت مع هذه الأوامر.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "دليل أنواع الأدوات (Utility Types)"
+title: "Utility Types Complete Guide (دليل أنواع الأدوات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-utility-types-complete"
 ---

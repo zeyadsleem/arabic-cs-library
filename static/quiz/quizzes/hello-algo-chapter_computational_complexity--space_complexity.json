@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_computational_complexity/space_complexity",
+  "title": "Space Complexity (التعقيد المكاني)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/space_complexity//loop-vs-recursion",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يكون التعقيد المكاني للدالة loop() ثابتًا وللدالة recur() خطيًّا؟",
+      "options": [
+        "لأن الحلقة تعيد استخدام المصفوفة نفسها في كل تكرار",
+        "لأن إطار المكدس في التعاود يُحفظ في الكومة لا في المكدس",
+        "لأن التعاود يخصّص مصفوفة جديدة عند كل طبقة من طبقاته",
+        "الحلقة تحرّر إطار كل استدعاء بعد عودته"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التحرير بعد العودة: «وفي كل تكرار، تعود function() وتحرّر مساحة إطار مكدسها»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/space_complexity//worst-case-space",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يهتمّ التعقيد المكاني بأسوأ حالة فقط؟",
+      "options": [
+        "لأن جامع القمامة يحرّر الذاكرة الزائدة بعد أسوأ حالة",
+        "لأن الحالات المتوسطة تتطلّب معرفة توزيع بيانات الإدخال",
+        "لأن أسوأ حالة هي الأسهل حسابًا من بين الحالات كلها",
+        "لأن الذاكرة متطلّب صارم يلزم ضمان كفايتها للإدخال"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الضمان هو السبب: «أن مساحة الذاكرة متطلب صارم»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/space_complexity//stack-frame",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة مساحة إطار المكدس؟",
+      "options": [
+        "حفظ الثوابت والمتغيّرات العامة بين استدعاءات الدوال",
+        "حفظ بيانات سياق الدوال المستدعاة وتُحرَّر بعد عودتها",
+        "تخزين بيانات الإدخال التي يتلقاها البرنامج من المستخدم",
+        "حفظ تعليمات البرنامج المترجمة طوال مدة التنفيذ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "سياق الدوال: «Stack frame space (مساحة إطار المكدس): تُستخدم لحفظ بيانات سياق الدوال المستدعاة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/space_complexity//what-it-measures",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقيس التعقيد المكاني؟",
+      "options": [
+        "نسبة الذاكرة الحرة إلى المستخدمة في أثناء التنفيذ",
+        "عدد الكائنات التي ينشئها البرنامج في كل سطر من الشيفرة",
+        "المقدار الدقيق بالبايت الذي يحجزه البرنامج عند التشغيل",
+        "اتجاه نمو مساحة الذاكرة التي تشغلها الخوارزمية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الاتجاه أيضًا: «يقيس اتجاه نمو مساحة الذاكرة التي تشغلها خوارزمية مع تزايد حجم البيانات»"
+    }
+  ]
+}

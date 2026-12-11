@@ -1,5 +1,5 @@
 ---
-title: "أنواع Context والمحدِّدات"
+title: "Context and Selectors Typing (أنواع Context والمحدِّدات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/context-and-selectors-typing"
 ---

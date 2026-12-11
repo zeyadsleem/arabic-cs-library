@@ -1,5 +1,5 @@
 ---
-title: "هرم الاختبارات"
+title: "The Testing Pyramid (هرم الاختبارات)"
 ---
 
 سأمرّ على هذا الدرس بسرعة. إذا أردت المعالجة الكاملة لـpyramid الاختبارات من المبادئ الأولى، فلديّ دورتان لذلك — [Testing JavaScript Applications](https://frontendmasters.com/courses/testing/?utm_source=kinney&utm_medium=social&code=kinney) و[Enterprise UI Development](https://frontendmasters.com/courses/enterprise-ui-dev-v2/?utm_source=kinney&utm_medium=social&code=kinney) — ولست بحاجة إلى إعادة مشاهدتهما لتتابع ما هنا.

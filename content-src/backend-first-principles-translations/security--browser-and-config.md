@@ -1,5 +1,5 @@
 ---
-title: "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات"
+title: "The browser surface, misconfiguration and defence in depth (سطح المتصفّح وسوء الإعداد والدفاع بالطبقات)"
 ---
 
 ## The code that reaches someone else's browser (الشيفرة التي تصل إلى متصفّح غيرك)

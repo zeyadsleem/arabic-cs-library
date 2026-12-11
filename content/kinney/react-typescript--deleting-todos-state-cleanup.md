@@ -1,5 +1,5 @@
 ---
-title: "طلبات DELETE وتنظيف الحالة"
+title: "DELETE Requests and State Cleanup (طلبات DELETE وتنظيف الحالة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/deleting-todos-state-cleanup"
 ---

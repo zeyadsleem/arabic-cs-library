@@ -1,5 +1,5 @@
 ---
-title: "تنقيح أخطاء اختبارات Vitest"
+title: "Debugging Vitest Tests (تنقيح أخطاء اختبارات Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/debugging-vitest-tests"
 ---

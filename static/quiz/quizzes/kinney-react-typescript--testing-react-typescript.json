@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/testing-react-typescript",
+  "title": "Testing React TypeScript (اختبار React مع TypeScript)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trt-shift",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدو الاختبار حين تعمل مع TypeScript؟",
+      "options": [
+        "بديلًا عن الأنواع",
+        "أبطأ دائمًا",
+        "شبكة أمان لك",
+        "عبئًا إضافيًا بلا فائدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«قد يبدو اختبار مكوّنات React عبئًا ثقيلًا حين تكون غارقًا في تدفّق بناء المزايا. لكنّك حين تعمل مع TypeScript، يصبح الاختبار شبكة أمان لك»"
+    },
+    {
+      "id": "trt-end",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ستملك في نهاية الدليل؟",
+      "options": [
+        "إعداد نشر آليّ بلا أيّ اختبارات",
+        "بينما إعداد تقارير تغطية تفصيلية للفريق",
+        "إعداد اختبارات بلا TypeScript",
+        "إعداد اختبار يبدو طبيعيًا مع TypeScript"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وفي نهاية هذا الدليل ستملك إعداد اختبار يبدو طبيعيًا مع TypeScript — مع محاكاة سليمة، ومحاكاة أحداث المستخدم، وتقنيات لاختبار السلوك اللاتزامني من دون أن تفقد أمان الأنواع.»"
+    }
+  ]
+}

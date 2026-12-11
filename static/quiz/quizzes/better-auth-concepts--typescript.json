@@ -1,0 +1,71 @@
+{
+  "id": "better-auth/concepts/typescript",
+  "title": "TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي لغة بُني العميل والخادم؟",
+      "options": [
+        "Python",
+        "Flow",
+        "TypeScript",
+        "JavaScript دون أنواع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "صُمّم Better Auth ليكون آمنًا من حيث الأنواع، وبُني كل من العميل والخادم باستخدام TypeScript ما يتيح استنتاج الأنواع بسهولة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوضع الذي يُوصى بتمكينه؟",
+      "options": [
+        "وضع التصحيح",
+        "وضع التطوير",
+        "الوضع الصارم",
+        "الوضع السريع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "صُمّم Better Auth ليعمل مع الوضع الصارم في TypeScript، ويُوصى بتمكين strict في ملف تكوين TypeScript، وإن لم يمكن فتمكين strictNullChecks."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخاصية المستخدمة لاستنتاج الأنواع؟",
+      "options": [
+        "typeof",
+        "infer",
+        "$Infer",
+        "$Types"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يقدّم كل من SDK العميل والخادم أنواعًا يمكن استنتاجها باستخدام الخاصية $Infer، ويمكن للإضافات توسيع الأنواع الأساسية مثل User وSession ثم استنتاجها بها."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أثر ضبط strictNullChecks على false؟",
+      "options": [
+        "حذف الحقول الفارغة",
+        "تسريع مترجم TypeScript",
+        "تشفير تعريفات الأنواع",
+        "مشكلات في استنتاج الأنواع"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عندما يكون strict مساويًا لـtrue يُفعَّل strictNullChecks أيضًا، أما ضبطه صراحةً على false فقد يسبّب مشكلات في استنتاج الأنواع."
+    }
+  ]
+}

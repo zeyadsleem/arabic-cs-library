@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/recitations/index",
+  "title": "Recitations (جلسات التمارين — الجلسة الأولى)",
+  "questions": [
+    {
+      "id": "lrec1-latedays",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سياسة أيام التأخير كما تعرضها الجلسة الأولى؟",
+      "options": [
+        "5 أيام يمكن تقسيمها إلى أنصاف أيام",
+        "رصيد غير محدود يُحسب في آخر تسليم فقط",
+        "3 أيام تشمل مجموعات المسائل والمناقشات معًا",
+        "3 أيام كاملة، كل يوم تمديد 24 ساعة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الشريحة تقول «إجمالي الرصيد 3 أيام تأخير»، ويوم التأخير تمديد 24 ساعة، والأيام وحدات كاملة لا أنصاف، وتنطبق على مجموعات المسائل فقط."
+    },
+    {
+      "id": "lrec1-checkoff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وزن المناقشة الشفوية للكود (checkoff) في درجة مجموعة المسائل؟",
+      "options": [
+        "نحو 50% من درجة المجموعة كاملة",
+        "نحو 30% من إجمالي درجة المجموعة",
+        "لا وزن لها، فهي اختيارية بعد PS1",
+        "نحو 10% من درجة المجموعة وحدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الشريحة تقول إن المناقشة مطلوبة ابتداءً من PS1، وإنها «تساوي عادة 30% من إجمالي درجة المجموعة»، وتُجرى أثناء الساعات المكتبية."
+    },
+    {
+      "id": "lrec1-spyder",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعني اسم Spyder؟",
+      "options": [
+        "Simple Python Editor for Data and Error Reporting",
+        "Scientific Package for Dynamic Evaluation and Rendering",
+        "Standard Python Integrated Debugger and Runner",
+        "Scientific Python Development Environment"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الشريحة تقول إن اسم Spyder اختصار لـ Scientific Python Development Environment، أي بيئة تطوير بايثون العلمية، وهي المكان لتحرير الكود وتشغيله وتصحيح أخطائه."
+    },
+    {
+      "id": "lrec1-finger",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "متى تُسلَّم التمارين القصيرة (finger exercises)؟",
+      "options": [
+        "قبل كل محاضرة",
+        "مع كل مجموعة مسائل في الموعد نفسه",
+        "قبل الاختبار القصير في منتصف المقرر",
+        "في نهاية كل أسبوع دراسي كامل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الشريحة تقول إن التمارين القصيرة «موعد تسليمها قبل كل محاضرة»، وإنها مسائل كثيرة صغيرة لن تؤثر فيها درجة ضعيفة واحدة تأثيرًا كبيرًا."
+    }
+  ],
+  "version": 1
+}

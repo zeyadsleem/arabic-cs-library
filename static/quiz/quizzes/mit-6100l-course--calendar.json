@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/course/calendar",
+  "title": "Calendar (الجدول الدراسي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "recitation-day",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "في أي يوم كانت تُعقد recitations (جلسات التمارين)؟",
+      "options": [
+        "الثلاثاء",
+        "الاثنين",
+        "الجمعة",
+        "الأربعاء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«recitations (جلسات التمارين) فكانت يوم الجمعة» بينما كانت المحاضرات يومي الاثنين والأربعاء."
+    },
+    {
+      "id": "attendance-difference",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الفرق بين المحاضرات وrecitations في الحضور؟",
+      "options": [
+        "حضور المحاضرات اختياري وrecitations إلزامي",
+        "حضور المحاضرات إلزامي وrecitations اختياري",
+        "حضورهما اختياري ما عدا الجلسة الأولى",
+        "حضورهما إلزامي على الجميع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«كان حضور المحاضرات حضوريًا إلزاميًا» أما الجلسات التطبيقية فكان حضورها اختياريًا."
+    },
+    {
+      "id": "finger-exercise-due",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُسلَّم finger ex. الخاص بمحاضرة معيّنة؟",
+      "options": [
+        "في الجلسة التطبيقية نفسها",
+        "قبل المحاضرة بيوم واحد",
+        "في المحاضرة التالية",
+        "مع microquiz الأسبوع نفسه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الجدول يقرن كل توزيع بتسليم سابق له: «توزيع finger ex. المحاضرة 3؛ تسليم finger ex. المحاضرة 2»."
+    },
+    {
+      "id": "microquiz-nine",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم يستغرق microquiz 9، وفي أي أسبوع يقع؟",
+      "options": [
+        "الأسبوع 11، 30 دقيقة",
+        "الأسبوع 13، 45 دقيقة",
+        "الأسبوع 12، 45 دقيقة",
+        "الأسبوع 12، 30 دقيقة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«microquiz 9: 45 دقيقة داخل المحاضرة على حاسوبك» وهو مذكور تحت الأسبوع 12، وكل الاختبارات المصغرة الأخرى 30 دقيقة."
+    }
+  ]
+}

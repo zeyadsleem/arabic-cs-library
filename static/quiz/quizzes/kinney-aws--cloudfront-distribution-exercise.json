@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudfront-distribution-exercise",
+  "title": "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cfex-403",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سبب `403 Forbidden` لملفات موجودة عبر CloudFront؟",
+      "options": [
+        "الشهادة منتهية ولم تُجدَّد بعد في الوقت المناسب",
+        "الملفات كبيرة الحجم على الحافة",
+        "النطاق غير مسجّل في Route 53",
+        "سياسة الحاوية لا تثق بتحكّم الوصول إلى الأصل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة حاوية S3 لا تثق بتحكّم الوصول إلى الأصل الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً لاستخدام الحاوية بشكل غير صحيح.»"
+    },
+    {
+      "id": "cfex-direct",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني أن الوصول المباشر إلى S3 لا يزال يعمل بعد تهيئة CloudFront؟",
+      "options": [
+        "أن CloudFront معطّل في تلك المنطقة بالكامل",
+        "أن النطاق غير مرتبط بالتوزيع",
+        "أن الشهادة خاطئة أو منتهية",
+        "أن حجب الوصول العام وسياسة الحاوية لم يُضبطا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«لا يزال الوصول المباشر إلى S3 يعمل بعد تهيئة CloudFront:** أعد تفعيل حجب الوصول العام وتأكّد من أن سياسة الحاوية تمنح صلاحية القراءة لـCloudFront فقط»"
+    }
+  ]
+}

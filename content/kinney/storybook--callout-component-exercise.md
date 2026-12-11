@@ -1,5 +1,5 @@
 ---
-title: "تنفيذ مكوّن Callout"
+title: "Implementing a Callout Component (تنفيذ مكوّن Callout)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/callout-component-exercise"
 ---

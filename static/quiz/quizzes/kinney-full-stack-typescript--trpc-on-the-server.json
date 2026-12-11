@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/trpc-on-the-server",
+  "title": "tRPC on the Server (استخدام tRPC على الخادم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tsv-core",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "حول ماذا يعمل tRPC؟",
+      "options": [
+        "جداول قاعدة البيانات وعلاقاتها ومخططاتها كاملة في المشروع",
+        "ملفات الترجمة",
+        "الموجّهات والإجراءات التي تكون استعلامات أو تعديلات أو اشتراكات",
+        "مكوّنات React"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يعمل tRPC حول **الموجّهات (routers)** (مجموعات من الإجراءات) و**الإجراءات (procedures)** (دوال يمكن أن تكون استعلامات أو تعديلات أو اشتراكات).»"
+    },
+    {
+      "id": "tsv-ctx",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما غرض ملف `trpc-context.ts`؟",
+      "options": [
+        "توليد الأنواع",
+        "تزويد كل إجراءات tRPC بالسياق اللازم",
+        "تسجيل الأخطاء في السجل فقط",
+        "تعريف المسارات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أنشئ ملف `trpc-context.ts` لتزويد كل إجراءات tRPC بـ **context (السياق)** اللازم:»"
+    }
+  ]
+}

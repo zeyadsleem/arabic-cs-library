@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/origin-access-control-for-s3",
+  "title": "Origin Access Control for S3 (التحكّم في الوصول إلى الأصل في S3)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oac-always",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني قيمة `always` في توقيع الطلبات؟",
+      "options": [
+        "أنه لا يوقّع شيئًا",
+        "أنه يوقّع طلبات PUT فقط",
+        "أن CloudFront يوقّع كل طلب إلى S3",
+        "أنه يوقّع طلبات GET فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«`always` يعني أن CloudFront يوقّع كل طلب إلى S3.»"
+    },
+    {
+      "id": "oac-oai",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي قيمة يُضبط `S3OriginConfig.OriginAccessIdentity` عند عدم استخدام OAI؟",
+      "options": [
+        "على سلسلة فارغة",
+        "على `sigv4`",
+        "على معرّف التوزيع",
+        "على `always`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تأكّد من أن `S3OriginConfig.OriginAccessIdentity` مضبوط على `\"\"` (سلسلة فارغة — فأنت لا تستخدم OAI القديم).»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "أدوات التباعد والفصل"
+title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 ---
 
 ## Spacing (المسافة)

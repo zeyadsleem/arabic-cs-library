@@ -1,5 +1,5 @@
 ---
-title: "الفروق بين Jest وVitest"
+title: "Differences Between Jest and Vitest (الفروق بين Jest وVitest)"
 ---
 
 > **لست بحاجة إلى قراءة هذا**

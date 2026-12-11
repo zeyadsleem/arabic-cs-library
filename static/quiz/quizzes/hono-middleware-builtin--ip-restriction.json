@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/ip-restriction",
+  "title": "IP Restriction Middleware (وسيط تقييد IP)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "first-argument",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوسيط الأول الذي يُمرَّر إلى ipRestriction؟",
+      "options": [
+        "اسم ذاكرة التخزين المؤقت التي تُحفظ فيها العناوين",
+        "كائن allowList وحده دون أي دالة",
+        "getConnInfo من مساعد ConnInfo الخاص ببيئتك",
+        "دالة معالجة الخطأ التي تعيد Response"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«مرِّر getConninfo من مُساعد ConnInfo المناسب لبيئتك كوسيط أول لـ ipRestriction»، مثل getConnInfo من @hono/bun أو @hono/deno."
+    },
+    {
+      "id": "cidr",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تكتب قاعدة تغطي نطاقًا من العناوين؟",
+      "options": [
+        "بفاصلة بين أول عنوان وآخره",
+        "بعلامة * في آخر العنوان مثل 192.168.2.*",
+        "بتدوين CIDR مثل 192.168.2.0/24",
+        "بنطاق بين قوسين مثل [192.168.2.0-255]"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "القواعد تقبل عنوانًا ثابتًا مثل 192.168.2.0، أو «192.168.2.0/24 - تدوين CIDR»، أو * لجميع العناوين."
+    },
+    {
+      "id": "custom-error",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تخصص استجابة الرفض؟",
+      "options": [
+        "بتمرير رمز الحالة في خيار status",
+        "بضبط onError داخل كائن القواعد",
+        "بتسجيل معالج app.onError عام وحده",
+        "بإرجاع Response من الوسيط الثالث"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«لتخصيص الخطأ، أرجِع Response في الوسيط الثالث»، كما في المثال الذي يعيد c.text(`Blocking access from ${remote.addr}`, 403)."
+    },
+    {
+      "id": "lists",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين denyList وallowList؟",
+      "options": [
+        "الأولى قواعد تُرفض والثانية قواعد تُسمح",
+        "الأولى تُطبَّق على IPv4 والثانية على IPv6",
+        "الأولى للعناوين المحلية والثانية للخارجية",
+        "الاثنتان تُسمحان، والفرق في ترتيب التقييم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حدد القواعد التي تريد رفضها في denyList والقواعد التي تريد السماح بها في allowList»، كما في allowList: ['127.0.0.1', '::1'] للسماح بالمحلي وحده."
+    }
+  ]
+}

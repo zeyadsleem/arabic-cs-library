@@ -159,7 +159,7 @@ ORDER BY 2 ASC, 4 DESC;
 
 ## JOIN الصريح
 
-يكشف التمرين السابق *ضعفًا في الدمج الضمني* (جداول متعددة في FROM مفصولة بفاصلة). فشرط الدمج `(coordinator = lecturer_id)` والشرط "العادي" `(credits ثم يبدو حل التمرين السابق هكذا بدمج صريح `JOIN`:
+يكشف التمرين السابق *ضعفًا في الدمج الضمني* (جداول متعددة في FROM مفصولة بفاصلة). فشرط الدمج `(coordinator = lecturer_id)` والشرط "العادي" (credits ثم يبدو حل التمرين السابق هكذا بدمج صريح `JOIN`:
 
 ```sql
 SELECT O.name AS coursename, credits, L.first_name || ' ' || L.last_name AS coordinator,

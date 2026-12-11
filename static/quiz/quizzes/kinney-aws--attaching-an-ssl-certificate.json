@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/attaching-an-ssl-certificate",
+  "title": "Attaching an SSL Certificate (إرفاق شهادة SSL)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ssl-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يجب أن تكون شهادة CloudFront؟",
+      "options": [
+        "في أي منطقة",
+        "في `us-east-1`",
+        "في `us-west-2`",
+        "في منطقة المستخدم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«شهادات CloudFront **يجب** أن تكون في `us-east-1`.»"
+    },
+    {
+      "id": "ssl-vip",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم يكلّف خيار `vip` شهريًا؟",
+      "options": [
+        "600 دولار",
+        "مجانًا",
+        "6 دولارات",
+        "60 دولارًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما البديل `\"vip\"` فيستخدم عنوان IP مخصّصًا في كل موقع حافة—ويكلّف 600 دولار شهريًا، ووُجد فقط للتوافق مع عملاء قديمين لا يدعمون SNI.»"
+    }
+  ]
+}

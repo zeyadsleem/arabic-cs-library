@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { checkDeploySize } from './check-deploy-size.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const buildDir = path.join(root, 'build');
@@ -136,6 +137,8 @@ const stampFallbackPage = (file) => {
 if (stampFallbackPage(path.join(buildDir, '404.html'))) {
   console.log('أُضيف عنوان ووصف إلى صفحة 404 الاحتياطية.');
 }
+
+checkDeploySize(buildDir);
 
 let branchExists = false;
 try {

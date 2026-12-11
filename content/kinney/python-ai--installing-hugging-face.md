@@ -1,5 +1,5 @@
 ---
-title: "تثبيت Hugging Face"
+title: "Installing Hugging Face (تثبيت Hugging Face)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/installing-hugging-face"
 ---

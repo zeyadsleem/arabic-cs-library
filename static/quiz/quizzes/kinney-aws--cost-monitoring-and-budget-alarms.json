@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cost-monitoring-and-budget-alarms",
+  "title": "Cost Monitoring and Budget Alarms (مراقبة التكاليف وإنذارات الميزانية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cost-r53",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تكلّف Route 53 لكل نطاق مستضاف شهريًا؟",
+      "options": [
+        "مجانًا",
+        "دولار واحد",
+        "0.40 دولار",
+        "0.02 دولار"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تكلّف Route 53 دولارًا واحدًا لكل نطاق مستضاف شهريًا، إضافة إلى 0.40 دولار لكل مليون استعلام DNS لأول مليار استعلام.»"
+    },
+    {
+      "id": "cost-budgets",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تكلّف AWS Budgets بعد أول ميزانيتين؟",
+      "options": [
+        "مجانًا دائمًا",
+        "دولار واحد شهريًا",
+        "0.40 دولار لكل ميزانية",
+        "0.02 دولار لكل ميزانية يوميًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تكلّف AWS Budgets 0.02 دولار لكل ميزانية يوميًا بعد أول ميزانيتين — ولحساب تعليمي واحد، يبقى هذا ضمن الطبقة المجانية إلى ما لا نهاية»"
+    }
+  ]
+}

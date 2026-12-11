@@ -1,16 +1,16 @@
 ---
-title: "3. أدوات تنقيح C"
+title: "3. C Debugging Tools (أدوات تنقيح C)"
 lang: ar
 source: https://diveintosystems.org/book/C3-C_debug/index.html
 ---
 
 نقدّم في هذا القسم أداتين للـ debug: debugger GNU [(GDB)](https://www.gnu.org/software/gdb)، المفيد لفحص الحالة وقت تشغيل **program (البرنامج)**، و[Valgrind](http://valgrind.org/info/tools.html) (وتُلفظ «Val-grinned»)، وهي مجموعة أدوات شائعة لتحليل أداء **code (الشيفرة)**. وتحديداً، نقدّم أداة [Memcheck](https://valgrind.org/docs/manual/mc-manual.html) من Valgrind، التي تحلل وصولات memory الـ program لكشف استخدام memory غير صالح واستخدام memory غير مهيّأة وتسريبات **memory (الذاكرة)**.
 
-يتضمن قسم GDB جلستي GDB مثاليتين توضحان أوامر GDB شائعة الاستخدام لإيجاد الـ errors في الـ programs. ونناقش أيضاً بعض ميزات GDB المتقدمة، منها إرفاق GDB بprocess قيد التشغيل، وGDB وملفات Makefile، والتحكم في الإشارات في GDB، وdebugging على مستوى code لغة التجميع، وdebug programs Pthreads متعددة الـ threads.
+يتضمن قسم GDB جلستي GDB مثاليتين توضحان أوامر GDB شائعة الاستخدام لإيجاد الـ errors في الـ programs. ونناقش أيضاً بعض ميزات GDB المتقدمة، منها إرفاق GDB بـ process قيد التشغيل، وGDB وملفات Makefile، والتحكم في الإشارات في GDB، وdebugging على مستوى code لغة التجميع، وdebug programs Pthreads متعددة الـ threads.
 
 يناقش قسم Valgrind access errors إلى الـ memory وسبب صعوبة كشفها الشديدة. ويتضمن أيضاً تشغيلاً مثالياً لأداة Memcheck على program به بعض access errors إلى الـ memory السيئة. وتتضمن مجموعة Valgrind أدوات أخرى لتحليل الـ programs وتنقيحها، نغطيها في فصول لاحقة. فمثلاً، نغطي أداة تحليل الـ memory المؤقتة [Cachegrind](https://valgrind.org/docs/manual/cg-manual.html) في [الفصل 11](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind) وأداة تحليل استدعاءات الـ functions [Callgrind](http://valgrind.org/docs/manual/cl-manual.html) في [الفصل 12](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile).
 
-يستطيع [GDB](https://www.gnu.org/software/gdb/) مساعدة المبرمجين في إيجاد الـ errors في برامجهم وإصلاحها. ويعمل GDB مع programs مصرَّفة بلغات متنوعة، لكننا نركّز هنا على C. و**debugger (المنقّح)** (debugger) program يتحكم في program execution آخر (البرنامج الجاري تنقيحه) — وهو يتيح للمبرمجين رؤية ما تفعله برامجهم أثناء تشغيلها. وقد يساعد استخدام الdebugger المبرمجين في اكتشاف الـ errors وتحديد أسباب الـ errors التي يجدونها. وفيما يلي بعض الإجراءات المفيدة التي يستطيع GDB تنفيذها:
+يستطيع [GDB](https://www.gnu.org/software/gdb/) مساعدة المبرمجين في إيجاد الـ errors في برامجهم وإصلاحها. ويعمل GDB مع programs مصرَّفة بلغات متنوعة، لكننا نركّز هنا على C. و**debugger (المنقّح)** (debugger) program يتحكم في program execution آخر (البرنامج الجاري تنقيحه) — وهو يتيح للمبرمجين رؤية ما تفعله برامجهم أثناء تشغيلها. وقد يساعد استخدام الـ debugger المبرمجين في اكتشاف الـ errors وتحديد أسباب الـ errors التي يجدونها. وفيما يلي بعض الإجراءات المفيدة التي يستطيع GDB تنفيذها:
 
 - بدء program والتقدم خلاله سطراً سطراً
 - إيقاف program execution مؤقتاً عند وصوله إلى نقاط معينة في شيفرته
@@ -30,7 +30,7 @@ source: https://diveintosystems.org/book/C3-C_debug/index.html
 
 ### 3.1.1. Getting Started with GDB (البدء بـ GDB) {#_getting_started_with_gdb}
 
-عند debug program، يساعد تصريفه بخيار `-g`، الذي يضيف معلومات debug إضافية إلى الملف التنفيذي الثنائي. وتساعد هذه المعلومات الإضافية الdebugger في إيجاد متغيّرات الـ program ودواله في الملف التنفيذي الثنائي وتمكّنه من ربط instructions code الآلة بأسطر code C المصدرية (أي الصورة التي يفهمها مبرمج C من البرنامج). كذلك، عند التصريف للـ debug، تجنّب تحسينات المصرّف (فمثلاً، لا تبنِ باستخدام `-O2`). ف code المصرّف المحسَّنة كثيراً ما يصعب تنقيحها جداً لأن تسلسلات code الآلة المحسَّنة لا ترتبط غالباً بوضوح بـ code C المصدرية. ورغم أننا نغطي استخدام العلامة `-g` في الأقسام التالية، فقد يحصل بعض المستخدمين على نتائج أفضل مع العلامة `-g3`، التي قد تكشف معلومات debug إضافية.
+عند debug program، يساعد تصريفه بخيار `-g`، الذي يضيف معلومات debug إضافية إلى الملف التنفيذي الثنائي. وتساعد هذه المعلومات الإضافية الـ debugger في إيجاد متغيّرات الـ program ودواله في الملف التنفيذي الثنائي وتمكّنه من ربط instructions code الآلة بأسطر code C المصدرية (أي الصورة التي يفهمها مبرمج C من البرنامج). كذلك، عند التصريف للـ debug، تجنّب تحسينات المصرّف (فمثلاً، لا تبنِ باستخدام `-O2`). ف code المصرّف المحسَّنة كثيراً ما يصعب تنقيحها جداً لأن تسلسلات code الآلة المحسَّنة لا ترتبط غالباً بوضوح بـ code C المصدرية. ورغم أننا نغطي استخدام العلامة `-g` في الأقسام التالية، فقد يحصل بعض المستخدمين على نتائج أفضل مع العلامة `-g3`، التي قد تكشف معلومات debug إضافية.
 
 وفيما يلي أمر `gcc` مثال يبني ملفاً تنفيذياً مناسباً للـ debug بـ GDB:
 
@@ -62,7 +62,7 @@ $ gdb core a.out
 
 ### 3.1.2. Example GDB Sessions (جلستا GDB مثاليتان) {#_example_gdb_sessions}
 
-نعرض ميزات GDB الشائعة عبر جلستين مثاليتين لاستخدام GDB في debug الـ programs. الأولى مثال على استخدام GDB لإيجاد خطأين في program وإصلاحهما، والثانية مثال على استخدام GDB لdebug program ينهار. وتشمل مجموعة أوامر GDB التي نعرضها في هاتين الجلستين المثاليتين:
+نعرض ميزات GDB الشائعة عبر جلستين مثاليتين لاستخدام GDB في debug الـ programs. الأولى مثال على استخدام GDB لإيجاد خطأين في program وإصلاحهما، والثانية مثال على استخدام GDB لـ debug program ينهار. وتشمل مجموعة أوامر GDB التي نعرضها في هاتين الجلستين المثاليتين:
 
 | الأمر | الوصف |
 | --- | --- |
@@ -70,8 +70,8 @@ $ gdb core a.out
 | `run` | بدء تشغيل الـ program من البداية |
 | `cont` | متابعة الـ program execution حتى يصادف نقطة توقّف |
 | `quit` | الخروج من جلسة GDB |
-| `next` | السماح للـ program بexecution سطر C التالي ثم إيقافه مؤقتاً |
-| `step` | السماح للـ program بexecution سطر C التالي؛ وإذا احتوى السطر التالي استدعاء function، فادخل إلى **function (الدالة)** وأوقف **execution (التنفيذ)** مؤقتاً |
+| `next` | السماح للـ program بـ execution سطر C التالي ثم إيقافه مؤقتاً |
+| `step` | السماح للـ program بـ execution سطر C التالي؛ وإذا احتوى السطر التالي استدعاء function، فادخل إلى **function (الدالة)** وأوقف **execution (التنفيذ)** مؤقتاً |
 | `list` | سرد code C المصدرية حول نقطة الإيقاف أو نقطة محددة |
 | `print` | طباعة value متغيّر program (أو تعبير) |
 | `where` | طباعة مكدّس الاستدعاء |
@@ -223,7 +223,7 @@ $7 = 17
 
 ولأننا نظن أن هناك خطأً يتعلق بهذه الـ function، فقد نريد ضبط نقطة توقّف داخل الـ function لنفحص الحالة وقت التشغيل أثناء تنفيذها. وبشكل خاص، قد يساعدنا ضبط نقطة توقّف عند السطر الذي يتغير فيه `max` على رؤية ما تفعله هذه الـ function.
 
-يمكننا ضبط نقطة توقّف عند رقم سطر محدد في الـ program (السطر 27) واستخدام الأمر `cont` لإخبار GDB بالسماح لexecution التطبيق بالمتابعة من نقطة إيقافه. ولن يوقف GDB الـ program ويستعيد السيطرة إلا عندما يصادف الـ program نقطة توقّف، ليتيح للمستخدم إدخال أوامر GDB أخرى.
+يمكننا ضبط نقطة توقّف عند رقم سطر محدد في الـ program (السطر 27) واستخدام الأمر `cont` لإخبار GDB بالسماح لـ execution التطبيق بالمتابعة من نقطة إيقافه. ولن يوقف GDB الـ program ويستعيد السيطرة إلا عندما يصادف الـ program نقطة توقّف، ليتيح للمستخدم إدخال أوامر GDB أخرى.
 
 ```
 (gdb) break 27
@@ -752,7 +752,7 @@ set <variable> = <exp>   Sets variable <variable> to expression <exp>
 set x = 123 * y   Set var x's value to (123 * y)
 ```
 
-**`info`**: يسرد معلومات عن حالة الـ program وحالة الdebugger. وهناك عدد كبير من خيارات `info` للحصول على معلومات عن حالة الـ program execution الحالية وعن الdebugger. ومن الأمثلة القليلة:
+**`info`**: يسرد معلومات عن حالة الـ program وحالة الـ debugger. وهناك عدد كبير من خيارات `info` للحصول على معلومات عن حالة الـ program execution الحالية وعن الـ debugger. ومن الأمثلة القليلة:
 
 ```
 help info       Shows all the info options
@@ -766,7 +766,7 @@ info registers    Shows register values
 info breakpoints  Shows the status of all breakpoints
 ```
 
-لمزيد من المعلومات عن هذه الأوامر وأوامر GDB أخرى، انظر صفحة دليل GDB (`man gdb`) و[الصفحة الرئيسية لdebugger GNU](https://www.gnu.org/software/gdb/).
+لمزيد من المعلومات عن هذه الأوامر وأوامر GDB أخرى، انظر صفحة دليل GDB (`man gdb`) و[الصفحة الرئيسية لـ debugger GNU](https://www.gnu.org/software/gdb/).
 
 تسلّط أداة Memcheck من Valgrind الضوء على errors memory الكومة في الـ programs. و memory الكومة هي جزء memory الـ program قيد التشغيل الذي يُخصَّص ديناميكياً باستدعاءات `malloc()` ويُحرَّر باستدعاءات `free()` في programs C. وتشمل أنواع errors الـ memory التي يجدها Valgrind:
 
@@ -864,7 +864,7 @@ littlefish:
 Segmentation fault (core dumped)
 ```
 
-يشير تشغيل هذا الـ program في GDB إلى انهيار الـ program بخطأ segfault عند الاستدعاء `free(littlefish)`. وقد يجعل الانهيار عند هذه النقطة المبرمج يشتبه في وجود error في الوصولات إلى مصفوفة `littlefish`. غير أن سبب الـ error يعود إلى كتابات في مصفوفة `bigfish` ولا علاقة له بerrors في كيفية وصول الـ program إلى مصفوفة `littlefish`.
+يشير تشغيل هذا الـ program في GDB إلى انهيار الـ program بخطأ segfault عند الاستدعاء `free(littlefish)`. وقد يجعل الانهيار عند هذه النقطة المبرمج يشتبه في وجود error في الوصولات إلى مصفوفة `littlefish`. غير أن سبب الـ error يعود إلى كتابات في مصفوفة `bigfish` ولا علاقة له بـ errors في كيفية وصول الـ program إلى مصفوفة `littlefish`.
 
 السبب الأرجح لانهيار الـ program أن loop `for` تتجاوز حدود مصفوفة `bigfish` وتكتب فوق الـ memory بين موقع memory الكومة لآخر عنصر مخصَّص في `bigfish` وأول عنصر مخصَّص في `littlefish`. وتستخدم `malloc()` مواقع memory الكومة بينهما (ومباشرة قبل العنصر الأول من `littlefish`) لتخزين data وصفية عن memory الكومة المخصَّصة لمصفوفة `littlefish`. وداخلياً، تستخدم الـ function `free()` هذه الـ data الوصفية لتحديد مقدار memory الكومة المطلوب تحريرها. وتكتب التعديلات على الفهرس `10` والفهرس `11` من `bigfish` فوق values الـ data الوصفية هذه، ما يؤدي إلى انهيار الـ program عند الاستدعاء `free(littlefish)`. ونلاحظ، مع ذلك، أن ليست كل تطبيقات الـ function `malloc()` تستخدم هذه الاستراتيجية.
 
@@ -967,7 +967,7 @@ $ vim output.txt
 
 السبب أن loop `for` تُنفَّذ مرة زائدة، فتصل إلى `c[5]` الذي يتجاوز نهاية المصفوفة `c`. والإصلاح إما تغيير حدود الـ loop عند السطر 29 أو تخصيص مصفوفة أكبر عند السطر 18.
 
-إذا لم يكن فحص الـ code حول error Valgrind كافياً للمبرمج لفهم الـ error أو إصلاحه، فقد يكون استخدام GDB مفيداً. ويمكن أن يساعد ضبط نقاط توقّف حول النقاط في الـ code المرتبطة بerrors Valgrind المبرمجَ على تقييم حالة الـ program وقت التشغيل وفهم سبب error Valgrind. فمثلاً، بوضع نقطة توقّف عند السطر 29 وطباعة قيمتي `i` و`str`، يستطيع المبرمج رؤية error تجاوز حدود المصفوفة عندما يكون `i` مساوياً 5. وفي هذه الحالة، يساعد الجمع بين استخدام Valgrind وGDB المبرمج على تحديد كيفية إصلاح access errors إلى الـ memory التي يجدها Valgrind.
+إذا لم يكن فحص الـ code حول error Valgrind كافياً للمبرمج لفهم الـ error أو إصلاحه، فقد يكون استخدام GDB مفيداً. ويمكن أن يساعد ضبط نقاط توقّف حول النقاط في الـ code المرتبطة بـ errors Valgrind المبرمجَ على تقييم حالة الـ program وقت التشغيل وفهم سبب error Valgrind. فمثلاً، بوضع نقطة توقّف عند السطر 29 وطباعة قيمتي `i` و`str`، يستطيع المبرمج رؤية error تجاوز حدود المصفوفة عندما يكون `i` مساوياً 5. وفي هذه الحالة، يساعد الجمع بين استخدام Valgrind وGDB المبرمج على تحديد كيفية إصلاح access errors إلى الـ memory التي يجدها Valgrind.
 
 ورغم أن هذا الفصل ركّز على أداة Memcheck الافتراضية لـ Valgrind، فإننا نوصّف بعض قدرات Valgrind الأخرى لاحقاً في الكتاب، منها [أداة تحليل الـ memory المؤقتة Cachegrind (الفصل 11)](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind)، و[أداة تحليل الـ code Callgrind (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile)، و[أداة تحليل الـ memory Massif (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/memory_considerations.html#_memory_profiling_with_massif). ولمزيد من المعلومات عن استخدام Valgrind، انظر [الصفحة الرئيسية لـ Valgrind](http://valgrind.org) و[دليلها الإلكتروني](http://valgrind.org/docs/manual/).
 
@@ -986,7 +986,7 @@ $ vim output.txt
 
 ### 3.4.2. Attaching GDB to a Running Process (إرفاق GDB بعملية قيد التشغيل) {#_attaching_gdb_to_a_running_process}
 
-يدعم GDB debug program قيد التشغيل بالفعل (بدلاً من بدء برنامج ليعمل من داخل جلسة GDB) بـ*إرفاق* GDB بprocess قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى الحصول على value معرّف الـ process (PID):
+يدعم GDB debug program قيد التشغيل بالفعل (بدلاً من بدء برنامج ليعمل من داخل جلسة GDB) بـ*إرفاق* GDB بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى الحصول على value معرّف الـ process (PID):
 
 احصل على PID الـ process باستخدام أمر الصدفة `ps`:
 
@@ -1012,7 +1012,7 @@ $ gdb attach 12345 a.out
 (gdb)
 ```
 
-إرفاق GDB بprocess يوقفها مؤقتاً، ويمكن للمستخدم إصدار أوامر GDB قبل متابعة تنفيذها.
+إرفاق GDB بـ process يوقفها مؤقتاً، ويمكن للمستخدم إصدار أوامر GDB قبل متابعة تنفيذها.
 
 بدلاً من ذلك، يمكن لـ program أن يوقف نفسه صراحةً لانتظار debugging باستدعاء `kill(getpid(), SIGSTOP)` (كما في مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c)). وعندما يتوقف الـ program عند هذه النقطة، يستطيع المبرمج إرفاق GDB بالـ process لتنقيحها.
 
@@ -1100,7 +1100,7 @@ $ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 
 ### 3.5.1. Using GDB to Examine Binary Code (استخدام GDB لفحص الشيفرة الثنائية) {#_using_gdb_to_examine_binary_code}
 
-نعرض في هذا القسم بعض أوامر GDB المثالية لdebug program C القصير على مستوى code لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:
+نعرض في هذا القسم بعض أوامر GDB المثالية لـ debug program C القصير على مستوى code لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:
 
 | أمر GDB | الوصف |
 | --- | --- |
@@ -1296,7 +1296,7 @@ if (my_tid == 1) {
 
 ### 3.6.1. GDB and Pthreads (GDB وPthreads) {#_gdb_and_pthreads}
 
-يمتلك debugger GDB دعماً خاصاً لdebug الـ programs متعددة الـ threads، بما في ذلك ضبط نقاط توقّف لthreads فردية وفحص مكدّسات threads فردية. ومن الأمور التي يجب ملاحظتها عند debug programs Pthreads في GDB وجود ثلاثة معرّفات على الأقل لكل thread:
+يمتلك debugger GDB دعماً خاصاً لـ debug الـ programs متعددة الـ threads، بما في ذلك ضبط نقاط توقّف لthreads فردية وفحص مكدّسات threads فردية. ومن الأمور التي يجب ملاحظتها عند debug programs Pthreads في GDB وجود ثلاثة معرّفات على الأقل لكل thread:
 
 - معرّف مكتبة Pthreads للخيط (قيمة `pthread_t`).
 - value معرّف الـ process الخفيفة (LWP) للخيط في نظام التشغيل. ويُستخدم هذا المعرّف جزئياً ليتمكن نظام التشغيل من تتبع هذا الـ thread لأغراض الجدولة.
@@ -1304,7 +1304,7 @@ if (my_tid == 1) {
 
 قد تختلف العلاقة المحددة بين معرّفات الـ threads من نظام تشغيل وexecution مكتبة Pthreads إلى آخر، لكن على معظم الأنظمة توجد مقابلة واحد لواحد لواحد بين معرّف Pthreads ومعرّف LWP ومعرّف thread GDB.
 
-نعرض بعض أساسيات GDB لdebug الـ programs متعددة الـ threads في GDB. انظر ما يلي لمزيد من المعلومات عن [debug الـ programs متعددة الـ threads في GDB](http://www.sourceware.org/gdb/current/onlinedocs/gdb/Threads.html#Threads).
+نعرض بعض أساسيات GDB لـ debug الـ programs متعددة الـ threads في GDB. انظر ما يلي لمزيد من المعلومات عن [debug الـ programs متعددة الـ threads في GDB](http://www.sourceware.org/gdb/current/onlinedocs/gdb/Threads.html#Threads).
 
 ### 3.6.2. GDB Thread-Specific Commands: (أوامر GDB الخاصة بالخيوط) {#_gdb_thread_specific_commands}
 

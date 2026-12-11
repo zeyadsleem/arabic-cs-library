@@ -1,5 +1,5 @@
 ---
-title: "عقود OpenAPI/Swagger"
+title: "OpenAPI/Swagger Contracts (عقود OpenAPI/Swagger)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/open-api-swagger-express"
 ---

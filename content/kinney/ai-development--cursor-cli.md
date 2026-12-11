@@ -1,5 +1,5 @@
 ---
-title: "واجهة سطر أوامر Cursor"
+title: "Cursor Command Line Interface (واجهة سطر أوامر Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-cli"
 ---

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-cs3110/preface/index",
+  "title": "تصدير",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-cs3110/preface/index//background",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخلفية المفترضة لقرّاء الكتاب؟",
+      "options": [
+        "Python ثم Java",
+        "خبرة في البرمجة الوظيفية وOCaml",
+        "دراسة الرياضيات المتقطعة وحدها",
+        "خبرة في تجميع لغات البرمجة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "خلفية: «درس معظم الطلاب فصلًا دراسيًا من البرمجة التمهيدية بلغة Python، يليه فصل دراسي من البرمجة كائنية التوجه بلغة Java»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/preface/index//no-fp-assumed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يفترض الكتاب معرفة مسبقة بالبرمجة الوظيفية؟",
+      "options": [
+        "لا، ولا يفترض أي خبرة برمجية",
+        "يفترض خبرة بأمرية",
+        "نعم، يفترض معرفة OCaml خاصة",
+        "نعم، يفترض إتقانها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "لا معرفة مسبقة: «لا يفترض الكتاب أي معرفة مسبقة بالبرمجة الوظيفية (functional programming)»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/preface/index//videos",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مقطع فيديو مضمنًا في الكتاب؟",
+      "options": [
+        "خمسة مقاطع فقط",
+        "نحو عشرين مقطعًا",
+        "أكثر من مئتين",
+        "أكثر من ألف مقطع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عدد الفيديوهات: «ستجد أكثر من 200 مقطع فيديو على يوتيوب مضمّنة في أرجاء هذا الكتاب»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/preface/index//math-req",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما المستوى المفترض في الرياضيات المتقطعة؟",
+      "options": [
+        "لا يُفترض أي إلمام",
+        "مستوى دراسات عليا",
+        "مستوى مقرر متقدّم في المنطق",
+        "مستوى مقرر أول"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "رياضيات: «يُفترض الإلمام بالرياضيات المتقطعة (discrete mathematics) بمستوى مقرر علوم الحاسوب الاعتيادي في الفصل الأول»"
+    }
+  ]
+}

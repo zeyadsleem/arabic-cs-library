@@ -1,5 +1,5 @@
 ---
-title: "الجدولة والدخول وتوزيع الحمل"
+title: "Scheduling, ingress and load balancing (الجدولة والدخول وتوزيع الحمل)"
 ---
 
 ## One machine, then three machines (آلة واحدة ثم ثلاث آلات)

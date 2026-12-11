@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/the-enforcement-ladder",
+  "title": "The Enforcement Ladder (سلّم الإنفاذ)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lad-collapse",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُعامل انهيار الخُطّاف بالرمز `1`؟",
+      "options": [
+        "كخطأ غير حاجب",
+        "كإذن صريح",
+        "كتحذير فقط في Codex",
+        "كحجب كامل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الانهيار يخرج بـ `1`، ويعتبر كل من Claude Code وCodex ذلك خطأً غير حاجب:»"
+    },
+    {
+      "id": "lad-env",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا تكفي قاعدة رفض `Read(**/.env*)` وحدها؟",
+      "options": [
+        "لأنها تُلغى بالرمز 2 عند الخروج",
+        "لأنها تحتاج اتصالًا بالشبكة دائمًا",
+        "لأنها تمنع كل القراءات في المستودع كله",
+        "لأن صندوق الرمل يرث البيئة فتبقى القيم متاحة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فصندوق الرمل لا يزال يرث بيئتك، فرُمز صدّرته قبل الإطلاق لا يبعد سوى أمر `echo` واحد، وقاعدة رفض `Read(**/.env*)` احتكاك، لا حدّ.»"
+    }
+  ]
+}

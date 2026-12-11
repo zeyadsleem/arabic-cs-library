@@ -88,6 +88,7 @@ def knapsack_dfs(wgt: list[int], val: list[int], i: int, c: int) -> int:
 ```
 
 </div>
+
 ![شجرة تعاود البحث بالقوة الغاشمة لمشكلة الحقيبة 0-1](/images/hello-algo/chapter_dynamic_programming--knapsack_dfs.png)
 
 ### Method 2: Memoization (الطريقة 2: الحفظ)
@@ -107,6 +108,7 @@ def knapsack_dfs_mem(
 ```
 
 </div>
+
 ![شجرة تعاود الحفظ لمشكلة الحقيبة 0-1](/images/hello-algo/chapter_dynamic_programming--knapsack_dfs_mem.png)
 
 ### Method 3: Dynamic Programming (الطريقة 3: البرمجة الديناميكية)
@@ -137,6 +139,7 @@ def knapsack_dp(wgt: list[int], val: list[int], cap: int) -> int:
 ```
 
 </div>
+
 ### Space Optimization (تحسين المساحة)
 
 بما أن كل حالة مرتبطة فقط بالحالة في الصف الذي فوقها، يمكننا استخدام مصفوفتين متدحرجتين لتقليل التعقيد المكاني من $O(n \times cap)$ إلى $O(cap)$.

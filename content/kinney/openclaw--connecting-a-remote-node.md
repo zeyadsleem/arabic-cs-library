@@ -1,5 +1,5 @@
 ---
-title: "الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة"
+title: "Connecting to a Remote OpenClaw as a Paired Node (الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/connecting-a-remote-node"
 ---
@@ -9,7 +9,7 @@ source: "https://stevekinney.com/courses/openclaw/connecting-a-remote-node"
 ويبدو هذا التقسيم هكذا:
 
 - **gateway هي المنسّق.** فهي تستقبل رسائل القنوات، وتشغّل الوكيل، وتتحدث إلى مزوّد النموذج لديك، وتملك الجلسات وبيانات الاعتماد والحالة.
-- **node (العقدة)** هي مقدّم القدرات.** فهي ليست بوابة ثانية ولا مساعدًا مستقلًا. («node» هنا دور في OpenClaw، ولا علاقة له ببيئة تشغيل Node.js.)
+- **node (العقدة)** هي مقدّم القدرات. فهي ليست بوابة ثانية ولا مساعدًا مستقلًا. («node» هنا دور في OpenClaw، ولا علاقة له ببيئة تشغيل Node.js.)
 
 يفتح جهاز Mac اتصال WebSocket صادرًا إلى gateway، وهذا الاتصال الواحد يحمل الحركة في الاتجاهين معًا. وهذا يعني أن حاسوبك المحمول لا يحتاج أبدًا إلى كشف خادم أوامر على الإنترنت.
 

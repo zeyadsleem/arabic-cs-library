@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة Db2 (LUW) لـ«عملية الربط»"
+title: "Db2 (LUW) Example Scripts for “The Join Operation” (سكربتات أمثلة Db2 (LUW) لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/db2/join
 ---

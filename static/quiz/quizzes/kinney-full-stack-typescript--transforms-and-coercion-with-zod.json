@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/transforms-and-coercion-with-zod",
+  "title": "Transforms and Coercion with Zod (التحويلات والإكراه مع Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trc-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ترتيب الخطوتين في `.transform()`؟",
+      "options": [
+        "لا تحقّق إطلاقًا",
+        "التحويل أولًا ثم التحقّق",
+        "التحقّق فقط بلا أي تحويل",
+        "التحقّق من المدخل أولًا ثم تحويله"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ما زلت تتحقّق من المدخل أولًا، ثم تحوّله إلى الصيغة التي تحتاجها:»"
+    },
+    {
+      "id": "trc-chain",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما شرط استخدام `.transform()` عدة مرات؟",
+      "options": [
+        "أن يطابق نوع مخرَج كل تحويل نوع مُدخَل التحويل التالي",
+        "ألا تتجاوز ثلاثة تحويلات",
+        "أن تُستخدم في الخادم فقط ولا تُستخدم في العميل",
+        "أن تكون كلها على نفس الحقل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فيمكنك استخدام `.transform()` عدة مرات، بشرط أن يطابق نوع مخرَج كل تحويل نوع مُدخَل transform التالي.»"
+    }
+  ]
+}

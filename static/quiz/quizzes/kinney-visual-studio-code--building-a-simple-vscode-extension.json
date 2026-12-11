@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/building-a-simple-vscode-extension",
+  "title": "Building a Simple Extension (بناء إضافة بسيطة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bse-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هدف الإضافة البسيطة؟",
+      "options": [
+        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ",
+        "العثور على عبارات `FIXME` وتزيينها",
+        "العثور على عبارات `TODO` وعدّها في شريط الحالة",
+        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لنبنِ إضافة بسيطة تعثر على جميع عبارات `FIXME` في ملف JavaScript ثم تُزيّنها بحيث يمكننا رؤيتها بسهولة.»"
+    },
+    {
+      "id": "bse-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حدث يُستخدم لتشغيل التزيين؟",
+      "options": [
+        "`onDidOpenTextDocument`",
+        "`onDidChangeTextDocument`",
+        "`onDidCloseTextDocument`",
+        "`onDidSaveTextDocument`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«vscode.workspace.onDidChangeTextDocument»"
+    }
+  ]
+}

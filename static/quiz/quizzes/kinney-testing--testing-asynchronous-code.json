@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-asynchronous-code",
+  "title": "Testing Asynchronous Code (اختبار الشيفرة غير المتزامنة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tac-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل الشيفرة غير المتزامنة؟",
+      "options": [
+        "تسهّل كل شيء",
+        "تسرّع الاختبارات",
+        "تُلغي الأخطاء",
+        "تجعل كل شيء أصعب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«كما هو الحال مع كل شيء تقريبًا في JavaScript، تجعل **asynchronous code (الشيفرة غير المتزامنة)** كل شيء أصعب.»"
+    },
+    {
+      "id": "tac-issue",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة في الاختبار المذكور؟",
+      "options": [
+        "أن الاختبار سريع جدًا",
+        "أن التحقّق لا يُنفَّذ أبدًا",
+        "أن الملف مفقود",
+        "أن الأنواع خاطئة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ليست المشكلة أن هذا الاختبار جيد بأي حال، بل إن **assertion (التحقّق)** لا يُنفَّذ أبدًا.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الفروق بين Jest وVitest"
+title: "Differences Between Jest and Vitest (الفروق بين Jest وVitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/differences-between-jest-and-vitest"
 ---

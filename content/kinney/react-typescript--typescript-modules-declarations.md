@@ -1,5 +1,5 @@
 ---
-title: "الوحدات وملفات التعريف في React"
+title: "Modules and Declaration Files for React (الوحدات وملفات التعريف في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-modules-declarations"
 ---

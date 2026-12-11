@@ -1,5 +1,5 @@
 ---
-title: "خصائص التصيير وبدائل المكوّنات ذات الرتبة العليا"
+title: "Render Props and HOC Alternatives (خصائص التصيير وبدائل المكوّنات ذات الرتبة العليا)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/render-props-and-hoc-alternatives"
 ---

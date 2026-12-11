@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-19/exercises",
+  "title": "Finger Exercises Lecture 19 (التمرين القصير للمحاضرة 19)",
+  "questions": [
+    {
+      "id": "l19ex-size",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تُرجع size في الحل المنشور؟",
+      "options": [
+        "نسخة جديدة من القائمة self.myList نفسها",
+        "عدد العناصر التي أُضيفت منذ إنشاء الكائن وحده",
+        "len(self.myList)",
+        "آخر عنصر في self.myList بعد حذفه منها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الحل يكتب size على أنها return len(self.myList)، أي طول القائمة الداخلية للحاوية."
+    },
+    {
+      "id": "l19ex-add",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل add في الحل المنشور؟",
+      "options": [
+        "يضيف elem إلى بداية self.myList ويُرجعه",
+        "يضيف elem إلى نهاية القائمة",
+        "ينشئ Container جديدًا فيه elem وحده",
+        "يُرجع طول القائمة بعد إضافة elem إليها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المواصفات تطلب الإضافة إلى طرف واحد ثابت دون إرجاع، والحل يكتب self.myList.append(elem) بلا return."
+    },
+    {
+      "id": "l19ex-remove",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُرجع remove في الحل إذا كانت الحاوية فارغة؟",
+      "options": [
+        "رسالة خطأ IndexError من بايثون",
+        "None",
+        "0",
+        "قائمة فارغة جديدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الحل يفحص self.size() > 0 قبل الحذف، وإلا يُرجع None كما تشترط المواصفات للعنصر المحذوف عند خلو الحاوية."
+    },
+    {
+      "id": "l19ex-run",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لو كان s = Stack() ثم s.add(1) ثم s.add(2)، فماذا يطبع print(s.remove(), s.size())؟",
+      "options": [
+        "1 1",
+        "2 2",
+        "None 2",
+        "2 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "remove يحذف أحدث عنصر فيُعيد 2، وsize بعد الحذف تُرجع 1، فيُطبع 2 ثم 1."
+    }
+  ],
+  "version": 1
+}

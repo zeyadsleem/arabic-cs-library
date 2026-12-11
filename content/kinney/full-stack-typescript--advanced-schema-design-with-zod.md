@@ -1,5 +1,5 @@
 ---
-title: "تصميم مخططات متقدّمة مع Zod"
+title: "Advanced Schema Design with Zod (تصميم مخططات متقدّمة مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/advanced-schema-design-with-zod"
 ---

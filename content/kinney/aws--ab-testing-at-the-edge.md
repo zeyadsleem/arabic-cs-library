@@ -1,5 +1,5 @@
 ---
-title: "اختبار A/B على الحافة"
+title: "A/B Testing at the Edge (اختبار A/B على الحافة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/ab-testing-at-the-edge"
 ---

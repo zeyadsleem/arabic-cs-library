@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/advanced-test-configuration",
+  "title": "Advanced Test Configuration With Vitest (إعداد اختبارات متقدم باستخدام Vitest)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "atc-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ملف الإعداد الذي يقودنا إليه التخصيص؟",
+      "options": [
+        "`.eslintrc`",
+        "`vite.config.ts`",
+        "`package.json`",
+        "`vitest.config.ts`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«Vitest رائع جدًا خارج الصندوق، لكنك تحتاج أحيانًا إلى تخصيص الأشياء لتلائم مشروعك. وهذا يقودنا إلى ملف `vitest.config.ts`.»"
+    },
+    {
+      "id": "atc-env",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي بيئة تُستخدم في الإعداد المعقول؟",
+      "options": [
+        "`node`",
+        "`browser`",
+        "`jsdom`",
+        "`happy-dom`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يمنحك هذا إعدادًا معقولًا — متغيرات عامة متاحة عبر كل الاختبارات، باستخدام `jsdom`»"
+    }
+  ]
+}

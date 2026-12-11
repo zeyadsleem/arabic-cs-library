@@ -1,5 +1,5 @@
 ---
-title: "استخدام Storybook مع MDX"
+title: "Using Storybook with MDX (استخدام Storybook مع MDX)"
 ---
 
 تتيح لك Storybook توثيق المكوّنات باستخدام [MDX](https://mdxjs.com/)، وهو أساسًا Markdown + JSX فقط.

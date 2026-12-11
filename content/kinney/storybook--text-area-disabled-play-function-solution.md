@@ -1,5 +1,5 @@
 ---
-title: "الحل: التحقق من منطقة نص معطّلة"
+title: "Solution: Checking a Disabled Text Area (الحل: التحقق من منطقة نص معطّلة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/text-area-disabled-play-function-solution"
 ---

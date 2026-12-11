@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-glossary-covering-index/index",
+  "title": "Covering Index (فهرس مُغطٍّ)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-covering",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفهرس المُغطّي كما تُعرّفه هذه الصفحة؟",
+      "options": [
+        "فهرس فريد على عمود واحد",
+        "فهرس يُستخدم في مسح الفهرس فقط",
+        "فهرس على جدول كومة",
+        "فهرس على عمود واحد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فهرس يُستخدم في [مسح الفهرس فقط»"
+    }
+  ]
+}

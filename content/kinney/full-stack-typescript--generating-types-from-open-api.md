@@ -1,5 +1,5 @@
 ---
-title: "توليد الأنواع من مواصفة OpenAPI"
+title: "Generating Types from an OpenAPI Specification (توليد الأنواع من مواصفة OpenAPI)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/generating-types-from-open-api"
 ---

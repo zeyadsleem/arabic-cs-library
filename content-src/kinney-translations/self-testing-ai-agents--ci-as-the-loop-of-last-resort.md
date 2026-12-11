@@ -1,5 +1,5 @@
 ---
-title: "CI كحلقة الملاذ الأخير"
+title: "CI as the Loop of Last Resort (CI كحلقة الملاذ الأخير)"
 ---
 
 اقتربنا من النهاية. بقي درس واحد، وهو الدرس الذي يعمل فيه كل ما بنيناه اليوم معًا، دون إشراف، داخل سير عمل [GitHub Actions](https://docs.github.com/en/actions) تملكه أنت.

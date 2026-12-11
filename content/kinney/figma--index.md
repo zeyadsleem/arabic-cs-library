@@ -1,5 +1,5 @@
 ---
-title: "Figma للمطوّرين"
+title: "Figma for Developers (Figma للمطوّرين)"
 lang: ar
 source: "https://stevekinney.com/courses/figma"
 ---

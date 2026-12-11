@@ -1,5 +1,5 @@
 ---
-title: "وكلاء الاختبار في Playwright"
+title: "Playwright Test Agents (وكلاء الاختبار في Playwright)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/playwright-test-agents"
 ---

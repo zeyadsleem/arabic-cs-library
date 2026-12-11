@@ -1,5 +1,5 @@
 ---
-title: "ما التالي: خدمات ستحتاجها في النهاية"
+title: "What's Next: Services You'll Eventually Need (ما التالي: خدمات ستحتاجها في النهاية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/whats-next-services-youll-eventually-need"
 ---

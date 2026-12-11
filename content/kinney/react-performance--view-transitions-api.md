@@ -1,5 +1,5 @@
 ---
-title: "واجهة انتقالات العرض (View Transitions API) في React"
+title: "View Transitions API for React (واجهة انتقالات العرض في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/view-transitions-api"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/demonstrating-openclaw-memory",
+  "title": "Demonstrating OpenClaw's Memory (عرض توضيحي لذاكرة OpenClaw)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mem-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين `memory_search` و`memory_get`؟",
+      "options": [
+        "الأول يسترجع الذكريات دلاليًا والثاني يقرأ محتواها الأصلي",
+        "الأول يحذف الذاكرة",
+        "كلاهما يكتب الذاكرة ولا يقرأها في أي وقت من الأوقات",
+        "لا فرق بينهما إطلاقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن لـ `memory_search` في OpenClaw استرجاع الذكريات ذات الصلة دلاليًا، بينما يمكن لـ `memory_get` قراءة محتواها الأصلي.»"
+    },
+    {
+      "id": "mem-slash",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفتح كتابة `/` في Control UI؟",
+      "options": [
+        "نافذة الملفات",
+        "سجل الأخطاء",
+        "قائمة أوامر ومنها `/new` لبدء جلسة جديدة",
+        "لوحة الإعدادات العامة للتطبيق كله"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«في Control UI، يؤدي كتابة `/` إلى فتح قائمة أوامر، ويظهر `/new` تحت Session كأمر يبدأ جلسة جديدة.»"
+    }
+  ]
+}

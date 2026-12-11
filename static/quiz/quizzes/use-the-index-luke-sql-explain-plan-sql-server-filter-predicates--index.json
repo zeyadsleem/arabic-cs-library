@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-filter-predicates/index",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-seek",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسم تظهر مُسندات الوصول في خطط SQL Server؟",
+      "options": [
+        "Seek Predicates",
+        "Filter",
+        "Using where",
+        "Index Cond"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مُسند وصول («Seek Predicates»)»"
+    },
+    {
+      "id": "mssql-access-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعبّر مُسندات الوصول في خطط SQL Server؟",
+      "options": [
+        "نوع الفهرس المستخدم",
+        "عدد الصفوف المقدّرة في الخطة نفسها",
+        "حجم الصفحة الواحدة",
+        "شرطَي البدء والتوقف لاجتياز العقد الورقية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تعبّر مُسندات الوصول عن شرطَي البدء والتوقف لـ[اجتياز العقد الورقية»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch27/index",
+  "title": "27 The “Tail Modulo Constructor” program transformation (تحويل البرنامج «ذَيلِي مع الباني»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch27/index//why-stack",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يستهلك تعريف map الطبيعي مساحة مكدّس؟",
+      "options": [
+        "لأن المترجم لا يخصّص لها كومة",
+        "لأن الدالة تستدعي f في كل عنصر",
+        "لأن النداء ليس في موضع ذَيلي",
+        "لأن القائمة تُنسخ عند كل نداء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "موضع غير ذَيلي: «من القيود المعروفة لهذا التعريف أن النداء العودي map f xs ليس في موضع ذَيلِي»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch27/index//tmc-position",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الموضع «ذَيلِي مع الباني»؟",
+      "options": [
+        "مواضع ذَيلية وتطبيقات بواني",
+        "موضع في نهاية جسم حلقة while",
+        "موضع داخل تطبيق دالة مجهولة",
+        "موضع يُستدعى فيه بانيان معًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ذَيلي وبانٍ: «نقول إن تلك المواضع، المكوّنة من مواضع ذَيلية وتطبيقات بواني، مواضع ذَيلِيَة مع الباني (TMC)»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch27/index//attribute",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُطلب هذا التحويل من المترجم؟",
+      "options": [
+        "بتمرير الخيار -O3 إلى ocamlopt",
+        "بكتابة let rec بدل let",
+        "بتعريف الدالة داخل وحدة مستقلة",
+        "بالسمة tail_mod_cons"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "سمة على الدالة: «ينفّذ مترجم OCaml هذا التحويل عند الطلب، باستعمال السمة [@tail_mod_cons] أو [@ocaml.tail_mod_cons] على الدالة المطلوب تحويلها»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch27/index//overflow-error",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي استثناء يظهر عند نفاد مساحة المكدّس؟",
+      "options": [
+        "الاستثناء Failure",
+        "الاستثناء Invalid_argument",
+        "الاستثناء Stack_overflow",
+        "الاستثناء Not_found"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "نفاد المكدّس: «وينتهي بالأستثناء المخيف Stack_overflow»"
+    }
+  ]
+}

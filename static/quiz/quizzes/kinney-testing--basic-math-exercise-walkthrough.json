@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/basic-math-exercise-walkthrough",
+  "title": "Walkthrough: Basic Math Exercise (جولة عملية: تمرين الرياضيات الأساسية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bmw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هذه الصفحة؟",
+      "options": [
+        "مرجع مختصر لدوالّ Vitest المستعملة في القسم كله",
+        "جولة عملية لتمرين نهاية القسم",
+        "ملخّص نظري لمفاهيم المطابقات في نهاية القسم",
+        "قائمة بأخطاء شائعة في كتابة أوّل اختبار وكيف تتجنّبها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إليك جولة عملية لتمرين نهاية القسم الخاص بـ [تنفيذ بعض الاختبارات الأساسية]»"
+    },
+    {
+      "id": "b-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي ملف تُضاف اختبارات subtract؟",
+      "options": [
+        "examples/math/test.js",
+        "src/arithmetic.test.js",
+        "examples/basic-math/src/calculator.js",
+        "examples/basic-math/src/arithmetic.test.js"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أضف اختبارات للدالة `subtract` في `examples/basic-math/src/arithmetic.test.js`:»"
+    }
+  ]
+}

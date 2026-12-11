@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/offscreen-canvas-webgl",
+  "title": "OffscreenCanvas & WebGL for React (OffscreenCanvas وWebGL في React)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "osc-points",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم نقطة بيانات في المثال؟",
+      "options": [
+        "100 نقطة",
+        "نحو 100,000 نقطة",
+        "1,000 نقطة",
+        "عشرة ملايين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يحتاج تطبيق React لديك إلى تصيير مخطط معقّد بنحو 100,000 نقطة بيانات.»"
+    },
+    {
+      "id": "osc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح OffscreenCanvas؟",
+      "options": [
+        "نقل عمل الرسوميات الثقيل إلى Web Worker",
+        "رسم الواجهة في طبقة منفصلة عن الـDOM",
+        "نقل عمل الشبكة والطلبات إلى خيط منفصل",
+        "بينما يتيح تخزين الرسوميات في ذاكرة المتصفّح المؤقتة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهو يتيح لك نقل كل عمل الرسوميات الثقيل ذلك إلى Web Worker، فيبقى خيطك الرئيسي حرًا وتبقى واجهتك متجاوبة.»"
+    }
+  ]
+}

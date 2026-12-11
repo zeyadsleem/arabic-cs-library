@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-9/2-objects-as-attributes",
+  "title": "الكائنات كخصائص",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-9/2-objects-as-attributes//own-class-attributes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن استخدام كائنات أصنافنا كخصائص في أصناف أخرى؟",
+      "options": [
+        "نعم، فمن الحسن استخدامها كذلك",
+        "لا، فالخصائص تقبل القيم البسيطة فقط",
+        "لا، إلا إذا ورث الصنف من الصنف الآخر",
+        "نعم، لكن بعد تحويل الكائن إلى قاموس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "نماذج كخصائص: «فمن الحسن كذلك استخدام نماذج من أصنافنا الخاصة كخصائص في أصناف أخرى عرّفناها بأنفسنا»"
+    },
+    {
+      "id": "/book/mooc/part-9/2-objects-as-attributes//import-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يجب استيراد Course وStudent قبل CompletedCourse؟",
+      "options": [
+        "لأن كل صنف يجب أن يُستورد في ملفه نفسه",
+        "لأن بايثون ترفض الأصناف التي فيها تلميحات نوع",
+        "لأن CompletedCourse يستخدم الصنفين الآخرين",
+        "لأن الاستيراد يرتّب الملفات أبجديًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "اعتماد متبادل: «وبما أنه يستخدم الصنفين الآخرين، فإنه يجب استيرادهما قبل أن يمكن استخدامهما»"
+    },
+    {
+      "id": "/book/mooc/part-9/2-objects-as-attributes//separate-files",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أين يُعرَّف كل صنف في هذا المثال؟",
+      "options": [
+        "في ملف مستقل خاص به",
+        "داخل الوحدة completedcourse فقط",
+        "في الملف الرئيسي نفسه معًا",
+        "في ملف الإعدادات الخاص بالمحرر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ملف لكل صنف: «نفترض أن كل صنف معرّف في ملف مستقل»"
+    },
+    {
+      "id": "/book/mooc/part-9/2-objects-as-attributes//mutable-attributes",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل يمكن تضمين كائنات قابلة للتغيير كخصائص؟",
+      "options": [
+        "لا، إلا داخل الدالة الرئيسية",
+        "نعم، فلا شيء يمنع ذلك",
+        "نعم، لكن القوائم وحدها من بينها",
+        "لا، فالخصائص يجب أن تكون غير قابلة للتغيير"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "لا مانع: «وبما أنه لا يوجد ما يمنعنا من تضمين كائنات قابلة للتغيير كخصائص في أصنافنا»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "سلّم الإنفاذ"
+title: "The Enforcement Ladder (سلّم الإنفاذ)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder"
 ---

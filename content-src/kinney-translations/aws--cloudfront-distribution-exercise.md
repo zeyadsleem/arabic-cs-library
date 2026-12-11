@@ -1,5 +1,5 @@
 ---
-title: "تمرين: إعداد توزيع CloudFront"
+title: "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)"
 ---
 
 لديك حاوية S3 تحتوي ملفات موقع ثابت. ومهمّتك أن تضع CloudFront أمامها: أنشئ **distribution (توزيعًا)**، وأحكِم إغلاق الحاوية بـ«**origin access control (التحكّم في الوصول إلى الأصل)**»، وهيئ توجيه SPA. وبحلول النهاية، ينبغي أن تكون لديك واجهة أمامية موزّعة عالميًا ومؤمّنة بـHTTPS على نطاق `*.cloudfront.net` تقدّم تطبيق SPA الخاص بك بشكل صحيح على كل المسارات.

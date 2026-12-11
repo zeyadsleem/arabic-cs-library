@@ -1,5 +1,5 @@
 ---
-title: "حاويات التطوير الجاهزة في Visual Studio Code"
+title: "Prebuilt Dev Containers in Visual Studio Code (حاويات التطوير الجاهزة في Visual Studio Code)"
 ---
 
 يوفّر Visual Studio Code والمجتمع مجموعة غنية من تعريفات حاويات التطوير الجاهزة. وهي مفيدة للغاية للإعداد السريع لبيئات تطوير شائعة دون كتابة `devcontainer.json` من الصفر.

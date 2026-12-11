@@ -1,5 +1,5 @@
 ---
-title: "بناء لوحة معلومات"
+title: "Building a Dashboard (بناء لوحة معلومات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-dashboard"
 ---

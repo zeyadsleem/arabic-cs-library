@@ -1,5 +1,5 @@
 ---
-title: "كتابة دالة Lambda@Edge"
+title: "Writing a Lambda@Edge Function (كتابة دالة Lambda@Edge)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/writing-a-lambda-at-edge-function"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مطابِقات مخصّصة في Vitest"
+title: "Customer Matchers in Vitest (مطابِقات مخصّصة في Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/custom-matchers"
 ---

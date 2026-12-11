@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_greedy/fractional_knapsack_problem",
+  "title": "Fractional Knapsack Problem (مسألة الحقيبة الكسرية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_greedy/fractional_knapsack_problem//fraction-allowed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تسمح به الحقيبة الكسرية دون حقيبة 0-1؟",
+      "options": [
+        "اختيار العنصر نفسه أكثر من مرة واحدة",
+        "ترتيب العناصر حسب وزنها قبل الاختيار",
+        "تجاوز سعة الحقيبة عند الحاجة إلى قيمة أعلى",
+        "اختيار جزء من العنصر بقيمة متناسبة مع وزنه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التجزئة مسموحة: «الفرق أن هذه المسألة تسمح باختيار جزء من العنصر فقط»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/fractional_knapsack_problem//unit-value",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تُسمّى قيمة العنصر لكل وحدة وزن؟",
+      "options": [
+        "الوزن النسبي للعنصر بين العناصر",
+        "القيمة الحدّية للعنصر في الحقيبة",
+        "معامل الكفاءة الكلية للحقيبة",
+        "القيمة الوحدية للعنصر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "القيمة الوحدية: «وتسمى القيمة الوحدية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/fractional_knapsack_problem//sorting-strategy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في الاستراتيجية الجشعة لهذه المسألة؟",
+      "options": [
+        "ترتيب العناصر حسب وزنها تصاعديًّا",
+        "ترتيب العناصر حسب القيمة الوحدية",
+        "ترتيب العناصر حسب فهرسها في المصفوفة",
+        "ترتيب العناصر حسب قيمتها الكلية تنازليًّا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الترتيب بالقيمة الوحدية: «رتّب العناصر حسب القيمة الوحدية من الأعلى إلى الأدنى»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_greedy/fractional_knapsack_problem//partial-fill",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل الخوارزمية إذا لم تكفِ السعة المتبقية للعنصر كاملًا؟",
+      "options": [
+        "تأخذ جزءًا منه لملء ما تبقّى من الحقيبة",
+        "تتخطّاه وتنتقل إلى العنصر التالي في القائمة",
+        "تفرّغ الحقيبة وتبدأ الاختيار من جديد",
+        "تضيفه كاملًا وتتجاوز السعة المسموح بها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجزء يملأ الباقي: «إذا لم تكفِ سعة الحقيبة المتبقية، فاستخدم جزءاً من العنصر الحالي لملء الحقيبة»"
+    }
+  ]
+}

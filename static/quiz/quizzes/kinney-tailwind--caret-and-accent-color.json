@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/caret-and-accent-color",
+  "title": "Caret and Accent Color (لون المؤشّر ولون التمييز)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cac-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يوفّر Tailwind 4.0 للتحكّم فيه مباشرة في HTML؟",
+      "options": [
+        "حجم الخط وارتفاع السطر داخل الحقول والمناطق النصّية",
+        "لون المؤشّر ولون التمييز",
+        "سماكة الحدود وزوايا العناصر داخل حقول الإدخال",
+        "تباعد الحروف ولون الخلفية في النماذج والجداول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يوفّر Tailwind 4.0 **utilities (أصنافًا مساعدة)** للتحكّم في **caret color (لون المؤشّر)** و**accent color (لون التمييز)** مباشرةً داخل HTML لديك.»"
+    },
+    {
+      "id": "cac-caret",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خاصية CSS تنسّق المؤشّر الوامض؟",
+      "options": [
+        "`accent-color`",
+        "`outline-color`",
+        "`caret-color`",
+        "`color`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تنسّق `caret-color` المؤشّر الوامض في حقول الإدخال ومناطق النص. وتقابل utilities الـ Tailwind هذه الخاصية في CSS، مستخدمةً ألوان سمةتك أو قيمًا مخصّصة.»"
+    }
+  ]
+}

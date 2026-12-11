@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-add-performance-budgets-to-shelf",
+  "title": "Lab (مختبر: إضافة ميزانيات الأداء إلى Shelf)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lpb-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنشئ القطع الخمس؟",
+      "options": [
+        "بالعكس بدءًا من آخر قطعة في القائمة",
+        "بينما بأيّ ترتيب شئت بلا أسئلة مرافقة",
+        "بالترتيب مع تأجيل كلّ الأسئلة إلى النهاية",
+        "بالترتيب مع الإجابة عن سؤال كل قطعة قبل الانتقال"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أنشئ القطع الخمس لحلقة ميزانيات الأداء في Shelf بالترتيب. وأجب عن السؤال في قسم كل قطعة قبل أن تنتقل.»"
+    },
+    {
+      "id": "lpb-vis",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي إضافة تُطلب في `vite.config.ts`؟",
+      "options": [
+        "بينما إضافة `rollup-plugin-terser` خلف علم بيئة",
+        "استيراد `rollup-plugin-visualizer` خلف علم بيئة `BUNDLE_STATS=1`",
+        "استيراد `vite-bundle-analyzer` خلف علم بيئة",
+        "استيراد `rollup-plugin-visualizer` دائمًا بلا علم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«افتح `vite.config.ts` وأضف استيراد `rollup-plugin-visualizer`. وصله خلف علم بيئة `BUNDLE_STATS=1` ليبقى البناء العادي سريعًا وليكون بناء الإحصاءات اختياريًا.»"
+    }
+  ]
+}

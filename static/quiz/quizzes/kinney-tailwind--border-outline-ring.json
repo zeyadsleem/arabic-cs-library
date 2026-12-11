@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/border-outline-ring",
+  "title": "Borders, Outlines, and Rings (الحدود والأُطُر الخارجية والحلقات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbo-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تتصرف `border` و`outline` و`ring`؟",
+      "options": [
+        "بلا تأثير",
+        "بحسب المتصفح",
+        "بطرق مختلفة تمامًا",
+        "بالطريقة نفسها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«هناك طرق *مختلفة* لرسم خطوط حول العناصر، وكلها تتصرف على نحو *مختلف* تمامًا.»"
+    },
+    {
+      "id": "tbo-base",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدو الزرّ قبل الإضافة؟",
+      "options": [
+        "زر أزرق بحشو وزوايا `rounded-md`",
+        "زر بخلفية بيضاء وحد رقيق من اللون الرمادي وحشو أفقي صغير",
+        "زر أزرق بحد سميك 4px يزيد حجمه عن الزرّ المجاور في الصف",
+        "زر بخلفية زرقاء وحلقة `ring` خارجية تفصله عن خلفية الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا شيء مبهر هنا — مجرد زر أزرق ببعض الحشو وزوايا `rounded-md`.»"
+    }
+  ]
+}

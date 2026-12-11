@@ -1,10 +1,10 @@
 ---
-title: "خصائص الأشجار العودية"
+title: "7.6.3 Properties of Recursive Trees (خصائص الأشجار العودية)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# خصائص الأشجار العودية
+# 7.6.3 Properties of Recursive Trees (خصائص الأشجار العودية)
 
 بالتعريف العودي للأشجار، نستطيع أن نعرّف عوديًّا بعض الدوال الأساسية المهمة على الأشجار. ونبدأ بتعريف عودي للحجم.
 

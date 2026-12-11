@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/creating-an-http-api",
+  "title": "Creating an HTTP API (إنشاء HTTP API)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "api-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تظهر بادئة مرحلة في عنوان URL عند استخدام المرحلة الافتراضية؟",
+      "options": [
+        "لا، تُقدَّم الواجهة عند جذر `ApiEndpoint`",
+        "نعم، ببادئة `/default` كما في REST API",
+        "نعم، ببادئة `/dev` في التطوير",
+        "نعم، ببادئة `/prod` دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا بادئة مرحلة في عنوان URL.»"
+    },
+    {
+      "id": "api-perm",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يلزم إضافيًا للسماح لـAPI Gateway باستدعاء Lambda؟",
+      "options": [
+        "إضافة سياسة حاوية S3 للدالة",
+        "إنشاء توزيع CloudFront أمام الدالة",
+        "إعادة نشر الدالة بعد الربط",
+        "تشغيل `aws lambda add-permission`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فلا تزال بحاجة إلى تشغيل `aws lambda add-permission` بشكل منفصل، وهو ما نغطّيه في الدرس التالي.»"
+    }
+  ]
+}

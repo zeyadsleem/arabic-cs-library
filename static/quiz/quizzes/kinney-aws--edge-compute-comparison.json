@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/edge-compute-comparison",
+  "title": "Edge Compute: Lambda@Edge vs. CloudFront Functions (الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "edge-origin",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مُشغِّل تحتاجه لتحويل الطلب قبل أن يصل إلى حاوية S3؟",
+      "options": [
+        "مُشغِّل طلب الأصل وهذا يعني Lambda@Edge",
+        "مُشغِّل viewer-response",
+        "لا مُشغِّل",
+        "مُشغِّل viewer-request في CloudFront Functions"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت تحتاج إلى تحويل الطلب قبل أن يصل إلى حاوية S3 لديك (مثلًا إعادة كتابة مسار URL)، فأنت تحتاج إلى مُشغِّل **طلب الأصل** — وهذا يعني Lambda@Edge.»"
+    },
+    {
+      "id": "edge-require",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا تستطيع فعله في دوال الحافة المحدودة؟",
+      "options": [
+        "قراءة الترويسات وإضافتها",
+        "إعادة التوجيه إلى مسار آخر",
+        "استخدام `require()` أو `import` لتحميل الوحدات",
+        "تعديل عنوان URL قبل أن يصل إلى الأصل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا تستطيع استخدام `require()` أو `import` لتحميل الوحدات.»"
+    }
+  ]
+}

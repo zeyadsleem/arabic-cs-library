@@ -1,5 +1,5 @@
 ---
-title: "تمرين: سياسة IAM لبوت النشر"
+title: "Exercise: IAM Policy for a Deploy Bot (تمرين: سياسة IAM لبوت النشر)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/iam-policy-exercise"
 ---

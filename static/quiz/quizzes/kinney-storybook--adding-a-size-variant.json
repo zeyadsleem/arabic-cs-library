@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/adding-a-size-variant",
+  "title": "Adding a Size Variant with CVA (إضافة متغيّر الحجم باستخدام CVA)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "asv-prior",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نظرنا في القسم السابق؟",
+      "options": [
+        "كتابة أنماط CSS يدويًا لكلّ حالة من حالات المكوّن كلها",
+        "استخدام `clsx` لدمج أصناف Tailwind في المكوّن برمجيًا",
+        "إعداد ملفّ Figma وربط مكوّناته بمكوّنات المشروع مباشرة",
+        "استخدام Class Variance Authority لتطبيق أصناف Tailwind برمجيًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في [القسم السابق](https://stevekinney.com/courses/storybook/class-variance-authority)، نظرنا في استخدام [Class Variance Authority](https://cva.style/) لتطبيق أصناف Tailwind المساعدة برمجيًا»"
+    },
+    {
+      "id": "asv-defaults",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيم الافتراضية للوسيطين في المكوّن؟",
+      "options": [
+        "لا قيم افتراضية للوسيطين في مكوّن الزر",
+        "`size` بقيمة `large` و`variant` بقيمة `secondary`",
+        "`variant` بقيمة `primary` و`size` بقيمة `medium`",
+        "`variant` بقيمة `small` و`size` بقيمة `large`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«export const Button = ({ variant = 'primary', size»"
+    }
+  ]
+}

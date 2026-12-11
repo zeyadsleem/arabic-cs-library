@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlite-operations/index",
+  "title": "SQLite Execution Plan Operations (عمليات خطة التنفيذ في SQLite)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlite-nesting",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا تشير التداخلات في خرج خطة استعلام SQLite؟",
+      "options": [
+        "إلى استعلامات متداخلة وليس إلى عمليات ربط",
+        "إلى أخطاء في الخطة",
+        "إلى عمليات ربط فقط لا غير في الخطة",
+        "إلى فهارس مغطّية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا تشير التداخلات في خرج خطة الاستعلام إلى عمليات ربط بل إلى استعلامات متداخلة»"
+    },
+    {
+      "id": "sqlite-scan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني `SCAN TABLE` في خطة SQLite؟",
+      "options": [
+        "فرز النتائج",
+        "اجتياز شجرة فهرس",
+        "ربط حلقي متداخل",
+        "قراءة الجدول بأكمله"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تقرأ الجدول بأكمله.»"
+    }
+  ]
+}

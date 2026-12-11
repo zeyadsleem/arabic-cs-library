@@ -1,5 +1,5 @@
 ---
-title: "استعلامات الحاويات"
+title: "Container Queries (استعلامات الحاويات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/container-queries"
 ---

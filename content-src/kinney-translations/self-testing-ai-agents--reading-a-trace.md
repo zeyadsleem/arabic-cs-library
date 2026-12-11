@@ -1,5 +1,5 @@
 ---
-title: "قراءة تتبّع"
+title: "Reading a Trace (قراءة تتبّع)"
 ---
 
 عارض تتبّع Playwright هو أفضل قطعة برمجيات واحدة في منظومة Playwright، والوكلاء الذين أعمل معهم يستخدمونه كأنه مجلد مليء بلقطات شاشة. يفتحونه، ويتمرّرون، ويجدون مربّعًا أحمر، ويغلقونه، ثم يذهبون ليخمّنوا إصلاحًا. ذلك ليس قراءة تتبّع. ذلك مجرد النظر إلى واحد.
@@ -62,7 +62,7 @@ npm run traces:generate
 
 لوح الطرفية يعرض كل `console.log` و`console.error` و`console.warn` أصدرته الصفحة أثناء الاختبار. ولوح المصدر يعرض شيفرة اختبارك مع إبراز السطر الفاشل. وبينهما تحصل على صوت المتصفّح وصوتك معًا.
 
-الإشارة التي تبحث عنها: `console.error` يفسّر الفشل مباشرة. فإن أصدرت الصفحة خطأ ولم تلتقطه، فأنت تفوّت طبقة كاملة من المعلومات التشخيصية. وبعد المختبر الخاص بـfixtures، يمرّر `fixtures.ts` المشترك في Shelf هذه الرسائل إلى stderr؛ و[درس الـfixtures](https://stevekinney.com/courses/self-testing-ai-agents/fixtures-worker-scoped-test-scoped) يبيّن السبب.
+الإشارة التي تبحث عنها: `console.error` يفسّر الفشل مباشرة. فإن أصدرت الصفحة خطأ ولم تلتقطه، فأنت تفوّت طبقة كاملة من المعلومات التشخيصية. وبعد المختبر الخاص بـfixtures، يمرّر `fixtures.ts` المشترك في Shelf هذه الرسائل إلى stderr؛ و[درس الـ fixtures](https://stevekinney.com/courses/self-testing-ai-agents/fixtures-worker-scoped-test-scoped) يبيّن السبب.
 
 ## Reading a trace for a real failure (قراءة تتبّع لفشل حقيقي)
 

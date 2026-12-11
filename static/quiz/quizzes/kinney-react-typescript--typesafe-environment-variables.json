@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typesafe-environment-variables",
+  "title": "Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tev-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هدف النمط في هذه الصفحة؟",
+      "options": [
+        "بينما تشفير متغيّرات البيئة قبل النشر",
+        "تخزين متغيّرات البيئة في قاعدة البيانات",
+        "قراءة متغيّرات البيئة من الخادم في وقت التصيير",
+        "التعامل مع متغيّرات البيئة بما يجنّب المفاجآت عند وقت التشغيل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:»"
+    },
+    {
+      "id": "b-env",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الدالة المساعدة التي تعالج متغيّرات البيئة؟",
+      "options": [
+        "readEnv",
+        "getEnvVar",
+        "envOrThrow",
+        "loadEnv"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:»"
+    }
+  ]
+}

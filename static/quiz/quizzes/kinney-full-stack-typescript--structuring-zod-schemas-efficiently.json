@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/structuring-zod-schemas-efficiently",
+  "title": "Structuring Zod Schemas Efficiently (تنظيم مخططات Zod بكفاءة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "szs-partial",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم `.partial()`؟",
+      "options": [
+        "لتحويل الأنواع إلى نصوص",
+        "للحصول على مخطط لا يُلزم بأي حقل وهو مفيد لمدخل تحديث PATCH",
+        "لإضافة حقول جديدة للمخطط بلا أي قيود على أنواعها فيه",
+        "لحذف المخطط من الملف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«قد تكتب `const UserSchemaPartial = UserSchema.partial()` للحصول على مخطط لا يُلزِم بأي حقل من حقوله (وهو مفيد لمدخل تحديث PATCH).»"
+    },
+    {
+      "id": "szs-enum",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُنصح بشأن التعدادات المتكررة؟",
+      "options": [
+        "استخدام نصوص حرّة بدلًا منه",
+        "تكرار التعداد في كل مخطط",
+        "حذف التعدادات كليًا من كل مخطط في المشروع",
+        "تعريف مخطط واحد وإعادة استخدامه بدل تكرار `z.enum`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وهذا ينطبق أيضًا على التعدادات أو **types (الأنواع)** الحرفية التي تظهر في عدة مخططات؛ عرّف مخططًا واحدًا للتعداد وأعِد استخدام الإشارات إليه، بدلًا من تكرار `z.enum([…])` في عدة مخططات.»"
+    }
+  ]
+}

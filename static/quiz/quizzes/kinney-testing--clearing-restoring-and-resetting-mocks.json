@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/clearing-restoring-and-resetting-mocks",
+  "title": "Clearing, Restoring, and Resetting Mocks (مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "crm-risk",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إن بقيت البدائل المُحاكاة فترة أطول من اللازم؟",
+      "options": [
+        "ستُحفظ",
+        "ستطاردك",
+        "ستصبح أسرع",
+        "ستُحذف تلقائيًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لكنها ستطاردك إن بقيت البدائل المُحاكاة القديمة فترة أطول من اللازم.»"
+    },
+    {
+      "id": "crm-clear",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُزيل مسح بديل مُحاكى؟",
+      "options": [
+        "كل التنفيذ",
+        "كل سجل الاستدعاءات",
+        "الملفات",
+        "الأنواع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«مسح بديل مُحاكى يُزيل كل *سجل الاستدعاءات*. لنفترض أن لديك بديلًا مُحاكى استُدعي بضع مرات، وتريد إعادة ضبط عدد الاستدعاءات»"
+    }
+  ]
+}

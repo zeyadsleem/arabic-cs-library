@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-preface/index",
+  "title": "Developers Need to Index (المطوّرون بحاجة إلى الفهرسة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pref-4gl",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يوصف SQL من حيث أجيال لغات البرمجة؟",
+      "options": [
+        "لغة تجميع من الجيل الثاني",
+        "لغة برمجة من الجيل الرابع (4GL)",
+        "لغة توصيف",
+        "لغة من الجيل الثاني"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لغة SQL هي ربما أنجح **fourth-generation programming language (لغة برمجة من الجيل الرابع، 4GL)»"
+    },
+    {
+      "id": "pref-slow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل صحيح أن SQL بطيئة بطبيعتها اليوم؟",
+      "options": [
+        "نعم في Oracle فقط",
+        "لا يمكن معرفة ذلك على الإطلاق",
+        "نعم دائماً",
+        "لا، لم يبقَ ذلك صحيحاً على الإطلاق"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ورغم أن ذلك ربما كان صحيحاً في الأيام الأولى لـSQL، فإنه ليس صحيحاً على الإطلاق اليوم.»"
+    }
+  ]
+}

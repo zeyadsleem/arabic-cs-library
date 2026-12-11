@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/write-the-ci-workflow-from-scratch-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wcs-hybrid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُوصف المختبر؟",
+      "options": [
+        "بمختبر مستضاف بالكامل بلا أيّ شيفرة محلية",
+        "بمختبر محلي بالكامل بلا أيّ ملفّات سير عمل",
+        "بمختبر هجين لأن ملفات سير العمل لا تأتي مع البادئ",
+        "بمختبر بلا مهام ولا أيّ ملفّات سير عمل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«هذا مختبر هجين آخر. ملفات سير العمل لا تأتي مع بادئة Shelf، لكن المهام ما زالت تقابل أوامر محلية حقيقية.»"
+    },
+    {
+      "id": "wcs-perm",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإذن الوحيد الذي يطلبه سير العمل؟",
+      "options": [
+        "`contents: write`",
+        "لا أذونات",
+        "`contents: read`",
+        "`packages: read`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«افتح `.github/workflows/main.yml`. يعمل سير العمل عند كل `push` و`pull_request` ويطلب فقط `contents: read`.»"
+    }
+  ]
+}

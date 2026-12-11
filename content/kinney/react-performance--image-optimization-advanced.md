@@ -1,5 +1,5 @@
 ---
-title: "تقنيات تحسين الصور المتقدمة"
+title: "Advanced Image Optimization Techniques (تقنيات تحسين الصور المتقدمة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/image-optimization-advanced"
 ---

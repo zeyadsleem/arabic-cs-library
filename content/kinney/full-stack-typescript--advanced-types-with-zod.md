@@ -1,5 +1,5 @@
 ---
-title: "أنواع متقدمة مع Zod"
+title: "Advanced Types with Zod (أنواع متقدمة مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/advanced-types-with-zod"
 ---

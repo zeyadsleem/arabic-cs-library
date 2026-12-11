@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/class-variance-authority",
+  "title": "Class Variance Authority (إنشاء المتغيّرات باستخدام Class Variance Authority)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cva-tailwind",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تحتاج Tailwind لاستخدام CVA؟",
+      "options": [
+        "لا، يمكنك استخدام أي أصناف مساعدة أو وحدات CSS",
+        "نعم، إلزاميًا في كلّ مشروع يستخدم CVA",
+        "نعم مع Vite فقط دون بقية أدوات البناء الأخرى",
+        "لا، لكن CVA يعمل مع React فقط دون غيره"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهي تعمل *بشكل ممتاز* مع Tailwind، لكنك لا تحتاج إلى استخدام Tailwind لاستخدام CVA.»"
+    },
+    {
+      "id": "cva-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المثال الذي يُعاد تهيئته؟",
+      "options": [
+        "مكوّن Callout",
+        "مكوّن الزر",
+        "لوحة الألوان",
+        "مكوّن Icon"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لننظر في مثال نُعيد فيه تهيئة [مكوّن الزر](https://stevekinney.com/courses/storybook/adding-variants) من قبل لاستخدام CVA.»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/search-parameters",
+  "title": "معاملات البحث (Search Parameters)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-url",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُخزَّن حالة التصفية والترقيم في عنوان الصفحة؟",
+      "options": [
+        "لأن حالة React لا تصلح لقيم نصّية",
+        "لتُقرأ الحالة في الخادم أثناء البناء",
+        "لتقليل حجم الحزمة التي يحملها المتصفّح",
+        "لتبقى عند التحديث والمشاركة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وحين تُخزَّن هذه الحالةُ في حالةِ React وحدها، تفقدها في اللحظة التي تبتعد فيها عن الصفحة أو تُحدِّثها. أمّا حين تعيش في عنوان الصفحة، فيمكنك أن تشارك الرابطَ أو تحفظه في المفضّلة»"
+    },
+    {
+      "id": "validate-search",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي تفعله دالّة validateSearch؟",
+      "options": [
+        "تحوّل معاملات البحث إلى معاملات مسار في العنوان",
+        "تقرأ معاملات البحث من الخادم قبل تصيير المسار",
+        "تستقبل العنوان وتعيد كائناً متحقَّقاً",
+        "تمنع التنقّل إذا كانت القيم غير مطابقة للمخطط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ولاحظ فيها validateSearch: دالّةٌ تستقبل ما في عنوان الصفحة كما هو، بلا أنواعٍ ولا تحقّق، وتُعيد كائنًا مُتحقَّقًا منه ومُمنَحًا أنواعَه»"
+    },
+    {
+      "id": "link-search",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُمرَّر معاملات البحث مع الرابط؟",
+      "options": [
+        "بخاصية params كائناً في مكوّن Link",
+        "بخاصية to مدمجة في العنوان النصّي",
+        "بخاصية state التي يقرؤها المُحمِّل",
+        "بخاصية search في مكوّن Link"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نضيف إلى Link خاصيةً اسمها search، ونضع فيها المعاملاتَ في كائن»"
+    },
+    {
+      "id": "read-search",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تقرأ الصفحة معاملات البحث؟",
+      "options": [
+        "بالخُطّاف Route.useSearch()",
+        "باستدعاء validateSearch في المكوّن",
+        "بالخُطّاف Route.useLoaderData()",
+        "بقراءة window.location.search مباشرةً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الشيفرة في الدرس: «const search = Route.useSearch();» داخل مكوّن المسار"
+    }
+  ]
+}

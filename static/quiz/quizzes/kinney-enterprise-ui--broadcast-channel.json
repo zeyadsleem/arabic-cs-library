@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/broadcast-channel",
+  "title": "BroadcastChannel for Cross-Boundary Communication (BroadcastChannel للتواصل عبر الحدود)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bc-close",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث للقناة بعد `close()`؟",
+      "options": [
+        "تُعاد تهيئتها تلقائيًا",
+        "تبقى قادرة على الإرسال فقط",
+        "تُغلق كل القنوات المفتوحة على الأصل نفسه",
+        "تتوقف عن استقبال الرسائل ولا تستطيع إرسالها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«بعد `close()`، تتوقف القناة عن استقبال messages ولا تستطيع إرسالها.»"
+    },
+    {
+      "id": "bc-err",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُطلق حدث `messageerror`؟",
+      "options": [
+        "عند إغلاق القناة نهائيًا",
+        "عند تغيير الأصل بين الطرفين أثناء الجلسة المفتوحة",
+        "عند إرسال رسالة فارغة",
+        "عندما يستقبل المتصفح رسالة لكنه لا يستطيع فكّ تسلسلها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يُطلق حدث `messageerror` عندما يستقبل المتصفح message لكنه لا يستطيع فكّ تسلسلها. وعمليًا هذا نادر مع `BroadcastChannel` لأن الطرفين على الأصل نفسه ويشغّلان عادة شيفرة متشابهة، لكنه قد يحدث إذا أرسل Service Worker أو Worker بيانات باستخدام نقل لا يستطيع المُستقبِل إعادة بنائه.»"
+    }
+  ]
+}

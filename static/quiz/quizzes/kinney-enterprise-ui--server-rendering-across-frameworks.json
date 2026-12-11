@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/server-rendering-across-frameworks",
+  "title": "Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ssr-nuxt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما السلوك الافتراضي في Nuxt 3 و4؟",
+      "options": [
+        "التصيير في المتصفح فقط",
+        "لا تصيير على الخادم إطلاقًا في أي حالة من الحالات الممكنة له",
+        "تخزين الصفحة كاملة على الخادم عبر `renderToString` قبل إرسال الاستجابة",
+        "التصيير الجزئي للمكوّنات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والسلوك الافتراضي في Nuxt 3 و4 هو تخزين الصفحة كاملة على server عبر `renderToString` قبل إرسال الاستجابة.»"
+    },
+    {
+      "id": "ssr-widget",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث لمكوّن `MyWidget.server.vue`؟",
+      "options": [
+        "يُحذف عند البناء",
+        "يُصيَّر على الخادم ولا يُرطَّب في المتصفح",
+        "يُحوَّل إلى HTML ساكن في وقت البناء",
+        "يُصيَّر في المتصفح فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فـ component المسمّى `MyWidget.server.vue` يُصيَّر على server ولا يُرطَّب في المتصفح — مشابه مفاهيميًا لمكوّنات server في React، لكنه يستخدم نظام تفاعلية Vue»"
+    }
+  ]
+}

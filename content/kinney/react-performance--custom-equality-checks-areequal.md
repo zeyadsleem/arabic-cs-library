@@ -1,5 +1,5 @@
 ---
-title: "فحوصات التساوي المخصّصة عبر areEqual"
+title: "Custom Equality Checks with areEqual (فحوصات التساوي المخصّصة عبر areEqual)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/custom-equality-checks-areequal"
 ---

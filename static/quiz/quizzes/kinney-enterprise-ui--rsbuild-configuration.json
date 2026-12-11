@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/rsbuild-configuration",
+  "title": "Configuring Rsbuild (إعداد Rsbuild)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rsb-jsx",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تحتاج إلى سطر استيراد React في أعلى كل ملف مع Rsbuild؟",
+      "options": [
+        "فقط في بناء الإنتاج",
+        "نعم في TypeScript فقط",
+        "لا، لأن تحويل JSX التلقائي في React 17+ يغني عن ذلك",
+        "نعم دائمًا في كل ملف مكوّن بلا أي استثناء يُذكر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يستخدم تحويل JSX التلقائي في React 17+، فلا تحتاج إلى `import React from 'react'` في أعلى كل ملف.»"
+    },
+    {
+      "id": "rsb-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيمة الافتراضية للمنفذ في خادم التطوير؟",
+      "options": [
+        "`5173`",
+        "`8080`",
+        "`3000`",
+        "`3001`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والقيمة الافتراضية `3000`، لذا إعداد host زائد تقنيًا هنا، لكن التصريح به عادة جيدة عندما تشغّل خوادم تطوير متعددة في الوقت نفسه.»"
+    }
+  ]
+}

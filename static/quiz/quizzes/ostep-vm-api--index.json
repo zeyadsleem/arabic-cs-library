@@ -1,0 +1,39 @@
+{
+  "id": "ostep/vm-api/index",
+  "title": "Chapter 14 Interlude: Memory API (الفصل 14: استراحة: واجهة برمجة الذاكرة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "va-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تناقشه هذه الاستراحة؟",
+      "options": [
+        "بروتوكولات الشبكة",
+        "واجهات الخيوط",
+        "نظم الملفات",
+        "واجهات تخصيص الذاكرة في أنظمة يونكس"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نناقش واجهات تخصيص الـ **memory (الذاكرة)** في أنظمة يونكس.»"
+    },
+    {
+      "id": "va-crux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال جوهر المسألة في هذا الفصل؟",
+      "options": [
+        "كيف نجعل جداول الصفحات أصغر",
+        "كيف نبني قفلًا",
+        "كيف نخصّص الذاكرة ونديرها",
+        "كيف نجدول الخيوط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«How to Allocate and Manage Memory (جوهر المسألة: كيف نخصّص الذاكرة»"
+    }
+  ]
+}

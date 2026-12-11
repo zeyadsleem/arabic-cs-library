@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/use-layout-effect-and-effect-typing",
+  "title": "Use Layout Effect And Effect Typing (استخدام useLayoutEffect وتحديد أنواع التأثيرات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ule-surface",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدو `useEffect` و`useLayoutEffect` على السطح؟",
+      "options": [
+        "مختلفين تمامًا",
+        "متطابقين تقريبًا",
+        "أحدهما للخادم",
+        "أحدهما مهمَل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يبدو `useEffect` و`useLayoutEffect` في React متطابقين تقريبًا على السطح، لكن فروق التوقيت بينهما قد تصنع واجهتك أو تهدمها.»"
+    },
+    {
+      "id": "ule-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيهما يعمل قبل أن يرسم المتصفح؟",
+      "options": [
+        "`useLayoutEffect`",
+        "كلاهما",
+        "`useEffect`",
+        "لا شيء منهما"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحدهما يعمل بعد تحديث DOM، والآخر يعمل بشكل متزامن قبل أن يرسم المتصفح»"
+    }
+  ]
+}

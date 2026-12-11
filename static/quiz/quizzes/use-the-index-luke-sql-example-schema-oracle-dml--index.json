@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-oracle-dml/index",
+  "title": "Oracle Example Scripts for “Insert, Delete and Update” (سكربتات أمثلة Oracle لـ«الإدراج والحذف والتحديث»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-dml-query",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم استعلامًا يعرض أرقام أقسام الإدراج والحذف والتحديث في سكربت Oracle؟",
+      "options": [
+        "خمسة استعلامات",
+        "استعلام واحد",
+        "لا استعلامات",
+        "ثلاثة استعلامات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch17/index",
+  "title": "17 Lexer and parser generators (ocamllex, ocamlyacc) (مولّدات المحلّلات والمحلّلات النحوية (ocamllex, ocamlyacc))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch17/index//ocamllex-output",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُنتج ocamllex؟",
+      "options": [
+        "محلّلًا نحويًّا من قواعد نحوية",
+        "مولّد تبعيات لملفات المصدر",
+        "ملف توثيق من تعليقات الشيفرة",
+        "محلّلًا معجميًّا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "محلّل معجمي: «ocamllex، الذي يُنتج محلّلًا معجميًا من مجموعة من التعابير النمطية المرتبطة بأفعال دلالية»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch17/index//ml-option",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يفعل الخيار -ml في ocamllex؟",
+      "options": [
+        "يخرج شيفرة بايتية بدل الشيفرة الأصلية",
+        "يقرأ الخيارات من ملف منفصل",
+        "يخرج شيفرة بلا مفسّر الآلات",
+        "يضيف معلومات تنقيح إلى المحلّل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بلا مفسّر آلات: «يُخرج شيفرة لا تستعمل مفسّر الآلات المدمج في OCaml»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch17/index//lexer-arg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تأخذ دوال التحليل المعجمي وسيطًا؟",
+      "options": [
+        "مخزنًا مؤقتًا للمحلّل المعجمي",
+        "قناة إدخال قياسية لا غير",
+        "قائمة الرموز الناتجة من التحليل",
+        "شجرة التحليل النحوي كاملة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخزن المحلّل: «وتأخذ دوال التحليل المعجمي وسيطًا هو مخزن مؤقت للمحلّل المعجمي، وتعيد السمة الدلالية لنقطة الدخول الموافقة»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch17/index//o-option",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحدّد الخيار -o؟",
+      "options": [
+        "مستوى التحسين في الشيفرة الناتجة",
+        "اسم نقطة الدخول في المحلّل",
+        "اسم ملف الإخراج",
+        "عدد الأسطر التي تُطبع في الأخطاء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ملف الخرج: «يحدّد اسم ملف الإخراج الذي يُنتجه ocamllex»"
+    }
+  ]
+}

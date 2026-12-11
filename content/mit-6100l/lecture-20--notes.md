@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-20
 slug: notes
 lang: ar
-title: "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة (Fitness Tracker)"
+title: "Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)"
 ---
 
 # Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)
@@ -167,7 +167,7 @@ my_workout = Workout('9/30/2021 1:35 PM', 9/30/2021 1:57 PM', 200)
 
 > **ملاحظة المترجم:** هذا المخطط في الأصل رسم يربط كل دالة أو سمة في الصنف بما يقابلها في النسخة عبر أسهم. الأسهم لا تظهر في طبقة النص، لذا نُقلت القائمة الاثنتين كما وردت من اليسار إلى اليمين، والربط بينها هو: `__init__` ينشئ سمات النسخة `start` و`end` و`calories` و`icon` و`kind`، ودوال الجلب/التعيين تقرأ وتكتب هذه السمات.
 
-## Slide 9: **instance****dot notation** (الشريحة 9: النسخة (instance) وصيغة النقطة (مراجعة))
+## Slide 9: **instance and dot notation** (الشريحة 9: النسخة وصيغة النقطة (مراجعة))
 
 - **instantiation (إنشاء نسخة)** يُنشئ نسخة من كائن:
 
@@ -221,7 +221,7 @@ class Workout:
 
 > **ملاحظة المترجم:** الشرط `if (calories == None)` في الملف الأصلي يشير إلى `calories` غير المعرَّفة بدل `self.calories`، وهو خطأ في الأصل المطبوع؛ نُقل كما هو. (وفي ملفات الشيفرة المرافقة صُحّح إلى `self.calories`.)
 
-## Slide 13: **aside**: `datetime` Python (الشريحة 13: ملاحظة جانبية: كائنات `datetime` ومكتبات بايثون أخرى)
+## Slide 13: **aside: `datetime` objects, other Python libraries** (الشريحة 13: ملاحظة جانبية: كائنات `datetime` ومكتبات بايثون أخرى)
 
 - تأخذ السلسلة التي تمثّل التاريخ والوقت وتحوّلها إلى كائن `datetime`:
 
@@ -305,7 +305,7 @@ print(w.cal_per_hr)
 - `Treadmill` — ابن `Indoor Workout`
 - `Weights` — ابن `Indoor Workout`
 
-## Slide 19: **fitness tracker** (الشريحة 19: Fitness Tracker — أنواع مختلفة من التمارين)
+## Slide 19: **fitness tracker: different kinds of workouts** (الشريحة 19: Fitness Tracker — أنواع مختلفة من التمارين)
 
 **خصائص مشتركة:**
 
@@ -347,7 +347,7 @@ class Workout(object):
 - كل شيء كائن
 - كائن الصنف ينفّذ العمليات الأساسية في بايثون، مثل ربط المتغيّرات
 
-## Slide 21: **inheritance: **child class**** (الشريحة 21: الوراثة: الصنف الابن)
+## Slide 21: **inheritance:** child class (الشريحة 21: الوراثة: الصنف الابن)
 
 ```python
 class RunWorkout(Workout):
@@ -538,7 +538,7 @@ class RunWorkout(Workout):
 
 ## Slide 31: **which method gets called?** (الشريحة 31: أي دالة ستُنادى؟)
 
-- **Overriding (التجاوز)**:** دوال في الصنف الابن لها نفس اسم دوال في الصنف الأعلى
+- **Overriding (التجاوز):** دوال في الصنف الابن لها نفس اسم دوال في الصنف الأعلى
 - لنسخة من صنف ما، ابحث عن اسم الدالة في تعريف الصنف الحالي
 - إذا لم يُعثر عليه، ابحث عن اسم الدالة صعودًا في التسلسل الهرمي (في الصنف الأب، ثم الجد، وهكذا)
 - استخدم أول دالة تصعد في التسلسل الهرمي وتجدها بهذا الاسم

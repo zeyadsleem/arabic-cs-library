@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/mirror-dom-props",
+  "title": "Mirroring DOM Props (محاكاة خصائص DOM)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mdp-trap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي يبدو بسيطًا حتى تدرك ماذا؟",
+      "options": [
+        "أنك تحتاج إلى حذف الخصائص",
+        "أنك تحتاج إلى إطار آخر",
+        "أنك تحتاج إلى دعم جميع الخصائص",
+        "أنك تحتاج إلى اختبارات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«بناء مكوّنات غلاف (wrapper components) حول عناصر DOM الأصلية هو أحد تلك الأمور التي تبدو بسيطة حتى تدرك أنك تحتاج إلى دعم جميع الخصائص.»"
+    },
+    {
+      "id": "mdp-cpwr",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمنحك `ComponentPropsWithoutRef`؟",
+      "options": [
+        "جميع خصائص عنصر أصلي دون فوضى المراجع",
+        "بينما خصائص عنصر أصلي مع دعم المراجع الكامل",
+        "جميع خصائص عنصر أصلي مع فوضى المراجع",
+        "خصائص المكوّن وحده دون خصائص العنصر الأصلي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهنا يأتي `ComponentPropsWithoutRef` — نوع أدوات في React يمنحك جميع خصائص عنصر أصلي دون فوضى المراجع. وكأنك حصلت على تذكرة دعوة VIP إلى وليمة خصائص DOM مع إبقاء TypeScript راضيًا وإكمالك التلقائي سريعًا.»"
+    }
+  ]
+}

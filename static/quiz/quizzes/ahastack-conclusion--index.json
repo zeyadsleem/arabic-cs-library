@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/conclusion/index",
+  "title": "الخلاصة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/conclusion/index//alpine-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تُستخدم Alpine.js؟",
+      "options": [
+        "لتوليد HTML وقت البناء",
+        "لإدارة اتصالات HTTP مع الخادم",
+        "تفاعلية جهة العميل",
+        "لتعريف مسارات الموقع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تفاعلية العميل: «Alpine.js، لإضافة التفاعلية في جهة العميل (client-side interactivity) إلى كل صفحة»"
+    },
+    {
+      "id": "/book/ahastack/conclusion/index//no-deps",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُضمَّن الأداتان في الصفحة؟",
+      "options": [
+        "بملف CSS مشترك",
+        "بوسم script وبلا أي اعتماديات",
+        "بحزمة بناء مع عشرات الاعتماديات",
+        "بخادم خاصّ لكل أداة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بلا اعتماديات: «يمكن تضمين كليهما بسهولة عبر وسم script (script tag) داخل HTML، وليست لديهما أيّ اعتماديات على الإطلاق»"
+    },
+    {
+      "id": "/book/ahastack/conclusion/index//why-stable",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يُتوقّع أن تنكسر الأداتان مستقبلًا؟",
+      "options": [
+        "لأنهما تُحدَّثان مع كل إصدار من المتصفّح",
+        "لأنهما تعتمدان على إطار عمل كبير مستقر",
+        "JavaScript بلا تغييرات كاسرة",
+        "لأنهما مكتوبتان بلغة Go ثابتة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "JavaScript بلا كسر: «كون الأداتين مكتوبتين بلغة JavaScript الصرفة يضمن ألّا ينكسر شيء في المستقبل»"
+    },
+    {
+      "id": "/book/ahastack/conclusion/index//tools-not-foundations",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يصف المؤلف الأداتين؟",
+      "options": [
+        "أُسسًا لا يمكن الاستغناء عنها",
+        "معايير جديدة لمنصّة الويب",
+        "بديلًا كاملًا عن HTML وCSS",
+        "أدوات لا أُسس"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "أدوات لا أُسس: «إنها مجرّد أدوات. وليست أُسسًا»"
+    }
+  ]
+}

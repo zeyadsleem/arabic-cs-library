@@ -1,5 +1,5 @@
 ---
-title: "الأنماط مقابل المتغيّرات"
+title: "Styles Versus Variables (الأنماط مقابل المتغيّرات)"
 ---
 
 إذا كنت تفكّر بينك وبين نفسك في احتمال وجود بعض التداخل بين **variables (المتغيّرات)** و[الأنماط](https://stevekinney.com/courses/figma/styles) في Figma، فأنت بالتأكيد في صحبة جيدة.

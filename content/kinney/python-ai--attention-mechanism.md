@@ -1,5 +1,5 @@
 ---
-title: "آلية الانتباه"
+title: "The Attention Mechanism (آلية الانتباه)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/attention-mechanism"
 ---

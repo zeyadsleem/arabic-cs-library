@@ -1,5 +1,5 @@
 ---
-title: "ملف CLAUDE.md"
+title: "CLAUDE.md (ملف CLAUDE.md)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-dot-md"
 ---

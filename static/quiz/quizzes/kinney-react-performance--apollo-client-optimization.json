@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/apollo-client-optimization",
+  "title": "Apollo Client Performance Optimization (تحسين أداء Apollo Client)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "apo-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يوفّر Apollo Client لتحسين أداء GraphQL؟",
+      "options": [
+        "بينما يوفّر مكتبة رسوم بيانية لعرض الأداء",
+        "أدوات تعمل تلقائيًّا بلا أيّ تهيئة أو إعداد",
+        "أدوات تُستبدل بـfetch العادي في كلّ الحالات",
+        "أدوات قوية تتطلّب تهيئة دقيقة للوصول إلى أفضل النتائج"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يوفّر Apollo Client أدوات قوية لتحسين أداء GraphQL، لكنها تتطلّب تهيئة دقيقة للوصول إلى أفضل النتائج.»"
+    },
+    {
+      "id": "apo-cache",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ صنف يُستخدم لتهيئة الذاكرة المؤقتة؟",
+      "options": [
+        "`InMemoryCache`",
+        "`PersistedCache`",
+        "`CacheStore`",
+        "`QueryCache`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«// Cache configuration for»"
+    }
+  ]
+}

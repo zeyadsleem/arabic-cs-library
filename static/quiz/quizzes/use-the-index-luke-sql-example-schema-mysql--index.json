@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-mysql/index",
+  "title": "MySQL Example Scripts (سكربتات أمثلة MySQL)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ إصدارٍ من MySQL اختُبرت السكربتات؟",
+      "options": [
+        "MySQL 4.0",
+        "MySQL 5.7",
+        "MySQL 5.1",
+        "MySQL 8.0"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«جاهزة للتشغيل وقد اختُبرت على MySQL 5.1.»"
+    }
+  ]
+}

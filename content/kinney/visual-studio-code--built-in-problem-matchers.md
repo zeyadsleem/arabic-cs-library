@@ -1,5 +1,5 @@
 ---
-title: "مطابِقات المشكلات المدمجة"
+title: "Built-in Problem Matchers (مطابِقات المشكلات المدمجة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/built-in-problem-matchers"
 ---

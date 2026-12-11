@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-the-equals-operator/index",
+  "title": "The Equality Operator (معامل التساوي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eq-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يوصف معامل التساوي؟",
+      "options": [
+        "أكثر معاملات SQL بداهةً وأكثرها استخداماً",
+        "أقل المعاملات استخداماً",
+        "معامل لا يستخدم الفهارس",
+        "معامل خاص بـOracle وحدها دون غيرها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**equality operator (معامل التساوي)** هو في الوقت نفسه أكثر معاملات SQL بداهةً وأكثرها استخداماً.»"
+    }
+  ]
+}

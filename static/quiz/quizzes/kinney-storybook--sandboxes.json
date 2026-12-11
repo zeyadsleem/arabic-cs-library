@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/sandboxes",
+  "title": "Storybook Sandboxes (بيئات Storybook المعزولة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sb-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لك Storybook إعداده؟",
+      "options": [
+        "خوادم نشر جاهزة للإنتاج",
+        "قواعد بيانات معزولة",
+        "بيئات معزولة مهيّأة مسبقًا",
+        "اختبارات وحدة سريعة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يتيح لك Storybook إعداد **sandboxes (بيئات معزولة)** مهيّأة مسبقًا.»"
+    },
+    {
+      "id": "b-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يتيح لك Storybook إعداده؟",
+      "options": [
+        "قواعد بيانات معزولة",
+        "اختبارات آلية سريعة",
+        "بيئات معزولة مهيّأة مسبقًا",
+        "خوادم إنتاج جاهزة للاستخدام"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يتيح لك Storybook إعداد **sandboxes (بيئات معزولة)** مهيّأة مسبقًا.»"
+    }
+  ]
+}

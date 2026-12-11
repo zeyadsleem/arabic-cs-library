@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/image-generation",
+  "title": "Text-to-Image Generation (Stable Diffusion) (توليد الصور من النص)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "img-sd15",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يوصف SD 1.5؟",
+      "options": [
+        "بطيء ودقيق",
+        "أفضل للوجوه فقط",
+        "سريع ومتعدّد الاستخدامات",
+        "مخصّص للأنمي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الإصدار الكلاسيكي SD 1.5—سريع ومتعدّد الاستخدامات»"
+    },
+    {
+      "id": "img-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خطوة استدلال في مثال التوليد؟",
+      "options": [
+        "50",
+        "10",
+        "28",
+        "30"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«num_inference_steps=28»"
+    }
+  ]
+}

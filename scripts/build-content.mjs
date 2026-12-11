@@ -10,6 +10,7 @@ import { installContentMath } from './lib/content-math.mjs';
 import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
+import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
 import { resolveBasePath } from './lib/base-path.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -459,6 +460,18 @@ const run = () => {
     if (repointed) console.log(`Repointed ${repointed} cross-section links in ${book.id}`);
   }
 
+  // A table or figure the source numbered keeps that number in its caption, so
+  // the caption can carry the id its cross-references use. This runs after the
+  // reference passes: a link they repointed to another section is no longer an
+  // in-page link, and must not claim a caption here.
+  for (const book of books) {
+    if (!chaptersByBook.has(book.id)) continue;
+    const { derived, bound } = assignCaptionIdsInBook(path.join(generatedDir, 'sections'), book.id);
+    if (derived || bound) {
+      console.log(`Caption ids in ${book.id}: ${derived} derived, ${bound} bound to existing links`);
+    }
+  }
+
   const stageIds = new Set(learningPath.stages.map((stage) => stage.id));
   for (const book of books) {
     if (book.stage && !stageIds.has(book.stage)) {
@@ -524,6 +537,10 @@ const run = () => {
     // A committed report from an earlier build would otherwise outlive its cause.
     fs.rmSync(mathErrorReport);
   }
+  // Publish the generated lesson JSON for client navigation without importing it into Vite.
+  const publishedSections = path.join(root, 'static', 'lesson-payload');
+  fs.rmSync(publishedSections, { recursive: true, force: true });
+  fs.cpSync(path.join(generatedDir, 'sections'), publishedSections, { recursive: true });
 };
 
 run();

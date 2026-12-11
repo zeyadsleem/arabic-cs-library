@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/fetching-data-usestate",
+  "title": "Fetching Data with useState and useEffect (جلب البيانات باستخدام `useState` و`useEffect`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fdu-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تلتقي تطبيقات React بالعالم الحقيقي؟",
+      "options": [
+        "عند جلب البيانات",
+        "عند التنسيق",
+        "عند البناء",
+        "عند الاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جلب البيانات هو النقطة التي تلتقي فيها تطبيقات React بالعالم الحقيقي، وهو أيضًا حيث يبدع TypeScript حقًا.»"
+    },
+    {
+      "id": "fdu-err",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطأ الذي يُذكر كمثال على مشكلات الإنتاج؟",
+      "options": [
+        "استدعاء دالّة غير موجودة في الكائن",
+        "قراءة خاصية من قيمة غير معرّفة",
+        "بينما الخطأ المذكور هو فقدان الاتصال بالشبكة",
+        "قراءة قيمة من مصفوفة فارغة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لا مزيد من أخطاء «Cannot read property 'title' of undefined» في بيئة الإنتاج.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "إدارة الاعتماد في المستودعات الأحادية"
+title: "Dependency Management in Monorepos (إدارة الاعتماد في المستودعات الأحادية)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/dependency-management"
 ---

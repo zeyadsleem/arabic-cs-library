@@ -1,5 +1,5 @@
 ---
-title: "تشغيل سير العمل"
+title: "Running Workflows (تشغيل سير العمل)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/running-workflows"
 ---

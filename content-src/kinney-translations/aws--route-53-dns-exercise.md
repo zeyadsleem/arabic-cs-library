@@ -1,5 +1,5 @@
 ---
-title: "تمرين: تهيئة DNS لموقعك"
+title: "Exercise: Configure DNS for Your Site (تمرين: تهيئة DNS لموقعك)"
 ---
 
 لديك **distribution (توزيع)** CloudFront يقدّم واجهتك الأمامية و**ACM certificate (شهادة ACM)** مرفقة به. ويعمل الـ distribution على عنوان URL الخاص به `d111111abcdef8.cloudfront.net`، لكن لا أحد يطلق **domain (نطاق)** CloudFront إلى الإنتاج. في هذا التمرين، ستوصل نطاقك الخاص بحيث يزور المستخدمون `example.com` فيحصلون على موقعك المقدَّم عبر CloudFront.

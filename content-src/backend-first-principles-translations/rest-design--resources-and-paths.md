@@ -1,5 +1,5 @@
 ---
-title: "الموارد والمسارات والقدرة على التكرار"
+title: "Designing resources and their paths (الموارد والمسارات والقدرة على التكرار)"
 ---
 
 ## From the name to the path (من الاسم إلى المسار)

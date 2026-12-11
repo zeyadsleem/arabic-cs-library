@@ -94,7 +94,7 @@ localdb=# SELECT * FROM tbl_a AS a WHERE a.id < 10;
 
 وعلى جميع إضافات FDW تنفيذ ميزة تحويل لضمان توافق البيانات البعيدة مع منفِّذ PostgreSQL.
 
-** ** السجل الفعلي للخادم البعيد
+**السجل الفعلي للخادم البعيد**
 
 ```
 mysql> SELECT command_type,argument FROM mysql.general_log;
@@ -122,7 +122,7 @@ mysql> SELECT command_type,argument FROM mysql.general_log;
 - (5-7) **إغلاق المؤشر:** يُغلق المؤشر بعد استرداد جميع الصفوف المطلوبة.
 - (5-8) **الالتزام:** تُلتزم المعاملة البعيدة.
 
-** ** السجل الفعلي للخادم البعيد
+**السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -134,7 +134,7 @@ LOG:  statement: CLOSE c1
 LOG:  statement: COMMIT TRANSACTION
 ```
 
-** مستوى العزل الافتراضي للمعاملة البعيدة.
+**مستوى العزل الافتراضي للمعاملة البعيدة.**
 
 يشرح [التوثيق الرسمي](https://www.postgresql.org/docs/current/postgres-fdw.html#POSTGRES-FDW-TRANSACTION-MANAGEMENT) سبب كون REPEATABLE READ هو مستوى العزل الافتراضي للمعاملة البعيدة.
 
@@ -285,7 +285,7 @@ SELECT id, data FROM public.tbl_b
 
 بعد استقبال الصفوف، يفرز المنفِّذ البيانات من كل من tbl_a وtbl_b ثم يُكمل عملية الربط بالدمج باستخدام النتائج المفروزة.
 
-** ** السجل الفعلي للخادم البعيد
+**السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -368,7 +368,7 @@ SELECT r1.id, r1.data, r2.id, r2.data FROM (public.tbl_a r1 INNER JOIN public.tb
   ON (((r1.id = r2.id)) AND ((r1.id < 200))))
 ```
 
-(5-2) **استرداد النتائج:** تُستقبل النتائج المربوطة من الخادم البعيد. (5-3) **إغلاق المؤشر (c1):** يُغلق المؤشر c1. (5-4) **الالتزام:** تُلتزم المعاملة البعيدة. ** ** السجل الفعلي للخادم البعيد
+(5-2) **استرداد النتائج:** تُستقبل النتائج المربوطة من الخادم البعيد. (5-3) **إغلاق المؤشر (c1):** يُغلق المؤشر c1. (5-4) **الالتزام:** تُلتزم المعاملة البعيدة. **السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -427,7 +427,7 @@ localdb=# EXPLAIN SELECT * FROM tbl_a AS a WHERE a.id < 200 ORDER BY a.id;
 SELECT id, data FROM public.tbl_a WHERE ((id < 200))
 ```
 
-**السطر 4:** ينفّذ المنفِّذ عملية الفرز على الصفوف المستردة من tbl_a محليًا. ** ** السجل الفعلي للخادم البعيد
+**السطر 4:** ينفّذ المنفِّذ عملية الفرز على الصفوف المستردة من tbl_a محليًا. **السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -469,7 +469,7 @@ localdb=# EXPLAIN SELECT * FROM tbl_a AS a WHERE a.id < 200 ORDER BY a.id;
 SELECT id, data FROM public.tbl_a WHERE ((id < 200)) ORDER BY id ASC NULLS LAST
 ```
 
-** ** السجل الفعلي للخادم البعيد
+**السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -517,7 +517,7 @@ localdb=# EXPLAIN SELECT AVG(data) FROM tbl_a AS a WHERE a.id < 200;
 SELECT id, data FROM public.tbl_a WHERE ((id < 200))
 ```
 
-**السطر 4:** يحسب المنفِّذ متوسط الصفوف المستردة على الخادم المحلي. ** ** السجل الفعلي للخادم البعيد
+**السطر 4:** يحسب المنفِّذ متوسط الصفوف المستردة على الخادم المحلي. **السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -563,7 +563,7 @@ localdb=# EXPLAIN SELECT AVG(data) FROM tbl_a AS a WHERE a.id < 200;
 SELECT avg(data) FROM public.tbl_a WHERE ((id < 200))
 ```
 
-** ** السجل الفعلي للخادم البعيد
+**السجل الفعلي للخادم البعيد**
 
 ```
 LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
@@ -580,6 +580,6 @@ LOG:  statement: COMMIT TRANSACTION
 
 وهذه العملية أكثر كفاءة بكثير لأن الخادم البعيد يُجري الحساب ويرسل صفًا واحدًا فقط كنتيجة، ما يقلّل حركة الشبكة إلى الحد الأدنى.
 
-** الدفع للأسفل (Push-Down)
+**الدفع للأسفل (Push-Down)**
 
 **الدفع للأسفل** هو عملية تفويض مهام، مثل التجميع أو الفرز، إلى الخادم البعيد.

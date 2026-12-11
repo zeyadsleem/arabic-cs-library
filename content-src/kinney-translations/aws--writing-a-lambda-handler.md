@@ -1,5 +1,5 @@
 ---
-title: "كتابة معالج Lambda في TypeScript"
+title: "Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)"
 ---
 
 أنت تعرف ما هو Lambda وكيف يعمل نموذج التنفيذ. الآن تحتاج إلى كتابة الشيفرة التي تشغّلها Lambda فعليًا. **handler (معالج)** Lambda هو مجرد دالة غير متزامنة مُصدَّرة بتوقيع محدّد — يستقبل حدثًا، وينفّذ بعض العمل، ويعيد استجابة. إذا سبق أن كتبت مسار API في Next.js أو دالة serverless في Vercel، فالشكل يكاد يكون متطابقًا.

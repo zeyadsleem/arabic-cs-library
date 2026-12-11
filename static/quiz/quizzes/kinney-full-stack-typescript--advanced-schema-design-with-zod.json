@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/advanced-schema-design-with-zod",
+  "title": "Advanced Schema Design with Zod (تصميم مخططات متقدّمة مع Zod)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zod-errormap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تغيّر في Zod v4 بخصوص `.errorMap()`؟",
+      "options": [
+        "أُعيدت تسميته",
+        "لم يعد موجودًا على مستوى المخطط",
+        "أصبح إلزاميًا",
+        "لم يتغيّر إطلاقًا في v4"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في Zod v4، لم يعد التابع `.errorMap()` على مستوى schema موجودًا.»"
+    },
+    {
+      "id": "zod-merge",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا أصبح مهجورًا في Zod v4؟",
+      "options": [
+        "`.optional()`",
+        "`.merge()`",
+        "`.strict()`",
+        "`.parse()`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في Zod v4، أصبح `.merge()` مهجورًا.»"
+    }
+  ]
+}

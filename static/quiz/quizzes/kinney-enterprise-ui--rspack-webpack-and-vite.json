@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/rspack-webpack-and-vite",
+  "title": "Rspack, webpack, and Vite (Rspack وwebpack وVite: مقارنة أدوات التجميع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rsp-100",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يدّعي Rspack توافقًا كاملًا مع واجهة webpack؟",
+      "options": [
+        "لا، بل يهدف إلى التوافق مع معظم الواجهات فقط",
+        "نعم، توافق 100% مع واجهة webpack تمامًا",
+        "نعم، في الإصدار 2 فقط",
+        "لا يدعم webpack إطلاقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Rspack *لا* يدّعي توافقًا بنسبة 100% مع واجهة webpack.»"
+    },
+    {
+      "id": "rsp-vite",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يحزم Vite للإنتاج؟",
+      "options": [
+        "لأن ESM الأصلي في الإنتاج ما زال غير فعّال بسبب رحلات الاستيراد المتداخلة",
+        "لأن Rollup أسرع في التطوير",
+        "لتقليل حجم الحزمة فقط لا غير",
+        "لأن المتصفحات لا تدعم ESM في الإنتاج أصلًا وتحتاج حزمة واحدة دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فوثائقه تقول إن ESM الأصلي في الإنتاج ما زال غير فعّال بسبب رحلات الاستيراد المتداخلة ذهابًا وإيابًا، لذا يحزم Vite للإنتاج ويكشف `build.rollupOptions` لتخصيص حزمة Rollup الأساسية.»"
+    }
+  ]
+}

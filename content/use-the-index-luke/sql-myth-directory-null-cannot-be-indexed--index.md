@@ -1,5 +1,5 @@
 ---
-title: "لا تستطيع قاعدة بيانات Oracle فهرسة NULL"
+title: "The Oracle Database Cannot Index NULL (لا تستطيع قاعدة بيانات Oracle فهرسة NULL)"
 lang: ar
 source: https://use-the-index-luke.com/sql/myth-directory/null-cannot-be-indexed
 ---

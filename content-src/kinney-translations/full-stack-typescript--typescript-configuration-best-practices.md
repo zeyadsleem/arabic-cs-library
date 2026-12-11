@@ -1,5 +1,5 @@
 ---
-title: "أفضل ممارسات تكوين TypeScript"
+title: "TypeScript Configuration Best Practices (أفضل ممارسات تكوين TypeScript)"
 ---
 
 لنتأمّل `tsconfig.json` هذا لدقيقة.

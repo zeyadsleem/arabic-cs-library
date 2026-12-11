@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/island-architecture",
+  "title": "Island Architecture (معمارية الجزر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "island-dirs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما توجيهات العميل المتاحة في Astro؟",
+      "options": [
+        "`client:always` فقط",
+        "`client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`",
+        "لا توجيهات عميل إطلاقًا",
+        "`client:start` و`client:stop` و`client:eager` و`client:lazy` و`client:defer` فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وتشمل توجيهات العميل في Astro كلا من `client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`.»"
+    },
+    {
+      "id": "island-carousel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا ينتظر `Carousel`؟",
+      "options": [
+        "حتى ينقر المستخدم عليه",
+        "حتى تُغلق نافذة المتصفح",
+        "حتى يصبح مرئيًا بدل إرسال JS لشيء لا يصل إليه المستخدم",
+        "حتى ينتهي تحميل الصفحة كاملة في المتصفح بالكامل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«و`Carousel` ينتظر حتى يصبح مرئيًا، لأن إرسال JS لشيء لا يصل إليه المستخدم أبدًا هواية سخيفة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/naming-and-hierarchy",
+  "title": "Organizing Stories and Documentation (تنظيم القصص والتوثيق)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "snh-state",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدو الشريط الجانبي في البداية؟",
+      "options": [
+        "مخفيًا",
+        "فارغًا",
+        "منظّمًا تمامًا",
+        "غير منظّم قليلًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«إن نظرت إلى شريطنا الجانبي، فهو *بالفعل* صار غير منظّم قليلًا.»"
+    },
+    {
+      "id": "snh-slash",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تظهر قصة `Button` إن سمّيت المكوّن `Components/Button`؟",
+      "options": [
+        "تحت `Stories`",
+        "تحت قسم `Components`",
+        "في الجذر",
+        "تحت `Button`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فمثلًا، إن سمّيت مكوّنًا `Components/Button`، فسيضع قصة `Button` لديك تحت قسم `Components`.»"
+    }
+  ]
+}

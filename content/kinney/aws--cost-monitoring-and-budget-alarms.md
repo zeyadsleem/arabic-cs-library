@@ -1,5 +1,5 @@
 ---
-title: "مراقبة التكاليف وإنذارات الميزانية"
+title: "Cost Monitoring and Budget Alarms (مراقبة التكاليف وإنذارات الميزانية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cost-monitoring-and-budget-alarms"
 ---

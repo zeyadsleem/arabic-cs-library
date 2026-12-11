@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/flowcontrol/p3",
+  "title": "for هي «while» في Go",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُكتب حلقة while في Go؟",
+      "options": [
+        "while كما في لغة C تمامًا دون تغيير",
+        "for مع إبقاء الفواصل المنقوطة في مواضعها",
+        "لا يمكن كتابة while في Go بأيّ صيغة",
+        "for مع حذف الفواصل المنقوطة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تُكتب while في لغة C بصيغة for في Go، وبحذف الفواصل المنقوطة تصبح الصيغة كاملة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحذف لتصبح for شبيهة بـ while؟",
+      "options": [
+        "الأقواس المعقوفة",
+        "تعبير الشرط",
+        "تعليمة التهيئة فقط",
+        "الفواصل المنقوطة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عندئذ يمكنك حذف الفواصل المنقوطة، فتبقى التهيئة والشرط أو الشرط وحده."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أيّ لغة ذُكرت في المقارنة؟",
+      "options": [
+        "لغة C",
+        "لغة Python",
+        "لغة Rust",
+        "لغة Java"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة تقول إن while في لغة C تُكتب بصيغة for في Go."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يبقى في صيغة while بعد الحذف؟",
+      "options": [
+        "لا شيء يبقى",
+        "التهيئة وحدها",
+        "الشرط وحده",
+        "التعليمة اللاحقة وحدها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بحذف التهيئة والتعليمة اللاحقة والفواصل يبقى الشرط وحده داخل for."
+    }
+  ]
+}

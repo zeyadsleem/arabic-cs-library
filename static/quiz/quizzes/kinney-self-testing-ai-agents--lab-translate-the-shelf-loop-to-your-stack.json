@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-translate-the-shelf-loop-to-your-stack",
+  "title": "Lab (تمرين تطبيقي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ltt-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ستأخذ وتربط؟",
+      "options": [
+        "الحلقات من Shelf وتتركها بلا ربط بتقنيتك",
+        "الحلقات من مشروع آخر وتربطها بـShelf",
+        "الحلقات من Shelf وتربطها بالتقنية التي تستخدمها فعلًا",
+        "بينما مكتبة جديدة تبنيها من الصفر لمشروعك"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ستأخذ الحلقات من Shelf وتربطها بالتقنية التي تستخدمها فعلًا، أو بتقنية مرجعية مثل Next.js أو Rails إن أردت تجربة جافة أولًا.»"
+    },
+    {
+      "id": "ltt-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف المطلوب إنشاؤه؟",
+      "options": [
+        "`LOOP_TRANSLATION.md` في جذر المستودع الهدف",
+        "`LOOPS.md` في جذر المستودع الهدف",
+        "بينما `TRANSLATION.md` في مجلّد المشروع",
+        "`LOOP_TRANSLATION.md` في مجلّد docs"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ `LOOP_TRANSLATION.md` في جذر المستودع الهدف، أو في مجلد مؤقت إن كنت تفعل هذا كتمرين تخطيط.»"
+    }
+  ]
+}

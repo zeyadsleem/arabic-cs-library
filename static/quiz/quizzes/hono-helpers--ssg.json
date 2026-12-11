@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/ssg",
+  "title": "SSG Helper (مساعد SSG)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "index-ext",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "إلى أي ملف يُحفظ المسار /html/ عند التوليد الافتراضي؟",
+      "options": [
+        "./static/html.html مع امتداد من نوع المحتوى",
+        "./static/html/index.html",
+        "./static/html/index.txt",
+        "./static/index.html"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لاحظ أن المسارات التي تنتهي بشرطة مائلة يتم حفظها باسم index.ext بغض النظر عن الامتداد»، فـ /html/ يصير ./static/html/index.html و/text/ يصير ./static/text/index.txt."
+    },
+    {
+      "id": "default-plugin",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يفعل defaultPlugin ومتى تحتاج إلى إضافته صراحةً؟",
+      "options": [
+        "يولّد sitemap.xml من قائمة الملفات",
+        "يحوّل الاستجابات إلى HTML، ويعمل دائمًا حتى مع إضافات",
+        "يتخطى الاستجابات غير 200",
+        "يعيد توجيه المسارات القديمة إلى الجديدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«بشكل افتراضي، toSSG يستخدم defaultPlugin الذي يتخطى استجابات الحالة غير 200»، و«إذا حدّدت إضافات (plugins) مخصصة، defaultPlugin لا يتم تضمينه تلقائيًا»، ويوضع redirectPlugin قبله."
+    },
+    {
+      "id": "options-defaults",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيم الافتراضية لـ dir وconcurrency في toSSG؟",
+      "options": [
+        "./static و2",
+        "./static و10",
+        "./public و1",
+        "./dist و4"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«القيمة الافتراضية هي ./static»."
+    },
+    {
+      "id": "disable-vs-only",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين disableSSG وonlySSG؟",
+      "options": [
+        "الأول يمنع الوسائط، والثاني يمنع المعالج من العمل",
+        "الأول يعمل في التطوير، والثاني في الإنتاج فقط",
+        "الاثنان يستثنيان المسار من التوليد بلا فرق",
+        "الأول يستثني المسار، والثاني يعيد notFound"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«المسارات ذات disableSSG مجموعة الوسيطات (middleware) مُستثناة من توليد الملفات الثابتة بواسطة toSSG»، أما onlySSG فتُتجاوز بعده بـ c.notFound()."
+    }
+  ]
+}

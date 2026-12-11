@@ -1,5 +1,5 @@
 ---
-title: "سير عمل Lobster"
+title: "Lobster Workflows (سير عمل Lobster)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/lobster-workflows"
 ---

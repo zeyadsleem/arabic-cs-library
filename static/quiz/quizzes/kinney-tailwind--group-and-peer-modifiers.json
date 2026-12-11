@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/group-and-peer-modifiers",
+  "title": "Group and Peer Modifiers (معدِّلات group وpeer)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gpm-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح معدِّلا `group` و`peer`؟",
+      "options": [
+        "ضغط الأصناف المكرّرة بين المكوّنات في صنف واحد",
+        "تحويل الأصناف إلى متغيّرات CSS قبل تصيير الصفحة",
+        "توليد أصناف جديدة من قيم التصميم في ملفّ `@theme`",
+        "تنسيق عناصر بناءً على حالة الأب أو الشقيق دون CSS مخصص"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«معدِّلا `group` و`peer` من أقوى ميزات Tailwind لإنشاء مكوّنات تفاعلية دون كتابة CSS مخصص.»"
+    },
+    {
+      "id": "gpm-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُستخدم أدوات `group-*`؟",
+      "options": [
+        "تكتب `group` داخل ملفّ الأنماط ثم تشير إليه من كلّ عنصر",
+        "تضيف group إلى عنصر أب ثم تستخدم `group-hover:` على الأبناء",
+        "تضيف `group` إلى الابن ثم تستخدم `group-hover:` على الأب",
+        "تمرّر حالة الأب عبر متغيّر CSS يقرأه كلّ ابن في الشجرة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تتيح لك معدِّلات `group` تنسيق العناصر الابنة عندما تتغيّر حالة عنصر أب.»"
+    }
+  ]
+}

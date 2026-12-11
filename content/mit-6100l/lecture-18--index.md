@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 18: المزيد من طرائق الأصناف في بايثون"
+title: "Lecture 18: More Python Class Methods (المحاضرة 18: المزيد من دوال الأصناف في بايثون)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/gLnCmUkgUQk" title="المحاضرة 18: المزيد من طرائق الأصناف في بايثون" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/gLnCmUkgUQk" title="Lecture 18: More Python Class Methods (المحاضرة 18: المزيد من دوال الأصناف في بايثون)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

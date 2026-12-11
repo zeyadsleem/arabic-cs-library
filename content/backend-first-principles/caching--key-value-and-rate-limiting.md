@@ -1,5 +1,5 @@
 ---
-title: "مخزن المفتاح والقيمة وحدّ الطلبات"
+title: "A key-value store and rate limiting (مخزن المفتاح والقيمة وحدّ الطلبات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=3420s"
 ---

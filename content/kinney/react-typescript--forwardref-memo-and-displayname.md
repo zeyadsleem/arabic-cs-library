@@ -1,5 +1,5 @@
 ---
-title: "`forwardRef` و`memo` و`displayName`"
+title: "forwardRef, memo, and displayName (`forwardRef` و`memo` و`displayName`)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/forwardref-memo-and-displayname"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مجموعات السجلات وتدفقاتها والتسجيل المهيكل"
+title: "Log Groups, Log Streams, and Structured Logging (مجموعات السجلات وتدفقاتها والتسجيل المهيكل)"
 ---
 
 كل `console.log` كتبته في دوال Lambda لديك كان يصل إلى CloudWatch Logs منذ [نشر دالة Lambda واختبارها](https://stevekinney.com/courses/aws/deploying-and-testing-a-lambda-function). السجلات موجودة — لكن إن سبق أن حاولت العثور على خطأ محدّد في جدار نصي غير مهيكل، فأنت تعلم أن امتلاك السجلات والقدرة على استخدامها أمران مختلفان.

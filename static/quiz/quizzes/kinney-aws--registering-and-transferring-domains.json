@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/registering-and-transferring-domains",
+  "title": "Registering and Transferring Domains (تسجيل النطاقات ونقلها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "reg-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي منطقة يجب أن تستخدم عمليات تسجيل النطاقات في Route 53؟",
+      "options": [
+        "`eu-west-1` الأقرب للمستخدم",
+        "لا منطقة محدّدة إطلاقًا",
+        "منطقة مواردك الأخرى نفسها دائمًا",
+        "`us-east-1` مهما كانت منطقة مواردك الأخرى"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يجب أن تستخدم عمليات تسجيل النطاقات في Route 53 المنطقة `us-east-1`»"
+    },
+    {
+      "id": "reg-price",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "وفق قائمة تسعير Route 53 من سبتمبر 2025، كم يبلغ تسجيل `.com` سنويًا؟",
+      "options": [
+        "نحو 40 دولارًا",
+        "نحو 15 دولارًا",
+        "نحو 1 دولار",
+        "نحو 3 دولارات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وفق قائمة تسعير Route 53 من سبتمبر 2025، يبلغ تسجيل `.com` نحو 15 دولارًا سنويًا، وتسجيل `.click` نحو 3 دولارات سنويًا.»"
+    }
+  ]
+}

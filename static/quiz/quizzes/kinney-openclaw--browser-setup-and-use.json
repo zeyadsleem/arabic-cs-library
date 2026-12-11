@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/browser-setup-and-use",
+  "title": "Setting Up and Using the Browser (إعداد المتصفح واستخدامه)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "brw-ref",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المرجع القصير الذي يحصل عليه كل عنصر تحكم في اللقطة؟",
+      "options": [
+        "معرّف CSS",
+        "رقم صف",
+        "مسار XPath",
+        "مرجع مثل `e12`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«عرضًا مُهيكلًا للصفحة يحصل فيه كل عنصر تحكم على مرجع قصير مثل `e12`.»"
+    },
+    {
+      "id": "brw-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ تستمع خدمة التحكم افتراضيًا؟",
+      "options": [
+        "`8080`",
+        "`18800`",
+        "`3000`",
+        "`18791`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تستمع خدمة التحكم بـ browser على واجهة loopback (المنفذ `18791` افتراضيًا»"
+    }
+  ]
+}

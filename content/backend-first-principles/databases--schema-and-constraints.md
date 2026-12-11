@@ -1,5 +1,5 @@
 ---
-title: "الترحيلات والقيود والمشغّلات"
+title: "Migrations, constraints and triggers (الترحيلات والقيود والمشغّلات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=3330s"
 ---

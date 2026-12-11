@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/express-zod-params",
+  "title": "Adding Zod Schemas to Path Parameters (إضافة مخططات Zod إلى معاملات المسار)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ezp-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع معاملات البحث والمسار تقنيًا؟",
+      "options": [
+        "مصفوفات",
+        "كائنات",
+        "سلاسل نصية",
+        "أرقام"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«معاملات البحث ومعاملات المسار سلاسل نصية من الناحية التقنية.»"
+    },
+    {
+      "id": "ezp-coerce",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نريد التأكد منه في المخططات؟",
+      "options": [
+        "أنها اختيارية دائمًا في المخطط",
+        "أنها تبقى نصوصًا كما هي",
+        "أن القيم تُحوَّل قسريًا إلى أرقام",
+        "أنها تُحذف إن كانت فارغة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لنتأكد فقط من أنها تُحوَّل قسريًا إلى أرقام.»"
+    }
+  ]
+}

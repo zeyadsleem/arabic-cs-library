@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/snippets-libraries-and-extensions",
+  "title": "Snippets Libraries and Extensions (مكتبات المقتطفات وإضافاتها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sle-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يأتي مع VS Code للغات الشائعة؟",
+      "options": [
+        "خوادم",
+        "اختبارات",
+        "مقتطفات مدمجة",
+        "حاويات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يأتي Visual Studio Code بمجموعة من **built-in snippets (المقتطفات المدمجة)** لكثير من اللغات الشائعة.»"
+    },
+    {
+      "id": "sle-advice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النصيحة المقدّمة؟",
+      "options": [
+        "كتابة مقتطفاتك من الصفر لكلّ لغة برمجة",
+        "بينما تنصح بتعطيل المقتطفات المدمجة واستعمال الإضافات",
+        "تثبيت إضافة مقتطفات لكلّ لغة على حِدة",
+        "استكشاف المقتطفات المدمجة للغات التي تستخدمها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استكشف المقتطفات المدمجة للغات التي تستخدمها بانتظام لتكتشف اختصارات سريعة وتفهم أنماط الشيفرة الشائعة.»"
+    }
+  ]
+}

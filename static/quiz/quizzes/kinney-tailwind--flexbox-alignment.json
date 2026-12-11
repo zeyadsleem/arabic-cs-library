@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/flexbox-alignment",
+  "title": "Alignment (المحاذاة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fal-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يوفّر Flexbox؟",
+      "options": [
+        "ترتيب العناصر بصريًّا بلا تغيير مواضعها في الـDOM",
+        "تحجيم العناصر تلقائيًّا بحسب المساحة المتاحة داخل الحاوية",
+        "توزيع المسافات بين العناصر على المحور الرئيسي وحده",
+        "خيارات محاذاة قوية على المحورين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يوفّر Flexbox خيارات محاذاة قوية على المحورين الرئيسي والمتقاطع.»"
+    },
+    {
+      "id": "fal-between",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل `justify-between`؟",
+      "options": [
+        "تحزم العناصر في البداية",
+        "تضع مسافة متساوية بين العناصر",
+        "تضيف مسافة حول العناصر",
+        "توسّط العناصر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«justify-between - مسافة متساوية بين العناصر»"
+    }
+  ]
+}

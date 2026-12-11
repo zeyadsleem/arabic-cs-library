@@ -1,5 +1,5 @@
 ---
-title: "الحجم الأولي"
+title: "Initial Size (الحجم الأولي)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-initial-size"
 ---

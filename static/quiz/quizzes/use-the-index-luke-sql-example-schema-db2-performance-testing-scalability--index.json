@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-db2-performance-testing-scalability/index",
+  "title": "Db2 (LUW) Example Scripts for “Testing and Scalability” (سكربتات أمثلة Db2 (LUW) لـ«الاختبار وقابلية التوسع»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-scale-warning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تُنتجه سكربتات اختبار قابلية التوسّع في Db2؟",
+      "options": [
+        "كائنات كبيرة وكمية هائلة من سجلات الإعادة (redo logs)",
+        "تقارير أداء جاهزة",
+        "جداول صغيرة مؤقّتة للاختبار ثم تُحذف بعده مباشرة",
+        "نسخًا احتياطية للفهارس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من **redo logs (سجلات الإعادة)»"
+    }
+  ]
+}

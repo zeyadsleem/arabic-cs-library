@@ -1,5 +1,5 @@
 ---
-title: "10. خلاصات أساسية في لغة التجميع"
+title: "10. Key Assembly Takeaways (10. خلاصات أساسية في لغة التجميع)"
 lang: ar
 source: https://diveintosystems.org/book/C10-asm_takeaways/index.html
 ---
@@ -37,6 +37,8 @@ Security (الأمن)
 | `strcpy(buf2, buf)` | `strncpy(buf2, buf, 12)` |
 | `strcat(buf2, buf)` | `strncat(buf2, buf, 12)` |
 | `sprintf(buf, "%d", num)` | `snprintf(buf, 12, "%d", num)` |
+
+{#specifiersSummary}
 
 ### Further reading (قراءة إضافية)
 

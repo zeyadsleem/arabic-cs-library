@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-query-and-path-parameters",
+  "title": "Validating Query and Path Parameters (التحقق من معاملات الاستعلام والمسار)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vqp-query",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعيد الوسيط تعيين الاستعلام بعد التحقق؟",
+      "options": [
+        "بحذف الاستعلام كليًا",
+        "بتمريره كما هو بلا أي تغيير في شكله أصلًا",
+        "بتحويله إلى نص",
+        "بتعيين نتيجة `schema.parse` إلى `request.query`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«request.query = schema.parse(request.query)»"
+    },
+    {
+      "id": "vqp-mid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوسيط الذي يمكن إنشاؤه بشكل مشابه؟",
+      "options": [
+        "وسيط للتسجيل في السجل",
+        "وسيط للتحقق من الاستعلامات والمسارات",
+        "وسيط للضغط في بيئة الإنتاج",
+        "وسيط للمصادقة على المستخدم"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يمكننا إنشاء وسيط مشابه للتحقق من الاستعلامات والمسارات.»"
+    }
+  ]
+}

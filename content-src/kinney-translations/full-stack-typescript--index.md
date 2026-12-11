@@ -1,5 +1,5 @@
 ---
-title: "TypeScript للويب الكامل"
+title: "Full Stack TypeScript (TypeScript للويب الكامل)"
 ---
 
 > **مستودع الورشة**

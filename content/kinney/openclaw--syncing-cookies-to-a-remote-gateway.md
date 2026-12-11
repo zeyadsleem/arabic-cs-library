@@ -1,5 +1,5 @@
 ---
-title: "مزامنة كوكيز متصفحك مع Gateway بعيد"
+title: "Syncing Your Browser Cookies to a Remote Gateway (مزامنة كوكيز متصفحك مع Gateway بعيد)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/syncing-cookies-to-a-remote-gateway"
 ---

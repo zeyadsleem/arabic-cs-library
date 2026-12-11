@@ -1,5 +1,5 @@
 ---
-title: "التعامل مع بنى بيانات كبيرة في الاختبار"
+title: "Handling Large Data Structures In Testing (التعامل مع بنى بيانات كبيرة في الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/asymmetric-matching-example"
 ---

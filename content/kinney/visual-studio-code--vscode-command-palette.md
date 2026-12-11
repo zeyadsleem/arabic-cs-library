@@ -1,5 +1,5 @@
 ---
-title: "لوحة الأوامر (The Command Palette)"
+title: "The Command Palette (لوحة الأوامر)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-command-palette"
 ---

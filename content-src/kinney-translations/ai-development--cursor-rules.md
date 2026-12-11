@@ -1,5 +1,5 @@
 ---
-title: "قواعد Cursor"
+title: "Cursor Rules (قواعد Cursor)"
 ---
 
 [Cursor Rules](https://cursor.com/docs/rules) تعليمات على مستوى النظام لوكيل Cursor. وهي المكان الصحيح للسلوك الذي ينبغي أن ينطبق قبل وجود طلب محدّد.

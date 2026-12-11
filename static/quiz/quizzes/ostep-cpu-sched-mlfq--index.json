@@ -1,0 +1,39 @@
+{
+  "id": "ostep/cpu-sched-mlfq/index",
+  "title": "Chapter 8 Scheduling: The Multi-Level Feedback Queue (الفصل 8: الجدولة: قائمة الانتظار متعددة المستويات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mlfq-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم المقاربة التي يعالجها هذا الفصل؟",
+      "options": [
+        "قائمة الانتظار متعددة المستويات",
+        "الجدولة باليانصيب",
+        "التنفيذ المباشر المحدود",
+        "الترقيم الصفحي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«scheduling (الجدولة)، المعروفة بـmulti-level feedback queue (MLFQ) (قائمة الانتظار متعددة المستويات).»"
+    },
+    {
+      "id": "mlfq-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تريد MLFQ تحسينه أولًا؟",
+      "options": [
+        "عدد العمليات",
+        "زمن الاستدارة",
+        "حجم الذاكرة",
+        "معدل نقل الشبكة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«turnaround time (زمن الاستدارة)، وهو ما يتحقّق، كما رأينا في الملاحظة السابقة، بتشغيل»"
+    }
+  ]
+}

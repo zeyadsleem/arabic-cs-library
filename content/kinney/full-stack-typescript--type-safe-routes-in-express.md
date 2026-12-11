@@ -1,5 +1,5 @@
 ---
-title: "المسارات الآمنة الأنواع في Express"
+title: "Type Safe Routes in Express (المسارات الآمنة الأنواع في Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safe-routes-in-express"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-react-patterns",
+  "title": "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trp-cover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يغطي هذا الدليل؟",
+      "options": [
+        "الأنماط الأساسية لـ TypeScript الخاصة بـ React",
+        "الأنماط المتقدّمة لتحسين الأداء فقط",
+        "أساسيات JavaScript قبل TypeScript",
+        "بينما مكتبات إدارة الحالة في React"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«TypeScript وReact خُلِقا لبعضهما، لكن هناك أنماطًا واصطلاحات محددة يمكن أن تصنع أو تكسر تجربة تطويرك. يغطّي هذا الدليل الأنماط الأساسية لـ TypeScript الخاصة بـ React التي يجب على كل مطوّر React إتقانها.»"
+    },
+    {
+      "id": "trp-19",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجلب React 19؟",
+      "options": [
+        "بينما مكتبة مكوّنات جديدة تُغني عن الأنواع",
+        "أنماط TypeScript أنظف تقلّل من كمّ الشيفرة",
+        "أنماط TypeScript أكثر تعقيدًا تحتاج مراجع إضافية",
+        "إلغاء الحاجة إلى TypeScript في المشروع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يجلب React 19 أنماط TypeScript أنظف تقلّل من كمّ الشيفرة (boilerplate)»"
+    }
+  ]
+}

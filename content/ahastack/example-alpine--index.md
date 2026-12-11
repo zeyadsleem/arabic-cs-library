@@ -14,13 +14,13 @@ source: https://ahastack.dev/examples/alpine/
 
 «اجعل القيمة صفرًا» يتحدث إلى الخادم. وهذه مهمة htmx.
 
-ثبّت Alpine بإضافة وسم `` إلى ``، بجوار htmx:
+ثبّت Alpine بإضافة وسم  إلى ، بجوار htmx:
 
 ```html
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js"></script>
 ```
 
-الآن أضف هذا إلى ``، تحت الزرّين:
+الآن أضف هذا إلى ، تحت الزرّين:
 
 ```html
 <div x-data="{ confirming: false }">

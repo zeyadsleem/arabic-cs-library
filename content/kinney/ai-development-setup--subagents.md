@@ -1,5 +1,5 @@
 ---
-title: "الوكلاء الفرعيون"
+title: "Subagents (الوكلاء الفرعيون)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/subagents"
 ---

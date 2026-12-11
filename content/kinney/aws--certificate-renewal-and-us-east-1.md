@@ -1,5 +1,5 @@
 ---
-title: "تجديد الشهادات وشرط us-east-1"
+title: "Certificate Renewal and the us-east-1 Requirement (تجديد الشهادات وشرط us-east-1)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/certificate-renewal-and-us-east-1"
 ---

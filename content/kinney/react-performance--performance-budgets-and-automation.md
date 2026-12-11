@@ -1,5 +1,5 @@
 ---
-title: "ميزانيات الأداء والأتمتة"
+title: "Performance Budgets and Automation (ميزانيات الأداء والأتمتة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/performance-budgets-and-automation"
 ---

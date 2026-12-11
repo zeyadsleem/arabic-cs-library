@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 ---
 
 إليك طريقة واحدة لتنفيذ اختبارات لصنف `Character` لدينا في [التمرين السابق](https://stevekinney.com/courses/testing/asymmetric-matchers-exercise) باستخدام [المطابقات غير المتماثلة](https://stevekinney.com/courses/testing/asymmetric-matchers).

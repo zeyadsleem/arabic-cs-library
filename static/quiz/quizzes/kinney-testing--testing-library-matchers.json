@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-library-matchers",
+  "title": "Testing Library's Matchers (مُطابِقات Testing Library)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tlm-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضمّن Testing Library؟",
+      "options": [
+        "دوالّ لقياس تغطية الشيفرة بعد كلّ تشغيل",
+        "مطابقات مفيدة لعناصر DOM",
+        "أدوات لمحاكاة طلبات الشبكة داخل الاختبار",
+        "بينما تضمّن مكتبةً لبناء المكوّنات داخل الاختبار"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تضمّن Testing Library أيضًا بعض **matchers (المُطابِقات)** المفيدة لإصدار توقّعات على عناصر DOM.»"
+    },
+    {
+      "id": "tlm-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حزمة تُجلب لتوسيع `expect`؟",
+      "options": [
+        "`vitest-dom`",
+        "`jest-dom`",
+        "`@testing-library/jest-dom/vitest`",
+        "`@testing-library/react`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.»"
+    }
+  ]
+}

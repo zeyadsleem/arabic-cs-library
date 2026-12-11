@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem",
+  "title": "Unbounded Knapsack Problem (مشكلة الحقيبة غير المحدودة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem//only-difference",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق الوحيد بين الحقيبة غير المحدودة والحقيبة 0-1؟",
+      "options": [
+        "أنها تعمل على عناصر غير مرتّبة إطلاقًا",
+        "أن قيم العناصر فيها تُحسب بطريقة مختلفة",
+        "أن الحقيبة غير المحدودة لا تحدّد سعة لها",
+        "أن عدد مرات اختيار العنصر غير محدود"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الفرق في التكرار: «ولا تختلف عنها إلا في عدم وجود حد لعدد مرات اختيار العنصر»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem//items-unlimited",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني عدم تحديد كمية العناصر؟",
+      "options": [
+        "أن كمية كل نوع غير محدودة",
+        "أن الحقيبة ترفض العناصر الأثقل من نصفها",
+        "أن وزن كل عنصر يتغيّر مع كل اختيار",
+        "أن عدد أنواع العناصر غير معروف مسبقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الكمية مفتوحة: «كمية كل نوع من العناصر غير محدودة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem//transition-difference",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يختلف انتقال الحالة عند وضع العنصر عن مشكلة 0-1؟",
+      "options": [
+        "ينتقل إلى العنصر السابق مرتين متتاليتين",
+        "يحذف العنصر من المصفوفة بعد اختياره",
+        "يزيد السعة بدل أن ينقصها عند الوضع",
+        "يبقى على العنصر نفسه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "البقاء على العنصر نفسه: «على خلاف مشكلة الحقيبة 0-1»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem//single-code-change",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما التغيير الوحيد في شيفرة المشكلة مقارنةً بـ0-1؟",
+      "options": [
+        "تغيير حجم جدول الحل إلى بُعد واحد بدل بُعدين",
+        "حذف حلقة المرور على العناصر كلها",
+        "تغيير انتقال الحالة من السابق إلى نفسه",
+        "إضافة شرط يمنع تجاوز وزن العنصر للسعة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تغيير واحد في الانتقال: «وبمقارنة شيفرة المشكلتين، نجد تغييراً واحداً في انتقال الحالة»"
+    }
+  ]
+}

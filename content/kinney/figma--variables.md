@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات"
+title: "Variables (المتغيّرات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/variables"
 ---

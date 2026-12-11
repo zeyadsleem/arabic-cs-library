@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/lambda-function-exercise",
+  "title": "Exercise: Build and Deploy a Lambda Function (تمرين: بناء دالة Lambda ونشرها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lex-tsc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هدف وحدة TypeScript المطلوب في `tsconfig.json`؟",
+      "options": [
+        "`commonjs` مع هدف `ES2022`",
+        "`commonjs` مع هدف `ES5`",
+        "`amd` مع هدف `ES2015`",
+        "`esnext` مع هدف `ES5`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ `tsconfig.json` في دليل `lambda/` بهدف وحدة `commonjs`، وهدف `ES2022`، والوضع الصارم مُفعّلًا، والمخرجات إلى `dist/`.»"
+    },
+    {
+      "id": "lex-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ نوع يُستخدم من `@types/aws-lambda`؟",
+      "options": [
+        "`S3Handler`",
+        "`APIGatewayProxyHandler`",
+        "`SQSEvent`",
+        "`APIGatewayProxyHandlerV2`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يستخدم النوع `APIGatewayProxyHandlerV2` من `@types/aws-lambda`»"
+    }
+  ]
+}

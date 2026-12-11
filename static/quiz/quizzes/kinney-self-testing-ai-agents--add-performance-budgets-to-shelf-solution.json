@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/add-performance-budgets-to-shelf-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "apb-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تبدو ميزانيات الأداء قبل أن تنقذك؟",
+      "options": [
+        "واضحة",
+        "سريعة",
+        "بيروقراطية",
+        "ضرورية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ميزانيات الأداء من تلك الأشياء التي تبدو بيروقراطية إلى أن تنقذك أول مرة.»"
+    },
+    {
+      "id": "apb-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينقص بادئ Shelf؟",
+      "options": [
+        "سير عمل CI",
+        "ملف الإعداد",
+        "كل الاختبارات",
+        "حلقة ميزانيات الأداء"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«بادئ Shelf لا يتضمّن هذه الحلقة. أضف القطع أدناه أثناء المختبر، ثم شغّل الحلقة لتثبت أنها تعمل. ابدأ بتثبيت اعتماد بناء الإحصاءات:»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "التنقل في Visual Studio Code"
+title: "Navigation (التنقل في Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/navigating-vscode"
 ---

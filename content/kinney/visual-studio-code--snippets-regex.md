@@ -1,5 +1,5 @@
 ---
-title: "المقتطفات والتعبيرات النمطية"
+title: "Snippets and Regular Expressions (المقتطفات والتعبيرات النمطية)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/snippets-regex"
 ---

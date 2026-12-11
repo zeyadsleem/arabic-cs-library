@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من مخطط Zod (تمرين)"
+title: "Validating Zod Schema (Exercise) [التحقّق من مخطط Zod (تمرين)]"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-schema-exercises"
 ---

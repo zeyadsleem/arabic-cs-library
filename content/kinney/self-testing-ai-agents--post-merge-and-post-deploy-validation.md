@@ -1,5 +1,5 @@
 ---
-title: "التحقّق بعد الدمج وبعد النشر"
+title: "Post-Merge and Post-Deploy Validation (التحقّق بعد الدمج وبعد النشر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/post-merge-and-post-deploy-validation"
 ---

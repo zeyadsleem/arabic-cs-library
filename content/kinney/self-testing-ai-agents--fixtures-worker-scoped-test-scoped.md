@@ -1,5 +1,5 @@
 ---
-title: "التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما"
+title: "Fixtures: Worker-Scoped, Test-Scoped, and the Trap Between Them (التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/fixtures-worker-scoped-test-scoped"
 ---

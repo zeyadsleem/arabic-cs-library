@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/creating-and-securing-an-aws-account",
+  "title": "Creating and Securing an AWS Account (إنشاء حساب AWS وتأمينه)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acct-sso",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما توصية 2026 للحساب الإنتاجي بدل مفاتيح وصول طويلة الأجل؟",
+      "options": [
+        "استخدام حساب جذر واحد للفريق",
+        "تمكين IAM Identity Center واستخدام `aws configure sso`",
+        "تعطيل MFA لتسريع الدخول",
+        "إنشاء مستخدمي IAM بمفاتيح دوّارة كل 90 يومًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فتوصية 2026 هي تمكين **IAM Identity Center** واستخدام `aws configure sso` لتسجيل الدخول عبر جلسة SSO قصيرة الأجل بدلًا من إنشاء IAM users بـ access keys طويلة الأجل.»"
+    },
+    {
+      "id": "acct-trail",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا تغطيه سجلات CloudTrail الافتراضية؟",
+      "options": [
+        "أحداث مستوى البيانات مثل قراءات كائنات S3",
+        "أحداث مستوى الإدارة كليًا",
+        "تسجيلات الدخول إلى الحساب وأحداثه",
+        "تغييرات سياسات IAM"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن 90 يومًا فترة قصيرة ولا يغطّي أحداث مستوى البيانات (مثل قراءات كائنات S3).»"
+    }
+  ]
+}

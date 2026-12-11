@@ -1,5 +1,5 @@
 ---
-title: "أنواع الأخطاء العامة مع Express"
+title: "Global Error Types with Express (أنواع الأخطاء العامة مع Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/global-error-types-express"
 ---

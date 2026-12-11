@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-arbitrary-column-counts",
+  "title": "Arbitrary Column Counts (أعداد الأعمدة التعسّفية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gac-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يترجم Tailwind إلى أصناف موجزة؟",
+      "options": [
+        "خصائص Flexbox مثل `flex-basis` و`flex-grow` في الشبكة",
+        "ميزات CSS الأصلية مثل `grid-template-columns`",
+        "قواعد `@container` التي تحسب عرض الحاوية قبل التصيير",
+        "خصائص `float` القديمة التي تلتفّ حول العناصر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يتيح CSS Grid في Tailwind CSS بناء تخطيطات متجاوبة ومعقّدة داخل HTML. ويترجم Tailwind ميزات CSS الأصلية مثل `grid-template-columns` إلى أصناف موجزة.»"
+    },
+    {
+      "id": "gac-classes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أصناف تنشئ عددًا ثابتًا من الأعمدة المتساوية؟",
+      "options": [
+        "`grid-rows-1` إلى `grid-rows-12` التي تحدّد عدد الصفوف",
+        "`grid-flow-1` إلى `grid-flow-12` التي تحدّد اتجاه التدفّق",
+        "`grid-cols-1` إلى `grid-cols-12`",
+        "`col-span-1` إلى `col-span-12` التي تمتدّ عبر الأعمدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يوفّر Tailwind أدوات لبنية أعمدة grid. والأصناف مثل `grid-cols-1` إلى `grid-cols-12` (وما فوقها عبر الإعداد) تنشئ شبكات بعدد ثابت من الأعمدة المتساوية.»"
+    }
+  ]
+}

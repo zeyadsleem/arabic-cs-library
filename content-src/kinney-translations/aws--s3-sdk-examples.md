@@ -1,5 +1,5 @@
 ---
-title: "أمثلة على SDK الخاص بـ S3"
+title: "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)"
 ---
 
 أنماط شائعة للعمل مع Amazon S3 باستخدام AWS SDK لـ JavaScript الإصدار v3 (`@aws-sdk/client-s3`).

@@ -1,5 +1,5 @@
 ---
-title: "التحويلات"
+title: "Transforms (التحويلات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-transform"
 ---

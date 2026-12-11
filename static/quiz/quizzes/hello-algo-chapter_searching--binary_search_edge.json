@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_searching/binary_search_edge",
+  "title": "Binary Search Boundaries (حدود البحث الثنائي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_edge//reuse-insertion",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي دالة يبني بحث الحد الأيسر؟",
+      "options": [
+        "إيجاد نقطة الإدراج في البحث الثنائي",
+        "دالة البحث الخطي من بداية المصفوفة",
+        "دالة البحث في شجرة البحث الثنائية",
+        "دالة البحث الثنائي عن أي تكرار للهدف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إعادة الاستخدام: «باستخدام دالة إيجاد نقطة الإدراج»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_edge//left-edge-minus-one",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُعيد دالة الحد الأيسر القيمة -1؟",
+      "options": [
+        "حين يكون الهدف أصغر من أول عنصر في المصفوفة",
+        "حين تتجاوز نقطة الإدراج منتصف المصفوفة",
+        "حين تحتوي المصفوفة على الهدف مرة واحدة فقط",
+        "حين لا يساوي العنصر عند نقطة الإدراج الهدف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "شرط الفشل: «العنصر nums[i] لا يساوي target»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_edge//right-via-plus-one",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يُستعمل بحث الحد الأيسر لإيجاد الحد الأيمن؟",
+      "options": [
+        "بالبحث عن الهدف نفسه ثم الانتقال إلى نهايته",
+        "بعكس المصفوفة والبحث فيها من جديد",
+        "بالبحث عن موضع الهدف زائد واحد",
+        "بتكرار البحث عن الهدف حتى تتوقف النتائج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التحويل إلى target+1: «تحويل إيجاد target الأقرب إلى أقصى اليمين إلى إيجاد target + 1 الأقرب إلى أقصى اليسار»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_edge//leftmost-essence",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "إلى ماذا يعود إيجاد نقطة الإدراج في جوهره؟",
+      "options": [
+        "إلى تحديد منتصف المجال بين أول عنصر وآخره",
+        "إلى عدّ العناصر الأصغر من الهدف في المصفوفة",
+        "إلى إيجاد آخر موضع أُدرج فيه عنصر في المصفوفة",
+        "إلى إيجاد فهرس الهدف الأقرب إلى أقصى اليسار"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الجوهر هو اليسار: «هو في جوهره إيجاد فهرس target الأقرب إلى أقصى اليسار»"
+    }
+  ]
+}

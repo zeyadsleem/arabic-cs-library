@@ -1,6 +1,7 @@
 <script>
   import { bookPath, sectionPath } from '$lib/content.js';
-  import { withBase } from '$lib/html.js';
+  import { withBase, withBasePath } from '$lib/html.js';
+  import quizMap from '$lib/quiz-map.json';
   import { savePosition } from '$lib/reading.js';
   import { goto } from '$app/navigation';
   import GoLab from '$lib/tour/GoLab.svelte';
@@ -20,6 +21,11 @@
   const headings = $derived(content?.headings || []);
   const examples = $derived(content?.examples || []);
   const isTour = $derived(book.id === 'go-tour');
+  /** The quiz for this lesson, if the lesson ships one. */
+  const quizFile = $derived.by(() => {
+    const file = quizMap.quizzes?.[`/book/${book.id}/${chapter.key}/${section.slug}/`];
+    return file ? withBasePath(`/quiz/${file}`) : null;
+  });
   const isInteractive = $derived(isTour && examples.length > 0);
 
   const chapterIndex = $derived(
@@ -265,6 +271,10 @@
           </details>
         {/if}
       </div>
+    {/if}
+
+    {#if quizFile}
+      <div class="aq-embed" data-quiz={quizFile}></div>
     {/if}
 
     <div class="prev-next">

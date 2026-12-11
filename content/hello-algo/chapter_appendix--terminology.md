@@ -1,5 +1,5 @@
 ---
-title: "المصطلحات"
+title: "Terminology (المصطلحات)"
 book: hello-algo
 chapter: chapter_appendix
 slug: terminology
@@ -117,7 +117,7 @@ lang: ar
 | sorting algorithm              | خوارزمية الترتيب                |
 | selection sort                 | الترتيب بالاختيار               |
 | bubble sort                    | الترتيب الفقاعي                 |
-| insertion sort                 | الترتيب بالإدراج                |
+| insertion sort                 | ترتيب الإدراج                   |
 | quick sort                     | الترتيب السريع                  |
 | merge sort                     | الترتيب بالدمج                  |
 | heap sort                      | الترتيب بالكومة                 |

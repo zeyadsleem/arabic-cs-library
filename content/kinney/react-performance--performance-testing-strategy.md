@@ -1,5 +1,5 @@
 ---
-title: "استراتيجية اختبار الأداء"
+title: "Performance Testing Strategy (استراتيجية اختبار الأداء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/performance-testing-strategy"
 ---

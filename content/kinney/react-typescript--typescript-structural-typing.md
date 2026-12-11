@@ -1,5 +1,5 @@
 ---
-title: "الأنواع البنيوية (Structural Typing)"
+title: "Structural Typing (الأنواع البنيوية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-structural-typing"
 ---

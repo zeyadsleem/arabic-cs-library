@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-db2-where-clause/index",
+  "title": "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«جملة WHERE»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-employees",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الجدول الذي ينشئه السكربت، وبكم مدخل؟",
+      "options": [
+        "جدول `SALES` بمئة مدخل",
+        "جدول `EMPLOYEES` بألف مدخل",
+        "جدول `ORDERS` بلا مدخلات",
+        "جدول `PRODUCTS` بعشرة آلاف مدخل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
+    },
+    {
+      "id": "db2-terminator",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يفصل السكربت بين العبارات، وكيف يُنهي شيفرة PL/SQL؟",
+      "options": [
+        "بفاصلتين منقوطتين دائمًا بين كل العبارات بلا أي استثناء يُذكر",
+        "بالفاصلة العادية لإنهاء PL/SQL",
+        "بفاصلة منقوطة عادية بين العبارات، وبفاصلتين منقوطتين لإنهاء PL/SQL",
+        "بسطر فارغ بين العبارات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ويستخدم الفاصلة المنقوطة (;) فاصلاً عادياً للعبارات، لكنه يستخدم فاصلتين منقوطتين (;;) لإنهاء شيفرة PL/SQL.»"
+    }
+  ]
+}

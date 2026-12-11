@@ -1,5 +1,5 @@
 ---
-title: "أوامر Claude Code ومهاراته"
+title: "Claude Code Commands and Skills (أوامر Claude Code ومهاراته)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-commands"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الإنذارات والإشعارات باستخدام SNS"
+title: "Alarms and Notifications with SNS (الإنذارات والإشعارات باستخدام SNS)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-and-sns"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "استخدام tRPC على الخادم"
+title: "tRPC on the Server (استخدام tRPC على الخادم)"
 ---
 
 ## Install dependencies (تثبيت الاعتمادات)

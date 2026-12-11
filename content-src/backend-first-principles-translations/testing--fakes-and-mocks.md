@@ -1,5 +1,5 @@
 ---
-title: "البدائل الخمسة والتحقّق من الحالة"
+title: "Stubs, fakes and mocks (البدائل الخمسة والتحقّق من الحالة)"
 ---
 
 ## Five names people all call "mock" (خمسة أسماء يسمّيها الناس كلها «موك»)

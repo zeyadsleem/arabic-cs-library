@@ -1,5 +1,5 @@
 ---
-title: "بروتوكول سياق النموذج (Model Context Protocol)"
+title: "Model Context Protocol (بروتوكول سياق النموذج)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/mcp"
 ---

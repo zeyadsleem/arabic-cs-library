@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/zod-to-open-api",
+  "title": "Zod to OpenAPI (من Zod إلى OpenAPI)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zto-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الجديد الذي يُنشأ لتحويل المخططات إلى OpenAPI؟",
+      "options": [
+        "`openapi.ts`",
+        "`swagger.ts`",
+        "`api.ts`",
+        "`zod.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ ملفًا جديدًا `openapi.ts` سيحوّل مخططات Zod لديك إلى صيغة OpenAPI:»"
+    },
+    {
+      "id": "zto-docs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُقدَّم مواصفة OpenAPI الخام؟",
+      "options": [
+        "على المسار `/api-docs`",
+        "على `/swagger`",
+        "على الجذر",
+        "على `/openapi.yaml`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«* as schemas from './your-schemas'; // Import your Zod»"
+    }
+  ]
+}

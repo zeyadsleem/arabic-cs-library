@@ -1,5 +1,5 @@
 ---
-title: "المراحل والنشر والنطاقات المخصّصة"
+title: "Stages, Deployments, and Custom Domains (المراحل والنشر والنطاقات المخصّصة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/api-gateway-stages-and-custom-domains"
 ---

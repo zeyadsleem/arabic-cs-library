@@ -1,5 +1,5 @@
 ---
-title: "لماذا تُهمّ HTTPS"
+title: "Why HTTPS Matters (لماذا تُهمّ HTTPS)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/why-https-matters"
 ---

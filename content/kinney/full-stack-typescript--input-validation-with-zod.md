@@ -1,5 +1,5 @@
 ---
-title: "التحقق من المدخلات باستخدام Zod"
+title: "Input Validation with Zod (التحقق من المدخلات باستخدام Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/input-validation-with-zod"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الطبقة الساكنة كطبقة أساس"
+title: "The Static Layer as Underlayment (الطبقة الساكنة كطبقة أساس)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-static-layer-as-underlayment"
 ---

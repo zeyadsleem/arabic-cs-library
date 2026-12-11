@@ -1,5 +1,5 @@
 ---
-title: "لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا"
+title: "Dashboards, alerts and what deserves a page (لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا)"
 ---
 
 ## Metrics first: numbers, not explanations (المقاييس أولًا: أرقام لا شروح)

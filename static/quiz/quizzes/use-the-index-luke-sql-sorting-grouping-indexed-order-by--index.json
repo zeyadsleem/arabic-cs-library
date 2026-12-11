@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-indexed-order-by/index",
+  "title": "Indexing Order By (فهرسة Order By)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "orderby-cover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني أن الفهرس لا يخدم `where` وحدها؟",
+      "options": [
+        "أن الجدول يُنسخ",
+        "أن `order by` تُنفَّذ دائماً بفرز كامل للنتيجة دائمًا",
+        "أن الفهرس المستخدم لجملة `where` يجب أن يغطي جملة `order by`",
+        "أن الفهرس يُهمَل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ويعني ذلك أن الفهرس نفسه المستخدم لجملة `where` يجب أن يغطي جملة `order by` أيضاً.»"
+    },
+    {
+      "id": "orderby-no-sort",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى لا تحتاج جملة `order by` إلى فرز صريح للنتيجة؟",
+      "options": [
+        "إذا كان الفهرس المعني يعيد الصفوف بالترتيب المطلوب أصلاً",
+        "إذا استُخدمت `where`",
+        "إذا كان الفهرس فريداً",
+        "إذا كان الجدول صغيراً بما يكفي للذاكرة كلها في كل مرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تحتاج استعلامات SQL التي فيها جملة `order by` إلى فرز النتيجة صراحةً إذا كان الفهرس المعني يعيد الصفوف بالترتيب المطلوب أصلاً.»"
+    }
+  ]
+}

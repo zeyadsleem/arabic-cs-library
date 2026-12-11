@@ -1,5 +1,5 @@
 ---
-title: "صيغ خصائص البيانات"
+title: "Data Attribute Variants (صيغ خصائص البيانات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/data-attribute-variants"
 ---

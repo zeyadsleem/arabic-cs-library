@@ -1,5 +1,5 @@
 ---
-title: "الأهداف والحلقات عمليًا (Goals and Loops in Practice)"
+title: "Goals and Loops in Practice (الأهداف والحلقات عمليًا)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/goals-and-loops-in-practice"
 ---
@@ -64,7 +64,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/goals-and-loops-in
 - للحدود الصارمة، غلّف تشغيلات `claude -p` في سكربتك الخاص.
 - لحكم مستقل، استخدم `/goal`، أو خُطّاف `Stop`، أو وكيلًا فرعيًا مراجعًا.
 
-## More on Codex’s `/goal` (المزيد عن `/goal` في Codex)
+## More on Codex’s `/goal` (المزيد عن `/goal` في Codex) {#more-on-codexs-goal}
 
 نسخة Codex تواصل فقط حين يخمل الخيط. اضبط ميزانية رموز، فتطلب من النموذج أن ينهي حين تنفد الميزانية، وهذا يعني توقّف عن بدء عمل جديد، ولخّص، واترك خطوة تالية. وإن لم تضبط شيئًا فهو بلا حدود، فلا يوقفه إلا حدود استخدام حسابك وأنت. ويضيف أوامر التحرير والإيقاف المؤقّت والاستئناف. ولا يستطيع الإبلاغ بـ«تعطّل» إلا بعد تكرار العائق نفسه ثلاث دورات. وثمّة مشكلة: `/goal` غير موجود في `codex exec`، الوضع غير التفاعلي في Codex، فلا يمكنك الاعتماد عليه في CI.
 

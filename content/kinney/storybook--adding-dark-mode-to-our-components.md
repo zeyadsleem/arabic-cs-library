@@ -1,5 +1,5 @@
 ---
-title: "دعم الوضع الداكن"
+title: "Supporting Dark Mode (دعم الوضع الداكن)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-dark-mode-to-our-components"
 ---

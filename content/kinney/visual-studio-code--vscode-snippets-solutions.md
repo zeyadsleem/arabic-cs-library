@@ -1,5 +1,5 @@
 ---
-title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
+title: "Visual Studio Code Snippet Exercise Solutions (حلول تمارين مقاطع الشيفرة في Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solutions"
 ---

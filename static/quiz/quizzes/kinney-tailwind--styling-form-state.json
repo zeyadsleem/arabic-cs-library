@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/styling-form-state",
+  "title": "Even More Form State Styling Improvements (المزيد من تحسينات تنسيق حالة النماذج)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sfs-invalid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف يغيّر لون الإطار عند قيمة غير صالحة؟",
+      "options": [
+        "`placeholder:italic`",
+        "`disabled:bg-gray-100`",
+        "`outline-slate-400`",
+        "`invalid:outline-red-500`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«class=\"rounded-md bg-white px-3 py-1.5 outline-2 outline-slate-400 invalid:outline-red-500»"
+    },
+    {
+      "id": "sfs-ph",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `placeholder:italic`؟",
+      "options": [
+        "يخفي العنصر النائب",
+        "يعطّل العنصر النائب",
+        "يجعل الحقل مائلًا",
+        "يجعل نص العنصر النائب مائلًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«class=\"rounded-md bg-white px-3 py-1.5 outline-2 outline-slate-400 placeholder:italic»"
+    }
+  ]
+}

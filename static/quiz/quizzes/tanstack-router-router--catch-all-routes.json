@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/catch-all-routes",
+  "title": "المسارات الشاملة (Catch-All Routes)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-splat",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يكفي معامل واحد مثل $postId لعنوان يشبه مسار ملف؟",
+      "options": [
+        "لأن الموجّه يرفض المعاملات التي تحتوي نقطة في قيمتها",
+        "لأن المعاملات المسمّاة لا تعمل إلا مع الأرقام لا مع النصوص",
+        "لأنه يلتقط مقطعاً واحداً ثم يقف عند أول شطبة تالية",
+        "لأن كل مقطع في العنوان يحتاج ملفّ مسار مستقلاً في الشجرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«المعامل $postId هنا معامل مسار مسمّى (path param)، وفائدته كما رأينا أنّه يلتقط قيمةً واحدةً بين شطبَين ثم يقف» ثم «فصفحةٌ تخدم ملفًا في نظام الملفات لها عناوين مثل /file/x/y/z.txt، يصير كلُّ ما بعد file فيها عنوانَ ذلك الملف»"
+    },
+    {
+      "id": "splat-name",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي اسم يسمّي توثيق TanStack Router المسار الذي يأخذ بقية العنوان؟",
+      "options": [
+        "المسار الشامل (wildcard) في كل صفحات التوثيق",
+        "المسار الافتراضي (default route) عند عدم وجود مطابقة",
+        "المسار الجذر (root route) لأنه يحيط بكل المسارات",
+        "المسار الملتقِط (splat)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يسمّي توثيق TanStack Router المسارَ الذي يأخذ الباقي كله المسارَ الملتقِط (splat)، وهو المقابل لما يُعرَف بالمسارات الشاملة (catch-all routes)»"
+    },
+    {
+      "id": "final-name",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما اسم ملف المسار النهائي الذي يجمع الالتقاط كله في الدرس؟",
+      "options": [
+        "file.file-{$fileId}.$[txt].tsx",
+        "file.file-{$fileId}.$splat.txt.tsx",
+        "file.index.$fileId.$splat.tsx",
+        "file.file-{$fileId}.{$}[.]txt.tsx"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وفي الختام يكون اسم ملف المسار قد اجتمع فيه ذلك كله: file.file-{$fileId}.{$}[.]txt.tsx»"
+    },
+    {
+      "id": "read-captured",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تُقرأ القيمة التي التقطها المسار الشامل؟",
+      "options": [
+        "من داخل المكوّن، كما تُقرأ معاملات المسار",
+        "من معاملات البحث في العنوان لا من المسار نفسه",
+        "من ملفّ الإعدادات routeTree.gen.ts بعد كل بناء",
+        "من سياق الموجّه الذي يُضبط في createRouter"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا مسارٌ يبتلع كلَّ ما يتبقى من العنوان مهما تعددت مقاطعه، وما التقطه يُقرأ من داخل المكوّن»"
+    }
+  ]
+}

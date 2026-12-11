@@ -1,5 +1,5 @@
 ---
-title: "حل لعبة التخمين"
+title: "Guessing Game Solution (حل لعبة التخمين)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/guessing-game-solution"
 ---

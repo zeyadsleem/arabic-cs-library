@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/structure-of-a-unit-test",
+  "title": "Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sou-aaa",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نمط AAA؟",
+      "options": [
+        "Add-Assert-Apply",
+        "Arrange-Apply-Assert",
+        "Assert-Act-Add",
+        "Arrange-Act-Assert"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«نمط Arrange-Act-Assert (AAA) مقاربة منظّمة لكتابة اختبارات الوحدات تعزّز القابلية للقراءة والصيانة.»"
+    },
+    {
+      "id": "sou-msw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أداة تُستخدم لمحاكاة طلب الشبكة في المثال؟",
+      "options": [
+        "Vitest",
+        "JSDOM",
+        "MSW",
+        "Playwright"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«اختبار دالة تُجري طلبًا إلى واجهة برمجة تطبيقات، باستخدام MSW»"
+    }
+  ]
+}

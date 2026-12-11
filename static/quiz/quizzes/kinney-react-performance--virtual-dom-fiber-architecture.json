@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/virtual-dom-fiber-architecture",
+  "title": "Virtual DOM and Fiber Architecture (الدوم الافتراضي ومعمارية Fiber)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fib-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معمارية Fiber؟",
+      "options": [
+        "مكتبة توجيه بديلة لمكتبة React Router",
+        "بينما نظام أنماط يحلّ محلّ CSS Modules",
+        "إعادة كتابة كاملة لخوارزمية React الأساسية",
+        "طبقة إضافية فوق خوارزمية React القديمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فمعمارية **Fiber** في React إعادة كتابة كاملة لخوارزمية React الأساسية، تقدّم مفاهيم مثل **time-slicing (تقسيم الوقت)**، و**priority scheduling (جدولة الأولويات)**، و**interruptible rendering (التصيير القابل للمقاطعة)**»"
+    },
+    {
+      "id": "fib-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يؤثّر فهم Fiber مباشرة في شيفرتك؟",
+      "options": [
+        "لأنّه يقلّل حجم الحزمة عند استعماله مباشرة",
+        "بينما لأنّه شرط لتفعيل مكوّنات الخادم في React 19",
+        "لأنه يمكّنك من بناء مكوّناتك وتحديثات حالتك لتعمل مع الخوارزمية لا ضدّها",
+        "لأنّه يلغي الحاجة إلى خُطّافات الأداء كلها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فعندما تعرف كيف تجدول React العمل، وترتّب أولويات التحديثات، وتقرّر ما تصيّره ومتى، تستطيع بناء مكوّناتك وتحديثات حالتك لتعمل مع خوارزمية React لا ضدّها.»"
+    }
+  ]
+}

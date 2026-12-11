@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/storybook-in-figma",
+  "title": "Storybook in Figma (Storybook داخل Figma)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sif-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط المسبق لاستخدام Storybook في Figma؟",
+      "options": [
+        "حساب Figma مدفوع للفريق كلّه",
+        "ملحق ألوان في Figma مثبَّت للفريق",
+        "أن يكون مشروعك منشورًا على Chromatic",
+        "ملف MDX في المشروع المنشور على Chromatic"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ستحتاج إلى أن يكون مشروعك منشورًا على [Chromatic]»"
+    },
+    {
+      "id": "sif-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تبحث عن إضافة Storybook في Figma؟",
+      "options": [
+        "في إعدادات حسابك في Figma",
+        "في شريط الأدوات العلوي للبرنامج",
+        "في لوحة الإضافات في وضع المطوّر",
+        "في ملف التصميم نفسه لا غير"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«في [وضع المطوّر في Figma](https://stevekinney.com/courses/figma/dev-mode)، اذهب إلى لوحة الإضافات وابحث عن Storybook.»"
+    }
+  ]
+}

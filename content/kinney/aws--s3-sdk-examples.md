@@ -1,5 +1,5 @@
 ---
-title: "أمثلة على SDK الخاص بـ S3"
+title: "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/s3-sdk-examples"
 ---

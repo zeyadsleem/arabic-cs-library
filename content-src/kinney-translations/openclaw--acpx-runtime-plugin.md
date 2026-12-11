@@ -1,5 +1,5 @@
 ---
-title: "إضافة ACPX لبيئة التشغيل"
+title: "The ACPX Runtime Plugin (إضافة ACPX لبيئة التشغيل)"
 ---
 
 يستطيع OpenClaw أن يفعل الكثير بمفرده، لكن أفضل من ينفّذ مهمة ما قد يكون وكيلًا آخر تمامًا: Claude Code يعيد هيكلة مستودع، أو Codex يعمل على إصلاح خطأ، أو Gemini CLI يقرأ قاعدة شيفرة. لا تريد أن تعيد بناء هذه الأدوات بنفسك، بل تريد أن **يُسلّم OpenClaw المهمة إليها** ويتتبّع النتيجة.
@@ -85,7 +85,7 @@ capabilities: session/set_config_option, session/set_mode, session/status
 
 والأسطر التي تستحقّ القراءة:
 
-- **`healthy: yes`** و**`runtimeDoctor: ok`** تعنيان أن OpenClaw شغّل محوّلًا وأكمل مصافحة البروتوكول. وهذا هو السطر الذي تبحث عنه.
+- **`healthy: yes`** و<strong>`runtimeDoctor: ok`</strong> تعنيان أن OpenClaw شغّل محوّلًا وأكمل مصافحة البروتوكول. وهذا هو السطر الذي تبحث عنه.
 - **`registeredBackend: acpx`** يؤكّد أن plugin هي backend النشطة.
 - **`agent=codex`** هو الـ harness الذي استخدمه فحص السلامة. وهو وكيل التحقّق (probe agent)، وافتراضيًا يكون أول عنصر في `acp.allowedAgents`، أو `codex` إذا لم تضبط أي عنصر. والنتيجة السليمة تخبرك عن ذلك المحوّل وحده. وللفحص من harness آخر، اضبط `probeAgent` (انظر الخطوة 4).
 - **`command=…/codex-acp-wrapper.mjs`** هو سكربت تشغيل صغير أنشأته ACPX داخل مجلد حالة البوابة. وعلى قالب [Railway](https://railway.com/?referralCode=kinney) يكون هذا المجلد `/data/.openclaw`، وهو موجود على وحدة التخزين (volume).

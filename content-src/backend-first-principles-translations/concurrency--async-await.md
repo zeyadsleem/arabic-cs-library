@@ -1,5 +1,5 @@
 ---
-title: "الانتظار كآلة حالات"
+title: "async/await as a state machine (الانتظار كآلة حالات)"
 ---
 
 ## Sequential code on an asynchronous scheduler (الشيفرة المتسلسلة على مخطِّط غير متزامن)

@@ -1,5 +1,5 @@
 ---
-title: "عقود OpenAPI/Swagger"
+title: "OpenAPI/Swagger Contracts (عقود OpenAPI/Swagger)"
 ---
 
 يوفر OpenAPI (المعروف سابقًا بـ Swagger) طريقة قوية لتعريف عقود API وتوثيقها. ويضمن دمجه مع TypeScript سلامة الأنواع والاتساق في تطبيقك. ويرشدك هذا الدليل عبر تعريف API باستخدام OpenAPI، وتوليد أنواع TypeScript، واستخدامها داخل تطبيق Express لديك.

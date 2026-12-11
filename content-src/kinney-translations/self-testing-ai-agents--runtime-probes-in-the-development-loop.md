@@ -1,5 +1,5 @@
 ---
-title: "مسابر وقت التشغيل داخل حلقة التطوير"
+title: "Runtime Probes in the Development Loop (مسابر وقت التشغيل داخل حلقة التطوير)"
 ---
 
 ثبّتت Playwright MCP. عظيم. وما الآن؟

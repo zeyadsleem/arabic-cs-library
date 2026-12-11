@@ -1,5 +1,5 @@
 ---
-title: "أداة inert"
+title: "inert (أداة inert)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/inert-utility"
 ---

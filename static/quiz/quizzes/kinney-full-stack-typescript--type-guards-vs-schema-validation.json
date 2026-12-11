@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/type-guards-vs-schema-validation",
+  "title": "Type Guards and Schema Validation (حرّاس الأنواع والتحقّق عبر المخططات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tgv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حرّاس الأنواع؟",
+      "options": [
+        "استخدام منطق وقت التشغيل ليطمئن TypeScript أن الكائن هو النوع المتوقّع",
+        "حذف التحقّق من الشيفرة",
+        "تحويل الأنواع في وقت الترجمة بلا أي فحص في وقت التشغيل له",
+        "توليد المخططات تلقائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حرّاس الأنواع (type guards) طريقة لاستخدام منطق وقت التشغيل لتطمئن TypeScript»"
+    },
+    {
+      "id": "tgv-parse",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يتحقق الحارس من الشكل عبر المخطط؟",
+      "options": [
+        "بحذف الحقول الزائدة من الكائن",
+        "باستخدام `as any`",
+        "بـ`JSON.stringify`",
+        "باستدعاء `userSchema.parse(data)`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«return userSchema.parse(data);»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "توليد الصور من النص (Stable Diffusion)"
+title: "Text-to-Image Generation (Stable Diffusion) (توليد الصور من النص)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/image-generation"
 ---

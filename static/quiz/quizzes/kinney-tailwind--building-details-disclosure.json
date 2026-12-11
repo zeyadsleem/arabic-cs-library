@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-details-disclosure",
+  "title": "Building a Details Disclosure Card (بناء بطاقة كشف بالعنصر details)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bdd-shipping",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خيارات شحن يذكر النص؟",
+      "options": [
+        "شحن عادي فقط، ويستغرق من عشرة إلى أربعة عشر يومَ عمل",
+        "شحن جوّي سريع بيومين، ولا يوجد شحن برّي في هذا المتجر",
+        "لا يذكر النصّ أيّ خيار شحن، بل يقتصر على سياسة الإرجاع",
+        "شحن عادي 5-7 أيام عمل وشحن سريع 2-3 أيام عمل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«We offer standard shipping (5-7 business days) and express shipping (2-3 business days).»"
+    },
+    {
+      "id": "b-tag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوسم الذي يحمل سؤال الكشف في المثال؟",
+      "options": [
+        "section",
+        "dialog",
+        "summary",
+        "details"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«<summary>What are your shipping options?</summary>»"
+    }
+  ]
+}

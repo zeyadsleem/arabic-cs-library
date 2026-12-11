@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/result-types-and-error-handling",
+  "title": "Result/Either Patterns for React (أنواع النتيجة ومعالجة الأخطاء في React)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rte-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يصعب تمثيله بالأنواع؟",
+      "options": [
+        "القيم المنطقية",
+        "الاستثناءات",
+        "النصوص",
+        "المصفوفات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يصعب الاستثناءات تمثيلها بالأنواع، والاختبار أصدَر منها. تجعل أنواع النتيجة/إما-أو (Result/Either) الإخفاقات صريحةً»"
+    },
+    {
+      "id": "rte-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُنمذج نتائج إجراء الخادم؟",
+      "options": [
+        "بأنواع عامّة تقبل أيّ شكل من البيانات",
+        "بينما برموز حالة نصّية بلا أنواع مرافقة",
+        "بأنواع اتحادية قابلة للتمييز",
+        "باستثناءات مخصّصة تُرمى من الخدمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«استعمِل أنواعًا اتحادية قابلة للتمييز (discriminated unions) لنمذجة نتائج إجراء الخادم (server action) فيتبسّط فروع واجهة المستخدم ويضمن الشمولية (exhaustiveness).»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_appendix/installation",
+  "title": "Programming Environment Installation (تثبيت بيئة البرمجة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_appendix/installation//ide-choice",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي بيئة تطوير يوصي بها الفصل؟",
+      "options": [
+        "Eclipse، لأنها تأتي مع إضافات جاهزة",
+        "IntelliJ IDEA، لأنها الأفضل للغات الكائنية",
+        "Visual Studio، لأنها الوحيدة التي تدعم C#",
+        "VS Code، لأنها مفتوحة المصدر وخفيفة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التوصية صريحة: «نوصي باستخدام VS Code مفتوح المصدر وخفيف الوزن كبيئة تطوير متكاملة (IDE) محلية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/installation//python-setup",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يلزم لتثبيت بيئة بايثون؟",
+      "options": [
+        "Miniconda3 مع Python 3.10 أو أحدث",
+        "مترجم بايثون مدمج في نظام التشغيل",
+        "Python 2.7 مع محرّر نصي بسيط فقط",
+        "Anaconda فقط دون أي إضافة في المحرّر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخطوة الأولى: «نزّل Miniconda3 وثبّتها مع Python 3.10 أو أحدث»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/installation//c-on-windows",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تحتاجه أنظمة ويندوز لتثبيت بيئة C/C++؟",
+      "options": [
+        "تثبيت Clang يدويًّا، بخلاف macOS",
+        "تثبيت .NET 8.0 ثم حزمة C++ Dev Kit",
+        "تثبيت MinGW على ويندوز",
+        "تثبيت OpenJDK ثم إضافة C++ في المحرّر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ويندوز يحتاج MinGW: «تحتاج أنظمة Windows إلى تثبيت MinGW»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/installation//black-formatter",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما وظيفة الأمر pip install black؟",
+      "options": [
+        "تثبيت منسّق الشيفرة لبايثون",
+        "تحديث مترجم بايثون إلى أحدث إصدار",
+        "تثبيت محرّر نصوص بديل عن VS Code",
+        "تثبيت حزمة الاختبارات الوحدوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المنسّق اختياري: «لتثبيت منسّق الشيفرة»"
+    }
+  ]
+}

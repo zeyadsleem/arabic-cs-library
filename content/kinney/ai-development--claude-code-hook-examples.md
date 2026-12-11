@@ -1,5 +1,5 @@
 ---
-title: "كتاب وصفات الخطّافات"
+title: "Hook Cookbook (كتاب وصفات الخطّافات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-hook-examples"
 ---

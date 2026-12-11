@@ -1,5 +1,5 @@
 ---
-title: "Gemini والجواهر (Gems)"
+title: "Gemini and Gems (Gemini والجواهر)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/gemini-and-gems"
 ---

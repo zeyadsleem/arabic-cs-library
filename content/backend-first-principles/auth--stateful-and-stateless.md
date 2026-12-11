@@ -1,5 +1,5 @@
 ---
-title: "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة"
+title: "Cookies, stateful and stateless auth, and API keys (ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=A95rliroC8Q&t=2340s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الأنماط مقابل المتغيّرات"
+title: "Styles Versus Variables (الأنماط مقابل المتغيّرات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/styles-vs-variables"
 ---

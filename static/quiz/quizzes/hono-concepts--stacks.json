@@ -1,0 +1,71 @@
+{
+  "id": "hono/concepts/stacks",
+  "title": "Hono Stacks",
+  "version": 1,
+  "questions": [
+    {
+      "id": "apptype-export",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يصل نوع نقاط النهاية إلى العميل في Hono RPC؟",
+      "options": [
+        "بتعريف الواجهة يدويًا في العميل ومطابقتها مع الخادم عند كل تغيير",
+        "بتصدير نوع التطبيق: export type AppType = typeof route",
+        "بتمرير نسخة الخادم نفسها إلى العميل في وقت التشغيل بدل النوع",
+        "بتوليد ملف مواصفة OpenAPI من الخادم ثم قراءته في العميل عند البناء"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لإصدار مواصفة نقطة النهاية، صدّر نوعها»، ثم «أنشئ كائن عميل بتمرير AppType اكتب إلى hc كأنواع عامة» فيعمل الإكمال التلقائي."
+    },
+    {
+      "id": "rpc-chaining",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الشرط الذي تذكره الصفحة ليستنتج RPC المسارات استنتاجًا صحيحًا؟",
+      "options": [
+        "أن يُمرَّر نوع كل مسار صريحًا إلى hc عند إنشاء العميل",
+        "أن يُستخدم zValidator في كل مسار وإلا فشل الاستنتاج",
+        "أن تكون الطرق المضمنة متسلسلة ويُستنتج النوع من متغير",
+        "أن تُسجَّل الطرق في ملف واحد وأن تُصدَّر ككائن مجهول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لكي يستنتج RPC المسارات بشكل صحيح، يجب أن تكون جميع الطرق المضمنة متسلسلة (chained)، ويجب استنتاج نوع نقطة النهاية أو التطبيق من متغير معلن»، كما في const route = app.get(...)."
+    },
+    {
+      "id": "typed-json",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بعد const res = await client.hello.$get({ query: { name: 'Hono' } })، ما الذي يميّز res عن استجابة fetch عادية؟",
+      "options": [
+        "أنها تعيد النص مباشرة دون الحاجة إلى استدعاء json()",
+        "أنها متوافقة مع fetch API لكن بيانات json() لها نوع معروف",
+        "أنها كائن Response جديد لا يتبع واجهة fetch ولا ترويساتها",
+        "أنها تحمل نسخة من مخطط Zod للتحقق منها في العميل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الـ Response متوافق مع واجهة fetch (fetch API)، لكن البيانات التي يمكن استرجاعها باستخدام json() له نوع»، فيُعرف data.message في وقت الكتابة."
+    },
+    {
+      "id": "stack-parts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المكوّنات التي تُسمَّى Hono Stack في الصفحة؟",
+      "options": [
+        "خادم Hono وموجّه RegExpRouter وTrieRouter وSmartRouter",
+        "خادم Hono وReact Query ومحوّل Node.js وVite",
+        "خادم Hono ووسيط CORS ووسيط JWT وعميل fetch",
+        "خادم Hono ومدقق Zod ووسيط التحقق وhc كعميل HTTP"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قبل التسمية تسرد الصفحة: Hono خادم API، وZod المدقق، ووسيط التحقق Zod، وhc عميل HTTP، ثم «يمكننا تسمية مجموعة هذه المكوّنات بـ Hono Stack»."
+    }
+  ]
+}

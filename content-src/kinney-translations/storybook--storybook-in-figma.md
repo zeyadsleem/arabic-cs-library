@@ -1,5 +1,5 @@
 ---
-title: "Storybook داخل Figma"
+title: "Storybook in Figma (Storybook داخل Figma)"
 ---
 
 ستحتاج إلى أن يكون مشروعك منشورًا على [Chromatic](https://stevekinney.com/courses/storybook/visual-tests). ولكن، بمجرد أن يتوفّر لديك ذلك، اذهب إلى مشروعك وانسخ رابط المكوّن المعيّن الذي تريد ربطه بـ Figma.

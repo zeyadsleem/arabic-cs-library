@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql-operations/index",
+  "title": "Operations (العمليات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-all",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني القيمة `ALL` في خطة MySQL؟",
+      "options": [
+        "قراءة الجدول بأكمله كما هو مخزّن على القرص",
+        "قراءة الفهرس بأكمله بترتيبه المخصّص",
+        "مسح معاكس للفهرس",
+        "اجتياز شجرة B لصف واحد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقرأ الجدول بأكمله — جميع الصفوف والأعمدة — كما هو مخزّن على القرص.»"
+    },
+    {
+      "id": "mysql-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد أهم المعلومات في خرج `explain` في MySQL؟",
+      "options": [
+        "في عمود `TYPE`",
+        "في عمود `Extra`",
+        "في عمود `rows`",
+        "في عمود `key_len`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأهم المعلومات في عمود `TYPE` من خرج `explain` في MySQL»"
+    }
+  ]
+}

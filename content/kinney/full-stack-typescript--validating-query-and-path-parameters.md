@@ -1,5 +1,5 @@
 ---
-title: "التحقق من معاملات الاستعلام والمسار"
+title: "Validating Query and Path Parameters (التحقق من معاملات الاستعلام والمسار)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-query-and-path-parameters"
 ---

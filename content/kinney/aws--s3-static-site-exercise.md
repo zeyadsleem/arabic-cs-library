@@ -1,5 +1,5 @@
 ---
-title: "تمرين: نشر موقع ثابت على S3"
+title: "Exercise: Deploy a Static Site to S3 (تمرين: نشر موقع ثابت على S3)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/s3-static-site-exercise"
 ---

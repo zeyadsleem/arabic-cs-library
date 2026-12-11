@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-18
 slug: exercises
 lang: ar
-title: "تمرين المحاضرة 18 وحلّه: جمع الدوائر وتمثيلها النصي"
+title: "Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)"
 ---
 
 # Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)

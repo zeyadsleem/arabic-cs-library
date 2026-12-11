@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/fixtures-worker-scoped-test-scoped",
+  "title": "Fixtures: Worker-Scoped, Test-Scoped, and the Trap Between Them (التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fws-magic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يبدو أول `test.extend` تكتبه؟",
+      "options": [
+        "كاختبار بطيء",
+        "كخطأ",
+        "كالسحر",
+        "كعبء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«أول `test.extend` تكتبه يبدو كالسحر. خمسة اختبارات تنطوي في توقيع واحد نظيف بلا `beforeEach`، ويقصر **spec file (ملف المواصفات)**، وتشعر أنك ساحر.»"
+    },
+    {
+      "id": "fws-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي سيتحدّث عنه الدرس؟",
+      "options": [
+        "لماذا تُحذف الـ fixtures من المشاريع الكبيرة",
+        "ما هي الـ fixtures ومتى تلجأ إليها والخطأين المحددين",
+        "كيف تُكتب الـ fixtures من الصفر بلا أمثلة",
+        "بينما تاريخ مكتبة Playwright وتطوّر واجهاتها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«فلنتحدّث إذن عمّا هي الـ fixtures فعلًا، ومتى تلجأ إليها، والخطأين المحددين الذين سيرتكبهما الوكلاء إن لم تضع قضبانًا حول هذا.»"
+    }
+  ]
+}

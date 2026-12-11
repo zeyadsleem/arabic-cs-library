@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/typesafe-database-with-prisma",
+  "title": "Prisma (قاعدة بيانات آمنة الأنواع مع Prisma)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "prs-init",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينشئ أمر Prisma التمهيدي؟",
+      "options": [
+        "قاعدة بيانات SQLite جاهزة",
+        "ملف `.env`",
+        "مجلد `migrations/`",
+        "مجلد `prisma/` فيه `schema.prisma`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ينشئ هذا مجلد `prisma/` يحتوي على ملف `schema.prisma`.»"
+    },
+    {
+      "id": "prs-client",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا استُبدل بـ`PrismaClient`؟",
+      "options": [
+        "`express` في الخادم كاملًا بلا أي استثناء يُذكر",
+        "`trpc` في المسارات",
+        "`zod` في التحقّق",
+        "`TaskClient` المخصّص ونوع `Database` من SQLite"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«في السابق كنت تستخدم `TaskClient` مخصّصًا (ونوع `Database` من SQLite) للتعامل مع عمليات قاعدة البيانات لديك.»"
+    }
+  ]
+}

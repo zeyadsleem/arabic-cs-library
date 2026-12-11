@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-bugbot-and-security-review",
+  "title": "Bugbot and Security Review (Bugbot والمراجعة الأمنية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bugbot-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُفيد أسطح المراجعة الآلية في Cursor؟",
+      "options": [
+        "لأنها تُلغي المراجعة البشرية",
+        "لأنها تنظر إلى الفرق بعينين مختلفتين",
+        "لأنها تُسرّع الاختبارات",
+        "لأنها تنشر تلقائيًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وهي مفيدة لأنها تنظر إلى الفرق بعينين مختلفتين.»"
+    },
+    {
+      "id": "bugbot-second",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُستخدم Bugbot عمليًا؟",
+      "options": [
+        "كبديل عن الاختبارات",
+        "كمندمج تلقائي",
+        "كأداة نشر",
+        "كمراجع ثانٍ لطلبات السحب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استخدمه كمراجع ثانٍ لطلبات السحب، خصوصًا عندما يمسّ تغيير حالات حافة أو معالجة أخطاء أو سلوكًا بين الملفات.»"
+    }
+  ]
+}

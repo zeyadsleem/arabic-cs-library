@@ -1,5 +1,5 @@
 ---
-title: "بناء بطاقة كشف بالعنصر details"
+title: "Building a Details Disclosure Card (بناء بطاقة كشف بالعنصر details)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-details-disclosure"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/web-workers-with-react",
+  "title": "Web Workers with React (عمّال الويب مع React)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ww-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحل المقترح عندما تحجب الحسابات الخيط الرئيسي؟",
+      "options": [
+        "بينما نقل الحسابات إلى الخادم عبر طلب شبكة",
+        "تقسيم الحسابات إلى دفعات صغيرة بينها رسم",
+        "نقل العمل خارج الخيط الرئيسي باستخدام Web Workers",
+        "تخزين نتائج الحساب في الذاكرة المؤقتة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الحل ليس تحسين الخوارزمية (وإن كان عليك فعل ذلك أيضًا) — بل نقلها خارج الخيط الرئيسي تمامًا باستخدام Web Workers.»"
+    },
+    {
+      "id": "ww-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح Web Workers؟",
+      "options": [
+        "تشغيل JavaScript في خيوط خلفية بالتوازي مع الخيط الرئيسي",
+        "بينما تشغيل الأنماط في خيط منفصل عن الشيفرة",
+        "تشغيل عدّة نسخ من التطبيق في النافذة نفسها",
+        "تشغيل JavaScript على الخادم بدل المتصفّح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح لك Web Workers تشغيل JavaScript في خيوط خلفية، بالتوازي مع خيط تنفيذك الرئيسي.»"
+    }
+  ]
+}

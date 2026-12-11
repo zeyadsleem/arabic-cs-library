@@ -1,5 +1,5 @@
 ---
-title: "غوص أعمق في tsconfig.json"
+title: "An Even Deeper Dive into tsconfig.json (غوص أعمق في tsconfig.json)"
 ---
 
 كما رأينا في [القسم السابق](https://stevekinney.com/courses/react-typescript/setting-up-react-and-typescript)، فإن ملف `tsconfig.json` هو مركز القيادة لـ TypeScript في مشروعك. وهو يخبر TypeScript:
@@ -96,7 +96,7 @@ title: "غوص أعمق في tsconfig.json"
 **البدائل:**
 
 - `"ESNext"`: أحدث الميزات دائمًا (أقلّ قابلية للتنبّؤ)
-- `"ES2020": أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
+- `"ES2020"`: أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
 
 ### `"lib": ["DOM", "DOM.Iterable", "ES2022"]` (المكتبات)
 

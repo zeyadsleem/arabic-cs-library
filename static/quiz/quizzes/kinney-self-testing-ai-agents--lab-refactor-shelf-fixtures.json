@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-refactor-shelf-fixtures",
+  "title": "Lab: Refactor Shelf's Fixtures (مختبر: إعادة هيكلة تجهيزات Shelf)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lsf-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نقطة البداية المُودَعة في البادئ؟",
+      "options": [
+        "ملف تجهيزات في `tests/labs/fixtures/fixtures.ts`",
+        "ملفّ اختبار في `tests/labs/shelf.spec.ts`",
+        "ملفّ تجهيزات في `tests/fixtures/index.ts`",
+        "بينما ملفّ إعداد في `playwright.config.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أعطاك درس التجهيزات القواعد. وهذا المختبر يجعلك تطبّقها على شيفرة حقيقية. يشحن بادئ Shelf نقطة بداية مُودَعة في `tests/labs/fixtures/fixtures.ts`»"
+    },
+    {
+      "id": "lsf-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عن ماذا المختبر؟",
+      "options": [
+        "عن حذف ملفّ التجهيزات كاملًا",
+        "عن جعل ملف التجهيزات يطابق انضباط الدرس",
+        "بينما عن قياس زمن تشغيل التجهيزات",
+        "عن كتابة تجهيزات جديدة من الصفر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«المختبر ليس عن جعل المواصفة تنجح. فهي تنجح بالفعل. المختبر عن جعل ملف التجهيزات يطابق الانضباط الذي علّمه الدرس.»"
+    }
+  ]
+}

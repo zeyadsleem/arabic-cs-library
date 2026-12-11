@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)"
+title: "Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/h5abkZ_Ch6c" title="المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/h5abkZ_Ch6c" title="Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

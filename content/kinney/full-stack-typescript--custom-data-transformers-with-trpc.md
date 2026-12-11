@@ -1,5 +1,5 @@
 ---
-title: "مُحوّلات البيانات المخصّصة (Custom Data Transformers) في tRPC"
+title: "Custom Data Transformers with tRPC (مُحوّلات البيانات المخصّصة في tRPC)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/custom-data-transformers-with-trpc"
 ---

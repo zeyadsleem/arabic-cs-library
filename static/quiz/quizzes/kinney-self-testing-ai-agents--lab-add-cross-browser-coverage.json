@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-add-cross-browser-coverage",
+  "title": "Lab (مختبر: إضافة تغطية عبر المتصفحات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lcb-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحوّل المختبر النصيحة المجرّدة إليه؟",
+      "options": [
+        "بينما اختبار جاهز يُنسخ في كلّ مشروع",
+        "تخطيط Playwright فعلي يستطيع الوكيل تشغيله",
+        "شرح نظري لكيفية إعداد المشاريع في Playwright",
+        "قائمة بكلّ المتصفّحات التي يدعمها Playwright"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يأخذ هذا المختبر النصيحة المجرّدة ويحوّلها إلى تخطيط Playwright فعلي يستطيع الوكيل تشغيله دون إذابة الحلقة السريعة.»"
+    },
+    {
+      "id": "lcb-add",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضيف في هذا المختبر؟",
+      "options": [
+        "تغطية Chromium فقط",
+        "حذف Chromium",
+        "تشغيل كل الاختبارات في كل متصفح",
+        "تغطية Firefox وWebKit لمجموعة فرعية موسومة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أضف تغطية Firefox وWebKit إلى مجموعة فرعية موسومة من اختبارات الدخان في Shelf مع إبقاء Chromium المتصفح الافتراضي محليًا وفي طلبات السحب.»"
+    }
+  ]
+}

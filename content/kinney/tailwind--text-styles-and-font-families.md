@@ -1,5 +1,5 @@
 ---
-title: "أنماط النص وعائلات الخطوط"
+title: "Text Styles and Font Families (أنماط النص وعائلات الخطوط)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/text-styles-and-font-families"
 ---

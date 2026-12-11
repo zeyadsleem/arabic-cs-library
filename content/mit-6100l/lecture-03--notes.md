@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-03
 slug: notes
 lang: ar
-title: "المحاضرة 3: شرائح التكرار كاملة"
+title: "Lecture 3: Iteration (المحاضرة 3: شرائح التكرار كاملة)"
 ---
 
 # Iteration (المحاضرة 3: شرائح التكرار)
@@ -100,7 +100,7 @@ else:
 - قيمة `<condition>` إما `True` أو `False`.
 - قيّم أول كتلة شرطها المقابل `<condition>` يساوي `True`.
   - تبدأ الكتلة بتعليمة `if`.
-- **Indentation matters in Python!** تُبرز الشريحة الكلمات المفتاحية والنقطتين `:` اللتين تبدآن الكتلة.
+- «Indentation matters in Python!» تُبرز الشريحة الكلمات المفتاحية والنقطتين `:` اللتين تبدآن الكتلة.
 
 ## Slide 4: **Lost in the woods, branching** (الشريحة 4: الغابة الضائعة والتفريع المتداخل)
 

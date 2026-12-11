@@ -1,5 +1,5 @@
 ---
-title: "تهيئة OpenClaw لديك"
+title: "Configuring Your OpenClaw (تهيئة OpenClaw لديك)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/configuring-your-openclaw"
 ---

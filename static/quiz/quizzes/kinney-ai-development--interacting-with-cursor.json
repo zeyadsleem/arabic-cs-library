@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/interacting-with-cursor",
+  "title": "Interacting with Cursor (التفاعل مع Cursor)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "int-agent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اختصار يُفتح وضع الوكيل في Cursor؟",
+      "options": [
+        "`Cmd+I` أو `Ctrl+I`",
+        "`Cmd+Shift+P`",
+        "`Cmd+K` أو `Ctrl+K`",
+        "`Cmd+P`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يُفتح وضع الوكيل من اللوحة الجانبية بـ `Cmd+I` أو `Ctrl+I`.»"
+    },
+    {
+      "id": "int-inline",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تطلب تغييرًا على شيفرة محدّدة؟",
+      "options": [
+        "تعدّل الملف يدويًا ثم تطلب المراجعة",
+        "تشغّل `agent` من الطرفية في جذر المستودع",
+        "تحدّد الشيفرة وتضغط `Cmd+K` أو `Ctrl+K`",
+        "تفتح وضع الوكيل وتطلب البحث في المستودع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«حدّد الشيفرة المعنية، واضغط `Cmd+K` أو `Ctrl+K`، واطلب التغيير الذي تريده.»"
+    }
+  ]
+}

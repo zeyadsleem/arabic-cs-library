@@ -1,5 +1,5 @@
 ---
-title: "المهام الدورية والجداول الزمنية"
+title: "Routines and Schedules (المهام الدورية والجداول الزمنية)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/routines-and-schedules"
 ---

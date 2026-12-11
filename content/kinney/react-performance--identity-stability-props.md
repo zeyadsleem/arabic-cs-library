@@ -1,5 +1,5 @@
 ---
-title: "استقرار هوية الخصائص"
+title: "Prop Identity Stability (استقرار هوية الخصائص)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/identity-stability-props"
 ---

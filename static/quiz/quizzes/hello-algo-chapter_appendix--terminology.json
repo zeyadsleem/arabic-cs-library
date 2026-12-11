@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_appendix/terminology",
+  "title": "Terminology (المصطلحات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_appendix/terminology//asymptotic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقابل العربي لـ asymptotic complexity analysis؟",
+      "options": [
+        "تحليل التعقيد التقاربي",
+        "تحليل التعقيد الزمني",
+        "تحليل الحد الأعلى التقاربي",
+        "تحليل التعقيد المكاني"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المقابل في الجدول: «تحليل التعقيد التقاربي»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/terminology//tail-recursion",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقابل العربي لـ tail recursion؟",
+      "options": [
+        "التكرار الذيّلي",
+        "شجرة التعاود",
+        "التعاود الذيّلي",
+        "التعاود المزدوج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المقابل في الجدول: «التعاود الذيّلي»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/terminology//cache-hit-rate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقابل العربي لـ cache hit rate؟",
+      "options": [
+        "فقدان ذاكرة التخزين المؤقت",
+        "سعة ذاكرة التخزين المؤقت",
+        "معدل إصابة التخزين المؤقت",
+        "معامل الحمولة في الذاكرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المقابل في الجدول: «معدل إصابة ذاكرة التخزين المؤقت»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_appendix/terminology//load-factor",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما المقابل العربي لـ load factor في جدول التجزئة؟",
+      "options": [
+        "نسبة التصادم",
+        "عامل التوسيع",
+        "معامل الحمولة",
+        "حدّ التحميل الأقصى"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المقابل في الجدول: «معامل الحمولة»"
+    }
+  ]
+}

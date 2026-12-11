@@ -1,0 +1,55 @@
+{
+  "id": "ahastack/alpine/index",
+  "title": "Alpine.js",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تتيح مكتبة Alpine؟",
+      "options": [
+        "تشغيل قاعدة بيانات داخل المتصفّح",
+        "تصيير HTML كاملاً على الخادم",
+        "إضافة تفاعلية إلى صفحات HTML",
+        "بناء واجهات برمجية بصيغة JSON"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«Alpine.js مكتبة صغيرة رائعة تتيح إضافة «رشّات JavaScript تفاعلية»»"
+    },
+    {
+      "id": "original",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا أُنشئت JavaScript في المقام الأول بحسب النص؟",
+      "options": [
+        "لاستبدال HTML بلغة أخرى للعرض",
+        "لتشغيل إطار عمل كامل داخل المتصفّح",
+        "لإدارة قواعد البيانات في المتصفّح",
+        "لإضافة حياة إلى صفحات HTML"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«هذا هو ما أُنشئت لغة JavaScript من أجله في المقام الأول: إضافة مزيد من الحياة إلى صفحات HTML»"
+    },
+    {
+      "id": "vanilla",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما البديل الذي يمكن استعماله بدل Alpine؟",
+      "options": [
+        "مكتبة HTMX وحدها دون غيرها",
+        "واجهة برمجية بصيغة JSON",
+        "واجهات DOM في JavaScript الخام",
+        "إطار عمل كامل يعمل في المتصفّح"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يمكنك أيضًا أن تستعمل واجهات DOM البرمجية (DOM APIs) في JavaScript «الخام» (vanilla) لهذا الغرض»"
+    }
+  ]
+}

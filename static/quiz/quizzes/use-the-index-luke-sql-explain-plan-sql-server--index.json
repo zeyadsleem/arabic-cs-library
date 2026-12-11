@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server/index",
+  "title": "SQL Server (قاعدة بيانات SQL Server)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-versions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "على أيّ إصدارٍ من SQL Server Management Studio تنطبق الطريقة الموصوفة؟",
+      "options": [
+        "2012 وما بعده",
+        "2005 وما بعده",
+        "2008R2 فقط",
+        "2019 فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تنطبق الطريقة الموصوفة في هذا القسم على SQL Server Management Studio 2005 وما بعده.»"
+    }
+  ]
+}

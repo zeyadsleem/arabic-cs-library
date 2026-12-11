@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/index",
+  "title": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "idx2-date",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "إلى أيّ تاريخ تعكس هذه الصفحة الأدوات؟",
+      "options": [
+        "ديسمبر 2026",
+        "يناير 2025",
+        "يونيو 2024",
+        "أكتوبر 2026"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«كل ما هنا يعكس الأدوات كما كانت في أكتوبر 2026.»"
+    },
+    {
+      "id": "idx2-who",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يبقى مسؤولًا عن النظام الذي ينتجه الوكلاء؟",
+      "options": [
+        "النموذج",
+        "أنت",
+        "الأداة",
+        "الفريق كله بالتساوي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لكنك ما زلت المسؤول عن النظام الذي ينتجها.»"
+    }
+  ]
+}

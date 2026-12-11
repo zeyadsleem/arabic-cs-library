@@ -1,5 +1,5 @@
 ---
-title: "إعداد Rsbuild"
+title: "Configuring Rsbuild (إعداد Rsbuild)"
 ---
 
 أرسى محاضرة [Rspack وwebpack وVite](https://stevekinney.com/courses/enterprise-ui/rspack-webpack-and-vite) أن Rsbuild هو أداة البناء الأعلى مستوى التي تجلس فوق Rspack — مقارنةً بـVite في سهولة الاستخدام، لكنها تعتمد نموذج «المجمّع أولًا» في التطوير والإنتاج معًا. وتستعرض هذه المحاضرة ملفات `rsbuild.config.ts` الفعلية المستخدمة في [تمرين التركيب وقت التشغيل](https://stevekinney.com/courses/enterprise-ui/runtime-composition-exercise)، وتشرح ما يفعله كل جزء من الإعداد، ولماذا هو موجود، وما يحدث عند تغييره.

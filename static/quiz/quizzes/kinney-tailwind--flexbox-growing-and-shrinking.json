@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/flexbox-growing-and-shrinking",
+  "title": "Growing and Shrinking (النمو والانكماش)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fgs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تتحكّم أدوات النمو والانكماش؟",
+      "options": [
+        "في عدد الأعمدة التي يشغلها العنصر داخل شبكة grid",
+        "في ترتيب العناصر بصريًّا دون تغيير مواضعها في الـDOM",
+        "في المسافة بين العناصر على المحور العرضي وحده",
+        "في نمو عناصر flex لملء المساحة أو انكماشها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تحكّم في كيفية نمو عناصر flex لملء المساحة المتاحة أو انكماشها عندما تكون المساحة محدودة.»"
+    },
+    {
+      "id": "fgs-shrink",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف يمنع انكماش العنصر في المثال؟",
+      "options": [
+        "`grow-0`",
+        "`h-12`",
+        "`basis-0`",
+        "`shrink-0`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«class=\"flex h-12 w-24 shrink-0»"
+    }
+  ]
+}

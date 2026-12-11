@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 21: قياس زمن البرامج وعدّ العمليات"
+title: "Lecture 21: Timing Programs, Counting Operations (المحاضرة 21: قياس زمن البرامج وعدّ العمليات)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lvp4NfED6K4" title="المحاضرة 21: قياس زمن البرامج وعدّ العمليات" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lvp4NfED6K4" title="Lecture 21: Timing Programs, Counting Operations (المحاضرة 21: قياس زمن البرامج وعدّ العمليات)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

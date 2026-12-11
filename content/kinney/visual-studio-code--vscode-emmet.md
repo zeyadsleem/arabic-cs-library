@@ -1,5 +1,5 @@
 ---
-title: "اختصارات Emmet"
+title: "Emmet (اختصارات Emmet)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-emmet"
 ---

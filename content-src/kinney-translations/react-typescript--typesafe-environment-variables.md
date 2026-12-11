@@ -1,5 +1,5 @@
 ---
-title: "متغيّرات بيئة آمنة الأنواع"
+title: "Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع)"
 ---
 
 ## Type-safe env vars (متغيّرات بيئة آمنة الأنواع (Type-Safe Environment Variables))

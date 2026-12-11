@@ -1,5 +1,5 @@
 ---
-title: "ما هو tRPC؟"
+title: "What is tRPC? (ما هو tRPC؟)"
 ---
 
 يمنحك tRPC (استدعاء الإجراء عن بُعد في TypeScript، TypeScript Remote Procedure Call) ما يلي:

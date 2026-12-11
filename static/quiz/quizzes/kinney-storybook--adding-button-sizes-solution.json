@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/adding-button-sizes-solution",
+  "title": "Solution: Adding Button Size Variants and Controls (الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ass-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحجم الافتراضي في توقيع المكوّن؟",
+      "options": [
+        "`small`",
+        "`medium`",
+        "`extra-small`",
+        "`large`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«export const Button = ({ variant = 'primary', size»"
+    },
+    {
+      "id": "ass-clsx",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي دالة تدمج أصناف الأنماط؟",
+      "options": [
+        "`twMerge`",
+        "`cva`",
+        "`styled`",
+        "`clsx`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«return <button className={clsx(»"
+    }
+  ]
+}

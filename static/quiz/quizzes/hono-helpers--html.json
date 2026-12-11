@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/html",
+  "title": "html Helper (مساعد `html`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "raw-escape",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث للقيم المُقحمة في html عند استخدام raw()؟",
+      "options": [
+        "تُحوَّل إلى HtmlEscapedString قبل الإدراج",
+        "تُهرَّب تلقائيًا كما في JSX دون حاجة إلى خطوة أخرى",
+        "تُحذف من المخرجات إن احتوت على وسوم HTML",
+        "تُعرض كما هي، فعليك تهريب السلاسل النصية بنفسك"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«باستخدام raw()، سيتم عرض المحتوى كما هو. عليك تهريب (escape) هذه السلاسل النصية بنفسك»، ولذلك تُمرَّر القيم غير الموثوقة بحذر."
+    },
+    {
+      "id": "html-component",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يمكن استخدام html كمكوّن وظيفي كامل؟",
+      "options": [
+        "لأنه يعيد HtmlEscapedString",
+        "لأنه يسجّل نفسه مكوّنًا في JSX عند الاستيراد",
+        "لأنه يحوّل القالب إلى عنصر DOM عند التصيير",
+        "لأنه يمنع الاقتباس فيستغني عن memo"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«منذ html يعيد HtmlEscapedString، ويمكنه العمل كمكوّن كامل الوظائف دون استخدام JSX»، كما في مكوّن Footer الذي يعيد قالب html."
+    },
+    {
+      "id": "inline-script",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تُدرج سكربتًا مضمّنًا في JSX دون dangerouslySetInnerHTML؟",
+      "options": [
+        "بتمرير السكربت إلى خاصية script في c.html",
+        "بإقحام قالب html داخل JSX فلا يُهرَّب المحتوى",
+        "بتضمين السكربت في ملف خارجي وتحميله بـ src",
+        "بكتابة السكربت نصًا عاديًا ثم استدعاء raw عليه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المثال يُقحم قالب html داخل head في JSX، والتعليق يوضح «No need to use dangerouslySetInnerHTML»."
+    },
+    {
+      "id": "html-vs-memo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نصيحة الصفحة بخصوص memo عند بناء مكوّنات ثابتة؟",
+      "options": [
+        "الاستغناء عن html والاعتماد على JSX وحده",
+        "استخدام memo دائمًا مع html لتفادي إعادة التصيير",
+        "استخدام raw بدلًا من memo لكل مكوّن",
+        "استخدام html لتسريع العملية بدلًا من memo"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استخدم html لتسريع العملية بدلًا من memo»، لأن القالب النصي أخف من عناصر JSX في هذا الموضع."
+    }
+  ]
+}

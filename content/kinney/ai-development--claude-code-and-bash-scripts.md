@@ -1,5 +1,5 @@
 ---
-title: "Claude Code وسكربتات Bash"
+title: "Claude Code and Bash Scripts (Claude Code وسكربتات Bash)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-and-bash-scripts"
 ---

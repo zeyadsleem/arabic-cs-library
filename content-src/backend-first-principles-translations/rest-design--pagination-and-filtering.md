@@ -1,5 +1,5 @@
 ---
-title: "الترقيم والترتيب والتصفية"
+title: "Pagination, sorting, filtering and custom actions (الترقيم والترتيب والتصفية)"
 ---
 
 ## Do not send everything again (لا تعيد كل شيء)

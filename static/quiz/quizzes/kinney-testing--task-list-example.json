@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/task-list-example",
+  "title": "Building a Task List with Vitest (بناء قائمة مهام باستخدام Vitest)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tle-step1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في تنفيذ التطبيق؟",
+      "options": [
+        "إنشاء مكوّن `ToDoList`",
+        "كتابة اختبار اللقطة قبل بناء أيّ مكوّن",
+        "إعداد Vitest وربطه بخطّ التكامل المستمر",
+        "بينما تبدأ الخطوة الأولى بتثبيت مكتبة `dom-testing-library`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تنفيذ التطبيق بالتطوير المدفوع بالاختبارات 1. إنشاء مكوّن ToDoList»"
+    },
+    {
+      "id": "tle-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التطبيق الذي يُبنى؟",
+      "options": [
+        "جدول فواتير بـReact وVitest مع استعلامات",
+        "قائمة مهام بـReact وVitest",
+        "بينما يُبنى تطبيق طقس يستهلك واجهة برمجية خارجية",
+        "حقل إدخال مركّب بـReact وVitest دون استعلامات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«في هذا الدليل سنبني تطبيق **قائمة مهام** باستخدام **TDD (التطوير المدفوع بالاختبارات)** مع **React** و**Vitest**، إطار اختبار JavaScript حديث.»"
+    }
+  ]
+}

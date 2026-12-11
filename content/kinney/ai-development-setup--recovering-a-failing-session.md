@@ -1,5 +1,5 @@
 ---
-title: "استعادة جلسة فاشلة"
+title: "Recovering a Failing Session (استعادة جلسة فاشلة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/recovering-a-failing-session"
 ---

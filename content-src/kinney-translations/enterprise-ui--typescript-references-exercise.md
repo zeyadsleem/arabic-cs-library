@@ -1,5 +1,5 @@
 ---
-title: "التمرين 5: مراجع TypeScript"
+title: "Exercise 5: TypeScript References (التمرين 5: مراجع TypeScript)"
 ---
 
 ## What you're doing (ما الذي تفعله)

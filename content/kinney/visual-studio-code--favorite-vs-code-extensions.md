@@ -1,5 +1,5 @@
 ---
-title: "جولة في الإضافات"
+title: "A Tour of Extensions (جولة في الإضافات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/favorite-vs-code-extensions"
 ---

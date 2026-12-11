@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/writing-your-first-iam-policy",
+  "title": "Writing Your First IAM Policy (كتابة أول سياسة IAM لك)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pol-ver",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نسخة مستند السياسة الحالية والوحيدة المستخدمة؟",
+      "options": [
+        "`2016-05-01`",
+        "`2008-10-17`",
+        "`2012-10-17`",
+        "`2020-01-01`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والنسخة الحالية (والعملية الوحيدة) هي `2012-10-17`.»"
+    },
+    {
+      "id": "pol-listb",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي مستوى يعمل `s3:ListBucket`؟",
+      "options": [
+        "على التوزيع في CloudFront",
+        "على bucket ARN لا على objects داخله",
+        "على الحساب كله بلا تحديد",
+        "على object ARN لكل كائن على حدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«`s3:ListBucket` يعمل على bucket ARN، لا على objects داخله.»"
+    }
+  ]
+}

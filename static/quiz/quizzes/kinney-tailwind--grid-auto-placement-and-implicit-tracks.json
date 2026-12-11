@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-auto-placement-and-implicit-tracks",
+  "title": "Auto-Placement and Implicit Tracks (الوضع التلقائي والمسارات الضمنية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gap-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تتحكّم أدوات هذه الصفحة؟",
+      "options": [
+        "محاذاة العناصر داخل مناطق الشبكة المسمّاة صراحةً",
+        "ترتيب الأعمدة أبجديًّا بحسب أسماء مناطق الشبكة",
+        "الوضع التلقائي للعناصر ومقاسات المسارات الضمنية",
+        "ألوان الأعمدة والصفوف وحدودها الداخلية عند التصيير"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يوفّر Tailwind CSS أدوات للتحكّم في كيفية وضع عناصر grid تلقائيًا وفي تحديد مقاسات المسارات الضمنية عندما تحتاج الشبكة إلى إنشاء صفوف أو أعمدة»"
+    },
+    {
+      "id": "gap-gap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما قيمة `gap` في المثال؟",
+      "options": [
+        "`gap-4`",
+        "`gap-6`",
+        "`gap-2`",
+        "`gap-8`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«class=\"grid auto-rows-[minmax(200px,auto)] grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-4»"
+    }
+  ]
+}

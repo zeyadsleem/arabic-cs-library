@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/test-runner",
+  "title": "Setting Up a Test Runner (إعداد مشغّل اختبارات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لك Storybook فعله بدوال التشغيل؟",
+      "options": [
+        "حذفها كلها من ملفّ القصص بعد كلّ تشغيل ناجح",
+        "توليدها تلقائيًّا من القصص كلها في كلّ تشغيل",
+        "ترجمتها إلى لغات أخرى في المشروع بأكمله تلقائيًّا",
+        "تشغيلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يتيح لك Storybook أن تأخذ [دوال التشغيل (Play functions)](https://stevekinney.com/courses/storybook/play-functions) وتشغّلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه منها.»"
+    },
+    {
+      "id": "tr-script",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ينبغي إضافته لتشغيل الاختبارات؟",
+      "options": [
+        "ملف MDX للقصص",
+        "سكربت إلى `package.json`",
+        "ملحق جديد للوحة",
+        "قاعدة بيانات للاختبار"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بدلًا من ذلك، يمكنك — بل ينبغي لك — إضافة سكربت إلى `package.json` لتشغيل الاختبارات.»"
+    }
+  ]
+}

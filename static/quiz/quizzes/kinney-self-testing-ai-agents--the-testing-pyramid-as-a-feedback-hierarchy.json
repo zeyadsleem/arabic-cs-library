@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/the-testing-pyramid-as-a-feedback-hierarchy",
+  "title": "The Testing Pyramid (هرم الاختبارات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tph-speed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف سيمرّ الكاتب على الدرس؟",
+      "options": [
+        "بالتفصيل الكامل",
+        "بمثالين فقط",
+        "لن يمر عليه",
+        "بسرعة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«سأمرّ على هذا الدرس بسرعة. إذا أردت المعالجة الكاملة لـpyramid الاختبارات من المبادئ الأولى»"
+    },
+    {
+      "id": "tph-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المطلوب قبل صباح Playwright المكثّف؟",
+      "options": [
+        "أن يكون لدى الجميع النموذج الذهني نفسه للهرم",
+        "أن تُحذف الاختبارات القديمة من الحزمة أولًا",
+        "أن تُكتب كل الاختبارات قبل بدء الصباح",
+        "أن يُنشر التطبيق على الإنتاج قبل الصباح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ما أريده هو أن يكون لدينا جميعًا النموذج الذهني نفسه للهرم قبل أن نبدأ صباح [Playwright]»"
+    }
+  ]
+}

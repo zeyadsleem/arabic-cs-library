@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-only-scan/index",
+  "title": "Index-Only Scan (مسح الفهرس فقط)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-ios-pg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "منذ أيّ إصدارٍ تدعم PostgreSQL مسح الفهرس فقط؟",
+      "options": [
+        "16",
+        "12",
+        "8.4",
+        "9.2"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أما قاعدة بيانات PostgreSQL فتدعمها منذ [الإصدار 9.2»"
+    },
+    {
+      "id": "gl-ios",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسح الفهرس فقط؟",
+      "options": [
+        "مسح الجدول بأكمله",
+        "مسح الفهرس بأكمله بترتيبه",
+        "مسح معاكس",
+        "مسح فهرس بلا وصول لاحق إلى الجدول"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«**Index-Only Scan (مسح الفهرس فقط)** هو مسح فهرس بلا وصول لاحق إلى الجدول — أي الوصول إلى الفهرس وحده.»"
+    }
+  ]
+}

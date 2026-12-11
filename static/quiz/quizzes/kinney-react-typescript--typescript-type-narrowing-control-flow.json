@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-type-narrowing-control-flow",
+  "title": "Type Narrowing and Control Flow (تضييق الأنواع وتحليل تدفّق التحكم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tnc-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُشبَّه TypeScript في تتبّع الشروط؟",
+      "options": [
+        "بمساعد ذكي يتابعك أثناء كتابة الشروط",
+        "بينما بمحرّر يقترح أسماء المتغيّرات",
+        "بمفتّش يمنع كتابة الشروط المعقّدة",
+        "بمترجم يعيد كتابة الشروط تلقائيًّا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمتلك TypeScript قدرة مذهلة على فهم منطق شيفرتك وتضييق الأنواع بناءً على الفحوص التي تجريها.»"
+    },
+    {
+      "id": "tnc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تضييق الأنواع؟",
+      "options": [
+        "أن يصقل TypeScript نوعًا ليصبح أكثر تحديدًا بناءً على تدفّق التحكم",
+        "بينما أن يمنع TypeScript تعديل النوع بعد تعريفه",
+        "أن يحوّل TypeScript النوع إلى `any` عند الغموض",
+        "أن يحذف TypeScript الأنواع غير المستعملة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تضييق الأنواع هو أن يصقل TypeScript نوعًا ليصبح أكثر تحديدًا بناءً على تدفّق التحكم في الشيفرة.»"
+    }
+  ]
+}

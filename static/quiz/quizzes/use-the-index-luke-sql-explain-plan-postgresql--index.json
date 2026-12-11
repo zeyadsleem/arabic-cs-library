@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql/index",
+  "title": "PostgreSQL (قاعدة بيانات PostgreSQL)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-versions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "على أيّ إصدارات PostgreSQL تنطبق الطرق الموصوفة؟",
+      "options": [
+        "9.6 وما قبله",
+        "12 وما بعده",
+        "جميع الإصدارات",
+        "10 فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تنطبق الطرق الموصوفة في هذا القسم على PostgreSQL 12 وما بعده.»"
+    }
+  ]
+}

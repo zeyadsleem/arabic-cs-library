@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-testing-scalability-system-load/index",
+  "title": "Performance Impacts of System Load (آثار حِمل النظام في الأداء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "load-predinfo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يصعب أحياناً التحقق من الاستخدام الأمثل للفهرس؟",
+      "options": [
+        "لأن الإحصاءات لا توجد",
+        "لأن الفهرس يُحذف تلقائياً",
+        "لأن معلومات المُسندات كثيراً ما تكون مخفية جيداً",
+        "لأن خطط التنفيذ لا تُسجَّل في السجل عند التنفيذ"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فكثيراً ما تكون **predicate information (معلومات المُسندات)** مخفية جيداً بحيث يجب البحث عنها تحديداً للتحقق من الاستخدام»"
+    },
+    {
+      "id": "load-hover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعرض SQL Server Management Studio معلومات المُسندات؟",
+      "options": [
+        "في سجل الأخطاء",
+        "في نافذة منفصلة دائمة على الشاشة دائمًا",
+        "كتلميح عند تمرير مؤشر الفأرة فوق عملية الفهرس",
+        "لا يعرضها إطلاقاً"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا يعرض SQL Server Management Studio **predicate information (معلومات المُسندات)** إلا كتلميح عند تمرير مؤشر الفأرة»"
+    }
+  ]
+}

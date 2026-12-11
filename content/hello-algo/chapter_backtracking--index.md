@@ -1,5 +1,5 @@
 ---
-title: "التتبّع الرجعي"
+title: "Backtracking (التتبّع الرجعي)"
 book: hello-algo
 chapter: chapter_backtracking
 slug: index

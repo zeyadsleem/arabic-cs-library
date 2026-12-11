@@ -1,5 +1,5 @@
 ---
-title: "الوسيط والمصادقة والتسجيل في tRPC"
+title: "Middleware and Authentication with tRPC (الوسيط والمصادقة والتسجيل في tRPC)"
 ---
 
 ### Middleware for auth and logging (وسيط للمصادقة والتسجيل)

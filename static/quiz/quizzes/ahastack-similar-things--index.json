@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/similar-things/index",
+  "title": "هل هو مثل Hotwire أو Livewire؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/similar-things/index//shared-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة المشتركة بين هذه الحزم؟",
+      "options": [
+        "استخدام JSON في كل الاتصالات",
+        "HTML عبر الشبكة",
+        "بناء الواجهة كاملة في المتصفّح",
+        "الاعتماد على إطار Rails وحده"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فكرة مشتركة: «أفكار متشابهة، نعم، «HTML عبر الشبكة»، لكن حزمًا تقنية مختلفة»"
+    },
+    {
+      "id": "/book/ahastack/similar-things/index//backend-choice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط الوحيد على الخادم في حزمة AHA؟",
+      "options": [
+        "أن يعمل على Cloudflare فقط",
+        "أن يُعرّض بعض HTML",
+        "أن يستخدم قاعدة D1",
+        "أن يكون مكتوبًا بلغة JavaScript"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شرط واحد: «المهم أن الخادم يُعرّض بعض HTML، وأن يكون ممتعًا لك. هذا هو الشرط الوحيد»"
+    },
+    {
+      "id": "/book/ahastack/similar-things/index//swappable",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن استبدال أجزاء الحزمة؟",
+      "options": [
+        "نعم، لكن بشرط البقاء على Astro",
+        "نعم، قابلة للاستبدال",
+        "لا، إلا إذا كنت تستخدم Rails",
+        "لا، فالحزمة متكاملة لا تُجزّأ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "قابلة للاستبدال: «حتى الأجزاء الأخرى يمكن استبدالها»"
+    },
+    {
+      "id": "/book/ahastack/similar-things/index//alternatives",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما البديل المذكور لـ htmx؟",
+      "options": [
+        "Hotwire أو Livewire",
+        "Flask أو Django",
+        "React أو Svelte",
+        "Alpine AJAX"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "بدائل: «ألا يعجبك htmx؟ استخدم Alpine AJAX أو Unpoly»"
+    }
+  ]
+}

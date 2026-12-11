@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى طلبات Express"
+title: "Adding Types to Express Requests (إضافة الأنواع إلى طلبات Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/adding-types-to-express"
 ---

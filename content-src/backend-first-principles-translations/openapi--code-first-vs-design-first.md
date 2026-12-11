@@ -1,5 +1,5 @@
 ---
-title: "code-first أم design-first: أيّهما يسبق الآخر"
+title: "Generated clients, both directions (code-first أم design-first: أيّهما يسبق الآخر)"
 ---
 
 ## The question every team starts with (السؤال الذي يبدأ به كل فريق)

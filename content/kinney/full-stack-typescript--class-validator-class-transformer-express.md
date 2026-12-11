@@ -1,5 +1,5 @@
 ---
-title: "التحقق بالأصناف وتحويل الكائنات"
+title: "Class Validator and Class Transformer (التحقق بالأصناف وتحويل الكائنات)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/class-validator-class-transformer-express"
 ---

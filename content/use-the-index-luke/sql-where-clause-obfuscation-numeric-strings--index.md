@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/numeric-strings
 ---
 
-السلاسل الرقمية (numeric strings) أرقام مخزّنة في أعمدة نصية. ورغم أنها ممارسة سيئة للغاية، فإنها لا تجعل الفهرس عديم الفائدة تلقائياً إذا عاملتها باستمرار كسلسلة:
+**numeric strings (السلاسل الرقمية)** أرقام مخزّنة في أعمدة نصية. ورغم أنها ممارسة سيئة للغاية، فإنها لا تجعل الفهرس عديم الفائدة تلقائياً إذا عاملتها باستمرار كسلسلة:
 
 ```sql
 SELECT ...
@@ -12,7 +12,7 @@ SELECT ...
  WHERE numeric_string = '42'
 ```
 
-بالطبع يمكن لهذه العبارة استخدام فهرس على `NUMERIC_STRING`. لكن إذا قارنتها باستخدام رقم، فلن تستطيع قاعدة البيانات (database) بعد ذلك استخدام هذا الشرط كـ[مُسند وصول](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index).
+بالطبع يمكن لهذه العبارة استخدام فهرس على `NUMERIC_STRING`. لكن إذا قارنتها باستخدام رقم، فلن تستطيع **database (قاعدة بيانات)** بعد ذلك استخدام هذا الشرط كـ[**access predicate (مُسند وصول)**](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index).
 
 ```sql
 SELECT ...
@@ -20,7 +20,7 @@ SELECT ...
  WHERE numeric_string = 42
 ```
 
-لاحظ علامات الاقتباس الناقصة. ورغم أن بعض قواعد البيانات تُصدر خطأ (مثل PostgreSQL)، فإن قواعد بيانات كثيرة تضيف مجرد تحويل نوع ضمني.
+لاحظ علامات الاقتباس الناقصة. ورغم أن بعض قواعد البيانات تُصدر خطأ (مثل PostgreSQL)، فإن قواعد بيانات كثيرة تضيف مجرد **implicit type conversion (تحويل نوع ضمني)**.
 
 ```sql
 SELECT ...

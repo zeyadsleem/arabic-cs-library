@@ -1,5 +1,5 @@
 ---
-title: "تمرين 1: التركيب وقت التشغيل"
+title: "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/runtime-composition-exercise"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "محاكاة الطرق المدمجة والتجسس عليها (Mocking and Spying on Built-in Methods)"
+title: "Mocking and Spying on Built-in Methods (محاكاة الطرق المدمجة والتجسس عليها)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mock-spy-secret-input-example"
 ---

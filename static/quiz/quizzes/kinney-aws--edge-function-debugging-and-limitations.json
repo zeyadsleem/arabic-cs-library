@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/edge-function-debugging-and-limitations",
+  "title": "Debugging and Limitations (تصحيح دوال الحافة وقيودها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dbg-tokyo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تظهر سجلات دالة Lambda@Edge التي أطلقها مستخدم في طوكيو؟",
+      "options": [
+        "في مجموعة سجلات CloudWatch في `ap-northeast-1`",
+        "لا تظهر إطلاقًا في أي منطقة",
+        "في `us-east-1` حيث تُنشر الدالة دائمًا",
+        "في `eu-west-2` الأقرب للحساب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإذا أطلق مستخدم في طوكيو دالتك، ظهرت السجلات في مجموعة سجلات CloudWatch في `ap-northeast-1`.»"
+    },
+    {
+      "id": "dbg-east",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني ألا ترى سجلات في `us-east-1` أثناء تصحيح دالة Lambda@Edge؟",
+      "options": [
+        "أن الدالة معطّلة أو غير منشورة",
+        "أن السجلات حُذفت بعد 90 يومًا",
+        "أن النشر فشل في منطقة الحافة ولم يكتمل نشره في أي منطقة بعد",
+        "أمر متوقّع لأن السجلات تُكتب في المنطقة التي أُطلقت فيها الدالة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«إذا كنت تصحّح دالة Lambda@Edge ولا ترى سجلات في `us-east-1`، فهذا متوقّع.»"
+    }
+  ]
+}

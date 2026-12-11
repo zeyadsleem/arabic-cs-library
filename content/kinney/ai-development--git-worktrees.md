@@ -1,5 +1,5 @@
 ---
-title: "أشجار عمل Git"
+title: "Git Worktrees (أشجار عمل Git)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/git-worktrees"
 ---

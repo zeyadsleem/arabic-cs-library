@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-dml/index",
+  "title": "SQL Server Scripts for “Insert, Delete and Update” (سكربتات SQL Server لـ«الإدراج والحذف والتحديث»)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-dml",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم استعلامًا يعرض أرقام أقسام الإدراج والحذف والتحديث؟",
+      "options": [
+        "لا استعلامات",
+        "استعلامان",
+        "استعلام واحد",
+        "ثلاثة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    }
+  ]
+}

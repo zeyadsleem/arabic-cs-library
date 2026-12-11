@@ -1,5 +1,5 @@
 ---
-title: "اختبار عقود الـ API (API Contract Testing)"
+title: "API Contract Testing (اختبار عقود الـ API)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/api-contract-testing"
 ---

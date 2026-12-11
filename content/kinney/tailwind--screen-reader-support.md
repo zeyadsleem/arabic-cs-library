@@ -1,5 +1,5 @@
 ---
-title: "دعم قارئات الشاشة"
+title: "Screen Reader Support (دعم قارئات الشاشة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/screen-reader-support"
 ---

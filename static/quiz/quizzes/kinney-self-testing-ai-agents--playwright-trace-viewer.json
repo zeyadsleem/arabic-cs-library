@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-trace-viewer",
+  "title": "The Playwright Trace Viewer (عارض تتبّع Playwright)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ptv-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عن ماذا هذا الدرس؟",
+      "options": [
+        "تشغيل الأداة نفسها وتسجيل التتبّعات وفتحها",
+        "تشخيص التتبّع وإصلاح الاختبارات المتذبذبة",
+        "النشر والمراقبة بعد الإصدار في الإنتاج",
+        "كتابة الاختبارات وتشغيلها في التكامل المستمر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والدرس التالي [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) عن التشخيص. أما هذا الدرس فعن تشغيل الأداة نفسها»"
+    },
+    {
+      "id": "ptv-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يُنصح بتسجيل التتبّع دائمًا؟",
+      "options": [
+        "لأنه يحذف الاختبارات",
+        "لأنه بطيء في التحميل فقط",
+        "لأنه لا يعمل في CI",
+        "لأن تسجيل التتبّع ليس مجانيًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ذلك يسجّل تتبّعات لكل اختبار في التشغيل. وهو رائع حين تصحّح شيئًا واحدًا بنشاط. وهو سيئ كخيار افتراضي دائم لأن تسجيل التتبّع ليس مجانيًا.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "نقل حلقة Shelf إلى تقنية أخرى"
+title: "Porting the Shelf Loop to Another Stack (نقل حلقة Shelf إلى تقنية أخرى)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack"
 ---

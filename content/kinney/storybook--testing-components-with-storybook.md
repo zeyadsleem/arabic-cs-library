@@ -1,5 +1,5 @@
 ---
-title: "اختبار المكوّنات"
+title: "Testing Components (اختبار المكوّنات)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/testing-components-with-storybook"
 ---

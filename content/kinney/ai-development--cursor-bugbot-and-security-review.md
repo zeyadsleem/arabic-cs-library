@@ -1,5 +1,5 @@
 ---
-title: "Bugbot والمراجعة الأمنية"
+title: "Bugbot and Security Review (Bugbot والمراجعة الأمنية)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-bugbot-and-security-review"
 ---

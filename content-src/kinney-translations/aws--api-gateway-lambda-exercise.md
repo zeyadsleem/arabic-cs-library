@@ -1,5 +1,5 @@
 ---
-title: "تمرين: بناء API باستخدام API Gateway وLambda"
+title: "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)"
 ---
 
 ستبني API كاملة من الصفر — HTTP API في API Gateway بمسارين، كل منهما موصول بدالة Lambda، مع إعداد CORS كي يستطيع تطبيق React استدعاءها. وبحلول نهاية هذا التمرين، سيكون لديك API عاملة تقبل طلبات GET وPOST وتُرجع استجابات JSON إلى واجهتك الأمامية.

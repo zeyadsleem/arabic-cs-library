@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/index",
+  "title": "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "verify-user",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تتحقق من المستخدم بمنطقك في basicAuth؟",
+      "options": [
+        "بخيار verifyUser، وإرجاع true يعني أنه مقبول",
+        "بتركيب الوسيط مرتين لكل مستخدم",
+        "بتمرير دالة بدل كلمة المرور في الخيار password",
+        "بضبط hashFunction على دالة المقارنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا أردت التحقق من المستخدم بنفسك، فحدِّد verifyUser خيار؛ إرجاع true يعني أنه مقبول»، كما في المثال الذي يقارن باسم مستخدم وكلمة مرور ثابتين."
+    },
+    {
+      "id": "on-auth-success",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما فائدة onAuthSuccess؟",
+      "options": [
+        "إعادة توجيه المستخدم إلى صفحة أخرى",
+        "تعيين متغيرات السياق بعد النجاح",
+        "تسجيل محاولات الدخول الفاشلة",
+        "توليد كلمة مرور جديدة عند أول دخول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«دالة استدعاء (callback) تُستدعى بعد المصادقة الناجحة. يتيح لك هذا تعيين متغيرات السياق أو تنفيذ تأثيرات جانبية دون إعادة تحليل ترويسة Authorization»، كما في c.set('username', username)."
+    },
+    {
+      "id": "multi-users",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تعرّف عدة مستخدمين في وسيط واحد؟",
+      "options": [
+        "بتمرير مصفوفة من الأزواج في الخيار token",
+        "بتكرار الوسيط على المسار نفسه لكل مستخدم",
+        "بالكائن الأول ثم كائنات المستخدمين",
+        "بتمرير كائن فيه مفتاح users وقائمة الأسماء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المثال يمرّر الكائن الأول وفيه realm ثم كائنات username وpassword للمستخدمين الآخرين، والتعليقات تنبّه إلى «Cannot redefine other params here» أي أن الخيارات تُعرَّف في الأول وحده."
+    },
+    {
+      "id": "realm-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يوصف realm في خيارات الوسيط؟",
+      "options": [
+        "عنوان الصفحة التي يُعاد التوجيه إليها",
+        "نطاق المسارات التي تُطبَّق عليها المصادقة",
+        "اسم نطاق المجال في ترويسة التحدي",
+        "اسم ملف تعريف الارتباط الذي تُحفظ فيه الجلسة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "realm: «اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة»، وقيمته الافتراضية Secure Area."
+    }
+  ]
+}

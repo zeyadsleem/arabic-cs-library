@@ -1,5 +1,5 @@
 ---
-title: "تحسين الصور والأصول لـ React"
+title: "Image & Asset Optimization for React (تحسين الصور والأصول لـ React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/image-and-asset-optimization"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/hooks",
+  "title": "Hooks (الخطّافات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hks-exit2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الطريقة الأخرى للحجب غير طباعة قرار JSON والخروج بـ `0`؟",
+      "options": [
+        "الخروج بالرمز `2`",
+        "طباعة تحذير",
+        "كتابة ملف",
+        "الخروج بالرمز `1`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وكل شيء آخر، بما في ذلك حدث JSON مشوّه أو `jq` غير موجود، يُحجب بالخروج بـ `2`.»"
+    },
+    {
+      "id": "hks-timeout",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المدة الافتراضية لمعظم خطّافات الأوامر؟",
+      "options": [
+        "1.5 ثانية",
+        "60 ثانية",
+        "600 ثانية",
+        "30 ثانية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ومعظم خطّافات الأوامر مدتها الافتراضية 600 ثانية، أما `UserPromptSubmit` و`PreModelSwitch` فمدتهما الافتراضية 30، و`SessionEnd` مدته الافتراضية 1.5 مع ميزانية تنفيذ مشتركة.»"
+    }
+  ]
+}

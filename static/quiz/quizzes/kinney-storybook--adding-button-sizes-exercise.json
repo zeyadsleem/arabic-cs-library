@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/adding-button-sizes-exercise",
+  "title": "Adding Button Sizes (إضافة أحجام الأزرار)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ase-sizes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم حجمًا للأزرار في نظام التصميم؟",
+      "options": [
+        "أربعة",
+        "ستة",
+        "خمسة",
+        "ثلاثة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن أن تأتي الأزرار بكل الأشكال والأحجام؛ والأزرار في نظام التصميم لدينا تأتي بأربعة أحجام—`extra-small`، و`small`، و`medium`، و`large` —حيث `medium` هو الحجم الافتراضي.»"
+    },
+    {
+      "id": "ase-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حجم هو الافتراضي؟",
+      "options": [
+        "`extra-small`",
+        "`medium`",
+        "`large`",
+        "`small`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«عندما تكون مستعدًا، يمكننا أن نمضي معًا في [حل](https://stevekinney.com/courses/storybook/adding-button-sizes-solution).»"
+    }
+  ]
+}

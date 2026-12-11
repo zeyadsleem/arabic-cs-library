@@ -1,5 +1,5 @@
 ---
-title: "أنواع المكوّنات المركّبة والخانات"
+title: "Compound Components and Slots Typing (أنواع المكوّنات المركّبة والخانات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/compound-components-and-slots-typing"
 ---

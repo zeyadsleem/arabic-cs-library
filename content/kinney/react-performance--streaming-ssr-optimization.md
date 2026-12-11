@@ -1,5 +1,5 @@
 ---
-title: "تحسين التدفق في التصيير على الخادم (SSR)"
+title: "Streaming SSR Optimization (تحسين التدفق في التصيير على الخادم)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/streaming-ssr-optimization"
 ---

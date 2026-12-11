@@ -1,5 +1,5 @@
 ---
-title: "خُطّافات React مع TypeScript"
+title: "TypeScript React Hooks (خُطّافات React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-react-hooks"
 ---

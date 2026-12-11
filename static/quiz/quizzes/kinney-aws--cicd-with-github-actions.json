@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cicd-with-github-actions",
+  "title": "CI/CD with GitHub Actions (CI/CD باستخدام GitHub Actions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cicd-perms",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ الأذونات يجب أن تسمح بها السياسة في سير العمل؟",
+      "options": [
+        "`s3:*` على كل الموارد دون تحديد",
+        "لا أذونات مطلوبة لأن اتحاد OIDC يمنح صلاحيات الكتابة والإبطال تلقائيًا عند التشغيل",
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation`",
+        "`iam:*` فقط لتوليد المفاتيح"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تحقّق من أن السياسة تسمح بـ `s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation` على الموارد الصحيحة.»"
+    },
+    {
+      "id": "cicd-output",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعرض مخرَج `aws s3 sync`؟",
+      "options": [
+        "الشهادات المنتهية",
+        "قائمة التوزيعات",
+        "الملفات المرفوعة والمحذوفة",
+        "سجل الأخطاء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يعرض مخرجات `aws s3 sync` بما فيها الملفات المرفوعة والمحذوفة.»"
+    }
+  ]
+}

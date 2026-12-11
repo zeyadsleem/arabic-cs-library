@@ -1,5 +1,5 @@
 ---
-title: "يمكن أن تتدهور الفهارس"
+title: "Indexes Can Degenerate (يمكن أن تتدهور الفهارس)"
 lang: ar
 source: https://use-the-index-luke.com/sql/myth-directory/indexes-can-degenerate
 ---

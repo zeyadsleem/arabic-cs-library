@@ -1,5 +1,5 @@
 ---
-title: "ربط API Gateway بـ Lambda"
+title: "Connecting API Gateway to Lambda (ربط API Gateway بـ Lambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/connecting-api-gateway-to-lambda"
 ---

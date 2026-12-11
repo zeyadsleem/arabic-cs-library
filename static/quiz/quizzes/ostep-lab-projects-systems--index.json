@@ -1,0 +1,39 @@
+{
+  "id": "ostep/lab-projects-systems/index",
+  "title": "Laboratory: Projects (Systems) (المعمل: مشاريع الأنظمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lps-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُضاف المشاريع؟",
+      "options": [
+        "في موقع الجامعة",
+        "في ملف PDF",
+        "في مجلة",
+        "في مستودع ostep-projects على GitHub"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تُضاف المشاريع ببطء إلى https://github.»"
+    },
+    {
+      "id": "lps-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مشروعًا يُنجز عادةً في فصل دراسي مدته 15 أسبوعًا؟",
+      "options": [
+        "خمسة عشر",
+        "نحو ستة أو سبعة",
+        "عشرة",
+        "اثنان"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ننجز عادةً نحو ستة أو سبعة مشاريع في فصل دراسي مدته 15 أسبوعًا، أي مشروعًا كل أسبوعين تقريبًا.»"
+    }
+  ]
+}

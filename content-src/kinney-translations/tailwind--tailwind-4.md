@@ -1,5 +1,5 @@
 ---
-title: "الفروق في Tailwind 4"
+title: "Differences In Tailwind 4 (الفروق في Tailwind 4)"
 ---
 
 Tailwind 4 إعادة كتابة كاملة للأُطر من الأساس.

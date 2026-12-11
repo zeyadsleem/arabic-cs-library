@@ -1,5 +1,5 @@
 ---
-title: "التنظيف وإزالة كل شيء"
+title: "Cleanup and Teardown (التنظيف وإزالة كل شيء)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cleanup-and-teardown"
 ---

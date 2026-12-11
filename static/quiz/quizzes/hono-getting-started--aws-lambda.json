@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/aws-lambda",
+  "title": "AWS Lambda",
+  "version": 1,
+  "questions": [
+    {
+      "id": "binary-base64",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تُعاد البيانات الثنائية من تطبيق Hono على AWS Lambda؟",
+      "options": [
+        "بإضافة ترويسة isBase64Encoded: true إلى الاستجابة صراحةً",
+        "بضبط Content-Type ثنائي فيُرمّز Hono الجسم base64",
+        "بتمرير الجسم كسلسلة نصية بعد ترميزه يدويًا في المعالج",
+        "بإرجاع ArrayBuffer كما هو، لأن Lambda يفكّ ترميزه بنفسه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بمجرد تعيين النوع الثنائي إلى Content-Type الترويسة، يُرمّز Hono البيانات تلقائيًا إلى base64»، فتكفي ترويسة مثل image/png مع c.body(buffer)."
+    },
+    {
+      "id": "stream-handle",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الذي يلزم لبث استجابة من تطبيق Hono على Lambda؟",
+      "options": [
+        "streamHandle بدل handle مع RESPONSE_STREAM",
+        "تمرير كائن WritableStream كوسيط ثالث إلى app.fetch",
+        "handle كما هو، لأن البث يعمل تلقائيًا في كل استجابات Hono",
+        "استدعاء awslambda.streamifyResponse داخل كل معالج بنفسك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك تحقيق استجابة البث التقليدية لـ Hono باستخدام streamHandle بدلًا من handle»، مع تغيير وضع الاستدعاء إلى RESPONSE_STREAM في رابط الدالة."
+    },
+    {
+      "id": "env-bindings",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تصل إلى حدث Lambda وسياقه داخل المعالج؟",
+      "options": [
+        "باستيراد الحدث مباشرة من @hono/aws-lambda داخل المعالج",
+        "بربط LambdaEvent وLambdaContext ثم قراءة c.env",
+        "بقراءة c.req.raw.event وc.req.raw.context من الطلب الخام",
+        "بتمريرهما إلى app.request كوسيطين ثالث ورابع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يمكنك الوصول إلى أحداث (Events) وسياق (Context) AWS Lambda عن طريق ربط LambdaEvent, LambdaContext النوع وباستخدام c.env»، ومنه c.env.event.requestContext."
+    },
+    {
+      "id": "lambda-node",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أقل إصدار Node.js يعمل عليه Hono على AWS Lambda كما تذكر الصفحة؟",
+      "options": [
+        "لا يشترط إصدارًا محددًا من Node.js",
+        "Node.js 16 أو أحدث",
+        "Node.js 20 أو أحدث حصرًا",
+        "Node.js 18 أو أحدث"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يعمل Hono على AWS Lambda مع بيئة Node.js 18+»، وفي مثال CDK يُستخدم runtime من نوع NODEJS_22_X."
+    }
+  ]
+}

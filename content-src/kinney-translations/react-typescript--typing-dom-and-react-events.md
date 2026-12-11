@@ -1,5 +1,5 @@
 ---
-title: "نمطجة أحداث DOM وأحداث React"
+title: "Typing DOM and React Events (نمطجة أحداث DOM وأحداث React)"
 ---
 
 معالجة الأحداث هي المكان الذي تلتقي فيه React بفوضى تفاعل المستخدم — النقرات وضغطات المفاتيح وإرسال النماذج وكل الفوضى التي تجعل تطبيقات الويب تبدو حيّة. يمكن لـ TypeScript مساعدتك في ترويض هذا التعقيد عبر نمطجة دقيقة لمعالِج الأحداث، لكن ذلك فقط إن كنت تعرف أي الأنواع تستخدم ومتى. لنستكشف كيف تنمّط أحداث React بشكل صحيح فتعمل معالِجاتك على نحو يمكن التنبؤ به ويصبح محرّرك البرمجي حليفًا لك لا خصمًا.
@@ -759,7 +759,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 
 ## Diagnosing common issues (تشخيص المشكلات الشائعة)
 
-### «الخاصية غير موجودة على النوع EventTarget»
+### “Property does not exist on type ‘EventTarget’” («الخاصية غير موجودة على النوع EventTarget»)
 
 ```typescript
 // ❌ This will cause TypeScript errors

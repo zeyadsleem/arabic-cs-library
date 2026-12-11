@@ -1,5 +1,5 @@
 ---
-title: "React Query مع tRPC"
+title: "React Query TRPC (React Query مع tRPC)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/react-query-trpc"
 ---

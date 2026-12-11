@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/index",
+  "title": "Accepts Helper (مساعد `Accepts`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what-accepts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعيد الدالة accepts(c, {...})؟",
+      "options": [
+        "القيمة المناسبة من ترويسة Accept",
+        "قائمة كل القيم المذكورة في ترويسة Accept",
+        "ترويسة Accept كما وصلت دون تحليل",
+        "كائن Request كاملًا بعد تفكيك ترويسة Accept"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ accepts() تنظر الدالة إلى ترويسة Accept، مثل Accept-Encoding و Accept-Language، وتعيد القيمة المناسبة»، كما في مثال Accept-Language الذي يعيد en أو ja أو zh."
+    },
+    {
+      "id": "default-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة الخيار default في accepts؟",
+      "options": [
+        "القيمة التي تُعاد مع كل طلب بلا استثناء",
+        "القيمة الأولى في مصفوفة supports دائمًا",
+        "ما يُعاد إذا لم تتحقق أي قيمة",
+        "اسم الترويسة الافتراضية عند حذف header"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الخيارات: header ترويسة الهدف، وsupports «قيم الترويسة التي يدعمها تطبيقك»، وdefault «القيم الافتراضية» أي ما يُعاد عند عدم التحقق."
+    },
+    {
+      "id": "match-option",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما وظيفة الخيار match؟",
+      "options": [
+        "تعطيل المطابقة وإرجاع default دائمًا",
+        "دالة مطابقة مخصصة",
+        "ترتيب القيم المدعومة قبل المطابقة",
+        "تحديد اسم الترويسة التي تُقرأ منها القيمة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«دالة المطابقة المخصصة» أي (accepts: Accept[], config: acceptsConfig) => string، وتُستخدم عندما لا تكفي المطابقة الافتراضية."
+    },
+    {
+      "id": "accept-headers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي الترويسات يقبلها النوع AcceptHeader؟",
+      "options": [
+        "Accept وAccept-Language وAccept-Ranges",
+        "Content-Type وContent-Language وContent-Encoding",
+        "Authorization وCookie وUser-Agent",
+        "Cache-Control وVary وETag"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعريف AcceptHeader يضم Accept وAccept-Charset وAccept-Encoding وAccept-Language وAccept-Patch وAccept-Post وAccept-Ranges."
+    }
+  ]
+}

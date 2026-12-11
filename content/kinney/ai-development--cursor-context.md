@@ -1,5 +1,5 @@
 ---
-title: "السياق هو الملك"
+title: "Context is King (السياق هو الملك)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-context"
 ---

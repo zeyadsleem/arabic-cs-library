@@ -1,5 +1,5 @@
 ---
-title: "إنشاء توزيع CloudFront"
+title: "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)"
 ---
 
 لديك حاوية S3 تحتوي ملفات موقعك الثابت. الآن تحتاج إلى وضع شبكة توصيل محتوى (CDN) أمامها. وهذا يعني إنشاء **distribution (توزيع)** في CloudFront — المورد الذي يحدّد كيف تقدّم CloudFront محتواك للمستخدمين حول العالم.

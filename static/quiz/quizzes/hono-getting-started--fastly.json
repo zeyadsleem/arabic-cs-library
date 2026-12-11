@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/fastly",
+  "title": "`Fastly Compute`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fire-call",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يربط تطبيق Hono بـ Fastly Compute في المثال الأساسي؟",
+      "options": [
+        "باستدعاء buildFire(app) من hono/quick مباشرة",
+        "بتصدير app كـ export default كما في Cloudflare Workers",
+        "بتمرير app إلى Deno.serve داخل src/index.ts",
+        "باستدعاء fire(app) من @fastly/hono-fastly-compute"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الملف يستورد fire من @fastly/hono-fastly-compute ثم يستدعي fire(app) بعد تسجيل المسارات، فيتولى المحوّل ربط التطبيق بالمنصة."
+    },
+    {
+      "id": "why-not-quick",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يُستحسن استخدام Hono من hono لا من hono/quick مع fire؟",
+      "options": [
+        "لأن fire يجعل الموجّه يبني بياناته في مرحلة تهيئة التطبيق",
+        "لأن fire يحتاج موجّهًا من نوع PatternRouter وحده",
+        "لأن hono/quick لا يعمل إلا في بيئة تُهيَّأ فيها النسخة لكل طلب",
+        "لأن hono/quick لا يدعم المسارات ذات المعاملات على Fastly"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الملاحظة في الصفحة: عند استخدام fire على المستوى الأعلى «من المناسب استخدام Hono من 'hono' بدلاً من 'hono/quick'»، لأن fire يجعل الموجّه يبني بياناته أثناء التهيئة، وهو ما يناسب hono لا quick."
+    },
+    {
+      "id": "build-fire-bindings",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تصل إلى ارتباط مثل KV Store من داخل المعالج على Fastly؟",
+      "options": [
+        "بقراءتها من process.env بعد أن يعبّئها Fastly CLI",
+        "بتمرير أسماء الارتباطات إلى fire(app) كوسيط ثانٍ",
+        "باستيرادها من @fastly/hono-fastly-compute في كل معالج",
+        "بـ buildFire ثم تمرير fire.Bindings إلى Hono"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استورد buildFire بدلاً من fire»، وعرّف الارتباطات فيه مثل siteData: 'KVStore:site-data'، ثم استخدم fire.Bindings في نوع Env ليصل c.env.siteData."
+    },
+    {
+      "id": "fastly-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يعمل خادم التطوير المحلي لقالب Fastly؟",
+      "options": [
+        "8787",
+        "7676",
+        "3000",
+        "8080"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بعد npm run start «ادخل إلى http://localhost:7676 في متصفح الويب الخاص بك»."
+    }
+  ]
+}

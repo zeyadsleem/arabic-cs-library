@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/tailwind-oxide",
+  "title": "What Is Oxide? (ما هو Oxide؟)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "to-rust",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي لغة بُني Oxide؟",
+      "options": [
+        "Go",
+        "C++",
+        "Rust",
+        "JavaScript"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "محرّك Oxide الجديد في Tailwind «مبني بـ Rust»، وهو ما يفسّر سرعته مقارنة بالمحرّك السابق المكتوب بـ JavaScript."
+    },
+    {
+      "id": "to-parser",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يقارن محلّل CSS المخصص بـPostCSS؟",
+      "options": [
+        "لا يوجد محلّل",
+        "أسرع مرتين",
+        "بمثل سرعته",
+        "أبطأ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«**محلّل CSS مخصص:** أسرع مرتين»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-dynamic-columns",
+  "title": "Dynamic Columns (الأعمدة الديناميكية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gdc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "مع أي شيء يبسّط Tailwind العمل؟",
+      "options": [
+        "ألوان الشبكة وحدودها الداخلية عند لحظة التصيير",
+        "الأعمدة الديناميكية وخاصة الشبكات الفرعية",
+        "ترتيب العناصر بصريًّا داخل الشبكة دون تغيير الـDOM",
+        "المسافات بين الأعمدة والصفوف في الشبكات الثابتة العدد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يبسّط Tailwind CSS العمل مع الأعمدة الديناميكية، وخاصة مع الشبكات الفرعية، باستخدام أدواته الخاصة بـ grid.»"
+    },
+    {
+      "id": "b-sub",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قيمة لـ grid-template-columns تُعدّ مفتاحًا للتخطيطات المتداخلة المحاذاة؟",
+      "options": [
+        "inherit",
+        "subgrid",
+        "grid",
+        "auto"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تُعدّ قيمة `subgrid` الخاصة بـ `grid-template-columns` مفتاحًا للتخطيطات المتداخلة المحاذاة.»"
+    }
+  ]
+}

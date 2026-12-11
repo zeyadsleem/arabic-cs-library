@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/generating-types-from-open-api",
+  "title": "Generating Types from an OpenAPI Specification (توليد الأنواع من مواصفة OpenAPI)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "goa-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أداة تولّد أنواع TypeScript من مواصفة OpenAPI؟",
+      "options": [
+        "`openapi-typescript`",
+        "`zod-to-openapi`",
+        "`prisma-trpc-generator`",
+        "`orval`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدام [`openapi-typescript`](https://npm.im/openapi-typescript) لتوليد الأنواع»"
+    },
+    {
+      "id": "goa-zod",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نقول عن Zod بعد أن صارت لدينا الأنواع؟",
+      "options": [
+        "لا علاقة له بالأمر",
+        "يجب حذفه من الخادم",
+        "نحتاج إليه أكثر من قبل في كل نقطة نهاية",
+        "لم نعد نحتاج إليه لأن الأنواع تُولَّد من المواصفة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الآن وقد صارت لدينا الأنواع، يمكننا توليد عميل تلقائيًا. بل لم نعد نحتاج إلى Zod!»"
+    }
+  ]
+}

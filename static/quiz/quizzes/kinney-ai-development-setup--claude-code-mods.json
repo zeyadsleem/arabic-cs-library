@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/claude-code-mods",
+  "title": "Claude Code Mods (تعديلات Claude Code)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mods-test",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `claude plugin test`؟",
+      "options": [
+        "ينشر الإضافة إلى سجل الإضافات",
+        "يسجّل الدخول ويشغّل جلسة تفاعلية",
+        "يفتح جلسة تفاعلية ويحفظها للمتابعة في وقت لاحق",
+        "يشغّل الاختبارات بلا جلسة وبلا تسجيل دخول وبلا شبكة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«`claude plugin test` يشغّل اختباراتك بلا جلسة، وبلا تسجيل دخول، وبلا شبكة.»"
+    },
+    {
+      "id": "mods-exit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ رمز يخرج الاختبار عند الفشل ليعمل في CI؟",
+      "options": [
+        "`1`",
+        "`2`",
+        "`127`",
+        "`0`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويخرج بالرمز `1` عند الفشل، فيعمل في CI.»"
+    }
+  ]
+}

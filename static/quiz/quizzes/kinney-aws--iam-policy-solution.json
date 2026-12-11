@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/iam-policy-solution",
+  "title": "Solution (الحل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pols-deny",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُعدّ statement المنع الصريح زائدًا تقنيًا هنا؟",
+      "options": [
+        "لأنه يعطّل كل الأذونات الأخرى",
+        "لأن المنع الصريح غير مدعوم في IAM",
+        "لأن بوت النشر لا يملك أي Allow لـ `s3:DeleteBucket` فهو ممنوع ضمنًا",
+        "لأنه يحتاج موافقة الحساب الجذر قبل أن يُطبَّق على بوت النشر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فـ deploy bot لا يملك أي Allow لـ`s3:DeleteBucket`، فهو ممنوع ضمنًا بالفعل.»"
+    },
+    {
+      "id": "pols-sync",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ إجراء يطلبه `aws s3 sync` لتحميل الملفات؟",
+      "options": [
+        "`s3:PutObject`",
+        "`cloudfront:CreateInvalidation`",
+        "`s3:GetObject`",
+        "`s3:DeleteBucket`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يطلبه `aws s3 sync` لتحميل الملفات الجديدة أو المتغيّرة.»"
+    }
+  ]
+}

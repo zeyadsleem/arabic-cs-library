@@ -1,5 +1,5 @@
 ---
-title: "حدود الاتصالات المفتوحة"
+title: "Frames, ping/pong and the limits of one machine (حدود الاتصالات المفتوحة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=1500s"
 ---

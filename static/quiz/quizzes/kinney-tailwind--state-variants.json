@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/state-variants",
+  "title": "State Variants (تنويعات الحالة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على ماذا تعتمد تنويعات الحالة؟",
+      "options": [
+        "حالة العنصر أو سياقه",
+        "نوع المتصفح",
+        "ملف الإعداد",
+        "حجم الحزمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تطبّق **state variants (تنويعات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه.»"
+    },
+    {
+      "id": "sv-diff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق الأساسي عن CSS؟",
+      "options": [
+        "استخدام خصائص CSS مخصّصة لكلّ حالة بدل الأصناف المساعدة",
+        "استخدام صنف واحد يتغيّر محتواه بحسب الحالة في وقت التصيير",
+        "استخدام ملفّ أنماط منفصل لكلّ حالة بدل تجميعها في ملفّ واحد",
+        "استخدام utilities منفصلة لكل حالة بدل تجميعها في واحد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الفرق الأساسي عن CSS: يستخدم Tailwind utilities منفصلة لكل حالة»"
+    }
+  ]
+}

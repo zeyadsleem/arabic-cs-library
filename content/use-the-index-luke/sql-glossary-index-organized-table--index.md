@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-organized-table
 ---
 
-الجدول المنظَّم بالفهرس في Oracle جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية ([جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index)) للجدول. وتستخدم قاعدة بيانات Oracle المفتاح الأساسي دائماً مفتاحاً للعنقدة. ويُنشأ الجدول المنظَّم بالفهرس بجملة `ORGANIZATION INDEX`:
+**Index-Organized Table (الجدول المنظَّم بالفهرس)** في Oracle جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية ([جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index)) للجدول. وتستخدم قاعدة بيانات Oracle المفتاح الأساسي دائماً مفتاحاً للعنقدة. ويُنشأ الجدول المنظَّم بالفهرس بجملة `ORGANIZATION INDEX`:
 
 ```sql
 CREATE TABLE (

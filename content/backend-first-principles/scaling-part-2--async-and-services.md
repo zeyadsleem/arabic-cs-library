@@ -1,5 +1,5 @@
 ---
-title: "ما لا يحتاج أن ينتظر"
+title: "Background jobs, queues and service boundaries (ما لا يحتاج أن ينتظر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=4440s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Codemods على نطاق واسع"
+title: "Codemods at Scale (Codemods على نطاق واسع)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/codemods-at-scale"
 ---

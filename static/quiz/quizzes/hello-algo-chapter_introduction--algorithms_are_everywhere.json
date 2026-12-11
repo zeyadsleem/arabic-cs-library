@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_introduction/algorithms_are_everywhere",
+  "title": "Algorithms Are Everywhere (الخوارزميات في كل مكان)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere//dictionary-search",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخوارزمية التي يقوم عليها البحث في القاموس؟",
+      "options": [
+        "البحث الثنائي، لأن الكلمات مرتّبة أبجديًّا",
+        "البحث الخطي، لأن كل صفحة تُفحص بالترتيب",
+        "البحث بالعمق أولًا، لأن القاموس شجرة",
+        "ترتيب الإدراج، لأن الصفحات تُرتَّب أثناء البحث"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "البحث في القاموس بحث ثنائي: «هو في الحقيقة خوارزمية binary search (البحث الثنائي) الشهيرة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere//discard-half",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يمكن تجاهل نصف القاموس في خطوة واحدة؟",
+      "options": [
+        "لأن صفحات القاموس مرقّمة بترتيب عشوائي",
+        "لأن الكلمة المطلوبة أطول من كلمة المنتصف",
+        "لأن الحرف المطلوب يأتي بعد حرف المنتصف",
+        "لأن النصف الأول من القاموس يحوي كلمات نادرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الترتيب الأبجدي يسمح بالتجاهل: «يمكن تجاهل النصف الأول وتضييق نطاق البحث إلى النصف الثاني»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere//card-sorting",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الخوارزمية التي تشبه ترتيب أوراق اللعب في اليد؟",
+      "options": [
+        "الترتيب بالعدّ، بعدّ أوراق كل قيمة",
+        "الترتيب بالفقاعات، بتبديل الورق المتجاور",
+        "الترتيب بالكومة، بسحب أكبر ورقة أولًا",
+        "ترتيب الإدراج بإدخال كل ورقة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الإدراج في الموضع: «هي في جوهرها خوارزمية insertion sort (ترتيب الإدراج)»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere//already-known",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحقيقة التي يبدأ بها الفصل؟",
+      "options": [
+        "أن الخوارزميات لا تظهر إلا في برامج الحاسوب",
+        "أن القارئ يعرف خوارزميات كثيرة دون أن يدرك",
+        "أن الخوارزميات كلها تحتاج إلى رياضيات معقدة",
+        "أن تعلّم الخوارزميات يبدأ من لغة البرمجة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المعرفة المسبقة: «لقد تعلمت بالفعل خوارزميات كثيرة دون أن تدرك ذلك»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "التحديد والفحص"
+title: "Selecting and Inspecting (التحديد والفحص)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/selecting-and-inspecting"
 ---

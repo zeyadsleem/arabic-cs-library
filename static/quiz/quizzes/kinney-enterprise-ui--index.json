@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/index",
+  "title": "Enterprise UI (واجهات المؤسسات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eui-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تمرينًا تطبيقيًا يتضمنه المسار؟",
+      "options": [
+        "ثلاثة تمارين",
+        "اثنا عشر تمرينًا",
+        "خمسة تمارين",
+        "تسع تمارين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ويبني الطلاب قاعدة شيفرة حقيقية ويطوّرونها خلال تسع تمارين تطبيقية»"
+    },
+    {
+      "id": "b-pnpm",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشيء الوحيد الذي تحتاج إلى تثبيته إلى جانب مستودعات المشروع؟",
+      "options": [
+        "npm",
+        "Bun",
+        "pnpm",
+        "Yarn"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«فإن الشيء *الوحيد* الذي تحتاج إلى تثبيته هو [pnpm](https://pnpm.io/)»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "تحسين أداء Apollo Client"
+title: "Apollo Client Performance Optimization (تحسين أداء Apollo Client)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/apollo-client-optimization"
 ---

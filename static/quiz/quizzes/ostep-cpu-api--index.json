@@ -1,0 +1,39 @@
+{
+  "id": "ostep/cpu-api/index",
+  "title": "Chapter 5 Interlude: Process API (الفصل 5: استراحة: واجهة برمجة العمليات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "api-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتناول الـ interludes في هذا الكتاب؟",
+      "options": [
+        "إدارة الشبكات",
+        "تاريخ لغات البرمجة",
+        "تفاصيل بناء العتاد",
+        "جوانب عملية من الأنظمة، بتركيز على واجهات برمجة نظام التشغيل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«جوانب عملية من الأنظمة، بتركيز خاص على واجهات برمجة»"
+    },
+    {
+      "id": "api-fork",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نداء نظام يُستعمل لإنشاء عملية جديدة؟",
+      "options": [
+        "fork()",
+        "exec()",
+        "wait()",
+        "exit()"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بزوج من system calls (نداءات النظام): fork() وexec()»"
+    }
+  ]
+}

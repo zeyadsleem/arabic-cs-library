@@ -1,5 +1,5 @@
 ---
-title: "دليل تنفيذ اختبارات الأداء"
+title: "Performance Testing Implementation Guide (دليل تنفيذ اختبارات الأداء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/performance-testing-implementation"
 ---

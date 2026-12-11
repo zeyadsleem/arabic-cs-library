@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-emmet-solutions",
+  "title": "Emmet in Visual Studio Code: Solutions (Emmet في Visual Studio Code: الحلول)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ves-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هذه الصفحة؟",
+      "options": [
+        "شرحًا نظريًّا كاملًا لصيغة اختصارات Emmet",
+        "قائمة بكلّ اختصارات Emmet المتاحة في المحرّر",
+        "بعض الحلول الممكنة لتمارين Emmet",
+        "بينما تقدّم تمارين إضافية بلا أيّ حلول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إليك بعض الحلول الممكنة [لهذه التمارين](https://stevekinney.com/courses/visual-studio-code/vscode-emmet-exercises).»"
+    },
+    {
+      "id": "b-img",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي اختصار Emmet ينتج صورة مع المصدر والنص البديل؟",
+      "options": [
+        "img[src='image.jpg'][alt='Placeholder Image']",
+        "img[src=image.jpg][alt=Placeholder]",
+        "img{src='image.jpg',alt='Placeholder Image'}",
+        "بينما الاختصار هو img>src+alt مع النصّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«img[src='image.jpg'][alt='Placeholder Image']»"
+    }
+  ]
+}

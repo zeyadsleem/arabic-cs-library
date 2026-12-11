@@ -1,5 +1,5 @@
 ---
-title: "أمن الويب"
+title: "Web Security (أمن الويب)"
 ---
 
 المحتوى أدناه محتوى تكميلي لدورة [أمن الويب، v2](https://frontendmasters.com/courses/web-security-v2/?utm_source=kinney&utm_medium=social&code=kinney) مع **Frontend Masters**.

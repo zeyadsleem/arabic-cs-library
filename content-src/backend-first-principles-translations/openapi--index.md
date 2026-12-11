@@ -1,5 +1,5 @@
 ---
-title: "OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا"
+title: "Two sides drifting apart (OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا)"
 ---
 
 ## Three copies of the same knowledge (ثلاث نسخ من المعرفة نفسها)

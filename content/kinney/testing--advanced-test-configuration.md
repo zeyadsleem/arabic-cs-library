@@ -1,5 +1,5 @@
 ---
-title: "إعداد اختبارات متقدم باستخدام Vitest"
+title: "Advanced Test Configuration With Vitest (إعداد اختبارات متقدم باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/advanced-test-configuration"
 ---

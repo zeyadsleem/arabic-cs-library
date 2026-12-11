@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/line-spacing-and-letter-spacing",
+  "title": "Line Spacing and Letter Spacing (تباعد الأسطر وتباعد الأحرف)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lsl-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتولّى Tailwind عبر utilities؟",
+      "options": [
+        "سماكة الحدود وزوايا العناصر داخل الحقول والبطاقات",
+        "محاذاة النصّ واتجاه الكتابة في الفقرات الطويلة",
+        "حجم الخط ووزن الخط في العناوين والفقرة الأولى",
+        "تباعد الأسطر وتباعد الأحرف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.»"
+    },
+    {
+      "id": "lsl-leading",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي utilities تدير تباعد الأسطر؟",
+      "options": [
+        "`text-*`",
+        "`tracking-*`",
+        "`leading-*`",
+        "`space-*`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وتباعد الأسطر (`line-height` في CSS) هو المسافة الرأسية بين سطور النص، وتديرها utilities الـ `leading-*`»"
+    }
+  ]
+}

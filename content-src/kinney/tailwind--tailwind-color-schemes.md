@@ -132,7 +132,7 @@ Use `@theme` to define colors that generate utilities:
 
 ### In Utilities
 
-*In Utilities — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/4628227dd3fb8306b7eb72ac11709a834d3e11d1478bdf8ec0577567df85269b.html)[CSS](#playground-css-semantic-colors)*
+*In Utilities — Example 3 — [Open example](https://stevekinney.com/generated/playgrounds/4628227dd3fb8306b7eb72ac11709a834d3e11d1478bdf8ec0577567df85269b.html)*
 
 ```html
 <div class="bg-surface text-text border-surface-alt">Automatically themed content</div>
@@ -150,7 +150,7 @@ Use `@theme` to define colors that generate utilities:
 
 ### In Arbitrary Values
 
-*In Arbitrary Values — Example 4 — [Open example](https://stevekinney.com/generated/playgrounds/ebb34efbc0bb013bc0991bc30b67de2b3ee9de0dd7e65b6bb7bd9da7a9eb3351.html)[CSS](#playground-css-semantic-colors)*
+*In Arbitrary Values — Example 4 — [Open example](https://stevekinney.com/generated/playgrounds/ebb34efbc0bb013bc0991bc30b67de2b3ee9de0dd7e65b6bb7bd9da7a9eb3351.html)*
 
 ```html
 <!-- Long form -->

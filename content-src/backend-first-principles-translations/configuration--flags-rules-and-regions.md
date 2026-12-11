@@ -1,5 +1,5 @@
 ---
-title: "أعلام الميزات وقواعد العمل وإعدادات كل منطقة"
+title: "Feature flags, business rules and per-region settings (أعلام الميزات وقواعد العمل وإعدادات كل منطقة)"
 ---
 
 ## Seven kinds, not one (سبعة أنواع لا نوع واحد)

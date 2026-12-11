@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/not-utility",
+  "title": "not-* (المتغيّر not-*)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nu-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يطبّق `not-*` الأنماط؟",
+      "options": [
+        "عندما يكون شرط ما غير صحيح",
+        "دائمًا",
+        "أبدًا",
+        "عندما يكون الشرط صحيحًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يطبّق المتغيّر `not-*` الأنماط عندما يكون شرط ما غير صحيح، ما يبسّط التنسيق الشرطي ويقلّل الحاجة إلى أنماط افتراضية تُستبدل لاح»"
+    },
+    {
+      "id": "nu-code",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `not-hover:opacity-80` في المثال؟",
+      "options": [
+        "يضيف شفافية 80% إلى العناصر الأشقّاء في الحاوية نفسها",
+        "يمنع تطبيق أيّ شفافية على العنصر في كلّ الحالات",
+        "يجعل الشفافية 80% عندما لا يكون العنصر تحت التمرير",
+        "يجعل الشفافية 80% عندما يكون العنصر تحت التمرير بالماوس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«class=\"rounded bg-blue-500 px-4 py-2 text-white transition-opacity duration-200 not-hover:opacity-80»"
+    }
+  ]
+}

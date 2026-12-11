@@ -1,5 +1,5 @@
 ---
-title: "وسيط أخطاء محدّد الأنواع مع Express"
+title: "Typed Error Middleware with Express (وسيط أخطاء محدّد الأنواع مع Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typed-error-middleware-with-express"
 ---

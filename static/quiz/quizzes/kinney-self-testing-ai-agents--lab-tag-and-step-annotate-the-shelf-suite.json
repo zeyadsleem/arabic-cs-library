@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-tag-and-step-annotate-the-shelf-suite",
+  "title": "Lab (مختبر)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lts-two",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مواصفتين تُستخدمان؟",
+      "options": [
+        "مواصفتان جديدتان",
+        "لا مواصفات",
+        "`tests/playground.spec.ts` و`tests/smoke.spec.ts`",
+        "`tests/smoke.spec.ts` و`tests/rate-book.spec.ts`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«مواصفتان من مواصفات Shelf — `tests/smoke.spec.ts` في البادئ و`tests/rate-book.spec.ts` الذي بنيته في المختبر السابق — تعملان على ما يرام.»"
+    },
+    {
+      "id": "lts-task",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضيف إلى المواصفتين؟",
+      "options": [
+        "بينما `test.slow` بأثر رجعي ووسمًا وتعليقًا",
+        "`test.describe` بأثر رجعي ووسمًا وتعليقًا",
+        "`test.step` بأثر رجعي ووسمًا وتعليقًا وتحقق `expect.soft`",
+        "`test.skip` بأثر رجعي ووسمًا وتعليقًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ومهمتك في هذا المختبر أن تزوّد المواصفتين بـ`test.step` بأثر رجعي، وتوسمهما وسمًا صحيحًا، وتضيف تعليقًا توضيحيًا واحدًا على الأقل، وتُدخل تحقّقًا واحدًا بـ`expect.soft`»"
+    }
+  ]
+}

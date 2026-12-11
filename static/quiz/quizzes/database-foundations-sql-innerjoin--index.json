@@ -1,0 +1,71 @@
+{
+  "id": "database-foundations/sql-innerjoin/index",
+  "title": "دمج الجداول بواسطة INNER JOIN",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي مكوّن من SELECT بقي في هذا الفصل؟",
+      "options": [
+        "ORDER BY",
+        "FROM",
+        "GROUP BY",
+        "WHERE"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "في الفصول السابقة روجعت جميع مكوّنات استعلام SELECT باستثناء واحد هو FROM، ولم يكن هناك الكثير ليُقال عنه إذ استعلمنا من جدول واحد فقط."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينتج عن جمع جدولين بلا شرط؟",
+      "options": [
+        "خطأ نحوي",
+        "صفوف مطابقة",
+        "ضرب ديكارتي",
+        "صفوف فارغة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عند استعلام جدولين معًا بلا شرط دمج ينتج الضرب الديكارتي: كل صف من الجدول الأول يُدمج مع كل صف من الثاني."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم صفًّا في جدول المحاضرين في المثال؟",
+      "options": [
+        "عشرة صفوف",
+        "خمسة صفوف",
+        "ثمانية عشر صفًّا",
+        "واحد وعشرون صفًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يحتوي جدول المحاضرين على 18 صفًّا ويمكن التحقق من ذلك بـCOUNT(*)، وجدول المقررات في المثال يحتوي 21 صفًّا."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الجدولين المترابطين؟",
+      "options": [
+        "lecturer وcourse",
+        "orders وitems في المتجر",
+        "users وposts في المثال",
+        "books وauthors في المكتبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "بعد الفصل السابق ينبغي أن يكون لديك جدولان مترابطان في مخططك الخاص: lecturer وcourse، ويُدمجان على معرّف المحاضر."
+    }
+  ]
+}

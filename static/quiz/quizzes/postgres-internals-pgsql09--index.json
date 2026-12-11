@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql09/index",
+  "title": "Write Ahead Logging (سجل ما قبل الكتابة (WAL))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql09/index//dirty-page",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الصفحة القذرة (dirty page)؟",
+      "options": [
+        "صفحة معدَّلة في تجمّع المخزن المؤقت",
+        "صفحة كُتبت إلى القرص قبل تعديلها",
+        "صفحة تالفة لم تُقرأ من القرص بعد",
+        "صفحة حُذفت من الجدول ولم يُفرَّغ مكانها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "معدَّلة في الذاكرة: «وتُسمى هذه الصفحة المعدَّلة صفحة قذرة (dirty page)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql09/index//no-wal-risk",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تكون قاعدة البيانات بلا WAL معرّضة للأعطال؟",
+      "options": [
+        "لأن سجلات الالتزام تُحذف بعد كل معاملة",
+        "لأن الصفحات المعدَّلة تُكتب إلى القرص متأخرة",
+        "لأن تجمّع المخزن المؤقت يصغر مع كل إدراج",
+        "لأن بيانات الذاكرة تُفقد عند التعطّل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فقدان الذاكرة: «لذلك فإن قاعدة بيانات بلا WAL معرّضة لأعطال النظام»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql09/index//xlog-flush",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُدفع سجلات XLOG إلى ملف قطعة WAL؟",
+      "options": [
+        "بعد كل عبارة INSERT مباشرة",
+        "عند الالتزام بالمعاملة أو إلغائها",
+        "عند إغلاق خادم PostgreSQL فقط",
+        "عند امتلاء تجمّع المخزن المؤقت كاملًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عند الالتزام: «وتُدفع هذه السجلات إلى ملف قطعة WAL (WAL segment file) على وسيط التخزين عند الالتزام بالمعاملة أو إلغائها»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql09/index//pre-71",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا كان يفعل PostgreSQL قبل الإصدار 7.1 عند تغيّر صفحة؟",
+      "options": [
+        "يستدعي sync عند كل تغيير صفحة",
+        "يكتب الصفحة في ملف سجل بدل القرص",
+        "يحذف الصفحة ويعيد تحميلها من جديد",
+        "يؤجّل الكتابة حتى نهاية اليوم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كتابة متزامنة: «كان PostgreSQL ينفّذ كتابات متزامنة على القرص بإصدار استدعاء النظام sync كلما تغيّرت صفحة في الذاكرة»"
+    }
+  ]
+}

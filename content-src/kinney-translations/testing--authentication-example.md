@@ -1,5 +1,5 @@
 ---
-title: "اختبار المصادقة باستخدام Vitest"
+title: "Testing Authentication with Vitest (اختبار المصادقة باستخدام Vitest)"
 ---
 
 ## Building an Authentication System Using Test-Driven Development with Express and Vitest (بناء نظام مصادقة باستخدام التطوير الموجّه بالاختبارات مع Express وVitest)

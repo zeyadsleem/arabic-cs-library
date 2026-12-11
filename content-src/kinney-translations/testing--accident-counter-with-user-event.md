@@ -1,5 +1,5 @@
 ---
-title: "تثبيت userEvent"
+title: "Install userEvent (تثبيت userEvent)"
 ---
 
 > **إن كنت لا تستخدم مستودع المثال**

@@ -1,5 +1,5 @@
 ---
-title: "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر"
+title: "Failure Dossiers: What Agents Actually Need From a Red Build (ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build"
 ---

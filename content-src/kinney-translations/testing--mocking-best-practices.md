@@ -1,5 +1,5 @@
 ---
-title: "قائمة غير مكتملة بأفضل الممارسات للمحاكاة"
+title: "An Incomplete List of Best Practices for Mocking (قائمة غير مكتملة بأفضل الممارسات للمحاكاة)"
 ---
 
 لننظر في بعض أفضل الممارسات عند استخدام [البدائل المُحاكاة](https://stevekinney.com/courses/testing/mocks)، و[البدائل](https://stevekinney.com/courses/testing/stubs)، و[الجواسيس](https://stevekinney.com/courses/testing/spies)، وأنواع أخرى من [البدائل الاختبارية](https://stevekinney.com/courses/testing/test-doubles).

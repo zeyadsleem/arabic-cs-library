@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة مهام باستخدام Vitest"
+title: "Building a Task List with Vitest (بناء قائمة مهام باستخدام Vitest)"
 ---
 
 ## Building a To-Do List Application in React Using Test-Driven Development with Vitest (بناء تطبيق قائمة مهام في React بالتطوير المدفوع بالاختبارات مع Vitest)

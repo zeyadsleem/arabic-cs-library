@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/wildcard-certificates-and-multiple-domains",
+  "title": "Wildcard Certificates and Multiple Domains (الشهادات الشاملة والنطاقات المتعددة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wild-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي منطقة يجب أن تكون شهادات CloudFront؟",
+      "options": [
+        "منطقة التوزيع",
+        "`us-east-1`",
+        "أي منطقة",
+        "`us-west-2`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«شهادات CloudFront **يجب** أن تكون في `us-east-1`.»"
+    },
+    {
+      "id": "wild-multi",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ نطاقات فرعية تُذكر كأمثلة قد تحتاجها؟",
+      "options": [
+        "`admin` و`mail` و`ftp`",
+        "`blog` و`shop` و`cdn`",
+        "`dev` و`test` و`qa`",
+        "`staging` و`api` و`docs`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«قد تحتاج إلى `staging.example.com` لبيئة اختبار، و`api.example.com` لواجهتك الخلفية، و`docs.example.com` لموقع التوثيق الخاص بك.»"
+    }
+  ]
+}

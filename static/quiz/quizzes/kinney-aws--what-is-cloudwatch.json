@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/what-is-cloudwatch",
+  "title": "What CloudWatch Does and Why You Need It (ما الذي تفعله CloudWatch ولماذا تحتاج إليها)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخدمة التي تجمع بيانات Lambda وAPI Gateway وDynamoDB وS3 وCloudFront في مكان واحد؟",
+      "options": [
+        "X-Ray",
+        "Config",
+        "CloudTrail",
+        "CloudWatch"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«CloudWatch هي خدمة المراقبة والرصد التي تجمع البيانات من كل خدمة AWS بنيتها في هذه الدورة — Lambda وAPI Gateway وDynamoDB وS3 وCloudFront — وتمنحك مكانًا واحدًا تراقب فيه ما يجري.»"
+    },
+    {
+      "id": "cw-metrics",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ namespace يُستخدم لسرد مقاييس Lambda؟",
+      "options": [
+        "`AWS/S3`",
+        "`AWS/EC2`",
+        "`AWS/Lambda`",
+        "`AWS/DynamoDB`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«cloudwatch list-metrics \\ --namespace AWS/Lambda»"
+    }
+  ]
+}

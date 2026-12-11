@@ -1,5 +1,5 @@
 ---
-title: "أجب بسرعة، واعمل لاحقًا"
+title: "Answer fast, work later (أجب بسرعة، واعمل لاحقًا)"
 ---
 
 ## A thin receiver (مستقبل رفيع)

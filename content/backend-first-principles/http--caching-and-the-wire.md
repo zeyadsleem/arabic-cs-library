@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات"
+title: "Caching, negotiation, compression and connections (التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=3320s"
 ---

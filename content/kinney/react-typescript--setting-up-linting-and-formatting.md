@@ -1,5 +1,5 @@
 ---
-title: "ضبط الفحص الساكن والتنسيق"
+title: "Setting Up Linting and Formatting (ضبط الفحص الساكن والتنسيق)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/setting-up-linting-and-formatting"
 ---

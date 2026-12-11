@@ -1,0 +1,71 @@
+{
+  "id": "select-star-sql/beazley/index",
+  "title": "The Beazley Case (التصريح الأخير لبيزلي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "star-meaning",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعني النجمة في SELECT *؟",
+      "options": [
+        "أنّ الاستعلام سيعيد صفًا واحدًا",
+        "أنّ الشرط في WHERE سيُهمل",
+        "أنّنا نريد كل الأعمدة في الجدول",
+        "أنّ الأعمدة ستُرتّب أبجديًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والنجمة (أي *) محرف خاص يدل على أننا نريد كل الأعمدة في الجدول»، وكتلة SELECT هي التي تحدّد الأعمدة التي تريد إخراجها."
+    },
+    {
+      "id": "integer-division",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تعطي 51 / 2 الناتج 25 بدلًا من 25.5؟",
+      "options": [
+        "لأنّ SQL تقرّب الناتج إلى أقرب عدد صحيح",
+        "لأنّ 51 و2 عددان صحيحان فتجري SQL قسمة صحيحة",
+        "لأنّ الناتج العشري لا يُعرض إلا في كتلة SELECT",
+        "لأنّ القسمة تحتاج كتلة FROM لتُحسب بدقّة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«السبب أن SQL تجري قسمة صحيحة (integer division). ولإجراء قسمة عشرية، يجب أن يكون أحد المعاملين على الأقل عشريًا، مثل 51.0 / 2»، ومن الحيل ضرب أحد العددين في 1.0."
+    },
+    {
+      "id": "underscore-wildcard",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي الأسماء يطابقها الشرط first_name LIKE '_roy'؟",
+      "options": [
+        "أي اسم يبدأ بحرف r مثل roy وRobert",
+        "roy وTroy، لأنّ _ محرف اختياري",
+        "أي اسم ينتهي بـroy، مثل Deroy وTroy وLeeroy",
+        "Troy فقط، لأنّ _ يطابق محرفًا واحدًا بالضبط"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«أما المحرف البديل _ فيطابق محرفًا واحدًا»"
+    },
+    {
+      "id": "boolean-precedence",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما ترتيب أسبقية المعاملات المنطقية في SQL؟",
+      "options": [
+        "AND ثم NOT ثم OR",
+        "NOT ثم OR ثم AND",
+        "OR ثم AND ثم NOT",
+        "NOT ثم AND ثم OR"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وتعطي SQL أعلى أسبقية لـ NOT ثم AND وأخيرًا OR»، ويمكن استخدام الأقواس لتوضيح الترتيب المطلوب بدل تذكّر الأسبقية."
+    }
+  ]
+}

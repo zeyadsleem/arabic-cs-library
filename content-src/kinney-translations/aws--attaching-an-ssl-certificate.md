@@ -1,5 +1,5 @@
 ---
-title: "إرفاق شهادة SSL"
+title: "Attaching an SSL Certificate (إرفاق شهادة SSL)"
 ---
 
 > **ملاحظة**

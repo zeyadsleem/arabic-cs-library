@@ -1,5 +1,5 @@
 ---
-title: "ملف launch.json"
+title: "launch.json (ملف launch.json)"
 ---
 
 > **هل أستخدم `tasks.json` أم `launch.json` أثناء التطوير؟**
@@ -172,7 +172,7 @@ title: "ملف launch.json"
 "runtimeExecutable": "/Users/me/.nvm/versions/node/v16.14.0/bin/node"
 ```
 
-## `attach` Request Type (Specific Properties)** (نوع الطلب `attach` (خصائص خاصة)**)
+## `attach` Request Type (Specific Properties) (نوع الطلب `attach` (خصائص خاصة))
 
 عند استخدام `request: "attach"`، تختلف بعض الخصائص أو يتغيّر معناها:
 

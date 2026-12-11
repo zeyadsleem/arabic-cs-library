@@ -1,0 +1,71 @@
+{
+  "id": "crafting-interpreters/a-bytecode-virtual-machine/index",
+  "title": "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "jlox-slow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يكفي jlox كلغة برمجة نصّيّة عامّة الغرض؟",
+      "options": [
+        "لأنّه مكتوب بلغة C",
+        "لأنّه لا يدعم الـclasses",
+        "بطء الـtree-walk interpreter",
+        "لأنّه لا يستطيع قراءة ملفّات المصدر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تربط البطء بالأسلوب نفسه: «إن شغّلت أيّ برامج Lox مثيرة للاهتمام في jlox، فإنّك ستكتشف أنّها بطيئة لدرجة موجعة»"
+    },
+    {
+      "id": "tree-walk-cost",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يجعله بطيئًا بحسب الصفحة؟",
+      "options": [
+        "أنّه يعيد بناء الشجرة في كلّ سطر",
+        "التجوّل على شجرة الـAST مباشرةً",
+        "أنّه يترجم إلى bytecode ثمّ ينفّذه",
+        "أنّه يستخدم garbage collector"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "السبب في الصفحة هو: «أسلوب التفسير الذي يستخدمه -- tree-walk interpreter (التجوّل على شجرة التحليل المجرّد) مباشرة»"
+    },
+    {
+      "id": "jvm-hides",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي نعتمد عليه ضمنيًّا في JVM بحسب الصفحة؟",
+      "options": [
+        "مترجم الـbytecode الخاصّ بـLox",
+        "إدارة الذاكرة والـGC",
+        "آلة افتراضيّة نكتبها بأنفسنا",
+        "مكتبة C القياسيّة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تعدّد ما لا نقلق بشأنه: «كما أنّنا نعتمد ضمنيًا على مزايا runtime (وقت التشغيل) في JVM نفسها. فنحن نأخذ أمرًا مثل instanceof في Java على أنّه يعمل بطريقة ما. ولا نقلق ولو للحظة واحدة بشأن memory management (إدارة الذاكرة) لأنّ garbage collector (جامع نفايات) في JVM يتولّى ذلك نيابةً عنا»"
+    },
+    {
+      "id": "build-vm-from",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا نبني الـvirtual machine في هذا الجزء؟",
+      "options": [
+        "بأدوات Java وjavac",
+        "بمكتبة JVM القياسيّة",
+        "بمكتبة C القياسيّة فحسب",
+        "بمكتبة جاهزة لتحليل النصوص"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تحدّد الأداة الوحيدة: «حان وقت أن نهبط إلى تلك الطبقات الأدنى ونبني virtual machine (الآلة الافتراضية) الخاصة بنا من الصفر باستخدام مكتبة C»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/writing-a-lambda-handler",
+  "title": "Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hdl-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ نوع معالج تستخدمه الخلفية التي ستقف خلف API Gateway؟",
+      "options": [
+        "`Handler`",
+        "`S3Handler`",
+        "`APIGatewayProxyHandler`",
+        "`APIGatewayProxyHandlerV2`"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«فستستخدم النوع `APIGatewayProxyHandlerV2`.»"
+    },
+    {
+      "id": "hdl-event",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع المعامل `event`؟",
+      "options": [
+        "`APIGatewayProxyEvent` لأنه طلب من REST API",
+        "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API",
+        "`SQSEvent` من طابور SQS",
+        "`S3Event` من حدث S3"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«المعامل `event` هو `APIGatewayProxyEventV2` — طلب HTTP من HTTP API في API Gateway.»"
+    }
+  ]
+}

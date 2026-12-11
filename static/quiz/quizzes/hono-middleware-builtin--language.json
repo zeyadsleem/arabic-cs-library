@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/language",
+  "title": "Language Middleware (البرمجية الوسيطة Language)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "default-order",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما ترتيب اكتشاف اللغة افتراضيًا؟",
+      "options": [
+        "ملف الارتباط ثم مقطع المسار ثم الترويسة",
+        "الترويسة ثم معامل الاستعلام ثم ملف الارتباط",
+        "مقطع المسار ثم الترويسة ثم ملف الارتباط",
+        "معامل الاستعلام ثم ملف الارتباط ثم الترويسة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التكوين الافتراضي order: ['querystring', 'cookie', 'header']، أي ?lang=ar ثم language=ar ثم Accept-Language."
+    },
+    {
+      "id": "fallback-must-exist",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إن لم يكن fallbackLanguage ضمن supportedLanguages؟",
+      "options": [
+        "يرفع الوسيط خطأً أثناء الإعداد",
+        "يعيد الوسيط undefined بدل اللغة",
+        "يضيف الوسيط اللغة تلقائيًا إلى القائمة",
+        "يتجاهل الوسيط الخيار ويستخدم en"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«fallbackLanguage يجب أن يكون في supportedLanguages (يرفع خطأً أثناء الإعداد)»، والتكوينات غير الصالحة تُلقي أخطاءً أثناء تهيئة الوسيط."
+    },
+    {
+      "id": "progressive-match",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يطابق الوسيط عند وصول zh-Hant-CN وsupportedLanguages فيه zh-Hant؟",
+      "options": [
+        "zh-Hant بعد اقتطاع العلامات",
+        "لا شيء، فيرجع إلى fallbackLanguage مباشرة",
+        "zh، لأن الوسيط يقتطع حتى أول علامة دائمًا",
+        "zh-Hant-CN كما هو دون اقتطاع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عندما يكون رمز لغة مكتشف مثل ja-JP ليس في supportedLanguages، يقوم الوسيط (middleware) باقتطاع العلامات الفرعية (subtags) تدريجيًا للعثور على تطابق»، فـ zh-Hant-CN يجرّب zh-Hant ثم zh، و«تُفضَّل المطابقة التامة دائمًا»."
+    },
+    {
+      "id": "cookie-cache",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تعطّل تخزين اللغة المكتشفة في ملف ارتباط؟",
+      "options": [
+        "بحذف cookieOptions من الكائن بالكامل",
+        "بتمرير order بدون cookie وحده",
+        "بتعيين lookupCookie إلى سلسلة فارغة",
+        "بضبط caches على false"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«لتعطيل التخزين المؤقت للكوكيز»، والتخزين الافتراضي في ملف ارتباط سنة كاملة."
+    }
+  ]
+}

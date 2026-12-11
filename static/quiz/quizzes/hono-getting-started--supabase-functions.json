@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/supabase-functions",
+  "title": "Supabase Edge Functions",
+  "version": 1,
+  "questions": [
+    {
+      "id": "supabase-runtime",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي بيئة تشغيل تعمل دوال Supabase للحافة؟",
+      "options": [
+        "Bun، ويُستورد Hono من jsr:@hono/hono",
+        "Node.js، ويُستورد Hono من npm:hono",
+        "Deno مع jsr:@hono/hono",
+        "workerd، ويُستورد Hono من npm:hono"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تُطوَّر هذه الدوال باستخدام Deno»، ويستورد المثال Hono من jsr:@hono/hono ثم يشغّل Deno.serve(app.fetch)."
+    },
+    {
+      "id": "functions-new",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الأمر supabase functions new hello-world؟",
+      "options": [
+        "يشغّل الدالة محليًا على المنفذ 54321",
+        "ينشئ مشروع Supabase جديدًا في الدليل الحالي",
+        "ينشئ دالة حافة باسم hello-world",
+        "ينشر دالة hello-world إلى الإنتاج مباشرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ينشئ هذا الأمر دالة حافة (Edge Function) جديدة بالاسم المحدد في مشروعك»، وتُحرَّر في supabase/functions/hello-world/index.ts."
+    },
+    {
+      "id": "no-verify-jwt",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما وظيفة العلم --no-verify-jwt في supabase functions serve؟",
+      "options": [
+        "يوقف التحقق من نوع الطلبات قبل وصولها للدالة",
+        "يمنع إضافة ترويسة التفويض إلى الطلبات المحلية",
+        "يعطّل التحقق من صحة الشيفرة عند النشر",
+        "يتجاوز التحقق من JWT أثناء التطوير المحلي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يسمح لك هذا العَلَم (flag) بتجاوز التحقق من JWT أثناء التطوير المحلي»، فتُختبر الدالة بطلب curl بلا رمز."
+    },
+    {
+      "id": "supabase-deploy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي ينشر جميع دوال الحافة في Supabase؟",
+      "options": [
+        "supabase push functions",
+        "supabase deploy --all",
+        "supabase functions serve --prod",
+        "supabase functions deploy"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكنك نشر جميع دوال Edge الخاصة بك في Supabase بأمر واحد»: supabase functions deploy، أو بتسمية الدالة لنشر واحدة."
+    }
+  ]
+}

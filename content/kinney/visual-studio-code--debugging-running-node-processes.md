@@ -1,5 +1,5 @@
 ---
-title: "تنقيح عمليات Node قيد التشغيل"
+title: "Debugging Running Node Processes (تنقيح عمليات Node قيد التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/debugging-running-node-processes"
 ---

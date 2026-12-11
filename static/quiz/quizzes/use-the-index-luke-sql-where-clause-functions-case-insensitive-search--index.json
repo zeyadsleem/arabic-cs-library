@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index",
+  "title": "Case-Insensitive Search Using `UPPER` or `LOWER` (البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ci-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أبسط طريقة لتجاهل حالة الأحرف في عبارة `where`؟",
+      "options": [
+        "استخدام `order by` على العمود نفسه له",
+        "إضافة فهرس فريد",
+        "حذف العمود من الفهرس",
+        "تحويل طرفي المقارنة إلى صيغة الأحرف الكبيرة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكنك مثلاً تحويل طرفي المقارنة إلى صيغة الأحرف الكبيرة:»"
+    },
+    {
+      "id": "ci-collation",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الطريقة الأخرى للمطابقة غير الحساسة لحالة الأحرف غير الدوال؟",
+      "options": [
+        "استخدام ترتيب أبجدي (collation) مختلف",
+        "حذف الفهرس",
+        "استخدام `order by`",
+        "تغيير نوع العمود إلى رقمي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«طريقة أخرى للمطابقة غير الحساسة لحالة الأحرف هي استخدام **collation (ترتيب أبجدي)** مختلف.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الخطّافات عمليًا"
+title: "Hooks in Practice (الخطّافات عمليًا)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/hooks-in-practice"
 ---

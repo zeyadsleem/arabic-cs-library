@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_backtracking/backtracking_algorithm",
+  "title": "Backtracking Algorithm (خوارزمية التتبّع الرجعي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_backtracking/backtracking_algorithm//core-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة الجوهرية للتتبّع الرجعي؟",
+      "options": [
+        "ترتيب الخيارات حسب قيمتها ثم تجربة الأول",
+        "اختيار أفضل خيار محلي في كل خطوة دون رجوع",
+        "تقسيم المسألة إلى نصفين وحلّ كل نصف وحده",
+        "البحث الشامل من حالة أولية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "البحث الشامل والتسجيل: «البدء من حالة أولية والبحث الشامل في جميع الحلول الممكنة. وعند العثور على حل صحيح، يُسجَّل»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_backtracking/backtracking_algorithm//preorder-build",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُبنى مسألة التتبّع الرجعي في الفصل؟",
+      "options": [
+        "باستخدام جدول تجزئة لحفظ الحالات",
+        "بالاجتياز المسبق للبحث في فضاء الحلول",
+        "باستخدام الترتيب السريع قبل البحث",
+        "باستخدام الاجتياز بالمستويات طبقةً طبقة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المسبق هو الأساس: «وسنبني بعد ذلك مسألة تتبّع رجعي باستخدام الاجتياز المسبق»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_backtracking/backtracking_algorithm//when-backtrack",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى تُلغي الخوارزمية اختيارها السابق؟",
+      "options": [
+        "حين يطلب المستخدم إيقاف البحث يدويًّا",
+        "حين لا تستطيع المضي أو لا تجد حلًّا",
+        "حين تنتهي من فحص جميع عقد الشجرة كلها",
+        "حين يتجاوز عدد الحالات حجم الذاكرة المتاحة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "القيود تدفع للرجوع: «فإنها تلغي الاختيار السابق، وتعود إلى حالة سابقة، وتجرب خيارات ممكنة أخرى»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_backtracking/backtracking_algorithm//not-just-return",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يقتصر التتبّع الرجعي على عودة الدوال؟",
+      "options": [
+        "لأنه يعيد ترتيب الشجرة بعد كل محاولة فاشلة",
+        "لأنه يحفظ كل الحلول قبل أن يبدأ البحث",
+        "لأنه يلغي الاختيارات في الحالة",
+        "لأنه يستدعي الدالة نفسها أكثر من مرة في العقدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "أكثر من مجرد return: «ومن الجدير بالذكر أن التتبّع الرجعي لا يقتصر على عودة الدوال وحدها»"
+    }
+  ]
+}

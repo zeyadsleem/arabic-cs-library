@@ -1,5 +1,5 @@
 ---
-title: "لون المؤشّر ولون التمييز"
+title: "Caret and Accent Color (لون المؤشّر ولون التمييز)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 ---
@@ -37,7 +37,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 
 مثال:
 
-*استخدام القيم المخصّصة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2b8a51608e058a33fc019f2c9bcfa7432d9a7462bef80c3f84cc9d164b612194.html)[CSS](#playground-css-caret-vars)*
+*استخدام القيم المخصّصة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2b8a51608e058a33fc019f2c9bcfa7432d9a7462bef80c3f84cc9d164b612194.html)*
 
 ```html
 <input type="text" class="border caret-[#123456]" />
@@ -46,7 +46,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 
 ### Responsive Caret Color (لون مؤشّر استجابة)
 
-طَبِّق utilities الـ `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام **responsive variants (بادئات الاستجابة)** (مثل `md:caret-lime-600`).
+طَبِّق utilities الـ `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام **responsive prefixes (بادئات الاستجابة)** (مثل `md:caret-lime-600`).
 
 مثال:
 
@@ -104,7 +104,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 
 استخدم صيغة arbitrary value `accent-[<value>]` لألوان تمييز مخصّصة.
 
-*استخدام القيم المخصّصة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a4bc8565d8676d670451894942469eb4e43316835a145efb71abb15d05507d84.html)[CSS](#playground-css-caret-vars)*
+*استخدام القيم المخصّصة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a4bc8565d8676d670451894942469eb4e43316835a145efb71abb15d05507d84.html)*
 
 ```html
 <input type="checkbox" class="accent-[#abcdef]" />

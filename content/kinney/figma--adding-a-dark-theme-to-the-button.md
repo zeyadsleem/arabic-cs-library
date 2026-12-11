@@ -1,5 +1,5 @@
 ---
-title: "إضافة الوضع الداكن"
+title: "Adding a Dark Mode (إضافة الوضع الداكن)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/adding-a-dark-theme-to-the-button"
 ---

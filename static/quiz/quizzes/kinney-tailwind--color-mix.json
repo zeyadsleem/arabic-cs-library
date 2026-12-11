@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/color-mix",
+  "title": "color-mix() (دالة color-mix())",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cm-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما `color-mix()`؟",
+      "options": [
+        "دالة CSS لخلط الألوان",
+        "متغيّر CSS",
+        "صنف Tailwind",
+        "دالة JavaScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`color-mix()` هي دالة CSS لخلط الألوان. يستخدم Tailwind 4 داخليًا لكل **opacity modifiers (مُعدِّلات الشفافية)**.»"
+    },
+    {
+      "id": "cm-ratio",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نسبة اللون الأساسي في المثال؟",
+      "options": [
+        "100%",
+        "70%",
+        "30%",
+        "50%"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«background: color-mix(in oklch, var(--color-primary) 70%»"
+    }
+  ]
+}

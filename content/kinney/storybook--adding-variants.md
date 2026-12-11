@@ -1,5 +1,5 @@
 ---
-title: "إضافة متغيّرات إلى قصة"
+title: "Adding Variants to a Story (إضافة متغيّرات إلى قصة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-variants"
 ---

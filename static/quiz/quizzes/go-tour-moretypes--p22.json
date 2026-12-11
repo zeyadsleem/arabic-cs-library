@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/moretypes/p22",
+  "title": "تعديل الخرائط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف ندرج عنصرًا في الخريطة؟",
+      "options": [
+        "m[key] == elem",
+        "make(m, key)",
+        "delete(m, key)",
+        "m[key] = elem"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "إدراج عنصر أو تحديثه يكون بالصيغة m[key] = elem."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف نحذف عنصرًا من الخريطة؟",
+      "options": [
+        "remove(m, key)",
+        "delete(m, key)",
+        "m[key] = nil",
+        "m[key] = delete"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "حذف عنصر يكون بالصيغة delete(m, key)."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تعنيه ok في elem, ok = m[key]؟",
+      "options": [
+        "نوع القيمة المسترجعة",
+        "نجاح الترجمة",
+        "وجود المفتاح في الخريطة",
+        "طول الخريطة بعد الاسترجاع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "إذا كان key موجودًا في m فإن ok تساوي true، وإن لم يكن موجودًا فإن ok تساوي false."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نستعمل للتحقّق من وجود مفتاح؟",
+      "options": [
+        "حلقة range على الخريطة فقط",
+        "الدالة make عند الإنشاء",
+        "الدالة len وحدها دون غيرها",
+        "إسنادًا ذا قيمتين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نستعمل الإسناد ذا القيمتين elem, ok = m[key] للتحقّق من وجود المفتاح."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "التحقّق عبر المتصفّحات دون إحراق حلقة التطوير"
+title: "Cross-Browser Validation Without Burning the Dev Loop (التحقّق عبر المتصفّحات دون إحراق حلقة التطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/cross-browser-validation-without-burning-the-dev-loop"
 ---

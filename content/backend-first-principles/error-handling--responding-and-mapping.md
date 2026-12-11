@@ -1,5 +1,5 @@
 ---
-title: "ما تقوله للمستخدم وما لا تقوله أبدًا"
+title: "Mapping errors to responses, and what not to reveal (ما تقوله للمستخدم وما لا تقوله أبدًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=3300s"
 ---

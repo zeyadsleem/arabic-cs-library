@@ -1,5 +1,5 @@
 ---
-title: "أمن الويب"
+title: "Web Security (أمن الويب)"
 lang: ar
 source: "https://stevekinney.com/courses/web-security"
 ---

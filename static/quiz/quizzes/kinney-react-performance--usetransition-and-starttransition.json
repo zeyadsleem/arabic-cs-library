@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/usetransition-and-starttransition",
+  "title": "useTransition and startTransition (دليل useTransition وstartTransition)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ust-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح `useTransition` و`startTransition`؟",
+      "options": [
+        "إلغاء التحديثات غير العاجلة عند تغيّر الأولوية",
+        "بينما تقسيم التحديثات إلى خيوط خلفية منفصلة",
+        "تأجيل كلّ تحديثات الحالة حتى ينتهي التفاعل",
+        "تأجيل تحديثات الحالة غير العاجلة ومنعها من حجب الخيط الرئيسي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يتيح لك `useTransition` و`startTransition` تأجيل تحديثات الحالة غير العاجلة، ومنعها من حجب خيط واجهة المستخدم أثناء كتابة المستخدمين أو نقرهم أو تمريرهم النشط.»"
+    },
+    {
+      "id": "ust-metaphor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه الانتقالات؟",
+      "options": [
+        "بمؤقّت يؤجّل كلّ الطلبات إلى نهاية اليوم",
+        "بينما تُشبَّه بفرامل تُوقف كلّ تحديث حتى يُؤكَّد",
+        "بإدارة مرور بمسارات سريعة للتحديثات العاجلة",
+        "بمخزن يضع الطلبات في طابور واحد بالترتيب"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تخيّل الأمر كإدارة مرور: مسارات سريعة للتحديثات العاجلة، ومسارات عادية لكل ما سواها.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "تهيئة هيكل إضافة"
+title: "Scaffolding an Extension (تهيئة هيكل إضافة)"
 ---
 
 وضع الشيفرة القالبية (boilerplate) لإضافة أمر مباشر نسبيًا بمساعدة صديقنا القديم [Yeoman](https://yeoman.io/).

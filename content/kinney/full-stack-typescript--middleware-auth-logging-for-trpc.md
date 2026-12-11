@@ -1,5 +1,5 @@
 ---
-title: "الوسيط والمصادقة والتسجيل في tRPC"
+title: "Middleware and Authentication with tRPC (الوسيط والمصادقة والتسجيل في tRPC)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/middleware-auth-logging-for-trpc"
 ---
