@@ -10,7 +10,7 @@ lang: ar
 
 يوفر Cookie Helper واجهة سهلة لإدارة ملفات تعريف الارتباط، مما يتيح للمطورين تعيين وتحليل وحذف ملفات تعريف الارتباط بسلاسة.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
@@ -25,9 +25,9 @@ import {
 } from 'hono/cookie'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
-### Regular cookies (ملفات تعريف ارتباط عادية)
+### Regular cookies (ملفات تعريف ارتباط عادية) {#regular-cookies}
 
 ```ts
 app.get('/cookie', (c) => {
@@ -39,7 +39,7 @@ app.get('/cookie', (c) => {
 })
 ```
 
-### Signed cookies (ملفات تعريف ارتباط موقّعة)
+### Signed cookies (ملفات تعريف ارتباط موقّعة) {#signed-cookies}
 
 **ملاحظة**: تعيين واسترجاع ملفات تعريف الارتباط الموقعة يُرجع وعدًا (Promise) بسبب الطبيعة غير المتزامنة لـ WebCrypto API، المستخدمة لإنشاء توقيعات HMAC SHA-256.
 
@@ -63,11 +63,11 @@ app.get('/signed-cookie', (c) => {
 > [!NOTE]
 > `getSignedCookie` يميّز بين حالتين. ملف تعريف الارتباط (cookie) الذي يحمل توقيعًا لكنه يفشل في التحقق يعيد `false`. يتم التعامل مع ملف تعريف الارتباط (cookie) الذي لا يمتلك تنسيق توقيع صالحًا على أنه ليس ملف تعريف ارتباط موقّعًا أصلًا، ويُرجع `undefined` — تمامًا كما هو الحال عندما لا يكون ملف تعريف الارتباط موجودًا. تنطبق هذه القاعدة عند استرجاع ملف تعريف ارتباط واحد بالاسم وعند استرجاع جميع ملفات تعريف الارتباط الموقعة. نظرًا لأن كليهما `false` و `undefined` قيم falsy، `if (!value)` يتعامل مع كلتا الحالتين.
 
-### Cookie Generation (إنشاء ملفات تعريف الارتباط)
+### Cookie Generation (إنشاء ملفات تعريف الارتباط) {#cookie-generation}
 
 `generateCookie` و `generateSignedCookie` تتيح لك الدوال إنشاء سلاسل ملفات تعريف الارتباط مباشرة دون تعيينها في ترويسات الاستجابة.
 
-#### `generateCookie`
+#### `generateCookie` {#generatecookie}
 
 ```ts
 // Basic cookie generation
@@ -83,7 +83,7 @@ const cookie = generateCookie('delicious_cookie', 'macha', {
 })
 ```
 
-#### `generateSignedCookie`
+#### `generateSignedCookie` {#generatesignedcookie}
 
 ```ts
 // Basic signed cookie generation
@@ -108,9 +108,9 @@ const signedCookie = await generateSignedCookie(
 
 **ملاحظة**: على عكس `setCookie` و `setSignedCookie`، تعمل هذه الدوال فقط على توليد سلاسل ملفات تعريف الارتباط. تحتاج إلى تعيينها يدويًا في الترويسات إذا لزم الأمر.
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### `setCookie` & `setSignedCookie`
+### `setCookie` & `setSignedCookie` {#setcookie-setsignedcookie}
 
 - domain: `string`
 - expires: `Date`
@@ -155,7 +155,7 @@ await setSignedCookie(
 )
 ```
 
-### `deleteCookie`
+### `deleteCookie` {#deletecookie}
 
 - path: `string`
 - secure: `boolean`
@@ -177,7 +177,7 @@ deleteCookie(c, 'banana', {
 const deletedCookie = deleteCookie(c, 'delicious_cookie')
 ```
 
-## `__Secure-` and `__Host-` prefix (`__Secure-` و `__Host-` بادئة)
+## `__Secure-` and `__Host-` prefix (`__Secure-` و `__Host-` بادئة) {#__secure--and-__host--prefix}
 
 يدعم مساعد ملفات تعريف الارتباط (Cookie) `__Secure-` و `__Host-` بادئات لأسماء ملفات تعريف الارتباط.
 
@@ -219,7 +219,7 @@ await setSignedCookie(
 )
 ```
 
-## Following the best practices (اتباع أفضل الممارسات)
+## Following the best practices (اتباع أفضل الممارسات) {#following-the-best-practices}
 
 تتضمن مواصفة RFC الجديدة لملفات تعريف الارتباط (المعروفة باسم cookie-bis) و CHIPS بعض أفضل الممارسات لإعدادات ملفات تعريف الارتباط (cookies) التي يجب على المطورين اتباعها.
 

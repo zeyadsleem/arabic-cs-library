@@ -12,7 +12,7 @@ lang: ar
 
 تدعم Edge Functions الكتابة بلغتي Deno و TypeScript، ويتم تسهيل النشر من خلال [`Netlify CLI`](https://docs.netlify.com/cli/get-started/). باستخدام Hono، يمكنك إنشاء التطبيق لدوال Netlify Edge Functions.
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفر قالب بداية لـ Netlify.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -42,7 +42,7 @@ deno init --npm hono my-app
 
 انتقل إلى `my-app`.
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 تعديل `netlify/edge-functions/index.ts`:
 
@@ -59,7 +59,7 @@ app.get('/', (c) => {
 export default handle(app)
 ```
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغِّل خادم التطوير باستخدام Netlify CLI. ثم، ادخل إلى `http://localhost:8888` في متصفح الويب الخاص بك.
 
@@ -67,7 +67,7 @@ export default handle(app)
 netlify dev
 ```
 
-## 4. Deploy (4. النشر)
+## 4. Deploy (4. النشر) {#4-deploy}
 
 يمكنك النشر باستخدام `netlify deploy` الأمر.
 
@@ -75,7 +75,7 @@ netlify dev
 netlify deploy --prod
 ```
 
-## `Context`
+## `Context` {#context}
 
 يمكنك الوصول إلى خاصية Netlify `Context` عبر `c.env`:
 

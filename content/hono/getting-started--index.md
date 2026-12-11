@@ -13,7 +13,7 @@ title: Hono - إطار ويب مبني على معايير الويب
 titleTemplate: ':title'
 ---
 
-# Hono
+# Hono {#hono}
 
 Hono - _**تعني اللهب 🔥 باليابانية**_ - هو إطار عمل ويب صغير وبسيط وفائق السرعة مبني على معايير الويب.
 يعمل على أي وقت تشغيل JavaScript: Cloudflare Workers، Fastly Compute، Deno، Bun، Vercel، Netlify، AWS Lambda، Lambda@Edge، و Node.js.
@@ -29,7 +29,7 @@ app.get('/', (c) => c.text('Hono!'))
 export default app
 ```
 
-## Quick Start (البدء السريع)
+## Quick Start (البدء السريع) {#quick-start}
 
 شغّل هذا فقط:
 
@@ -55,7 +55,7 @@ deno init --npm hono@latest
 ```
 
 
-## Features (الميزات)
+## Features (الميزات) {#features}
 
 - **فائق السرعة** 🚀 - الموجّه `RegExpRouter` سريع حقًا. لا يستخدم حلقات خطية. سريع.
 - **خفيف** 🪶 - `hono/tiny` الإعداد المسبق (preset) أقل من 14kB. لا يمتلك Hono أي تبعيات (dependencies) ولا يستخدم سوى معايير الويب.
@@ -63,7 +63,7 @@ deno init --npm hono@latest
 - **بطاريات مشمولة (Batteries Included)** 🔋 - يمتلك Hono برمجيات وسيطة مدمجة ووسائط مخصصة ووسائط خارجية وأدوات مساعدة. كل شيء مشمول.
 - **تجربة مطور ممتعة (DX)** 😃 - واجهات API نظيفة للغاية. دعم TypeScript من الدرجة الأولى. الآن، لدينا "الأنواع".
 
-## Use-cases (حالات الاستخدام)
+## Use-cases (حالات الاستخدام) {#use-cases}
 
 Hono هو إطار عمل بسيط لتطبيقات الويب يشبه Express، دون واجهة أمامية (frontend).
 لكنه يعمل على حواف CDN (CDN Edges) ويتيح لك بناء تطبيقات أكبر عند دمجه مع البرمجيات الوسيطة.
@@ -76,7 +76,7 @@ Hono هو إطار عمل بسيط لتطبيقات الويب يشبه Express�
 - خادم أساسي لمكتبة
 - تطبيق متكامل (full-stack)
 
-## Who is using Hono? (من يستخدم Hono؟)
+## Who is using Hono? (من يستخدم Hono؟) {#who-is-using-hono}
 
 | المشروع (Project) | المنصة (Platform) | الغرض (What for?) |
 | ---------------------------------------------------------------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------- |
@@ -97,13 +97,13 @@ Hono هو إطار عمل بسيط لتطبيقات الويب يشبه Express�
 
 هل تريد رؤية المزيد؟ انظر [من يستخدم Hono في بيئة الإنتاج؟](https://github.com/orgs/honojs/discussions/1510).
 
-## Hono in 1 minute (Hono في دقيقة واحدة)
+## Hono in 1 minute (Hono في دقيقة واحدة) {#hono-in-1-minute}
 
 عرض توضيحي لإنشاء تطبيق لـ Cloudflare Workers باستخدام Hono.
 
 ![صورة متحركة (gif) تُظهر إنشاء تطبيق hono بسرعة مع تكرار سريع.](/images/hono/sc.gif)
 
-## Ultrafast (فائق السرعة)
+## Ultrafast (فائق السرعة) {#ultrafast}
 
 **Hono هو الأسرع**، مقارنةً بالموجّهات (routers) الأخرى لـ Cloudflare Workers.
 
@@ -118,7 +118,7 @@ Fastest is Hono
 
 انظر [المزيد من اختبارات الأداء](https://hono.dev/docs/concepts/benchmarks).
 
-## Lightweight (خفيف الوزن)
+## Lightweight (خفيف الوزن) {#lightweight}
 
 **Hono صغير جدًا**. مع `hono/tiny` الإعداد المسبق (preset)، حجمه **أقل من 14KB** عند التصغير (minified). هناك العديد من البرمجيات الوسيطة والمحولات (adapters)، لكنها تُدمج في الحزمة فقط عند استخدامها. للسياق، حجم Express هو 572KB.
 
@@ -132,7 +132,7 @@ $ npx wrangler dev --minify ./src/index.ts
 Total Upload: 11.47 KiB / gzip: 4.34 KiB
 ```
 
-## Multiple routers (موجّهات متعددة)
+## Multiple routers (موجّهات متعددة) {#multiple-routers}
 
 **لدى Hono عدة موجّهات**.
 
@@ -142,7 +142,7 @@ Total Upload: 11.47 KiB / gzip: 4.34 KiB
 
 انظر [مزيد من المعلومات حول المسارات](https://hono.dev/docs/concepts/routers).
 
-## Web Standards (معايير الويب)
+## Web Standards (معايير الويب) {#web-standards}
 
 بفضل استخدام **معايير الويب (Web Standards)**، يعمل Hono على الكثير من المنصات.
 
@@ -159,7 +159,7 @@ Total Upload: 11.47 KiB / gzip: 4.34 KiB
 
 انظر [مزيد من المعلومات حول معايير الويب (Web Standards)](https://hono.dev/docs/concepts/web-standard).
 
-## Middleware & Helpers (البرمجيات الوسيطة والمساعدات)
+## Middleware & Helpers (البرمجيات الوسيطة والمساعدات) {#middleware-helpers}
 
 **يمتلك Hono العديد من البرمجيات الوسيطة (middleware) والأدوات المساعدة**. وهذا يجعل "اكتب أقل، أنجز أكثر" حقيقة واقعة.
 
@@ -201,7 +201,7 @@ app.use(etag(), logger())
 
 انظر [مزيد من المعلومات حول البرمجيات الوسيطة (Middleware)](https://hono.dev/docs/concepts/middleware).
 
-## Developer Experience (تجربة المطوّر)
+## Developer Experience (تجربة المطوّر) {#developer-experience}
 
 يوفّر Hono "**تجربة مطوّر**" (Developer Experience) ممتعة.
 

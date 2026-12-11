@@ -10,19 +10,19 @@ lang: ar
 
 يبقي Hono v5 النواة صغيرة وينقل الباقي حولها. تسرد هذه الصفحة التغييرات الجذرية (breaking changes) منذ v4 وكيفية تحديث الكود.
 
-## Try the release candidate (جرّب الإصدار المرشح)
+## Try the release candidate (جرّب الإصدار المرشح) {#try-the-release-candidate}
 
 ```sh
 npm install hono@next
 ```
 
-## ESM only (ESM فقط)
+## ESM only (ESM فقط) {#esm-only}
 
 `hono` يُنشَر كـ ESM فقط. تمت إزالة بنية CommonJS.
 
 على Node.js، يُشترط الإصدار 22.12 أو أحدث. `require('hono')` لا يزال يعمل هناك، لأن Node.js 22.12 يمكنه `require()` وحدات `ES`.
 
-## Runtime adapters are separate packages (محوّلات بيئة التشغيل حزم منفصلة)
+## Runtime adapters are separate packages (محوّلات بيئة التشغيل حزم منفصلة) {#runtime-adapters-are-separate-packages}
 
 محوّلات بيئة التشغيل (runtime adapters) ضمن `hono/<runtime>` لم تعد مُضمّنة مع `hono`. ثبِّت الحزمة المقابلة واستورِد منها.
 
@@ -49,7 +49,7 @@ import { serveStatic } from '@hono/bun'
 
 `hono/adapter` (`env()` و `getRuntimeKey()`) يبقى في `hono`.
 
-## `onError()` and `notFound()` register routable middleware (`onError()` و `notFound()` تسجيل وسيط قابل للتوجيه)
+## `onError()` and `notFound()` register routable middleware (`onError()` و `notFound()` تسجيل وسيط قابل للتوجيه) {#onerror-and-notfound-register-routable-middleware}
 
 `onError()` يقبل الآن البرمجيات الوسيطة (middleware) باستخدام `(c, next)` التوقيع بدلاً من `(err, c)`. اقرأ الخطأ من `c.error`:
 
@@ -89,11 +89,11 @@ app.notFound(
 
 `notFound()` تعمل البرمجية الوسيطة (middleware) لكلٍّ من الطلبات غير المتطابقة والصريحة `c.notFound()` الاستدعاءات. إذا وصلت السلسلة إلى نهايتها دون استجابة نهائية، يتم استخدام معالج الأخطاء المدمج أو معالج عدم العثور (not-found). الأخطاء المُرماة من `onError()` يتم التعامل مع البرمجيات الوسيطة (middleware) بواسطة معالج الأخطاء المدمج (built-in error handler) بدلًا من تسربها من `app.fetch()`.
 
-## Non-Error throws go to `onError` (الأخطاء المرميّة غير Error تذهب إلى `onError`)
+## Non-Error throws go to `onError` (الأخطاء المرميّة غير Error تذهب إلى `onError`) {#non-error-throws-go-to-onerror}
 
 أي قيمة من نوع غير Error تُلقى من معالج أو برمجية وسيطة، مثل سلسلة نصية أو كائن بسيط، تذهب الآن إلى `onError` مُغلّف في `Error`. القيمة الأصلية متاحة كـ `c.error.cause`، وتُستخدم سلسلة نصية مرفوعة (thrown) أيضًا كـ `c.error.message`. لم يعد ينتشر خارج `app.fetch()`.
 
-## `getColorEnabledAsync()` is removed (`getColorEnabledAsync()` يُزال)
+## `getColorEnabledAsync()` is removed (`getColorEnabledAsync()` يُزال) {#getcolorenabledasync-is-removed}
 
 `getColorEnabledAsync()` من `hono/utils/color` أُزيل. استخدم `getColorEnabled()` وتمرير الارتباطات على Cloudflare Workers. الـ `logger()` تقوم البرمجية الوسيطة (middleware) بهذا بنفسها، لذا لا تحتاج إلى أي تغيير.
 
@@ -105,7 +105,7 @@ const enabled = await getColorEnabledAsync()
 const enabled = getColorEnabled(c.env)
 ```
 
-## `c.req.query()` may return `undefined` values (`c.req.query()` قد يُرجع `undefined` القيم)
+## `c.req.query()` may return `undefined` values (`c.req.query()` قد يُرجع `undefined` القيم) {#creqquery-may-return-undefined-values}
 
 `c.req.query()` و `c.req.queries()` بدون مفتاح تُعيد الآن `Record<string, string | undefined>` و `Record<string, string[] | undefined>`، لأنه قد يكون المفتاح غائبًا.
 
@@ -117,7 +117,7 @@ const { name } = c.req.query() // string
 const { name } = c.req.query() // string | undefined
 ```
 
-## `c.req.json()` returns `unknown` (`c.req.json()` يُرجع `unknown`)
+## `c.req.json()` returns `unknown` (`c.req.json()` يُرجع `unknown`) {#creqjson-returns-unknown}
 
 `c.req.json()` يُرجع `Promise<unknown>` بدلاً من `Promise<any>`. مرّر النوع صراحةً، أو استخدم `c.req.valid()` باستخدام مُدقِّق.
 
@@ -129,11 +129,11 @@ const body = await c.req.json() // any
 const body = await c.req.json<{ name: string }>()
 ```
 
-## `c.json()` throws for a value that is not JSON serializable (`c.json()` يُطلق خطأً لقيمة غير قابلة للتسلسل كـ JSON)
+## `c.json()` throws for a value that is not JSON serializable (`c.json()` يُطلق خطأً لقيمة غير قابلة للتسلسل كـ JSON) {#cjson-throws-for-a-value-that-is-not-json-serializable}
 
 `c.json(undefined)` كان يُعيد جسمًا فارغًا. الآن يُطلق `TypeError`، مثل `Response.json()`. الأمر نفسه ينطبق على دالة أو رمز (symbol).
 
-## Wildcard matching is the same in every router (مطابقة أحرف البدل متطابقة في كل موجّه)
+## Wildcard matching is the same in every router (مطابقة أحرف البدل متطابقة في كل موجّه) {#wildcard-matching-is-the-same-in-every-router}
 
 A `*` في نهاية المقطع يكون حرف بدل (wildcard) في كل موجّه (router)، وقد لا يطابق أي شيء. `*` في منتصف مقطع (segment)، مثل `/x*y`، ليس حرف بدل. المقطع الذي يكون فقط `*` يطابق مقطعًا واحدًا غير فارغ.
 
@@ -147,9 +147,9 @@ A `*` في نهاية المقطع يكون حرف بدل (wildcard) في كل �
 
 لم يطابق TrieRouter و PatternRouter `/x*/y` إلى `/xz/y` سابقًا. في RegExpRouter، `/x*/y` و `/x/*` لا يمكن تسجيلهما معًا ويُطلق `UnsupportedPathError`، لذلك يتراجع SmartRouter إلى TrieRouter.
 
-## Removed deprecated features (إزالة الميزات المهملة)
+## Removed deprecated features (إزالة الميزات المهملة) {#removed-deprecated-features}
 
-### `app.mount()`
+### `app.mount()` {#appmount}
 
 استخدم [تركيب البرمجية الوسيطة](https://hono.dev/docs/middleware/builtin/mount) بدلاً من ذلك.
 
@@ -163,7 +163,7 @@ app.mount('/itty-router', ittyRouter.handle)
 app.all('/itty-router/*', mount(ittyRouter.handle))
 ```
 
-### `app.fire()`
+### `app.fire()` {#appfire}
 
 استخدم `fire()` من `@hono/service-worker` بدلاً من ذلك.
 
@@ -177,7 +177,7 @@ app.fire()
 fire(app)
 ```
 
-### `c.req.matchedRoutes` and `c.req.routePath` (`c.req.matchedRoutes` و `c.req.routePath`)
+### `c.req.matchedRoutes` and `c.req.routePath` (`c.req.matchedRoutes` و `c.req.routePath`) {#creqmatchedroutes-and-creqroutepath}
 
 استخدم `matchedRoutes()` و `routePath()` من `hono/route` بدلاً من ذلك.
 
@@ -191,7 +191,7 @@ app.get('/posts/:id', (c) => c.text(c.req.routePath))
 app.get('/posts/:id', (c) => c.text(routePath(c)))
 ```
 
-### SSG hook options (خيارات خطاف SSG)
+### SSG hook options (خيارات خطاف SSG) {#ssg-hook-options}
 
 الـ `beforeRequestHook`, `afterResponseHook`، و `afterGenerateHook` خيارات `toSSG()` تُزال. مرّرها كإضافة (plugin) عبر `plugins` بدلاً من ذلك. `defaultPlugin()`، الذي يتخطى الاستجابات غير 200، يُطبَّق فقط عندما `plugins` مُحذوف، لذا أضفه صراحةً إذا احتجته.
 
@@ -205,7 +205,7 @@ toSSG(app, fs, { beforeRequestHook })
 toSSG(app, fs, { plugins: [{ beforeRequestHook }, defaultPlugin()] })
 ```
 
-### Others (أخرى)
+### Others (أخرى) {#others}
 
 - برمجيات Bearer Auth البرمجية الوسيطة - `noAuthenticationHeaderMessage`, `invalidAuthenticationHeaderMessage`، و `invalidTokenMessage` أُزيلت. استخدم `noAuthenticationHeader.message`, `invalidAuthenticationHeader.message`، و `invalidToken.message` بدلاً من ذلك.
 - برمجية وسيطة لخدمة الملفات الثابتة - `pathResolve` أُزيل الخيار. لم يعد يُستخدم.

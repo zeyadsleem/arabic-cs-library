@@ -10,14 +10,14 @@ lang: ar
 
 إنه مُسجِّل بسيط.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { logger } from 'hono/logger'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -26,7 +26,7 @@ app.use(logger())
 app.get('/', (c) => c.text('Hello Hono!'))
 ```
 
-## Logging Details (تفاصيل التسجيل)
+## Logging Details (تفاصيل التسجيل) {#logging-details}
 
 يسجل وسيط المسجّل (Logger Middleware) التفاصيل التالية لكل طلب:
 
@@ -42,18 +42,18 @@ app.get('/', (c) => c.text('Hello Hono!'))
 
 لتعطيل _تلوين رموز الحالة_، يمكنك تعيين `NO_COLOR` متغير بيئة. هذه طريقة شائعة لتعطيل رموز الهروب اللونية ANSI (ANSI color escape codes) في مكتبات التسجيل، وهي موصوفة في <https://no-color.org/>. لاحظ أن Cloudflare Workers ليس لديها `process.env` كائن، لذا سيتحوّل افتراضيًا إلى مخرجات سجل نصية عادية.
 
-## PrintFunc
+## PrintFunc {#printfunc}
 
 يقبل وسيط السجل (Logger Middleware) خيارًا اختياريًا `PrintFunc` كدالة كمعامل. تتيح لك هذه الدالة تخصيص المسجّل (logger) وإضافة سجلات إضافية.
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> `fn:` `PrintFunc(str: string, ...rest: string[])`
+### <Badge type="info" text="optional" /> `fn:` `PrintFunc(str: string, ...rest: string[])` {#fn-printfuncstr-string-rest-string}
 
 - `str`: تم تمريره بواسطة المُسجِّل.
 - `...rest`: خصائص نصّية إضافية تُطبع إلى الطرفية.
 
-### Example (مثال)
+### Example (مثال) {#example}
 
 إعداد مخصص لـ `PrintFunc` الدالة إلى برمجية Logger البرمجية الوسيطة:
 

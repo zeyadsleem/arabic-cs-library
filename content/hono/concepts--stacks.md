@@ -11,7 +11,7 @@ lang: ar
 يجعل Hono الأمور السهلة سهلة والصعبة سهلة.
 إنه مناسب ليس فقط لإرجاع JSON، بل إنه رائع أيضًا لبناء تطبيق كامل المكدس (full-stack) بما في ذلك خوادم REST API والعميل.
 
-## RPC
+## RPC {#rpc}
 
 تتيح لك ميزة RPC في Hono مشاركة مواصفات API مع تغيير بسيط في الكود الخاص بك.
 العميل الناتج عن `hc` سيقرأ المواصفة (spec) ويصل إلى نقطة النهاية بأمان الأنواع (type-safety).
@@ -26,7 +26,7 @@ lang: ar
 يمكننا تسمية مجموعة هذه المكوّنات بـ **Hono Stack**.
 الآن لننشئ خادم API وعميلًا باستخدامه.
 
-## Writing API (كتابة API)
+## Writing API (كتابة API) {#writing-api}
 
 أولًا، اكتب نقطة نهاية (endpoint) تستقبل طلب GET وتُعيد JSON.
 
@@ -42,7 +42,7 @@ app.get('/hello', (c) => {
 })
 ```
 
-## Validation with Zod (التحقق باستخدام Zod)
+## Validation with Zod (التحقق باستخدام Zod) {#validation-with-zod}
 
 تحقّق باستخدام Zod لتلقّي قيمة معامل الاستعلام (query parameter).
 
@@ -69,7 +69,7 @@ app.get(
 )
 ```
 
-## Sharing the Types (مشاركة الأنواع)
+## Sharing the Types (مشاركة الأنواع) {#sharing-the-types}
 
 لإصدار مواصفة نقطة النهاية، صدّر نوعها.
 
@@ -97,7 +97,7 @@ const route = app.get(
 export type AppType = typeof route
 ```
 
-## Client (العميل)
+## Client (العميل) {#client}
 
 التالي، التنفيذ من جانب العميل.
 أنشئ كائن عميل بتمرير `AppType` اكتب إلى `hc` كأنواع عامة.
@@ -130,7 +130,7 @@ console.log(`${data.message}`)
 
 ![](/images/hono/ss03.png)
 
-## With React (مع React)
+## With React (مع React) {#with-react}
 
 يمكنك إنشاء تطبيقات على Cloudflare Workers باستخدام React.
 

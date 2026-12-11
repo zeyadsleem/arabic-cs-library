@@ -10,7 +10,7 @@ lang: ar
 
 Hono CLI (`hono`) هي أداة سطر أوامر (CLI) لـ Hono، مصممة للوكلاء البرمجيين (coding agents). تحمّل تطبيق Hono الخاص بك مباشرة، لذا يمكن للوكيل فحص التطبيق واختباره دون تشغيل خادم. تطبع الأوامر JSON افتراضيًا. `routes`, `request`, `benchmark`، و `ssg` خذ `--plain` عندما يقرأ الإنسان المخرجات.
 
-## Installation (التثبيت)
+## Installation (التثبيت) {#installation}
 
 ثبّته في مشروعك. يجد وكلاء البرمجة في `package.json`.
 
@@ -24,7 +24,7 @@ npm install -D @hono/cli
 npm install -g @hono/cli
 ```
 
-## Output (المخرجات)
+## Output (المخرجات) {#output}
 
 تطبع الأوامر JSON إلى stdout. `snapshot` يطبع بدلاً من ذلك أسطر JSONL دفعةً واحدة.
 
@@ -35,7 +35,7 @@ npm install -g @hono/cli
 
 `hono --help` يبدأ بملاحظة قصيرة لوكلاء البرمجة، و `hono <command> --help` يحتوي على أمثلة وملاحظات لكل أمر. لا يحتاج الوكيل (agent) إلى أي شيء آخر لاستخدام واجهة CLI.
 
-## Commands (الأوامر)
+## Commands (الأوامر) {#commands}
 
 | الأمر                      | ما الذي يفعله                                           |
 | ---------------------------- | ------------------------------------------------------ |
@@ -50,7 +50,7 @@ npm install -g @hono/cli
 
 `file` هو المسار إلى ملف تطبيقك. عند حذفه، يتم العثور على التطبيق في `src/index.ts`, `src/index.tsx`, `src/index.js`، أو `src/index.jsx`. TypeScript وJSX مدعومان.
 
-### routes
+### routes {#routes}
 
 اعرض جميع مسارات تطبيق Hono لديك، مثل [`showRoutes()`](https://hono.dev/docs/helpers/dev#showroutes). يتم حل المسارات (routes) من مثيل التطبيق الفعلي، لذا فإن التطبيقات الفرعية المُثبَّتة (sub-apps) و `basePath` يتم توسيعها.
 
@@ -86,7 +86,7 @@ hono routes --verbose src/app.ts
 }
 ```
 
-### request
+### request {#request}
 
 أرسل طلبًا إلى تطبيقك عبر `app.request()`. لا حاجة إلى خادم. `path` يُضبط افتراضيًا على `/`.
 
@@ -133,17 +133,17 @@ hono request / --runtime bun
 echo 'app.get("/hello", (c) => c.json({ ok: true }))' | hono request /hello -
 ```
 
-#### Cloudflare bindings (ارتباطات Cloudflare)
+#### Cloudflare bindings (ارتباطات Cloudflare) {#cloudflare-bindings}
 
 في مشروع يحتوي على إعدادات wrangler، `c.env` يحمل الارتباطات المحلية الحقيقية (KV و D1 و R2 و vars) تلقائيًا، بينما يعمل التطبيق على Node.js. يعمل هذا في `request`, `batch`, `snapshot`، و `ssg`. تخطَّه باستخدام `--no-bindings`. يحتاج [wrangler](https://developers.cloudflare.com/workers/wrangler/) المثبّتة في المشروع.
 
 `--runtime workerd` يشغّل التطبيق بالكامل داخل workerd بدلًا من ذلك، مع إعداد wrangler. إنه أثقل، لكنه وقت التشغيل الكامل. نقطة الدخول هي `main` في إعداد wrangler، لذا لا تمرّر وسيط ملف.
 
-#### Vite
+#### Vite {#vite}
 
 `--runtime vite` يرسل الطلبات عبر خادم تطوير Vite الخاص بالمشروع، لتطبيق يبنيه إضافة (plugin) Vite. يأتي التطبيق من إعداد Vite، لذا لا تمرر وسيطة ملف. وهو الافتراضي في مشروع به `cloudflare.config.ts` وإعداد Vite، حيث `c.env` يحتوي على الارتباطات، وفي مشروع Vite بدون `src/index.ts`. يعمل هذا في `request`, `batch`، و `snapshot`. وسيط ملف، `--no-bindings`, `--trace`، أو `--watch` يشغّل التطبيق على Node.js بدلاً من ذلك.
 
-### batch
+### batch {#batch}
 
 شغّل طلبات متعددة من JSONL في استدعاء واحد، بالترتيب، مقابل مثيل تطبيق واحد. تنتقل الحالة في الذاكرة (in-memory) بين الخطوات.
 
@@ -172,7 +172,7 @@ JSONL
 - `--runtime <runtime>` - `node` (افتراضي)، `workerd`، أو `vite`
 - `--no-bindings` - تخطّي تحميل ارتباطات Cloudflare المحلية
 
-### snapshot
+### snapshot {#snapshot}
 
 اطبع السلوك الحالي للتطبيق كأسطر JSONL مجمعة إلى stdout. لا تتم كتابة أي ملف.
 
@@ -191,7 +191,7 @@ hono snapshot --status-only src/app.ts
 - `--runtime <runtime>` - `node` (افتراضي)، `workerd`، أو `vite`
 - `--no-bindings` - تخطّي تحميل ارتباطات Cloudflare المحلية
 
-### diff
+### diff {#diff}
 
 أظهر ما تفعله تغييراتك غير الملتزمة (uncommitted) بالتطبيق. يشغّل التطبيق عند آخر commit وكما هو الآن، ويقارن الإجابات. لا شيء لالتقاطه أولًا.
 
@@ -221,7 +221,7 @@ hono diff --base main
 }
 ```
 
-### benchmark
+### benchmark {#benchmark}
 
 قم بقياس أداء تطبيق Hono الخاص بك. إنه معيار مصغر (micro benchmark) للتوجيه والمعالجات: `app.request()` يُستدعى مباشرة، دون مجموعة تقنيات HTTP ودون شبكة. كل تشغيل يحدث في عملية جديدة، لذا تكون النتائج قابلة للمقارنة.
 
@@ -241,7 +241,7 @@ hono benchmark --hono ../hono
 
 فرق بضعة بالمئة يعتبر ضجيجًا (noise). للمقارنة، شغّله أكثر من مرة وتحقق من أن الفرق يتكرر.
 
-### ssg
+### ssg {#ssg}
 
 أنشئ ملفات ثابتة من تطبيق Hono الخاص بك، مثل [مساعد SSG](https://hono.dev/docs/helpers/ssg).
 
@@ -268,7 +268,7 @@ hono ssg --exclude '/api/*'
 }
 ```
 
-### init
+### init {#init}
 
 أضف تطبيق Hono من [`create-hono`](https://hono.dev/docs/guides/create-hono) القالب إلى الدليل الحالي. استخدمه في مشروع موجود بالفعل، حيث `npm create hono` لا يمكن.
 

@@ -15,7 +15,7 @@ lang: ar
 
 مثال: `Bearer my.token.value` أو `Basic my.token.value`
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
@@ -23,7 +23,7 @@ import { jwt } from 'hono/jwt'
 import type { JwtVariables } from 'hono/jwt'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 // Specify the variable types to infer the `c.get('jwtPayload')`:
@@ -81,23 +81,23 @@ app.use('/auth/*', (c, next) => {
 ```
 
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="danger" text="required" /> secret: `string`
+### <Badge type="danger" text="required" /> secret: `string` {#secret-string}
 
 قيمة مفتاحك السري.
 
-### <Badge type="danger" text="required" /> alg: `string`
+### <Badge type="danger" text="required" /> alg: `string` {#alg-string}
 
 نوع خوارزمية يُستخدم للتحقّق.
 
 الأنواع المتاحة هي `HS256` | `HS384` | `HS512` | `RS256` | `RS384` | `RS512` | `PS256` | `PS384` | `PS512` | `ES256` | `ES384` | `ES512` | `EdDSA`.
 
-### <Badge type="info" text="optional" /> cookie: `string`
+### <Badge type="info" text="optional" /> cookie: `string` {#cookie-string}
 
 إذا تم تعيين هذه القيمة، يتم استرجاع القيمة من ترويسة ملفات تعريف الارتباط باستخدام تلك القيمة كمفتاح، ثم يتم التحقق منها كرمز (token).
 
-### <Badge type="info" text="optional" /> `headerName`: `string`
+### <Badge type="info" text="optional" /> `headerName`: `string` {#headername-string}
 
 اسم الترويسة (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
@@ -112,7 +112,7 @@ app.use(
 )
 ```
 
-### <Badge type="info" text="optional" /> realm: `string`
+### <Badge type="info" text="optional" /> realm: `string` {#realm-string}
 
 نطاق الحماية الموصوف بواسطة `realm` معامل `WWW-Authenticate` ترويسة التحدي (challenge) المُعادة عند `401` الاستجابات. القيمة الافتراضية هي عنوان URL للطلب.
 
@@ -126,28 +126,28 @@ app.use(
 )
 ```
 
-### <Badge type="info" text="optional" /> `verification`: `VerifyOptions`
+### <Badge type="info" text="optional" /> `verification`: `VerifyOptions` {#verification-verifyoptions}
 
 خيارات تتحكّم في التحقّق من الرمز.
 
 [Keep in sync with jwk.md]: #
 
-#### <Badge type="info" text="optional" /> VerifyOptions.iss: `string | RegExp`
+#### <Badge type="info" text="optional" /> VerifyOptions.iss: `string | RegExp` {#verifyoptionsiss-string-regexp}
 
 المُصدِر المتوقّع المستخدَم للتحقّق من الرمز. الـ `iss` **لن** يتم التحقق من المطالبة إذا لم يتم تعيين هذا.
 
-#### <Badge type="info" text="optional" /> VerifyOptions.aud: `string | string[] | RegExp`
+#### <Badge type="info" text="optional" /> VerifyOptions.aud: `string | string[] | RegExp` {#verifyoptionsaud-string-string-regexp}
 
 الجمهور المتوقع المستخدم للتحقق من الرمز المميز. إذا تم تعيين ذلك، يجب أن يتضمن الرمز المميز `aud` المطلوب، ويجب أن تطابق قيمة جمهور (audience) واحدة على الأقل.
 
-#### <Badge type="info" text="optional" /> VerifyOptions.nbf: `boolean`
+#### <Badge type="info" text="optional" /> VerifyOptions.nbf: `boolean` {#verifyoptionsnbf-boolean}
 
 الـ `nbf` سيتم التحقق من مُطالَبة (claim) "عدم الاستخدام قبل" (not before) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
-#### <Badge type="info" text="optional" /> VerifyOptions.iat: `boolean`
+#### <Badge type="info" text="optional" /> VerifyOptions.iat: `boolean` {#verifyoptionsiat-boolean}
 
 الـ `iat` سيتم التحقق من مُطالَبة (claim) وقت الإصدار (issued at) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.
 
-#### <Badge type="info" text="optional" /> VerifyOptions.exp: `boolean`
+#### <Badge type="info" text="optional" /> VerifyOptions.exp: `boolean` {#verifyoptionsexp-boolean}
 
 الـ `exp` سيتم التحقق من مُطالَبة (claim) وقت الانتهاء (expiration time) إذا كانت موجودة وكان هذا مضبوطًا على `true`. القيمة الافتراضية هي `true`.

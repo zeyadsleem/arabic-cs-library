@@ -12,7 +12,7 @@ Vercel هي سحابة الذكاء الاصطناعي (AI cloud)، حيث تو�
 
 يمكن نشر Hono على Vercel دون أي تهيئة (zero-configuration).
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفر قالب بداية لـ Vercel.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -66,7 +66,7 @@ bun i
 
 سنستخدم Vercel CLI للعمل على التطبيق محليًا في الخطوة التالية. إذا لم تكن قد ثبّتته بالفعل، ثبّته عالميًا باتباع [توثيق Vercel CLI](https://vercel.com/docs/cli).
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 في `index.ts` أو `src/index.ts` من مشروعك، صدّر تطبيق Hono كتصدير افتراضي (default export).
 
@@ -89,7 +89,7 @@ export default app
 
 إذا بدأت بـ `vercel` القَالَب، فهذا مُهيّأ لك بالفعل.
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 لتشغيل خادم التطوير محليًا:
 
@@ -99,7 +99,7 @@ vercel dev
 
 زيارة `localhost:3000` سيستجيب باستجابة نصية.
 
-## 4. Deploy (4. النشر)
+## 4. Deploy (4. النشر) {#4-deploy}
 
 النشر إلى Vercel باستخدام `vc deploy`.
 
@@ -107,6 +107,6 @@ vercel dev
 vercel deploy
 ```
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءة إضافية) {#further-reading}
 
 [تعرّف على المزيد حول Hono في توثيق Vercel](https://vercel.com/docs/frameworks/backend/hono).

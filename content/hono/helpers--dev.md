@@ -15,7 +15,7 @@ import { Hono } from 'hono'
 import { getRouterName, showRoutes } from 'hono/dev'
 ```
 
-## `getRouterName()`
+## `getRouterName()` {#getroutername}
 
 يمكنك الحصول على اسم الموجّه (router) المستخدَم حالياً عبر `getRouterName()`.
 
@@ -27,7 +27,7 @@ const app = new Hono()
 console.log(getRouterName(app))
 ```
 
-## `showRoutes()`
+## `showRoutes()` {#showroutes}
 
 `showRoutes()` تعرض الدالة المسارات المسجَّلة في وحدة التحكم (console) لديك.
 
@@ -61,12 +61,12 @@ GET   /v1/posts/:id
 POST  /v1/posts
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> verbose: `boolean`
+### <Badge type="info" text="optional" /> verbose: `boolean` {#verbose-boolean}
 
 عند الضبط على `true`، فإنه يعرض معلومات مفصّلة.
 
-### <Badge type="info" text="optional" /> colorize: `boolean`
+### <Badge type="info" text="optional" /> colorize: `boolean` {#colorize-boolean}
 
 عند الضبط على `false`، فلن يكون الناتج ملوّنًا.

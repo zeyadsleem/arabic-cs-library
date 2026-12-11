@@ -13,12 +13,12 @@ lang: ar
 
 يمكنك استخدام Hono، وكتابة الكود بلغة TypeScript، وتشغيل التطبيق باستخدام `deno` الأمر، ثم انشره إلى "Deno Deploy".
 
-## 1. Install Deno (1. تثبيت Deno)
+## 1. Install Deno (1. تثبيت Deno) {#1-install-deno}
 
 أولاً، ثبّت `deno` الأمر.
 يرجى الرجوع إلى [الوثيقة الرسمية](https://docs.deno.com/runtime/getting_started/installation/).
 
-## 2. Setup (2. الإعداد)
+## 2. Setup (2. الإعداد) {#2-setup}
 
 يتوفر قالب بداية لـ Deno.
 ابدأ مشروعك باستخدام [`deno init`](https://docs.deno.com/runtime/reference/cli/init/) الأمر.
@@ -33,7 +33,7 @@ deno init --npm hono --template=deno my-app
 cd my-app
 ```
 
-## 3. Hello World (3. مرحبًا بالعالم)
+## 3. Hello World (3. مرحبًا بالعالم) {#3-hello-world}
 
 تعديل `main.ts`:
 
@@ -47,7 +47,7 @@ app.get('/', (c) => c.text('Hello Deno!'))
 Deno.serve(app.fetch)
 ```
 
-## 4. Run (4. تشغيل)
+## 4. Run (4. تشغيل) {#4-run}
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:8000` في متصفح الويب الخاص بك.
 
@@ -55,7 +55,7 @@ Deno.serve(app.fetch)
 deno task start
 ```
 
-## Change port number (تغيير رقم المنفذ)
+## Change port number (تغيير رقم المنفذ) {#change-port-number}
 
 يمكنك تحديد رقم المنفذ (port) عبر تحديث وسائط (arguments) `Deno.serve` في `main.ts`:
 
@@ -64,7 +64,7 @@ Deno.serve(app.fetch) // [!code --]
 Deno.serve({ port: 8787 }, app.fetch) // [!code ++]
 ```
 
-## Serve static files (تقديم الملفات الثابتة)
+## Serve static files (تقديم الملفات الثابتة) {#serve-static-files}
 
 لخدمة الملفات الثابتة، استخدم `serveStatic` من `@hono/deno` الحزمة.
 
@@ -101,7 +101,7 @@ Deno.serve(app.fetch)
         └── dinotocat.png
 ```
 
-### `rewriteRequestPath`
+### `rewriteRequestPath` {#rewriterequestpath}
 
 إذا كنت تريد تعيين `http://localhost:8000/static/*` إلى `./statics`، يمكنك استخدام `rewriteRequestPath` option:
 
@@ -116,7 +116,7 @@ app.get(
 )
 ```
 
-### `mimes`
+### `mimes` {#mimes}
 
 يمكنك إضافة أنواع MIME باستخدام `mimes`:
 
@@ -132,7 +132,7 @@ app.get(
 )
 ```
 
-### `onFound`
+### `onFound` {#onfound}
 
 يمكنك تحديد المعالجة عند العثور على الملف المطلوب باستخدام `onFound`:
 
@@ -148,7 +148,7 @@ app.get(
 )
 ```
 
-### `onNotFound`
+### `onNotFound` {#onnotfound}
 
 يمكنك تحديد المعالجة عندما لا يتم العثور على الملف المطلوب باستخدام `onNotFound`:
 
@@ -163,7 +163,7 @@ app.get(
 )
 ```
 
-### `precompressed`
+### `precompressed` {#precompressed}
 
 الـ `precompressed` يتحقّق الخيار مما إذا كانت الملفات ذات امتدادات مثل `.br` أو `.gz` متاحة ويقدّمها بناءً على `Accept-Encoding` ترويسة. يعطي الأولوية لـ Brotli، ثم Zstd، ثم Gzip. إذا لم يتوفر أي منها، فإنه يقدم الملف الأصلي.
 
@@ -176,14 +176,14 @@ app.get(
 )
 ```
 
-## Deno Deploy
+## Deno Deploy {#deno-deploy}
 
 Deno Deploy هي منصة serverless لتشغيل تطبيقات JavaScript و TypeScript في السحابة.
 يوفر مستوى إدارة (management plane) لنشر وتشغيل التطبيقات عبر عمليات التكامل مثل النشر عبر GitHub.
 
 يعمل Hono أيضًا على Deno Deploy. يُرجى الرجوع إلى [الوثيقة الرسمية](https://docs.deno.com/deploy/manual/).
 
-## Testing (الاختبار)
+## Testing (الاختبار) {#testing}
 
 اختبار التطبيق على Deno أمر سهل.
 يمكنك الكتابة باستخدام `Deno.test` واستخدم `assert` أو `assertEquals` من [`@std/assert`](https://jsr.io/@std/assert).
@@ -211,7 +211,7 @@ Deno.test('Hello World', async () => {
 deno test hello.ts
 ```
 
-## npm and JSR (npm و JSR)
+## npm and JSR (npm و JSR) {#npm-and-jsr}
 
 Hono متاح على كلٍّ من [`npm`](https://www.npmjs.com/package/hono) و [`JSR`](https://jsr.io/@hono/hono) (سجل JavaScript). يمكنك استخدام أيٍّ من `npm:hono` أو `jsr:@hono/hono` في `deno.json`:
 

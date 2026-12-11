@@ -17,14 +17,14 @@ lang: ar
 curl -H 'Authorization: Bearer honoiscool' http://localhost:8787/auth/page
 ```
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { bearerAuth } from 'hono/bearer-auth'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 > [!NOTE]
 > الخاص بك `token` يجب أن يطابق التعبير النمطي `/[A-Za-z0-9._~+/-]+=*/`، وإلا سيتم إرجاع خطأ 400. ومن الجدير بالذكر أن هذا التعبير النمطي (regex) يستوعب رموز JWT المرمزة بـ Base64 الآمنة لعناوين URL ورموز Base64 القياسية معًا. لا تتطلب هذه البرمجية الوسيطة أن يكون رمز الـ
@@ -95,34 +95,34 @@ app.use(
 )
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="danger" text="required" /> token: `string` | `string[]`
+### <Badge type="danger" text="required" /> token: `string` | `string[]` {#token-string-string}
 
 النص الذي يُتحقَّق به من الرمز المميز (bearer token) الوارد.
 
-### <Badge type="info" text="optional" /> realm: `string`
+### <Badge type="info" text="optional" /> realm: `string` {#realm-string}
 
 اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `""`.
 اعرف المزيد: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate#directives
 
-### <Badge type="info" text="optional" /> prefix: `string`
+### <Badge type="info" text="optional" /> prefix: `string` {#prefix-string}
 
 البادئة (أو المعروفة بـ `schema`) لقيمة ترويسة Authorization. الافتراضي هو `"Bearer"`.
 
-### <Badge type="info" text="optional" /> `headerName`: `string`
+### <Badge type="info" text="optional" /> `headerName`: `string` {#headername-string}
 
 اسم الترويسة. القيمة الافتراضية هي `Authorization`.
 
-### <Badge type="info" text="optional" /> `hashFunction`: `Function`
+### <Badge type="info" text="optional" /> `hashFunction`: `Function` {#hashfunction-function}
 
 دالة لمعالجة التجزئة (hashing) للمقارنة الآمنة بين رموز (tokens) المصادقة.
 
-### <Badge type="info" text="optional" /> `verifyToken`: `(token: string, c: Context) => boolean | Promise<boolean>`
+### <Badge type="info" text="optional" /> `verifyToken`: `(token: string, c: Context) => boolean | Promise<boolean>` {#verifytoken-token-string-c-context-boolean-promise}
 
 الدالة للتحقق من الرمز (token).
 
-### <Badge type="info" text="optional" /> noAuthenticationHeader: `object`
+### <Badge type="info" text="optional" /> noAuthenticationHeader: `object` {#noauthenticationheader-object}
 
 يخصص استجابة الخطأ عندما لا يحتوي الطلب على ترويسة مصادقة.
 
@@ -131,14 +131,14 @@ app.use(
 
 `MessageFunction` هو `(c: Context) => string | object | Promise<string | object>`.
 
-### <Badge type="info" text="optional" /> invalidAuthenticationHeader: `object`
+### <Badge type="info" text="optional" /> invalidAuthenticationHeader: `object` {#invalidauthenticationheader-object}
 
 يخصص استجابة الخطأ عندما يكون تنسيق ترويسة المصادقة (authentication header) غير صالح.
 
 - `wwwAuthenticateHeader`: `string | object | MessageFunction` - يخصّص قيمة ترويسة WWW-Authenticate.
 - `message`: `string | object | MessageFunction` - الرسالة المخصّصة لجسم الاستجابة.
 
-### <Badge type="info" text="optional" /> `invalidToken`: `object`
+### <Badge type="info" text="optional" /> `invalidToken`: `object` {#invalidtoken-object}
 
 يخصّص استجابة الخطأ عندما يكون الرمز (token) غير صالح.
 

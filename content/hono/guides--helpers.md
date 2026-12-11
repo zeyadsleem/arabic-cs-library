@@ -25,7 +25,7 @@ app.get('/cookie', (c) => {
 })
 ```
 
-## Available Helpers (المساعدات المتاحة)
+## Available Helpers (المساعدات المتاحة) {#available-helpers}
 
 - [يقبل](https://hono.dev/docs/helpers/accepts)
 - [المهايئ](https://hono.dev/docs/helpers/adapter)

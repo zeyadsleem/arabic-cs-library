@@ -13,14 +13,14 @@ lang: ar
 
 لمزيد من المعلومات حول كيفية عمل مخطط المصادقة الأساسية (Basic auth) داخليًا، راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication#basic_authentication_scheme).
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { basicAuth } from 'hono/basic-auth'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -72,34 +72,34 @@ app.use(
 )
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="danger" text="required" /> username: `string` (<Badge type="danger" text="required" /> اسم المستخدم: `string`)
+### <Badge type="danger" text="required" /> username: `string` (<Badge type="danger" text="required" /> اسم المستخدم: `string`) {#username-string}
 
 اسم المستخدم للمستخدم الذي يقوم بالمصادقة.
 
-### <Badge type="danger" text="required" /> password: `string` (<Badge type="danger" text="required" /> كلمة المرور: `string`)
+### <Badge type="danger" text="required" /> password: `string` (<Badge type="danger" text="required" /> كلمة المرور: `string`) {#password-string}
 
 قيمة كلمة المرور الخاصة باسم المستخدم المُقدَّم للمصادقة ضده.
 
-### <Badge type="info" text="optional" /> realm: `string`
+### <Badge type="info" text="optional" /> realm: `string` {#realm-string}
 
 اسم نطاق المجال (realm)، كجزء من ترويسة التحدي WWW-Authenticate المرتجعة. الافتراضي هو `"Secure Area"`.  
 اعرف المزيد: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate#directives
 
-### <Badge type="info" text="optional" /> `hashFunction`: `Function`
+### <Badge type="info" text="optional" /> `hashFunction`: `Function` {#hashfunction-function}
 
 دالة للتعامل مع التجزئة (hashing) للمقارنة الآمنة لكلمات المرور.
 
-### <Badge type="info" text="optional" /> `verifyUser`: `(username: string, password: string, c: Context) => boolean | Promise<boolean>`
+### <Badge type="info" text="optional" /> `verifyUser`: `(username: string, password: string, c: Context) => boolean | Promise<boolean>` {#verifyuser-username-string-password-string-c-context-boolean-promise}
 
 الدالة للتحقق من المستخدم.
 
-### <Badge type="info" text="optional" /> invalidUserMessage: `string | object | MessageFunction`
+### <Badge type="info" text="optional" /> invalidUserMessage: `string | object | MessageFunction` {#invalidusermessage-string-object-messagefunction}
 
 `MessageFunction` هو `(c: Context) => string | object | Promise<string | object>`. الرسالة المخصّصة إذا كان المستخدم غير صالح.
 
-### <Badge type="info" text="optional" /> `onAuthSuccess`: `(c: Context, username: string) => void | Promise<void>`
+### <Badge type="info" text="optional" /> `onAuthSuccess`: `(c: Context, username: string) => void | Promise<void>` {#onauthsuccess-c-context-username-string-void-promise}
 
 دالة استدعاء (callback) تُستدعى بعد المصادقة الناجحة. يتيح لك هذا تعيين متغيرات السياق أو تنفيذ تأثيرات جانبية دون إعادة تحليل ترويسة Authorization.
 
@@ -121,13 +121,13 @@ app.get('/auth/page', (c) => {
 })
 ```
 
-## More Options (مزيد من الخيارات)
+## More Options (مزيد من الخيارات) {#more-options}
 
-### <Badge type="info" text="optional" /> ...users: `{ username: string, password: string }[]`
+### <Badge type="info" text="optional" /> ...users: `{ username: string, password: string }[]` {#users-username-string-password-string-}
 
-## Recipes (وصفات)
+## Recipes (وصفات) {#recipes}
 
-### Defining Multiple Users (تعريف مستخدمين متعددين)
+### Defining Multiple Users (تعريف مستخدمين متعددين) {#defining-multiple-users}
 
 تتيح لك هذه البرمجية الوسيطة أيضًا تمرير معاملات عشوائية تحتوي على كائنات تحدد المزيد `username` و `password` أزواج.
 

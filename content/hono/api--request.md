@@ -10,7 +10,7 @@ lang: ar
 
 الـ `HonoRequest` كائن يمكن أخذُه من `c.req` الذي يغلّف [الطلب](https://developer.mozilla.org/en-US/docs/Web/API/Request) كائن.
 
-## param()
+## param() {#param}
 
 احصل على قيم معاملات المسار.
 
@@ -32,7 +32,7 @@ app.get('/entry/:id/comment/:commentId', async (c) => {
 })
 ```
 
-## query()
+## query() {#query}
 
 الحصول على معاملات سلسلة الاستعلام.
 
@@ -53,7 +53,7 @@ app.get('/search', async (c) => {
 })
 ```
 
-## queries()
+## queries() {#queries}
 
 الحصول على قيم متعددة لوسيط في سلسلة الاستعلام، مثل `/search?tags=A&tags=B`
 
@@ -69,7 +69,7 @@ app.get('/search', async (c) => {
 })
 ```
 
-## header()
+## header() {#header}
 
 الحصول على قيمة ترويسة الطلب.
 
@@ -99,7 +99,7 @@ const foo = c.req.header('X-Foo')
 ```
 
 
-## parseBody()
+## parseBody() {#parsebody}
 
 تحليل جسم الطلب من نوع `multipart/form-data` أو `application/x-www-form-urlencoded`
 
@@ -130,7 +130,7 @@ const data = body['foo']
 
 إذا تم رفع عدة ملفات، فسيُستخدم الأخير.
 
-### Multiple files (ملفات متعددة)
+### Multiple files (ملفات متعددة) {#multiple-files}
 
 ```ts twoslash
 import { Context } from 'hono'
@@ -144,7 +144,7 @@ body['foo[]']
 
 `[]` اللاحقة مطلوبة.
 
-### Multiple files or fields with same name (ملفات أو حقول متعددة بالاسم نفسه)
+### Multiple files or fields with same name (ملفات أو حقول متعددة بالاسم نفسه) {#multiple-files-or-fields-with-same-name}
 
 إذا كان لديك حقل إدخال يسمح بعدة `<input type="file" multiple />` أو عدة مربعات اختيار بنفس الاسم `<input type="checkbox" name="favorites" value="Hono"/>`.
 
@@ -161,7 +161,7 @@ body['foo']
 - إذا `body['foo']` ملفات متعددة، فستُحلَّل إلى `(string | File)[]`.
 - إذا `body['foo']` ملف واحد، فسيُحلَّل إلى `(string | File)`.
 
-### Dot notation (الترميز النقطي)
+### Dot notation (الترميز النقطي) {#dot-notation}
 
 إذا قمت بضبط `dot` خيار `true`، تُبنى القيمة المُرجعة بناءً على تدوين النقطة (dot notation).
 
@@ -183,7 +183,7 @@ const body = await c.req.parseBody({ dot: true })
 // body is `{ obj: { key1: 'value1', key2: 'value2' } }`
 ```
 
-## json()
+## json() {#json}
 
 يحلّل جسم الطلب من نوع `application/json`
 
@@ -197,7 +197,7 @@ app.post('/entry', async (c) => {
 })
 ```
 
-## text()
+## text() {#text}
 
 يحلّل جسم الطلب من نوع `text/plain`
 
@@ -211,7 +211,7 @@ app.post('/entry', async (c) => {
 })
 ```
 
-## arrayBuffer()
+## arrayBuffer() {#arraybuffer}
 
 يحلل جسم الطلب كـ `ArrayBuffer`
 
@@ -225,7 +225,7 @@ app.post('/entry', async (c) => {
 })
 ```
 
-## blob()
+## blob() {#blob}
 
 يحلل جسم الطلب كـ `Blob`.
 
@@ -239,7 +239,7 @@ app.post('/entry', async (c) => {
 })
 ```
 
-## formData()
+## formData() {#formdata}
 
 يحلل جسم الطلب كـ `FormData`.
 
@@ -253,7 +253,7 @@ app.post('/entry', async (c) => {
 })
 ```
 
-## valid()
+## valid() {#valid}
 
 احصل على البيانات المُتحقَّق منها.
 
@@ -275,7 +275,7 @@ app.post('/posts', async (c) => {
 
 انظر [قسم التحقق](https://hono.dev/docs/guides/validation) للاطلاع على أمثلة الاستخدام.
 
-## routePath
+## routePath {#routepath}
 
 **مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `routePath()` من [مساعد `Route`](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
 
@@ -296,7 +296,7 @@ app.get('/posts/:id', (c) => {
 { "path": "/posts/:id" }
 ```
 
-## matchedRoutes
+## matchedRoutes {#matchedroutes}
 
 **مهجور في v4.8.0**: هذه الخاصية مهجورة. استخدم `matchedRoutes()` من [مساعد `Route`](https://hono.dev/docs/helpers/route) بدلاً من ذلك.
 
@@ -324,7 +324,7 @@ app.use(async function logger(c, next) {
 })
 ```
 
-## path
+## path {#path}
 
 مسار الطلب.
 
@@ -338,7 +338,7 @@ app.get('/about/me', async (c) => {
 })
 ```
 
-## url
+## url {#url}
 
 سلاسل عنوان URL للطلب.
 
@@ -352,7 +352,7 @@ app.get('/about/me', async (c) => {
 })
 ```
 
-## method
+## method {#method}
 
 اسم طريقة الطلب.
 
@@ -366,7 +366,7 @@ app.get('/about/me', async (c) => {
 })
 ```
 
-## raw
+## raw {#raw}
 
 الخام [`Request`](https://developer.mozilla.org/en-US/docs/Web/API/Request) كائن.
 
@@ -378,7 +378,7 @@ app.post('/', async (c) => {
 })
 ```
 
-## cloneRawRequest()
+## cloneRawRequest() {#clonerawrequest}
 
 يستنسخ كائن Request الخام من HonoRequest. يعمل حتى بعد استهلاك نص الطلب بواسطة أدوات التحقق أو طرق HonoRequest.
 

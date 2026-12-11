@@ -10,14 +10,14 @@ lang: ar
 
 يوفّر Streaming Helper طرقاً لبث الاستجابات (streaming).
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { stream, streamText, streamSSE } from 'hono/streaming'
 ```
 
-## `stream()`
+## `stream()` {#stream}
 
 يُعيد استجابة تدفّق بسيطة كـ `Response` كائن.
 
@@ -36,7 +36,7 @@ app.get('/stream', (c) => {
 })
 ```
 
-## `streamText()`
+## `streamText()` {#streamtext}
 
 يُرجع استجابة متدفقة (streaming) بـ `Content-Type: text/plain`, `Transfer-Encoding: chunked`، و `X-Content-Type-Options: nosniff` الترويسات.
 
@@ -66,7 +66,7 @@ app.get('/streamText', (c) => {
 ```
 
 
-## `streamSSE()`
+## `streamSSE()` {#streamsse}
 
 يتيح لك بث أحداث الخادم المُرسَلة (Server-Sent Events - SSE) بسلاسة.
 
@@ -89,7 +89,7 @@ app.get('/sse', async (c) => {
 })
 ```
 
-## Error Handling (معالجة الأخطاء)
+## Error Handling (معالجة الأخطاء) {#error-handling}
 
 الوسيطة الثالثة لمساعد البث (streaming helper) هي معالج الأخطاء (error handler).
 هذه الوسيطة اختيارية؛ إذا لم تحددها، فسيتم إخراج الخطأ كخطأ في وحدة التحكم (console).

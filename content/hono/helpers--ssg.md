@@ -10,9 +10,9 @@ lang: ar
 
 ينشئ SSG Helper موقعًا ثابتًا من تطبيق Hono الخاص بك. سيسترجع محتويات المسارات المسجلة ويحفظها كملفات ثابتة.
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
-### Manual (يدوي)
+### Manual (يدوي) {#manual}
 
 إذا كان لديك تطبيق Hono بسيط كما يلي:
 
@@ -65,7 +65,7 @@ ls ./static
 about.html  index.html
 ```
 
-### Vite Plugin (إضافة Vite)
+### Vite Plugin (إضافة Vite) {#vite-plugin}
 
 باستخدام `@hono/vite-ssg` Vite Plugin، يمكنك التعامل مع العملية بسهولة.
 
@@ -73,11 +73,11 @@ about.html  index.html
 
 https://github.com/honojs/vite-plugins/tree/main/packages/ssg
 
-## toSSG
+## toSSG {#tossg}
 
 `toSSG` هي الدالة الرئيسية لتوليد المواقع الثابتة، حيث تأخذ تطبيقًا ووحدة نظام ملفات (filesystem) كمعاملات. وهي مبنية على ما يلي:
 
-### Input (المدخلات)
+### Input (المدخلات) {#input}
 
 تُحدَّد وسائط (arguments) toSSG في ToSSGInterface.
 
@@ -104,7 +104,7 @@ export interface FileSystemModule {
 }
 ```
 
-### Using adapters for Deno and Bun (استخدام المحوّلات لـ Deno و Bun)
+### Using adapters for Deno and Bun (استخدام المحوّلات لـ Deno و Bun) {#using-adapters-for-deno-and-bun}
 
 إذا كنت تريد استخدام SSG على Deno أو Bun، فإن `toSSG` الدالة مُوفّرة من قِبل `@hono/deno` و `@hono/bun` الحزم.
 
@@ -124,7 +124,7 @@ import { toSSG } from '@hono/bun'
 toSSG(app) // The second argument is an option typed `ToSSGOptions`.
 ```
 
-### Options (الخيارات)
+### Options (الخيارات) {#options}
 
 تُحدَّد الخيارات في واجهة ToSSGOptions.
 
@@ -142,7 +142,7 @@ export interface ToSSGOptions {
 - `extensionMap` خريطة تحتوي على `Content-Type` كمفتاح وسلسلة الامتداد كقيمة. يُستخدم هذا لتحديد امتداد ملف الإخراج.
 - `plugins` هي مصفوفة من إضافات SSG التي توسع وظائف عملية توليد المواقع الثابتة.
 
-### Output (المخرجات)
+### Output (المخرجات) {#output}
 
 `toSSG` يُعيد النتيجة في نوع Result التالي.
 
@@ -154,9 +154,9 @@ export interface ToSSGResult {
 }
 ```
 
-## Generate File (إنشاء ملف)
+## Generate File (إنشاء ملف) {#generate-file}
 
-### Route and Filename (المسار واسم الملف)
+### Route and Filename (المسار واسم الملف) {#route-and-filename}
 
 تنطبق القواعد التالية على معلومات المسار المسجلة واسم الملف المُنشأ. الافتراضي `./static` يتصرف كما يلي:
 
@@ -164,7 +164,7 @@ export interface ToSSGResult {
 - `/path` -> `./static/path.html`
 - `/path/` -> `./static/path/index.html`
 
-### File Extension (امتداد الملف)
+### File Extension (امتداد الملف) {#file-extension}
 
 يعتمد امتداد الملف على `Content-Type` التي يُعيدها كل مسار. على سبيل المثال، الاستجابات من `c.html` يتم حفظها كـ `.html`.
 
@@ -192,11 +192,11 @@ app.get('/html/', (c) => c.html('html'))
 app.get('/text/', (c) => c.text('text'))
 ```
 
-## Middleware (البرمجيات الوسيطة)
+## Middleware (البرمجيات الوسيطة) {#middleware}
 
 تقديم برمجية وسيطة مدمجة تدعم SSG.
 
-### ssgParams
+### ssgParams {#ssgparams}
 
 يمكنك استخدام واجهة API مثل `generateStaticParams` الخاص بـ `Next.js`.
 
@@ -223,7 +223,7 @@ app.get(
 )
 ```
 
-### isSSGContext
+### isSSGContext {#isssgcontext}
 
 `isSSGContext` دالة مساعدة تُرجع `true` إذا كان التطبيق الحالي يعمل ضمن سياق SSG المُفعَّل بواسطة `toSSG`.
 
@@ -236,7 +236,7 @@ app.get('/page', (c) => {
 })
 ```
 
-### disableSSG
+### disableSSG {#disablessg}
 
 المسارات ذات `disableSSG` مجموعة البرمجيات الوسيطة (middleware) مُستثناة من توليد الملفات الثابتة بواسطة `toSSG`.
 
@@ -244,7 +244,7 @@ app.get('/page', (c) => {
 app.get('/api', disableSSG(), (c) => c.text('an-api'))
 ```
 
-### onlySSG
+### onlySSG {#onlyssg}
 
 المسارات ذات `onlySSG` سيُتجاوَز طقم البرمجيات الوسيطة المضبوط بواسطة `c.notFound()` بعد `toSSG` التنفيذ.
 
@@ -252,11 +252,11 @@ app.get('/api', disableSSG(), (c) => c.text('an-api'))
 app.get('/static-page', onlySSG(), (c) => c.html(<h1>Welcome to my site</h1>))
 ```
 
-## Plugins (الإضافات)
+## Plugins (الإضافات) {#plugins}
 
 تسمح لك الإضافات (Plugins) بتوسيع وظائف عملية توليد المواقع الثابتة. تستخدم خطافات (hooks) لتخصيص عملية التوليد في مراحل مختلفة.
 
-### Default Plugin (الإضافة الافتراضية)
+### Default Plugin (الإضافة الافتراضية) {#default-plugin}
 
 بشكل افتراضي، `toSSG` يستخدم `defaultPlugin` الذي يتخطى استجابات الحالة غير 200 (مثل عمليات إعادة التوجيه أو الأخطاء أو 404). يمنع هذا إنشاء ملفات للاستجابات غير الناجحة.
 
@@ -278,7 +278,7 @@ toSSG(app, fs, {
 })
 ```
 
-### Redirect Plugin (إضافة إعادة التوجيه)
+### Redirect Plugin (إضافة إعادة التوجيه) {#redirect-plugin}
 
 الـ `redirectPlugin` ينشئ صفحات إعادة توجيه HTML للمسارات التي تُرجع استجابات إعادة توجيه HTTP (301، 302، 303، 307، 308). يتضمن HTML الناتج `<meta http-equiv="refresh">` وسم ورابط canonical.
 
@@ -301,7 +301,7 @@ app.get('/old', (c) => c.redirect('/new'))
 > [!NOTE]
 > عند استخدامه مع `defaultPlugin`، ضع `redirectPlugin` **before** `defaultPlugin`. منذ `defaultPlugin` يتخطى الاستجابات غير 200، فإن وضعه أولاً سيمنع `redirectPlugin` من معالجة استجابات إعادة التوجيه.
 
-### Hook Types (أنواع الخطافات)
+### Hook Types (أنواع الخطافات) {#hook-types}
 
 يمكن للإضافات استخدام الخطافات (hooks) التالية لتخصيص `toSSG` process:
 
@@ -317,7 +317,7 @@ export type AfterGenerateHook = (
 - **AfterResponseHook**: يُستدعى بعد استلام كل استجابة. أعد `false` لتخطي إنشاء الملف.
 - **AfterGenerateHook**: يُستدعى بعد اكتمال عملية التوليد (generation) بأكملها.
 
-### Plugin Interface (واجهة الإضافة)
+### Plugin Interface (واجهة الإضافة) {#plugin-interface}
 
 ```ts
 export interface SSGPlugin {
@@ -327,7 +327,7 @@ export interface SSGPlugin {
 }
 ```
 
-### Basic Plugin Examples (أمثلة أساسية للإضافات)
+### Basic Plugin Examples (أمثلة أساسية للإضافات) {#basic-plugin-examples}
 
 تصفية طلبات GET فقط:
 
@@ -367,7 +367,7 @@ const logFilesPlugin: SSGPlugin = {
 }
 ```
 
-### Advanced Plugin Example (مثال على إضافة متقدمة)
+### Advanced Plugin Example (مثال على إضافة متقدمة) {#advanced-plugin-example}
 
 فيما يلي مثال على إنشاء إضافة (plugin) لخريطة الموقع (sitemap) تُنشئ ملف `sitemap.xml` file:
 

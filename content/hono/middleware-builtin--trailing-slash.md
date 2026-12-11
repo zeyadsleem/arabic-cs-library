@@ -12,7 +12,7 @@ lang: ar
 
 `appendTrailingSlash` يعيد توجيه عنوان URL الذي أضاف إليه الشرطة المائلة الزائدة (Trailing Slash) إذا لم يتم العثور على المحتوى. أيضًا، `trimTrailingSlash` سيزيل الشرطة المائلة الزائدة (Trailing Slash).
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
@@ -22,7 +22,7 @@ import {
 } from 'hono/trailing-slash'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 مثال على إعادة توجيه طلب GET لـ `/about/me` إلى `/about/me/`.
 
@@ -48,9 +48,9 @@ app.use(trimTrailingSlash())
 app.get('/about/me', (c) => c.text('Without Trailing Slash'))
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> alwaysRedirect: `boolean`
+### <Badge type="info" text="optional" /> alwaysRedirect: `boolean` {#alwaysredirect-boolean}
 
 افتراضيًا، لا يعيد وسيط الشرطة المائلة الزائدة (trailing slash) التوجيه إلا عندما تكون حالة الاستجابة `404`. عندما `alwaysRedirect` مضبوط على `true`، تقوم البرمجية الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات. هذا مفيد للمسارات الجامعة (wildcard routes) (`*`) حيث لا يعمل السلوك الافتراضي.
 
@@ -63,7 +63,7 @@ app.get('/my-path/*', (c) => c.text('Wildcard route'))
 
 هذا الخيار متاح لكلٍّ من `trimTrailingSlash` و `appendTrailingSlash`.
 
-### <Badge type="info" text="optional" /> skip: `(path: string) => boolean`
+### <Badge type="info" text="optional" /> skip: `(path: string) => boolean` {#skip-path-string-boolean}
 
 دالة تحدد ما إذا كان يجب تخطي إعادة التوجيه (redirect) بناءً على مسار الطلب. إذا أرجعت الدالة `true`، سيتم تخطي إعادة التوجيه. هذا مفيد عندما تريد استبعاد مسارات معينة، مثل تلك التي تحتوي على امتدادات ملفات، من إعادة التوجيه.
 
@@ -77,6 +77,6 @@ app.use(
 
 هذا الخيار متاح لكلٍّ من `trimTrailingSlash` و `appendTrailingSlash`.
 
-## Note (ملاحظة)
+## Note (ملاحظة) {#note}
 
 سيُفعّل عندما تكون طريقة الطلب `GET` وحالة الاستجابة هي `404`.

@@ -12,14 +12,14 @@ lang: ar
 
 يمكنك كتابة CSS في JSX داخل قالب نصي (template literal) في JavaScript يُسمّى `css`. القيمة المُرجَعة من `css` سيكون اسم الفئة (class name)، وهو مضبوط على قيمة خاصية class. حيث `<Style />` سيحتوي المكوّن بعد ذلك على قيمة CSS.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { css, cx, keyframes, Style, createCssContext } from 'hono/css'
 ```
 
-## `css` <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## `css` <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#css}
 
 يمكنك كتابة CSS في `css` قالب حرفي (template literal). في هذه الحالة، يستخدم `headerClass` كقيمة لـ `class` السمة. لا تنسَ إضافة `<Style />` لأنه يحتوي على محتوى CSS.
 
@@ -54,7 +54,7 @@ const buttonClass = css`
 `
 ```
 
-### Extending (التوسيع)
+### Extending (التوسيع) {#extending}
 
 يمكنك توسيع تعريف CSS عبر تضمين اسم الصنف (class name).
 
@@ -98,7 +98,7 @@ return c.render(
 )
 ```
 
-### Global styles (الأنماط العامة)
+### Global styles (الأنماط العامة) {#global-styles}
 
 مُحدِّد زائف يُسمى `:-hono-global` يسمح لك بتعريف أنماط عامة.
 
@@ -141,7 +141,7 @@ export const renderer = jsxRenderer(({ children, title }) => {
 })
 ```
 
-## `keyframes` <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## `keyframes` <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#keyframes}
 
 يمكنك استخدام `keyframes` لكتابة محتويات `@keyframes`. في هذه الحالة، `fadeInAnimation` سيكون اسم الرسم المتحرك (animation).
 
@@ -161,7 +161,7 @@ const headerClass = css`
 const Header = () => <a class={headerClass}>Hello!</a>
 ```
 
-## `cx` <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## `cx` <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#cx}
 
 الـ `cx` يدمج اسمي الفئتين (class names).
 
@@ -183,7 +183,7 @@ const Button = () => (
 const Header = () => <a class={cx('h1', primaryClass)}>Hi</a>
 ```
 
-## Usage in combination with [Secure Headers](https://hono.dev/docs/middleware/builtin/secure-headers) middleware (الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) البرمجية الوسيطة)
+## Usage in combination with [Secure Headers](https://hono.dev/docs/middleware/builtin/secure-headers) middleware (الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) البرمجية الوسيطة) {#usage-in-combination-with-secure-headershttpshonodevdocsmiddlewarebuiltinsecure-headers-middleware}
 
 إذا أردت استخدام مساعدات CSS (CSS helpers) مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) البرمجية الوسيطة، يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `<Style nonce={c.get('secureHeadersNonce')} />` لتجنّب Content-Security-Policy الناتج عن مساعدات CSS.
 
@@ -220,7 +220,7 @@ app.get('/', (c) => {
 })
 ```
 
-## `createCssContext` <Badge style="vertical-align: middle;" type="warning" text="Experimental" />
+## `createCssContext` <Badge style="vertical-align: middle;" type="warning" text="Experimental" /> {#createcsscontext}
 
 `createCssContext` يُنشئ دوال مساعدة CSS (`css`, `cx`, `keyframes`, `viewTransition`, `Style`) مع سياق مخصص. يمكنك استخدامه لتخصيص معرف عنصر النمط (style) وأسماء الفئات المُنشأة.
 
@@ -232,7 +232,7 @@ const { css, cx, keyframes, Style } = createCssContext({
 })
 ```
 
-### `classNameSlug`
+### `classNameSlug` {#classnameslug}
 
 افتراضياً، تُولَّد أسماء أصناف CSS (class names) بالصيغة `css-1234567890`. يمكنك تخصيص هذا بتمرير `classNameSlug` الدالة.
 
@@ -255,7 +255,7 @@ const heroClass = css`
 // Generated class name: "h-hero-section"
 ```
 
-### `onInvalidSlug`
+### `onInvalidSlug` {#oninvalidslug}
 
 إذا كان `classNameSlug` أرجعت الدالة اسم فئة CSS غير صالح، يتم تسجيل تحذير افتراضيًا. يمكنك تخصيص هذا السلوك باستخدام `onInvalidSlug`.
 
@@ -269,7 +269,7 @@ const { css, Style } = createCssContext({
 })
 ```
 
-## Security (الأمان)
+## Security (الأمان) {#security}
 
 أدوات CSS المساعدة هي واجهات برمجة لتأليف CSS: مثل مكتبات CSS-in-JS الأخرى، تُدرج القيم المُقحمة (interpolated) كـ **CSS خام**. تمنع الاختراق إلى HTML (علامات الاقتباس والخطوط المائلة العكسية و `</`)، لكن `{`, `}`، و `;` تمر مباشرةً لأنها CSS صالحة.
 
@@ -284,7 +284,7 @@ const headerClass = css`
 ```
 
 
-## Tips (نصائح)
+## Tips (نصائح) {#tips}
 
 إذا كنت تستخدم VS Code، فيمكنك استخدام [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=styled-components.vscode-styled-components) لتلوين الصيغة (Syntax highlighting) و IntelliSense للعبارات النصية الموسومة بـ CSS (tagged literals).
 

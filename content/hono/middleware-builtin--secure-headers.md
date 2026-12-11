@@ -10,14 +10,14 @@ lang: ar
 
 يبسّط وسيط الترويسات الآمنة (Secure Headers Middleware) إعداد ترويسات الأمان. مستوحى جزئيًا من قدرات Helmet، يتيح لك التحكم في تفعيل وتعطيل ترويسات الأمان المحددة.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { secureHeaders } from 'hono/secure-headers'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 يمكنك استخدام الإعدادات المثلى افتراضيًا.
 
@@ -54,7 +54,7 @@ app.use(
 )
 ```
 
-## Supported Options (الخيارات المدعومة)
+## Supported Options (الخيارات المدعومة) {#supported-options}
 
 يتوافق كل خيار مع أزواج المفتاح-القيمة (Key-Value) التالية للترويسات (headers).
 
@@ -81,7 +81,7 @@ app.use(
 | xXssProtection                  | [X-XSS-Protection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection)                                                 | 0                                                                          | True       |
 | permissionPolicy                | [Permissions-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy)                                             | الاستخدام: [تعيين Permission-Policy](#setting-permission-policy)             | بدون إعداد |
 
-## Middleware Conflict (تعارض البرمجيات الوسيطة)
+## Middleware Conflict (تعارض البرمجيات الوسيطة) {#middleware-conflict}
 
 يرجى توخي الحذر بشأن ترتيب المواصفة عند التعامل مع برمجيات وسيطة تتعامل مع نفس الترويسة (header).
 
@@ -101,7 +101,7 @@ app.use(poweredBy())
 app.use(secureHeaders())
 ```
 
-## Setting Content-Security-Policy (ضبط Content-Security-Policy)
+## Setting Content-Security-Policy (ضبط Content-Security-Policy) {#setting-content-security-policy}
 
 ```ts
 const app = new Hono()
@@ -151,7 +151,7 @@ app.use(
 )
 ```
 
-### `nonce` attribute (`nonce` السمة)
+### `nonce` attribute (`nonce` السمة) {#nonce-attribute}
 
 يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `script` أو `style` العنصر بإضافة `NONCE` مستوردة من `hono/secure-headers` إلى `scriptSrc` أو `styleSrc`:
 
@@ -225,7 +225,7 @@ app.get('/', (c) => {
 })
 ```
 
-## Setting Permission-Policy (ضبط Permission-Policy)
+## Setting Permission-Policy (ضبط Permission-Policy) {#setting-permission-policy}
 
 تسمح لك ترويسة Permission-Policy بالتحكم في الميزات وواجهات البرمجة (APIs) التي يمكن استخدامها في المتصفح. إليك مثالًا على كيفية تعيينها:
 

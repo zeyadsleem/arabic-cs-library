@@ -11,14 +11,14 @@ lang: ar
 هناك العديد من حالات الاستخدام لـ Cloudflare Workers كواجهات برمجة تطبيقات ويب (Web APIs) واستدعائها من تطبيقات الواجهة الأمامية الخارجية.
 لهذا، علينا تنفيذ CORS، فلنفعل ذلك باستخدام برمجية وسيطة (middleware) أيضًا.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -86,33 +86,33 @@ app.use(
 )
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `(origin:string, c:Context) => string`
+### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `(origin:string, c:Context) => string` {#origin-string-string-originstring-ccontext-string}
 
 قيمة ترويسة CORS "_Access-Control-Allow-Origin_". يمكنك أيضًا تمرير دالة استدعاء مثل `origin: (origin) => (origin.endsWith('.example.com') ? origin : 'http://example.com')`. القيمة الافتراضية هي `*`.
 
-### <Badge type="info" text="optional" /> `allowMethods`: `string[]` | `(origin:string, c:Context) => string[]`
+### <Badge type="info" text="optional" /> `allowMethods`: `string[]` | `(origin:string, c:Context) => string[]` {#allowmethods-string-originstring-ccontext-string}
 
 قيمة ترويسة CORS "_Access-Control-Allow-Methods_". يمكنك أيضًا تمرير دالة استدعاء لتحديد الطرق المسموحة ديناميكيًا بناءً على الأصل (origin). الافتراضي هو `['GET', 'HEAD', 'PUT', 'POST', 'DELETE', 'PATCH', 'QUERY']`.
 
-### <Badge type="info" text="optional" /> `allowHeaders`: `string[]`
+### <Badge type="info" text="optional" /> `allowHeaders`: `string[]` {#allowheaders-string}
 
 قيمة ترويسة CORS "_Access-Control-Allow-Headers_". الافتراضي هو `[]`.
 
-### <Badge type="info" text="optional" /> maxAge: `number`
+### <Badge type="info" text="optional" /> maxAge: `number` {#maxage-number}
 
 قيمة ترويسة CORS المسماة "_Access-Control-Max-Age_".
 
-### <Badge type="info" text="optional" /> `credentials`: `boolean`
+### <Badge type="info" text="optional" /> `credentials`: `boolean` {#credentials-boolean}
 
 قيمة ترويسة (header) CORS "_Access-Control-Allow-Credentials_".
 
-### <Badge type="info" text="optional" /> `exposeHeaders`: `string[]`
+### <Badge type="info" text="optional" /> `exposeHeaders`: `string[]` {#exposeheaders-string}
 
 قيمة ترويسة CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
 
-## Environment-dependent CORS configuration (تكوين CORS المعتمد على البيئة)
+## Environment-dependent CORS configuration (تكوين CORS المعتمد على البيئة) {#environment-dependent-cors-configuration}
 
 إذا كنت تريد ضبط إعداد CORS وفقًا لبيئة التنفيذ، مثل بيئة التطوير أو الإنتاج، فحقن القيم من متغيرات البيئة أمر مريح لأنه يلغي حاجة التطبيق إلى معرفة بيئة التنفيذ الخاصة به. راجع المثال أدناه للتوضيح.
 
@@ -125,7 +125,7 @@ app.use('*', async (c, next) => {
 })
 ```
 
-## Using with Vite (الاستخدام مع Vite)
+## Using with Vite (الاستخدام مع Vite) {#using-with-vite}
 
 عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع برمجية وسيطة CORS الخاصة بـ Hono.
 

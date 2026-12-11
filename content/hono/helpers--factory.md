@@ -10,14 +10,14 @@ lang: ar
 
 يوفر Factory Helper دوالًا مفيدة لإنشاء مكونات Hono مثل البرمجيات الوسيطة (Middleware). في بعض الأحيان يصعب تعيين أنواع TypeScript الصحيحة، لكن هذا المساعد يسهل ذلك.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { createFactory, createMiddleware } from 'hono/factory'
 ```
 
-## `createFactory()`
+## `createFactory()` {#createfactory}
 
 `createFactory()` ستنشئ نسخة من صنف Factory.
 
@@ -39,9 +39,9 @@ type Env = {
 const factory = createFactory<Env>()
 ```
 
-### Options (الخيارات)
+### Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> defaultAppOptions: `HonoOptions`
+### <Badge type="info" text="optional" /> defaultAppOptions: `HonoOptions` {#defaultappoptions-honooptions}
 
 الخيارات الافتراضية لتمريرها إلى تطبيق Hono المُنشأ بواسطة `createApp()`.
 
@@ -53,7 +53,7 @@ const factory = createFactory({
 const app = factory.createApp() // `strict: false` is applied
 ```
 
-## `createMiddleware()`
+## `createMiddleware()` {#createmiddleware}
 
 `createMiddleware()` اختصار لـ `factory.createMiddleware()`.
 ستنشئ هذه الدالة برمجيتك الوسيطة المخصّصة.
@@ -78,7 +78,7 @@ const messageMiddleware = (message: string) => {
 app.use(messageMiddleware('Good evening!'))
 ```
 
-## `factory.createHandlers()`
+## `factory.createHandlers()` {#factorycreatehandlers}
 
 `createHandlers()` يساعد على تعريف المعالجات في مكان مختلف عن `app.get('/')`.
 
@@ -102,7 +102,7 @@ const handlers = factory.createHandlers(logger(), middleware, (c) => {
 app.get('/api', ...handlers)
 ```
 
-## `factory.createApp()`
+## `factory.createApp()` {#factorycreateapp}
 
 `createApp()` يساعد في إنشاء نسخة (instance) من Hono بالأنواع المناسبة. إذا استخدمت هذه الطريقة مع `createFactory()`، يمكنك تجنّب التكرار في تعريف `Env` نوع.
 

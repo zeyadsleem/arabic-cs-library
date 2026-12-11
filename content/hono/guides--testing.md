@@ -17,7 +17,7 @@ lang: ar
 
 توصي Cloudflare باستخدام [Vitest] مع [@cloudflare/vitest-pool-workers](https://www.npmjs.com/package/@cloudflare/vitest-pool-workers). لمزيد من التفاصيل، يُرجى الرجوع إلى [تكامل Vitest](https://developers.cloudflare.com/workers/testing/vitest-integration/) في وثائق Cloudflare Workers.
 
-## Request and Response (الطلب والاستجابة)
+## Request and Response (الطلب والاستجابة) {#request-and-response}
 
 كل ما عليك فعله هو إنشاء كائن Request وتمريره إلى تطبيق Hono للتحقق من Response. يمكنك بعد ذلك استخدام `app.request` الطريقة.
 
@@ -123,7 +123,7 @@ test('POST /posts', async () => {
 
 بهذه الطريقة، يمكنك اختباره كاختبار شامل (End-to-End).
 
-## Env
+## Env {#env}
 
 لتعيين `c.env` للاختبار، يمكنك تمريره كمعامل ثالث إلى `app.request`. هذا مفيد لمحاكاة قيم مثل [Cloudflare Workers Bindings](https://hono.dev/getting-started/cloudflare-workers#bindings):
 

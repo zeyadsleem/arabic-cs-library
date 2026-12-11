@@ -12,14 +12,14 @@ lang: ar
 
 **ملاحظة**: في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذه البرمجية الوسيطة.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { compress } from 'hono/compress'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -27,17 +27,17 @@ const app = new Hono()
 app.use(compress())
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> encoding: `'gzip'` | `'deflate'`
+### <Badge type="info" text="optional" /> encoding: `'gzip'` | `'deflate'` {#encoding-gzip-deflate}
 
 مخطط الضغط (compression scheme) المسموح به لضغط الاستجابات. إما `gzip` أو `deflate`. إذا لم يُحدَّد، يُسمح بكليهما وسيُستخدمان بناءً على `Accept-Encoding` الترويسة. `gzip` تحظى بالأولوية إذا لم يتم توفير هذا الخيار وقدّم العميل كليهما في `Accept-Encoding` الترويسة.
 
-### <Badge type="info" text="optional" /> threshold: `number`
+### <Badge type="info" text="optional" /> threshold: `number` {#threshold-number}
 
 أدنى حجم بالبايت للضغط. الافتراضي 1024 بايت.
 
-### <Badge type="info" text="optional" /> contentTypeFilter: `RegExp` | `(contentType: string) => boolean`
+### <Badge type="info" text="optional" /> contentTypeFilter: `RegExp` | `(contentType: string) => boolean` {#contenttypefilter-regexp-contenttype-string-boolean}
 
 A `RegExp` أو دالة لتحديد ما إذا كان يجب ضغط الاستجابة بناءً على `Content-Type`. افتراضيًا، تُستخدم قائمة مدمجة من أنواع المحتوى (Content-Types) القابلة للضغط.
 

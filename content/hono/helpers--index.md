@@ -10,14 +10,14 @@ lang: ar
 
 يساعد Accepts Helper في التعامل مع ترويسات Accept في الطلبات.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { accepts } from 'hono/accepts'
 ```
 
-## `accepts()`
+## `accepts()` {#accepts}
 
 الـ `accepts()` تنظر الدالة إلى ترويسة Accept، مثل Accept-Encoding و Accept-Language، وتعيد القيمة المناسبة.
 
@@ -34,7 +34,7 @@ app.get('/', (c) => {
 })
 ```
 
-### `AcceptHeader` type (`AcceptHeader` نوع)
+### `AcceptHeader` type (`AcceptHeader` نوع) {#acceptheader-type}
 
 تعريف `AcceptHeader` النوع كما يلي.
 
@@ -49,20 +49,20 @@ export type AcceptHeader =
   | 'Accept-Ranges'
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="danger" text="required" /> header: `AcceptHeader`
+### <Badge type="danger" text="required" /> header: `AcceptHeader` {#header-acceptheader}
 
 ترويسة accept الهدف.
 
-### <Badge type="danger" text="required" /> supports: `string[]` (<Badge type="danger" text="required" /> يدعم: `string[]`)
+### <Badge type="danger" text="required" /> supports: `string[]` (<Badge type="danger" text="required" /> يدعم: `string[]`) {#supports-string}
 
 قيم الترويسة التي يدعمها تطبيقك.
 
-### <Badge type="danger" text="required" /> default: `string`
+### <Badge type="danger" text="required" /> default: `string` {#default-string}
 
 القيم الافتراضية.
 
-### <Badge type="info" text="optional" /> match: `(accepts: Accept[], config: acceptsConfig) => string`
+### <Badge type="info" text="optional" /> match: `(accepts: Accept[], config: acceptsConfig) => string` {#match-accepts-accept-config-acceptsconfig-string}
 
 دالة المطابقة المخصصة.

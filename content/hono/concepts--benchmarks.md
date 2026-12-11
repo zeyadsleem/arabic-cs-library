@@ -10,7 +10,7 @@ lang: ar
 
 الاختبارات المعيارية (Benchmarks) مجرد اختبارات معيارية، لكنها مهمة لنا.
 
-## Routers (الموجهات)
+## Routers (الموجهات) {#routers}
 
 قمنا بقياس سرعات مجموعة من موجّهات JavaScript.
 على سبيل المثال، `find-my-way` موجّه سريع جدًا يُستخدم داخل Fastify.
@@ -96,7 +96,7 @@ const routes: (Route & { name: string })[] = [
 
 لنرَ النتائج.
 
-### On Node.js (على Node.js)
+### On Node.js (على Node.js) {#on-nodejs}
 
 تُظهر لقطات الشاشة التالية النتائج على Node.js.
 
@@ -116,7 +116,7 @@ const routes: (Route & { name: string })[] = [
 
 ![](/images/hono/bench08.png)
 
-### On Bun (على Bun)
+### On Bun (على Bun) {#on-bun}
 
 تُظهر اللقطات التالية النتائج على Bun.
 
@@ -136,7 +136,7 @@ const routes: (Route & { name: string })[] = [
 
 ![](/images/hono/bench16.png)
 
-## Cloudflare Workers
+## Cloudflare Workers {#cloudflare-workers}
 
 **Hono هو الأسرع**، مقارنةً بالموجّهات (routers) الأخرى لـ Cloudflare Workers.
 
@@ -152,7 +152,7 @@ Fastest is Hono
 ✨  Done in 28.06s.
 ```
 
-## Deno
+## Deno {#deno}
 
 **Hono هو الأسرع**، مقارنةً بأطر عمل أخرى لـ Deno.
 
@@ -171,7 +171,7 @@ Fastest is Hono
 
 نتيجة معيار أداء أخرى: [denosaurs/bench](https://github.com/denosaurs/bench)
 
-## Bun
+## Bun {#bun}
 
 Hono هو أحد أسرع الأطر لـ Bun.
 يمكنك رؤيته أدناه.

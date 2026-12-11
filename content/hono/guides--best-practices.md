@@ -11,7 +11,7 @@ lang: ar
 Hono مرن جداً. يمكنك كتابة تطبيقك كما تشاء.
 ومع ذلك، هناك أفضل الممارسات التي يُفضّل اتباعها.
 
-## Don't make "Controllers" when possible (لا تُنشئ "Controllers" عندما يكون ذلك ممكنًا)
+## Don't make "Controllers" when possible (لا تُنشئ "Controllers" عندما يكون ذلك ممكنًا) {#dont-make-controllers-when-possible}
 
 عند الإمكان، يجب ألا تنشئ "وحدات تحكم (Controllers) شبيهة بـ Ruby on Rails".
 
@@ -46,7 +46,7 @@ app.get('/books/:id', (c) => {
 })
 ```
 
-## `factory.createHandlers()` in `hono/factory` (`factory.createHandlers()` في `hono/factory`)
+## `factory.createHandlers()` in `hono/factory` (`factory.createHandlers()` في `hono/factory`) {#factorycreatehandlers-in-honofactory}
 
 إذا كنت لا تزال تريد إنشاء متحكّم (Controller) شبيه بـ RoR، فاستخدم `factory.createHandlers()` في [`hono/factory`](https://hono.dev/docs/helpers/factory). إذا استخدمت هذا، سيعمل استنتاج الأنواع (type inference) بشكل صحيح.
 
@@ -71,7 +71,7 @@ const handlers = factory.createHandlers(logger(), middleware, (c) => {
 app.get('/api', ...handlers)
 ```
 
-## Building a larger application (بناء تطبيق أكبر)
+## Building a larger application (بناء تطبيق أكبر) {#building-a-larger-application}
 
 استخدم `app.route()` لبناء تطبيق أكبر دون إنشاء "وحدات تحكم بأسلوب Ruby on Rails".
 
@@ -120,7 +120,7 @@ app.route('/books', books)
 export default app
 ```
 
-### If you want to use RPC features (إذا كنت تريد استخدام ميزات RPC)
+### If you want to use RPC features (إذا كنت تريد استخدام ميزات RPC) {#if-you-want-to-use-rpc-features}
 
 يعمل الكود أعلاه جيدًا لحالات الاستخدام العادية.
 ومع ذلك، إذا كنت تريد استخدام `RPC` ميزة، يمكنك الحصول على النوع الصحيح عبر التسلسل (chaining) كما يلي.
@@ -150,13 +150,13 @@ const client = hc<AppType>('http://localhost') // Typed correctly
 
 لمزيد من المعلومات التفصيلية، راجع [صفحة `RPC`](https://hono.dev/docs/guides/rpc#using-rpc-with-larger-applications).
 
-## HEAD Request Best Practices (أفضل ممارسات طلبات HEAD)
+## HEAD Request Best Practices (أفضل ممارسات طلبات HEAD) {#head-request-best-practices}
 
-### Understanding Hono's HEAD Handling (فهم معالجة HEAD في Hono)
+### Understanding Hono's HEAD Handling (فهم معالجة HEAD في Hono) {#understanding-honos-head-handling}
 
 يتعامل Hono تلقائيًا مع طلبات HEAD بتحويلها إلى طلبات GET وإزالة نص الاستجابة. هذا السلوك مدمج في طبقة التوزيع (dispatch) الخاصة بالإطار ويحدث قبل إجراء مطابقة المسار.
 
-### ✅ Do: Use GET Routes for HEAD Requests (✅ افعل: استخدم مسارات GET لطلبات HEAD)
+### ✅ Do: Use GET Routes for HEAD Requests (✅ افعل: استخدم مسارات GET لطلبات HEAD) {#-do-use-get-routes-for-head-requests}
 
 ```typescript
 // GOOD: This GET route automatically handles HEAD requests
@@ -172,7 +172,7 @@ app.get('/api/users', async (c) => {
 // - No body (null)
 ```
 
-### ✅ Do: Use Middleware for HEAD-Specific Logic (✅ افعل: استخدم برمجية وسيطة لمنطق خاص بـ HEAD)
+### ✅ Do: Use Middleware for HEAD-Specific Logic (✅ افعل: استخدم برمجية وسيطة لمنطق خاص بـ HEAD) {#-do-use-middleware-for-head-specific-logic}
 
 ```typescript
 // GOOD: Use middleware when HEAD needs different behavior
@@ -188,7 +188,7 @@ app.use('/api/resource', async (c, next) => {
 })
 ```
 
-### ❌ Don't: Try to Create Dedicated HEAD Handlers (❌ لا تفعل: محاولة إنشاء معالجات HEAD مخصّصة)
+### ❌ Don't: Try to Create Dedicated HEAD Handlers (❌ لا تفعل: محاولة إنشاء معالجات HEAD مخصّصة) {#-dont-try-to-create-dedicated-head-handlers}
 
 ```typescript
 // BAD: This won't work as expected
@@ -204,13 +204,13 @@ app.on('HEAD', '/api/users', (c) => {
 })
 ```
 
-### Performance Considerations (اعتبارات الأداء)
+### Performance Considerations (اعتبارات الأداء) {#performance-considerations}
 
 - **تجنب العمليات المكلفة في معالجات GET إذا كنت تتوقع العديد من طلبات HEAD**: استخدم برمجية وسيطة لاكتشاف HEAD وتخطي توليد النص (body)
 - **تعمل ترويسات التخزين المؤقت بشكل مماثل**: تحترم استجابات HEAD نفس قواعد التخزين المؤقت مثل GET
 - **توافق البرمجيات الوسيطة (Middleware compatibility)**: تعمل معظم البرمجيات الوسيطة مع HEAD، لكن برمجيات وسيطة معالجة النص (مثل الضغط) تتخطى طلبات HEAD تلقائيًا
 
-### Testing HEAD Requests (اختبار طلبات HEAD)
+### Testing HEAD Requests (اختبار طلبات HEAD) {#testing-head-requests}
 
 ```typescript
 // Always test both GET and HEAD responses
@@ -226,7 +226,7 @@ it('handles HEAD requests correctly', async () => {
 })
 ```
 
-### Notes (ملاحظات)
+### Notes (ملاحظات) {#notes}
 
 - يضمن التحويل التلقائي إلى HEAD اتساق الترويسات بين استجابات GET و HEAD
 - هذا السلوك متسق عبر جميع بيئات تشغيل Hono (Cloudflare Workers و Deno و Bun و Node.js)

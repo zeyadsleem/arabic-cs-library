@@ -10,14 +10,14 @@ lang: ar
 
 تتيح لك برمجية وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام `c.render()` الدالة، دون الحاجة إلى استخدام `c.setRenderer()`. بالإضافة إلى ذلك، يتيح الوصول إلى نسخ من Context داخل المكونات من خلال استخدام `useRequestContext()`.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { jsxRenderer, useRequestContext } from 'hono/jsx-renderer'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```jsx
 const app = new Hono()
@@ -41,9 +41,9 @@ app.get('/page/about', (c) => {
 })
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> docType: `boolean` | `string`
+### <Badge type="info" text="optional" /> docType: `boolean` | `string` {#doctype-boolean-string}
 
 إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط `docType` الخيار إلى `false`.
 
@@ -84,7 +84,7 @@ app.use(
 )
 ```
 
-### <Badge type="info" text="optional" /> stream: `boolean` | `Record<string, string>`
+### <Badge type="info" text="optional" /> stream: `boolean` | `Record<string, string>` {#stream-boolean-record}
 
 إذا ضبطته على `true` أو قدم قيمة سجل (Record)، فسيتم عرضها كاستجابة بث (streaming response).
 
@@ -132,7 +132,7 @@ app.get('/', (c) => {
 
 يمكنك تخصيص قيم الترويسات (headers) عن طريق تحديد قيم السجل (Record).
 
-### Function-based Options (خيارات قائمة على الدوال)
+### Function-based Options (خيارات قائمة على الدوال) {#function-based-options}
 
 يمكنك تمرير دالة تستقبل `Context` كائنًا بدلًا من كائن خيارات ثابت. يتيح لك هذا تعيين الخيارات ديناميكيًا بناءً على سياق الطلب، مثل متغيرات البيئة أو معاملات الطلب.
 
@@ -176,7 +176,7 @@ app.use(
 )
 ```
 
-## Nested Layouts (التخطيطات المتداخلة)
+## Nested Layouts (التخطيطات المتداخلة) {#nested-layouts}
 
 الـ `Layout` تتيح المكوّنة (component) تعشيش التخطيطات (layouts).
 
@@ -206,7 +206,7 @@ blog.use(
 app.route('/blog', blog)
 ```
 
-## `useRequestContext()`
+## `useRequestContext()` {#userequestcontext}
 
 `useRequestContext()` يُرجع نسخة من Context.
 
@@ -242,7 +242,7 @@ app.get('/page/info', (c) => {
 ```
 
 
-## Extending `ContextRenderer` (التوسيع `ContextRenderer`)
+## Extending `ContextRenderer` (التوسيع `ContextRenderer`) {#extending-contextrenderer}
 
 من خلال تعريف `ContextRenderer` كما هو موضح أدناه، يمكنك تمرير محتوى إضافي إلى المُصيِّر (renderer). هذا مفيد، على سبيل المثال، عندما تريد تغيير محتويات وسم head اعتمادًا على الصفحة.
 

@@ -28,14 +28,14 @@ lang: ar
 }
 ```
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { prettyJSON } from 'hono/pretty-json'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 ```ts
 const app = new Hono()
@@ -46,16 +46,16 @@ app.get('/', (c) => {
 })
 ```
 
-## Options (الخيارات)
+## Options (الخيارات) {#options}
 
-### <Badge type="info" text="optional" /> space: `number`
+### <Badge type="info" text="optional" /> space: `number` {#space-number}
 
 عدد المسافات للإزاحة. الافتراضي هو `2`.
 
-### <Badge type="info" text="optional" /> query: `string`
+### <Badge type="info" text="optional" /> query: `string` {#query-string}
 
 اسم سلسلة الاستعلام (query string) للتطبيق. الافتراضي هو `pretty`.
 
-### <Badge type="info" text="optional" /> force: `boolean`
+### <Badge type="info" text="optional" /> force: `boolean` {#force-boolean}
 
 عند الضبط على `true`، يتم دائمًا تنسيق استجابات JSON بغض النظر عن معامل الاستعلام. القيمة الافتراضية هي `false`.

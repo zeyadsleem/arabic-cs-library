@@ -16,7 +16,7 @@ lang: ar
 يدعم Hono Cloudflare Pages بالكامل.
 إنها تقدم تجربة تطوير رائعة. خادم التطوير الخاص بـ Vite سريع، والنشر عبر Wrangler سريع للغاية.
 
-## 1. Setup (1. الإعداد)
+## 1. Setup (1. الإعداد) {#1-setup}
 
 يتوفر قالب بداية لـ Cloudflare Pages.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -83,7 +83,7 @@ bun i
 └── vite.config.ts
 ```
 
-## 2. Hello World (2. مرحبًا بالعالم)
+## 2. Hello World (2. مرحبًا بالعالم) {#2-hello-world}
 
 تعديل `src/index.tsx` مثل ما يلي:
 
@@ -102,7 +102,7 @@ app.get('/', (c) => {
 export default app
 ```
 
-## 3. Run (3. تشغيل)
+## 3. Run (3. تشغيل) {#3-run}
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:5173` في متصفح الويب الخاص بك.
 
@@ -124,7 +124,7 @@ bun run dev
 ```
 
 
-## 4. Deploy (4. النشر)
+## 4. Deploy (4. النشر) {#4-deploy}
 
 إذا كان لديك حساب Cloudflare، يمكنك النشر على Cloudflare. في `package.json`, `$npm_execpath` يجب تغييره إلى مدير الحزم (package manager) الذي تختاره.
 
@@ -146,7 +146,7 @@ bun run deploy
 ```
 
 
-### Deploy via the Cloudflare dashboard with GitHub (النشر عبر لوحة تحكم Cloudflare باستخدام GitHub)
+### Deploy via the Cloudflare dashboard with GitHub (النشر عبر لوحة تحكم Cloudflare باستخدام GitHub) {#deploy-via-the-cloudflare-dashboard-with-github}
 
 1. سجّل الدخول إلى [لوحة تحكم Cloudflare](https://dash.cloudflare.com) واختر حسابك.
 2. في الصفحة الرئيسية للحساب (Account Home)، اختر Workers & Pages > إنشاء تطبيق > Pages > الاتصال بـ Git.
@@ -158,12 +158,12 @@ bun run deploy
 | أمر البناء        | `npm run build` |
 | دليل البناء      | `dist`          |
 
-## Bindings (الارتباطات)
+## Bindings (الارتباطات) {#bindings}
 
 يمكنك استخدام ارتباطات (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 في هذا القسم، لنستخدم المتغيرات و KV.
 
-### Create `wrangler.toml` (إنشاء `wrangler.toml`)
+### Create `wrangler.toml` (إنشاء `wrangler.toml`) {#create-wranglertoml}
 
 أولاً، أنشئ `wrangler.toml` للارتباطات المحلية:
 
@@ -178,7 +178,7 @@ touch wrangler.toml
 MY_NAME = "Hono"
 ```
 
-### Create KV (إنشاء KV)
+### Create KV (إنشاء KV) {#create-kv}
 
 بعد ذلك، أنشئ KV. شغّل الأمر التالي `wrangler` الأمر:
 
@@ -200,7 +200,7 @@ binding = "MY_KV"
 id = "abcdef"
 ```
 
-### Edit `vite.config.ts` (تحرير `vite.config.ts`)
+### Edit `vite.config.ts` (تحرير `vite.config.ts`) {#edit-viteconfigts}
 
 حرِّر `vite.config.ts`:
 
@@ -221,7 +221,7 @@ export default defineConfig({
 })
 ```
 
-### Use Bindings in your application (استخدام الارتباطات (Bindings) في تطبيقك)
+### Use Bindings in your application (استخدام الارتباطات (Bindings) في تطبيقك) {#use-bindings-in-your-application}
 
 استخدم Variable وKV في تطبيقك. حدِّد الأنواع.
 
@@ -244,11 +244,11 @@ app.get('/', async (c) => {
 })
 ```
 
-### In production (في بيئة الإنتاج)
+### In production (في بيئة الإنتاج) {#in-production}
 
 بالنسبة إلى Cloudflare Pages، ستستخدم `wrangler.toml` للتطوير المحلي، لكن في بيئة الإنتاج ستقوم بإعداد الارتباطات (Bindings) في لوحة التحكم.
 
-## Client-side (من جهة العميل)
+## Client-side (من جهة العميل) {#client-side}
 
 يمكنك كتابة سكربتات من جانب العميل واستيرادها إلى تطبيقك باستخدام ميزات Vite.
 إذا `/src/client.ts` هي نقطة الدخول (entry point) للعميل (client)، ببساطة اكتبها داخل وسم script.
@@ -311,7 +311,7 @@ export default defineConfig(({ mode }) => {
 vite build --mode client && vite build
 ```
 
-## Cloudflare Pages Middleware (برمجية وسيطة لـ Cloudflare Pages)
+## Cloudflare Pages Middleware (برمجية وسيطة لـ Cloudflare Pages) {#cloudflare-pages-middleware}
 
 تستخدم Cloudflare Pages [البرمجية الوسيطة](https://developers.cloudflare.com/pages/functions/middleware/) نظام مختلف عن برمجيات وسيطة (middleware) Hono. يمكنك تفعيله عن طريق تصدير `onRequest` في ملف باسم `_middleware.ts` مثل هذا:
 
@@ -364,7 +364,7 @@ export const onRequest = [
 ]
 ```
 
-### Accessing `EventContext` (الوصول `EventContext`)
+### Accessing `EventContext` (الوصول `EventContext`) {#accessing-eventcontext}
 
 يمكنك الوصول إلى [`EventContext`](https://developers.cloudflare.com/pages/functions/api-reference/#eventcontext) الكائن عبر `c.env` في `handleMiddleware`.
 

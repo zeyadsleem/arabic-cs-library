@@ -10,7 +10,7 @@ lang: ar
 
 يوفر Route Helper معلومات توجيه محسّنة لتصحيح الأخطاء وتطوير البرمجيات الوسيطة. يتيح لك الوصول إلى معلومات تفصيلية حول المسارات المطابقة والمسار الحالي قيد المعالجة.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
@@ -22,9 +22,9 @@ import {
 } from 'hono/route'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
-### Basic route information (معلومات المسار الأساسية)
+### Basic route information (معلومات المسار الأساسية) {#basic-route-information}
 
 ```ts
 const app = new Hono()
@@ -40,7 +40,7 @@ app.get('/posts/:id', (c) => {
 })
 ```
 
-### Working with sub-applications (العمل مع التطبيقات الفرعية)
+### Working with sub-applications (العمل مع التطبيقات الفرعية) {#working-with-sub-applications}
 
 ```ts
 const app = new Hono()
@@ -57,7 +57,7 @@ apiApp.get('/posts/:id', (c) => {
 app.route('/api', apiApp)
 ```
 
-## `matchedRoutes()`
+## `matchedRoutes()` {#matchedroutes}
 
 يعيد مصفوفة بجميع المسارات التي تطابقت مع الطلب الحالي، بما في ذلك البرمجيات الوسيطة.
 
@@ -77,7 +77,7 @@ app.get('/api/users/:id', (c) => {
 })
 ```
 
-## `routePath()`
+## `routePath()` {#routepath}
 
 يعيد نمط المسار (route path pattern) المُسجَّل للمعالج (handler) الحالي.
 
@@ -88,7 +88,7 @@ app.get('/posts/:id', (c) => {
 })
 ```
 
-### Using with index parameter (الاستخدام مع معامل index)
+### Using with index parameter (الاستخدام مع معامل index) {#using-with-index-parameter}
 
 يمكنك اختياريًا تمرير معامل فهرس للحصول على مسار المسار عند موضع محدد، على غرار `Array.prototype.at()`.
 
@@ -104,7 +104,7 @@ app.get('/api/users/:id', (c) => {
 })
 ```
 
-## `baseRoutePath()`
+## `baseRoutePath()` {#baseroutepath}
 
 يعيد نمط المسار الأساسي (base path pattern) للمسار الحالي كما هو محدد في التوجيه (routing).
 
@@ -117,7 +117,7 @@ subApp.get('/posts/:id', (c) => {
 app.route('/:sub', subApp)
 ```
 
-### Using with index parameter (الاستخدام مع معامل index)
+### Using with index parameter (الاستخدام مع معامل index) {#using-with-index-parameter}
 
 يمكنك اختياريًا تمرير معامل فهرس (index) للحصول على مسار المسار الأساسي عند موضع محدد
 الموضع، على غرار `Array.prototype.at()`.
@@ -137,7 +137,7 @@ subApp.get('/users/:id', (c) => {
 app.route('/api', subApp)
 ```
 
-## `basePath()`
+## `basePath()` {#basepath}
 
 يعيد المسار الأساسي (base path) مع المعاملات المضمّنة من الطلب الفعلي.
 

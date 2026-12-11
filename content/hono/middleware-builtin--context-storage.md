@@ -14,7 +14,7 @@ lang: ar
 
 **Cloudflare Workers**: لتفعيل `AsyncLocalStorage`، أضف [`nodejs_compat` أو `nodejs_als` خيار](https://developers.cloudflare.com/workers/configuration/compatibility-dates/#nodejs-compatibility-flag) إلى `wrangler.toml` ملف.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
@@ -25,7 +25,7 @@ import {
 } from 'hono/context-storage'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 الـ `getContext()` سيُعيد كائن السياق الحالي إذا `contextStorage()` يُطبَّق كوسيط (middleware).
 
@@ -73,7 +73,7 @@ const setKV = (value: string) => {
 }
 ```
 
-## tryGetContext
+## tryGetContext {#trygetcontext}
 
 `tryGetContext()` يعمل مثل `getContext()`، ولكنه يُرجع `undefined` بدلاً من رمي خطأ عند عدم توفّر السياق (context):
 

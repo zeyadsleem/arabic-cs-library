@@ -10,14 +10,14 @@ lang: ar
 
 توفر الأداة المساعدة للمحول (Adapter Helper) طريقة سلسة للتفاعل مع المنصات المختلفة عبر واجهة موحدة.
 
-## Import
+## Import {#import}
 
 ```ts
 import { Hono } from 'hono'
 import { env, getRuntimeKey } from 'hono/adapter'
 ```
 
-## `env()`
+## `env()` {#env}
 
 الـ `env()` تسهل الدالة استرجاع متغيرات البيئة عبر أوقات تشغيل مختلفة، متجاوزةً ارتباطات Cloudflare Workers فقط. القيمة التي يمكن استرجاعها باستخدام `env(c)` قد يختلف لكل بيئة تشغيل (runtime).
 
@@ -56,7 +56,7 @@ app.get('/env', (c) => {
 - Netlify\
   على Netlify، يمكنك استخدام [سياقات Netlify](https://docs.netlify.com/site-deploys/overview/#deploy-contexts) لإدارة البيانات المعرّفة من المستخدم.
 
-### Specify the runtime (تحديد بيئة التشغيل)
+### Specify the runtime (تحديد بيئة التشغيل) {#specify-the-runtime}
 
 يمكنك تحديد بيئة التشغيل للحصول على متغيرات البيئة بتمرير مفتاح بيئة التشغيل كوسيطة ثانية.
 
@@ -67,7 +67,7 @@ app.get('/env', (c) => {
 })
 ```
 
-## `getRuntimeKey()`
+## `getRuntimeKey()` {#getruntimekey}
 
 الـ `getRuntimeKey()` تُعيد الدالة معرّف بيئة التشغيل (runtime) الحالية.
 
@@ -82,7 +82,7 @@ app.get('/', (c) => {
 })
 ```
 
-### Available Runtimes Keys (مفاتيح بيئات التشغيل المتاحة)
+### Available Runtimes Keys (مفاتيح بيئات التشغيل المتاحة) {#available-runtimes-keys}
 
 فيما يلي مفاتيح بيئات التشغيل المتاحة؛ قد تكون بيئات التشغيل غير المدرجة مدعومة وتُوسم بأنها `other`، وبعضها مستوحى من [مفاتيح Runtime الخاصة بـ WinterCG](https://runtime-keys.proposal.wintercg.org/):
 
