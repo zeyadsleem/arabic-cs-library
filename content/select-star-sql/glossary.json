@@ -1,0 +1,83 @@
+{
+  "course": "select-star-sql",
+  "source": "Select Star SQL by Zi Chong Kao",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "aggregate function",
+      "ar": "دالة تجميع",
+      "firstPage": "innocence--index",
+      "firstSection": "Aggregate Functions (دوال التجميع)",
+      "note": "دالة تجميعية retired"
+    },
+    {
+      "en": "clause",
+      "ar": "جملة",
+      "firstPage": "beazley--index",
+      "firstSection": "The WHERE Block (كتلة WHERE)",
+      "note": "shares the word with statement, told apart by the qualifier; the page's own gloss is (clause)"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "beazley--index",
+      "firstSection": "The SELECT Block (كتلة SELECT)"
+    },
+    {
+      "en": "expression",
+      "ar": "تعبير",
+      "firstPage": "beazley--index",
+      "firstSection": "The WHERE Block (كتلة WHERE)"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "innocence--index",
+      "firstSection": "Aggregate Functions (دوال التجميع)"
+    },
+    {
+      "en": "join",
+      "ar": "ربط",
+      "firstPage": "hiatuses--index",
+      "firstSection": "Types of Joins (أنواع JOIN)"
+    },
+    {
+      "en": "null",
+      "ar": "لا شيء",
+      "firstPage": "innocence--index",
+      "firstSection": "The COUNT Function (الدالة COUNT)",
+      "note": "the keyword stays NULL in code; لا شيء only in prose"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "frontmatter--index",
+      "firstSection": "Pedagogy (منهجية التعليم) {#pedagogy}"
+    },
+    {
+      "en": "row",
+      "ar": "صف",
+      "firstPage": "frontmatter--index",
+      "firstSection": "Dataset (مجموعة البيانات)"
+    },
+    {
+      "en": "sort",
+      "ar": "ترتيب",
+      "firstPage": "beazley--index",
+      "firstSection": "Quotes (علامات التنصيص)"
+    },
+    {
+      "en": "statement",
+      "ar": "جملة",
+      "firstPage": "beazley--index",
+      "firstSection": "Capitalization (حالة الأحرف)",
+      "note": "أمر and عبارة retired for the SQL statement"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "beazley--index",
+      "firstSection": "The FROM Block (كتلة FROM)"
+    }
+  ]
+}
