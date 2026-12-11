@@ -11,7 +11,7 @@
     },
     {
       "en": "abstract syntax tree",
-      "ar": "شجرة صياغة مجرّدة",
+      "ar": "شجرة التحليل المجرّد",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -101,7 +101,7 @@
     },
     {
       "en": "AST",
-      "ar": "شجرة تركيب",
+      "ar": "شجرة التحليل المجرّد",
       "firstPage": "classes--index",
       "firstSection": "Classes"
     },
@@ -527,7 +527,7 @@
     },
     {
       "en": "concurrent garbage collector",
-      "ar": "جامع نفايات متزامن",
+      "ar": "جامع القمامة متزامن",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -1073,7 +1073,7 @@
     },
     {
       "en": "garbage collector",
-      "ar": "جامع نفايات",
+      "ar": "جامع القمامة",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -1301,7 +1301,7 @@
     },
     {
       "en": "incremental garbage collector",
-      "ar": "جامع نفايات تزايديّ",
+      "ar": "جامع القمامة",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -1487,7 +1487,7 @@
     },
     {
       "en": "lexeme",
-      "ar": "رمز نصّي",
+      "ar": "الوحدة المعجمية",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
@@ -2123,7 +2123,7 @@
     },
     {
       "en": "precise garbage collector",
-      "ar": "جامع قمامة دقيق",
+      "ar": "جامع القمامة",
       "firstPage": "superclasses--index",
       "firstSection": "Superclasses"
     },
@@ -2537,7 +2537,7 @@
     },
     {
       "en": "short-circuit",
-      "ar": "يتحقّقان شرطاً ويقفان مبكّراً",
+      "ar": "التقييم القصير",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2975,7 +2975,7 @@
     },
     {
       "en": "tracing garbage collector",
-      "ar": "جامع نفايات متتبّع",
+      "ar": "جامع القمامة",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
