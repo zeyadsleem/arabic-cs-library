@@ -9,7 +9,7 @@ lang: ar
 ---
 
 هناك العديد من حالات الاستخدام لـ Cloudflare Workers كواجهات برمجة تطبيقات ويب (Web APIs) واستدعائها من تطبيقات الواجهة الأمامية الخارجية.
-لهذا، علينا تنفيذ CORS، فلنفعل ذلك باستخدام وسيط (middleware) أيضًا.
+لهذا، علينا تنفيذ CORS، فلنفعل ذلك باستخدام برمجية وسيطة (middleware) أيضًا.
 
 ## Import
 
@@ -127,7 +127,7 @@ app.use('*', async (c, next) => {
 
 ## الاستخدام مع Vite
 
-عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع وسيطة CORS الخاصة بـ Hono.
+عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع برمجية وسيطة CORS الخاصة بـ Hono.
 
 ```ts
 // vite.config.ts

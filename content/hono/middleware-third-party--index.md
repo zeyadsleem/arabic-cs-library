@@ -8,8 +8,8 @@ source: https://hono.dev/docs/middleware/third-party
 lang: ar
 ---
 
-يشير مصطلح الوسائط من طرف ثالث (third-party middleware) إلى الوسائط غير المضمّنة داخل حزمة Hono.
-يعتمد معظم هذه الوسيطة (middleware) على مكتبات خارجية.
+يشير مصطلح البرمجيات الوسيطة من طرف ثالث (third-party middleware) إلى البرمجيات الوسيطة غير المضمّنة داخل حزمة Hono.
+يعتمد معظم هذه البرمجية الوسيطة (middleware) على مكتبات خارجية.
 
 ### المصادقة
 
@@ -101,7 +101,7 @@ lang: ar
 - [`Hono Simple DI`](https://github.com/maou-shonen/hono-simple-DI)
 - [InferDI](https://github.com/inferdi/inferdi/tree/main/packages/hono)
 - [اللااتّساقية (Idempotency) (مفاتيح idempotency بنمط Stripe)](https://github.com/paveg/hono-idempotency)
-- [idempot-js](https://js.idempot.dev) - وسيطة متوافقة مع المواصفات، تدعم عدة خلفيات تخزين (redis و postgres و mysql و sqlite)
+- [idempot-js](https://js.idempot.dev) - برمجية وسيطة متوافقة مع المواصفات، تدعم عدة خلفيات تخزين (redis و postgres و mysql و sqlite)
 - [jsonv-ts (Validator، OpenAPI، MCP)](https://github.com/dswbx/jsonv-ts)
 - [`MCP`](https://github.com/honojs/middleware/tree/main/packages/mcp)
 - [RONIN (قاعدة بيانات)](https://github.com/ronin-co/hono-client)

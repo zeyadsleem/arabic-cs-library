@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«تستخدم Cloudflare Pages الوسيط نظام مختلف عن وسائط (middleware) Hono. يمكنك تفعيله عن طريق تصدير onRequest في ملف باسم _middleware.ts»، ومع handleMiddleware تُستخدم وسيطة Hono، وتُصفّ في مصفوفة للوسائط المتعددة."
+      "explanation": "«يمكنك تفعيله عن طريق تصدير `onRequest` في ملف باسم `_middleware.ts` مثل هذا:»، ومع handleMiddleware تُستخدم وسيطة Hono، وتُصفّ في مصفوفة للوسائط المتعددة."
     },
     {
       "id": "event-context",

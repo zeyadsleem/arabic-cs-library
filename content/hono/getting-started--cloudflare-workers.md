@@ -262,7 +262,7 @@ app.put('/upload/:key', async (c, next) => {
 ## استخدام المتغيرات في البرمجيات الوسيطة
 
 هذه هي الحالة الوحيدة لوضع Module Worker.
-إذا كنت تريد استخدام المتغيرات (Variables) أو المتغيرات السرية (Secret Variables) في الوسائط، على سبيل المثال، "username" أو "password" في وسيط المصادقة الأساسية (Basic Authentication Middleware)، فأنت بحاجة إلى الكتابة كما يلي.
+إذا كنت تريد استخدام المتغيرات (Variables) أو المتغيرات السرية (Secret Variables) في البرمجيات الوسيطة، على سبيل المثال، "username" أو "password" في وسيط المصادقة الأساسية (Basic Authentication Middleware)
 
 ```ts
 import { basicAuth } from 'hono/basic-auth'
@@ -285,7 +285,7 @@ app.use('/auth/*', async (c, next) => {
 })
 ```
 
-ينطبق الأمر نفسه على وسيطة مصادقة Bearer ووسيطة مصادقة JWT، أو غيرها.
+ينطبق الأمر نفسه على برمجية وسيطة مصادقة Bearer ووسيطة مصادقة JWT، أو غيرها.
 
 ## النشر من GitHub Actions
 

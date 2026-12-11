@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/etag
 lang: ar
 ---
 
-باستخدام هذه الوسيطة (middleware)، يمكنك إضافة ترويسات ETag بسهولة.
+باستخدام هذه البرمجية الوسيطة (middleware)، يمكنك إضافة ترويسات ETag بسهولة.
 
 ## Import
 

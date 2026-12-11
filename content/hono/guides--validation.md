@@ -280,7 +280,7 @@ const route = app.post(
 
 [المخطط القياسي (Standard Schema)](https://standardschema.dev/) هي مواصفة توفر واجهة مشتركة لمكتبات التحقق في TypeScript. أنشأها القائمون على صيانة Zod و Valibot و ArkType للسماح لأدوات النظام البيئي بالعمل مع أي مكتبة تحقق دون الحاجة إلى محولات مخصصة.
 
-الـ [برمجية Standard Schema Validator الوسيطة](https://github.com/honojs/middleware/tree/main/packages/standard-validator) يتيح لك استخدام أي مكتبة تحقق متوافقة مع Standard Schema مع Hono، مما يمنحك المرونة لاختيار أداة التحقق المفضلة لديك مع الحفاظ على أمان الأنواع بشكل متسق.
+الـ [برمجية Standard Schema Validator البرمجية الوسيطة](https://github.com/honojs/middleware/tree/main/packages/standard-validator) يتيح لك استخدام أي مكتبة تحقق متوافقة مع Standard Schema مع Hono، مما يمنحك المرونة لاختيار أداة التحقق المفضلة لديك مع الحفاظ على أمان الأنواع بشكل متسق.
 
 
 ```sh [npm]

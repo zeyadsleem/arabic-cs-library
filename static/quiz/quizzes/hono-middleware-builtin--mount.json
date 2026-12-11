@@ -65,7 +65,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«تتيح لك وسيطة التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك»، كما في itty-router."
+      "explanation": "«يتيح لك وسيط التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك»، كما في itty-router."
     }
   ]
 }

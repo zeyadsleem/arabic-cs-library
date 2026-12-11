@@ -8,9 +8,9 @@ source: https://hono.dev/docs/middleware/builtin/csrf
 lang: ar
 ---
 
-يحمي هذا الوسيط (middleware) من هجمات CSRF عبر التحقق من كلٍ من `Origin` الترويسة و `Sec-Fetch-Site` الترويسة (header). يُسمح بالطلب إذا مرّ أيٌّ من التحققين.
+تحمي هذه البرمجية الوسيطة (middleware) من هجمات CSRF عبر التحقق من كلٍّ من `Origin` الترويسة و `Sec-Fetch-Site` الترويسة (header). يُسمح بالطلب إذا مرّ أيٌّ من التحققين.
 
-يتحقّق الوسيط فقط من الطلبات التي:
+تتحقّق البرمجية الوسيطة فقط من الطلبات التي:
 
 - استخدام طرق HTTP غير الآمنة (ليس GET أو HEAD أو OPTIONS)
 - لها أنواع محتوى يمكن إرسالها عبر نماذج HTML (`application/x-www-form-urlencoded`, `multipart/form-data`، أو `text/plain`)

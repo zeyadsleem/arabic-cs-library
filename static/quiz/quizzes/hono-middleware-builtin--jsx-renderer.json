@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«تتيح لك وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام c.render() الدالة، دون الحاجة إلى استخدام c.setRenderer()»."
+      "explanation": "«تتيح لك برمجية وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام `c.render()` الدالة، دون الحاجة إلى استخدام `c.setRenderer()`»."
     },
     {
       "id": "doctype-false",

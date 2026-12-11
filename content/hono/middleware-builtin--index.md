@@ -8,8 +8,8 @@ source: https://hono.dev/docs/middleware/builtin/basic-auth
 lang: ar
 ---
 
-يمكن لهذا الوسيط (middleware) تطبيق المصادقة الأساسية (Basic authentication) على مسار محدد.
-تنفيذ المصادقة الأساسية (Basic authentication) مع Cloudflare Workers أو منصات أخرى أكثر تعقيدًا مما يبدو، لكن مع هذا الوسيط، يصبح الأمر سهلاً للغاية.
+يمكن لهذه البرمجية الوسيطة (middleware) تطبيق المصادقة الأساسية (Basic authentication) على مسار محدد.
+تنفيذ المصادقة الأساسية (Basic authentication) مع Cloudflare Workers أو منصات أخرى أكثر تعقيدًا مما يبدو، لكن مع هذه البرمجية الوسيطة، يصبح الأمر سهلاً للغاية.
 
 لمزيد من المعلومات حول كيفية عمل مخطط المصادقة الأساسية (Basic auth) داخليًا، راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication#basic_authentication_scheme).
 
@@ -129,7 +129,7 @@ app.get('/auth/page', (c) => {
 
 ### تعريف مستخدمين متعددين
 
-تتيح لك هذه الوسيطة أيضًا تمرير معاملات عشوائية تحتوي على كائنات تحدد المزيد `username` و `password` أزواج.
+تتيح لك هذه البرمجية الوسيطة أيضًا تمرير معاملات عشوائية تحتوي على كائنات تحدد المزيد `username` و `password` أزواج.
 
 ```ts
 app.use(

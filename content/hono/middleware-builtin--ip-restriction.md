@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/ip-restriction
 lang: ar
 ---
 
-وسيطة تقييد IP (IP Restriction Middleware) هي وسيطة تحد من الوصول إلى الموارد بناءً على عنوان IP الخاص بالمستخدم.
+برمجية وسيطة تقييد IP (IP Restriction Middleware) هي برمجية وسيطة تحد من الوصول إلى الموارد بناءً على عنوان IP الخاص بالمستخدم.
 
 ## Import
 

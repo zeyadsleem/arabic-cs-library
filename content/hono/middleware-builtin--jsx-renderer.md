@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/jsx-renderer
 lang: ar
 ---
 
-تتيح لك وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام `c.render()` الدالة، دون الحاجة إلى استخدام `c.setRenderer()`. بالإضافة إلى ذلك، يتيح الوصول إلى نسخ من Context داخل المكونات من خلال استخدام `useRequestContext()`.
+تتيح لك برمجية وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام `c.render()` الدالة، دون الحاجة إلى استخدام `c.setRenderer()`. بالإضافة إلى ذلك، يتيح الوصول إلى نسخ من Context داخل المكونات من خلال استخدام `useRequestContext()`.
 
 ## Import
 

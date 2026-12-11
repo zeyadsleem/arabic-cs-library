@@ -65,7 +65,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«المسارات ذات disableSSG مجموعة الوسيطات (middleware) مُستثناة من توليد الملفات الثابتة بواسطة toSSG»، أما onlySSG فتُتجاوز بعده بـ c.notFound()."
+      "explanation": "«المسارات ذات `disableSSG` مجموعة البرمجيات الوسيطة (middleware) مُستثناة من توليد الملفات الثابتة بواسطة `toSSG`»، أما onlySSG فتُتجاوز بعده بـ c.notFound()."
     }
   ]
 }

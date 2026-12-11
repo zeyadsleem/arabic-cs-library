@@ -8,7 +8,7 @@ source: https://hono.dev/docs/helpers/factory
 lang: ar
 ---
 
-يوفر Factory Helper دوالًا مفيدة لإنشاء مكونات Hono مثل الوسائط (Middleware). في بعض الأحيان يصعب تعيين أنواع TypeScript الصحيحة، لكن هذا المساعد يسهل ذلك.
+يوفر Factory Helper دوالًا مفيدة لإنشاء مكونات Hono مثل البرمجيات الوسيطة (Middleware). في بعض الأحيان يصعب تعيين أنواع TypeScript الصحيحة، لكن هذا المساعد يسهل ذلك.
 
 ## Import
 

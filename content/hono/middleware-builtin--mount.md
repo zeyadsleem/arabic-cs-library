@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/mount
 lang: ar
 ---
 
-تتيح لك وسيطة التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك.
+يتيح لك وسيط التركيب (Mount Middleware) تركيب تطبيق مبني بإطار عمل آخر داخل تطبيق Hono الخاص بك.
 
 ## Import
 
@@ -19,7 +19,7 @@ import { mount } from 'hono/mount'
 
 ## الاستخدام
 
-سجّل الوسيط بـ `app.all()` على مسار ينتهي بـ `/*`:
+سجّل البرمجية الوسيطة بـ `app.all()` على مسار ينتهي بـ `/*`:
 
 ```ts
 import { Router as IttyRouter } from 'itty-router'
