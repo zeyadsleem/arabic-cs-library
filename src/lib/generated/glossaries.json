@@ -1489,6 +1489,12 @@
         "firstSection": "12.1.2"
       },
       {
+        "en": "cascade",
+        "ar": "تعاقب",
+        "firstPage": "v2-sqlalchemy",
+        "firstSection": "20.9. Unit of Work"
+      },
+      {
         "en": "casefolding",
         "ar": "حالة الأحرف",
         "firstPage": "v1-mercurial--index",
@@ -2941,6 +2947,12 @@
         "firstSection": "22.5"
       },
       {
+        "en": "fragments",
+        "ar": "أجزاء",
+        "firstPage": "v1-eclipse",
+        "firstSection": "6.2.1. Runtime"
+      },
+      {
         "en": "frame object",
         "ar": "كائن الإطار",
         "firstPage": "v2-pypy--index",
@@ -3845,6 +3857,12 @@
         "ar": "زمن الاستجابة",
         "firstPage": "v1-graphite--index",
         "firstSection": "7.6"
+      },
+      {
+        "en": "launcher",
+        "ar": "مُطلِق",
+        "firstPage": "v2-pjs",
+        "firstSection": "17.3. The Code Components"
       },
       {
         "en": "layer",
@@ -5348,7 +5366,7 @@
       },
       {
         "en": "proxy",
-        "ar": "وكيل",
+        "ar": "وسيط",
         "firstPage": "v1-telepathy--index",
         "firstSection": "20.2"
       },
