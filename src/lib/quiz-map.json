@@ -2588,6 +2588,9 @@
     "/book/frontend-architecture/wrapping-up/index/": "quizzes/frontend-architecture-wrapping-up--index.json",
     "/book/go-tasker/part2/handlers-and-routes/": "quizzes/go-tasker-part2--handlers-and-routes.json",
     "/book/go-tasker/part2/service-layer/": "quizzes/go-tasker-part2--service-layer.json",
-    "/book/go-tasker/part2/sql-query/": "quizzes/go-tasker-part2--sql-query.json"
+    "/book/go-tasker/part2/sql-query/": "quizzes/go-tasker-part2--sql-query.json",
+    "/book/go-tasker/part2/create-todo/": "quizzes/go-tasker-part2--create-todo.json",
+    "/book/go-tasker/part2/finalizing-create-todo/": "quizzes/go-tasker-part2--finalizing-create-todo.json",
+    "/book/go-tasker/part2/get-todo-by-id/": "quizzes/go-tasker-part2--get-todo-by-id.json"
   }
 }
