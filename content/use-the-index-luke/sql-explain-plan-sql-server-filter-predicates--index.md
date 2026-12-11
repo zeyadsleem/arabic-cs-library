@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sql-server/filter-predicates
 ---
 
-تستخدم قاعدة بيانات SQL Server ثلاث طرق مختلفة لتطبيق جمل `where` (المُسندات):
+تستخدم قاعدة بيانات SQL Server ثلاث طرق مختلفة لتطبيق بنود `where` (المُسندات):
 
 مُسند وصول («Seek Predicates»)
 

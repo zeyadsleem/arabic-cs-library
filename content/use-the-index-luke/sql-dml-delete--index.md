@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/dml/delete
 ---
 
-بخلاف جملة `insert`، تمتلك جملة `delete` جملة `where` يمكنها استخدام جميع الأساليب الموصوفة في [الفصل 2، «*جملة WHERE*»](/book/use-the-index-luke/sql-where-clause/index)، للاستفادة مباشرة من الفهارس. بل إن جملة `delete` تعمل مثل `select` تتبعها خطوة إضافية لحذف الصفوف المحدَّدة.
+بخلاف جملة `insert`، تمتلك جملة `delete` بند `where` يمكنه استخدام جميع الأساليب الموصوفة في [الفصل 2، «*بند WHERE*»](/book/use-the-index-luke/sql-where-clause/index)، للاستفادة مباشرة من الفهارس. بل إن جملة `delete` تعمل مثل `select` تتبعها خطوة إضافية لحذف الصفوف المحدَّدة.
 
 الحذف الفعلي لصف هو عملية شبيهة بإدراج صف جديد — ولا سيما إزالة المراجع من الفهارس والأنشطة اللازمة للحفاظ على توازن أشجار الفهارس. ولذلك فإن مخطط الأداء المعروض في [الشكل 8.2](#fig_delete) شبيه جداً بالمخطط [المعروض من أجل `insert`](/book/use-the-index-luke/sql-dml-insert/index).
 
@@ -18,7 +18,7 @@ source: https://use-the-index-luke.com/sql/dml/delete
 
 حتى جمل `delete` و`update` لها [خطة تنفيذ](/book/use-the-index-luke/sql-explain-plan/index) (execution plan).
 
-تُعدّ جملة `delete` بلا جملة `where` مثالاً واضحاً لا تستطيع فيه قاعدة البيانات استخدام فهرس، مع أن هذه حالة خاصة لها جملة SQL خاصة بها: `truncate table`. ولهذه الجملة الأثر نفسه الذي لـ`delete` بلا `where`، إلا أنه يحذف جميع الصفوف دفعة واحدة. وهو سريع جداً لكن له تأثيران جانبيان مهمان: (1) ينفّذ إيداعاً ضمنياً (`commit`) (الاستثناءات: [PostgreSQL](https://www.postgresql.org/docs/current/sql-truncate.html) وSQL Server)؛ (2) لا ينفّذ أي مُشغِّلات (triggers).
+تُعدّ جملة `delete` بلا بند `where` مثالاً واضحاً لا تستطيع فيه قاعدة البيانات استخدام فهرس، مع أن هذه حالة خاصة لها جملة SQL خاصة بها: `truncate table`. ولهذه الجملة الأثر نفسه الذي لـ`delete` بلا `where`، إلا أنه يحذف جميع الصفوف دفعة واحدة. وهو سريع جداً لكن له تأثيران جانبيان مهمان: (1) ينفّذ إيداعاً ضمنياً (`commit`) (الاستثناءات: [PostgreSQL](https://www.postgresql.org/docs/current/sql-truncate.html) وSQL Server)؛ (2) لا ينفّذ أي مُشغِّلات (triggers).
 
 ## Side Effects of MVCC (الآثار الجانبية للتحكم بالتزامن متعدد الإصدارات)
 

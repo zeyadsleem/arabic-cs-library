@@ -95,6 +95,6 @@ DEALLOCATE stmt
 
 [وسائط الربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 
-[تجنّب المنطق الذكي لجمل `WHERE` الشرطية](/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index)
+[تجنّب المنطق الذكي لبنود `WHERE` الشرطية](/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index)
 
 مقال «[التخطيط لإعادة الاستخدام](https://use-the-index-luke.com/blog/2011-07-16/planning-for-reuse)»

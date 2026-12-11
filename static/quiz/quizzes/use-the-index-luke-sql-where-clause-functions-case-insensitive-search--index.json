@@ -7,7 +7,7 @@
       "id": "ci-how",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ما أبسط طريقة لتجاهل حالة الأحرف في جملة `where`؟",
+      "prompt": "ما أبسط طريقة لتجاهل حالة الأحرف في بند `where`؟",
       "options": [
         "استخدام `order by` على العمود نفسه له",
         "إضافة فهرس فريد",

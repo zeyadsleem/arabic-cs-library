@@ -12,12 +12,12 @@
         "لأنه يخزّن الصفوف كلها دائماً",
         "لأن الصفوف التي كل أعمدتها المفهرسة `NULL` لا تُدرج فيه",
         "لأنه لا يخزّن `NULL` أبداً في أي عمود",
-        "لأنه يُنشأ بجملة `where`"
+        "لأنه يُنشأ ببند `where`"
       ],
       "answer": [
         "1"
       ],
-      "explanation": "«لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود جملة `where`:»"
+      "explanation": "«لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود بند `where`:»"
     },
     {
       "id": "null-index-null-query",

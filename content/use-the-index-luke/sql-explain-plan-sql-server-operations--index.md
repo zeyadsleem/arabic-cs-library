@@ -16,7 +16,7 @@ Index Seek, Clustered Index Seek
 
 Index Scan, Clustered Index Scan
 
-تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب جملة `order by` مقابلة.
+تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب بند `order by` مقابل.
 
 Key Lookup (Clustered)
 
@@ -50,15 +50,15 @@ Merge Join
 
 ## Sorting and Grouping (الفرز والتجميع)
 
-Sort ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+Sort ترتّب النتيجة وفق بند `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 Sort (Top N Sort)
 
-ترتّب مجموعة فرعية من النتيجة وفق جملة `order by`. وتُستخدم لاستعلامات Top-N إذا لم يكن التنفيذ المتدفق ممكناً. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
+ترتّب مجموعة فرعية من النتيجة وفق بند `order by`. وتُستخدم لاستعلامات Top-N إذا لم يكن التنفيذ المتدفق ممكناً. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 
 Stream Aggregate
 
-تجمّع مجموعة مرتَّبة مسبقاً وفق جملة `group by`. ولا تخزّن هذه العملية النتيجة الوسيطة مؤقتاً — بل تُنفَّذ على نحو متدفق. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
+تجمّع مجموعة مرتَّبة مسبقاً وفق بند `group by`. ولا تخزّن هذه العملية النتيجة الوسيطة مؤقتاً — بل تُنفَّذ على نحو متدفق. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
 Hash Match (Aggregate)
 

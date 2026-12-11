@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/db2
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-db2-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-db2-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-db2-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-db2-join/index)*
 4. *[اختبار الثلاث دقائق](https://use-the-index-luke.com/sql/example-schema/db2/3-minute-quiz)*

@@ -89,7 +89,7 @@ SELECT first_name, last_name, subsidiary_id, employee_id
 
 #### Tip (نصيحة)
 
-استخدم SQL الديناميكي إذا احتجت إلى جمل `where` ديناميكية.
+استخدم SQL الديناميكي إذا احتجت إلى بنود `where` ديناميكية.
 
 ولا تزل تستخدم وسائط الربط عند توليد SQL الديناميكي—وإلا تحققت خرافة «[SQL الديناميكي بطيء](/book/use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow/index)».
 

@@ -95,9 +95,10 @@
     },
     {
       "en": "clause",
-      "ar": "جملة",
-      "firstPage": "sql-preface--index",
-      "firstSection": "1"
+      "ar": "بند",
+      "firstPage": "sql-where-clause--index",
+      "firstSection": "1",
+      "note": "clause is a part of a statement; جملة is the statement itself. One word for both left the reader unable to tell بند where from a statement in a book about statement structure."
     },
     {
       "en": "cluster",
@@ -1142,7 +1143,7 @@
       "ar": "جملة",
       "firstPage": "sql-preface--index",
       "firstSection": "1",
-      "note": "بيان is a report or a notice"
+      "note": "a whole statement; its parts are بنود (clause). بيان is a report or a notice"
     },
     {
       "en": "statistics",

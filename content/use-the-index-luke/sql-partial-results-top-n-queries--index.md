@@ -29,7 +29,7 @@ SELECT *
 
 MySQL
 
-تستخدم MySQL وPostgreSQL جملة `limit` لتقييد عدد الصفوف المجلوبة.
+تستخدم MySQL وPostgreSQL بند `limit` لتقييد عدد الصفوف المجلوبة.
 
 ```sql
 SELECT *
@@ -54,7 +54,7 @@ SELECT *
 
 PostgreSQL
 
-يدعم PostgreSQL امتداد `fetch first` منذ الإصدار 8.4. ولا تزال جملة `limit` المستخدمة سابقاً تعمل كما في مثال MySQL.
+يدعم PostgreSQL امتداد `fetch first` منذ الإصدار 8.4. ولا يزال بند `limit` المستخدم سابقاً يعمل كما في مثال MySQL.
 
 ```sql
 SELECT *
@@ -65,7 +65,7 @@ SELECT *
 
 SQL Server
 
-تقدّم SQL Server جملة `top` لتقييد عدد الصفوف المجلوبة.
+تقدّم SQL Server بند `top` لتقييد عدد الصفوف المجلوبة.
 
 ```sql
 SELECT TOP 10 *

@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/sql-server
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sql-server-join/index)*
 4. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-sql-server-clustering-data/index)*

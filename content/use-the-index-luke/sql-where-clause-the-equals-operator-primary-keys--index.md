@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/the-equals-operator/primary-keys
 ---
 
-نبدأ بأبسط جمل `where` وأكثرها شيوعاً: **primary key lookup (البحث بالمفتاح الأساسي)**. وفي الأمثلة الواردة في هذا الفصل نستخدم جدول `EMPLOYEES` المعرَّف كما يلي:
+نبدأ بأبسط بنود `where` وأكثرها شيوعاً: **primary key lookup (البحث بالمفتاح الأساسي)**. وفي الأمثلة الواردة في هذا الفصل نستخدم جدول `EMPLOYEES` المعرَّف كما يلي:
 
 ```sql
 CREATE TABLE employees (
@@ -33,7 +33,7 @@ SELECT first_name, last_name
  WHERE employee_id = 123
 ```
 
-لا يمكن لجملة `where` أن تطابق عدة صفوف لأن **primary key constraint (قيد المفتاح الأساسي)** يضمن تفرّد قيم `EMPLOYEE_ID`. ولا تحتاج **database (قاعدة بيانات)** إلى تتبّع عقد أوراق الفهرس—يكفي اجتياز شجرة الفهرس. ويمكننا استخدام ما يسمى **execution plan (خطة التنفيذ)** للتحقق:
+لا يمكن لبند `where` أن تطابق عدة صفوف لأن **primary key constraint (قيد المفتاح الأساسي)** يضمن تفرّد قيم `EMPLOYEE_ID`. ولا تحتاج **database (قاعدة بيانات)** إلى تتبّع عقد أوراق الفهرس—يكفي اجتياز شجرة الفهرس. ويمكننا استخدام ما يسمى **execution plan (خطة التنفيذ)** للتحقق:
 
 Db2 (LUW)
 

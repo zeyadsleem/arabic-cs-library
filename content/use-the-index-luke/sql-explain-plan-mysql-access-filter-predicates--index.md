@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/mysql/access-filter-predicates
 ---
 
-تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم جمل `where` (المُسندات):
+تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم بنود `where` (المُسندات):
 
 مُسند وصول (عمودا «key_len» و«ref»)
 
@@ -20,7 +20,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/mysql/access-filter-pred
 
 لا تُظهر خطط تنفيذ MySQL أنواع المُسندات المستخدمة لكل شرط — بل تسرد أنواع المُسندات المستخدمة فقط.
 
-في المثال التالي، تُستخدم جملة `where` بأكملها كمُسند وصول:
+في المثال التالي، يُستخدم بند `where` بأكمله كمُسند وصول:
 
 ```sql
 CREATE TABLE demo (
@@ -60,7 +60,7 @@ EXPLAIN
 +------+----------+---------+-------------+------+-------+
 ```
 
-لا تظهر «Using where» ولا «Using index condition» في عمود «Extra». غير أن الفهرس مستخدم (`type=ref, key=demo_idx`)، لذا يمكنك افتراض أن جملة `where` بأكملها مؤهَّلة لتكون مُسند وصول.
+لا تظهر «Using where» ولا «Using index condition» في عمود «Extra». غير أن الفهرس مستخدم (`type=ref, key=demo_idx`)، لذا يمكنك افتراض أن بند `where` بأكمله مؤهَّل لتكون مُسند وصول.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 

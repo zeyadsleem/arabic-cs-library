@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/oracle/filter-predicates
 ---
 
-تستخدم قاعدة بيانات Oracle ثلاث طرق مختلفة لتطبيق جمل `where` (المُسندات):
+تستخدم قاعدة بيانات Oracle ثلاث طرق مختلفة لتطبيق بنود `where` (المُسندات):
 
 مُسند وصول («access»)
 

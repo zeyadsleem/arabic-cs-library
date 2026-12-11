@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/functions/case-insensitive-search
 ---
 
-تجاهل حالة الأحرف في جملة `where` بسيط جداً. يمكنك مثلاً تحويل طرفي المقارنة إلى صيغة الأحرف الكبيرة:
+تجاهل حالة الأحرف في بند `where` بسيط جداً. يمكنك مثلاً تحويل طرفي المقارنة إلى صيغة الأحرف الكبيرة:
 
 ```sql
 SELECT first_name, last_name, phone_number

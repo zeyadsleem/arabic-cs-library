@@ -1,5 +1,5 @@
 ---
-title: "Oracle Example Scripts for “The Where Clause” (سكربتات أمثلة Oracle لـ«جملة WHERE»)"
+title: "Oracle Example Scripts for “The Where Clause” (سكربتات أمثلة Oracle لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/where-clause
 ---

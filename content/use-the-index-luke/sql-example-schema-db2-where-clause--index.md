@@ -1,5 +1,5 @@
 ---
-title: "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«جملة WHERE»)"
+title: "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/db2/where-clause
 ---
