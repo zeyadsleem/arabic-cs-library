@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="12. Code Optimization (12. تحسين الشيفرة) — 12. تحسين الشيفرة"/><!----><title>12. Code Optimization (12. تحسين الشيفرة) | الغوص في الأنظمة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -146,7 +146,7 @@
 <p>بالنظر إلى فوائد الـ optimizing compilers، قد لا يكون واضحًا فورًا سبب فائدة تعلّم الـ code optimization. وقد يغريك التفكير في الـ compiler كصندوق أسود سحري «ذكي». وفي نهاية الأمر، الـ compiler قطعة برمجية تنفّذ سلسلة من تحويلات الشيفرة في محاولة لتسريعها. كما أن الـ compilers محدودة في أنواع التحسينات التي تستطيع تنفيذها.</p>
 <p>Algorithmic strength reduction is impossible (تقليل القوة الخوارزمي مستحيل)</p>
 <p>السبب الأول لضعف أداء الشيفرة هو الخيارات السيئة لبنى البيانات والخوارزميات. ولا تستطيع الـ compilers إصلاح هذه القرارات السيئة بأعجوبة. فمثلًا، لن يحسّن compiler أبدًا برنامجًا ينفّذ ترتيب الفقاعات إلى برنامج ينفّذ الترتيب السريع. ومع استمرار تحسّن تطور الـ compilers وتحسيناتها، تتفاوت <em>جودة</em> تحسينات أي compiler فردي بين المنصات. ولذلك تقع على عاتق المبرمج مسؤولية ضمان استفادة شيفرته من أفضل الخوارزميات وبنى البيانات.</p>
-<p>Compiler optimization flags do not guarantee «perfect» (or consistent) code (أعلام الـ compiler optimization لا تضمن جعل الشيفرة «مثالية» (ولا متسقة))</p>
+<p>Compiler optimization flags do not guarantee «perfect» <span class="latin-unit" dir="ltr">(or consistent)</span> code (أعلام الـ compiler optimization لا تضمن جعل الشيفرة «مثالية» (ولا متسقة))</p>
 <p>قد لا يؤدي رفع مستوى الـ compiler optimizations (مثلًا من <code>-O2</code> إلى <code>-O3</code>) دائمًا إلى تقليل زمن تشغيل البرنامج. فأحيانًا قد يكتشف المبرمج أن تحديث الـ optimization flags من <code>-O2</code> إلى <code>-O3</code> <em>يبطئ</em> البرنامج، أو لا يحقق أي زيادة في الأداء على الإطلاق. وفي حالات أخرى، قد يكتشف المبرمج أن برنامجًا صُرِّف من دون الـ optimization flags لا يُظهر أخطاء ظاهريًا، بينما يؤدي تصريفه بـ <code>-O2</code> أو <code>-O3</code> إلى أخطاء تقسيم أو أخطاء أخرى. ويصعب تصحيح هذه الأنواع من أخطاء البرمجة بصفة خاصة، لأن علم التصحيح في GCC (<code>-g</code>) غير متوافق مع الـ optimization flags فيه (<code>-O</code>)، إذ تتعارض التحويلات التي تجريها تحسينات الـ compiler عند مستويات <code>-O</code> مع قدرة المنقّح على تحليل الشيفرة الكامنة. ويطلب العديد من أدوات التنميط الشائعة، مثل GDB وValgrind، العلم <code>-g</code>.</p>
 <p>ومن الأسباب الكبيرة للسلوك غير المتسق أن معيار C/C++ لا يقدم توجيهًا واضحًا لحل السلوك غير المعرَّف. ونتيجة لذلك، كثيرًا ما يُترك للـ compiler قرار كيفية حل الغموض. ويمكن أن يؤدي التفاوت في كيفية تعامل الـ optimization levels المختلفة مع السلوك غير المعرَّف إلى <em>تغيّر</em> الإجابات. فكّر في المثال التالي من John Regehr1:</p>
 <pre><code class="language-c"><span class="hljs-type">int</span> <span class="hljs-title function_">silly</span><span class="hljs-params">(<span class="hljs-type">int</span> a)</span> {
@@ -846,7 +846,7 @@ ms_print arguments: massif.out.7030
 Number of snapshots: 80
  Detailed snapshots: [3, 12, 17, 22, 49, 59, 69, 79 (peak)]
 </code></pre>
-<p>في أعلى المخرجات يقع مخطط استخدام الذاكرة. ويُظهر المحور <em>x</em> عدد الـ instructions المنفَّذة. ويُظهر المحور <em>y</em> استخدام الذاكرة. ويشير المخطط أعلاه إلى أن ما مجموعه 9.778 مليار (Gi) instruction نُفِّذت أثناء تشغيلنا لـ <code>matrixVector3</code>. وأثناء التنفيذ، أخذ <code>massif</code> ما مجموعه 80 لقطة لقياس الاستخدام على الكومة. وبلغ استخدام الذاكرة ذروته في اللقطة الأخيرة (79). وكانت ذروة استخدام الذاكرة للبرنامج 763.3 ميغابايت، وظلت ثابتة نسبيًا عبر البرنامج.</p>
+<p>في أعلى المخرجات يقع مخطط استخدام الذاكرة. ويُظهر المحور <em>x</em> عدد الـ instructions المنفَّذة. ويُظهر المحور <em>y</em> استخدام الذاكرة. ويشير المخطط أعلاه إلى أن ما مجموعه 9.778 مليار <span class="latin-unit" dir="ltr">(Gi)</span> instruction نُفِّذت أثناء تشغيلنا لـ <code>matrixVector3</code>. وأثناء التنفيذ، أخذ <code>massif</code> ما مجموعه 80 لقطة لقياس الاستخدام على الكومة. وبلغ استخدام الذاكرة ذروته في اللقطة الأخيرة (79). وكانت ذروة استخدام الذاكرة للبرنامج 763.3 ميغابايت، وظلت ثابتة نسبيًا عبر البرنامج.</p>
 <p>وتأتي ملخصات جميع اللقطات بعد المخطط. فمثلًا، يقابل الجدول التالي اللقطات حول اللقطة 79:</p>
 <pre><code>....
 
@@ -866,7 +866,7 @@ Number of snapshots: 80
 99.98% (800,201,024B) (heap allocations) malloc/new/new[], --alloc-fns, etc.
 -&gt;99.96% (800,040,000B) 0x40089D: allocateArray (in matrixVector3)
 </code></pre>
-<p>يقابل كل صف لقطة معينة، وزمن أخذها، وإجمالي استهلاك ذاكرة الكومة (بالبايتات) عند تلك النقطة، وعدد البايتات التي طلبها البرنامج (&quot;useful-heap&quot;) عند تلك النقطة، وعدد البايتات المخصصة زيادةً على ما طلبه البرنامج، وحجم <strong>stack (المكدّس)</strong>. ويكون تنميط الـ stack معطّلًا افتراضيًا (فهو يبطئ <code>massif</code> بدرجة كبيرة). ولتمكين تنميط الـ stack، استخدم الخيار <code>--stacks=yes</code> عند تشغيل <code>massif</code>.</p>
+<p>يقابل كل صف لقطة معينة، وزمن أخذها، وإجمالي استهلاك ذاكرة الكومة (بالبايتات) عند تلك النقطة، وعدد البايتات التي طلبها البرنامج <span class="latin-unit" dir="ltr">(&quot;useful-heap&quot;)</span> عند تلك النقطة، وعدد البايتات المخصصة زيادةً على ما طلبه البرنامج، وحجم <strong>stack (المكدّس)</strong>. ويكون تنميط الـ stack معطّلًا افتراضيًا (فهو يبطئ <code>massif</code> بدرجة كبيرة). ولتمكين تنميط الـ stack، استخدم الخيار <code>--stacks=yes</code> عند تشغيل <code>massif</code>.</p>
 <p>وتكشف أداة <code>massif</code> أن 99.96% من استخدام ذاكرة الكومة في البرنامج حدث في الـ function <code>allocateArray</code>، وأن ما مجموعه 800 مليون بايت خُصّص، وهو ما يتسق مع الحساب التقريبي الذي أجريناه سابقًا. وسيجد القراء على الأرجح أن <code>massif</code> أداة مفيدة لتحديد مناطق الاستخدام المرتفع لذاكرة الكومة في برامجهم، وهو ما يبطئ البرنامج غالبًا. فمثلًا، قد تحدث <strong>memory leaks (تسربات الذاكرة)</strong> في البرامج عندما يستدعي المبرمجون <code>malloc</code> بتكرار من دون استدعاء <code>free</code> عند أول فرصة صحيحة. وأداة <code>massif</code> مفيدة للغاية في كشف هذه التسربات.</p>
 <p>ينبغي أن توصلنا رحلتنا القصيرة (وربما المحبطة) في الـ code optimization برسالة مهمة جدًا للقارئ: إذا كنت تفكر في تحسين شيفرتك يدويًا، ففكّر مليًا فيما يستحق إنفاق وقتك عليه وما ينبغي تركه للـ compiler. وإليك بعض النصائح المهمة التي ينبغي مراعاتها عند السعي إلى تحسين أداء الشيفرة.</p>
 <p>Choose good data structures and algorithms (اختر بنى بيانات وخوارزميات جيدة)</p>
@@ -894,7 +894,7 @@ Found 348513 primes (0.122245 s)
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -902,8 +902,8 @@ Found 348513 primes (0.122245 s)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Hash Join (الربط بالتجزئة) — الوصل بالتجزئة (Hash Join)"/><!----><title>Hash Join (الربط بالتجزئة) | استخدم الفهرس يا لوقا!</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -93,7 +93,7 @@
  <span class="hljs-keyword">WHERE</span> s.sale_date <span class="hljs-operator">&gt;</span> trunc(sysdate) <span class="hljs-operator">-</span> <span class="hljs-type">INTERVAL</span> <span class="hljs-string">&#x27;6&#x27;</span> <span class="hljs-keyword">MONTH</span>
 </code></pre>
 <p>مرشّح <code>SALE_DATE</code> هو بند <code>where</code> المستقل الوحيد — أي إنه يشير إلى جدول واحد فقط ولا ينتمي إلى <strong>join predicates (مُسندات الربط)</strong>.</p>
-<p>Db2 (LUW)</p>
+<p>Db2 <span class="latin-unit" dir="ltr">(LUW)</span></p>
 <pre><code>Explain Plan
 ------------------------------------------------------------
 ID | Operation          |                       Rows |  Cost
@@ -135,7 +135,7 @@ Predicate Information (identified by operation id):
 <pre><code class="language-sql"><span class="hljs-keyword">CREATE</span> INDEX sales_date <span class="hljs-keyword">ON</span> sales (sale_date)
 </code></pre>
 <p>تستخدم خطة التنفيذ التالية هذا الفهرس. ومع ذلك تستخدم مسحاً كاملاً للجدول على <code>EMPLOYEES</code> لأن الاستعلام ليس له أي مُسند <code>where</code> مستقل على <code>EMPLOYEES</code>.</p>
-<p>Db2 (LUW)</p>
+<p>Db2 <span class="latin-unit" dir="ltr">(LUW)</span></p>
 <pre><code>Explain Plan
 ----------------------------------------------------------------
 ID | Operation              |                       Rows |  Cost
@@ -198,7 +198,7 @@ Predicate Information (identified by operation id):
 </code></pre>
 <h4 dir="ltr">Tip <bdi dir="rtl">(نصيحة)</bdi></h4>
 <p>اختر أعمدة أقل لتحسين أداء الربط بالتجزئة.</p>
-<p>ومع أن إزالة بضعة أعمدة من جملة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية (ORM). فدعم ما يسمى <strong>partial objects (الكائنات الجزئية)</strong> نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط <code>FetchType.LAZY</code> في تعليمة <code>@Basic</code>، ويمكن تطبيقه على مستوى الخاصية:</p>
+<p>ومع أن إزالة بضعة أعمدة من جملة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية <span class="latin-unit" dir="ltr">(ORM)</span>. فدعم ما يسمى <strong>partial objects (الكائنات الجزئية)</strong> نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط <code>FetchType.LAZY</code> في تعليمة <code>@Basic</code>، ويمكن تطبيقه على مستوى الخاصية:</p>
 <pre><code>@Column(name=&quot;junk&quot;)
 @Basic(fetch=FetchType.LAZY)
 private String junk;
@@ -224,7 +224,7 @@ private String junk;
 <p>وغالباً ما يتضمن حل مشكلة أداء واقعية الكثير من الشيفرة القائمة، وقد يكون ترحيل تلك الشيفرة إلى أصناف جديدة غير معقول. لكن تجهيز شيفرة البايت يسبّب مشكلات N+1، وهي على الأرجح أسوأ من مشكلة الأداء الأصلية. ويستخدم مثال <a href="https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip"><code>FewerColumnsJPA.java</code></a> واجهة مشتركة للكيان وللـDTO لحل المشكلة. وتعرّف الواجهة دوال الجلب فقط بحيث يمكن تغيير مستهلك للقراءة فقط بسهولة ليقبل الـDTO مدخلاً. ويكفي ذلك غالباً لأن عمليات الربط بالتجزئة الكبيرة تُثار عادةً بإجراءات تقارير لا تحدّث شيئاً.</p>
 <p>وإذا كنت تبني تقريراً جديداً، فقد تفكر في جلب البيانات عبر DTOs أو عبر <code>Map</code> بسيط، كما هو موضح في عينة <a href="https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip"><code>FewerColumnsHibernate.java</code></a>.</p>
 <p>Perl</p>
-<p>لا يعمل إطار DBIx::Class كمدير كيانات، فلا يسبّب الوراثة <a href="https://en.wikipedia.org/wiki/Aliasing_%28computing%29">مشكلات التسمية المتعددة (aliasing)</a>. ويدعم <a href="https://metacpan.org/release/RIBASUSHI/DBIx-Class-0.082840/view/lib/DBIx/Class/Manual/Cookbook.pod#Static_sub-classing_DBIx::Class_result_classes">كتاب الوصفات</a> هذا النهج. ويعرّف تعريف المخطط التالي صنف <code>Sales</code> على مستويين:</p>
+<p>لا يعمل إطار DBIx::Class كمدير كيانات، فلا يسبّب الوراثة <a href="https://en.wikipedia.org/wiki/Aliasing_%28computing%29">مشكلات التسمية المتعددة <span class="latin-unit" dir="ltr">(aliasing)</span></a>. ويدعم <a href="https://metacpan.org/release/RIBASUSHI/DBIx-Class-0.082840/view/lib/DBIx/Class/Manual/Cookbook.pod#Static_sub-classing_DBIx::Class_result_classes">كتاب الوصفات</a> هذا النهج. ويعرّف تعريف المخطط التالي صنف <code>Sales</code> على مستويين:</p>
 <pre><code>package UseTheIndexLuke::Schema::Result::SalesHead;
 use base qw/DBIx::Class::Core/;
 
@@ -303,7 +303,7 @@ $qb-&gt;select('partial s.{sale_id, sale_date, eur_value},'
 <li>لا تحتاج عمليات الربط بالتجزئة فهارس على مُسندات الربط؛ فهي تستخدم جدول التجزئة بدلاً منها.</li>
 <li>لا يستخدم الربط بالتجزئة الفهارس إلا إذا كان الفهرس يدعم المُسندات المستقلة.</li>
 <li>قلّل حجم جدول التجزئة لتحسين الأداء؛ إما أفقياً (صفوف أقل) وإما عمودياً (أعمدة أقل).</li>
-<li>لا تستطيع عمليات الربط بالتجزئة تنفيذ عمليات ربط فيها شروط نطاق في مُسندات الربط (<a href="https://en.wikipedia.org/wiki/Join_(relational_algebra)#%CE%B8-join_and_equijoin">عمليات ربط ثيتا (theta joins)</a>).</li>
+<li>لا تستطيع عمليات الربط بالتجزئة تنفيذ عمليات ربط فيها شروط نطاق في مُسندات الربط (<a href="https://en.wikipedia.org/wiki/Join_(relational_algebra)#%CE%B8-join_and_equijoin">عمليات ربط ثيتا <span class="latin-unit" dir="ltr">(theta joins)</span></a>).</li>
 </ul>
 <h4 dir="ltr">Links <bdi dir="rtl">(روابط)</bdi></h4>
 <ul>
@@ -316,7 +316,7 @@ $qb-&gt;select('partial s.{sale_id, sale_date, eur_value},'
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -324,8 +324,8 @@ $qb-&gt;select('partial s.{sale_id, sale_date, eur_value},'
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

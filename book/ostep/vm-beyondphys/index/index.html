@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 21 Beyond Physical Memory: Mechanisms (الفصل 21: تجاوز الذاكرة المادية: الآليات) — التبديل: الآليات"/><!----><title>Chapter 21 Beyond Physical Memory: Mechanisms (الفصل 21: تجاوز الذاكرة المادية: الآليات) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -101,7 +101,7 @@
 <span class="content-anchor" id="Fig21.1"></span><p id="fig-21-1"><strong>الشكل 21.1:</strong> الذاكرة المادية ومساحة التبديل</p>
 <p>يجدر بنا أن نلاحظ أن مساحة التبديل ليست المكان الوحيد على القرص لحركة التبديل. فمثلًا، افترض أنك تشغّل ملفًا برمجيًا تنفيذيًا (مثل <code>ls</code>، أو برنامجك الرئيسي المترجم). إن صفحات الشيفرة من هذا الملف توجد في البداية على القرص، وحين يعمل البرنامج تُحمَّل صفحاته في الذاكرة (إما دفعة واحدة عند بدء تنفيذ البرنامج، أو، كما في الأنظمة الحديثة، صفحة واحدة في كل مرة عند الحاجة). غير أنه إن احتاج النظام إلى إخلاء مساحة في الذاكرة المادية لأغراض أخرى، فيمكنه أن يعيد استخدام مساحة الذاكرة هذه لصفحات الشيفرة بأمان، عالمًا أنه يستطيع لاحقًا إعادتها إلى الذاكرة مرة أخرى من الملف التنفيذي الموجود على القرص في الـ <strong>file system (نظام الملفات)</strong>.</p>
 <h2 id="212-the-present-bit-بت-الحضور" dir="ltr">21.2 The Present Bit <bdi dir="rtl">(بت الحضور)</bdi></h2>
-<p>بعد أن صارت لدينا بعض المساحة على القرص، علينا أن نضيف آليات أعلى في النظام لدعم تبديل الصفحات من القرص وإليه. ولنفترض للتبسيط أن لدينا نظامًا بمخزن ترجمة مؤقت (TLB) يُدار بالـ <strong>hardware (العتاد)</strong>.</p>
+<p>بعد أن صارت لدينا بعض المساحة على القرص، علينا أن نضيف آليات أعلى في النظام لدعم تبديل الصفحات من القرص وإليه. ولنفترض للتبسيط أن لدينا نظامًا بمخزن ترجمة مؤقت <span class="latin-unit" dir="ltr">(TLB)</span> يُدار بالـ <strong>hardware (العتاد)</strong>.</p>
 <p>تذكّر أولًا ما يحدث عند مرجع إلى الذاكرة. فالعملية الجارية تولّد مراجع الذاكرة افتراضية (لجلب الـ <strong>instructions (التعليمات)</strong> أو للوصول إلى البيانات)، وحينها يترجمها العتاد إلى عناوين مادية قبل جلب البيانات المطلوبة من الذاكرة.</p>
 <p>وتذكّر أن العتاد يستخرج أولًا رقم الصفحة الافتراضية من العنوان الافتراضي، ويفحص TLB بحثًا عن تطابق (إصابة في TLB)، فإن وجدها أنتج العنوان المادي الناتج وجلبه من الذاكرة. وهذه هي الحالة الشائعة كما نأمل، لأنه سريع (لا يتطلّب أي وصول إضافي إلى الذاكرة).</p>
 <p>أما إن لم يوجد رقم الصفحة الافتراضية في TLB (أي إخفاق في TLB)، فإن العتاد يحدّد موقع جدول الصفحات في الذاكرة (باستخدام سجل قاعدة جدول الصفحات) ويبحث عن مدخل جدول الصفحات الخاص بهذه الصفحة مستخدمًا رقم الصفحة الافتراضية كفهرس. فإن كانت الصفحة صالحة وحاضرة في الذاكرة المادية، استخرج العتاد رقم الإطار المادي من المدخل وثبّته في TLB وأعاد محاولة تنفيذ التعليمة، مولّدًا هذه المرة إصابة في TLB؛ وهكذا حتى الآن، كل شيء على ما يرام.</p>
@@ -158,7 +158,7 @@
 <blockquote>
 <p>[LL82] «Virtual Memory Management in the VAX/VMS Operating System» لـ Hank Levy وP. Lipman. IEEE Computer، المجلد 15، العدد 3، مارس 1982. ليست أول موضع استُخدم فيه تجميع الصفحات، لكنها شرح واضح وبسيط لكيفية عمل آلية كهذه. حقًا إننا نستشهد بهذه الورقة كثيرًا!</p>
 </blockquote>
-<h2 id="homework-measurement-الواجب-قياس" dir="ltr">Homework (Measurement) <bdi dir="rtl">(الواجب: قياس)</bdi></h2>
+<h2 id="homework-measurement-الواجب-قياس" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Measurement)</span> <bdi dir="rtl">(الواجب: قياس)</bdi></h2>
 <p>يقدّم لك هذا الواجب أداة جديدة هي vmstat، وكيف يمكن استخدامها لفهم استخدام الذاكرة والمعالج والإدخال والإخراج. اقرأ ملف README المرافق وافحص الشيفرة في mem.c قبل الانتقال إلى التمارين والأسئلة أدناه.</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -174,7 +174,7 @@
 <hr class="footnotes-sep">
 <section class="footnotes">
 <ol class="footnotes-list">
-<li id="fn1" class="footnote-item"><p>كلمة «عفريت» (daemon)، التي تُلفظ عادةً «ديمون»، مصطلح قديم يدلّ على خيط أو عملية خلفية تفعل شيئًا مفيدًا. وقد اتضح (مرة أخرى!) أن مصدر المصطلح هو مولتكس [CS94]. <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+<li id="fn1" class="footnote-item"><p>كلمة «عفريت» <span class="latin-unit" dir="ltr">(daemon)</span>، التي تُلفظ عادةً «ديمون»، مصطلح قديم يدلّ على خيط أو عملية خلفية تفعل شيئًا مفيدًا. وقد اتضح (مرة أخرى!) أن مصدر المصطلح هو مولتكس [CS94]. <a href="#fnref1" class="footnote-backref">↩︎</a></p>
 </li>
 </ol>
 </section>
@@ -184,7 +184,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -192,8 +192,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

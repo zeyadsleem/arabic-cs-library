@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="The Testing Pyramid (هرم الاختبارات) — وكلاء ذكاء اصطناعي يختبرون أنفسهم"/><!----><title>The Testing Pyramid (هرم الاختبارات) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -89,7 +89,7 @@
 <p>هذا هو الملخّص. لا شيء من ذلك يتغيّر عندما يظهر الوكيل. الذي <em>يتغيّر</em> هو من يقرأ الإشارة.</p>
 <h2 id="the-reframe-what-each-layer-tells-the-agent-إعادة-الصياغة-ما-تخبر-به-كل-طبقة-الوكيل" dir="ltr">The reframe: what each layer tells the agent <bdi dir="rtl">(إعادة الصياغة: ما تخبر به كل طبقة الوكيل)</bdi></h2>
 <p>هذه هي النسخة التي تهمّ اليوم.</p>
-<p><strong>اختبارات الوحدة</strong> تجيب عن «هل فعلت هذه الدالة ما قلته؟». تعمل في نطاق المللي ثانية. يستطيع الوكيل تشغيل حزمة الوحدات كاملة عشرات المرات في مهمة واحدة دون دفع تكلفة ذات معنى. هذه هي الحلقة التي يعيش داخلها الوكيل عندما يكتب دالة نقية، أو مخزنًا، أو مخفّضًا (reducer)، أو وحدة أدوات. وإذا استغرق اختبار وحدة أكثر من ثانية أو ثانيتين، فهو يكذب بشأن كونه اختبار وحدة.</p>
+<p><strong>اختبارات الوحدة</strong> تجيب عن «هل فعلت هذه الدالة ما قلته؟». تعمل في نطاق المللي ثانية. يستطيع الوكيل تشغيل حزمة الوحدات كاملة عشرات المرات في مهمة واحدة دون دفع تكلفة ذات معنى. هذه هي الحلقة التي يعيش داخلها الوكيل عندما يكتب دالة نقية، أو مخزنًا، أو مخفّضًا <span class="latin-unit" dir="ltr">(reducer)</span>، أو وحدة أدوات. وإذا استغرق اختبار وحدة أكثر من ثانية أو ثانيتين، فهو يكذب بشأن كونه اختبار وحدة.</p>
 <p><strong>اختبارات التكامل</strong> تجيب عن «هل تتفق هذه القطع بعضها مع بعض؟». مكوّن مرسوم مع مخزنه الحقيقي. معالج مسار مع قاعدة بياناته الحقيقية (حقيقية، على مخطّط اختبار). نموذج مع مخطّط تحققه الحقيقي. يلجأ الوكيل إلى هذه عندما يلمس خطًّا فاصلًا — عندما يعبر التعديل الذي أجراه للتو ملفين بينهما عقد. إنها أبطأ من اختبارات الوحدة لكنها ما زالت رخيصة بما يكفي للتشغيل عند كل حفظ.</p>
 <p><strong>اختبارات الطرف إلى الطرف</strong> تجيب عن «هل سيستطيع مستخدم فعل الشيء؟». تُشغّل المكدّس كله. تنقر أزرارًا حقيقية في متصفح حقيقي على بيانات حقيقية (أو حتمية). وهي الطبقة الوحيدة التي تستطيع إخبارك أن التنقل يعمل، وأن النموذج يُرسِل، وأن الصفحة تُرسم، وأن المصادقة تُحمَّل، وأن حالة التحميل تُحلّ فعلًا. إنها <em>مكلفة</em> — حزمة Playwright سريعة بمقاييس اليوم تُقاس بالثواني لكل اختبار، والحزمة الحقيقية تُقاس بالدقائق. لا ينبغي للوكيل أن يشغّل حزمة الطرف إلى الطرف كاملة عند كل حفظ. لكنه ينبغي أن يشغّل بالتأكيد الاختبار أو الاختبارين من الطرف إلى الطرف الذين يغطيان الميزة التي يعمل عليها حاليًا، في كل مرة يغيّر فيها الواجهة.</p>
 <h2 id="the-shape-that-matters-to-the-agent-الشكل-الذي-يهم-الوكيل" dir="ltr">The shape that matters to the agent <bdi dir="rtl">(الشكل الذي يهمّ الوكيل)</bdi></h2>
@@ -130,7 +130,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -138,8 +138,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

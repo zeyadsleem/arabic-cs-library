@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Closures (الإغلاقات) — الإغلاقات"/><!----><title>Closures (الإغلاقات) | صناعة المفسّرات</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -100,9 +100,9 @@ outer();
 </code></pre>
 <p>شغّل هذا المثال الآن فيطبع &quot;global&quot;. ومن المفترض أن يطبع &quot;outer&quot;. ولإصلاح
 ذلك، نحتاج إلى تضمين <strong>lexical scope (النطاق المعجميّ)</strong> كاملًا لكل الدوال
-المحيطة عند حلّ (resolving) المتغيّر.</p>
+المحيطة عند حلّ <span class="latin-unit" dir="ltr">(resolving)</span> المتغيّر.</p>
 <p>هذه المسألة أصعب في clox ممّا كانت عليه في jlox لأن آلتنا الافتراضية لشيفرة
-البايت (bytecode virtual machine) تخزّن <strong>local variables (المتغيّرات المحلّية)</strong> على <strong>stack (مكدّس)</strong>. استخدمنا المكدّس لأنني ادّعيتُ أنّ للمتغيّرات المحلّية دلالة المكدّس
+البايت <span class="latin-unit" dir="ltr">(bytecode virtual machine)</span> تخزّن <strong>local variables (المتغيّرات المحلّية)</strong> على <strong>stack (مكدّس)</strong>. استخدمنا المكدّس لأنني ادّعيتُ أنّ للمتغيّرات المحلّية دلالة المكدّس
 — إذ تُبطَل بترتيب معكوس لترتيب إنشائها. لكن مع الإغلاقات، هذا صحيحٌ <em>في
 الغالب</em> فقط.</p>
 <pre><code class="language-lox">fun makeClosure() {
@@ -149,7 +149,7 @@ name="lambda">الطرق</span> لتجميع الإغلاقات في تمثيل�
 </aside>
 <p>الأسلوب الذي أشرحه هنا مستمدّ من تصميم الآلة الافتراضية لـ Lua. إنه سريع،
 ومُوفِّر للذاكرة، ومُنفَّذ بشيفرة قليلة نسبيًا. والأعجب من ذلك أنه ينسجم
-طبيعيًا مع المصرّفات أحادية التمريرة (single-pass) التي يستخدمها كلٌّ من clox
+طبيعيًا مع المصرّفات أحادية التمريرة <span class="latin-unit" dir="ltr">(single-pass)</span> التي يستخدمها كلٌّ من clox
 وLua. لكنه معقّد بعض الشيء. قد يستغرق الأمر وقتًا قبل أن تتّضح جميع القطع في
 ذهنك. سنبنيها خطوةً خطوة، وسأحاول أن أقدّم المفاهيم على مراحل.</p>
 <h2 id="closure-objects-كائنات-الإغلاق" dir="ltr">Closure Objects <bdi dir="rtl">(كائنات الإغلاق)</bdi></h2>
@@ -162,7 +162,7 @@ name="lambda">الطرق</span> لتجميع الإغلاقات في تمثيل�
 تُعرّف قيمة ثابتةً من نوعٍ مدمج.</p>
 </aside>
 <p>أصبح ذلك منطقيًّا لأنّ كل البيانات التي تُكوّن دالةً معروفة وقت التجميع: قطعة
-الشيفرة بايت (chunk of bytecode) المجمَّعة من جسم الدالة، والثوابت المستخدَمة
+الشيفرة بايت <span class="latin-unit" dir="ltr">(chunk of bytecode)</span> المجمَّعة من جسم الدالة، والثوابت المستخدَمة
 في الجسم. لكن ما إن ندخل الإغلاقات، لم تعد تلك التمثيلة كافية. تأمّل:</p>
 <pre><code class="language-lox">fun makeClosure(value) {
   fun closure() {
@@ -182,7 +182,7 @@ bagel();
 يعني ذلك أننا نحتاج إلى بعض تمثيل وقت التشغيل لإغلاق يلتقط المتغيّرات المحلّية
 المحيطة بالدالة كما هي حين <em>يُنفَّذ</em> تصريح الدالة، لا وقت تجميعه فحسب.</p>
 <p>سنعمل تدريجيًا نحو التقاط المتغيّرات، لكن الخطوة الأولى الجيدة هي تعريف تمثيل
-ذلك الكائن. فنوع ObjFunction القائم يمثّل حالة <span name="raw">&quot;الخام&quot; (raw)</span> وقت التجميع لإعلان
+ذلك الكائن. فنوع ObjFunction القائم يمثّل حالة <span name="raw">&quot;الخام&quot; <span class="latin-unit" dir="ltr">(raw)</span></span> وقت التجميع لإعلان
 دالة، إذ تشترك كل الإغلاقات المُنشأة من تصريح واحد في الشيفرة والثوابت نفسها.
 أمّا وقت التشغيل، فعند تنفيذه تصريح دالة، نغلّف ObjFunction داخل بنية
 ObjClosure جديدة. ولبنية هذه الأخيرة إشارةٌ إلى الدالة المجرّدة الكامنة، إلى
@@ -201,14 +201,14 @@ ObjClosure جديدة. ولبنية هذه الأخيرة إشارةٌ إلى ا
 <p>في الوقت الحالي، هي ببساطة تشير إلى ObjFunction وتضيف محتويات ترويسة الكائن
 اللازمة. ومن خلال اجتياز المراسم المعتادة لإضافة نوع كائن جديد إلى clox، نُعلن
 دالة C لإنشاء إغلاق جديد.</p>
-<p>^code new-closure-h (2 before, 1 after)</p>
+<p>^code new-closure-h <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>ثم نُنفّذها هنا:</p>
 <p>^code new-closure</p>
 <p>إنها تأخذ مؤشرًا إلى ObjFunction الذي تغلّفه. كما تهيّئ حقل النوع إلى نوع
 جديد.</p>
-<p>^code obj-type-closure (1 before, 1 after)</p>
+<p>^code obj-type-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وحين ننتهي من إغلاق، نحرّر ذاكرته.</p>
-<p>^code free-closure (1 before, 1 after)</p>
+<p>^code free-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نحرّر ObjClosure نفسه فقط، لا ObjFunction. ذلك لأنّ الإغلاق لا <em>يملك</em>
 الدالة. قد يوجد عدّة إغلاقات تشير جميعها إلى الدالة نفسها، ولا منها يدّعي أيّ
 امتياز خاصّ عليها. لا يمكننا تحرير ObjFunction حتى تختفي <em>كل</em> الكائنات التي
@@ -221,11 +221,11 @@ ObjClosure جديدة. ولبنية هذه الأخيرة إشارةٌ إلى ا
 <p>ربما كان ينبغي لي أن أعرّف ماكرو يجعل توليد هذه الماكروهات أسهل. لكن ربما يكون
 ذلك ميتافيزيقيًا أكثر قليلًا مما ينبغي.</p>
 </aside>
-<p>^code is-closure (2 before, 1 after)</p>
+<p>^code is-closure <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>وللتحويل إلى نوع معيّن:</p>
-<p>^code as-closure (2 before, 1 after)</p>
+<p>^code as-closure <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>الإغلاقات كائنات من الدرجة الأولى، لذا يمكنك طباعتها.</p>
-<p>^code print-closure (1 before, 1 after)</p>
+<p>^code print-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تعرض تمامًا كما يفعل ObjFunction. من منظور المستخدم، الفرق بين ObjFunction
 وObjClosure تفصيلٌ تنفيذيٌّ مخفيٌّ بالكامل. وبانقضاء هذا الأمر، لدينا تمثيل
 عامل لكن فارغ للإغلاقات.</p>
@@ -234,17 +234,17 @@ ObjClosure جديدة. ولبنية هذه الأخيرة إشارةٌ إلى ا
 أن نجعل <strong>compiler (المصرّف)</strong> يُصدر تعليمات تخبر وقت التشغيل متى يُنشئ
 ObjClosure جديدًا يغلّف ObjFunction معيّنًا. ويحدث هذا في نهاية تصريح الدالة
 بالضبط.</p>
-<p>^code emit-closure (1 before, 1 after)</p>
+<p>^code emit-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>قبل ذلك، كانت الشيفرة بايت النهائية لإعلان دالة عبارة عن تعليمة واحدة
 <code>OP_CONSTANT</code> لتحميل الدالة المجمَّعة من جدول ثوابت الدالة المحيطة ودفعها على
 المكدّس. الآن لدينا تعليمة جديدة.</p>
-<p>^code closure-op (1 before, 1 after)</p>
+<p>^code closure-op <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>مثل <code>OP_CONSTANT</code> تمامًا، فهي تأخذ مُعاملًا واحدًا يمثّل فهرسًا في جدول الثوابت
 الخاصة بالدالة. لكن حين ننتقل إلى تنفيذ وقت التشغيل، نفعل شيئًا أكثر إثارة
 للاهتمام.</p>
 <p>أولًا، لنكن مخترقي الآلة مجتهدين ونُضيف دعمًا في <strong>disassembler (المفكّك)</strong>
 لهذه التعليمة.</p>
-<p>^code disassemble-closure (2 before, 1 after)</p>
+<p>^code disassemble-closure <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>هناك المزيد ممّا اعتدنا عليه في المفكّك هنا. بنهاية الفصل، ستكتشف أنّ
 <code>OP_CLOSURE</code> تعليمة غير اعتيادية إلى حدٍّ كبير. فهي مباشرة الآن — مُعامل من
 بايت واحد فقط — لكننا سنضيف إليها. وهذه الشيفرة تستشرف ذلك المستقبل.</p>
@@ -254,12 +254,12 @@ ObjClosure جديدًا يغلّف ObjFunction معيّنًا. ويحدث هذا
 الافتراضية الذي يعمل مع ObjFunction وتغييره ليستخدم ObjClosure بدلًا منه —
 استدعاءات الدوال، و<strong>call frames (إطارات الاستدعاء)</strong>، وغيرها. سنبدأ بالتعلمية
 على أي حال.</p>
-<p>^code interpret-closure (1 before, 1 after)</p>
+<p>^code interpret-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>مثل تعليمة <code>OP_CONSTANT</code> التي استخدمناها سابقًا، أولًا نحمّل الدالة المجمَّعة من
 جدول الثوابت. الفرق الآن أنّنا نغلّف تلك الدالة داخل ObjClosure جديد وندفع
 النتيجة على المكدّس.</p>
 <p>وحين تملك إغلاقًا، ستودّ في النهاية استدعائه.</p>
-<p>^code call-value-closure (1 before, 1 after)</p>
+<p>^code call-value-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نُزيل الشيفرة الخاصة باستدعاء الكائنات التي نوعها <code>OBJ_FUNCTION</code>. وبما أننا
 نغلّف كل الدوال داخل ObjClosures، فلن يحاول وقت التشغيل استدعاء ObjFunction
 مجرّدًا أبدًا. تعيش تلك الكائنات في جداول الثوابت فقط وتُغلَّف فورًا <span
@@ -270,28 +270,28 @@ name="naked">في الإغلاقات</span> قبل أن يراها أيّ شيء
 <p>نستبدل الشيفرة القديمة بشيفرة شديدة الشبه للاستدعاء إغلاق بدلًا منها. الفرق
 الوحيد هو نوع الكائن الذي نمرّره إلى <code>call()</code>. أمّا التغييرات الحقيقية فهي في
 تلك الدالة. أولًا، نحدّث توقيعها.</p>
-<p>^code call-signature (1 after)</p>
+<p>^code call-signature <span class="latin-unit" dir="ltr">(1 after)</span></p>
 <p>ثم، في جسم الدالة، نحتاج إلى إصلاح كل ما يشير إلى الدالة للتعامل مع أنّنا
 أدخلنا <strong>indirection (طبقة استدلال)</strong>. نبدأ بالتحقّق من عدد الوسائط:</p>
-<p>^code check-arity (1 before, 1 after)</p>
+<p>^code check-arity <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>التغيير الوحيد هو أنّنا نفكّ تغليف الإغلاق للوصول إلى الدالة الكامنة. الشيء
 التالي الذي تفعله <code>call()</code> هو إنشاء CallFrame جديد. نغيّر تلك الشيفرة لتخزّن
 الإغلاق في CallFrame وتحصل على مؤشّر الشيفرة بايت من دالة الإغلاق.</p>
-<p>^code call-init-closure (1 before, 1 after)</p>
+<p>^code call-init-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وهذا يستلزم تغيير تصريح CallFrame أيضًا.</p>
-<p>^code call-frame-closure (1 before, 1 after)</p>
+<p>^code call-frame-closure <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ذلك التغيير يُطلق بعض التغييرات المتسلسلة الأخرى. كل موضع في الآلة الافتراضية
 كان يصل إلى دالة CallFrame يحتاج إلى استخدام إغلاق بدلًا منها. أولًا، الماكرو
 لقراءة ثابت من جدول ثوابت الدالة الحالية:</p>
-<p>^code read-constant (2 before, 2 after)</p>
+<p>^code read-constant <span class="latin-unit" dir="ltr">(2 before, 2 after)</span></p>
 <p>عند تمكين <code>DEBUG_TRACE_EXECUTION</code>، يحتاج إلى الوصول إلى <strong>chunk (القطعة)</strong> عبر
 الإغلاق.</p>
-<p>^code disassemble-instruction (1 before, 1 after)</p>
+<p>^code disassemble-instruction <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وكذلك عند الإبلاغ عن خطأ وقت التشغيل:</p>
-<p>^code runtime-error-function (1 before, 1 after)</p>
+<p>^code runtime-error-function <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>اقتربنا. القطعة الأخيرة هي كتلة الشيفرة التي تهيّئ أوّل CallFrame لبدء تنفيذ
 الشيفرة ذات المستوى الأعلى لملف Lox.</p>
-<p>^code interpret (1 before, 2 after)</p>
+<p>^code interpret <span class="latin-unit" dir="ltr">(1 before, 2 after)</span></p>
 <p><span name="pop">لا يزال</span> المصرّف يُرجِع ObjFunction خامًا عند تجميع
 ملف. هذا مقبول، لكنه يعني أنّنا نحتاج هنا إلى تغليفه داخل ObjClosure قبل أن
 تستطيع الآلة الافتراضية تنفيذه.</p>
@@ -370,21 +370,21 @@ name="naked">في الإغلاقات</span> قبل أن يراها أيّ شيء
 الدالة، نفترض أنّ المتغيّر يجب أن يكون عامًّا. نحن لا نأخذ النطاقات المحلّية
 للدوال المحيطة بعين الاعتبار — يتمّ تخطّيها تمامًا. إذن التغيير الأول هو إدراج
 خطوة حلّ لتلك النطاقات المحلّية الخارجية.</p>
-<p>^code named-variable-upvalue (3 before, 1 after)</p>
+<p>^code named-variable-upvalue <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>تبدو دالة <code>resolveUpvalue()</code> الجديدة كأنّها تبحث عن متغيّر محلّي معلَن في أيّ
 من الدوال المحيطة. فإن وجدت واحدًا، تُرجِع &quot;فهرس قيمة عليا&quot; لذلك المتغيّر.
 (سنتناول ما يعنيه ذلك لاحقًا.) وإلا، تُرجِع ‎-1‎ للدلالة على أنّ المتغيّر لم
 يُوجد. وإن وُجد، نستخدم هاتين التعليبتين الجديدتين لقراءة المتغيّر أو كتابته عبر
 قيمته العليا:</p>
-<p>^code upvalue-ops (1 before, 1 after)</p>
+<p>^code upvalue-ops <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نحن ننفّذ هذا النوع من العمل من الأعلى إلى الأسفل، لذا سأعرض لك كيف تعمل هذه
 وقت التشغيل قريبًا. الجزء الذي ينبغي التركيز عليه الآن هو كيف يحلّ المصرّف
 المُعرِّف فعلًا.</p>
 <p>^code resolve-upvalue</p>
 <p>نستدعي هذا بعد فشلنا في حلّ متغيّر محلّي في نطاق الدالة الحالية، لذا نعرف أنّ
-المتغيّر ليس في المصرّف الحالي. تذكّر أنّ المصرّف (Compiler) يخزّن مؤشّرًا إلى
+المتغيّر ليس في المصرّف الحالي. تذكّر أنّ المصرّف <span class="latin-unit" dir="ltr">(Compiler)</span> يخزّن مؤشّرًا إلى
 المصرّف الخاص بالدالة المحيطة، وهذه المؤشرات تشكّل سلسلةً مرتبطةً تمتدّ كلّ
-الطريق إلى المصرّف الجذري (root Compiler) الخاص بالشيفرة ذات المستوى الأعلى.
+الطريق إلى المصرّف الجذري <span class="latin-unit" dir="ltr">(root Compiler)</span> الخاص بالشيفرة ذات المستوى الأعلى.
 لذا، إن كان المصرّف المحيط هو <code>NULL</code>، نعرف أنّنا وصلنا إلى الدالة الأكثر
 خارجية من دون أن نجد متغيّرًا محلّيًا. ولا بدّ أن يكون المتغيّر <span
 name="undefined">عامًّا</span>، لذا نُرجِع ‎-1‎.</p>
@@ -430,23 +430,23 @@ name="undefined">عامًّا</span>، لذا نُرجِع ‎-1‎.</p>
 إهدار الوقت والذاكرة بإنشاء قيمة عليا منفصلة لكل تعبير مُعرِّف. ولإصلاح ذلك،
 قبل أن نضيف قيمة عليا جديدة، نتحقّق أولًا ممّا إذا كانت الدالة تملك بالفعل
 قيمة عليا تغلق على ذلك المتغيّر.</p>
-<p>^code existing-upvalue (1 before, 1 after)</p>
+<p>^code existing-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>إن وجدنا قيمة عليا في المصفوفة يفهرس خانتها مطابقًا لفهرس الخانة التي نضيفها،
 نُرجِع ذلك <em>فهرس القيمة العليا</em> ونعيد استخدامه. وإلا، نكمل ونضيف القيمة العليا
 الجديدة.</p>
 <p>تصل هاتان الدالتان إلى حالة جديدة كثيرة وتعدّلها، لذا لنعرّف تلك الحالة.
 أولًا، نضيف عدد القيم العليا إلى ObjFunction.</p>
-<p>^code upvalue-count (1 before, 1 after)</p>
+<p>^code upvalue-count <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نحن مبرمجو C واعون، لذا نُصفّر تلك القيمة عند تخصيص ObjFunction أول مرة.</p>
-<p>^code init-upvalue-count (1 before, 1 after)</p>
+<p>^code init-upvalue-count <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وفي المصرّف، نضيف حقلًا لمصفوفة القيم العليا.</p>
-<p>^code upvalues-array (1 before, 1 after)</p>
+<p>^code upvalues-array <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>للبساطة، أعطيته حجمًا ثابتًا. تُرمِّز تعليمتَي <code>OP_GET_UPVALUE</code> و<code>OP_SET_UPVALUE</code>
 فهرس القيمة العليا باستخدام مُعامل من بايت واحد، لذا هناك قيدٌ على عدد القيم
 العليا التي يمكن أن تملكها دالة — أي عدد المتغيّرات الفريدة التي يمكن أن تغلق
 عليها. وبناءً على ذلك، يمكننا تحمل <strong>static array (مصفوفة ساكنة)</strong> بهذا الحجم. ونحتاج
 أيضًا إلى التأكّد من أنّ المصرّف لا يتجاوز ذلك الحد.</p>
-<p>^code too-many-upvalues (5 before, 1 after)</p>
+<p>^code too-many-upvalues <span class="latin-unit" dir="ltr">(5 before, 1 after)</span></p>
 <p>وأخيرًا، بنية Upvalue نفسها.</p>
 <p>^code upvalue-struct</p>
 <p>يخزّن الحقل <code>index</code> خانة المتغيّر المحلّي التي يلتقطها القيمة العليا. أمّا
@@ -529,8 +529,8 @@ value
 — إمّا متغيّرًا محلّيًا وإمّا قيمة عليا — <em>فقط</em> من الدالة المحيطة مباشرة، وهي
 مضمونة لأن تكون ما تزال موجودة في اللحظة التي يُنفَّذ فيها تصريح الدالة
 الداخلية.</p>
-<p>ولتنفيذ ذلك، تصبح <code>resolveUpvalue()</code> عودية (recursive).</p>
-<p>^code resolve-upvalue-recurse (4 before, 1 after)</p>
+<p>ولتنفيذ ذلك، تصبح <code>resolveUpvalue()</code> عودية <span class="latin-unit" dir="ltr">(recursive)</span>.</p>
+<p>^code resolve-upvalue-recurse <span class="latin-unit" dir="ltr">(4 before, 1 after)</span></p>
 <p>إنها فقط ثلاثة أسطر أخرى من الشيفرة، لكنني وجدت هذه الدالة بالغة التحدّي في
 ضبطها من أول محاولة. وذلك رغم أنّني لم أخترع أيّ شيء جديد، بل نقلتُ المفهوم
 من Lua فحسب. معظم الدوال العودية إما أن تنجز كل عملها قبل الاستدعاء العودي
@@ -571,7 +571,7 @@ name="outer">المتداخلة</span> وتُرجِع فهرس القيمة ال
 محلّي، وإمّا كقيمة عليا، وإمّا كمتغيّر عام. وقد تلتقط كل قيمة عليا بدورها متغيّرًا
 محلّيًا من الدالة المحيطة، أو قيمة عليا أخرى في حالة <strong>transitive closures (الإغلاقات المتعدّية)</strong>. وأخيرًا، لدينا بيانات كافية لنُصدر شيفرة بايت تنشئ إغلاقًا
 وقت التشغيل يلتقط كل المتغيّرات الصحيحة.</p>
-<p>^code capture-upvalues (1 before, 1 after)</p>
+<p>^code capture-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تُعدّ تعليمة <code>OP_CLOSURE</code> فريدة من نوعها في أنّ ترميزها متغيّر الحجم. لكل قيمة
 عليا يلتقطها الإغلاق، هناك مُعاملان من بايت واحد. يحدّد كل زوج من المُعاملات ما
 الذي تلتقطه تلك القيمة العليا. إذا كان البايت الأول واحدًا، فإنّها تلتقط متغيّرًا
@@ -579,7 +579,7 @@ name="outer">المتداخلة</span> وتُرجِع فهرس القيمة ال
 والبايت التالي هو فهرس خانة المتغيّر المحلّي أو القيمة العليا المراد التقاطها.</p>
 <p>هذا الترميز الغريب يعني أنّنا نحتاج إلى دعمٍ مخصّص في شيفرة التفكيك لـ
 <code>OP_CLOSURE</code>.</p>
-<p>^code disassemble-upvalues (1 before, 1 after)</p>
+<p>^code disassemble-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>مثلًا، خذ هذا الملف:</p>
 <pre><code class="language-lox">fun outer() {
   var a = 1;
@@ -601,10 +601,10 @@ name="outer">المتداخلة</span> وتُرجِع فهرس القيمة ال
 0012      |                     local 2
 </code></pre>
 <p>لدينا تعليمتان أخريان أبسط نضيف لهما دعمًا في المفكّك.</p>
-<p>^code disassemble-upvalue-ops (2 before, 1 after)</p>
+<p>^code disassemble-upvalue-ops <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>كلتاهما لهما مُعامل من بايت واحد، فلا شيء مثير هنا. لكننا نحتاج إلى إضافة include
 حتى تصل وحدة التصحيح إلى <code>AS_FUNCTION()</code>.</p>
-<p>^code debug-include-object (1 before, 1 after)</p>
+<p>^code debug-include-object <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>بهذا يكون مصرّفنا حيث نريده. لكل تصريح دالة، يُخرج تعليمة <code>OP_CLOSURE</code> يليها
 سلسلة من أزواج بايتات المُعاملات لكل قيمة عليا يحتاج إلى التقاطها وقت التشغيل.
 حان الوقت القفز إلى ذلك الجانب من الآلة الافتراضية وتشغيل الأمور.</p>
@@ -636,18 +636,18 @@ outer();
 الدالة المحيطة تصل إليه.</p>
 <p>لأنّ القيم العليا كائنات، لدينا كل آليات الكائنات المعتادة، بدءًا
 بدالة تشبه المُنشئ:</p>
-<p>^code new-upvalue-h (1 before, 1 after)</p>
+<p>^code new-upvalue-h <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>إنها تأخذ عنوان الخانة التي يعيش فيها المتغيّر المُغلَق عليه. وهذه هي
 التنفيذ:</p>
 <p>^code new-upvalue</p>
 <p>نكتفي بتهيئة الكائن وتخزين المؤشّر. وهذا يتطلّب نوع كائن جديدًا.</p>
-<p>^code obj-type-upvalue (1 before, 1 after)</p>
+<p>^code obj-type-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وفي الجهة المقابلة، دالة تشبه المُدمِّر:</p>
-<p>^code free-upvalue (3 before, 1 after)</p>
+<p>^code free-upvalue <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>يمكن لعدّة إغلاقات أن تغلق على المتغيّر نفسه، لذا لا يملك ObjUpvalue المتغيّر
 الذي يشير إليه. وعليه، الشيء الوحيد الذي يُحرَّر هو ObjUpvalue نفسه.</p>
 <p>وأخيرًا، للطباعة:</p>
-<p>^code print-upvalue (3 before, 1 after)</p>
+<p>^code print-upvalue <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>الطباعة غير مفيدة للمستخدم النهائي. القيم العليا كائنات فقط كي نستفيد من إدارة
 ذاكرة الآلة الافتراضية. وهي ليست قيمًا من الدرجة الأولى يمكن لمستخدم Lox
 الوصول إليها مباشرةً في برنامج. لذا لن تُنفَّذ هذه الشيفرة أبدًا... لكنها تمنع
@@ -655,7 +655,7 @@ outer();
 <h3 id="upvalues-in-closures-القيم-العليا-في-الإغلاقات" dir="ltr">Upvalues in closures <bdi dir="rtl">(القيم العليا في الإغلاقات)</bdi></h3>
 <p>حين قدّمت القيم العليا أول مرة، قلت إن لكل إغلاق مصفوفة منها. وقد وصلنا أخيرًا
 إلى تنفيذ ذلك.</p>
-<p>^code upvalue-fields (1 before, 1 after)</p>
+<p>^code upvalue-fields <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p><span name="count">قد</span> يكون لدى الإغلاقات المختلفة أعدادٌ مختلفة من
 القيم العليا، لذا نحتاج إلى
 مصفوفة ديناميكية. أمّا القيم العليا نفسها فتُخصَّص ديناميكيًا أيضًا، لذا ينتهي
@@ -669,19 +669,19 @@ outer();
 </aside>
 <p>حين ننشئ ObjClosure، نخصّص مصفوفة قيم عليا بالحجم المناسب، وقد حدّدناه وقت
 التجميع وخزّنّاه في ObjFunction.</p>
-<p>^code allocate-upvalue-array (1 before, 1 after)</p>
+<p>^code allocate-upvalue-array <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>قبل إنشاء كائن الإغلاق نفسه، نخصّص مصفوفة القيم العليا ونهيّئها جميعًا إلى
 <code>NULL</code>. هذا الطقس الغريب حول الذاكرة هو رقصة متأنّية لإرضاء آلهة جمع النفايات
 (القادمة). وهو يضمن ألّا يطّل مدير الذاكرة أبدًا على ذاكرة غير مهيّأة.</p>
 <p>ثم نخزّن المصفوفة في الإغلاق الجديد، كما ننسخ العدد من ObjFunction.</p>
-<p>^code init-upvalue-fields (1 before, 1 after)</p>
+<p>^code init-upvalue-fields <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وحين نحرّر ObjClosure، نحرّر مصفوفة القيم العليا أيضًا.</p>
-<p>^code free-upvalues (1 before, 1 after)</p>
+<p>^code free-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>لا يملك ObjClosure كائنات ObjUpvalue نفسها، لكنه يملك <em>المصفوفة</em> التي تحوي
 مؤشّرات إلى تلك القيم العليا.</p>
 <p>نملأ مصفوفة القيم العليا في المفسّر حين ينشئ إغلاقًا. وهنا نمشي على كل
 المُعاملات بعد <code>OP_CLOSURE</code> لنرى نوع القيمة العليا التي تلتقطها كل خانة.</p>
-<p>^code interpret-capture-upvalues (1 before, 1 after)</p>
+<p>^code interpret-capture-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>هذه الشيفرة هي اللحظة السحرية حين يأتي الإغلاق إلى الحياة. نمرّ على كل قيمة
 عليا يتوقّعها الإغلاق. ولكل واحدة منها، نقرأ زوجًا من بايتات المُعاملات. إذا
 كانت القيمة العليا تغلق على متغيّر محلّي في الدالة المحيطة، فنترك
@@ -704,11 +704,11 @@ outer();
 النهاية إلى اجتياز مصفوفة القيم العليا وتهيئة كل واحدة منها. وحين يكتمل ذلك،
 لدينا إغلاق جديد بمصفوفة مليئة بقيم عليا تشير إلى متغيّرات.</p>
 <p>وفي ضوء ذلك، يمكننا تنفيذ التعليمات التي تعمل مع تلك القيم العليا.</p>
-<p>^code interpret-get-upvalue (1 before, 1 after)</p>
+<p>^code interpret-get-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>المُعامل هو فهرس في مصفوفة القيم العليا للدالة الحالية. لذا نبحث ببساطة عن
 القيمة العليا المقابلة ونفكّ مؤشّر <code>location</code> الخاص بها لقراءة القيمة في تلك
 الخانة. وتعيين متغيّر مشابه.</p>
-<p>^code interpret-set-upvalue (1 before, 1 after)</p>
+<p>^code interpret-set-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p><span name="assign">نأخذ</span> القيمة الموجودة أعلى المكدّس ونخزّنها في الخانة التي يشير إليها
 مؤشّر القيمة العليا المختارة. تماماً كما مع تعليمات المتغيّرات المحلّية، من
 المهمّ أن تكون هذه التعليمات سريعة. فبرامج المستخدم تقرأ وتكتب المتغيّرات
@@ -846,29 +846,29 @@ ObjUpvalue مباشرةً. وبهذه الطريقة لا نحتاج إلى أي
 <p>بعبارة أخرى، يحتفظ المصرّف بمؤشّرات من القيم العليا إلى المتغيّرات المحلّية التي
 تلتقطها، لكن ليس في الاتجاه المعاكس. لذا نحتاج أولًا إلى إضافة تتبّع إضافي داخل
 بنية Local القائمة كي نستطيع أن نعرف إن كان متغيّر محلّي ما ملتقَطًا بإغلاق.</p>
-<p>^code is-captured-field (1 before, 1 after)</p>
+<p>^code is-captured-field <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>هذا الحقل يساوي <code>true</code> إذا كان المتغيّر المحلّي ملتقَطًا بأيّ تصريح دالة متداخلة
 لاحِق. في البداية، كل المتغيّرات المحلّية غير ملتقَطة.</p>
-<p>^code init-is-captured (1 before, 1 after)</p>
+<p>^code init-is-captured <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p><span name="zero">وكذلك</span>، فإنّ &quot;متغيّر الخانة صفر&quot; الخاص الذي يُعلنه
 المصرّف ضمنًا ليس ملتقَطًا.</p>
 <aside name="zero">
 <p>لاحقًا في الكتاب، <em>سيصبح</em> من الممكن للمستخدم التقاط هذا المتغيّر. إننا نبني بعض
 التوقّع هنا فحسب.</p>
 </aside>
-<p>^code init-zero-local-is-captured (1 before, 1 after)</p>
+<p>^code init-zero-local-is-captured <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>حين يحلّ المصرّف مُعرِّفًا، إن انتهينا إلى إنشاء قيمة عليا لمتغيّر محلّي، فإنّنا
 نعلّمه على أنه ملتقَط.</p>
-<p>^code mark-local-captured (1 before, 1 after)</p>
+<p>^code mark-local-captured <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>الآن، عند نهاية نطاق كتلة، حين يُصدر المصرّف شيفرة لتحرير خانات المكدّس الخاصة
 بالمتغيّرات المحلّية، يمكننا أن نعرف أيّها يحتاج إلى الرفع إلى الكومة. سنستخدم
 تعليمة جديدة لذلك.</p>
-<p>^code end-scope (3 before, 2 after)</p>
+<p>^code end-scope <span class="latin-unit" dir="ltr">(3 before, 2 after)</span></p>
 <p>التعليمة لا تحتاج إلى مُعامل. نعرف أنّ المتغيّر سيكون دائمًا في أعلى المكدّس تمامًا
 في اللحظة التي تُنفَّذ فيها هذه التعليمة. نُعلن التعليمة.</p>
-<p>^code close-upvalue-op (1 before, 1 after)</p>
+<p>^code close-upvalue-op <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ونضيف دعمًا تافهًا في المفكّك لها:</p>
-<p>^code disassemble-close-upvalue (1 before, 1 after)</p>
+<p>^code disassemble-close-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ممتاز. الآن تخبر الشيفرة بايت المولَّدة وقت التشغيل تحديدًا متى يجب أن ينتقل كل
 متغيّر محلّي ملتقَط إلى الكومة. والأفضل، أنّها تفعل ذلك فقط للمتغيّرات المحلّية
 التي <em>يستخدمها</em> الإغلاق وتحتاج إلى هذه المعاملة الخاصة. وهذا يتّسق مع هدف الأداء
@@ -917,14 +917,14 @@ ObjUpvalue مباشرةً. وبهذه الطريقة لا نحتاج إلى أي
 قائمة مرتبطة بدلًا من مصفوفة ديناميكية. ولأننا عرّفنا بنية ObjUpvalue بأنفسنا،
 فإنّ أسهل تنفيذ هو <strong>intrusive list (قائمة متغليسة)</strong> تضع مؤشّر التالي في داخل بنية
 ObjUpvalue نفسها.</p>
-<p>^code next-field (1 before, 1 after)</p>
+<p>^code next-field <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>حين نخصّص قيمة عليا، فإنّها لا تكون متّصلة بأيّ قائمة بعد، لذا يكون الرابط <code>NULL</code>.</p>
-<p>^code init-next (1 before, 1 after)</p>
+<p>^code init-next <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تملك الآلة الافتراضية القائمة، لذا يذهب مؤشّر الرأس إلى داخل بنية الآلة الافتراضية
 الرئيسية مباشرةً.</p>
-<p>^code open-upvalues-field (1 before, 1 after)</p>
+<p>^code open-upvalues-field <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تبدأ القائمة فارغة.</p>
-<p>^code init-open-upvalues (1 before, 1 after)</p>
+<p>^code init-open-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>بدءًا من أول قيمة عليا تشير إليها الآلة الافتراضية، تشير كل قيمة عليا مفتوحة إلى
 القيمة العليا المفتوحة التالية التي تشير إلى متغيّر محلّي أبعد إلى الأسفل على
 المكدّس. هذا الملف، مثلًا،</p>
@@ -947,7 +947,7 @@ ObjUpvalue نفسها.</p>
 <img src="/arabic-cs-library/images/crafting-interpreters/closures-7.webp" alt="ثلاث قيم عليا في قائمة موصولة."/>
 <p>كلّما أغلقنا على متغيّر محلّي، وقبل إنشاء قيمة عليا جديدة، نبحث عن قيمة عليا قائمة
 في القائمة.</p>
-<p>^code look-for-existing-upvalue (1 before, 1 after)</p>
+<p>^code look-for-existing-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نبدأ من <span name="head">رأس</span> القائمة، وهو القيمة العليا الأقرب إلى أعلى
 المكدّس. نمشي في القائمة، مستخدمين مقارنةً صغيرة بين المؤشّرات لتجاوز كل قيمة عليا
 تشير إلى خانات أعلى من الخانة التي نبحث عنها. وفعلنا ذلك، نتتبّع القيمة العليا
@@ -977,7 +977,7 @@ ObjUpvalue نفسها.</p>
 </ol>
 <p>في الحالة الأولى، انتهينا وقد استرجعنا. وإلا، فنحن ننشئ قيمة عليا جديدة لخانتنا
 المحلّية ونُدرجها في القائمة في الموضع الصحيح.</p>
-<p>^code insert-upvalue-in-list (1 before, 1 after)</p>
+<p>^code insert-upvalue-in-list <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>النسخة الحالية من هذه الدالة تنشئ القيمة العليا بالفعل، لذا لا نحتاج سوى إلى إضافة
 شيفرة تُدرج القيمة العليا في القائمة. لقد خرجنا من اجتياز القائمة إمّا بتجاوز نهاية
 القائمة، وإمّا بالتوقّف على أول قيمة عليا خانتها المكدّس أسفل الخانة التي نبحث
@@ -999,7 +999,7 @@ name="double">خاصة</span> حين نُدرج قيمة عليا جديدة ع�
 <h3 id="closing-upvalues-at-runtime-إغلاق-القيم-العليا-وقت-التشغيل" dir="ltr">Closing upvalues at runtime <bdi dir="rtl">(إغلاق القيم العليا وقت التشغيل)</bdi></h3>
 <p>يُصدر المصرّف بشكل مفيد تعليمة <code>OP_CLOSE_UPVALUE</code> لتخبر الآلة الافتراضية تحديدًا
 متى يجب رفع متغيّر محلّي إلى الكومة. وتنفيذ تلك التعليمة هي مسؤولية المفسّر.</p>
-<p>^code interpret-close-upvalue (1 before, 1 after)</p>
+<p>^code interpret-close-upvalue <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>حين نصل إلى التعليمة، يكون المتغيّر الذي نرفعه في أعلى المكدّس تمامًا. نستدعي دالة
 مساعِدة، مُمرِّرًا عنوان خانة المكدّس تلك. تلك الدالة مسؤولة عن إغلاق القيمة العليا
 ونقل المتغيّر المحلّي من المكدّس إلى الكومة. وبعد ذلك، تُصبح الآلة الافتراضية
@@ -1029,9 +1029,9 @@ name="double">خاصة</span> حين نُدرج قيمة عليا جديدة ع�
 <p>لا نحتاج إلى تغيير طريقة تفسير <code>OP_GET_UPVALUE</code> و<code>OP_SET_UPVALUE</code> إطلاقًا. هذا يبقيهما
 بسيطَين، وهو بدوره يبقيهما سريعَين. لكننا نحتاج فعلًا إلى إضافة الحقل الجديد إلى
 ObjUpvalue.</p>
-<p>^code closed-field (1 before, 1 after)</p>
+<p>^code closed-field <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وينبغي أن نُصفّره حين ننشئ ObjUpvalue حتى لا تكون هناك ذاكرة غير مهيّأة طافية في الجوّ.</p>
-<p>^code init-closed (1 before, 1 after)</p>
+<p>^code init-closed <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>كلما وصل المصرّف إلى نهاية كتلة، فإنه يتخلّص من كل المتغيّرات المحلّية في تلك الكتلة
 ويُصدر <code>OP_CLOSE_UPVALUE</code> لكل متغيّر محلّي كان مُغلَقًا عليه. المصرّف <span
 name="close">لا</span> يُصدر <em>أيّ</em> تعليمات في نهاية نطاق الكتلة الأوسع الذي يعرّف جسم
@@ -1044,7 +1044,7 @@ name="close">لا</span> يُصدر <em>أيّ</em> تعليمات في نهاي
 </aside>
 <p>هذا هو السبب في قبول <code>closeUpvalues()</code> لمؤشّر إلى خانة مكدّس. حين تعود دالة، نستدعي
 تلك الدالة المساعِدة نفسها ونمرّر أول خانة مكدّس تملكها الدالة.</p>
-<p>^code return-close-upvalues (1 before, 1 after)</p>
+<p>^code return-close-upvalues <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>بمرّر الخانة الأولى في نافذة مكدّس الدالة، نُغلق كل قيمة عليا مفتوحة متبقية تملكها
 الدالة العائدة. وبهذا، لدينا الآن تنفيذ إغلاقات عامل بالكامل. تعيش المتغيّرات المُغلَق
 عليها طالما تحتاج إليها الدوال التي تلتقطها.</p>
@@ -1270,7 +1270,7 @@ C# 5، تنشئ كل دورة متغيّرًا جديدًا تمامًا.</p>
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1278,8 +1278,8 @@ C# 5، تنشئ كل دورة متغيّرًا جديدًا تمامًا.</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

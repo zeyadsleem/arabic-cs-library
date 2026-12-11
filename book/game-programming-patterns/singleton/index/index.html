@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="The Singleton Pattern (المفرد) — الحالة الواحدة (singleton)"/><!----><title>The Singleton Pattern (المفرد) | أنماط برمجة الألعاب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -86,7 +86,7 @@
 <p>هذا الفصل حالة شاذّة. فكل فصل آخر في هذا الكتاب يريك كيفية استخدام نمط تصميم. أما هذا
 الفصل فيريك كيف <em>لا</em> تستخدمه.</p>
 <p>ورغم النوايا الحسنة، فإن نمط <a class="gof-pattern"
-href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> الذي وصفته الرباعية
+href="http://c2.com/cgi/wiki?SingletonPattern">المفرد <span class="latin-unit" dir="ltr">(Singleton)</span></a> الذي وصفته الرباعية
 يسبّب في الغالب أضراراً أكثر من فوائده. فهم يشدّدون على أن النمط ينبغي أن يُستخدم باعتدال،
 لكن تلك الرسالة ضاعت غالباً عند نقلها إلى <span name="instance">صناعة الألعاب</span>.</p>
 <p>ومثل أي نمط، فإن استخدام المفرد في غير موضعه لا يفيد أكثر مما يفيد معالجة جرح طلقة
@@ -115,7 +115,7 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 <p>ولتحقيق ذلك، يحتاج أي استدعاء إلى غلافنا إلى الوصول إلى كل عملية سابقة. ولو استطاع
 المستخدمون إنشاء نسخ من صنفنا بحرية، لما استطاعت أي نسخة أن تعرف العمليات التي بدأتها
 نسخ أخرى. وهنا يأتي المفرد. فهو يتيح للصنف طريقة لضمان وجود نسخة واحدة فقط منه وقت
-الترجمة (compile time).</p>
+الترجمة <span class="latin-unit" dir="ltr">(compile time)</span>.</p>
 <h3 id="providing-a-global-point-of-access-توفير-نقطة-وصول-عامة" dir="ltr">Providing a global point of access <bdi dir="rtl">(توفير نقطة وصول عامة)</bdi></h3>
 <p>ستستخدم عدة أنظمة مختلفة في اللعبة غلاف نظام الملفات لدينا: التسجيل، وتحميل المحتوى،
 وحفظ حالة اللعبة، وما شابه. فإذا لم تستطع تلك الأنظمة إنشاء نسخها الخاصة من غلاف نظام
@@ -199,7 +199,7 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 <aside name="pure">
 <p>يسمّي علماء الحاسوب الدوال التي لا تصل إلى الحالة العامة ولا تعدّلها دوالاً «نقيّة».
 والدوال النقيّة أسهل في التفكير، وأسهل للمصرّف في تحسينها، وتتيح لك أشياء لطيفة مثل
-التذكّر (memoization) حيث تخزّن نتائج الاستدعاءات السابقة وتعيد استخدامها.</p>
+التذكّر <span class="latin-unit" dir="ltr">(memoization)</span> حيث تخزّن نتائج الاستدعاءات السابقة وتعيد استخدامها.</p>
 <p>وبينما توجد تحدّيات في استخدام النقاء حصرياً، فإن الفوائد جذّابة بما يكفي لإنشاء لغات
 مثل Haskell <em>لا تسمح إلا</em> بالدوال النقيّة.</p>
 </aside>
@@ -224,7 +224,7 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 عملياً. وعلى شيفرة اليوم أن تعمل <em>على الأقل</em> بطريقة متعددة الخيوط، وإن لم تستفد من
 التزامن كاملاً.
 وحين نجعل شيئاً عامّاً، فإننا ننشئ قطعة ذاكرة يستطيع كل خيط رؤيتها والعبث بها، سواء عرف
-أم لا يعرف ما تفعله الخيوط الأخرى بها. ويؤدي هذا المسار إلى الجمود (deadlocks) وأخطاء
+أم لا يعرف ما تفعله الخيوط الأخرى بها. ويؤدي هذا المسار إلى الجمود <span class="latin-unit" dir="ltr">(deadlocks)</span> وأخطاء
 أخرى في مزامنة الخيوط يصعب إصلاحها إلى الأبد.</p>
 </li>
 </ul>
@@ -268,14 +268,14 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 عند تهيئته، فعلينا أن نعرف <em>متى</em> ستحدث تلك التهيئة، حتى نتحكّم <em>أين</em> في الكومة ستعيش
 تلك الذاكرة.</p>
 <aside name="fragment">
-<p>انظر <a class="pattern" href="/arabic-cs-library/book/game-programming-patterns/object-pool/index">مجموعة الكائنات (Object Pool)</a> من أجل
+<p>انظر <a class="pattern" href="/arabic-cs-library/book/game-programming-patterns/object-pool/index">مجموعة الكائنات <span class="latin-unit" dir="ltr">(Object Pool)</span></a> من أجل
 شرح مفصّل لترقّع الذاكرة.</p>
 </aside>
 <p>ولأجل هاتين المشكلتين، فإن معظم الألعاب التي رأيتها لا تعتمد على التهيئة الكسولة. وبدلاً
 من ذلك، تنفّذ نمط المفرد هكذا:</p>
 <p>^code 5</p>
 <p>يحلّ ذلك مشكلة التهيئة الكسولة، لكن على حساب التخلي عن عدة ميزات للمفرد <em>تجعله</em> أفضل من
-متغير عام خام. فمع نسخة ساكنة، لم نعد نستطيع استخدام التعدّد الشكلي (polymorphism)،
+متغير عام خام. فمع نسخة ساكنة، لم نعد نستطيع استخدام التعدّد الشكلي <span class="latin-unit" dir="ltr">(polymorphism)</span>،
 ويجب أن يكون الصنف قابلاً للإنشاء وقت التهيئة الساكنة. كما لم نعد نستطيع تحرير الذاكرة
 التي تستخدمها النسخة حين لا نحتاج إليها.</p>
 <p>وبدلاً من إنشاء مفرد، ما لدينا هنا في الحقيقة هو صنف ساكن بسيط. وهذا ليس بالضرورة
@@ -327,15 +327,15 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 إحداهما:</p>
 <p><span name="assert"></span></p>
 <p>^code 6</p>
-<p>يسمح هذا الصنف لأي شخص ببنائه، لكنه سيفشل عبر تأكيد (assert) إن حاولت بناء أكثر من
+<p>يسمح هذا الصنف لأي شخص ببنائه، لكنه سيفشل عبر تأكيد <span class="latin-unit" dir="ltr">(assert)</span> إن حاولت بناء أكثر من
 نسخة. ما دامت الشيفرة الصحيحة تبني النسخة أولاً، فقد ضمنّا ألّا تستطيع أي شيفرة أخرى
 إمّا الوصول إلى تلك النسخة أو بناء نسخها الخاصة. فالصنف يضمن شرط الإنشاء الوحيد الذي
 يهمّه، لكنه لا يفرض كيف ينبغي استخدام الصنف.</p>
 <aside name="assert">
-<p>دالة <em>التأكيد</em> (assertion) هي طريقة لتضمين عقدٍ (contract) في شيفرتك. فحين تُستدعى
+<p>دالة <em>التأكيد</em> <span class="latin-unit" dir="ltr">(assertion)</span> هي طريقة لتضمين عقدٍ <span class="latin-unit" dir="ltr">(contract)</span> في شيفرتك. فحين تُستدعى
 <code>assert()</code>، فإنها تقيّم التعبير الممرَّر إليها. فإن قيّم إلى <code>true</code> فلا تفعل شيئاً
 وتترك اللعبة تستمر. وإن قيّم إلى <code>false</code> فإنها توقف اللعبة فوراً في تلك النقطة. وفي بناء
-التصحيح (debug build)، فإنها ستُظهر غالباً المصحّح أو على الأقل تطبع اسم الملف ورقم السطر
+التصحيح <span class="latin-unit" dir="ltr">(debug build)</span>، فإنها ستُظهر غالباً المصحّح أو على الأقل تطبع اسم الملف ورقم السطر
 التي فشل عندها التأكيد.</p>
 <p>وهذا يعني <code>assert()</code> قائلةً: «أؤكد أن هذا يجب أن يكون صحيحاً دائماً. فإن لم يكن، فذلك
 خلل وأريد أن أتوقف <em>الآن</em> لتصلحه». وهذا يتيح لك تعريف عقود بين مناطق الشيفرة. فإذا
@@ -361,7 +361,7 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 أن تمرّر ببساطة الكائن الذي تحتاجه كمعامل للدوال التي تحتاجه. ويستحق التفكير فيه قبل
 أن نستبعده باعتباره مرهقاً أكثر من اللازم.</p>
 <aside name="di">
-<p>يسمّي بعضهم هذا «حقن الاعتمادية» (dependency injection). فبدلاً من أن تمتدّ الشيفرة
+<p>يسمّي بعضهم هذا «حقن الاعتمادية» <span class="latin-unit" dir="ltr">(dependency injection)</span>. فبدلاً من أن تمتدّ الشيفرة
 <em>إلى الخارج</em> فتجد اعتمادياتها باستدعاء شيء عام، تُدفع الاعتمادية <em>إلى داخل</em> الشيفرة
 التي تحتاجها عبر المعاملات. ويحتفظآخرون بمصطلح «حقن الاعتمادية» لطرق أكثر تعقيداً في
 توفير الاعتماديات للشيفرة.</p>
@@ -375,7 +375,7 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 خيارات أخرى في مثل هذه الحالات.</p>
 <aside name="aop">
 <p>المصطلح الذي يُطلق على أشياء مثل التسجيل التي تظهر متناثرة في قاعدة شيفرة هو
-«الاهتمامات العابرة» (cross-cutting concern). ومعالجة تلك الاهتمامات العابرة بلباقة
+«الاهتمامات العابرة» <span class="latin-unit" dir="ltr">(cross-cutting concern)</span>. ومعالجة تلك الاهتمامات العابرة بلباقة
 تحدٍّ معماري مستمر، خاصةً في اللغات ذات الأنواع الساكنة.</p>
 <p>وقد صُمِّمت <a href="http://en.wikipedia.org/wiki/Aspect-oriented_programming">البرمجة الموجّهة بالجوانب</a>
 لمعالجة تلك الاهتمامات.</p>
@@ -393,13 +393,13 @@ href="http://c2.com/cgi/wiki?SingletonPattern">المفرد (Singleton)</a> ال
 <p>وهذا يضمن أن لا شيء خارج <code>GameObject</code> يصل إلى كائن <code>Log</code> الخاص به، لكن كل كيان مشتق
 يفعل ذلك باستخدام <code>getLog()</code>. وقد غُطّي هذا النمط — أي ترك الكائنات المشتقة تنفّذ
 نفسها بدلالة دوال محميّة تُقدَّم إليها — في فصل <a class="pattern"
-href="/arabic-cs-library/book/game-programming-patterns/subclass-sandbox/index">صندوق الصنف الفرعي (Subclass Sandbox)</a>.</p>
+href="/arabic-cs-library/book/game-programming-patterns/subclass-sandbox/index">صندوق الصنف الفرعي <span class="latin-unit" dir="ltr">(Subclass Sandbox)</span></a>.</p>
 <aside name="gameobject">
 <p>يطرح هذا السؤال: «كيف يحصل <code>GameObject</code> على نسخة <code>Log</code>؟» والحل البسيط هو أن يجعل
 الصنف الأساسي ينشئ نسخة ساكنة ويملكها ببساطة.</p>
 <p>وإن لم ترغب في أن يلعب الصنف الأساسي هذا الدور النشط، فيمكنك توفير دالة تهيئة
 تمرّرها إليه أو استخدام نمط <a class="pattern"
-href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة (Service Locator)</a> للعثور عليها.</p>
+href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة <span class="latin-unit" dir="ltr">(Service Locator)</span></a> للعثور عليها.</p>
 </aside>
 </li>
 <li>
@@ -413,7 +413,7 @@ href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">�
 <span name="demeter">عن طريقه</span>:</p>
 <p>^code 12</p>
 <aside name="demeter">
-<p>سيدّعي النقاء أن هذا ينتهك قانون ديميتر (Law of Demeter). وأنا أزعم أن هذا ما زال
+<p>سيدّعي النقاء أن هذا ينتهك قانون ديميتر <span class="latin-unit" dir="ltr">(Law of Demeter)</span>. وأنا أزعم أن هذا ما زال
 أفضل من كومة ضخمة من المفردات.</p>
 </aside>
 <p>وإذا غُيِّرت البنية لاحقاً لدعم نسخ <code>Game</code> متعددة (ربما لأغراض البثّ أو الاختبار)، فإن
@@ -429,7 +429,7 @@ href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">�
 <p><strong>احصل عليه من محدِّد خدمة.</strong> حتى الآن، كنا نفترض أن الصنف العام صنف ملموس عادي مثل
 <code>Game</code>. والخيار الآخر هو تعريف صنف ليس له سبب وجود إلا توفير وصول عام إلى
 الكائنات. ويُسمّى هذا النمط الشائع <a class="pattern"
-href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة (Service Locator)</a>، وقد خُصِّص له فصل
+href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة <span class="latin-unit" dir="ltr">(Service Locator)</span></a>، وقد خُصِّص له فصل
 خاص به.</p>
 </li>
 </ul>
@@ -439,9 +439,9 @@ href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">�
 ينجح ذلك، فسأستخدم راية ساكنة للتحقّق وقت التنفيذ من أن نسخة واحدة فقط من الصنف قد
 بُنيت.</p>
 <p>وهناك فصلان آخران في هذا الكتاب يمكنهما المساعدة هنا. فنمط <a class="pattern"
-href="/arabic-cs-library/book/game-programming-patterns/subclass-sandbox/index">صندوق الصنف الفرعي (Subclass Sandbox)</a> يمنح نسخ الصنف
+href="/arabic-cs-library/book/game-programming-patterns/subclass-sandbox/index">صندوق الصنف الفرعي <span class="latin-unit" dir="ltr">(Subclass Sandbox)</span></a> يمنح نسخ الصنف
 وصولاً إلى حالة مشتركة دون جعلها متاحة عالمياً. ونمط <a class="pattern"
-href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة (Service Locator)</a> <em>يفعل</em> جعل الكائن متاحاً
+href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">محدِّد الخدمة <span class="latin-unit" dir="ltr">(Service Locator)</span></a> <em>يفعل</em> جعل الكائن متاحاً
 عالمياً، لكنه يمنحك مرونة أكبر في كيفية ضبط ذلك الكائن.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/game-programming-patterns-singleton--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/game-programming-patterns/prototype/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>The Prototype Design Pattern (النموذج الأولي)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/game-programming-patterns/state/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>We've All Been There (الحالة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
@@ -449,7 +449,7 @@ href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">�
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -457,8 +457,8 @@ href="/arabic-cs-library/book/game-programming-patterns/service-locator/index">�
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

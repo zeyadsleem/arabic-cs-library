@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 31 Semaphores (الفصل 31: الإشارات) — الإشارات"/><!----><title>Chapter 31 Semaphores (الفصل 31: الإشارات) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -90,7 +90,7 @@
 <p>الإشارة كائن يحمل قيمة صحيحة نستطيع التلاعب بها عبر روتينين؛ وفي معيار POSIX يُسمّى هذان الروتينان sem_wait() وsem_post()<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>. ولأن القيمة الابتدائية للإشارة هي التي تحدّد سلوكها، فلا بد قبل استدعاء أي روتين آخر للتعامل مع الإشارة من تهيئتها إلى قيمة ما، كما تفعل الـ <strong>code (الشيفرة)</strong> في الشكل 31.1.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-1.png" alt="الشكل 31.1"></p>
 <span class="content-anchor" id="Fig31.1"></span><p id="fig-31-1"><strong>الشكل 31.1:</strong> تهيئة إشارة</p>
-<p>في الشكل نُعلن إشارة s ونهيّئها إلى القيمة 1 بتمرير 1 وسيطًا ثالثًا. أما الوسيط الثاني للدالة sem_init() فسيُضبط على 0 في كل الأمثلة التي سنراها؛ وهذا يدلّ على أن الإشارة متشاركة بين خيوط الـ <strong>process (العملية)</strong> نفسها. وانظر صفحة الدليل (man) لتفاصيل الاستخدامات الأخرى للإشارات (أي كيف يمكن استخدامها لمزامنة الوصول بين <strong>processes (العمليات)</strong> مختلفة)، وهي تتطلب قيمة مختلفة لذلك الوسيط الثاني.</p>
+<p>في الشكل نُعلن إشارة s ونهيّئها إلى القيمة 1 بتمرير 1 وسيطًا ثالثًا. أما الوسيط الثاني للدالة sem_init() فسيُضبط على 0 في كل الأمثلة التي سنراها؛ وهذا يدلّ على أن الإشارة متشاركة بين خيوط الـ <strong>process (العملية)</strong> نفسها. وانظر صفحة الدليل <span class="latin-unit" dir="ltr">(man)</span> لتفاصيل الاستخدامات الأخرى للإشارات (أي كيف يمكن استخدامها لمزامنة الوصول بين <strong>processes (العمليات)</strong> مختلفة)، وهي تتطلب قيمة مختلفة لذلك الوسيط الثاني.</p>
 <p>وبعد تهيئة الإشارة نستطيع استدعاء إحدى دالتين للتعامل معها، sem_wait() أو sem_post(). وسلوك هاتين الدالتين موضّح في الشكل 31.2.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-2.png" alt="الشكل 31.2"></p>
 <span class="content-anchor" id="Fig31.2"></span><p id="fig-31-2"><strong>الشكل 31.2:</strong> الإشارة: تعريفا الانتظار والإرسال</p>
@@ -99,7 +99,7 @@
 <p>وثانيًا، نرى أن sem_post() لا تنتظر تحقّق شرط معيّن كما تفعل sem_wait(). بل تزيد ببساطة قيمة الإشارة، ثم، إن كان ثمة خيط ينتظر الإيقاظ، توقظ واحدًا منهم.</p>
 <p>وثالثًا، قيمة الإشارة، حين تكون سالبة، تساوي عدد الخيوط المنتظرة [D68b]. ومع أن مستخدمي الإشارات لا يرون القيمة عمومًا، فإن هذه الخاصية الثابتة جديرة بالمعرفة، وربما تساعدك على تذكّر كيف تعمل الإشارة.</p>
 <p>لا تقلق (بعد) من حالات التسابق الظاهرة داخل الإشارة؛ افترض أن الأفعال التي تقوم بها تُنفَّذ ذرّيًا. وسنستخدم قريبًا الأقفال ومتغيّرات الشرط لفعل ذلك بالضبط.</p>
-<h2 id="312-binary-semaphores-locks-الإشارات-الثنائية-الأقفال" dir="ltr">31.2 Binary Semaphores (Locks) <bdi dir="rtl">(الإشارات الثنائية: الأقفال)</bdi></h2>
+<h2 id="312-binary-semaphores-locks-الإشارات-الثنائية-الأقفال" dir="ltr">31.2 Binary Semaphores <span class="latin-unit" dir="ltr">(Locks)</span> <bdi dir="rtl">(الإشارات الثنائية: الأقفال)</bdi></h2>
 <p>صرنا الآن جاهزين لاستخدام إشارة. وسيكون استخدامنا الأول شيئًا نألفه بالفعل: استخدام الإشارة قفلًا. انظر الشكل 31.3 لمقطع الشيفرة؛ وسترى فيه أننا نحيط القسم الحرج المطلوب بزوج من sem_wait()/sem_post(). غير أن ما هو حاسم في عمل ذلك هو القيمة الابتدائية للإشارة m (المضبوطة على X في الشكل). فماذا ينبغي أن تكون X؟</p>
 <p>... (حاول التفكير في الأمر قبل المضي) ...</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-3.png" alt="الشكل 31.3"></p>
@@ -131,7 +131,7 @@ parent: end
 <p>أما الحالة الثانية (الشكل 31.8) فتنشأ حين يعمل الطفل حتى الإكمال قبل أن تسنح للأب فرصة استدعاء sem_wait(). وفي هذه الحالة سيستدعي الطفل sem_post() أولًا، فيزيد بذلك قيمة الإشارة من 0 إلى 1. وحين تسنح للأب بعد ذلك فرصة العمل، سيستدعي sem_wait() فيجد قيمة الإشارة 1؛ ومن ثمّ سيخفّض القيمة (إلى 0) ويعود من sem_wait() دون انتظار، فيحقّق بذلك الأثر المطلوب أيضًا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-8.png" alt="الشكل 31.8"></p>
 <span class="content-anchor" id="Fig31.8"></span><p id="fig-31-8"><strong>الشكل 31.8:</strong> تتبّع الخيوط: أب ينتظر طفله (الحالة 2)</p>
-<h2 id="314-the-producerconsumer-bounded-buffer-problem-مشكلة-المنتج-والمستهلك-المخزن-المحدود" dir="ltr">31.4 The Producer/Consumer (Bounded Buffer) Problem <bdi dir="rtl">(مشكلة المنتج والمستهلك: المخزن المحدود)</bdi></h2>
+<h2 id="314-the-producerconsumer-bounded-buffer-problem-مشكلة-المنتج-والمستهلك-المخزن-المحدود" dir="ltr">31.4 The Producer/Consumer <span class="latin-unit" dir="ltr">(Bounded Buffer)</span> Problem <bdi dir="rtl">(مشكلة المنتج والمستهلك: المخزن المحدود)</bdi></h2>
 <p>المشكلة التالية التي سنواجهها في هذا الفصل تُعرف بمشكلة المنتج والمستهلك، وأحيانًا بمشكلة المخزن المحدود [D72]. وقد وُصفت هذه المشكلة بالتفصيل في الفصل السابق عن متغيّرات الشرط؛ انظر هناك للتفاصيل.</p>
 <blockquote>
 <p><strong>Tip: Setting The Value Of A Semaphore (نصيحة: ضبط قيمة الإشارة)</strong></p>
@@ -145,9 +145,9 @@ parent: end
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-10.png" alt="الشكل 31.10"></p>
 <span class="content-anchor" id="Fig31.10"></span><p id="fig-31-10"><strong>الشكل 31.10:</strong> إضافة الشرطين full وempty</p>
 <p>في هذا المثال ينتظر المنتج أولًا أن يصبح مدخل في المخزن فارغًا ليضع فيه بيانات، وبالمثل ينتظر المستهلك أن يصبح مدخل مليئًا قبل استخدامه. ولنتخيّل أولًا أن MAX=1 (أي لا يوجد في المصفوفة إلا مخزن واحد)، وننظر هل يعمل هذا.</p>
-<p>وتخيّل مرة أخرى أن ثمة خيطين، منتجًا ومستهلكًا. ولنفحص سيناريو محدّدًا على معالج واحد. افترض أن المستهلك ينال فرصة العمل أولًا. ومن ثمّ سيصل المستهلك إلى السطر C1 في الشكل 31.10، مستدعيًا sem_wait(&amp;full). ولأن full هُيّئت إلى القيمة 0، سيخفّض النداء full (إلى -1)، ويحجب المستهلك، وينتظر خيطًا آخر يستدعي sem_post() على full، كما هو مطلوب.</p>
-<p>افترض بعد ذلك أن المنتج يعمل. سيصل إلى السطر P1، فيستدعي الروتين sem_wait(&amp;empty). وخلافًا للمستهلك، سيمضي المنتج عبر هذا السطر، لأن empty هُيّئت إلى القيمة MAX (وهي 1 في هذه الحالة). ومن ثمّ ستُخفَّض empty إلى 0 وسيضع المنتج قيمة بيانات في المدخل الأول من المخزن (السطر P2). ثم يمضي المنتج إلى P3 ويستدعي sem_post(&amp;full)، فيغيّر قيمة الإشارة full من -1 إلى 0 ويوقظ المستهلك (أي ينقله من حالة الحجب إلى حالة الجهوزية مثلًا).</p>
-<p>وفي هذه الحالة يمكن أن يحدث أحد أمرين. فإن واصل المنتج العمل، فسيدور ويصل إلى السطر P1 مرة أخرى. غير أنه سيُحجب هذه المرة، لأن قيمة الإشارة empty صفر. وإن قُطع المنتج بدلًا من ذلك وبدأ المستهلك العمل، فسيعود من sem_wait(&amp;full) (السطر C1)، فيجد أن المخزن ممتلئ، فيستهلكه. وفي الحالتين نحقق السلوك المطلوب.</p>
+<p>وتخيّل مرة أخرى أن ثمة خيطين، منتجًا ومستهلكًا. ولنفحص سيناريو محدّدًا على معالج واحد. افترض أن المستهلك ينال فرصة العمل أولًا. ومن ثمّ سيصل المستهلك إلى السطر C1 في الشكل 31.10، مستدعيًا sem_wait<span class="latin-unit" dir="ltr">(&amp;full)</span>. ولأن full هُيّئت إلى القيمة 0، سيخفّض النداء full (إلى -1)، ويحجب المستهلك، وينتظر خيطًا آخر يستدعي sem_post() على full، كما هو مطلوب.</p>
+<p>افترض بعد ذلك أن المنتج يعمل. سيصل إلى السطر P1، فيستدعي الروتين sem_wait<span class="latin-unit" dir="ltr">(&amp;empty)</span>. وخلافًا للمستهلك، سيمضي المنتج عبر هذا السطر، لأن empty هُيّئت إلى القيمة MAX (وهي 1 في هذه الحالة). ومن ثمّ ستُخفَّض empty إلى 0 وسيضع المنتج قيمة بيانات في المدخل الأول من المخزن (السطر P2). ثم يمضي المنتج إلى P3 ويستدعي sem_post<span class="latin-unit" dir="ltr">(&amp;full)</span>، فيغيّر قيمة الإشارة full من -1 إلى 0 ويوقظ المستهلك (أي ينقله من حالة الحجب إلى حالة الجهوزية مثلًا).</p>
+<p>وفي هذه الحالة يمكن أن يحدث أحد أمرين. فإن واصل المنتج العمل، فسيدور ويصل إلى السطر P1 مرة أخرى. غير أنه سيُحجب هذه المرة، لأن قيمة الإشارة empty صفر. وإن قُطع المنتج بدلًا من ذلك وبدأ المستهلك العمل، فسيعود من sem_wait<span class="latin-unit" dir="ltr">(&amp;full)</span> (السطر C1)، فيجد أن المخزن ممتلئ، فيستهلكه. وفي الحالتين نحقق السلوك المطلوب.</p>
 <p>ويمكنك تجربة المثال نفسه بخيوط أكثر (منتجان متعددان ومستهلكان متعددان مثلًا). ينبغي أن يعمل مع ذلك.</p>
 <p>ولنتخيّل الآن أن MAX أكبر من 1 (قل MAX=10). ولنفترض في هذا المثال أن ثمة منتجين متعددين ومستهلكين متعددين. صارت لدينا الآن مشكلة: حالة تسابق. فهل ترى أين تحدث؟ (خذ بعض الوقت وابحث عنها) فإن لم ترها فإليك تلميحًا: انظر عن كثب إلى الشيفرة put() وget().</p>
 <p>حسنًا، لنفهم المسألة. تخيّل منتجين (Pa وPb) يستدعي كلاهما put() في وقت متقارب. افترض أن المنتج Pa ينال فرصة العمل أولًا، ويبدأ للتو في ملء المدخل الأول من المخزن (fill=0 عند السطر F1). وقبل أن تسنح لـ Pa فرصة زيادة عدّاد fill إلى 1، يُقاطَع. فيبدأ المنتج Pb العمل، ويضع عند السطر F1 بياناته هو أيضًا في العنصر رقم 0 من المخزن، ومعنى ذلك أن البيانات القديمة هناك قد كُتب عليها! وهذا الفعل ممنوع؛ فنحن لا نريد أن تضيع أي بيانات من المنتج.</p>
@@ -174,7 +174,7 @@ parent: end
 <p>وتعمل هذه المقاربة (كما هو مطلوب)، لكن لها بعض السلبيات، خصوصًا في ما يتصل بالإنصاف. فالأمر على وجه الخصوص سهل نسبيًا على القرّاء أن يتسببوا في تضوّر الكتّاب جوعًا. وثمة حلول أكثر تطورًا لهذه المشكلة؛ فلعلّك تستطيع التفكير في تنفيذ أفضل؟ تلميح: فكّر في ما ستحتاج إلى فعله لمنع مزيد من القرّاء من دخول القفل ما إن ينتظر كاتب.</p>
 <p>وأخيرًا ينبغي التنبيه إلى أن أقفال القارئ والكاتب ينبغي استخدامها بقدر من الحذر. فكثيرًا ما تضيف كلفة إضافية أكبر (خصوصًا مع التنفيذات الأكثر تطورًا)، ومن ثمّ لا تنتهي إلى تسريع الـ <strong>performance (الأداء)</strong> مقارنة باستخدام بدائيات أقفال بسيطة وسريعة [CB08]. وعلى أي حال، تُظهر لنا مرة أخرى كيف نستطيع استخدام الإشارات على نحو مثير ومفيد.</p>
 <blockquote>
-<p><strong>Tip: Simple And Dumb Can Be Better (Hill's Law) (نصيحة: البسيط والغبي قد يكون أفضل، قانون هيل)</strong></p>
+<p><strong>Tip: Simple And Dumb Can Be Better <span class="latin-unit" dir="ltr">(Hill's Law)</span> (نصيحة: البسيط والغبي قد يكون أفضل، قانون هيل)</strong></p>
 <p>ينبغي ألا تُقلّل أبدًا من شأن فكرة أن المقاربة البسيطة والغبية قد تكون الأفضل. ففي القفل، قد يعمل قفل دوران بسيط أفضل ما يمكن، لأنه سهل التنفيذ وسريع. ومع أن شيئًا مثل أقفال القارئ والكاتب يبدو رائعًا، فهو معقّد، والتعقيد قد يعني البطء. ومن ثمّ جرّب دائمًا المقاربة البسيطة والغبية أولًا.</p>
 <p>وهذه الفكرة، أي الاحتكام إلى البساطة، موجودة في أماكن كثيرة. ومن أوائل مصادرها أطروحة مارك هيل [H87]، التي درست كيف تُصمَّم ذاكرات التخزين المؤقت للمعالجات. فقد وجد هيل أن الذاكرات البسيطة ذات التعيين المباشر تعمل أفضل من التصاميم المبهرجة ذات التجموعات الترابطية (وأحد الأسباب أن التصاميم الأبسط تتيح بحثًا أسرع في التخزين المؤقت). وكما لخّص هيل عمله بإيجاز: «الكبير والغبي أفضل». ومن ثمّ نسمّي هذه النصيحة المشابهة قانون هيل.</p>
 </blockquote>
@@ -196,10 +196,10 @@ parent: end
 <pre><code>int left(int p) { return p; }
 int right(int p) { return (p + 1) % 5; }
 </code></pre>
-<p>فحين يرغب الفيلسوف p في الإشارة إلى الشوكة التي على يساره، يستدعي ببساطة left(p). وبالمثل يُشار إلى الشوكة التي على يمين الفيلسوف p باستدعاء right(p)؛ وتعالج عملية باقي القسمة هناك الحالة الوحيدة التي يحاول فيها آخر فيلسوف (p=4) الإمساك بالشوكة التي على يمينه، وهي الشوكة 0.</p>
+<p>فحين يرغب الفيلسوف p في الإشارة إلى الشوكة التي على يساره، يستدعي ببساطة left<span class="latin-unit" dir="ltr">(p)</span>. وبالمثل يُشار إلى الشوكة التي على يمين الفيلسوف p باستدعاء right<span class="latin-unit" dir="ltr">(p)</span>؛ وتعالج عملية باقي القسمة هناك الحالة الوحيدة التي يحاول فيها آخر فيلسوف <span class="latin-unit" dir="ltr">(p=4)</span> الإمساك بالشوكة التي على يمينه، وهي الشوكة 0.</p>
 <p>وسنحتاج أيضًا إلى بعض الإشارات لحلّ هذه المشكلة. لنفترض أن لدينا خمسًا، واحدة لكل شوكة: sem_t forks[5].</p>
 <h3 id="broken-solution-حل-معطوب" dir="ltr">Broken Solution <bdi dir="rtl">(حلّ معطوب)</bdi></h3>
-<p>نحاول حلّنا الأول للمشكلة. افترض أننا نهيّئ كل إشارة (في مصفوفة forks) إلى القيمة 1. وافترض أيضًا أن كل فيلسوف يعرف رقمه (p). وهكذا نستطيع كتابة الروتينين get_forks() وput_forks() (الشكل 31.15، الصفحة 15).</p>
+<p>نحاول حلّنا الأول للمشكلة. افترض أننا نهيّئ كل إشارة (في مصفوفة forks) إلى القيمة 1. وافترض أيضًا أن كل فيلسوف يعرف رقمه <span class="latin-unit" dir="ltr">(p)</span>. وهكذا نستطيع كتابة الروتينين get_forks() وput_forks() (الشكل 31.15، الصفحة 15).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-sema-15.png" alt="الشكل 31.15"></p>
 <span class="content-anchor" id="Fig31.15"></span><p id="fig-31-15"><strong>الشكل 31.15:</strong> الروتينان get_forks() وput_forks()</p>
 <p>والحدس الكامن وراء هذا الحل (المعطوب) كما يلي. للحصول على الشوكات نمسك ببساطة «قفل» على كل واحدة: أولًا التي على اليسار، ثم التي على اليمين. وحين ننتهي من الأكل نطلقها. بسيط، أليس كذلك؟ للأسف، البسيط في هذه الحالة يعني المعطوب. فهل ترى المشكلة التي تنشأ؟ فكّر فيها.</p>
@@ -269,13 +269,13 @@ int right(int p) { return (p + 1) % 5; }
 <blockquote>
 <p>[T99] «Re: NT kernel guy playing with Linux» لـ Linus Torvalds. 27 يونيو 1999. متاح: https://yarchive.net/comp/linux/semaphores.html. ردّ من لينوس نفسه عن نفع الإشارات، ومنه حالة الخنق التي نذكرها في المتن. وكما هو الحال دائمًا، فإن لينوس قليل التهذيب بعض الشيء لكنه مفيد جدًا.</p>
 </blockquote>
-<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework (Code) <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
+<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Code)</span> <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
 <p>سنستخدم في هذا الواجب الإشارات لحلّ بعض مشكلات التزامن المشهورة. وكثير منها مأخوذ من «الكتاب الصغير للإشارات»<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup> الممتاز لداوني، وهو يجمع عددًا من المشكلات الكلاسيكية جمعًا جيدًا ويقدّم بضعة تنويعات جديدة؛ وعلى القرّاء المهتمين أن يراجعوا الكتاب الصغير لمزيد من المتعة.</p>
 <p>يقدّم كل سؤال من الأسئلة التالية هيكلًا عظميًا لشيفرة؛ ومهمتك أن تملأ الشيفرة لتجعلها تعمل بالإشارات. وعلى لينكس ستستخدم الإشارات الأصلية؛ وعلى جهاز Mac (حيث لا يوجد دعم للإشارات) سيكون عليك أولًا بناء تنفيذ (باستخدام الأقفال ومتغيّرات الشرط، كما ورد في الفصل). حظًا سعيدًا!</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
-<li>المشكلة الأولى مجرّد تنفيذ واختبار حلّ لمشكلة التفرّع والانضمام (fork/join)، كما ورد في المتن. ومع أن هذا الحل موصوف في المتن، فإن كتابته بنفسك مسعًى جدير بالجهد؛ فحتى باخ كان سيعيد كتابة فيفالدي، فيتيح لماهر قادم أن يتعلم من ماهر قائم. انظر fork-join.c للتفاصيل. أضف النداء sleep(1) إلى الطفل لتتأكد من أنه يعمل.</li>
-<li>لنعمّم الأمر الآن قليلًا بفحص مشكلة اللقاء (rendezvous). والمشكلة كما يلي: لديك خيطان، كل منهما على وشك دخول نقطة اللقاء في الشيفرة. ولا ينبغي لأيّ منهما أن يخرج من هذا الجزء من الشيفرة قبل أن يدخله الآخر. فكّر في استخدام إشارتين لهذه المهمة، وانظر rendezvous.c للتفاصيل.</li>
+<li>المشكلة الأولى مجرّد تنفيذ واختبار حلّ لمشكلة التفرّع والانضمام <span class="latin-unit" dir="ltr">(fork/join)</span>، كما ورد في المتن. ومع أن هذا الحل موصوف في المتن، فإن كتابته بنفسك مسعًى جدير بالجهد؛ فحتى باخ كان سيعيد كتابة فيفالدي، فيتيح لماهر قادم أن يتعلم من ماهر قائم. انظر fork-join.c للتفاصيل. أضف النداء sleep(1) إلى الطفل لتتأكد من أنه يعمل.</li>
+<li>لنعمّم الأمر الآن قليلًا بفحص مشكلة اللقاء <span class="latin-unit" dir="ltr">(rendezvous)</span>. والمشكلة كما يلي: لديك خيطان، كل منهما على وشك دخول نقطة اللقاء في الشيفرة. ولا ينبغي لأيّ منهما أن يخرج من هذا الجزء من الشيفرة قبل أن يدخله الآخر. فكّر في استخدام إشارتين لهذه المهمة، وانظر rendezvous.c للتفاصيل.</li>
 <li>اذهب الآن خطوة أبعد بتنفيذ حلّ عام لمزامنة الحاجز. افترض أن ثمة نقطتين في قطعة الشيفرة متسلسلة، تُسمّيان P1 وP2. ووضع حاجز بين P1 وP2 يضمن أن كل الخيوط ستنفّذ P1 قبل أن ينفّذ أي خيط P2. ومهمتك: اكتب الشيفرة لتنفيذ دالة barrier() يمكن استخدامها على هذا النحو. من الآمن أن تفترض أنك تعرف N (العدد الكلي للخيوط في البرنامج العامل) وأن كل الخيوط N ستحاول دخول الحاجز. ومرة أخرى، يُرجَّح أن تستخدم إشارتين لتحقيق الحل، وبعض الأعداد الصحيحة الأخرى لعدّ الأشياء. انظر barrier.c للتفاصيل.</li>
 <li>لنحلّ الآن مشكلة القارئ والكاتب، كما وردت في المتن أيضًا. لا تقلق في هذه المحاولة الأولى من التضوّر جوعًا. انظر الشيفرة في reader-writer.c للتفاصيل. أضف نداءات sleep() إلى شيفرتك لتبرهن على أنها تعمل كما تتوقع. فهل تستطيع إظهار وجود مشكلة التضوّر جوعًا؟</li>
 <li>لننظر في مشكلة القارئ والكاتب مرة أخرى، لكن هذه المرة مع القلق من التضوّر جوعًا. فكيف تضمن أن كل القرّاء والكتّاب سيحقّقون تقدمًا في النهاية؟ انظر reader-writer-nostarve.c للتفاصيل.</li>
@@ -299,7 +299,7 @@ int right(int p) { return (p + 1) % 5; }
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -307,8 +307,8 @@ int right(int p) { return (p + 1) % 5; }
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

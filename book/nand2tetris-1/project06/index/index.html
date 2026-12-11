@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Project 6: The Assembler (المشروع 6: المُجمِّع) — المشروع 6: المُجمِّع"/><!----><title>Project 6: The Assembler (المشروع 6: المُجمِّع) | Nand2Tetris — الجزء الأول: من المنطق إلى المعالج</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -88,13 +88,13 @@
 <h3 id="objective-الهدف" dir="ltr">Objective <bdi dir="rtl">(الهدف)</bdi></h3>
 <p>اكتب برنامج مُجمِّع يترجم البرامج المكتوبة بلغة التجميع الرمزية Hack إلى شيفرة ثنائية قادرة على التنفيذ على منصة Hack العتادية المبنية في المشاريع السابقة.</p>
 <h3 id="contract-العقد" dir="ltr">Contract <bdi dir="rtl">(العقد)</bdi></h3>
-<p>هناك ثلاث طرق لوصف السلوك المطلوب من مُجمِّعك: (i) عند تحميله إلى مُجمِّعك، يجب أن يُترجم ملف Prog.asm الذي يحتوي على برنامج صحيح مكتوب بلغة التجميع Hack إلى شيفرة Hack الثنائية الصحيحة، ويُخزَّن في ملف Prog.hack. (ii) يجب أن يكون الخرج الذي يُنتجه مُجمِّعك مطابقًا للخرج الذي يُنتجه المُجمِّع المرفق مع حزمة برامج Nand2Tetris. (iii) يجب أن ينفّذ مُجمِّعك مواصفة الترجمة الواردة في الفصل 6، القسم 2.</p>
+<p>هناك ثلاث طرق لوصف السلوك المطلوب من مُجمِّعك: <span class="latin-unit" dir="ltr">(i)</span> عند تحميله إلى مُجمِّعك، يجب أن يُترجم ملف Prog.asm الذي يحتوي على برنامج صحيح مكتوب بلغة التجميع Hack إلى شيفرة Hack الثنائية الصحيحة، ويُخزَّن في ملف Prog.hack. <span class="latin-unit" dir="ltr">(ii)</span> يجب أن يكون الخرج الذي يُنتجه مُجمِّعك مطابقًا للخرج الذي يُنتجه المُجمِّع المرفق مع حزمة برامج Nand2Tetris. <span class="latin-unit" dir="ltr">(iii)</span> يجب أن ينفّذ مُجمِّعك مواصفة الترجمة الواردة في الفصل 6، القسم 2.</p>
 <h3 id="usage-الاستخدام" dir="ltr">Usage <bdi dir="rtl">(الاستخدام)</bdi></h3>
 <p>حسب لغة البرمجة التي تستخدمها، يجب استدعاء المُجمِّع باستخدام شيء مثل &quot;Assembler fileName.asm&quot;، حيث تمثّل السلسلة fileName.asm مُدخل المُجمِّع، أي اسم ملف نصي يحتوي على أوامر تجميع Hack. وينشئ المُجمِّع ملفًا نصيًا للخرج باسم fileName.hack. ويتألف كل سطر في ملف الخرج من ستة عشر حرفًا من 0 و1. ويُخزَّن ملف الخرج في نفس مجلد ملف الإدخال. وقد يحتوي اسم ملف الإدخال على مسار ملف.</p>
 <h3 id="resources-الموارد" dir="ltr">Resources <bdi dir="rtl">(الموارد)</bdi></h3>
-<p>القراءة ذات الصلة بهذا المشروع هي <a href="https://www.nand2tetris.org/_files/ugd/44046b_b73759b866b249a0b3a715bf5a18f668.pdf">الفصل 6</a>. ويمكن كتابة تنفيذ مُجمِّعك بأي لغة برمجة (Java وPython خياران شائعان). وأداتان مفيدتان هما المُجمِّع (Assembler) ومحاكي CPU (CPU Emulator) المرفقان، وكلاهما متاح في مجلد الأدوات خاصتك. وتتيح هاتان الأداتان التجريب مع مُجمِّع عامل قبل الشروع في بناء واحد بنفسك. وبالإضافة إلى ذلك، يوفر المُجمِّع المرفق واجهة رسومية مرئية للترجمة على مستوى السطر، ويتيح مقارنة الشيفرة مع المخارج التي سيولّدها مُجمِّعك. ولمزيد من المعلومات حول هذه القدرات، راجع درس المُجمِّع (Assembler Tutorial) المرفق (<a href="https://www.nand2tetris.org/_files/ugd/56440f_4c9565b61b734a8ba4821fd385d98d39.ppsx?dn=Assembler%20Tutorial.ppsx">PPT</a>، <a href="https://www.nand2tetris.org/_files/ugd/56440f_f6c985efdc254317b7240b2da7a3afcc.pdf">PDF</a>)</p>
+<p>القراءة ذات الصلة بهذا المشروع هي <a href="https://www.nand2tetris.org/_files/ugd/44046b_b73759b866b249a0b3a715bf5a18f668.pdf">الفصل 6</a>. ويمكن كتابة تنفيذ مُجمِّعك بأي لغة برمجة (Java وPython خياران شائعان). وأداتان مفيدتان هما المُجمِّع <span class="latin-unit" dir="ltr">(Assembler)</span> ومحاكي CPU <span class="latin-unit" dir="ltr">(CPU Emulator)</span> المرفقان، وكلاهما متاح في مجلد الأدوات خاصتك. وتتيح هاتان الأداتان التجريب مع مُجمِّع عامل قبل الشروع في بناء واحد بنفسك. وبالإضافة إلى ذلك، يوفر المُجمِّع المرفق واجهة رسومية مرئية للترجمة على مستوى السطر، ويتيح مقارنة الشيفرة مع المخارج التي سيولّدها مُجمِّعك. ولمزيد من المعلومات حول هذه القدرات، راجع درس المُجمِّع <span class="latin-unit" dir="ltr">(Assembler Tutorial)</span> المرفق (<a href="https://www.nand2tetris.org/_files/ugd/56440f_4c9565b61b734a8ba4821fd385d98d39.ppsx?dn=Assembler%20Tutorial.ppsx">PPT</a>، <a href="https://www.nand2tetris.org/_files/ugd/56440f_f6c985efdc254317b7240b2da7a3afcc.pdf">PDF</a>)</p>
 <h3 id="proposed-implementation-التنفيذ-المقترح" dir="ltr">Proposed Implementation <bdi dir="rtl">(التنفيذ المقترح)</bdi></h3>
-<p>يتضمّن الفصل 6 واجهة برمجة تطبيقات (API) مقترحة للمُجمِّع، مستقلة عن اللغة، يمكن أن تكون بمثابة مخطط تنفيذك. ونقترح بناء المُجمِّع في مرحلتين. أولًا، اكتب مُجمِّعًا أساسيًا مصممًا لترجمة برامج التجميع التي لا تحتوي على أي رموز. ثم وسّع مُجمِّعك الأساسي بإمكانيات معالجة الرموز، فتحصل على المُجمِّع النهائي. وبرامج الاختبار التي نرفقها أدناه مصممة لدعم استراتيجية التنفيذ المتدرّج هذه.</p>
+<p>يتضمّن الفصل 6 واجهة برمجة تطبيقات <span class="latin-unit" dir="ltr">(API)</span> مقترحة للمُجمِّع، مستقلة عن اللغة، يمكن أن تكون بمثابة مخطط تنفيذك. ونقترح بناء المُجمِّع في مرحلتين. أولًا، اكتب مُجمِّعًا أساسيًا مصممًا لترجمة برامج التجميع التي لا تحتوي على أي رموز. ثم وسّع مُجمِّعك الأساسي بإمكانيات معالجة الرموز، فتحصل على المُجمِّع النهائي. وبرامج الاختبار التي نرفقها أدناه مصممة لدعم استراتيجية التنفيذ المتدرّج هذه.</p>
 <h3 id="test-programs-برامج-الاختبار" dir="ltr">Test Programs <bdi dir="rtl">(برامج الاختبار)</bdi></h3>
 <p>يأتي كل برنامج اختبار فيما عدا الأول في نسختين: Prog.asm هو برنامج تجميع؛ وProgL.asm هو البرنامج نفسه تمامًا، ناقص الرموز (كل رمز مستبدل بعنوان ذاكرة صريح).</p>
 <table>
@@ -114,7 +114,7 @@
 <tr>
 <td>Max.asm</td>
 <td>MaxL.asm</td>
-<td>يحسب max(R0,R1) ويضع الناتج في R2.</td>
+<td>يحسب max<span class="latin-unit" dir="ltr">(R0,R1)</span> ويضع الناتج في R2.</td>
 </tr>
 <tr>
 <td>Rect.asm</td>
@@ -132,14 +132,14 @@
 <h3 id="tools-الأدوات" dir="ltr">Tools <bdi dir="rtl">(الأدوات)</bdi></h3>
 <p>إنّ مُجمِّع Hack المرفق الموضح أدناه مضمون توليد شيفرة ثنائية صحيحة. ويمكن الاستفادة من هذا الأداء المضمون لاختبار ما إذا كان مُجمِّع آخر، مثل الذي كتبته أنت مثلًا، يولّد شيفرة صحيحة أيضًا. وتوضّح لقطة الشاشة التالية عملية المقارنة:</p>
 <p><img src="/arabic-cs-library/images/nand2tetris-1/project06-44046b_929d360d02764c17a9430a11d.webp" alt=""></p>
-<p>منطق المقارنة: لنفرض أن Prog.asm برنامج ما مكتوب بلغة التجميع الرمزية Hack. ولنفترض أننا نترجم هذا البرنامج باستخدام المُجمِّع المرفق، فينتج ملف ثنائي اسمه Prog.hack. ثم نستخدم مُجمِّعًا آخر (مثل الذي كتبته أنت) لترجمة البرنامج نفسه إلى ملف آخر، لنقل MyProg.hack. فإذا كان المُجمِّع الأخير يعمل بصورة صحيحة، ترتّب على ذلك أن الملف الذي أنتجه مطابق للملف الذي أنتجه المُجمِّع المرفق. وبذلك، إحدى طرق اختبار مُجمِّع مكتوب حديثًا هي كالآتي: (i) حمّل ملف Prog.asm إلى المُجمِّع المرئي المرفق بصفته برنامجًا مصدريًا، والملف الآخر بصفته ملف مقارنة، (ii) ترجم البرنامج المصدري، و(iii) قارن الشيفرة الثنائية الناتجة بملف المقارنة (انظر الشكل أعلاه). فإن فشلت المقارنة، فالمُجمِّع الذي أنتج الملف الأخير لا بدّ أن يكون معطوبًا؛ وإلا، فقد يكون سليمًا.</p>
+<p>منطق المقارنة: لنفرض أن Prog.asm برنامج ما مكتوب بلغة التجميع الرمزية Hack. ولنفترض أننا نترجم هذا البرنامج باستخدام المُجمِّع المرفق، فينتج ملف ثنائي اسمه Prog.hack. ثم نستخدم مُجمِّعًا آخر (مثل الذي كتبته أنت) لترجمة البرنامج نفسه إلى ملف آخر، لنقل MyProg.hack. فإذا كان المُجمِّع الأخير يعمل بصورة صحيحة، ترتّب على ذلك أن الملف الذي أنتجه مطابق للملف الذي أنتجه المُجمِّع المرفق. وبذلك، إحدى طرق اختبار مُجمِّع مكتوب حديثًا هي كالآتي: <span class="latin-unit" dir="ltr">(i)</span> حمّل ملف Prog.asm إلى المُجمِّع المرئي المرفق بصفته برنامجًا مصدريًا، والملف الآخر بصفته ملف مقارنة، <span class="latin-unit" dir="ltr">(ii)</span> ترجم البرنامج المصدري، و<span class="latin-unit" dir="ltr">(iii)</span> قارن الشيفرة الثنائية الناتجة بملف المقارنة (انظر الشكل أعلاه). فإن فشلت المقارنة، فالمُجمِّع الذي أنتج الملف الأخير لا بدّ أن يكون معطوبًا؛ وإلا، فقد يكون سليمًا.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/nand2tetris-1-project06--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/nand2tetris-1/project05/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Project 5: Computer Architecture (المشروع 5: معمارية الحاسوب)</bdi></span></a><!--]--> <!--[-1--><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -147,8 +147,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

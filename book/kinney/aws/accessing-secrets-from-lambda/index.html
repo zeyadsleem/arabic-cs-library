@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Accessing Secrets from Lambda (الوصول إلى الأسرار من Lambda) — نشر تطبيقات الويب على AWS"/><!----><title>Accessing Secrets from Lambda (الوصول إلى الأسرار من Lambda) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -231,7 +231,7 @@
 <p>أو أنشئ سياسة مُدارة وأرفقها — وهو النهج الذي تعلمته في <a href="https://stevekinney.com/courses/aws/writing-your-first-iam-policy">كتابة أول سياسة IAM لك</a>. في الحالتين ينطبق مبدأ الامتياز الأدنى: امنح الوصول إلى المعاملات المحددة التي تحتاجها دالتك، لا إلى كل المعاملات في حسابك.</p>
 <h2 id="caching-strategies-استراتيجيات-التخزين-المؤقت" dir="ltr">Caching Strategies <bdi dir="rtl">(استراتيجيات التخزين المؤقت)</bdi></h2>
 <p>نمط الجلب في وقت التهيئة الموضّح أعلاه يعمل جيدًا للأسرار التي لا تتغير أثناء تشغيل الدالة. لكن إذا استخدمت التدوير التلقائي في Secrets Manager، فقد يتغيّر السر بينما بيئة تنفيذ Lambda لديك لا تزال دافئة. عندها تصبح القيمة المخزّنة مؤقتًا قديمة.</p>
-<p>إليك نمط تخزين مؤقت مع مدة صلاحية (TTL):</p>
+<p>إليك نمط تخزين مؤقت مع مدة صلاحية <span class="latin-unit" dir="ltr">(TTL)</span>:</p>
 <pre><code class="language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">SSMClient</span>, <span class="hljs-title class_">GetParameterCommand</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@aws-sdk/client-ssm&#x27;</span>;
 
 <span class="hljs-keyword">const</span> ssm = <span class="hljs-keyword">new</span> <span class="hljs-title class_">SSMClient</span>({});
@@ -283,7 +283,7 @@ aws lambda update-function-configuration \
 </code></pre>
 <blockquote>
 <p><strong>تحذير</strong></p>
-<p>ARN الإضافة <strong>خاص بالمعمارية</strong> و<strong>خاص بالمنطقة</strong> في الوقت نفسه. فمسار <code>x86/latest</code> أعلاه يُحلّ إلى طبقة مبنية لدوال Lambda من نوع <code>x86_64</code>؛ أما <code>arm64/latest</code> فيُحلّ إلى طبقة مختلفة مبنية لدوال <code>arm64</code> (Graviton). وإرفاق طبقة x86 بدالة arm64 لا يفشل وقت النشر — بل تُقلع الدالة، لكن أي استدعاء إلى <code>localhost:2773</code> يفشل في وقت التشغيل لأن ملف الإضافة التنفيذي لا يمكن تشغيله على ذلك المعالج. والأسوأ من ذلك أن المعاملات العامة في AWS تُحلّ في المنطقة التي تستدعيها منها، فبحث <code>aws ssm get-parameter</code> في <code>us-east-1</code> يمنحك ARN من <code>us-east-1</code> لن يعمل في دالة منشورة في <code>eu-west-1</code>. طابق كلا الأمرين — خيار المعمارية (<code>x86</code> مقابل <code>arm64</code>) والمنطقة (<code>--region</code>) — مع الدالة التي تُرفق بها الطبقة.</p>
+<p>ARN الإضافة <strong>خاص بالمعمارية</strong> و<strong>خاص بالمنطقة</strong> في الوقت نفسه. فمسار <code>x86/latest</code> أعلاه يُحلّ إلى طبقة مبنية لدوال Lambda من نوع <code>x86_64</code>؛ أما <code>arm64/latest</code> فيُحلّ إلى طبقة مختلفة مبنية لدوال <code>arm64</code> <span class="latin-unit" dir="ltr">(Graviton)</span>. وإرفاق طبقة x86 بدالة arm64 لا يفشل وقت النشر — بل تُقلع الدالة، لكن أي استدعاء إلى <code>localhost:2773</code> يفشل في وقت التشغيل لأن ملف الإضافة التنفيذي لا يمكن تشغيله على ذلك المعالج. والأسوأ من ذلك أن المعاملات العامة في AWS تُحلّ في المنطقة التي تستدعيها منها، فبحث <code>aws ssm get-parameter</code> في <code>us-east-1</code> يمنحك ARN من <code>us-east-1</code> لن يعمل في دالة منشورة في <code>eu-west-1</code>. طابق كلا الأمرين — خيار المعمارية (<code>x86</code> مقابل <code>arm64</code>) والمنطقة (<code>--region</code>) — مع الدالة التي تُرفق بها الطبقة.</p>
 </blockquote>
 <p>ثم استرجع المعاملات عبر HTTP:</p>
 <pre><code class="language-typescript"><span class="hljs-keyword">const</span> getParameterFromExtension = <span class="hljs-title function_">async</span> (<span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-built_in">string</span>&gt; =&gt; {
@@ -372,7 +372,7 @@ aws lambda update-function-configuration \
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -380,8 +380,8 @@ aws lambda update-function-configuration \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

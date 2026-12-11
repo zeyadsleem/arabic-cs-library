@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Methods and Initializers (الطرق والمُهيّئات) — الطرق والمُهيِّئات"/><!----><title>Methods and Initializers (الطرق والمُهيّئات) | صناعة المفسّرات</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -97,20 +97,20 @@
 <h3 id="representing-methods-تمثيل-الطرق" dir="ltr">Representing methods <bdi dir="rtl">(تمثيل الطرق)</bdi></h3>
 <p>عادةً ما نبدأ في <strong>compiler (المُصرِّف)</strong>، لكن لنُنجِز نموذج الكائنات هذه المرة. التمثيل
 الزمني للطرق في clox يشبه ما هو عليه في jlox. يخزّن كل <strong>class (صنف)</strong> <strong>hash table (جدول تجزئة)</strong> للطرق. مفاتيحه هي أسماء الطرق، وكل قيمة هي ObjClosure لجسم الطريقة.</p>
-<p>^code class-methods (3 before, 1 after)</p>
+<p>^code class-methods <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>يبدأ الصنف الجديد تماماً بجدول طرق فارغ.</p>
-<p>^code init-methods (1 before, 1 after)</p>
+<p>^code init-methods <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تملك بنية <code>ObjClass</code> ذاكرة هذا الجدول، لذا حين يحرّر مدير الذاكرة صنفاً يجب تحرير
 الجدول أيضاً.</p>
-<p>^code free-methods (1 before, 1 after)</p>
+<p>^code free-methods <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وبمناسبة الحديث عن مسيّري الذاكرة، يحتاج <strong>garbage collector (جامع القمامة، GC)</strong> إلى أن يتتبّع عبر الأصناف
 وصولاً إلى جدول الطرق. فإذا كان الصنف ما زال في متناول اليد (على الأرجح عبر نسخة
-(instance) ما)، فإنّ كلّ طرقه تحتاج بطبيعة الحال إلى أن تبقى حوله أيضاً.</p>
-<p>^code mark-methods (1 before, 1 after)</p>
+<span class="latin-unit" dir="ltr">(instance)</span> ما)، فإنّ كلّ طرقه تحتاج بطبيعة الحال إلى أن تبقى حوله أيضاً.</p>
+<p>^code mark-methods <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نستخدم دالة <code>markTable()</code> القائمة، وهي تتتبّع عبر سلسلة المفتاح وقيمته في كلّ
 إدخال من إدخالات الجدول.</p>
 <p>تخزين طرق الصنف مألوف جداً بالنظر إلى jlox. أمّا الجزء المختلف فهو كيفية امتلاء
-ذلك الجدول. كان لدى مُفسّرنا السابق وصول إلى عقدة شجرة التجريد (AST) كاملة
+ذلك الجدول. كان لدى مُفسّرنا السابق وصول إلى عقدة شجرة التجريد <span class="latin-unit" dir="ltr">(AST)</span> كاملة
 لإعلان الصنف وكلّ الطرق التي احتوى عليها. وفي الزمن التشغيل، كان المُفسّر ببساطة
 يجوب قائمة الإعلانات تلك.</p>
 <p>الآن، كلّ معلومة يريد المُصرِّف تمريرها إلى الزمن التشغيل يجب أن تتزحلق عبر واجهة
@@ -119,13 +119,13 @@
 <h3 id="compiling-method-declarations-تصريف-إعلانات-الطرق" dir="ltr">Compiling method declarations <bdi dir="rtl">(تصريف إعلانات الطرق)</bdi></h3>
 <p>تركّنا الفصل السابق على مُصرِّفٍ يصرّف الأصناف لكنه يسمح بجسم فارغ فقط. الآن نُدرج
 قليلاً من الشيفرة لتصريف سلسلة من إعلانات الطرق بين القوسين المعقوفين.</p>
-<p>^code class-body (1 before, 1 after)</p>
+<p>^code class-body <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>لا تملك Lox إعلانات <strong>fields (حقول)</strong>، لذا فأيّ شيء يسبق القوس المعقوف الختامي في نهاية
 جسم الصنف يجب أن يكون طريقة. نتوقّف عن تصريف الطرق عند بلوغ ذلك القوس الأخير أو
 عند بلوغ نهاية الملف. أمّا هذا الفحص الأخير فيضمن ألّا يعلق مُصرِّفنا في حلقة
 لا نهائية إذا نسي المستخدم عن طريق المصادفة القوس الختامي.</p>
 <p>الجزء الصعب في تصريف إعلان صنف هو أنّ الصنف قد يعلن أيّ عدد من الطرق. وعلى أيّ
-حال، يحتاج الزمن التشغيل إلى أن يبحث عن كلّها ويربطها (binding) في الصنف. وهذا
+حال، يحتاج الزمن التشغيل إلى أن يبحث عن كلّها ويربطها <span class="latin-unit" dir="ltr">(binding)</span> في الصنف. وهذا
 حجمٌ كبيرٌ جداً ليُحشر في تعليمة <code>OP_CLASS</code> واحدة. بدلاً من ذلك، سيقسّم البايتكود
 الذي نولّده لإعلان صنف العملية إلى <span name="series"><em>سلسلة</em></span> من التعليمات.
 فالمُصرِّف يُصدر بالفعل تعليمة <code>OP_CLASS</code> التي تنشئ كائن ObjClass فارغاً جديداً. ثم
@@ -133,7 +133,7 @@
 <aside name="series">
 <p>فعلنا شيئاً مشابهاً مع <strong>closures (الإغلاقات)</strong>. تحتاج تعليمة <code>OP_CLOSURE</code> إلى أن تعرف
 النوع والفهرس لكلّ <strong>upvalue (قيمة ملتقَطة)</strong>. وقد شفّرنا ذلك باستخدام سلسلة من التعليمات
-شبه الزائفة (pseudo-instructions) تلي تعليمة <code>OP_CLOSURE</code> الأساسية -- أي بكمان عدد
+شبه الزائفة <span class="latin-unit" dir="ltr">(pseudo-instructions)</span> تلي تعليمة <code>OP_CLOSURE</code> الأساسية -- أي بكمان عدد
 متغيّر من المُعاملات. تعالج الآلة الافتراضية كل تلك البايتات الإضافية فور تفسير
 تعليمة <code>OP_CLOSURE</code>.</p>
 <p>هنا يكون منهجنا مختلفاً قليلاً، لأنّ الآلة الافتراضية ترى -- من منظورها -- كلّ تعليمة
@@ -163,7 +163,7 @@
 المُصرِّف <strong>lexeme (الوحدة المعجمية)</strong> الخاصّ برمز اسم الدالة إلى جدول الثوابت، فيحصل على فهرس
 في الجدول. ثم نُصدر تعليمة <code>OP_METHOD</code> بهذا الفهرس كمُعامل. هذا هو الاسم. ثم يبقى
 جسم الدالة:</p>
-<p>^code method-body (1 before, 1 after)</p>
+<p>^code method-body <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نستخدم طريقة <code>function()</code> المساعدة ذاتها التي كتبناها لتصريف إعلانات الطرق. فهذه
 الدالة المساعدة تُصرّف قائمة المعاملات التالية وجسم الدالة. ثم تُصدر الشيفرة
 اللازمة لإنشاء ObjClosure وتركه على قمة <strong>stack (المكدّس)</strong>. وفي الزمن التشغيل، ستجد
@@ -178,11 +178,11 @@
 لكنّنا -- للأسف -- ندعم الأصناف المحلية، لذا علينا معالجة تلك الحالة أيضاً.</p>
 </aside>
 <p>لا تخف. فالمُصرِّف يعرف <em>اسم</em> الصنف. يمكننا التقاطه مباشرةً بعد أن نستهلك رمزه.</p>
-<p>^code class-name (1 before, 1 after)</p>
+<p>^code class-name <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ونحن نعرف أنّ لا تصريح آخر بهذا الاسم يمكن أن يحجب الصنف. لذا نلجأ إلى الحلّ
 السهل. قبل أن نبدأ بربط الطرق، نُصدر الشيفرة اللازمة لإعادة تحميل الصنف على قمة
 المكدّس.</p>
-<p>^code load-class (2 before, 1 after)</p>
+<p>^code load-class <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>قبل تصريف جسم الصنف مباشرةً، <span name="load">نستدعي</span> <code>namedVariable()</code>.
 فهذه الدالة المساعدة تولّد شيفرة تُحمّل متغيّراً بالاسم المعطى على المكدّس. ثم نُصرّف
 الطرق.</p>
@@ -196,7 +196,7 @@
 <p>وهذا يعني أنّه عندما ننفّذ كلّ تعليمة <code>OP_METHOD</code>، يكون على قمة المكدّس إغلاق الدالة
 وفوقه مباشرةً الصنف. وبعد أن نبلغ نهاية الطرق، لا تعود نحتاج إلى الصنف، فنأمر
 الآلة الافتراضية بأن تُفرغه من المكدّس.</p>
-<p>^code pop-class (1 before, 1 after)</p>
+<p>^code pop-class <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وإذا جمعنا كلّ ذلك معاً، فهاهو مثال على إعلان صنف نلقيه على المُصرِّف:</p>
 <pre><code class="language-lox">class Brunch {
   bacon() {}
@@ -209,11 +209,11 @@
 <p>لم يبقَ أمامنا سوى تنفيذ الجزء الزمني لتلك التعليمة الجديدة <code>OP_METHOD</code>.</p>
 <h3 id="executing-method-declarations-تنفيذ-إعلانات-الطرق" dir="ltr">Executing method declarations <bdi dir="rtl">(تنفيذ إعلانات الطرق)</bdi></h3>
 <p>أولاً، نُعرّف <strong>opcode (رمز العملية)</strong>.</p>
-<p>^code method-op (1 before, 1 after)</p>
-<p>ونفكّها (disassemble) كما نفكّ التعليمات الأخرى ذات مُعاملات الثوابت النصّية.</p>
-<p>^code disassemble-method (2 before, 1 after)</p>
+<p>^code method-op <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
+<p>ونفكّها <span class="latin-unit" dir="ltr">(disassemble)</span> كما نفكّ التعليمات الأخرى ذات مُعاملات الثوابت النصّية.</p>
+<p>^code disassemble-method <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>وفي المفسّر أيضاً نضيف حالة جديدة.</p>
-<p>^code interpret-method (1 before, 1 after)</p>
+<p>^code interpret-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>هناك، نقرأ اسم الدالة من جدول الثوابت ونمرّره إلى هنا:</p>
 <p>^code define-method</p>
 <p>إغلاق الدالة موجود على قمة المكدّس، فوق الصنف الذي ستُربط إليه. نقرأ خانتَي
@@ -266,7 +266,7 @@ method(); // ?
 <p>ينبغي لهذا أن يطبع &quot;Jane&quot;، لذا يحتاج الكائن الذي تُعيده <code>.sayName</code> بطريقة ما إلى أن
 يتذكّر النسخة التي تمّ الوصول إليه منها، حين يُستدعى لاحقاً. وفي jlox، نفّذنا تلك
 &quot;الذاكرة&quot; باستخدام صنف البيئة (<code>Environment</code>) الموجود أصلاً في المُفسّر والمُخصَّص في
-الذاكرة (heap-allocated)، وكانت يتولّى كلّ تخزين المتغيّرات.</p>
+الذاكرة <span class="latin-unit" dir="ltr">(heap-allocated)</span>، وكانت يتولّى كلّ تخزين المتغيّرات.</p>
 <p>ولآلةنا الافتراضية التي تعمل بالبايتكود معمارية أعقد في تخزين الحالة. فـ
 <a href="/arabic-cs-library/book/crafting-interpreters/local-variables/index#representing-local-variables-%D8%AA%D9%85%D8%AB%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D8%BA%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9">المتغيّرات المحلية والمؤقّتة</a> تكون على المكدّس، و<a href="/arabic-cs-library/book/crafting-interpreters/global-variables/index#variable-declarations-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%BA%D9%8A%D8%B1%D8%A7%D8%AA">المتغيّرات
 العالميّة</a> في جدول تجزئة، والمتغيّرات في الإغلاقات تستخدم
@@ -282,28 +282,28 @@ method(); // ?
 تنفيذها للإلهام.</p>
 </aside>
 <p>وها هو نوع الكائن الجديد:</p>
-<p>^code obj-bound-method (2 before, 1 after)</p>
+<p>^code obj-bound-method <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>إنّه يغلّف المستقبِل وإغلاق الدالة معاً. ونوع المستقبِل هو <code>Value</code> رغم أنّ الدوال
 لا يمكن استدعاؤها إلا على نسخ <code>ObjInstance</code>. وبما أنّ الآلة الافتراضية لا تهتمّ
 بأيّ نوع من المستقبِل تملكه على أيّ حال، فإنّ استخدام <code>Value</code> يعني أننا لا نضطرّ إلى
 الاستمرار في تحويل المؤشر مجدداً إلى <code>Value</code> عند تمريره إلى دوال أكثر عمومية.</p>
-<p>البنية الجديدة تستلزم شيفرة التهيئة الاعتيادية (boilerplate) التي اعتدتَها الآن:
+<p>البنية الجديدة تستلزم شيفرة التهيئة الاعتيادية <span class="latin-unit" dir="ltr">(boilerplate)</span> التي اعتدتَها الآن:
 حالة جديدة في تعداد أنواع الكائنات:</p>
-<p>^code obj-type-bound-method (1 before, 1 after)</p>
-<p>وماكررو (macro) للتحقّق من نوع قيمة:</p>
-<p>^code is-bound-method (2 before, 1 after)</p>
+<p>^code obj-type-bound-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
+<p>وماكررو <span class="latin-unit" dir="ltr">(macro)</span> للتحقّق من نوع قيمة:</p>
+<p>^code is-bound-method <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>وماكررو آخر لتحويل القيمة إلى مؤشر <code>ObjBoundMethod</code>:</p>
-<p>^code as-bound-method (2 before, 1 after)</p>
+<p>^code as-bound-method <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>ودالة لإنشاء <code>ObjBoundMethod</code> جديد:</p>
-<p>^code new-bound-method-h (2 before, 1 after)</p>
+<p>^code new-bound-method-h <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>وتنفيذ تلك الدالة هنا:</p>
 <p>^code new-bound-method</p>
 <p>دالةٌ تشبه <strong>constructor (المُنشئ)</strong> تكتفي بتخزين الإغلاق والمستقبِل المعطَيين. وعندما
 لا تعود الدالة المربوطة محلّ ضروري، نحرّرها.</p>
-<p>^code free-bound-method (1 before, 1 after)</p>
+<p>^code free-bound-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تحمل الدالة المربوطة بضع مراجع، لكنها لا <em>تملكها</em>، لذا لا تحرّر شيئاً سوى نفسها.
 لكنّ تلك المراجع يتتبّعها جامع القمامة مع ذلك.</p>
-<p>^code blacken-bound-method (1 before, 1 after)</p>
+<p>^code blacken-bound-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وهذا <span name="trace">يضمن</span> أن مؤشّراً إلى دالة يُبقي المستقبِل في الذاكرة
 كي يتمكّن <code>this</code> من العثور على الكائن حين تستدعي ذلك المؤشّر لاحقاً. كما أنّنا
 نتتبّع إغلاق الدالة أيضاً.</p>
@@ -313,7 +313,7 @@ method(); // ?
 <code>ObjBoundMethod</code> يعتمد على ذلك يبدو لي مريباً بشكلٍ ما وضبابي.</p>
 </aside>
 <p>وآخر عملية تدعمها كلّ الكائنات هي الطباعة.</p>
-<p>^code print-bound-method (1 before, 1 after)</p>
+<p>^code print-bound-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>تطبع الدالة المربوطة تماماً بالطريقة نفسها التي تُطبع بها الدالة. فمن منظور
 المستخدم، الدالة المربوطة <em>هي</em> دالة. إنها كائن يستطيع استدعاؤه. ولا نكشف أنّ الآلة
 الافتراضية تنفّذ الطرق المربوطة باستخدام نوع كائن مختلف.</p>
@@ -332,7 +332,7 @@ method(); // ?
 العثور على حقل أو دالة بالاسم المعطى واستبدال قمة المكدّس بالخاصية التي تمّ الوصول
 إليها.</p>
 <p>يتعامل المفسّر مع الحقول بالفعل، لذا ببساطة نوسّع حالة <code>OP_GET_PROPERTY</code> بقسم آخر.</p>
-<p>^code get-method (5 before, 1 after)</p>
+<p>^code get-method <span class="latin-unit" dir="ltr">(5 before, 1 after)</span></p>
 <p>نُدرج هذا بعد شيفرة البحث عن حقل على نسخة المستقبِل. فالحقول لها الأسبقية على
 الطرق وتحجبها، لذا نبحث عن حقل أولاً. فإذا لم تكن لدى النسخة حقلٌ بالاسم المُعطى،
 فقد يكون الاسم يشير إلى دالة.</p>
@@ -368,7 +368,7 @@ var eggs = brunch.eggs;
 <p>الدالة المربوطة <em>هي</em> قيمة من الدرجة الأولى، لذا يمكن تخزينها في متغيّرات وتمريرها
 إلى طرق، والقيام بما يشبه سلوك &quot;القيم&quot; معها.</p>
 </aside>
-<p>^code call-bound-method (1 before, 1 after)</p>
+<p>^code call-bound-method <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نُخرج الإغلاق الخام من <code>ObjBoundMethod</code> من جديد، ونستخدم دالة <code>call()</code> القائمة
 للبدء في استدعاء ذلك الإغلاق بدفع CallFrame له إلى مكدّس الاستدعاءات. وهذا كلّ ما
 يلزم لتشغيل برنامج Lox هذا:</p>
@@ -387,18 +387,18 @@ scone.topping(&quot;berries&quot;, &quot;cream&quot;);
 <h2 id="this">this</h2>
 <p>السبب في احتفاظ الطرق المربوطة بالمستقبِل هو أن يتيسّر الوصول إليه داخل جسم الطريقة.
 وتكشف Lox عن مستقبِل الدالة عبر تعبيرات <code>this</code>. حان وقت لبعض الصياغة الجديدة. فالمُحلِّل
-اللساني (lexer) يتعامل بالفعل مع <code>this</code> كنوع رمز خاصّ، لذا فالخطوة الأولى هي توصيل
+اللساني <span class="latin-unit" dir="ltr">(lexer)</span> يتعامل بالفعل مع <code>this</code> كنوع رمز خاصّ، لذا فالخطوة الأولى هي توصيل
 ذلك الرمز في جدول التحليل.</p>
-<p>^code table-this (1 before, 1 after)</p>
+<p>^code table-this <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <aside name="this">
 <p>الشرطة السفلية في نهاية اسم دالة التحليل موجودة لأنّ <code>this</code> كلمة محجوزة في C++،
 ونحن ندعم تصريف clox بوصفها C++.</p>
 </aside>
-<p>عندما يصطدم <strong>parser (المحلّل)</strong> بـ <code>this</code> في الموضع السابقة (prefix position)، فإنّه
+<p>عندما يصطدم <strong>parser (المحلّل)</strong> بـ <code>this</code> في الموضع السابقة <span class="latin-unit" dir="ltr">(prefix position)</span>، فإنّه
 يفوّض إلى دالة تحليل جديدة.</p>
 <p>^code this</p>
 <p>سنطبّق في clox أسلوب التنفيذ ذاته الذي استخدمناه في jlox لتعبير <code>this</code>. نتعامل مع
-<code>this</code> كمتغيّر محلي نطاقه نحويّ (lexically scoped) تُهيَّأ قيمته بطريقة سحرية.
+<code>this</code> كمتغيّر محلي نطاقه نحويّ <span class="latin-unit" dir="ltr">(lexically scoped)</span> تُهيَّأ قيمته بطريقة سحرية.
 وتصريفه كمتغيّر محلي يعني أننا نحصل على كثير من السلوك مجاناً. وفي المقام الأوّل،
 الإغلاقات داخل دالة ما تشير إلى <code>this</code> ستفعل الشيء الصحيح وتلتقط المستقبِل في قيمة
 ملتقطَطة.</p>
@@ -409,7 +409,7 @@ scone.topping(&quot;berries&quot;, &quot;cream&quot;);
 نمرّر <code>false</code> لمنع ذلك.</p>
 <p>لا تهتمّ دالة <code>variable()</code> بأنّ لـ <code>this</code> نوع رمز خاصّاً وليس معرّفاً. فهي راضية عن
 معاملة المُعجم &quot;this&quot; كما لو كان اسم متغيّر، ثم تبحث عنه باستخدام آلية حَلّ النطاق
-(scope resolution) القائمة. وفي الوقت الحالي، سيفشل ذلك البحث لأنّنا لم نُعلن أبداً
+<span class="latin-unit" dir="ltr">(scope resolution)</span> القائمة. وفي الوقت الحالي، سيفشل ذلك البحث لأنّنا لم نُعلن أبداً
 متغيّراً اسمه &quot;this&quot;. حان وقت التفكير في المكان الذي ينبغي أن تعيش فيه قيمة
 المستقبِل في الذاكرة.</p>
 <p>على الأقلّ ما دامت لم تُلتقط من الإغلاقات، تخزّن clox كلّ متغيّر محلي على مكدّس الآلة
@@ -421,7 +421,7 @@ scone.topping(&quot;berries&quot;, &quot;cream&quot;);
 الحديث. أمّا بالنسبة لاستدعاءات <em>الطرق</em>، يمكننا إعادة توظيف تلك الخانة لتخزين
 المستقبِل. ستخزّن الخانة صفر النسخة التي يكون <code>this</code> مُربَطاً إليها. ولتصريف تعبيرات
 <code>this</code>، لا يحتاج المُصرِّف سوى أن يعطي الاسم الصحيح لذلك المتغيّر المحلي.</p>
-<p>^code slot-zero (1 before, 1 after)</p>
+<p>^code slot-zero <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نريد فعل ذلك للطرق فقط. فإعلانات الطرق لا تملك <code>this</code>. بل وإنّها <em>يجب ألا</em> تعلن
 متغيّراً باسم &quot;this&quot;، بحيث إن كتبت تعبير <code>this</code> داخل إعلان دالة يقع هو نفسه داخل
 دالة، فإنّ <code>this</code> يُحَلّ بشكل صحيح إلى مستقبِل الدالة الخارجية.</p>
@@ -439,17 +439,17 @@ Nested().method();
 </code></pre>
 <p>ينبغي لهذا البرنامج أن يطبع &quot;Nested instance&quot;. ولتحديد الاسم الذي نمنحه لخانة
 المكدّس صفر، يحتاج المُصرِّف إلى أن يعرف أهو يصرّف إعلان دالة عادية أم إعلان دالة
-هي دالة (method)، لذا نضيف حالة جديدة إلى تعداد <code>FunctionType</code> للتمييز بين
+هي دالة <span class="latin-unit" dir="ltr">(method)</span>، لذا نضيف حالة جديدة إلى تعداد <code>FunctionType</code> للتمييز بين
 الاثنتين.</p>
-<p>^code method-type-enum (1 before, 1 after)</p>
+<p>^code method-type-enum <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وحين نُصرّف دالة، نستخدم ذلك النوع.</p>
-<p>^code method-type (2 before, 1 after)</p>
+<p>^code method-type <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>الآن يمكننا تصريف الإشارات إلى المتغيّر الخاصّ &quot;this&quot; بشكل صحيح، وسيُصدر المُصرِّف
 تعليمات <code>OP_GET_LOCAL</code> المناسبة للوصول إليه. بل ويمكن للإغلاقات حتى أن تلتقط <code>this</code>
 وتخزّن المستقبِل في قيم ملتقَطة. بدعة حقاً.</p>
 <p>إلّا أنّ المستقبِل في الزمن التشغيل ليس فعلياً <em>في</em> خانة الصفر. فالمُفسّر لم يفي بعد
 بجزءه من الصفقة. وهنا هو الإصلاح:</p>
-<p>^code store-receiver (2 before, 2 after)</p>
+<p>^code store-receiver <span class="latin-unit" dir="ltr">(2 before, 2 after)</span></p>
 <p>عندما تُستدعى دالة، تحتوي قمة المكدّس على كلّ المُعاملات، وتحتها مباشرةً يقع إغلاق
 الدالة المستدعاة. وهناك تحديداً ستكون خانة الصفر في الـ CallFrame الجديد. وسطر
 الشيفرة هذا يُدخل المستقبِل في تلك الخانة. فمثلاً، إعطاءً على استدعاء دالة كهذا:</p>
@@ -478,13 +478,13 @@ fun notMethod() {
 النحوية المحيطة. وسيعمل ذلك، لكنه سيتطلّب منا تحريك قطعة كبيرة من الشيفرة، لأنّ
 الشيفرة المسؤولة عن حَلّ متغيّر تتعامل ضمنياً مع الوصول على المستوى العام إن لم
 يُعثر على أيّ تصريح.</p>
-<p>في الفصل التالي، سنحتاج إلى معلومات عن أقرب صنف مُحيط (enclosing). ولو كان لدينا
+<p>في الفصل التالي، سنحتاج إلى معلومات عن أقرب صنف مُحيط <span class="latin-unit" dir="ltr">(enclosing)</span>. ولو كان لدينا
 ذلك، لاستطعنا استخدامه هنا لتحديد ما إذا كنّا داخل دالة. لذا فالأمر أيسر لنا في
 المستقبل إذا وضعنا تلك الآلية في موضعها الآن.</p>
-<p>^code current-class (1 before, 2 after)</p>
+<p>^code current-class <span class="latin-unit" dir="ltr">(1 before, 2 after)</span></p>
 <p>يشير متغيّر الوحدة هذا إلى بنية تمثّل الصنف الحالي، وهو أعمق صنف تجري تصريفه.
 ويبدو النوع الجديد كالتالي:</p>
-<p>^code class-compiler-struct (1 before, 2 after)</p>
+<p>^code class-compiler-struct <span class="latin-unit" dir="ltr">(1 before, 2 after)</span></p>
 <p>لا نخزّن حالياً سوى مؤشر إلى <code>ClassCompiler</code> الخاصّ بالصنف المُحيط، إن وُجد. فتعشيش
 إعلان صنف داخل دالة في صنف آخر أمرٌ غير شائع، لكنّ Lox تدعمه. تماماً كما هو الحال
 مع بنية <code>Compiler</code>، يعني هذا أنّ <code>ClassCompiler</code> يشكّل <strong>linked list (قائمة مرتبطة)</strong>
@@ -492,15 +492,15 @@ fun notMethod() {
 <p>إن لم نكن داخل أيّ إعلان صنف إطلاقاً، فإنّ متغيّر الوحدة <code>currentClass</code> يساوي
 <code>NULL</code>. وعندما يبدأ المُصرِّف بتصريف صنف، يدفع <code>ClassCompiler</code> جديداً إلى ذلك
 المكدّس المرتبط الضمني.</p>
-<p>^code create-class-compiler (2 before, 1 after)</p>
+<p>^code create-class-compiler <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>تعيش ذاكرة بنية <code>ClassCompiler</code> على مكدّس C مباشرةً، وهي قدرةٌ مفيدة نحصل عليها
-بكتابة مُصرِّفنا بأسلوب التحليل النازل التعاودي (recursive descent). وفي نهاية جسم الصنف،
+بكتابة مُصرِّفنا بأسلوب التحليل النازل التعاودي <span class="latin-unit" dir="ltr">(recursive descent)</span>. وفي نهاية جسم الصنف،
 نُفرغ ذلك المُصرِّف من المكدّس ونعيد المُحيط.</p>
-<p>^code pop-enclosing (1 before, 1 after)</p>
+<p>^code pop-enclosing <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>عندما ينتهي جسم صنف خارجيّ، سيكون <code>enclosing</code> يساوي <code>NULL</code>، لذا فإنّ هذا يُعيد
 <code>currentClass</code> إلى <code>NULL</code>. إذن، لمعرفة ما إذا كنّا داخل صنف -- وبالتالي داخل دالة
 -- يكفي أن نفحص متغيّر الوحدة ذاك.</p>
-<p>^code this-outside-class (1 before, 1 after)</p>
+<p>^code this-outside-class <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ومع ذلك، أصبح <code>this</code> خارج الصنف ممنوعاً بشكل صحيح. الآن تصبح طرقنا تشبه فعلاً
 <em>الطرق</em> بالمعنى الكائني. فالوصول إلى المستقبِل يتيح لها التأثير في النسخة التي
 استدعيتَ الدالة عليها. إننا نقترب من الهدف!</p>
@@ -547,7 +547,7 @@ fun notMethod() {
 الخاصة. وسنمرّ عليها بالترتيب.</p>
 <h3 id="invoking-initializers-استدعاء-المهيئات" dir="ltr">Invoking initializers <bdi dir="rtl">(استدعاء المُهيّئات)</bdi></h3>
 <p>أولاً، استدعاء <code>init()</code> تلقائياً على النسخ الجديدة:</p>
-<p>^code call-init (1 before, 1 after)</p>
+<p>^code call-init <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>بعد أن يخصيص الجزء الزمني النسخة الجديدة، نبحث عن دالة <code>init()</code> على الصنف. فإذا
 وجدناها، نبدأ استدعاءً لها. وهذا يدفع CallFrame جديداً لإغلاق المُهيّئ إلى مكدّس
 الاستدعاءات. لنقل إنّنا نشغّل هذا البرنامج:</p>
@@ -565,27 +565,27 @@ CallFrame الجديد لدالة <code>init()</code> يتشارك تلك الن
 <p>لا تشترط Lox على الصنف أن يعرّف مُهيّئاً. فإن كان محذوفاً، يُعيد الجزء الزمني ببساطة
 النسخة الجديدة غير المُهيّأة. لكن، إن لم تكن هناك دالة <code>init()</code>، فلا معنى أصلاً
 لتمرير مُعاملات إلى الصنف عند إنشاء النسخة. ونجعل ذلك خطأً.</p>
-<p>^code no-init-arity-error (1 before, 1 after)</p>
+<p>^code no-init-arity-error <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وحين يقدّم الصنف <em>مُهيّئاً فعلاً</em>، نحتاج أيضاً إلى التأكّد من أنّ عدد المُعاملات
-المُمرَّرة يطابق عدد مُعاملات (arity) المُهيّئ. ولحسن الحظ، تفعل الدالة <code>call()</code>
+المُمرَّرة يطابق عدد مُعاملات <span class="latin-unit" dir="ltr">(arity)</span> المُهيّئ. ولحسن الحظ، تفعل الدالة <code>call()</code>
 المساعدة ذلك بالنسبة لنا بالفعل.</p>
 <p>لاستدعاء المُهيّئ، يبحث الجزء الزمني عن دالة <code>init()</code> بالاسم. ونريد ذلك سريعاً لأنّه
 يحدث في كلّ مرّة تُنشأ فيها نسخة. وهذا يعني أنّه من المفيد أن نستفيد من تداخل
-السسلاسل (string interning) الذي نفّذناه بالفعل. ولتحقيق ذلك، تُنشئ الآلة الافتراضية
+السسلاسل <span class="latin-unit" dir="ltr">(string interning)</span> الذي نفّذناه بالفعل. ولتحقيق ذلك، تُنشئ الآلة الافتراضية
 كائن <code>ObjString</code> للسلسلة &quot;init&quot; وتعيد استخدامه. وتعيش السلسلة في بنية الآلة
 الافتراضية نفسها.</p>
-<p>^code vm-init-string (1 before, 1 after)</p>
+<p>^code vm-init-string <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نُنشئ السلسلة ونُدخلها في جدول السلاسل عند إقلاع الآلة الافتراضية.</p>
-<p>^code init-init-string (1 before, 2 after)</p>
-<p>نريدها أن تبقى، لذا يعتبرها جامع القمامة جذراً (root).</p>
-<p>^code mark-init-string (1 before, 1 after)</p>
+<p>^code init-init-string <span class="latin-unit" dir="ltr">(1 before, 2 after)</span></p>
+<p>نريدها أن تبقى، لذا يعتبرها جامع القمامة جذراً <span class="latin-unit" dir="ltr">(root)</span>.</p>
+<p>^code mark-init-string <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>انظر بتمعّن. هل ترى أيّ خلل في الأفق؟ لا؟ إنه خللٌ خفيّ. فجامع القمامة صار يقرأ
 <code>vm.initString</code>. تتم تهيئة ذلك الحقل من نتيجة استدعاء <code>copyString()</code>. لكن نسخ سلسلة
 يُخصص ذاكرة، وهو ما قد يُطلق جامع القمامة. فإن عمل الجامع في أسوأ توقيت ممكن، لقرأ
 <code>vm.initString</code> قبل أن تتم تهيئته. لذا، أوّلاً، نُصفّر الحقل.</p>
-<p>^code null-init-string (2 before, 2 after)</p>
+<p>^code null-init-string <span class="latin-unit" dir="ltr">(2 before, 2 after)</span></p>
 <p>ونُصفّر المؤشّر عند إيقاف الآلة الافتراضية، لأنّ السطر التالي سيحرّره.</p>
-<p>^code clear-init-string (1 before, 1 after)</p>
+<p>^code clear-init-string <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>حسناً، هذا يتيح لنا استدعاء المُهيّئات.</p>
 <h3 id="initializer-return-values-قيم-الإرجاع-في-المهيئات" dir="ltr">Initializer return values <bdi dir="rtl">(قيم الإرجاع في المُهيّئات)</bdi></h3>
 <p>الخطوة التالية هي ضمان أنّ إنشاء نسخة من صنف له مُهيّئ يُعيد دائماً النسخة الجديدة،
@@ -599,12 +599,12 @@ CallFrame الجديد لدالة <code>init()</code> يتشارك تلك الن
 نهاية الجسم لإعادة <code>this</code> من الدالة بدلاً من <code>nil</code> الضمنية التي تُعيدها معظم الدوال.
 وللانجام بذلك، يحتاج المُصرِّف إلى أن يعرف فعلاً متى يكون يصرّف مُهيّئاً. ونكتشف ذلك
 بفحص ما إذا كان اسم الدالة التي نُصرّفها هو &quot;init&quot;.</p>
-<p>^code initializer-name (1 before, 1 after)</p>
+<p>^code initializer-name <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>نُعرّف نوع دالة جديداً للتمييز بين المُهيّئات وبقية الطرق.</p>
-<p>^code initializer-type-enum (1 before, 1 after)</p>
+<p>^code initializer-type-enum <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>وكلّما أصدر المُصرِّف الإرجاع الضمني في نهاية الجسم، نفحص النوع لنقرّر ما إذا كنا
 نُدرج السلوك الخاصّ بالمُهيّئات.</p>
-<p>^code return-this (1 before, 1 after)</p>
+<p>^code return-this <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>في المُهيّئ، بدلاً من دفع <code>nil</code> إلى المكدّس قبل الإرجاع، نُحمّل خانة الصفر التي
 تحتوي النسخة. ودالة <code>emitReturn()</code> هذه تُستدعى أيضاً عند تصريف تعليمة <code>return</code>
 بلا قيمة، لذا فإنّ هذا يتعامل أيضاً بشكل صحيح مع الحالات التي يُرجع فيها المستخدم
@@ -613,7 +613,7 @@ CallFrame الجديد لدالة <code>init()</code> يتشارك تلك الن
 <p>الخطوة الأخيرة، وهي آخر بند في قائمة مزايا المُهيّئات الخاصّة، هي جعل محاولة إعادة
 شيء <em>آخر</em> من المُهيّئ خطأً. والآن بعد أن يتتبّع المُصرِّف نوع الدالة، أصبح هذا
 بسيطاً ومباشراً.</p>
-<p>^code return-from-init (3 before, 1 after)</p>
+<p>^code return-from-init <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>نُبلّغ عن خطأ إن كانت تعليمة <code>return</code> في مُهيّئ تحمل قيمة. ومع ذلك، فإنّنا نُصرّف
 القيمة بعدها على أيّ حال كي لا يتشتّت المُصرِّف بسبب التعبير اللاحق ولا يُبلّغ عن
 كومة من الأخطاء المتسلسلة.</p>
@@ -668,11 +668,11 @@ maker.brew();
 <p>ومن أكبر مصادر استنزاف الأداء في مُفسّر بايتكود، التكلفة الإضافية لفكّ ترميز كل تعليمة
 وتوجيهها. ودمج عدة تعليمات في تعليمة واحدة يلغي بعضاً من ذلك.</p>
 <p>أمّا التحدّي فهو تحديد التسلسلات <em>التي</em> شائعة بما يكفي للاستفادة من هذا التحسين. فكل
-تعليمة فائقة جديدة تحجز رمز عملية (opcode) لاستخدامها الخاص، وعدد تلك الرموز محدود.
+تعليمة فائقة جديدة تحجز رمز عملية <span class="latin-unit" dir="ltr">(opcode)</span> لاستخدامها الخاص، وعدد تلك الرموز محدود.
 فإذا أضفت الكثير منها، فإنّك ستحتاج ترميزاً أكبر لرموز العمليات، وهو ما يزيد حجم
 الشيفرة ويجعل فكّ ترميز <em>كل</em> التعليمات أبطأ.</p>
 </aside>
-<p>^code parse-call (3 before, 1 after)</p>
+<p>^code parse-call <span class="latin-unit" dir="ltr">(3 before, 1 after)</span></p>
 <p>بعد أن يكون المُصرِّف قد صرّف اسم الخاصية، نبحث عن قوس أيسر. فإذا طابقناه، فإنّنا
 ننتقل إلى مسار شيفرة جديد. هناك، نُصرّف قائمة المُعاملات تماماً كما نفعل عند تصريف
 تعبير استدعاء. ثم نُصدر تعليمة <code>OP_INVOKE</code> جديدة واحدة. وهي تأخذ مُعاملَين:</p>
@@ -686,14 +686,14 @@ maker.brew();
 </ol>
 <p>بعبارة أخرى، تُدمج هذه التعليمة الواحدة مُعاملي تعليمتَي <code>OP_GET_PROPERTY</code> و<code>OP_CALL</code>
 التي تحلّ محلّهما، بذلك الترتيب. إنها بالفعل اندماج لهاتين التعليمتين. لنُعرّفها.</p>
-<p>^code invoke-op (1 before, 1 after)</p>
+<p>^code invoke-op <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>ونضيفها إلى <strong>disassembler (المفكّك)</strong>:</p>
-<p>^code disassemble-invoke (2 before, 1 after)</p>
+<p>^code disassemble-invoke <span class="latin-unit" dir="ltr">(2 before, 1 after)</span></p>
 <p>هذه صيغة تعليمات جديدة خاصّة، لذا تحتاج منطق تفكيك مخصّصاً قليلاً.</p>
 <p>^code invoke-instruction</p>
 <p>نقرأ المُعاملَين ثم نطبع اسم الدالة وعدد المُعاملات معاً. أمّا في حلقة توجيه
 البايتكود داخل المفسّر فهناك يبدأ العمل الحقيقي.</p>
-<p>^code interpret-invoke (1 before, 1 after)</p>
+<p>^code interpret-invoke <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>معظم العمل يجري في <code>invoke()</code>، وسنصل إليها. هنا، نبحث عن اسم الدالة من المُعامل
 الأول ثم نقرأ مُعامل عدد المُعاملات. ثم نسلّم الأمر إلى <code>invoke()</code> للقيام بالعمل
 الثقيل. وتُعيد تلك الدالة <code>true</code> إذا نجح الاستدعاء. وكالمعتاد، تعني القيمة <code>false</code>
@@ -708,7 +708,7 @@ maker.brew();
 <p>لكنّ هذا يفترض بطبيعة الحال أن الكائن <em>نسخة</em>. تماماً كما في تعليمات
 <code>OP_GET_PROPERTY</code>، نحتاج أيضاً إلى معالجة الحالة التي يحاول فيها المستخدم خطأً
 استدعاء دالة على قيمة من نوع خاطئ.</p>
-<p>^code invoke-check-type (1 before, 1 after)</p>
+<p>^code invoke-check-type <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p><span name="helper">هذا</span> خطأ في الزمن التشغيل، لذا نُبلّغ عنه ونخرج. وإلا
 فإنّنا نأخذ صنف النسخة وننتقل إلى دالة المحتوى المحلية الجديدة الأخرى:</p>
 <aside name="helper">
@@ -730,7 +730,7 @@ name="juggle">لعب</span> أيّ شيء على المكدّس. فالمستق�
 </aside>
 <p>إن شغّلتَ الآلة الافتراضية ونفّذتَ برنامجاً صغيراً يستدعي الطرق الآن، فينبغي أن ترى
 السلوك نفسه تماماً كما كان. لكن، إن أحسنا عملنا، فينبغي أن يكون <em>الأداء</em> قد تحسّن
-كثيراً. فقد كتبتُ معياراً تجريبياً صغيراً (microbenchmark) ينفّذ دفعةً من 10,000
+كثيراً. فقد كتبتُ معياراً تجريبياً صغيراً <span class="latin-unit" dir="ltr">(microbenchmark)</span> ينفّذ دفعةً من 10,000
 استدعاء دالة. ثم يختبر كم دفعةً يستطيع تنفيذها في 10 ثوانٍ. على حاسوبي، وبدون تعليمة
 <code>OP_INVOKE</code> الجديدة، أنجز 1,089 دفعة. ومع هذا التحسين الجديد، أنجز 8,324 دفعة في
 الوقت نفسه. هذا <em>أسرع 7.6 مرّات</em>، وهو تحسّن هائل حين يأتي إلى تحسين لغات البرمجة.</p>
@@ -772,7 +772,7 @@ oops.field();
 </aside>
 <p>في وقت سابق، حين نفّذنا <code>OP_GET_PROPERTY</code>، تعاملنا مع كلٍّ من وصول الحقول ووصول
 الطرق. ولتسحق هذا الخلل الجديد، علينا فعل الشيء ذاته مع <code>OP_INVOKE</code>.</p>
-<p>^code invoke-field (1 before, 1 after)</p>
+<p>^code invoke-field <span class="latin-unit" dir="ltr">(1 before, 1 after)</span></p>
 <p>الإصلاح بسيط تماماً. فقبل البحث عن دالة على صنف النسخة، نبحث عن حقل بالاسم نفسه.
 وإذا وجدنا حقلاً، فإنّنا نخزّنه على المكدّس مكان المستقبِل، <em>تحت</em> قائمة المُعاملات.
 وهذا هو سلوك <code>OP_GET_PROPERTY</code>، لأنّ تلك التعليمة تُنفَّذ قبل أن تُقيَّم قائمة
@@ -819,7 +819,7 @@ oops.field();
 وقِس فرق الأداء.</p>
 </li>
 <li>
-<p>في لغة مُنمَّطة ديناميكياً مثل Lox، قد يستدعي موقع استدعاء واحد (callsite) تشكيلة
+<p>في لغة مُنمَّطة ديناميكياً مثل Lox، قد يستدعي موقع استدعاء واحد <span class="latin-unit" dir="ltr">(callsite)</span> تشكيلة
 متنوّعة من الطرق على عدد من الأصناف طوال تنفيذ البرنامج. ومع ذلك، في الممارسة
 العملية، يكون موقع الاستدعاء في معظم الأوقات يستدعي الدالة نفسها بالضبط على
 الصنف نفسه طوال مدة التشغيل. ومعظم الاستدعاءات ليست متعدّدة الأشكال فعلياً حتى لو
@@ -840,20 +840,20 @@ oops.field();
 <div class="design-note">
 <h2 id="design-note-novelty-budget-ملاحظة-تصميم-ميزانية-الغرابة" dir="ltr">Design Note: Novelty Budget <bdi dir="rtl">(ملاحظة تصميم: ميزانية الغرابة)</bdi></h2>
 <p>لا أزالتُ إلى الحين ذاكرتي أول مرة كتبتُ فيها برنامج BASIC صغيراً على TRS-80 وجعلتُ
-حاسوباً يفعل شيئاً لم يكن يفعله من قبل. بدا ذلك كأنّه قوّة خارقة (superpower). في أول
+حاسوباً يفعل شيئاً لم يكن يفعله من قبل. بدا ذلك كأنّه قوّة خارقة <span class="latin-unit" dir="ltr">(superpower)</span>. في أول
 مرة جَمعتُ منها قدراً ضئيلاً من محلّل ومفسّر بما يكفي لأكتب برنامجاً صغيراً <em>بلغتي
 الخاصة</em> يجعل حاسوباً يفعل شيئاً ما، كان ذلك كأنّه نوعٌ ما من قوّة خارقة فوق‑الترتيب
-(meta-superpower). كان شعوراً رائعاً ولا يزال كذلك.</p>
+<span class="latin-unit" dir="ltr">(meta-superpower)</span>. كان شعوراً رائعاً ولا يزال كذلك.</p>
 <p>أدركتُ أنّ بوسعتي تصميم لغة تبدو وتصرّف كما أختار. بدا ذلك كأنّي ذهبت طوال حياتي إلى
 مدرسة خاصة تشترط زياً موحّداً، ثم انتقلتُ في يوم ما إلى مدرسة عامة أستطيع فيها أن
 ألبس ما أريد. هل لا أحتاج أقواساً معقوفة للكتل؟ هل يمكنني استعمال شيء غير علامة
 المساواة للإسناد؟ هل يمكنني إنشاء كائنات بلا أصناف؟ وراثة متعدّدة <em>و</em> توصيفات
-متعدّدة (multimethods)؟ لغة ديناميكية تحمّل التحميل الزائد (overload) بشكل ساكن
-بحسب العدّية (arity)؟</p>
+متعدّدة <span class="latin-unit" dir="ltr">(multimethods)</span>؟ لغة ديناميكية تحمّل التحميل الزائد <span class="latin-unit" dir="ltr">(overload)</span> بشكل ساكن
+بحسب العدّية <span class="latin-unit" dir="ltr">(arity)</span>؟</p>
 <p>طبيعياً، أخذتُ تلك الحرية وانطلقتُ بها. فجمعتُ أغرب قرارات تصميم اللغة وأكثرها
-اعتباطية. فواصل مائلة (apostrophes) بدل الأقواس المعقوفة في الأنواع العامة
-(generics). لا فواصل بين
-المُعاملات. وحَلّ التحميل الزائد (overload resolution) الذي يمكن أن يفشل في الزمن
+اعتباطية. فواصل مائلة <span class="latin-unit" dir="ltr">(apostrophes)</span> بدل الأقواس المعقوفة في الأنواع العامة
+<span class="latin-unit" dir="ltr">(generics)</span>. لا فواصل بين
+المُعاملات. وحَلّ التحميل الزائد <span class="latin-unit" dir="ltr">(overload resolution)</span> الذي يمكن أن يفشل في الزمن
 التشغيل. وقد فعلتُ الأشياء بشكل مختلف لمجرّد أن تختلف.</p>
 <p>هذه تجربة ممتعة جداً أنصح بها بشدّة. فنحن بحاجة إلى المزيد من لغات البرمجة الغريبة
 والمتقدّمة. وأريد أن أرى المزيد من لغات الفنّ. ولا أزال أحياناً أصنع لغات تجريبية
@@ -868,7 +868,7 @@ oops.field();
 من قوة اللغة بأقلّ قدر ممكن من التعلّم المطلوب.</p>
 <p>أحد المناهج الطبيعية هو <em>البساطة</em>. فكلّما قلّت المفاهيم والميزات في لغتك، قلّ الحجم
 الإجمالي للأشياء التي يجب تعلّمها. وهذه إحدى الأسباب التي تجعل لغات البرمجة النصية
-المتحرّكة (scripting) <span name="dynamic">الصغيرة</span> تجد نجاحاً غالباً رغم
+المتحرّكة <span class="latin-unit" dir="ltr">(scripting)</span> <span name="dynamic">الصغيرة</span> تجد نجاحاً غالباً رغم
 أنّها ليست قوية كاللغات الصناعية الكبيرة -- فهي أسهل في البداية، وبعد أن تستقرّ في عقل
 أحدهم يريد المستخدم أن يواصل استخدامها.</p>
 <aside name="dynamic">
@@ -913,13 +913,13 @@ oops.field();
 الأقواس المعقوفة بفاصل كتل آخر من المرجّح جداً ألّا يضيف قوة حقيقية تُذكر للغة، لكنه
 يستهلك بعضاً من الغرابة. ومن الصعب على اختلافات الصياغة أن تُبرّر تكلفتها.</p>
 <p>ومن الجهة الأخرى، للدلالات الجديدة أن ترفع قوة اللغة إلى حدٍّ كبير. فالتوصيفات
-متعدّدة (multimethods)، والخلطات (mixins)، والسمات (traits)، والانعكاس
-(reflection)، والأنواع التبعية (dependent types)، والبرمجة التبليغية في الزمن
-التشغيل (runtime metaprogramming)، وغيرها، ترفع جميعاً إلى حدٍّ كبير ما يستطيع
+متعدّدة <span class="latin-unit" dir="ltr">(multimethods)</span>، والخلطات <span class="latin-unit" dir="ltr">(mixins)</span>، والسمات <span class="latin-unit" dir="ltr">(traits)</span>، والانعكاس
+<span class="latin-unit" dir="ltr">(reflection)</span>، والأنواع التبعية <span class="latin-unit" dir="ltr">(dependent types)</span>، والبرمجة التبليغية في الزمن
+التشغيل <span class="latin-unit" dir="ltr">(runtime metaprogramming)</span>، وغيرها، ترفع جميعاً إلى حدٍّ كبير ما يستطيع
 المستخدم فعله باللغة.</p>
 <p>وللأسف، ليس كونك محافظاً على هذا النحو ممتعاً بقدر تغيير كلّ شيء. لكنّ الأمر متروك
 لك أن تقرّر ما إذا كنت تريد مطاردة النجاح السائد من الأساس. فليس علينا جميعاً أن
-نكون فرقاً بوب ملائمة للإذاعة. إن أردتَ أن تكون لغتك مثل الجاز الحرّ أو موسيقى الدرون المعدنية (drone metal)، وكانك راضٍ عن حجم جمهور أصغر بالنسبة (لكن على الأرجح أكثر ولاءً)، فامضِ
+نكون فرقاً بوب ملائمة للإذاعة. إن أردتَ أن تكون لغتك مثل الجاز الحرّ أو موسيقى الدرون المعدنية <span class="latin-unit" dir="ltr">(drone metal)</span>، وكانك راضٍ عن حجم جمهور أصغر بالنسبة (لكن على الأرجح أكثر ولاءً)، فامضِ
 فيها.</p>
 </div>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/crafting-interpreters-methods-and-initializers--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/crafting-interpreters/classes-and-instances/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Classes and Instances (الأصناف والنسخ)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/crafting-interpreters/inheritance/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Inheritance (الوراثة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
@@ -928,7 +928,7 @@ oops.field();
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -936,8 +936,8 @@ oops.field();
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

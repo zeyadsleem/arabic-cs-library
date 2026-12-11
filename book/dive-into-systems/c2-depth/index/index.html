@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="2. A Deeper Dive Into C (غوص أعمق في البرمجة بلغة C) — 2. غوص أعمق في برمجة C"/><!----><title>2. A Deeper Dive Into C (غوص أعمق في البرمجة بلغة C) | الغوص في الأنظمة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -134,10 +134,10 @@
 <p>عند إطلاق program جديد، يخصّص نظام التشغيل فضاء addresses الـ program الجديد. ويمثّل <strong>address space (فضاء العناوين)</strong> في الـ program (أو فضاء الذاكرة) مواقع التخزين لكل ما يحتاجه في تنفيذه، أي تخزين تعليماته وبياناته. ويمكن تصوّر فضاء addresses الـ program كـ array من الـ bytes القابلة للعنونة؛ ويخزّن كل address مستخدم في فضاء addresses الـ program كل instruction program أو value data أو جزءاً منها (أو بعض الحالة الإضافية اللازمة لتنفيذ البرنامج).</p>
 <p>يُقسَّم فضاء memory الـ program إلى عدة أجزاء، يُستخدم كل منها لتخزين type مختلف من الكيانات في فضاء addresses العملية. ويوضّح <a href="#FigMemParts">الشكل 1</a> أجزاء فضاء memory الـ program.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c2-depth-0-memparts.webp" alt="أجزاء memory الـ program مرتَّبة في فضاء addresses الـ program. وفي الأعلى (العناوين الأقرب إلى 0) توجد مناطق لنظام التشغيل، وcode (الشيفرة) (التعليمات)، وdata (البيانات) (المتغيّرات العامة)، والـ heap (الذاكرة المخصَّصة ديناميكياً). وفي الطرف الآخر من فضاء الـ addresses (العنوان الأقصى)، يخزّن المكدّس المتغيّرات المحلية ومعاملات الـ functions." id="FigMemParts"> الشكل 1. أجزاء فضاء addresses الـ program.</p>
-<p>يُحجز أعلى memory الـ program لاستخدام نظام التشغيل، أما الأجزاء المتبقية فهي قابلة للاستخدام من الـ program قيد التشغيل. وتُخزَّن instructions الـ program في قسم <em>الـ code</em> (code) من <strong>memory (الذاكرة)</strong>. فمثلاً، يخزّن الـ program المذكور أعلاه instructions الـ functions <code>main</code> و<code>max</code> و<code>change</code> في هذه المنطقة من الـ memory.</p>
+<p>يُحجز أعلى memory الـ program لاستخدام نظام التشغيل، أما الأجزاء المتبقية فهي قابلة للاستخدام من الـ program قيد التشغيل. وتُخزَّن instructions الـ program في قسم <em>الـ code</em> <span class="latin-unit" dir="ltr">(code)</span> من <strong>memory (الذاكرة)</strong>. فمثلاً، يخزّن الـ program المذكور أعلاه instructions الـ functions <code>main</code> و<code>max</code> و<code>change</code> في هذه المنطقة من الـ memory.</p>
 <p>تقع المتغيّرات المحلية والوسائط في الجزء المخصص للمكدّس (<em>stack</em>). ولأن مقدار مساحة المكدّس ينمو ويتقلص على مدار تنفيذ الـ program مع استدعاء الـ functions والعودة منها، يُخصَّص جزء المكدّس من الـ memory عادةً قرب أسفل الـ memory (عند أعلى عناوين الذاكرة) لإتاحة مساحة له للتغير. ولا توجد مساحة تخزين المكدّس للمتغيّرات المحلية والوسائط إلا عندما تكون الـ function نشطة (ضمن إطار المكدّس الخاص بتنشيط الدالة على المكدّس).</p>
-<p>تُخزَّن المتغيّرات العامة في قسم <em>الـ data</em> (data). وخلافاً للمكدّس، لا تنمو منطقة الـ data ولا تتقلص — إذ تبقى مساحة تخزين المتغيّرات العامة طوال تشغيل الـ program.</p>
-<p>وأخيراً، يمثّل جزء <em>الـ heap</em> (heap) من الـ memory الجزء المرتبط بالتخصيص الديناميكي للـ memory في فضاء addresses الـ program. وتقع الـ heap عادةً بعيداً عن memory المكدّس، وتنمو نحو addresses أعلى كلما خصّص الـ program قيد التشغيل مساحة أكبر ديناميكياً.</p>
+<p>تُخزَّن المتغيّرات العامة في قسم <em>الـ data</em> <span class="latin-unit" dir="ltr">(data)</span>. وخلافاً للمكدّس، لا تنمو منطقة الـ data ولا تتقلص — إذ تبقى مساحة تخزين المتغيّرات العامة طوال تشغيل الـ program.</p>
+<p>وأخيراً، يمثّل جزء <em>الـ heap</em> <span class="latin-unit" dir="ltr">(heap)</span> من الـ memory الجزء المرتبط بالتخصيص الديناميكي للـ memory في فضاء addresses الـ program. وتقع الـ heap عادةً بعيداً عن memory المكدّس، وتنمو نحو addresses أعلى كلما خصّص الـ program قيد التشغيل مساحة أكبر ديناميكياً.</p>
 <p>توفّر متغيّرات المؤشّرات في C مستوى من الإحالة غير المباشرة إلى الوصول إلى memory الـ program. وبفهم كيفية استخدام متغيّرات المؤشّرات، يستطيع المبرمج كتابة programs C قوية وفعّالة معاً. فمثلاً، يستطيع مبرمج C من خلال متغيّرات المؤشّرات أن:</p>
 <ul>
 <li>ينفّذ functions يمكن لوسائطها تعديل values في frame مكدّس المستدعي</li>
@@ -409,7 +409,7 @@ d_array = <span class="hljs-built_in">malloc</span>(<span class="hljs-keyword">s
 <tr>
 <td>d_array</td>
 <td>address أساس الـ array في الـ memory</td>
-<td>مؤشّر int (int *)</td>
+<td>مؤشّر int <span class="latin-unit" dir="ltr">(int *)</span></td>
 </tr>
 </tbody>
 </table>
@@ -433,7 +433,7 @@ d_array = <span class="hljs-literal">NULL</span>;
 <p>إدارة memory الـ heap، malloc وfree</p>
 <p>تنفّذ مكتبة C القياسية الدالتين <code>malloc</code> و<code>free</code>، اللتين تمثّلان الواجهة البرمجية لمدير memory الـ heap فيها. وعند استدعائها، تحتاج <code>malloc</code> إلى إيجاد قطعة متجاورة من مساحة memory الـ heap غير المخصَّصة يمكنها تلبية حجم الطلب. ويحتفظ مدير memory الـ heap بـ <strong>free list (قائمة حرة)</strong> من <strong>extents (امتدادات)</strong> memory الـ heap غير المخصَّصة، حيث يحدد كل امتداد address البداية وحجم قطعة متجاورة غير مخصَّصة من مساحة الـ heap.</p>
 <p>تكون memory الـ heap كلها في البداية فارغة، أي أن القائمة الحرة تحتوي على امتداد واحد يتألف من منطقة الـ heap بأكملها. وبعد أن يُجري الـ program بعض الاستدعاءات لـ <code>malloc</code> و<code>free</code> قد تصبح memory الـ heap <strong>fragmented (مفتّتة)</strong>، أي توجد قطع من مساحة heap حرة متخللة بين قطع من مساحة heap مخصَّصة. ويحتفظ مدير memory الـ heap عادةً بقوائم لمجالات مختلفة من أحجام مساحة الـ heap لتمكين البحث السريع عن امتداد حر بحجم معيّن. وبالإضافة إلى ذلك، ينفّذ سياسة أو أكثر للاختيار من بين امتدادات حرة متعددة يمكن استخدامها لتلبية طلب.</p>
-<p>قد تبدو الـ function <code>free</code> غريبة لأنها لا تتوقع استلام إلا address مساحة الـ heap المطلوب تحريرها دون الحاجة إلى حجم مساحة الـ heap المطلوب تحريرها عند ذلك الـ address. والسبب أن <code>malloc</code> لا تخصّص bytes الـ memory المطلوبة فحسب، بل تخصّص أيضاً بضع bytes إضافية قبل القطعة المخصَّصة لتخزين struct ترويسة (header). وتخزّن الترويسة data وصفية عن قطعة مساحة الـ heap المخصَّصة، مثل الحجم. ونتيجةً لذلك، لا يحتاج استدعاء <code>free</code> إلى تمرير إلا address memory الـ heap المطلوب تحريرها. ويستطيع تنفيذ <code>free</code> الحصول على حجم الـ memory المطلوب تحريرها من معلومات الترويسة الموجودة في الـ memory قبل الـ address الممرَّر إلى <code>free</code> مباشرة.</p>
+<p>قد تبدو الـ function <code>free</code> غريبة لأنها لا تتوقع استلام إلا address مساحة الـ heap المطلوب تحريرها دون الحاجة إلى حجم مساحة الـ heap المطلوب تحريرها عند ذلك الـ address. والسبب أن <code>malloc</code> لا تخصّص bytes الـ memory المطلوبة فحسب، بل تخصّص أيضاً بضع bytes إضافية قبل القطعة المخصَّصة لتخزين struct ترويسة <span class="latin-unit" dir="ltr">(header)</span>. وتخزّن الترويسة data وصفية عن قطعة مساحة الـ heap المخصَّصة، مثل الحجم. ونتيجةً لذلك، لا يحتاج استدعاء <code>free</code> إلى تمرير إلا address memory الـ heap المطلوب تحريرها. ويستطيع تنفيذ <code>free</code> الحصول على حجم الـ memory المطلوب تحريرها من معلومات الترويسة الموجودة في الـ memory قبل الـ address الممرَّر إلى <code>free</code> مباشرة.</p>
 <p>لمزيد من المعلومات عن إدارة memory الـ heap، انظر كتاباً عن أنظمة التشغيل (فمثلاً، الفصل 17 «إدارة المساحة الحرة» في <a href="http://pages.cs.wisc.edu/~remzi/OSTEP/#book-chapters">OS in Three Easy Pieces</a> يغطي هذه التفاصيل).</p>
 <h3 id="244-pointers-to-heap-memory-and-functions-244-المؤشرات-إلى-ذاكرة-الكومة-والدوال" dir="ltr">2.4.4. Pointers to Heap Memory and Functions <bdi dir="rtl">(2.4.4. المؤشّرات إلى ذاكرة الكومة والدوال) <span class="content-anchor" id="_pointers_to_heap_memory_and_functions"></span></bdi></h3>
 <p>عند تمرير array مخصَّصة ديناميكياً إلى function، تُمرَّر <em>value</em> وسيطة متغيّر المؤشّر إلى الـ function (أي يُمرَّر عنوان أساس المصفوفة في الكومة إلى الدالة). وهكذا، عند تمرير arrays معلَنة ساكنةً أو مخصَّصة ديناميكياً إلى الـ functions، يحصل الوسيط على الـ value نفسها بالضبط — address أساس الـ array في الـ memory. ونتيجةً لذلك، يمكن استخدام الـ function نفسها للـ arrays المعلَنة ساكنةً والمخصَّصة ديناميكياً من النوع نفسه، ويمكن استخدام الصياغة نفسها داخل الـ function للوصول إلى عناصر الـ array. وتعريفتا الوسيط <code>int *arr</code> و<code>int arr[]</code> متكافئتان. غير أنه بالاصطلاح، تُستخدم صياغة المؤشّر عادةً للـ functions التي قد تُستدعى بـ arrays مخصَّصة ديناميكياً:</p>
@@ -546,7 +546,7 @@ d_array = <span class="hljs-literal">NULL</span>;
 </code></pre>
 <p>في هذا المثال، <code>1230</code> هو address أساس <code>iarray</code>، و<code>1280</code> address أساس <code>carray</code>. لاحظ أن العناصر الفردية لكل array تُخصَّص على addresses memory متجاورة: فكل عنصر في <code>iarray</code> يخزّن value <code>int</code> من 4 bytes، لذا تختلف addresses عناصره بمقدار 4، وكل عنصر في <code>carray</code> يخزّن value <code>char</code> من byte واحد، لذا تختلف عناوينه بمقدار 1. ولا يوجد ضمان بأن تُخصَّص مجموعة المتغيّرات المحلية على مواقع memory متجاورة على المكدّس (لذا قد توجد فجوة في العناوين بين نهاية <code>iarray</code> وبداية <code>carray</code>، كما هو موضح في هذا المثال.)</p>
 <h3 id="252-two-dimensional-arrays-252-المصفوفات-ثنائية-الأبعاد" dir="ltr">2.5.2. Two-Dimensional Arrays <bdi dir="rtl">(2.5.2. المصفوفات ثنائية الأبعاد) <span class="content-anchor" id="_two_dimensional_arrays"></span></bdi></h3>
-<p>تدعم C الـ arrays متعددة الأبعاد، لكننا نحصر مناقشتنا للـ arrays متعددة الأبعاد في الـ arrays ثنائية الأبعاد (2D)، لأن الـ arrays أحادية البعد وثنائية الأبعاد هي الأكثر استخداماً لدى مبرمجي C.</p>
+<p>تدعم C الـ arrays متعددة الأبعاد، لكننا نحصر مناقشتنا للـ arrays متعددة الأبعاد في الـ arrays ثنائية الأبعاد <span class="latin-unit" dir="ltr">(2D)</span>، لأن الـ arrays أحادية البعد وثنائية الأبعاد هي الأكثر استخداماً لدى مبرمجي C.</p>
 <h4 dir="ltr">Statically Allocated 2D Arrays <bdi dir="rtl">(المصفوفات ثنائية الأبعاد المعلَنة ساكنةً) <span class="content-anchor" id="_statically_allocated_2d_arrays"></span></bdi></h4>
 <p>للإعلان الساكن عن متغيّر array متعددة الأبعاد، حدد حجم كل بُعد. فمثلاً:</p>
 <pre><code class="language-c"><span class="hljs-type">int</span>   matrix[<span class="hljs-number">50</span>][<span class="hljs-number">100</span>];
@@ -560,7 +560,7 @@ d_array = <span class="hljs-literal">NULL</span>;
 val = matrix[<span class="hljs-number">3</span>][<span class="hljs-number">7</span>];  <span class="hljs-comment">// get int value in row 3, column 7 of matrix</span>
 num = little[<span class="hljs-number">8</span>][<span class="hljs-number">4</span>];  <span class="hljs-comment">// get short value in row 8, column 4 of little</span>
 </code></pre>
-<p>يوضّح <a href="#FigAccessingMatrix">الشكل 1</a> الـ array ثنائية الأبعاد كـ array (matrix) من الـ values الصحيحة، حيث يُفهرَس عنصر محدد في الـ array ثنائية الأبعاد بقيمتي فهرس الصف والعمود.</p>
+<p>يوضّح <a href="#FigAccessingMatrix">الشكل 1</a> الـ array ثنائية الأبعاد كـ array <span class="latin-unit" dir="ltr">(matrix)</span> من الـ values الصحيحة، حيث يُفهرَس عنصر محدد في الـ array ثنائية الأبعاد بقيمتي فهرس الصف والعمود.</p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c2-depth-0-matrix.webp" alt="الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3." id="FigAccessingMatrix"> الشكل 1. array ثنائية الأبعاد ممثَّلة كـ array. الوصول إلى matrix[2][3] يشبه الفهرسة في شبكة عند الصف 2 والعمود 3.</p>
 <p>كثيراً ما تصل الـ programs إلى عناصر array ثنائية الأبعاد بالتكرار عبر loops متداخلة. فمثلاً، تهيّئ <strong>loop (الحلقة)</strong> المتداخلة التالية جميع العناصر في <code>matrix</code> إلى 0:</p>
 <pre><code class="language-c"><span class="hljs-type">int</span> i, j;
@@ -657,7 +657,7 @@ num = little[<span class="hljs-number">8</span>][<span class="hljs-number">4</sp
     }
 }
 </code></pre>
-<h4 dir="ltr">Method 1 (Single malloc) and Function Parameters (الطريقة 1 <bdi dir="rtl">(malloc واحد) ووسائط الـ functions) <span class="content-anchor" id="_method_1_single_malloc_and_function_parameters"></span></bdi></h4>
+<h4 dir="ltr">Method 1 <span class="latin-unit" dir="ltr">(Single malloc)</span> and Function Parameters (الطريقة 1 <bdi dir="rtl">(malloc واحد) ووسائط الـ functions) <span class="content-anchor" id="_method_1_single_malloc_and_function_parameters"></span></bdi></h4>
 <p>address أساس array من type <code>int</code> مخصَّصة باستدعاء <code>malloc</code> واحد هو مؤشّر إلى <code>int</code>، لذا يمكن تمريره إلى function بوسيط (<code>int *</code>). وبالإضافة إلى ذلك، يجب تمرير بُعدي الصفوف والأعمدة إلى الـ function لتستطيع حساب الإزاحات في الـ array ثنائية الأبعاد حساباً صحيحاً. فمثلاً:</p>
 <pre><code class="language-c"><span class="hljs-comment">/*
  * initialize all elements in a 2D array to 0
@@ -727,7 +727,7 @@ two_d_array = <span class="hljs-built_in">malloc</span>(<span class="hljs-keywor
                  arrays, it stores an int value (the value in row i, column j
                  of the 2D array).  Its type is int.
 </code></pre>
-<h4 dir="ltr">Method 2 (An Array of Arrays) and Function Parameters (الطريقة 2 <bdi dir="rtl">(مصفوفة من مصفوفات) ووسائط الـ functions) <span class="content-anchor" id="_method_2_an_array_of_arrays_and_function_parameters"></span></bdi></h4>
+<h4 dir="ltr">Method 2 <span class="latin-unit" dir="ltr">(An Array of Arrays)</span> and Function Parameters (الطريقة 2 <bdi dir="rtl">(مصفوفة من مصفوفات) ووسائط الـ functions) <span class="content-anchor" id="_method_2_an_array_of_arrays_and_function_parameters"></span></bdi></h4>
 <p>type وسيطة الـ array هو <code>int **</code> (مؤشّر إلى مؤشّر إلى <code>int</code>)، ويطابق وسيط الـ function type وسيطته. وبالإضافة إلى ذلك، ينبغي تمرير أحجام الصفوف والأعمدة إلى الـ function. ولأن هذا type مختلف عن type الطريقة 1، لا يمكن للمصفوفتين استخدام function مشتركة (فهما ليستا نوع C نفسه).</p>
 <p>وفيما يلي function مثال تأخذ array ثنائية الأبعاد من type الطريقة 2 (مصفوفة من مصفوفات) كوسيط:</p>
 <pre><code class="language-c"><span class="hljs-comment">/*
@@ -760,7 +760,7 @@ two_d_array = <span class="hljs-built_in">malloc</span>(<span class="hljs-keywor
 </code></pre>
 <p>هنا يمكن لتنفيذ الـ function استخدام صياغة الفهرسة المزدوجة. وخلافاً للـ arrays ثنائية الأبعاد المعلَنة ساكنةً، يجب تمرير بُعدي الصفوف والأعمدة كوسيطين: يحدد الوسيط <code>rows</code> الحدود على الـ array الخارجية (مصفوفة مصفوفات الصفوف)، ويحدد الوسيط <code>cols</code> الحدود على الـ arrays الداخلية (قيم أعمدة كل صف).</p>
 <p>قدّمنا في الفصل السابق <a href="https://diveintosystems.org/book/C1-C_intro/arrays_strings.html#_arrays_and_strings">الـ arrays والـ strings النصية في C</a>. ونناقش في هذا الفصل strings C المخصَّصة ديناميكياً واستخدامها مع مكتبة strings C. ونقدّم أولاً نظرة موجزة على الـ strings النصية المعلَنة ساكنةً.</p>
-<h3 id="261-cs-support-for-statically-allocated-strings-arrays-of-char-261-دعم-c-للـ-strings-النصية-المخصصة-ساكنة-مصفوفات-char" dir="ltr">2.6.1. C’s Support for Statically Allocated Strings (Arrays of char) (2.6.1. دعم C للـ strings النصية المخصَّصة ساكنةً <bdi dir="rtl">(مصفوفات char)) <span class="content-anchor" id="_cs_support_for_statically_allocated_strings_arrays_of_char"></span></bdi></h3>
+<h3 id="261-cs-support-for-statically-allocated-strings-arrays-of-char-261-دعم-c-للـ-strings-النصية-المخصصة-ساكنة-مصفوفات-char" dir="ltr">2.6.1. C’s Support for Statically Allocated Strings <span class="latin-unit" dir="ltr">(Arrays of char)</span> (2.6.1. دعم C للـ strings النصية المخصَّصة ساكنةً <bdi dir="rtl">(مصفوفات char)) <span class="content-anchor" id="_cs_support_for_statically_allocated_strings_arrays_of_char"></span></bdi></h3>
 <p>لا تدعم C نوعاً منفصلاً للـ strings النصية، لكن يمكن تنفيذ string نصية في programs C باستخدام array من values <code>char</code> تنتهي بـ value character فارغ خاصة <code>'\0'</code>. ويحدد الـ character الفارغ في النهاية نهاية تسلسل values الـ characters التي تتكوّن منها الـ string النصية. وليست كل array characters string C، لكن كل string C array من values <code>char</code>.</p>
 <p>ولأن الـ strings النصية تظهر كثيراً في الـ programs، توفّر C مكتبات بها functions للتلاعب بالـ strings. ويجب على الـ programs التي تستخدم مكتبة strings C تضمين <code>string.h</code>. وتتطلب معظم functions مكتبة الـ strings أن يخصّص المبرمج مساحة لـ array الـ characters التي تتلاعب بها الـ functions. وعند طباعة value string نصية، استخدم العنصر النائب <code>%s</code>.</p>
 <p>وفيما يلي program مثال يستخدم الـ strings النصية وبعض functions مكتبة الـ strings:</p>
@@ -984,7 +984,7 @@ ptr = <span class="hljs-built_in">strchr</span>(str, <span class="hljs-string">&
 </code></pre>
 <p>تُرجع الاستدعاءات <code>strchr</code> و<code>strstr</code> address العنصر الأول في array الوسيط بـ value character مطابقة أو بـ value string فرعية مطابقة على الترتيب. و address هذا العنصر هو بداية array من values <code>char</code> تنتهي بـ character <code>\0</code>. وبعبارة أخرى، يشير <code>ptr</code> إلى بداية string فرعية داخل string أخرى. وعند طباعة value <code>ptr</code> كstring نصية بـ <code>printf</code>، تُطبع values الـ characters بدءاً من الفهرس الذي يشير إليه <code>ptr</code>، ما يعطي النتائج المذكورة أعلاه.</p>
 <h4>strtok وstrtok_r <span class="content-anchor" id="_strtok_strtok_r"></span></h4>
-<p>توفّر مكتبة الـ strings أيضاً دوالاً تقسّم string نصية إلى رموز (tokens). ويشير <strong>token (الرمز)</strong> إلى متتالية فرعية من الـ characters في string تفصل بينها أي عدد من characters الفصل التي يختارها المبرمج.</p>
+<p>توفّر مكتبة الـ strings أيضاً دوالاً تقسّم string نصية إلى رموز <span class="latin-unit" dir="ltr">(tokens)</span>. ويشير <strong>token (الرمز)</strong> إلى متتالية فرعية من الـ characters في string تفصل بينها أي عدد من characters الفصل التي يختارها المبرمج.</p>
 <pre><code class="language-c"><span class="hljs-type">char</span> *<span class="hljs-title function_">strtok</span><span class="hljs-params">(<span class="hljs-type">char</span> *str, <span class="hljs-type">const</span> <span class="hljs-type">char</span> *delim)</span>;
 
 <span class="hljs-comment">// a reentrant version of strtok (reentrant is defined in later chapters):</span>
@@ -1605,7 +1605,7 @@ ch value is 65 which is the ASCII value of  A
 <span class="hljs-built_in">putchar</span>(ch);     <span class="hljs-comment">// write the value of ch to stdout</span>
 </code></pre>
 <h3 id="282-file-inputoutput-282-إدخالإخراج-الملفات" dir="ltr">2.8.2. File Input/Output <bdi dir="rtl">(2.8.2. إدخال/إخراج الملفات) <span class="content-anchor" id="_file_inputoutput"></span></bdi></h3>
-<p>تتضمن مكتبة الإدخال/الإخراج القياسية في C (<code>stdio.h</code>) واجهة تدفق (stream) لإدخال/إخراج الملفات. ويخزّن <strong>file (الملف)</strong> data دائمة: أي data تبقى بعد تنفيذ الـ program الذي أنشأها. ويمثّل الملف النصي تدفقاً من الـ characters، ويتتبع كل ملف مفتوح موضعه الحالي في تدفق الـ characters. وعند فتح ملف، يبدأ الموضع الحالي من أول character في الملف، ويتحرك نتيجة كل character يُقرأ (أو يُكتب) في الملف. ولقراءة الـ character العاشر في ملف، يجب أولاً قراءة الـ characters التسعة الأولى (أو نقل الموضع الحالي صراحةً إلى المحرف العاشر باستخدام الدالة <code>fseek</code>).</p>
+<p>تتضمن مكتبة الإدخال/الإخراج القياسية في C (<code>stdio.h</code>) واجهة تدفق <span class="latin-unit" dir="ltr">(stream)</span> لإدخال/إخراج الملفات. ويخزّن <strong>file (الملف)</strong> data دائمة: أي data تبقى بعد تنفيذ الـ program الذي أنشأها. ويمثّل الملف النصي تدفقاً من الـ characters، ويتتبع كل ملف مفتوح موضعه الحالي في تدفق الـ characters. وعند فتح ملف، يبدأ الموضع الحالي من أول character في الملف، ويتحرك نتيجة كل character يُقرأ (أو يُكتب) في الملف. ولقراءة الـ character العاشر في ملف، يجب أولاً قراءة الـ characters التسعة الأولى (أو نقل الموضع الحالي صراحةً إلى المحرف العاشر باستخدام الدالة <code>fseek</code>).</p>
 <p>ترى واجهة ملفات C الملف كتدفق إدخال أو إخراج، وتقرأ functions المكتبة من الموضع التالي في تدفق الملف أو تكتب إليه. وتقوم الدالتان <code>fprintf</code> و<code>fscanf</code> مقام نظيرَي إدخال/إخراج الملفات للدالتين <code>printf</code> و<code>scanf</code>. وهما تستخدمان string تنسيق لتحديد ما يُكتب أو يُقرأ، وتتضمنان وسائط توفّر قيماً أو مساحة تخزين للـ data التي تُكتب أو تُقرأ. وبالمثل، توفّر المكتبة الـ functions <code>fputc</code> و<code>fgetc</code> و<code>fputs</code> و<code>fgets</code> لقراءة وكتابة characters أو strings نصية فردية إلى تدفقات الملفات. ورغم وجود مكتبات كثيرة تدعم إدخال/إخراج الملفات في C، فإننا نعرض بالتفصيل واجهة تدفق مكتبة <code>stdio.h</code> للملفات النصية فقط.</p>
 <p>قد تحتوي الملفات النصية على characters خاصة مثل تدفقي <code>stdin</code> و<code>stdout</code>: أسطر جديدة (<code>'\n'</code>) وعلامات جدولة (<code>'\t'</code>) وغيرها. وإضافةً إلى ذلك، عند الوصول إلى نهاية data ملف، تولّد مكتبة الإدخال/الإخراج في C character نهاية ملف خاصاً (<code>EOF</code>)، يمثّل نهاية الملف. ويمكن للـ functions التي تقرأ من ملف اختبار <code>EOF</code> لتحديد متى وصلت إلى نهاية تدفق الملف.</p>
 <h3 id="283-using-text-files-in-c-283-استخدام-الملفات-النصية-في-c" dir="ltr">2.8.3. Using Text Files in C <bdi dir="rtl">(2.8.3. استخدام الملفات النصية في C) <span class="content-anchor" id="_using_text_files_in_c"></span></bdi></h3>
@@ -2255,7 +2255,7 @@ numbers[9] = 27
 <p>يعمل حساب المؤشّرات على الـ arrays المخصَّصة ديناميكياً أيضاً. غير أنه يجب على المبرمجين الحذر عند التعامل مع الـ arrays متعددة الأبعاد المخصَّصة ديناميكياً. فإذا استخدم program مثلاً استدعاءات <code>malloc</code> متعددة لتخصيص صفوف فردية من array ثنائية الأبعاد (<a href="https://diveintosystems.org/book/C2-C_depth/arrays.html#_method_2_the_programmer_friendly_way">الطريقة 2، array من arrays</a>)، فيجب إعادة ضبط المؤشّر ليشير إلى address العنصر الأول في كل صف. وإعادة ضبط المؤشّر ضرورية لأن عناصر الصف الواحد فقط تقع في addresses memory متجاورة. ومن ناحية أخرى، إذا خُصِّصت الـ array ثنائية الأبعاد باستدعاء <code>malloc</code> واحد لمساحة تساوي عدد الصفوف مضروباً في عدد الأعمدة (<a href="https://diveintosystems.org/book/C2-C_depth/arrays.html#_method_1_memory_efficient_allocation">الطريقة 1</a>)، فكل الصفوف في memory متجاورة (كما في المصفوفة ثنائية الأبعاد المعلَنة ساكنةً من المثال أعلاه). وفي الحالة الأخيرة، لا يحتاج المؤشّر إلا إلى التهيئة على address الأساس، ثم سيصل حساب المؤشّرات بشكل صحيح إلى أي عنصر في الـ array ثنائية الأبعاد.</p>
 <p>تطبّق <strong>library (المكتبة)</strong> مجموعة من الـ functions والتعريفات التي يمكن لـ programs أخرى استخدامها. وتتألف مكتبة C من جزأين:</p>
 <ol>
-<li><em>واجهة برمجة التطبيقات</em> (API) للمكتبة، وهي تُعرَّف في ملف ترويسة واحد أو أكثر (ملفات <code>.h</code>) يجب تضمينها في ملفات code C المصدرية التي تخطط لاستخدام المكتبة. وتعرّف الترويسات ما تصدّره المكتبة لمستخدميها. وتشمل هذه التعريفات عادةً نماذج functions المكتبة، وقد تشمل أيضاً إعلانات أنواع أو ثوابت أو متغيّرات عامة.</li>
+<li><em>واجهة برمجة التطبيقات</em> <span class="latin-unit" dir="ltr">(API)</span> للمكتبة، وهي تُعرَّف في ملف ترويسة واحد أو أكثر (ملفات <code>.h</code>) يجب تضمينها في ملفات code C المصدرية التي تخطط لاستخدام المكتبة. وتعرّف الترويسات ما تصدّره المكتبة لمستخدميها. وتشمل هذه التعريفات عادةً نماذج functions المكتبة، وقد تشمل أيضاً إعلانات أنواع أو ثوابت أو متغيّرات عامة.</li>
 <li><em>تنفيذ</em> وظائف المكتبة، ويُتاح للـ programs غالباً بصيغة ثنائية مصرَّفة مسبقاً تُ<strong>ربط</strong> (تضاف) إلى الملف التنفيذي الثنائي الذي ينشئه <code>gcc</code>. وقد تكون code المكتبة المصرَّفة مسبقاً في ملف أرشيف (<code>libsomelib.a</code>) يحتوي عدة ملفات <code>.o</code> يمكن ربطها ربطاً ساكناً في الملف التنفيذي وقت التصريف. أو قد تتألف بدلاً من ذلك من ملف كائن مشترك (<code>libsomelib.so</code>) يمكن ربطه ربطاً ديناميكياً وقت التشغيل في program قيد التشغيل.</li>
 </ol>
 <p>فمثلاً، تطبّق مكتبة strings C مجموعة من الـ functions للتلاعب بـ strings C. ويعرّف ملف الترويسة <code>string.h</code> واجهتها، لذا يجب على أي program يريد استخدام functions مكتبة الـ strings أن يضمّن <code>#include </code>. وتنفيذ مكتبة strings C جزء من مكتبة C القياسية الأكبر (<code>libc</code>) التي يربطها مصرّف <code>gcc</code> تلقائياً في كل ملف تنفيذي ينشئه.</p>
@@ -2299,7 +2299,7 @@ $ objdump -d a.out
 <p>تسرد أداة <code>ldd</code> تبعيات الكائن المشترك لملف تنفيذي:</p>
 <pre><code class="language-bash">$ ldd a.out
 </code></pre>
-<p>يستطيع <strong>منقّح GNU (GDB)</strong> فحص program قيد التشغيل وإظهار code الكائن المشترك المحمَّلة والمربوطة وقت التشغيل. نغطي GDB في <a href="https://diveintosystems.org/book/C3-C_debug/index.html#_c_debugging_tools">الفصل 3</a>. غير أن تفاصيل فحص جدول البحث عن الإجراءات (PLT)، المستخدم للربط وقت التشغيل لاستدعاءات functions المكتبات المربوطة ديناميكياً، خارج نطاق هذا الكتاب.</p>
+<p>يستطيع <strong>منقّح GNU <span class="latin-unit" dir="ltr">(GDB)</span></strong> فحص program قيد التشغيل وإظهار code الكائن المشترك المحمَّلة والمربوطة وقت التشغيل. نغطي GDB في <a href="https://diveintosystems.org/book/C3-C_debug/index.html#_c_debugging_tools">الفصل 3</a>. غير أن تفاصيل فحص جدول البحث عن الإجراءات <span class="latin-unit" dir="ltr">(PLT)</span>، المستخدم للربط وقت التشغيل لاستدعاءات functions المكتبات المربوطة ديناميكياً، خارج نطاق هذا الكتاب.</p>
 <p>لمزيد من التفاصيل عن مراحل التصريف وعن أدوات فحص المراحل المختلفة، انظر: <a href="http://www.cs.swarthmore.edu/~newhall/unixhelp/compilecycle.html">مراحل التصريف</a>.</p>
 <h4 dir="ltr">Common Compilation Errors Related to Compiling and Linking Libraries <bdi dir="rtl">(أخطاء التصريف الشائعة المتعلقة بتصريف المكتبات وربطها) <span class="content-anchor" id="_common_compilation_errors_related_to_compiling_and_linking_libraries"></span></bdi></h4>
 <p>قد تحدث عدة أخطاء تصريف وربط لأن المبرمج نسي تضمين ملفات ترويسة المكتبة أو نسي ربط code المكتبة صراحةً. وسيساعد تحديد خطأ أو تحذير مصرّف <code>gcc</code> المرتبط بكل من هذه الأخطاء في تصحيح الأخطاء المتعلقة باستخدام مكتبات C.</p>
@@ -2644,7 +2644,7 @@ $ gcc -m32 -o myprog myfunc.o main.c
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2652,8 +2652,8 @@ $ gcc -m32 -o myprog myfunc.o main.c
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

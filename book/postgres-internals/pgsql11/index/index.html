@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Streaming Replication (النسخ المتماثل المتدفّق) — النسخ المتماثل المتدفّق"/><!----><title>Streaming Replication (النسخ المتماثل المتدفّق) | داخل PostgreSQL</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -98,8 +98,8 @@
 <li>(3) يبدأ الخادم الاحتياطي عملية walreceiver.</li>
 <li>(4) ترسل عملية walreceiver طلب اتصال إلى الخادم الأساسي. وإذا لم يكن الخادم الأساسي يعمل، ترسل عملية walreceiver هذه الطلبات دوريًا.</li>
 <li>(5) عندما يستقبل الخادم الأساسي طلب اتصال، يبدأ عملية walsender. ثم يُنشأ اتصال TCP بين walsender وwalreceiver.</li>
-<li>(6) ترسل عملية walreceiver أحدث LSN (رقم تسلسل السجل) لتجمّع قاعدة البيانات على الخادم الاحتياطي. وتُعرف هذه المبادلة بـ<strong>المصافحة</strong> (handshaking).</li>
-<li>(7) إذا كان أحدث LSN على الخادم الاحتياطي أقل من أحدث LSN على الخادم الأساسي (LSN الاحتياطي &lt; LSN الأساسي)، يرسل walsender بيانات WAL من LSN الأول إلى LSN الثاني. ويوفّر الدليل الفرعي pg_wal على الخادم الأساسي (أو pg_xlog في الإصدار 9.6 أو أقدم) قطع WAL هذه. ثم يعيد الخادم الاحتياطي تنفيذ بيانات WAL المستلمة. وفي هذه المرحلة، يلحق الخادم الاحتياطي بالخادم الأساسي، وهو ما يُسمى <strong>اللحاق</strong> (catch-up).</li>
+<li>(6) ترسل عملية walreceiver أحدث LSN (رقم تسلسل السجل) لتجمّع قاعدة البيانات على الخادم الاحتياطي. وتُعرف هذه المبادلة بـ<strong>المصافحة</strong> <span class="latin-unit" dir="ltr">(handshaking)</span>.</li>
+<li>(7) إذا كان أحدث LSN على الخادم الاحتياطي أقل من أحدث LSN على الخادم الأساسي (LSN الاحتياطي &lt; LSN الأساسي)، يرسل walsender بيانات WAL من LSN الأول إلى LSN الثاني. ويوفّر الدليل الفرعي pg_wal على الخادم الأساسي (أو pg_xlog في الإصدار 9.6 أو أقدم) قطع WAL هذه. ثم يعيد الخادم الاحتياطي تنفيذ بيانات WAL المستلمة. وفي هذه المرحلة، يلحق الخادم الاحتياطي بالخادم الأساسي، وهو ما يُسمى <strong>اللحاق</strong> <span class="latin-unit" dir="ltr">(catch-up)</span>.</li>
 <li>(8) يبدأ النسخ المتماثل المتدفّق بالعمل.</li>
 </ul>
 <p>تحتفظ كل عملية walsender بحالة تقابل مرحلة عمل walreceiver أو التطبيق المتصل. والحالات الممكنة لعملية walsender هي:</p>
@@ -122,7 +122,7 @@
 <h2 id="1111-what-happens-when-a-standby-server-restarts-after-a-long-downtime-ماذا-يحدث-عندما-يعاد-تشغيل-الخادم-الاحتياطي-بعد-توقف-طويل" dir="ltr">11.1.1. What Happens When a Standby Server Restarts After a Long Downtime? <bdi dir="rtl">(ماذا يحدث عندما يُعاد تشغيل الخادم الاحتياطي بعد توقّف طويل؟)</bdi></h2>
 <p>في الإصدار 9.3 أو أقدم، لا يستطيع الخادم الاحتياطي اللحاق بالخادم الأساسي إذا كانت قطع WAL المطلوبة قد أُعيد تدويرها بالفعل على الخادم الأساسي.</p>
 <p>ولا يوجد حل موثوق لهذه المشكلة سوى ضبط قيمة كبيرة لمعلمة الإعداد <a href="https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-WAL-KEEP-SIZE">wal_keep_size</a> (أو wal_keep_segments في الإصدار 12 أو أقدم). وتقلّل هذه المعلمة احتمال حدوث المشكلة، لكنها تبقى حلًا مؤقتًا.</p>
-<p>وفي الإصدار 9.4 أو أحدث، يمكن لـ<strong>فتحات النسخ</strong> (replication slots) منع هذه المشكلة. وفتحة النسخ ميزة توسّع مرونة إرسال بيانات WAL. راجع القسم 11.4 للتفاصيل.</p>
+<p>وفي الإصدار 9.4 أو أحدث، يمكن لـ<strong>فتحات النسخ</strong> <span class="latin-unit" dir="ltr">(replication slots)</span> منع هذه المشكلة. وفتحة النسخ ميزة توسّع مرونة إرسال بيانات WAL. راجع القسم 11.4 للتفاصيل.</p>
 <h2 id="112-how-to-conduct-streaming-replication-كيفية-تنفيذ-النسخ-المتماثل-المتدفق" dir="ltr">11.2. How to Conduct Streaming Replication <bdi dir="rtl">(كيفية تنفيذ النسخ المتماثل المتدفّق)</bdi></h2>
 <p>يتضمّن النسخ المتماثل المتدفّق جانبين رئيسيين: شحن السجلات ومزامنة قاعدة البيانات.</p>
 <ul>
@@ -150,7 +150,7 @@ wal_level = replica
 <ul>
 <li>(1) تكتب العملية الخلفية بيانات WAL وتدفعها إلى ملف قطعة WAL بتنفيذ XLogInsert() وXLogFlush().</li>
 <li>(2) ترسل عملية walsender بيانات WAL من قطعة WAL إلى عملية walreceiver.</li>
-<li>(3) بعد إرسال البيانات، تنتظر العملية الخلفية استجابة ACK من الخادم الاحتياطي. وتحديدًا، تحصل العملية الخلفية على مزلاج (latch) عبر الدالة الداخلية SyncRepWaitForLSN() وتنتظر تحريره.</li>
+<li>(3) بعد إرسال البيانات، تنتظر العملية الخلفية استجابة ACK من الخادم الاحتياطي. وتحديدًا، تحصل العملية الخلفية على مزلاج <span class="latin-unit" dir="ltr">(latch)</span> عبر الدالة الداخلية SyncRepWaitForLSN() وتنتظر تحريره.</li>
 <li>(4) تكتب عملية walreceiver على الخادم الاحتياطي بيانات WAL المستلمة في قطعة WAL الخاصة بالخادم الاحتياطي باستخدام استدعاء النظام write() وترجع استجابة ACK إلى walsender.</li>
 <li>(5) تدفع عملية walreceiver بيانات WAL إلى قطعة WAL باستخدام fsync()، وترجع استجابة ACK أخرى إلى walsender، وتُعلم عملية startup بأن بيانات WAL قد حُدِّثت.</li>
 <li>(6) تعيد عملية startup تنفيذ بيانات WAL المكتوبة في قطعة WAL.</li>
@@ -179,7 +179,7 @@ wal_level = replica
 	pq_sendint64(&amp;reply_message, GetCurrentTimestamp());
 	pq_sendbyte(&amp;reply_message, requestReply ? 1 : 0);
 </code></pre>
-<p>ترجع عملية walreceiver استجابات ACK عند كتابة بيانات WAL أو دفعها، وبشكل دوري كنَبْضة قلب (heartbeat). ونتيجة لذلك، يحتفظ الخادم الأساسي دائمًا بحالة دقيقة لجميع خوادم النسخ الاحتياطي المتصلة.</p>
+<p>ترجع عملية walreceiver استجابات ACK عند كتابة بيانات WAL أو دفعها، وبشكل دوري كنَبْضة قلب <span class="latin-unit" dir="ltr">(heartbeat)</span>. ونتيجة لذلك، يحتفظ الخادم الأساسي دائمًا بحالة دقيقة لجميع خوادم النسخ الاحتياطي المتصلة.</p>
 <p>ويعرض الاستعلام التالي المعلومات المتعلقة بـLSN لخوادم النسخ الاحتياطي المتصلة:</p>
 <pre><code>testdb=# SELECT application_name AS host,
         write_location AS write_LSN, flush_location AS flush_LSN,
@@ -344,7 +344,7 @@ confl_active_logicalslot | 0
 <li><strong>sync:</strong> الخادم الاحتياطي في الوضع المتزامن وهو الخادم الاحتياطي العامل حاليًا بأعلى أولوية.</li>
 <li><strong>potential:</strong> الخادم الاحتياطي في الوضع المتزامن وهو خادم احتياطي بأولوية أقل. وإذا تعطّل الخادم <em>sync</em> الحالي، يُرقّى هذا الخادم إلى حالة <em>sync</em>.</li>
 <li><strong>async:</strong> الخادم الاحتياطي في الوضع غير المتزامن. ولا يدخل أبدًا في حالتي <em>sync</em> أو <em>potential</em>.</li>
-<li><strong>quorum:</strong> تعمل خوادم النسخ الاحتياطي في وضع النصاب (quorum). انظر القسم 11.3.2.1 للتفاصيل.</li>
+<li><strong>quorum:</strong> تعمل خوادم النسخ الاحتياطي في وضع النصاب <span class="latin-unit" dir="ltr">(quorum)</span>. انظر القسم 11.3.2.1 للتفاصيل.</li>
 </ul>
 <p>ويؤدي إصدار الاستعلام التالي إلى عرض أولوية خوادم النسخ الاحتياطي وحالتها:</p>
 <pre><code>testdb=# SELECT application_name AS host,
@@ -357,7 +357,7 @@ confl_active_logicalslot | 0
 </code></pre>
 <h2 id="1132-how-the-primary-manages-multiple-standbys-كيف-يدير-الخادم-الأساسي-خوادم-احتياطية-متعددة" dir="ltr">11.3.2. How the Primary Manages Multiple-standbys <bdi dir="rtl">(كيف يدير الخادم الأساسي خوادم احتياطية متعددة)</bdi></h2>
 <p>ينتظر الخادم الأساسي استجابات ACK من الخادم الاحتياطي المتزامن وحده. فلا يؤكّد سوى كتابة الخادم الاحتياطي المتزامن لبيانات WAL ودفعها. ولذلك يضمن النسخ المتماثل المتدفّق أن يبقى الخادم الاحتياطي المتزامن وحده في حالة متسقة ومتزامنة مع الخادم الأساسي.</p>
-<p>ويوضّح الشكل 11.4 حالة تصل فيها استجابة ACK من الخادم الاحتياطي المرشّح (potential) قبل استجابة الخادم الأساسي (sync).</p>
+<p>ويوضّح الشكل 11.4 حالة تصل فيها استجابة ACK من الخادم الاحتياطي المرشّح <span class="latin-unit" dir="ltr">(potential)</span> قبل استجابة الخادم الأساسي <span class="latin-unit" dir="ltr">(sync)</span>.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql11-fig-11-04.webp" alt=""></p>
 <h4 dir="ltr">Figure 11.4. Managing multiple standby servers. <bdi dir="rtl">(الشكل 11.4. إدارة خوادم احتياطية متعددة.)</bdi></h4>
 <ul>
@@ -558,7 +558,7 @@ typedef struct ReplicationSlotCtlData
 </span></code></pre>
 <p>ومع أن البنية تحتوي على عناصر كثيرة، لأنها مشتركة بين النسخ المتماثل المتدفّق والمنطقي معًا، فإن العناصر الرئيسية ذات الصلة بالنسخ المتماثل المتدفّق هي التالية:</p>
 <ul>
-<li><strong>active_pid</strong>: معرّف العملية (PID) لعملية walsender التي تدير هذه الفتحة.</li>
+<li><strong>active_pid</strong>: معرّف العملية <span class="latin-unit" dir="ltr">(PID)</span> لعملية walsender التي تدير هذه الفتحة.</li>
 <li><strong>ReplicationSlotPersistentData data</strong>: عناصر معرّفة ببنية <code>ReplicationSlotPersistentData</code>. وتشمل العناصر الرئيسية: <strong>name</strong>: اسم الفتحة.</li>
 <li><strong>restart_lsn</strong>: أقدم LSN قد تحتاج إليه فتحة النسخ هذه. وتقرأ عملية نقاط التفتيش أصغر قيمة restart_lsn بين جميع الفتحات لتحديد ما إذا كان يمكن حذف قطع WAL.</li>
 </ul>
@@ -707,7 +707,7 @@ synced              | f
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -715,8 +715,8 @@ synced              | f
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

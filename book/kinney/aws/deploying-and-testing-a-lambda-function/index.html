@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها) — نشر تطبيقات الويب على AWS"/><!----><title>Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -100,7 +100,7 @@ zip -r ../function.zip .
 </blockquote>
 <h3 id="the-bundle-size-problem-مشكلة-حجم-الحزمة" dir="ltr">The Bundle Size Problem <bdi dir="rtl">(مشكلة حجم الحزمة)</bdi></h3>
 <p>يعمل نهج <code>tsc</code> + zip مع المعالجات البسيطة التي بلا اعتمادات وقت تشغيل. لكن بمجرد أن تستورد AWS SDK — <code>@aws-sdk/client-dynamodb</code> أو <code>@aws-sdk/lib-dynamodb</code> أو <code>@aws-sdk/client-ssm</code> — ينتفخ ملف zip إلى <strong>37 MB</strong> لأن <code>tsc</code> ينسخ كل ملف ولا يستطيع أن <strong>tree-shake (يزيل)</strong> الشيفرة غير المستخدمة.</p>
-<p>الإصلاح هو <strong>esbuild</strong>. فهو يغلّف معالجك في ملف واحد، ويزيل الشيفرة الميتة، والأهم أنه يتيح لك وسم AWS SDK على أنه <em>خارجي</em> (external) كي لا يُضمّن في الحزمة إطلاقًا. فوقت تشغيل Lambda <code>nodejs22.x</code> يتضمن AWS SDK v3 بالفعل، لذا يمكن لمعالجك أن يستدعي <code>require('@aws-sdk/client-dynamodb')</code> في وقت التشغيل دون شحنه.</p>
+<p>الإصلاح هو <strong>esbuild</strong>. فهو يغلّف معالجك في ملف واحد، ويزيل الشيفرة الميتة، والأهم أنه يتيح لك وسم AWS SDK على أنه <em>خارجي</em> <span class="latin-unit" dir="ltr">(external)</span> كي لا يُضمّن في الحزمة إطلاقًا. فوقت تشغيل Lambda <code>nodejs22.x</code> يتضمن AWS SDK v3 بالفعل، لذا يمكن لمعالجك أن يستدعي <code>require('@aws-sdk/client-dynamodb')</code> في وقت التشغيل دون شحنه.</p>
 <pre><code class="language-bash">npx esbuild src/handler.ts \
   --bundle \
   --platform=node \
@@ -112,7 +112,7 @@ zip -r ../function.zip .
 <p>إذا سبق أن استخدمت Vite، فـ esbuild يعمل بالفعل في الخلفية — فـ Vite يستخدمه لتحويلات التطوير. والفرق هنا أنك تشغّله مباشرة، بعلم واحد (<code>--external</code>) يخبره بتخطّي AWS SDK لأن Lambda توفّره.</p>
 <blockquote>
 <p><strong>نصيحة</strong></p>
-<p>استخدم <code>tsc --noEmit</code> للتحقق من الأنواع وesbuild للبناء الفعلي. فهما يتكاملان: يلتقط TypeScript أخطاء الأنواع، وينتج esbuild أثر النشر. ويحتوي <a href="https://github.com/stevekinney/scratch-lab">مستودع Scratch Lab</a> على هذا معدًّا كـ <code>npm run build:check</code> (tsc) و<code>npm run build</code> (esbuild) في دليل <code>lambda/</code>.</p>
+<p>استخدم <code>tsc --noEmit</code> للتحقق من الأنواع وesbuild للبناء الفعلي. فهما يتكاملان: يلتقط TypeScript أخطاء الأنواع، وينتج esbuild أثر النشر. ويحتوي <a href="https://github.com/stevekinney/scratch-lab">مستودع Scratch Lab</a> على هذا معدًّا كـ <code>npm run build:check</code> <span class="latin-unit" dir="ltr">(tsc)</span> و<code>npm run build</code> <span class="latin-unit" dir="ltr">(esbuild)</span> في دليل <code>lambda/</code>.</p>
 </blockquote>
 <h2 id="creating-the-function-إنشاء-الدالة" dir="ltr">Creating the Function <bdi dir="rtl">(إنشاء الدالة)</bdi></h2>
 <p>استخدم <code>aws lambda create-function</code> لنشر دالتك لأول مرة:</p>
@@ -353,7 +353,7 @@ aws logs delete-log-group \
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -361,8 +361,8 @@ aws logs delete-log-group \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

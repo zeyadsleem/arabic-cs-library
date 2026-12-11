@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Querying Top-N Rows (الاستعلام عن صفوف Top-N) — الاستعلام عن أعلى N صفوفًا"/><!----><title>Querying Top-N Rows (الاستعلام عن صفوف Top-N) | استخدم الفهرس يا لوقا!</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -87,13 +87,13 @@
 <p>أبلغ قاعدة البيانات كلما لم تكن بحاجة إلى جميع الصفوف.</p>
 <p>استبعد معيار SQL هذا الشرط زمناً طويلاً. وقد أُدخل الامتداد المقابل (<code>fetch first</code>) أخيراً مع SQL:2008، وهو متاح حالياً في IBM Db2 وPostgreSQL وSQL Server 2012 وOracle 12c. ويعود ذلك من جهة إلى أن الميزة امتداد غير جوهري، ومن جهة أخرى إلى أن كل قاعدة بيانات كانت تقدم حلها الخاص والمملوك لها منذ سنوات طويلة.</p>
 <p>تعرض الأمثلة التالية استخدام هذه الامتدادات المعروفة عبر الاستعلام عن أحدث عشر عمليات بيع. والأساس واحد دائماً: جلب <em>جميع</em> المبيعات بدءاً من الأحدث. أما صيغة Top-N المعنية فتُوقف التنفيذ بعد جلب عشرة صفوف فقط.</p>
-<p>Db2 (LUW)تدعم Db2 صيغة <code>fetch first</code> القياسية منذ الإصدار 9 على الأقل (في LUW وzOS).</p>
+<p>Db2 <span class="latin-unit" dir="ltr">(LUW)</span>تدعم Db2 صيغة <code>fetch first</code> القياسية منذ الإصدار 9 على الأقل (في LUW وzOS).</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span>
   <span class="hljs-keyword">FROM</span> sales
  <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> sale_date <span class="hljs-keyword">DESC</span>
  <span class="hljs-keyword">FETCH</span> <span class="hljs-keyword">FIRST</span> <span class="hljs-number">10</span> <span class="hljs-keyword">ROWS</span> <span class="hljs-keyword">ONLY</span>
 </code></pre>
-<p>الكلمة المفتاحية <code>limit</code> المملوكة مدعومة منذ Db2 (LUW) 9.7 (وتتطلب <code>db2set DB2_COMPATIBILITY_VECTOR=MYS</code>).</p>
+<p>الكلمة المفتاحية <code>limit</code> المملوكة مدعومة منذ Db2 <span class="latin-unit" dir="ltr">(LUW)</span> 9.7 (وتتطلب <code>db2set DB2_COMPATIBILITY_VECTOR=MYS</code>).</p>
 <p>MySQL</p>
 <p>تستخدم MySQL وPostgreSQL بند <code>limit</code> لتقييد عدد الصفوف المجلوبة.</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span>
@@ -129,7 +129,7 @@
 <h4 dir="ltr">Important <bdi dir="rtl">(مهم)</bdi></h4>
 <p>لا تستطيع قاعدة البيانات تحسين استعلام للحصول على نتيجة جزئية إلا إذا علمت ذلك منذ البداية.</p>
 <p>وإذا كان المُحسِّن على علم بأننا نحتاج عشرة صفوف فقط، فسيفضّل استخدام <code>order by</code> متدفق إذا أمكن:</p>
-<p>Db2 (LUW)</p>
+<p>Db2 <span class="latin-unit" dir="ltr">(LUW)</span></p>
 <pre><code>Explain Plan
 -----------------------------------------------------------------
 ID | Operation                      |               Rows |   Cost
@@ -154,11 +154,11 @@ Predicate Information
 </code></pre>
 <p>تشير خطة تنفيذ Oracle إلى الإيقاف المخطَّط له بعملية <code>COUNT STOPKEY</code>، أي إن قاعدة البيانات تعرفت على صيغة Top-N.</p>
 <h4 dir="ltr">Tip <bdi dir="rtl">(نصيحة)</bdi></h4>
-<p><a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan/index">الملحق أ، «<em>خطط التنفيذ</em>»</a>، يلخّص العمليات المقابلة لـ<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-db2-operations/index">Db2 (LUW)</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-mysql-operations/index">MySQL</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-oracle-operations/index">Oracle</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-postgresql-operations/index">PostgreSQL</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-sql-server-operations/index">SQL Server</a>.</p>
+<p><a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan/index">الملحق أ، «<em>خطط التنفيذ</em>»</a>، يلخّص العمليات المقابلة لـ<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-db2-operations/index">Db2 <span class="latin-unit" dir="ltr">(LUW)</span></a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-mysql-operations/index">MySQL</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-oracle-operations/index">Oracle</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-postgresql-operations/index">PostgreSQL</a> و<a href="/arabic-cs-library/book/use-the-index-luke/sql-explain-plan-sql-server-operations/index">SQL Server</a>.</p>
 <h4 dir="ltr">Important <bdi dir="rtl">(مهم)</bdi></h4>
 <p>لا يحتاج استعلام Top-N المتدفق إلى قراءة مجموعة النتائج كلها وفرزها.</p>
 <p>وإذا لم يوجد فهرس مناسب على <code>SALE_DATE</code> من أجل <code>order by</code> متدفق، وجب على قاعدة البيانات قراءة الجدول بأكمله وترتيبه. ولا يُسلَّم الصف الأول إلا بعد قراءة الصف الأخير من الجدول.</p>
-<p>Db2 (LUW)</p>
+<p>Db2 <span class="latin-unit" dir="ltr">(LUW)</span></p>
 <pre><code>Explain Plan
 -----------------------------------------------------------
 ID | Operation       |                         Rows |  Cost
@@ -195,7 +195,7 @@ Predicate Information
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -203,8 +203,8 @@ Predicate Information
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

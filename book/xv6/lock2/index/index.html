@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Concurrency revisited (التزامن من جديد) — التزامن من جديد"/><!----><title>Concurrency revisited (التزامن من جديد) | xv6 — نظام يونكس تعليمي</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -86,17 +86,17 @@
 <h2 id="locking-patterns-121-أنماط-القفل" dir="ltr">Locking patterns <bdi dir="rtl">(12.1 أنماط القفل)</bdi></h2>
 <p>غالبًا ما يكون إقفالُ العناصر المُخزَّنة مؤقّتًا تحدّيًا. فمثلًا، يخزّن مخزن كتل نظام الملفّات المؤقّت <code>(bio.c:25)</code> نسخًا من كتلٍ قرصيّةٍ يصل عددها إلى <code>NBUF</code>. ومن الحيويّ أن يكون لكتلة قرصٍ معيّنةٍ نسخةٌ واحدةٌ على الأكثر في المخزن المؤقّت؛ وإلّا فقد تُجري عمليّاتٌ مختلفة تعديلاتٍ متعارضةً على نسخٍ مختلفةٍ ممّا يجب أن يكون الكتلةَ نفسها. وكلّ كتلةٍ محفوظةٍ في المخزن المؤقّت مخزّنةٌ في <code>struct buf</code>. ويملك <code>struct buf</code> حقل قفلٍ يساعد على ضمان أنّ عمليّةً واحدةً فقط تستخدم كتلةَ قرصٍ معيّنةً في كلّ مرّة. لكنّ هذا القفل غير كافٍ: فماذا لو لم تكن كتلةٌ موجودةً في المخزن المؤقّت إطلاقًا، وأرادت عمليّتان استخدامها في الوقت نفسه؟ فليس هناك <code>struct buf</code> (إذ لم تُخزَّن الكتلة مؤقّتًا بعد)، وبالتالي لا شيءَ يُقفَل. ويتعامل xv6 مع هذا الموقف بإقران قفلٍ إضافيّ (<code>bcache.lock</code>) بمجموعة هويّات الكتل المخزّنة. وعلى الشيفرة التي تحتاج إلى فحص ما إذا كانت كتلةٌ مخزّنةً (مثل <code>bget</code>)، أو إلى تغيير مجموعة الكتل المخزّنة، أن تحوز <code>bcache.lock</code>؛ وبعد أن تجد تلك الشيفرة الكتلةَ و<code>struct buf</code> اللذين تحتاجهما، يمكنها تحرير <code>bcache.lock</code> وقفل الكتلة الخاصّة وحدها. وهذا نمطٌ شائع: قفلٌ واحد لمجموعة العناصر، وقفلٌ واحد لكلّ عنصر.</p>
 <p>عادةً ما تكون الدالّة نفسها التي تحوز قفلًا هي التي تحرّره. لكنّ طريقةً أدقّ لرؤية الأمور هي أنّ القفل يُحاز في بداية تتابعٍ يجب أن يبدو ذرّيًّا، ويُحرَّر عند انتهاء ذلك التتابع. فإن بدأ التتابع وانتهى في دوالّ مختلفة، أو في خيوط مختلفة، أو على معالجات مختلفة، فعلى حيازة القفل وتحريره أن يفعلا المثل. ووظيفة القفل هي إجبار الاستخدامات الأخرى على الانتظار، لا تثبيت جزءٍ من البيانات بفاعلٍ معيّن. ومثالٌ على ذلك <code>acquire</code> في <code>yield</code>، الذي يُحرَّر في خيط المجدول بدلًا من العمليّة الحازة. ومثالٌ آخر هو <code>acquiresleep</code> في <code>ilock</code>؛ وهذه الشيفرة تنام غالبًا أثناء قراءة القرص؛ وقد تستيقظ على معالجٍ مختلف، ومعنى ذلك أنّ القفل قد يُحاز ويُحرَّر على معالجين مختلفين.</p>
-<p>إنّ تحرير كائنٍ يحميه قفلٌ مُدمَجٌ فيه عملٌ دقيق، إذ إنّ حيازة القفل لا تكفي لضمان أنّ التحرير سيكون صحيحًا. وتنشأ الحالة المُشكِلة عندما يكون خيطٌ آخر منتظرًا في <code>acquire</code> ليستخدم الكائن؛ فتحرير الكائن يحرّر ضمنيًّا القفل المدمج، ممّا سيُسبّب خللًا في الخيط المنتظر. وأحد الحلول هو تتبّع عدد الإشارات (reference count) الموجودة إلى الكائن، بحيث لا يُحرَّر إلّا عند اختفاء الإشارة الأخيرة. وانظر <code>pipeclose</code> مثلًا؛ فـ<code>pi-&gt;readopen</code> و<code>pi-&gt;writeopen</code> يتتبّعان ما إذا كانت للأنبوب واصفاتُ ملفّاتٍ تُشير إليه.</p>
-<p>ترى عادةً أقفالًا حول تتابعاتٍ من القراءات والكتابات لمجموعاتٍ من العناصر المترابطة؛ وتكفل هذه الأقفال ألّا ترى الخيوط الأخرى إلّا تتابعاتٍ مكتملةً من التحديثات (طالما أنّها تُقفِل هي أيضًا). فماذا عن المواقف التي يكون التحديث فيها كتابةً بسيطةً إلى متغيّرٍ مشتركٍ وحيد؟ فمثلًا، تُقفل <code>setkilled</code> و<code>killed</code> حول استخداماتهما البسيطة لـ<code>p-&gt;killed</code>. ولو لم يكن هناك قفل، لأمكن خيطٌ أن يكتب <code>p-&gt;killed</code> في اللحظة التي يقرؤها فيها خيطٌ آخر. وهذا تسابقٌ، وتقول مواصفة لغة C إنّ التسابق يُفضي إلى <em>سلوكٍ غير محدّد (undefined behavior)</em>، أي أنّ البرنامج قد ينهار أو يُنتج نتائجَ خاطئة<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>. وتمنع الأقفال التسابقَ وتتجنّب السلوك غير المحدّد.</p>
+<p>إنّ تحرير كائنٍ يحميه قفلٌ مُدمَجٌ فيه عملٌ دقيق، إذ إنّ حيازة القفل لا تكفي لضمان أنّ التحرير سيكون صحيحًا. وتنشأ الحالة المُشكِلة عندما يكون خيطٌ آخر منتظرًا في <code>acquire</code> ليستخدم الكائن؛ فتحرير الكائن يحرّر ضمنيًّا القفل المدمج، ممّا سيُسبّب خللًا في الخيط المنتظر. وأحد الحلول هو تتبّع عدد الإشارات <span class="latin-unit" dir="ltr">(reference count)</span> الموجودة إلى الكائن، بحيث لا يُحرَّر إلّا عند اختفاء الإشارة الأخيرة. وانظر <code>pipeclose</code> مثلًا؛ فـ<code>pi-&gt;readopen</code> و<code>pi-&gt;writeopen</code> يتتبّعان ما إذا كانت للأنبوب واصفاتُ ملفّاتٍ تُشير إليه.</p>
+<p>ترى عادةً أقفالًا حول تتابعاتٍ من القراءات والكتابات لمجموعاتٍ من العناصر المترابطة؛ وتكفل هذه الأقفال ألّا ترى الخيوط الأخرى إلّا تتابعاتٍ مكتملةً من التحديثات (طالما أنّها تُقفِل هي أيضًا). فماذا عن المواقف التي يكون التحديث فيها كتابةً بسيطةً إلى متغيّرٍ مشتركٍ وحيد؟ فمثلًا، تُقفل <code>setkilled</code> و<code>killed</code> حول استخداماتهما البسيطة لـ<code>p-&gt;killed</code>. ولو لم يكن هناك قفل، لأمكن خيطٌ أن يكتب <code>p-&gt;killed</code> في اللحظة التي يقرؤها فيها خيطٌ آخر. وهذا تسابقٌ، وتقول مواصفة لغة C إنّ التسابق يُفضي إلى <em>سلوكٍ غير محدّد <span class="latin-unit" dir="ltr">(undefined behavior)</span></em>، أي أنّ البرنامج قد ينهار أو يُنتج نتائجَ خاطئة<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>. وتمنع الأقفال التسابقَ وتتجنّب السلوك غير المحدّد.</p>
 <p>وأحد الأسباب التي تجعل التسابق يُعطّل البرامج هو أنّ المصرّف، إن لم تكن هناك أقفالٌ أو بنى مكافئة، قد يُنشئ شيفرةً آليةً تقرأ الذاكرة وتكتب فيها بطرائق تختلف تمامًا عن شيفرة C الأصليّة. فمثلًا، قد تنسخ الشيفرة الآلية لخيطٍ ينادي <code>killed</code> <code>p-&gt;killed</code> إلى مسجّلٍ وتقرأ تلك القيمة المخزّنة مؤقّتًا وحدها؛ ومعنى ذلك أنّ الخيط قد لا يرى كتابةً إلى <code>p-&gt;killed</code> أبدًا. وتمنع الأقفال مثل هذا التخزين المؤقّت.</p>
 <h2 id="lock-like-patterns-122-أنماط-شبيهة-بالقفل" dir="ltr">Lock-like patterns <bdi dir="rtl">(12.2 أنماط شبيهة بالقفل)</bdi></h2>
-<p>تستخدم xv6 في أماكنَ كثيرةٍ عدّادَ إشاراتٍ أو رايةً (flag) بطريقةٍ شبيهة بالقفل للإشارة إلى أنّ كائنًا مُخصَّصٌ ينبغي ألّا يُحرَّر أو يُعاد استخدامه. ويعمل <code>p-&gt;state</code> الخاصّ بالعمليّة على هذا النحو، كما يعمل عددُ الإشارات في البنى <code>file</code> و<code>inode</code> و<code>buf</code>. ومع أنّ قفلًا يحمي الراية أو عدّاد الإشارات في كلّ حالة، إلّا أنّ الأخير هو الذي يمنع تحرير الكائن قبل أوانه.</p>
-<p>ويستخدم نظام الملفّات عدّادات إشارات <code>struct inode</code> بوصفها نوعًا من القفل المشترك الذي تستطيع حيازته عمليّاتٌ متعدّدة، لتجنّب الجمود الذي كان سيقع لو استُخدمت الأقفال العاديّة. فمثلًا، تقفل الحلقة في <code>namex</code> الدليل الذي يسمّيه كلّ مُكوِّنٍ من مُكوّنات اسم المسار بالتتابع. لكنّ <code>namex</code> مضطرّ إلى تحرير كلّ قفلٍ في نهاية الحلقة، إذ إنّه لو حاز أقفالًا متعدّدةً لأمكن أن يجمد مع نفسه إن تضمّن اسم المسار نقطةً (مثل <code>a/./b</code>). وقد يجمد أيضًا مع بحثٍ متزامنٍ يتعلّق بالدليل وبـ<code>..</code>. وكما يشرح الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/fs.html#CH:FS">10</a>، فالحلّ هو أن تحمل الحلقة عقدة الدليل (inode) إلى التكرار التالي بعد زيادة عدّاد إشاراتها، دون أن تقفلها.</p>
+<p>تستخدم xv6 في أماكنَ كثيرةٍ عدّادَ إشاراتٍ أو رايةً <span class="latin-unit" dir="ltr">(flag)</span> بطريقةٍ شبيهة بالقفل للإشارة إلى أنّ كائنًا مُخصَّصٌ ينبغي ألّا يُحرَّر أو يُعاد استخدامه. ويعمل <code>p-&gt;state</code> الخاصّ بالعمليّة على هذا النحو، كما يعمل عددُ الإشارات في البنى <code>file</code> و<code>inode</code> و<code>buf</code>. ومع أنّ قفلًا يحمي الراية أو عدّاد الإشارات في كلّ حالة، إلّا أنّ الأخير هو الذي يمنع تحرير الكائن قبل أوانه.</p>
+<p>ويستخدم نظام الملفّات عدّادات إشارات <code>struct inode</code> بوصفها نوعًا من القفل المشترك الذي تستطيع حيازته عمليّاتٌ متعدّدة، لتجنّب الجمود الذي كان سيقع لو استُخدمت الأقفال العاديّة. فمثلًا، تقفل الحلقة في <code>namex</code> الدليل الذي يسمّيه كلّ مُكوِّنٍ من مُكوّنات اسم المسار بالتتابع. لكنّ <code>namex</code> مضطرّ إلى تحرير كلّ قفلٍ في نهاية الحلقة، إذ إنّه لو حاز أقفالًا متعدّدةً لأمكن أن يجمد مع نفسه إن تضمّن اسم المسار نقطةً (مثل <code>a/./b</code>). وقد يجمد أيضًا مع بحثٍ متزامنٍ يتعلّق بالدليل وبـ<code>..</code>. وكما يشرح الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/fs.html#CH:FS">10</a>، فالحلّ هو أن تحمل الحلقة عقدة الدليل <span class="latin-unit" dir="ltr">(inode)</span> إلى التكرار التالي بعد زيادة عدّاد إشاراتها، دون أن تقفلها.</p>
 <p>وبعضُ بنى البيانات محميّةٌ بآليّاتٍ مختلفةٍ في أزمنةٍ مختلفة، وقد تكون محميّةً في بعض الأحيان من الوصول المتزامن ضمْنًا ببنية شيفرة xv6 ذاتها بدلًا من أقفالٍ صريحة. فمثلًا، حين تكون صفحةٌ فيزيائيّة حرّة، فإنّها محميّةٌ بـ<code>kmem.lock</code>. فإذا خُصِّصت الصفحة بعدئذٍ لأنبوبٍ <code>(pipe.c:23)</code>، فهي محميّةٌ بقفلٍ مختلف (<code>pi-&gt;lock</code> المدمج). وإذا أُعيد تخصيص الصفحة لذاكرة مستخدم عمليّةٍ جديدة، فهي غير محميّةٍ بقفلٍ على الإطلاق. وبدلًا من ذلك، يحميها من الوصول المتزامن كونُ المخصّص لا يُعطي تلك الصفحة لأيّ عمليّةٍ أخرى (حتّى تُحرَّر). وملكيّة ذاكرة العمليّة الجديدة مركّبة: فأوّلًا يخصّصها الأب ويعمل عليها في <code>fork</code>، ثمّ يستخدمها الولد، و(بعد خروج الولد) يعود الأب مالكًا للذاكرة ويسلّمها إلى <code>kfree</code>. وهناك درسان هنا: قد يُحمى كائنُ البيانات من التزامن بطرائق مختلفةٍ في نقاطٍ مختلفةٍ من مدّة حياته، وقد تأخذ الحماية صورةَ بنيةٍ ضمْنيّةٍ بدلًا من أقفالٍ صريحة.</p>
 <p>ومثالٌ أخير شبه القفل هو الحاجة إلى تعطيل المقاطعات حول نداءات <code>mycpu()</code>، كما في <code>myproc()</code>. فتعطيل المقاطعات يجعل الشيفرة المُنادِيَة ذرّيّةً بالنسبة إلى مقاطعات المؤقّت التي قد تُجبر على تبديل السياق، فتنقل العمليّة إلى معالجٍ مختلف.</p>
 <h2 id="no-locks-at-all-123-بلا-أقفال-على-الإطلاق" dir="ltr">No locks at all <bdi dir="rtl">(12.3 بلا أقفالٍ على الإطلاق)</bdi></h2>
 <p>هناك بضعة مواضع تتشارك فيها xv6 بياناتٍ قابلة للتغيير بغير أقفالٍ على الإطلاق. أحدها في تنفيذ الأقفال الدورانية، مع أنّ المرء قد يرى تعليمات RISC-V الذرّية باعتبارها تعتمد على أقفالٍ مُنفَّذةٍ في العتاد. وهناك أيضًا المتغيّر <code>started</code> في <code>main.c</code>، المستخدم لمنع المعالجات الأخرى من التشغيل حتّى تُتمّ المعالجة صفر تهيئة xv6؛ ويضمن <code>volatile</code> أنّ المصرّف يُنشئ تعليمات تحميلٍ وتخزينٍ فعلًا.</p>
-<p>وتحتوي xv6 على حالاتٍ تكتب فيها معالجةٌ أو خيطٌ بعض البيانات، وتقرؤها معالجةٌ أو خيطٌ آخر، دون أن يكون هناك قفلٌ خاصٌّ مخصَّصٌ لحماية تلك البيانات. فمثلًا، في <code>fork</code>، يكتب الأب صفحات ذاكرة المستخدم الخاصّة بالولد، ويقرؤها الولد (خيطٌ مختلف، ربّما على معالجٍ مختلف)؛ ولا يحمي تلك الصفحات قفلٌ صريح. وهذه ليست مشكلةَ إقفالٍ بالمعنى الدقيق، إذ إنّ الولد لا يبدأ التنفيذ إلّا بعد أن يُتمّ الأب الكتابة. لكنّها مشكلةُ ترتيب ذاكرة (memory ordering) محتملة (انظر الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/lock.html#CH:LOCK">7</a>)، إذ لا سببَ لتوقّع أن ترى معالجةٌ كتاباتِ معالجةٍ أخرى دون حاجز ذاكرة (memory barrier). غير أنّ الأب يحرّر الأقفال، والولد يحوز الأقفال حين يبدأ تشغيله، لذا فإنّ حواجز الذاكرة في <code>acquire</code> و<code>release</code> تضمن أنّ معالجة الولد ترى كتابات الأب.</p>
+<p>وتحتوي xv6 على حالاتٍ تكتب فيها معالجةٌ أو خيطٌ بعض البيانات، وتقرؤها معالجةٌ أو خيطٌ آخر، دون أن يكون هناك قفلٌ خاصٌّ مخصَّصٌ لحماية تلك البيانات. فمثلًا، في <code>fork</code>، يكتب الأب صفحات ذاكرة المستخدم الخاصّة بالولد، ويقرؤها الولد (خيطٌ مختلف، ربّما على معالجٍ مختلف)؛ ولا يحمي تلك الصفحات قفلٌ صريح. وهذه ليست مشكلةَ إقفالٍ بالمعنى الدقيق، إذ إنّ الولد لا يبدأ التنفيذ إلّا بعد أن يُتمّ الأب الكتابة. لكنّها مشكلةُ ترتيب ذاكرة <span class="latin-unit" dir="ltr">(memory ordering)</span> محتملة (انظر الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/lock.html#CH:LOCK">7</a>)، إذ لا سببَ لتوقّع أن ترى معالجةٌ كتاباتِ معالجةٍ أخرى دون حاجز ذاكرة <span class="latin-unit" dir="ltr">(memory barrier)</span>. غير أنّ الأب يحرّر الأقفال، والولد يحوز الأقفال حين يبدأ تشغيله، لذا فإنّ حواجز الذاكرة في <code>acquire</code> و<code>release</code> تضمن أنّ معالجة الولد ترى كتابات الأب.</p>
 <h2 id="parallelism-124-التوازي" dir="ltr">Parallelism <bdi dir="rtl">(12.4 التوازي)</bdi></h2>
 <p>الإقفال في الأساس يتعلّق بقمع التوازي في مصلحة الصحّة. ولأنّ الأداء مهمٌّ أيضًا، فعلى مصمّمي النوى أن يفكّروا غالبًا في كيفية استخدام الأقفال بطريقةٍ تحقّق الصحّة وتسمح بالتوازي معًا. ومع أنّ xv6 غير مصمَّمٍ منهجيًّا لأداءٍ عالٍ، فما زال من الجدوى النظر في أيّ عمليّات xv6 تستطيع التنفيذ توازيًّا، وأيّها قد تتنازع على الأقفال.</p>
 <p>تُعدّ الأنابيب في xv6 مثالًا على توازيٍ جيّدٍ إلى حدٍّ ما. فلكلّ أنبوبٍ قفله الخاصّ، بحيث تستطيع عمليّاتٌ مختلفة قراءةَ أنابيب مختلفةٍ وكتابتها توازيًّا على معالجاتَ مختلفة. أمّا بالنسبة إلى أنبوبٍ معيّن، فعلى الكاتب والقارئ أن ينتظر كلٌّ منهما تحرير الآخر للقفل؛ إذ لا يستطيعان قراءةَ الأنبوب نفسه وكتابته في الوقت نفسه. ومن الصحيح أيضًا أنّ القراءة من أنبوبٍ فارغ (أو الكتابة إلى أنبوبٍ ممتلئ) يجب أن تحجب، لكنّ ذلك ليس بسبب نظام القفل.</p>
@@ -122,7 +122,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -130,8 +130,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

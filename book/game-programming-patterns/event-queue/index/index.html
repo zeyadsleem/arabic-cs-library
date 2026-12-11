@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Intent (طابور الأحداث) — طابور الأحداث (event queue)"/><!----><title>Intent (طابور الأحداث) | أنماط برمجة الألعاب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -100,11 +100,11 @@
 زراً، أو يسحب قائمة، أو يضغط مفتاحاً -- يولّد نظام التشغيل حدثاً. يقذف هذا الكائن
 نحو تطبيقك، ومهمّتك أن تلتقطه وتربطه ببعض السلوك المثير للاهتمام.</p>
 <aside name="event-driven">
-<p>هذا النمط من التطبيقات شائع إلى حدٍّ أنه يُعدّ نموذجاً برمجياً (paradigm):
+<p>هذا النمط من التطبيقات شائع إلى حدٍّ أنه يُعدّ نموذجاً برمجياً <span class="latin-unit" dir="ltr">(paradigm)</span>:
 <a href="http://en.wikipedia.org/wiki/Event-driven_programming"><em>البرمجة
 القائمة على الأحداث</em></a>.</p>
 </aside>
-<p>ولكي تستقبل هذه الرسائل، يوجد في أعماق شيفرتك مكان ما <em>حلقة أحداث</em> (event loop).
+<p>ولكي تستقبل هذه الرسائل، يوجد في أعماق شيفرتك مكان ما <em>حلقة أحداث</em> <span class="latin-unit" dir="ltr">(event loop)</span>.
 وهي تبدو تقريباً على هذا النحو:</p>
 <p>^code event-loop</p>
 <p>الاستدعاء إلى <code>getNextEvent()</code> يسحب شيئاً من إدخال المستخدم غير المعالَج إلى
@@ -112,13 +112,13 @@
 هو أن التطبيق <em>يسحب</em> الحدث حين يريده <em>هو</em>. لا يقفز نظام التشغيل فحسب إلى شيفرة ما
 في تطبيقك عندما يلمس المستخدم جهازاً طرفياً.</p>
 <aside name="interrupt">
-<p>على النقيض، <em>المقاطعات</em> (interrupts) القادمة من نظام التشغيل <em>تعمل</em> هكذا فعلاً. فحين
+<p>على النقيض، <em>المقاطعات</em> <span class="latin-unit" dir="ltr">(interrupts)</span> القادمة من نظام التشغيل <em>تعمل</em> هكذا فعلاً. فحين
 تقع مقاطعة، يوقف نظام التشغيل ما كان تطبيقك يفعله ويفرض عليه القفز إلى معالج
 المقاطعة. وهذا الفجائية هي سبب صعوبة التعامل مع المقاطعات.</p>
 </aside>
 <p>وهذا يعني أن حين يأتي إدخال المستخدم، فإن عليه أن يذهب إلى مكان ما حتى لا يفقده
 نظام التشغيل بين لحظة إبلاغ سائق الجهاز عنه ولحظة استدعاء تطبيقك لـ
-<code>getNextEvent()</code>. ذلك المكان هو <em>طابور</em> (queue).</p>
+<code>getNextEvent()</code>. ذلك المكان هو <em>طابور</em> <span class="latin-unit" dir="ltr">(queue)</span>.</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/event-queue-1.webp" alt="طابور أحداث. نظام التشغيل يضع فيه أحداث Shift وDown وUp وClick، والدالة getNextEvent() تسحبها منه." />
 <p>حين يأتي إدخال المستخدم، يضيفه نظام التشغيل إلى طابور من الأحداث غير المعالَجة.
 وحين تستدعي <code>getNextEvent()</code>، فإنها تسحب أقدم حدث من الطابور وتسلمه إلى تطبيقك.</p>
@@ -126,12 +126,12 @@
 <p>معظم <span name="game-loop">الألعاب</span> ليست قائمة على الأحداث بهذه الطريقة،
 لكن من الشائع أن تملك اللعبة طابور أحداث خاصاً بوصفه عمودها الفقري لجهازها العصبي.
 وسوف تسمع غالباً وصف «مركزي» أو «عام» أو «رئيسي» له. يُستخدم للتواصل عالي المستوى
-بين أنظمة اللعبة التي تريد أن تبقى مفصولة الترابط (decoupled).</p>
+بين أنظمة اللعبة التي تريد أن تبقى مفصولة الترابط <span class="latin-unit" dir="ltr">(decoupled)</span>.</p>
 <aside name="game-loop">
 <p>إن أردت معرفة <em>لماذا</em> ليست الألعاب قائمة على الأحداث، فافتح فصل <a
 href="/arabic-cs-library/book/game-programming-patterns/game-loop/index" class="pattern">حلقة اللعبة</a>.</p>
 </aside>
-<p>لنفترض أن لديك نظام <span name="tutorial">تعليمي</span> (tutorial) لعرض صناديق
+<p>لنفترض أن لديك نظام <span name="tutorial">تعليمي</span> <span class="latin-unit" dir="ltr">(tutorial)</span> لعرض صناديق
 مساعدة بعد أحداث معيّنة داخل اللعبة. مثلاً، في المرة الأولى التي يقتل فيها اللاعب
 وحشاً شريراً، تريد أن تُظهر فقاعة صغيرة تقول: «اضغط X لتلتقط الغنائم!»</p>
 <aside name="tutorial">
@@ -162,7 +162,7 @@ href="/arabic-cs-library/book/game-programming-patterns/game-loop/index" class="
 أن يجعل الشاشة السوداء تشعر كهفٍ هائل، وآدياجو من كمان في التوقيت المناسب يجعل
 أوتار قلبك ترنّ بتردّد متوافق.</p>
 <p>لكي نُهيّئ لعبتنا للاستماع إلى الصوت، سنبدأ بأبسط نهج ممكن ونرى كيف يسير. سنضيف
-محرّك <span name="singleton">«صوت»</span> صغيراً يملك واجهة برمجية (API) لتشغيل
+محرّك <span name="singleton">«صوت»</span> صغيراً يملك واجهة برمجية <span class="latin-unit" dir="ltr">(API)</span> لتشغيل
 صوت معيّن بناءً على مُعرِّف ومستوى صوت:</p>
 <aside name="singleton">
 <p>بينما أتجنّب نمط <a href="/arabic-cs-library/book/game-programming-patterns/singleton/index" class="gof-pattern">Singleton</a> في
@@ -184,7 +184,7 @@ href="/arabic-cs-library/book/game-programming-patterns/game-loop/index" class="
 <li><strong>المشكلة 1: الواجهة البرمجية تحجب المستدعي حتى يعالج محرّك الصوت الطلب
 بالكامل.</strong></li>
 </ul>
-<p>دالتنا <code>playSound()</code> <em>متزامنة</em> (synchronous) -- فهي لا تعود إلى المستدعي حتى تخرج
+<p>دالتنا <code>playSound()</code> <em>متزامنة</em> <span class="latin-unit" dir="ltr">(synchronous)</span> -- فهي لا تعود إلى المستدعي حتى تخرج
 النغمات من السمّاعات. فإن كان على ملف صوت أن يُحمَّل من القرص أولاً، فقد يستغرق
 ذلك وقتاً. وفي هذه الأثناء، تكون بقية اللعبة متجمّدة.</p>
 <p>متجاهلين ذلك مؤقتاً، ننتقل. في شيفرة الذكاء الاصطناعي، نضيف استدعاءً يُطلق أنة
@@ -221,15 +221,15 @@ Hatsworth in the Puzzling Adventure</a>. وحلّي هناك مشابه لما �
 <li><strong>المشكلة 3: تُعالَج الطلبات على الخيط الخطأ.</strong></li>
 </ul>
 <p>القاسم المشترك بين هذه المشكلات هو أن محرّك الصوت يفسّر استدعاء <code>playSound()</code> على
-أنه: «أسقط كل شيء واعزف الصوت الآن!» <em>الفورية</em> (immediacy) هي المشكلة. فأنظمة اللعبة
+أنه: «أسقط كل شيء واعزف الصوت الآن!» <em>الفورية</em> <span class="latin-unit" dir="ltr">(immediacy)</span> هي المشكلة. فأنظمة اللعبة
 الأخرى تستدعي <code>playSound()</code> <em>متى شاء لها</em>، لكن ليس بالضرورة حين يكون ملائماً لمحرّك
 الصوت أن يعالج ذلك الطلب. ولإصلاح ذلك، سنفصل <em>استقبال</em> الطلب عن <em>معالجته</em>.</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>يخزّن <strong>طابور</strong> (queue) سلسلة من <strong>الإشعارات أو الطلبات</strong> بترتيب «أول داخل أول
+<p>يخزّن <strong>طابور</strong> <span class="latin-unit" dir="ltr">(queue)</span> سلسلة من <strong>الإشعارات أو الطلبات</strong> بترتيب «أول داخل أول
 خارج». وإرسال إشعار <strong>يدفع الطلب إلى الطابور ويعود</strong>. ثم يعالج معالج الطلبات
 <strong>عناصر من الطابور</strong> في وقت لاحق. ويمكن معالجة الطلبات <strong>مباشرةً</strong> أو
 <strong>توجيهها إلى الأطراف المهتمّة</strong>. وهذا <strong>يفصل المرسِل عن المستقبل</strong> في <strong>الزمن</strong>
-وأيضاً <strong>على نحو ثابت</strong> (statically).</p>
+وأيضاً <strong>على نحو ثابت</strong> <span class="latin-unit" dir="ltr">(statically)</span>.</p>
 <h2 id="when-to-use-it-متى-تستخدمه" dir="ltr">When to Use It <bdi dir="rtl">(متى تستخدمه)</bdi></h2>
 <p>إن كنت تريد فقط فصل <em>مَن</em> يستقبل رسالة عن مرسِلها، فأنماط مثل <a
 href="/arabic-cs-library/book/game-programming-patterns/observer/index">المراقب</a> و<a href="/arabic-cs-library/book/game-programming-patterns/command/index">الأمر</a> ستتولّى ذلك
@@ -292,7 +292,7 @@ href="/arabic-cs-library/book/game-programming-patterns/observer/index">المر
 في الداخل. والقاعدة الشائعة لتفادي ذلك هي تفادي <em>إرسال</em> الأحداث من داخل شيفرة
 <em>تعالج</em> حدثاً.</p>
 <aside name="log">
-<p>من المفيد أيضاً وضع قدر من سجلّات التنقيح (debug logging) في نظام الأحداث لديك.</p>
+<p>من المفيد أيضاً وضع قدر من سجلّات التنقيح <span class="latin-unit" dir="ltr">(debug logging)</span> في نظام الأحداث لديك.</p>
 </aside>
 <h2 id="sample-code-شيفرة-نموذجية" dir="ltr">Sample Code <bdi dir="rtl">(شيفرة نموذجية)</bdi></h2>
 <p>لقد رأينا بالفعل بعض الشيفرة. وهي ليست مثالية، لكنها تملك الوظيفة الأساسية
@@ -301,7 +301,7 @@ href="/arabic-cs-library/book/game-programming-patterns/observer/index">المر
 <p>المشكلة الأولى أن واجهتنا البرمجية <em>تحجب</em>. فحين تشغّل قطعة شيفرة صوتاً، لا تستطيع
 فعل أي شيء آخر حتى تنتهي <code>playSound()</code> من تحميل المورد وتبدأ فعلاً في تحريك السمّاعة.</p>
 <p>نريد تأجيل ذلك العمل إلى ما بعد ذلك كي تستطيع <code>playSound()</code> أن تعود بسرعة. ولتحقيق
-ذلك، نحتاج إلى <em>تجسيد</em> (reify) طلب تشغيل الصوت. ونحتاج إلى بنية صغيرة تخزّن
+ذلك، نحتاج إلى <em>تجسيد</em> <span class="latin-unit" dir="ltr">(reify)</span> طلب تشغيل الصوت. ونحتاج إلى بنية صغيرة تخزّن
 تفاصيل الطلب المعلّق كي نتمكّن من الاحتفاظ به حتى وقت لاحق:</p>
 <p>^code play-message</p>
 <p>بعد ذلك، نحتاج إلى منح <code>Audio</code> بعض مساحة التخزين لمتابعة رسائل التشغيل هذه المعلّقة.
@@ -353,8 +353,8 @@ href="/arabic-cs-library/book/game-programming-patterns/data-locality/index" cla
 أن تتمكّن من سحب الطلبات من المخزن مع ترك البقية. بمعنى آخر، نحتاج إلى طابور
 حقيقي.</p>
 <h3 id="a-ring-buffer-مخزن-حلقي" dir="ltr">A ring buffer <bdi dir="rtl">(مخزن حلقي)</bdi></h3>
-<p>هناك طرق كثيرة لتنفيذ الطوابير، لكن المفضّل لديّ يُسمّى <em>مخزناً حلقياً</em> (ring
-buffer). فهو يحافظ على كل ما هو رائع في المصفوفات، مع السماح لنا بإزالة العناصر
+<p>هناك طرق كثيرة لتنفيذ الطوابير، لكن المفضّل لديّ يُسمّى <em>مخزناً حلقياً</em> <span class="latin-unit" dir="ltr">(ring
+buffer)</span>. فهو يحافظ على كل ما هو رائع في المصفوفات، مع السماح لنا بإزالة العناصر
 من مقدّمة الطابور تدريجياً.</p>
 <p>الآن، أعرف ما تفكّر فيه. إن أزلنا العناصر من بداية المصفوفة، أليس علينا أن نزيح
 كل العناصر المتبقّية؟ أليس ذلك بطيئاً؟</p>
@@ -366,7 +366,7 @@ buffer). فهو يحافظ على كل ما هو رائع في المصفوفا�
 <p><strong>رأس</strong> الطابور هو المكان الذي تُقرأ منه الطلبات. والرأس هو أقدم طلب معلّق.</p>
 </li>
 <li>
-<p><strong>الذيل</strong> (tail) هو الطرف الآخر. وهو الخانة في المصفوفة التي سيُكتب فيها الطلب
+<p><strong>الذيل</strong> <span class="latin-unit" dir="ltr">(tail)</span> هو الطرف الآخر. وهو الخانة في المصفوفة التي سيُكتب فيها الطلب
 التالي المُدرج. ولاحظ أنه يقع فقط <em>خارج</em> نهاية الطابور. يمكنك أن تconsideredه
 نطاقاً نصف مفتوح إن كان ذلك يساعد.</p>
 </li>
@@ -403,7 +403,7 @@ buffer). فهو يحافظ على كل ما هو رائع في المصفوفا�
 المصفوفة حين يبلغ نهايتها:</p>
 <p>^code ring-play</p>
 <p>استبدال <code>tail_++</code> بزيادة على حجم المصفوفة يجعل الذيل يلتفّ عائداً. والتغيير
-الآخر هو التحقّق (assertion). فنحن بحاجة إلى ضمان عدم فيض الطابور. ما دام في الطابور
+الآخر هو التحقّق <span class="latin-unit" dir="ltr">(assertion)</span>. فنحن بحاجة إلى ضمان عدم فيض الطابور. ما دام في الطابور
 عدد طلبات أقل من <code>MAX_PENDING</code>، فستوجد فجوة صغيرة من الخلايا غير المستخدَمة بين الرأس
 والذيل. وإذا امتلأ الطابور، فستختفي تلك الفجوة، وسيصطدم الذيل بالرأس -- تماماً كما
 تفعل أفعو بوروبوروس الغريبة -- ويبدأ في الكتابة فوقه. والتحقّق يضمن ألّا يحدث ذلك.</p>
@@ -432,7 +432,7 @@ buffer). فهو يحافظ على كل ما هو رائع في المصفوفا�
 بأكمله قبل أن يعود، وقد يكون ذلك <span name="slow">بطيئاً</span> إن كان الطابور
 كبيراً. قد يكون التجميع في <code>update()</code> بدلاً من ذلك أكثر منطقية.</p>
 <aside name="slow">
-<p>هناك طريقة أخرى لتفادي كلفة <em>O(n)</em> في مسح الطابور، وهي استخدام بنية بيانات مختلفة.
+<p>هناك طريقة أخرى لتفادي كلفة <em>O<span class="latin-unit" dir="ltr">(n)</span></em> في مسح الطابور، وهي استخدام بنية بيانات مختلفة.
 فإن استخدمنا جدول تجزئة مُفهرساً بـ<code>SoundId</code>، فيمكننا التحقق من التكرارات في زمن
 ثابت.</p>
 </aside>
@@ -476,7 +476,7 @@ buffer). فهو يحافظ على كل ما هو رائع في المصفوفا�
 <p>على المستوى الأعلى، كل ما نحتاج إلى فعله هو ضمان عدم تعديل الطابور بشكل متزامن.
 وبما أن <code>playSound()</code> تقوم بقدر ضئيل جداً من العمل -- أساساً إسناد بعض الحقول --
 فهي تستطيع القفل دون أن تحجب المعالجة طويلاً. وفي <code>update()</code>، ننتظر على متغيّر
-شروط (condition variable) كي لا نهدر دورات المعالج حتى يوجد طلب للمعالجة.</p>
+شروط <span class="latin-unit" dir="ltr">(condition variable)</span> كي لا نهدر دورات المعالج حتى يوجد طلب للمعالجة.</p>
 <h2 id="design-decisions-قرارات-التصميم" dir="ltr">Design Decisions <bdi dir="rtl">(قرارات التصميم)</bdi></h2>
 <p>تستخدم كثير من الألعاب طوابير الأحداث كجزء أساسي من بنيتها التواصلية، ويمكنك أن
 تقضي وقتاً طويلاً في تصميم كل أنواع التوجيه والتصفية المعقّدة للرسائل. لكن قبل أن
@@ -549,7 +549,7 @@ class="gof-pattern">الأمر</a>، ويمكن استخدام الطوابير 
 </li>
 <li>
 <p><em>لا عليك أن تقلق بشأن التنافس بين المستمعين.</em> فمع المستمعين المتعدّدين، عليك
-أن تقرّر هل يحصل <em>جميعهم</em> على كل عنصر (broadcast) أم هل يُوزَّع <em>كل</em> عنصر في
+أن تقرّر هل يحصل <em>جميعهم</em> على كل عنصر <span class="latin-unit" dir="ltr">(broadcast)</span> أم هل يُوزَّع <em>كل</em> عنصر في
 الطابور على مستمع <em>واحد</em> (وهذا أشبه بطابور أعمال).</p>
 <p>وفي الحالتين، قد ينتهي المستمعون إلى أداء عمل مكرر أو إلى التداخل مع بعضهم،
 وعليك أن تفكر بعناية في السلوك الذي تريده. ومع مستمع واحد، يختفي ذلك التعقيد.</p>
@@ -584,7 +584,7 @@ class="gof-pattern">الأمر</a>، ويمكن استخدام الطوابير 
 الخيوط العاملة بشكل متزامن.</p>
 <ul>
 <li><em>عليك الجدولة.</em> فبما أن كل عنصر يذهب إلى مستمع واحد، يحتاج الطابور إلى منطق
-يقرّر أفضل اختيار. قد يكون ذلك ببساطة تناوباً دورياً (round robin) أو اختيار
+يقرّر أفضل اختيار. قد يكون ذلك ببساطة تناوباً دورياً <span class="latin-unit" dir="ltr">(round robin)</span> أو اختيار
 عشوائي، أو قد يكون نظام أولويات أعقد.</li>
 </ul>
 </li>
@@ -638,7 +638,7 @@ class="gof-pattern">الأمر</a>، ويمكن استخدام الطوابير 
 <p>مع الإشعار المتزامن، لا يعود التنفيذ إلى المرسِل حتى تنتهي جميع المستقبِلات من
 معالجة الرسالة. وهذا يعني أن الرسالة نفسها تستطيع أن تعيش بأمان في متغيّر محلي على
 المكدّس. أما مع طابور، فتعمّر الرسالة أكثر من الاستدعاء الذي أدرجها.</p>
-<p>إن كنت تستخدم لغة ذات جمع القمامة (garbage collected)، فلا داعي للقلق كثيراً بشأن
+<p>إن كنت تستخدم لغة ذات جمع القمامة <span class="latin-unit" dir="ltr">(garbage collected)</span>، فلا داعي للقلق كثيراً بشأن
 هذا. ضع الرسالة في الطابور، وستبقى في الذاكرة طالما احتاج إليها أحد. أما في C أو
 C++، فيعتمد عليك أن تضمن بقاء الكائن حيّاً بالقدر الكافي.</p>
 <ul>
@@ -676,7 +676,7 @@ class="pattern">مجمّع الكائنات</a>.</p>
 <ul>
 <li>
 <p>لقد ذكرتُ هذا عدّة مرات، لكن هذا النمط هو في جوانب كثيرة فعيلة غير متزامنة
-(cousin) لنمط <a href="/arabic-cs-library/book/game-programming-patterns/observer/index" class="gof-pattern">المراقب</a> المعروف
+<span class="latin-unit" dir="ltr">(cousin)</span> لنمط <a href="/arabic-cs-library/book/game-programming-patterns/observer/index" class="gof-pattern">المراقب</a> المعروف
 جيداً.</p>
 </li>
 <li>
@@ -684,7 +684,7 @@ class="pattern">مجمّع الكائنات</a>.</p>
 المستقر هو «طابور الرسائل». وهو عادةً ما يشير إلى تجلي أعلى مستوى. فبينما تكون
 طوابير أحداثنا <em>داخل</em> تطبيق ما، تُستخدم طوابير الرسائل عادةً للتواصل <em>بين</em>
 التطبيقات.</p>
-<p>والمصطلح الآخر هو «نشر/اشتراك» (publish/subscribe)، ويُختصر أحياناً إلى
+<p>والمصطلح الآخر هو «نشر/اشتراك» <span class="latin-unit" dir="ltr">(publish/subscribe)</span>، ويُختصر أحياناً إلى
 «pubsub». تماماً كما «طابور الرسائل»، فهو عادةً ما يشير إلى أنظمة موزّعة أكبر،
 على عكس نمط البرمجة المتواضع الذي نركّز عليه هنا.</p>
 </li>
@@ -697,7 +697,7 @@ class="pattern">مجمّع الكائنات</a>.</p>
 المدخلات المعلّقة (يسمى <em>صندوق بريد</em>)، فقد أعيدت اختراع <a href="http://en.wikipedia.org/wiki/Actor_model">نموذج الممثّلين</a> في الحوسبة.</p>
 </li>
 <li>
-<p>نوع «القناة» (channel) المدمج في لغة البرمجة <a href="http://golang.org/">Go</a> هو في
+<p>نوع «القناة» <span class="latin-unit" dir="ltr">(channel)</span> المدمج في لغة البرمجة <a href="http://golang.org/">Go</a> هو في
 جوهره طابور أحداث أو رسائل.</p>
 </li>
 </ul>
@@ -707,7 +707,7 @@ class="pattern">مجمّع الكائنات</a>.</p>
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -715,8 +715,8 @@ class="pattern">مجمّع الكائنات</a>.</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

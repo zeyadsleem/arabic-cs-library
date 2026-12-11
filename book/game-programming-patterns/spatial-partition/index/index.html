@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Intent (التقسيم المكاني) — التقسيم المكاني (spatial partition)"/><!----><title>Intent (التقسيم المكاني) | أنماط برمجة الألعاب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -111,21 +111,21 @@
 <p>الحلقة الداخلية لا تمرّ فعلياً على كل الوحدات، بل تمرّ فقط على الوحدات التي لم
 يزرها الحلقة الخارجية بعد. وهذا يتجنّب مقارنة كل زوج من الوحدات <em>مرتين</em>، مرة بكل ترتيب.
 فإن كنا قد عالجنا اصطداماً بين A وB، فلا نحتاج إلى فحصه من جديد لـB وA.</p>
-<p>لكن بمصطلح Big-O، فالأمر لا يزال <em>O(n²)</em>.</p>
+<p>لكن بمصطلح Big-O، فالأمر لا يزال <em>O<span class="latin-unit" dir="ltr">(n²)</span></em>.</p>
 </aside>
 <h3 id="drawing-battle-lines-رسم-خطوط-المعركة" dir="ltr">Drawing battle lines <bdi dir="rtl">(رسم خطوط المعركة)</bdi></h3>
 <p>المشكلة التي نواجهها هي أن مصفوفة الوحدات لا تحمل أي ترتيب باطني. فللعثور على وحدة
 قريبة من موقع ما، علينا تمرير على المصفوفة كاملة. والآن، تخيّل أننا نبسّط لعبتنا قليلاً.
 فبدلاً من ميدان <em>معركة</em> ثنائي الأبعاد، تخيّل أنه خط <em>معركة</em> أحادي البعد.</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/spatial-partition-1.webp" alt="خط أعداد توجد عليه وحدات (Units) بإحداثيات مختلفة." />
-<p>في تلك الحالة، يمكننا تيسير الأمور على أنفسنا بأن <em>نرتّب</em> (sort) مصفوفة الوحدات حسب
+<p>في تلك الحالة، يمكننا تيسير الأمور على أنفسنا بأن <em>نرتّب</em> <span class="latin-unit" dir="ltr">(sort)</span> مصفوفة الوحدات حسب
 مواضعها على خط المعركة. وبمجرد أن نفعل ذلك، يمكننا استخدام شيء <span name="array">مثل</span>
 <a href="http://en.wikipedia.org/wiki/Binary_search">بحث ثنائي</a> للعثور على الوحدات القريبة دون
 اضطرار إلى مسح المصفوفة كاملة.</p>
 <aside name="array">
-<p>للبحث الثنائي تعقيد <em>O(log n)</em>، أي أن العثور على كل الوحدات المتقاتلة ينتقل من
-<em>O(n²)</em> إلى <em>O(n log n)</em>. ومثل <a href="http://en.wikipedia.org/wiki/Pigeonhole_sort">فرز الحُفر</a>
-يمكن أن يخفض ذلك إلى <em>O(n)</em>.</p>
+<p>للبحث الثنائي تعقيد <em>O<span class="latin-unit" dir="ltr">(log n)</span></em>، أي أن العثور على كل الوحدات المتقاتلة ينتقل من
+<em>O<span class="latin-unit" dir="ltr">(n²)</span></em> إلى <em>O<span class="latin-unit" dir="ltr">(n log n)</span></em>. ومثل <a href="http://en.wikipedia.org/wiki/Pigeonhole_sort">فرز الحُفر</a>
+يمكن أن يخفض ذلك إلى <em>O<span class="latin-unit" dir="ltr">(n)</span></em>.</p>
 </aside>
 <p>الدرس واضح إلى حدٍّ كبير: إذا خزّنا كائناتنا في بنية بيانات منظّمة حسب مواقعها، فسنتمكّن
 من العثور عليها بسرعة أكبر بكثير. وهذا النمط يتعلق بتطبيق تلك الفكرة على مساحات لها أكثر
@@ -142,7 +142,7 @@
 <p>وتتمثل المتطلّبات الأساسية لهذا النمط في أنك تملك مجموعة كائنات لكلٍّ منها نوع ما من
 الموضع، وأنك تجري استعلامات كافية للعثور على الكائنات بالموقع بحيث إن الأداء يعاني.</p>
 <h2 id="keep-in-mind-في-بالك" dir="ltr">Keep in Mind <bdi dir="rtl">(في بالك)</bdi></h2>
-<p>توجد التقسيمات المكانية لتخفيض عملية <em>O(n)</em> أو <em>O(n²)</em> إلى شيء أكثر قابلية
+<p>توجد التقسيمات المكانية لتخفيض عملية <em>O<span class="latin-unit" dir="ltr">(n)</span></em> أو <em>O<span class="latin-unit" dir="ltr">(n²)</span></em> إلى شيء أكثر قابلية
 للإدارة. وكلما زاد عدد الكائنات لديك، زادت قيمتها. وعلى النقيض، إن كان لديك <em>n</em> صغير بما
 يكفي، فقد لا يستحق الأمر كل هذا العناء.</p>
 <p>وبما أن هذا النمط يتضمّن تنظيم الكائنات حسب مواضعها، فإن الكائنات التي <em>تتغيّر</em>
@@ -207,7 +207,7 @@ Enough لكتابة القوائم المترابطة من الصفر.</p>
 <p><span name="floor"></span></p>
 <p>^code add</p>
 <aside name="floor">
-<p>القسمة على حجم الخانة تحوّل إحداثيات العالم إلى فضاء الخلايا. ثم يُ(Qt casting) إلى
+<p>القسمة على حجم الخانة تحوّل إحداثيات العالم إلى فضاء الخلايا. ثم يُ<span class="latin-unit" dir="ltr">(Qt casting)</span> إلى
 <code>int</code> يقتطع الجزء الكسري فنحصل على فهرس الخانة.</p>
 </aside>
 <p>إنه شيء هشّ قليلاً كما هي الحال دائماً مع شيفرة القوائم المترابطة، لكن الفكرة الأساسية
@@ -303,7 +303,7 @@ name="neighbor">أربع</span> من الخلايا الثماني المجاو�
 <h2 id="design-decisions-قرارات-التصميم" dir="ltr">Design Decisions <bdi dir="rtl">(قرارات التصميم)</bdi></h2>
 <p>هناك قائمة قصيرة نسبياً من بنى التقسيم المكاني المحدّدة جيداً، وكان أحد الخيارات أن
 نمرّ عليها واحدة تلو الأخرى هنا. وبدلاً من ذلك، حاولتُ تنظيمها حسب خصائصها الجوهرية.
-وأملّ أن يساعدك هذا، بعد أن تتعلّم عن الأشجار الرباعية وتقسيمات الفضاء الثنائية (BSPs)
+وأملّ أن يساعدك هذا، بعد أن تتعلّم عن الأشجار الرباعية وتقسيمات الفضاء الثنائية <span class="latin-unit" dir="ltr">(BSPs)</span>
 وما شابهها، على فهم <em>كيف</em> و<em>لماذا</em> تعمل، ولماذا قد تختار واحدة على الأخرى.</p>
 <h3 id="is-the-partition-hierarchical-or-flat-هل-التقسيم-هرمي-أم-مسطح" dir="ltr">Is the partition hierarchical or flat? <bdi dir="rtl">(هل التقسيم هرمي أم مسطّح؟)</bdi></h3>
 <p>قسم مثال الشبكة لدينا الفضاء إلى مجموعة مسطّحة واحدة من الخلايا. وعلى النقيض من ذلك،
@@ -363,7 +363,7 @@ name="neighbor">أربع</span> من الخلايا الثماني المجاو�
 <p>الهدف هو الحصول على تقسيم <em>متوازن</em> تحتوي فيه كل منطقة على العدد نفسه تقريباً من الكائنات
 من أجل الحصول على أفضل أداء. وتخيّل في مثال الشبكة لدينا لو كانت جميع الوحدات
 مجمّعة في زاوية واحدة من ميدان المعركة. فستكون جميعها في الخانة نفسها، وستعود شيفرتنا
-للعثور على الهجمات إلى مشكلة <em>O(n²)</em> الأصلية التي نحاول حلّها.</p>
+للعثور على الهجمات إلى مشكلة <em>O<span class="latin-unit" dir="ltr">(n²)</span></em> الأصلية التي نحاول حلّها.</p>
 <ul>
 <li>
 <p><strong>إذا كان التقسيم مستقلاً عن الكائنات:</strong></p>
@@ -395,7 +395,7 @@ AVL: فحين تضيف عنصراً واحداً، قد تنتهي إلى إعا
 <p>تقسّم التقسيمات المكانية مثل BSPs وأشجار k-d العالم بشكل تعاودياً بحيث يحتوي كل نصف
 على العدد نفسه تقريباً من الكائنات. وللقيام بذلك، عليك أن تعدّ عدد الكائنات في كل
 جانب عند اختيار المستويات التي نقسم على امتدادها. وسلّم تسلسل أحجام الحدود
-(bounding volume hierarchies) هو نوع آخر من تقسيمات المساحة يحسّن لأجل مجموعة
+<span class="latin-unit" dir="ltr">(bounding volume hierarchies)</span> هو نوع آخر من تقسيمات المساحة يحسّن لأجل مجموعة
 الكائنات المحدّدة في العالم.</p>
 <ul>
 <li>
@@ -416,10 +416,10 @@ AVL: فحين تضيف عنصراً واحداً، قد تنتهي إلى إعا
 <p><strong>إذا كان التقسيم مستقلاً عن الكائنات، لكن <em>التسلسل الهرمي</em> يعتمد على
 الكائنات:</strong></p>
 <p>يستحق تقسيم مكاني واحد ذكراً خاصاً لأنه يجمع بعض أفضل خصائص التقسيمات الثابتة
-والمتكيفة معاً: <span name="quad">الأشجار الرباعية</span> (quadtrees).</p>
+والمتكيفة معاً: <span name="quad">الأشجار الرباعية</span> <span class="latin-unit" dir="ltr">(quadtrees)</span>.</p>
 <aside name="quad">
 <p>تقسّم الشجرة الرباعية الفضاء ثنائي الأبعاد. و نظيرها ثلاثي الأبعاد هو <em>الشجرة
-الثمانية</em> (octree)، التي تأخذ <em>حجماً</em> وتقسمه إلى ثمانية <em>مكعّبات</em>. وبصرف النظر عن
+الثمانية</em> <span class="latin-unit" dir="ltr">(octree)</span>، التي تأخذ <em>حجماً</em> وتقسمه إلى ثمانية <em>مكعّبات</em>. وبصرف النظر عن
 البُعد الإضافي، فإنها تعمل تماماً مثل شقيقتها المسطّحة.</p>
 </aside>
 <p>تبدأ الشجرة الرباعية بالفضاء كاملاً كتقسيمة واحدة. فإذا تجاوز عدد الكائنات في الفضاء
@@ -515,7 +515,7 @@ AVL: فحين تضيف عنصراً واحداً، قد تنتهي إلى إعا
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -523,8 +523,8 @@ AVL: فحين تضيف عنصراً واحداً، قد تنتهي إلى إعا
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

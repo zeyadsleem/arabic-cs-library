@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل) — واجهات المؤسسات"/><!----><title>Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -101,7 +101,7 @@ pnpm dev
 <h3 id="explore-in-the-browser-استكشف-في-المتصفح" dir="ltr">Explore in the browser <bdi dir="rtl">(استكشف في المتصفح)</bdi></h3>
 <ol>
 <li>افتح <a href="http://localhost:3000/">http://localhost:3000</a></li>
-<li>افتح <strong>DevTools</strong> → تبويب <strong>الشبكة (Network)</strong></li>
+<li>افتح <strong>DevTools</strong> → تبويب <strong>الشبكة <span class="latin-unit" dir="ltr">(Network)</span></strong></li>
 <li>ابحث عن <code>mf-manifest.json</code> وهو يُحمَّل من المنفذ 3001</li>
 <li>سترى أيضًا ملفات الحزم محمَّلة من remote module—وهي شيفرة لوحة التحليلات، مُقدَّمة من خادم تطوير remote module.</li>
 </ol>
@@ -153,7 +153,7 @@ pnpm dev
 <p>يستخدم كل من host وـ remote module React. وبلا تهيئة shared dependencies، سيحزم كل منهما نسخته الخاصة—وهو ما يكسر الخطافات والسياق وكل ما يعتمد على نسخة React واحدة.</p>
 <h3 id="what-to-look-at-ما-الذي-تنظر-إليه-1" dir="ltr">What to look at <bdi dir="rtl">(ما الذي تنظر إليه)</bdi></h3>
 <p>في ملفي تهيئة rsbuild (<a href="https://github.com/stevekinney/enterprise-ui-federation/blob/main/host/rsbuild.config.ts"><code>host/rsbuild.config.ts</code></a> و<a href="https://github.com/stevekinney/enterprise-ui-federation/blob/main/remote-analytics/rsbuild.config.ts"><code>remote-analytics/rsbuild.config.ts</code></a>)، ابحث عن تهيئة <code>shared</code>. ويضبط الملفان <code>singleton: true</code> و<code>eager: true</code> على كل shared dependencies:</p>
-<p><em>rsbuild.config.ts (shared)</em></p>
+<p><em>rsbuild.config.ts <span class="latin-unit" dir="ltr">(shared)</span></em></p>
 <pre><code class="language-typescript"><span class="hljs-attr">shared</span>: {
   <span class="hljs-attr">react</span>: { <span class="hljs-attr">singleton</span>: <span class="hljs-literal">true</span>, <span class="hljs-attr">eager</span>: <span class="hljs-literal">true</span> },
   <span class="hljs-string">&quot;react-dom&quot;</span>: { <span class="hljs-attr">singleton</span>: <span class="hljs-literal">true</span>, <span class="hljs-attr">eager</span>: <span class="hljs-literal">true</span> },
@@ -171,7 +171,7 @@ pnpm dev
 <p>يظهر <a href="https://npm.im/@nanostores/react"><code>@nanostores/react</code></a> في تهيئة المشاركة لدى remote module رغم أنه ليس في <code>package.json</code> الخاصة بها بعد—وهذا مقصود. فقد هُيّئ مسبقًا كي تكون إزالة التكرار في federation جاهزة عندما تثبّت الحزمة في <strong>الخطوة 4c</strong>. ولن تحتاج إلى لمس التهيئة لاحقًا.</p>
 </blockquote>
 <p><strong>تجربة:</strong> أضف <code>requiredVersion</code> و<code>strictVersion</code> إلى مدخل React القائم لديك في <a href="https://github.com/stevekinney/enterprise-ui-federation/blob/main/remote-analytics/rsbuild.config.ts"><code>rsbuild.config.ts</code></a> الخاص بـ remote module. أبقِ <code>singleton: true</code> و<code>eager: true</code> في مكانهما، وأضف الحقلين الجديدين فقط:</p>
-<p><em>rsbuild.config.ts (shared)</em></p>
+<p><em>rsbuild.config.ts <span class="latin-unit" dir="ltr">(shared)</span></em></p>
 <pre><code class="language-typescript"><span class="hljs-attr">shared</span>: {
   <span class="hljs-attr">react</span>: {
     <span class="hljs-attr">singleton</span>: <span class="hljs-literal">true</span>,
@@ -362,7 +362,7 @@ pnpm dev
 <thead>
 <tr>
 <th></th>
-<th>runtime (federation)</th>
+<th>runtime <span class="latin-unit" dir="ltr">(federation)</span></th>
 <th>build time (مساحة العمل)</th>
 </tr>
 </thead>
@@ -413,7 +413,7 @@ pnpm dev
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -421,8 +421,8 @@ pnpm dev
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

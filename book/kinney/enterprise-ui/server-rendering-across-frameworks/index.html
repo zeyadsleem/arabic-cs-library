@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل) — واجهات المؤسسات"/><!----><title>Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -95,7 +95,7 @@
 <h2 id="nuxt-وvue">Nuxt وVue</h2>
 <p>نظام التفاعلية في Vue — <code>ref</code> و<code>computed</code> و<code>watch</code> — يعمل بالطريقة نفسها على server وفي المتصفح. وهذا هو الأساس الذي يبني عليه Nuxt. فبينما اخترعت React نموذج حدود وحدات جديدًا لشفرة server، يأخذ Nuxt تفاعلية Vue القائمة ويلفّها باصطلاحات تحدد <em>متى</em> تعمل الشفرة على server مقابل المتصفح.</p>
 <h3 id="data-loading-تحميل-البيانات" dir="ltr">Data loading <bdi dir="rtl">(تحميل البيانات)</bdi></h3>
-<p>أساسيات تحميل البيانات في Nuxt هي <a href="https://nuxt.com/docs/getting-started/data-fetching"><code>useAsyncData</code></a> و<code>useFetch</code>. وكلتاهما تعمل على server أثناء <strong>rendering (التصيير)</strong> على server، وتُسلسل النتيجة في كائن حِمل (payload)، وتنقله إلى المتصفح حتى لا يعيد جلب البيانات نفسها أثناء <strong>hydration (الترطيب)</strong>. ويستخدم التسلسل <a href="https://github.com/Rich-Harris/devalue">devalue</a>، الذي يتعامل مع Dates وMaps وSets ومراجع Vue — لا مع المجموعة الآمنة في JSON فقط.</p>
+<p>أساسيات تحميل البيانات في Nuxt هي <a href="https://nuxt.com/docs/getting-started/data-fetching"><code>useAsyncData</code></a> و<code>useFetch</code>. وكلتاهما تعمل على server أثناء <strong>rendering (التصيير)</strong> على server، وتُسلسل النتيجة في كائن حِمل <span class="latin-unit" dir="ltr">(payload)</span>، وتنقله إلى المتصفح حتى لا يعيد جلب البيانات نفسها أثناء <strong>hydration (الترطيب)</strong>. ويستخدم التسلسل <a href="https://github.com/Rich-Harris/devalue">devalue</a>، الذي يتعامل مع Dates وMaps وSets ومراجع Vue — لا مع المجموعة الآمنة في JSON فقط.</p>
 <pre><code class="language-typescript"><span class="hljs-comment">// In a page or component setup</span>
 <span class="hljs-keyword">const</span> { <span class="hljs-attr">data</span>: posts } = <span class="hljs-keyword">await</span> <span class="hljs-title function_">useFetch</span>(<span class="hljs-string">&#x27;/api/posts&#x27;</span>);
 </code></pre>
@@ -180,7 +180,7 @@
 <p>حد server/العميل في Astro هو الأبسط بين كل الأطر هنا. فمكوّن <code>.astro</code> <em>دائمًا</em> خاص بـ server. يُصيَّر إلى HTML على server، ولا يرسل JavaScript، ولا يُرطَّب أبدًا. ومكوّن React أو Vue أو Svelte مضمَّن في صفحة Astro مع توجيه <code>client:*</code> <em>دائمًا</em> يُرطَّب في المتصفح. ولا يوجد مكوّن مختلط التنفيذ ولا توجيه لتعليم شفرة server — فملفات <code>.astro</code> <em>هي</em> شفرة server.</p>
 <p>هذه المباشرة هي المقصد. فلا تحتاج إلى التفكير في مخططات الوحدات أو حدود التسلسل لأن نوع الملف يخبرك بكل شيء. فإذا كنت تكتب <code>.astro</code> فأنت على server. وإذا كنت تضمّن مكوّن إطار عمل، فأنت تختار استراتيجية ترطيبه صراحةً.</p>
 <h3 id="data-loading-تحميل-البيانات-2" dir="ltr">Data loading <bdi dir="rtl">(تحميل البيانات)</bdi></h3>
-<p>تحمّل مكوّنات Astro البيانات مباشرةً في كتلة المقدمة (frontmatter) الخاصة بها. وللمواقع المدفوعة بالمحتوى، توفّر مجموعات محتوى Astro <a href="https://docs.astro.build/en/guides/content-collections/"><code>getCollection()</code></a> و<code>getEntry()</code> للوصول الآمن أنواعيًا إلى المحتوى المنظم:</p>
+<p>تحمّل مكوّنات Astro البيانات مباشرةً في كتلة المقدمة <span class="latin-unit" dir="ltr">(frontmatter)</span> الخاصة بها. وللمواقع المدفوعة بالمحتوى، توفّر مجموعات محتوى Astro <a href="https://docs.astro.build/en/guides/content-collections/"><code>getCollection()</code></a> و<code>getEntry()</code> للوصول الآمن أنواعيًا إلى المحتوى المنظم:</p>
 <pre><code class="language-astro">---
 import { getCollection } from 'astro:content';
 const posts = await getCollection('blog', ({ data }) =&gt; !data.draft);
@@ -324,7 +324,7 @@ const posts = await getCollection('blog', ({ data }) =&gt; !data.draft);
 <td>مخزَّنة (التدفق في Nuxt 5)</td>
 <td>وضع تصيير عند الطلب</td>
 <td><code>renderToStream</code> + حالة مُسلسَلة</td>
-<td>تصيير تدفقي على server (v20+)</td>
+<td>تصيير تدفقي على server <span class="latin-unit" dir="ltr">(v20+)</span></td>
 </tr>
 <tr>
 <td>الطفرات</td>
@@ -357,7 +357,7 @@ const posts = await getCollection('blog', ({ data }) =&gt; !data.draft);
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -365,8 +365,8 @@ const posts = await getCollection('blog', ({ data }) =&gt; !data.draft);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

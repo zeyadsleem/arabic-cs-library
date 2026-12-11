@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Appendix A: A Brief Look at Fundamental Database Design Decisions (الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية) — الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية"/><!----><title>Appendix A: A Brief Look at Fundamental Database Design Decisions (الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية) | أداء قواعد البيانات على نطاق واسع</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -91,7 +91,7 @@
 <p>كذلك، التجزئة الآلية ليست كلها متشابهة. وأكثر نهجين شيوعًا في فئة قواعد البيانات التي تناولناها في هذا الكتاب هما:</p>
 <ul>
 <li><strong>التجزئة القائمة على النطاقات</strong>: تقسيم البيانات إلى نطاقات متلاصقة تحدّدها قيم مفتاح التجزئة. توفّر أفضل أداء لعمليات البحث بالنطاقات، لكنها عرضة في غير ذلك لظهور نقاط ساخنة. (تستخدم Bigtable وHBase هذا النهج.)</li>
-<li><strong>التجزئة القائمة على التلبيد (Hash)</strong>: تقسيم البيانات بالتساوي وعشوائيًا على الأجزاء وفقًا لخوارزمية تجزئة. توفّر أفضل أداء في معظم السيناريوهات. (تستخدم Cassandra وScyllaDB وDynamoDB وRedis هذا النهج.)</li>
+<li><strong>التجزئة القائمة على التلبيد <span class="latin-unit" dir="ltr">(Hash)</span></strong>: تقسيم البيانات بالتساوي وعشوائيًا على الأجزاء وفقًا لخوارزمية تجزئة. توفّر أفضل أداء في معظم السيناريوهات. (تستخدم Cassandra وScyllaDB وDynamoDB وRedis هذا النهج.)</li>
 </ul>
 <p>كما أن المستوى الذي تُنفَّذ عنده التجزئة مهم أيضًا. وأكثر نهج شيوعًا هو التجزئة لكل عقدة: توزيع البيانات على عقد خوادم قاعدة بيانات منفصلة. وهناك خيار آخر هو التجزئة لكل نواة في خادمك، عبر جميع الخوادم في العنقود. وهذا يقسّم موارد الخادم إلى وحدات لا تشارك شيئًا: نواة معالج وذاكرة وصول عشوائي وتخزين دائم وإدخال/إخراج شبكي. وميزة هذا النهج أنه يعظّم الاستفادة من كل النوى المتاحة في معماريات العتاد متعددة المعالجات. وإذا اقترن بمشغّلات مدركة للتجزئة، فكل عميل يكتب أو يطلب بيانات يمكنه إرسال الاستعلامات مباشرة إلى نواة المعالج المسؤولة عن ذلك الجزء من البيانات. وهذا يقلّل الأجزاء الساخنة ويزيل قفزات إضافية، فيتحسّن الأداء. غير أنك إن لم تكن تعمل على خوادم قوية، فمن غير المرجّح أن تستفيد استفادة كاملة من مكاسب الأداء المحتملة هنا.</p>
 <h3 id="replication-النسخ-المتماثل" dir="ltr">Replication <bdi dir="rtl">(النسخ المتماثل)</bdi></h3>
@@ -110,7 +110,7 @@
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-appendix-a-3.jpg" alt="رسم بياني للنسخ المتماثل بنمط التنشيط المزدوج على ثلاث عقد: بيانات العقدة الوسطى A وB وC وD وE وF تُنْسَخ إلى العقدتين الجانبيتين"></p>
 <p><strong>الشكل أ-3. نسخ متماثل كامل بنمط التنشيط المزدوج</strong></p>
 <p>هنا، تُنسَخ كل البيانات في طوبولوجيا تنشيط مزدوج بلا قائد. وكل عقدة تستطيع قبول عمليات القراءة والكتابة، فكلها أنداد في إدارة عبء العمل. وعند تطبيق هذه الاستراتيجية، لن يؤدّي فقدان جزء من العنقود إلى فقدان بيانات.</p>
-<p>وتقود هذه الطوبولوجيا ذات التنشيط المزدوج بلا قائد إلى ما يُسمّى <em>الاتّساق النهائي</em>: ضمان أن التحديث، حين يُجرى في قاعدة بيانات موزّعة، سينعكس في النهاية في كل العقد التي تخزّن البيانات، فتكون النتيجة نفسها في كل مرة يُستعلَم فيها عن البيانات. وفي نظام متّسق نهائيًا، تحدّد استراتيجية النسخ المتماثل رقمًا يُسمّى «عامل النسخ المتماثل» (RF)، وهو عدد العقد التي يمكن أن توجد عليها حصة البيانات. كما تتوافق كتابة البيانات في مثل هذا النظام (وقراءتها منه) مع متطلبات اتّساق مختلفة، يُشار إليها بمستوى الاتّساق (CL).</p>
+<p>وتقود هذه الطوبولوجيا ذات التنشيط المزدوج بلا قائد إلى ما يُسمّى <em>الاتّساق النهائي</em>: ضمان أن التحديث، حين يُجرى في قاعدة بيانات موزّعة، سينعكس في النهاية في كل العقد التي تخزّن البيانات، فتكون النتيجة نفسها في كل مرة يُستعلَم فيها عن البيانات. وفي نظام متّسق نهائيًا، تحدّد استراتيجية النسخ المتماثل رقمًا يُسمّى «عامل النسخ المتماثل» <span class="latin-unit" dir="ltr">(RF)</span>، وهو عدد العقد التي يمكن أن توجد عليها حصة البيانات. كما تتوافق كتابة البيانات في مثل هذا النظام (وقراءتها منه) مع متطلبات اتّساق مختلفة، يُشار إليها بمستوى الاتّساق <span class="latin-unit" dir="ltr">(CL)</span>.</p>
 <p>وأكثر مستويات الاتّساق تقييدًا يُسمّى غالبًا «الكل». والكتابة في هذا النمط تعني أن البيانات يجب أن تُكتب على القرص في كل العقد المماثلة في العنقود. وتعيد القراءة البيانات بعد أن تستجيب كل النسخ المماثلة، وتفشل عملية القراءة إذا لم تستجب نسخة مماثلة واحدة على الأقل.</p>
 <p>وقد تحدّد بعض مستويات الاتّساق الأقل تقييدًا والأعلى أداءً العدد الدقيق للعقد التي يجب أن تؤكّد العملية. وعادةً يُختار هذا العدد في المدى من واحد إلى ثلاثة، بحسب عدد النسخ المماثلة التي يتوقّع مشغّل العنقود تعرّضها للعطب.</p>
 <p>ومستوى اتّساق «النصاب» يوفّر اتّساقًا أقوى بكثير للبيانات. والكتابة أو القراءة عند هذا المستوى تعني أن أغلبية العقد في مجموعة النسخ المتماثل ينبغي أن تؤكّد العملية. وفي إعدادات مراكز البيانات المتعددة، كثيرًا ما يكون لاتّساق النصاب مستويات فرعية بحسب مراكز البيانات التي تنتمي إليها العقد في مجموعة النسخ المتماثل.</p>
@@ -152,7 +152,7 @@
 <p><a href="https://www.oreilly.com/library/view/database-internals/9781492040330/"><em>Database Internals: A Deep Dive Into How Distributed Data Systems Work</em></a>، لـAlex Petrov (الفصل 14)</p>
 <p><a href="https://martinfowler.com/books/nosql.html"><em>NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence</em></a>، لـPramod J. Sadalage وMartin Fowler (الفصل 4)</p>
 <h2 id="b-tree-vs-lsm-tree-شجرة-b-مقابل-شجرة-lsm" dir="ltr">B-Tree vs LSM Tree <bdi dir="rtl">(شجرة B مقابل شجرة LSM)</bdi></h2>
-<p>كما ذُكر عند الحديث عن نسب القراءة إلى الكتابة في الفصل 2، فإن أشجار LSM، الموضّحة في الشكل أ-6، مُحسّنة لأحمال العمل المكثّفة الكتابة، بينما أشجار B مُحسّنة لأحمال العمل المكثّفة القراءة. وقواعد البيانات القائمة على LSM إضافة فقط. فهي لا تحدّث القيم أبدًا، بل تضيف قيمًا جديدة وحسب. وهذا يعني أن قاعدة البيانات، حين تخدم القراءات، قد تحتاج إلى بحث طويل للعثور على القيمة المناسبة. غير أن الضغط (Compaction) يمكن أن يساعد في تجنّب هذا التضخيم في القراءة. واختيار استراتيجية ضغط فعّالة لحملك، إضافة إلى تحسين توقيت تنفيذ عمليات الضغط، يمكن أن يؤثّر تأثيرًا كبيرًا في كلفة القراءة المرتبطة أحيانًا بأشجار LSM. كذلك، تتيح آليات مثل التخزين المؤقت المدمج لقاعدة بيانات قائمة على LSM تحقيق قراءات سريعة فضلًا عن الكتابات.</p>
+<p>كما ذُكر عند الحديث عن نسب القراءة إلى الكتابة في الفصل 2، فإن أشجار LSM، الموضّحة في الشكل أ-6، مُحسّنة لأحمال العمل المكثّفة الكتابة، بينما أشجار B مُحسّنة لأحمال العمل المكثّفة القراءة. وقواعد البيانات القائمة على LSM إضافة فقط. فهي لا تحدّث القيم أبدًا، بل تضيف قيمًا جديدة وحسب. وهذا يعني أن قاعدة البيانات، حين تخدم القراءات، قد تحتاج إلى بحث طويل للعثور على القيمة المناسبة. غير أن الضغط <span class="latin-unit" dir="ltr">(Compaction)</span> يمكن أن يساعد في تجنّب هذا التضخيم في القراءة. واختيار استراتيجية ضغط فعّالة لحملك، إضافة إلى تحسين توقيت تنفيذ عمليات الضغط، يمكن أن يؤثّر تأثيرًا كبيرًا في كلفة القراءة المرتبطة أحيانًا بأشجار LSM. كذلك، تتيح آليات مثل التخزين المؤقت المدمج لقاعدة بيانات قائمة على LSM تحقيق قراءات سريعة فضلًا عن الكتابات.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-appendix-a-6.jpg" alt="شجرة LSM مُحسّنة لأحمال العمل المكثّفة الكتابة؛ فهي لا تحدّث القيم أبدًا، بل تضيف قيمًا جديدة فقط إلى قاعدة البيانات"></p>
 <p><strong>الشكل أ-6. في أشجار LSM، ينشئ الضغط ملفات أقل وأكبر حجمًا</strong></p>
 <p>وفي المقابل، قواعد البيانات القائمة على أشجار B (كما في الشكل أ-7) مُحسّنة للقراءات. وتوفّر أشجار B قراءات سريعة لأن بنيتها، وانعدام الازدواج فيها، يجعلان البحث فيها أكثر كفاءة بكثير من أشجار LSM. فاجتياز الشجرة مسار مباشر نزولًا في شجرة، بخلاف البحث عبر ملفات كثيرة محتملة كما في أشجار LSM.</p>
@@ -217,7 +217,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -225,8 +225,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

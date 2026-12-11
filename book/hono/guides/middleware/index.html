@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Middleware (الوسيط) — الأدلة"/><!----><title>Middleware (الوسيط) | Hono — إطار العمل للويب على معايير الويب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -85,9 +85,9 @@
 <h2 id="definition-of-middleware-تعريف-البرمجيات-الوسيطة" dir="ltr">Definition of Middleware <bdi dir="rtl">(تعريف البرمجيات الوسيطة)</bdi></h2>
 <ul>
 <li>المعالج - ينبغي أن يعيد <code>Response</code> كائن. سيُستدعى معالج واحد فقط.</li>
-<li>البرمجيات الوسيطة - ينبغي <code>await next()</code> وعدم إرجاع أي شيء لاستدعاء البرمجية الوسيطة (Middleware) التالية، <strong>أو</strong> إرجاع <code>Response</code> للخروج المبكر.</li>
+<li>البرمجيات الوسيطة - ينبغي <code>await next()</code> وعدم إرجاع أي شيء لاستدعاء البرمجية الوسيطة <span class="latin-unit" dir="ltr">(Middleware)</span> التالية، <strong>أو</strong> إرجاع <code>Response</code> للخروج المبكر.</li>
 </ul>
-<p>يمكن للمستخدم تسجيل البرمجيات الوسيطة باستخدام <code>app.use</code> أو باستخدام <code>app.HTTP_METHOD</code> بالإضافة إلى المعالجات. في هذه الميزة، من السهل تحديد المسار والطريقة (method).</p>
+<p>يمكن للمستخدم تسجيل البرمجيات الوسيطة باستخدام <code>app.use</code> أو باستخدام <code>app.HTTP_METHOD</code> بالإضافة إلى المعالجات. في هذه الميزة، من السهل تحديد المسار والطريقة <span class="latin-unit" dir="ltr">(method)</span>.</p>
 <pre><code class="language-ts"><span class="hljs-comment">// match any method, all routes</span>
 app.<span class="hljs-title function_">use</span>(<span class="hljs-title function_">logger</span>())
 
@@ -100,12 +100,12 @@ app.<span class="hljs-title function_">post</span>(<span class="hljs-string">&#x
 <p>إذا أعاد المعالج <code>Response</code>، فسيُستخدم للمستخدم النهائي وسيتوقف عن المعالجة.</p>
 <pre><code class="language-ts">app.<span class="hljs-title function_">post</span>(<span class="hljs-string">&#x27;/posts&#x27;</span>, <span class="hljs-function">(<span class="hljs-params">c</span>) =&gt;</span> c.<span class="hljs-title function_">text</span>(<span class="hljs-string">&#x27;Created!&#x27;</span>, <span class="hljs-number">201</span>))
 </code></pre>
-<p>في هذه الحالة، تتم معالجة أربعة برمجيات وسيطة (middleware) قبل الإرسال (dispatch) على النحو التالي:</p>
+<p>في هذه الحالة، تتم معالجة أربعة برمجيات وسيطة <span class="latin-unit" dir="ltr">(middleware)</span> قبل الإرسال <span class="latin-unit" dir="ltr">(dispatch)</span> على النحو التالي:</p>
 <pre><code class="language-ts"><span class="hljs-title function_">logger</span>() -&gt; <span class="hljs-title function_">cors</span>() -&gt; <span class="hljs-title function_">basicAuth</span>() -&gt; *handler*
 </code></pre>
 <h2 id="execution-order-ترتيب-التنفيذ" dir="ltr">Execution order <bdi dir="rtl">(ترتيب التنفيذ)</bdi></h2>
 <p>يتم تحديد الترتيب الذي تُنفَّذ به البرمجيات الوسيطة حسب الترتيب الذي سُجّلت به.
-العملية قبل <code>next</code> من البرمجية الوسيطة (Middleware) المسجَّلة أولاً يُنفَّذ أولاً،
+العملية قبل <code>next</code> من البرمجية الوسيطة <span class="latin-unit" dir="ltr">(Middleware)</span> المسجَّلة أولاً يُنفَّذ أولاً،
 والعملية بعد <code>next</code> يُنفَّذ أخيرًا.
 انظر أدناه.</p>
 <pre><code class="language-ts">app.<span class="hljs-title function_">use</span>(<span class="hljs-title function_">async</span> (_, next) =&gt; {
@@ -138,7 +138,7 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
   middleware 2 end
 middleware 1 end
 </code></pre>
-<p>لاحظ أنه إذا ألقى المعالج أو أي برمجية وسيطة استثناءً (throws)، فسيلتقطه hono ويمرره إما إلى <a href="https://hono.dev/docs/api/hono#error-handling">دالة الاستدعاء app.onError() الخاصة بك</a> أو تحويله تلقائيًا إلى استجابة 500 قبل إرجاعه لأعلى سلسلة البرمجيات الوسيطة. هذا يعني أن next() لن يرمي خطأً أبدًا، لذا لا حاجة لالتفافه في try/catch/finally.</p>
+<p>لاحظ أنه إذا ألقى المعالج أو أي برمجية وسيطة استثناءً <span class="latin-unit" dir="ltr">(throws)</span>، فسيلتقطه hono ويمرره إما إلى <a href="https://hono.dev/docs/api/hono#error-handling">دالة الاستدعاء app.onError() الخاصة بك</a> أو تحويله تلقائيًا إلى استجابة 500 قبل إرجاعه لأعلى سلسلة البرمجيات الوسيطة. هذا يعني أن next() لن يرمي خطأً أبدًا، لذا لا حاجة لالتفافه في try/catch/finally.</p>
 <h2 id="built-in-middleware-البرمجيات-الوسيطة-المدمجة" dir="ltr">Built-in Middleware <bdi dir="rtl">(البرمجيات الوسيطة المدمجة)</bdi></h2>
 <p>يمتلك Hono برمجيات وسيطة مدمجة.</p>
 <pre><code class="language-ts"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Hono</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;hono&#x27;</span>
@@ -190,7 +190,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-string">&#x2
 app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x27;/message/hello&#x27;</span>, <span class="hljs-function">(<span class="hljs-params">c</span>) =&gt;</span> c.<span class="hljs-title function_">text</span>(<span class="hljs-string">&#x27;Hello Middleware!&#x27;</span>))
 </code></pre>
 <p>ومع ذلك، تضمين البرمجية الوسيطة مباشرةً داخل <code>app.use()</code> قد يحد من قابلية إعادة استخدامه. لذلك، يمكننا فصل البرمجيات الوسيطة الخاصة بنا إلى ملفات مختلفة.</p>
-<p>لضمان عدم فقدان تعريفات الأنواع لـ <code>context</code> و <code>next</code>، عند فصل البرمجية الوسيطة (middleware)، يمكننا استخدام <a href="https://hono.dev/docs/helpers/factory#createmiddleware"><code>createMiddleware()</code></a> من مصنع (factory) Hono. يسمح لنا هذا أيضاً بأمان الأنواع <a href="https://hono.dev/docs/api/context#set-get">الوصول إلى البيانات التي <code>set</code> في <code>Context</code></a> من المعالجات اللاحقة (downstream).</p>
+<p>لضمان عدم فقدان تعريفات الأنواع لـ <code>context</code> و <code>next</code>، عند فصل البرمجية الوسيطة <span class="latin-unit" dir="ltr">(middleware)</span>، يمكننا استخدام <a href="https://hono.dev/docs/helpers/factory#createmiddleware"><code>createMiddleware()</code></a> من مصنع <span class="latin-unit" dir="ltr">(factory)</span> Hono. يسمح لنا هذا أيضاً بأمان الأنواع <a href="https://hono.dev/docs/api/context#set-get">الوصول إلى البيانات التي <code>set</code> في <code>Context</code></a> من المعالجات اللاحقة <span class="latin-unit" dir="ltr">(downstream)</span>.</p>
 <pre><code class="language-ts"><span class="hljs-keyword">import</span> { createMiddleware } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;hono/factory&#x27;</span>
 
 <span class="hljs-keyword">const</span> logger = <span class="hljs-title function_">createMiddleware</span>(<span class="hljs-title function_">async</span> (c, next) =&gt; {
@@ -198,11 +198,11 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
   <span class="hljs-keyword">await</span> <span class="hljs-title function_">next</span>()
 })
 </code></pre>
-<p>يمكن استخدام الأنواع العامة (generics) مع <code>createMiddleware</code>:</p>
+<p>يمكن استخدام الأنواع العامة <span class="latin-unit" dir="ltr">(generics)</span> مع <code>createMiddleware</code>:</p>
 <pre><code class="language-ts">createMiddleware&lt;{<span class="hljs-title class_">Bindings</span>: <span class="hljs-title class_">Bindings</span>}&gt;(<span class="hljs-title function_">async</span> (c, next) =&gt;
 </code></pre>
 <h3 id="modify-the-response-after-next-تعديل-الاستجابة-بعد-التالي" dir="ltr">Modify the Response After Next <bdi dir="rtl">(تعديل الاستجابة بعد التالي)</bdi></h3>
-<p>بالإضافة إلى ذلك، يمكن تصميم البرمجيات الوسيطة (middleware) لتعديل الاستجابات عند الحاجة:</p>
+<p>بالإضافة إلى ذلك، يمكن تصميم البرمجيات الوسيطة <span class="latin-unit" dir="ltr">(middleware)</span> لتعديل الاستجابات عند الحاجة:</p>
 <pre><code class="language-ts"><span class="hljs-keyword">const</span> stripRes = <span class="hljs-title function_">createMiddleware</span>(<span class="hljs-title function_">async</span> (c, next) =&gt; {
   <span class="hljs-keyword">await</span> <span class="hljs-title function_">next</span>()
   c.<span class="hljs-property">res</span> = <span class="hljs-literal">undefined</span>
@@ -210,7 +210,7 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
 })
 </code></pre>
 <h2 id="context-access-inside-middleware-arguments-الوصول-إلى-السياق-داخل-البرمجية-الوسيطة" dir="ltr">Context access inside Middleware arguments <bdi dir="rtl">(الوصول إلى السياق داخل البرمجية الوسيطة)</bdi></h2>
-<p>للوصول إلى السياق (context) داخل البرمجية الوسيطة، استخدم مباشرة معامل السياق المقدم من <code>app.use</code>. راجع المثال أدناه للتوضيح.</p>
+<p>للوصول إلى السياق <span class="latin-unit" dir="ltr">(context)</span> داخل البرمجية الوسيطة، استخدم مباشرة معامل السياق المقدم من <code>app.use</code>. راجع المثال أدناه للتوضيح.</p>
 <pre><code class="language-ts"><span class="hljs-keyword">import</span> { cors } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;hono/cors&#x27;</span>
 
 app.<span class="hljs-title function_">use</span>(<span class="hljs-string">&#x27;*&#x27;</span>, <span class="hljs-title function_">async</span> (c, next) =&gt; {
@@ -221,7 +221,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-string">&#x2
 })
 </code></pre>
 <h3 id="extending-the-context-in-middleware-توسيع-السياق-في-البرمجيات-الوسيطة" dir="ltr">Extending the Context in Middleware <bdi dir="rtl">(توسيع السياق في البرمجيات الوسيطة)</bdi></h3>
-<p>لتوسيع السياق داخل البرمجية الوسيطة، استخدم <code>c.set</code>. يمكنك جعل هذا آمن الأنواع (type-safe) بتمرير <code>{ Variables: { yourVariable: YourVariableType } }</code> وسيط generic إلى <code>createMiddleware</code> الدالة.</p>
+<p>لتوسيع السياق داخل البرمجية الوسيطة، استخدم <code>c.set</code>. يمكنك جعل هذا آمن الأنواع <span class="latin-unit" dir="ltr">(type-safe)</span> بتمرير <code>{ Variables: { yourVariable: YourVariableType } }</code> وسيط generic إلى <code>createMiddleware</code> الدالة.</p>
 <pre><code class="language-ts"><span class="hljs-keyword">import</span> { createMiddleware } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;hono/factory&#x27;</span>
 
 <span class="hljs-keyword">const</span> echoMiddleware = createMiddleware&lt;{
@@ -238,7 +238,7 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
 })
 </code></pre>
 <h3 id="type-inference-across-chained-middleware-استنتاج-الأنواع-عبر-البرمجيات-الوسيطة-المتسلسلة" dir="ltr">Type Inference Across Chained Middleware <bdi dir="rtl">(استنتاج الأنواع عبر البرمجيات الوسيطة المتسلسلة)</bdi></h3>
-<p>عندما تُسلسِل عدة برمجيات وسيطة باستخدام <code>.use()</code>، يجمّع Hono تلقائيًا الـ <code>Variables</code> الأنواع. يمكن لمعالجات المسارات التي تتبع سلسلة البرمجيات الوسيطة الوصول إلى جميع المتغيرات من كل برمجية وسيطة سابقة بطريقة آمنة من حيث الأنواع (type-safe):</p>
+<p>عندما تُسلسِل عدة برمجيات وسيطة باستخدام <code>.use()</code>، يجمّع Hono تلقائيًا الـ <code>Variables</code> الأنواع. يمكن لمعالجات المسارات التي تتبع سلسلة البرمجيات الوسيطة الوصول إلى جميع المتغيرات من كل برمجية وسيطة سابقة بطريقة آمنة من حيث الأنواع <span class="latin-unit" dir="ltr">(type-safe)</span>:</p>
 <pre><code class="language-ts"><span class="hljs-keyword">import</span> { createMiddleware } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;hono/factory&#x27;</span>
 
 <span class="hljs-keyword">const</span> authMiddleware = createMiddleware&lt;{
@@ -280,7 +280,7 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -288,8 +288,8 @@ app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x2
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Intent (حلقة اللعبة) — حلقة اللعبة (game loop)"/><!----><title>Intent (حلقة اللعبة) | أنماط برمجة الألعاب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -86,24 +86,24 @@
 <h2 id="intent-النية" dir="ltr">Intent <bdi dir="rtl">(النية)</bdi></h2>
 <p><em>افصل تقدّم زمن اللعبة عن إدخال المستخدم وسرعة المعالج.</em></p>
 <h2 id="motivation-الدافع" dir="ltr">Motivation <bdi dir="rtl">(الدافع)</bdi></h2>
-<p>إن كان هناك نمط (pattern) واحد لا يستطيع هذا الكتاب الاستغناء عنه، فهو هذا. حلقات
-اللعبة (game loops) هي المثال النموذجي الكلاسيكي على «نمط في برمجة الألعاب». كل
+<p>إن كان هناك نمط <span class="latin-unit" dir="ltr">(pattern)</span> واحد لا يستطيع هذا الكتاب الاستغناء عنه، فهو هذا. حلقات
+اللعبة <span class="latin-unit" dir="ltr">(game loops)</span> هي المثال النموذجي الكلاسيكي على «نمط في برمجة الألعاب». كل
 لعبة تقريباً تملك واحدة، ولا اثنتان متطابقتان تماماً، وقلّة من البرامج خارج نطاق
 الألعاب تستخدمها.</p>
 <p>لنفهم كيف تكون مفيدة، فلنُعد قليلاً إلى الذاكرة. في أيام البرمجة القديمة حين
 كان الجميع لديه <span name="beard">لحية</span>، كانت البرامج تعمل كغسّالة
 الأطباق. تُدخل كومة من الشيفرة، تضغط زراً، تنتظر، ثم تخرج النتائج. انتهى. كانت
-برامج <em>وضع الدفعات</em> (batch mode) هذه -- بمجرد انتهاء العمل، يتوقف البرنامج.</p>
+برامج <em>وضع الدفعات</em> <span class="latin-unit" dir="ltr">(batch mode)</span> هذه -- بمجرد انتهاء العمل، يتوقف البرنامج.</p>
 <aside name="beard">
 <p>كان لآدا لوفلايس وFNU Vice Admiral Grace Hopper لحية شرفية.</p>
 </aside>
 <p>ما زالت هذه البرامج موجودة اليوم، لكننا بحمد الله لم نضطر إلى كتابتها على بطاقات
-مثقّبة بعد الآن. نصوص الصدفة (shell scripts)، وبرامج سطر الأوامر، وحتى نصّ
+مثقّبة بعد الآن. نصوص الصدفة <span class="latin-unit" dir="ltr">(shell scripts)</span>، وبرامج سطر الأوامر، وحتى نصّ
 بايثون الصغير الذي يحوّل كومة من Markdown إلى هذا الكتاب، كلها برامج وضع دفعات.</p>
 <h3 id="interview-with-a-cpu-مقابلة-مع-معالج-مركزي" dir="ltr">Interview with a CPU <bdi dir="rtl">(مقابلة مع معالج مركزي)</bdi></h3>
 <p>في نهاية المطاف، أدرك المبرمجون أن ترك دفعة من الشيفرة في مكتب الحوسبة ثم العودة
 بعد ساعات قليلة للحصول على النتائج طريقة بطيئة جداً لإخراج الأخطاء من البرنامج.
-أرادوا تغذية راجعة فورية. وُلدت البرامج <em>التفاعلية</em> (interactive). وكانت بعض
+أرادوا تغذية راجعة فورية. وُلدت البرامج <em>التفاعلية</em> <span class="latin-unit" dir="ltr">(interactive)</span>. وكانت بعض
 أوائل البرامج التفاعلية ألعاباً:</p>
 <p><span name="cave"></span></p>
 <pre><code>YOU ARE STANDING AT THE END OF A ROAD BEFORE A SMALL BRICK
@@ -135,14 +135,14 @@ Adventure</a>، وهي أول لعبة
 <p>^code 2</p>
 <p>الفرق الرئيس هو أن البرنامج، بدلاً من انتظار <em>أوامر نصية</em>، ينتظر <em>أحداث إدخال
 المستخدم</em> -- نقرات الفأرة وضغطات المفاتيح. وما زال يعمل في جوهره كما تعمل ألعاب
-النص القديمة حيث <span name="idle"><em>يتوقّف البرنامج</em></span> (blocks) منتظراً
+النص القديمة حيث <span name="idle"><em>يتوقّف البرنامج</em></span> <span class="latin-unit" dir="ltr">(blocks)</span> منتظراً
 إدخال المستخدم، وهذه مشكلة.</p>
 <p>على خلاف معظم البرمجيات الأخرى، تستمر الألعاب في الحركة حتى عندما لا يقدّم
 المستخدم أي إدخال. إن جلست تحدّق في الشاشة، فإن اللعبة لا تتجمّد. تستمر
 الحركات في التحريك. ترقص المؤثّرات البصرية وتتألق. وإن كنت محظوظاً بخفة، فذلك
 وحشٌ ما زال يقرض بطلك.</p>
 <aside name="idle">
-<p>معظم حلقات الأحداث تحتوي فعلاً على أحداث «خمول» (idle) حتى تتمكّن من تنفيذ بعض
+<p>معظم حلقات الأحداث تحتوي فعلاً على أحداث «خمول» <span class="latin-unit" dir="ltr">(idle)</span> حتى تتمكّن من تنفيذ بعض
 الأمور بين حين وآخر دون إدخال من المستخدم. وهذا يكفي مؤشراً وامضاً أو شريط
 تقدّم، لكنه بدائي أكثر مما يلزم للألعاب.</p>
 </aside>
@@ -156,7 +156,7 @@ name="update"><code>update()</code></span> تقدّم محاكاة اللعبة 
 اللاعب ما حدث.</p>
 <aside name="update">
 <p>كما قد تتوقّع من الاسم، فإن <code>update()</code> مكان جيد لاستخدام نمط <a
-href="/arabic-cs-library/book/game-programming-patterns/update-method/index" class="pattern">دالة التحديث (Update Method)</a>.</p>
+href="/arabic-cs-library/book/game-programming-patterns/update-method/index" class="pattern">دالة التحديث <span class="latin-unit" dir="ltr">(Update Method)</span></a>.</p>
 </aside>
 <h3 id="a-world-out-of-time-عالم-بلا-زمن" dir="ltr">A world out of time <bdi dir="rtl">(عالم بلا زمن)</bdi></h3>
 <p>إذا كانت هذه الحلقة لا تتوقّف عند الإدخال، فذلك يقودنا إلى السؤال البديهي: ما
@@ -164,13 +164,13 @@ href="/arabic-cs-library/book/game-programming-patterns/update-method/index" cla
 معيّن. ومن منظور ساكن في عالم اللعبة، فقد تقدّم عقرب الساعة <span
 name="tick">ساعة</span> إلى الأمام.</p>
 <aside name="tick">
-<p>المصطلحان الشائعان للدوران الواحد في حلقة اللعبة هما «نبضة» (tick) و«إطار»
-(frame).</p>
+<p>المصطلحان الشائعان للدوران الواحد في حلقة اللعبة هما «نبضة» <span class="latin-unit" dir="ltr">(tick)</span> و«إطار»
+<span class="latin-unit" dir="ltr">(frame)</span>.</p>
 </aside>
 <p>وفي الوقت نفسه، ساعة <em>اللاعب</em> الحقيقية تمرّ. إن قِسنا مدى سرعة دوران حلقة اللعبة
-بمقياس الزمن الحقيقي، نحصل على «عدد الإطارات في الثانية» (FPS) للعبة. إن
+بمقياس الزمن الحقيقي، نحصل على «عدد الإطارات في الثانية» <span class="latin-unit" dir="ltr">(FPS)</span> للعبة. إن
 دار الحلقة بسرعة، يكون عدد الإطارات في الثانية مرتفعاً وتتحرّك اللعبة بسلاسة
-وسرعة. وإن دار ببطء، تتحرّك اللعبة وكأنها فيلم تصوير بطيء (stop motion).</p>
+وسرعة. وإن دار ببطء، تتحرّك اللعبة وكأنها فيلم تصوير بطيء <span class="latin-unit" dir="ltr">(stop motion)</span>.</p>
 <p>مع الحلقة البدائية التي لدينا الآن، حيث تدور بأقصى ما تستطيع، هناك عاملان يحدّدان
 معدّل الإطارات. الأول هو <em>كم العمل الذي عليها إنجازه في كل إطار</em>. فالفيزياء
 المعقّدة، وكومة من كائنات اللعبة، وكثير من التفاصيل الرسومية كلها تُبقي معالجك
@@ -198,7 +198,7 @@ Apple IIe، كنت تعرف <em>تماماً</em> أي معالج مركزي ت�
 <p>وهذا هو العمل الأساسي الثاني لحلقة اللعبة: <em>إنها تشغّل اللعبة بسرعة ثابتة على
 الرغم من اختلاف العتاد الأساسي.</em></p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>تعمل <strong>حلقة اللعبة</strong> (game loop) باستمرار أثناء اللعب. وفي كل دورة من الحلقة،
+<p>تعمل <strong>حلقة اللعبة</strong> <span class="latin-unit" dir="ltr">(game loop)</span> باستمرار أثناء اللعب. وفي كل دورة من الحلقة،
 تتح <strong>معالجة إدخال المستخدم</strong> دون أن تتوقّف، و<strong>تحدّث حالة اللعبة</strong>، و<strong>ترسم
 اللعبة</strong>. وهي تتتبّع مرور الزمن لتضبط <strong>معدّل اللعب</strong>.</p>
 <h2 id="when-to-use-it-متى-تستخدمه" dir="ltr">When to Use It <bdi dir="rtl">(متى تستخدمه)</bdi></h2>
@@ -209,7 +209,7 @@ Apple IIe، كنت تعرف <em>تماماً</em> أي معالج مركزي ت�
 تستخدم هذا النمط. فإذا كنت تستخدم محرّك <span name="engine">ألعاب</span>، فلن
 تكتبه بنفسك، لكنه سيكون هناك على أي حال.</p>
 <aside name="engine">
-<p>بالنسبة إليّ، هذا هو الفرق بين «محرّك» (engine) و«مكتبة» (library). مع المكتبات،
+<p>بالنسبة إليّ، هذا هو الفرق بين «محرّك» <span class="latin-unit" dir="ltr">(engine)</span> و«مكتبة» <span class="latin-unit" dir="ltr">(library)</span>. مع المكتبات،
 أنت تملك حلقة اللعبة الرئيسة وتستدعي المكتبة. أما المحرّك فيملك الحلقة
 ويستدعي <em>شيفرتك</em> أنت.</p>
 </aside>
@@ -288,7 +288,7 @@ Apple IIe، كنت تعرف <em>تماماً</em> أي معالج مركزي ت�
 <p>الفكرة إذن هي اختيار خطوة زمنية للتقدّم بناءً على مقدار الزمن <em>الحقيقي</em> الذي مرّ
 منذ الإطار الأخير. كلما طال زمن الإطار، كانت خطوات اللعبة أكبر. وهي تلحق دوماً
 بالزمن الحقيقي لأنها تحتاج إلى خطوات أكبر فأكبر للوصول إليه. وياسمي هذا <em>خطوة
-زمنية متغيّرة</em> (variable time step) أو <em>سائلة</em> (fluid). يبدو هكذا:</p>
+زمنية متغيّرة</em> <span class="latin-unit" dir="ltr">(variable time step)</span> أو <em>سائلة</em> <span class="latin-unit" dir="ltr">(fluid)</span>. يبدو هكذا:</p>
 <p>^code 5</p>
 <p>في كل إطار، نحدّد مقدار الزمن <em>الحقيقي</em> الذي مرّ منذ آخر تحديث للعبة
 (<code>elapsed</code>). وعندما نحدّث حالة اللعبة، نمرّر تلك القيمة. ثم يكون المحرّك مسؤولاً
@@ -307,10 +307,10 @@ Apple IIe، كنت تعرف <em>تماماً</em> أي معالج مركزي ت�
 </li>
 </ul>
 <p>لكن، للأسف، هناك مشكلة خطيرة تكمن في الأفق: لقد جعلنا اللعبة <span
-name="deterministic">غير حتمية</span> (non-deterministic) وغير مستقرة. إليك أحد
+name="deterministic">غير حتمية</span> <span class="latin-unit" dir="ltr">(non-deterministic)</span> وغير مستقرة. إليك أحد
 أمثلة الفخ الذي نصبنه لأنفسنا:</p>
 <aside name="deterministic">
-<p>«الحتمية» (deterministic) تعني أن كلما شغّلت البرنامج، فإن أعطيته المدخلات ذاتها
+<p>«الحتمية» <span class="latin-unit" dir="ltr">(deterministic)</span> تعني أن كلما شغّلت البرنامج، فإن أعطيته المدخلات ذاتها
 حصلت على المخرجات ذاتها تماماً. وكما يمكنك تخيّل، فإن تتبّع الأخطاء في البرامج
 الحتمية أسهل بكثير -- اعثر على المدخلات التي سبّبت الخطأ في المرة الأولى، وستتمكّن
 من إحداثه في كل مرة.</p>
@@ -331,7 +331,7 @@ name="deterministic">غير حتمية</span> (non-deterministic) وغير مس�
 <p>هذه ليست سوى مشكلة قبيحة واحدة يمكن أن تسبّبها الخطوة الزمنية المتغيّرة، لكن هناك
 المزيد. فمن أجل العمل في الزمن الحقيقي، فإن محرّكات فيزياء الألعاب هي تقريبيات
 للقوانين الميكانيكية الحقيقية. ولمنع تلك التقريبات من <span
-name="blowup">الانفجار</span>، يُطبَّق التخميد (damping). وهذا التخميد مضبوط بعناية
+name="blowup">الانفجار</span>، يُطبَّق التخميد <span class="latin-unit" dir="ltr">(damping)</span>. وهذا التخميد مضبوط بعناية
 على خطوة زمنية معيّنة. بدّل تلك الخطوة، تصبح الفيزياء غير مستقرة.</p>
 <aside name="blowup">
 <p>«الانفجار» هنا مجازي بالمعنى الحرفي تماماً. فحين ينهار محرّك فيزياء، يمكن أن
@@ -341,7 +341,7 @@ name="blowup">الانفجار</span>، يُطبَّق التخميد (damping).
 يقودنا إلى ما هو أفضل...</p>
 <h3 id="play-catch-up-الحق-بالركب" dir="ltr">Play catch up <bdi dir="rtl">(اِلحق بالركب)</bdi></h3>
 <p>أحد أجزاء المحرّك التي عادةً <em>لا</em> تتأثر بالخطوة الزمنية المتغيّرة هو <span
-name="render">العرض</span> (rendering). فبما أن محرّك العرض يلتقط لحظة زمنية، فلا
+name="render">العرض</span> <span class="latin-unit" dir="ltr">(rendering)</span>. فبما أن محرّك العرض يلتقط لحظة زمنية، فلا
 يمديه ما يساويه إن كان قد مضى وقت طويل منذ اللحظة السابقة. فهو يرسم الأشياء
 أينما كانت في تلك اللحظة بعينها.</p>
 <aside name="render">
@@ -362,7 +362,7 @@ name="render">العرض</span> (rendering). فبما أن محرّك العرض
 ونبدأ من جديد. ويمكنك تخيّل الأمر على النحو التالي تقريباً:</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/game-loop-2.webp" alt="مخطط تدفّق معدَّل. معالجة المدخلات &rarr; تحديث اللعبة &rarr; الانتظار، ثم العودة إلى هذه الخطوة، ثم &rarr; الرسم &rarr; العودة إلى البداية." />
 <p>لاحظ أن الخطوة الزمنية هنا لم تعد معدّل الإطارات <em>المرئي</em>. فـ<code>MS_PER_UPDATE</code> هو
-مجرد <em>دقّة</em> (granularity) نستخدمها لتحديث اللعبة. وكلما قصرت هذه الخطوة، استغرق
+مجرد <em>دقّة</em> <span class="latin-unit" dir="ltr">(granularity)</span> نستخدمها لتحديث اللعبة. وكلما قصرت هذه الخطوة، استغرق
 لحاقنا بالزمن الحقيقي وقتاً أكبر في المعالجة. وكلما طالت، صار اللعب متقطّعاً أكثر.
 في الحالة المثلى، تريدها قصيرة إلى حدٍّ كبير، وغالباً أسرع من 60 إطاراً في الثانية،
 كي تحاكي اللعبة بدقة عالية على الآلات السريعة.</p>
@@ -379,7 +379,7 @@ name="render">العرض</span> (rendering). فبما أن محرّك العرض
 لكن كل ما حدث هو أن نافذة اللاعب <em>المرئية</em> على اللعبة تصبح أكثر تقطّعاً على الآلة
 البطيئة.</p>
 <h3 id="stuck-in-the-middle-عالق-في-المنتصف" dir="ltr">Stuck in the middle <bdi dir="rtl">(عالق في المنتصف)</bdi></h3>
-<p>تبقى لدينا مشكلة واحدة، وهي التأخّر المتبقّي (residual lag). نحن نحدّث اللعبة بخطوة
+<p>تبقى لدينا مشكلة واحدة، وهي التأخّر المتبقّي <span class="latin-unit" dir="ltr">(residual lag)</span>. نحن نحدّث اللعبة بخطوة
 زمنية ثابتة، لكننا نرسم عند نقاط زمنية اعتباطية. وهذا يعني أن اللعبة ستعرض غالباً،
 من منظور المستخدم، عند لحظة زمنية تقع بين تحديثين.</p>
 <p>إليك خطاً زمنياً:</p>
@@ -400,7 +400,7 @@ name="render">العرض</span> (rendering). فبما أن محرّك العرض
 <p><span name="normal"></span></p>
 <p>^code 7</p>
 <aside name="normal">
-<p>نقسم هنا على <code>MS_PER_UPDATE</code> لأجل <em>تطبيع</em> (normalize) القيمة. ستتنوّع القيمة
+<p>نقسم هنا على <code>MS_PER_UPDATE</code> لأجل <em>تطبيع</em> <span class="latin-unit" dir="ltr">(normalize)</span> القيمة. ستتنوّع القيمة
 الممرّرة إلى <code>render()</code> من 0 (في الإطار السابق تماماً) إلى ما دون 1.0 بقليل (في
 الإطار التالي تماماً)، بغضّ النظر عن الخطوة الزمنية للتحديث. وبهذه الطريقة لا
 يلتفت العارض إلى معدّل الإطارات، بل يتعامل مع قيم من 0 إلى 1 فحسب.</p>
@@ -409,7 +409,7 @@ name="render">العرض</span> (rendering). فبما أن محرّك العرض
 بُعد 20 بكسل من الجهة اليسرى من الشاشة وتتحرّك يميناً بمقدار 400 بكسل في الإطار.
 وإن كنا في منتصف المسافة بين إطارين، فسنمرّر 0.5 إلى <code>render()</code>. أي أنه يرسم
 الرصاصة نصف إطار إلى الأمام، عند 220 بكسل. وها هي ذي، حركة ناعمة.</p>
-<p>بالطبع، قد يتبيّن أن هذا الاستقراء (extrapolation) خطأ. فعندما نحسب الإطار التالي،
+<p>بالطبع، قد يتبيّن أن هذا الاستقراء <span class="latin-unit" dir="ltr">(extrapolation)</span> خطأ. فعندما نحسب الإطار التالي،
 قد نكتشف أن الرصاصة ارتطمت بعائق أو تباطأت أو ما شابه. لقد رسمنا موضعها
 بالاستيفاء بين موضعها في الإطار الأخير وموضعها في الإطار التالي <em>كما نظنّ</em>.
 لكننا لا نعرف ذلك حتى ننفّذ التحديث الكامل بالفيزياء والذكاء الاصطناعي.</p>
@@ -435,8 +435,8 @@ name="render">العرض</span> (rendering). فبما أن محرّك العرض
 </li>
 <li>
 <p><em>تتعاون جيداً مع المنصّة.</em> لا عليك أن تقلق بشأن إتاحة وقت صراحةً للمضيف
-ليعالج أحداثه الخاصة، ولا بشأن تخزين الأحداث مؤقتاً (caching)، ولا بشأن
-إدارة عدم التطابق (impedance mismatch) بين نموذج إدخال المنصّة ونموذجك
+ليعالج أحداثه الخاصة، ولا بشأن تخزين الأحداث مؤقتاً <span class="latin-unit" dir="ltr">(caching)</span>، ولا بشأن
+إدارة عدم التطابق <span class="latin-unit" dir="ltr">(impedance mismatch)</span> بين نموذج إدخال المنصّة ونموذجك
 على أي حال.</p>
 </li>
 <li>
@@ -617,7 +617,7 @@ Spacewar! عليها.</p>
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -625,8 +625,8 @@ Spacewar! عليها.</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

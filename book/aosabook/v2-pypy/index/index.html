@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="PyPy — PyPy"/><!----><title>PyPy | معمارية تطبيقات المصادر المفتوحة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -101,12 +101,12 @@
     frame.push(result) <span class="hljs-comment"># record result on stack</span>
 </code></pre>
 <p>يحمل تجريد مساحة الكائنات فوائد عديدة. فهو يسمح بتبديل تطبيقات أنواع البيانات الجديدة وإدخالها من دون تعديل المُفسِّر. كما أن الطريقة الوحيدة للتعامل مع الكائنات هي عبر مساحة الكائنات، ولذلك يمكن لمساحة الكائنات أن تعترض العمليات على الكائنات أو تولّد وسيطًا لها، أو تسجّلها. وباستخدام هذا التجريد القوي لمساحات الكائنات، جرّب PyPy ما يُعرف بـ *الـ <strong>thunking (الاستدعاء المؤجَّل)</strong>، حيث يمكن حساب النتائج عند الطلب على نحو كسول لكن بشفافية تامة، وكذلك *الـ <strong>tainting (التلويث)</strong>، حيث يرفع أي عملية على كائن استثناءً، وهي مفيدة لتمرير بيانات حسّاسة عبر شيفرة غير موثوقة. أما أهمّ تطبيقات مساحات الكائنات فسيُناقش في <a href="#sec.pypy.translator">القسم 19.4</a>.</p>
-<p>مساحة الكائنات المستخدَمة في مُفسِّر PyPy القياسي تُسمّى <em>مساحة الكائنات القياسية</em> (standard objspace)، وتُختصر في النصوص بـ std objspace. وإلى جانب التجريد الذي يوفّره نظام مساحات الكائنات، تضيف مساحة الكائنات القياسية مستوى آخر من الـ <strong>indirection (الوصول غير المباشر)</strong>: إذ قد يكون لنوع البيانات الواحد عدة تطبيقات. وعندئذٍ تُوزَّع العمليات على أنواع البيانات باستخدام الـ <strong>multimethods (التوافقيات)</strong>. وهذا يتيح اختيار أنسب تمثيل لعنصر بيانات بعينه. فمثلًا، يمكن تمثيل نوع الأعداد الصحيحة الطويلة في بايثون (long، وهو في ظاهره نوع بيانات bigint) بوصفه عددًا صحيحًا قياسيًا بحجم كلمة الآلة، متى كان صغيرًا بما يكفي. ولا يلجأ التنفيذ ذو الـ <strong>arbitrary-precision (الدقة التعسّبية)</strong> للأعداد الطويلة، وهو أكثف كلفةً من حيث الذاكرة والحساب، إلا عند الحاجة. بل وهناك حتى تنفيذ متاح لأعداد بايثون الصحيحة باستخدام الـ <strong>tagged pointers (المؤشرات الموسومة)</strong>. كما يمكن تخصيص أنواع الحاويات لأنواع بيانات بعينها. فمثلًا، لدى PyPy تنفيذ لقاموس بايثون (وهو نوع بيانات جدول التجزئة في بايثون) مخصّص لمفاتيح النصوص. وإن كان النوع نفسه من البيانات يمكن تمثيله بتنفيذات مختلفة، فإن ذلك يظل شفافًا تمامًا أمام شيفرة مستوى التطبيق؛ إذ إن القاموس المخصّص للنصوص مطابق للقاموس العام، وسينحدر بسلاسة إلى القاموس العام إذا ما أُدخلت فيه مفاتيح غير نصية.</p>
+<p>مساحة الكائنات المستخدَمة في مُفسِّر PyPy القياسي تُسمّى <em>مساحة الكائنات القياسية</em> <span class="latin-unit" dir="ltr">(standard objspace)</span>، وتُختصر في النصوص بـ std objspace. وإلى جانب التجريد الذي يوفّره نظام مساحات الكائنات، تضيف مساحة الكائنات القياسية مستوى آخر من الـ <strong>indirection (الوصول غير المباشر)</strong>: إذ قد يكون لنوع البيانات الواحد عدة تطبيقات. وعندئذٍ تُوزَّع العمليات على أنواع البيانات باستخدام الـ <strong>multimethods (التوافقيات)</strong>. وهذا يتيح اختيار أنسب تمثيل لعنصر بيانات بعينه. فمثلًا، يمكن تمثيل نوع الأعداد الصحيحة الطويلة في بايثون (long، وهو في ظاهره نوع بيانات bigint) بوصفه عددًا صحيحًا قياسيًا بحجم كلمة الآلة، متى كان صغيرًا بما يكفي. ولا يلجأ التنفيذ ذو الـ <strong>arbitrary-precision (الدقة التعسّبية)</strong> للأعداد الطويلة، وهو أكثف كلفةً من حيث الذاكرة والحساب، إلا عند الحاجة. بل وهناك حتى تنفيذ متاح لأعداد بايثون الصحيحة باستخدام الـ <strong>tagged pointers (المؤشرات الموسومة)</strong>. كما يمكن تخصيص أنواع الحاويات لأنواع بيانات بعينها. فمثلًا، لدى PyPy تنفيذ لقاموس بايثون (وهو نوع بيانات جدول التجزئة في بايثون) مخصّص لمفاتيح النصوص. وإن كان النوع نفسه من البيانات يمكن تمثيله بتنفيذات مختلفة، فإن ذلك يظل شفافًا تمامًا أمام شيفرة مستوى التطبيق؛ إذ إن القاموس المخصّص للنصوص مطابق للقاموس العام، وسينحدر بسلاسة إلى القاموس العام إذا ما أُدخلت فيه مفاتيح غير نصية.</p>
 <p>يميّز PyPy بين شيفرة <strong>interp-level (مستوى المُفسِّر)</strong> وشيفرة <strong>app-level (مستوى التطبيق)</strong>. ويجب أن تكون شيفرة مستوى المُفسِّر، التي كُتب معظم المُفسِّر بها، بلغة RPython وأن تُترجم. وهي تعمل مباشرةً مع مساحة الكائنات وكائنات بايثون المُغلَّفة. أما شيفرة مستوى التطبيق فيشغّلها دائمًا مُفسِّر شيفرة البايت في PyPy. وبرغم بساطة شيفرة RPython على مستوى المُفسِّر مقارنةً بـ C أو Java، وجد مطوّرو PyPy أن استخدام شيفرة مستوى التطبيق الخالصة لبعض أجزاء المُفسِّر هو الأسهل. وعليه، يدعم PyPy تضمين شيفرة مستوى التطبيق داخل المُفسِّر. فمثلًا، وظيفة عبارة بايثون <code>print</code>، التي تكتب الكائنات إلى الإخراج القياسي، منفَّذة بلغة بايثون على مستوى التطبيق. كما يمكن كتابة الوحدات المدمجة جزئيًا بشيفرة مستوى المُفسِّر وجزئيًا بشيفرة مستوى التطبيق.</p>
 <h2 id="194-the-rpython-translator-مصرف-rpython" dir="ltr">19.4. The RPython Translator <bdi dir="rtl">(مُصرِّف RPython)</bdi></h2>
 <p>مُصرِّف RPython هو سلسلة أدوات تتألف من عدة مراحل <strong>lowering (تخفيض)</strong> تعيد كتابة RPython إلى لغة الهدف، وهي عادةً C. وتُعرض المراحل الأعلى مستوى من الترجمة في <a href="#fig.pypy.steps">الشكل 19.1</a>. والمُصرِّف نفسه مكتوب بلغة بايثون (غير المقيّدة)، وهو مرتبط ارتباطًا وثيقًا بمُفسِّر بايثون في PyPy لأسباب سيتضح معنا قريبًا.</p>
 <span class="content-anchor" id="Fig19.1"></span><p id="fig-19-1"><img src="/arabic-cs-library/images/aosabook/v2-pypy-translation_steps.webp" alt="" id="fig.pypy.steps"> الشكل 19.1: مراحل الترجمة</p>
-<p>أول ما يفعله المُصرِّف هو تحميل برنامج RPython إلى عمليته (process). (ويُنفَّذ ذلك عبر آلية تحميل الوحدات المعتادة في بايثون.) ويفرض RPython مجموعة قيود على بايثون الديناميكية المعتادة. فمثلًا، لا يمكن إنشاء الدوال في وقت التشغيل، ولا يمكن لمتغيّر واحد أن تكون له إمكانية حمل أنواع غير متوافقة، مثل عدد صحيح وكائن ما. غير أن البرنامج، حين يُحمَّل أولًا بواسطة المُصرِّف، يكون قيد التشغيل على مُفسِّر بايثون عادي، فيستطيع استعمال كل سمات بايثون الديناميكية. ويستخدم مُفسِّر بايثون في PyPy، وهو برنامج RPython ضخم، هذه الميزة بكثرة في الـ <strong>metaprogramming (البرمجة بالميتاكود)</strong>. فمثلًا، يولّد شيفرة لتوزيع التوافقيات في مساحة الكائنات القياسية. والاشتراط الوحيد هو أن يكون البرنامج RPython صالحًا بحلول الوقت الذي يبدأ فيه المُصرِّف مرحلة الترجمة التالية.</p>
+<p>أول ما يفعله المُصرِّف هو تحميل برنامج RPython إلى عمليته <span class="latin-unit" dir="ltr">(process)</span>. (ويُنفَّذ ذلك عبر آلية تحميل الوحدات المعتادة في بايثون.) ويفرض RPython مجموعة قيود على بايثون الديناميكية المعتادة. فمثلًا، لا يمكن إنشاء الدوال في وقت التشغيل، ولا يمكن لمتغيّر واحد أن تكون له إمكانية حمل أنواع غير متوافقة، مثل عدد صحيح وكائن ما. غير أن البرنامج، حين يُحمَّل أولًا بواسطة المُصرِّف، يكون قيد التشغيل على مُفسِّر بايثون عادي، فيستطيع استعمال كل سمات بايثون الديناميكية. ويستخدم مُفسِّر بايثون في PyPy، وهو برنامج RPython ضخم، هذه الميزة بكثرة في الـ <strong>metaprogramming (البرمجة بالميتاكود)</strong>. فمثلًا، يولّد شيفرة لتوزيع التوافقيات في مساحة الكائنات القياسية. والاشتراط الوحيد هو أن يكون البرنامج RPython صالحًا بحلول الوقت الذي يبدأ فيه المُصرِّف مرحلة الترجمة التالية.</p>
 <p>يبني المُصرِّف <strong>flow graphs (رسومًا بيانية للتدفّق)</strong> لبرنامج RPython عبر عملية تُسمّى *الـ <strong>abstract interpretation (التفسير المجرّد)</strong>. ويعيد التفسير المجرّد استعمال مُفسِّر بايثون في PyPy لتفسير برامج RPython باستخدام مساحة كائنات خاصة تُسمّى *الـ <strong>flow objspace (مساحة كائنات التدفّق)</strong>. وتذكّر أن مُفسِّر بايثون يتعامل مع كائنات البرنامج بوصفها صناديق سوداء، فينادي مساحة الكائنات لإنجاز أي عملية. أمّا مساحة كائنات التدفّق، فبدلًا من المجموعة القياسية من كائنات بايثون، لا تملك سوى نوعين: المتغيّرات والثوابت. وتمثّل المتغيّرات قيمًا لا تُعرف وقت الترجمة، بينما تمثّل الثوابت، وهو واضح بذاته، قيمًا غير قابلة للتغيير معروفة. وتتوفّر لمساحة كائنات التدفّق إمكانية أساسية لطيّ الثوابت؛ فإذا طُلب منها تنفيذ عملية تكون كل وسائطها ثوابت، فإنها تُقيّمها إحصائيًا. وما يجب أن يكون غير قابل للتغيير، وبالتالي ثابتًا، في RPython أوسع مما هو عليه في بايثون المعتادة. فمثلًا، <strong>modules (وحدات)</strong>، وهي قابلة للتغيير قطعًا في بايثون، تُعدّ ثوابت في مساحة كائنات التدفّق لأنها لا وجود لها في RPython ويجب أن تُطوى ثابتًا بواسطة مساحة كائنات التدفّق. ومع أن مُفسِّر بايثون يفسّر شيفرة بايت دوال RPython، فإن مساحة كائنات التدفّق تسجّل العمليات المطلوبة منها. وتحرص على تسجيل جميع فروع بنى التحكم في التدفّق الشرطية. والنتيجة النهائية للتفسير المجرّد لدالة ما هي رسم بياني للتدفّق مكوّن من كتل مترابطة، تحمل كل كتلة عملية واحدة أو أكثر.</p>
 <p>لنرَ ذلك بمثال يوضّح عملية توليد الرسوم البيانية للتدفّق. خُذ دالة <strong>factorial (مضروب)</strong> بسيطة:</p>
 <pre><code class="language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">factorial</span>(<span class="hljs-params">n</span>):
@@ -145,7 +145,7 @@ v72 = cast_int_to_float(v68)
 v73 = cast_int_to_float(v71)
 v74 = direct_call(math_hypot, v72, v73)
 </code></pre>
-<p>هذه الشيفرة دون المُثلى في جوانب عديدة. فأُنشئ صفّان (tuples) لا يفلتان من الدالة أبدًا. إضافةً إلى ذلك، يوجد الـ indirection غير ضروري عند الوصول إلى حقول الصفّين.</p>
+<p>هذه الشيفرة دون المُثلى في جوانب عديدة. فأُنشئ صفّان <span class="latin-unit" dir="ltr">(tuples)</span> لا يفلتان من الدالة أبدًا. إضافةً إلى ذلك، يوجد الـ indirection غير ضروري عند الوصول إلى حقول الصفّين.</p>
 <p>ويُنتج تشغيل إزالة التخصيصات الشيفرة المختصرة التالية:</p>
 <pre><code>v53 = int_sub(x1_0, x2_0)
 v56 = int_sub(y1_0, y2_0)
@@ -188,21 +188,21 @@ v59 = direct_call(math_hypot, v57, v58)
 <span class="content-anchor" id="Fig19.4"></span><p id="fig-19-4"><img src="/arabic-cs-library/images/aosabook/v2-pypy-jitviewer.webp" alt="" id="fig.pypy.jitviewer"> الشكل 19.4: jitviewer يعرض شيفرة بايت بايثون وعمليات IR الخاصة بـ JIT المرتبطة بها</p>
 <h2 id="198-summary-الخلاصة" dir="ltr">19.8. Summary <bdi dir="rtl">(الخلاصة)</bdi></h2>
 <p>يتعامل مُفسِّر بايثون مع كائنات بايثون بوصفها صناديق سوداء ويترك كل السلوك ليُعرَّف بواسطة مساحة الكائنات. ويمكن لمساحات الكائنات الفردية أن توفّر سلوكًا خاصًا موسَّعًا لكائنات بايثون. كما يتيح نهج مساحة الكائنات استعمال تقنية التفسير المجرّد المستخدَمة في الترجمة.</p>
-<p>يسمح مُصرِّف RPython بتجريد تفاصيل مثل جمع القمامة ومعالجة الاستثناءات عن مُفسِّر اللغة. كما يفتح إمكانية تشغيل PyPy على منصّات وقت التشغيل (runtime platforms) العديدة باستخدام واجهات خلفية مختلفة.</p>
+<p>يسمح مُصرِّف RPython بتجريد تفاصيل مثل جمع القمامة ومعالجة الاستثناءات عن مُفسِّر اللغة. كما يفتح إمكانية تشغيل PyPy على منصّات وقت التشغيل <span class="latin-unit" dir="ltr">(runtime platforms)</span> العديدة باستخدام واجهات خلفية مختلفة.</p>
 <p>ومن أهمّ استعمالات بنية الترجمة مولِّد الـ JIT. فالعمومية التي يتميّز بها مولِّد الـ JIT تتيح إضافة مُصرِّفات فورية للغات جديدة ولغات فرعية مثل التعبيرات النمطية. وPyPy هو أسرع تنفيذات بايثون اليوم بفضل مولِّد الـ JIT.</p>
 <p>ولرغم أن معظم جهد التطوير في PyPy قد ذهب إلى مُفسِّر بايثون، فإن PyPy يمكن استعماله لتنفيذ أي لغة ديناميكية. وعلى مرّ السنين، كُتبت باستخدام PyPy مُفسّرات جزئية لـ JavaScript وProlog وScheme وIO.</p>
 <h2 id="199-lessons-learned-الدروس-المستفادة" dir="ltr">19.9. Lessons Learned <bdi dir="rtl">(الدروس المستفادة)</bdi></h2>
 <p>أخيرًا، هذه بعض الدروس التي يمكن استخلاصها من مشروع PyPy:</p>
 <p>إن <strong>refactoring (إعادة الهيكلة)</strong> عملية ضرورية في كثير من الأحيان. فمثلًا، كان التصوّر الأصلي أن تتمكّن الواجهة الخلفية C للمُصرِّف من العمل مباشرةً على الرسوم البيانية عالية المستوى للتدفّق! واستغرق ظهور عملية الترجمة متعددة المراحل الحالية عدّة دورات تكرار.</p>
 <p>أهمّ درس تعلّمه PyPy هو قوة التجريد. ففي PyPy تفصل التجريداتُ مختلفَ الاعتبارات الخاصة بالتنفيذ. فمثلًا، يتيح جمع القمامة الآلي في RPython للمطوّر الذي يعمل على المُفسِّر ألّا يقلق بشأن إدارة الذاكرة. وفي الوقت نفسه، للتجريد كلفة ذهنية. فالعمل على سلسلة الترجمة ينطوي على موازنة مختلف مراحل الترجمة في الوقت نفسه داخل الذهن. كما قد تحجب التجريداتُ الطبقةَ التي يسكن فيها الخلل؛ و<strong>abstraction leakage (تسريب التجريد)</strong>، حيث يؤدي استبدال مكوّنات أدنى المستوى المفترض أنها قابلة للتبادل إلى إتلاف شيفرة أعلى مستوى، مشكلة متكرّرة. ومن المهم استخدام الاختبارات للتحقّق من عمل جميع أجزاء النظام، بحيث لا يؤدّي تغيير في نظام واحد إلى إتلاف نظام آخر. وبعبارة أكثر ملموسة، يمكن للتجريدات أن تُبطئ البرنامج بنشأة قدر مفرط من الـ indirection.</p>
-<p>إن مرونة (R)Python كلغة تنفيذ تجعل التجريب في مزايا بايثون الجديدة (أو حتى في لغات جديدة) أمرًا سهلًا. وبفضل بنيته الفريدة، سينال PyPy نصيبًا وافرًا في مستقبل بايثون وفي تنفيذ اللغات الديناميكية.</p>
+<p>إن مرونة <span class="latin-unit" dir="ltr">(R)</span>Python كلغة تنفيذ تجعل التجريب في مزايا بايثون الجديدة (أو حتى في لغات جديدة) أمرًا سهلًا. وبفضل بنيته الفريدة، سينال PyPy نصيبًا وافرًا في مستقبل بايثون وفي تنفيذ اللغات الديناميكية.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/aosabook-v2-pypy--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/aosabook/v2-puppet/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Puppet</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/aosabook/v2-sqlalchemy/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>SQLAlchemy</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -210,8 +210,8 @@ v59 = direct_call(math_hypot, v57, v58)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

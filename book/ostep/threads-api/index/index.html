@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 27 Interlude: Thread API (الفصل 27: استراحة: واجهة برمجة الخيوط) — استراحة: واجهة برمجة الخيوط"/><!----><title>Chapter 27 Interlude: Thread API (الفصل 27: استراحة: واجهة برمجة الخيوط) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -97,7 +97,7 @@ pthread_create(pthread_t      *thread,
 </code></pre>
 <p>قد يبدو هذا التعريف معقدًا قليلًا (خصوصًا إن لم تكن قد استخدمت مؤشرات الدوال في لغة C)، لكنه في الحقيقة ليس سيئًا إلى ذلك الحد. فهناك أربعة وسائط: thread وattr وstart routine وarg. الأول، أي thread، مؤشر إلى بنية من النوع pthread_t؛ وسنستخدم هذه البنية للتفاعل مع هذا الخيط، ومن ثمّ يلزمنا تمريرها إلى pthread_create() لتهيئتها.</p>
 <p>أما الوسيط الثاني، أي attr، فيُستخدم لتحديد أي سمات قد تكون لهذا الخيط. ومن الأمثلة على ذلك ضبط حجم الـ <strong>stack (المكدّس)</strong> أو معلومات عن <strong>scheduling priority (أولوية الجدولة)</strong> الخاصة بالخيط. وتُهيَّأ السمة باستدعاء منفصل هو pthread_attr_init()؛ راجع صفحة الدليل للتفاصيل. غير أن القيم الافتراضية تكفي في معظم الحالات؛ وفي حالتنا هذه سنمرّر ببساطة القيمة NULL.</p>
-<p>والوسيط الثالث هو الأعقد، لكنه في حقيقته يسأل سؤالًا واحدًا: أي دالة ينبغي أن يبدأ هذا الخيط تنفيذها؟ ونسمّي هذا في لغة C مؤشر دالة، وهو يخبرنا بما يلي: اسم دالة (start_routine) تُمرَّر إليها وسيط واحد من النوع void * (كما يشير ما بين القوسين بعد start_routine)، وتُعيد قيمة من النوع void * (أي مؤشر void).</p>
+<p>والوسيط الثالث هو الأعقد، لكنه في حقيقته يسأل سؤالًا واحدًا: أي دالة ينبغي أن يبدأ هذا الخيط تنفيذها؟ ونسمّي هذا في لغة C مؤشر دالة، وهو يخبرنا بما يلي: اسم دالة <span class="latin-unit" dir="ltr">(start_routine)</span> تُمرَّر إليها وسيط واحد من النوع void * (كما يشير ما بين القوسين بعد start_routine)، وتُعيد قيمة من النوع void * (أي مؤشر void).</p>
 <p>ولو كانت هذه الدالة تحتاج إلى وسيط صحيح بدل مؤشر void، لبدا التعريف هكذا:</p>
 <pre><code>int pthread_create(..., // first two args are the same
                    void *(*start_routine)(int),
@@ -109,7 +109,7 @@ pthread_create(pthread_t      *thread,
                    void *arg);
 </code></pre>
 <p>وأخيرًا، الوسيط الرابع arg هو بالضبط الوسيط الذي سيُمرَّر إلى الدالة التي يبدأ الخيط تنفيذه عندها. وقد تسأل: لماذا نحتاج إلى مؤشرات void هذه؟ والجواب بسيط جدًا: كون وسيط الدالة start_routine مؤشر void يتيح لنا تمرير أي نوع من الوسائط؛ وكون قيمة الإرجاع كذلك يتيح للخيط أن يُعيد أي نوع من النتائج.</p>
-<p>لننظر إلى مثال في الشكل 27.1. هنا ننشئ فقط خيطًا يُمرَّر إليه وسيطان، مجمّعين في نوع واحد نعرّفه بأنفسنا (myarg_t). والخيط، بعد إنشائه، يستطيع ببساطة أن يحوّل وسيطه إلى النوع الذي يتوقعه وأن يفكّ حزمة الوسائط كما يشاء.</p>
+<p>لننظر إلى مثال في الشكل 27.1. هنا ننشئ فقط خيطًا يُمرَّر إليه وسيطان، مجمّعين في نوع واحد نعرّفه بأنفسنا <span class="latin-unit" dir="ltr">(myarg_t)</span>. والخيط، بعد إنشائه، يستطيع ببساطة أن يحوّل وسيطه إلى النوع الذي يتوقعه وأن يفكّ حزمة الوسائط كما يشاء.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-1.png" alt="الشكل 27.1"></p>
 <span class="content-anchor" id="Fig27.1"></span><p id="fig-27-1"><strong>الشكل 27.1:</strong> إنشاء خيط</p>
 <p>وهذا كل شيء! فبمجرد أن تنشئ خيطًا، تصبح لديك فعلًا كينونة تنفيذ حيّة أخرى، لها مكدّس استدعاء خاص بها، تعمل داخل الـ <strong>address space (فضاء العناوين)</strong> نفسه الذي تعمل فيه كل الخيوط الموجودة حاليًا في البرنامج. وهنا يبدأ المرح!</p>
@@ -160,7 +160,7 @@ pthread_mutex_unlock(&amp;lock);
 assert(rc == 0); // always check success!
 </code></pre>
 <p>الوسيط الأول لهذه الدالة هو عنوان القفل نفسه، والثاني مجموعة اختيارية من السمات. اقرأ المزيد عن السمات بنفسك؛ فتمرير NULL يستخدم الافتراضيات ببساطة. والطريقتان تعملان، لكننا نستخدم عادةً الطريقة الديناميكية (الأخيرة). ولاحظ أنه ينبغي أيضًا استدعاء مقابل هو pthread_mutex_destroy() حين تنتهي من القفل؛ راجع صفحة الدليل لكل التفاصيل.</p>
-<p>أما المشكلة الثانية في الشيفرة أعلاه فهي أنها لا تفحص رموز الأخطاء عند استدعاء lock وunlock. فمثل أي دالة مكتبة تقريبًا تستدعيها في نظام UNIX، يمكن أن تفشل هذه الدوال أيضًا! وإن لم تفحص شيفرتك رموز الأخطاء على نحو صحيح، فسيحدث الفشل صامتًا، وهو ما قد يتيح في حالتنا هذه دخول خيوط متعددة إلى القسم الحرج. فاستخدم في الحد الأدنى أغلفة تؤكد (assert) نجاح الدالة، كما في الشكل 27.4 (الصفحة 7)؛ أما البرامج الأكثر تعقيدًا (غير اللعبية)، التي لا تستطيع أن تخرج ببساطة حين يحدث خطأ ما، فينبغي أن تفحص الفشل وأن تفعل ما يناسب حين لا ينجح الاستدعاء.</p>
+<p>أما المشكلة الثانية في الشيفرة أعلاه فهي أنها لا تفحص رموز الأخطاء عند استدعاء lock وunlock. فمثل أي دالة مكتبة تقريبًا تستدعيها في نظام UNIX، يمكن أن تفشل هذه الدوال أيضًا! وإن لم تفحص شيفرتك رموز الأخطاء على نحو صحيح، فسيحدث الفشل صامتًا، وهو ما قد يتيح في حالتنا هذه دخول خيوط متعددة إلى القسم الحرج. فاستخدم في الحد الأدنى أغلفة تؤكد <span class="latin-unit" dir="ltr">(assert)</span> نجاح الدالة، كما في الشكل 27.4 (الصفحة 7)؛ أما البرامج الأكثر تعقيدًا (غير اللعبية)، التي لا تستطيع أن تخرج ببساطة حين يحدث خطأ ما، فينبغي أن تفحص الفشل وأن تفعل ما يناسب حين لا ينجح الاستدعاء.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-4.png" alt="الشكل 27.4"></p>
 <span class="content-anchor" id="Fig27.4"></span><p id="fig-27-4"><strong>الشكل 27.4:</strong> مثال على غلاف</p>
 <p>وليست دالتا lock وunlock الوحيدتين في مكتبة pthreads اللتين تتفاعلان مع الأقفال. وثمة دالتان أخريان جديرتان بالاهتمام:</p>
@@ -259,7 +259,7 @@ Pthread_mutex_unlock(&amp;lock);
 <blockquote>
 <p>[X+10] «Ad Hoc Synchronization Considered Harmful» لـ Weiwei Xiong وSoyeon Park وJiaqi Zhang وYuanyuan Zhou وZhiqiang Ma. OSDI 2010، فانكوفر، كندا. تُظهر هذه الورقة كيف يمكن لشيفرة مزامنة تبدو بسيطة أن تؤدي إلى عدد مفاجئ من الأخطاء. استخدم متغيّرات الشرط وأدِّ الإشارة على نحو صحيح!</p>
 </blockquote>
-<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework (Code) <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
+<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Code)</span> <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
 <p>سنكتب في هذا القسم بعض البرامج البسيطة متعددة الخيوط ونستخدم أداة محددة تُسمّى helgrind لاكتشاف المشكلات في هذه البرامج. اقرأ ملف README في حزمة الواجب للتفاصيل عن كيفية بناء البرامج وتشغيل helgrind.</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -268,7 +268,7 @@ Pthread_mutex_unlock(&amp;lock);
 <li>لننظر الآن إلى main-deadlock.c. افحص الشيفرة. في هذه الشيفرة مشكلة تُعرف بالجمود (وسنناقشها بتفصيل أكبر بكثير في فصل قادم). فهل ترى المشكلة التي قد تكون فيها؟</li>
 <li>شغّل الآن helgrind على هذه الشيفرة. فماذا يبلّغ helgrind؟</li>
 <li>شغّل الآن helgrind على main-deadlock-global.c. افحص الشيفرة؛ فهل فيها المشكلة نفسها التي في main-deadlock.c؟ وهل ينبغي أن يبلّغ helgrind الخطأ نفسه؟ وماذا يخبرك ذلك عن أدوات مثل helgrind؟</li>
-<li>لننظر بعد ذلك إلى main-signal.c. تستخدم هذه الشيفرة متغيّرة (done) للإشارة إلى أن الابن قد انتهى وأن الأب يستطيع المتابعة الآن. فلماذا هذه الشيفرة غير فعّالة؟ (ماذا ينتهي الأب إلى فعله بوقته، خصوصًا إن استغرق الخيط الابن وقتًا طويلًا ليكتمل؟)</li>
+<li>لننظر بعد ذلك إلى main-signal.c. تستخدم هذه الشيفرة متغيّرة <span class="latin-unit" dir="ltr">(done)</span> للإشارة إلى أن الابن قد انتهى وأن الأب يستطيع المتابعة الآن. فلماذا هذه الشيفرة غير فعّالة؟ (ماذا ينتهي الأب إلى فعله بوقته، خصوصًا إن استغرق الخيط الابن وقتًا طويلًا ليكتمل؟)</li>
 <li>شغّل الآن helgrind على هذا البرنامج. فماذا يبلّغ؟ وهل الشيفرة صحيحة؟</li>
 <li>انظر الآن إلى نسخة معدّلة قليلًا من الشيفرة، وهي موجودة في main-signal-cv.c. تستخدم هذه النسخة متغيّر شرط للإشارة (والقفل المرتبط به). فلماذا هذه الشيفرة أفضل من النسخة السابقة؟ هل السبب الصحة أم الأداء أم كلاهما؟</li>
 <li>شغّل helgrind مرة أخرى على main-signal-cv. فهل يبلّغ عن أي أخطاء؟</li>
@@ -290,7 +290,7 @@ Pthread_mutex_unlock(&amp;lock);
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -298,8 +298,8 @@ Pthread_mutex_unlock(&amp;lock);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

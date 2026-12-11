@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Logical Replication (النسخ المتماثل المنطقي) — النسخ المتماثل المنطقي"/><!----><title>Logical Replication (النسخ المتماثل المنطقي) | داخل PostgreSQL</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -97,9 +97,9 @@
 <p>في النسخ المتماثل المنطقي، تعمل أربعة أنواع من العمليات تعاونيًا:</p>
 <ul>
 <li>عملية <strong>walsender</strong> على الناشر ترسل بيانات WAL إلى المشترك وتنفّذ مهام تنسيق متنوعة.</li>
-<li>عملية <strong>مُشغّل النسخ المتماثل المنطقي</strong> (logical replication launcher) على المشترك تشغّل عمال التطبيق.</li>
-<li><strong>عامل التطبيق</strong> (apply worker) على المشترك يتصل بعملية walsender على الناشر، ويستقبل تدفقات التغييرات المنطقية، ويحلّل الرسائل، ويحدّث الجداول الهدف.</li>
-<li><strong>عامل مزامنة الجدول</strong> (table sync worker) على المشترك ينفّذ المزامنة الأولية للبيانات لجدول محدّد. وهو يلحق بتدفق النسخ المتماثل الرئيسي قبل تسليم التحديثات إلى عامل التطبيق. راجع القسم 12.2.2 للتفاصيل.</li>
+<li>عملية <strong>مُشغّل النسخ المتماثل المنطقي</strong> <span class="latin-unit" dir="ltr">(logical replication launcher)</span> على المشترك تشغّل عمال التطبيق.</li>
+<li><strong>عامل التطبيق</strong> <span class="latin-unit" dir="ltr">(apply worker)</span> على المشترك يتصل بعملية walsender على الناشر، ويستقبل تدفقات التغييرات المنطقية، ويحلّل الرسائل، ويحدّث الجداول الهدف.</li>
+<li><strong>عامل مزامنة الجدول</strong> <span class="latin-unit" dir="ltr">(table sync worker)</span> على المشترك ينفّذ المزامنة الأولية للبيانات لجدول محدّد. وهو يلحق بتدفق النسخ المتماثل الرئيسي قبل تسليم التحديثات إلى عامل التطبيق. راجع القسم 12.2.2 للتفاصيل.</li>
 </ul>
 <h2 id="1212-outline-of-logical-replication-مخطط-النسخ-المتماثل-المنطقي" dir="ltr">12.1.2. Outline of Logical Replication <bdi dir="rtl">(مخطط النسخ المتماثل المنطقي)</bdi></h2>
 <p>النسخ المتماثل المنطقي في PostgreSQL <strong>قائم على الصفوف</strong>. فهو يلتقط التغييرات على الصفوف الفردية ويدفقها بتنسيق مُفكَّك الترميز. ولأن الرسائل المنطقية تحتوي على <strong>نتائج العمليات المحسوبة مسبقًا</strong>، يتجنّب النسخ المتماثل المنطقي حالات عدم الاتساق الناتجة عن الدوال غير الحتمية مثل random() أو now().</p>
@@ -123,8 +123,8 @@
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-03.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.3. Comparison of transaction flow in asynchronous and synchronous logical replication modes. <bdi dir="rtl">(الشكل 12.3. مقارنة تدفق المعاملات في وضعي النسخ المتماثل المنطقي غير المتزامن والمتزامن.)</bdi></h4>
 <p>في <strong>الوضع غير المتزامن</strong>، تكتمل عبارة COMMIT على الناشر فورًا بعد دفع WAL المحلي، دون انتظار استجابة من المشترك.</p>
-<p>وفي <strong>الوضع المتزامن</strong> (تحديدًا عندما تُضبط synchronous_commit على ‘remote_apply’)، تنتظر عملية الالتزام على الناشر حتى تستقبل إشعارًا (ACK) من المشترك. وكما هو موضّح في الشكل 12.3، لا يرسل عامل التطبيق هذا الإشعار إلا بعد إنهاء تطبيق التغييرات في قاعدة بيانات المشترك.</p>
-<p>والوقت الإضافي اللازم لإتمام الالتزام المتزامن مقارنةً بالوضع غير المتزامن هو <strong>زمن الاستجابة من الطرف إلى الطرف</strong> (End-to-End Latency).</p>
+<p>وفي <strong>الوضع المتزامن</strong> (تحديدًا عندما تُضبط synchronous_commit على ‘remote_apply’)، تنتظر عملية الالتزام على الناشر حتى تستقبل إشعارًا <span class="latin-unit" dir="ltr">(ACK)</span> من المشترك. وكما هو موضّح في الشكل 12.3، لا يرسل عامل التطبيق هذا الإشعار إلا بعد إنهاء تطبيق التغييرات في قاعدة بيانات المشترك.</p>
+<p>والوقت الإضافي اللازم لإتمام الالتزام المتزامن مقارنةً بالوضع غير المتزامن هو <strong>زمن الاستجابة من الطرف إلى الطرف</strong> <span class="latin-unit" dir="ltr">(End-to-End Latency)</span>.</p>
 <p>تتطلب المعاملات التي تتضمن كميات كبيرة من التغييرات وقتًا أطول لفكّ الترميز والنقل والتطبيق. ونتيجة لذلك:</p>
 <ul>
 <li>في <strong>الوضع غير المتزامن</strong>، تزيد أحجام المعاملات الأكبر تأخّر النسخ المتماثل، ما يوسّع نافذة عدم اتساق البيانات.</li>
@@ -132,8 +132,8 @@
 </ul>
 <h3 id="12122-management-and-optimization-of-large-transactions-إدارة-المعاملات-الكبيرة-وتحسينها" dir="ltr">12.1.2.2. Management and Optimization of Large Transactions <bdi dir="rtl">(إدارة المعاملات الكبيرة وتحسينها)</bdi></h3>
 <p>يفحص هذا القسم سلوك «المعاملات الكبيرة» — أي تلك ذات أحجام التغييرات الكبيرة — وتطوّر تقنيات التحسين.</p>
-<h4>[1] Standard Transaction Processing (streaming = off) ([1] معالجة المعاملات القياسية)</h4>
-<p>عندما يتجاوز حجم التغييرات سعة ReorderBuffer (المحددة بـ<a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM">logical_decoding_work_mem</a>)، يحفظ walsender البيانات في <strong>ملفات انسكاب</strong> (spill files) على القرص. ويوضّح الشكل 12.4 ذلك [1].</p>
+<h4>[1] Standard Transaction Processing <span class="latin-unit" dir="ltr">(streaming = off)</span> ([1] معالجة المعاملات القياسية)</h4>
+<p>عندما يتجاوز حجم التغييرات سعة ReorderBuffer (المحددة بـ<a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM">logical_decoding_work_mem</a>)، يحفظ walsender البيانات في <strong>ملفات انسكاب</strong> <span class="latin-unit" dir="ltr">(spill files)</span> على القرص. ويوضّح الشكل 12.4 ذلك [1].</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-04.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.4: Behavior of large transactions when streaming is disabled. <bdi dir="rtl">(الشكل 12.4: سلوك المعاملات الكبيرة عند تعطيل streaming.)</bdi></h4>
 <p>وتدفق المعالجة كما يلي:</p>
@@ -147,7 +147,7 @@
 </ul>
 <p>وترد آليات ملفات الانسكاب في القسم 12.4.4.</p>
 <p>وفي هذا الإعداد، يرسل walsender تغييرات معاملة واحدة فقط في كل مرة لكل اتصال. ونتيجة لذلك، يسلسل المشترك تطبيق التغييرات، ما يؤدي غالبًا إلى تأخّر كبير في النسخ المتماثل (الشكل 12.4 [2]).</p>
-<h4>[2] In-Progress Streaming of Large Transactions (Version 14 and Later) ([2] البث الجاري للمعاملات الكبيرة (الإصدار 14 وما بعده))</h4>
+<h4>[2] In-Progress Streaming of Large Transactions <span class="latin-unit" dir="ltr">(Version 14 and Later)</span> ([2] البث الجاري للمعاملات الكبيرة (الإصدار 14 وما بعده))</h4>
 <p>قدّم الإصدار 14 (2021) الإرسال الاستباقي لبيانات التغييرات قبل التزام المعاملة. ويخفّف ذلك كلفة النقل ويقلّل تأخّر النسخ المتماثل. ويوضّح الشكل 12.5 ذلك [1].</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-05.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.5: Mechanism of in-progress streaming for large transactions. <bdi dir="rtl">(الشكل 12.5: آلية البث الجاري للمعاملات الكبيرة.)</bdi></h4>
@@ -156,14 +156,14 @@
 <li>(1) تُنفَّذ عمليات INSERT، وتتراكم البيانات في ReorderBuffer.</li>
 <li>(2) عند تجاوز حد الذاكرة (المحدد بـ<a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM">logical_decoding_work_mem</a>)، <strong>يبدأ walsender الإرسال فورًا</strong>، دون انتظار الالتزام.</li>
 <li>(3) يخزّن عامل التطبيق البيانات الواردة مؤقتًا في الذاكرة باستخدام بنية <code>StringInfoData</code> باسم <em>original_msg</em>.</li>
-<li>(4) إذا بلغ حد الذاكرة على جانب المشترك، يحفظ العامل البيانات في <strong>ملفات مؤقتة</strong> (Temp files).</li>
+<li>(4) إذا بلغ حد الذاكرة على جانب المشترك، يحفظ العامل البيانات في <strong>ملفات مؤقتة</strong> <span class="latin-unit" dir="ltr">(Temp files)</span>.</li>
 <li>(5) <strong>تلتزم</strong> المعاملة على الناشر.</li>
 <li>(6) يسترجع عامل التطبيق البيانات من الملفات المؤقتة (أو الذاكرة) ويطبّق التغييرات.</li>
 </ul>
-<p>وخلافًا لـwalsender الذي يدير التغييرات داخل ReorderBuffer منظّم، يخزّن عامل التطبيق التغييرات الواردة مؤقتًا كتدفق ثنائي خام داخل بنية StringInfoData عامة (original_msg).</p>
+<p>وخلافًا لـwalsender الذي يدير التغييرات داخل ReorderBuffer منظّم، يخزّن عامل التطبيق التغييرات الواردة مؤقتًا كتدفق ثنائي خام داخل بنية StringInfoData عامة <span class="latin-unit" dir="ltr">(original_msg)</span>.</p>
 <p>فعّل البث بتحديد “streaming = on” في أمر <a href="https://www.postgresql.org/docs/current/sql-createsubscription.html">CREATE SUBSCRIPTION</a>. وتُحكم سعة مخزن رسائل عامل التطبيق أيضًا بـlogical_decoding_work_mem. وترد تفاصيل إدارة الملفات المؤقتة في القسم 12.7.2.1.</p>
 <p>وتُزيل هذه الطريقة زمن النقل الذي يحدث عادةً بعد الالتزام. وحتى مع وجود معاملات كبيرة متزامنة، يضمن النقل الاستباقي بدء عملية التطبيق فورًا بعد الالتزام (الشكل 12.5 [2]).</p>
-<h4>[3] Parallel Application of Streamed Changes (Version 16 and Later) ([3] التطبيق المتوازي للتغييرات المبثوثة (الإصدار 16 وما بعده))</h4>
+<h4>[3] Parallel Application of Streamed Changes <span class="latin-unit" dir="ltr">(Version 16 and Later)</span> ([3] التطبيق المتوازي للتغييرات المبثوثة (الإصدار 16 وما بعده))</h4>
 <p>قدّم الإصدار 16 القدرة على <strong>توزيع عملية التطبيق بالتوازي أثناء البث</strong> قبل التزام المعاملة. ويتراكب ذلك مع نقل البيانات والتطبيق معًا. ويوضّح الشكل 12.6 ذلك [1].</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-06.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.6: Mechanism and efficiency of parallel apply workers during streaming. <bdi dir="rtl">(الشكل 12.6: آلية وكفاءة عمال التطبيق المتوازيين أثناء البث.)</bdi></h4>
@@ -171,7 +171,7 @@
 <ul>
 <li>(1) تؤدي عمليات INSERT إلى تراكم البيانات في ReorderBuffer.</li>
 <li>(2) عند تجاوز حد الذاكرة، يبدأ walsender إرسال بيانات التغييرات.</li>
-<li>(3) يستقبل <strong>عامل التطبيق القائد</strong> (leader apply worker) التدفق ويوزّع البيانات على <strong>عامل تطبيق متوازٍ</strong> (parallel apply worker).</li>
+<li>(3) يستقبل <strong>عامل التطبيق القائد</strong> <span class="latin-unit" dir="ltr">(leader apply worker)</span> التدفق ويوزّع البيانات على <strong>عامل تطبيق متوازٍ</strong> <span class="latin-unit" dir="ltr">(parallel apply worker)</span>.</li>
 <li>(4) <strong>يبدأ عامل التطبيق المتوازي فورًا بتطبيق التغييرات</strong> على الجداول الهدف.</li>
 <li>(5) <strong>تُنفَّذ عبارة COMMIT</strong> على الناشر.</li>
 <li>(6) يستقبل عامل التطبيق القائد رسالة الالتزام ويرسلها إلى عامل التطبيق المتوازي.</li>
@@ -181,7 +181,7 @@
 <p>وتتيح هذه البنية تراكبًا شبه كامل بين معالجة الناشر وتطبيق المشترك. ويقلّل ذلك بشكل جذري تأخّر النسخ المتماثل خلال التحديثات الكبيرة (الشكل 12.6 [2]).</p>
 <p>ومع ذلك، لا يُضمن التنفيذ المتوازي في كل سيناريو. فإذا بلغ العمال النشطون حدّ <a href="https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-PARALLEL-APPLY-WORKERS-PER-SUBSCRIPTION">max_parallel_apply_workers_per_subscription</a>، يعود المشترك إلى التطبيق التسلسلي عند الالتزام – مطابقًا لسلوك “streaming = on”. وتُناقش قيود أخرى في القسم 12.7.3.</p>
 <h2 id="1213-replica-identity-هوية-النسخة" dir="ltr">12.1.3. Replica Identity <bdi dir="rtl">(هوية النسخة)</bdi></h2>
-<p>النسخ المتماثل المنطقي في PostgreSQL قائم على الصفوف ويعمل على صفوف البيانات المنطقية لا على تخطيطات التخزين الفيزيائية (مثل الكتل أو الإزاحات). ونتيجة لذلك، عندما ينفّذ المشترك عمليات UPDATE أو DELETE، يحتاج النظام إلى «مفتاح بحث» لتحديد الصف الذي يجب تعديله بالضبط. ويُعرف هذا الإعداد بـ<strong>هوية النسخة</strong> (Replica Identity).</p>
+<p>النسخ المتماثل المنطقي في PostgreSQL قائم على الصفوف ويعمل على صفوف البيانات المنطقية لا على تخطيطات التخزين الفيزيائية (مثل الكتل أو الإزاحات). ونتيجة لذلك، عندما ينفّذ المشترك عمليات UPDATE أو DELETE، يحتاج النظام إلى «مفتاح بحث» لتحديد الصف الذي يجب تعديله بالضبط. ويُعرف هذا الإعداد بـ<strong>هوية النسخة</strong> <span class="latin-unit" dir="ltr">(Replica Identity)</span>.</p>
 <p>وإذا لم تُعرَّف هوية نسخة مناسبة، لا يستطيع المشترك تحديد الصفوف الهدف بشكل فريد. ويؤدي ذلك إلى أخطاء في النسخ المتماثل أو تعديلات بيانات غير مقصودة. ولمنع مثل هذه المشكلات، يرفض الناشر محاولات UPDATE أو DELETE على جدول تفتقر هويته إلى هوية نسخة بإرجاع خطأ:</p>
 <pre><code>testdb=# UPDATE tbl SET data = 'updated_value' WHERE id = 1;
 ERROR:  cannot update table &quot;tbl&quot; because it does not have a replica identity and publishes updates
@@ -246,7 +246,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
 (1 row)
 </code></pre>
 <p><strong>معلومات</strong></p>
-<p>ومع أن <em>pg_class.relreplident</em> يشير إلى نوع هوية النسخة، فإنه لا يخزّن معرّف الفهرس المحدد (OID). وبدلًا من ذلك، عند إعداد “REPLICA IDENTITY USING INDEX”، يُسجَّل الفهرس المعيّن في كتالوج النظام <strong>pg_index</strong>. وتحديدًا، يُضبط العمود <strong>indisreplident</strong> (من النوع المنطقي) على <em>true</em> للفهرس المختار.</p>
+<p>ومع أن <em>pg_class.relreplident</em> يشير إلى نوع هوية النسخة، فإنه لا يخزّن معرّف الفهرس المحدد <span class="latin-unit" dir="ltr">(OID)</span>. وبدلًا من ذلك، عند إعداد “REPLICA IDENTITY USING INDEX”، يُسجَّل الفهرس المعيّن في كتالوج النظام <strong>pg_index</strong>. وتحديدًا، يُضبط العمود <strong>indisreplident</strong> (من النوع المنطقي) على <em>true</em> للفهرس المختار.</p>
 <p>ويحدّد الاستعلام التالي أي فهرس بعينه يعمل كهوية نسخة لجدول معيّن:</p>
 <pre><code>testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 	 FROM pg_class rel
@@ -260,7 +260,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
 (1 row)
 </code></pre>
 <h2 id="1214-replication-origin-أصل-النسخ-المتماثل" dir="ltr">12.1.4. Replication Origin <bdi dir="rtl">(أصل النسخ المتماثل)</bdi></h2>
-<p>يحدّد <strong>أصل النسخ المتماثل</strong> (Replication Origin) مصدر تغيير البيانات. وهو يخدم غرضين رئيسيين:</p>
+<p>يحدّد <strong>أصل النسخ المتماثل</strong> <span class="latin-unit" dir="ltr">(Replication Origin)</span> مصدر تغيير البيانات. وهو يخدم غرضين رئيسيين:</p>
 <ol>
 <li><strong>تتبّع تقدّم النسخ المتماثل (التحكم في الاستعادة)</strong>: عند تطبيق بيانات من عقدة خارجية، يسجّل المشترك LSN الخاص بالالتزام على الناشر (رقم تسلسل السجل) داخل سجل WAL الخاص به. وبهذا الربط، يضمن النظام أن يستأنف النسخ المتماثل المنطقي بدقة من النقطة الصحيحة بعد أي انقطاع.</li>
 <li><strong>منع حلقات النسخ المتماثل اللانهائية (النسخ المتماثل الدائري)</strong>: في النسخ المتماثل ثنائي الاتجاه، قد يُرسل تغيير أُرسل من العقدة A إلى العقدة B مرة أخرى عن غير قصد إلى العقدة A. وبتختم كل تغيير بأصل، يميّز النظام التغييرات المحلية من التغييرات المنسوخة، مانعًا إعادة الإرسال الزائدة.</li>
@@ -313,7 +313,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
 <ul>
 <li><strong>plugin</strong>: اسم إضافة الخرج المستخدمة لفكّ الترميز المنطقي (مثل pgoutput).</li>
 <li><strong>database</strong>: اسم قاعدة البيانات التي ترتبط بها فتحة النسخ. فبينما تكون فتحات النسخ الفيزيائية على مستوى النسخة، تُقصر فتحات النسخ المنطقية على قاعدة بيانات واحدة.</li>
-<li><strong>confirmed_flush_lsn</strong>: رقم تسلسل السجل (LSN) الذي أكّد عامل التطبيق على المشترك استلام البيانات حتى عنده. ولم يعد الناشر يحتفظ بالمعاملات الملتزمة السابقة لهذا LSN، فأصبحت مؤهّلة للحذف. انظر القسم 12.8 للتفاصيل.</li>
+<li><strong>confirmed_flush_lsn</strong>: رقم تسلسل السجل <span class="latin-unit" dir="ltr">(LSN)</span> الذي أكّد عامل التطبيق على المشترك استلام البيانات حتى عنده. ولم يعد الناشر يحتفظ بالمعاملات الملتزمة السابقة لهذا LSN، فأصبحت مؤهّلة للحذف. انظر القسم 12.8 للتفاصيل.</li>
 </ul>
 <p>لاحظ أنه مع أن الفتحات المنطقية تتضمن أيضًا سمات مثل <em>catalog_xmin</em> و<em>two_phase</em>، فإن هذا التوثيق يحذف أوصافها. راجع <a href="https://www.postgresql.org/docs/current/view-pg-replication-slots.html">التوثيق الرسمي</a> للتفاصيل.</p>
 <h2 id="1216-conflicts-التعارضات" dir="ltr">12.1.6. Conflicts <bdi dir="rtl">(التعارضات)</bdi></h2>
@@ -489,7 +489,7 @@ synced              | f
 <h3 id="12223-phase-3-المرحلة-3" dir="ltr">12.2.2.3. Phase 3 <bdi dir="rtl">(المرحلة 3)</bdi></h3>
 <p>تزامن هذه المرحلة الجداول مع الجداول المقابلة على الناشر.</p>
 <p>ولتنفيذ هذه المهمة، يبدأ مُشغّل النسخ المتماثل المنطقي عمال تطبيق لاسترجاع صفوف الجداول الهدف.</p>
-<p>ويبدأ المُشغّل أكبر عدد ممكن من العمال لتعظيم الكفاءة. ويُسمى العمال المستخدمون للمزامنة <strong>عمال مزامنة الجداول</strong> (table sync workers).</p>
+<p>ويبدأ المُشغّل أكبر عدد ممكن من العمال لتعظيم الكفاءة. ويُسمى العمال المستخدمون للمزامنة <strong>عمال مزامنة الجداول</strong> <span class="latin-unit" dir="ltr">(table sync workers)</span>.</p>
 <ul>
 <li>(7) يبدأ المُشغّل عمال مزامنة الجداول.</li>
 <li>(8) يتصل عمال مزامنة الجداول بعمليات walsender.</li>
@@ -510,7 +510,7 @@ synced              | f
 </ul>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-11.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.11. ReorderBuffer Structure. <bdi dir="rtl">(الشكل 12.11. بنية ReorderBuffer.)</bdi></h4>
-<p>العنصر المحوري في بنية <code>ReorderBuffer</code> هو جدول التجزئة <em>by_txn</em>، الذي يستخدم معرّف المعاملة (txid) مفتاحًا له. وكل مدخل في جدول التجزئة هذا هو بنية <code>ReorderBufferTXN</code>. وتخزّن هذه البنية البيانات الوصفية وبيانات WAL الفعلية المرتبطة بكل معاملة.</p>
+<p>العنصر المحوري في بنية <code>ReorderBuffer</code> هو جدول التجزئة <em>by_txn</em>، الذي يستخدم معرّف المعاملة <span class="latin-unit" dir="ltr">(txid)</span> مفتاحًا له. وكل مدخل في جدول التجزئة هذا هو بنية <code>ReorderBufferTXN</code>. وتخزّن هذه البنية البيانات الوصفية وبيانات WAL الفعلية المرتبطة بكل معاملة.</p>
 <p>وتُمثَّل تعديلات البيانات الفردية (مثل INSERT وUPDATE وDELETE) ببنى <code>ReorderBufferChange</code>. ويُلحق النظام هذه البنى <strong>بترتيب LSN</strong> بالقائمة المترابطة المزدوجة <strong>changes</strong> داخل ReorderBufferTXN المقابلة.</p>
 <h2 id="1231-reorderbuffer">12.3.1. ReorderBuffer</h2>
 <p>تحافظ هذه البنية على السياق الأساسي لفكّ الترميز المنطقي.</p>
@@ -598,7 +598,7 @@ synced              | f
 <tr>
 <td><strong>data</strong></td>
 <td>union</td>
-<td>اتحاد يحتوي على بيانات خاصة بالعملية، مثل بنيتَي tp (tuple) أو truncate.</td>
+<td>اتحاد يحتوي على بيانات خاصة بالعملية، مثل بنيتَي tp <span class="latin-unit" dir="ltr">(tuple)</span> أو truncate.</td>
 </tr>
 <tr>
 <td><strong>data.tp.rlocator</strong></td>
@@ -752,7 +752,7 @@ typedef struct ReorderBufferChange
 <p>يصف هذا القسم آلية ترشيح البيانات وتخزينها مؤقتًا داخل ReorderBuffer.</p>
 <p>تبدأ المناقشة بعملية الترشيح متعددة المراحل التي ينفّذها walsender، والتي تحدّد السجلات المؤهّلة لفكّ الترميز. ويتبع ذلك عرض توضيحي لكيفية تراكم ReorderBuffer لهذه التغييرات عبر سيناريو معاملات ملموس.</p>
 <p>علاوة على ذلك، يشرح هذا القسم الفروق في تخزين بيانات WAL لعمليات UPDATE وDELETE وفقًا لـ<strong>هوية النسخة</strong>.</p>
-<p>وأخيرًا، يقدّم القسم نظرة عامة على آلية «الانسكاب إلى القرص» (Spill to Disk)، التي تُطلَق عندما يتجاوز <code>ReorderBuffer</code> حدّ ذاكرته.</p>
+<p>وأخيرًا، يقدّم القسم نظرة عامة على آلية «الانسكاب إلى القرص» <span class="latin-unit" dir="ltr">(Spill to Disk)</span>، التي تُطلَق عندما يتجاوز <code>ReorderBuffer</code> حدّ ذاكرته.</p>
 <p>محتويات القسم</p>
 <ul>
 <li>12.4.1. الترشيح</li>
@@ -764,7 +764,7 @@ typedef struct ReorderBufferChange
 <p>يقرّر walsender ما إذا كان سيفكّ ترميز سجل WAL ويسجّله في قائمة <strong>changes</strong> الخاصة بـReorderBuffer عبر بوابة ترشيح متعددة المراحل.</p>
 <ul>
 <li><strong>البوابة الأولى (OID قاعدة البيانات):</strong> يتجاهل walsender فورًا سجلات WAL التي تنتمي إلى قواعد بيانات غير قاعدة البيانات الهدف.</li>
-<li><strong>البوابة الثانية (معرّف الأصل / دالة الاستدعاء):</strong> منذ الإصدار 16، يفحص walsender الأصل قبل دخول البيانات إلى ReorderBuffer. وإذا كان origin = “none” مضبوطًا، يتجاهل walsender أي تغيير قادم من عقدة أخرى (origin_id &gt; 0) في هذه المرحلة. ويمنع ذلك حلقات النسخ المتماثل اللانهائية. راجع القسم 12.1.4.1 للتفاصيل.</li>
+<li><strong>البوابة الثانية (معرّف الأصل / دالة الاستدعاء):</strong> منذ الإصدار 16، يفحص walsender الأصل قبل دخول البيانات إلى ReorderBuffer. وإذا كان origin = “none” مضبوطًا، يتجاهل walsender أي تغيير قادم من عقدة أخرى <span class="latin-unit" dir="ltr">(origin_id &gt; 0)</span> في هذه المرحلة. ويمنع ذلك حلقات النسخ المتماثل اللانهائية. راجع القسم 12.1.4.1 للتفاصيل.</li>
 <li><strong>البوابة الثالثة (ذاكرة المنشور المؤقتة):</strong> منذ الإصدار 15، ينفّذ walsender ترشيحًا على مستوى الجدول قبل التخزين المؤقت. فيتخطّى التغييرات على الجداول غير المضمّنة في منشور والصفوف المستبعدة بمرشّحات الصفوف دون تجميعها في المخزن المؤقت.</li>
 <li><strong>البوابة الرابعة (نوع العلاقة / البنية الفيزيائية):</strong> يرشّح walsender أيضًا سجلات WAL المتعلقة بتحديثات الفهارس. فالنسخ المتماثل المنطقي يركّز على تغييرات البيانات على مستوى الصف؛ وبمجرد أن يحدّث عامل التطبيق صفًّا على المشترك، تتولّى آلية الفهرسة الخاصة بالمشترك تلقائيًا تحديثات الفهارس المرتبطة.</li>
 </ul>
@@ -823,7 +823,7 @@ T8: COMMIT;
 </ul>
 <p><strong>لماذا لا تؤثر مستويات العزل في فكّ الترميز المنطقي</strong></p>
 <p>لفهم سبب عدم تأثير مستويات عزل المعاملات في فكّ الترميز المنطقي، من الضروري النظر في متى وكيف تعمل هذه الآليات.</p>
-<p>يعيد فكّ الترميز المنطقي بناء سجلات التغييرات الملتزمة (WAL) التي أُنهيت وأُطبّقت على الصفوف بالفعل. وعندما تصل هذه التغييرات إلى WAL، تكون قد اجتازت بالفعل جميع فحوص الظهور التي تفرضها مستويات العزل الخاصة بها أثناء التنفيذ. فالتحكم في التزامن يحكم ظهور الصفوف أثناء عمل المعاملة؛ في المقابل، تركّز عملية فكّ الترميز فقط على إعادة تجميع النتائج التاريخية للمعاملات المكتملة.</p>
+<p>يعيد فكّ الترميز المنطقي بناء سجلات التغييرات الملتزمة <span class="latin-unit" dir="ltr">(WAL)</span> التي أُنهيت وأُطبّقت على الصفوف بالفعل. وعندما تصل هذه التغييرات إلى WAL، تكون قد اجتازت بالفعل جميع فحوص الظهور التي تفرضها مستويات العزل الخاصة بها أثناء التنفيذ. فالتحكم في التزامن يحكم ظهور الصفوف أثناء عمل المعاملة؛ في المقابل، تركّز عملية فكّ الترميز فقط على إعادة تجميع النتائج التاريخية للمعاملات المكتملة.</p>
 <p>وبناءً على ذلك، لا يكون لمستوى العزل الأصلي للمعاملة أي تأثير في منطق فكّ الترميز نفسه.</p>
 <p>وفيما يلي شرح لكيفية التقاط ReorderBuffer لبيانات WAL في كل خطوة.</p>
 <h3 id="12413-detailed-state-changes-تغييرات-الحالة-التفصيلية" dir="ltr">12.4.1.3. Detailed State Changes <bdi dir="rtl">(تغييرات الحالة التفصيلية)</bdi></h3>
@@ -832,8 +832,8 @@ T8: COMMIT;
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-12.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.12. State of the ReorderBuffer after T1. <bdi dir="rtl">(الشكل 12.12. حالة ReorderBuffer بعد T1.)</bdi></h4>
 <p>تمثّل بنية ReorderBufferChange التغييرات الفردية. وهي تغلّف بيانات وصفية أساسية، تشمل LSN ونوع العملية (مثل INSERT) ومعرّفات OID للعلاقة الهدف (فضاء الجداول وقاعدة البيانات والعلاقة). كما تخزّن البنية بيانات الصف الفعلية.</p>
-<p><strong>كتابات الصفحة الكاملة على المستوى المنطقي (FPW)</strong></p>
-<p>كما ذُكر في القسم 9.4.3.1، عندما تُضبط <a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-LEVEL">wal_level</a> على <strong>logical</strong>، يتضمّن جزء البيانات الرئيسية لكتابة الصفحة الكاملة (FPW) بيانات الصف المعدَّلة الفعلية.</p>
+<p><strong>كتابات الصفحة الكاملة على المستوى المنطقي <span class="latin-unit" dir="ltr">(FPW)</span></strong></p>
+<p>كما ذُكر في القسم 9.4.3.1، عندما تُضبط <a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-LEVEL">wal_level</a> على <strong>logical</strong>، يتضمّن جزء البيانات الرئيسية لكتابة الصفحة الكاملة <span class="latin-unit" dir="ltr">(FPW)</span> بيانات الصف المعدَّلة الفعلية.</p>
 <p>ويتيح ذلك لـwalsender تجاوز كتلة الصفحة أثناء استرجاع WAL. فيقرأ walsender بيانات الصف مباشرةً من قسم البيانات الرئيسية، ما يقلّل كلفة الاستخراج ويحسّن كفاءة فكّ الترميز.</p>
 <h4 dir="ltr"><strong>T2:</strong> INSERT on tbl_a by txid 841 <bdi dir="rtl">(<strong>T2:</strong> إدراج في tbl_a بواسطة txid 841)</bdi></h4>
 <p>تهيّئ txid 841 بنية ReorderBufferTXN جديدة (انظر الشكل 12.13).</p>
@@ -850,7 +850,7 @@ T8: COMMIT;
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-15.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.15. State of the ReorderBuffer after T4. <bdi dir="rtl">(الشكل 12.15. حالة ReorderBuffer بعد T4.)</bdi></h4>
 <p>في إعداد REPLICA IDENTITY DEFAULT، يتضمّن سجل WAL العنصر <em>oldtuple</em> فقط إذا عُدّلت أعمدة المفتاح الأساسي.</p>
-<p>وفي هذا السيناريو، بما أن المفتاح الأساسي (id) يبقى دون تغيير، يمكن للمشترك تحديد الصف الهدف بشكل فريد باستخدام <em>id = 1</em> الموجود في <em>newtuple</em>. ونتيجة لذلك، يُحذف <em>oldtuple</em> لأنه غير ضروري لتحديد الصف.</p>
+<p>وفي هذا السيناريو، بما أن المفتاح الأساسي <span class="latin-unit" dir="ltr">(id)</span> يبقى دون تغيير، يمكن للمشترك تحديد الصف الهدف بشكل فريد باستخدام <em>id = 1</em> الموجود في <em>newtuple</em>. ونتيجة لذلك، يُحذف <em>oldtuple</em> لأنه غير ضروري لتحديد الصف.</p>
 <p>راجع القسم 12.4.3 لمزيد من التفاصيل.</p>
 <p>يوضّح الشكل 12.16 الحالة بعد أن تحدّث عبارة UPDATE الثانية الصف نفسه مرة أخرى.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-16.webp" alt=""></p>
@@ -907,7 +907,7 @@ T8: COMMIT;
 <pre><code class="language-sql"><span class="hljs-comment">-- Pseudo-SQL: Identifying the tuple via the old key</span>
 <span class="hljs-keyword">UPDATE</span> tbl_a <span class="hljs-keyword">SET</span> id <span class="hljs-operator">=</span> id <span class="hljs-operator">+</span> <span class="hljs-number">100</span> <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">1</span>;
 </code></pre>
-<p>وبالعكس، إذا لم تُحدَّث سوى الأعمدة غير الهوياتية، يبقى <em>oldtuple</em> فارغًا (none). وفي هذا السيناريو، يحدّد المشترك الصف الهدف باستخدام قيم المفتاح الموجودة أصلًا في <em>newtuple</em>.</p>
+<p>وبالعكس، إذا لم تُحدَّث سوى الأعمدة غير الهوياتية، يبقى <em>oldtuple</em> فارغًا <span class="latin-unit" dir="ltr">(none)</span>. وفي هذا السيناريو، يحدّد المشترك الصف الهدف باستخدام قيم المفتاح الموجودة أصلًا في <em>newtuple</em>.</p>
 <pre><code class="language-sql"><span class="hljs-comment">-- Pseudo-SQL: Identifying the tuple via the current key</span>
 <span class="hljs-keyword">UPDATE</span> tbl_a <span class="hljs-keyword">SET</span> data <span class="hljs-operator">=</span> data <span class="hljs-operator">+</span> <span class="hljs-number">100</span> <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">1</span>;
 </code></pre>
@@ -966,7 +966,7 @@ T8: COMMIT;
 <p>في المقابل، يتطلب إعداد <strong>FULL</strong> وجود <em>oldtuple</em> كاملًا لضمان قدرة المشترك على تحديد الصف المعني بالحذف بدقة. انظر الشكل 12.22.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-22.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.22. Identification of tuples for DELETE operations via oldtuple data. <bdi dir="rtl">(الشكل 12.22. تحديد الصفوف لعمليات DELETE عبر بيانات oldtuple.)</bdi></h4>
-<h2 id="1244-reorderbuffer-memory-management-and-transaction-serialization-spill-to-disk-إدارة-ذاكرة-reorderbuffer-وتسلسل-المعاملات-الانسكاب-إلى-القرص" dir="ltr">12.4.4. ReorderBuffer Memory Management and Transaction Serialization (Spill-to-Disk) (إدارة ذاكرة ReorderBuffer وتسلسل المعاملات <bdi dir="rtl">(الانسكاب إلى القرص))</bdi></h2>
+<h2 id="1244-reorderbuffer-memory-management-and-transaction-serialization-spill-to-disk-إدارة-ذاكرة-reorderbuffer-وتسلسل-المعاملات-الانسكاب-إلى-القرص" dir="ltr">12.4.4. ReorderBuffer Memory Management and Transaction Serialization <span class="latin-unit" dir="ltr">(Spill-to-Disk)</span> (إدارة ذاكرة ReorderBuffer وتسلسل المعاملات <bdi dir="rtl">(الانسكاب إلى القرص))</bdi></h2>
 <p>لمنع استنفاد الذاكرة عند معالجة المعاملات الكبيرة، ينفّذ ReorderBuffer آلية <strong>الانسكاب إلى القرص</strong>. وتُطلَق هذه العملية كلما تجاوز الاستهلاك التراكمي للذاكرة لجميع المعاملات المخزّنة مؤقتًا الحدَّ الذي تحدّده معلمة <a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM">logical_decoding_work_mem</a>.</p>
 <h3 id="12441-the-spillover-algorithm-خوارزمية-الانسكاب" dir="ltr">12.4.4.1. The Spillover Algorithm <bdi dir="rtl">(خوارزمية الانسكاب)</bdi></h3>
 <p>وتوضّح الخطوات التالية كيفية إدارة ReorderBuffer لبصمته الذاكرية:</p>
@@ -1026,10 +1026,10 @@ total 68M
 <ul>
 <li>12.5.1. TupleData (رسالة فرعية مشتركة)</li>
 <li>12.5.2. التحكم في المعاملات</li>
-<li>12.5.3. لغة معالجة البيانات (DML)</li>
+<li>12.5.3. لغة معالجة البيانات <span class="latin-unit" dir="ltr">(DML)</span></li>
 <li>12.5.4. التحكم في البث</li>
 </ul>
-<h2 id="1251-tupledata-shared-sub-message-tupledata-رسالة-فرعية-مشتركة" dir="ltr">12.5.1. TupleData (shared sub-message) (TupleData <bdi dir="rtl">(رسالة فرعية مشتركة))</bdi></h2>
+<h2 id="1251-tupledata-shared-sub-message-tupledata-رسالة-فرعية-مشتركة" dir="ltr">12.5.1. TupleData <span class="latin-unit" dir="ltr">(shared sub-message)</span> (TupleData <bdi dir="rtl">(رسالة فرعية مشتركة))</bdi></h2>
 <p>بنية TupleData رسالة فرعية مشتركة تُستخدم داخل عمليات DML لتمثيل محتويات الصفوف.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>num_cols<span class="hljs-punctuation">:</span> Int16<span class="hljs-punctuation">]</span>
   For each column<span class="hljs-punctuation">:</span>
@@ -1074,7 +1074,7 @@ total 68M
 </tbody>
 </table>
 <h2 id="1252-transaction-control-التحكم-في-المعاملات" dir="ltr">12.5.2. Transaction Control <bdi dir="rtl">(التحكم في المعاملات)</bdi></h2>
-<h3 id="12521-begin-b-البدء" dir="ltr">12.5.2.1. Begin (‘B’) <bdi dir="rtl">(البدء)</bdi></h3>
+<h3 id="12521-begin-b-البدء" dir="ltr">12.5.2.1. Begin <span class="latin-unit" dir="ltr">(‘B’)</span> <bdi dir="rtl">(البدء)</bdi></h3>
 <p>تحدّد بداية معاملة. وتوفّر LSN الخاص بالمعاملة والطابع الزمني للالتزام، ما يتيح للمشترك الحفاظ على الترتيب الزمني.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;B&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>final_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>commit_timestamp<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>txid<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1094,22 +1094,22 @@ total 68M
 </tr>
 <tr>
 <td><strong>final_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN النهائي للمعاملة. ويقابل عادةً <em>commit_lsn</em>، لكنه يعكس <em>prepare_lsn</em> في عمليات الالتزام على مرحلتين.</td>
 </tr>
 <tr>
 <td><strong>commit_timestamp</strong></td>
-<td>Int64 (TimestampTz)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(TimestampTz)</span></td>
 <td>الطابع الزمني للالتزام بالميكروثانية منذ حقبة PostgreSQL (2000-01-01).</td>
 </tr>
 <tr>
 <td><strong>txid</strong></td>
-<td>Int32 (TransactionId)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(TransactionId)</span></td>
 <td>المعرّف XID (معرّف المعاملة) للمعاملة.</td>
 </tr>
 </tbody>
 </table>
-<h3 id="12522-commit-c-الالتزام" dir="ltr">12.5.2.2. Commit (‘C’) <bdi dir="rtl">(الالتزام)</bdi></h3>
+<h3 id="12522-commit-c-الالتزام" dir="ltr">12.5.2.2. Commit <span class="latin-unit" dir="ltr">(‘C’)</span> <bdi dir="rtl">(الالتزام)</bdi></h3>
 <p>تحدّد نهاية معاملة. وعند استقبالها، يطبّق المشترك التغييرات المتراكمة محليًا كوحدة ذرّية واحدة.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;C&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>flags<span class="hljs-punctuation">:</span> Int8<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>commit_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>end_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>commit_timestamp<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1134,23 +1134,23 @@ total 68M
 </tr>
 <tr>
 <td><strong>commit_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN الخاص بالالتزام.</td>
 </tr>
 <tr>
 <td><strong>end_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN النهائي للمعاملة.</td>
 </tr>
 <tr>
 <td><strong>commit_timestamp</strong></td>
-<td>Int64 (TimestampTz)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(TimestampTz)</span></td>
 <td>الطابع الزمني للالتزام.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="1253-dml-لغة-معالجة-البيانات" dir="ltr">12.5.3. DML <bdi dir="rtl">(لغة معالجة البيانات)</bdi></h2>
-<h3 id="12531-origin-o-الأصل" dir="ltr">12.5.3.1. Origin (‘O’) <bdi dir="rtl">(الأصل)</bdi></h3>
+<h3 id="12531-origin-o-الأصل" dir="ltr">12.5.3.1. Origin <span class="latin-unit" dir="ltr">(‘O’)</span> <bdi dir="rtl">(الأصل)</bdi></h3>
 <p>تُستخدم في الإعدادات التي تتضمن نسخًا متماثلًا متعدد العقد. وهي تُعلم المشترك بالمكان الذي حدثت فيه المعاملة أصلًا لمنع حلقات النسخ المتماثل.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;O&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>origin_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>origin_name<span class="hljs-punctuation">:</span> String<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1170,7 +1170,7 @@ total 68M
 </tr>
 <tr>
 <td>origin_lsn</td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN الخاص بالالتزام على الخادم الأصلي.</td>
 </tr>
 <tr>
@@ -1180,7 +1180,7 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12532-relation-r-العلاقة" dir="ltr">12.5.3.2. Relation (‘R’) <bdi dir="rtl">(العلاقة)</bdi></h3>
+<h3 id="12532-relation-r-العلاقة" dir="ltr">12.5.3.2. Relation <span class="latin-unit" dir="ltr">(‘R’)</span> <bdi dir="rtl">(العلاقة)</bdi></h3>
 <p>توفّر بيانات وصفية لجدول محدّد. وتُرسل هذه الرسالة عادةً قبل أول رسالة DML لجدول ما في جلسة، وتربط معرّفًا فريدًا بمخطط الجدول وأعمدته.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;R&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>rel_id<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>namespace<span class="hljs-punctuation">:</span> String<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>relname<span class="hljs-punctuation">:</span> String<span class="hljs-punctuation">]</span>
              <span class="hljs-punctuation">[</span>replica_identity<span class="hljs-punctuation">:</span> Int8<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>num_columns<span class="hljs-punctuation">:</span> Int16<span class="hljs-punctuation">]</span>
@@ -1203,7 +1203,7 @@ total 68M
 </tr>
 <tr>
 <td>rel_id</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID للعلاقة.</td>
 </tr>
 <tr>
@@ -1243,17 +1243,17 @@ total 68M
 </tr>
 <tr>
 <td>type_oid</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID لنوع بيانات العمود.</td>
 </tr>
 <tr>
 <td>atttypmod</td>
 <td>Int32</td>
-<td>مُعدِّل نوع العمود (atttypmod).</td>
+<td>مُعدِّل نوع العمود <span class="latin-unit" dir="ltr">(atttypmod)</span>.</td>
 </tr>
 </tbody>
 </table>
-<h3 id="12533-insert-i-الإدراج" dir="ltr">12.5.3.3. Insert (‘I’) <bdi dir="rtl">(الإدراج)</bdi></h3>
+<h3 id="12533-insert-i-الإدراج" dir="ltr">12.5.3.3. Insert <span class="latin-unit" dir="ltr">(‘I’)</span> <bdi dir="rtl">(الإدراج)</bdi></h3>
 <p>تمثّل إدراج صف جديد. وتتضمّن معرّف العلاقة الهدف وTupleData الخاصة بالصف الجديد.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;I&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>rel_id<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;N&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>new_tuple<span class="hljs-punctuation">:</span> TupleData<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1273,7 +1273,7 @@ total 68M
 </tr>
 <tr>
 <td>rel_id</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID للعلاقة المقابلة للمعرّف في رسالة العلاقة.</td>
 </tr>
 <tr>
@@ -1288,7 +1288,7 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12534-update-u-التحديث" dir="ltr">12.5.3.4. Update (‘U’) <bdi dir="rtl">(التحديث)</bdi></h3>
+<h3 id="12534-update-u-التحديث" dir="ltr">12.5.3.4. Update <span class="latin-unit" dir="ltr">(‘U’)</span> <bdi dir="rtl">(التحديث)</bdi></h3>
 <p>تمثّل تحديث صف موجود. ووفقًا لإعداد REPLICA IDENTITY وما إذا تغيّرت الأعمدة المفتاحية، قد تتضمّن قيم الصف القديم لمساعدة المشترك على تحديد السجل الصحيح الذي يجب تعديله.</p>
 <pre><code>-- REPLICA IDENTITY DEFAULT or INDEX (key columns changed):
 [Byte1('U')] [rel_id: Int32] [Byte1('K')] [old_tuple: TupleData] [Byte1('N')] [new_tuple: TupleData]
@@ -1315,7 +1315,7 @@ total 68M
 </tr>
 <tr>
 <td>rel_id</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID للعلاقة المقابلة للمعرّف في رسالة العلاقة.</td>
 </tr>
 <tr>
@@ -1345,7 +1345,7 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12535-delete-d-الحذف" dir="ltr">12.5.3.5. Delete (‘D’) <bdi dir="rtl">(الحذف)</bdi></h3>
+<h3 id="12535-delete-d-الحذف" dir="ltr">12.5.3.5. Delete <span class="latin-unit" dir="ltr">(‘D’)</span> <bdi dir="rtl">(الحذف)</bdi></h3>
 <p>تمثّل حذف صف. ويستخدم المشترك بيانات المفتاح أو الصف القديم الموفَّرة لتحديد السجل وإزالته.</p>
 <pre><code>-- REPLICA IDENTITY DEFAULT or INDEX:
 [Byte1('D')] [rel_id: Int32] [Byte1('K')] [old_key_tuple: TupleData]
@@ -1369,7 +1369,7 @@ total 68M
 </tr>
 <tr>
 <td>rel_id</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID للعلاقة المقابلة للمعرّف في رسالة العلاقة.</td>
 </tr>
 <tr>
@@ -1389,7 +1389,7 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12536-truncate-t-الاقتطاع" dir="ltr">12.5.3.6. Truncate (‘T’) <bdi dir="rtl">(الاقتطاع)</bdi></h3>
+<h3 id="12536-truncate-t-الاقتطاع" dir="ltr">12.5.3.6. Truncate <span class="latin-unit" dir="ltr">(‘T’)</span> <bdi dir="rtl">(الاقتطاع)</bdi></h3>
 <p>تمثّل إزالة جماعية لجميع الصفوف في جدول واحد أو أكثر.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;T&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>num_relations<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>options<span class="hljs-punctuation">:</span> Int8<span class="hljs-punctuation">]</span>
              <span class="hljs-punctuation">[</span>rel_id<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> ...   -- repeated num_relations times
@@ -1420,7 +1420,7 @@ total 68M
 </tr>
 <tr>
 <td>rel_id</td>
-<td>Int32 (Oid)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(Oid)</span></td>
 <td>معرّف OID للعلاقة المقابلة للمعرّف في رسالة العلاقة. ويتكرر هذا الحقل num_relations مرة.</td>
 </tr>
 </tbody>
@@ -1428,7 +1428,7 @@ total 68M
 <h2 id="1254-stream-control-التحكم-في-البث" dir="ltr">12.5.4. Stream Control <bdi dir="rtl">(التحكم في البث)</bdi></h2>
 <p>تُستخدم الرسائل التالية عندما يرسل الناشر البيانات على شكل مقاطع لدعم <strong>بث المعاملات الكبيرة</strong>.</p>
 <p>للتفاصيل، راجع القسم 12.6.3.</p>
-<h3 id="12541-stream-start-s-بدء-البث" dir="ltr">12.5.4.1. Stream Start (‘S’) <bdi dir="rtl">(بدء البث)</bdi></h3>
+<h3 id="12541-stream-start-s-بدء-البث" dir="ltr">12.5.4.1. Stream Start <span class="latin-unit" dir="ltr">(‘S’)</span> <bdi dir="rtl">(بدء البث)</bdi></h3>
 <p>تحدّد بداية <strong>مقطع بث</strong>. وتُستخدم عندما تُقسَّم معاملة كبيرة جارية إلى مقاطع متعددة.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;S&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>txid<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>first_segment<span class="hljs-punctuation">:</span> Int8<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1448,7 +1448,7 @@ total 68M
 </tr>
 <tr>
 <td><strong>txid</strong></td>
-<td>Int32 (TransactionId)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(TransactionId)</span></td>
 <td>المعرّف XID للمعاملة.</td>
 </tr>
 <tr>
@@ -1458,7 +1458,7 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12542-stream-stop-e-إيقاف-البث" dir="ltr">12.5.4.2. Stream Stop (‘E’) <bdi dir="rtl">(إيقاف البث)</bdi></h3>
+<h3 id="12542-stream-stop-e-إيقاف-البث" dir="ltr">12.5.4.2. Stream Stop <span class="latin-unit" dir="ltr">(‘E’)</span> <bdi dir="rtl">(إيقاف البث)</bdi></h3>
 <p>تحدّد نهاية مقطع بث.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;E&#x27;</span>)<span class="hljs-punctuation">]</span>
 </code></pre>
@@ -1478,8 +1478,8 @@ total 68M
 </tr>
 </tbody>
 </table>
-<h3 id="12543-stream-commit-c-التزام-البث" dir="ltr">12.5.4.3. Stream Commit (‘c’) <bdi dir="rtl">(التزام البث)</bdi></h3>
-<p>تحدّد التزام معاملة مبثوثة. وتحتوي على معلومات مشابهة لرسالة الالتزام القياسية (‘C’) لكنها تعمل في سياق البث.</p>
+<h3 id="12543-stream-commit-c-التزام-البث" dir="ltr">12.5.4.3. Stream Commit <span class="latin-unit" dir="ltr">(‘c’)</span> <bdi dir="rtl">(التزام البث)</bdi></h3>
+<p>تحدّد التزام معاملة مبثوثة. وتحتوي على معلومات مشابهة لرسالة الالتزام القياسية <span class="latin-unit" dir="ltr">(‘C’)</span> لكنها تعمل في سياق البث.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;c&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>txid<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>flags<span class="hljs-punctuation">:</span> Int8<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>commit_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>end_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>commit_timestamp<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span>
 </code></pre>
 <table>
@@ -1498,7 +1498,7 @@ total 68M
 </tr>
 <tr>
 <td><strong>txid</strong></td>
-<td>Int32 (TransactionId)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(TransactionId)</span></td>
 <td>المعرّف XID للمعاملة.</td>
 </tr>
 <tr>
@@ -1508,22 +1508,22 @@ total 68M
 </tr>
 <tr>
 <td><strong>commit_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN الخاص بالالتزام.</td>
 </tr>
 <tr>
 <td><strong>end_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN النهائي للمعاملة.</td>
 </tr>
 <tr>
 <td><strong>commit_timestamp</strong></td>
-<td>Int64 (TimestampTz)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(TimestampTz)</span></td>
 <td>الطابع الزمني للالتزام.</td>
 </tr>
 </tbody>
 </table>
-<h3 id="12544-stream-abort-a-إلغاء-البث" dir="ltr">12.5.4.4. Stream Abort (‘A’) <bdi dir="rtl">(إلغاء البث)</bdi></h3>
+<h3 id="12544-stream-abort-a-إلغاء-البث" dir="ltr">12.5.4.4. Stream Abort <span class="latin-unit" dir="ltr">(‘A’)</span> <bdi dir="rtl">(إلغاء البث)</bdi></h3>
 <p>تحدّد إلغاء (تراجع) معاملة مبثوثة. وتُستخدم أيضًا لإلغاء المعاملات الفرعية.</p>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>Byte1(<span class="hljs-string">&#x27;A&#x27;</span>)<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>txid<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>subxid<span class="hljs-punctuation">:</span> Int32<span class="hljs-punctuation">]</span> <span class="hljs-punctuation">[</span>abort_lsn<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span>? <span class="hljs-punctuation">[</span>abort_timestamp<span class="hljs-punctuation">:</span> Int64<span class="hljs-punctuation">]</span>?
 </code></pre>
@@ -1543,22 +1543,22 @@ total 68M
 </tr>
 <tr>
 <td><strong>txid</strong></td>
-<td>Int32 (TransactionId)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(TransactionId)</span></td>
 <td>المعرّف XID للمعاملة.</td>
 </tr>
 <tr>
 <td><strong>subxid</strong></td>
-<td>Int32 (TransactionId)</td>
+<td>Int32 <span class="latin-unit" dir="ltr">(TransactionId)</span></td>
 <td>المعرّف XID للمعاملة الفرعية (مطابق لـtxid في المعاملات العليا).</td>
 </tr>
 <tr>
 <td><strong>abort_lsn</strong></td>
-<td>Int64 (XLogRecPtr)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(XLogRecPtr)</span></td>
 <td>LSN الخاص بعملية الإلغاء. ويوجد فقط إذا كان البث المتوازي مفعّلًا (البروتوكول v4+).</td>
 </tr>
 <tr>
 <td><strong>abort_timestamp</strong></td>
-<td>Int64 (TimestampTz)</td>
+<td>Int64 <span class="latin-unit" dir="ltr">(TimestampTz)</span></td>
 <td>الطابع الزمني للإلغاء. ويوجد فقط إذا كان البث المتوازي مفعّلًا (البروتوكول v4+).</td>
 </tr>
 </tbody>
@@ -1608,11 +1608,11 @@ total 68M
 <span class="hljs-punctuation">[</span>U<span class="hljs-punctuation">]</span> oid=<span class="hljs-number">16456</span>  N      <span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;1&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;Alice&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;3&quot;</span><span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">[</span>C<span class="hljs-punctuation">]</span> flags=<span class="hljs-number">0</span>  commit=<span class="hljs-number">0</span>/<span class="hljs-number">1</span>CA9E00  end=<span class="hljs-number">0</span>/<span class="hljs-number">1</span>CA9F00  ts=<span class="hljs-number">2026</span><span class="hljs-number">-03</span><span class="hljs-number">-28</span>T16<span class="hljs-punctuation">:</span><span class="hljs-number">55</span><span class="hljs-punctuation">:</span><span class="hljs-number">15</span>
 </code></pre>
-<p><strong>ملاحظة حول رسائل العلاقة (‘R’):</strong> لا تُرسل رسالة العلاقة إلا إذا لم تُرسل البيانات الوصفية للجدول المحدد خلال جلسة walsender الحالية، أو إذا تغيّر تعريف الجدول. ويقلّل ذلك نقل البيانات الوصفية الزائد.</p>
+<p><strong>ملاحظة حول رسائل العلاقة <span class="latin-unit" dir="ltr">(‘R’)</span>:</strong> لا تُرسل رسالة العلاقة إلا إذا لم تُرسل البيانات الوصفية للجدول المحدد خلال جلسة walsender الحالية، أو إذا تغيّر تعريف الجدول. ويقلّل ذلك نقل البيانات الوصفية الزائد.</p>
 <h2 id="1262-sending-messages-إرسال-الرسائل" dir="ltr">12.6.2. Sending Messages <bdi dir="rtl">(إرسال الرسائل)</bdi></h2>
 <p>وبمجرد تسلسل هذه الرسائل بواسطة إضافة الخرج، تُغلَّف في بروتوكول النسخ المتماثل المنطقي وتُرسل عبر الشبكة. انظر الشكل 12.26.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-26.webp" alt=""></p>
-<h4 dir="ltr">Figure 12.26. Message sequence for standard (non-streamed) transactions. (الشكل 12.26. تسلسل الرسائل للمعاملات القياسية <bdi dir="rtl">(غير المبثوثة).)</bdi></h4>
+<h4 dir="ltr">Figure 12.26. Message sequence for standard <span class="latin-unit" dir="ltr">(non-streamed)</span> transactions. (الشكل 12.26. تسلسل الرسائل للمعاملات القياسية <bdi dir="rtl">(غير المبثوثة).)</bdi></h4>
 <p>في معاملة قياسية (غير مبثوثة)، يستقبل عامل التطبيق على المشترك التسلسل كاملًا، من <code>Begin</code> إلى <code>Commit</code>، كتدفق متصل واحد فقط بعد أن يلتزم الناشر بالمعاملة.</p>
 <p><strong>عرض رسائل النسخ المتماثل الخام</strong></p>
 <p>تستخدم رسائل النسخ المتماثل المنطقي تنسيقًا ثنائيًا ولا يمكن عرضها مباشرةً كنص عادي. ومع ذلك، يمكن فحص التدفق الثنائي الخام بتوجيه خرج أداة <a href="https://www.postgresql.org/docs/current/app-pgrecvlogical.html">pg_recvlogical</a> إلى الأمر <code>od</code> (التفريغ الثماني).</p>
@@ -1658,9 +1658,9 @@ COMMIT 841
 <p>ويوضّح المثال التالي كيفية تقسيم معاملة كبيرة إلى مقاطع. انظر الشكل 12.27.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-27.webp" alt=""></p>
 <h4 dir="ltr">Figure 12.27. Message sequence for streamed transactions. <bdi dir="rtl">(الشكل 12.27. تسلسل الرسائل للمعاملات المبثوثة.)</bdi></h4>
-<p>إذا كانت txid 842 تستهلك أكبر قدر من الذاكرة عند فيضان المخزن المؤقت، يعيد الناشر ترتيب تغييراتها ويغلّفها بين علامتي <strong>بدء البث (‘S’)</strong> و<strong>إيقاف البث (‘E’)</strong> لتشكيل مقطع.</p>
-<p>والجدير بالذكر أن رسالة <strong>بدء البث</strong> تحلّ محل رسالة <strong>البدء (‘B’)</strong> في المقطع الأول من معاملة مبثوثة.</p>
-<h3 id="12631-first-segment-txid842-المقطع-الأول" dir="ltr">12.6.3.1. First Segment (txid=842) <bdi dir="rtl">(المقطع الأول)</bdi></h3>
+<p>إذا كانت txid 842 تستهلك أكبر قدر من الذاكرة عند فيضان المخزن المؤقت، يعيد الناشر ترتيب تغييراتها ويغلّفها بين علامتي <strong>بدء البث <span class="latin-unit" dir="ltr">(‘S’)</span></strong> و<strong>إيقاف البث <span class="latin-unit" dir="ltr">(‘E’)</span></strong> لتشكيل مقطع.</p>
+<p>والجدير بالذكر أن رسالة <strong>بدء البث</strong> تحلّ محل رسالة <strong>البدء <span class="latin-unit" dir="ltr">(‘B’)</span></strong> في المقطع الأول من معاملة مبثوثة.</p>
+<h3 id="12631-first-segment-txid842-المقطع-الأول" dir="ltr">12.6.3.1. First Segment <span class="latin-unit" dir="ltr">(txid=842)</span> <bdi dir="rtl">(المقطع الأول)</bdi></h3>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>S<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  first_segment=<span class="hljs-number">1</span>
 <span class="hljs-punctuation">[</span>R<span class="hljs-punctuation">]</span> oid=<span class="hljs-number">16456</span>  <span class="hljs-string">&quot;public&quot;</span>.<span class="hljs-string">&quot;tbl_a&quot;</span>  <span class="hljs-string">&#x27;d&#x27;</span>  <span class="hljs-number">3</span>cols  <span class="hljs-punctuation">[</span>id<span class="hljs-punctuation">:</span>int4(key)<span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>name<span class="hljs-punctuation">:</span>text<span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>data<span class="hljs-punctuation">:</span>int4<span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">[</span>I<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  oid=<span class="hljs-number">16456</span>  N  <span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;1&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;Data1&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;100&quot;</span><span class="hljs-punctuation">]</span>
@@ -1670,29 +1670,29 @@ COMMIT 841
 <span class="hljs-punctuation">[</span>E<span class="hljs-punctuation">]</span>
 </code></pre>
 <p>وتؤدي الفيضانات اللاحقة إلى مقاطع إضافية. وبما أن هذه ليست الإرسال الأول لهذه المعاملة، تُضبط علامة <em>first_segment</em> في أمر <strong>بدء البث</strong> على 0.</p>
-<h3 id="12632-second-segment-txid842-المقطع-الثاني" dir="ltr">12.6.3.2. Second Segment (txid=842) <bdi dir="rtl">(المقطع الثاني)</bdi></h3>
+<h3 id="12632-second-segment-txid842-المقطع-الثاني" dir="ltr">12.6.3.2. Second Segment <span class="latin-unit" dir="ltr">(txid=842)</span> <bdi dir="rtl">(المقطع الثاني)</bdi></h3>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>S<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  first_segment=<span class="hljs-number">0</span>
 <span class="hljs-punctuation">[</span>I<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  oid=<span class="hljs-number">16456</span>  N  <span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;50001&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;Data50001&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;5000100&quot;</span><span class="hljs-punctuation">]</span>
 ... (further INSERTs) ...
 <span class="hljs-punctuation">[</span>I<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  oid=<span class="hljs-number">16456</span>  N  <span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;100000&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;Data100000&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">[</span>t<span class="hljs-string">&quot;10000000&quot;</span><span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">[</span>E<span class="hljs-punctuation">]</span>
 </code></pre>
-<p>وعندما تلتزم txid 842 في النهاية على الناشر، يرسل الناشر رسالة <strong>التزام البث (‘c’)</strong>.</p>
+<p>وعندما تلتزم txid 842 في النهاية على الناشر، يرسل الناشر رسالة <strong>التزام البث <span class="latin-unit" dir="ltr">(‘c’)</span></strong>.</p>
 <h3 id="12633-stream-commit-التزام-البث" dir="ltr">12.6.3.3. Stream Commit <bdi dir="rtl">(التزام البث)</bdi></h3>
 <pre><code class="language-json"><span class="hljs-punctuation">[</span>c<span class="hljs-punctuation">]</span> txid=<span class="hljs-number">842</span>  flags=<span class="hljs-number">0</span>  commit=<span class="hljs-number">0</span>/<span class="hljs-number">1</span>CB0000  end=<span class="hljs-number">0</span>/<span class="hljs-number">1</span>CB0100  ts=<span class="hljs-number">2026</span><span class="hljs-number">-03</span><span class="hljs-number">-28</span>T17<span class="hljs-punctuation">:</span><span class="hljs-number">10</span><span class="hljs-punctuation">:</span><span class="hljs-number">00</span>
 </code></pre>
-<p>وإذا أُلغيت المعاملة بدلًا من ذلك، يرسل الناشر رسالة <strong>إلغاء البث (‘A’)</strong> لإبلاغ المشترك بتجاهل المقاطع المستلمة سابقًا.</p>
+<p>وإذا أُلغيت المعاملة بدلًا من ذلك، يرسل الناشر رسالة <strong>إلغاء البث <span class="latin-unit" dir="ltr">(‘A’)</span></strong> لإبلاغ المشترك بتجاهل المقاطع المستلمة سابقًا.</p>
 <h2 id="127-apply-worker-and-transaction-replay-عامل-التطبيق-وإعادة-تنفيذ-المعاملات" dir="ltr">12.7. Apply Worker and Transaction Replay <bdi dir="rtl">(عامل التطبيق وإعادة تنفيذ المعاملات)</bdi></h2>
 <h4 dir="ltr">Beta Version: Work in progress. <bdi dir="rtl">(نسخة تجريبية: العمل قيد الإنجاز.)</bdi></h4>
 <p>عامل التطبيق هو المكوّن الجوهري المسؤول عن إعادة تنفيذ التغييرات المنطقية المستلمة من الناشر على الجداول المحلية للمشترك.</p>
 <p>يستعرض هذا القسم أولًا التشغيل الأساسي لعامل التطبيق، ثم يحلّل الأوضاع المتقدمة التي تتضمن المعالجة التزايدية للمعاملات الكبيرة والاستخدام المنسّق لعمال التطبيق المتوازيين.</p>
 <p>محتويات القسم</p>
 <ul>
-<li>12.7.1. نظرة عامة على العملية (streaming = off)</li>
-<li>12.7.2. وضع البث (streaming = on)</li>
-<li>12.7.3. وضع عامل التطبيق المتوازي (streaming = parallel)</li>
+<li>12.7.1. نظرة عامة على العملية <span class="latin-unit" dir="ltr">(streaming = off)</span></li>
+<li>12.7.2. وضع البث <span class="latin-unit" dir="ltr">(streaming = on)</span></li>
+<li>12.7.3. وضع عامل التطبيق المتوازي <span class="latin-unit" dir="ltr">(streaming = parallel)</span></li>
 </ul>
-<h2 id="1271-process-overview-streaming-off-نظرة-عامة-على-العملية" dir="ltr">12.7.1. Process Overview (streaming = off) <bdi dir="rtl">(نظرة عامة على العملية)</bdi></h2>
+<h2 id="1271-process-overview-streaming-off-نظرة-عامة-على-العملية" dir="ltr">12.7.1. Process Overview <span class="latin-unit" dir="ltr">(streaming = off)</span> <bdi dir="rtl">(نظرة عامة على العملية)</bdi></h2>
 <p>ينفّذ عامل التطبيق على عقدة المشترك المهام الأساسية التالية:</p>
 <ul>
 <li><strong>ترشيح الأصل</strong>: يفحص البيانات الوصفية للأصل في الرسالة الواردة لتحديد ما إذا كان ينبغي إعادة تنفيذ المعاملة أو تخطّيها لمنع الحلقات.</li>
@@ -1716,7 +1716,7 @@ COMMIT 841
 <li><strong>رسالة البدء [B]</strong>: يبدأ عامل التطبيق معاملة محلية ويلتقط LSN الالتزام على الناشر والطابع الزمني. ويضبط العامل <a href="https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SESSION-REPLICATION-ROLE">session_replication_role</a> على <em>replica</em>، ضامنًا أن المُطلِقات والقيود المحلية تتبع أدوار النسخ المتماثل المحددة لها.</li>
 <li><strong>رسالة العلاقة [R]</strong>: يستقبل عامل التطبيق تعريف الجدول. ويحدّث العامل RelationSyncCache، رابطًا معرّف OID على جانب الناشر (مثل 16456) بمعرّف OID للجدول المحلي استنادًا إلى المخطط واسم الجدول.</li>
 <li><strong>رسالة الإدراج [I]</strong>: يحوّل العامل بيانات الصف الثنائية إلى تنسيق الجدول المحلي. وينفّذ عامل التطبيق إدراجًا داخليًا (عبر <a href="https://github.com/postgres/postgres/blob/6ca631b9901264b97c5b165e66edd3a85847ee0b/src/backend/executor/execReplication.c#L810">ExecSimpleRelationInsert</a>)، ما يحدّث أيضًا أي فهارس مرتبطة. وتولّد هذه العملية سجلات WAL الخاصة بها على المشترك.</li>
-<li><strong>رسالة الالتزام [C]</strong>: تلتزم المعاملة المحلية. ويُلحق عامل التطبيق <em>origin_id</em> المقابل للناشر بسجل WAL الخاص بالالتزام. ثم يحدّث العامل <a href="https://www.postgresql.org/docs/current/catalog-pg-replication-origin.html">pg_replication_origin</a> لتخزين أحدث LSN مُطبَّق ويرسل إشعارًا (ACK) إلى walsender، مؤكّدًا أن البيانات قد دُفعت إلى القرص.</li>
+<li><strong>رسالة الالتزام [C]</strong>: تلتزم المعاملة المحلية. ويُلحق عامل التطبيق <em>origin_id</em> المقابل للناشر بسجل WAL الخاص بالالتزام. ثم يحدّث العامل <a href="https://www.postgresql.org/docs/current/catalog-pg-replication-origin.html">pg_replication_origin</a> لتخزين أحدث LSN مُطبَّق ويرسل إشعارًا <span class="latin-unit" dir="ltr">(ACK)</span> إلى walsender، مؤكّدًا أن البيانات قد دُفعت إلى القرص.</li>
 </ol>
 <p>ومع أن INSERT هو المثال الأساسي هنا، فإن عمليات DML الأخرى مثل UPDATE وDELETE تتبع منطق توزيع مشابهًا.</p>
 <p>ويحتوي سجل WAL الخاص بالالتزام على بيانات وصفية ملحقة من الناشر المصدر: تحديدًا <em>origin_id</em>، و<em>final_lsn</em> بوصفه <em>origin_lsn</em>، و<em>commit_timestamp</em> بوصفه <em>origin_timestamp</em>.</p>
@@ -1724,7 +1724,7 @@ COMMIT 841
 <h3 id="12713-optimization-for-replica-identity-full-تحسين-replica-identity-full" dir="ltr">12.7.1.3. Optimization for REPLICA IDENTITY FULL <bdi dir="rtl">(تحسين REPLICA IDENTITY FULL)</bdi></h3>
 <p>في الإصدار 15 أو أقدم، كانت الجداول المضبوطة على <em>REPLICA IDENTITY FULL</em> تتطلب مسحًا تسلسليًا لتحديد الصف الهدف لعمليات UPDATE أو DELETE، ما أدى إلى كلفة أداء كبيرة في الجداول الكبيرة.</p>
 <p>وابتداءً من الإصدار 16، يمكن لعامل التطبيق الاستفادة من الفهارس الموجودة لتحديد الصفوف حتى في ظل <em>REPLICA IDENTITY FULL</em>. وتحدّد الدالة <a href="https://github.com/postgres/postgres/blob/32770ea03247bc42b38ccc53b84711e0c13d1498/src/backend/replication/logical/relation.c#L868">FindLogicalRepLocalIndex()</a> فهارس B-tree غير جزئية مناسبة يمكنها تحديد الصف بشكل فريد، ما يقلّل كثيرًا من الاعتماد على المسوح التسلسلية المكلفة.</p>
-<h2 id="1272-streaming-mode-streaming-on-وضع-البث" dir="ltr">12.7.2. Streaming Mode (streaming = on) <bdi dir="rtl">(وضع البث)</bdi></h2>
+<h2 id="1272-streaming-mode-streaming-on-وضع-البث" dir="ltr">12.7.2. Streaming Mode <span class="latin-unit" dir="ltr">(streaming = on)</span> <bdi dir="rtl">(وضع البث)</bdi></h2>
 <p>عندما تُضبط المعلمة <em>streaming</em> على <em>on</em>، يستقبل عامل التطبيق معاملات جارية من الناشر على شكل مقاطع متعددة قبل الالتزام النهائي.</p>
 <p>تأمّل سيناريو يتضمن معاملتين متزامنتين: txid 842، وهي معاملة كبيرة تُرسل عبر مقطعي بث، وtxid 843، وهي معاملة أصغر تُرسل ككتلة رسائل قياسية. انظر الشكل 12.28.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-28.webp" alt=""></p>
@@ -1752,7 +1752,7 @@ COMMIT 841
 <pre><code>base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 </code></pre>
 <p>وبمجرد أن تلتزم المعاملة أو تُلغى، يحذف PostgreSQL هذه الملفات المؤقتة تلقائيًا.</p>
-<h2 id="1273-parallel-apply-worker-mode-streaming-parallel-وضع-عامل-التطبيق-المتوازي" dir="ltr">12.7.3. Parallel Apply Worker Mode (streaming = parallel) <bdi dir="rtl">(وضع عامل التطبيق المتوازي)</bdi></h2>
+<h2 id="1273-parallel-apply-worker-mode-streaming-parallel-وضع-عامل-التطبيق-المتوازي" dir="ltr">12.7.3. Parallel Apply Worker Mode <span class="latin-unit" dir="ltr">(streaming = parallel)</span> <bdi dir="rtl">(وضع عامل التطبيق المتوازي)</bdi></h2>
 <p>أُدخل <strong>التطبيق المتوازي</strong> في الإصدار 16، ويعزّز أداء النسخ المتماثل المنطقي بالسماح بإعادة تنفيذ معاملات متعددة بالتوازي على المشترك. وخلافًا لوضع <code>streaming = 'on'</code> القياسي الذي يخزّن التغييرات المبثوثة مؤقتًا حتى وصول الالتزام، يتيح التطبيق المتوازي للعمال المعيّنين البدء بإعادة تنفيذ التغييرات فور استلامها.</p>
 <p><strong>ملاحظة</strong></p>
 <p>لا ينطبق التطبيق المتوازي إلا على المعاملات <em>المبثوثة</em> — أي تلك المرسلة كسلسلة مقاطع لا كرسالة واحدة. ولذلك، تظل المعاملات غير المبثوثة تُستقبل وتُطبَّق مباشرةً بواسطة عامل التطبيق القائد نفسه، تمامًا كما في وضع <code>streaming = 'off'</code>؛ ولا يشارك أي عامل تطبيق متوازٍ في تلك الحالة.</p>
@@ -1806,7 +1806,7 @@ COMMIT 841
 <p>وبتوقّف استقبال الرسائل من لحظة استلام رسالة الالتزام حتى إنهاء الالتزام المحلي، يمنع عامل التطبيق القائد التنفيذ خارج الترتيب ويحافظ على تسلسل المعاملات المنشأ على الناشر.</p>
 <h2 id="128-internal-mechanism-of-restart-and-crash-recovery-الآلية-الداخلية-لإعادة-التشغيل-واستعادة-الانهيار" dir="ltr">12.8. Internal Mechanism of Restart and Crash Recovery <bdi dir="rtl">(الآلية الداخلية لإعادة التشغيل واستعادة الانهيار)</bdi></h2>
 <h4 dir="ltr">Beta Version: Work in progress. <bdi dir="rtl">(نسخة تجريبية: العمل قيد الإنجاز.)</bdi></h4>
-<p>يقدّم هذا القسم نظرة عامة على إدارة بيانات التسجيل المسبق للكتابة (WAL) في النسخ المتماثل المنطقي. وبناءً على هذه الأساسيات، يفصّل بعد ذلك تسلسلات إعادة تشغيل المشترك واستعادة الانهيار.</p>
+<p>يقدّم هذا القسم نظرة عامة على إدارة بيانات التسجيل المسبق للكتابة <span class="latin-unit" dir="ltr">(WAL)</span> في النسخ المتماثل المنطقي. وبناءً على هذه الأساسيات، يفصّل بعد ذلك تسلسلات إعادة تشغيل المشترك واستعادة الانهيار.</p>
 <p>محتويات القسم</p>
 <ul>
 <li>12.8.1. إدارة بيانات WAL</li>
@@ -1814,7 +1814,7 @@ COMMIT 841
 <li>12.8.3. تسلسل الاستعادة</li>
 </ul>
 <h2 id="1281-wal-data-management-إدارة-بيانات-wal" dir="ltr">12.8.1. WAL Data Management <bdi dir="rtl">(إدارة بيانات WAL)</bdi></h2>
-<p>تُدار تقدّم النسخ المتماثل استنادًا إلى رقم تسلسل السجل (LSN) لبيانات WAL.</p>
+<p>تُدار تقدّم النسخ المتماثل استنادًا إلى رقم تسلسل السجل <span class="latin-unit" dir="ltr">(LSN)</span> لبيانات WAL.</p>
 <p>وخلافًا للنسخ المتماثل المتدفّق، حيث يتشارك الخادم الأساسي والخادم الاحتياطي مساحة WAL نفسها بالضبط، يتطلب النسخ المتماثل المنطقي <strong>ربطًا</strong> بين مساحتي WAL لدى الناشر والمشترك. وذلك لأن كل عقدة تستخدم LSN خاصًا بها مستقلًا.</p>
 <p>وفي تنفيذ PostgreSQL، يتحمّل المشترك مسؤولية هذا الربط. فبينما يستخدم الناشر دائمًا معرّفات LSN الخاصة به، يحتفظ المشترك بسجل للتقابل بين معرّفات LSN المحلية لديه ومعرّفات LSN البعيدة المستلمة من الناشر.</p>
 <h3 id="12811-lsn-management-mechanisms-for-publisher-and-subscriber-آليات-إدارة-lsn-لدى-الناشر-والمشترك" dir="ltr">12.8.1.1. LSN Management Mechanisms for Publisher and Subscriber <bdi dir="rtl">(آليات إدارة LSN لدى الناشر والمشترك)</bdi></h3>
@@ -1841,7 +1841,7 @@ COMMIT 841
 <p>مع أن هذا الشكل يوضّح origin_id وorigin_lsn داخل سجل WAL الخاص بالالتزام المكتوب بواسطة المشترك، فإن البنية الدقيقة كما يلي: في سجل WAL الخاص بالالتزام (أو الإلغاء)، يُضمَّن origin_id في جزء الترويسة، بينما يُلحق origin_commit_lsn (أو origin_abort_lsn) وorigin_commit_timestamp (أو origin_abort_timestamp) بالقسم الموسَّع.</p>
 <h4 dir="ltr">Figure 12.31 [1] <bdi dir="rtl">(الشكل 12.31 [1])</bdi></h4>
 <p>يعكس <em>confirmed_flush_lsn</em> لفتحة النسخ القيمة <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext>LSN</mtext><mi>P</mi></msup><mi mathvariant="normal">_</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}\_{0}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2246em;vertical-align:-0.31em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span></span></span></span></span><span class="mord" style="margin-right:0.0278em;">_</span><span class="mord"><span class="mord">0</span></span></span></span></span>، مؤكّدًا أن المشترك قد طبّق ودفع تغييرات المعاملة السابقة بنجاح.</p>
-<p>ثم ينفّذ الناشر عملية INSERT (txid=100)، حيث يبدأ سجل WAL الخاص بالالتزام عند <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext>LSN</mtext><mi>P</mi></msup><mi mathvariant="normal">_</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}\_{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2246em;vertical-align:-0.31em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span></span></span></span></span><span class="mord" style="margin-right:0.0278em;">_</span><span class="mord"><span class="mord">1</span></span></span></span></span> وينتهي عند <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mtext>LSN</mtext><mn>2</mn><mi>P</mi></msubsup></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}_{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1616em;vertical-align:-0.247em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-2.453em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span></span>.</p>
+<p>ثم ينفّذ الناشر عملية INSERT <span class="latin-unit" dir="ltr">(txid=100)</span>، حيث يبدأ سجل WAL الخاص بالالتزام عند <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext>LSN</mtext><mi>P</mi></msup><mi mathvariant="normal">_</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}\_{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2246em;vertical-align:-0.31em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span></span></span></span></span><span class="mord" style="margin-right:0.0278em;">_</span><span class="mord"><span class="mord">1</span></span></span></span></span> وينتهي عند <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mtext>LSN</mtext><mn>2</mn><mi>P</mi></msubsup></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}_{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1616em;vertical-align:-0.247em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-2.453em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span></span>.</p>
 <p>وتولّد إضافة pgoutput رسائل تحتوي على معرّفات LSN هذه:</p>
 <ul>
 <li><strong>B (البدء)</strong>: <em>final_lsn</em> = <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext>LSN</mtext><mi>P</mi></msup><mi mathvariant="normal">_</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\text{LSN}^{P}\_{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2246em;vertical-align:-0.31em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9146em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">P</span></span></span></span></span></span></span></span></span><span class="mord" style="margin-right:0.0278em;">_</span><span class="mord"><span class="mord">1</span></span></span></span></span></li>
@@ -1891,7 +1891,7 @@ COMMIT 841
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1899,8 +1899,8 @@ COMMIT 841
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

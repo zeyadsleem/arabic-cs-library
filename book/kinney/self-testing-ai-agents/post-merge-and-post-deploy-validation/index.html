@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Post-Merge and Post-Deploy Validation (التحقّق بعد الدمج وبعد النشر) — وكلاء ذكاء اصطناعي يختبرون أنفسهم"/><!----><title>Post-Merge and Post-Deploy Validation (التحقّق بعد الدمج وبعد النشر) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -189,7 +189,7 @@ test.<span class="hljs-title function_">use</span>({ <span class="hljs-attr">bas
 <p>مهمتان. المهمة الأولى تفعل ما يحتاجه مضيفك للنشر وتكتب عنوان URL المنشور في <code>$GITHUB_OUTPUT</code> كي تقرأه المهمة التالية. والمهمة الثانية تثبّت Playwright، وتشغّل <code>npm run test:smoke</code> مع <code>SMOKE_BASE_URL</code> مشيرًا إلى ذلك العنوان، وترفع تقرير Playwright إن فشل التحقّق. وإن احمرّت مهمة الـ audit، فإما أن يُلغى النشر تلقائيًا وإما أن ينشر سير العمل إشارة إيقاف الإطلاق.</p>
 <blockquote>
 <p><strong>لا يوجد هدف نشر بعد؟</strong></p>
-<p>إن لم يكن في نسختك من Shelf هدف نشر مستضاف، فيمكنك مع ذلك التدرّب على الحلقة نفسها محليًا: شغّل <code>npm run build &amp;&amp; npm run preview -- --host 127.0.0.1 --port 4173</code> في طرفية، و<code>SMOKE_BASE_URL=http://127.0.0.1:4173 npm run test:smoke</code> في طرفية أخرى. وسجّل هذه الفجوة في دليل التشغيل (runbook) لديك، ووصّل سير عمل النشر الحقيقي عندما يصبح لديك هدف.</p>
+<p>إن لم يكن في نسختك من Shelf هدف نشر مستضاف، فيمكنك مع ذلك التدرّب على الحلقة نفسها محليًا: شغّل <code>npm run build &amp;&amp; npm run preview -- --host 127.0.0.1 --port 4173</code> في طرفية، و<code>SMOKE_BASE_URL=http://127.0.0.1:4173 npm run test:smoke</code> في طرفية أخرى. وسجّل هذه الفجوة في دليل التشغيل <span class="latin-unit" dir="ltr">(runbook)</span> لديك، ووصّل سير عمل النشر الحقيقي عندما يصبح لديك هدف.</p>
 </blockquote>
 <h2 id="preview-goals-count-أهداف-المعاينة-تحتسب" dir="ltr">Preview goals count <bdi dir="rtl">(أهداف المعاينة تُحتسب)</bdi></h2>
 <p>لا تحتاج إلى إطلاق إنتاجي كامل لتعليم هذه الحلقة جيدًا.</p>
@@ -267,7 +267,7 @@ test.<span class="hljs-title function_">use</span>({ <span class="hljs-attr">bas
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -275,8 +275,8 @@ test.<span class="hljs-title function_">use</span>({ <span class="hljs-attr">bas
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

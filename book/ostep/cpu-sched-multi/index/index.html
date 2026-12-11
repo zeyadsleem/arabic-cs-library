@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 10 Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم) — الجدولة على معالجات متعددة (متقدّم)"/><!----><title>Chapter 10 Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -125,14 +125,14 @@
 </code></pre>
 <p><strong>القائمة 10.3:</strong> شيفرة بسيطة لحذف عنصر من قائمة</p>
 <p>تخيّل أن خيطين على معالجين يدخلان هذا الروتين في الوقت نفسه. فإذا نفّذ الخيط 1 السطر الأول، سيكون لديه القيمة الحالية لرأس القائمة head مخزّنة في متغيّره tmp؛ وإذا نفّذ الخيط 2 السطر الأول كذلك، فسيكون لديه القيمة نفسها لرأس القائمة مخزّنة في متغيّره tmp الخاص (فـ tmp تُخصَّص على <strong>stack (المكدّس)</strong>، ومن ثم يكون لكل خيط مخزنه الخاص بها). وهكذا، بدلًا من أن يزيل كل خيط عنصرًا من رأس القائمة، سيحاول كل خيط إزالة عنصر الرأس نفسه، ما يؤدي إلى مشكلات من كل نوع (مثل محاولة تحرير مزدوج لعنصر الرأس في السطر 10، وكذلك إمكان إعادة القيمة نفسها مرتين).</p>
-<p>والحل، بالطبع، هو جعل مثل هذه الروتينات صحيحة عبر الأقفال. وفي هذه الحالة، فإن تخصيص كائن استبعاد متبادل بسيط (مثل pthread_mutex_t m;) ثم إضافة lock(&amp;m) في بداية الروتين وunlock(&amp;m) في نهايته سيحلّ المشكلة، ضامنًا أن الشيفرة ستُنفَّذ كما هو مطلوب. لكن، كما سنرى، فإن مثل هذه المقاربة ليست بلا مشكلات، ولا سيما فيما يتعلق بـ <strong>performance (الأداء)</strong>. وتحديدًا، كلما زاد عدد المعالجات، صار الوصول إلى بنية بيانات مشتركة متزامنة بطيئًا إلى حد كبير.</p>
+<p>والحل، بالطبع، هو جعل مثل هذه الروتينات صحيحة عبر الأقفال. وفي هذه الحالة، فإن تخصيص كائن استبعاد متبادل بسيط (مثل pthread_mutex_t m;) ثم إضافة lock<span class="latin-unit" dir="ltr">(&amp;m)</span> في بداية الروتين وunlock<span class="latin-unit" dir="ltr">(&amp;m)</span> في نهايته سيحلّ المشكلة، ضامنًا أن الشيفرة ستُنفَّذ كما هو مطلوب. لكن، كما سنرى، فإن مثل هذه المقاربة ليست بلا مشكلات، ولا سيما فيما يتعلق بـ <strong>performance (الأداء)</strong>. وتحديدًا، كلما زاد عدد المعالجات، صار الوصول إلى بنية بيانات مشتركة متزامنة بطيئًا إلى حد كبير.</p>
 <h2 id="103-one-final-issue-cache-affinity-مسألة-أخيرة-ألفة-الذاكرة-المخبئية" dir="ltr">10.3 One Final Issue: Cache Affinity <bdi dir="rtl">(مسألة أخيرة: ألفة الذاكرة المخبئية)</bdi></h2>
 <p>ثمة مسألة أخيرة تنشأ عند بناء <strong>scheduler (المجدول)</strong> للمعالجات المتعددة بذاكرة مخبئية، تُعرف بألفة الذاكرة المخبئية [TTG95]. وهذه الفكرة بسيطة: العملية، حين تعمل على المعالج معيّن، تبني قدرًا لا بأس به من الحالة في الذاكرة المخبئية (وفي مخازن TLB) الخاصة بذلك المعالج. وفي المرة التالية التي تعمل فيها العملية يكون من المفيد غالبًا تشغيلها على المعالج نفسه، إذ ستعمل أسرع إذا كانت بعض حالتها موجودة أصلًا في الذاكرة المخبئية لذلك المعالج. أما إذا شُغِّلت العملية في كل مرة على معالج مختلف، فسيسوء أداؤها، إذ سيكون عليها إعادة تحميل الحالة كل مرة تعمل فيها (لاحظ أنها ستعمل على نحو صحيح على معالج مختلف بفضل بروتوكولات تماسك الذاكرة المخبئية في العتاد). لذلك ينبغي لمجدول المعالجات المتعددة أن يراعي ألفة الذاكرة المخبئية عند اتخاذ قرارات الجدولة، وربما يُفضّل إبقاء العملية على المعالج نفسه إن أمكن أصلًا.</p>
 <h2 id="104-single-queue-scheduling-الجدولة-بقائمة-انتظار-واحدة" dir="ltr">10.4 Single-Queue Scheduling <bdi dir="rtl">(الجدولة بقائمة انتظار واحدة)</bdi></h2>
 <p>وبعد هذه الخلفية، سنناقش الآن كيف نبني مجدولًا لنظام متعدد المعالجات. وأبسط مقاربة هي إعادة استخدام الإطار الأساسي لجدولة المعالج الأحادي ببساطة، وذلك بوضع كل المهام التي تحتاج إلى الجدولة في قائمة انتظار واحدة؛ ونسمّي هذا جدولة المعالجات المتعددة أحادية القائمة، أو SQMS اختصارًا. ولهذه المقاربة ميزة البساطة؛ فهي لا تتطلب كبير عمل لأخذ <strong>policy (السياسة)</strong> قائمة تختار أفضل <strong>job (المهمة)</strong> لتشغيلها تاليًا وتكييفها لتعمل على أكثر من معالج واحد (حيث قد تختار أفضل مهمتين لتشغيلهما، إن كان هناك معالجان مثلًا).</p>
 <p>غير أن لـ SQMS عيوبًا واضحة. فالمشكلة الأولى هي غياب القابلية للتوسع. فلضمان أن يعمل المجدول على نحو صحيح على معالجات متعددة، سيكون المطوّرون قد أدخلوا شكلًا من القفل في الشيفرة، كما وصفنا أعلاه. فالأقفال تضمن أن تحدث النتيجة الصحيحة حين تصل شيفرة SQMS إلى القائمة الواحدة (للبحث عن المهمة التالية التي ستُشغَّل، مثلًا).</p>
 <p>غير أن الأقفال قد تقلّل الأداء تقليلًا كبيرًا، خاصة مع زيادة عدد المعالجات في الأنظمة [A90]. فكلما زاد التنازع على قفل واحد كهذا، قضى النظام وقتًا أطول في كلفة القفل ووقتًا أقل في الأداء العمل الذي ينبغي أن يؤديه (ملاحظة: سيكون رائعًا أن نضمّن هنا قياسًا حقيقيًا لهذا يومًا ما).</p>
-<p>والمشكلة الرئيسية الثانية في SQMS هي ألفة الذاكرة المخبئية. فمثلًا، لنفترض أن لدينا خمس مهام لتشغيلها (A, B, C, D, E) وأربعة معالجات. فيبدو طابور الجدولة لدينا هكذا:</p>
+<p>والمشكلة الرئيسية الثانية في SQMS هي ألفة الذاكرة المخبئية. فمثلًا، لنفترض أن لدينا خمس مهام لتشغيلها <span class="latin-unit" dir="ltr">(A, B, C, D, E)</span> وأربعة معالجات. فيبدو طابور الجدولة لدينا هكذا:</p>
 <pre><code>Queue   A  B  C  D  E  NULL
 </code></pre>
 <p>ومع مرور الوقت، وبافتراض أن كل مهمة تعمل لـ <strong>time slice (شريحة زمنية)</strong> ثم تُختار مهمة أخرى، فهذا جدول مهام ممكن عبر المعالجات:</p>
@@ -196,10 +196,10 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 <p>إحدى المقاربات الأساسية استخدام تقنية تُعرف بسرقة العمل [FLR98]. وفي مقاربة سرقة العمل، فإن طابور (مصدرًا) يعاني قلّة المهام سيختلس النظر أحيانًا إلى طابور آخر (هدف) ليرى مدى امتلائه. فإن كان طابور الهدف أكثر امتلاءً (بشكل ملحوظ) من طابور المصدر، «يسرق» المصدر مهمة أو أكثر من الهدف للمساعدة في موازنة الحمل.</p>
 <p>بالطبع، ثمة توتر طبيعي في مقاربة كهذه. فإن أكثرت من النظر إلى الطوابير الأخرى، عانيت كلفة عالية وواجهت صعوبة في التوسع، وهذا هو الغرض كله من تنفيذ الجدولة القوائم المتعددة في المقام الأول! وإن كان العكس، ولم تنظر إلى الطوابير الأخرى إلا نادرًا، كنت في خطر المعاناة من اختلالات حمل شديدة. ويبقى إيجاد العتبة الصحيحة، كما هو شائع في تصميم <strong>policy (السياسة)</strong> الأنظمة، فنًّا غامضًا.</p>
 <h2 id="106-linux-multiprocessor-schedulers-مجدولات-لينكس-للمعالجات-المتعددة" dir="ltr">10.6 Linux Multiprocessor Schedulers <bdi dir="rtl">(مجدولات لينكس للمعالجات المتعددة)</bdi></h2>
-<p>ومما يثير الاهتمام أنه لم يبرز في مجتمع لينكس حلّ مشترك لبناء مجدول معالجات متعددة. وعلى مرّ الوقت نشأت ثلاثة مجدولات مختلفة: مجدول O(1)، والمجدول العادل تمامًا (CFS)، و مجدول BF (BFS)<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. انظر أطروحة Meehean للحصول على نظرة عامة ممتازة على نقاط القوة والضعف في المجدولات المذكورة [M11]؛ وسنكتفي هنا بتلخيص بعض الأساسيات.</p>
-<p>يستخدم كل من O(1) وCFS قوائم متعددة، بينما يستخدم BFS قائمة واحدة، ما يدل على أن المقاربتين يمكن أن تنجحا. وبالطبع، ثمة تفاصيل أخرى كثيرة تفصل بين هذه المجدولات. فمثلًا، مجدول O(1) قائم على <strong>priority (الأولوية)</strong> (شبيه بـ MLFQ الذي نوقش سابقًا)، يغيّر أولوية العملية بمرور الوقت ثم يجدول ذوي الأولوية العليا لتلبية أهداف الجدولة متنوعة؛ والتفاعلية محور خاص فيه. أما CFS فمقاربة حتمية للتقاسم النسبي (أشبه بجدولة الخطوة كما نوقشت سابقًا). وBFS، وهو المقاربة الوحيدة أحادية القائمة بين الثلاثة، هو أيضًا تقاسم نسبي، لكنه قائم على مخطط أكثر تعقيدًا يُعرف بأبكر موعد نهائي افتراضي مؤهل أولًا (EEVDF) [SA96]. اقرأ المزيد عن هذه <strong>algorithms (الخوارزميات)</strong> الحديثة بنفسك؛ ينبغي أن تكون قادرًا الآن على فهم كيف تعمل!</p>
+<p>ومما يثير الاهتمام أنه لم يبرز في مجتمع لينكس حلّ مشترك لبناء مجدول معالجات متعددة. وعلى مرّ الوقت نشأت ثلاثة مجدولات مختلفة: مجدول O(1)، والمجدول العادل تمامًا <span class="latin-unit" dir="ltr">(CFS)</span>، و مجدول BF <span class="latin-unit" dir="ltr">(BFS)</span><sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. انظر أطروحة Meehean للحصول على نظرة عامة ممتازة على نقاط القوة والضعف في المجدولات المذكورة [M11]؛ وسنكتفي هنا بتلخيص بعض الأساسيات.</p>
+<p>يستخدم كل من O(1) وCFS قوائم متعددة، بينما يستخدم BFS قائمة واحدة، ما يدل على أن المقاربتين يمكن أن تنجحا. وبالطبع، ثمة تفاصيل أخرى كثيرة تفصل بين هذه المجدولات. فمثلًا، مجدول O(1) قائم على <strong>priority (الأولوية)</strong> (شبيه بـ MLFQ الذي نوقش سابقًا)، يغيّر أولوية العملية بمرور الوقت ثم يجدول ذوي الأولوية العليا لتلبية أهداف الجدولة متنوعة؛ والتفاعلية محور خاص فيه. أما CFS فمقاربة حتمية للتقاسم النسبي (أشبه بجدولة الخطوة كما نوقشت سابقًا). وBFS، وهو المقاربة الوحيدة أحادية القائمة بين الثلاثة، هو أيضًا تقاسم نسبي، لكنه قائم على مخطط أكثر تعقيدًا يُعرف بأبكر موعد نهائي افتراضي مؤهل أولًا <span class="latin-unit" dir="ltr">(EEVDF)</span> [SA96]. اقرأ المزيد عن هذه <strong>algorithms (الخوارزميات)</strong> الحديثة بنفسك؛ ينبغي أن تكون قادرًا الآن على فهم كيف تعمل!</p>
 <h2 id="107-summary-الخلاصة" dir="ltr">10.7 Summary <bdi dir="rtl">(الخلاصة)</bdi></h2>
-<p>لقد رأينا مقاربات متنوعة لجدولة المعالجات المتعددة. فمقاربة القائمة الواحدة (SQMS) مباشرة البناء نسبيًا وتوازن الحمل جيدًا، لكنها تجد صعوبة بطبيعتها في التوسع إلى معالجات كثيرة وفي ألفة الذاكرة المخبئية. ومقاربة القوائم المتعددة (MQMS) تتوسّع أفضل وتتعامل مع ألفة الذاكرة المخبئية جيدًا، لكنها تعاني اختلال الحمل وهي أكثر تعقيدًا. وأيًّا كانت المقاربة التي تتخذها، فلا جواب بسيط: يبقى بناء مجدول للأغراض العامة مهمة شاقة، إذ إن تغييرات صغيرة في الشيفرة قد تؤدي إلى فروق كبيرة في السلوك. فلا تخض في تمرين كهذا إلا إذا كنت تعرف بالضبط ما تفعله، أو كنت على الأقل تتقاضى مبلغًا كبيرًا من المال لتفعله.</p>
+<p>لقد رأينا مقاربات متنوعة لجدولة المعالجات المتعددة. فمقاربة القائمة الواحدة <span class="latin-unit" dir="ltr">(SQMS)</span> مباشرة البناء نسبيًا وتوازن الحمل جيدًا، لكنها تجد صعوبة بطبيعتها في التوسع إلى معالجات كثيرة وفي ألفة الذاكرة المخبئية. ومقاربة القوائم المتعددة <span class="latin-unit" dir="ltr">(MQMS)</span> تتوسّع أفضل وتتعامل مع ألفة الذاكرة المخبئية جيدًا، لكنها تعاني اختلال الحمل وهي أكثر تعقيدًا. وأيًّا كانت المقاربة التي تتخذها، فلا جواب بسيط: يبقى بناء مجدول للأغراض العامة مهمة شاقة، إذ إن تغييرات صغيرة في الشيفرة قد تؤدي إلى فروق كبيرة في السلوك. فلا تخض في تمرين كهذا إلا إذا كنت تعرف بالضبط ما تفعله، أو كنت على الأقل تتقاضى مبلغًا كبيرًا من المال لتفعله.</p>
 <h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
 <blockquote>
 <p>[A90] «The Performance of Spin Lock Alternatives for Shared-Memory Multiprocessors» لـ Thomas E. Anderson. IEEE TPDS المجلد 1:1، يناير 1990. ورقة كلاسيكية عن كيف تتوسّع خيارات القفل المختلفة وكيف لا تتوسّع. بقلم Tom Anderson، وهو باحث معروف جدًا في الأنظمة والشبكات معًا. ومؤلّف كتاب ممتاز في أنظمة التشغيل، يجب أن نقول ذلك.</p>
@@ -228,7 +228,7 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 <blockquote>
 <p>[TTG95] «Evaluating the Performance of Cache-Affinity Scheduling in Shared-Memory Multiprocessors» لـ Josep Torrellas وAndrew Tucker وAnoop Gupta. Journal of Parallel and Distributed Computing، المجلد 24:2، فبراير 1995. ليست هذه أول ورقة في الموضوع، لكنها تحوي إحالات إلى أعمال أسبق، وهي أكثر قابلية للقراءة والعمل من بعض أوراق التحليل الأسبق القائمة على نظرية الطوابير.</p>
 </blockquote>
-<h2 id="homework-simulation-الواجب-محاكاة" dir="ltr">Homework (Simulation) <bdi dir="rtl">(الواجب: محاكاة)</bdi></h2>
+<h2 id="homework-simulation-الواجب-محاكاة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Simulation)</span> <bdi dir="rtl">(الواجب: محاكاة)</bdi></h2>
 <p>في هذا الواجب سنستخدم multi.py لمحاكاة مجدول معالجات متعددة، ونتعلّم بعض تفاصيله. اقرأ ملف README المرتبط لمزيد من المعلومات عن المحاكي وخياراته.</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -275,7 +275,7 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -283,8 +283,8 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

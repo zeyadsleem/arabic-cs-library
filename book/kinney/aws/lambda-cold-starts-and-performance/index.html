@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Cold Starts and Performance (البدء البارد والأداء) — نشر تطبيقات الويب على AWS"/><!----><title>Cold Starts and Performance (البدء البارد والأداء) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -110,7 +110,7 @@
 <h3 id="memory-configuration-إعداد-الذاكرة" dir="ltr">Memory Configuration <bdi dir="rtl">(إعداد الذاكرة)</bdi></h3>
 <p>تخصّص Lambda وحدة المعالجة المركزية بشكل متناسب مع الذاكرة. فدالة بـ 128 MB تحصل على جزء صغير من vCPU؛ ودالة بـ 1,024 MB تحصل على قدر أكبر بكثير. وزيادة CPU تعني تهيئة أسرع—فتُنفّذ عبارات <code>import</code> أسرع، ويهيّأ عملاء SDK أسرع. وبالنسبة إلى الدوال الحساسة للبدء البارد، فإن رفع الذاكرة من 128 MB إلى 512 MB أو 1,024 MB يقلّل زمن البدء البارد غالبًا بنسبة 40-60%، وزيادة الكلفة ضئيلة لأن الدالة تهيّأ أسرع (فأنت تدفع لكل مللي ثانية).</p>
 <h3 id="architecture-choice-اختيار-المعمارية" dir="ltr">Architecture Choice <bdi dir="rtl">(اختيار المعمارية)</bdi></h3>
-<p>تدعم Lambda المعماريتين <code>x86_64</code> (الافتراضية) و<code>arm64</code> (AWS Graviton2). وARM64 أقل كلفة بنسبة 20% لكل GB-ثانية من الحوسبة—و<a href="https://aws.amazon.com/lambda/pricing/">صفحة أسعار Lambda</a> تذكر <em>أداء سعر أفضل بنسبة تصل إلى 34%</em> إجمالًا، وهو رقم يشمل كون arm64 يعمل غالبًا أسرع ويُفوتر مللي ثانيات أقل. مرّر <code>--architectures arm64</code> على الدوال الجديدة. والسبب الوحيد للبقاء على <code>x86_64</code> هو أنك تحزم وحدات أصلية مبنية لها.</p>
+<p>تدعم Lambda المعماريتين <code>x86_64</code> (الافتراضية) و<code>arm64</code> <span class="latin-unit" dir="ltr">(AWS Graviton2)</span>. وARM64 أقل كلفة بنسبة 20% لكل GB-ثانية من الحوسبة—و<a href="https://aws.amazon.com/lambda/pricing/">صفحة أسعار Lambda</a> تذكر <em>أداء سعر أفضل بنسبة تصل إلى 34%</em> إجمالًا، وهو رقم يشمل كون arm64 يعمل غالبًا أسرع ويُفوتر مللي ثانيات أقل. مرّر <code>--architectures arm64</code> على الدوال الجديدة. والسبب الوحيد للبقاء على <code>x86_64</code> هو أنك تحزم وحدات أصلية مبنية لها.</p>
 <h3 id="vpc-configuration-إعداد-vpc" dir="ltr">VPC Configuration <bdi dir="rtl">(إعداد VPC)</bdi></h3>
 <p>إذا كانت دالة Lambda لديك مضبوطة لتعمل داخل VPC (سحابة خاصة افتراضية)، فإن البدء البارد يتضمن إنشاء واجهة شبكة وربطها. كان هذا يضيف سابقًا 5-10 ثوانٍ إلى زمن البدء البارد، لكن AWS حسّنت شبكات VPC تحسينًا كبيرًا—فالعقوبة الآن نحو 1-2 ثانية. ومع ذلك، تجنّب وضع الدوال في VPC إلا إذا كانت تحتاج إلى الوصول إلى موارد موجودة داخل VPC فقط مثل قاعدة بيانات RDS. وفي هذه الدورة، لا تحتاج دوالك إلى وصول VPC.</p>
 <h2 id="when-cold-starts-happen-متى-يحدث-البدء-البارد" dir="ltr">When Cold Starts Happen <bdi dir="rtl">(متى يحدث البدء البارد)</bdi></h2>
@@ -245,7 +245,7 @@ Memory Size: 128 MB Max Memory Used: 67 MB Init Duration: 245.67 ms
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -253,8 +253,8 @@ Memory Size: 128 MB Max Memory Used: 67 MB Init Duration: 245.67 ms
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 29 Lock-based Concurrent Data Structures (الفصل 29: بنى بيانات متزامنة قائمة على الأقفال) — بنى بيانات مقفلة"/><!----><title>Chapter 29 Lock-based Concurrent Data Structures (الفصل 29: بنى بيانات متزامنة قائمة على الأقفال) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -107,7 +107,7 @@
 <p>والفكرة الأساسية في العدّ التقريبي كما يلي. حين يرغب خيط يعمل على النواة معيّنة في زيادة العدّاد، فإنه يزيد عدّاده المحلي؛ والوصول إلى هذا العدّاد المحلي متزامن عبر القفل المحلي المقابل. ولأن لكل المعالج عدّاده المحلي، تستطيع الخيوط على المعالجات المختلفة تحديث العدّادات المحلية بلا تنافس، ومن ثمّ تكون تحديثات العدّاد قابلة للتوسّع.</p>
 <p>غير أنه لإبقاء العدّاد العام محدَّثًا (في حال أراد خيط قراءة قيمته)، تُنقل القيم المحلية دوريًا إلى العدّاد العام، بالحصول على القفل العام وزيادته بقيمة العدّاد المحلي؛ ثم يُصفَّر العدّاد المحلي بعد ذلك.</p>
 <p>ويتحدّد تكرار هذا النقل من المحلي إلى العام بعتبة S. فكلما صغرت S، صار العدّاد أشبه بالعدّاد غير القابل للتوسّع أعلاه؛ وكلما كبرت S، صار العدّاد أكثر قابلية للتوسّع، لكن القيمة العامة قد تبعد أكثر عن العدّ الفعلي. ويمكن للمرء ببساطة أن يحصل على كل الأقفال المحلية والقفل العام (بترتيب محدّد، لتجنّب الجمود) للحصول على قيمة دقيقة، لكن ذلك غير قابل للتوسّع.</p>
-<p>ولتوضيح ذلك لننظر إلى مثال (الشكل 29.3). في هذا المثال تُضبط العتبة S على 5، وثمة خيوط على كل واحد من المعالجات الأربع تحدّث عدّاداتها المحلية L1 ... L4. ويُعرض في التتبّع أيضًا قيمة العدّاد العام (G)، مع تزايد الزمن إلى الأسفل. وفي كل خطوة زمنية قد يُزاد عدّاد محلي؛ فإن بلغت القيمة المحلية العتبة S، نُقلت القيمة المحلية إلى العدّاد العام وصُفِّر العدّاد المحلي.</p>
+<p>ولتوضيح ذلك لننظر إلى مثال (الشكل 29.3). في هذا المثال تُضبط العتبة S على 5، وثمة خيوط على كل واحد من المعالجات الأربع تحدّث عدّاداتها المحلية L1 ... L4. ويُعرض في التتبّع أيضًا قيمة العدّاد العام <span class="latin-unit" dir="ltr">(G)</span>، مع تزايد الزمن إلى الأسفل. وفي كل خطوة زمنية قد يُزاد عدّاد محلي؛ فإن بلغت القيمة المحلية العتبة S، نُقلت القيمة المحلية إلى العدّاد العام وصُفِّر العدّاد المحلي.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-locks-usage-3.png" alt="الشكل 29.3"></p>
 <span class="content-anchor" id="Fig29.3"></span><p id="fig-29-3"><strong>الشكل 29.3:</strong> تتبّع العدّادات التقريبية</p>
 <p>ويعرض السطر الأسفل في الشكل 29.5 (الموسوم «Approximate» أي التقريبي، في الصفحة 6) أداء العدّادات التقريبية بعتبة S تساوي 1024. والأداء ممتاز؛ فالزمن المستغرق لتحديث العدّاد أربعة ملايين مرة على أربع معالجات يكاد لا يزيد على الزمن المستغرق لتحديثه مليون مرة على معالج واحد.</p>
@@ -162,9 +162,9 @@
 <p>قدّمنا نماذج من بنى البيانات المتزامنة، من العدّادات إلى القوائم والطوابير، وأخيرًا إلى جدول التجزئة الشائع كثير الاستخدام. وتعلّمنا في الطريق بضعة دروس مهمة: أن نكون حذرين في الحصول على الأقفال وإطلاقها حول تغيّرات تدفّق التحكم؛ وأن تمكين مزيد من التزامن لا يزيد الأداء بالضرورة؛ وأن مشكلات الأداء لا ينبغي أن تُعالج إلا بعد ظهورها. وهذه النقطة الأخيرة، أي تجنّب التحسين المبكر، محورية في أي مطوّر يهتم بالأداء؛ فلا قيمة في جعل شيء أسرع إن لم يكن فعل ذلك سيحسّن الأداء الكلي للتطبيق.</p>
 <p>وبطبيعة الحال، لم نخدش إلا سطح البنى عالية الأداء. انظر مسح موير وشافيت الممتاز لمزيد من المعلومات، ولروابط مصادر أخرى [MS04]. وخصوصًا قد تهمّك بنى أخرى (مثل أشجار B)؛ ولهذه المعرفة فإن صفًّا في قواعد البيانات هو أفضل خيار لك. وقد تكون فضوليًا أيضًا بشأن تقنيات لا تستخدم الأقفال التقليدية أصلًا؛ وهذه البنى غير الحاجزة سنتذوّق طعمها في فصل أخطاء التزامن الشائعة، لكن التزامًا بالحقّ هذا الموضوع مجال معرفي كامل يحتاج إلى دراسة أكثر مما يمكن في هذا الكتاب المتواضع. فاكتشف المزيد بنفسك إن رغبت (كما هو الحال دائمًا!).</p>
 <blockquote>
-<p><strong>Tip: Avoid Premature Optimization (Knuth's Law) (نصيحة: تجنّب التحسين المبكر، قانون كنوث)</strong></p>
+<p><strong>Tip: Avoid Premature Optimization <span class="latin-unit" dir="ltr">(Knuth's Law)</span> (نصيحة: تجنّب التحسين المبكر، قانون كنوث)</strong></p>
 <p>حين تبني بنية بيانات متزامنة، ابدأ بأبسط مقاربة، وهي إضافة قفل واحد كبير لتوفير وصول متزامن. وفعل ذلك يُرجَّح أن ينتج قفلًا صحيحًا؛ فإن وجدت بعد ذلك أنه يعاني مشكلات الأداء، أمكنك أن تصقله، فلا تجعله سريعًا إلا إن لزم. وكما قال كنوث قولته الشهيرة: «التحسين المبكر أصل الشرور كلها.»</p>
-<p>وقد استخدمت أنظمة تشغيل كثيرة قفلًا واحدًا حين انتقلت أول مرة إلى المعالجات المتعددة، منها Sun OS ولينكس. وفي الأخير كان لهذا القفل اسم حتى، هو قفل النواة الكبير (BKL). ولسنوات كثيرة كانت هذه المقاربة البسيطة مقاربة جيدة، لكن حين صارت الأنظمة متعددة المعالجات هي القاعدة، صار السماح بخيط نشط واحد فقط في النواة في المرة الواحدة عنق زجاجة في الأداء. ومن ثمّ آن الأوان أخيرًا لإضافة تحسين التزامن إلى هذه الأنظمة. وفي لينكس اتُّخذت المقاربة الأكثر مباشرة: استبدال قفل واحد بأقفال كثيرة. وفي Sun اتُّخذ قرار أكثر جذرية: بناء نظام تشغيل جديد كليًا، يُعرف بـ Solaris، يدمج التزامن دمجًا أكثر جوهرية من اليوم الأول. اقرأ كتابَي نواة لينكس وSolaris لمزيد من المعلومات عن هذين النظامين الساحرين [BC05, MM00].</p>
+<p>وقد استخدمت أنظمة تشغيل كثيرة قفلًا واحدًا حين انتقلت أول مرة إلى المعالجات المتعددة، منها Sun OS ولينكس. وفي الأخير كان لهذا القفل اسم حتى، هو قفل النواة الكبير <span class="latin-unit" dir="ltr">(BKL)</span>. ولسنوات كثيرة كانت هذه المقاربة البسيطة مقاربة جيدة، لكن حين صارت الأنظمة متعددة المعالجات هي القاعدة، صار السماح بخيط نشط واحد فقط في النواة في المرة الواحدة عنق زجاجة في الأداء. ومن ثمّ آن الأوان أخيرًا لإضافة تحسين التزامن إلى هذه الأنظمة. وفي لينكس اتُّخذت المقاربة الأكثر مباشرة: استبدال قفل واحد بأقفال كثيرة. وفي Sun اتُّخذ قرار أكثر جذرية: بناء نظام تشغيل جديد كليًا، يُعرف بـ Solaris، يدمج التزامن دمجًا أكثر جوهرية من اليوم الأول. اقرأ كتابَي نواة لينكس وSolaris لمزيد من المعلومات عن هذين النظامين الساحرين [BC05, MM00].</p>
 </blockquote>
 <h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
 <blockquote>
@@ -174,7 +174,7 @@
 <p>[BH73] «Operating System Principles» لـ Per Brinch Hansen. Prentice-Hall، 1973. متاح: http://portal.acm.org/citation.cfm?id=540365. من أوائل كتب أنظمة التشغيل؛ ومتقدّم على عصره بالتأكيد. قدّم المراقبات كبدائية تزامن.</p>
 </blockquote>
 <blockquote>
-<p>[BC05] «Understanding the Linux Kernel (Third Edition)» لـ Daniel P. Bovet وMarco Cesati. O'Reilly Media، نوفمبر 2005. الكتاب الكلاسيكي عن نواة لينكس. عليك أن تقرأه.</p>
+<p>[BC05] «Understanding the Linux Kernel <span class="latin-unit" dir="ltr">(Third Edition)</span>» لـ Daniel P. Bovet وMarco Cesati. O'Reilly Media، نوفمبر 2005. الكتاب الكلاسيكي عن نواة لينكس. عليك أن تقرأه.</p>
 </blockquote>
 <blockquote>
 <p>[C06] «The Search For Fast, Scalable Counters» لـ Jonathan Corbet. 1 فبراير 2006. متاح: https://lwn.net/Articles/170003. لدى LWN مقالات رائعة كثيرة عن أحدث ما في لينكس. وهذا المقال وصف قصير للعدّ التقريبي القابل للتوسّع؛ اقرأه وغيره لتتعلّم المزيد عن أحدث ما في لينكس.</p>
@@ -194,7 +194,7 @@
 <blockquote>
 <p>[S+11] «Making the Common Case the Only Case with Anticipatory Memory Allocation» لـ Swaminathan Sundararaman وYupu Zhang وSriram Subramanian وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '11، سان خوسيه، كاليفورنيا، فبراير 2011. عملنا على إزالة استدعاءات التخصيص القابلة للفشل من مسارات شيفرة النواة. فبتخصيص كل الذاكرة التي قد تلزم قبل أداء أي عمل، نتجنّب الفشل في عمق مكدّس التخزين.</p>
 </blockquote>
-<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework (Code) <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
+<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Code)</span> <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
 <p>ستكتسب في هذا الواجب بعض الخبرة في كتابة الشيفرة متزامنة وقياس أدائها. فتعلّم بناء الشيفرة يعمل عملًا جيدًا مهارة حرجة، ومن ثمّ فإن اكتساب قليل من الخبرة هنا جدير بالجهد.</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -218,7 +218,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -226,8 +226,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

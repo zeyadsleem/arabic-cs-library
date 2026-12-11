@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 13 The Abstraction: Address Spaces (الفصل 13: التجريد: فضاءات العناوين) — التجريد: فضاءات العناوين"/><!----><title>Chapter 13 The Abstraction: Address Spaces (الفصل 13: التجريد: فضاءات العناوين) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -112,7 +112,7 @@
 <p>فمثلًا، حين تحاول العملية A في الشكل 13.2 إجراء تحميل عند العنوان 0 (وسنسمّيه عنوانًا افتراضيًا)، سيكون على نظام التشغيل، بالتعاون مع بعض الدعم العتادي، أن يضمن بأي وسيلة ألّا يذهب التحميل فعلًا إلى العنوان المادي 0 بل إلى العنوان المادي 320 كيلوبايت (حيث تُحمَّل A في الذاكرة). وهذا هو مفتاح محاكاة الذاكرة افتراضيًا، وهو ما يقوم عليه كل نظام حاسوب حديث في العالم.</p>
 <h2 id="134-goals-الأهداف" dir="ltr">13.4 Goals <bdi dir="rtl">(الأهداف)</bdi></h2>
 <p>وهكذا نصل إلى مهمّة نظام التشغيل في هذه المجموعة من الملاحظات: أن يُحاكي الذاكرة افتراضيًا. غير أن نظام التشغيل لن يُحاكي الذاكرة فحسب، بل سيفعل ذلك بأناقة. ولضمان أن يفعل ذلك، نحتاج إلى أهداف ترشدنا. وقد رأينا هذه الأهداف من قبل (تذكّر المقدّمة)، وسنراها مرة أخرى، لكنها تستحقّ التكرار بلا شك.</p>
-<p>من الأهداف الرئيسة لنظام الذاكرة الافتراضية (VM) الشفافية<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. فعلى نظام التشغيل أن ينفّذ الذاكرة الافتراضية على نحو خفيّ عن البرنامج قيد التشغيل. ومن ثمّ لا ينبغي أن يكون البرنامج مدركًا لكون الذاكرة محاكاة افتراضية؛ بل يتصرّف كأنّ له ذاكرته المادية الخاصة. وفي الكواليس، يقوم نظام التشغيل (والـ <strong>hardware (العتاد)</strong>) بكل العمل لتعدّد استعمال الذاكرة بين <strong>jobs (المهام)</strong> كثيرة مختلفة، وبذلك ينفّذ الوهم.</p>
+<p>من الأهداف الرئيسة لنظام الذاكرة الافتراضية <span class="latin-unit" dir="ltr">(VM)</span> الشفافية<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. فعلى نظام التشغيل أن ينفّذ الذاكرة الافتراضية على نحو خفيّ عن البرنامج قيد التشغيل. ومن ثمّ لا ينبغي أن يكون البرنامج مدركًا لكون الذاكرة محاكاة افتراضية؛ بل يتصرّف كأنّ له ذاكرته المادية الخاصة. وفي الكواليس، يقوم نظام التشغيل (والـ <strong>hardware (العتاد)</strong>) بكل العمل لتعدّد استعمال الذاكرة بين <strong>jobs (المهام)</strong> كثيرة مختلفة، وبذلك ينفّذ الوهم.</p>
 <p>وثمّة هدف آخر لللذاكرة الافتراضية هو الكفاءة. فعلى نظام التشغيل أن يسعى إلى جعل الـ <strong>virtualization (الافتراضية)</strong> أنجع ما يمكن، من حيث الزمن (أي بألّا يجعل البرامج تعمل ببطء أكبر كثيرًا) ومن حيث المساحة (أي بألّا يستعمل الذاكرة كثيرة جدًا للبنى اللازمة لدعم الافتراضية). وفي تنفيذ محاكاة افتراضية ناجعة زمنيًا، سيكون على نظام التشغيل أن يعتمد على دعم العتاد، بما في ذلك ميزات عتادية مثل TLBs (وسنتعلّم عنها في حينها).</p>
 <p>وأخيرًا، ثمة هدف ثالث لللذاكرة الافتراضية هو الحماية. فعلى نظام التشغيل أن يحرص على حماية العمليات بعضها من بعض، وكذلك حماية نظام التشغيل نفسه من العمليات. فحين تجري عملية ما تحميلًا أو خزنًا أو جلب تعليمة، ينبغي ألّا تستطيع الوصول إلى محتويات الذاكرة أي عملية أخرى أو إلى الذاكرة نظام التشغيل نفسه بأي وسيلة، ولا التأثير فيها (أي في أي شيء خارج فضاء عناوينها). وهكذا تتيح لنا الحماية خصيصة العزل بين العمليات؛ إذ ينبغي أن تعمل كل عملية في شرنقتها المعزولة، آمنة من عبث العمليات الأخرى المعطوبة أو حتى الخبيثة.</p>
 <blockquote>
@@ -177,7 +177,7 @@ location of stack: 0x7fff691aea64
 <blockquote>
 <p>[S+03] «Improving the Reliability of Commodity Operating Systems» لـ M. M. Swift وB. N. Bershad وH. M. Levy. SOSP '03. أول ورقة تبيّن كيف يمكن للتفكير الشبيه بالنوى الدقيقة أن يحسّن وثوقية أنظمة التشغيل.</p>
 </blockquote>
-<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework (Code) <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
+<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Code)</span> <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
 <p>في هذا الواجب سنتعلّم فقط بضع أدوات مفيدة لفحص استعمال الذاكرة الافتراضية على الأنظمة المبنية على لينكس. وهذا سيكون تلميحًا وجيزًا إلى ما هو ممكن فحسب؛ سيكون عليك أن تتعمّق بنفسك لتصبح خبيرًا حقًا (كما هو الحال دائمًا!).</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -207,7 +207,7 @@ location of stack: 0x7fff691aea64
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -215,8 +215,8 @@ location of stack: 0x7fff691aea64
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

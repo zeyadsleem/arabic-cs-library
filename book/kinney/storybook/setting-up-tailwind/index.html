@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Importing Styles, Using Tailwind, and Using Themes (استيراد الأنماط واستخدام Tailwind واستخدام السمات) — بناء أنظمة التصميم في Storybook"/><!----><title>Importing Styles, Using Tailwind, and Using Themes (استيراد الأنماط واستخدام Tailwind واستخدام السمات) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -96,7 +96,7 @@
 npx tailwind init --ts -p
 </code></pre>
 <h2 id="adding-your-styles-to-storybook-إضافة-أنماطك-إلى-storybook" dir="ltr">Adding your styles to Storybook <bdi dir="rtl">(إضافة أنماطك إلى Storybook)</bdi></h2>
-<p>في <code>.storybook/preview.ts</code>، ما عليك إلا استيراد أي ورقة أنماط تريد تضمينها في قصصك. وستُطبَّق هذه <em>فقط</em> على اللوحة (canvas) و<em>ليس</em> على واجهة Storybook بأكملها.</p>
+<p>في <code>.storybook/preview.ts</code>، ما عليك إلا استيراد أي ورقة أنماط تريد تضمينها في قصصك. وستُطبَّق هذه <em>فقط</em> على اللوحة <span class="latin-unit" dir="ltr">(canvas)</span> و<em>ليس</em> على واجهة Storybook بأكملها.</p>
 <pre><code class="language-diff"><span class="hljs-comment">diff --git a/.storybook/preview.ts b/.storybook/preview.ts</span>
 <span class="hljs-comment">index adcda96..6725718 100644</span>
 <span class="hljs-comment">--- a/.storybook/preview.ts</span>
@@ -154,7 +154,7 @@ npx tailwind init --ts -p
      name: &#x27;@storybook/react-vite&#x27;,
 </code></pre>
 <h3 id="using-a-data-attribute-استخدام-خاصية-بيانات" dir="ltr">Using a data attribute <bdi dir="rtl">(استخدام خاصية بيانات)</bdi></h3>
-<p>اخترنا استخدام خاصية بيانات للوضع الداكن، لكن يمكنك أيضًا استخدام صنف (class). وقد تختلف النتيجة لديك، لكن نتيجتي مستمدّة من إضافة الوضع الداكن إلى قاعدة شيفرة قديمة. لذا سأختار استخدام خاصية بيانات.</p>
+<p>اخترنا استخدام خاصية بيانات للوضع الداكن، لكن يمكنك أيضًا استخدام صنف <span class="latin-unit" dir="ltr">(class)</span>. وقد تختلف النتيجة لديك، لكن نتيجتي مستمدّة من إضافة الوضع الداكن إلى قاعدة شيفرة قديمة. لذا سأختار استخدام خاصية بيانات.</p>
 <pre><code class="language-diff"><span class="hljs-comment">diff --git a/.storybook/preview.ts b/.storybook/preview.ts</span>
 <span class="hljs-comment">index 6725718..f68d778 100644</span>
 <span class="hljs-comment">--- a/.storybook/preview.ts</span>
@@ -189,7 +189,7 @@ npx tailwind init --ts -p
 <p>إضافةً إلى تثبيت الاعتماد، سيجري هذا التغييرات التالية على إعداد Storybook لديك.</p>
 <ul>
 <li>سيضيف <a href="https://storybook.js.org/addons/@storybook/addon-themes/"><code>@storybook/addon-themes</code></a> إلى قائمة <code>addons</code> لديك في <code>.storybook/main.ts</code>.</li>
-<li>سيُعدّ <a href="https://stevekinney.com/courses/storybook/decorators">مُزيِّنًا (decorator)</a> في <code>.storybook/main.ts</code>.</li>
+<li>سيُعدّ <a href="https://stevekinney.com/courses/storybook/decorators">مُزيِّنًا <span class="latin-unit" dir="ltr">(decorator)</span></a> في <code>.storybook/main.ts</code>.</li>
 </ul>
 <p><img src="/arabic-cs-library/images/kinney/c7a7aae0dda1bd4d.webp" alt="الوضع الداكن في Storybook بفضل Tailwind"></p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-storybook--setting-up-tailwind.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/storybook/default-args"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Setting Default Arguments (تعيين الوسائط الافتراضية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/storybook/customizing-tailwind-colors"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Customizing Tailwind Colors (تخصيص ألوان Tailwind)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
@@ -198,7 +198,7 @@ npx tailwind init --ts -p
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -206,8 +206,8 @@ npx tailwind init --ts -p
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

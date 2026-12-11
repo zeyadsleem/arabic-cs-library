@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="What's Next: Services You'll Eventually Need (ما التالي: خدمات ستحتاجها في النهاية) — نشر تطبيقات الويب على AWS"/><!----><title>What's Next: Services You'll Eventually Need (ما التالي: خدمات ستحتاجها في النهاية) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -101,15 +101,15 @@
 <p><strong>متى تلجأ إليه:</strong> عندما يحتاج تطبيقك إلى التفاعل مع أشياء تحدث في حساب AWS لديك دون اقتران محكم. يرفع مستخدم ملفًا إلى S3، وتريد تغيير حجمه بـ Lambda. يتغيّر عنصر في DynamoDB، وتريد إرسال إشعار. تُطلق خدمة خارجية (Stripe أو Shopify أو Auth0) خطاف ويب، وتريد معالجته. يفصل EventBridge بين «حدث شيء ما» و«افعل شيئًا بشأنه».</p>
 <p><strong>لماذا يهمّ ذلك:</strong> بدون EventBridge، تنتهي إلى دوال Lambda تستدعي دوال Lambda أخرى، فتصنع تشابكًا من الاستدعاءات المباشرة يصعب تصحيحه ويصعب تغييره أكثر. أما EventBridge فيمنحك طبقة توجيه مركزية يمكنك فيها إضافة معالجات الأحداث أو إزالتها أو تعديلها دون لمس المنتجين.</p>
 <h2 id="sqs">SQS</h2>
-<p><strong>Amazon Simple Queue Service (SQS)</strong> طابور رسائل مُدار. تضع الرسائل فيه، ويسحبها المستهلكون، وتضمن SQS أن كل رسالة تُعالَج مرة واحدة على الأقل.</p>
+<p><strong>Amazon Simple Queue Service <span class="latin-unit" dir="ltr">(SQS)</span></strong> طابور رسائل مُدار. تضع الرسائل فيه، ويسحبها المستهلكون، وتضمن SQS أن كل رسالة تُعالَج مرة واحدة على الأقل.</p>
 <p><strong>متى تلجأ إليها:</strong> عندما تتلقى دالة Lambda دفعة من الطلبات وتحتاج إلى معالجتها بموثوقية دون فقدان أي منها. فبدلًا من أن يؤدي معالج API عملًا شاقًا بشكل متزامن (فيجعل المستخدم ينتظر)، يضع رسالة في طابور SQS ويعود فورًا. وتستقصي دالة Lambda منفصلة الطابور وتعالج الرسائل بوتيرتها. وإن انهار المعالج، تعود الرسالة إلى الطابور وتُعاد محاولتها.</p>
 <p><strong>من زاوية الواجهة الأمامية:</strong> SQS هي ما يجعل استجابات «تلقّينا طلبك وسنعالجه قريبًا» ممكنة. فكلما احتاجت واجهتك البرمجية إلى عمل أكثر مما تستطيع إنجازه في زمن استجابة معقول، كان الطابور هو الجواب.</p>
 <h2 id="ecs-and-fargate-ecs-وfargate" dir="ltr">ECS and Fargate <bdi dir="rtl">(ECS وFargate)</bdi></h2>
-<p><strong>Amazon Elastic Container Service (ECS)</strong> تشغّل حاويات Docker. و<strong>Fargate</strong> نوع الإطلاق بلا خادم في ECS — فأنت تعرّف حاويتك، وFargate تتولى الخوادم والتوسّع والجدولة.</p>
+<p><strong>Amazon Elastic Container Service <span class="latin-unit" dir="ltr">(ECS)</span></strong> تشغّل حاويات Docker. و<strong>Fargate</strong> نوع الإطلاق بلا خادم في ECS — فأنت تعرّف حاويتك، وFargate تتولى الخوادم والتوسّع والجدولة.</p>
 <p><strong>متى تلجأ إليها:</strong> عندما لا تناسبك Lambda. ربما يعمل عبء عملك أطول من 15 دقيقة (وهو الحد الأقصى في Lambda). وربما تحتاج إلى اتصال WebSocket دائم. وربما تشغّل خدمة لم تُصمَّم لنموذج الطلب والاستجابة — عامل خلفية، أو عملية طويلة الأمد، أو خدمة تحتاج إلى حفظ الحالة في الذاكرة. وتتيح لك Fargate تشغيل حاوية دون إدارة مثيلات EC2.</p>
 <p><strong>كيف ترتبط بما تعرفه:</strong> فكّر في Fargate كـ«Lambda للحاويات». فأنت لا تدير الخوادم، وتدفع مقابل ما تستخدمه (تقريبًا). لكن بدلًا من كتابة دالة معالج، تحزم تطبيقك كصورة Docker وتترك ECS تشغّله.</p>
 <h2 id="waf">WAF</h2>
-<p><strong>AWS Web Application Firewall (WAF)</strong> ترشّح حركة الويب الخبيثة قبل أن تصل إلى تطبيقك. فهي تحمي من الهجمات الشائعة مثل حقن SQL والبرمجة النصية عبر المواقع (XSS) ومحاولات حجب الخدمة الموزعة.</p>
+<p><strong>AWS Web Application Firewall <span class="latin-unit" dir="ltr">(WAF)</span></strong> ترشّح حركة الويب الخبيثة قبل أن تصل إلى تطبيقك. فهي تحمي من الهجمات الشائعة مثل حقن SQL والبرمجة النصية عبر المواقع <span class="latin-unit" dir="ltr">(XSS)</span> ومحاولات حجب الخدمة الموزعة.</p>
 <p><strong>متى تلجأ إليها:</strong> عندما يكون تطبيقك متاحًا للعموم وتريد حماية تتجاوز ما توفّره CloudFront افتراضيًا. تتكامل WAF مباشرة مع CloudFront وAPI Gateway، فتتيح لك تعريف قواعد تحجب الطلبات المشبوهة بناءً على عناوين IP أو أنماط الطلبات أو الموقع الجغرافي أو تحديد المعدّل.</p>
 <p><strong>النسخة العملية:</strong> WAF هي الخدمة التي تتيح لك أن تقول «احجب أي عنوان IP يرسل أكثر من 1000 طلب في الدقيقة» أو «احجب الطلبات التي تحتوي أنماط حقن SQL في سلسلة الاستعلام». ويمكنك استخدام مجموعات القواعد المُدارة من AWS (مجموعات قواعد جاهزة تصونها AWS) للحمايات الشائعة دون كتابة قواعد مخصّصة.</p>
 <blockquote>
@@ -197,7 +197,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -205,8 +205,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

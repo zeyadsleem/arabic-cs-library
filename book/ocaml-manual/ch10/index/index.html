@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="10 Memory model: The hard bits (نموذج الذاكرة: الأجزاء الصعبة) — نموذج الذاكرة: الأجزاء الصعبة"/><!----><title>10 Memory model: The hard bits (نموذج الذاكرة: الأجزاء الصعبة) | دليل لغة OCaml</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -142,7 +142,7 @@
   d2 ab;
   <span class="hljs-type">Domain</span>.join h
 </code></pre>
-<p>يُعرف هذا التحسين بحذف التعابير الجزئية المشتركة (CSE). ومثل هذه التحسينات سليمة وضرورية للأداء الجيد، ولا تغيّر المعنى التتابعي للبرنامج. غير أنّ حذف التعابير الجزئية المشتركة يخرّب الاستدلال التتابعي.</p>
+<p>يُعرف هذا التحسين بحذف التعابير الجزئية المشتركة <span class="latin-unit" dir="ltr">(CSE)</span>. ومثل هذه التحسينات سليمة وضرورية للأداء الجيد، ولا تغيّر المعنى التتابعي للبرنامج. غير أنّ حذف التعابير الجزئية المشتركة يخرّب الاستدلال التتابعي.</p>
 <p>في البرنامج المحسَّن أعلاه، حتى لو وقعت الكتابة في <code>b</code> داخل <code>d2</code> بين القراءتين الأولى والثانية في <code>d1</code>، سيلاحظ البرنامج القيمة <code>2</code> في <code>r3</code>، فتفشل العبارة التأكيدية. والسلوك الملاحَظ لا يمكن تفسيره بتشابك العمليات الصادرة من نطاقات مختلفة في البرنامج المصدر. ولذلك يقال إنّ حذف التعابير الجزئية المشتركة غير سليم في ظلّ الاتساق التتابعي.</p>
 <p>من طرائق تفسير السلوك الملاحَظ أن نتصوّر أنّ العمليات المنفَّذة في نطاق ما قد أُعيد ترتيبها. فلو أُعيد ترتيب القراءتين الثانية والثالثة في <code>d1</code>،</p>
 <pre><code class="language-ocaml"><span class="hljs-keyword">let</span> d1 a b =
@@ -174,7 +174,7 @@
 <p>في ظلّ الاتساق التتابعي، لا نتوقّع أن تفشل العبارة التأكيدية أبدًا. غير أنّ الكتابات المنفَّذة في نواة معالجة لا تُنشر فورًا إلى سائر النوى، حتى على معمارية x86 التي تقدّم ضمانات أقوى بكثير من ARM. ولأنّ <code>a</code> و<code>b</code> موقعان مختلفان في الذاكرة، قد تشهد قراءتا <code>a</code> و<code>b</code> القيمتين الأوليتين معًا، فتفشل العبارة التأكيدية.</p>
 <p>يمكن تفسير هذا السلوك إذا سُمح بإعادة ترتيب تحميل ما قبل مخزن سابق إلى موقع ذاكرة مختلف. وقد يحدث هذا إعادة الترتيب بسبب وجود مخازن كتابة مؤقتة داخل النواة في المعالجات الحديثة. فلكلّ نواة عمليًا مخزن مؤقت بترتيب FIFO للكتابات المعلّقة، تفاديًا للحاجة إلى الانتظار حتى تكتمل الكتابة. وقد تكون الكتابتان في <code>a</code> و<code>b</code> في مخزني الكتابة المؤقتين للنواتين <code>c1</code> و<code>c2</code> اللتين تشغّلان النطاقين <code>d1</code> و<code>d2</code> على التوالي. وعندئذٍ لن ترى قراءتا <code>b</code> و<code>a</code> الجاريتان على النواتين <code>c1</code> و<code>c2</code> على التوالي تلك الكتابتين ما لم تنتشر الكتابات من المخازن إلى الذاكرة الرئيسة.</p>
 <h2 id="102-data-race-freedom-implies-sequential-consistency-خلو-البرنامج-من-تسابقات-البيانات-يستلزم-الاتساق-التتابعي" dir="ltr">10.2 Data race freedom implies sequential consistency <bdi dir="rtl">(خلوّ البرنامج من تسابقات البيانات يستلزم الاتساق التتابعي)</bdi></h2>
-<p>هدف نموذج الذاكرة المرخي في OCaml أن يصف بدقة أيّ الترتيبات يحفظها برنامج OCaml. فالمترجم والعتاد حرّان في تحسين البرنامج ما داما يحترمان ضمانات الترتيب في نموذج الذاكرة. ومع أنّ البرمجة المباشرة في ظلّ نموذج الذاكرة المرخي صعبة، فإنّ نموذج الذاكرة يبيّن أيضًا الشروط التي لا يُظهر فيها البرنامج إلا سلوكيات متسقة تتابعيًا. تُعرف هذه الضمانة بأنها <em>خلوّ البرنامج من تسابقات البيانات يستلزم الاتساق التتابعي</em> (DRF-SC). وسنصف هذه الضمانة في هذا القسم. وللقيام بذلك، نحتاج أولًا إلى جملة من التعريفات.</p>
+<p>هدف نموذج الذاكرة المرخي في OCaml أن يصف بدقة أيّ الترتيبات يحفظها برنامج OCaml. فالمترجم والعتاد حرّان في تحسين البرنامج ما داما يحترمان ضمانات الترتيب في نموذج الذاكرة. ومع أنّ البرمجة المباشرة في ظلّ نموذج الذاكرة المرخي صعبة، فإنّ نموذج الذاكرة يبيّن أيضًا الشروط التي لا يُظهر فيها البرنامج إلا سلوكيات متسقة تتابعيًا. تُعرف هذه الضمانة بأنها <em>خلوّ البرنامج من تسابقات البيانات يستلزم الاتساق التتابعي</em> <span class="latin-unit" dir="ltr">(DRF-SC)</span>. وسنصف هذه الضمانة في هذا القسم. وللقيام بذلك، نحتاج أولًا إلى جملة من التعريفات.</p>
 <h3 id="1021-memory-locations-مواقع-الذاكرة" dir="ltr">10.2.1 Memory locations <bdi dir="rtl">(مواقع الذاكرة)</bdi></h3>
 <p>يصنّف OCaml مواقع الذاكرة إلى مواقع <em>ذرّية</em> و<em>غير ذرّية</em>. فالخلايا المرجعية وحقول المصفوفات وحقول السجلات القابلة للتغيير مواقع ذاكرة غير ذرّية. والأجسام غير القابلة للتغيير مواقع غير ذرّية لها كتابة تهيئة واحدة ولا تحديثات بعدها. أمّا مواقع الذاكرة الذرّية فهي تلك التي تُنشأ باستعمال وحدة <code>Atomic</code>.</p>
 <h3 id="1022-happens-before-relation-علاقة-الحدوث-قبل" dir="ltr">10.2.2 Happens-before relation <bdi dir="rtl">(علاقة الحدوث-قبل)</bdi></h3>
@@ -187,7 +187,7 @@
 <p>توليد النطاقات وضمّها.</p>
 </li>
 <li>
-<p>العمليات على الأقفال (mutexes).</p>
+<p>العمليات على الأقفال <span class="latin-unit" dir="ltr">(mutexes)</span>.</p>
 </li>
 </ul>
 <p>وفي المقابل، لا يمكن ملاحظة الأفعال داخل النطاق ولا أن تؤثّر في تنفيذ نطاقات أخرى. ومن أمثلتها تقييم تعبير حسابي أو نداء دالة. وتتجاهل مواصفة نموذج الذاكرة هذه الأفعال داخل النطاق. وسنستعمل في ما يلي لفظ «فعل» للدلالة على الأفعال بين النطاقات.</p>
@@ -207,7 +207,7 @@
 <p>إذا كان <code>x</code> آخر فعل في نطاق <code>d</code> وكان <code>y</code> هو <code>Domain.join d</code>، سبق <code>x</code> الفعل <code>y</code> في ترتيب الحدوث-قبل.</p>
 </li>
 <li>
-<p>إذا كان <code>x</code> عملية فتح قفل (unlock) على قفل ما، وكان <code>y</code> أيّ عملية لاحقة على ذلك القفل في أثر التنفيذ، سبق <code>x</code> الفعل <code>y</code> في ترتيب الحدوث-قبل.</p>
+<p>إذا كان <code>x</code> عملية فتح قفل <span class="latin-unit" dir="ltr">(unlock)</span> على قفل ما، وكان <code>y</code> أيّ عملية لاحقة على ذلك القفل في أثر التنفيذ، سبق <code>x</code> الفعل <code>y</code> في ترتيب الحدوث-قبل.</p>
 </li>
 </ul>
 <h3 id="1023-data-race-تسابق-البيانات" dir="ltr">10.2.3 Data race <bdi dir="rtl">(تسابق البيانات)</bdi></h3>
@@ -289,7 +289,7 @@ Atomic.set flag true (* b *)
 </code></pre>
 <p>في هذا الأثر، <code>d</code> و<code>a</code> عمليتان متعارضتان. لكن لا توجد بينهما علاقة حدوث-قبل. ومن ثمّ فهذا البرنامج فيه تسابق بيانات.</p>
 <h2 id="104-local-data-race-freedom-حرية-تسابق-البيانات-المحلية" dir="ltr">10.4 Local data race freedom <bdi dir="rtl">(حرية تسابق البيانات المحلية)</bdi></h2>
-<p>يقدّم نموذج الذاكرة في OCaml ضمانات قوية حتى للبرامج التي فيها تسابقات بيانات. فهو يقدّم ما يُعرف بضمانة <em>حرية تسابق البيانات المحلية مع الاتساق التتابعي</em> (LDRF-SC). والتعريف الصوري لهذه الخصيصة يتجاوز نطاق هذا الفصل من الدليل. ونشجّع القارئ المهتم على قراءة ورقة PLDI 2018 بعنوان <a href="https://doi.org/10.1145/3192366.3192421">Bounding Data Races in Space and Time</a>.</p>
+<p>يقدّم نموذج الذاكرة في OCaml ضمانات قوية حتى للبرامج التي فيها تسابقات بيانات. فهو يقدّم ما يُعرف بضمانة <em>حرية تسابق البيانات المحلية مع الاتساق التتابعي</em> <span class="latin-unit" dir="ltr">(LDRF-SC)</span>. والتعريف الصوري لهذه الخصيصة يتجاوز نطاق هذا الفصل من الدليل. ونشجّع القارئ المهتم على قراءة ورقة PLDI 2018 بعنوان <a href="https://doi.org/10.1145/3192366.3192421">Bounding Data Races in Space and Time</a>.</p>
 <p>تقول LDRF-SC، بعبارة غير صورية، إنّ الأجزاء الخالية من تسابقات البيانات من البرنامج تبقى متسقة تتابعيًا. أي إنّه حتى لو كان في البرنامج تسابقات بيانات، فإنّ تلك الأجزاء منه المنفصلة عن الأجزاء التي فيها تسابقات بيانات تقبل الاستدلال التتابعي.</p>
 <p>لننظر إلى المقطع التالي:</p>
 <pre><code class="language-ocaml"><span class="hljs-keyword">let</span> snippet <span class="hljs-literal">()</span> =
@@ -477,7 +477,7 @@ d2: [a -&gt; t0; b -&gt; t3] (* frontier updated at b *)
 <p>ثمّة عمليات معيّنة لا تتوافق مع نموذج الذاكرة.</p>
 <ul>
 <li>
-<p>قد تسبّب دالة <code>Array.blit</code> على مصفوفات العوائم <em>التمزّق</em>. فحين تجري عملية نسخ (blit) غير مزامنة بالتوازي مع كتابة متداخلة في حقول المصفوفة نفسها من العوائم، قد ينتهي الحقل ببتّات من إحدى الكتابتين.</p>
+<p>قد تسبّب دالة <code>Array.blit</code> على مصفوفات العوائم <em>التمزّق</em>. فحين تجري عملية نسخ <span class="latin-unit" dir="ltr">(blit)</span> غير مزامنة بالتوازي مع كتابة متداخلة في حقول المصفوفة نفسها من العوائم، قد ينتهي الحقل ببتّات من إحدى الكتابتين.</p>
 </li>
 <li>
 <p>مع مصفوفات العوائم المسطّحة أو السجلات التي لا تحتوي إلا على حقول من نوع float على معماريات 32 بت، يتضمّن الحصول على حقل أو ضبطه وصولين منفصلين إلى الذاكرة. وفي وجود تسابقات بيانات، قد يلاحظ المستخدم التمزّق.</p>
@@ -492,7 +492,7 @@ d2: [a -&gt; t0; b -&gt; t3] (* frontier updated at b *)
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -500,8 +500,8 @@ d2: [a -&gt; t0; b -&gt; t3] (* frontier updated at b *)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

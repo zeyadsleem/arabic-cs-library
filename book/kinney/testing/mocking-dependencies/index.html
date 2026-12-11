@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Mocking Dependencies (محاكاة الاعتماديات) — مدخل إلى الاختبارات"/><!----><title>Mocking Dependencies (محاكاة الاعتماديات) | دورات ستيف كيني التطبيقية</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -91,7 +91,7 @@
 </ul>
 <h2 id="how-to-mock-dependencies-in-vitest-كيف-تحاكي-الاعتماديات-في-vitest" dir="ltr">How to Mock Dependencies in Vitest <bdi dir="rtl">(كيف تحاكي الاعتماديات في Vitest)</bdi></h2>
 <p>يوفر Vitest توابع قوية مثل <code>vi.fn()</code> و<code>vi.mock()</code> لمحاكاة الدوال والوحدات والخدمات التي تعتمد عليها شيفرتك. يمكنك محاكاة دوال فردية، أو محاكاة وحدات كاملة لاستبدال تنفيذاتها الحقيقية أثناء الاختبار.</p>
-<p>إذا عدنا إلى دالتنا <code>log</code> في <code>examples/logjam</code> — سترى أننا في الإنتاج نرسل السجل إلى «الخادم» إذا كنا في وضع الإنتاج. إن <code>sendToServer</code> دالة فارغة (no-op) لأنني في مثال سابق لم أرد أن ينفجر اختبارنا، لكن يمكنك تخيل أنها تستدعي <code>fetch</code> أو شيئًا مشابهًا. وأنت لا تريد تحديدًا أن يحدث ذلك في كل مرة تشغّل فيها اختباراتك. لذا يمكننا اختيار محاكاة تلك الدالة بدلًا من ذلك.</p>
+<p>إذا عدنا إلى دالتنا <code>log</code> في <code>examples/logjam</code> — سترى أننا في الإنتاج نرسل السجل إلى «الخادم» إذا كنا في وضع الإنتاج. إن <code>sendToServer</code> دالة فارغة <span class="latin-unit" dir="ltr">(no-op)</span> لأنني في مثال سابق لم أرد أن ينفجر اختبارنا، لكن يمكنك تخيل أنها تستدعي <code>fetch</code> أو شيئًا مشابهًا. وأنت لا تريد تحديدًا أن يحدث ذلك في كل مرة تشغّل فيها اختباراتك. لذا يمكننا اختيار محاكاة تلك الدالة بدلًا من ذلك.</p>
 <pre><code class="language-javascript">vi.<span class="hljs-title function_">mock</span>(<span class="hljs-string">&#x27;./send-to-server&#x27;</span>, {
   <span class="hljs-attr">sendToServer</span>: vi.<span class="hljs-title function_">fn</span>(),
 });
@@ -113,14 +113,14 @@
   <span class="hljs-title function_">expect</span>(sendToServer).<span class="hljs-title function_">toHaveBeenCalledWith</span>(<span class="hljs-string">&#x27;info&#x27;</span>, <span class="hljs-string">&#x27;Hello, world!&#x27;</span>);
 });
 </code></pre>
-<h3 id="auto-mocking-المحاكاة-التلقائية-auto-mocking">Auto-Mocking (المحاكاة التلقائية (Auto-Mocking))</h3>
+<h3 id="auto-mocking-المحاكاة-التلقائية-auto-mocking">Auto-Mocking (المحاكاة التلقائية <span class="latin-unit" dir="ltr">(Auto-Mocking)</span>)</h3>
 <p>إذا كان كل ما تفعله هو محاكاة كل دالة في وحدة ما، فيمكنك ببساطة استخدام ميزة <a href="https://stevekinney.com/courses/testing/auto-mocking">المحاكاة التلقائية</a> في Vite.</p>
 <pre><code class="language-javascript">vi.<span class="hljs-title function_">mock</span>(<span class="hljs-string">&#x27;./send-to-server&#x27;</span>);
 </code></pre>
 <p>سيفعل هذا الشيء نفسه كما في المثال أعلاه. تعمل خوارزمية المحاكاة التلقائية على نحو كهذا:</p>
 <ul>
 <li>ستُفرَّغ كل المصفوفات.</li>
-<li>ستبقى كل القيم الأولية (primitives) والمجموعات كما هي.</li>
+<li>ستبقى كل القيم الأولية <span class="latin-unit" dir="ltr">(primitives)</span> والمجموعات كما هي.</li>
 <li>ستُستنسخ كل الكائنات استنساخًا عميقًا.</li>
 <li>ستُستنسخ كل نسخ الأصناف ونماذجها الأولية استنساخًا عميقًا.</li>
 </ul>
@@ -248,7 +248,7 @@
 <p>في هذا المثال، نحاكي وحدة واجهة برمجة التطبيقات بأكملها، بما يضمن ألا يجري الاختبار أي طلبات حقيقية إليها. يعيد البديل المُحاكى بيانات محددة مسبقًا، ما يتيح لك التحكم في سيناريو الاختبار بالكامل.</p>
 <p>سواء كنت تحاكي واجهات برمجة التطبيقات أو قواعد البيانات أو أنظمة الملفات، فإن المحاكاة تضمن بقاء اختباراتك قابلة للتوقع وسريعة ومركّزة على المنطق قيد الاختبار. تذكّر دائمًا ودائمًا ودائمًا بإعادة تعيين البدائل المُحاكاة أو استعادتها بعد الاختبارات للحفاظ على بيئة اختبار نظيفة ومتسقة.</p>
 <h2 id="vidomock"><code>vi.doMock</code></h2>
-<p><a href="https://vitest.dev/api/vi.html#vi-domock"><code>vi.doMock</code></a> هو في الأساس نفس <code>vi.mock</code> باستثناء أنه <em>غير</em> مرفوع إلى الأعلى (hoisted)، مما يعني أن لديك وصولًا إلى المتغيرات. سيُحاكى الاستيراد <em>التالي</em> لتلك الوحدة.</p>
+<p><a href="https://vitest.dev/api/vi.html#vi-domock"><code>vi.doMock</code></a> هو في الأساس نفس <code>vi.mock</code> باستثناء أنه <em>غير</em> مرفوع إلى الأعلى <span class="latin-unit" dir="ltr">(hoisted)</span>، مما يعني أن لديك وصولًا إلى المتغيرات. سيُحاكى الاستيراد <em>التالي</em> لتلك الوحدة.</p>
 <h2 id="further-reading-قراءات-إضافية" dir="ltr">Further Reading <bdi dir="rtl">(قراءات إضافية)</bdi></h2>
 <ul>
 <li><a href="https://stevekinney.com/courses/testing/mocking-the-file-system">محاكاة نظام الملفات</a></li>
@@ -259,7 +259,7 @@
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -267,8 +267,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="9 Parallel programming (البرمجة المتوازية) — البرمجة المتوازية"/><!----><title>9 Parallel programming (البرمجة المتوازية) | دليل لغة OCaml</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -347,13 +347,13 @@ Summary
 </code></pre>
 <p>على جهاز المؤلف، يتوسّع البرنامج توسعًا معقولًا حتى أربعة نطاقات، لكن أداءه يسوء بثمانية نطاقات. تذكّر أن الجهاز له أربع أنوية فيزيائية فقط. وتنقيح مشكلة الأداء هذه وإصلاحها خارج نطاق هذا الدرس.</p>
 <h2 id="93-parallel-garbage-collection-جمع-القمامة-المتوازي" dir="ltr">9.3 Parallel garbage collection <bdi dir="rtl">(جمع القمامة المتوازي)</bdi></h2>
-<p>من الجوانب المهمة في قابلية التوسّع في برامج OCaml المتوازية قابلية توسّع جامع القمامة (GC). صُمّم جامع القمامة في OCaml ليكون منخفض زمن الاستجابة وجيد قابلية التوسّع المتوازي معًا. ولOCaml جامع قمامة أجيالي له كومة صغرى صغيرة وكومة كبرى كبيرة. تُخصَّص الكائنات الجديدة (حتى حجم معيّن) في الكومة الصغرى. ولكل نطاق ساحة كومة صغرى محلية به تُخصَّص الكائنات الجديدة دون مزامنة مع النطاقات الأخرى. وعندما يستنفد نطاق ساحة كومته الصغرى، يدعو إلى جمع يوقف العالم للكوم الصغرى. وفي مقطع إيقاف العالم، تجمع جميع النطاقات ساحات كومها الصغرى بالتوازي، ناقلةً الناجين إلى الكومة الكبرى.</p>
+<p>من الجوانب المهمة في قابلية التوسّع في برامج OCaml المتوازية قابلية توسّع جامع القمامة <span class="latin-unit" dir="ltr">(GC)</span>. صُمّم جامع القمامة في OCaml ليكون منخفض زمن الاستجابة وجيد قابلية التوسّع المتوازي معًا. ولOCaml جامع قمامة أجيالي له كومة صغرى صغيرة وكومة كبرى كبيرة. تُخصَّص الكائنات الجديدة (حتى حجم معيّن) في الكومة الصغرى. ولكل نطاق ساحة كومة صغرى محلية به تُخصَّص الكائنات الجديدة دون مزامنة مع النطاقات الأخرى. وعندما يستنفد نطاق ساحة كومته الصغرى، يدعو إلى جمع يوقف العالم للكوم الصغرى. وفي مقطع إيقاف العالم، تجمع جميع النطاقات ساحات كومها الصغرى بالتوازي، ناقلةً الناجين إلى الكومة الكبرى.</p>
 <p>أما الكومة الكبرى، فيحتفظ كل نطاق ببرك ذاكرة محلية له مقسّمة بالحجم تُخصَّص فيها الكائنات الكبيرة والناجون من الجمع الصغرى. ووجود برك محلية للنطاق يتجنّب المزامنة في معظم تخصيصات الكومة الكبرى. وتُجمَع الكومة الكبرى بخوارزمية تعليم ومسح متزامنة تتضمن وقفات قصيرة قليلة لإيقاف العالم في كل دورة كبرى.</p>
 <p>بوجه عام، ينبغي للمستخدمين أن يتوقعوا توسّع جامع القمامة توسّعًا جيدًا مع زيادة عدد النطاقات، مع بقاء زمن الاستجابة منخفضًا. ولمزيد من المعلومات عن تصميم جامع القمامة وتقييمه، ألقِ نظرة على ورقة ICFP 2020 عن <a href="https://arxiv.org/abs/2004.11663"><code>Retrofitting Parallelism onto OCaml</code></a>.</p>
 <h2 id="94-memory-model-the-easy-bits-نموذج-الذاكرة-الأجزاء-السهلة" dir="ltr">9.4 Memory model: The easy bits <bdi dir="rtl">(نموذج الذاكرة: الأجزاء السهلة)</bdi></h2>
 <p>تُحسّن المعالجات والمترجمات الحديثة البرامج بشراسة. وتسرّع هذه التحسينات البرامج التتابعية دون أن تؤثر فيها من غير ذلك، لكنها تجعل سلوكيات مفاجئة مرئية في البرامج المتوازية. وللإفادة من هذه التحسينات، يتبنّى OCaml <em>نموذج ذاكرة مرخيًا</em> يحدّد بدقة أيّ هذه <em>السلوكيات المرخاة</em> يجوز للبرامج أن تلاحظها. وبينما يصعب البرمجة ضد هذه النماذج مباشرةً، يوفّر نموذج ذاكرة OCaml وصفات تحافظ على بساطة الاستدلال التتابعي.</p>
 <p>أولًا، يجوز تقاسم القيم غير القابلة للتغيير بحرية بين نطاقات متعددة، والوصول إليها بالتوازي. أما بنى البيانات القابلة للتغيير، كخلايا المراجع والمصفوفات وحقول السجلات القابلة للتغيير، فينبغي للمبرمجين تجنّب <em>تسابقات البيانات</em>. يُقال إن خلايا المراجع والمصفوفات وحقول السجلات القابلة للتغيير بنى بيانات <em>غير ذرّية</em>. ويحدث تسابق البيانات عندما يصل نطاقان في الوقت نفسه إلى موقع ذاكرة غير ذرّي دون <em>مزامنة</em>، وكان أحد الوصولين على الأقل كتابةً. ويوفّر OCaml عددًا من طرق إدخال المزامنة، منها المتغيّرات الذرّية (القسم 9.7) والأقفال (القسم 9.5).</p>
-<p>والأهم أن <strong>OCaml يوفّر دلالات متسقة تتابعيًا (SC) للبرامج الخالية من تسابقات البيانات (DRF)</strong> — أي أن السلوك الملاحظ لمثل هذه البرامج يمكن تفسيره بتشابك العمليات من نطاقات مختلفة. وتُعرف هذه الخاصية بضمانة DRF-SC. ثمّ إن ضمانة DRF-SC في OCaml نمطية: فإذا كان جزء من برنامج خاليًا من تسابقات البيانات، فإن نموذج ذاكرة OCaml يضمن أن تكون لهذه الأجزاء اتساقية تتابعية رغم وجود تسابقات بيانات في أجزاء أخرى من البرنامج. وحتى في البرامج التي فيها تسابقات بيانات، يوفّر OCaml ضمانات قوية: قد يلاحظ المستخدم سلوكيات غير متسقة تتابعيًا، لكن لا تحدث انهيارات.</p>
+<p>والأهم أن <strong>OCaml يوفّر دلالات متسقة تتابعيًا <span class="latin-unit" dir="ltr">(SC)</span> للبرامج الخالية من تسابقات البيانات <span class="latin-unit" dir="ltr">(DRF)</span></strong> — أي أن السلوك الملاحظ لمثل هذه البرامج يمكن تفسيره بتشابك العمليات من نطاقات مختلفة. وتُعرف هذه الخاصية بضمانة DRF-SC. ثمّ إن ضمانة DRF-SC في OCaml نمطية: فإذا كان جزء من برنامج خاليًا من تسابقات البيانات، فإن نموذج ذاكرة OCaml يضمن أن تكون لهذه الأجزاء اتساقية تتابعية رغم وجود تسابقات بيانات في أجزاء أخرى من البرنامج. وحتى في البرامج التي فيها تسابقات بيانات، يوفّر OCaml ضمانات قوية: قد يلاحظ المستخدم سلوكيات غير متسقة تتابعيًا، لكن لا تحدث انهيارات.</p>
 <p>لمزيد من التفاصيل عن السلوكيات المرخاة في وجود تسابقات بيانات، ألقِ نظرة على فصل الأجزاء الصعبة من نموذج الذاكرة (الفصل 10).</p>
 <h2 id="95-blocking-synchronisation-المزامنة-الحاجبة" dir="ltr">9.5 Blocking synchronisation <bdi dir="rtl">(المزامنة الحاجبة)</bdi></h2>
 <p>يجوز للنطاقات أن تؤدّي مزامنة حاجبة بمساعدة وحدات <code>Mutex</code> و<code>Condition</code> و<code>Semaphore</code>. وهذه الوحدات هي نفسها المستعملة لمزامنة الخيوط التي تنشئها مكتبة الخيوط (الفصل 35). وللتوضيح، نشير في بقية هذا الفصل إلى الخيوط التي تنشئها مكتبة الخيوط باسم <em>الخيوط النظامية</em>. وينفّذ البرنامج التالي مكدّسًا متزامنًا باستعمال قفل ومتغيّرات شرط.</p>
@@ -574,7 +574,7 @@ Atomic ref count: 2000000
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -582,8 +582,8 @@ Atomic ref count: 2000000
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

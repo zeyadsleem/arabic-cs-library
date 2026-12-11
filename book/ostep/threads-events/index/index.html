@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 33 Event-based Concurrency (Advanced) (الفصل 33: التزامن القائم على الأحداث، متقدّم) — التزامن القائم على الأحداث (متقدّم)"/><!----><title>Chapter 33 Event-based Concurrency (Advanced) (الفصل 33: التزامن القائم على الأحداث، متقدّم) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -116,7 +116,7 @@
 <p>ويمكن استخدام الواجهات غير الحاجزة في أي نمط من البرمجة (مثلًا مع الخيوط)، لكنها جوهرية في المقاربة القائمة على الأحداث، لأن النداء الذي يحجب سيوقف كل تقدّم.</p>
 </blockquote>
 <p>وثمة نقطتان عن select(). أولًا، لاحظ أنها تتيح لك أن تفحص ما إذا كانت الواصفات قابلة للقراءة كما قابلة للكتابة؛ فالأولى تتيح للخادم أن يحدّد أن حزمة جديدة قد وصلت وتحتاج إلى معالجة، أما الثانية فتتيح للخدمة أن تعرف متى يصحّ الرد (أي أن <strong>queue (الطابور)</strong> الصادر غير ممتلئ).</p>
-<p>وثانيًا، لاحظ وسيط المهلة (timeout). ومن الاستخدامات الشائعة هنا ضبط المهلة على NULL، وهو ما يجعل select() تحجب بلا نهاية إلى أن يصبح بعض الواصفات جاهزًا. غير أن الخوادم الأكثر متانة ستحدّد عادةً نوعًا من المهلة؛ ومن التقنيات الشائعة ضبط المهلة على صفر، فتُستخدم بذلك select() لتعود فورًا.</p>
+<p>وثانيًا، لاحظ وسيط المهلة <span class="latin-unit" dir="ltr">(timeout)</span>. ومن الاستخدامات الشائعة هنا ضبط المهلة على NULL، وهو ما يجعل select() تحجب بلا نهاية إلى أن يصبح بعض الواصفات جاهزًا. غير أن الخوادم الأكثر متانة ستحدّد عادةً نوعًا من المهلة؛ ومن التقنيات الشائعة ضبط المهلة على صفر، فتُستخدم بذلك select() لتعود فورًا.</p>
 <p>و<strong>system call (نداء النظام)</strong> poll() شبيه جدًا. انظر صفحة دليله، أو Stevens وRago [SR05]، للتفاصيل.</p>
 <p>وفي كلتا الحالتين، تمنحنا هذه البدائيات الأساسية طريقة لبناء حلقة أحداث غير حاجزة، تفحص ببساطة الحزم الواردة، وتقرأ من المقابس التي عليها رسائل، وتردّ حسب الحاجة.</p>
 <h2 id="333-using-select-استخدام-select">33.3 Using select() (استخدام select())</h2>
@@ -146,7 +146,7 @@
     size_t                  aio_nbytes;         // Length of transfer
 };
 </code></pre>
-<p>ولإصدار قراءة لامتزامنة إلى ملف، ينبغي للتطبيق أن يملأ أولًا هذه البنية بالمعلومات ذات الصلة: واصف ملف المطلوب قراءته (aio_fildes)، والإزاحة داخل الملف (aio_offset)، وطول الطلب (aio_nbytes)، وأخيرًا موضع الذاكرة الهدف الذي ينبغي نسخ نتائج القراءة إليه (aio_buf).</p>
+<p>ولإصدار قراءة لامتزامنة إلى ملف، ينبغي للتطبيق أن يملأ أولًا هذه البنية بالمعلومات ذات الصلة: واصف ملف المطلوب قراءته <span class="latin-unit" dir="ltr">(aio_fildes)</span>، والإزاحة داخل الملف <span class="latin-unit" dir="ltr">(aio_offset)</span>، وطول الطلب <span class="latin-unit" dir="ltr">(aio_nbytes)</span>، وأخيرًا موضع الذاكرة الهدف الذي ينبغي نسخ نتائج القراءة إليه <span class="latin-unit" dir="ltr">(aio_buf)</span>.</p>
 <p>وبعد ملء هذه البنية، يجب على التطبيق أن يصدر النداء اللامتزامن لقراءة الملف؛ وعلى جهاز Mac، هذه الواجهة هي ببساطة واجهة القراءة اللامتزامنة:</p>
 <pre><code>int aio_read(struct aiocb *aiocbp);
 </code></pre>
@@ -161,7 +161,7 @@
 <p>وفي الأنظمة التي لا يوجد فيها I/O لامتزامن، لا يمكن تنفيذ المقاربة القائمة على الأحداث الخالصة. غير أن باحثين أذكياء استنبطوا طرقًا تعمل عملًا جيدًا إلى حد كبير في مكانها. فمثلًا يصف Pai وآخرون [PDZ99] مقاربة هجينة تُستخدم فيها الأحداث لمعالجة حزم الشبكة، ويُستخدم فيها مجمّع خيوط لإدارة عمليات الإدخال/الإخراج المعلّقة. اقرأ ورقتهم للتفاصيل.</p>
 <h2 id="337-another-problem-state-management-مشكلة-أخرى-إدارة-الحالة" dir="ltr">33.7 Another Problem: State Management <bdi dir="rtl">(مشكلة أخرى: إدارة الحالة)</bdi></h2>
 <p>وثمة مشكلة أخرى في المقاربة القائمة على الأحداث، وهي أن الشيفرة كهذه أعقد عمومًا في كتابتها من الشيفرة التقليدية القائمة على الخيوط. والسبب كما يلي: حين يصدر المعالج حدث I/O لامتزامن، عليه أن يحزم بعض حالة البرنامج ليستخدمها المعالج الحدث التالي حين يكتمل الإدخال/الإخراج أخيرًا؛ وهذا العمل الإضافي غير لازم في البرامج القائمة على الخيوط، لأن الحالة التي يحتاجها البرنامج على الـ <strong>stack (المكدّس)</strong> الخيط. ويسمّي Adya وآخرون هذا العمل إدارة المكدّس اليدوية، وهو جوهري في البرمجة القائمة على الأحداث [A+02].</p>
-<p>ولنجعل هذه النقطة أكثر تحديدًا، لننظر إلى مثال بسيط يحتاج فيه خادم قائم على الخيوط إلى القراءة من واصف ملف (fd) ثم، عند الاكتمال، كتابة البيانات التي قرأها من الملف إلى واصف مقبس شبكة (sd). والشيفرة (بإغفال فحص الأخطاء) تبدو هكذا:</p>
+<p>ولنجعل هذه النقطة أكثر تحديدًا، لننظر إلى مثال بسيط يحتاج فيه خادم قائم على الخيوط إلى القراءة من واصف ملف <span class="latin-unit" dir="ltr">(fd)</span> ثم، عند الاكتمال، كتابة البيانات التي قرأها من الملف إلى واصف مقبس شبكة <span class="latin-unit" dir="ltr">(sd)</span>. والشيفرة (بإغفال فحص الأخطاء) تبدو هكذا:</p>
 <pre><code>int rc = read(fd, buffer, size);
 rc = write(sd, buffer, size);
 </code></pre>
@@ -193,11 +193,11 @@ stop wakin' me up...
 </code></pre>
 <p>وثمة الكثير لتعلّمه عن الإشارات، حتى إن فصلًا كاملًا، بل صفحة واحدة، لا يكفي لذلك إطلاقًا. وكما هو الحال دائمًا، ثمة مصدر عظيم واحد: Stevens وRago [SR05]. اقرأ المزيد إن كنت مهتمًا.</p>
 </blockquote>
-<p>والحل، كما يصفه Adya وآخرون [A+02]، هو استخدام بنية قديمة من لغات البرمجة تُعرف بالمتابعة (continuation) [FHK84]. ومع أنها تبدو معقّدة، فالفكرة بسيطة إلى حد كبير: سجّل المعلومات اللازمة لإنهاء معالجة هذا الحدث في بنية بيانات ما؛ فحين يحدث الحدث (أي حين يكتمل I/O القرص)، ابحث عن المعلومات اللازمة وعالج الحدث.</p>
-<p>وفي هذه الحالة المحدّدة، يكون الحل هو تسجيل واصف المقبس (sd) في بنية بيانات من نوع ما (مثل جدول تجزئة)، مفهرسةً بواصف الملف (fd). فحين يكتمل I/O القرص، يستخدم المعالج الحدث واصف الملف للبحث عن المتابعة، التي ستعيد قيمة واصف المقبس إلى المستدعي. وعند هذه النقطة (أخيرًا) يستطيع الخادم أن يؤدي آخر قطعة عمل لكتابة البيانات إلى المقبس.</p>
+<p>والحل، كما يصفه Adya وآخرون [A+02]، هو استخدام بنية قديمة من لغات البرمجة تُعرف بالمتابعة <span class="latin-unit" dir="ltr">(continuation)</span> [FHK84]. ومع أنها تبدو معقّدة، فالفكرة بسيطة إلى حد كبير: سجّل المعلومات اللازمة لإنهاء معالجة هذا الحدث في بنية بيانات ما؛ فحين يحدث الحدث (أي حين يكتمل I/O القرص)، ابحث عن المعلومات اللازمة وعالج الحدث.</p>
+<p>وفي هذه الحالة المحدّدة، يكون الحل هو تسجيل واصف المقبس <span class="latin-unit" dir="ltr">(sd)</span> في بنية بيانات من نوع ما (مثل جدول تجزئة)، مفهرسةً بواصف الملف <span class="latin-unit" dir="ltr">(fd)</span>. فحين يكتمل I/O القرص، يستخدم المعالج الحدث واصف الملف للبحث عن المتابعة، التي ستعيد قيمة واصف المقبس إلى المستدعي. وعند هذه النقطة (أخيرًا) يستطيع الخادم أن يؤدي آخر قطعة عمل لكتابة البيانات إلى المقبس.</p>
 <h2 id="338-what-is-still-difficult-with-events-ما-يزال-صعبا-مع-الأحداث" dir="ltr">33.8 What Is Still Difficult With Events <bdi dir="rtl">(ما يزال صعبًا مع الأحداث)</bdi></h2>
 <p>ثمة بضع صعوبات أخرى في المقاربة القائمة على الأحداث يجدر ذكرها. فمثلًا، حين انتقلت الأنظمة من معالج واحد إلى معالجات متعددة، اختفى بعض بساطة المقاربة القائمة على الأحداث. فتحديدًا، للاستفادة من أكثر من المعالج، على خادم الأحداث أن يشغّل معالجات أحداث متعددة على التوازي؛ وحين يفعل ذلك تنشأ مشكلات المزامنة المعتادة (مثل الأقسام الحرجة)، ويجب استخدام الحلول المعتادة (مثل الأقفال). ومن ثمّ، على الأنظمة الحديثة متعددة النوى، لم يعد معالجة الأحداث البسيطة دون أقفال ممكنة.</p>
-<p>وثمة مشكلة أخرى في المقاربة القائمة على الأحداث، وهي أنها لا تتكامل جيدًا مع بعض أنواع نشاط النظام، مثل الترقيم (paging). فمثلًا، إن أصاب خطأ صفحة المعالج حدث، فسيحجب، ومن ثمّ لن يتقدّم الخادم إلى أن يكتمل خطأ الصفحة. ومع أن الخادم بُني ليتجنّب الحجب الصريح، فهذا النوع من الحجب الضمني بسبب أخطاء الصفحات يصعب تجنّبه، ومن ثمّ قد يفضي إلى مشكلات أداء كبيرة حين يشيع.</p>
+<p>وثمة مشكلة أخرى في المقاربة القائمة على الأحداث، وهي أنها لا تتكامل جيدًا مع بعض أنواع نشاط النظام، مثل الترقيم <span class="latin-unit" dir="ltr">(paging)</span>. فمثلًا، إن أصاب خطأ صفحة المعالج حدث، فسيحجب، ومن ثمّ لن يتقدّم الخادم إلى أن يكتمل خطأ الصفحة. ومع أن الخادم بُني ليتجنّب الحجب الصريح، فهذا النوع من الحجب الضمني بسبب أخطاء الصفحات يصعب تجنّبه، ومن ثمّ قد يفضي إلى مشكلات أداء كبيرة حين يشيع.</p>
 <p>وثمة مسألة ثالثة، وهي أن الشيفرة القائمة على الأحداث قد يصعب إدارتها بمرور الوقت، لأن الدلالة الدقيقة لروتينات مختلفة تتغيّر [A+02]. فمثلًا، إن تغيّر روتين من غير حاجز إلى حاجز، فعلى المعالج الحدث الذي يستدعيه أن يتغيّر هو أيضًا ليتلاءم مع طبيعته الجديدة، بتمزيق نفسه إلى قطعتين. ولأن الحجب كارثي إلى هذا الحد على الخوادم القائمة على الأحداث، فعلى المبرمج أن يظل مترصدًا لتغيّرات كهذه في دلالات الواجهات التي يستخدمها كل حدث.</p>
 <p>وأخيرًا، ومع أن I/O القرص اللامتزامن صار ممكنًا الآن على معظم المنصّات، فقد استغرق الوصول إليه وقتًا طويلًا [PDZ99]، وهو لا يتكامل أبدًا مع I/O الشبكة اللامتزامن بالبساطة والتوحّد اللذين قد تتوقعهما. فمثلًا، مع أن المرء يودّ ببساطة أن يستخدم واجهة select() لإدارة كل عمليات الإدخال/الإخراج المعلّقة، فالمطلوب عادةً بعض الجمع بين select() للشبكات ونداءات AIO لـ I/O القرص.</p>
 <h2 id="339-summary-الخلاصة" dir="ltr">33.9 Summary <bdi dir="rtl">(الخلاصة)</bdi></h2>
@@ -213,7 +213,7 @@ stop wakin' me up...
 <p>[N13] «Node.js Documentation» لـالقائمين على بناء node.js. متاح: nodejs.org/api. واحد من الأطر الجديدة الرائعة الكثيرة التي تساعدك على بناء خدمات وتطبيقات ويب بسهولة. وعلى كل مخضرم أنظمة حديث أن يتقن أطرًا كهذه (وعلى الأرجح أكثر من واحد). خصّص الوقت وطوّر شيئًا في أحد هذه العوالم وكن خبيرًا.</p>
 </blockquote>
 <blockquote>
-<p>[O96] «Why Threads Are A Bad Idea (for most purposes)» لـ John Ousterhout. محاضرة بدعوة في USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. محاضرة رائعة عن كيف أن الخيوط ليست ملائمة جدًا للتطبيقات ذات الواجهة الرسومية (لكن الأفكار أعمّ). وقد كوّن Ousterhout كثيرًا من هذه الآراء وهو يطوّر Tcl/Tk، وهي لغة برمجة وأدوات رائعة جعلت تطوير التطبيقات ذات الواجهة الرسومية أسهل مئة مرة مما كان عليه الحال وقتها. ومع أن أدوات Tk الرسومية ما تزال حيّة (في بايثون مثلًا)، يبدو أن Tcl يموت ببطء (للأسف).</p>
+<p>[O96] «Why Threads Are A Bad Idea <span class="latin-unit" dir="ltr">(for most purposes)</span>» لـ John Ousterhout. محاضرة بدعوة في USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. محاضرة رائعة عن كيف أن الخيوط ليست ملائمة جدًا للتطبيقات ذات الواجهة الرسومية (لكن الأفكار أعمّ). وقد كوّن Ousterhout كثيرًا من هذه الآراء وهو يطوّر Tcl/Tk، وهي لغة برمجة وأدوات رائعة جعلت تطوير التطبيقات ذات الواجهة الرسومية أسهل مئة مرة مما كان عليه الحال وقتها. ومع أن أدوات Tk الرسومية ما تزال حيّة (في بايثون مثلًا)، يبدو أن Tcl يموت ببطء (للأسف).</p>
 </blockquote>
 <blockquote>
 <p>[PDZ99] «Flash: An Efficient and Portable Web Server» لـ Vivek S. Pai وPeter Druschel وWilly Zwaenepoel. USENIX '99، مونتيري، كاليفورنيا، يونيو 1999. ورقة رائدة عن كيفية بناء خوادم الويب في عصر الإنترنت الناشئ آنذاك. اقرأها لتفهم الأساسيات ولترى أيضًا أفكار المؤلفين عن بناء أنظمة هجينة حين يغيب دعم الإدخال/الإخراج اللامتزامن.</p>
@@ -227,7 +227,7 @@ stop wakin' me up...
 <blockquote>
 <p>[WCB01] «SEDA: An Architecture for Well-Conditioned, Scalable Internet Services» لـ Matt Welsh وDavid Culler وEric Brewer. SOSP '01، بانف، كندا، أكتوبر 2001. لفّة جميلة على الخدمة القائمة على الأحداث تجمع الخيوط والطوابير والمعالجة القائمة على الأحداث في كلّ انسيابي واحد. وقد وجدت بعض هذه الأفكار طريقها إلى بنى تحتية لشركات مثل Google وAmazon وغيرهما.</p>
 </blockquote>
-<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework (Code) <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
+<h2 id="homework-code-الواجب-شيفرة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Code)</span> <bdi dir="rtl">(الواجب: شيفرة)</bdi></h2>
 <p>في هذا الواجب (القصير) ستكتسب بعض الخبرة بالشيفرة القائمة على الأحداث وبعض مفاهيمها المفتاحية. حظًا سعيدًا!</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -244,7 +244,7 @@ stop wakin' me up...
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -252,8 +252,8 @@ stop wakin' me up...
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

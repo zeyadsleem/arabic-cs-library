@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Intent (مجمّع الكائنات) — مجموعة الكائنات (object pool)"/><!----><title>Intent (مجمّع الكائنات) | أنماط برمجة الألعاب</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -88,11 +88,11 @@
 تخصيصها وتحريرها بشكل فردي.</em></p>
 <h2 id="motivation-الدافع" dir="ltr">Motivation <bdi dir="rtl">(الدافع)</bdi></h2>
 <p>نعمل على المؤثّرات البصرية للعبتنا. فحين يرمي البطل تعويذة، نريد وميضاً من البريق
-المتلألئ يتفشّى عبر الشاشة. وهذا يستدعي <em>نظام جسيمات</em> (particle system)، وهو محرّك
+المتلألئ يتفشّى عبر الشاشة. وهذا يستدعي <em>نظام جسيمات</em> <span class="latin-unit" dir="ltr">(particle system)</span>، وهو محرّك
 يُنشئ رسوماً بغيرة صغيرة ويُحرّكها حتى تنطفئ.</p>
 <p>ولأن موجة واحدة من عصا الساحر قد تسبّب إخراج مئات الجسيمات، يحتاج نظامنا إلى القدرة
 على إنشائها بسرعة كبيرة. والأهم، نحتاج إلى التأكّد من أن إنشاء هذه الجسيمات وتدميرها
-لا يسبّب <em>تجزئة الذاكرة</em> (memory fragmentation).</p>
+لا يسبّب <em>تجزئة الذاكرة</em> <span class="latin-unit" dir="ltr">(memory fragmentation)</span>.</p>
 <h3 id="the-curse-of-fragmentation-لعنة-التجزئة" dir="ltr">The curse of fragmentation <bdi dir="rtl">(لعنة التجزئة)</bdi></h3>
 <p>البرمجة لأجهزة الألعاب أو الأجهزة المحمولة أقرب في جوانب كثيرة إلى البرمجة المدمجة منها
 إلى البرمجة التقليدية للحاسوب الشخصي. فالذاكرة نادرة، والمستخدمون يتوقّعون أن تكون
@@ -118,7 +118,7 @@
 name="soak">تُرهق</span> الكومة تدريجياً حتى تتحوّل إلى رغوة غير قابلة للاستخدام من
 الثقوب المفتوحة والشقوق المملوءة، وفي النهاية تُسقط اللعبة تماماً.</p>
 <aside name="soak">
-<p>تطلب معظم شركات الأجهزة من الألعاب أن تجتاز «اختبارات النقع» (soak tests) حيث تترك
+<p>تطلب معظم شركات الأجهزة من الألعاب أن تجتاز «اختبارات النقع» <span class="latin-unit" dir="ltr">(soak tests)</span> حيث تترك
 اللعبة تعمل في وضع العرض التجريبي لعدة أيام. فإن انهارت اللعبة، لا يسمحون بإطلاقها.
 ورغم أن اختبارات النقع تفشل أحياناً بسبب خطأ نادر الوقوع، فإن التجزئة المتسلّلة أو
 تسريب الذاكرة هو ما يُسقط اللعبة عادةً.</p>
@@ -132,7 +132,7 @@ name="soak">تُرهق</span> الكومة تدريجياً حتى تتحوّل 
 قطعة كبيرة واحدة من الذاكرة مقدّماً ولا نحرّرها أثناء اللعب. وبالنسبة إلى مستخدمي
 المجمّع، يمكننا بحرّية تخصيص الكائنات وتحريرها كما نشاء.</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>عرّف صنف <strong>مجمّع</strong> (pool) يحتفظ بمجموعة من <strong>كائنات قابلة لإعادة الاستخدام</strong>. ويدعم
+<p>عرّف صنف <strong>مجمّع</strong> <span class="latin-unit" dir="ltr">(pool)</span> يحتفظ بمجموعة من <strong>كائنات قابلة لإعادة الاستخدام</strong>. ويدعم
 كل كائن <strong>استعلام «قيد الاستخدام»</strong> ليخبرنا ما إذا كان «حيّاً» حالياً. وعند تهيئة
 المجمّع، ينشئ المجموعة الكاملة من الكائنات مقدّماً (عادةً في تخصيص واحد متّصل) ويهيّئها
 جميعاً إلى حالة «غير قيد الاستخدام».</p>
@@ -271,7 +271,7 @@ name="update"><code>animate()</code></span> مرة واحدة في كل إطار
 </aside>
 <p>تُخزَّن الجسيمات نفسها ببساطة في مصفوفة ذات حجم ثابت داخل الصنف. وفي تنفيذ هذا المثال،
 يكون حجم المجمّع مكتوباً بشكل ثابت في تصريح الصنف، لكن يمكن تعريفه من الخارج باستخدام
-مصفوفة ديناميكية بحجم معيّن أو باستخدام معامل قالب (template parameter) للقيمة.</p>
+مصفوفة ديناميكية بحجم معيّن أو باستخدام معامل قالب <span class="latin-unit" dir="ltr">(template parameter)</span> للقيمة.</p>
 <p>وإنشاء جسيم جديد مباشر:</p>
 <p>^code 3</p>
 <p>نمرّ على المجمّع بحثاً عن أول جسيم متاح. وحين نجده، نهيّئه وانتهينا. ولاحظ أن في هذا
@@ -283,7 +283,7 @@ name="create">المرور</span> على المجموعة (الكامنة) با�
 المجمّع كبيراً جداً وممتلئاً في معظمه، فقد يصبح ذلك بطيئاً. ولنرَ كيف يمكننا تحسين
 ذلك.</p>
 <aside name="create">
-<p>إنشاء جسيم له تعقيد <em>O(n)</em>، لمناً منّا من يتذكّر درس الخوارزميات.</p>
+<p>إنشاء جسيم له تعقيد <em>O<span class="latin-unit" dir="ltr">(n)</span></em>، لمناً منّا من يتذكّر درس الخوارزميات.</p>
 </aside>
 <h3 id="a-free-list-قائمة-متاحة" dir="ltr">A free list <bdi dir="rtl">(قائمة متاحة)</bdi></h3>
 <p>إن لم نرغب في إضاعة وقت <em>البحث</em> عن جسيمات حرّة، فالجواب الواضح هو ألّا نفقد أثرها. يمكننا
@@ -301,7 +301,7 @@ name="create">المرور</span> على المجموعة (الكامنة) با�
 منقّحة:</p>
 <p>^code 4</p>
 <p>لقد نقلنا كل المتغيّرات الأعضاء عدا <code>framesLeft_</code> إلى بنية <code>live</code> داخل <span
-name="union">اتحاد</span> (union) <code>state_</code>. وتحمل هذه البنية حالة الجسيم أثناء تحريكه.
+name="union">اتحاد</span> <span class="latin-unit" dir="ltr">(union)</span> <code>state_</code>. وتحمل هذه البنية حالة الجسيم أثناء تحريكه.
 وحين يكون الجسيم غير مستخدم، تُستخدم الحالة الأخرى في الاتحاد، وهي العضو <code>next</code>. وهي
 تحمل مؤشراً إلى الجسيم المتاح التالي بعد هذا.</p>
 <aside name="union">
@@ -352,7 +352,7 @@ name="union">اتحاد</span> (union) <code>state_</code>. وتحمل هذه ا
 </li>
 <li>
 <p><em>يمكنك ضمان إنشاء الكائنات بواسطة المجمّع وحده.</em> في C++، إحدى الطرق البسيطة
-لذلك هي جعل صنف المجمّع صديقاً (friend) لصنف الكائن ثم جعل باني الكائن خاصاً.</p>
+لذلك هي جعل صنف المجمّع صديقاً <span class="latin-unit" dir="ltr">(friend)</span> لصنف الكائن ثم جعل باني الكائن خاصاً.</p>
 <p>^code 10</p>
 <p>وهذه العلاقة توثّق طريقة استخدام الصنف المقصودة وتضمن ألا ينشئ مستخدموك كائنات
 لا يتتبّعها المجمّع.</p>
@@ -426,7 +426,7 @@ name="union">اتحاد</span> (union) <code>state_</code>. وتحمل هذه ا
 <ul>
 <li>
 <p>يشبه هذا النمط إلى حدٍّ كبير نمط <a class="gof-pattern" href="/arabic-cs-library/book/game-programming-patterns/flyweight/index">الرمادي
-(Flyweight)</a>. فكلاهما يحتفظ بمجموعة من الكائنات القابلة لإعادة الاستخدام.
+<span class="latin-unit" dir="ltr">(Flyweight)</span></a>. فكلاهما يحتفظ بمجموعة من الكائنات القابلة لإعادة الاستخدام.
 والفرق هو معنى «إعادة الاستخدام». فكائنات Flyweight يُعاد استخدامها عبر مشاركة
 النسخة نفسها بين عدة مالكين <em>في الوقت نفسه</em>. ويتجنّب نمط Flyweight استهلاك ذاكرة
 <em>مكرّراً</em> باستخدام الكائن نفسه في سياقات متعددة.</p>
@@ -446,7 +446,7 @@ href="/arabic-cs-library/book/game-programming-patterns/data-locality/index">م�
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -454,8 +454,8 @@ href="/arabic-cs-library/book/game-programming-patterns/data-locality/index">م�
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

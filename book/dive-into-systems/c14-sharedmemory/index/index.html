@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="14. Leveraging Shared Memory in the Multicore Era (14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية) — 14. استغلال الذاكرة المشتركة في عصر الأنوية المتعدّدة"/><!----><title>14. Leveraging Shared Memory in the Multicore Era (14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية) | الغوص في الأنظمة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -125,9 +125,9 @@ L3 cache:              8192K
 </code></pre>
 <p>يقدّم الأمر <code>lscpu</code> كثيرًا من المعلومات المفيدة، منها أنواع المعالجات وسرعة الـ core وعدد الـ cores. ولحساب عدد الـ cores <strong>الفيزيائية</strong> (أو الفعلية) في نظام، اضرب عدد المقابس في عدد الـ cores لكل مقبس. وتُظهر مخرجات <code>lscpu</code> النموذجية أعلاه أن للنظام مقبسًا واحدًا فيه أربع cores لكل مقبس، أي أربع cores فيزيائية إجمالًا.</p>
 <p>تعدد الـ threads الفائق</p>
-<p>للوهلة الأولى، قد يبدو أن النظام في المثال السابق يملك ثمانية cores إجمالًا. فهذا ما يبدو أن حقل &quot;CPU(s)&quot; يعنيه. لكن ذلك الحقل يدل فعلًا على عدد الـ cores <strong>الفائقة الـ threads</strong> (المنطقية)، لا عدد الـ cores الفيزيائية. ويتيح تعدد الـ threads الفائق، أو تعدد الـ threads المتزامن (SMT)، المعالجة الكفؤة لـ threads متعددة على core واحدة. ومع أن تعدد الـ threads الفائق قد يقلل زمن التشغيل الكلي لـ program، فإن الأداء على الـ cores الفائقة الـ threads لا يتوسع بالمعدل نفسه الذي يتوسع به على الـ cores الفيزيائية. لكن إذا خملت مهمة ما (مثلًا بسبب <a href="https://diveintosystems.org/book/C5-Arch/pipelining_advanced.html#_pipelining_hazards_control_hazards">خطر تحكم</a>)، تستطيع مهمة أخرى استخدام الـ core. وباختصار، أُدخل تعدد الـ threads الفائق لتحسين <em>throughput الـ processes</em> (التي تقيس عدد العمليات التي تكتمل في وحدة زمنية معينة) بدلًا من <em>تسريع الـ process</em> (الذي يقيس مقدار التحسن في زمن تشغيل عملية فردية). وسيركّز كثير من مناقشتنا للأداء في الفصل القادم على التسريع.</p>
+<p>للوهلة الأولى، قد يبدو أن النظام في المثال السابق يملك ثمانية cores إجمالًا. فهذا ما يبدو أن حقل &quot;CPU<span class="latin-unit" dir="ltr">(s)</span>&quot; يعنيه. لكن ذلك الحقل يدل فعلًا على عدد الـ cores <strong>الفائقة الـ threads</strong> (المنطقية)، لا عدد الـ cores الفيزيائية. ويتيح تعدد الـ threads الفائق، أو تعدد الـ threads المتزامن <span class="latin-unit" dir="ltr">(SMT)</span>، المعالجة الكفؤة لـ threads متعددة على core واحدة. ومع أن تعدد الـ threads الفائق قد يقلل زمن التشغيل الكلي لـ program، فإن الأداء على الـ cores الفائقة الـ threads لا يتوسع بالمعدل نفسه الذي يتوسع به على الـ cores الفيزيائية. لكن إذا خملت مهمة ما (مثلًا بسبب <a href="https://diveintosystems.org/book/C5-Arch/pipelining_advanced.html#_pipelining_hazards_control_hazards">خطر تحكم</a>)، تستطيع مهمة أخرى استخدام الـ core. وباختصار، أُدخل تعدد الـ threads الفائق لتحسين <em>throughput الـ processes</em> (التي تقيس عدد العمليات التي تكتمل في وحدة زمنية معينة) بدلًا من <em>تسريع الـ process</em> (الذي يقيس مقدار التحسن في زمن تشغيل عملية فردية). وسيركّز كثير من مناقشتنا للأداء في الفصل القادم على التسريع.</p>
 <p>cores الأداء وcores الكفاءة</p>
-<p>في بعض المعماريات الأحدث (مثل معالجات Intel من الجيل الثاني عشر وما بعده)، يعطي ضرب عدد المقابس في أعداد الـ cores وthreads العتاد عددًا مختلفًا (أصغر عادةً) من المعروض في حقل &quot;CPU(s)&quot;. فما الذي يجري؟ تكمن الإجابة في المعماريات غير المتجانسة الجديدة التي تطوّرها شركات تصنيع الشرائح. فمثلًا، بدءًا من معالجاتها من الجيل الثاني عشر، قدّمت Intel معمارية تتألف من مزيج من cores «الأداء» (<strong>P-cores</strong>) وcores «الكفاءة» (<strong>E-cores</strong>). وهدف هذا التصميم الهجين تفويض المهام الخلفية الأصغر إلى cores E الأصغر قليلة الاستهلاك للطاقة، وتحرير cores P الأكبر كثيفة الاستهلاك للمهام الحسابية. ويقود مبدأ مشابه تصميم معمارية big.LITTLE المتنقلة الأسبق التي قدّمتها Arm. وفي المعماريات غير المتجانسة، تُظهر المخرجات الافتراضية لـ <code>lscpu</code> cores P المتاحة فقط؛ ويمكن عادةً حساب عدد cores E بطرح عدد cores P من إجمالي الـ cores المعروض في حقل &quot;CPU(s)&quot;. واستدعاء الأمر <code>lscpu</code> بعلميه <code>--all</code> و<code>--extended</code> سيعرض خريطة كاملة لـ cores P وE في النظام، حيث يمكن تمييز core E بسرعات معالجها الأدنى.</p>
+<p>في بعض المعماريات الأحدث (مثل معالجات Intel من الجيل الثاني عشر وما بعده)، يعطي ضرب عدد المقابس في أعداد الـ cores وthreads العتاد عددًا مختلفًا (أصغر عادةً) من المعروض في حقل &quot;CPU<span class="latin-unit" dir="ltr">(s)</span>&quot;. فما الذي يجري؟ تكمن الإجابة في المعماريات غير المتجانسة الجديدة التي تطوّرها شركات تصنيع الشرائح. فمثلًا، بدءًا من معالجاتها من الجيل الثاني عشر، قدّمت Intel معمارية تتألف من مزيج من cores «الأداء» (<strong>P-cores</strong>) وcores «الكفاءة» (<strong>E-cores</strong>). وهدف هذا التصميم الهجين تفويض المهام الخلفية الأصغر إلى cores E الأصغر قليلة الاستهلاك للطاقة، وتحرير cores P الأكبر كثيفة الاستهلاك للمهام الحسابية. ويقود مبدأ مشابه تصميم معمارية big.LITTLE المتنقلة الأسبق التي قدّمتها Arm. وفي المعماريات غير المتجانسة، تُظهر المخرجات الافتراضية لـ <code>lscpu</code> cores P المتاحة فقط؛ ويمكن عادةً حساب عدد cores E بطرح عدد cores P من إجمالي الـ cores المعروض في حقل &quot;CPU<span class="latin-unit" dir="ltr">(s)</span>&quot;. واستدعاء الأمر <code>lscpu</code> بعلميه <code>--all</code> و<code>--extended</code> سيعرض خريطة كاملة لـ cores P وE في النظام، حيث يمكن تمييز core E بسرعات معالجها الأدنى.</p>
 <p>أُنشئت معظم اللغات الشائعة التي يعرفها المبرمجون اليوم قبل عصر تعدد الـ cores. ونتيجة لذلك، لا تستطيع لغات كثيرة استخدام المعالجات متعددة الـ cores <em>ضمنيًا</em> (أو تلقائيًا) لتسريع execution <strong>program (البرنامج)</strong>. بل يجب على المبرمجين كتابة برمجيات تحديدًا للاستفادة من الـ cores المتعددة في النظام.</p>
 <h3 id="1411-the-impact-of-multicore-systems-on-process-execution-1411-أثر-الأنظمة-متعددة-الأنوية-في-تنفيذ-العمليات" dir="ltr">14.1.1. The Impact of Multicore Systems on Process Execution <bdi dir="rtl">(14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات) <span class="content-anchor" id="_the_impact_of_multicore_systems_on_process_execution"></span></bdi></h3>
 <p>تذكّر أن <a href="https://diveintosystems.org/book/C13-OS/processes.html#_processes"><strong>الـ process</strong></a> يمكن التفكير فيها كتجريد لـ program عامل. وتنفّذ كل process في فضاء عنوانها الافتراضي الخاص. ويجدول نظام التشغيل الـ processes للـ execution على المعالج؛ ويحدث <strong>تبديل السياق</strong> عندما يغيّر المعالج الـ process التي ينفّذها حاليًا.</p>
@@ -527,7 +527,7 @@ array before <span class="hljs-built_in">sort</span>:
 result after <span class="hljs-built_in">sort</span>:
 1 3 3 3 4 5 5 5 7 7 7 8 8 8 8
 </code></pre>
-<p>والمُعامِل الثاني لهذا الـ program هو علم <em>الإسهاب</em> (verbose) الذي يدل على ما إذا كان الـ program يطبع مخرجات. وهذا خيار مفيد للمصفوفات الأكبر التي قد نريد تشغيل الـ program عليها من دون بالضرورة طباعة المخرجات.</p>
+<p>والمُعامِل الثاني لهذا الـ program هو علم <em>الإسهاب</em> <span class="latin-unit" dir="ltr">(verbose)</span> الذي يدل على ما إذا كان الـ program يطبع مخرجات. وهذا خيار مفيد للمصفوفات الأكبر التي قد نريد تشغيل الـ program عليها من دون بالضرورة طباعة المخرجات.</p>
 <h3 id="parallelizing-countelems-an-initial-attempt-جعل-countelems-متوازية-محاولة-أولية" dir="ltr">Parallelizing countElems: An Initial Attempt <bdi dir="rtl">(جعل countElems متوازية: محاولة أولية)</bdi></h3>
 <p>يتألف CountSort من خطوتين رئيسيتين، تستفيد كل منهما من جعلها متوازية. وفي ما تبقى من الفصل، نركّز أساسًا على جعل الخطوة 1، أي الـ function <code>countElems</code>، متوازية. وتُترك موازاة الـ function <code>writeArray</code> تمرينًا للقارئ.</p>
 <p>ويوضح مقطع الـ code التالي محاولة أولى لإنشاء function <code>countElems</code> بـ threads. وقد حُذفت أجزاء من الـ code (تحليل الوسائط ومعالجة الأخطاء) في هذا المثال للإيجاز، لكن الـ code المصدرية الكاملة يمكن تنزيلها من هنا (<a href="https://diveintosystems.org/book/C14-SharedMemory/_attachments/countElems_p.c">countElems_p.c</a>). وفي الـ code التالية، يحاول كل thread إحصاء تكرار عناصر المصفوفة في مكوّنه المسند من المصفوفة العامة ويحدّث مصفوفة عدّ عامة بالأعداد المكتشفة:</p>
@@ -1391,7 +1391,7 @@ Time <span class="hljs-keyword">for</span> Step 1 is 0.107649 s
 <p>لنفترض أن الـ value الأولية لـ <code>g</code> هي 10، والقيمتين الأوليتين لـ <code>x</code> و<code>y</code> كلتاهما 0. ما الـ value النهائية لـ <code>y</code> في نهاية هذا التسلسل من الـ processes؟ من دون تماسك الـ memory المؤقتة، يصعب جدًا الإجابة عن هذا السؤال، بما أن هناك ثلاث values مخزَّنة لـ <code>g</code> على الأقل: واحدة في memory L1 المؤقتة للـ core 0، وواحدة في memory L1 المؤقتة للـ core 1، ونسخة منفصلة من <code>g</code> مخزَّنة في memory L2 المشتركة. <span class="content-anchor" id="TabCache"></span></p>
 <p><img src="/arabic-cs-library/images/dive-into-systems/c14-sharedmemory-1-mc-cache-example.webp" alt="تحديث مشكلل للذاكرات المؤقتة" id="FigMCCacheExample"> الشكل 2. تحديث مشكلل للذاكرات المؤقتة التي لا تستخدم تماسك الـ memory المؤقتة</p>
 <p>ويعرض <a href="#FigMCCacheExample">الشكل 2</a> نتيجة خاطئة ممكنة بعد اكتمال تسلسل الـ processes في <a href="#TabCache">الجدول 1</a>. لنفترض أن ذاكرات L1 المؤقتة تنفّذ سياسة الكتابة المرتجعة. فعندما يكتب الـ thread المنفّذ على الـ core 0 الـ value 5 في <code>g</code>، لا يحدّث إلا value <code>g</code> في memory L1 المؤقتة للـ core 0. وتبقى value <code>g</code> في memory L1 المؤقتة للـ core 1 مساوية 10، وكذلك النسخة في memory L2 المشتركة. وحتى لو نُفّذت سياسة الكتابة المباشرة، فلا ضمان أن تُحدَّث نسخة <code>g</code> المخزَّنة في memory L1 المؤقتة للـ core 1! وفي هذه الحالة، ستكون الـ value النهائية لـ <code>y</code> هي <code>60</code>.</p>
-<p>وتُبطل استراتيجية تماسك الـ memory المؤقتة النسخ المخزَّنة مؤقتًا للقيم المشتركة في الذاكرات المؤقتة الأخرى أو تحدّثها عندما تُجرى كتابة في الـ value المشتركة في memory مؤقتة واحدة. وبروتوكول <a href="https://diveintosystems.org/book/C11-MemHierarchy/coherency.html#_the_msi_protocol">المعدَّلة المشتركة غير الصالحة (MSI)</a> (المناقش بالتفصيل في <a href="https://diveintosystems.org/book/C11-MemHierarchy/coherency.html#_the_msi_protocol">الفصل 11.6</a>) مثال على بروتوكول تماسك memory مؤقتة بالإبطال.</p>
+<p>وتُبطل استراتيجية تماسك الـ memory المؤقتة النسخ المخزَّنة مؤقتًا للقيم المشتركة في الذاكرات المؤقتة الأخرى أو تحدّثها عندما تُجرى كتابة في الـ value المشتركة في memory مؤقتة واحدة. وبروتوكول <a href="https://diveintosystems.org/book/C11-MemHierarchy/coherency.html#_the_msi_protocol">المعدَّلة المشتركة غير الصالحة <span class="latin-unit" dir="ltr">(MSI)</span></a> (المناقش بالتفصيل في <a href="https://diveintosystems.org/book/C11-MemHierarchy/coherency.html#_the_msi_protocol">الفصل 11.6</a>) مثال على بروتوكول تماسك memory مؤقتة بالإبطال.</p>
 <p>ومن التقنيات الشائعة لـ execution MSI التجسّس. وتتجنّس <strong>snoopy cache (الذاكرة المؤقتة المتجسّسة)</strong> كهذه على ناقل الـ memory بحثًا عن إشارات كتابة محتملة. وإذا اكتشفت الـ memory المؤقتة المتجسّسة كتابة في كتلة memory مؤقتة مشتركة، أُبطلت سطرها الحاوي تلك الكتلة. والنتيجة النهائية أن النسخة الصالحة الوحيدة من الكتلة تكون في الـ memory المؤقتة التي كُتب فيها، بينما تُوسم <em>جميع النسخ الأخرى</em> من الكتلة في الذاكرات المؤقتة الأخرى غير صالحة.</p>
 <p>ومن شأن استخدام بروتوكول MSI مع التجسّس أن يعطي الإسناد النهائي الصحيح للـ value <code>30</code> إلى الـ variable <code>y</code> في المثال السابق.</p>
 <h3 id="1452-false-sharing-1452-المشاركة-الزائفة" dir="ltr">14.5.2. False Sharing <bdi dir="rtl">(14.5.2. المشاركة الزائفة) <span class="content-anchor" id="_false_sharing"></span></bdi></h3>
@@ -1699,12 +1699,12 @@ contents of counts array:
 <p>الفكرة الأساسية من هذا القسم هي أنه ينبغي دائمًا الاطلاع على <a href="http://pubs.opengroup.org/onlinepubs/009695399/functions/xsh_chap02_09.html">قائمة الـ functions غير الآمنة للـ threads في C</a> عند كتابة تطبيقات متعددة الـ threads. فهذا يمكن أن يوفّر على المبرمج كثيرًا من الألم والإحباط عند كتابة تطبيقات الـ threads وتصحيح أخطائها.</p>
 <p>حتى الآن، قدّمنا البرمجة بالـ memory المشتركة باستخدام threads POSIX. ومع أن Pthreads ممتازة للتطبيقات البسيطة، إلا أنها تصبح صعبة الاستخدام بشكل متزايد كلما أصبحت الـ programs نفسها أكثر تعقيدًا. وتمثل threads POSIX مثالًا على <strong>البرمجة التوازية الصريحة</strong> للـ threads، إذ تلزم المبرمج بتحديد بدقة ما يجب أن ينفّذه كل thread ومتى يبدأ كل thread ومتى يتوقف.</p>
 <p>مع Pthreads، قد يكون من الصعب أيضًا إضافة التوازي <em>تدريجيًا</em> إلى program تتابعي موجود. أي أنه يلزم إعادة كتابة الـ program بالكامل غالبًا لاستخدام الـ threads، وهو ما ليس مرغوبًا غالبًا عند محاولة موازاة قاعدة code كبيرة موجودة.</p>
-<p>تنفّذ مكتبة Open Multiprocessing (OpenMP) بديلًا <em>ضمنيًا</em> لـ Pthreads. وOpenMP مدمجة في GCC وغيرها من المترجمات الشائعة مثل LLVM وClang، ويمكن استخدامها مع لغات البرمجة C وC++ وFortran. ومن ميزة أساسية لـ OpenMP أنها تمكن المبرمجين من موازاة مكوّنات code C موجودة وتتابعة بإضافة <strong>pragmas (توجيهات)</strong> (وهي توجيهات مترجم خاصة) إلى أجزاء من الـ code. وتبدأ التوجيهات الخاصة بـ OpenMP بـ<code>#pragma omp</code>.</p>
+<p>تنفّذ مكتبة Open Multiprocessing <span class="latin-unit" dir="ltr">(OpenMP)</span> بديلًا <em>ضمنيًا</em> لـ Pthreads. وOpenMP مدمجة في GCC وغيرها من المترجمات الشائعة مثل LLVM وClang، ويمكن استخدامها مع لغات البرمجة C وC++ وFortran. ومن ميزة أساسية لـ OpenMP أنها تمكن المبرمجين من موازاة مكوّنات code C موجودة وتتابعة بإضافة <strong>pragmas (توجيهات)</strong> (وهي توجيهات مترجم خاصة) إلى أجزاء من الـ code. وتبدأ التوجيهات الخاصة بـ OpenMP بـ<code>#pragma omp</code>.</p>
 <p>التغطية التفصيلية لـ OpenMP خارج نطاق هذا الكتاب، لكننا نغطي بعض التوجيهات الشائعة، ونُظهر كيف يمكن استخدام عدة منها في سياق بعض التطبيقات النموذجية.</p>
-<h3 id="1471-common-pragmas-1471-التوجيهات-الشائعة-pragmas">14.7.1. Common Pragmas (14.7.1. التوجيهات الشائعة (pragmas)) <span class="content-anchor" id="_common_pragmas"></span></h3>
+<h3 id="1471-common-pragmas-1471-التوجيهات-الشائعة-pragmas">14.7.1. Common Pragmas (14.7.1. التوجيهات الشائعة <span class="latin-unit" dir="ltr">(pragmas)</span>) <span class="content-anchor" id="_common_pragmas"></span></h3>
 <p>وإليكم بعض التوجيهات الأكثر استخدامًا في programs OpenMP:</p>
 <p><code>#pragma omp parallel</code></p>
-<p>ينشئ هذا التوجيه فريقًا من الـ threads ويُكلِّف كل thread بتشغيل code نطاقه (وهي عادة نداء دالة) على كل thread. ونداء هذا التوجيه يعادل عادةً نداء زوج الدالتين <code>pthread_create</code> و<code>pthread_join</code> <a href="https://diveintosystems.org/book/C14-SharedMemory/posix.html#_creating_and_joining_threads">الذي ناقشناه في مناقشتنا الأصلية لـ Pthreads</a>. وقد يحتوي التوجيه على عدد من العبارات (clauses)، بما في ذلك ما يلي:</p>
+<p>ينشئ هذا التوجيه فريقًا من الـ threads ويُكلِّف كل thread بتشغيل code نطاقه (وهي عادة نداء دالة) على كل thread. ونداء هذا التوجيه يعادل عادةً نداء زوج الدالتين <code>pthread_create</code> و<code>pthread_join</code> <a href="https://diveintosystems.org/book/C14-SharedMemory/posix.html#_creating_and_joining_threads">الذي ناقشناه في مناقشتنا الأصلية لـ Pthreads</a>. وقد يحتوي التوجيه على عدد من العبارات <span class="latin-unit" dir="ltr">(clauses)</span>، بما في ذلك ما يلي:</p>
 <ul>
 <li><code>num_threads</code> يحدد عدد الـ threads المراد إنشاؤها.</li>
 <li><code>private</code> قائمة من الـ variables التي ينبغي أن تكون خاصة (أو محلية) بكل thread. ويمكن أيضًا إعلان الـ variables التي ينبغي أن تكون خاصة بخيط داخل نطاق التوجيه (انظر أدناه لمثال). ويحصل كل thread على نسخته الخاصة من كل variable.</li>
@@ -1712,7 +1712,7 @@ contents of counts array:
 <li><code>default</code> يشير إلى ما إذا كان تحديد الـ variables التي ينبغي أن تكون مشتركة متروكًا للمترجم. وفي معظم الحالات، نريد استخدام <code>default(none)</code> وتحديد صراحةً أي الـ variables ينبغي أن تكون مشتركة وأيّها ينبغي أن يكون خاصًا.</li>
 </ul>
 <p><code>#pragma omp for</code></p>
-<p>يحدد أن ينفّذ كل thread مجموعة جزئية من تكرارات loop <code>for</code>. ومع أن جدولة الـ loops متروكة للنظام، فالافتراض عادةً هو طريقة «التقطيع» (chunking) التي ناقشناها أولًا في <a href="https://diveintosystems.org/book/C14-SharedMemory/posix.html#_revisiting_scalar_multiplication">مثال الضرب القياسي</a>. وهذا شكل <em>ثابت</em> من الجدولة: يحصل كل thread على كتلة مُسندة إليه، ثم يعالج التكرارات في كتلته. غير أن OpenMP يجعل الجدولة <em>الديناميكية</em> أيضًا سهلة. وفي الجدولة الديناميكية، يحصل كل thread على عدد من التكرارات، ويطلب مجموعة جديدة عند إتمام معالجة تكراراته. ويمكن ضبط سياسة الجدولة باستخدام العبارة التالية:</p>
+<p>يحدد أن ينفّذ كل thread مجموعة جزئية من تكرارات loop <code>for</code>. ومع أن جدولة الـ loops متروكة للنظام، فالافتراض عادةً هو طريقة «التقطيع» <span class="latin-unit" dir="ltr">(chunking)</span> التي ناقشناها أولًا في <a href="https://diveintosystems.org/book/C14-SharedMemory/posix.html#_revisiting_scalar_multiplication">مثال الضرب القياسي</a>. وهذا شكل <em>ثابت</em> من الجدولة: يحصل كل thread على كتلة مُسندة إليه، ثم يعالج التكرارات في كتلته. غير أن OpenMP يجعل الجدولة <em>الديناميكية</em> أيضًا سهلة. وفي الجدولة الديناميكية، يحصل كل thread على عدد من التكرارات، ويطلب مجموعة جديدة عند إتمام معالجة تكراراته. ويمكن ضبط سياسة الجدولة باستخدام العبارة التالية:</p>
 <ul>
 <li><code>schedule(dynamic)</code>: يحدد أنه ينبغي استخدام شكل <em>ديناميكي</em> من الجدولة. ومع أن هذا مفيد في بعض الحالات، فإن الشكل الثابت (الافتراضي) من الجدولة عادةً أسرع.</li>
 </ul>
@@ -1909,7 +1909,7 @@ Run Time <span class="hljs-keyword">for</span> Phase 1 is 0.068749
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1917,8 +1917,8 @@ Run Time <span class="hljs-keyword">for</span> Phase 1 is 0.068749
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

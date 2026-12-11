@@ -50,34 +50,34 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C9YbgqDt.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DN958C1O.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.BynddOJY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CxzyyO8S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/8Wuf4E2O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cx8WYaLP.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Bfud72tB.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CPKLne4h.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CirYHtlV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DJeb5mGT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-wXQOm1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cfhdf2yr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DJ3P3Oe8.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtGFKkYN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.ByFAetNF.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CbEgGHip.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CbvXN9V5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C_t2pW4M.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ChsiK-0b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAqGwZIY.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CZ8GKOz8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Chapter 20 Paging: Smaller Tables (الفصل 20: الترقيم الصفحي: جداول أصغر) — الترقيم الصفحي: جداول أصغر"/><!----><title>Chapter 20 Paging: Smaller Tables (الفصل 20: الترقيم الصفحي: جداول أصغر) | أنظمة التشغيل: ثلاث قطع سهلة</title>
-		<link href="../../../../_app/immutable/assets/0.BzGa4QIa.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.BKj4i8kZ.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -111,7 +111,7 @@
  Seg                   VPN                                Offset
 </code></pre>
 <p>في الـ <strong>hardware (العتاد)</strong>، افترض أن هناك ثلاث أزواج قاعدة/حدود، واحدًا لكل من الشيفرة والكومة والمكدّس. وعند تشغيل process ما، يحمل سجل القاعدة لكل من هذه المقاطع العنوان المادي لجدول صفحات خطي يخص ذلك المقطع؛ وبذلك يكون لكل عملية في النظام ثلاثة جداول صفحات مرتبطة بها. وعند <strong>context switch (تبديل السياق)</strong>، يجب تغيير هذه الـ <strong>registers (السجلات)</strong> لتعكس موضع جداول الصفحات الخاصة بالعملية الجاري تشغيلها حديثًا.</p>
-<p>وعند إخفاق TLB (بافتراض TLB يُدار بالعتاد، أي أن العتاد مسؤول عن معالجة إخفاقات TLB)، يستخدم العتاد بتات المقطع (SN) ليحدّد زوج القاعدة والحدود الذي سيستعمله. ثم يأخذ العتاد العنوان المادي الموجود فيه ويدمجه مع رقم الصفحة الافتراضية كما يلي لتكوين عنوان مدخل جدول الصفحات (PTE):</p>
+<p>وعند إخفاق TLB (بافتراض TLB يُدار بالعتاد، أي أن العتاد مسؤول عن معالجة إخفاقات TLB)، يستخدم العتاد بتات المقطع <span class="latin-unit" dir="ltr">(SN)</span> ليحدّد زوج القاعدة والحدود الذي سيستعمله. ثم يأخذ العتاد العنوان المادي الموجود فيه ويدمجه مع رقم الصفحة الافتراضية كما يلي لتكوين عنوان مدخل جدول الصفحات <span class="latin-unit" dir="ltr">(PTE)</span>:</p>
 <pre><code>SN           = (VirtualAddress &amp; SEG_MASK) &gt;&gt; SN_SHIFT
 VPN          = (VirtualAddress &amp; VPN_MASK) &gt;&gt; VPN_SHIFT
 AddressOfPTE = Base[SN] + (VPN * sizeof(PTE))
@@ -129,7 +129,7 @@ AddressOfPTE = Base[SN] + (VPN * sizeof(PTE))
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-smalltables-3.png" alt="الشكل 20.3"></p>
 <span class="content-anchor" id="Fig20.3"></span><p id="fig-20-3"><strong>الشكل 20.3:</strong> جدول صفحات خطي (يسارًا) وجدول متعدد المستويات (يمينًا)</p>
 <p>يعرض الشكل 20.3 مثالًا. على يسار الشكل الجدول الخطي الكلاسيكي؛ ومع أن معظم المناطق الوسطى من فضاء العناوين غير صالحة، فإننا ما نزال نطالب بتخصيص مساحة جدول صفحات لتلك المناطق (أي لصفحتي الجدول الوسطيين). وعلى اليمين جدول صفحات متعدد المستويات. يعلّم دليل الصفحات صفحتين فقط من جدول الصفحات بأنهما صالحتان (الأولى والأخيرة)؛ وبذلك تبقى في الذاكرة صفحتان فقط من الجدول. وهكذا ترى إحدى طرق تصوّر ما يفعله الجدول متعدد المستويات: إنه فقط يُذيب أجزاءً من الجدول الخطي (فيتيح تلك الأطر لاستخدامات أخرى)، ويدير تعقّب صفحات الجدول المخصَّصة بواسطة دليل الصفحات.</p>
-<p>يحتوي دليل الصفحات، في جدول بسيط من مستويين، على مدخل واحد لكل صفحة من جدول الصفحات. ويتكوّن من عدد من <strong>page directory entries (PDE) (مداخل دليل الصفحات)</strong>. ومدخل دليل الصفحات (بحدّة دنيا) فيه بت صلاحية ورقم إطار مادي (PFN)، مثل مدخل جدول الصفحات. غير أن معنى بت الصلاحية هذا مختلف قليلًا، كما أشرنا سابقًا: فإذا كان مدخل الدليل صالحًا، فمعناه أن واحدة على الأقل من صفحات جدول الصفحات التي يشير إليها هذا المدخل (عبر رقم الإطار المادي) صالحة، أي أن بت الصلاحية في مدخل واحد على الأقل من مداخل تلك الصفحة التي يشير إليها المدخل مضبوط إلى واحد. أما إن كان مدخل الدليل غير صالح (أي مساويًا للصفر)، فبقية المدخل غير معرّفة.</p>
+<p>يحتوي دليل الصفحات، في جدول بسيط من مستويين، على مدخل واحد لكل صفحة من جدول الصفحات. ويتكوّن من عدد من <strong>page directory entries <span class="latin-unit" dir="ltr">(PDE)</span> (مداخل دليل الصفحات)</strong>. ومدخل دليل الصفحات (بحدّة دنيا) فيه بت صلاحية ورقم إطار مادي <span class="latin-unit" dir="ltr">(PFN)</span>، مثل مدخل جدول الصفحات. غير أن معنى بت الصلاحية هذا مختلف قليلًا، كما أشرنا سابقًا: فإذا كان مدخل الدليل صالحًا، فمعناه أن واحدة على الأقل من صفحات جدول الصفحات التي يشير إليها هذا المدخل (عبر رقم الإطار المادي) صالحة، أي أن بت الصلاحية في مدخل واحد على الأقل من مداخل تلك الصفحة التي يشير إليها المدخل مضبوط إلى واحد. أما إن كان مدخل الدليل غير صالح (أي مساويًا للصفر)، فبقية المدخل غير معرّفة.</p>
 <p>لجداول الصفحات متعددة المستويات مزايا واضحة على المقاربات التي رأيناها حتى الآن. أولًا، وربما الأكثر وضوحًا، لا يخصّص الجدول متعدد المستويات مساحة لجدول الصفحات إلا بمقدار ما تستخدمه فعليًا من فضاء العناوين؛ ولذلك فهو مضغوط عمومًا ويدعم فضاءات عناوين متناثرة.</p>
 <p>وثانيًا، إن بُني بعناية، فإن كل جزء من جدول الصفحات يتّسع بأناقة داخل صفحة واحدة، مما يسهّل إدارة الذاكرة؛ فيستطيع نظام التشغيل ببساطة أن يقتنص الصفحة الحرة التالية حين يحتاج إلى تخصيص صفحة لجدول الصفحات أو تنميتها. قارن ذلك بجدول صفحات خطي بسيط (غير مُصفّح)<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>، وهو مجرد مصفوفة من مداخل جدول الصفحات مفهرسة برقم الصفحة الافتراضية؛ وبهذه البنية، يجب أن يقيم الجدول الخطي كله متصلًا في الـ <strong>physical memory (الذاكرة المادية)</strong>. وبالنسبة لجدول صفحات كبير (قل 4 م.ب)، قد يكون العثور على كتلة متصلة بهذا الحجم من الذاكرة المادية الحرة غير المستخدمة تحديًا حقيقيًا. أما مع بنية متعددة المستويات، فنضيف مستوى من التوسّط عبر دليل الصفحات، الذي يشير إلى أجزاء من جدول الصفحات؛ وهذا التوسّط يتيح لنا وضع صفحات جدول الصفحات حيث نشاء في الذاكرة المادية.</p>
 <blockquote>
@@ -150,7 +150,7 @@ AddressOfPTE = Base[SN] + (VPN * sizeof(PTE))
 VPN                                offset
 Page Directory Index
 </code></pre>
-<p>حالما نستخرج فهرس دليل الصفحات (ويُختصر PDIndex) من رقم الصفحة الافتراضية، يمكننا استخدامه لإيجاد عنوان مدخل دليل الصفحات (PDE) بحساب بسيط:</p>
+<p>حالما نستخرج فهرس دليل الصفحات (ويُختصر PDIndex) من رقم الصفحة الافتراضية، يمكننا استخدامه لإيجاد عنوان مدخل دليل الصفحات <span class="latin-unit" dir="ltr">(PDE)</span> بحساب بسيط:</p>
 <pre><code>PDEAddr = PageDirBase + (PDIndex * sizeof(PDE))
 </code></pre>
 <p>وينتج عن ذلك دليل الصفحات لدينا، ونفحصه الآن لنتقدّم أكثر في ترجمتنا.</p>
@@ -196,7 +196,7 @@ Page Directory Index  Page Table Index
 VPN                                         offset
 PD Index 0  PD Index 1  Page Table Index
 </code></pre>
-<p>والآن، عند الفهرسة في دليل الصفحات الأعلى، نستخدم أعلى بتات العنوان الافتراضي (PD Index 0 في المخطط)؛ ويمكن استخدام هذا الفهرس لجلب مدخل دليل الصفحات من دليل الصفحات الأعلى. وإن كان صالحًا، يُستشار المستوى الثاني من دليل الصفحات بدمج رقم الإطار المادي من مدخل المستوى الأعلى مع الجزء التالي من رقم الصفحة الافتراضية (PD Index 1). وأخيرًا، إن كان صالحًا، يمكن تكوين عنوان مدخل جدول الصفحات باستخدام فهرس جدول الصفحات مع العنوان من مدخل المستوى الثاني. يا للهول! كل هذا العمل، وكل ذلك لمجرد البحث عن شيء في جدول متعدد المستويات.</p>
+<p>والآن، عند الفهرسة في دليل الصفحات الأعلى، نستخدم أعلى بتات العنوان الافتراضي (PD Index 0 في المخطط)؛ ويمكن استخدام هذا الفهرس لجلب مدخل دليل الصفحات من دليل الصفحات الأعلى. وإن كان صالحًا، يُستشار المستوى الثاني من دليل الصفحات بدمج رقم الإطار المادي من مدخل المستوى الأعلى مع الجزء التالي من رقم الصفحة الافتراضية <span class="latin-unit" dir="ltr">(PD Index 1)</span>. وأخيرًا، إن كان صالحًا، يمكن تكوين عنوان مدخل جدول الصفحات باستخدام فهرس جدول الصفحات مع العنوان من مدخل المستوى الثاني. يا للهول! كل هذا العمل، وكل ذلك لمجرد البحث عن شيء في جدول متعدد المستويات.</p>
 <h3 id="the-translation-process-remember-the-tlb-عملية-الترجمة-تذكر-tlb" dir="ltr">The Translation Process: Remember the TLB <bdi dir="rtl">(عملية الترجمة: تذكّر TLB)</bdi></h3>
 <p>لتلخيص عملية ترجمة العناوين كاملة باستخدام جدول صفحات من مستويين، نعرض مسار التحكّم مرة أخرى في صورة <strong>algorithm (الخوارزمية)</strong> (الشكل 20.6). ويُظهر الشكل ما يحدث في العتاد (بافتراض TLB يُدار بالعتاد) عند كل مرجع إلى الذاكرة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-smalltables-6.png" alt="الشكل 20.6"></p>
@@ -230,7 +230,7 @@ PD Index 0  PD Index 1  Page Table Index
 <blockquote>
 <p>[M07] «Multics: History» متاح على: http://www.multicians.org/history.html. يقدّم هذا الموقع المذهل قدرًا هائلًا من تاريخ نظام مولتكس، وهو بلا شك أحد أكثر الأنظمة تأثيرًا في تاريخ أنظمة التشغيل. ومن الاقتباس الوارد فيه: «أسهم جاك دينيس من MIT بأفكار معمارية مؤثرة في بدايات مولتكس، ولا سيما فكرة دمج الترقيم الصفحي والتقطيع.» (من القسم 1.2.1)</p>
 </blockquote>
-<h2 id="homework-simulation-الواجب-محاكاة" dir="ltr">Homework (Simulation) <bdi dir="rtl">(الواجب: محاكاة)</bdi></h2>
+<h2 id="homework-simulation-الواجب-محاكاة" dir="ltr">Homework <span class="latin-unit" dir="ltr">(Simulation)</span> <bdi dir="rtl">(الواجب: محاكاة)</bdi></h2>
 <p>يختبر هذا الواجب الصغير الممتع فهمك لكيفية عمل جدول صفحات متعدد المستويات. ونعم، ثمة جدل حول استخدام كلمة «ممتع» في الجملة السابقة. ويُسمّى البرنامج، ربما بلا مفاجأة: paging-multilevel-translate.py؛ انظر README للتفاصيل.</p>
 <h2 id="questions-الأسئلة" dir="ltr">Questions <bdi dir="rtl">(الأسئلة)</bdi></h2>
 <ol>
@@ -253,7 +253,7 @@ PD Index 0  PD Index 1  Page Table Index
 			
 			<script>
 				{
-					__sveltekit_19okjme = {
+					__sveltekit_tesno1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -261,8 +261,8 @@ PD Index 0  PD Index 1  Page Table Index
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C9YbgqDt.js"),
-						import("../../../../_app/immutable/entry/app.Bfud72tB.js")
+						import("../../../../_app/immutable/entry/start.BynddOJY.js"),
+						import("../../../../_app/immutable/entry/app.CPKLne4h.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
