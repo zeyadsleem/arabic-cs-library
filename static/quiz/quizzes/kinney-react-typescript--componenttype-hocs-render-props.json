@@ -1,0 +1,71 @@
+{
+  "id": "kinney/react-typescript/componenttype-hocs-render-props",
+  "title": "ComponentType, HOCs, and Render Props (ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمثّل ComponentType في React مع TypeScript؟",
+      "options": [
+        "أي دالة خطّاف مخصّص في React",
+        "أي مكوّن React صالح",
+        "نوع خصائص المكوّن بعد التحقّق",
+        "مكوّنات الأصناف وحدها دون الدالية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ComponentType هو نوع أدوات في React مع TypeScript يمثّل أي مكوّن React صالح»"
+    },
+    {
+      "id": "union",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من أي نوعين يتركّب ComponentType؟",
+      "options": [
+        "المكوّن والخطّاف",
+        "العنصر والمكوّن",
+        "الصنف والدالة",
+        "الخصائص والحالة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«type ComponentType<P = {}> = ComponentClass<P> | FunctionComponent<P>;»"
+    },
+    {
+      "id": "hoc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي فائدة من استخدامه في المكوّنات ذات الرتبة العليا؟",
+      "options": [
+        "أنها تعمل مع النوعين",
+        "أنها تُلغي الحاجة إلى الخصائص",
+        "أنها تسرّع تصيير المكوّنات",
+        "أنها تحوّل الأصناف إلى دوالّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بناء مكوّنات ذات رتبة عليا تعمل مع المكوّنات الدالية والصنفية»"
+    },
+    {
+      "id": "reorganized",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا حدث لهذا المحتوى؟",
+      "options": [
+        "حُذف لأنه أصبح قديماً",
+        "دُمج في فصل البرمجيات الوسيطة",
+        "نُقل إلى مستودع آخر",
+        "قُسِّم إلى أدلّة متخصّصة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«قُسِّم هذا المحتوى إلى أدلّة متخصّصة لزيادة التركيز والوضوح»"
+    }
+  ]
+}
