@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.»"
+      "explanation": "«يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أدوات)** داخل HTML لديك.»"
     },
     {
       "id": "lsl-leading",

@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/range-and-maps",
-  "title": "المرور على القطاعات والقوائم",
+  "title": "Ranges, Slices and Maps (المرور على القطاعات والقوائم)",
   "version": 1,
   "questions": [
     {

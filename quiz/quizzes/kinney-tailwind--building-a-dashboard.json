@@ -1,13 +1,13 @@
 {
   "id": "kinney/tailwind/building-a-dashboard",
-  "title": "Building a Dashboard (بناء لوحة معلومات)",
+  "title": "Building a Dashboard (بناء لوحة تحكم)",
   "version": 1,
   "questions": [
     {
       "id": "bdash-parts",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ما مكوّنات لوحة المعلومات؟",
+      "prompt": "ما مكوّنات لوحة التحكم؟",
       "options": [
         "قائمة إشعارات وتذييل وقائمة جانبية بلا محتوى رئيسي في الوسط",
         "ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات",
@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«لدينا **dashboard (لوحة معلومات)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا.»"
+      "explanation": "«لدينا **dashboard (لوحة التحكم)** فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا.»"
     },
     {
       "id": "bdash-areas",

@@ -1,13 +1,13 @@
 {
   "id": "kinney/tailwind/state-variants",
-  "title": "State Variants (تنويعات الحالة)",
+  "title": "State Variants (مُبدّلات الحالة)",
   "version": 1,
   "questions": [
     {
       "id": "sv-what",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "على ماذا تعتمد تنويعات الحالة؟",
+      "prompt": "على ماذا تعتمد مُبدّلات الحالة؟",
       "options": [
         "حالة العنصر أو سياقه",
         "نوع المتصفح",
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«تطبّق **state variants (تنويعات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه.»"
+      "explanation": "«تطبّق **state variants (مُبدّلات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه.»"
     },
     {
       "id": "sv-diff",

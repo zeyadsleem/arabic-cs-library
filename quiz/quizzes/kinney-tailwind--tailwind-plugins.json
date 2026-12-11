@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«[`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج»"
+      "explanation": "«[`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (إضافة)** يوفّر أنماطًا افتراضية للنماذج وحقول الإدخال»"
     },
     {
       "id": "tp-typo",

@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/documentation",
-  "title": "التوثيق الرسمي: كيف تقرأه",
+  "title": "Exploring Go documentation (التوثيق الرسمي: كيف تقرأه)",
   "version": 1,
   "questions": [
     {

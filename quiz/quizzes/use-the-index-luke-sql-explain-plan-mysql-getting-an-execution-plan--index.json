@@ -9,7 +9,7 @@
       "difficulty": 1,
       "prompt": "كيف تُسترجع خطة التنفيذ في MySQL؟",
       "options": [
-        "بوضع `explain` قبل عبارة SQL",
+        "بوضع `explain` قبل جملة SQL",
         "بتشغيل `show tables`",
         "بإعادة تشغيل الخادم",
         "بإنشاء فهرس جديد"
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«ضع `explain` قبل عبارة SQL لاسترجاع خطة التنفيذ.»"
+      "explanation": "«ضع `explain` قبل جملة SQL لاسترجاع خطة التنفيذ.»"
     }
   ]
 }

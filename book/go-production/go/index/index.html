@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
+    <script src="../../../../quiz/arabic-quiz.js" defer></script>
+    <link href="../../../../_app/immutable/entry/start.Be6R20Wi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/gERlTims.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Din4gJaD.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kz6WPrMg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DPqr7m6J.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B3t2TnI8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BaOl0wYT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/LkCSSHNL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAd7QtR9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DYHfR4ht.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Dop5v6dN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CDU2DiYu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/AmTm5HH0.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/COfbPrHF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/gfMERTEp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5jPsdC7H.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DoIL6eBL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CoKtzOhN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C3J4BeVI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BRYnbN2v.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CubU78Et.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Ckjd5G8_.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Series introduction (مقدمة السلسلة ومنهج التعلّم) — برمجة Go الاحترافية من الصفر"/><!----><title>Series introduction (مقدمة السلسلة ومنهج التعلّم) | برمجة Go الاحترافية من الصفر</title>
+		<link href="../../../../_app/immutable/assets/0.DjLCvscV.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/go-production">برمجة Go الاحترافية من الصفر</a> <span class="reader-bar__chapter">› برمجة Go الاحترافية من الصفر</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 1 من 1">1 / 1</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[-1--><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/go-production/go/why-go">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3 class="active-chapter">برمجة Go الاحترافية من الصفر</h3> <ul><!--[--><li><a href="../../../../book/go-production/go/index" class="active">Series introduction (مقدمة السلسلة ومنهج التعلّم)</a></li><li><a href="../../../../book/go-production/go/why-go">Introduction to Go (لماذا Go؟)</a></li><li><a href="../../../../book/go-production/go/documentation">Exploring Go documentation (التوثيق الرسمي: كيف تقرأه)</a></li><li><a href="../../../../book/go-production/go/learning-roadmap">Learning roadmap (خريطة التعلّم ودراسة الشيفرة)</a></li><li><a href="../../../../book/go-production/go/priorities">priorities (الأولويات قبل أن تكتب سطرًا)</a></li><li><a href="../../../../book/go-production/go/module-and-main">go.mod and main.go (ملف go.mod وملف main.go)</a></li><li><a href="../../../../book/go-production/go/build-packages-functions">Build, Packages and Functions (البناء والحزم والدوال)</a></li><li><a href="../../../../book/go-production/go/variables">variables (المتغيّرات)</a></li><li><a href="../../../../book/go-production/go/control-flow">Loops, Conditions and Switch (الحلقات والشروط والمفاتيح)</a></li><li><a href="../../../../book/go-production/go/defer-and-reference-types">Defer and Reference Types (defer والأنواع المرجعية)</a></li><li><a href="../../../../book/go-production/go/structs-and-arrays">Structs and Arrays (البنى والمصفوفات)</a></li><li><a href="../../../../book/go-production/go/slices-and-append">slices (القطاعات ودالة append)</a></li><li><a href="../../../../book/go-production/go/range-and-maps">Ranges, Slices and Maps (المرور على القطاعات والقوائم)</a></li><li><a href="../../../../book/go-production/go/closures-and-methods">Anonymous Functions, Closures and Methods (الدوال المجهولة والإغلاقات والطرائق)</a></li><li><a href="../../../../book/go-production/go/interfaces">interface (الواجهات)</a></li><li><a href="../../../../book/go-production/go/generics">Generics (الأجناس)</a></li><li><a href="../../../../book/go-production/go/concurrency">concurrency (التزامن)</a></li><li><a href="../../../../book/go-production/go/spec-introduction">Introduction and syntax (المواصفة: المدخل والتصريحات)</a></li><li><a href="../../../../book/go-production/go/spec-type-system">Advanced type system (النظام النوعي والأجناس)</a></li><li><a href="../../../../book/go-production/go/spec-types-and-channels">Type Identity and Channels (تطابق الأنواع والقنوات)</a></li><li><a href="../../../../book/go-production/go/spec-scope">Declarations and scope (النطاق والمعرّفات والتصريحات)</a></li><li><a href="../../../../book/go-production/go/spec-expressions">Selectors and Statements (التعبيرات والجمل)</a></li><li><a href="../../../../book/go-production/go/effective-philosophy">Introduction to effective go (فلسفة Go وتنسيقها وأسماؤها)</a></li><li><a href="../../../../book/go-production/go/effective-control-flow">Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)</a></li><li><a href="../../../../book/go-production/go/effective-functions">Functions and return values (الدوال والتخصيص)</a></li><li><a href="../../../../book/go-production/go/effective-methods-concurrency">Initialization, Methods and Concurrency (التهيئة والطرائق والتزامن)</a></li><li><a href="../../../../book/go-production/go/openapi">OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)</a></li><li><a href="../../../../book/go-production/go/interfaces-and-concurrency">When You Need Interfaces and Concurrency (الواجهات والتزامن: متى تحتاجهما فعلًا)</a></li><li><a href="../../../../book/go-production/go/stdlib-and-di">Leveraging standard library (المكتبة القياسية وحقن الاعتماديات)</a></li><li><a href="../../../../book/go-production/go/errors-and-structure">Error handling in Go (معالجة الأخطاء وبنية المشروع)</a></li><li><a href="../../../../book/go-production/go/orms-vs-sql">ORMs vs raw SQL (ORM أم SQL مباشر)</a></li><li><a href="../../../../book/go-production/go/boilerplate-overview">Boilerplate Project: Goal and Packages (مشروع القالب: الخطة والحزم)</a></li><li><a href="../../../../book/go-production/go/project-setup">Project Setup and Folder Structure (إعداد المستودع وبنية المجلدات)</a></li><li><a href="../../../../book/go-production/go/database-and-errors">Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)</a></li><li><a href="../../../../book/go-production/go/tracing-jobs-email">Tracing, Database Connection and Migrations (التتبّع والاتصال بقاعدة البيانات والترحيلات)</a></li><li><a href="../../../../book/go-production/go/server-handlers">Server architecture (بنية الخادم والوسائط والمسارات)</a></li><li><a href="../../../../book/go-production/go/main-assembly">Main entry and final assembly (المعالج الأساسي والتركيب النهائي)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1 dir="auto">Series introduction (مقدمة السلسلة ومنهج التعلّم)</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li dir="auto"><a href="#what-this-series-is-ما-هذه-السلسلة">What this series is (ما هذه السلسلة)</a></li><li dir="auto"><a href="#three-steps-ثلاث-خطوات">Three steps (ثلاث خطوات)</a></li><li dir="auto"><a href="#why-read-before-writing-لماذا-القراءة-قبل-الكتابة">Why read before writing (لماذا القراءة قبل الكتابة)</a></li><li dir="auto"><a href="#the-map-beyond-this-episode-خريطة-ما-بعد-هذه-الحلقة">The map beyond this episode (خريطة ما بعد هذه الحلقة)</a></li><li dir="auto"><a href="#references-المراجع">References (المراجع)</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="what-this-series-is-ما-هذه-السلسلة" dir="ltr">What this series is <bdi dir="rtl">(ما هذه السلسلة)</bdi></h2>
+<p>هذه أول حلقة في سلسلة «برمجة Go الاحترافية من الصفر»، وهي حلقة تعريفية: لا شيفرة فيها، بل اتفاقٌ على الطريق. الفكرة التي تبدأ منها السلسلة أنّ تعلّم Go حتى كتابة شيفرة تُشبه ما يُكتب في الشركات لا يحتاج سنوات، لكنه يحتاج ترتيبًا صحيحًا للخطوات. صاحب السلسلة يعمل مهندسَ باك-إند بـ TypeScript وNode وGo، ويقول إنه حين تعلّم Go أول مرة قرأ كتبًا ودورات وفيديوهات كثيرة، وأعاد قراءة التوثيق الرسمي مرارًا، ومع ذلك أخذ منه الأمر أكثر من سنة حتى يثق بنفسه في بناء خادم. والسبب لم يكن اللغة، بل التسلسل: تعلّم أشياء في وقت لم يكن يحتاجها فيه، وتأخّر في أشياء كانت ستفتح له الباب مبكرًا.</p>
+<p>السلسلة مستقلّة تمامًا عن باقي سلاسل القناة. هناك سلسلة نظرية عن الباك-إند بلا شيفرة («Backend from first principles»)، وهناك نسختان تطبيقيتان لها بـ Node وبـ Go. من شاهد النظرية سيجد هنا تطبيقًا أعمق، ومن لم يشاهدها فلن يحتاج إليها: هذه السلسلة تعلّم Go نفسها، لا مفاهيم الباك-إند النظرية.</p>
+<p>الفرق المهم بين هذه السلسلة وسلسلة «Backend from first principles in Go» أنّ الأخيرة تغوص في كيف يعمل الشيء من الداخل: كيف يعمل التوجيه في المكتبة القياسية، وكيف يتم الترميز وفكّه عبر حزمة <code>encoding/json</code>، وما إلى ذلك. أما هنا فالهدف مختلف: نأخذ أفضل أداة متاحة في السوق، الأداة التي تجعلك أكثر إنتاجية، ونبني بها ونشغّل. لا يعني ذلك أننا سنتجاوز أساسيات اللغة؛ سنتعلّمها، لكننا لن نقف عند تشريح مفاهيم الباك-إند وراء كل سطر.</p>
+<h2 id="three-steps-ثلاث-خطوات" dir="ltr">Three steps <bdi dir="rtl">(ثلاث خطوات)</bdi></h2>
+<p>المنهج كله يقوم على ثلاث خطوات متتابعة، وكل ما في السلسلة يقع تحت واحدة منها.</p>
+<p>الأولى: تعلّم Go من <strong>التوثيق الرسمي فقط</strong>. لا طريقة خاصة بالمدرّب، ولا مصادر جانبية. فريق Go كتب ما يكفي لتبدأ وتكتب شيفرة جيدة: «A Tour of Go»، و«Effective Go»، و«The Go Programming Language Specification»، و«Go by Example». نثبّت Go، ثم نقرأ هذه المصادر بالترتيب الذي يقترحه صاحب السلسلة.</p>
+<p>الثانية، وهي في رأيه الأهم: <strong>قراءة شيفرة جيدة</strong>. نذهب إلى GitHub، نختار مشاريع Go مفتوحة المصدر ومعروفة، ونقرأها: بنية المشروع، وكيف يكتب الناس الخوادم، وما هي الصيغة الاصطلاحية (idiomatic) التي تصمد في مشروع إنتاجي. هذه الخطوة هي التي تفصل من «يعرف اللغة» عن «يكتب شيفرة يقرأها غيره بسهولة».</p>
+<p>الثالثة: <strong>بناء مشاريع من البداية إلى النهاية بأسلوب إنتاجي</strong>. ليست واجهات CRUD صغيرة، بل مشاريع تُفترض فيها آلاف المستخدمين من السطر الأول: مصادقة، وتسجيل منظّم، وتحقّق من المدخلات، وإيقاف لطيف للخادم (graceful shutdown)، وحاويات Docker، وخطوط نشر، ونشر بلا توقّف. القاعدة المعلنة: لن تسمع في هذه السلسلة جملة «في هذا الدرس نفعل كذا، لكن في الإنتاج نفعل شيئًا آخر». نكتب الإنتاجي من أول مرة.</p>
+<h2 id="why-read-before-writing-لماذا-القراءة-قبل-الكتابة" dir="ltr">Why read before writing <bdi dir="rtl">(لماذا القراءة قبل الكتابة)</bdi></h2>
+<p>يقول صاحب السلسلة إنّ مجال البرمجيات من المجالات القليلة التي نعلّم فيها الناس الكتابة قبل القراءة. من يبدأ من فيديو أو من قسم «البدء السريع» في التوثيق يبني فوق أمثلة جاهزة، ويحلّ المشكلة التي أمامه ثم يمضي، ويظلّ سنوات يكتب شيفرة تعمل ولا يعرف كيف تُكتب الشيفرة الجيدة. الطريق المعتاد للتعلّم هو مراجعة الشيفرة (code review) والانضمام إلى مشاريع قائمة؛ ومن لا يحصل على مراجعات جيدة قد لا يرى شيفرة جيدة أصلًا.</p>
+<p>ويستشهد بقاعدتين معروفتين: الشيفرة تُقرأ أكثر بكثير ممّا تُكتب، والبرمجة نوع من الكتابة كأي كتابة أخرى، والكاتب الجيد قارئ جيد. الشيفرة التي تُدمج اليوم بسبب ضغط الموعد ستقرأها أنت وزملاؤك وكاتبو الاختبارات مرات كثيرة بعد ذلك، وكل قراءة سيئة تترك أثرها. لهذا تأتي خطوة القراءة قبل بناء المشروع الحقيقي: نقرأ كثيرًا من الشيفرة الاصطلاحية أولًا حتى لا نتعلّم الأنماط الخاطئة من البداية.</p>
+<p>والأداة جاهزة: GitHub. أفضل المهندسين يكتبون في العلن، ويستطيع أي شخص أن يقرأ مشاريعهم ويقارنها بما تعلّمه، وأن يفهم لماذا تلك الشيفرة أفضل من شيفرته.</p>
+<h2 id="the-map-beyond-this-episode-خريطة-ما-بعد-هذه-الحلقة" dir="ltr">The map beyond this episode <bdi dir="rtl">(خريطة ما بعد هذه الحلقة)</bdi></h2>
+<ul>
+<li><strong>لماذا Go، وكيف تتعلّمها</strong>: الحلقة التالية تشرح ما الذي يميّز Go عن غيرها من اللغات، وما الدوافع الصحيحة لاختيارها، ثم تفتح التوثيق الرسمي وتقرأه، وتضع خريطة تعلّم ومصادر مجتمع.</li>
+<li><strong>أساسيات اللغة كاملة</strong>: حلقة طويلة تبدأ من إعداد الوحدة (module) وملف <code>main.go</code>، وتمرّ بالحزم والدوال والمتغيّرات وبنى التحكّم، ثم البنى والقطاعات والقوائم، ثم الواجهات والأجناس والتزامن.</li>
+<li><strong>مواصفة اللغة وEffective Go</strong>: قراءتان منظّمتان للوثيقتين الرسميتين، لأنهما المرجع الذي يعود إليه أي سؤال عن السلوك الدقيق.</li>
+<li><strong>بناء قالب إنتاجي</strong>: مشروع كامل بـ Echo وPostgres وRedis وAsynq وZerolog وNew Relic، يُبنى سطرًا سطرًا.</li>
+</ul>
+<p><img src="/arabic-cs-library/images/go-production/introduction.webp" alt="لقطة من الفيديو: مقدمة السلسلة ومنهج التعلّم"></p>
+<h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
+<ul>
+<li>الحلقة الأولى من السلسلة: <a href="https://www.youtube.com/watch?v=inOiIpDHB-o">Fastest and best way to master Go backend development</a></li>
+<li>قائمة التشغيل كاملة: <a href="https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ">Production grade Go from scratch</a></li>
+<li>التوثيق الرسمي: <a href="https://go.dev/doc/">go.dev/doc</a></li>
+<li><a href="https://go.dev/tour/">A Tour of Go</a> و<a href="https://go.dev/doc/effective_go">Effective Go</a> و<a href="https://go.dev/ref/spec">The Go Programming Language Specification</a> و<a href="https://gobyexample.com/">Go by Example</a></li>
+<li>قالب المشروع النهائي: <a href="https://github.com/sriniously/go-boilerplate">sriniously/go-boilerplate</a></li>
+</ul>
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[-1--><a href="../../../../book/go-production"><span class="prev-next__label">العودة</span> <span class="prev-next__title">فهرس الكتاب</span></a><!--]--> <!--[0--><a href="../../../../book/go-production/go/why-go"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Introduction to Go (لماذا Go؟)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_130jlbv = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.Be6R20Wi.js"),
+						import("../../../../_app/immutable/entry/app.B3t2TnI8.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

@@ -7,7 +7,7 @@
       "id": "iu-what",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "على ماذا يعتمد تنويع `in-*`؟",
+      "prompt": "على ماذا يعتمد المُبدّل `in-*`؟",
       "options": [
         "حالة أي سلف",
         "حالة الأب المباشر فقط",
@@ -17,13 +17,13 @@
       "answer": [
         "0"
       ],
-      "explanation": "«ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
     },
     {
       "id": "b-ancestor",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "على حالة أي عنصر يعتمد تنويع in-* في التنسيق؟",
+      "prompt": "على حالة أي عنصر يعتمد المُبدّل in-* في التنسيق؟",
       "options": [
         "الابن الأول",
         "الأب المباشر فقط",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+      "explanation": "«ينسّق **variant (المُبدّل)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
     }
   ]
 }

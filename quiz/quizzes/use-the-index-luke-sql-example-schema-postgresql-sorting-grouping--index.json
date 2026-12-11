@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-sorting-grouping/index",
-  "title": "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الترتيب والتجميع»)",
+  "title": "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع»)",
   "version": 1,
   "questions": [
     {
@@ -9,7 +9,7 @@
       "difficulty": 2,
       "prompt": "ما الذي يحتويه هذا القسم؟",
       "options": [
-        "الشيفرة وخطط التنفيذ الخاصة بفصل الترتيب والتجميع",
+        "الشيفرة وخطط التنفيذ الخاصة بفصل الفرز والتجميع",
         "أمثلة فصل الربط في PostgreSQL دون أي شيفرة",
         "شرحًا نظريًّا",
         "إعدادات الخادم"
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.»"
+      "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة» بفصل الفرز والتجميع في قاعدة بيانات PostgreSQL."
     }
   ]
 }

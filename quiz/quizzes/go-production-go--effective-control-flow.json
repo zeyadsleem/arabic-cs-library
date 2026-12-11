@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/effective-control-flow",
-  "title": "بنى التحكّم في Go الفعّالة",
+  "title": "Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)",
   "version": 1,
   "questions": [
     {
