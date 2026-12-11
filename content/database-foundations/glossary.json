@@ -105,7 +105,7 @@
     },
     {
       "en": "null",
-      "ar": "لا شيء",
+      "ar": "قيمة غير معروفة",
       "firstPage": "sql-intro--index",
       "firstSection": "Code for CREATE (شيفرة CREATE)",
       "note": "the keyword stays NULL in code"
@@ -155,7 +155,7 @@
     },
     {
       "en": "string",
-      "ar": "سلسلة",
+      "ar": "سلسلة نصية",
       "firstPage": "sql-csv--index",
       "firstSection": "Create schema and table via pgAdmin (إنشاء المخطط والجدول عبر pgAdmin)",
       "note": "the page qualifies the word itself: سلسلة من محرفين"

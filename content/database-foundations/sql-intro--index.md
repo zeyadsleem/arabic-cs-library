@@ -207,7 +207,7 @@ FROM u0012047.course;
 
 ![النتيجة بعد عبارة INSERT واحدة](https://df.webontwerp.ucll.be/images/database-foundations/sql-intro-1-eersteInsert.webp)
 
-لاحظ أن عمود "end_date" له القيمة **NULL (لا شيء)**. وهذا يعني أنه *لا توجد قيمة* لهذا العمود.
+لاحظ أن عمود "end_date" له القيمة **NULL (قيمة غير معروفة)**. وهذا يعني أنه *لا توجد قيمة* لهذا العمود.
 
 ### Null columns (أعمدة فارغة)
 
