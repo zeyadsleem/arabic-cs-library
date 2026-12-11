@@ -2528,6 +2528,9 @@
     "/book/algorithms-unplugged/ch36_smallest_circle/index/": "quizzes/algorithms-unplugged-ch36_smallest_circle--index.json",
     "/book/algorithms-unplugged/ch37_online_algorithms/index/": "quizzes/algorithms-unplugged-ch37_online_algorithms--index.json",
     "/book/algorithms-unplugged/ch38_bin_packing/index/": "quizzes/algorithms-unplugged-ch38_bin_packing--index.json",
-    "/book/algorithms-unplugged/ch39_knapsack/index/": "quizzes/algorithms-unplugged-ch39_knapsack--index.json"
+    "/book/algorithms-unplugged/ch39_knapsack/index/": "quizzes/algorithms-unplugged-ch39_knapsack--index.json",
+    "/book/frontend-architecture/designing/breaking-things-down/": "quizzes/frontend-architecture-designing--breaking-things-down.json",
+    "/book/frontend-architecture/designing/the-design-document/": "quizzes/frontend-architecture-designing--the-design-document.json",
+    "/book/frontend-architecture/designing/useful-diagrams/": "quizzes/frontend-architecture-designing--useful-diagrams.json"
   }
 }
