@@ -2782,7 +2782,7 @@
     },
     {
       "en": "superclass",
-      "ar": "صنف أعلى",
+      "ar": "صنف أب",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
