@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "كاملة بشرط: «الكومة (heap) شجرة ثنائية كاملة تحقق شروطاً محددة»"
+      "explanation": "كاملة بشرط: «heap (الكومة) شجرة ثنائية كاملة تحقق شروطاً محددة»"
     },
     {
       "id": "/book/hello-algo/chapter_heap/heap//priority-queue-link",

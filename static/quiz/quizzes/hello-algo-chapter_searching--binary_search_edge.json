@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "إعادة الاستخدام: «فكّر في تنفيذ بحث الحد الأيسر باستخدام دالة إيجاد نقطة الإدراج»"
+      "explanation": "إعادة الاستخدام: «باستخدام دالة إيجاد نقطة الإدراج»"
     },
     {
       "id": "/book/hello-algo/chapter_searching/binary_search_edge//left-edge-minus-one",

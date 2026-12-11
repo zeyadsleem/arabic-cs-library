@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "فهرس واحد فقط: «لا يستطيع البحث الثنائي العادي إلا إعادة فهرس واحد من target»"
+      "explanation": "فهرس واحد فقط: «إلا إعادة فهرس واحد من target»"
     },
     {
       "id": "/book/hello-algo/chapter_searching/binary_search_insertion//insertion-when-present",

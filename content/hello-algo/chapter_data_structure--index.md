@@ -1,5 +1,5 @@
 ---
-title: "بنى البيانات"
+title: "Data Structures (بنى البيانات)"
 book: hello-algo
 chapter: chapter_data_structure
 slug: index

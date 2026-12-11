@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "البعدان معلنان: «الكفاءة الزمنية: طول المدة التي تستغرقها الخوارزمية في التشغيل»"
+      "explanation": "البعدان معلنان: «Time efficiency (الكفاءة الزمنية): طول المدة التي تستغرقها الـ algorithm في التشغيل»"
     },
     {
       "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//hardware-noise",
@@ -49,7 +49,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "العلاقة بالحجم: «يستطيع تحليل التعقيد أن يعكس العلاقة بين موارد الزمن والمساحة اللازمة لتنفيذ الخوارزمية وحجم بيانات الإدخال»"
+      "explanation": "العلاقة بالحجم: «يستطيع الـ complexity analysis أن يعكس العلاقة بين موارد الزمن والمساحة اللازمة لتنفيذ الخوارزمية وحجم بيانات الإدخال»"
     },
     {
       "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//analysis-advantage",

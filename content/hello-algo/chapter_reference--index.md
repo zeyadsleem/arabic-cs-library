@@ -1,5 +1,5 @@
 ---
-title: "المراجع"
+title: "References (المراجع)"
 book: hello-algo
 chapter: chapter_reference
 slug: index
