@@ -18,8 +18,13 @@
  *     dead;
  *   - every section a course's structure file names resolves to a route.
  *
- * Exit code 1 when any of those fails. Reads JSON only, so it costs about a
- * second over the whole library.
+ * A finding can be known and accepted: scripts/route-allowlist.json names the
+ * route and the kind of finding, with the reason it is allowed. An allowed
+ * finding is reported and does not fail the run. An entry that no longer matches
+ * a finding is itself a failure, so the list cannot rot into a rubber stamp.
+ *
+ * Exit code 1 when any finding is left over. Reads JSON only, so it costs about
+ * a second over the whole library.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -68,7 +73,11 @@ for (const route of routes) {
   known.add(file);
   if (!fs.existsSync(file)) {
     stats.missing += 1;
-    problems.push(`${route.book}/${route.chapter}/${route.slug}: route in the manifest has no section file`);
+    problems.push({
+      route: `${route.book}/${route.chapter}/${route.slug}`,
+      kind: 'no-section-file',
+      message: `${route.book}/${route.chapter}/${route.slug}: route in the manifest has no section file`,
+    });
     perCourse.set(route.book, stats);
     continue;
   }
@@ -76,10 +85,18 @@ for (const route of routes) {
   const text = visible(section.html ?? '');
   if (!section.title || !String(section.title).trim()) {
     stats.empty += 1;
-    problems.push(`${route.book}/${route.chapter}/${route.slug}: route renders no title`);
+    problems.push({
+      route: `${route.book}/${route.chapter}/${route.slug}`,
+      kind: 'no-title',
+      message: `${route.book}/${route.chapter}/${route.slug}: route renders no title`,
+    });
   } else if (text.length < MIN_TEXT) {
     stats.empty += 1;
-    problems.push(`${route.book}/${route.chapter}/${route.slug}: route renders ${text.length} characters of text, under the ${MIN_TEXT} an empty shell has`);
+    problems.push({
+      route: `${route.book}/${route.chapter}/${route.slug}`,
+      kind: 'empty-shell',
+      message: `${route.book}/${route.chapter}/${route.slug}: route renders ${text.length} characters of text, under the ${MIN_TEXT} an empty shell has`,
+    });
   }
   perCourse.set(route.book, stats);
 }
@@ -91,7 +108,11 @@ for (const name of fs.readdirSync(sectionsDir).sort()) {
   if (known.has(file)) continue;
   const book = name.split('__')[0];
   if (courseFilter.size && !courseFilter.has(book)) continue;
-  problems.push(`${book}: ${name} is a section file with no route in the manifest`);
+  problems.push({
+    route: `${book}/${name}`,
+    kind: 'unrouted-section',
+    message: `${book}: ${name} is a section file with no route in the manifest`,
+  });
 }
 
 // No dead landing page: a course in the library with nothing to open.
@@ -101,7 +122,9 @@ for (const book of books) {
   // routes, and is not a dead page.
   if (!Array.isArray(book.chapters) || !book.chapters.length) continue;
   const stats = perCourse.get(book.id);
-  if (!stats || !stats.routes) problems.push(`${book.id}: the course has no route at all`);
+  if (!stats || !stats.routes) {
+    problems.push({ route: book.id, kind: 'dead-course', message: `${book.id}: the course has no route at all` });
+  }
 }
 
 // No nav entry pointing at a route that does not exist.
@@ -114,29 +137,70 @@ for (const name of fs.readdirSync(path.join(root, 'content')).sort()) {
     for (const section of chapter.sections ?? []) {
       const file = path.join(sectionsDir, `${book}__${chapter.key}--${section.slug}.json`);
       if (!fs.existsSync(file)) {
-        problems.push(`${book}: the structure file lists ${chapter.key}/${section.slug}, which has no route`);
+        problems.push({
+          route: `${book}/${chapter.key}/${section.slug}`,
+          kind: 'missing-route',
+          message: `${book}: the structure file lists ${chapter.key}/${section.slug}, which has no route`,
+        });
       }
     }
   }
 }
 
+// The allowlist: a finding that is known and accepted, named route by route
+// with the reason, so the gate stays meaningful and the list stays auditable.
+const allowlistPath = path.join(root, 'scripts/route-allowlist.json');
+const allowlist = fs.existsSync(allowlistPath)
+  ? (JSON.parse(fs.readFileSync(allowlistPath, 'utf8')).allowed ?? [])
+  : [];
+const entryKey = (route, kind) => `${route}\u0000${kind}`;
+const pending = new Map(allowlist.map((entry) => [entryKey(entry.route, entry.kind), entry]));
+const allowed = [];
+const remaining = [];
+for (const problem of problems) {
+  const entry = pending.get(entryKey(problem.route, problem.kind));
+  if (!entry) {
+    remaining.push(problem);
+    continue;
+  }
+  pending.delete(entryKey(problem.route, problem.kind));
+  allowed.push({ ...problem, reason: entry.reason });
+}
+// An entry that matched nothing is a stale entry: the finding it excused is
+// gone, so the line has to go too rather than sit there excusing nothing.
+for (const entry of pending.values()) {
+  remaining.push({
+    route: entry.route,
+    kind: 'stale-allowlist-entry',
+    message: `${entry.route}: scripts/route-allowlist.json allows this ${entry.kind} finding, but nothing matches it any more; delete the entry`,
+  });
+}
+
 const courses = [...perCourse.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 const totalRoutes = courses.reduce((sum, [, stats]) => sum + stats.routes, 0);
-const empty = courses.reduce((sum, [, stats]) => sum + stats.empty, 0);
-const missing = courses.reduce((sum, [, stats]) => sum + stats.missing, 0);
+const bookOf = (problem) => String(problem.route).split('/')[0];
+const booksWithProblems = new Set(remaining.map(bookOf));
+const countKind = (kinds) => remaining.filter((problem) => kinds.includes(problem.kind)).length;
+const empty = countKind(['empty-shell', 'no-title']);
+const missing = countKind(['no-section-file', 'missing-route']);
+const allowNote = allowed.length ? `, ${allowed.length} allowed by scripts/route-allowlist.json` : '';
 
 if (summaryOnly) {
   console.log(
-    `routes: ${totalRoutes} route(s) in ${courses.length} course(s), ${empty} empty, ${missing} missing, ${problems.length} problem(s)`,
+    `routes: ${totalRoutes} route(s) in ${courses.length} course(s), ${empty} empty, ${missing} missing, ${remaining.length} problem(s)${allowNote}`,
   );
 } else {
   for (const [book, stats] of courses) {
-    const flag = stats.empty || stats.missing ? 'PROBLEM' : 'ok     ';
+    const flag = booksWithProblems.has(book) ? 'PROBLEM' : 'ok     ';
     console.log(`${flag} ${book.padEnd(30)} ${String(stats.routes).padStart(4)} routes  ${stats.empty} empty  ${stats.missing} missing`);
   }
-  console.log(`\nroutes: ${totalRoutes} route(s) in ${courses.length} course(s), ${problems.length} problem(s)`);
-  for (const problem of problems.slice(0, 40)) console.log(`  ${problem}`);
-  if (problems.length > 40) console.log(`  ... ${problems.length - 40} more`);
+  console.log(`\nroutes: ${totalRoutes} route(s) in ${courses.length} course(s), ${remaining.length} problem(s)${allowNote}`);
+  for (const problem of remaining.slice(0, 40)) console.log(`  ${problem.message}`);
+  if (remaining.length > 40) console.log(`  ... ${remaining.length - 40} more`);
+  if (allowed.length) {
+    console.log('\nAllowed by scripts/route-allowlist.json:');
+    for (const item of allowed) console.log(`  ${item.route} (${item.kind}): ${item.reason}`);
+  }
 }
 
-process.exit(problems.length ? 1 : 0);
+process.exit(remaining.length ? 1 : 0);

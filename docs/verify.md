@@ -27,7 +27,7 @@ stops early instead of after nine minutes of scanning.
 | glosses | `check-glosses.mjs --all` | a bold term the page's own source never uses |
 | anchors | `check-anchors.mjs --summary` | a dead in-page anchor; needs the build |
 | joins | `check-joins.mjs --all` | joined words across an inline element |
-| routes | `check-routes.mjs --summary` | a route that renders an empty shell, a section file no route reaches, a dead course landing page, or a nav entry with no route behind it |
+| routes | `check-routes.mjs --summary` | a route that renders an empty shell, a section file no route reaches, a dead course landing page, or a nav entry with no route behind it; known-and-accepted findings are named in `scripts/route-allowlist.json` |
 | foreign tokens | `check-foreign-tokens.mjs --all --summary --gate` | a Latin word in Arabic prose that is not in the checked-in baseline |
 
 A step whose script is not in the tree is reported as UNCHECKED, never as a
@@ -73,6 +73,20 @@ parts:
   heavily; it does not travel to another page.
 - `pages` - welded boundaries that already existed, per page and token. The gate
   may only shrink this section: `--write-baseline` refuses to add a boundary.
+
+## The route allowlist
+
+`scripts/route-allowlist.json` names the route findings that are known and
+accepted, one entry each with the reason. A matching finding is printed under
+`Allowed by scripts/route-allowlist.json` and does not fail the run, so the count
+above the list is only what still needs attention.
+
+An entry that no longer matches a finding is itself a failure, with the line to
+delete named in the output. That is what keeps the list honest: it can shrink on
+its own, and it cannot grow into a place where findings go to be forgotten. Add
+an entry only for a page that is correct as it stands, such as a cover-image
+chapter index or a code-only solution page that the visible-text rule reads as
+empty.
 
 A new token in a translation is repaired, not listed. Add to the baseline only
 when the token is a name, a unit or a code identifier, and say why:
