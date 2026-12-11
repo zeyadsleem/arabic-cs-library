@@ -506,6 +506,7 @@
     "/book/hono/middleware-builtin/timing/": "quizzes/hono-middleware-builtin--timing.json",
     "/book/hono/middleware-builtin/trailing-slash/": "quizzes/hono-middleware-builtin--trailing-slash.json",
     "/book/hono/middleware-third-party/index/": "quizzes/hono-middleware-third-party--index.json",
+    "/book/hpbn/primer-on-browser-networking/index/": "quizzes/hpbn-primer-on-browser-networking--index.json",
     "/book/hpbn/server-sent-events-sse/index/": "quizzes/hpbn-server-sent-events-sse--index.json",
     "/book/introtcs/lec_00_0_preface/index/": "quizzes/introtcs-lec_00_0_preface--index.json",
     "/book/introtcs/lec_00_1_math_background/index/": "quizzes/introtcs-lec_00_1_math_background--index.json",
