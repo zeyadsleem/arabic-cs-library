@@ -13137,6 +13137,13 @@
         "firstSection": "Why is there no type inheritance?"
       },
       {
+        "en": "parameter",
+        "ar": "وسائط",
+        "firstPage": "faq--index",
+        "firstSection": "When are function parameters passed by value?",
+        "note": "exception to the library ruling parameter = معامل: on this page معامل already means operator (المعامل `?:`, المعامل `+`, معامل تساوٍ), so parameter stays وسائط and argument keeps وسيط. The page also says وسائط الأنواع for type parameters."
+      },
+      {
         "en": "pointer",
         "ar": "مؤشّر",
         "firstPage": "faq--index",
