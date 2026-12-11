@@ -35,7 +35,7 @@ _آلان تورينج:_ في رأيي فإن هذا العامل الزمني �
 
 
 
-![/images/introtcs/lec_11_running_time-1.webp](/images/introtcs/original-runtimeoverview.webp){#runtimeoverviewfig}
+![مخطّط عام لنتائج الفصل في زمن التشغيل](/images/introtcs/original-runtimeoverview.webp){#runtimeoverviewfig}
 
 
 ::: {.nonmath}
@@ -97,7 +97,7 @@ _آلان تورينج:_ في رأيي فإن هذا العامل الزمني �
 برهن أن $TIME_{\mathsf{TM}}(10\cdot n^3) \subseteq TIME_{\mathsf{TM}}(2^n)$.
 :::
 
-![/images/introtcs/lec_11_running_time-2.webp](/images/introtcs/original-exampletimebounds.webp){#examplefimeboundsfig .margin}
+![مقارنة بين زمنين: 10n³ وزمن أُسّي 2ⁿ، ويظهر الرسم الأُسّي أعلى عند المدخلات الكبيرة](/images/introtcs/original-exampletimebounds.webp){#examplefimeboundsfig .margin}
 
 ::: {.solution data-ref="timeboundexample"}
 يتضح البرهان في [examplefimeboundsfig](#examplefimeboundsfig){.ref}.
@@ -180,7 +180,7 @@ $M$ عند المدخلات ذات الطول $n$ خلال $n^c$ خطوة على
 الجدول : جدول أمثلة من [chapefficient](#chapefficient){.ref}. كل هذه المسائل تنتمي إلى $\mathbf{EXP}$، لكن المسائل الموجودة في العمود الأيسر فقط هي المعروفة حاليًا بأنها تنتمي إلى $\mathbf{P}$ أيضًا (أي أنها تملك خوارزمية بزمن متعدد الحدود). انظر أيضًا [PvsEXPfig](#PvsEXPfig){.ref}.
 
 
-![/images/introtcs/lec_11_running_time-3.webp](/images/introtcs/original-PvsEXP.webp){#PvsEXPfig .margin}
+![أمثلة على مسائل معروفة بأنها في P، وأخرى معروفة بأنها في EXP ولا يُعرف إن كانت في P](/images/introtcs/original-PvsEXP.webp){#PvsEXPfig .margin}
 
 ::: {.remark title="النسخ البوليانية للمسائل" #booleanversion}
 تمثّل كثير من المسائل المعرَّفة في [chapefficient](#chapefficient){.ref} دوالَ _غير بوليانية_ (دوال خرجها أكثر من بت واحد)، بينما $\mathbf{P}$ و$\mathbf{EXP}$ مجموعتان من الدوال البوليانية.
@@ -385,7 +385,7 @@ $$
 وبالتحديد، إن كنتَ تفهم كيف تشرع في كتابة مفسِّر لـ NAND-RAM باستعمال لغة برمجة حديثة مثل Python، فإنك تعرف كل ما تحتاج معرفته عن برهان هذه النظرية.
 
 
-![/images/introtcs/lec_11_running_time-4.webp](/images/introtcs/original-universalrammachine.webp){#universalrammachinefig .margin}
+![البرنامج الشامل U يحاكي برنامج NAND-RAM داخل مصفوفة واحدة Vars مقسّمة إلى كتل بطول عدد متغيّرات البرنامج المحاكى](/images/introtcs/original-universalrammachine.webp){#universalrammachinefig .margin}
 
 ::: {.proof data-ref="univ-nandpp"}
 لكي نعرض برنامج NAND-RAM شاملًا بتفصيله الكامل، سنحتاج إلى وصف مخطّط تمثيل دقيق، وكذلك إلى كامل تعليمات NAND-RAM الخاصة بالبرنامج.
@@ -554,7 +554,7 @@ __برهان المُدّع 2:__ هذا البرهان هو جوهر [time-hiera
 غير أنه، على خلاف الحالة المنتهية مقابل اللانهائية، فإننا لا نعرف حاليًا كيف نستبعد حتى خوارزمية بزمن $O(n)$ لكل الأمثلة أعلاه.
 لكننا سنرى أن هناك تخمّنًا واحدًا غير مُثبَت كان سيستنتج مثل هذه النتيجة لمعظم هذه المسائل.
 
-![/images/introtcs/lec_11_running_time-5.webp](/images/introtcs/original-time_complexity_map.webp){#complexityclassinclusionfig .margin  }
+![خريطة لبعض أصناف التعقيد وبعض الدوال المعروفة أو المظنونة أنها تنتمي إليها](/images/introtcs/original-time_complexity_map.webp){#complexityclassinclusionfig .margin  }
 
 
 
@@ -594,7 +594,7 @@ $$
 وكما سنرى، فإن $F\in \mathbf{P_{/poly}}$ لا تستلزم بالضرورة أن يكون $F\in \mathbf{P}$.
 غير أن الاتجاه الآخر صحيح:
 
-![/images/introtcs/lec_11_running_time-6.webp](/images/introtcs/original-Ppoly.webp){#Ppolyfig .margin  }
+![دالة لانهائية بوصفها سلسلة من دوال منتهية على المدخلات ذات الأطوال 1 و2 و3، مع الصنف poly/P](/images/introtcs/original-Ppoly.webp){#Ppolyfig .margin  }
 
 
 ::: {.theorem title="الحساب غير المنتظم يحتوي الحساب المنتظم" #non-uniform-thm}
@@ -691,7 +691,7 @@ temp_4 = NAND(Y[0],temp_2)
 Y[0] = NAND(temp_3,temp_4)
 ```
 
-![/images/introtcs/lec_11_running_time-7.webp](/images/introtcs/original-unrolled_circuit.webp){#unrolledcircuitfig .margin }
+![دائرة NAND تحسب XOR لثلاثة بتات، ناتجة عن فرد حلقة برنامج NAND-TM ثلاث مرات](/images/introtcs/original-unrolled_circuit.webp){#unrolledcircuitfig .margin }
 
 
 
@@ -712,7 +712,7 @@ Y[0] = NAND(temp_3,temp_4)
 يمكننا عندئذٍ محاكاة البرنامج $P'$ بحمولة $T(n)$ على الأكثر: إذا أراد $P'$ تحريك `i` إلى اليسار ونحن في كنسة إلى اليمين، فإننا ببساطة ننتظر $2T(n)$ خطوة على الأكثر حتى نعود إلى الموقع نفسه في أثناء الكنسة إلى اليسار.
 
 
-![/images/introtcs/lec_11_running_time-8.webp](/images/introtcs/original-obliviousnandtm.webp){#obliviousnandtmfig  .margin }
+![محاكاة برنامج NAND-TM ببرنامج غير متأثّر بالبيانات، بإضافة مصفوفتين للبداية والنهاية ومسح المصفوفات ذهابًا وإيابًا](/images/introtcs/original-obliviousnandtm.webp){#obliviousnandtmfig  .margin }
 
 
 ::: {.proof data-ref="obliviousnandtmthm"}
@@ -742,7 +742,7 @@ Y[0] = NAND(temp_3,temp_4)
 برهان [non-uniform-thm](#non-uniform-thm){.ref} _خوارزمي_، بمعنى أن البرهان ينتج خوارزمية بزمن متعدد الحدود، تعطى آلة تورينج $M$ ومعيارين $T$ و$n$، فتُنتج دائرة من $O(T^2)$ بوابة تتفق مع $M$ عند كل المدخلات $x\in \{0,1\}^n$ (طالما كانت $M$ تعمل أقل من $T$ خطوة على هذه المدخلات.)
 نُدوّن هذه الحقيقة في النظرية التالية، لأنها ستكون مفيدة لنا لاحقًا:
 
-![/images/introtcs/lec_11_running_time-9.webp](/images/introtcs/original-unrollloop_alg.webp){#unrollloopfig .margin }
+![الدالة UNROLL تأخذ آلة تورينغ وطول المدخل وحدًّا للخطوات، وتُخرج دائرة بحجم كثير الحدود تحسب ناتج الآلة ضمن تلك الخطوات](/images/introtcs/original-unrollloop_alg.webp){#unrollloopfig .margin }
 
 ::: {.theorem title="مُصرِّف من آلة تورينج إلى دائرة" #nand-compiler}
 يوجد خوارزمية $UNROLL$ بحيث لكل آلة تورينج $M$ وأعداد $n,T$،
@@ -863,7 +863,7 @@ $UH$ غير قابلة للحساب، إذ لو كانت قابلة للحسبن
 وعليه، للدوال «الطبيعية»، إن تسرّرت أن $TIME(T(n))$ هي تقريبًا نفسها $SIZE(T(n))$، فستكون مصيبًا أكثر من خطئك.
 
 
-![/images/introtcs/lec_11_running_time-10.webp](/images/introtcs/original-PEXPPpolyrelations.webp){#PEXPPpolyrelationsfig}
+![العلاقات بين الأصناف P وEXP وpoly/P، ومنها أن poly/P يحتوي دوال غير قابلة للحساب](/images/introtcs/original-PEXPPpolyrelations.webp){#PEXPPpolyrelationsfig}
 
 
 
