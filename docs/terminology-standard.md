@@ -417,12 +417,14 @@ is internally consistent there. It is a temporary exception: the course moves to
 الجمل when its table-import pass finishes, because sweeping the same files
 during that import would cost more than the inconsistency does.
 
-**`mooc` says المشغّلات for operator.** Eight operator gloss sites (seven
-المشغّلات, one المعامل الثلاثي) and sixty-two occurrences of مشغّل in the prose. It
-is a known deviation rather than a collision: the course never uses مشغّل for a
-runner, so nothing a reader meets on one page is ambiguous. It moves when its
-quiz branch is done, and the size to plan for is eight glosses plus the prose
-around them.
+**`mooc` said المشغّلات for operator, and no longer does.** Eight operator gloss
+sites, seven of them المشغّلات and one المعامل الثلاثي, and seventy-three
+occurrences of مشغّل across seventeen source pages. It was a deviation rather
+than a collision because the course never used مشغّل for a runner, which is what
+made a mechanical pass safe; the pass ran in `terms/mooc-operator`, edited in
+`content-src` and rebuilt, and moved the two glossary rows with it. The lesson
+worth keeping: eight gloss sites looked like the size of the job, and the prose
+was nine times that.
 
 ## Cross-course spelling is not a collision
 
