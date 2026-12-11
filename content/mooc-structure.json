@@ -7,32 +7,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 1",
+          "title": "Part 1 (الجزء 1)",
           "order": 0
         },
         {
           "slug": "1-getting-started",
-          "title": "البدء",
+          "title": "Getting Started (البدء)",
           "order": 1
         },
         {
           "slug": "2-information-from-the-user",
-          "title": "المعلومات من المستخدم",
+          "title": "Information from the User (المعلومات من المستخدم)",
           "order": 2
         },
         {
           "slug": "3-more-about-variables",
-          "title": "المزيد عن المتغيّرات",
+          "title": "More About Variables (المزيد عن المتغيّرات)",
           "order": 3
         },
         {
           "slug": "4-arithmetic-operations",
-          "title": "العمليات الحسابية",
+          "title": "Arithmetic Operations (العمليات الحسابية)",
           "order": 4
         },
         {
           "slug": "5-conditional-statements",
-          "title": "الجمل الشرطية",
+          "title": "Conditional Statements (الجمل الشرطية)",
           "order": 5
         }
       ]
@@ -44,27 +44,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 2",
+          "title": "Part 2 (الجزء 2)",
           "order": 0
         },
         {
           "slug": "1-programming_terminology",
-          "title": "مصطلحات البرمجة",
+          "title": "Programming Terminology (مصطلحات البرمجة)",
           "order": 26
         },
         {
           "slug": "2-else-elif",
-          "title": "المزيد عن الجمل الشرطية",
+          "title": "Else Elif (المزيد عن الجمل الشرطية)",
           "order": 27
         },
         {
           "slug": "3-combining-conditions",
-          "title": "دمج الشروط",
+          "title": "Combining Conditions (دمج الشروط)",
           "order": 28
         },
         {
           "slug": "4-simple-loops",
-          "title": "الحلقات البسيطة",
+          "title": "Simple Loops (الحلقات البسيطة)",
           "order": 29
         }
       ]
@@ -76,27 +76,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 3",
+          "title": "Part 3 (الجزء 3)",
           "order": 0
         },
         {
           "slug": "1-loops-with-conditions",
-          "title": "الحلقات مع الشروط",
+          "title": "Loops with Conditions (الحلقات مع الشروط)",
           "order": 30
         },
         {
           "slug": "2-working-with-strings",
-          "title": "العمل مع السلاسل النصية",
+          "title": "Working with Strings (العمل مع السلاسل النصية)",
           "order": 31
         },
         {
           "slug": "3-more-loops",
-          "title": "المزيد عن الحلقات",
+          "title": "More Loops (المزيد عن الحلقات)",
           "order": 32
         },
         {
           "slug": "4-defining-functions",
-          "title": "تعريف الدوال",
+          "title": "Defining Functions (تعريف الدوال)",
           "order": 33
         }
       ]
@@ -108,7 +108,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 4",
+          "title": "Part 4 (الجزء 4)",
           "order": 0
         },
         {
@@ -118,27 +118,27 @@
         },
         {
           "slug": "2-more-functions",
-          "title": "المزيد من الدوال",
+          "title": "More Functions (المزيد من الدوال)",
           "order": 35
         },
         {
           "slug": "3-lists",
-          "title": "القوائم",
+          "title": "Lists (القوائم)",
           "order": 36
         },
         {
           "slug": "4-definite-iteration",
-          "title": "التكرار المحدَّد",
+          "title": "Definite Iteration (التكرار المحدَّد)",
           "order": 37
         },
         {
           "slug": "5-print-statement-formatting",
-          "title": "تنسيق أمر الطباعة",
+          "title": "Print Statement Formatting (تنسيق أمر الطباعة)",
           "order": 38
         },
         {
           "slug": "6-strings-and-lists",
-          "title": "المزيد من السلاسل النصية والقوائم",
+          "title": "Strings and Lists (المزيد من السلاسل النصية والقوائم)",
           "order": 39
         }
       ]
@@ -150,27 +150,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 5",
+          "title": "Part 5 (الجزء 5)",
           "order": 0
         },
         {
           "slug": "1-more-lists",
-          "title": "المزيد عن القوائم",
+          "title": "More Lists (المزيد عن القوائم)",
           "order": 40
         },
         {
           "slug": "2-references",
-          "title": "المراجع",
+          "title": "References (المراجع)",
           "order": 41
         },
         {
           "slug": "3-dictionary",
-          "title": "القاموس",
+          "title": "Dictionary (القاموس)",
           "order": 42
         },
         {
           "slug": "4-tuple",
-          "title": "الصف",
+          "title": "Tuple (الصف)",
           "order": 43
         }
       ]
@@ -182,27 +182,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 6",
+          "title": "Part 6 (الجزء 6)",
           "order": 0
         },
         {
           "slug": "1-reading-files",
-          "title": "قراءة الملفات",
+          "title": "Reading Files (قراءة الملفات)",
           "order": 44
         },
         {
           "slug": "2-writing-files",
-          "title": "كتابة الملفات",
+          "title": "Writing Files (كتابة الملفات)",
           "order": 45
         },
         {
           "slug": "3-errors",
-          "title": "معالجة الأخطاء",
+          "title": "Errors (معالجة الأخطاء)",
           "order": 46
         },
         {
           "slug": "4-scope-of-variables",
-          "title": "المتغيّرات المحلية والعالمية",
+          "title": "Scope of Variables (المتغيّرات المحلية والعالمية)",
           "order": 47
         }
       ]
@@ -214,37 +214,37 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 7",
+          "title": "Part 7 (الجزء 7)",
           "order": 0
         },
         {
           "slug": "1-modules",
-          "title": "الوحدات",
+          "title": "Modules (الوحدات)",
           "order": 48
         },
         {
           "slug": "2-randomness",
-          "title": "العشوائية",
+          "title": "Randomness (العشوائية)",
           "order": 49
         },
         {
           "slug": "3-times-and-dates",
-          "title": "الأوقات والتواريخ",
+          "title": "Times and Dates (الأوقات والتواريخ)",
           "order": 50
         },
         {
           "slug": "4-data-processing",
-          "title": "معالجة البيانات",
+          "title": "Data Processing (معالجة البيانات)",
           "order": 51
         },
         {
           "slug": "5-creating-modules",
-          "title": "إنشاء وحداتك الخاصة",
+          "title": "Creating Modules (إنشاء وحداتك الخاصة)",
           "order": 52
         },
         {
           "slug": "6-more-features",
-          "title": "المزيد من ميزات Python",
+          "title": "More Features (المزيد من ميزات Python)",
           "order": 53
         }
       ]
@@ -256,32 +256,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 8",
+          "title": "Part 8 (الجزء 8)",
           "order": 0
         },
         {
           "slug": "1-objects-and-methods",
-          "title": "الكائنات والتابعات",
+          "title": "Objects and Methods (الكائنات والطرق)",
           "order": 54
         },
         {
           "slug": "2-classes-and-objects",
-          "title": "الأصناف والكائنات",
+          "title": "Classes and Objects (الأصناف والكائنات)",
           "order": 55
         },
         {
           "slug": "3-defining-classes",
-          "title": "تعريف الأصناف",
+          "title": "Defining Classes (تعريف الأصناف)",
           "order": 56
         },
         {
           "slug": "4-defining-methods",
-          "title": "تعريف التوابع",
+          "title": "Defining Methods (تعريف التوابع)",
           "order": 57
         },
         {
           "slug": "5-more-examples-of-classes",
-          "title": "المزيد من أمثلة الأصناف",
+          "title": "More Examples of Classes (المزيد من أمثلة الأصناف)",
           "order": 58
         }
       ]
@@ -293,37 +293,37 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 9",
+          "title": "Part 9 (الجزء 9)",
           "order": 0
         },
         {
           "slug": "1-objects-and-references",
-          "title": "الكائنات والمراجع",
+          "title": "Objects and References (الكائنات والمراجع)",
           "order": 59
         },
         {
           "slug": "2-objects-as-attributes",
-          "title": "الكائنات كخصائص",
+          "title": "Objects as Attributes (الكائنات كخصائص)",
           "order": 60
         },
         {
           "slug": "3-encapsulation",
-          "title": "التغليف",
+          "title": "Encapsulation (التغليف)",
           "order": 61
         },
         {
           "slug": "4-scope-of-methods",
-          "title": "نطاق التوابع",
+          "title": "Scope of Methods (نطاق الطرق)",
           "order": 62
         },
         {
           "slug": "5-class-attributes",
-          "title": "خصائص الصنف",
+          "title": "Class Attributes (خصائص الصنف)",
           "order": 63
         },
         {
           "slug": "6-more-examples-with-classes",
-          "title": "مزيد من الأمثلة على الأصناف",
+          "title": "More Examples with Classes (مزيد من الأمثلة على الأصناف)",
           "order": 64
         }
       ]
@@ -335,27 +335,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 10",
+          "title": "Part 10 (الجزء 10)",
           "order": 0
         },
         {
           "slug": "1-class-hierarchies",
-          "title": "تراكيب الأصناف",
+          "title": "Class Hierarchies (تراكيب الأصناف)",
           "order": 6
         },
         {
           "slug": "2-access-modifiers",
-          "title": "مُعدِّلات الوصول",
+          "title": "Access Modifiers (مُعدِّلات الوصول)",
           "order": 7
         },
         {
           "slug": "3-oo-programming-techniques",
-          "title": "تقنيات البرمجة الكائنية",
+          "title": "object-oriented Programming Techniques (تقنيات البرمجة الكائنية)",
           "order": 8
         },
         {
           "slug": "4-application-development",
-          "title": "تطوير تطبيق أكبر",
+          "title": "Application Development (تطوير تطبيق أكبر)",
           "order": 9
         }
       ]
@@ -367,27 +367,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 11",
+          "title": "Part 11 (الجزء 11)",
           "order": 0
         },
         {
           "slug": "1-list-comprehensions",
-          "title": "إدراكات القوائم",
+          "title": "List Comprehensions (إدراكات القوائم)",
           "order": 10
         },
         {
           "slug": "2-more-comprehensions",
-          "title": "المزيد من الإدراكات",
+          "title": "More Comprehensions (المزيد من الإدراكات)",
           "order": 11
         },
         {
           "slug": "3-recursion",
-          "title": "التعاود",
+          "title": "Recursion (التعاود)",
           "order": 12
         },
         {
           "slug": "4-more-recursion-examples",
-          "title": "المزيد من أمثلة التعاود",
+          "title": "More Recursion Examples (المزيد من أمثلة التعاود)",
           "order": 13
         }
       ]
@@ -399,27 +399,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 12",
+          "title": "Part 12 (الجزء 12)",
           "order": 0
         },
         {
           "slug": "1-functions-as-arguments",
-          "title": "الدوال كوسائط",
+          "title": "Functions as Arguments (الدوال كوسائط)",
           "order": 14
         },
         {
           "slug": "2-generators",
-          "title": "المولّدات",
+          "title": "Generators (المولّدات)",
           "order": 15
         },
         {
           "slug": "3-functional-programming",
-          "title": "البرمجة الدالية",
+          "title": "Functional Programming (البرمجة الدالية)",
           "order": 16
         },
         {
           "slug": "4-regular-expressions",
-          "title": "التعبيرات النمطية",
+          "title": "Regular Expressions (التعبيرات النمطية)",
           "order": 17
         }
       ]
@@ -431,27 +431,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 13",
+          "title": "Part 13 (الجزء 13)",
           "order": 0
         },
         {
           "slug": "1-pygame",
-          "title": "مكتبة pygame",
+          "title": "Pygame (مكتبة pygame)",
           "order": 18
         },
         {
           "slug": "2-animation",
-          "title": "التحريك",
+          "title": "Animation (التحريك)",
           "order": 19
         },
         {
           "slug": "3-events",
-          "title": "الأحداث",
+          "title": "Events (الأحداث)",
           "order": 20
         },
         {
           "slug": "4-more-pygame-techniques",
-          "title": "تقنيات pygame إضافية",
+          "title": "More Pygame Techniques (تقنيات pygame إضافية)",
           "order": 21
         }
       ]
@@ -463,27 +463,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الجزء 14",
+          "title": "Part 14 (الجزء 14)",
           "order": 0
         },
         {
           "slug": "1-game-project",
-          "title": "مشروع اللعبة",
+          "title": "Game Project (مشروع اللعبة)",
           "order": 22
         },
         {
           "slug": "2-robot-and-boxes",
-          "title": "الروبوت والصناديق",
+          "title": "Robot and Boxes (الروبوت والصناديق)",
           "order": 23
         },
         {
           "slug": "3-finishing-the-game",
-          "title": "إنهاء اللعبة",
+          "title": "Finishing the Game (إنهاء اللعبة)",
           "order": 24
         },
         {
           "slug": "4-your-own-game",
-          "title": "لعبتك الخاصة",
+          "title": "Your Own Game (لعبتك الخاصة)",
           "order": 25
         }
       ]
@@ -500,52 +500,52 @@
         },
         {
           "slug": "frontmatter-guide",
-          "title": "دليل بيانات الترويسة الأمامية",
+          "title": "Frontmatter Guide (دليل بيانات الترويسة الأمامية)",
           "order": 1
         },
         {
           "slug": "vocabulary",
-          "title": "المفردات",
+          "title": "Vocabulary (المفردات)",
           "order": 1
         },
         {
           "slug": "error_messages",
-          "title": "رسائل الأخطاء الشائعة",
+          "title": "Error Messages (رسائل الأخطاء الشائعة)",
           "order": 2
         },
         {
           "slug": "faq",
-          "title": "الأسئلة الشائعة",
+          "title": "Faq (الأسئلة الشائعة)",
           "order": 3
         },
         {
           "slug": "exam_adv",
-          "title": "اختبار الدورة المتقدمة في البرمجة 15.08.",
+          "title": "Exam Adv (اختبار الدورة المتقدمة في البرمجة 15.08.)",
           "order": 4
         },
         {
           "slug": "exam_intro",
-          "title": "اختبار مقدمة في البرمجة 05.09.",
+          "title": "Exam Intro (اختبار مقدمة في البرمجة 05.09.)",
           "order": 4
         },
         {
           "slug": "support-and-assistance",
-          "title": "الدعم والمساعدة",
+          "title": "Support and Assistance (الدعم والمساعدة)",
           "order": 4
         },
         {
           "slug": "all-exercises",
-          "title": "جميع التمارين",
+          "title": "All Exercises (جميع التمارين)",
           "order": 5
         },
         {
           "slug": "exam",
-          "title": "اختبار 4.6.",
+          "title": "Exam (اختبار 4.6.)",
           "order": 5
         },
         {
           "slug": "grading-and-exams",
-          "title": "التقييم والاختبارات",
+          "title": "Grading and Exams (التقييم والاختبارات)",
           "order": 6
         }
       ]

@@ -207,7 +207,7 @@ You weren't born yet on the eve of the new millennium.
 
 ## Formatting times and dates (تنسيق الأوقات والتواريخ)
 
-تحتوي وحدة `datetime` على تابع مفيد هو [strftime](https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.date.strftime) لتنسيق التمثيل النصي لكائن datetime. فمثلًا، ستطبع الشيفرة التالية التاريخ الحالي بالصيغة `dd.mm.yyyy`، ثم التاريخ والوقت بصيغة مختلفة:
+تحتوي وحدة `datetime` على طريقة مفيدة هي [strftime](https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.date.strftime) لتنسيق التمثيل النصي لكائن datetime. فمثلًا، ستطبع الشيفرة التالية التاريخ الحالي بالصيغة `dd.mm.yyyy`، ثم التاريخ والوقت بصيغة مختلفة:
 
 ```python
 from datetime import datetime
