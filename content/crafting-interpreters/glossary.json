@@ -53,13 +53,13 @@
     },
     {
       "en": "argument",
-      "ar": "وسيلة",
+      "ar": "وسائط",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "arguments",
-      "ar": "معاملات",
+      "ar": "وسائط",
       "firstPage": "classes--index",
       "firstSection": "Classes"
     },
@@ -1703,7 +1703,7 @@
     },
     {
       "en": "methods",
-      "ar": "دوالّ",
+      "ar": "الطرق",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -1955,7 +1955,7 @@
     },
     {
       "en": "parameters",
-      "ar": "وسائطه",
+      "ar": "وسائط",
       "firstPage": "resolving-and-binding--index",
       "firstSection": "Resolving and Binding"
     },
@@ -3246,6 +3246,18 @@
     {
       "en": "write barriers",
       "ar": "حاجزَا كتابة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "field",
+      "ar": "حقل",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "instance",
+      "ar": "نسخة",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     }
