@@ -2461,6 +2461,9 @@
     "/book/frontend-architecture/understanding/the-c4-model/": "quizzes/frontend-architecture-understanding--the-c4-model.json",
     "/book/algorithms-unplugged/ch05_topological_sorting/index/": "quizzes/algorithms-unplugged-ch05_topological_sorting--index.json",
     "/book/algorithms-unplugged/ch06_searching_texts/index/": "quizzes/algorithms-unplugged-ch06_searching_texts--index.json",
-    "/book/algorithms-unplugged/ch07_depth_first_search/index/": "quizzes/algorithms-unplugged-ch07_depth_first_search--index.json"
+    "/book/algorithms-unplugged/ch07_depth_first_search/index/": "quizzes/algorithms-unplugged-ch07_depth_first_search--index.json",
+    "/book/algorithms-unplugged/ch08_pledges_algorithm/index/": "quizzes/algorithms-unplugged-ch08_pledges_algorithm--index.json",
+    "/book/algorithms-unplugged/ch09_cycles_in_graphs/index/": "quizzes/algorithms-unplugged-ch09_cycles_in_graphs--index.json",
+    "/book/algorithms-unplugged/ch10_pagerank/index/": "quizzes/algorithms-unplugged-ch10_pagerank--index.json"
   }
 }
