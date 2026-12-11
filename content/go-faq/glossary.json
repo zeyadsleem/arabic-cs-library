@@ -28,6 +28,12 @@
       "firstSection": "What is the history of the project?"
     },
     {
+      "en": "debugging",
+      "ar": "تصحيح الأخطاء",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have exceptions?"
+    },
+    {
       "en": "function",
       "ar": "دالة",
       "firstPage": "faq--index",
