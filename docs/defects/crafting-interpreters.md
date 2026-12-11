@@ -134,3 +134,5 @@ A separate cleanup pass can apply them in one go.
 | `classes` | أما جزآ `.omelette` و`.filling` | أما جزءا `.omelette` و`.filling` | dual form |
 | `classes` | فعن Ruby، تتبّعاً لـ Smalltalk | فعند Ruby، تتبّعاً لـ Smalltalk | wrong preposition |
 | `classes` | [hidden classes]: http://richardartoul.github.io/jekyll/update/2015/04/26/hidden-/book/crafting-interpreters/classes/index | https://richardartoul.github.io/jekyll/update/2015/04/26/hidden-classes.html | the URL was overwritten with an internal link during the import |
+| `global-variables` | `"التصاريح" (declarations)` | `"التصريحات" (declarations)` | the page uses التصاريح for statements two lines above, so declarations and statements carry the same Arabic word here |
+| `global-variables` | `مُرسِل (receiver)` | `المستقبِل (receiver)` | مُرسِل means sender; the receiver is المستقبِل. Written correctly in the terms pass because a gloss has to name the term, and noted here rather than left silent |
