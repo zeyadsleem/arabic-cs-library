@@ -338,7 +338,7 @@ else:
   - كم باعت أليزا؟
 - يمكن حلّها جبريًّا، لكن يمكننا أيضًا استخدام التخمين والاختبار.
 
-## Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل الكلمات)
+## Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)
 
 ```python
 for alyssa in range(11):
