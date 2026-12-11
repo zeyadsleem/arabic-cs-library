@@ -71,7 +71,7 @@
     },
     {
       "en": "axioms",
-      "ar": "مسلمات",
+      "ar": "مسلّمات",
       "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
       "firstSection": "1.3"
     },
@@ -107,7 +107,7 @@
     },
     {
       "en": "Boolean variables",
-      "ar": "متغيرات بوليانية",
+      "ar": "متغيّرات بوليانية",
       "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
       "firstSection": "3.1"
     },
@@ -293,7 +293,7 @@
     },
     {
       "en": "degree-constrained",
-      "ar": "مقيد الدرجات",
+      "ar": "مقيّد الدرجات",
       "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
       "firstSection": "12.5"
     },
@@ -449,7 +449,7 @@
     },
     {
       "en": "Handshaking Lemma",
-      "ar": "لمة مصافحة",
+      "ar": "لمّة مصافحة",
       "firstPage": "ch12-simple-graphs--sec-sexual-demographics-in-america",
       "firstSection": "12.2"
     },
@@ -701,7 +701,7 @@
     },
     {
       "en": "planar",
-      "ar": "مستوي",
+      "ar": "مستوٍ",
       "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
       "firstSection": "13.2"
     },
@@ -737,7 +737,7 @@
     },
     {
       "en": "propositional variables",
-      "ar": "متغيرات مقولية",
+      "ar": "متغيّرات مقولية",
       "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
       "firstSection": "3.1"
     },
@@ -773,7 +773,7 @@
     },
     {
       "en": "relatively prime",
-      "ar": "أولية نسبي",
+      "ar": "أوّلية نسبيًّا",
       "firstPage": "ch09-number-theory--sec-multiplicative-inverses-and-cancelling",
       "firstSection": "9.9"
     },
@@ -845,7 +845,7 @@
     },
     {
       "en": "switches",
-      "ar": "مبدلات",
+      "ar": "مبدّلات",
       "firstPage": "ch11-communication-networks--sec-routing",
       "firstSection": "11.1"
     },
