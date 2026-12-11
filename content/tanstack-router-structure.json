@@ -7,172 +7,172 @@
       "sections": [
         {
           "slug": "index",
-          "title": "مقدمة",
+          "title": "Introduction (مقدمة)",
           "order": 0
         },
         {
           "slug": "installation",
-          "title": "التثبيت (Installation)",
+          "title": "Installation (التثبيت (Installation))",
           "order": 1
         },
         {
           "slug": "code-based-router",
-          "title": "الموجّه المبني على الكود (Code Based Router)",
+          "title": "Code Based Router (الموجّه المبني على الكود)",
           "order": 2
         },
         {
           "slug": "navigation-links",
-          "title": "روابط التنقّل (Navigation Links)",
+          "title": "Navigation Links (روابط التنقّل)",
           "order": 3
         },
         {
           "slug": "file-based-router",
-          "title": "الموجّه بالملفات (File Based Router)",
+          "title": "File Based Router (الموجّه بالملفات)",
           "order": 4
         },
         {
           "slug": "nesting-routes",
-          "title": "تداخل المسارات (Nesting Routes)",
+          "title": "Nesting Routes (تداخل المسارات)",
           "order": 5
         },
         {
           "slug": "pathless-layouts",
-          "title": "التخطيطات بلا مسار (Pathless Layouts)",
+          "title": "Pathless Layouts (التخطيطات بلا مسار)",
           "order": 6
         },
         {
           "slug": "ignored-folders",
-          "title": "المجلدات المتجاهلة ومجموعات المسارات",
+          "title": "Ignored Folders (المجلدات المتجاهلة ومجموعات المسارات)",
           "order": 7
         },
         {
           "slug": "flat-routes",
-          "title": "المسارات المسطحة",
+          "title": "Flat Routes (المسارات المسطحة)",
           "order": 8
         },
         {
           "slug": "dynamic-path-segments",
-          "title": "مقاطع المسار الديناميكية",
+          "title": "Dynamic Path Segments (مقاطع المسار الديناميكية)",
           "order": 9
         },
         {
           "slug": "catch-all-routes",
-          "title": "المسارات الشاملة (Catch-All Routes)",
+          "title": "Catch-All Routes (المسارات الشاملة)",
           "order": 10
         },
         {
           "slug": "optional-parameters",
-          "title": "المعاملات الاختيارية (Optional Parameters)",
+          "title": "Optional Parameters (المعاملات الاختيارية)",
           "order": 11
         },
         {
           "slug": "search-parameters",
-          "title": "معاملات البحث (Search Parameters)",
+          "title": "Search Parameters (معاملات البحث)",
           "order": 12
         },
         {
           "slug": "validating-search-params-with-zod",
-          "title": "التحقّق من معاملات البحث بـZod",
+          "title": "Validating Search Params with Zod (التحقّق من معاملات البحث بـZod)",
           "order": 13
         },
         {
           "slug": "handling-search-params-errors",
-          "title": "معالجة أخطاء معاملات البحث",
+          "title": "Handling Search Params Errors (معالجة أخطاء معاملات البحث)",
           "order": 14
         },
         {
           "slug": "more-on-the-link-component",
-          "title": "مزيد عن مكوّن الرابط (Link)",
+          "title": "More on the Link Component (مزيد عن مكوّن الرابط)",
           "order": 15
         },
         {
           "slug": "other-ways-to-navigate-programmatically",
-          "title": "طرق أخرى للتنقّل البرمجي",
+          "title": "Other ways to Navigate Programmatically (طرق أخرى للتنقّل البرمجي)",
           "order": 16
         },
         {
           "slug": "context",
-          "title": "السياق (Context)",
+          "title": "Context (السياق (Context))",
           "order": 17
         },
         {
           "slug": "passing-state-in-context",
-          "title": "تمرير الحالة في السياق (Passing State in Context)",
+          "title": "Passing State in Context (تمرير الحالة في السياق)",
           "order": 18
         },
         {
           "slug": "loader-functions-posts-page",
-          "title": "دوالّ التحميل: صفحة المنشورات",
+          "title": "Loader Functions: Posts Page (دوالّ التحميل: صفحة المنشورات)",
           "order": 19
         },
         {
           "slug": "adding-pagination",
-          "title": "إضافة ترقيم الصفحات",
+          "title": "Adding Pagination (إضافة ترقيم الصفحات)",
           "order": 20
         },
         {
           "slug": "loading-data-in-parallel-single-blog-post-page",
-          "title": "التحميل المتوازي: صفحة التدوينة المفردة",
+          "title": "Loading Data in Parallel: Single Blog Post Page (التحميل المتوازي: صفحة التدوينة المفردة)",
           "order": 21
         },
         {
           "slug": "pending-state-component",
-          "title": "مكوّن حالة الانتظار وضبط توقيته",
+          "title": "Pending State Component (مكوّن حالة الانتظار وضبط توقيته)",
           "order": 22
         },
         {
           "slug": "loading-data-in-the-background",
-          "title": "تحميل البيانات في الخلفية",
+          "title": "Loading Data in the Background (تحميل البيانات في الخلفية)",
           "order": 23
         },
         {
           "slug": "error-handling",
-          "title": "معالجة الأخطاء",
+          "title": "Error Handling (معالجة الأخطاء)",
           "order": 24
         },
         {
           "slug": "not-found-errors",
-          "title": "أخطاء عدم الوجود (Not Found Errors)",
+          "title": "Not Found Errors (أخطاء عدم الوجود)",
           "order": 25
         },
         {
           "slug": "catchboundary",
-          "title": "حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary",
+          "title": "CatchBoundary (حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary)",
           "order": 26
         },
         {
           "slug": "code-splitting",
-          "title": "تقسيم الشيفرة",
+          "title": "Code Splitting (تقسيم الشيفرة)",
           "order": 27
         },
         {
           "slug": "preloading",
-          "title": "التحميل المسبق (Preloading)",
+          "title": "Preloading (التحميل المسبق)",
           "order": 28
         },
         {
           "slug": "caching",
-          "title": "التخزين المؤقّت (Caching)",
+          "title": "Caching (التخزين المؤقّت)",
           "order": 29
         },
         {
           "slug": "caching-options",
-          "title": "خيارات التخزين المؤقّت",
+          "title": "Caching Options (خيارات التخزين المؤقّت)",
           "order": 30
         },
         {
           "slug": "protecting-routes",
-          "title": "حماية المسارات (Protecting Routes)",
+          "title": "Protecting Routes (حماية المسارات)",
           "order": 31
         },
         {
           "slug": "protecting-multiple-routes-with-layouts",
-          "title": "حماية مجموعة مسارات بتخطيط واحد",
+          "title": "Protecting Multiple Routes with Layouts (حماية مجموعة مسارات بتخطيط واحد)",
           "order": 32
         },
         {
           "slug": "more-topics-and-outro",
-          "title": "الختام: حصاد الدورة والمواضيع التالية",
+          "title": "More Topics & Outro (الختام: حصاد الدورة والمواضيع التالية)",
           "order": 33
         }
       ]

@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقّت (Caching)"
+title: "Caching (التخزين المؤقّت)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

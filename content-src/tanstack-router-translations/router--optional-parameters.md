@@ -1,5 +1,5 @@
 ---
-title: "المعاملات الاختيارية (Optional Parameters)"
+title: "Optional Parameters (المعاملات الاختيارية)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

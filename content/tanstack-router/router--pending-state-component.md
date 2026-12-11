@@ -1,5 +1,5 @@
 ---
-title: "مكوّن حالة الانتظار وضبط توقيته"
+title: "Pending State Component (مكوّن حالة الانتظار وضبط توقيته)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=8746s"
 ---

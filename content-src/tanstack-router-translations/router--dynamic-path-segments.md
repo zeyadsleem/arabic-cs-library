@@ -1,5 +1,5 @@
 ---
-title: "مقاطع المسار الديناميكية"
+title: "Dynamic Path Segments (مقاطع المسار الديناميكية)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

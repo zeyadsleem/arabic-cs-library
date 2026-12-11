@@ -1,5 +1,5 @@
 ---
-title: "التخطيطات بلا مسار (Pathless Layouts)"
+title: "Pathless Layouts (التخطيطات بلا مسار)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

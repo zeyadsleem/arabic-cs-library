@@ -1,5 +1,5 @@
 ---
-title: "حماية المسارات (Protecting Routes)"
+title: "Protecting Routes (حماية المسارات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=12190s"
 ---
