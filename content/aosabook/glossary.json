@@ -3461,7 +3461,7 @@
     },
     {
       "en": "mapper",
-      "ar": "مُوجِّه",
+      "ar": "مُحوِّل",
       "firstPage": "v1-packaging--index",
       "firstSection": "Declaring Data Files"
     },
@@ -5303,7 +5303,7 @@
     },
     {
       "en": "schema",
-      "ar": "مخطّط",
+      "ar": "بنية",
       "firstPage": "v1-vistrails--index",
       "firstSection": "23.3.3"
     },

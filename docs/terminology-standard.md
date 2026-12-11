@@ -457,6 +457,8 @@ Every checker here measures a proxy. These four blind spots cost a day to find, 
 
 **4. Wording changes fan out into the quiz and the glossary.** Quiz files quote page text and glossary rows carry page spellings, so one changed gloss can strand both. On the aosabook pass, two quiz quotes and two glossary rows went stale in a single commit. `check-quiz` catches the quotes and `check-term-variants` catches the rows: run both after any batch that changes wording, not at the end of the branch.
 
+**5. One Arabic word can carry two English terms and still be right.** `iteration` and `redundancy` are both التكرار in aosabook, and each is the standard rendering in its own field: iteration in bdb's log-cursor sentence, redundancy in Graphite's data copies and the distributed-systems chapter's section heading. They never share a chapter, so no reader meets both at once, and the only substitutes are الاحتياط and التضاعف, which read as spare capacity and as doubling rather than duplicated copies. Left as an accepted residual: `check-term-collisions` will keep reporting it and nobody should go and change it.
+
 ## Typos are not this pass
 
 A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
