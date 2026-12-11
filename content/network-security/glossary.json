@@ -1,55 +1,10 @@
 {
-  "course": "network-security",
-  "source": "Network Security (security.systemsapproach.org)",
-  "updated": "2026-12-11",
   "terms": [
-    {
-      "en": "authentication",
-      "ar": "مصادقة",
-      "firstPage": "authentication--index",
-      "firstSection": "5.1"
-    },
-    {
-      "en": "defense in depth",
-      "ar": "دفاع متعدّد الطبقات",
-      "firstPage": "firewall--index",
-      "firstSection": "9.1"
-    },
     {
       "en": "DNS",
       "ar": "أسماء نطاقات",
       "firstPage": "foreword--index",
       "firstSection": ""
-    },
-    {
-      "en": "firewalls",
-      "ar": "جدران حماية",
-      "firstPage": "firewall--index",
-      "firstSection": "9.1"
-    },
-    {
-      "en": "least privilege",
-      "ar": "أقل امتياز",
-      "firstPage": "firewall--index",
-      "firstSection": "9.1"
-    },
-    {
-      "en": "malware",
-      "ar": "برمجيات خبيثة",
-      "firstPage": "firewall--index",
-      "firstSection": "9.1"
-    },
-    {
-      "en": "nonce",
-      "ar": "قيمة غيرية",
-      "firstPage": "tls--index",
-      "firstSection": "6.1"
-    },
-    {
-      "en": "open design",
-      "ar": "تصميم مفتوح",
-      "firstPage": "crypto--index",
-      "firstSection": "3.1"
     },
     {
       "en": "Passkeys",
@@ -58,10 +13,610 @@
       "firstSection": ""
     },
     {
+      "en": "TLS",
+      "ar": "أمن طبقة النقل",
+      "firstPage": "infra--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "VPN",
+      "ar": "شبكة خاصة افتراضية",
+      "firstPage": "systems--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "adversary",
+      "ar": "خصم",
+      "firstPage": "key-distro--index",
+      "firstSection": "4"
+    },
+    {
+      "en": "alert",
+      "ar": "تنبيه",
+      "firstPage": "tls--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "ap",
+      "ar": "نقطة صول",
+      "firstPage": "systems--index",
+      "firstSection": "7.6.1"
+    },
+    {
+      "en": "aspa",
+      "ar": "تفويض مزود نظام مستقل",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.5"
+    },
+    {
+      "en": "asymmetric-key ciphers",
+      "ar": "شيفرات مفاتيح غير متماثلة",
+      "firstPage": "crypto--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "attacker",
+      "ar": "مهاجم",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "authentication",
+      "ar": "مصادقة",
+      "firstPage": "authentication--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "authentication server",
+      "ar": "خادم مصادقة",
+      "firstPage": "authentication--index",
+      "firstSection": "5.3"
+    },
+    {
+      "en": "availability",
+      "ar": "توافر",
+      "firstPage": "infra--index",
+      "firstSection": "8"
+    },
+    {
+      "en": "bindings",
+      "ar": "ربط",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.3"
+    },
+    {
+      "en": "birthday attacks",
+      "ar": "هجمات عيد ميلاد",
+      "firstPage": "systems--index",
+      "firstSection": "7.6.1"
+    },
+    {
+      "en": "bit vectors",
+      "ar": "متجهات بت",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1.3"
+    },
+    {
+      "en": "bootstrap",
+      "ar": "تهيئة",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "border gateway protocol",
+      "ar": "بروتوكول بوابة حدودية",
+      "firstPage": "infra--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "brute force",
+      "ar": "بحث شامل",
+      "firstPage": "tls--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "brute-force",
+      "ar": "بحث شامل",
+      "firstPage": "systems--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "cdn",
+      "ar": "شبكات توزيع",
+      "firstPage": "infra--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "certificate",
+      "ar": "شهادة",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "certificates",
+      "ar": "شهادات",
+      "firstPage": "systems--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "checksum",
+      "ar": "قيمة تحقق",
+      "firstPage": "crypto--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "choke-point",
+      "ar": "نقاط اختناق",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "cipher suite",
+      "ar": "مجموعة شيفرات",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "ciphers",
+      "ar": "شيفرات",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "client certificates",
+      "ar": "شهادات عميل",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "collisions",
+      "ar": "تصادمات",
+      "firstPage": "crypto--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "concatenation",
+      "ar": "دمج",
+      "firstPage": "crypto--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "confidentiality",
+      "ar": "سرية",
+      "firstPage": "tls--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "crls",
+      "ar": "قوائم إبطال",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1.3"
+    },
+    {
+      "en": "cryptographic hash",
+      "ar": "تجزئة تشفيرية",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "cryptographic hashes",
+      "ar": "دوال تجزئة تشفيرية",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "cryptography",
+      "ar": "تشفير",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "ctr",
+      "ar": "ضع عداد",
+      "firstPage": "systems--index",
+      "firstSection": "7.6.1"
+    },
+    {
+      "en": "customer-to-provider",
+      "ar": "من عميل إلى مزود",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.5"
+    },
+    {
+      "en": "datagram delivery",
+      "ar": "تسليم مخططات بيانات",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.4"
+    },
+    {
+      "en": "defense in depth",
+      "ar": "دفاع متعدّد الطبقات",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "diffie-hellman key exchange",
+      "ar": "تبادل مفاتيح بين ديفي هيلمان",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "discrete logarithm problem",
+      "ar": "مسألة لوغاريتم متقطع",
+      "firstPage": "crypto--index",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "downstream",
+      "ar": "اتجاه أسفل",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.2"
+    },
+    {
+      "en": "eavesdropper",
+      "ar": "متنصت",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "elliptic curve",
+      "ar": "منحنى بيضاوي",
+      "firstPage": "crypto--index",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "elliptic curves",
+      "ar": "منحنيات إهليلجية",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "end-to-end argument",
+      "ar": "حجة طرفية إلى طرف",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.5"
+    },
+    {
+      "en": "ephemeral",
+      "ar": "عابر",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "finite field diffie-hellman",
+      "ar": "ديفي-هيلمان ي حقول منتهية",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "firewalls",
+      "ar": "جدران حماية",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "flash crowd",
+      "ar": "اندفاع مفاجئ",
+      "firstPage": "principles--index",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "forward secrecy",
+      "ar": "سرية أمامية",
+      "firstPage": "tls--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "handshake",
+      "ar": "مصافحة",
+      "firstPage": "tls--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "hub and spoke",
+      "ar": "محور أذرع",
+      "firstPage": "systems--index",
+      "firstSection": "7.4"
+    },
+    {
+      "en": "ids",
+      "ar": "كشف تسلل",
+      "firstPage": "firewall--index",
+      "firstSection": "9.5"
+    },
+    {
+      "en": "infrastructure",
+      "ar": "بنية تحتية",
+      "firstPage": "infra--index",
+      "firstSection": "8"
+    },
+    {
+      "en": "initialization vectors",
+      "ar": "متجهات تهيئة",
+      "firstPage": "tls--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "integrity",
+      "ar": "سلامة",
+      "firstPage": "tls--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "interdomain routing",
+      "ar": "توجيه بين نطاقات",
+      "firstPage": "infra--index",
+      "firstSection": "8"
+    },
+    {
+      "en": "ips",
+      "ar": "منع تسلل",
+      "firstPage": "firewall--index",
+      "firstSection": "9.5"
+    },
+    {
+      "en": "kernel",
+      "ar": "نواة",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.5"
+    },
+    {
+      "en": "key distribution",
+      "ar": "توزيع مفاتيح",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "key distribution center",
+      "ar": "مركز توزيع مفاتيح",
+      "firstPage": "authentication--index",
+      "firstSection": "5.3"
+    },
+    {
+      "en": "keyed-hash message authentication codes",
+      "ar": "مصادقة رسائل بتجزئة مفتاحية",
+      "firstPage": "crypto--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "latency",
+      "ar": "زمن استجابة",
+      "firstPage": "principles--index",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "least common mechanism",
+      "ar": "أقل آلية مشتركة",
+      "firstPage": "principles--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "least privilege",
+      "ar": "أقل امتياز",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "library oses",
+      "ar": "أنظمة تشغيل مكتبية",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.5"
+    },
+    {
+      "en": "malware",
+      "ar": "برمجيات خبيثة",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "microsegmentation",
+      "ar": "تجزئة دقيقة",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.4"
+    },
+    {
+      "en": "middleboxes",
+      "ar": "سطاءات",
+      "firstPage": "tls--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "multi-factor authentication",
+      "ar": "مصادقة متعددة عوامل",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.1"
+    },
+    {
+      "en": "name space",
+      "ar": "ضاء أسماء",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "nat",
+      "ar": "ترجمة عناوين شبكة",
+      "firstPage": "systems--index",
+      "firstSection": "7.4.2"
+    },
+    {
+      "en": "network underlay",
+      "ar": "طبقة شبكة سفلية",
+      "firstPage": "firewall--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "nist",
+      "ar": "معهد طني للمعايير تقنية",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.3"
+    },
+    {
+      "en": "nonce",
+      "ar": "قيمة غيرية",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "nonrepudiation",
+      "ar": "عدم إنكار",
+      "firstPage": "crypto--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "open design",
+      "ar": "تصميم مفتوح",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "out of band",
+      "ar": "خارج نطاق",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "overlay networks",
+      "ar": "شبكات متداخلة",
+      "firstPage": "infra--index",
+      "firstSection": "8.3"
+    },
+    {
+      "en": "packet filter",
+      "ar": "مرشح حزم",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "packet headers",
+      "ar": "ترويسات حزم",
+      "firstPage": "principles--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "padding",
+      "ar": "حشو",
+      "firstPage": "systems--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "pairwise master key",
+      "ar": "مفتاح رئيس مزدوج مشترك",
+      "firstPage": "systems--index",
+      "firstSection": "7.6.1"
+    },
+    {
+      "en": "pairwise transient key",
+      "ar": "مفتاح عابر مزدوج",
+      "firstPage": "systems--index",
+      "firstSection": "7.6.1"
+    },
+    {
+      "en": "patching",
+      "ar": "رقع إصلاح",
+      "firstPage": "infra--index",
+      "firstSection": "8.3"
+    },
+    {
+      "en": "payloads",
+      "ar": "حمولات",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "peer-to-peer",
+      "ar": "من نظير إلى نظير",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.5"
+    },
+    {
+      "en": "perimeter firewall",
+      "ar": "جدار حماية محيط",
+      "firstPage": "firewall--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "pre-shared public keys",
+      "ar": "مفاتيح عامة مشتركة مسبقا",
+      "firstPage": "systems--index",
+      "firstSection": "7.4"
+    },
+    {
+      "en": "principals",
+      "ar": "جهات",
+      "firstPage": "systems--index",
+      "firstSection": "7.4"
+    },
+    {
+      "en": "protocol",
+      "ar": "بروتوكول",
+      "firstPage": "key-distro--index",
+      "firstSection": "4"
+    },
+    {
+      "en": "proxy",
+      "ar": "كيل",
+      "firstPage": "firewall--index",
+      "firstSection": "9.4"
+    },
+    {
+      "en": "public key",
+      "ar": "مفتاح عام",
+      "firstPage": "systems--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "public-key cipher",
+      "ar": "شيفرة مفاتيح عامة",
+      "firstPage": "key-distro--index",
+      "firstSection": "4"
+    },
+    {
+      "en": "quantum computing",
+      "ar": "حوسبة كمية",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.6"
+    },
+    {
+      "en": "redundancy",
+      "ar": "تكرار",
+      "firstPage": "infra--index",
+      "firstSection": "8.3"
+    },
+    {
+      "en": "replay attacks",
+      "ar": "هجمات إعادة",
+      "firstPage": "tls--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "rir",
+      "ar": "سجل إقليمي للإنترنت",
+      "firstPage": "infra--index",
+      "firstSection": "8.1.3"
+    },
+    {
+      "en": "router",
+      "ar": "موجه",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
       "en": "routers",
       "ar": "موجهات",
       "firstPage": "foreword--index",
       "firstSection": ""
+    },
+    {
+      "en": "routing security",
+      "ar": "أمن توجيه",
+      "firstPage": "infra--index",
+      "firstSection": "8.3"
+    },
+    {
+      "en": "secret passphrase",
+      "ar": "عبارة مرور سرية",
+      "firstPage": "systems--index",
+      "firstSection": "7.2"
     },
     {
       "en": "secret-key cipher",
@@ -76,16 +631,70 @@
       "firstSection": "7.1"
     },
     {
+      "en": "session resumption",
+      "ar": "استئناف جلسة",
+      "firstPage": "tls--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "shared secret",
+      "ar": "سر مشترك",
+      "firstPage": "key-distro--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "software-defined networks",
+      "ar": "شبكات معرفة ببرمجيات",
+      "firstPage": "firewall--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "subsystems",
+      "ar": "أنظمة رعية",
+      "firstPage": "systems--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "symmetric-key ciphers",
+      "ar": "شيفرات مفاتيح متماثلة",
+      "firstPage": "crypto--index",
+      "firstSection": "3.2"
+    },
+    {
       "en": "systems approach",
       "ar": "المنهج المنظومي",
       "firstPage": "foreword--index",
       "firstSection": ""
     },
     {
-      "en": "TLS",
-      "ar": "أمن طبقة النقل",
-      "firstPage": "infra--index",
-      "firstSection": "8.1"
+      "en": "threats",
+      "ar": "تهديدات",
+      "firstPage": "crypto--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "three-way handshake",
+      "ar": "مصافحة ثلاثية",
+      "firstPage": "tls--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "ticket granting server",
+      "ar": "خادم منح تذاكر",
+      "firstPage": "authentication--index",
+      "firstSection": "5.3"
+    },
+    {
+      "en": "timestamp",
+      "ar": "ختم زمني",
+      "firstPage": "authentication--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "two-factor authentication",
+      "ar": "مصادقة ثنائية عامل",
+      "firstPage": "firewall--index",
+      "firstSection": "9.4"
     },
     {
       "en": "upstream",
@@ -94,10 +703,40 @@
       "firstSection": "8.1"
     },
     {
-      "en": "VPN",
-      "ar": "شبكة خاصة افتراضية",
+      "en": "vm",
+      "ar": "آلة افتراضية",
       "firstPage": "systems--index",
-      "firstSection": "7.1"
+      "firstSection": "7.2"
+    },
+    {
+      "en": "webauthn",
+      "ar": "مصادقة يب",
+      "firstPage": "systems--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "wildcards",
+      "ar": "محارف بديلة",
+      "firstPage": "firewall--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "world wide web",
+      "ar": "شبكة عنكبوتية عالمية",
+      "firstPage": "tls--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "zero trust",
+      "ar": "ثقة صفرية",
+      "firstPage": "principles--index",
+      "firstSection": "2.3.2"
+    },
+    {
+      "en": "zero trust networking",
+      "ar": "شبكات خالية من ثقة",
+      "firstPage": "systems--index",
+      "firstSection": "7.4.2"
     }
   ]
 }
