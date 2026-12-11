@@ -1,5 +1,5 @@
 ---
-title: "تقنيات البرمجة الكائنية"
+title: "object-oriented Programming Techniques (تقنيات البرمجة الكائنية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-10/3-oo-programming-techniques"
 ---

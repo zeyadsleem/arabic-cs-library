@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات المحلية والعالمية"
+title: "Scope of Variables (المتغيّرات المحلية والعالمية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-6/4-scope-of-variables"
 ---

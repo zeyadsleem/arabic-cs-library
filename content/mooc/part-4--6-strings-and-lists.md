@@ -1,5 +1,5 @@
 ---
-title: "المزيد من السلاسل النصية والقوائم"
+title: "Strings and Lists (المزيد من السلاسل النصية والقوائم)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4/6-strings-and-lists"
 ---

@@ -1,16 +1,16 @@
 ---
-title: "الجزء 8"
+title: "Part 8 (الجزء 8)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-8"
 ---
 
 **صفحات هذا القسم:**
 
-- [الكائنات والتابعات](/book/mooc/part-8/1-objects-and-methods)
-- [الأصناف والكائنات](/book/mooc/part-8/2-classes-and-objects)
-- [تعريف الأصناف](/book/mooc/part-8/3-defining-classes)
-- [تعريف التوابع](/book/mooc/part-8/4-defining-methods)
-- [المزيد من أمثلة الأصناف](/book/mooc/part-8/5-more-examples-of-classes)
+- [Objects and Methods (الكائنات والتابعات)](/book/mooc/part-8/1-objects-and-methods)
+- [Classes and Objects (الأصناف والكائنات)](/book/mooc/part-8/2-classes-and-objects)
+- [Defining Classes (تعريف الأصناف)](/book/mooc/part-8/3-defining-classes)
+- [Defining Methods (تعريف التوابع)](/book/mooc/part-8/4-defining-methods)
+- [More Examples of Classes (المزيد من أمثلة الأصناف)](/book/mooc/part-8/5-more-examples-of-classes)
 
 **تمارين هذا القسم:**
 

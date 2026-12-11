@@ -1,5 +1,5 @@
 ---
-title: "القوائم"
+title: "Lists (القوائم)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4/3-lists"
 ---

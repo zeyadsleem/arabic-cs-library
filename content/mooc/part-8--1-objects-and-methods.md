@@ -1,5 +1,5 @@
 ---
-title: "الكائنات والتابعات"
+title: "Objects and Methods (الكائنات والتابعات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-8/1-objects-and-methods"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تعريف الدوال"
+title: "Defining Functions (تعريف الدوال)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-3/4-defining-functions"
 ---

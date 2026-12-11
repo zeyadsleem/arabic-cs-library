@@ -1,5 +1,5 @@
 ---
-title: "الحلقات البسيطة"
+title: "Simple Loops (الحلقات البسيطة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-2/4-simple-loops"
 ---

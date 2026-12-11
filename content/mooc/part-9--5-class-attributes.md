@@ -1,5 +1,5 @@
 ---
-title: "خصائص الصنف"
+title: "Class Attributes (خصائص الصنف)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/5-class-attributes"
 ---

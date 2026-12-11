@@ -1,5 +1,5 @@
 ---
-title: "قراءة الملفات"
+title: "Reading Files (قراءة الملفات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-6/1-reading-files"
 ---

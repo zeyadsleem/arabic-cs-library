@@ -1,5 +1,5 @@
 ---
-title: "الدوال كوسائط"
+title: "Functions as Arguments (الدوال كوسائط)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12/1-functions-as-arguments"
 ---

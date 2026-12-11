@@ -1,5 +1,5 @@
 ---
-title: "الأحداث"
+title: "Events (الأحداث)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-13/3-events"
 ---

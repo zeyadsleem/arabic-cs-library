@@ -1,5 +1,5 @@
 ---
-title: "الأصناف والكائنات"
+title: "Classes and Objects (الأصناف والكائنات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-8/2-classes-and-objects"
 ---

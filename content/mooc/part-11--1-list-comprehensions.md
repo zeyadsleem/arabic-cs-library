@@ -1,5 +1,5 @@
 ---
-title: "إدراكات القوائم"
+title: "List Comprehensions (إدراكات القوائم)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-11/1-list-comprehensions"
 ---

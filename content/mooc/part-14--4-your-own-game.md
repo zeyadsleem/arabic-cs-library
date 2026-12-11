@@ -1,5 +1,5 @@
 ---
-title: "لعبتك الخاصة"
+title: "Your Own Game (لعبتك الخاصة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-14/4-your-own-game"
 ---

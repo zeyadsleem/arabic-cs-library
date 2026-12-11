@@ -1,5 +1,5 @@
 ---
-title: "مزيد من الأمثلة على الأصناف"
+title: "More Examples with Classes (مزيد من الأمثلة على الأصناف)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/6-more-examples-with-classes"
 ---

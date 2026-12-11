@@ -1,5 +1,5 @@
 ---
-title: "معالجة الأخطاء"
+title: "Errors (معالجة الأخطاء)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-6/3-errors"
 ---

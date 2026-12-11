@@ -1,5 +1,5 @@
 ---
-title: "مصطلحات البرمجة"
+title: "Programming Terminology (مصطلحات البرمجة)"
 ---
 
 > **أهداف التعلّم**

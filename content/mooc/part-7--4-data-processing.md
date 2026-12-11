@@ -1,5 +1,5 @@
 ---
-title: "معالجة البيانات"
+title: "Data Processing (معالجة البيانات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/4-data-processing"
 ---

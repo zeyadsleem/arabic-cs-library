@@ -1,5 +1,5 @@
 ---
-title: "التعبيرات النمطية"
+title: "Regular Expressions (التعبيرات النمطية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12/4-regular-expressions"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التحريك"
+title: "Animation (التحريك)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-13/2-animation"
 ---

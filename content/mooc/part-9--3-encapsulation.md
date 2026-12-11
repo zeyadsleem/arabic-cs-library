@@ -1,5 +1,5 @@
 ---
-title: "التغليف"
+title: "Encapsulation (التغليف)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/3-encapsulation"
 ---

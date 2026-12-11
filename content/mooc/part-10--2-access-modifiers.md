@@ -1,5 +1,5 @@
 ---
-title: "مُعدِّلات الوصول"
+title: "Access Modifiers (مُعدِّلات الوصول)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-10/2-access-modifiers"
 ---

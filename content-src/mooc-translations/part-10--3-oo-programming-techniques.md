@@ -1,5 +1,5 @@
 ---
-title: "تقنيات البرمجة الكائنية"
+title: "object-oriented Programming Techniques (تقنيات البرمجة الكائنية)"
 ---
 
 > **أهداف التعلّم**

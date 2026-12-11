@@ -1,5 +1,5 @@
 ---
-title: "مصطلحات البرمجة"
+title: "Programming Terminology (مصطلحات البرمجة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-2/1-programming-terminology"
 ---

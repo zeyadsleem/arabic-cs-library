@@ -1,5 +1,5 @@
 ---
-title: "مشروع اللعبة"
+title: "Game Project (مشروع اللعبة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-14/1-game-project"
 ---

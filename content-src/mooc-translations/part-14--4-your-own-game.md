@@ -1,5 +1,5 @@
 ---
-title: "لعبتك الخاصة"
+title: "Your Own Game (لعبتك الخاصة)"
 ---
 
 ## The last programming exercise (تمرين البرمجة الأخير)
