@@ -2647,6 +2647,10 @@
     "/book/patterns-dev/vanilla/factory-pattern/": "quizzes/patterns-dev-vanilla--factory-pattern.json",
     "/book/patterns-dev/vanilla/index/": "quizzes/patterns-dev-vanilla--index.json",
     "/book/patterns-dev/vanilla/module-pattern/": "quizzes/patterns-dev-vanilla--module-pattern.json",
-    "/book/patterns-dev/vanilla/singleton-pattern/": "quizzes/patterns-dev-vanilla--singleton-pattern.json"
+    "/book/patterns-dev/vanilla/singleton-pattern/": "quizzes/patterns-dev-vanilla--singleton-pattern.json",
+    "/book/patterns-dev/vanilla/mediator-pattern/": "quizzes/patterns-dev-vanilla--mediator-pattern.json",
+    "/book/patterns-dev/vanilla/mixin-pattern/": "quizzes/patterns-dev-vanilla--mixin-pattern.json",
+    "/book/patterns-dev/vanilla/observer-pattern/": "quizzes/patterns-dev-vanilla--observer-pattern.json",
+    "/book/patterns-dev/vanilla/prototype-pattern/": "quizzes/patterns-dev-vanilla--prototype-pattern.json"
   }
 }
