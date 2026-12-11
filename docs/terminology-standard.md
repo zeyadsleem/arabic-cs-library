@@ -111,7 +111,7 @@ If you find another generated course, add it to this list in the same pull reque
 
 ## Committing generated files
 
-CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `english.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
+CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
 
 The last step before every push is one command: `bash scripts/prepush.sh`. It runs `pnpm install --frozen-lockfile`, then the full content build (`npm run content`), then stages everything under `src/lib/generated` and under `content`, then prints exactly what it staged and stops without committing. Read that list, commit it with your own message, and push.
 

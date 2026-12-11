@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import MarkdownIt from 'markdown-it';
@@ -18,10 +17,6 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const contentDir = path.join(root, 'content');
 const generatedDir = path.join(root, 'src', 'lib', 'generated');
-
-/** @param {string} script مسار سكربت يُنفَّذ بـ node من جذر المستودع. */
-const runNode = (script) =>
-  execFileSync(process.execPath, [script], { cwd: root, stdio: 'inherit' });
 
 const library = JSON.parse(
   fs.readFileSync(path.join(contentDir, 'library.json'), 'utf8')
@@ -288,10 +283,6 @@ const normalizeText = (text) =>
 const run = () => {
   fs.rmSync(generatedDir, { recursive: true, force: true });
   fs.mkdirSync(path.join(generatedDir, 'sections'), { recursive: true });
-
-  // english.json يُولَّد من english-sentences.csv في سكربت مستقل، فنعيد توليده
-  // هنا كي لا يحذفه التفريغ الكامل لمجلد generated قبل بناء الموقع.
-  runNode('scripts/build-english.mjs');
 
   const searchIndex = [];
   const flatSections = [];
