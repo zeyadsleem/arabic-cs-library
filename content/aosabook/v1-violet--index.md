@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/violet.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Violet
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Violet
 
 # The Architecture of Open Source Applications (Volume 1) Violet (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: Violet)
 

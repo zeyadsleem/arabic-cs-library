@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)Processing.js"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)Processing.js
+The Architecture of Open Source Applications (Volume 2) Processing.js
 
 # The Architecture of Open Source Applications (Volume 2) Processing.js
 

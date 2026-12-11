@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/gpsd.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GPSD
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GPSD
 
 # The Architecture of Open Source Applications (Volume 2) GPSD (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GPSD)
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/eclipse.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Eclipse
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Eclipse
 
 # The Architecture of Open Source Applications (Volume 1) Eclipse (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Eclipse)
 

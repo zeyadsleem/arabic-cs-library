@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Continuous Integr
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Continuous Integration
+The Architecture of Open Source Applications (Volume 1) Continuous Integration
 
 # The Architecture of Open Source Applications (Volume 1) Continuous Integration
 

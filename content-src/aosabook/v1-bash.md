@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)The Bourne-Again 
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)The Bourne-Again Shell
+The Architecture of Open Source Applications (Volume 1) The Bourne-Again Shell
 
 # The Architecture of Open Source Applications (Volume 1) The Bourne-Again Shell
 

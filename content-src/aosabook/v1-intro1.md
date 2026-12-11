@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Introduction"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Introduction
+The Architecture of Open Source Applications (Volume 1) Introduction
 
 # The Architecture of Open Source Applications (Volume 1) Introduction
 

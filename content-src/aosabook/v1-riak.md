@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Riak and Erlang/O
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Riak and Erlang/OTP
+The Architecture of Open Source Applications (Volume 1) Riak and Erlang/OTP
 
 # The Architecture of Open Source Applications (Volume 1) Riak and Erlang/OTP
 

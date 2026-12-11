@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Sendmail"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Sendmail
+The Architecture of Open Source Applications (Volume 1) Sendmail
 
 # The Architecture of Open Source Applications (Volume 1) Sendmail
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Jitsi"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Jitsi
+The Architecture of Open Source Applications (Volume 1) Jitsi
 
 # The Architecture of Open Source Applications (Volume 1) Jitsi
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/sqlalchemy.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)SQLAlchemy
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) SQLAlchemy
 
 # The Architecture of Open Source Applications (Volume 2) SQLAlchemy (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) SQLAlchemy)
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/llvm.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)LLVM
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) LLVM
 
 # The Architecture of Open Source Applications (Volume 1) LLVM (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) LLVM)
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/cmake.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)CMake
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) CMake
 
 # The Architecture of Open Source Applications (Volume 1) CMake (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: CMake)
 

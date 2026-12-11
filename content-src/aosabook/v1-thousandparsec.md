@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Thousand Parsec"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Thousand Parsec
+The Architecture of Open Source Applications (Volume 1) Thousand Parsec
 
 # The Architecture of Open Source Applications (Volume 1) Thousand Parsec
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)The Glasgow Haske
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)The Glasgow Haskell Compiler
+The Architecture of Open Source Applications (Volume 2) The Glasgow Haskell Compiler
 
 # The Architecture of Open Source Applications (Volume 2) The Glasgow Haskell Compiler
 

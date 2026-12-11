@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)The Yocto Project
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)The Yocto Project
+The Architecture of Open Source Applications (Volume 2) The Yocto Project
 
 # The Architecture of Open Source Applications (Volume 2) The Yocto Project
 

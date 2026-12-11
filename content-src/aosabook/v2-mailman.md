@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)GNU Mailman"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)GNU Mailman
+The Architecture of Open Source Applications (Volume 2) GNU Mailman
 
 # The Architecture of Open Source Applications (Volume 2) GNU Mailman
 

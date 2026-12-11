@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/jitsi.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Jitsi
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Jitsi
 
 # The Architecture of Open Source Applications (Volume 1) Jitsi (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Jitsi)
 

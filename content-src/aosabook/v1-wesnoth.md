@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Battle for Wesnot
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Battle for Wesnoth
+The Architecture of Open Source Applications (Volume 1) Battle for Wesnoth
 
 # The Architecture of Open Source Applications (Volume 1) Battle for Wesnoth
 

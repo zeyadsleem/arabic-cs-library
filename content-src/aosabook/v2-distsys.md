@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)Scalable Web Arch
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)Scalable Web Architecture and Distributed Systems
+The Architecture of Open Source Applications (Volume 2) Scalable Web Architecture and Distributed Systems
 
 # The Architecture of Open Source Applications (Volume 2) Scalable Web Architecture and Distributed Systems
 

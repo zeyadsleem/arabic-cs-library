@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/hdfs.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)نظام الملفات الموزّع لـ Hadoop
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) نظام الملفات الموزّع لـ Hadoop
 
 # The Architecture of Open Source Applications (Volume 1) The Hadoop Distributed File System (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) نظام الملفات الموزّع لـ Hadoop)
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)The NoSQL Ecosyst
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)The NoSQL Ecosystem
+The Architecture of Open Source Applications (Volume 1) The NoSQL Ecosystem
 
 # The Architecture of Open Source Applications (Volume 1) The NoSQL Ecosystem
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)SocialCalc"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)SocialCalc
+The Architecture of Open Source Applications (Volume 1) SocialCalc
 
 # The Architecture of Open Source Applications (Volume 1) SocialCalc
 

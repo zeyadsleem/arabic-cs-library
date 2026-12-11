@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)MediaWiki"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)MediaWiki
+The Architecture of Open Source Applications (Volume 2) MediaWiki
 
 # The Architecture of Open Source Applications (Volume 2) MediaWiki
 

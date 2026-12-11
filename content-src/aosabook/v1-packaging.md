@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Python Packaging"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Python Packaging
+The Architecture of Open Source Applications (Volume 1) Python Packaging
 
 # The Architecture of Open Source Applications (Volume 1) Python Packaging
 

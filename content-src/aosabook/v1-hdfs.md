@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)The Hadoop Distri
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)The Hadoop Distributed File System
+The Architecture of Open Source Applications (Volume 1) The Hadoop Distributed File System
 
 # The Architecture of Open Source Applications (Volume 1) The Hadoop Distributed File System
 

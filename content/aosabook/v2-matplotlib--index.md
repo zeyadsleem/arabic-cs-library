@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/matplotlib.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)matplotlib
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) matplotlib
 
 # The Architecture of Open Source Applications (Volume 2) matplotlib (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) matplotlib)
 

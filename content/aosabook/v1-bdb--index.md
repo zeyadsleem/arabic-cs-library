@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/bdb.html
 ---
 
-المعمارية المصادر المفتوحة (المجلد الأول)Berkeley DB
+معمارية المصادر المفتوحة (المجلد الأول) Berkeley DB
 
 # The Architecture of Open Source Applications (Volume 1) Berkeley DB (هندسة تطبيقات البرمجيات مفتوحة المصدر (المجلد الأول) Berkeley DB)
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)GPSD"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)GPSD
+The Architecture of Open Source Applications (Volume 2) GPSD
 
 # The Architecture of Open Source Applications (Volume 2) GPSD
 

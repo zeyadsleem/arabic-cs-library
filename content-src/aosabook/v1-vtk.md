@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)VTK"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)VTK
+The Architecture of Open Source Applications (Volume 1) VTK
 
 # The Architecture of Open Source Applications (Volume 1) VTK
 

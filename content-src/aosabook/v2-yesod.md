@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)Yesod"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)Yesod
+The Architecture of Open Source Applications (Volume 2) Yesod
 
 # The Architecture of Open Source Applications (Volume 2) Yesod
 

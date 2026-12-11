@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/mailman.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GNU Mailman
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GNU Mailman
 
 # The Architecture of Open Source Applications (Volume 2) GNU Mailman (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GNU Mailman)
 

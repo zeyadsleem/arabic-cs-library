@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)SnowFlock"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)SnowFlock
+The Architecture of Open Source Applications (Volume 1) SnowFlock
 
 # The Architecture of Open Source Applications (Volume 1) SnowFlock
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/selenium.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Selenium WebDriver
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Selenium WebDriver
 
 # The Architecture of Open Source Applications (Volume 1) Selenium WebDriver (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Selenium WebDriver)
 

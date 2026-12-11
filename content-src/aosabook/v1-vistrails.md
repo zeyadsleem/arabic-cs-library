@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)VisTrails"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)VisTrails
+The Architecture of Open Source Applications (Volume 1) VisTrails
 
 # The Architecture of Open Source Applications (Volume 1) VisTrails
 

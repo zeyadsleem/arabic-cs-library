@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)SQLAlchemy"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)SQLAlchemy
+The Architecture of Open Source Applications (Volume 2) SQLAlchemy
 
 # The Architecture of Open Source Applications (Volume 2) SQLAlchemy
 

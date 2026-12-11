@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/socialcalc.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)SocialCalc
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SocialCalc
 
 # The Architecture of Open Source Applications (Volume 1) SocialCalc (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SocialCalc)
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/twisted.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Twisted
+معمارية تطبيقات المصادر المفتوحة (المجلد 2) Twisted
 
 # The Architecture of Open Source Applications (Volume 2) Twisted (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Twisted)
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)The Dynamic Langu
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)The Dynamic Language Runtime and the Iron Languages
+The Architecture of Open Source Applications (Volume 2) The Dynamic Language Runtime and the Iron Languages
 
 # The Architecture of Open Source Applications (Volume 2) The Dynamic Language Runtime and the Iron Languages
 

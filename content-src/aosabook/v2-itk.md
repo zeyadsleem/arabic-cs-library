@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)ITK"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)ITK
+The Architecture of Open Source Applications (Volume 2) ITK
 
 # The Architecture of Open Source Applications (Volume 2) ITK
 

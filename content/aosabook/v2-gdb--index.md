@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/gdb.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GDB
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GDB
 
 # The Architecture of Open Source Applications (Volume 2) GDB (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GDB)
 

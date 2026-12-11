@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/ironlang.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)بيئة تشغيل اللغات الديناميكية ولغات Iron
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) بيئة تشغيل اللغات الديناميكية ولغات Iron
 
 # The Architecture of Open Source Applications (Volume 2) The Dynamic Language Runtime and the Iron Languages (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) بيئة تشغيل اللغات الديناميكية ولغات Iron)
 

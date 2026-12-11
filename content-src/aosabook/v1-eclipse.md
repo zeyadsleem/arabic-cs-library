@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Eclipse"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Eclipse
+The Architecture of Open Source Applications (Volume 1) Eclipse
 
 # The Architecture of Open Source Applications (Volume 1) Eclipse
 

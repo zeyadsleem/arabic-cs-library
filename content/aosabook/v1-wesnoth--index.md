@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/wesnoth.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)معركة ويسنوث
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) معركة ويسنوث
 
 # The Architecture of Open Source Applications (Volume 1) Battle for Wesnoth (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: معركة ويسنوث)
 

@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Audacity"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Audacity
+The Architecture of Open Source Applications (Volume 1) Audacity
 
 # The Architecture of Open Source Applications (Volume 1) Audacity
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/puppet.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Puppet
+معمارية تطبيقات المصادر المفتوحة (المجلد 2) Puppet
 
 # The Architecture of Open Source Applications (Volume 2) Puppet (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Puppet)
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/snowflock.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)SnowFlock
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SnowFlock
 
 # The Architecture of Open Source Applications (Volume 1) SnowFlock (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SnowFlock)
 

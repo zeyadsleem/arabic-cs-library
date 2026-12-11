@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)FreeRTOS"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)FreeRTOS
+The Architecture of Open Source Applications (Volume 2) FreeRTOS
 
 # The Architecture of Open Source Applications (Volume 2) FreeRTOS
 

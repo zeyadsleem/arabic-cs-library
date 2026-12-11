@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Asterisk"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Asterisk
+The Architecture of Open Source Applications (Volume 1) Asterisk
 
 # The Architecture of Open Source Applications (Volume 1) Asterisk
 

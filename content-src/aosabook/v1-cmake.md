@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)CMake"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)CMake
+The Architecture of Open Source Applications (Volume 1) CMake
 
 # The Architecture of Open Source Applications (Volume 1) CMake
 

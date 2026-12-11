@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)GDB"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)GDB
+The Architecture of Open Source Applications (Volume 2) GDB
 
 # The Architecture of Open Source Applications (Volume 2) GDB
 

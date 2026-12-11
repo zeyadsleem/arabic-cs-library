@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/yocto.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Yocto Project
+معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yocto Project
 
 # The Architecture of Open Source Applications (Volume 2) The Yocto Project (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yocto Project)
 

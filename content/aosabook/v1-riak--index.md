@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/riak.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Riak وErlang/OTP
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Riak وErlang/OTP
 
 # The Architecture of Open Source Applications (Volume 1) Riak and Erlang/OTP (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Riak وErlang/OTP)
 

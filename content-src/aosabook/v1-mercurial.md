@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Mercurial"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Mercurial
+The Architecture of Open Source Applications (Volume 1) Mercurial
 
 # The Architecture of Open Source Applications (Volume 1) Mercurial
 

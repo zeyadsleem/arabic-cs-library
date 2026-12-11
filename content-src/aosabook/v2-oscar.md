@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)OSCAR"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)OSCAR
+The Architecture of Open Source Applications (Volume 2) OSCAR
 
 # The Architecture of Open Source Applications (Volume 2) OSCAR
 

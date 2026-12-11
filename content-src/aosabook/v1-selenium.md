@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Selenium WebDrive
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Selenium WebDriver
+The Architecture of Open Source Applications (Volume 1) Selenium WebDriver
 
 # The Architecture of Open Source Applications (Volume 1) Selenium WebDriver
 

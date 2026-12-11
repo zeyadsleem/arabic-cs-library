@@ -4,7 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/mercurial.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Mercurial
+معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Mercurial
 
 # The Architecture of Open Source Applications (Volume 1) Mercurial (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Mercurial)
 

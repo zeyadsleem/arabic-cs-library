@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 2)Open MPI"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 2)Open MPI
+The Architecture of Open Source Applications (Volume 2) Open MPI
 
 # The Architecture of Open Source Applications (Volume 2) Open MPI
 

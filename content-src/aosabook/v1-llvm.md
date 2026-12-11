@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)LLVM"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)LLVM
+The Architecture of Open Source Applications (Volume 1) LLVM
 
 # The Architecture of Open Source Applications (Volume 1) LLVM
 

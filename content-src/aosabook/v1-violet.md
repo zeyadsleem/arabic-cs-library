@@ -3,7 +3,7 @@ title: "The Architecture of Open Source Applications (Volume 1)Violet"
 lang: en
 ---
 
-The Architecture of Open Source Applications (Volume 1)Violet
+The Architecture of Open Source Applications (Volume 1) Violet
 
 # The Architecture of Open Source Applications (Volume 1) Violet
 
