@@ -24,11 +24,11 @@ source: https://www.interdb.jp/pg/pgsql10/index.html
 
 تستدعي أداة pg_basebackup هذين الأمرين داخليًا وترث ميزاتهما.
 
-** معلومات
+**معلومات**
 
 الأمران pg_backup_start وpg_backup_stop معرّفان في [xlogfuncs.c](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xlogfuncs.c).
 
-** معلومات تاريخية
+**معلومات تاريخية**
 
 حتى الإصدار 14، كان الأمر pg_backup_start والأمر pg_backup_stop يُسمّيان pg_start_backup وpg_stop_backup على الترتيب.
 
@@ -80,7 +80,7 @@ START TIMELINE: 1
 
 أثناء الاستعادة، يسترجع PostgreSQL القيمة *CHECKPOINT LOCATION* من ملف backup_label ليقرأ سجل نقطة التفتيش من سجل الأرشيف المناسب. ثم يحدّد نقطة إعادة التنفيذ ويبدأ عملية الاستعادة.
 
-** لماذا يمكن إنشاء نسخة احتياطية أساسية باستخدام أدوات أرشفة عامة مثل cp أو scp؟
+**لماذا يمكن إنشاء نسخة احتياطية أساسية باستخدام أدوات أرشفة عامة مثل cp أو scp؟**
 
 الجواب يكمن في عملية الاستعادة. فهي تستعيد تجمّع قاعدة البيانات إلى حالة متسقة حتى إذا كانت الملفات غير متسقة فيزيائيًا.
 
@@ -146,7 +146,7 @@ base              pg_dynshmem   pg_notify      pg_stat_tmp   pg_xact
 current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.conf
 ```
 
-** لماذا تستخدم pg_basebackup عملية walsender؟
+**لماذا تستخدم pg_basebackup عملية walsender؟**
 
 تتولّى عملية walsender النسخ المتماثل، كما هو موضّح في [الفصل 11](/book/postgres-internals/pgsql11/index).
 
@@ -162,7 +162,7 @@ current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.con
 | --- | --- |
 | PostgreSQL-Backup-Manifest-Version | رقم إصدار بيان النسخ الاحتياطي. |
 | Files | قائمة كائنات تحتوي على مسار كل ملف وحجمه وبصمته وغير ذلك. |
-| WAL-Ranges | الخط الزمني ونطاق LSN أثناء إجراء النسخ الاحتياطي: **Start-LSN**: LSN الخاص بنقطة إعادة التنفيذ الناتجة عن CHECKPOINT عند استدعاء الدالة do_pg_backup_start(). ** End-LSN**: LSN الخاص بسجل WAL الذي أنشأته الدالة do_pg_backup_stop(). |
+| WAL-Ranges | الخط الزمني ونطاق LSN أثناء إجراء النسخ الاحتياطي: **Start-LSN**: LSN الخاص بنقطة إعادة التنفيذ الناتجة عن CHECKPOINT عند استدعاء الدالة do_pg_backup_start(). **End-LSN**: LSN الخاص بسجل WAL الذي أنشأته الدالة do_pg_backup_stop(). |
 | Manifest-Checksum | قيمة البصمة لملف البيان هذا. |
 
 وفيما يلي مثال منقول لملف بيان النسخ الاحتياطي:
@@ -218,7 +218,7 @@ recovery_target_time = "2024-1-1 12:05 GMT"
 
 عند تشغيل PostgreSQL، يدخل وضع PITR إذا كان تجمّع قاعدة البيانات يحتوي على ملف **backup_label** وملف **recovery.signal** (أو recovery.conf في الإصدار 11 أو أقدم).
 
-** recovery.conf / recovery.signal
+**recovery.conf / recovery.signal**
 
 أزال الإصدار 12 (2019) ملف recovery.conf؛ وأصبحت جميع معلمات الاستعادة تُكتب الآن في postgresql.conf.
 
@@ -249,7 +249,7 @@ $ touch /usr/local/pgsql/data/recovery.signal
 
 تحتوي سجلات عمليتي الالتزام والإلغاء على طابع زمني يشير إلى وقت حدوث كل عملية (معرّف في `xl_xact_commit` و`xl_xact_abort`).
 
-** ** xl_xact_commit
+**xl_xact_commit**
 
 ```
 /* Version 9.5 or later */
@@ -285,7 +285,7 @@ typedef struct xl_xact_commit
 } xl_xact_commit;
 ```
 
-** ** xl_xact_abort
+**xl_xact_abort**
 
 ```
 /* Version 9.5 or later */
@@ -318,7 +318,7 @@ typedef struct xl_xact_abort
 
 لذلك، إذا ضُبط [recovery_target_time](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIME)، يقرّر PostgreSQL ما إذا كان سيواصل الاستعادة كلما أعاد تنفيذ سجل التزام أو إلغاء. ويقارن PostgreSQL وقت الهدف بالطابع الزمني في السجل؛ فإذا تجاوز الطابع الزمني وقت الهدف، تنتهي عملية PITR.
 
-** معلومات
+**معلومات**
 
 الدالة read_backup_label() معرّفة في [xlog.c](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xlog.c). والبنيتان xl_xact_commit وxl_xact_abort معرّفتان في [xact.h](https://github.com/postgres/postgres/blob/master/src/include/access/xact.h).
 
@@ -386,7 +386,7 @@ $ cat /home/postgres/archivelogs/00000002.history
 
 وبهذه الطريقة، يوفّر كل ملف تاريخ خط زمني سجلًا كاملًا لتجمّع قاعدة بيانات مستعاد بعينه. علاوة على ذلك، تستخدم عملية PITR نفسها هذا الملف. ويشرح القسم التالي التفاصيل.
 
-** معلومات
+**معلومات**
 
 تغيّر تنسيق ملف تاريخ الخط الزمني في الإصدار 9.3 (2013).
 

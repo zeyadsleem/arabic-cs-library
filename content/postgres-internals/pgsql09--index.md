@@ -34,7 +34,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 لذلك فإن قاعدة بيانات بلا WAL معرّضة لأعطال النظام.
 
-** معلومات تاريخية
+**معلومات تاريخية**
 
 قبل الإصدار 7.1، كان PostgreSQL ينفّذ كتابات متزامنة على القرص بإصدار استدعاء النظام sync كلما تغيّرت صفحة في الذاكرة.
 
@@ -50,7 +50,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 عند التفكير في استعادة قاعدة البيانات، يتبادر إلى الذهن سؤال مباشر: من أين تبدأ الاستعادة بالضبط؟ الجواب هو **نقطة إعادة التنفيذ** (REDO point). ونقطة إعادة التنفيذ هي موقع سجل XLOG المكتوب في اللحظة التي بدأت فيها أحدث **نقطة تفتيش** (checkpoint). (تُوصف نقاط التفتيش في القسم 9.7.) ولا تنفصل عملية الاستعادة عن عملية نقطة التفتيش.
 
-** معلومات
+**معلومات**
 
 نُفِّذت آلية WAL وعملية نقطة التفتيش في الوقت نفسه في الإصدار 7.1.
 
@@ -60,7 +60,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 #### Figure 9.2. Insertion operations with WAL. (الشكل 9.2. عمليات الإدراج باستخدام WAL.)
 
-** إشارات
+**إشارات**
 
 يوضّح «LSN الخاص بالجدول TABLE_A» قيمة 'pd_lsn' داخل ترويسة صفحة TABLE_A. ويُقصد بـ«LSN الخاص بالصفحة» الأمر نفسه.
 
@@ -116,7 +116,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 تضمن هذه الآلية استعادة قاعدة البيانات حتى إذا حدثت أخطاء في كتابة البيانات بسبب انهيار.
 
-** WAL والنسخ الاحتياطي والنسخ المتماثل
+**WAL والنسخ الاحتياطي والنسخ المتماثل**
 
 كما ذُكر أعلاه، يمنع WAL فقدان البيانات بسبب انهيار العمليات أو نظام التشغيل. ومع ذلك، تُفقد البيانات إذا حدث عطل في نظام الملفات أو في وسيط التخزين. ولمعالجة مثل هذه الأعطال، يوفّر PostgreSQL ميزتي [النسخ الاحتياطي المتصل](/book/postgres-internals/pgsql10/index) و[النسخ المتماثل](/book/postgres-internals/pgsql11/index).
 
@@ -125,7 +125,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 لمزيد من المعلومات، انظر الفصول [10](/book/postgres-internals/pgsql10/index) و[11](/book/postgres-internals/pgsql11/index) و[12](/book/postgres-internals/pgsql12/index) على الترتيب.
 
-** هل يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي؟
+**هل يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي؟**
 
 لا. لا يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي.
 
@@ -141,7 +141,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 سعة سجل المعاملات غير محدودة فعليًا. ومع أن مساحة عناوين من 8 بايتات هائلة، فإن إدارة ملف واحد بهذا الحجم مستحيلة. لذلك يقسّم PostgreSQL سجل المعاملات إلى ملفات أصغر، عادةً 16 ميغابايت لكل ملف. ويُعرف كل ملف باسم **قطعة WAL** (WAL segment). انظر الشكل 9.6.
 
-** حجم ملف قطعة WAL
+**حجم ملف قطعة WAL**
 
 في الإصدار 11 أو أحدث، يمكن ضبط حجم ملف قطعة WAL عبر خيار [&ndash;wal-segsize](https://www.postgresql.org/docs/current/static/app-initdb.html) عند إنشاء تجمّع PostgreSQL باستخدام الأمر `initdb`.
 
@@ -151,7 +151,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 اسم ملف قطعة WAL عدد سداسي عشري من 24 خانة. وقاعدة التسمية كما يلي:
 
-$$ \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\text{LSN}-1}{16\text{M}*256} + ( \text{uint32})\left(\frac{\text{LSN}-1}{16\text{M}}\right) \% 256 $$ ** timelineId
+$$ \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\text{LSN}-1}{16\text{M}*256} + ( \text{uint32})\left(\frac{\text{LSN}-1}{16\text{M}}\right) \% 256 $$ **timelineId**
 
 يستخدم WAL في PostgreSQL مفهوم **timelineId** (عدد صحيح غير مُوقَّع من 4 بايتات) من أجل الاستعادة الزمنية (PITR)، وهو ما يُوصف في [الفصل 10](/book/postgres-internals/pgsql10/index).
 
@@ -161,7 +161,7 @@ $$ \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\tex
 
 وبالمثل، بعد امتلاء 0000000100000001000000FF، يوفّر PostgreSQL الملف 000000010000000200000000، وهكذا.
 
-** pg_xlogfile_name / pg_walfile_name
+**pg_xlogfile_name / pg_walfile_name**
 
 تحدّد الدالة المدمجة pg_xlogfile_name (في الإصدار 9.6 أو أقدم) أو pg_walfile_name (في الإصدار 10 أو أحدث) اسم ملف قطعة WAL الذي يحتوي على LSN محدَّد.
 
@@ -181,7 +181,7 @@ testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, "SEL
 
 في المقابل، تحتوي كل الصفحات التالية على معلومات صفحة معرّفة بالبنية `XLogPageHeaderData`. وبعد ترويسة الصفحة، تُكتب سجلات XLOG في كل صفحة بالتسلسل من البداية. انظر الشكل 9.7.
 
-** ** XLogLongPageHeaderData
+**XLogLongPageHeaderData**
 
 ```python
 typedef XLogPageHeaderData *XLogPageHeader;
@@ -200,7 +200,7 @@ typedef struct XLogLongPageHeaderData
 } XLogLongPageHeaderData;
 ```
 
-** ** XLogPageHeaderData
+**XLogPageHeaderData**
 
 ```python
 /*
@@ -261,11 +261,11 @@ typedef struct XLogRecord
 } XLogRecord;
 ```
 
-** جزء الترويسة من سجل XLOG في الإصدار 9.5 أو أحدث.
+**جزء الترويسة من سجل XLOG في الإصدار 9.5 أو أحدث.**
 
 في الإصدار 9.5 أو أحدث، حُذف المتغيّر xl_len من بنية XLogRecord لتحسين التنسيق وتقليل الحجم ببضعة بايتات.
 
-** ** XLogRecord
+**XLogRecord**
 
 ```
 typedef struct XLogRecord
@@ -302,7 +302,7 @@ typedef struct XLogRecord
 - في عبارة UPDATE، يُضبط xl_info على XLOG_HEAP_UPDATE. وتعيد الدالة heap_xlog_update() تنفيذ السجل أثناء الاستعادة.
 - عند الالتزام بمعاملة، يُضبط xl_rmid وxl_info على RM_XACT وXLOG_XACT_COMMIT على الترتيب. وتعيد الدالة xact_redo_commit() تنفيذ هذا السجل أثناء الاستعادة.
 
-** معلومات
+**معلومات**
 
 بنية XLogRecord في الإصدار 9.4 أو أقدم معرّفة في [xlog.h](https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/access/xlog.h)، وفي الإصدار 9.5 أو أحدث توجد في [xlogrecord.h](https://github.com/postgres/postgres/blob/master/src/include/access/xlogrecord.h).
 
@@ -328,7 +328,7 @@ typedef struct XLogRecord
 
 تحتوي بنية `BkpBlock` على متغيّرات تحدّد الصفحة في تجمّع قاعدة البيانات (relfilenode، ورقم التفريعة (fork) للعلاقة، ورقم الكتلة). كما تخزّن موضع البداية وطول المساحة الحرة في الصفحة.
 
-** ** BkpBlock
+**BkpBlock**
 
 ```
 typedef struct BkpBlock @ include/access/xlog_internal.h
@@ -353,7 +353,7 @@ typedef struct BkpBlock @ include/access/xlog_internal.h
 
 تحتوي بنية `xl_heap_insert` على متغيّرات تحدّد الصف المُدرَج في تجمّع قاعدة البيانات (relfilenode الخاص بالجدول وTID الخاص بالصف) وعلى علامة ظهور الصف.
 
-** ** xl_heap_insert
+**xl_heap_insert**
 
 ```
 typedef struct BlockIdData
@@ -390,7 +390,7 @@ typedef struct xl_heap_insert
 } xl_heap_insert;
 ```
 
-** معلومات
+**معلومات**
 
 يرد سبب إزالة بضعة بايتات من الصف المُدرَج في تعليق الشيفرة المصدرية لبنية xl_heap_header:
 
@@ -403,7 +403,7 @@ typedef struct xl_heap_insert
 1. بنية XLogRecord (جزء الترويسة).
 2. بنية CheckPoint، التي تحتوي على معلومات نقطة التفتيش (انظر القسم 9.7 للتفاصيل).
 
-** معلومات
+**معلومات**
 
 بنية xl_heap_header (الإصدار 9.4 أو أقدم) معرّفة في [heapam_xlog.h](https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/access/heapam_xlog.h)، بينما بنية CheckPoint معرّفة في [pg_control.h](https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/catalog/pg_control.h).
 
@@ -423,7 +423,7 @@ typedef struct xl_heap_insert
 
 عندما يخزّن السجل صورة صفحة كاملة (FPI)، تتضمّن بنية XLogRecordBlockHeader البنية `XLogRecordBlockImageHeader`. كما تتضمّن البنية `XLogRecordBlockCompressHeader` إذا كانت الكتلة مضغوطة.
 
-** ** XLogRecordBlockHeader
+**XLogRecordBlockHeader**
 
 ```
 /*
@@ -461,7 +461,7 @@ typedef struct XLogRecordBlockHeader
 									 * previous */
 ```
 
-** ** XLogRecordBlockImageHeader
+**XLogRecordBlockImageHeader**
 
 ```python
 /*
@@ -514,7 +514,7 @@ typedef struct XLogRecordBlockImageHeader
 			  BKPIMAGE_COMPRESS_ZSTD)) != 0)
 ```
 
-** ** XLogRecordBlockCompressHeader
+**XLogRecordBlockCompressHeader**
 
 ```
 /*
@@ -527,7 +527,7 @@ typedef struct XLogRecordBlockCompressHeader
 } XLogRecordBlockCompressHeader;
 ```
 
-** ** XLogRecordDataHeader
+**XLogRecordDataHeader**
 
 ```
 /*
@@ -558,7 +558,7 @@ typedef struct XLogRecordDataHeaderLong
 
 يتكوّن جزء البيانات من صفر أو أكثر من بيانات الكتل وصفر أو واحد من البيانات الرئيسية، وهما يقابلان XLogRecordBlockHeader (أو أكثر) وXLogRecordDataHeader على الترتيب.
 
-** ضغط WAL
+**ضغط WAL**
 
 في الإصدار 9.5 أو أحدث، يمكن ضغط صور الصفحات الكاملة داخل سجلات XLOG بطريقة LZ عبر ضبط “wal_compression = enable”. وفي هذه الحالة تُضاف بنية XLogRecordBlockCompressHeader.
 
@@ -594,7 +594,7 @@ typedef struct XLogRecordDataHeaderLong
 
 وفي سياق الاستعادة الفيزيائية المعتمدة على WAL، تكون البيانات في قسم البيانات الرئيسية للكتلة الاحتياطية زائدة عن الحاجة وتبقى غير مستخدمة، لأن FPI نفسها توفّر الحالة الكاملة للصفحة.
 
-** النسخ المتماثل المنطقي
+**النسخ المتماثل المنطقي**
 
 عندما يُضبط *wal_level* على **logical**، يتغيّر السلوك: فتُلحق بيانات الصف الفعلية صراحةً بقسم البيانات الرئيسية، حتى إذا كانت FPI موجودة. انظر الشكل 9.11.
 
@@ -622,7 +622,7 @@ typedef struct XLogRecordDataHeaderLong
 
 وتحوي بنية xl_heap_insert قيمتين فقط: رقم إزاحة الصف داخل الكتلة وعلامة الظهور. وقد بُسِّطت هذه البنية لأن بنية XLogRecordBlockHeader تخزّن الآن معظم البيانات التي كانت تحتوي عليها xl_heap_insert سابقًا.
 
-** ** xl_heap_insert
+**xl_heap_insert**
 
 ```
 typedef struct xl_heap_insert
@@ -640,7 +640,7 @@ typedef struct xl_heap_insert
 2. بنية XLogRecordDataHeaderShort، التي تحوي طول البيانات الرئيسية.
 3. بنية CheckPoint (البيانات الرئيسية).
 
-** معلومات
+**معلومات**
 
 بنية xl_heap_header معرّفة في [htup.h](https://github.com/postgres/postgres/blob/master/src/include/access/htup.h)، وبنية CheckPoint معرّفة في [pg_control.h](https://github.com/postgres/postgres/blob/master/src/include/catalog/pg_control.h).
 
@@ -1031,7 +1031,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 4. توقف خادم PostgreSQL في الوضع *smart* أو *fast*.
 5. إصدار مستخدم فائق الأمر [CHECKPOINT](https://www.postgresql.org/docs/current/sql-checkpoint.html) يدويًا.
 
-** معلومات
+**معلومات**
 
 في الإصدار 9.1 أو أقدم، وكما ذُكر في القسم 8.6، كانت عملية الكاتب الخلفي تنفّذ كلًا من نقاط التفتيش وكتابة الصفحات القذرة.
 
@@ -1058,7 +1058,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 - (4) **كتابة سجل نقطة التفتيش**: تكتب عملية نقاط التفتيش سجل XLOG لنقطة التفتيش هذه في مخزن WAL المؤقت. وتعرّف بنية `CheckPoint` جزء البيانات من هذا السجل، وتحتوي على متغيّرات مثل نقطة إعادة التنفيذ. ويسمى موضع كتابة سجل نقطة التفتيش *checkpoint*.
 - (5) **تحديث pg_control**: تحدّث عملية نقاط التفتيش **ملف pg_control**. ويحتوي هذا الملف على معلومات أساسية، مثل موضع نقطة التفتيش.
 
-** ** struct CheckPoint
+**struct CheckPoint**
 
 ```python
 typedef struct CheckPoint
@@ -1118,7 +1118,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 ... snip ...
 ```
 
-** إزالة نقطة التفتيش السابقة في PostgreSQL 11
+**إزالة نقطة التفتيش السابقة في PostgreSQL 11**
 
 حتى الإصدار 10، كان PostgreSQL يحتفظ بقطع WAL تحتوي على آخر نقطتَي إعادة تنفيذ &mdash; «نقطة إعادة التنفيذ لأحدث نقطة تفتيش» و«نقطة إعادة التنفيذ لنقطة التفتيش السابقة». وكان ذلك احتياطًا في حال تعذّر قراءة أحدث نقطة إعادة تنفيذ.
 
@@ -1221,7 +1221,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 لنفترض وجود ستة ملفات قطع WAL قبل بدء نقطة تفتيش، وأن WAL_3 يحتوي على نقطة إعادة التنفيذ. وإذا قدّر PostgreSQL أن خمسة ملفات مطلوبة، يُعاد تسمية WAL_1 إلى WAL_7 لإعادة تدويره، ويُحذف WAL_2.
 
-** معلومات
+**معلومات**
 
 يمكن حذف الملفات الأقدم من الملف الذي يحتوي على نقطة إعادة التنفيذ لأن آلية الاستعادة الموصوفة في القسم 9.8 لا تحتاج إليها أبدًا.
 
@@ -1269,13 +1269,13 @@ archive_command = 'cp %p /home/postgres/archives/%f'
 
 تقبل المعلمة archive_command أي أمر أو أداة يونكس. ويتيح ذلك استخدام *scp* أو أدوات نسخ احتياطي أخرى لنقل سجلات الأرشيف إلى مضيفات بعيدة، بدلًا من الاعتماد على أوامر النسخ البسيطة.
 
-** archive_library
+**archive_library**
 
 اعتمدت إصدارات PostgreSQL 14 وما قبلها على أوامر الصدفة للأرشفة المستمرة. ومع ذلك، قدّم الإصدار 15 ميزة مكتبة قابلة للتحميل لتمكين الأرشفة المستمرة عبر آليات قائمة على المكتبات.
 
 لمزيد من التفاصيل، راجع التوثيق الخاص بـ[archive_library](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-ARCHIVE-LIBRARY) و[basic_archive](https://www.postgresql.org/docs/current/basic-archive.html).
 
-** ملاحظة
+**ملاحظة**
 
 لا ينظّف PostgreSQL سجلات الأرشيف تلقائيًا، لذا يجب على المسؤولين إدارة هذه الملفات. وبدون تدخّل، يتزايد عدد سجلات الأرشيف باستمرار.
 
