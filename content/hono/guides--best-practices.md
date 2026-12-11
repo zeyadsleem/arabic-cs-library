@@ -154,7 +154,7 @@ const client = hc<AppType>('http://localhost') // Typed correctly
 
 ### Understanding Hono's HEAD Handling (فهم معالجة HEAD في Hono) {#understanding-honos-head-handling}
 
-يتعامل Hono تلقائيًا مع طلبات HEAD بتحويلها إلى طلبات GET وإزالة نص الاستجابة. هذا السلوك مدمج في طبقة التوزيع (dispatch) الخاصة بالإطار ويحدث قبل إجراء مطابقة المسار.
+يتعامل Hono تلقائيًا مع طلبات HEAD بتحويلها إلى طلبات GET وإزالة نص الاستجابة. هذا السلوك مدمج في طبقة الإرسال (dispatch) الخاصة بالإطار ويحدث قبل إجراء مطابقة المسار.
 
 ### ✅ Do: Use GET Routes for HEAD Requests (✅ افعل: استخدم مسارات GET لطلبات HEAD) {#-do-use-get-routes-for-head-requests}
 

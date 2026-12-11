@@ -21136,8 +21136,8 @@
       {
         "en": "flag",
         "ar": "علامة",
-        "firstPage": "helpers--css",
-        "firstSection": "الأمان",
+        "firstPage": "guides--create-hono",
+        "firstSection": "Passing arguments: (تمرير الوسائط:)",
         "note": "plural علامات"
       },
       {
@@ -21221,6 +21221,13 @@
         "firstSection": "من يستخدم Hono؟"
       },
       {
+        "en": "third-party",
+        "ar": "طرف ثالث",
+        "firstPage": "getting-started--basic",
+        "firstSection": "Using Middleware (استخدام البرمجيات الوسيطة)",
+        "note": "rendered من طرف ثالث; التابع لجهة خارجية was the drift"
+      },
+      {
         "en": "trailing slash",
         "ar": "شرطة مائلة زائدة",
         "firstPage": "middleware-builtin--trailing-slash",
@@ -21230,7 +21237,8 @@
         "en": "typed",
         "ar": "مُنمَّط",
         "firstPage": "middleware-third-party--index",
-        "firstSection": "الأدوات المساعدة"
+        "firstSection": "الأدوات المساعدة",
+        "note": "the pages write مُنمّط and مُنمَّطة; the headword keeps the shadda"
       },
       {
         "en": "validator",

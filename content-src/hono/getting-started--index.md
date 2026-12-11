@@ -8,10 +8,6 @@ source: https://hono.dev/docs/index
 lang: en
 ---
 
----
-title: Hono - Web framework built on Web Standards
-titleTemplate: ':title'
----
 
 # Hono
 

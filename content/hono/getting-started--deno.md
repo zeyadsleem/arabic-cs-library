@@ -246,7 +246,7 @@ Hono متاح على كلٍّ من [`npm`](https://www.npmjs.com/package/hono) �
 }
 ```
 
-نوفّر أيضاً العديد من حزم البرمجيات الوسيطة (middleware) التابعة لجهات خارجية على [`JSR`](https://jsr.io/@hono). عند استخدام البرمجية الوسيطة (middleware) على JSR، استخدم Hono من JSR:
+نوفّر أيضاً العديد من حزم البرمجيات الوسيطة (middleware) من طرف ثالث على [`JSR`](https://jsr.io/@hono). عند استخدام البرمجية الوسيطة (middleware) على JSR، استخدم Hono من JSR:
 
 ```json
 {

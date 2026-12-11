@@ -12,7 +12,7 @@ lang: ar
 
 أولاً، صدِّر `typeof` تطبيق Hono الخاص بك (يُسمى عادةً `AppType`)—أو فقط المسارات التي تريد إتاحتها للعميل—من كود الخادم الخاص بك.
 
-بقبول `AppType` كمعامل عام (generic parameter)، يمكن لعميل Hono (Hono Client) استنتاج كل من نوع (أنواع) الإدخال المحددة بواسطة أداة التحقق (Validator) ونوع (أنواع) الإخراج الصادرة عن معالجات تُرجع `c.json()`.
+بقبول `AppType` كمعامل عام (generic parameter)، يمكن لعميل Hono (Hono Client) استنتاج كل من نوع (أنواع) الإدخال المحددة بواسطة المدقق (Validator) ونوع (أنواع) الإخراج الصادرة عن معالجات تُرجع `c.json()`.
 
 > [!NOTE]
 > لكي تعمل أنواع RPC بشكل صحيح في مستودع متعدد الحزم (monorepo)، في ملفي tsconfig.json لكل من العميل والخادم، اضبط `"strict": true` في `compilerOptions`. [اقرأ المزيد.](https://github.com/honojs/hono/issues/2270#issuecomment-2143745118)

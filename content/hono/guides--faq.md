@@ -13,7 +13,7 @@ lang: ar
 ## Is there an official Renovate config for Hono? (هل يوجد تكوين Renovate رسمي لـ Hono؟) {#is-there-an-official-renovate-config-for-hono}
 
 لا يحتفظ فريق Hono حاليًا بـ [Renovate](https://github.com/renovatebot/renovate) الإعدادات.
-لذلك، يُرجى استخدام renovate-config التابع لجهة خارجية كما يلي.
+لذلك، يُرجى استخدام renovate-config من طرف ثالث كما يلي.
 
 في `renovate.json` :
 
