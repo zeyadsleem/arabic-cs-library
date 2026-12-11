@@ -8054,7 +8054,7 @@
       },
       {
         "en": "debug info",
-        "ar": "معلومات تنقيب",
+        "ar": "معلومات التصحيح",
         "firstPage": "types-of-values--index",
         "firstSection": "Types of Values"
       },
@@ -8715,7 +8715,7 @@
       },
       {
         "en": "indirection",
-        "ar": "طبقة استدلال",
+        "ar": "الوصول غير المباشر",
         "firstPage": "closures--index",
         "firstSection": "Closures"
       },
