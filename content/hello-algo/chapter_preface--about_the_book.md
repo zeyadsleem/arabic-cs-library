@@ -21,7 +21,7 @@ lang: ar
 وإذا كنت «خبيراً» في الخوارزميات، فنحن نتطلع إلى تلقّي اقتراحاتك القيّمة، أو [الانضمام إلينا مساهماً](https://www.hello-algo.com/en/chapter_appendix/contribution/).
 
 <div class="note">
-<p class="note__title">المتطلبات المسبقة</p>
+<p class="note__title">Prerequisites (المتطلبات المسبقة)</p>
 
 تحتاج إلى معرفة برمجية أساسية بلغة واحدة على الأقل، وإلى القدرة على قراءة شيفرة بسيطة وكتابتها.
 

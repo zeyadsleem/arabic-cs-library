@@ -1,5 +1,5 @@
 ---
-title: "لقاء مع الخوارزميات"
+title: "Encounter with Algorithms (لقاء مع الخوارزميات)"
 book: hello-algo
 chapter: chapter_introduction
 slug: index
