@@ -1,6 +1,6 @@
 {
   "id": "mathematics-for-cs/ch12-simple-graphs/sec-bipartite-graphs-and-matchings",
-  "title": "الرسوم ثنائية التجزئة والمطابقات",
+  "title": "الرسوم البيانية ثنائية التجزئة والمطابقات",
   "version": 1,
   "questions": [
     {
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«رسم يمكن تجزئة رؤوسه إلى كتلتين»، L(G) و R(G)، بحيث يكون لكل حافة طرف في L(G) وطرف آخر في R(G)."
+      "explanation": "«رسم بياني يمكن تجزئة رؤوسه إلى كتلتين»، L(G) و R(G)، بحيث يكون لكل حافة طرف في L(G) وطرف آخر في R(G)."
     },
     {
       "id": "matching-def",
