@@ -7429,6 +7429,12 @@
         "firstSection": "The first benefit: an instant rollback"
       },
       {
+        "en": "application layer",
+        "ar": "طبقة التطبيق",
+        "firstPage": "http--index",
+        "firstSection": "The application layer"
+      },
+      {
         "en": "backing service",
         "ar": "خدمة مساندة",
         "firstPage": "twelve-factor--config-and-backing-services",
@@ -7441,6 +7447,18 @@
         "firstSection": "Three stages with explicit boundaries"
       },
       {
+        "en": "caching",
+        "ar": "تخزين مؤقت",
+        "firstPage": "roadmap--running-in-production",
+        "firstSection": "Caching, queues and search"
+      },
+      {
+        "en": "compression",
+        "ar": "ضغط",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "Compression"
+      },
+      {
         "en": "config",
         "ar": "تهيئة",
         "firstPage": "twelve-factor--index",
@@ -7451,6 +7469,12 @@
         "ar": "حاويات",
         "firstPage": "twelve-factor--codebase-and-dependencies",
         "firstSection": "What a container solved"
+      },
+      {
+        "en": "content negotiation",
+        "ar": "تفاوض المحتوى",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "Content negotiation"
       },
       {
         "en": "contract",
@@ -7469,6 +7493,12 @@
         "ar": "نشرة",
         "firstPage": "twelve-factor--codebase-and-dependencies",
         "firstSection": "One codebase tracked in revision control, many deploys"
+      },
+      {
+        "en": "ETag",
+        "ar": "بصمة",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "What caching is"
       },
       {
         "en": "handle",
@@ -7519,6 +7549,12 @@
         "firstSection": "Two explicit limits"
       },
       {
+        "en": "preflight",
+        "ar": "طلب ما قبل التنفيذ",
+        "firstPage": "http--cors",
+        "firstSection": "The same-origin policy"
+      },
+      {
         "en": "process",
         "ar": "عملية",
         "firstPage": "twelve-factor--index",
@@ -7537,16 +7573,34 @@
         "firstSection": "Three stages with explicit boundaries"
       },
       {
+        "en": "reverse proxy",
+        "ar": "وكيل عكسي",
+        "firstPage": "what-is-backend--index",
+        "firstSection": "The seven leaps"
+      },
+      {
         "en": "run",
         "ar": "تشغيل",
         "firstPage": "twelve-factor--build-release-run",
         "firstSection": "Three stages with explicit boundaries"
       },
       {
+        "en": "same-origin policy",
+        "ar": "سياسة الأصل الواحد",
+        "firstPage": "http--cors",
+        "firstSection": "The same-origin policy"
+      },
+      {
         "en": "secrets",
         "ar": "أسرار",
         "firstPage": "twelve-factor--config-and-backing-services",
         "firstSection": "The exception: secrets"
+      },
+      {
+        "en": "security group",
+        "ar": "مجموعة أمان",
+        "firstPage": "what-is-backend--index",
+        "firstSection": "The seven leaps"
       },
       {
         "en": "snowflake server",
@@ -7559,6 +7613,12 @@
         "ar": "انجراف البرمجيات",
         "firstPage": "twelve-factor--index",
         "firstSection": "The problem it was written for"
+      },
+      {
+        "en": "status code",
+        "ar": "رمز الحالة",
+        "firstPage": "http--status-codes",
+        "firstSection": "Why we need a status code"
       },
       {
         "en": "stdout",
