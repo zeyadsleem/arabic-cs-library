@@ -661,6 +661,14 @@ And the sentence that defines evaluation, before and after:
 
 2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.
 
+## A scan is wrong about as often as it is right
+
+Measured once, on the rejected-form audit: 43 candidate sites, 16 verified against the course's own English, 12 proven false positives, 15 left unread. A scan of this kind is wrong about as often as it is right, so its output is a worklist for reading, never a list of defects.
+
+The method note, which is the part worth keeping word for word: **every false positive came from the scan matching a word that the page uses in an ordinary sense, and none came from a bad English match.** That is the opposite of what a checker's author assumes, and it is the third time in one evening that the measurement, not the content, was the defect.
+
+The false positives came in three shapes, and a future scan can filter two of them: the possessive التابع or التابعة meaning "belonging to" rather than method; التباين meaning variance rather than variation; and a different sense entirely, image contrast for variation, a refinement for debugging, a disagreement for variation.
+
 ## The collision gate, and the pairs that are not collisions
 
 `scripts/check-term-variants.mjs` asks whether one English term keeps one Arabic name, and it already folds what is spelling rather than naming: diacritics, hamza forms, ى against ي, ة against ه, the article and its clitics, and the sound plurals -ات and -ون/-ين. Those folds are right and should stay.
