@@ -1,5 +1,11 @@
 <script>
-  import { books, bookPath, library } from '$lib/content.js';
+  import {
+    books,
+    bookPath,
+    library,
+    readHref,
+    readsOnOwnSite
+  } from '$lib/content.js';
   import { withBasePath } from '$lib/html.js';
   import { readPosition } from '$lib/reading.js';
 
@@ -159,7 +165,9 @@
           <a
             class="book-card"
             style={`--book-cloth:${cloth[book.stage] || '#3a3f46'}`}
-            href={bookPath(book.id)}
+            href={readHref(book)}
+            target={readsOnOwnSite(book) ? '_blank' : undefined}
+            rel={readsOnOwnSite(book) ? 'noopener noreferrer' : undefined}
           >
             <span class="book-card__en">{book.titleEn}</span>
             <h2 class="book-card__title">{book.title}</h2>
@@ -183,7 +191,9 @@
           <a
             class="book-list-row"
             style={`--book-cloth:${cloth[book.stage] || '#3a3f46'}`}
-            href={bookPath(book.id)}
+            href={readHref(book)}
+            target={readsOnOwnSite(book) ? '_blank' : undefined}
+            rel={readsOnOwnSite(book) ? 'noopener noreferrer' : undefined}
           >
             <span class="book-list-row__title">{book.title}</span>
             <span class="book-list-row__author">{book.author}</span>

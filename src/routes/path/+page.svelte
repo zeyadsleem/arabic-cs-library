@@ -1,5 +1,11 @@
 <script>
-  import { books, bookPath, library as manifest } from '$lib/content.js';
+  import {
+    books,
+    bookPath,
+    library as manifest,
+    readHref,
+    readsOnOwnSite
+  } from '$lib/content.js';
 
   const stages = $derived(manifest.path.stages);
   const booksById = new Map(books.map((book) => [book.id, book]));
@@ -104,7 +110,14 @@
                 {/if}
               </div>
               <div class="stage-book__action">
-                <a class="button button--quiet" href={bookPath(book.id)}>
+                <a
+                  class="button button--quiet"
+                  href={readHref(book)}
+                  target={readsOnOwnSite(book) ? '_blank' : undefined}
+                  rel={readsOnOwnSite(book)
+                    ? 'noopener noreferrer'
+                    : undefined}
+                >
                   {book.status === 'translated' || book.status === 'in-progress'
                     ? 'اقرأ'
                     : 'التفاصيل'}
