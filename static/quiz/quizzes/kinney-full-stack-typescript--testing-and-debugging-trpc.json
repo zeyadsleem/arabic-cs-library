@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«يوفّر tRPC تابعًا مفيدًا هو `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express.»"
+      "explanation": "«يوفّر tRPC دالة مفيدة هي `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express.»"
     },
     {
       "id": "ttr-err",

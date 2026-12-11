@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«في Zod v4، لم يعد التابع `.errorMap()` على مستوى schema موجودًا.»"
+      "explanation": "«في Zod v4، لم تعد الطريقة `.errorMap()` على مستوى schema موجودة.»"
     },
     {
       "id": "zod-merge",

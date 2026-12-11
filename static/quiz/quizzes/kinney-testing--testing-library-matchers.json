@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.»"
+      "explanation": "«يمكننا توسيع الطرق التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.»"
     }
   ]
 }

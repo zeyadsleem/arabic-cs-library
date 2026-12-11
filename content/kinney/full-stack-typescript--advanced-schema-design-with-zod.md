@@ -425,7 +425,7 @@ const mySchema = z.string().errorMap((issue, ctx) => {
 
 > **Zod v4**
 >
-> في Zod v4، لم تعد الطريقة `.errorMap()` على مستوى schema موجودًا. استخدم المعامل `error` مباشرةً على المُحقِّقات الفردية بدلًا منه. كما استُبدل `z.setErrorMap()` العالمي بـ `z.config()`.
+> في Zod v4، لم تعد الطريقة `.errorMap()` على مستوى schema موجودة. استخدم المعامل `error` مباشرةً على المُحقِّقات الفردية بدلًا منه. كما استُبدل `z.setErrorMap()` العالمي بـ `z.config()`.
 
 ### Why use error maps? (لماذا تستخدم خرائط الأخطاء؟)
 
