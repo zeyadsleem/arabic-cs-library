@@ -2336,6 +2336,8 @@
     "/book/pgexercises/arrays/index/": "quizzes/pgexercises-arrays--index.json",
     "/book/pgexercises/aggregates/index/": "quizzes/pgexercises-aggregates--index.json",
     "/book/pgexercises/joins/index/": "quizzes/pgexercises-joins--index.json",
-    "/book/pgexercises/updates/index/": "quizzes/pgexercises-updates--index.json"
+    "/book/pgexercises/updates/index/": "quizzes/pgexercises-updates--index.json",
+    "/book/algorithms-unplugged/ch01_binary_search/index/": "quizzes/algorithms-unplugged-ch01_binary_search--index.json",
+    "/book/algorithms-unplugged/ch02_insertion_sort/index/": "quizzes/algorithms-unplugged-ch02_insertion_sort--index.json"
   }
 }
