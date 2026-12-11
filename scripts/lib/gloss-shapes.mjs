@@ -1,0 +1,378 @@
+// The shapes a gloss can take in this library, and the folding that decides
+// whether two names are the same name.
+//
+// Both checkers import this: check-term-variants.mjs compares names across a
+// course, check-glosses.mjs checks that a gloss's English appears in the source.
+// They were reading different shapes before, which is how a course could be
+// clean in one and invisible in the other.
+//
+// A gloss site is a pair: bold, italic, plain in prose, or a heading, English on
+// one side and Arabic on the other, in either order. Everything else in a page
+// is prose. The folding here is spelling, not naming: case, article, plural,
+// possessive, hyphen, diacritics, hamza forms, clitics, and a pronoun or a
+// conjunction only when the remainder is already another name for the same term.
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+export const LATIN = /[A-Za-z]/;
+
+export const DIACRITICS = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
+
+export function normalizeArabic(text) {
+  let out = '';
+  let tanwin = false;
+  for (const ch of text.normalize('NFC')) {
+    // A tanwin is written on the letter before its alif (صفًّا, أصولاً): the
+    // alif belongs to the case ending, so it goes with the diacritic. A shadda
+    // may sit between the two, so the flag survives other marks.
+    if ('\u064B\u064C\u064D'.includes(ch)) {
+      tanwin = true;
+      continue;
+    }
+    DIACRITICS.lastIndex = 0;
+    if (DIACRITICS.test(ch)) continue;
+    if (tanwin && ch === 'ا') {
+      tanwin = false;
+      continue;
+    }
+    tanwin = false;
+    if ('أإآٱ'.includes(ch)) out += 'ا';
+    else if (ch === 'ى') out += 'ي';
+    else if (ch === 'ة') out += 'ه';
+    else if (ch === 'ؤ') out += 'و';
+    else if (ch === 'ئ') out += 'ي';
+    else out += ch;
+  }
+  return out
+    .replace(/[،؛.,:!?()"'«»\[\]{}]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Longest first: وال before ال. Only the article and the clitics that carry it:
+// a single ب or ك is also the first letter of ordinary words (بيئة, كائنات), so
+// stripping it would fold names that only look alike.
+
+export const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
+
+export function arabicWordKey(word) {
+  let w = word;
+  for (const prefix of AR_PREFIXES) {
+    // The bare article is stripped down to two letters, because الصف is a
+    // three-letter word; the longer clitics need three left behind.
+    const floor = prefix === 'ال' ? 2 : 3;
+    if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
+      w = w.slice(prefix.length);
+      break;
+    }
+  }
+  // Sound plurals: the feminine -ات (سجلات / سجل) and the masculine -ون / -ين
+  // (متغيّرون / متغيّر). Broken plurals (أدوات / أداة, وكلاء / وكيل) are a
+  // different word and are not folded; the docs say so.
+  if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
+  else if (w.length - 2 >= 3 && (w.endsWith('ون') || w.endsWith('ين'))) w = w.slice(0, -2);
+  // A trailing alif is a case ending (أصولاً), not part of the name.
+  if (w.length > 3 && w.endsWith('ا')) w = w.slice(0, -1);
+  return w;
+}
+
+export function arabicKey(text) {
+  return normalizeArabic(text)
+    .split(' ')
+    .filter(Boolean)
+    .map(arabicWordKey)
+    .join(' ');
+}
+
+// Pronouns are folded only against a name that already exists for the same
+// term, never on their own: أصولك folds onto أصول when both are in the run, and
+// فرعي stays فرعي when nothing says فرع. This is the difference between "the
+// same name in a possessive" and "a different word that ends the same way".
+
+export const AR_PRONOUNS = ['ها', 'هم', 'هن', 'كم', 'كن', 'نا', 'ي', 'ك', 'ه'];
+
+// A conjunction is part of an إضافة the pages write in full (زوج مفتاح وقيمة
+// against زوج المفتاح والقيمة) while the glossary keeps the bare headword. و and
+// ف are also the first letter of ordinary words (فيزيائية, ورقية), so they are
+// stripped only when what is left is already another name for the same term in
+// the same run, never on their own.
+
+export function foldConjunction(key, known) {
+  if (known.has(key)) return key;
+  const words = key.split(' ');
+  for (let i = 0; i < words.length; i += 1) {
+    for (const conjunction of ['و', 'ف']) {
+      const word = words[i];
+      if (word.length - 1 < 4 || !word.startsWith(conjunction)) continue;
+      const candidate = [...words.slice(0, i), word.slice(1), ...words.slice(i + 1)].join(' ');
+      if (known.has(candidate)) return candidate;
+    }
+  }
+  return key;
+}
+
+export function foldPronoun(key, known) {
+  const words = key.split(' ');
+  const last = words[words.length - 1];
+  for (const pronoun of AR_PRONOUNS) {
+    if (last.length - pronoun.length < 3 || !last.endsWith(pronoun)) continue;
+    // The word left behind goes back through the same normalisation: a
+    // possessive on a plural (عناوينها) has to meet عناوين, which folds to the
+    // same key as العناوين.
+    const candidate = [...words.slice(0, -1), arabicWordKey(last.slice(0, -pronoun.length))].join(' ');
+    if (known.has(candidate)) return candidate;
+  }
+  return key;
+}
+
+export const KEEP_PLURAL = new Set([
+  'news', 'series', 'species', 'means', 'physics', 'mathematics', 'economics',
+  'ethics', 'analysis', 'basis', 'crisis', 'status', 'always', 'business', 'process',
+]);
+
+export function englishWordKey(word) {
+  let w = word.toLowerCase();
+  // Possessive: prop's, props', users’.
+  w = w.replace(/['’]s$/, '').replace(/s['’]$/, '');
+  if (w.length <= 3 || KEEP_PLURAL.has(w)) return w;
+  if (w.endsWith('ies') && w.length > 4) return `${w.slice(0, -3)}y`;
+  if (w.endsWith('ss')) return w;
+  if (/(ses|ches|shes|xes|zes)$/.test(w)) return w.slice(0, -2);
+  if (w.endsWith('us') || w.endsWith('is')) return w;
+  if (w.endsWith('s')) return w.slice(0, -1);
+  return w;
+}
+
+// The term as the page wrote it, with number kept: `variant` and `variants` are
+// two terms, because a course may legitimately name them differently.
+
+export function englishKey(text, keepArticle = false) {
+  const words = text
+    .toLowerCase()
+    .replace(/[’']/g, "'")
+    .replace(/[-_/]+/g, ' ')
+    .replace(/[^a-z0-9'.#+\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(' ')
+    .filter(Boolean)
+    .map((word) => word.replace(/^['"`]+|['"`.,;:!?]+$/g, ''))
+    .filter(Boolean);
+  if (!keepArticle) {
+    while (words.length > 1 && ['a', 'an', 'the'].includes(words[0])) words.shift();
+  }
+  return words.join(' ');
+}
+
+// The key used to look a page's term up in the glossary: the same, with the
+// plural folded. This is what catches a page that glosses `instances` or
+// `prop's` against entries written `instance` and `props`.
+
+export function matchKey(text) {
+  return englishKey(text).split(' ').filter(Boolean).map(englishWordKey).join(' ');
+}
+
+export const tidy = (text) => text.replace(/\s+/g, ' ').trim();
+
+// ------------------------------------------------------------------ discovery
+
+export const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)([.,؛:])?\s*\*\*/g;
+// Italic is a gloss shape too: xv6 writes every pair as *العمليّة (process)*.
+// Single asterisk and single underscore, matched after the bold spans and the
+// inline code are taken out, so **bold** is not read a second time as italic.
+// Unemphasised pairs in running prose: الحالة العامة (global state). frontend-
+// architecture writes every term this way. Off by default, because a bare
+// parenthetical in Arabic prose is often a translation aside rather than a term.
+
+export const AR_WORD = '[\\u0600-\\u06FF][\\u0600-\\u06FF\\u064B-\\u0652\\u0670\\u06D6-\\u06ED-]*';
+// One to five Arabic words sitting immediately before the parenthesis, so the
+// left half is the term and not the sentence it is in.
+// A source path is not a term: /docs/concepts/client (العميل) is the page's own
+// address, and every course imported from a docs site carries a heading like it.
+
+export const SOURCE_PATH = /^\/[a-z0-9][a-z0-9\-_.\/]*$/i;
+
+export const FILE_NAME = /\b[a-z0-9-]+\.(png|jpe?g|gif|webp|avif|svg|ico|mp4|mov|webm|pdf|zip|tar|gz|js|mjs|ts|tsx|jsx|json|css|html|md|py|go|rs|java|rb|sh|txt|csv|ya?ml|toml|lock|woff2?|ttf|eot)\b/i;
+
+export const PLAIN_PAIR = new RegExp(`(${AR_WORD}(?:\\s+${AR_WORD}){0,4})\\s*\\(\\s*([^()\\n]{2,60}?)\\s*\\)`, 'g');
+
+export const ITALIC_GLOSSES = [
+  /(?<![*\w])\*([^*\n]{1,120}?)\*/g,
+  /(?<![_\w])_([^_\n]{1,120}?)_(?!_)/g,
+];
+
+export const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
+
+// A section number in front of a name is the section's, not the term's:
+// ٢٢.٢.١ إيجاد تعاود and إيجاد تعاود are one name.
+
+export const ENUMERATION = /^[\u0660-\u0669\u06F0-\u06F9\d]+(?:\.[\u0660-\u0669\u06F0-\u06F9\d]+)*\.?\s*/;
+
+// Heading chrome: the label a textbook puts in front of a structural heading.
+// قسم 1.2 الاستلزامات and الاستلزامات are the same name, and Try it 1.3.1 is not a
+// term at all. The shared list lives in scripts/heading-structure-patterns.json;
+// until it lands, these are the labels the field reports named.
+
+export const BUILTIN_STRUCTURE = [
+  'قسم فرعي', 'قسم', 'الفصل', 'فصل', 'التمرين', 'تمرين', 'التمارين', 'الأمثلة', 'مثال',
+  'شكل', 'الجدول', 'جدول', 'تعريف', 'مبرهنة', 'نتيجة', 'ملاحظة', 'تحذير', 'نشاط', 'الخلاصة',
+  'chapter', 'section', 'subsection', 'part', 'exercises', 'exercise', 'try it', 'theorem',
+  'lemma', 'corollary', 'definition', 'example', 'examples', 'figure', 'table', 'axiom',
+  'proof', 'note', 'warning', 'summary', 'review questions', 'programming exercise',
+];
+
+export function loadStructurePatterns(root) {
+  const file = path.join(root, 'scripts/heading-structure-patterns.json');
+  if (!fs.existsSync(file)) return null;
+  try {
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const list = Array.isArray(data) ? data : data.patterns;
+    return Array.isArray(list) && list.length ? list.map((item) => (typeof item === 'string' ? item : item.pattern)) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function stripChrome(text) {
+  let out = text;
+  const patterns = structurePatterns || BUILTIN_STRUCTURE;
+  for (const pattern of patterns) {
+    if (!pattern) continue;
+    const source = pattern.startsWith('^') ? pattern : `^\\s*(?:${pattern})\\b`;
+    try {
+      out = out.replace(new RegExp(source, 'iu'), '').trim();
+    } catch {
+      // A pattern the shared file wrote badly must not stop the run.
+    }
+  }
+  out = out.replace(ENUMERATION, '').trim();
+  // A trailing full stop or colon belongs to the sentence, not the name.
+  return out.replace(/[.:،؛!?]+$/u, '').trim();
+}
+
+export function splitGloss(left, right, maxWords) {
+  const first = stripChrome(tidy(left.replace(/[*_`]/g, '')));
+  const second = stripChrome(tidy(right.replace(/[*_`]/g, '')));
+  // A single letter is a variable in a formula, not a term, and a backslash
+  // means a LaTeX fragment got caught.
+  if (first.length < 2 || second.length < 2) return null;
+  if (/\\/.test(first) || /\\/.test(second)) return null;
+  if (!first || !second) return null;
+  // A bold span holding a markdown link is a link whose text happens to be
+  // Arabic, not a term pair: **[تضييق الأنواع](https://…)**. A bolded index
+  // entry is the same thing, and neither half of a term is ever bracketed.
+  if (/[\[\]]/.test(first) || /[\[\]]/.test(second)) return null;
+  // A file name is not a term: an image alt text or a link target shows up in a
+  // bold span and looks like a pair to everything downstream.
+  if (FILE_NAME.test(first) || FILE_NAME.test(second)) return null;
+  if (SOURCE_PATH.test(first) || SOURCE_PATH.test(second)) return null;
+  if (/https?:|www\./.test(first) || /https?:|www\./.test(second)) return null;
+  const clean = (text) => text.split(' ').length <= maxWords + 2;
+  // English on one side, Arabic on the other, and nothing of the other script
+  // in either half: a bold Arabic sentence with an English parenthesis is a
+  // note, not a gloss. The standard puts the English first, but ocaml-cs3110 is
+  // authored Arabic prose and writes the pair the other way round
+  // (**الصياغة (Syntax).**), so both orders are a gloss site.
+  if (LATIN.test(first) && !ARABIC.test(first) && ARABIC.test(second) && !LATIN.test(second)) {
+    if (first.split(' ').length > maxWords || !clean(second)) return null;
+    return { en: first, ar: second, order: 'english-first' };
+  }
+  if (ARABIC.test(first) && !LATIN.test(first) && LATIN.test(second) && !ARABIC.test(second)) {
+    if (second.split(' ').length > maxWords || !clean(first)) return null;
+    return { en: second, ar: first, order: 'arabic-first' };
+  }
+  return null;
+}
+
+export function extractSites(files, { maxWords, withHeadings, withPlain, root }) {
+  const sites = [];
+  const stats = { boldSpans: 0, italicSpans: 0, headingSpans: 0, plainSpans: 0, colonSpans: 0 };
+  for (const file of files) {
+    const lines = fs.readFileSync(file, 'utf8').split('\n');
+    let fenced = false;
+    for (let i = 0; i < lines.length; i += 1) {
+      let line = lines[i];
+      if (/^\s*(```|~~~)/.test(line)) {
+        fenced = !fenced;
+        continue;
+      }
+      if (fenced) continue;
+      const where = { file: path.relative(root, file), line: i + 1 };
+      // Generated courses go through a markdown-to-HTML conversion, so a gloss
+      // that is bold in the source arrives as <strong>. The same text has to be
+      // read either way, or a converted course reports clean because nobody can
+      // see it.
+      const rendered = line
+        .replace(/<(strong|b)\b[^>]*>/gi, '**')
+        .replace(/<\/(strong|b)>/gi, '**')
+        .replace(/<(em|i)\b[^>]*>/gi, '*')
+        .replace(/<\/(em|i)>/gi, '*');
+      if (rendered !== line) line = rendered;
+      const heading = HEADING.exec(line);
+      if (heading) {
+        if (!withHeadings) continue;
+        const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(heading[2]);
+        if (!paren) continue;
+        // A numbered heading leads with its section number: 1.1.6 Conditional…
+        const english = paren[1].replace(/^[\d.]+\s+/, '');
+        stats.headingSpans += 1;
+        const gloss = splitGloss(english, paren[2], maxWords);
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'heading' });
+        continue;
+      }
+      BOLD_GLOSS.lastIndex = 0;
+      let match;
+      let rest = line;
+      while ((match = BOLD_GLOSS.exec(line))) {
+        stats.boldSpans += 1;
+        const gloss = splitGloss(match[1], match[2], maxWords);
+        if (!gloss) continue;
+        // **concurrency (التزامن):** reads the same to a reader as the colon
+        // outside the bold. Counted apart so the library can see how much of
+        // itself is written that way.
+        if (match[3] === ':') stats.colonSpans += 1;
+        sites.push({ ...gloss, ...where, kind: 'prose', colon: match[3] === ':' });
+      }
+      // Everything the bold pass has already read, plus inline code, comes out
+      // before italics are looked for.
+      rest = line.replace(BOLD_GLOSS, ' ').replace(/`[^`\n]*`/g, ' ');
+      let afterItalics = rest;
+      for (const pattern of ITALIC_GLOSSES) {
+        pattern.lastIndex = 0;
+        let italics;
+        while ((italics = pattern.exec(rest))) {
+          stats.italicSpans += 1;
+          const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(italics[1]);
+          if (!paren) continue;
+          const gloss = splitGloss(paren[1], paren[2], maxWords);
+          if (gloss) sites.push({ ...gloss, ...where, kind: 'italic' });
+        }
+        afterItalics = afterItalics.replace(pattern, ' ');
+      }
+      if (!withPlain) continue;
+      PLAIN_PAIR.lastIndex = 0;
+      let plain;
+      while ((plain = PLAIN_PAIR.exec(afterItalics))) {
+        stats.plainSpans += 1;
+        const gloss = splitGloss(plain[1], plain[2], maxWords);
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'plain' });
+      }
+    }
+  }
+  return { sites, stats };
+}
+
+// ------------------------------------------------------------------- analysis
+
+// Groups records by a key, then folds a name onto an existing name for the same
+// term when the only difference is a pronoun suffix. The raw form kept for a
+// name is the one that occurs most often, so the report shows what the pages
+// mostly write.
+
+let structurePatterns = null;
+
+export function setStructurePatterns(patterns) {
+  structurePatterns = patterns;
+}
