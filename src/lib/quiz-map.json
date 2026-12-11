@@ -2480,6 +2480,13 @@
     "/book/algorithms-unplugged/ch10_pagerank/index/": "quizzes/algorithms-unplugged-ch10_pagerank--index.json",
     "/book/algorithms-unplugged/ch11_long_integer_multiplication/index/": "quizzes/algorithms-unplugged-ch11_long_integer_multiplication--index.json",
     "/book/algorithms-unplugged/ch12_euclidean_algorithm/index/": "quizzes/algorithms-unplugged-ch12_euclidean_algorithm--index.json",
-    "/book/algorithms-unplugged/ch13_sieve_of_eratosthenes/index/": "quizzes/algorithms-unplugged-ch13_sieve_of_eratosthenes--index.json"
+    "/book/algorithms-unplugged/ch13_sieve_of_eratosthenes/index/": "quizzes/algorithms-unplugged-ch13_sieve_of_eratosthenes--index.json",
+    "/book/frontend-architecture/designing/domain-modeling/": "quizzes/frontend-architecture-designing--domain-modeling.json",
+    "/book/frontend-architecture/designing/entities-modules-and-components/": "quizzes/frontend-architecture-designing--entities-modules-and-components.json",
+    "/book/frontend-architecture/designing/exercise-3-domain-modeling/": "quizzes/frontend-architecture-designing--exercise-3-domain-modeling.json",
+    "/book/frontend-architecture/designing/exercise-3-solution/": "quizzes/frontend-architecture-designing--exercise-3-solution.json",
+    "/book/frontend-architecture/designing/exercise-4-sequence-diagram/": "quizzes/frontend-architecture-designing--exercise-4-sequence-diagram.json",
+    "/book/frontend-architecture/designing/exercise-4-solution/": "quizzes/frontend-architecture-designing--exercise-4-solution.json",
+    "/book/frontend-architecture/designing/index/": "quizzes/frontend-architecture-designing--index.json"
   }
 }
