@@ -1,0 +1,71 @@
+{
+  "id": "database-foundations/sql-select/index",
+  "title": "جملة SELECT بالتفصيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم خاصية لنوع الكيان Course؟",
+      "options": [
+        "ستّ خواص فقط",
+        "عشر خواص كاملة",
+        "أربع خواص فقط",
+        "ثماني خواص"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لنوع الكيان Course ثماني خواص، والخاصية Code هي الخاصية المفتاحية التي تُحدِّد المقرر."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخاصية المفتاحية هنا؟",
+      "options": [
+        "Start_date",
+        "Code",
+        "Name",
+        "Credits"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "من خواص Course الثماني الخاصية Code هي المفتاحية، فهي التي تُحدِّد المقرر تحديدًا فريدًا."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يمكنك تنفيذ خطوات الإعداد؟",
+      "options": [
+        "لأنك لا تملك صلاحيات الكتابة",
+        "لأن المخطط محذوف من القاعدة",
+        "لأن الشبكة تمنع الاتصال به",
+        "لأن الجدول كبير الحجم جدًّا جدًّا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "خطوات إعداد الجدول للتوضيح فقط، ولا يمكنك تنفيذها بنفسك لأنك لا تملك صلاحيات الكتابة في قاعدة البيانات df."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجملة التي تُنشئ المخطط؟",
+      "options": [
+        "CREATE TABLE للجدول",
+        "GRANT USAGE للمخطط",
+        "CREATE SCHEMA",
+        "INSERT INTO للصفوف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يُفتح أولًا مخطط جديد بالجملة CREATE SCHEMA ucllcatalogue، ثم تُمنح الصلاحيات للزملاء والطلاب بـGRANT USAGE on schema."
+    }
+  ]
+}
