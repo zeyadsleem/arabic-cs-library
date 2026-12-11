@@ -2734,6 +2734,8 @@
     "/book/dive-into-systems/c9-arm64/index/": "quizzes/dive-into-systems-c9-arm64--index.json",
     "/book/dive-into-systems/c11-memhierarchy/index/": "quizzes/dive-into-systems-c11-memhierarchy--index.json",
     "/book/dive-into-systems/c12-codeopt/index/": "quizzes/dive-into-systems-c12-codeopt--index.json",
-    "/book/dive-into-systems/c13-os/index/": "quizzes/dive-into-systems-c13-os--index.json"
+    "/book/dive-into-systems/c13-os/index/": "quizzes/dive-into-systems-c13-os--index.json",
+    "/book/dive-into-systems/c14-sharedmemory/index/": "quizzes/dive-into-systems-c14-sharedmemory--index.json",
+    "/book/dive-into-systems/c15-parallel/index/": "quizzes/dive-into-systems-c15-parallel--index.json"
   }
 }
