@@ -1,6 +1,6 @@
 {
   "id": "sicp/c4-metalinguistic-abstraction/4-2",
-  "title": "4.2 التقييم المتأخّر",
+  "title": "4.2 Variations on a Scheme — Lazy Evaluation (تنويعات على Scheme — التقييم المتأخّر)",
   "version": 1,
   "questions": [
     {

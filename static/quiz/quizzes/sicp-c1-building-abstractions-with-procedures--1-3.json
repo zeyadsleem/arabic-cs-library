@@ -1,6 +1,6 @@
 {
   "id": "sicp/c1-building-abstractions-with-procedures/1-3",
-  "title": "1.3 صياغة التجريدات بإجراءات عليا الرتبة",
+  "title": "1.3 Formulating Abstractions with Higher-Order Procedures (صياغة التجريدات بإجراءات عليا الرتبة)",
   "version": 1,
   "questions": [
     {

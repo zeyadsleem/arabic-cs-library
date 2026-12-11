@@ -1,6 +1,6 @@
 {
   "id": "sicp/c5-computing-with-register-machines/5-4",
-  "title": "5.4 المقيّم ذو التحكّم الصريح",
+  "title": "5.4 The Explicit-Control Evaluator (المقيّم ذو التحكّم الصريح)",
   "version": 1,
   "questions": [
     {

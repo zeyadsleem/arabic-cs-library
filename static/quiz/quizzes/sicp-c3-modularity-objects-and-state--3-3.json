@@ -1,6 +1,6 @@
 {
   "id": "sicp/c3-modularity-objects-and-state/3-3",
-  "title": "3.3 نمذجة بيانات قابلة للتغيير",
+  "title": "3.3 Modeling with Mutable Data (النمذجة بالبيانات القابلة للتغيير)",
   "version": 1,
   "questions": [
     {

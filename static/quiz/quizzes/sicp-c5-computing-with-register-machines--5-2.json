@@ -1,6 +1,6 @@
 {
   "id": "sicp/c5-computing-with-register-machines/5-2",
-  "title": "5.2 محاكي آلة المسجّلات",
+  "title": "5.2 A Register-Machine Simulator (محاكي آلة مسجّلات)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "sicp/c2-building-abstractions-with-data/2-2",
-  "title": "2.2 البيانات الهرميّة وخاصّيّة الإغلاق",
+  "title": "2.2 Hierarchical Data and the Closure Property (البيانات الهرميّة وخاصّيّة الإغلاق)",
   "version": 1,
   "questions": [
     {
