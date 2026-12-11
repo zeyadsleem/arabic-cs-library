@@ -96,7 +96,7 @@ lang: ar
 - microquiz 5: 30 دقيقة داخل المحاضرة على حاسوبك.
 - توزيع finger ex. المحاضرة 11؛ تسليم finger ex. المحاضرة 10.
 
-**الأربعاء — المحاضرة 12: المزيد عن الدوال بوصفها objects، وkeyword arguments (الوسائط المسماة)، وdefault arguments (الوسائط الافتراضية)، وdebugging (تصحيح الأخطاء).** اختبارات **glass box/black box testing (الصندوق الشفاف والصندوق الأسود)**، وأمثلة.
+**الأربعاء — المحاضرة 12: المزيد عن الدوال بوصفها objects، وkeyword arguments (الوسائط المسماة)، وdefault arguments (الوسائط الافتراضية)، وdebugging (تصحيح الأخطاء).** اختبارات **glass box/black box testing (اختبار الصندوق الزجاجي/الصندوق الأسود)**، وأمثلة.
 
 - readings: القسم 4.4، الفصل 8.
 - توزيع finger ex. المحاضرة 12؛ تسليم finger ex. المحاضرة 11.
