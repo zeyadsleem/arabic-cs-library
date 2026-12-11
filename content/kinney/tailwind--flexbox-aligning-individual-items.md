@@ -144,7 +144,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 
 يُحاذى العنصر 1 إلى `end` افتراضيًا. وفي الشاشات المتوسطة (`md`) فما فوق، توسّط الحاوية العناصر (`md:items-center`)، فيرث العنصر 1 ذلك (`md:self-auto`) ويُوسَّط أيضًا.
 
-### Container queries (استعلامات الحاوية)
+### Container queries (استعلامات الحاويات)
 
 اضبط محاذاة العنصر بحسب حجم الحاوية الأب باستخدام `@container` ومتغيّرات مثل `@sm:` و`@md:`.
 

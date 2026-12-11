@@ -57,7 +57,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-statistics-card"
 الإضافات الأساسية:
 
 - `@container`: يثبّت هذا العنصر بوصفه سياق استعلام حاوية — فيمكن لعناصره الآن أن تستجيب لحجم هذه الحاوية، لا لإطار العرض
-- `grid gap-4`: ينشئ layout من CSS Grid مع **gaps (فواصل)** قدرها 16px بين العناصر
+- `grid gap-4`: ينشئ layout من CSS Grid مع **gaps (الفجوات)** قدرها 16px بين العناصر
 - تنسيق الـ card بـ`rounded-lg bg-white p-6 shadow-md` لمظهر احترافي
 - تسلسل هرمي في الطباعة بتسميات صغيرة وقيم كبيرة
 

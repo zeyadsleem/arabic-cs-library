@@ -88,7 +88,7 @@ console.log(Math.random()); // Now we're back to good ol' randomness
 
 ## Mock Lifecycle Methods (توابع دورة حياة البدائل المُحاكاة)
 
-عادةً ما تضع هذه في كتلة `afterEach` داخل **test suite (مجموعة اختباراتك)**.
+عادةً ما تضع هذه في كتلة `afterEach` داخل **test suite (مجموعة الاختبارات)**.
 
 - `vi.clearAllMocks`: يمسح سجل الاستدعاءات والقيم المُعادة في الجواسيس، لكنه *لا* يعيد ضبطها إلى تنفيذها الافتراضي. هذا يعادل فعليًا استدعاء `.mockClear()` على كل جاسوس.
 - `vi.resetAllMocks`: يستدعي `.mockReset()` على كل الجواسيس. وسيستبدل أي تنفيذات بديلة مُحاكاة بدالة فارغة.

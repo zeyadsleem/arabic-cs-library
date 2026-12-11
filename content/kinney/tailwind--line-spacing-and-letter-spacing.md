@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/line-spacing-and-letter-spacing"
 ---
 
-يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.
+يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أدوات)** داخل HTML لديك.
 
 وتباعد الأسطر (`line-height` في CSS) هو المسافة الرأسية بين سطور النص، وتديرها utilities الـ `leading-*`. أمّا letter spacing (`letter-spacing` في CSS) فهو المسافة الأفقية بين المحارف، وتديرها utilities الـ `tracking-*`.
 

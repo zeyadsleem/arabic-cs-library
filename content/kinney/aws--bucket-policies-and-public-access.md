@@ -29,7 +29,7 @@ source: "https://stevekinney.com/courses/aws/bucket-policies-and-public-access"
 
 ## Disabling Block Public Access (تعطيل حظر الوصول العام)
 
-قبل أن تتمكن من إرفاق bucket policy عامة، عليك تعطيل إعدادات **public access block (حظر الوصول العام)** التي تُمكّنها AWS افتراضيًا. في bucket جديدة، تُظهر تبويب **Permissions** الإعدادات الأربعة كلها مفعّلة.
+قبل أن تتمكن من إرفاق bucket policy عامة، عليك تعطيل إعدادات **public access block (حجب الوصول العام)** التي تُمكّنها AWS افتراضيًا. في bucket جديدة، تُظهر تبويب **Permissions** الإعدادات الأربعة كلها مفعّلة.
 
 علامة تبويب Permissions في حاوية S3 تعرض إعداد حظر الوصول العام موسومًا بـ On مع تفعيل القيود الأربعة كلها. وتحديدًا، عليك إيقاف `BlockPublicPolicy` (حتى تستطيع وضع policy عامة على bucket) و`RestrictPublicBuckets` (حتى تصبح السياسة العامة سارية فعلًا).
 

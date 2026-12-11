@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/enterprise-ui/design-system-governance-
 - Node.js 20 أو أحدث
 - pnpm 9 أو أحدث
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 يفترض أنك تتابع من حيث توقّف التمرين السادس. وإذا احتجت إلى اللحاق بالركب:
 

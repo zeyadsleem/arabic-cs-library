@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/enterprise-ui/testing-strategies-exerci
 - Node.js 20+
 - pnpm 9+
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 ينبغي أن تكون مكملًا من حيث انتهى التمرين 8 (خط أنابيب CI/CD). وإن احتجت إلى اللحاق بالركب:
 

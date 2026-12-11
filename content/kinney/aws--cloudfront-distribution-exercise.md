@@ -40,7 +40,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-distribution-exercise"
 - **origin (الأصل)**: حاوية S3 لديك (`my-frontend-app-assets.s3.us-east-1.amazonaws.com`)، مع إرفاق معرّف OAC.
 - **default root object (كائن الجذر الافتراضي)**: `index.html`
 - **price class (فئة السعر)**: `PriceClass_100`
-- **cache policy (سياسة التخزين المؤقت)**: استخدم السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
+- **cache policy (سياسة الذاكرة المؤقتة)**: استخدم السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
 - **viewer protocol policy (سياسة بروتوكول المشاهد)**: `redirect-to-https`
 - **compression (الضغط)**: مُفعّل
 - **HTTP version (إصدار HTTP)**: `http2and3`
@@ -106,7 +106,7 @@ aws s3api put-public-access-block \
 curl -I https://YOUR_DISTRIBUTION_DOMAIN/index.html
 ```
 
-لا يزال `200 OK`. فسياسة **service principal (أصل الخدمة)** لـCloudFront لا تتأثّر بحجب الوصول العام.
+لا يزال `200 OK`. فسياسة **service principal (المبدأ الخدمي)** لـCloudFront لا تتأثّر بحجب الوصول العام.
 
 ## Test SPA Routing (اختبار توجيه SPA)
 

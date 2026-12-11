@@ -321,7 +321,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-modal"
 
 ## Adding Smooth Entrance Animations (إضافة حركات دخول سلسة)
 
-الآن لنضف حركات متقنة باستخدام **variant (متغيّر)** Tailwind `starting:` لتحديد حالات البداية الأولية للرسوم المتحركة وخلق تأثيرات دخول سلسة.
+الآن لنضف حركات متقنة باستخدام **variant (المُبدّل)** Tailwind `starting:` لتحديد حالات البداية الأولية للرسوم المتحركة وخلق تأثيرات دخول سلسة.
 
 ```html
 <div>

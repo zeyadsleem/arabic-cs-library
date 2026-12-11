@@ -86,7 +86,7 @@ source: "https://stevekinney.com/courses/aws/writing-your-first-iam-policy"
 "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject"]
 ```
 
-تعمل **wildcards (أحرف البدل)** أيضًا. `s3:*` تعني «كل إجراءات S3»، و`s3:Get*` تعني «كل إجراءات S3 التي تبدأ بـ Get». وسنتحدث عن سبب خطورة wildcards في [مبدأ أقل الامتيازات](https://stevekinney.com/courses/aws/principle-of-least-privilege).
+تعمل **wildcards (أنماط البدل)** أيضًا. `s3:*` تعني «كل إجراءات S3»، و`s3:Get*` تعني «كل إجراءات S3 التي تبدأ بـ Get». وسنتحدث عن سبب خطورة wildcards في [مبدأ أقل الامتيازات](https://stevekinney.com/courses/aws/principle-of-least-privilege).
 
 > **نصيحة**
 >

@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-transition"
 ---
 
-تُحرّك انتقالات CSS تغيّرات خصائص CSS بمرور الوقت، فتُنتج تأثيرات سلسة مثل تلاشي العناصر أو تغيّر الألوان أو تغيّر التخطيط. ويوفّر Tailwind **utilities (أصنافًا مساعدة)** لتطبيق **transitions (الانتقالات)** مباشرةً داخل HTML.
+تُحرّك انتقالات CSS تغيّرات خصائص CSS بمرور الوقت، فتُنتج تأثيرات سلسة مثل تلاشي العناصر أو تغيّر الألوان أو تغيّر التخطيط. ويوفّر Tailwind **utilities (أدوات)** لتطبيق **transitions (الانتقالات)** مباشرةً داخل HTML.
 
 ## Applying CSS Transitions (تطبيق انتقالات CSS)
 

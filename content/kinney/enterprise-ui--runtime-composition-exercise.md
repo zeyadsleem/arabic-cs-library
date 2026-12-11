@@ -19,7 +19,7 @@ source: "https://stevekinney.com/courses/enterprise-ui/runtime-composition-exerc
 - [Node](https://nodejs.org/) 24+
 - [pnpm](https://pnpm.io/) 10+
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 ```bash
 pnpm install

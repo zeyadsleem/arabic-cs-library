@@ -63,7 +63,7 @@ source: "https://stevekinney.com/courses/figma/creating-a-callout-component"
 
 ## Adding variants (إضافة الأنماط البديلة)
 
-نريد الآن إضافة **variants (الأنماط البديلة)** التالية:
+نريد الآن إضافة **variants (المُبدّلات)** التالية:
 
 - Primary
 - Secondary

@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/enterprise-ui/typescript-references-exe
 - Node.js 20+
 - pnpm 9+
 
-## Setup (الإعداد)
+## Setup (التهيئة)
 
 ينبغي أن تكون مكملًا من حيث انتهى التمرين 4. وإن احتجت إلى اللحاق بالركب:
 

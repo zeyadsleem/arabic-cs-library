@@ -15,7 +15,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/mocking-browser-
 أمثلة جيدة:
 
 - [`geolocation`](https://playwright.dev/docs/emulation#geolocation) مع [`grantPermissions`](https://playwright.dev/docs/api/class-browsercontext#browser-context-grant-permissions) بدلًا من محاكاة واجهات الموقع يدويًا
-- [`locale`](https://playwright.dev/docs/emulation#locale--timezone) و`timezoneId` و`colorScheme` وخيارات **viewport (منفذ العرض)** بدلًا من متغيرات عامة مرتجلة
+- [`locale`](https://playwright.dev/docs/emulation#locale--timezone) و`timezoneId` و`colorScheme` وخيارات **viewport (إطار العرض)** بدلًا من متغيرات عامة مرتجلة
 - [`Clock`](https://playwright.dev/docs/clock) بدلًا من تجاوز `Date.now()` برقعة هشة لمرة واحدة
 - [`storageState`](https://playwright.dev/docs/auth) بدلًا من حشو حالة المصادقة يدويًا في `localStorage`
 

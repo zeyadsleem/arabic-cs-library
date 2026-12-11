@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/aws/pointing-a-domain-to-cloudfront"
 ---
 
-الـ **distribution (التوزيع)** الخاص بك في CloudFront أصبح يعمل، لكنك تصل إليه الآن عبر شيء مثل `d111111abcdef8.cloudfront.net`. هذا ليس ما تنشره في الإنتاج. تريد أن يزور المستخدمون `example.com` ويُخدَم لهم واجهتك الأمامية عبر CloudFront—بـ **ACM certificate (شهادة ACM)** الخاصة بك، والـ **cache behaviors (سلوكيات ذاكرة التخزين المؤقت)**، والـ **origin access control (تحكّم وصول الأصل)**. هنا تربط Route 53 البنية التحتية ببعضها: تنشئ الـ **DNS records (سجلات DNS)** التي توجّه الـ **domain name (اسم النطاق)** الخاص بك إلى الـ distribution، فيختفي رابط CloudFront خلف علامتك التجارية.
+الـ **distribution (التوزيع)** الخاص بك في CloudFront أصبح يعمل، لكنك تصل إليه الآن عبر شيء مثل `d111111abcdef8.cloudfront.net`. هذا ليس ما تنشره في الإنتاج. تريد أن يزور المستخدمون `example.com` ويُخدَم لهم واجهتك الأمامية عبر CloudFront—بـ **ACM certificate (شهادة ACM)** الخاصة بك، والـ **cache behaviors (سلوكات الذاكرة المؤقتة)**، والـ **origin access control (التحكم في الوصول إلى الأصل)**. هنا تربط Route 53 البنية التحتية ببعضها: تنشئ الـ **DNS records (سجلات DNS)** التي توجّه الـ **domain name (اسم النطاق)** الخاص بك إلى الـ distribution، فيختفي رابط CloudFront خلف علامتك التجارية.
 
 إذا أردت نسخة AWS من آليات التوجيه أثناء عملك، فأبقِ [دليل تهيئة DNS في Route 53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-configuring.html) و[مرجع أمر `aws route53 change-resource-record-sets`](https://docs.aws.amazon.com/cli/latest/reference/route53/change-resource-record-sets.html) مفتوحين.
 

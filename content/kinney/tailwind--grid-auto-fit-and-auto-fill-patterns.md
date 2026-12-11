@@ -19,7 +19,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-fit-and-auto-fill-pa
 
 ## Implementing Auto-fit and Auto-fill in Tailwind CSS (تنفيذ النمطين في Tailwind)
 
-لا توفّر Tailwind **utilities (أدوات)** مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة **arbitrary values (القيم العشوائية)**: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
+لا توفّر Tailwind **utilities (أدوات)** مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة **arbitrary values (القيم التعسّفية)**: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
 
 ```css
 @theme {

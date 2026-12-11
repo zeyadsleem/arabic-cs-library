@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/aws/spa-status-codes-with-lambda-edge"
 
 الإصلاح هو دالة Lambda@Edge تتحقق من عنوان URL الأصلي مقابل مسارات تطبيقك المعروفة وتعيد 404 لأي شيء لا يطابقها—مع الاستمرار في تقديم HTML كي يعرض SPA واجهة «غير موجود».
 
-## The Architecture (البنية)
+## The Architecture (المعمارية)
 
 يتطلب هذا دالتين على الحافة تعملان معًا:
 

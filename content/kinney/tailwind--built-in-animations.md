@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/built-in-animations"
 ---
 
-تضيف تحويلات CSS (الدوران، والتحجيم، والإمالة، والإزاحة) حضورًا بصريًا لواجهات المستخدم. ويوفّر Tailwind CSS **utilities (أصنافًا مساعدة)** لهذه الخصائص، فتسمح لك بتطبيقها مباشرةً داخل HTML.
+تضيف تحويلات CSS (الدوران، والتحجيم، والإمالة، والإزاحة) حضورًا بصريًا لواجهات المستخدم. ويوفّر Tailwind CSS **utilities (أدوات)** لهذه الخصائص، فتسمح لك بتطبيقها مباشرةً داخل HTML.
 
 ## Core Transform Properties (خصائص التحويل الأساسية)
 

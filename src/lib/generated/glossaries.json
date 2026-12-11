@@ -14621,7 +14621,7 @@
       },
       {
         "en": "architecture",
-        "ar": "معماريتها",
+        "ar": "المعمارية",
         "firstPage": "python-ai--image-generation"
       },
       {
@@ -15162,27 +15162,27 @@
       },
       {
         "en": "cache",
-        "ar": "ذاكرة",
+        "ar": "ذاكرة مؤقتة",
         "firstPage": "aws--iam-policy-exercise"
       },
       {
         "en": "cache behavior",
-        "ar": "سلوك التخزين المؤقت",
+        "ar": "سلوك الذاكرة المؤقتة",
         "firstPage": "aws--creating-a-cloudfront-distribution"
       },
       {
         "en": "cache behaviors",
-        "ar": "سلوكات التخزين المؤقت",
+        "ar": "سلوكات الذاكرة المؤقتة",
         "firstPage": "aws--what-is-a-cdn"
       },
       {
         "en": "cache busting",
-        "ar": "إبطال التخزين المؤقت",
+        "ar": "كسر الذاكرة المؤقتة",
         "firstPage": "aws--uploading-and-organizing-files"
       },
       {
         "en": "cache control",
-        "ar": "التحكم في التخزين المؤقت",
+        "ar": "التحكم في الذاكرة المؤقتة",
         "firstPage": "aws--static-website-hosting-on-s3"
       },
       {
@@ -15197,7 +15197,7 @@
       },
       {
         "en": "cache key",
-        "ar": "مفتاح التخزين المؤقت",
+        "ar": "مفتاح الذاكرة المؤقتة",
         "firstPage": "aws--automating-deploys-with-aws-cli"
       },
       {
@@ -15207,12 +15207,12 @@
       },
       {
         "en": "cache policy",
-        "ar": "سياسة تخزين مؤقت",
+        "ar": "سياسة الذاكرة المؤقتة",
         "firstPage": "aws--creating-a-cloudfront-distribution"
       },
       {
         "en": "caching",
-        "ar": "تخزين مؤقت",
+        "ar": "التخزين المؤقت",
         "firstPage": "aws--rest-apis-vs-http-apis"
       },
       {
@@ -15687,7 +15687,7 @@
       },
       {
         "en": "container queries",
-        "ar": "استعلامات الحاوية",
+        "ar": "استعلامات الحاويات",
         "firstPage": "tailwind--building-a-dashboard",
         "firstSection": "tailwind"
       },
@@ -16932,7 +16932,7 @@
       },
       {
         "en": "full fine-tuning",
-        "ar": "الضبط الكامل",
+        "ar": "الضبط الدقيق الكامل",
         "firstPage": "python-ai--fine-tuning"
       },
       {
@@ -16965,13 +16965,13 @@
       },
       {
         "en": "gap",
-        "ar": "فاصلًا",
+        "ar": "الفجوة",
         "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
         "firstSection": "tailwind"
       },
       {
         "en": "gaps",
-        "ar": "المسافات",
+        "ar": "الفجوات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -17175,7 +17175,7 @@
       },
       {
         "en": "harness",
-        "ar": "بيئة",
+        "ar": "منصة الاختبار",
         "firstPage": "ai-development-setup--sentinels"
       },
       {
@@ -18554,7 +18554,7 @@
       },
       {
         "en": "optimistic updates",
-        "ar": "التحديثات التفاؤلية",
+        "ar": "التحديثات المتفائلة",
         "firstPage": "react-performance--concurrent-react-scheduling"
       },
       {
@@ -18947,7 +18947,7 @@
       },
       {
         "en": "principal",
-        "ar": "أصلًا",
+        "ar": "المبدأ",
         "firstPage": "aws--iam-policy-solution"
       },
       {
@@ -19074,12 +19074,12 @@
       },
       {
         "en": "prompt injection",
-        "ar": "حقن الطلبات",
+        "ar": "حقن التوجيه",
         "firstPage": "ai-development-setup--jev"
       },
       {
         "en": "prompts",
-        "ar": "الأوامر",
+        "ar": "التوجيه",
         "firstPage": "python-ai--image-generation"
       },
       {
@@ -19104,7 +19104,7 @@
       },
       {
         "en": "props",
-        "ar": "خصائصه",
+        "ar": "الخصائص",
         "firstPage": "react-performance--index"
       },
       {
@@ -19386,7 +19386,7 @@
       },
       {
         "en": "refactor",
-        "ar": "أعد هيكلة",
+        "ar": "إعادة الهيكلة",
         "firstPage": "testing--basic-math",
         "firstSection": "testing"
       },
@@ -19643,7 +19643,7 @@
       },
       {
         "en": "responsive variants",
-        "ar": "المتغيّرات المتجاوبة",
+        "ar": "مُبدّلات الاستجابة",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -19848,7 +19848,7 @@
       },
       {
         "en": "score",
-        "ar": "نتيجة",
+        "ar": "درجة",
         "firstPage": "ai-development-setup--the-ralph-loop"
       },
       {
@@ -20387,7 +20387,7 @@
       },
       {
         "en": "state variants",
-        "ar": "تنويعات الحالة",
+        "ar": "مُبدّلات الحالة",
         "firstPage": "tailwind--state-variants",
         "firstSection": "tailwind"
       },
@@ -20425,7 +20425,7 @@
       },
       {
         "en": "static website hosting",
-        "ar": "استضافة موقع S3 الثابت",
+        "ar": "استضافة المواقع الثابتة",
         "firstPage": "aws--bucket-policies-and-public-access"
       },
       {
@@ -20482,7 +20482,7 @@
       },
       {
         "en": "streaming",
-        "ar": "البثّ",
+        "ar": "التدفق",
         "firstPage": "enterprise-ui--ai-integration-patterns"
       },
       {
@@ -20878,7 +20878,7 @@
       },
       {
         "en": "time slicing",
-        "ar": "تقطيع الوقت",
+        "ar": "تقسيم الوقت",
         "firstPage": "react-typescript--concurrent-features-typing-patterns"
       },
       {
@@ -21076,7 +21076,7 @@
       },
       {
         "en": "TTL",
-        "ar": "مدد الصلاحية",
+        "ar": "مدة الصلاحية",
         "firstPage": "aws--what-is-a-cdn"
       },
       {
@@ -21138,7 +21138,7 @@
       },
       {
         "en": "typography",
-        "ar": "التنضيب",
+        "ar": "الطباعة",
         "firstPage": "tailwind--dark-mode",
         "firstSection": "tailwind"
       },
@@ -21378,12 +21378,12 @@
       },
       {
         "en": "variant",
-        "ar": "النمط البديل",
+        "ar": "المُبدّل",
         "firstPage": "figma--variants"
       },
       {
         "en": "variants",
-        "ar": "الأنماط البديلة",
+        "ar": "المُبدّلات",
         "firstPage": "figma--creating-a-callout-component"
       },
       {
@@ -21554,7 +21554,7 @@
       },
       {
         "en": "wildcards",
-        "ar": "أحرف البدل",
+        "ar": "أنماط البدل",
         "firstPage": "aws--writing-your-first-iam-policy"
       },
       {

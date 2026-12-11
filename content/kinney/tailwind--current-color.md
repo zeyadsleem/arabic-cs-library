@@ -132,7 +132,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 }
 ```
 
-## Arbitrary values (قيم عشوائية)
+## Arbitrary values (القيم التعسّفية)
 
 استخدم `currentColor` في صيغة القيم العشوائية:
 
