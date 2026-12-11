@@ -6,7 +6,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_where/
 
 > الشيفرة موجودة لتشرح التعليقات للحاسوب. &mdash;Andy Harris
 
-في بند `SELECT` مثل:
+في جملة `SELECT` مثل:
 
 ```sql
 SELECT code, coordinator
