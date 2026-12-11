@@ -59,7 +59,7 @@
     },
     {
       "en": "method",
-      "ar": "دالة مرتبطة بنوع",
+      "ar": "طريقة",
       "firstPage": "faq--index",
       "firstSection": "Why is `len` a function and not a method?"
     },
