@@ -55,6 +55,16 @@ const main = () => {
     published.set(entry.key, translation.title);
   }
 
+  // The glossary is a deliverable of the course, emitted from the source file next
+  // to the translations so the built copy can never drift from it.
+  const glossarySource = path.join(TRANSLATIONS_DIRECTORY(root), 'glossary.json');
+  if (!fs.existsSync(glossarySource)) {
+    throw new Error('Missing glossary source: content-src/backend-first-principles-translations/glossary.json');
+  }
+  const glossary = JSON.parse(fs.readFileSync(glossarySource, 'utf8'));
+  glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+  fs.writeFileSync(path.join(output, 'glossary.json'), JSON.stringify(glossary, null, 2) + '\n');
+
   const chapters = [];
   for (const video of plan.videos) {
     const sections = [];

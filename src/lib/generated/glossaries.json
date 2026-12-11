@@ -7411,6 +7411,374 @@
       }
     ]
   },
+  "backend-first-principles": {
+    "course": "backend-first-principles",
+    "source": "Backend from First Principles",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "alerting",
+        "ar": "تنبيه",
+        "firstPage": "devops--infrastructure-and-backups",
+        "firstSection": "devops"
+      },
+      {
+        "en": "application",
+        "ar": "تطبيق",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "asynchronous",
+        "ar": "غير متزامن",
+        "firstPage": "concurrency--async-await",
+        "firstSection": "concurrency"
+      },
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "auth--index",
+        "firstSection": "auth"
+      },
+      {
+        "en": "authorization",
+        "ar": "تفويض",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "backend",
+        "ar": "واجهة خلفية",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits",
+        "note": "matches الواجهة الأمامية in the frontend course"
+      },
+      {
+        "en": "cache",
+        "ar": "ذاكرة مؤقتة",
+        "firstPage": "caching--index",
+        "firstSection": "caching"
+      },
+      {
+        "en": "caching",
+        "ar": "تخزين مؤقت",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits"
+      },
+      {
+        "en": "cdn",
+        "ar": "شبكة توصيل المحتوى",
+        "firstPage": "caching--index",
+        "firstSection": "caching"
+      },
+      {
+        "en": "client",
+        "ar": "عميل",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "compression",
+        "ar": "ضغط",
+        "firstPage": "auth--stateful-and-stateless",
+        "firstSection": "auth"
+      },
+      {
+        "en": "concurrency",
+        "ar": "تزامن",
+        "firstPage": "auth--sessions-and-jwt",
+        "firstSection": "auth"
+      },
+      {
+        "en": "configuration",
+        "ar": "إعدادات",
+        "firstPage": "configuration--files-formats-and-precedence",
+        "firstSection": "configuration"
+      },
+      {
+        "en": "connection",
+        "ar": "اتصال",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits"
+      },
+      {
+        "en": "cookie",
+        "ar": "ملفات الارتباط",
+        "firstPage": "auth--stateful-and-stateless",
+        "firstSection": "auth"
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "configuration--files-formats-and-precedence",
+        "firstSection": "configuration"
+      },
+      {
+        "en": "deployment",
+        "ar": "نشر",
+        "firstPage": "configuration--files-formats-and-precedence",
+        "firstSection": "configuration"
+      },
+      {
+        "en": "encryption",
+        "ar": "تشفير",
+        "firstPage": "auth--index",
+        "firstSection": "auth"
+      },
+      {
+        "en": "error",
+        "ar": "خطأ",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits"
+      },
+      {
+        "en": "event loop",
+        "ar": "حلقة الأحداث",
+        "firstPage": "concurrency--async-await",
+        "firstSection": "concurrency"
+      },
+      {
+        "en": "exception",
+        "ar": "استثناء",
+        "firstPage": "http--status-codes",
+        "firstSection": "http"
+      },
+      {
+        "en": "fingerprint",
+        "ar": "بصمة",
+        "firstPage": "devops--containers-and-images",
+        "firstSection": "devops",
+        "note": "the content fingerprint; the hash sense is التجزئة"
+      },
+      {
+        "en": "hash",
+        "ar": "تجزئة",
+        "firstPage": "auth--index",
+        "firstSection": "auth",
+        "note": "fingerprint keeps البصمة"
+      },
+      {
+        "en": "header",
+        "ar": "ترويسة",
+        "firstPage": "caching--key-value-and-rate-limiting",
+        "firstSection": "caching"
+      },
+      {
+        "en": "index",
+        "ar": "فهرس",
+        "firstPage": "caching--index",
+        "firstSection": "caching"
+      },
+      {
+        "en": "instance",
+        "ar": "نسخة",
+        "firstPage": "auth--sessions-and-jwt",
+        "firstSection": "auth",
+        "note": "also means a copy of a file; the context separates them"
+      },
+      {
+        "en": "load balancer",
+        "ar": "موازن الحمل",
+        "firstPage": "devops--infrastructure-and-backups",
+        "firstSection": "devops"
+      },
+      {
+        "en": "log",
+        "ar": "سجل",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits"
+      },
+      {
+        "en": "metrics",
+        "ar": "مقاييس",
+        "firstPage": "error-handling--preventing-and-detecting",
+        "firstSection": "error-handling"
+      },
+      {
+        "en": "middleware",
+        "ar": "برمجية وسيطة",
+        "firstPage": "caching--key-value-and-rate-limiting",
+        "firstSection": "caching"
+      },
+      {
+        "en": "migration",
+        "ar": "ترحيل",
+        "firstPage": "databases--indexes-and-performance",
+        "firstSection": "databases"
+      },
+      {
+        "en": "mock",
+        "ar": "موك",
+        "firstPage": "testing--fakes-and-mocks",
+        "firstSection": "testing"
+      },
+      {
+        "en": "monitoring",
+        "ar": "مراقبة",
+        "firstPage": "error-handling--preventing-and-detecting",
+        "firstSection": "error-handling"
+      },
+      {
+        "en": "observability",
+        "ar": "رصد",
+        "firstPage": "devops--index",
+        "firstSection": "devops",
+        "note": "monitoring is المراقبة"
+      },
+      {
+        "en": "parallelism",
+        "ar": "توازي",
+        "firstPage": "concurrency--index",
+        "firstSection": "concurrency"
+      },
+      {
+        "en": "payload",
+        "ar": "حمولة",
+        "firstPage": "auth--sessions-and-jwt",
+        "firstSection": "auth"
+      },
+      {
+        "en": "permission",
+        "ar": "صلاحية",
+        "firstPage": "caching--invalidation-and-tradeoffs",
+        "firstSection": "caching"
+      },
+      {
+        "en": "polling",
+        "ar": "استقصاء",
+        "firstPage": "webhooks--index",
+        "firstSection": "webhooks"
+      },
+      {
+        "en": "query",
+        "ar": "استعلام",
+        "firstPage": "caching--key-value-and-rate-limiting",
+        "firstSection": "caching"
+      },
+      {
+        "en": "queue",
+        "ar": "طابور",
+        "firstPage": "concurrency--green-threads",
+        "firstSection": "concurrency"
+      },
+      {
+        "en": "rate limit",
+        "ar": "حدّ الطلبات",
+        "firstPage": "caching--key-value-and-rate-limiting",
+        "firstSection": "caching"
+      },
+      {
+        "en": "request",
+        "ar": "طلب",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "resource",
+        "ar": "مورد",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "response",
+        "ar": "رد",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "retry",
+        "ar": "إعادة المحاولة",
+        "firstPage": "object-storage-part-2--browser-uploads",
+        "firstSection": "object-storage-part-2"
+      },
+      {
+        "en": "route",
+        "ar": "مسار",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits"
+      },
+      {
+        "en": "scaling",
+        "ar": "توسّع",
+        "firstPage": "auth--index",
+        "firstSection": "auth",
+        "note": "the course pairs it as التوسّع الأفقي والعمودي"
+      },
+      {
+        "en": "secret",
+        "ar": "سرّ",
+        "firstPage": "auth--sessions-and-jwt",
+        "firstSection": "auth"
+      },
+      {
+        "en": "server",
+        "ar": "خادم",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "session",
+        "ar": "جلسة",
+        "firstPage": "auth--sessions-and-jwt",
+        "firstSection": "auth"
+      },
+      {
+        "en": "sharding",
+        "ar": "تقسيم",
+        "firstPage": "layers--index",
+        "firstSection": "layers"
+      },
+      {
+        "en": "state",
+        "ar": "حالة",
+        "firstPage": "auth--oauth",
+        "firstSection": "auth"
+      },
+      {
+        "en": "test",
+        "ar": "اختبار",
+        "firstPage": "configuration--files-formats-and-precedence",
+        "firstSection": "configuration"
+      },
+      {
+        "en": "thread",
+        "ar": "خيط",
+        "firstPage": "caching--index",
+        "firstSection": "caching"
+      },
+      {
+        "en": "throughput",
+        "ar": "إنتاجية",
+        "firstPage": "benefits--index",
+        "firstSection": "benefits",
+        "note": "production keeps الإنتاج"
+      },
+      {
+        "en": "timeout",
+        "ar": "مهلة",
+        "firstPage": "caching--invalidation-and-tradeoffs",
+        "firstSection": "caching"
+      },
+      {
+        "en": "token",
+        "ar": "رمز",
+        "firstPage": "auth--index",
+        "firstSection": "auth"
+      },
+      {
+        "en": "transaction",
+        "ar": "معاملة",
+        "firstPage": "concurrency--race-conditions",
+        "firstSection": "concurrency"
+      },
+      {
+        "en": "websocket",
+        "ar": "WebSocket",
+        "firstPage": "http--status-codes",
+        "firstSection": "http"
+      }
+    ]
+  },
   "crafting-interpreters": {
     "course": "crafting-interpreters",
     "source": "Crafting Interpreters",
