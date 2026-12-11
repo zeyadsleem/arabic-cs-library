@@ -44,7 +44,7 @@ source: https://introtcs.org/
 العلاقة بين الشيفرة والبيانات تتجاوز حدود أجهزة الحاسوب الإلكترونية.
 فمثلاً يمكن التفكير في الـ DNA بوصفه برنامجاً وبيانات معاً (بعبارات شرودينغر، الذي كتب قبل اكتشاف بنية الـ DNA كتاباً ألهم واتسون وكريك، فإن الـ DNA هو في آنٍ واحد "مخطّط المهندس وحرفة البنّاء").
 
-![/images/introtcs/lec_04_code_and_data-1.webp](/images/introtcs/original-exploits_of_a_mom.webp){#XKCDmomexploitsfig .margin  }
+![رسم كاريكاتيري من xkcd يبيّن أنّ ثغرات كثيرة، منها تجاوز المخزن والتحقن بقواعد البيانات، تستغلّ الخطّ غير الواضح بين البرامج العاملة والنصوص الساكنة](/images/introtcs/original-exploits_of_a_mom.webp){#XKCDmomexploitsfig .margin  }
 
 
 
@@ -64,14 +64,14 @@ source: https://introtcs.org/
 :::
 
 
-![/images/introtcs/lec_04_code_and_data-2.webp](/images/introtcs/original-codedataoverview.webp){#codedataoverviewfig  }
+![مخطّط عام لنتائج الفصل: تمثيل البرامج بسلاسل يتيح بناء برنامج شامل ثم عدّ البرامج](/images/introtcs/original-codedataoverview.webp){#codedataoverviewfig  }
 
 
 
 ## Representing programs as strings {#representprogramsec } (تمثيل البرامج كسلاسل) {#representprogramsec }
 
 
-![/images/introtcs/lec_04_code_and_data-3.webp](/images/introtcs/original-tapemarkI.webp){#markonerep .margin  }
+![في حاسوب Harvard Mark I كان البرنامج قائمة ثلاثيات من الأعداد تُرمَّز بثقوب في بطاقة تحكّم](/images/introtcs/original-tapemarkI.webp){#markonerep .margin  }
 
 يمكننا تمثيل البرامج أو الدوائر كسلاسل بطرق لا حصر لها.
 فمثلاً، بما أن الدوائر المنطقية رسومٌ موجّهة مُعطّلة الحلقات (directed acyclic graphs)، يمكننا استعمال تمثيل _مصفوفة التجاور_ (_adjacency matrix_) أو _قائمة التجاور_ (_adjacency list_) لها.
@@ -377,7 +377,7 @@ __ما يجب استخلاصه.__ التفاصيل الدقيقة لتعريف $
 
 
 
-![/images/introtcs/lec_04_code_and_data-4.webp](/images/introtcs/original-universalcircuit.webp){#universalcircfig .margin  }
+![دائرة شاملة تأخذ وصف دائرة أخرى أصغر في صورة سلسلة ثنائية، ومدخلًا، وتُخرج ناتج الدائرة الصغرى على ذلك المدخل](/images/introtcs/original-universalcircuit.webp){#universalcircfig .margin  }
 
 
 
@@ -727,7 +727,7 @@ def UPDATE_ell(V,i,b):
 
 
 
-![/images/introtcs/lec_04_code_and_data-6.webp](/images/introtcs/original-finitecomprecap.webp){#finiterecapfig }
+![خلاصة الحساب المنتهي: الدالة تُحسب بدائرة بولية أو برنامج خطّي مستقيم، والدالة الواحدة تحسبها برامج كثيرة](/images/introtcs/original-finitecomprecap.webp){#finiterecapfig }
 
 
 ## Recap of Part I: Finite Computation (خلاصة الجزء الأول: الحوسبة المنتهية)
