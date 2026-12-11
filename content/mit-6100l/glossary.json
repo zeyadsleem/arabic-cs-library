@@ -1886,7 +1886,7 @@
     },
     {
       "en": "console",
-      "ar": "الطرفية",
+      "ar": "طرفية",
       "firstPage": "lecture-08--notes",
       "firstSection": "lecture 8 · slide 6",
       "note": "pages wrote «الطرفية»، «نافذة الأوامر»; replaced with this row's rendering"
@@ -2711,6 +2711,13 @@
       "firstSection": "lecture 13 · transcript"
     },
     {
+      "en": "finger exercise",
+      "ar": "تمرين الأصابع",
+      "firstPage": "lecture-18--transcript",
+      "firstSection": "lecture 18 · transcript",
+      "note": "this book's own vocabulary; no ordinary Arabic equivalent"
+    },
+    {
       "en": "finger exercises",
       "ar": "تمارين إصبع",
       "firstPage": "course--calendar",
@@ -2804,7 +2811,7 @@
     },
     {
       "en": "floats",
-      "ar": "الأعداد ذات الفاصلة العائمة",
+      "ar": "أعداد ذات الفاصلة العائمة",
       "firstPage": "course--calendar",
       "firstSection": "course calendar",
       "note": "the course used six names for it; this one is the most used and the only unambiguous one"
@@ -3430,7 +3437,7 @@
     },
     {
       "en": "indirection",
-      "ar": "الوصول غير المباشر",
+      "ar": "وصول غير مباشر",
       "firstPage": "lecture-23--index",
       "firstSection": "lecture 23 · overview",
       "note": "pages wrote «الوصول غير المباشر»; replaced with this row's rendering"
@@ -3852,6 +3859,12 @@
       "firstSection": "lecture 09 · transcript"
     },
     {
+      "en": "late day policy",
+      "ar": "سياسة أيام التأخير",
+      "firstPage": "recitations--index",
+      "firstSection": "recitations overview"
+    },
+    {
       "en": "latitude and longitude",
       "ar": "خط عرض وخط طول",
       "firstPage": "lecture-20--transcript",
@@ -3880,6 +3893,12 @@
       "ar": "تعلم إنشاء شيفرة",
       "firstPage": "lecture-06--notes",
       "firstSection": "lecture 06 · notes"
+    },
+    {
+      "en": "lecture recap",
+      "ar": "مراجعة المحاضرة",
+      "firstPage": "recitations--index",
+      "firstSection": "recitations overview"
     },
     {
       "en": "lectures",
@@ -4637,6 +4656,13 @@
       "firstSection": "lecture 17 · transcript"
     },
     {
+      "en": "office hours",
+      "ar": "ساعات المكتب",
+      "firstPage": "lecture-01--notes",
+      "firstSection": "lecture 1 · notes",
+      "note": "the recitations page writes الساعات المكتبية; same name, definite form"
+    },
+    {
       "en": "one function call",
       "ar": "استدعاء دالة واحدة",
       "firstPage": "lecture-08--notes",
@@ -5006,6 +5032,12 @@
       "firstSection": "lecture 26 · transcript"
     },
     {
+      "en": "problem set",
+      "ar": "مجموعة المسائل",
+      "firstPage": "course--calendar",
+      "firstSection": "course calendar"
+    },
+    {
       "en": "problem sets",
       "ar": "مجموعات مسائل",
       "firstPage": "course--index",
@@ -5088,6 +5120,20 @@
       "ar": "عمى أحمر",
       "firstPage": "problem-sets--ps5",
       "firstSection": "problem set 5"
+    },
+    {
+      "en": "pset",
+      "ar": "مجموعة المسائل",
+      "firstPage": "lecture-26--notes",
+      "firstSection": "lecture 26 · notes",
+      "note": "the abbreviation the course uses for problem set, so it carries the same Arabic name on purpose"
+    },
+    {
+      "en": "pset buddy",
+      "ar": "زميل المجموعة",
+      "firstPage": "problem-sets--ps4",
+      "firstSection": "problem set 4",
+      "note": "this book's own vocabulary; no ordinary Arabic equivalent"
     },
     {
       "en": "psets",
@@ -5211,6 +5257,20 @@
       "ar": "فكرة وصفة",
       "firstPage": "lecture-05--notes",
       "firstSection": "lecture 05 · notes"
+    },
+    {
+      "en": "recitation",
+      "ar": "جلسة التمارين",
+      "firstPage": "lecture-01--notes",
+      "firstSection": "lecture 1 · notes",
+      "note": "the course also writes حصة المراجعة and الجلسة التطبيقية; this is the first appearance"
+    },
+    {
+      "en": "recitation instructor",
+      "ar": "مدرّس الجلسة التطبيقية",
+      "firstPage": "lecture-26--transcript",
+      "firstSection": "lecture 26 · transcript",
+      "note": "the page gloss said جلسات مراجعة, which is review sessions and not the instructor; this name follows the course's own الجلسة التطبيقية"
     },
     {
       "en": "recitations",
@@ -6543,7 +6603,7 @@
     },
     {
       "en": "variation",
-      "ar": "التفاوت",
+      "ar": "تفاوت",
       "firstPage": "lecture-25--notes",
       "firstSection": "lecture 25 · slide 66",
       "note": "pages wrote «نرى؟ التفاوت»; replaced with this row's rendering"
