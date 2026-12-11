@@ -207,7 +207,7 @@
         <p>في هذا القسم</p>
         <ul>
           {#each headings as heading}
-            <li><a href={`#${heading.id}`}>{heading.text}</a></li>
+            <li dir="auto"><a href={`#${heading.id}`}>{heading.text}</a></li>
           {/each}
         </ul>
       </nav>

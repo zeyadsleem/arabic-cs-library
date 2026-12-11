@@ -7,7 +7,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
@@ -375,7 +375,7 @@ const run = () => {
         }
         const raw = fs.readFileSync(file, 'utf8');
         const { data, content: rawContent } = matter(raw);
-        const content = convertCallouts(normalizeSourceMarkup(rawContent));
+        const content = convertCallouts(normalizeSourceMarkup(stripLeadingFrontmatterBlock(rawContent)));
         if (data.lang && data.lang !== 'ar') {
           // A book still in progress publishes only the pages already
           // translated; the remaining source pages stay out of the build so
@@ -390,6 +390,7 @@ const run = () => {
         const title = data.title || section.title;
         let html = markdown.render(content);
         html = dropRepeatedLeadingTitle(html, title);
+        html = demoteBodyHeadings(html);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = wrapExercises(html);
@@ -436,7 +437,7 @@ const run = () => {
       const chapter = { key: lesson.id, title: lesson.title, sections: [] };
       lesson.pages.forEach((page, index) => {
         const slug = index === 0 ? 'index' : `p${index + 1}`;
-        emitSection(tour, chapter, slug, page.title, dropRepeatedLeadingTitle(withBasePath(page.translation), page.title));
+        emitSection(tour, chapter, slug, page.title, demoteBodyHeadings(dropRepeatedLeadingTitle(withBasePath(page.translation), page.title)));
         // Retain both source prose and runnable examples in the book reader.
         {
           const file = path.join(generatedDir, 'sections', `${tour.id}__${chapter.key}--${slug}.json`);
