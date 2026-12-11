@@ -15,7 +15,7 @@ title: "React Performance (أداء React)"
 
 **Rule #1 (القاعدة رقم 1)**: *لا* تقس أداء **development build (نسخة التطوير)** من تطبيقك.
 
-اعمل **Alias (استعارات)** لما يلي في **production build (نسخة الإنتاج)**:
+اعمل **Alias (الاسم البديل)** لما يلي في **production build (نسخة الإنتاج)**:
 
 - `react-dom$` → `react-dom/profiling`
 - `scheduler/tracing` → `scheduler/tracing-profiling`

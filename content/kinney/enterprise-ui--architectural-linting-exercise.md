@@ -48,7 +48,7 @@ pnpm turbo lint
 
 > **ملاحظة**
 >
-> سترى خطأ `@typescript-eslint/no-unused-vars` لأن الرمز المستورد لا يُستخدم أبدًا — وهذا يأتي من **rules (القواعد)** الموصى بها في TypeScript ESLint، لا من `eslint-plugin-boundaries`. لا توجد **أخطاء حدود (boundaries)**. وهذه هي النقطة: لا رأي لـ ESLint حاليًا في الانتهاكات المعمارية عابرة packages. تجاهل خطأ المتغيّرات غير المستخدمة في الوقت الحالي؛ وستزيل الاستيراد بعد قليل.
+> سترى خطأ `@typescript-eslint/no-unused-vars` لأن الرمز المستورد لا يُستخدم أبدًا — وهذا يأتي من **rules (القواعد)** الموصى بها في TypeScript ESLint، لا من `eslint-plugin-boundaries`. لا توجد **أخطاء حدود (boundaries errors)**. وهذه هي النقطة: لا رأي لـ ESLint حاليًا في الانتهاكات المعمارية عابرة packages. تجاهل خطأ المتغيّرات غير المستخدمة في الوقت الحالي؛ وستزيل الاستيراد بعد قليل.
 
 الآن جرّب انتهاكًا أسوأ. افتح `packages/shared/src/api-client.ts` وأضف:
 
