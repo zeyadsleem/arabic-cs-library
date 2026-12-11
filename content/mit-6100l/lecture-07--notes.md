@@ -204,7 +204,7 @@ def is_even( i ):
 
 حتى هذه اللحظة، كلّ ما فعلناه هو إنشاء **function object (كائن دالة)**.
 
-## Slide 18: **How to call a function** (الشريحة 18: كيف تستدعي دالة (How to Call (Invoke) a Function))
+## Slide 18: **How to call (invoke) a function** (الشريحة 18: كيف تستدعي دالة)
 
 ```python
 is_even(3)

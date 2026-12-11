@@ -29,7 +29,7 @@ title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: ش�
 
 6.100L، المحاضرة 2 — آنا بيل (Ana Bell).
 
-## Slide 2: **Review** (الشريحة 2: مراجعة)
+## Slide 2: **Recap** (الشريحة 2: مراجعة)
 
 - **objects (الكائنات)**:
   - الـ objects في الذاكرة لها أنواع.
