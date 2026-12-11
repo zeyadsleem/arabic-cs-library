@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/query-optimizer-query-planner
 ---
 
-يترجم *المُحسِّن* (Optimizer) في Oracle أو *مُحسِّن الاستعلام* (Query Optimizer) في SQL Server وMySQL أو *مخطِّط الاستعلام* (Query Planner) في PostgreSQL عبارة SQL إلى برنامج قابل للتنفيذ في صورة [خطة تنفيذ](/book/use-the-index-luke/sql-glossary-execution-plan-explain-plan/index)، تماماً كما يترجم المترجم الشيفرة المصدرية إلى برنامج قابل للتنفيذ.
+يترجم *المُحسِّن* (Optimizer) في Oracle أو *مُحسِّن الاستعلام* (Query Optimizer) في SQL Server وMySQL أو *مخطِّط الاستعلام* (Query Planner) في PostgreSQL جملة SQL إلى برنامج قابل للتنفيذ في صورة [خطة تنفيذ](/book/use-the-index-luke/sql-glossary-execution-plan-explain-plan/index)، تماماً كما يترجم المترجم الشيفرة المصدرية إلى برنامج قابل للتنفيذ.
 
 وهناك عموماً نوعان من المُحسِّنات:
 

@@ -24,7 +24,7 @@ INSERT INTO employees ( subsidiary_id, employee_id
                VALUES ( ?, ?, ?, ?, ? )
 ```
 
-لا تضبط عبارة `insert` قيمة `DATE_OF_BIRTH`، فتكون قيمتها الافتراضية `NULL`، ومن ثمّ لا يُضاف السجل إلى فهرس `EMP_DOB`. ونتيجة لذلك، لا يستطيع الفهرس دعم استعلام عن السجلات التي تحقق `DATE_OF_BIRTH` `IS NULL`:
+لا تضبط جملة `insert` قيمة `DATE_OF_BIRTH`، فتكون قيمتها الافتراضية `NULL`، ومن ثمّ لا يُضاف السجل إلى فهرس `EMP_DOB`. ونتيجة لذلك، لا يستطيع الفهرس دعم استعلام عن السجلات التي تحقق `DATE_OF_BIRTH` `IS NULL`:
 
 ```sql
 SELECT first_name, last_name

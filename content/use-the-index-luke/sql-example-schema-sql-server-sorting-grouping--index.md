@@ -26,7 +26,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY  sale_date, product_id;
 ```
 
-لا ينفّذ التنفيذ عملية فرز:
+لا ينفّذ التنفيذ عملية ترتيب:
 
 ```
 Nested Loops(Inner Join, OUTER REFERENCES:[Bmk1000])
@@ -82,7 +82,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY sale_date DESC, product_id DESC;
 ```
 
-ويسبّب خلط `ASC` و`DESC` فرزاً صريحاً:
+ويسبّب خلط `ASC` و`DESC` ترتيباً صريحاً:
 
 ```sql
 SELECT sale_date, product_id, quantity
@@ -127,7 +127,7 @@ SELECT product_id, SUM(eur_value)
  GROUP BY product_id;
 ```
 
-فرز/تجميع صريح عند استرجاع الإحصاءات ليومين (التوازي معطَّل لقراءة الخطة بوضوح):
+ترتيب/تجميع صريح عند استرجاع الإحصاءات ليومين (التوازي معطَّل لقراءة الخطة بوضوح):
 
 ```sql
 SELECT product_id, SUM(eur_value)

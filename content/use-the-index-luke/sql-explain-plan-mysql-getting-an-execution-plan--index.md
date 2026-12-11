@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/mysql/getting-an-execution-plan
 ---
 
-ضع `explain` قبل عبارة SQL لاسترجاع خطة التنفيذ.
+ضع `explain` قبل جملة SQL لاسترجاع خطة التنفيذ.
 
 ```
 EXPLAIN SELECT 1

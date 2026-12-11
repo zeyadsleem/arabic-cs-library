@@ -28,7 +28,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 [RIDSCN](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021335.htm)
 
-تُستخدم هذه العملية في [دمج الفهارس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)، وربما أكثر من ذلك في الجلب المسبق لصفحات البيانات بعد فرزها.
+تُستخدم هذه العملية في [دمج الفهارس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)، وربما أكثر من ذلك في الجلب المسبق لصفحات البيانات بعد ترتيبها.
 
 ## Joins (عمليات الربط)
 
@@ -56,7 +56,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). وتُستخدم أيضاً لإنشاء الترتيب المطلوب لعمليات [`MSJOIN`](#apa-db2-ops-msjoin) أو [`GRPBY`](#apa-db2-ops-grpby). إضافةً إلى ذلك، قد تحذف `SORT` الصفوف المكرّرة لعملية `distinct`. انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
-ويشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى ما إذا كان هناك إزالة للتكرار بين قوسين (مثل `SORT (UNIQUE)`). وتُوسم عمليات فرز Top-N بـ`TOP-N` (مثلاً بسبب `fetch first ... rows only`).
+ويشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى ما إذا كان هناك إزالة للتكرار بين قوسين (مثل `SORT (UNIQUE)`). وتُوسم عمليات ترتيب Top-N بـ`TOP-N` (مثلاً بسبب `fetch first ... rows only`).
 
 [UNIQUE](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021338.htm)
 
@@ -64,7 +64,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 [GRPBY](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021326.htm) {#apa-db2-ops-grpby}
 
-تجمّع مجموعة وفق جملة `group by`. وقد تُنفَّذ هذه العملية بخوارزمية فرز/تجميع أو بنهج قائم على التجزئة (منذ الإصدار 10.1). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
+تجمّع مجموعة وفق جملة `group by`. وقد تُنفَّذ هذه العملية بخوارزمية ترتيب/تجميع أو بنهج قائم على التجزئة (منذ الإصدار 10.1). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
 ويشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى نمط التجميع بين قوسين (مثل `GRPBY (HASH COMPLETE)`).
 

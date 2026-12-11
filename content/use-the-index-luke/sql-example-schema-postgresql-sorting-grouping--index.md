@@ -19,7 +19,7 @@ EXPLAIN
   ORDER BY sale_date, product_id;
 ```
 
-لا ينفّذ التنفيذ عملية فرز:
+لا ينفّذ التنفيذ عملية ترتيب:
 
 ```
                          QUERY PLAN
@@ -71,7 +71,7 @@ EXPLAIN
   ORDER BY sale_date DESC, product_id DESC;
 ```
 
-ويسبّب خلط `ASC` و`DESC` فرزاً صريحاً:
+ويسبّب خلط `ASC` و`DESC` ترتيباً صريحاً:
 
 ```
 EXPLAIN
@@ -96,7 +96,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id DESC;
 ```
 
-يرتّب PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يفرز `DESC NULLS LAST` فرزاً صريحاً:
+يرتّب PostgreSQL بـ`NULLS LAST` افتراضياً. غير أن المُعدِّل `DESC` يضع القيم في المقدمة، لذا يجب أن يرتّب `DESC NULLS LAST` ترتيباً صريحاً:
 
 ```
 EXPLAIN
@@ -166,7 +166,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-يُقرأ الفهرس بالاتجاه المعاكس رغم أن عبارة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية جملة `order by` بالترتيب المعاكس.
+يُقرأ الفهرس بالاتجاه المعاكس رغم أن جملة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية جملة `order by` بالترتيب المعاكس.
 
 ```
 EXPLAIN

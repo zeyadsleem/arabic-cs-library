@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgresql/getting-an-execution-plan
 ---
 
-تُسترجَع خطة تنفيذ PostgreSQL بوضع أمر `explain` قبل عبارة SQL. غير أن هناك قيداً مهماً واحداً: عبارات SQL التي تستخدم [وسائط ربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index) (مثل `$1` و`$2` وما إلى ذلك) لا يمكن شرحها بهذه الطريقة — بل يجب تحضيرها أولاً:
+تُسترجَع خطة تنفيذ PostgreSQL بوضع أمر `explain` قبل جملة SQL. غير أن هناك قيداً مهماً واحداً: جمل SQL التي تستخدم [وسائط ربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index) (مثل `$1` و`$2` وما إلى ذلك) لا يمكن شرحها بهذه الطريقة — بل يجب تحضيرها أولاً:
 
 ```
 PREPARE stmt(int) AS SELECT $1
@@ -48,11 +48,11 @@ EXPLAIN SELECT 1
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-pg-get&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-وتفعيل خيار `analyze` يعني أن خطة التنفيذ لا تُنشأ فحسب بل تُنفَّذ أيضاً. ويستلزم ذلك حدوث الآثار الجانبية لتشغيل العبارة المشروحة، مثل حذف الصفوف عند شرح عبارة `delete`. ويمكنك إحاطة `explain` بمعاملة والتراجع عنها بعد ذلك إن لم ترد أن تبقى تلك الآثار الجانبية.
+وتفعيل خيار `analyze` يعني أن خطة التنفيذ لا تُنشأ فحسب بل تُنفَّذ أيضاً. ويستلزم ذلك حدوث الآثار الجانبية لتشغيل العبارة المشروحة، مثل حذف الصفوف عند شرح جملة `delete`. ويمكنك إحاطة `explain` بمعاملة والتراجع عنها بعد ذلك إن لم ترد أن تبقى تلك الآثار الجانبية.
 
 #### Warning (تحذير)
 
-ينفّذ `explain analyze` العبارة المشروحة، حتى إذا كانت عبارة `insert` أو `update` أو `delete`.
+ينفّذ `explain analyze` العبارة المشروحة، حتى إذا كانت جملة `insert` أو `update` أو `delete`.
 
 ويتيح تشغيل العبارة جمع معايير زمن التشغيل مثل الزمن والعدد الفعلي للصفوف التي تنتجها كل عملية. ويحصي الخيار `buffers` أيضاً عدد كتل قاعدة البيانات التي يُوصَل إليها.
 

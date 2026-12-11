@@ -82,6 +82,12 @@
       "firstSection": "2.2.1"
     },
     {
+      "en": "clause",
+      "ar": "جملة",
+      "firstPage": "sql-preface--index",
+      "firstSection": "1"
+    },
+    {
       "en": "cluster",
       "ar": "تجميع",
       "firstPage": "sql-clustering",
@@ -122,6 +128,12 @@
       "ar": "ترتيبات محرّفية",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "sql-preface--index",
+      "firstSection": "1"
     },
     {
       "en": "column stores",
@@ -176,6 +188,12 @@
       "ar": "تعبيرات ثابتة",
       "firstPage": "sql-where-clause-null-not-null-constraint",
       "firstSection": "2.6.2"
+    },
+    {
+      "en": "constraint",
+      "ar": "قيد",
+      "firstPage": "sql-anatomy-slow-indexes--index",
+      "firstSection": "1"
     },
     {
       "en": "cost",
@@ -346,6 +364,12 @@
       "firstSection": "6.1"
     },
     {
+      "en": "expression",
+      "ar": "تعبير",
+      "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning--index",
+      "firstSection": "1"
+    },
+    {
       "en": "factorial growth",
       "ar": "نمو مضروب",
       "firstPage": "sql-join",
@@ -392,6 +416,13 @@
       "ar": "بحث نصي كامل",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "sql-where-clause-functions-case-insensitive-search--index",
+      "firstSection": "1",
+      "note": "وظيفة retired"
     },
     {
       "en": "function based indexes",
@@ -586,6 +617,13 @@
       "firstSection": "4"
     },
     {
+      "en": "join",
+      "ar": "ربط",
+      "firstPage": "sql-where-clause-bind-parameters--index",
+      "firstSection": "1",
+      "note": "دمج kept only for merge joins"
+    },
+    {
       "en": "join algorithms",
       "ar": "خوارزميات الربط",
       "firstPage": "sql-join",
@@ -662,6 +700,13 @@
       "ar": "أعمدة غير مفتاحية",
       "firstPage": "sql-clustering-index-only-scan-covering-index",
       "firstSection": "5.2"
+    },
+    {
+      "en": "null",
+      "ar": "لا شيء",
+      "firstPage": "sql-where-clause--index",
+      "firstSection": "Contents (المحتويات)",
+      "note": "the keyword stays NULL in code"
     },
     {
       "en": "numeric strings",
@@ -778,10 +823,23 @@
       "firstSection": "4"
     },
     {
+      "en": "predicate",
+      "ar": "مسند",
+      "firstPage": "sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index",
+      "firstSection": "1"
+    },
+    {
       "en": "predicate information",
       "ar": "معلومات المُسندات",
       "firstPage": "sql-testing-scalability-system-load",
       "firstSection": "3.2"
+    },
+    {
+      "en": "primary key",
+      "ar": "مفتاح أساسي",
+      "firstPage": "sql-where-clause-the-equals-operator-primary-keys--index",
+      "firstSection": "1",
+      "note": "مفتاح رئيسي retired"
     },
     {
       "en": "primary key constraint",
@@ -794,6 +852,12 @@
       "ar": "بحث بالمفتاح الأساسي",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
       "firstSection": "2.1.1"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "sql-preface--index",
+      "firstSection": "1"
     },
     {
       "en": "query logging",
@@ -838,6 +902,12 @@
       "firstSection": "3.1"
     },
     {
+      "en": "result set",
+      "ar": "مجموعة النتائج",
+      "firstPage": "sql-preface--index",
+      "firstSection": "1"
+    },
+    {
       "en": "reverse scans",
       "ar": "مسوحات معاكسة",
       "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
@@ -848,6 +918,12 @@
       "ar": "عقدة جذرية وعقد فرعية",
       "firstPage": "sql-anatomy-the-tree",
       "firstSection": "1.2"
+    },
+    {
+      "en": "row",
+      "ar": "صف",
+      "firstPage": "sql-anatomy-the-leaf-nodes--index",
+      "firstSection": "Figure 1.1 Index Leaf Nodes and Corresponding Table Data (ال"
     },
     {
       "en": "row sequencing",
@@ -904,6 +980,12 @@
       "firstSection": "2.4.1"
     },
     {
+      "en": "schema",
+      "ar": "مخطط",
+      "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys--index",
+      "firstSection": "Figure 2.1 Concatenated Index (الشكل 2.1 الفهرس المُسلسل) {#"
+    },
+    {
       "en": "search condition",
       "ar": "شرط البحث",
       "firstPage": "sql-where-clause",
@@ -952,6 +1034,13 @@
       "firstSection": "2.1"
     },
     {
+      "en": "sort",
+      "ar": "ترتيب",
+      "firstPage": "sql-anatomy--index",
+      "firstSection": "Clustered Indexes (SQL Server, MySQL/InnoDB) (الفهارس العنقو",
+      "note": "فرز retired"
+    },
+    {
       "en": "sort-merge join",
       "ar": "ربط الدمج بالترتيب",
       "firstPage": "sql-join-sort-merge-join",
@@ -982,16 +1071,36 @@
       "firstSection": "7"
     },
     {
+      "en": "statement",
+      "ar": "جملة",
+      "firstPage": "sql-preface--index",
+      "firstSection": "1",
+      "note": "بيان is a report or a notice"
+    },
+    {
       "en": "statistics",
       "ar": "إحصاءات",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
     {
+      "en": "string",
+      "ar": "سلسلة نصية",
+      "firstPage": "sql-anatomy-slow-indexes--index",
+      "firstSection": "1",
+      "note": "سلسلة alone is a chain on these pages"
+    },
+    {
       "en": "system load",
       "ar": "حِمل النظام",
       "firstPage": "sql-testing-scalability",
       "firstSection": "3"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "sql-anatomy-slow-indexes--index",
+      "firstSection": "1"
     },
     {
       "en": "three-valued logic",
@@ -1046,6 +1155,12 @@
       "ar": "دوال معرّفة من المستخدم",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
+    },
+    {
+      "en": "view",
+      "ar": "عرض",
+      "firstPage": "sql-where-clause-the-equals-operator-primary-keys--index",
+      "firstSection": "1"
     },
     {
       "en": "virtual columns",

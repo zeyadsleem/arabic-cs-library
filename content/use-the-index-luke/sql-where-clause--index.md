@@ -4,9 +4,9 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause
 ---
 
-وصف [الفصل السابق](/book/use-the-index-luke/sql-anatomy/index) بنية الفهارس وشرح سبب ضعف أداء الفهارس. وفي الخطوة التالية نتعلّم كيف نكتشف هذه المشكلات ونتجنبها في عبارات SQL. نبدأ بالنظر إلى عبارة `where`.
+وصف [الفصل السابق](/book/use-the-index-luke/sql-anatomy/index) بنية الفهارس وشرح سبب ضعف أداء الفهارس. وفي الخطوة التالية نتعلّم كيف نكتشف هذه المشكلات ونتجنبها في جمل SQL. نبدأ بالنظر إلى جملة `where`.
 
-تحدّد عبارة `where` **search condition (شرط البحث)** في عبارة SQL، وبذلك تقع في المجال الوظيفي الأساسي للفهرس: العثور على البيانات بسرعة. ورغم أن لعبارة `where` تأثيراً هائلاً في الأداء، فإنها غالباً ما تُصاغ بإهمال بحيث تضطر **database (قاعدة بيانات)** إلى مسح جزء كبير من **index (الفهرس)**. والنتيجة: عبارة `where` سيئة الصياغة هي المكوّن الأول لاستعلام بطيء.
+تحدّد جملة `where` **search condition (شرط البحث)** في جملة SQL، وبذلك تقع في المجال الوظيفي الأساسي للفهرس: العثور على البيانات بسرعة. ورغم أن لجملة `where` تأثيراً هائلاً في الأداء، فإنها غالباً ما تُصاغ بإهمال بحيث تضطر **database (قاعدة بيانات)** إلى مسح جزء كبير من **index (الفهرس)**. والنتيجة: جملة `where` سيئة الصياغة هي المكوّن الأول لاستعلام بطيء.
 
 يشرح هذا الفصل كيف تؤثر مختلف المعاملات في استخدام الفهرس، وكيف نضمن أن يكون الفهرس صالحاً لأكبر عدد ممكن من الاستعلامات. ويعرض القسم الأخير **anti-patterns (أنماطاً مضادة شائعة)** ويقدّم بدائل تحقق أداءً أفضل.
 
@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/where-clause
 2. *[المفاتيح المُسلسلة](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index)* — فهارس متعددة الأعمدة
 3. *[الفهارس البطيئة، الجزء الثاني](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index)* — المكوّن الأول، مرة أخرى
 
-*[الدوال](/book/use-the-index-luke/sql-where-clause-functions/index)* — استخدام الدوال في عبارة `where`
+*[الدوال](/book/use-the-index-luke/sql-where-clause-functions/index)* — استخدام الدوال في جملة `where`
 
 1. *[بحث غير حساس لحالة الأحرف](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index)* — `UPPER` و`LOWER`
 2. *[الدوال المعرّفة من المستخدم](/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index)* — قيود الفهارس القائمة على الدوال
@@ -42,6 +42,6 @@ source: https://use-the-index-luke.com/sql/where-clause
 
 1. *[التواريخ](/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index)* — انتبه انتباهاً خاصاً لأنواع `DATE`
 2. *[السلاسل الرقمية](/book/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings/index)* — لا تخلط الأنواع
-3. *[دمج الأعمدة](/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index)* — استخدم عبارات `where` زائدة
+3. *[دمج الأعمدة](/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index)* — استخدم جمل `where` زائدة
 4. *[المنطق الذكي](/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index)* — أذكى طريقة لإبطاء SQL
 5. *[الرياضيات](/book/use-the-index-luke/sql-where-clause-obfuscation-math/index)* — قواعد البيانات لا تحل المعادلات

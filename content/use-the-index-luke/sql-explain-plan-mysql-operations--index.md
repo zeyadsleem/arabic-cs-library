@@ -38,7 +38,7 @@ PRIMARY (في عمود «key» أو «possible_keys»)
 
 ## Sorting and Grouping (الترتيب والتجميع)
 
-using filesort (في عمود «Extra»)تشير عبارة «using filesort» في عمود Extra إلى عملية فرز صريحة — بصرف النظر عن مكان الفرز (الذاكرة الرئيسية أو القرص). وتحتاج «Using filesort» إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+using filesort (في عمود «Extra»)تشير عبارة «using filesort» في عمود Extra إلى عملية ترتيب صريحة — بصرف النظر عن مكان الترتيب (الذاكرة الرئيسية أو القرص). وتحتاج «Using filesort» إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 ## Top-N Queries (استعلامات Top-N)
 

@@ -36,7 +36,7 @@ SELECT numeric_number
  WHERE numeric_number + 0 = ?
 ```
 
-ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[**function-based index (فهرس قائم على دالة)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا عبارة `where` كما نحل معادلة:
+ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[**function-based index (فهرس قائم على دالة)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا جملة `where` كما نحل معادلة:
 
 ```sql
 SELECT a, b

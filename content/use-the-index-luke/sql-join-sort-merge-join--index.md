@@ -10,13 +10,13 @@ source: https://use-the-index-luke.com/sql/join/sort-merge-join
 
 الشكل 4.1 ربط الدمج بالترتيب ينفّذ ربطاً خارجياً كاملاً ![](https://use-the-index-luke.com/images/use-the-index-luke/sql-join-sort-merge-join-0-sort-merge.2hg7gOBL.webp){#fig-sort-merge}
 
-ومع أن ربط الدمج بالترتيب يؤدي أداءً جيداً جداً بعد ترتيب المدخلات، فقلّما يُستخدم لأن فرز الطرفين باهظ جداً. أما الربط بالتجزئة فيحتاج إلى معالجة مسبقة لطرف واحد فقط.
+ومع أن ربط الدمج بالترتيب يؤدي أداءً جيداً جداً بعد ترتيب المدخلات، فقلّما يُستخدم لأن ترتيب الطرفين باهظ جداً. أما الربط بالتجزئة فيحتاج إلى معالجة مسبقة لطرف واحد فقط.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-sort-merge&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-وتبرز قوة ربط الدمج بالترتيب إذا كانت المدخلات مرتَّبة أصلاً. وهذا ممكن باستغلال ترتيب الفهرس لتجنّب عمليات الفرز كلياً. ويشرح [الفصل 6، «*الترتيب والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index) هذا المفهوم بالتفصيل. ومع ذلك تتفوق خوارزمية الربط بالتجزئة في حالات كثيرة.
+وتبرز قوة ربط الدمج بالترتيب إذا كانت المدخلات مرتَّبة أصلاً. وهذا ممكن باستغلال ترتيب الفهرس لتجنّب عمليات الترتيب كلياً. ويشرح [الفصل 6، «*الترتيب والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index) هذا المفهوم بالتفصيل. ومع ذلك تتفوق خوارزمية الربط بالتجزئة في حالات كثيرة.
 
 #### Factbox (مربع حقائق)
 
