@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/usememo-usecallback-in-react-19",
-  "title": "استخدام useMemo وuseCallback",
+  "title": "useMemo and useCallback (استخدام useMemo وuseCallback)",
   "version": 1,
   "questions": [
     {

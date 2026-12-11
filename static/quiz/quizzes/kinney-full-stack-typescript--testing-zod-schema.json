@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/testing-zod-schema",
-  "title": "اختبار مخطط Zod",
+  "title": "Testing Zod Schema (اختبار مخطط Zod)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/result-types-and-error-handling",
-  "title": "أنواع النتيجة ومعالجة الأخطاء في React",
+  "title": "Result/Either Patterns for React (أنواع النتيجة ومعالجة الأخطاء في React)",
   "version": 1,
   "questions": [
     {

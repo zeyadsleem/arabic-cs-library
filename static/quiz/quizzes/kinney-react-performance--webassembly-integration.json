@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/webassembly-integration",
-  "title": "دمج WebAssembly في React",
+  "title": "WebAssembly Integration in React (دمج WebAssembly في React)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/accident-counter-with-user-event",
-  "title": "تثبيت userEvent",
+  "title": "Install userEvent (تثبيت userEvent)",
   "version": 1,
   "questions": [
     {

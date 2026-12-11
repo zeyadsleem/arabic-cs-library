@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/class-validator-class-transformer-express",
-  "title": "التحقق بالأصناف وتحويل الكائنات",
+  "title": "Class Validator and Class Transformer (التحقق بالأصناف وتحويل الكائنات)",
   "version": 1,
   "questions": [
     {

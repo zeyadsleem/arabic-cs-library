@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/dynamodb-querying-and-scanning",
-  "title": "الاستعلام والمسح الضوئي في DynamoDB",
+  "title": "Querying and Scanning (الاستعلام والمسح الضوئي في DynamoDB)",
   "version": 1,
   "questions": [
     {

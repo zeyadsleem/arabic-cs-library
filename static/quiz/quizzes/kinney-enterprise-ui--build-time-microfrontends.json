@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/build-time-microfrontends",
-  "title": "الواجهات الأمامية الدقيقة وقت البناء",
+  "title": "Build-Time Microfrontends (الواجهات الأمامية الدقيقة وقت البناء)",
   "version": 1,
   "questions": [
     {

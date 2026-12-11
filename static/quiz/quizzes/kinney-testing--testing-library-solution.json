@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-library-solution",
-  "title": "إعادة هيكلة اختبار الزر",
+  "title": "Refactoring Our Button Test (إعادة هيكلة اختبار الزر)",
   "version": 1,
   "questions": [
     {

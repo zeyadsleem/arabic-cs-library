@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudfront-headers-cors-and-security",
-  "title": "الترويسات وCORS وسياسات الأمان",
+  "title": "Headers, CORS, and Security Policies (الترويسات وCORS وسياسات الأمان)",
   "version": 1,
   "questions": [
     {

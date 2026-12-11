@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-type-inference-mastery",
-  "title": "استنتاج الأنواع",
+  "title": "Type Inference (استنتاج الأنواع)",
   "version": 1,
   "questions": [
     {

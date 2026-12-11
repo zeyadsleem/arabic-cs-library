@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-react-patterns",
-  "title": "أنماط React الخاصة بـ TypeScript",
+  "title": "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)",
   "version": 1,
   "questions": [
     {

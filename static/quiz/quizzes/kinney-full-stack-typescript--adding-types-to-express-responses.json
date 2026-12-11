@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/adding-types-to-express-responses",
-  "title": "إضافة الأنواع إلى استجابات Express",
+  "title": "Adding Types to Express Responses (إضافة الأنواع إلى استجابات Express)",
   "version": 1,
   "questions": [
     {

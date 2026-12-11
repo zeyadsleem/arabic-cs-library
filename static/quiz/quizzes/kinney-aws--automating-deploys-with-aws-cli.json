@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/automating-deploys-with-aws-cli",
-  "title": "أتمتة عمليات النشر باستخدام AWS CLI",
+  "title": "Automating Deploys with the AWS CLI (أتمتة عمليات النشر باستخدام AWS CLI)",
   "version": 1,
   "questions": [
     {

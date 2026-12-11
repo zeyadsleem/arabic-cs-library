@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/avoiding-unnecessary-dependencies",
-  "title": "تجنّب الاعتمادات غير الضرورية",
+  "title": "Avoiding Unnecessary Dependencies (تجنّب الاعتمادات غير الضرورية)",
   "version": 1,
   "questions": [
     {

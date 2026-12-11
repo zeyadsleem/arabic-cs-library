@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/setting-up-tailwind",
-  "title": "استيراد الأنماط واستخدام Tailwind واستخدام السمات",
+  "title": "Importing Styles, Using Tailwind, and Using Themes (استيراد الأنماط واستخدام Tailwind واستخدام السمات)",
   "version": 1,
   "questions": [
     {

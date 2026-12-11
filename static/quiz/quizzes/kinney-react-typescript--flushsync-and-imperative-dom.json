@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/flushsync-and-imperative-dom",
-  "title": "`flushSync` والـ DOM الأمْرِيّ مع الأنواع",
+  "title": "flushSync and Imperative DOM with Types (`flushSync` والـ DOM الأمْرِيّ مع الأنواع)",
   "version": 1,
   "questions": [
     {

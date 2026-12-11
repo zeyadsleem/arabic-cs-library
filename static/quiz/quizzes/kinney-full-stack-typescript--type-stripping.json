@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-stripping",
-  "title": "نزع الأنواع",
+  "title": "Type Stripping (نزع الأنواع)",
   "version": 1,
   "questions": [
     {

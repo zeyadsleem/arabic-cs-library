@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/speculation-rules-bfcache",
-  "title": "قواعد التخمين وتحسين ذاكرة bfcache",
+  "title": "Speculation Rules & bfcache Optimization (قواعد التخمين وتحسين ذاكرة bfcache)",
   "version": 1,
   "questions": [
     {

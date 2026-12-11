@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/module-federation-typescript",
-  "title": "اتحاد الوحدات بواسطة TypeScript",
+  "title": "Module Federation with TypeScript (اتحاد الوحدات بواسطة TypeScript)",
   "version": 1,
   "questions": [
     {

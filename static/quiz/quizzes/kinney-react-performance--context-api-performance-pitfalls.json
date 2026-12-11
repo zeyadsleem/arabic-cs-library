@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/context-api-performance-pitfalls",
-  "title": "مزالق أداء Context API",
+  "title": "Context API Performance Pitfalls (مزالق أداء Context API)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/separating-actions-from-state-two-contexts",
-  "title": "فصل الإجراءات عن الحالة: سياقان",
+  "title": "Separating Actions from State: Two Contexts (فصل الإجراءات عن الحالة: سياقان)",
   "version": 1,
   "questions": [
     {

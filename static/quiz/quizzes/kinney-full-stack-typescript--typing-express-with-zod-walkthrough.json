@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/typing-express-with-zod-walkthrough",
-  "title": "إضافة الأنواع إلى Express مع Zod",
+  "title": "Adding Types to Express with Zod (إضافة الأنواع إلى Express مع Zod)",
   "version": 1,
   "questions": [
     {

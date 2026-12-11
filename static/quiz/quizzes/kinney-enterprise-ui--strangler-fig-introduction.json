@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/strangler-fig-introduction",
-  "title": "نمط الشجرة الخانقة (Strangler Fig)",
+  "title": "The Strangler Fig Pattern (نمط الشجرة الخانقة)",
   "version": 1,
   "questions": [
     {

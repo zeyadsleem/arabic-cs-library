@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudwatch-alarms-and-sns",
-  "title": "الإنذارات والإشعارات باستخدام SNS",
+  "title": "Alarms and Notifications with SNS (الإنذارات والإشعارات باستخدام SNS)",
   "version": 1,
   "questions": [
     {

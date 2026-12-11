@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/decoders",
-  "title": "المفكّكات وتوليد النص",
+  "title": "Decoders and Text Generation (المفكّكات وتوليد النص)",
   "version": 1,
   "questions": [
     {

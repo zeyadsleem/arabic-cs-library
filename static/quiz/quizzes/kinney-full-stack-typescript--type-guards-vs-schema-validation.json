@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-guards-vs-schema-validation",
-  "title": "حرّاس الأنواع والتحقّق عبر المخططات",
+  "title": "Type Guards and Schema Validation (حرّاس الأنواع والتحقّق عبر المخططات)",
   "version": 1,
   "questions": [
     {

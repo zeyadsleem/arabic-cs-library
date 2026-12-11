@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/recording-hars-for-network-isolation",
-  "title": "تسجيل ملفات HAR لعزل الشبكة",
+  "title": "Recording HARs for Network Isolation (تسجيل ملفات HAR لعزل الشبكة)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/running-tests-for-related-files",
-  "title": "تشغيل اختبارات الملفات ذات الصلة فقط",
+  "title": "Only Running Tests For Related Files (تشغيل اختبارات الملفات ذات الصلة فقط)",
   "version": 1,
   "questions": [
     {

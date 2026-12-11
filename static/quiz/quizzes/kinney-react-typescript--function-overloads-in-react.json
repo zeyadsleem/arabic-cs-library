@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/function-overloads-in-react",
-  "title": "الأحمال الزائدة للدوال واجهات برمجية مرنة",
+  "title": "Function Overloads for Flexible APIs (الأحمال الزائدة للدوال واجهات برمجية مرنة)",
   "version": 1,
   "questions": [
     {

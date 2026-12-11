@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/monoliths-microfrontends-and-monorepos",
-  "title": "الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية",
+  "title": "Monoliths, Microfrontends, Monorepos, and the Real Tradeoffs (الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية)",
   "version": 1,
   "questions": [
     {

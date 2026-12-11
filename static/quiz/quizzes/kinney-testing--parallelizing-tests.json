@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/parallelizing-tests",
-  "title": "تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار",
+  "title": "Parallelizing Tests Using Test Context (تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/custom-equality-checks-areequal",
-  "title": "فحوصات التساوي المخصّصة عبر areEqual",
+  "title": "Custom Equality Checks with areEqual (فحوصات التساوي المخصّصة عبر areEqual)",
   "version": 1,
   "questions": [
     {

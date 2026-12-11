@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/generating-zod-openapi",
-  "title": "توليد مخططات Zod من OpenAPI",
+  "title": "Generating Zod Schemas from OpenAPI (توليد مخططات Zod من OpenAPI)",
   "version": 1,
   "questions": [
     {

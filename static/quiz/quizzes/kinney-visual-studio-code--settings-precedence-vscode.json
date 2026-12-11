@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/settings-precedence-vscode",
-  "title": "أسبقية الإعدادات في Visual Studio Code",
+  "title": "Settings Precedence in Visual Studio Code (أسبقية الإعدادات في Visual Studio Code)",
   "version": 1,
   "questions": [
     {

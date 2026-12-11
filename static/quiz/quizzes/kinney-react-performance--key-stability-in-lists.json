@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/key-stability-in-lists",
-  "title": "استقرار المفاتيح في القوائم",
+  "title": "Key Stability in Lists (استقرار المفاتيح في القوائم)",
   "version": 1,
   "questions": [
     {

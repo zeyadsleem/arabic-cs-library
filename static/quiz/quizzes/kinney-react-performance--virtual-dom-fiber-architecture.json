@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/virtual-dom-fiber-architecture",
-  "title": "الدوم الافتراضي ومعمارية Fiber",
+  "title": "Virtual DOM and Fiber Architecture (الدوم الافتراضي ومعمارية Fiber)",
   "version": 1,
   "questions": [
     {

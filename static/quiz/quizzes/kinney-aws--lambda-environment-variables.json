@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/lambda-environment-variables",
-  "title": "متغيرات البيئة والإعدادات",
+  "title": "Environment Variables and Configuration (متغيرات البيئة والإعدادات)",
   "version": 1,
   "questions": [
     {

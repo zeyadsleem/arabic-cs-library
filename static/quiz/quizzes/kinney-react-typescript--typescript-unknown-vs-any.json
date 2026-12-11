@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-unknown-vs-any",
-  "title": "`unknown` مقابل `any`",
+  "title": "unknown vs any (`unknown` مقابل `any`)",
   "version": 1,
   "questions": [
     {

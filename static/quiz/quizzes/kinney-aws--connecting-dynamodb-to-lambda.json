@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/connecting-dynamodb-to-lambda",
-  "title": "ربط DynamoDB بـ Lambda",
+  "title": "Connecting DynamoDB to Lambda (ربط DynamoDB بـ Lambda)",
   "version": 1,
   "questions": [
     {

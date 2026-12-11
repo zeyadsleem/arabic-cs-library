@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/api-gateway-lambda-exercise",
-  "title": "تمرين: بناء API باستخدام API Gateway وLambda",
+  "title": "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/typesafe-database-with-prisma",
-  "title": "قاعدة بيانات آمنة الأنواع مع Prisma",
+  "title": "Prisma (قاعدة بيانات آمنة الأنواع مع Prisma)",
   "version": 1,
   "questions": [
     {

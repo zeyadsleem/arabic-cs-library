@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/connecting-api-gateway-to-lambda",
-  "title": "ربط API Gateway بـ Lambda",
+  "title": "Connecting API Gateway to Lambda (ربط API Gateway بـ Lambda)",
   "version": 1,
   "questions": [
     {

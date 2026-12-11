@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/view-transitions-api",
-  "title": "واجهة انتقالات العرض (View Transitions API) في React",
+  "title": "View Transitions API for React (واجهة انتقالات العرض في React)",
   "version": 1,
   "questions": [
     {

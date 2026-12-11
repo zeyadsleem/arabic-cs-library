@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/offscreen-canvas-webgl",
-  "title": "OffscreenCanvas وWebGL في React",
+  "title": "OffscreenCanvas & WebGL for React (OffscreenCanvas وWebGL في React)",
   "version": 1,
   "questions": [
     {

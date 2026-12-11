@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/security-review-checklist",
-  "title": "قائمة مراجعة الأمان",
+  "title": "Security Review Checklist (قائمة مراجعة الأمان)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/structure-of-a-unit-test",
-  "title": "نمط الترتيب والتنفيذ والتحقق (AAA)",
+  "title": "Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق)",
   "version": 1,
   "questions": [
     {

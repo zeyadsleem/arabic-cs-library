@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/useref-and-imperative-handles",
-  "title": "`useRef` والمقابض الإجرائية",
+  "title": "useRef and Imperative Handles (`useRef` والمقابض الإجرائية)",
   "version": 1,
   "questions": [
     {

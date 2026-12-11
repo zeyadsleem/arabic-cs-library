@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/authentication-and-authorization",
-  "title": "المصادقة والتخويل وتعدّد المستأجرين (Authentication, Authorization, and Multi-Tenancy)",
+  "title": "Authentication, Authorization, and Multi-Tenancy (المصادقة والتخويل وتعدّد المستأجرين)",
   "version": 1,
   "questions": [
     {

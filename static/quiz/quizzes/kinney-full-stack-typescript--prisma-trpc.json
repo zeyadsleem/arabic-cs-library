@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/prisma-trpc",
-  "title": "توليد tRPC من Prisma",
+  "title": "Generate tRPC with Prisma (توليد tRPC من Prisma)",
   "version": 1,
   "questions": [
     {

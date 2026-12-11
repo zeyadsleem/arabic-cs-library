@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development/cursor-cli",
-  "title": "واجهة سطر أوامر Cursor",
+  "title": "Cursor Command Line Interface (واجهة سطر أوامر Cursor)",
   "version": 1,
   "questions": [
     {

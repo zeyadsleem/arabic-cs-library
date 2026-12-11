@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/clsx-and-tailwind-merge",
-  "title": "دمج أسماء الأصناف وإزالة التكرار منها",
+  "title": "Merging and Deduplicating Class Names (دمج أسماء الأصناف وإزالة التكرار منها)",
   "version": 1,
   "questions": [
     {

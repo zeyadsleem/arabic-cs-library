@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/api-gateway-authentication",
-  "title": "المصادقة باستخدام API Gateway",
+  "title": "Authentication with API Gateway (المصادقة باستخدام API Gateway)",
   "version": 1,
   "questions": [
     {

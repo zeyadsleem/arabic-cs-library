@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/trpc-on-the-client",
-  "title": "استخدام tRPC على العميل",
+  "title": "tRPC on the Client (استخدام tRPC على العميل)",
   "version": 1,
   "questions": [
     {

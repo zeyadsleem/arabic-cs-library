@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/advanced-test-configuration",
-  "title": "إعداد اختبارات متقدم باستخدام Vitest",
+  "title": "Advanced Test Configuration With Vitest (إعداد اختبارات متقدم باستخدام Vitest)",
   "version": 1,
   "questions": [
     {

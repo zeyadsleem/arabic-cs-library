@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch32/index",
+  "title": "32 The unix library: Unix system calls (مكتبة unix: نداءات نظام Unix)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح مكتبة unix؟",
+      "options": [
+        "استعمال نداءات نظام Unix من OCaml",
+        "تحليل وسائط سطر الأوامر في الأنظمة",
+        "تحميل الشيفرة الهدف ديناميكياً",
+        "البرمجة المتزامنة بخيوط متعددة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح مكتبة unix لبرامج OCaml استعمال كثير من نداءات نظام Unix ودوال المكتبة المتصلة بالنظام»"
+    },
+    {
+      "id": "unavailable",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث إن لم تكن دالة متاحة في صيغة Unix لديك؟",
+      "options": [
+        "تعيد None بصمت دون خطأ",
+        "يُرفض بناء البرنامج عند الترجمة",
+        "ترفع Invalid_arg عند استدعائها",
+        "تُستبدل تلقائياً بدالة مكافئة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا توفّر جميع صيغ Unix كل الدوال. وإذا لم تكن بعض الدوال متاحة، فإنها ترفع Invalid_arg عند استدعائها»"
+    },
+    {
+      "id": "interactive",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُستعمل المكتبة تفاعلياً؟",
+      "options": [
+        "بتشغيل ocamlc مباشرة دون خيارات",
+        "ببناء mytop عبر ocamlmktop",
+        "بإضافة المكتبة إلى Stdlib",
+        "بتحميل ملف .cmo في كل جلسة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ولااستعمال مكتبة unix استعمالًا تفاعليًا، افعل ما يلي: ocamlmktop -o mytop -I +unix unix.cma»"
+    },
+    {
+      "id": "labels",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الوحدة UnixLabels؟",
+      "options": [
+        "واجهة رسومية لنتائج النداءات",
+        "طبقة توافق مع Windows فقط",
+        "أداة لتوليد وثائق المكتبة",
+        "نسخة موسومة من نداءات النظام"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الوحدة UnixLabels: نداءات نظام Unix الموسومة»"
+    }
+  ]
+}

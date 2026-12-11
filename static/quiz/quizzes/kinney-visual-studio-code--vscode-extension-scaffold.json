@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/vscode-extension-scaffold",
-  "title": "تهيئة هيكل إضافة",
+  "title": "Scaffolding an Extension (تهيئة هيكل إضافة)",
   "version": 1,
   "questions": [
     {

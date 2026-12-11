@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/user-event",
-  "title": "FireEvent مقابل UserEvent في الاختبار",
+  "title": "FireEvent vs UserEvent in Testing (FireEvent مقابل UserEvent في الاختبار)",
   "version": 1,
   "questions": [
     {

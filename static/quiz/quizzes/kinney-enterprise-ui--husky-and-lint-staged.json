@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/husky-and-lint-staged",
-  "title": "Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة",
+  "title": "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)",
   "version": 1,
   "questions": [
     {

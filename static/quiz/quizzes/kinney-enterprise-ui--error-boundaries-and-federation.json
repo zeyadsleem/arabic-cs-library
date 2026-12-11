@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/error-boundaries-and-federation",
-  "title": "حدود الأخطاء واتحاد الوحدات",
+  "title": "Error Boundaries and Module Federation (حدود الأخطاء واتحاد الوحدات)",
   "version": 1,
   "questions": [
     {

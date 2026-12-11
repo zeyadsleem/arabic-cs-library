@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/component-granularity-splitting",
-  "title": "دقّة تقسيم المكوّنات",
+  "title": "Component Granularity Splitting (دقّة تقسيم المكوّنات)",
   "version": 1,
   "questions": [
     {

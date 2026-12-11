@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/testing-and-debugging-trpc",
-  "title": "الاختبار وتصحيح الأخطاء في tRPC",
+  "title": "Testing and Debugging with tRPC (الاختبار وتصحيح الأخطاء في tRPC)",
   "version": 1,
   "questions": [
     {

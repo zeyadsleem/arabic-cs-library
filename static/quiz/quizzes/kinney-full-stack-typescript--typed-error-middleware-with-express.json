@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/typed-error-middleware-with-express",
-  "title": "وسيط أخطاء محدّد الأنواع مع Express",
+  "title": "Typed Error Middleware with Express (وسيط أخطاء محدّد الأنواع مع Express)",
   "version": 1,
   "questions": [
     {

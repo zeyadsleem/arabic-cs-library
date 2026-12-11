@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-performance/identity-stability-props",
-  "title": "استقرار هوية الخصائص",
+  "title": "Prop Identity Stability (استقرار هوية الخصائص)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development/mcp",
-  "title": "بروتوكول سياق النموذج (Model Context Protocol)",
+  "title": "Model Context Protocol (بروتوكول سياق النموذج)",
   "version": 1,
   "questions": [
     {

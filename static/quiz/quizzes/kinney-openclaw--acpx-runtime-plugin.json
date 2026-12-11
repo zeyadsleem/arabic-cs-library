@@ -1,6 +1,6 @@
 {
   "id": "kinney/openclaw/acpx-runtime-plugin",
-  "title": "إضافة ACPX لبيئة التشغيل",
+  "title": "The ACPX Runtime Plugin (إضافة ACPX لبيئة التشغيل)",
   "version": 1,
   "questions": [
     {

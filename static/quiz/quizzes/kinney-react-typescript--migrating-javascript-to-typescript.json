@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/migrating-javascript-to-typescript",
-  "title": "ترحيل تطبيق React من JavaScript إلى TypeScript",
+  "title": "Migrating a React App from JS to TS (ترحيل تطبيق React من JavaScript إلى TypeScript)",
   "version": 1,
   "questions": [
     {

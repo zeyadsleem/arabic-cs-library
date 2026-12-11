@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/writing-eslint-rules",
-  "title": "كتابة قواعد ESLint الخاصة بنا",
+  "title": "Writing Our Own ESLint Rules (كتابة قواعد ESLint الخاصة بنا)",
   "version": 1,
   "questions": [
     {

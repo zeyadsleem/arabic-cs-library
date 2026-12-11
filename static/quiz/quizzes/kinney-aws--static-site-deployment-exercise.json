@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/static-site-deployment-exercise",
-  "title": "تمرين: نشر موقع ثابت من طرف إلى طرف",
+  "title": "Exercise: End-to-End Static Site Deployment (تمرين: نشر موقع ثابت من طرف إلى طرف)",
   "version": 1,
   "questions": [
     {

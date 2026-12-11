@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/migrating-from-proptypes",
-  "title": "الانتقال من PropTypes إلى TypeScript",
+  "title": "Migrating from PropTypes to TypeScript (الانتقال من PropTypes إلى TypeScript)",
   "version": 1,
   "questions": [
     {

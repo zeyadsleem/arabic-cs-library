@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudwatch-alarms-exercise",
-  "title": "تمرين: إعداد إنذارات لدوال Lambda",
+  "title": "Exercise: Set Up Alarms for Your Lambda Functions (تمرين: إعداد إنذارات لدوال Lambda)",
   "version": 1,
   "questions": [
     {

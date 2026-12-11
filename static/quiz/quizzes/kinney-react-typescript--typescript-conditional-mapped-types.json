@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-conditional-mapped-types",
-  "title": "الأنواع الشرطية (Conditional) والمنسوخة (Mapped)",
+  "title": "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/tracing-requests-across-services",
-  "title": "تتبّع الطلبات عبر الخدمات",
+  "title": "Tracing Requests Across Services (تتبّع الطلبات عبر الخدمات)",
   "version": 1,
   "questions": [
     {

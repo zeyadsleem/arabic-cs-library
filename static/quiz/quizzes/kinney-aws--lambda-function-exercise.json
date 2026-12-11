@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/lambda-function-exercise",
-  "title": "تمرين: بناء دالة Lambda ونشرها",
+  "title": "Exercise: Build and Deploy a Lambda Function (تمرين: بناء دالة Lambda ونشرها)",
   "version": 1,
   "questions": [
     {

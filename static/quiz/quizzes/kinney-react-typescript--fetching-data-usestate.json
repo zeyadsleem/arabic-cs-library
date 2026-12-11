@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/fetching-data-usestate",
-  "title": "جلب البيانات باستخدام `useState` و`useEffect`",
+  "title": "Fetching Data with useState and useEffect (جلب البيانات باستخدام `useState` و`useEffect`)",
   "version": 1,
   "questions": [
     {

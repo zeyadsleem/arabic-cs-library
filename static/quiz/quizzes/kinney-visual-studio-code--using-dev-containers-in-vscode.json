@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/using-dev-containers-in-vscode",
-  "title": "إعداد حاوية تطوير (Dev Container)",
+  "title": "Setting Up a Dev Container (إعداد حاوية تطوير)",
   "version": 1,
   "questions": [
     {

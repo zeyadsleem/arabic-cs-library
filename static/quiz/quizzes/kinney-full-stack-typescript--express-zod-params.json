@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/express-zod-params",
-  "title": "إضافة مخططات Zod إلى معاملات المسار",
+  "title": "Adding Zod Schemas to Path Parameters (إضافة مخططات Zod إلى معاملات المسار)",
   "version": 1,
   "questions": [
     {

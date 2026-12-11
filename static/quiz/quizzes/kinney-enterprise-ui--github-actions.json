@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/github-actions",
-  "title": "GitHub Actions: أتمتة المستودعات وخطوط CI/CD",
+  "title": "GitHub Actions (GitHub Actions: أتمتة المستودعات وخطوط CI/CD)",
   "version": 1,
   "questions": [
     {

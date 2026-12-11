@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/dynamodb-lambda-exercise",
-  "title": "تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
+  "title": "Exercise: Build a Data API with DynamoDB (تمرين: بناء واجهة API للبيانات باستخدام DynamoDB)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-discriminated-unions",
-  "title": "الأنواع الاتحادية المُميَّزة",
+  "title": "Discriminated Unions (الأنواع الاتحادية المُميَّزة)",
   "version": 1,
   "questions": [
     {

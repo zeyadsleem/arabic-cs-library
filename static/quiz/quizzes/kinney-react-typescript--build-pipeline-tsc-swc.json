@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/build-pipeline-tsc-swc",
-  "title": "خط بناء حديث: tsc و SWC",
+  "title": "Traditional approach - does everything (خط بناء حديث: tsc و SWC)",
   "version": 1,
   "questions": [
     {

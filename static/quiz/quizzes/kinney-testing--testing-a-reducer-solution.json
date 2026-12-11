@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-a-reducer-solution",
-  "title": "الحل: اختبار مخفّض (reducer) في Zod",
+  "title": "Solution: Testing a Reducer in Zod (الحل: اختبار مخفّض في Zod)",
   "version": 1,
   "questions": [
     {

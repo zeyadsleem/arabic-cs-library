@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/running-tests",
-  "title": "تشغيل الاختبارات باستخدام Vitest",
+  "title": "Running Tests with Vitest (تشغيل الاختبارات باستخدام Vitest)",
   "version": 1,
   "questions": [
     {

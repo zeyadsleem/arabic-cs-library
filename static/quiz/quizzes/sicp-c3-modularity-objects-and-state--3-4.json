@@ -1,6 +1,6 @@
 {
   "id": "sicp/c3-modularity-objects-and-state/3-4",
-  "title": "3.4 التزامن: الزمن رهينة",
+  "title": "3.4 Concurrency: Time Is of the Essence (التزامن: الزمن أمرٌ جوهريّ)",
   "version": 1,
   "questions": [
     {

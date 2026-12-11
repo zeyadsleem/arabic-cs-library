@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-safe-asynchronous-route-handlers-with-express",
-  "title": "معالجات المسارات غير المتزامنة الآمنة الأنواع",
+  "title": "Type Safe Asynchronous Route Handlers (معالجات المسارات غير المتزامنة الآمنة الأنواع)",
   "version": 1,
   "questions": [
     {

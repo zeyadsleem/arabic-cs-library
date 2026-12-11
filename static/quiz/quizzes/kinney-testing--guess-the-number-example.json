@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/guess-the-number-example",
-  "title": "بناء لعبة «خمّن الرقم» باستخدام Vitest",
+  "title": "Building a Guess the Number Game with Vitest (بناء لعبة «خمّن الرقم» باستخدام Vitest)",
   "version": 1,
   "questions": [
     {

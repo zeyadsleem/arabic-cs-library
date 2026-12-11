@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/deleting-todos-state-cleanup",
-  "title": "طلبات DELETE وتنظيف الحالة",
+  "title": "DELETE Requests and State Cleanup (طلبات DELETE وتنظيف الحالة)",
   "version": 1,
   "questions": [
     {

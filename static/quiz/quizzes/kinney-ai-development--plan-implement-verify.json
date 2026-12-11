@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development/plan-implement-verify",
-  "title": "نمط الطلب: خطّط → نفّذ → تحقّق",
+  "title": "Plan → Implement → Verify Prompt Pattern (نمط الطلب: خطّط → نفّذ → تحقّق)",
   "version": 1,
   "questions": [
     {

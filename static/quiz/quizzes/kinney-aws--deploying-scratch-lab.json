@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/deploying-scratch-lab",
-  "title": "نشر Scratch Lab إلى CloudFront",
+  "title": "Deploying Scratch Lab to CloudFront (نشر Scratch Lab إلى CloudFront)",
   "version": 1,
   "questions": [
     {

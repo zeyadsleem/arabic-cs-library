@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/pipeline-basics",
-  "title": "أساسيات خطوط الأنابيب (Hugging Face)",
+  "title": "Pipeline Basics (Hugging Face) (أساسيات خطوط الأنابيب)",
   "version": 1,
   "questions": [
     {

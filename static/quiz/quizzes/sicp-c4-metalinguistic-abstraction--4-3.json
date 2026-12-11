@@ -1,6 +1,6 @@
 {
   "id": "sicp/c4-metalinguistic-abstraction/4-3",
-  "title": "4.3 البرمجة غير الحتميّة",
+  "title": "4.3 Variations on a Scheme — Nondeterministic Computing (تنويعات على Scheme — الحوسبة غير الحتميّة)",
   "version": 1,
   "questions": [
     {

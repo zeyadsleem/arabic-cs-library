@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-asynchronous-errors",
-  "title": "اختبار الأخطاء غير المتزامنة",
+  "title": "Testing Asynchronous Errors (اختبار الأخطاء غير المتزامنة)",
   "version": 1,
   "questions": [
     {
