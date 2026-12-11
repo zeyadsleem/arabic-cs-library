@@ -6,7 +6,7 @@
       "titleAr": "برمجة Go الاحترافية من الصفر",
       "sections": [
         {
-          "slug": "introduction",
+          "slug": "index",
           "title": "Series introduction (مقدمة السلسلة ومنهج التعلّم)",
           "order": 0
         },
