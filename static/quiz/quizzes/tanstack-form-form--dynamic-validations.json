@@ -23,17 +23,17 @@
       "id": "validationLogic-missing",
       "type": "multiple-choice",
       "difficulty": 3,
-      "prompt": "ماذا يحدث إن كتبت `onDynamic` ونسيت تمرير `validationLogic` إلى `useForm`؟",
+      "prompt": "إلى أيّ خيار في `useForm` تُمرَّر الدالة التي تحدّد متى يعمل `onDynamic`؟",
       "options": [
-        "تظهر رسالة تحذير في الطرفية تشرح أنّ الخيار ناقص وأنّ التحقّق لن يعمل",
-        "لا تُنفَّذ القاعدة، ويبقى الحقل صحيحًا ويمرّ الإرسال",
-        "تُنفَّذ القاعدة عند كلّ ضغطة مفتاح كأنّك كتبت `onChange` تمامًا",
-        "يرفض المترجم الشيفرة لأنّ `onDynamic` لا يُعلَن دون رفيقه"
+        "`validationLogic`",
+        "`defaultValues`",
+        "`validators`",
+        "`listeners`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
-      "explanation": "`onDynamic` لا يملك توقيتًا في ذاته، فهو يحتاج `validationLogic` تحدّد له متى يُستدعى. وإن نسيتها لن يعمل `onDynamic` ولن يظهر خطأ في الطرفية يشرح السبب: الحقل يبقى صحيحًا والإرسال يمرّ والرسالة لا تصل إلى الشاشة، ولهذا يُشخَّص أيّ «تحقّق لا يعمل» بالبحث عن هذا السطر أوّلًا."
+      "explanation": "يحتاج `onDynamic` إلى دالّة تُخبره متى يعمل، وهي `revalidateLogic` التي تُمرَّر إلى خيار `validationLogic` في `useForm`، ولهذا لا يكفي تغيير اسم الخيار إلى `onDynamic` وحده."
     },
     {
       "id": "two-modes",
