@@ -3,6 +3,7 @@
   import { withBase, withBasePath } from '$lib/html.js';
   import quizMap from '$lib/quiz-map.json';
   import { savePosition } from '$lib/reading.js';
+  import { scrollEdges } from '$lib/scroll-edges.js';
   import { goto } from '$app/navigation';
   import GoLab from '$lib/tour/GoLab.svelte';
 
@@ -216,7 +217,7 @@
     {#if isInteractive}
       <div class="lesson-split" bind:this={workspace}>
         {#key `${chapter.key}/${section.slug}`}
-        <div class="lesson-text reader-content" aria-label="محتوى الدرس" onscroll={(event) => {
+        <div class="lesson-text reader-content" aria-label="محتوى الدرس" use:scrollEdges onscroll={(event) => {
           const pane = event.currentTarget;
           const height = pane.scrollHeight - pane.clientHeight;
           progress = height > 0 ? Math.min(1, pane.scrollTop / height) : 1;
@@ -262,7 +263,7 @@
         </div>
       </div>
     {:else}
-      <div class="reader-content">
+      <div class="reader-content" use:scrollEdges>
         {@html withBase(content?.html) || ''}
         {#if isTour && content?.original}
           <details class="original-accordion">
