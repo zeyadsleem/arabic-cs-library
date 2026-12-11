@@ -2124,6 +2124,17 @@
     "/book/tanstack-router/router/navigation-links/": "quizzes/tanstack-router-router--navigation-links.json",
     "/book/tanstack-router/router/nesting-routes/": "quizzes/tanstack-router-router--nesting-routes.json",
     "/book/tanstack-router/router/not-found-errors/": "quizzes/tanstack-router-router--not-found-errors.json",
-    "/book/tanstack-router/router/optional-parameters/": "quizzes/tanstack-router-router--optional-parameters.json"
+    "/book/tanstack-router/router/optional-parameters/": "quizzes/tanstack-router-router--optional-parameters.json",
+    "/book/tanstack-router/router/more-on-the-link-component/": "quizzes/tanstack-router-router--more-on-the-link-component.json",
+    "/book/tanstack-router/router/more-topics-and-outro/": "quizzes/tanstack-router-router--more-topics-and-outro.json",
+    "/book/tanstack-router/router/other-ways-to-navigate-programmatically/": "quizzes/tanstack-router-router--other-ways-to-navigate-programmatically.json",
+    "/book/tanstack-router/router/passing-state-in-context/": "quizzes/tanstack-router-router--passing-state-in-context.json",
+    "/book/tanstack-router/router/pathless-layouts/": "quizzes/tanstack-router-router--pathless-layouts.json",
+    "/book/tanstack-router/router/pending-state-component/": "quizzes/tanstack-router-router--pending-state-component.json",
+    "/book/tanstack-router/router/preloading/": "quizzes/tanstack-router-router--preloading.json",
+    "/book/tanstack-router/router/protecting-multiple-routes-with-layouts/": "quizzes/tanstack-router-router--protecting-multiple-routes-with-layouts.json",
+    "/book/tanstack-router/router/protecting-routes/": "quizzes/tanstack-router-router--protecting-routes.json",
+    "/book/tanstack-router/router/search-parameters/": "quizzes/tanstack-router-router--search-parameters.json",
+    "/book/tanstack-router/router/validating-search-params-with-zod/": "quizzes/tanstack-router-router--validating-search-params-with-zod.json"
   }
 }

@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/other-ways-to-navigate-programmatically",
+  "title": "طرق أخرى للتنقّل البرمجي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-not-link",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى نحتاج إلى التنقّل البرمجي بدل مكوّن Link؟",
+      "options": [
+        "حين يكون المسار الهدف ديناميكياً ويحتاج معاملات في العنوان",
+        "حين يكون المسار الهدف ديناميكياً ويحتاج معاملات",
+        "حين نريد أن يفتح الرابط في تبويب جديد في المتصفّح",
+        "حين يتعذّر استخدام رابط، مثل التوجيه بعد إرسال استمارة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«غير أنّ هناك حالات يتعذّر فيها استخدام الرابط، مثل الرغبة في التوجيه تلقائيًا بعد إرسال استمارة (form submission) أو اكتمال عملية غير متزامنة»"
+    },
+    {
+      "id": "from-fullpath",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا نمرّر from: Route.fullPath إلى useNavigate؟",
+      "options": [
+        "ليعرف الموجّه من أي ملفّ استُدعي الخُطّاف",
+        "لدعم المسارات النسبية في التنقّل البرمجي",
+        "لتسجيل المسار الحالي في تاريخ تنقّل المتصفّح",
+        "لأن الخُطّاف يرفض العمل دون مسار مصدر صريح"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«نستورد خُطّاف useNavigate من @tanstack/react-router، وننشئ دالة التنقّل مع تمرير from: Route.fullPath لدعم المسارات النسبية»"
+    },
+    {
+      "id": "navigate-component",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مكوّن Navigate في هذه المكتبة؟",
+      "options": [
+        "بديل عن RouterProvider يُثبَّت في أعلى الشجرة",
+        "مكوّن يعرض شريط تنقّل تلقائياً من شجرة المسارات",
+        "إعادة توجيه إعلانية تُعرَّف داخل التصيير",
+        "غلاف حول Link يمنع إعادة تحميل الصفحة كاملة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«إعادة التوجيه الإعلاني (declarative redirection) باستخدام مكوّن Navigate»"
+    },
+    {
+      "id": "outside-components",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يمكن التنقّل من خارج مكوّنات React؟",
+      "options": [
+        "عبر كائن router مباشرة",
+        "عبر خُطّاف useNavigate في ملفّ خارج الشجرة",
+        "عبر مكوّن Navigate موضوع في ملفّ main.tsx",
+        "عبر تعديل window.location ثم إعادة تشغيل الموجّه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إمكانية التنقّل البرمجي المباشر عبر كائن router من خارج مكوّنات React»"
+    }
+  ]
+}
