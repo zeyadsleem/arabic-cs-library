@@ -408,7 +408,7 @@ name="descent">نازلاً</span> إلى التعبيرات الفرعية ال
 </tr>
 </thead>
 <tbody>
-  <tr><td>**terminal (طرف)**</td><td>شيفرة لمطابقة رمز واستهلاكه</td></tr>
+  <tr><td><strong>terminal (طرف)</strong></td><td>شيفرة لمطابقة رمز واستهلاكه</td></tr>
   <tr><td>طرف غير نهائي</td><td>استدعاء دالة تلك القاعدة</td></tr>
   <tr><td><code>|</code></td><td>جملة <code>if</code> أو <code>switch</code></td></tr>
   <tr><td><code>*</code> أو <code>+</code></td><td>حلقة <code>while</code> أو <code>for</code></td></tr>
