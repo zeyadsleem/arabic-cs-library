@@ -2889,7 +2889,7 @@
       },
       {
         "en": "compile-time latency",
-        "ar": "كمون زمن التصريف",
+        "ar": "كمون وقت التصريف",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.4.2"
       },
@@ -7581,7 +7581,7 @@
       },
       {
         "en": "static compiler",
-        "ar": "مترجَم ساكن",
+        "ar": "مُصرِّف ساكن",
         "firstPage": "v1-llvm--index",
         "firstSection": "LLVM"
       },
@@ -8541,7 +8541,7 @@
       },
       {
         "en": "workflow",
-        "ar": "مسار العمل",
+        "ar": "سير العمل",
         "firstPage": "v2-puppet--index",
         "firstSection": "18.2"
       },
