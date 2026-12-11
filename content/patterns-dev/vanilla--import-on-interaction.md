@@ -227,7 +227,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 ![موقع Google Hotels على الويب المحمول](/images/patterns-dev/vanilla-import-on-interaction-9-image10_ofj3bz_c_scale_w_1280.webp)
 
-في أبسط سيناريو للتحميل، تخيل أن Google Hotels يستخدم [العرض من جانب العميل](https://developers.google.com/web/updates/2019/02/rendering-on-the-web#csr) الساذج (CSR). ستُنزَّل كل الشيفرة وتُعالَج مسبقًا: HTML، ثم JS وCSS، ثم جلب البيانات، من أجل العرض فقط بعد توفر كل شيء. لكن هذا يترك المستخدم ينتظر طويلًا دون أي شيء معروض على الشاشة. وقد تكون نسبة كبيرة من JavaScript وCSS غير ضرورية.
+في أبسط سيناريو للتحميل، تخيل أن Google Hotels يستخدم [العرض في جانب العميل](https://developers.google.com/web/updates/2019/02/rendering-on-the-web#csr) الساذج (CSR). ستُنزَّل كل الشيفرة وتُعالَج مسبقًا: HTML، ثم JS وCSS، ثم جلب البيانات، من أجل العرض فقط بعد توفر كل شيء. لكن هذا يترك المستخدم ينتظر طويلًا دون أي شيء معروض على الشاشة. وقد تكون نسبة كبيرة من JavaScript وCSS غير ضرورية.
 
 ![عرض أساسي في جانب العميل](/images/patterns-dev/vanilla-import-on-interaction-10-image11.webp)
 
@@ -308,7 +308,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 على الرغم من أن الاستبدالات الساكنة قد تكون مفيدة للأداء، إلا أنها غالبًا تتطلب عملًا مخصصًا، لذا ضع ذلك في اعتبارك عند تقييم خياراتك.
 
-## Conclusions (الخاتمة)
+## Conclusions (الخلاصات)
 
 غالبًا ما يؤثر JavaScript من الطرف الأول في جاهزية التفاعل للصفحات الحديثة على الويب، لكن يمكن غالبًا تأخيره على الشبكة خلف شيفرة غير حرجة من مصادر الطرف الأول أو الثالث تشغل الخيط الرئيسي.
 

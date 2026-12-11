@@ -1,0 +1,175 @@
+{
+  "course": "effective-go",
+  "source": "Effective Go (The Go Authors)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "arrays",
+      "ar": "مصفوفات",
+      "firstPage": "data--index",
+      "firstSection": "Constructors and composite literals"
+    },
+    {
+      "en": "blank identifier",
+      "ar": "معرِّف فارغ",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
+      "en": "channels",
+      "ar": "قنوات",
+      "firstPage": "data--index",
+      "firstSection": "Allocation with make"
+    },
+    {
+      "en": "channels of channels",
+      "ar": "قنوات القنوات",
+      "firstPage": "data--index",
+      "firstSection": "Allocation with make"
+    },
+    {
+      "en": "constants",
+      "ar": "ثوابت",
+      "firstPage": "control-structures--index",
+      "firstSection": "switch"
+    },
+    {
+      "en": "constructors and composite literals",
+      "ar": "منشئات وقيم مركّبة",
+      "firstPage": "data--index",
+      "firstSection": "Allocation with new"
+    },
+    {
+      "en": "conversions",
+      "ar": "تحويلات",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Conversions"
+    },
+    {
+      "en": "generality",
+      "ar": "عمومية",
+      "firstPage": "control-structures--index",
+      "firstSection": "switch"
+    },
+    {
+      "en": "getters",
+      "ar": "دوال حافظة للقيم",
+      "firstPage": "names--index",
+      "firstSection": "Getters"
+    },
+    {
+      "en": "goroutines",
+      "ar": "خيوط متوازية",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
+      "en": "interface conversions and type assertions",
+      "ar": "تحويلات الواجهات وتأكيدات الأنواع",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Interface conversions and type assertions"
+    },
+    {
+      "en": "interface names",
+      "ar": "أسماء الواجهات",
+      "firstPage": "names--index",
+      "firstSection": "Interface names"
+    },
+    {
+      "en": "interfaces",
+      "ar": "واجهات",
+      "firstPage": "names--index",
+      "firstSection": "Interface names"
+    },
+    {
+      "en": "interfaces and methods",
+      "ar": "واجهات ودوال",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Interfaces"
+    },
+    {
+      "en": "leaky buffer",
+      "ar": "مخزن متسرّب",
+      "firstPage": "concurrency--index",
+      "firstSection": "A leaky buffer"
+    },
+    {
+      "en": "maps",
+      "ar": "خرائط",
+      "firstPage": "data--index",
+      "firstSection": "Constructors and composite literals"
+    },
+    {
+      "en": "multiple return values",
+      "ar": "عوائد متعددة",
+      "firstPage": "functions--index",
+      "firstSection": "Multiple return values"
+    },
+    {
+      "en": "named result parameters",
+      "ar": "معاملات النتائج المسمّاة",
+      "firstPage": "functions--index",
+      "firstSection": "Named result parameters"
+    },
+    {
+      "en": "package names",
+      "ar": "أسماء الحزم",
+      "firstPage": "names--index",
+      "firstSection": "Package names"
+    },
+    {
+      "en": "parallelization",
+      "ar": "توازي",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
+      "en": "pointers vs. values",
+      "ar": "مؤشرات مقابل قيم",
+      "firstPage": "data--index",
+      "firstSection": "Printing"
+    },
+    {
+      "en": "printing",
+      "ar": "طباعة",
+      "firstPage": "data--index",
+      "firstSection": "Printing"
+    },
+    {
+      "en": "redeclaration and reassignment",
+      "ar": "إعادة التصريح وإعادة الإسناد",
+      "firstPage": "control-structures--index",
+      "firstSection": "Redeclaration and reassignment"
+    },
+    {
+      "en": "slices",
+      "ar": "شرائح",
+      "firstPage": "control-structures--index",
+      "firstSection": "switch"
+    },
+    {
+      "en": "two-dimensional slices",
+      "ar": "شرائح ثنائية البُعد",
+      "firstPage": "data--index",
+      "firstSection": "Two-dimensional slices"
+    },
+    {
+      "en": "type switch",
+      "ar": "مبدِّل الأنواع",
+      "firstPage": "control-structures--index",
+      "firstSection": "Type switch"
+    },
+    {
+      "en": "unused imports and variables",
+      "ar": "استيرادات ومتغيّرات غير مستعملة",
+      "firstPage": "the-blank-identifier--index",
+      "firstSection": "Unused imports and variables"
+    },
+    {
+      "en": "variables",
+      "ar": "متغيّرات",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    }
+  ]
+}

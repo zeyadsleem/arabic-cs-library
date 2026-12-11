@@ -816,7 +816,7 @@ def TSAT2LONGPATH(φ):
 
 
 
-## Bibliographical notes {#reductionsbibnotes } (ملاحظات ببليوغرافية) {#reductionsbibnotes }
+## Bibliographical notes {#reductionsbibnotes } (ملاحظات مرجعية) {#reductionsbibnotes }
 
 
 يُعرَّف في الأدبيّات عددٌ من مفاهيم الاختزال. والمفهوم المعرَّف في [reduction-def](#reduction-def){.ref} يُعرف غالبًا بـ_اختزال الإسناد_ (_mapping reduction_)، أو _اختزال متعدّد إلى واحد_ (_many to one reduction_)، أو _اختزال كارب_ (_Karp reduction_).

@@ -1,5 +1,5 @@
 ---
-title: "جميع التمارين"
+title: "All Exercises (جميع التمارين)"
 lang: ar
 source: "https://programming-26.mooc.fi/all-exercises"
 ---

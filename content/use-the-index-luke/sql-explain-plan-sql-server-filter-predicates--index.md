@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sql-server/filter-predicates
 ---
 
-تستخدم قاعدة بيانات SQL Server ثلاث طرق مختلفة لتطبيق جمل `where` (المُسندات):
+تستخدم قاعدة بيانات SQL Server ثلاث طرق مختلفة لتطبيق بنود `where` (المُسندات):
 
 مُسند وصول («Seek Predicates»)
 
@@ -32,7 +32,7 @@ CREATE TABLE scale_data (
 CREATE INDEX scale_slow ON scale_data(section, id1, id2)
 ```
 
-وتختار العبارة العينية حسب `SECTION` و`ID2`:
+وتختار الجملة العينية حسب `SECTION` و`ID2`:
 
 ```sql
 SELECT count(*)

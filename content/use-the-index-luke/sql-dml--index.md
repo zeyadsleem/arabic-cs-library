@@ -11,5 +11,5 @@ source: https://use-the-index-luke.com/sql/dml
 ## Contents (المحتويات)
 
 1. *[الإدراج](/book/use-the-index-luke/sql-dml-insert/index)* — لا يستفيد استفادة مباشرة من الفهارس
-2. *[الحذف](/book/use-the-index-luke/sql-dml-delete/index)* — يستخدم الفهارس من أجل جملة `where`
+2. *[الحذف](/book/use-the-index-luke/sql-dml-delete/index)* — يستخدم الفهارس من أجل بند `where`
 3. *[التحديث](/book/use-the-index-luke/sql-dml-update/index)* — لا يؤثر في جميع فهارس الجدول

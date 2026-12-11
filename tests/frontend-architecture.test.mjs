@@ -5,6 +5,7 @@ import {createHash} from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {parse} from 'node-html-parser';
+import {resolvedText, glossTexts} from '../scripts/lib/rendered-gloss.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const source=JSON.parse(fs.readFileSync(path.join(root,'content-src/frontend-architecture/source.json'),'utf8'));
@@ -39,7 +40,14 @@ for(const lesson of source){
    if(node.nodeType===3&&/[a-zA-Z]{2}/.test(node.textContent)){
     const text=node.textContent.trim();const hash=createHash('sha256').update(text).digest('hex');
     assert.ok(translations[hash]?.trim(),`Untranslated text: ${text.slice(0,80)}`);
-    assert.ok(translated.textContent.includes(translations[hash]),`Translation missing from rendered page: ${text.slice(0,80)}`);count++;
+    // Compare what the page renders: the builder turns a **gloss** into a strong tag.
+    assert.ok(translated.textContent.includes(resolvedText(translations[hash])),`Translation missing from rendered page: ${text.slice(0,80)}`);
+    // And a gloss has to reach the reader as markup, not as literal asterisks.
+    const strongs=translated.querySelectorAll('strong').map(node=>node.textContent);
+    for(const gloss of glossTexts(translations[hash])){
+     assert.ok(strongs.includes(gloss),`Gloss not rendered as a strong tag: ${gloss.slice(0,60)}`);
+    }
+    count++;
    }
    for(const child of node.childNodes||[])visit(child);
   }

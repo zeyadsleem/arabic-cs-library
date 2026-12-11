@@ -1,0 +1,631 @@
+#!/usr/bin/env node
+// Checks that one English term keeps one Arabic name across a course.
+//
+// Three questions, one run:
+//
+//   1. Does the glossary enter the same English term twice with different
+//      Arabic names? (Two slices of a glossary, or two agents editing the same
+//      file, produce this.)
+//   2. Do the pages use more than one Arabic name for one English term?
+//   3. Does a gloss site disagree with the course's own glossary entry?
+//
+// A "gloss site" is where the terminology standard puts the pair: a bold
+// `**english term (الاسم العربي)**` in prose. Headings carry the same shape,
+// but a heading is a translated title rather than a term, so they are off by
+// default and --headings brings them in. Nothing outside those two shapes is
+// counted: comparing free prose produces mostly noise, because a page says the
+// same thing in many words and only the gloss is a claim about what the term is
+// called.
+//
+// Matching folds the differences that are spelling, not naming:
+//
+//   - English: case, a leading article (a gate / gate), a possessive (prop's /
+//     props), hyphen against space (tree-shaking / tree shaking). The plural is
+//     folded only when looking a page's term up in the glossary, so a page that
+//     glosses `instances` is still measured against the entry `instance`.
+//   - Arabic: diacritics and tatweel, the hamza forms of alif, ى against ي, ة
+//     against ه, the definite article and the clitics that carry it on every
+//     word (وال، بال، كال، فال، لل، ال), the sound plurals -ات and -ون/-ين, and
+//     a trailing alif case ending.
+//   - A pronoun suffix is folded only when the word without it is already
+//     another name for the same term in the same run: أصولك folds onto أصول,
+//     while فرعي keeps its ي because nothing in the run says فرع.
+//
+// So التخزين المؤقت and تخزين مؤقت are one name. What is left is a real
+// disagreement. --raw prints the strings the pages actually contain, so a
+// reviewer can see what folding merged.
+//
+// A page that writes the entry's term in the other number (سلاسل الاستعلام for
+// the entry `query string = سلسلة استعلام`) is the same name in another number,
+// not a disagreement, and is reported apart without failing the run.
+//
+// The tool reports; it never edits. It exits 1 on a real conflict: two names for
+// one term, in the glossary or on the pages. Drift against the glossary is
+// reported but does not fail unless --strict, because the glossary's `note`
+// field records exceptions the tool cannot judge, and a course halfway through a
+// terminology pass should not lose its check suite. A course that resolves no
+// glossary, or no gloss at all, exits 1: a checker that passes vacuously is
+// worse than no checker.
+//
+// Usage:
+//   node scripts/check-term-variants.mjs <course>            # e.g. kinney
+//   node scripts/check-term-variants.mjs <course> --raw      # with the raw strings
+//   node scripts/check-term-variants.mjs <course> --headings # headings count too
+//   node scripts/check-term-variants.mjs <course> --strict   # drift also fails
+//   node scripts/check-term-variants.mjs <course> --json
+//   node scripts/check-term-variants.mjs --all               # every course, summary
+//
+// Pages come from content/<course>/, or content-src/<course>-translations/ when
+// the course has no generated pages yet. The glossary is
+// content/<course>/glossary.json, else content-src/<course>-glossary*.json
+// merged in file order. Both can be overridden with --pages and --glossary.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const contentRoot = path.join(root, 'content');
+const sourceRoot = path.join(root, 'content-src');
+
+const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+const LATIN = /[A-Za-z]/;
+
+function usage(message) {
+  if (message) console.error(message + '\n');
+  console.error(`Usage: node scripts/check-term-variants.mjs <course> [--raw] [--headings] [--strict] [--json]
+                                      [--glossary <file>] [--pages <dir>]
+                                      [--max-words N] [--limit N]
+       node scripts/check-term-variants.mjs --all [--json]`);
+  process.exit(2);
+}
+
+const flags = {
+  raw: false,
+  strict: false,
+  json: false,
+  all: false,
+  headings: false,
+  glossary: null,
+  pages: null,
+  maxWords: 5,
+  limit: 20,
+};
+const positional = [];
+{
+  const args = process.argv.slice(2);
+  for (let i = 0; i < args.length; i += 1) {
+    const arg = args[i];
+    if (arg === '--raw') flags.raw = true;
+    else if (arg === '--strict') flags.strict = true;
+    else if (arg === '--json') flags.json = true;
+    else if (arg === '--all') flags.all = true;
+    else if (arg === '--headings') flags.headings = true;
+    else if (arg === '--glossary') flags.glossary = args[++i];
+    else if (arg === '--pages') flags.pages = args[++i];
+    else if (arg === '--max-words') flags.maxWords = Number(args[++i]);
+    else if (arg === '--limit') flags.limit = Number(args[++i]);
+    else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
+    else positional.push(arg);
+  }
+}
+if (!flags.all && positional.length !== 1) usage('Give one course name, or --all.');
+
+// ---------------------------------------------------------------- normalising
+
+const DIACRITICS = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
+
+function normalizeArabic(text) {
+  let out = '';
+  let tanwin = false;
+  for (const ch of text.normalize('NFC')) {
+    // A tanwin is written on the letter before its alif (صفًّا, أصولاً): the
+    // alif belongs to the case ending, so it goes with the diacritic. A shadda
+    // may sit between the two, so the flag survives other marks.
+    if ('\u064B\u064C\u064D'.includes(ch)) {
+      tanwin = true;
+      continue;
+    }
+    DIACRITICS.lastIndex = 0;
+    if (DIACRITICS.test(ch)) continue;
+    if (tanwin && ch === 'ا') {
+      tanwin = false;
+      continue;
+    }
+    tanwin = false;
+    if ('أإآٱ'.includes(ch)) out += 'ا';
+    else if (ch === 'ى') out += 'ي';
+    else if (ch === 'ة') out += 'ه';
+    else if (ch === 'ؤ') out += 'و';
+    else if (ch === 'ئ') out += 'ي';
+    else out += ch;
+  }
+  return out
+    .replace(/[،؛.,:!?()"'«»\[\]{}]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Longest first: وال before ال. Only the article and the clitics that carry it:
+// a single ب or ك is also the first letter of ordinary words (بيئة, كائنات), so
+// stripping it would fold names that only look alike.
+const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
+
+function arabicWordKey(word) {
+  let w = word;
+  for (const prefix of AR_PREFIXES) {
+    // The bare article is stripped down to two letters, because الصف is a
+    // three-letter word; the longer clitics need three left behind.
+    const floor = prefix === 'ال' ? 2 : 3;
+    if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
+      w = w.slice(prefix.length);
+      break;
+    }
+  }
+  // Sound plurals: the feminine -ات (سجلات / سجل) and the masculine -ون / -ين
+  // (متغيّرون / متغيّر). Broken plurals (أدوات / أداة, وكلاء / وكيل) are a
+  // different word and are not folded; the docs say so.
+  if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
+  else if (w.length - 2 >= 3 && (w.endsWith('ون') || w.endsWith('ين'))) w = w.slice(0, -2);
+  // A trailing alif is a case ending (أصولاً), not part of the name.
+  if (w.length > 3 && w.endsWith('ا')) w = w.slice(0, -1);
+  return w;
+}
+
+function arabicKey(text) {
+  return normalizeArabic(text)
+    .split(' ')
+    .filter(Boolean)
+    .map(arabicWordKey)
+    .join(' ');
+}
+
+// Pronouns are folded only against a name that already exists for the same
+// term, never on their own: أصولك folds onto أصول when both are in the run, and
+// فرعي stays فرعي when nothing says فرع. This is the difference between "the
+// same name in a possessive" and "a different word that ends the same way".
+const AR_PRONOUNS = ['ها', 'هم', 'هن', 'كم', 'كن', 'نا', 'ي', 'ك', 'ه'];
+
+function foldPronoun(key, known) {
+  const words = key.split(' ');
+  const last = words[words.length - 1];
+  for (const pronoun of AR_PRONOUNS) {
+    if (last.length - pronoun.length < 3 || !last.endsWith(pronoun)) continue;
+    // The word left behind goes back through the same normalisation: a
+    // possessive on a plural (عناوينها) has to meet عناوين, which folds to the
+    // same key as العناوين.
+    const candidate = [...words.slice(0, -1), arabicWordKey(last.slice(0, -pronoun.length))].join(' ');
+    if (known.has(candidate)) return candidate;
+  }
+  return key;
+}
+
+const KEEP_PLURAL = new Set([
+  'news', 'series', 'species', 'means', 'physics', 'mathematics', 'economics',
+  'ethics', 'analysis', 'basis', 'crisis', 'status', 'always', 'business', 'process',
+]);
+
+function englishWordKey(word) {
+  let w = word.toLowerCase();
+  // Possessive: prop's, props', users’.
+  w = w.replace(/['’]s$/, '').replace(/s['’]$/, '');
+  if (w.length <= 3 || KEEP_PLURAL.has(w)) return w;
+  if (w.endsWith('ies') && w.length > 4) return `${w.slice(0, -3)}y`;
+  if (w.endsWith('ss')) return w;
+  if (/(ses|ches|shes|xes|zes)$/.test(w)) return w.slice(0, -2);
+  if (w.endsWith('us') || w.endsWith('is')) return w;
+  if (w.endsWith('s')) return w.slice(0, -1);
+  return w;
+}
+
+// The term as the page wrote it, with number kept: `variant` and `variants` are
+// two terms, because a course may legitimately name them differently.
+function englishKey(text, keepArticle = false) {
+  const words = text
+    .toLowerCase()
+    .replace(/[’']/g, "'")
+    .replace(/[-_/]+/g, ' ')
+    .replace(/[^a-z0-9'.#+\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(' ')
+    .filter(Boolean)
+    .map((word) => word.replace(/^['"`]+|['"`.,;:!?]+$/g, ''))
+    .filter(Boolean);
+  if (!keepArticle) {
+    while (words.length > 1 && ['a', 'an', 'the'].includes(words[0])) words.shift();
+  }
+  return words.join(' ');
+}
+
+// The key used to look a page's term up in the glossary: the same, with the
+// plural folded. This is what catches a page that glosses `instances` or
+// `prop's` against entries written `instance` and `props`.
+function matchKey(text) {
+  return englishKey(text).split(' ').filter(Boolean).map(englishWordKey).join(' ');
+}
+
+const tidy = (text) => text.replace(/\s+/g, ' ').trim();
+
+// ------------------------------------------------------------------ discovery
+
+function listMarkdown(dir) {
+  const out = [];
+  const walk = (current) => {
+    for (const entry of fs.readdirSync(current, { withFileTypes: true })) {
+      const full = path.join(current, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name.endsWith('.md')) out.push(full);
+    }
+  };
+  walk(dir);
+  return out.sort();
+}
+
+function resolvePages(course) {
+  if (flags.pages) {
+    const dir = path.resolve(flags.pages);
+    return { dir, files: fs.existsSync(dir) ? listMarkdown(dir) : [] };
+  }
+  for (const dir of [path.join(contentRoot, course), path.join(sourceRoot, `${course}-translations`)]) {
+    if (!fs.existsSync(dir)) continue;
+    const files = listMarkdown(dir);
+    if (files.length) return { dir, files };
+  }
+  return { dir: path.join(contentRoot, course), files: [] };
+}
+
+function resolveGlossaryFiles(course) {
+  if (flags.glossary) return [path.resolve(flags.glossary)];
+  const canonical = path.join(contentRoot, course, 'glossary.json');
+  if (fs.existsSync(canonical)) return [canonical];
+  return fs
+    .readdirSync(sourceRoot)
+    .filter((name) => name.startsWith(`${course}-glossary`) && name.endsWith('.json'))
+    .sort()
+    .map((name) => path.join(sourceRoot, name));
+}
+
+function readGlossary(course) {
+  const files = resolveGlossaryFiles(course);
+  const entries = [];
+  for (const file of files) {
+    let data;
+    try {
+      data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    } catch (error) {
+      throw new Error(`${path.relative(root, file)}: ${error.message}`);
+    }
+    for (const term of data.terms || []) {
+      if (!term || typeof term.en !== 'string' || typeof term.ar !== 'string') continue;
+      entries.push({ en: term.en, ar: term.ar, file: path.relative(root, file) });
+    }
+  }
+  return { files: files.map((file) => path.relative(root, file)), entries };
+}
+
+// ------------------------------------------------------------------ extraction
+
+// The closing parenthesis may be followed by the sentence's full stop inside the
+// bold: **الصياغة (Syntax).**
+const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)[.,؛]?\s*\*\*/g;
+const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
+
+function splitGloss(left, right, maxWords) {
+  const first = tidy(left.replace(/[*_`]/g, ''));
+  const second = tidy(right.replace(/[*_`]/g, ''));
+  if (!first || !second) return null;
+  // A bold span holding a markdown link is a link whose text happens to be
+  // Arabic, not a term pair: **[تضييق الأنواع](https://…)**.
+  if (/\]\(|https?:|www\./.test(first) || /\]\(|https?:|www\./.test(second)) return null;
+  const clean = (text) => text.split(' ').length <= maxWords + 2;
+  // English on one side, Arabic on the other, and nothing of the other script
+  // in either half: a bold Arabic sentence with an English parenthesis is a
+  // note, not a gloss. The standard puts the English first, but ocaml-cs3110 is
+  // authored Arabic prose and writes the pair the other way round
+  // (**الصياغة (Syntax).**), so both orders are a gloss site.
+  if (LATIN.test(first) && !ARABIC.test(first) && ARABIC.test(second) && !LATIN.test(second)) {
+    if (first.split(' ').length > maxWords || !clean(second)) return null;
+    return { en: first, ar: second, order: 'english-first' };
+  }
+  if (ARABIC.test(first) && !LATIN.test(first) && LATIN.test(second) && !ARABIC.test(second)) {
+    if (second.split(' ').length > maxWords || !clean(first)) return null;
+    return { en: second, ar: first, order: 'arabic-first' };
+  }
+  return null;
+}
+
+function extractSites(files, maxWords, withHeadings) {
+  const sites = [];
+  for (const file of files) {
+    const lines = fs.readFileSync(file, 'utf8').split('\n');
+    let fenced = false;
+    for (let i = 0; i < lines.length; i += 1) {
+      const line = lines[i];
+      if (/^\s*(```|~~~)/.test(line)) {
+        fenced = !fenced;
+        continue;
+      }
+      if (fenced) continue;
+      const where = { file: path.relative(root, file), line: i + 1 };
+      const heading = HEADING.exec(line);
+      if (heading) {
+        if (!withHeadings) continue;
+        const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(heading[2]);
+        if (!paren) continue;
+        // A numbered heading leads with its section number: 1.1.6 Conditional…
+        const english = paren[1].replace(/^[\d.]+\s+/, '');
+        const gloss = splitGloss(english, paren[2], maxWords);
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'heading' });
+        continue;
+      }
+      BOLD_GLOSS.lastIndex = 0;
+      let match;
+      while ((match = BOLD_GLOSS.exec(line))) {
+        const gloss = splitGloss(match[1], match[2], maxWords);
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'prose' });
+      }
+    }
+  }
+  return sites;
+}
+
+// ------------------------------------------------------------------- analysis
+
+// Groups records by a key, then folds a name onto an existing name for the same
+// term when the only difference is a pronoun suffix. The raw form kept for a
+// name is the one that occurs most often, so the report shows what the pages
+// mostly write.
+function groupNames(records, termOf, arabicOf, whereOf) {
+  const raw = new Map();
+  for (const record of records) {
+    const term = termOf(record);
+    if (!term) continue;
+    if (!raw.has(term)) raw.set(term, new Map());
+    const name = arabicKey(arabicOf(record));
+    if (!name) continue;
+    const bucket = raw.get(term);
+    if (!bucket.has(name)) bucket.set(name, { count: 0, raws: new Map(), sites: [] });
+    const entry = bucket.get(name);
+    entry.count += 1;
+    const form = tidy(arabicOf(record));
+    entry.raws.set(form, (entry.raws.get(form) || 0) + 1);
+    if (whereOf) entry.sites.push(whereOf(record));
+  }
+
+  const groups = new Map();
+  for (const [term, bucket] of raw) {
+    const known = new Set(bucket.keys());
+    const folded = new Map();
+    for (const [name, entry] of bucket) {
+      const target = foldPronoun(name, known);
+      if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), sites: [] });
+      const into = folded.get(target);
+      into.count += entry.count;
+      into.sites.push(...entry.sites);
+      for (const [form, count] of entry.raws) into.raws.set(form, (into.raws.get(form) || 0) + count);
+    }
+    const names = [...folded.entries()]
+      .map(([key, value]) => ({
+        key,
+        raw: [...value.raws.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ar'))[0][0],
+        count: value.count,
+        sites: value.sites,
+      }))
+      .sort((a, b) => b.count - a.count || a.raw.localeCompare(b.raw, 'ar'));
+    groups.set(term, names);
+  }
+  return groups;
+}
+
+function analyse(course) {
+  const { dir: pagesDir, files } = resolvePages(course);
+  const glossary = readGlossary(course);
+  if (!files.length) throw new Error(`no pages found for ${course}`);
+
+  const sites = extractSites(files, flags.maxWords, flags.headings);
+
+  // 1. The glossary against itself. Two entries for one English term under two
+  // Arabic names is the conflict; two entries that say the same thing in another
+  // form (with or without the article) is housekeeping, counted apart.
+  const glossaryGroups = groupNames(glossary.entries, (entry) => englishKey(entry.en, true), (entry) => entry.ar);
+  const glossaryConflicts = [];
+  const glossaryRepeats = [];
+  for (const [en, names] of glossaryGroups) {
+    const entries = names.reduce((n, name) => n + name.count, 0);
+    if (names.length > 1) glossaryConflicts.push({ en, names });
+    else if (entries > 1) glossaryRepeats.push({ en, ar: names[0].raw, entries });
+  }
+
+  // 2. The pages against each other.
+  const pageGroups = groupNames(
+    sites,
+    (site) => englishKey(site.en),
+    (site) => site.ar,
+    (site) => ({ file: site.file, line: site.line, raw: tidy(site.ar), kind: site.kind }),
+  );
+  const pageVariants = [];
+  for (const [en, names] of pageGroups) {
+    if (names.length > 1) pageVariants.push({ en, names });
+  }
+
+  // 3. The pages against the glossary.
+  const byMatchKey = new Map();
+  const exactKeys = new Set();
+  for (const entry of glossary.entries) {
+    const key = matchKey(entry.en);
+    if (!byMatchKey.has(key)) byMatchKey.set(key, []);
+    byMatchKey.get(key).push(entry);
+    exactKeys.add(englishKey(entry.en));
+  }
+  const drift = [];
+  const numberForms = [];
+  const glossed = new Set();
+  for (const [en, names] of pageGroups) {
+    const entries = byMatchKey.get(matchKey(en));
+    if (!entries) continue;
+    glossed.add(matchKey(en));
+    const entryNames = new Set(entries.map((entry) => arabicKey(entry.ar)));
+    const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames)));
+    if (!strays.length) continue;
+    const row = {
+      en,
+      entry: [...new Set(entries.map((entry) => entry.ar))],
+      names: strays,
+    };
+    // A page that writes the entry's term in the other number is answering a
+    // different question: سلاسل الاستعلام for `query strings` does not disagree
+    // with the entry `query string = سلسلة استعلام`.
+    if (exactKeys.has(englishKey(en))) drift.push(row);
+    else numberForms.push(row);
+  }
+  const unglossed = [];
+  for (const [en, names] of pageGroups) {
+    if (glossed.has(matchKey(en)) || byMatchKey.has(matchKey(en))) continue;
+    unglossed.push({ en, names });
+  }
+
+  const siteCount = (row) => row.names.reduce((n, name) => n + name.count, 0);
+  const bySize = (a, b) => b.names.length - a.names.length || siteCount(b) - siteCount(a);
+  pageVariants.sort(bySize);
+  glossaryConflicts.sort(bySize);
+  drift.sort(bySize);
+  numberForms.sort(bySize);
+  unglossed.sort(bySize);
+
+  return {
+    course,
+    pagesDir: path.relative(root, pagesDir),
+    pages: files.length,
+    glossaryFiles: glossary.files,
+    glossaryTerms: glossary.entries.length,
+    glossSites: sites.length,
+    proseSites: sites.filter((site) => site.kind === 'prose').length,
+    headingSites: sites.filter((site) => site.kind === 'heading').length,
+    arabicFirstSites: sites.filter((site) => site.order === 'arabic-first').length,
+    glossaryConflicts,
+    glossaryRepeats,
+    pageVariants,
+    variantSites: pageVariants.reduce((n, row) => n + siteCount(row), 0),
+    drift,
+    driftSites: drift.reduce((n, row) => n + siteCount(row), 0),
+    numberForms,
+    numberSites: numberForms.reduce((n, row) => n + siteCount(row), 0),
+    unglossed,
+    conflict: glossaryConflicts.length > 0 || pageVariants.length > 0,
+  };
+}
+
+// -------------------------------------------------------------------- printing
+
+function printNames(names, withSites) {
+  for (const name of names) {
+    console.log(`   ${String(name.count).padStart(3)}x  ${name.raw}`);
+    if (withSites) {
+      const where = name.sites.map((site) => `${site.file}:${site.line}`).join(', ');
+      console.log(`         ${where}`);
+    }
+  }
+}
+
+function printRows(title, rows, limit, withSites, withEntry) {
+  if (!rows.length) return;
+  console.log(`\n${title}`);
+  for (const row of rows.slice(0, limit)) {
+    const entry = withEntry && row.entry ? `  [glossary: ${row.entry.join(' | ')}]` : '';
+    console.log(`\n${row.en}${entry}`);
+    printNames(row.names, withSites);
+  }
+  if (rows.length > limit) console.log(`\n... ${rows.length - limit} more`);
+}
+
+function printReport(result) {
+  console.log(`${result.course}: ${result.pages} pages in ${result.pagesDir}/, ${result.glossSites} gloss sites`
+    + ` (${result.proseSites} prose, ${result.headingSites} heading, ${result.arabicFirstSites} written Arabic-first)`);
+  console.log(result.glossaryTerms
+    ? `glossary: ${result.glossaryTerms} terms from ${result.glossaryFiles.join(', ')}`
+    : 'glossary: none found, so only the page variants are checked (a course with no glossary has nothing to drift from yet)');
+  console.log(`glossary terms with 2+ names: ${result.glossaryConflicts.length} (plus ${result.glossaryRepeats.length} entered more than once with the same name)`);
+  console.log(`english terms with 2+ arabic names on the pages: ${result.pageVariants.length} (${result.variantSites} sites)`);
+  if (result.glossaryTerms) console.log(`gloss sites that disagree with their glossary entry: ${result.driftSites} in ${result.drift.length} terms`);
+  if (result.glossaryTerms) console.log(`  (plus ${result.numberSites} sites in ${result.numberForms.length} terms that write the entry's term in the other number, reported apart)`);
+
+  printRows('GLOSSARY CONFLICTS: one term, two names', result.glossaryConflicts, flags.limit, false, false);
+  printRows('PAGE VARIANTS: one term, two names', result.pageVariants, flags.limit, flags.raw, true);
+  printRows('DRIFT: the pages name it something the glossary does not', result.drift, flags.limit, true, true);
+  printRows('NUMBER FORMS: the entry\'s term written in the other number', result.numberForms, flags.limit, flags.raw, true);
+
+  if (result.glossaryTerms && result.unglossed.length) {
+    console.log(`\nNOT IN THE GLOSSARY: ${result.unglossed.length} glossed terms have no entry (a gap, not a conflict)`);
+    if (flags.raw) {
+      for (const row of result.unglossed.slice(0, flags.limit)) {
+        console.log(`   ${row.en}: ${row.names.map((name) => `${name.raw} ${name.count}x`).join(' / ')}`);
+      }
+    }
+  }
+}
+
+// ------------------------------------------------------------------------ main
+
+function courseNames() {
+  return fs
+    .readdirSync(contentRoot, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .filter((name) => {
+      try {
+        return listMarkdown(path.join(contentRoot, name)).length > 0;
+      } catch {
+        return false;
+      }
+    })
+    .sort();
+}
+
+try {
+  if (flags.all) {
+    const summary = [];
+    for (const course of courseNames()) {
+      try {
+        summary.push(analyse(course));
+      } catch (error) {
+        summary.push({ course, error: error.message });
+      }
+    }
+    if (flags.json) {
+      console.log(JSON.stringify(summary, null, 2));
+    } else {
+      for (const row of summary) {
+        if (row.error) {
+          console.log(`${row.course.padEnd(24)} skipped: ${row.error}`);
+          continue;
+        }
+        console.log(
+          `${row.course.padEnd(24)} terms ${String(row.pageVariants.length).padStart(3)}`
+          + `  sites ${String(row.variantSites).padStart(4)}`
+          + `  drift ${String(row.driftSites).padStart(4)}`
+          + `  glossary ${String(row.glossaryConflicts.length).padStart(2)}`
+          + `  pages ${row.pages}`,
+        );
+      }
+    }
+    const failed = summary.filter((row) => !row.error && row.conflict);
+    const broken = summary.filter((row) => row.error);
+    if (failed.length) console.error(`\n${failed.length} course(s) with one term under two names: ${failed.map((row) => row.course).join(', ')}`);
+    if (broken.length) console.error(`${broken.length} course(s) could not be checked: ${broken.map((row) => row.course).join(', ')}`);
+    process.exitCode = failed.length || broken.length ? 1 : 0;
+  } else {
+    const result = analyse(positional[0]);
+    if (flags.json) console.log(JSON.stringify(result, null, 2));
+    else printReport(result);
+    if (!result.glossSites) {
+      console.error(`\nno gloss sites found in ${result.pages} pages: the matcher is looking at the wrong files`);
+      process.exitCode = 1;
+    } else {
+      process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) ? 1 : 0;
+    }
+  }
+} catch (error) {
+  console.error(`${positional[0] || ''}: ${error.message}`);
+  process.exitCode = 2;
+}

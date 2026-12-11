@@ -241,7 +241,7 @@ app.put('/upload/:key', async (c, next) => {
 
 ### Generating Bindings Types Automatically (توليد أنواع الارتباطات (Bindings) تلقائيًا)
 
-بدلًا من تعريف أنواع الروابط (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
+بدلًا من تعريف أنواع الارتباطات (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
 
 ```sh
 wrangler types --env-interface CloudflareBindings
@@ -262,7 +262,7 @@ app.put('/upload/:key', async (c, next) => {
 ## Using Variables in Middleware (استخدام المتغيرات في البرمجيات الوسيطة)
 
 هذه هي الحالة الوحيدة لوضع Module Worker.
-إذا كنت تريد استخدام المتغيرات (Variables) أو المتغيرات السرية (Secret Variables) في الوسائط، على سبيل المثال، "username" أو "password" في وسيط المصادقة الأساسية (Basic Authentication Middleware)، فأنت بحاجة إلى الكتابة كما يلي.
+إذا كنت تريد استخدام المتغيرات (Variables) أو المتغيرات السرية (Secret Variables) في البرمجيات الوسيطة، على سبيل المثال، "username" أو "password" في وسيط المصادقة الأساسية (Basic Authentication Middleware)
 
 ```ts
 import { basicAuth } from 'hono/basic-auth'
@@ -285,7 +285,7 @@ app.use('/auth/*', async (c, next) => {
 })
 ```
 
-ينطبق الأمر نفسه على وسيطة مصادقة Bearer ووسيطة مصادقة JWT، أو غيرها.
+ينطبق الأمر نفسه على برمجية وسيطة مصادقة Bearer ووسيطة مصادقة JWT، أو غيرها.
 
 ## Deploy from GitHub Actions (النشر من GitHub Actions)
 

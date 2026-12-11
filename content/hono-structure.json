@@ -124,7 +124,7 @@
         },
         {
           "slug": "routers",
-          "title": "Routers (الموجِّهات)",
+          "title": "Routers (الموجّهات)",
           "order": 22
         },
         {
@@ -266,7 +266,7 @@
         },
         {
           "slug": "secure-headers",
-          "title": "Secure Headers Middleware (وسيط الرؤوس الآمنة)",
+          "title": "Secure Headers Middleware (وسيط الترويسات الآمنة)",
           "order": 49
         },
         {
@@ -281,7 +281,7 @@
         },
         {
           "slug": "trailing-slash",
-          "title": "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)",
+          "title": "Trailing Slash Middleware (وسيط الشرطة المائلة الزائدة)",
           "order": 52
         }
       ]

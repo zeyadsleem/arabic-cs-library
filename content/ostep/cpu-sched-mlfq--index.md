@@ -198,7 +198,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [Y+18] «Principled Schedulability Analysis for Distributed Storage Systems using Thread Architecture Models» لسولي يانغ وجينغ ليو وأندريا ج. أرباتشي-دوسو وريمزي هـ. أرباتشي-دوسو. OSDI '18، سان دييغو، كاليفورنيا. عمل حديث لفريقنا يبيّن صعوبة جدولة طلبات الإدخال/الإخراج داخل أنظمة التخزين الموزّع الحديثة كـ Hive/HDFS وCassandra وMongoDB وRiak. فبلا حذر، قد يستطيع مستخدم واحد احتكار موارد النظام.
 
-## Homework (Simulation) (الواجبات المنزلية: محاكاة)
+## Homework (Simulation) (الواجب: محاكاة)
 
 يتيح لك هذا البرنامج، mlfq.py، أن ترى كيف يتصرّف مجدول MLFQ المعروض في هذا الفصل. راجع ملف README للتفاصيل.
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/index
 ---
 
-لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود جملة `where`:
+لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود بند `where`:
 
 ```sql
 CREATE INDEX idx
@@ -24,7 +24,7 @@ INSERT INTO employees ( subsidiary_id, employee_id
                VALUES ( ?, ?, ?, ?, ? )
 ```
 
-لا تضبط عبارة `insert` قيمة `DATE_OF_BIRTH`، فتكون قيمتها الافتراضية `NULL`، ومن ثمّ لا يُضاف السجل إلى فهرس `EMP_DOB`. ونتيجة لذلك، لا يستطيع الفهرس دعم استعلام عن السجلات التي تحقق `DATE_OF_BIRTH` `IS NULL`:
+لا تضبط جملة `insert` قيمة `DATE_OF_BIRTH`، فتكون قيمتها الافتراضية `NULL`، ومن ثمّ لا يُضاف السجل إلى فهرس `EMP_DOB`. ونتيجة لذلك، لا يستطيع الفهرس دعم استعلام عن السجلات التي تحقق `DATE_OF_BIRTH` `IS NULL`:
 
 ```sql
 SELECT first_name, last_name
@@ -32,7 +32,7 @@ SELECT first_name, last_name
  WHERE date_of_birth IS NULL
 ```
 
-ومع ذلك، يُدرَج السجل في **concatenated index (فهرس مُدمج)** إذا كان عمود واحد على الأقل غير `NULL`:
+ومع ذلك، يُدرَج السجل في **concatenated index (فهرس مُسلسل)** إذا كان عمود واحد على الأقل غير `NULL`:
 
 ```sql
 CREATE INDEX demo_null
@@ -48,7 +48,7 @@ SELECT first_name, last_name
    AND date_of_birth IS NULL
 ```
 
-لاحظ أن الفهرس يغطي جملة `where` بأكملها؛ فجميع المرشّحات تُستخدم كـ**access predicates (مُسندات وصول)** أثناء `INDEX RANGE SCAN`.
+لاحظ أن الفهرس يغطي بند `where` بأكمله؛ فجميع المرشّحات تُستخدم كـ**access predicates (مُسندات وصول)** أثناء `INDEX RANGE SCAN`.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 

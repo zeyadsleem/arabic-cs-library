@@ -1,0 +1,715 @@
+{
+  "course": "discrete-math",
+  "source": "Mathematics for Computer Science (Lehman, Leighton, Meyer)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "Advanced Counting Using PIE",
+      "ar": "عدّ متقدّم باستخدام مبدأ الاحتواء والاستبعاد",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Argument",
+      "ar": "حجة",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Arithmetic Sequences",
+      "ar": "متتاليات حسابية",
+      "firstPage": "ch_sequences--secseq-growth",
+      "firstSection": "Rate of Growth"
+    },
+    {
+      "en": "Beyond Arithmetic and Geometric Sequences",
+      "ar": "ما وراء المتتاليات الحسابية والهندسية",
+      "firstPage": "ch_sequences--secseq-growth",
+      "firstSection": "Beyond Arithmetic and Geometric Sequences"
+    },
+    {
+      "en": "Bit string counting",
+      "ar": "عدّ السلاسل الثنائية",
+      "firstPage": "ch_counting--seccounting-non-disjoint",
+      "firstSection": "Bit string counting"
+    },
+    {
+      "en": "Bit Strings",
+      "ar": "سلاسل ثنائية",
+      "firstPage": "ch_counting--seccounting-pascal",
+      "firstSection": "Pascal’s Arithmetical Triangle"
+    },
+    {
+      "en": "Building Generating Functions",
+      "ar": "بناء الدوال المولّدة",
+      "firstPage": "backmatter--secaddtops-genfun",
+      "firstSection": "Building Generating Functions"
+    },
+    {
+      "en": "Characteristic Root Technique for Repeated Roots",
+      "ar": "تقنية الجذور المميزة للجذور المكررة",
+      "firstPage": "ch_sequences--secseq-exponential",
+      "firstSection": "Characteristic Root Technique for Repeated Roots"
+    },
+    {
+      "en": "Characteristic Roots",
+      "ar": "جذور مميزة",
+      "firstPage": "ch_sequences--secseq-exponential",
+      "firstSection": "Exponential Sequences"
+    },
+    {
+      "en": "collatz conjecture",
+      "ar": "حدسية كولاتز",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "Coloring",
+      "ar": "تلوين",
+      "firstPage": "ch_graphtheory--index",
+      "firstSection": "Graph Theory"
+    },
+    {
+      "en": "Coloring Edges",
+      "ar": "تلوين الحوافّ",
+      "firstPage": "ch_graphtheory--seccoloring",
+      "firstSection": "Coloring Edges"
+    },
+    {
+      "en": "Coloring Vertices",
+      "ar": "تلوين الرؤوس",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Coloring vertices"
+    },
+    {
+      "en": "Combinatorial Proofs",
+      "ar": "براهين تركيبيّة",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Combining lists",
+      "ar": "دمج القوائم",
+      "firstPage": "ch_counting--seccounting-non-disjoint",
+      "firstSection": "Combining lists"
+    },
+    {
+      "en": "Combining Outcomes",
+      "ar": "دمج النتائج",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Combining Principles",
+      "ar": "جمع المبادئ",
+      "firstPage": "ch_counting--seccounting-combine-outcomes",
+      "firstSection": "Combining Principles"
+    },
+    {
+      "en": "Congruence and Divisibility",
+      "ar": "تطابق وقابلية القسمة",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "Congruence and Divisibility"
+    },
+    {
+      "en": "Counting all paths",
+      "ar": "عدّ جميع المسارات",
+      "firstPage": "ch_counting--seccounting-pascal",
+      "firstSection": "Counting all paths"
+    },
+    {
+      "en": "Counting Derangements",
+      "ar": "عدّ التبديلات غير المطابقة",
+      "firstPage": "ch_counting--secadvpie",
+      "firstSection": "Counting Derangements"
+    },
+    {
+      "en": "Counting Functions",
+      "ar": "عدّ الدوال",
+      "firstPage": "ch_counting--seccounting-combine-outcomes",
+      "firstSection": "Counting functions"
+    },
+    {
+      "en": "Counting Multisets",
+      "ar": "عدّ المجموعات المتعدّدة",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Counting Sets",
+      "ar": "عدّ المجموعات",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Counting Subsets",
+      "ar": "عدّ المجموعات الجزئية",
+      "firstPage": "ch_counting--seccounting-pascal",
+      "firstSection": "Counting Subsets"
+    },
+    {
+      "en": "Counting vertices and edges",
+      "ar": "عدّ الرؤوس والحواف",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Counting vertices and edges"
+    },
+    {
+      "en": "Counting with Functions",
+      "ar": "عدّ باستخدام الدوال",
+      "firstPage": "ch_counting--seccounting-multisets",
+      "firstSection": "Counting with Functions"
+    },
+    {
+      "en": "Definition 1.1.2. Argument",
+      "ar": "حجة",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Definition 1.2.1. Implication",
+      "ar": "استلزام",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Truth Conditions for Connectives"
+    },
+    {
+      "en": "Definition 2.1.1. Graph",
+      "ar": "رسم بياني",
+      "firstPage": "ch_intro--secintro-intro",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Definition 2.1.6. Subgraphs",
+      "ar": "رسوم بيانية جزئية",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Subgraphs"
+    },
+    {
+      "en": "Degree sequence",
+      "ar": "تتابع الدرجات",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Degree sequence"
+    },
+    {
+      "en": "derivative",
+      "ar": "مشتقة",
+      "firstPage": "ch_counting--seccomb-proofs",
+      "firstSection": "{#exc-bridesmaids}"
+    },
+    {
+      "en": "Describing Functions",
+      "ar": "وصف الدوال",
+      "firstPage": "ch_intro--secintro-structures",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Describing Sequences",
+      "ar": "وصف المتتاليات",
+      "firstPage": "ch_sequences--index",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Diophantine Equations",
+      "ar": "معادلات ديوفانتية",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "Solving Linear Diophantine Equations"
+    },
+    {
+      "en": "Direct Proof",
+      "ar": "برهان مباشر",
+      "firstPage": "ch_logic--seclogic-proofs",
+      "firstSection": "Direct Proof"
+    },
+    {
+      "en": "Discrete Mathematics",
+      "ar": "رياضيات متقطعة",
+      "firstPage": "frontmatter--index",
+      "firstSection": "Discrete Mathematics"
+    },
+    {
+      "en": "Discrete Structures Revisited",
+      "ar": "بنى متقطعة",
+      "firstPage": "preface--index",
+      "firstSection": "Improvements to the 4th Edition"
+    },
+    {
+      "en": "Divisibility",
+      "ar": "قابلية القسمة",
+      "firstPage": "ch_sequences--secsequences-conc",
+      "firstSection": "Chapter Review"
+    },
+    {
+      "en": "Double Negation",
+      "ar": "نفي مزدوج",
+      "firstPage": "ch_logic--seclogic-rules",
+      "firstSection": "Double Negation"
+    },
+    {
+      "en": "Edge crossings",
+      "ar": "تقاطعات الحواف",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Edge crossings"
+    },
+    {
+      "en": "Equivalence Classes and Partitions",
+      "ar": "أصناف التكافؤ والتقسيمات",
+      "firstPage": "ch_graphtheory--secgt-relations",
+      "firstSection": "Equivalence Classes and Partitions"
+    },
+    {
+      "en": "Equivalence for Quantified Statements",
+      "ar": "تكافؤ في العبارات المُكمَّمة",
+      "firstPage": "ch_logic--seclogic-rules",
+      "firstSection": "Equivalence for Quantified Statements"
+    },
+    {
+      "en": "Equivalence Relation",
+      "ar": "علاقة تكافؤ",
+      "firstPage": "ch_intro--secintro-structures",
+      "firstSection": "Relations"
+    },
+    {
+      "en": "Euler’s Formula for Planar Graphs",
+      "ar": "صيغة أويلر للرسوم البيانية المستوية",
+      "firstPage": "ch_graphtheory--secgt-planar",
+      "firstSection": "Euler’s Formula for Planar Graphs"
+    },
+    {
+      "en": "Formalizing Proofs",
+      "ar": "صياغة البراهين",
+      "firstPage": "ch_sequences--secseq-induction",
+      "firstSection": "Formalizing Proofs"
+    },
+    {
+      "en": "Function Definitions",
+      "ar": "تعريفات الدوال",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Function Definitions"
+    },
+    {
+      "en": "general solution",
+      "ar": "حل عام",
+      "firstPage": "ch_sequences--secseq-exponential",
+      "firstSection": "Additional Exercises"
+    },
+    {
+      "en": "generating series",
+      "ar": "متسلسلة مولِّدة",
+      "firstPage": "backmatter--secaddtops-genfun",
+      "firstSection": "Building Generating Functions"
+    },
+    {
+      "en": "Geometric Sequences",
+      "ar": "متتاليات هندسية",
+      "firstPage": "ch_sequences--secseq-growth",
+      "firstSection": "Geometric Sequences"
+    },
+    {
+      "en": "Graph",
+      "ar": "رسم بياني",
+      "firstPage": "ch_intro--secintro-intro",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Graph Theory",
+      "ar": "نظرية الرسوم البيانية",
+      "firstPage": "ch_intro--secintro-intro",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Graph Theory Definitions",
+      "ar": "تعريفات نظرية الرسوم البيانية",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Subgraphs"
+    },
+    {
+      "en": "Graphs",
+      "ar": "رسوم بيانية",
+      "firstPage": "ch_intro--index",
+      "firstSection": "Introduction and Preliminaries"
+    },
+    {
+      "en": "Higher Degree Polynomials",
+      "ar": "متعدّدات الحدود من الدرجات الأعلى",
+      "firstPage": "ch_sequences--secseq-polynomial",
+      "firstSection": "Higher Degree Polynomials"
+    },
+    {
+      "en": "Implication",
+      "ar": "استلزام",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Truth Conditions for Connectives"
+    },
+    {
+      "en": "Implications",
+      "ar": "استلزامات",
+      "firstPage": "ch_logic--index",
+      "firstSection": "Logic and Proofs"
+    },
+    {
+      "en": "Implicit Quantifiers",
+      "ar": "مكمِّمات ضمنية",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Implicit Quantifiers"
+    },
+    {
+      "en": "Induction Proof Structure",
+      "ar": "بنية برهان الاستدلال",
+      "firstPage": "ch_sequences--secseq-induction",
+      "firstSection": "Induction Proof Structure"
+    },
+    {
+      "en": "Lattice Paths",
+      "ar": "مسارات الشبكية",
+      "firstPage": "ch_counting--seccounting-pascal",
+      "firstSection": "Pascal’s Arithmetical Triangle"
+    },
+    {
+      "en": "Logical Connectives",
+      "ar": "روابط منطقية",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Atomic and Molecular Statements"
+    },
+    {
+      "en": "Logical Equivalence",
+      "ar": "تكافؤ منطقي",
+      "firstPage": "ch_logic--seclogic-rules",
+      "firstSection": "Rules of Logic"
+    },
+    {
+      "en": "Matching Condition",
+      "ar": "شرط التطابق",
+      "firstPage": "ch_graphtheory--secmatchings",
+      "firstSection": "Matching Condition"
+    },
+    {
+      "en": "mathematical logic",
+      "ar": "منطق رياضي",
+      "firstPage": "ch_sequences--secsequences-conc",
+      "firstSection": "Investigate!"
+    },
+    {
+      "en": "Mathematical Statements",
+      "ar": "عبارات رياضية",
+      "firstPage": "ch_logic--index",
+      "firstSection": "Logic and Proofs"
+    },
+    {
+      "en": "Named Graphs",
+      "ar": "رسوم بيانية مسمّاة",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Named Graphs"
+    },
+    {
+      "en": "Non-Disjoint Outcomes",
+      "ar": "نتائج غير متباعدة",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "Non-planar Graphs",
+      "ar": "رسوم بيانية غير مستوية",
+      "firstPage": "ch_graphtheory--secgt-planar",
+      "firstSection": "Planar Graphs"
+    },
+    {
+      "en": "Operations on Sets",
+      "ar": "عمليات على المجموعات",
+      "firstPage": "ch_structures--secstructures-sets",
+      "firstSection": "Operations on Sets"
+    },
+    {
+      "en": "Overlaps and the Product Principle",
+      "ar": "تداخلات ومبدأ الضرب",
+      "firstPage": "ch_counting--seccounting-non-disjoint",
+      "firstSection": "Overlaps and the Product Principle"
+    },
+    {
+      "en": "Partial Sums",
+      "ar": "مجاميع جزئية",
+      "firstPage": "ch_sequences--secseqintro",
+      "firstSection": "Partial Sums and Differences"
+    },
+    {
+      "en": "partition",
+      "ar": "تقسيم",
+      "firstPage": "ch_logic--seclogic-rules",
+      "firstSection": "Truth Tables"
+    },
+    {
+      "en": "Pascal’s Arithmetical Triangle",
+      "ar": "مثلث باسكال الحسابي",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "PIE for Multisets",
+      "ar": "مبدأ الاحتواء والاستبعاد للمجموعات المتعددة",
+      "firstPage": "ch_counting--secadvpie",
+      "firstSection": "PIE for Multisets"
+    },
+    {
+      "en": "Planar Graphs",
+      "ar": "رسوم بيانية مستوية",
+      "firstPage": "ch_graphtheory--index",
+      "firstSection": "Graph Theory"
+    },
+    {
+      "en": "Polyhedra",
+      "ar": "متعدّدات الوجوه",
+      "firstPage": "ch_graphtheory--secgt-planar",
+      "firstSection": "Planar Graphs"
+    },
+    {
+      "en": "Polynomial Sequences",
+      "ar": "متتاليات متعدّدة الحدود",
+      "firstPage": "ch_sequences--index",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Proof by Induction",
+      "ar": "برهان بالاستدلال",
+      "firstPage": "ch_sequences--index",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Proofs",
+      "ar": "براهين",
+      "firstPage": "ch_logic--index",
+      "firstSection": "Logic and Proofs"
+    },
+    {
+      "en": "Proofs about Discrete Structures",
+      "ar": "براهين حول البنى المنفصلة",
+      "firstPage": "ch_logic--index",
+      "firstSection": "Logic and Proofs"
+    },
+    {
+      "en": "Proofs about Functions",
+      "ar": "براهين حول الدوال",
+      "firstPage": "ch_logic--seclogic-structures",
+      "firstSection": "Proofs about Functions"
+    },
+    {
+      "en": "Proofs about Graphs",
+      "ar": "براهين حول الرسوم البيانية",
+      "firstPage": "ch_logic--seclogic-structures",
+      "firstSection": "Proofs about Graphs"
+    },
+    {
+      "en": "Proofs about Relations",
+      "ar": "براهين حول العلاقات",
+      "firstPage": "ch_logic--seclogic-structures",
+      "firstSection": "Proofs about Relations"
+    },
+    {
+      "en": "Proofs about Sets",
+      "ar": "براهين حول المجموعات",
+      "firstPage": "ch_logic--seclogic-structures",
+      "firstSection": "Proofs about Sets"
+    },
+    {
+      "en": "Properties of Congruence",
+      "ar": "خصائص التطابق",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "Properties of Congruence"
+    },
+    {
+      "en": "Properties of Relations",
+      "ar": "صفات العلاقات",
+      "firstPage": "ch_graphtheory--secgt-relations",
+      "firstSection": "Properties of Relations"
+    },
+    {
+      "en": "Properties of Trees",
+      "ar": "خواصّ الأشجار",
+      "firstPage": "ch_graphtheory--sectrees",
+      "firstSection": "Properties of Trees"
+    },
+    {
+      "en": "Quantifier deductions",
+      "ar": "استنتاجات المُكمِّمات",
+      "firstPage": "ch_logic--seclogic-rules",
+      "firstSection": "Quantifier deductions"
+    },
+    {
+      "en": "racetrack principle",
+      "ar": "مبدأ مضمار السباق",
+      "firstPage": "ch_sequences--secseq-induction",
+      "firstSection": "Examples"
+    },
+    {
+      "en": "Recursive Reasoning",
+      "ar": "تفكير تعاودي",
+      "firstPage": "ch_sequences--secseq-induction",
+      "firstSection": "Recursive Reasoning"
+    },
+    {
+      "en": "recursively",
+      "ar": "تعاوديًا",
+      "firstPage": "ch_intro--secintro-structures",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Recursively Defined Functions",
+      "ar": "دوال معرّفة تعاوديًا",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Describing Functions"
+    },
+    {
+      "en": "Relationships between Sets",
+      "ar": "علاقات بين المجموعات",
+      "firstPage": "ch_structures--secstructures-sets",
+      "firstSection": "Relationships between Sets"
+    },
+    {
+      "en": "Representing Multisets with Bit Strings",
+      "ar": "تمثيل المجموعات المتعدّدة بالسلاسل الثنائية",
+      "firstPage": "ch_counting--seccounting-multisets",
+      "firstSection": "Representing Multisets with Bit Strings"
+    },
+    {
+      "en": "Rooted Trees",
+      "ar": "أشجار جذورية",
+      "firstPage": "ch_graphtheory--sectrees",
+      "firstSection": "Trees and Forests"
+    },
+    {
+      "en": "rule of four",
+      "ar": "قاعدة الأربع",
+      "firstPage": "ch_structures--secstructures-functions",
+      "firstSection": "Describing Functions"
+    },
+    {
+      "en": "Rules of Logic",
+      "ar": "قواعد المنطق",
+      "firstPage": "ch_logic--index",
+      "firstSection": "Logic and Proofs"
+    },
+    {
+      "en": "Set Theory Notation",
+      "ar": "ترميز نظرية المجموعات",
+      "firstPage": "ch_structures--secstructures-sets",
+      "firstSection": "Set Theory Notation"
+    },
+    {
+      "en": "Solving Congruences",
+      "ar": "حل التطابقات",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "Solving Congruences"
+    },
+    {
+      "en": "Solving Recurrence Relations with Generating Functions",
+      "ar": "حل العلاقات العودية باستخدام الدوال المولّدة",
+      "firstPage": "backmatter--secaddtops-genfun",
+      "firstSection": "Solving Recurrence Relations with Generating Functions"
+    },
+    {
+      "en": "Spanning Trees",
+      "ar": "أشجار ممتدة",
+      "firstPage": "ch_graphtheory--sectrees",
+      "firstSection": "Trees"
+    },
+    {
+      "en": "Special sets",
+      "ar": "مجموعات خاصة",
+      "firstPage": "ch_structures--secstructures-sets",
+      "firstSection": "Special sets"
+    },
+    {
+      "en": "Starts and Ends Proofs",
+      "ar": "بدايات البراهين ونهاياتها",
+      "firstPage": "ch_logic--seclogic-proofs",
+      "firstSection": "Starts and Ends Proofs"
+    },
+    {
+      "en": "Strong Induction",
+      "ar": "استدلال قوي",
+      "firstPage": "ch_sequences--index",
+      "firstSection": "Sequences"
+    },
+    {
+      "en": "Subgraphs",
+      "ar": "رسوم بيانية جزئية",
+      "firstPage": "ch_graphtheory--secgt-intro",
+      "firstSection": "Subgraphs"
+    },
+    {
+      "en": "Subsets and Pizzas",
+      "ar": "مجموعات جزئية والبيتزا",
+      "firstPage": "ch_counting--seccounting-pascal",
+      "firstSection": "Subsets and Pizzas"
+    },
+    {
+      "en": "Summing Arithmetic Sequences: Reverse and Add",
+      "ar": "جمع المتتاليات الحسابية: اعكس وأضِف",
+      "firstPage": "ch_sequences--secseq-polynomial",
+      "firstSection": "Summing Arithmetic Sequences: Reverse and Add"
+    },
+    {
+      "en": "Telescoping to find a sum",
+      "ar": "اختزال تلسكوبي لإيجاد مجموع",
+      "firstPage": "ch_sequences--secseq-growth",
+      "firstSection": "Telescoping to find a sum"
+    },
+    {
+      "en": "The Characteristic Root Technique",
+      "ar": "تقنية الجذور المميزة",
+      "firstPage": "ch_sequences--secseq-exponential",
+      "firstSection": "Exponential Sequences"
+    },
+    {
+      "en": "The Divisibility Relation",
+      "ar": "علاقة قابلية القسمة",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "The Divisibility Relation"
+    },
+    {
+      "en": "The Division Algorithm",
+      "ar": "خوارزمية القسمة",
+      "firstPage": "backmatter--secaddtops-numbth",
+      "firstSection": "The Divisibility Relation"
+    },
+    {
+      "en": "The Principle of Inclusion/Exclusion",
+      "ar": "مبدأ الاحتواء/الاستبعاد",
+      "firstPage": "ch_counting--index",
+      "firstSection": "Counting"
+    },
+    {
+      "en": "The Quotient Principle",
+      "ar": "مبدأ القسمة",
+      "firstPage": "ch_counting--seccounting-combperm",
+      "firstSection": "The Quotient Principle"
+    },
+    {
+      "en": "The Sum and Product Principles",
+      "ar": "مبدأا الجمع والضرب",
+      "firstPage": "ch_counting--seccounting-combine-outcomes",
+      "firstSection": "The Sum and Product Principles"
+    },
+    {
+      "en": "Theorem 4.3.5. Polynomial Fitting",
+      "ar": "ملاءمة متعدّدة الحدود",
+      "firstPage": "ch_sequences--secseq-polynomial",
+      "firstSection": "Polynomial Fitting"
+    },
+    {
+      "en": "Trees",
+      "ar": "أشجار",
+      "firstPage": "ch_intro--secintro-structures",
+      "firstSection": "Sets"
+    },
+    {
+      "en": "Truth Tables",
+      "ar": "جداول الصدق",
+      "firstPage": "ch_logic--seclogic-statements",
+      "firstSection": "Truth Conditions for Connectives"
+    },
+    {
+      "en": "Understanding the Truth Table",
+      "ar": "فهم جدول الصدق",
+      "firstPage": "ch_logic--seclogic-implications",
+      "firstSection": "Understanding the Truth Table"
+    }
+  ]
+}

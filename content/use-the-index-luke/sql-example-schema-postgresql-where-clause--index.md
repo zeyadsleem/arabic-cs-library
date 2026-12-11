@@ -1,5 +1,5 @@
 ---
-title: "PostgreSQL Example Scripts for “The Where Clause” (سكربتات أمثلة PostgreSQL لـ«جملة WHERE»)"
+title: "PostgreSQL Example Scripts for “The Where Clause” (سكربتات أمثلة PostgreSQL لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/where-clause
 ---
@@ -167,7 +167,7 @@ UPDATE employees
    AND subsidiary_id = 30;
 ```
 
-العبارة اللازمة لإنشاء الفهرس القائم على الدوال:
+الجملة اللازمة لإنشاء الفهرس القائم على الدوال:
 
 ```sql
 CREATE INDEX emp_up_name

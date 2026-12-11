@@ -8,10 +8,10 @@ source: https://use-the-index-luke.com/sql/example-schema/postgresql
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-postgresql-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-postgresql-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-postgresql-join/index)*
-4. *[الترتيب والتجميع](/book/use-the-index-luke/sql-example-schema-postgresql-sorting-grouping/index)*
+4. *[الفرز والتجميع](/book/use-the-index-luke/sql-example-schema-postgresql-sorting-grouping/index)*
 5. *[النتائج الجزئية](/book/use-the-index-luke/sql-example-schema-postgresql-partial-results/index)*
 6. *[الإدراج والحذف والتحديث](/book/use-the-index-luke/sql-example-schema-postgresql-dml/index)*
 7. *[اختبار الثلاث دقائق](https://use-the-index-luke.com/sql/example-schema/postgresql/3-minute-quiz)*

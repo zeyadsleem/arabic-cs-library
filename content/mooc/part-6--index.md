@@ -1,15 +1,15 @@
 ---
-title: "الجزء 6"
+title: "Part 6 (الجزء 6)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-6"
 ---
 
 **صفحات هذا القسم:**
 
-- [قراءة الملفات](/book/mooc/part-6/1-reading-files)
-- [كتابة الملفات](/book/mooc/part-6/2-writing-files)
-- [معالجة الأخطاء](/book/mooc/part-6/3-errors)
-- [المتغيّرات المحلية والعالمية](/book/mooc/part-6/4-scope-of-variables)
+- [Reading Files (قراءة الملفات)](/book/mooc/part-6/1-reading-files)
+- [Writing Files (كتابة الملفات)](/book/mooc/part-6/2-writing-files)
+- [Errors (معالجة الأخطاء)](/book/mooc/part-6/3-errors)
+- [Scope of Variables (المتغيّرات المحلية والعالمية)](/book/mooc/part-6/4-scope-of-variables)
 
 **تمارين هذا القسم:**
 

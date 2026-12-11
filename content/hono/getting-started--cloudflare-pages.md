@@ -160,7 +160,7 @@ bun run deploy
 
 ## Bindings (الارتباطات)
 
-يمكنك استخدام روابط (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
+يمكنك استخدام ارتباطات (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 في هذا القسم، لنستخدم المتغيرات و KV.
 
 ### Create `wrangler.toml` (إنشاء `wrangler.toml`)
@@ -313,7 +313,7 @@ vite build --mode client && vite build
 
 ## Cloudflare Pages Middleware (برمجية وسيطة لـ Cloudflare Pages)
 
-تستخدم Cloudflare Pages [الوسيط](https://developers.cloudflare.com/pages/functions/middleware/) نظام مختلف عن وسائط (middleware) Hono. يمكنك تفعيله عن طريق تصدير `onRequest` في ملف باسم `_middleware.ts` مثل هذا:
+تستخدم Cloudflare Pages [البرمجية الوسيطة](https://developers.cloudflare.com/pages/functions/middleware/) نظام مختلف عن برمجيات وسيطة (middleware) Hono. يمكنك تفعيله عن طريق تصدير `onRequest` في ملف باسم `_middleware.ts` مثل هذا:
 
 ```ts
 // functions/_middleware.ts
@@ -323,7 +323,7 @@ export async function onRequest(pagesContext) {
 }
 ```
 
-باستخدام `handleMiddleware`، يمكنك استخدام وسيطة Hono (middleware) كوسيطة Cloudflare Pages.
+باستخدام `handleMiddleware`، يمكنك استخدام برمجية وسيطة Hono (middleware) كوسيطة Cloudflare Pages.
 
 ```ts
 // functions/_middleware.ts
@@ -335,7 +335,7 @@ export const onRequest = handleMiddleware(async (c, next) => {
 })
 ```
 
-يمكنك أيضًا استخدام الوسائط المدمجة (built-in) والوسائط الخارجية (third-party) مع Hono. على سبيل المثال، لإضافة المصادقة الأساسية (Basic Authentication)، يمكنك استخدام [برمجية المصادقة الأساسية (Basic Authentication) في Hono](https://hono.dev/docs/middleware/builtin/basic-auth).
+يمكنك أيضًا استخدام البرمجيات الوسيطة المدمجة (built-in) والوسائط الخارجية (third-party) مع Hono. على سبيل المثال، لإضافة المصادقة الأساسية (Basic Authentication)، يمكنك استخدام [برمجية المصادقة الأساسية (Basic Authentication) في Hono](https://hono.dev/docs/middleware/builtin/basic-auth).
 
 ```ts
 // functions/_middleware.ts
@@ -350,7 +350,7 @@ export const onRequest = handleMiddleware(
 )
 ```
 
-إذا أردت تطبيق عدة وسائط (middleware)، يمكنك كتابتها على النحو التالي:
+إذا أردت تطبيق عدة برمجيات وسيطة (middleware)، يمكنك كتابتها على النحو التالي:
 
 ```ts
 import { handleMiddleware } from 'hono/cloudflare-pages'

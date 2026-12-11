@@ -1,5 +1,5 @@
 ---
-title: "3. C Debugging Tools (أدوات تنقيح C)"
+title: "3. C Debugging Tools (أدوات تصحيح C)"
 lang: ar
 source: https://diveintosystems.org/book/C3-C_debug/index.html
 ---
@@ -8,9 +8,9 @@ source: https://diveintosystems.org/book/C3-C_debug/index.html
 
 يتضمن قسم GDB جلستي GDB مثاليتين توضحان أوامر GDB شائعة الاستخدام لإيجاد الـ errors في الـ programs. ونناقش أيضاً بعض ميزات GDB المتقدمة، منها إرفاق GDB بـ process قيد التشغيل، وGDB وملفات Makefile، والتحكم في الإشارات في GDB، وdebugging على مستوى code لغة التجميع، وdebug programs Pthreads متعددة الـ threads.
 
-يناقش قسم Valgrind access errors إلى الـ memory وسبب صعوبة كشفها الشديدة. ويتضمن أيضاً تشغيلاً مثالياً لأداة Memcheck على program به بعض access errors إلى الـ memory السيئة. وتتضمن مجموعة Valgrind أدوات أخرى لتحليل الـ programs وتنقيحها، نغطيها في فصول لاحقة. فمثلاً، نغطي أداة تحليل الـ memory المؤقتة [Cachegrind](https://valgrind.org/docs/manual/cg-manual.html) في [الفصل 11](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind) وأداة تحليل استدعاءات الـ functions [Callgrind](http://valgrind.org/docs/manual/cl-manual.html) في [الفصل 12](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile).
+يناقش قسم Valgrind access errors إلى الـ memory وسبب صعوبة كشفها الشديدة. ويتضمن أيضاً تشغيلاً مثالياً لأداة Memcheck على program به بعض access errors إلى الـ memory السيئة. وتتضمن مجموعة Valgrind أدوات أخرى لتحليل الـ programs وتصحيحها، نغطيها في فصول لاحقة. فمثلاً، نغطي أداة تحليل الـ memory المؤقتة [Cachegrind](https://valgrind.org/docs/manual/cg-manual.html) في [الفصل 11](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind) وأداة تحليل استدعاءات الـ functions [Callgrind](http://valgrind.org/docs/manual/cl-manual.html) في [الفصل 12](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile).
 
-يستطيع [GDB](https://www.gnu.org/software/gdb/) مساعدة المبرمجين في إيجاد الـ errors في برامجهم وإصلاحها. ويعمل GDB مع programs مصرَّفة بلغات متنوعة، لكننا نركّز هنا على C. و**debugger (المنقّح)** (debugger) program يتحكم في program execution آخر (البرنامج الجاري تنقيحه) — وهو يتيح للمبرمجين رؤية ما تفعله برامجهم أثناء تشغيلها. وقد يساعد استخدام الـ debugger المبرمجين في اكتشاف الـ errors وتحديد أسباب الـ errors التي يجدونها. وفيما يلي بعض الإجراءات المفيدة التي يستطيع GDB تنفيذها:
+يستطيع [GDB](https://www.gnu.org/software/gdb/) مساعدة المبرمجين في إيجاد الـ errors في برامجهم وإصلاحها. ويعمل GDB مع programs مصرَّفة بلغات متنوعة، لكننا نركّز هنا على C. و**debugger (المنقّح)** (debugger) program يتحكم في program execution آخر (البرنامج الجاري تصحيحه) — وهو يتيح للمبرمجين رؤية ما تفعله برامجهم أثناء تشغيلها. وقد يساعد استخدام الـ debugger المبرمجين في اكتشاف الـ errors وتحديد أسباب الـ errors التي يجدونها. وفيما يلي بعض الإجراءات المفيدة التي يستطيع GDB تنفيذها:
 
 - بدء program والتقدم خلاله سطراً سطراً
 - إيقاف program execution مؤقتاً عند وصوله إلى نقاط معينة في شيفرته
@@ -30,7 +30,7 @@ source: https://diveintosystems.org/book/C3-C_debug/index.html
 
 ### 3.1.1. Getting Started with GDB (البدء بـ GDB) {#_getting_started_with_gdb}
 
-عند debug program، يساعد تصريفه بخيار `-g`، الذي يضيف معلومات debug إضافية إلى الملف التنفيذي الثنائي. وتساعد هذه المعلومات الإضافية الـ debugger في إيجاد متغيّرات الـ program ودواله في الملف التنفيذي الثنائي وتمكّنه من ربط instructions code الآلة بأسطر code C المصدرية (أي الصورة التي يفهمها مبرمج C من البرنامج). كذلك، عند التصريف للـ debug، تجنّب تحسينات المصرّف (فمثلاً، لا تبنِ باستخدام `-O2`). ف code المصرّف المحسَّنة كثيراً ما يصعب تنقيحها جداً لأن تسلسلات code الآلة المحسَّنة لا ترتبط غالباً بوضوح بـ code C المصدرية. ورغم أننا نغطي استخدام العلامة `-g` في الأقسام التالية، فقد يحصل بعض المستخدمين على نتائج أفضل مع العلامة `-g3`، التي قد تكشف معلومات debug إضافية.
+عند debug program، يساعد تصريفه بخيار `-g`، الذي يضيف معلومات debug إضافية إلى الملف التنفيذي الثنائي. وتساعد هذه المعلومات الإضافية الـ debugger في إيجاد متغيّرات الـ program ودواله في الملف التنفيذي الثنائي وتمكّنه من ربط instructions code الآلة بأسطر code C المصدرية (أي الصورة التي يفهمها مبرمج C من البرنامج). كذلك، عند التصريف للـ debug، تجنّب تحسينات المصرّف (فمثلاً، لا تبنِ باستخدام `-O2`). ف code المصرّف المحسَّنة كثيراً ما يصعب تصحيحها جداً لأن تسلسلات code الآلة المحسَّنة لا ترتبط غالباً بوضوح بـ code C المصدرية. ورغم أننا نغطي استخدام العلامة `-g` في الأقسام التالية، فقد يحصل بعض المستخدمين على نتائج أفضل مع العلامة `-g3`، التي قد تكشف معلومات debug إضافية.
 
 وفيما يلي أمر `gcc` مثال يبني ملفاً تنفيذياً مناسباً للـ debug بـ GDB:
 
@@ -77,7 +77,7 @@ $ gdb core a.out
 | `where` | طباعة مكدّس الاستدعاء |
 | `frame` | الانتقال إلى سياق stack frame محدد |
 
-#### Example Using GDB to Debug a Program (badprog.c) (مثال على استخدام GDB لتنقيح برنامج) {#badprog}
+#### Example Using GDB to Debug a Program (badprog.c) (مثال على استخدام GDB لتصحيح برنامج) {#badprog}
 
 تنقّح جلسة GDB المثالية الأولى program [badprog.c](https://diveintosystems.org/book/C3-C_debug/_attachments/badprog.c). من المفترض أن يجد هذا الـ program أكبر value في مصفوفة من values `int`. غير أنه عند التشغيل، يجد خطأً أن 17 هي أكبر value في المصفوفة بدلاً من **value (القيمة)** الصحيحة وهي 60. ويوضح هذا المثال كيف يستطيع GDB فحص الحالة وقت تشغيل الـ program لتحديد سبب عدم حساب الـ program النتيجة المتوقعة. وبشكل خاص، تكشف جلسة debugging المثالية هذه خطأين:
 
@@ -380,7 +380,7 @@ $4 = 17
 
 وجدنا الـ error الثاني! تحدد الـ function `findAndReturnMax()` أكبر value صحيحة في المصفوفة الممرَّرة (60)، لكنها لا ترجع تلك الـ value إلى الـ function `main()`. ولإصلاح هذا الـ error، نحتاج إما إلى تغيير `findAndReturnMax()` لترجع value `max` أو إلى إضافة وسيط «تمرير بالمؤشّر» تستخدمه الـ function لتعديل value المتغيّر المحلي `max` في الـ function `main()`.
 
-#### Example Using GDB to Debug a Program That Crashes (segfaulter.c) (مثال على استخدام GDB لتنقيح برنامج ينهار) {#_segfaulter_}
+#### Example Using GDB to Debug a Program That Crashes (segfaulter.c) (مثال على استخدام GDB لتصحيح برنامج ينهار) {#_segfaulter_}
 
 توضح جلسة GDB المثالية الثانية (المشغَّلة على program [segfaulter.c](https://diveintosystems.org/book/C3-C_debug/_attachments/segfaulter.c)) كيف يتصرف GDB عند انهيار program، وكيف يمكننا استخدام GDB للمساعدة في اكتشاف سبب الانهيار.
 
@@ -502,7 +502,7 @@ break main.c:34     Set breakpoint at line 34 in main.c
 
 تحديد سطر في ملف محدد (كما في `break gofish.c:34`) يتيح للمستخدم ضبط نقاط توقّف في programs C تمتد عبر عدة ملفات code مصدرية C (ملفات .c). وهذه الميزة مفيدة بوجه خاص عندما لا تكون نقطة التوقّف المضبوطة في الملف نفسه الذي فيه الـ code عند نقطة إيقاف الـ program.
 
-**`run`**: بدء تشغيل الـ program الجاري تنقيحه من البداية.
+**`run`**: بدء تشغيل الـ program الجاري تصحيحه من البداية.
 
 ```
 run <command line arguments>
@@ -803,7 +803,7 @@ ptr = malloc(sizeof(int) * 5);  // memory leak of first malloc of 10 ints
 
 access errors إلى الـ memory من أصعب الـ errors إيجاداً في الـ programs. فكثيراً ما لا يؤدي access error إلى الـ memory فوراً إلى error ملحوظ في الـ program execution. بل قد يطلق خطأً يحدث لاحقاً في الـ execution، غالباً في جزء من الـ program لا علاقة ظاهرية له بمصدر الـ error. وفي أوقات أخرى، قد يعمل program به error وصول إلى الـ memory بصورة صحيحة على بعض المدخلات وينهار على مدخلات أخرى، ما يجعل سبب الـ error صعب الإيجاد والإصلاح.
 
-تساعد أداة Valgrind المبرمج على تحديد access errors إلى memory الكومة الصعبة الإيجاد والإصلاح هذه، موفّرةً قدراً كبيراً من وقت وجهد debugging. كما تساعد Valgrind المبرمج في تحديد أي errors كامنة في memory الكومة لم تُكتشف في اختبار شيفرته وتنقيحها.
+تساعد أداة Valgrind المبرمج على تحديد access errors إلى memory الكومة الصعبة الإيجاد والإصلاح هذه، موفّرةً قدراً كبيراً من وقت وجهد debugging. كما تساعد Valgrind المبرمج في تحديد أي errors كامنة في memory الكومة لم تُكتشف في اختبار شيفرته وتصحيحها.
 
 ### 3.3.1. An Example Program with a Heap Memory Access Error (برنامج مثال به خطأ وصول إلى ذاكرة الكومة) {#_an_example_program_with_a_heap_memory_access_error}
 
@@ -1014,7 +1014,7 @@ $ gdb attach 12345 a.out
 
 إرفاق GDB بـ process يوقفها مؤقتاً، ويمكن للمستخدم إصدار أوامر GDB قبل متابعة تنفيذها.
 
-بدلاً من ذلك، يمكن لـ program أن يوقف نفسه صراحةً لانتظار debugging باستدعاء `kill(getpid(), SIGSTOP)` (كما في مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c)). وعندما يتوقف الـ program عند هذه النقطة، يستطيع المبرمج إرفاق GDB بالـ process لتنقيحها.
+بدلاً من ذلك، يمكن لـ program أن يوقف نفسه صراحةً لانتظار debugging باستدعاء `kill(getpid(), SIGSTOP)` (كما في مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c)). وعندما يتوقف الـ program عند هذه النقطة، يستطيع المبرمج إرفاق GDB بالـ process لتصحيحها.
 
 بغض النظر عن كيفية توقف الـ program، بعد أن يُرفق GDB ويدخل المستخدم بعض أوامر GDB، يستمر الـ program execution من نقطة إرفاقه باستخدام `cont`. وإذا لم ينجح `cont`، فقد يحتاج GDB إلى إرسال إشارة `SIGCONT` إلى الـ process صراحةً لمتابعة تنفيذها:
 
@@ -1024,7 +1024,7 @@ $ gdb attach 12345 a.out
 
 ### 3.4.3. Following a Process on a Fork (متابعة عملية عند fork) {#_following_a_process_on_a_fork}
 
-عندما ينقّح GDB برنامجاً يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبط GDB لمتابعة (تنقيح) الـ process الأب أو الـ process الفرعية، مع ترك execution الـ process الأخرى دون تأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. ولضبط GDB ليتبع الـ process الفرعية بدلاً من ذلك، استخدم الأمر `set follow-fork-mode`:
+عندما ينقّح GDB برنامجاً يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبط GDB لمتابعة (تصحيح) الـ process الأب أو الـ process الفرعية، مع ترك execution الـ process الأخرى دون تأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. ولضبط GDB ليتبع الـ process الفرعية بدلاً من ذلك، استخدم الأمر `set follow-fork-mode`:
 
 ```
 (gdb) set follow-fork-mode child    # Set gdb to follow child on fork
@@ -1049,7 +1049,7 @@ $ gdb attach 12345 a.out
 ...
 ```
 
-أحياناً يريد المستخدم أن ينفّذ GDB بعض الإجراءات عند استقبال الـ process الجاري تنقيحها إشارة ما. فمثلاً، إذا حاول program الوصول إلى memory بـ address memory غير مصفوف (misaligned) للنوع الذي يصل إليه، فإنه يستقبل إشارة `SIGBUS` ويخرج عادةً. والسلوك الافتراضي لـ GDB عند `SIGBUS` هو أيضاً ترك الـ process تخرج. أما إذا أردت أن يفحص GDB حالة الـ program عند استقباله `SIGBUS`، فيمكنك تحديد أن يعالج GDB إشارة `SIGBUS` بصورة مختلفة باستخدام الأمر `handle` (ويعرض الأمر `info` معلومات إضافية عن كيفية معالجة GDB للإشارات التي تستقبلها العملية أثناء التنقيح):
+أحياناً يريد المستخدم أن ينفّذ GDB بعض الإجراءات عند استقبال الـ process الجاري تصحيحها إشارة ما. فمثلاً، إذا حاول program الوصول إلى memory بـ address memory غير مصفوف (misaligned) للنوع الذي يصل إليه، فإنه يستقبل إشارة `SIGBUS` ويخرج عادةً. والسلوك الافتراضي لـ GDB عند `SIGBUS` هو أيضاً ترك الـ process تخرج. أما إذا أردت أن يفحص GDB حالة الـ program عند استقباله `SIGBUS`، فيمكنك تحديد أن يعالج GDB إشارة `SIGBUS` بصورة مختلفة باستخدام الأمر `handle` (ويعرض الأمر `info` معلومات إضافية عن كيفية معالجة GDB للإشارات التي تستقبلها العملية أثناء التصحيح):
 
 ```
 (gdb) handle SIGBUS stop    # if program gets a SIGBUS, gdb gets control
@@ -1170,7 +1170,7 @@ $ gdb ./simpleops
 (gdb) info registers
 ```
 
-### 3.5.2. Using DDD to Debug at the Assembly Level (استخدام DDD للتنقيح على مستوى لغة التجميع) {#_using_ddd_to_debug_at_the_assembly_level}
+### 3.5.2. Using DDD to Debug at the Assembly Level (استخدام DDD للتصحيح على مستوى لغة التجميع) {#_using_ddd_to_debug_at_the_assembly_level}
 
 يوفّر debugger DDD واجهة رسومية فوق debugger آخر (GDB في هذه الحالة). ويوفّر واجهة جميلة لعرض code لغة التجميع وعرض الـ registers والتقدم خلال execution instructions IA32. ولأن DDD له نوافذ منفصلة لعرض الـ code المفككة وقيم الـ registers وموجّه أوامر GDB، فكثيراً ما يكون استخدامه أسهل من GDB عند debugging على مستوى code لغة التجميع.
 
@@ -1186,7 +1186,7 @@ $ ddd ./simpleops
 
 لعرض جميع values registers الـ program في نافذة منفصلة، فعّل خيار القائمة *Status* ← *Registers*.
 
-### 3.5.3. GDB Assembly Code Debugging Commands and Examples (أوامر وأمثلة تنقيح شيفرة لغة التجميع في GDB) {#_gdb_assembly_code_debugging_commands_and_examples}
+### 3.5.3. GDB Assembly Code Debugging Commands and Examples (أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) {#_gdb_assembly_code_debugging_commands_and_examples}
 
 وفيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة للـ debug على مستوى code لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصاً خيارات التنسيق `print` و`x`):
 
@@ -1258,7 +1258,7 @@ set *(int *)0x8ff4bc10 = 44   Store 44 at address 0x8ff4bc10
 display $eax         Display value of register eax
 ```
 
-### 3.5.4. Quick Summary of Common Commands for Assembly Debugging (ملخص سريع للأوامر الشائعة لتنقيح لغة التجميع) {#_quick_summary_of_common_commands_for_assembly_debugging}
+### 3.5.4. Quick Summary of Common Commands for Assembly Debugging (ملخص سريع للأوامر الشائعة لتصحيح لغة التجميع) {#_quick_summary_of_common_commands_for_assembly_debugging}
 
 ```bash
 $ ddd ./a.out

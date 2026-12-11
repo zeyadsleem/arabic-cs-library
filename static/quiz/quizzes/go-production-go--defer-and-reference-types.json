@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/defer-and-reference-types",
-  "title": "defer والأنواع المرجعية",
+  "title": "Defer and Reference Types (defer والأنواع المرجعية)",
   "version": 1,
   "questions": [
     {

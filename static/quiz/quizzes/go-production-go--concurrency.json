@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/concurrency",
-  "title": "التزامن",
+  "title": "concurrency (التزامن)",
   "version": 1,
   "questions": [
     {

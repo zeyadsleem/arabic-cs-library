@@ -1,0 +1,967 @@
+{
+  "course": "db-design",
+  "source": "Database Design (Adrienne Watt, BCcampus OpenEd)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "aggregate function",
+      "ar": "دالة تجميعية",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "alternate key",
+      "ar": "مفتاح بديل",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Terminology Key"
+    },
+    {
+      "en": "analysis",
+      "ar": "تحليل",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "application programmer",
+      "ar": "مبرمج التطبيقات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Data redundancy"
+    },
+    {
+      "en": "application user",
+      "ar": "مستخدم التطبيق",
+      "firstPage": "chapter-1--index",
+      "firstSection": "File-based System"
+    },
+    {
+      "en": "Armstrong’s axioms",
+      "ar": "بديهيات Armstrong",
+      "firstPage": "chapter-11--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "atomic value",
+      "ar": "قيمة ذرية",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "attribute",
+      "ar": "سمة",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "Boyce-Codd normal form",
+      "ar": "صيغة بويس-كود طبيعية",
+      "firstPage": "chapter-12--index",
+      "firstSection": "Key Terms and Abbreviations"
+    },
+    {
+      "en": "bulk load",
+      "ar": "تحميل كمّي",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "business rules",
+      "ar": "قواعد الأعمال",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Database Approach"
+    },
+    {
+      "en": "candidate key",
+      "ar": "مفتاح مرشّح",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "cardinality",
+      "ar": "حدّية",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "centralized database system",
+      "ar": "نظام قاعدة بيانات مركزي",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "characteristic entities",
+      "ar": "كيانات وصفية",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "column",
+      "ar": "عمود",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Logical data independence"
+    },
+    {
+      "en": "composite attributes",
+      "ar": "سمات مركّبة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "composite key",
+      "ar": "مفتاح مركّب",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "conceptual model",
+      "ar": "نموذج مفاهيمي",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "conceptual schema",
+      "ar": "مخطط مفاهيمي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "concurrency control strategies",
+      "ar": "استراتيجيات التحكم في التزامن",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "connectivity",
+      "ar": "ترابط",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "constraints",
+      "ar": "قيود",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Integrity problems"
+    },
+    {
+      "en": "conversion function",
+      "ar": "دالة التحويل",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "cross join",
+      "ar": "دمج تقاطعي",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data element",
+      "ar": "عنصر البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data elements",
+      "ar": "عناصر البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "The meaning of data"
+    },
+    {
+      "en": "data inconsistency",
+      "ar": "عدم اتساق البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data independence",
+      "ar": "استقلالية البيانات",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "data integrity",
+      "ar": "سلامة البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data isolation",
+      "ar": "عزل البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data model",
+      "ar": "نموذج البيانات",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data modelling",
+      "ar": "نمذجة البيانات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data redundancy",
+      "ar": "تكرار البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data requirements document",
+      "ar": "وثيقة متطلبات البيانات",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data type",
+      "ar": "نوع البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "data uniqueness",
+      "ar": "وحدانية البيانات",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database administrator",
+      "ar": "مدير قاعدة البيانات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "database approach",
+      "ar": "نهج قاعدة البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database constraint",
+      "ar": "قيد قاعدة البيانات",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database logical design",
+      "ar": "تصميم منطقي لقاعدة البيانات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database management software",
+      "ar": "برمجيات إدارة قواعد البيانات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database management system",
+      "ar": "نظام إدارة قواعد البيانات",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "database physical design",
+      "ar": "تصميم مادي لقاعدة البيانات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "date function",
+      "ar": "دالة التاريخ",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "decomposition",
+      "ar": "تفكيك",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Column"
+    },
+    {
+      "en": "degree",
+      "ar": "درجة",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Degrees of Data Abstraction"
+    },
+    {
+      "en": "DELETE statement",
+      "ar": "عبارة DELETE",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "deletion anomaly",
+      "ar": "شذوذ الحذف",
+      "firstPage": "chapter-10--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "dependent",
+      "ar": "تابع",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "dependent entities",
+      "ar": "كيانات معتمدة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "derived attributes",
+      "ar": "سمات مشتقّة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "derived entities",
+      "ar": "كيانات مشتقّة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "design",
+      "ar": "تصميم",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Sharing of data and multiuser system"
+    },
+    {
+      "en": "determinant",
+      "ar": "محدِّد",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Integrity problems"
+    },
+    {
+      "en": "distributed database system",
+      "ar": "نظام قاعدة بيانات موزّع",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "domain",
+      "ar": "نطاق",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Classification Based on Data Model"
+    },
+    {
+      "en": "end user",
+      "ar": "مستخدم نهائي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "entity",
+      "ar": "كيان",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "entity integrity",
+      "ar": "سلامة الكيان",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "entity relationship data model",
+      "ar": "نموذج بيانات الكيان والعلاقة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "entity relationship diagram",
+      "ar": "مخطط الكيانات والعلاقات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "entity relationship schema",
+      "ar": "مخطط الكيان والعلاقة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "entity set",
+      "ar": "مجموعة الكيانات",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Conceptual models"
+    },
+    {
+      "en": "entity type",
+      "ar": "نوع الكيان",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "establishing requirements",
+      "ar": "تحديد المتطلبات",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "external model",
+      "ar": "نموذج خارجي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "external schema",
+      "ar": "مخطط خارجي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "field",
+      "ar": "حقل",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "file",
+      "ar": "ملف",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "file-based system",
+      "ar": "نظام الملفات",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "first normal form",
+      "ar": "صيغة طبيعية أولى",
+      "firstPage": "chapter-12--index",
+      "firstSection": "Key Terms and Abbreviations"
+    },
+    {
+      "en": "flexing",
+      "ar": "مرونة",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "foreign key",
+      "ar": "مفتاح أجنبي",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "full outer join",
+      "ar": "دمج خارجي كامل",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "functional dependency",
+      "ar": "اعتمادية دالية",
+      "firstPage": "chapter-10--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "heterogeneous distributed database system",
+      "ar": "نظام قاعدة بيانات موزّع غير متجانس",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "hierarchical model",
+      "ar": "نموذج هرمي",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "homogeneous distributed database systems",
+      "ar": "أنظمة قواعد بيانات موزّعة متجانسة",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "identifying relationship",
+      "ar": "علاقة معرِّفة",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Relation"
+    },
+    {
+      "en": "implementation",
+      "ar": "تنفيذ",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "independent entity",
+      "ar": "كيان مستقل",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Conceptual models"
+    },
+    {
+      "en": "inner join",
+      "ar": "دمج داخلي",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "INSERT statement",
+      "ar": "عبارة INSERT",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "insertion anomaly",
+      "ar": "شذوذ الإدخال",
+      "firstPage": "chapter-10--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "instance",
+      "ar": "نسخة",
+      "firstPage": "chapter-1--index",
+      "firstSection": "The meaning of data"
+    },
+    {
+      "en": "integrity constraints",
+      "ar": "قيود السلامة",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Enforcement of integrity constraints"
+    },
+    {
+      "en": "internal model",
+      "ar": "نموذج داخلي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "join",
+      "ar": "دمج",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "kernel",
+      "ar": "نواة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "key",
+      "ar": "مفتاح",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Enforcement of integrity constraints"
+    },
+    {
+      "en": "left outer join",
+      "ar": "دمج خارجي أيسر",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "logical data independence",
+      "ar": "استقلالية البيانات المنطقية",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "logical design",
+      "ar": "تصميم منطقي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "logical schema",
+      "ar": "مخطط منطقي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "maintenance",
+      "ar": "صيانة",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Integrity problems"
+    },
+    {
+      "en": "mandatory relationship",
+      "ar": "علاقة إلزامية",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "mathematical function",
+      "ar": "دالة رياضية",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "metadata",
+      "ar": "بيانات وصفية",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "multiuser database system",
+      "ar": "نظام قاعدة بيانات متعدد المستخدمين",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Support for multiple views of data"
+    },
+    {
+      "en": "multivalued attributes",
+      "ar": "سمات متعددة القيم",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Properties of a Table"
+    },
+    {
+      "en": "network model",
+      "ar": "نموذج الشبكة",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "non-identifying relationship",
+      "ar": "علاقة غير معرِّفة",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "non-normalized table",
+      "ar": "جدول غير مطبَّع",
+      "firstPage": "chapter-11--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "normalization",
+      "ar": "تطبيع",
+      "firstPage": "chapter-10--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "null",
+      "ar": "قيمة فارغة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "object-oriented data model",
+      "ar": "نموذج البيانات كائني",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "operating system",
+      "ar": "نظام التشغيل",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "optional relationship",
+      "ar": "علاقة اختيارية",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "orphan record",
+      "ar": "سجل يتيم",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "physical data independence",
+      "ar": "استقلالية البيانات المادية",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "physical model",
+      "ar": "نموذج مادي",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "read and write privileges",
+      "ar": "صلاحيات القراءة والكتابة",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "read-only access",
+      "ar": "وصول للقراءة فقط",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "record",
+      "ar": "سجل",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "recursive relationship",
+      "ar": "علاقة تعاودية",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "referential integrity",
+      "ar": "سلامة مرجعية",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "relation",
+      "ar": "علاقة",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "relational database management system",
+      "ar": "نظام إدارة قواعد البيانات العلائقية",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "relational model",
+      "ar": "نموذج علائقي",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "relationship strength",
+      "ar": "قوة العلاقة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "relationship type",
+      "ar": "نوع العلاقة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "relationships",
+      "ar": "علاقات",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "requirements gathering",
+      "ar": "جمع المتطلبات",
+      "firstPage": "chapter-9--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "right outer join",
+      "ar": "دمج خارجي أيمن",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "row",
+      "ar": "صف",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "schema",
+      "ar": "مخطط",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "second normal form",
+      "ar": "صيغة طبيعية ثانية",
+      "firstPage": "chapter-12--index",
+      "firstSection": "Key Terms and Abbreviations"
+    },
+    {
+      "en": "second-cut designs",
+      "ar": "تصاميم الجولة الثانية",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "secondary key",
+      "ar": "مفتاح ثانوي",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "SELECT statement",
+      "ar": "عبارة SELECT",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "SELECT Statement"
+    },
+    {
+      "en": "self-describing",
+      "ar": "واصف لنفسه",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "semantic rules",
+      "ar": "قواعد دلالية",
+      "firstPage": "chapter-5--index",
+      "firstSection": "Conceptual models"
+    },
+    {
+      "en": "set type",
+      "ar": "نوع المجموعة",
+      "firstPage": "chapter-4--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "simple attributes",
+      "ar": "سمات بسيطة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "single-user database system",
+      "ar": "نظام قاعدة بيانات أحادي المستخدم",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "single-valued attributes",
+      "ar": "سمات أحادية القيمة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "software development life cycle",
+      "ar": "دورة حياة تطوير البرمجيات",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "sophisticated user",
+      "ar": "مستخدم متقدّم",
+      "firstPage": "chapter-14--index",
+      "firstSection": "Sophisticated user"
+    },
+    {
+      "en": "stored attribute",
+      "ar": "سمة مخزَّنة",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "string function",
+      "ar": "دالة نصوص",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "structured query language",
+      "ar": "لغة الاستعلام بنيوية",
+      "firstPage": "chapter-7--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "system function",
+      "ar": "دالة نظام",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "table",
+      "ar": "جدول",
+      "firstPage": "chapter-1--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "ternary relationship",
+      "ar": "علاقة ثلاثية",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "testing",
+      "ar": "اختبار",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "text and image functions",
+      "ar": "دوال النصوص والصور",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "third normal form",
+      "ar": "صيغة طبيعية ثالثة",
+      "firstPage": "chapter-12--index",
+      "firstSection": "Key Terms and Abbreviations"
+    },
+    {
+      "en": "traditional models",
+      "ar": "نماذج تقليدية",
+      "firstPage": "chapter-6--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "tuple",
+      "ar": "صف",
+      "firstPage": "chapter-2--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "unary relationship",
+      "ar": "علاقة أحادية",
+      "firstPage": "chapter-8--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "Union",
+      "ar": "اتحاد",
+      "firstPage": "chapter-11--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "update anomaly",
+      "ar": "شذوذ التحديث",
+      "firstPage": "chapter-10--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "UPDATE statement",
+      "ar": "عبارة UPDATE",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "SELECT Statement"
+    },
+    {
+      "en": "view",
+      "ar": "عرض",
+      "firstPage": "chapter-3--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "waterfall model",
+      "ar": "نموذج شلالي",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "waterfall process",
+      "ar": "عملية الشلال",
+      "firstPage": "chapter-13--index",
+      "firstSection": "Key Terms"
+    },
+    {
+      "en": "wildcard",
+      "ar": "محرف بديل",
+      "firstPage": "chapter-sql-dml--index",
+      "firstSection": "Using wildcards in the LIKE clause"
+    }
+  ]
+}

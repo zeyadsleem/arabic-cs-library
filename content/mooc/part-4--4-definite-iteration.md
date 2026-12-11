@@ -1,5 +1,5 @@
 ---
-title: "التكرار المحدَّد"
+title: "Definite Iteration (التكرار المحدَّد)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4/4-definite-iteration"
 ---

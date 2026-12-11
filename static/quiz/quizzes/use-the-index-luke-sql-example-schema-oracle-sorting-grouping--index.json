@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-oracle-sorting-grouping/index",
-  "title": "Oracle Example Scripts for “Sorting and Grouping” (سكربتات أمثلة Oracle لـ«الترتيب والتجميع»)",
+  "title": "Oracle Example Scripts for “Sorting and Grouping” (سكربتات أمثلة Oracle لـ«الفرز والتجميع»)",
   "version": 1,
   "questions": [
     {
@@ -9,7 +9,7 @@
       "difficulty": 2,
       "prompt": "ما الذي يحتويه هذا القسم؟",
       "options": [
-        "شيفرة `create` و`insert` وPL/SQL لأمثلة فصل الترتيب والتجميع في Oracle",
+        "شيفرة `create` و`insert` وPL/SQL لأمثلة فصل الفرز والتجميع في Oracle",
         "إعدادات خادم Oracle",
         "شرحًا نظريًّا للتجميع",
         "أمثلة فصل النتائج الجزئية في Oracle كاملة دون غيرها من الفصول له"
@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.»"
+      "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة» فصل الفرز والتجميع في قاعدة بيانات Oracle 11gR2."
     }
   ]
 }

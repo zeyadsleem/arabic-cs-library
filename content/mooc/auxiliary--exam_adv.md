@@ -1,5 +1,5 @@
 ---
-title: "اختبار الدورة المتقدمة في البرمجة 15.08."
+title: "Exam Adv (اختبار الدورة المتقدمة في البرمجة 15.08.)"
 lang: ar
 source: "https://programming-26.mooc.fi/exam-adv"
 ---

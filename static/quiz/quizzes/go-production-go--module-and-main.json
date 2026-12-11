@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/module-and-main",
-  "title": "ملف go.mod وملف main.go",
+  "title": "go.mod and main.go (ملف go.mod وملف main.go)",
   "version": 1,
   "questions": [
     {

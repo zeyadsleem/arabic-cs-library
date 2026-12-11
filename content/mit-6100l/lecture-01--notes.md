@@ -70,7 +70,7 @@ title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى 
 
 - حل المسائل باستخدام الـ computation.
 - **programming language (لغة البرمجة)** Python.
-- **modular programs (تنظيم البرامج المعيارية)**.
+- **modular programs (البرامج المعيارية)**.
 - بعض **algorithms (الخوارزميات)** البسيطة والمهمّة.
 - **algorithmic complexity (تعقيد الخوارزمية)**.
 

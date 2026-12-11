@@ -17,7 +17,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "كائن متحرك: «تحتوي اللعبة على sprite (كائن متحرك) يستطيع اللاعب تحريكه بطريقة ما»"
+      "explanation": "كائن متحرك: «تحتوي اللعبة على **sprite (كائن رسومي)** يستطيع اللاعب تحريكه بطريقة ما»"
     },
     {
       "id": "/book/mooc/part-14/4-your-own-game//only-template-images",

@@ -1,5 +1,5 @@
 ---
-title: "الجمل الشرطية"
+title: "Conditional Statements (الجمل الشرطية)"
 ---
 
 > **أهداف التعلّم**

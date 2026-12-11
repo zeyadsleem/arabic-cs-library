@@ -1,5 +1,5 @@
 ---
-title: "المزيد عن الحلقات"
+title: "More Loops (المزيد عن الحلقات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-3/3-more-loops"
 ---

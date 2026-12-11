@@ -224,7 +224,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [W15] «You can't have your cake and eat it» لمؤلفين مجهولين. ويكيبيديا (حتى ديسمبر 2015). http://en.wikipedia.org/wiki/You can't have your cake and eat it. وأفضل ما في هذه الصفحة قراءة كل التعابير المشابهة في اللغات الأخرى. ففي التاميلية لا يمكنك أن «تحتفظ بالشارب وتشرب الحساء».
 
-## Homework (Simulation) (الواجبات المنزلية: محاكاة)
+## Homework (Simulation) (الواجب: محاكاة)
 
 يتيح لك هذا الـ program، scheduler.py، أن ترى كيف تؤدّي المجدولات المختلفة تحت metrics الـ scheduling كـ response time و turnaround time وزمن الانتظار الكلي. راجع ملف README للتفاصيل.
 

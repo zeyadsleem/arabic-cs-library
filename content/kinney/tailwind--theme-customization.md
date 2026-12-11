@@ -344,7 +344,7 @@ source: "https://stevekinney.com/courses/tailwind/theme-customization"
 
 ### Building Complex Components (بناء مكوّنات معقّدة)
 
-لنبنِ بطاقة لوحة تحكّم شاملة باستخدام نظام التصميم لدينا:
+لنبنِ بطاقة لوحة تحكم شاملة باستخدام نظام التصميم لدينا:
 
 *بناء مكوّنات معقّدة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/dffbec5e8d57d180e01784ceedde6ea387ad5137c6efd493b938c497bdeabeb8.html)*
 

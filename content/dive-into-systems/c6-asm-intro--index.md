@@ -14,7 +14,7 @@ source: https://diveintosystems.org/book/C6-asm_intro/index.html
 
 -سيباستيان، على الأرجح
 
-قبل اختراع **compiler (المترجم)** في الأيام الأولى للحوسبة، كان كثير من المبرمجين يكتبون برامجهم بلغة **assembly language (التجميع)**، التي تحدّد مباشرة مجموعة الـ **instructions (التعليمات)** التي يتبعها الحاسوب أثناء التنفيذ. والـ assembly language هي أقرب ما يصل إليه المبرمج إلى البرمجة على مستوى الآلة من دون كتابة الشيفرة مباشرة بالآحاد والأصفار، وهي صورة مقروءة من **machine code (شيفرة الآلة)**. ولكتابة شيفرة assembly فعّالة، يجب على المبرمجين أن يفهموا فهمًا دقيقًا طريقة عمل معمارية الآلة الأساسية.
+قبل اختراع **compiler (المصرّف)** في الأيام الأولى للحوسبة، كان كثير من المبرمجين يكتبون برامجهم بلغة **assembly language (التجميع)**، التي تحدّد مباشرة مجموعة الـ **instructions (التعليمات)** التي يتبعها الحاسوب أثناء التنفيذ. والـ assembly language هي أقرب ما يصل إليه المبرمج إلى البرمجة على مستوى الآلة من دون كتابة الشيفرة مباشرة بالآحاد والأصفار، وهي صورة مقروءة من **machine code (شيفرة الآلة)**. ولكتابة شيفرة assembly فعّالة، يجب على المبرمجين أن يفهموا فهمًا دقيقًا طريقة عمل معمارية الآلة الأساسية.
 
 غيّر اختراع الـ compiler جذريًا الطريقة التي يكتب بها المبرمجون الشيفرة. فالـ compiler يترجم لغة برمجة مقروءة بشريًا (تُكتب عادةً باستخدام كلمات إنجليزية) إلى لغة يفهمها الحاسوب (أي الـ machine code). ويترجم الـ compilers الشيفرة المقروءة بشريًا إلى الـ machine code بالاستناد إلى قواعد لغة البرمجة ومواصفات نظام التشغيل ومجموعة تعليمات الآلة، ويوفّرون قدرًا من اكتشاف الأخطاء وفحص الأنواع أثناء ذلك. وتنتج معظم الـ compilers الحديثة شيفرة assembly لا تقل كفاءة عن شيفرة الـ assembly المكتوبة يدويًا في الأزمنة الغابرة.
 
@@ -76,7 +76,7 @@ x is: 42
 
 ### What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)
 
-تغطي الفصول الثلاثة التالية ثلاث صور مختلفة من الـ assembly. يغطي [الفصل 7](https://diveintosystems.org/book/C7-x86_64/index.html#_x64_assembly_chapter) و[الفصل 8](https://diveintosystems.org/book/C8-IA32/index.html#_IA32_assembly_chapter) معماريتي x86_64 وصورتها الأقدم IA32. ويغطي [الفصل 9](https://diveintosystems.org/book/C9-ARM64/index.html#_a64_assembly_chapter) الـ ARMv8-A assembly، وهي **ISA (بنية مجموعة التعليمات)** الموجودة في معظم أجهزة ARM الحديثة، بما فيها الحواسيب أحادية اللوحة مثل Raspberry Pi. ويحتوي [الفصل 10](https://diveintosystems.org/book/C10-asm_takeaways/index.html#_assembly_summary) على ملخص وبعض الخلاصات الأساسية لتعلّم الـ assembly.
+تغطي الفصول الثلاثة التالية ثلاث صور مختلفة من الـ assembly. يغطي [الفصل 7](https://diveintosystems.org/book/C7-x86_64/index.html#_x64_assembly_chapter) و[الفصل 8](https://diveintosystems.org/book/C8-IA32/index.html#_IA32_assembly_chapter) معماريتي x86_64 وصورتها الأقدم IA32. ويغطي [الفصل 9](https://diveintosystems.org/book/C9-ARM64/index.html#_a64_assembly_chapter) الـ ARMv8-A assembly، وهي **ISA (معمارية مجموعة التعليمات)** الموجودة في معظم أجهزة ARM الحديثة، بما فيها الحواسيب أحادية اللوحة مثل Raspberry Pi. ويحتوي [الفصل 10](https://diveintosystems.org/book/C10-asm_takeaways/index.html#_assembly_summary) على ملخص وبعض الخلاصات الأساسية لتعلّم الـ assembly.
 
 وكل صورة من صور الـ assembly هذه تنفّذ instruction set architecture (ISA) مختلفة. وتذكّر أن [ISA](https://diveintosystems.org/book/C5-Arch/index.html#_what_von_neumann_knew_computer_architecture) تحدّد مجموعة الـ instructions وترميزها الثنائي، ومجموعة **CPU registers (سجلات وحدة المعالجة المركزية)**، وآثار تنفيذ التعليمات على حالة المعالج والذاكرة.
 

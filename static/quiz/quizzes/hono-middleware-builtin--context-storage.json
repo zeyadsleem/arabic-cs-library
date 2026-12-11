@@ -65,7 +65,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«على Cloudflare Workers، يمكنك الوصول إلى الروابط (bindings) خارج المعالج (handler)»، فيُكتب getContext<Env>().env.KV.put في دالة عادية."
+      "explanation": "«على Cloudflare Workers، يمكنك الوصول إلى الارتباطات (bindings) خارج المعالج (handler)»، فيُكتب getContext<Env>().env.KV.put في دالة عادية."
     }
   ]
 }

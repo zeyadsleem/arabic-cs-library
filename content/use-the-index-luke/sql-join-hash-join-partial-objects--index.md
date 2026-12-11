@@ -22,7 +22,7 @@ SELECT *
  WHERE s.sale_date > trunc(sysdate) - INTERVAL '6' MONTH
 ```
 
-مرشّح `SALE_DATE` هو جملة `where` المستقلة الوحيدة — أي إنه يشير إلى جدول واحد فقط ولا ينتمي إلى **join predicates (مُسندات الربط)**.
+مرشّح `SALE_DATE` هو بند `where` المستقل الوحيد — أي إنه يشير إلى جدول واحد فقط ولا ينتمي إلى **join predicates (مُسندات الربط)**.
 
 Db2 (LUW)
 
@@ -166,7 +166,7 @@ SELECT s.sale_date, s.eur_value
 
 اختر أعمدة أقل لتحسين أداء الربط بالتجزئة.
 
-ومع أن إزالة بضعة أعمدة من عبارة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية (ORM). فدعم ما يسمى **partial objects (الكائنات الجزئية)** نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط `FetchType.LAZY` في تعليمة `@Basic`، ويمكن تطبيقه على مستوى الخاصية:
+ومع أن إزالة بضعة أعمدة من جملة SQL تبدو بسيطة للوهلة الأولى، فهي تحدٍّ حقيقي عند استخدام أداة ربط كائنية-علائقية (ORM). فدعم ما يسمى **partial objects (الكائنات الجزئية)** نادر جداً. وتعرض الأمثلة التالية بعض الإمكانات.Java يعرّف JPA النمط `FetchType.LAZY` في تعليمة `@Basic`، ويمكن تطبيقه على مستوى الخاصية:
 
 ```
 @Column(name="junk")
@@ -182,7 +182,7 @@ private String junk;
 
 ويطبّق Hibernate 3.6 الجلب الكسول للخصائص عبر [تجهيز شيفرة البايت في زمن الترجمة](https://docs.hibernate.org/orm/6.2/userguide/html_single/#BytecodeEnhancement-lazy-loading). ويضيف التجهيز شيفرة إضافية إلى الأصناف المترجمة لا تجلب خصائص `LAZY` إلا عند الوصول إليها. والنهج شفاف تماماً للتطبيق لكنه يفتح الباب لبُعد جديد من [مشكلات N+1](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index): استعلام `select` واحد لكل سجل *وخاصية*. وهذا خطير بوجه خاص لأن JPA لا يقدم تحكماً في زمن التشغيل للجلب الحريص عند الحاجة.
 
-وتحل لغة الاستعلام الأصلية لـHibernate، أي HQL، المشكلة بجملة `FETCH ALL PROPERTIES` (انظر [`FewerColumnsInstrumentedHibernate.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
+وتحل لغة الاستعلام الأصلية لـHibernate، أي HQL، المشكلة ببند `FETCH ALL PROPERTIES` (انظر [`FewerColumnsInstrumentedHibernate.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
 
 ```sql
 select s from Sales s FETCH ALL PROPERTIES
@@ -190,7 +190,7 @@ select s from Sales s FETCH ALL PROPERTIES
  where s.saleDate >:dt
 ```
 
-تُجبر جملة `FETCH ALL PROPERTIES` Hibernate على جلب الكيان جلباً حريصاً — حتى عند استخدام شيفرة مجهَّزة وتعليمة `LAZY`.
+يُجبر بند `FETCH ALL PROPERTIES` Hibernate على جلب الكيان جلباً حريصاً — حتى عند استخدام شيفرة مجهَّزة وتعليمة `LAZY`.
 
 وثمة خيار آخر لتحميل أعمدة مختارة فقط وهو استخدام **DTOs (كائنات نقل البيانات)** بدلاً من الكيانات. وتعمل هذه الطريقة بالطريقة نفسها في HQL وJPQL؛ أي تهيئ كائناً في الاستعلام (عينة [`FewerColumnsJPA.java`](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)):
 
@@ -248,7 +248,7 @@ my @sales =
 
 ولا يمكن تحميل أعمدة مختارة فقط من الجدول الجذري — `SalesHead` في هذه الحالة.
 
-ويولّد DBIx::Class 0.08192 عبارة SQL التالية: فهو يجلب جميع الأعمدة من جدول `SALES` والخصائص المختارة من `EMPLOYEES`:
+ويولّد DBIx::Class 0.08192 جملة SQL التالية: فهو يجلب جميع الأعمدة من جدول `SALES` والخصائص المختارة من `EMPLOYEES`:
 
 ```sql
 SELECT me.sale_id,
@@ -280,7 +280,7 @@ $qb->select('partial s.{sale_id, sale_date, eur_value},'
    ->setParameter('dt', $dt, Type::DATETIME);
 ```
 
-تحتوي عبارة SQL المولَّدة الأعمدة المطلوبة، ومرة أخرى `SUBSIDIARY_ID` و`EMPLOYEE_ID` من جدول `SALES`.
+تحتوي جملة SQL المولَّدة الأعمدة المطلوبة، ومرة أخرى `SUBSIDIARY_ID` و`EMPLOYEE_ID` من جدول `SALES`.
 
 ```sql
 SELECT s0_.sale_id       AS sale_id0,
@@ -315,4 +315,4 @@ SELECT s0_.sale_id       AS sale_id0,
 #### Links (روابط)
 
 - [عينات Java وPerl وPHP الكاملة [ZIP]](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)
-- [عبارات `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)
+- [جمل `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)

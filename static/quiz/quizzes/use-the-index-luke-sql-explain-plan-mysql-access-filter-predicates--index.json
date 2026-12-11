@@ -17,13 +17,13 @@
       "answer": [
         "1"
       ],
-      "explanation": "مُسند ترشيح الفهرس ظهر في MySQL 5.6، ويُعرَض في عمود Extra بالعبارة Using index condition، ويُطبَّق أثناء اجتياز العقد الورقية فقط."
+      "explanation": "مُسند ترشيح الفهرس ظهر في MySQL 5.6، ويُعرَض في عمود Extra بالجملة Using index condition، ويُطبَّق أثناء اجتياز العقد الورقية فقط."
     },
     {
       "id": "mysql-three",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "كم طريقة تستخدمها MySQL لتقييم جمل `where`؟",
+      "prompt": "كم طريقة تستخدمها MySQL لتقييم بنود `where`؟",
       "options": [
         "أربع طرق",
         "طريقة واحدة",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم جمل `where` (المُسندات):»"
+      "explanation": "«تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم بنود `where` (المُسندات):»"
     }
   ]
 }

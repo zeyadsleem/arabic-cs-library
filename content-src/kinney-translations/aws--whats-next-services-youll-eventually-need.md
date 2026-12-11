@@ -129,7 +129,7 @@ title: "What's Next: Services You'll Eventually Need (ما التالي: خدم�
 
 - احذف إنذارات CloudWatch. راجع [الحل: إعداد إنذارات لدوال Lambda](https://stevekinney.com/courses/aws/cloudwatch-alarms-solution).
 - ألغِ الاشتراك في موضوع SNS واحذفه. راجع ملف الحل نفسه.
-- احذف لوحة معلومات CloudWatch. راجع [مقاييس CloudWatch ولوحات المعلومات](https://stevekinney.com/courses/aws/cloudwatch-metrics-and-dashboards).
+- احذف لوحة تحكم CloudWatch. راجع [مقاييس CloudWatch ولوحات المعلومات](https://stevekinney.com/courses/aws/cloudwatch-metrics-and-dashboards).
 
 **S3**
 

@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/figma/generating-an-icon-library"
 
 1. سنتصفّح [Lucide](https://lucide.dev/) ونختار بعض الأيقونات التي نريد استخدامها.
 2. سننشئ مكوّن **Icon** في Figma.
-3. سنجعل كل أيقونة نمطًا بديلًا من ذلك **component (المكوّن)**.
+3. سنجعل كل أيقونة مُبدّلًا من ذلك **component (المكوّن)**.
 
 ## Bringing an icon into Figma (إحضار أيقونة إلى Figma)
 

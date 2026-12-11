@@ -270,7 +270,7 @@ html[dir='ltr'] .press-header__rule {
 }
 
 .stat span {
-  font-size: var(--text-xs);
+  font-size: var(--text-s);
   color: var(--ink-3);
 }
 
@@ -420,8 +420,15 @@ html[dir='ltr'] .press-header__rule {
   text-decoration: none;
 }
 
+/* The English title is a Latin run inside an RTL card. It carries its own LTR
+   base direction so the ellipsis falls at the end of the English text instead
+   of eating its beginning, and it shrink-wraps so it still sits at the card's
+   inline start the way the Arabic title under it does. */
 .book-card__en {
+  align-self: flex-start;
+  max-width: 100%;
   overflow: hidden;
+  direction: ltr;
   color: var(--ink-3);
   font-family: var(--font-mono);
   font-size: var(--text-3xs);
@@ -1202,10 +1209,21 @@ html[dir='ltr'] .press-header__rule {
 
 .reader-content table {
   display: block;
+  min-width: 100%;
   max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
+}
+
+/* A table cell keeps its words whole: no break inside a token, and a floor
+   width under every column. On a phone the table then scrolls sideways
+   instead of squeezing a column until "USING" reads "USI/NG". */
+.reader-content th,
+.reader-content td {
+  min-width: 4.5rem;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .reader-content blockquote {
@@ -1915,6 +1933,44 @@ html[dir='ltr'] .press-header__rule {
   }
 }
 
+/* ==========================================================================
+   Scroll edges
+   A sideways scroller that clips silently looks broken: the reader sees a word
+   cut in half and no sign there is more. scroll-edges.js puts these classes on
+   the element when the real overflow says there is something behind that edge,
+   so the fade only appears when it is true and flips as the reader scrolls.
+   ========================================================================== */
+
+html[dir='rtl'] .scroll-edge--more-start,
+html[dir='ltr'] .scroll-edge--more-end {
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
+}
+
+html[dir='rtl'] .scroll-edge--more-end,
+html[dir='ltr'] .scroll-edge--more-start {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+}
+
+html[dir='rtl'] .scroll-edge--more-start.scroll-edge--more-end,
+html[dir='ltr'] .scroll-edge--more-start.scroll-edge--more-end {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 2.5rem,
+    #000 calc(100% - 2.5rem),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 2.5rem,
+    #000 calc(100% - 2.5rem),
+    transparent 100%
+  );
+}
+
 @media (max-width: 48rem) {
   :root {
     --header-h: 3.5rem;
@@ -1954,12 +2010,22 @@ html[dir='ltr'] .press-header__rule {
   }
 
   /* On phones the filters scroll sideways instead of stacking into three
-     ragged rows, and the chip counts carry the number the total would show. */
+     ragged rows, and the chip counts carry the number the total would show.
+     The edge that still has controls behind it fades, so a chip that runs past
+     the window reads as "more to scroll" rather than as a broken control. */
   .catalogue__bar {
     flex-wrap: nowrap;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
+    scroll-padding-inline: var(--space-4);
+    padding-inline: var(--space-1);
+    margin-inline: calc(-1 * var(--space-1));
+    scroll-snap-type: x proximity;
+  }
+
+  .catalogue__bar > * {
+    scroll-snap-align: start;
   }
 
   .catalogue__bar::-webkit-scrollbar {

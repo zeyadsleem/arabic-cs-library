@@ -6,7 +6,7 @@
       "titleAr": "برمجة Go الاحترافية من الصفر",
       "sections": [
         {
-          "slug": "introduction",
+          "slug": "index",
           "title": "Series introduction (مقدمة السلسلة ومنهج التعلّم)",
           "order": 0
         },
@@ -32,12 +32,12 @@
         },
         {
           "slug": "module-and-main",
-          "title": "go.mod file (ملف go.mod وملف main.go)",
+          "title": "go.mod and main.go (ملف go.mod وملف main.go)",
           "order": 5
         },
         {
           "slug": "build-packages-functions",
-          "title": "UTF - 8 (البناء والحزم والدوال)",
+          "title": "Build, Packages and Functions (البناء والحزم والدوال)",
           "order": 6
         },
         {
@@ -47,17 +47,17 @@
         },
         {
           "slug": "control-flow",
-          "title": "loops (الحلقات والشروط والمفاتيح)",
+          "title": "Loops, Conditions and Switch (الحلقات والشروط والمفاتيح)",
           "order": 8
         },
         {
           "slug": "defer-and-reference-types",
-          "title": "defer (defer والأنواع المرجعية)",
+          "title": "Defer and Reference Types (defer والأنواع المرجعية)",
           "order": 9
         },
         {
           "slug": "structs-and-arrays",
-          "title": "struct (البنى والمصفوفات)",
+          "title": "Structs and Arrays (البنى والمصفوفات)",
           "order": 10
         },
         {
@@ -67,12 +67,12 @@
         },
         {
           "slug": "range-and-maps",
-          "title": "loop over slices (ranges) (المرور على القطاعات والقوائم)",
+          "title": "Ranges, Slices and Maps (المرور على القطاعات والقوائم)",
           "order": 12
         },
         {
           "slug": "closures-and-methods",
-          "title": "anonymous functions (الدوال المجهولة والإغلاقات والطرائق)",
+          "title": "Anonymous Functions, Closures and Methods (الدوال المجهولة والإغلاقات والطرائق)",
           "order": 13
         },
         {
@@ -82,7 +82,7 @@
         },
         {
           "slug": "generics",
-          "title": "generics (الأجناس (Generics))",
+          "title": "Generics (الأجناس)",
           "order": 15
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "slug": "spec-types-and-channels",
-          "title": "Maps and channels (تطابق الأنواع والقنوات)",
+          "title": "Type Identity and Channels (تطابق الأنواع والقنوات)",
           "order": 19
         },
         {
@@ -112,7 +112,7 @@
         },
         {
           "slug": "spec-expressions",
-          "title": "Selectors and expressions (التعبيرات والجمل)",
+          "title": "Selectors and Statements (التعبيرات والجمل)",
           "order": 21
         },
         {
@@ -122,7 +122,7 @@
         },
         {
           "slug": "effective-control-flow",
-          "title": "Semicolon insertion rules (بنى التحكّم في Go الفعّالة)",
+          "title": "Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)",
           "order": 23
         },
         {
@@ -132,17 +132,17 @@
         },
         {
           "slug": "effective-methods-concurrency",
-          "title": "Initialization and init (التهيئة والطرائق والتزامن)",
+          "title": "Initialization, Methods and Concurrency (التهيئة والطرائق والتزامن)",
           "order": 25
         },
         {
           "slug": "openapi",
-          "title": "Introduction (OpenAPI وتوليد التوثيق)",
+          "title": "OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)",
           "order": 26
         },
         {
           "slug": "interfaces-and-concurrency",
-          "title": "When to use interfaces (الواجهات والتزامن: متى تحتاجهما فعلًا)",
+          "title": "When You Need Interfaces and Concurrency (الواجهات والتزامن: متى تحتاجهما فعلًا)",
           "order": 27
         },
         {
@@ -162,22 +162,22 @@
         },
         {
           "slug": "boilerplate-overview",
-          "title": "Project goal and overview (مشروع القالب: الخطة والحزم)",
+          "title": "Boilerplate Project: Goal and Packages (مشروع القالب: الخطة والحزم)",
           "order": 31
         },
         {
           "slug": "project-setup",
-          "title": "Project structure and monorepo (إعداد المستودع وبنية المجلدات)",
+          "title": "Project Setup and Folder Structure (إعداد المستودع وبنية المجلدات)",
           "order": 32
         },
         {
           "slug": "database-and-errors",
-          "title": "Database and migration logic (الإعدادات وقاعدة البيانات والتسجيل)",
+          "title": "Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)",
           "order": 33
         },
         {
           "slug": "tracing-jobs-email",
-          "title": "Tracing and middleware setup (التتبّع والاتصال بقاعدة البيانات والترحيلات)",
+          "title": "Tracing, Database Connection and Migrations (التتبّع والاتصال بقاعدة البيانات والترحيلات)",
           "order": 34
         },
         {

@@ -8,9 +8,9 @@ source: https://hono.dev/docs/middleware/builtin/csrf
 lang: ar
 ---
 
-يحمي هذا الوسيط (middleware) من هجمات CSRF عبر التحقق من كلٍ من `Origin` الترويسة و `Sec-Fetch-Site` الترويسة (header). يُسمح بالطلب إذا مرّ أيٌّ من التحققين.
+تحمي هذه البرمجية الوسيطة (middleware) من هجمات CSRF عبر التحقق من كلٍّ من `Origin` الترويسة و `Sec-Fetch-Site` الترويسة (header). يُسمح بالطلب إذا مرّ أيٌّ من التحققين.
 
-يتحقّق الوسيط فقط من الطلبات التي:
+تتحقّق البرمجية الوسيطة فقط من الطلبات التي:
 
 - استخدام طرق HTTP غير الآمنة (ليس GET أو HEAD أو OPTIONS)
 - لها أنواع محتوى يمكن إرسالها عبر نماذج HTML (`application/x-www-form-urlencoded`, `multipart/form-data`، أو `text/plain`)
@@ -95,7 +95,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `secFetchSite`: `string` | `string[]` | `Function`
 
-حدد قيم رأس Sec-Fetch-Site المسموح بها للحماية من CSRF باستخدام [`Fetch Metadata`](https://web.dev/articles/fetch-metadata).
+حدد قيم ترويسة Sec-Fetch-Site المسموح بها للحماية من CSRF باستخدام [`Fetch Metadata`](https://web.dev/articles/fetch-metadata).
 
 - **`string`**: قيمة واحدة مسموح بها (مثل، `'same-origin'`)
 - **`string[]`**: مصفوفة القيم المسموح بها (مثل، `['same-origin', 'none']`)

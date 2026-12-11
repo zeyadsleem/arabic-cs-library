@@ -1,5 +1,5 @@
 ---
-title: "تقنيات pygame إضافية"
+title: "More Pygame Techniques (تقنيات pygame إضافية)"
 ---
 
 > **أهداف التعلّم**

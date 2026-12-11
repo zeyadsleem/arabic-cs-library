@@ -1,0 +1,176 @@
+المراجع	References
+القنوات	Channels
+ما هو القالب ولماذا نبنيه	What the boilerplate is, and why we build it
+الحزم المختارة ولماذا	The packages we picked, and why
+المنطق وراء كل اختيار	The reasoning behind each choice
+ما ستخرج به	What you will come away with
+لماذا كُتبت التحية بالصينية	Why the greeting is written in Chinese
+أسماء الحزم وما يُرى منها	Package names, and what is visible from them
+بنية الدالة	Function structure
+إرجاع أكثر من قيمة	Returning more than one value
+الدوال قيم	Functions are values
+الإغلاق	Closures
+الطرائق	Methods
+المستقبِل: قيمة أم مؤشر	The receiver: value or pointer
+إغلاق القناة والمرور عليها	Closing a channel and ranging over it
+المزامنة التقليدية	Conventional synchronisation
+أخطاء التزامن لا تختفي	Concurrency bugs do not go away
+حلقة واحدة تكفي	One loop is enough
+الشروط، ونطاق صغير مفيد	Conditions, and a small scope that helps
+في مشروع حقيقي	In a real project
+الإعدادات: ما يُفرَض وما يُختار	Configuration: what is imposed and what is chosen
+مجمّع الاتصالات	The connection pool
+التسجيل والرصد في ملف واحد	Logging and observability in one file
+مسجّل التطبيق	The application logger
+مسجّل لقاعدة البيانات	A logger for the database
+الأخطاء والوسطاء	Errors and middleware
+ما يفعله defer فعلًا	What defer actually does
+لماذا نحتاجه	Why we need it
+الأنواع المرجعية والمؤشرات	Reference types and pointers
+ابدأ من صفحة go.dev	Start from the go.dev page
+المزايا الخمس التي يعرضها التوثيق	The five benefits the documentation lists
+ما بعد الصفحة الأولى	Beyond the first page
+الأسماء: تفصيل أخير	Names: a final detail
+الفاصلة المنقوطة والقوس	The semicolon and the brace
+معالجة الأخطاء أولًا، ثم المسار السعيد	Errors first, then the happy path
+إعادة التصريح والإسناد	Redeclaration and assignment
+الحلقات والمفاتيح	Loops and keys
+لماذا تُعيد Go أكثر من قيمة	Why Go returns more than one value
+قيم الإرجاع المسمّاة	Named return values
+التخصيص: new وmake	Allocation: new and make
+البانِي (constructor)	The constructor
+الطباعة	Printing
+ترتيب التهيئة	Initialisation order
+المعرّف الفارغ	The blank identifier
+فحص الواجهة وقت الترجمة	Checking an interface at compile time
+التضمين بدل الوراثة	Embedding instead of inheritance
+القنوات كقيم	Channels as values
+ما هذه الوثيقة ولماذا	What this document is, and why
+التنسيق ليس نقاشًا	Formatting is not a debate
+التعليقات	Comments
+الأسماء	Names
+معالجة الأخطاء: الثمن المعلن	Error handling: the declared cost
+بنية المشروع: أسبوعان من البحث بلا نتيجة	Project layout: two weeks of searching, nothing to show
+لماذا البنية المسطّحة	Why the flat layout
+ما لا يجب فعله	What not to do
+المشكلة التي جاءت الأجناس لحلّها	The problem generics came to solve
+معاملات النوع	Type parameters
+الاستدلال	Inference
+القيود	Constraints
+متى تستخدمها	When to use it
+ضغط «الشيفرة الاصطلاحية»	Squeezing the boilerplate
+أين تكون الواجهات ضرورية	Where interfaces are necessary
+التزامن: ما لا تحتاج أن تقلق منه	Concurrency: what you need not worry about
+الخبر المطمئن: خادمك متزامن أصلًا	The reassuring part: your server is already concurrent
+الاستخدام الواقعي الأول	The first realistic use
+متى تتعلّم الباقي	When to learn the rest
+الواجهة عقد سلوك	An interface is a behavioural contract
+التحقيق ضمني	Satisfaction is implicit
+مستقبِل القيمة ومستقبِل المؤشر	Value receivers and pointer receivers
+الواجهة حاوية	An interface is a container
+الواجهة الفارغة وany	The empty interface and any
+تأكيد النوع	Type assertion
+لماذا تكثر الواجهات في Go	Why interfaces are everywhere in Go
+مفاتيح النوع	Type switches
+واجهة error	The error interface
+ما هذه السلسلة	What this series is
+ثلاث خطوات	Three steps
+لماذا القراءة قبل الكتابة	Why read before writing
+خريطة ما بعد هذه الحلقة	The map beyond this episode
+الترتيب الذي يقترحه الفيديو	The order the video suggests
+لماذا يأتي دليل الأسلوب قبل الشيفرة	Why the style guide comes before code
+ثم اقرأ شيفرة حقيقية	Then read real code
+كيف تدرس مشروعًا مفتوح المصدر	How to study an open-source project
+خطّ أنابيب الطلب	The request pipeline
+التحقق كجزء من النوع	Validation as part of the type
+تركيب المسارات	Route composition
+الإغلاق اللطيف	Graceful shutdown
+أول تشغيل	The first run
+ملف go.mod	The go.mod file
+تنفيذي أم مكتبة	An executable or a library
+تشريح main.go	Anatomy of main.go
+لماذا هذه البنية	Why this layout
+العقبة الأولى	The first obstacle
+المشكلة في Go	The problem in Go
+حلّه: مخطط واحد في مستودع واحد	The fix: one schema in one repository
+تقديم الملف من Go	Serving the file from Go
+لمن يصلح هذا	Who this is for
+جدل يومي	A daily argument
+لماذا ORM في Go متعب	Why ORMs are tiring in Go
+الفرق عن TypeScript وPython	The difference from TypeScript and Python
+الشكل الذي يفضّله	The shape it prefers
+الحجة القديمة لم تعد قائمة	The old argument no longer holds
+القرار العملي	The practical decision
+ما الذي يفعله هذا الفيديو فعلًا	What this video actually does
+لا يكتب المدرّب الشيفرة أمامك	The instructor does not write code in front of you
+من المفهوم إلى المشروع في ثوانٍ	From concept to project in seconds
+كيف تتابع السلسلة	How to follow the series
+من مجلد فارغ	From an empty folder
+طبقة الجذر	The root layer
+طبقة الـ backend	The backend layer
+تهيئة وحدة Go	Initialising the Go module
+ما يُثبَّت الآن وما يُؤجَّل	What is installed now and what waits
+القوائم (maps)	Maps
+الحذف، وسؤال «هل المفتاح موجود؟»	Deletion, and the question of whether the key is there
+المرور على القائمة	Ranging over a map
+متى قائمة ومتى بنية	When a map and when a struct
+بنية واحدة تحمل كل شيء	One struct that carries everything
+تشغيل الخادم وإيقافه	Starting and stopping the server
+وسيط معرّف الطلب	The request-id middleware
+وسيط المصادقة	The authentication middleware
+إطار المهام القابل للتوسّع	A task framework that scales
+القطاع يشير ولا يملك	A slice points, it does not own
+صياغة القطاع	Declaring a slice
+الطول والسعة	Length and capacity
+في المشاريع الحقيقية	In real projects
+من القيم إلى التعبيرات	From values to expressions
+المحدِّد (selector)	The selector
+الفهرسة والتقطيع	Indexing and slicing
+تأكيد النوع والنداء	Type assertion and invocation
+المعاملات	Transactions
+التحويلات	Conversions
+تفاصيل تمنع أخطاء صامتة	Details that prevent silent errors
+ما هي المواصفة	What the specification is
+الشيفرة المصدرية	Source code
+الرموز والفواصل المنقوطة	Tokens and semicolons
+القيم الحرفية	Literals
+الثوابت والمتغيّرات	Constants and variables
+الكتل	Blocks
+التصريح	Declarations
+المعرّفات المعرَّفة مسبقًا	Predeclared identifiers
+التصدير	Exporting
+الثوابت وiota	Constants and iota
+تعريف النوع والاسم المستعار	Type definitions and aliases
+النوع في المواصفة	Types in the specification
+الأنواع البدائية	Primitive types
+الأنواع المركّبة	Composite types
+الواجهات وأطقم الأنواع	Interfaces and type sets
+لماذا هذا كله مهم	Why all of this matters
+القوائم في المواصفة	Maps in the specification
+تطابق الأنواع	Type identity
+قابلية الإسناد	Assignability
+أطقم الطرائق	Method sets
+النصيحة الشائعة، وتكلفتها	The common advice, and what it costs
+مثال حقيقي	A real example
+من أنت الآن	Who you are now
+الترتيب الصحيح	The right order
+حقن الاعتماديات	Dependency injection
+القاعدة العامة	The general rule
+تعريف البنية	Defining a struct
+أربع طرق للتهيئة	Four ways to initialise
+لماذا المؤشر إلى بنية	Why a pointer to a struct
+الحقول المصدَّرة ووسوم JSON	Exported fields and JSON tags
+المصفوفات وحدّها	Arrays and their limit
+تتبّع متعدّد	Distributed tracing
+بناء سلسلة الاتصال	Building the connection string
+المجمّع والمتتبّعات	The pool and the tracers
+الترحيلات داخل التطبيق	Migrations inside the application
+صعود فقط، بلا نزول	Up only, no down
+لا متغيّر بلا قيمة	No variable without a value
+أربع صيغ للتصريح	Four declaration forms
+أي صيغة تختار	Which form to choose
+أنواع البيانات في صورة واحدة	The data types in one picture
+طباعة النوع والقيمة	Printing the type and the value
+الدوافع الشائعة لا تصمد طويلًا	The usual motives do not last long
+الدافعان اللذان يقترحهما الفيديو	The two motives the video suggests
+ما لا يعنيه هذا	What this does not mean

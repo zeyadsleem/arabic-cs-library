@@ -490,7 +490,7 @@ $$
 
 
 
-### Integer factoring (تحليل العوامل)
+### Integer factoring (تحليل الأعداد الصحيحة إلى عوامل)
 
 بما أنّنا نستطيع بكفاءة تحديد ما إذا كان عدد $N$ أوّليًّا أم مركّبًا، فيمكننا أن نتوقّع أنّه في حالة المركّب يمكننا أيضًا _إيجاد_ تحليل عوامل $N$ بكفاءة.
 للأسف، لا توجد خوارزمية معروفة كهذه.
@@ -541,7 +541,7 @@ $$
 
 
 
-## Bibliographical notes {#effalgnotes} (ملاحظات ببليوغرافية) {#effalgnotes}
+## Bibliographical notes {#effalgnotes} (ملاحظات مرجعية) {#effalgnotes}
 
 
 النصّ الكلاسيكي التمهيدي في الخوارزميات للطلاب الجامعيين هو [@CLRS]. وهناك نصّان أقلّ «موسوعية» هما Kleinberg وTardos [@KleinbergTardos06]، وDasgupta وPapadimitriou وVazirani [@DasguptaPV08].

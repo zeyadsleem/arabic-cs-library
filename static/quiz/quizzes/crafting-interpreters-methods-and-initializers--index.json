@@ -1,6 +1,6 @@
 {
   "id": "crafting-interpreters/methods-and-initializers/index",
-  "title": "Methods and Initializers (الدوال والمُهيّئات)",
+  "title": "Methods and Initializers (الطرق والمُهيّئات)",
   "version": 1,
   "questions": [
     {
@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "الأولوية للحقل: «فالحقول لها الأولوية على الدوال وتحجبها، لذا نبحث عن حقل أولا»"
+      "explanation": "الأولوية للحقل: «فالحقول لها الأسبقية على الطرق وتحجبها، لذا نبحث عن حقل أولا»"
     },
     {
       "id": "why-op-method",

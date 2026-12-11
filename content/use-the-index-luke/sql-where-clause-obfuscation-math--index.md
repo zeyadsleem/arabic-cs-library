@@ -6,7 +6,7 @@ source: https://use-the-index-luke.com/sql/where-clause/obfuscation/math
 
 هناك فئة أخرى من التعتيم ذكية وتمنع الاستخدام السليم للفهرس. فهي لا تستخدم تعبيرات منطقية بل عملية حسابية.
 
-تأمّل العبارة التالية. هل يمكنها استخدام فهرس على `NUMERIC_NUMBER`؟
+تأمّل الجملة التالية. هل يمكنها استخدام فهرس على `NUMERIC_NUMBER`؟
 
 ```sql
 SELECT numeric_number
@@ -14,7 +14,7 @@ SELECT numeric_number
  WHERE numeric_number - 1000 > ?
 ```
 
-وبالمثل، هل يمكن للعبارة التالية استخدام فهرس على `A` و`B`—وأنت تختار الترتيب؟
+وبالمثل، هل يمكن للجملة التالية استخدام فهرس على `A` و`B`—وأنت تختار الترتيب؟
 
 ```sql
 SELECT a, b
@@ -36,7 +36,7 @@ SELECT numeric_number
  WHERE numeric_number + 0 = ?
 ```
 
-ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[**function-based index (فهرس قائم على دالة)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا عبارة `where` كما نحل معادلة:
+ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[**function-based index (فهرس قائم على الدوال)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا بند `where` كما نحل معادلة:
 
 ```sql
 SELECT a, b

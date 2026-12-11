@@ -1,15 +1,15 @@
 ---
-title: "الجزء 2"
+title: "Part 2 (الجزء 2)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-2"
 ---
 
 **صفحات هذا القسم:**
 
-- [مصطلحات البرمجة](/book/mooc/part-2/1-programming_terminology)
-- [المزيد عن الجمل الشرطية](/book/mooc/part-2/2-else-elif)
-- [دمج الشروط](/book/mooc/part-2/3-combining-conditions)
-- [الحلقات البسيطة](/book/mooc/part-2/4-simple-loops)
+- [Programming Terminology (مصطلحات البرمجة)](/book/mooc/part-2/1-programming_terminology)
+- [Else Elif (المزيد عن الجمل الشرطية)](/book/mooc/part-2/2-else-elif)
+- [Combining Conditions (دمج الشروط)](/book/mooc/part-2/3-combining-conditions)
+- [Simple Loops (الحلقات البسيطة)](/book/mooc/part-2/4-simple-loops)
 
 **تمارين هذا القسم:**
 

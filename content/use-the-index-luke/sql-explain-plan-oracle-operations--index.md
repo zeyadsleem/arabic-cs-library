@@ -18,7 +18,7 @@ INDEX RANGE SCAN
 
 INDEX FULL SCAN
 
-تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب جملة `order by` مقابلة. وقد يستخدم المُحسِّن بدلاً من ذلك `INDEX FAST FULL SCAN` وينفّذ عملية فرز إضافية. انظر [الفصل 6، «*الترتيب والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index).
+تقرأ الفهرس بأكمله — جميع الصفوف — بترتيب الفهرس. وتبعاً لإحصاءات نظام متنوعة، قد تنفّذ قاعدة البيانات هذه العملية إذا احتاجت جميع الصفوف بترتيب الفهرس — مثلاً بسبب بند `order by` مقابل. وقد يستخدم المُحسِّن بدلاً من ذلك `INDEX FAST FULL SCAN` وينفّذ عملية فرز إضافية. انظر [الفصل 6، «*الفرز والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index).
 
 INDEX FAST FULL SCAN
 
@@ -50,13 +50,13 @@ MERGE JOIN
 
 يجمع ربط الدمج قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## Sorting and Grouping (الترتيب والتجميع)
+## Sorting and Grouping (الفرز والتجميع)
 
-SORT ORDER BY ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+SORT ORDER BY ترتّب النتيجة وفق بند `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 SORT ORDER BY STOPKEY
 
-ترتّب مجموعة فرعية من النتيجة وفق جملة `order by`. وتُستخدم لاستعلامات Top-N إذا لم يكن التنفيذ المتدفق ممكناً. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
+ترتّب مجموعة فرعية من النتيجة وفق بند `order by`. وتُستخدم لاستعلامات Top-N إذا لم يكن التنفيذ المتدفق ممكناً. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 
 SORT GROUP BY
 
@@ -64,7 +64,7 @@ SORT GROUP BY
 
 SORT GROUP BY NOSORT
 
-تجمّع مجموعة مرتَّبة مسبقاً وفق جملة `group by`. ولا تخزّن هذه العملية النتيجة الوسيطة مؤقتاً؛ بل تُنفَّذ على نحو متدفق. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
+تجمّع مجموعة مرتَّبة مسبقاً وفق بند `group by`. ولا تخزّن هذه العملية النتيجة الوسيطة مؤقتاً؛ بل تُنفَّذ على نحو متدفق. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
 HASH GROUP BY
 
@@ -78,4 +78,4 @@ COUNT STOPKEY توقف العمليات الأساسية عند جلب عدد ا
 
 WINDOW NOSORT STOPKEY
 
-تستخدم دالة نافذة (جملة `over`) لإيقاف التنفيذ عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*استخدام دوال النوافذ لترقيم فعّال*»](/book/use-the-index-luke/sql-partial-results-window-functions/index).
+تستخدم دالة نافذة (بند `over`) لإيقاف التنفيذ عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*استخدام دوال النوافذ لترقيم فعّال*»](/book/use-the-index-luke/sql-partial-results-window-functions/index).

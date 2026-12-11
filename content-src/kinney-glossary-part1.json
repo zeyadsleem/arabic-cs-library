@@ -470,7 +470,7 @@
     },
     {
       "en": "environment variable",
-      "ar": "متغيّر البيئة",
+      "ar": "متغيّر بيئة",
       "firstPage": "aws--setting-up-the-aws-cli"
     },
     {
@@ -480,7 +480,7 @@
     },
     {
       "en": "event history",
-      "ar": "سجل الأحداث",
+      "ar": "سجل أحداث",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -675,7 +675,7 @@
     },
     {
       "en": "invalidation",
-      "ar": "الإبطال",
+      "ar": "إبطال",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
@@ -845,7 +845,7 @@
     },
     {
       "en": "objects",
-      "ar": "كائنات",
+      "ar": "الكائنات",
       "firstPage": "aws--what-is-s3"
     },
     {
@@ -865,7 +865,7 @@
     },
     {
       "en": "origin",
-      "ar": "الأصل",
+      "ar": "أصل",
       "firstPage": "aws--what-is-a-cdn"
     },
     {
@@ -1035,7 +1035,7 @@
     },
     {
       "en": "record",
-      "ar": "السجل",
+      "ar": "سجل",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1235,7 +1235,7 @@
     },
     {
       "en": "subagent",
-      "ar": "وكيلًا فرعيًا",
+      "ar": "وكيل فرعي",
       "firstPage": "ai-development-setup--jev"
     },
     {

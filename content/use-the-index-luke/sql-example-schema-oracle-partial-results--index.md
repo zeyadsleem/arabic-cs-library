@@ -10,7 +10,7 @@ source: https://use-the-index-luke.com/sql/example-schema/oracle/partial-results
 
 ## Querying Top-N Rows (الاستعلام عن صفوف Top-N)
 
-أولاً، باستخدام Top-N متدفق مع فهرس يغطي جملة `order by`:
+أولاً، باستخدام Top-N متدفق مع فهرس يغطي بند `order by`:
 
 ```sql
 CREATE INDEX scale_slow ON scale_data (section, id1, id2);
@@ -24,7 +24,7 @@ SELECT *
     || ' WHERE rownum <= 100', 10));
 ```
 
-ثم باستخدام فهرس لجملة `where` فقط:
+ثم باستخدام فهرس لبند `where` فقط:
 
 ```sql
   DROP INDEX scale_slow;
@@ -41,7 +41,7 @@ SELECT *
 
 ## Paging Through Results (التنقّل عبر الصفحات في النتائج)
 
-تستخدم الدالة التالية الطريقتين لجلب النتيجة صفحةً صفحة. أما عبارة `select` في النهاية فتحضّر الإحصاءات على الشاشة.
+تستخدم الدالة التالية الطريقتين لجلب النتيجة صفحةً صفحة. أما جملة `select` في النهاية فتحضّر الإحصاءات على الشاشة.
 
 ```sql
 CREATE OR REPLACE

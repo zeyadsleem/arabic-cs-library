@@ -1,5 +1,5 @@
 ---
-title: "البدء"
+title: "Getting Started (البدء)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1/1-getting-started"
 ---

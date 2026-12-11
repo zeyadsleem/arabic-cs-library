@@ -20,7 +20,7 @@ npm create hono@next my-app
 
 تأتي القوالب بما يحتاجه الوكيل: ملف `AGENTS.md` يخبر الوكيل بكيفية فحص التطبيق، و [Hono CLI](https://hono.dev/docs/agents/cli) كاعتمادية تطوير. لا شيء آخر لإعداده.
 
-## Documentation for agents (التوثيق للوكلاء (agents))
+## Documentation for agents (التوثيق للوكلاء)
 
 كل صفحة في هذا الموقع متاحة بصيغة Markdown. يمكنك جلبها باستخدام `Accept: text/markdown` header:
 
@@ -61,7 +61,7 @@ hono diff            # what changed vs the last commit
 
 ## AGENTS.md
 
-تتبع الوكلاء (Agents) الطريقة التي يحددها مشروعك لتشغيل الأمور والتحقق منها. سطر واحد في `AGENTS.md` كافٍ لدفعهم لاستخدام Hono CLI بدلاً من خادم التطوير. يتعلم الوكيل البقية من `hono --help`. قوالب create-hono تحتوي عليه بالفعل.
+تتبع الوكلاء الطريقة التي يحددها مشروعك لتشغيل الأمور والتحقق منها. سطر واحد في `AGENTS.md` كافٍ لدفعهم لاستخدام Hono CLI بدلاً من خادم التطوير. يتعلم الوكيل البقية من `hono --help`. قوالب create-hono تحتوي عليه بالفعل.
 
 ```md
 ## Hono CLI

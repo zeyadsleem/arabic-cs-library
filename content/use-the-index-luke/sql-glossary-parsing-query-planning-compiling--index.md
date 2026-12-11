@@ -4,11 +4,11 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/parsing-query-planning-compiling
 ---
 
-تصف مصطلحات *التحليل* (Parsing) في Oracle و*تخطيط الاستعلام* (Query Planning) في PostgreSQL و*الترجمة* (Compiling) في SQL Server عملية تحويل عبارة SQL إلى [خطة تنفيذ](/book/use-the-index-luke/sql-glossary-execution-plan-explain-plan/index).
+تصف مصطلحات *التحليل* (Parsing) في Oracle و*تخطيط الاستعلام* (Query Planning) في PostgreSQL و*الترجمة* (Compiling) في SQL Server عملية تحويل جملة SQL إلى [خطة تنفيذ](/book/use-the-index-luke/sql-glossary-execution-plan-explain-plan/index).
 
 ولقواعد البيانات التي تملك ذاكرة مؤقتة مشتركة لخطط التنفيذ مرحلتا تحليل:
 
-**Hard Parsing (التحليل الصلب)**: التحليل الصلب هو بناء خطة تنفيذ انطلاقاً من عبارة SQL؛ وهو جهد كبير: فحص جميع أجزاء SQL، والنظر في جميع الفهارس، والنظر في جميع ترتيبات الربط، وهكذا. والتحليل الصلب مستهلك للموارد بشدة.
+**Hard Parsing (التحليل الصلب)**: التحليل الصلب هو بناء خطة تنفيذ انطلاقاً من جملة SQL؛ وهو جهد كبير: فحص جميع أجزاء SQL، والنظر في جميع الفهارس، والنظر في جميع ترتيبات الربط، وهكذا. والتحليل الصلب مستهلك للموارد بشدة.
 
 التحليل اللين (Soft Parsing)
 

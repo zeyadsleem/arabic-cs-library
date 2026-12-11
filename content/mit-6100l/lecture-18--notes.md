@@ -3,10 +3,10 @@ book: mit-6100l
 chapter: lecture-18
 slug: notes
 lang: ar
-title: "More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)"
+title: "More Python class methods (المحاضرة 18: المزيد من طرائق الأصناف في Python)"
 ---
 
-# More Python class methods (المحاضرة 18: المزيد من دوال الأصناف في Python)
+# More Python class methods (المحاضرة 18: المزيد من طرائق الأصناف في Python)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -57,7 +57,7 @@ class Coordinate(object):
         return (x_diff_sq + y_diff_sq)**0.5
 ```
 
-## Slide 4: **adding methods to the coordinate class** (الشريحة 4: إضافة دوال إلى صنف `Coordinate`)
+## Slide 4: **adding methods to the coordinate class** (الشريحة 4: إضافة طرائق إلى صنف `Coordinate`)
 - الدوال هي دوال تعمل مع كائنات من هذا النوع وحدها
 
 ```python
@@ -284,7 +284,7 @@ print(f1 * f2)
 | `print(f1)` | `<__main__.SimpleFraction object at 0x00000234A8C41DF0>` |
 | `print(f1 * f2)` | `Error!` |
 
-## Slide 19: **special operators implemented with dunder methods** (الشريحة 19: معاملات خاصة نُنفَّذها بدوال «dunder»)
+## Slide 19: **special operators implemented with dunder methods** (الشريحة 19: معاملات خاصة نُنفَّذها بطرائق «dunder»)
 - رموز مثل `+`، `-`، `==`، `<`، `>`، `len()`، `print` وغيرها الكثير هي **shorthand notations (ترميزات مختصرة)**
 - في الكواليس، تُستبدل هذه بدالة!
 
@@ -292,7 +292,7 @@ print(f1 * f2)
 
 - يمكنك تجاوز هذه العمليات لتعمل مع صنفك
 
-## Slide 20: **special operators implemented with dunder methods** (الشريحة 20: المعاملات الخاصة نُنفَّذها بدوال «dunder»)
+## Slide 20: **special operators implemented with dunder methods** (الشريحة 20: المعاملات الخاصة نُنفَّذها بطرائق «dunder»)
 
 - عرِّفها بشرطة سفلية مزدوجة قبل الاسم و/أو بعده
 
@@ -330,7 +330,7 @@ print(f1 * f2)
 <3,4>
 ```
 
-## Slide 23: **defining your own print method** (الشريحة 23: عرّف دالة الطباعة الخاصة بك)
+## Slide 23: **defining your own print method** (الشريحة 23: عرّف طريقة الطباعة الخاصة بك)
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -373,7 +373,7 @@ class Coordinate(object):
 True
 ```
 
-## Slide 25: **example: fractions with dunder methods** (الشريحة 25: مثال: الكسور بدوال «dunder»)
+## Slide 25: **example: fractions with dunder methods** (الشريحة 25: مثال: الكسور بطرائق «dunder»)
 - أنشئ نوعًا جديدًا يمثّل عددًا ككسر
 - التمثيل الداخلي هو عددان صحيحان
   - البسط (numerator)
@@ -438,7 +438,7 @@ print(b)
 
 فاصل: ننتقل الآن من الطباعة إلى العمليات الحسابية على الكسور.
 
-## Slide 30: **comparing method vs. dunder method** (الشريحة 30: مقارنة بين الدالة العادية ودالة «dunder»)
+## Slide 30: **comparing method vs. dunder method** (الشريحة 30: مقارنة بين الطريقة العادية وطريقة «dunder»)
 | `SimpleFraction` | `Fraction` |
 |---|---|
 | `def times(self, oth):` | `def __mul__(self, other):` |
@@ -481,7 +481,7 @@ print(Fraction.__mul__(a, b))
   - `[]`
   - وغيرها كثير!
 
-## Slide 34: **can keep both options by adding a method to cast to a float** (الشريحة 34: يمكننا الإبقاء على الخيارين بإضافة دالة للتحويل إلى `float`)
+## Slide 34: **can keep both options by adding a method to cast to a float** (الشريحة 34: يمكننا الإبقاء على الخيارين بإضافة طريقة للتحويل إلى `float`)
 ```python
 class Fraction(object):
     def __init__(self, n, d):
@@ -517,7 +517,7 @@ print(c)
 - ليس تمامًا ما قد نتوقّعه! **not reduced (الكسر لم يُبسَّط)**.
 - هل يمكننا إصلاح ذلك؟
 
-## Slide 36: **add a method** (الشريحة 36: أضِف دالة)
+## Slide 36: **add a method** (الشريحة 36: أضِف طريقة)
 ```python
 class Fraction(object):
     …………

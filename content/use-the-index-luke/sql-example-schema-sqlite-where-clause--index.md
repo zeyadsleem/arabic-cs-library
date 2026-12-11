@@ -1,5 +1,5 @@
 ---
-title: "SQLite Example Scripts for “The Where Clause” (سكربتات أمثلة SQLite لـ«جملة WHERE»)"
+title: "SQLite Example Scripts for “The Where Clause” (سكربتات أمثلة SQLite لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlite/where-clause
 ---

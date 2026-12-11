@@ -1,5 +1,5 @@
 ---
-title: "الوحدات"
+title: "Modules (الوحدات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/1-modules"
 ---
