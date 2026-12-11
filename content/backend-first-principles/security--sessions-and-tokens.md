@@ -1,5 +1,5 @@
 ---
-title: "الجلسات والتوكنات وكم تعيش"
+title: "Sessions, tokens and how long they live (الجلسات والتوكنات وكم تعيش)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=4500s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "config في البيئة، وbacking services تُعلَّق لا تُبنى"
+title: "Config in the environment, services attached (config في البيئة، وbacking services تُعلَّق لا تُبنى)"
 ---
 
 ## What counts as config (ما الذي يُعدّ config)

@@ -1,5 +1,5 @@
 ---
-title: "حالة السباق لا تختفي بخيط واحد"
+title: "Race conditions survive a single thread (حالة السباق لا تختفي بخيط واحد)"
 ---
 
 ## The counter example (مثال العدّاد)

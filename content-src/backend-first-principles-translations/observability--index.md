@@ -1,5 +1,5 @@
 ---
-title: "السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة"
+title: "Logs, metrics and traces answer different questions (السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة)"
 ---
 
 ## Three practices, not one rule (ثلاث ممارسات لا قاعدة واحدة)

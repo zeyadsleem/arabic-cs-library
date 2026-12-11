@@ -1,5 +1,5 @@
 ---
-title: "الوحدة والتكامل والطرفان"
+title: "Unit, integration and end to end (الوحدة والتكامل والطرفان)"
 lang: ar
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=900s"
 ---

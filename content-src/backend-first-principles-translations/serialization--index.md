@@ -1,5 +1,5 @@
 ---
-title: "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات"
+title: "What serialization is and why both sides need it (التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات)"
 ---
 
 ## The two sides do not speak the same language (الطرفان لا يتكلمان اللغة نفسها)

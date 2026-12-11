@@ -1,5 +1,5 @@
 ---
-title: "الإشارات: كيف يطلب النظام من العملية أن تتوقّف"
+title: "Signals: how the system asks a process to stop (الإشارات: كيف يطلب النظام من العملية أن تتوقّف)"
 ---
 
 ## A conversation without words (حوار بلا كلمات)

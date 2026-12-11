@@ -1,5 +1,5 @@
 ---
-title: "الرفع المباشر برابط موقّع"
+title: "Pre-signed URLs and direct uploads (الرفع المباشر برابط موقّع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=4230s"
 ---

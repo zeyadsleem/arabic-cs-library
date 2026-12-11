@@ -1,5 +1,5 @@
 ---
-title: "الجداول والأنواع: اختيار الحقل الصحيح"
+title: "Postgres and the types that fit (الجداول والأنواع: اختيار الحقل الصحيح)"
 ---
 
 ## The table first (الجدول أولًا)

@@ -1,5 +1,5 @@
 ---
-title: "الانتظار كآلة حالات"
+title: "async/await as a state machine (الانتظار كآلة حالات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=4350s"
 ---

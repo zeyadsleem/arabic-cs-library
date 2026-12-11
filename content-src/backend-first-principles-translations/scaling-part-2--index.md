@@ -1,5 +1,5 @@
 ---
-title: "لا شيء يعيش في نسخة واحدة"
+title: "Statelessness: the property that makes horizontal scaling work (لا شيء يعيش في نسخة واحدة)"
 ---
 
 ## What horizontal scaling breaks (ما يكسره التوسيع الأفقي)

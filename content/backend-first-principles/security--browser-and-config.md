@@ -1,5 +1,5 @@
 ---
-title: "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات"
+title: "The browser surface, misconfiguration and defence in depth (سطح المتصفّح وسوء الإعداد والدفاع بالطبقات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=7800s"
 ---

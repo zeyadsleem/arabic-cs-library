@@ -1,5 +1,5 @@
 ---
-title: "ما هي الإعدادات وما ليست هي"
+title: "What configuration is, and what it is not (ما هي الإعدادات وما ليست هي)"
 ---
 
 ## Configuration is not just the database URL (الإعدادات ليست رابط قاعدة البيانات فقط)

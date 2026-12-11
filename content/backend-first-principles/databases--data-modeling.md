@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا يكفي ملف نصّي"
+title: "Modeling data and choosing a database (لماذا لا يكفي ملف نصّي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=660s"
 ---

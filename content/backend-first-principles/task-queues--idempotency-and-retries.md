@@ -1,5 +1,5 @@
 ---
-title: "إعادة المحاولة وأمان التكرار"
+title: "Retries, timeouts and idempotency (إعادة المحاولة وأمان التكرار)"
 lang: ar
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=2100s"
 ---

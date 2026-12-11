@@ -1,5 +1,5 @@
 ---
-title: "تصميم الواجهة: لماذا يبدأ كل شيء من هنا"
+title: "REST, resources and the uniform interface (تصميم الواجهة: لماذا يبدأ كل شيء من هنا)"
 ---
 
 ## What you will work on most (أكثر ما ستعمل فيه)

@@ -1,5 +1,5 @@
 ---
-title: "ما HTTP، وكيف تطوّر، وكيف تبدو رسائله"
+title: "What HTTP is, its evolution, and its messages (ما HTTP، وكيف تطوّر، وكيف تبدو رسائله)"
 lang: ar
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=0s"
 ---

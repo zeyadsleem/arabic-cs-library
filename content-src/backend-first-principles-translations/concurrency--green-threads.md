@@ -1,5 +1,5 @@
 ---
-title: "الخيوط الخضراء: مخطِّط اللغة"
+title: "Green threads and the Go runtime scheduler (الخيوط الخضراء: مخطِّط اللغة)"
 ---
 
 ## Another layer between the code and the operating system (طبقة أخرى بين الشيفرة ونظام التشغيل)

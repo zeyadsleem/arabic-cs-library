@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية"
+title: "Why frontends cannot hold backend logic (لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية)"
 ---
 
 ## From the like button to the notification (من زر الإعجاب إلى الإشعار)

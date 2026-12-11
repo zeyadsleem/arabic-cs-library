@@ -1,5 +1,5 @@
 ---
-title: "الجداول والأنواع: اختيار الحقل الصحيح"
+title: "Postgres and the types that fit (الجداول والأنواع: اختيار الحقل الصحيح)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=1990s"
 ---

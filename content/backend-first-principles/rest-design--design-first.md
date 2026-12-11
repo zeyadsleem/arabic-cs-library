@@ -1,5 +1,5 @@
 ---
-title: "صمّم العقد قبل أن تكتب الشيفرة"
+title: "Design the contract before the code (صمّم العقد قبل أن تكتب الشيفرة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=2820s"
 ---

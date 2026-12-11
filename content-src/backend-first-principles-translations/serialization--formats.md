@@ -1,5 +1,5 @@
 ---
-title: "الصيغ النصية والثنائية، وقواعد JSON"
+title: "Text and binary formats, and the rules of JSON (الصيغ النصية والثنائية، وقواعد JSON)"
 ---
 
 ## Two families of formats (عائلتان من الصيغ)

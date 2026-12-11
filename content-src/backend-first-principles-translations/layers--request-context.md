@@ -1,5 +1,5 @@
 ---
-title: "سياق الطلب: ذاكرة تعيش بقدر الطلب"
+title: "Request context (سياق الطلب: ذاكرة تعيش بقدر الطلب)"
 ---
 
 ## Storage scoped to one request (تخزين محدود بطلب واحد)

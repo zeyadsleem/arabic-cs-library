@@ -1,5 +1,5 @@
 ---
-title: "أوقف الاستقبال أولًا ثم صرّف ما في الطريق"
+title: "Stop accepting, then drain what is in flight (أوقف الاستقبال أولًا ثم صرّف ما في الطريق)"
 ---
 
 ## A restaurant closing its doors (مطعم يُغلق أبوابه)

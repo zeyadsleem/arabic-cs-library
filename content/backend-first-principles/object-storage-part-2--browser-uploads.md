@@ -1,5 +1,5 @@
 ---
-title: "رفع الملفات الكبيرة من المتصفّح"
+title: "Uploading straight from the browser (رفع الملفات الكبيرة من المتصفّح)"
 lang: ar
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=900s"
 ---

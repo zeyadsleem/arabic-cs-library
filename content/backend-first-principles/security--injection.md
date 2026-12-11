@@ -1,5 +1,5 @@
 ---
-title: "حين يصير المدخل شيفرة: الحقن"
+title: "When input becomes code: injection (حين يصير المدخل شيفرة: الحقن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=1200s"
 ---

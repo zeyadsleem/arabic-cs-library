@@ -1,5 +1,5 @@
 ---
-title: "ما هي الإعدادات وما ليست هي"
+title: "What configuration is, and what it is not (ما هي الإعدادات وما ليست هي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=0s"
 ---

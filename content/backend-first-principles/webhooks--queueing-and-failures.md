@@ -1,5 +1,5 @@
 ---
-title: "أجب بسرعة، واعمل لاحقًا"
+title: "Answer fast, work later (أجب بسرعة، واعمل لاحقًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=2100s"
 ---

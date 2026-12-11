@@ -1,5 +1,5 @@
 ---
-title: "أين تقع عملية التحقق في مسار الطلب"
+title: "Where validation sits in the request (أين تقع عملية التحقق في مسار الطلب)"
 ---
 
 ## Rules, not features (قواعد لا ميزات)

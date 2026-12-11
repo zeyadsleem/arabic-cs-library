@@ -1,5 +1,5 @@
 ---
-title: "قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة"
+title: "Read replicas, replication lag and sharding (قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=1700s"
 ---

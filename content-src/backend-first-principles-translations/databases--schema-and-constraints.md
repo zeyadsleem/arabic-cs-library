@@ -1,5 +1,5 @@
 ---
-title: "الترحيلات والقيود والمشغّلات"
+title: "Migrations, constraints and triggers (الترحيلات والقيود والمشغّلات)"
 ---
 
 ## Do not change the table by hand (لا تعدّل الجدول بيدك)

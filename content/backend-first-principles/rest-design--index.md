@@ -1,5 +1,5 @@
 ---
-title: "تصميم الواجهة: لماذا يبدأ كل شيء من هنا"
+title: "REST, resources and the uniform interface (تصميم الواجهة: لماذا يبدأ كل شيء من هنا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=0s"
 ---

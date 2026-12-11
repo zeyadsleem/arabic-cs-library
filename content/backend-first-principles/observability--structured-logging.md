@@ -1,5 +1,5 @@
 ---
-title: "سجلات مهيكلة على طول دورة حياة الطلب"
+title: "Structured logs along the request lifecycle (سجلات مهيكلة على طول دورة حياة الطلب)"
 lang: ar
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=1440s"
 ---

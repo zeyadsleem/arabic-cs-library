@@ -1,5 +1,5 @@
 ---
-title: "معاملات الاستعلام والمسارات المتداخلة"
+title: "Query parameters and nested routes (معاملات الاستعلام والمسارات المتداخلة)"
 ---
 
 ## Why we need query parameters (لماذا نحتاج معاملات الاستعلام)

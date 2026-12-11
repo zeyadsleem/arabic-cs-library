@@ -1,5 +1,5 @@
 ---
-title: "بناء المسارات وشكل الاستجابة"
+title: "Building endpoints and their responses (بناء المسارات وشكل الاستجابة)"
 ---
 
 ## Bound the actions first (احصر الأفعال أولًا)

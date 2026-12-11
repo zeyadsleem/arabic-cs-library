@@ -1,5 +1,5 @@
 ---
-title: "ما يحدث فعلًا حين تُوقف خادمك"
+title: "What really happens when you stop a server (ما يحدث فعلًا حين تُوقف خادمك)"
 ---
 
 ## A scene that repeats every day (مشهد يتكرّر كل يوم)

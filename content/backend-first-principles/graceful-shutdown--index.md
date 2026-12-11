@@ -1,5 +1,5 @@
 ---
-title: "ما يحدث فعلًا حين تُوقف خادمك"
+title: "What really happens when you stop a server (ما يحدث فعلًا حين تُوقف خادمك)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=0s"
 ---

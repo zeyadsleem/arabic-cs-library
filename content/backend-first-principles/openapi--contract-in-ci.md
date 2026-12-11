@@ -1,5 +1,5 @@
 ---
-title: "العقد كفحص في خط البناء"
+title: "The contract as a build check (العقد كفحص في خط البناء)"
 lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=2300s"
 ---

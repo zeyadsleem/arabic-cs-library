@@ -1,5 +1,5 @@
 ---
-title: "السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة"
+title: "Logs, metrics and traces answer different questions (السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=0s"
 ---
