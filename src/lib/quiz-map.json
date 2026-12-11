@@ -2364,6 +2364,16 @@
     "/book/discrete-math/ch_counting/secadvpie/": "quizzes/discrete-math-ch_counting--secadvpie.json",
     "/book/discrete-math/ch_intro/index/": "quizzes/discrete-math-ch_intro--index.json",
     "/book/discrete-math/frontmatter/index/": "quizzes/discrete-math-frontmatter--index.json",
-    "/book/discrete-math/preface/index/": "quizzes/discrete-math-preface--index.json"
+    "/book/discrete-math/preface/index/": "quizzes/discrete-math-preface--index.json",
+    "/book/network-security/foreword/index/": "quizzes/network-security-foreword--index.json",
+    "/book/network-security/preface/index/": "quizzes/network-security-preface--index.json",
+    "/book/network-security/authentication/index/": "quizzes/network-security-authentication--index.json",
+    "/book/network-security/crypto/index/": "quizzes/network-security-crypto--index.json",
+    "/book/network-security/key-distro/index/": "quizzes/network-security-key-distro--index.json",
+    "/book/network-security/principles/index/": "quizzes/network-security-principles--index.json",
+    "/book/network-security/tls/index/": "quizzes/network-security-tls--index.json",
+    "/book/network-security/firewall/index/": "quizzes/network-security-firewall--index.json",
+    "/book/network-security/infra/index/": "quizzes/network-security-infra--index.json",
+    "/book/network-security/systems/index/": "quizzes/network-security-systems--index.json"
   }
 }
