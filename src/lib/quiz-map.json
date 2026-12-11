@@ -225,6 +225,7 @@
     "/book/crypto-101/exclusive-or/index/": "quizzes/crypto-101-exclusive-or--index.json",
     "/book/crypto-101/foreword/index/": "quizzes/crypto-101-foreword--index.json",
     "/book/crypto-101/glossary/index/": "quizzes/crypto-101-glossary--index.json",
+    "/book/crypto-101/hash-functions/index/": "quizzes/crypto-101-hash-functions--index.json",
     "/book/crypto-101/key-derivation-functions/index/": "quizzes/crypto-101-key-derivation-functions--index.json",
     "/book/crypto-101/key-exchange/index/": "quizzes/crypto-101-key-exchange--index.json",
     "/book/crypto-101/off-the-record-messaging/index/": "quizzes/crypto-101-off-the-record-messaging--index.json",
