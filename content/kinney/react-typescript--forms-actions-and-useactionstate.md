@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/react-typescript/forms-actions-and-usea
 
 - **مركزية منطق التحول**: لا مزيد من تحديثات الحالة المُبعثرة عبر مكوّنات متعددة
 - **توفير حالات التحميل آليًّا**: `pending` يتولَّاه عنك
-- **تمكين من التحسين التدريجي (progressive enhancement)**: تعمل النماذج بلا JavaScript
+- **تحسين تدريجي (progressive enhancement)**: تعمل النماذج بلا JavaScript
 - **تتعامل بلطفٍ مع TypeScript**: استنتاج كامل للأنواع من المدخلات إلى المخرجات
 
 ## Basic action setup (إعداد الإجرائية الأساسي)

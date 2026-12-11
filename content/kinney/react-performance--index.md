@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/react-performance"
 
 **Rule #1 (القاعدة رقم 1)**: *لا* تقس أداء **development build (نسخة التطوير)** من تطبيقك.
 
-اعمل **Alias (استعارات)** لما يلي في **production build (نسخة الإنتاج)**:
+اعمل **Alias (الاسم البديل)** لما يلي في **production build (نسخة الإنتاج)**:
 
 - `react-dom$` → `react-dom/profiling`
 - `scheduler/tracing` → `scheduler/tracing-profiling`
@@ -365,7 +365,7 @@ startTransition(() => {
 
 خُطّاف `useTransition` هو الطريقة الأساسية لإخبار React بأن **state update (تحديث حالة)** معيّنًا يمكن التعامل معه كأقل أولوية وغير عاجل.
 
-بدون **transition (انتقال)**، فإن استدعاء `setState` من **user input event (حدث إدخال مستخدم)** يضعه في مسار عالي الأولوية.
+بدون **transition (نقل)**، فإن استدعاء `setState` من **user input event (حدث إدخال مستخدم)** يضعه في مسار عالي الأولوية.
 
 وقد يكون هذا *شيئًا غير جيد™* إن كنا على وشك القيام بأمر مكلف.
 

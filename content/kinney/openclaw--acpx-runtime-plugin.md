@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/openclaw/acpx-runtime-plugin"
 
 يستطيع OpenClaw أن يفعل الكثير بمفرده، لكن أفضل من ينفّذ مهمة ما قد يكون وكيلًا آخر تمامًا: Claude Code يعيد هيكلة مستودع، أو Codex يعمل على إصلاح خطأ، أو Gemini CLI يقرأ قاعدة شيفرة. لا تريد أن تعيد بناء هذه الأدوات بنفسك، بل تريد أن **يُسلّم OpenClaw المهمة إليها** ويتتبّع النتيجة.
 
-هذا ما تفعله إضافة `@openclaw/acpx`. إنها **backend (الخلفية)** (backend) الرسمية التي تتيح لـ OpenClaw تشغيل وكيل برمجة خارجي (يُسمّى **harness**) وإدارته كـ **session (جلسة)**.
+هذا ما تفعله إضافة `@openclaw/acpx`. إنها **backend (الواجهة الخلفية)** الرسمية التي تتيح لـ OpenClaw تشغيل وكيل برمجة خارجي (يُسمّى **harness**) وإدارته كـ **session (جلسة)**.
 
 ## What ACP Is (ما هو ACP)
 

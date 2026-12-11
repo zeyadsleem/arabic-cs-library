@@ -2,7 +2,7 @@
 title: "Route-Based Network Interception (اعتراض الشبكة القائم على المسارات)"
 ---
 
-غطّت [دروس HAR](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) نهج «سجّل كل شيء، وأعِد تشغيله إلى الأبد» في عزل الشبكة. هذه هي الأداة الصحيحة عندما تحاكي سطح API واسعًا—عشرات من **endpoints (نقاط النهاية)**، واستجابات متداخلة، ورموز ترقيم صفحات. لكنك لا تحتاج دائمًا إلى تسجيل كامل. تحتاج إلى محاكاة نقطة نهاية *واحدة*، أو حجب الصور، أو محاكاة استجابة 500 من الخادم، أو إزالة **header (الترويسة)** قبل أن تصل إلى تطبيقك. هنا يأتي دور [`page.route`](https://playwright.dev/docs/mock) ويستحق مكانه.
+غطّت [دروس HAR](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) نهج «سجّل كل شيء، وأعِد تشغيله إلى الأبد» في عزل الشبكة. هذه هي الأداة الصحيحة عندما تحاكي سطح API واسعًا—عشرات من **endpoints (نقاط نهاية)**، واستجابات متداخلة، ورموز ترقيم صفحات. لكنك لا تحتاج دائمًا إلى تسجيل كامل. تحتاج إلى محاكاة نقطة نهاية *واحدة*، أو حجب الصور، أو محاكاة استجابة 500 من الخادم، أو إزالة **header (الترويسة)** قبل أن تصل إلى تطبيقك. هنا يأتي دور [`page.route`](https://playwright.dev/docs/mock) ويستحق مكانه.
 
 **interception (الاعتراض)** القائم على **routes (المسارات)** هو واجهة Playwright البرمجية لـinterception طلبات الشبكة الفردية وتقرير ما يجب فعله بها: تقديم **fake response (استجابة مزيفة)**، أو تعديل الاستجابة الحقيقية، أو إلغاء الطلب بالكامل. إنه أكثر صراحة من إعادة تشغيل HAR، وأكثر مرونة، وللمحاكاة الصغيرة أقل تكلفة بكثير.
 
@@ -22,7 +22,7 @@ await page.route('**/api/shelf', async (route) => {
 
 هذا كل شيء. أي طلب إلى URL ينتهي بـ `/api/shelf` يحصل على استجابتك الجاهزة بدلًا من الوصول إلى الخادم. الاختبار حتمي وسريع، ويمكنك قراءة المحاكاة مباشرة في ملف الاختبار.
 
-يمكنك أيضًا حصر الاعتراض في **browser context (سياق متصفح)** كامل باستخدام [`context.route`](https://playwright.dev/docs/api/class-browsercontext#browser-context-route)، وهو ينطبق على كل صفحة في السياق—بما في ذلك النوافذ المنبثقة والروابط المفتوحة:
+يمكنك أيضًا حصر الاعتراض في **browser context (سياق المتصفّح)** كامل باستخدام [`context.route`](https://playwright.dev/docs/api/class-browsercontext#browser-context-route)، وهو ينطبق على كل صفحة في السياق—بما في ذلك النوافذ المنبثقة والروابط المفتوحة:
 
 ```typescript
 test.beforeEach(async ({ context }) => {

@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/refactoring-in-vscode"
 ---
 
-هناك مجموعة من اللمسات الجميلة في Visual Studio Code تجعل **refactoring (إعادة الهيكلة)** *أسهل بكثير*.
+هناك مجموعة من اللمسات الجميلة في Visual Studio Code تجعل **refactoring (إعادة البناء)** *أسهل بكثير*.
 
 ## Rename Symbol (إعادة تسمية رمز)
 

@@ -6,7 +6,7 @@ title: "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت ا�
 
 ## Why it matters (لماذا يهم)
 
-تمنح الواجهات المصغّرة runtime الفرق عمليات بناء ونشرًا مستقلة—لكنها تأتي بكلف تشغيلية حقيقية. خادما تطوير، وبيانات مدخل **remote module (الوحدة البعيدة)**، وتفاوض shared dependencies، وإدارة حالة عابرة للحدود. وفي رأيي المتواضع، تحتاج إلى أن تعيش تلك الكلف بنفسك كي تتخذ قرارًا معماريًا مستنيرًا بشأن ما إذا كنت تحتاج فعلًا التركيب runtime أم أن التركيب **build time (وقت البناء)** ([التمرين 2](https://stevekinney.com/courses/enterprise-ui/build-time-composition-exercise)) هو الأنسب.
+تمنح الواجهات المصغّرة runtime الفرق عمليات بناء ونشرًا مستقلة—لكنها تأتي بكلف تشغيلية حقيقية. خادما تطوير، وبيانات مدخل **remote module (وحدة بعيدة)**، وتفاوض shared dependencies، وإدارة حالة عابرة للحدود. وفي رأيي المتواضع، تحتاج إلى أن تعيش تلك الكلف بنفسك كي تتخذ قرارًا معماريًا مستنيرًا بشأن ما إذا كنت تحتاج فعلًا التركيب runtime أم أن التركيب **build time (وقت البناء)** ([التمرين 2](https://stevekinney.com/courses/enterprise-ui/build-time-composition-exercise)) هو الأنسب.
 
 ## Prerequisites (المتطلبات المسبقة)
 

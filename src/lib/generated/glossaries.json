@@ -22915,6 +22915,11 @@
         "firstPage": "react-performance--react-server-components-rsc"
       },
       {
+        "en": "client-side router",
+        "ar": "موجّه جهة العميل",
+        "firstPage": "tanstack-router--index"
+      },
+      {
         "en": "Clock skew",
         "ar": "انحراف الساعة",
         "firstPage": "aws--s3-sdk-examples"
@@ -23193,7 +23198,7 @@
       },
       {
         "en": "container queries",
-        "ar": "استعلامات الحاويات",
+        "ar": "استعلامات الحاوية",
         "firstPage": "tailwind--building-a-dashboard",
         "firstSection": "tailwind"
       },
@@ -23598,7 +23603,7 @@
       },
       {
         "en": "dependencies",
-        "ar": "الاعتماديات",
+        "ar": "اعتماديات",
         "firstPage": "enterprise-ui--architectural-linting-exercise"
       },
       {
@@ -24477,7 +24482,7 @@
       },
       {
         "en": "gaps",
-        "ar": "الفجوات",
+        "ar": "المسافات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -24681,7 +24686,7 @@
       },
       {
         "en": "harness",
-        "ar": "منصة الاختبار",
+        "ar": "المنصة",
         "firstPage": "ai-development-setup--sentinels"
       },
       {
@@ -25016,7 +25021,7 @@
       },
       {
         "en": "instance",
-        "ar": "الموضوع",
+        "ar": "النسخة",
         "firstPage": "python-ai--dreambooth"
       },
       {
@@ -25266,7 +25271,7 @@
       },
       {
         "en": "layout",
-        "ar": "التخطيط",
+        "ar": "تخطيط",
         "firstPage": "python-ai--image-to-image"
       },
       {
@@ -26089,6 +26094,11 @@
         "firstPage": "aws--what-is-a-cdn"
       },
       {
+        "en": "origin access control",
+        "ar": "التحكم في الوصول إلى الأصل",
+        "firstPage": "aws--pointing-a-domain-to-cloudfront"
+      },
+      {
         "en": "Origin Access Control",
         "ar": "التحكم في الوصول إلى الأصل",
         "firstPage": "aws--creating-and-configuring-a-bucket"
@@ -26585,7 +26595,7 @@
       },
       {
         "en": "prompts",
-        "ar": "التوجيه",
+        "ar": "الأوامر",
         "firstPage": "python-ai--image-generation"
       },
       {
@@ -28388,11 +28398,6 @@
         "firstPage": "react-typescript--concurrent-features-typing-patterns"
       },
       {
-        "en": "time-slicing",
-        "ar": "تقسيم الوقت",
-        "firstPage": "react-performance--virtual-dom-fiber-architecture"
-      },
-      {
         "en": "timeline",
         "ar": "الخط الزمني",
         "firstPage": "self-testing-ai-agents--playwright-ui-mode",
@@ -28440,7 +28445,7 @@
       },
       {
         "en": "tokens",
-        "ar": "الرموز",
+        "ar": "رموز",
         "firstPage": "figma--number-variable-tokens"
       },
       {
@@ -28816,6 +28821,11 @@
         "ar": "أدوات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
+      },
+      {
+        "en": "utility classes",
+        "ar": "أصناف الأدوات",
+        "firstPage": "tailwind--utilities"
       },
       {
         "en": "utility type",

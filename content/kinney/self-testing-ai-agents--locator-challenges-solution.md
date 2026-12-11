@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/locator-challenges-solution"
 ---
 
-هذه هي حلولي المفضّلة. وقد تختلف حلولك — فإن كان **locator (المحدِّد)** مستقرًا وقابلًا للوصول ومقروءًا، فهو صحيح. والملاحظات بعد كل حل تشرح *لماذا* هذا النهج بعينه، لا *ماذا* فقط.
+هذه هي حلولي المفضّلة. وقد تختلف حلولك — فإن كان **locator (محدِّد الموقع)** مستقرًا وقابلًا للوصول ومقروءًا، فهو صحيح. والملاحظات بعد كل حل تشرح *لماذا* هذا النهج بعينه، لا *ماذا* فقط.
 
 كل مقتطف يفترض أن الاختبار استدعى بالفعل `await page.goto('/playground')`.
 
@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/locator-challeng
 await expect(page.getByRole('button', { name: 'Add to shelf' })).toBeVisible();
 ```
 
-أبسط حالة. `getByRole` مع مطابقة `name`. وهذا هو **locator (المحدِّد)** الذي ينبغي أن تمدّ يدك إليه أولًا، في كل مرة.
+أبسط حالة. `getByRole` مع مطابقة `name`. وهذا هو **locator (محدِّد الموقع)** الذي ينبغي أن تمدّ يدك إليه أولًا، في كل مرة.
 
 ### Challenge 2: زر «Cancel» (التحدّي 2)
 

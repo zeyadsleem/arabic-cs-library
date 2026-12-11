@@ -1375,7 +1375,7 @@
     },
     {
       "en": "instance",
-      "ar": "الموضوع",
+      "ar": "النسخة",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -1475,7 +1475,7 @@
     },
     {
       "en": "layout",
-      "ar": "التخطيط",
+      "ar": "تخطيط",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     {
       "en": "prompts",
-      "ar": "التوجيه",
+      "ar": "الأوامر",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2874,11 +2874,6 @@
       "firstPage": "react-typescript--concurrent-features-typing-patterns"
     },
     {
-      "en": "time-slicing",
-      "ar": "تقسيم الوقت",
-      "firstPage": "react-performance--virtual-dom-fiber-architecture"
-    },
-    {
       "en": "token IDs",
       "ar": "معرّفات رموز",
       "firstPage": "python-ai--attention-mechanism"
@@ -2910,7 +2905,7 @@
     },
     {
       "en": "tokens",
-      "ar": "الرموز",
+      "ar": "رموز",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -3237,6 +3232,16 @@
       "en": "yielding",
       "ar": "التنازل",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "Module Federation",
+      "ar": "اتحاد الوحدات",
+      "firstPage": "react-performance--micro-frontend-performance"
+    },
+    {
+      "en": "batching",
+      "ar": "التجميع",
+      "firstPage": "python-ai--decoders"
     }
   ],
   "notes": [
