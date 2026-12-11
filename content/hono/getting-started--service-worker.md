@@ -132,7 +132,7 @@ app.get('/', (c) => c.text('Hello World'))
 self.addEventListener('fetch', handle(app))
 ```
 
-### استخدام `fire()`
+### Using (استخدام) `fire()`
 
 الـ `fire()` الدالة تستدعي تلقائيًا `addEventListener('fetch', handle(app))` نيابةً عنك، مما يجعل الكود أكثر إيجازًا.
 

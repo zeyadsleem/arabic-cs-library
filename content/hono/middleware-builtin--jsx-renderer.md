@@ -242,7 +242,7 @@ app.get('/page/info', (c) => {
 ```
 
 
-## التوسيع `ContextRenderer`
+## Extending (التوسيع) `ContextRenderer`
 
 من خلال تعريف `ContextRenderer` كما هو موضح أدناه، يمكنك تمرير محتوى إضافي إلى المُصيِّر (renderer). هذا مفيد، على سبيل المثال، عندما تريد تغيير محتويات وسم head اعتمادًا على الصفحة.
 

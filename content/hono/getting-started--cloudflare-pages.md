@@ -163,7 +163,7 @@ bun run deploy
 يمكنك استخدام روابط (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 في هذا القسم، لنستخدم المتغيرات و KV.
 
-### إنشاء `wrangler.toml`
+### Create (إنشاء) `wrangler.toml`
 
 أولاً، أنشئ `wrangler.toml` للارتباطات المحلية:
 
@@ -200,7 +200,7 @@ binding = "MY_KV"
 id = "abcdef"
 ```
 
-### تحرير `vite.config.ts`
+### Edit (تحرير) `vite.config.ts`
 
 حرِّر `vite.config.ts`:
 
@@ -364,7 +364,7 @@ export const onRequest = [
 ]
 ```
 
-### الوصول `EventContext`
+### Accessing (الوصول) `EventContext`
 
 يمكنك الوصول إلى [`EventContext`](https://developers.cloudflare.com/pages/functions/api-reference/#eventcontext) الكائن عبر `c.env` في `handleMiddleware`.
 
