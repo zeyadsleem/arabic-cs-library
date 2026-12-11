@@ -1,5 +1,5 @@
 ---
-title: "دليل بيانات الترويسة الأمامية"
+title: "Frontmatter-guide (دليل بيانات الترويسة الأمامية)"
 lang: ar
 source: "https://programming-26.mooc.fi/frontmatter-guide"
 ---

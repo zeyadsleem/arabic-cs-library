@@ -1,15 +1,15 @@
 ---
-title: "الجزء 10"
+title: "Part 10 (الجزء 10)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-10"
 ---
 
 **صفحات هذا القسم:**
 
-- [تراكيب الأصناف](/book/mooc/part-10/1-class-hierarchies)
-- [مُعدِّلات الوصول](/book/mooc/part-10/2-access-modifiers)
-- [تقنيات البرمجة الكائنية](/book/mooc/part-10/3-oo-programming-techniques)
-- [تطوير تطبيق أكبر](/book/mooc/part-10/4-application-development)
+- [Class hierarchies (تراكيب الأصناف)](/book/mooc/part-10/1-class-hierarchies)
+- [Access modifiers (مُعدِّلات الوصول)](/book/mooc/part-10/2-access-modifiers)
+- [Object oriented programming techniques (تقنيات البرمجة الكائنية)](/book/mooc/part-10/3-oo-programming-techniques)
+- [Developing a larger application (تطوير تطبيق أكبر)](/book/mooc/part-10/4-application-development)
 
 **تمارين هذا القسم:**
 

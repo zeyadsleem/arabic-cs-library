@@ -1,5 +1,5 @@
 ---
-title: "الأسئلة الشائعة"
+title: "Frequently asked questions (الأسئلة الشائعة)"
 ---
 
 *جدول المحتويات*

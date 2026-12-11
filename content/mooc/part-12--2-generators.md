@@ -1,5 +1,5 @@
 ---
-title: "المولّدات"
+title: "Generators (المولّدات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12/2-generators"
 ---

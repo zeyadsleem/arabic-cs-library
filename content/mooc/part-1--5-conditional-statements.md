@@ -1,5 +1,5 @@
 ---
-title: "الجمل الشرطية"
+title: "Conditional statements (الجمل الشرطية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1/5-conditional-statements"
 ---

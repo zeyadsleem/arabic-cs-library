@@ -1,5 +1,5 @@
 ---
-title: "تعريف الأصناف"
+title: "Defining classes (تعريف الأصناف)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-8/3-defining-classes"
 ---

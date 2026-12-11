@@ -1,5 +1,5 @@
 ---
-title: "تعريف التوابع"
+title: "Defining methods (تعريف التوابع)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-8/4-defining-methods"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الدعم والمساعدة"
+title: "Support and assistance (الدعم والمساعدة)"
 ---
 
 ### Guidance during autumn (الإرشاد خلال فصل الخريف)

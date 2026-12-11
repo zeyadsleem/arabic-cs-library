@@ -1,5 +1,5 @@
 ---
-title: "البرمجة الدالية"
+title: "Functional programming (البرمجة الدالية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-12/3-functional-programming"
 ---

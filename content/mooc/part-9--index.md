@@ -1,17 +1,17 @@
 ---
-title: "الجزء 9"
+title: "Part 9 (الجزء 9)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9"
 ---
 
 **صفحات هذا القسم:**
 
-- [الكائنات والمراجع](/book/mooc/part-9/1-objects-and-references)
-- [الكائنات كخصائص](/book/mooc/part-9/2-objects-as-attributes)
-- [التغليف](/book/mooc/part-9/3-encapsulation)
-- [نطاق التوابع](/book/mooc/part-9/4-scope-of-methods)
-- [خصائص الصنف](/book/mooc/part-9/5-class-attributes)
-- [مزيد من الأمثلة على الأصناف](/book/mooc/part-9/6-more-examples-with-classes)
+- [Objects and references (الكائنات والمراجع)](/book/mooc/part-9/1-objects-and-references)
+- [Objects as attributes (الكائنات كخصائص)](/book/mooc/part-9/2-objects-as-attributes)
+- [Encapsulation (التغليف)](/book/mooc/part-9/3-encapsulation)
+- [Scope of methods (نطاق التوابع)](/book/mooc/part-9/4-scope-of-methods)
+- [Class attributes (خصائص الصنف)](/book/mooc/part-9/5-class-attributes)
+- [More examples with classes (مزيد من الأمثلة على الأصناف)](/book/mooc/part-9/6-more-examples-with-classes)
 
 **تمارين هذا القسم:**
 

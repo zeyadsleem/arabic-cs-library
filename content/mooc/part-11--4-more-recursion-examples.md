@@ -1,5 +1,5 @@
 ---
-title: "المزيد من أمثلة التعاود"
+title: "More recursion examples (المزيد من أمثلة التعاود)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-11/4-more-recursion-examples"
 ---

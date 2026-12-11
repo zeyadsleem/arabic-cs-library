@@ -1,5 +1,5 @@
 ---
-title: "الأوقات والتواريخ"
+title: "Times and dates (الأوقات والتواريخ)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/3-times-and-dates"
 ---

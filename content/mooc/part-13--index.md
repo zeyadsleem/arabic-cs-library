@@ -1,15 +1,15 @@
 ---
-title: "الجزء 13"
+title: "Part 13 (الجزء 13)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-13"
 ---
 
 **صفحات هذا القسم:**
 
-- [مكتبة pygame](/book/mooc/part-13/1-pygame)
-- [التحريك](/book/mooc/part-13/2-animation)
-- [الأحداث](/book/mooc/part-13/3-events)
-- [تقنيات pygame إضافية](/book/mooc/part-13/4-more-pygame-techniques)
+- [Pygame (مكتبة pygame)](/book/mooc/part-13/1-pygame)
+- [Animation (التحريك)](/book/mooc/part-13/2-animation)
+- [Events (الأحداث)](/book/mooc/part-13/3-events)
+- [More pygame techniques (تقنيات pygame إضافية)](/book/mooc/part-13/4-more-pygame-techniques)
 
 **تمارين هذا القسم:**
 

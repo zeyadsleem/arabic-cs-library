@@ -1,5 +1,5 @@
 ---
-title: "كتابة الملفات"
+title: "Writing files (كتابة الملفات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-6/2-writing-files"
 ---

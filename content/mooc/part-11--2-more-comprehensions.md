@@ -1,5 +1,5 @@
 ---
-title: "المزيد من الإدراكات"
+title: "More comprehensions (المزيد من الإدراكات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-11/2-more-comprehensions"
 ---

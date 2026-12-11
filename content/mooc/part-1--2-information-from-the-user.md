@@ -1,5 +1,5 @@
 ---
-title: "المعلومات من المستخدم"
+title: "Information from the user (المعلومات من المستخدم)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1/2-information-from-the-user"
 ---

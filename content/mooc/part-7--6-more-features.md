@@ -1,5 +1,5 @@
 ---
-title: "المزيد من ميزات Python"
+title: "More Python features (المزيد من ميزات Python)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/6-more-features"
 ---

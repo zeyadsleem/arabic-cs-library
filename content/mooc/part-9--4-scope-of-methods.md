@@ -1,5 +1,5 @@
 ---
-title: "نطاق التوابع"
+title: "Scope of methods (نطاق التوابع)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/4-scope-of-methods"
 ---

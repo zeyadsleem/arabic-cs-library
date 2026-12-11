@@ -1,5 +1,5 @@
 ---
-title: "رسائل الأخطاء الشائعة"
+title: "Common error messages (رسائل الأخطاء الشائعة)"
 lang: ar
 source: "https://programming-26.mooc.fi/error_messages"
 ---

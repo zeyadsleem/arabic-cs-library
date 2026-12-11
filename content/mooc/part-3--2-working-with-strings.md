@@ -1,5 +1,5 @@
 ---
-title: "العمل مع السلاسل النصية"
+title: "Working with strings (العمل مع السلاسل النصية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-3/2-working-with-strings"
 ---

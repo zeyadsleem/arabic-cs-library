@@ -1,5 +1,5 @@
 ---
-title: "الكائنات والمراجع"
+title: "Objects and references (الكائنات والمراجع)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/1-objects-and-references"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المزيد عن القوائم"
+title: "More lists (المزيد عن القوائم)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-5/1-more-lists"
 ---

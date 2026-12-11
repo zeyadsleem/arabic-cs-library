@@ -1,17 +1,17 @@
 ---
-title: "الجزء 7"
+title: "Part 7 (الجزء 7)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7"
 ---
 
 **صفحات هذا القسم:**
 
-- [الوحدات](/book/mooc/part-7/1-modules)
-- [العشوائية](/book/mooc/part-7/2-randomness)
-- [الأوقات والتواريخ](/book/mooc/part-7/3-times-and-dates)
-- [معالجة البيانات](/book/mooc/part-7/4-data-processing)
-- [إنشاء وحداتك الخاصة](/book/mooc/part-7/5-creating-modules)
-- [المزيد من ميزات Python](/book/mooc/part-7/6-more-features)
+- [Modules (الوحدات)](/book/mooc/part-7/1-modules)
+- [Randomness (العشوائية)](/book/mooc/part-7/2-randomness)
+- [Times and dates (الأوقات والتواريخ)](/book/mooc/part-7/3-times-and-dates)
+- [Data processing (معالجة البيانات)](/book/mooc/part-7/4-data-processing)
+- [Creating your own modules (إنشاء وحداتك الخاصة)](/book/mooc/part-7/5-creating-modules)
+- [More Python features (المزيد من ميزات Python)](/book/mooc/part-7/6-more-features)
 
 **تمارين هذا القسم:**
 

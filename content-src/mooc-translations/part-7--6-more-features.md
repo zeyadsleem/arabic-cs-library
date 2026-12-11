@@ -1,5 +1,5 @@
 ---
-title: "المزيد من ميزات Python"
+title: "More Python features (المزيد من ميزات Python)"
 ---
 
 > **أهداف التعلّم**

@@ -1,5 +1,5 @@
 ---
-title: "اختبار 4.6."
+title: "Exam 4.6. (اختبار 4.6.)"
 lang: ar
 source: "https://programming-26.mooc.fi/exam"
 ---

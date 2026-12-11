@@ -1,5 +1,5 @@
 ---
-title: "العمليات الحسابية"
+title: "Arithmetic operations (العمليات الحسابية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1/4-arithmetic-operations"
 ---

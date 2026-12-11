@@ -1,5 +1,5 @@
 ---
-title: "المزيد من الدوال"
+title: "More functions (المزيد من الدوال)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4/2-more-functions"
 ---

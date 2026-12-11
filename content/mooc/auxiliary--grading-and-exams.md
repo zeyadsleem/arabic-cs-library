@@ -1,5 +1,5 @@
 ---
-title: "التقييم والاختبارات"
+title: "Grading and exams (التقييم والاختبارات)"
 lang: ar
 source: "https://programming-26.mooc.fi/grading-and-exams"
 ---

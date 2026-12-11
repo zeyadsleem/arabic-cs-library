@@ -1,5 +1,5 @@
 ---
-title: "الأسئلة الشائعة"
+title: "Frequently asked questions (الأسئلة الشائعة)"
 lang: ar
 source: "https://programming-26.mooc.fi/faq"
 ---

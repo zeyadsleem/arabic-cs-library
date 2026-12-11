@@ -1,5 +1,5 @@
 ---
-title: "القاموس"
+title: "Dictionary (القاموس)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-5/3-dictionary"
 ---

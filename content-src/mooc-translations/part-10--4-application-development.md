@@ -1,5 +1,5 @@
 ---
-title: "تطوير تطبيق أكبر"
+title: "Developing a larger application (تطوير تطبيق أكبر)"
 ---
 
 > **أهداف التعلّم**

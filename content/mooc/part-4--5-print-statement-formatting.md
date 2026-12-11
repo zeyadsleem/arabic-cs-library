@@ -1,5 +1,5 @@
 ---
-title: "تنسيق أمر الطباعة"
+title: "Print statement formatting (تنسيق أمر الطباعة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4/5-print-statement-formatting"
 ---

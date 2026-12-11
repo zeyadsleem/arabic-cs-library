@@ -1,15 +1,15 @@
 ---
-title: "الجزء 3"
+title: "Part 3 (الجزء 3)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-3"
 ---
 
 **صفحات هذا القسم:**
 
-- [الحلقات مع الشروط](/book/mooc/part-3/1-loops-with-conditions)
-- [العمل مع السلاسل النصية](/book/mooc/part-3/2-working-with-strings)
-- [المزيد عن الحلقات](/book/mooc/part-3/3-more-loops)
-- [تعريف الدوال](/book/mooc/part-3/4-defining-functions)
+- [Loops with conditions (الحلقات مع الشروط)](/book/mooc/part-3/1-loops-with-conditions)
+- [Working with strings (العمل مع السلاسل النصية)](/book/mooc/part-3/2-working-with-strings)
+- [More loops (المزيد عن الحلقات)](/book/mooc/part-3/3-more-loops)
+- [Defining functions (تعريف الدوال)](/book/mooc/part-3/4-defining-functions)
 
 **تمارين هذا القسم:**
 

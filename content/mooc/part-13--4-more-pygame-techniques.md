@@ -1,5 +1,5 @@
 ---
-title: "تقنيات pygame إضافية"
+title: "More pygame techniques (تقنيات pygame إضافية)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-13/4-more-pygame-techniques"
 ---

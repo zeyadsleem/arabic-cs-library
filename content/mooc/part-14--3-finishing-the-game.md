@@ -1,5 +1,5 @@
 ---
-title: "إنهاء اللعبة"
+title: "Finishing the game (إنهاء اللعبة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-14/3-finishing-the-game"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مكتبة pygame"
+title: "Pygame (مكتبة pygame)"
 ---
 
 > **أهداف التعلّم**

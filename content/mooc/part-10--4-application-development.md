@@ -1,5 +1,5 @@
 ---
-title: "تطوير تطبيق أكبر"
+title: "Developing a larger application (تطوير تطبيق أكبر)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-10/4-application-development"
 ---

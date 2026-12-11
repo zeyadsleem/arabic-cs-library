@@ -1,5 +1,5 @@
 ---
-title: "محرر Visual Studio Code ومفسر Python وأداة التنقيح المدمجة"
+title: "The Visual Studio Code editor, Python interpreter and built-in debugging tool (محرر Visual Studio Code ومفسر Python وأداة التنقيح المدمجة)"
 ---
 
 > **أهداف التعلم**

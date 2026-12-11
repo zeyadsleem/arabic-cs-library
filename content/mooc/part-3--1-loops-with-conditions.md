@@ -1,5 +1,5 @@
 ---
-title: "الحلقات مع الشروط"
+title: "Loops with conditions (الحلقات مع الشروط)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-3/1-loops-with-conditions"
 ---
