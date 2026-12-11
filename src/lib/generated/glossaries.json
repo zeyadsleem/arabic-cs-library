@@ -10297,7 +10297,7 @@
       },
       {
         "en": "assembly language",
-        "ar": "تجميع",
+        "ar": "لغة التجميع",
         "firstPage": "c6-asm-intro--index",
         "firstSection": ""
       },
@@ -12007,7 +12007,7 @@
       },
       {
         "en": "signed magnitude",
-        "ar": "مقدار المؤشّر",
+        "ar": "مقدار الإشارة",
         "firstPage": "c4-binary--index",
         "firstSection": "4.3.1"
       },
@@ -12241,7 +12241,7 @@
       },
       {
         "en": "type",
-        "ar": "نوعها",
+        "ar": "نوع",
         "firstPage": "c1-intro--index",
         "firstSection": "1.1.2"
       },
