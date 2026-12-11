@@ -92,7 +92,7 @@ function usage(message) {
   console.error(`Usage: node scripts/check-term-variants.mjs <course> [--raw] [--headings] [--strict] [--json]
                                       [--plain] [--root <repo>] [--glossary <file>] [--pages <dir>]
                                       [--max-words N] [--limit N]
-       node scripts/check-term-variants.mjs --all [--json]`);
+       node scripts/check-term-variants.mjs --all [--no-headings] [--json]`);
   process.exit(2);
 }
 
@@ -118,6 +118,7 @@ const positional = [];
     else if (arg === '--strict') flags.strict = true;
     else if (arg === '--json') flags.json = true;
     else if (arg === '--all') flags.all = true;
+    else if (arg === '--no-headings') flags.noHeadings = true;
     else if (arg === '--headings') flags.headings = true;
     else if (arg === '--plain') flags.plain = true;
     else if (arg === '--glossary') flags.glossary = args[++i];
@@ -479,8 +480,8 @@ try {
     // every gloss in tanstack-form, tanstack-router and better-auth is a
     // heading, and a library-wide table that reads those as zero is worse than
     // no table.
-    const headingsForced = !flags.headings;
-    flags.headings = true;
+    const headingsForced = !flags.headings && !flags.noHeadings;
+    if (!flags.noHeadings) flags.headings = true;
     const summary = [];
     for (const course of courseNames()) {
       try {
@@ -493,7 +494,10 @@ try {
       console.log(JSON.stringify(summary, null, 2));
     } else {
       const pad = (value, width) => String(value).padStart(width);
-      console.log(`${'course'.padEnd(24)}${pad('pages', 6)}${pad('glosses', 9)}${pad('terms', 7)}${pad('sites', 7)}${pad('drift', 7)}${pad('glossary', 10)}`);
+      console.log(
+        `${'course'.padEnd(24)}${pad('pages', 6)}${pad('glosses', 9)}${pad('terms', 7)}${pad('sites', 7)}`
+        + `${pad('drift', 7)}${pad('glossary', 10)}${pad('repeats', 9)}${pad('clashes', 9)}`,
+      );
       for (const row of summary) {
         if (row.error) {
           console.log(`${row.course.padEnd(24)} skipped: ${row.error}`);
@@ -502,6 +506,9 @@ try {
         // A zero that means "I could not look" and a zero that means "I looked
         // and it is clean" must not print the same.
         const seen = row.glossSites > 0 ? row.glossSites : 'unseen';
+        // "none" and "0" are different answers: a course with no glossary file
+        // cannot have a clash with one, and a course with a glossary and no
+        // clash has been checked.
         console.log(
           row.course.padEnd(24)
           + pad(row.pages, 6)
@@ -509,11 +516,14 @@ try {
           + pad(row.pageVariants.length, 7)
           + pad(row.variantSites, 7)
           + pad(row.driftSites, 7)
-          + pad(row.glossaryConflicts.length, 10),
+          + pad(row.glossaryTerms ? row.glossaryTerms : 'none', 10)
+          + pad(row.glossaryRepeats.length, 9)
+          + pad(row.glossaryConflicts.length, 9),
         );
       }
       console.log('\nterms and sites: one English term under two Arabic names. drift: gloss sites that'
-        + ' disagree with their entry. glossary: terms entered twice under two names.');
+        + ' disagree with their entry. glossary: terms in the course glossary, or none. repeats:'
+        + ' terms entered twice under the same name. clashes: terms entered twice under two names.');
       console.log('unseen in the glosses column means no gloss site was found at all, so the course may'
         + ' be untranslated, or its pairs may be in a shape this tool does not read.');
       if (headingsForced) console.log('Headings are included in this table (--all implies --headings).');
