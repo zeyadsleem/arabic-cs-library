@@ -34,7 +34,7 @@ title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: ش�
 - **objects (الكائنات)**:
   - الـ objects في الذاكرة لها أنواع.
   - الأنواع تخبر بايثون ما العمليات التي يمكنك إجراؤها على الـ objects.
-  - الـ **expressions (التعابير)** تُقيَّم إلى قيمة واحدة، وتشمل objects وعمليات.
+  - الـ **expressions (تعبيرات)** تُقيَّم إلى قيمة واحدة، وتشمل objects وعمليات.
   - الـ **variables (المتغيّرات)** تربط الأسماء بالـ objects.
   - علامة `=` هي **assignment (إسناد)**، مثل `var = type(5*4)`:
 
@@ -526,7 +526,7 @@ if <condition>:
 ```
 
 - لـ`<condition>` قيمة `True` أو `False`.
-- الـ **indentation (المسافة البادئة)** مهمة في بايثون!
+- الـ **indentation (إزاحة بادئة)** مهمة في بايثون!
 - نفّذ الشيفرة داخل كتلة `if` إذا كان الشرط `True`.
 
 ## Slide 39: **Branching in Python, continued** (الشريحة 39: التفريع في بايثون — `else`)
