@@ -279,6 +279,8 @@ printf("this is a C string\n");
 | `float` | 4 byte | أعداد حقيقية مؤشّرة | `float x;` |
 | `double` | 8 byte | أعداد حقيقية مؤشّرة | `double x;` |
 
+{#TabNumericTypes}
+
 وتوفّر C أيضاً نسخاً *غير مؤشّرة* من الـ types العددية الصحيحة (`char` و`short` و`int` و`long` و`long long`). وللإعلان عن متغيّر غير مؤشّر، أضف الكلمة المفتاحية `unsigned` قبل اسم النوع. فمثلاً:
 
 ```c
@@ -382,7 +384,7 @@ variable++;  // e.g., x++; assigns to x the value of x + 1
 
 تشبه function `printf` في C كثيراً الطباعة المنسّقة (formatted print) في Python، حيث يحدد المستدعي سلسلة تنسيق للطباعة. وغالباً ما تحتوي سلسلة التنسيق على محددات تنسيق (formatting specifiers)، مثل محارف خاصة تطبع علامات جدولة (`\t`) أو أسطراً جديدة (`\n`)، أو عناصر نائبة للقيم في الإخراج. وتتكون العناصر النائبة من `%` متبوعاً بحرف محدد النوع (فمثلاً، يمثّل `%d` عنصراً نائباً لقيمة صحيحة). ولكل عنصر نائب في سلسلة التنسيق، تتوقع `printf` وسيطاً إضافياً. ويضم [الجدول 1](#TabSyntaxPrinting) برنامجاً مثالياً بلغتي Python وC بإخراج منسّق:
 
-**الجدول 1. مقارنة صياغة الطباعة في Python وC**
+**الجدول 1. مقارنة صياغة الطباعة في Python وC**{#TabSyntaxPrinting}
 
 **نسخة Python**
 
@@ -462,7 +464,7 @@ ch value is 99 which is the ASCII value of  c
 
 تُعالَج قراءة الإدخال بصورة مختلفة في Python وC: فتستخدم Python الـ function `input` لقراءة value كسلسلة نصية، ثم يحوّل الـ program value السلسلة إلى `int`؛ بينما تستخدم C الـ function `scanf` لقراءة value `int` وتخزينها في موقع في **memory (الذاكرة)** لمتغيّر program من type `int` (مثلاً `&num1`). ويعرض [الجدول 2](#TabInputComparison) programs مثالية لقراءة values إدخال المستخدم في Python وC:
 
-**الجدول 2. مقارنة طرق قراءة values الإدخال في Python وC**
+**الجدول 2. مقارنة طرق قراءة values الإدخال في Python وC**{#TabInputComparison}
 
 **نسخة Python**
 
@@ -1489,6 +1491,8 @@ struct studentT student1, student2; // student1, student2 are struct studentT
 | `student1.age` | عدد صحيح (`int`) |
 | `student1.name` | array محارف (`char []`) |
 | `student1.name[3]` | محرف (`char`)، وهو النوع المخزّن في كل موضع من array name |
+
+{#TabStructTypes}
 
 وفيما يلي بعض الأمثلة على إسناد حقول متغيّر من type `struct studentT`:
 

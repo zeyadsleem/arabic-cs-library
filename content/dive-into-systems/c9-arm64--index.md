@@ -140,8 +140,8 @@ opcode D, O1, O2
 | `[x0, #8]` | memory | *(`x0` + 8) أو *(0x80c) | 0x12 |
 | `[x0, x1]` | memory | *(`x0` + `x1`) أو *(0x810) | 0x1E |
 | `[x0, w3, SXTW]` | memory (توسيع الإشارة) | *(`x0` + SignExtend(`w3`)) أو *(0x808) | 0xFD |
-| `[x0, x2, LSL, #2]` | memory مُقاسة (Scaled Memory) | *(`x0` + (`x2 | 0x12 |
-| `[x0, w3, SXTW, #1]` | ذاكرة مُقاسة (توسيع الإشارة) (Sign-Extend) | *(`x0` + SignExtend(`w3 | 0x12 |
+| `[x0, x2, LSL, #2]` | ذاكرة مُقاسة (Scaled Memory) | *(`x0` + (`x2 << 2`)) أو *(0x80c) | 0x12 |
+| `[x0, w3, SXTW, #1]` | ذاكرة مُقاسة بتوسيع الإشارة (Sign-Extend) | *(`x0` + SignExtend(`w3 << 1`)) أو *(0x80c) | 0x12 |
 
 {#Operandsa64}
 
@@ -166,6 +166,8 @@ opcode D, O1, O2
 | `add D, O1, O2` | D = O1 + O2 (تجمع O1 إلى O2 وتخزّن الناتج في D) |
 | `sub D, O1, O2` | D = O1 - O2 (تطرح O2 من O1 وتخزّن الناتج في D) |
 
+{#Basica64}
+
 لذلك، فإن تسلسل الـ instructions
 
 ```
@@ -182,7 +184,7 @@ add     w0, w0, #0x2
 
 وتساعد التعليمتان `add` و`sub` المعروضتان في [الجدول 1](#Basica64) أيضًا في الحفاظ على تنظيم مكدّس الـ program (أي **مكدّس النداء**). وتذكّر أن **pointer المكدّس** (`sp`) محجوز لدى المصرّف لإدارة مكدّس النداء. وتذكّر أيضًا من مناقشتنا السابقة عن [memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس النداء يخزّن عادةً الـ variables المحلية والمُعامِلات ويساعد الـ program في تتبّع تنفيذه (انظر [الشكل 1](#ProgramMemorya64)). وفي أنظمة ARM، ينمو مكدّس الـ execution نحو addresses *أدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند «قمة» مكدّس النداء؛ ولذلك «يشير» `sp` إلى قمة المكدّس، وقيمته هي address قمة المكدّس.
 
-![أجزاء فضاء address الـ program.](https://diveintosystems.org/images/dive-into-systems/c9-arm64-0-memparts.webp) الشكل 1. أجزاء فضاء address الـ program
+![أجزاء فضاء address الـ program.](https://diveintosystems.org/images/dive-into-systems/c9-arm64-0-memparts.webp){#ProgramMemorya64} الشكل 1. أجزاء فضاء address الـ program
 
 وتساعد التعليمتان `ldp` و`stp` المعروضتان في [الجدول 2](#Basic2) في نقل مواقع memory متعددة، وهي عادةً إما على مكدّس الـ program أو خارجه. وفي [الجدول 2](#Basic2)، يحمل الـ register `x0` address memory.
 
@@ -194,6 +196,8 @@ add     w0, w0, #0x2
 | `stp S1, S2, [x0]` | *(x0) = S1, *(x0+8) = S2 (تخزّن S1 وS2 في الموقعين *(x0) و*(x0+8) على الترتيب) |
 | `stp S1, S2, [x0, #-16]!` | تضع x0 = x0 - 16، *ثم* تخزّن *(x0) = S1, *(x0+8) = S2 |
 | `stp S1, S2, [x0], #-16` | تخزّن *(x0) = S1, *(x0+8) = S2 *ثم* تضع x0 = x0 - 16 |
+
+{#Basic2}
 
 وباختصار، تحمّل الـ instruction `ldp` زوجًا من الـ values من موقعي الـ memory المحمولين في الـ register `x0` وعند offset ثمانية من ذلك الموقع (أي `x0` + 0x8) إلى سجلي الوجهة D1 وD2 على الترتيب. وفي المقابل، تخزّن الـ instruction `stp` زوج الـ values في سجلي المصدر S1 وS2 إلى موقعي الـ memory المحمولين في الـ register `x0` وعند offset ثمانية من ذلك الـ address (أي `x0` + 0x8). ولاحظ أن المفترض هنا أن الـ values في الـ registers بستة وستين بتًا. وإذا استُخدمت registers باثنين وثلاثين بتًا بدلًا من ذلك، تتغير offsets الـ memory إلى `x0` و`x0` + 0x4 على الترتيب.
 
@@ -270,6 +274,8 @@ int adder2(int a) {
 | `sub D, O1, O2` | D = O1 - O2 |
 | `neg D, O1` | D = -(O1) |
 
+{#OtherArithmetica64}
+
 وتقابل التعليمتان `add` و`sub` الجمع والطرح وتحتاجان إلى مُعامِلين إضافةً إلى register الوجهة. وفي المقابل، تحتاج الـ instruction `neg` إلى مُعامِل واحد فقط إضافةً إلى register الوجهة.
 
 وللـ instructions الثلاث في [الجدول 1](#OtherArithmetica64) أيضًا صيغ *حمل* (carry) تتيح للـ instruction استخدام علم شرط الحمل الاختياري `C`. ويُضبط علم الحمل ذو الـ bit الواحد عند فيض عملية غير موقّعة. وسنغطي أعلام التحكم بالشروط الأخرى في القسم التالي، لكننا نصف علم الحمل هنا لتقديم الـ instructions الحسابية الإضافية. وتُعرض صيغ الحمل وترجمتها التقريبية في [الجدول 2](#OtherArithmetic2).
@@ -304,6 +310,8 @@ int adder2(int a) {
 | `msub D, O1, O2, O3` | D = O3 - (O1 × O2) |
 | `mneg D, O1, O2` | D = -(O1 × O2) |
 
+{#CompositeMultiply}
+
 ### 9.3.2. Bit Shifting Instructions (9.3.2. تعليمات إزاحة البتات) {#_bit_shifting_instructions}
 
 تتيح instructions offset الـ bits للمصرّف execution عمليات offset الـ bits. وتستغرق instructions الضرب والقسمة عادةً وقتًا طويلًا في الـ execution. وتوفّر offset الـ bits للمصرّف طريقًا مختصرًا للمضروبات والمقسومات التي تكون قوى للعدد 2. فمثلًا، لحساب `77 * 4`، سيترجم معظم المصرّفات هذه العملية إلى `77 > 2` لتجنّب استخدام الـ instruction `sdiv`.
@@ -334,11 +342,11 @@ int adder2(int a) {
 | التعليمة | الترجمة |
 | --- | --- |
 | `and D, O1, O2` | D = O1 `&` O2 |
-| `orr D, O1, O2` | D = O1 `|` O2 |
+| `orr D, O1, O2` | D = O1 `\|` O2 |
 | `eor D, O1, O2` | D = O1 `^` O2 |
 | `mvn D, O` | D = `~`O |
 | `bic D, O1, O2` | D = O1 `&` `~`O2 |
-| `orn D, O1, O2` | D = O1 `|` `~`O2 |
+| `orn D, O1, O2` | D = O1 `\|` `~`O2 |
 | `eon D, O1, O2` | D = O1 `^` `~`O2 |
 
 {#ARM64BitOps}
@@ -364,6 +372,8 @@ int adder2(int a) {
 | `cmp O1, O2` | تقارن O1 بـ O2 (تحسب O1 - O2) |
 | `tst O1, O2` | تحسب O1 `&` O2 |
 
+{#ConditionalControla64}
+
 تقارن التعليمة `cmp` بين قيمة مُعامِلين، O1 وO2. وتحديدًا، تطرح O2 من O1. وتنفّذ التعليمة `tst` عملية الضرب المنطقي (AND) على مستوى البتات. ومن الشائع رؤية تعليمة مثل:
 
 ```
@@ -384,6 +394,8 @@ cmp x0, #0
 | `N` | سالب (1: نعم، 0: لا) |
 | `V` | حدث فيض موقّع (1: نعم، 0: لا) |
 | `C` | حدث حمل حسابي/فيض غير موقّع (1: نعم، 0: لا) |
+
+{#ConditionFlagsa64}
 
 ويعرض [الجدول 2](#ConditionFlagsa64) الأعلام الشائعة المستخدمة في عمليات رمز الشرط. وبالعودة إلى التعليمة `cmp O1, O2`:
 
@@ -432,6 +444,8 @@ cmp x0, #0
 | `ge` | `cs` (`hs`) | تفرع إذا كان أكبر أو يساوي (>=) |
 | `lt` | `lo` (`cc`) | تفرع إذا كان أصغر (<) |
 | `le` | `ls` | تفرع إذا كان أصغر أو يساوي (<=) |
+
+{#ConditionalJmpa64}
 
 ### The goto Statement (عبارة goto)
 
@@ -623,6 +637,28 @@ int getSmallest(int x, int y) {
 لاحظ أن ترجمة C السابقة لـ code التجميع تختلف قليلًا عن function `getSmallest` الأصلية. ولا تهم هذه الاختلافات؛ ففحص كلتا الدالتين عن قرب يكشف أن البرنامجين متكافئان منطقيًا. لكن المصرّف يحوّل أولًا كل عبارة if إلى صيغة `goto` مكافئة، ما ينتج نسخة مختلفة قليلًا لكنها مكافئة. ويعرض [الجدول 2](#StandardGotoIfa64) تنسيق عبارة `if` القياسي وصيغة `goto` المكافئة لها.
 
 **الجدول 2. تنسيق عبارة if القياسي وصيغة goto المكافئة لها.**
+
+<table id="StandardGotoIfa64">
+<thead>
+<tr><th>عبارة if في C</th><th>صيغة goto المكافئة من المصرّف</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>if (condition) {
+    then_statement;
+}
+else {
+    else_statement;
+}</code></pre></td><td><pre><code>if (!condition) {
+        goto else;
+    }
+    then_statement;
+    goto done;
+else:
+    else_statement;
+done:</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **عبارة if في C**
 
@@ -1062,9 +1098,11 @@ int sumUp(int n){
 
 | التعليمة | الترجمة |
 | --- | --- |
-| `bl addr ` | تضع `x30 = pc + 4` وتضع `pc = addr` |
-| `blr R ` | تضع `x30 = pc + 4` وتضع `pc = R` |
+| `bl addr <fname>` | تضع `x30 = pc + 4` وتضع `pc = addr` |
+| `blr R <fname>` | تضع `x30 = pc + 4` وتضع `pc = R` |
 | `ret` | تعيد القيمة في `x0` وتضع `pc = x30` |
+
+{#FunctionManagementa64}
 
 وتؤدي التعليمتان `bl` و`ret` دورًا بارزًا في عملية استدعاء دالة لأخرى. فكلتا التعليمتين تعدّل مؤشر التعليمة (السجل `pc`). وعندما تنفّذ الدالة المستدعية التعليمة `bl`، تُحفظ قيمة `pc + 4` في السجل `x30` لتمثّل عنوان العودة، أي عنوان البرنامج الذي تستأنف عنده الدالة المستدعية تنفيذها بمجرد انتهاء الدالة المستدعاة. كما تستبدل التعليمة `bl` قيمة `pc` بعنوان الدالة المستدعاة.
 
@@ -1258,6 +1296,29 @@ printf("x is %d\n", x);
 لنعد إلى مسألة جمع مجموعة الأعداد الصحيحة الموجبة من 1 إلى *n*. ناقشنا في أقسام سابقة دالة `sumUp` لإنجاز هذه المهمة. ويعرض [الجدول 1](#RecursiveSuma64) دالة مرتبطة تُسمى `sumDown` تجمع الأعداد بالترتيب العكسي (من *n* إلى 1)، ومكافئها العودي:
 
 **الجدول 1. النسخة التكرارية والنسخة العودية من دالة `sumDown`.**
+
+<table id="RecursiveSuma64">
+<thead>
+<tr><th>Iterative</th><th>Recursive</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>int sumDown(int n) {
+    int total = 0;
+    int i = n;
+    while (i &gt; 0) {
+        total += i;
+        i--;
+    }
+    return total;
+}</code></pre></td><td><pre><code>int sumr(int n) {
+    if (n &lt;= 0) {
+        return 0;
+    }
+    return n + sumr(n-1);
+}</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **تكرارية**
 
@@ -1586,7 +1647,7 @@ Dump of assembler code for function sumMat:
 
 تطبيق المصفوفة الرياضية غير المتتابعة أعقد قليلًا. ويوضح [الشكل 4](#DynamicMatrix6a64) كيف قد يُرتَّب `M2` في الذاكرة.
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-3-dynamicMatrixLayout.webp) الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-3-dynamicMatrixLayout.webp){#DynamicMatrix6a64} الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
 
 لاحظ أن مصفوفة المؤشرات في `M2` متتابعة، وأن كل مصفوفة يشير إليها عنصر ما من `M2` (مثل `M2[i]`) متتابعة. لكن المصفوفات الفردية غير متتابعة مع بعضها. ولأن `M2` مصفوفة مؤشرات، يشغل كل عنصر من `M2` ثمانية بايتات. وفي المقابل، لأن كل `M2[i]` مصفوفة `int`، تتباعد عناصر كل مصفوفة `M2[i]` أربعة بايتات.
 
@@ -1680,7 +1741,7 @@ Dump of assembler code for function sumMatrix:
 
 لنفكّر في مثال للوصول إلى `M2[1][2]` (الشكل معاد إدراجه أدناه).
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-4-dynamicMatrixLayout.webp)
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c9-arm64-4-dynamicMatrixLayout.webp){#DynamicMatrix6a64repro}
 
 لاحظ أن `M2` يبدأ عند موقع الذاكرة a0. ويحسب المصرّف أولًا عنوان `M2[1]` بضرب 1 في 8 (`sizeof(int *)`) وإضافته إلى عنوان `M2` (a0)، فينتج العنوان الجديد a8. ويؤدي إلغاء الإشارة عن هذا العنوان إلى العنوان المرتبط بـ `M2[1]`، أي a36. ثم يضرب المصرّف الفهرس 2 في 4 (`sizeof(int)`)، ويضيف الناتج (8) إلى a36، فينتج عنوان نهائي هو a44. ويُلغي إلغاء الإشارة عن العنوان a44 إلى القيمة 5. وبالفعل، فإن العنصر في [DynamicMatrix6a64repro](#DynamicMatrix6a64repro) المقابل لـ `M2[1][2]` له القيمة 5.
 

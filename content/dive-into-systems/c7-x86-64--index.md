@@ -207,6 +207,8 @@ $ less output
 | `add S, D` | S + D → D (يضيف S إلى D ويخزّن النتيجة في D) |
 | `sub S, D` | D - S → D (يطرح S *من* D ويخزّن النتيجة في D) |
 
+{#Basic}
+
 لذلك، فإن تسلسل الـ instructions
 
 ```
@@ -221,11 +223,23 @@ add    $0x2,%eax
 
 تشكّل الـ instructions الثلاث المعروضة في [الجدول 1](#Basic) أيضًا اللبنات الأساسية للـ instructions التي تحافظ على تنظيم مكدّس الـ program (أي **مكدّس الاستدعاء**). وتذكّر أن السجلين `%rbp` و`%rsp` يشيران إلى مؤشّر *الـ frame* ومؤشّر *المكدّس* على الترتيب، ويحتفظ بهما المترجم لإدارة مكدّس الاستدعاء. وتذكّر من مناقشتنا السابقة لـ[memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس الاستدعاء يخزّن عادةً الـ variables المحلية والـ operands ويساعد الـ program على تتبع تنفيذه (انظر [الشكل 1](#ProgramMemory)). وفي أنظمة x86-64، ينمو مكدّس الـ execution نحو الـ addresses *الأدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند "قمة" المكدّس.
 
-![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-memparts.webp) الشكل 1. أجزاء فضاء عنونة الـ program
+![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-memparts.webp){#ProgramMemory} الشكل 1. أجزاء فضاء عنونة الـ program
 
 توفّر بنية x86-64 تعليمتين ([الجدول 2](#Stack)) لتبسيط إدارة مكدّس الاستدعاء.
 
 **الجدول 2. instructions إدارة المكدّس**
+
+<table id="Stack">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>push S</code></td><td><p>تدفع نسخة من S إلى قمة المكدّس. مكافئ لـ:</p><pre><code>sub $0x8, %rsp
+mov S, (%rsp)</code></pre></td></tr>
+<tr><td><code>pop D</code></td><td><p>تسحب العنصر الأعلى من المكدّس وتضعه في الموقع D. مكافئ لـ:</p><pre><code>mov (%rsp), D
+add $0x8, %rsp</code></pre></td></tr>
+</tbody>
+</table>
 
 **الـ instruction**
 
@@ -443,6 +457,8 @@ retq
 | `cmp R1, R2` | يقارن R2 بـR1 (أي يحسب R2 - R1) |
 | `test R1, R2` | يحسب R1 & R2 |
 
+{#ConditionalControl}
+
 تقارن الـ instruction `cmp` قيمتي سجلين، R2 وR1. وتحديدًا، تطرح R1 من R2. وتنفّذ الـ instruction `test` عملية AND على مستوى الـ bits. ومن الشائع رؤية instruction مثل:
 
 ```
@@ -464,6 +480,8 @@ cmp $0, %rax
 | `OF` | هل حدث فيض (1: نعم؛ 0: لا) |
 | `CF` | هل حدث حمل حسابي (1: نعم؛ 0: لا) |
 
+{#ConditionFlags}
+
 يعرض [الجدول 2](#ConditionFlags) الرايات الشائعة المستخدمة في عمليات رمز الحالة. وبالعودة إلى الـ instruction `cmp R1, R2`:
 
 - تُضبط راية `ZF` على 1 إذا كان R1 وR2 متساويين.
@@ -483,6 +501,8 @@ cmp $0, %rax
 | --- | --- |
 | `jmp L` | القفز إلى الموقع المحدّد بـL |
 | `jmp *addr` | القفز إلى الـ address المحدّد |
+
+{#DirectJmp}
 
 يسرد [الجدول 3](#DirectJmp) مجموعة instructions القفز المباشر؛ ويشير `L` إلى **symbolic label (وسم رمزي)** يعمل كمعرّف في ملف كائن الـ program. وتتكون جميع الوسوم من بعض الحروف والأرقام متبوعة بنقطتين رأسيتين. ويمكن أن تكون الوسوم *محلية* أو *عامة* ضمن نطاق ملف الكائن. وتميل وسوم الـ functions إلى أن تكون *عامة* وتتكون عادةً من اسم الـ function ونقطتين رأسيتين. فمثلًا، يُستخدم `main:` (أو `:` ) لوسم function `main` المعرّفة من المستخدم. وحسب الاصطلاح، تُسبق الوسوم *المحلية* عادةً بنقطة. وقد يصادف المرء وسمًا محليًا باسم مثل `.L1` في سياق عبارة `if` أو loop.
 
@@ -702,6 +722,27 @@ int getSmallest(int x, int y) {
 لاحظ أن ترجمة code التجميع السابقة إلى C مختلفة قليلًا عن الـ function `getSmallest` الأصلية. ولا تهم هذه الفروق؛ فالتدقيق في كلتا الدالتين يكشف أن البرنامجين متكافئان منطقيًا. غير أن المترجم يحوّل أولًا أي عبارة `if` إلى صيغة `goto` مكافئة، ما ينتج النسخة المختلفة قليلًا لكن المكافئة. ويعرض [الجدول 2](#StandardGotoIf) صيغة عبارة `if` القياسية وصيغتها المكافئة بـ`goto`:
 
 **الجدول 2. صيغة عبارة if القياسية وصيغتها المكافئة بـgoto.**
+
+<table id="StandardGotoIf">
+<thead>
+<tr><th>عبارة if في C</th><th>صيغة goto المكافئة من المصرّف</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>if (condition) {
+    then_statement;
+}
+else {
+    else_statement;
+}</code></pre></td><td><pre><code>if (!condition) {
+        goto else;
+    }
+    then_statement;
+    goto done;
+else:
+    else_statement;
+done:</code></pre></td></tr>
+</tbody>
+</table>
 
 **عبارة if في C**
 
@@ -1119,6 +1160,19 @@ int sumUp(int n){
 
 **الجدول 1. تعليمات إدارة الدوال الشائعة**
 
+<table id="FunctionManagement">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>leaveq</code></td><td><p>يهيّئ المكدّس لمغادرة الدالة. مكافئ لـ:</p><pre><code>mov %rbp, %rsp
+pop %rbp</code></pre></td></tr>
+<tr><td><code>callq addr &lt;fname&gt;</code></td><td><p>تنقل الـ frame النشط إلى الدالة المستدعاة. مكافئ لـ:</p><pre><code>push %rip
+mov addr, %rip</code></pre></td></tr>
+<tr><td><code>retq</code></td><td><p>تعيد الـ frame النشط إلى الدالة المستدعِية. مكافئ لـ:</p><pre><code>pop %rip</code></pre></td></tr>
+</tbody>
+</table>
+
 **التعليمة**
 
 `leaveq`
@@ -1176,6 +1230,8 @@ pop %rip
 | المعامل 5 | %r8 |
 | المعامل 6 | %r9 |
 | المعامل 7 فأكثر | على مكدّس الاستدعاء |
+
+{#FunctionParameters}
 
 تُحمَّل المعاملات الستة الأولى للدالة في السجلات `%rdi` و`%rsi` و`%rdx` و`%rcx` و`%r8` و`%r9` على الترتيب. وتُحمَّل أي معاملات إضافية تباعًا في مكدّس الاستدعاء حسب حجمها (إزاحات 4 بايتات لبيانات 32 بت، وإزاحات 8 بايتات لبيانات 64 بت).
 

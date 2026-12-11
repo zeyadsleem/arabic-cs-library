@@ -196,6 +196,8 @@ source: https://diveintosystems.org/book/C5-Arch/index.html
 | 1 | 0 | 1 | 0 | 1 |
 | 1 | 1 | 0 | 0 | 0 |
 
+{#nandnorxorTT}
+
 تظهر بوابات NAND وNOR وXOR في رسومات الدوائر كما في [الشكل 3](#Fignandnorxor).
 
 ![بوابات XOR وNAND وNOR المنطقية.](https://diveintosystems.org/images/dive-into-systems/c5-arch-2-nandnorxor.webp){#Fignandnorxor} الشكل 3. بوابات NAND وNOR وXOR المنطقية.
@@ -303,6 +305,8 @@ A AND B   # is 1 when A and B are both 1
 | 0 | 1 | 1 | 0 | 1 |
 | 1 | 0 | 1 | 0 | 1 |
 | 1 | 1 | 0 | 0 | 0 |
+
+{#TableTruthNANDNORXOR}
 
 تُبنى النسخ متعددة البتّات من هذه الدوائر من نسخ متعددة من بتّة واحدة منها بطريقة مشابهة لكيفية بناء [بوابة AND من 4 بتّات](https://diveintosystems.org/book/C5-Arch/gates.html#_basic_logic_gates) من أربع بوابات AND من بتّة واحدة.
 

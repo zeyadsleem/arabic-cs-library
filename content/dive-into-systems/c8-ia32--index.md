@@ -193,6 +193,8 @@ $ less output
 | `add S, D` | S + D → D (يضيف S إلى D ويخزّن النتيجة في D) |
 | `sub S, D` | D - S → D (يطرح S *من* D ويخزّن النتيجة في D) |
 
+{#Basic32}
+
 لذلك، فإن تسلسل الـ instructions
 
 ```
@@ -207,11 +209,24 @@ add    $0x2,%eax
 
 تشكّل الـ instructions الثلاث المعروضة في [الجدول 1](#Basic32) أيضًا اللبنات الأساسية للـ instructions التي تحافظ على تنظيم مكدّس الـ program (أي **مكدّس الاستدعاء**). وتذكّر أن السجلين `%ebp` و`%esp` يشيران إلى مؤشّر *الـ frame* ومؤشّر *المكدّس* على الترتيب، ويحتفظ بهما المترجم لإدارة مكدّس الاستدعاء. وتذكّر من مناقشتنا السابقة لـ[memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس الاستدعاء يخزّن الـ variables المحلية والـ operands ويساعد الـ program على تتبع تنفيذه (انظر [الشكل 1](#ProgramMemory32)).
 
-![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c8-ia32-0-memparts.webp) الشكل 1. أجزاء فضاء عنونة الـ program
+![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c8-ia32-0-memparts.webp){#ProgramMemory32} الشكل 1. أجزاء فضاء عنونة الـ program
 
 في أنظمة IA32، ينمو مكدّس الـ execution نحو الـ addresses *الأدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند "قمة" المكدّس. وتوفّر بنية x86 تعليمتين ([الجدول 2](#Stack32)) لتبسيط إدارة مكدّس الاستدعاء.
 
 **الجدول 2. instructions إدارة المكدّس**
+
+<table id="Stack32">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>push S</code></td><td><p>تدفع نسخة من <code>S</code> إلى قمة المكدّس. مكافئ لـ:</p><pre><code>sub $4, %esp
+mov S, (%esp)</code></pre></td></tr>
+<tr><td><code>pop D</code></td><td><p>تسحب العنصر الأعلى من المكدّس وتضعه في الموقع <code>D</code>. مكافئ لـ:</p><pre><code>mov (%esp), D
+add $4, %esp</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **الـ instruction**
 
@@ -421,6 +436,8 @@ ret
 | `cmp R1, R2` | يقارن R2 بـR1 (أي يحسب R2 - R1) |
 | `test R1, R2` | يحسب R1 & R2 |
 
+{#ConditionalControl32}
+
 تقارن الـ instruction `cmp` قيمتي سجلين، R2 وR1. وتحديدًا، تطرح R1 من R2. وتنفّذ الـ instruction `test` عملية AND على مستوى الـ bits. ومن الشائع رؤية instruction مثل:
 
 ```
@@ -442,6 +459,8 @@ cmp $0, %eax
 | `OF` | هل حدث فيض (1: نعم؛ 0: لا) |
 | `CF` | هل حدث حمل حسابي (1: نعم؛ 0: لا) |
 
+{#ConditionFlags32}
+
 يعرض [الجدول 2](#ConditionFlags32) الرايات الشائعة المستخدمة في عمليات رمز الحالة. وبالعودة إلى الـ instruction `cmp R1, R2`:
 
 - تُضبط راية `ZF` على 1 إذا كان R1 وR2 متساويين.
@@ -461,6 +480,8 @@ cmp $0, %eax
 | --- | --- |
 | `jmp L` | القفز إلى الموقع المحدّد بـL |
 | `jmp *addr` | القفز إلى الـ address المحدّد |
+
+{#DirectJmp32}
 
 يسرد [الجدول 3](#DirectJmp32) مجموعة instructions القفز المباشر؛ ويشير `L` إلى **symbolic label (وسم رمزي)** يعمل كمعرّف في ملف كائن الـ program. وتتكون جميع الوسوم من بعض الحروف والأرقام متبوعة بنقطتين رأسيتين. ويمكن أن تكون الوسوم *محلية* أو *عامة* ضمن نطاق ملف الكائن. وتميل وسوم الـ functions إلى أن تكون *عامة* وتتكون عادةً من اسم الـ function ونقطتين رأسيتين. فمثلًا، يُستخدم `main:` (أو `:`) لوسم function `main` المعرّفة من المستخدم. وحسب الاصطلاح، تُسبق الوسوم *المحلية* بنقطة. وقد يصادف المرء وسمًا محليًا باسم مثل `.L1` في سياق عبارة `if` أو loop.
 
@@ -672,6 +693,28 @@ int getSmallest(int x, int y) {
 لاحظ أن ترجمة code التجميع السابقة إلى C مختلفة قليلًا عن الـ function `getSmallest` الأصلية. ولا تهم هذه الفروق؛ فالتدقيق في كلتا الدالتين يكشف أن البرنامجين متكافئان منطقيًا. غير أن المترجم يحوّل أولًا أي عبارة `if` إلى صيغة `goto` مكافئة، ما ينتج النسخة المختلفة قليلًا لكن المكافئة. ويعرض [الجدول 2](#StandardGotoIf32) صيغة عبارة `if` القياسية وصيغتها المكافئة بـ`goto`:
 
 **الجدول 2. صيغة عبارة `if` القياسية وصيغتها المكافئة بـ`goto`.**
+
+<table id="StandardGotoIf32">
+<thead>
+<tr><th>عبارة C <code>if</code></th><th>صيغة <code>goto</code> المكافئة لدى المصرّف</th></tr>
+</thead>
+<tbody>
+<tr><td><pre><code>if (condition) {
+    then_statement;
+}
+else {
+    else_statement;
+}</code></pre></td><td><pre><code>if (!condition) {
+        goto else;
+    }
+    then_statement;
+    goto done;
+else:
+    else_statement;
+done:</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **عبارة `if` في C**
 
@@ -1064,6 +1107,20 @@ int sumUp(int n){
 يحتوي [الجدول 1](#FunctionManagement32) على عدة تعليمات إضافية يستخدمها المترجم لإدارة الدوال الأساسية.
 
 **الجدول 1. تعليمات إدارة الدوال الشائعة**
+
+<table id="FunctionManagement32">
+<thead>
+<tr><th>الـ instruction</th><th>الترجمة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>leave</code></td><td><p>يهيّئ المكدّس لمغادرة الدالة. مكافئ لـ:</p><pre><code>mov %ebp, %esp
+pop %ebp</code></pre></td></tr>
+<tr><td><code>call addr &lt;fname&gt;</code></td><td><p>تنقل الـ frame النشط إلى الدالة المستدعاة. مكافئ لـ:</p><pre><code>push %eip
+mov addr, %eip</code></pre></td></tr>
+<tr><td><code>ret</code></td><td><p>تعيد الـ frame النشط إلى الدالة المستدعِية. مكافئ لـ:</p><pre><code>pop %eip</code></pre></td></tr>
+</tbody>
+</table>
+
 
 **التعليمة**
 
@@ -1636,7 +1693,7 @@ int sumMat(int *m, int rows, int cols) {
 
 تطبيق المصفوفة غير المتجاورة أعقد قليلًا. ويوضّح [الشكل 4](#DynamicMatrix632) كيف قد يكون `M2` مرتّبًا في الذاكرة.
 
-![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c8-ia32-3-dynamicMatrixLayout.webp) الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
+![تخطيط المصفوفة M2 غير المتجاور](https://diveintosystems.org/images/dive-into-systems/c8-ia32-3-dynamicMatrixLayout.webp){#DynamicMatrix632} الشكل 4. تخطيط المصفوفة M2 غير المتجاور في الذاكرة
 
 لاحظ أن مصفوفة المؤشرات متجاورة، وأن كل مصفوفة يشير إليها عنصر من `M2` (مثل `M2[i]`) متجاورة. غير أن المصفوفات الفردية غير متجاورة مع بعضها.
 
