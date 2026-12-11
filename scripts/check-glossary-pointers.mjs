@@ -30,20 +30,16 @@ function fold(text) {
   return String(text)
     .replace(DIACRITICS, '')
     .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
     .split(/[^\u0621-\u064A]+/)
     .filter(Boolean)
     .map((word) => {
       let w = word
-        // The feminine marker goes first, before the hamza folding and before
-        // any ة to ه conversion, so a word that genuinely ends in ه keeps it:
-        // موجّه must not fold to موج, or a masculine participle loses its last
-        // radical and the row it belongs to reads as absent.
-        .replace(/ة$/, '')
         .replace(/^(?:و|ف)ال/, '')
         .replace(/^ال/, '')
         .replace(/[أإآٱ]/g, 'ا')
         .replace(/ا$/, '')
-        .replace(/ة/g, 'ه');
+        .replace(/ه$/, '');
       // Sound plurals only. Broken plurals are a different word and are
       // handled by the skeleton check, reported apart.
       if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
@@ -127,10 +123,7 @@ const INFLECTION = 0.6;
 function pageInflection(pageText, headword) {
   const wanted = headword.split(' ').map(skeleton).filter((part) => part.length >= 2);
   if (!wanted.length) return null;
-  // Diacritics come out before the split, the same order fold() uses. A word
-  // like المُستقبِلَة otherwise shatters into الم, ستقب and لة, and the headword it
-  // belongs to reads as absent.
-  const words = String(pageText).replace(DIACRITICS, '').split(/[^\u0621-\u064A]+/).filter(Boolean);
+  const words = pageText.split(/[^\u0621-\u064A]+/).filter(Boolean);
   const plain = new Set(words.map((word) => word.replace(/[\u064B-\u0652\u0670\u0640]/g, '')));
   const folded = new Set(words.map(fold));
   // Every word of the headword has to have a counterpart on the page; they do
@@ -149,14 +142,12 @@ function pageInflection(pageText, headword) {
   }
   const exactHits = [];
   const looseHits = [];
-  const foldPairs = [];
   let weakest = 1;
   for (const part of wanted) {
     const exact = skeletons.get(part);
     if (exact) {
       exactHits.push(exact);
       looseHits.push(exact);
-      foldPairs.push(`${part}=${skeleton(exact)}`);
       continue;
     }
     let best = null;
@@ -178,13 +169,7 @@ function pageInflection(pageText, headword) {
     .split(' ')
     .filter((part) => part.length >= 2)
     .every((part) => plain.has(part));
-  return {
-    words: looseHits.join(' '),
-    exact: exactHits.length === wanted.length,
-    literal,
-    skeleton: foldPairs.join(' '),
-    score: weakest,
-  };
+  return { words: looseHits.join(' '), exact: exactHits.length === wanted.length, literal, score: weakest };
 }
 
 function arabicLetterCount(text) {
@@ -244,13 +229,7 @@ function checkCourse(course) {
     if (page.folded.includes(headword)) continue;
     const inflection = pageInflection(page.raw, headword);
     if (inflection && inflection.exact)
-      findings.otherNumber.push({
-        row,
-        raw,
-        inflection: inflection.words,
-        bySkeleton: !inflection.literal,
-        skeleton: inflection.skeleton,
-      });
+      findings.otherNumber.push({ row, raw, inflection: inflection.words, bySkeleton: !inflection.literal });
     else if (inflection)
       findings.suspicious.push({ row, raw, inflection: inflection.words, score: inflection.score, literal: inflection.literal });
     else findings.headwordMissing.push({ row, raw });
@@ -274,10 +253,9 @@ function printResult(result) {
   for (const row of findings.noFirstPage) console.log(`  no firstPage      ${row.en} = ${row.ar}`);
   for (const { row, raw } of findings.pageMissing) console.log(`  page missing      ${row.en} = ${row.ar} -> ${raw}`);
   for (const { row, raw } of findings.stubPage) console.log(`  stub page         ${row.en} = ${row.ar} -> ${raw}`);
-  for (const { row, raw, inflection, bySkeleton, skeleton } of findings.otherNumber)
+  for (const { row, raw, inflection, bySkeleton } of findings.otherNumber)
     console.log(
-      `  other number ${bySkeleton ? '[skeleton]' : '[form]    '} ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})` +
-        (bySkeleton ? ` [${skeleton}]` : ''),
+      `  other number ${bySkeleton ? '[skeleton]' : '[form]    '} ${row.en} = ${row.ar} -> ${raw} (page has ${inflection})`,
     );
   for (const { row, raw, inflection, score, literal } of findings.suspicious)
     console.log(

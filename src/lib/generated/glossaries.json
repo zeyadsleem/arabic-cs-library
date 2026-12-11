@@ -1230,7 +1230,7 @@
       },
       {
         "en": "bubble sort",
-        "ar": "ترتيب بالفقاعة",
+        "ar": "ترتيب الفقاعة",
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page names it Bubblesort and adds خوارزمية الفقاعة"
@@ -21142,7 +21142,7 @@
       },
       {
         "en": "full-stack",
-        "ar": "كامل المكدس",
+        "ar": "متكامل",
         "firstPage": "getting-started--index",
         "firstSection": "حالات الاستخدام"
       },
