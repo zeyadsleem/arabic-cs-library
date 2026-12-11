@@ -286,7 +286,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 HTTP/1.1 403 Forbidden
 ```
 
-## Re-enable Block Public Access (إعادة تمكين حظر الوصول العام)
+## Re-enable Block Public Access (إعادة تفعيل حجب الوصول العام)
 
 ```bash
 aws s3api put-public-access-block \

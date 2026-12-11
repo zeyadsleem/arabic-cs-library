@@ -153,7 +153,7 @@ arn:aws:<service>:<region>:<account-id>:<resource-type>/<resource-id>
 
 الـ policy الموجودة بمفردها لا تفعل شيئًا. عليك إرفاقها بـ IAM user أو group أو role.
 
-### Using the console (باستخدام وحدة التحكم)
+### Using the console (باستخدام لوحة التحكم)
 
 1. انتقل إلى **IAM** > **Policies** > **Create policy**.
 2. انقر على علامة تبويب **JSON** (المحرر المرئي جيد للاستكشاف، لكن يجب أن تعرف JSON).

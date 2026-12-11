@@ -527,7 +527,7 @@ aws s3api head-object \
 
 يجب أن تكون قيمة `ContentType` هي `text/css`. وافحص ملف JavaScript بالطريقة نفسها — ويجب أن تكون `text/javascript`.
 
-## Summary (الخلاصة)
+## Summary (الملخّص)
 
 لقد نشرت موقعًا ثابتًا على S3 مع:
 

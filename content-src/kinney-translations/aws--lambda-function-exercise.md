@@ -76,7 +76,7 @@ npm install -D typescript @types/aws-lambda @types/node
 
 يعيد `aws iam get-role --role-name my-frontend-app-lambda-role` الدور بسياسة الثقة الصحيحة. ويعرض `aws iam list-attached-role-policies --role-name my-frontend-app-lambda-role` السياسة `AWSLambdaBasicExecutionRole`.
 
-## Package and Deploy (التضمين والنشر)
+## Package and Deploy (التغليف والنشر)
 
 أنشئ ملف zip الخاص بالنشر من المخرجات المُصرّفة:
 

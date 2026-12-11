@@ -138,5 +138,12 @@
     "kind": "clipped-arabic",
     "text": "A real migration strategy (استراتيجية الترحيل في العالم الحقيقي)",
     "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/aws--parameter-store-hierarchical-configuration.md",
+    "kind": "clipped-arabic",
+    "text": "Versioning (الإصدارات)",
+    "reason": "Recorded correction: the heading said إدارة الإصدارات, a calque of \"version management\", while the course's row and four other headings say versioning = الإصدارات (the S3 pages: Enable Versioning (تمكين الإصدارات)). Shorter on purpose; the reason is in the commit that made it."
   }
 ]
