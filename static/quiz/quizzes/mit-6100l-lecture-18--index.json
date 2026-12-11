@@ -11,12 +11,12 @@
         "الوراثة بين الأصناف وتعديل السلوك الموروث",
         "الاستدعاء الذاتي على القوائم المتداخلة والقواميس",
         "قراءة الملفات وكتابتها ومعالجة أخطاء الإدخال",
-        "dunder methods (دوال dunder) وأمثلة عليها"
+        "dunder methods (طرائق dunder) وأمثلة عليها"
       ],
       "answer": [
         "3"
       ],
-      "explanation": "الصفحة تضع تحت الموضوع «object oriented programming (البرمجة كائنية التوجه): dunder methods (دوال dunder)، وأمثلة»."
+      "explanation": "الصفحة تضع تحت الموضوع «object oriented programming (البرمجة كائنية التوجه): dunder methods (طرائق dunder)، وأمثلة»."
     },
     {
       "id": "l18-reading",
