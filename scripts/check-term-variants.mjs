@@ -162,17 +162,14 @@ function normalizeArabic(text) {
 // Longest first: وال before ال. Only the article and the clitics that carry it:
 // a single ب or ك is also the first letter of ordinary words (بيئة, كائنات), so
 // stripping it would fold names that only look alike.
-// The conjunction is part of an إضافة the pages write in full (التقسيم والتغلب)
-// while the glossary keeps the bare headword (تقسيم وتغلب), so و and ف fold too,
-// but only when four letters are left behind: وقت and وجه must not lose theirs.
-const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال', 'و', 'ف'];
+const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
 
 function arabicWordKey(word) {
   let w = word;
   for (const prefix of AR_PREFIXES) {
     // The bare article is stripped down to two letters, because الصف is a
     // three-letter word; the longer clitics need three left behind.
-    const floor = prefix === 'ال' ? 2 : prefix.length === 1 ? 4 : 3;
+    const floor = prefix === 'ال' ? 2 : 3;
     if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
       w = w.slice(prefix.length);
       break;
@@ -201,6 +198,25 @@ function arabicKey(text) {
 // فرعي stays فرعي when nothing says فرع. This is the difference between "the
 // same name in a possessive" and "a different word that ends the same way".
 const AR_PRONOUNS = ['ها', 'هم', 'هن', 'كم', 'كن', 'نا', 'ي', 'ك', 'ه'];
+
+// A conjunction is part of an إضافة the pages write in full (زوج مفتاح وقيمة
+// against زوج المفتاح والقيمة) while the glossary keeps the bare headword. و and
+// ف are also the first letter of ordinary words (فيزيائية, ورقية), so they are
+// stripped only when what is left is already another name for the same term in
+// the same run, never on their own.
+function foldConjunction(key, known) {
+  if (known.has(key)) return key;
+  const words = key.split(' ');
+  for (let i = 0; i < words.length; i += 1) {
+    for (const conjunction of ['و', 'ف']) {
+      const word = words[i];
+      if (word.length - 1 < 4 || !word.startsWith(conjunction)) continue;
+      const candidate = [...words.slice(0, i), word.slice(1), ...words.slice(i + 1)].join(' ');
+      if (known.has(candidate)) return candidate;
+    }
+  }
+  return key;
+}
 
 function foldPronoun(key, known) {
   const words = key.split(' ');
@@ -324,7 +340,7 @@ function readGlossary(course) {
 
 // The closing parenthesis may be followed by the sentence's full stop inside the
 // bold: **الصياغة (Syntax).**
-const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)[.,؛]?\s*\*\*/g;
+const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)([.,؛:])?\s*\*\*/g;
 // Italic is a gloss shape too: xv6 writes every pair as *العمليّة (process)*.
 // Single asterisk and single underscore, matched after the bold spans and the
 // inline code are taken out, so **bold** is not read a second time as italic.
@@ -375,7 +391,7 @@ function splitGloss(left, right, maxWords) {
 
 function extractSites(files, maxWords, withHeadings, withPlain) {
   const sites = [];
-  const stats = { boldSpans: 0, italicSpans: 0, headingSpans: 0, plainSpans: 0 };
+  const stats = { boldSpans: 0, italicSpans: 0, headingSpans: 0, plainSpans: 0, colonSpans: 0 };
   for (const file of files) {
     const lines = fs.readFileSync(file, 'utf8').split('\n');
     let fenced = false;
@@ -405,7 +421,12 @@ function extractSites(files, maxWords, withHeadings, withPlain) {
       while ((match = BOLD_GLOSS.exec(line))) {
         stats.boldSpans += 1;
         const gloss = splitGloss(match[1], match[2], maxWords);
-        if (gloss) sites.push({ ...gloss, ...where, kind: 'prose' });
+        if (!gloss) continue;
+        // **concurrency (التزامن):** reads the same to a reader as the colon
+        // outside the bold. Counted apart so the library can see how much of
+        // itself is written that way.
+        if (match[3] === ':') stats.colonSpans += 1;
+        sites.push({ ...gloss, ...where, kind: 'prose', colon: match[3] === ':' });
       }
       // Everything the bold pass has already read, plus inline code, comes out
       // before italics are looked for.
@@ -464,7 +485,7 @@ function groupNames(records, termOf, arabicOf, whereOf) {
     const known = new Set(bucket.keys());
     const folded = new Map();
     for (const [name, entry] of bucket) {
-      const target = foldPronoun(name, known);
+      const target = foldConjunction(foldPronoun(name, known), known);
       if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), sites: [] });
       const into = folded.get(target);
       into.count += entry.count;
@@ -532,11 +553,12 @@ function analyse(course) {
     if (!entries) continue;
     glossed.add(matchKey(en));
     const entryNames = new Set(entries.map((entry) => arabicKey(entry.ar)));
-    const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames)));
+    const strays = names.filter((name) => !entryNames.has(foldConjunction(foldPronoun(name.key, entryNames), entryNames)));
     if (!strays.length) continue;
     const row = {
       en,
       entry: [...new Set(entries.map((entry) => entry.ar))],
+      entryKeys: [...new Set(entries.map((entry) => arabicKey(entry.ar)))],
       names: strays,
     };
     // A page that writes the entry's term in the other number is answering a
@@ -570,6 +592,7 @@ function analyse(course) {
     proseSites: sites.filter((site) => site.kind === 'prose').length,
     italicSites: sites.filter((site) => site.kind === 'italic').length,
     plainSites: sites.filter((site) => site.kind === 'plain').length,
+    colonSites: sites.filter((site) => site.colon).length,
     headingSites: sites.filter((site) => site.kind === 'heading').length,
     arabicFirstSites: sites.filter((site) => site.order === 'arabic-first').length,
     glossaryConflicts,
@@ -611,7 +634,8 @@ function printRows(title, rows, limit, withSites, withEntry) {
 function printReport(result) {
   console.log(`${result.course}: ${result.pages} pages in ${result.pagesDir}/, ${result.glossSites} gloss sites`
     + ` (${result.proseSites} bold, ${result.italicSites} italic, ${result.plainSites} plain,`
-    + ` ${result.headingSites} heading, ${result.arabicFirstSites} written Arabic-first)`);
+    + ` ${result.headingSites} heading, ${result.arabicFirstSites} written Arabic-first,`
+    + ` ${result.colonSites} with the colon inside the bold)`);
   console.log(result.glossaryTerms
     ? `glossary: ${result.glossaryTerms} terms from ${result.glossaryFiles.join(', ')}`
     : 'glossary: none found, so only the page variants are checked (a course with no glossary has nothing to drift from yet)');
@@ -622,7 +646,7 @@ function printReport(result) {
 
   printRows('GLOSSARY CONFLICTS: one term, two names', result.glossaryConflicts, flags.limit, false, false);
   printRows('PAGE VARIANTS: one term, two names', result.pageVariants, flags.limit, flags.raw, true);
-  printRows('DRIFT: the pages name it something the glossary does not', result.drift, flags.limit, true, true);
+  printRows('DRIFT: the pages name it something the glossary does not', result.drift, result.drift.length, true, true);
   printRows('NUMBER FORMS: the entry\'s term written in the other number', result.numberForms, flags.limit, flags.raw, true);
 
   if (result.glossaryTerms && result.unglossed.length) {
