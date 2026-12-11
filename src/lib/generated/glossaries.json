@@ -14894,6 +14894,12 @@
         "firstSection": ""
       },
       {
+        "en": "latency",
+        "ar": "زمن الانتقال",
+        "firstPage": "primer-on-latency-and-bandwidth--index",
+        "firstSection": "1.2"
+      },
+      {
         "en": "Latency and Jitter in Mobile Networks",
         "ar": "زمن الاستجابة والتذبذب في الشبكات المحمولة",
         "firstPage": "mobile-networks--index",
@@ -15224,10 +15230,22 @@
         "firstSection": ""
       },
       {
+        "en": "processing delay",
+        "ar": "زمن المعالجة",
+        "firstPage": "primer-on-latency-and-bandwidth--index",
+        "firstSection": "1.2"
+      },
+      {
         "en": "Propagation and Queuing Latency",
         "ar": "زمن انتشار البيانات وزمن طابور الانتظار",
         "firstPage": "websocket--index",
         "firstSection": ""
+      },
+      {
+        "en": "propagation delay",
+        "ar": "زمن الانتشار",
+        "firstPage": "primer-on-latency-and-bandwidth--index",
+        "firstSection": "1.2"
       },
       {
         "en": "Proportional Rate Reduction for TCP",
@@ -15264,6 +15282,12 @@
         "ar": "تجميع كل القطع معًا",
         "firstPage": "webrtc--index",
         "firstSection": ""
+      },
+      {
+        "en": "queuing delay",
+        "ar": "زمن الانتظار في الطابور",
+        "firstPage": "primer-on-latency-and-bandwidth--index",
+        "firstSection": "1.2"
       },
       {
         "en": "Real-Time Network Transports",
@@ -15594,6 +15618,12 @@
         "ar": "ترجمة أداء الويب إلى نقود وسنتات",
         "firstPage": "primer-on-web-performance--index",
         "firstSection": ""
+      },
+      {
+        "en": "transmission delay",
+        "ar": "زمن الإرسال",
+        "firstPage": "primer-on-latency-and-bandwidth--index",
+        "firstSection": "1.2"
       },
       {
         "en": "Tuning Application Behavior",
