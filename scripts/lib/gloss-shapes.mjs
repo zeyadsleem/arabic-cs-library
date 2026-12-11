@@ -419,7 +419,12 @@ export function extractSites(files, { maxWords, withHeadings, withPlain, root })
       const heading = HEADING.exec(line);
       if (heading) {
         if (!withHeadings) continue;
-        const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(heading[2]);
+        // A docs-site heading ends with an anchor: "## Install it (ثبّتها)
+        // {#install-it}". The anchor is furniture, and leaving it on means the
+        // closing parenthesis is not the end of the heading, so the pair never
+        // parses and the whole course reads as unreadable.
+        const headingText = heading[2].replace(/\s*\{#[^}]*\}\s*$/u, '');
+        const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(headingText);
         if (!paren) continue;
         // A numbered heading leads with its section number: 1.1.6 Conditional…
         const english = paren[1].replace(/^[\d.]+\s+/, '');
