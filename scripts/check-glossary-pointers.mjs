@@ -30,16 +30,20 @@ function fold(text) {
   return String(text)
     .replace(DIACRITICS, '')
     .replace(/ى/g, 'ي')
-    .replace(/ة/g, 'ه')
     .split(/[^\u0621-\u064A]+/)
     .filter(Boolean)
     .map((word) => {
       let w = word
+        // The feminine marker goes first, before the hamza folding and before
+        // any ة to ه conversion, so a word that genuinely ends in ه keeps it:
+        // موجّه must not fold to موج, or a masculine participle loses its last
+        // radical and the row it belongs to reads as absent.
+        .replace(/ة$/, '')
         .replace(/^(?:و|ف)ال/, '')
         .replace(/^ال/, '')
         .replace(/[أإآٱ]/g, 'ا')
         .replace(/ا$/, '')
-        .replace(/ه$/, '');
+        .replace(/ة/g, 'ه');
       // Sound plurals only. Broken plurals are a different word and are
       // handled by the skeleton check, reported apart.
       if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
