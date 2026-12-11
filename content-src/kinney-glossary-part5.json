@@ -701,7 +701,7 @@
     },
     {
       "en": "layout",
-      "ar": "تخطيط",
+      "ar": "التخطيط",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -893,7 +893,7 @@
     },
     {
       "en": "plugin",
-      "ar": "مُلحق",
+      "ar": "إضافة",
       "firstPage": "tailwind--tailwind-plugins",
       "firstSection": "tailwind"
     },

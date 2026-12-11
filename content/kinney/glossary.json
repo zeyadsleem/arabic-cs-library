@@ -1168,7 +1168,7 @@
     },
     {
       "en": "component",
-      "ar": "المكوّن",
+      "ar": "مكوّن",
       "firstPage": "enterprise-ui--error-boundaries-and-federation"
     },
     {
@@ -2120,7 +2120,7 @@
     },
     {
       "en": "end-to-end",
-      "ar": "من طرف إلى طرف",
+      "ar": "طرف إلى طرف",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     {
       "en": "environment",
-      "ar": "البيئة",
+      "ar": "بيئة",
       "firstPage": "enterprise-ui--github-actions"
     },
     {
@@ -3226,7 +3226,7 @@
     },
     {
       "en": "invalidation",
-      "ar": "الإبطال",
+      "ar": "إبطال",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
@@ -3491,7 +3491,7 @@
     },
     {
       "en": "lifecycle",
-      "ar": "دورة الحياة",
+      "ar": "دورة حياة",
       "firstPage": "enterprise-ui--nanostores"
     },
     {
@@ -3568,7 +3568,7 @@
     },
     {
       "en": "locator",
-      "ar": "محدِّد الموقع",
+      "ar": "المحدِّد",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
@@ -4148,7 +4148,7 @@
     },
     {
       "en": "objects",
-      "ar": "كائنات",
+      "ar": "الكائنات",
       "firstPage": "aws--what-is-s3"
     },
     {
@@ -5003,7 +5003,7 @@
     },
     {
       "en": "record",
-      "ar": "السجل",
+      "ar": "سجل",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -5322,7 +5322,7 @@
     },
     {
       "en": "retry",
-      "ar": "إعادة محاولة",
+      "ar": "إعادة المحاولة",
       "firstPage": "react-performance--index"
     },
     {
@@ -5427,7 +5427,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق في وقت التشغيل",
+      "ar": "التحقّق وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
@@ -6201,7 +6201,7 @@
     },
     {
       "en": "subagent",
-      "ar": "وكيلًا فرعيًا",
+      "ar": "وكيل فرعي",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -7023,7 +7023,7 @@
     },
     {
       "en": "variables",
-      "ar": "المتغيّرات",
+      "ar": "متغيّرات",
       "firstPage": "figma--variables"
     },
     {
