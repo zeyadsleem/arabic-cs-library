@@ -10,8 +10,8 @@
       "prompt": "على أي قيمة يُضبط `session.dmScope` إن أمكن لآخرين التواصل مع الوكيل؟",
       "options": [
         "`per-channel-peer`",
-        "`shared`",
-        "`global`",
+        "`shared` أو `global`",
+        "`global` وحده",
         "`none`"
       ],
       "answer": [

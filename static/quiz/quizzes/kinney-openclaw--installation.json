@@ -10,7 +10,7 @@
       "prompt": "ما الأمر الذي يفحص التهيئة ويطبّق التعديلات اللازمة؟",
       "options": [
         "`openclaw doctor` أو `openclaw doctor --fix`",
-        "`openclaw audit`",
+        "`openclaw audit --verbose --all --json`",
         "`openclaw init`",
         "`openclaw serve`"
       ],
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "لأيّ غرض يُستخدم تطبيق سطح المكتب؟",
       "options": [
-        "لتحرير الملفات",
+        "لتحرير الملفات النصية في المستودع فقط لا غير",
         "لتثبيت OpenClaw محليًا أو الاتصال ببوابة بعيدة",
         "لإدارة Tailscale",
-        "للتصدير"
+        "للتصدير إلى PDF"
       ],
       "answer": [
         "1"
