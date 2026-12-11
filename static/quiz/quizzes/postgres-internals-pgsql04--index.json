@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql04/index",
+  "title": "Foreign Data Wrapper (مغلّف البيانات الخارجية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql04/index//fdw-setup",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يلزم قبل استخدام FDW؟",
+      "options": [
+        "تثبيت الإضافة وتنفيذ أوامر الإعداد",
+        "إعادة تشغيل الخادم بمحرّك تخزين آخر",
+        "نسخ الجداول البعيدة إلى القرص المحلي",
+        "تعطيل المخطِّط أثناء الاستعلامات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إضافة وإعداد: «يجب تثبيت الإضافة المناسبة، وتنفيذ أوامر الإعداد مثل CREATE FOREIGN TABLE وCREATE SERVER وCREATE USER MAPPING»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql04/index//deparsing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فك التحليل (deparsing)؟",
+      "options": [
+        "تحويل SQL إلى شجرة استعلام في المحلّل",
+        "توليد عبارة SQL نصية من شجرة الخطة",
+        "حذف الجداول الخارجية من الكتالوج",
+        "تقدير كلفة المسار بأوامر EXPLAIN البعيدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "من الخطة إلى نص: «يولّد المخطِّط عبارة SQL نصية من شجرة الخطة؛ وتُسمى هذه العملية داخليًا فك التحليل (deparsing)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql04/index//postgres-fdw-lib",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة يستخدمها postgres_fdw للاتصال؟",
+      "options": [
+        "مكتبة libmysqlclient",
+        "مكتبة libsqlite3",
+        "مكتبة libpq",
+        "مكتبة libcurl"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "libpq لخوادم PostgreSQL: «يستخدم postgres_fdw مكتبة libpq للاتصال بخوادم PostgreSQL البعيدة»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql04/index//fdw-catalogs",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أين تُخزَّن تعريفات الجداول الخارجية؟",
+      "options": [
+        "في pg_database وpg_user_mapping",
+        "في ملفات النسخ الاحتياطي الأساسي",
+        "في مجمّع المخزن المؤقت فقط",
+        "في pg_class وpg_foreign_table"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "كتالوجان: «وتُخزَّن هذه التعريفات في كتالوجي pg_catalog.pg_class وpg_catalog.pg_foreign_table»"
+    }
+  ]
+}
