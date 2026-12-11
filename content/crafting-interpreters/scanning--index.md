@@ -48,7 +48,7 @@ source: https://craftinginterpreters.com/
 <aside name="64">
 
 بالنسبة لرموز الخروج، أستعمل الأعراف المعرّفة في ترويسة
-["sysexits.h"][sysexits] عبر UNIX.
+["sysexits.h"][sysexits] عبر UNIX. وهو أقرب شيء إلى معيار وجدته.
 
 [sysexits]: https://www.freebsd.org/cgi/man.cgi?query=sysexits&amp;apropos=0&amp;sektion=0&amp;manpath=FreeBSD+4.3-RELEASE&amp;format=html
 
