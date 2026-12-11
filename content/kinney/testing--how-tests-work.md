@@ -55,7 +55,7 @@ const expect = (a) => {
 };
 ```
 
-لحسن الحظ، لسنا بحاجة إلى ذلك. فكل **test runner (مُشغّل اختبارات)** تحت الشمس تقريبًا يأتي مع **assertion library (مكتبة تحقّق)** أو **expectation library (مكتبة توقّع)**. والوحيد الذي يمكنني التفكير فيه، [Mocha](https://mochajs.org/)، له شقيق هو [Chai](https://www.chaijs.com/). ونظرًا لأسمائهما، يُفترض المرء أنهما مصمّمان للاستخدام معًا.
+لحسن الحظ، لسنا بحاجة إلى ذلك. فكل **test runner (مُشغّل الاختبارات)** تحت الشمس تقريبًا يأتي مع **assertion library (مكتبة تحقّق)** أو **expectation library (مكتبة توقّع)**. والوحيد الذي يمكنني التفكير فيه، [Mocha](https://mochajs.org/)، له شقيق هو [Chai](https://www.chaijs.com/). ونظرًا لأسمائهما، يُفترض المرء أنهما مصمّمان للاستخدام معًا.
 
 في الواقع، مكتبة التحقّق في Vitest *هي* Chai كما ترى [هنا](https://github.com/vitest-dev/vitest/blob/1800167e4608327f335bc136f41543403486cfef/packages/vitest/package.json#L160).
 

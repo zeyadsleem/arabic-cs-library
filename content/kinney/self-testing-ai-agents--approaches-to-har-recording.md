@@ -30,7 +30,7 @@ test('search for books', async ({ page }) => {
 
 ### Toggling record mode with an environment variable (تبديل وضع التسجيل بمتغيّر بيئة)
 
-إضافة `update: true` وحذفه يدويًا يعمل، لكنه مزعج — وهو من النوع الذي تنسى التراجع عنه قبل الإيداع. ولا تملك Playwright راية مدمجة لهذا (فراية `--update-snapshots` تنطبق فقط على لقطات المقارنة البصرية، لا على HAR files)، لكن **environment variable (متغيّر بيئة)** يصلك إلى هناك:
+إضافة `update: true` وحذفه يدويًا يعمل، لكنه مزعج — وهو من النوع الذي تنسى التراجع عنه قبل الإيداع. ولا تملك Playwright راية مدمجة لهذا (فراية `--update-snapshots` تنطبق فقط على لقطات المقارنة البصرية، لا على HAR files)، لكن **environment variable (متغيّر البيئة)** يصلك إلى هناك:
 
 ```typescript
 test('search for books', async ({ page }) => {

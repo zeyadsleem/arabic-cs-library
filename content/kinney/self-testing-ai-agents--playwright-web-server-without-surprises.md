@@ -123,7 +123,7 @@ export default defineConfig({
 
 ### `env`
 
-ترث العملية المشغّلة `process.env`، ويضيف Playwright `PLAYWRIGHT_TEST=1`. هذا الافتراضي مفيد. فهو يمنح تطبيقك إشارة مستقرة «أنا أعمل تحت Playwright» دون اختراع **environment variable (متغيّر بيئة)** آخر.
+ترث العملية المشغّلة `process.env`، ويضيف Playwright `PLAYWRIGHT_TEST=1`. هذا الافتراضي مفيد. فهو يمنح تطبيقك إشارة مستقرة «أنا أعمل تحت Playwright» دون اختراع **environment variable (متغيّر البيئة)** آخر.
 
 هذا مكان جيد لأعلام خاصة بالاختبار مثل:
 
