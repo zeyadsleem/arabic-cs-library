@@ -10,7 +10,7 @@
       "prompt": "أيّ لغة برمجة تحتويها سكربتات أمثلة الربط في Oracle؟",
       "options": [
         "`create` فقط",
-        "Python وPL/SQL",
+        "Python وPL/SQL معًا",
         "`create` و`insert` وPL/SQL",
         "لا شيفرة فيها"
       ],
