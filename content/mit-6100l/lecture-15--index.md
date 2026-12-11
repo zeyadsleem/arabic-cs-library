@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 15: الاستدعاء الذاتي (Recursion)"
+title: "Lecture 15: Recursion (المحاضرة 15: الاستدعاء الذاتي)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Bbyp4VRbmyY" title="المحاضرة 15: الاستدعاء الذاتي (Recursion)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Bbyp4VRbmyY" title="Lecture 15: Recursion (المحاضرة 15: الاستدعاء الذاتي)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 
