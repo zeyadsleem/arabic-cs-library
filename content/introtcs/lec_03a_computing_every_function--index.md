@@ -72,7 +72,7 @@ source: https://introtcs.org/
 
 1. كي نُقنعك بأنه، رغم بساطتها الظاهرة ومحدودياتها، فإن النماذج البسيطة مثل الدوائر المنطقية أو لغة البرمجة NAND-CIRC قوية في الواقع إلى حدٍّ كبير.
 
-2. كي تدرك كم أنت محظوظ لأنك تدرس مساقًا في نظرية الحوسبة (theory of computation) لا مساقًا في مُصرِّفات المترجِمين (compilers)... `:)`
+2. كي تدرك كم أنت محظوظ لأنك تدرس مساقًا في نظرية الحوسبة (theory of computation) لا مساقًا في المصرِّفات (compilers)... `:)`
 
 
 
@@ -908,7 +908,7 @@ _و_
 
 
 
-## Bibliographical notes { #computeeveryfunctionbibnotes } (ملاحظات ببليوغرافية { #computeeveryfunctionbibnotes  })
+## Bibliographical notes { #computeeveryfunctionbibnotes } (ملاحظات مرجعية { #computeeveryfunctionbibnotes  })
 
 
 انظر كتابَي Jukna وWegener [@Jukna12, @wegener1987complexity] لمناقشة أوسع بكثير للدوائر.

@@ -34,10 +34,7 @@ test('every fixture row carries a headword, a page form and a page', () => {
   }
 });
 
-test(
-  'each headword is found in the page form it drifted from',
-  { skip: 'awaiting the Arabic folds in scripts/lib/gloss-match.mjs' },
-  () => {
+test('each headword is found in the page form it drifted from', () => {
     const misses = fixture.filter((row) => !glossMatch.arabicHeadwordPresent(row.headword, row.pageForm));
     assert.deepEqual(misses.map((row) => `${row.en}: ${row.headword} vs ${row.pageForm}`), []);
   },

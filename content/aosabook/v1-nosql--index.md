@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/nosql.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)منظومة NoSQL
-
-# The Architecture of Open Source Applications (Volume 1) The NoSQL Ecosystem (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) منظومة NoSQL)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) منظومة NoSQL</p>
 
 Adam Marcus
 

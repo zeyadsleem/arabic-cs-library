@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/intro2.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)مقدمة
-
-# The Architecture of Open Source Applications (Volume 2) Introduction (معمارية تطبيقات المصادر المفتوحة، المجلد الثاني: مقدمة)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) مقدمة</p>
 
 Amy Brown وGreg Wilson
 

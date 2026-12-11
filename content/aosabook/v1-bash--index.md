@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/bash.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)صدفة Bourne-Again
-
-# The Architecture of Open Source Applications (Volume 1) The Bourne-Again Shell (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) صدفة Bourne-Again)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) صدفة Bourne-Again</p>
 
 Chet Ramey
 

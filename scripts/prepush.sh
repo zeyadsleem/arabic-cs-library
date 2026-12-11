@@ -144,6 +144,36 @@ for course in $touched; do
 done
 
 echo
+echo "==> damaged-token check for the courses this push touches"
+# A rename that runs inside a word leaves a token that is not a word, and no
+# other gate reads a token: swapping تابع for طريقة inside التابعة produced
+# الطريقةة in kinney and every check passed it. Baseline mode, the same shape the
+# collision gate uses: the course's existing damage prints as a backlog count and
+# does not fail the push, and a token this branch introduces does.
+for course in $touched; do
+  if [ -d "content/$course" ] || [ -d "content-src/$course-translations" ]; then
+    echo "    token-damage $course"
+    node scripts/check-token-damage.mjs "$course" || exit 1
+  fi
+done
+
+echo
+echo "==> merge commit: run the library-wide sweeps, not only the touched courses"
+# Everything above runs against the courses this push touches, which is right for a
+# branch and wrong for a merge: a merge carries every page it moved from the other
+# side, and a page whose quiz quote no longer matches it is invisible to a
+# touched-course check. When HEAD is a merge commit, the whole library is the
+# change, so the sweeps run whole.
+parents="$(git rev-list --parents -n1 HEAD | wc -w)"
+if [ "$parents" -gt 2 ]; then
+  echo "    merge commit detected ($((parents - 1)) parents): checking every course"
+  if [ -f scripts/check-quizzes.mjs ]; then
+    node scripts/check-quizzes.mjs || exit 1
+  fi
+  node scripts/check-headings.mjs --all || exit 1
+fi
+
+echo
 echo "==> staged by this script:"
 git diff --cached --name-status
 

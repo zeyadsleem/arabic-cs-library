@@ -404,6 +404,13 @@ html[data-theme="dark"] .aq {
   font-size: 0.94rem;
 }
 
+/* A Latin term inside Arabic prose keeps its parentheses attached: the line
+   breaks before "(keyed permutation)" or after it, never inside it. */
+.aq-unit {
+  white-space: nowrap;
+  unicode-bidi: isolate;
+}
+
 .aq-feedback:empty {
   display: none;
 }

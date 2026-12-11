@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v1/asterisk.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Asterisk
-
-# The Architecture of Open Source Applications (Volume 1) Asterisk (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Asterisk)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Asterisk</p>
 
 Russell Bryant
 

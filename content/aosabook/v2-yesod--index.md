@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/yesod.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Yesod
-
-# The Architecture of Open Source Applications (Volume 2) Yesod (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yesod)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Yesod</p>
 
 مايكل سنويمان
 

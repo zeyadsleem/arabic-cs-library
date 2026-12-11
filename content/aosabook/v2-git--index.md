@@ -4,9 +4,7 @@ lang: ar
 source: https://aosabook.org/en/v2/git.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)Git
-
-# The Architecture of Open Source Applications (Volume 2) Git (معمارية تطبيقات المصادر المفتوحة، المجلد الثاني: Git)
+<p class="chapter-subtitle">معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Git</p>
 
 Susan Potter
 
