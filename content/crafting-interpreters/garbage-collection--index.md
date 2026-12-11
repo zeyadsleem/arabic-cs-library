@@ -1,5 +1,5 @@
 ---
-title: "جمع النفايات"
+title: "Garbage Collection (جمع النفايات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -266,7 +266,7 @@ name="procrastination">في النهاية</span> استقرّ على جمع ا�
 
 وحين يُفعَّل هذا، يطبع clox معلومات إلى الطرفية حين يفعل شيئًا بالذاكرة الديناميكية.
 
-نحتاج إلى بضعة includeات.
+نحتاج إلى بضعة توجيهات `#include`.
 
 ^code debug-log-includes (1 before, 2 after)
 

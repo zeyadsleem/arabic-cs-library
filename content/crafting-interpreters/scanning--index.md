@@ -1,5 +1,5 @@
 ---
-title: "المسح المعجمي"
+title: "Scanning (المسح المعجمي)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

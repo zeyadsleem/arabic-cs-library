@@ -1,5 +1,5 @@
 ---
-title: "اللّغة Lox"
+title: "The Lox Language (اللّغة Lox)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الجمل والحالة"
+title: "Statements and State (الجمل والحالة)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -134,8 +134,8 @@ RIGHT الآن، لا تحتوي `statement` إلّا على حالتين للن
 [جملة التعبير][]، [جملة Print][].
 
 [appendix-ii]: /book/crafting-interpreters/appendix-ii/index
-[expression statement]: /book/crafting-interpreters/appendix-ii/index#expression-statement
-[print statement]: /book/crafting-interpreters/appendix-ii/index#print-statement
+[expression statement]: /book/crafting-interpreters/appendix-ii/index#expression-statement-جملة-تعبير
+[print statement]: /book/crafting-interpreters/appendix-ii/index#print-statement-جملة-print
 
 </aside>
 
@@ -416,7 +416,7 @@ AST نضيف عقدة <span name="var-stmt-ast">جملة جديدة</span> لت�
 
 الشيفرة المولَّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-var-stmt].
 
-[appendix-var-stmt]: /book/crafting-interpreters/appendix-ii/index#جملة-متغير
+[appendix-var-stmt]: /book/crafting-interpreters/appendix-ii/index#variable-statement-جملة-متغير
 
 </aside>
 
@@ -435,7 +435,7 @@ AST نضيف عقدة <span name="var-stmt-ast">جملة جديدة</span> لت�
 
 الشيفرة المولَّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-var-expr].
 
-[appendix-var-expr]: /book/crafting-interpreters/appendix-ii/index#تعبير-متغير
+[appendix-var-expr]: /book/crafting-interpreters/appendix-ii/index#variable-expression-تعبير-متغير
 
 </aside>
 
@@ -457,7 +457,7 @@ AST نضيف عقدة <span name="var-stmt-ast">جملة جديدة</span> لت�
 مستعدّين لربط ذلك.
 
 [parsing]: /book/crafting-interpreters/parsing-expressions/index
-[error recovery]: /book/crafting-interpreters/parsing-expressions/index#panic-mode-error-recovery
+[error recovery]: /book/crafting-interpreters/parsing-expressions/index#panic-mode-error-recovery-استعادة-الأخطاء-في-وضع-الذعر
 
 هذه الدالة `declaration()` هي الدالة التي نستدعيها مراراً عند
 تحليل سلسلة جمل في كتلة أو نصّ برمجيّ، لذا فهي الموضع المناسب
@@ -786,7 +786,7 @@ instance.field = "value";
 
 الشيفرة المولَّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-assign].
 
-[appendix-assign]: /book/crafting-interpreters/appendix-ii/index#تعبير-الإسناد
+[appendix-assign]: /book/crafting-interpreters/appendix-ii/index#assign-expression-تعبير-الإسناد
 
 </aside>
 
@@ -1225,7 +1225,7 @@ block          → "{" declaration* "}" ;
 
 الشيفرة المولَّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-block].
 
-[appendix-block]: /book/crafting-interpreters/appendix-ii/index#جملة-الكتلة-block
+[appendix-block]: /book/crafting-interpreters/appendix-ii/index#block-statement-جملة-الكتلة
 
 </aside>
 

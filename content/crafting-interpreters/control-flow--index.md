@@ -1,5 +1,5 @@
 ---
-title: "التحكّم في المسار"
+title: "Control Flow (التحكّم في المسار)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -163,7 +163,7 @@ name="if-ast">**syntax tree (شجرة التركيب)**</span> لها حقول �
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-if].
 
-[appendix-if]: /book/crafting-interpreters/appendix-ii/index#جملة-if
+[appendix-if]: /book/crafting-interpreters/appendix-ii/index#if-statement-جملة-if
 
 </aside>
 
@@ -310,7 +310,7 @@ logic_and      → equality ( "and" equality )* ;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-logical].
 
-[appendix-logical]: /book/crafting-interpreters/appendix-ii/index#تعبير-منطقي
+[appendix-logical]: /book/crafting-interpreters/appendix-ii/index#logical-expression-تعبير-منطقي
 
 </aside>
 
@@ -383,7 +383,7 @@ whileStmt      → "while" "(" expression ")" statement ;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-while].
 
-[appendix-while]: /book/crafting-interpreters/appendix-ii/index#جملة-while
+[appendix-while]: /book/crafting-interpreters/appendix-ii/index#while-statement-جملة-while
 
 </aside>
 

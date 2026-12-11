@@ -1,5 +1,5 @@
 ---
-title: "الملحق الأول"
+title: "Appendix I: Lox Grammar (الملحق الأول)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

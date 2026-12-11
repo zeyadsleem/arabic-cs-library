@@ -1,5 +1,5 @@
 ---
-title: "القفز ذهابًا وإيابًا"
+title: "Jumping Back and Forth (القفز ذهابًا وإيابًا)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -426,7 +426,7 @@ else. وبهذه الطريقة، في كلتا الحالتين، ننفّذ ف
 
 إن أردت مراجعة سريعة، فإنّ الفصل المقابل في الجزء الثاني يتناول الدلالات [بتفصيل أكبر][jlox].
 
-[jlox]: /book/crafting-interpreters/control-flow/index#حلقات-for
+[jlox]: /book/crafting-interpreters/control-flow/index#for-loops-حلقات-for
 
 </aside>
 

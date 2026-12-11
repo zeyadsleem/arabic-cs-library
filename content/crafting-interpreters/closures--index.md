@@ -1,5 +1,5 @@
 ---
-title: "الإغلاقات"
+title: "Closures (الإغلاقات)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---

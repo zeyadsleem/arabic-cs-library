@@ -1,5 +1,5 @@
 ---
-title: "أنواع القيم"
+title: "Types of Values (أنواع القيم)"
 lang: ar
 source: https://craftinginterpreters.com/
 ---
@@ -135,7 +135,7 @@ name="reinterpret">آخر</span>، فستُعيد تفسير ما تعنيه ا�
 <img src="/images/crafting-interpreters/types-of-values-3.webp" alt="بنية القيمة الكاملة، مع حقلَي type وas متجاورَين في الذاكرة." />
 
 يأتي tag الـ type ذو البتات الأربعة أولاً، ثمّ الـ union. تفضّل
-معظم البنى **alignment (المحاذاة)** على أن تكون القيم محاذاةً
+معظم البنى **aligned (المحاذاة)** على أن تكون القيم محاذاةً
 لحجمها. وبما أنّ حقل الـ union يحتوي عدداً مزدوجاً من ثمانية
 بتات، يضيف الـ compiler أربعة بتاتٍ من <span name="pad">**padding (الحشو)**</span>
 بعد حقل الـ type لإبقاء ذلك العدد المزدوج على أقرب حدّ
@@ -366,7 +366,7 @@ runtime error منسّقة تحتوي بياناتٍ أخرى.
 منه اليوم. فهو يتيح لنا إضافة فحص الأنواع والتحويلات اللازمة في
 مكانٍ واحد.
 
-[few chapters ago]: /book/crafting-interpreters/a-virtual-machine/index#binary-operators
+[few chapters ago]: /book/crafting-interpreters/a-virtual-machine/index#binary-operators-المعاملات-الثنائية
 
 ^code binary-op (1 before, 2 after)
 
