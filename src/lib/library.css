@@ -1019,17 +1019,19 @@ html[dir='ltr'] .press-header__rule {
   line-height: 1.25;
 }
 
-/* A Latin term in Arabic prose keeps its parentheses attached: the line breaks
-   before "(hexadecimal digit)" or after it, never inside it. */
+/* A Latin term in Arabic prose keeps its parentheses attached: the unit is one
+   box, so the line breaks before it or after it, never inside it. The box is
+   its own max-content width capped at the column, which is what decides the
+   case where the phrase is wider than the column: then it wraps inside itself
+   instead of pushing the page sideways. Nothing here is decided by the kind of
+   container, so a list, a caption, a paper title and a table cell all behave
+   the same way. */
 .latin-unit {
-  white-space: nowrap;
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
   unicode-bidi: isolate;
-}
-
-/* A caption is not a scroll container, so a phrase wider than the caption wraps
-   inside it rather than running past its edge. */
-.reader-content :is(figcaption, .caption) .latin-unit {
-  white-space: normal;
+  vertical-align: baseline;
 }
 
 /* A table cell's minimum width is one character under overflow-wrap: anywhere,
@@ -1039,6 +1041,15 @@ html[dir='ltr'] .press-header__rule {
    work. */
 .reader-content :is(td, th) {
   overflow-wrap: break-word;
+}
+
+/* An identifier broken mid-word is worse than a wider table: the reader cannot
+   copy it and cannot tell whether the break is part of the name. Held whole,
+   the chip sets the cell's minimum width and the table's scroll container takes
+   the difference. Prose is left alone, because a paragraph has no scroller and
+   an inline code span there can run to hundreds of characters. */
+.reader-content :is(td, th) code {
+  white-space: nowrap;
 }
 
 /* A bilingual heading is one left-to-right paragraph: English first, with the
