@@ -131,7 +131,7 @@
     },
     {
       "en": "Infrastructure as a service, IaaS",
-      "ar": "البنية التحتية كخدمة",
+      "ar": "بنية تحتية كخدمة",
       "firstPage": "c15-parallel--index",
       "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
     },
@@ -149,7 +149,7 @@
     },
     {
       "en": "Memory Hierarchy",
-      "ar": "التسلسل الهرمي للذاكرة",
+      "ar": "تسلسل هرمي للذاكرة",
       "firstPage": "c0-introduction--index",
       "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
     },
@@ -179,7 +179,7 @@
     },
     {
       "en": "Platform as a service, PaaS",
-      "ar": "المنصة كخدمة",
+      "ar": "منصة كخدمة",
       "firstPage": "c15-parallel--index",
       "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
     },
@@ -221,7 +221,7 @@
     },
     {
       "en": "SSA",
-      "ar": "الإسناد الأحادي الساكن",
+      "ar": "إسناد أحادي ساكن",
       "firstPage": "c12-codeopt--index",
       "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
     },
@@ -239,7 +239,7 @@
     },
     {
       "en": "Software as a service, SaaS",
-      "ar": "البرمجيات كخدمة",
+      "ar": "برمجيات كخدمة",
       "firstPage": "c15-parallel--index",
       "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
     },
@@ -287,7 +287,7 @@
     },
     {
       "en": "arithmetic right shift",
-      "ar": "إزاحة اليمنى الحسابية",
+      "ar": "إزاحة يمنى حسابية",
       "firstPage": "c4-binary--index",
       "firstSection": "Shifting Right"
     },
@@ -299,7 +299,7 @@
     },
     {
       "en": "aside",
-      "ar": "الهامش",
+      "ar": "هامش",
       "firstPage": "c0-introduction--index",
       "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
     },
@@ -329,7 +329,7 @@
     },
     {
       "en": "barrier",
-      "ar": "الحاجز",
+      "ar": "حاجز",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -395,7 +395,7 @@
     },
     {
       "en": "booting",
-      "ar": "الإقلاع",
+      "ar": "إقلاع",
       "firstPage": "c13-os--index",
       "firstSection": "OS Booting (13.1.1. إقلاع نظام التشغيل)"
     },
@@ -479,7 +479,7 @@
     },
     {
       "en": "callouts",
-      "ar": "التنبيهات",
+      "ar": "تنبيهات",
       "firstPage": "c0-introduction--index",
       "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
     },
@@ -521,7 +521,7 @@
     },
     {
       "en": "child",
-      "ar": "الابن",
+      "ar": "ابن",
       "firstPage": "c13-os--index",
       "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
     },
@@ -539,7 +539,7 @@
     },
     {
       "en": "cloud",
-      "ar": "السحابة",
+      "ar": "سحابة",
       "firstPage": "c15-parallel--index",
       "firstSection": "MPI Resources (موارد MPI)"
     },
@@ -557,7 +557,7 @@
     },
     {
       "en": "command",
-      "ar": "الأمر",
+      "ar": "أمر",
       "firstPage": "c17-appendix-2--index",
       "firstSection": "17. الملحق 2: استخدام Unix"
     },
@@ -587,7 +587,7 @@
     },
     {
       "en": "commodity off-the-shelf, COTS",
-      "ar": "المنتجات الجاهزة التجارية",
+      "ar": "منتجات جاهزة تجارية",
       "firstPage": "c15-parallel--index",
       "firstSection": "15.1.6. References (15.1.6. المراجع)"
     },
@@ -689,19 +689,19 @@
     },
     {
       "en": "core",
-      "ar": "النواة",
+      "ar": "نواة",
       "firstPage": "c15-parallel--index",
       "firstSection": "CUDA"
     },
     {
       "en": "critical path",
-      "ar": "المسار الحرج",
+      "ar": "مسار حرج",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
     {
       "en": "critical section",
-      "ar": "القسم الحرج",
+      "ar": "قسم حرج",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -743,7 +743,7 @@
     },
     {
       "en": "deadlock",
-      "ar": "التجمد",
+      "ar": "تجمد",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -755,7 +755,7 @@
     },
     {
       "en": "debugging",
-      "ar": "التنقيح",
+      "ar": "تنقيح",
       "firstPage": "c0-introduction--index",
       "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
     },
@@ -833,7 +833,7 @@
     },
     {
       "en": "edge",
-      "ar": "الحافة",
+      "ar": "حافة",
       "firstPage": "c15-parallel--index",
       "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
     },
@@ -899,7 +899,7 @@
     },
     {
       "en": "false sharing",
-      "ar": "المشاركة الزائفة",
+      "ar": "مشاركة زائفة",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
     },
@@ -953,7 +953,7 @@
     },
     {
       "en": "frame",
-      "ar": "الإطار",
+      "ar": "إطار",
       "firstPage": "c13-os--index",
       "firstSection": "Paging (13.3.3. الترقيم)"
     },
@@ -971,7 +971,7 @@
     },
     {
       "en": "frames",
-      "ar": "الإطارات",
+      "ar": "إطارات",
       "firstPage": "c13-os--index",
       "firstSection": "Paging (13.3.3. الترقيم)"
     },
@@ -1043,7 +1043,7 @@
     },
     {
       "en": "heterogeneous computing",
-      "ar": "الحوسبة غير المتجانسة",
+      "ar": "حوسبة غير متجانسة",
       "firstPage": "c15-parallel--index",
       "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
     },
@@ -1061,7 +1061,7 @@
     },
     {
       "en": "high-performance computing, HPC",
-      "ar": "الحوسبة عالية الأداء",
+      "ar": "حوسبة عالية الأداء",
       "firstPage": "c15-parallel--index",
       "firstSection": "MPI Resources (موارد MPI)"
     },
@@ -1079,7 +1079,7 @@
     },
     {
       "en": "hypervisor",
-      "ar": "المراقب الفائق",
+      "ar": "مراقب فائق",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
     },
@@ -1151,13 +1151,13 @@
     },
     {
       "en": "interrupts",
-      "ar": "المقاطعات",
+      "ar": "مقاطعات",
       "firstPage": "c13-os--index",
       "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
     },
     {
       "en": "join",
-      "ar": "الضم",
+      "ar": "ضم",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Creating and Joining Threads (14.2.1. إنشاء الخيوط وضمّها)"
     },
@@ -1193,7 +1193,7 @@
     },
     {
       "en": "least recently used",
-      "ar": "الأقل استخداما مؤخرا",
+      "ar": "أقل استخداما مؤخرا",
       "firstPage": "c13-os--index",
       "firstSection": "13.3.4. Memory Efficiency (13.3.4. كفاءة الذاكرة)"
     },
@@ -1217,7 +1217,7 @@
     },
     {
       "en": "linked list",
-      "ar": "قائمة المترابطة",
+      "ar": "قائمة مترابطة",
       "firstPage": "c2-depth--index",
       "firstSection": "2.7.5"
     },
@@ -1265,7 +1265,7 @@
     },
     {
       "en": "logical right shift",
-      "ar": "إزاحة اليمنى المنطقية",
+      "ar": "إزاحة يمنى منطقية",
       "firstPage": "c4-binary--index",
       "firstSection": "Shifting Right"
     },
@@ -1421,7 +1421,7 @@
     },
     {
       "en": "microcontroller",
-      "ar": "المتحكم الدقيق",
+      "ar": "متحكم دقيق",
       "firstPage": "c0-introduction--index",
       "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
     },
@@ -1475,19 +1475,19 @@
     },
     {
       "en": "note",
-      "ar": "الملاحظة",
+      "ar": "ملاحظة",
       "firstPage": "c0-introduction--index",
       "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
     },
     {
       "en": "null character",
-      "ar": "محرف الفارغ",
+      "ar": "محرف فارغ",
       "firstPage": "c1-intro--index",
       "firstSection": "1.5.4"
     },
     {
       "en": "null pointer",
-      "ar": "مؤشر الفارغ",
+      "ar": "مؤشر فارغ",
       "firstPage": "c2-depth--index",
       "firstSection": "Rules for Using Pointer Variables"
     },
@@ -1577,7 +1577,7 @@
     },
     {
       "en": "page",
-      "ar": "الصفحة",
+      "ar": "صفحة",
       "firstPage": "c13-os--index",
       "firstSection": "Paging (13.3.3. الترقيم)"
     },
@@ -1613,25 +1613,25 @@
     },
     {
       "en": "paged virtual memory",
-      "ar": "الذاكرة الافتراضية المرقمة",
+      "ar": "ذاكرة افتراضية مرقمة",
       "firstPage": "c13-os--index",
       "firstSection": "Paging (13.3.3. الترقيم)"
     },
     {
       "en": "pages",
-      "ar": "الصفحات",
+      "ar": "صفحات",
       "firstPage": "c13-os--index",
       "firstSection": "Paging (13.3.3. الترقيم)"
     },
     {
       "en": "parallel execution",
-      "ar": "التنفيذ المتوازي",
+      "ar": "تنفيذ متوازي",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "14.1.1. The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
     },
     {
       "en": "parallelism",
-      "ar": "التوازي",
+      "ar": "توازي",
       "firstPage": "c15-parallel--index",
       "firstSection": "15. نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية"
     },
@@ -1643,7 +1643,7 @@
     },
     {
       "en": "parent",
-      "ar": "الأب",
+      "ar": "أب",
       "firstPage": "c13-os--index",
       "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
     },
@@ -1667,7 +1667,7 @@
     },
     {
       "en": "peer-to-peer",
-      "ar": "النظير إلى النظير",
+      "ar": "نظير إلى النظير",
       "firstPage": "c15-parallel--index",
       "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
     },
@@ -1679,13 +1679,13 @@
     },
     {
       "en": "physical addresses",
-      "ar": "العناوين الفيزيائية",
+      "ar": "عناوين فيزيائية",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
     },
     {
       "en": "pipe",
-      "ar": "الأنبوب",
+      "ar": "أنبوب",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
     },
@@ -1829,7 +1829,7 @@
     },
     {
       "en": "rank",
-      "ar": "الرتبة",
+      "ar": "رتبة",
       "firstPage": "c15-parallel--index",
       "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
     },
@@ -1949,7 +1949,7 @@
     },
     {
       "en": "shared memory",
-      "ar": "الذاكرة المشتركة",
+      "ar": "ذاكرة مشتركة",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
     },
@@ -2003,13 +2003,13 @@
     },
     {
       "en": "single instruction/multiple thread, SIMT",
-      "ar": "التعليمة الواحدة/الخيوط المتعددة",
+      "ar": "تعليمة واحدة/خيوط متعددة",
       "firstPage": "c15-parallel--index",
       "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
     },
     {
       "en": "single-board computer",
-      "ar": "الحاسوب أحادي اللوحة",
+      "ar": "حاسوب أحادي اللوحة",
       "firstPage": "c0-introduction--index",
       "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
     },
@@ -2021,13 +2021,13 @@
     },
     {
       "en": "snoopy cache",
-      "ar": "الذاكرة المؤقتة المتجسسة",
+      "ar": "ذاكرة مؤقتة متجسسة",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Caches on Multicore Systems (14.5.1. الذاكرات المؤقتة في الأنظمة متعددة الأنوية)"
     },
     {
       "en": "socket",
-      "ar": "المقبس",
+      "ar": "مقبس",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
     },
@@ -2039,7 +2039,7 @@
     },
     {
       "en": "spurious wakeups",
-      "ar": "الاستيقاظات الكاذبة",
+      "ar": "استيقاظات كاذبة",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -2069,19 +2069,19 @@
     },
     {
       "en": "standard error",
-      "ar": "الخطأ القياسي",
+      "ar": "خطأ قياسي",
       "firstPage": "c17-appendix-2--index",
       "firstSection": "17.12. I/O Redirection"
     },
     {
       "en": "standard in",
-      "ar": "الإدخال القياسي",
+      "ar": "إدخال قياسي",
       "firstPage": "c17-appendix-2--index",
       "firstSection": "17.12. I/O Redirection"
     },
     {
       "en": "standard out",
-      "ar": "الإخراج القياسي",
+      "ar": "إخراج قياسي",
       "firstPage": "c17-appendix-2--index",
       "firstSection": "17.12. I/O Redirection"
     },
@@ -2099,13 +2099,13 @@
     },
     {
       "en": "stream",
-      "ar": "التدفق",
+      "ar": "تدفق",
       "firstPage": "c15-parallel--index",
       "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
     },
     {
       "en": "strong scaling",
-      "ar": "التوسع القوي",
+      "ar": "توسع قوي",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -2123,13 +2123,13 @@
     },
     {
       "en": "supercomputer",
-      "ar": "الحاسوب الفائق",
+      "ar": "حاسوب فائق",
       "firstPage": "c15-parallel--index",
       "firstSection": "References (15.1.6. المراجع)"
     },
     {
       "en": "superlinear speedup",
-      "ar": "التسريع فوق الخطي",
+      "ar": "تسريع فوق خطي",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
@@ -2165,7 +2165,7 @@
     },
     {
       "en": "systems costs",
-      "ar": "التكاليف النظامية",
+      "ar": "تكاليف نظامية",
       "firstPage": "c0-introduction--index",
       "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
     },
@@ -2177,7 +2177,7 @@
     },
     {
       "en": "thrashing",
-      "ar": "الخبط",
+      "ar": "خبط",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
     },
@@ -2207,7 +2207,7 @@
     },
     {
       "en": "threads",
-      "ar": "الخيوط",
+      "ar": "خيوط",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
     },
@@ -2219,7 +2219,7 @@
     },
     {
       "en": "timesharing",
-      "ar": "المشاركة الزمنية",
+      "ar": "مشاركة زمنية",
       "firstPage": "c13-os--index",
       "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
     },
@@ -2243,7 +2243,7 @@
     },
     {
       "en": "traps",
-      "ar": "المصائد",
+      "ar": "مصائد",
       "firstPage": "c13-os--index",
       "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
     },
@@ -2273,7 +2273,7 @@
     },
     {
       "en": "unsigned",
-      "ar": "غير المؤشرة",
+      "ar": "غير مؤشرة",
       "firstPage": "c4-binary--index",
       "firstSection": ""
     },
@@ -2309,13 +2309,13 @@
     },
     {
       "en": "virtual addresses",
-      "ar": "العناوين الافتراضية",
+      "ar": "عناوين افتراضية",
       "firstPage": "c13-os--index",
       "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
     },
     {
       "en": "virtual memory",
-      "ar": "الذاكرة الافتراضية",
+      "ar": "ذاكرة افتراضية",
       "firstPage": "c13-os--index",
       "firstSection": "13. نظام التشغيل"
     },
@@ -2333,31 +2333,31 @@
     },
     {
       "en": "wall time",
-      "ar": "الزمن الحائطي",
+      "ar": "زمن حائطي",
       "firstPage": "c13-os--index",
       "firstSection": "Process State (13.2.2. حالة العملية)"
     },
     {
       "en": "wall-clock time",
-      "ar": "الزمن الحائطي",
+      "ar": "زمن حائطي",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
     },
     {
       "en": "warning",
-      "ar": "التحذير",
+      "ar": "تحذير",
       "firstPage": "c0-introduction--index",
       "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
     },
     {
       "en": "warps",
-      "ar": "الحزم",
+      "ar": "حزم",
       "firstPage": "c15-parallel--index",
       "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
     },
     {
       "en": "weak scaling",
-      "ar": "التوسع الضعيف",
+      "ar": "توسع ضعيف",
       "firstPage": "c14-sharedmemory--index",
       "firstSection": "Data Races (حالات سباق البيانات)"
     },
