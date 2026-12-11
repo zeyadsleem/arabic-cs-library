@@ -3,7 +3,17 @@
   import { withBasePath } from '$lib/html.js';
   import { readPosition } from '$lib/reading.js';
   import { scrollEdges } from '$lib/scroll-edges.js';
-  import { countedNoun } from '$lib/arabic-count.js';
+  import {
+    bookForms,
+    countedNoun,
+    formatCount,
+    inProgressForms,
+    pageForms,
+    pageTotalForms,
+    sectionForms,
+    sourceForms,
+    visibleBookForms,
+  } from '$lib/arabic-count.js';
 
   const cloth = {
     foundations: '#31405a',
@@ -78,77 +88,19 @@
 
   // The counts on this page change as the library grows, so the noun after each
   // number is chosen from the number itself. "كتاباً" is right for 60 and wrong
-  // for 0, 1 and 2.
-  const completeBooks = $derived(
-    countedNoun(translated.length, {
-      zero: 'كتاب مكتمل',
-      one: 'كتاب واحد مكتمل',
-      two: 'كتابان مكتملان',
-      few: 'كتب مكتملة',
-      many: 'كتاباً مكتملاً',
-      hundred: 'كتاب مكتمل',
-    })
-  );
+  // for 0, 1 and 2. The forms live in $lib/arabic-count.js so the about page
+  // reads them from the same place.
+  const completeBooks = $derived(countedNoun(translated.length, bookForms));
   const inProgressBooks = $derived(
-    countedNoun(inProgress.length, {
-      zero: 'كتاب قيد الإنجاز',
-      one: 'كتاب واحد قيد الإنجاز',
-      two: 'كتابان قيد الإنجاز',
-      few: 'كتب قيد الإنجاز',
-      many: 'كتاباً قيد الإنجاز',
-      hundred: 'كتاب قيد الإنجاز',
-    })
+    countedNoun(inProgress.length, inProgressForms)
   );
-  const pageLabel = (pages) =>
-    countedNoun(pages, {
-      zero: 'صفحة',
-      one: 'صفحة واحدة',
-      two: 'صفحتان',
-      few: 'صفحات',
-      many: 'صفحة',
-      hundred: 'صفحة',
-    });
-
-  const pageCount = $derived(
-    countedNoun(totalPages, {
-      zero: 'صفحة مترجمة',
-      one: 'صفحة مترجمة واحدة',
-      two: 'صفحتان مترجمتان',
-      few: 'صفحات مترجمة',
-      many: 'صفحة مترجمة',
-      hundred: 'صفحة مترجمة',
-    })
-  );
+  const pageLabel = (pages) => countedNoun(pages, pageForms);
+  const pageCount = $derived(countedNoun(totalPages, pageTotalForms));
   const sectionCount = $derived(
-    countedNoun(library.sections.length, {
-      zero: 'قسم للقراءة',
-      one: 'قسم واحد للقراءة',
-      two: 'قسمان للقراءة',
-      few: 'أقسام للقراءة',
-      many: 'قسماً للقراءة',
-      hundred: 'قسم للقراءة',
-    })
+    countedNoun(library.sections.length, sectionForms)
   );
-  const queuedSources = $derived(
-    countedNoun(queued.length, {
-      zero: 'مصدر في الطابور',
-      one: 'مصدر واحد في الطابور',
-      two: 'مصدران في الطابور',
-      few: 'مصادر في الطابور',
-      many: 'مصدراً في الطابور',
-      hundred: 'مصدر في الطابور',
-    })
-  );
-  const visibleBooks = $derived(
-    countedNoun(visible.length, {
-      zero: 'لا كتاب',
-      one: 'كتاب واحد',
-      two: 'كتابان',
-      few: 'كتب',
-      many: 'كتاباً',
-      hundred: 'كتاب',
-    })
-  );
+  const queuedSources = $derived(countedNoun(queued.length, sourceForms));
+  const visibleBooks = $derived(countedNoun(visible.length, visibleBookForms));
 </script>
 
 <svelte:head>
@@ -172,7 +124,7 @@
         >
       {/if}
       <span class="stat"
-        ><b>{totalPages.toLocaleString('en-US')}</b
+        ><b>{formatCount(totalPages)}</b
         ><span>{pageCount}</span></span
       >
       <span class="stat"

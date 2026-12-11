@@ -524,11 +524,9 @@ html[dir='ltr'] .press-header__rule {
 }
 
 .book-list-row__author {
-  overflow: hidden;
   color: var(--ink-3);
   font-size: var(--text-xs);
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .book-list-row__meta {
@@ -650,7 +648,6 @@ html[dir='ltr'] .press-header__rule {
 .book-cover__pages {
   font-family: var(--font-mono);
   font-size: var(--text-3xs);
-  direction: ltr;
   opacity: 0.8;
 }
 
@@ -1216,6 +1213,38 @@ html[dir='ltr'] .press-header__rule {
   overflow-y: hidden;
   overflow-wrap: normal;
   vertical-align: middle;
+}
+
+/* A formula is read left to right even inside an Arabic paragraph. Left to the
+   page's direction, KaTeX lays its output out from the right: the integral ends
+   up at the far right, the terms are mirrored, and a formula with more than a
+   couple of terms reads backwards. The direction is pinned here rather than
+   inherited, and isolated so the Arabic around it is untouched. */
+.reader-content .katex,
+.reader-content .katex-display {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* A display formula wider than the column scrolls inside it instead of running
+   off the page; scroll-edges.js adds the fade that says there is more. */
+.reader-content .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* The formula scrolls left to right inside an rtl page, so its fade follows the
+   formula's direction rather than the page's: the shared rules below key off
+   html[dir], which would fade the wrong edge here. */
+.reader-content .katex-display.scroll-edge--more-start {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+}
+
+.reader-content .katex-display.scroll-edge--more-end {
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
 }
 
 .reader-content .katex-display .katex {
@@ -1810,6 +1839,13 @@ html[dir='ltr'] .press-header__rule {
 
 .page {
   padding-block: var(--space-7) var(--space-9);
+}
+
+/* A section heading after a block of cards needs the same gap the rest of the
+   page uses. Without it the heading sits flush on the cards above and reads as
+   a collision. */
+.page > h2 {
+  margin-top: var(--space-7);
 }
 
 .page__lead {
