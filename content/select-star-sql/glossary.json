@@ -18,6 +18,12 @@
       "note": "shares the word with statement, told apart by the qualifier; the page's own gloss is (clause)"
     },
     {
+      "en": "client-side databases",
+      "ar": "قواعد بيانات تعمل في جانب العميل",
+      "firstPage": "frontmatter--index",
+      "firstSection": "Technicals (الجوانب التقنية)"
+    },
+    {
       "en": "column",
       "ar": "عمود",
       "firstPage": "beazley--index",
@@ -78,6 +84,12 @@
       "ar": "جدول",
       "firstPage": "beazley--index",
       "firstSection": "The FROM Block (كتلة FROM)"
+    },
+    {
+      "en": "web components",
+      "ar": "مكوّنات الويب",
+      "firstPage": "frontmatter--index",
+      "firstSection": "Technicals (الجوانب التقنية)"
     }
   ]
 }
