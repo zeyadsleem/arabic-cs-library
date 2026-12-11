@@ -2623,6 +2623,8 @@
     "/book/go-tasker/part3/s3-presigned-urls/": "quizzes/go-tasker-part3--s3-presigned-urls.json",
     "/book/go-tasker/part3/cron-entrypoint/": "quizzes/go-tasker-part3--cron-entrypoint.json",
     "/book/go-tasker/part3/notification-jobs/": "quizzes/go-tasker-part3--notification-jobs.json",
-    "/book/go-tasker/part3/reminder-email-job/": "quizzes/go-tasker-part3--reminder-email-job.json"
+    "/book/go-tasker/part3/reminder-email-job/": "quizzes/go-tasker-part3--reminder-email-job.json",
+    "/book/go-tasker/part3/end-to-end-run/": "quizzes/go-tasker-part3--end-to-end-run.json",
+    "/book/go-tasker/part4/index/": "quizzes/go-tasker-part4--index.json"
   }
 }
