@@ -43,3 +43,31 @@ The catalogue fragment that follows the link begins with a space in the English
 value that starts with a full stop renders as "`exports` ." with a period
 floating after the code span. That is a typo every reader sees; a و opening a
 sentence is ordinary Arabic. The join stays.
+
+## Term-then-noun lines still standing: hono
+
+The prose pass moved the noun in front of the code span wherever the fragments
+on both sides of the span belong to that line alone. The lines below did not
+qualify: the Arabic fragment after the span is shared with other pages
+(`الأمر.` on five pages, `الدالة.` on four, `الترويسة.` on four, and so on), so
+changing it moves every page that uses it, and there is no per-page key. They
+are readable as apposition and none is broken grammar.
+
+One line each, page then the span and the noun:
+
+- `getting-started--aws-lambda`: `LambdaContext`, `LambdaEvent`,
+  `ApiGatewayRequestContext` + النوع (shared, three pages)
+- `getting-started--bun`, `getting-started--deno`: `@hono/bun`, `@hono/deno` + الحزمة
+- `getting-started--deno`, `getting-started--google-cloud-run`,
+  `getting-started--netlify`, `guides--create-hono`: the command pages + الأمر
+- `getting-started--cloudflare-workers-vite`: `CloudflareBindings` + الواجهة
+- `getting-started--service-worker`: `fire()` + الدالة
+- `guides--create-hono`, `guides--faq`: `create-hono`, `renovate-config-hono` + المستودع
+- `guides--jsx-dom`: `isUpdating` + الخيار, `startViewTransition()` + الدالة
+- `guides--middleware`: `createMiddleware` + الدالة
+- `guides--rpc`: `hc` + الدالة, `RequestInit` + الكائن, `init` + الخيار
+- `guides--testing`: `app.request` + الطريقة
+- `helpers--css`: `classNameSlug` + الدالة, the Secure Headers link + الوسيط
+- `helpers--streaming`, `middleware-builtin--compress`: `Content-Encoding`,
+  `Accept-Encoding` + الترويسة
+- `middleware-builtin--cache`: `Cache-Control` + الترويسة
