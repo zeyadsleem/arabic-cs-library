@@ -885,7 +885,7 @@ Invalid write
 
 إضافةً إلى إيجاد access errors إلى memory الكومة، يستطيع Valgrind أيضاً إيجاد بعض الـ errors المتعلقة بالوصول إلى memory المكدّس، مثل استخدام متغيّرات محلية غير مهيّأة أو محاولة الوصول إلى مواقع memory مكدّس تتجاوز حدود المكدّس الحالي. غير أن Valgrind لا يكشف access errors إلى memory المكدّس بالتفصيل نفسه الذي يكشف به errors memory الكومة، ولا يكشف access errors إلى memory الـ data العامة.
 
-قد يكون في program errors وصول إلى memory المكدّس والـ memory العامة لا يستطيع Valgrind إيجادها. غير أن هذه الـ errors تؤدي إلى سلوك program خاطئ أو انهيار program شبيه بالسلوك الذي قد يحدث مع access errors إلى memory الكومة. فمثلاً، قد تؤدي الكتابة فوق مواقع memory تتجاوز حدود مصفوفة معلَنة ساكنةً على المكدّس إلى تغيير values متغيّرات محلية أخرى «بشكل غامض» أو إلى الكتابة فوق حالة محفوظة على المكدّس تُستخدم للعودة من استدعاء function، ما يؤدي إلى انهيار عند عودة الـ function. وقد تساعد خبرة استخدام Valgrind لerrors memory الكومة المبرمجَ على تحديد errors مشابهة في الوصول إلى memory المكدّس والـ memory العامة وإصلاحها.
+قد يكون في program errors وصول إلى memory المكدّس والـ memory العامة لا يستطيع Valgrind إيجادها. غير أن هذه الـ errors تؤدي إلى سلوك program خاطئ أو انهيار program شبيه بالسلوك الذي قد يحدث مع access errors إلى memory الكومة. فمثلاً، قد تؤدي الكتابة فوق مواقع memory تتجاوز حدود مصفوفة معلَنة ساكنةً على المكدّس إلى تغيير values متغيّرات محلية أخرى «بشكل غامض» أو إلى الكتابة فوق حالة محفوظة على المكدّس تُستخدم للعودة من استدعاء function، ما يؤدي إلى انهيار عند عودة الـ function. وقد تساعد خبرة استخدام Valgrind لـerrors memory الكومة المبرمجَ على تحديد errors مشابهة في الوصول إلى memory المكدّس والـ memory العامة وإصلاحها.
 
 ### 3.3.2. How to Use Memcheck (كيفية استخدام Memcheck) {#_how_to_use_memcheck}
 
@@ -1296,7 +1296,7 @@ if (my_tid == 1) {
 
 ### 3.6.1. GDB and Pthreads (GDB وPthreads) {#_gdb_and_pthreads}
 
-يمتلك debugger GDB دعماً خاصاً لـ debug الـ programs متعددة الـ threads، بما في ذلك ضبط نقاط توقّف لthreads فردية وفحص مكدّسات threads فردية. ومن الأمور التي يجب ملاحظتها عند debug programs Pthreads في GDB وجود ثلاثة معرّفات على الأقل لكل thread:
+يمتلك debugger GDB دعماً خاصاً لـ debug الـ programs متعددة الـ threads، بما في ذلك ضبط نقاط توقّف لـthreads فردية وفحص مكدّسات threads فردية. ومن الأمور التي يجب ملاحظتها عند debug programs Pthreads في GDB وجود ثلاثة معرّفات على الأقل لكل thread:
 
 - معرّف مكتبة Pthreads للخيط (قيمة `pthread_t`).
 - value معرّف الـ process الخفيفة (LWP) للخيط في نظام التشغيل. ويُستخدم هذا المعرّف جزئياً ليتمكن نظام التشغيل من تتبع هذا الـ thread لأغراض الجدولة.
@@ -1349,7 +1349,7 @@ thread apply <threadno|all> command
 break <where> thread <threadno>
 ```
 
-عند الوصول إلى نقطة توقّف، يوقف GDB افتراضياً جميع الـ threads حتى يكتب المستخدم `cont`. ويمكن للمستخدم تغيير السلوك ليطلب من GDB إيقاف الـ threads التي صادفت نقطة التوقّف فقط، مع السماح للthreads الأخرى بمتابعة الـ execution.
+عند الوصول إلى نقطة توقّف، يوقف GDB افتراضياً جميع الـ threads حتى يكتب المستخدم `cont`. ويمكن للمستخدم تغيير السلوك ليطلب من GDB إيقاف الـ threads التي صادفت نقطة التوقّف فقط، مع السماح للـ threads الأخرى بمتابعة الـ execution.
 
 ### 3.6.3. Examples: (أمثلة) {#_examples}
 

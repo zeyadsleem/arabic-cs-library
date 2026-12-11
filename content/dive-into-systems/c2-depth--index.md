@@ -1028,7 +1028,7 @@ char *strcpy(char *dst, char *src);
 char *strncpy(char *dst, char *src, size_t size);
 ```
 
-استخدام الـ function `strcpy` غير آمن في الحالات التي قد تكون فيها string المصدر أطول من السعة الكلية لstring الوجهة. وفي هذه الحالة، ينبغي استخدام `strncpy`. ويوقف الوسيط `size` الـ function `strncpy` عن نسخ أكثر من `size` محرفاً من string `src` إلى string `dst`. وعندما يكون طول string `src` أكبر من أو يساوي `size`، تنسخ `strncpy` الـ characters `size` الأولى من `src` إلى `dst` ولا تضيف محرفاً فارغاً إلى نهاية `dst`. ونتيجةً لذلك، ينبغي للمبرمج إضافة character فارغ صراحةً إلى نهاية `dst` بعد استدعاء `strncpy`.
+استخدام الـ function `strcpy` غير آمن في الحالات التي قد تكون فيها string المصدر أطول من السعة الكلية لـstring الوجهة. وفي هذه الحالة، ينبغي استخدام `strncpy`. ويوقف الوسيط `size` الـ function `strncpy` عن نسخ أكثر من `size` محرفاً من string `src` إلى string `dst`. وعندما يكون طول string `src` أكبر من أو يساوي `size`، تنسخ `strncpy` الـ characters `size` الأولى من `src` إلى `dst` ولا تضيف محرفاً فارغاً إلى نهاية `dst`. ونتيجةً لذلك، ينبغي للمبرمج إضافة character فارغ صراحةً إلى نهاية `dst` بعد استدعاء `strncpy`.
 
 وفيما يلي بعض الاستخدامات المثالية لهذه الـ functions في program:
 
@@ -1187,7 +1187,7 @@ if (ptr != NULL) {
 }
 ```
 
-تُرجع الاستدعاءات `strchr` و`strstr` address العنصر الأول في array الوسيط بـ value character مطابقة أو بـ value string فرعية مطابقة على الترتيب. و address هذا العنصر هو بداية array من values `char` تنتهي بـ character `\0`. وبعبارة أخرى، يشير `ptr` إلى بداية string فرعية داخل string أخرى. وعند طباعة value `ptr` كstring نصية بـ `printf`، تُطبع values الـ characters بدءاً من الفهرس الذي يشير إليه `ptr`، ما يعطي النتائج المذكورة أعلاه.
+تُرجع الاستدعاءات `strchr` و`strstr` address العنصر الأول في array الوسيط بـ value character مطابقة أو بـ value string فرعية مطابقة على الترتيب. و address هذا العنصر هو بداية array من values `char` تنتهي بـ character `\0`. وبعبارة أخرى، يشير `ptr` إلى بداية string فرعية داخل string أخرى. وعند طباعة value `ptr` كـstring نصية بـ `printf`، تُطبع values الـ characters بدءاً من الفهرس الذي يشير إليه `ptr`، ما يعطي النتائج المذكورة أعلاه.
 
 #### strtok وstrtok_r {#_strtok_strtok_r}
 
@@ -1522,7 +1522,7 @@ strcpy(sptr->name, "Lars");
 
 يرسم [الشكل 1](#FigStructPointer) تصوراً لما قد يبدو عليه المتغيّران `s` و`sptr` في الـ memory بعد تنفيذ الـ code أعلاه. تذكّر أن `malloc` تخصّص memory من الـ heap، وتُخصَّص المتغيّرات المحلية على المكدّس.
 
-![تُخزَّن جميع حقول الـ struct s (Freya) على المكدّس. ويخزّن المؤشّر sptr على المكدّس address heap لstruct طالب أخرى (Lars).](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-structptr.webp){#FigStructPointer} الشكل 1. الفروق في تخطيط الـ memory بين struct مخصَّصة ساكنةً (بيانات على المكدّس) وstruct مخصَّصة ديناميكياً (بيانات على الكومة).
+![تُخزَّن جميع حقول الـ struct s (Freya) على المكدّس. ويخزّن المؤشّر sptr على المكدّس address heap لـstruct طالب أخرى (Lars).](https://diveintosystems.org/images/dive-into-systems/c2-depth-0-structptr.webp){#FigStructPointer} الشكل 1. الفروق في تخطيط الـ memory بين struct مخصَّصة ساكنةً (بيانات على المكدّس) وstruct مخصَّصة ديناميكياً (بيانات على الكومة).
 
 ### 2.7.3. Pointer Fields in Structs (2.7.3. حقول المؤشّرات في البنى) {#_pointer_fields_in_structs}
 

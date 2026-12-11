@@ -1,5 +1,5 @@
 {
-  "total": 247,
+  "total": 230,
   "pages": {
     "content/500-lines/ci--index.md": {
       "commit": 1
@@ -46,17 +46,6 @@
     "content/dive-into-systems/c12-codeopt--index.md": {
       "pointer": 1,
       "premature": 1
-    },
-    "content/dive-into-systems/c2-depth--index.md": {
-      "string": 2,
-      "struct": 1
-    },
-    "content/dive-into-systems/c3-debug--index.md": {
-      "errors": 1,
-      "threads": 2
-    },
-    "content/dive-into-systems/c5-arch--index.md": {
-      "memory-": 1
     },
     "content/game-programming-patterns/architecture-performance-and-games--index.md": {
       "Backup": 1,
@@ -252,20 +241,6 @@
     },
     "content/ostep/threads-locks--index.md": {
       "الـfutex": 1
-    },
-    "content/patterns-dev/react--react-2026.md": {
-      "TML": 1,
-      "الـSSR": 1,
-      "للـSSR": 1
-    },
-    "content/patterns-dev/vanilla--import-on-interaction.md": {
-      "الـfacade": 2,
-      "للـfacades": 2,
-      "للـpicker": 1,
-      "والـfacades": 1
-    },
-    "content/patterns-dev/vue--state-management.md": {
-      "VERBirement": 1
     },
     "content/tanstack-router/router--adding-pagination.md": {
       "الـloader": 7,
@@ -10426,5 +10401,5 @@
       "while": 1
     }
   },
-  "note": "Known-and-accepted Latin-in-Arabic-prose tokens, with the reason each is allowed. `accepted` lists a token allowed anywhere (names, units, code identifiers, acronyms); `free` lists pre-existing standalone tokens allowed only on the named page, with a count; `pages` lists pre-existing welded boundaries, per page and token, which the gate may only shrink. Anything not in this file fails `--gate`. Reconciled 2026-12-11 against main: the detector reports the token rather than the welded span, so nine boundaries that were already on main appear under new keys (dive-into-systems c2/c3/c5: string, struct, errors, threads, memory-; patterns-dev: TML, للـfacades, والـfacades, VERBirement). They are pre-existing damage awaiting repair, not new."
+  "note": "Known-and-accepted Latin-in-Arabic-prose tokens, with the reason each is allowed. `accepted` lists a token allowed anywhere (names, units, acronyms, code identifiers); `free` lists pre-existing standalone tokens allowed only on the named page, with a count; `pages` lists pre-existing welded boundaries, per page and token, which the gate may only shrink. Anything not in this file fails `--gate`. Reconciled 2026-12-11 against main: the checker reports the token rather than the welded span, so the boundaries that were already there reappear under new keys. Seventeen of them, on six pages (dive-into-systems c2-depth, c3-debug, c5-arch; patterns-dev react--react-2026, vanilla--import-on-interaction, vue--state-management), were then repaired on branch weld-repairs, so those pages carry no welded boundary any more."
 }
