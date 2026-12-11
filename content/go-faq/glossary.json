@@ -1,0 +1,308 @@
+{
+  "course": "go-faq",
+  "source": "The Go Programming Language FAQ (go.dev/doc/faq)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "Communicating Sequential Processes",
+      "ar": "العمليات التسلسلية المتواصلة",
+      "firstPage": "faq--index",
+      "firstSection": "Why build concurrency on the ideas of CSP?"
+    },
+    {
+      "en": "FAQ",
+      "ar": "أسئلة شائعة",
+      "firstPage": "faq--index",
+      "firstSection": "Frequently Asked Questions (FAQ)"
+    },
+    {
+      "en": "IDEs",
+      "ar": "بيئات التطوير المتكاملة",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "JIT",
+      "ar": "التصريف في وقت التنفيذ",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not support methods with type parameters?"
+    },
+    {
+      "en": "SRE",
+      "ar": "هندسة موثوقية المواقع",
+      "firstPage": "faq--index",
+      "firstSection": "Is Google using Go internally?"
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "faq--index",
+      "firstSection": "Why do zero-size types behave oddly?"
+    },
+    {
+      "en": "assertions",
+      "ar": "تأكيدات",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have assertions?"
+    },
+    {
+      "en": "bookkeeping",
+      "ar": "أعمال مكتبية",
+      "firstPage": "faq--index",
+      "firstSection": "What are the guiding principles in the design?"
+    },
+    {
+      "en": "build",
+      "ar": "بناء",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "channels",
+      "ar": "قنوات",
+      "firstPage": "faq--index",
+      "firstSection": "Why build concurrency on the ideas of CSP?"
+    },
+    {
+      "en": "compilation",
+      "ar": "تصريف",
+      "firstPage": "faq--index",
+      "firstSection": "Why did you create a new language?"
+    },
+    {
+      "en": "compiler",
+      "ar": "مُصرِّف",
+      "firstPage": "faq--index",
+      "firstSection": "What is the history of the project?"
+    },
+    {
+      "en": "concepts",
+      "ar": "مفاهيم",
+      "firstPage": "faq--index",
+      "firstSection": "How do generics in Go compare to generics in other languages?"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "covariant result types",
+      "ar": "أنواع نتائج متغايرة",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have covariant result types?"
+    },
+    {
+      "en": "descriptors",
+      "ar": "واصفات",
+      "firstPage": "faq--index",
+      "firstSection": "When are function parameters passed by value?"
+    },
+    {
+      "en": "embedding",
+      "ar": "تضمين",
+      "firstPage": "faq--index",
+      "firstSection": "Is Go an object-oriented language?"
+    },
+    {
+      "en": "error handling",
+      "ar": "معالجة الأخطاء",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have exceptions?"
+    },
+    {
+      "en": "front end",
+      "ar": "واجهة أمامية",
+      "firstPage": "faq--index",
+      "firstSection": "What is the history of the project?"
+    },
+    {
+      "en": "garbage collection",
+      "ar": "جمع النفايات",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "generic",
+      "ar": "عامة",
+      "firstPage": "faq--index",
+      "firstSection": "When did Go get generic types?",
+      "note": "the page renders it «متعددة الأشكال أو العامة»"
+    },
+    {
+      "en": "goroutine scheduler",
+      "ar": "جدولة الكوروتينات",
+      "firstPage": "faq--index",
+      "firstSection": "How can I control the number of CPUs?"
+    },
+    {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "faq--index",
+      "firstSection": "How do I know whether a variable is allocated on the heap or the stack?"
+    },
+    {
+      "en": "interfaces",
+      "ar": "واجهات",
+      "firstPage": "faq--index",
+      "firstSection": "What are the guiding principles in the design?"
+    },
+    {
+      "en": "linker",
+      "ar": "رابط",
+      "firstPage": "faq--index",
+      "firstSection": "Why is my trivial program such a large binary?"
+    },
+    {
+      "en": "maps",
+      "ar": "خرائط",
+      "firstPage": "faq--index",
+      "firstSection": "Why are map operations not defined to be atomic?"
+    },
+    {
+      "en": "mark-and-sweep",
+      "ar": "علام-وكنس",
+      "firstPage": "faq--index",
+      "firstSection": "Why do garbage collection? Won’t it be too expensive?"
+    },
+    {
+      "en": "method set",
+      "ar": "مجموعة دوال الواجهة",
+      "firstPage": "faq--index",
+      "firstSection": "How can I guarantee my type satisfies an interface?"
+    },
+    {
+      "en": "methods",
+      "ar": "دوال",
+      "firstPage": "faq--index",
+      "firstSection": "What are the guiding principles in the design?"
+    },
+    {
+      "en": "modules",
+      "ar": "وحدات",
+      "firstPage": "faq--index",
+      "firstSection": "How should I manage package versions using “go get”?"
+    },
+    {
+      "en": "multicore CPUs",
+      "ar": "وحدات المعالجة المركزية متعددة الأنوية",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "operator overloading",
+      "ar": "تحميل العوامل",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not support overloading of methods and operators?"
+    },
+    {
+      "en": "packages",
+      "ar": "حزم",
+      "firstPage": "faq--index",
+      "firstSection": "What are Go’s ancestors?"
+    },
+    {
+      "en": "parallelism",
+      "ar": "توازي",
+      "firstPage": "faq--index",
+      "firstSection": "What is the purpose of the project?"
+    },
+    {
+      "en": "pointer",
+      "ar": "مؤشّر",
+      "firstPage": "faq--index",
+      "firstSection": "How can I guarantee my type satisfies an interface?"
+    },
+    {
+      "en": "pretty-printer",
+      "ar": "أداة تنسيق",
+      "firstPage": "faq--index",
+      "firstSection": "Is there a Go programming style guide?"
+    },
+    {
+      "en": "recursive descent",
+      "ar": "محلل نزولي تعاودي",
+      "firstPage": "faq--index",
+      "firstSection": "What compiler technology is used to build the compilers?"
+    },
+    {
+      "en": "release",
+      "ar": "إصدار",
+      "firstPage": "faq--index",
+      "firstSection": "When did Go get generic types?"
+    },
+    {
+      "en": "segmented stacks",
+      "ar": "مكدّسات مُجزَّأة",
+      "firstPage": "faq--index",
+      "firstSection": "How is the run-time support implemented?"
+    },
+    {
+      "en": "slice",
+      "ar": "شريحة",
+      "firstPage": "faq--index",
+      "firstSection": "Can I convert a []T to an []interface{}?"
+    },
+    {
+      "en": "stack",
+      "ar": "مكدّس",
+      "firstPage": "faq--index",
+      "firstSection": "How do I know whether a variable is allocated on the heap or the stack?"
+    },
+    {
+      "en": "standard library",
+      "ar": "مكتبة قياسية",
+      "firstPage": "faq--index",
+      "firstSection": "Why isn’t *X* in the standard library?"
+    },
+    {
+      "en": "structs",
+      "ar": "بنى",
+      "firstPage": "faq--index",
+      "firstSection": "What are the guiding principles in the design?"
+    },
+    {
+      "en": "subtyping",
+      "ar": "أنواع فرعية",
+      "firstPage": "faq--index",
+      "firstSection": "Why doesn’t type T satisfy the Equal interface?"
+    },
+    {
+      "en": "toolchain",
+      "ar": "سلسلة أدوات",
+      "firstPage": "faq--index",
+      "firstSection": "Do Go programs link with C/C++ programs?"
+    },
+    {
+      "en": "trait bounds",
+      "ar": "حدود السمات",
+      "firstPage": "faq--index",
+      "firstSection": "How do generics in Go compare to generics in other languages?"
+    },
+    {
+      "en": "type parameters",
+      "ar": "وسائط الأنواع",
+      "firstPage": "faq--index",
+      "firstSection": "When did Go get generic types?"
+    },
+    {
+      "en": "type switch",
+      "ar": "مبدّل نوع",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have variant types?"
+    },
+    {
+      "en": "untagged unions",
+      "ar": "اتحادات بلا وسوم",
+      "firstPage": "faq--index",
+      "firstSection": "Why are there no untagged unions, as in C?"
+    },
+    {
+      "en": "variant types",
+      "ar": "أنواع متغيرة",
+      "firstPage": "faq--index",
+      "firstSection": "Why does Go not have variant types?"
+    }
+  ]
+}
