@@ -4,195 +4,202 @@
     "page": "content/mit-6100l/lecture-08--notes.md",
     "kind": "clipped-arabic",
     "text": "Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التنميط)",
-    "reason": "Recorded correction: the heading said التعدُّد الوحداتي while the course's settled term and its prose are التنميط. The Arabic changed on purpose, and the reason is in the commit message that made it."
+    "reason": "Correction: the heading said التعدُّد الوحداتي while the course's settled term and its prose are التنميط. The Arabic changed on purpose, and the reason is in the commit message that made it."
   },
   {
     "course": "mit-6100l",
     "page": "content/mit-6100l/lecture-08--notes.md",
     "kind": "clipped-arabic",
     "text": "Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التنميط، تابع)",
-    "reason": "Recorded correction: the heading said التقسيم إلى وحدات, same reason as slide 8."
+    "reason": "Correction: the heading said التقسيم إلى وحدات, same reason as slide 8."
   },
   {
     "course": "mit-6100l",
     "page": "content/mit-6100l/lecture-04--notes.md",
     "kind": "clipped-arabic",
     "text": "Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)",
-    "reason": "Recorded correction: the slide title said مسائل الكلمات, a literal calque, while the glossary row and the prose on the same page say مسألة كلامية. The Arabic changed on purpose."
+    "reason": "Correction: the slide title said مسائل الكلمات, a literal calque, while the glossary row and the prose on the same page say مسألة كلامية. The Arabic changed on purpose."
   },
   {
     "course": "mit-6100l",
     "page": "content/mit-6100l/lecture-07--notes.md",
     "kind": "clipped-arabic",
     "text": "Slide 44: **Debug! i.e. add print statements** (الشريحة 44: صحّح! أي أضف جمل طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد)",
-    "reason": "Recorded correction: the heading said تعليمات طباعة, which is the word this course keeps for instructions. Statements are الجمل, settled library-wide, so the heading follows its own glossary."
+    "reason": "Correction: the heading said تعليمات طباعة, which is the word this course keeps for instructions. Statements are الجمل, settled library-wide, so the heading follows its own glossary."
   },
   {
     "course": "mit-6100l",
     "page": "content/mit-6100l/lecture-12--notes.md",
     "kind": "clipped-arabic",
     "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
-    "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
+    "reason": "Correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--the-problem-with-hardcoded-secrets.md",
     "kind": "clipped-arabic",
     "text": "Builds On (يبني على)",
-    "reason": "Recorded correction: the heading said ما يُبنى عليه while the other thirteen Builds On headings in the course say يبني على, and the section is a list of prerequisites under a verb-phrase title like its neighbours. The Arabic was aligned to the course's own form on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said ما يُبنى عليه while the other thirteen Builds On headings in the course say يبني على, and the section is a list of prerequisites under a verb-phrase title like its neighbours. The Arabic was aligned to the course's own form on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--cloudfront-distribution-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--cloudfront-function-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--end-to-end-scratch-lab-api-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--lambda-function-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--s3-static-site-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--secrets-in-lambda-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure Diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--static-site-deployment-exercise.md",
     "kind": "clipped-arabic",
     "text": "Failure diagnosis (تشخيص الفشل)",
-    "reason": "Recorded correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said تشخيص الأعطال, a fault-diagnosis compound, while the course's own rows name failure الفشل (failure modes = أنماط الفشل, failure dossier = ملف الفشل, on failure = عند الفشل). The compound is built on the settled name for failure, so the Arabic is two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-typescript--compound-components-and-slots-typing.md",
     "kind": "clipped-arabic",
     "text": "Common traps (المزالق الشائعة وحلولها)",
-    "reason": "Recorded correction: the heading said المَطبّات, a rare word for traps that appears nowhere else in the course, while the course's word for a pitfall is المزالق (المزالق الشائعة in the Common pitfalls headings). One letter shorter on purpose."
+    "reason": "Correction: the heading said المَطبّات, a rare word for traps that appears nowhere else in the course, while the course's word for a pitfall is المزالق (المزالق الشائعة in the Common pitfalls headings). One letter shorter on purpose."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-typescript--utility-types-in-practice.md",
     "kind": "clipped-arabic",
     "text": "Patterns and traps (أنماط شائعة ومزالق)",
-    "reason": "Recorded correction: same heading family, المَطبّات -> مزالق, for the same reason: one word for traps across the course."
+    "reason": "Correction: same heading family, المَطبّات -> مزالق, for the same reason: one word for traps across the course."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-typescript--typescript-conditional-mapped-types.md",
     "kind": "clipped-arabic",
     "text": "Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)",
-    "reason": "Recorded correction: the heading said الأنواع المُحوَّلة while the course's row and the page that teaches the term say الأنواع المُسقطة, which is also what the other mapped-types gloss sites now say. One letter shorter on purpose."
+    "reason": "Correction: the heading said الأنواع المُحوَّلة while the course's row and the page that teaches the term say الأنواع المُسقطة, which is also what the other mapped-types gloss sites now say. One letter shorter on purpose."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-performance--swc-speedy-web-compiler.md",
     "kind": "clipped-arabic",
     "text": "Migration strategy (استراتيجية الترحيل)",
-    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-performance--react-compiler-migration-guide.md",
     "kind": "clipped-arabic",
     "text": "A gradual migration strategy (استراتيجية الترحيل التدريجي)",
-    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-performance--react-compiler-migration-guide.md",
     "kind": "clipped-arabic",
     "text": "Assessing before you migrate (التقييم قبل الترحيل)",
-    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-performance--react-server-components-rsc.md",
     "kind": "clipped-arabic",
     "text": "A real migration strategy (استراتيجية الترحيل في العالم الحقيقي)",
-    "reason": "Recorded correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said الانتقال, the course's word for a transition (transitions = الانتقالات, four headings in react-performance), while migration is الترحيل in the course's own row. One letter shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/aws--parameter-store-hierarchical-configuration.md",
     "kind": "clipped-arabic",
     "text": "Versioning (الإصدارات)",
-    "reason": "Recorded correction: the heading said إدارة الإصدارات, a calque of \"version management\", while the course's row and four other headings say versioning = الإصدارات (the S3 pages: Enable Versioning (تمكين الإصدارات)). Shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said إدارة الإصدارات, a calque of \"version management\", while the course's row and four other headings say versioning = الإصدارات (the S3 pages: Enable Versioning (تمكين الإصدارات)). Shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/python-ai--dreambooth.md",
     "kind": "clipped-arabic",
     "text": "Tokenizer (المُرمِّز)",
-    "reason": "Recorded correction: the heading said المُقسِّم إلى رموز, a description rather than the course's name, while the tokenization chapter and the row say tokenizer = مُرمِّز throughout. Shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said المُقسِّم إلى رموز, a description rather than the course's name, while the tokenization chapter and the row say tokenizer = مُرمِّز throughout. Shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/testing--differences-between-jest-and-vitest.md",
     "kind": "clipped-arabic",
     "text": "Snapshot Testing (اختبار اللقطات)",
-    "reason": "Recorded correction: the heading said اختبار لقطات الحالة (\"state snapshot testing\"), a narrower name than the term, while the row and the snapshot-testing page say اختبار اللقطات. Shorter on purpose."
+    "reason": "Correction: the heading said اختبار لقطات الحالة (\"state snapshot testing\"), a narrower name than the term, while the row and the snapshot-testing page say اختبار اللقطات. Shorter on purpose."
   },
   {
     "course": "kinney",
     "page": "content/kinney/testing--structure-of-a-unit-test.md",
     "kind": "clipped-arabic",
     "text": "Examples in Practice (أمثلة عملية)",
-    "reason": "Recorded correction: the heading said أمثلة في الممارسة, a literal calque of \"in practice\", while the three other Examples in Practice headings say أمثلة عملية. Shorter on purpose."
+    "reason": "Correction: the heading said أمثلة في الممارسة, a literal calque of \"in practice\", while the three other Examples in Practice headings say أمثلة عملية. Shorter on purpose."
   },
   {
     "course": "kinney",
     "page": "content/kinney/ai-development--claude-code-mcp.md",
     "kind": "clipped-arabic",
     "text": "Permissions (الأذونات)",
-    "reason": "Recorded correction: the heading said الصلاحيات while the course's row and every other Permissions heading say الأذونات. Two letters shorter on purpose; the reason is in the commit that made it."
+    "reason": "Correction: the heading said الصلاحيات while the course's row and every other Permissions heading say الأذونات. Two letters shorter on purpose; the reason is in the commit that made it."
   },
   {
     "course": "kinney",
     "page": "content/kinney/ai-development--mcp-for-claude-code-and-cursor.md",
     "kind": "clipped-arabic",
     "text": "Permissions (الأذونات)",
-    "reason": "Recorded correction: same heading family, الصلاحيات -> الأذونات, one word for permissions across the course."
+    "reason": "Correction: same heading family, الصلاحيات -> الأذونات, one word for permissions across the course."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-typescript--concurrent-features-typing-patterns.md",
     "kind": "clipped-arabic",
     "text": "The metrics (المقاييس)",
-    "reason": "Recorded correction: the heading said المقاييس التزامنية, carrying a word the English heading does not and that the section is not about; the row says metrics = المقاييس."
+    "reason": "Correction: the heading said المقاييس التزامنية, carrying a word the English heading does not and that the section is not about; the row says metrics = المقاييس."
   },
   {
     "course": "kinney",
     "page": "content/kinney/react-typescript--migrating-javascript-to-typescript.md",
     "kind": "clipped-arabic",
     "text": "State management (إدارة الحالة)",
-    "reason": "Recorded correction: the heading said ترحيل إدارة الحالة, the page's migration title leaking into a section heading whose English is just \"State management\"; the row says إدارة الحالة."
+    "reason": "Correction: the heading said ترحيل إدارة الحالة, the page's migration title leaking into a section heading whose English is just \"State management\"; the row says إدارة الحالة."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/tailwind--current-color.md",
+    "kind": "clipped-arabic",
+    "text": "Placeholder text (النص النائب)",
+    "reason": "Correction: the heading said نص العنصر النائب, a phrase rather than the name, while the two other placeholder-text headings and the row say النص النائب."
   }
 ]

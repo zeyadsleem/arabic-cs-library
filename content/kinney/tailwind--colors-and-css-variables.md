@@ -80,7 +80,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 <div class="text-(--color-brand)">...</div>
 ```
 
-## Opacity modifiers (معدِّلات العتامة)
+## Opacity modifiers (مُعدِّلات الشفافية)
 
 تعمل مع كل تعريفات الألوان:
 

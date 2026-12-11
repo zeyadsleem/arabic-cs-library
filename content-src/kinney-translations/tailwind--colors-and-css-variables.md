@@ -78,7 +78,7 @@ title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 <div class="text-(--color-brand)">...</div>
 ```
 
-## Opacity modifiers (معدِّلات العتامة)
+## Opacity modifiers (مُعدِّلات الشفافية)
 
 تعمل مع كل تعريفات الألوان:
 

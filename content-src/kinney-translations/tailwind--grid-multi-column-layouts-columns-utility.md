@@ -83,7 +83,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 
 تطبّق utilities الـ `gap-*` خاصية `column-gap`. وفي multi-column layouts، تتحكّم utilities `gap` أو `gap-x` في `column-gap`.
 
-## Flexibility with Arbitrary Values (المرونة مع القيم العشوائية)
+## Flexibility with Arbitrary Values (المرونة باستخدام القيم التعسّفية)
 
 تتيح صيغة **arbitrary values (القيم التعسّفية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
 
