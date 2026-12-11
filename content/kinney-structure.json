@@ -1275,7 +1275,7 @@
         },
         {
           "slug": "variants",
-          "title": "Variants (الأنماط البديلة)",
+          "title": "Variants (المُبدّلات)",
           "order": 15
         },
         {
@@ -1310,7 +1310,7 @@
         },
         {
           "slug": "variables-variants-responsive-text",
-          "title": "Variants and Variable Modes for Responsive Text (الأنماط البديلة وأوضاع المتغيّرات للنص المتجاوب)",
+          "title": "Variants and Variable Modes for Responsive Text (المُبدّلات وأوضاع المتغيّرات للنص المتجاوب)",
           "order": 22
         },
         {
@@ -3556,7 +3556,7 @@
         },
         {
           "slug": "building-a-dashboard",
-          "title": "Building a Dashboard (بناء لوحة معلومات)",
+          "title": "Building a Dashboard (بناء لوحة تحكم)",
           "order": 50
         },
         {
