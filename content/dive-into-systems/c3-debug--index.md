@@ -986,7 +986,7 @@ $ vim output.txt
 
 ### 3.4.2. Attaching GDB to a Running Process (إرفاق GDB بعملية قيد التشغيل) {#_attaching_gdb_to_a_running_process}
 
-يدعم GDB debug program قيد التشغيل بالفعل (بدلاً من بدء برنامج ليعمل من داخل جلسة GDB) بـ*إرفاق* GDB بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى الحصول على value معرّف الـ process (PID):
+يستطيع GDB أن ينقّح برنامجًا يعمل بالفعل، بدلًا من أن يبدأ هو تشغيله داخل جلسة GDB، بأن *يُرفَق* بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى معرفة قيمة معرّف الـ process (PID):
 
 احصل على PID الـ process باستخدام أمر الصدفة `ps`:
 
@@ -1188,9 +1188,9 @@ $ ddd ./simpleops
 
 ### 3.5.3. GDB Assembly Code Debugging Commands and Examples (أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) {#_gdb_assembly_code_debugging_commands_and_examples}
 
-وفيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة للـ debug على مستوى code لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصاً خيارات التنسيق `print` و`x`):
+فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند التنقيح على مستوى شيفرة لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في `print` و`x`):
 
-`disass`: تفكيك code function أو مجال addresses.
+`disass`: تفكيك شيفرة function أو نطاق من العناوين.
 
 ```
 disass <func_name>   # Lists assembly code for function
@@ -1200,7 +1200,7 @@ disass main          # Disassemble main function
 disass 0x1234 0x1248 # Disassemble instructions between addr 0x1234 & 0x1248
 ```
 
-`break`: ضبط نقطة توقّف عند address instruction.
+`break`: ضبط نقطة توقّف عند عنوان تعليمة.
 
 ```
 break *0x80dbef10  # Sets breakpoint at the instruction at address 0x80dbef10
@@ -1215,16 +1215,16 @@ nexti,  ni         # Execute next machine code instruction,
                    # treating function call as a single instruction
 ```
 
-`info registers`: يسرد جميع values الـ registers.
+`info registers`: يسرد جميع قيم الـ registers.
 
-`print`: عرض value تعبير.
+`print`: عرض قيمة تعبير.
 
 ```
 print $eax                # Print the value stored in the eax register
 print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 ```
 
-`x` عرض محتويات موقع الـ memory عند إعطاء address. وتذكّر أن صيغة `x` ثابتة، لذا يجب تغييرها صراحةً.
+`x`: عرض محتويات موضع في الـ memory عند إعطاء عنوانه. وتذكّر أن صيغة `x` ثابتة، لذا يجب تغييرها صراحةً.
 
 ```
 (gdb) x $ebp-4      # Examine memory at address: (contents of register ebp)-4
@@ -1244,7 +1244,7 @@ print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 0x400000   100      # NOTE: units was 1 byte set, need to reset to w
 ```
 
-`set`: ضبط محتويات مواقع الـ memory والـ registers.
+`set`: ضبط محتويات مواضع الـ memory والـ registers.
 
 ```
 set $eax = 10                 Set the value of register eax to 10
