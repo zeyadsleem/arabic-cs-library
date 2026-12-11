@@ -507,6 +507,7 @@
     "/book/hono/middleware-builtin/trailing-slash/": "quizzes/hono-middleware-builtin--trailing-slash.json",
     "/book/hono/middleware-third-party/index/": "quizzes/hono-middleware-third-party--index.json",
     "/book/hpbn/brief-history-of-http/index/": "quizzes/hpbn-brief-history-of-http--index.json",
+    "/book/hpbn/building-blocks-of-tcp/index/": "quizzes/hpbn-building-blocks-of-tcp--index.json",
     "/book/hpbn/building-blocks-of-udp/index/": "quizzes/hpbn-building-blocks-of-udp--index.json",
     "/book/hpbn/http1x/index/": "quizzes/hpbn-http1x--index.json",
     "/book/hpbn/http2/index/": "quizzes/hpbn-http2--index.json",
