@@ -16,6 +16,12 @@
       "firstSection": "1.1"
     },
     {
+      "en": "actual testing",
+      "ar": "اختبار فعلي",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
       "en": "algorithm",
       "ar": "خوارزمية",
       "firstPage": "chapter_preface--index",
@@ -28,10 +34,34 @@
       "firstSection": "0.3"
     },
     {
+      "en": "algorithm design",
+      "ar": "تصميم خوارزميات",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "algorithm efficiency",
+      "ar": "كفاءة خوارزمية",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "asymptotic complexity analysis",
+      "ar": "تحليل التعقيد المقارب",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "asymptotic upper bound",
+      "ar": "حد أعلى تقاربي",
+      "firstPage": "chapter_computational_complexity--time_complexity",
+      "firstSection": "2.3"
     },
     {
       "en": "backtracking",
@@ -44,6 +74,12 @@
       "ar": "نوع بيانات أساسي",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "big-O notation",
+      "ar": "ترميز O الكبير",
+      "firstPage": "chapter_computational_complexity--time_complexity",
+      "firstSection": "2.3"
     },
     {
       "en": "binary search",
@@ -106,10 +142,22 @@
       "firstSection": "0.1"
     },
     {
+      "en": "input data scale",
+      "ar": "حجم بيانات الإدخال",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
       "en": "insertion sort",
       "ar": "ترتيب بالإدراج",
       "firstPage": "chapter_introduction--algorithms_are_everywhere",
       "firstSection": "1.1"
+    },
+    {
+      "en": "iteration",
+      "ar": "تكرار",
+      "firstPage": "chapter_computational_complexity--iteration_and_recursion",
+      "firstSection": "2.2"
     },
     {
       "en": "key concept",
@@ -148,6 +196,24 @@
       "firstSection": "1.3"
     },
     {
+      "en": "recursion",
+      "ar": "تعاود",
+      "firstPage": "chapter_computational_complexity--iteration_and_recursion",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "recursion tree",
+      "ar": "شجرة تعاود",
+      "firstPage": "chapter_computational_complexity--iteration_and_recursion",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "running time",
+      "ar": "زمن التشغيل",
+      "firstPage": "chapter_computational_complexity--time_complexity",
+      "firstSection": "2.3"
+    },
+    {
       "en": "searching",
       "ar": "بحث",
       "firstPage": "chapter_preface--about_the_book",
@@ -178,10 +244,28 @@
       "firstSection": "0.1"
     },
     {
+      "en": "space efficiency",
+      "ar": "كفاءة مكانية",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
       "en": "stack",
       "ar": "مكدس",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "stack overflow",
+      "ar": "تجاوز سعة المكدس",
+      "firstPage": "chapter_computational_complexity--iteration_and_recursion",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "tail recursion",
+      "ar": "تعاود ذيل",
+      "firstPage": "chapter_computational_complexity--iteration_and_recursion",
+      "firstSection": "2.2"
     },
     {
       "en": "technical term",
@@ -190,10 +274,28 @@
       "firstSection": "0.2"
     },
     {
+      "en": "theoretical estimation",
+      "ar": "تقدير نظري",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
+    },
+    {
       "en": "time complexity",
       "ar": "تعقيد زمني",
       "firstPage": "chapter_preface--about_the_book",
       "firstSection": "0.1"
+    },
+    {
+      "en": "time complexity analysis",
+      "ar": "تحليل التعقيد الزمني",
+      "firstPage": "chapter_computational_complexity--time_complexity",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "time efficiency",
+      "ar": "كفاءة زمنية",
+      "firstPage": "chapter_computational_complexity--performance_evaluation",
+      "firstSection": "2.1"
     },
     {
       "en": "tree",
