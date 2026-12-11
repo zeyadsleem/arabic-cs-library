@@ -376,7 +376,7 @@ print(val)
 ## Slide 31: **why bother returning functions?** (الشريحة 31: لماذا نُعيد الدوال أصلًا؟)
 - يمكن إعادة كتابة الشيفرة دون إعادة كائنات دوال.
 - **good software design (تصميم برمجيات جيد)**.
-- تبنّي أفكار **decomposition (التفكيك)** **abstraction (والتجريد)**.
+- تبنّي أفكار **decomposition (التفكيك)** و**abstraction (تجريد)**.
 - أداة أخرى لبناء بنية الشيفرة.
 - **interrupting execution (قطع التنفيذ)**:
   - مثال على **control flow (تدفّق التحكم)**.

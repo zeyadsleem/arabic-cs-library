@@ -22,7 +22,7 @@ title: "Recitation 10 (الجلسة التطبيقية 10: كفاءة البرا
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (كتابة البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (كتابة البرامج الكفؤة)** و**Complexity (تعقيد)** و**Order of Growth (رتبة النمو)**.
 
 ## Reminders (تذكيرات)
 

@@ -693,7 +693,7 @@ def __eq__(self, other):
 - أضف طبقات من التعقيد
   - **Hierarchies (التسلسلات الهرمية)**
   - أصناف الأبناء ترث البيانات والدوال من أصناف الآباء
-- مثل الدوال تمامًا، الأصناف آلية **decomposition (التفكيك)** **abstraction (والتجريد)** في البرمجة
+- مثل الدوال تمامًا، الأصناف آلية **decomposition (التفكيك)** و**abstraction (تجريد)** في البرمجة
 
 ## Slide 40: **MIT OpenCourseWare** (الشريحة 40: MIT OpenCourseWare)
 
