@@ -97,6 +97,7 @@ const flags = {
   limit: 20,
 };
 const positional = [];
+let structurePatterns = null;
 {
   const args = process.argv.slice(2);
   for (let i = 0; i < args.length; i += 1) {
@@ -117,6 +118,7 @@ const positional = [];
   }
 }
 if (!flags.all && positional.length !== 1) usage('Give one course name, or --all.');
+structurePatterns = loadStructurePatterns();
 if (flags.root) {
   root = path.resolve(flags.root);
   contentRoot = path.join(root, 'content');
@@ -362,11 +364,52 @@ const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
 
 // A section number in front of a name is the section's, not the term's:
 // ٢٢.٢.١ إيجاد تعاود and إيجاد تعاود are one name.
-const ENUMERATION = /^[\u0660-\u0669\u06F0-\u06F9\d]+(?:\.[\u0660-\u0669\u06F0-\u06F9\d]+)*\.?\s+/;
+const ENUMERATION = /^[\u0660-\u0669\u06F0-\u06F9\d]+(?:\.[\u0660-\u0669\u06F0-\u06F9\d]+)*\.?\s*/;
+
+// Heading chrome: the label a textbook puts in front of a structural heading.
+// قسم 1.2 الاستلزامات and الاستلزامات are the same name, and Try it 1.3.1 is not a
+// term at all. The shared list lives in scripts/heading-structure-patterns.json;
+// until it lands, these are the labels the field reports named.
+const BUILTIN_STRUCTURE = [
+  'قسم فرعي', 'قسم', 'الفصل', 'فصل', 'التمرين', 'تمرين', 'التمارين', 'الأمثلة', 'مثال',
+  'شكل', 'الجدول', 'جدول', 'تعريف', 'مبرهنة', 'نتيجة', 'ملاحظة', 'تحذير', 'نشاط', 'الخلاصة',
+  'chapter', 'section', 'subsection', 'part', 'exercises', 'exercise', 'try it', 'theorem',
+  'lemma', 'corollary', 'definition', 'example', 'examples', 'figure', 'table', 'axiom',
+  'proof', 'note', 'warning', 'summary', 'review questions', 'programming exercise',
+];
+
+function loadStructurePatterns() {
+  const file = path.join(root, 'scripts/heading-structure-patterns.json');
+  if (!fs.existsSync(file)) return null;
+  try {
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const list = Array.isArray(data) ? data : data.patterns;
+    return Array.isArray(list) && list.length ? list.map((item) => (typeof item === 'string' ? item : item.pattern)) : null;
+  } catch {
+    return null;
+  }
+}
+
+function stripChrome(text) {
+  let out = text;
+  const patterns = structurePatterns || BUILTIN_STRUCTURE;
+  for (const pattern of patterns) {
+    if (!pattern) continue;
+    const source = pattern.startsWith('^') ? pattern : `^\\s*(?:${pattern})\\b`;
+    try {
+      out = out.replace(new RegExp(source, 'iu'), '').trim();
+    } catch {
+      // A pattern the shared file wrote badly must not stop the run.
+    }
+  }
+  out = out.replace(ENUMERATION, '').trim();
+  // A trailing full stop or colon belongs to the sentence, not the name.
+  return out.replace(/[.:،؛!?]+$/u, '').trim();
+}
 
 function splitGloss(left, right, maxWords) {
-  const first = tidy(left.replace(/[*_`]/g, '').replace(ENUMERATION, ''));
-  const second = tidy(right.replace(/[*_`]/g, '').replace(ENUMERATION, ''));
+  const first = stripChrome(tidy(left.replace(/[*_`]/g, '')));
+  const second = stripChrome(tidy(right.replace(/[*_`]/g, '')));
   // A single letter is a variable in a formula, not a term, and a backslash
   // means a LaTeX fragment got caught.
   if (first.length < 2 || second.length < 2) return null;
