@@ -154,3 +154,39 @@ test('after a quoted h1, fence tracking still works for the rest of the page', (
   assert.equal(course.headings, 1, 'only the real markdown heading counts');
   assert.equal(course.violations, 0, 'the h2 inside the later fence stays out of it');
 });
+
+test('a heading may re-word its Arabic, as long as it keeps at least as much', () => {
+  const root = gitFixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics (الموضوعات والأفكار)\n',
+  });
+  // Same length, different words: a term correction, which the gate must allow.
+  fs.writeFileSync(
+    path.join(root, 'content/demo/a.md'),
+    '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics (الموضوعات والمسائل)\n',
+  );
+  const { json } = runAgainst(root, 'HEAD');
+  assert.equal(json.courses[0].clippedArabic, 0, 'different Arabic of equal length is a correction, not a loss');
+});
+
+test('a heading whose Arabic is gutted or removed still fails', () => {
+  const gutted = gitFixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics (الموضوعات والأفكار)\n',
+  });
+  fs.writeFileSync(
+    path.join(gutted, 'content/demo/a.md'),
+    '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics (الموضوعات)\n',
+  );
+  assert.equal(runAgainst(gutted, 'HEAD').json.courses[0].clippedArabic, 1, 'shorter Arabic is a loss');
+
+  const removed = gitFixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics (الموضوعات والأفكار)\n',
+  });
+  fs.writeFileSync(
+    path.join(removed, 'content/demo/a.md'),
+    '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n## Topics\n',
+  );
+  assert.equal(runAgainst(removed, 'HEAD').json.courses[0].clippedArabic, 1, 'no Arabic at all is a loss');
+});

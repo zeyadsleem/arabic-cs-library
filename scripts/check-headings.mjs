@@ -265,6 +265,26 @@ function arabicLetters(text) {
   return text.replace(/[^\u0600-\u06FF]/g, '');
 }
 
+/** How much Arabic a heading carries, in letters. */
+function arabicCount(text) {
+  return (text.match(/[\u0600-\u06FF]/g) || []).length;
+}
+
+/** How much Latin a heading carries, in letters. */
+function latinCount(text) {
+  return (text.match(/[A-Za-z]/g) || []).length;
+}
+
+/**
+ * A heading may have its Arabic re-worded: an agent who finds the wrong term has
+ * to be able to fix it. What it may not do is lose Arabic, or lose the English it
+ * already had. Counting letters rather than matching the old string is what lets
+ * a correction through while still failing a heading that was gutted.
+ */
+function keepsBothLanguages(before, now) {
+  return arabicCount(now) >= arabicCount(before) && latinCount(now) >= latinCount(before);
+}
+
 /** A page as it stood at a git revision, or null when the file did not exist. */
 function scanAtRef(ref, file) {
   const shown = spawnSync('git', ['show', `${ref}:${file}`], { cwd: root, encoding: 'utf8' });
@@ -336,9 +356,8 @@ function checkCourse(course) {
         // The title takes the same rule as a heading: a pass may add English in
         // front and may move the Arabic, but it may not shorten or drop it.
         if (title) {
-          const beforeTitle = base.title ? arabicLetters(base.title.text) : '';
-          const nowTitle = arabicLetters(title.text);
-          if (beforeTitle && !nowTitle.includes(beforeTitle)) {
+          const beforeTitle = base.title ? base.title.text : '';
+          if (beforeTitle && arabicCount(beforeTitle) && !keepsBothLanguages(beforeTitle, title.text)) {
             violations.push({
               kind: 'clipped-arabic',
               level: 0,
@@ -355,10 +374,10 @@ function checkCourse(course) {
         const baseMarked = base.headings.filter((h) => !h.html);
         if (baseMarked.length === marked.length) {
           for (let i = 0; i < marked.length; i += 1) {
-            const before = arabicLetters(baseMarked[i].text);
-            const now = arabicLetters(marked[i].text);
-            if (!before) continue;
-            if (now.includes(before)) continue;
+            const before = baseMarked[i].text;
+            const now = marked[i].text;
+            if (!arabicCount(before)) continue;
+            if (keepsBothLanguages(before, now)) continue;
             violations.push({
               kind: 'clipped-arabic',
               level: marked[i].level,
@@ -378,10 +397,10 @@ function checkCourse(course) {
         for (const heading of found.filter((h) => h.html && h.id)) {
           const previous = baseHtml.get(heading.id);
           if (!previous) continue;
-          const before = arabicLetters(previous.text);
-          const now = arabicLetters(heading.text);
-          if (!before) continue;
-          if (now.includes(before)) continue;
+          const before = previous.text;
+          const now = heading.text;
+          if (!arabicCount(before)) continue;
+          if (keepsBothLanguages(before, now)) continue;
           violations.push({
             kind: 'clipped-arabic',
             level: heading.level,
