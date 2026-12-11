@@ -2549,6 +2549,10 @@
     "/book/db-performance-at-scale/ch09/index/": "quizzes/db-performance-at-scale-ch09--index.json",
     "/book/db-performance-at-scale/ch10/index/": "quizzes/db-performance-at-scale-ch10--index.json",
     "/book/db-performance-at-scale/ch11/index/": "quizzes/db-performance-at-scale-ch11--index.json",
-    "/book/db-performance-at-scale/appendix-a/index/": "quizzes/db-performance-at-scale-appendix-a--index.json"
+    "/book/db-performance-at-scale/appendix-a/index/": "quizzes/db-performance-at-scale-appendix-a--index.json",
+    "/book/go-tasker/part1/cloning-the-boilerplate/": "quizzes/go-tasker-part1--cloning-the-boilerplate.json",
+    "/book/go-tasker/part1/environment-configuration/": "quizzes/go-tasker-part1--environment-configuration.json",
+    "/book/go-tasker/part1/index/": "quizzes/go-tasker-part1--index.json",
+    "/book/go-tasker/part1/project-renaming/": "quizzes/go-tasker-part1--project-renaming.json"
   }
 }
