@@ -25,14 +25,18 @@ it. So the rule is narrowed, once, for that class of course.
 ### go-production
 
 - 37 pages, 226 headings.
-- 29 headings now carry an English half taken from Effective Go, the Go
+- 27 headings now carry an English half taken from Effective Go, the Go
   specification or the tour: Names, Commentary, Formatting, Semicolons,
   Redeclaration and reassignment, Named result parameters, Printing, The blank
   identifier, Embedding, Methods, Pointers vs. Values, Channels, sync.Mutex,
   Interfaces, Interfaces and other types, Type assertions, Type switch, Range,
   Length and capacity, Conversions, Constants, Method sets, Type identity,
   Assignability, Struct types, Arrays, Function values.
-- 184 headings stay Arabic-only (the count is check-headings' own, not an estimate): the speaker's framing ("لماذا كُتبت التحية
+- Two near-matches were deliberately left Arabic-only: "التنسيق ليس نقاشًا" (the
+  speaker's claim, not the document's heading, so pairing it with Formatting
+  would assert a match that is not there) and "المزامنة التقليدية" (a category
+  where sync.Mutex is one type). A near-match is not good enough for this rule.
+- 186 headings stay Arabic-only (the count is check-headings' own, not an estimate): the speaker's framing ("لماذا كُتبت التحية
   بالصينية", "المنطق وراء كل اختيار", "الحذف، وسؤال «هل المفتاح موجود؟»") and the
   "المراجع" heading that closes every page.
 - Reason: `content-src/go-production/*.md` are YouTube transcript pages with no
