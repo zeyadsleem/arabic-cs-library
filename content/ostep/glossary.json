@@ -737,7 +737,7 @@
     },
     {
       "en": "extent",
-      "ar": "امتداد",
+      "ar": "مقطع",
       "firstPage": "file-implementation--index",
       "firstSection": "40.3"
     },
@@ -1530,7 +1530,7 @@
     },
     {
       "en": "physical address",
-      "ar": "عنوان مادي",
+      "ar": "عنوان فيزيائي",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
     },
