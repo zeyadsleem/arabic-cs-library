@@ -13065,6 +13065,103 @@
       }
     ]
   },
+  "go-style": {
+    "course": "go-style",
+    "source": "Go Style (Google Style Guides)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "caller",
+        "ar": "مستدعي",
+        "firstPage": "decisions-1--index",
+        "firstSection": "Named result parameters"
+      },
+      {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "index--index",
+        "firstSection": "About"
+      },
+      {
+        "en": "comment",
+        "ar": "تعليق",
+        "firstPage": "index--index",
+        "firstSection": "Documents"
+      },
+      {
+        "en": "context",
+        "ar": "سياق",
+        "firstPage": "index--index",
+        "firstSection": "Definitions"
+      },
+      {
+        "en": "flag",
+        "ar": "علم",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "goroutine",
+        "ar": "كوروتين",
+        "firstPage": "decisions-2--index",
+        "firstSection": "Goroutine lifetimes"
+      },
+      {
+        "en": "interface",
+        "ar": "واجهة",
+        "firstPage": "guide--index",
+        "firstSection": "Why is the code doing what it does?"
+      },
+      {
+        "en": "literal",
+        "ar": "حرفي",
+        "firstPage": "decisions-1--index",
+        "firstSection": "Receiver names"
+      },
+      {
+        "en": "method",
+        "ar": "طريقة",
+        "firstPage": "guide--index",
+        "firstSection": "Style principles"
+      },
+      {
+        "en": "package",
+        "ar": "حزمة",
+        "firstPage": "guide--index",
+        "firstSection": "Why is the code doing what it does?"
+      },
+      {
+        "en": "panic",
+        "ar": "ذعر",
+        "firstPage": "decisions-2--index",
+        "firstSection": "Don’t panic"
+      },
+      {
+        "en": "receiver",
+        "ar": "مستقبِل",
+        "firstPage": "guide--index",
+        "firstSection": "Maintainability"
+      },
+      {
+        "en": "slice",
+        "ar": "شريحة",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "struct",
+        "ar": "بنية",
+        "firstPage": "guide--index",
+        "firstSection": "Least mechanism"
+      },
+      {
+        "en": "test double",
+        "ar": "بديل اختباري",
+        "firstPage": "best-practices-2--index",
+        "firstSection": "Use real transports"
+      }
+    ]
+  },
   "hello-algo": {
     "course": "hello-algo",
     "source": "Hello Algo",
