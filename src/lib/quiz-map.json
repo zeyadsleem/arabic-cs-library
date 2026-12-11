@@ -223,6 +223,8 @@
     "/book/crafting-interpreters/welcome/index/": "quizzes/crafting-interpreters-welcome--index.json",
     "/book/crypto-101/foreword/index/": "quizzes/crypto-101-foreword--index.json",
     "/book/crypto-101/glossary/index/": "quizzes/crypto-101-glossary--index.json",
+    "/book/crypto-101/key-derivation-functions/index/": "quizzes/crypto-101-key-derivation-functions--index.json",
+    "/book/crypto-101/off-the-record-messaging/index/": "quizzes/crypto-101-off-the-record-messaging--index.json",
     "/book/crypto-101/openpgp-and-gpg/index/": "quizzes/crypto-101-openpgp-and-gpg--index.json",
     "/book/cryptopals/set-1/index/": "quizzes/cryptopals-set-1--index.json",
     "/book/cryptopals/set-2/index/": "quizzes/cryptopals-set-2--index.json",
