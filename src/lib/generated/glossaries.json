@@ -19449,6 +19449,85 @@
       }
     ]
   },
+  "tanstack-form": {
+    "course": "tanstack-form",
+    "source": "TanStack Form Full Course (Ali Alaa)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "component",
+        "ar": "مكوّن",
+        "firstPage": "form--index",
+        "firstSection": "The first component"
+      },
+      {
+        "en": "context",
+        "ar": "سياق",
+        "firstPage": "form--refactoring-our-form-and-using-useappform",
+        "firstSection": "The field context: how the field reaches a separate component"
+      },
+      {
+        "en": "field",
+        "ar": "حقل",
+        "firstPage": "form--field-level-validations",
+        "firstSection": "What we will learn"
+      },
+      {
+        "en": "hook",
+        "ar": "خطّاف",
+        "firstPage": "form--reactivity-and-listeners",
+        "firstSection": "What we will learn"
+      },
+      {
+        "en": "listener",
+        "ar": "مستمع",
+        "firstPage": "form--reactivity-and-listeners",
+        "firstSection": "Delaying the listener"
+      },
+      {
+        "en": "listeners",
+        "ar": "مستمعات",
+        "firstPage": "form--reactivity-and-listeners",
+        "firstSection": "What we will learn"
+      },
+      {
+        "en": "plugin",
+        "ar": "ملحق",
+        "firstPage": "form--installation",
+        "firstSection": "The three packages we need"
+      },
+      {
+        "en": "promise",
+        "ar": "وعد",
+        "firstPage": "form--async-validations",
+        "firstSection": "A rule that cannot answer on its own"
+      },
+      {
+        "en": "schema",
+        "ar": "مخطّط",
+        "firstPage": "form--installation",
+        "firstSection": "What changed in `package.json`"
+      },
+      {
+        "en": "subscription",
+        "ar": "اشتراك",
+        "firstPage": "form--reactivity-and-listeners",
+        "firstSection": "What we will learn"
+      },
+      {
+        "en": "UI",
+        "ar": "واجهة",
+        "firstPage": "form--reactivity-and-listeners",
+        "firstSection": "What we will learn"
+      },
+      {
+        "en": "validation",
+        "ar": "تحقّق من الصحة",
+        "firstPage": "form--field-level-validations",
+        "firstSection": "What we will learn"
+      }
+    ]
+  },
   "use-the-index-luke": {
     "course": "use-the-index-luke",
     "source": "Use The Index, Luke! by Markus Winand",
