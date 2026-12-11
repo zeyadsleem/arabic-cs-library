@@ -1,0 +1,166 @@
+{
+  "course": "hello-algo",
+  "source": "Hello Algo: Data Structures and Algorithms",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "additive hash",
+      "ar": "تجزئة جمعية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "avalanche effect",
+      "ar": "تأثير الانهيار الجليدي",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "bucket",
+      "ar": "دلو",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "collision resistance",
+      "ar": "مقاومة التصادم",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "data integrity check",
+      "ar": "فحص سلامة البيانات",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "determinism",
+      "ar": "حتمية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "hash algorithm",
+      "ar": "خوارزمية تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash collision",
+      "ar": "تصادم تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash function",
+      "ar": "دالة تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash map",
+      "ar": "خريطة تجزئة",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "chapter_hashing--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "high efficiency",
+      "ar": "كفاءة عالية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "lazy deletion",
+      "ar": "حذف كسول",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "linear probing",
+      "ar": "فحص خطي",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "load factor",
+      "ar": "عامل حِمل",
+      "firstPage": "chapter_hashing--hash_map",
+      "firstSection": "6.1",
+      "note": "the chapter's own rendering is عامل الحِمل; the summary and hash_collision used معامل الحمولة and السبر for probing, and were brought onto this rendering"
+    },
+    {
+      "en": "multiple hashing",
+      "ar": "تجزئة متعددة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2",
+      "note": "the summary called it التجزئة المزدوجة (double hashing); corrected to the book's term"
+    },
+    {
+      "en": "multiplicative hash",
+      "ar": "تجزئة ضربية",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "open addressing",
+      "ar": "عنونة مفتوحة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "password storage",
+      "ar": "تخزين كلمات المرور",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "probing",
+      "ar": "فحص",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2",
+      "note": "the chapter says الفحص; the summary said السبر, corrected to الفحص"
+    },
+    {
+      "en": "quadratic probing",
+      "ar": "فحص تربيعي",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "rotating hash",
+      "ar": "تجزئة دوارة",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "separate chaining",
+      "ar": "سلسلة منفصلة",
+      "firstPage": "chapter_hashing--hash_collision",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "unidirectionality",
+      "ar": "أحادية الاتجاه",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "uniform distribution",
+      "ar": "توزيع منتظم",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "XOR hash",
+      "ar": "تجزئة XOR",
+      "firstPage": "chapter_hashing--hash_algorithm",
+      "firstSection": "6.3"
+    }
+  ]
+}
