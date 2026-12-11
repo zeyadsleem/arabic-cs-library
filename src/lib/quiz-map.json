@@ -2129,6 +2129,21 @@
     "/book/nand2tetris-2/project09/index/": "quizzes/nand2tetris-2-project09--index.json",
     "/book/nand2tetris-2/project10/index/": "quizzes/nand2tetris-2-project10--index.json",
     "/book/nand2tetris-2/project11/index/": "quizzes/nand2tetris-2-project11--index.json",
-    "/book/nand2tetris-2/project12/index/": "quizzes/nand2tetris-2-project12--index.json"
+    "/book/nand2tetris-2/project12/index/": "quizzes/nand2tetris-2-project12--index.json",
+    "/book/xv6/first/index/": "quizzes/xv6-first--index.json",
+    "/book/xv6/foreword/index/": "quizzes/xv6-foreword--index.json",
+    "/book/xv6/fs/index/": "quizzes/xv6-fs--index.json",
+    "/book/xv6/interrupt/index/": "quizzes/xv6-interrupt--index.json",
+    "/book/xv6/lock/index/": "quizzes/xv6-lock--index.json",
+    "/book/xv6/lock2/index/": "quizzes/xv6-lock2--index.json",
+    "/book/xv6/log/index/": "quizzes/xv6-log--index.json",
+    "/book/xv6/mem/index/": "quizzes/xv6-mem--index.json",
+    "/book/xv6/pgfault/index/": "quizzes/xv6-pgfault--index.json",
+    "/book/xv6/references/index/": "quizzes/xv6-references--index.json",
+    "/book/xv6/sched/index/": "quizzes/xv6-sched--index.json",
+    "/book/xv6/sleep/index/": "quizzes/xv6-sleep--index.json",
+    "/book/xv6/sum/index/": "quizzes/xv6-sum--index.json",
+    "/book/xv6/trap/index/": "quizzes/xv6-trap--index.json",
+    "/book/xv6/unix/index/": "quizzes/xv6-unix--index.json"
   }
 }
