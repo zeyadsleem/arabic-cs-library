@@ -10670,6 +10670,631 @@
       }
     ]
   },
+  "crypto-101": {
+    "course": "crypto-101",
+    "source": "Crypto 101",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "about this book",
+        "ar": "عن هذا الكتاب",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "abstract diffie-hellman",
+        "ar": "ديفي-هيلمان المجرّد",
+        "firstPage": "key-exchange--index",
+        "firstSection": ""
+      },
+      {
+        "en": "acknowledgments",
+        "ar": "شكر وتقدير",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "addition and subtraction",
+        "ar": "جمع والطرح",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "advanced sections",
+        "ar": "أقسام متقدّمة",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "aes cache timing",
+        "ar": "توقيت ذاكرة AES مؤقّتة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "appendices",
+        "ar": "ملاحق",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "attacks",
+        "ar": "هجمات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "attacks on sha-2",
+        "ar": "هجمات على SHA-2",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticate-and-encrypt",
+        "ar": "صادِق وشفِّر معًا",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticate-then-encrypt",
+        "ar": "صادِق ثمّ شفِّر",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticated encryption modes",
+        "ar": "أوضاع التشفير مصادَق",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authenticating alice",
+        "ar": "توثيق Alice",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "background",
+        "ar": "خلفية",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "block ciphers",
+        "ar": "شيفرات الكتل",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "breaking prefix-mac",
+        "ar": "كسر بادئة-MAC",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "breaking rsa",
+        "ar": "كسر RSA",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "building blocks",
+        "ar": "لبنات أساسية",
+        "firstPage": "building-blocks--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cbc mode",
+        "ar": "وضع CBC",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cbc padding attacks",
+        "ar": "هجمات حشو CBC",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "certificate authorities",
+        "ar": "جهات إصدار الشهادات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "certificate pinning",
+        "ar": "تثبيت شهادات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "client certificates",
+        "ar": "شهادات عملاء",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "commit message",
+        "ar": "رسالة الالتزام",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "complete cryptosystems",
+        "ar": "أنظمة تشفير متكاملة",
+        "firstPage": "complete-cryptosystems--index",
+        "firstSection": ""
+      },
+      {
+        "en": "conclusion",
+        "ar": "خلاصة",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "crib-dragging",
+        "ar": "جرّ حثّات",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cryptographic security",
+        "ar": "أمن تشفيريّ",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ctr mode",
+        "ar": "وضع CTR",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "data exchange",
+        "ar": "تبادل البيانات",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decrypting one byte",
+        "ar": "فكّ تشفير بايت واحد",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "decrypting subsequent bytes",
+        "ar": "فكّ تشفير البايتات تالية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "deriving the ladder",
+        "ar": "اشتقاق سلّم",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "description",
+        "ar": "وصف",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "development",
+        "ar": "تطوير",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "discrete logarithm",
+        "ar": "لوغاريتم المتقطّع",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "downgrade attacks",
+        "ar": "هجمات تخفيض المستوى",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "elliptic curve cryptography",
+        "ar": "تشفير بالمنحنيات إهليلجية",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "elliptic curves",
+        "ar": "منحنيات إهليلجية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "encryption and decryption",
+        "ar": "تشفير وفكّ التشفير",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "encryption oracle attack",
+        "ar": "هجوم آلة الإجابة التشفيرية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exclusive or",
+        "ar": "أو حصري",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exponentiation",
+        "ar": "أُسّ",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "exponentiation by squaring",
+        "ar": "أُسّ بالتربيع",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "extended euclidean algorithm",
+        "ar": "خوارزمية أوكليد مُمتدّة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "gcm mode",
+        "ar": "وضع GCM",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "glossary",
+        "ar": "مسرد",
+        "firstPage": "glossary--index",
+        "firstSection": ""
+      },
+      {
+        "en": "handshakes",
+        "ar": "مصافحات",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash functions",
+        "ar": "دوالّ التجزئة",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash trees",
+        "ar": "شجرات التجزئة",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "implementation pitfalls",
+        "ar": "مزالق التنفيذ",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "initialization function",
+        "ar": "دالة التهيئة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "introduction",
+        "ar": "مقدّمة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key derivation functions",
+        "ar": "دوال اشتقاق مفاتيح",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key exchange",
+        "ar": "تبادل مفاتيح",
+        "firstPage": "key-exchange--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key generation",
+        "ar": "توليد مفاتيح",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key message",
+        "ar": "رسالة مفتاح",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "key scheduling algorithm",
+        "ar": "خوارزمية جدولة مفاتيح",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "length extension attacks",
+        "ar": "هجمات تمديد الطول",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "message authentication codes",
+        "ar": "رموز مصادقة الرسائل",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modular arithmetic",
+        "ar": "حساب معياريّ",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "montgomery ladder exponentiation",
+        "ar": "أُسّ عبر سلّم مونتغومري",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "multiplication",
+        "ar": "ضرب",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "multiplicative order",
+        "ar": "رتبة ضربّية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "native stream ciphers",
+        "ar": "شيفرات التيار أصلية",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "nyquist noise",
+        "ar": "ضجيج نايكوست",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "ocb mode",
+        "ar": "وضع OCB",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "one-time pads",
+        "ar": "وسادات المرّة الواحدة",
+        "firstPage": "exclusive-or--index",
+        "firstSection": ""
+      },
+      {
+        "en": "padding",
+        "ar": "حشو",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "parameter generation",
+        "ar": "توليد المعاملات",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "password storage",
+        "ar": "تخزين كلمات المرور",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "password strength",
+        "ar": "قوّة كلمات المرور",
+        "firstPage": "key-derivation-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "perfect forward secrecy",
+        "ar": "سرّية الأماميّة تامّة",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pkcs#5/pkcs#7 padding",
+        "ar": "حشو PKCS#5/PKCS#7",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "power measurement attacks",
+        "ar": "هجمات قياس القدرة",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "prime numbers",
+        "ar": "أعداد الأولية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "pseudorandom generator",
+        "ar": "مولّد شبه العشوائي",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "public-key encryption",
+        "ar": "تشفير بالمفتاح عام",
+        "firstPage": "public-key-encryption--index",
+        "firstSection": ""
+      },
+      {
+        "en": "radioactive decay",
+        "ar": "اضمحلال إشعاعي",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "rainbow tables",
+        "ar": "جداول قوس قزح",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "random number generators",
+        "ar": "مولّدات الأعداد العشوائية",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "remaining issues",
+        "ar": "مشكلات متبقّية",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "remaining problems",
+        "ar": "مشكلات متبقّية",
+        "firstPage": "block-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "repudiable authenticators",
+        "ar": "مصادقات القابلة للإنكار",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "reveal signature message",
+        "ar": "رسالة كشف توقيع",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "rsa-based signatures",
+        "ar": "توقيعات المعتمدة على RSA",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "salts",
+        "ar": "أملاح",
+        "firstPage": "hash-functions--index",
+        "firstSection": ""
+      },
+      {
+        "en": "secure configurations",
+        "ar": "إعدادات الآمنة",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "secure macs",
+        "ar": "رموز MAC الآمنة",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "self-signed certificates",
+        "ar": "شهادات الموقّعة ذاتيًا",
+        "firstPage": "ssl-and-tls--index",
+        "firstSection": ""
+      },
+      {
+        "en": "shot noise",
+        "ar": "ضجيج اللقطات",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "side-channel attacks",
+        "ar": "هجمات القنوات الجانبية",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signature algorithms",
+        "ar": "خوارزميات التوقيع",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signature message",
+        "ar": "رسالة التوقيع",
+        "firstPage": "off-the-record-messaging--index",
+        "firstSection": ""
+      },
+      {
+        "en": "signing a message",
+        "ar": "توقيع رسالة",
+        "firstPage": "signature-algorithms--index",
+        "firstSection": ""
+      },
+      {
+        "en": "state regeneration function",
+        "ar": "دالة إعادة توليد الحالة",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "stream ciphers",
+        "ar": "شيفرات التيار",
+        "firstPage": "stream-ciphers--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tempering function",
+        "ar": "دالة تقويم",
+        "firstPage": "random-number-generators--index",
+        "firstSection": ""
+      },
+      {
+        "en": "timing attacks",
+        "ar": "هجمات توقيت",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "using euler's theorem",
+        "ar": "استعمال مبرهنة أويلر",
+        "firstPage": "appendices--index",
+        "firstSection": ""
+      },
+      {
+        "en": "variants",
+        "ar": "تنويعات",
+        "firstPage": "message-authentication-codes--index",
+        "firstSection": ""
+      },
+      {
+        "en": "web of trust",
+        "ar": "شبكة الثقة",
+        "firstPage": "openpgp-and-gpg--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
