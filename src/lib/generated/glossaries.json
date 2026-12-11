@@ -51759,7 +51759,7 @@
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "terms": [
       {
         "en": "Ackermann function",
@@ -52045,7 +52045,7 @@
       },
       {
         "en": "mark-sweep",
-        "ar": "كي ومسح",
+        "ar": "الكي والمسح",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
@@ -52117,7 +52117,7 @@
       },
       {
         "en": "parameter",
-        "ar": "مُعامل",
+        "ar": "وسيط",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.3"
       },
@@ -52345,7 +52345,7 @@
       },
       {
         "en": "time and space",
-        "ar": "زمن ومساحة",
+        "ar": "الزمن والمساحة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2"
       },
@@ -52369,7 +52369,7 @@
       },
       {
         "en": "value",
-        "ar": "قيمتُهُ",
+        "ar": "قيمة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
       },
