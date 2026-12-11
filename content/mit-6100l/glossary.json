@@ -882,9 +882,10 @@
     },
     {
       "en": "algorithmic complexity",
-      "ar": "تعقيد الخوارزمية",
+      "ar": "التعقيد الخوارزمي",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 01 · notes"
+      "firstSection": "lecture 01 · notes",
+      "note": "the row carried a construct (تعقيد الخوارزمية) where the pages say التعقيد الخوارزمي"
     },
     {
       "en": "alias",
@@ -1465,9 +1466,10 @@
     },
     {
       "en": "built-in operator",
-      "ar": "عاملان مدمجان",
+      "ar": "عامل مدمج",
       "firstPage": "lecture-16--transcript",
-      "firstSection": "lecture 16 · transcript"
+      "firstSection": "lecture 16 · transcript",
+      "note": "operator is العامل in this library; the row carried a dual (عاملان مدمجان) and the page carried a case ending"
     },
     {
       "en": "by mutation",
@@ -3034,13 +3036,6 @@
       "note": "one site on either side; the row decides"
     },
     {
-      "en": "glass box black box testing",
-      "ar": "اختبار الصندوق الزجاجي/الصندوق الأسود",
-      "firstPage": "lecture-12--index",
-      "firstSection": "",
-      "note": "الصندوق الزجاجي is the course's name (13 sites); الصندوق الشفاف has 2"
-    },
-    {
       "en": "glass box testing",
       "ar": "اختبار الصندوق الزجاجي",
       "firstPage": "lecture-12--notes",
@@ -3049,9 +3044,10 @@
     },
     {
       "en": "glass box/black box testing",
-      "ar": "الصندوق الشفاف والصندوق الأسود",
+      "ar": "اختبار الصندوق الزجاجي/الصندوق الأسود",
       "firstPage": "course--calendar",
-      "firstSection": "course calendar"
+      "firstSection": "course calendar",
+      "note": "two rows for one term (with and without the slash); the course names the technique الصندوق الزجاجي in thirteen places, so the calendar’s الشفاف was the odd one out"
     },
     {
       "en": "global environment",
@@ -3127,9 +3123,10 @@
     },
     {
       "en": "guess",
-      "ar": "تخمينا",
+      "ar": "التخمين",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 01 · notes"
+      "firstSection": "lecture 01 · notes",
+      "note": "the row carried تخمينا, a case ending rather than a lemma"
     },
     {
       "en": "guess and check",
@@ -5278,10 +5275,10 @@
     },
     {
       "en": "recitation instructor",
-      "ar": "جلسات مراجعة",
+      "ar": "مدرّس الجلسة التطبيقية",
       "firstPage": "lecture-26--transcript",
       "firstSection": "lecture 26 · transcript",
-      "note": "the page gloss said جلسات مراجعة, which is review sessions and not the instructor; this name follows the course's own الجلسة التطبيقية"
+      "note": "the row carried جلسات مراجعة, which names sessions and not the person; the course writes الجلسة التطبيقية"
     },
     {
       "en": "recitations",
@@ -5792,8 +5789,8 @@
     {
       "en": "simple operators",
       "ar": "عوامل بسيطة",
-      "firstPage": "defects",
-      "firstSection": "",
+      "firstPage": "lecture-01--notes",
+      "firstSection": "lecture 1 · notes",
       "note": "operator is العامل; عملات is a broken plural of it"
     },
     {
