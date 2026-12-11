@@ -218,6 +218,7 @@ export const ENUMERATION = /^[\u0660-\u0669\u06F0-\u06F9\d]+(?:\.[\u0660-\u0669\
 export const BUILTIN_STRUCTURE = [
   'قسم فرعي', 'قسم', 'الفصل', 'فصل', 'التمرين', 'تمرين', 'التمارين', 'الأمثلة', 'مثال',
   'شكل', 'الجدول', 'جدول', 'تعريف', 'مبرهنة', 'نتيجة', 'ملاحظة', 'تحذير', 'نشاط', 'الخلاصة',
+  'القسم', 'التعريف', 'البرهان', 'التمرين', 'التمارين', 'المثال', 'الأمثلة', 'الشكل', 'النتيجة',
   'chapter', 'section', 'subsection', 'part', 'exercises', 'exercise', 'try it', 'theorem',
   'lemma', 'corollary', 'definition', 'example', 'examples', 'figure', 'table', 'axiom',
   'proof', 'note', 'warning', 'summary', 'review questions', 'programming exercise',
@@ -261,8 +262,13 @@ export function stripChrome(text) {
     // The label has to end where the label ends: القسم must not eat the first
     // letters of القسمة, and تعريف must not eat تعريفات.
     const rest = out.slice(literal.length);
-    if (rest && !/^[\s:.،؛)\]\d\u0660-\u0669\u06F0-\u06F9]/.test(rest)) continue;
-    out = rest.trim();
+    // A label written without its colon has to be followed by a number or a
+    // colon to be a label: فصل is both "chapter" and "separation", and stripping
+    // it from فصل المخاوف leaves a fragment that reads as a second name.
+    const explicit = /[:.،؛]$/.test(literal);
+    const allowed = explicit ? /^[\s\d\u0660-\u0669\u06F0-\u06F9:.،؛]|^$/ : /^\s*[:.،؛\d\u0660-\u0669\u06F0-\u06F9]|^$/;
+    if (rest && !allowed.test(rest)) continue;
+    out = rest.replace(/^[:.،؛]+\s*/u, '').trim();
     break;
   }
   for (const pattern of regexes) {
