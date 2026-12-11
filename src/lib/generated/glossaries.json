@@ -6974,7 +6974,7 @@
   "crafting-interpreters": {
     "course": "crafting-interpreters",
     "source": "Crafting Interpreters",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstract method",
@@ -7716,7 +7716,7 @@
       },
       {
         "en": "disassembler",
-        "ar": "مفكّكًا",
+        "ar": "مفكّك",
         "firstPage": "chunks-of-bytecode--index",
         "firstSection": "Chunks of Bytecode"
       },
@@ -7926,7 +7926,7 @@
       },
       {
         "en": "falsey",
-        "ar": "خاطئًا",
+        "ar": "خاطئ",
         "firstPage": "jumping-back-and-forth--index",
         "firstSection": "Jumping back and Forth"
       },
@@ -8508,7 +8508,7 @@
       },
       {
         "en": "linear scan",
-        "ar": "مسحًا خطّيًا",
+        "ar": "مسح خطّي",
         "firstPage": "local-variables--index",
         "firstSection": "Local Variables"
       },
@@ -9072,7 +9072,7 @@
       },
       {
         "en": "postorder traversal",
-        "ar": "اجتيازًا لاحقًا",
+        "ar": "اجتياز لاحق",
         "firstPage": "a-virtual-machine--index",
         "firstSection": "A Virtual Machine"
       },
@@ -9438,7 +9438,7 @@
       },
       {
         "en": "script",
-        "ar": "نصٍّ برمجيٍّ",
+        "ar": "نصّ برمجيّ",
         "firstPage": "scanning-on-demand--index",
         "firstSection": "Scanning on Demand"
       },
@@ -10279,7 +10279,7 @@
       },
       {
         "en": "arithmetic right shift",
-        "ar": "إزاحة اليمنى الحسابية",
+        "ar": "إزاحة يمنى حسابية",
         "firstPage": "c4-binary--index",
         "firstSection": "Shifting Right"
       },
@@ -10297,7 +10297,7 @@
       },
       {
         "en": "aside",
-        "ar": "الهامش",
+        "ar": "هامش",
         "firstPage": "c0-introduction--index",
         "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
@@ -10327,7 +10327,7 @@
       },
       {
         "en": "barrier",
-        "ar": "الحاجز",
+        "ar": "حاجز",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -10399,7 +10399,7 @@
       },
       {
         "en": "booting",
-        "ar": "الإقلاع",
+        "ar": "إقلاع",
         "firstPage": "c13-os--index",
         "firstSection": "OS Booting (13.1.1. إقلاع نظام التشغيل)"
       },
@@ -10483,7 +10483,7 @@
       },
       {
         "en": "callouts",
-        "ar": "التنبيهات",
+        "ar": "تنبيهات",
         "firstPage": "c0-introduction--index",
         "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
@@ -10525,7 +10525,7 @@
       },
       {
         "en": "child",
-        "ar": "الابن",
+        "ar": "ابن",
         "firstPage": "c13-os--index",
         "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
       },
@@ -10549,7 +10549,7 @@
       },
       {
         "en": "cloud",
-        "ar": "السحابة",
+        "ar": "سحابة",
         "firstPage": "c15-parallel--index",
         "firstSection": "MPI Resources (موارد MPI)"
       },
@@ -10567,7 +10567,7 @@
       },
       {
         "en": "command",
-        "ar": "الأمر",
+        "ar": "أمر",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "17. الملحق 2: استخدام Unix"
       },
@@ -10597,7 +10597,7 @@
       },
       {
         "en": "commodity off-the-shelf, COTS",
-        "ar": "المنتجات الجاهزة التجارية",
+        "ar": "منتجات جاهزة تجارية",
         "firstPage": "c15-parallel--index",
         "firstSection": "15.1.6. References (15.1.6. المراجع)"
       },
@@ -10699,7 +10699,7 @@
       },
       {
         "en": "core",
-        "ar": "النواة",
+        "ar": "نواة",
         "firstPage": "c15-parallel--index",
         "firstSection": "CUDA"
       },
@@ -10729,13 +10729,13 @@
       },
       {
         "en": "critical path",
-        "ar": "المسار الحرج",
+        "ar": "مسار حرج",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
       {
         "en": "critical section",
-        "ar": "القسم الحرج",
+        "ar": "قسم حرج",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -10777,7 +10777,7 @@
       },
       {
         "en": "deadlock",
-        "ar": "التجمد",
+        "ar": "تجمد",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -10789,7 +10789,7 @@
       },
       {
         "en": "debugging",
-        "ar": "التنقيح",
+        "ar": "تنقيح",
         "firstPage": "c0-introduction--index",
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
@@ -10873,7 +10873,7 @@
       },
       {
         "en": "edge",
-        "ar": "الحافة",
+        "ar": "حافة",
         "firstPage": "c15-parallel--index",
         "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
       },
@@ -10945,7 +10945,7 @@
       },
       {
         "en": "false sharing",
-        "ar": "المشاركة الزائفة",
+        "ar": "مشاركة زائفة",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
       },
@@ -11011,7 +11011,7 @@
       },
       {
         "en": "frame",
-        "ar": "الإطار",
+        "ar": "إطار",
         "firstPage": "c13-os--index",
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
@@ -11029,7 +11029,7 @@
       },
       {
         "en": "frames",
-        "ar": "الإطارات",
+        "ar": "إطارات",
         "firstPage": "c13-os--index",
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
@@ -11119,7 +11119,7 @@
       },
       {
         "en": "heterogeneous computing",
-        "ar": "الحوسبة غير المتجانسة",
+        "ar": "حوسبة غير متجانسة",
         "firstPage": "c15-parallel--index",
         "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
       },
@@ -11137,7 +11137,7 @@
       },
       {
         "en": "high-performance computing, HPC",
-        "ar": "الحوسبة عالية الأداء",
+        "ar": "حوسبة عالية الأداء",
         "firstPage": "c15-parallel--index",
         "firstSection": "MPI Resources (موارد MPI)"
       },
@@ -11155,7 +11155,7 @@
       },
       {
         "en": "hypervisor",
-        "ar": "المراقب الفائق",
+        "ar": "مراقب فائق",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
       },
@@ -11191,7 +11191,7 @@
       },
       {
         "en": "Infrastructure as a service, IaaS",
-        "ar": "البنية التحتية كخدمة",
+        "ar": "بنية تحتية كخدمة",
         "firstPage": "c15-parallel--index",
         "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
       },
@@ -11257,7 +11257,7 @@
       },
       {
         "en": "interrupts",
-        "ar": "المقاطعات",
+        "ar": "مقاطعات",
         "firstPage": "c13-os--index",
         "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
       },
@@ -11281,7 +11281,7 @@
       },
       {
         "en": "join",
-        "ar": "الضم",
+        "ar": "ضم",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Creating and Joining Threads (14.2.1. إنشاء الخيوط وضمّها)"
       },
@@ -11317,7 +11317,7 @@
       },
       {
         "en": "least recently used",
-        "ar": "الأقل استخداما مؤخرا",
+        "ar": "أقل استخداما مؤخرا",
         "firstPage": "c13-os--index",
         "firstSection": "13.3.4. Memory Efficiency (13.3.4. كفاءة الذاكرة)"
       },
@@ -11341,7 +11341,7 @@
       },
       {
         "en": "linked list",
-        "ar": "قائمة المترابطة",
+        "ar": "قائمة مترابطة",
         "firstPage": "c2-depth--index",
         "firstSection": "2.7.5"
       },
@@ -11389,7 +11389,7 @@
       },
       {
         "en": "logical right shift",
-        "ar": "إزاحة اليمنى المنطقية",
+        "ar": "إزاحة يمنى منطقية",
         "firstPage": "c4-binary--index",
         "firstSection": "Shifting Right"
       },
@@ -11515,7 +11515,7 @@
       },
       {
         "en": "Memory Hierarchy",
-        "ar": "التسلسل الهرمي للذاكرة",
+        "ar": "تسلسل هرمي للذاكرة",
         "firstPage": "c0-introduction--index",
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
@@ -11563,7 +11563,7 @@
       },
       {
         "en": "microcontroller",
-        "ar": "المتحكم الدقيق",
+        "ar": "متحكم دقيق",
         "firstPage": "c0-introduction--index",
         "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
       },
@@ -11623,19 +11623,19 @@
       },
       {
         "en": "note",
-        "ar": "الملاحظة",
+        "ar": "ملاحظة",
         "firstPage": "c0-introduction--index",
         "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
       {
         "en": "null character",
-        "ar": "محرف الفارغ",
+        "ar": "محرف فارغ",
         "firstPage": "c1-intro--index",
         "firstSection": "1.5.4"
       },
       {
         "en": "null pointer",
-        "ar": "مؤشر الفارغ",
+        "ar": "مؤشر فارغ",
         "firstPage": "c2-depth--index",
         "firstSection": "Rules for Using Pointer Variables"
       },
@@ -11725,7 +11725,7 @@
       },
       {
         "en": "page",
-        "ar": "الصفحة",
+        "ar": "صفحة",
         "firstPage": "c13-os--index",
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
@@ -11761,25 +11761,25 @@
       },
       {
         "en": "paged virtual memory",
-        "ar": "الذاكرة الافتراضية المرقمة",
+        "ar": "ذاكرة افتراضية مرقمة",
         "firstPage": "c13-os--index",
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
       {
         "en": "pages",
-        "ar": "الصفحات",
+        "ar": "صفحات",
         "firstPage": "c13-os--index",
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
       {
         "en": "parallel execution",
-        "ar": "التنفيذ المتوازي",
+        "ar": "تنفيذ متوازي",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "14.1.1. The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
       },
       {
         "en": "parallelism",
-        "ar": "التوازي",
+        "ar": "توازي",
         "firstPage": "c15-parallel--index",
         "firstSection": "15. نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية"
       },
@@ -11791,7 +11791,7 @@
       },
       {
         "en": "parent",
-        "ar": "الأب",
+        "ar": "أب",
         "firstPage": "c13-os--index",
         "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
       },
@@ -11821,7 +11821,7 @@
       },
       {
         "en": "peer-to-peer",
-        "ar": "النظير إلى النظير",
+        "ar": "نظير إلى النظير",
         "firstPage": "c15-parallel--index",
         "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
       },
@@ -11833,13 +11833,13 @@
       },
       {
         "en": "physical addresses",
-        "ar": "العناوين الفيزيائية",
+        "ar": "عناوين فيزيائية",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
       },
       {
         "en": "pipe",
-        "ar": "الأنبوب",
+        "ar": "أنبوب",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
       },
@@ -11857,7 +11857,7 @@
       },
       {
         "en": "Platform as a service, PaaS",
-        "ar": "المنصة كخدمة",
+        "ar": "منصة كخدمة",
         "firstPage": "c15-parallel--index",
         "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
       },
@@ -12001,7 +12001,7 @@
       },
       {
         "en": "rank",
-        "ar": "الرتبة",
+        "ar": "رتبة",
         "firstPage": "c15-parallel--index",
         "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
       },
@@ -12145,7 +12145,7 @@
       },
       {
         "en": "shared memory",
-        "ar": "الذاكرة المشتركة",
+        "ar": "ذاكرة مشتركة",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
       },
@@ -12205,13 +12205,13 @@
       },
       {
         "en": "single instruction/multiple thread, SIMT",
-        "ar": "التعليمة الواحدة/الخيوط المتعددة",
+        "ar": "تعليمة واحدة/خيوط متعددة",
         "firstPage": "c15-parallel--index",
         "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
       },
       {
         "en": "single-board computer",
-        "ar": "الحاسوب أحادي اللوحة",
+        "ar": "حاسوب أحادي اللوحة",
         "firstPage": "c0-introduction--index",
         "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
       },
@@ -12229,19 +12229,19 @@
       },
       {
         "en": "snoopy cache",
-        "ar": "الذاكرة المؤقتة المتجسسة",
+        "ar": "ذاكرة مؤقتة متجسسة",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Caches on Multicore Systems (14.5.1. الذاكرات المؤقتة في الأنظمة متعددة الأنوية)"
       },
       {
         "en": "socket",
-        "ar": "المقبس",
+        "ar": "مقبس",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
       },
       {
         "en": "Software as a service, SaaS",
-        "ar": "البرمجيات كخدمة",
+        "ar": "برمجيات كخدمة",
         "firstPage": "c15-parallel--index",
         "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
       },
@@ -12253,7 +12253,7 @@
       },
       {
         "en": "spurious wakeups",
-        "ar": "الاستيقاظات الكاذبة",
+        "ar": "استيقاظات كاذبة",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -12265,7 +12265,7 @@
       },
       {
         "en": "SSA",
-        "ar": "الإسناد الأحادي الساكن",
+        "ar": "إسناد أحادي ساكن",
         "firstPage": "c12-codeopt--index",
         "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
       },
@@ -12295,19 +12295,19 @@
       },
       {
         "en": "standard error",
-        "ar": "الخطأ القياسي",
+        "ar": "خطأ قياسي",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "17.12. I/O Redirection"
       },
       {
         "en": "standard in",
-        "ar": "الإدخال القياسي",
+        "ar": "إدخال قياسي",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "17.12. I/O Redirection"
       },
       {
         "en": "standard out",
-        "ar": "الإخراج القياسي",
+        "ar": "إخراج قياسي",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "17.12. I/O Redirection"
       },
@@ -12325,13 +12325,13 @@
       },
       {
         "en": "stream",
-        "ar": "التدفق",
+        "ar": "تدفق",
         "firstPage": "c15-parallel--index",
         "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
       },
       {
         "en": "strong scaling",
-        "ar": "التوسع القوي",
+        "ar": "توسع قوي",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -12349,13 +12349,13 @@
       },
       {
         "en": "supercomputer",
-        "ar": "الحاسوب الفائق",
+        "ar": "حاسوب فائق",
         "firstPage": "c15-parallel--index",
         "firstSection": "References (15.1.6. المراجع)"
       },
       {
         "en": "superlinear speedup",
-        "ar": "التسريع فوق الخطي",
+        "ar": "تسريع فوق خطي",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -12391,7 +12391,7 @@
       },
       {
         "en": "systems costs",
-        "ar": "التكاليف النظامية",
+        "ar": "تكاليف نظامية",
         "firstPage": "c0-introduction--index",
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
@@ -12403,7 +12403,7 @@
       },
       {
         "en": "thrashing",
-        "ar": "الخبط",
+        "ar": "خبط",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
       },
@@ -12433,7 +12433,7 @@
       },
       {
         "en": "threads",
-        "ar": "الخيوط",
+        "ar": "خيوط",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
       },
@@ -12445,7 +12445,7 @@
       },
       {
         "en": "timesharing",
-        "ar": "المشاركة الزمنية",
+        "ar": "مشاركة زمنية",
         "firstPage": "c13-os--index",
         "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
       },
@@ -12469,7 +12469,7 @@
       },
       {
         "en": "traps",
-        "ar": "المصائد",
+        "ar": "مصائد",
         "firstPage": "c13-os--index",
         "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
       },
@@ -12499,7 +12499,7 @@
       },
       {
         "en": "unsigned",
-        "ar": "غير المؤشرة",
+        "ar": "غير مؤشرة",
         "firstPage": "c4-binary--index",
         "firstSection": ""
       },
@@ -12535,13 +12535,13 @@
       },
       {
         "en": "virtual addresses",
-        "ar": "العناوين الافتراضية",
+        "ar": "عناوين افتراضية",
         "firstPage": "c13-os--index",
         "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
       },
       {
         "en": "virtual memory",
-        "ar": "الذاكرة الافتراضية",
+        "ar": "ذاكرة افتراضية",
         "firstPage": "c13-os--index",
         "firstSection": "13. نظام التشغيل"
       },
@@ -12565,31 +12565,31 @@
       },
       {
         "en": "wall time",
-        "ar": "الزمن الحائطي",
+        "ar": "زمن حائطي",
         "firstPage": "c13-os--index",
         "firstSection": "Process State (13.2.2. حالة العملية)"
       },
       {
         "en": "wall-clock time",
-        "ar": "الزمن الحائطي",
+        "ar": "زمن حائطي",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
       },
       {
         "en": "warning",
-        "ar": "التحذير",
+        "ar": "تحذير",
         "firstPage": "c0-introduction--index",
         "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
       {
         "en": "warps",
-        "ar": "الحزم",
+        "ar": "حزم",
         "firstPage": "c15-parallel--index",
         "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
       },
       {
         "en": "weak scaling",
-        "ar": "التوسع الضعيف",
+        "ar": "توسع ضعيف",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
       },
@@ -12628,11 +12628,11 @@
   "mit-6100l": {
     "course": "mit-6100l",
     "source": "6.100L Introduction to CS and Programming using Python",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstraction",
-        "ar": "التجريد",
+        "ar": "تجريد",
         "firstPage": "lecture-06--notes",
         "firstSection": "lecture 6 · slide 36"
       },
@@ -12644,19 +12644,19 @@
       },
       {
         "en": "algorithm",
-        "ar": "الخوارزمية",
+        "ar": "خوارزمية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 5"
       },
       {
         "en": "alias",
-        "ar": "الاسم المستعار",
+        "ar": "اسم مستعار",
         "firstPage": "lecture-11--notes",
         "firstSection": "lecture 11 · slide 26"
       },
       {
         "en": "aliasing",
-        "ar": "الأسماء المستعارة",
+        "ar": "أسماء مستعارة",
         "firstPage": "lecture-09--notes",
         "firstSection": "lecture 9 · slide 14"
       },
@@ -12686,7 +12686,7 @@
       },
       {
         "en": "append",
-        "ar": "الإلحاق",
+        "ar": "إلحاق",
         "firstPage": "recitations--rec10",
         "firstSection": "recitation 10"
       },
@@ -12698,7 +12698,7 @@
       },
       {
         "en": "approximation",
-        "ar": "التقريب",
+        "ar": "تقريب",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 39"
       },
@@ -12716,7 +12716,7 @@
       },
       {
         "en": "argument",
-        "ar": "الوسيط",
+        "ar": "وسيط",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 8 · slide 28"
       },
@@ -12728,13 +12728,13 @@
       },
       {
         "en": "assertion",
-        "ar": "التحقّق",
+        "ar": "تحقّق",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 8"
       },
       {
         "en": "assignment",
-        "ar": "الإسناد",
+        "ar": "إسناد",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 48"
       },
@@ -12752,37 +12752,37 @@
       },
       {
         "en": "asymptotic complexity",
-        "ar": "التعقيد التقاربي",
+        "ar": "تعقيد تقاربي",
         "firstPage": "lecture-23--notes",
         "firstSection": "lecture 23 · slide 2"
       },
       {
         "en": "attribute",
-        "ar": "السمة",
+        "ar": "سمة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "average case",
-        "ar": "الحالة المتوسطة",
+        "ar": "حالة متوسطة",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 42"
       },
       {
         "en": "base case",
-        "ar": "الحالة الأساسية",
+        "ar": "حالة أساسية",
         "firstPage": "lecture-15--notes",
         "firstSection": "lecture 15 · slide 15"
       },
       {
         "en": "bell curve",
-        "ar": "المنحنى الجرسي",
+        "ar": "منحنى جرسي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 73"
       },
       {
         "en": "best case",
-        "ar": "الحالة الأفضل",
+        "ar": "حالة أفضل",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 42"
       },
@@ -12806,55 +12806,55 @@
       },
       {
         "en": "bigram",
-        "ar": "الثنائي",
+        "ar": "ثنائي",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "binary code",
-        "ar": "الشيفرة الثنائية",
+        "ar": "شيفرة ثنائية",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · slide 12"
       },
       {
         "en": "binary numbers",
-        "ar": "الأعداد الثنائية",
+        "ar": "أعداد ثنائية",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "binary search",
-        "ar": "البحث الثنائي",
+        "ar": "بحث ثنائي",
         "firstPage": "lecture-23--notes",
         "firstSection": "lecture 23 · slide 50"
       },
       {
         "en": "bisection search",
-        "ar": "البحث بالتنصيف",
+        "ar": "بحث بالتنصيف",
         "firstPage": "lecture-06--index",
         "firstSection": "lecture 6 · overview"
       },
       {
         "en": "bit",
-        "ar": "البت",
+        "ar": "بت",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 40"
       },
       {
         "en": "black box",
-        "ar": "الصندوق الأسود",
+        "ar": "صندوق أسود",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 2"
       },
       {
         "en": "black box testing",
-        "ar": "الاختبار الصندوق الأسود",
+        "ar": "اختبار الصندوق الأسود",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 37"
       },
       {
         "en": "bogo sort",
-        "ar": "الترتيب العشوائي",
+        "ar": "ترتيب عشوائي",
         "firstPage": "lecture-24--index",
         "firstSection": "lecture 24 · overview"
       },
@@ -12890,37 +12890,37 @@
       },
       {
         "en": "branch",
-        "ar": "الفرع",
+        "ar": "فرع",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 40"
       },
       {
         "en": "branching",
-        "ar": "التفرّع",
+        "ar": "تفرّع",
         "firstPage": "lecture-02--index",
         "firstSection": "lecture 2 · overview"
       },
       {
         "en": "brute force",
-        "ar": "القوة الغاشمة",
+        "ar": "قوة غاشمة",
         "firstPage": "lecture-23--notes",
         "firstSection": "lecture 23 · slide 53"
       },
       {
         "en": "brute force search",
-        "ar": "البحث بالقوة الغاشمة",
+        "ar": "بحث بالقوة الغاشمة",
         "firstPage": "lecture-06--notes",
         "firstSection": "lecture 6 · slide 24"
       },
       {
         "en": "bubble sort",
-        "ar": "الترتيب الفقاعي",
+        "ar": "ترتيب فقاعي",
         "firstPage": "lecture-24--index",
         "firstSection": "lecture 24 · overview"
       },
       {
         "en": "bug",
-        "ar": "الخطأ البرمجي",
+        "ar": "خطأ برمجي",
         "firstPage": "lecture-13--notes",
         "firstSection": "lecture 13 · slide 13"
       },
@@ -12932,7 +12932,7 @@
       },
       {
         "en": "Cartesian grid",
-        "ar": "الإحداثيات الكارتزية",
+        "ar": "إحداثيات كارتزية",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 5"
       },
@@ -12950,13 +12950,13 @@
       },
       {
         "en": "casting",
-        "ar": "التحويل الصريح",
+        "ar": "تحويل صريح",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 2 · slide 20"
       },
       {
         "en": "checkoff",
-        "ar": "المراجعة الوجهية",
+        "ar": "مراجعة وجهية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -12968,13 +12968,13 @@
       },
       {
         "en": "ciphertext",
-        "ar": "النص المشفّر",
+        "ar": "نص مشفّر",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "class",
-        "ar": "الصنف",
+        "ar": "صنف",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 9"
       },
@@ -12992,13 +12992,13 @@
       },
       {
         "en": "clone",
-        "ar": "النسخة",
+        "ar": "نسخة",
         "firstPage": "lecture-11--notes",
         "firstSection": "lecture 11 · slide 18"
       },
       {
         "en": "cloning",
-        "ar": "الاستنساخ",
+        "ar": "استنساخ",
         "firstPage": "lecture-09--notes",
         "firstSection": "lecture 9 · slide 14"
       },
@@ -13010,13 +13010,13 @@
       },
       {
         "en": "coercion",
-        "ar": "التحويل الضمني",
+        "ar": "تحويل ضمني",
         "firstPage": "lecture-13--notes",
         "firstSection": "lecture 13 · slide 3"
       },
       {
         "en": "collision",
-        "ar": "التصادم",
+        "ar": "تصادم",
         "firstPage": "lecture-14--notes",
         "firstSection": "lecture 14 · slide 19"
       },
@@ -13028,13 +13028,13 @@
       },
       {
         "en": "comment out",
-        "ar": "التعليق",
+        "ar": "تعليق",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "complexity",
-        "ar": "التعقيد",
+        "ar": "تعقيد",
         "firstPage": "lecture-21--index",
         "firstSection": "lecture 21 · overview"
       },
@@ -13052,19 +13052,19 @@
       },
       {
         "en": "compound interest",
-        "ar": "الفائدة المركبة",
+        "ar": "فائدة مركبة",
         "firstPage": "problem-sets--ps1",
         "firstSection": "problem set 1"
       },
       {
         "en": "computation",
-        "ar": "الحوسبة",
+        "ar": "حوسبة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 2"
       },
       {
         "en": "computational thinking",
-        "ar": "التفكير الحاسوبي",
+        "ar": "تفكير حاسوبي",
         "firstPage": "course--index",
         "firstSection": "course overview"
       },
@@ -13076,13 +13076,13 @@
       },
       {
         "en": "concatenation",
-        "ar": "الضم",
+        "ar": "ضم",
         "firstPage": "lecture-10--notes",
         "firstSection": "lecture 10 · slide 35"
       },
       {
         "en": "cone",
-        "ar": "المخروط",
+        "ar": "مخروط",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
@@ -13100,13 +13100,13 @@
       },
       {
         "en": "constant time",
-        "ar": "الزمن الثابت",
+        "ar": "زمن ثابت",
         "firstPage": "lecture-21--notes",
         "firstSection": "lecture 21 · slide 13"
       },
       {
         "en": "constant time complexity",
-        "ar": "التعقيد الزمني الثابت",
+        "ar": "تعقيد زمني ثابت",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · slide 5"
       },
@@ -13118,13 +13118,13 @@
       },
       {
         "en": "contract",
-        "ar": "العقد",
+        "ar": "عقد",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 8"
       },
       {
         "en": "contrast",
-        "ar": "التباين",
+        "ar": "تباين",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
@@ -13142,7 +13142,7 @@
       },
       {
         "en": "counter",
-        "ar": "العدّاد",
+        "ar": "عدّاد",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 15"
       },
@@ -13154,19 +13154,19 @@
       },
       {
         "en": "crossover",
-        "ar": "التقاطع",
+        "ar": "تقاطع",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 44"
       },
       {
         "en": "cryptography",
-        "ar": "التشفير",
+        "ar": "تشفير",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "cube root",
-        "ar": "الجذر التكعيبي",
+        "ar": "جذر تكعيبي",
         "firstPage": "lecture-04--exercises",
         "firstSection": "lecture 4 · exercises"
       },
@@ -13202,19 +13202,19 @@
       },
       {
         "en": "decimal fraction",
-        "ar": "الكسر العشري",
+        "ar": "كسر عشري",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 5 · slide 5"
       },
       {
         "en": "declarative knowledge",
-        "ar": "المعرفة التقريرية",
+        "ar": "معرفة تقريرية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 7"
       },
       {
         "en": "decomposition",
-        "ar": "التفكيك",
+        "ar": "تفكيك",
         "firstPage": "lecture-06--notes",
         "firstSection": "lecture 6 · slide 36"
       },
@@ -13250,7 +13250,7 @@
       },
       {
         "en": "defensive programming",
-        "ar": "البرمجة الدفاعية",
+        "ar": "برمجة دفاعية",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 33"
       },
@@ -13262,7 +13262,7 @@
       },
       {
         "en": "dictionary",
-        "ar": "القاموس",
+        "ar": "قاموس",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 34"
       },
@@ -13280,7 +13280,7 @@
       },
       {
         "en": "dominant term",
-        "ar": "الحدّ الغالب",
+        "ar": "حدّ غالب",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 48"
       },
@@ -13298,7 +13298,7 @@
       },
       {
         "en": "edge",
-        "ar": "الحافة",
+        "ar": "حافة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -13310,25 +13310,25 @@
       },
       {
         "en": "efficiency",
-        "ar": "الكفاءة",
+        "ar": "كفاءة",
         "firstPage": "lecture-11--notes",
         "firstSection": "lecture 11 · slide 41"
       },
       {
         "en": "element",
-        "ar": "العنصر",
+        "ar": "عنصر",
         "firstPage": "recitations--rec10",
         "firstSection": "recitation 10"
       },
       {
         "en": "encryption",
-        "ar": "التشفير",
+        "ar": "تشفير",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "environment",
-        "ar": "البيئة",
+        "ar": "بيئة",
         "firstPage": "lecture-08--index",
         "firstSection": "lecture 8 · overview"
       },
@@ -13346,7 +13346,7 @@
       },
       {
         "en": "exception",
-        "ar": "الاستثناء",
+        "ar": "استثناء",
         "firstPage": "lecture-13--index",
         "firstSection": "lecture 13 · overview"
       },
@@ -13358,13 +13358,13 @@
       },
       {
         "en": "exhaustive enumeration",
-        "ar": "التعداد الشامل",
+        "ar": "تعداد شامل",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 13"
       },
       {
         "en": "exhaustive search",
-        "ar": "البحث الشامل",
+        "ar": "بحث شامل",
         "firstPage": "lecture-06--notes",
         "firstSection": "lecture 6 · slide 7"
       },
@@ -13382,7 +13382,7 @@
       },
       {
         "en": "factorial",
-        "ar": "المضروب",
+        "ar": "مضروب",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 17"
       },
@@ -13406,13 +13406,13 @@
       },
       {
         "en": "floating point",
-        "ar": "الفاصلة العائمة",
+        "ar": "فاصلة عائمة",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 39"
       },
       {
         "en": "floor division",
-        "ar": "القسمة الصحيحة",
+        "ar": "قسمة صحيحة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 44"
       },
@@ -13424,7 +13424,7 @@
       },
       {
         "en": "formal parameter",
-        "ar": "المعامل الشكلي",
+        "ar": "معامل شكلي",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 12"
       },
@@ -13436,7 +13436,7 @@
       },
       {
         "en": "frame",
-        "ar": "الإطار",
+        "ar": "إطار",
         "firstPage": "lecture-15--notes",
         "firstSection": "lecture 15 · slide 25"
       },
@@ -13448,7 +13448,7 @@
       },
       {
         "en": "function",
-        "ar": "الدالة",
+        "ar": "دالة",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 2 · slide 6"
       },
@@ -13460,7 +13460,7 @@
       },
       {
         "en": "functions as objects",
-        "ar": "الدوال ككائنات",
+        "ar": "دوال ككائنات",
         "firstPage": "lecture-08--index",
         "firstSection": "lecture 8 · overview"
       },
@@ -13472,7 +13472,7 @@
       },
       {
         "en": "generative AI",
-        "ar": "الذكاء الاصطناعي التوليدي",
+        "ar": "ذكاء اصطناعي توليدي",
         "firstPage": "instructor-insights--index",
         "firstSection": "instructor insights"
       },
@@ -13484,19 +13484,19 @@
       },
       {
         "en": "glass box testing",
-        "ar": "الاختبار الصندوق الزجاجي",
+        "ar": "اختبار الصندوق الزجاجي",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 37"
       },
       {
         "en": "global environment",
-        "ar": "البيئة العامة",
+        "ar": "بيئة عامة",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 8 · slide 16"
       },
       {
         "en": "global scope",
-        "ar": "النطاق العام",
+        "ar": "نطاق عام",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 8 · slide 18"
       },
@@ -13508,7 +13508,7 @@
       },
       {
         "en": "grayscale",
-        "ar": "تدرّج الرمادي",
+        "ar": "تدرّج رمادي",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
@@ -13526,19 +13526,19 @@
       },
       {
         "en": "guess and check",
-        "ar": "التخمين والتحقّق",
+        "ar": "تخمين وتحقّق",
         "firstPage": "lecture-04--index",
         "firstSection": "lecture 4 · overview"
       },
       {
         "en": "guess-and-check",
-        "ar": "التخمين والتحقّق",
+        "ar": "تخمين وتحقّق",
         "firstPage": "recitations--rec3",
         "firstSection": "recitation 3"
       },
       {
         "en": "handler",
-        "ar": "المعالج",
+        "ar": "معالج",
         "firstPage": "lecture-13--notes",
         "firstSection": "lecture 13 · slide 4"
       },
@@ -13562,13 +13562,13 @@
       },
       {
         "en": "hashing",
-        "ar": "التجزئة",
+        "ar": "تجزئة",
         "firstPage": "lecture-26--index",
         "firstSection": "lecture 26 · overview"
       },
       {
         "en": "heap",
-        "ar": "الكومة",
+        "ar": "كومة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -13592,7 +13592,7 @@
       },
       {
         "en": "hierarchy",
-        "ar": "التسلسل الهرمي",
+        "ar": "تسلسل هرمي",
         "firstPage": "lecture-19--index",
         "firstSection": "lecture 19 · overview"
       },
@@ -13604,7 +13604,7 @@
       },
       {
         "en": "histogram",
-        "ar": "المدرّج التكراري",
+        "ar": "مدرّج تكراري",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 77"
       },
@@ -13622,13 +13622,13 @@
       },
       {
         "en": "imperative knowledge",
-        "ar": "المعرفة الأمرية",
+        "ar": "معرفة أمرية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 7"
       },
       {
         "en": "implementation",
-        "ar": "التنفيذ",
+        "ar": "تنفيذ",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 2"
       },
@@ -13646,13 +13646,13 @@
       },
       {
         "en": "indentation",
-        "ar": "الإزاحة البادئة",
+        "ar": "إزاحة بادئة",
         "firstPage": "lecture-02--index",
         "firstSection": "lecture 2 · overview"
       },
       {
         "en": "index",
-        "ar": "الفهرس",
+        "ar": "فهرس",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 2 · slide 7"
       },
@@ -13670,25 +13670,25 @@
       },
       {
         "en": "indexing",
-        "ar": "الفهرسة",
+        "ar": "فهرسة",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 2 · slide 7"
       },
       {
         "en": "indirection",
-        "ar": "التوجيه غير المباشر",
+        "ar": "توجيه غير مباشر",
         "firstPage": "lecture-23--index",
         "firstSection": "lecture 23 · overview"
       },
       {
         "en": "inductive reasoning",
-        "ar": "الاستدلال الاستقرائي",
+        "ar": "استدلال استقرائي",
         "firstPage": "lecture-15--index",
         "firstSection": "lecture 15 · overview"
       },
       {
         "en": "infinite loop",
-        "ar": "الحلقة اللانهائية",
+        "ar": "حلقة لانهائية",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 13"
       },
@@ -13700,13 +13700,13 @@
       },
       {
         "en": "inherent",
-        "ar": "الترتيب الطبيعي",
+        "ar": "ترتيب طبيعي",
         "firstPage": "recitations--rec3",
         "firstSection": "recitation 3"
       },
       {
         "en": "inheritance",
-        "ar": "الوراثة",
+        "ar": "وراثة",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · slide 7"
       },
@@ -13718,13 +13718,13 @@
       },
       {
         "en": "input/output",
-        "ar": "الإدخال/الإخراج",
+        "ar": "إدخال/إخراج",
         "firstPage": "lecture-02--index",
         "firstSection": "lecture 2 · overview"
       },
       {
         "en": "instance",
-        "ar": "النسخة",
+        "ar": "نسخة",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · slide 2"
       },
@@ -13748,7 +13748,7 @@
       },
       {
         "en": "integral",
-        "ar": "التكامل",
+        "ar": "تكامل",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · slide 31"
       },
@@ -13760,31 +13760,31 @@
       },
       {
         "en": "intensity",
-        "ar": "الشدّة",
+        "ar": "شدّة",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "interface",
-        "ar": "الواجهة",
+        "ar": "واجهة",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 3"
       },
       {
         "en": "internal representation",
-        "ar": "التمثيل الداخلي",
+        "ar": "تمثيل داخلي",
         "firstPage": "recitations--rec9",
         "firstSection": "recitation 9"
       },
       {
         "en": "interpreter",
-        "ar": "المُفسِّر",
+        "ar": "مُفسِّر",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 31"
       },
       {
         "en": "invariant",
-        "ar": "الثابت",
+        "ar": "ثابت",
         "firstPage": "lecture-13--notes",
         "firstSection": "lecture 13 · slide 23"
       },
@@ -13802,13 +13802,13 @@
       },
       {
         "en": "iterant",
-        "ar": "العنصر المُكرَّر",
+        "ar": "عنصر مُكرَّر",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 26"
       },
       {
         "en": "iteration",
-        "ar": "التكرار",
+        "ar": "تكرار",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 1"
       },
@@ -13826,7 +13826,7 @@
       },
       {
         "en": "key",
-        "ar": "المفتاح",
+        "ar": "مفتاح",
         "firstPage": "lecture-14--index",
         "firstSection": "lecture 14 · overview"
       },
@@ -13838,7 +13838,7 @@
       },
       {
         "en": "label",
-        "ar": "التسمية",
+        "ar": "تسمية",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 61"
       },
@@ -13856,7 +13856,7 @@
       },
       {
         "en": "linear search",
-        "ar": "البحث الخطّي",
+        "ar": "بحث خطّي",
         "firstPage": "lecture-23--index",
         "firstSection": "lecture 23 · overview"
       },
@@ -13874,19 +13874,19 @@
       },
       {
         "en": "lists in memory",
-        "ar": "القوائم في الذاكرة",
+        "ar": "قوائم في الذاكرة",
         "firstPage": "lecture-26--index",
         "firstSection": "lecture 26 · overview"
       },
       {
         "en": "log",
-        "ar": "اللوغاريتم",
+        "ar": "لوغاريتم",
         "firstPage": "lecture-24--notes",
         "firstSection": "lecture 24 · slide 26"
       },
       {
         "en": "log scale",
-        "ar": "المقياس اللوغاريتمي",
+        "ar": "مقياس لوغاريتمي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 48"
       },
@@ -13904,19 +13904,19 @@
       },
       {
         "en": "logic",
-        "ar": "المنطق",
+        "ar": "منطق",
         "firstPage": "instructor-insights--index",
         "firstSection": "instructor insights"
       },
       {
         "en": "lookup",
-        "ar": "البحث في الجدول",
+        "ar": "بحث في الجدول",
         "firstPage": "lecture-16--notes",
         "firstSection": "lecture 16 · slide 7"
       },
       {
         "en": "loop",
-        "ar": "الحلقة",
+        "ar": "حلقة",
         "firstPage": "lecture-03--index",
         "firstSection": "lecture 3 · overview"
       },
@@ -13940,13 +13940,13 @@
       },
       {
         "en": "machine translation",
-        "ar": "الترجمة الآلية",
+        "ar": "ترجمة آلية",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "marker",
-        "ar": "العلامة",
+        "ar": "علامة",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 77"
       },
@@ -13958,7 +13958,7 @@
       },
       {
         "en": "max heap",
-        "ar": "الكومة العظمى",
+        "ar": "كومة عظمى",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -13970,7 +13970,7 @@
       },
       {
         "en": "memory",
-        "ar": "الذاكرة",
+        "ar": "ذاكرة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 17"
       },
@@ -13982,13 +13982,13 @@
       },
       {
         "en": "merge sort",
-        "ar": "الترتيب بالدمج",
+        "ar": "ترتيب بالدمج",
         "firstPage": "lecture-24--index",
         "firstSection": "lecture 24 · overview"
       },
       {
         "en": "method",
-        "ar": "الدالة",
+        "ar": "دالة",
         "firstPage": "lecture-17--index",
         "firstSection": "lecture 17 · overview"
       },
@@ -14000,13 +14000,13 @@
       },
       {
         "en": "min heap",
-        "ar": "الكومة الصغرى",
+        "ar": "كومة صغرى",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "minimum element",
-        "ar": "العنصر الأصغر",
+        "ar": "عنصر أصغر",
         "firstPage": "lecture-24--notes",
         "firstSection": "lecture 24 · slide 9"
       },
@@ -14018,13 +14018,13 @@
       },
       {
         "en": "modularity",
-        "ar": "التنميط",
+        "ar": "تنميط",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · slide 7"
       },
       {
         "en": "module",
-        "ar": "الوحدة",
+        "ar": "وحدة",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 9"
       },
@@ -14042,7 +14042,7 @@
       },
       {
         "en": "mutation",
-        "ar": "التغيير في المكان",
+        "ar": "تغيير في المكان",
         "firstPage": "lecture-10--index",
         "firstSection": "lecture 10 · overview"
       },
@@ -14060,7 +14060,7 @@
       },
       {
         "en": "node",
-        "ar": "العقدة",
+        "ar": "عقدة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -14078,37 +14078,37 @@
       },
       {
         "en": "notation",
-        "ar": "التدوين",
+        "ar": "تدوين",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 37"
       },
       {
         "en": "null value",
-        "ar": "القيمة الفارغة",
+        "ar": "قيمة فارغة",
         "firstPage": "problem-sets--ps1",
         "firstSection": "problem set 1"
       },
       {
         "en": "object oriented programming",
-        "ar": "البرمجة كائنية التوجه",
+        "ar": "برمجة كائنية التوجه",
         "firstPage": "lecture-17--index",
         "firstSection": "lecture 17 · overview"
       },
       {
         "en": "one time pad",
-        "ar": "الوسادة ذات الاستخدام الواحد",
+        "ar": "وسادة ذات الاستخدام الواحد",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "operation",
-        "ar": "العملية",
+        "ar": "عملية",
         "firstPage": "recitations--rec10",
         "firstSection": "recitation 10"
       },
       {
         "en": "operator",
-        "ar": "المعامِل",
+        "ar": "معامِل",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 40"
       },
@@ -14126,31 +14126,31 @@
       },
       {
         "en": "override",
-        "ar": "التجاوز",
+        "ar": "تجاوز",
         "firstPage": "lecture-19--notes",
         "firstSection": "lecture 19 · slide 18"
       },
       {
         "en": "package",
-        "ar": "الحزمة",
+        "ar": "حزمة",
         "firstPage": "recitations--rec9",
         "firstSection": "recitation 9"
       },
       {
         "en": "pad",
-        "ar": "الوسادة",
+        "ar": "وسادة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "parameter",
-        "ar": "المعامل",
+        "ar": "معامل",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 8 · slide 15"
       },
       {
         "en": "parent",
-        "ar": "العقدة الأب",
+        "ar": "عقدة الأب",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -14174,43 +14174,43 @@
       },
       {
         "en": "perfect square",
-        "ar": "المربع الكامل",
+        "ar": "مربع كامل",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 4 · slide 16"
       },
       {
         "en": "photoreceptive cell",
-        "ar": "الخلية المستقبلة للضوء",
+        "ar": "خلية مستقبلة للضوء",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "pixel",
-        "ar": "البكسل",
+        "ar": "بكسل",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "plaintext",
-        "ar": "النص الصريح",
+        "ar": "نص صريح",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "plotting",
-        "ar": "الرسم البياني",
+        "ar": "رسم بياني",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 1"
       },
       {
         "en": "pointer",
-        "ar": "المؤشر",
+        "ar": "مؤشر",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · slide 6"
       },
       {
         "en": "precision",
-        "ar": "الدقة",
+        "ar": "دقة",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 5 · slide 13"
       },
@@ -14240,7 +14240,7 @@
       },
       {
         "en": "private representation",
-        "ar": "التمثيل الخاص",
+        "ar": "تمثيل خاص",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · slide 5"
       },
@@ -14252,13 +14252,13 @@
       },
       {
         "en": "procedure",
-        "ar": "الإجراء",
+        "ar": "إجراء",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 7"
       },
       {
         "en": "program",
-        "ar": "البرنامج",
+        "ar": "برنامج",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 56"
       },
@@ -14276,7 +14276,7 @@
       },
       {
         "en": "protanopia",
-        "ar": "العمى الأحمر",
+        "ar": "عمى أحمر",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
@@ -14294,13 +14294,13 @@
       },
       {
         "en": "quadratic equation",
-        "ar": "المعادلة التربيعية",
+        "ar": "معادلة تربيعية",
         "firstPage": "lecture-07--exercises",
         "firstSection": "lecture 7 · exercises"
       },
       {
         "en": "queue",
-        "ar": "الطابور",
+        "ar": "طابور",
         "firstPage": "lecture-20--exercises",
         "firstSection": "lecture 20 · exercises"
       },
@@ -14318,19 +14318,19 @@
       },
       {
         "en": "range",
-        "ar": "النطاق",
+        "ar": "نطاق",
         "firstPage": "lecture-03--exercises",
         "firstSection": "lecture 3 · exercises"
       },
       {
         "en": "recursion",
-        "ar": "الاستدعاء الذاتي",
+        "ar": "استدعاء ذاتي",
         "firstPage": "lecture-15--index",
         "firstSection": "lecture 15 · overview"
       },
       {
         "en": "recursive case",
-        "ar": "الحالة العودية",
+        "ar": "حالة عودية",
         "firstPage": "lecture-15--exercises",
         "firstSection": "lecture 15 · exercises"
       },
@@ -14342,7 +14342,7 @@
       },
       {
         "en": "recursive step",
-        "ar": "الخطوة العودية",
+        "ar": "خطوة عودية",
         "firstPage": "lecture-15--notes",
         "firstSection": "lecture 15 · slide 14"
       },
@@ -14354,13 +14354,13 @@
       },
       {
         "en": "remainder",
-        "ar": "الباقي",
+        "ar": "باقي",
         "firstPage": "lecture-03--exercises",
         "firstSection": "lecture 3 · exercises"
       },
       {
         "en": "representation",
-        "ar": "التمثيل",
+        "ar": "تمثيل",
         "firstPage": "recitations--rec9",
         "firstSection": "recitation 9"
       },
@@ -14378,13 +14378,13 @@
       },
       {
         "en": "rod",
-        "ar": "العصية",
+        "ar": "عصية",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
       {
         "en": "root",
-        "ar": "العقدة الجذر",
+        "ar": "عقدة الجذر",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
@@ -14414,31 +14414,31 @@
       },
       {
         "en": "scatter plot",
-        "ar": "الرسم المبعثر",
+        "ar": "رسم مبعثر",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 9"
       },
       {
         "en": "scope",
-        "ar": "النطاق",
+        "ar": "نطاق",
         "firstPage": "lecture-08--index",
         "firstSection": "lecture 8 · overview"
       },
       {
         "en": "score",
-        "ar": "الدرجة",
+        "ar": "درجة",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "script",
-        "ar": "السكربت",
+        "ar": "سكربت",
         "firstPage": "recitations--index",
         "firstSection": "recitation 1"
       },
       {
         "en": "search",
-        "ar": "البحث",
+        "ar": "بحث",
         "firstPage": "lecture-23--index",
         "firstSection": "lecture 23 · overview"
       },
@@ -14450,19 +14450,19 @@
       },
       {
         "en": "selection sort",
-        "ar": "الترتيب بالاختيار",
+        "ar": "ترتيب بالاختيار",
         "firstPage": "lecture-24--index",
         "firstSection": "lecture 24 · overview"
       },
       {
         "en": "semantics",
-        "ar": "الدلالات",
+        "ar": "دلالات",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 29"
       },
       {
         "en": "sequence",
-        "ar": "التسلسل",
+        "ar": "تسلسل",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 16"
       },
@@ -14486,25 +14486,25 @@
       },
       {
         "en": "shell",
-        "ar": "الصدفة",
+        "ar": "صدفة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 31"
       },
       {
         "en": "side effect",
-        "ar": "الأثر الجانبي",
+        "ar": "أثر جانبي",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 8"
       },
       {
         "en": "significant digits",
-        "ar": "الأرقام الدالّة",
+        "ar": "أرقام دالّة",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 5 · slide 12"
       },
       {
         "en": "simulation",
-        "ar": "المحاكاة",
+        "ar": "محاكاة",
         "firstPage": "lecture-26--index",
         "firstSection": "lecture 26 · overview"
       },
@@ -14516,43 +14516,43 @@
       },
       {
         "en": "skeleton code",
-        "ar": "الشيفرة الهيكلية",
+        "ar": "شيفرة هيكلية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "slice",
-        "ar": "الشريحة",
+        "ar": "شريحة",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 2"
       },
       {
         "en": "slicing",
-        "ar": "التقطيع",
+        "ar": "تقطيع",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 3 · slide 24"
       },
       {
         "en": "sorting",
-        "ar": "الترتيب",
+        "ar": "ترتيب",
         "firstPage": "lecture-24--index",
         "firstSection": "lecture 24 · overview"
       },
       {
         "en": "space efficiency",
-        "ar": "الكفاءة المكانية",
+        "ar": "كفاءة مكانية",
         "firstPage": "lecture-21--notes",
         "firstSection": "lecture 21 · slide 3"
       },
       {
         "en": "specification",
-        "ar": "المواصفة",
+        "ar": "مواصفة",
         "firstPage": "lecture-07--index",
         "firstSection": "lecture 7 · overview"
       },
       {
         "en": "stack",
-        "ar": "المكدّس",
+        "ar": "مكدّس",
         "firstPage": "lecture-19--exercises",
         "firstSection": "lecture 19 · exercises"
       },
@@ -14576,7 +14576,7 @@
       },
       {
         "en": "statement",
-        "ar": "الجملة",
+        "ar": "جملة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 31"
       },
@@ -14588,13 +14588,13 @@
       },
       {
         "en": "static semantics",
-        "ar": "الدلالات الساكنة",
+        "ar": "دلالات ساكنة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 28"
       },
       {
         "en": "steganography",
-        "ar": "الإخفاء داخل الصور",
+        "ar": "إخفاء داخل الصور",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem set 5"
       },
@@ -14606,7 +14606,7 @@
       },
       {
         "en": "string",
-        "ar": "السلسلة النصية",
+        "ar": "سلسلة نصية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 26"
       },
@@ -14618,13 +14618,13 @@
       },
       {
         "en": "structure",
-        "ar": "البنية",
+        "ar": "بنية",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · slide 18"
       },
       {
         "en": "subclass",
-        "ar": "الصنف الفرعي",
+        "ar": "صنف فرعي",
         "firstPage": "lecture-19--index",
         "firstSection": "lecture 19 · overview"
       },
@@ -14636,7 +14636,7 @@
       },
       {
         "en": "subplot",
-        "ar": "الرسم الفرعي",
+        "ar": "رسم فرعي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 27"
       },
@@ -14654,19 +14654,19 @@
       },
       {
         "en": "subtree",
-        "ar": "الشجرة الفرعية",
+        "ar": "شجرة فرعية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "successive approximation",
-        "ar": "التقريب المتتالي",
+        "ar": "تقريب متتالي",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 2 · slide 26"
       },
       {
         "en": "superclass",
-        "ar": "الصنف الأعلى",
+        "ar": "صنف أعلى",
         "firstPage": "lecture-19--notes",
         "firstSection": "lecture 19 · slide 18"
       },
@@ -14684,7 +14684,7 @@
       },
       {
         "en": "syntax",
-        "ar": "الصياغة",
+        "ar": "صياغة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 27"
       },
@@ -14696,13 +14696,13 @@
       },
       {
         "en": "term",
-        "ar": "الحدّ",
+        "ar": "حدّ",
         "firstPage": "lecture-07--notes",
         "firstSection": "lecture 7 · slide 2"
       },
       {
         "en": "testing",
-        "ar": "الاختبار",
+        "ar": "اختبار",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · slide 3"
       },
@@ -14726,7 +14726,7 @@
       },
       {
         "en": "time efficiency",
-        "ar": "الكفاءة الزمنية",
+        "ar": "كفاءة زمنية",
         "firstPage": "lecture-21--notes",
         "firstSection": "lecture 21 · slide 3"
       },
@@ -14744,25 +14744,25 @@
       },
       {
         "en": "tradeoff",
-        "ar": "المقايضة",
+        "ar": "مقايضة",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 5 · slide 35"
       },
       {
         "en": "tree",
-        "ar": "الشجرة",
+        "ar": "شجرة",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4"
       },
       {
         "en": "trigram",
-        "ar": "الثلاثي",
+        "ar": "ثلاثي",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "truncation",
-        "ar": "الاقتطاع",
+        "ar": "اقتطاع",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 38"
       },
@@ -14774,13 +14774,13 @@
       },
       {
         "en": "tuple",
-        "ar": "الصف",
+        "ar": "صف",
         "firstPage": "lecture-09--index",
         "firstSection": "lecture 9 · overview"
       },
       {
         "en": "type",
-        "ar": "النوع",
+        "ar": "نوع",
         "firstPage": "lecture-01--index",
         "firstSection": "lecture 1 · overview"
       },
@@ -14798,43 +14798,43 @@
       },
       {
         "en": "upper bound",
-        "ar": "الحدّ الأعلى",
+        "ar": "حدّ أعلى",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 37"
       },
       {
         "en": "value",
-        "ar": "القيمة",
+        "ar": "قيمة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 40"
       },
       {
         "en": "variable",
-        "ar": "المتغيّر",
+        "ar": "متغيّر",
         "firstPage": "lecture-01--index",
         "firstSection": "lecture 1 · overview"
       },
       {
         "en": "variation",
-        "ar": "التباين",
+        "ar": "تباين",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 66"
       },
       {
         "en": "vector",
-        "ar": "المتجه",
+        "ar": "متجه",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "vector space",
-        "ar": "الفضاء المتجهي",
+        "ar": "فضاء متجهي",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
       {
         "en": "visualization",
-        "ar": "التمثيل المرئي",
+        "ar": "تمثيل مرئي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · slide 50"
       },
@@ -14864,7 +14864,7 @@
       },
       {
         "en": "white space",
-        "ar": "المسافات البيضاء",
+        "ar": "مسافات بيضاء",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem set 3"
       },
@@ -14876,7 +14876,7 @@
       },
       {
         "en": "worst case",
-        "ar": "الحالة الأسوأ",
+        "ar": "حالة أسوأ",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · slide 42"
       },
@@ -14897,17 +14897,17 @@
   "mooc": {
     "course": "mooc",
     "source": "Programming 1 (University of Helsinki MOOC)",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "actual",
-        "ar": "الفعلي",
+        "ar": "فعلي",
         "firstPage": "part-4--2-more-functions",
         "firstSection": "part 4 · 2 more functions"
       },
       {
         "en": "add",
-        "ar": "الجمع",
+        "ar": "جمع",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
@@ -14925,7 +14925,7 @@
       },
       {
         "en": "argument",
-        "ar": "الوسيط",
+        "ar": "وسيط",
         "firstPage": "part-4--2-more-functions",
         "firstSection": "part 4 · 2 more functions"
       },
@@ -14937,7 +14937,7 @@
       },
       {
         "en": "binary trees",
-        "ar": "الأشجار الثنائية",
+        "ar": "أشجار ثنائية",
         "firstPage": "part-11--4-more-recursion-examples",
         "firstSection": "part 11 · 4 more recursion examples"
       },
@@ -14949,13 +14949,13 @@
       },
       {
         "en": "Boolean",
-        "ar": "المنطقية",
+        "ar": "منطقية",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
         "en": "Boolean expression",
-        "ar": "تعبيرًا منطقيًا",
+        "ar": "تعبير منطقي",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
@@ -14979,7 +14979,7 @@
       },
       {
         "en": "client",
-        "ar": "العميل",
+        "ar": "عميل",
         "firstPage": "part-9--3-encapsulation",
         "firstSection": "part 9 · 3 encapsulation"
       },
@@ -15003,7 +15003,7 @@
       },
       {
         "en": "constructor",
-        "ar": "الباني",
+        "ar": "باني",
         "firstPage": "part-8--2-classes-and-objects",
         "firstSection": "part 8 · 2 classes and objects"
       },
@@ -15033,7 +15033,7 @@
       },
       {
         "en": "dictionary",
-        "ar": "القاموس",
+        "ar": "قاموس",
         "firstPage": "part-5--3-dictionary",
         "firstSection": "part 5 · 3 dictionary"
       },
@@ -15057,19 +15057,19 @@
       },
       {
         "en": "f-strings",
-        "ar": "السلاسل النصية ذات البادئة f",
+        "ar": "سلاسل نصية ذات البادئة f",
         "firstPage": "part-1--3-more-about-variables",
         "firstSection": "part 1 · 3 more about variables"
       },
       {
         "en": "factorial",
-        "ar": "المضروب",
+        "ar": "مضروب",
         "firstPage": "part-6--3-errors",
         "firstSection": "part 6 · 3 errors"
       },
       {
         "en": "factorials",
-        "ar": "المضاريب",
+        "ar": "مضاريب",
         "firstPage": "part-11--1-list-comprehensions",
         "firstSection": "part 11 · 1 list comprehensions"
       },
@@ -15099,7 +15099,7 @@
       },
       {
         "en": "formal",
-        "ar": "الشكلي",
+        "ar": "شكلي",
         "firstPage": "part-4--2-more-functions",
         "firstSection": "part 4 · 2 more functions"
       },
@@ -15111,7 +15111,7 @@
       },
       {
         "en": "functions",
-        "ar": "الدوال",
+        "ar": "دوال",
         "firstPage": "part-3--2-working-with-strings",
         "firstSection": "part 3 · 2 working with strings"
       },
@@ -15147,7 +15147,7 @@
       },
       {
         "en": "Global frame",
-        "ar": "الإطار العام",
+        "ar": "إطار عام",
         "firstPage": "part-5--2-references",
         "firstSection": "part 5 · 2 references"
       },
@@ -15159,13 +15159,13 @@
       },
       {
         "en": "hard-coded",
-        "ar": "ترميزًا ثابتًا",
+        "ar": "ترميز ثابت",
         "firstPage": "part-10--4-application-development",
         "firstSection": "part 10 · 4 application development"
       },
       {
         "en": "hard-coding",
-        "ar": "الترميز الثابت",
+        "ar": "ترميز ثابت",
         "firstPage": "part-1--3-more-about-variables",
         "firstSection": "part 1 · 3 more about variables"
       },
@@ -15183,7 +15183,7 @@
       },
       {
         "en": "histogram",
-        "ar": "مخطّطًا تكرارًا",
+        "ar": "مخطّط تكرار",
         "firstPage": "part-5--3-dictionary",
         "firstSection": "part 5 · 3 dictionary"
       },
@@ -15201,19 +15201,19 @@
       },
       {
         "en": "indented",
-        "ar": "مزاحًا",
+        "ar": "مزاح",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
         "en": "inheritance",
-        "ar": "الوراثة",
+        "ar": "وراثة",
         "firstPage": "part-10--1-class-hierarchies",
         "firstSection": "part 10 · 1 class hierarchies"
       },
       {
         "en": "input",
-        "ar": "المُدخَل",
+        "ar": "مُدخَل",
         "firstPage": "part-1--2-information-from-the-user",
         "firstSection": "part 1 · 2 information from the user"
       },
@@ -15231,7 +15231,7 @@
       },
       {
         "en": "integers",
-        "ar": "الأعداد الصحيحة",
+        "ar": "أعداد صحيحة",
         "firstPage": "part-1--3-more-about-variables",
         "firstSection": "part 1 · 3 more about variables"
       },
@@ -15255,13 +15255,13 @@
       },
       {
         "en": "iterator",
-        "ar": "المُتكرِّرات",
+        "ar": "مُتكرِّرات",
         "firstPage": "part-3--1-loops-with-conditions",
         "firstSection": "part 3 · 1 loops with conditions"
       },
       {
         "en": "keys",
-        "ar": "المفاتيح",
+        "ar": "مفاتيح",
         "firstPage": "part-5--3-dictionary",
         "firstSection": "part 5 · 3 dictionary"
       },
@@ -15285,7 +15285,7 @@
       },
       {
         "en": "list",
-        "ar": "القائمة",
+        "ar": "قائمة",
         "firstPage": "part-4--3-lists",
         "firstSection": "part 4 · 3 lists"
       },
@@ -15297,7 +15297,7 @@
       },
       {
         "en": "local",
-        "ar": "المحلي",
+        "ar": "محلي",
         "firstPage": "part-6--4-scope-of-variables",
         "firstSection": "part 6 · 4 scope of variables"
       },
@@ -15309,25 +15309,25 @@
       },
       {
         "en": "median",
-        "ar": "الوسيط",
+        "ar": "وسيط",
         "firstPage": "part-4--3-lists",
         "firstSection": "part 4 · 3 lists"
       },
       {
         "en": "method",
-        "ar": "الطريقة",
+        "ar": "طريقة",
         "firstPage": "part-14--3-finishing-the-game",
         "firstSection": "part 14 · 3 finishing the game"
       },
       {
         "en": "methods",
-        "ar": "التابعات",
+        "ar": "تابعات",
         "firstPage": "part-8--1-objects-and-methods",
         "firstSection": "part 8 · 1 objects and methods"
       },
       {
         "en": "module",
-        "ar": "الوحدة",
+        "ar": "وحدة",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
@@ -15339,7 +15339,7 @@
       },
       {
         "en": "multiply",
-        "ar": "الضرب",
+        "ar": "ضرب",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
@@ -15357,25 +15357,25 @@
       },
       {
         "en": "non-transitive dice",
-        "ar": "النرد غير المتعدّي",
+        "ar": "نرد غير متعدّي",
         "firstPage": "part-7--2-randomness",
         "firstSection": "part 7 · 2 randomness"
       },
       {
         "en": "object",
-        "ar": "كائنًا",
+        "ar": "كائن",
         "firstPage": "part-8--1-objects-and-methods",
         "firstSection": "part 8 · 1 objects and methods"
       },
       {
         "en": "object oriented programming",
-        "ar": "البرمجة الموجّهة بالكائنات",
+        "ar": "برمجة موجّهة بالكائنات",
         "firstPage": "part-9--1-objects-and-references",
         "firstSection": "part 9 · 1 objects and references"
       },
       {
         "en": "operators",
-        "ar": "المشغّلات",
+        "ar": "مشغّلات",
         "firstPage": "part-10--3-oo-programming-techniques",
         "firstSection": "part 10 · 3 oo programming techniques"
       },
@@ -15387,25 +15387,25 @@
       },
       {
         "en": "palindromes",
-        "ar": "المتناظرات",
+        "ar": "متناظرات",
         "firstPage": "part-4--4-definite-iteration",
         "firstSection": "part 4 · 4 definite iteration"
       },
       {
         "en": "parameter",
-        "ar": "المعامل",
+        "ar": "معامل",
         "firstPage": "part-4--2-more-functions",
         "firstSection": "part 4 · 2 more functions"
       },
       {
         "en": "parameters",
-        "ar": "المعاملات",
+        "ar": "معاملات",
         "firstPage": "part-4--2-more-functions",
         "firstSection": "part 4 · 2 more functions"
       },
       {
         "en": "path",
-        "ar": "المسار",
+        "ar": "مسار",
         "firstPage": "part-13--1-pygame",
         "firstSection": "part 13 · 1 pygame"
       },
@@ -15429,7 +15429,7 @@
       },
       {
         "en": "properties",
-        "ar": "الخصائص",
+        "ar": "خصائص",
         "firstPage": "part-9--3-encapsulation",
         "firstSection": "part 9 · 3 encapsulation"
       },
@@ -15453,7 +15453,7 @@
       },
       {
         "en": "regular expressions",
-        "ar": "التعبيرات النمطية",
+        "ar": "تعبيرات نمطية",
         "firstPage": "part-12--4-regular-expressions",
         "firstSection": "part 12 · 4 regular expressions"
       },
@@ -15477,7 +15477,7 @@
       },
       {
         "en": "separator",
-        "ar": "الفاصل",
+        "ar": "فاصل",
         "firstPage": "part-4--5-print-statement-formatting",
         "firstSection": "part 4 · 5 print statement formatting"
       },
@@ -15489,13 +15489,13 @@
       },
       {
         "en": "side effect",
-        "ar": "أثرًا جانبيًا",
+        "ar": "أثر جانبي",
         "firstPage": "part-5--2-references",
         "firstSection": "part 5 · 2 references"
       },
       {
         "en": "sine",
-        "ar": "الجيب",
+        "ar": "جيب",
         "firstPage": "part-13--2-animation",
         "firstSection": "part 13 · 2 animation"
       },
@@ -15525,7 +15525,7 @@
       },
       {
         "en": "standard library",
-        "ar": "المكتبة القياسية",
+        "ar": "مكتبة قياسية",
         "firstPage": "part-7--1-modules",
         "firstSection": "part 7 · 1 modules"
       },
@@ -15537,37 +15537,37 @@
       },
       {
         "en": "strings",
-        "ar": "السلاسل النصية",
+        "ar": "سلاسل نصية",
         "firstPage": "part-1--1-getting-started",
         "firstSection": "part 1 · 1 getting started"
       },
       {
         "en": "subtract",
-        "ar": "الطرح",
+        "ar": "طرح",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
         "en": "tabulator",
-        "ar": "الجدولة",
+        "ar": "جدولة",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
         "en": "ternary operator",
-        "ar": "المعامل الثلاثي",
+        "ar": "معامل ثلاثي",
         "firstPage": "part-7--6-more-features",
         "firstSection": "part 7 · 6 more features"
       },
       {
         "en": "traits",
-        "ar": "السمات",
+        "ar": "سمات",
         "firstPage": "part-9--5-class-attributes",
         "firstSection": "part 9 · 5 class attributes"
       },
       {
         "en": "tuple",
-        "ar": "الصف",
+        "ar": "صف",
         "firstPage": "part-5--4-tuple",
         "firstSection": "part 5 · 4 tuple"
       },
@@ -15600,23 +15600,23 @@
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "abstraction",
-        "ar": "التجريد",
+        "ar": "تجريد",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
       {
         "en": "abstractions",
-        "ar": "التجريدات",
+        "ar": "تجريدات",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
       {
         "en": "access control",
-        "ar": "التحكّم في الوصول",
+        "ar": "تحكّم في الوصول",
         "firstPage": "security-access--index",
         "firstSection": "55"
       },
@@ -15658,7 +15658,7 @@
       },
       {
         "en": "algorithm",
-        "ar": "الخوارزمية",
+        "ar": "خوارزمية",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.3"
       },
@@ -15670,7 +15670,7 @@
       },
       {
         "en": "amortization",
-        "ar": "الإطفاء",
+        "ar": "إطفاء",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.7"
       },
@@ -15682,13 +15682,13 @@
       },
       {
         "en": "applications",
-        "ar": "التطبيقات",
+        "ar": "تطبيقات",
         "firstPage": "intro--index",
         "firstSection": "2"
       },
       {
         "en": "arguments",
-        "ar": "الوسائط",
+        "ar": "وسائط",
         "firstPage": "cpu-api--index",
         "firstSection": "5.3"
       },
@@ -15700,7 +15700,7 @@
       },
       {
         "en": "asynchronous I/O",
-        "ar": "الإدخال/الإخراج اللامتزامن",
+        "ar": "إدخال/إخراج لامتزامن",
         "firstPage": "threads-events--index",
         "firstSection": "33.6"
       },
@@ -15724,13 +15724,13 @@
       },
       {
         "en": "authentication",
-        "ar": "المصادقة",
+        "ar": "مصادقة",
         "firstPage": "security-authentication--index",
         "firstSection": "54"
       },
       {
         "en": "automatic memory",
-        "ar": "الذاكرة التلقائية",
+        "ar": "ذاكرة تلقائية",
         "firstPage": "vm-api--index",
         "firstSection": "14.1"
       },
@@ -15742,7 +15742,7 @@
       },
       {
         "en": "base and bounds",
-        "ar": "القاعدة والحدود",
+        "ar": "قاعدة وحدود",
         "firstPage": "vm-mechanism--index",
         "firstSection": "15.3"
       },
@@ -15754,13 +15754,13 @@
       },
       {
         "en": "base/bounds",
-        "ar": "القاعدة/الحدود",
+        "ar": "قاعدة/حدود",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
       {
         "en": "batch processing",
-        "ar": "المعالجة بالدفعات",
+        "ar": "معالجة بالدفعات",
         "firstPage": "intro--index",
         "firstSection": "2.6"
       },
@@ -15772,7 +15772,7 @@
       },
       {
         "en": "best fit",
-        "ar": "الملاءمة الأفضل",
+        "ar": "ملاءمة أفضل",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.3"
       },
@@ -15808,7 +15808,7 @@
       },
       {
         "en": "bounded buffer",
-        "ar": "المخزن المؤقت المحدود",
+        "ar": "مخزن مؤقت محدود",
         "firstPage": "threads-cv--index",
         "firstSection": "30.2"
       },
@@ -15820,13 +15820,13 @@
       },
       {
         "en": "broadcast",
-        "ar": "البثّ",
+        "ar": "بثّ",
         "firstPage": "threads-monitors--index",
         "firstSection": "D.6"
       },
       {
         "en": "buddy allocation",
-        "ar": "التخصيص الرفيقي",
+        "ar": "تخصيص رفيقي",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.4"
       },
@@ -15868,7 +15868,7 @@
       },
       {
         "en": "callback",
-        "ar": "الاستدعاء المرتد",
+        "ar": "استدعاء مرتد",
         "firstPage": "dist-afs--index",
         "firstSection": "50.4"
       },
@@ -15886,13 +15886,13 @@
       },
       {
         "en": "checksum",
-        "ar": "المجموع الاختباري",
+        "ar": "مجموع اختباري",
         "firstPage": "file-integrity--index",
         "firstSection": "45.3"
       },
       {
         "en": "child",
-        "ar": "الابن",
+        "ar": "ابن",
         "firstPage": "cpu-api--index",
         "firstSection": "5.1"
       },
@@ -15910,13 +15910,13 @@
       },
       {
         "en": "client-side caching",
-        "ar": "التخزين المؤقت في جهة العميل",
+        "ar": "تخزين مؤقت في جهة العميل",
         "firstPage": "dist-nfs--index",
         "firstSection": "49.8"
       },
       {
         "en": "coalescing",
-        "ar": "الالتئام",
+        "ar": "التئام",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.2"
       },
@@ -15928,19 +15928,19 @@
       },
       {
         "en": "compare-and-swap",
-        "ar": "المقارنة والتبديل",
+        "ar": "مقارنة وتبديل",
         "firstPage": "threads-locks--index",
         "firstSection": "28.9"
       },
       {
         "en": "compilation",
-        "ar": "الترجمة",
+        "ar": "ترجمة",
         "firstPage": "lab-tutorial--index",
         "firstSection": "F.2"
       },
       {
         "en": "completely fair scheduler (CFS)",
-        "ar": "المجدول العادل تمامًا",
+        "ar": "مجدول عادل تمامًا",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.7"
       },
@@ -15952,7 +15952,7 @@
       },
       {
         "en": "concurrency",
-        "ar": "التزامن",
+        "ar": "تزامن",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -15970,7 +15970,7 @@
       },
       {
         "en": "concurrent programming",
-        "ar": "البرمجة المتزامنة",
+        "ar": "برمجة متزامنة",
         "firstPage": "threads-monitors--index",
         "firstSection": "D"
       },
@@ -16000,7 +16000,7 @@
       },
       {
         "en": "copy-on-write",
-        "ar": "النسخ عند الكتابة",
+        "ar": "نسخ عند الكتابة",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
@@ -16018,7 +16018,7 @@
       },
       {
         "en": "CPU",
-        "ar": "المعالج",
+        "ar": "معالج",
         "firstPage": "intro--index",
         "firstSection": "2"
       },
@@ -16042,13 +16042,13 @@
       },
       {
         "en": "crash consistency",
-        "ar": "الاتساق بعد الانهيار",
+        "ar": "اتساق بعد الانهيار",
         "firstPage": "file-journaling--index",
         "firstSection": "42"
       },
       {
         "en": "critical section",
-        "ar": "القسم الحرج",
+        "ar": "قسم حرج",
         "firstPage": "threads-intro--index",
         "firstSection": "26.6"
       },
@@ -16060,7 +16060,7 @@
       },
       {
         "en": "cryptography",
-        "ar": "التعمية",
+        "ar": "تعمية",
         "firstPage": "security-crypto--index",
         "firstSection": "56"
       },
@@ -16072,7 +16072,7 @@
       },
       {
         "en": "data",
-        "ar": "البيانات",
+        "ar": "بيانات",
         "firstPage": "intro--index",
         "firstSection": "2.2"
       },
@@ -16102,7 +16102,7 @@
       },
       {
         "en": "deadlock",
-        "ar": "الجمود",
+        "ar": "جمود",
         "firstPage": "threads-sema--index",
         "firstSection": "31.4"
       },
@@ -16114,7 +16114,7 @@
       },
       {
         "en": "debugging",
-        "ar": "التنقيح",
+        "ar": "تنقيح",
         "firstPage": "lab-tutorial--index",
         "firstSection": "F.7"
       },
@@ -16144,7 +16144,7 @@
       },
       {
         "en": "direct execution",
-        "ar": "التنفيذ المباشر",
+        "ar": "تنفيذ مباشر",
         "firstPage": "cpu-mechanisms--index",
         "firstSection": "6.1"
       },
@@ -16156,13 +16156,13 @@
       },
       {
         "en": "discretionary access control",
-        "ar": "التحكّم التقديري في الوصول",
+        "ar": "تحكّم تقديري في الوصول",
         "firstPage": "security-access--index",
         "firstSection": "55.5"
       },
       {
         "en": "disk",
-        "ar": "القرص",
+        "ar": "قرص",
         "firstPage": "intro--index",
         "firstSection": "2"
       },
@@ -16174,7 +16174,7 @@
       },
       {
         "en": "disks",
-        "ar": "الأقراص",
+        "ar": "أقراص",
         "firstPage": "dialogue-threeeasy--index",
         "firstSection": "chapter 1 dialogue"
       },
@@ -16192,7 +16192,7 @@
       },
       {
         "en": "DMA",
-        "ar": "الوصول المباشر إلى الذاكرة",
+        "ar": "وصول مباشر إلى الذاكرة",
         "firstPage": "file-devices--index",
         "firstSection": "36.5"
       },
@@ -16228,13 +16228,13 @@
       },
       {
         "en": "event-based concurrency",
-        "ar": "التزامن القائم على الأحداث",
+        "ar": "تزامن قائم على الأحداث",
         "firstPage": "threads-events--index",
         "firstSection": "33"
       },
       {
         "en": "exception",
-        "ar": "الاستثناء",
+        "ar": "استثناء",
         "firstPage": "cpu-mechanisms--index",
         "firstSection": "6.2"
       },
@@ -16264,13 +16264,13 @@
       },
       {
         "en": "external fragmentation",
-        "ar": "التجزئة الخارجية",
+        "ar": "تجزئة خارجية",
         "firstPage": "vm-freespace--index",
         "firstSection": "17"
       },
       {
         "en": "fairness",
-        "ar": "العدالة",
+        "ar": "عدالة",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.2"
       },
@@ -16294,13 +16294,13 @@
       },
       {
         "en": "fetch-and-add",
-        "ar": "الجلب والجمع",
+        "ar": "جلب وجمع",
         "firstPage": "threads-locks--index",
         "firstSection": "28.11"
       },
       {
         "en": "FIFO",
-        "ar": "الوارد أولًا يخرج أولًا",
+        "ar": "وارد أولًا يخرج أولًا",
         "firstPage": "vm-beyondphys-policy--index",
         "firstSection": "22.3"
       },
@@ -16354,13 +16354,13 @@
       },
       {
         "en": "first fit",
-        "ar": "الملاءمة الأولى",
+        "ar": "ملاءمة أولى",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.3"
       },
       {
         "en": "flash",
-        "ar": "الوميض",
+        "ar": "وميض",
         "firstPage": "file-ssd--index",
         "firstSection": "44"
       },
@@ -16384,7 +16384,7 @@
       },
       {
         "en": "fragmentation",
-        "ar": "التجزئة",
+        "ar": "تجزئة",
         "firstPage": "file-ffs--index",
         "firstSection": "41.1"
       },
@@ -16396,7 +16396,7 @@
       },
       {
         "en": "free list",
-        "ar": "القائمة الحرة",
+        "ar": "قائمة حرة",
         "firstPage": "vm-mechanism--index",
         "firstSection": "15.4"
       },
@@ -16426,7 +16426,7 @@
       },
       {
         "en": "hard disk",
-        "ar": "القرص الصلب",
+        "ar": "قرص صلب",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
@@ -16438,7 +16438,7 @@
       },
       {
         "en": "hardware",
-        "ar": "العتاد",
+        "ar": "عتاد",
         "firstPage": "intro--index",
         "firstSection": "2.1"
       },
@@ -16462,7 +16462,7 @@
       },
       {
         "en": "hypervisor",
-        "ar": "المراقب الفائق",
+        "ar": "مراقب فائق",
         "firstPage": "vmm-intro--index",
         "firstSection": "B.1"
       },
@@ -16528,13 +16528,13 @@
       },
       {
         "en": "interludes",
-        "ar": "الاستراحات",
+        "ar": "استراحات",
         "firstPage": "cpu-api--index",
         "firstSection": "5"
       },
       {
         "en": "internal fragmentation",
-        "ar": "التجزئة الداخلية",
+        "ar": "تجزئة داخلية",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.1"
       },
@@ -16552,7 +16552,7 @@
       },
       {
         "en": "interrupts",
-        "ar": "المقاطعات",
+        "ar": "مقاطعات",
         "firstPage": "intro--index",
         "firstSection": "2.6"
       },
@@ -16564,19 +16564,19 @@
       },
       {
         "en": "isolation",
-        "ar": "العزل",
+        "ar": "عزل",
         "firstPage": "intro--index",
         "firstSection": "2.5"
       },
       {
         "en": "join",
-        "ar": "الضم",
+        "ar": "ضم",
         "firstPage": "threads-api--index",
         "firstSection": "27.2"
       },
       {
         "en": "journaling",
-        "ar": "السجلّات",
+        "ar": "سجلّات",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
@@ -16648,7 +16648,7 @@
       },
       {
         "en": "limited direct execution",
-        "ar": "التنفيذ المباشر المحدود",
+        "ar": "تنفيذ مباشر محدود",
         "firstPage": "cpu-mechanisms--index",
         "firstSection": "6.1"
       },
@@ -16660,7 +16660,7 @@
       },
       {
         "en": "linker",
-        "ar": "الرابط",
+        "ar": "رابط",
         "firstPage": "lab-tutorial--index",
         "firstSection": "F.4"
       },
@@ -16672,7 +16672,7 @@
       },
       {
         "en": "load-linked",
-        "ar": "التحميل المرتبط",
+        "ar": "تحميل مرتبط",
         "firstPage": "threads-locks--index",
         "firstSection": "28.10"
       },
@@ -16684,7 +16684,7 @@
       },
       {
         "en": "local variables",
-        "ar": "المتغيّرات المحلية",
+        "ar": "متغيّرات محلية",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.1"
       },
@@ -16714,13 +16714,13 @@
       },
       {
         "en": "lottery scheduling",
-        "ar": "الجدولة بالقرعة",
+        "ar": "جدولة بالقرعة",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9"
       },
       {
         "en": "LRU",
-        "ar": "الأقل استخدامًا مؤخرًا",
+        "ar": "أقل استخدامًا مؤخرًا",
         "firstPage": "vm-beyondphys-policy--index",
         "firstSection": "22.5"
       },
@@ -16732,19 +16732,19 @@
       },
       {
         "en": "mandatory access control",
-        "ar": "التحكّم الإلزامي في الوصول",
+        "ar": "تحكّم إلزامي في الوصول",
         "firstPage": "security-access--index",
         "firstSection": "55.5"
       },
       {
         "en": "mechanisms",
-        "ar": "الآليات",
+        "ar": "آليات",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
       {
         "en": "memory",
-        "ar": "الذاكرة",
+        "ar": "ذاكرة",
         "firstPage": "intro--index",
         "firstSection": "2"
       },
@@ -16768,7 +16768,7 @@
       },
       {
         "en": "memory-mapping",
-        "ar": "المقابلة إلى الذاكرة",
+        "ar": "مقابلة إلى الذاكرة",
         "firstPage": "vm-complete--index",
         "firstSection": "23.2"
       },
@@ -16786,13 +16786,13 @@
       },
       {
         "en": "metric",
-        "ar": "المقياس",
+        "ar": "مقياس",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.2"
       },
       {
         "en": "mirroring",
-        "ar": "النسخ المعكوس",
+        "ar": "نسخ معكوس",
         "firstPage": "file-raid--index",
         "firstSection": "38.5"
       },
@@ -16810,13 +16810,13 @@
       },
       {
         "en": "monitor",
-        "ar": "المراقب",
+        "ar": "مراقب",
         "firstPage": "threads-monitors--index",
         "firstSection": "D"
       },
       {
         "en": "mount",
-        "ar": "التركيب",
+        "ar": "تركيب",
         "firstPage": "file-intro--index",
         "firstSection": "39.17"
       },
@@ -16853,13 +16853,13 @@
       },
       {
         "en": "multiprocessor scheduling",
-        "ar": "الجدولة على معالجات متعددة",
+        "ar": "جدولة على معالجات متعددة",
         "firstPage": "cpu-sched-multi--index",
         "firstSection": "10"
       },
       {
         "en": "multiprocessors",
-        "ar": "المعالجات المتعدّدة",
+        "ar": "معالجات متعدّدة",
         "firstPage": "cpu-mechanisms--index",
         "firstSection": "6.4"
       },
@@ -16871,7 +16871,7 @@
       },
       {
         "en": "mutual exclusion",
-        "ar": "الاستبعاد المتبادل",
+        "ar": "استبعاد متبادل",
         "firstPage": "threads-intro--index",
         "firstSection": "26.6"
       },
@@ -16883,31 +16883,31 @@
       },
       {
         "en": "next fit",
-        "ar": "الملاءمة التالية",
+        "ar": "ملاءمة تالية",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.3"
       },
       {
         "en": "niceness",
-        "ar": "اللطف",
+        "ar": "لطف",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.7"
       },
       {
         "en": "non-determinism",
-        "ar": "اللاحتمية",
+        "ar": "لاحتمية",
         "firstPage": "cpu-api--index",
         "firstSection": "5.1"
       },
       {
         "en": "non-preemptive",
-        "ar": "غير الاستباقية",
+        "ar": "غير استباقية",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.4"
       },
       {
         "en": "object-oriented programming",
-        "ar": "البرمجة كائنية التوجّه",
+        "ar": "برمجة كائنية التوجّه",
         "firstPage": "threads-monitors--index",
         "firstSection": "D"
       },
@@ -16943,7 +16943,7 @@
       },
       {
         "en": "oracle",
-        "ar": "العرّاف",
+        "ar": "عرّاف",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.9"
       },
@@ -16955,13 +16955,13 @@
       },
       {
         "en": "overheads",
-        "ar": "النفقات العامة",
+        "ar": "نفقات عامة",
         "firstPage": "intro--index",
         "firstSection": "2.5"
       },
       {
         "en": "overlap",
-        "ar": "التداخل",
+        "ar": "تداخل",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.7"
       },
@@ -16973,7 +16973,7 @@
       },
       {
         "en": "page cache",
-        "ar": "المخزن المؤقت للصفحات",
+        "ar": "مخزن مؤقت للصفحات",
         "firstPage": "vm-complete--index",
         "firstSection": "23.2"
       },
@@ -17033,25 +17033,25 @@
       },
       {
         "en": "paging",
-        "ar": "الترقيم الصفحي",
+        "ar": "ترقيم صفحي",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.3"
       },
       {
         "en": "para-virtualization",
-        "ar": "الافتراضية الجزئية",
+        "ar": "افتراضية جزئية",
         "firstPage": "vmm-intro--index",
         "firstSection": "B.4"
       },
       {
         "en": "parent",
-        "ar": "الأب",
+        "ar": "أب",
         "firstPage": "cpu-api--index",
         "firstSection": "5.1"
       },
       {
         "en": "parity",
-        "ar": "التكافؤ",
+        "ar": "تكافؤ",
         "firstPage": "file-raid--index",
         "firstSection": "38.6"
       },
@@ -17063,13 +17063,13 @@
       },
       {
         "en": "performance",
-        "ar": "الأداء",
+        "ar": "أداء",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.2"
       },
       {
         "en": "persistence",
-        "ar": "الاستمرارية",
+        "ar": "استمرارية",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -17081,7 +17081,7 @@
       },
       {
         "en": "personal computer",
-        "ar": "الحاسوب الشخصي",
+        "ar": "حاسوب شخصي",
         "firstPage": "intro--index",
         "firstSection": "2.6"
       },
@@ -17105,7 +17105,7 @@
       },
       {
         "en": "physical memory",
-        "ar": "الذاكرة المادية",
+        "ar": "ذاكرة مادية",
         "firstPage": "intro--index",
         "firstSection": "2.2"
       },
@@ -17135,7 +17135,7 @@
       },
       {
         "en": "policies",
-        "ar": "السياسات",
+        "ar": "سياسات",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -17147,19 +17147,19 @@
       },
       {
         "en": "polling",
-        "ar": "الاستقصاء",
+        "ar": "استقصاء",
         "firstPage": "file-devices--index",
         "firstSection": "36.3"
       },
       {
         "en": "preemptive",
-        "ar": "الاستباقية",
+        "ar": "استباقية",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.4"
       },
       {
         "en": "premature optimization",
-        "ar": "التحسين المبكر",
+        "ar": "تحسين مبكر",
         "firstPage": "threads-locks-usage--index",
         "firstSection": "29.5"
       },
@@ -17171,7 +17171,7 @@
       },
       {
         "en": "priority",
-        "ar": "الأولوية",
+        "ar": "أولوية",
         "firstPage": "cpu-sched-mlfq--index",
         "firstSection": "8.1"
       },
@@ -17207,7 +17207,7 @@
       },
       {
         "en": "process",
-        "ar": "العملية",
+        "ar": "عملية",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -17249,7 +17249,7 @@
       },
       {
         "en": "producer/consumer",
-        "ar": "المنتج/المستهلك",
+        "ar": "منتج/مستهلك",
         "firstPage": "threads-cv--index",
         "firstSection": "30.2"
       },
@@ -17267,19 +17267,19 @@
       },
       {
         "en": "programmed I/O (PIO)",
-        "ar": "الإدخال/الإخراج المبرمج",
+        "ar": "إدخال/إخراج مبرمج",
         "firstPage": "file-devices--index",
         "firstSection": "36.5"
       },
       {
         "en": "proportional share",
-        "ar": "الحصة التناسبية",
+        "ar": "حصة تناسبية",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9"
       },
       {
         "en": "protection",
-        "ar": "الحماية",
+        "ar": "حماية",
         "firstPage": "intro--index",
         "firstSection": "2.5"
       },
@@ -17291,13 +17291,13 @@
       },
       {
         "en": "public key cryptography",
-        "ar": "التعمية بالمفتاح العام",
+        "ar": "تعمية بالمفتاح العام",
         "firstPage": "security-crypto--index",
         "firstSection": "56.3"
       },
       {
         "en": "queue",
-        "ar": "الطابور",
+        "ar": "طابور",
         "firstPage": "cpu-sched-mlfq--index",
         "firstSection": "8.1"
       },
@@ -17309,7 +17309,7 @@
       },
       {
         "en": "RAID",
-        "ar": "المصفوفة المتكرّرة من الأقراص الرخيصة",
+        "ar": "مصفوفة متكرّرة من الأقراص الرخيصة",
         "firstPage": "file-raid--index",
         "firstSection": "38"
       },
@@ -17339,7 +17339,7 @@
       },
       {
         "en": "red-black tree",
-        "ar": "الشجرة الحمراء-السوداء",
+        "ar": "شجرة حمراء-سوداء",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.7"
       },
@@ -17363,13 +17363,13 @@
       },
       {
         "en": "registers",
-        "ar": "السجلات",
+        "ar": "سجلات",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.1"
       },
       {
         "en": "reliability",
-        "ar": "الموثوقية",
+        "ar": "موثوقية",
         "firstPage": "intro--index",
         "firstSection": "2.5"
       },
@@ -17417,13 +17417,13 @@
       },
       {
         "en": "return-from-trap",
-        "ar": "العودة من الفخّ",
+        "ar": "عودة من الفخّ",
         "firstPage": "cpu-mechanisms--index",
         "firstSection": "6.2"
       },
       {
         "en": "root",
-        "ar": "الجذر",
+        "ar": "جذر",
         "firstPage": "cpu-api--index",
         "firstSection": "5.6"
       },
@@ -17435,7 +17435,7 @@
       },
       {
         "en": "round robin",
-        "ar": "الجولة المستديرة",
+        "ar": "جولة مستديرة",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.7"
       },
@@ -17459,7 +17459,7 @@
       },
       {
         "en": "scalable counting",
-        "ar": "العدّ المتوسّع",
+        "ar": "عدّ متوسّع",
         "firstPage": "threads-locks-usage--index",
         "firstSection": "29.1"
       },
@@ -17471,7 +17471,7 @@
       },
       {
         "en": "scheduling",
-        "ar": "الجدولة",
+        "ar": "جدولة",
         "firstPage": "intro--index",
         "firstSection": "2.6"
       },
@@ -17483,7 +17483,7 @@
       },
       {
         "en": "scrubbing",
-        "ar": "الكشط",
+        "ar": "كشط",
         "firstPage": "file-integrity--index",
         "firstSection": "45.7"
       },
@@ -17525,7 +17525,7 @@
       },
       {
         "en": "segmentation",
-        "ar": "التقطيع",
+        "ar": "تقطيع",
         "firstPage": "vm-segmentation--index",
         "firstSection": "16"
       },
@@ -17549,7 +17549,7 @@
       },
       {
         "en": "semaphores",
-        "ar": "الإشارات",
+        "ar": "إشارات",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -17561,7 +17561,7 @@
       },
       {
         "en": "signal",
-        "ar": "الإشارة",
+        "ar": "إشارة",
         "firstPage": "threads-cv--index",
         "firstSection": "30.1"
       },
@@ -17579,7 +17579,7 @@
       },
       {
         "en": "single sign-on",
-        "ar": "الدخول الموحّد",
+        "ar": "دخول موحّد",
         "firstPage": "security-distributed--index",
         "firstSection": "57.7"
       },
@@ -17597,13 +17597,13 @@
       },
       {
         "en": "space sharing",
-        "ar": "المشاركة المكانية",
+        "ar": "مشاركة مكانية",
         "firstPage": "cpu-intro--index",
         "firstSection": "4"
       },
       {
         "en": "spatial locality",
-        "ar": "المحلية المكانية",
+        "ar": "محلية مكانية",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.2"
       },
@@ -17615,7 +17615,7 @@
       },
       {
         "en": "splitting",
-        "ar": "التقسيم",
+        "ar": "تقسيم",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.2"
       },
@@ -17627,7 +17627,7 @@
       },
       {
         "en": "stack",
-        "ar": "المكدّس",
+        "ar": "مكدّس",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.1"
       },
@@ -17651,13 +17651,13 @@
       },
       {
         "en": "standard output",
-        "ar": "المخرج القياسي",
+        "ar": "مخرج قياسي",
         "firstPage": "cpu-api--index",
         "firstSection": "5.4"
       },
       {
         "en": "starvation",
-        "ar": "التجويع",
+        "ar": "تجويع",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.7"
       },
@@ -17675,19 +17675,19 @@
       },
       {
         "en": "store-conditional",
-        "ar": "التخزين الشرطي",
+        "ar": "تخزين شرطي",
         "firstPage": "threads-locks--index",
         "firstSection": "28.10"
       },
       {
         "en": "stride scheduling",
-        "ar": "الجدولة بالخطوة",
+        "ar": "جدولة بالخطوة",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.6"
       },
       {
         "en": "striping",
-        "ar": "التخطيط",
+        "ar": "تخطيط",
         "firstPage": "file-raid--index",
         "firstSection": "38.4"
       },
@@ -17699,13 +17699,13 @@
       },
       {
         "en": "superblock",
-        "ar": "الكتلة العليا",
+        "ar": "كتلة عليا",
         "firstPage": "file-implementation--index",
         "firstSection": "40.2"
       },
       {
         "en": "superuser",
-        "ar": "المستخدم الخارق",
+        "ar": "مستخدم خارق",
         "firstPage": "cpu-api--index",
         "firstSection": "5.6"
       },
@@ -17717,7 +17717,7 @@
       },
       {
         "en": "swapping",
-        "ar": "التبديل",
+        "ar": "تبديل",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.3"
       },
@@ -17729,7 +17729,7 @@
       },
       {
         "en": "synchronization",
-        "ar": "التزامن",
+        "ar": "تزامن",
         "firstPage": "cpu-sched-multi--index",
         "firstSection": "10.2"
       },
@@ -17741,19 +17741,19 @@
       },
       {
         "en": "temporal locality",
-        "ar": "المحلية الزمنية",
+        "ar": "محلية زمنية",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19.2"
       },
       {
         "en": "test-and-set",
-        "ar": "الاختبار والضبط",
+        "ar": "اختبار وضبط",
         "firstPage": "threads-locks--index",
         "firstSection": "28.7"
       },
       {
         "en": "thrashing",
-        "ar": "التراجع",
+        "ar": "تراجع",
         "firstPage": "vm-beyondphys-policy--index",
         "firstSection": "22.11"
       },
@@ -17795,19 +17795,19 @@
       },
       {
         "en": "threads",
-        "ar": "الخيوط",
+        "ar": "خيوط",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
       {
         "en": "thundering herd",
-        "ar": "القطيع الهادر",
+        "ar": "قطيع هادر",
         "firstPage": "threads-monitors--index",
         "firstSection": "D.6"
       },
       {
         "en": "ticket",
-        "ar": "التذكرة",
+        "ar": "تذكرة",
         "firstPage": "cpu-sched-lottery--index",
         "firstSection": "9.1"
       },
@@ -17831,7 +17831,7 @@
       },
       {
         "en": "time sharing",
-        "ar": "المشاركة الزمنية",
+        "ar": "مشاركة زمنية",
         "firstPage": "cpu-intro--index",
         "firstSection": "4"
       },
@@ -17849,7 +17849,7 @@
       },
       {
         "en": "timeout",
-        "ar": "المهلة",
+        "ar": "مهلة",
         "firstPage": "dist-intro--index",
         "firstSection": "48.3"
       },
@@ -17933,7 +17933,7 @@
       },
       {
         "en": "traps",
-        "ar": "الفخاخ",
+        "ar": "فخاخ",
         "firstPage": "cpu-dialogue--index",
         "firstSection": "11"
       },
@@ -17957,7 +17957,7 @@
       },
       {
         "en": "user",
-        "ar": "المستخدم",
+        "ar": "مستخدم",
         "firstPage": "cpu-api--index",
         "firstSection": "5.5"
       },
@@ -17969,7 +17969,7 @@
       },
       {
         "en": "utilization",
-        "ar": "الاستغلال",
+        "ar": "استغلال",
         "firstPage": "cpu-sched--index",
         "firstSection": "7.7"
       },
@@ -17981,7 +17981,7 @@
       },
       {
         "en": "virtual CPUs",
-        "ar": "المعالجات الافتراضية",
+        "ar": "معالجات افتراضية",
         "firstPage": "intro--index",
         "firstSection": "2.1"
       },
@@ -18005,7 +18005,7 @@
       },
       {
         "en": "virtual memory",
-        "ar": "الذاكرة الافتراضية",
+        "ar": "ذاكرة افتراضية",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -18035,13 +18035,13 @@
       },
       {
         "en": "virtualization",
-        "ar": "الافتراضية",
+        "ar": "افتراضية",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
       {
         "en": "weakest link",
-        "ar": "الحلقة الأضعف",
+        "ar": "حلقة أضعف",
         "firstPage": "security-intro--index",
         "firstSection": "53.5"
       },
@@ -18071,13 +18071,13 @@
       },
       {
         "en": "worst fit",
-        "ar": "الملاءمة الأسوأ",
+        "ar": "ملاءمة أسوأ",
         "firstPage": "vm-freespace--index",
         "firstSection": "17.3"
       },
       {
         "en": "write-ahead logging",
-        "ar": "التسجيل المسبق للكتابة",
+        "ar": "تسجيل مسبق للكتابة",
         "firstPage": "file-journaling--index",
         "firstSection": "42.3"
       }
@@ -18086,7 +18086,7 @@
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "Ackermann function",
@@ -18096,7 +18096,7 @@
       },
       {
         "en": "applicative-order evaluation",
-        "ar": "التقييم بالترتيب التطبيقيّ",
+        "ar": "تقييم بالترتيب التطبيقيّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.5"
       },
@@ -18108,25 +18108,25 @@
       },
       {
         "en": "arguments",
-        "ar": "المعطيات",
+        "ar": "معطيات",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
       {
         "en": "block structure",
-        "ar": "البنية الكتليّة",
+        "ar": "بنية كتليّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
       {
         "en": "broken heart",
-        "ar": "القلب المكسور",
+        "ar": "قلب مكسور",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
       {
         "en": "bugs",
-        "ar": "العلل",
+        "ar": "علل",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18138,7 +18138,7 @@
       },
       {
         "en": "clauses",
-        "ar": "بنودًا",
+        "ar": "بنود",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.6"
       },
@@ -18150,7 +18150,7 @@
       },
       {
         "en": "combinations",
-        "ar": "التركيبات",
+        "ar": "تركيبات",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
@@ -18162,7 +18162,7 @@
       },
       {
         "en": "compound procedure",
-        "ar": "إجراءٌ مركّب",
+        "ar": "إجراء مركّب",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.4"
       },
@@ -18174,7 +18174,7 @@
       },
       {
         "en": "computational process",
-        "ar": "العمليّة الحسابيّة",
+        "ar": "عمليّة حسابيّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18186,13 +18186,13 @@
       },
       {
         "en": "cube roots",
-        "ar": "الجذور التكعيبيّة",
+        "ar": "جذور تكعيبيّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.7"
       },
       {
         "en": "data",
-        "ar": "البيانات",
+        "ar": "بيانات",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18204,13 +18204,13 @@
       },
       {
         "en": "declarative knowledge",
-        "ar": "المعرفة الإعلانيّة",
+        "ar": "معرفة إعلانيّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.7"
       },
       {
         "en": "deferred operations",
-        "ar": "العمليّات المؤجَّلة",
+        "ar": "عمليّات مؤجَّلة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.1"
       },
@@ -18222,7 +18222,7 @@
       },
       {
         "en": "degenerate cases",
-        "ar": "الحالات المنحطّة",
+        "ar": "حالات منحطّة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.2"
       },
@@ -18240,7 +18240,7 @@
       },
       {
         "en": "environment",
-        "ar": "البيئة",
+        "ar": "بيئة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
       },
@@ -18264,7 +18264,7 @@
       },
       {
         "en": "expression",
-        "ar": "تعبيرًا",
+        "ar": "تعبير",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
@@ -18282,31 +18282,31 @@
       },
       {
         "en": "Fermat's Little Theorem",
-        "ar": "المبرهنة الصغرى لفيرما",
+        "ar": "مبرهنة صغرى لفيرما",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.6"
       },
       {
         "en": "free list",
-        "ar": "قائمةٍ حرّة",
+        "ar": "قائمة حرّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
       {
         "en": "glitches",
-        "ar": "الخلل",
+        "ar": "خلل",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
       {
         "en": "global environment",
-        "ar": "البيئة العامّة",
+        "ar": "بيئة عامّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
       },
       {
         "en": "greatest common divisor",
-        "ar": "القاسم المشترك الأكبر، GCD",
+        "ar": "قاسم مشترك أكبر، GCD",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.5"
       },
@@ -18318,13 +18318,13 @@
       },
       {
         "en": "imperative knowledge",
-        "ar": "المعرفة الأمرة",
+        "ar": "معرفة أمرة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.7"
       },
       {
         "en": "input",
-        "ar": "مدخلًا",
+        "ar": "مدخل",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.2"
       },
@@ -18336,7 +18336,7 @@
       },
       {
         "en": "interpreter",
-        "ar": "المفسّر",
+        "ar": "مفسّر",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18348,7 +18348,7 @@
       },
       {
         "en": "lexical scoping",
-        "ar": "النطاق المعجميّ",
+        "ar": "نطاق معجميّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
@@ -18372,7 +18372,7 @@
       },
       {
         "en": "mark-sweep",
-        "ar": "الكي والمسح",
+        "ar": "كي ومسح",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
@@ -18390,7 +18390,7 @@
       },
       {
         "en": "memory",
-        "ar": "الذاكرة",
+        "ar": "ذاكرة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.1"
       },
@@ -18414,25 +18414,25 @@
       },
       {
         "en": "nodes",
-        "ar": "العُقد",
+        "ar": "عُقد",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.2"
       },
       {
         "en": "normal-order evaluation",
-        "ar": "التقييم بالترتيب الاعتياديّ",
+        "ar": "تقييم بالترتيب الاعتياديّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.5"
       },
       {
         "en": "operands",
-        "ar": "العوامل",
+        "ar": "عوامل",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
       {
         "en": "operator",
-        "ar": "المشغّل",
+        "ar": "مشغّل",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
@@ -18444,7 +18444,7 @@
       },
       {
         "en": "parameter",
-        "ar": "مُعاملًا",
+        "ar": "مُعامل",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.3"
       },
@@ -18462,19 +18462,19 @@
       },
       {
         "en": "prefix form",
-        "ar": "صيغةٍ سابقة",
+        "ar": "صيغة سابقة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.6"
       },
       {
         "en": "prefix notation",
-        "ar": "الترميز البادئ",
+        "ar": "ترميز بادئ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
       {
         "en": "pretty-printing",
-        "ar": "الطبع الأنيق",
+        "ar": "طبع أنيق",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
       },
@@ -18486,7 +18486,7 @@
       },
       {
         "en": "prime numbers",
-        "ar": "الأعداد الأوّليّة",
+        "ar": "أعداد أوّليّة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.6"
       },
@@ -18498,7 +18498,7 @@
       },
       {
         "en": "primitive expressions",
-        "ar": "التعابير الأوّليّة",
+        "ar": "تعابير أوّليّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18510,19 +18510,19 @@
       },
       {
         "en": "primitive procedure",
-        "ar": "procedure الأوّليّ",
+        "ar": "procedure أوّليّ",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.4"
       },
       {
         "en": "probabilistic algorithms",
-        "ar": "الخوارزميات الاحتماليّة",
+        "ar": "خوارزميات احتماليّة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.6"
       },
       {
         "en": "procedural abstraction",
-        "ar": "تجريدًا إجرائيًّا",
+        "ar": "تجريد إجرائي",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
@@ -18534,7 +18534,7 @@
       },
       {
         "en": "procedures",
-        "ar": "الإجراءات",
+        "ar": "إجراءات",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18546,7 +18546,7 @@
       },
       {
         "en": "program",
-        "ar": "البرنامج",
+        "ar": "برنامج",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
       },
@@ -18612,7 +18612,7 @@
       },
       {
         "en": "special forms",
-        "ar": "الصيغ الخاصّة",
+        "ar": "صيغ خاصّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.3"
       },
@@ -18642,7 +18642,7 @@
       },
       {
         "en": "successive squaring",
-        "ar": "التربيع المتكرّر",
+        "ar": "تربيع متكرّر",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.4"
       },
@@ -18654,13 +18654,13 @@
       },
       {
         "en": "tagged architectures",
-        "ar": "ذات بنيةٍ موسومة",
+        "ar": "ذات بنية موسومة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
       {
         "en": "tail recursion",
-        "ar": "التعاود الذَّيْليّ",
+        "ar": "تعاود ذَيْليّ",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.1"
       },
@@ -18672,7 +18672,7 @@
       },
       {
         "en": "time and space",
-        "ar": "الزمن والمساحة",
+        "ar": "زمن ومساحة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2"
       },
@@ -18684,13 +18684,13 @@
       },
       {
         "en": "tree accumulation",
-        "ar": "التراكم الشجريّ",
+        "ar": "تراكم شجريّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.3"
       },
       {
         "en": "tree recursion",
-        "ar": "التعاود الشجريّ",
+        "ar": "تعاود شجريّ",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.2"
       },
@@ -18714,7 +18714,7 @@
       },
       {
         "en": "variables",
-        "ar": "المتغيّرات",
+        "ar": "متغيّرات",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2.1"
       }
@@ -18723,7 +18723,7 @@
   "use-the-index-luke": {
     "course": "use-the-index-luke",
     "source": "Use The Index, Luke! by Markus Winand",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
       {
         "en": "access predicate",
@@ -18751,7 +18751,7 @@
       },
       {
         "en": "anti-patterns",
-        "ar": "أنماطاً مضادة شائعة",
+        "ar": "أنماط مضادة شائعة",
         "firstPage": "sql-where-clause",
         "firstSection": "2"
       },
@@ -18781,13 +18781,13 @@
       },
       {
         "en": "bind peeking",
-        "ar": "التطلّع إلى معاملات الربط",
+        "ar": "تطلّع إلى معاملات الربط",
         "firstPage": "sql-where-clause-obfuscation-smart-logic",
         "firstSection": "2.7.4"
       },
       {
         "en": "bitmap index",
-        "ar": "الفهرس النقطي",
+        "ar": "فهرس نقطي",
         "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
         "firstSection": "2.4.3"
       },
@@ -18805,13 +18805,13 @@
       },
       {
         "en": "cluster",
-        "ar": "التجميع",
+        "ar": "تجميع",
         "firstPage": "sql-clustering",
         "firstSection": "5"
       },
       {
         "en": "clustered index",
-        "ar": "الفهرس العنقودي",
+        "ar": "فهرس عنقودي",
         "firstPage": "sql-clustering-index-organized-clustered-index",
         "firstSection": "5.3"
       },
@@ -18841,7 +18841,7 @@
       },
       {
         "en": "collations",
-        "ar": "الترتيبات المحرّفية",
+        "ar": "ترتيبات محرّفية",
         "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
         "firstSection": "2.4.2"
       },
@@ -18859,31 +18859,31 @@
       },
       {
         "en": "compiler",
-        "ar": "المترجم",
+        "ar": "مترجم",
         "firstPage": "sql-where-clause-bind-parameters",
         "firstSection": "2.3"
       },
       {
         "en": "compiling",
-        "ar": "الترجمة",
+        "ar": "ترجمة",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
         "firstSection": "2.1.3"
       },
       {
         "en": "computed columns",
-        "ar": "الأعمدة المحسوبة",
+        "ar": "أعمدة محسوبة",
         "firstPage": "sql-where-clause-functions",
         "firstSection": "2.2"
       },
       {
         "en": "concatenated index",
-        "ar": "فهرساً مُسلسلاً",
+        "ar": "فهرس مُسلسل",
         "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
         "firstSection": "2.1.2"
       },
       {
         "en": "concatenated indexes",
-        "ar": "الفهارس المُسلسلة",
+        "ar": "فهارس مُسلسلة",
         "firstPage": "sql-where-clause-the-equals-operator",
         "firstSection": "2.1"
       },
@@ -18895,7 +18895,7 @@
       },
       {
         "en": "constant expressions",
-        "ar": "التعبيرات الثابتة",
+        "ar": "تعبيرات ثابتة",
         "firstPage": "sql-where-clause-null-not-null-constraint",
         "firstSection": "2.6.2"
       },
@@ -18907,7 +18907,7 @@
       },
       {
         "en": "cost-based optimizers",
-        "ar": "المُحسِّنات القائمة على التكلفة، CBO",
+        "ar": "مُحسِّنات قائمة على التكلفة، CBO",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
         "firstSection": "2.1.3"
       },
@@ -18967,13 +18967,13 @@
       },
       {
         "en": "deferrable constraints",
-        "ar": "القيود القابلة للتأجيل",
+        "ar": "قيود قابلة للتأجيل",
         "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
         "firstSection": "2.1.1"
       },
       {
         "en": "degenerated index",
-        "ar": "الفهرس المتدهور",
+        "ar": "فهرس متدهور",
         "firstPage": "sql-anatomy-slow-indexes",
         "firstSection": "1.3"
       },
@@ -18991,7 +18991,7 @@
       },
       {
         "en": "deterministic functions",
-        "ar": "الدوال الحتمية",
+        "ar": "دوال حتمية",
         "firstPage": "sql-where-clause-partial-and-filtered-indexes",
         "firstSection": "2.5"
       },
@@ -19015,7 +19015,7 @@
       },
       {
         "en": "dynamic SQL",
-        "ar": "SQL الديناميكي",
+        "ar": "SQL ديناميكي",
         "firstPage": "sql-where-clause-obfuscation-smart-logic",
         "firstSection": "2.7.4"
       },
@@ -19027,7 +19027,7 @@
       },
       {
         "en": "empty string",
-        "ar": "السلسلة الفارغة",
+        "ar": "سلسلة فارغة",
         "firstPage": "sql-where-clause-null",
         "firstSection": "2.6"
       },
@@ -19039,7 +19039,7 @@
       },
       {
         "en": "eventual consistency",
-        "ar": "الاتساق النهائي",
+        "ar": "اتساق نهائي",
         "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
         "firstSection": "3.3"
       },
@@ -19087,7 +19087,7 @@
       },
       {
         "en": "filtered",
-        "ar": "المُرشَّحة",
+        "ar": "مُرشَّحة",
         "firstPage": "sql-where-clause-partial-and-filtered-indexes",
         "firstSection": "2.5"
       },
@@ -19099,7 +19099,7 @@
       },
       {
         "en": "full outer join",
-        "ar": "الربط الخارجي الكامل",
+        "ar": "ربط خارجي كامل",
         "firstPage": "sql-join-sort-merge-join",
         "firstSection": "4.3"
       },
@@ -19111,31 +19111,31 @@
       },
       {
         "en": "full-text search",
-        "ar": "البحث النصي الكامل",
+        "ar": "بحث نصي كامل",
         "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
         "firstSection": "2.4.2"
       },
       {
         "en": "function based indexes",
-        "ar": "الفهارس القائمة على الدوال",
+        "ar": "فهارس قائمة على الدوال",
         "firstPage": "sql-where-clause-functions",
         "firstSection": "2.2"
       },
       {
         "en": "function-based index",
-        "ar": "فهرساً قائماً على دالة، FBI",
+        "ar": "فهرس قائم على دالة، FBI",
         "firstPage": "sql-where-clause-functions-case-insensitive-search",
         "firstSection": "2.2.1"
       },
       {
         "en": "function-based indexing",
-        "ar": "الفهرسة القائمة على الدوال",
+        "ar": "فهرسة قائمة على الدوال",
         "firstPage": "sql-where-clause-functions-user-defined-functions",
         "firstSection": "2.2.2"
       },
       {
         "en": "generated columns",
-        "ar": "الأعمدة المولّدة",
+        "ar": "أعمدة مولّدة",
         "firstPage": "sql-where-clause-functions",
         "firstSection": "2.2"
       },
@@ -19153,7 +19153,7 @@
       },
       {
         "en": "hash join",
-        "ar": "الربط بالتجزئة",
+        "ar": "ربط بالتجزئة",
         "firstPage": "sql-join-hash-join-partial-objects",
         "firstSection": "4.2"
       },
@@ -19183,7 +19183,7 @@
       },
       {
         "en": "horizontal scalability",
-        "ar": "التوسع الأفقي",
+        "ar": "توسع أفقي",
         "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
         "firstSection": "3.3"
       },
@@ -19195,13 +19195,13 @@
       },
       {
         "en": "independent predicates",
-        "ar": "المُسندات المستقلة",
+        "ar": "مُسندات مستقلة",
         "firstPage": "sql-join-hash-join-partial-objects",
         "firstSection": "4.2"
       },
       {
         "en": "index",
-        "ar": "الفهرس",
+        "ar": "فهرس",
         "firstPage": "sql-anatomy",
         "firstSection": "1"
       },
@@ -19273,13 +19273,13 @@
       },
       {
         "en": "indexed expression",
-        "ar": "التعبير المفهرس",
+        "ar": "تعبير مفهرس",
         "firstPage": "sql-where-clause-null-partial-index",
         "firstSection": "2.6.3"
       },
       {
         "en": "indexing",
-        "ar": "الفهرسة",
+        "ar": "فهرسة",
         "firstPage": "sql-preface",
         "firstSection": "preface"
       },
@@ -19291,7 +19291,7 @@
       },
       {
         "en": "infinite scrolling",
-        "ar": "التمرير اللانهائي",
+        "ar": "تمرير لانهائي",
         "firstPage": "sql-partial-results",
         "firstSection": "7"
       },
@@ -19339,7 +19339,7 @@
       },
       {
         "en": "leaf nodes",
-        "ar": "العقد الورقية",
+        "ar": "عقد ورقية",
         "firstPage": "sql-anatomy-the-leaf-nodes",
         "firstSection": "1.1"
       },
@@ -19357,13 +19357,13 @@
       },
       {
         "en": "multi-column indexes",
-        "ar": "الفهارس متعددة الأعمدة",
+        "ar": "فهارس متعددة الأعمدة",
         "firstPage": "sql-where-clause-searching-for-ranges",
         "firstSection": "2.4"
       },
       {
         "en": "Multiversion concurrency control",
-        "ar": "التحكم بالتزامن متعدد الإصدارات، MVCC",
+        "ar": "تحكم بالتزامن متعدد الإصدارات، MVCC",
         "firstPage": "sql-dml-delete",
         "firstSection": "8.2"
       },
@@ -19375,31 +19375,31 @@
       },
       {
         "en": "nested loops",
-        "ar": "الربط بالحلقات المتداخلة",
+        "ar": "ربط بالحلقات المتداخلة",
         "firstPage": "sql-join-nested-loops-join-n1-problem",
         "firstSection": "4.1"
       },
       {
         "en": "non-key columns",
-        "ar": "الأعمدة غير المفتاحية",
+        "ar": "أعمدة غير مفتاحية",
         "firstPage": "sql-clustering-index-only-scan-covering-index",
         "firstSection": "5.2"
       },
       {
         "en": "numeric strings",
-        "ar": "السلاسل الرقمية",
+        "ar": "سلاسل رقمية",
         "firstPage": "sql-where-clause-obfuscation-numeric-strings",
         "firstSection": "2.7.2"
       },
       {
         "en": "obfuscated conditions",
-        "ar": "الشروط المُعتَّمة",
+        "ar": "شروط مُعتَّمة",
         "firstPage": "sql-where-clause-obfuscation",
         "firstSection": "2.7"
       },
       {
         "en": "obfuscation",
-        "ar": "التشويش",
+        "ar": "تشويش",
         "firstPage": "sql-where-clause-obfuscation-dates",
         "firstSection": "2.7.1"
       },
@@ -19411,13 +19411,13 @@
       },
       {
         "en": "online transaction processing",
-        "ar": "المعالجة المعاملاتية الآنية، OLTP",
+        "ar": "معالجة معاملاتية آنية، OLTP",
         "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
         "firstSection": "2.4.3"
       },
       {
         "en": "optimizer",
-        "ar": "المُحسِّن",
+        "ar": "مُحسِّن",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
         "firstSection": "2.1.3"
       },
@@ -19441,7 +19441,7 @@
       },
       {
         "en": "pagination",
-        "ar": "الترقيم",
+        "ar": "ترقيم",
         "firstPage": "sql-partial-results-window-functions",
         "firstSection": "7.3"
       },
@@ -19453,19 +19453,19 @@
       },
       {
         "en": "parameterized queries",
-        "ar": "الاستعلامات ذات المعاملات",
+        "ar": "استعلامات ذات المعاملات",
         "firstPage": "sql-where-clause-bind-parameters",
         "firstSection": "2.3"
       },
       {
         "en": "parsing",
-        "ar": "التحليل",
+        "ar": "تحليل",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
         "firstSection": "2.1.3"
       },
       {
         "en": "partial",
-        "ar": "الجزئية",
+        "ar": "جزئية",
         "firstPage": "sql-where-clause-partial-and-filtered-indexes",
         "firstSection": "2.5"
       },
@@ -19477,13 +19477,13 @@
       },
       {
         "en": "partial indexes",
-        "ar": "الفهارس الجزئية",
+        "ar": "فهارس جزئية",
         "firstPage": "sql-where-clause-null-partial-index",
         "firstSection": "2.6.3"
       },
       {
         "en": "partial objects",
-        "ar": "الكائنات الجزئية",
+        "ar": "كائنات جزئية",
         "firstPage": "sql-join-hash-join-partial-objects",
         "firstSection": "4.2"
       },
@@ -19495,7 +19495,7 @@
       },
       {
         "en": "pipelining",
-        "ar": "التدفّق",
+        "ar": "تدفّق",
         "firstPage": "sql-join",
         "firstSection": "4"
       },
@@ -19513,7 +19513,7 @@
       },
       {
         "en": "primary key lookup",
-        "ar": "البحث بالمفتاح الأساسي",
+        "ar": "بحث بالمفتاح الأساسي",
         "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
         "firstSection": "2.1.1"
       },
@@ -19549,7 +19549,7 @@
       },
       {
         "en": "redundant indexes",
-        "ar": "الفهارس المكرّرة",
+        "ar": "فهارس مكرّرة",
         "firstPage": "sql-where-clause-functions-over-indexing",
         "firstSection": "2.2.3"
       },
@@ -19561,13 +19561,13 @@
       },
       {
         "en": "reverse scans",
-        "ar": "المسوحات المعاكسة",
+        "ar": "مسوحات معاكسة",
         "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
         "firstSection": "6.2"
       },
       {
         "en": "root and branch nodes",
-        "ar": "العقدة الجذرية والعقد الفرعية",
+        "ar": "عقدة جذرية وعقد فرعية",
         "firstPage": "sql-anatomy-the-tree",
         "firstSection": "1.2"
       },
@@ -19591,7 +19591,7 @@
       },
       {
         "en": "rule-based optimizers",
-        "ar": "المُحسِّنات القائمة على القواعد، RBO",
+        "ar": "مُحسِّنات قائمة على القواعد، RBO",
         "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
         "firstSection": "2.1.3"
       },
@@ -19609,13 +19609,13 @@
       },
       {
         "en": "scale-out",
-        "ar": "التوسع الأفقي",
+        "ar": "توسع أفقي",
         "firstPage": "sql-testing-scalability",
         "firstSection": "3"
       },
       {
         "en": "scale-up",
-        "ar": "التوسع الرأسي",
+        "ar": "توسع رأسي",
         "firstPage": "sql-testing-scalability",
         "firstSection": "3"
       },
@@ -19639,13 +19639,13 @@
       },
       {
         "en": "secondary index",
-        "ar": "الفهرس الثانوي",
+        "ar": "فهرس ثانوي",
         "firstPage": "sql-clustering-index-organized-clustered-index",
         "firstSection": "5.3"
       },
       {
         "en": "secondary indexes",
-        "ar": "الفهارس الثانوية",
+        "ar": "فهارس ثانوية",
         "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
         "firstSection": "6.2"
       },
@@ -19669,7 +19669,7 @@
       },
       {
         "en": "slow query",
-        "ar": "استعلاماً بطيئاً",
+        "ar": "استعلام بطيء",
         "firstPage": "sql-where-clause-the-equals-operator",
         "firstSection": "2.1"
       },
@@ -19717,7 +19717,7 @@
       },
       {
         "en": "three-valued logic",
-        "ar": "المنطق الثلاثي القيمي",
+        "ar": "منطق ثلاثي قيمي",
         "firstPage": "sql-where-clause-obfuscation-smart-logic",
         "firstSection": "2.7.4"
       },
@@ -19729,7 +19729,7 @@
       },
       {
         "en": "transaction",
-        "ar": "المعاملة",
+        "ar": "معاملة",
         "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
         "firstSection": "2.1.1"
       },
@@ -19765,19 +19765,19 @@
       },
       {
         "en": "user-defined functions",
-        "ar": "الدوال المعرّفة من المستخدم",
+        "ar": "دوال معرّفة من المستخدم",
         "firstPage": "sql-where-clause-functions",
         "firstSection": "2.2"
       },
       {
         "en": "virtual columns",
-        "ar": "الأعمدة الافتراضية",
+        "ar": "أعمدة افتراضية",
         "firstPage": "sql-where-clause-functions",
         "firstSection": "2.2"
       },
       {
         "en": "wildcards",
-        "ar": "المحارف البديلة",
+        "ar": "محارف بديلة",
         "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
         "firstSection": "2.4.2"
       },
