@@ -30380,7 +30380,7 @@
       },
       {
         "en": "assignment operator",
-        "ar": "معامل الإسناد",
+        "ar": "عامل الإسناد",
         "firstPage": "lecture-01--transcript",
         "firstSection": "lecture 01 · transcript"
       },
@@ -30818,7 +30818,7 @@
       },
       {
         "en": "built-in operator",
-        "ar": "معاملا مدمجا",
+        "ar": "عاملان مدمجان",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -31916,7 +31916,7 @@
       },
       {
         "en": "dot operator",
-        "ar": "معامل النقطة",
+        "ar": "عامل النقطة",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -33049,7 +33049,7 @@
       },
       {
         "en": "import statement",
-        "ar": "عبارة الاستيراد",
+        "ar": "جملة الاستيراد",
         "firstPage": "lecture-25--transcript",
         "firstSection": "lecture 25 · transcript"
       },
@@ -33276,7 +33276,7 @@
       },
       {
         "en": "Instance of a Type",
-        "ar": "مثيلا لنوع",
+        "ar": "نسخة من نوع",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -34556,7 +34556,7 @@
       },
       {
         "en": "operator",
-        "ar": "مشغّل",
+        "ar": "عامل",
         "firstPage": "lecture-02--transcript",
         "firstSection": "lecture 02 · transcript",
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
@@ -34896,7 +34896,7 @@
       },
       {
         "en": "print statement",
-        "ar": "تعليمة طباعة",
+        "ar": "جملة الطباعة",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -35338,7 +35338,7 @@
       },
       {
         "en": "return statement",
-        "ar": "تعليمة إرجاع",
+        "ar": "جملة الإرجاع",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -35960,7 +35960,7 @@
       },
       {
         "en": "star operator",
-        "ar": "معامل النجمة",
+        "ar": "عامل النجمة",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
       },
@@ -35985,7 +35985,7 @@
       },
       {
         "en": "statement",
-        "ar": "تعليمة",
+        "ar": "جملة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 1 · slide 31",
         "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"

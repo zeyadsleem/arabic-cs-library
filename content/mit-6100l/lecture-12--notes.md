@@ -516,7 +516,7 @@ def abs(x):
 - الأدوات:
   - مدمجة في IDLE و Anaconda.
   - Python Tutor.
-  - تعليمة `print`.
+  - جملة `print`.
   - استخدم عقلك، وكن منهجيًا في مطاردتك للخطأ.
 
 ## Slide 43: **error messages – easy** (الشريحة 43: رسائل الأخطاء — السهلة)
@@ -582,7 +582,7 @@ print(a)
   - نفّذ **repeatable experiments (تجارب قابلة للتكرار)**.
   - اختر أبسط مدخل للاختبار به.
 
-## Slide 46: **print statements** (الشريحة 46: تعليمة print)
+## Slide 46: **print statements** (الشريحة 46: جملة print)
 - طريقة جيدة لاختبار الفرضية.
 - متى نطبع؟
   - عند دخول الدالة.

@@ -17,6 +17,8 @@ Read this page before touching any course. It is written so that two people (or 
 
    This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
 
+   **A slide title is a heading, not prose.** `## Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)` is a title a reader reads before the sentence under it, so it follows rule 5 like any other heading: English term first, Arabic gloss in parentheses, the structural label repeated in both halves. It does not get to keep an Arabic that disagrees with the prose two lines down, which is the seam this rule exists to close. A pass that changes the Arabic of a slide title, or of any heading the heading gate compares against the base commit, records the change in `scripts/heading-allowlist.json` with its reason: the gate sees the letters change and cannot tell a deliberate correction from a clipped heading, and the entry is matched on the title's exact current text so it cannot excuse a later, different title on the same line.
+
 **Rule 2 is for generated pages, where the library wrote the prose.** On an
 authored Arabic page the pass is the first-appearance gloss and nothing else: the
 Arabic stays exactly as the author wrote it, later mentions included. Swapping a
@@ -126,6 +128,26 @@ courses in the staged diff so a push that carries a generated course's pages
 without its sources says so before CI does.
 
 The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
+
+### Merging main, and the test that answers a different question mid-merge
+
+`npm run test:content` includes `tests/generated-content.test.mjs`, which rebuilds
+every generated course and then asks git whether the rebuild dirtied the tree. On
+a committed tree that answers "does content/ match a build from its sources". In
+the middle of an uncommitted merge it answers nothing useful: HEAD is still the
+pre-merge commit, so every file the incoming branch changed reads as dirty after
+the rebuild, and a healthy main looks broken. Commit the merge first, then run the
+test, then push. A merge that fails it before the commit has not been tested yet.
+
+To check a ref before you merge it, `bash scripts/premerge-check.sh [ref]` runs the
+same test against that ref in a throwaway worktree, where HEAD and the tree agree.
+It exits non-zero when the ref does not build its own content, which is the state
+where merging it drops a drift into your branch that your course cannot repair.
+The worktree has no dependencies of its own: the script links the current
+checkout's `node_modules` into it, and refuses to report a verdict at all when
+there is none, because a worktree without dependencies fails every build and would
+read as a broken ref. Exit 2 means the script could not answer, not that the ref
+is bad.
 
 ### A pull request with no CI run
 
@@ -377,8 +399,8 @@ What the rows look like, as a reader sees them:
 | --- | --- | --- |
 | computational process | العمليّة الحسابيّة | chapter 1, introduction |
 | primitive expressions | التعابير الأوّليّة | 1.1 |
-| operator | المشغّل | 1.1.1 |
-| operands | العوامل | 1.1.1 |
+| operator | العامل | 1.1.1 |
+| operands | المعامَل عليه | 1.1.1 |
 | arguments | المعطيات | 1.1.1 |
 | predicate | المسند | 1.1.6 |
 
@@ -388,6 +410,30 @@ Rules for the rows:
 - The Arabic column carries the spelling the page uses after the pass, so the glossary and the pages never disagree.
 - The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
 - The glossary carries the book's own phrases, not a cleaned-up textbook vocabulary. A phrase the source uses is a row even when it reads oddly; clean textbook terms go alongside, not instead.
+
+**Settled: operator is العامل, plural العوامل.** Not المشغّل, and not المعامل. The
+pages had three renderings of it (العوامل in about thirty sites, المشغّل in two
+page glosses and the glossary row, and العاملات once, a broken plural), and the
+plural the pages already used is the one that won. The argument that settled it is
+the collision, not a preference: on this course معاملات carries operands, in
+"unsupported operand types (أنواع معاملات غير مدعومة)", and a course that teaches
+both cannot call them the same word. So operands are المعاملات and operators are
+العوامل, and a pass that moves either one has to look at what the other is doing on
+the same page.
+
+**Operand is المعامَل عليه, not المعامَل, and the reason is orthography rather
+than taste.** These pages carry no diacritics, so parameter المعامل and operand
+المعامَل render identically in every sentence a reader actually sees: a
+distinction that exists only in the standard is not a distinction. المعامَل عليه
+is distinct in plain writing, which is the only test that matters. A term that
+needs vocalisation to be read correctly is the wrong term; the answer is a
+different word, never a harakat pass.
+
+The accepted residual ambiguity is that parameter reads المعامل and an operand in
+running prose can read المعاملين where the sentence has just named its operator
+("if both المعاملين are integers"). That is accepted knowingly: the operator is
+in the same sentence, so the reader is never left to guess. Do not "fix" either
+term by moving the other.
 
 ## Build rules that fail silently
 
