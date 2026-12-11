@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-10/3-oo-programming-techniques",
+  "title": "تقنيات البرمجة الكائنية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-10/3-oo-programming-techniques//self-meaning",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "إلى ماذا يشير self داخل تعريف الصنف؟",
+      "options": [
+        "إلى الكائن نفسه",
+        "إلى الصنف الأب في الوراثة",
+        "إلى الوحدة التي فيها الصنف",
+        "إلى آخر كائن أُنشئ في البرنامج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الكائن نفسه: «فداخل تعريف الصنف يشير إلى الكائن نفسه»"
+    },
+    {
+      "id": "/book/mooc/part-10/3-oo-programming-techniques//sale-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُرجع التابع product_on_sale؟",
+      "options": [
+        "نسخة من الكائن نفسه بلا تغيير في السعر",
+        "كائن جديد بالاسم نفسه وسعر أقل بـ25٪",
+        "سعر المنتج بعد الخصم وحده",
+        "قائمة بكل المنتجات المعروضة للبيع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "نسخة مخفّضة: «الذي يُرجع تابعه product_on_sale كائن Product جديدًا يحمل الاسم نفسه كالأصل لكن بسعر أقل بنسبة 25٪»"
+    },
+    {
+      "id": "/book/mooc/part-10/3-oo-programming-techniques//cheaper-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُرجع التابع cheaper؟",
+      "options": [
+        "المنتج الذي استُدعي عليه التابع دائمًا",
+        "فرق السعر بين المنتجين",
+        "الأرخص من المنتجين الممرَّرين",
+        "قائمة بالمنتجين مرتّبة بالسعر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الأرخص: «وهو يأخذ منتجًا آخر وسيطًا ويرجع الأرخص من المنتجين اثنين»"
+    },
+    {
+      "id": "/book/mooc/part-10/3-oo-programming-techniques//same-class-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن أن يُرجع تابع في الصنف كائنًا من الصنف نفسه؟",
+      "options": [
+        "لا، فالتوابع تُرجع قيمًا بسيطة فقط",
+        "نعم، لكن بعد تحويل الكائن إلى قاموس",
+        "لا، إلا من داخل الدالة الرئيسية",
+        "نعم، ويمكن إرجاع الكائن نفسه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "إرجاع كائن من الصنف: «يمكن أن يحتوي صنف على تابع يُرجع كائنًا من الصنف نفسه»"
+    }
+  ]
+}
