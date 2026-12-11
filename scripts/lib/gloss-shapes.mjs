@@ -180,6 +180,59 @@ export function foldPronoun(key, known) {
   return key;
 }
 
+// ------------------------------------------- a glossary row against its page
+
+// Four folds, each derived from an audit where a row was reported as a missing
+// headword and was not missing at all. This is the complete list four agents
+// arrived at independently; a fifth goes in the same place.
+//
+//   1. The definite article on both sides, and a clitic attached to either:
+//      المتغيّر against متغيّر, والقيم against قيم. arabicWordKey folds these.
+//   2. Number, sound and broken: وسيط against وسائط, كومة against أكوام, دالة
+//      against دوال. A consonant skeleton folds all of them, which is why it is
+//      the last fold and not the first.
+//   3. A clitic word after the headword: عمليات مرتبطة بها against عملية مرتبطة.
+//      The headword's words have to appear on the page in order, not adjacently.
+//   4. A headword that is a substring of the page's own gloss counts, because a
+//      page may elide the noun: غير القياسية for non-scalar object is correct.
+//
+// A headword carrying a Latin token (واجهة Web Animations) is compared without
+// it, because the page writes the Latin name and the Arabic around it.
+
+// The consonants of a word: long vowels, the article, the taa marbuta and the
+// final haa come off, so وسائط and وسيط land on the same letters.
+export function arabicSkeleton(word) {
+  let w = arabicWordKey(word);
+  w = w.replace(/[اوي]/g, '');
+  w = w.replace(/ه$/, '');
+  return w;
+}
+
+export function glossaryRowMatch(headword, pageText) {
+  const page = arabicKey(pageText);
+  if (!page) return null;
+  const name = arabicKey(headword);
+  if (name && page.includes(name)) return 'name';
+  const arabicOnly = headword.replace(/[A-Za-z][A-Za-z0-9.()/+#-]*/g, ' ').trim();
+  const arabicKeyOnly = arabicKey(arabicOnly);
+  if (arabicKeyOnly && page.includes(arabicKeyOnly)) return 'latin-dropped';
+  const tokens = arabicTokens(headword).filter((token) => ARABIC.test(token));
+  if (!tokens.length) return null;
+  const pageTokens = page.split(' ');
+  let cursor = 0;
+  const inOrder = tokens.every((token) => {
+    const key = arabicWordKey(token);
+    for (let i = cursor; i < pageTokens.length; i += 1) {
+      if (pageTokens[i] === key) { cursor = i + 1; return true; }
+    }
+    return false;
+  });
+  if (inOrder) return 'tokens';
+  const skeletons = new Set(pageTokens.map(arabicSkeleton).filter((s) => s.length >= 2));
+  if (tokens.every((token) => skeletons.has(arabicSkeleton(token)))) return 'skeleton';
+  return null;
+}
+
 // ------------------------------------------------- senses that split
 
 // One English word can carry two senses the library has settled separately, and

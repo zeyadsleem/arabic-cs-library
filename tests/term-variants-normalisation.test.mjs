@@ -6,6 +6,7 @@ import {
   arabicTokens,
   arabicWordKey,
   countArabicTokens,
+  glossaryRowMatch,
   loadSenseSplits,
   suspectTokens,
 } from '../scripts/lib/gloss-shapes.mjs';
@@ -79,4 +80,20 @@ test('a token a rename broke is found by its corpus rarity', () => {
   // is not one letter away from a word the corpus uses.
   assert.deepEqual(suspectTokens('هذه الطريقة جيدة', counts), []);
   assert.deepEqual(suspectTokens('اسم علم غريب', counts), []);
+});
+
+test('a glossary row matches its page through the four folds, and a real gap still misses', () => {
+  const page = 'استخدام Intersection Observer لتحسين الأداء. المكوّنات المُتحكَّم بها هنا. '
+    + 'دوال التأكيد مفيدة. عمليات مرتبطة بها كثيرة. وسائط وأكوام وحالات ومسائل. غير القياسية للكائن.';
+  // The name as written, and the article on the page's form.
+  assert.equal(glossaryRowMatch('المكوّن المُتحكَّم به', page), 'name');
+  // A singular lemma against a broken plural on the page.
+  for (const headword of ['دالة التأكيد', 'وسيط', 'كومة', 'حالة', 'مسألة']) {
+    assert.ok(glossaryRowMatch(headword, page), `${headword} should match`);
+  }
+  // A clitic word after the headword, and a headword inside the page's own gloss.
+  assert.ok(glossaryRowMatch('عملية مرتبطة', page));
+  // A real gap still misses: the page glosses the activity, not the term.
+  assert.equal(glossaryRowMatch('مراقب التقاطع', page), null);
+  assert.equal(glossaryRowMatch('كلمة', page), null);
 });
