@@ -41964,9 +41964,10 @@
       },
       {
         "en": "syntactically valid",
-        "ar": "صحيحة صياغيا",
+        "ar": "صحيحة صياغيًا",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "syntax is الصياغة in this course; اصطلاحي is not it"
       },
       {
         "en": "syntax",
