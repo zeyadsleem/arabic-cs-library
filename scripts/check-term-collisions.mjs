@@ -178,6 +178,16 @@ function englishKey(text) {
 }
 
 const tidy = (text) => text.replace(/\s+/g, ' ').trim();
+// Two Arabic spellings that differ only by harakat are the same shape on the
+// page: مُخطِّط and مخطَّط read identically to a reader and mean different
+// things. The gate folds them into one name (it must, or every diacritic
+// variant reports), so the report says when the difference it folded was only
+// the marks. The fix for that class is a different word, not a note.
+const HARAKAT = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
+function withoutHarakat(text) {
+  return text.replace(HARAKAT, '').replace(/\s+/g, ' ').trim();
+}
+
 
 // Pairs that are one term written twice, not one name for two terms:
 //
@@ -415,16 +425,21 @@ function analyse(courses) {
       });
     }
 
+    const raws = [...new Set(kept.map((key) => terms.get(key).rawAr))];
+    const diacriticsOnly =
+      raws.length > 1 && raws.every((raw) => withoutHarakat(raw) === withoutHarakat(raws[0]));
     const record = {
       ar: [...terms.values()][0].rawAr,
       key: ar,
       terms: kept.map((key) => ({
         en: terms.get(key).raw,
+        ar: terms.get(key).rawAr,
         sites: terms.get(key).sites.length,
         courses: [...new Set(terms.get(key).sites.map((site) => site.course))],
       })),
       sites: total,
       kind: negation ? 'negation' : 'collision',
+      diacritics_only: diacriticsOnly,
       samePage,
     };
     if (samePage.length) collisions.push(record);
@@ -441,7 +456,10 @@ function analyse(courses) {
 
 function printRecord(record, { verbose }) {
   const terms = record.terms.map((term) => `${term.en} (${term.sites})`).join('  |  ');
-  const tag = record.kind === 'negation' ? '  [negation dropped]' : '';
+  const tags = [];
+  if (record.diacritics_only) tags.push('[diacritics only]');
+  if (record.kind === 'negation') tags.push('[negation dropped]');
+  const tag = tags.length ? `  ${tags.join(' ')}` : '';
   console.log(`  ${record.ar}${tag}`);
   console.log(`      ${terms}`);
   if (!verbose) return;
