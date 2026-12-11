@@ -16,6 +16,12 @@
       "firstSection": "lecture 6 · slide 36"
     },
     {
+      "en": "actual parameter",
+      "ar": "معامل فعلي",
+      "firstPage": "lecture-11--notes",
+      "firstSection": "lecture 11 · slide 16"
+    },
+    {
       "en": "adversarial attack",
       "ar": "هجوم عدائي",
       "firstPage": "recitations--rec9",
@@ -140,6 +146,12 @@
       "ar": "السمة",
       "firstPage": "problem-sets--ps4",
       "firstSection": "problem set 4"
+    },
+    {
+      "en": "average",
+      "ar": "متوسط",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "average case",
@@ -358,6 +370,12 @@
       "firstSection": "lecture 2 · slide 20"
     },
     {
+      "en": "chaining",
+      "ar": "تسلسل",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "checkoff",
       "ar": "المراجعة الوجهية",
       "firstPage": "problem-sets--ps4",
@@ -392,6 +410,12 @@
       "ar": "متغيّر الصنف",
       "firstPage": "lecture-19--notes",
       "firstSection": "lecture 19 · slide 30"
+    },
+    {
+      "en": "cleanup code",
+      "ar": "كود التنظيف",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "clone",
@@ -452,6 +476,12 @@
       "ar": "مركّب",
       "firstPage": "lecture-17--notes",
       "firstSection": "lecture 17 · slide 2"
+    },
+    {
+      "en": "compound data types",
+      "ar": "أنواع البيانات المركبة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
     },
     {
       "en": "compound interest",
@@ -778,6 +808,12 @@
       "firstSection": "lecture 13 · overview"
     },
     {
+      "en": "exception handler",
+      "ar": "معالج استثناء",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "exception handling",
       "ar": "معالجة الاستثناءات",
       "firstPage": "recitations--rec7",
@@ -794,6 +830,12 @@
       "ar": "البحث الشامل",
       "firstPage": "lecture-06--notes",
       "firstSection": "lecture 6 · slide 7"
+    },
+    {
+      "en": "expected outputs",
+      "ar": "مخرجات متوقعة",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "exponential",
@@ -820,6 +862,12 @@
       "firstSection": "lecture 3 · slide 17"
     },
     {
+      "en": "fail silently",
+      "ar": "فشل بصمت",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "Fibonacci",
       "ar": "فيبوناتشي",
       "firstPage": "lecture-16--index",
@@ -830,6 +878,12 @@
       "ar": "أعداد فيبوناتشي",
       "firstPage": "lecture-16--notes",
       "firstSection": "lecture 16 · slide 2"
+    },
+    {
+      "en": "file system",
+      "ar": "نظام الملفات",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "first class objects",
@@ -848,6 +902,12 @@
       "ar": "عَلَم",
       "firstPage": "lecture-08--transcript",
       "firstSection": "lecture 8 · transcript"
+    },
+    {
+      "en": "float",
+      "ar": "عدد عشري",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "floating point",
@@ -902,6 +962,12 @@
       "ar": "استدعاء دالة",
       "firstPage": "lecture-08--transcript",
       "firstSection": "lecture 8 · transcript"
+    },
+    {
+      "en": "function environments",
+      "ar": "بيئات الدوال",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "function object",
@@ -1066,6 +1132,12 @@
       "firstSection": "lecture 9 · slide 23"
     },
     {
+      "en": "hypothesis",
+      "ar": "فرضية",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "immutable",
       "ar": "غير قابل للتغيير",
       "firstPage": "lecture-09--notes",
@@ -1168,6 +1240,12 @@
       "firstSection": "lecture 8 · slide 17"
     },
     {
+      "en": "input test cases",
+      "ar": "حالات اختبار مدخلة",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "input/output",
       "ar": "الإدخال/الإخراج",
       "firstPage": "lecture-02--index",
@@ -1246,6 +1324,12 @@
       "firstSection": "lecture 13 · slide 23"
     },
     {
+      "en": "irrational",
+      "ar": "غير نسبي",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "Ishihara tests",
       "ar": "اختبارات إيشيهارا",
       "firstPage": "problem-sets--ps5",
@@ -1276,6 +1360,12 @@
       "firstSection": "lecture 15 · slide 2"
     },
     {
+      "en": "iterator",
+      "ar": "مكرّر",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
+    },
+    {
       "en": "Jaccard index",
       "ar": "مؤشر جاكار",
       "firstPage": "problem-sets--ps3",
@@ -1288,10 +1378,22 @@
       "firstSection": "lecture 14 · overview"
     },
     {
+      "en": "keyword",
+      "ar": "كلمة مفتاحية",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "keyword argument",
       "ar": "وسيط مسمّى",
       "firstPage": "lecture-12--index",
       "firstSection": "lecture 12 · overview"
+    },
+    {
+      "en": "keyword parameters",
+      "ar": "معاملات بالكلمات المفتاحية",
+      "firstPage": "lecture-12--transcript",
+      "firstSection": "lecture 12 · transcript"
     },
     {
       "en": "label",
@@ -1498,6 +1600,12 @@
       "firstSection": "lecture 7 · slide 9"
     },
     {
+      "en": "modulo",
+      "ar": "باقي القسمة",
+      "firstPage": "lecture-14--transcript",
+      "firstSection": "lecture 14 · transcript"
+    },
+    {
       "en": "mutability",
       "ar": "قابلية التغيير",
       "firstPage": "lecture-09--notes",
@@ -1514,6 +1622,12 @@
       "ar": "تغيير في المكان",
       "firstPage": "lecture-10--index",
       "firstSection": "lecture 10 · overview"
+    },
+    {
+      "en": "name errors",
+      "ar": "أخطاء الأسماء",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
     },
     {
       "en": "nested loop",
@@ -1696,6 +1810,12 @@
       "firstSection": "lecture 26 · slide 6"
     },
     {
+      "en": "precedence",
+      "ar": "أسبقية",
+      "firstPage": "lecture-09--transcript",
+      "firstSection": "lecture 9 · transcript"
+    },
+    {
       "en": "precision",
       "ar": "الدقة",
       "firstPage": "lecture-05--notes",
@@ -1876,6 +1996,12 @@
       "firstSection": "recitation 3"
     },
     {
+      "en": "reversing",
+      "ar": "عكس",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
+    },
+    {
       "en": "rod",
       "ar": "العصية",
       "firstPage": "problem-sets--ps5",
@@ -1907,9 +2033,10 @@
     },
     {
       "en": "scalar type",
-      "ar": "نوع مفرد",
+      "ar": "نوع قياسي",
       "firstPage": "lecture-09--notes",
-      "firstSection": "lecture 9 · slide 14"
+      "firstSection": "lecture 9 · slide 14",
+      "note": "scalar is قياسي course-wide, settled by the lectures 1-7 pass"
     },
     {
       "en": "scatter plot",
@@ -1958,6 +2085,12 @@
       "ar": "الدلالات",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide 29"
+    },
+    {
+      "en": "sentence",
+      "ar": "جملة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
     },
     {
       "en": "sequence",
@@ -2048,6 +2181,12 @@
       "ar": "الكفاءة المكانية",
       "firstPage": "lecture-21--notes",
       "firstSection": "lecture 21 · slide 3"
+    },
+    {
+      "en": "space inefficient",
+      "ar": "غير كفء في المساحة",
+      "firstPage": "lecture-10--transcript",
+      "firstSection": "lecture 10 · transcript"
     },
     {
       "en": "specification",
@@ -2296,10 +2435,22 @@
       "firstSection": "lecture 1 · overview"
     },
     {
+      "en": "type errors",
+      "ar": "أخطاء النوع",
+      "firstPage": "lecture-13--transcript",
+      "firstSection": "lecture 13 · transcript"
+    },
+    {
       "en": "uniform",
       "ar": "منتظم",
       "firstPage": "lecture-26--notes",
       "firstSection": "lecture 26 · slide 16"
+    },
+    {
+      "en": "unique",
+      "ar": "فريد",
+      "firstPage": "lecture-14--transcript",
+      "firstSection": "lecture 14 · transcript"
     },
     {
       "en": "unit testing",
