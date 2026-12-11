@@ -60,7 +60,7 @@ Amy Brown وGreg Wilson
 
 *H. Andr&eacute;s Lagar-Cavilla (Snowflock)*: Andr&eacute;s باحث في أنظمة البرمجيات، يُجري أعمالًا تجريبية في الـ virtualization، وأنظمة التشغيل، والأمن، والحوسبة التكتلية (cluster computing)، والحوسبة المتنقلة. وقد نال درجة البكالوريوس من الأرجنتين، ودرجتي الماجستير والدكتوراه في علوم الحاسوب من جامعة تورونتو، ويمكن العثور عليه على الإنترنت في [http://lagarcavilla.org](http://lagarcavilla.org).
 
-*Chris Lattner (LLVM)*: Chris مطوّر برمجيات تتنوع اهتماماته وخبراته، ولا سيما في مجالات أدوات المترجمين (compiler tool chains)، وأنظمة التشغيل، والرسوميات، وتحويل الصور (image rendering). وهو المصمم والمعماري القائد لمشروع LLVM open source. ولمزيد من المعلومات عن Chris ومشاريعه، انظر [http://nondot.org/~sabre/](http://nondot.org/~sabre/).
+*Chris Lattner (LLVM)*: Chris مطوّر برمجيات تتنوع اهتماماته وخبراته، ولا سيما في مجالات أدوات المُصرِّفين (compiler tool chains)، وأنظمة التشغيل، والرسوميات، وتحويل الصور (image rendering). وهو المصمم والمعماري القائد لمشروع LLVM open source. ولمزيد من المعلومات عن Chris ومشاريعه، انظر [http://nondot.org/~sabre/](http://nondot.org/~sabre/).
 
 *Alan Laudicina (Thousand Parsec)*: Alan طالب ماجستير في علوم الحاسوب بجامعة وين ستيت، حيث يدرس الحوسبة الموزعة. وفي وقته الفارغ يكتب الشيفرة ويتعلم لغات البرمجة ويلعب البوكر. ويمكنك معرفة المزيد عنه في [http://alanp.ca/](http://alanp.ca/).
 
