@@ -1,5 +1,5 @@
 ---
-title: "حماية مجموعة مسارات بتخطيط واحد"
+title: "Protecting Multiple Routes with Layouts (حماية مجموعة مسارات بتخطيط واحد)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

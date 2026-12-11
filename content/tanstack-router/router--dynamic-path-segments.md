@@ -1,5 +1,5 @@
 ---
-title: "مقاطع المسار الديناميكية"
+title: "Dynamic Path Segments (مقاطع المسار الديناميكية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=3199s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الموجّه المبني على الكود (Code Based Router)"
+title: "Code Based Router (الموجّه المبني على الكود)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

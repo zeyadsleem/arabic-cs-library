@@ -1,5 +1,5 @@
 ---
-title: "مزيد عن مكوّن الرابط (Link)"
+title: "More on the Link Component (مزيد عن مكوّن الرابط)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

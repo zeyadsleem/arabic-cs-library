@@ -1,5 +1,5 @@
 ---
-title: "حماية المسارات (Protecting Routes)"
+title: "Protecting Routes (حماية المسارات)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

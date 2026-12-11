@@ -1,5 +1,5 @@
 ---
-title: "السياق (Context)"
+title: "Context (السياق (Context))"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=6731s"
 ---

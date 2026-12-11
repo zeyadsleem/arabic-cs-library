@@ -1,5 +1,5 @@
 ---
-title: "الموجّه المبني على الكود (Code Based Router)"
+title: "Code Based Router (الموجّه المبني على الكود)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=434s"
 ---

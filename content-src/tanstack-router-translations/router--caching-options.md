@@ -1,5 +1,5 @@
 ---
-title: "خيارات التخزين المؤقّت"
+title: "Caching Options (خيارات التخزين المؤقّت)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

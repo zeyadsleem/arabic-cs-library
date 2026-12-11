@@ -1,5 +1,5 @@
 ---
-title: "أخطاء عدم الوجود (Not Found Errors)"
+title: "Not Found Errors (أخطاء عدم الوجود)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=9695s"
 ---

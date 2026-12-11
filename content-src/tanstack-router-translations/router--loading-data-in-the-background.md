@@ -1,5 +1,5 @@
 ---
-title: "تحميل البيانات في الخلفية"
+title: "Loading Data in the Background (تحميل البيانات في الخلفية)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)
