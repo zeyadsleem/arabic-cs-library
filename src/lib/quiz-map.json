@@ -512,6 +512,7 @@
     "/book/hpbn/http1x/index/": "quizzes/hpbn-http1x--index.json",
     "/book/hpbn/http2/index/": "quizzes/hpbn-http2--index.json",
     "/book/hpbn/introduction-to-wireless-networks/index/": "quizzes/hpbn-introduction-to-wireless-networks--index.json",
+    "/book/hpbn/mobile-networks/index/": "quizzes/hpbn-mobile-networks--index.json",
     "/book/hpbn/optimizing-application-delivery/index/": "quizzes/hpbn-optimizing-application-delivery--index.json",
     "/book/hpbn/optimizing-for-mobile-networks/index/": "quizzes/hpbn-optimizing-for-mobile-networks--index.json",
     "/book/hpbn/primer-on-browser-networking/index/": "quizzes/hpbn-primer-on-browser-networking--index.json",
