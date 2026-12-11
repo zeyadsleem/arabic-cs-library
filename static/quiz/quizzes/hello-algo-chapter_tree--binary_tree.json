@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "بلا أبناء: «العقدة الورقية (leaf node): عقدة لا تمتلك أي عقد ابنة، ويشير مؤشراها معاً إلى None»"
+      "explanation": "بلا أبناء: «leaf node (العقدة الورقية): عقدة لا تمتلك أي عقد ابنة، ويشير مؤشراها معاً إلى None»"
     },
     {
       "id": "/book/hello-algo/chapter_tree/binary_tree//tree-height",
@@ -49,7 +49,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "أبعد ورقة: «ارتفاع الشجرة الثنائية: عدد الأضلاع من عقدة الجذر إلى أبعد عقدة ورقية»"
+      "explanation": "أبعد ورقة: «height (ارتفاع) الشجرة الثنائية: عدد الأضلاع من عقدة الجذر إلى أبعد عقدة ورقية»"
     },
     {
       "id": "/book/hello-algo/chapter_tree/binary_tree//height-definition-variant",

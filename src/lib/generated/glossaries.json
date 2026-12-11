@@ -12643,10 +12643,70 @@
         "firstSection": "6.3"
       },
       {
+        "en": "AVL tree",
+        "ar": "شجرة AVL",
+        "firstPage": "chapter_tree--avl_tree",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "balance factor",
+        "ar": "معامل توازن",
+        "firstPage": "chapter_tree--avl_tree",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "balanced binary search tree",
+        "ar": "شجرة بحث ثنائية متوازنة",
+        "firstPage": "chapter_tree--avl_tree",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "balanced binary tree",
+        "ar": "شجرة ثنائية متوازنة",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "binary search",
+        "ar": "بحث ثنائي",
+        "firstPage": "chapter_tree--binary_search_tree",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "binary search tree",
+        "ar": "شجرة بحث ثنائية",
+        "firstPage": "chapter_tree--binary_search_tree",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "binary tree",
+        "ar": "شجرة ثنائية",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "breadth-first search",
+        "ar": "بحث بالعرض أولاً",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "breadth-first traversal",
+        "ar": "اجتياز بالعرض أولاً",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
+      },
+      {
         "en": "bucket",
         "ar": "دلو",
         "firstPage": "chapter_hashing--hash_map",
         "firstSection": "6.1"
+      },
+      {
+        "en": "cache",
+        "ar": "ذاكرة تخزين مؤقت",
+        "firstPage": "chapter_tree--array_representation_of_tree",
+        "firstSection": "7.3"
       },
       {
         "en": "collision resistance",
@@ -12655,16 +12715,58 @@
         "firstSection": "6.3"
       },
       {
+        "en": "complete binary tree",
+        "ar": "شجرة ثنائية كاملة",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
         "en": "data integrity check",
         "ar": "فحص سلامة البيانات",
         "firstPage": "chapter_hashing--hash_algorithm",
         "firstSection": "6.3"
       },
       {
+        "en": "degree",
+        "ar": "درجة",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "depth",
+        "ar": "عمق",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "depth-first search",
+        "ar": "بحث بالعمق أولاً",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "depth-first traversal",
+        "ar": "اجتياز بالعمق أولاً",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
+      },
+      {
         "en": "determinism",
         "ar": "حتمية",
         "firstPage": "chapter_hashing--hash_algorithm",
         "firstSection": "6.3"
+      },
+      {
+        "en": "edge",
+        "ar": "ضلع",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "full binary tree",
+        "ar": "شجرة ثنائية ممتلئة",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
       },
       {
         "en": "hash algorithm",
@@ -12697,6 +12799,12 @@
         "firstSection": "6"
       },
       {
+        "en": "height",
+        "ar": "ارتفاع",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
         "en": "high efficiency",
         "ar": "كفاءة عالية",
         "firstPage": "chapter_hashing--hash_algorithm",
@@ -12707,6 +12815,24 @@
         "ar": "حذف كسول",
         "firstPage": "chapter_hashing--hash_collision",
         "firstSection": "6.2"
+      },
+      {
+        "en": "leaf node",
+        "ar": "عقدة ورقية",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "level",
+        "ar": "مستوى",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "level-order traversal",
+        "ar": "اجتياز بالمستويات",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
       },
       {
         "en": "linear probing",
@@ -12747,6 +12873,12 @@
         "firstSection": "6.3"
       },
       {
+        "en": "perfect binary tree",
+        "ar": "شجرة ثنائية تامة",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
         "en": "probing",
         "ar": "فحص",
         "firstPage": "chapter_hashing--hash_collision",
@@ -12760,6 +12892,12 @@
         "firstSection": "6.2"
       },
       {
+        "en": "root node",
+        "ar": "عقدة جذر",
+        "firstPage": "chapter_tree--binary_tree",
+        "firstSection": "7.1"
+      },
+      {
         "en": "rotating hash",
         "ar": "تجزئة دوارة",
         "firstPage": "chapter_hashing--hash_algorithm",
@@ -12770,6 +12908,12 @@
         "ar": "سلسلة منفصلة",
         "firstPage": "chapter_hashing--hash_collision",
         "firstSection": "6.2"
+      },
+      {
+        "en": "stack frame",
+        "ar": "إطار مكدس",
+        "firstPage": "chapter_tree--binary_tree_traversal",
+        "firstSection": "7.2"
       },
       {
         "en": "unidirectionality",
