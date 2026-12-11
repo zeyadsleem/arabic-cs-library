@@ -1,0 +1,169 @@
+{
+  "course": "backend-first-principles",
+  "source": "Backend from First Principles (Sriniously)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "admin tasks",
+      "ar": "مهام الإدارة",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "One-off processes"
+    },
+    {
+      "en": "append-only ledger",
+      "ar": "سجلّ تراكمي",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The first benefit: an instant rollback"
+    },
+    {
+      "en": "backing service",
+      "ar": "خدمة مساندة",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "Attached resources"
+    },
+    {
+      "en": "build",
+      "ar": "بناء",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "config",
+      "ar": "تهيئة",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "container",
+      "ar": "حاويات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "What a container solved"
+    },
+    {
+      "en": "contract",
+      "ar": "عقد",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "dependencies",
+      "ar": "تبعيات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "deploy",
+      "ar": "نشرة",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "One codebase tracked in revision control, many deploys"
+    },
+    {
+      "en": "handle",
+      "ar": "مقبض",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "Attached resources"
+    },
+    {
+      "en": "hot patch",
+      "ar": "ترقيع ساخن",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The second benefit: no path from production to code"
+    },
+    {
+      "en": "immutable",
+      "ar": "غير قابلة للتغيير",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The first benefit: an instant rollback"
+    },
+    {
+      "en": "isolation",
+      "ar": "عزل",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Isolate dependencies"
+    },
+    {
+      "en": "lockfile",
+      "ar": "ملف القفل",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "logs",
+      "ar": "سجلّات",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "manifest",
+      "ar": "ملف يسرد التبعيات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "monorepo",
+      "ar": "مستودع واحد لعدة تطبيقات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Two explicit limits"
+    },
+    {
+      "en": "process",
+      "ar": "عملية",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "process formation",
+      "ar": "تشكيلة العمليات",
+      "firstPage": "twelve-factor--concurrency-and-disposability",
+      "firstSection": "Scale out"
+    },
+    {
+      "en": "release",
+      "ar": "إطلاق",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "run",
+      "ar": "تشغيل",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "secrets",
+      "ar": "أسرار",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "The exception: secrets"
+    },
+    {
+      "en": "snowflake server",
+      "ar": "خادم ندفة ثلج",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "The problem it was written for"
+    },
+    {
+      "en": "software erosion",
+      "ar": "انجراف البرمجيات",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "The problem it was written for"
+    },
+    {
+      "en": "stdout",
+      "ar": "مخرج قياسي",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "The file was only an output format"
+    },
+    {
+      "en": "stream",
+      "ar": "تيّار",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "The file was only an output format"
+    },
+    {
+      "en": "twelve-factor app",
+      "ar": "تطبيق ذو الاثني عشر عاملاً",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    }
+  ]
+}

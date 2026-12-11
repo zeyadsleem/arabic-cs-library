@@ -22,6 +22,38 @@ import {
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
+/** Write `content/<book>/glossary.json` from the authored source, when there is one.
+ *
+ * `content/backend-first-principles/` is wiped on every run, so the term pairs
+ * cannot live there, and `scripts/build-content.mjs` reads
+ * `content/<course>/glossary.json` to build `src/lib/generated/glossaries.json`.
+ * The authored pairs live in `content-src/backend-first-principles-glossary.json`,
+ * in the same shape the other courses use. No source file means no glossary
+ * file, and the build is otherwise unchanged.
+ */
+const writeGlossary = (outputDirectory) => {
+  const glossarySourcePath = path.join(root, 'content-src', `${BOOK_ID}-glossary.json`);
+  if (!fs.existsSync(glossarySourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      ...(term.note ? { note: term.note } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: BOOK_ID,
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`${BOOK_ID}: ${terms.length} glossary terms`);
+};
+
 const main = () => {
   const plan = readPlan(root);
   const output = path.join(root, 'content', BOOK_ID);
@@ -79,6 +111,8 @@ const main = () => {
     path.join(root, 'content', `${BOOK_ID}-structure.json`),
     `${JSON.stringify({ chapters }, null, 2)}\n`
   );
+
+  writeGlossary(output);
 
   console.log(`${BOOK_ID}: ${published.size}/${lessons.length} lessons published, ${pending} pending, ${invalid} invalid`);
   if (invalid) process.exit(1);
