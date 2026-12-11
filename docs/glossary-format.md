@@ -14,7 +14,7 @@ Every course has one glossary file. Agents write that file and nothing else; no 
   "terms": [
     {
       "en": "computational process",
-      "ar": "العمليّة الحسابيّة",
+      "ar": "عمليّة حسابيّة",
       "firstPage": "c1-building-abstractions-with-procedures--index",
       "firstSection": "1.1",
       "note": "the owner's settled rendering; do not re-translate on later pages"
@@ -26,12 +26,20 @@ Every course has one glossary file. Agents write that file and nothing else; no 
 Fields, all required except `note`:
 
 - `en` — the English term exactly as the source uses it, lower case unless the source capitalises it.
-- `ar` — the settled Arabic rendering as it appears on the page, including the article only if the page's gloss carries one.
+- `ar` — the settled Arabic rendering as a headword: the term itself, with no definite article and no case ending, whatever form the sentence on the page needed.
 - `firstPage` — the content file slug the term first appears on, without `content/<course>/` and without `.md`.
 - `firstSection` — the section number a reader would look for it under (`1.1`, `4.3`), when the course numbers sections.
 - `note` — one line, only when the pair needs a warning: two renderings on the same page, an exception, a term that resists the rule.
 
 Rules:
+
+- **A headword is the term, not the sentence's rendering.** `ar` holds the term as a dictionary would
+  head it, so no definite article and no case ending: `وسيط فعليّ`, not `الوسيط الفعليّ`; `إغلاق`, not
+  `إغلاقاً`. Where the phrase is an إضافة, the head noun goes bare and its complement keeps its
+  article, because that is what makes it one (`صنف الأساس`, `صياغة فوق الصياغة`). An agreeing adjective
+  goes bare with its noun (`أشجار مجرّدة`). An adverbial ending stays where removing it breaks the
+  phrase (`مُنمَّطة ديناميكياً`). This applies to every course's glossary; `crafting-interpreters`'
+  542 rows are already in this form.
 
 - **The glossary carries what the book calls the thing, not what a textbook would call it.** SICP calls one construction a "broken heart"; that row belongs in the glossary. Filtering the source's own phrases out makes the glossary wrong about the book. Clean textbook terms can be added alongside as extra rows, never instead of the book's phrase.
 
