@@ -131,7 +131,7 @@ export default defineConfig({
 }
 ```
 
-### Fast Refresh (إعداد Fast Refresh)
+### Fast Refresh (التحديث السريع)
 
 ```typescript
 // vite.config.ts - Optimized Fast Refresh

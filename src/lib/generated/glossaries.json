@@ -1230,7 +1230,7 @@
       },
       {
         "en": "bubble sort",
-        "ar": "ترتيب بالفقاعة",
+        "ar": "ترتيب الفقاعة",
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page names it Bubblesort and adds خوارزمية الفقاعة"
@@ -1929,7 +1929,7 @@
       },
       {
         "en": "annotations",
-        "ar": "تعليقات توضيحية",
+        "ar": "سجل التغييرات",
         "firstPage": "v1-mercurial--index",
         "firstSection": "12.2.1"
       },
@@ -9322,7 +9322,7 @@
       },
       {
         "en": "diamond operator",
-        "ar": "مشغّل الماس",
+        "ar": "عامل ماس",
         "firstPage": "introduction--index",
         "firstSection": "Introduction"
       },
@@ -47994,7 +47994,7 @@
       },
       {
         "en": "password vault",
-        "ar": "خزانة كلمات المرور",
+        "ar": "خزينة كلمات المرور",
         "firstPage": "security-authentication--index",
         "firstSection": "54.4"
       },
@@ -48816,7 +48816,7 @@
       },
       {
         "en": "TLB",
-        "ar": "مخزن الترجمة المؤقت",
+        "ar": "مخزن الترجمة الجانبي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
@@ -48840,7 +48840,7 @@
       },
       {
         "en": "translation-lookaside buffer (TLB)",
-        "ar": "مخزن الترجمة المؤقت",
+        "ar": "مخزن الترجمة الجانبي",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19"
       },
