@@ -17,7 +17,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "مساحة للعدّاد: «أوّلًا، لنُعدِّل constructor (المُنشِئ) بحيث تكون هناك مساحة كافية للعدّاد»"
+      "explanation": "مساحة للعدّاد: «أوّلًا، لنُعدِّل **constructor (الباني)** بحيث تكون هناك مساحة كافية للعدّاد»"
     },
     {
       "id": "/book/mooc/part-14/3-finishing-the-game//moves-init",
