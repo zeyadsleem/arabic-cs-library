@@ -370,6 +370,19 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 **3. The build exiting 0 proves nothing.** In kinney, `build-kinney.mjs` exits 0 and publishes the page in English when a rule trips; only `scripts/check-kinney.mjs` catches it. Find that course's checker, run it after every batch, and read its report. The build exit code tells you nothing about whether the page is right.
 
+## Terms settled, and the residuals we accept
+
+Each line here is a decision, not a preference. Read it before you "fix" one of these words.
+
+**operator is العامل / العوامل; parameter is المعامل.** Settled against mit-6100l, where operator had been rendered five ways (المعاملات، العاملات، العوامل، مشغّل، عامل) and the split turned out to be by page family rather than by sense: the transcripts used the معامل family, the notes the عامل family, and the notes were the ones that were right. The direction of the fix follows the numbers: parameter is about 35 gloss sites library-wide and operator about 22, so operator is the word that moves.
+
+Two residuals are accepted on purpose, and neither is a bug to be tidied later:
+
+- **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
+- **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
+
+**operand is unsettled, and must not be folded into معامل.** sicp glosses it العوامل (one gloss, 52 later mentions on its pages); crafting-interpreters writes مُعامل. Neither is a library standard yet. The reason it cannot wait for a quiet day is that معامل already carries parameter, so an operand that lands on معامل gives one course two meanings for one word, which is the defect this section exists to prevent.
+
 ## Typos are not this pass
 
 A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
