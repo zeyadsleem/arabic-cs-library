@@ -1167,7 +1167,7 @@ int sumUp(int n){
 <tbody>
 <tr><td><code>leaveq</code></td><td><pre><code>mov %rbp, %rsp
 pop %rbp</code></pre></td></tr>
-<tr><td><code>callq addr <fname></code></td><td><pre><code>push %rip
+<tr><td><code>callq addr &lt;fname&gt;</code></td><td><pre><code>push %rip
 mov addr, %rip</code></pre></td></tr>
 <tr><td><code>retq</code></td><td><pre><code>pop %rip</code></pre></td></tr>
 </tbody>

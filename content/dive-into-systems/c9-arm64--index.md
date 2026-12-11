@@ -1297,19 +1297,19 @@ printf("x is %d\n", x);
 
 <table id="RecursiveSuma64">
 <thead>
-<tr><th>النسخة التكرارية</th><th>النسخة التعاودية</th></tr>
+<tr><th>Iterative</th><th>Recursive</th></tr>
 </thead>
 <tbody>
 <tr><td><pre><code>int sumDown(int n) {
     int total = 0;
     int i = n;
-    while (i > 0) {
+    while (i &gt; 0) {
         total += i;
         i--;
     }
     return total;
 }</code></pre></td><td><pre><code>int sumr(int n) {
-    if (n <= 0) {
+    if (n &lt;= 0) {
         return 0;
     }
     return n + sumr(n-1);
