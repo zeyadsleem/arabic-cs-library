@@ -3040,7 +3040,7 @@
     },
     {
       "en": "type punning",
-      "ar": "تنميط رقمي",
+      "ar": "ثنائية أنواع",
       "firstPage": "strings--index",
       "firstSection": "Strings"
     },
