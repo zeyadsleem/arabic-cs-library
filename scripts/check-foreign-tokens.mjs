@@ -313,6 +313,10 @@ function analyseLine(line) {
 // in the source either: drop them before looking for tokens.
 function proseOnly(line) {
   return line
+    // A link definition's destination is an href: markup, not prose. The
+    // label stays, so an anchor's text is still checked, and so is every
+    // other word on the line.
+    .replace(/^\s{0,3}\[[^\]]+\]:\s*\S+/, ' ')
     .replace(/`[^`]*`/g, ' ')
     .replace(/!?\[[^\]]*\]\([^)]*\)/g, (match) => match.replace(/\([^)]*\)/, ' '))
     .replace(/<[^>]*>/g, ' ')

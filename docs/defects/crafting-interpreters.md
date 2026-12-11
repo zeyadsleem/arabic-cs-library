@@ -1,8 +1,13 @@
 # Defects found while doing the terminology pass: crafting-interpreters
 
-The terminology pass is a labelling pass, so nothing here was fixed inside it.
-Each row is a page, the text as it stands, and the correction I would make.
-A separate cleanup pass can apply them in one go.
+The terminology pass is a labelling pass, so these were recorded rather than fixed inside it.
+Each row below is a page, the text as it stands, and the correction I would make; a separate
+cleanup pass can apply them in one go.
+
+The text that was broken rather than merely imperfect has since been repaired, and its rows are
+gone from this table: two merged sentences and a clause printed twice on `the-lox-language`, the
+stray English fragments on `control-flow`, and `global-variables` using one word for both
+statements and declarations.
 
 | Page | As it stands | Suggested | Note |
 | --- | --- | --- | --- |
@@ -17,9 +22,6 @@ A separate cleanup pass can apply them in one go.
 | `a-map-of-the-territory` | ولبهذه الأشجار عدّة أسماء | ولهذه الأشجار عدّة أسماء | stray ب |
 | `a-map-of-the-territory` | ففي ذلك الحين كانت الذاكرة بكلّ غالٍ | كانت الذاكرة باهظة | بكلّ غالٍ is not idiomatic |
 | `a-map-of-the-territory` | بينما "خضراوت" مصطلح طبخيّ | بينما "خضراوات" مصطلح طبخيّ | spelling, occurs twice on the page |
-| `the-lox-language` | the "لا أطيق الانتظار لأحدّد الموضع الصحيح ... لكلّ بايت من الذاكرة أُخصّصه اليوم!" sentence is printed twice in a row | keep one copy | duplicated paragraph from the import |
-| `the-lox-language` | وتنقيح أخطاء جامع نفايات قد يتركك ت يرى في أحلامك مطبوعاتٍ سداسية. لكنّ تذكّر أنّ هذا الكتاب في كون Lox الصغير هذا، الذرّات التي يتكوّن منها كلّ المادة هي بكتابة جامع نفايات خاصّنا. | وتنقيح أخطاء جامع نفايات قد يتركك ترى مطبوعاتٍ سداسية في أحلامك. لكن تذكّر أنّ هذا الكتاب يكتب جامع نفاياته الخاصّ. | two sentences merged and broken mid-word; the same clause reappears under أنواع البيانات |
-| `the-lox-language` | في كون Lox الصغير هذا، الذرّات التي يتكوّن منها كلّ المادّة هي / الذرّات التي يتكوّن منها كلّ المادة هي | keep the clause once, in أنواع البيانات only | the clause appears in two paragraphs |
 | `the-lox-language` | إلىها لاحقاً)، فلنرتقِ مستوى. | سنعود إلى ذلك لاحقاً، فلنرتقِ المستوى. | garbled sentence |
 | `the-lox-language` | أنا معاذ ضد التحويلات الضمنية في الغالب. | أنا معارضٌ للتحويلات الضمنية في الغالب. | معاذ is a name, not a word here |
 | `the-lox-language` | لم ترقَ إلى مستوىضجيجها | لم ترقَ إلى مستوى ضجيجها | missing space |
@@ -103,16 +105,10 @@ A separate cleanup pass can apply them in one go.
 | `control-flow` | تتلقّى قواعدنا اللغويةللجمل إنتاجاً جديداً | تتلقّى قواعدنا اللغوية للجمل إنتاجاً جديداً | two words run together |
 | `control-flow` | أما لغات أخرى مثل Lua وبعض نسخ BASIC فستخدم كلمة مفتاحية | أما لغات أخرى مثل Lua وبعض نسخ BASIC فتستخدم كلمة مفتاحية | spelling |
 | `control-flow` | فمهما كانت الحيلة التي يبتذرونها | فمهما كانت الحيلة التي يبتكرونها | not a word |
-| `control-flow` | فبما أن `ifStatement()` يبحث ب المدرّية عن `else` قبل أن يُرجع، فإنّ innermost استدعاء | فبما أن `ifStatement()` يبحث عن `else` قبل أن يُرجع، فإنّ الاستدعاء الأعمق | stray Latin word and a broken phrase |
-| `control-flow` | ثم تستدعي `logic_and` الدالة `equality` لمُعامليها، Returning إلى بقية قواعد التعبير | ثم تستدعي `logic_and` الدالة `equality` لمُعامليها، فتعود إلى بقية قواعد التعبير | stray Latin word |
-| `control-flow` | فذلك concern دلالي | فذلك شأنٌ دلالي | Latin word left in the Arabic |
 | `control-flow` | تكلّفتها باهظة | تكلفتها باهظة | verb form |
 | `control-flow` | لا يوفّر لنا نزع السفر حقاً الكثير | لا يوفّر لنا نزع السكر حقاً الكثير | wrong word |
 | `control-flow` | إنه مشبه ببند الشرط | إنه مشابه لبند الشرط | spelling |
 | `control-flow` | أمحلوى فاخرة فاخرة حيث يمكن التعبير | أم حلوى فاخرة حيث يمكن التعبير | two words run together, word duplicated |
-| `control-flow` | فإن الموقع على الطيف correlates مع العمر | فإن الموقع على الطيف يرتبط بالعمر | stray Latin word |
-| `control-flow` | تلك الطبقات المتراكمة من الك frosting | تلك الطبقات المتراكمة من السكر | stray Latin word |
-| `control-flow` | ولأنهناك ضغطاً دائماً ... ,it takes انضباط وتركيز | ولأنّ هناك ضغطاً دائماً ... يتطلّب الأمر انضباطاً وتركيزاً | words run together and a stray English fragment |
 | `control-flow` | أن تختار مستوى الحلاوة المناسب للغةك | أن تختار مستوى الحلاوة المناسب للغة | stray letter |
 | `functions` | مقارب مختلفة | مقاربات مختلفة | spelling, occurs twice |
 | `functions` | الحدّ هو 25*4* وسيطاً | الحدّ هو 255 وسيطاً | broken number |
@@ -134,5 +130,3 @@ A separate cleanup pass can apply them in one go.
 | `classes` | أما جزآ `.omelette` و`.filling` | أما جزءا `.omelette` و`.filling` | dual form |
 | `classes` | فعن Ruby، تتبّعاً لـ Smalltalk | فعند Ruby، تتبّعاً لـ Smalltalk | wrong preposition |
 | `classes` | [hidden classes]: http://richardartoul.github.io/jekyll/update/2015/04/26/hidden-/book/crafting-interpreters/classes/index | https://richardartoul.github.io/jekyll/update/2015/04/26/hidden-classes.html | the URL was overwritten with an internal link during the import |
-| `global-variables` | `"التصاريح" (declarations)` | `"التصريحات" (declarations)` | the page uses التصاريح for statements two lines above, so declarations and statements carry the same Arabic word here |
-| `global-variables` | `مُرسِل (receiver)` | `المستقبِل (receiver)` | مُرسِل means sender; the receiver is المستقبِل. Written correctly in the terms pass because a gloss has to name the term, and noted here rather than left silent |
