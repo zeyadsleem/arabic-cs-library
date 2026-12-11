@@ -47,5 +47,12 @@
     "kind": "clipped-arabic",
     "text": "#### Mapping over trees (التعيين على الأشجار)",
     "reason": "Recorded correction: the heading said الإسناد, which is this course's word for assignment; mapping is التعيين, the word 2.2.3's own prose uses for it four times. The Arabic changed on purpose and the reason is in the commit message that made it."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c4-metalinguistic-abstraction--index.md",
+    "kind": "clipped-arabic",
+    "text": "#### Sequences (التسلسلات)",
+    "reason": "Recorded correction: the heading said التتابعات while the course says تسلسل for sequence on 17 of its 19 pages, this page's own body included, and this heading's body is the one that says تتابع التعابير. The Arabic changed on purpose and the reason is in the commit message that made it."
   }
 ]
