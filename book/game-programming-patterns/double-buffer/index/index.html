@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -118,7 +118,7 @@
 <p>يمكنك التفكير في هذه العملية كخرطوم صغير يوجّه البكسلات إلى الشاشة. تدخل
 الألوان الفردية إلى مؤخرة الخرطوم، فيرشّها عبر الشاشة، بت واحد من البكسلات
 إلى كل بكسل دوره. إذاً كيف يعرف الخرطوم أي الألوان تذهب إلى أين؟</p>
-<p>في معظم الحواسيب، الجواب أنه يسحبها من <em>إطار التخزين</em> <span class="latin-unit" dir="ltr">(framebuffer)</span>. إطار
+<p>في معظم الحواسيب، الجواب أنه يسحبها من <strong>framebuffer (إطار التخزين)</strong>. إطار
 التخزين مصفوفة من البكسلات في الذاكرة، أي جزء من الذاكرة العشوائية <span class="latin-unit" dir="ltr">(RAM)</span>
 حيث يمثّل كل زوج من <span name="color">بايتات</span> لون بكسل واحد. وبينما
 يرشّ الخرطوم عبر الشاشة، يقرأ قيم الألوان من هذه المصفوفة، بايتاً في كل
@@ -141,7 +141,7 @@
 التخزين، يلوّن البكسلات. وما لا ندركه هو أن سائق الفيديو يسحب من إطار
 التخزين في اللحظة ذاتها التي نكتب فيها إليه. وبينما يمسح البكسلات التي
 كتبناها، يبدأ وجهنا بالظهور، ثم يسبقه لاحقاً ويتقدّم إلى بكسلات لم نكتبها
-بعد. النتيجة هي <em>التمزّق</em> <span class="latin-unit" dir="ltr">(tearing)</span>، وهو خلل بصري فظيع ترى فيه نصف شيء
+بعد. النتيجة هي <strong>tearing (التمزّق)</strong>، وهو خلل بصري فظيع ترى فيه نصف شيء
 مرسوماً على الشاشة.</p>
 <p><span name="tearing"></span></p>
 <img src="/arabic-cs-library/images/game-programming-patterns/double-buffer-1.webp" alt="سلسلة صور لإطار قيد الرسم. مؤشر يكتب البكسلات بينما يقرأها مؤشر آخر. يسبق القارئ الكاتب حتى يبدأ بقراءة بكسلات لم تُرسم بعد." />
@@ -195,20 +195,19 @@
 </aside>
 <p>وفي الوقت نفسه، تكتب شيفرة العرض لدينا في إطار التخزين <em>الآخر</em>. هذا هو المسرح
 B المظلماً. وعندما تنتهي شيفرة العرض لدينا من رسم المشهد، فإنها تبدّل الأضواء
-عبر <em>تبديل</em> <span class="latin-unit" dir="ltr">(swap)</span> المخازن. هذا يخبر عتاد الفيديو بأن يبدأ القراءة من المخزن
+عبر <strong>swap (تبديل)</strong> المخازن. هذا يخبر عتاد الفيديو بأن يبدأ القراءة من المخزن
 الثاني الآن بدلاً من الأول. ما دمنا نوقّت هذا التبديل في نهاية إحدى دورات
 التحديث، فلن نحصل على أي تمزّق، وسيظهر المشهد بأكمله دفعةً واحدة.</p>
 <p>وفي الوقت نفسه، أصبح إطار التخزين القديم متاحاً للاستخدام. نبدأ برسم الإطار
 التالي عليه. Voilà!</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>يغلّف <strong>صنف مُخزَّن</strong> <span class="latin-unit" dir="ltr">(buffered class)</span> ما يُسمّى <strong>مخزناً</strong> <span class="latin-unit" dir="ltr">(buffer)</span>: وهو جزء
+<p>يغلّف <strong>buffered class (صنف مُخزَّن)</strong> ما يُسمّى <strong>buffer (مخزناً)</strong>: وهو جزء
 من الحالة يمكن تعديله. يُعدَّل هذا المخزن بشكل تدريجي، لكننا نريد أن يرى كل
 الشيفرة الخارجية هذا التعديل على أنه تغيير ذرّي واحد. ولتحقيق ذلك، يحتفظ الصنف
-بنسختين <em>من</em> المخزن: <strong>مخزناً تالياً</strong> <span class="latin-unit" dir="ltr">(next buffer)</span> و<strong>مخزناً حالياً</strong>
-<span class="latin-unit" dir="ltr">(current buffer)</span>.</p>
+بنسختين <em>من</em> المخزن: <strong>next buffer (مخزناً تالياً)</strong> و<strong>current buffer (مخزناً حالياً)</strong>.</p>
 <p>حين تُقرأ المعلومات <em>من</em> مخزن، فإنها تُقرأ دائماً من المخزن <em>الحالي</em>. وحين
 تُكتب المعلومات <em>إلى</em> مخزن، فإن ذلك يحدث في المخزن <em>التالي</em>. وعندما تكتمل
-التغييرات، تُبدّل عملية <strong>تبديل</strong> <span class="latin-unit" dir="ltr">(swap)</span> المخزنين التالي والحالي بصورة فورية
+التغييرات، تُبدّل عملية <strong>swap (تبديل)</strong> المخزنين التالي والحالي بصورة فورية
 بحيث يصبح المخزن الجديد ظاهراً الآن للجميع. ويصبح المخزن الحالي القديم متاحاً
 الآن لإعادة الاستخدام بوصفه المخزن التالي الجديد.</p>
 <h2 id="when-to-use-it-متى-تستخدمه" dir="ltr">When to Use It <bdi dir="rtl">(متى تستخدمه)</bdi></h2>
@@ -235,7 +234,7 @@ B المظلماً. وعندما تنتهي شيفرة العرض لدينا م�
 ولهذا، آثاره على بقية قاعدة الشيفرة أقل -- معظم اللعبة لن تلاحظ الفرق أصلاً. لكن
 هناك تحفّظات يجب ذكرها.</p>
 <h3 id="the-swap-itself-takes-time-عملية-التبديل-نفسها-تستغرق-وقتا" dir="ltr">The swap itself takes time <bdi dir="rtl">(عملية التبديل نفسها تستغرق وقتاً)</bdi></h3>
-<p>يتطلب المخزن المزدوج خطوة <em>تبديل</em> <span class="latin-unit" dir="ltr">(swap)</span> بعد انتهاء تعديل الحالة. يجب أن تكون
+<p>يتطلب المخزن المزدوج خطوة <strong>swap (تبديل)</strong> بعد انتهاء تعديل الحالة. يجب أن تكون
 تلك العملية ذرّية -- لا يمكن لأي شيفرة أن تصل إلى <em>أيٍّ</em> من الحالتين أثناء
 تبديلهما. غالباً ما يكون ذلك أسرع بقدر إسناد مؤشر، لكن إن استغرق التبديل وقتاً
 أطول من تعديل الحالة في أصله، فلن نكون قد استفدنا شيئاً على الإطلاق.</p>
@@ -484,12 +483,12 @@ name="cascade">لاحقة</span> من خطوة التحديث <em>نفسها</em
 بسيط يمكننا إجراءه للحصول على أداء مخزن أحادي متماسك مع توزيع المخزن على
 كائنات متعددة.</p>
 <p>الفكرة هي أخذ مفهوم «المؤشر الحالي» و«المؤشر التالي» وتطبيقه على كل
-كائناتنا عبر تحويلهما إلى <em>إزاحات</em> <span class="latin-unit" dir="ltr">(offsets)</span> نسبية للكائن. كالتالي:</p>
+كائناتنا عبر تحويلهما إلى <strong>offsets (إزاحات)</strong> نسبية للكائن. كالتالي:</p>
 <p>^code 13</p>
 <p>يصل الممثلون إلى حالة صفعهم الحالية باستخدام <code>current_</code> كفهرس داخل مصفوفة
 الحالة. والحالة التالية هي دائماً الفهرس الآخر في المصفوفة، فيمكننا حسابها
 بـ<code>next()</code>. وتبديل الحالة يكفيه أن نبدّل قيمة الفهرس <code>current_</code>. الجزء
-الذكي هو أن <code>swap()</code> صارت الآن دالة <em>ساكنة</em> <span class="latin-unit" dir="ltr">(static)</span> -- لا يلزم استدعاؤها
+الذكي هو أن <code>swap()</code> صارت الآن دالة <strong>static (ساكنة)</strong> -- لا يلزم استدعاؤها
 إلا مرّة واحدة، وستُبدَّل حالة <em>كل</em> ممثل.</p>
 </li>
 </ul>
@@ -508,7 +507,7 @@ name="cascade">لاحقة</span> من خطوة التحديث <em>نفسها</em
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -516,8 +515,8 @@ name="cascade">لاحقة</span> من خطوة التحديث <em>نفسها</em
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -232,10 +232,10 @@ children = <span class="hljs-keyword">function</span>(<span class="hljs-params">
 }
 </code></pre>
 <p>والآن حان الوقت للتعرّف على بعض الأصدقاء.</p>
-<p><em>البرنامج</em> <span class="latin-unit" dir="ltr">(program)</span> سلسلةٌ من <em>الخطوات</em> <span class="latin-unit" dir="ltr">(steps)</span>. كل خطوة تشبه أنبوبًا في خط أنابيب—تدخل قطعةُ بياناتٍ من أحد طرفيه، فتُحوَّل بطريقةٍ ما، وتخرج من الطرف الآخر. وخطُّ أنابيبنا لا يعمل تمامًا بهذه الطريقة، لكنه تقديرٌ أوّليٌّ جيّد.</p>
-<p>يمكن لكل خطوة في برنامجنا أن تكون لها <em>حالة</em> <span class="latin-unit" dir="ltr">(state)</span>، و<code>query.state</code> قائمةُ حالاتٍ لكل خطوة، يتوافق فهرسُها مع قائمة الخطوات في <code>query.program</code>.</p>
-<p><em>الشرشور</em> <span class="latin-unit" dir="ltr">(gremlin)</span> مخلوقٌ يسافر عبر الرسم البياني منفّذًا أوامرنا. قد يكون وجودُ الشرشور في قاعدة بياناتٍ أمرًا مفاجئًا، لكنّ نسبه ترجع إلى <a href="http://euranova.eu/upl_docs/publications/an-empirical-comparison-of-graph-databases.pdf">Blueprints</a> لـTinkerpop، وإلى <a href="http://edbt.org/Proceedings/2013-Genova/papers/workshops/a29-holzschuher.pdf">لغتَي استعلام Gremlin وPacer</a>. فهو يتذكّر أين كان، ويتيح لنا إيجاد إجاباتٍ لأسئلةٍ مثيرة.</p>
-<p>أتذكر ذلك السؤال الذي أردنا الإجابة عنه بشأن أبناء عمومة ثور مُبعدين مرة؟ وقد قرّرنا أن <code>Thor.parents.parents.parents.children.children.children</code> طريقةٌ جيّدة إلى حدٍّ لا بأس بها للتعبير عن ذلك. وكلُّ نسخة <code>parents</code> أو <code>children</code> هي خطوةٌ في برنامجنا. وتحتوي كلٌّ من تلك الخطوات على مرجعٍ إلى <em>نوع الأنبوب</em> <span class="latin-unit" dir="ltr">(pipetype)</span> الخاص بها، وهو الدالة التي تؤدّي عملية تلك الخطوة.</p>
+<p><strong>program (البرنامج)</strong> سلسلةٌ من <strong>steps (الخطوات)</strong>. كل خطوة تشبه أنبوبًا في خط أنابيب—تدخل قطعةُ بياناتٍ من أحد طرفيه، فتُحوَّل بطريقةٍ ما، وتخرج من الطرف الآخر. وخطُّ أنابيبنا لا يعمل تمامًا بهذه الطريقة، لكنه تقديرٌ أوّليٌّ جيّد.</p>
+<p>يمكن لكل خطوة في برنامجنا أن تكون لها <strong>state (حالة)</strong>، و<code>query.state</code> قائمةُ حالاتٍ لكل خطوة، يتوافق فهرسُها مع قائمة الخطوات في <code>query.program</code>.</p>
+<p><strong>gremlin (الشرشور)</strong> مخلوقٌ يسافر عبر الرسم البياني منفّذًا أوامرنا. قد يكون وجودُ الشرشور في قاعدة بياناتٍ أمرًا مفاجئًا، لكنّ نسبه ترجع إلى <a href="http://euranova.eu/upl_docs/publications/an-empirical-comparison-of-graph-databases.pdf">Blueprints</a> لـTinkerpop، وإلى <a href="http://edbt.org/Proceedings/2013-Genova/papers/workshops/a29-holzschuher.pdf">لغتَي استعلام Gremlin وPacer</a>. فهو يتذكّر أين كان، ويتيح لنا إيجاد إجاباتٍ لأسئلةٍ مثيرة.</p>
+<p>أتذكر ذلك السؤال الذي أردنا الإجابة عنه بشأن أبناء عمومة ثور مُبعدين مرة؟ وقد قرّرنا أن <code>Thor.parents.parents.parents.children.children.children</code> طريقةٌ جيّدة إلى حدٍّ لا بأس بها للتعبير عن ذلك. وكلُّ نسخة <code>parents</code> أو <code>children</code> هي خطوةٌ في برنامجنا. وتحتوي كلٌّ من تلك الخطوات على مرجعٍ إلى <strong>pipetype (نوع الأنبوب)</strong> الخاص بها، وهو الدالة التي تؤدّي عملية تلك الخطوة.</p>
 <p>قد يبدو ذلك الاستعلام في نظامنا الفعلي هكذا:</p>
 <pre><code class="language-javascript">    g.<span class="hljs-title function_">v</span>(<span class="hljs-string">&#x27;Thor&#x27;</span>).<span class="hljs-title function_">out</span>().<span class="hljs-title function_">out</span>().<span class="hljs-title function_">out</span>().<span class="hljs-title function_">in</span>().<span class="hljs-title function_">in</span>().<span class="hljs-title function_">in</span>()
 </code></pre>
@@ -363,7 +363,7 @@ children = <span class="hljs-keyword">function</span>(<span class="hljs-params">
   }
 }
 </code></pre>
-<p>يتولّى السطران الأولان الفروقَ بين نسخة الدخول ونسخة الخروج. ثم نكون مستعدين لإعادة دالة نوع الأنبوب، التي تبدو إلى حدٍّ ما أشبهَ بكثير بنوع أنبوب الرأس الذي رأيناه للتوّ. وهذا مثيرٌ بعض الشيء، لأن هذه تأخذ شرشورًا كإدخال، في حين يُنشئ نوعُ أنبوب الرأس شراشيرَ <em>من العدم</em> (<em>ex nihilo</em>).</p>
+<p>يتولّى السطران الأولان الفروقَ بين نسخة الدخول ونسخة الخروج. ثم نكون مستعدين لإعادة دالة نوع الأنبوب، التي تبدو إلى حدٍّ ما أشبهَ بكثير بنوع أنبوب الرأس الذي رأيناه للتوّ. وهذا مثيرٌ بعض الشيء، لأن هذه تأخذ شرشورًا كإدخال، في حين يُنشئ نوعُ أنبوب الرأس شراشيرَ <strong>ex nihilo (من العدم)</strong>.</p>
 <p>ومع ذلك نرى النغماتَ ذاتها تتكرّر هنا، مع إضافة خطوةٍ لتهيئة الاستعلام. فإذا لم يكن هناك شرشورٌ ونفدت الحوافّ المتاحة، فإننا نسحب <span class="latin-unit" dir="ltr">(pull)</span>. وإن كان لدينا شرشورٌ لكننا لم نضبط الحالةَ بعد، فإننا نجد أيَّ حوافّ تسير في الاتجاه المناسب ونضيفها إلى حالتنا. وإن كان هناك شرشورٌ لكن رأسه الحالي لا يملك حوافَّ مناسبة، فإننا نسحب. وأخيرًا نُسقط حافةً ونُعيد شرشورًا مستنسخًا للتوّ على الرأس الذي تشير إليه.</p>
 <p>بإلقاءٍ سريعٍ على هذه الشيفرة نرى <code>!state.edges.length</code> مكرَّرًا في كل بندٍ من البنود الثلاثة. ومن المغري إعادةُ هيكلة <span class="latin-unit" dir="ltr">(refactor)</span> هذا لتقليل تعقيد تلك الجمل الشرطية. لكن مشكلتينِ تمنعاننا من ذلك.</p>
 <p>إحداهما ثانويّةٌ إلى حدٍّ ما: فالعبارةُ الثالثة <code>!state.edges.length</code> تعني شيئًا مختلفًا عن الأولى والثانية، لأن <code>state.edges</code> قد تغيّر بين الشرط الثاني والثالث. وهذا في الواقع يدفعنا إلى إعادة الهيكلة، لأن جعلَ التسمية نفسها تعني شيئين مختلفين داخل دالةٍ واحدة ليس مثاليًّا عادةً.</p>
@@ -856,7 +856,7 @@ q.<span class="hljs-title function_">run</span>() <span class="hljs-comment">// 
 <p>و يمكننا أن ندمج دالتي المُستبدِل في دالةٍ واحدة، ونستعمل دالةَ المُستبدِل الجديدة على الرسم البياني كلّه عبر <code>JSON.stringify(graph, my_cool_replacer)</code>. هذا يُعفينا من الحاجة إلى تلاعبٍ يدويّ بمُخرَج JSON، لكن الشيفرة الناتجة قد تكون فوضويّةً إلى حدٍّ كبير. جرّبها بنفسك وانظر إن استطعت أن تصل إلى حلٍّ جيّد التنظيم يتجنّب JSON المكتوب بخط اليد. (ونقاطٌ إضافية إن أمكنك حشره في تغريدة.)</p>
 <h2 id="persistence-الاستمرارية" dir="ltr">Persistence <bdi dir="rtl">(الاستمرارية)</bdi></h2>
 <p>الاستمرارية عادةً إحدى الأجزاء العسيرة في قاعدة البيانات: فالأقراص آمنةٌ نسبيًّا لكن بطيئة. وتجميعُ عمليات الكتابة في دفعات، وجعلُها ذرّية <span class="latin-unit" dir="ltr">(atomic)</span>، واليوميات <span class="latin-unit" dir="ltr">(journaling)</span>—هذه أمورٌ يصعب جعلُها سريعةً وصحيحةً معًا.</p>
-<p>ولحسن الحظ، فنحن نبني قاعدةَ بياناتٍ <em>في الذاكرة</em> <span class="latin-unit" dir="ltr">(in-memory)</span>، لذا لا نضطر للقلق من أيّ ذلك! لكننا قد نرغب أحيانًا في حفظ نسخةٍ من قاعدة البيانات محليًّا لإعادة تشغيلٍ سريعةٍ عند تحميل الصفحة. يمكننا استعمالُ المُسلسِل <span class="latin-unit" dir="ltr">(serializer)</span> الذي بنيناه للتوّ لفعل ذلك بالضبط. لنغلّفه أولًا في دالةٍ مساعدة:</p>
+<p>ولحسن الحظ، فنحن نبني قاعدةَ بياناتٍ <strong>in-memory (في الذاكرة)</strong>، لذا لا نضطر للقلق من أيّ ذلك! لكننا قد نرغب أحيانًا في حفظ نسخةٍ من قاعدة البيانات محليًّا لإعادة تشغيلٍ سريعةٍ عند تحميل الصفحة. يمكننا استعمالُ المُسلسِل <span class="latin-unit" dir="ltr">(serializer)</span> الذي بنيناه للتوّ لفعل ذلك بالضبط. لنغلّفه أولًا في دالةٍ مساعدة:</p>
 <pre><code class="language-javascript"><span class="hljs-title class_">Dagoba</span>.<span class="hljs-property">G</span>.<span class="hljs-property">toString</span> = <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) { <span class="hljs-keyword">return</span> <span class="hljs-title class_">Dagoba</span>.<span class="hljs-title function_">jsonify</span>(<span class="hljs-variable language_">this</span>) }
 </code></pre>
 <p>في JavaScript تُستدعى دالةُ <code>toString</code> الخاصة بالكائن كلَّما أُرغِط <span class="latin-unit" dir="ltr">(coerced)</span> ذلك الكائن في نصّ. فإذا كان <code>g</code> رسمًا بيانيًا، فإن <code>g+''</code> سيكون سلسلةَ JSON المُسلسَلة للرسم البياني.</p>
@@ -1003,7 +1003,7 @@ q.<span class="hljs-title function_">run</span>() <span class="hljs-comment">// 
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1011,8 +1011,8 @@ q.<span class="hljs-title function_">run</span>() <span class="hljs-comment">// 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

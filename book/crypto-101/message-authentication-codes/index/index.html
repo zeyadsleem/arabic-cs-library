@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -96,7 +96,7 @@
 تسمح صراحةً بإرسال معلومات مصادَق عليها (لكن غير مشفَّرة) إلى جانب النصّ المشفَّر
 المصادَق عليه.</p>
 <p>وكثيرًا ما، إن كان كلّ ما تريده هو الحديث عن أصالة رسالة بعينها وسلامتها، فإنّ من
-الأنسب عمليًا استعمال <em>خوارزمية توقيع</em> <span class="latin-unit" dir="ltr">(signature algorithm)</span>، وسنتحدّث عنها في فصل
+الأنسب عمليًا استعمال <strong>signature algorithm (خوارزمية توقيع)</strong>، وسنتحدّث عنها في فصل
 لاحق. أمّا الآن فكلّ ما تحتاج إلى معرفته هو أنّ مصطلح «التوقيع» يبقى عادةً محجوزًا
 للخوارزميات اللامتماثلة، في حين يتناول هذا الفصل الخوارزميات المتماثلة.</p>
 <h3 id="secure-macs-رموز-mac-الآمنة" dir="ltr">Secure MACs <bdi dir="rtl">(رموز MAC الآمنة)</bdi></h3>
@@ -104,7 +104,7 @@
 <p>وسنصمد في مواجهة مهاجم نشط. وسيُجري المهاجم <em>هجوم رسالة مختارة</em> <span class="latin-unit" dir="ltr">(chosen message
 attack)</span>. أي أنّ المهاجم سيطلب منّا الوسم الخاصّ بأيّ عدد من الرسائل <code>m_i</code>، وسنجيب
 بصدق بالوسم المناسب <code>t_i</code>.</p>
-<p>ثمّ سيحاول المهاجم أن ينتج <em>تزويرًا وجوديًّا</em> <span class="latin-unit" dir="ltr">(existential forgery)</span>، وهي طريقة فخمة
+<p>ثمّ سيحاول المهاجم أن ينتج <strong>existential forgery (تزويرًا وجوديًّا)</strong>، وهي طريقة فخمة
 لقول إنّهم سيُنتج بعض تركيبات <code>(m, t)</code> الجديدة الصالحة. والهدف الواضح للمهاجم هو
 القدرة على إنتاج وسوم صالحة <code>t^{\prime}</code> لرسائل جديدة <code>m^{\prime}</code> يختارها هو.
 وسنعدّ MAC غير آمن أيضًا إذا تمكّن المهاجم من حساب وسم جديد مختلف وصالح
@@ -215,7 +215,7 @@ IPSec. بالرموز: <code>C = E(K_C, P)</code>، و<code>t = MAC(K_M, C)</cod
 جديدة، ووقفًا لتعريفنا، فإنّ MAC غير آمن.</p>
 <p>ويُسمَّى هذا الهجوم هجوم تمديد الطول، لأنّك تمدّ رسالة صالحة. أما الحشو <code>p</code>
 الواقع في الوسط، الذي بدأ كحشو للرسالة الأصلية ثمّ صار مجرّد بيانات في وسط، فيُسمّى
-<em>حشو اللصق</em> <span class="latin-unit" dir="ltr">(glue padding)</span>، لأنّه يلصق الرسالة الأصلية <code>m</code> برسالة المهاجم <code>m^{\prime}</code>
+<strong>glue padding (حشو اللصق)</strong>، لأنّه يلصق الرسالة الأصلية <code>m</code> برسالة المهاجم <code>m^{\prime}</code>
 معًا.</p>
 <p>قد يبدو هذا الهجوم مسألة أكاديمية إلى حدٍّ كبير، وبعيدًا كلّ البعد عن مشكلة عملية.
 قد نكون برهنا على أنّ MAC غير آمن وفق تعريفنا، لكنّ الوسوم الوحيدة التي يستطيع
@@ -485,7 +485,7 @@ OCB مشابه أيضًا لـ«الكتاب الإلكتروني الشيفري
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -493,8 +493,8 @@ OCB مشابه أيضًا لـ«الكتاب الإلكتروني الشيفري
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

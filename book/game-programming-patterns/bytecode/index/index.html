@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -115,7 +115,7 @@
 <p>وكما في معظم ألعاب هذه الأيام، نحتاج أيضاً إلى القدرة على تحديث اللعبة بعد إصدارها،
 سواء لإصلاح الأخطاء أو لإضافة محتوى جديد. فإذا كانت كل هذه التعاويذ مكتوبة يدوياً
 في الشيفرة، فإن تحديثها يعني ترقيع الملف التنفيذي للعبة نفسه.</p>
-<p>ولنُذهب خطوة أبعد، ولنفترض أننا نريد أيضاً دعم <em>التعديل</em> <span class="latin-unit" dir="ltr">(modding)</span>. نريد أن يتمكّن
+<p>ولنُذهب خطوة أبعد، ولنفترض أننا نريد أيضاً دعم <strong>modding (التعديل)</strong>. نريد أن يتمكّن
 <em>المستخدمون</em> من إنشاء تعاويذهم الخاصة. فإذا كانت تلك في الشيفرة، فهذا يعني أن كل
 معدِّل يحتاج إلى سلسلة أدوات ترجمة كاملة لبناء اللعبة، علينا أن نطلق الشيفرة المصدرية
 التحكّم في زمن التنفيذ ليس ضرورياً في عيّنتنا لأننا ليس لدينا أي تعليمات للتكرار. يمكننا</p>
@@ -145,8 +145,8 @@ class="gof-pattern">المُفسِّر <span class="latin-unit" dir="ltr">(Inter
 name="magic">كسحرٍ</span> يتحوّل إلى شجرة صغيرة من الكائنات هكذا:</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/bytecode-2.webp" alt="شجرة صياغة. الثوابت الرقمية متّصلة بكائنات العوامل." />
 <aside name="magic">
-<p>أيّ «سحر» هذا؟ إنه بسيط — <em>التحليل</em> <span class="latin-unit" dir="ltr">(parsing)</span>. فأداة التحليل تأخذ سلسلة من
-المحارف وتحوّلها إلى <em>شجرة بناء مجرّدة</em> <span class="latin-unit" dir="ltr">(abstract syntax tree)</span>، وهي مجموعة من
+<p>أيّ «سحر» هذا؟ إنه بسيط — <strong>parsing (التحليل)</strong>. فأداة التحليل تأخذ سلسلة من
+المحارف وتحوّلها إلى <strong>abstract syntax tree (شجرة بناء مجرّدة)</strong>، وهي مجموعة من
 الكائنات تمثّل البنية النحوية للنص.</p>
 <p>وفَصَنتَ واحدة من هذه، تكون قد حصلت على نصف مترجم.</p>
 </aside>
@@ -241,7 +241,7 @@ name="jit">مشاكل أمنية</span> <span class="latin-unit" dir="ltr">(secu
 </aside>
 <p>ولنسمّ محاكيّنا الصغير <span name="virtual"><em>آلة افتراضية</em></span> (<em>virtual
 machine</em>) أو «VM» اختصاراً، ونسمّي شيفرة الآلة الثنائية التخيلية التي ينفّذها
-<em>شيفرة بايت</em> <span class="latin-unit" dir="ltr">(bytecode)</span>. فهي تملك مرونة وسهولة تعريف الأشياء في البيانات، لكن أداءها
+<strong>bytecode (شيفرة بايت)</strong>. فهي تملك مرونة وسهولة تعريف الأشياء في البيانات، لكن أداءها
 أفضل من التمثيلات الأعلى مستوى مثل نمط المُفسِّر.</p>
 <aside name="virtual">
 <p>في أوساط لغات البرمجة، مصطلحا «الآلة الافتراضية» و«المُفسِّر» مترادفان، وأنا
@@ -253,7 +253,7 @@ machine</em>) أو «VM» اختصاراً، ونسمّي شيفرة الآلة 
 هذا النمط نفسك، فستكون على الأقل قد فهمت Lua ولغات أخرى كثيرة مُنفَّذة باستخدامه
 بصورة أفضل.</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>تعرّف <strong>مجموعة تعليمات</strong> <span class="latin-unit" dir="ltr">(instruction set)</span> العمليات منخفضة المستوى التي يمكن
+<p>تعرّف <strong>instruction set (مجموعة تعليمات)</strong> العمليات منخفضة المستوى التي يمكن
 تنفيذها. وتُرمَّز سلسلة من التعليمات في صورة <strong>تسلسل بايتات</strong>. وتنفّذ <strong>آلة افتراضية</strong>
 <span class="latin-unit" dir="ltr">(virtual machine)</span> هذه التعليمات واحدة تلو الأخرى، مستخدمةً <strong>مكدّساً للقيم
 الوسيطة</strong>. وبدمج التعليمات، يمكن تعريف سلوك معقّد عالي المستوى.</p>
@@ -441,7 +441,7 @@ name="stack-machine">بمكدّس</span>.</p>
 <h3 id="behavior-composition-السلوك-التركيب" dir="ltr">Behavior = composition <bdi dir="rtl">(السلوك = التركيب)</bdi></h3>
 <p>إذا نظرنا إلى آلتنا الافتراضية الصغيرة كأنها لغة برمجة، فكل ما تدعمه الآن هو
 دالتان مدمجتان ومعاملات ثابتة لهما. ولجعل شيفرة البايت تشبه <em>السلوك</em>، فالأمر الذي
-ينقصنا هو <em>التركيب</em> <span class="latin-unit" dir="ltr">(composition)</span>.</p>
+ينقصنا هو <strong>composition (التركيب)</strong>.</p>
 <p>يحتاج مصمّمونا إلى أن يتمكّنوا من إنشاء تعبيرات تجمع قيماً مختلفة بطرق مثيرة. ولأبسط مثال، يريدون تعاويذ تعدّل إحصاءً <em>بمقدار</em> معيّن بدلاً من <em>إلى</em> مقدار معيّن.</p>
 <p>وهذا يتطلّب أخذ القيمة الحالية للإحصاء في الحسبان. ولدينا تعليمات لـ<em>كتابة</em> إحصاء،
 لكننا بحاجة إلى إضافة بضع تعليمات لـ<em>قراءة</em> الإحصاءات:</p>
@@ -664,7 +664,7 @@ name="errors">«غير صالحة»</span> من قبل المستخدمين أم
 المطاف إلى الرغبة في إعادة استخدام قطع من شيفرة البايت بدلاً من نسخها واللصقها.
 وقد ترغب في شيء مثل الإجراءات القابلة للاستدعاء.</p>
 <p>في أبسط أشكالها، لا تكون الإجراءات أعقد بكثير من قفزة. الفرق الوحيد هو أن الآلة
-الافتراضية تحتفظ بمكدّس <em>إرجاع</em> <span class="latin-unit" dir="ltr">(return)</span> ثانٍ. فحين تنفّذ تعليمة «استدعاء»، تدفع
+الافتراضية تحتفظ بمكدّس <strong>return (إرجاع)</strong> ثانٍ. فحين تنفّذ تعليمة «استدعاء»، تدفع
 فهرس التعليمة الحالية إلى مكدّس الإرجاع ثم تقفز إلى شيفرة البايت المستدعاة. وحين
 تصادف «إرجاعاً»، يسحب الآلة الافتراضية الفهرس من مكدّس الإرجاع ويقفز إليه.</p>
 </li>
@@ -882,7 +882,7 @@ class="gof-pattern">المُفسِّر <span class="latin-unit" dir="ltr">(Inter
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -890,8 +890,8 @@ class="gof-pattern">المُفسِّر <span class="latin-unit" dir="ltr">(Inter
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

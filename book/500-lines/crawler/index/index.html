@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -106,7 +106,7 @@
     links = parse_links(response)
     q.add(links)
 </code></pre>
-<p>افتراضياً، تكون عمليات المقبس <em>حاجبة</em> <span class="latin-unit" dir="ltr">(blocking)</span>: فحين يستدعي الخيط تابعاً مثل <code>connect</code> أو <code>recv</code>، يتوقف حتى تكتمل العملية.<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup> ولكي ننزّل صفحات كثيرة دفعة واحدة، نحتاج إلى خيوط كثيرة. ويقلّل التطبيق المتطوّر تكلفة إنشاء الخيوط بالاحتفاظ بخيوط خاملة في مجموعة خيوط، ثم استئجارها لإعادة استخدامها في المهام اللاحقة؛ وهو يفعل الشيء نفسه مع المقابس في مجموعة اتصالات.</p>
+<p>افتراضياً، تكون عمليات المقبس <strong>blocking (حاجبة)</strong>: فحين يستدعي الخيط تابعاً مثل <code>connect</code> أو <code>recv</code>، يتوقف حتى تكتمل العملية.<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup> ولكي ننزّل صفحات كثيرة دفعة واحدة، نحتاج إلى خيوط كثيرة. ويقلّل التطبيق المتطوّر تكلفة إنشاء الخيوط بالاحتفاظ بخيوط خاملة في مجموعة خيوط، ثم استئجارها لإعادة استخدامها في المهام اللاحقة؛ وهو يفعل الشيء نفسه مع المقابس في مجموعة اتصالات.</p>
 <p>ومع ذلك، الخيوط باهظة، وأنظمة التشغيل تفرض مجموعة متنوعة من الحدود الصارمة على عدد الخيوط التي قد تكون لعملية أو مستخدم أو آلة. وعلى نظام جيسي، يكلّف خيط Python نحو 50 كيلوبايت من الذاكرة، وإنشاء عشرات الآلاف من الخيوط يسبب أعطالاً. فإذا وسّعنا إلى عشرات الآلاف من العمليات المتزامنة على مقابس متزامنة، نفدنا من الخيوط قبل أن ننفد من المقابس. فالحمل الزائد لكل خيط أو حدود النظام على الخيوط هي عنق الزجاجة.</p>
 <p>وفي مقاله المؤثر «مشكلة C10K»<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup>، يشرح دان كيجل قيود تعدد الخيوط بالنسبة التزامن الإدخال/الإخراج. ويبدأ بقوله:</p>
 <blockquote>
@@ -115,7 +115,7 @@
 <p>ابتكر كيجل مصطلح «C10K» عام 1999. عشرة آلاف اتصال تبدو رقماً صغيراً الآن، لكن المشكلة لم تتغيّر إلا في الحجم لا في النوع. فقد كان استخدام خيط لكل اتصال لتحقيق C10K غير عملي. أما الآن فالحد أعلى بمراتب كثير. وبالفعل، سيعمل زاحف الويب التجريبي لدينا بخيوط تماماً. لكن في التطبيقات فائقة الحجم، وبمئات الآلاف من الاتصالات، يبقى الحد قائماً: هناك حد تتجاوزه معظم الأنظمة فتظل قادرة على إنشاء المقابس لكنها نفدت من الخيوط. كيف نتغلب على ذلك؟</p>
 <h2 id="async-غير-المتزامن" dir="ltr">Async <bdi dir="rtl">(غير المتزامن)</bdi></h2>
 <p>تؤدي أطر الإدخال/الإخراج غير المتزامن عمليات متزامنة في خيط واحد باستخدام
-مقابس <em>غير حاجبة</em> <span class="latin-unit" dir="ltr">(non-blocking)</span>. وفي زاحفنا غير المتزامن، نجعل المقبس غير حاجب
+مقابس <strong>non-blocking (غير حاجبة)</strong>. وفي زاحفنا غير المتزامن، نجعل المقبس غير حاجب
 قبل أن نبدأ الاتصال بالخادم:</p>
 <pre><code class="language-python">sock = socket.socket()
 sock.setblocking(<span class="hljs-literal">False</span>)
@@ -462,7 +462,7 @@ StopIteration: done
         <span class="hljs-built_in">print</span>(<span class="hljs-string">&#x27;connected!&#x27;</span>)
 </code></pre>
 <p>أصبح <code>fetch</code> الآن دالة مولّد لا دالة عادية، لأنها تحتوي عبارة <code>yield</code>. وننشئ شيئاً مستقبلياً معلَّقاً، ثم نُنزّله لنوقف <code>fetch</code> حتى يصبح المقبس جاهزاً. أمّا الدالة الداخلية <code>on_connected</code> فتُحلّ الشيء المستقبلي.</p>
-<p>لكن حين يُحلّ الشيء المستقبلي، ما الذي يستأنف المولّد؟ نحتاج إلى <em>مُشغِّل</em> <span class="latin-unit" dir="ltr">(driver)</span> للكوروتين. ولنسمّه «مهمة» <span class="latin-unit" dir="ltr">(task)</span>:</p>
+<p>لكن حين يُحلّ الشيء المستقبلي، ما الذي يستأنف المولّد؟ نحتاج إلى <strong>driver (مُشغِّل)</strong> للكوروتين. ولنسمّه «مهمة» <span class="latin-unit" dir="ltr">(task)</span>:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Task</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, coro</span>):
         <span class="hljs-variable language_">self</span>.coro = coro
@@ -508,7 +508,7 @@ loop()
                 <span class="hljs-comment"># Done reading.</span>
                 <span class="hljs-keyword">break</span>
 </code></pre>
-<p>هذه الشيفرة، التي تقرأ رسالة كاملة من مقبس، تبدو مفيدة على نطاق عام. فكيف يمكننا تجزئتها من <code>fetch</code> إلى روتين فرعي؟ والآن يدخل على المسرح تعبير <code>yield from</code> المحتفى به في Python 3. فهو يتيح لمولّد أن <em>يفوّض</em> <span class="latin-unit" dir="ltr">(delegate)</span> العمل لمولّد آخر.</p>
+<p>هذه الشيفرة، التي تقرأ رسالة كاملة من مقبس، تبدو مفيدة على نطاق عام. فكيف يمكننا تجزئتها من <code>fetch</code> إلى روتين فرعي؟ والآن يدخل على المسرح تعبير <code>yield from</code> المحتفى به في Python 3. فهو يتيح لمولّد أن <strong>delegate (يفوّض)</strong> العمل لمولّد آخر.</p>
 <p>ولكي نرى كيف، لنعد إلى مثال المولّد البسيط:</p>
 <pre><code class="language-python"><span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">def</span> <span class="hljs-title function_">gen_fn</span>():
 <span class="hljs-meta">... </span>    result = <span class="hljs-keyword">yield</span> <span class="hljs-number">1</span>
@@ -915,7 +915,7 @@ Exception: error
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -923,8 +923,8 @@ Exception: error
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

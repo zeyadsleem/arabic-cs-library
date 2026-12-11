@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "أنواع كقيم: «أنظمة الانعكاس (reflection) في بعض اللغات تتيح لك التعامل مع أنواع برنامجك أمراً وقت التشغيل»"
+      "explanation": "أنواع كقيم: «reflection (أنظمة الانعكاس) في بعض اللغات تتيح لك التعامل مع أنواع برنامجك أمراً وقت التشغيل»"
     },
     {
       "id": "/book/game-programming-patterns/command/index//gof-list",

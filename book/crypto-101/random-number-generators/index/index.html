@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -388,9 +388,9 @@ NIST، لكنّهما توصّلا إلى <code>Q'</code> خاصّة بهما. �
 624 عددًا صحيحًا غير سالب بطول 32 بتًّا، وعلى فهرس <code>i</code> يشير إلى العدد الحالي.
 وهي تتألّف من ثلاث خطوات:</p>
 <p>#. دالة تهيئة اختياريّة، تُنتج حالة أوّليّة من قيمة عشوائيّة صغيرة تُسمّى
-<em>البذرة</em> <span class="latin-unit" dir="ltr">(seed)</span>.
+<strong>seed (البذرة)</strong>.
 #. دالة توليد حالة، تُنتج حالة جديدة من الحالة القديمة.
-#. دالة استخراج، تُسمّى أيضًا دالة <em>التقويم</em> <span class="latin-unit" dir="ltr">(tempering)</span>، تُنتج عددًا عشوائيًّا من
+#. دالة استخراج، تُسمّى أيضًا دالة <strong>tempering (التقويم)</strong>، تُنتج عددًا عشوائيًّا من
 العنصر الحالي للحالة (العنصر الذي يشير إليه الفهرس <code>i</code>).</p>
 <p>وفي كلّ مرّة تُستدعى فيها دالة الاستخراج، يُزاد الفهرس الذي يشير إلى العدد
 الحالي. ومتى استُهلكت كلّ عناصر الحالة الحالية في إنتاج عدد، تُستدعى دالة توليد
@@ -404,7 +404,7 @@ NIST، لكنّهما توصّلا إلى <code>Q'</code> خاصّة بهما. �
 آمنًا تشفيريًّا.</p>
 <h3 id="the-initialization-function-دالة-التهيئة" dir="ltr">The initialization function <bdi dir="rtl">(دالة التهيئة)</bdi></h3>
 <p>تنشئ دالة التهيئة نسخةً من مصفوفة حالة Mersenne Twister انطلاقًا من عدد عشوائيّ
-أوّليّ صغير يُسمّى <em>البذرة</em> <span class="latin-unit" dir="ltr">(seed)</span>.</p>
+أوّليّ صغير يُسمّى <strong>seed (البذرة)</strong>.</p>
 <p>وتبدأ المصفوفة بالبذرة نفسها. ثمّ يُنتَج كلّ عنصر تالٍ من ثابت، والعنصر
 السابق، وفهرس العنصر الجديد. وتُنتَج العناصر إلى أن يصير عددها 624.</p>
 <p>وهذا هو شيفرة بايثون المصدرية:</p>
@@ -467,7 +467,7 @@ def temper(y):
     return y
 </code></pre>
 <p>قد لا يكون ذلك واضحًا، خاصّة إن لم تكن معتادًا على الحساب الثنائي، لكنّ هذه
-الدالة <em>متباينة</em> <span class="latin-unit" dir="ltr">(bijective)</span> أو <em>أحاديّة القيمة</em> <span class="latin-unit" dir="ltr">(one-to-one)</span>: فكلّ دخل من أعداد صحيحة بطول
+الدالة <strong>bijective (متباينة)</strong> أو <strong>one-to-one (أحاديّة القيمة)</strong>: فكلّ دخل من أعداد صحيحة بطول
 32 بتًّا يقابله خرج واحد بالضبط، وبالمثل في الاتجاه المعاكس: لكلّ عدد صحيح بطول
 32 بتًّا نحصل عليه كخرج، كان هناك بالضبط عدد صحيح واحد بطول 32 بتًّا يمكن أن
 يكون مصدره. ولأنّها تستعمل الإزاحتين يمينًا ويسارًا، فقد يبدو للوهلة الأولى
@@ -549,7 +549,7 @@ def _undo_shift_1(y):
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -557,8 +557,8 @@ def _undo_shift_1(y):
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

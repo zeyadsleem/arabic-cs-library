@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -180,11 +180,11 @@ abstract sig Server extends Endpoint {
     all r1, r2: HttpRequest | r1.url = r2.url implies r1.response = r2.response 
 } for 3 
 </code></pre>
-<p>بالإعطاء لهذا الأمر <code>check</code>، يستكشف المحلّل كل سلوك ممكن للنظام (حتى الحد المحدَّد)، وعندما يجد سلوكاً ينتهك الخاصية، يعرض ذلك النموذج بوصفه <em>مثالاً مضاداً</em> <span class="latin-unit" dir="ltr">(counterexample)</span>، كما هو مبيّن في fig http 2a و fig http 2b.</p>
+<p>بالإعطاء لهذا الأمر <code>check</code>، يستكشف المحلّل كل سلوك ممكن للنظام (حتى الحد المحدَّد)، وعندما يجد سلوكاً ينتهك الخاصية، يعرض ذلك النموذج بوصفه <strong>counterexample (مثالاً مضاداً)</strong>، كما هو مبيّن في fig http 2a و fig http 2b.</p>
 <p><img src="/arabic-cs-library/images/500-lines/same-origin-policy-1-fig_http_2a.webp" alt="مثال مضاد عند الزمن 0"></p>
 <p><img src="/arabic-cs-library/images/500-lines/same-origin-policy-2-fig_http_2b.webp" alt="مثال مضاد عند الزمن 1"></p>
 <p>يُظهر هذا المثال المضاد مرة أخرى طلب HTTP يُنجَزه عميل، لكن مع خادمين مختلفين. (وفي المُصوِّر البصري لـ Alloy، تُميَّز العناصر من النوع نفسه بإلحاق لواحق رقمية بأسمائها؛ وإذا كان هناك عنصر واحد فقط من نوع معيّن فلا تُضاف أي لاحقة. وكل اسم يظهر في مخطّط لقطة هو اسم عنصر. لذا—وربما بدا ذلك مربكاً في أول نظرة—فالأسماء <code>Domain</code> و<code>Path</code> و<code>Resource</code> و<code>Url</code> تشير جميعها إلى عناصر مفردة، لا إلى أنواع.)</p>
-<p>لاحظ أن DNS يربط <code>Domain</code> بـ <code>Server0</code> و<code>Server1</code> معاً (وهذا في الواقع ممارسة شائعة لموازنة الحمل)، لكن <code>Server1</code> فقط هو ما يربط <code>Path</code> بعنصر مورد، مما يجعل <code>HttpRequest1</code> ينتج استجابة فارغة: خطأ آخر في نموذجنا. ولإصلاحه، نضيف <em>حقيقةَ</em> <span class="latin-unit" dir="ltr">(fact)</span> في Alloy تسجّل أن أي خادمين يربط DNS بينهما مضيف واحدَ لهما، يوفّران مجموعة الموارد نفسها:</p>
+<p>لاحظ أن DNS يربط <code>Domain</code> بـ <code>Server0</code> و<code>Server1</code> معاً (وهذا في الواقع ممارسة شائعة لموازنة الحمل)، لكن <code>Server1</code> فقط هو ما يربط <code>Path</code> بعنصر مورد، مما يجعل <code>HttpRequest1</code> ينتج استجابة فارغة: خطأ آخر في نموذجنا. ولإصلاحه، نضيف <strong>fact (حقيقةَ)</strong> في Alloy تسجّل أن أي خادمين يربط DNS بينهما مضيف واحدَ لهما، يوفّران مجموعة الموارد نفسها:</p>
 <pre><code class="language-alloy">fact ServerAssumption {
   all s1, s2: Server | 
     (some Dns.map.s1 &amp; Dns.map.s2) implies s1.resources = s2.resources
@@ -236,7 +236,7 @@ abstract sig Server extends Endpoint {
 <p>فمثلاً، لفهم القيد <code>documents.end = documents.start + from -&gt; doc</code> تذكّر أن <code>documents</code> علاقة من ثلاثة أعمدة على المتصفّحات والمستندات والأزمنة. ويأتي الحقلان <code>start</code> و<code>end</code> من تصريح <code>Call</code> (الذي لم نره بعد، لكنه مُدرَج في القائمة في نهاية الفصل)، ويمثّلان زمنَي بداية الاستدعاء ونهايته. ويعطي التعبير <code>documents.end</code> الربط من المتصفّحات إلى المستندات عند انتهاء الاستدعاء. لذا يقول هذا القيد إن الربط بعد الاستدعاء هو نفسه، باستثناء مُدخل جديد في الجدول يربط <code>from</code> بـ <code>doc</code>.</p>
 <p>وتستخدم بعض القيود مشغّل الاستبدال العلائقي <code>++</code>: فـ <code>e1 ++ e2</code> يحتوي جميع الثنائيات <span class="latin-unit" dir="ltr">(tuples)</span> في <code>e2</code>، إضافةً إلى أي ثنائيات في <code>e1</code> يكون عنصرها الأول ليس العنصر الأول لأي ثنائية في <code>e2</code>. فمثلاً، القيد <code>content.end = content.start ++ doc -&gt; response</code> يقول إن ربط <code>content</code> بعد الاستدعاء سيُحدَّث ليربط <code>doc</code> بـ <code>response</code> (مستبدلاً أي ربط سابق لـ <code>doc</code>). ولو استخدمنا مشغّل الاتحاد <code>+</code> بدلاً من ذلك، لأمكن (على نحو غير صحيح) أن يُربط المستند نفسه بعدة موارد في الحالة اللاحقة.</p>
 <h3 id="script-السكربت" dir="ltr">Script <bdi dir="rtl">(السكربت)</bdi></h3>
-<p>بعد ذلك، سنبني على نموذجي HTTP والمتصفّح لنقدّم <em>السكربتات من جهة العميل</em> <span class="latin-unit" dir="ltr">(client-side scripts)</span>، وهي قطع شيفرة (عادةً بـ JavaScript) تُنفَّذ داخل مستند في المتصفّح (<code>context</code>).</p>
+<p>بعد ذلك، سنبني على نموذجي HTTP والمتصفّح لنقدّم <strong>client-side scripts (السكربتات من جهة العميل)</strong>، وهي قطع شيفرة (عادةً بـ JavaScript) تُنفَّذ داخل مستند في المتصفّح (<code>context</code>).</p>
 <pre><code class="language-alloy">sig Script extends Client { context: Document }
 </code></pre>
 <p>السكربت كيان ديناميكي يستطيع أن ينفّذ نوعين مختلفين من الأفعال: (1) أن يُرسِل طلبات HTTP (أي طلبات Ajax)، و(2) أن ينفّذ عمليات المتصفّح لتعديل محتوى المستند وخصائصه. ومرونة السكربتات من جهة العميل إحدى المحفّزات الرئيسية للتطوّر السريع لـ Web 2.0، لكنها أيضاً السبب الذي أُنشئت سياسة الأصل نفسه من أجله في المقام الأول. فبدون سياسة الأصل نفسه، كان بإمكان السكربتات أن تُرسِل طلبات اعتباطية إلى الخوادم، أو أن تعدّل المستندات داخل المتصفّح بحرية—وكون أمراً سيئاً إن اتضح أن واحداً أو أكثر من تلك السكربتات خبيث.</p>
@@ -254,7 +254,7 @@ pred noDocumentChange[start, end: Time] {
   content.end = content.start and domain.end = domain.start  
 }
 </code></pre>
-<p>ما نوع العمليات التي يمكن أن ينفّذها السكربت على المستندات؟ أولاً، نقدّم فكرة عامة عن <em>عمليات المتصفّح</em> <span class="latin-unit" dir="ltr">(browser operations)</span> لتمثيل مجموعة من دوال واجهة المتصفّح <span class="latin-unit" dir="ltr">(browser API)</span> التي يمكن استدعاؤها من قِبل سكربت:</p>
+<p>ما نوع العمليات التي يمكن أن ينفّذها السكربت على المستندات؟ أولاً، نقدّم فكرة عامة عن <strong>browser operations (عمليات المتصفّح)</strong> لتمثيل مجموعة من دوال واجهة المتصفّح <span class="latin-unit" dir="ltr">(browser API)</span> التي يمكن استدعاؤها من قِبل سكربت:</p>
 <pre><code class="language-alloy">abstract sig BrowserOp extends Call { doc: Document }{
   from in Script and to in Browser
   doc + from.context in to.documents.start
@@ -627,7 +627,7 @@ sig Time {}
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -635,8 +635,8 @@ sig Time {}
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

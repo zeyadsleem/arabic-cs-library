@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -103,7 +103,7 @@
 <a href="http://en.wikipedia.org/wiki/Event-driven_programming"><em>البرمجة
 القائمة على الأحداث</em></a>.</p>
 </aside>
-<p>ولكي تستقبل هذه الرسائل، يوجد في أعماق شيفرتك مكان ما <em>حلقة أحداث</em> <span class="latin-unit" dir="ltr">(event loop)</span>.
+<p>ولكي تستقبل هذه الرسائل، يوجد في أعماق شيفرتك مكان ما <strong>event loop (حلقة أحداث)</strong>.
 وهي تبدو تقريباً على هذا النحو:</p>
 <p>^code event-loop</p>
 <p>الاستدعاء إلى <code>getNextEvent()</code> يسحب شيئاً من إدخال المستخدم غير المعالَج إلى
@@ -111,13 +111,13 @@
 هو أن التطبيق <em>يسحب</em> الحدث حين يريده <em>هو</em>. لا يقفز نظام التشغيل فحسب إلى شيفرة ما
 في تطبيقك عندما يلمس المستخدم جهازاً طرفياً.</p>
 <aside name="interrupt">
-<p>على النقيض، <em>المقاطعات</em> <span class="latin-unit" dir="ltr">(interrupts)</span> القادمة من نظام التشغيل <em>تعمل</em> هكذا فعلاً. فحين
+<p>على النقيض، <strong>interrupts (المقاطعات)</strong> القادمة من نظام التشغيل <em>تعمل</em> هكذا فعلاً. فحين
 تقع مقاطعة، يوقف نظام التشغيل ما كان تطبيقك يفعله ويفرض عليه القفز إلى معالج
 المقاطعة. وهذا الفجائية هي سبب صعوبة التعامل مع المقاطعات.</p>
 </aside>
 <p>وهذا يعني أن حين يأتي إدخال المستخدم، فإن عليه أن يذهب إلى مكان ما حتى لا يفقده
 نظام التشغيل بين لحظة إبلاغ سائق الجهاز عنه ولحظة استدعاء تطبيقك لـ
-<code>getNextEvent()</code>. ذلك المكان هو <em>طابور</em> <span class="latin-unit" dir="ltr">(queue)</span>.</p>
+<code>getNextEvent()</code>. ذلك المكان هو <strong>queue (طابور)</strong>.</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/event-queue-1.webp" alt="طابور أحداث. نظام التشغيل يضع فيه أحداث Shift وDown وUp وClick، والدالة getNextEvent() تسحبها منه." />
 <p>حين يأتي إدخال المستخدم، يضيفه نظام التشغيل إلى طابور من الأحداث غير المعالَجة.
 وحين تستدعي <code>getNextEvent()</code>، فإنها تسحب أقدم حدث من الطابور وتسلمه إلى تطبيقك.</p>
@@ -183,7 +183,7 @@ href="/arabic-cs-library/book/game-programming-patterns/game-loop/index" class="
 <li><strong>المشكلة 1: الواجهة البرمجية تحجب المستدعي حتى يعالج محرّك الصوت الطلب
 بالكامل.</strong></li>
 </ul>
-<p>دالتنا <code>playSound()</code> <em>متزامنة</em> <span class="latin-unit" dir="ltr">(synchronous)</span> -- فهي لا تعود إلى المستدعي حتى تخرج
+<p>دالتنا <code>playSound()</code> <strong>synchronous (متزامنة)</strong> -- فهي لا تعود إلى المستدعي حتى تخرج
 النغمات من السمّاعات. فإن كان على ملف صوت أن يُحمَّل من القرص أولاً، فقد يستغرق
 ذلك وقتاً. وفي هذه الأثناء، تكون بقية اللعبة متجمّدة.</p>
 <p>متجاهلين ذلك مؤقتاً، ننتقل. في شيفرة الذكاء الاصطناعي، نضيف استدعاءً يُطلق أنة
@@ -220,7 +220,7 @@ Hatsworth in the Puzzling Adventure</a>. وحلّي هناك مشابه لما �
 <li><strong>المشكلة 3: تُعالَج الطلبات على الخيط الخطأ.</strong></li>
 </ul>
 <p>القاسم المشترك بين هذه المشكلات هو أن محرّك الصوت يفسّر استدعاء <code>playSound()</code> على
-أنه: «أسقط كل شيء واعزف الصوت الآن!» <em>الفورية</em> <span class="latin-unit" dir="ltr">(immediacy)</span> هي المشكلة. فأنظمة اللعبة
+أنه: «أسقط كل شيء واعزف الصوت الآن!» <strong>immediacy (الفورية)</strong> هي المشكلة. فأنظمة اللعبة
 الأخرى تستدعي <code>playSound()</code> <em>متى شاء لها</em>، لكن ليس بالضرورة حين يكون ملائماً لمحرّك
 الصوت أن يعالج ذلك الطلب. ولإصلاح ذلك، سنفصل <em>استقبال</em> الطلب عن <em>معالجته</em>.</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
@@ -706,7 +706,7 @@ class="pattern">مجمّع الكائنات</a>.</p>
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -714,8 +714,8 @@ class="pattern">مجمّع الكائنات</a>.</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

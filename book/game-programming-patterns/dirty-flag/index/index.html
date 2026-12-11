@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,7 +85,7 @@
 <h2 id="intent-النية" dir="ltr">Intent <bdi dir="rtl">(النية)</bdi></h2>
 <p><em>تجنّب العمل غير الضروري بتأجيله حتى تصبح النتيجة مطلوبة.</em></p>
 <h2 id="motivation-الدافع" dir="ltr">Motivation <bdi dir="rtl">(الدافع)</bdi></h2>
-<p>تملك كثير من الألعاب شيئاً يُسمّى <em>شجرة المشهد</em> <span class="latin-unit" dir="ltr">(scene graph)</span>. وهذه بنية بيانات ضخمة
+<p>تملك كثير من الألعاب شيئاً يُسمّى <strong>scene graph (شجرة المشهد)</strong>. وهذه بنية بيانات ضخمة
 تحتوي كل الكائنات في العالم. ويستخدم محرّك العرض هذا لتحديد أين تُرسم الأشياء على
 الشاشة.</p>
 <p>في أبسط صورها، شجرة المشهد مجرّد قائمة مسطّحة من الكائنات. ولكل كائن نموذج، أو شكل
@@ -98,7 +98,7 @@
 <p>وكيف ولماذا يعمل ذلك متروك كتمرين للقارئ.</p>
 </aside>
 <p>حين يرسم العارض كائناً، فإنه يأخذ نموذج الكائن، ويطبّق التحويل عليه، ثم يرسمه في
-ذلك الموضع في العالم. لو كان لدينا كيس <em>مشاهد</em> (scene <em>bag</em>) لا شجرة <em>مشهد</em>
+ذلك الموضع في العالم. لو كان لدينا كيس <strong>scene <em>bag</em> (مشاهد)</strong> لا شجرة <em>مشهد</em>
 (scene <em>graph</em>)، فهنا ينتهي الأمر وتكون الحياة بسيطة.</p>
 <p>لكن معظم أشجار المشهد <span name="hierarchical"><em>هرمية</em></span> <span class="latin-unit" dir="ltr">(hierarchical)</span>. فقد
 يكون للكائن في الشجرة كائن أصل مرتبط به. في تلك الحالة، يكون تحويله نسبياً إلى موضع
@@ -171,7 +171,7 @@
 <aside name="decoupling">
 <p>من اللافت كم مقدار ما في هندسة البرمجيات هو هندسة انزلاق صغير متعمَّد.</p>
 </aside>
-<p>ولن نفعل ذلك، نضيف <em>علماً</em> <span class="latin-unit" dir="ltr">(flag)</span> إلى كل كائن في الشجرة. و«العلامة» و«البت»
+<p>ولن نفعل ذلك، نضيف <strong>flag (علماً)</strong> إلى كل كائن في الشجرة. و«العلامة» و«البت»
 مترادفتان في البرمجة -- فكلاهما يعني خلية بيانات واحدة من البايت يمكن أن تكون في
 إحدى حالتين. ونسميهما «صحيح» و«خطأ»، أو أحياناً «مضبوطة» و«ممسوحة». وسأستخدم هذه
 الكلمات تبادلياً.</p>
@@ -201,8 +201,8 @@
 </li>
 </ul>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>تتغيّر مجموعة من <strong>البيانات الأولية</strong> <span class="latin-unit" dir="ltr">(primary data)</span> مع الزمن. وتُحدَّد مجموعة من
-<strong>البيانات المشتقّة</strong> <span class="latin-unit" dir="ltr">(derived data)</span> منها عبر <strong>عملية مكلفة</strong>. وتتتبّع <strong>علامة
+<p>تتغيّر مجموعة من <strong>primary data (البيانات الأولية)</strong> مع الزمن. وتُحدَّد مجموعة من
+<strong>derived data (البيانات المشتقّة)</strong> منها عبر <strong>عملية مكلفة</strong>. وتتتبّع <strong>علامة
 «وسخ»</strong> متى تكون البيانات المشتقّة خارج التزامن مع البيانات الأولية. وهي
 <strong>تُضبط حين تتغيّر البيانات الأولية</strong>. فإذا كانت العلامة مضبوطة عند الحاجة إلى البيانات
 المشتقّة، <strong>فإنها تُعالَج من جديد وتُمسح العلامة.</strong> وإلا، فاستُخدمت <strong>البيانات
@@ -370,7 +370,7 @@ name="cache"><em>إبطال الذاكرة المؤقتة</em></span> <span clas
 أن يكون اختبار بت واحد أسرع من مجموعة من الحسابات الفاصلة العائمة.</p>
 <p>لكن المعالجات الحديثة معقّدة إلى حدّ خارق. فهي تعتمد بشدّة على <em>التجميع
 بخطوط الإنتاج</em> <span class="latin-unit" dir="ltr">(pipelining)</span> -- أي صفّ سلسلة من التعليمات المتسلسلة. والتفرّع مثل
-<code>if</code> هنا قد يسبب <em>خطأ توقّع التفرّع</em> <span class="latin-unit" dir="ltr">(branch misprediction)</span> ويجبر المعالج على خسارة
+<code>if</code> هنا قد يسبب <strong>branch misprediction (خطأ توقّع التفرّع)</strong> ويجبر المعالج على خسارة
 دورات أثناء إعادة تعبئة خط الإنتاج.</p>
 <p>وفي فصل <a href="/arabic-cs-library/book/game-programming-patterns/data-locality/index" class="pattern">محلية البيانات</a> المزيد عن
 كيف تحاول المعالجات الحديثة أن تكون أسرع وكيف يمكنك تجنّب إرباكها على هذا النحو.</p>
@@ -524,7 +524,7 @@ name="cache"><em>إبطال الذاكرة المؤقتة</em></span> <span clas
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -532,8 +532,8 @@ name="cache"><em>إبطال الذاكرة المؤقتة</em></span> <span clas
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

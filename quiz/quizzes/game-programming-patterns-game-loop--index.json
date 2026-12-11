@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "توقف بعد العمل: «كانت برامج وضع الدفعات (batch mode) هذه -- بمجرد انتهاء العمل، يتوقف البرنامج»"
+      "explanation": "توقف بعد العمل: «كانت برامج batch mode (وضع الدفعات) هذه -- بمجرد انتهاء العمل، يتوقف البرنامج»"
     },
     {
       "id": "/book/game-programming-patterns/game-loop/index//why-interactive",

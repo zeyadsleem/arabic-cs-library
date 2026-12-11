@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -88,7 +88,7 @@
 <p>تميل بعض الكائنات أو الأنظمة في اللعبة إلى الانتشار، فتزور كل زاوية تقريباً من قاعدة
 الشيفرة. ومن الصعب العثور على جزء من اللعبة <em>لن</em> يحتاج إلى مخصّص ذاكرة أو تسجيل
 <span class="latin-unit" dir="ltr">(logging)</span> أو أرقام عشوائية في وقت ما.</p>
-<p>ويمكن اعتبار الأنظمة من هذا النوع <em>خدمات</em> <span class="latin-unit" dir="ltr">(services)</span> تحتاج إلى أن تكون متاحة
+<p>ويمكن اعتبار الأنظمة من هذا النوع <strong>services (خدمات)</strong> تحتاج إلى أن تكون متاحة
 للعبة بأكملها.</p>
 <p>ولنأخذ الصوت مثالاً. فليس له مدى الانتشار نفسه الذي لمخصّص ذاكرة أدنى مستوى، لكنه
 يظل يلمس حزمة من أنظمة اللعبة. فصخرة متساقطة ترتطم بالأرض باحتكاك (الفيزياء). وشخصية
@@ -112,8 +112,8 @@ Singleton</a>.</p>
 <p>هذا هو نمط محدّد الخدمات <span class="latin-unit" dir="ltr">(service locator)</span> في سطور -- فهو يفصل الشيفرة التي تحتاج
 إلى خدمة عن كلٍّ من <em>من</em> هي (نوع التنفيذ الملموس) و<em>أين</em> هي (كيف نصل إلى نسختها).</p>
 <h2 id="the-pattern-النمط" dir="ltr">The Pattern <bdi dir="rtl">(النمط)</bdi></h2>
-<p>يعرّف صنف <strong>الخدمة</strong> <span class="latin-unit" dir="ltr">(service)</span> واجهة تجريدية لمجموعة عمليات. ويطبّق <strong>مزوّد خدمة
-ملموس</strong> <span class="latin-unit" dir="ltr">(service provider)</span> هذه الواجهة. ويوفّر <strong>محدّد خدمات</strong> <span class="latin-unit" dir="ltr">(service locator)</span>
+<p>يعرّف صنف <strong>service (الخدمة)</strong> واجهة تجريدية لمجموعة عمليات. ويطبّق <strong>مزوّد خدمة
+ملموس</strong> <span class="latin-unit" dir="ltr">(service provider)</span> هذه الواجهة. ويوفّر <strong>service locator (محدّد خدمات)</strong>
 منفصل الوصول إلى الخدمة عبر إيجاد مزوّد مناسب مع إخفاء كلٍّ من النوع الملموس
 للمزوّد والعملية المستخدمة في تحديد موقعه.</p>
 <h2 id="when-to-use-it-متى-تستخدمه" dir="ltr">When to Use It <bdi dir="rtl">(متى تستخدمه)</bdi></h2>
@@ -174,7 +174,7 @@ Singleton</a>.</p>
 <p><span name="di"></span></p>
 <p>^code 1</p>
 <aside name="di">
-<p>التقنية المستخدمة هنا تُسمّى <em>حقن الاعتماديات</em> <span class="latin-unit" dir="ltr">(dependency injection)</span>، وهي مصطلح
+<p>التقنية المستخدمة هنا تُسمّى <strong>dependency injection (حقن الاعتماديات)</strong>، وهي مصطلح
 محرج لفكرة بسيطة جداً. لنفترض أن لديك صنفاً يعتمد على آخر. في حالتنا، يحتاج صنف
 <code>Locator</code> لدينا إلى نسخة من خدمة <code>Audio</code>. ومع ذلك، يكون المحدّد هو المسؤول عن إنشاء
 تلك النسخة. أما حقن الاعتماديات فيقول بدلاً من ذلك إن الشيفرة الخارجية هي المسؤولة
@@ -305,7 +305,7 @@ href="http://www.c2.com/cgi/wiki?DecoratorPattern">الديكور</a> <span clas
 </ul>
 </li>
 <li>
-<p><strong>الربط بها في وقت الترجمة <span class="latin-unit" dir="ltr">(compile time)</span>:</strong></p>
+<p><strong>compile time (الربط بها في وقت الترجمة):</strong></p>
 <p>الفكرة هنا أن عملية «تحديد الموقع» تحدث فعلاً في وقت الترجمة باستخدام وحدات
 المعالج المسبق <span class="latin-unit" dir="ltr">(macros)</span>. كالتالي:</p>
 <p>^code 2</p>
@@ -333,7 +333,7 @@ href="http://www.c2.com/cgi/wiki?DecoratorPattern">الديكور</a> <span clas
 يقصدونه. وحين تُطلب الخدمة، يقوم المحدّد ببعض <span name="reflection">السحر</span>
 في وقت التشغيل Research للعثور على التنفيذ الفعلي المطلوب.</p>
 <aside name="reflection">
-<p><em>الانعكاس</em> <span class="latin-unit" dir="ltr">(reflection)</span> هي قدرة بعض لغات البرمجة على التفاعل مع نظام الأنواع في
+<p><strong>reflection (الانعكاس)</strong> هي قدرة بعض لغات البرمجة على التفاعل مع نظام الأنواع في
 وقت التشغيل. فمثلاً، يمكننا أن نجد صنفاً باسم معيّن، ونجد بانيه، ثم نستدعيه
 لإنشاء نسخة.</p>
 <p>اللغات ذات الأنواع الديناميكية مثل Lisp وSmalltalk وPython تحصل على ذلك بطبيعتها،
@@ -536,7 +536,7 @@ href="/arabic-cs-library/book/game-programming-patterns/component/index" class="
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -544,8 +544,8 @@ href="/arabic-cs-library/book/game-programming-patterns/component/index" class="
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

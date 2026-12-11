@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -306,7 +306,7 @@
 </code></pre>
 <h3 id="nodes-العقد" dir="ltr">Nodes <bdi dir="rtl">(العُقد)</bdi></h3>
 <p>في دالة <code>render</code> الخاصة بالمشهد، نستدعي <code>render</code> على كل عنصر في <code>node_list</code> الخاصة بالمشهد. لكن ما هي عناصر
-تلك القائمة؟ نسمّيها <em>عُقدًا</em> <span class="latin-unit" dir="ltr">(nodes)</span>.
+تلك القائمة؟ نسمّيها <strong>nodes (عُقدًا)</strong>.
 من المفهوم، العقدة هي أي شيء يمكن وضعه في المشهد.
 في البرمجيات الموجّهة نحو الكائنات، نكتب <code>Node</code> بوصفها صنفًا أساسيًا تجريديًا. وأي أصناف تمثّل أجسامًا ستوضع في <code>Scene</code> سترث من <code>Node</code>.
 يسمح لنا هذا الصنف الأساسي بأن نستنتج أمور المشهد بشكل مجرّد.
@@ -315,7 +315,7 @@
 يتتبّع <code>Node</code> بيانات مهمة عن نفسه: مصفوفة الإزاحة، ومصفوفة التحجيم، واللون، وما إلى ذلك. فضرب مصفوفة إزاحة العقدة في
 مصفوفة تحجيمها يعطي مصفوفة التحويل من فضاء الإحداثيات النمذجي للعقدة إلى فضاء الإحداثيات العالمي.
 وتخزّن العقدة أيضًا صندوق حدود محاذٍ للمحاور <span class="latin-unit" dir="ltr">(AABB)</span>. وسنرى المزيد عن صناديق AABB حين نتحدّث عن التحديد أدناه.</p>
-<p>أبسط تنفيذ ملموس لـ<code>Node</code> هو <em>شكل أوّلي</em> <span class="latin-unit" dir="ltr">(primitive)</span>. والشكل الأوّلي هو شكل صلب واحد يمكن إضافته إلى المشهد. وفي هذا المشروع، الأشكال الأوّلية هي <code>Cube</code> و<code>Sphere</code>.</p>
+<p>أبسط تنفيذ ملموس لـ<code>Node</code> هو <strong>primitive (شكل أوّلي)</strong>. والشكل الأوّلي هو شكل صلب واحد يمكن إضافته إلى المشهد. وفي هذا المشروع، الأشكال الأوّلية هي <code>Cube</code> و<code>Sphere</code>.</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Node</span>(<span class="hljs-title class_ inherited__">object</span>):
     <span class="hljs-string">&quot;&quot;&quot; Base class for scene elements &quot;&quot;&quot;</span>
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
@@ -603,7 +603,7 @@
 والعودة إلى دالة <code>render</code> في <code>Viewer</code>، نرى أن حالة <code>Interaction</code> تُستخدم لتحويل حالة مصفوفات OpenGL قبل عرض <code>Scene</code>.
 وهناك نوعان من التفاعل مع المشهد: الدوران والإزاحة.</p>
 <h4 dir="ltr">Rotating the Scene with a Trackball <bdi dir="rtl">(تدوير المشهد بواسطة كرة التتبّع)</bdi></h4>
-<p>نحقق دوران المشهد باستخدام خوارزمية <em>كرة التتبّع</em> <span class="latin-unit" dir="ltr">(trackball)</span>. وكرة التتبّع واجهة بديهية للتلاعب بالمشهد في ثلاثة أبعاد.
+<p>نحقق دوران المشهد باستخدام خوارزمية <strong>trackball (كرة التتبّع)</strong>. وكرة التتبّع واجهة بديهية للتلاعب بالمشهد في ثلاثة أبعاد.
 ومن المفهوم، تعمل واجهة كرة التتبّع وكأن المشهد موضوع داخل كرة شفافة. فوضع اليد على سطح الكرة ودفعها يُدير الكرة. وبالمثل، فإن الضغط بالزر الأيمن للفأرة وتحريكها على الشاشة يُدير المشهد.
 يمكنك معرفة المزيد عن نظريّة كرة التتبّع في <a href="http://www.opengl.org/wiki/Object_Mouse_Trackball">OpenGL Wiki</a>.
 وفي هذا المشروع، نستخدم تنفيذًا لكرة التتبّع موفَّرًا كجزء من <a href="https://code.google.com/p/glumpy/source/browse/glumpy/trackball.py">Glumpy</a>.</p>
@@ -949,7 +949,7 @@ M347 1759 V0 H263 V1759 v1200 v1759 h84z"/></svg></span></span></span><span clas
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -957,8 +957,8 @@ M347 1759 V0 H263 V1759 v1200 v1759 h84z"/></svg></span></span></span><span clas
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Dfcfz9Wm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D9wDiawB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5WCIHrg3.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app._5Ec3wx_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DFloIBu9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgR3yQFU.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/iAZHJsE3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/KyQPPd3G.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.3TD3my7h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdX6cn3v.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -182,11 +182,11 @@ name="next">مجاوراً</span> له مباشرةً على الرف نفسه �
 الذاكرة هي في الواقع <a href="http://en.wikipedia.org/wiki/Memory_hierarchy">تسلسل
 هرمي</a>، لكن من المهم أن تعرف ذلك.</p>
 </aside>
-<p>تُسمّى هذه القطعة الصغيرة من الذاكرة <em>ذاكرة مؤقتة</em> <span class="latin-unit" dir="ltr">(cache)</span>، وتحديداً القطعة الموجودة
+<p>تُسمّى هذه القطعة الصغيرة من الذاكرة <strong>cache (ذاكرة مؤقتة)</strong>، وتحديداً القطعة الموجودة
 على الشريحة هي <em>ذاكرتك المؤقتة L1</em>، وفي تشبيهي المُتعب هنا كان دورها لعبته المنصّة.
 فمتى احتاجت شريحتك إلى بايت من الذاكرة العشوائية، فإنها تلقائياً تلتقط قطعة
 كاملة من الذاكرة المتّصلة -- عادةً نحو 64 إلى 128 بايت -- وتضعها في الذاكرة المؤقتة.
-وتُسمّى هذه الكتلة الصغيرة من الذاكرة <em>سطر ذاكرة مؤقتة</em> <span class="latin-unit" dir="ltr">(cache line)</span>.</p>
+وتُسمّى هذه الكتلة الصغيرة من الذاكرة <strong>cache line (سطر ذاكرة مؤقتة)</strong>.</p>
 <img src="/arabic-cs-library/images/game-programming-patterns/data-locality-2.webp" alt="سطر ذاكرة مؤقتة (cache line) يعرض البايت المطلوب إلى جانب البايتات المجاورة التي تُحمَّل هي أيضًا إلى الذاكرة المؤقتة." />
 <p>إذا كان <span name="pallet">البايت التالي</span> الذي تحتاجه موجوداً في تلك
 القطعة، فإن المعالج يقرأه مباشرةً من الذاكرة المؤقتة، وهي <em>أسرع بكثير</em> من إصابة
@@ -280,7 +280,7 @@ name="line">سطر الذاكرة المؤقتة، كنت أسرع</span>. وا�
 <p>ومع ذلك، فإن إخفاقات الذاكرة المؤقتة <em>ستؤثّر</em> في أداء لعبتك. وبينما لا ينبغي أن تقضي
 وقتاً طويلاً في تحسين استخدام الذاكرة المؤقتة استباقاً، ففكّر طوال عملية التصميم فيما كانت بنى بياناتك</p>
 <h2 id="keep-in-mind-في-بالك" dir="ltr">Keep in Mind <bdi dir="rtl">(في بالك)</bdi></h2>
-<p>إحدى علامات هندسة البرمجيات المميزة هي <em>التجريد</em> <span class="latin-unit" dir="ltr">(abstraction)</span>. فجزء كبير من هذا الكتاب
+<p>إحدى علامات هندسة البرمجيات المميزة هي <strong>abstraction (التجريد)</strong>. فجزء كبير من هذا الكتاب
 يدور حول أنماط تفصل قطع الشيفرة عن بعضها كي يسهل تغييرها أكثر. وفي اللغات المُوجَّهة
 بالكائنات، يعني هذا في كل الأحوال تقريباً الواجهات.</p>
 <p>وفي C++، يعني استخدام الواجهات الوصول إلى الكائنات عبر <span
@@ -424,14 +424,14 @@ name="branch">نفحص</span> ذلك لكل جسيم. فذلك يُحمّل ال
 الأصلية.</p>
 <aside name="branch">
 <p>يمكن للمبرمجين ذوي المستوى المنخفض المتمرّسين أن يروا مشكلة أخرى هنا. فإجراء فحص <code>if</code>
-لكل جسيم قد يسبب <em>خطأ توقّع التفرّع</em> <span class="latin-unit" dir="ltr">(branch misprediction)</span> و<em>توقّف خط الإنتاج</em>
+لكل جسيم قد يسبب <strong>branch misprediction (خطأ توقّع التفرّع)</strong> و<em>توقّف خط الإنتاج</em>
 <span class="latin-unit" dir="ltr">(pipeline stall)</span>. ففي المعالجات الحديثة، تستهلك «التعليمة» الواحدة عدة دورات ساعة. ولإبقاء
 المعالج مشغولاً، تُجمَّع التعليمات في <em>خط إنتاج</em> <span class="latin-unit" dir="ltr">(pipelined)</span> بحيث تبدأ التعليمات
 اللاحقة في المعالجة قبل أن تنتهي الأولى.</p>
 <p>ولتحقيق ذلك، على المعالج أن يخمّن أي التعليمات سينفّذها تالياً. وفي الشيفرة المستقيمة
 هذا سهل، لكن مع تدفّق التحكم يصبح أصعب. فبينما ينفّذ تعليمات ذلك <code>if</code>، هل يخمّن أن
 الجسيم نشط فيبدأ تنفيذ شيفرة استدعاء <code>update()</code>، أم يخمّن أنه ليس نشطاً؟</p>
-<p>للإجابة عن ذلك، تقوم الشريحة بـ<em>التنبّؤ بالتفرّع</em> <span class="latin-unit" dir="ltr">(branch prediction)</span> -- فترى أي
+<p>للإجابة عن ذلك، تقوم الشريحة بـ<strong>branch prediction (التنبّؤ بالتفرّع)</strong> -- فترى أي
 الفروع سلكتها شيفرتك سابقاً وتخمّن أنها ستسلكها مرة أخرى. لكن حين تكون الحلقة تتأرجح
 بصورة مستمرة بين جسيمات نشطة وأخرى غير نشطة، فإن هذا التنبّؤ يفشل.</p>
 <p>وحين يفشل، على المعالج أن يتخلّى عن التعليمات التي بدأ بمعالجتها بشكل استباقي (<em>تفريغ
@@ -552,7 +552,7 @@ href="/arabic-cs-library/book/game-programming-patterns/type-object/index" class
 <aside name="cpp">
 <p>كما هو معتاد، لا يوجد مطلق وحيد هنا. فمعظم الحالات، سيتطلّب مصرّف C++ طبقة توجيه
 لاستدعاء دالة افتراضية. لكن في <em>بعض</em> الحالات قد يكون المصرف قادراً على
-إجراء <em>إلغاء الافتراضية</em> <span class="latin-unit" dir="ltr">(devirtualization)</span> واستدعاء الدالة الصحيحة بشكل ساكن إذا
+إجراء <strong>devirtualization (إلغاء الافتراضية)</strong> واستدعاء الدالة الصحيحة بشكل ساكن إذا
 كان يعرف النوع الملموس للمستقبِل. وإلغاء الافتراضية أكثر شيوعاً في المصرفات الفورية
 <span class="latin-unit" dir="ltr">(JIT)</span> للغات مثل Java وJavaScript.</p>
 </aside>
@@ -760,7 +760,7 @@ href="/arabic-cs-library/book/game-programming-patterns/object-pool/index" class
 			
 			<script>
 				{
-					__sveltekit_17ikc9q = {
+					__sveltekit_139cnqt = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -768,8 +768,8 @@ href="/arabic-cs-library/book/game-programming-patterns/object-pool/index" class
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
-						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
+						import("../../../../_app/immutable/entry/start.Dfcfz9Wm.js"),
+						import("../../../../_app/immutable/entry/app._5Ec3wx_.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
