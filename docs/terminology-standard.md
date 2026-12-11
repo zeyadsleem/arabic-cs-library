@@ -383,6 +383,8 @@ Two residuals are accepted on purpose, and neither is a bug to be tidied later:
 - **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
 - **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
 
+Where a course had both words at once, both passes were run: sicp's operator prose moved to العامل in 46 places, and 7 occurrences of مشغّل stayed because they are the runner sense, six in the driver loop of 4.3 and one for مشغّل إحلال. The split followed the section each site sat in, not a word list, which is the check to make before assuming a remaining مشغّل is a miss.
+
 **operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
 
 ## Typos are not this pass
