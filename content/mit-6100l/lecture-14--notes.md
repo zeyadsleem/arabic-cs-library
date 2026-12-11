@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-14
 slug: notes
 lang: ar
-title: "المحاضرة 14: القواميس (Dictionaries)"
+title: "Dictionaries (المحاضرة 14: القواميس)"
 ---
 
 # Dictionaries (المحاضرة 14: القواميس)

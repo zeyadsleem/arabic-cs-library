@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-11
 slug: notes
 lang: ar
-title: "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)"
+title: "Cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)"
 ---
 
 # Aliasing, cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)

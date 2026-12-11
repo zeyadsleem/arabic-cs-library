@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-08
 slug: exercises
 lang: ar
-title: "المحاضرة 8: التمرين القصير والحل الرسمي (Finger Exercises, Functions as Objects)"
+title: "Finger Exercises, Functions as Objects (المحاضرة 8: التمرين القصير والحل الرسمي)"
 ---
 
 # Finger Exercises Lecture 8 (التمارين القصيرة للمحاضرة 8)

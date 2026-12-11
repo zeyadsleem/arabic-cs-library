@@ -1,9 +1,9 @@
 ---
-title: "المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات (Assertions)"
+title: "Assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/qT3_7FMuv-U" title="المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات (Assertions)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/qT3_7FMuv-U" title="Assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

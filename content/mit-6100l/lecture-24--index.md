@@ -3,7 +3,7 @@ title: "Lecture 24: Sorting Algorithms (المحاضرة 24: خوارزميات 
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/R8Rw9mIa7JQ" title="المحاضرة 24: خوارزميات الترتيب (Sorting Algorithms)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/R8Rw9mIa7JQ" title="Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

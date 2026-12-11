@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-11
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 11: الأسماء المستعارة والاستنساخ (Full transcript of lecture 11: Aliasing and Cloning)"
+title: "Full transcript of lecture 11: Aliasing and Cloning (النص الكامل للمحاضرة 11: الأسماء المستعارة والاستنساخ)"
 ---
 
 # Full transcript of lecture 11: Aliasing, Cloning (النص الكامل للمحاضرة 11: الأسماء البديلة والاستنساخ)

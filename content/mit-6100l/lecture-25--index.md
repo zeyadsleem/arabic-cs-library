@@ -3,7 +3,7 @@ title: "Lecture 25: Plotting (المحاضرة 25: الرسم البياني)"
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Jov7G7IpuLo" title="المحاضرة 25: الرسم البياني (Plotting)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/Jov7G7IpuLo" title="Plotting (المحاضرة 25: الرسم البياني)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

@@ -3,7 +3,7 @@ title: "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكب
 lang: ar
 ---
 
-<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/RJhoT5PEf_0" title="المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)" loading="lazy" allowfullscreen></iframe></p>
+<p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/RJhoT5PEf_0" title="Theta (المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا)" loading="lazy" allowfullscreen></iframe></p>
 
 ## Topics (الموضوعات)
 

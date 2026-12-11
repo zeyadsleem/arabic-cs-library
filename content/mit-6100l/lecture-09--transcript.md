@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-09
 slug: transcript
 lang: ar
-title: "التفريغ الكامل للمحاضرة 9: دوال لامبدا والصفوف والقوائم (Full transcript of lecture 9: Lambda Functions, Tuples, and Lists)"
+title: "Full transcript of lecture 9: Lambda Functions, Tuples, and Lists (التفريغ الكامل للمحاضرة 9: دوال لامبدا والصفوف والقوائم)"
 ---
 
 # Full transcript of lecture 9: Lambda Functions, Tuples, and Lists (التفريغ الكامل للمحاضرة 9: دوال لامبدا والصفوف والقوائم)
