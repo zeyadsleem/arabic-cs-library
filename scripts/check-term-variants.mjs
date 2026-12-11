@@ -162,14 +162,17 @@ function normalizeArabic(text) {
 // Longest first: وال before ال. Only the article and the clitics that carry it:
 // a single ب or ك is also the first letter of ordinary words (بيئة, كائنات), so
 // stripping it would fold names that only look alike.
-const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
+// The conjunction is part of an إضافة the pages write in full (التقسيم والتغلب)
+// while the glossary keeps the bare headword (تقسيم وتغلب), so و and ف fold too,
+// but only when four letters are left behind: وقت and وجه must not lose theirs.
+const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال', 'و', 'ف'];
 
 function arabicWordKey(word) {
   let w = word;
   for (const prefix of AR_PREFIXES) {
     // The bare article is stripped down to two letters, because الصف is a
     // three-letter word; the longer clitics need three left behind.
-    const floor = prefix === 'ال' ? 2 : 3;
+    const floor = prefix === 'ال' ? 2 : prefix.length === 1 ? 4 : 3;
     if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
       w = w.slice(prefix.length);
       break;
