@@ -1,0 +1,39 @@
+{
+  "id": "learn-ocaml/references/index",
+  "title": "Bibliography (المراجع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/references/index//translated-reference",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي مرجع في القائمة يُذكر بأنه ترجمة إنجليزية لمرجع آخر فيها؟",
+      "options": [
+        "المرجع [9]، وهو ترجمة [8]",
+        "المرجع [16]، وهو ترجمة [13]",
+        "المرجع [7]، وهو ترجمة [3]",
+        "المرجع [21]، وهو ترجمة [19]"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المرجع [9] يحمل تعليقاً صريحاً بأنه الترجمة الإنجليزية لـ [8]، أما الأزواج الأخرى فمراجع مستقلة لا ترجمات."
+    },
+    {
+      "id": "/book/learn-ocaml/references/index//functional-structures",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي مرجع في القائمة يخصّ بنى البيانات الدالية الخالصة؟",
+      "options": [
+        "المرجع [21] لسيدجويك",
+        "المرجع [19] لأوكاساكي",
+        "المرجع [3] لآهو وزملائه",
+        "المرجع [13] لِكنوث"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عنوان [19] هو Purely Functional Data Structures، أما [13] و[21] و[3] فكتب خوارزميات وبنى بيانات عامة."
+    }
+  ]
+}
