@@ -9,7 +9,7 @@ lang: ar
 ---
 
 يستخدم Hono فقط **معايير الويب** مثل Fetch.
-كانت تُستخدم في الأصل في `fetch` دالة وتتكون من كائنات أساسية تتعامل مع طلبات HTTP واستجاباتها.
+كانت تُستخدم في الأصل في الدالة `fetch` وتتكون من كائنات أساسية تتعامل مع طلبات HTTP واستجاباتها.
 بالإضافة إلى `Requests` و `Responses`، هناك `URL`, `URLSearchParam`, `Headers` وغيرها.
 
 Cloudflare Workers و Deno و Bun مبنية أيضًا على معايير الويب (Web Standards).
