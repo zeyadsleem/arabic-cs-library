@@ -10233,8 +10233,14 @@
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "terms": [
+      {
+        "en": "abstractions",
+        "ar": "تجريدات",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+      },
       {
         "en": "access",
         "ar": "الوصول",
@@ -10288,6 +10294,12 @@
         "ar": "دوائر متكاملة خاصة بالتطبيقات",
         "firstPage": "c15-parallel--index",
         "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+      },
+      {
+        "en": "aside",
+        "ar": "الهامش",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
       {
         "en": "assembly",
@@ -10458,6 +10470,12 @@
         "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
       },
       {
+        "en": "callouts",
+        "ar": "التنبيهات",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
+      },
+      {
         "en": "carry",
         "ar": "يُحمَل",
         "firstPage": "c4-binary--index",
@@ -10534,6 +10552,12 @@
         "ar": "الأمر",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "17. الملحق 2: استخدام Unix"
+      },
+      {
+        "en": "command line",
+        "ar": "سطر أوامر",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.1.1. Unix File System (17.1.1. نظام ملفات Unix)"
       },
       {
         "en": "command line arguments",
@@ -10914,6 +10938,18 @@
         "firstSection": "File Input/Output (2.8.2. إدخال/إخراج الملفات)"
       },
       {
+        "en": "file descriptor",
+        "ar": "واصف ملف",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.12. I/O Redirection"
+      },
+      {
+        "en": "file system",
+        "ar": "نظام ملفات",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.1.1. Unix File System (17.1.1. نظام ملفات Unix)"
+      },
+      {
         "en": "floating-point",
         "ar": "تمثيل الفاصلة العائمة",
         "firstPage": "c4-binary--index",
@@ -10998,6 +11034,12 @@
         "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
       },
       {
+        "en": "general purpose",
+        "ar": "عامة الغرض",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+      },
+      {
         "en": "General Purpose GPU, GPGPU",
         "ar": "GPU عامة الغرض",
         "firstPage": "c15-parallel--index",
@@ -11058,6 +11100,12 @@
         "firstSection": "MPI Resources (موارد MPI)"
       },
       {
+        "en": "hostname",
+        "ar": "اسم المضيف",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
+      },
+      {
         "en": "hot spots",
         "ar": "نقاط السخونة",
         "firstPage": "c12-codeopt--index",
@@ -11074,6 +11122,12 @@
         "ar": "منافذ الإدخال/الإخراج",
         "firstPage": "c0-introduction--index",
         "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+      },
+      {
+        "en": "I/O redirection",
+        "ar": "إعادة توجيه الإدخال/الإخراج",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.12. I/O Redirection"
       },
       {
         "en": "ILP",
@@ -11346,6 +11400,18 @@
         "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
       },
       {
+        "en": "Makefile",
+        "ar": "ملف Makefile",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.5.3. Creating a Makefile (17.5.3. إنشاء Makefile)"
+      },
+      {
+        "en": "man pages",
+        "ar": "صفحات دليل",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.2.1. Reading man pages (17.2.1. قراءة صفحات man)"
+      },
+      {
         "en": "manycore",
         "ar": "متعددة الأنوية بكثافة",
         "firstPage": "c14-sharedmemory--index",
@@ -11448,6 +11514,12 @@
         "firstSection": "Converting from Decimal (4.2.3. التحويل من العشري)"
       },
       {
+        "en": "multicore",
+        "ar": "متعددة الأنوية",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
+      },
+      {
         "en": "multiplexer, MUX",
         "ar": "مضمِّم الإشارة",
         "firstPage": "c5-arch--index",
@@ -11464,6 +11536,12 @@
         "ar": "قفل التبادل المتبادل",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
+      },
+      {
+        "en": "note",
+        "ar": "الملاحظة",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
       },
       {
         "en": "null character",
@@ -11604,6 +11682,12 @@
         "firstSection": "Paging (13.3.3. الترقيم)"
       },
       {
+        "en": "parallel execution",
+        "ar": "التنفيذ المتوازي",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
+      },
+      {
         "en": "parallelism",
         "ar": "التوازي",
         "firstPage": "c15-parallel--index",
@@ -11644,6 +11728,12 @@
         "ar": "النظير إلى النظير",
         "firstPage": "c15-parallel--index",
         "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
+      },
+      {
+        "en": "permissions",
+        "ar": "صلاحيات",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.1.2. File System Commands (17.1.2. أوامر نظام الملفات)"
       },
       {
         "en": "physical addresses",
@@ -11848,6 +11938,12 @@
         "ar": "السجلات",
         "firstPage": "c10-asm-takeaways--index",
         "firstSection": "Common features (سمات مشتركة)"
+      },
+      {
+        "en": "reprogrammable",
+        "ar": "قابلة لإعادة البرمجة",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
       },
       {
         "en": "resource contention",
@@ -12060,6 +12156,24 @@
         "firstSection": "Registers (7.1.1. السجلات)"
       },
       {
+        "en": "standard error",
+        "ar": "الخطأ القياسي",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.12. I/O Redirection"
+      },
+      {
+        "en": "standard in",
+        "ar": "الإدخال القياسي",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.12. I/O Redirection"
+      },
+      {
+        "en": "standard out",
+        "ar": "الإخراج القياسي",
+        "firstPage": "c17-appendix-2--index",
+        "firstSection": "17.12. I/O Redirection"
+      },
+      {
         "en": "statements",
         "ar": "عبارات",
         "firstPage": "c12-codeopt--index",
@@ -12138,6 +12252,12 @@
         "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
       },
       {
+        "en": "systems costs",
+        "ar": "التكاليف النظامية",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+      },
+      {
         "en": "tag",
         "ar": "الوسم",
         "firstPage": "c11-memhierarchy--index",
@@ -12148,6 +12268,12 @@
         "ar": "الخبط",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
+      },
+      {
+        "en": "thread abstraction",
+        "ar": "تجريد الخيوط",
+        "firstPage": "c0-introduction--index",
+        "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
       {
         "en": "thread safe",
