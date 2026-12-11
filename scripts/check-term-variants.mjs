@@ -352,6 +352,10 @@ const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)([.,؛:
 const AR_WORD = '[\\u0600-\\u06FF][\\u0600-\\u06FF\\u064B-\\u0652\\u0670\\u06D6-\\u06ED-]*';
 // One to five Arabic words sitting immediately before the parenthesis, so the
 // left half is the term and not the sentence it is in.
+// A source path is not a term: /docs/concepts/client (العميل) is the page's own
+// address, and every course imported from a docs site carries a heading like it.
+const SOURCE_PATH = /^\/[a-z0-9][a-z0-9\-_.\/]*$/i;
+
 const FILE_NAME = /\b[a-z0-9-]+\.(png|jpe?g|gif|webp|avif|svg|ico|mp4|mov|webm|pdf|zip|tar|gz|js|mjs|ts|tsx|jsx|json|css|html|md|py|go|rs|java|rb|sh|txt|csv|ya?ml|toml|lock|woff2?|ttf|eot)\b/i;
 
 const PLAIN_PAIR = new RegExp(`(${AR_WORD}(?:\\s+${AR_WORD}){0,4})\\s*\\(\\s*([^()\\n]{2,60}?)\\s*\\)`, 'g');
@@ -422,6 +426,7 @@ function splitGloss(left, right, maxWords) {
   // A file name is not a term: an image alt text or a link target shows up in a
   // bold span and looks like a pair to everything downstream.
   if (FILE_NAME.test(first) || FILE_NAME.test(second)) return null;
+  if (SOURCE_PATH.test(first) || SOURCE_PATH.test(second)) return null;
   if (/https?:|www\./.test(first) || /https?:|www\./.test(second)) return null;
   const clean = (text) => text.split(' ').length <= maxWords + 2;
   // English on one side, Arabic on the other, and nothing of the other script
