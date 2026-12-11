@@ -21,7 +21,7 @@ source: https://introtcs.org/
 وعليه فإن هذا النموذج لا يجسّد تصورنا الحدسي للخوارزمية بوصفها _وصفة واحدة_ (single recipe) لحساب دالة قد تكون لا نهائية.
 على سبيل المثال، خوارزمية الضرب المعيارية في المدرسة الابتدائية هي خوارزمية _واحدة_ تضرب الأعداد من جميع الأطوال. لكننا لا نستطيع التعبير عن هذه الخوارزمية بدائرة واحدة، وإنما نحتاج إلى دائرة مختلفة (أو بما يكافئها، برنامج NAND-CIRC) لكل طول مدخل (انظر [multschoolfig](#multschoolfig){.ref}).
 
-![/images/introtcs/lec_05_infinite-1.webp](/images/introtcs/original-multiplicationschool.webp){#multschoolfig .margin  }
+![ضرب عددين من عدة أرقام: يمكن ضرب أي عدد من الأرقام بالطريقة نفسها، لكن محاكاة ذلك بدائرة بولية أو برنامج NAND-CIRC تتطلّب برنامجًا مختلفًا لكل طول مدخل](/images/introtcs/original-multiplicationschool.webp){#multschoolfig .margin  }
 
 
 في هذا الفصل، نوسّع تعريفنا للمهام الحاسوبية (computational tasks) لنأخذ في الحسبان دوالًا مجالها _غير محدود_ هو $\{0,1\}^*$.
@@ -65,7 +65,7 @@ def XOR(X):
     return result
 ```
 
-![/images/introtcs/lec_05_infinite-2.webp](/images/introtcs/original-xor5circprog.webp){#XOR5fig .margin  }
+![دائرة NAND وبرنامج NAND-CIRC يحسبان XOR لخمسة بتات، حيث تكرّر الدائرة أربع مرات دائرة XOR لبتين](/images/introtcs/original-xor5circprog.webp){#XOR5fig .margin  }
 
 
 
@@ -282,7 +282,7 @@ def XOR(X):
 انظر [xorautomatonfig](#xorautomatonfig){.ref} للتمثيل البياني لآلة $XOR$ الذاتية.
 
 
-![/images/introtcs/lec_05_infinite-3.webp](/images/introtcs/original-xorautomaton.webp){#xorautomatonfig .margin }
+![محرّك حالات منتهٍ حتمي يحسب دالة XOR، له حالتان 0 و1، وينتقل عند قراءة الرمز σ من الحالة v إلى الحالة v⊕σ](/images/introtcs/original-xorautomaton.webp){#xorautomatonfig .margin }
 
 
 
@@ -355,7 +355,7 @@ def F(X):
 
 
 
-![/images/introtcs/lec_05_infinite-4.webp](/images/introtcs/original-DFA010a.webp){#dfazeroonefig  .margin }
+![محرّك حالات منتهٍ يُخرج 1 فقط على المدخلات التي هي تكرار لصفر أو أكثر من النسخة 010، والحالة 0 هي حالة البداية وحالة القبول الوحيدة، وإلى جانبه جدول دالة الانتقال](/images/introtcs/original-DFA010a.webp){#dfazeroonefig  .margin }
 
 
 ### Anatomy of an automaton (finite vs. unbounded) (تشريح الآلة الذاتية (متنهية مقابل غير محدودة))
@@ -802,7 +802,7 @@ $\Phi_{e'}(x_0 \cdots x_{i-1}) = \Phi_{e''}(x_0 \cdots x_i)$.
 > أحد الاتجاهين يتبع من [DFAforREGthm](#DFAforREGthm){.ref}، الذي يُظهر أنّه لكل تعبير نمطي $e$ يمكن حساب الدالة $\Phi_e$ بآلة ذاتية محدودة حتمية (انظر مثلًا [automatonregfig](#automatonregfig){.ref}).
 > أمّا الاتجاه الآخر، فنُبيّن أنّه بمعلومية آلة ذاتية محدودة حتمية $(T,\mathcal{S})$، يمكننا لكل $v,w \in [C]$ أن نجد تعبيرًا نمطيًا يطابق $x\in \{0,1\}^*$ إذا وفقط إذا كانت الآلة الذاتية المحدودة الحتمية، وهي تبدأ من الحالة $v$، تنتهي في الحالة $w$ بعد قراءة $x$.
 
-![/images/introtcs/lec_05_infinite-5.webp](/images/introtcs/original-automaton.webp){#automatonregfig .margin }
+![محرّك حالات منتهٍ حتمي يحسب الدالة التي تقبل الكلمات المكوّنة من تكرار الزوج 01](/images/introtcs/original-automaton.webp){#automatonregfig .margin }
 
 ![بإعطائنا آلةً ذاتيةً محدودةً حتميةً بحالة $C$، نُعرِّف لكلّ $v,w \in [C]$ وعدد $t\in \{0,\ldots,C\}$ الدالة $F^t_{v,w}:\{0,1\}^* \rightarrow \{0,1\}$ التي تُخرج واحدًا على المدخل $x\in \{0,1\}^*$ إذاً وفقط إذاً، حين تُشغَّل الآلة من الحالة $v$ وتُعطى المدخل $x$، بلغت الحالة $w$ وهي لا تمرّ إلاّ بالحالات الوسيطة $\{0,\ldots,t-1\}$.](/images/introtcs/original-dfatoreg1.webp){#dfatoregonefig .margin}
 
@@ -919,7 +919,7 @@ $H = F \vee G$ المعرَّفة بأنّ $H(x) = F(x) \vee G(x)$.
 3. $\Phi_{e}(xy^kz)=1$ لكل $k\in \N$.
 :::
 
-![/images/introtcs/lec_05_infinite-6.webp](/images/introtcs/original-pumpinglemma.webp){#pumpinglemmafig   }
+![فكرة مبرهنة الضخّ: كلمة w أطول بكثير من التعبير النمطي e الذي يطابقها، فلا بدّ أن يطابق جزءًا منها تعبير جزئي من الصورة (e')*، وهو التعبير الوحيد الذي يطابق كلمات أطول منه](/images/introtcs/original-pumpinglemma.webp){#pumpinglemmafig   }
 > ### {.proofidea data-ref="pumping"}
 > الفكرة وراء الإثبات هي التالية. لتكن $n_0$ ضعف عدد الرموز المستخدَمة في التعبير $e$، فإنّ الطريقة الوحيدة التي يمكن أن يوجد فيها $w$ ذات $|w|>n_0$ و$\Phi_{e}(w)=1$ هي أن يحتوي $e$ على المشغّل $*$ (أي النجمة)، وأنّ هناك سلسلةً جزئية غير فارغة $y$ من $w$ طابقها $(e')^*$ لبعض تعبيرٍ جزئي $e'$ من $e$. يمكننا الآن تكرار $y$ أيّ عددٍ من المرّات وما زلنا نُنتج سلسلةً مطابقة. وانظر أيضًا [pumpinglemmafig](#pumpinglemmafig){.ref}.
 
@@ -978,7 +978,7 @@ $w =\langle^{n_0}\rangle^{n_0}$ (أي $n_0$ قوس فتح يليه $n_0$ قوس 
 وعليه، إذا أردنا استعمال مبرهنة الضخّ لاستبعاد وجود تعبيرٍ نمطي $e$ يحسب دالةً ما $F$، فيجب أن نتمكّن من اختيار مُدخلٍ مناسب $w\in \{0,1\}^*$ يمكن أن يكون كبيرًا اعتباطيًا ويحقّق $F(w)=1$.
 وهذا يبدو معقولًا إذا فكّرت في البديهة وراء مبرهنة الضخّ: فنحن نحتاج $w$ كبيرًا بما يكفي لإجبار استعمال مشغّل النجمة.
 
-![/images/introtcs/lec_05_infinite-7.webp](/images/introtcs/original-pumpinglemmaproof.webp){#pumpingprooffig  .full  }
+![رسم كاريكاتيري لبرهان بمبرهنة الضخّ على أنّ دالة ليست نمطية، مصوغًا كلعبة بين لاعب يطالب بلعبة وخصم يختار التجزئة](/images/introtcs/original-pumpinglemmaproof.webp){#pumpingprooffig  .full  }
 
 
 ::: {.solvedexercise title="المتناظرات ليست منتظمة" #palindromenotreg}
