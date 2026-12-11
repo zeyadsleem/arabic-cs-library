@@ -1,5 +1,5 @@
 ---
-title: "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا)"
+title: "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الواجهة الخلفية مسبقًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=0s"
 ---
@@ -10,7 +10,7 @@ source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=0s"
 
 اسمه twelve-factor app (التطبيق ذو الاثني عشر عاملاً). اثنا عشر حكمًا كتبها فريق هيروكو سنة ٢٠١١، ونشرها آدم ويغنز على موقع صغير لا يزال قائمًا. وملخّصها في سطرين: هي الـ contract (العقد) بين تطبيقك والـ platform التي تشغّله، تقول ما يجب أن يكون صحيحًا في تطبيقك حتى تستطيع أي آلة وأي منصّة وأي زميل جديد أن يشغّله ويوسّعه ويحدّثه دون مفاجآت.
 
-![لقطة من الفيديو تظهر شريحة العنوان: التطبيق ذو الاثني عشر عاملاً، العقد الذي وقّعته خدمتك الخلفية، وبين تطبيقك والمنصّة صندوق يحمل أسماء العوامل: قاعدة كود واحدة، التهيئة، العمليات، القابلية للتخلّص، السجلّات](/images/backend-first-principles/twelve-factor--index--contract.jpg)
+![لقطة من الفيديو تظهر شريحة العنوان: التطبيق ذو الاثني عشر عاملاً، العقد الذي وقّعته خدمتك الواجهة الخلفية، وبين تطبيقك والمنصّة صندوق يحمل أسماء العوامل: قاعدة كود واحدة، التهيئة، العمليات، القابلية للتخلّص، السجلّات](/images/backend-first-principles/twelve-factor--index--contract.jpg)
 
 ## The problem it was written for (المشكلة التي كُتب من أجلها)
 

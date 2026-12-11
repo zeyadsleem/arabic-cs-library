@@ -9,7 +9,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "The map of backend engineering (خريطة هندسة الخلفية)",
+          "title": "The map of backend engineering (خريطة هندسة الواجهة الخلفية)",
           "order": 0
         },
         {
@@ -47,12 +47,12 @@
       "sections": [
         {
           "slug": "index",
-          "title": "What a backend is and how it works (ما الخلفية، وكيف يصل إليها الطلب)",
+          "title": "What a backend is and how it works (ما الواجهة الخلفية، وكيف يصل إليها الطلب)",
           "order": 0
         },
         {
           "slug": "why-frontends-need-one",
-          "title": "Why frontends cannot hold backend logic (لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية)",
+          "title": "Why frontends cannot hold backend logic (لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الواجهة الخلفية)",
           "order": 1
         }
       ]
@@ -66,7 +66,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "First principles, language fatigue and tools (ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى)",
+          "title": "First principles, language fatigue and tools (ما الذي تكسبه من تعلّم الواجهة الخلفية من المبادئ الأولى)",
           "order": 0
         }
       ]
@@ -283,7 +283,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "Why backends lean on databases (لماذا تحتاج الخلفية إلى قاعدة بيانات)",
+          "title": "Why backends lean on databases (لماذا تحتاج الواجهة الخلفية إلى قاعدة بيانات)",
           "order": 0
         },
         {
@@ -404,7 +404,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "The kinds of errors a backend meets (أنواع الأخطاء التي تقابل الخلفية)",
+          "title": "The kinds of errors a backend meets (أنواع الأخطاء التي تقابل الواجهة الخلفية)",
           "order": 0
         },
         {
@@ -613,7 +613,7 @@
         },
         {
           "slug": "autoscaling-and-serverless",
-          "title": "Autoscaling, serverless and where to start (الحجم المناسب: التوسيع التلقائي والدوال)",
+          "title": "Autoscaling, serverless and where to start (الحجم المناسب: التوسّع التلقائي والدوال)",
           "order": 5
         }
       ]
@@ -812,7 +812,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا)",
+          "title": "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الواجهة الخلفية مسبقًا)",
           "order": 0
         },
         {
