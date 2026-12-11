@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-null-partial-index/index",
-  "title": "محاكاة الفهارس الجزئية",
+  "title": "Emulating Partial Indexes in the Oracle Database (محاكاة الفهارس الجزئية في قاعدة بيانات Oracle)",
   "version": 1,
   "questions": [
     {

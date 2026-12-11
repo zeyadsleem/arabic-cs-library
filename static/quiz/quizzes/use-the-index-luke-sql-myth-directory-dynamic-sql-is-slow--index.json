@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow/index",
-  "title": "هل SQL الديناميكي بطيء؟",
+  "title": "Dynamic SQL is Slow (SQL الديناميكي بطيء)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlbase-getting-an-execution-plan/index",
-  "title": "الحصول على خطة تنفيذ من SQLBase",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
   "version": 1,
   "questions": [
     {

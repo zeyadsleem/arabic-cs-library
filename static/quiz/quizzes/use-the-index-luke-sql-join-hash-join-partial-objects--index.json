@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-join-hash-join-partial-objects/index",
-  "title": "الربط بالتجزئة",
+  "title": "Hash Join (الربط بالتجزئة)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-glossary-execution-plan-explain-plan/index",
-  "title": "خطة التنفيذ وخطة الشرح",
+  "title": "Execution Plan - Explain Plan - Query Plan (خطة التنفيذ - خطة الشرح - خطة الاستعلام)",
   "version": 1,
   "questions": [
     {

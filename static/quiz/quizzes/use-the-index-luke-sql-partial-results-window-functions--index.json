@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-partial-results-window-functions/index",
-  "title": "دوال النوافذ",
+  "title": "Using Window Functions for Efficient Pagination (استخدام دوال النوافذ لترقيم فعّال)",
   "version": 1,
   "questions": [
     {

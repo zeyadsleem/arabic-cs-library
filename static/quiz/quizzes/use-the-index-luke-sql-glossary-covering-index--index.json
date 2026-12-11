@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-glossary-covering-index/index",
-  "title": "الفهرس المُغطّي",
+  "title": "Covering Index (فهرس مُغطٍّ)",
   "version": 1,
   "questions": [
     {

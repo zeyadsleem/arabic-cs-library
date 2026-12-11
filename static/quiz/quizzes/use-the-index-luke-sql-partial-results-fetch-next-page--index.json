@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-partial-results-fetch-next-page/index",
-  "title": "جلب الصفحة التالية",
+  "title": "Paging Through Results (التنقّل عبر الصفحات في النتائج)",
   "version": 1,
   "questions": [
     {

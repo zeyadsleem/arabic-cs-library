@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index",
-  "title": "المفاتيح المُسلسلة",
+  "title": "Concatenated Indexes (المفاتيح المُسلسلة)",
   "version": 1,
   "questions": [
     {

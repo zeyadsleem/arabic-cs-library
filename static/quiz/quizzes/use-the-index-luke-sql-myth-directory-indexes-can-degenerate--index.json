@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-myth-directory-indexes-can-degenerate/index",
-  "title": "هل تتدهور الفهارس؟",
+  "title": "Indexes Can Degenerate (يمكن أن تتدهور الفهارس)",
   "version": 1,
   "questions": [
     {

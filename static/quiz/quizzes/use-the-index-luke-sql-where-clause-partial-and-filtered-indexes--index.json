@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index",
-  "title": "الفهارس الجزئية والمُرشَّحة",
+  "title": "Partial Indexes (الفهارس الجزئية)",
   "version": 1,
   "questions": [
     {

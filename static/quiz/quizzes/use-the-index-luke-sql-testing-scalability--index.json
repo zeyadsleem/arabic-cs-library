@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-testing-scalability/index",
-  "title": "الاختبار وقابلية التوسع",
+  "title": "Performance and Scalability (الأداء وقابلية التوسع)",
   "version": 1,
   "questions": [
     {

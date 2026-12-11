@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-oracle-dml/index",
-  "title": "سكربتات أمثلة Oracle لـ«الإدراج والحذف والتحديث»",
+  "title": "Oracle Example Scripts for “Insert, Delete and Update” (سكربتات أمثلة Oracle لـ«الإدراج والحذف والتحديث»)",
   "version": 1,
   "questions": [
     {

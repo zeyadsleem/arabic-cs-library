@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-sorting-grouping-order-by-asc-desc-nulls-last/index",
-  "title": "الترتيب التصاعدي والتنازلي",
+  "title": "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST` (فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`)",
   "version": 1,
   "questions": [
     {

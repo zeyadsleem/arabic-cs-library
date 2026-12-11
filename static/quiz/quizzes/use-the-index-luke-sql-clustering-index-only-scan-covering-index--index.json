@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-clustering-index-only-scan-covering-index/index",
-  "title": "مسح الفهرس فقط: تجنّب الوصول إلى الجدول",
+  "title": "Index-Only Scan: Avoiding Table Access (مسح الفهرس فقط: تجنّب الوصول إلى الجدول)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-null-not-null-constraint/index",
-  "title": "فهرسة IS NULL",
+  "title": "`NOT NULL` Constraints (قيود `NOT NULL`)",
   "version": 1,
   "questions": [
     {

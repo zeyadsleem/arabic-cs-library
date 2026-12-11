@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan/index",
-  "title": "خطة التنفيذ",
+  "title": "Execution Plans (خطط التنفيذ)",
   "version": 1,
   "questions": [
     {

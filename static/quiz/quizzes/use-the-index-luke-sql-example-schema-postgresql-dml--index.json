@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-dml/index",
-  "title": "سكربتات أمثلة PostgreSQL لـ«الإدراج والحذف والتحديث»",
+  "title": "PostgreSQL Example Scripts for “Insert, Delete and Update” (سكربتات أمثلة PostgreSQL لـ«الإدراج والحذف والتحديث»)",
   "version": 1,
   "questions": [
     {

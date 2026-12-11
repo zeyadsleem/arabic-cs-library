@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-testing-scalability-system-load/index",
-  "title": "حِمل النظام",
+  "title": "Performance Impacts of System Load (آثار حِمل النظام في الأداء)",
   "version": 1,
   "questions": [
     {

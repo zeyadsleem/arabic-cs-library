@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-db2/index",
-  "title": "خطط التنفيذ في Db2",
+  "title": "Working With Execution Plans in Db2 (LUW) (العمل مع خطط التنفيذ في Db2 (LUW))",
   "version": 1,
   "questions": [
     {

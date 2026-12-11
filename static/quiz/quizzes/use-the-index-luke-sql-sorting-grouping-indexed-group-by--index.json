@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-sorting-grouping-indexed-group-by/index",
-  "title": "تجميع مُفهرس",
+  "title": "Indexing Group By (فهرسة Group By)",
   "version": 1,
   "questions": [
     {

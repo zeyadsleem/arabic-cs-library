@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-obfuscation-concatenation/index",
-  "title": "تعتيم بدمج الأعمدة",
+  "title": "Combining Columns (دمج الأعمدة)",
   "version": 1,
   "questions": [
     {

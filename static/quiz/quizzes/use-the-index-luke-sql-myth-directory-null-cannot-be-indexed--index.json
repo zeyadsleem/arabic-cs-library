@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-myth-directory-null-cannot-be-indexed/index",
-  "title": "هل يمكن فهرسة NULL؟",
+  "title": "The Oracle Database Cannot Index NULL (لا تستطيع قاعدة بيانات Oracle فهرسة NULL)",
   "version": 1,
   "questions": [
     {

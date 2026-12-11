@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlbase-operations/index",
-  "title": "عمليات خطة التنفيذ في SQLBase",
+  "title": "SQLBase Execution Plan Operations (عمليات خطة التنفيذ في SQLBase)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-testing-scalability-data-volume/index",
-  "title": "قابلية التوسع حسب حجم البيانات",
+  "title": "Performance Impacts of Data Volume (آثار حجم البيانات في الأداء)",
   "version": 1,
   "questions": [
     {

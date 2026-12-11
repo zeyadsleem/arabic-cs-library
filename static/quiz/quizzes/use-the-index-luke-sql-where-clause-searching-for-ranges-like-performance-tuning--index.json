@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index",
-  "title": "ضبط أداء LIKE",
+  "title": "Indexing `LIKE` Filters (فهرسة مرشّحات `LIKE`)",
   "version": 1,
   "questions": [
     {

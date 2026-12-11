@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlbase/index",
-  "title": "خطط التنفيذ في SQLBase",
+  "title": "Working With Execution Plans in SQLBase (العمل مع خطط التنفيذ في SQLBase)",
   "version": 1,
   "questions": [
     {

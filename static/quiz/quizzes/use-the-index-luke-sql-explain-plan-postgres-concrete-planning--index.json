@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-postgres-concrete-planning/index",
-  "title": "التخطيط الملموس في PostgreSQL",
+  "title": "Concrete Planning (التخطيط الملموس)",
   "version": 1,
   "questions": [
     {

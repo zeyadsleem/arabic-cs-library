@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index",
-  "title": "ضبط مُسندات الوصول والترشيح",
+  "title": "Greater, Less and `BETWEEN` (أكبر وأصغر و`BETWEEN`)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-clustering-index-organized-clustered-index/index",
-  "title": "الجداول المنظَّمة بالفهرس والفهارس العنقودية",
+  "title": "Index-Organized Tables and Clustered Indexes (الجداول المنظَّمة بالفهرس والفهارس العنقودية)",
   "version": 1,
   "questions": [
     {

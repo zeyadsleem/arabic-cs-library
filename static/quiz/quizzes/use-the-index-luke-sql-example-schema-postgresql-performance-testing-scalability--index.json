@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index",
-  "title": "سكربتات أمثلة PostgreSQL لـ«الاختبار وقابلية التوسع»",
+  "title": "PostgreSQL Example Scripts for “Testing and Scalability” (سكربتات أمثلة PostgreSQL لـ«الاختبار وقابلية التوسع»)",
   "version": 1,
   "questions": [
     {

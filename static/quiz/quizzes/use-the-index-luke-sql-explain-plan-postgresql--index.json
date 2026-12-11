@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-postgresql/index",
-  "title": "خطط التنفيذ في PostgreSQL",
+  "title": "PostgreSQL (قاعدة بيانات PostgreSQL)",
   "version": 1,
   "questions": [
     {

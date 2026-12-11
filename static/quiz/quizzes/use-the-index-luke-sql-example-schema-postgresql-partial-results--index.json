@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-partial-results/index",
-  "title": "سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»",
+  "title": "PostgreSQL Example Scripts for “Partial Results” (سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»)",
   "version": 1,
   "questions": [
     {

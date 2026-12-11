@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index",
-  "title": "البحث غير الحسّاس لحالة الأحرف",
+  "title": "Case-Insensitive Search Using `UPPER` or `LOWER` (البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`)",
   "version": 1,
   "questions": [
     {

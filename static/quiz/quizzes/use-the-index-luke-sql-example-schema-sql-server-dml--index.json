@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sql-server-dml/index",
-  "title": "سكربتات أمثلة SQL Server لـ«الإدراج والحذف والتحديث»",
+  "title": "SQL Server Scripts for “Insert, Delete and Update” (سكربتات SQL Server لـ«الإدراج والحذف والتحديث»)",
   "version": 1,
   "questions": [
     {

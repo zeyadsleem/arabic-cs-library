@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal/index",
-  "title": "زمن الاستجابة والإنتاجية",
+  "title": "Response Time, Throughput and Horizontal Scalability (زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي)",
   "version": 1,
   "questions": [
     {

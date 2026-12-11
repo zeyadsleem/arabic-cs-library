@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-anatomy-the-tree/index",
-  "title": "شجرة البحث (شجرة B)",
+  "title": "The Search Tree (B-Tree) Makes the Index Fast (شجرة البحث (شجرة B) تجعل الفهرس سريعاً)",
   "version": 1,
   "questions": [
     {

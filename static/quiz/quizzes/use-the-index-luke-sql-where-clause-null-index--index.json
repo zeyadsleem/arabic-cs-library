@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-null-index/index",
-  "title": "فهرسة NULL",
+  "title": "Indexing `NULL` (فهرسة `NULL`)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-db2-filter-predicates/index",
-  "title": "مُسندات الترشيح في Db2",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-clustering-index-filter-predicates/index",
-  "title": "مُسندات ترشيح الفهرس المستخدمة عمداً",
+  "title": "Index Filter Predicates Used Intentionally (مُسندات ترشيح الفهرس المستخدمة عمداً)",
   "version": 1,
   "questions": [
     {

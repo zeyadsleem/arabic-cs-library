@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-join-nested-loops-join-n1-problem/index",
-  "title": "الربط بالحلقات المتداخلة",
+  "title": "Nested Loops (الحلقات المتداخلة)",
   "version": 1,
   "questions": [
     {

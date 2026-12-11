@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-bind-parameters/index",
-  "title": "معاملات الربط",
+  "title": "Parameterized Queries (الاستعلامات ذات المعاملات)",
   "version": 1,
   "questions": [
     {

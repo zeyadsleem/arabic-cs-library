@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-glossary-index-only-scan/index",
-  "title": "مسح الفهرس فقط",
+  "title": "Index-Only Scan (مسح الفهرس فقط)",
   "version": 1,
   "questions": [
     {

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlite/index",
-  "title": "خطط التنفيذ في SQLite",
+  "title": "Working With Execution Plans in SQLite (العمل مع خطط التنفيذ في SQLite)",
   "version": 1,
   "questions": [
     {

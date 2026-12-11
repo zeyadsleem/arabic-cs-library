@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-join/index",
-  "title": "سكربتات أمثلة PostgreSQL لـ«معامل الربط»",
+  "title": "PostgreSQL Example Scripts for “The Join Operation” (سكربتات أمثلة PostgreSQL لـ«عملية الربط»)",
   "version": 1,
   "questions": [
     {

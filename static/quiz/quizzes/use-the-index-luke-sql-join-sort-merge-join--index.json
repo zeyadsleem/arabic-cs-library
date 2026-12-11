@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-join-sort-merge-join/index",
-  "title": "ربط الدمج بالترتيب",
+  "title": "Sort Merge (دمج الترتيب)",
   "version": 1,
   "questions": [
     {
