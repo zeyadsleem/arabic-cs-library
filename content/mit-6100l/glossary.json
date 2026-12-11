@@ -4890,9 +4890,10 @@
     },
     {
       "en": "polynomial",
-      "ar": "متعدد الحدود",
+      "ar": "متعدّد الحدود",
       "firstPage": "lecture-02--notes",
-      "firstSection": "lecture 02 · notes"
+      "firstSection": "lecture 02 · notes",
+      "note": "the pages wrote كثيرة حدود and كثير الحدود beside متعدّد الحدود (6 sites); one name now"
     },
     {
       "en": "position",
