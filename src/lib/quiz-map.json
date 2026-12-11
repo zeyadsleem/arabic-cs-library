@@ -1058,6 +1058,7 @@
     "/book/mit-6100l/problem-sets/ps1/": "quizzes/mit-6100l-problem-sets--ps1.json",
     "/book/mit-6100l/problem-sets/ps2/": "quizzes/mit-6100l-problem-sets--ps2.json",
     "/book/mit-6100l/problem-sets/ps3/": "quizzes/mit-6100l-problem-sets--ps3.json",
+    "/book/mit-6100l/problem-sets/ps4/": "quizzes/mit-6100l-problem-sets--ps4.json",
     "/book/ostep/cpu-api/index/": "quizzes/ostep-cpu-api--index.json",
     "/book/ostep/cpu-dialogue/index/": "quizzes/ostep-cpu-dialogue--index.json",
     "/book/ostep/cpu-intro/index/": "quizzes/ostep-cpu-intro--index.json",
