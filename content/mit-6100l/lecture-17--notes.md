@@ -58,7 +58,7 @@ title: "Python classes (المحاضرة 17: الأصناف في Python)"
 ## Slide 4: **what are objects?** (الشريحة 4: ما هي الكائنات؟)
 - الكائنات هي **data abstraction (تجريد البيانات)** يلتقط:
   1. **تمثيلًا داخليًا** — عبر **data attributes (سمات بيانات)**
-  2. **interface (واجهة)** للتفاعل مع الكائن — عبر **methods (الدوال)** (أي procedures/functions)
+  2. **interface (واجهة)** للتفاعل مع الكائن — عبر **methods (الطرائق)** (أي procedures/functions)
 - **behaviors (يعرّف السلوك)** لكن **implementation (يُخفي التنفيذ)**
 
 ## Slide 5: **example: a `list` like `[1,2,3,4]`** (الشريحة 5: مثال: `list` من نوع `[1,2,3,4]`)
@@ -167,7 +167,7 @@ class Coordinate(object):
   - تخيّل البيانات ككائنات/متغيّرات أخرى تُكوِّن الصنف
   - مثال: الإحداثيّ يتكوّن من عددين
 
-- **الدوال (Methods — سمات إجرائية procedural attributes)**
+- **الطرائق (Methods — سمات إجرائية procedural attributes)**
   - تخيّل الدوال كدوال تعمل مع هذا الصنف وحده
   - كيف تتفاعل مع الكائن
   - مثال: يمكنك تعريف مسافة بين كائنَي إحداثيّ، لكن لا معنى لمسافة بين كائنَي قائمة

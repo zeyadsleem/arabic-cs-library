@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**core elements of programs (العناصر الأساسية للبرامج)**: **strings (السلاسل النصية)**، و**input/output (الإدخال/الإخراج)**، و**f-strings (السلاسل المنسّقة)**، و**operators (العوامل)**، و**branching (التفرّع)**، و**indentation (المسافة البادئة)**.
+**core elements of programs (العناصر الأساسية للبرامج)**: **strings (السلاسل النصية)**، و**input/output (الإدخال/الإخراج)**، و**f-strings (السلاسل المنسّقة)**، و**operators (المعاملات)**، و**branching (التفرّع)**، و**indentation (المسافة البادئة)**.
 
 ## Lecture materials (مواد المحاضرة)
 
