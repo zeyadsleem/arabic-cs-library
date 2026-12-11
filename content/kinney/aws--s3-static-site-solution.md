@@ -12,8 +12,8 @@ source: "https://stevekinney.com/courses/aws/s3-static-site-solution"
 
 ## Why This Works (لماذا يعمل هذا)
 
-- تحوّل **static website hosting (استضافة المواقع)** في S3 **bucket (حاوية)** مليئة بالكائنات إلى **HTTP origin (أصل HTTP)** له سلوك **index document (مستند الفهرسة)** و**error document (مستند الخطأ)**.
-- **public read bucket policy (سياسة الحاوية العامة للقراءة)** هي ما يجعل **website endpoint (نقطة نهاية الموقع)** قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.
+- تحوّل **static website hosting (استضافة موقع S3 الثابت)** في S3 **bucket (حاوية)** مليئة بالكائنات إلى **HTTP origin (أصل HTTP)** له سلوك **index document (مستند فهرس)** و**error document (مستند خطأ)**.
+- **public read bucket policy (سياسة الحاوية العامة للقراءة)** هي ما يجعل **website endpoint (نقطة نهاية موقع)** قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.
 - تمنحك **versioning (الإصدارات)** مسار استرداد في اللحظة التي تكتب فوق `index.html`، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر.
 
 ## Create the Static Site Files (إنشاء ملفات الموقع الثابت)

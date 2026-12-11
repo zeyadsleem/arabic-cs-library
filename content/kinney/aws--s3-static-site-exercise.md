@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/aws/s3-static-site-exercise"
 ---
 
-لقد تعلمت الأجزاء المنفردة: إنشاء **bucket (حاوية)**، ورفع الملفات، وكتابة **bucket policy (سياسة حاوية)**، وتمكين **static website hosting (استضافة المواقع الثابتة)**، وتهيئة **versioning (الإصدارات)**. الآن اجمعها كلها. في هذا التمرين، ستنشر موقعًا ثابتًا كاملًا على S3 وتصل إليه في المتصفح.
+لقد تعلمت الأجزاء المنفردة: إنشاء **bucket (حاوية)**، ورفع الملفات، وكتابة **bucket policy (سياسة حاوية)**، وتمكين **static website hosting (استضافة موقع S3 الثابت)**، وتهيئة **versioning (الإصدارات)**. الآن اجمعها كلها. في هذا التمرين، ستنشر موقعًا ثابتًا كاملًا على S3 وتصل إليه في المتصفح.
 
 > **نصيحة**
 >
@@ -227,7 +227,7 @@ aws s3 website s3://my-frontend-app-assets/ \
 
 ### Checkpoint (نقطة تحقّق)
 
-شغّل ما يلي وتأكد من ضبط **index document (مستند الفهرس)** و**error document (مستند الخطأ)**:
+شغّل ما يلي وتأكد من ضبط **index document (مستند فهرس)** و**error document (مستند خطأ)**:
 
 ```bash
 aws s3api get-bucket-website \

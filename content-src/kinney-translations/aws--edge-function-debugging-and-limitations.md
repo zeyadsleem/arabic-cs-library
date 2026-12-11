@@ -133,7 +133,7 @@ return { statusCode: 200, statusDescription: 'OK' };
 - **التحديثات:** كل إصدار جديد يتطلّب ارتباطًا جديدًا وجولة أخرى من النسخ. خصّص 5–10 دقائق لطرح عالمي كامل.
 - **الحذف:** بعد إزالة ارتباط Lambda@Edge، تُنظَّف النسخ المتماثلة بشكل غير متزامن. وقد لا تستطيع حذف دالة Lambda لساعات. وتُرجع الواجهة البرمجية `ReplicatedFunctionStillCreating` أو `ResourceConflictException` حتى يكتمل التنظيف.
 
-لا تعاني CloudFront Functions من هذه المشكلة. فهي تنتشر في ثوانٍ لأنها تعمل على **edge locations (مواقع حافة)** CloudFront نفسها، لا على بنية Lambda منفصلة.
+لا تعاني CloudFront Functions من هذه المشكلة. فهي تنتشر في ثوانٍ لأنها تعمل على **edge locations (مواقع الحافة)** CloudFront نفسها، لا على بنية Lambda منفصلة.
 
 ## CloudFront KeyValueStore (مخزن القيم المفتاحية)
 

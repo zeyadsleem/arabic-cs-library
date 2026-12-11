@@ -94,7 +94,7 @@ aws cloudfront list-origin-access-controls \
 - **الأصل**: bucket S3 لديك مع إرفاق معرّف OAC.
 - **كائن الجذر الافتراضي**: `index.html`.
 - **سياسة بروتوكول المشاهد**: `redirect-to-https`.
-- ****cache policy (سياسة التخزين المؤقت)****: السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
+- ****cache policy (سياسة تخزين مؤقت)****: السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
 - ****custom error responses (استجابات الأخطاء المخصّصة)****: اربط 403 و404 بـ`/index.html` مع رمز استجابة 200.
 - **certificate المشاهد**: استخدم certificate CloudFront الافتراضية (`CloudFrontDefaultCertificate: true`).
 

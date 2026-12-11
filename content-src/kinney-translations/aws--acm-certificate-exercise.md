@@ -12,7 +12,7 @@ title: "Exercise: Request and Validate a Certificate (تمرين: طلب شها�
 
 - حساب AWS مع إعداد وصول CLI (انظر [إعداد AWS CLI](https://stevekinney.com/courses/aws/setting-up-the-aws-cli))
 - domain name تتحكّم به.
-- صلاحية DNS لذلك الـ domain: **المسار الموصى به:** يستضيف Route 53 نظام DNS للنطاق، إما لأنك سجّلت الـ domain هناك أو لأنك وجّهت المسجّل بالفعل إلى **hosted zone (منطقة استضافة)** في Route 53. **المسار البديل:** DNS مستضاف في مكان آخر ويمكنك إضافة **CNAME records (سجلات CNAME)** يدويًا.
+- صلاحية DNS لذلك الـ domain: **المسار الموصى به:** يستضيف Route 53 نظام DNS للنطاق، إما لأنك سجّلت الـ domain هناك أو لأنك وجّهت المسجّل بالفعل إلى **hosted zone (منطقة مستضافة)** في Route 53. **المسار البديل:** DNS مستضاف في مكان آخر ويمكنك إضافة **CNAME records (سجلات CNAME)** يدويًا.
   - **المسار الموصى به:** يستضيف Route 53 نظام DNS للنطاق، إما لأنك سجّلت الـ domain هناك أو لأنك وجّهت المسجّل بالفعل إلى hosted zone في Route 53.
   - **المسار البديل:** DNS مستضاف في مكان آخر ويمكنك إضافة CNAME records يدويًا.
 

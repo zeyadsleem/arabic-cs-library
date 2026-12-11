@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/aws/route-53-dns-solution"
 
 ## Why this works (لماذا ينجح هذا)
 
-- **alias records (سجلات الاسم المستعار)** تتيح لنطاق الجذر أن يشير إلى CloudFront دون خرق قواعد DNS المعتادة بشأن records CNAME عند جذر المنطقة.
+- **alias records (سجلات Alias)** تتيح لنطاق الجذر أن يشير إلى CloudFront دون خرق قواعد DNS المعتادة بشأن records CNAME عند جذر المنطقة.
 - لا يصبح Route 53 موثوقًا (authoritative) إلا بعد أن يفوّض المسجّل النطاق إلى خوادم أسمائه، ولهذا فإن تغييرات **name servers (خوادم الأسماء)** تهمّ بقدر ما يهمّ إنشاء الـ records.
 - التحقّق بـ `dig` والمتصفح معًا يثبت أن المكدّس من DNS إلى TLS إلى CloudFront يعمل فعلًا، لا أنه مُعدّ على الورق فقط.
 
@@ -41,7 +41,7 @@ aws route53 list-hosted-zones-by-name \
 }
 ```
 
-احفظ معرّف **hosted zone (المنطقة المستضافة)** لاستخدامه لاحقًا:
+احفظ معرّف **hosted zone (منطقة مستضافة)** لاستخدامه لاحقًا:
 
 ```bash
 HOSTED_ZONE_ID="Z1234567890ABC"

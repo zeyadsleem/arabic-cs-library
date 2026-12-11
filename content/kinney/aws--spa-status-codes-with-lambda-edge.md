@@ -64,7 +64,7 @@ function handler(event) {
 }
 ```
 
-تنتقل ترويسة `x-original-uri` مع الطلب عبر **pipeline (خط أنابيب)** CloudFront. وتقرأها دالة Lambda@Edge من كائن الطلب في حدث **viewer-response (استجابة المشاهد)**.
+تنتقل ترويسة `x-original-uri` مع الطلب عبر **pipeline (خط الأنابيب)** CloudFront. وتقرأها دالة Lambda@Edge من كائن الطلب في حدث **viewer-response (استجابة المشاهد)**.
 
 حدّث الدالة وأعد نشرها باستخدام سير العمل من [كتابة CloudFront Function](https://stevekinney.com/courses/aws/writing-a-cloudfront-function):
 

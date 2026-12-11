@@ -72,7 +72,7 @@ aws cloudfront create-invalidation \
 
 الآن **حدّث الصفحة** بينما أنت على `/notes/abc123`.
 
-هنا يصبح الأمر مثيرًا. لقد أعددت **custom error responses (استجابات أخطاء مخصّصة)** في [تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise) — فأخطاء 403 و404 من S3 تُعترَض وتقدّم `/index.html` برمز حالة 200. لذا تُحمَّل الصفحة فعليًا. ويلتقط موجّه SPA المسار، ويجد الملاحظة، ويعرضها. ومن منظور المستخدم، إنها تعمل.
+هنا يصبح الأمر مثيرًا. لقد أعددت **custom error responses (استجابات الأخطاء المخصّصة)** في [تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise) — فأخطاء 403 و404 من S3 تُعترَض وتقدّم `/index.html` برمز حالة 200. لذا تُحمَّل الصفحة فعليًا. ويلتقط موجّه SPA المسار، ويجد الملاحظة، ويعرضها. ومن منظور المستخدم، إنها تعمل.
 
 لكن افحص استجابة HTTP:
 

@@ -189,7 +189,7 @@ source: "https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution"
 }
 ```
 
-هذا هو **cache behavior (السلوك)** الافتراضي — القواعد التي تنطبق على كل طلب لا يطابق نمط مسار أكثر تحديدًا. والحقول المهمة:
+هذا هو **cache behavior (سلوك التخزين المؤقت)** الافتراضي — القواعد التي تنطبق على كل طلب لا يطابق نمط مسار أكثر تحديدًا. والحقول المهمة:
 
 - **`TargetOriginId`**: يجب أن يطابق `Id` لأحد أصولك.
 - **`ViewerProtocolPolicy`**: تعني `"redirect-to-https"` أن أي طلب HTTP يحصل على إعادة توجيه 301 إلى HTTPS. وهذا ما تريده لأي موقع إنتاجي.

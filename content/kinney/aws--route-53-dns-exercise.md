@@ -18,7 +18,7 @@ DNS هو القطعة الأخيرة في مكدّس الاستضافة الثا
 
 - حساب AWS مع إعداد وصول CLI (انظر [إعداد AWS CLI](https://stevekinney.com/courses/aws/setting-up-the-aws-cli))
 - distribution CloudFront مُدرج فيه نطاقك كـ domain name بديل وـ ACM certificate مرفقة به (انظر [إنشاء توزيع CloudFront](https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution) و[إرفاق شهادة SSL](https://stevekinney.com/courses/aws/attaching-an-ssl-certificate))
-- domain name تتحكّم به، ويكون DNS مستضافًا بالفعل في Route 53 أو مفوَّضًا إلى **hosted zone (منطقة استضافة)** في Route 53.
+- domain name تتحكّم به، ويكون DNS مستضافًا بالفعل في Route 53 أو مفوَّضًا إلى **hosted zone (منطقة مستضافة)** في Route 53.
 
 > **نصيحة**
 >
@@ -26,7 +26,7 @@ DNS هو القطعة الأخيرة في مكدّس الاستضافة الثا
 
 ## Confirm your hosted zone (تأكيد منطقة الاستضافة)
 
-قبل أن تضيف **alias records (سجلات alias)**، تأكّد من أنك تعمل في الـ hosted zone الصحيحة. استبدل `example.com` بنطاقك الفعلي:
+قبل أن تضيف **alias records (سجلات Alias)**، تأكّد من أنك تعمل في الـ hosted zone الصحيحة. استبدل `example.com` بنطاقك الفعلي:
 
 ```bash
 aws route53 list-hosted-zones-by-name \

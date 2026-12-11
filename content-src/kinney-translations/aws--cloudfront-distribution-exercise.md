@@ -2,11 +2,11 @@
 title: "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)"
 ---
 
-لديك حاوية S3 تحتوي ملفات موقع ثابت. ومهمّتك أن تضع CloudFront أمامها: أنشئ **distribution (توزيعًا)**، وأحكِم إغلاق الحاوية بـ«**origin access control (التحكّم في الوصول إلى الأصل)**»، وهيئ توجيه SPA. وبحلول النهاية، ينبغي أن تكون لديك واجهة أمامية موزّعة عالميًا ومؤمّنة بـHTTPS على نطاق `*.cloudfront.net` تقدّم تطبيق SPA الخاص بك بشكل صحيح على كل المسارات.
+لديك حاوية S3 تحتوي ملفات موقع ثابت. ومهمّتك أن تضع CloudFront أمامها: أنشئ **distribution (توزيع)**، وأحكِم إغلاق الحاوية بـ«**origin access control (التحكّم في الوصول إلى الأصل)**»، وهيئ توجيه SPA. وبحلول النهاية، ينبغي أن تكون لديك واجهة أمامية موزّعة عالميًا ومؤمّنة بـHTTPS على نطاق `*.cloudfront.net` تقدّم تطبيق SPA الخاص بك بشكل صحيح على كل المسارات.
 
 ## Why It Matters (لماذا يهمّ هذا)
 
-بلا CloudFront، موقعك حاوية S3 في منطقة واحدة بلا HTTPS، وبلا **edge caching (تخزين مؤقت على الحافة)**، وبلا ترويسات أمان. أما مع CloudFront، فلديك شبكة CDN موزّعة عالميًا تقدّم المحتوى من **edge locations (مواقع حافة)** قريبة من مستخدميك، وتفرض HTTPS، وتتعامل مع توجيه SPA، وتضيف ترويسات أمان—وهي البنية نفسها التي تمنحك إياها Vercel وNetlify جاهزة. هذا التمرين هو الجسر من «ملفات في حاوية» إلى «نشر إنتاجي».
+بلا CloudFront، موقعك حاوية S3 في منطقة واحدة بلا HTTPS، وبلا **edge caching (التخزين المؤقت على الحافة)**، وبلا ترويسات أمان. أما مع CloudFront، فلديك شبكة CDN موزّعة عالميًا تقدّم المحتوى من **edge locations (مواقع الحافة)** قريبة من مستخدميك، وتفرض HTTPS، وتتعامل مع توجيه SPA، وتضيف ترويسات أمان—وهي البنية نفسها التي تمنحك إياها Vercel وNetlify جاهزة. هذا التمرين هو الجسر من «ملفات في حاوية» إلى «نشر إنتاجي».
 
 > **نصيحة**
 >
@@ -38,7 +38,7 @@ title: "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد تو�
 - **origin (الأصل)**: حاوية S3 لديك (`my-frontend-app-assets.s3.us-east-1.amazonaws.com`)، مع إرفاق معرّف OAC.
 - **default root object (كائن الجذر الافتراضي)**: `index.html`
 - **price class (فئة السعر)**: `PriceClass_100`
-- **cache policy (سياسة التخزين المؤقت)**: استخدم السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
+- **cache policy (سياسة تخزين مؤقت)**: استخدم السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
 - **viewer protocol policy (سياسة بروتوكول المشاهد)**: `redirect-to-https`
 - **compression (الضغط)**: مُفعّل
 - **HTTP version (إصدار HTTP)**: `http2and3`
@@ -61,7 +61,7 @@ aws cloudfront wait distribution-deployed \
 
 استبدل سياسة حاويتك الحالية بأخرى تسمح لـCloudFront فقط بالقراءة منها:
 
-- **Principal (المبدأ)**: أصل الخدمة `cloudfront.amazonaws.com`.
+- **Principal (أصلًا)**: أصل الخدمة `cloudfront.amazonaws.com`.
 - **Action (الإجراء)**: `s3:GetObject`.
 - **Resource (المورد)**: `arn:aws:s3:::my-frontend-app-assets/*`.
 - **Condition (الشرط)**: `StringEquals` على `AWS:SourceArn` مطابقًا لـARN توزيعك (`arn:aws:cloudfront::123456789012:distribution/YOUR_DISTRIBUTION_ID`).
@@ -104,7 +104,7 @@ aws s3api put-public-access-block \
 curl -I https://YOUR_DISTRIBUTION_DOMAIN/index.html
 ```
 
-لا يزال `200 OK`. فسياسة **service principal (أصل الخدمة)** لـCloudFront لا تتأثّر بحجب الوصول العام.
+لا يزال `200 OK`. فسياسة **service principal (المبدأ الخدمي)** لـCloudFront لا تتأثّر بحجب الوصول العام.
 
 ## Test SPA Routing (اختبار توجيه SPA)
 

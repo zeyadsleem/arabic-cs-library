@@ -18,7 +18,7 @@ title: "The Principle of Least Privilege (مبدأ الامتياز الأقل)"
 
 ## The wildcard problem (مشكلة علامة البدل)
 
-**wildcards (علامات البدل)** هي الطريقة الأكثر شيوعًا التي تصبح بها policies مفرطة في السماح. وهناك نوعان:
+**wildcards (أحرف البدل)** هي الطريقة الأكثر شيوعًا التي تصبح بها policies مفرطة في السماح. وهناك نوعان:
 
 ### Wildcard actions (إجراءات بعلامة بدل)
 

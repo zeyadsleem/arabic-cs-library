@@ -9,7 +9,7 @@ source: "https://stevekinney.com/courses/aws/iam-policy-solution"
 ## Why this works (لماذا ينجح هذا)
 
 - تفصل policy بين أذونات مستوى bucket وأذونات مستوى objects، وهي حيلة IAM الأساسية التي تجعل التحكّم في وصول S3 يبدو أقل اعتباطية.
-- إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع **deploy bot (روبوت النشر)** تحديث cache التي يملكها فعلًا فقط.
+- إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع **deploy bot (بوت نشر)** تحديث cache التي يملكها فعلًا فقط.
 - فحص `get-caller-identity` الأخير يثبت أنك لم تُنشئ JSON لـ policy فحسب، بل أنشأت **principal (أصلًا)** يمكنه المصادقة ضمن الحدود التي أردتها.
 
 > **نصيحة**
@@ -231,7 +231,7 @@ aws iam list-users \
 
 ## Stretch goal: explicit Deny on DeleteBucket (هدف إضافي: منع صريح على DeleteBucket)
 
-إن كنت قد حاولت الهدف الإضافي بإضافة **explicit deny (منع صريح)** لـ`s3:DeleteBucket`، فهذا ما يبدو عليه:
+إن كنت قد حاولت الهدف الإضافي بإضافة **explicit deny (المنع الصريح)** لـ`s3:DeleteBucket`، فهذا ما يبدو عليه:
 
 ```json
 {
@@ -265,4 +265,4 @@ aws iam list-users \
 }
 ```
 
-statement `DenyBucketDeletion` زائد تقنيًا هنا—فـ deploy bot لا يملك أي Allow لـ`s3:DeleteBucket`، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في [مبدأ أقل امتياز](https://stevekinney.com/courses/aws/principle-of-least-privilege)، تعمل statements المنع الصريح كـ**guardrails (حواجز أمان)**. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف `s3:*` إلى statement Allow بالخطأ، فسيظل المنع الصريح يمنع حذف bucket. دفاع في العمق.
+statement `DenyBucketDeletion` زائد تقنيًا هنا—فـ deploy bot لا يملك أي Allow لـ`s3:DeleteBucket`، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في [مبدأ أقل امتياز](https://stevekinney.com/courses/aws/principle-of-least-privilege)، تعمل statements المنع الصريح كـ**guardrails (حواجز حماية)**. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف `s3:*` إلى statement Allow بالخطأ، فسيظل المنع الصريح يمنع حذف bucket. دفاع في العمق.

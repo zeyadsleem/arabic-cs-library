@@ -247,7 +247,7 @@ function respond(statusCode: number, body: Record<string, unknown>) {
 
 ## Setting the Table Name as an Environment Variable (ضبط اسم الجدول كمتغيّر بيئة)
 
-تضمين اسم الجدول مباشرة يعمل، لكن استخدام **environment variable (متغيّر بيئة)** يجعل دالتك قابلة للنقل بين البيئات (التطوير، والتهيئة، والإنتاج). حدّث إعداد الدالة:
+تضمين اسم الجدول مباشرة يعمل، لكن استخدام **environment variable (متغيّر البيئة)** يجعل دالتك قابلة للنقل بين البيئات (التطوير، والتهيئة، والإنتاج). حدّث إعداد الدالة:
 
 ```bash
 aws lambda update-function-configuration \

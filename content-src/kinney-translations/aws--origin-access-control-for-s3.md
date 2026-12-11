@@ -286,7 +286,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 1. يطلب المستخدم `https://d1234abcdef.cloudfront.net/index.html`.
 2. يفحص CloudFront ذاكرته المؤقتة على الحافة.
-3. عند **cache miss (غياب الكائن من الذاكرة المؤقتة)**، يرسل CloudFront طلبًا موقّعًا إلى S3 باستخدام بيانات اعتماد SigV4 الخاصة بـ OAC.
+3. عند **cache miss (غياب في الذاكرة المؤقتة)**، يرسل CloudFront طلبًا موقّعًا إلى S3 باستخدام بيانات اعتماد SigV4 الخاصة بـ OAC.
 4. تفحص S3 سياسة الحاوية، وترى أن الطلب من `cloudfront.amazonaws.com` مع ARN التوزيع الصحيح، فتُرجع الكائن.
 5. يخزّن CloudFront الكائن مؤقتًا ويعيده إلى المستخدم.
 6. أي طلب مباشر إلى S3 (دون توقيع CloudFront) يُرفض.
@@ -297,4 +297,4 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 >
 > إن احتجت يومًا إلى تصحيح مشكلات OAC، فافحص ثلاثة أشياء: (1) أن معرّف OAC على أصل التوزيع يطابق OAC الذي أنشأته، (2) أن سياسة الحاوية تمنح `s3:GetObject` للمبدأ الخدمي `cloudfront.amazonaws.com` مع شرط على ARN توزيعك، (3) أن حقل `S3OriginConfig.OriginAccessIdentity` سلسلة فارغة (لا محذوف — فارغة).
 
-محتواك مقفل خلف CloudFront ومؤمّن بشكل صحيح. في الدرس التالي، ستتعلم كيف يخزّن CloudFront محتواك مؤقتًا — كيف تعمل **cache behaviors (سلوكيات التخزين المؤقت)** ومدد **TTL** وعمليات **invalidation (الإبطال)** — حتى تتحكّم فيما يُخزَّن مؤقتًا، وكم من الوقت، وكيف تفرض تحديثًا بعد عمليات النشر.
+محتواك مقفل خلف CloudFront ومؤمّن بشكل صحيح. في الدرس التالي، ستتعلم كيف يخزّن CloudFront محتواك مؤقتًا — كيف تعمل **cache behaviors (سلوكات التخزين المؤقت)** ومدد **TTL** وعمليات **invalidation (الإبطال)** — حتى تتحكّم فيما يُخزَّن مؤقتًا، وكم من الوقت، وكيف تفرض تحديثًا بعد عمليات النشر.

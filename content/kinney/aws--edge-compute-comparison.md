@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/aws/edge-compute-comparison"
 
 إذا أردت أن تكون حدود ميزات AWS الدقيقة أمامك أثناء القراءة، فأبقِ [دليل CloudFront Functions](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) و[دليل Lambda@Edge](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/lambda-at-the-edge.html) مفتوحين.
 
-أنت تعرف بالفعل كيف تكتب دوال Lambda وكيف يقدّم CloudFront محتواك. والآن ستدفع الحوسبة إلى **CDN (شبكة توصيل المحتوى)** نفسها. وتمنحك AWS طريقتين لتشغيل الشيفرة على **edge locations (مواقع حافة)** CloudFront: **Lambda@Edge** و**CloudFront Functions**. وهما تحلّان مشكلات متداخلة، لكنهما غير قابلتين للتبادل — فأوقات التشغيل (**runtimes**) وحدود التنفيذ والتسعير مختلفة بما يكفي لأن يجعل اختيار الخاطئ منهما يهدر المال أو يمنعك من فعل ما تحتاجه.
+أنت تعرف بالفعل كيف تكتب دوال Lambda وكيف يقدّم CloudFront محتواك. والآن ستدفع الحوسبة إلى **CDN (شبكة توصيل المحتوى)** نفسها. وتمنحك AWS طريقتين لتشغيل الشيفرة على **edge locations (مواقع الحافة)** CloudFront: **Lambda@Edge** و**CloudFront Functions**. وهما تحلّان مشكلات متداخلة، لكنهما غير قابلتين للتبادل — فأوقات التشغيل (**runtimes**) وحدود التنفيذ والتسعير مختلفة بما يكفي لأن يجعل اختيار الخاطئ منهما يهدر المال أو يمنعك من فعل ما تحتاجه.
 
 فكّر في الأمر كالفرق بين Vercel Edge Function وVercel Serverless Function. إحداهما تعمل فورًا على الحافة بقيود ضيقة. والأخرى تمنحك وقت تشغيل كاملًا بقدرة أكبر وزمن استجابة أطول. وقد أجرت AWS **the same trade-off (المقايضة نفسها)**، لكن بأسماء مختلفة.
 
