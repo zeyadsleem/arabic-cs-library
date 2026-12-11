@@ -125,6 +125,8 @@ Known generated courses, as of this writing (each has `scripts/build-<course>.mj
 
 `backend-first-principles`, `better-auth`, `go-production`, `go-tasker`, `hono`, `kinney`, `mooc`, `tanstack`
 
+`go-tour` is generated as well, but by a different route: `scripts/build-go-tour.mjs` reads `src/lib/tour/translations/<module>.json`, validates it node for node against `src/lib/tour/source.json`, and writes `src/lib/tour/lessons.json`, which a block in `scripts/build-content.mjs` turns into the section files. It never writes a `content/go-tour/` directory, which is why the checkers below cannot see it.
+
 `go-tasker`'s builder rewrites every page it publishes without deleting the directory first, so a hand edit to `content/go-tasker/` survives until the next build overwrites that page and then silently disappears; edit `content-src/go-tasker-translations/` and rebuild, the same as the rest.
 
 For those, the Arabic page you convert is the one under `content-src/` (for kinney: `content-src/kinney-translations/<key>.md`), then run the course's generator and commit what it produces. SICP is authored: `content/sicp/*.md` is edited directly, and `node scripts/build-content.mjs` regenerates the section JSON from it.
@@ -674,6 +676,8 @@ Every checker here measures a proxy. These four blind spots cost a day to find, 
 **5. One Arabic word can carry two English terms and still be right.** `iteration` and `redundancy` are both التكرار in aosabook, and each is the standard rendering in its own field: iteration in bdb's log-cursor sentence, redundancy in Graphite's data copies and the distributed-systems chapter's section heading. They never share a chapter, so no reader meets both at once, and the only substitutes are الاحتياط and التضاعف, which read as spare capacity and as doubling rather than duplicated copies. Left as an accepted residual: `check-term-collisions` will keep reporting it and nobody should go and change it.
 
 **6. A compound row is invisible to a search for its head word.** Renaming schema and wizards left three glossary rows stale: meta-schema, schema-less and protocol wizard still carried the old Arabic after the pages had moved. Each one is a separate row keyed by its whole English string, so a pass that looks for `schema` and `wizard` walks straight past them, and the drift only shows up when the variants checker is run over the finished pages. Rename a head word and check its compounds by hand.
+
+**7. A course with no `content/<course>/` directory is invisible to the gloss, heading and term-variant checkers.** The three checkers discover a course by its directory under `content/`, so `go-tour`, whose 103 pages are built from `src/lib/tour`, answers `No such course: go-tour` from `check-glosses`, `unknown course(s): go-tour` from `check-headings`, and `go-tour: no pages found for go-tour` from `check-term-variants`. A clean run of all three therefore says nothing about that course, and neither does a run that fails on every other course. The only gates that read those pages are `scripts/build-go-tour.mjs`'s own validator, which compares each translation with its source node for node, and `audit:content`, which reads the built sections. Closing the gap is a change to course discovery in the three checkers, not to a page, and it is not done as part of a terminology pass.
 
 ## Typos are not this pass
 
