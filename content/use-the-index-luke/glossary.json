@@ -457,7 +457,7 @@
     },
     {
       "en": "function-based index",
-      "ar": "فهرس قائم على الدوال",
+      "ar": "فهرس قائم على دالة",
       "firstPage": "sql-where-clause-functions-case-insensitive-search--index",
       "firstSection": "2.2.1",
       "note": "the pages use FBI as the abbreviation"
@@ -741,9 +741,9 @@
     },
     {
       "en": "null",
-      "ar": "لا شيء",
-      "firstPage": "sql-where-clause--index",
-      "firstSection": "Contents (المحتويات)",
+      "ar": "قيمة غير معروفة",
+      "firstPage": "sql-where-clause-null--index",
+      "firstSection": "1",
       "note": "the keyword stays NULL in code"
     },
     {
@@ -1154,8 +1154,8 @@
     {
       "en": "string",
       "ar": "سلسلة نصية",
-      "firstPage": "sql-anatomy-slow-indexes--index",
-      "firstSection": "1",
+      "firstPage": "sql-myth-directory-dynamic-sql-is-slow--index",
+      "firstSection": "Dynamic SQL (SQL الديناميكي)",
       "note": "سلسلة alone is a chain on these pages"
     },
     {
