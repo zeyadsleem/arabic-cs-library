@@ -2659,6 +2659,10 @@
     "/book/ocaml-manual/ch29/index/": "quizzes/ocaml-manual-ch29--index.json",
     "/book/ocaml-manual/ch30/index/": "quizzes/ocaml-manual-ch30--index.json",
     "/book/ocaml-manual/ch31/index/": "quizzes/ocaml-manual-ch31--index.json",
-    "/book/ocaml-manual/foreword/index/": "quizzes/ocaml-manual-foreword--index.json"
+    "/book/ocaml-manual/foreword/index/": "quizzes/ocaml-manual-foreword--index.json",
+    "/book/patterns-dev/vanilla/dynamic-import/": "quizzes/patterns-dev-vanilla--dynamic-import.json",
+    "/book/patterns-dev/vanilla/import-on-interaction/": "quizzes/patterns-dev-vanilla--import-on-interaction.json",
+    "/book/patterns-dev/vanilla/import-on-visibility/": "quizzes/patterns-dev-vanilla--import-on-visibility.json",
+    "/book/patterns-dev/vanilla/prefetch/": "quizzes/patterns-dev-vanilla--prefetch.json"
   }
 }
