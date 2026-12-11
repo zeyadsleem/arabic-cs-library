@@ -57,7 +57,7 @@ app.delete('/posts', () => {
 })
 ```
 
-يمكنك تغيير القيم الافتراضية أو استخدام قيمة الرأس (header) وقيمة الاستعلام (query):
+يمكنك تغيير القيم الافتراضية أو استخدام قيمة الترويسة (header) وقيمة الاستعلام (query):
 
 ```ts
 app.use('/posts', methodOverride({ app, form: '_custom_name' }))

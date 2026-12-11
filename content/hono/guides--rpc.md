@@ -432,7 +432,7 @@ const res = await client.search.$get(
 )
 ```
 
-لإضافة رأس (header) مشترك إلى جميع الطلبات، حدده كوسيطة لـ `hc` الدالة.
+لإضافة ترويسة (header) مشتركة إلى جميع الطلبات، حددها كوسيطة لـ `hc` الدالة.
 
 ```ts
 const client = hc<AppType>('/api', {

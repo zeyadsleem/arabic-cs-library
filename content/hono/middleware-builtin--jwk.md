@@ -29,7 +29,7 @@ lang: ar
 
 إذا كنت بحاجة إلى فحوصات رموز إضافية تتجاوز ما سبق (على سبيل المثال، قواعد تفويض مخصصة على مستوى التطبيق)، أضفها في الوسيط الخاص بك بعد `jwk()`.
 
-يجب أن يحتوي رأس التخويل (Authorization) المُرسل من العميل على مخطط (scheme) محدد.
+يجب أن تحتوي ترويسة التخويل (Authorization) المُرسلة من العميل على مخطط (scheme) محدد.
 
 مثال: `Bearer my.token.value` أو `Basic my.token.value`
 
@@ -167,7 +167,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `headerName`: `string`
 
-اسم الرأس (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
+اسم الترويسة (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
 ### <Badge type="info" text="optional" /> realm: `string`
 

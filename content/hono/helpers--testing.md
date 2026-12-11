@@ -70,7 +70,7 @@ describe('Search Endpoint', () => {
 })
 ```
 
-لتضمين الترويسات في اختبارك، مررها كمعامل ثانٍ في الاستدعاء. يمكن للمعامل الثاني أيضًا أن يأخذ `init` خاصية كـ `RequestInit` كائن، مما يتيح لك تعيين الرؤوس (headers) والطريقة (method) والنص (body) وغيرها. تعرف على المزيد حول `init` خاصية [هنا](https://hono.dev/docs/guides/rpc#init-option).
+لتضمين الترويسات في اختبارك، مررها كمعامل ثانٍ في الاستدعاء. يمكن للمعامل الثاني أيضًا أن يأخذ `init` خاصية كـ `RequestInit` كائن، مما يتيح لك تعيين الترويسات (headers) والطريقة (method) والنص (body) وغيرها. تعرف على المزيد حول `init` خاصية [هنا](https://hono.dev/docs/guides/rpc#init-option).
 
 ```ts
 // index.test.ts

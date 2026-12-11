@@ -133,7 +133,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> invalidAuthenticationHeader: `object`
 
-يخصص استجابة الخطأ عندما يكون تنسيق رأس المصادقة (authentication header) غير صالح.
+يخصص استجابة الخطأ عندما يكون تنسيق ترويسة المصادقة (authentication header) غير صالح.
 
 - `wwwAuthenticateHeader`: `string | object | MessageFunction` - يخصّص قيمة ترويسة WWW-Authenticate.
 - `message`: `string | object | MessageFunction` - الرسالة المخصّصة لجسم الاستجابة.

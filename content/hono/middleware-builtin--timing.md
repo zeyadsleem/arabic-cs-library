@@ -87,7 +87,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> enabled: `boolean` | `(c: Context) => boolean`
 
-ما إذا كان يجب إضافة التوقيتات (timings) إلى الرؤوس (headers) أم لا. الافتراضي هو `true`.
+ما إذا كان يجب إضافة التوقيتات (timings) إلى الترويسات (headers) أم لا. الافتراضي هو `true`.
 
 ### <Badge type="info" text="optional" /> totalDescription: `string`
 

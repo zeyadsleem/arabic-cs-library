@@ -98,7 +98,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `allowHeaders`: `string[]`
 
-قيمة رأس CORS "_Access-Control-Allow-Headers_". الافتراضي هو `[]`.
+قيمة ترويسة CORS "_Access-Control-Allow-Headers_". الافتراضي هو `[]`.
 
 ### <Badge type="info" text="optional" /> maxAge: `number`
 
@@ -110,7 +110,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `exposeHeaders`: `string[]`
 
-قيمة رأس CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
+قيمة ترويسة CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
 
 ## تكوين CORS المعتمد على البيئة
 

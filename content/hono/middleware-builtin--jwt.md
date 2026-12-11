@@ -11,7 +11,7 @@ lang: ar
 يوفر وسيط مصادقة JWT (JWT Auth Middleware) المصادقة عبر التحقق من الرمز المميز (token) باستخدام JWT.
 ستتحقق البرمجية الوسيطة من `Authorization` الترويسة إذا `cookie` لم يُضبط الخيار. يمكنك تخصيص اسم الترويسة (header) باستخدام `headerName` خيار.
 
-يجب أن يحتوي رأس التخويل (Authorization) المُرسل من العميل على مخطط (scheme) محدد.
+يجب أن تحتوي ترويسة التخويل (Authorization) المُرسلة من العميل على مخطط (scheme) محدد.
 
 مثال: `Bearer my.token.value` أو `Basic my.token.value`
 
@@ -99,7 +99,7 @@ app.use('/auth/*', (c, next) => {
 
 ### <Badge type="info" text="optional" /> `headerName`: `string`
 
-اسم الرأس (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
+اسم الترويسة (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
 ```ts
 app.use(

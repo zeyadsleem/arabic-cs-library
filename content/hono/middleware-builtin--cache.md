@@ -73,7 +73,7 @@ app.get(
 
 ### <Badge type="info" text="optional" /> vary: `string` | `string[]`
 
-يضبط `Vary` في الاستجابة. إذا كان رأس الاستجابة الأصلي يحتوي بالفعل على `Vary` الرأس (header)، يتم دمج القيم مع إزالة أي قيم مكررة. وضبط هذا على `*` سيؤدي إلى خطأ. لمزيد من التفاصيل حول ترويسة Vary وتأثيراتها على استراتيجيات التخزين المؤقت، راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Vary).
+يضبط `Vary` في الاستجابة. إذا كانت ترويسة الاستجابة الأصلية تحتوي بالفعل على `Vary` الترويسة (header)، تُدمج القيم مع إزالة أي قيم مكررة. وضبط هذا على `*` سيؤدي إلى خطأ. لمزيد من التفاصيل حول ترويسة Vary وتأثيراتها على استراتيجيات التخزين المؤقت، راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Vary).
 
 ### <Badge type="info" text="optional" /> `keyGenerator`: `(c: Context) => string | Promise<string>`
 

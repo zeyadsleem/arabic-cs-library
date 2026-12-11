@@ -95,7 +95,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `secFetchSite`: `string` | `string[]` | `Function`
 
-حدد قيم رأس Sec-Fetch-Site المسموح بها للحماية من CSRF باستخدام [`Fetch Metadata`](https://web.dev/articles/fetch-metadata).
+حدد قيم ترويسة Sec-Fetch-Site المسموح بها للحماية من CSRF باستخدام [`Fetch Metadata`](https://web.dev/articles/fetch-metadata).
 
 - **`string`**: قيمة واحدة مسموح بها (مثل، `'same-origin'`)
 - **`string[]`**: مصفوفة القيم المسموح بها (مثل، `['same-origin', 'none']`)
