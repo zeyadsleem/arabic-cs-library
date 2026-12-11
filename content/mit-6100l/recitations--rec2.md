@@ -22,7 +22,7 @@ title: "Recitation 2 (الجلسة التطبيقية 2: النصوص، والت
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (النصوص)** والإدخال/الإخراج (Input/Output) و**Branching (تفرّع)**، ثم **Looping Mechanisms (آليات التكرار)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (السلاسل النصية)** والإدخال/الإخراج (Input/Output) و**Branching (تفرّع)**، ثم **Looping Mechanisms (آليات التكرار)**.
 
 ## Reminders (تذكيرات)
 
