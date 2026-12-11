@@ -7,10 +7,11 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
+import { assignNumberedIdsInBook } from './lib/numbered-ids.mjs';
 import { resolveBasePath } from './lib/base-path.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -63,7 +64,7 @@ const addHeadingIds = (html) =>
     /<h([2-3])([^>]*)>(.*?)<\/h\1>/gs,
     (match, level, attrs, inner) => {
       if (/id=/.test(attrs)) return match;
-      const text = decodeHtmlEntities(inner.replace(/<[^>]+>/g, '')).trim();
+      const text = inner.replace(/<[^>]+>/g, '').trim();
       const id = slugifyHeading(text);
       if (!id) return match;
       return `<h${level}${attrs} id="${id}">${inner}</h${level}>`;
@@ -268,7 +269,7 @@ const extractHeadings = (html) => {
     headings.push({
       depth,
       id,
-      text: decodeHtmlEntities(match[3].replace(/<[^>]+>/g, '')).trim(),
+      text: match[3].replace(/<[^>]+>/g, '').trim(),
     });
   }
   return headings;
@@ -375,7 +376,7 @@ const run = () => {
         }
         const raw = fs.readFileSync(file, 'utf8');
         const { data, content: rawContent } = matter(raw);
-        const content = convertCallouts(normalizeSourceMarkup(stripLeadingFrontmatterBlock(rawContent)));
+        const content = convertCallouts(normalizeSourceMarkup(rawContent));
         if (data.lang && data.lang !== 'ar') {
           // A book still in progress publishes only the pages already
           // translated; the remaining source pages stay out of the build so
@@ -387,17 +388,14 @@ const run = () => {
           untranslated.push(`${book.id}/${chapter.key}--${slug} (lang: ${data.lang})`);
         }
         currentSection = `${book.id}/${chapter.key}--${slug}`;
-        const title = data.title || section.title;
         let html = markdown.render(content);
-        html = dropRepeatedLeadingTitle(html, title);
-        html = demoteBodyHeadings(html);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = wrapExercises(html);
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, title, html);
+        emitSection(book, chapterEntry, slug, data.title || section.title, html);
         count += 1;
       }
 
@@ -437,7 +435,7 @@ const run = () => {
       const chapter = { key: lesson.id, title: lesson.title, sections: [] };
       lesson.pages.forEach((page, index) => {
         const slug = index === 0 ? 'index' : `p${index + 1}`;
-        emitSection(tour, chapter, slug, page.title, demoteBodyHeadings(dropRepeatedLeadingTitle(withBasePath(page.translation), page.title)));
+        emitSection(tour, chapter, slug, page.title, withBasePath(page.translation));
         // Retain both source prose and runnable examples in the book reader.
         {
           const file = path.join(generatedDir, 'sections', `${tour.id}__${chapter.key}--${slug}.json`);
@@ -469,6 +467,15 @@ const run = () => {
   // in-page link, and must not claim a caption here.
   for (const book of books) {
     if (!chaptersByBook.has(book.id)) continue;
+    const numbered = assignNumberedIdsInBook(path.join(generatedDir, 'sections'), book.id);
+    if (numbered.collisions.length) {
+      console.error(`\n${book.id}: a generated label id already exists on the page:`);
+      for (const entry of numbered.collisions) console.error(`  - ${entry}`);
+      process.exit(1);
+    }
+    if (numbered.derived || numbered.bound) {
+      console.log(`Numbered label ids in ${book.id}: ${numbered.derived} derived, ${numbered.bound} bound to existing links`);
+    }
     const { derived, bound } = assignCaptionIdsInBook(path.join(generatedDir, 'sections'), book.id);
     if (derived || bound) {
       console.log(`Caption ids in ${book.id}: ${derived} derived, ${bound} bound to existing links`);
