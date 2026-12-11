@@ -1019,13 +1019,19 @@ html[dir='ltr'] .press-header__rule {
   unicode-bidi: isolate;
 }
 
-/* A table cell or a caption can be narrower than the phrase itself. Held
-   together there, the phrase sets the cell's minimum width, the table grows
-   past the column and the page clips it, so in those containers the unit wraps
-   inside the box instead. */
-.reader-content table .latin-unit,
+/* A caption is not a scroll container, so a phrase wider than the caption wraps
+   inside it rather than running past its edge. */
 .reader-content :is(figcaption, .caption) .latin-unit {
   white-space: normal;
+}
+
+/* A table cell's minimum width is one character under overflow-wrap: anywhere,
+   so the table never has to scroll and its columns are squeezed until words
+   break mid-word. break-word keeps the minimum at the longest word, so the
+   table keeps its natural width and the table's own scroll container does the
+   work. */
+.reader-content :is(td, th) {
+  overflow-wrap: break-word;
 }
 
 /* A bilingual heading is one left-to-right paragraph: English first, with the
