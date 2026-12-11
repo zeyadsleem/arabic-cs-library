@@ -59,7 +59,7 @@ source: https://gameprogrammingpatterns.com/
 
 <img src="/images/game-programming-patterns/spatial-partition-1.webp" alt="خط أعداد توجد عليه وحدات (Units) بإحداثيات مختلفة." />
 
-في تلك الحالة، يمكننا تيسير الأمور على أنفسنا بأن *نرتّب* (sort) مصفوفة الوحدات حسب
+في تلك الحالة، يمكننا تيسير الأمور على أنفسنا بأن **sort (نرتّب)** مصفوفة الوحدات حسب
 مواضعها على خط المعركة. وبمجرد أن نفعل ذلك، يمكننا استخدام شيء <span name="array">مثل</span>
 [بحث ثنائي](http://en.wikipedia.org/wiki/Binary_search) للعثور على الوحدات القريبة دون
 اضطرار إلى مسح المصفوفة كاملة.

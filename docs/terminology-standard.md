@@ -64,6 +64,19 @@ English first here too, because the reference page does it that way and the page
 
 Every exception goes in the pull request description as a list, so the owner sees them instead of finding them buried in the text.
 
+## The conversion guard
+
+Every mechanical pass that rewrites a gloss pair runs under this guard. Rewrite a site only when all six conditions hold. Reject otherwise, leave the page in its old shape, and list the site in the pull request with the reason.
+
+1. **The italic span must contain the term's head noun.** The Arabic inside the span has to be a noun phrase that can stand alone as the term: a noun, with or without its article, its adjective, or a following genitive. A bare adjective or participle agreeing with a noun outside the span is rejected. All twelve Kind B sites fail this.
+2. **The gloss must still name the thing.** After the rewrite, the text inside the parentheses has to contain the head noun of the English term. If it does not, the Arabic head noun is still sitting in the sentence and the English term repeats it, which is exactly `الحالة **intrinsic state (الجوهرية)**`. Reject.
+3. **No numerals or foreign matter.** A span containing a count, a unit, a citation marker or any token that is not part of the term is rejected. `*633 تركيبةً اختزالية*` is the case that got through.
+4. **No verb slots.** A span that is a verb or verbal noun filling a verb slot is not converted mechanically. It needs the EXC(a) marker and a human read, as the standard says. `*تغطّي* (cover)` is the case that got through.
+5. **No nested emphasis, no wrapped parenthetical.** Reject a span that sits inside another bold or italic run, and reject a pair whose parenthetical is separated from the span by a line break. The first produced the broken bullet at `state--index.md:127`; the second produced the half-converted pair at `double-buffer--index.md:176`.
+6. **Strip the source's own italics.** If the English inside the parenthetical is italicised in the source (`(*keyed permutation*)`), the bold term must not inherit them. Build `**English (عربي)**` with the English plain.
+
+A pass that rejects a site leaves it in the page's old shape and lists it with the reason, so a partly converted page is a stated state rather than a silent one. These six conditions catch every defect the network-security conversion audit found, and each one was a real site on a published page before it was caught.
+
 ## What converts, and what does not
 
 **Converts: terms of the discipline.** `function`, `array`, `matrix`, `loop`, `compiler`, `predicate`, `operand`, `closure`, `heap`, `stack`, `type`, `scope`. These are the words a reader comes to this library to learn in both languages, and they are the reason the pass exists.
