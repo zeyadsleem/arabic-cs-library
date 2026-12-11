@@ -2643,6 +2643,10 @@
     "/book/mooc/auxiliary/faq/": "quizzes/mooc-auxiliary--faq.json",
     "/book/mooc/auxiliary/frontmatter-guide/": "quizzes/mooc-auxiliary--frontmatter-guide.json",
     "/book/mooc/auxiliary/grading-and-exams/": "quizzes/mooc-auxiliary--grading-and-exams.json",
-    "/book/mooc/auxiliary/index/": "quizzes/mooc-auxiliary--index.json"
+    "/book/mooc/auxiliary/index/": "quizzes/mooc-auxiliary--index.json",
+    "/book/patterns-dev/vanilla/factory-pattern/": "quizzes/patterns-dev-vanilla--factory-pattern.json",
+    "/book/patterns-dev/vanilla/index/": "quizzes/patterns-dev-vanilla--index.json",
+    "/book/patterns-dev/vanilla/module-pattern/": "quizzes/patterns-dev-vanilla--module-pattern.json",
+    "/book/patterns-dev/vanilla/singleton-pattern/": "quizzes/patterns-dev-vanilla--singleton-pattern.json"
   }
 }
