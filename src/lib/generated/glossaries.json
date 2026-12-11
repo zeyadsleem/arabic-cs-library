@@ -18083,6 +18083,349 @@
       }
     ]
   },
+  "postgres-internals": {
+    "course": "postgres-internals",
+    "source": "The Internals of PostgreSQL",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "access path",
+        "ar": "مسار وصول",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.2.4.3"
+      },
+      {
+        "en": "access predicate",
+        "ar": "مُسند وصول",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.2.2.3"
+      },
+      {
+        "en": "apply worker",
+        "ar": "عامل تطبيق",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.1"
+      },
+      {
+        "en": "backup block",
+        "ar": "كتلة احتياطية",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.3"
+      },
+      {
+        "en": "base directory",
+        "ar": "دليل أساسي",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "block number",
+        "ar": "رقم كتلة",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "block numbers",
+        "ar": "أرقام كتل",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "blocks",
+        "ar": "كتل",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "Cardinality",
+        "ar": "عدد أساسي",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.2.4.1"
+      },
+      {
+        "en": "catch-up",
+        "ar": "لحاق",
+        "firstPage": "pgsql11--index",
+        "firstSection": "11"
+      },
+      {
+        "en": "checkpoint",
+        "ar": "نقطة تفتيش",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.2"
+      },
+      {
+        "en": "checkpointer",
+        "ar": "عملية نقاط التفتيش",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.2"
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "database cluster",
+        "ar": "عنقود قواعد البيانات",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "databases",
+        "ar": "قواعد بيانات",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "deparsing",
+        "ar": "فك تحليل",
+        "firstPage": "pgsql04--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "dirty page",
+        "ar": "صفحة قذرة",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.1"
+      },
+      {
+        "en": "dirty pages",
+        "ar": "صفحات متسخة",
+        "firstPage": "pgsql02--index",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "End-to-End Latency",
+        "ar": "زمن استجابة من الطرف إلى الطرف",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.2.1"
+      },
+      {
+        "en": "forks",
+        "ar": "تفريعات",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "free space",
+        "ar": "مساحة حرة",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "free space map",
+        "ar": "خريطة مساحة حرة",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "full-page image",
+        "ar": "صورة صفحة كاملة",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.3"
+      },
+      {
+        "en": "full-page writes",
+        "ar": "كتابات صفحة كاملة",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9"
+      },
+      {
+        "en": "handshaking",
+        "ar": "مصافحة",
+        "firstPage": "pgsql11--index",
+        "firstSection": "11"
+      },
+      {
+        "en": "index scan",
+        "ar": "مسح للفهرس",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.2.3"
+      },
+      {
+        "en": "item pointer",
+        "ar": "مؤشّر عنصر",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "leader apply worker",
+        "ar": "عامل تطبيق قائد",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.2.2"
+      },
+      {
+        "en": "logical replication launcher",
+        "ar": "مُشغّل نسخ متماثل منطقي",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.1"
+      },
+      {
+        "en": "offset number",
+        "ar": "رقم إزاحة",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "pages",
+        "ar": "صفحات",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "parallel apply worker",
+        "ar": "عامل تطبيق متوازٍ",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.2.2"
+      },
+      {
+        "en": "plan nodes",
+        "ar": "عُقد خطة",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "recovery target",
+        "ar": "هدف استعادة",
+        "firstPage": "pgsql10--index",
+        "firstSection": "10.1.3.1"
+      },
+      {
+        "en": "REDO point",
+        "ar": "نقطة إعادة التنفيذ",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.2"
+      },
+      {
+        "en": "refcount",
+        "ar": "عدّاد تثبيت",
+        "firstPage": "pgsql08--index",
+        "firstSection": "8.2.2.1"
+      },
+      {
+        "en": "Replica Identity",
+        "ar": "هوية نسخة",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.3"
+      },
+      {
+        "en": "Replication Origin",
+        "ar": "أصل نسخ متماثل",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.4"
+      },
+      {
+        "en": "replication slots",
+        "ar": "فتحات نسخ",
+        "firstPage": "pgsql11--index",
+        "firstSection": "11.1.1"
+      },
+      {
+        "en": "resource managers",
+        "ar": "مديري موارد",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.4.1"
+      },
+      {
+        "en": "run",
+        "ar": "كلفة تشغيل",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "spill files",
+        "ar": "ملفات انسكاب",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.2.2"
+      },
+      {
+        "en": "start-up",
+        "ar": "كلفة بدء",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "table sync worker",
+        "ar": "عامل مزامنة الجدول",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.1"
+      },
+      {
+        "en": "table sync workers",
+        "ar": "عمال مزامنة الجداول",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.2.2.3"
+      },
+      {
+        "en": "table-level filter predicate",
+        "ar": "مُسند تصفية على مستوى الجدول",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.2.1"
+      },
+      {
+        "en": "tablespaces",
+        "ar": "فضاءات جداول",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1"
+      },
+      {
+        "en": "Temp files",
+        "ar": "ملفات مؤقتة",
+        "firstPage": "pgsql12--index",
+        "firstSection": "12.1.2.2"
+      },
+      {
+        "en": "the hole",
+        "ar": "فتحة",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.3.1"
+      },
+      {
+        "en": "timeline",
+        "ar": "خط زمني",
+        "firstPage": "pgsql10--index",
+        "firstSection": "10.1.3.1"
+      },
+      {
+        "en": "timelineId",
+        "ar": "معرّف خط زمني",
+        "firstPage": "pgsql10--index",
+        "firstSection": "10.3.1"
+      },
+      {
+        "en": "total",
+        "ar": "كلفة إجمالية",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "visibility map",
+        "ar": "خريطة رؤية",
+        "firstPage": "pgsql01--index",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "Volcano Model",
+        "ar": "نموذج بركان",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.1.4"
+      },
+      {
+        "en": "WAL segment",
+        "ar": "قطعة WAL",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.3"
+      },
+      {
+        "en": "WAL segment file",
+        "ar": "ملف قطعة WAL",
+        "firstPage": "pgsql09--index",
+        "firstSection": "9.1.2"
+      }
+    ]
+  },
   "sicp": {
     "course": "sicp",
     "source": "Structure and Interpretation of Computer Programs",
