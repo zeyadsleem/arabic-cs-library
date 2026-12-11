@@ -471,7 +471,7 @@ $$
 
 **تمرين 3.8** نفّذ طريقة اسمها $ \mathtt{rotate(r)}$ «تدوّر» DLList بحيث يصبح عنصر القائمة $ \mathtt{i}$ هو عنصر القائمة $ (\ensuremath{\mathtt{i}}+\ensuremath{\mathtt{r}})\bmod \ensuremath{\mathtt{n}}$ . وينبغي أن تعمل هذه الطريقة في زمن $ O(1+\min\{\ensuremath{\mathtt{r}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{r}}\})$ وألا تعدّل أي عقد في القائمة.
 
-**تمرين 3.9** اكتب طريقة اسمها $ \mathtt{truncate(i)}$ تقتطع DLList عند الموضع $ \mathtt{i}$ . وبعد تنفيذ هذه الطريقة سيكون حجم القائمة هو $ \mathtt{i}$ وستحتوي فقط على العناصر ذات الفهارس $ 0,\ldots,\ensuremath{\mathtt{i}}-1$ . وقيمة الإعادة هي DLList أخرى تحتوي على العناصر ذات الفهارس $ \ensuremath{\mathtt{i}},\ldots,\ensuremath{\mathtt{n}}-1$ . وينبغي أن تعمل هذه الطريقة في زمن $ O(\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\})$ .
+**تمرين 3.9** اكتب طريقة اسمها $ \mathtt{truncate(i)}$ تقتطع DLList عند الموضع $ \mathtt{i}$ . وبعد تنفيذ هذه الطريقة سيكون حجم القائمة هو $ \mathtt{i}$ وستحتوي فقط على العناصر ذات الفهارس $ 0,\ldots,\ensuremath{\mathtt{i}}-1$ . وقيمة الإرجاع هي DLList أخرى تحتوي على العناصر ذات الفهارس $ \ensuremath{\mathtt{i}},\ldots,\ensuremath{\mathtt{n}}-1$ . وينبغي أن تعمل هذه الطريقة في زمن $ O(\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\})$ .
 
 **تمرين 3.10** اكتب طريقة DLList اسمها $ \mathtt{absorb(l2)}$ تأخذ كوسيط DLList، وهي $ \mathtt{l2}$ ، وتُفرغها ثم تلحق محتواها بالترتيب في القائمة المستقبِلة. فمثلًا، إذا كانت $ \mathtt{l1}$ تحتوي على $ a,b,c$ و$ \mathtt{l2}$ تحتوي على $ d,e,f$ ، فعند استدعاء $ \mathtt{l1.absorb(l2)}$ ، ستحتوي $ \mathtt{l1}$ على $ a,b,c,d,e,f$ وستكون $ \mathtt{l2}$ فارغة.
 
