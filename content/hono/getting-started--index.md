@@ -69,7 +69,7 @@ Hono هو إطار عمل بسيط لتطبيقات الويب يشبه Express�
 - أمام CDN
 - تطبيق Edge
 - خادم أساسي لمكتبة
-- تطبيق متكامل (full-stack)
+- تطبيق كامل المكدس (full-stack)
 
 ## Who is using Hono? (من يستخدم Hono؟)
 
@@ -131,7 +131,7 @@ Total Upload: 11.47 KiB / gzip: 4.34 KiB
 
 **لدى Hono عدة موجّهات**.
 
-**RegExpRouter** هو أسرع موجّه (router) في عالم JavaScript. يطابق المسار باستخدام Regex كبير واحد يُنشأ قبل التوزيع (dispatch). مع **SmartRouter**، يدعم جميع أنماط المسارات.
+**RegExpRouter** هو أسرع موجّه (router) في عالم JavaScript. يطابق المسار باستخدام Regex كبير واحد يُنشأ قبل الإرسال (dispatch). مع **SmartRouter**، يدعم جميع أنماط المسارات.
 
 **LinearRouter** يسجل المسارات بسرعة كبيرة، لذا فهو مناسب لبيئة تهيئ التطبيقات في كل مرة. **PatternRouter** ببساطة يضيف النمط ويطابقه، مما يجعله صغيرًا.
 
@@ -208,6 +208,6 @@ app.use(etag(), logger())
 ![لقطة شاشة تُظهر Hono بكتابة حرفية (literal typing) صحيحة عند معاملات URL. يسمح عنوان URL "/entry/:date/:id" بأن تكون معاملات الطلب "date" أو "id"](/images/hono/ss.png)
 
 و، المدقّق (Validator) وعميل Hono `hc` تفعيل وضع RPC. في وضع RPC،
-يمكنك استخدام أداة التحقق (validator) المفضلة لديك مثل Zod ومشاركة مواصفات واجهة API من جانب الخادم مع العميل بسهولة وبناء تطبيقات آمنة من حيث الأنواع (type-safe).
+يمكنك استخدام المدقق (validator) المفضل لديك مثل Zod ومشاركة مواصفات واجهة API من جانب الخادم مع العميل بسهولة وبناء تطبيقات آمنة من حيث الأنواع (type-safe).
 
 انظر [Hono Stacks](https://hono.dev/docs/concepts/stacks).

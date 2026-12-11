@@ -14413,8 +14413,8 @@
       {
         "en": "flag",
         "ar": "علامة",
-        "firstPage": "helpers--css",
-        "firstSection": "الأمان",
+        "firstPage": "guides--create-hono",
+        "firstSection": "Passing arguments: (تمرير الوسائط:)",
         "note": "plural علامات"
       },
       {
@@ -14507,7 +14507,8 @@
         "en": "typed",
         "ar": "مُنمَّط",
         "firstPage": "middleware-third-party--index",
-        "firstSection": "الأدوات المساعدة"
+        "firstSection": "الأدوات المساعدة",
+        "note": "the pages write مُنمّط and مُنمَّطة; the headword keeps the shadda"
       },
       {
         "en": "validator",

@@ -8,7 +8,7 @@ source: https://hono.dev/docs/getting-started/cloudflare-workers-vite
 lang: ar
 ---
 
-يمكنك بناء تطبيق متكامل (full-stack) على [Cloudflare Workers](https://workers.cloudflare.com) مع [Vite](https://vite.dev) باستخدام [`@cloudflare/vite-plugin`](https://developers.cloudflare.com/workers/vite-plugin/).
+يمكنك بناء تطبيق كامل المكدس (full-stack) على [Cloudflare Workers](https://workers.cloudflare.com) مع [Vite](https://vite.dev) باستخدام [`@cloudflare/vite-plugin`](https://developers.cloudflare.com/workers/vite-plugin/).
 يمنحك هذا الإعداد خادم تطوير Vite سريعًا، وتصييرًا من جانب الخادم (SSR) باستخدام مُصيِّر JSX الخاص بـ Hono، ونصوصًا من جانب العميل تُدمج بواسطة Vite — كل ذلك يعمل على Cloudflare Workers.
 
 هذه هي الطريقة الموصى بها لبدء مشروع كامل المكدس (full-stack) جديد على Cloudflare.
