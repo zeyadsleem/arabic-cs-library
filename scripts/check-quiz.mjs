@@ -31,11 +31,14 @@ const norm = (s) => s.replace(/\s+/g, ' ').trim();
 
 // Diacritic- and variant-insensitive form, so «أ»/«ا» and «ة»/«ه» compare equal.
 function skel(s) {
+  // A rendered page keeps a link's words and drops its target, and drops the
+  // marks of headings, tables and emphasis. Compare on the same footing.
+  s = s.replace(/\]\([^)]*\)/g, ']');
   let out = '';
   for (const ch of s.normalize('NFC')) {
     if (DIAC.test(ch)) continue;
     DIAC.lastIndex = 0;
-    if (ch === '`' || ch === '*') continue; // Markdown marks the renderer drops
+    if ('`*#|[]'.includes(ch)) continue; // Markdown marks the renderer drops
     if ('أإآٱ'.includes(ch)) out += 'ا';
     else if (ch === 'ى') out += 'ي';
     else if (ch === 'ة') out += 'ه';
