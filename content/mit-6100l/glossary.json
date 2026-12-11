@@ -1403,6 +1403,13 @@
       "firstSection": "course calendar"
     },
     {
+      "en": "branches",
+      "ar": "الفروع",
+      "firstPage": "lecture-12--notes",
+      "firstSection": "",
+      "note": "التفرعات is this course's word for branching (التفرع), not for branches"
+    },
+    {
       "en": "branching",
       "ar": "تفرّع",
       "firstPage": "lecture-02--index",
