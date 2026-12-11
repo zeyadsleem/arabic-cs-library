@@ -23,7 +23,7 @@ source: https://craftinginterpreters.com/
 
 ^code expr-assign
 
-### Binary expression (تعبير ثنائي)
+### Binary expression (الوسطية)
 
 **binary operators (المعاملات الثنائية)** مُقدَّمة في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
@@ -108,7 +108,7 @@ source: https://craftinginterpreters.com/
 
 ### Block statement (جملة الكتلة)
 
-جملة الكتلة بأقواسها المعقوفة التي تُعرّف **scope (نطاقاً)** محلياً مُقدَّمة في
+جملة الكتلة بأقواسها المعقوفة التي تُعرّف **scope (النطاق)** محلياً مُقدَّمة في
 "[الجمل والحالة](/book/crafting-interpreters/statements-and-state/index#block-syntax-and-semantics-صياغة-الكتل-ودلالتها)".
 
 ^code stmt-block

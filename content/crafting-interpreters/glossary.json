@@ -10,8 +10,8 @@
       "firstSection": "Representing Code"
     },
     {
-      "en": "abstract syntax tree",
-      "ar": "شجرة صياغة مجرّدة",
+      "en": "abstract syntax tree (AST)",
+      "ar": "شجرة التحليل المجرّد",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -53,13 +53,13 @@
     },
     {
       "en": "argument",
-      "ar": "وسيلة",
+      "ar": "وسائط",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "arguments",
-      "ar": "معاملات",
+      "ar": "وسائط",
       "firstPage": "classes--index",
       "firstSection": "Classes"
     },
@@ -95,15 +95,9 @@
     },
     {
       "en": "associativity",
-      "ar": "ارتباطية",
+      "ar": "الارتباطية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
-    },
-    {
-      "en": "AST",
-      "ar": "شجرة تركيب",
-      "firstPage": "classes--index",
-      "firstSection": "Classes"
     },
     {
       "en": "ASTs",
@@ -119,7 +113,7 @@
     },
     {
       "en": "back end",
-      "ar": "واجهة خلفيّة",
+      "ar": "الواجهة الخلفية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -155,13 +149,13 @@
     },
     {
       "en": "benchmarks",
-      "ar": "معايير",
+      "ar": "مقاييس الأداء",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "binary",
-      "ar": "معاملات ثنائيّة",
+      "ar": "ثنائي",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -197,13 +191,13 @@
     },
     {
       "en": "bitwise",
-      "ar": "معاملات ثنائية",
+      "ar": "بتّي",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "bitwise operators",
-      "ar": "معاملات ثنائية",
+      "ar": "معاملات بتّية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -466,8 +460,8 @@
       "firstSection": "Introduction"
     },
     {
-      "en": "compilation",
-      "ar": "تصريف",
+      "en": "compilation (compiling)",
+      "ar": "التصريف",
       "firstPage": "scanning-on-demand--index",
       "firstSection": "Scanning on Demand"
     },
@@ -496,12 +490,6 @@
       "firstSection": "Introduction"
     },
     {
-      "en": "compiling",
-      "ar": "تصريف",
-      "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory"
-    },
-    {
       "en": "complexity",
       "ar": "تعقيد",
       "firstPage": "classes--index",
@@ -527,7 +515,7 @@
     },
     {
       "en": "concurrent garbage collector",
-      "ar": "جامع نفايات متزامن",
+      "ar": "جامع القمامة متزامن",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -551,7 +539,7 @@
     },
     {
       "en": "constant table",
-      "ar": "جدول ثوابت قطعة",
+      "ar": "جدول الثوابت",
       "firstPage": "types-of-values--index",
       "firstSection": "Types of Values"
     },
@@ -599,7 +587,7 @@
     },
     {
       "en": "control flow",
-      "ar": "تحكّم في التنفيذ",
+      "ar": "تدفّق التحكّم",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -695,7 +683,7 @@
     },
     {
       "en": "derived",
-      "ar": "صنف مشتقّ",
+      "ar": "مشتق",
       "firstPage": "inheritance--index",
       "firstSection": "Inheritance"
     },
@@ -832,7 +820,7 @@
       "firstSection": "Statements and State"
     },
     {
-      "en": "end-of-file",
+      "en": "end-of-file (EOF)",
       "ar": "نهاية ملف",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
@@ -860,12 +848,6 @@
       "ar": "بيئات",
       "firstPage": "resolving-and-binding--index",
       "firstSection": "Resolving and Binding"
-    },
-    {
-      "en": "EOF",
-      "ar": "نهاية ملف",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
     },
     {
       "en": "equality operators",
@@ -1037,7 +1019,7 @@
     },
     {
       "en": "front end",
-      "ar": "واجهة أماميّة",
+      "ar": "الواجهة الأمامية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -1073,7 +1055,7 @@
     },
     {
       "en": "garbage collector",
-      "ar": "جامع نفايات",
+      "ar": "جامع القمامة",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -1133,9 +1115,10 @@
     },
     {
       "en": "grammar",
-      "ar": "قواعد",
+      "ar": "القواعد اللغوية",
       "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory"
+      "firstSection": "A Map of the Territory",
+      "note": "Kept as القواعد اللغوية rather than القواعد: the course uses القواعد for rules in general, so the bare word would blur two senses. 39 page uses against 5 of the shorter form."
     },
     {
       "en": "grouping",
@@ -1301,7 +1284,7 @@
     },
     {
       "en": "incremental garbage collector",
-      "ar": "جامع نفايات تزايديّ",
+      "ar": "جامع القمامة التزايدي",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -1319,9 +1302,10 @@
     },
     {
       "en": "infix",
-      "ar": "معاملات وَسطيّة",
+      "ar": "الوسطية",
       "firstPage": "the-lox-language--index",
-      "firstSection": "The Lox Language"
+      "firstSection": "The Lox Language",
+      "note": "The noun form used on the pages (10 uses). The adjective agrees with its noun, as in التعبيرات الوسطية; infix notation is الترميز الوسطي."
     },
     {
       "en": "infix subtraction",
@@ -1415,7 +1399,7 @@
     },
     {
       "en": "invariants",
-      "ar": "ثوابت",
+      "ar": "الشروط الثابتة",
       "firstPage": "superclasses--index",
       "firstSection": "Superclasses"
     },
@@ -1487,13 +1471,13 @@
     },
     {
       "en": "lexeme",
-      "ar": "رمز نصّي",
+      "ar": "الوحدة المعجمية",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
     {
       "en": "lexer",
-      "ar": "محلّل معجمي",
+      "ar": "المُحلِّل المعجمي",
       "firstPage": "inheritance--index",
       "firstSection": "Inheritance"
     },
@@ -1510,16 +1494,10 @@
       "firstSection": "Global Variables"
     },
     {
-      "en": "lexical scope",
-      "ar": "نطاق معجمي",
+      "en": "lexical scope (lexical scoping)",
+      "ar": "النطاق المعجمي",
       "firstPage": "functions--index",
       "firstSection": "Functions"
-    },
-    {
-      "en": "lexical scoping",
-      "ar": "نطاق معجمي",
-      "firstPage": "statements-and-state--index",
-      "firstSection": "Statements and State"
     },
     {
       "en": "lexing",
@@ -1703,7 +1681,7 @@
     },
     {
       "en": "methods",
-      "ar": "دوالّ",
+      "ar": "الطرق",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -1792,14 +1770,8 @@
       "firstSection": "Strings"
     },
     {
-      "en": "non-terminal",
-      "ar": "طرف غير نهائي",
-      "firstPage": "parsing-expressions--index",
-      "firstSection": "Parsing Expressions"
-    },
-    {
-      "en": "nonterminal",
-      "ar": "رمز لا ختامي",
+      "en": "nonterminal (non-terminal)",
+      "ar": "رمز غير نهائي",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -1841,7 +1813,7 @@
     },
     {
       "en": "opcode",
-      "ar": "رمز تشغيل",
+      "ar": "رمز العملية",
       "firstPage": "a-virtual-machine--index",
       "firstSection": "A Virtual Machine"
     },
@@ -1859,13 +1831,13 @@
     },
     {
       "en": "operand",
-      "ar": "مُعامل",
+      "ar": "مُعامَل",
       "firstPage": "jumping-back-and-forth--index",
       "firstSection": "Jumping back and Forth"
     },
     {
       "en": "operands",
-      "ar": "مُعاملات",
+      "ar": "مُعامَلات",
       "firstPage": "chunks-of-bytecode--index",
       "firstSection": "Chunks of Bytecode"
     },
@@ -1877,7 +1849,7 @@
     },
     {
       "en": "operator",
-      "ar": "معامل",
+      "ar": "مشغّل",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
@@ -1951,13 +1923,15 @@
       "en": "parameter",
       "ar": "وسيط",
       "firstPage": "the-lox-language--index",
-      "firstSection": "The Lox Language"
+      "firstSection": "The Lox Language",
+      "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
     },
     {
       "en": "parameters",
-      "ar": "وسائطه",
+      "ar": "وسائط",
       "firstPage": "resolving-and-binding--index",
-      "firstSection": "Resolving and Binding"
+      "firstSection": "Resolving and Binding",
+      "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
     },
     {
       "en": "parent pointer tree",
@@ -2044,12 +2018,6 @@
       "firstSection": "A Map of the Territory"
     },
     {
-      "en": "PL",
-      "ar": "لغات برمجية",
-      "firstPage": "introduction--index",
-      "firstSection": "Introduction"
-    },
-    {
       "en": "pointer",
       "ar": "مؤشّر",
       "firstPage": "strings--index",
@@ -2080,12 +2048,6 @@
       "firstSection": "Chunks of Bytecode"
     },
     {
-      "en": "post-order traversal",
-      "ar": "مرور ما بعد الترتيب",
-      "firstPage": "evaluating-expressions--index",
-      "firstSection": "Evaluating Expressions"
-    },
-    {
       "en": "postfix",
       "ar": "لاحقة",
       "firstPage": "the-lox-language--index",
@@ -2098,7 +2060,7 @@
       "firstSection": "Functions"
     },
     {
-      "en": "postorder traversal",
+      "en": "postorder traversal (post-order traversal)",
       "ar": "اجتياز لاحق",
       "firstPage": "a-virtual-machine--index",
       "firstSection": "A Virtual Machine"
@@ -2117,13 +2079,13 @@
     },
     {
       "en": "precedence",
-      "ar": "أسبقية",
+      "ar": "الأسبقية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "precise garbage collector",
-      "ar": "جامع قمامة دقيق",
+      "ar": "جامع القمامة الدقيق",
       "firstPage": "superclasses--index",
       "firstSection": "Superclasses"
     },
@@ -2224,7 +2186,7 @@
       "firstSection": "A Virtual Machine"
     },
     {
-      "en": "programming languages",
+      "en": "programming languages (PL)",
       "ar": "لغات برمجية",
       "firstPage": "welcome--index",
       "firstSection": "Welcome"
@@ -2309,7 +2271,7 @@
     },
     {
       "en": "recursive descent",
-      "ar": "نزول تكرّاري",
+      "ar": "التحليل النازل التعاودي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -2393,7 +2355,7 @@
     },
     {
       "en": "return value",
-      "ar": "قيمة",
+      "ar": "قيمة الإرجاع",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2417,7 +2379,7 @@
     },
     {
       "en": "runtime",
-      "ar": "بيئة تشغيل",
+      "ar": "بيئة التشغيل",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -2435,13 +2397,13 @@
     },
     {
       "en": "scanner",
-      "ar": "مُحلِّل معجمي",
+      "ar": "المُحلِّل المعجمي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
     {
       "en": "scanning",
-      "ar": "مسح معجمي",
+      "ar": "التحليل المعجمي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -2531,13 +2493,13 @@
     },
     {
       "en": "shift",
-      "ar": "إزاحة",
+      "ar": "إزاحة بتّية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
     {
       "en": "short-circuit",
-      "ar": "يتحقّقان شرطاً ويقفان مبكّراً",
+      "ar": "التقييم القصير",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2867,7 +2829,7 @@
     },
     {
       "en": "syntactic sugar",
-      "ar": "سكّر صياغوي",
+      "ar": "السكّر الصياغوي",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -2885,7 +2847,7 @@
     },
     {
       "en": "syntax tree",
-      "ar": "شجرة صياغة",
+      "ar": "شجرة التحليل",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -2975,7 +2937,7 @@
     },
     {
       "en": "tracing garbage collector",
-      "ar": "جامع نفايات متتبّع",
+      "ar": "جامع القمامة التتبّعي",
       "firstPage": "garbage-collection--index",
       "firstSection": "Garbage Collection"
     },
@@ -3004,14 +2966,8 @@
       "firstSection": "Closures"
     },
     {
-      "en": "tree-walk",
-      "ar": "مفسّر تجوّل على الشجرة",
-      "firstPage": "jumping-back-and-forth--index",
-      "firstSection": "Jumping back and Forth"
-    },
-    {
       "en": "tree-walk interpreter",
-      "ar": "مفسّر مشي على الشجرة",
+      "ar": "مفسّر تجوّل الشجرة",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -3209,7 +3165,7 @@
     },
     {
       "en": "virtual machine",
-      "ar": "آلة افتراضية",
+      "ar": "الآلة الافتراضية",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -3218,12 +3174,6 @@
       "ar": "دوالّ افتراضية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
-    },
-    {
-      "en": "Visitor",
-      "ar": "نمط زائر",
-      "firstPage": "representing-code--index",
-      "firstSection": "Representing Code"
     },
     {
       "en": "visitor abstraction",
@@ -3252,6 +3202,24 @@
     {
       "en": "write barriers",
       "ar": "حاجزَا كتابة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "field",
+      "ar": "حقل",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "instance",
+      "ar": "نسخة",
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
+    },
+    {
+      "en": "infix notation",
+      "ar": "الترميز الوسطي",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     }
