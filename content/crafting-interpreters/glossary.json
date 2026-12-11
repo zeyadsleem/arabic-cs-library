@@ -1037,7 +1037,7 @@
     },
     {
       "en": "front end",
-      "ar": "واجهة أماميّة",
+      "ar": "الواجهة الأمامية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -2117,7 +2117,7 @@
     },
     {
       "en": "precedence",
-      "ar": "أسبقية",
+      "ar": "الأسبقية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2309,7 +2309,7 @@
     },
     {
       "en": "recursive descent",
-      "ar": "نزول تكرّاري",
+      "ar": "التحليل النازل التعاودي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -2417,7 +2417,7 @@
     },
     {
       "en": "runtime",
-      "ar": "بيئة تشغيل",
+      "ar": "بيئة التشغيل",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -2441,7 +2441,7 @@
     },
     {
       "en": "scanning",
-      "ar": "مسح معجمي",
+      "ar": "التحليل المعجمي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -3209,7 +3209,7 @@
     },
     {
       "en": "virtual machine",
-      "ar": "آلة افتراضية",
+      "ar": "الآلة الافتراضية",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
