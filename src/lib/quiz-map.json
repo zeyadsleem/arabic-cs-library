@@ -2570,6 +2570,9 @@
     "/book/go-tasker/part1/database-schema-design/": "quizzes/go-tasker-part1--database-schema-design.json",
     "/book/go-tasker/part1/dto-and-validation/": "quizzes/go-tasker-part1--dto-and-validation.json",
     "/book/go-tasker/part1/object-storage-setup/": "quizzes/go-tasker-part1--object-storage-setup.json",
-    "/book/go-tasker/part1/observability-and-email/": "quizzes/go-tasker-part1--observability-and-email.json"
+    "/book/go-tasker/part1/observability-and-email/": "quizzes/go-tasker-part1--observability-and-email.json",
+    "/book/go-tasker/part1/api-testing-and-docs/": "quizzes/go-tasker-part1--api-testing-and-docs.json",
+    "/book/go-tasker/part2/index/": "quizzes/go-tasker-part2--index.json",
+    "/book/go-tasker/part2/repository-pattern/": "quizzes/go-tasker-part2--repository-pattern.json"
   }
 }
