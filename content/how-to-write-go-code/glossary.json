@@ -1,0 +1,25 @@
+{
+  "course": "how-to-write-go-code",
+  "source": "How to Write Go Code (The Go Programming Language documentation)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "module",
+      "ar": "وحدة",
+      "firstPage": "introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "packages",
+      "ar": "حزمة",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    },
+    {
+      "en": "repository",
+      "ar": "مستودع",
+      "firstPage": "code-organization--index",
+      "firstSection": ""
+    }
+  ]
+}
