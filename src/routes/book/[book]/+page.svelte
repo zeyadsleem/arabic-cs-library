@@ -1,6 +1,7 @@
 <script>
   import { books, bookPath, sectionPath } from '$lib/content.js';
   import { countedNoun, formatCount, pageForms } from '$lib/arabic-count.js';
+  import { isolateUrlsInText } from '$lib/inline-bidi.js';
   import { readPosition } from '$lib/reading.js';
   import VideoPlayer from '$lib/VideoPlayer.svelte';
 
@@ -193,7 +194,7 @@
       {/if}
 
       {#if book.note}
-        <p class="sheet-note">{book.note}</p>
+        <p class="sheet-note">{@html isolateUrlsInText(book.note)}</p>
       {/if}
 
       {#if replacement}
