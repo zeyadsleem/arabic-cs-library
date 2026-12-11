@@ -20,8 +20,6 @@ C لغة برمجة عالية المستوى مثل اللغات الأخرى �
 
 **الجدول 1. مقارنة صياغة program صغير بلغتي Python وC. تتوفر كلٌّ من [نسخة C](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.c) و[نسخة Python](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.py) للتنزيل.**
 
-{#TabPythonC}
-
 **نسخة Python ([hello.py](https://diveintosystems.org/book/C1-C_intro/_attachments/hello.py))**
 
 ```python
@@ -172,7 +170,7 @@ $ ./hello
 
 يجب إعادة تصريف أي تغييرات تُجرى على code C المصدرية (ملف `hello.c`) باستخدام `gcc` لإنتاج نسخة جديدة من `hello`. وإذا اكتشف المصرّف أخطاء أثناء التصريف، فلن يُنشأ ملف `./hello` أو يُعاد إنشاؤه (لكن انتبه، فقد تظل نسخة أقدم من الملف ناتجة عن تصريف ناجح سابق موجودة).
 
-غالباً ما تريد، عند التصريف باستخدام `gcc`، تضمين عدة خيارات لسطر الأوامر. فمثلاً، تمكّن هذه الخيارات من مزيد من تحذيرات المصرّف وتبني ملفاً تنفيذياً ثنائياً بمعلومات تصحيح إضافية:
+غالباً ما تريد، عند التصريف باستخدام `gcc`، تضمين عدة خيارات لسطر الأوامر. فمثلاً، تمكّن هذه الخيارات من مزيد من تحذيرات المصرّف وتبني ملفاً تنفيذياً ثنائياً بمعلومات تنقيح إضافية:
 
 ```bash
 $ gcc -Wall -g -o hello hello.c
@@ -279,6 +277,8 @@ printf("this is a C string\n");
 | `float` | 4 byte | أعداد حقيقية مؤشّرة | `float x;` |
 | `double` | 8 byte | أعداد حقيقية مؤشّرة | `double x;` |
 
+{#TabNumericTypes}
+
 وتوفّر C أيضاً نسخاً *غير مؤشّرة* من الـ types العددية الصحيحة (`char` و`short` و`int` و`long` و`long long`). وللإعلان عن متغيّر غير مؤشّر، أضف الكلمة المفتاحية `unsigned` قبل اسم النوع. فمثلاً:
 
 ```c
@@ -384,6 +384,8 @@ variable++;  // e.g., x++; assigns to x the value of x + 1
 
 **الجدول 1. مقارنة صياغة الطباعة في Python وC**
 
+{#TabSyntaxPrinting}
+
 **نسخة Python**
 
 ```python
@@ -464,6 +466,8 @@ ch value is 99 which is the ASCII value of  c
 
 **الجدول 2. مقارنة طرق قراءة values الإدخال في Python وC**
 
+{#TabInputComparison}
+
 **نسخة Python**
 
 ```python
@@ -535,8 +539,6 @@ scanf("%d%g", &x, &pi);
 يوضّح [الجدول 1](#TabIfElseComparison) أن صياغة ودلالات عبارات `if`-`else` في C وPython متشابهة جداً. والفرق النحوي الرئيسي هو أن Python تستخدم المسافات البادئة للإشارة إلى عبارات «الجسم»، بينما تستخدم C الأقواس المعقوفة (لكن ينبغي أن تستخدم المسافات البادئة الجيدة في شيفرتك بلغة C أيضاً).
 
 **الجدول 1. مقارنة صياغة عبارات if-else في Python وC**
-
-{#TabIfElseComparison}
 
 **نسخة Python**
 
@@ -695,8 +697,6 @@ if ( (x > 10) && (y >= x) ) {
 
 **الجدول 2. مقارنة صياغة loop while في Python وC**
 
-{#TabWhileComparison}
-
 **نسخة Python**
 
 ```python
@@ -779,8 +779,6 @@ do {
 تختلف loop `for` في C عنها في Python. ففي Python، loops `for` تكرارات على متتاليات، بينما في C تكون loops `for` تراكيب حلقية أعم. ويعرض [الجدول 3](#TabForComparison) programs مثالية تستخدم loops `for` لطباعة كل الـ values بين 0 ورقم إدخال يقدمه المستخدم:
 
 **الجدول 3. مقارنة صياغة loop for في Python وC**
-
-{#TabForComparison}
 
 **نسخة Python**
 
@@ -931,7 +929,7 @@ for (guess = 0; guess != num; ) {
 
 ولأن loops `for` و`while` متساوية في قوة التعبير في C، فلا حاجة إلا إلى تركيب حلقي واحد في اللغة. غير أن loops `for` تركيب لغوي أكثر طبيعية للـ loops المحددة (definite) (مثل التكرار على مدى من القيم)، بينما loops `while` تركيب لغوي أكثر طبيعية للـ loops غير المحددة (مثل التكرار حتى يُدخل المستخدم عدداً زوجياً). ونتيجةً لذلك، توفّر C التركيبين للمبرمجين.
 
-تقسّم الـ functions الـ code إلى أجزاء قابلة للإدارة وتقلّل تكرار الـ code. وقد تأخذ الـ functions صفراً أو أكثر من **parameters (المعاملات)** كمدخل، و**تُرجع** value واحدة من type محدد. ويحدد **إعلان** الـ function أو **prototype (النموذج الأولي)** اسم الـ function ونوع إرجاعها وقائمة وسائطها (عدد الوسائط وأنواعها جميعاً). ويتضمن **تعريف** الـ function الـ code التي تُنفَّذ عند استدعاء الـ function. ويجب الإعلان عن جميع الـ functions في C قبل استدعائها. ويمكن فعل ذلك بالإعلان عن نموذج أولي للـ function أو بتعريف الـ function كاملة قبل استدعائها:
+تقسّم الـ functions الـ code إلى أجزاء قابلة للإدارة وتقلّل تكرار الـ code. وقد تأخذ الـ functions صفراً أو أكثر من **parameters (الوسائط)** كمدخل، و**تُرجع** value واحدة من type محدد. ويحدد **إعلان** الـ function أو **prototype (النموذج الأولي)** اسم الـ function ونوع إرجاعها وقائمة وسائطها (عدد الوسائط وأنواعها جميعاً). ويتضمن **تعريف** الـ function الـ code التي تُنفَّذ عند استدعاء الـ function. ويجب الإعلان عن جميع الـ functions في C قبل استدعائها. ويمكن فعل ذلك بالإعلان عن نموذج أولي للـ function أو بتعريف الـ function كاملة قبل استدعائها:
 
 ```javascript
 // function definition format:
@@ -1179,8 +1177,6 @@ void print_table(int start, int stop) {
 بشكل عام، توفّر Python للمبرمج واجهة قائمة عالية المستوى تخفي كثيراً من تفاصيل التنفيذ منخفض المستوى. أما C، في المقابل، فتكشف للمبرمج تنفيذاً منخفض المستوى للـ array وتترك له تنفيذ الوظائف عالية المستوى. وبعبارة أخرى، تتيح الـ arrays تخزيناً منخفض المستوى للـ data دون وظائف القوائم عالية المستوى، مثل `len` و`append` و`insert` وهكذا.
 
 **الجدول 1. مقارنة صياغة القوائم في Python والـ arrays في C**
-
-{#TabArrayComparison}
 
 **نسخة Python**
 
@@ -1489,6 +1485,8 @@ struct studentT student1, student2; // student1, student2 are struct studentT
 | `student1.age` | عدد صحيح (`int`) |
 | `student1.name` | array محارف (`char []`) |
 | `student1.name[3]` | محرف (`char`)، وهو النوع المخزّن في كل موضع من array name |
+
+{#TabStructTypes}
 
 وفيما يلي بعض الأمثلة على إسناد حقول متغيّر من type `struct studentT`:
 
