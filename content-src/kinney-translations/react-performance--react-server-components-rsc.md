@@ -297,7 +297,7 @@ export function FilterControls({ category }: { category: string }) {
 
 **دعم محدود من المنظومة**: ليست كل مكتبات React تعمل مع مكوّنات الخادم بعد.
 
-## A real migration strategy (استراتيجية الانتقال في العالم الحقيقي)
+## A real migration strategy (استراتيجية الترحيل في العالم الحقيقي)
 
 إذا كنت تفكّر في تبنّي RSC لتطبيق قائم، فإليك مقاربة عملية:
 

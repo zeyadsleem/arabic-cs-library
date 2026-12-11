@@ -13,7 +13,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/jev"
 ## The three question types (أنواع الأسئلة الثلاثة)
 
 - **Choice (اختيار)**: ينتقي خيارًا واحدًا من 255 كحد أقصى.
-- **Score (نتيجة)**: يضع الحالة على سلّم مرتّب من مستويين إلى 10.
+- **Score (درجة)**: يضع الحالة على سلّم مرتّب من مستويين إلى 10.
 - **Noul**: سؤال بنعم/لا. ويعيد احتمال «نعم»، من 0 إلى 1.
 
 ## Pricing and limits (التسعير والحدود)

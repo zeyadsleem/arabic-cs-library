@@ -478,6 +478,139 @@ running prose can read المعاملين where the sentence has just named its 
 in the same sentence, so the reader is never left to guess. Do not "fix" either
 term by moving the other.
 
+## Heading chrome: the clause after the name
+
+**Settled.** A heading whose Arabic is the settled name plus a trailing clause the
+English heading does not carry is accepted heading style, not a variant. It is not
+to be shortened, and a pass that shortens it is wrong.
+
+`Common pitfalls (المزالق الشائعة وكيف تتجنّبها)` carries the name and then a clause
+a title can afford: "and how to avoid them". A reader scanning a table of contents
+learns something from the clause that the bare name does not tell them, and the
+Arabic of a title is allowed to say more than the English when the English is
+terse. Shortening it to `المزالق الشائعة` to make a checker quieter is the trade
+this rule forbids.
+
+The measurement behind it, on kinney after the terminology pass: 375 remaining
+variant sites, of which 266 sit in 70 terms whose Arabic differs from the settled
+name only by a trailing clause or an inflection of the same head word. The count
+was the reason to write the rule down: three quarters of what looked like
+unfinished work was heading style.
+
+What is *not* covered: a clause that carries a different word for the term itself
+(`المآخذ` for pitfalls where the course says `المزالق`), or a prefix that changes
+what the section is (`نمط:` in front of a name). Those are terminology and are
+fixed like any other site.
+
+The checker cannot tell a clause from a second name, so it keeps reporting these.
+That is the same class as the two other gaps below: the tool is measuring a proxy
+and the reader is the one who knows the difference.
+
+## A Latin gloss inside the Arabic half
+
+**Settled, with a gate defect recorded.** Where the English half of a bilingual
+heading already carries a Latin term, a duplicate Latin gloss inside the Arabic
+half may be dropped. The heading gate must not read that as clipping; today it
+does, because it counts Latin letters and a dropped gloss lowers that count.
+
+The example, from kinney:
+
+```markdown
+## Mapped types (الأنواع المُسقطة (Mapped Types): تحويل أنواع الكائنات)
+```
+
+`Mapped Types` stands twice in one heading, once as the English half and once
+nested inside the Arabic half, which renders as a parenthesis inside a
+parenthesis. Dropping the inner one loses nothing and reads better:
+
+```markdown
+## Mapped types (الأنواع المُسقطة: تحويل أنواع الكائنات)
+```
+
+`check-headings.mjs --against origin/main` reports that change as `clipped-arabic`,
+because its test is `arabicCount(now) >= arabicCount(before) && latinCount(now) >=
+latinCount(before)` and the Latin count fell. The rule is right for Arabic and
+wrong for a duplicated Latin gloss. Until the gate learns the difference, the
+heading stays as it is: allowlisting it would also excuse the Arabic change in the
+same heading, which is worse than the nesting.
+
+## One Arabic name for two terms: locator and selector
+
+**Settled.** In the testing courses `locator` is محدِّد الموقع and `selector` is
+المحدِّد. The glossary had both as المحدِّد, which is one Arabic name carrying two
+English terms a reader meets in the same paragraph: a Playwright locator and a
+CSS selector are different things, one of which finds elements and one of which
+is a pattern written into the other.
+
+The pages had already half-decided it: fifteen sites wrote Playwright's locator as
+محدِّد الموقع before the ruling, and every selector page wrote المحدِّد. The rows
+and the remaining gloss sites now follow, including the derived rows (locators,
+locator hierarchy, semantic locators).
+
+The test this pair passes is the one the collision gate exists for: could a reader
+be misled in one sentence? Here, yes, and that is why this pair was ruled on
+rather than counted.
+
+## Open rulings, waiting on the owner
+
+These are the families the kinney pass could not settle from the source. Each one
+is written with its counts and with what I would pick, so a single sitting can
+close them; the sites are untouched until then.
+
+**microfrontends (32 sites الواجهات المصغّرة against 15 الواجهات الأمامية الدقيقة).**
+The row says the latter. Proposed: الواجهات المصغّرة, because micro is the head
+word being rendered and الأمامية الدقيقة reads as "precise front-end" to a reader
+who does not already know the English. The 15 sites would move.
+
+**React Compiler (2 المصرّف التلقائي against 6 مُصرّف React).** Proposed: مُصرّف
+React. It is a product name, and المصرّف التلقائي describes it rather than naming
+it.
+
+**closing (5 خاتمة against 1 الختام in kinney; 78 against 69 library-wide).**
+Proposed: خاتمة. The counts are too close to call on volume, but the five kinney
+headings and the feminine form are what the courses that write a closing section
+use, and الختام elsewhere is mostly "the ending" of something else.
+
+**third-party libraries (three phrasings, one site each).** Proposed: مكتبات الطرف
+الثالث, the singular الطرف being the standard Arabic for "third party". Two of the
+three sites also lead with a verb ("dealing with", "working with") the English
+does not have.
+
+**promise (كائن الوعد against وعدًا).** Proposed: the row becomes الوعد, with
+كائن الوعد where a sentence needs the object. وعدًا is a grammatical form inside a
+sentence, not a name.
+
+**panels (الألواح 24 against لوحات 136 library-wide).** Proposed: لوحات, the sound
+plural, since both are correct and the majority is the sound one.
+
+**spacing (التباعد against المسافة).** Proposed: a sense split rather than a
+choice. التباعد is the spacing scale a design system defines; المسافة is the
+distance between two things in a sentence. Tailwind's `space-*` utilities sit on
+the second, its spacing scale on the first.
+
+**Headings that lead with a verb the English does not have** ("Dealing with event
+handlers", "Understanding diffusion models", "Working with libraries without
+types", "Putting it all together"): the Arabic adds التعامل مع or فهم where the
+English is a bare noun. Proposed: the same treatment as the trailing clause, that
+is accepted heading style, because the shortened form reads worse than the extra
+verb. This is the one proposal that changes a rule rather than a row.
+
+## Two English terms, one Arabic name
+
+The checkers ask whether one English term keeps one Arabic name. Neither asks the
+reverse, and the reverse is usually not a defect: two English terms for the same
+idea can share one Arabic name without misleading anyone.
+
+kinney's `additional reading` and `further reading` both take قراءات إضافية. They
+are near-synonyms naming the same kind of section, the two kinds of page never sit
+beside each other, and splitting them would invent a distinction the source does
+not make. Written down here so the next pass does not spend an hour rediscovering
+that and then split the pair to satisfy a count.
+
+The defect is one Arabic name for two terms a reader has to keep apart in one
+sentence: operator and operand, statement and instruction. The test is whether a
+reader can be misled, not whether the strings differ.
+
 ## Build rules that fail silently
 
 These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.

@@ -4,7 +4,7 @@ title: "Solution (الحل)"
 
 هذا هو الحل الكامل لـ[تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise). وكل أمر معروض مع ناتجه المتوقع.
 
-## Why This Works (لماذا يعمل هذا)
+## Why This Works (لماذا ينجح هذا)
 
 - تُبقي **Origin Access Control (OAC)** حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات التي يحتاجها مستخدموك.
 - تجعل **custom error responses (استجابات الأخطاء المخصّصة)** تطبيق الصفحة الواحدة يتصرف كموجّه واجهة أمامية بدلًا من كومة أخطاء كائنات مفقودة.
@@ -286,7 +286,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 HTTP/1.1 403 Forbidden
 ```
 
-## Re-enable Block Public Access (إعادة تمكين حظر الوصول العام)
+## Re-enable Block Public Access (إعادة تفعيل حجب الوصول العام)
 
 ```bash
 aws s3api put-public-access-block \

@@ -225,7 +225,7 @@ const Form: React.FC<FormProps> = ({ onSubmit }) => {
 };
 ```
 
-### State management (ترحيل إدارة الحالة)
+### State management (إدارة الحالة)
 
 تحويل استدعاءات useState يسير عادة:
 
@@ -688,7 +688,7 @@ Total files: ${total}
 Progress: ${Math.round((tsFiles / total) * 100)}%`);
 ```
 
-## Key takeaways (أهم الخلاصات)
+## Key takeaways (الخلاصات الأساسية)
 
 الترحيل الناجح لـ TypeScript قائم على **التقدم لا الكمال**:
 

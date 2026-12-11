@@ -225,7 +225,7 @@
     },
     {
       "en": "cache behavior",
-      "ar": "سلوك الذاكرة المؤقتة",
+      "ar": "سلوك التخزين المؤقت",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
@@ -585,7 +585,7 @@
     },
     {
       "en": "harness",
-      "ar": "المنصة",
+      "ar": "منصة الاختبار",
       "firstPage": "ai-development-setup--sentinels"
     },
     {

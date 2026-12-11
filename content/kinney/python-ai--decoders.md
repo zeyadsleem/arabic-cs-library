@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/python-ai/decoders"
 
 تولّد المعماريات المعتمدة على الـ **decoder-only (المفكّك فقط)** النص **autoregressive (توليدًا انحداريًا تلقائيًا)**، إذ تتنبأ بالـ token التالي بناءً على السياق السابق. وتُجيد نماذج مثل GPT توليد نص جديد بكتابة القصص والإجابة عن الأسئلة وإكمال الجمل، رمزًا تلو الآخر. وفهم كيفية عمل هذه النماذج يكشف المعمارية والخطوات المتتابعة التي تقف وراء توليد النص.
 
-## Notebook (الدفتر)
+## Notebook (دفتر الملاحظات)
 
 اطّلع على الدفتر المرافق: [المفكّكات](https://colab.research.google.com/drive/1ZUmRw8pTJaGum1gzJZ4H49X9aWkd9zfW?usp=sharing)
 

@@ -146,7 +146,7 @@ jobs:
 
 سير العمل الليلي هو حيث تضع الفحوص المكلفة والمهمة مع ذلك بعد أن تكون الحلقة السريعة سليمة. وإن لم يعد إخفاق ليلي كعمل قابل للتنفيذ، فليس حلقة بعد.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [التحقق عبر المتصفحات دون إحراق حلقة التطوير](https://stevekinney.com/courses/self-testing-ai-agents/cross-browser-validation-without-burning-the-dev-loop)
 - [مخبر: أضف سير عمل تحقق ليليًا](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-a-nightly-verification-workflow)

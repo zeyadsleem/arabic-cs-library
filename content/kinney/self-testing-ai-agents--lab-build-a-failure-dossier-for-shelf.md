@@ -113,7 +113,7 @@ reporter: [
 
 في اللحظة التي تستطيع فيها تسليم الوكيل ملفًا واحدًا وقول «شخّص هذا»، تكون قد أتمتت النصف الأول من تصحيح الأخطاء. وكل ما بعد ذلك تكرار، والتكرار هو ما يتفوّق فيه الوكلاء. ملفّ الفشل هو الجسر بين «فشل اختبار» و«يستطيع الوكيل إصلاحه بلا إشراف».
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/build-a-failure-dossier-for-shelf-solution)
 - [ملفات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر](https://stevekinney.com/courses/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build)

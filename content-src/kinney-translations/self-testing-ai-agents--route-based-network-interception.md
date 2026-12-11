@@ -378,7 +378,7 @@ export default defineConfig({
 
 `page.route` هو الأداة الجراحية. وإعادة تشغيل HAR هي المطرقة الثقيلة. استخدم `route.fulfill` عندما تعرف بالضبط الاستجابة التي تريدها، و`route.abort` عندما تريد محاكاة الفشل، و`route.continue` عندما تريد الاستجابة الحقيقية مع تعديل طفيف. وعندما تصبح المحاكاة كبيرة لدرجة أن معالجات الـ routes تزدحم بها ملف الاختبار، فانتقل إلى HAR.
 
-## Additional reading (قراءة إضافية)
+## Additional reading (قراءات إضافية)
 
 - [تسجيل HAR لعزل الشبكة](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation)
 - [مقاربات في تسجيل HAR](https://stevekinney.com/courses/self-testing-ai-agents/approaches-to-har-recording)

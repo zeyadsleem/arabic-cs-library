@@ -484,7 +484,7 @@ git checkout solution
 pnpm install
 ```
 
-## Stretch goals (أهداف موسّعة)
+## Stretch goals (أهداف إضافية)
 
 - **التعامل مع الاستيرادات المستعارة:** وسّع أداة transform لتتعامل مع `import { LegacyChart as MyChart } from "./legacy-chart"` وتحفظ الاسم المستعار: `import { Chart as MyChart } from "@pulse/analytics"`.
 - **وضع التجربة الجافة:** شغّل أداة transform مع `--dry` لترى الملفات التي ستُعدَّل دون تعديلها فعلًا. واستخدم هذا في CI للتحقق من عدم بقاء أي استيرادات قديمة غير مهاجَرة.

@@ -480,7 +480,7 @@ module.exports = {
 }
 ```
 
-## Migration strategy (استراتيجية الانتقال)
+## Migration strategy (استراتيجية الترحيل)
 
 ### Moving off Babel gradually (الانتقال التدريجي من Babel)
 

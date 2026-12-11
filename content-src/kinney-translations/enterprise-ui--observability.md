@@ -501,7 +501,7 @@ track('checkout.completed', {
 
 ---
 
-## TL;DR (الملخّص السريع)
+## TL;DR (الخلاصة السريعة)
 
 ### Structured logging (السجلات المنظّمة)
 

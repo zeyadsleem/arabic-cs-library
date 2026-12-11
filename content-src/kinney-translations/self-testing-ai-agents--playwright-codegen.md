@@ -125,5 +125,5 @@ codegen أداة سقالات، لا أداة كتابة اختبارات. يع�
 ## Additional reading (قراءات إضافية)
 
 - [وضع واجهة المستخدم في Playwright](https://stevekinney.com/courses/self-testing-ai-agents/playwright-ui-mode)
-- [**locators (المحدِّدات)** وتدرّج إمكانية الوصول](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy)
+- [**locators (محدِّدات الموقع)** وتدرّج إمكانية الوصول](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy)
 - [تهيئة Playwright](https://stevekinney.com/courses/self-testing-ai-agents/configuring-playwright)

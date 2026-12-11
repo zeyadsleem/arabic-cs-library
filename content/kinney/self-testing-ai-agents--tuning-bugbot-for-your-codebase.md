@@ -151,7 +151,7 @@ If nothing is worth flagging, say nothing.
 
 روبوت المراجعة المضبوط متعاون. وروبوت المراجعة غير المضبوط ضجيج. والضبط يقيم في ملفّ واحد بقسمين — «ما يجب الإشارة إليه» و«ما يجب تركه» — إضافةً إلى توجيه نبرة. ثلاثون دقيقة من الضبط توفّر عليك أسابيع من الإشعارات المكتومة.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الرأي الثاني](https://stevekinney.com/courses/self-testing-ai-agents/the-second-opinion)
 - [مختبر: Bugbot على خلل مزروع](https://stevekinney.com/courses/self-testing-ai-agents/lab-bugbot-on-a-planted-bug)

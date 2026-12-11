@@ -308,7 +308,7 @@ function TodosWithConfirmDelete() {
 }
 ```
 
-## Soft delete (نمط الحذف الناعم)
+## Soft delete (الحذف الناعم)
 
 نفّذ حذفًا ناعمًا تُوسم فيه العناصر كمحذوفة دون إزالتها:
 

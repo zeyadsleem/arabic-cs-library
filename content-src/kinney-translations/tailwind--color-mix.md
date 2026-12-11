@@ -4,7 +4,7 @@ title: "color-mix() (دالة color-mix())"
 
 `color-mix()` هي دالة CSS لخلط الألوان. يستخدم Tailwind 4 داخليًا لكل **opacity modifiers (مُعدِّلات الشفافية)**.
 
-## How It Works (كيف تعمل)
+## How It Works (كيف يعمل)
 
 الصيغة الأساسية:
 

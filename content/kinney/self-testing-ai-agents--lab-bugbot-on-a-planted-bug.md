@@ -107,7 +107,7 @@ git checkout planted-bug/admin-feature
 
 الهدف ليس أن يجد Bugbot كل علّة. الهدف أن يجد Bugbot العلّات التي لم تفكّر اختباراتك في فحصها، بلا ضجيج، وأن يستطيع الوكيل الأصلي التصرف بناءً على ما وجده دون أن تلعب أنت دور السكرتير بينهما. حين تعمل تلك الحلقة — الروبوت يشير، والوكيل يصلح، والروبوت يتحقق — تكون قد أضفت مرور مراجعة إلى كل طلب سحب بتكلفة ملف إعداد واحد.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/bugbot-on-a-planted-bug-solution)
 - [الرأي الثاني](https://stevekinney.com/courses/self-testing-ai-agents/the-second-opinion)

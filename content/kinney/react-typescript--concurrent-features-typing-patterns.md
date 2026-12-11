@@ -380,7 +380,7 @@ function AsyncDataView({ query }: { query: string }) {
 
 لنستكشف أنماطًا تستفيد من التصيير التزامني لتجربة مستخدمٍ أفضل.
 
-### Time slicing (نمط تقسيم الوقت)
+### Time slicing (تقسيم الوقت)
 
 ```typescript
 // Break large renders into chunks
@@ -754,11 +754,11 @@ function getPriorityForType(type: Activity['type']): number {
 }
 ```
 
-## Performance monitoring (رصد الأداء للخصائص التزامنية)
+## Performance monitoring (مراقبة الأداء للخصائص التزامنية)
 
 تتبّع أثر الخصائص التزامنية بواسطة TypeScript.
 
-### The metrics (المقاييس التزامنية)
+### The metrics (المقاييس)
 
 ```typescript
 interface ConcurrentMetrics {

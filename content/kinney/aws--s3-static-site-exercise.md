@@ -317,7 +317,7 @@ aws s3api list-object-versions \
 
 ينبغي أن ترى نسختين من `index.html`—الأصلية والمحدّثة. وينبغي أن يكون حقل `IsLatest` في النسخة الأحدث `true`.
 
-## Failure Diagnosis (تشخيص الأعطال)
+## Failure Diagnosis (تشخيص الفشل)
 
 - **website endpoint (نقطة نهاية الموقع) تعيد `403 Forbidden`:** أحد الأجزاء الثلاثة للاستضافة العامة مفقود. تحقق من Block Public Access، ثم bucket policy، ثم تهيئة static website hosting بهذا الترتيب.
 - **متصفحك يحمّل HTML بأنماط أو JavaScript معطوبة:** إما أن الملفات لم تُزامَن من `build/` أو أن **object keys (مفاتيح الكائنات)** لا تطابق أسماء الملفات المشار إليها في `index.html`.

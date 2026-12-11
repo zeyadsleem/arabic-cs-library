@@ -510,7 +510,7 @@
     },
     {
       "en": "backend",
-      "ar": "الخلفية",
+      "ar": "الواجهة الخلفية",
       "firstPage": "openclaw--acpx-runtime-plugin"
     },
     {
@@ -817,7 +817,7 @@
     },
     {
       "en": "cache behavior",
-      "ar": "سلوك الذاكرة المؤقتة",
+      "ar": "سلوك التخزين المؤقت",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
@@ -1080,7 +1080,7 @@
     },
     {
       "en": "CLS",
-      "ar": "الانزلاق التراكمي للتخطيط",
+      "ar": "الإزاحة التراكمية للتخطيط",
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
@@ -1342,7 +1342,7 @@
     },
     {
       "en": "container queries",
-      "ar": "استعلامات الحاوية",
+      "ar": "استعلامات الحاويات",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -1655,7 +1655,7 @@
     },
     {
       "en": "debugging",
-      "ar": "التصحيح",
+      "ar": "تصحيح الأخطاء",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -2626,7 +2626,7 @@
     },
     {
       "en": "gaps",
-      "ar": "المسافات",
+      "ar": "الفجوات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -2830,7 +2830,7 @@
     },
     {
       "en": "harness",
-      "ar": "المنصة",
+      "ar": "منصة الاختبار",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -2885,7 +2885,7 @@
     },
     {
       "en": "hierarchy",
-      "ar": "الهرم",
+      "ar": "التسلسل الهرمي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -3547,6 +3547,12 @@
       "firstSection": "tailwind"
     },
     {
+      "en": "line spacing",
+      "ar": "تباعد الأسطر",
+      "firstPage": "tailwind--line-spacing-and-letter-spacing",
+      "firstSection": "tailwind"
+    },
+    {
       "en": "linear attention approximations",
       "ar": "تقريبات الانتباه الخطي",
       "firstPage": "python-ai--attention-mechanism"
@@ -3573,18 +3579,18 @@
     },
     {
       "en": "locator",
-      "ar": "المحدِّد",
+      "ar": "محدِّد الموقع",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
       "en": "locator hierarchy",
-      "ar": "تدرّج المحدِّدات",
+      "ar": "تدرّج محدِّدات الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "locators",
-      "ar": "المحدِّدات",
+      "ar": "محدِّدات الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -3856,7 +3862,7 @@
     },
     {
       "en": "mixed precision",
-      "ar": "الدقة المختلطة، fp16/bf16",
+      "ar": "الدقة المختلطة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5437,7 +5443,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق وقت التشغيل",
+      "ar": "التحقّق في وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
@@ -5592,7 +5598,7 @@
     },
     {
       "en": "semantic locators",
-      "ar": "المحددات الدلالية",
+      "ar": "محدّدات الموقع الدلالية",
       "firstPage": "self-testing-ai-agents--harden-the-flaky-rate-book-test-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -6357,7 +6363,7 @@
     },
     {
       "en": "template literal types",
-      "ar": "القوالب النصّية",
+      "ar": "أنواع القوالب النصّية",
       "firstPage": "react-typescript--typescript-template-literal-types"
     },
     {
@@ -7092,7 +7098,7 @@
     },
     {
       "en": "virtual DOM",
-      "ar": "دومًا افتراضيًا",
+      "ar": "الدوم الافتراضي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {

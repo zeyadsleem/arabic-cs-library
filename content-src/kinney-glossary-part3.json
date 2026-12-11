@@ -15,7 +15,7 @@
     },
     {
       "en": "CLS",
-      "ar": "الانزلاق التراكمي للتخطيط",
+      "ar": "الإزاحة التراكمية للتخطيط",
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
@@ -1570,7 +1570,7 @@
     },
     {
       "en": "locator",
-      "ar": "المحدِّد",
+      "ar": "محدِّد الموقع",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
@@ -1740,7 +1740,7 @@
     },
     {
       "en": "mixed precision",
-      "ar": "الدقة المختلطة، fp16/bf16",
+      "ar": "الدقة المختلطة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2425,7 +2425,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق وقت التشغيل",
+      "ar": "التحقّق في وقت التشغيل",
       "firstPage": "react-typescript--data-fetching-and-runtime-validation"
     },
     {
@@ -2800,7 +2800,7 @@
     },
     {
       "en": "template literal types",
-      "ar": "القوالب النصّية",
+      "ar": "أنواع القوالب النصّية",
       "firstPage": "react-typescript--typescript-template-literal-types"
     },
     {
@@ -3125,7 +3125,7 @@
     },
     {
       "en": "virtual DOM",
-      "ar": "دومًا افتراضيًا",
+      "ar": "الدوم الافتراضي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {

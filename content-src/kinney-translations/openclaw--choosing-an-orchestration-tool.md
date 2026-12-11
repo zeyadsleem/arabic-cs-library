@@ -138,7 +138,7 @@ title: "Choosing an Orchestration Tool (اختيار أداة التنسيق)"
 >
 > لا تستطيع GitHub وStripe وما شابههما الوصول إلى بوابة موجودة على شبكة tailnet وحدها، كما في [درس Railway](https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-with-tailscale). ولا تزال webhooks تعمل من الأجهزة داخل شبكة tailnet. وللخدمات الخارجية، فإن أتمتة تستطلع الحالة هي الخيار الأكثر أمانًا عادةً.
 
-## Try It Out (جرّبها)
+## Try It Out (جرّبه بنفسك)
 
 كل هذه تُشغَّل مقابل بوابتك الحقيقية.
 

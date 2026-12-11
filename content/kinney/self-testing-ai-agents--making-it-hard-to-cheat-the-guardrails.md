@@ -166,7 +166,7 @@ process.exit(0);
 
 أنت لا تمنع تجاوز القضبان بالتشدد في ملف ماركداون. تمنعه بترصيف السياسة، والمنع قبل التنفيذ، والإعداد المحمي، ومرايا CI، وقواعد الدمج، بحيث لا يكفي أي اختصار منفرد. الخُطّافات المحلية تُبقي الحلقة سريعة. وبقية المكدّس تُبقي الحلقة أمينة.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [خُطّافات Git مع Lefthook](https://stevekinney.com/courses/self-testing-ai-agents/git-hooks-with-lefthook)
 - [مسح الأسرار مع Gitleaks](https://stevekinney.com/courses/self-testing-ai-agents/secret-scanning-with-gitleaks)

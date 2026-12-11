@@ -347,7 +347,7 @@ repo/
 
 تحوّل وكلاء الاختبار في Playwright طبقة التحقق من شيء تبنيه *من أجل* الوكيل إلى شيء يمكن للوكيل بناؤه *معك*. الـ planner يستكشف، والـ generator يكتب، والـ healer يصون. يصبح العمل الميكانيكي لإبقاء حزمة الاختبارات محدثة أرخص. أما الحكم على ما يهم—ما يجب تخطيطه، وما يجب مراجعته، ومتى تتجاوز الـ healer—فيبقى معك.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [المحددات وهرمية إمكانية الوصول](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy)
 - [قصة الانتظار](https://stevekinney.com/courses/self-testing-ai-agents/the-waiting-story)

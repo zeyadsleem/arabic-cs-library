@@ -202,7 +202,7 @@ function UserManagement() {
 
 ## Patterns and pitfalls (أنماط ومزالق شائعة)
 
-### Form validation (نمط: التحقّق من النموذج)
+### Form validation (التحقّق من النموذج)
 
 ```typescript
 // ✅ Good: Derive validation state
@@ -265,7 +265,7 @@ function ProductList() {
 }
 ```
 
-### Conditional rendering (نمط: التصيير الشرطي)
+### Conditional rendering (التصيير الشرطي)
 
 ```typescript
 // ✅ Good: Derive UI state

@@ -10,7 +10,7 @@ title: "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء
 >
 > إذا أردت نسخة AWS من سير عمل المسارات والتكاملات وCORS مفتوحة أثناء عملك، فأبقِ [توثيق HTTP APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html)، و[دليل تكامل Lambda](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html)، و[دليل CORS في HTTP API](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) قريبًا منك.
 
-## Why It Matters (لماذا يهمّ)
+## Why It Matters (لماذا يهمّ هذا)
 
 على Vercel، إنشاء نقطة نهاية API يعني إسقاط ملف في دليل `api/`. وعلى AWS، تبني كل طبقة بنفسك: الحوسبة (Lambda)، وطبقة HTTP (API Gateway)، والتوجيه، والأذونات، وإعداد CORS. يبدو ذلك عملًا أكثر — وهو كذلك — لكن حين ينكسر شيء في الثانية صباحًا، تعرف تمامًا أين تنظر لأنك بنيت كل قطعة. هذا هو المقايضة.
 

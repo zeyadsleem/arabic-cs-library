@@ -10,7 +10,7 @@ title: "Exercise: Build a Data API with DynamoDB (تمرين: بناء واجه�
 >
 > إذا أردت أن تُبقي نسخة AWS من سلوك الجدول والاستعلام مفتوحة أثناء عملك، فأبقِ [مرجع أمر `aws dynamodb create-table`](https://docs.aws.amazon.com/cli/latest/reference/dynamodb/create-table.html)، و[دليل DynamoDB Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html)، و[دليل DynamoDB Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html) قريبة منك.
 
-## Why It Matters (لماذا يهم ذلك)
+## Why It Matters (لماذا يهمّ هذا)
 
 على Vercel أو Netlify، قد تستخدم قاعدة بيانات مستضافة مثل PlanetScale أو Supabase وتستدعيها من دالة بلا خادم. على AWS، تبني المكافئ — لكنك تملك كل قطعة. الجدول، والدالة، وطبقة HTTP، والأذونات. عندما يتعطل شيء، تعرف بالضبط أين تنظر. وعندما يكلفك شيء مالًا، تعرف بالضبط السبب.
 

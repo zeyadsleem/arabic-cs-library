@@ -73,7 +73,7 @@ const USER_QUERY = gql`
 `;
 ```
 
-## Fragment colocation (نمط تجاور الشظايا)
+## Fragment colocation (تجاور الشظايا)
 
 يضمن تجاور الشظايا (fragment colocation) أن تعلن المكوّنات متطلباتها الخاصة من البيانات:
 

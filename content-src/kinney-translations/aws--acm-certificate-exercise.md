@@ -4,7 +4,7 @@ title: "Exercise: Request and Validate a Certificate (تمرين: طلب شها�
 
 لقد قرأت عن ACM و**certificates (شهادات)** والتحقّق عبر DNS. والآن ستفعل ذلك فعلًا: اطلب certificate، وأضف **validation records (سجلات التحقّق)**، وتحقّق من أن ACM تُصدر الـ certificate. وبحلول نهاية هذا التمرين، سيكون لديك **SSL/TLS certificate (شهادة SSL/TLS)** صالحة في `us-east-1` جاهزة للإرفاق ب**distribution (توزيع)** CloudFront.
 
-## Why it matters (لماذا يهمّ)
+## Why it matters (لماذا يهمّ هذا)
 
 كل واجهة أمامية إنتاجية على AWS تحتاج إلى certificate. وسير عمل طلب الـ certificate والتحقّق منها شيء تفعله مرة لكل **domain (نطاق)** (أو مرة لكل domain wildcard)، وإذا فعلته بشكل صحيح، فتتولّى ACM التجديد لبقية عمر الـ certificate. وإتقان هذا من المحاولة الأولى يعني شيئًا أقل لتنقّحه عند ربط CloudFront.
 

@@ -338,7 +338,7 @@ const CustomWrapped = withConditionalLoading(MyComponent, true);
 // Requires both isLoading AND loadingComponent props
 ```
 
-## Common pitfalls (المآخذ الشائعة وكيف تتجنّبها)
+## Common pitfalls (المزالق الشائعة وكيف تتجنّبها)
 
 ### The `any` escape hatch (مخرج `any` 👎)
 

@@ -269,7 +269,7 @@ const getParametersByPath = async (path: string): Promise<Record<string, string>
 >
 > لا تحتاج إلى اختيار طبقة مسبقًا. تكون المعاملات افتراضيًا في الطبقة القياسية. وإذا احتجت لاحقًا إلى ميزات متقدّمة، يمكنك تغيير طبقة المعامل عبر `put-parameter --tier Advanced --overwrite`. يمكنك أيضًا ضبط الطبقة على `Intelligent-Tiering` وترك AWS يرقّي المعاملات إلى المتقدّمة فقط عندما تتجاوز حدود الطبقة القياسية.
 
-## Versioning (إدارة الإصدارات)
+## Versioning (الإصدارات)
 
 في كل مرة تحدّث فيها معاملًا، يزيد Parameter Store رقم إصداره. يمكنك استرجاع إصدار محدّد بإلحاق `:version` بالاسم:
 

@@ -67,7 +67,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <div class="ring-3 ring-blue-500">Explicit width/color</div>
 ```
 
-### Placeholder text (نص العنصر النائب)
+### Placeholder text (النص النائب)
 
 ```css
 /* v3: gray-400 */

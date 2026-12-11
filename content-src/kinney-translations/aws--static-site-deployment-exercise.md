@@ -196,7 +196,7 @@ aws cloudfront create-invalidation \
 
 محتواك المحدّث متاح مباشرةً على `https://YOUR_CLOUDFRONT_DOMAIN`. ودورة النشر (المزامنة + **invalidation (إبطال)**) تعمل من طرف إلى طرف.
 
-## Failure diagnosis (تشخيص الأعطال)
+## Failure diagnosis (تشخيص الفشل)
 
 - **يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة bucket S3 لا تثق بـ **origin access control (التحكّم في الوصول إلى الأصل)** الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً بشكل غير صحيح.
 - **لا تظهر الصفحة المحدّثة أبدًا بعد المزامنة:** وصل الملف الجديد إلى S3، لكن CloudFront لا يزال يقدّم النسخة المخزّنة مؤقتًا. تأكّد من اكتمال الـ invalidation قبل إعادة الاختبار.

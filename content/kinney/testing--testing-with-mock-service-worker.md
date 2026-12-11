@@ -389,7 +389,7 @@ test('renders user and notifications', async () => {
 
 استخدام Mock Service Worker مع Vitest يوفر طريقة قوية ومرنة لمحاكاة طلبات الشبكة في اختباراتك. باعتراض الطلبات على مستوى الشبكة، تتيح لك MSW إنشاء اختبارات واقعية وقابلة للصيانة تحاكي سلوك التطبيق الفعلي عن كثب.
 
-### Key Takeaways (النقاط الرئيسية)
+### Key Takeaways (الخلاصات الأساسية)
 
 #### MSW Benefits (فوائد MSW)
 

@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/python-ai/tokenization"
 
 يحوّل الـ **tokenization (الترميز)** النص الخام إلى **token IDs (معرّفات رموز)** يمكن للنماذج معالجتها. ولأن الشبكات العصبية لا تفهم سوى الأرقام، فإن الـ tokenization يجسر الفجوة بين النص البشري ونماذج الذكاء الاصطناعي عبر أربع خطوات رئيسية: تقسيم النص إلى وحدات أصغر (**tokens (رموز)**)، وربط الـ tokens بـ**unique IDs (معرّفات فريدة)** من **vocabulary (مفردات)** معيّنة، وإضافة **special tokens (الرموز الخاصة)** تعطي النموذج تعليمات، وإنشاء **attention masks (أقنعة الانتباه)** للتعامل مع الـ batches بكفاءة.
 
-## Notebook (الدفتر)
+## Notebook (دفتر الملاحظات)
 
 اطّلع على الدفتر المرافق: [الترميز](https://colab.research.google.com/drive/15cChgqEWrWTtWApWRBSQBqFpmWDe2ZR7?usp=sharing)
 

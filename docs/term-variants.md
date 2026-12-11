@@ -82,6 +82,8 @@ sense appears on that page.
 | grouping | التجميع | the act of grouping expressions with parentheses | التجميع | the sentence is about grouping expressions in general, not about one node |
 | graph | رسم بياني | a mathematical object: vertices and edges | الرسم البياني | the sentence is about vertices, edges, walks, or a graph named `G` |
 | graph | مخطط | a plotted chart of one quantity against another | مخطط | the sentence is about a figure drawn from data or from a function's values, with axes and a line that rises or falls |
+| scale | التحجيم | the CSS transform function | التحجيم | the sentence is about a `transform`, a `scale()` call, or a transform utility; kinney's tailwind-transition page is the reference |
+| scale | المقياس | a graduated set of sizes or values | المقياس | the sentence is about a scale a utility reads from, such as "a comprehensive scale of font size utilities"; kinney's text-styles page is the reference |
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant
@@ -91,6 +93,8 @@ and stays red: this table is a decision, not a way to silence one.
 
 - **Broken plurals.** `أدوات` / `أداة` and `وكلاء` / `وكيل` are different words to the matcher. Only the sound plurals fold.
 - **Senses the table does not list.** One English word with two genuinely different meanings (`wildcard` as a certificate and as a pattern) reads as one term with two names. A pair the library has settled goes in Senses that split, above, and is reported apart; everything else is a variant, because the tool cannot tell two meanings apart and the reviewer's answer is often "both are right".
+- **Heading chrome with a clause.** A section title is a translated title, not a term: `Common pitfalls (المزالق الشائعة وكيف تتجنّبها)` is the settled name plus a clause the English heading does not carry. The clause is the page's own phrasing rather than a second name, but the tool cannot tell a clause from a different name and reports the pair. In kinney this is 64 sites across four families (common mistakes 24, common pitfalls 20, common patterns 11, advanced patterns 9). Accepted as heading style: do not shorten the Arabic to clear the count, because the clause is what makes the title read like a title.
+- **Two English terms sharing one Arabic name.** The reverse question is not asked by either checker, and a pair of English near-synonyms sharing a name is usually not a defect; see the standard's note on additional reading and further reading. It is a defect when a reader can be misled inside one sentence, which is the collision gate's job.
 - **A file name, a link, or a bracketed index entry.** A candidate has to be a pair in parentheses on both sides, and neither half may be a bracket, a markdown link, a file name or longer than the word limit. A bolded image alt text and a bolded index link are the two that showed up in the field.
 - **Order.** A gloss written Arabic-first is counted, but its order is not reported as a defect. Fixing gloss order is a separate pass.
 - **Terms missing from the glossary.** They are listed as a gap under NOT IN THE GLOSSARY, never as a conflict: a course that has not settled a term yet has not contradicted itself.

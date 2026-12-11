@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/static-site-deployment-solution"
 
 هذا هو الحل الكامل لـ[تمرين نشر موقع ثابت من البداية إلى النهاية](https://stevekinney.com/courses/aws/static-site-deployment-exercise). وقد أدرجت كل أمر مع ناتجه المتوقع كي تقارن أثناء عملك.
 
-## Why this works (لماذا يعمل هذا)
+## Why this works (لماذا ينجح هذا)
 
 - يحوّل سير العمل هذا خدمتين إلى مسار نشر واحد: S3 يخزّن الملفات، وCloudFront يقدّمها عبر HTTPS على نطاق `*.cloudfront.net`.
 - تبقى **bucket (حاوية)** خاصة لأن CloudFront هو نقطة الدخول العامة الوحيدة التي تحتاج إلى وصول قراءة مباشر.

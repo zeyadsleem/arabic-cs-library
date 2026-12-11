@@ -112,7 +112,7 @@ test.fixme('adding a search result through the UI lands it on the shelf', async 
 
 «متذبذب» ليس تشخيصًا. إنها الكلمة التي تستخدمها *قبل* أن تعرف إلى أي دلو من الدلاء الأربعة ينتمي الفشل. ومقصود هذا الدرس كله أن لكل تذبذب سببًا، ولكل سبب إصلاحًا، وأن رفع `retries` ليس واحدًا منها. وحين تلمس نفسك تمتدّ يدك إلى مقبض إعادة المحاولات، توقّف — وافتح التتبّع بدلًا من ذلك. والدرس التالي عن كيفية قراءته.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) — الدرس التالي، وفيه كيف تعمل الخطوة الثالثة من سير عمل **triage (الفرز)** فعليًا.
 - [حكاية الانتظار](https://stevekinney.com/courses/self-testing-ai-agents/the-waiting-story) — درس البيت لدلو سباق التوقيت.

@@ -162,7 +162,7 @@ title: "Text Styles and Font Families (أنماط النص وعائلات الخ
 
 ## Text Color (لون النص)
 
-ضبط لون النص أمر أساسي في التنسيق. ويوفّر Tailwind لهذا الغرض utilities مبنيّة على **color palette (لوحة ألوانه)** الشاملة.
+ضبط لون النص أمر أساسي في التنسيق. ويوفّر Tailwind لهذا الغرض utilities مبنيّة على **color palette (لوحة الألوان)** الشاملة.
 
 ### Using Text Color Utilities (استخدام أصناف لون النص)
 

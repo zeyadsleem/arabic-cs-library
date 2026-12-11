@@ -60,7 +60,7 @@ function ProductCard({ product, onAddToCart }: ProductCardProps) {
 >
 > تفعيل مصرّف React في React 19 اختياري (opt-in). وعليك تمكينه صراحةً في إعدادات البناء لديك. وقد صُمّم ليُتبنّى تدريجيًا، فتستطيع تفعيله لمكوّنات بعينها أو لمجلدات كاملة.
 
-## Assessing before you migrate (التقييم قبل الانتقال)
+## Assessing before you migrate (التقييم قبل الترحيل)
 
 قبل تفعيل المصرّف، قيّم قاعدة شيفرتك الحالية لتفهم التحسينات الموجودة لديك وأيّها قد يتعارض مع المصرّف:
 
@@ -394,7 +394,7 @@ declare namespace ReactCompiler {
 }
 ```
 
-## A gradual migration strategy (استراتيجية الانتقال التدريجي)
+## A gradual migration strategy (استراتيجية الترحيل التدريجي)
 
 ### Phase 1: leaf components (المرحلة 1: المكوّنات الطرفية (خطر منخفض))
 

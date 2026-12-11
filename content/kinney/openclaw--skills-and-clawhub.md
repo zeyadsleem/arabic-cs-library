@@ -382,7 +382,7 @@ openclaw skills workshop reject <proposal-id> --reason "Too specific"
 
 أيًّا كان الوضع، يمكنك طلب skill مباشرةً. أرسل `/learn` بعد محادثة سارت على ما يرام، واختياريًا مع طلب مثل `/learn a skill for triaging my GitHub notifications`. وهي تصوغ skill واحدة للمراجعة ولا تطبّقها بنفسها أبدًا.
 
-## Try It Out (جرّب بنفسك)
+## Try It Out (جرّبه بنفسك)
 
 1. **أثبت أن الاكتشاف يعمل.** أنشئ `meeting-notes`، وتأكّد منها بـ `openclaw skills info`، واجعل الوكيل يستخدمها دون أن تسمّيها.
 2. **اكسر بوابة عن قصد.** عدّل `repo-standup` لتتطلب ثنائيًا غير موجود، مثل `gitx`. تأكّد أن `openclaw skills check` يسردها تحت المتطلبات المفقودة وأن الوكيل لم يعد يعرضها. ثم أعدها كما كانت.

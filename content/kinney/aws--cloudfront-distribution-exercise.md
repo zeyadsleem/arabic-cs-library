@@ -176,7 +176,7 @@ curl -I https://YOUR_DISTRIBUTION_DOMAIN/any/spa/route
 curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 ```
 
-## Failure Diagnosis (تشخيص الأعطال)
+## Failure Diagnosis (تشخيص الفشل)
 
 - **يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة حاوية S3 لا تثق بتحكّم الوصول إلى الأصل الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً لاستخدام الحاوية بشكل غير صحيح.
 - **يعيد `/dashboard/settings` رمز 403 أو 404 بدلًا من هيكل تطبيقك:** استجابات الأخطاء المخصّصة لتوجيه SPA مفقودة أو تشير إلى المسار الخطأ.

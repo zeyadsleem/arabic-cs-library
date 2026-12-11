@@ -55,7 +55,7 @@
     },
     {
       "en": "backend",
-      "ar": "الخلفية",
+      "ar": "الواجهة الخلفية",
       "firstPage": "openclaw--acpx-runtime-plugin"
     },
     {
@@ -791,7 +791,7 @@
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق وقت التشغيل",
+      "ar": "التحقّق في وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {

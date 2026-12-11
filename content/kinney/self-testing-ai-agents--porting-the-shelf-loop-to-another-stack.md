@@ -105,7 +105,7 @@ Rails مختلفة في الملمس، لا في الحاجة.
 
 التقنية ليست هي النمط. النمط هو «علّم الوكيل القواعد، وأعطه طرقًا رخيصة للتحقق من عمله، واجعل الإخفاقات غنية بما يكفي للإصلاح». انقل ذلك، وتكف تفاصيل إطار العمل عن كونها الجزء المثير للاهتمام.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحلقة كاملة، من الطرف إلى الطرف](https://stevekinney.com/courses/self-testing-ai-agents/capstone-the-whole-loop-end-to-end)
 - [تمرين تطبيقي: انقل حلقة Shelf إلى تقنيتك](https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-the-shelf-loop-to-your-stack)

@@ -275,7 +275,7 @@
     },
     {
       "en": "container queries",
-      "ar": "استعلامات الحاوية",
+      "ar": "استعلامات الحاويات",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -353,7 +353,7 @@
     },
     {
       "en": "debugging",
-      "ar": "التصحيح",
+      "ar": "تصحيح الأخطاء",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -575,7 +575,7 @@
     },
     {
       "en": "gaps",
-      "ar": "المسافات",
+      "ar": "الفجوات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -727,6 +727,12 @@
       "en": "line height",
       "ar": "ارتفاع السطر",
       "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "line spacing",
+      "ar": "تباعد الأسطر",
+      "firstPage": "tailwind--line-spacing-and-letter-spacing",
       "firstSection": "tailwind"
     },
     {

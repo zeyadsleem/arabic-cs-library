@@ -105,7 +105,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-port-the-rev
 
 حلقات المراجعة القابلة للنقل تنبع من سياسة مكتوبة، لا من الولاء لأداة. فإذا شرح المستودع كيف ينبغي أن يتصرف المراجع الثاني، يصير تبديل أسطح المراجعة أمرًا مزعجًا بدلًا من أن يكون كارثة.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/port-the-review-loop-beyond-bugbot-solution)
 - [قابلية نقل المراجعة خارج Bugbot](https://stevekinney.com/courses/self-testing-ai-agents/review-portability-beyond-bugbot)

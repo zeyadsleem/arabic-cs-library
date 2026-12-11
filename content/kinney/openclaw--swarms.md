@@ -156,7 +156,7 @@ openclaw config set agents.entries.researcher.tools.swarm false
 
 إن لم تستطع تفعيل وضع الشيفرة أو لم ترغب فيه، فالآلية نفسها متاحة كأدوات عادية. فيستدعي وكيلك `sessions_spawn` مع `collect: true` (ومع `outputSchema` لنتائج JSON)، ثم يستدعي `agents_wait` بمعرّفات التشغيل لجمع النتائج. ويجب أن تسمح سياسة أدواتك بالأداتين. وهو أثقل، لأن النموذج يجري نداء أداة واحدًا لكل ابن، لكنه يعمل مع أي نموذج.
 
-## Try It Out (جرّبه)
+## Try It Out (جرّبه بنفسك)
 
 ### 1. Check Whether Code Mode Is Active (1. افحص هل وضع الشيفرة نشط)
 

@@ -186,7 +186,7 @@ https://trace.playwright.dev/?trace=https://example.com/trace.zip
 
 viewer التتبّع ليس زينة تصحيح أخطاء «من الجيد وجودها». إنه أسرع طريق لتحويل اختبار فاشل إلى تحقيق محدود النطاق. سجّل التتبّعات عن قصد، وافتحها من تقرير الفشل، ورشّح بشراسة، ودع الـ viewer يضيّق القصة قبل أن تمسّ الشيفرة.
 
-## Further reading (قراءة إضافية)
+## Further reading (قراءات إضافية)
 
 - [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace)
 - [ملفات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر](https://stevekinney.com/courses/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build)
