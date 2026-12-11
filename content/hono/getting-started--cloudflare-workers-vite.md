@@ -176,7 +176,7 @@ bun run deploy
 
 ## الارتباطات
 
-يمكنك استخدام روابط (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
+يمكنك استخدام ارتباطات (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 قم بتكوينها في `wrangler.jsonc`. على سبيل المثال، لإضافة Variable باسم `MY_NAME`:
 
 ```jsonc

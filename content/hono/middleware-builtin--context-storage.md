@@ -55,7 +55,7 @@ app.get('/', (c) => {
 })
 ```
 
-على Cloudflare Workers، يمكنك الوصول إلى الروابط (bindings) خارج المعالج (handler).
+على Cloudflare Workers، يمكنك الوصول إلى الارتباطات (bindings) خارج المعالج (handler).
 
 ```ts
 type Env = {

@@ -160,7 +160,7 @@ bun run deploy
 
 ## الارتباطات
 
-يمكنك استخدام روابط (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
+يمكنك استخدام ارتباطات (Bindings) Cloudflare مثل المتغيرات (Variables) و KV و D1 وغيرها.
 في هذا القسم، لنستخدم المتغيرات و KV.
 
 ### إنشاء `wrangler.toml`

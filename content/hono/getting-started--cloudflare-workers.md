@@ -241,7 +241,7 @@ app.put('/upload/:key', async (c, next) => {
 
 ### توليد أنواع الارتباطات (Bindings) تلقائيًا
 
-بدلًا من تعريف أنواع الروابط (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
+بدلًا من تعريف أنواع الارتباطات (bindings) يدويًا، يمكنك توليدها تلقائيًا من `wrangler.toml` باستخدام `wrangler types` الأمر. استخدم `--env-interface` العلم لتجنب تعارض في التسمية مع المدمج في Hono `Env` type:
 
 ```sh
 wrangler types --env-interface CloudflareBindings

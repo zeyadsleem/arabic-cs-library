@@ -8,7 +8,7 @@ source: https://hono.dev/docs/getting-started/aws-lambda
 lang: ar
 ---
 
-AWS Lambda هي منصة بلا خوادم (serverless) من Amazon Web Services.
+AWS Lambda هي منصة بدون خادم (serverless) من Amazon Web Services.
 يمكنك تشغيل الكود الخاص بك استجابةً للأحداث، وتتم إدارة موارد الحوسبة الأساسية تلقائيًا نيابة عنك.
 
 يعمل Hono على AWS Lambda مع بيئة Node.js 18+.

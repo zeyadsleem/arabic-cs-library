@@ -593,7 +593,7 @@ const route = app.put(
 
 يمكنك ضبط المخصص `fetch` الطريقة.
 
-في سكربت المثال التالي لـ Cloudflare Worker، فإن روابط الخدمة (Service Bindings') `fetch` تُستخدم الطريقة بدلاً من الافتراضية `fetch`.
+في سكربت المثال التالي لـ Cloudflare Worker، فإن ارتباطات الخدمة (Service Bindings') `fetch` تُستخدم الطريقة بدلاً من الافتراضية `fetch`.
 
 ```toml
 # wrangler.toml
