@@ -16,3 +16,8 @@ Note: this file lives in `content-src/` rather than the `content/kinney/defects.
 - `content-src/kinney-translations/aws--iam-policy-exercise.md`: the gloss read `**cache (ذاكرة)**`, which names memory rather than the cache. Gloss is now ذاكرة مؤقتة.
 - `content-src/kinney-translations/python-ai--decoders.md`: the gloss read `**Batching (الدفعات)**`, where الدفعات is "the batches", the objects being batched, not the name of the technique. Gloss is now التجميع.
 - `content-src/kinney-translations/aws--full-static-pipeline.md` (line 103): `4. **غياب في **cache (ذاكرة مؤقتة)** (الزيارة الأولى)**:` opens bold twice and closes it once, so the line renders as broken emphasis. Not a terminology defect and not repaired here; it needs its own pass.
+
+## Method/function pass (تابع)
+
+- `content-src/kinney-translations/aws--request-and-response-mapping.md` (line 90): `استخدم التابع الاختياري (optional chaining) دائمًا` — optional chaining is neither a method nor a function, so the Arabic names the wrong thing. Left as-is rather than inventing a term; it needs a wording fix of its own.
+- `content-src/kinney-translations/react-typescript--migrating-from-proptypes.md` (line 261): `استخدمت PropTypes التابع \`PropTypes.node\`` — the source calls `PropTypes.node` a validator, not a method, so التابع is the wrong word here. Left as-is; the fix is wording, not a term swap.
