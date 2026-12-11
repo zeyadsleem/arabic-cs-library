@@ -64,11 +64,6 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
-      "en": "Module Federation",
-      "ar": "اتحاد الوحدات",
-      "firstPage": "react-performance--micro-frontend-performance"
-    },
-    {
       "en": "PropTypes",
       "ar": "PropTypes",
       "firstPage": "react-typescript--migrating-from-proptypes"
@@ -317,11 +312,6 @@
       "en": "batches",
       "ar": "دفعات",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
-    },
-    {
-      "en": "batching",
-      "ar": "الدفعات",
-      "firstPage": "python-ai--decoders"
     },
     {
       "en": "batching (React)",

@@ -159,7 +159,7 @@
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
-      "en": "Batching",
+      "en": "batching",
       "ar": "التجميع",
       "firstPage": "ai-development-setup--jev"
     },
@@ -849,7 +849,7 @@
       "firstPage": "aws--what-is-s3"
     },
     {
-      "en": "Observability",
+      "en": "observability",
       "ar": "الرصدية",
       "firstPage": "ai-development-setup--jev"
     },
@@ -1264,7 +1264,7 @@
       "firstPage": "ai-development-setup--sentinels"
     },
     {
-      "en": "Thresholds",
+      "en": "thresholds",
       "ar": "العتبات",
       "firstPage": "ai-development-setup--jev"
     },
