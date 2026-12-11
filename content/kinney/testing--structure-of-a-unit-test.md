@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/testing/structure-of-a-unit-test"
 - **debugging efficiency (كفاءة التنقيح)**: يصبح تحديد موضع فشل الاختبار مباشرًا.
 - **single responsibility (المسؤولية الواحدة)**: يشجّع على اختبار وظيفة واحدة في كل مرة، ما يؤدي إلى اختبارات أكثر دقة.
 
-### Examples in Practice (أمثلة في الممارسة)
+### Examples in Practice (أمثلة عملية)
 
 #### Example 1: Testing a Simple Function (المثال 1: اختبار دالة بسيطة)
 

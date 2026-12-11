@@ -145,5 +145,26 @@
     "kind": "clipped-arabic",
     "text": "Versioning (الإصدارات)",
     "reason": "Recorded correction: the heading said إدارة الإصدارات, a calque of \"version management\", while the course's row and four other headings say versioning = الإصدارات (the S3 pages: Enable Versioning (تمكين الإصدارات)). Shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/python-ai--dreambooth.md",
+    "kind": "clipped-arabic",
+    "text": "Tokenizer (المُرمِّز)",
+    "reason": "Recorded correction: the heading said المُقسِّم إلى رموز, a description rather than the course's name, while the tokenization chapter and the row say tokenizer = مُرمِّز throughout. Shorter on purpose; the reason is in the commit that made it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/testing--differences-between-jest-and-vitest.md",
+    "kind": "clipped-arabic",
+    "text": "Snapshot Testing (اختبار اللقطات)",
+    "reason": "Recorded correction: the heading said اختبار لقطات الحالة (\"state snapshot testing\"), a narrower name than the term, while the row and the snapshot-testing page say اختبار اللقطات. Shorter on purpose."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/testing--structure-of-a-unit-test.md",
+    "kind": "clipped-arabic",
+    "text": "Examples in Practice (أمثلة عملية)",
+    "reason": "Recorded correction: the heading said أمثلة في الممارسة, a literal calque of \"in practice\", while the three other Examples in Practice headings say أمثلة عملية. Shorter on purpose."
   }
 ]
