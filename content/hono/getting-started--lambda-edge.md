@@ -134,7 +134,7 @@ export class MyAppStack extends cdk.Stack {
 cdk deploy
 ```
 
-## Callback (الاستدعاء)
+## Callback (دالة الاستدعاء)
 
 إذا كنت تريد إضافة المصادقة الأساسية (Basic Auth) ومواصلة معالجة الطلب بعد التحقق، يمكنك استخدام `c.env.callback()`
 

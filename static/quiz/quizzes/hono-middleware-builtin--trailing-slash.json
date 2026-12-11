@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/trailing-slash",
-  "title": "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)",
+  "title": "Trailing Slash Middleware (وسيط الشرطة المائلة الزائدة)",
   "version": 1,
   "questions": [
     {
@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«تقوم الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات»، وهذا مفيد للمسارات الجامعة (wildcard routes) حيث لا يعمل السلوك الافتراضي."
+      "explanation": "«تقوم البرمجية الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات»، وهذا مفيد للمسارات الجامعة (wildcard routes) حيث لا يعمل السلوك الافتراضي."
     },
     {
       "id": "skip-option",

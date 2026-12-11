@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/secure-headers",
-  "title": "Secure Headers Middleware (وسيط الرؤوس الآمنة)",
+  "title": "Secure Headers Middleware (وسيط الترويسات الآمنة)",
   "version": 1,
   "questions": [
     {

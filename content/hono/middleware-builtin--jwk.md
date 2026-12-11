@@ -8,7 +8,7 @@ source: https://hono.dev/docs/middleware/builtin/jwk
 lang: ar
 ---
 
-تصادق وسيطة مصادقة JWK (JWK Auth Middleware) على الطلبات عن طريق التحقق من الرموز المميزة باستخدام JWK (JSON Web Key). تتحقق من وجود `Authorization` الترويسة ومصادر أخرى مهيأة، مثل ملفات تعريف الارتباط، إذا تم تحديدها. يتحقق من الرموز المميزة باستخدام القيم المقدمة `keys`، يسترجع المفاتيح من `jwks_uri` إذا حُدِّد، ويدعم استخراج الرمز (token) من ملفات تعريف الارتباط (cookies) إذا `cookie` الخيار مُضبط.
+تصادق برمجية وسيطة مصادقة JWK (JWK Auth Middleware) على الطلبات عن طريق التحقق من الرموز المميزة باستخدام JWK (JSON Web Key). تتحقق من وجود `Authorization` الترويسة ومصادر أخرى مهيأة، مثل ملفات تعريف الارتباط، إذا تم تحديدها. يتحقق من الرموز المميزة باستخدام القيم المقدمة `keys`، يسترجع المفاتيح من `jwks_uri` إذا حُدِّد، ويدعم استخراج الرمز (token) من ملفات تعريف الارتباط (cookies) إذا `cookie` الخيار مُضبط.
 
 ## What this middleware validates (ما تتحقق منه هذه البرمجية الوسيطة)
 
@@ -27,9 +27,9 @@ lang: ar
 - `iss`: يتحقق من المُصدِر (issuer) عند توفيره.
 - `aud`: يتحقق من الجمهور (audience) عند توفيره.
 
-إذا كنت بحاجة إلى فحوصات رموز إضافية تتجاوز ما سبق (على سبيل المثال، قواعد تفويض مخصصة على مستوى التطبيق)، أضفها في الوسيط الخاص بك بعد `jwk()`.
+إذا كنت بحاجة إلى فحوصات رموز إضافية تتجاوز ما سبق (على سبيل المثال، قواعد تفويض مخصصة على مستوى التطبيق)، أضفها في البرمجية الوسيطة الخاصة بك بعد `jwk()`.
 
-يجب أن يحتوي رأس التخويل (Authorization) المُرسل من العميل على مخطط (scheme) محدد.
+يجب أن تحتوي ترويسة التخويل (Authorization) المُرسلة من العميل على مخطط (scheme) محدد.
 
 مثال: `Bearer my.token.value` أو `Basic my.token.value`
 
@@ -101,7 +101,7 @@ app.get('/auth/page', (c) => {
 
 ## Using `verifyWithJwks` outside of middleware (استخدام `verifyWithJwks` خارج البرمجيات الوسيطة)
 
-الـ `verifyWithJwks` يمكن استخدام الدالة المساعدة للتحقق من رموز JWT خارج سياق وسائط Hono، مثل صفحات SvelteKit SSR أو بيئات جانب الخادم الأخرى:
+الـ `verifyWithJwks` يمكن استخدام الدالة المساعدة للتحقق من رموز JWT خارج سياق برمجيات وسيطة Hono، مثل صفحات SvelteKit SSR أو بيئات جانب الخادم الأخرى:
 
 ```ts
 const id_payload = await verifyWithJwks(
@@ -159,7 +159,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `allow_anon`: `boolean`
 
-إذا تم ضبط هذه القيمة على `true`، سيُسمح للطلبات التي لا تحتوي على رمز مميز (token) صالح بالمرور عبر الوسيطة. استخدم `c.get('jwtPayload')` للتحقق مما إذا كان الطلب موثَّقاً (authenticated). الافتراضي هو `false`.
+إذا تم ضبط هذه القيمة على `true`، سيُسمح للطلبات التي لا تحتوي على رمز مميز (token) صالح بالمرور عبر البرمجية الوسيطة. استخدم `c.get('jwtPayload')` للتحقق مما إذا كان الطلب موثَّقاً (authenticated). الافتراضي هو `false`.
 
 ### <Badge type="info" text="optional" /> cookie: `string`
 
@@ -167,7 +167,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `headerName`: `string`
 
-اسم الرأس (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
+اسم الترويسة (header) الذي يُبحث فيه عن الرمز المميز (token) الخاص بـ JWT. الافتراضي هو `Authorization`.
 
 ### <Badge type="info" text="optional" /> realm: `string`
 

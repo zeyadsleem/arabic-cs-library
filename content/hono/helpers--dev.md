@@ -17,7 +17,7 @@ import { getRouterName, showRoutes } from 'hono/dev'
 
 ## `getRouterName()`
 
-يمكنك الحصول على اسم الموجِّه (router) المستخدَم حالياً عبر `getRouterName()`.
+يمكنك الحصول على اسم الموجّه (router) المستخدَم حالياً عبر `getRouterName()`.
 
 ```ts
 const app = new Hono()

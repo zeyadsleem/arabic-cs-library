@@ -217,7 +217,7 @@ app.get('/www1.example.com/hello', (c) => c.text('hello www1'))
 
 ## Routing priority (أولوية التوجيه)
 
-تُنفَّذ المعالجات (Handlers) أو الوسيطات (middleware) بترتيب التسجيل.
+تُنفَّذ المعالجات (Handlers) أو البرمجيات الوسيطة (middleware) بترتيب التسجيل.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -246,7 +246,7 @@ app.get('/foo', (c) => c.text('foo')) // foo
 GET /foo ---> `common` // foo will not be dispatched
 ```
 
-إذا كان لديك وسيطة تريد تنفيذها، فاكتب الكود أعلى المعالج.
+إذا كان لديك برمجية وسيطة تريد تنفيذها، فاكتب الكود أعلى المعالج.
 
 ```ts twoslash
 import { Hono } from 'hono'

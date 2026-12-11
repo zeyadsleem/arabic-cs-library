@@ -194,7 +194,7 @@ app.get('/text/', (c) => c.text('text'))
 
 ## Middleware (البرمجيات الوسيطة)
 
-تقديم وسيط مدمج يدعم SSG.
+تقديم برمجية وسيطة مدمجة تدعم SSG.
 
 ### ssgParams
 
@@ -238,7 +238,7 @@ app.get('/page', (c) => {
 
 ### disableSSG
 
-المسارات ذات `disableSSG` مجموعة الوسيطات (middleware) مُستثناة من توليد الملفات الثابتة بواسطة `toSSG`.
+المسارات ذات `disableSSG` مجموعة البرمجيات الوسيطة (middleware) مُستثناة من توليد الملفات الثابتة بواسطة `toSSG`.
 
 ```ts
 app.get('/api', disableSSG(), (c) => c.text('an-api'))
@@ -303,7 +303,7 @@ app.get('/old', (c) => c.redirect('/new'))
 
 ### Hook Types (أنواع الخطافات)
 
-يمكن للإضافات استخدام الخطّافات (hooks) التالية لتخصيص `toSSG` process:
+يمكن للإضافات استخدام الخطافات (hooks) التالية لتخصيص `toSSG` process:
 
 ```ts
 export type BeforeRequestHook = (req: Request) => Request | false

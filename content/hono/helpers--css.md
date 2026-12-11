@@ -183,9 +183,9 @@ const Button = () => (
 const Header = () => <a class={cx('h1', primaryClass)}>Hi</a>
 ```
 
-## Usage in combination with [Secure Headers](https://hono.dev/docs/middleware/builtin/secure-headers) middleware (الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) الوسيط)
+## Usage in combination with [Secure Headers](https://hono.dev/docs/middleware/builtin/secure-headers) middleware (الاستخدام بالاقتران مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) البرمجية الوسيطة)
 
-إذا أردت استخدام مساعدات CSS (CSS helpers) مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) الوسيط، يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `<Style nonce={c.get('secureHeadersNonce')} />` لتجنّب Content-Security-Policy الناتج عن مساعدات CSS.
+إذا أردت استخدام مساعدات CSS (CSS helpers) مع [الترويسات الآمنة](https://hono.dev/docs/middleware/builtin/secure-headers) البرمجية الوسيطة، يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `<Style nonce={c.get('secureHeadersNonce')} />` لتجنّب Content-Security-Policy الناتج عن مساعدات CSS.
 
 ```tsx{8,23}
 import { secureHeaders, NONCE } from 'hono/secure-headers'

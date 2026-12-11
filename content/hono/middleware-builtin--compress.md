@@ -8,9 +8,9 @@ source: https://hono.dev/docs/middleware/builtin/compress
 lang: ar
 ---
 
-تضغط هذه الوسيطة (middleware) جسم الاستجابة (response body)، وفقاً لـ `Accept-Encoding` ترويسة الطلب.
+تضغط هذه البرمجية الوسيطة (middleware) جسم الاستجابة (response body)، وفقاً لـ `Accept-Encoding` ترويسة الطلب.
 
-**ملاحظة**: في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذا الوسيط.
+**ملاحظة**: في Cloudflare Workers و Deno Deploy، سيتم ضغط نص الاستجابة تلقائيًا، لذا لا حاجة لاستخدام هذه البرمجية الوسيطة.
 
 ## Import
 

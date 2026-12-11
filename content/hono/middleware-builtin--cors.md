@@ -9,7 +9,7 @@ lang: ar
 ---
 
 هناك العديد من حالات الاستخدام لـ Cloudflare Workers كواجهات برمجة تطبيقات ويب (Web APIs) واستدعائها من تطبيقات الواجهة الأمامية الخارجية.
-لهذا، علينا تنفيذ CORS، فلنفعل ذلك باستخدام وسيط (middleware) أيضًا.
+لهذا، علينا تنفيذ CORS، فلنفعل ذلك باستخدام برمجية وسيطة (middleware) أيضًا.
 
 ## Import
 
@@ -98,7 +98,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `allowHeaders`: `string[]`
 
-قيمة رأس CORS "_Access-Control-Allow-Headers_". الافتراضي هو `[]`.
+قيمة ترويسة CORS "_Access-Control-Allow-Headers_". الافتراضي هو `[]`.
 
 ### <Badge type="info" text="optional" /> maxAge: `number`
 
@@ -110,7 +110,7 @@ app.use(
 
 ### <Badge type="info" text="optional" /> `exposeHeaders`: `string[]`
 
-قيمة رأس CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
+قيمة ترويسة CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
 
 ## Environment-dependent CORS configuration (تكوين CORS المعتمد على البيئة)
 
@@ -127,7 +127,7 @@ app.use('*', async (c, next) => {
 
 ## Using with Vite (الاستخدام مع Vite)
 
-عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع وسيطة CORS الخاصة بـ Hono.
+عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع برمجية وسيطة CORS الخاصة بـ Hono.
 
 ```ts
 // vite.config.ts

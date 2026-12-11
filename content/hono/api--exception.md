@@ -8,7 +8,7 @@ source: https://hono.dev/docs/api/exception
 lang: ar
 ---
 
-عند حدوث خطأ فادح (fatal error)، قد يُلقي Hono (والعديد من وسائط النظام البيئي) خطأً `HTTPException`. هذه برمجية Hono وسيطة مخصصة `Error` الذي يبسِّط [إرجاع استجابات الأخطاء](#handling-httpexceptions).
+عند حدوث خطأ فادح (fatal error)، قد يُلقي Hono (والعديد من برمجيات النظام البيئي الوسيطة) خطأً `HTTPException`. هذه برمجية Hono وسيطة مخصصة `Error` الذي يبسِّط [إرجاع استجابات الأخطاء](#handling-httpexceptions).
 
 ## Throwing HTTPExceptions (رمي HTTPExceptions)
 

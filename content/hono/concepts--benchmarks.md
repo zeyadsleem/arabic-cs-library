@@ -12,7 +12,7 @@ lang: ar
 
 ## Routers (الموجهات)
 
-قمنا بقياس سرعات مجموعة من موجِّهات JavaScript.
+قمنا بقياس سرعات مجموعة من موجّهات JavaScript.
 على سبيل المثال، `find-my-way` موجّه سريع جدًا يُستخدم داخل Fastify.
 
 - @medley/router

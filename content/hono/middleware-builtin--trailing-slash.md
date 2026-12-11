@@ -1,5 +1,5 @@
 ---
-title: "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)"
+title: "Trailing Slash Middleware (وسيط الشرطة المائلة الزائدة)"
 book: hono
 chapter: middleware-builtin
 slug: trailing-slash
@@ -8,9 +8,9 @@ source: https://hono.dev/docs/middleware/builtin/trailing-slash
 lang: ar
 ---
 
-يعالج هذا الوسيط (middleware) الشرطة المائلة الزائدة (Trailing Slash) في عنوان URL عند طلب GET.
+تعالج هذه البرمجية الوسيطة (middleware) الشرطة المائلة الزائدة (Trailing Slash) في عنوان URL عند طلب GET.
 
-`appendTrailingSlash` يعيد توجيه عنوان URL الذي أضاف إليه الشرطة المائلة اللاحقة (Trailing Slash) إذا لم يتم العثور على المحتوى. أيضًا، `trimTrailingSlash` سيزيل الشرطة المائلة الزائدة (Trailing Slash).
+`appendTrailingSlash` يعيد توجيه عنوان URL الذي أضاف إليه الشرطة المائلة الزائدة (Trailing Slash) إذا لم يتم العثور على المحتوى. أيضًا، `trimTrailingSlash` سيزيل الشرطة المائلة الزائدة (Trailing Slash).
 
 ## Import
 
@@ -52,7 +52,7 @@ app.get('/about/me', (c) => c.text('Without Trailing Slash'))
 
 ### <Badge type="info" text="optional" /> alwaysRedirect: `boolean`
 
-افتراضيًا، لا يعيد وسيط الشرطة المائلة الزائدة (trailing slash) التوجيه إلا عندما تكون حالة الاستجابة `404`. عندما `alwaysRedirect` مضبوط على `true`، تقوم الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات. هذا مفيد للمسارات الجامعة (wildcard routes) (`*`) حيث لا يعمل السلوك الافتراضي.
+افتراضيًا، لا يعيد وسيط الشرطة المائلة الزائدة (trailing slash) التوجيه إلا عندما تكون حالة الاستجابة `404`. عندما `alwaysRedirect` مضبوط على `true`، تقوم البرمجية الوسيطة بإعادة التوجيه قبل تنفيذ المعالجات. هذا مفيد للمسارات الجامعة (wildcard routes) (`*`) حيث لا يعمل السلوك الافتراضي.
 
 ```ts
 const app = new Hono()

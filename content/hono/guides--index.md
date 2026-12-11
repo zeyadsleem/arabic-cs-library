@@ -67,7 +67,7 @@ app.onError((c) => {
 })
 ```
 
-`notFound((c) => c.text('Not Found', 404))` يحافظ على نفس صيغة المعالج الواحد (single-handler). تقبل كلتا الواجهتين أيضًا مسارًا اختياريًا وعدة وسائط:
+`notFound((c) => c.text('Not Found', 404))` يحافظ على نفس صيغة المعالج الواحد (single-handler). تقبل كلتا الواجهتين أيضًا مسارًا اختياريًا وعدة برمجيات وسيطة:
 
 ```ts
 app.notFound(
@@ -87,15 +87,15 @@ app.notFound(
 - `route()` يستورد معالجات التطبيق الفرعي (sub-app)، بما في ذلك `notFound()` المعالجات. التطبيقات الفرعية الأكثر تداخلًا بعمق لها الأولوية؛ عند نفس العمق، تعمل المعالجات بترتيب التسجيل، وليس بترتيب خصوصية المسار.
 - تتطابق النطاقات (scopes) مع مسار الطلب، بغض النظر عن التطبيق الذي سجل المسار الأصلي. لا تزال معاملات الطلب تأتي من المسار الأصلي، وليس من نطاق الاحتياط (fallback scope).
 
-`notFound()` تعمل الوسيطة (middleware) لكلٍّ من الطلبات غير المتطابقة والصريحة `c.notFound()` الاستدعاءات. إذا وصلت السلسلة إلى نهايتها دون استجابة نهائية، يتم استخدام معالج الأخطاء المدمج أو معالج عدم العثور (not-found). الأخطاء المُرماة من `onError()` يتم التعامل مع الوسائط (middleware) بواسطة معالج الأخطاء المدمج (built-in error handler) بدلًا من تسربها من `app.fetch()`.
+`notFound()` تعمل البرمجية الوسيطة (middleware) لكلٍّ من الطلبات غير المتطابقة والصريحة `c.notFound()` الاستدعاءات. إذا وصلت السلسلة إلى نهايتها دون استجابة نهائية، يتم استخدام معالج الأخطاء المدمج أو معالج عدم العثور (not-found). الأخطاء المُرماة من `onError()` يتم التعامل مع البرمجيات الوسيطة (middleware) بواسطة معالج الأخطاء المدمج (built-in error handler) بدلًا من تسربها من `app.fetch()`.
 
 ## Non-Error throws go to `onError` (الأخطاء المرميّة غير Error تذهب إلى `onError`)
 
-أي قيمة من نوع غير Error تُلقى من معالج أو وسيطة، مثل سلسلة نصية أو كائن بسيط، تذهب الآن إلى `onError` مُغلّف في `Error`. القيمة الأصلية متاحة كـ `c.error.cause`، وتُستخدم سلسلة نصية مرفوعة (thrown) أيضًا كـ `c.error.message`. لم يعد ينتشر خارج `app.fetch()`.
+أي قيمة من نوع غير Error تُلقى من معالج أو برمجية وسيطة، مثل سلسلة نصية أو كائن بسيط، تذهب الآن إلى `onError` مُغلّف في `Error`. القيمة الأصلية متاحة كـ `c.error.cause`، وتُستخدم سلسلة نصية مرفوعة (thrown) أيضًا كـ `c.error.message`. لم يعد ينتشر خارج `app.fetch()`.
 
 ## `getColorEnabledAsync()` is removed (`getColorEnabledAsync()` يُزال)
 
-`getColorEnabledAsync()` من `hono/utils/color` أُزيل. استخدم `getColorEnabled()` وتمرير الارتباطات على Cloudflare Workers. الـ `logger()` تقوم الوسيطة (middleware) بهذا بنفسها، لذا لا تحتاج إلى أي تغيير.
+`getColorEnabledAsync()` من `hono/utils/color` أُزيل. استخدم `getColorEnabled()` وتمرير الارتباطات على Cloudflare Workers. الـ `logger()` تقوم البرمجية الوسيطة (middleware) بهذا بنفسها، لذا لا تحتاج إلى أي تغيير.
 
 ```ts
 // Before
@@ -207,7 +207,7 @@ toSSG(app, fs, { plugins: [{ beforeRequestHook }, defaultPlugin()] })
 
 ### Others (أخرى)
 
-- برمجيات Bearer Auth الوسيطة - `noAuthenticationHeaderMessage`, `invalidAuthenticationHeaderMessage`، و `invalidTokenMessage` أُزيلت. استخدم `noAuthenticationHeader.message`, `invalidAuthenticationHeader.message`، و `invalidToken.message` بدلاً من ذلك.
+- برمجيات Bearer Auth البرمجية الوسيطة - `noAuthenticationHeaderMessage`, `invalidAuthenticationHeaderMessage`، و `invalidTokenMessage` أُزيلت. استخدم `noAuthenticationHeader.message`, `invalidAuthenticationHeader.message`، و `invalidToken.message` بدلاً من ذلك.
 - برمجية وسيطة لخدمة الملفات الثابتة - `pathResolve` أُزيل الخيار. لم يعد يُستخدم.
 - مساعد SSG - `SSG_DISABLED_RESPONSE` أُزيل. استخدم `X_HONO_DISABLE_SSG_HEADER_KEY` بدلاً من ذلك.
 - `timingSafeEqual()` في `hono/utils/buffer` يقبل السلاسل النصية فقط. أما `hashFunction` خيار وسيطي المصادقة الأساسية (Basic Auth) ومصادقة الحامل (Bearer Auth) مُعرَّف بنوع `(input: string) => string | null | Promise<string | null>` وفقًا لذلك.

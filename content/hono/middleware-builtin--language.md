@@ -108,7 +108,7 @@ app.use(
 
 ### Progressive Locale Matching (المطابقة التدريجية للغة)
 
-عندما يكون رمز لغة مكتشف مثل `ja-JP` ليس في `supportedLanguages`، يقوم الوسيط (middleware) باقتطاع العلامات الفرعية (subtags) تدريجيًا للعثور على تطابق. على سبيل المثال، `zh-Hant-CN` سيحاول `zh-Hant`، ثم `zh`. تُفضَّل المطابقة التامة دائمًا.
+عندما يكون رمز لغة مكتشف مثل `ja-JP` ليس في `supportedLanguages`، تقوم البرمجية الوسيطة (middleware) باقتطاع العلامات الفرعية (subtags) تدريجيًا للعثور على تطابق. على سبيل المثال، `zh-Hant-CN` سيحاول `zh-Hant`، ثم `zh`. تُفضَّل المطابقة التامة دائمًا.
 
 ```ts
 app.use(
@@ -155,7 +155,7 @@ app.use(
 )
 ```
 
-لتعطيل التخزين المؤقت للكوكيز:
+لتعطيل التخزين المؤقت لملفات تعريف الارتباط:
 
 ```ts
 languageDetector({
@@ -216,7 +216,7 @@ languageDetector({
 
 - `fallbackLanguage` يجب أن يكون في `supportedLanguages` (يرفع خطأً أثناء الإعداد)
 - `lookupFromPathIndex` يجب أن يكون ≥ 0
-- التكوينات غير الصالحة تُلقي أخطاءً أثناء تهيئة (initialization) الوسيط
+- التكوينات غير الصالحة تُلقي أخطاءً أثناء تهيئة (initialization) البرمجية الوسيطة
 - تستخدم عمليات الكشف الفاشلة بصمت `fallbackLanguage`
 
 ## Common Recipes (وصفات شائعة)

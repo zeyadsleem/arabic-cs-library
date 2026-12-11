@@ -20,6 +20,9 @@ const outputDir = path.join(root, 'content', 'hono');
 const structurePath = path.join(root, 'content', 'hono-structure.json');
 const catalogPath = path.join(sourceDir, 'hono.json');
 const translationsPath = path.join(sourceDir, 'hono-translations.json');
+/** The course glossary lives outside the generated directory so the rebuild that
+ * wipes content/hono cannot drop it; it is copied in on every build. */
+const glossarySourcePath = path.join(root, 'content-src', 'hono-glossary.json');
 
 const FENCE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 /** VitePress container markers (`::: code-group`, `::: info`, closing `:::`). The
@@ -206,6 +209,10 @@ const run = () => {
     );
     chapter.sections.push({ slug: page.slug, title, order: page.order });
   }
+
+  const glossary = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+  fs.writeFileSync(path.join(outputDir, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
 
   fs.writeFileSync(structurePath, `${JSON.stringify({ chapters: structure }, null, 2)}\n`);
   console.log(`hono: ${pages.length} pages built (${arabic} Arabic, ${pages.length - arabic} still English), ${tally.done}/${tally.total} text nodes translated, ${paired} headings paired`);
