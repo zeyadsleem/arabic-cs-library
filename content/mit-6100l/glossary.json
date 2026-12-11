@@ -2786,7 +2786,7 @@
       "ar": "الأعداد ذات الفاصلة العائمة",
       "firstPage": "lecture-05--notes",
       "firstSection": "lecture 05 · notes",
-      "note": "two rows carried this term (الأعداد العشرية and الأعداد ذات الفاصلة العائمة); الأعداد العشرية names decimal numbers, so it is not this term, and the floats and floating point rows already say الفاصلة العائمة"
+      "note": "الأعداد العشرية names decimal numbers, not floating point; the floats row and the floating point row both say الفاصلة العائمة"
     },
     {
       "en": "floats",
