@@ -2613,6 +2613,10 @@
     "/book/go-tasker/part2/update-and-delete/": "quizzes/go-tasker-part2--update-and-delete.json",
     "/book/go-tasker/part2/comment-and-category-logic/": "quizzes/go-tasker-part2--comment-and-category-logic.json",
     "/book/go-tasker/part2/schema-and-api-testing/": "quizzes/go-tasker-part2--schema-and-api-testing.json",
-    "/book/go-tasker/part2/stats-and-category-repository/": "quizzes/go-tasker-part2--stats-and-category-repository.json"
+    "/book/go-tasker/part2/stats-and-category-repository/": "quizzes/go-tasker-part2--stats-and-category-repository.json",
+    "/book/go-tasker/part3/cron-module-setup/": "quizzes/go-tasker-part3--cron-module-setup.json",
+    "/book/go-tasker/part3/email-templates/": "quizzes/go-tasker-part3--email-templates.json",
+    "/book/go-tasker/part3/index/": "quizzes/go-tasker-part3--index.json",
+    "/book/go-tasker/part3/job-queue-and-workers/": "quizzes/go-tasker-part3--job-queue-and-workers.json"
   }
 }
