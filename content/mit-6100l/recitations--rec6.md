@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: recitations
 slug: rec6
 lang: ar
-title: "Recitation 6 (الجلسة التطبيقية 6: التشارك بالاسم والاستنساخ، وقوائم الفهم)"
+title: "Recitation 6 (الجلسة التطبيقية 6: الأسماء المستعارة والاستنساخ، وقوائم الفهم)"
 ---
 
 # Recitation 6 (الجلسة التطبيقية 6)
@@ -22,7 +22,7 @@ title: "Recitation 6 (الجلسة التطبيقية 6: التشارك بالا
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 12: إنشاء القوائم، والدوال ككائنات، والاختبار، وتنقيح الأخطاء (List Comprehension, Functions as Objects, Testing, Debugging)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/). ويعرض ملخّصها **Aliasing (التشارك بالاسم)** **Cloning (والاستنساخ)** في المحاضرة 11، ثم **List Comprehension (إنشاء القوائم)** **Default Parameters (والمعاملات الافتراضية)** **Testing (والاختبار)** **Debugging (وتنقيح الأخطاء)** في المحاضرة 12.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 12: إنشاء القوائم، والدوال ككائنات، والاختبار، وتنقيح الأخطاء (List Comprehension, Functions as Objects, Testing, Debugging)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/). ويعرض ملخّصها **aliasing (الأسماء المستعارة)** **Cloning (والاستنساخ)** في المحاضرة 11، ثم **List Comprehension (إنشاء القوائم)** **Default Parameters (والمعاملات الافتراضية)** **Testing (والاختبار)** **Debugging (وتنقيح الأخطاء)** في المحاضرة 12.
 
 ## Reminders (تذكيرات)
 
@@ -31,13 +31,13 @@ title: "Recitation 6 (الجلسة التطبيقية 6: التشارك بالا
 - مسابقة MQ6 الاثنين المقبل 10/24.
 - التسليم المرحلي في منتصف مجموعة المسائل PS3 مستحقّ الأربعاء المقبل 10/26.
 
-## Lecture 11: aliasing and cloning (المحاضرة 11: التشارك بالاسم والاستنساخ)
+## Lecture 11: aliasing and cloning (المحاضرة 11: الأسماء المستعارة والاستنساخ)
 
-### Cloning (التشارك بالاسم (Aliasing) والاستنساخ)
+### Cloning (الأسماء المستعارة (Aliasing) والاستنساخ)
 
 - يمكن تغيير الكائنات القابلة للتغيير بعد إنشائها.
 - ما أنواع البيانات القابلة للتغيير التي نعرفها حتى الآن؟ القوائم.
-- **Aliasing (التشارك بالاسم)**: عندما يشير اسما متغيّرين إلى الكائن نفسه.
+- **aliasing (الأسماء المستعارة)**: عندما يشير اسما متغيّرين إلى الكائن نفسه.
 - **Cloning (الاستنساخ)**: إنشاء نسخة من كائن (وهو عادةً الخيار الآمن).
 
 **المثال 1:** هنا لا نغيّر فعليًا نسخةَ `word`. لماذا؟ لأنّ السلاسل النصية غير قابلة للتغيير.
@@ -73,7 +73,7 @@ print(a)  # [1,2,3,4,5]
 
 ### How do I avoid mutability problems? (كيف أتفادى مشكلات قابلية التغيير؟)
 
-- **clones (اصنع نسخًا)**.
+- **clones (النسخ)**.
 
 ```python
 List_copy = list[:]
@@ -83,7 +83,7 @@ List_copy = copy.copy(list)
 
 ### Shallow copy vs deep copy (النسخ السطحي مقابل النسخ العميق)
 
-- **shallow copy (النسخ السطحي)** ينشئ بنية بيانات جديدة لكنّ العناصر الفعلية مشتركة — أي نسخ من المستوى الأوّل فقط.
+- **shallow copy (نسخة سطحية)** ينشئ بنية بيانات جديدة لكنّ العناصر الفعلية مشتركة — أي نسخ من المستوى الأوّل فقط.
 
 ```python
 copy.copy(example_list)  # this is a shallow copy
@@ -158,7 +158,7 @@ print(multiply(3,4))  # outputs 12
 
 - الاختبار **Black box testing (الصندوق الأسود)**: يُصمَّم دون النظر في الشيفرة، ويتجنّب تحيّز المنفّذ، ويمكن إعادة استخدامه إذا تغيّر التنفيذ.
 - الاختبار **Glass box testing (الصندوق الزجاجي)**: استخدم الشيفرة لتوجيه تصميم حالات الاختبار.
-- تذكّر باختبار **edge cases (الحالات الحديّة)**.
+- تذكّر باختبار **edge cases (حالات حدّية)**.
 
 ### Debugging (تنقيح الأخطاء)
 
