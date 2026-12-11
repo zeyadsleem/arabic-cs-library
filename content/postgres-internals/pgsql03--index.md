@@ -43,7 +43,7 @@ testdb=# SELECT id, data FROM tbl_a WHERE id < 300 ORDER BY data;
 
 ويوضّح الشكل 3.2(ب) شجرة التحليل للاستعلام الموضّح في الشكل 3.2(أ).
 
-** ** SelectStmt
+**SelectStmt**
 
 ```
 typedef struct SelectStmt
@@ -115,7 +115,7 @@ typedef struct SelectStmt
 
 وجذر شجرة الاستعلام هو بنية `Query` المعرَّفة في [parsenodes.h](https://github.com/postgres/postgres/blob/master/src/include/nodes/parsenodes.h). وتحتوي هذه البنية على بيانات وصفية للاستعلام &mdash; مثل نوع الأمر (SELECT وINSERT وغيرهما) &mdash; وعلى عدة أوراق. وتشكّل كل ورقة قائمة أو شجرة تحمل بيانات لعبارة محددة.
 
-** ** Query
+**Query**
 
 ```python
 /*
@@ -322,7 +322,7 @@ sampledb=# SELECT * FROM employees_list;
 
 #### Figure 3.4. An example of the rewriter stage. (الشكل 3.4. مثال على مرحلة إعادة الكتابة.)
 
-** معلومة
+**معلومة**
 
 ولأن PostgreSQL ينفّذ طرق العرض باستخدام هذه الآلية، لم تكن قابلة للتحديث قبل الإصدار 9.2 (عام 2012). ورغم أن طرق العرض القابلة للتحديث أُدخلت في الإصدار 9.3 (عام 2013)، فلا تزال هناك عدة قيود. لمزيد من التفاصيل، راجع [التوثيق الرسمي](https://www.postgresql.org/docs/current/static/sql-createview.html#SQL-CREATEVIEW-UPDATABLE-VIEWS).
 
@@ -332,7 +332,7 @@ sampledb=# SELECT * FROM employees_list;
 
 ويعتمد مخطِّط PostgreSQL على **التحسين القائم على الكلفة** المحض؛ فهو لا يدعم التحسين القائم على القواعد ولا التلميحات. وبوصفه أكثر النظام الفرعي تعقيدًا في PostgreSQL، تُقدَّم نظرة عامة مفصلة على المخطِّط في الأقسام اللاحقة من هذا الفصل.
 
-** pg_hint_plan وpg_plan_advice
+**pg_hint_plan وpg_plan_advice**
 
 قبل الإصدار 19، لم يكن PostgreSQL يدعم أصليًا تلميحات المخطِّط في SQL الأساسية، ما جعل إضافة [pg_hint_plan](https://github.com/ossc-db/pg_hint_plan) الخيار الأساسي للمطوّرين.
 
@@ -500,7 +500,7 @@ testdb=# EXPLAIN SELECT * FROM tbl WHERE id <= 8000;
 
 ولاحظ أن هذا النوع من عوامل التصفية يُطبَّق بعد قراءة جميع الصفوف من الجدول؛ فهو لا يقلّل نطاق الصفحات الممسوحة على القرص.
 
-** معلومة
+**معلومة**
 
 كما يظهر في تقدير كلفة التشغيل، يفترض PostgreSQL أنه يجب قراءة جميع الصفحات من التخزين. ولا يأخذ المحسِّن في الاعتبار ما إذا كانت الصفحات الممسوحة مقيمة حاليًا في المخازن المؤقتة المشتركة.
 
@@ -546,7 +546,7 @@ $$ \begin{align} \text{'start-up cost'} = \{\mathrm{ceil}(\log_2(10000)) + (1 + 
 
 $$ \begin{align*} \text{'run cost'} &= (\text{'index cpu cost'} + \text{'table cpu cost'}) + (\text{'index IO cost'} + \text{'table IO cost'}). \end{align*} $$
 
-** معلومة
+**معلومة**
 
 إذا طُبِّق [المسح بالفهرس فقط](https://www.postgresql.org/docs/current/static/indexes-index-only-scans.html) (الموصوف في القسم 7.2)، فلا تُقدَّر $\text{'table cpu cost'}$ و$\text{'table IO cost'}$.
 
@@ -561,9 +561,9 @@ $$ \begin{align*} \text{'index cpu cost'} &= \text{Selectivity} \times N_{\text{
 - $\text{Selectivity}$ هي النسبة المقدَّرة لنطاق بحث الفهرس الذي يحقّق عبارة WHERE (قيمة عشرية بين $0$ و$1$). و$(\text{Selectivity} \times N_{\text{tuple}})$ تمثّل عدد صفوف الجدول الواجب قراءتها.
 - $(\text{Selectivity} \times N_{\text{index,page}})$ تمثّل عدد صفحات الفهرس الواجب قراءتها.
 
-وتُوصف الانتقائية (Selectivity) بالتفصيل في ** التالي.
+وتُوصف الانتقائية (Selectivity) بالتفصيل في التالي.
 
-** الانتقائية (Selectivity)
+**الانتقائية (Selectivity)**
 
 تُقدَّر انتقائية مُسندات الاستعلام باستخدام إما **القيم الأكثر شيوعًا (MCV)** وإما **حدود المدرج التكراري (histogram_bounds)**، وكلاهما مخزَّن كإحصاءات في [pg_stats](https://www.postgresql.org/docs/current/static/view-pg-stats.html).
 
@@ -581,7 +581,7 @@ $$ \begin{align*} \text{'index cpu cost'} &= \text{Selectivity} \times N_{\text{
 - **country:** اسم البلد.
 - **continent:** القارة التي ينتمي إليها البلد.
 
-** ** countries
+**countries**
 
 ```
   1
@@ -1178,7 +1178,7 @@ $$ \begin{align*} \text{min_IO_cost} = 1 \times \text{random_page_cost} + (\math
 
 $$ \begin{align} \text{min_IO_cost} = 1 \times 4.0 + (\mathrm{ceil}(0.024 \times 45)) - 1) \times 1.0 = 5.0 \tag{3-11} \end{align} $$
 
-تُناقَش $\text{indexCorrelation}$ بالتفصيل في ** التالي. وفي هذا المثال، الارتباط هو:
+تُناقَش $\text{indexCorrelation}$ بالتفصيل في التالي. وفي هذا المثال، الارتباط هو:
 
 $$ \begin{align} \text{indexCorrelation} = 1.0 \tag{3-12} \end{align} $$
 
@@ -1190,7 +1190,7 @@ $$ \begin{align} \text{'table IO cost'} = 180.0 + 1.0^2 \times (5.0 - 180.0) = 5
 
 $$ \begin{align} \text{'run cost'} = (1.8 + 2.4) + (4.0 + 5.0) = 13.2 \tag{3-14} \end{align} $$
 
-** ارتباط الفهرس (Index Correlation)
+**ارتباط الفهرس (Index Correlation)**
 
 ارتباط الفهرس (index correlation) هو الارتباط الإحصائي بين ترتيب الصفوف الفيزيائي والترتيب المنطقي لقيم العمود (كما هو معرَّف في التوثيق الرسمي). وتتراوح هذه القيمة بين $-1$ و$+1$.
 
@@ -1302,7 +1302,7 @@ testdb=# EXPLAIN SELECT id, data FROM tbl WHERE data <= 240;
 
 ويعرض السطر 5 شرط الفهرس **Index Cond:** $(\text{data} <= 240)$. وهذا رسميًا *مُسند وصول* (access predicate)، يحدّد شرطي البدء والتوقف لمسح الفهرس.
 
-** seq_page_cost وrandom_page_cost
+**seq_page_cost وrandom_page_cost**
 
 القيمتان الافتراضيتان لـ [seq_page_cost](https://www.postgresql.org/docs/current/static/runtime-config-query.html#GUC-SEQ-PAGE-COST) و[random_page_cost](https://www.postgresql.org/docs/current/static/runtime-config-query.html#GUC-RANDOM-PAGE-COST) هما $1.0$ و$4.0$ على التوالي.
 
@@ -1419,7 +1419,7 @@ Table "public.residents"
 
 ويتوفر ملف `residents.csv` هنا:
 
-** ** residents.csv
+**residents.csv**
 
 ```bash
 $ cat residents.csv
@@ -1658,7 +1658,7 @@ testdb-# 	 	  SELECT * FROM residents WHERE age = 'under18' AND license = 'gold'
 
 أما القيمة المقدَّرة $1$ لحاملي رخصتي «standard» و«gold» ضمن فئة under18 فمن المرجّح أنها نتيجة تقريب أو منطق تنعيم، لكنها تمثّل تحسنًا كبيرًا مقارنةً بافتراض الاستقلال.
 
-** حدود الإحصاءات الموسَّعة
+**حدود الإحصاءات الموسَّعة**
 
 يمكن ضبط الإحصاءات الموسَّعة في PostgreSQL للأعمدة ضمن **جدول واحد** فقط. ولا يمكن تطبيق هذه الميزة على عمليات الربط التي تشمل عدة جداول.
 
@@ -1678,7 +1678,7 @@ testdb-# 	 	  SELECT * FROM residents WHERE age = 'under18' AND license = 'gold'
 
 وأكثر بنية بيانات أساسية لمسارات الوصول هي بنية `Path` المعرَّفة في [pathnodes.h](https://github.com/postgres/postgres/blob/master/src/include/nodes/pathnodes.h)، وهي تقابل المسح التسلسلي. وجميع مسارات الوصول الأخرى امتدادات أو تنويعات على هذه البنية الأساسية.
 
-** ** Path
+**Path**
 
 ```
 typedef struct PathKey
@@ -1747,7 +1747,7 @@ typedef struct Path
 
 لإدارة هذه الخطوات، يحتفظ المخطِّط داخليًا ببنية `PlannerInfo`، التي تحمل شجرة الاستعلام وبيانات وصفية عن العلاقات المعنية ومسارات الوصول المرشَّحة.
 
-** ** PlannerInfo
+**PlannerInfo**
 
 ```javascript
 /*----------
@@ -2182,7 +2182,7 @@ struct PlannerInfo
 
 1. **إنشاء بنية RelOptInfo:** تُنشأ بنية `RelOptInfo` بواسطة الدالة make_one_rel() وتُخزَّن في *simple_rel_array* ضمن بنية `PlannerInfo` (انظر الشكل 3.10). وفي حالتها الأولية، تحمل RelOptInfo العضو *baserestrictinfo* &mdash; الذي يحتوي على عبارات WHERE في الاستعلام &mdash; والعضو *indexlist*، الذي يخزّن البيانات الوصفية لأي فهارس مرتبطة بالجدول الهدف.
 
-** ** RelOptInfo
+**RelOptInfo**
 
 ```python
 typedef enum RelOptKind
@@ -2460,7 +2460,7 @@ testdb=# SELECT * FROM tbl_1 WHERE id < 300 ORDER BY data;
 - (5) **إنشاء RelOptInfo جديدة للفرز:** تُنشأ بنية RelOptInfo جديدة خصيصًا لمعالجة إجراء ORDER BY. ولاحظ أن هذه البنية الجديدة لا تحتوي على baserestrictinfo (معلومات عبارة WHERE).
 - (6) **إنشاء SortPath وربطه:** تُنشأ بنية `SortPath` وتُضاف إلى RelOptInfo الجديدة. ويتكوّن SortPath من مكوّنين رئيسيين: المسار نفسه (الذي يخزّن البيانات الوصفية لعملية الفرز) ومسار فرعي (يشير إلى مسار الوصول الأساسي الأقل كلفة).
 
-** ** SortPath
+**SortPath**
 
 ```
 typedef struct SortPath
@@ -2509,7 +2509,7 @@ testdb=# SELECT * FROM tbl_2 WHERE id < 240;
 - (4) **إنشاء أول IndexPath وتقييمه:** يعالج المخطِّط الفهارس في indexlist تسلسليًا. أولًا، ينشئ `IndexPath` الخاص بـ tbl_2_pkey. ولأن tbl_2_pkey معرَّف على العمود ‘id’ وتصفّي عبارة WHERE بواسطة العمود نفسه، تُخزَّن العبارة في حقل indexclauses في IndexPath. ثم تقيّم الدالة add_path() هذا المسار. وإذا كانت كلفته الإجمالية أقل من مسار المسح التسلسلي القائم، فإنه يُدرَج في بداية pathlist.
 - (5) **إنشاء مسارات IndexPath اللاحقة وتقييمها:** بعد ذلك، يُنشأ IndexPath الخاص بـ tbl_2_data_idx. غير أنه لأن الاستعلام لا يحتوي على عامل تصفية متعلق بالعمود ‘data’، يبقى indexclauses في هذا المسار بالقيمة NULL. وتُقدَّر الكلفة، ويُمرَّر المسار إلى add_path().
 
-** ** IndexPath
+**IndexPath**
 
 ```python
 typedef struct IndexPath
@@ -2675,7 +2675,7 @@ struct IndexOptInfo
 - (6) **إنشاء بنية RelOptInfo جديدة:** تُهيَّأ بنية RelOptInfo جديدة لإتمام عملية الاختيار.
 - (7) **اختيار المسار الأقل كلفة وتخزينه:** في هذا المثال، يُختار مسح الفهرس باستخدام tbl_2_pkey بوصفه المسار الأقل كلفة. وبناءً على ذلك، يُضاف هذا المسار إلى pathlist في RelOptInfo الجديدة بوصفه الخطة المثلى.
 
-** ملاحظة
+**ملاحظة**
 
 لا تضيف الدالة add_path() بالضرورة كل مسار تستقبله. فقد تُهمل مسارًا جديدًا إذا كان أغلى بكثير من مسار قائم له ترتيب فرز (pathkeys) مماثل أو أفضل. ونظرًا لتعقيد منطق التقليم هذا، راجع تعليقات الشيفرة المصدرية الخاصة بالدالة add_path() لمزيد من التفاصيل.
 
@@ -2690,7 +2690,7 @@ struct IndexOptInfo
 - **relationOids** يخزّن معرّفات OIDs للجداول المرتبطة بالاستعلام.
 - **plantree** يخزّن شجرة الخطة الفعلية، وهي تتكوّن من عقد خطط متنوعة.
 
-** ** PlannedStmt
+**PlannedStmt**
 
 ```python
 typedef struct PlannedStmt
@@ -2803,7 +2803,7 @@ typedef struct PlannedStmt
 - **qual** قائمة بشروط التأهيل (عوامل التصفية) الواجب تطبيقها.
 - **lefttree** و**righttree** مؤشّران إلى العقد الفرعية، ما يتيح البنية الهرمية للشجرة.
 
-** ** PlanNode
+**PlanNode**
 ```python
 /* ----------------
  *		Plan node
@@ -2886,7 +2886,7 @@ typedef struct Plan
 } Plan;
 ```
 
-** ** ScanNode
+**ScanNode**
 
 ```
 /*
@@ -2927,7 +2927,7 @@ typedef struct SeqScan
 
 في هذا المثال، تُسنَد عقدة `SortNode` إلى حقل plantree في بنية PlannedStmt، وتُسنَد عقدة `SeqScanNode` إلى lefttree في عقدة Sort. وتظهر هذه البنية في الشكل 3.15(أ).
 
-** ** SortNode
+**SortNode**
 ```
 /* ----------------
  *		sort node
@@ -2963,7 +2963,7 @@ typedef struct Sort
 
 وكما هو موضّح في الشكل 3.14، فإن المسار الأقل كلفة هو مسار مسح الفهرس؛ ولذلك تتكوّن شجرة الخطة الناتجة من `IndexScanNode` وحده. ويظهر ذلك في الشكل 3.15(ب).
 
-** ** IndexScanNode
+**IndexScanNode**
 ```python
 /* ----------------
  *		index scan node
@@ -3294,7 +3294,7 @@ print("Var_samp=", V/(N-1))
 print("Var_pop=", V/N)
 ```
 
-** إعادة كتابة طريقة المرورين إلى طريقة المرور الواحد
+**إعادة كتابة طريقة المرورين إلى طريقة المرور الواحد**
 
 $$ \begin{align*} V_{n} &= \sum_{i=1}^{n} (x_{i} - A_{n})^{2} = \sum_{i=1}^{n} (x_{i}^{2} - 2 A_{n} x_{i} + (A_{n})^{2}) = \sum_{i=1}^{n} x_{i}^{2} - 2 A_{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} (A_{n})^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} \left( \frac{S_{n}}{n} \right)^{2} = \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} S_{n} + n \cdot \left( \frac{S_{n}}{n} \right)^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - \frac{2}{n} (S_{n})^{2} + \frac{1}{n} (S_{n})^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - \frac{1}{n} (S_{n})^{2} \end{align*} $$
 
@@ -3488,7 +3488,7 @@ FOR KEY SHARE OF x;
 
 وإذا لم تكن هذه المصطلحات مألوفة لديك، فراجع المراجع التالية:
 
-** مراجع
+**مراجع**
 
 1. Abraham Silberschatz, Henry F. Korth, and S. Sudarshan, «[Database System Concepts](https://www.amazon.com/dp/0073523321)»، McGraw-Hill Education، ISBN-13: 978-0073523323
 2. Thomas M. Connolly, and Carolyn E. Begg, «[Database Systems](https://www.amazon.com/dp/0321523067)»، Pearson، ISBN-13: 978-0321523068
@@ -3544,7 +3544,7 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b as b WHERE a.id = b.id;
 
 وعندما يكون عدد جداول الربط صغيرًا نسبيًا (أقل من 12 عادةً)، يستخدم المخطِّط البرمجة الديناميكية لتحديد الخطة المثلى.
 
-** محسِّن الاستعلام الجيني (GQO)
+**محسِّن الاستعلام الجيني (GQO)**
 
 عند تنفيذ استعلام يربط جداول كثيرة، يُستغرَق وقت هائل لتحسين خطة الاستعلام. ولمعالجة هذه الحالة، ينفّذ PostgreSQL [محسِّن الاستعلام الجيني (GQO)](http://www.postgresql.org/docs/current/static/geqo.html).
 

@@ -108,7 +108,7 @@ wal_level = replica
 - موضع LSN الذي أعادت فيه عملية startup تنفيذ أحدث بيانات WAL.
 - الطابع الزمني لإرسال الاستجابة.
 
-** ** XLogWalRcvSendReply
+**XLogWalRcvSendReply**
 
 ```
 XLogWalRcvSendReply(void)@src/backend/replication/walreceiver.c
@@ -142,7 +142,7 @@ testdb=# SELECT application_name AS host,
 (2 rows)
 ```
 
-** معلومات
+**معلومات**
 
 تُضبط فترة نَبْضة القلب بالمعلمة [wal_receiver_status_interval](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-WAL-RECEIVER-STATUS-INTERVAL) (الافتراضي: 10 ثوانٍ).
 
@@ -274,7 +274,7 @@ DETAIL:  User query might have needed to see row versions that must be removed.
 - **انتفاخ الجداول والفهارس**: يحول الاحتفاظ بالصفوف القديمة المرئية للخادم الاحتياطي دون تنفيذ vacuum، ما يزيد انتفاخ الجداول والفهارس على الخادم الأساسي.
 - **مشكلات تراكم WAL:** قد يؤدي تراكم بيانات إضافية من أجل اتساق الخادم الاحتياطي إلى زيادة استهلاك WAL.
 
-** pg_stat_database_conflicts
+**pg_stat_database_conflicts**
 
 يؤدي الاستعلام عن العرض [pg_stat_database_conflicts](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-DATABASE-CONFLICTS-VIEW) على خادم احتياطي إلى عرض أسباب التعارضات وعددها:
 
@@ -294,7 +294,7 @@ confl_deadlock           | 0
 confl_active_logicalslot | 0
 ```
 
-** معلومات تاريخية
+**معلومات تاريخية**
 
 حتى الإصدار 15، كانت المعلمة [vacuum_defer_cleanup_age](https://www.postgresql.org/docs/14/runtime-config-replication.html#GUC-VACUUM-DEFER-CLEANUP-AGE) تدعم تأخير حذف الصفوف الميتة. وإذا ضُبطت على عدد موجب، أخّرت عمليات vacuum حذف الصفوف الميتة لعدد المعاملات المحدد.
 
@@ -485,7 +485,7 @@ SELECT application_name AS host,
 1. ضمان عمل النسخ المتماثل المتدفّق دون فقدان قطع WAL المطلوبة: تتتبّع فتحات النسخ قطع WAL المطلوبة وتمنع إزالتها. وفي المقابل، عند استخدام wal_keep_size وحدها، قد يحذف PostgreSQL قطعًا ضرورية إذا لم تقرأها خوادم النسخ الاحتياطي لفترة طويلة.
 2. الاحتفاظ بالحد الأدنى الضروري فقط من قطع WAL: مع فتحات النسخ، يحتفظ الدليل pg_wal بقطع WAL المطلوبة فقط ويحذف غير الضرورية. وبالعكس، تحتفظ wal_keep_size بكمية ثابتة من قطع WAL بصرف النظر عن الحاجة الفعلية.
 
-** max_slot_wal_keep_size
+**max_slot_wal_keep_size**
 
 بما أن فتحات النسخ قد تحتفظ بقطع WAL إلى أجل غير مسمى، فقد تمتلئ مساحة التخزين في أسوأ الحالات، ما قد يؤدي إلى ذعر في نظام التشغيل.
 
@@ -525,7 +525,7 @@ SELECT application_name AS host,
 
 تُعرَّف فتحات النسخ بالبنية `ReplicationSlot` في [slot.h](https://github.com/postgres/postgres/blob/master/src/include/replication/slot.h).
 
-** ** ReplicationSlot
+**ReplicationSlot**
 
 ```python
 /*
@@ -629,7 +629,7 @@ typedef struct ReplicationSlotCtlData
 
 ويُحفظ العنصر ReplicationSlotPersistentData data بانتظام في الدليل pg_replslot.
 
-** ** ReplicationSlotPersistentData
+**ReplicationSlotPersistentData**
 
 ```python
 /*

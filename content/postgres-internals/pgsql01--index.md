@@ -32,7 +32,7 @@ sampledb=# SELECT relname, oid FROM pg_class WHERE relname = 'sampletbl';
 (1 row)
 ```
 
-** معلومات تاريخية
+**معلومات تاريخية**
 
 حتى الإصدار 11 من PostgreSQL (عام 2018)، كانت قاعدة البيانات قادرة على إسناد معرّف كائن (OID) فريد تلقائيًا إلى كل صف (row) في جداول المستخدمين، تمامًا كما تفعل مع الجداول والفهارس.
 
@@ -133,7 +133,7 @@ testdb=# SELECT oid, * FROM tbl;
 | pg_xact/ (الإصدارات 10 أو أحدث) | دليل فرعي يحتوي على بيانات حالة التزام المعاملات. أُعيدت تسميته من *pg_clog* في الإصدار 10. وسيُوصف CLOG في القسم 5.4. |
 | pg_xlog/ (الإصدارات 9.6 أو أقدم) | دليل فرعي يحتوي على ملفات مقاطع سجل ما قبل الكتابة (WAL). أُعيدت تسميته إلى *pg_wal* في الإصدار 10. |
 
-** معلومات تاريخية
+**معلومات تاريخية**
 
 في الإصدار 10 (عام 2017)، أُعيدت تسمية الدليلين الفرعيين *pg_xlog* و*pg_clog* إلى *pg_wal* و*pg_xact* على التوالي.
 
@@ -184,7 +184,7 @@ sampledb=# SELECT relname, oid, relfilenode FROM pg_class WHERE relname = 'sampl
 (1 row)
 ```
 
-** معلومة
+**معلومة**
 
 في الإصدارات 9.0 أو أحدث، تكون الدالة المدمجة [pg_relation_filepath()](https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-DBLOCATION) مفيدة بشكل خاص؛ فهي تُعيد مسار الملف النسبي للعلاقة (relation) المرتبطة بمعرّف OID أو باسم محدَّد.
 
@@ -205,7 +205,7 @@ $ ls -la -h base/16384/19427*
 -rw------- 1 postgres postgres  45M  Apr  21 11:20 data/base/16384/19427.1
 ```
 
-** معلومة
+**معلومة**
 
 يمكن تغيير الحد الأقصى لحجم ملف الجداول والفهارس باستخدام خيار التهيئة «&ndash;with-segsize» عند بناء PostgreSQL من المصدر.
 
@@ -400,7 +400,7 @@ toast_index_oid | 16412
 index_path      | base/16384/16412
 ```
 
-** ضغط الصفوف
+**ضغط الصفوف**
 
 لتوضيح آلية TOAST، يمنع هذا المثال ضغط البيانات عبر تعديل معاملات التخزين باستخدام الأمر ALTER TABLE.
 
@@ -502,7 +502,7 @@ testdb=# SELECT chunk_id, chunk_seq, chunk_data FROM pg_toast.pg_toast_16406;
 
 تُوصف الآلية المحددة التي يستخدمها المنفِّذ (executor) للوصول إلى الجداول في القسم 3.4.1.
 
-** معلومة
+**معلومة**
 
 يدعم PostgreSQL أيضًا المسح بواسطة TID (TID-Scan)، و[المسح بخرائط البتات](https://wiki.postgresql.org/wiki/Bitmap_Indexes) (Bitmap-Scan)، والمسح بالفهرس فقط (Index-Only-Scan).
 
