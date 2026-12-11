@@ -2720,6 +2720,9 @@
     "/book/learn-ocaml/frontmatter/index/": "quizzes/learn-ocaml-frontmatter--index.json",
     "/book/learn-ocaml/preface/index/": "quizzes/learn-ocaml-preface--index.json",
     "/book/patterns-dev/vanilla/view-transitions/": "quizzes/patterns-dev-vanilla--view-transitions.json",
-    "/book/hono/concepts/developer-experience/": "quizzes/hono-concepts--developer-experience.json"
+    "/book/hono/concepts/developer-experience/": "quizzes/hono-concepts--developer-experience.json",
+    "/book/dive-into-systems/c0-introduction/index/": "quizzes/dive-into-systems-c0-introduction--index.json",
+    "/book/dive-into-systems/c10-asm-takeaways/index/": "quizzes/dive-into-systems-c10-asm-takeaways--index.json",
+    "/book/dive-into-systems/c6-asm-intro/index/": "quizzes/dive-into-systems-c6-asm-intro--index.json"
   }
 }
