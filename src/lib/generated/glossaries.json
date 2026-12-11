@@ -15283,31 +15283,31 @@
         "en": "arrays",
         "ar": "مصفوفات",
         "firstPage": "data--index",
-        "firstSection": "Arrays"
+        "firstSection": "Constructors and composite literals"
       },
       {
         "en": "blank identifier",
         "ar": "معرِّف فارغ",
-        "firstPage": "the-blank-identifier--index",
-        "firstSection": "The blank identifier in multiple assignment"
+        "firstPage": "control-structures--index",
+        "firstSection": "for"
       },
       {
         "en": "channels",
         "ar": "قنوات",
-        "firstPage": "concurrency--index",
-        "firstSection": "Channels"
+        "firstPage": "data--index",
+        "firstSection": "Allocation with make"
       },
       {
         "en": "channels of channels",
         "ar": "قنوات القنوات",
-        "firstPage": "concurrency--index",
-        "firstSection": "Channels of channels"
+        "firstPage": "data--index",
+        "firstSection": "Allocation with make"
       },
       {
         "en": "constants",
         "ar": "ثوابت",
-        "firstPage": "initialization--index",
-        "firstSection": "Constants"
+        "firstPage": "control-structures--index",
+        "firstSection": "switch"
       },
       {
         "en": "constructors and composite literals",
@@ -15324,8 +15324,8 @@
       {
         "en": "generality",
         "ar": "عمومية",
-        "firstPage": "interfaces-and-types--index",
-        "firstSection": "Generality"
+        "firstPage": "control-structures--index",
+        "firstSection": "switch"
       },
       {
         "en": "getters",
@@ -15354,8 +15354,8 @@
       {
         "en": "interfaces",
         "ar": "واجهات",
-        "firstPage": "interfaces-and-types--index",
-        "firstSection": "Interfaces"
+        "firstPage": "names--index",
+        "firstSection": "Interface names"
       },
       {
         "en": "interfaces and methods",
@@ -15373,7 +15373,7 @@
         "en": "maps",
         "ar": "خرائط",
         "firstPage": "data--index",
-        "firstSection": "Maps"
+        "firstSection": "Constructors and composite literals"
       },
       {
         "en": "multiple return values",
@@ -15396,14 +15396,14 @@
       {
         "en": "parallelization",
         "ar": "توازي",
-        "firstPage": "concurrency--index",
-        "firstSection": "Parallelization"
+        "firstPage": "control-structures--index",
+        "firstSection": "for"
       },
       {
         "en": "pointers vs. values",
         "ar": "مؤشرات مقابل قيم",
-        "firstPage": "methods--index",
-        "firstSection": "Pointers vs. Values"
+        "firstPage": "data--index",
+        "firstSection": "Printing"
       },
       {
         "en": "printing",
@@ -15420,8 +15420,8 @@
       {
         "en": "slices",
         "ar": "شرائح",
-        "firstPage": "data--index",
-        "firstSection": "Slices"
+        "firstPage": "control-structures--index",
+        "firstSection": "switch"
       },
       {
         "en": "two-dimensional slices",
@@ -15433,19 +15433,19 @@
         "en": "type switch",
         "ar": "مبدِّل الأنواع",
         "firstPage": "control-structures--index",
-        "firstSection": "if"
+        "firstSection": "Type switch"
       },
       {
         "en": "unused imports and variables",
         "ar": "استيرادات ومتغيّرات غير مستعملة",
         "firstPage": "the-blank-identifier--index",
-        "firstSection": "The blank identifier in multiple assignment"
+        "firstSection": "Unused imports and variables"
       },
       {
         "en": "variables",
         "ar": "متغيّرات",
-        "firstPage": "initialization--index",
-        "firstSection": "Variables"
+        "firstPage": "control-structures--index",
+        "firstSection": "for"
       }
     ]
   },
