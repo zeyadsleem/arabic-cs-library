@@ -1,0 +1,163 @@
+{
+  "course": "hello-algo",
+  "source": "Hello Algo",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "adaptive search",
+      "ar": "بحث تكيّفي",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "binary search",
+      "ar": "بحث ثنائي",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "breadth-first search",
+      "ar": "بحث بالعرض أولاً",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "brute-force search",
+      "ar": "بحث بالقوة الغاشمة",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "closed interval",
+      "ar": "مجال مغلق",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "depth-first search",
+      "ar": "بحث بالعمق أولاً",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "divide and conquer",
+      "ar": "تقسيم وتغلب",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "duplicate elements",
+      "ar": "عناصر مكررة",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "floating-point",
+      "ar": "فاصلة عائمة",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "chapter_searching--replace_linear_by_hashing",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "hash-based search",
+      "ar": "بحث قائم على التجزئة",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "insertion point",
+      "ar": "نقطة إدراج",
+      "firstPage": "chapter_searching--binary_search_insertion",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "key-value pair",
+      "ar": "زوج مفتاح وقيمة",
+      "firstPage": "chapter_searching--replace_linear_by_hashing",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "left boundary",
+      "ar": "حد أيسر",
+      "firstPage": "chapter_searching--binary_search_edge",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "linear search",
+      "ar": "بحث خطي",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "linked list",
+      "ar": "قائمة مترابطة",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "lookup algorithms",
+      "ar": "خوارزميات الاسترجاع",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "range queries",
+      "ar": "استعلامات النطاق",
+      "firstPage": "chapter_searching--summary",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "search interval",
+      "ar": "مجال بحث",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "searching algorithms",
+      "ar": "خوارزميات البحث",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "sorted array",
+      "ar": "مصفوفة مرتّبة",
+      "firstPage": "chapter_searching--binary_search_insertion",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "space complexity",
+      "ar": "تعقيد مكاني",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "time complexity",
+      "ar": "تعقيد زمني",
+      "firstPage": "chapter_searching--binary_search",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "time-space trade-off",
+      "ar": "مقايضة زمنية-مكانية",
+      "firstPage": "chapter_searching--replace_linear_by_hashing",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "tree search",
+      "ar": "بحث بالشجرة",
+      "firstPage": "chapter_searching--searching_algorithm_revisited",
+      "firstSection": "10.5"
+    }
+  ]
+}

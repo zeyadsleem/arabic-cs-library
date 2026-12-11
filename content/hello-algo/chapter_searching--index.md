@@ -1,5 +1,5 @@
 ---
-title: "البحث"
+title: "Searching (البحث)"
 book: hello-algo
 chapter: chapter_searching
 slug: index
