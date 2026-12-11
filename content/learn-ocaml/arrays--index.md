@@ -960,10 +960,12 @@ $$\begin{cases} (blit_bits x i n v j)k = xi + k-j if j \le k < j + n \\ vk other
 ```ocaml
   module Bitset : Set.S type elt = int
 ```
+{#x15-152012r2}
+
 
 #### Ropes
 
-{#x15-152012r2} **4.14**أضف إلى الدالّية المحدِّدة الوسائط `Make` دالة تتيح التكرار على جميع أوراق حبل بترتيب داخلي (infix):
+{#x15-153001r14} **4.14**أضف إلى الدالّية المحدِّدة الوسائط `Make` دالة تتيح التكرار على جميع أوراق حبل بترتيب داخلي (infix):
 
 `iter_leaves:(S.t->int->int->unit)->t->unit`
 

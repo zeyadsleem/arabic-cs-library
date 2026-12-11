@@ -1047,6 +1047,8 @@ $T$	A function mapping $\mathbb{N}$ to $\mathbb{N}$ that corresponds to a time b
 $c$	A positive number (often an unspecified constant; e.g.,  $T(n)=O(n)$ corresponds to the existence of $c$ s.t. $T(n) \leq c \cdot n$ every $n>0$). We sometimes use $a,b$ in a similar way.
 $\Sigma$	Finite set (often used as the _alphabet_ for a set of strings).
 ```
+{#notationtable}
+
 
 
 

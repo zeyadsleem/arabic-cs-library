@@ -44,7 +44,12 @@ const readAnchors = () => {
     const html = fs.readFileSync(path.join(unpackDir, name), 'utf8');
     for (const match of html.matchAll(/<a id='(x\d+-\d+[a-z]?\d*)'><\/a>/g)) {
       const tail = html.slice(match.index, match.index + 400);
-      const exercise = tail.match(/ecbx-1095'>(\d+\.\d+)/);
+      const numbered = tail.match(/ecbx-1095'>(\d+\.\d+)/);
+      // A listing carries its own label, and the next exercise's number follows
+      // a few characters later. The exercise anchor is the one whose own
+      // paragraph carries the number, so a `</pre>` between the anchor and the
+      // number means this anchor belongs to the listing, not to the exercise.
+      const exercise = numbered && !tail.slice(0, numbered.index).includes('</pre>') ? numbered : null;
       const equation = html.slice(Math.max(0, match.index - 600), match.index).match(/class='equation'[\s\S]*$/);
       const label = html.slice(match.index, match.index + 900).match(/class='equation-label'>\(([^)]+)\)/);
       if (equation && label) anchors.push({ id: match[1], kind: 'equation', label: label[1] });

@@ -1611,7 +1611,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 - إذا لم يكن أي عامل معيّنًا وكان عدد عمال التطبيق المتوازيين النشطين دون حدّ [max_parallel_apply_workers_per_subscription](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-PARALLEL-APPLY-WORKERS-PER-SUBSCRIPTION)، يطلق عامل التطبيق القائد عاملًا جديدًا ويفوّض المعاملة إليه.
 - **آلية الرجوع الاحتياطي**: إذا بلغ حدّ عمال التطبيق المتوازيين، يعود عامل التطبيق القائد إلى سلوك *streaming = ‘on’*، فيراكم المقاطع الواردة في الذاكرة أو على القرص حتى تصل رسالة الالتزام.
 
-### 12.7.3.2. Avoiding Failures Due to Transaction Dependencies (تجنّب الأعطال الناتجة عن تبعيات المعاملات)
+### 12.7.3.2. Avoiding Failures Due to Transaction Dependencies (تجنّب الأعطال الناتجة عن تبعيات المعاملات) {#12-7-3-2}
 
 يشرح هذا القسم الفرعي سبب توقف عامل التطبيق القائد عن قراءة التغييرات الإضافية وتطبيقها أثناء إنهاء التزام معاملة جارية.
 
