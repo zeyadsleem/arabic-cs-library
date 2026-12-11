@@ -175,7 +175,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html
 
 الدالة \(f:A \to B\) أحادية (injective) (أو واحد إلى واحد) شريطة أن يكون كل عنصر في \(B\) صورة عنصر واحد على الأكثر في \(A\text{.}\) بمعنى آخر، لا يوجد عنصر في \(B\) يكون *المخرج* لأكثر من *مدخل* واحد من \(A\text{.}\)
 
-في المثال أدناه، نستخدم *الصيغة ذات السطرين* (two-line notation) لوصف دالة. يضمّ الصف العلوي المداخل، ويسرد الصف السفلي المخرجات المقابلة. هكذا يمكن تعريف \(f:\{1,2,3,4\} \to \{a,b,c,d\}\) بـ، \begin{equation*} f = \twoline{1 \amp 2 \amp 3 \amp 4}{a \amp b \amp c \amp d}\text{,} \end{equation*} وهذا يعني أن \(f(1) = a\text{,}\) و\(f(2) = b\text{,}\) و\(f(3) = c\text{,}\) و\(f(4) = d\text{.}\)
+في المثال أدناه، نستخدم **two-line notation (الصيغة ذات السطرين)** لوصف دالة. يضمّ الصف العلوي المداخل، ويسرد الصف السفلي المخرجات المقابلة. هكذا يمكن تعريف \(f:\{1,2,3,4\} \to \{a,b,c,d\}\) بـ، \begin{equation*} f = \twoline{1 \amp 2 \amp 3 \amp 4}{a \amp b \amp c \amp d}\text{,} \end{equation*} وهذا يعني أن \(f(1) = a\text{,}\) و\(f(2) = b\text{,}\) و\(f(3) = c\text{,}\) و\(f(4) = d\text{.}\)
 
 #### Example 1.5.6. (مثال 1.5.6.)
 
