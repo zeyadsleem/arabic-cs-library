@@ -2633,6 +2633,11 @@
     "/book/go-tasker/part4/backend-production-settings/": "quizzes/go-tasker-part4--backend-production-settings.json",
     "/book/go-tasker/part4/cron-jobs-in-production/": "quizzes/go-tasker-part4--cron-jobs-in-production.json",
     "/book/go-tasker/part4/deploying-on-sevalla/": "quizzes/go-tasker-part4--deploying-on-sevalla.json",
-    "/book/go-tasker/part4/verifying-the-deployment/": "quizzes/go-tasker-part4--verifying-the-deployment.json"
+    "/book/go-tasker/part4/verifying-the-deployment/": "quizzes/go-tasker-part4--verifying-the-deployment.json",
+    "/book/go-tasker/part4/frontend-api-contract-benefits/": "quizzes/go-tasker-part4--frontend-api-contract-benefits.json",
+    "/book/go-tasker/part4/frontend-feature-demonstration/": "quizzes/go-tasker-part4--frontend-feature-demonstration.json",
+    "/book/go-tasker/part4/frontend-server-launch/": "quizzes/go-tasker-part4--frontend-server-launch.json",
+    "/book/go-tasker/part4/observability-and-final-review/": "quizzes/go-tasker-part4--observability-and-final-review.json",
+    "/book/go-tasker/part4/post-deployment-validation/": "quizzes/go-tasker-part4--post-deployment-validation.json"
   }
 }
