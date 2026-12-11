@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/faq-ajax/index",
+  "title": "أليس هذا مجرد AJAX؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/faq-ajax/index//ajax-sense",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي معنى تكون htmx هي AJAX؟",
+      "options": [
+        "بمعنى التواصل مع الخادم خارج طلب صفحة كاملة",
+        "بمعنى أنها تستعمل XMLHttpRequest فقط",
+        "بمعنى أنها تحتاج شيفرة JavaScript كثيرة",
+        "بمعنى أنها لا تعمل إلا في المتصفّحات القديمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تواصل خارج صفحة كاملة: «إذا كان المقصود بـ AJAX «التواصل بين جهة العميل والخادم خارج طلب صفحة كاملة»، فنعم، htmx هي AJAX»"
+    },
+    {
+      "id": "/book/ahastack/faq-ajax/index//old-ajax",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بمَ تميّزت AJAX القديمة؟",
+      "options": [
+        "بوسوم HTML تصريحية",
+        "شيفرة JavaScript كثيرة",
+        "بعدم الحاجة إلى خادم",
+        "بسرعة أكبر في كل الحالات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شيفرة كثيرة: «في AJAX القديمة، كان هناك كمّ هائل من شيفرة JavaScript»"
+    },
+    {
+      "id": "/book/ahastack/faq-ajax/index//declarative-approach",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تصف htmx مقاربتها؟",
+      "options": [
+        "مقاربة أمرية تعتمد على الاستدعاءات المتسلسلة",
+        "مقاربة تعتمد على JSON بدل HTML",
+        "تصريحية للجلب والتفاعل",
+        "مقاربة تتطلّب إطار عمل كاملًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تصريحية: «htmx هي مقاربة تصريحية (declarative) لجلب البيانات، وللتفاعل بين الخادم وجهة العميل عبر HTTP بشكل عام»"
+    },
+    {
+      "id": "/book/ahastack/faq-ajax/index//abstraction",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي تقدّمه htmx بدلًا من الشيفرة اليدوية؟",
+      "options": [
+        "مترجمًا يحوّل HTML إلى JavaScript",
+        "خادمًا خاصًّا بدل خادمك",
+        "قاعدة بيانات مدمجة",
+        "طبقة تجريد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "طبقة تجريد: «تقدّم طبقة تجريد مذهلة، ويمكنها أن تقوم بالكثير من العمل نيابةً عنا»"
+    }
+  ]
+}

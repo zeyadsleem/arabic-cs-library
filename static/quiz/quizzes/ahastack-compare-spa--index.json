@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/compare-spa/index",
+  "title": "مقارنة مع تطبيق SPA",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/compare-spa/index//simpler-thinking",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا يُعدّ نهج الحزمة أبسط في التفكير؟",
+      "options": [
+        "أمور أقلّ تشغل بالك",
+        "لأنه يخفي كل تفاصيل الشبكة عنك",
+        "لأنه يلغي الحاجة إلى قاعدة بيانات",
+        "لأنه يمنع استخدام CSS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أقلّ انشغالًا: «الأمر أبسط في التفكير فيه، فهناك أمور أقلّ ينبغي أن تشغل بالك»"
+    },
+    {
+      "id": "/book/ahastack/compare-spa/index//less-js",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يقلّل النهج شيفرة JavaScript؟",
+      "options": [
+        "بتحويل JavaScript إلى WebAssembly",
+        "إرجاع HTML من الخادم",
+        "بحذف كل السكربتات من الصفحة",
+        "بتجميع الشيفرة في ملف واحد كبير"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شيفرة أقل: «إنه يتطلّب شيفرة JavaScript أقلّ»"
+    },
+    {
+      "id": "/book/ahastack/compare-spa/index//weaker-coupling",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ميزة الارتباط الأضعف بالتقنية؟",
+      "options": [
+        "أنك لا تحتاج إلى تعلّم أي تقنية",
+        "أن التطبيق يعمل بلا خادم",
+        "لا حبس في إطار بعينه",
+        "أن الأداء يصبح ثابتًا مهما كبر التطبيق"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "لا حبس في إطار: «فإذا بنيت تطبيقًا بـ React، فأنت مطوّر React»"
+    },
+    {
+      "id": "/book/ahastack/compare-spa/index//htmx-size",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يمكن استبدال htmx بسهولة؟",
+      "options": [
+        "لأنه مكتوب بلغة Go",
+        "لأنه جزء من معيار الويب",
+        "لأنه يعمل بلا متصفّح",
+        "لأنه مجرّد ملف واحد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "ملف واحد: «بل يمكنك حتى كتابة نسختك الخاصة، لأن htmx مجرّد ملف واحد»"
+    }
+  ]
+}

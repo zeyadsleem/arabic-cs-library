@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/faq-why-astro/index",
+  "title": "لماذا Astro؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/faq-why-astro/index//site-types",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أنواع مواقع يستطيع Astro بناؤها؟",
+      "options": [
+        "ثابتة أو خادمية أو هجينة",
+        "ثابتة فقط بلا أي استثناء",
+        "مُعرَّضة على الخادم فقط",
+        "تطبيقات جوال أصلية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ثلاثة أنواع: «يمكنك إنشاء مواقع ثابتة أو مواقع مُعرَّضة على الخادم (server-rendered)، أو هجينة»"
+    },
+    {
+      "id": "/book/ahastack/faq-why-astro/index//default-js",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم شيفرة JavaScript تُرسَل إلى العميل افتراضيًّا؟",
+      "options": [
+        "حزمة صغيرة لا تتجاوز عشرة كيلوبايت",
+        "لا شيء على الإطلاق",
+        "شيفرة الإطار كاملة",
+        "شيفرة الصفحة وحدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "لا JavaScript: «افتراضيًا، لا تُرسَل أي شيفرة JavaScript إلى جهة العميل. إطلاقًا»"
+    },
+    {
+      "id": "/book/ahastack/faq-why-astro/index//build-time",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُولَّد الصفحات افتراضيًّا؟",
+      "options": [
+        "في المتصفّح عند أول زيارة",
+        "عند كل نقرة على رابط",
+        "على الخادم وقت البناء",
+        "بعد نشر الموقع فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "وقت البناء: «فالصفحات تُولَّد على الخادم، وقت البناء افتراضيًا»"
+    },
+    {
+      "id": "/book/ahastack/faq-why-astro/index//jsx-difference",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بمَ تختلف لغة قوالب Astro عن JSX في React؟",
+      "options": [
+        "أنها لا تدعم المكوّنات إطلاقًا",
+        "أنها تُكتب بلغة Go لا JavaScript",
+        "أنها تُترجم إلى CSS في البناء",
+        "العرض على الخادم"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عرض على الخادم: «بخلاف JSX في React، يُعرِض Astro على الخادم، إمّا وقت البناء أو وقت الطلب (SSG أو SSR)»"
+    }
+  ]
+}

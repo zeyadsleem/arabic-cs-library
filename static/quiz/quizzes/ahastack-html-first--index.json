@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/html-first/index",
+  "title": "HTML أولاً",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/html-first/index//first-response",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بماذا يردّ الخادم على الطلب الأولي؟",
+      "options": [
+        "صفحة HTML كاملة",
+        "بملف JSON يحوي بيانات الصفحة",
+        "بجزء HTML صغير فقط",
+        "بشيفرة JavaScript تولّد الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "صفحة كاملة: «يردّ الخادم على الطلب الأوّلي بصفحة HTML كاملة، مع DOCTYPE و و و وكل ما يلزم»"
+    },
+    {
+      "id": "/book/ahastack/html-first/index//partials",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجزء الجزئي (partial)؟",
+      "options": [
+        "صفحة كاملة تُحمَّل من جديد",
+        "بعض HTML فقط",
+        "ملف CSS إضافي للأنماط",
+        "استجابة JSON تُفسَّر في العميل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "جزء من HTML: «يمكن للخادم أن يردّ بـ جزء HTML جزئي (HTML partial)، أي مجرّد بعض الأجزاء من HTML التي يحتاجها المتصفّح»"
+    },
+    {
+      "id": "/book/ahastack/html-first/index//htmx-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما دور htmx في هذا النموذج؟",
+      "options": [
+        "توليد HTML على الخادم",
+        "تحويل HTML إلى JSON",
+        "إضافة HTML للصفحة",
+        "ضغط الصفحة قبل إرسالها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "إدراج الجزء: «htmx تتكفّل بإضافة هذا HTML الجديد إلى الصفحة»"
+    },
+    {
+      "id": "/book/ahastack/html-first/index//no-json",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يُرسَل إلى المتصفّح في جوهر النموذج؟",
+      "options": [
+        "JSON فقط ثم يُبنى HTML في العميل",
+        "شيفرة JavaScript تُنفَّذ عند الوصول",
+        "ملفات CSS فقط للتحديث",
+        "HTML لا صيغ JSON"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "HTML لا JSON: «نُرسِل HTML إلى المتصفّح، لا صيغ JSON أو غيرها»"
+    }
+  ]
+}

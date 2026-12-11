@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/whats-changed/index",
+  "title": "ما تغيّر منذ 2024",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/whats-changed/index//htmx2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تغيّر في htmx 2؟",
+      "options": [
+        "أسقط دعم IE",
+        "أضاف دعم Internet Explorer",
+        "غيّر النموذج الذهني كليًّا",
+        "ألغى السمات التصريحية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تغييرات htmx 2: «فقد أسقط دعم Internet Explorer، ونقل إضافاته إلى خارج الملف الأساسي، وغيّر بعض الإعدادات الافتراضية»"
+    },
+    {
+      "id": "/book/ahastack/whats-changed/index//error-swap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل htmx 4 بالردود 4xx و5xx؟",
+      "options": [
+        "تتجاهلها وتُبقي الصفحة كما هي",
+        "تستبدلها افتراضيًّا",
+        "تحوّلها إلى JSON قبل العرض",
+        "توقف التنفيذ وتعرض خطأ في الطرفية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "استبدال الأخطاء: «الردود ذات الحالة 4xx أو 5xx تُستبدَل افتراضيًا»"
+    },
+    {
+      "id": "/book/ahastack/whats-changed/index//history-change",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تغيّر التنقّل في سجلّ المتصفّح؟",
+      "options": [
+        "يستخدم لقطة محفوظة أسرع",
+        "يمنع الرجوع إلى الصفحات السابقة",
+        "طلب الصفحة من الخادم",
+        "يعيد تحميل كل الموقع مرة واحدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "طلب من جديد: «التنقّل في سجلّ المتصفّح (history) يطلب الصفحة من الخادم من جديد بدل استعمال لقطة محلية (snapshot)»"
+    },
+    {
+      "id": "/book/ahastack/whats-changed/index//npm-default",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعطيك الأمر npm install htmx.org اليوم؟",
+      "options": [
+        "الإصدار 4 مباشرة",
+        "الإصدار 3 غير المستقر",
+        "لا شيء لأن الحزمة أُزيلت",
+        "الإصدار 2.x"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الوسم latest: «لم تُوسَم htmx 4 بعدُ بـ latest على npm، لذا فإن npm install htmx.org ما زال يعطيك الإصدار 2.x»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/example-first/index",
+  "title": "مثال أوّل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/example-first/index//demo-page",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تحوي صفحة المثال الأولى؟",
+      "options": [
+        "زرّان لعدّاد",
+        "نموذج تسجيل باسم وكلمة مرور",
+        "قائمة مهام تُضاف إليها عناصر",
+        "زرًّا واحدًا يعيد تحميل الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "زرّان لعدّاد: «سنحصل على صفحة فيها زرّان: واحد لزيادة عدّاد، والآخر لإنقاص القيمة»"
+    },
+    {
+      "id": "/book/ahastack/example-first/index//why-server-render",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا نحتاج العرض على الخادم؟",
+      "options": [
+        "لأن Astro لا يدعم HTML الثابت",
+        "لأن العدّاد يتغيّر مع كل نقرة",
+        "لأن قاعدة D1 لا تعمل في البناء",
+        "لأن htmx لا يعمل مع الصفحات الثابتة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تغيّر مع كل نقرة: «عدّادنا يتغيّر مع كل نقرة، لذا نحتاج إلى أن يُعرِض Astro الصفحات على الخادم (server-rendered) وقت الطلب»"
+    },
+    {
+      "id": "/book/ahastack/example-first/index//why-d1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُستخدم قاعدة D1 في المثال؟",
+      "options": [
+        "لأن D1 أسرع من كل قواعد البيانات",
+        "لأن Astro يتطلّب قاعدة بيانات إلزامية",
+        "لأن Workers بلا ملفات",
+        "لأن htmx لا يقرأ إلا من D1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "لا نظام ملفات: «لا تملك Cloudflare Workers نظام ملفات، لذا نستخدم D1، وهي قاعدة بيانات SQLite من Cloudflare»"
+    },
+    {
+      "id": "/book/ahastack/example-first/index//enable-ssr",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُفعَّل العرض على الخادم في Astro؟",
+      "options": [
+        "بإضافة وسم script إلى الصفحة",
+        "بتثبيت حزمة npm إضافية للعدّاد",
+        "بتعديل ملف wrangler.jsonc فقط",
+        "بضبط output على server"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "إعداد Astro: «ثم فعّل العرض على الخادم في astro.config.mjs»"
+    }
+  ]
+}

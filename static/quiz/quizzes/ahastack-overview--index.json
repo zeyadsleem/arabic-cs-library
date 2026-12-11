@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/overview/index",
+  "title": "نظرة عامة على الحزمة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/overview/index//who-for",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لمن تتوجّه حزمة AHA أساسًا؟",
+      "options": [
+        "لمطوّري React الذين يريدون شيفرة أقل",
+        "لمن يبدأ تعلّم HTML من الصفر",
+        "لمن يريد كتابة كل شيء بلغة JavaScript",
+        "لمن يعمل على تطبيقات سطح المكتب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "خلفية React: «مناسب تمامًا لمطوّري الواجهة الأمامية (frontend) الذين يعرفون React / JSX»"
+    },
+    {
+      "id": "/book/ahastack/overview/index//web-platform",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي تقنيات تتأسّس الحزمة؟",
+      "options": [
+        "على أطر عمل JavaScript حديثة فقط",
+        "HTTP وHTML وCSS وDOM",
+        "على قاعدة بيانات وخدمة سحابية",
+        "على لغة برمجة جديدة خاصّة بها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "منصّة الويب: «هذه هي التقنيات التأسيسية التي تُشغّل الويب. ومجتمعةً تصبّ في ما نسمّيه منصّة الويب (Web Platform)»"
+    },
+    {
+      "id": "/book/ahastack/overview/index//what-it-adds",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تقدّم الحزمة فوق تلك الأوليات؟",
+      "options": [
+        "بديلًا كاملًا عن المتصفّح",
+        "لغة أنماط جديدة بدل CSS",
+        "مكتبة اتصالات HTTP",
+        "خادم ويب خاصًّا بها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "إدارة الاتصالات: «نقدّم مكتبة (library) تسهّل إدارة اتصالات HTTP مع خوادمنا»"
+    },
+    {
+      "id": "/book/ahastack/overview/index//no-full-reload",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يكفي تحميل الصفحة كاملة مع كل إجراء؟",
+      "options": [
+        "لأن المتصفّح يرفض إعادة التحميل المتكرّر",
+        "لأن الخادم لا يستطيع توليد HTML مرتين",
+        "لأن CSS يفقد أنماطه بعد كل تحميل",
+        "لأنه يضرّ تجربة المستخدم"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تجربة مستخدم: «لا يمكننا أن نتوقّع تحميل الصفحة كاملة مع كل إجراء»"
+    }
+  ]
+}
