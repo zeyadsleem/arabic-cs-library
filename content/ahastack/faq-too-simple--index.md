@@ -1,5 +1,5 @@
 ---
-title: "أليس هذا بسيطًا أكثر من اللازم؟"
+title: "Isn't this too simple? (أليس هذا بسيطًا أكثر من اللازم؟)"
 lang: ar
 source: https://ahastack.dev/faq/3/
 ---

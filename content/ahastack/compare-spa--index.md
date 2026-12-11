@@ -1,5 +1,5 @@
 ---
-title: "مقارنة مع تطبيق SPA"
+title: "Comparison with a \"JS SPA\" app (مقارنة مع تطبيق SPA)"
 lang: ar
 source: https://ahastack.dev/comparisons/compare-spa/
 ---

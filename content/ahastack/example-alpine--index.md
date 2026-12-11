@@ -1,5 +1,5 @@
 ---
-title: "إضافة Alpine"
+title: "Adding Alpine (إضافة Alpine)"
 lang: ar
 source: https://ahastack.dev/examples/alpine/
 ---
@@ -8,7 +8,7 @@ source: https://ahastack.dev/examples/alpine/
 
 سنضيف زرّ إعادة تعيين (Reset). لكن إعادة التعيين إجراء مُتلِف، لذا نريد من المستخدم أن يؤكّد أولًا.
 
-إليك قاعدة الإبهام: كل ما يتحدث إلى الخادم فهو htmx. وكل ما هو حالة واجهة (UI state) فحسب، تعيش في المتصفح وحده، فهو Alpine.
+إليك قاعدة الإبهام: كل ما يتحدث إلى الخادم فهو htmx. وكل ما هو حالة واجهة (UI state) فحسب، تعيش في المتصفّح وحده، فهو Alpine.
 
 «هل أطلب تأكيدًا الآن؟» هي حالة واجهة. وهذه مهمة Alpine.
 

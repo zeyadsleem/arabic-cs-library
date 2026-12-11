@@ -1,5 +1,5 @@
 ---
-title: "كيف وصلنا إلى هنا"
+title: "How we got here (كيف وصلنا إلى هنا)"
 lang: ar
 source: https://ahastack.dev/concepts/how-we-got-here/
 ---

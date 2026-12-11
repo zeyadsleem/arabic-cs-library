@@ -1,5 +1,5 @@
 ---
-title: "HTML أولاً"
+title: "HTML first (HTML أولاً)"
 lang: ar
 source: https://ahastack.dev/concepts/html-first/
 ---

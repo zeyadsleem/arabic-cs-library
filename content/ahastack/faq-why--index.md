@@ -1,5 +1,5 @@
 ---
-title: "لماذا؟"
+title: "Why? (لماذا؟)"
 lang: ar
 source: https://ahastack.dev/faq/0/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "البساطة"
+title: "Simplicity (البساطة)"
 lang: ar
 source: https://ahastack.dev/concepts/simplicity/
 ---

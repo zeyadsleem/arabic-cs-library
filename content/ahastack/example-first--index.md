@@ -1,5 +1,5 @@
 ---
-title: "مثال أوّل"
+title: "A little example (مثال أوّل)"
 lang: ar
 source: https://ahastack.dev/examples/1-first/
 ---
@@ -133,7 +133,7 @@ const count = await env.DB.prepare('SELECT value FROM counter WHERE id = 1')
 
   ">
 
-النتيجة في المتصفح حتى الآن:
+النتيجة في المتصفّح حتى الآن:
 
 ![](/images/ahastack/example-first-1-Screenshot-2024-01-03T10.51.57AM.Duok8QBx_2dLwX6.webp)
 
@@ -245,7 +245,7 @@ const count = await env.DB.prepare(
 
 كل تحديثات القيمة تحدث دون إعادة تحميل كاملة للصفحة، ودون أن نكتب *أي* شيفرة JavaScript بأنفسنا، ودون إطار «تطبيق صفحة واحدة» (SPA).
 
-في لوحة الشبكة (network) في أدوات مطوّر المتصفح يمكنك رؤية كل الطلبات التي لا تُعيد سوى أجزاء من HTML.
+في لوحة الشبكة (network) في أدوات مطوّر المتصفّح يمكنك رؤية كل الطلبات التي لا تُعيد سوى أجزاء من HTML.
 
 ![](/images/ahastack/example-first-5-Screenshot-2024-01-03T10.45.25AM.BESsjwtr_2cw3pv.webp)
 

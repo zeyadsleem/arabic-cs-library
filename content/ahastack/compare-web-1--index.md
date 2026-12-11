@@ -1,5 +1,5 @@
 ---
-title: "مقارنة مع تطبيق Web 1.0"
+title: "Comparison with a \"Web 1.0\" app (مقارنة مع تطبيق Web 1.0)"
 lang: ar
 source: https://ahastack.dev/comparisons/compare-web-1/
 ---

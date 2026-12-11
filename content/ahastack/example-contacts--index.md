@@ -1,5 +1,5 @@
 ---
-title: "مثال من كتاب Hypermedia Systems"
+title: "The example from the Hypermedia Systems book (مثال من كتاب Hypermedia Systems)"
 lang: ar
 source: https://ahastack.dev/examples/2-contacts/
 ---

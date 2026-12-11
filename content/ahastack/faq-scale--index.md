@@ -1,5 +1,5 @@
 ---
-title: "هل يتوسّع؟"
+title: "Does it scale? (هل يتوسّع؟)"
 lang: ar
 source: https://ahastack.dev/faq/2/
 ---
