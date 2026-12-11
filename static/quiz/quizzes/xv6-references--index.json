@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما المرجع المتعلّق بالتحقق الشكلي للنواة؟",
       "options": [
+        "Linux",
         "SeL4",
-        "PostgreSQL",
-        "Redis",
-        "Nginx"
+        "FreeBSD",
+        "MINIX 3"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "المرجع المتعلّق بالتحقق الشكلي هو ورقة SeL4: Formal Verification of an OS Kernel لكلاين وإلفينستون وهايزر وآخرين سنة 2009."
     }
