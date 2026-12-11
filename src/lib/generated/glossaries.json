@@ -679,7 +679,7 @@
       },
       {
         "en": "acknowledgment",
-        "ar": "إيذاك",
+        "ar": "شكر وتقدير",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.2.2"
       },
@@ -768,6 +768,12 @@
         "firstSection": "12.1.2"
       },
       {
+        "en": "annotate",
+        "ar": "سجل التغييرات",
+        "firstPage": "v1-mercurial--index",
+        "firstSection": ""
+      },
+      {
         "en": "annotation",
         "ar": "تعليق توضيحي",
         "firstPage": "v1-vistrails--index",
@@ -775,7 +781,7 @@
       },
       {
         "en": "annotations",
-        "ar": "تعليقات شرحية",
+        "ar": "تعليقات توضيحية",
         "firstPage": "v1-mercurial--index",
         "firstSection": "12.2.1"
       },
@@ -841,7 +847,7 @@
       },
       {
         "en": "architectures",
-        "ar": "بنى",
+        "ar": "بنى معمارية",
         "firstPage": "v2-yocto--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -907,7 +913,7 @@
       },
       {
         "en": "atomicity",
-        "ar": "ذرّية",
+        "ar": "الذرّية",
         "firstPage": "v2-puppet--index",
         "firstSection": "Transaction"
       },
@@ -1201,7 +1207,7 @@
       },
       {
         "en": "branch",
-        "ar": "تفريع",
+        "ar": "فرع",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.3"
       },
@@ -1243,7 +1249,7 @@
       },
       {
         "en": "buffering",
-        "ar": "تخزين مؤقت",
+        "ar": "التخزين الوسيط",
         "firstPage": "v1-graphite--index",
         "firstSection": "7.6"
       },
@@ -1291,7 +1297,7 @@
       },
       {
         "en": "builtin",
-        "ar": "مدمجة",
+        "ar": "مدمج",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.5"
       },
@@ -1300,12 +1306,6 @@
         "ar": "رزمة",
         "firstPage": "v1-vistrails--index",
         "firstSection": "23.3.5"
-      },
-      {
-        "en": "byte code",
-        "ar": "شيفرة بايتية",
-        "firstPage": "v1-riak--index",
-        "firstSection": "15.1"
       },
       {
         "en": "bytecode",
@@ -1477,7 +1477,7 @@
       },
       {
         "en": "check-in",
-        "ar": "إيداع",
+        "ar": "تسجيل",
         "firstPage": "v1-integration--index",
         "firstSection": "9.1.1"
       },
@@ -1615,7 +1615,7 @@
       },
       {
         "en": "clustering",
-        "ar": "عناقيد",
+        "ar": "التجميع",
         "firstPage": "v1-graphite--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -1717,7 +1717,7 @@
       },
       {
         "en": "compilation",
-        "ar": "ترجمة",
+        "ar": "التصريف",
         "firstPage": "v2-mediawiki--index",
         "firstSection": "Caching"
       },
@@ -1729,13 +1729,13 @@
       },
       {
         "en": "compile time",
-        "ar": "زمن التصريف",
+        "ar": "وقت التصريف",
         "firstPage": "v2-yesod--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
       {
         "en": "compile-time latency",
-        "ar": "زمن الترجمة",
+        "ar": "زمن التصريف",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.4.2"
       },
@@ -1759,13 +1759,13 @@
       },
       {
         "en": "compiler flags",
-        "ar": "رايات المترجم",
+        "ar": "رايات المُصرِّف",
         "firstPage": "v1-cmake--index",
         "firstSection": "5.1"
       },
       {
         "en": "compiler toolkits",
-        "ar": "حزم أدوات المترجمين",
+        "ar": "حزم أدوات المُصرِّفات",
         "firstPage": "v1-intro1--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -1825,7 +1825,7 @@
       },
       {
         "en": "configuration",
-        "ar": "تهيئة",
+        "ar": "الإعدادات",
         "firstPage": "v2-git--index",
         "firstSection": "6.5"
       },
@@ -2173,15 +2173,21 @@
       },
       {
         "en": "debugging",
-        "ar": "تنقيح",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "v1-asterisk--index",
         "firstSection": "1.3"
       },
       {
         "en": "debugging stub",
-        "ar": "كعب التنقيح",
+        "ar": "كعب التصحيح",
         "firstPage": "v2-gdb--index",
         "firstSection": "The Remote Protocol"
+      },
+      {
+        "en": "decimation",
+        "ar": "تقليل",
+        "firstPage": "v1-vtk--index",
+        "firstSection": "19.3"
       },
       {
         "en": "declarative",
@@ -2221,7 +2227,7 @@
       },
       {
         "en": "delta debugging",
-        "ar": "تنقيح دلتا",
+        "ar": "تصحيح دلتا",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.6.3"
       },
@@ -2269,7 +2275,7 @@
       },
       {
         "en": "Design",
-        "ar": "أساس التصميم",
+        "ar": "تصميم",
         "firstPage": "v1-thousandparsec--index",
         "firstSection": "21.1.4"
       },
@@ -2323,7 +2329,7 @@
       },
       {
         "en": "diff",
-        "ar": "فرق",
+        "ar": "اختلاف",
         "firstPage": "v2-git--index",
         "firstSection": "Distribution"
       },
@@ -2365,7 +2371,7 @@
       },
       {
         "en": "display",
-        "ar": "عرض",
+        "ar": "شاشة العرض",
         "firstPage": "v1-wesnoth--index",
         "firstSection": "25.1"
       },
@@ -2431,7 +2437,7 @@
       },
       {
         "en": "driver",
-        "ar": "مشغِّل بسيط",
+        "ar": "مُشغِّل",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.3.1"
       },
@@ -2521,7 +2527,7 @@
       },
       {
         "en": "embedded Linux",
-        "ar": "مدمجة",
+        "ar": "لينكس المدمج",
         "firstPage": "v2-yocto--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -2533,7 +2539,7 @@
       },
       {
         "en": "embedded systems",
-        "ar": "مدمجة",
+        "ar": "الأنظمة المدمجة",
         "firstPage": "v2-freertos--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -2724,6 +2730,12 @@
         "firstSection": "External Node Classifier"
       },
       {
+        "en": "facade",
+        "ar": "واجهة مبسّطة",
+        "firstPage": "v2-itk--index",
+        "firstSection": ""
+      },
+      {
         "en": "factorial",
         "ar": "مضروب",
         "firstPage": "v1-riak--index",
@@ -2773,7 +2785,7 @@
       },
       {
         "en": "finite state machines",
-        "ar": "FSMs، آلات الحالات المنتهية",
+        "ar": "آلات الحالات المنتهية",
         "firstPage": "v1-riak--index",
         "firstSection": "15.4.1"
       },
@@ -2794,6 +2806,12 @@
         "ar": "أسطول",
         "firstPage": "v1-thousandparsec--index",
         "firstSection": "21.1.1"
+      },
+      {
+        "en": "floating point",
+        "ar": "الفاصلة العائمة",
+        "firstPage": "v2-itk--index",
+        "firstSection": ""
       },
       {
         "en": "flow graphs",
@@ -3073,7 +3091,7 @@
       },
       {
         "en": "handlers",
-        "ar": "معالجات",
+        "ar": "معالِجات الأحداث",
         "firstPage": "v1-riak--index",
         "firstSection": "15.1"
       },
@@ -3265,7 +3283,7 @@
       },
       {
         "en": "I/O",
-        "ar": "إدخال والإخراج",
+        "ar": "الإدخال/الإخراج",
         "firstPage": "v1-graphite--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -3373,7 +3391,7 @@
       },
       {
         "en": "indirection",
-        "ar": "توجيه غير المباشر",
+        "ar": "الوصول غير المباشر",
         "firstPage": "v1-packaging--index",
         "firstSection": "14.4.3"
       },
@@ -3588,12 +3606,6 @@
         "firstSection": "Indexes"
       },
       {
-        "en": "IO",
-        "ar": "إدخال/الإخراج",
-        "firstPage": "v1-vtk--index",
-        "firstSection": "24.2.1"
-      },
-      {
         "en": "IPC",
         "ar": "تواصل بين العمليات",
         "firstPage": "v2-nginx--index",
@@ -3655,7 +3667,7 @@
       },
       {
         "en": "Just-In-Time",
-        "ar": "مترجَم في وقت التشغيل",
+        "ar": "التصريف الفوري",
         "firstPage": "v1-llvm--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -3997,7 +4009,7 @@
       },
       {
         "en": "maintainers",
-        "ar": "مشرفين",
+        "ar": "القائمون على الصيانة",
         "firstPage": "v2-gdb--index",
         "firstSection": "Maintainers"
       },
@@ -4267,7 +4279,7 @@
       },
       {
         "en": "miscompilation",
-        "ar": "ترجمة خاطئة",
+        "ar": "التصريف الخاطئ",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.6.3"
       },
@@ -4519,7 +4531,7 @@
       },
       {
         "en": "nodes",
-        "ar": "عقد",
+        "ar": "عُقَد",
         "firstPage": "v1-violet--index",
         "firstSection": "22.2"
       },
@@ -4633,7 +4645,7 @@
       },
       {
         "en": "off hook",
-        "ar": "خطّاف",
+        "ar": "رفع السماعة",
         "firstPage": "v1-asterisk--index",
         "firstSection": "1.4.1"
       },
@@ -4771,7 +4783,7 @@
       },
       {
         "en": "package feed",
-        "ar": "حزم",
+        "ar": "تغذية الحزم",
         "firstPage": "v2-yocto--index",
         "firstSection": "RunQueue"
       },
@@ -4789,7 +4801,7 @@
       },
       {
         "en": "packaging",
-        "ar": "تغليف",
+        "ar": "تحزيم",
         "firstPage": "v1-jitsi--index",
         "firstSection": "10.3"
       },
@@ -4837,7 +4849,7 @@
       },
       {
         "en": "parsing",
-        "ar": "تحليل",
+        "ar": "التحليل النحوي",
         "firstPage": "v1-wesnoth--index",
         "firstSection": "25.1"
       },
@@ -4969,7 +4981,7 @@
       },
       {
         "en": "plugin",
-        "ar": "إضافة خاصة",
+        "ar": "إضافة",
         "firstPage": "v2-yocto--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -5011,7 +5023,7 @@
       },
       {
         "en": "portability",
-        "ar": "قابلية نقل التطبيقات",
+        "ar": "القابلية للنقل",
         "firstPage": "v1-vtk--index",
         "firstSection": "24.2.1"
       },
@@ -5161,7 +5173,7 @@
       },
       {
         "en": "proof-of-concept",
-        "ar": "إثبات جدوى",
+        "ar": "إثبات المفهوم",
         "firstPage": "v2-nginx--index",
         "firstSection": "Are There More Advantages to Using nginx?"
       },
@@ -5605,7 +5617,7 @@
       },
       {
         "en": "replication",
-        "ar": "تكرار",
+        "ar": "النسخ المتماثل",
         "firstPage": "v1-graphite--index",
         "firstSection": "7.9.2"
       },
@@ -5700,6 +5712,12 @@
         "firstSection": "Proxies"
       },
       {
+        "en": "revision",
+        "ar": "مراجعة",
+        "firstPage": "v2-mediawiki--index",
+        "firstSection": "7"
+      },
+      {
         "en": "Revision Control System",
         "ar": "نظام التحكّم بالمراجعات، RCS",
         "firstPage": "v1-mercurial--index",
@@ -5719,13 +5737,13 @@
       },
       {
         "en": "robustness",
-        "ar": "متانة البيانات",
+        "ar": "متانة",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.4"
       },
       {
         "en": "rollback",
-        "ar": "تراجع",
+        "ar": "استرجاع",
         "firstPage": "v1-packaging--index",
         "firstSection": "The Dependencies Issue"
       },
@@ -5809,13 +5827,13 @@
       },
       {
         "en": "runtime",
-        "ar": "وقت تشغيلها",
+        "ar": "وقت التشغيل",
         "firstPage": "v1-llvm--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
       {
         "en": "runtime system",
-        "ar": "نظام التشغيل الخاص به",
+        "ar": "نظام وقت التشغيل",
         "firstPage": "v2-intro2--index",
         "firstSection": "Contributors"
       },
@@ -6451,7 +6469,7 @@
       },
       {
         "en": "stratum",
-        "ar": "طبقة",
+        "ar": "الطبقة الجيولوجية",
         "firstPage": "v2-gdb--index",
         "firstSection": "Target Vectors and the Target Stack"
       },
@@ -6463,7 +6481,7 @@
       },
       {
         "en": "streaming",
-        "ar": "متدفّق",
+        "ar": "البثّ",
         "firstPage": "v2-yesod--index",
         "firstSection": "22.5"
       },
@@ -6523,7 +6541,7 @@
       },
       {
         "en": "subset",
-        "ar": "تجزئة",
+        "ar": "مجموعة جزئية",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.4.2"
       },
@@ -6936,12 +6954,6 @@
         "firstSection": "6.10"
       },
       {
-        "en": "trade-offs",
-        "ar": "مفاضلات",
-        "firstPage": "v2-distsys--index",
-        "firstSection": "1.1"
-      },
-      {
         "en": "tradeoffs",
         "ar": "مقايضات",
         "firstPage": "v1-asterisk--index",
@@ -6949,7 +6961,7 @@
       },
       {
         "en": "traits",
-        "ar": "سمات",
+        "ar": "خصائص",
         "firstPage": "v1-wesnoth--index",
         "firstSection": "25.3"
       },
@@ -7318,12 +7330,6 @@
         "ar": "نصّ الويكي",
         "firstPage": "v2-mediawiki--index",
         "firstSection": "Content Processing: MediaWiki Markup Language and Parser"
-      },
-      {
-        "en": "wild-card",
-        "ar": "بديل",
-        "firstPage": "v1-riak--index",
-        "firstSection": "15.1"
       },
       {
         "en": "wildcard",
