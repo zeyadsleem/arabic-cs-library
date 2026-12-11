@@ -30,7 +30,7 @@ source: https://introtcs.org/
 مثلًا، تأتي كثيرٌ من رقاقات Intel مدمجًا فيها [مولِّدُ أرقامٍ عشوائية](http://spectrum.ieee.org/computing/hardware/behind-intels-new-randomnumber-generator).
 بل ويمكن حتى بناءُ آلاتٍ ميكانيكيةٍ لقذف العملات (انظر [coinfig](#coinfig){.ref}).
 
-![/images/introtcs/lec_17_model_rand-1.webp](/images/introtcs/original-coin_tosser.webp){#coinfig .margin  }
+![رامي قطعة نقود ميكانيكي صنعه للمبروفسور بيرسي دياكونيس الفنيّان في جامعة هارفارد ستيف سانسون وريك هاغرتي.](/images/introtcs/original-coin_tosser.webp){#coinfig .margin  }
 
 
 
@@ -142,7 +142,7 @@ Return "fail"
 أي أنّنا يمكننا أن نفكّر في خوارزميةٍ عشوائية $A$ على أنّها خوارزميةٌ _حتميةٌ_ $A'$ تأخذ _مدخلَين_ $x$ و$r$، حيث المدخلُ الثاني $r$ يُختار عشوائيًّا من $\{0,1\}^m$ لبعض $m\in \N$ (انظر [randomalgsviewsfig](#randomalgsviewsfig){.ref}).
 والتكافؤُ مع [BPPdef](#BPPdef){.ref} مبيَّنٌ في المبرهنة التالية:
 
-![/images/introtcs/lec_17_model_rand-2.webp](/images/introtcs/original-randomalgstwoviews.webp){#randomalgsviewsfig .margin  }
+![المنظران المتكافئان للخوارزميات العشوائية. يمكننا أن نتصوّر خوارزمية كهذه تصل إلى عملية داخلية `RAND()` تُخرج قيمة عشوائية مستقلة في $\{0,1\}$ كلما استُدعيت، أو نتصوّرها خوارزمية حتمية تحصل، إضافة إلى المدخل المعتاد $x \in \{0,1\}^n$، على مدخل مساعد $r \in \{0,1\}^m$ يُختار بتوزيع منتظم.](/images/introtcs/original-randomalgstwoviews.webp){#randomalgsviewsfig .margin  }
 
 
 > ### {.theorem title="توصيفٌ بديل للصنف $\mathbf{BPP}$" #randextrainput}
@@ -227,7 +227,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_17_model_rand-3.webp](/images/introtcs/original-BPPamplification.webp){#amplificationfig   .margin  }
+![إذا كان $F\in\mathbf{BPP}$ فإن ثمة خوارزمية عشوائية $P$ متعددة الحدود لها الخاصية التالية: في حالة $F(x)=0$ يحقق ثلثا «مجتمع» الاختيارات العشوائية $P(x;r)=0$، وفي حالة $F(x)=1$ يحقق ثلثا المجتمع $P(x;r)=1$. ويمكننا تصوّر التضخيم ضربًا من «استطلاع» اختيارات العشوائية. وبحد تشرنوف، إذا استطلعنا عينة من $O(\tfrac{\log(1/\delta)}{\epsilon^2})$ اختيار عشوائي $r$، فباحتمال لا يقلّ عن $1-\delta$، سيعطينا كسر قيم $r$ في العينة التي تحقق $P(x;r)=1$ تقديرًا لكسر المجتمع ضمن هامش خطأ $\epsilon$. وهذا هو الحساب نفسه الذي يستعمله القائمون على الاستطلاعات لتحديد حجم العينة اللازم في استطلاعاتهم.](/images/introtcs/original-BPPamplification.webp){#amplificationfig   .margin  }
 
 
 
@@ -284,7 +284,7 @@ $$
 
 ولنستعرض الآن بعضَ العلاقات المعروفة بين $\mathbf{BPP}$ وبقية أصناف التعقيد التي صادفناها. (وانظر أيضًا [BPPscenariosfig](#BPPscenariosfig){.ref}.)
 
-![/images/introtcs/lec_17_model_rand-4.webp](/images/introtcs/original-BPPscenarios.webp){#BPPscenariosfig .margin  }
+![بعض الاحتمالات لعلاقات $\mathbf{BPP}$ بغيرها من فئات التعقيد. يعتقد معظم الباحثين أن $\mathbf{BPP}=\mathbf{P}$، وأن هاتين الفئتين _ليستا_ بالقوة الكافية لحل مسائل $\mathbf{NP}$ التامة، فضلًا عن كل مسائل $\mathbf{EXP}$. غير أننا لم نستطع بعد استبعاد احتمال أن تكون العشوائية «رصاصة فضية» تتيح تسريعًا أسّيًا في كل المسائل، ومن ثمّ $\mathbf{BPP}=\mathbf{EXP}$. وكما رأينا، لا نستطيع أيضًا استبعاد أن $\mathbf{P}=\mathbf{NP}$. ومن المثير للاهتمام أنه في الحالة الأخيرة $\mathbf{P}=\mathbf{BPP}$.](/images/introtcs/original-BPPscenarios.webp){#BPPscenariosfig .margin  }
 
 
 ### Solving $\mathbf{BPP}$ in exponential time (حلُّ $\mathbf{BPP}$ في زمنٍ أُسّيّ)
@@ -416,7 +416,7 @@ $$
 \left| \Pr_{s\sim \{0,1\}^\ell}[C(G(s))=1] - \Pr_{r \sim \{0,1\}^m}[C(r)=1] \right| < \epsilon \label{eq:prg}
 $$
 
-![/images/introtcs/lec_17_model_rand-5.webp](/images/introtcs/original-prg_experiment.webp){#pseudorandomgeneratorfig  .margin  }
+![يحوّل مولّد الأعداد شبه العشوائية $G$ سلسلة نصية قصيرة $s\in \{0,1\}^\ell$ إلى سلسلة نصية طويلة $r\in \{0,1\}^m$ بحيث لا يستطيع برنامج/دائرة صغيرة $P$ أن يميّز بين حالة تزويده بمدخل عشوائي $r \sim \{0,1\}^m$ وحالة تزويده بمدخل «شبه عشوائي» على الصورة $r=G(s)$ حيث $s \sim \{0,1\}^\ell$. وتُسمّى السلسلة النصية القصيرة $s$ أحيانًا _البذرة_ (seed) لمولّد الأعداد شبه العشوائية، لأنها كائن صغير يمكن تصوّره مولّدًا «شجرة عشوائية» كبيرة.](/images/introtcs/original-prg_experiment.webp){#pseudorandomgeneratorfig  .margin  }
 
 ::: { .pause }
 هذا تعريفٌ يستحق القراءةَ أكثرَ من مرّة، مع تخصيصِ بعض الوقت لاستيعابه.
@@ -675,7 +675,7 @@ $$
 وفعلًا، إذا جعلنا لكلِّ $i\in  [L]$ المتغيّرَ العشوائيَّ $X_i$ يساوي $P(y_i)$، فإنّ $y_0,\ldots,y_{L-1}$ يُختار باستقلالٍ وعشوائيًّا، وبذلك تكون هذه متغيّراتٍ عشوائيةً مستقلّةً ومتطابقةَ التوزيع ذاتِ متوسّطٍ $\E_{y \sim \{0,1\}^m}[P(y)]= \Pr_{y\sim \{0,1\}^m}[ P(y)=1]$، ومن ثمّ فإنّ احتمالَ انحرافها عن توقّعها بمقدار $\epsilon$ لا يتجاوز $2\cdot 2^{-\epsilon^2 L/2}$.
 :::
 
-![/images/introtcs/lec_17_model_rand-6.webp](/images/introtcs/original-bppcomplexitypicture.webp){#bppcomplexitypicturefig }
+![العلاقة بين $\mathbf{BPP}$ وغيرها من فئات التعقيد التي رأيناها. نعلم أن $\mathbf{P} \subseteq \mathbf{BPP} \subseteq \mathbf{EXP}$ وأن $\mathbf{BPP} \subseteq \mathbf{P_{/poly}}$، لكننا لا نعلم كيف تُقارن $\mathbf{BPP}$ بـ$\mathbf{NP}$، ولا نستطيع حتى استبعاد $\mathbf{BPP} =\mathbf{EXP}$. وأكثر الأدلة يشير إلى احتمال أن $\mathbf{BPP}=\mathbf{P}$.](/images/introtcs/original-bppcomplexitypicture.webp){#bppcomplexitypicturefig }
 
 ::: { .recap }
 * يمكننا نمذجةُ الخوارزميات العشوائية إمّا بإضافة عمليةِ «قذفِ عملات» خاصّة، أو بافتراض مدخلٍ إضافيٍّ يُختار عشوائيًّا.

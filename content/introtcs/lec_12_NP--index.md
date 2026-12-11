@@ -53,7 +53,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_12_NP-1.webp](/images/introtcs/original-reductionsoverview.webp){#reductionsoverviewfig}
+![نبيّن في هذا الفصل أنه إذا كانت مسألة $3SAT$ غير قابلة للحل في زمن متعدد الحدود، فكذلك مسائل $QUADEQ$ و$LONGESTPATH$ و$ISET$ و$MAXCUT$. ونفعل ذلك باستعمال _نموذج الاختزال_، فنبين مثلًا أنه «لو استطاع الخنزير أن يصفر» (أي لو كانت لدينا خوارزمية كفؤة لـ$QUADEQ$) لكان «بوسع الخيل أن تطير» (أي لكانت لدينا خوارزمية كفؤة لـ$3SAT$).](/images/introtcs/original-reductionsoverview.webp){#reductionsoverviewfig}
 
 سنرى في هذا الفصل أنّه لكل واحدة من مسائل إيجاد أطول مسار في رسم بياني، وحلّ المعادلات التربيعية، وإيجاد أكبر قطع، فإنّ وجود خوارزمية زمن متعدد الحدود لهذه المسألة يعني وجود خوارزمية زمن متعدد الحدود لمسألة 3SAT أيضًا.
 بعبارة أخرى، سنقوم بـ_اختزال_ (_reduce_) مهمّة حلّ 3SAT إلى كل واحدة من المهمّات أعلاه.
@@ -98,7 +98,7 @@ F(x) = G(R(x)) \;. \label{eq:reduction}
 $$
 نقول إنّ لـ $F$ و $G$ _تعقيدًا متكافئًا_ (_equivalent complexity_) إذا كان $F \leq_p G$ و $G \leq_p F$.
 
-![/images/introtcs/lec_12_NP-2.webp](/images/introtcs/original-reductiondescription.webp){#reductionsfig .margin  }
+![إذا كان $F \leq_p G$ أمكننا تحويل خوارزمية $B$ متعددة الحدود تحسب $G$ إلى خوارزمية $A$ متعددة الحدود تحسب $F$. فلحساب $F(x)$ يمكننا تشغيل الاختزال $R$ الذي يضمنه كون $F \leq_p G$ لنحصل على $y=R(x)$، ثم تشغيل خوارزميتنا $B$ الخاصة بـ$G$ لحساب $G(y)$.](/images/introtcs/original-reductiondescription.webp){#reductionsfig .margin  }
 
 
 التمرين التالي يبرّر حدسنا بأنّ $F \leq_p G$ تعني أنّ «$F$ لا أصعب من $G$».
@@ -420,7 +420,7 @@ return $y_0,\ldots,y_{n-1},T$
 
 
 
-![/images/introtcs/lec_12_NP-4.webp](/images/introtcs/original-example3sat2iset.webp){#example3sat2isetfig .margin }
+![مثال على اختزال $3SAT$ إلى $ISET$ في حالة الصيغة المدخلة الأصلية $\varphi = (x_0 \vee \overline{x}_1 \vee x_2) \wedge (\overline{x}_0 \vee x_1 \vee \overline{x}_2) \wedge (x_1 \vee x_2 \vee \overline{x}_3)$. نقابل كل بند من بنود $\varphi$ بمثلث من ثلاثة رؤوس، موسوم كلٌّ منها فوقه بـ«$x_i = 0$» أو «$x_i=1$» بحسب قيمة $x_i$ التي تُرضي الحد المعيّن. ونضع حافة بين كل حدَّين _متناقضين_ (أي موسومين بـ«$x_i=0$» و«$x_i=1$» على الترتيب).](/images/introtcs/original-example3sat2iset.webp){#example3sat2isetfig .margin }
 
 
 
@@ -503,7 +503,7 @@ __القسم الثاني: السلامة.__ اتجاه «السلامة» هو 
 :::
 
 
-![/images/introtcs/lec_12_NP-5.webp](/images/introtcs/original-3sat2ISreduction.webp){#threesattoisfig   }
+![اختزال 3SAT إلى المجموعة المستقلة. على الجانب الأيمن شيفرة _Python_ تنفّذ هذا الاختزال، وعلى الجانب الأيسر مخرَج تجريبي للاختزال. ونستعمل الأسود لـ«حواف المثلثات» والأحمر لـ«حواف التناقض». لاحِظ أن الإسناد المرضي $x^* = 0110$ يقابل المجموعة المستقلة $(0,\neg x_3)$ و$(1, \neg x_0)$ و$(2,x_2)$.](/images/introtcs/original-3sat2ISreduction.webp){#threesattoisfig   }
 
 
 ## Some exercises and anatomy of a reduction. (بعض التمارين وتشريح اختزال)
@@ -520,7 +520,7 @@ _غطاء الرؤوس_ (_vertex cover_) في رسم بياني $G=(V,E)$ هو �
 برهن أنّ $3SAT \leq_p VC$.
 :::
 
-![/images/introtcs/lec_12_NP-6.webp](/images/introtcs/original-vertex_cover.webp){#smallvertexcoverfig .margin }
+![_الغطاء الرأسي_ في رسم بياني هو مجموعة جزئية من الرؤوس تلامس كل الحواف. وفي هذا الرسم البياني ذي $7$ رؤوس، تشكّل الرؤوس الثلاثة المملوءة غطاءً رأسيًا.](/images/introtcs/original-vertex_cover.webp){#smallvertexcoverfig .margin }
 
 
 ::: {.solution data-ref="vertexcoverex"}
@@ -562,7 +562,7 @@ _المجموعة المسيطرة_ (_dominating set_) في رسم بياني $G
 برهن أنّ $ISET \leq_p DS$.
 :::
 
-![/images/introtcs/lec_12_NP-7.webp](/images/introtcs/original-dominatingvc.webp){#dominatingvertexcover .margin }
+![المجموعة المسيطرة مجموعة جزئية $S$ من الرؤوس بحيث يكون كل رأس في الرسم البياني إما في $S$ وإما جارًا لـ$S$. والشكل أعلاه نسختان من الرسم البياني نفسه. فالرؤوس الحمراء على اليسار غطاء رأسي ليس مجموعة مسيطرة، والرؤوس الزرقاء على اليمين مجموعة مسيطرة ليست غطاءً رأسيًا.](/images/introtcs/original-dominatingvc.webp){#dominatingvertexcover .margin }
 
 ::: {.solution data-ref="dominatingsetex"}
 بما أنّنا نعرف أنّ $ISET \leq_p VC$، فإنّ استعمال التعدّدية يكفي أن نُظهر أنّ $VC \leq_p DS$.
@@ -642,7 +642,7 @@ $w_{u,v}$.
 (أي أنّ لـ $3SAT$ خوارزمية زمن متعدد الحدود).
 ومن الجهة المعاكسة (contra positive)، إذا لم يكن لـ $3SAT$ خوارزمية زمن متعدد الحدود فإنّ المجموعة المسيطرة أيضًا ليس لها كذلك.
 
-![/images/introtcs/lec_12_NP-8.webp](/images/introtcs/original-vctodsreduction.webp){#vctodsreductionfig}
+![تنفيذ بلغة Python للاختزال من الغطاء الرأسي إلى المجموعة المسيطرة، مع مثال لرسم بياني مدخل والرسم البياني الناتج. ويتيح هذا الاختزال تحويل خوارزمية متعددة الحدود افتراضية للمجموعة المسيطرة («خنزير يصفر») إلى خوارزمية متعددة الحدود افتراضية للغطاء الرأسي («حصان يطير»).](/images/introtcs/original-vctodsreduction.webp){#vctodsreductionfig}
 
 
 ### Anatomy of a reduction (تشريح الاختزال)
@@ -650,7 +650,7 @@ $w_{u,v}$.
 
 
 
-![/images/introtcs/lec_12_NP-9.webp](/images/introtcs/original-reductionanatomy.webp){#reductionanatomyfig}
+![مكوّنات الاختزال الأربعة، موضّحة للاختزال الخاص من الغطاء الرأسي إلى المجموعة المسيطرة. فالاختزال من المسألة $F$ إلى المسألة $G$ خوارزمية تقابل مدخلًا $x$ لـ$F$ بمدخل $R(x)$ لـ$G$. ولإثبات صحة الاختزال نحتاج إلى إثبات خواص _الكفاءة_: أن تعمل الخوارزمية $R$ في زمن متعدد الحدود، و_التمام_: أنه إذا كان $F(x)=1$ فإن $G(R(x))=1$، و_التسليمية_: أنه إذا كان $F(R(x))=1$ فإن $G(x)=1$.](/images/introtcs/original-reductionanatomy.webp){#reductionanatomyfig}
 
 يعطي اختزال [dominatingsetex](#dominatingsetex){.ref} تصويرًا جيّدًا لتشريح الاختزال.
 ويتألّف الاختزال من أربعة أجزاء:
@@ -725,11 +725,11 @@ __ملاحظة:__ لا يزال هذا القسم فوضويًّا بعض الش
 > ### {.theorem title="صعوبة أطول مسار" #longpaththm}
 $$3SAT \leq_p LONGPATH$$
 
-![/images/introtcs/lec_12_NP-10.webp](/images/introtcs/original-3sat_longest_path_red_without_path.webp){#longpathfig .margin  }
+![يمكننا تحويل صيغة 3SAT $\varphi$ إلى رسم بياني $G$ بحيث يقابل أطول مسار في الرسم البياني $G$ إسنادًا مرضيًا في $\varphi$. ففي هذا الرسم البياني، يقابل الجزء الملوّن بالأسود متغيرات $\varphi$، ويقابل الجزء الملوّن بالأزرق البنود. ولا بدّ لمسار طويل بما يكفي أن «يتلوّى» أولًا في الجزء الأسود، فيختار لكل متغير إما «المسار العلوي» (الذي يقابل إسناده القيمة `True`) وإما «المسار السفلي» (الذي يقابل إسناده القيمة `False`). ثم ليبلغ الطول الأقصى يعبر المسار الجزء الأزرق، حيث لا بدّ، للانتقال بين رأسين يقابلان بندًا مثل $x_{17} \vee \overline{x}_{32} \vee x_{57}$، ألّا يكون الرأسان المقابلان قد عُبرا من قبل.](/images/introtcs/original-3sat_longest_path_red_without_path.webp){#longpathfig .margin  }
 
 
 
-![/images/introtcs/lec_12_NP-11.webp](/images/introtcs/original-3sat_to_longest_path_reduction.webp){#longpathfigtwo .margin  }
+![الرسم البياني أعلاه وقد عُلّم عليه أطول مسار؛ الجزء من المسار المقابل للمتغيرات أخضر، والجزء المقابل للبنود وردي.](/images/introtcs/original-3sat_to_longest_path_reduction.webp){#longpathfigtwo .margin  }
 
 
 > ### {.proofidea data-ref="longpaththm"}
@@ -789,7 +789,7 @@ def TSAT2LONGPATH(φ):
 ولكن إذا فعلنا ذلك، فإنّ الطريقة الوحيدة لبلوغ $t$ هي أن تكون المسارات التي أخذناها قد قابلت إسنادًا مُشبِعًا، إذ إنّنا وإلّا سنكون أمام بند $j$ واحد لا نستطيع بلوغ $t_j$ منه $s_j$ دون استعمال رأس استعملناه من قبل.
 :::
 
-![/images/introtcs/lec_12_NP-12.webp](/images/introtcs/original-3sat2longpath.webp){#threesattwolongpathfig .margin }
+![نتيجة تطبيق اختزال $3SAT$ إلى $LONGPATH$ على الصيغة $(x_0 \vee \neg x_3 \vee x_2 ) \wedge (\neg x_0 \vee x_1 \vee \neg x_2 ) \wedge (x_1 \vee x_2 \vee \neg x_3 )$.](/images/introtcs/original-3sat2longpath.webp){#threesattwolongpathfig .margin }
 
 ### Summary of relations (ملخّص العلاقات)
 
@@ -797,7 +797,7 @@ def TSAT2LONGPATH(φ):
 وسنبيّن في [cooklevinchap](#cooklevinchap){.ref} الاتجاه المعاكس («إذا كان $3SAT \in \mathbf{P}$ فإنّ $F\in \mathbf{P}$») لهذه الدوال، مما يتيح لنا أن نستنتج أنّ لها _تعقيدًا متكافئًا_ (_equivalent complexity_) مع $3SAT$.
 
 
-![/images/introtcs/lec_12_NP-13.webp](/images/introtcs/original-reduction_inc_diagram.webp){#reductiondiagramfig }
+![بيّنّا حتى الآن أن $\mathbf{P} \subseteq \mathbf{EXP}$، وأن عدة مسائل تهمّنا مثل $3SAT$ و$MAXCUT$ في $\mathbf{EXP}$، لكن لا يُعرف هل هي في $\mathbf{P}$ أم لا. غير أنه، بما أن $3SAT \leq_p MAXCUT$، يمكننا استبعاد احتمال أن تكون $MAXCUT \in \mathbf{P}$ بينما $3SAT \not\in \mathbf{P}$. أما علاقة $\mathbf{P_{/poly}}$ بالفئة $\mathbf{EXP}$ فغير معروفة. نعلم أن $\mathbf{EXP}$ لا تحوي $\mathbf{P_{/poly}}$، لأن الأخيرة تحوي دوالّ غير قابلة للحساب، لكننا لا نعلم هل $\mathbf{EXP} \subseteq \mathbf{P_{/poly}}$ أم لا (وإن كان يُعتقد أن الأمر ليس كذلك، وبالخصوص أن $3SAT$ و$MAXCUT$ كلتيهما ليستا في $\mathbf{P_{/poly}}$).](/images/introtcs/original-reduction_inc_diagram.webp){#reductiondiagramfig }
 
 
 

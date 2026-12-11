@@ -23,7 +23,7 @@ source: https://introtcs.org/
 >_"لفهم برنامج لا بدّ أن تصير في آن واحد الماكينة والبرنامج"_، آلان بيرليس، 1982
 
 
-![/images/introtcs/lec_03_computation-1.webp](/images/introtcs/original-wheels_babbage.webp){#babbagewheels .margin  }
+![عجلات حسابية من تصميم تشارلز باباج. الصورة مأخوذة من «دليل التشغيل» لآلة Mark I.](/images/introtcs/original-wheels_babbage.webp){#babbagewheels .margin  }
 
 
 
@@ -75,9 +75,9 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_03_computation-4.webp](/images/introtcs/original-alKhwarizmi.webp){#alKhwarizmi .margin  }
+![صفحات نصية من مخطوطة «الجبر»، وفيها حلول هندسية لمعادلتين تربيعيتين. رقم الحفظ: MS. Huntington 214 fol. 004v-005r.](/images/introtcs/original-alKhwarizmi.webp){#alKhwarizmi .margin  }
 
-![/images/introtcs/lec_03_computation-5.webp](/images/introtcs/original-addition_regrouping.webp){#childrenalg .margin  }
+![شرحٌ موجَّه إلى الأطفال لخوارزمية جمع عددين من رقمين.](/images/introtcs/original-addition_regrouping.webp){#childrenalg .margin  }
 
 
 ولأغراض هذا الكتاب، سنحتاج إلى طريقة أدقّ بكثير لوصف الخوارزميات.
@@ -121,7 +121,7 @@ __تعريف إجرائي للخوارزمية:__ _الخوارزمية_ (algori
 غير أننا سنحتاج إلى بعض الوقت حتى نصل إلى ذلك.
 وسنبدأ بمناقشة ما هي «العمليات الأولية»، وكيف نحوّل وصفًا لخوارزمية إلى عملية فيزيائية فعلية تُنتج مُخرجًا من مُدخل في العالم الحقيقي.
 
-![/images/introtcs/lec_03_computation-6.webp](/images/introtcs/original-compcharoverview.webp){#compchapoverviewfig  }
+![نظرة عامة على نماذج الحوسبة المعرَّفة في هذا الفصل. سنعرض عدة طرائق مكافئة لتمثيل وصفة إجراء حوسبة منتهية. وعلى وجه التحديد، سنبيّن أننا نستطيع نمذجة هذه الحوسبة إما بـ_دائرة منطقية_ أو بـ_برنامج مستقيم_، وأن هذين التمثيلين متكافئان. وسنبيّن أيضًا أننا نستطيع اختيار عملياتنا الأساسية إما من المجموعة $\{ AND , OR , NOT \}$ أو من المجموعة $\{ NAND \}$، وأن هذين الخيارين متكافئان في القدرة. وباختيارنا بين استعمال الدوائر أو البرامج، وبين $\{ AND , OR , NOT \}$ أو $\{ NAND \}$، نحصل على أربع طرائق مكافئة لنمذجة الحوسبة المنتهية. بل إن ثمة خيارات أخرى كثيرة لمجموعات العمليات الأساسية متكافئة في القدرة.](/images/introtcs/original-compcharoverview.webp){#compchapoverviewfig  }
 
 
 ## Computing using AND, OR, and NOT. { #andornotsec } (الحساب باستخدام AND وOR وNOT. { #andornotsec })
@@ -376,7 +376,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 ![الرموز المعيارية للعمليات المنطقية أو «البوابات» $AND$ و$OR$ و$NOT$، فضلًا عن العملية $NAND$ التي نتناولها في [nandsec](#nandsec){.ref}.](/images/introtcs/original-logicgates.webp){#logicgatesfig .margin }
 
 
-![/images/introtcs/lec_03_computation-7.webp](/images/introtcs/original-xorcircuitschemdraw.webp){#smallandornotcircxorfig  .margin  }
+![دائرة ذات بوابات $AND$ و$OR$ و$NOT$ لحساب الدالة $XOR$.](/images/introtcs/original-xorcircuitschemdraw.webp){#smallandornotcircxorfig  .margin  }
 
 
 
@@ -410,7 +410,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 
 
 
-![/images/introtcs/lec_03_computation-8.webp](/images/introtcs/original-booleancircuit.webp){#boolancircfig  }
+![تتكوّن _الدائرة المنطقية_ من _بوابات_ تربطها _أسلاك_ بعضها ببعض وبالـ_مدخلات_. ويصوّر الجانب الأيسر دائرة لها $2$ من المدخلات و$5$ بوابات، إحداها معيَّنة بوابة المخرَج. ويصوّر الجانب الأيمن تقييم هذه الدائرة على المدخل $x\in \{0,1\}^2$ حيث $x_0=1$ و$x_1=0$. وتُحصَّل قيمة كل بوابة بتطبيق الدالة المقابلة ($AND$ أو $OR$ أو $NOT$) على القيم في السلك أو الأسلاك الداخلة إليها. ومخرَج الدائرة على مدخل معطى هو قيمة بوابة المخرَج أو بواباته. وفي هذه الحالة تحسب الدائرة الدالة $XOR$، ومن ثمّ تُخرج $1$ على المدخل $10$.](/images/introtcs/original-booleancircuit.webp){#boolancircfig  }
 
 
 
@@ -428,7 +428,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 ومُخرج $ALLEQ$ هو OR لهذين الشرطين، أي الدائرة ذات 4 بوابات NOT و6 بوابات AND وبوابة OR واحدة المعروضة في [allequalfig](#allequalfig){.ref}.
 :::
 
-![/images/introtcs/lec_03_computation-9.webp](/images/introtcs/original-allequalcirc2.webp){#allequalfig .margin }
+![دائرة منطقية لحساب دالة _التساوي التام_ $ALLEQ:\{0,1\}^4 \rightarrow \{0,1\}$ التي تُخرج $1$ على $x\in \{0,1\}^4$ إذا وفقط إذا كان $x_0=x_1=x_2=x_3$.](/images/introtcs/original-allequalcirc2.webp){#allequalfig .margin }
 
 ### Boolean circuits: a formal definition (الدوائر المنطقية: تعريف رسمي)
 
@@ -614,7 +614,7 @@ Y[0] = OR(temp_2,temp_6)
 :::
 
 
-![/images/introtcs/lec_03_computation-10.webp](/images/introtcs/original-comparecircuit.webp){#aoncmpfig .margin}
+![دائرة لحساب الدالة $CMP$. وتقييم هذه الدائرة على $(1,1,1,0)$ يعطي المخرَج $1$، لأن العدد $3$ (الممثَّل ثنائيًا بـ$11$) أكبر من العدد $2$ (الممثَّل ثنائيًا بـ$10$).](/images/introtcs/original-comparecircuit.webp){#aoncmpfig .margin}
 
 
 
@@ -659,7 +659,7 @@ Y[0] = OR(temp_2,temp_6)
 :::
 
 
-![/images/introtcs/lec_03_computation-11.webp](/images/introtcs/original-aoncircequiv.webp){#aoncircequivfig .margin  }
+![وصفان متكافئان للحوسبة نفسها بـ AND/OR/NOT، مرةً بوصفها برنامج AON ومرةً بوصفها دائرة منطقية.](/images/introtcs/original-aoncircequiv.webp){#aoncircequivfig .margin  }
 
 
 ## Physical implementations of computing devices (digression) {#physicalimplementationsec } (التنفيذات الفيزيائية لأجهزة الحوسبة (استطراد)) {#physicalimplementationsec }
@@ -672,7 +672,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 في هذا القسم سنستعرض بعض هذه التنفيذات، وذلك أولًا لتقدير كيف يمكن ترجمة الدوائر المنطقية مباشرةً إلى العالم الفيزيائي دون المرور بمنظومة العمارة وأنظمة التشغيل والمصرِّفات كاملة، وثانيًا للتأكيد على أن المعالجات القائمة على السيليكون ليست بأي حال الطريقة الوحيدة لإجراء الحوسبة.
 وفعلًا، كما سنرى في [quantumchap](#quantumchap){.ref}، فإن خطًّا بحثيًا ممتعًا جدًا في الآونة الأخيرة يتطلّب استعمال وسائل مختلفة للحوسبة تتيح لنا الاستفادة من _الآثار الميكانيكية الكمّية_ (quantum mechanical effects) لتفعيل أنواع مختلفة من الخوارزميات.
 
-![/images/introtcs/lec_03_computation-12.webp](/images/introtcs/original-crab-gate.webp){#crabfig .margin}
+![بوابات منطقية قائمة على السراطين، من ورقة «Robust soldier-crab ball gate» لغونجي ونيشيياما وآدماتزكي. وهي مثال على بوابة AND تعتمد على نزعة سربين من السراطين قادمين من اتجاهين مختلفين إلى الاندماج في سرب واحد يواصل السير في متوسط الاتجاهين.](/images/introtcs/original-crab-gate.webp){#crabfig .margin}
 
 <blockquote class="twitter-tweet"><p lang="ar" dir="rtl">طريقة باردة جدًا لشرح البوابات المنطقية. <a href="https://t.co/6Wgu2ZKFCx">pic.twitter.com/6Wgu2ZKFCx</a></p>&mdash; Lionel Page (\@page_eco) <a href="https://twitter.com/page_eco/status/1188749430020698112?ref_src=twsrc%5Etfw">October 28, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
@@ -684,7 +684,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 وفي الـ_ترانزستور القياسي_، إذا كانت البوابة «مُفعَّلة» (ON) أمكن للتيار أن يفيض من المصدر إلى المصبّ، وإذا كانت «معطَّلة» (OFF) لم يستطع.
 وفي الـ_ترانزستور التكاملي_ (complementary transistor) يكون هذا معكوسًا: إذا كانت البوابة «معطَّلة» أمكن للتيار أن يفيض من المصدر إلى المصبّ، وإذا كانت «مُفعَّلة» لم يستطع.
 
-![/images/introtcs/lec_03_computation-13.webp](/images/introtcs/original-transistor_water.webp){#transistor-water-fig .margin  }
+![يمكننا تنفيذ منطق الترانزستورات بالماء. فضغط الماء من البوابة يغلق صنبورًا بين المصدر والمصب أو يفتحه.](/images/introtcs/original-transistor_water.webp){#transistor-water-fig .margin  }
 
 هناك عدة طرق لتنفيذ منطق الترانزستور.
 فمثلًا، يمكننا استعمال الصنابير لتنفيذه بواسطة ضغط الماء (انظر [transistor-water-fig](#transistor-water-fig){.ref}). وقد يبدو هذا مجرد فضول، لكن هناك مجال يُعرف بـ[التحكّم الموائع](https://en.wikipedia.org/wiki/Fluidics) (fluidics) يعنى بتنفيذ العمليات المنطقية باستعمال السوائل أو الغازات. ومن بين دوافعه العمل في ظروف بيئية قاسية مثل الفضاء أو أرض المعركة، حيث لن تصمد المعدات الإلكترونية القياسية.
@@ -699,11 +699,11 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 وفي عام 1965 تنبّأ جوردون مور بأن عدد الترانزستورات في كل دائرة متكاملة سيتضاعف كل عام (انظر [moorefig](#moorefig){.ref})، وأن هذا سيؤدي إلى «عجائب مثل الحواسيب المنزلية —أو على الأقلّ أطراف طرفية موصولة بحاسوب مركزي— وضوابط آلية للسيارات، ومعدّات اتصالات شخصية محمولة».
 ومنذ ذلك الحين، ظلّت هذه «قانون مور» المزعوم (في نسخ معدَّلة منه) يسير بقوة، وإن كان النمو الأُسّي لا يمكن أن يستمر إلى الأبد، فبعض القيود الفيزيائية بدأت بالفعل [تظهر للعلن](http://www.nature.com/news/the-chips-are-down-for-moore-s-law-1.19338).
 
-![/images/introtcs/lec_03_computation-14.webp](/images/introtcs/original-gordon_moore.webp){#moorefig .margin  }
+![عدد الترانزستورات في الدائرة المتكاملة من 1959 إلى 1965، وتنبؤ باستمرار النمو الأسّي عقدًا آخر على الأقل. الصورة مأخوذة من «Cramming More Components onto Integrated Circuits» لغوردون مور، 1965.](/images/introtcs/original-gordon_moore.webp){#moorefig .margin  }
 
-![/images/introtcs/lec_03_computation-15.webp](/images/introtcs/original-moore_cartoon.webp){#moore-cartoon-fig .margin  }
+![رسم كاريكاتوري من مقال غوردون مور «يتنبأ» فيه بتبعات التحسّن الجذري في كثافة الترانزستورات.](/images/introtcs/original-moore_cartoon.webp){#moore-cartoon-fig .margin  }
 
-![/images/introtcs/lec_03_computation-16.webp](/images/introtcs/original-1200px-Moore's_Law_over_120_Years.webp){#kurzweil-fig .margin  }
+![النمو الأسّي في القدرة الحسابية خلال المئة والعشرين عامًا الماضية. الرسم البياني من إعداد ستيف يورفيتسون، امتدادًا لرسم بياني سابق لراي كورزويل.](/images/introtcs/original-1200px-Moore's_Law_over_120_Years.webp){#kurzweil-fig .margin  }
 
 
 
@@ -775,9 +775,9 @@ $T_{w,t}:\{0,1\}^k \rightarrow \{0,1\}$ التي تُسقط $x\in \{0,1\}^k$ ع�
 
 
 
-![/images/introtcs/lec_03_computation-20.webp](/images/introtcs/original-marble.webp){#marblefig .margin  }
+![تنفيذ مادي لبوابة NAND بالكرات الزجاجية. يُمثَّل كل سلك في الدائرة المنطقية بزوج من الأنابيب يمثّل القيمتين $0$ و$1$ على الترتيب، ومن ثمّ يكون للبوابة أربعة أنابيب مدخلات (اثنان لكل مدخل منطقي) وأنبوبا مخرجات. فإذا كان في أحد أنابيب المدخلات الممثّلة للقيمة $0$ كرة، اندفعت تلك الكرة إلى أنبوب المخرَج الممثّل للقيمة $1$. (يمثّل الخط المتقطّع أداة تضمن ألّا يندفع في الأنبوب أكثر من كرة واحدة.) وإذا كان في أنبوبَي المدخلات الممثّلين للقيمة $1$ كرتان، علقت الكرة الأولى واندفعت الثانية إلى أنبوب المخرَج الممثّل للقيمة $0$.](/images/introtcs/original-marble.webp){#marblefig .margin  }
 
-![/images/introtcs/lec_03_computation-21.webp](/images/introtcs/original-gadget.webp){#gadgetfig .margin  }
+![«أداة» في أنبوب تضمن ألّا يمرّ فيها أكثر من كرة واحدة. فأول كرة تمرّ ترفع الحاجز فيسدّ الطريق على الكرات الجديدة.](/images/introtcs/original-gadget.webp){#gadgetfig .margin  }
 
 ![لعبة [Turing Tumble](https://www.turingtumble.com/) تحتوي تنفيذًا للبوابات المنطقية باستعمال الكرات.](/images/introtcs/original-turingtumble.webp){#turingtumblefig .margin  }
 
@@ -833,7 +833,7 @@ $$
 ويمكن التعبير عن الصيغة نفسها أيضًا بدائرة ببوابات NAND، انظر [majnandcircfig](#majnandcircfig){.ref}.
 :::
 
-![/images/introtcs/lec_03_computation-23.webp](/images/introtcs/original-majfromnand.webp){#majnandcircfig .margin  }  
+![دائرة ببوابات NAND لحساب دالة الأغلبية على ثلاثة بتات.](/images/introtcs/original-majfromnand.webp){#majnandcircfig .margin  }  
 
 
 
@@ -861,7 +861,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_03_computation-24.webp](/images/introtcs/original-nandcircxor.webp){#cornandcircfig .margin  }  
+![دائرة ببوابات NAND لحساب XOR لبتين.](/images/introtcs/original-nandcircxor.webp){#cornandcircfig .margin  }  
 
 وفعلًا، يمكننا إثبات المبرهنة التالية:
 
@@ -932,7 +932,7 @@ Let $y_n \leftarrow c_n$.
 
 
 
-![/images/introtcs/lec_03_computation-25.webp](/images/introtcs/original-incrementfromnand.webp){#nandincrememntcircfig  .margin }
+![دائرة NAND تحسب دالة _الزيادة_ على $4$ بتات.](/images/introtcs/original-incrementfromnand.webp){#nandincrememntcircfig  .margin }
 
 
 
@@ -1011,7 +1011,7 @@ Y[0] = NAND(v,w)
 لكل $f:\{0,1\}^n \rightarrow \{0,1\}^m$ و$s \geq m$، يكون $f$ قابلًا للحساب ببرنامج NAND-CIRC من $s$ سطرًا إذا ونحو فقط كان قابلًا للحساب بدائرة NAND ذات $s$ بوابة.
 
 
-![/images/introtcs/lec_03_computation-26.webp](/images/introtcs/original-nandcircuitequiv.webp){#progandcircfig   .margin  }
+![برنامج NAND والدائرة المقابلة له. لاحِظ أن كل سطر في البرنامج يقابل بوابة في الدائرة.](/images/introtcs/original-nandcircuitequiv.webp){#progandcircfig   .margin  }
 
 
 نُغفل برهان [NANDcircslequivthm](#NANDcircslequivthm){.ref} لأنه يسير على الخطوط نفسها تمامًا كتكافؤ الدوائر المنطقية مع برنامج AON-CIRC ([slcircuitequivthm](#slcircuitequivthm){.ref}).
@@ -1109,7 +1109,7 @@ $$
 
 ### Specification vs. implementation (again) {#specvsimplrem} (المواصفة مقابل التنفيذ (مرة أخرى)) {#specvsimplrem}
 
-![/images/introtcs/lec_03_computation-27.webp](/images/introtcs/original-specvsimpl.webp){#specvsimplfig }
+![من الجوهري التمييز بين _مواصفة_ مهمة حسابية، أي _ما_ هي الدالة المطلوب حسابها، و_تنفيذها_، أي الخوارزمية أو البرنامج أو الدائرة التي تحوي تعليمات _كيف_ تُقابل مدخلات بمخرجات. فالدالة نفسها يمكن حسابها بطرائق كثيرة مختلفة.](/images/introtcs/original-specvsimpl.webp){#specvsimplfig }
 
 
 كما ناقشنا في [secimplvsspec](#secimplvsspec){.ref}، فإن أحد أهم التمييزات في هذا الكتاب هو تمييز _المواصفة_ عن _التنفيذ_، أي فصل «ماذا» عن «كيف» (انظر [specvsimplfig](#specvsimplfig){.ref}).

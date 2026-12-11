@@ -27,7 +27,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_08a_restricted_models-1.webp](/images/introtcs/original-restrictedoverview.webp){#restrictedmodelsoverviewfig}
+![بعض نماذج الحوسبة المقيَّدة. رأينا بالفعل نموذجين مكافئين مقيَّدين للحوسبة: التعبيرات النمطية والآلات الذاتية المحدودة الحتمية. ونعرض نموذجًا أقوى: قواعد السياق الحر. ونقدّم أيضًا أدوات تُبرهن أن بعض الدوال _لا يمكن_ حسابها في هذه النماذج.](/images/introtcs/original-restrictedoverview.webp){#restrictedmodelsoverviewfig}
 
 
 

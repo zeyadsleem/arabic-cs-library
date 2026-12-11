@@ -59,7 +59,7 @@ source: https://introtcs.org/
 أي إنّ الدالة المنطقية $F$ تنتمي إلى $\mathbf{NP}$ إذا كان $F$ من الشكل الذي، على مدخل سلسلة $x$، تكون $F(x)=1$ إذا وفقط إذا وُجدت سلسلة «حلّ» $w$ بحيث يحقّق الزوج $(x,w)$ شرطًا يمكن التحقّق منه في وقت متعدد الحدود.
 وبصياغة رسمية، يُعرَّف $\mathbf{NP}$ على النحو التالي:
 
-![/images/introtcs/lec_13_Cook_Levin-1.webp](/images/introtcs/original-NPdefinitionfig.webp){#NPdeffigfig .margin  }
+![تقابل الفئة $\mathbf{NP}$ مسائل يمكن _التحقق منها بكفاءة_. أي أنها فئة الدوال $F$ التي يكون فيها $F(x)=1$ إذا وُجد «حل» $w$ طوله كثير حدود في $|x|$ يمكن التحقق منه بخوارزمية $V$ متعددة الحدود.](/images/introtcs/original-NPdefinitionfig.webp){#NPdeffigfig .margin  }
 
 ::: {.definition title="NP" #NP-def}
 نقول إنّ $F:\{0,1\}^* \rightarrow \{0,1\}$ تنتمي إلى $\mathbf{NP}$ إذا وُجد عدد صحيح $a>0$ ودالة $V:\{0,1\}^* \rightarrow \{0,1\}$ بحيث $V\in \mathbf{P}$ ولكلّ $x\in \{0,1\}^n$،
@@ -283,7 +283,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 والبتّ في ما إذا كان $\mathbf{P}=\mathbf{NP}$ أم لا معروف بـ [مسألة $\mathbf{P}$ مقابل $\mathbf{NP}$](https://en.wikipedia.org/wiki/P_versus_NP_problem).
 وقد [قُدِّمت](http://www.claymath.org/millennium-problems/p-vs-np-problem) جائزة بمليون دولار لحلّ هذه المسألة، وكُتب عنها [كتاب شعبي](https://www.amazon.com/dp/B00BKZYGUY)، ويخرج كلّ عام بحثٌ جديد يدّعي برهان $\mathbf{P}=\mathbf{NP}$ أو $\mathbf{P}\neq\mathbf{NP}$، ليبتلعه الفحص النقدي في النهاية.
 
-![/images/introtcs/lec_13_Cook_Levin-2.webp](/images/introtcs/original-PNPscenarios.webp){#PNPscenariosfig .margin  }
+![العالم إذا كان $\mathbf{P}\neq \mathbf{NP}$ (يسارًا) وإذا كان $\mathbf{P}=\mathbf{NP}$ (يمينًا). في الحالة الأولى تكون مجموعة مسائل $\mathbf{NP}$ التامة منفصلة عن $\mathbf{P}$، وتبيّن مبرهنة لادنر وجود مسائل ليست في $\mathbf{P}$ وليست $\mathbf{NP}$ تامة. (وثمة قلة ملحوظة من المرشحين الطبيعيين لمسائل كهذه، ومن أمثلتها البارزة الصيغ القرارية لمسائل مثل تحليل الأعداد الصحيحة إلى عوامل، وأقصر متجه في شبيكة، وإيجاد توازنات ناش.) وفي الحالة الثانية، أي $\mathbf{P}=\mathbf{NP}$، تفقد فكرة التمام في $\mathbf{NP}$ معناها، إذ تصير جميع الدوال في $\mathbf{P}$ تقريبًا (عدا الدالتين التافيتين الثابتتين صفرًا وواحدًا) $\mathbf{NP}$ تامة.](/images/introtcs/original-PNPscenarios.webp){#PNPscenariosfig .margin  }
 
 ومن أغرب الغموضات في الحساب أنّ الناس لاحظوا «قانونًا تجريبيًّا للصفر والواحد» أو «ثنائية» معيّنة في التعقيد الحاسوبي للمسائل الطبيعيّة، بالمعنى أنّ كثيرًا من المسائل الطبيعيّة إمّا تنتمي إلى $\mathbf{P}$ (وكثيرًا ما في $TIME(O(n))$ أو $TIME(O(n^2))$)، وإمّا أنّها $NP$-صعبة.
 وهذا مرتبطٌ بالواقعة أنّه بالنسبة لمعظم المسائل الطبيعيّة، أفضل خوارزمية معروفة هي إمّا أُسّية أو متعدّدة الحدود، مع وجود أمثلة ليست قليلة يكون فيها أفضل زمن تشغيل بعض التعقيد الوسيط الغريب مثل $2^{2^{\sqrt{\log n}}}$.
@@ -292,7 +292,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-3.webp](/images/introtcs/original-PNPmap.webp){#complexitymapfig .margin  }
+![تصوير تقريبي للوضع (المحدَّس) للمسائل في الزمن الأسّي. والألوان الأغمق تقابل زمن تشغيل أطول، والدائرة في الوسط هي المسائل في $\mathbf{P}$. والفئة $\mathbf{NP}$ فئة فائقة لـ$\mathbf{P}$ (يُحدَّس أنها فئة فائقة فعلية)، ومسائل $\mathbf{NP}$ التامة (أو $\mathbf{NPC}$ للاختصار) هي المسائل «الأصعب» في $\mathbf{NP}$، بمعنى أن حل إحداها يستلزم حل كل مسائل $\mathbf{NP}$ الأخرى. ويُحدَّس أن كل مسائل $\mathbf{NP}$ التامة تتطلب زمنًا لا يقلّ عن $\exp(n^\epsilon)$ من أجل ثابت $\epsilon>0$، وأن كثيرًا منها يتطلب زمنًا $\exp(\Omega(n))$. ولا يُعتقد أن _المحدِّد الدائم_ (permanent) داخل $\mathbf{NP}$، وإن كان $\mathbf{NP}$ صعبًا، أي أن وجود خوارزمية متعددة الحدود له يستلزم $\mathbf{P}=\mathbf{NP}$.](/images/introtcs/original-PNPmap.webp){#complexitymapfig .margin  }
 
 
 
@@ -428,7 +428,7 @@ $$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-4.webp](/images/introtcs/original-nandsatto3nandreduction.webp){#nandsattothreenandfig  }
+![شيفرة Python تختزل حالة $Q$ من $NANDSAT$ إلى حالة $\Psi$ من $3NAND$. وفي المثال أعلاه نحول برنامج NAND-CIRC `xor5`، الذي له $5$ متغيرات مدخلات و$16$ سطرًا، إلى صيغة $3NAND$ هي $\Psi$ ولها $24$ متغيرًا و$20$ بندًا. ولأن `xor5` تُخرج $1$ على المدخل $1,0,0,1,1$، يوجد إسناد $z \in \{0,1\}^{24}$ لـ$\Psi$ بحيث $(z_0,z_1,z_2,z_3,z_4)=(1,0,0,1,1)$ وتقييم $\Psi$ على $z$ هو _صواب_.](/images/introtcs/original-nandsatto3nandreduction.webp){#nandsattothreenandfig  }
 
 
 ::: {.proof #proof-threenand-thm data-ref="threenand-thm"}
@@ -503,7 +503,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_13_Cook_Levin-5.webp](/images/introtcs/original-indsetfromnandsat.webp){#indsetfromnandsatfig   }
+![حالة من مسألة _المجموعة المستقلة_ محصَّلة بتطبيق الاختزالات $NANDSAT \leq_p 3NAND \leq_p 3SAT \leq_p ISAT$ بدءًا من برنامج NAND-CIRC `xor5`.](/images/introtcs/original-indsetfromnandsat.webp){#indsetfromnandsatfig   }
 
 
 
@@ -518,7 +518,7 @@ $$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-6.webp](/images/introtcs/original-inclusion_npc.webp){#npcinclusionfig }
+![نعتقد أن $\mathbf{P} \neq \mathbf{NP}$ وأن كل مسائل $\mathbf{NP}$ التامة تقع خارج $\mathbf{P}$، لكننا لا نستطيع استبعاد احتمال أن $\mathbf{P}=\mathbf{NP}$. غير أننا نستطيع استبعاد احتمال أن تكون _بعض_ مسائل $\mathbf{NP}$ التامة في $\mathbf{P}$ وبعضها ليس كذلك، لأننا نعلم أنه لو كانت مسألة واحدة $\mathbf{NP}$ تامة في $\mathbf{P}$ لكان $\mathbf{P}=\mathbf{NP}$. أما العلاقة بين $\mathbf{P_{/poly}}$ و$\mathbf{NP}$ فغير معروفة، وإن كان يمكن البرهنة على أنه لو كانت مسألة واحدة $\mathbf{NP}$ تامة في $\mathbf{P_{/poly}}$ لكان $\mathbf{NP} \subseteq \mathbf{P_{/poly}}$.](/images/introtcs/original-inclusion_npc.webp){#npcinclusionfig }
 
 > ### { .recap }
 * كثير من المسائل التي لا نعرف لها خوارزميات تعمل في وقت متعدد الحدود هي $NP$-كاملة، وهذا يعني أنّ إيجاد خوارزمية تعمل في وقت متعدد الحدود لأحدها سيستلزم خوارزمية من هذا النوع _لكلّ_ها.

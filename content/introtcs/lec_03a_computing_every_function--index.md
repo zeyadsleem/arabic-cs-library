@@ -347,7 +347,7 @@ ADD([1,1,1,0,0],[1,0,0,0,0]);;
 لكل $n\in \N$، لتكن $ADD_n:\{0,1\}^{2n}\rightarrow \{0,1\}^{n+1}$ الدالة التي، عند إعطائها $x,x'\in \{0,1\}^n$، تحسب تمثيل مجموع العددين اللذين يمثّلهما $x$ و$x'$. عندئذٍ يوجد ثابت $c \leq 30$ بحيث لكل $n$ يوجد برنامج NAND-CIRC من $cn$ سطرًا على الأكثر يحسب $ADD_n$.^[يمكن تحسين قيمة $c$ إلى $9$، انظر [halffulladderex](#halffulladderex){.ref}.]
 
 
-![/images/introtcs/lec_03a_computing_every_function-1.webp](/images/introtcs/original-addnumberoflines.webp){#addnumoflinesfig .margin  }
+![عدد الأسطر في برنامج NAND-CIRC لجمع عددين من $n$ بت، بدلالة $n$، من أجل $n$ بين $1$ و$100$. هذا ليس أكفأ برنامج لهذه المهمة، لكن النقطة المهمة أنه على الصورة $O(n)$.](/images/introtcs/original-addnumberoflines.webp){#addnumoflinesfig .margin  }
 
 
 وبعد أن يتوفّر لدينا الجمع، يمكننا استعمال خوارزمية المدرسة الابتدائية للحصول على الضرب أيضًا، وبذلك نحصل على المبرهنة التالية:
@@ -451,7 +451,7 @@ $$
 $L(k) \leq 2\cdot 4 (2^{k-1}-1) + 4 = 4(2^k - 1)$ وهو ما كنا نريد إثباته.
 انظر [lookuplinesfig](#lookuplinesfig){.ref} لتجد رسمًا بيانيًا لعدد الأسطر الفعلي في تنقيذنا لدالة $LOOKUP_k$.
 
-![/images/introtcs/lec_03a_computing_every_function-2.webp](/images/introtcs/original-lookup_numlines.webp){#lookuplinesfig .margin  }
+![عدد الأسطر في تنفيذنا للدالة `LOOKUP_k` بدلالة $k$ (أي طول الفهرس). وعدد الأسطر في تنفيذنا نحو $3 \cdot 2^k$.](/images/introtcs/original-lookup_numlines.webp){#lookuplinesfig .margin  }
 
 
 ## Computing _every_ function { #seccomputeallfunctions } (حساب _كل_ دالة { #seccomputeallfunctions })
@@ -585,7 +585,7 @@ $$
 g(a)_b = f(ab) \;. \label{eqcomputefusinggeffcircuit}
 $$
 
-![/images/introtcs/lec_03a_computing_every_function-3.webp](/images/introtcs/original-efficient_circuit_allfunc.webp){#efficient_circuit_allfuncfig}
+![يمكننا حساب $f:\{0,1\}^n \rightarrow \{0,1\}$ على المدخل $x=ab$، حيث $a\in \{0,1\}^k$ و$b\in \{0,1\}^{n-k}$، بحساب السلسلة النصية $g(a)$ ذات الطول $2^{n-k}$ التي تقابل جميع قيم $f$ على المدخلات التي تبدأ بـ$a$، ثم إخراج الإحداثية رقم $b$ من هذه السلسلة.](/images/introtcs/original-efficient_circuit_allfunc.webp){#efficient_circuit_allfuncfig}
 
 
 تعني [eqcomputefusinggeffcircuit](#eqcomputefusinggeffcircuit){.eqref} أنّ لكل $x\in \{0,1\}^n$، إذا كتبنا $x=ab$ مع $a\in \{0,1\}^k$ و$b\in \{0,1\}^{n-k}$، فإننا نستطيع حساب $f(x)$ بحساب النص $T=g(a)$ الطويل من $2^{n-k}$ أولًا، ثم بحساب $LOOKUP_{n-k}(T\;,\; b)$ لاسترجاع العنصر من $T$ عند الموضع المقابل لـ $b$ (انظر [efficient_circuit_allfuncfig](#efficient_circuit_allfuncfig){.ref}).
@@ -609,7 +609,7 @@ $\{0,1\}^k$ على $\{0,1\}$.
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-4.webp](/images/introtcs/original-computemanyfunctions.webp){#computemanyfunctionsfig .margin }
+![إذا كانت $g_0,\ldots, g_{N-1}$ مجموعة دوالّ تحوّل كلٌّ منها $\{0,1\}^k$ إلى $\{0,1\}$، بحيث لا يزيد عدد الدوال المتمايزة منها على $S$، فإنه لكل $a\in \{0,1\}^k$ يمكننا حساب القيم كلها $g_0(a),\ldots,g_{N-1}(a)$ بما لا يزيد على $O(S \cdot 2^k + N)$ عملية، بحساب الدوال المتمايزة أولًا ثم نسخ القيم الناتجة.](/images/introtcs/original-computemanyfunctions.webp){#computemanyfunctionsfig .margin }
 
 في حالتنا، ولأنّ عدد الدوال المتمايزة التي تُسقط $\{0,1\}^k$ على $\{0,1\}$ هو $2^{2^k}$ على الأكثر، يمكننا حساب الدالة $g$ (وبالتالي أيضًا $f$ بموجب [eqcomputefusinggeffcircuit](#eqcomputefusinggeffcircuit){.eqref}) باستعمال
 $$O(2^{2^k} \cdot 2^k + 2^{n-k}) \label{eqboundoncostg}$$
@@ -691,7 +691,7 @@ $$
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-5.webp](/images/introtcs/original-deltafunc.webp){#deltafuncfig .margin }
+![لكل سلسلة نصية $\alpha\in \{0,1\}^n$، توجد دائرة منطقية من $O(n)$ بوابة لحساب الدالة $\delta_\alpha:\{0,1\}^n \rightarrow \{0,1\}$ التي يكون فيها $\delta_\alpha(x)=1$ إذا وفقط إذا كان $x=\alpha$. والدائرة بسيطة جدًا. فبمعطى المدخل $x_0,\ldots,x_{n-1}$ نحسب AND للقيم $z_0,\ldots,z_{n-1}$، حيث $z_i=x_i$ إذا كان $\alpha_i=1$، و$z_i = NOT(x_i)$ إذا كان $\alpha_i=0$. ومع أن الدوائر المنطقية لا تحوي، من حيث الشكل، إلا بوابة لحساب AND لمدخلين، فإننا نستطيع تنفيذ AND لعدد $n$ من المدخلات بتركيب $n$ من بوابات AND ذات المدخلين.](/images/introtcs/original-deltafunc.webp){#deltafuncfig .margin }
 
 
 ## The class $SIZE_{n,m}(s)$ {#secdefinesizeclasses } (الصنف $SIZE_{n,m}$) {#secdefinesizeclasses }
@@ -735,7 +735,7 @@ $$
 
 
 
-![/images/introtcs/lec_03a_computing_every_function-6.webp](/images/introtcs/original-cucumber.webp){#cucumberfig .margin  }
+![«الخطأ في المقولة» سؤال مثل «هل الخيار زوجي أم فردي؟» لا معنى له أصلًا. وفي هذا الكتاب، أحد أنواع الخطأ في المقولة التي ينبغي الحذر منها هو الخلط بين _الدوال_ و_البرامج_ (أي الخلط بين _المواصفات_ و_التنفيذات_). فإذا كانت $C$ دائرة أو برنامجًا، فالسؤال هل $C \in SIZE_{n,1}(s)$ خطأ في المقولة، لأن $SIZE_{n,1}(s)$ مجموعة _دوال_ لا برامج ولا دوائر.](/images/introtcs/original-cucumber.webp){#cucumberfig .margin  }
 
 
 يمكن صياغة النتائج التي رأيناها في هذا الفصل على صورة أنّ $ADD_n \in SIZE_{2n,n+1}(100 n)$

@@ -54,7 +54,7 @@ source: https://introtcs.org/
 انظر [turingcompletefig](#turingcompletefig){.ref} لمحة عامة عن نتائج هذا الفصل.
 :::
 
-![/images/introtcs/lec_07_other_models-1.webp](/images/introtcs/original-turingcomplete.webp){#turingcompletefig}
+![بعض النماذج المكافئة لآلة تورينج. كل هذه النماذج مكافئة في القدرة لآلات تورينج (أو، على التكافؤ، لبرامج NAND-TM)، بمعنى أنها تحسب الفئة نفسها من الدوال تمامًا. وكلها نماذج لحساب دوال _غير منتهية_ تأخذ مدخلات غير محدودة الطول. وفي المقابل، لا تستطيع الدوائر المنطقية/برامج NAND-CIRC إلا حساب دوال _منتهية_، ومن ثمّ فهي ليست تامة تورينج.](/images/introtcs/original-turingcomplete.webp){#turingcompletefig}
 
 ## RAM machines and NAND-RAM (آلات RAM وNAND-RAM)
 
@@ -74,7 +74,7 @@ source: https://introtcs.org/
 بالإضافة إلى مصفوفة الذاكرة، تحتوي آلة RAM أيضًا على عدد ثابت من _السجلات_ (registers) $r_0,\ldots,r_{k-1}$، يمكن لكل منها أن يحتوي كلمة واحدة أيضًا.
 
 
-![/images/introtcs/lec_07_other_models-2.webp](/images/introtcs/original-rammachine.webp){#rammachinefig  .margin }
+![تحوي _آلة RAM_ عددًا منتهيًا من السجلات المحلية، يحمل كلٌّ منها عددًا صحيحًا، ومصفوفة ذاكرة غير محدودة. وتستطيع إجراء عمليات حسابية على سجلها، وكذلك تحميل محتويات الذاكرة عند العنوان الذي يدلّ عليه العدد في السجل $r'$ إلى السجل $r$.](/images/introtcs/original-rammachine.webp){#rammachinefig  .margin }
 
 
 تشمل العمليات التي تستطيع آلة RAM تنفيذها:
@@ -85,7 +85,7 @@ source: https://introtcs.org/
 
 * __مسار التنفيذ:__ كما في حالة آلات تورينج، يمكن أن يعتمد اختيار أمر التعليمات التالي على حالة آلة RAM، وهي محدَّدة بمحتوى سجلها.
 
-![/images/introtcs/lec_07_other_models-3.webp](/images/introtcs/original-ramvsturing.webp){#ramvsturingfig .margin}
+![جوانب مختلفة من آلات RAM وآلات تورينج. تستطيع آلات RAM تخزين أعداد صحيحة في سجلاتها المحلية، والقراءة والكتابة في ذاكرتها عند موضع يحدّده سجل. وفي المقابل، لا تصل آلات تورينج إلى ذاكرتها إلا في موضع الرأس، الذي يتحرك موضعًا واحدًا إلى اليمين أو اليسار في كل خطوة على الأكثر.](/images/introtcs/original-ramvsturing.webp){#ramvsturingfig .margin}
 
 
 لن نقدّم تعريفًا رسميًا لآلات RAM، وإن كان قسم ملاحظات المراجع ([othermodelsbibnotes](#othermodelsbibnotes){.ref}) يحتوي على مصادر لمثل هذه التعريفات.
@@ -277,7 +277,7 @@ stackpointer -= one
 ## Turing equivalence (discussion) (تكافؤ تورينج (مناقشة))
 
 
-![/images/introtcs/lec_07_other_models-4.webp](/images/introtcs/original-FortranProg.webp){#fortranfig .margin  }
+![بطاقة مثقّبة تقابل عبارة Fortran.](/images/introtcs/original-FortranProg.webp){#fortranfig .margin  }
 
 
 
@@ -307,7 +307,7 @@ stackpointer -= one
 استخدامنا لآلات تورينج / NAND-TM وآلات RAM / NAND-RAM مشابه جدًا للطريقة التي يستخدم بها الناس في الممارسة لغات البرمجة عالية ومنخفضة المستوى.
 عندما يريد أحدهم إنتاج جهاز ينفّذ البرامج، يكون من الأنسب فعل ذلك بلغة برمجة بسيطة جدًا و"منخفضة المستوى". وعندما يريد أحدهم وصف خوارزمية، يكون من الأنسب استخدام أعلى صيغة رسمية ممكنة.
 
-![/images/introtcs/lec_07_other_models-5.webp](/images/introtcs/original-have_your_cake_and_eat_it_too-img-intro.webp){#cakefig .margin  }
+![بامتلاكنا لغتين متكافئتين، NAND-TM وNAND-RAM، يمكننا «أن نحتفظ بالكعكة ونأكلها في آن»، فنستعمل NAND-TM حين نريد إثبات أن البرامج _لا تستطيع_ فعل شيء، ونستعمل NAND-RAM أو غيرها من اللغات عالية المستوى حين نريد إثبات أن البرامج _تستطيع_ فعل شيء.](/images/introtcs/original-have_your_cake_and_eat_it_too-img-intro.webp){#cakefig .margin  }
 
 ::: { .bigidea #eatandhavecake }
 باستخدام نتائج التكافؤ مثل التكافؤ بين آلات تورينج وآلات RAM، يمكننا أن «نأكل الكعكة ونحتفظ بها أيضًا».
@@ -349,7 +349,7 @@ Return "disconnected"
 وأخيرًا، إذا أردنا وصف التنفيذ بدقّة، لقَدّمنا الشيفرة الكاملة للبرنامج (أو تمثيلًا دقيقًا آخر تمامًا، مثلًا على شكل قائمة من الثنائيات (tuples)).
 ونسمّي هذا وصفًا _رسميًا_ أو _منخفض المستوى_.
 
-![/images/introtcs/lec_07_other_models-6.webp](/images/introtcs/original-levelsofdescription.webp){#levelsdescfig   }
+![يمكننا وصف الخوارزمية على مستويات مختلفة من الدقة والتفصيل والإحكام. في أعلى مستوى نكتب الفكرة بالكلمات فحسب، ونُسقط كل تفاصيل التمثيل والتنفيذ. وفي المستوى الوسيط (المعروف أيضًا بـ_التنفيذ_ أو _الشيفرة شبه البرمجية_) نعطي من تفاصيل التنفيذ ما يتيح لغيرنا استنتاجه، وإن لم نبلغ تقديم الشيفرة كاملة. وأدنى مستوى هو الذي تُكتب فيه الشيفرة الفعلية أو الوصف الرياضي كاملًا. ولكل من هذه المستويات فائدته، والتنقّل بينها من أهم مهارات عالم الحاسوب.](/images/introtcs/original-levelsofdescription.webp){#levelsdescfig   }
 
 
 رغم أننا بدأنا بوصف برامج NAND-CIRC وNAND-TM وNAND-RAM على المستوى الرسمي الكامل، فإننا مع تقدّمنا في هذا الكتاب سننتقل إلى التنفيذ والوصف عالي المستوى.
@@ -433,7 +433,7 @@ _النموذج الحوسبي_ هو دالة $\mathcal{M}:\{0,1\}^* \rightarrow
 
 
 
-![/images/introtcs/lec_07_other_models-8.webp](/images/introtcs/original-onetwodimensionalca.webp){#onetwodimcellularautomatafig}
+![في _الأوتوماتا الخلوية ثنائية البعد_ تقع كل خلية في الموضع $i,j$ من أجل بعض الأعداد الصحيحة $i,j \in \Z$. و_حالة_ الخلية قيمة $A_{i,j} \in \Sigma$ من أجل أبجدية منتهية $\Sigma$. وفي خطوة زمنية معطاة، تُعدَّل حالة الخلية وفق دالة تُطبَّق على حالة $(i,j)$ وجميع جيرانه $(i \pm 1, j\pm 1)$. وفي _الأوتوماتا الخلوية أحادية البعد_ تقع كل خلية في الموضع $i\in \Z$، وتعتمد حالة $A_i$ للخلية $i$ في الخطوة التالية على حالتها الحالية وعلى حالة جاريها $i-1$ و$i+1$.](/images/introtcs/original-onetwodimensionalca.webp){#onetwodimcellularautomatafig}
 
 نظرًا لأن خلايا لعبة الحياة مرتَّبة في شبكة ثنائية البعد لا نهائية، فإنها مثال على _آلية خلوية ثنائية البعد_.
 ويمكننا أيضًا أن ندرس الحالة الأبسط هي حالة من _آلية خلوية أحادية البعد_، حيث تُرتَّب الخلايا في خط لا نهائي، انظر [onetwodimcellularautomatafig](#onetwodimcellularautomatafig){.ref}.
@@ -876,9 +876,9 @@ $$
 
 
 
-![/images/introtcs/lec_07_other_models-12.webp](/images/introtcs/original-lambdalist.webp){#lambdalistfig   }
+![تُبنى القائمة $\langle x_0,x_1,x_2 \rangle$ في حساب لامبدا من الذيل إلى الرأس، ببناء الثنائي $\langle x_2,NIL\rangle$، ثم الثنائي $\langle x_1, \langle x_2,NIL\rangle \rangle$، وأخيرًا الثنائي $\langle x_0,\langle x_1,\langle x_2,NIL \rangle\rangle\rangle$. أي أن القائمة ثنائي عنصره الأول هو العنصر الأول من القائمة وعنصره الثاني هو بقية القائمة. ويصوّر الشكل الأيسر هذا البناء «ثنائيات داخل ثنائيات»، وإن كان أسهل غالبًا أن نتصوّر القائمة «سلسلة»، كما في الشكل الأيمن، حيث يُنظر إلى العنصر الثاني من كل ثنائي بوصفه _وصلة_ أو _مؤشرًا_ أو _مرجعًا_ إلى بقية القائمة.](/images/introtcs/original-lambdalist.webp){#lambdalistfig   }
 
-![/images/introtcs/lec_07_other_models-13.webp](/images/introtcs/original-reducemapfilter.webp){#reduceetalfig   }
+![توضيح لعمليات $MAP$ و$FILTER$ و$REDUCE$.](/images/introtcs/original-reducemapfilter.webp){#reduceetalfig   }
 
 ### Computing a function in the enhanced λ calculus (حساب دالة في حساب لامدا المعزّز)
 
