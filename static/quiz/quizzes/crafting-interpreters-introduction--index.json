@@ -1,0 +1,71 @@
+{
+  "id": "crafting-interpreters/introduction/index",
+  "title": "Introduction (مقدمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "no-compiler-compilers",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يمتنع الكتاب عن أدوات مثل Lex وYacc؟",
+      "options": [
+        "كل شيء باليد فلا زوايا داكنة",
+        "لأنها لا تعمل مع Java",
+        "لأنها أبطأ من الشيفرة المكتوبة باليد",
+        "لأنها لا تدعم Lox"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة تعطي السبب صريحًا: «وسنمتنع عن استخدامها هنا. أريد أن أتأكّد أنّه لا توجد زوايا داكنة يمكن للسحر والحيرة أن يختبئا فيها، لذا سنكتب كلّ شيء بأيدينا»"
+    },
+    {
+      "id": "bootstrapping",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يسمح لك بتصريف compiler كتبته بنفسه رغم أنك لا تستطيع تصريفه به بعد؟",
+      "options": [
+        "أن تشغّله مفسَّرًا بلا تصريف",
+        "تصرّفه بـcompiler آخر مرة واحدة",
+        "أن تكتبه بلغة أخرى غير لغته",
+        "أن تصرّفه نسخة قديمة منه سبق تصريفها بيد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "هذا هو التمهيد: «لا يمكنك بعدُ تصريف الـ compiler الذي كتبته بواسطة نفسه»"
+    },
+    {
+      "id": "clox-by-hand",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يضطر clox إلى تنفيذه بنفسه لأن Java كانت توفّره مجانًا؟",
+      "options": [
+        "الـparsing فقط",
+        "ترجمة الشيفرة إلى bytecode",
+        "تشغيل الـbytecode على المعالج",
+        "dynamic array وhash table وGC"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصفحة تعدّد ما كانت Java تتولّاه: «نضطرّ إلى تنفيذ بأنفسنا كلّ الأشياء التي وفّرتها Java مجاناً. سنكتب الـ dynamic array والـ hash table بأنفسنا. وسنقرّر كيف تُمثَّل الأشياء في الذاكرة، ونبني garbage collector (جامعَ نفايات) لاستعادة ذاكرتها»"
+    },
+    {
+      "id": "clox-bytecode",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التقنية التي يستخدمها clox كما تستخدمها Lua وPython وRuby وPHP؟",
+      "options": [
+        "أن يتجوّل على شجرة التحليل في كل تشغيل",
+        "أن يترجم Lox إلى C ثم يصرفه",
+        "يترجم إلى bytecode ثم ينفّذه",
+        "أن يقرأ الشيفرة سطرًا سطرًا ويترجمها إلى Java"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الترجمة إلى bytecode هي القاسم المشترك: «يترجم Lox إلى تمثيل bytecode (شيفرة بايت) كفء، ثمّ ينفّذه»"
+    }
+  ]
+}
