@@ -315,7 +315,7 @@ g2.fill(shape);
 
 بضعةُ أسطرٍ من الشيفرة تُنتج ظلًّا لأيّ شكل، حتى للأشكال التي قد يضيفها المطوّر لاحقًا.
 
-بالطبع، يحفظ Violet **bitmap (صورًا نقطية)** بأيّ صيغةٍ تدعمها حزمةُ `javax.imageio`؛ أي GIF وPNG وJPEG وهكذا. وحين طلب منّي ناشرُ الكتاب **vector images (صورًا متجهيّة)**، لاحظتُ ميزةً أخرى لمكتبة Java 2D. فحين تطبع إلى طابعة PostScript، تُترجَم عملياتُ Java2D إلى عمليات رسمٍ متجهيّة بلغة PostScript. أمّا إن طبعتَ إلى ملف، فيمكن استهلاكُ النتيجة بواسطة برنامجٍ مثل `ps2eps` ثمّ استيرادُها إلى Adobe Illustrator أوInkscape. وإليك الشيفرة، حيث يكون `comp` مكوّن Swing الذي ترسم دالّةُ `paintComponent` فيه الرسمَ البيانيّ:
+بالطبع، يحفظ Violet **bitmap (صورًا نقطية)** بأيّ صيغةٍ تدعمها حزمةُ `javax.imageio`؛ أي GIF وPNG وJPEG وهكذا. وحين طلب منّي ناشرُ الكتاب **vector images (صورًا متجهيّة)**، لاحظتُ ميزةً أخرى لمكتبة Java 2D. فحين تطبع إلى طابعة PostScript، تُترجَم عملياتُ Java2D إلى عمليات رسمٍ متجهيّة بلغة PostScript. أمّا إن طبعتَ إلى ملف، فيمكن استهلاكُ النتيجة بواسطة برنامجٍ مثل `ps2eps` ثمّ استيرادُها إلى Adobe Illustrator أو Inkscape. وإليك الشيفرة، حيث يكون `comp` مكوّن Swing الذي ترسم دالّةُ `paintComponent` فيه الرسمَ البيانيّ:
 
 ```python
 DocFlavor flavor = DocFlavor.SERVICE_FORMATTED.PRINTABLE;
