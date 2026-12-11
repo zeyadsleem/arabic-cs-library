@@ -28,11 +28,11 @@
   const statusLabel = (book) =>
     book.statusText ||
     ({
-      translated: 'مترجم',
-      'in-progress': 'قيد الإنجاز',
-      blocked: 'غير قابل للترجمة',
-      reference: 'مرجع للقراءة',
-      planned: 'قيد الترجمة',
+      translated: 'Translated (مترجم)',
+      'in-progress': 'In progress (قيد الإنجاز)',
+      blocked: 'Not translatable (غير قابل للترجمة)',
+      reference: 'Read-only reference (مرجع للقراءة)',
+      planned: 'Being translated (قيد الترجمة)',
     })[book.status] || book.status;
 
   const statusClass = (book) =>
@@ -78,8 +78,8 @@
                 <span class="stage-book__en">{book.titleEn}</span>
                 <p class="stage-book__description">{book.description}</p>
                 <p class="stage-book__facts">
-                  {#if book.pages}<span>{book.pages} صفحة</span>{/if}
-                  {#if book.completeCourse}<span>كورس كامل</span>{/if}
+                  {#if book.pages}<span>{book.pages} pages (صفحة)</span>{/if}
+                  {#if book.completeCourse}<span>Full course (كورس كامل)</span>{/if}
                   <span>{book.author}</span>
                 </p>
                 <div class="stage-book__badges">
@@ -88,14 +88,14 @@
                   >
                   {#if book.prerequisites?.length}
                     <span class="badge badge--reference">
-                      يُقرأ بعد: {book.prerequisites
+                      Read after (يُقرأ بعد): {book.prerequisites
                         .map((id) => booksById.get(id)?.title || id)
-                        .join('، ')}
+                        .join(', ')}
                     </span>
                   {/if}
                   {#if book.replacement && booksById.get(book.replacement)}
                     <span class="badge badge--reference">
-                      البديل: {booksById.get(book.replacement).title}
+                      Alternative (البديل): {booksById.get(book.replacement).title}
                     </span>
                   {/if}
                 </div>
@@ -106,8 +106,8 @@
               <div class="stage-book__action">
                 <a class="button button--quiet" href={bookPath(book.id)}>
                   {book.status === 'translated' || book.status === 'in-progress'
-                    ? 'اقرأ'
-                    : 'التفاصيل'}
+                    ? 'Read (اقرأ)'
+                    : 'Details (التفاصيل)'}
                 </a>
               </div>
             </li>
