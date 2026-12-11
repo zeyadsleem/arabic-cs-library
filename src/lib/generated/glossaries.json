@@ -7532,7 +7532,7 @@
       },
       {
         "en": "back end",
-        "ar": "واجهة خلفيّة",
+        "ar": "الواجهة الخلفية",
         "firstPage": "a-map-of-the-territory--index",
         "firstSection": "A Map of the Territory"
       },
@@ -7964,7 +7964,7 @@
       },
       {
         "en": "constant table",
-        "ar": "جدول ثوابت قطعة",
+        "ar": "جدول الثوابت",
         "firstPage": "types-of-values--index",
         "firstSection": "Types of Values"
       },
@@ -8552,9 +8552,10 @@
       },
       {
         "en": "grammar",
-        "ar": "قواعد",
+        "ar": "القواعد اللغوية",
         "firstPage": "a-map-of-the-territory--index",
-        "firstSection": "A Map of the Territory"
+        "firstSection": "A Map of the Territory",
+        "note": "Kept as القواعد اللغوية rather than القواعد: the course uses القواعد for rules in general, so the bare word would blur two senses. 39 page uses against 5 of the shorter form."
       },
       {
         "en": "grouping",
@@ -8738,7 +8739,14 @@
       },
       {
         "en": "infix",
-        "ar": "معاملات وَسطيّة",
+        "ar": "الوسطية",
+        "firstPage": "the-lox-language--index",
+        "firstSection": "The Lox Language",
+        "note": "The noun form used on the pages (10 uses). The adjective agrees with its noun, as in التعبيرات الوسطية; infix notation is الترميز الوسطي."
+      },
+      {
+        "en": "infix notation",
+        "ar": "الترميز الوسطي",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language"
       },
@@ -9266,7 +9274,7 @@
       },
       {
         "en": "opcode",
-        "ar": "رمز تشغيل",
+        "ar": "رمز العملية",
         "firstPage": "a-virtual-machine--index",
         "firstSection": "A Virtual Machine"
       },
@@ -10312,7 +10320,7 @@
       },
       {
         "en": "syntax tree",
-        "ar": "شجرة صياغة",
+        "ar": "شجرة التحليل",
         "firstPage": "representing-code--index",
         "firstSection": "Representing Code"
       },
