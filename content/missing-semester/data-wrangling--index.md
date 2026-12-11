@@ -1,5 +1,5 @@
 ---
-title: معالجة وصقل البيانات
+title: "Data Wrangling (معالجة وصقل البيانات)"
 lang: ar
 ---
 

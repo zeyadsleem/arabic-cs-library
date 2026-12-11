@@ -1,5 +1,5 @@
 ---
-title: تغليف الشيفرة ونشرها
+title: "Packaging and Shipping Code (تغليف الشيفرة ونشرها)"
 lang: ar
 ---
 

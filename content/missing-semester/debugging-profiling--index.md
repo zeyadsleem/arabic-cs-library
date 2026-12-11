@@ -1,5 +1,5 @@
 ---
-title: التنقيح وتوصيف الأداء
+title: "Debugging and Profiling (التنقيح وتوصيف الأداء)"
 lang: ar
 ---
 
