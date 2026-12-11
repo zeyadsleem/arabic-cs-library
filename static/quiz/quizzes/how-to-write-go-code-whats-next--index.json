@@ -1,0 +1,55 @@
+{
+  "id": "how-to-write-go-code/whats-next/index",
+  "title": "What's next (الخطوة التالية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/how-to-write-go-code/whats-next/index//announce-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مصدر يُبلّغ عن صدور إصدار مستقر جديد من Go؟",
+      "options": [
+        "قائمة golang-announce",
+        "كتاب Effective Go المرجعي",
+        "جولة A Tour of Go التعليمية",
+        "صفحة التوثيق الرسمية للغة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الإبلاغ عن الإصدارات المستقرة وظيفة قائمة golang-announce وحدها بين ما تذكره الصفحة."
+    },
+    {
+      "id": "/book/how-to-write-go-code/whats-next/index//effective-go",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُطلب نصائح كتابة شيفرة Go واضحة ومتجدّدة؟",
+      "options": [
+        "في قائمة golang-announce",
+        "في صفحة التوثيق",
+        "في Effective Go",
+        "في A Tour of Go"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تُحيل إلى Effective Go لهذا الغرض تحديداً، وتترك تعلّم اللغة لجولة A Tour of Go."
+    },
+    {
+      "id": "/book/how-to-write-go-code/whats-next/index//tour-versus-docs",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الفرق بين A Tour of Go وصفحة التوثيق بحسب الصفحة؟",
+      "options": [
+        "الأولى لمقالات متعمّقة والثانية لتعلّم اللغة",
+        "الأولى لتعلّم اللغة والثانية لمقالات متعمّقة",
+        "كلتاهما قائمة بريدية رسمية للغة Go",
+        "كلتاهما تُبلّغ عن الإصدارات المستقرة الجديدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الجولة مدخل إلى اللغة نفسها، وصفحة التوثيق تجمع مقالات متعمّقة عن اللغة ومكتباتها وأدواتها."
+    }
+  ]
+}
