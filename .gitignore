@@ -39,3 +39,11 @@ content-src/learn-ocaml/mimetype
 
 # Generated static lesson payloads, copied from the content build.
 /static/lesson-payload/
+
+# Scratch measurement harnesses. A one-off Playwright or DOM-measurement script
+# gets dropped at the repo root, run once and forgotten; nothing in the site or
+# the build imports it. Every root-level module this project actually keeps is a
+# .js config file (playwright, svelte, vite), and real scripts live in scripts/.
+# Add a root-level .mjs with git add -f if one is ever genuinely part of the
+# project.
+/*.mjs
