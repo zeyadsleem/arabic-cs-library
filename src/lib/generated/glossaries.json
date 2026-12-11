@@ -18384,6 +18384,67 @@
       }
     ]
   },
+  "ocaml-cs3110": {
+    "course": "ocaml-cs3110",
+    "source": "content/ocaml-cs3110",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "binary search tree",
+        "ar": "شجرة البحث الثنائية",
+        "firstPage": "ds--index",
+        "firstSection": "9.3.1"
+      },
+      {
+        "en": "dynamic scope",
+        "ar": "قاعدة النطاق الديناميكي",
+        "firstPage": "interp--index",
+        "firstSection": "10.4.2"
+      },
+      {
+        "en": "Generators",
+        "ar": "المولّدات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "lexical scope",
+        "ar": "قاعدة النطاق المعجمي",
+        "firstPage": "interp--index",
+        "firstSection": "10.4.2"
+      },
+      {
+        "en": "Manipulators",
+        "ar": "المعالِجات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "partial correctness",
+        "ar": "الصحة الجزئية",
+        "firstPage": "correctness--index",
+        "firstSection": "8.7.6"
+      },
+      {
+        "en": "Queries",
+        "ar": "الاستعلامات",
+        "firstPage": "correctness--index",
+        "firstSection": "8.9.4"
+      },
+      {
+        "en": "total correctness",
+        "ar": "الصحة الكلية",
+        "firstPage": "correctness--index",
+        "firstSection": "8.7.6"
+      },
+      {
+        "en": "well-typed",
+        "ar": "جيد الأنواع",
+        "firstPage": "interp--index",
+        "firstSection": "10.5"
+      }
+    ]
+  },
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
