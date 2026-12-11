@@ -1,0 +1,6811 @@
+{
+  "course": "aosabook",
+  "source": "The Architecture of Open Source Applications, Volumes 1 and 2",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "software architecture",
+      "ar": "معمارية البرمجيات",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "plugin mechanism",
+      "ar": "آلية إضافات",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "client",
+      "ar": "عميل",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "server",
+      "ar": "خادم",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "compiler toolkits",
+      "ar": "حزم أدوات المترجمين",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "embedded",
+      "ar": "مضمَّن",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "reproducibility",
+      "ar": "قابلية إعادة الإنتاج",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "maintainability",
+      "ar": "قابلية الصيانة",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "virtualization",
+      "ar": "محاكاة افتراضية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "cloud computing",
+      "ar": "حوسبة سحابية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "distributed systems",
+      "ar": "أنظمة موزّعة",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "compilers",
+      "ar": "مصرّفات",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "provenance",
+      "ar": "تتبُّع المصدر",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "committer",
+      "ar": "مندوب",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "mobile agents",
+      "ar": "وكلاء المتنقلين",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "social streams",
+      "ar": "تدفقات اجتماعية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "human computation",
+      "ar": "حوسبة بشرية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "build optimization",
+      "ar": "تحسين البناء",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "component-based",
+      "ar": "معتمدة على المكوّنات",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "grid/utility computing",
+      "ar": "حوسبة شبكية والخدمية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "transactional systems",
+      "ar": "أنظمة معاملاتية",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "robust distributed systems",
+      "ar": "أنظمة موزعة متينة",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "resilience",
+      "ar": "قدرة على التعافي",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "dataflow architecture",
+      "ar": "معمارية تدفّق البيانات",
+      "firstPage": "v1-intro1--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "wildcard",
+      "ar": "محرف البدل",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "VoIP",
+      "ar": "صوت عبر بروتوكول الإنترنت",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "PSTN",
+      "ar": "شبكة الهاتف العمومية المحولة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "instance",
+      "ar": "نسخة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.1.1"
+    },
+    {
+      "en": "channel bridge",
+      "ar": "جسر قنوات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "generic bridging",
+      "ar": "جسر عام",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "native bridging",
+      "ar": "جسر أصلي",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "frames",
+      "ar": "إطارات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.1.3"
+    },
+    {
+      "en": "modular",
+      "ar": "معياري",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "module registry",
+      "ar": "سجلّ الوحدات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "memory footprint",
+      "ar": "بصمة ذاكرية",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "channel driver",
+      "ar": "مشغّل القنوات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.1"
+    },
+    {
+      "en": "factory method",
+      "ar": "دالة مصنع",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.1"
+    },
+    {
+      "en": "callback",
+      "ar": "دالة استدعاء",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.1"
+    },
+    {
+      "en": "dialplan",
+      "ar": "خطة اتصال",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.2"
+    },
+    {
+      "en": "extensions",
+      "ar": "امتدادات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.2"
+    },
+    {
+      "en": "scripting",
+      "ar": "برمجة نصية",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.2"
+    },
+    {
+      "en": "prototype",
+      "ar": "نموذج أولي",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.2"
+    },
+    {
+      "en": "hard coded",
+      "ar": "ثابت",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.3"
+    },
+    {
+      "en": "CDRs",
+      "ar": "سجلات تفاصيل المكالمات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.3"
+    },
+    {
+      "en": "codecs",
+      "ar": "مرمِّزات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.4"
+    },
+    {
+      "en": "tradeoffs",
+      "ar": "مقايضات",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.4"
+    },
+    {
+      "en": "transcoding",
+      "ar": "إعادة الترميز",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.4"
+    },
+    {
+      "en": "translator",
+      "ar": "مترجم",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.2.4"
+    },
+    {
+      "en": "locking",
+      "ar": "أقفال",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "wrappers",
+      "ar": "أغلفة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "debugging",
+      "ar": "تنقيح",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "Network Monitor Thread",
+      "ar": "خيط مراقبة شبكة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "Channel Thread",
+      "ar": "خيط قناة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "main loop",
+      "ar": "حلقة رئيسية",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.4.1"
+    },
+    {
+      "en": "off hook",
+      "ar": "خطّاف",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.4.1"
+    },
+    {
+      "en": "translation path",
+      "ar": "مسار ترجمة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.4.1"
+    },
+    {
+      "en": "bridged call",
+      "ar": "مكالمة مُجسَّرة",
+      "firstPage": "v1-asterisk--index",
+      "firstSection": "1.4.2"
+    },
+    {
+      "en": "operators",
+      "ar": "رموز تشغيلية",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.1"
+    },
+    {
+      "en": "unset",
+      "ar": "غير مضبوطة",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.2"
+    },
+    {
+      "en": "shell functions",
+      "ar": "صدفة",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.2"
+    },
+    {
+      "en": "subscripts",
+      "ar": "فهارس فرعية",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.2"
+    },
+    {
+      "en": "hash tables",
+      "ar": "جداول التجزئة",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.2"
+    },
+    {
+      "en": "variable scoping",
+      "ar": "نطاق المتغيّرات",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.2"
+    },
+    {
+      "en": "pipeline",
+      "ar": "خط الأنابيب",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.2.3"
+    },
+    {
+      "en": "macros",
+      "ar": "ماكروهات",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.3.1"
+    },
+    {
+      "en": "keymap",
+      "ar": "خريطة مفاتيح",
+      "firstPage": "v1-bash--index",
+      "firstSection": "Readline Structure"
+    },
+    {
+      "en": "locale",
+      "ar": "إعدادات محلية",
+      "firstPage": "v1-bash--index",
+      "firstSection": "Readline Structure"
+    },
+    {
+      "en": "lexical analysis",
+      "ar": "تحليل لغوي",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "aliasing",
+      "ar": "أوامر مستعارة",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "here-document",
+      "ar": "مستند هنا",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "process substitution",
+      "ar": "استبدال العمليات",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.5.2"
+    },
+    {
+      "en": "close-on-exec",
+      "ar": "إغلاق عند التنفيذ",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.6.1"
+    },
+    {
+      "en": "job control",
+      "ar": "تحكم في المهام",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.6.4"
+    },
+    {
+      "en": "process group",
+      "ar": "مجموعة العمليات",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.6.4"
+    },
+    {
+      "en": "process group leader",
+      "ar": "قائد مجموعة العمليات",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.6.4"
+    },
+    {
+      "en": "regression testing",
+      "ar": "اختبارات الانحدار",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.7.1"
+    },
+    {
+      "en": "recursive-descent",
+      "ar": "تحليل نحوي تعاودي مباشر",
+      "firstPage": "v1-bash--index",
+      "firstSection": "3.7.2"
+    },
+    {
+      "en": "test driver",
+      "ar": "أداة تشغيل اختبارات",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "regression tests",
+      "ar": "اختبارات الانحدار",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "configure script",
+      "ar": "سكربت ضبط",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "IDEs",
+      "ar": "بيئات التطوير المتكاملة",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "plugins",
+      "ar": "إضافات",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "system introspection",
+      "ar": "استبطان النظام",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "supercomputers",
+      "ar": "حواسيب فائقة",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "secured computers",
+      "ar": "حواسيب مؤمَّنة",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "compiler flags",
+      "ar": "رايات المترجم",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "wrapping layer",
+      "ar": "طبقة تغليف",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "API",
+      "ar": "واجهة برمجية",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "agile",
+      "ar": "رشيقة",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "configure",
+      "ar": "ضبط",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.2.1"
+    },
+    {
+      "en": "generate",
+      "ar": "توليد",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.2.1"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة مؤقتة",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "Environment Variables"
+    },
+    {
+      "en": "command pattern",
+      "ar": "نمط الأمر",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "The Configure Step"
+    },
+    {
+      "en": "targets",
+      "ar": "أهداف",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "The Configure Step"
+    },
+    {
+      "en": "object-oriented",
+      "ar": "موجَّه نحو الكائنات",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "CMake Objects"
+    },
+    {
+      "en": "design patterns",
+      "ar": "أنماط التصميم",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "CMake Objects"
+    },
+    {
+      "en": "encapsulation",
+      "ar": "تغليف",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "CMake Objects"
+    },
+    {
+      "en": "object files",
+      "ar": "ملفات الكائنات",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "Dependency Analysis"
+    },
+    {
+      "en": "compile flags",
+      "ar": "رايات التصريف",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "Dependency Analysis"
+    },
+    {
+      "en": "GUIs",
+      "ar": "واجهات رسومية",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "iterative",
+      "ar": "تكرارية",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "nightly dashboard client",
+      "ar": "عميل لوحة معلومات ليلية",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.2.4"
+    },
+    {
+      "en": "backwards compatibility",
+      "ar": "توافق خلفي",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.3.1"
+    },
+    {
+      "en": "policy system",
+      "ar": "نظام سياسات",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.3.1"
+    },
+    {
+      "en": "quirks",
+      "ar": "طرائف",
+      "firstPage": "v1-cmake--index",
+      "firstSection": "5.3.2"
+    },
+    {
+      "en": "network service",
+      "ar": "خدمة شبكية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "dashboards",
+      "ar": "لوحات معلومات",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "e-commerce",
+      "ar": "تجارة إلكترونية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "real-time",
+      "ar": "فوري",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "caching",
+      "ar": "تخزين مؤقت",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "I/O",
+      "ar": "إدخال والإخراج",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "clustering",
+      "ar": "عناقيد",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "daemon",
+      "ar": "برنامج خفي",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "front end",
+      "ar": "واجهة أمامية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "round-robin database",
+      "ar": "قاعدة بيانات الدوران",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "time-series",
+      "ar": "بيانات متسلسلة زمنيًّا",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "server processes",
+      "ar": "عمليات خادمية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "sockets",
+      "ar": "مقابس",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "header",
+      "ar": "ترويسة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "metadata",
+      "ar": "بيانات وصفية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "archive",
+      "ar": "أرشيف",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "offset",
+      "ar": "إزاحة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "daemon process",
+      "ar": "عملية خادمية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "event-driven",
+      "ar": "أحداث",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "overhead",
+      "ar": "حمولة زائدة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "metrics",
+      "ar": "مقاييس",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "metric",
+      "ar": "مقياس",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "data point",
+      "ar": "نقطة البيانات",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "monitoring agent",
+      "ar": "وكيل مراقبة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "hierarchical",
+      "ar": "هرمية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "dot",
+      "ar": "نقطة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "query string",
+      "ar": "سلسلة الاستعلام",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "functional syntax",
+      "ar": "صياغة وظيفية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "moving average",
+      "ar": "متوسّط متحرّك",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "running total",
+      "ar": "مجموع تراكمي",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "CPU-bound",
+      "ar": "محدود بالمعالج",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "back ends",
+      "ar": "طرفيات خلفية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "seek time",
+      "ar": "زمن بحث",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "throughput",
+      "ar": "إنتاجية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "latency",
+      "ar": "زمن الاستجابة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "buffering",
+      "ar": "تخزين مؤقت",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "queue",
+      "ar": "طابور",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "thread",
+      "ar": "خيط",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "buffer",
+      "ar": "مخزن مؤقّت",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "resiliency",
+      "ar": "مرونة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.6"
+    },
+    {
+      "en": "socket listener",
+      "ar": "مستمع مقابس",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.7"
+    },
+    {
+      "en": "I/O latency",
+      "ar": "زمن الإدخال والإخراج",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.8"
+    },
+    {
+      "en": "kernel",
+      "ar": "نواة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.8"
+    },
+    {
+      "en": "user space",
+      "ar": "مساحة المستخدم",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.8"
+    },
+    {
+      "en": "synchronous",
+      "ar": "متزامنة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.8"
+    },
+    {
+      "en": "thin wrapper",
+      "ar": "غلاف رقيق",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.9"
+    },
+    {
+      "en": "redundancy",
+      "ar": "تكرار",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.9.2"
+    },
+    {
+      "en": "regular expression",
+      "ar": "تعبير نمطي",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.9.2"
+    },
+    {
+      "en": "replication",
+      "ar": "تكرار",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.9.2"
+    },
+    {
+      "en": "input duplication",
+      "ar": "ازدواج على مستوى الإدخال",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.9.2"
+    },
+    {
+      "en": "low-level",
+      "ar": "أدنى",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.10"
+    },
+    {
+      "en": "premature optimization",
+      "ar": "تحسين مبكّر",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.10"
+    },
+    {
+      "en": "CPU",
+      "ar": "وحدة المعالجة المركزية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.10"
+    },
+    {
+      "en": "conventions",
+      "ar": "أعراف",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.10"
+    },
+    {
+      "en": "versioning",
+      "ar": "إضافة أرقام إصدارات للواجهات",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "7.10"
+    },
+    {
+      "en": "serialized objects",
+      "ar": "مُسلسَلة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "solid-state drives",
+      "ar": "أقراص صلبة الحالة",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "macroscopic",
+      "ar": "تحسينات بنيوية",
+      "firstPage": "v1-graphite--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "stream",
+      "ar": "يبثّ",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "directly attached storage",
+      "ar": "تخزين موصول مباشرة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "petabyte",
+      "ar": "بيتابايت",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "hosts",
+      "ar": "مضيفين",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "commodity servers",
+      "ar": "خوادم تجارية",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "durable",
+      "ar": "دائمة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "inodes",
+      "ar": "عُقد فهرسة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.1"
+    },
+    {
+      "en": "namespace and disk space quotas",
+      "ar": "حصص مساحة الأسماء والقرص",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.1"
+    },
+    {
+      "en": "checkpoint",
+      "ar": "نقطة تفتيش",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "write-ahead log",
+      "ar": "سجلّ كتابة أماميّة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "journal",
+      "ar": "مجلّة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "acknowledgment",
+      "ar": "إيذاك",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "multithreaded",
+      "ar": "متعدّد الخيوط",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "batch",
+      "ar": "دفعة واحدة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.2"
+    },
+    {
+      "en": "checksums",
+      "ar": "مجاميع التحقّق",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "generation stamp",
+      "ar": "ختم التوليد",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "handshake",
+      "ar": "مصافحة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "namespace ID",
+      "ar": "معرّف مساحة الأسماء",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "storage ID",
+      "ar": "معرّف التخزين",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "block report",
+      "ar": "تقرير كتلة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "heartbeats",
+      "ar": "نبضات قلب",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.3"
+    },
+    {
+      "en": "replication factor",
+      "ar": "عامل التكرار",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.4"
+    },
+    {
+      "en": "truncate",
+      "ar": "اقتطاع",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.5"
+    },
+    {
+      "en": "snapshots",
+      "ar": "لقطات",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.7"
+    },
+    {
+      "en": "hard links",
+      "ar": "روابط صلبة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.7"
+    },
+    {
+      "en": "copy-on-write",
+      "ar": "كتابة عند النسخ",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.2.7"
+    },
+    {
+      "en": "single-writer, multiple-reader",
+      "ar": "كاتب واحد، وقّراء متعدّدون",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "lease",
+      "ar": "إيجاز",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "soft limit",
+      "ar": "حدّ لين",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "hard limit",
+      "ar": "حدّ قاس",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "packets",
+      "ar": "حِزَم",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "batch processing",
+      "ar": "معالجة على دفعات",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.1"
+    },
+    {
+      "en": "racks",
+      "ar": "رفوف",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.2"
+    },
+    {
+      "en": "switch",
+      "ar": "مفتاح تبديل",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.2"
+    },
+    {
+      "en": "core switches",
+      "ar": "مفاتيح تبديل أساسية",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.2"
+    },
+    {
+      "en": "closest common ancestor",
+      "ar": "أقرب سلف مشترك",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.2"
+    },
+    {
+      "en": "script",
+      "ar": "سكربت",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.2"
+    },
+    {
+      "en": "mis-replicated",
+      "ar": "موضوعة في غير موضعها",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.3"
+    },
+    {
+      "en": "balancer",
+      "ar": "موازِن",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.4"
+    },
+    {
+      "en": "threshold",
+      "ar": "عتبة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.4"
+    },
+    {
+      "en": "configuration parameter",
+      "ar": "معامل تهيئة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.4"
+    },
+    {
+      "en": "block scanner",
+      "ar": "ماسح كتل",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.5"
+    },
+    {
+      "en": "human-readable",
+      "ar": "قابل للقراءة من قِبل الإنسان",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.3.5"
+    },
+    {
+      "en": "robustness",
+      "ar": "متانة البيانات",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4"
+    },
+    {
+      "en": "correlated failure",
+      "ar": "تعطّل العُقد المترابط",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.1"
+    },
+    {
+      "en": "permissions framework",
+      "ar": "إطار أذونات",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.2"
+    },
+    {
+      "en": "sticky bits",
+      "ar": "بتات لاصقة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.2"
+    },
+    {
+      "en": "credentials",
+      "ar": "بيانات اعتماد",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.2"
+    },
+    {
+      "en": "quota",
+      "ar": "حصة",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.2"
+    },
+    {
+      "en": "Block Pool",
+      "ar": "مجموعة كتل",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.3"
+    },
+    {
+      "en": "LUNs",
+      "ar": "وحدات منطقية",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.3"
+    },
+    {
+      "en": "mount table",
+      "ar": "جدول التحميل",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.3"
+    },
+    {
+      "en": "per-process namespaces",
+      "ar": "مساحات الأسماء لكلّ عملية",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.4.3"
+    },
+    {
+      "en": "failover",
+      "ar": "تحوّل تلقائي",
+      "firstPage": "v1-hdfs--index",
+      "firstSection": "8.5"
+    },
+    {
+      "en": "Continuous Integration",
+      "ar": "تكامل مستمر",
+      "firstPage": "v1-integration--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "legacy",
+      "ar": "قديمة",
+      "firstPage": "v1-integration--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "continuous deployment",
+      "ar": "نشر مستمر",
+      "firstPage": "v1-integration--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "master/slave",
+      "ar": "رئيسي/تابع",
+      "firstPage": "v1-integration--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "buildmaster",
+      "ar": "خادم رئيسي",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "buildslaves",
+      "ar": "خوادم البناء التابعة",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "Visualization Toolkit",
+      "ar": "حزمة أدوات التصوير المرئي",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "Insight Toolkit",
+      "ar": "أدوات الرؤية",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "VCS",
+      "ar": "تحكّم بالإصدارات",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.1"
+    },
+    {
+      "en": "configure/build/test",
+      "ar": "ضبط/بناء/اختبار",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.1"
+    },
+    {
+      "en": "check-in",
+      "ar": "إيداع",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.1"
+    },
+    {
+      "en": "post-commit hooks",
+      "ar": "خطّافات ما بعد الإيداع",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.2"
+    },
+    {
+      "en": "ad hoc",
+      "ar": "ارتجالية",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.2"
+    },
+    {
+      "en": "patches",
+      "ar": "رقع",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.1.2"
+    },
+    {
+      "en": "webhooks",
+      "ar": "خطّافات الويب",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.2.4"
+    },
+    {
+      "en": "deadlock",
+      "ar": "حالة تعارض مميت",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.2.4"
+    },
+    {
+      "en": "callback-based",
+      "ar": "مرجعية",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.2.7"
+    },
+    {
+      "en": "DSL",
+      "ar": "لغة خاصة بمجال محدّد",
+      "firstPage": "v1-integration--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "activators",
+      "ar": "منفِّذات",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "packaging",
+      "ar": "تغليف",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "manifest",
+      "ar": "بيان",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "start levels",
+      "ar": "مستويات البدء",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "classpath",
+      "ar": "مسار الصنف الظاهر",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "OperationSets",
+      "ar": "مجموعات العمليات",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.4.1"
+    },
+    {
+      "en": "protocol wizard",
+      "ar": "معالج البروتوكول",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.4.2"
+    },
+    {
+      "en": "wizards",
+      "ar": "معالجات",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.4.2"
+    },
+    {
+      "en": "Real-time Transport Protocol",
+      "ar": "RTP، بروتوكول النقل الفوري",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "codec",
+      "ar": "مُرمِّز-الفاكِّك",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "signalling protocols",
+      "ar": "بروتوكولات إشارات",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "Offer/Answer Model",
+      "ar": "نموذج العرض/الرد",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.5.3"
+    },
+    {
+      "en": "Session Description Protocol",
+      "ar": "بروتوكول وصف الجلسة",
+      "firstPage": "v1-jitsi--index",
+      "firstSection": "10.5.3"
+    },
+    {
+      "en": "umbrella project",
+      "ar": "مشروع ممبِّر",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "acronym",
+      "ar": "اختصار",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "parser",
+      "ar": "مُحلِّل",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "static compiler",
+      "ar": "مترجَم ساكن",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "static analysis",
+      "ar": "تحليل ساكن",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "refactoring",
+      "ar": "إعادة الهيكلة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "runtime",
+      "ar": "وقت تشغيلها",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "interpreter",
+      "ar": "مفسِّر",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Just-In-Time",
+      "ar": "مترجَم في وقت التشغيل",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "optimizer",
+      "ar": "مُحسِّن",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "back end",
+      "ar": "واجهة الخلفية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "Abstract Syntax Tree",
+      "ar": "شجرة الصياغة المجرّدة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "code generator",
+      "ar": "مولِّد الشيفرة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "instruction selection",
+      "ar": "اختيار التعليمات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "register allocation",
+      "ar": "تخصيص السجلات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "instruction scheduling",
+      "ar": "جدولة التعليمات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "Java Virtual Machine",
+      "ar": "آلة Java الافتراضية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "Java bytecode",
+      "ar": "شيفرة بايت جافا",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "front-end person",
+      "ar": "شخص متخصّص في الواجهة الأمامية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.1.1"
+    },
+    {
+      "en": "regular expressions",
+      "ar": "تعبيرات نمطية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "exception handling",
+      "ar": "معالجة الاستثناءات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "tail calls",
+      "ar": "استدعاءات ذيل مضمونة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "hacky",
+      "ar": "دعم متسرِّب",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "invariants",
+      "ar": "ثوابت",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "layering",
+      "ar": "طبقات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "leaky abstractions",
+      "ar": "تسرّب التجريدات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "LLVM Intermediate Representation",
+      "ar": "تمثيل الوسيط لـ LLVM",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "interprocedural",
+      "ar": "بين الإجراءات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "whole program analysis",
+      "ar": "تحليل البرنامج كامل",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "branch",
+      "ar": "تفريع",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "three address form",
+      "ar": "عناوين ثلاثة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "labels",
+      "ar": "تسميات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "strongly typed",
+      "ar": "مُصنَّف الأنواع بشدّة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "bitcode",
+      "ar": "بت‌كود",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "identities",
+      "ar": "متطابقات حسابية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "peephole",
+      "ar": "نظرة الكوة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "predicate",
+      "ar": "مسند",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "dispatcher",
+      "ar": "موزِّع",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "opcode",
+      "ar": "رمز تشغيل التعليمة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "driver",
+      "ar": "مشغِّل بسيط",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.3.1"
+    },
+    {
+      "en": "pipes",
+      "ar": "أنابيب Unix",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.1"
+    },
+    {
+      "en": "opaque",
+      "ar": "معتمة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "inliner",
+      "ar": "دالة داخلية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "expression reassociation",
+      "ar": "إعادة ترابط التعابير",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "loop invariant code motion",
+      "ar": "حركة الشيفرة غير المتغيّرة في الحلقات",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "anonymous namespace",
+      "ar": "نطاق مجهول",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "compile-time latency",
+      "ar": "زمن الترجمة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "idiomatic",
+      "ar": "أيضية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "inlining",
+      "ar": "تضمين",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "alias analysis",
+      "ar": "تحليل الأسماء المستعارة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "subset",
+      "ar": "تجزئة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "factoring",
+      "ar": "تحليل إلى عوامل",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.4.2"
+    },
+    {
+      "en": "assembly",
+      "ar": "شيفرة تجميع",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.5"
+    },
+    {
+      "en": "builtin",
+      "ar": "مدمجة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.5"
+    },
+    {
+      "en": "constant pool islands",
+      "ar": "جزر بِركة الثوابت",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.5"
+    },
+    {
+      "en": "domain-specific",
+      "ar": "لغة تعريفية خاصّة بالمجال",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.5.1"
+    },
+    {
+      "en": "unit testing",
+      "ar": "وحدات الاختبار",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.5.1"
+    },
+    {
+      "en": "modularity",
+      "ar": "نمطية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "serialization",
+      "ar": "تسلسل",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "Link-Time Optimization",
+      "ar": "تحسين وقت الربط",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "native object file",
+      "ar": "ملف كائن أصلي",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "propagate constants",
+      "ar": "نشر الثوابت",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "dead code elimination",
+      "ar": "إزالة الشيفرة الميّتة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "install-time optimization",
+      "ar": "تحسين وقت التثبيت",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.1"
+    },
+    {
+      "en": "regression test",
+      "ar": "اختبار انحدار",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.2"
+    },
+    {
+      "en": "test harness",
+      "ar": "بنية اختبار",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.2"
+    },
+    {
+      "en": "constant folding",
+      "ar": "طيّ الثوابت",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.2"
+    },
+    {
+      "en": "delta debugging",
+      "ar": "تنقيح دلتا",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.3"
+    },
+    {
+      "en": "miscompilation",
+      "ar": "ترجمة خاطئة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.3"
+    },
+    {
+      "en": "known good",
+      "ar": "معروف جيّد",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.3"
+    },
+    {
+      "en": "known buggy",
+      "ar": "معروف أنّه معطوب",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.6.3"
+    },
+    {
+      "en": "APIs",
+      "ar": "واجهات البرمجة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.7"
+    },
+    {
+      "en": "C wrappers",
+      "ar": "أغلفة",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.7"
+    },
+    {
+      "en": "inline assembly",
+      "ar": "تجميع مضمّن",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "11.7"
+    },
+    {
+      "en": "backronym",
+      "ar": "لاحقة تكرارية",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "accumulator",
+      "ar": "مرّاكِم",
+      "firstPage": "v1-llvm--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "distributed version control system",
+      "ar": "نظام تحكّم بالإصدارات الموزّع، VCS",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Source Code Control System",
+      "ar": "نظام التحكّم بشيفرة المصدر، SCCS",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "deltas",
+      "ar": "فروق",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "Revision Control System",
+      "ar": "نظام التحكّم بالمراجعات، RCS",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "Concurrent Versioning System",
+      "ar": "نظام الإصدارات المتزامنة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "scripts",
+      "ar": "نصوص برمجية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "client-server",
+      "ar": "عميل-خادم",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "atomic",
+      "ar": "ذرّية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "pristine",
+      "ar": "نسخة أصلية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.1"
+    },
+    {
+      "en": "canonical",
+      "ar": "رؤية معتمدة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.2"
+    },
+    {
+      "en": "directed acyclic graph",
+      "ar": "رسم بياني موجَّه خال من الدورات، DAG",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.2"
+    },
+    {
+      "en": "ancestry",
+      "ar": "علاقات النسب",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.2"
+    },
+    {
+      "en": "clone",
+      "ar": "نسخة مستنسَخة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.1.2"
+    },
+    {
+      "en": "annotations",
+      "ar": "تعليقات شرحية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.1"
+    },
+    {
+      "en": "link revisions",
+      "ar": "مراجعات الارتباط",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.2"
+    },
+    {
+      "en": "hash",
+      "ar": "تجزئة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.2"
+    },
+    {
+      "en": "classes",
+      "ar": "أصناف",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.3"
+    },
+    {
+      "en": "hashtable",
+      "ar": "جدول التجزئة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.3"
+    },
+    {
+      "en": "casefolding",
+      "ar": "حالة الأحرف",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.3"
+    },
+    {
+      "en": "locks",
+      "ar": "أقفال",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.2.3"
+    },
+    {
+      "en": "implicit",
+      "ar": "ضمنية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "named branches",
+      "ar": "فروع مسمّاة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "clones",
+      "ar": "نسخ مستنسَخة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "hardlinked",
+      "ar": "روابط صلبة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "references",
+      "ar": "مراجع",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "ephemeral",
+      "ar": "عابرة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "unversioned",
+      "ar": "غير مُصدَّر لإصدار",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "wire protocol",
+      "ar": "بروتوكول الاتصال",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "bookmarks",
+      "ar": "إشارات مرجعية",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.3.1"
+    },
+    {
+      "en": "module",
+      "ar": "وحدة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.4"
+    },
+    {
+      "en": "package",
+      "ar": "حزمة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.4"
+    },
+    {
+      "en": "importer",
+      "ar": "جالب",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.4"
+    },
+    {
+      "en": "impedance mismatch",
+      "ar": "عدم التطابق",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.1"
+    },
+    {
+      "en": "reflection",
+      "ar": "انعكاس",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.1"
+    },
+    {
+      "en": "syntax highlighting",
+      "ar": "تلوين بناء الجمل",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.1"
+    },
+    {
+      "en": "shell",
+      "ar": "صدفة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.1"
+    },
+    {
+      "en": "hooks",
+      "ar": "خطّافات",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.2"
+    },
+    {
+      "en": "audit trail",
+      "ar": "مسار تدقيق",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.5.2"
+    },
+    {
+      "en": "compiled",
+      "ar": "مُصرَّفة",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "packages",
+      "ar": "حزم",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "standalone software appliance",
+      "ar": "جهاز برمجيات مستقلٍّ",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "dependency hell",
+      "ar": "جحيم التبعيات",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "log files",
+      "ar": "ملفات السجلّات",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "Python packaging",
+      "ar": "نظام تغليف بايثون",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "modules",
+      "ar": "وحدات",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "release",
+      "ar": "إصدار",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "distribution",
+      "ar": "توزيع",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "packagers",
+      "ar": "باقون الحزم",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "fork",
+      "ar": "شعبة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.3"
+    },
+    {
+      "en": "Basic Authentication",
+      "ar": "مصادقة أساسية",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Registering Projects and Uploading Distributions"
+    },
+    {
+      "en": "data files",
+      "ar": "ملفات البيانات",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.3.4"
+    },
+    {
+      "en": "executable script",
+      "ar": "سكربت التنفيذ",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.3.4"
+    },
+    {
+      "en": "rollback",
+      "ar": "تراجع",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "The Dependencies Issue"
+    },
+    {
+      "en": "alpha",
+      "ar": "ألفا",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Version"
+    },
+    {
+      "en": "beta",
+      "ar": "بيتا",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Version"
+    },
+    {
+      "en": "release candidate",
+      "ar": "نسخة مرشّحة للإصدار",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Version"
+    },
+    {
+      "en": "dev marker",
+      "ar": "محدِّد إصدار تطويري",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Version"
+    },
+    {
+      "en": "post-release marker",
+      "ar": "محدِّد ما بعد الإصدار",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Version"
+    },
+    {
+      "en": "environment marker",
+      "ar": "محدِّد البيئة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Environment Markers"
+    },
+    {
+      "en": "micro-language",
+      "ar": "لغة محدِّدات البيئة الدقيقة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Environment Markers"
+    },
+    {
+      "en": "interoperability",
+      "ar": "توافق بينيّ",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.2"
+    },
+    {
+      "en": "mapping",
+      "ar": "ربط",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.2"
+    },
+    {
+      "en": "indirection",
+      "ar": "توجيه غير المباشر",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.3"
+    },
+    {
+      "en": "mapper",
+      "ar": "مُوجِّه",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Declaring Data Files"
+    },
+    {
+      "en": "mirroring",
+      "ar": "نسخ متطابق",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.4"
+    },
+    {
+      "en": "mirrors",
+      "ar": "مرايا",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.4"
+    },
+    {
+      "en": "master",
+      "ar": "خادم رئيس",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.4.4"
+    },
+    {
+      "en": "man-in-the-middle",
+      "ar": "هجوم رجل في المنتصف",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Mirror Authenticity"
+    },
+    {
+      "en": "key rollover",
+      "ar": "تدوير المفاتيح",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Mirror Authenticity"
+    },
+    {
+      "en": "mirrored signature",
+      "ar": "نسخة موقَّعة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "Mirror Authenticity"
+    },
+    {
+      "en": "batteries-included",
+      "ar": "بطاريات مُضمَّنة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.6.2"
+    },
+    {
+      "en": "deprecation",
+      "ar": "عمليات إهمال",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.6.2"
+    },
+    {
+      "en": "wicked problem",
+      "ar": "مسألة شاقّة",
+      "firstPage": "v1-packaging--index",
+      "firstSection": "14.6.3"
+    },
+    {
+      "en": "OTP behaviors",
+      "ar": "سلوكيات OTP",
+      "firstPage": "v1-riak--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "supervisors",
+      "ar": "مشرفين",
+      "firstPage": "v1-riak--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "supervision trees",
+      "ar": "أشجار إشراف",
+      "firstPage": "v1-riak--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "building block",
+      "ar": "لبنة بناء",
+      "firstPage": "v1-riak--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "boot script",
+      "ar": "سكربت إقلاع",
+      "firstPage": "v1-riak--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "byte code",
+      "ar": "شيفرة بايتية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "virtual machine",
+      "ar": "آلة افتراضية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "side effects",
+      "ar": "آثار جانبية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "single assignment",
+      "ar": "أحادية الإسناد",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "pattern matching",
+      "ar": "مطابقة الأنماط",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "factorial",
+      "ar": "مضروب",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "clause",
+      "ar": "بند",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "run time error",
+      "ar": "خطأ وقت التشغيل",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "non-defensive programming",
+      "ar": "برمجة غير الدفاعية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "export directive",
+      "ar": "تعليمة التصدير",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "tuples",
+      "ar": "ثنائيات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "records",
+      "ar": "سجلات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "atoms",
+      "ar": "ذرّات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "gateways",
+      "ar": "بوابات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "handlers",
+      "ar": "معالجات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "trace messages",
+      "ar": "رسائل التتبّع",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "process identifiers",
+      "ar": "معرّفات العمليات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "alias",
+      "ar": "اسم مستعار",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "built-in function",
+      "ar": "دالة مدمجة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "receive",
+      "ar": "استقبال",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "wild-card",
+      "ar": "بديل",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "asynchronous",
+      "ar": "غير متزامن",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "mailbox",
+      "ar": "صندوق بريدها",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "receive-evaluate",
+      "ar": "استقبال-وتقييم",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.2"
+    },
+    {
+      "en": "tail-recursive call",
+      "ar": "استدعاء تعاودي على الذيل",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.2"
+    },
+    {
+      "en": "behaviors",
+      "ar": "سلوكيات",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.2"
+    },
+    {
+      "en": "middleware",
+      "ar": "طبقة وسيطة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.2"
+    },
+    {
+      "en": "industrial-grade",
+      "ar": "مستوى الصناعي",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3"
+    },
+    {
+      "en": "callbacks",
+      "ar": "دوالّ استدعاء",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.1"
+    },
+    {
+      "en": "application",
+      "ar": "تطبيق",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.1"
+    },
+    {
+      "en": "Corba ORB",
+      "ar": "معرّف كائن Corba",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.1"
+    },
+    {
+      "en": "SNMP",
+      "ar": "بروتوكول إدارة الشبكة البسيط",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.1"
+    },
+    {
+      "en": "deterministic",
+      "ar": "حدّية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.3"
+    },
+    {
+      "en": "term",
+      "ar": "مصطلح Erlang",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.3"
+    },
+    {
+      "en": "catchall",
+      "ar": "شاملة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.3.4"
+    },
+    {
+      "en": "finite state machines",
+      "ar": "FSMs، آلات الحالات المنتهية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.4.1"
+    },
+    {
+      "en": "contract",
+      "ar": "عقد",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.4.2"
+    },
+    {
+      "en": "let it crash",
+      "ar": "اتركه ينهار",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.5"
+    },
+    {
+      "en": "one-for-one",
+      "ar": "واحد لواحد",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.5.1"
+    },
+    {
+      "en": "normal applications",
+      "ar": "تطبيقات عادية",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.5.2"
+    },
+    {
+      "en": "Distributed Hash Tables",
+      "ar": "DHTs، جداول التجزئة الموزّعة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.6"
+    },
+    {
+      "en": "consistent hashing",
+      "ar": "تجزئة متّسقة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.6"
+    },
+    {
+      "en": "gossip protocol",
+      "ar": "بروتوكول الثرثرة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.6"
+    },
+    {
+      "en": "epidemic protocols",
+      "ar": "بروتوكولات الأوبئة",
+      "firstPage": "v1-riak--index",
+      "firstSection": "15.6"
+    },
+    {
+      "en": "metaphor",
+      "ar": "استعارة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "killer app",
+      "ar": "تطبيق قاتل",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "wiki",
+      "ar": "ويكي",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "hypertext",
+      "ar": "نصية تشعبية",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "thin client",
+      "ar": "عميل رفيع",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.1"
+    },
+    {
+      "en": "class diagram",
+      "ar": "مخطط أصناف",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "view",
+      "ar": "عرض",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "class-based",
+      "ar": "قائم على الأصناف",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "composition/delegation",
+      "ar": "تركيب/تفويض",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "inheritance",
+      "ar": "وراثة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "object prototypes",
+      "ar": "نماذج أولية للكائنات",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "Undo",
+      "ar": "تراجع",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "input box",
+      "ar": "صندوق الإدخال",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "renderer",
+      "ar": "مُصيِّر",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.6"
+    },
+    {
+      "en": "hook",
+      "ar": "خطّاف",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.6.1"
+    },
+    {
+      "en": "race condition",
+      "ar": "حالة سباق",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.7.2"
+    },
+    {
+      "en": "chief user-experience designer",
+      "ar": "مصمّمة تجربة المستخدم الرئيسية",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.1"
+    },
+    {
+      "en": "feature creep",
+      "ar": "تمدّد الميزات",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.1"
+    },
+    {
+      "en": "design sketches",
+      "ar": "رسوم تخطيطية للتصميم",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.1"
+    },
+    {
+      "en": "keynote",
+      "ar": "محاضرة افتتاحية",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.4"
+    },
+    {
+      "en": "collaborative code ownership",
+      "ar": "ملكية تعاونية للشيفرة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.4"
+    },
+    {
+      "en": "interleave tests with the specification",
+      "ar": "مزج الاختبارات مع المواصفة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.5"
+    },
+    {
+      "en": "executable specification",
+      "ar": "مواصفة قابلة للتنفيذ",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.5"
+    },
+    {
+      "en": "story tests",
+      "ar": "اختبارات القصص",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.5"
+    },
+    {
+      "en": "acceptance tests",
+      "ar": "اختبارات القبول",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.5"
+    },
+    {
+      "en": "regressions",
+      "ar": "انحدارات",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.5"
+    },
+    {
+      "en": "Common Public Attribution License",
+      "ar": "رخصة الإسناد العام",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "Mozilla Public License",
+      "ar": "رخصة Mozilla العامة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "share-alike",
+      "ar": "مشاركة بالمثل",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "Open Source Initiative",
+      "ar": "مؤسسة البرمجيات مفتوحة المصدر",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "Free Software Foundation",
+      "ar": "مؤسسة البرمجيات الحرة",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "weak copyleft",
+      "ar": "نسخ مفتوح ضعيف",
+      "firstPage": "v1-socialcalc--index",
+      "firstSection": "19.8.6"
+    },
+    {
+      "en": "Tubes",
+      "ar": "أنابيب",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "well-known names",
+      "ar": "أسماء معروفة",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "system bus",
+      "ar": "ناقل النظام",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "session bus",
+      "ar": "ناقل الجلسة",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "method calls",
+      "ar": "استدعاءات أساليب",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Connection Manager",
+      "ar": "مدير الاتصال",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.1"
+    },
+    {
+      "en": "Account Manager",
+      "ar": "مدير الحسابات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.1"
+    },
+    {
+      "en": "Channel Dispatcher",
+      "ar": "موزّع القنوات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.1"
+    },
+    {
+      "en": "Connections",
+      "ar": "اتصالات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.1"
+    },
+    {
+      "en": "object path",
+      "ar": "مسار كائن",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "IDL",
+      "ar": "لغة تعريف واجهات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "proxy",
+      "ar": "وكيل",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "abstract base class",
+      "ar": "صنف أساسي تجريدي",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "concrete class",
+      "ar": "صنف ملموس",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "introspection",
+      "ar": "استكشاف",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "rationales",
+      "ar": "أسباب",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "map",
+      "ar": "خريطة",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2"
+    },
+    {
+      "en": "handles",
+      "ar": "مُعرِّفات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2.1"
+    },
+    {
+      "en": "tokens",
+      "ar": "رموز",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.2.3"
+    },
+    {
+      "en": "event loop",
+      "ar": "حلقة أحداث",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.4.1"
+    },
+    {
+      "en": "request-and-block",
+      "ar": "طلب ثم حجب",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.4.1"
+    },
+    {
+      "en": "readiness",
+      "ar": "جاهزية",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.4.2"
+    },
+    {
+      "en": "core",
+      "ar": "أساسية",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.4.2"
+    },
+    {
+      "en": "sidecars",
+      "ar": "سيارات جانبية",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.6"
+    },
+    {
+      "en": "Channel Manager",
+      "ar": "مدير قناة",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.7"
+    },
+    {
+      "en": "factories",
+      "ar": "مصانع",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.7"
+    },
+    {
+      "en": "mixins",
+      "ar": "مزيجات",
+      "firstPage": "v1-telepathy--index",
+      "firstSection": "20.7"
+    },
+    {
+      "en": "parsec",
+      "ar": "فرسخ",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "framework",
+      "ar": "إطار عمل",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "ruleset",
+      "ar": "مجموعة قواعد",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "home planet",
+      "ar": "كوكب الأم",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1"
+    },
+    {
+      "en": "Scout",
+      "ar": "كشّاف",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1"
+    },
+    {
+      "en": "Scout Hull",
+      "ar": "هيكل كشّاف",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1"
+    },
+    {
+      "en": "Alpha Missile Tube",
+      "ar": "أنبوب صاروخ ألفا",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1"
+    },
+    {
+      "en": "Explosive",
+      "ar": "مكوّن متفجر",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1"
+    },
+    {
+      "en": "object",
+      "ar": "كائن",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "Universe",
+      "ar": "كون",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "Galaxy",
+      "ar": "مجرّة",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "Star System",
+      "ar": "نظام نجمي",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "Planet",
+      "ar": "كوكب",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "Fleet",
+      "ar": "أسطول",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "player ID",
+      "ar": "معرّف اللاعب",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.1"
+    },
+    {
+      "en": "orders",
+      "ar": "أوامر",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.2"
+    },
+    {
+      "en": "wormhole",
+      "ar": "ثقب دودي",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.2"
+    },
+    {
+      "en": "resources",
+      "ar": "موارد",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.3"
+    },
+    {
+      "en": "Ship Parts",
+      "ar": "أجزاء السفن",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.3"
+    },
+    {
+      "en": "Design",
+      "ar": "أساس التصميم",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.1.4"
+    },
+    {
+      "en": "IDs",
+      "ar": "معرّفات",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.1"
+    },
+    {
+      "en": "slot",
+      "ar": "فتحة",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.1"
+    },
+    {
+      "en": "boards",
+      "ar": "لوحات",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.2"
+    },
+    {
+      "en": "categories",
+      "ar": "فئات",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.4"
+    },
+    {
+      "en": "Design Store",
+      "ar": "مخزن التصاميم",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.4"
+    },
+    {
+      "en": "components",
+      "ar": "مكوّنات",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.4"
+    },
+    {
+      "en": "TPCL",
+      "ar": "لغة مكوّنات Thousand Parsec",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.4"
+    },
+    {
+      "en": "Alpha Missile",
+      "ar": "صاروخ ألفا",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.4"
+    },
+    {
+      "en": "GUI",
+      "ar": "واجهة المستخدم الرسومية",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.2.5"
+    },
+    {
+      "en": "persistence",
+      "ar": "استمرارية",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.1"
+    },
+    {
+      "en": "media definition",
+      "ar": "تعريف الوسائط",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.3"
+    },
+    {
+      "en": "battle definition",
+      "ar": "تعريف المعركة",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.3"
+    },
+    {
+      "en": "battle viewer",
+      "ar": "عارض معارك",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.3"
+    },
+    {
+      "en": "metaserver",
+      "ar": "خادم وسيط",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.4"
+    },
+    {
+      "en": "hyperjump",
+      "ar": "انتقال فائق",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.5"
+    },
+    {
+      "en": "GUI wizard",
+      "ar": "معالج رسومي",
+      "firstPage": "v1-thousandparsec--index",
+      "firstSection": "21.3.5"
+    },
+    {
+      "en": "attributes",
+      "ar": "سمات",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "methods",
+      "ar": "دوالّ",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "industrial-strength",
+      "ar": "إنتاجية كامل",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "semantic checking",
+      "ar": "فحص دلاليّ",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "nodes",
+      "ar": "عقد",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "edges",
+      "ar": "حوافّ",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "activation bars",
+      "ar": "أشرطة التنشيط",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "entity-relationship",
+      "ar": "مخطّطات الكيانات والعلاقات",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "prototype pattern",
+      "ar": "نموذج أولي",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "grabbers",
+      "ar": "مُمسِكات",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "native properties",
+      "ar": "خصائص أصلية",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "property editors",
+      "ar": "محرِّرات الخصائص",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "encoder",
+      "ar": "مُرمِّز",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.4"
+    },
+    {
+      "en": "decoder",
+      "ar": "فاكّ الترميز",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.4"
+    },
+    {
+      "en": "sandbox",
+      "ar": "صندوق معزول",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "bitmap",
+      "ar": "صور نقطية",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.6"
+    },
+    {
+      "en": "vector images",
+      "ar": "صور متجهيّة",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.6"
+    },
+    {
+      "en": "clipping",
+      "ar": "قصّ",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.6"
+    },
+    {
+      "en": "convention over configuration",
+      "ar": "اتّفاقية على حساب الإعداد",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "MDI",
+      "ar": "واجهة متعددة المستندات",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "SDI",
+      "ar": "واجهة المستند الواحد",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "internal frames",
+      "ar": "إطارات داخلية",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "sidebars",
+      "ar": "أشرطة جانبية",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "splash screen",
+      "ar": "شاشة بدء",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.7"
+    },
+    {
+      "en": "compound edits",
+      "ar": "تحرير مركَّب",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.8"
+    },
+    {
+      "en": "listeners",
+      "ar": "مستمِعين",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.8"
+    },
+    {
+      "en": "overdesigned",
+      "ar": "تصميم زائد",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.8"
+    },
+    {
+      "en": "2D graphics",
+      "ar": "رسوميات ثنائية الأبعاد",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.9"
+    },
+    {
+      "en": "ER",
+      "ar": "كيانات والعلاقات",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.9"
+    },
+    {
+      "en": "fully qualified",
+      "ar": "مؤهَّل تمام",
+      "firstPage": "v1-violet--index",
+      "firstSection": "22.9"
+    },
+    {
+      "en": "visualization",
+      "ar": "تمثيل مرئي",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "scientific workflows",
+      "ar": "سير العمل العلمي",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "loosely-coupled",
+      "ar": "مرتبطة ارتباط ضعيف",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "annotation",
+      "ar": "تعليق توضيحي",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "reflective reasoning",
+      "ar": "استدلال انعكاسي",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "analogy",
+      "ar": "تناظر",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "pipelines",
+      "ar": "خطوط أنابيب المعالجة",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.1.1"
+    },
+    {
+      "en": "shell scripts",
+      "ar": "سكربتات الصدفة",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.1.1"
+    },
+    {
+      "en": "Workflow Editor",
+      "ar": "محرِّر سير العمل",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.1.3"
+    },
+    {
+      "en": "Execution Engine",
+      "ar": "محرّك التنفيذ",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3"
+    },
+    {
+      "en": "Execution Provenance",
+      "ar": "منشأ التنفيذ",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3"
+    },
+    {
+      "en": "Version Tree",
+      "ar": "شجرة إصدارات",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3"
+    },
+    {
+      "en": "data serialization",
+      "ar": "تسلسل البيانات",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.3"
+    },
+    {
+      "en": "schema",
+      "ar": "مخطّط",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.3"
+    },
+    {
+      "en": "domain objects",
+      "ar": "كائنات المجال",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.3"
+    },
+    {
+      "en": "service logic",
+      "ar": "منطق الخدمة",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.3"
+    },
+    {
+      "en": "meta-schema",
+      "ar": "مخطّط فوقيًّا",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.3"
+    },
+    {
+      "en": "bundle",
+      "ar": "رزمة",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.5"
+    },
+    {
+      "en": "diamond",
+      "ar": "ماسية",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.5"
+    },
+    {
+      "en": "class mix-ins",
+      "ar": "مزيج الأصناف",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.5"
+    },
+    {
+      "en": "topological sort",
+      "ar": "فرز طوبولوجي",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.3.5"
+    },
+    {
+      "en": "heuristics",
+      "ar": "استدلالات تجريبية",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.2"
+    },
+    {
+      "en": "soft matching",
+      "ar": "مطابقة لينة",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.2"
+    },
+    {
+      "en": "subgraph isomorphism",
+      "ar": "تشابه الرسوم الفرعية",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.2"
+    },
+    {
+      "en": "product graph",
+      "ar": "رسم بيانيًّا حاصل",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.2"
+    },
+    {
+      "en": "Persistence Package",
+      "ar": "حزمة الاستمرارية",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.4"
+    },
+    {
+      "en": "universally unique identifiers",
+      "ar": "معرّفات فريدة عالميًّا، UUIDs",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.4"
+    },
+    {
+      "en": "commit hashes",
+      "ar": "بصمات التزام",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.4"
+    },
+    {
+      "en": "deep caption",
+      "ar": "تعليق عميق",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.6"
+    },
+    {
+      "en": "Component Object Model",
+      "ar": "نموذج كائن المكوّنات، COM",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.6"
+    },
+    {
+      "en": "Object Linking and Embedding",
+      "ar": "واجهة الربط والتضمين الكائني، OLE",
+      "firstPage": "v1-vistrails--index",
+      "firstSection": "23.4.6"
+    },
+    {
+      "en": "collaboration platform",
+      "ar": "منصّة تعاون",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "permissive",
+      "ar": "متساهلة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "non-reciprocal",
+      "ar": "متبادلية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "meshes",
+      "ar": "شبكات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "scalars",
+      "ar": "سميات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "vectors",
+      "ar": "متجهات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "tensors",
+      "ar": "موتّرات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "surface normals",
+      "ar": "أعمدة السطح",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "texture coordinates",
+      "ar": "إحداثيات النسيج",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "marketing demographics",
+      "ar": "ديموغرافيا تسويقية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "information visualization",
+      "ar": "تصوير المعلومات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "data flow pipelines",
+      "ar": "خطوط أنابيب لتدفّق البيانات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.1"
+    },
+    {
+      "en": "hybrid wrapper",
+      "ar": "مرفق التغليف الهجين",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2"
+    },
+    {
+      "en": "language bindings",
+      "ar": "روابط لغوية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2"
+    },
+    {
+      "en": "prototyping",
+      "ar": "نمذجة أولية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2"
+    },
+    {
+      "en": "protected",
+      "ar": "محميًّا",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "private",
+      "ar": "خاصًّا",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "Boolean",
+      "ar": "بيانات منطقية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "modal",
+      "ar": "بيانات نمطية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "serializing",
+      "ar": "تسلسل",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "IO",
+      "ar": "إدخال/الإخراج",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "generic virtual methods",
+      "ar": "طرق افتراضية عامة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "templated",
+      "ar": "معمَّمة على قوالب",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "public class API",
+      "ar": "واجهة الصنف العامة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "reference counting",
+      "ar": "عدّ بالمراجع",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "garbage collection",
+      "ar": "جمع القمامة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "reference cycles",
+      "ar": "دورات مراجع",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "object factory",
+      "ar": "مصنع كائنات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "static class member",
+      "ar": "عضو ساكن",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "portability",
+      "ar": "قابلية نقل التطبيقات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "device independence",
+      "ar": "استقلالية الأجهزة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "GPU",
+      "ar": "وحدات معالجة الرسوميات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.1"
+    },
+    {
+      "en": "finite element meshes",
+      "ar": "شبكات العناصر المحدودة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.2"
+    },
+    {
+      "en": "data flow/pipeline architecture",
+      "ar": "معمارية تدفّق البيانات/خط الأنابيب",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "histogram",
+      "ar": "مدرّج تكراري",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "multi-resolution",
+      "ar": "معالجة متعدّدة الدقّة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "isosurface",
+      "ar": "سطح متساوي القيمة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "demand-driven",
+      "ar": "قائمة على الطلب",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "structured extent",
+      "ar": "امتداد منظّم معيّن",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "ghost layers",
+      "ar": "طبقات الشبح",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.3"
+    },
+    {
+      "en": "volume rendering",
+      "ar": "عرض الحجم",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.2.4"
+    },
+    {
+      "en": "Architecture Review Board",
+      "ar": "مجلس مراجعة معمارية",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.1"
+    },
+    {
+      "en": "Topic Leads",
+      "ar": "قادة المجالات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.1"
+    },
+    {
+      "en": "modularize",
+      "ar": "تحويل إلى وحدات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.1"
+    },
+    {
+      "en": "co-processing",
+      "ar": "معالجة مشتركة",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.2"
+    },
+    {
+      "en": "scene graph",
+      "ar": "رسم بياني للمشهد",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.2"
+    },
+    {
+      "en": "confocal",
+      "ar": "متطابق البؤر",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.2"
+    },
+    {
+      "en": "Open Science",
+      "ar": "علم مفتوح",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.3"
+    },
+    {
+      "en": "VTK Journal",
+      "ar": "مجلة VTK",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.3"
+    },
+    {
+      "en": "pipeline executive",
+      "ar": "كائن منفّذ صريح لخط الأنابيب",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.4"
+    },
+    {
+      "en": "iterators",
+      "ar": "مُكرِّرات",
+      "firstPage": "v1-vtk--index",
+      "firstSection": "24.3.4"
+    },
+    {
+      "en": "Battle for Wesnoth",
+      "ar": "معركة ويسنوث",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Wesnoth Markup Language",
+      "ar": "لغة ترميز ويسنوث",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "third party APIs",
+      "ar": "واجهات برمجة التطبيقات التابعة لجهات أخرى",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "Simple DirectMedia Layer",
+      "ar": "طبقة الوسائط المباشرة البسيطة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "parsing",
+      "ar": "تحليل",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "preprocessor",
+      "ar": "معالج مسبق",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "widget",
+      "ar": "عناصر واجهة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "display",
+      "ar": "عرض",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "AI",
+      "ar": "ذكاء اصطناعي",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "pathfinding",
+      "ar": "إيجاد المسارات",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "map generation",
+      "ar": "توليد الخرائط",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "titlescreen",
+      "ar": "شاشة العنوان",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "cut-scene",
+      "ar": "مقاطع مشهدية",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "lobby",
+      "ar": "ردهة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "play game",
+      "ar": "لعب المباراة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.1"
+    },
+    {
+      "en": "campaigns",
+      "ar": "حملات",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.2"
+    },
+    {
+      "en": "scenarios",
+      "ar": "مشاهد",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.2"
+    },
+    {
+      "en": "timestamp",
+      "ar": "طابع زمني",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.2"
+    },
+    {
+      "en": "regeneration",
+      "ar": "تجدد",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.3"
+    },
+    {
+      "en": "skirmisher",
+      "ar": "مناوشة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.3"
+    },
+    {
+      "en": "traits",
+      "ar": "سمات",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.3"
+    },
+    {
+      "en": "modifications",
+      "ar": "تعديلات",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.3"
+    },
+    {
+      "en": "snapshot",
+      "ar": "لقطة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.4"
+    },
+    {
+      "en": "denial-of-service",
+      "ar": "حجب الخدمة",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.4"
+    },
+    {
+      "en": "eras",
+      "ar": "عصور",
+      "firstPage": "v1-wesnoth--index",
+      "firstSection": "25.5"
+    },
+    {
+      "en": "open source",
+      "ar": "مفتوحة المصدر",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "maintainer",
+      "ar": "مسؤولة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "open access",
+      "ar": "إتاحة مفتوحة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "runtime system",
+      "ar": "نظام التشغيل الخاص به",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "big data",
+      "ar": "بيانات ضخمة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "interpreters",
+      "ar": "مفسّرات",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "purely functional programming",
+      "ar": "برمجة وظيفية خالصة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "multi-tenant",
+      "ar": "متعددة المستأجرين",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "power user",
+      "ar": "مستخدمة متحمّسة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "VM",
+      "ar": "آلة افتراضية",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "rack server",
+      "ar": "خوادم الرفوف",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "HPC",
+      "ar": "حوسبة عالية الأداء",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "messaging middleware",
+      "ar": "وسائط برمجية للمراسلة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "Internet stack",
+      "ar": "حزمة الإنترنت",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "firmware",
+      "ar": "ثابتة",
+      "firstPage": "v2-intro2--index",
+      "firstSection": "Contributors"
+    },
+    {
+      "en": "open source software",
+      "ar": "برمجيات مفتوحة المصدر",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "trade-offs",
+      "ar": "مفاضلات",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.1"
+    },
+    {
+      "en": "uptime",
+      "ar": "زمن إتاحة الموقع",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.1"
+    },
+    {
+      "en": "graceful degradation",
+      "ar": "تدهور رشيق",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.1"
+    },
+    {
+      "en": "low latency",
+      "ar": "زمن استجابة منخفض",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.1"
+    },
+    {
+      "en": "total cost of ownership",
+      "ar": "تكلفة إجمالية للملكية",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.1"
+    },
+    {
+      "en": "edge server",
+      "ar": "خادم طرفية",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Example: Image Hosting Application"
+    },
+    {
+      "en": "Content Delivery Network",
+      "ar": "CDN، شبكة تسليم المحتوى",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Example: Image Hosting Application"
+    },
+    {
+      "en": "Service-Oriented Architecture",
+      "ar": "SOA، بنية موجَّهة للخدمات",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Services"
+    },
+    {
+      "en": "eventually consistent",
+      "ar": "اتساق في النهاية",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Services"
+    },
+    {
+      "en": "chunked transfer encoding",
+      "ar": "ترميز النقل المجزّأ",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Services"
+    },
+    {
+      "en": "shards",
+      "ar": "شظايا",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Services"
+    },
+    {
+      "en": "benchmark",
+      "ar": "قياس البدائل المختلفة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Services"
+    },
+    {
+      "en": "redundant",
+      "ar": "نسخ متكرّرة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Redundancy"
+    },
+    {
+      "en": "single point of failure",
+      "ar": "نقطة تعطّل وحيدة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Redundancy"
+    },
+    {
+      "en": "shared-nothing architecture",
+      "ar": "لا شيء مشترك",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Redundancy"
+    },
+    {
+      "en": "partitions",
+      "ar": "تقسيمات",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Partitions"
+    },
+    {
+      "en": "data locality",
+      "ar": "موضعية البيانات",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Partitions"
+    },
+    {
+      "en": "inconsistency",
+      "ar": "عدم الاتساق",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Partitions"
+    },
+    {
+      "en": "race conditions",
+      "ar": "حالات سباق",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Partitions"
+    },
+    {
+      "en": "caches",
+      "ar": "ذواكر مؤقتة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "proxies",
+      "ar": "وكلاء",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "indexes",
+      "ar": "فهارس",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "load balancers",
+      "ar": "موازنات الحمل",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "locality of reference",
+      "ar": "موضعية المراجع",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Caches"
+    },
+    {
+      "en": "request layer",
+      "ar": "طبقة الطلبات",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Caches"
+    },
+    {
+      "en": "cache misses",
+      "ar": "إخفاق في الذاكرة المؤقتة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Caches"
+    },
+    {
+      "en": "global cache",
+      "ar": "ذاكرة مؤقتة عامة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Global Cache"
+    },
+    {
+      "en": "eviction",
+      "ar": "إخلاء",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Global Cache"
+    },
+    {
+      "en": "cache hit percentage",
+      "ar": "نسبة الإصابة في الذاكرة المؤقتة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Global Cache"
+    },
+    {
+      "en": "in-memory key value store",
+      "ar": "مخزن مفاتيح وقيم في الذاكرة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Distributed Cache"
+    },
+    {
+      "en": "collapsed forwarding",
+      "ar": "إعادة التوجيه المدموجة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Proxies"
+    },
+    {
+      "en": "reverse proxy",
+      "ar": "وكيل عكسي",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Proxies"
+    },
+    {
+      "en": "inverted index",
+      "ar": "فهرس معكوس",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Indexes"
+    },
+    {
+      "en": "round robin",
+      "ar": "تدوير بالتناوب",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Load Balancers"
+    },
+    {
+      "en": "sticky",
+      "ar": "لاصقة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Load Balancers"
+    },
+    {
+      "en": "round robin DNS",
+      "ar": "DNS بالتناوب",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Load Balancers"
+    },
+    {
+      "en": "asynchrony",
+      "ar": "عدم تزامن",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Queues"
+    },
+    {
+      "en": "queues",
+      "ar": "طوابير",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Queues"
+    },
+    {
+      "en": "quality-of-service",
+      "ar": "جودة الخدمة",
+      "firstPage": "v2-distsys--index",
+      "firstSection": "Queues"
+    },
+    {
+      "en": "rapid release",
+      "ar": "نظام الإصدارات السريع",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "changeset",
+      "ar": "مجموعة تغييرات",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "QA",
+      "ar": "ضمان الجودة",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "sanity-checking",
+      "ar": "تحقّق من السلامة",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "postmortem",
+      "ar": "تحليل بعد الإصدار",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "top-crash",
+      "ar": "تعطّل علوي",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "What Is In the \"Go to Build\" Email?"
+    },
+    {
+      "en": "tarball",
+      "ar": "حزمة مصدرية",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "named branch",
+      "ar": "فرع مُسمًّى",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "wrapper",
+      "ar": "غلاف",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "localization repacks",
+      "ar": "إعادة حزم التعريب",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.4"
+    },
+    {
+      "en": "snippets",
+      "ar": "مقتطفات",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.6"
+    },
+    {
+      "en": "release train",
+      "ar": "قطار إصداراتهم",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "Major Updates vs. Minor Updates"
+    },
+    {
+      "en": "update channel",
+      "ar": "قناة التحديث",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "Complete Updates vs. Partial Updates"
+    },
+    {
+      "en": "binary diff",
+      "ar": "فرق ثنائي",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "Complete Updates vs. Partial Updates"
+    },
+    {
+      "en": "uptake score",
+      "ar": "درجة استيعاب",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.8"
+    },
+    {
+      "en": "symlinks",
+      "ar": "روابط رمزية",
+      "firstPage": "v2-ffreleng--index",
+      "firstSection": "2.8"
+    },
+    {
+      "en": "real-time operating system",
+      "ar": "RTOS، تشغيل وقت حقيقي",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "embedded systems",
+      "ar": "مدمجة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "semaphores",
+      "ar": "سيمافورات",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "mutexes",
+      "ar": "أقفال متبادلة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "shim",
+      "ar": "طبقة وصل",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "bare-bones RTOS",
+      "ar": "نظام تشغيل وقت حقيقي مجرّد",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Hardware Considerations"
+    },
+    {
+      "en": "critical section",
+      "ar": "مقطع شيفرة حرج",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Hardware Considerations"
+    },
+    {
+      "en": "preemption",
+      "ar": "استباق المهام",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Hardware Considerations"
+    },
+    {
+      "en": "ready list",
+      "ar": "قائمة الجاهزية",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Priorities and the Ready List"
+    },
+    {
+      "en": "system tick",
+      "ar": "نبض النظام",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "The System Tick"
+    },
+    {
+      "en": "Task Control Block",
+      "ar": "TCB، كتلة تحكّم المهمة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "stack overflow",
+      "ar": "فيض المكدس",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Control Block"
+    },
+    {
+      "en": "priority inheritance",
+      "ar": "وراثة الأولوية",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Control Block"
+    },
+    {
+      "en": "list items",
+      "ar": "عنصرا قائمة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Control Block"
+    },
+    {
+      "en": "suspended",
+      "ar": "معلّقة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Control Block"
+    },
+    {
+      "en": "blocked",
+      "ar": "محظورة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Control Block"
+    },
+    {
+      "en": "context switch",
+      "ar": "تبديل سياق",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Setup"
+    },
+    {
+      "en": "scheduler",
+      "ar": "مجدول",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "Task Setup"
+    },
+    {
+      "en": "list",
+      "ar": "قائمة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.5"
+    },
+    {
+      "en": "circular doubly linked list",
+      "ar": "قائمة مرتبطة مزدوجة دورية",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.5"
+    },
+    {
+      "en": "sentinel",
+      "ar": "حارسة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.5"
+    },
+    {
+      "en": "ISRs",
+      "ar": "روتينات خدمة المقاطعة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "deep copy",
+      "ar": "نسخة عميقة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "blocking",
+      "ar": "حجب",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "non-blocking",
+      "ar": "غير حاجب",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "timeout",
+      "ar": "مهلة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "CPU cycles",
+      "ar": "دورات المعالج",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "memory allocation",
+      "ar": "تخصيص الذاكرة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.7"
+    },
+    {
+      "en": "MPU",
+      "ar": "وحدة حماية الذاكرة",
+      "firstPage": "v2-freertos--index",
+      "firstSection": "3.7"
+    },
+    {
+      "en": "GNU Debugger",
+      "ar": "مصحِّح أخطاء GNU",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "symbolic debugger",
+      "ar": "مصحِّح أخطاء رمزي",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "compiled imperative languages",
+      "ar": "بلغات أمرية مُترجَمة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "compiler",
+      "ar": "مُصرِّف",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "symbol side",
+      "ar": "جانب الرموز",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "target side",
+      "ar": "جانب الهدف",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "cross-debugging",
+      "ar": "تصحيح متقاطع",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "preprocessor macros",
+      "ar": "ماكروهات المعالج المسبق",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "bootstrapping",
+      "ar": "تهيئة انطلاقية",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "symbolic link",
+      "ar": "رابط رمزي",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "host",
+      "ar": "مضيف",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "target",
+      "ar": "هدف",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "native",
+      "ar": "أصلي",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "cross",
+      "ar": "متقاطع",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "architecture",
+      "ar": "بنية معمارية",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "trap",
+      "ar": "فخّ",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "watchpoints",
+      "ar": "نقاط المراقبة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Breakpoints"
+    },
+    {
+      "en": "catchpoints",
+      "ar": "نقاط الالتقاط",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Breakpoints"
+    },
+    {
+      "en": "tracepoints",
+      "ar": "نقاط التتبّع",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Breakpoints"
+    },
+    {
+      "en": "inline",
+      "ar": "مُضمَّنة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Breakpoints"
+    },
+    {
+      "en": "bit fields",
+      "ar": "حقول البِتّات",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Symbols and Symbol Tables"
+    },
+    {
+      "en": "stack frame",
+      "ar": "إطار مكدس",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Stack frames"
+    },
+    {
+      "en": "node",
+      "ar": "عقدة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Expressions"
+    },
+    {
+      "en": "r-value",
+      "ar": "قيمة يمين",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Values"
+    },
+    {
+      "en": "l-value",
+      "ar": "قيمة يسار",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Values"
+    },
+    {
+      "en": "lazily",
+      "ar": "على نحو كسول",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Values"
+    },
+    {
+      "en": "minimal symbols",
+      "ar": "رموز الدنيا",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.7"
+    },
+    {
+      "en": "stepping",
+      "ar": "تنقّل خطوة بخطوة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "4.8"
+    },
+    {
+      "en": "target vector",
+      "ar": "متجه الهدف",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Target Vectors and the Target Stack"
+    },
+    {
+      "en": "stratum",
+      "ar": "طبقة",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Target Vectors and the Target Stack"
+    },
+    {
+      "en": "calling convention",
+      "ar": "اتفاقية النداء",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Gdbarch"
+    },
+    {
+      "en": "checksum",
+      "ar": "مجموع التحقّق",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "The Remote Protocol"
+    },
+    {
+      "en": "debugging stub",
+      "ar": "كعب التنقيح",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "The Remote Protocol"
+    },
+    {
+      "en": "stub",
+      "ar": "كعب",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "The Remote Protocol"
+    },
+    {
+      "en": "backend",
+      "ar": "واجهة الخلفية",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Machine Interface"
+    },
+    {
+      "en": "cathedral model",
+      "ar": "نموذج الكاتدرائية",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Maintainers"
+    },
+    {
+      "en": "maintainers",
+      "ar": "مشرفين",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Maintainers"
+    },
+    {
+      "en": "commit",
+      "ar": "إيداع",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Maintainers"
+    },
+    {
+      "en": "patched sources",
+      "ar": "بعد التصحيح",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Testing Testing"
+    },
+    {
+      "en": "trunk snapshot",
+      "ar": "نسخة جذعية",
+      "firstPage": "v2-gdb--index",
+      "firstSection": "Testing Testing"
+    },
+    {
+      "en": "peer-to-peer",
+      "ar": "نظير-إلى-نظير",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "committers",
+      "ar": "ملتزمين بإصدار التغييرات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "email patches",
+      "ar": "رقع البريد الإلكتروني",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "merges",
+      "ar": "عمليات الدمج",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "DAGs",
+      "ar": "رسوم بيانية موجَّهة خالية من الدورات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "reference pointers",
+      "ar": "مؤشّرات المراجع",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "object model",
+      "ar": "نموذج الكائنات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "offline",
+      "ar": "دون اتصال",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "delta-based changeset",
+      "ar": "مجموعة تغييرات قائمة على الفروق",
+      "firstPage": "v2-git--index",
+      "firstSection": "Content Storage"
+    },
+    {
+      "en": "DAG",
+      "ar": "رسم بياني موجَّه خالي من الدورات",
+      "firstPage": "v2-git--index",
+      "firstSection": "Content Storage"
+    },
+    {
+      "en": "parent commits",
+      "ar": "أبيّة",
+      "firstPage": "v2-git--index",
+      "firstSection": "Commit Histories and Merges"
+    },
+    {
+      "en": "three-way merge",
+      "ar": "دمج ثلاثي",
+      "firstPage": "v2-git--index",
+      "firstSection": "Commit Histories and Merges"
+    },
+    {
+      "en": "branching",
+      "ar": "تفريع",
+      "firstPage": "v2-git--index",
+      "firstSection": "Commit Histories and Merges"
+    },
+    {
+      "en": "diff",
+      "ar": "فرق",
+      "firstPage": "v2-git--index",
+      "firstSection": "Distribution"
+    },
+    {
+      "en": "blobs",
+      "ar": "كائنات ثنائية",
+      "firstPage": "v2-git--index",
+      "firstSection": "Distribution"
+    },
+    {
+      "en": "delta",
+      "ar": "فرق",
+      "firstPage": "v2-git--index",
+      "firstSection": "Distribution"
+    },
+    {
+      "en": "toolkit",
+      "ar": "أدوات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "reentrant",
+      "ar": "إعادة الدخول",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "configuration",
+      "ar": "تهيئة",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "staging area",
+      "ar": "منطقة التهيئة المرحلية",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "object database",
+      "ar": "قاعدة بيانات الكائنات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "working directory",
+      "ar": "مجلّد العمل",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "repository",
+      "ar": "مستودع",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "Git index",
+      "ar": "فهرس Git",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "tree",
+      "ar": "شجرة",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.6"
+    },
+    {
+      "en": "blob",
+      "ar": "كائن ثنائي",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.6"
+    },
+    {
+      "en": "tag",
+      "ar": "وسم",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.6"
+    },
+    {
+      "en": "loose",
+      "ar": "منفصلة",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.6"
+    },
+    {
+      "en": "packed",
+      "ar": "محزوم",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.7"
+    },
+    {
+      "en": "pack file",
+      "ar": "صيغة ملف الحزمة",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.7"
+    },
+    {
+      "en": "repacking",
+      "ar": "إعادة الحزم",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.7"
+    },
+    {
+      "en": "upstream",
+      "ar": "مصدر أصلي",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.8"
+    },
+    {
+      "en": "cherry-pick",
+      "ar": "انتقاء التزامات",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.8"
+    },
+    {
+      "en": "bindings",
+      "ar": "روابط ربط",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.9"
+    },
+    {
+      "en": "trade-off",
+      "ar": "مقايضة",
+      "firstPage": "v2-git--index",
+      "firstSection": "6.10"
+    },
+    {
+      "en": "headers",
+      "ar": "ترويسات",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "Object Relational Mapper",
+      "ar": "مُرسَم الكائنات العلائقية",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "silo",
+      "ar": "صومعة",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "virtual domains",
+      "ar": "نطاقات افتراضية",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "master process",
+      "ar": "عملية رئيسية",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "single-threaded",
+      "ar": "أحادي الخيط",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "digests",
+      "ar": "مخلِّصات",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "sacro-sanct",
+      "ar": "ركائز مقدسة",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "slice",
+      "ar": "شريحة",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "master watcher",
+      "ar": "مراقب رئيسي",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "signal handlers",
+      "ar": "معالِج الإشارات",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "lock",
+      "ar": "قفل",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "stale",
+      "ar": "عتيق",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "meta-script",
+      "ar": "سكربتات اشتراكية",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "local address separator",
+      "ar": "فاصل للعناوين المحلية",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.7"
+    },
+    {
+      "en": "Representational State Transfer",
+      "ar": "نقل حالة التمثيل",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.8"
+    },
+    {
+      "en": "internationalization",
+      "ar": "تعريب",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.9"
+    },
+    {
+      "en": "test-driven development",
+      "ar": "تطوير مُوجَّه بالاختبارات",
+      "firstPage": "v2-mailman--index",
+      "firstSection": "10.10"
+    },
+    {
+      "en": "content management systems",
+      "ar": "أنظمة إدارة المحتوى، CMS",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Flagged Revisions",
+      "ar": "تنقيحات معلَّمة",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "assets",
+      "ar": "أصول",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "namespaces",
+      "ar": "مساحات اسمية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Phase II: The PHP Script"
+    },
+    {
+      "en": "profiling",
+      "ar": "تنميط",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Phase III: MediaWiki"
+    },
+    {
+      "en": "interwiki links",
+      "ar": "وصلات بين الويكيات",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Phase III: MediaWiki"
+    },
+    {
+      "en": "load balancing",
+      "ar": "موازنة الحمل",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Phase III: MediaWiki"
+    },
+    {
+      "en": "wordplay",
+      "ar": "تلاعب لفظي",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Phase III: MediaWiki"
+    },
+    {
+      "en": "abstraction",
+      "ar": "تجريد",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "PHP"
+    },
+    {
+      "en": "escaping",
+      "ar": "تهريب",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Security"
+    },
+    {
+      "en": "magic quotes",
+      "ar": "اقتباسات والشرطات السحرية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Security"
+    },
+    {
+      "en": "CSRF",
+      "ar": "تزوير الطلبات عبر المواقع",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Security"
+    },
+    {
+      "en": "XSS",
+      "ar": "برمجة نصية عبر المواقع",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Security"
+    },
+    {
+      "en": "DBMS",
+      "ar": "نظام إدارة قواعد البيانات",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "weight",
+      "ar": "وزن",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "replication lag",
+      "ar": "تأخّر النسخ",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "chronology protector",
+      "ar": "حامي التسلسل الزمني",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "reverse caching proxies",
+      "ar": "وسائط تخزين مؤقت عكسي",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Caching"
+    },
+    {
+      "en": "CDB",
+      "ar": "قواعد بيانات ثابتة",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Caching"
+    },
+    {
+      "en": "opcode cache",
+      "ar": "ذاكرة التخزين المؤقت لأوامر PHP البايتية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Caching"
+    },
+    {
+      "en": "compilation",
+      "ar": "ترجمة",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Caching"
+    },
+    {
+      "en": "RTL",
+      "ar": "من اليمين إلى اليسار",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Context and Rationale"
+    },
+    {
+      "en": "MediaWiki extension",
+      "ar": "إضافة MediaWiki",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Interface Language"
+    },
+    {
+      "en": "instances",
+      "ar": "نسخ",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "accessors",
+      "ar": "مُلوِّنات",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "cookies",
+      "ar": "ملفات تعريف الارتباط",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "breadcrumbs",
+      "ar": "مسارات تنقّل",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Content Structure"
+    },
+    {
+      "en": "wikitext",
+      "ar": "نصّ الويكي",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Content Processing: MediaWiki Markup Language and Parser"
+    },
+    {
+      "en": "tokenizer",
+      "ar": "مُجزِّئ",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Content Processing: MediaWiki Markup Language and Parser"
+    },
+    {
+      "en": "magic words",
+      "ar": "كلمات سحرية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Magic Words and Templates"
+    },
+    {
+      "en": "parser functions",
+      "ar": "دوالّ مُحلِّل",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Magic Words and Templates"
+    },
+    {
+      "en": "functional programming language",
+      "ar": "بناء لغة برمجة دلالية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Magic Words and Templates"
+    },
+    {
+      "en": "foreign media repositories",
+      "ar": "مستودعات الوسائط الأجنبية",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Media Files"
+    },
+    {
+      "en": "bandwidth",
+      "ar": "نطاق ترددي",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Media Files"
+    },
+    {
+      "en": "gadgets",
+      "ar": "أدوات الموقع",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Levels"
+    },
+    {
+      "en": "tag extensions",
+      "ar": "إضافات الوسوم",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "Extensions and Skins"
+    },
+    {
+      "en": "bots",
+      "ar": "روبوتات",
+      "firstPage": "v2-mediawiki--index",
+      "firstSection": "API"
+    },
+    {
+      "en": "high concurrency",
+      "ar": "تزامن عالي",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "socket buffers",
+      "ar": "مخازن المقابس",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "event-based",
+      "ar": "قائم على الأحداث",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Isn't Apache Suitable?"
+    },
+    {
+      "en": "secure sockets layer",
+      "ar": "SSL، طبقة المقابس الآمنة",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Are There More Advantages to Using nginx?"
+    },
+    {
+      "en": "proof-of-concept",
+      "ar": "إثبات جدوى",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Are There More Advantages to Using nginx?"
+    },
+    {
+      "en": "heap",
+      "ar": "ذاكرة الكتلة",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "stack",
+      "ar": "مكدس",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "thread thrashing",
+      "ar": "تداخل الخيوط",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "multiplexing",
+      "ar": "تعدد الإرسال",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "run-loop",
+      "ar": "حلقة تشغيل",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.2"
+    },
+    {
+      "en": "server-side includes",
+      "ar": "إجراءات التضمين من جهة الخادم",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Code Structure"
+    },
+    {
+      "en": "filters",
+      "ar": "مرشِّحات",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Code Structure"
+    },
+    {
+      "en": "ABI",
+      "ar": "واجهة تطبيقات ثنائية",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Code Structure"
+    },
+    {
+      "en": "CPU intensive",
+      "ar": "معتمد على المعالج",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Workers Model"
+    },
+    {
+      "en": "disk I/O bound",
+      "ar": "إدخال/الإخراج من الأقراص",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Workers Model"
+    },
+    {
+      "en": "embedded scripting",
+      "ar": "برمجة نصية مضمّنة",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "Workers Model"
+    },
+    {
+      "en": "IPC",
+      "ar": "تواصل بين العمليات",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "nginx Process Roles"
+    },
+    {
+      "en": "rewrite",
+      "ar": "إعادة الكتابة",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.3"
+    },
+    {
+      "en": "subrequests",
+      "ar": "طلبات فرعية",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "pool allocator",
+      "ar": "موزِّع مجمّعات",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "mutex",
+      "ar": "كائن المزامنة",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "red-black tree",
+      "ar": "شجرة حمراء-سوداء",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "non-regex",
+      "ar": "غير المبنية على تعابير نمطية",
+      "firstPage": "v2-nginx--index",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "POJO",
+      "ar": "كائن Java بسيط",
+      "firstPage": "v2-oscar--index",
+      "firstSection": "EForms"
+    },
+    {
+      "en": "secure shell",
+      "ar": "صدفة آمنة",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.1"
+    },
+    {
+      "en": "Resource Abstraction Layer",
+      "ar": "طبقة تجريد الموارد",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.1"
+    },
+    {
+      "en": "declarative",
+      "ar": "تصريحية",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.1"
+    },
+    {
+      "en": "killer application",
+      "ar": "تطبيق قاتل",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.1"
+    },
+    {
+      "en": "network transparency",
+      "ar": "شفافية الشبكة",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.2"
+    },
+    {
+      "en": "principle of least privilege",
+      "ar": "مبدأ الحد الأدنى من الصلاحيات",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.2"
+    },
+    {
+      "en": "DMZ",
+      "ar": "منطقة منزوعة السلاح",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.2"
+    },
+    {
+      "en": "workflow",
+      "ar": "مسار العمل",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.2"
+    },
+    {
+      "en": "External Node Classifier",
+      "ar": "مصنِّف العُقد الخارجية",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "External Node Classifier"
+    },
+    {
+      "en": "AST",
+      "ar": "صياغة مجرّدة",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Compiler"
+    },
+    {
+      "en": "dynamic scoping",
+      "ar": "نطاق ديناميكي",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Compiler"
+    },
+    {
+      "en": "Scope",
+      "ar": "نطاقات",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Compiler"
+    },
+    {
+      "en": "Catalog",
+      "ar": "كتالوج",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Compiler"
+    },
+    {
+      "en": "definition",
+      "ar": "تعريف",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Compiler"
+    },
+    {
+      "en": "atomicity",
+      "ar": "ذرّية",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Transaction"
+    },
+    {
+      "en": "Providers",
+      "ar": "مزوّدات",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Resource Abstraction Layer"
+    },
+    {
+      "en": "getter",
+      "ar": "توابع القراءة",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Resource Abstraction Layer"
+    },
+    {
+      "en": "setter",
+      "ar": "كتابة",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Resource Abstraction Layer"
+    },
+    {
+      "en": "metaparameters",
+      "ar": "فوقية",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Resource Abstraction Layer"
+    },
+    {
+      "en": "properties",
+      "ar": "خصائص",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Resource Abstraction Layer"
+    },
+    {
+      "en": "report handlers",
+      "ar": "معالِج التقارير",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Plugins"
+    },
+    {
+      "en": "Inversion of Control",
+      "ar": "معكوس التحكم",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Indirector"
+    },
+    {
+      "en": "service locator",
+      "ar": "مُحدِّد الخدمات",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "Indirector"
+    },
+    {
+      "en": "edge cases",
+      "ar": "حالات حدّية",
+      "firstPage": "v2-puppet--index",
+      "firstSection": "18.5"
+    },
+    {
+      "en": "Python",
+      "ar": "بايثون",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "dynamic languages",
+      "ar": "لغات ديناميكية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "bytecode",
+      "ar": "شيفرة البايت",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "stubs",
+      "ar": "كعب",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "Restricted Python",
+      "ar": "بايثون المقيّدة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "self-hosting",
+      "ar": "ذاتيَّ الاستضافة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "abstractions",
+      "ar": "تجريدات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "garbage collector",
+      "ar": "جامع القمامة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.2"
+    },
+    {
+      "en": "object spaces",
+      "ar": "مساحات الكائنات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "black boxes",
+      "ar": "صناديق سوداء",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "thunking",
+      "ar": "استدعاء المؤجَّل",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "tainting",
+      "ar": "تلويث",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "multimethods",
+      "ar": "توافقيات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "arbitrary-precision",
+      "ar": "دقة تعسّبية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "tagged pointers",
+      "ar": "مؤشرات موسومة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "interp-level",
+      "ar": "مستوى المُفسِّر",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "app-level",
+      "ar": "مستوى التطبيق",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.3"
+    },
+    {
+      "en": "lowering",
+      "ar": "تخفيض",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "metaprogramming",
+      "ar": "برمجة بالميتاكود",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "flow graphs",
+      "ar": "رسوم بيانية للتدفّق",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "abstract interpretation",
+      "ar": "تفسير المجرّد",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "flow objspace",
+      "ar": "مساحة كائنات التدفّق",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "exit switch",
+      "ar": "مفتاح خروج",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "static single assignment",
+      "ar": "SSA، التخصيص المفرد",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "annotator",
+      "ar": "مُوَضِّح",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "store sinking",
+      "ar": "إغراق المخازن",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "dead code removal",
+      "ar": "إزالة الشيفرة الميتة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "malloc removal",
+      "ar": "إزالة التخصيصات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "exception transformation",
+      "ar": "تحويل الاستثناءات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "manual stack unwinding",
+      "ar": "فتح المكدس يدوي",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "stack depth checks",
+      "ar": "فحوص عمق المكدس",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "call graph",
+      "ar": "رسم استدعاءات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "GC",
+      "ar": "جمع القمامة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "garbage collection transformer",
+      "ar": "محوّل جمع القمامة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "write barrier",
+      "ar": "حاجز كتابة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "loop optimizations",
+      "ar": "تحسين الحلقات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.4"
+    },
+    {
+      "en": "just-in-time compiler",
+      "ar": "JIT، مصرّف في الوقت المناسب",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "jit hints",
+      "ar": "تلميحات JIT",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "tracing JIT",
+      "ar": "مُصرِّف تتبّعي",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "tracing",
+      "ar": "تتبّع",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "serialized",
+      "ar": "تمثيل مسلسل",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "meta-interpreter",
+      "ar": "مُفسِّر فوقي",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "intermediate representation",
+      "ar": "IR، التمثيل الوسيط",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "trace",
+      "ar": "أثر",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "guard",
+      "ar": "حارس",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "virtuals",
+      "ar": "كائنات افتراضية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "virtualizables",
+      "ar": "كائنات قابلة للافتراضية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "frame object",
+      "ar": "كائن الإطار",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "register allocator",
+      "ar": "مُخصِّص السجلات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "guard recovery",
+      "ar": "استعادة الحراسات",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "stack roots",
+      "ar": "جذور المكدس",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "dynamic root maps",
+      "ar": "خرائط الجذور الديناميكية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "bailing out",
+      "ar": "عودة المفاجئة",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "assembler",
+      "ar": "مُجمِّع",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "blackhole interpreter",
+      "ar": "مُفسِّر الثقب الأسود",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "bridge",
+      "ar": "جسر",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "benchmarks",
+      "ar": "اختبارات الأداء",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.5"
+    },
+    {
+      "en": "implicit typing",
+      "ar": "ضمنية",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.6"
+    },
+    {
+      "en": "whole-program analyzer",
+      "ar": "محلّل للبرنامج كله",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.6"
+    },
+    {
+      "en": "regression test suite",
+      "ar": "مجموعة اختبارات الانحدار",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.7"
+    },
+    {
+      "en": "branches",
+      "ar": "فروع",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.7"
+    },
+    {
+      "en": "abstraction leakage",
+      "ar": "تسريب التجريد",
+      "firstPage": "v2-pypy--index",
+      "firstSection": "19.9"
+    },
+    {
+      "en": "event-driven programming",
+      "ar": "برمجة المدفوعة بالأحداث",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "21.2"
+    },
+    {
+      "en": "reentrancy",
+      "ar": "إعادة الدخول",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "21.2"
+    },
+    {
+      "en": "thread-local storage",
+      "ar": "تخزين محلي لكل خيط",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "21.2"
+    },
+    {
+      "en": "reactor",
+      "ar": "مفاعل",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "The Reactor"
+    },
+    {
+      "en": "demultiplexing",
+      "ar": "تعدّد الإرسال",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "The Reactor"
+    },
+    {
+      "en": "polling",
+      "ar": "استطلاع",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "The Reactor"
+    },
+    {
+      "en": "mock transport",
+      "ar": "وسيلة نقل وهمية",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Transports"
+    },
+    {
+      "en": "boilerplate",
+      "ar": "شيفرة متكرّرة",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Applications"
+    },
+    {
+      "en": "daemonization",
+      "ar": "تحوّل إلى عملية خفية",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Applications"
+    },
+    {
+      "en": "Services",
+      "ar": "خدمات",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Applications"
+    },
+    {
+      "en": "Applications",
+      "ar": "تطبيقات",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Applications"
+    },
+    {
+      "en": "dropping",
+      "ar": "إسقاط",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "twistd"
+    },
+    {
+      "en": "profiler",
+      "ar": "مُحلِّل أداء",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "twistd"
+    },
+    {
+      "en": "codified",
+      "ar": "مُرمَّزة",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Plugins"
+    },
+    {
+      "en": "unpickle",
+      "ar": "فكّ ترميز",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Twisted Application Persistence"
+    },
+    {
+      "en": "upgraders",
+      "ar": "مُحدِّثات الإصدار",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "Twisted Application Persistence"
+    },
+    {
+      "en": "newcomers",
+      "ar": "وافدين الجدد",
+      "firstPage": "v2-twisted--index",
+      "firstSection": "web2: درسٌ في إعادة الكتابة"
+    },
+    {
+      "en": "dynamic nature",
+      "ar": "طابع ديناميكي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "static nature",
+      "ar": "طابع ساكن",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "user-facing API",
+      "ar": "واجهة المستخدم",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "statically typed",
+      "ar": "ساكنة الأنواع",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "dynamically typed",
+      "ar": "ديناميكية الأنواع",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "null pointer",
+      "ar": "مؤشر الفارغ",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "immutable",
+      "ar": "غير القابلة للتغيير",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "compile time",
+      "ar": "زمن التصريف",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Object-Relational Mapping",
+      "ar": "تعيين كائني-علائقي، ORM",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "front controller",
+      "ar": "متحكّم أمامي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "routing",
+      "ar": "توجيه",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "functional programming",
+      "ar": "برمجة وظيفية",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.1"
+    },
+    {
+      "en": "generality",
+      "ar": "عمومية",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "backends",
+      "ar": "واجهات الخلفية",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.2"
+    },
+    {
+      "en": "strong static typing",
+      "ar": "تنميط ساكن القوي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Datatypes"
+    },
+    {
+      "en": "enumerators",
+      "ar": "عدّادات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Streaming"
+    },
+    {
+      "en": "generators",
+      "ar": "مولّدات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Streaming"
+    },
+    {
+      "en": "consumer",
+      "ar": "مستهلك",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Streaming"
+    },
+    {
+      "en": "producer",
+      "ar": "منتج",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Streaming"
+    },
+    {
+      "en": "socket",
+      "ar": "مقبس",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Builder"
+    },
+    {
+      "en": "light-weight green threads",
+      "ar": "خيوط خضراء خفيفة الوزن",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Handlers"
+    },
+    {
+      "en": "asynchronous I/O",
+      "ar": "إدخال/الإخراج اللامتزامن",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Handlers"
+    },
+    {
+      "en": "synchronous API",
+      "ar": "واجهة متزامنة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Handlers"
+    },
+    {
+      "en": "mock",
+      "ar": "وهمي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Wai-test"
+    },
+    {
+      "en": "Shakespearean",
+      "ar": "شكسبرية",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "referential transparency",
+      "ar": "شفافية مرجعية",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "escape",
+      "ar": "هروب",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Types"
+    },
+    {
+      "en": "routes",
+      "ar": "مسارات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Types"
+    },
+    {
+      "en": "entities",
+      "ar": "كيانات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Types"
+    },
+    {
+      "en": "interpolate",
+      "ar": "استيفاءه",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Types"
+    },
+    {
+      "en": "pass-through",
+      "ar": "تمرير بسيطة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Other Languages"
+    },
+    {
+      "en": "interpolation",
+      "ar": "استيفاء",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Other Languages"
+    },
+    {
+      "en": "whitespace delimited",
+      "ar": "مُحدَّدة بالمسافات البيضاء",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Other Languages"
+    },
+    {
+      "en": "superset",
+      "ar": "مجموعة شاملة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "The Other Languages"
+    },
+    {
+      "en": "hashes",
+      "ar": "خلاصات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.4"
+    },
+    {
+      "en": "raw queries",
+      "ar": "استعلامات الخام",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.4"
+    },
+    {
+      "en": "subquery",
+      "ar": "استعلام فرعي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.4"
+    },
+    {
+      "en": "marshaling",
+      "ar": "ترميز البيانات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Type Safety"
+    },
+    {
+      "en": "schema-less",
+      "ar": "بلا مخطط",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Cross-Database Syntax"
+    },
+    {
+      "en": "migrations",
+      "ar": "ترحيلات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Cross-Database Syntax"
+    },
+    {
+      "en": "one-to-many",
+      "ar": "واحد إلى متعدد",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Relations"
+    },
+    {
+      "en": "ID",
+      "ar": "معرّف",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Relations"
+    },
+    {
+      "en": "dispatch",
+      "ar": "تفريق",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Relations"
+    },
+    {
+      "en": "model",
+      "ar": "نموذج",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "controller",
+      "ar": "متحكّم",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "type-safe dispatch",
+      "ar": "آمن أنويعي",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "streaming",
+      "ar": "متدفّق",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "widgets",
+      "ar": "ودجتات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "static files",
+      "ar": "ملفات الساكنة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "forms",
+      "ar": "نماذج",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "authentication",
+      "ar": "مصادقة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "scaffolding",
+      "ar": "توليد هياكل",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "route datatype",
+      "ar": "نوع بيانات للمسارات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Type-Safe URLs"
+    },
+    {
+      "en": "entry",
+      "ar": "مدخّلة",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Type-Safe URLs"
+    },
+    {
+      "en": "Handler monad",
+      "ar": "مؤنِّث المعالِج",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Handlers"
+    },
+    {
+      "en": "sessions",
+      "ar": "جلسات",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Handlers"
+    },
+    {
+      "en": "navbar",
+      "ar": "تنقّل",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Widgets"
+    },
+    {
+      "en": "minified",
+      "ar": "تصغير",
+      "firstPage": "v2-yesod--index",
+      "firstSection": "Widgets"
+    },
+    {
+      "en": "embedded Linux",
+      "ar": "مدمجة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "distributions",
+      "ar": "توزيعات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "Linux Foundation",
+      "ar": "مؤسسة لينكس",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "build system",
+      "ar": "نظام بناء",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "build tool",
+      "ar": "أداة بناء",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "stabilized branch",
+      "ar": "فرع مستقر",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "recipes",
+      "ar": "وصفات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "architectures",
+      "ar": "بنى",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "plugin",
+      "ar": "إضافة خاصة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "The Architecture of Open Source Applications"
+    },
+    {
+      "en": "image footprint",
+      "ar": "نواة صورة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "metadata layers",
+      "ar": "بيانات الوصف",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "board support package",
+      "ar": "BSP، حزمة دعم لوحة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "shell environment",
+      "ar": "بيئة الصدفة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "cross-compilation environment",
+      "ar": "بيئة تصريف متقاطع",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "weighted dependency chain",
+      "ar": "سلسلة تبعيات موزونة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "task execution queue",
+      "ar": "طابور تنفيذ المهام",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "debug package information",
+      "ar": "معلومات حزم التصحيح",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "root file system",
+      "ar": "نظام الملفات الجذري",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.1"
+    },
+    {
+      "en": "recipe",
+      "ar": "وصفة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "Poky Build System Concepts"
+    },
+    {
+      "en": "task prerequisites",
+      "ar": "متطلبات سابقة للمهام",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "Poky Build System Concepts"
+    },
+    {
+      "en": "layer",
+      "ar": "طبقة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "Poky Build System Concepts"
+    },
+    {
+      "en": "video drivers",
+      "ar": "تعريفات عتاد الفيديو",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "Poky Build System Concepts"
+    },
+    {
+      "en": "datastore",
+      "ar": "مخزن بيانات BitBake",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "We have recipes-* directories, add to BBFILES"
+    },
+    {
+      "en": "swap",
+      "ar": "ذاكرة التبادل",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.2"
+    },
+    {
+      "en": "data persistence cache",
+      "ar": "ذاكرة تخزين مؤقت دائمة للبيانات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.2"
+    },
+    {
+      "en": "shared state",
+      "ar": "حالة مشتركة",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.2"
+    },
+    {
+      "en": "incremental builds",
+      "ar": "عمليات بناء تدريجية",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.2"
+    },
+    {
+      "en": "Interprocess Communications",
+      "ar": "IPC، الاتصال بين العمليات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake IPC"
+    },
+    {
+      "en": "process server",
+      "ar": "خادم العمليات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake IPC"
+    },
+    {
+      "en": "command API",
+      "ar": "واجهة الأوامر",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake IPC"
+    },
+    {
+      "en": "pain points",
+      "ar": "نقاط الألم",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake DataSmart Copy-on-Write Data Storage"
+    },
+    {
+      "en": "precomputation",
+      "ar": "حساب مسبق لسلسلة تبعيات البناء",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake DataSmart Copy-on-Write Data Storage"
+    },
+    {
+      "en": "variable expansion",
+      "ar": "توسيع المتغيرات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake DataSmart Copy-on-Write Data Storage"
+    },
+    {
+      "en": "distro",
+      "ar": "توزيعات",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake DataSmart Copy-on-Write Data Storage"
+    },
+    {
+      "en": "prerequisite",
+      "ar": "متطلب سابق",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "BitBake Scheduler"
+    },
+    {
+      "en": "runqueue",
+      "ar": "طابور التنفيذ",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "Dependencies"
+    },
+    {
+      "en": "provider",
+      "ar": "مزوّد",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "RunQueue"
+    },
+    {
+      "en": "package feed",
+      "ar": "حزم",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "RunQueue"
+    },
+    {
+      "en": "arm chair quarterbacking",
+      "ar": "تحليل ما بعد الوقائع",
+      "firstPage": "v2-yocto--index",
+      "firstSection": "23.3"
+    }
+  ]
+}
