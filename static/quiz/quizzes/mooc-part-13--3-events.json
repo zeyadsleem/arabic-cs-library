@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-13/3-events",
+  "title": "الأحداث",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-13/3-events//keydown-type",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي نوع حدث يقع عند ضغط مفتاح؟",
+      "options": [
+        "الحدث pygame.KEYDOWN",
+        "الحدث pygame.QUIT",
+        "الحدث pygame.MOUSEBUTTONDOWN",
+        "الحدث pygame.MOUSEMOTION"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ضغط المفتاح حدث خاص: «if event.type == pygame.KEYDOWN»"
+    },
+    {
+      "id": "/book/mooc/part-13/3-events//key-constants",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلامَ يشير الثابتان pygame.K_LEFT وpygame.K_RIGHT؟",
+      "options": [
+        "إلى إحداثيَّي مؤشّر الفأرة على الشاشة",
+        "إلى مفتاحَي السهم إلى اليسار وإلى اليمين",
+        "إلى حدَّي النافذة الأيسر والأيمن",
+        "إلى سرعتي الحركة في الاتجاهين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ثوابت المفاتيح: «يشير الثابتان pygame.K_LEFT وpygame.K_RIGHT إلى مفتاحَي السهم إلى اليسار وإلى اليمين»"
+    },
+    {
+      "id": "/book/mooc/part-13/3-events//repeat-press",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما قصور النسخة التي تتحرّك عند KEYDOWN فقط؟",
+      "options": [
+        "أنها تتحرّك في الاتجاه المعاكس دائمًا",
+        "أنها لا ترسم الصورة بعد التحرّك",
+        "أنها تحتاج ضغط المفتاح من جديد لكل حركة",
+        "أنها توقف البرنامج عند أول ضغطة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ضغط متكرّر: «لكن يلزم ضغط المفتاح من جديد في كل مرّة نريد فيها التحرّك مرة أخرى»"
+    },
+    {
+      "id": "/book/mooc/part-13/3-events//continuous-move",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تُجعل الحركة متواصلة طالما بقي المفتاح مضغوطًا؟",
+      "options": [
+        "بتكرار الحركة داخل حلقة for على الأحداث",
+        "بقراءة موقع المؤشّر في كل دورة",
+        "بزيادة سرعة الساعة في كل ضغطة",
+        "بضبط راية عند KEYDOWN وإلغائها عند KEYUP"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "راية تُضبط وتُلغى: «وسيكون من الأفضل أن تكون الحركة متواصلة طالما بقي المفتاح مضغوطًا»"
+    }
+  ]
+}
