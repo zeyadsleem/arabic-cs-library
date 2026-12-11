@@ -1,5 +1,5 @@
 ---
-title: "الاختبارات التكاملية: الإعداد"
+title: "Overview and testing setup (الاختبارات التكاملية: الإعداد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=16s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تهيئة تخزين الملفات (S3)"
+title: "Object storage setup (تهيئة تخزين الملفات)"
 ---
 
 ## Why we do not store files on the server (لماذا لا نحفظ الملفات على الخادم؟)

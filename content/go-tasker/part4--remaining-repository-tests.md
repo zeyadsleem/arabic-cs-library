@@ -1,5 +1,5 @@
 ---
-title: "اختبار بقية دوال المستودع"
+title: "Testing remaining repository methods (اختبار بقية دوال المستودع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1085s"
 ---

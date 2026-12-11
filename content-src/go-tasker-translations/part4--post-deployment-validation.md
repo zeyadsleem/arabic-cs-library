@@ -1,5 +1,5 @@
 ---
-title: "التحقّق بعد النشر بالمهام الحقيقية"
+title: "Post-deployment validation (التحقّق بعد النشر بالمهام الحقيقية)"
 ---
 
 ## From the deployed interface (من الواجهة المنشورة)

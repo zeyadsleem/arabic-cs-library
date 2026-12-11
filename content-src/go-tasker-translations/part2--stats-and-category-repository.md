@@ -1,5 +1,5 @@
 ---
-title: "الإحصاءات ومستودع التصنيفات"
+title: "Stats and category repository (الإحصاءات ومستودع التصنيفات)"
 ---
 
 ## The shape of the statistics (بنية الإحصاءات)

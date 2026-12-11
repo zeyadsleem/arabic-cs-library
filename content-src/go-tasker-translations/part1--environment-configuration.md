@@ -1,5 +1,5 @@
 ---
-title: "إعداد متغيّرات البيئة"
+title: "Environment configuration (إعداد متغيّرات البيئة)"
 ---
 
 ## Why the server fails the first time (لماذا يفشل الخادم أول مرة؟)

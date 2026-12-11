@@ -1,5 +1,5 @@
 ---
-title: "اختبار الواجهة وتوثيقها"
+title: "API testing and docs (اختبار الواجهة وتوثيقها)"
 ---
 
 ## The first successful run (أول تشغيل ناجح)

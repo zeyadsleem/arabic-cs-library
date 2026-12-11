@@ -1,5 +1,5 @@
 ---
-title: "التحقّق بعد النشر بالمهام الحقيقية"
+title: "Post-deployment validation (التحقّق بعد النشر بالمهام الحقيقية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=2215s"
 ---

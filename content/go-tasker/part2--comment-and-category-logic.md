@@ -1,5 +1,5 @@
 ---
-title: "التعليقات ومنطق التصنيفات"
+title: "Comment and category logic (التعليقات ومنطق التصنيفات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=2728s"
 ---

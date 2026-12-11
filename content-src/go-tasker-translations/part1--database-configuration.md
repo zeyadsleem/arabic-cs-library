@@ -1,5 +1,5 @@
 ---
-title: "إعداد قاعدة البيانات"
+title: "Database configuration (إعداد قاعدة البيانات)"
 ---
 
 ## What remains after the keys (ما يتبقّى بعد المفاتيح)
