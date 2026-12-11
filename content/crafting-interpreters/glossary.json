@@ -3004,14 +3004,8 @@
       "firstSection": "Closures"
     },
     {
-      "en": "tree-walk",
-      "ar": "مفسّر تجوّل على الشجرة",
-      "firstPage": "jumping-back-and-forth--index",
-      "firstSection": "Jumping back and Forth"
-    },
-    {
       "en": "tree-walk interpreter",
-      "ar": "مفسّر مشي على الشجرة",
+      "ar": "مفسّر تجوّل الشجرة",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },

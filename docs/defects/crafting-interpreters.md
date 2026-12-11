@@ -20,3 +20,18 @@ How each row was closed:
   as it stands" is wrong once the text has changed.
 
 Nothing is open.
+
+## Naming pass (terms/crafting-interpreters-naming)
+
+Glosses that were a sentence fragment rather than a name. The gloss itself now carries the entry's
+word; the fragment is left for a prose pass, since a terminology change does not rewrite sentences.
+
+- `content/crafting-interpreters/control-flow--index.md:258`: `**short-circuit (يتجاهلان قصير الدائرة)**` — a sentence ("they ignore short-circuit") where a name belongs.
+- `content/crafting-interpreters/jumping-back-and-forth--index.md:278`: `**short-circuit (يتقاصران قصورًا)**` — same term, same kind of fragment.
+- `content/crafting-interpreters/the-lox-language--index.md:387`: `**short-circuit (يتحقّقان شرطاً ويقفان مبكّراً)**` — same term, same kind of fragment.
+- `content/crafting-interpreters/local-variables--index.md:149`: `**lexeme (اللمحة)**` — اللمحة is a glance, not the term.
+- `content/crafting-interpreters/methods-and-initializers--index.md:110`: `**lexeme (المُعجم)**` — المُعجم is a lexicon, not the term.
+- `content/crafting-interpreters/scanning--index.md:19`: `**scanning (مسحاً)**` — adverbial accusative where a name belongs.
+
+This file lives here rather than under `content/crafting-interpreters/` because every `.md` in a
+course directory is treated as a page by `check-glosses.mjs` and the content build.
