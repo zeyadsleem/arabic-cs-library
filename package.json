@@ -16,6 +16,7 @@
     "check:kinney": "node scripts/check-kinney.mjs",
     "check:links": "node scripts/check-links.mjs",
     "check:glosses": "node scripts/check-glosses.mjs",
+    "check:term-collisions": "node scripts/check-term-collisions.mjs",
     "check:headings": "node scripts/check-headings.mjs",
     "check:quiz": "node scripts/check-quiz.mjs",
     "test:content": "node --test tests/check-headings.test.mjs tests/generated-base-path.test.mjs tests/frontend-architecture.test.mjs tests/mit-6100l-content.test.mjs tests/tanstack.test.mjs tests/translation-rules.test.mjs tests/backend-first-principles.test.mjs tests/go-tasker.test.mjs tests/library-status.test.mjs tests/generated-content.test.mjs",

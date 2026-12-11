@@ -338,6 +338,25 @@ outcome this work can produce, worse than an unconverted heading, because it is
 invisible to the gate: the heading is English-first and correctly formed, and it
 says the wrong thing.
 
+## The collision gate
+
+`node scripts/check-term-collisions.mjs <course>` asks the question the variant
+checker cannot: is one Arabic name doing duty for more than one English term? It
+reads the same gloss sites, folds the same spelling differences, and then sorts
+what it finds by whether the two terms are glossed on the same page.
+
+Same page is the severity. A reader who meets معاملات for parameter and operator
+on one lecture has a defect in front of them; the same name in two courses that
+never meet is a note, and two books may legitimately differ. The gate fails the
+run only on the first kind, and it prints the page and both line numbers so the
+reader of the report does not have to go looking.
+
+Two shapes are folded rather than reported, because they are one term written
+twice: an acronym beside its expansion (mcv / most common values) and a term
+inside a longer title built on it (assignment / assignment statements). A
+negation is not folded: `hashable` and `unhashable` under one phrase is a dropped
+negation, and the report labels it.
+
 ## The glossary
 
 Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
