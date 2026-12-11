@@ -1,5 +1,5 @@
 ---
-title: "التسلسل على الشبكة"
+title: "Serialization on the wire (التسلسل على الشبكة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=vzg90tY3uM0&t=1014s"
 ---

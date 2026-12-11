@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي ما زلنا نضع فيه ثقة كبيرة؟",
       "options": [
+        "طبقة قاعدة البيانات",
         "طبقة العرض",
         "ملف الإعداد",
-        "طبقة قاعدة البيانات",
         "الاختبارات"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«ما زلنا نضع ثقة كبيرة في طبقة قاعدة بياناتنا»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُنفَّذ استعلامات التحديث؟",
       "options": [
+        "بـ`find` في المصفوفة",
         "بتحضير الاستعلام ثم تشغيله بقيم محدّدة",
-        "ببناء نص SQL مباشرة",
         "بـ`INSERT` فقط",
-        "بـ`find`"
+        "ببناء نص SQL مباشرة بلا تحضير"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«await this.database.prepare('SELECT * FROM tasks WHERE completed = 1') : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0'); return TasksSchema.parse(await query.all()); } async getTask(id: number) { const query = await this.database.prepare('SELECT * FROM tasks WHERE id = ?'); return TaskSchema.or(z.undefined()).parse(await query.get([id])); } async createTask({ task }: { task: NewTask }) { const query = await this.database.prepare( 'INSERT INTO tasks (title, description) VALUES (?, ?)', ); await query.run([task.title, task.description]); } async updateTask(id: number, task: NewTask) { const previous = TaskSchema.parse(await this.getTask(id)); const updated = { ...previous, ...task }; const query = await this.database.prepare( `UPDATE tasks SET title»"
     }

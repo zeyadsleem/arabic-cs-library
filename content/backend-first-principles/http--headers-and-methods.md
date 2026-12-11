@@ -1,5 +1,5 @@
 ---
-title: "الرؤوس والطرق ومعنى انعدام الأثر"
+title: "Headers, methods and idempotency (الرؤوس والطرق ومعنى انعدام الأثر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=549s"
 ---

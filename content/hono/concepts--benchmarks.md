@@ -1,5 +1,5 @@
 ---
-title: "معايير الأداء"
+title: "Benchmarks (معايير الأداء)"
 book: hono
 chapter: concepts
 slug: benchmarks
@@ -10,7 +10,7 @@ lang: ar
 
 الاختبارات المعيارية (Benchmarks) مجرد اختبارات معيارية، لكنها مهمة لنا.
 
-## الموجهات
+## Routers (الموجهات)
 
 قمنا بقياس سرعات مجموعة من موجّهات JavaScript.
 على سبيل المثال، `find-my-way` موجّه سريع جدًا يُستخدم داخل Fastify.
@@ -96,7 +96,7 @@ const routes: (Route & { name: string })[] = [
 
 لنرَ النتائج.
 
-### على Node.js
+### On Node.js (على Node.js)
 
 تُظهر لقطات الشاشة التالية النتائج على Node.js.
 
@@ -116,7 +116,7 @@ const routes: (Route & { name: string })[] = [
 
 ![](/images/hono/bench08.png)
 
-### على Bun
+### On Bun (على Bun)
 
 تُظهر اللقطات التالية النتائج على Bun.
 

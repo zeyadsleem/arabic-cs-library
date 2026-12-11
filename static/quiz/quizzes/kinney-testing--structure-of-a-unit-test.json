@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أداة تُستخدم لمحاكاة طلب الشبكة في المثال؟",
       "options": [
+        "Vitest",
         "JSDOM",
         "MSW",
-        "Vitest",
         "Playwright"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«اختبار دالة تُجري طلبًا إلى واجهة برمجة تطبيقات، باستخدام MSW»"
     }

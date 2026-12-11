@@ -1,5 +1,5 @@
 ---
-title: "التتبّع والاتصال بقاعدة البيانات والترحيلات"
+title: "Tracing and middleware setup (التتبّع والاتصال بقاعدة البيانات والترحيلات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=4430s"
 ---

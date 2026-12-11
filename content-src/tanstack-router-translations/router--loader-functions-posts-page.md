@@ -1,5 +1,5 @@
 ---
-title: "دوالّ التحميل: صفحة المنشورات"
+title: "Loader Functions: Posts Page (دوالّ التحميل: صفحة المنشورات)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

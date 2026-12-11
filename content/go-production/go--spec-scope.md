@@ -1,5 +1,5 @@
 ---
-title: "النطاق والمعرّفات والتصريحات"
+title: "Declarations and scope (النطاق والمعرّفات والتصريحات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=2606s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا ينتظر الطلب عملًا لا يخصّه"
+title: "Why a request should not wait for the work (لماذا لا ينتظر الطلب عملًا لا يخصّه)"
 ---
 
 ## What background work actually is (ما العمل الخلفي بالضبط)

@@ -1,5 +1,5 @@
 ---
-title: "نمط المستودع: الطبقات والمسؤوليات"
+title: "Repository pattern setup (نمط المستودع: الطبقات والمسؤوليات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=71s"
 ---

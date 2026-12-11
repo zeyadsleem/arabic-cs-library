@@ -1,5 +1,5 @@
 ---
-title: "وسيط الترويسات الآمنة"
+title: "Secure Headers Middleware (وسيط الترويسات الآمنة)"
 book: hono
 chapter: middleware-builtin
 slug: secure-headers
@@ -17,7 +17,7 @@ import { Hono } from 'hono'
 import { secureHeaders } from 'hono/secure-headers'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 يمكنك استخدام الإعدادات المثلى افتراضيًا.
 
@@ -54,7 +54,7 @@ app.use(
 )
 ```
 
-## الخيارات المدعومة
+## Supported Options (الخيارات المدعومة)
 
 يتوافق كل خيار مع أزواج المفتاح-القيمة (Key-Value) التالية للترويسات (headers).
 
@@ -81,7 +81,7 @@ app.use(
 | xXssProtection                  | [X-XSS-Protection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection)                                                 | 0                                                                          | True       |
 | permissionPolicy                | [Permissions-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy)                                             | الاستخدام: [تعيين Permission-Policy](#setting-permission-policy)             | بدون إعداد |
 
-## تعارض البرمجيات الوسيطة
+## Middleware Conflict (تعارض البرمجيات الوسيطة)
 
 يرجى توخي الحذر بشأن ترتيب المواصفة عند التعامل مع برمجيات وسيطة تتعامل مع نفس الترويسة (header).
 
@@ -101,7 +101,7 @@ app.use(poweredBy())
 app.use(secureHeaders())
 ```
 
-## ضبط Content-Security-Policy
+## Setting Content-Security-Policy (ضبط Content-Security-Policy)
 
 ```ts
 const app = new Hono()
@@ -151,7 +151,7 @@ app.use(
 )
 ```
 
-### `nonce` السمة
+### `nonce` attribute (`nonce` السمة)
 
 يمكنك إضافة [`nonce` السمة](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) إلى `script` أو `style` العنصر بإضافة `NONCE` مستوردة من `hono/secure-headers` إلى `scriptSrc` أو `styleSrc`:
 
@@ -225,7 +225,7 @@ app.get('/', (c) => {
 })
 ```
 
-## ضبط Permission-Policy
+## Setting Permission-Policy (ضبط Permission-Policy)
 
 تسمح لك ترويسة Permission-Policy بالتحكم في الميزات وواجهات البرمجة (APIs) التي يمكن استخدامها في المتصفح. إليك مثالًا على كيفية تعيينها:
 

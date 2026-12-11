@@ -1,5 +1,5 @@
 ---
-title: "الأجناس (Generics)"
+title: "generics (الأجناس (Generics))"
 ---
 
 ## المشكلة التي جاءت الأجناس لحلّها

@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة JWK Auth"
+title: "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)"
 book: hono
 chapter: middleware-builtin
 slug: jwk
@@ -10,7 +10,7 @@ lang: ar
 
 تصادق برمجية وسيطة مصادقة JWK (JWK Auth Middleware) على الطلبات عن طريق التحقق من الرموز المميزة باستخدام JWK (JSON Web Key). تتحقق من وجود `Authorization` الترويسة ومصادر أخرى مهيأة، مثل ملفات تعريف الارتباط، إذا تم تحديدها. يتحقق من الرموز المميزة باستخدام القيم المقدمة `keys`، يسترجع المفاتيح من `jwks_uri` إذا حُدِّد، ويدعم استخراج الرمز (token) من ملفات تعريف الارتباط (cookies) إذا `cookie` الخيار مُضبط.
 
-## ما تتحقق منه هذه البرمجية الوسيطة
+## What this middleware validates (ما تتحقق منه هذه البرمجية الوسيطة)
 
 لكل رمز، `jwk()`:
 
@@ -41,7 +41,7 @@ import { jwk } from 'hono/jwk'
 import { verifyWithJwks } from 'hono/jwt'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -99,7 +99,7 @@ app.get('/auth/page', (c) => {
 })
 ```
 
-## استخدام `verifyWithJwks` خارج البرمجيات الوسيطة
+## Using `verifyWithJwks` outside of middleware (استخدام `verifyWithJwks` خارج البرمجيات الوسيطة)
 
 الـ `verifyWithJwks` يمكن استخدام الدالة المساعدة للتحقق من رموز JWT خارج سياق برمجيات وسيطة Hono، مثل صفحات SvelteKit SSR أو بيئات جانب الخادم الأخرى:
 
@@ -116,7 +116,7 @@ const id_payload = await verifyWithJwks(
 )
 ```
 
-## ضبط خيارات طلب جلب JWKS
+## Configuring JWKS fetch request options (ضبط خيارات طلب جلب JWKS)
 
 لتكوين كيفية استرجاع JWKS من `jwks_uri`، مرِّر خيارات طلب fetch كوسيط ثانٍ لـ `jwk()`.
 
@@ -141,7 +141,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> alg: `AsymmetricAlgorithm[]`
 

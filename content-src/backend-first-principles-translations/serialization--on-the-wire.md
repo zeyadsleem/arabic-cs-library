@@ -1,5 +1,5 @@
 ---
-title: "التسلسل على الشبكة"
+title: "Serialization on the wire (التسلسل على الشبكة)"
 ---
 
 ## The request as it leaves the browser (الطلب كما يخرج من المتصفح)

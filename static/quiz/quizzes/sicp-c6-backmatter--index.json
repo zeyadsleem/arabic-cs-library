@@ -11,8 +11,8 @@
       "options": [
         "جون ألين",
         "توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست",
-        "آلان بورودين، وإيان مونرو",
-        "أندرو دبليو. آبل"
+        "أندرو دبليو. آبل",
+        "آلان بورودين، وإيان مونرو"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما عنوان مرجع ألونزو تشرتش الصادر عام 1941؟",
       "options": [
-        "Anatomy of Lisp",
         "Negation as failure",
-        "Macros that work",
-        "The Calculi of Lambda-Conversion"
+        "Anatomy of Lisp",
+        "The Calculi of Lambda-Conversion",
+        "Macros that work"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«ألونزو تشرتش. 1941. «The Calculi of Lambda-Conversion». برينستون، نيو جيرسي: Princeton University Press.»"
     },
@@ -42,9 +42,9 @@
       "prompt": "إلى أيّ لغةٍ يعود مرجع ANSI X3.226-1994 في القائمة؟",
       "options": [
         "Common Lisp",
-        "Scheme",
+        "Fortran",
         "Pascal",
-        "Fortran"
+        "Scheme"
       ],
       "answer": [
         "0"

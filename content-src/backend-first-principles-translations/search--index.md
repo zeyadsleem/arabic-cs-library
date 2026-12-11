@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا تكون استعلامات قاعدة البيانات بحثًا"
+title: "Why a database query is not search (لماذا لا تكون استعلامات قاعدة البيانات بحثًا)"
 ---
 
 ## The story: from five thousand products to millions (الحكاية: من خمسة آلاف منتج إلى ملايين)

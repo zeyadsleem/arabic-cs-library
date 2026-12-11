@@ -1,5 +1,5 @@
 ---
-title: "Webhooks: حين ينادي الخادم خادمك"
+title: "When polling is not the answer (Webhooks: حين ينادي الخادم خادمك)"
 lang: ar
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=0s"
 ---

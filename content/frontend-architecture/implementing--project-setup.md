@@ -1,19 +1,19 @@
 ---
-title: "إعداد المشروع"
+title: "Project Setup (إعداد المشروع)"
 lang: ar
 ---
 
 <p>الدرس 28 من 38 · التنفيذ · 4 دقيقة و31 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007067994?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="إعداد المشروع — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1007067994?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Project Setup (إعداد المشروع) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/project-setup/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:02]</bdi> قبل أن نبدأ أريد أن أستعرض معك بسرعة المشروع الذي سنعمل عليه. ستجد رابط هذا المستودع في وصف الفيديو. وهو إعداد قياسي إلى حد كبير لمستودع Turbo. فإن لم تكن قد استخدمت Turbo repo من قبل، فهو أداة قوية جدًا وبسيطة جدًا في الوقت نفسه لإدارة المستودعات الأحادية (monorepos). وأنا أحب استخدام المستودعات الأحادية كخيار شبه افتراضي في معظم المشاريع التي أعمل عليها، إلا إن كانت بسيطة جدًا، كشيء أعبث به في نهاية الأسبوع.</p>
 <p><bdi dir="ltr">[00:31]</bdi> أما إن كنت أعمل مع فريق، أو إن كنت أعرف أن تطبيقًا أو مشروعًا سيكون فيه حزم متعددة وتطبيقات متعددة على الأرجح، فأحب أن أبدأ بمستودع أحادي لأنه يجعل الأمور أبسط بكثير على المدى الطويل. فهذا إعداد بسيط إلى حد كبير كما قلت، لكنني أريد أن أعطيك نظرة سريعة على ما لدينا هنا.</p>
 <p><bdi dir="ltr">[00:52]</bdi> لدينا مجلد apps، والمجلدان الرئيسيان هنا هما apps و packages. ويحتوي مجلد apps على ثلاثة تطبيقات: أحدها واجهة البرمجة الأساسية (core API)، وهي في الحقيقة نسخة وهمية من واجهة البرمجة الأساسية التي رأيناها في مخطط الحاويات. وسنستخدمها في بعض التمارين، لكننا لن نلمسها فعلًا. واعرف فقط أنك تستطيع رؤية نقاط النهاية المتاحة فيها بفتح ملف index.js هذا، وهي تعيد بيانات وهمية سنستخدمها لتمثيل بعض كياناتنا.</p>

@@ -31,7 +31,7 @@ title: "Lecture 7: Decomposition, abstraction, functions (المحاضرة 7: ا
 ## Slide 2: **Example: the smartphone** (الشريحة 2: مثال: الهاتف الذكي)
 
 - **black box (صندوق أسود)**، ويمكن النظر إليه في **terms (مصطلحات)**:
-  - **inputs (مدخلاته)**.
+  - **inputs (مدخلات)**.
   - **outputs (مخرجاته)**.
   - كيف relate المخرجات بالمدخلات، دون أيّ معرفة بتفاصيله الداخلية.
 - الـ **implementation (التنفيذ)** **opaque (معتم)** أو أسود.

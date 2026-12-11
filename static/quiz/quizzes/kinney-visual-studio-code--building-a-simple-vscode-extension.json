@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما هدف الإضافة البسيطة؟",
       "options": [
-        "توليد الأنواع",
+        "تنسيق ملفّات Markdown تلقائيًّا عند الحفظ",
         "العثور على عبارات `FIXME` وتزيينها",
-        "تشغيل الاختبارات",
-        "تنسيق الشيفرة"
+        "العثور على عبارات `TODO` وعدّها في شريط الحالة",
+        "بينما تهدف الإضافة إلى إضافة أنواع TypeScript تلقائيًّا"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حدث يُستخدم لتشغيل التزيين؟",
       "options": [
-        "`onDidSaveTextDocument`",
         "`onDidOpenTextDocument`",
+        "`onDidChangeTextDocument`",
         "`onDidCloseTextDocument`",
-        "`onDidChangeTextDocument`"
+        "`onDidSaveTextDocument`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«vscode.workspace.onDidChangeTextDocument»"
     }

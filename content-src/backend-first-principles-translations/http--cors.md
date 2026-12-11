@@ -1,5 +1,5 @@
 ---
-title: "الطريقة OPTIONS وتدفّق CORS"
+title: "OPTIONS and the CORS workflow (الطريقة OPTIONS وتدفّق CORS)"
 ---
 
 ## The same-origin policy (سياسة الأصل الواحد)

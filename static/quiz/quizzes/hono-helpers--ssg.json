@@ -1,6 +1,6 @@
 {
   "id": "hono/helpers/ssg",
-  "title": "مساعد SSG",
+  "title": "SSG Helper (مساعد SSG)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "إلى أي ملف يُحفظ المسار /html/ عند التوليد الافتراضي؟",
       "options": [
         "./static/html.html مع امتداد من نوع المحتوى",
+        "./static/html/index.html",
         "./static/html/index.txt",
-        "./static/index.html",
-        "./static/html/index.html"
+        "./static/index.html"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«لاحظ أن المسارات التي تنتهي بشرطة مائلة يتم حفظها باسم index.ext بغض النظر عن الامتداد»، فـ /html/ يصير ./static/html/index.html و/text/ يصير ./static/text/index.txt."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ماذا يفعل defaultPlugin ومتى تحتاج إلى إضافته صراحةً؟",
       "options": [
-        "يتخطى الاستجابات غير 200",
+        "يولّد sitemap.xml من قائمة الملفات",
         "يحوّل الاستجابات إلى HTML، ويعمل دائمًا حتى مع إضافات",
-        "يعيد توجيه المسارات القديمة إلى الجديدة",
-        "يولّد sitemap.xml من قائمة الملفات"
+        "يتخطى الاستجابات غير 200",
+        "يعيد توجيه المسارات القديمة إلى الجديدة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«بشكل افتراضي، toSSG يستخدم defaultPlugin الذي يتخطى استجابات الحالة غير 200»، و«إذا حدّدت إضافات (plugins) مخصصة، defaultPlugin لا يتم تضمينه تلقائيًا»، ويوضع redirectPlugin قبله."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما القيم الافتراضية لـ dir وconcurrency في toSSG؟",
       "options": [
-        "./public و1",
-        "./static و10",
         "./static و2",
+        "./static و10",
+        "./public و1",
         "./dist و4"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«القيمة الافتراضية هي ./static»."
     },
@@ -58,12 +58,12 @@
       "prompt": "ما الفرق بين disableSSG وonlySSG؟",
       "options": [
         "الأول يمنع الوسائط، والثاني يمنع المعالج من العمل",
-        "الأول يستثني المسار، والثاني يعيد notFound",
         "الأول يعمل في التطوير، والثاني في الإنتاج فقط",
-        "الاثنان يستثنيان المسار من التوليد بلا فرق"
+        "الاثنان يستثنيان المسار من التوليد بلا فرق",
+        "الأول يستثني المسار، والثاني يعيد notFound"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«المسارات ذات `disableSSG` مجموعة البرمجيات الوسيطة (middleware) مُستثناة من توليد الملفات الثابتة بواسطة `toSSG`»، أما onlySSG فتُتجاوز بعده بـ c.notFound()."
     }

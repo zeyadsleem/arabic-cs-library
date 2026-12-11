@@ -1,5 +1,5 @@
 ---
-title: "تداخل المسارات (Nesting Routes)"
+title: "Nesting Routes (تداخل المسارات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=1647s"
 ---

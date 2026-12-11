@@ -1,5 +1,5 @@
 ---
-title: "التحميل المسبق (Preloading)"
+title: "Preloading (التحميل المسبق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=10777s"
 ---

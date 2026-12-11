@@ -9,10 +9,10 @@
       "difficulty": 4,
       "prompt": "ماذا تقول الصفحة عن محوّل Cloudflare Pages في Hono؟",
       "options": [
-        "مستقر ولن يتغيّر في v5",
+        "بديل Cloudflare Workers في v5",
         "مهمل وسيُزال في Hono v5",
-        "موصى به لكل مشروع جديد",
-        "بديل Cloudflare Workers في v5"
+        "مستقر ولن يتغيّر في v5",
+        "موصى به لكل مشروع جديد"
       ],
       "answer": [
         "1"
@@ -25,8 +25,8 @@
       "difficulty": 4,
       "prompt": "كيف تستخدم وسيطة Hono كوسيطة Cloudflare Pages؟",
       "options": [
-        "بتصدير default app من src/index.tsx وحده",
         "بتركيب الوسيطة في vite.config.ts",
+        "بتصدير default app من src/index.tsx وحده",
         "بتعريف onRequest داخل المعالج نفسه",
         "بتصدير onRequest عبر handleMiddleware"
       ],
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تصل إلى EventContext في وسيط Pages؟",
       "options": [
-        "عبر c.env.eventContext",
-        "عبر c.req.raw.eventContext بعد التمرير",
+        "بتمريره في خيار app عند التركيب",
         "بتصدير كائن pagesContext من الوسيطة",
-        "بتمريره في خيار app عند التركيب"
+        "عبر c.env.eventContext",
+        "عبر c.req.raw.eventContext بعد التمرير"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يمكنك الوصول إلى EventContext الكائن عبر c.env في handleMiddleware»، ثم يُقرأ c.env.eventContext.data.user في المعالج بعد ربط نوعه في Bindings."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يعمل خادم التطوير في مثال Pages؟",
       "options": [
-        "3000",
-        "8888",
         "5173",
-        "8787"
+        "8787",
+        "8888",
+        "3000"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "بعد npm run dev «ادخل إلى http://localhost:5173 في متصفح الويب الخاص بك»، والنشر بـ npm run deploy."
     }

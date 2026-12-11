@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقّت (Caching)"
+title: "Caching (التخزين المؤقّت)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=11218s"
 ---

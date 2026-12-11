@@ -1,5 +1,5 @@
 ---
-title: "المراقبة ومراجعة المشروع"
+title: "Observability and final review (المراقبة ومراجعة المشروع)"
 ---
 
 ## The dashboard (لوحة المراقبة)

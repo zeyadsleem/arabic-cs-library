@@ -1,28 +1,28 @@
 ---
-title: "التمرين 5: تقسيم المكونات"
+title: "Exercise 5: Component Breakdown (التمرين 5: تقسيم المكونات)"
 lang: ar
 ---
 
 <p>الدرس 31 من 38 · التنفيذ · 4 دقيقة و20 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844370?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 5: تقسيم المكونات — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006844370?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 5: Component Breakdown (التمرين 5: تقسيم المكونات) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/exercise-5-component-breakdown/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a></li>
 <li><a href="https://www.figma.com/design/cKot2kO0cg2PpR3QwgppXm/FullSnack-Spec?node-id=0-1&#x26;t=WZTyl5KhUdk21WtA-0" target="_blank" rel="noopener noreferrer">مواصفات Figma</a></li>
 </ul>
-<h2 id="exercise-instructions">تعليمات التمرين</h2>
+<h2 id="exercise-instructions">Exercise Instructions (تعليمات التمرين)</h2>
 <ul>
 <li>قسّم وحدة المطعم من مواصفات Figma إلى مكونات باستخدام التسلسل الهرمي للمكونات الذي رأيناه في الفيديو السابق.</li>
 <li>لا تقلق بشأن المكونات المشتركة والشاشات. ركّز على الميزات والمكونات، وعلى إعطاء كل مكوّن اسمًا جيدًا.</li>
 <li>نفّذ <code>restaurant</code> الوحدة في قاعدة الشيفرة وفق تقسيمك للمكونات. لا تقلق بشأن التنفيذ الفعلي، فيمكنك استخدام محتوى مؤقت في مكوناتك. وألقِ نظرة على <code>delivery</code> الوحدة في قاعدة الشيفرة كمثال.</li>
 </ul>
-<h3 id="example-breakdown">تقسيم كمثال</h3>
+<h3 id="example-breakdown">Example Breakdown (تقسيم كمثال)</h3>
 <p><img src="/images/frontend-architecture/delivery-module-breakdown.webp" alt="مخطط توضيحي" loading="lazy"></p><table><thead><tr><th>الاسم في الشيفرة والمخطط</th><th>المعنى بالعربية</th></tr></thead><tbody><tr><td><code>Shared</code></td><td>مشترك بين الوحدات</td></tr><tr><td><code>Screens</code></td><td>الشاشات</td></tr><tr><td><code>Features</code></td><td>الميزات</td></tr><tr><td><code>Components</code></td><td>المكونات</td></tr><tr><td><code>Header</code></td><td>الترويسة</td></tr><tr><td><code>RestaurantFilters</code></td><td>مرشّحات المطاعم</td></tr><tr><td><code>RestaurantCategoryCarousel</code></td><td>عارض فئات المطاعم</td></tr><tr><td><code>RestaurantAttributeFilter</code></td><td>مرشّح خصائص المطعم</td></tr><tr><td><code>FeaturedOffersCarousel</code></td><td>عارض العروض المميّزة</td></tr><tr><td><code>FeaturedOfferCard</code></td><td>بطاقة عرض مميّز</td></tr><tr><td><code>RestaurantCarousel</code></td><td>عارض المطاعم</td></tr><tr><td><code>RestaurantCard</code></td><td>بطاقة مطعم</td></tr><tr><td><code>Carousel</code></td><td>العارض الدوّار</td></tr></tbody></table>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> أهلًا بكم في أول تمرين في هذه الوحدة، حيث سنرى كيف نطبّق التسلسل الهرمي الذي رأيناه في الفيديو السابق على تقسيم وحدتنا. لديّ مثال هنا أعرضه عليكم على وحدة التوصيل، وهي المنفّذة فعلًا في قاعدة الشيفرة. ولديّ هذه الصناديق الملوّنة لكل أنواع المكونات التي قد تكون في تسلسلي الهرمي: الأسود للمكونات المشتركة، والأزرق للشاشات، والبنفسجي للميزات، والأخضر للمكونات.</p>
 <p><bdi dir="ltr">[00:36]</bdi> أستخدم TLdraw هنا: أخذت صورة شاشة لواجهتي وأرسم بها الصناديق. ويمكنك بالطبع فعل هذا بقلم على ورق إن أردت. وهنا رسمت صناديق حول المكونات وأعطيت كل واحد اسمًا. ولديّ بعض الصناديق السوداء للمكونات المشتركة مثل هذه الترويسة التي هي جزء من التخطيط العام. وهذه المكونات الأخرى ستكون جزءًا من نظام تصميمي، فقد اكتشفت وأنا أفعل هذا أنها ستُستخدم على الأرجح في صفحات كثيرة مختلفة.</p>
 <p><bdi dir="ltr">[01:09]</bdi> راجعت مواصفات Figma فوجدت أن بطاقات المطاعم هذه تظهر في أماكن مختلفة، فهي ستكون جزءًا من نظام التصميم أو من مجلد المكونات المشتركة. ولذلك قد لا أسمّي هذه سوداء. ثم ليس لديّ أي شاشات فعلًا، فلا توجد صناديق زرقاء: إنها شاشة واحدة. ولديّ بعض الصناديق البنفسجية لبعض ميزاتي، مثل هذه المرشّحات في الأعلى، وعارض العروض المميّزة هنا، وعارض المطاعم هنا في الأسفل. وداخلها لديّ مكونات معلّمة باللون الأخضر، وهي مكونات تنتمي إلى تلك الميزة، مثل عارض الفئات هذا وهكذا.</p>

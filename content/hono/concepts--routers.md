@@ -1,5 +1,5 @@
 ---
-title: "الموجّهات"
+title: "Routers (الموجّهات)"
 book: hono
 chapter: concepts
 slug: routers

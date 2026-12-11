@@ -9,10 +9,10 @@
       "difficulty": 1,
       "prompt": "ما نوع محتوى هذه الصفحة؟",
       "options": [
-        "جدول مقارنة أيضًا أيضًا أيضًا",
-        "فهرس أبجدي أيضًا أيضًا أيضًا",
+        "فهرس أبجدي للمصطلحات",
+        "شيفرة مصدرية كاملة",
         "قائمة مراجع ببليوغرافية",
-        "شيفرة مصدرية أيضًا أيضًا"
+        "جدول مقارنة بين الأنظمة"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما المرجع المذكور لديكسترا؟",
       "options": [
+        "Cooperating Sequential Processes",
         "The Art of Multiprocessor Programming",
         "A New Solution of Dijkstra",
-        "Commentary on UNIX",
-        "Cooperating Sequential Processes"
+        "Commentary on UNIX"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "يذكر المرجع إدسخر دايكسترا بكتابه Cooperating Sequential Processes سنة 1965، وهو عمل أساسي في التزامن."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما موضوع مرجع بوهم 2005؟",
       "options": [
+        "التحقّق الشكلي من النواة",
+        "مقاطعات الأجهزة الطرفية",
         "الخيوط لا تُنفّذ كمكتبة",
-        "التحقق الشكلي للنواة أيضًا",
-        "إدارة الذاكرة أيضًا أيضًا",
-        "مقاطعات الأجهزة أيضًا أيضًا"
+        "إدارة الذاكرة الافتراضية"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "مرجع هانس-جوزيف بوهم سنة 2005 عنوانه Threads Cannot Be Implemented as a Library، وهو يناقش حدود تنفيذ الخيوط على مستوى المكتبة."
     },
@@ -57,10 +57,10 @@
       "difficulty": 2,
       "prompt": "ما المرجع المتعلّق بالتحقق الشكلي للنواة؟",
       "options": [
-        "Redis",
+        "Linux",
         "SeL4",
-        "PostgreSQL",
-        "Nginx"
+        "FreeBSD",
+        "MINIX 3"
       ],
       "answer": [
         "1"

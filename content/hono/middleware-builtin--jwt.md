@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة JWT Auth"
+title: "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)"
 book: hono
 chapter: middleware-builtin
 slug: jwt
@@ -23,7 +23,7 @@ import { jwt } from 'hono/jwt'
 import type { JwtVariables } from 'hono/jwt'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 // Specify the variable types to infer the `c.get('jwtPayload')`:
@@ -81,7 +81,7 @@ app.use('/auth/*', (c, next) => {
 ```
 
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> secret: `string`
 

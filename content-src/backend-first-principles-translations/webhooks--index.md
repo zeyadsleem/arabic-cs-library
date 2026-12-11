@@ -1,5 +1,5 @@
 ---
-title: "Webhooks: حين ينادي الخادم خادمك"
+title: "When polling is not the answer (Webhooks: حين ينادي الخادم خادمك)"
 ---
 
 ## The assumption that was never broken (الفرضية التي لم تُخرَق)

@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Bearer Auth"
+title: "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)"
 book: hono
 chapter: middleware-builtin
 slug: bearer-auth
@@ -24,7 +24,7 @@ import { Hono } from 'hono'
 import { bearerAuth } from 'hono/bearer-auth'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 > [!NOTE]
 > الخاص بك `token` يجب أن يطابق التعبير النمطي `/[A-Za-z0-9._~+/-]+=*/`، وإلا سيتم إرجاع خطأ 400. ومن الجدير بالذكر أن هذا التعبير النمطي (regex) يستوعب رموز JWT المرمزة بـ Base64 الآمنة لعناوين URL ورموز Base64 القياسية معًا. لا تتطلب هذه البرمجية الوسيطة أن يكون رمز الـ
@@ -95,7 +95,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="danger" text="required" /> token: `string` | `string[]`
 

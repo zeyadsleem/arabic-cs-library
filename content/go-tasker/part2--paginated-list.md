@@ -1,5 +1,5 @@
 ---
-title: "قائمة مُصفَّحة بالصفحات"
+title: "Paginated list (قائمة مُصفَّحة بالصفحات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=1786s"
 ---

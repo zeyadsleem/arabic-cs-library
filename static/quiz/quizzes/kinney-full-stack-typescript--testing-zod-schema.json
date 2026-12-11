@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يعيد `parse` أو `safeParse` مع بيانات صحيحة؟",
       "options": [
-        "`null`",
-        "خطأ",
+        "قيمة منطقية فقط لا غير في كل مرة",
         "البيانات المتحقَّق منها المتوقعة دون أخطاء",
-        "قيمة منطقية فقط"
+        "`null` دائمًا",
+        "خطأ في التحقّق"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«وتأكد من أن `schema.parse()` أو `schema.safeParse()` يعيد البيانات المتحقَّق منها المتوقعة دون أخطاء.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ دوال يُنصح باختبارها اختبارًا شاملًا؟",
       "options": [
-        "`.optional()` فقط",
+        "`.refine()` و`.superRefine()` و`.transform()`",
         "`.describe()` فقط",
-        "`.brand()` فقط",
-        "`.refine()` و`.superRefine()` و`.transform()`"
+        "`.optional()` فقط لا غير في كل مخطط لديك",
+        "`.brand()` فقط"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«اختبر دوالك `.refine()` و`.superRefine()` و`.transform()` اختبارًا شاملًا للتأكد من أن منطق validation والتحويل المخصّص لديك يعمل كما هو متوقع.»"
     }

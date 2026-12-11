@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "أي كتاب يُنصح به عند بدء استخدام htmx؟",
       "options": [
-        "كتاب Hypermedia Systems",
         "كتاب Design Patterns",
+        "كتاب The Pragmatic Programmer",
         "كتاب Refactoring UI",
-        "كتاب The Pragmatic Programmer"
+        "كتاب Hypermedia Systems"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الكتاب الضروري: «كتاب Hypermedia Systems هو الكتاب الضروري الذي يجب أن تقرأه عندما تبدأ باستخدام htmx»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي حزمة بُني المستودع بدل حزمة الكتاب؟",
       "options": [
-        "Flask وhtmx كما في الكتاب",
-        "Astro وhtmx وPocketBase",
         "React وNode مع MongoDB",
-        "Django وAlpine مع PostgreSQL"
+        "Django وAlpine مع PostgreSQL",
+        "Astro وhtmx وPocketBase",
+        "Flask وhtmx كما في الكتاب"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "تبديل الحزمة: «أنشأت مستودعًا يتبع الكتاب باستخدام Astro و htmx بدلًا من ذلك، مع استخدام PocketBase كواجهة خلفية»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي حقول تحوي مجموعة PocketBase؟",
       "options": [
+        "first وlast وphone وemail",
         "title وbody وtags وdate",
         "name وrole وstatus وnotes",
-        "first وlast وphone وemail",
         "id وprice وquantity وtotal"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "أربعة حقول: «تحتوي مجموعة PocketBase على خمسة حقول: first وlast وphone وemail»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أي إصدار من htmx يستخدمه المستودع؟",
       "options": [
-        "الإصدار الرابع نفسه",
         "الإصدار الثاني فقط",
+        "الإصدار الأول",
         "لا يستخدم htmx إطلاقًا",
-        "الإصدار الأول"
+        "الإصدار الرابع نفسه"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "إصدار أقدم: «لاحظ أن المستودع يستخدم htmx 1. والمفاهيم نفسها في htmx 4»"
     }

@@ -1,5 +1,5 @@
 ---
-title: "لماذا تحتاج الخلفية إلى قاعدة بيانات"
+title: "Why backends lean on databases (لماذا تحتاج الخلفية إلى قاعدة بيانات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=0s"
 ---

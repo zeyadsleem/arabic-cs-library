@@ -1,5 +1,5 @@
 ---
-title: "أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد"
+title: "DNS, the CDN, the browser and the OS (أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=1020s"
 ---

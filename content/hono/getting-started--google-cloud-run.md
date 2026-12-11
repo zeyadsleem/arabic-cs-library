@@ -14,7 +14,7 @@ lang: ar
 
 يفترض هذا الدليل أن لديك بالفعل حساب Google Cloud وحساب فوترة.
 
-## 1. تثبيت CLI
+## 1. Install the CLI (1. تثبيت CLI)
 
 عند العمل مع Google Cloud Platform، من الأسهل التعامل مع [gcloud CLI](https://cloud.google.com/sdk/docs/install).
 
@@ -30,7 +30,7 @@ brew install --cask gcloud-cli
 gcloud auth login
 ```
 
-## 2. إعداد المشروع
+## 2. Project setup (2. إعداد المشروع)
 
 أنشئ مشروعًا. اقبل معرف المشروع (project ID) المُنشأ تلقائيًا عند المطالبة (prompt).
 
@@ -80,7 +80,7 @@ gcloud projects add-iam-policy-binding $PROJECT_ID \
     --role=roles/run.builder
 ```
 
-## 3. مرحبًا بالعالم
+## 3. Hello World (3. مرحبًا بالعالم)
 
 ابدأ مشروعك باستخدام الأمر "create-hono". اختر `nodejs`.
 
@@ -123,7 +123,7 @@ serve({
 npm run dev
 ```
 
-## 4. النشر
+## 4. Deploy (4. النشر)
 
 ابدأ النشر واتبع المطالبات التفاعلية (على سبيل المثال، حدد منطقة).
 
@@ -131,7 +131,7 @@ npm run dev
 gcloud run deploy my-app --source . --allow-unauthenticated
 ```
 
-## تغيير بيئات التشغيل
+## Changing runtimes (تغيير بيئات التشغيل)
 
 إذا كنت تريد النشر باستخدام بيئتي تشغيل Deno أو Bun (أو حاوية Nodejs مخصصة)، أضف `Dockerfile` (واختياريًا `.dockerignore`) بالبيئة التي تريدها.
 

@@ -1,5 +1,5 @@
 ---
-title: "الأسرار وتشفيرها وتدويرها"
+title: "Secrets, encryption and rotation (الأسرار وتشفيرها وتدويرها)"
 lang: ar
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=1740s"
 ---

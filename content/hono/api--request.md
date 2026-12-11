@@ -130,7 +130,7 @@ const data = body['foo']
 
 إذا تم رفع عدة ملفات، فسيُستخدم الأخير.
 
-### ملفات متعددة
+### Multiple files (ملفات متعددة)
 
 ```ts twoslash
 import { Context } from 'hono'
@@ -144,7 +144,7 @@ body['foo[]']
 
 `[]` اللاحقة مطلوبة.
 
-### ملفات أو حقول متعددة بالاسم نفسه
+### Multiple files or fields with same name (ملفات أو حقول متعددة بالاسم نفسه)
 
 إذا كان لديك حقل إدخال يسمح بعدة `<input type="file" multiple />` أو عدة مربعات اختيار بنفس الاسم `<input type="checkbox" name="favorites" value="Hono"/>`.
 
@@ -161,7 +161,7 @@ body['foo']
 - إذا `body['foo']` ملفات متعددة، فستُحلَّل إلى `(string | File)[]`.
 - إذا `body['foo']` ملف واحد، فسيُحلَّل إلى `(string | File)`.
 
-### الترميز النقطي
+### Dot notation (الترميز النقطي)
 
 إذا قمت بضبط `dot` خيار `true`، تُبنى القيمة المُرجعة بناءً على تدوين النقطة (dot notation).
 

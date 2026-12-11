@@ -1,5 +1,5 @@
 ---
-title: "تداخل المسارات (Nesting Routes)"
+title: "Nesting Routes (تداخل المسارات)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

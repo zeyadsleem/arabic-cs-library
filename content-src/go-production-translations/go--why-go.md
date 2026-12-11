@@ -1,5 +1,5 @@
 ---
-title: "لماذا Go؟"
+title: "Introduction to Go (لماذا Go؟)"
 ---
 
 ## الدوافع الشائعة لا تصمد طويلًا

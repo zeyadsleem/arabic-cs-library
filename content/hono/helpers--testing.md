@@ -1,5 +1,5 @@
 ---
-title: "مساعد الاختبار"
+title: "Testing Helper (مساعد الاختبار)"
 book: hono
 chapter: helpers
 slug: testing

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ نوع معالج تستخدمه الخلفية التي ستقف خلف API Gateway؟",
       "options": [
-        "`APIGatewayProxyHandlerV2`",
-        "`APIGatewayProxyHandler`",
         "`Handler`",
-        "`S3Handler`"
+        "`S3Handler`",
+        "`APIGatewayProxyHandler`",
+        "`APIGatewayProxyHandlerV2`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«فستستخدم النوع `APIGatewayProxyHandlerV2`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نوع المعامل `event`؟",
       "options": [
-        "`S3Event`",
-        "`SQSEvent`",
-        "`APIGatewayProxyEvent`",
-        "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API"
+        "`APIGatewayProxyEvent` لأنه طلب من REST API",
+        "`APIGatewayProxyEventV2` وهو طلب HTTP من HTTP API",
+        "`SQSEvent` من طابور SQS",
+        "`S3Event` من حدث S3"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«المعامل `event` هو `APIGatewayProxyEventV2` — طلب HTTP من HTTP API في API Gateway.»"
     }

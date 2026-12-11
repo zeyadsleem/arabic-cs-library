@@ -1,5 +1,5 @@
 ---
-title: "معالجة الأخطاء"
+title: "Error Handling (معالجة الأخطاء)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

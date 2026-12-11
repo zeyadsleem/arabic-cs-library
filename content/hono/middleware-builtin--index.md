@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Basic Auth"
+title: "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)"
 book: hono
 chapter: middleware-builtin
 slug: index
@@ -20,7 +20,7 @@ import { Hono } from 'hono'
 import { basicAuth } from 'hono/basic-auth'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -72,13 +72,13 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
-### <Badge type="danger" text="required" /> اسم المستخدم: `string`
+### <Badge type="danger" text="required" /> username: `string` (<Badge type="danger" text="required" /> اسم المستخدم: `string`)
 
 اسم المستخدم للمستخدم الذي يقوم بالمصادقة.
 
-### <Badge type="danger" text="required" /> كلمة المرور: `string`
+### <Badge type="danger" text="required" /> password: `string` (<Badge type="danger" text="required" /> كلمة المرور: `string`)
 
 قيمة كلمة المرور الخاصة باسم المستخدم المُقدَّم للمصادقة ضده.
 
@@ -121,13 +121,13 @@ app.get('/auth/page', (c) => {
 })
 ```
 
-## مزيد من الخيارات
+## More Options (مزيد من الخيارات)
 
 ### <Badge type="info" text="optional" /> ...users: `{ username: string, password: string }[]`
 
-## وصفات
+## Recipes (وصفات)
 
-### تعريف مستخدمين متعددين
+### Defining Multiple Users (تعريف مستخدمين متعددين)
 
 تتيح لك هذه البرمجية الوسيطة أيضًا تمرير معاملات عشوائية تحتوي على كائنات تحدد المزيد `username` و `password` أزواج.
 

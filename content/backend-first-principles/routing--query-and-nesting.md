@@ -1,5 +1,5 @@
 ---
-title: "معاملات الاستعلام والمسارات المتداخلة"
+title: "Query parameters and nested routes (معاملات الاستعلام والمسارات المتداخلة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=SubuU1iOC2s&t=553s"
 ---

@@ -229,6 +229,35 @@ which is why the Arabic goes in whole. Here the same word is already standing in
 front of it in English, so the reader loses nothing, and the alternative is every
 agent inventing a workaround for the nested parenthesis.
 
+The same goes for a Latin word at the front of the Arabic half. `WebAssembly (w/
+WASI) (WebAssembly (مع WASI))` repeats the English half's own first word inside
+the Arabic; the word the Arabic repeats is already standing in front of it, so it
+goes and the heading reads `WebAssembly (w/ WASI) (مع WASI)`.
+
+**A heading and a page title follow the same two rules when the Arabic half
+carries a parenthetical of its own.** Take the inner parenthetical first, then
+decide how the outer pair is written:
+
+1. **The inner parenthetical is Latin only, and every word of it already stands
+   in the English half: delete it.** The rule above. The reader has just read
+   that word, so the Arabic loses nothing, and the nesting goes with it.
+2. **The inner parenthetical contains Arabic: keep it, and write the outer pair
+   in square brackets.** Deleting it would delete Arabic words, which no rule
+   permits, and nesting two sets of parentheses still renders badly in a
+   right-to-left line. The heading or title keeps every Arabic word, parenthesis
+   included, and the gloss goes in brackets:
+
+- `Before v3.10.0 (deprecated) [قبل الإصدار v3.10.0 (مهمل)]`
+- `Use offline cache (no network) [استخدام التخزين المؤقت دون اتصال (بدون شبكة)]`
+- `Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)]`
+
+The rules apply wherever a heading or a page title is composed: by hand in a
+sweep, in the nav titles of a structure file, and in the build of a generated
+course, which applies both in one place to headings, page titles and nav titles
+alike. The bracket is a rendering decision, not a change to the Arabic: what
+sits inside it is exactly what the page had, parenthesis included. A heading
+whose Arabic half is a bare technical name still keeps no gloss at all.
+
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
 correct, not duplication, because each reader sees the label once, in their own
@@ -384,6 +413,8 @@ A typo you notice while labelling goes into one defects file per course, one lin
 6. Run `node scripts/build-content.mjs` and confirm it exits 0.
 
 7. Run `node scripts/check-glosses.mjs <course>` (or `pnpm check:glosses <course>`). It pulls every bold gloss off the pages and looks for the English term in that page's own source text. A term the source never uses is a synonym you recalled rather than the one the source uses: fix the gloss, not the check. `--all` sweeps every course, `--file <page>` checks one page, `--json` is for wiring it into other tools. A gloss that is right but sits against a misspelled source can be excused in `scripts/gloss-allowlist.json`, one entry per page and term with the reason; excused terms are printed, and the file is not a place to tolerate a class of error. A course whose English lives outside the repo's layout can commit `content-src/<course>/source-map.json` mapping page to source path, and the checker uses it when the usual shapes find nothing. It is a reading aid, not a replacement for the reading: a hit only proves the words are somewhere on the page.
+
+`mit-6100l` keeps its English outside the repository. `content-src/mit-6100l/source-map.json` maps each page to the files `scripts/import-mit-6100l.mjs` extracts from OCW, and `.gitignore` keeps everything under `content-src/mit-6100l/` except that one map, so the map is right and its targets are absent until the import runs. Run `node scripts/import-mit-6100l.mjs` (about a minute) before `check-glosses` on this course. Without it the checker resolves no source files at all and prints `0 glosses` beside 121 pages with no source file, which reads like a clean course and is not one.
 8. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
 9. Before pushing, run `bash scripts/prepush.sh` and commit what it stages.
 

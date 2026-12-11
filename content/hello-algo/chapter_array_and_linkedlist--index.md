@@ -1,5 +1,5 @@
 ---
-title: "المصفوفات والقوائم المترابطة"
+title: "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)"
 book: hello-algo
 chapter: chapter_array_and_linkedlist
 slug: index

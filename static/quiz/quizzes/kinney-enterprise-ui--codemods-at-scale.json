@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل بالأنماط التي لا يستطيع التحويل معالجتها تلقائيًا؟",
       "options": [
-        "تضيف `console.warn` وتراجع الفرق",
-        "تتجاهلها",
-        "تحذف الشيفرة",
-        "تعيد تشغيل التحويل"
+        "تتجاهلها وتكمل التحويل",
+        "تعيد تشغيل التحويل مرة أخرى من الصفر",
+        "تحذف الشيفرة التي لا تُحوَّل",
+        "تضيف `console.warn` وتراجع الفرق"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أضف `console.warn` للأنماط التي لا تستطيع معالجتها تلقائيًا، وراجع الفرق (diff).»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "عُقد `JSXElement`",
         "عُقد `VariableDeclarator`",
-        "عُقد `ImportDeclaration`",
-        "عُقد `CallExpression`"
+        "عُقد `CallExpression`",
+        "عُقد `ImportDeclaration`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«فهو يبحث عن عُقد `ImportDeclaration` التي تطابق `source.value` فيها تلك السلسلة.»"
     }

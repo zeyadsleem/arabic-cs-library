@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "لماذا يُعدّ statement المنع الصريح زائدًا تقنيًا هنا؟",
       "options": [
-        "لأن المنع الصريح غير مدعوم",
-        "لأنه يعطّل كل الأذونات",
+        "لأنه يعطّل كل الأذونات الأخرى",
+        "لأن المنع الصريح غير مدعوم في IAM",
         "لأن بوت النشر لا يملك أي Allow لـ `s3:DeleteBucket` فهو ممنوع ضمنًا",
-        "لأنه يحتاج موافقة الحساب الجذر"
+        "لأنه يحتاج موافقة الحساب الجذر قبل أن يُطبَّق على بوت النشر"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ إجراء يطلبه `aws s3 sync` لتحميل الملفات؟",
       "options": [
-        "`s3:DeleteBucket`",
         "`s3:PutObject`",
+        "`cloudfront:CreateInvalidation`",
         "`s3:GetObject`",
-        "`cloudfront:CreateInvalidation`"
+        "`s3:DeleteBucket`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يطلبه `aws s3 sync` لتحميل الملفات الجديدة أو المتغيّرة.»"
     }

@@ -1,5 +1,5 @@
 ---
-title: "تهيئة وحدة العمليات المجدولة"
+title: "Cron module setup (تهيئة وحدة العمليات المجدولة)"
 ---
 
 ## What the scheduled job needs (ما تحتاجه العملية المجدولة)

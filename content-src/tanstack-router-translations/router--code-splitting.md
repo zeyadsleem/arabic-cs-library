@@ -1,5 +1,5 @@
 ---
-title: "تقسيم الشيفرة"
+title: "Code Splitting (تقسيم الشيفرة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما توجيهات العميل المتاحة في Astro؟",
       "options": [
-        "`client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`",
         "`client:always` فقط",
-        "`client:start` و`client:stop`",
-        "لا توجيهات"
+        "`client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`",
+        "لا توجيهات عميل إطلاقًا",
+        "`client:start` و`client:stop` و`client:eager` و`client:lazy` و`client:defer` فقط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«وتشمل توجيهات العميل في Astro كلا من `client:load` و`client:idle` و`client:visible` و`client:media` و`client:only`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "لماذا ينتظر `Carousel`؟",
       "options": [
-        "حتى ينتهي التحميل",
-        "حتى يُنقر",
-        "حتى تُغلق النافذة",
-        "حتى يصبح مرئيًا بدل إرسال JS لشيء لا يصل إليه المستخدم"
+        "حتى ينقر المستخدم عليه",
+        "حتى تُغلق نافذة المتصفح",
+        "حتى يصبح مرئيًا بدل إرسال JS لشيء لا يصل إليه المستخدم",
+        "حتى ينتهي تحميل الصفحة كاملة في المتصفح بالكامل"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«و`Carousel` ينتظر حتى يصبح مرئيًا، لأن إرسال JS لشيء لا يصل إليه المستخدم أبدًا هواية سخيفة.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كم حجمًا للأزرار في نظام التصميم؟",
       "options": [
-        "ثلاثة",
         "أربعة",
+        "ستة",
         "خمسة",
-        "ستة"
+        "ثلاثة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يمكن أن تأتي الأزرار بكل الأشكال والأحجام؛ والأزرار في نظام التصميم لدينا تأتي بأربعة أحجام—`extra-small`، و`small`، و`medium`، و`large` —حيث `medium` هو الحجم الافتراضي.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حجم هو الافتراضي؟",
       "options": [
-        "`small`",
-        "`large`",
         "`extra-small`",
-        "`medium`"
+        "`medium`",
+        "`large`",
+        "`small`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«عندما تكون مستعدًا، يمكننا أن نمضي معًا في [حل](https://stevekinney.com/courses/storybook/adding-button-sizes-solution).»"
     }

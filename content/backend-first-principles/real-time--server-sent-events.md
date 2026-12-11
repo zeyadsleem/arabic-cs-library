@@ -1,5 +1,5 @@
 ---
-title: "بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم"
+title: "Server-sent events (بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=780s"
 ---

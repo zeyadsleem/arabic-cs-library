@@ -1,5 +1,5 @@
 ---
-title: "المراقبة والبريد الإلكتروني"
+title: "Observability and email (المراقبة والبريد الإلكتروني)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=885s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المساعدات"
+title: "Helpers (المساعدات)"
 book: hono
 chapter: guides
 slug: helpers
@@ -25,7 +25,7 @@ app.get('/cookie', (c) => {
 })
 ```
 
-## المساعدات المتاحة
+## Available Helpers (المساعدات المتاحة)
 
 - [يقبل](https://hono.dev/docs/helpers/accepts)
 - [المهايئ](https://hono.dev/docs/helpers/adapter)

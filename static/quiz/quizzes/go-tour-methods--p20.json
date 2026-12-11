@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى تُرجع Sqrt قيمة خطأ غير معدومة؟",
       "options": [
-        "عند إعطائها صفرًا",
         "عند إعطائها عددًا صحيحًا",
+        "عند إعطائها عددًا سالبًا",
         "عند إعطائها عددًا كسريًّا",
-        "عند إعطائها عددًا سالبًا"
+        "عند إعطائها صفرًا"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "تُرجع Sqrt قيمة خطأ غير معدومة عند إعطائها عددًا سالبًا، لأنها لا تدعم الأعداد المركّبة."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما النوع الجديد المطلوب إنشاؤه؟",
       "options": [
-        "ErrNegativeSqrt من نوع float64",
+        "SqrtError من نوع bool فقط لا غير",
         "ErrSqrt من نوع int في الملف الجديد",
-        "NegativeSqrt من نوع string نصّي",
-        "SqrtError من نوع bool فقط لا غير"
+        "ErrNegativeSqrt من نوع float64",
+        "NegativeSqrt من نوع string نصّي"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "يُنشأ نوع جديد بالصيغة type ErrNegativeSqrt float64."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن ينفّذ هذا النوع؟",
       "options": [
-        "لا شيء إطلاقًا",
         "واجهة error بتابع Error",
-        "واجهة Stringer بتابع String",
-        "واجهة io.Reader بتابع Read"
+        "لا شيء إطلاقًا",
+        "واجهة io.Reader بتابع Read",
+        "واجهة Stringer بتابع String"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "يُجعَل النوع ينفّذ error بإعطائه تابعًا func (e ErrNegativeSqrt) Error() string."
     }

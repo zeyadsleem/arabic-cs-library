@@ -1,5 +1,5 @@
 ---
-title: "OAuth 2.0 والتصريح"
+title: "OAuth 2.0 and authorization (OAuth 2.0 والتصريح)"
 ---
 
 ## The authorization problem (مشكلة التفويض)

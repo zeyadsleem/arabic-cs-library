@@ -1,5 +1,5 @@
 ---
-title: "الموارد والمسارات والقدرة على التكرار"
+title: "Designing resources and their paths (الموارد والمسارات والقدرة على التكرار)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=1740s"
 ---

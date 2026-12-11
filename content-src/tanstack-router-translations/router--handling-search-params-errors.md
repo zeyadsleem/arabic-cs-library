@@ -1,5 +1,5 @@
 ---
-title: "معالجة أخطاء معاملات البحث"
+title: "Handling Search Params Errors (معالجة أخطاء معاملات البحث)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما رمز الحالة في صنف `ValidationError`؟",
       "options": [
-        "404",
         "500",
         "400",
+        "404",
         "201"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«class ValidationError extends Error implements AppError»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يرمي المعالج إن لم يجد المستخدم؟",
       "options": [
+        "`NotFoundError`",
         "`ValidationError`",
         "استجابة 500",
-        "قيمة فارغة",
-        "`NotFoundError`"
+        "قيمة فارغة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«class NotFoundError extends Error implements AppError»"
     }

@@ -1,5 +1,5 @@
 ---
-title: "المكتبة القياسية وحقن الاعتماديات"
+title: "Leveraging standard library (المكتبة القياسية وحقن الاعتماديات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wqL6h5n0tq0&t=1814s"
 ---

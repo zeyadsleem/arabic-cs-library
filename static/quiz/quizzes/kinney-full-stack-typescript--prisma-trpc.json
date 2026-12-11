@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم كتلة المولّد في مخطط Prisma؟",
       "options": [
+        "`datasource trpc`",
         "`provider trpc`",
         "`generator client`",
-        "`generator trpc`",
-        "`datasource trpc`"
+        "`generator trpc`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "كتلة المولّد في مخطط Prisma تبدأ بالكلمة generator ويتبعها اسم المولّد، وهو هنا trpc، ثم إعداداته."
     }

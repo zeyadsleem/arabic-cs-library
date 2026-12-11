@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُوصف أنواع الأدوات المدمجة في TypeScript؟",
       "options": [
-        "بأدوات وقت التشغيل",
-        "بمكتبة خارجية",
-        "بأداة اختبار",
-        "بالمكتبة القياسية على مستوى الأنواع"
+        "بالمكتبة القياسية على مستوى الأنواع",
+        "بالمكتبة القياسية على مستوى وقت التشغيل",
+        "بأدوات تجميع تُثبَّت بشكل منفصل",
+        "بينما بإضافات محرّر لا تُستورد في الشيفرة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نوع أداة يُستخدم لإرجاع نوع النسخة في الشيفرة؟",
       "options": [
-        "`Partial<T>`",
-        "`Pick<T, K>`",
         "`InstanceType<T>`",
-        "`Record<K, V>`"
+        "`Record<K, V>`",
+        "`Partial<T>`",
+        "`Pick<T, K>`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«function factory<T extends new (...args: any[]) => any>(Constructor: T): InstanceType<T>»"
     }

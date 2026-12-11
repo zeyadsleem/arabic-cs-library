@@ -12,7 +12,7 @@ lang: ar
 
 يستخدم هذا الدليل محوّلًا (adapter) من طرف ثالث [rwv/hono-alibaba-cloud-fc3-adapter](https://github.com/rwv/hono-alibaba-cloud-fc3-adapter) لتشغيل Hono على Alibaba Cloud Function Compute.
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 
 ```sh [npm]
@@ -52,7 +52,7 @@ touch src/index.ts
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `src/index.ts`.
 
@@ -67,7 +67,7 @@ app.get('/', (c) => c.text('Hello Hono!'))
 export const handler = handle(app)
 ```
 
-## 3. إعداد serverless-devs
+## 3. Setup serverless-devs (3. إعداد serverless-devs)
 
 > [serverless-devs](https://github.com/Serverless-Devs/Serverless-Devs) هي منصة تطوير بدون خادم (serverless) مفتوحة المصدر ومفتوحة، مخصصة لتزويد المطورين بنظام سلسلة أدوات (tool chain) قوي. من خلال هذه المنصة، لا يمكن للمطورين تجربة منتجات serverless متعددة السحابات بنقرة واحدة ونشر مشاريع serverless بسرعة فحسب، بل يمكنهم أيضًا إدارة المشاريع في دورة الحياة الكاملة لتطبيقات serverless، والجمع بين مطوري serverless والأدوات/المنصات الأخرى ببساطة وسرعة لزيادة كفاءة البحث والتطوير (R & D) والتشغيل والصيانة.
 
@@ -114,7 +114,7 @@ resources:
 }
 ```
 
-## 4. النشر
+## 4. Deploy (4. النشر)
 
 أخيرًا، شغّل الأمر للنشر:
 

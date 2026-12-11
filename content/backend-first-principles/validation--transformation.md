@@ -1,5 +1,5 @@
 ---
-title: "التحويل: من نصّ الطلب إلى نوع العمل"
+title: "Transforming the data before the service (التحويل: من نصّ الطلب إلى نوع العمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=qedj_JjjL-U&t=1309s"
 ---

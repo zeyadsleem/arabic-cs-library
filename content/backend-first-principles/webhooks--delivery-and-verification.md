@@ -1,5 +1,5 @@
 ---
-title: "التسليم والرؤوس والتوقيع"
+title: "Delivery, headers and signatures (التسليم والرؤوس والتوقيع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=700s"
 ---

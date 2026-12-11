@@ -1,5 +1,5 @@
 ---
-title: "حماية CSRF"
+title: "CSRF Protection (حماية CSRF)"
 book: hono
 chapter: middleware-builtin
 slug: csrf
@@ -24,7 +24,7 @@ import { Hono } from 'hono'
 import { csrf } from 'hono/csrf'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -79,7 +79,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `Function`
 

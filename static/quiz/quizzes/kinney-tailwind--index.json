@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هذه الصفحة؟",
       "options": [
-        "مقدّمة قصيرة",
-        "كل ملاحظات دورة Tailwind 4 في Frontend Masters",
-        "فهرس روابط",
-        "تمرين"
+        "مرجع كامل لأصناف Tailwind 4 مرتّب أبجديًّا مع أمثلة",
+        "ملخّص فيديوهات الدورة دون روابط الأمثلة والتمارين",
+        "دليل تثبيت Tailwind 4 خطوة بخطوة في مشروع Vite جديد",
+        "كل ملاحظات دورة Tailwind 4 في Frontend Masters"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«هذه هي *كل* ملاحظاتي لدورة [Tailwind 4 في Frontend Masters](https://frontendmasters.com/workshops/tailwind-css-v2/?utm_source=kinney&utm_medium=social&code=kinney). من المؤكد أنها أكثر بك»"
     },
@@ -26,9 +26,9 @@
       "prompt": "لمن صُمّمت الدورة؟",
       "options": [
         "لمطوري الويب ذوي فهم أساسي لـHTML وCSS",
-        "للمبتدئين تمامًا",
-        "لمصمّمي الجرافيك",
-        "لمديري المشاريع"
+        "لمهندسي الخوادم الذين يبنون واجهات برمجية وقواعد بيانات",
+        "لمن يعرف JavaScript وإطارًا قائمًا على المكوّنات دون HTML",
+        "لمصمّمي الواجهات الذين لا يعرفون HTML ولا CSS أصلًا"
       ],
       "answer": [
         "0"

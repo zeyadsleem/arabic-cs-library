@@ -1,5 +1,5 @@
 ---
-title: "ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى"
+title: "First principles, language fatigue and tools (ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6fqZs5Z3k9A&t=0s"
 ---

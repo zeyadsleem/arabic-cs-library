@@ -1,5 +1,5 @@
 ---
-title: "التنزيل: من يوقّع ومن يخدم"
+title: "Downloads, CDN and signed URLs (التنزيل: من يوقّع ومن يخدم)"
 ---
 
 ## The problem after the file is uploaded (المشكلة بعد أن يُرفع الملف)

@@ -1,5 +1,5 @@
 ---
-title: "تهيئة تخزين الملفات (S3)"
+title: "Object storage setup (تهيئة تخزين الملفات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=1015s"
 ---

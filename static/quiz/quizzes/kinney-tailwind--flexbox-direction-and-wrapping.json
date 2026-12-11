@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُنشئ حاوية flex؟",
       "options": [
-        "باستخدام `flex`",
-        "باستخدام `grid`",
         "باستخدام `block`",
-        "باستخدام `inline`"
+        "باستخدام `inline`",
+        "باستخدام `flex`",
+        "باستخدام `grid`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«استخدم `flex` لإنشاء حاوية flex. تحكّم في اتجاه التخطيط والالتفاف بأدوات Flexbox في Tailwind.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي صيغة تُستخدم لنقاط توقف الحاوية؟",
       "options": [
+        "`min-[400px]:`",
         "`md:`",
-        "`sm:`",
         "`@min-[400px]:`",
-        "`min-[400px]:`"
+        "`sm:`"
       ],
       "answer": [
         "2"

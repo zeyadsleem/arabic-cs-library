@@ -1,6 +1,6 @@
 {
   "id": "better-auth/concepts/session-management",
-  "title": "إدارة الجلسات",
+  "title": "Session Management (إدارة الجلسات)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "كيف تدير Better Auth الجلسة؟",
       "options": [
-        "بلا تخزين إطلاقًا أيضًا أيضًا",
-        "بقاعدة بيانات فقط أيضًا أيضًا",
-        "بإدارة قائمة على الكوكيز",
-        "بملف على القرص أيضًا أيضًا"
+        "بلا تخزين للجلسة إطلاقًا",
+        "بقاعدة بيانات فقط دون كوكيز",
+        "بملف على قرص الخادم",
+        "بإدارة قائمة على الكوكيز"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "تدير Better Auth الجلسة بإدارة تقليدية قائمة على الكوكيز، فتُخزَّن الجلسة في كوكي وتُرسَل إلى الخادم مع كل طلب، ثم يتحقق الخادم منها ويعيد بيانات المستخدم إن كانت صالحة."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الكوكي الرئيسي للجلسة؟",
       "options": [
-        "session_data أيضًا",
-        "csrf_token أيضًا",
-        "oauth_state أيضًا",
-        "session_token"
+        "oauth_state",
+        "session_token",
+        "session_data",
+        "csrf_token"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "يبقى الكوكي الرئيسي session_token معرّفًا للجلسة من جهة الخادم، وإذا فعّلت session.cookieCache تكتب Better Auth كوكي session_data منفصلًا لبيانات الجلسة المخزَّنة مؤقتًا."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "بعد كم تنتهي صلاحية الجلسة افتراضيًّا؟",
       "options": [
-        "بعد سبعة أيام",
-        "بعد ساعة واحدة",
         "بعد ثلاثين يومًا",
+        "بعد ساعة واحدة",
+        "بعد سبعة أيام",
         "بعد سنة كاملة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "تنتهي صلاحية الجلسة بعد 7 أيام افتراضيًّا، لكن كلما استُخدمت الجلسة وتم الوصول إلى updateAge يُحدَّث انتهاء الصلاحية إلى الوقت الحالي زائد قيمة expiresIn."
     },
@@ -58,12 +58,12 @@
       "prompt": "أيّ حقل يخزّن وكيل المستخدم؟",
       "options": [
         "userId",
-        "userAgent",
         "ipAddress",
+        "userAgent",
         "expiresAt"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "جدول الجلسة يحتوي id وtoken وuserId وexpiresAt وipAddress وuserAgent، وحقل userAgent يخزّن ترويسة وكيل المستخدم من الطلب."
     }

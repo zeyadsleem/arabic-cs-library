@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى تتوفر ترويسة `cloudfront-viewer-country`؟",
       "options": [
-        "دائمًا",
         "فقط إذا كانت تهيئة سلوك الذاكرة المؤقتة تمرّرها",
-        "في Lambda@Edge فقط",
-        "عند تفعيل HTTPS"
+        "في Lambda@Edge فقط لا غير",
+        "عند تفعيل HTTPS على التوزيع",
+        "دائمًا في كل طلب من أي مستخدم وأي حافة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«لا تتوفر ترويسة `cloudfront-viewer-country` إلا إذا كانت تهيئة **cache behavior (سلوك الذاكرة المؤقتة)** لديك تمرّرها.»"
     }

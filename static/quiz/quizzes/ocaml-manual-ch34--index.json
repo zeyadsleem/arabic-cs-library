@@ -10,12 +10,12 @@
       "prompt": "ماذا توفّر مكتبة runtime_events؟",
       "options": [
         "أدوات لتحليل وسائط سطر الأوامر",
+        "طبقة تحميل دينامي للملحقات",
         "واجهة لقراءة التتبّع والمقاييس",
-        "دوال للتعابير النمطية على السلاسل",
-        "طبقة تحميل دينامي للملحقات"
+        "دوال للتعابير النمطية على السلاسل"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«توفّر مكتبة runtime_events واجهة برمجية لاستهلاك معلومات تتبّع زمن التشغيل ومقاييسه»"
     },
@@ -26,12 +26,12 @@
       "prompt": "ما الخيار اللازم عند ترجمة الوحدات المستعملة للمكتبة؟",
       "options": [
         "-I +unix دون غيره",
-        "-I +str مع str.cma",
         "-I +runtime_events",
+        "-I +str مع str.cma",
         "-ppx مع compiler-libs"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«ويجب أيضًا ترجمة وحدات الترجمة التي تستعمل مكتبة runtime_events بالخيار -I +runtime_events»"
     },
@@ -42,9 +42,9 @@
       "prompt": "أي مكتبة أخرى تُربط معها عند البناء؟",
       "options": [
         "مكتبة unix",
+        "مكتبة dynlink",
         "مكتبة str",
-        "مكتبة threads",
-        "مكتبة dynlink"
+        "مكتبة threads"
       ],
       "answer": [
         "0"
@@ -57,13 +57,13 @@
       "difficulty": 1,
       "prompt": "ما اسم وحدة المكتبة؟",
       "options": [
-        "Runtime_core",
         "Events_runtime",
-        "Tracing_runtime",
-        "Runtime_events"
+        "Runtime_core",
+        "Runtime_events",
+        "Tracing_runtime"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«الوحدة Runtime_events: نظام التتبّع»"
     }

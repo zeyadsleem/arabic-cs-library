@@ -10,9 +10,9 @@
       "prompt": "ما هدف وحدة TypeScript المطلوب في `tsconfig.json`؟",
       "options": [
         "`commonjs` مع هدف `ES2022`",
-        "`esnext` مع هدف `ES5`",
+        "`commonjs` مع هدف `ES5`",
         "`amd` مع هدف `ES2015`",
-        "`commonjs` مع هدف `ES5`"
+        "`esnext` مع هدف `ES5`"
       ],
       "answer": [
         "0"
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "أيّ نوع يُستخدم من `@types/aws-lambda`؟",
       "options": [
-        "`APIGatewayProxyHandler`",
         "`S3Handler`",
+        "`APIGatewayProxyHandler`",
         "`SQSEvent`",
         "`APIGatewayProxyHandlerV2`"
       ],

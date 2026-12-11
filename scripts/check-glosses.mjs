@@ -74,6 +74,10 @@ if (!flags.all && positional.length !== 1) usage('Give one course name, or --all
 function normalize(text) {
   return text
     .toLowerCase()
+    // Accents on Latin letters are spelling, not content: the source writes
+    // Lamé's Theorem and a page may write Lame's theorem.
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
     .replace(/[\u2018\u2019\u02BC]/g, "'")
     .replace(/[\u201C\u201D]/g, '"')
     .replace(/[\u2013\u2014]/g, ' ')
@@ -91,7 +95,11 @@ function normalize(text) {
 // A gloss that differs from the source only in punctuation, hyphens, spacing or
 // case is not a defect. Compare a stripped form before calling it a miss.
 function loose(text) {
-  return text.toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]/g, '');
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9\u0600-\u06FF]/g, '');
 }
 
 function naturalCompare(a, b) {
@@ -148,7 +156,11 @@ function sourceFilesFor(course, pageFile) {
   // Some courses keep their source as HTML (xv6), so try the same path with
   // that extension before giving up on it.
   const push = (candidate) => {
-    const variants = candidate.endsWith('.md') ? [candidate, `${candidate.slice(0, -3)}.html`] : [candidate];
+    // Some courses keep their source as HTML (xv6) or as .xhtml (sicp), so try
+    // the same path with either extension before giving up on it.
+    const variants = candidate.endsWith('.md')
+      ? [candidate, `${candidate.slice(0, -3)}.html`, `${candidate.slice(0, -3)}.xhtml`]
+      : [candidate];
     for (const variant of variants) {
       if (fs.existsSync(variant) && !candidates.includes(variant)) candidates.push(variant);
     }
@@ -169,14 +181,37 @@ function sourceFilesFor(course, pageFile) {
     const chapterDir = path.join(sourceRoot, course, parts.slice(0, -1).join('/'));
     if (parts[parts.length - 1] === 'index' && fs.existsSync(chapterDir) && fs.statSync(chapterDir).isDirectory()) {
       push(path.join(chapterDir, 'index.md'));
-      // A chapter is merged from every section file beside its index, so a term
-      // can live in any of them. Reading only the first reported terms that the
-      // chapter does define as misses, which is the wrong direction for a gate.
+      push(path.join(chapterDir, 'index.html'));
+      // A chapter page is merged from every section file beside its index, so a
+      // term can live in any of them. Reading only the first reported terms
+      // that the chapter does define as misses, which is the wrong direction
+      // for a gate.
+      //
+      // Some courses keep their sections as HTML rather than Markdown (xv6,
+      // pgexercises), so the walk takes both and keeps one file per section:
+      // the Markdown when a course ships both renderings of the same page.
+      // Every rendering of every section counts: some courses ship the same
+      // page as both Markdown and HTML and the two are not always identical
+      // (sicp keeps footnotes only in its .xhtml), so a term may live in either.
       const sections = fs
         .readdirSync(chapterDir)
-        .filter((name) => name.endsWith('.md') && name !== 'index.md')
+        .filter((name) => /\.(md|html|xhtml)$/.test(name) && !/^index\.(md|html|xhtml)$/.test(name))
         .sort(naturalCompare);
       for (const section of sections) push(path.join(chapterDir, section));
+    }
+    // Some courses keep a chapter flat: chapter--section.md beside the other
+    // chapters, with no directory to read. A chapter index page then still
+    // draws on every one of its sections.
+    if (parts[parts.length - 1] === 'index') {
+      const flat = path.join(sourceRoot, course);
+      if (fs.existsSync(flat) && fs.statSync(flat).isDirectory()) {
+        const prefix = `${parts[0]}--`;
+        const sections = fs
+          .readdirSync(flat)
+          .filter((name) => name.startsWith(prefix) && /\.(md|html|xhtml)$/.test(name))
+          .sort(naturalCompare);
+        for (const section of sections) push(path.join(flat, section));
+      }
     }
   }
   if (candidates.length) return candidates;
@@ -278,6 +313,10 @@ function checkCourse(course) {
   const result = {
     course,
     pages: files.length,
+    // Every distinct source file the course was checked against. A page that
+    // reads its chapter's whole source set reports the chapter's files here,
+    // so a walk that quietly stops at the index shows up in --json.
+    sourcesChecked: 0,
     pagesWithoutSource: [],
     glosses: 0,
     glossesUnverified: 0,
@@ -287,8 +326,10 @@ function checkCourse(course) {
     arabicFirst: [],
   };
 
+  const resolvedSources = new Set();
   for (const file of files) {
     const sources = sourceFilesFor(course, file);
+    for (const source of sources) resolvedSources.add(path.resolve(source));
     const page = path.relative(root, file);
     if (!sources.length) {
       result.pagesWithoutSource.push(page);
@@ -324,6 +365,7 @@ function checkCourse(course) {
       }
     }
   }
+  result.sourcesChecked = resolvedSources.size;
   // A course that resolves no source, or yields no gloss at all, has not been
   // checked, and must not look as if it passed.
   if (result.pagesWithoutSource.length === result.pages) result.vacuous = 'resolved no source files';
@@ -351,7 +393,9 @@ function printCourse(result, label) {
         (result.arabicFirstUnverified ? `, ${result.arabicFirstUnverified} of them Arabic-first bold` : ''),
     );
   }
-  if (result.vacuous) console.log(`  NOT CHECKED: ${result.vacuous} - nothing was verified on this course`);
+  if (result.vacuous) {
+    console.log(`  UNVERIFIABLE: ${result.vacuous} - nothing on this course was verified, so its 0 misses means nothing`);
+  }
   if (missingMapped.size) {
     const [first] = [...missingMapped];
     const importer = `scripts/import-${course}.mjs`;
@@ -391,8 +435,27 @@ if (flags.json) {
   for (const result of results) {
     if (result.misses.length || result.arabicFirst.length) printCourse(result, result.course);
   }
+  // A course with no source, or with no glosses, cannot fail and cannot pass:
+  // it is unverified. Say so separately instead of letting its zero sit in a
+  // total next to courses that were actually read.
+  const unverified = results.filter((r) => r.vacuous);
+  const checked = results.filter((r) => !r.vacuous);
+  const clean = checked.filter((r) => !r.misses.length);
+  const unverifiedGlosses = unverified.reduce((sum, r) => sum + r.glossesUnverified, 0);
   console.log(
     `\nAll courses: ${totals.pages} pages, ${totals.glosses} glosses, ${totals.misses} not in source, ${totals.arabicFirst} Arabic-first`,
+  );
+  console.log(
+    `Checked and clean: ${clean.length} courses, ${clean.reduce((sum, r) => sum + r.glosses, 0)} glosses verified`,
+  );
+  if (checked.length !== clean.length) {
+    console.log(
+      `Checked with misses: ${checked.length - clean.length} courses, ${totals.misses} glosses not in source`,
+    );
+  }
+  console.log(
+    `Not checked: ${unverified.length} courses, ${unverifiedGlosses} glosses never verified` +
+      (unverifiedGlosses === 0 ? ' (their pages carry no glosses)' : ''),
   );
 } else {
   printCourse(results[0], results[0].course);
@@ -408,6 +471,9 @@ const failed = flags.all
     results[0].misses.length > 0 ||
     (flags.strict && results[0].arabicFirst.length > 0);
 if (flags.all && vacuous.length) {
-  console.log(`\n${vacuous.length} courses were not checked: ${vacuous.map((r) => `${r.course} (${r.vacuous})`).join(', ')}`);
+  console.log(
+    `\n${vacuous.length} courses were not checked, so nothing about them is established: ` +
+      vacuous.map((r) => `${r.course} (${r.vacuous})`).join(', '),
+  );
 }
 process.exit(failed ? 1 : 0);

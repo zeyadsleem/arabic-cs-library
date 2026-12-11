@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
       "options": [
-        "ملف YAML",
-        "عميل fetch",
-        "أنواع TypeScript المقابلة لمخططات OpenAPI",
-        "اختبارات"
+        "عميل fetch جاهز",
+        "اختبارات تلقائية",
+        "ملف YAML للمواصفة الكاملة في المستودع",
+        "أنواع TypeScript المقابلة لمخططات OpenAPI"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يولّد هذا الأمر ملف `src/types/api.d.ts` الذي يحتوي أنواع TypeScript المقابلة لمخططات OpenAPI لديك.»"
     },
@@ -27,8 +27,8 @@
       "options": [
         "XML",
         "YAML أو JSON",
-        "CSV",
-        "SQL"
+        "SQL",
+        "CSV"
       ],
       "answer": [
         "1"

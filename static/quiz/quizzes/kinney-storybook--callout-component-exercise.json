@@ -10,12 +10,12 @@
       "prompt": "ماذا تتأمّل في التمرين؟",
       "options": [
         "مكوّن Button",
-        "مكوّن Callout",
+        "لوحة الألوان",
         "مكوّن Icon",
-        "لوحة الألوان"
+        "مكوّن Callout"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«حسنًا، جاء دورك لتجربة هذا. تأمّل [مكوّن Callout]»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نوع يضيف خاصية `title` إلى الخصائص؟",
       "options": [
+        "`Partial`",
         "`VariantProps`",
         "`ComponentProps`",
-        "`PropsWithChildren`",
-        "`Partial`"
+        "`PropsWithChildren`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«type CalloutProps = PropsWithChildren»"
     }

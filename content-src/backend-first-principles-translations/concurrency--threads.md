@@ -1,5 +1,5 @@
 ---
-title: "الخيوط: ما تدفعه مقابل التزامن"
+title: "Threads: how the OS schedules them and what they cost (الخيوط: ما تدفعه مقابل التزامن)"
 ---
 
 ## A thread is a unit the operating system runs (الخيط وحدة يشغّلها نظام التشغيل)

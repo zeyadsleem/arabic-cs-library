@@ -1,5 +1,5 @@
 ---
-title: "ملف go.mod وملف main.go"
+title: "go.mod file (ملف go.mod وملف main.go)"
 ---
 
 ## أول تشغيل

@@ -1,5 +1,5 @@
 ---
-title: "الزمن والتدفّق والنسب المئوية"
+title: "Latency, throughput and percentiles (الزمن والتدفّق والنسب المئوية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=0s"
 ---

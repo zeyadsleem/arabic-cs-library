@@ -1,5 +1,5 @@
 ---
-title: "حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary"
+title: "CatchBoundary (حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

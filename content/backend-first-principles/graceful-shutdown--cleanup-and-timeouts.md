@@ -1,5 +1,5 @@
 ---
-title: "التنظيف والمهل والإشارة الثانية"
+title: "Cleanup, timeouts and the second signal (التنظيف والمهل والإشارة الثانية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=1740s"
 ---

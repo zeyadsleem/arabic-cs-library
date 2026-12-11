@@ -1,5 +1,5 @@
 ---
-title: "الرسم البياني"
+title: "Graph (الرسم البياني)"
 book: hello-algo
 chapter: chapter_graph
 slug: index

@@ -1,5 +1,5 @@
 ---
-title: "لا شيء يعيش في نسخة واحدة"
+title: "Statelessness: the property that makes horizontal scaling work (لا شيء يعيش في نسخة واحدة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=0s"
 ---

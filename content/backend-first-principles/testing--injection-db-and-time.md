@@ -1,5 +1,5 @@
 ---
-title: "حقن التبعيات وقاعدة البيانات والزمن"
+title: "Dependency injection, the database and time (حقن التبعيات وقاعدة البيانات والزمن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=2520s"
 ---

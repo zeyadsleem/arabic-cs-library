@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما شكل معرّف المنطقة المستضافة المطلوب؟",
       "options": [
-        "`Z2FDTNDATAQYW2`",
         "`d111111abcdef8.cloudfront.net`",
-        "`E1A2B3C4D5E6F7`",
-        "`/hostedzone/Z1234567890ABC`"
+        "`/hostedzone/Z1234567890ABC`",
+        "`Z2FDTNDATAQYW2`",
+        "`E1A2B3C4D5E6F7`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«**معرّف الـ hosted zone** (مثل `/hostedzone/Z1234567890ABC`).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ جزء من المعرّف تستخدمه في الأوامر اللاحقة؟",
       "options": [
-        "`Z1234567890ABC`",
-        "`hostedzone`",
         "النطاق الكامل بلا تغيير",
-        "اسم النطاق"
+        "اسم النطاق",
+        "`hostedzone`",
+        "`Z1234567890ABC`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ستستخدم جزء المعرّف (`Z1234567890ABC`) في الأوامر اللاحقة.»"
     }

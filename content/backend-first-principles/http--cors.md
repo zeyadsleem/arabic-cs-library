@@ -1,5 +1,5 @@
 ---
-title: "الطريقة OPTIONS وتدفّق CORS"
+title: "OPTIONS and the CORS workflow (الطريقة OPTIONS وتدفّق CORS)"
 lang: ar
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=1207s"
 ---

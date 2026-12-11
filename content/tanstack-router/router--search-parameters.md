@@ -1,5 +1,5 @@
 ---
-title: "معاملات البحث (Search Parameters)"
+title: "Search Parameters (معاملات البحث)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=4610s"
 ---

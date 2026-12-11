@@ -1,5 +1,5 @@
 ---
-title: "التحميل المسبق (Preloading)"
+title: "Preloading (التحميل المسبق)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -10,8 +10,8 @@
       "prompt": "ما الخطان المستخدمان لنصّ المتن والعناوين كما يذكر بيانات النشر؟",
       "options": [
         "IBM Plex Sans Arabic للمتن وAmiri للعناوين",
-        "Inconsolata للمتن وLinux Libertine للعناوين",
         "Times للمتن وHelvetica للعناوين",
+        "Inconsolata للمتن وLinux Libertine للعناوين",
         "Linux Libertine للمتن وLinux Biolinum للعناوين"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أداة يُحوَّل مصدر Texinfo إلى HTML؟",
       "options": [
-        "MathJax",
         "Inkscape",
-        "نسخة معدَّلة من texi2any في حزمة Texinfo 5.1",
-        "pandoc"
+        "pandoc",
+        "MathJax",
+        "نسخة معدَّلة من texi2any في حزمة Texinfo 5.1"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«ويُحوَّل مصدر Texinfo إلى HTML باستخدام نسخة معدَّلة من أداة `texi2any` في حزمة Texinfo 5.1.»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 3,
       "prompt": "من صمّم آلية عجلة الكتب الظاهرة على صفحة الغلاف، وفي أيّ عام؟",
       "options": [
-        "أغوستينو راميلي عام 1588",
         "أندريس رابا عام 1994",
+        "أغوستينو راميلي عام 1588",
         "فيليب إتش. بول عام 1588",
         "راف ليفين عام 1588"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يظهر على صفحة الغلاف آلية عجلة الكتب التي صمّمها أغوستينو راميلي عام 1588»"
     }

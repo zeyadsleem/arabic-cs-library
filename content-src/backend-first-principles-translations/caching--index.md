@@ -1,5 +1,5 @@
 ---
-title: "ما التخزين المؤقت ولماذا يقوم عليه الأداء"
+title: "What caching is and why it exists (ما التخزين المؤقت ولماذا يقوم عليه الأداء)"
 ---
 
 ## The principle in one line (المبدأ في سطر واحد)

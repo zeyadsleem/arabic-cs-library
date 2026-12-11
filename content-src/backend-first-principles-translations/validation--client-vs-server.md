@@ -1,5 +1,5 @@
 ---
-title: "تحقق الواجهة لطيف، وتحقق الخادم أمان"
+title: "Client validation for people, server validation for integrity (تحقق الواجهة لطيف، وتحقق الخادم أمان)"
 ---
 
 ## Two jobs, not one (وظيفتان لا وظيفة واحدة)

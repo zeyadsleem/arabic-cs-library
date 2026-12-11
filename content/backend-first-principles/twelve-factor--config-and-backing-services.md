@@ -1,5 +1,5 @@
 ---
-title: "config في البيئة، وbacking services تُعلَّق لا تُبنى"
+title: "Config in the environment, services attached (config في البيئة، وbacking services تُعلَّق لا تُبنى)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=1900s"
 ---

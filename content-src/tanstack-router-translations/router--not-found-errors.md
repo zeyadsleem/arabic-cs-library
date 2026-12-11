@@ -1,5 +1,5 @@
 ---
-title: "أخطاء عدم الوجود (Not Found Errors)"
+title: "Not Found Errors (أخطاء عدم الوجود)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

@@ -1,5 +1,5 @@
 ---
-title: "تشغيل الواجهة الأمامية"
+title: "Frontend server launch (تشغيل الواجهة الأمامية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=96s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التوجيه: كيف يصل الطلب إلى معالجه"
+title: "Routing maps an intent to a handler (التوجيه: كيف يصل الطلب إلى معالجه)"
 ---
 
 ## What the client asks for, and where (ما يطلبه العميل، وأين يطلبه)

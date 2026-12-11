@@ -11,8 +11,8 @@
       "options": [
         "لأن Azure يرفض أي تطبيق مساراته لا تبدأ ببادئة",
         "لإزالة البادئة /api الافتراضية من مسارات Azure",
-        "لتحويل مسارات Hono إلى بادئة /api تلقائيًا في كل بيئة",
-        "لتقييد التطبيق بالمسارات التي تبدأ بـ /api وحدها"
+        "لتقييد التطبيق بالمسارات التي تبدأ بـ /api وحدها",
+        "لتحويل مسارات Hono إلى بادئة /api تلقائيًا في كل بيئة"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ماذا يُمرَّر إلى azureHonoHandler في مُشغّل HTTP؟",
       "options": [
-        "دالة fetch الخاصة بتطبيق Hono: honoApp.fetch",
-        "تطبيق Hono نفسه: honoApp كما هو",
         "كائن app من @azure/functions بعد إعداده",
-        "نوع الطلب Request ليُبنى منه التطبيق في كل نداء"
+        "دالة fetch الخاصة بتطبيق Hono: honoApp.fetch",
+        "نوع الطلب Request ليُبنى منه التطبيق في كل نداء",
+        "تطبيق Hono نفسه: honoApp كما هو"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "المُشغّل يعرَّف بـ handler: azureHonoHandler(honoApp.fetch)، فالمحوّل يتولى تحويل طلب Azure إلى طلب يفهمه Hono."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ماذا يحدث لطلب PATCH إن لم يُذكر في مصفوفة methods داخل app.http؟",
       "options": [
-        "يصل ويُرفض بخطأ 405 من Hono نفسه",
         "يصل ويُعالَج بعد أن يحوّله المحوّل إلى POST",
-        "لا يصل إلى Hono، لأن المُشغّل لا يستقبله",
-        "يصل إلى Hono ويُوجَّه كما لو كان GET تلقائيًا"
+        "يصل إلى Hono ويُوجَّه كما لو كان GET تلقائيًا",
+        "يصل ويُرفض بخطأ 405 من Hono نفسه",
+        "لا يصل إلى Hono، لأن المُشغّل لا يستقبله"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "التعليق في الشيفرة يطلب «Add all your supported HTTP methods here»، فالطرق المعلنة وحدها تصل إلى تطبيق Hono."
     },
@@ -58,12 +58,12 @@
       "prompt": "ما إصدار Azure Functions وبيئة Node.js المطلوبان؟",
       "options": [
         "V3 على Node.js 16 أو أحدث",
-        "V4 على Node.js 20 أو أحدث حصرًا",
+        "V4 على Node.js 18 أو أحدث",
         "أي إصدار من V2 وما بعده على Node.js 18",
-        "V4 على Node.js 18 أو أحدث"
+        "V4 على Node.js 20 أو أحدث حصرًا"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يعمل مع Azure Functions V4 التي تعمل على Node.js 18 أو أحدث»، ويُهيَّأ المشروع بأمر func init --typescript."
     }

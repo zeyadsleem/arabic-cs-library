@@ -1,5 +1,5 @@
 ---
-title: "مساعد التطوير"
+title: "Dev Helper (مساعد التطوير)"
 book: hono
 chapter: helpers
 slug: dev
@@ -61,7 +61,7 @@ GET   /v1/posts/:id
 POST  /v1/posts
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> verbose: `boolean`
 

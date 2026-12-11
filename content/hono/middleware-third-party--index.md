@@ -1,5 +1,5 @@
 ---
-title: "برمجيات وسيطة من طرف ثالث"
+title: "Third-party Middleware (برمجيات وسيطة من طرف ثالث)"
 book: hono
 chapter: middleware-third-party
 slug: index
@@ -11,7 +11,7 @@ lang: ar
 يشير مصطلح البرمجيات الوسيطة من طرف ثالث (third-party middleware) إلى البرمجيات الوسيطة غير المضمّنة داخل حزمة Hono.
 يعتمد معظم هذه البرمجية الوسيطة (middleware) على مكتبات خارجية.
 
-### المصادقة
+### Authentication (المصادقة)
 
 - [Auth.js(Next Auth)](https://github.com/honojs/middleware/tree/main/packages/auth-js)
 - [Casbin](https://github.com/honojs/middleware/tree/main/packages/casbin)
@@ -25,7 +25,7 @@ lang: ar
 - [مصادقة Stytch](https://github.com/honojs/middleware/tree/main/packages/stytch-auth)
 - [`Shopify Auth`](https://github.com/besart-k/hono-shopify-auth)
 
-### المدققات
+### Validators (المدققات)
 
 - [مدقّق `Ajv`](https://github.com/honojs/middleware/tree/main/packages/ajv-validator)
 - [مُدقِّق ArkType](https://github.com/honojs/middleware/tree/main/packages/arktype-validator)
@@ -48,13 +48,13 @@ lang: ar
 - [`Hono OpenAPI`](https://github.com/rhinobase/hono-openapi)
 - [hono-zod-openapi](https://github.com/paolostyle/hono-zod-openapi)
 
-### التطوير
+### Development (التطوير)
 
 - [إعداد `ESLint`](https://github.com/honojs/middleware/tree/main/packages/eslint-config)
 - [`hono-testkit`](https://github.com/md-sagban/hono-testkit)
 - [إضافة SSG الأساسية](https://github.com/honojs/middleware/tree/main/packages/ssg-plugins-essential)
 
-### المراقبة / التتبع
+### Monitoring / Tracing (المراقبة / التتبع)
 
 - [Apitally (مراقبة وتحليلات API)](https://docs.apitally.io/frameworks/hono)
 - [`Highlight.io`](https://www.highlight.io/docs/getting-started/backend-sdk/js/hono)
@@ -64,33 +64,33 @@ lang: ar
 - [Sentry](https://github.com/honojs/middleware/tree/main/packages/sentry)
 - [مسجِّل Pino](https://github.com/maou-shonen/hono-pino)
 
-### الخادم / المهايئ
+### Server / Adapter (الخادم / المهايئ)
 
 - [خادم `GraphQL`](https://github.com/honojs/middleware/tree/main/packages/graphql-server)
 - [oRPC](https://orpc.dev/docs/adapters/hono)
 - [خادم tRPC](https://github.com/honojs/middleware/tree/main/packages/trpc-server)
 - [mcp-use (خادم MCP)](https://github.com/mcp-use/mcp-use)
 
-### المُحوِّل
+### Transpiler (المُحوِّل)
 
 - [مُحوّل `Bun`](https://github.com/honojs/middleware/tree/main/packages/bun-transpiler)
 - [مُحوِّل esbuild](https://github.com/honojs/middleware/tree/main/packages/esbuild-transpiler)
 
-### واجهة المستخدم / العارض
+### UI / Renderer (واجهة المستخدم / العارض)
 
 - [Qwik City](https://github.com/honojs/middleware/tree/main/packages/qwik-city)
 - [التوافق مع React](https://github.com/honojs/middleware/tree/main/packages/react-compat)
 - [مُصيّر `React`](https://github.com/honojs/middleware/tree/main/packages/react-renderer)
 
-### الطابور / معالجة المهام
+### Queue / Job Processing (الطابور / معالجة المهام)
 
 - [GlideMQ (واجهة REST API لقائمة انتظار الرسائل + SSE)](https://github.com/avifenesh/glidemq-hono)
 
-### التدويل
+### Internationalization (التدويل)
 
 - [`Intlayer i18n`](https://intlayer.org/doc/environment/hono)
 
-### الأدوات المساعدة
+### Utilities (الأدوات المساعدة)
 
 - [`Bun Compress`](https://github.com/honojs/middleware/tree/main/packages/bun-compress)
 - [`Cap Checkpoint`](https://capjs.js.org/guide/middleware/hono.html)

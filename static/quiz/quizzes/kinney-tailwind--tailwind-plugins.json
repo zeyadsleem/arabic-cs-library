@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما وظيفة `@tailwindcss/forms`؟",
       "options": [
-        "plugin للطباعة",
-        "plugin للاختبار",
-        "plugin للألوان",
+        "plugin يوفّر أنماطًا جاهزة لطباعة الصفحة على الورق",
+        "plugin يضغط ملفّات الأنماط ويحذف الأصناف غير المستعملة",
+        "plugin يولّد أصناف التحقّق من صحة الحقول تلقائيًّا",
         "plugin يوفّر أنماطًا افتراضية للنماذج"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة `@tailwindcss/typography`؟",
       "options": [
+        "plugin يوفّر أنماطًا افتراضية للنماذج وعناصرها",
         "plugin يوفّر أنماطًا افتراضية لتنضيب النصوص",
-        "plugin للنماذج",
-        "plugin للرسوم",
-        "plugin للجداول"
+        "plugin يحوّل النصوص إلى صور عند بناء الموقع",
+        "plugin يولّد تدرّجات لونية جاهزة للعناوين والفقرات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«[`@tailwindcss/typography`](https://github.com/tailwindlabs/tailwindcss-typography) — plugin يوفّر أنماطًا افتراضية لتنضيب النصوص»"
     }

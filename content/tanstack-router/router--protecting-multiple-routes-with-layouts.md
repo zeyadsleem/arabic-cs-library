@@ -1,5 +1,5 @@
 ---
-title: "حماية مجموعة مسارات بتخطيط واحد"
+title: "Protecting Multiple Routes with Layouts (حماية مجموعة مسارات بتخطيط واحد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8_sGz4DHwIA&t=12776s"
 ---

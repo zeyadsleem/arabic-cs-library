@@ -1,5 +1,5 @@
 ---
-title: "متفرقات"
+title: "Miscellaneous (متفرقات)"
 book: hono
 chapter: guides
 slug: others
@@ -8,7 +8,7 @@ source: https://hono.dev/docs/guides/others
 lang: ar
 ---
 
-## المساهمة
+## Contributing (المساهمة)
 
 المساهمات مرحّب بها! يمكنك المساهمة بالطرق التالية.
 
@@ -20,14 +20,14 @@ lang: ar
 
 لمزيد من التفاصيل، راجع [دليل المساهمة](https://github.com/honojs/hono/blob/main/docs/CONTRIBUTING.md).
 
-## الرعاية
+## Sponsoring (الرعاية)
 
 يمكنك رعاية مؤلفي Hono عبر برنامج الرعاية في GitHub.
 
 - [ادعم @yusukebe على GitHub Sponsors](https://github.com/sponsors/yusukebe)
 - [ادعم @usualoma على GitHub Sponsors](https://github.com/sponsors/usualoma)
 
-## موارد أخرى
+## Other Resources (موارد أخرى)
 
 - مستودع GitHub: <a href="https://github.com/honojs">https://github.com/honojs</a>
 - سجل npm: <a href="https://www.npmjs.com/package/hono">https://www.npmjs.com/package/hono</a>

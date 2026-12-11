@@ -712,12 +712,6 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
-      "en": "thresholds",
-      "ar": "العتبات",
-      "firstPage": "self-testing-ai-agents--lab-add-performance-budgets-to-shelf",
-      "firstSection": "self-testing-ai-agents"
-    },
-    {
       "en": "timeline",
       "ar": "الخط الزمني",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",

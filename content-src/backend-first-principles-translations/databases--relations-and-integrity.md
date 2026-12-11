@@ -1,5 +1,5 @@
 ---
-title: "العلاقات وسلامة المراجع"
+title: "Normalization, enums and referential integrity (العلاقات وسلامة المراجع)"
 ---
 
 ## A one-to-one relation (علاقة واحد بواحد)

@@ -1,5 +1,5 @@
 ---
-title: "طابور المهام والعمّال"
+title: "Job queue and workers (طابور المهام والعمّال)"
 ---
 
 ## The queue (الطابور)

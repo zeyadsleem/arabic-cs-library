@@ -1,19 +1,19 @@
 ---
-title: "الكيانات والوحدات والمكونات"
+title: "Entities, Modules, and Components (الكيانات والوحدات والمكونات)"
 lang: ar
 ---
 
 <p>الدرس 18 من 38 · التصميم · 3 دقيقة و37 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285326?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="الكيانات والوحدات والمكونات — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285326?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Entities, Modules, and Components (الكيانات والوحدات والمكونات) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/entities-modules-and-components/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/3.2%20Entities%2C%20Modules%2C%20and%20Components.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> في بقية الكورس سنتحدث كثيرًا عن هذه المفاهيم الثلاثة، ففكّرت أن أسجّل فيديو قصيرًا جدًا أوضّح فيه ما أعنيه بها.</p>
 <p><bdi dir="ltr">[00:17]</bdi> أولًا لدينا الكيانات، وهي تُمثّل الوحدات البنائية الرئيسية لمجالنا. فمثلًا في حالة FullSnack، في مجال مشكلة FullSnack، قد يكون لدينا كيان المطعم، وقد يكون لدينا كيان العميل، وقد يكون لدينا كيان صنف الطعام أو كيان سلة الشراء. وهذه الكيانات لها عادةً سمات بداخلها: فالمطعم قد يكون له اسم وعنوان وشعار مثلًا، وله عمليات وعلاقات مع كيانات أخرى كذلك.</p>
 <p><bdi dir="ltr">[00:49]</bdi> والكيانات مفهوم مجرّد، فهي لا توجد إلا في أذهاننا. فقد نرسم مخططًا، وقد نرسم صندوقًا يقول إن هذا كياننا، لكنه في النهاية صندوق في مخطط ولا وجود له في الواقع. أما حين نبدأ فعليًا في تنفيذ التطبيق فسنرى كيف نُمثّل هذا الكيان في قطعة شيفرة ملموسة.</p>

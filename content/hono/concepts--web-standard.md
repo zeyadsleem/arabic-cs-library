@@ -1,5 +1,5 @@
 ---
-title: "معايير الويب"
+title: "Web Standards (معايير الويب)"
 book: hono
 chapter: concepts
 slug: web-standard

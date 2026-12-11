@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات"
+title: "Caching, negotiation, compression and connections (التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات)"
 ---
 
 ## What caching is (ما التخزين المؤقت)

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يمكن أن تسكن الخوادم ذات النطاق المشروع؟",
       "options": [
+        "في `CLAUDE.md` فقط",
         "في `package.json`",
         "في `.mcp.json`",
-        "في `.env`",
-        "في `CLAUDE.md` فقط"
+        "في `.env`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«يمكن أن تسكن الخوادم ذات النطاق المشروع في `.mcp.json`.»"
     },

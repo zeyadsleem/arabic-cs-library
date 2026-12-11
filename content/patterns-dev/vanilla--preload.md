@@ -3,7 +3,7 @@ title: "Preload (التحميل المسبق)"
 lang: ar
 source: https://www.patterns.dev/vanilla/preload/
 ---
-[التحميل المسبق](https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content) (preload) (``) هو [تحسين للمتصفح](https://web.dev/uses-rel-preload/) يتيح طلب الموارد الحرجة (التي قد يُتعرَّف عليها متأخرًا) في وقت أبكر. إذا كنت مرتاحًا للتفكير في كيفية ترتيب تحميل مواردك الأساسية يدويًا، فيمكنه أن يكون له أثر إيجابي على أداء التحميل والمقاييس في [Core Web Vitals](https://web.dev/vitals). ومع ذلك، فإن التحميل المسبق ليس حلًا سحريًا ويتطلب الإلمام ببعض المفاضلات.
+[التحميل المسبق](https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content) (preload) () هو [تحسين للمتصفح](https://web.dev/uses-rel-preload/) يتيح طلب الموارد الحرجة (التي قد يُتعرَّف عليها متأخرًا) في وقت أبكر. إذا كنت مرتاحًا للتفكير في كيفية ترتيب تحميل مواردك الأساسية يدويًا، فيمكنه أن يكون له أثر إيجابي على أداء التحميل والمقاييس في [Core Web Vitals](https://web.dev/vitals). ومع ذلك، فإن التحميل المسبق ليس حلًا سحريًا ويتطلب الإلمام ببعض المفاضلات.
 
 HTML5 iconindex.html
 
@@ -22,7 +22,7 @@ HTML5 iconindex.html
 
 عند تحسين المقاييس مثل [Time To Interactive](https://web.dev/tti) أو [First Input Delay](https://web.dev/fid)، يمكن أن يكون التحميل المسبق مفيدًا لتحميل حزم JavaScript (أو القطع، chunks) الضرورية للتفاعلية. وضع في اعتبارك أن استخدام التحميل المسبق يتطلب عناية كبيرة، إذ تريد تجنب تحسين التفاعلية على حساب تأخير الموارد (مثل الصور الرئيسية أو الخطوط) الضرورية لـ [First Contentful Paint](https://web.dev/fcp) أو [Largest Contentful Paint](https://web.dev/lcp).
 
-إذا كنت تحاول تحسين تحميل JavaScript الخاص بالطرف الأول، فيمكنك أيضًا التفكير في استخدام `` في المستند `` مقابل `` للمساعدة في اكتشاف هذه الموارد مبكرًا.
+إذا كنت تحاول تحسين تحميل JavaScript الخاص بالطرف الأول، فيمكنك أيضًا التفكير في استخدام  في المستند  مقابل  للمساعدة في اكتشاف هذه الموارد مبكرًا.
 
 ## Preload in single-page apps (التحميل المسبق في تطبيقات الصفحة الواحدة)
 
@@ -113,7 +113,7 @@ Entrypoint main = main.bundle.js
 
 مرة أخرى، استخدم التحميل المسبق باعتدال وقِس دائمًا أثره في بيئة الإنتاج. إذا كان التحميل المسبق لصورتك يسبق موضعها في المستند، فقد يساعد ذلك المتصفحات على اكتشافها (وترتيبها بالنسبة إلى الموارد الأخرى). وعند استخدامه بشكل خاطئ، يمكن أن يؤدي التحميل المسبق إلى تأخير صورتك لـ First Contentful Paint (مثل CSS والخطوط) — وهو عكس ما تريده. ولاحظ أيضًا أن فاعلية إجراءات إعادة ترتيب الأولويات هذه تعتمد بدورها على [الخوادم التي تعطي الأولوية للطلبات](https://github.com/andydavies/http2-prioritization-issues#cdns--cloud-hosting-services) بشكل صحيح.
 
-قد تجد أيضًا أن `` مفيد في الحالات التي تحتاج فيها إلى جلب سكربتات [دون تنفيذها](https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content#scripting_and_preloads).
+قد تجد أيضًا أن  مفيد في الحالات التي تحتاج فيها إلى جلب سكربتات [دون تنفيذها](https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content#scripting_and_preloads).
 
 تتناول مجموعة متنوعة من مقالات web.dev كيفية استخدام التحميل المسبق من أجل:
 

@@ -1,5 +1,5 @@
 ---
-title: "المسارات، عقد OpenAPI واختبار الواجهة"
+title: "Schema and API testing (المسارات، عقد OpenAPI واختبار الواجهة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=4421s"
 ---

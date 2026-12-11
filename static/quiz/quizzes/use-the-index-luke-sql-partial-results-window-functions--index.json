@@ -10,12 +10,12 @@
       "prompt": "أيّ دالة نافذة يستخدم المثال في استعلام الترقيم؟",
       "options": [
         "`RANK`",
-        "`DENSE_RANK`",
         "`ROW_NUMBER`",
-        "`NTILE`"
+        "`NTILE`",
+        "`DENSE_RANK`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«يستخدم المثال التالي دالة النافذة `ROW_NUMBER` في استعلام ترقيم:»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ قواعد بيانات تستطيع استخدام دوال النوافذ في استعلام Top-N متدفق؟",
       "options": [
+        "SQL Server وOracle وPostgreSQL 15+",
         "MySQL وMariaDB فقط",
-        "Db2 فقط",
         "جميع قواعد البيانات",
-        "SQL Server وOracle وPostgreSQL 15+"
+        "Db2 فقط دون غيرها من القواعد"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«غير أن SQL Server وقاعدة بيانات Oracle وPostgreSQL 15+ فقط تستطيع استخدامها في استعلام Top-N متدفق»"
     }

@@ -1,5 +1,5 @@
 ---
-title: "الشجرة"
+title: "Tree (الشجرة)"
 book: hello-algo
 chapter: chapter_tree
 slug: index

@@ -1,5 +1,5 @@
 ---
-title: "المنتج والمستهلك والتأكيد"
+title: "Producers, consumers and acknowledgement (المنتج والمستهلك والتأكيد)"
 ---
 
 ## Five jobs you take out of the request (خمسة أعمال تخرجها من الطلب)

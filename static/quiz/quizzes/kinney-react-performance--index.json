@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
+        "من دورة Tailwind على المنصّة نفسها",
         "من ورشة أداء React على Frontend Masters",
-        "من كتاب React",
-        "من توثيق React الرسمي",
-        "من مؤتمر React Conf"
+        "من كتاب مطبوع عن أداء الويب",
+        "بينما هذه الملاحظات من فيديوهات يوتيوب متفرّقة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«هذه ملاحظاتي من [ورشة أداء React](https://frontendmasters.com/workshops/react-performance-v2/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها على [Frontend Masters]»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "إلى أي فئتين تُصنَّف إعادات التصيير؟",
       "options": [
-        "سريعة وبطيئة",
         "ضرورية وغير ضرورية",
         "متزامنة وغير متزامنة",
+        "سريعة وبطيئة",
         "محلية وعالمية"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يمكننا بالتأكيد تصنيف عمليات إعادة التصيير في فئتين: **necessary (ضرورية)** و**unnecessary (غير ضرورية)**.»"
     }

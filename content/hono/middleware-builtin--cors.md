@@ -1,5 +1,5 @@
 ---
-title: "برمجية وسيطة CORS"
+title: "CORS Middleware (برمجية وسيطة CORS)"
 book: hono
 chapter: middleware-builtin
 slug: cors
@@ -18,7 +18,7 @@ import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -86,7 +86,7 @@ app.use(
 )
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> origin: `string` | `string[]` | `(origin:string, c:Context) => string`
 
@@ -112,7 +112,7 @@ app.use(
 
 قيمة ترويسة CORS "_Access-Control-Expose-Headers_". الافتراضي هو `[]`.
 
-## تكوين CORS المعتمد على البيئة
+## Environment-dependent CORS configuration (تكوين CORS المعتمد على البيئة)
 
 إذا كنت تريد ضبط إعداد CORS وفقًا لبيئة التنفيذ، مثل بيئة التطوير أو الإنتاج، فحقن القيم من متغيرات البيئة أمر مريح لأنه يلغي حاجة التطبيق إلى معرفة بيئة التنفيذ الخاصة به. راجع المثال أدناه للتوضيح.
 
@@ -125,7 +125,7 @@ app.use('*', async (c, next) => {
 })
 ```
 
-## الاستخدام مع Vite
+## Using with Vite (الاستخدام مع Vite)
 
 عند استخدام Hono مع Vite، يجب عليك تعطيل ميزة CORS المدمجة في Vite عن طريق ضبط `server.cors` إلى `false` في `vite.config.ts`. يمنع هذا التعارضات مع برمجية وسيطة CORS الخاصة بـ Hono.
 

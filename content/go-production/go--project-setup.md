@@ -1,5 +1,5 @@
 ---
-title: "إعداد المستودع وبنية المجلدات"
+title: "Project structure and monorepo (إعداد المستودع وبنية المجلدات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=601s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "processes بلا ذاكرة، وdisposability في أي لحظة"
+title: "Processes, scaling and crash-only (processes بلا ذاكرة، وdisposability في أي لحظة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=3900s"
 ---

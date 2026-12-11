@@ -1,5 +1,5 @@
 ---
-title: "طرق أخرى للتنقّل البرمجي"
+title: "Other ways to Navigate Programmatically (طرق أخرى للتنقّل البرمجي)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

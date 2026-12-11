@@ -1,5 +1,5 @@
 ---
-title: "مساعد `Factory`"
+title: "Factory Helper (مساعد `Factory`)"
 book: hono
 chapter: helpers
 slug: factory
@@ -39,7 +39,7 @@ type Env = {
 const factory = createFactory<Env>()
 ```
 
-### الخيارات
+### Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> defaultAppOptions: `HonoOptions`
 

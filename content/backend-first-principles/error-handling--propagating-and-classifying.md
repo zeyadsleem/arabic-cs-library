@@ -1,5 +1,5 @@
 ---
-title: "رفع الخطأ إلى الأعلى دون أن يفقد معناه"
+title: "Carrying an error up without losing its meaning (رفع الخطأ إلى الأعلى دون أن يفقد معناه)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=2400s"
 ---

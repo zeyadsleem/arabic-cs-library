@@ -1,19 +1,19 @@
 ---
-title: "التمرين 3: الحل"
+title: "Exercise 3: Solution (التمرين 3: الحل)"
 lang: ar
 ---
 
 <p>الدرس 21 من 38 · التصميم · 3 دقيقة و1 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285712?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التمرين 3: الحل — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996285712?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Exercise 3: Solution (التمرين 3: الحل) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/designing/exercise-3-solution/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
-   <h2 id="resources">الموارد</h2>
+   <h2 id="resources">Resources (الموارد)</h2>
 <ul>
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/exercise-solutions/domain-model-final.md" target="_blank" rel="noopener noreferrer">نموذج المجال (الحل)</a></li>
 </ul>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> هذه نسختي من حل هذا التمرين، وقد حدّثت القائمة فقط: أكملت قائمة الكيانات ببعض الكيانات التي وجدتها مثل أصناف القائمة وفئاتها وخيارات أصناف القائمة في سلة الشراء، ثم أضفت بعض السمات والعمليات الرئيسية لكل كيان من هذه الكيانات.</p>
 <p><bdi dir="ltr">[00:24]</bdi> وفي الأسفل ترى مخطط الفئات الذي ذكرته، وقد بنيته بنسخ هذه القائمة وإعطائها لـ ChatGPT وطلب مخطط فئات بصيغة Mermaid. وهذا النوع من المخططات يمكن أن يكون مفيدًا حين نكتب وثيقة تصميمنا مثلًا، أو حين نحاول شرح كيفية عمل ميزة ما، فنرى كل الكيانات المرتبطة بتلك الميزة. وسنتحدث أكثر عن مخططات الفئات ووثائق التصميم لاحقًا في الوحدة.</p>
 <p><bdi dir="ltr">[00:53]</bdi> وأردت الإشارة إلى أمرين وجدتهما مثيرين للاهتمام وأنا أؤدي هذا التمرين. الأول أنني اضطررت في بعض أنواع البيانات إلى تخمين أفضل نوع ممكن، مثل مدة التوصيل هذه: قررت استخدام زوج من رقمين، وهذا قد لا يكون النوع النهائي، لكنه على الأقل نقطة نقاش مع بقية الفريق لنعرف كيف نريد التعامل مع هذه البيانات في طبقة الواجهة وفي طبقة البيانات أيضًا، وما الفرق الذي سيكون، وكيف سنحلّل البيانات وهكذا.</p>

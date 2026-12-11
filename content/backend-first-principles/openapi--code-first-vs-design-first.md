@@ -1,5 +1,5 @@
 ---
-title: "code-first أم design-first: أيّهما يسبق الآخر"
+title: "Generated clients, both directions (code-first أم design-first: أيّهما يسبق الآخر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=1250s"
 ---

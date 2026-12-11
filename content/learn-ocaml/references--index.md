@@ -33,7 +33,7 @@ lang: ar
 [8]   Guy Cousineau and Michel Mauny. *Approche fonctionnelle de la programmation*. Ediscience International, 1995.
 
 [9]   Guy Cousineau and Michel Mauny. *The Functional Approach to Programming*. Cambridge University Press, 1998. الترجمة الإنجليزية
- لـ [[8](#XCousineau-Mauny-1995a)].
+ لـ [8].
 
 [10]   Jeremy Gibbons and Oege de Moor, editors. *The Fun of Programming*.
  Cornerstones in Computing. Palgrave, 2003.

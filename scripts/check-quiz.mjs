@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 // Check quiz files against the pages they belong to.
 //
+// Authoring rules (write the distractors first, the key last; a foil of the key's
+// weight; no padding, no containment, one defensible answer; positions independent
+// rather than cycled): QUIZ.md.
+//
 //   node scripts/check-quiz.mjs                       every book that has quiz files
 //   node scripts/check-quiz.mjs crafting-interpreters one book
 //
@@ -15,8 +19,13 @@
 //
 // Warnings, because the older courses differ:
 //   - quiz title that is not the page's own rendered title
-//   - every question in a file sharing the same answer position
-//   - a correct option that is the longest of its four
+//   - every question in a file sharing the same answer position, in files of five or
+//     more questions: in a shorter file the pattern is ordinary chance (25% at two
+//     questions, 6.25% at three, 1.56% at four)
+//   - a correct option that is clearly longer than every distractor
+//     (see LONGEST_MARGIN below: a strict "any character longer" rule
+//     rewards padding distractors with filler, which is the same defect
+//     wearing the other hat, so only a real margin is worth flagging)
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -127,7 +136,16 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
       positions.push(a);
       if (options.length === 4) {
         const others = options.filter((_, j) => j !== a).map((o) => o.length);
-        if (options[a].length > Math.max(...others)) warnings.push(`${where}: correct option is the longest`);
+        // A correct option that is merely a character or two longer than its
+        // distractors is not a tell. Flagging it invites padding the distractors
+        // with filler words, which hides the real problem and reads badly, so
+        // warn only when the answer is longer than every distractor by more than
+        // LONGEST_MARGIN of its own length: that is a margin a reader can exploit.
+        const longest = options[a].length;
+        const LONGEST_MARGIN = 0.15;
+        if (longest - Math.max(...others) > longest * LONGEST_MARGIN) {
+          warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
+        }
       }
     }
     const explanation = q.explanation ?? '';
@@ -142,7 +160,17 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
     }
   });
 
-  if (positions.length === questions.length && questions.length > 1 && new Set(positions).size === 1) {
+  // A shared position is expected by chance in a short file: with k questions the
+  // chance that all k land on the same one of four positions is 4^(1-k), which is 25%
+  // at k=2, 6.25% at k=3 and 1.56% at k=4 — about 26 files per run across the 1,656
+  // four-question pages. Warn only where the pattern is improbable by chance, k >= 5
+  // (0.39%).
+  const SHARED_POSITION_MIN_QUESTIONS = 5;
+  if (
+    positions.length === questions.length &&
+    questions.length >= SHARED_POSITION_MIN_QUESTIONS &&
+    new Set(positions).size === 1
+  ) {
     warnings.push(`${key}: every answer sits at position ${positions[0]}`);
   }
   checked.set(book, (checked.get(book) ?? 0) + questions.length);

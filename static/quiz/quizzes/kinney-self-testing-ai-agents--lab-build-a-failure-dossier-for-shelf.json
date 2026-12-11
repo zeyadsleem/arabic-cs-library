@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل في هذا المختبر؟",
       "options": [
-        "تضيف بنية ملف الفشل وتكسر اختبارًا وتراقب الحلقة تُغلَق",
-        "تحذف الاختبارات",
-        "تنشر التطبيق",
-        "تضيف ميزانية أداء"
+        "تكسر اختبارًا وتراقب الحلقة دون أيّ بنية",
+        "بينما تحذف ملفّ الفشل وتقيس سرعة الحلقة",
+        "تضيف بنية ملفّ الفشل وتشغّل الاختبارات فقط",
+        "تضيف بنية ملف الفشل وتكسر اختبارًا وتراقب الحلقة تُغلَق"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«مختبر قصير. أضف بنية ملفّ الفشل إلى Shelf من جديد، وافهم لماذا كل قطعة موجودة، ثم اكسر اختبارًا وراقب الحلقة تُغلَق.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يُكتب الملخّص بصيغة ماركداون؟",
       "options": [
-        "`playwright-report/report.json`",
-        "`playwright-report/dossier.md`",
         "`playwright-report/html/`",
-        "`test-results/`"
+        "`playwright-report/report.json`",
+        "`test-results/`",
+        "`playwright-report/dossier.md`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«حين تُوصَّل البنية، يكتب Shelf الآثار تحت `playwright-report/test-results/`، وتقرير HTML إلى `playwright-report/html/`، وتقرير JSON إلى `playwright-report/report.json`»"
     }

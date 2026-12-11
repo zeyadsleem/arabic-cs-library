@@ -1,5 +1,5 @@
 ---
-title: "النشر على المنصّة"
+title: "Deploying on Sevalla (النشر على المنصّة)"
 ---
 
 ## The order (الترتيب)

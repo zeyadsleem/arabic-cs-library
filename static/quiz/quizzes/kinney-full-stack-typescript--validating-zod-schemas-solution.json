@@ -11,8 +11,8 @@
       "options": [
         "محل `z.string().uuid()`",
         "محل `z.email()`",
-        "محل `z.guid()`",
-        "محل `z.brand()`"
+        "محل `z.brand()`",
+        "محل `z.guid()`"
       ],
       "answer": [
         "0"

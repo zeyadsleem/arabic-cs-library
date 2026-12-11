@@ -1,5 +1,5 @@
 ---
-title: "التغطية واختبار الطفرات والتعقيد"
+title: "Coverage, mutation testing and complexity (التغطية واختبار الطفرات والتعقيد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=4200s"
 ---

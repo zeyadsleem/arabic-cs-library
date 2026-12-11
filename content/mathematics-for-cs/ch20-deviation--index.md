@@ -1,10 +1,10 @@
 ---
-title: "الانحراف عن المتوسط"
+title: "20 Deviation from the Mean (الانحراف عن المتوسط)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# الانحراف عن المتوسط
+# 20 Deviation from the Mean (الانحراف عن المتوسط)
 
 افترضنا في الفصل السابق أن التوقّع مفيد، وطوّرنا جملة من التقنيات لحساب القيم المتوقّعة. لكن لماذا ينبغي أن نهتم بهذه القيمة؟ فالمتغيّر العشوائي قد لا يأخذ قيمة قريبة من توقّعه أبدًا.
 
@@ -14,7 +14,7 @@ source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 
 وموضوع الانحراف عن المتوسط هو محور هذا الفصل.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [مبرهنة ماركوف](/book/mathematics-for-cs/ch20-deviation/sec-markovs-theorem)
 - [مبرهنة تشيبيشيف](/book/mathematics-for-cs/ch20-deviation/sec-chebyshevs-theorem)

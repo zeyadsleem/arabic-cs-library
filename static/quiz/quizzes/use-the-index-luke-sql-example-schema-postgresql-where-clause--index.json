@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أيّ إصدارٍ اختُبرت سكربتات جملة WHERE في PostgreSQL، وما الجدول الذي تنشئه؟",
       "options": [
-        "PostgreSQL 8، وجدول `SALES` بألف مدخل",
-        "PostgreSQL 9، وجدول `EMPLOYEES` بمئة مدخل",
         "PostgreSQL 9، وجدول `EMPLOYEES` بألف مدخل",
-        "PostgreSQL 12، وجدول `PRODUCTS`"
+        "PostgreSQL 12، وجدول `PRODUCTS`",
+        "PostgreSQL 9، وجدول `EMPLOYEES` بمئة مدخل",
+        "PostgreSQL 8، وجدول `SALES` بألف مدخل"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«جاهزة للتشغيل وقد اختُبرت على PostgreSQL 9.» و«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
     }

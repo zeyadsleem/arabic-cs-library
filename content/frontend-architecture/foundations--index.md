@@ -1,18 +1,18 @@
 ---
-title: "مقدمة"
+title: "Introduction (مقدمة)"
 lang: ar
 ---
 
 <p>الدرس 1 من 38 · الأساسيات · 2 دقيقة و57 ثانية</p>
 
-<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996077064?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="مقدمة — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/996077064?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Introduction (مقدمة) — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/foundations/introduction/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
 
    <p>مرحبًا يا أصدقاء، أهلًا بكم في كورس أساسيات معمارية الواجهات الأمامية. اسمي <a href="https://x.com/charca" target="_blank" rel="noopener noreferrer">ماكسي فيريرا</a> وأنا سعيد جدًا بالترحيب بكم في هذا الكورس، الذي سيعلّمكم كل ما تحتاجونه لبناء تطبيقات واجهات أمامية متينة وقابلة للتوسّع وجميلة ببساطة، باستخدام مبادئ معمارية البرمجيات.</p>
-<h3 id="why-i-created-this-course">لماذا أنشأت هذا الكورس؟</h3>
+<h3 id="why-i-created-this-course">Why I created this course? (لماذا أنشأت هذا الكورس؟)</h3>
 <p>كما لاحظتم على الأغلب، لا توجد مصادر كثيرة لتعلّم معمارية البرمجيات من منظور الواجهات الأمامية. وهدفي المتواضع من هذا الكورس أن أقدّم مصدرًا شاملًا ومنظّمًا يمكن التعلّم منه في هذا المجال.</p>
-<h3 id="who-is-this-course-for">لمن هذا الكورس؟</h3>
+<h3 id="who-is-this-course-for">Who is this course for? (لمن هذا الكورس؟)</h3>
 <ol>
 <li>
 <p>هذا كورس في الأساسيات، موجّه لمن يبدأون في المجال. إذا كنت معماريًا متمرّسًا فقد تجده بسيطًا بعض الشيء.</p>
@@ -27,9 +27,9 @@ lang: ar
 <p>ولنجعل هذا الكورس قصيرًا وحيويًا، لن نتعمّق في النظرية، وسنركّز بدلًا من ذلك على كيف تضعون هذه المفاهيم موضع التطبيق فعليًا.</p>
 </li>
 </ol>
-<h3 id="-join-the-discord-channel">💬 انضمّوا إلى قناة Discord!</h3>
+<h3 id="-join-the-discord-channel">💬 Join the Discord channel! (💬 انضمّوا إلى قناة Discord!)</h3>
 <p>هل تحبّون Discord؟ انضمّوا إلى <a href="https://discord.gg/UjCpFCuzhV" target="_blank" rel="noopener noreferrer">قناة Frontend at Scale على Discord</a> لتطرحوا أسئلتكم وتشاركوا ملاحظاتكم وتتحدثوا مع بقية المتعلّمين الرائعين في الكورس.</p>
-<h2 id="transcript">التفريغ النصي</h2>
+<h2 id="transcript">Transcript (التفريغ النصي)</h2>
 <p><bdi dir="ltr">[00:03]</bdi> مرحبًا يا أصدقاء، أهلًا بكم في كورس أساسيات معمارية الواجهات الأمامية.</p>
 <p><bdi dir="ltr">[00:07]</bdi> اسمي ماكسي فيريرا، وأنا سعيد جدًا بالترحيب بكم في هذا الكورس، الذي سيعلّمكم كل ما تحتاجون معرفته.</p>
 <p><bdi dir="ltr">[00:14]</bdi> حسنًا، ربما ليس كل شيء، لكن كثيرًا من الأشياء التي تحتاجون معرفتها لبناء تطبيقات واجهات أمامية متينة وقابلة للتوسّع وجميلة ببساطة، بالاعتماد على مبادئ معمارية البرمجيات.</p>

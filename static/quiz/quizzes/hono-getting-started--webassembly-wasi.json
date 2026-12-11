@@ -1,6 +1,6 @@
 {
   "id": "hono/getting-started/webassembly-wasi",
-  "title": "WebAssembly (مع WASI)",
+  "title": "WebAssembly (w/ WASI) (مع WASI)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الذي يضيفه WASI إلى WebAssembly الأساسي؟",
       "options": [
+        "مترجمًا يحوّل JavaScript إلى ملفات wasm",
         "طبقة شبكة تعمل داخل المتصفح دون خادم",
-        "نظام أنواع يمنع الأخطاء وقت الترجمة",
         "وصولًا إلى نظام الملفات والمآخذ وغيرها",
-        "مترجمًا يحوّل JavaScript إلى ملفات wasm"
+        "نظام أنواع يمنع الأخطاء وقت الترجمة"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما وظيفة componentize-js؟",
       "options": [
-        "يحوّل وحدات ES إلى مكونات WebAssembly",
         "يشغّل مكونات WebAssembly في Node.js والمتصفح",
         "يبني الأنواع من واجهات WIT فقط",
-        "يجمع ملفات المشروع في حزمة واحدة"
+        "يجمع ملفات المشروع في حزمة واحدة",
+        "يحوّل وحدات ES إلى مكونات WebAssembly"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الأدوات كما تسردها الصفحة: StarlingMonkey فرع من SpiderMonkey يُترجم إلى WebAssembly، و، وjco يبني المكونات ويولّد الأنواع ويشغّلها."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "لماذا يُستخدم rolldown في هذا الإعداد؟",
       "options": [
-        "لأن rolldown هو وقت تشغيل ملفات wasm الوحيد",
         "لأن Hono لا يعمل إلا بعد تصغير الشيفرة",
+        "لأن componentize-js يقبل ملفًا واحدًا",
         "لأن jco يرفض المشاريع غير المجمَّعة",
-        "لأن componentize-js يقبل ملفًا واحدًا"
+        "لأن rolldown هو وقت تشغيل ملفات wasm الوحيد"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "فيُستخدم rolldown بملف إعداد يُخرِج dist/component.js ويستثني /wasi:.*/."
     }

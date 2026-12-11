@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "إلى أين نضيف الكود بدل الرجوع إلى سمة Tailwind؟",
       "options": [
-        "`src/colors.mdx`",
         "`tailwind.config.js`",
-        "`package.json`",
-        "`vite.config.ts`"
+        "`src/colors.mdx`",
+        "`vite.config.ts`",
+        "`package.json`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«بدلًا من الرجوع إلى سمة Tailwind الافتراضية، يمكننا النظر في ملف تهيئة Tailwind لدينا.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يُعدّل؟",
       "options": [
-        "`src/colors.ts`",
-        "`src/theme.css`",
         "`src/colors.mdx`",
-        "`src/palette.mdx`"
+        "`src/theme.css`",
+        "`src/palette.mdx`",
+        "`src/colors.ts`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«أضف ما يلي إلى `src/colors.mdx`.»"
     }

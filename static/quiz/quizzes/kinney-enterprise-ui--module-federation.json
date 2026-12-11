@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث بلا `strictVersion`؟",
       "options": [
-        "يفشل البناء",
-        "يُلغى المشاركة",
-        "يُثبَّت الإصدار الأقدم",
-        "يُستخدم أعلى تطابق دلالي وقد تحصل الوحدة البعيدة على React 18"
+        "يُثبَّت الإصدار الأقدم دائمًا بلا أي تحذير في الطرفية له",
+        "يُستخدم أعلى تطابق دلالي وقد تحصل الوحدة البعيدة على React 18",
+        "يفشل البناء في وقت الترجمة",
+        "يُلغى المشاركة كليًا"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«وبلا `strictVersion`، يستخدم أعلى تطابق دلالي، ما يعني أن الـ remote module ستحصل على React 18 شاءت أم أبت.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإضافة الأصلية المدمجة في webpack 5 لاتحاد الوحدات؟",
       "options": [
-        "`@module-federation/enhanced`",
         "`webpack.container.ModuleFederationPlugin`",
+        "`federation-webpack`",
         "`ModuleFederationPluginV2`",
-        "`federation-webpack`"
+        "`@module-federation/enhanced`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يملك webpack 5 الإضافة الأصلية المدمجة `webpack.container.ModuleFederationPlugin`.»"
     }

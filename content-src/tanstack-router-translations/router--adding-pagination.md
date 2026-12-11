@@ -1,5 +1,5 @@
 ---
-title: "إضافة ترقيم الصفحات"
+title: "Adding Pagination (إضافة ترقيم الصفحات)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

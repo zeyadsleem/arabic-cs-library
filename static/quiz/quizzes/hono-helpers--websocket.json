@@ -1,6 +1,6 @@
 {
   "id": "hono/helpers/websocket",
-  "title": "مُساعد WebSocket",
+  "title": "WebSocket Helper (مُساعد WebSocket)",
   "version": 1,
   "questions": [
     {
@@ -9,8 +9,8 @@
       "difficulty": 4,
       "prompt": "ما الذي يلزم لتفعيل WebSocket على Node.js؟",
       "options": [
-        "كائن websocket يُصدَّر مع التطبيق كما في Bun",
         "لا شيء، فالدعم مدمج في @hono/node-server وحده",
+        "كائن websocket يُصدَّر مع التطبيق كما في Bun",
         "حزمة ws وWebSocketServer بـ noServer",
         "حزمة @hono/node-ws التي لم تُهمَل بعد"
       ],
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أي الأحداث لا يدعمه Cloudflare Workers حاليًا؟",
       "options": [
+        "onError",
         "onMessage",
         "onClose",
-        "onError",
         "onOpen"
       ],
       "answer": [
@@ -42,9 +42,9 @@
       "prompt": "لماذا قد يحدث خطأ عند الجمع بين وسيط يعدّل الترويسات وupgradeWebSocket؟",
       "options": [
         "لأن upgradeWebSocket يغيّر الترويسات داخليًا",
-        "لأن الوسائط لا تعمل على مسارات WebSocket إطلاقًا",
+        "لأن onMessage يعمل بعد إرسال الترويسات فيتجاهلها",
         "لأن CORS يحذف ترويسة Upgrade قبل الترقية",
-        "لأن onMessage يعمل بعد إرسال الترويسات فيتجاهلها"
+        "لأن الوسائط لا تعمل على مسارات WebSocket إطلاقًا"
       ],
       "answer": [
         "0"
@@ -57,9 +57,9 @@
       "difficulty": 4,
       "prompt": "كيف تحصل على كائن WebSocket في العميل بوضع RPC؟",
       "options": [
-        "بتصدير websocket من ملف الخادم واستيراده في العميل",
-        "بتصدير نوع التطبيق ثم client.ws.$ws() من hc",
         "بتمرير upgradeWebSocket إلى hc في العميل",
+        "بتصدير نوع التطبيق ثم client.ws.$ws() من hc",
+        "بتصدير websocket من ملف الخادم واستيراده في العميل",
         "باستدعاء new WebSocket() على مسار التطبيق"
       ],
       "answer": [

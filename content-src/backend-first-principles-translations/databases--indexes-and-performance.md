@@ -1,5 +1,5 @@
 ---
-title: "الفهارس وثمن القراءة"
+title: "Indexes and the cost of reading (الفهارس وثمن القراءة)"
 ---
 
 ## When reading becomes the problem (حين تصير القراءة هي المشكلة)

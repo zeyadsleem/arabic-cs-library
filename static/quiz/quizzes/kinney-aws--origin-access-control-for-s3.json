@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تعني قيمة `always` في توقيع الطلبات؟",
       "options": [
-        "أنه يوقّع طلبات GET فقط",
         "أنه لا يوقّع شيئًا",
         "أنه يوقّع طلبات PUT فقط",
-        "أن CloudFront يوقّع كل طلب إلى S3"
+        "أن CloudFront يوقّع كل طلب إلى S3",
+        "أنه يوقّع طلبات GET فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«`always` يعني أن CloudFront يوقّع كل طلب إلى S3.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على أي قيمة يُضبط `S3OriginConfig.OriginAccessIdentity` عند عدم استخدام OAI؟",
       "options": [
-        "على `always`",
-        "على معرّف التوزيع",
         "على سلسلة فارغة",
-        "على `sigv4`"
+        "على `sigv4`",
+        "على معرّف التوزيع",
+        "على `always`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«تأكّد من أن `S3OriginConfig.OriginAccessIdentity` مضبوط على `\"\"` (سلسلة فارغة — فأنت لا تستخدم OAI القديم).»"
     }

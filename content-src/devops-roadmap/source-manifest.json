@@ -1,0 +1,285 @@
+{
+  "upstream": "https://github.com/DevOpsHiveHQ/dynamic-devops-roadmap",
+  "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f",
+  "fetched": "2026-12-11",
+  "pages": [
+    {
+      "page": "foundations--index",
+      "url": "https://devopsroadmap.io/foundations",
+      "path": "docs/foundations/README.md",
+      "file": "content-src/devops-roadmap/foundations--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--introduction",
+      "url": "https://devopsroadmap.io/foundations/introduction",
+      "path": "docs/foundations/introduction/README.md",
+      "file": "content-src/devops-roadmap/foundations--introduction.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-01",
+      "url": "https://devopsroadmap.io/foundations/module-01",
+      "path": "docs/foundations/module-01/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-01.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-02",
+      "url": "https://devopsroadmap.io/foundations/module-02",
+      "path": "docs/foundations/module-02/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-02.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-03",
+      "url": "https://devopsroadmap.io/foundations/module-03",
+      "path": "docs/foundations/module-03/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-03.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-04",
+      "url": "https://devopsroadmap.io/foundations/module-04",
+      "path": "docs/foundations/module-04/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-04.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-05",
+      "url": "https://devopsroadmap.io/foundations/module-05",
+      "path": "docs/foundations/module-05/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-05.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-06",
+      "url": "https://devopsroadmap.io/foundations/module-06",
+      "path": "docs/foundations/module-06/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-06.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--module-07",
+      "url": "https://devopsroadmap.io/foundations/module-07",
+      "path": "docs/foundations/module-07/README.md",
+      "file": "content-src/devops-roadmap/foundations--module-07.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "foundations--next-steps",
+      "url": "https://devopsroadmap.io/foundations/next-steps",
+      "path": "docs/foundations/next-steps/README.md",
+      "file": "content-src/devops-roadmap/foundations--next-steps.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "general--faq",
+      "url": "https://devopsroadmap.io/faq",
+      "path": "docs/general/faq/README.md",
+      "file": "content-src/devops-roadmap/general--faq.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "general--index",
+      "url": "https://devopsroadmap.io/general/",
+      "path": "docs/general/README.md",
+      "file": "content-src/devops-roadmap/general--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "general--learning-plan",
+      "url": "https://devopsroadmap.io/learning-plan",
+      "path": "docs/general/learning-plan/README.md",
+      "file": "content-src/devops-roadmap/general--learning-plan.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "getting-started--index",
+      "url": "https://devopsroadmap.io/getting-started",
+      "path": "docs/getting-started/README.md",
+      "file": "content-src/devops-roadmap/getting-started--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--aiops",
+      "url": "https://devopsroadmap.io/growth/aiops",
+      "path": "docs/growth/aiops/README.md",
+      "file": "content-src/devops-roadmap/growth--aiops.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--cloud",
+      "url": "https://devopsroadmap.io/growth/cloud",
+      "path": "docs/growth/cloud/README.md",
+      "file": "content-src/devops-roadmap/growth--cloud.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--dataops",
+      "url": "https://devopsroadmap.io/growth/dataops",
+      "path": "docs/growth/dataops/README.md",
+      "file": "content-src/devops-roadmap/growth--dataops.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--devops",
+      "url": "https://devopsroadmap.io/growth/devops",
+      "path": "docs/growth/devops/README.md",
+      "file": "content-src/devops-roadmap/growth--devops.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--devsecops",
+      "url": "https://devopsroadmap.io/growth/devsecops",
+      "path": "docs/growth/devsecops/README.md",
+      "file": "content-src/devops-roadmap/growth--devsecops.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--index",
+      "url": "https://devopsroadmap.io/growth",
+      "path": "docs/growth/README.md",
+      "file": "content-src/devops-roadmap/growth--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--mlops",
+      "url": "https://devopsroadmap.io/growth/mlops",
+      "path": "docs/growth/mlops/README.md",
+      "file": "content-src/devops-roadmap/growth--mlops.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--platform",
+      "url": "https://devopsroadmap.io/growth/platform",
+      "path": "docs/growth/platform/README.md",
+      "file": "content-src/devops-roadmap/growth--platform.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "growth--sre",
+      "url": "https://devopsroadmap.io/growth/sre",
+      "path": "docs/growth/sre/README.md",
+      "file": "content-src/devops-roadmap/growth--sre.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "interview--best-practices",
+      "url": "https://devopsroadmap.io/interview/best-practices",
+      "path": "docs/interview/best-practices/README.md",
+      "file": "content-src/devops-roadmap/interview--best-practices.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "interview--common-questions",
+      "url": "https://devopsroadmap.io/interview/common-questions",
+      "path": "docs/interview/common-questions/README.md",
+      "file": "content-src/devops-roadmap/interview--common-questions.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "interview--index",
+      "url": "https://devopsroadmap.io/interview/",
+      "path": "docs/interview/README.md",
+      "file": "content-src/devops-roadmap/interview--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "interview--scenario-questions",
+      "url": "https://devopsroadmap.io/interview/scenario-questions",
+      "path": "docs/interview/scenario-questions/README.md",
+      "file": "content-src/devops-roadmap/interview--scenario-questions.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--container-best-practices",
+      "url": "https://devopsroadmap.io/projects/container-best-practices",
+      "path": "docs/projects/container-best-practices/README.md",
+      "file": "content-src/devops-roadmap/projects--container-best-practices.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--deployment-automation",
+      "url": "https://devopsroadmap.io/projects/deployment-automation",
+      "path": "docs/projects/deployment-automation/README.md",
+      "file": "content-src/devops-roadmap/projects--deployment-automation.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--hivebox",
+      "url": "https://devopsroadmap.io/projects/hivebox",
+      "path": "docs/projects/hivebox/README.md",
+      "file": "content-src/devops-roadmap/projects--hivebox.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--index",
+      "url": "https://devopsroadmap.io/projects/",
+      "path": "docs/projects/README.md",
+      "file": "content-src/devops-roadmap/projects--index.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--kubernetes-operator",
+      "url": "https://devopsroadmap.io/projects/kubernetes-operator",
+      "path": "docs/projects/kubernetes-operator/README.md",
+      "file": "content-src/devops-roadmap/projects--kubernetes-operator.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--multi-environment-setup",
+      "url": "https://devopsroadmap.io/projects/multi-environment-setup",
+      "path": "docs/projects/multi-environment-setup/README.md",
+      "file": "content-src/devops-roadmap/projects--multi-environment-setup.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    },
+    {
+      "page": "projects--release-automation",
+      "url": "https://devopsroadmap.io/projects/release-automation",
+      "path": "docs/projects/release-automation/README.md",
+      "file": "content-src/devops-roadmap/projects--release-automation.md",
+      "fetched": "2026-12-11",
+      "commit": "27e08a741634c7a6b4e72c1e0794ca6e4666882f"
+    }
+  ],
+  "unmapped": [
+    [
+      "getting-started--detailed-index",
+      "https://devopsroadmap.io/getting-started"
+    ]
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "الزمن لا يُخترق: الكاش عند الحافّة"
+title: "Latency, CDN and edge computing (الزمن لا يُخترق: الكاش عند الحافّة)"
 ---
 
 ## The speed of light is a ceiling you cannot pass (سرعة الضوء سقف لا يُتجاوز)

@@ -1,5 +1,5 @@
 ---
-title: "HTTP بلا حالة، والجلسات، والرموز JWT"
+title: "Stateless HTTP, sessions and JWTs (HTTP بلا حالة، والجلسات، والرموز JWT)"
 lang: ar
 source: "https://www.youtube.com/watch?v=A95rliroC8Q&t=1200s"
 ---

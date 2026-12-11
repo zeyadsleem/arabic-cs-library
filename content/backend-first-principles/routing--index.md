@@ -1,5 +1,5 @@
 ---
-title: "التوجيه: كيف يصل الطلب إلى معالجه"
+title: "Routing maps an intent to a handler (التوجيه: كيف يصل الطلب إلى معالجه)"
 lang: ar
 source: "https://www.youtube.com/watch?v=SubuU1iOC2s&t=0s"
 ---

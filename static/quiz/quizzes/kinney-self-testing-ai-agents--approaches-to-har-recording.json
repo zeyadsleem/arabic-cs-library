@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كم طريقة لتسجيل HAR تُعرض؟",
       "options": [
+        "طريقتان",
         "ثلاث طرق",
         "طريقة واحدة",
-        "طريقتان",
         "أربع طرق"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أنت تعرف أنك تريد HAR file. فقد عرض [الدرس السابق](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) الفكرة، والآن تحتاج فعلًا إلى تسجيل واحد. ثلاث طرق لفعل ذلك»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي واجهة يستخدم الأسلوب الذي عرضه الدرس السابق؟",
       "options": [
-        "`page.route` فقط",
-        "`page.routeFromHAR` مع `update: true`",
-        "`request.get`",
-        "`context.addCookies`"
+        "بينما `page.goto` مع `waitUntil: 'networkidle'`",
+        "`context.routeFromHAR` مع `update: false`",
+        "`page.route` مع `update: true`",
+        "`page.routeFromHAR` مع `update: true`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`.»"
     }

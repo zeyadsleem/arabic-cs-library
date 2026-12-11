@@ -1,5 +1,5 @@
 ---
-title: "OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا"
+title: "Two sides drifting apart (OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=0s"
 ---

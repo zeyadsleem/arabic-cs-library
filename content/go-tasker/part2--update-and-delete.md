@@ -1,5 +1,5 @@
 ---
-title: "التعديل والحذف"
+title: "Update and delete (التعديل والحذف)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=2390s"
 ---

@@ -1,6 +1,6 @@
 {
   "id": "hono/concepts/developer-experience",
-  "title": "تجربة المطور",
+  "title": "Developer Experience (تجربة المطور)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما الذي نحتاجه لإنشاء تطبيق رائع بحسب النص؟",
       "options": [
-        "مكتبة مكوّنات جاهزة",
-        "خادم قوي متعدّد النوى",
+        "أدوات اختبار شاملة",
         "تجربة تطوير رائعة",
-        "أدوات اختبار شاملة"
+        "مكتبة مكوّنات جاهزة",
+        "خادم قوي متعدّد النوى"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«لإنشاء تطبيق رائع، نحتاج إلى تجربة تطوير (development experience) رائعة»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يمكن كتابته دون ترجمة إلى JavaScript؟",
       "options": [
-        "تطبيقات TypeScript بلا ترجمة",
+        "تطبيقات HTML ثابتة بلا خادم",
         "تطبيقات JavaScript على Node فقط",
-        "تطبيقات Python على الخوادم الحاسوبية",
-        "تطبيقات HTML ثابتة بلا خادم"
+        "تطبيقات TypeScript بلا ترجمة",
+        "تطبيقات Python على الخوادم الحاسوبية"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يمكننا كتابة تطبيقات لـ Cloudflare Workers و Deno و Bun بلغة TypeScript دون الحاجة إلى ترجمتها (transpile) إلى JavaScript»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "بماذا تساهم كتابة Hono بلغة TypeScript؟",
       "options": [
-        "بتقليل حجم الحزمة النهائية",
         "بجعل التطبيقات آمنة الأنواع",
+        "بتقليل حجم الحزمة النهائية",
         "بمنع استخدام البرمجيات الوسيطة",
         "بتحويل الطلبات إلى JavaScript"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«Hono مكتوب بلغة TypeScript ويمكنه جعل التطبيقات آمنة الأنواع (type-safe)»"
     }

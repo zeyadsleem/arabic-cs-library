@@ -1,5 +1,5 @@
 ---
-title: "نقاط الرفع والتنزيل والحذف"
+title: "Upload, download and delete endpoints (نقاط الرفع والتنزيل والحذف)"
 ---
 
 ![منصّة Scalar وفيها نقطة رفع مرفق إلى مهمة، مع حقل الملف المختار في جسم الطلب متعدّد الأجزاء](/images/go-tasker/part3--attachment-endpoints--scalar-upload.webp)

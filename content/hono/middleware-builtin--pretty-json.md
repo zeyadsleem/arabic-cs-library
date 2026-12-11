@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Pretty JSON"
+title: "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)"
 book: hono
 chapter: middleware-builtin
 slug: pretty-json
@@ -35,7 +35,7 @@ import { Hono } from 'hono'
 import { prettyJSON } from 'hono/pretty-json'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 ```ts
 const app = new Hono()
@@ -46,7 +46,7 @@ app.get('/', (c) => {
 })
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> space: `number`
 

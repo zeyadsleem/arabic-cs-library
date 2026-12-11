@@ -1,5 +1,5 @@
 ---
-title: "ORM أم SQL مباشر"
+title: "ORMs vs raw SQL (ORM أم SQL مباشر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wqL6h5n0tq0&t=3108s"
 ---

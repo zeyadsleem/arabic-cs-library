@@ -1,5 +1,5 @@
 ---
-title: "سطر الأوامر وسجلّ المهام"
+title: "Cron entrypoint and registry (سطر الأوامر وسجلّ المهام)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=3360s"
 ---

@@ -1,6 +1,6 @@
 {
   "id": "hono/guides/validation",
-  "title": "التحقق",
+  "title": "Validation (التحقق)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يقرأ المعالج القيم التي تحقّق منها validator('form', ...)؟",
       "options": [
-        "بـ c.req.raw.formData() مباشرة",
-        "بـ c.req.valid('form')",
+        "بـ c.get('form') من السياق",
         "بـ c.req.parseBody() مرة أخرى",
-        "بـ c.get('form') من السياق"
+        "بـ c.req.valid('form')",
+        "بـ c.req.raw.formData() مباشرة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«داخل المعالج (handler)، يمكنك الحصول على القيمة المتحقَّق منها عبر c.req.valid('form')»، ورد النداء يعيد القيم المتحقَّق منها أو استجابة خطأ."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "لماذا يعيد validator('json', ...) كائنًا فارغًا في اختبار بلا ترويسة؟",
       "options": [
-        "لأن الطلب يحتاج Content-Type مطابقًا",
-        "لأن app.request لا يدعم الأجسام النصية في الاختبارات",
         "لأن validator يقرأ الجسم مرة واحدة فقط قبل الاختبار",
-        "لأن JSON.stringify يحوّل الكائن إلى نص لا يُقرأ"
+        "لأن JSON.stringify يحوّل الكائن إلى نص لا يُقرأ",
+        "لأن app.request لا يدعم الأجسام النصية في الاختبارات",
+        "لأن الطلب يحتاج Content-Type مطابقًا"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«عندما تتحقق من json أو form، يجب أن يحتوي الطلب بالضرورة على مطابق content-type الترويسة»، وإلا «ستتلقى كائنًا فارغًا ({}) كقيمة في دالة الاستدعاء»، ومن المهم ضبط الترويسة عند الاختبار بـ app.request()."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تقرأ ترويسة Idempotency-Key داخل validator('header', ...)؟",
       "options": [
-        "بالمفتاح كما هو: value['Idempotency-Key']",
         "بـ value.headers.get('Idempotency-Key') داخل الرد",
-        "بـ c.req.header('Idempotency-Key') قبل التحقق",
-        "بمفتاح بحروف صغيرة: value['idempotency-key']"
+        "بمفتاح بحروف صغيرة: value['idempotency-key']",
+        "بالمفتاح كما هو: value['Idempotency-Key']",
+        "بـ c.req.header('Idempotency-Key') قبل التحقق"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«عندما تتحقق من header، تحتاج إلى استخدام اسم بحروف صغيرة كمفتاح»، فالمفتاح Idempotency-Key يبقى undefined ويُعاد 400 دائمًا."
     },
@@ -57,10 +57,10 @@
       "difficulty": 4,
       "prompt": "ما الذي يتيحه sValidator من @hono/standard-validator؟",
       "options": [
-        "التحقق من الطلبات دون أي مكتبة خارجية إطلاقًا",
+        "تحويل مخططات Zod إلى JSON Schema تلقائيًا",
         "تشغيل التحقق في المتصفح بدل الخادم",
         "استخدام أي مكتبة تحقق متوافقة",
-        "تحويل مخططات Zod إلى JSON Schema تلقائيًا"
+        "التحقق من الطلبات دون أي مكتبة خارجية إطلاقًا"
       ],
       "answer": [
         "2"

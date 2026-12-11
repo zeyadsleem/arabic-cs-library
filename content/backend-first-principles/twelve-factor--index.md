@@ -1,5 +1,5 @@
 ---
-title: "twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا"
+title: "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=0s"
 ---

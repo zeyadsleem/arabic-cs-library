@@ -1,5 +1,5 @@
 ---
-title: "نسخ المشروع الأساسي (Boilerplate)"
+title: "Cloning the boilerplate (نسخ المشروع الأساسي)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=281s"
 ---

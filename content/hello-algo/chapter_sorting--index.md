@@ -1,5 +1,5 @@
 ---
-title: "الترتيب"
+title: "Sorting (الترتيب)"
 book: hello-algo
 chapter: chapter_sorting
 slug: index

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما البادئة التي يولّد بها المقتطف الأساسي تعريف دالة TypeScript؟",
       "options": [
+        "`class`",
         "`func`",
         "`arrfunc`",
-        "`class`",
         "`asyncfunc`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«**دالة أساسية:** أنشئ مقتطفًا يولّد، عند كتابتك `func`، تعريف دالة TypeScript أساسيًا.»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "`func`",
         "`arrfunc`",
-        "`asyncfunc`",
-        "`class`"
+        "`class`",
+        "`asyncfunc`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«**دالة غير متزامنة:** طوّر مقتطفًا بادئته `asyncfunc` يولّد تعريف دالة TypeScript غير متزامنة.»"
     }

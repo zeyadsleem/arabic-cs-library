@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أين يوجد أبسط اختبار؟",
       "options": [
-        "`examples/basic-math`",
-        "`tests/smoke.spec.ts`",
+        "`examples/basic-math/index.test.js` في الأمثلة",
+        "`examples/scratchpad/index.js` نفسه في المجلّد",
         "`examples/scratchpad/index.test.js`",
-        "`examples/logjam`"
+        "بينما يوجد أبسط اختبار في ملفّ `setup.test.js`"
       ],
       "answer": [
         "2"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "بأي أمر تشغّل الاختبار؟",
       "options": [
-        "`npm start`",
-        "`npm test`",
         "`npm build`",
+        "`npm test`",
+        "`npm start`",
         "`npm lint`"
       ],
       "answer": [

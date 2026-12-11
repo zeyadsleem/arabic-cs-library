@@ -1,5 +1,5 @@
 ---
-title: "الفلسفة"
+title: "Philosophy (الفلسفة)"
 book: hono
 chapter: concepts
 slug: index
@@ -10,7 +10,7 @@ lang: ar
 
 في هذا القسم، نتحدث عن مفهوم Hono أو فلسفته.
 
-## الدافع
+## Motivation (الدافع)
 
 في البداية، أردت فقط إنشاء تطبيق ويب على Cloudflare Workers.
 لكن لم يكن هناك إطار عمل (framework) جيد يعمل على Cloudflare Workers.

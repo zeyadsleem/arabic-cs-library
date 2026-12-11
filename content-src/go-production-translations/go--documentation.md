@@ -1,5 +1,5 @@
 ---
-title: "التوثيق الرسمي: كيف تقرأه"
+title: "Exploring Go documentation (التوثيق الرسمي: كيف تقرأه)"
 ---
 
 ## ابدأ من صفحة go.dev

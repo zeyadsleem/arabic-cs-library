@@ -1,5 +1,5 @@
 ---
-title: "التعليقات ومنطق التصنيفات"
+title: "Comment and category logic (التعليقات ومنطق التصنيفات)"
 ---
 
 ## Comments (التعليقات)

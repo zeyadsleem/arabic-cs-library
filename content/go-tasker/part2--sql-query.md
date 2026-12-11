@@ -1,5 +1,5 @@
 ---
-title: "كتابة الاستعلام وإرجاع الصفّ"
+title: "SQL query implementation (كتابة الاستعلام وإرجاع الصفّ)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=386s"
 ---
