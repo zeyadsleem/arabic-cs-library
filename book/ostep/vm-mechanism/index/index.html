@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -151,7 +151,7 @@
 <p>مع إعادة التوطين الديناميكي، يقطع القليل من العتاد شوطًا طويلًا. وتحديدًا، يُستخدم سجل القاعدة لتحويل العناوين الافتراضية (التي يولّدها البرنامج) إلى عناوين مادية. ويضمن سجل الحدود (أو النهاية) أن تقع هذه العناوين داخل حدود فضاء العناوين. ومعًا يوفّران محاكاة افتراضية بسيطة وفعّالة للذاكرة.</p>
 </blockquote>
 <p>إن تحويل عنوان افتراضي إلى عنوان مادي هو بالضبط ما نسمّيه ترجمة العناوين؛ أي إن العتاد يأخذ عنوانًا افتراضيًا تظن العملية أنها تشير إليه، ويحوّله إلى عنوان مادي هو موضع البيانات في الواقع. ولأن نقل العنوان يحدث في وقت التشغيل، ولأن في إمكاننا نقل فضاءات العناوين حتى بعد بدء تشغيل العملية، تُعرف التقنية غالبًا باسم إعادة التوطين الديناميكي [M65].</p>
-<p>ربما تسأل الآن: ماذا حدث لسجل الحدود (النهاية) ذاك؟ أليست هذه هي مقاربة القاعدة والحدود؟ إنها هي بالفعل. وكما خمّنت، فسجل الحدود موجود لمساعدة الحماية. وتحديدًا، سيتحقق المعالج أولًا من أن مرجع الذاكرة داخل الحدود، ليضمن مشروعيته؛ وفي المثال البسيط أعلاه، سيكون سجل الحدود مضبوطًا دومًا على 16 ك.ب. فإن ولّدت العملية عنوانًا افتراضيًا أكبر من الحدود (أو مساويًا لها)، أو سالبًا، سيرفع المعالج **exception (الاستثناء)**ً، وسترَجَّح إنهاء العملية. وهكذا فغرض الحدود، كما ربما خمّنت، ضمان أن تكون كل العناوين التي تولّدها العملية مشروعة، وداخل «حدود» العملية.</p>
+<p>ربما تسأل الآن: ماذا حدث لسجل الحدود (النهاية) ذاك؟ أليست هذه هي مقاربة القاعدة والحدود؟ إنها هي بالفعل. وكما خمّنت، فسجل الحدود موجود لمساعدة الحماية. وتحديدًا، سيتحقق المعالج أولًا من أن مرجع الذاكرة داخل الحدود، ليضمن مشروعيته؛ وفي المثال البسيط أعلاه، سيكون سجل الحدود مضبوطًا دومًا على 16 ك.ب. فإن ولّدت العملية عنوانًا افتراضيًا أكبر من الحدود (أو مساويًا لها)، أو سالبًا، سيرفع المعالج <strong>exception (الاستثناء)</strong> ً، وسترَجَّح إنهاء العملية. وهكذا فغرض الحدود، كما ربما خمّنت، ضمان أن تكون كل العناوين التي تولّدها العملية مشروعة، وداخل «حدود» العملية.</p>
 <p>ينبغي أن نلاحظ أن سجلَّي القاعدة والحدود بنيتان من العتاد محفوظتان على الشريحة (زوج لكل المعالج). ويسمّي الناس أحيانًا الجزء من المعالج الذي يساعد في ترجمة العناوين وحدة إدارة الـ <strong>memory management unit (MMU) (وحدة إدارة الذاكرة)</strong>؛ وبينما نطوّر تقنيات أكثر تطورًا لإدارة الذاكرة، سنضيف مزيدًا من الدارات إلى وحدة إدارة الذاكرة.</p>
 <p>وثمة كلمة جانبية صغيرة عن سجلات الحدود، التي يمكن تعريفها بإحدى طريقتين. في الأولى (كما سبق)، تحمل حجم فضاء العناوين، فيتحقق العتاد أولًا من العنوان الافتراضي مقابلها قبل إضافة القاعدة. وفي الثانية، تحمل العنوان المادي لنهاية فضاء العناوين، فيضيف العتاد القاعدة أولًا ثم يتأكد أن العنوان داخل الحدود. والطريقتان متكافئتان منطقيًا؛ وللتبسيط سنفترض عادةً الطريقة الأولى.</p>
 <h3 id="example-translations-مثال-على-الترجمات"><bdi>Example Translations </bdi>(مثال على الترجمات)</h3>
@@ -257,7 +257,7 @@
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -265,8 +265,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

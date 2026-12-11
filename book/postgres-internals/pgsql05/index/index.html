@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -102,7 +102,7 @@ testdb=# SELECT txid_current();
 <h4><bdi>Figure 5.1. Transaction ids in PostgreSQL. </bdi>(الشكل 5.1. معرّفات المعاملات في PostgreSQL.)</h4>
 <p>لأن فضاء معرّفات المعاملات البالغ 32 بت غير كافٍ في الأنظمة العملية، يتعامل معه PostgreSQL كدائرة. فبالنسبة إلى أي معرّف معاملة محدّد، تكون المعرّفات السابقة البالغة 2.1 مليار «في الماضي»، بينما تكون المعرّفات اللاحقة البالغة 2.1 مليار «في المستقبل» (الشكل 5.1 ب)).</p>
 <p>تُوصَف <strong>مشكلة التفاف معرّف المعاملة (txid wraparound)</strong> وحلولها في القسم 5.10.1.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>لا يمنح الأمر BEGIN معرّف معاملة.</p>
 <p>في PostgreSQL، لا يمنح مدير المعاملات معرّف معاملة إلا عند تنفيذ أول أمر بعد BEGIN.</p>
 <pre><code>testdb=# BEGIN;                    -- TXID is not assigned yet.
@@ -195,7 +195,7 @@ typedef HeapTupleHeaderData *HeapTupleHeader;
 <li><strong>t_cid:</strong> يُضبط على 0، ما يدل على أن هذا أول أمر تنفّذه المعاملة 99.</li>
 <li><strong>t_ctid:</strong> يُضبط على (0, 1). وهو يشير إلى الصف نفسه لأنه أحدث نسخة.</li>
 </ul>
-<p>** pageinspect</p>
+<p><strong>pageinspect</strong></p>
 <p>إن امتداد <a href="https://www.postgresql.org/docs/current/pageinspect.html">pageinspect</a> وحدة مساهمة تعرض محتويات صفحات قاعدة البيانات.</p>
 <pre><code class="language-sql">testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">CREATE</span> EXTENSION pageinspect;
 <span class="hljs-keyword">CREATE</span> EXTENSION
@@ -254,7 +254,7 @@ testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">SELECT</s
 <p>يستخدم PostgreSQL <strong>خريطة المساحة الحرة (Free Space Map, FSM)</strong> لاختيار صفحة ذات سعة كافية عند إدراج صف كومة أو صف فهرس.</p>
 <p>وكما هو موضّح في القسم 1.2.3، لكل جدول وفهرس خريطة FSM مرتبطة به. وتتتبّع كل خريطة FSM المساحة الحرة المتاحة في كل صفحة من الملف المقابل لها.</p>
 <p>تُخزَّن ملفات FSM بلاحقة “.fsm” وتُحمَّل إلى الذاكرة المشتركة حسب الحاجة.</p>
-<p>** pg_freespacemap</p>
+<p><strong>pg_freespacemap</strong></p>
 <p>يعرض الامتداد <a href="https://www.postgresql.org/docs/current/static/pgfreespacemap.html">pg_freespacemap</a> المساحة الحرة المتاحة لجدول أو فهرس محدّد.</p>
 <p>يُظهر الاستعلام التالي نسبة المساحة الحرة لكل صفحة في جدول.</p>
 <pre><code class="language-sql">testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">CREATE</span> EXTENSION pg_freespacemap;
@@ -303,8 +303,8 @@ testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">SELECT</s
 <h1><bdi>5.5. Transaction Snapshot </bdi>(لقطة المعاملة)</h1>
 <p><strong>لقطة المعاملة (transaction snapshot)</strong> مجموعة بيانات تخزّن معلومات عن نشاط جميع المعاملات عند لحظة زمنية محدّدة، وذلك بالنسبة إلى معاملة فردية. وفي هذا السياق، تكون المعاملة <strong>نشطة</strong> إذا كانت قيد التنفيذ أو لم تبدأ بعد.</p>
 <p>يعرّف PostgreSQL التمثيل النصي الداخلي للقطة المعاملة بالصيغة <code>xmin:xmax:xip_list</code>. فمثلاً، في تمثيل مبسّط مثل ‘100:100:’، يدل ذلك على أن معرّفات المعاملات الأقل من 100 ليست نشطة، بينما المعرّفات المساوية لـ100 أو الأكبر منها نشطة.</p>
-<p>تُستخدم صيغة التمثيل هذه في الأوصاف التالية. (لمزيد من التفاصيل حول الصيغة، راجع ** أدناه.)</p>
-<p>** الدالة المدمجة pg_current_snapshot وصيغة تمثيلها النصي</p>
+<p>تُستخدم صيغة التمثيل هذه في الأوصاف التالية. (لمزيد من التفاصيل حول الصيغة، راجع أدناه.)</p>
+<p><strong>الدالة المدمجة pg_current_snapshot وصيغة تمثيلها النصي</strong></p>
 <p>تُعيد الدالة <a href="https://www.postgresql.org/docs/current/functions-info.html#FUNCTIONS-PG-SNAPSHOT">pg_current_snapshot</a> لقطةً للمعاملة الحالية.</p>
 <pre><code>testdb=# SELECT pg_current_snapshot();
  pg_current_snapshot
@@ -497,7 +497,7 @@ testdb=# SELECT * FROM tbl;
  Jekyll
 (1 row)
 </code></pre>
-<p>** قراءة قذرة</p>
+<p><strong>قراءة قذرة</strong></p>
 <p><strong>القراءة القذرة (Dirty Read)</strong> (أو <strong>تعارض الكتابة-القراءة (wr-conflict)</strong>) هي ظهور التحديثات غير المودَعة لمعاملات أخرى. ولا تحدث مثل هذه القراءات عند أي مستوى عزل في PostgreSQL.</p>
 <p><strong>أمر SELECT في T7:</strong></p>
 <p>فيما يلي وصف سلوك أوامر SELECT عند T7 لكلا مستويي العزل.</p>
@@ -622,7 +622,7 @@ testdb=# SELECT * FROM tbl WHERE id=1;
            END WHILE
       END FOR
 </code></pre>
-<p>** شبه الكود: ExecUpdate (1) احصل على كل صف سيُحدَّث بهذا الأمر UPDATE. (2) كرّر العملية التالية حتى يُحدَّث الصف الهدف (أو تتراجع هذه المعاملة). (3) إذا كان الصف الهدف قيد التحديث، فانتقل إلى الخطوة (4)؛ وإلا فانتقل إلى الخطوة (8). (4) انتظر انتهاء المعاملة التي حدّثت الصف الهدف، لأن PostgreSQL يستخدم مخطط أول مُحدِّث يفوز (first-updater-win) في SI. (5) إذا كانت حالة المعاملة التي حدّثت الصف الهدف هي COMMITTED وكان مستوى عزل هذه المعاملة هو REPEATABLE READ (أو SERIALIZABLE)، فانتقل إلى الخطوة (6)؛ وإلا فانتقل إلى الخطوة (7). (6) أجهِض هذه المعاملة لمنع التحديثات المفقودة. (7) انتقل إلى الخطوة (2) وحاول تحديث الصف الهدف في الجولة التالية. (8) إذا حدّثت معاملة متزامنة أخرى الصف الهدف، فانتقل إلى الخطوة (9)؛ وإلا فانتقل إلى الخطوة (12). (9) إذا كان مستوى عزل هذه المعاملة هو READ COMMITTED، فانتقل إلى الخطوة (10)؛ وإلا فانتقل إلى الخطوة (11). (10) حدِّث الصف الهدف، وانتقل إلى الخطوة (1). (11) أجهِض هذه المعاملة لمنع التحديثات المفقودة. (12) حدِّث الصف الهدف، وانتقل إلى الخطوة (1)، لأن الصف الهدف لم يُعدَّل بعد أو حُدِّث بواسطة معاملة منتهية (أي لا يوجد تعارض كتابة-كتابة). وتستخدم الدالة حلقة while لتحديث كل صف. وينقسم داخل الحلقة إلى ثلاث كتل بناءً على الشروط الموضّحة في الشكل 5.11.</p>
+<p><strong>شبه الكود: ExecUpdate (1) احصل على كل صف سيُحدَّث بهذا الأمر UPDATE. (2) كرّر العملية التالية حتى يُحدَّث الصف الهدف (أو تتراجع هذه المعاملة). (3) إذا كان الصف الهدف قيد التحديث، فانتقل إلى الخطوة (4)؛ وإلا فانتقل إلى الخطوة (8). (4) انتظر انتهاء المعاملة التي حدّثت الصف الهدف، لأن PostgreSQL يستخدم مخطط أول مُحدِّث يفوز (first-updater-win) في SI. (5) إذا كانت حالة المعاملة التي حدّثت الصف الهدف هي COMMITTED وكان مستوى عزل هذه المعاملة هو REPEATABLE READ (أو SERIALIZABLE)، فانتقل إلى الخطوة (6)؛ وإلا فانتقل إلى الخطوة (7). (6) أجهِض هذه المعاملة لمنع التحديثات المفقودة. (7) انتقل إلى الخطوة (2) وحاول تحديث الصف الهدف في الجولة التالية. (8) إذا حدّثت معاملة متزامنة أخرى الصف الهدف، فانتقل إلى الخطوة (9)؛ وإلا فانتقل إلى الخطوة (12). (9) إذا كان مستوى عزل هذه المعاملة هو READ COMMITTED، فانتقل إلى الخطوة (10)؛ وإلا فانتقل إلى الخطوة (11). (10) حدِّث الصف الهدف، وانتقل إلى الخطوة (1). (11) أجهِض هذه المعاملة لمنع التحديثات المفقودة. (12) حدِّث الصف الهدف، وانتقل إلى الخطوة (1)، لأن الصف الهدف لم يُعدَّل بعد أو حُدِّث بواسطة معاملة منتهية (أي لا يوجد تعارض كتابة-كتابة). وتستخدم الدالة حلقة while لتحديث كل صف. وينقسم داخل الحلقة إلى ثلاث كتل بناءً على الشروط الموضّحة في الشكل 5.11.</strong></p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql05-fig-5-11.webp" alt=""></p>
 <h4><bdi>Figure 5.11. Three internal blocks in ExecUpdate. </bdi>(الشكل 5.11. الكتل الداخلية الثلاث في ExecUpdate.)</h4>
 <ul>
@@ -728,7 +728,7 @@ ERROR:couldn't serialize access due to concurrent update
 <li>رسم الأسبقية (precedence graph) (يُعرف أيضاً بالرسم البياني للتبعية ورسم التسلسل)</li>
 <li>شذوذات التسلسل (serialization anomalies) (مثل انحراف الكتابة (Write-Skew))</li>
 </ul>
-<p>** مراجع</p>
+<p><strong>مراجع</strong></p>
 <ol>
 <li>Abraham Silberschatz, Henry F. Korth, and S. Sudarshan, “<a href="https://www.amazon.com/dp/0073523321">Database System Concepts</a>”, McGraw-Hill Education, ISBN-13: 978-0073523323</li>
 <li>Thomas M. Connolly, and Carolyn E. Begg, “<a href="https://www.amazon.com/dp/0321523067">Database Systems</a>”, Pearson, ISBN-13: 978-0321523068</li>
@@ -754,7 +754,7 @@ ERROR:couldn't serialize access due to concurrent update
 </ol>
 <h2 id="592-implementing-ssi-in-postgresql-تنفيذ-ssi-في-postgresql"><bdi>5.9.2. Implementing SSI in PostgreSQL </bdi>(تنفيذ SSI في PostgreSQL)</h2>
 <p>لتحقيق الاستراتيجية الموضّحة أعلاه، ينفّذ PostgreSQL دوال وبنى بيانات متنوعة. ويركّز هذا القسم على بنيتي بيانات رئيسيتين لوصف آلية SSI: <strong>أقفال SIREAD</strong> و<strong>تعارضات rw</strong>. وتُخزَّن هاتان البنيتان في الذاكرة المشتركة.</p>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>للتبسيط، يُغفل هذا التوثيق بعض بنى البيانات المهمة، مثل SERIALIZABLEXACT. وبناءً على ذلك، فإن شروح الدوال — وتحديداً CheckForSerializableConflictOut() وCheckForSerializableConflictIn() وPreCommit_CheckForSerializationFailure() — مبسّطة إلى حد كبير هي الأخرى.</p>
 <p>فمثلاً، يبيّن هذا القسم الدوال التي تكتشف التعارضات لكنه لا يشرح تفاصيل الكشف. راجع الشيفرة المصدرية للحصول على معلومات مفصّلة: <a href="https://github.com/postgres/postgres/blob/master/src/backend/storage/lmgr/predicate.c">src/backend/storage/lmgr/predicate.c</a>.</p>
 <h3 id="5921-siread-locks-أقفال-siread"><bdi>5.9.2.1. SIREAD locks </bdi>(أقفال SIREAD)</h3>
@@ -811,7 +811,7 @@ testdb=# ANALYZE tbl;
 <p>وإذا نفّذت Tx_B أمر SELECT بدلاً من COMMIT عند <strong>T6</strong>، تجهض Tx_B فوراً. ويحدث ذلك لأن CheckForSerializableConflictOut()، التي يستدعيها أمر SELECT الخاص بـ Tx_B، تكتشف شذوذ تسلسل (الشكل 5.17(2)).</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql05-fig-5-17.webp" alt=""></p>
 <h4><bdi>Figure 5.17. Other Write-Skew scenarios. </bdi>(الشكل 5.17. سيناريوهات أخرى لانحراف الكتابة.)</h4>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>يفصّل <a href="https://wiki.postgresql.org/wiki/SSI">هذا الدليل (Wiki)</a> عدة شذوذات أكثر تعقيداً.</p>
 <h2 id="594-false-positive-serialization-anomalies-شذوذات-التسلسل-الإيجابية-الكاذبة"><bdi>5.9.4. False-Positive Serialization Anomalies </bdi>(شذوذات التسلسل الإيجابية الكاذبة)</h2>
 <p>في النمط SERIALIZABLE، يضمن PostgreSQL دائماً وبالكامل قابلية تسلسل المعاملات المتزامنة لأن شذوذات التسلسل السلبية الكاذبة لا تحدث أبداً.</p>
@@ -878,7 +878,7 @@ testdb=# ANALYZE tbl;
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -886,8 +886,8 @@ testdb=# ANALYZE tbl;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

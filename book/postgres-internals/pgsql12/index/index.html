@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -244,7 +244,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
  tbl_ri_full | f
 (1 row)
 </code></pre>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>ومع أن <em>pg_class.relreplident</em> يشير إلى نوع هوية النسخة، فإنه لا يخزّن معرّف الفهرس المحدد (OID). وبدلًا من ذلك، عند إعداد “REPLICA IDENTITY USING INDEX”، يُسجَّل الفهرس المعيّن في كتالوج النظام <strong>pg_index</strong>. وتحديدًا، يُضبط العمود <strong>indisreplident</strong> (من النوع المنطقي) على <em>true</em> للفهرس المختار.</p>
 <p>ويحدّد الاستعلام التالي أي فهرس بعينه يعمل كهوية نسخة لجدول معيّن:</p>
 <pre><code>testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
@@ -266,7 +266,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
 </ol>
 <p>ومع أن أصل النسخ المتماثل مدمج بعمق في إطار النسخ المتماثل المنطقي، فإن عنصره الأساسي هو <strong>origin_id</strong>. ويتيح هذا المعرّف المحلي للمشترك التمييز داخليًا بين الناشرين المختلفين (الأصول).</p>
 <p>وآليات تتبّع التقدّم مضمنة في البنية ومفصّلة في القسم 12.8. ويركّز هذا القسم على منع الحلقات، وهي ميزة أُدخلت في الإصدار 16.</p>
-<p>** معرّفات الأصل: معرّفات محلية لا مفاتيح عامة</p>
+<p><strong>معرّفات الأصل: معرّفات محلية لا مفاتيح عامة</strong></p>
 <p>من الضروري إدراك أن origin_id ليس معرّفًا فريدًا على مستوى التجمّع أو عالميًا. بل يسند المشترك هذه القيمة داخليًا للتمييز بين الناشرين المتعددين الذين يتصل بهم.</p>
 <p>وبناءً على ذلك، لا تحمل القيمة العددية المحددة لـorigin_id أي دلالة للعقد الأخرى في طوبولوجيا النسخ المتماثل. وتعمل هذه القيمة فقط كتمييز ثنائي بسيط: هل هي صفر أم غير صفر.</p>
 <ul>
@@ -298,7 +298,7 @@ testdb=# SELECT relname, relreplident FROM pg_class WHERE relname = 'tbl_ri_full
 <ul>
 <li><strong>العقدة 1</strong>: تنفّذ INSERT. وبما أنه لا يوجد أصل في سجل الالتزام، يرسل walsender البيانات إلى العقدة 2.</li>
 <li><strong>العقدة 2</strong>: يطبّق عامل التطبيق البيانات ويسجّل “origin_id = 1”. ولأن origin = “any”، يرسل walsender هذه البيانات المختومة إلى العقدة 3.</li>
-<li><strong>العقدة 3</strong>: يستقبل عامل التطبيق البيانات من العقدة 2. ورغم وجود origin_id، يطبّق العامل التغيير لأن `origin = “any”.</li>
+<li><strong>العقدة 3</strong>: يستقبل عامل التطبيق البيانات من العقدة 2. ورغم وجود origin_id، يطبّق العامل التغيير لأن <code>origin = “any”</code>.</li>
 </ul>
 <p><strong>[2] الحالة: origin = ’none’ (الإنهاء عند العقدة الوسيطة)</strong></p>
 <ul>
@@ -496,7 +496,7 @@ synced              | f
 <li>(10) بعد المزامنة، تنتهي عمليات walsender وعمال مزامنة الجداول.</li>
 </ul>
 <p>وتستخدم عمليات walsender وعمال مزامنة الجداول بروتوكولي <code>COPY ... TO STDOUT</code> و<code>COPY ... FROM STDIN</code> لتدفق بيانات الجداول وإدراجها بكفاءة. راجع <a href="https://github.com/postgres/postgres/blob/master/src/backend/replication/logical/tablesync.c">tablesync.c</a> لمزيد من التفاصيل.</p>
-<p>** pg_createsubscriber</p>
+<p><strong>pg_createsubscriber</strong></p>
 <p>يدعم الإصدار 17 أداة <a href="https://www.postgresql.org/docs/current/app-pgcreatesubscriber.html">pg_createsubscriber</a>.</p>
 <h1><bdi>12.3. ReorderBuffer Structure </bdi>(بنية ReorderBuffer)</h1>
 <h4><bdi>Beta Version: Work in progress. </bdi>(نسخة تجريبية: العمل قيد الإنجاز.)</h4>
@@ -616,7 +616,7 @@ synced              | f
 </tr>
 </tbody>
 </table>
-<p>** ** ReorderBufferChange</p>
+<p><strong>ReorderBufferChange</strong></p>
 <pre><code>/*
  * Types of the change passed to a 'change' callback.
  *
@@ -768,7 +768,7 @@ typedef struct ReorderBufferChange
 <li><strong>البوابة الرابعة (نوع العلاقة / البنية الفيزيائية):</strong> يرشّح walsender أيضًا سجلات WAL المتعلقة بتحديثات الفهارس. فالنسخ المتماثل المنطقي يركّز على تغييرات البيانات على مستوى الصف؛ وبمجرد أن يحدّث عامل التطبيق صفًّا على المشترك، تتولّى آلية الفهرسة الخاصة بالمشترك تلقائيًا تحديثات الفهارس المرتبطة.</li>
 </ul>
 <p>ولا تُخزَّن في ReorderBuffer إلا التغييرات التي تعبر جميع هذه البوابات بنجاح.</p>
-<p>** الترشيح في الإصدار 14 أو أقدم</p>
+<p><strong>الترشيح في الإصدار 14 أو أقدم</strong></p>
 <p>قبل الإصدار 15، كانت العملية تجري كما يلي:</p>
 <ol>
 <li>فحص OID قاعدة البيانات لسجل WAL (الإصدار 10 أو أحدث).</li>
@@ -820,7 +820,7 @@ T8: COMMIT;
 <li><strong>T7:</strong> تلتزم txid 840. ويؤدي ذلك إلى أن ينهي ReorderBuffer معالجة التغييرات المتراكمة لهذه المعاملة ويجهّزها.</li>
 <li><strong>T8:</strong> تلتزم txid 841، وتُعالَج تغييراتها بعد ذلك.</li>
 </ul>
-<p>** لماذا لا تؤثر مستويات العزل في فكّ الترميز المنطقي</p>
+<p><strong>لماذا لا تؤثر مستويات العزل في فكّ الترميز المنطقي</strong></p>
 <p>لفهم سبب عدم تأثير مستويات عزل المعاملات في فكّ الترميز المنطقي، من الضروري النظر في متى وكيف تعمل هذه الآليات.</p>
 <p>يعيد فكّ الترميز المنطقي بناء سجلات التغييرات الملتزمة (WAL) التي أُنهيت وأُطبّقت على الصفوف بالفعل. وعندما تصل هذه التغييرات إلى WAL، تكون قد اجتازت بالفعل جميع فحوص الظهور التي تفرضها مستويات العزل الخاصة بها أثناء التنفيذ. فالتحكم في التزامن يحكم ظهور الصفوف أثناء عمل المعاملة؛ في المقابل، تركّز عملية فكّ الترميز فقط على إعادة تجميع النتائج التاريخية للمعاملات المكتملة.</p>
 <p>وبناءً على ذلك، لا يكون لمستوى العزل الأصلي للمعاملة أي تأثير في منطق فكّ الترميز نفسه.</p>
@@ -831,7 +831,7 @@ T8: COMMIT;
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-12.webp" alt=""></p>
 <h4><bdi>Figure 12.12. State of the ReorderBuffer after T1. </bdi>(الشكل 12.12. حالة ReorderBuffer بعد T1.)</h4>
 <p>تمثّل بنية ReorderBufferChange التغييرات الفردية. وهي تغلّف بيانات وصفية أساسية، تشمل LSN ونوع العملية (مثل INSERT) ومعرّفات OID للعلاقة الهدف (فضاء الجداول وقاعدة البيانات والعلاقة). كما تخزّن البنية بيانات الصف الفعلية.</p>
-<p>** كتابات الصفحة الكاملة على المستوى المنطقي (FPW)</p>
+<p><strong>كتابات الصفحة الكاملة على المستوى المنطقي (FPW)</strong></p>
 <p>كما ذُكر في القسم 9.4.3.1، عندما تُضبط <a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-LEVEL">wal_level</a> على <strong>logical</strong>، يتضمّن جزء البيانات الرئيسية لكتابة الصفحة الكاملة (FPW) بيانات الصف المعدَّلة الفعلية.</p>
 <p>ويتيح ذلك لـwalsender تجاوز كتلة الصفحة أثناء استرجاع WAL. فيقرأ walsender بيانات الصف مباشرةً من قسم البيانات الرئيسية، ما يقلّل كلفة الاستخراج ويحسّن كفاءة فكّ الترميز.</p>
 <h4><bdi><strong>T2:</strong> INSERT on tbl_a by txid 841 </bdi>(<strong>T2:</strong> إدراج في tbl_a بواسطة txid 841)</h4>
@@ -910,7 +910,7 @@ T8: COMMIT;
 <pre><code class="language-sql"><span class="hljs-comment">-- Pseudo-SQL: Identifying the tuple via the current key</span>
 <span class="hljs-keyword">UPDATE</span> tbl_a <span class="hljs-keyword">SET</span> data <span class="hljs-operator">=</span> data <span class="hljs-operator">+</span> <span class="hljs-number">100</span> <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">1</span>;
 </code></pre>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>عامل التطبيق <strong>لا</strong> يجمّع استعلامات SQL النصية ولا ينفّذها. ومع أنه يستفيد من بنية المُنفّذ، فإنه يتجاوز مرحلتي التحليل والتخطيط.</p>
 <p>وبدلًا من ذلك، ينفّذ عمليات بحث مباشرة عن الصفوف — باستخدام مسوح الفهارس أو المسوح التسلسلية عبر دوال مثل <a href="https://github.com/postgres/postgres/blob/3b28dad70e2fa57a973697d51242c284d475c7df/src/backend/executor/execReplication.c#L182">RelationFindReplTupleByIndex</a> — لتحديد البيانات الهدف وتعديلها.</p>
 <p>وعندما تكون هوية النسخة <strong>FULL</strong>، يخزّن <em>oldtuple</em> الصف كاملًا كما كان قبل التحديث، ويخزّن <em>newtuple</em> الصف المحدَّث كاملًا. انظر الشكل 12.21.</p>
@@ -1019,7 +1019,7 @@ total 68M
 </ul>
 <p>وكما يوحي الاسم، فإن هذه الآلية <strong>قابلة للإضافة</strong>. ويمكن للإضافات المخصّصة دعم تنسيقات خرج فريدة أو منطق معالجة داخلي متخصص. وفي النسخ المتماثل المنطقي القياسي في PostgreSQL، تعمل الإضافة المدعومة رسميًا <strong>pgoutput</strong> كالإضافة الافتراضية.</p>
 <p>ويتكوّن تنسيق رسائل pgoutput من سلسلة حزم بيانات موسومة. وتصف الأقسام التالية بنية هذه الرسائل.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>مع أن PostgreSQL يدعم إصدارات بروتوكول متعددة (الإصدارات 1 حتى 4)، يركّز هذا القسم أساسًا على البنى الأساسية. وللاطلاع على مرجع شامل، راجع التوثيق الرسمي: <a href="https://www.postgresql.org/docs/current/protocol-logicalrep-message-formats.html">تنسيقات رسائل النسخ المتماثل المنطقي</a>.</p>
 <p>محتويات القسم</p>
 <ul>
@@ -1613,7 +1613,7 @@ total 68M
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql12-fig-12-26.webp" alt=""></p>
 <h4><bdi>Figure 12.26. Message sequence for standard (non-streamed) transactions. (الشكل 12.26. تسلسل الرسائل للمعاملات القياسية </bdi>(غير المبثوثة).)</h4>
 <p>في معاملة قياسية (غير مبثوثة)، يستقبل عامل التطبيق على المشترك التسلسل كاملًا، من <code>Begin</code> إلى <code>Commit</code>، كتدفق متصل واحد فقط بعد أن يلتزم الناشر بالمعاملة.</p>
-<p>** عرض رسائل النسخ المتماثل الخام</p>
+<p><strong>عرض رسائل النسخ المتماثل الخام</strong></p>
 <p>تستخدم رسائل النسخ المتماثل المنطقي تنسيقًا ثنائيًا ولا يمكن عرضها مباشرةً كنص عادي. ومع ذلك، يمكن فحص التدفق الثنائي الخام بتوجيه خرج أداة <a href="https://www.postgresql.org/docs/current/app-pgrecvlogical.html">pg_recvlogical</a> إلى الأمر <code>od</code> (التفريغ الثماني).</p>
 <pre><code class="language-bash">$ <span class="hljs-comment"># Create a slot using the pgoutput plugin</span>
 $ pg_recvlogical -d testdb --slot myslot --create-slot  -P pgoutput
@@ -1753,7 +1753,7 @@ COMMIT 841
 <p>وبمجرد أن تلتزم المعاملة أو تُلغى، يحذف PostgreSQL هذه الملفات المؤقتة تلقائيًا.</p>
 <h2 id="1273-parallel-apply-worker-mode-streaming-parallel-وضع-عامل-التطبيق-المتوازي"><bdi>12.7.3. Parallel Apply Worker Mode (streaming = parallel) </bdi>(وضع عامل التطبيق المتوازي)</h2>
 <p>أُدخل <strong>التطبيق المتوازي</strong> في الإصدار 16، ويعزّز أداء النسخ المتماثل المنطقي بالسماح بإعادة تنفيذ معاملات متعددة بالتوازي على المشترك. وخلافًا لوضع <code>streaming = 'on'</code> القياسي الذي يخزّن التغييرات المبثوثة مؤقتًا حتى وصول الالتزام، يتيح التطبيق المتوازي للعمال المعيّنين البدء بإعادة تنفيذ التغييرات فور استلامها.</p>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>لا ينطبق التطبيق المتوازي إلا على المعاملات <em>المبثوثة</em> — أي تلك المرسلة كسلسلة مقاطع لا كرسالة واحدة. ولذلك، تظل المعاملات غير المبثوثة تُستقبل وتُطبَّق مباشرةً بواسطة عامل التطبيق القائد نفسه، تمامًا كما في وضع <code>streaming = 'off'</code>؛ ولا يشارك أي عامل تطبيق متوازٍ في تلك الحالة.</p>
 <p>وفيما يلي ملخّص لبنية هذا الوضع وقيوده:</p>
 <ul>
@@ -1890,7 +1890,7 @@ COMMIT 841
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1898,8 +1898,8 @@ COMMIT 841
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_computational_complexity/iteration_and_recursion",
+  "title": "Iteration and Recursion (التكرار والتعاود)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion//recursion-descent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يميّز مرحلة النزول في التعاود؟",
+      "options": [
+        "تستدعي الدالة نفسها بعمق أكبر بمعاملات أصغر",
+        "تجمع نتائج الطبقات من الأعمق إلى الأعلى طبقةً طبقة",
+        "تخصّص مصفوفة لكل طبقة وتخزّن فيها نتائج الحساب الوسيطة",
+        "تحوّل الاستدعاءات الذاتية إلى حلقة تكرارية قبل التنفيذ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "النزول إلى العمق: «تستدعي الدالة نفسها باستمرار إلى عمق أكبر»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion//for-when-known",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تكون حلقة for أنسب من حلقة while؟",
+      "options": [
+        "حين يحتاج البرنامج إلى تحديث متغيّر الشرط مرتين في الجولة",
+        "حين يكون عدد التكرارات معروفًا مسبقًا",
+        "حين يكون الشرط معقّدًا ويحتاج إلى أكثر من متغيّر واحد",
+        "حين تُقرأ بيانات الإدخال من ملف أثناء التنفيذ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "العدد المعلوم: «وتصلح للاستخدام عندما يكون عدد التكرارات معروفاً مسبقاً»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion//while-flexibility",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا تُعدّ حلقة while أكثر مرونة من حلقة for؟",
+      "options": [
+        "لأنها تسمح بتداخل أكثر من حلقتين في المستوى نفسه",
+        "لأنها تُنفَّذ أسرع من حلقة for في كل لغات البرمجة",
+        "لأن تهيئة متغيّر الشرط وتحديثه يُصمَّمان بحرية",
+        "لأنها لا تحتاج إلى شرط توقّف يقاس في كل جولة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "حرية التهيئة والتحديث: «ففي حلقة while يمكننا تصميم خطوتي تهيئة متغير الشرط وتحديثه بحرية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion//nesting-dimension",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يزداد التعقيد الزمني مع كل مستوى تداخل إضافي؟",
+      "options": [
+        "يُجمع زمن المستويين فيبقى التعقيد في الرتبة الخطية",
+        "يتضاعف الزمن مرة واحدة ثم يثبت مهما زادت المستويات",
+        "ينقسم الزمن على عدد المستويات لأن الحلقات تتوازى",
+        "يُعدّ المستوى بُعدًا جديدًا فيرتفع التعقيد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "كل مستوى بُعد: «حيث يمكن النظر إلى كل مستوى تداخل إضافي على أنه زيادة في الأبعاد»"
+    }
+  ]
+}

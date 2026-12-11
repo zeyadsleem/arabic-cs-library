@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -179,7 +179,7 @@ tsc -p tsconfig.json --generateTrace .trace --incremental <span class="hljs-lite
 <p>استبدل استيرادات البرميل باستيرادات مباشرة. فبدلًا من <code>import { Button } from './components'</code>، اكتب <code>import { Button } from './components/Button/Button'</code>. إنها أكثر إسهابًا، بالتأكيد. لكن أدواتك ستشكرك، وسيكف زملاؤك عن الشكوى من تباطؤ المحرر.</p>
 <h3 id="separate-type-checking-from-transpilation-افصل-فحص-الأنواع-عن-الترجمة"><bdi>Separate type checking from transpilation </bdi>(افصل فحص الأنواع عن الترجمة)</h3>
 <p>لا تستخدم <code>tsc</code> لترجمة شيفرتك أثناء التطوير. استخدم مترجمًا يجرّد الأنواع مكتوبًا بلغة مُصرَّفة—<strong>esbuild</strong> أو <strong>SWC</strong> أو <strong>Rspack</strong>—يعالج code على الفور تقريبًا لأنه لا يهتم بأنواعك. ثم شغّل فحص الأنواع كعملية خلفية منفصلة (<code>tsc --noEmit --watch</code>) أو ادفع الفحص الكامل للأنواع إلى CI. فتحصل على تغذية راجعة سريعة <em>و</em>أمان الأنواع—لا من الأداة نفسها في الوقت نفسه فحسب.</p>
-<p>توثّق TypeScript ميزتين متكاملتين تدعمان هذا الفصل. أولًا، <strong><code>isolatedModules</code></strong> يحذّر عندما تستخدم بنى لا يمكن ترجمتها بأمان ملفًا ملفًا بواسطة أدوات مثل Babel أو <code>transpileModule</code>. وهو نفسه لا يجعل الإصدار أسرع—بل يبقيك داخل المجموعة الفرعية التي تستطيع أدوات الإصدار السريعة التعامل معها. ثانيًا، منذ TypeScript 5.6، يستطيع <strong><code>--noCheck</code></strong> تخطي الفحص الكامل لسير عمل إصدار أسرع، وعندما يقترن بـ**<code>--isolatedDeclarations</code>** يصبح توليد التعريفات تركيبيًا في معظمه وبالتالي أسرع بكثير. (<a href="https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-6.html">ملاحظات إصدار TypeScript 5.6</a>)</p>
+<p>توثّق TypeScript ميزتين متكاملتين تدعمان هذا الفصل. أولًا، <strong><code>isolatedModules</code></strong> يحذّر عندما تستخدم بنى لا يمكن ترجمتها بأمان ملفًا ملفًا بواسطة أدوات مثل Babel أو <code>transpileModule</code>. وهو نفسه لا يجعل الإصدار أسرع—بل يبقيك داخل المجموعة الفرعية التي تستطيع أدوات الإصدار السريعة التعامل معها. ثانيًا، منذ TypeScript 5.6، يستطيع <strong><code>--noCheck</code></strong> تخطي الفحص الكامل لسير عمل إصدار أسرع، وعندما يقترن بـ<strong><code>--isolatedDeclarations</code></strong> يصبح توليد التعريفات تركيبيًا في معظمه وبالتالي أسرع بكثير. (<a href="https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-6.html">ملاحظات إصدار TypeScript 5.6</a>)</p>
 <p>عمليًا، يقود ذلك إلى نمطين صحيين. بالنسبة إلى التطبيقات، دع المُجمِّع يُصدر JavaScript وشغّل فحص TypeScript منفصلًا عبر <code>tsc --noEmit</code> أو <code>tsc -b</code>. وبالنسبة إلى المكتبات، أبقِ <code>tsc</code> مسؤولًا عن التعريفات، وإن كانت قاعدة شيفرتك منضبطة بما يكفي لـ<code>isolatedDeclarations</code> فيمكنك بناء مسار تعريفات أسرع بكثير عبر <code>--noCheck</code>. وهذا استخدام أكثر عقلًا لوقت الهندسة من الجدال حول ما إذا كان نوع شرطي إضافي قادرًا على إثبات وجود الإرادة الحرة.</p>
 <h3 id="optimize-your-types-حسن-أنواعك"><bdi>Optimize your types </bdi>(حسّن أنواعك)</h3>
 <p>حسّن السطح العام أولًا. أضف أنواع الإرجاع إلى الدوال المُصدَّرة. واسحب الأنواع الشرطية أو المعيّنة المتكررة إلى أسماء مستعارة مسماة. وفضّل وراثة الواجهات على التقاطعات الكبيرة. وفضّل نوعًا أساسيًا مشتركًا على اتحاد عملاق عندما تستطيع نمذجة المجال بهذه الطريقة. وهذه التغييرات تهم لأنها تحسّن التخزين المؤقت وتقلل المقارنات البنيوية المتكررة—خصوصًا عبر إصدار التعريفات وحدود packages.</p>
@@ -500,7 +500,7 @@ tsc -p tsconfig.json --generateTrace .trace --incremental <span class="hljs-lite
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -508,8 +508,8 @@ tsc -p tsconfig.json --generateTrace .trace --incremental <span class="hljs-lite
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

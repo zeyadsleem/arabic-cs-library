@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي أدوات تُذكر لتثبيت الأنواع؟",
       "options": [
-        "`tsd` أو `expectTypeOf`",
         "Jest فقط",
+        "`tsd` أو `expectTypeOf`",
         "Playwright",
         "ESLint"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ثبّت واجهتك البرمجية public بأنواع type snapshots باستخدام `tsd` أو `expectTypeOf`.»"
     }

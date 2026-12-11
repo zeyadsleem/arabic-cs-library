@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الأنواع الثلاثة الأساسية التي يكمن المفتاح في فهمها؟",
       "options": [
-        "ReactNode وReactElement وJSX.Element",
         "React وRedux وRouter",
         "Props وState وContext",
+        "ReactNode وReactElement وJSX.Element",
         "Node وElement وFragment"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«المفتاح يكمن في فهم ثلاثة أنواع أساسية: `ReactNode` و`ReactElement` و`JSX.»"
     },

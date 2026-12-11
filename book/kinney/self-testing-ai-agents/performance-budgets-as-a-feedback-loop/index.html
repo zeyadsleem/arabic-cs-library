@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -102,8 +102,8 @@
 <p>لا أريد برنامج أداء عملاقًا في ورشة من يوم واحد. أريد رقمين يستطيع الوكيل فرضهما فعلًا.</p>
 <p>النموذج:</p>
 <ul>
-<li>**budget **build time (وقت البناء)****: كم كبرت حزمة العميل المشحونة؟</li>
-<li>**budget **runtime (وقت التشغيل)****: كم استغرق مسار حرج واحد أو تفاعل واحد في بيئة قابلة لإعادة الإنتاج؟</li>
+<li><strong>budget build time (وقت البناء)</strong>: كم كبرت حزمة العميل المشحونة؟</li>
+<li><strong>budget runtime (وقت التشغيل)</strong>: كم استغرق مسار حرج واحد أو تفاعل واحد في بيئة قابلة لإعادة الإنتاج؟</li>
 </ul>
 <p>هذا يكفي لالتقاط معظم الانحدارات العرضية.</p>
 <p>بنهاية المختبر المرافق، سيكون لدى Shelf ملف <code>tests/performance.spec.ts</code> للجانب التشغيلي، وعائلة سكربتات <code>npm run performance:*</code> للجانب البنائي، مع <code>npm run performance:build</code> كنقطة الدخول الضيّقة «اجمع الأرقام فقط». وبيت القصيد أن تعيش الـ budget خلف أوامر مسمّاة يستطيع الوكيل تشغيلها، لا خلف مقال مدوّنة عن ثقافة الأداء.</p>
@@ -144,7 +144,7 @@
 </code></pre>
 <p>ملاحظتان عن تلك الكتلة:</p>
 <ul>
-<li><strong><code>template: 'treemap'</code></strong> ينتج الخريطة الشجرية HTML التي يستطيع إنسان التمرير فيها. و**<code>template: 'raw-data'</code>** ينتج JSON الذي سيحلّله سكربت الفحص. تريد الاثنين معًا — البشر يستخدمون أحدهما، والحلقة تستخدم الآخر.</li>
+<li><strong><code>template: 'treemap'</code></strong> ينتج الخريطة الشجرية HTML التي يستطيع إنسان التمرير فيها. و<strong><code>template: 'raw-data'</code></strong> ينتج JSON الذي سيحلّله سكربت الفحص. تريد الاثنين معًا — البشر يستخدمون أحدهما، والحلقة تستخدم الآخر.</li>
 <li><strong><code>emitFile: false</code></strong> يكتب التقرير إلى القرص عبر <code>filename</code> بدلًا من دفعه عبر رسم ناتج Rollup. وهذا يُبقي ملفات التقرير خارج الحزمة المنشورة.</li>
 </ul>
 <p>بعد المختبر المرافق، سيحمل <code>vite.config.ts</code> في Shelf هذا النمط بالضبط. والمقصود أن البناء الناجح ينتج أرقامًا مقروءة آليًا يمكنك مقارنتها بحدّ في التحكم بالمصادرات.</p>
@@ -346,7 +346,7 @@
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -354,8 +354,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

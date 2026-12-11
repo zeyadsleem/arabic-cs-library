@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما المشكلة مع `localStorage` في الاختبارات؟",
       "options": [
-        "أنها ليست في Node",
         "أنها بطيئة",
         "أنها تحتاج شبكة",
+        "أنها ليست في Node",
         "أنها غير مدعومة في المتصفح"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«عادةً تعمل اختباراتنا في Node، لكن `localStorage` ليست في Node.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يوجد المثال؟",
       "options": [
-        "`examples/element-factory/src/secret-input.js`",
         "`examples/basic-math`",
+        "`examples/element-factory/src/secret-input.js`",
         "`examples/characters`",
         "`examples/scratchpad`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يمكنك العثور على هذا المثال في `examples/element-factory/src/secret-input.js`.»"
     }

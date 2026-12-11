@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نطاق no-repeat n-gram الموصى به؟",
       "options": [
-        "من 2 إلى 3",
         "من 1 إلى 2",
         "من 5 إلى 6",
-        "بلا حد"
+        "بلا حد",
+        "من 2 إلى 3"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«**repetition penalty (عقوبة تكرار)** صغيرة أو no-repeat n-gram من 2 إلى 3.»"
     }

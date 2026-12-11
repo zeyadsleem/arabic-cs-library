@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يقول الدرس بعد إعداد Prisma؟",
       "options": [
-        "أن الجزء التالي سهل",
         "أن العمل انتهى",
         "أن Prisma غير مدعوم",
-        "أن Zod لا يلزم"
+        "أن Zod لا يلزم",
+        "أن الجزء التالي سهل"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«الآن وقد أعددنا Prisma، الجزء التالي سهل.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الأداة المستخدمة لتوليد المخططات؟",
       "options": [
-        "zod-prisma-types",
         "prisma-zod",
         "zodgen",
+        "zod-prisma-types",
         "prisma-types"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«سنستخدم أداة مُسمّاة aptly، تُدعى [`zod-prisma-types`](https://www.npmjs.com/package/zod-prisma-types).»"
     }

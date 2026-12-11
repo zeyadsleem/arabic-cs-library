@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/vercel",
+  "title": "Vercel",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vercel-export",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُهيَّأ تطبيق Hono للنشر على Vercel؟",
+      "options": [
+        "بتصدير التطبيق تصديرًا افتراضيًا",
+        "بتصدير كائن فيه fetch: app.fetch كما في Cloudflare",
+        "بتصدير handler مُغلَّف بدالة handle من @hono/vercel",
+        "بتمرير app إلى vercel dev في سكربت التشغيل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«صدّر تطبيق Hono كتصدير افتراضي (default export)» في index.ts أو src/index.ts، وقالب vercel يأتي مُهيَّأ بذلك."
+    },
+    {
+      "id": "zero-config",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يعني أن Hono يُنشر على Vercel دون أي تهيئة؟",
+      "options": [
+        "لا يحتاج حسابًا على Vercel ولا ربط مستودع",
+        "لا يحتاج تثبيت أي حزمة hono في المشروع",
+        "لا يحتاج شبكة، فيُبنى التطبيق محليًا فقط",
+        "لا يحتاج ملف إعداد خاصًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يمكن نشر Hono على Vercel دون أي تهيئة (zero-configuration)»، فيكفي أن يصدّر المشروع تطبيق Hono افتراضيًا."
+    },
+    {
+      "id": "vercel-dev",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أمر تشغيل خادم التطوير محليًا في مشروع Vercel؟",
+      "options": [
+        "vercel run --dev",
+        "vc serve",
+        "vercel dev",
+        "vercel start"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لتشغيل خادم التطوير محليًا» يُستخدم vercel dev، وزيارة localhost:3000 تعيد استجابة نصية."
+    },
+    {
+      "id": "vercel-deploy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أمر النشر إلى Vercel في هذه الصفحة؟",
+      "options": [
+        "vercel build ثم vercel upload",
+        "vercel deploy",
+        "vercel push --prod",
+        "vc publish --prod"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«النشر إلى Vercel باستخدام vc deploy»، أي الأمر نفسه بصيغته المختصرة vercel deploy."
+    }
+  ]
+}

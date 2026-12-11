@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي خطأ يصطدم كل مشروع React في النهاية؟",
       "options": [
-        "«Cannot find module»",
         "«Unexpected token»",
         "«Type mismatch»",
-        "«Out of memory»"
+        "«Out of memory»",
+        "«Cannot find module»"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«كل مشروع React يصطدم في النهاية بخطأ «Cannot find module». قد تكون المشكلة تلك المكتبة من نوع CSS-in-JS التي تفتقر إلى الأنواع»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أكثر ملفات التعريف شيوعًا في React؟",
       "options": [
-        "الخاصة بالأصول",
         "الخاصة بالشبكة",
+        "الخاصة بالأصول",
         "الخاصة بالاختبارات",
         "الخاصة بالخوادم"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أكثر ملفات التعريف التي ستكتبها في React شيوعًا هي الخاصة بالأصول. لا يعرف TypeScript ما الذي ينبغي فعله عند `import logo from './logo.svg'`، وعليك أن تخبره.»"
     }

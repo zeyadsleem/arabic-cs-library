@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر لوحة الأوامر؟",
       "options": [
-        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`",
         "بـ`Shift-A`",
         "بـ`Control-Shift-?`",
-        "بـ`Space`"
+        "بـ`Space`",
+        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«الضغط على `Command-P`/`Control-P` *أو* `Command-/`/`Control-/` سيُظهر لك لوحة الأوامر»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر دليل الاختصارات؟",
       "options": [
-        "بـ`Control-Shift-?`",
         "بـ`Shift-D`",
+        "بـ`Control-Shift-?`",
         "بـ`Command-P`",
         "بـ`Space`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«الضغط على `Control-Shift-?` لإظهار هذا الدليل المفيد لتعلّم كل اختصارات keyboard التي يدعمها Figma.»"
     }

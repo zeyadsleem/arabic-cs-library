@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -85,7 +85,7 @@
 <h2 id="b1-introduction-المقدمة"><bdi>B.1 Introduction </bdi>(المقدمة)</h2>
 <p>قبل سنوات، كانت IBM تبيع حواسيب مركزية (mainframes) باهظة الثمن إلى مؤسسات كبيرة، فنشأت مشكلة: ماذا لو أرادت المؤسسة تشغيل أنظمة تشغيل مختلفة على الآلة نفسها في الوقت نفسه؟ فبعض الـ <strong>applications (التطبيقات)</strong> كان قد طُوّر على نظام تشغيل، وبعضها على أنظمة أخرى، ومن هنا جاءت المشكلة. وكحلٍّ لذلك، قدّمت IBM مستوى آخر من الإحالة غير المباشرة (indirection) في صورة <strong>virtual machine monitor (VMM) (مراقب آلة افتراضية)</strong>، ويُسمّى أيضًا الـ <strong>hypervisor (المراقب الفائق)</strong> [G74].</p>
 <p>وعلى وجه التحديد، يجلس المراقب بين نظام تشغيل واحد أو أكثر وبين الـ <strong>hardware (العتاد)</strong>، فيمنح كل نظام تشغيل عامل وهمًا بأنه يتحكم في الآلة. لكن المراقب في الحقيقة، خلف الكواليس، هو من يتحكم في العتاد، وعليه أن يوزّع أنظمة التشغيل العاملة على الـ <strong>resources (الموارد)</strong> الفيزيائية للآلة. بل إن VMM يقوم بدور نظام تشغيل لأنظمة التشغيل، لكن على مستوى أدنى بكثير؛ إذ يجب أن يظل نظام التشغيل يعتقد أنه يتفاعل مع العتاد الفيزيائي. وبذلك تكون الشفافية (transparency) هدفًا رئيسيًا من أهداف VMM.</p>
-<p>وهكذا نجد أنفسنا في موقف طريف: فلطالما كان نظام التشغيل هو الساحر الأكبر، يخدع التطبيقات المطمئنة فتظن أن لها الـ <strong>CPU (المعالج)<strong>ًا خاصًا بها و</strong>memory (الذاكرة)</strong> افتراضية واسعة، بينما هو يبدّل بين التطبيقات سرًّا ويتشارك الذاكرة كذلك. والآن علينا أن نفعل ذلك من جديد، لكن هذه المرة تحت نظام التشغيل، وهو الذي اعتاد أن يكون صاحب السلطة. فكيف يستطيع VMM أن يخلق هذا الوهم لكل نظام تشغيل يعمل فوقه؟</p>
+<p>وهكذا نجد أنفسنا في موقف طريف: فلطالما كان نظام التشغيل هو الساحر الأكبر، يخدع التطبيقات المطمئنة فتظن أن لها الـ <strong>CPU (المعالج)</strong> ًا خاصًا بها و<strong>memory (الذاكرة)</strong> افتراضية واسعة، بينما هو يبدّل بين التطبيقات سرًّا ويتشارك الذاكرة كذلك. والآن علينا أن نفعل ذلك من جديد، لكن هذه المرة تحت نظام التشغيل، وهو الذي اعتاد أن يكون صاحب السلطة. فكيف يستطيع VMM أن يخلق هذا الوهم لكل نظام تشغيل يعمل فوقه؟</p>
 <blockquote>
 <p><strong>The Crux: How To Virtualize The Machine Underneath The OS (جوهر المسألة: كيف نُجسّد الآلة الواقعة تحت نظام التشغيل؟)</strong></p>
 <p>على مراقب الآلة الافتراضية أن يجسّد، على نحو شفاف، الآلة الواقعة تحت نظام التشغيل؛ فما التقنيات المطلوبة لفعل ذلك؟</p>
@@ -97,7 +97,7 @@
 <p>بدأ هذا الانبعاث الجديد للافتراضية بجدية في منتصف التسعينيات إلى أواخرها، وقادته مجموعة من الباحثين في جامعة ستانفورد برئاسة الأستاذ Mendel Rosenblum. وكان عمل مجموعته على Disco [B+97]، وهو مراقب آلة افتراضية لـ CPU MIPS، جهدًا مبكرًا أعاد إحياء مراقبات الآلات الافتراضية، وأدى في النهاية إلى تأسيس تلك المجموعة لشركة VMware [V98]، التي صارت الآن رائدة في سوق تقنية الافتراضية. وفي هذا الفصل سنناقش التقنية الأساسية الكامنة وراء Disco، وسنحاول من خلال هذه النافذة فهم كيفية عمل الافتراضية.</p>
 <h2 id="b3-virtualizing-the-cpu-تجسيد-المعالج"><bdi>B.3 Virtualizing the CPU </bdi>(تجسيد المعالج)</h2>
 <p>لتشغيل آلة افتراضية (أي نظام تشغيل وتطبيقاته) فوق مراقب آلة افتراضية، فإن التقنية الأساسية المستخدمة هي الـ <strong>limited direct execution (التنفيذ المباشر المحدود)</strong> (limited direct execution)، وهي تقنية رأيناها سابقًا عند مناقشة كيفية تجسيد نظام التشغيل للـ CPU. فحين نرغب في «إقلاع» نظام تشغيل جديد فوق VMM، نقفز ببساطة إلى عنوان التعليمة الأولى ونترك نظام التشغيل يبدأ العمل. الأمر بهذه البساطة (حسنًا، تقريبًا).</p>
-<p>لنفترض أننا نعمل على المعالج واحد، ونرغب في التوزيع بين آلتين افتراضيتين، أي بين نظامي تشغيل و تطبيقات كل منهما. وبطريقة شبيهة جدًا بما يفعله نظام التشغيل حين يبدّل بين الـ <strong>processes (العمليات)</strong> العاملة (<strong>context switch (تبديل السياق)</strong>، context switch)، يجب على مراقب الآلة الافتراضية أن ينفّذ تبديل آلة (machine switch) بين الآلات الافتراضية العاملة. فحين ينفّذ تبديلًا كهذا، عليه أن يحفظ حالة الآلة بأكملها لنظام تشغيل واحد (بما فيها الـ <strong>registers (السجلات)</strong>، وPC، وأي حالة عتادية مميّزة، خلافًا لما يحدث في context switch)، ثم يستعيد حالة الآلة للآلة الافتراضية المطلوب تشغيلها، ثم يقفز إلى PC الخاص بتلك الآلة ويكمل بذلك التبديل. ولاحظ أن PC للآلة المطلوب تشغيلها قد يكون داخل نظام التشغيل نفسه (أي أن النظام كان ينفّذ <strong>system call (نداء النظام)</strong>)، أو قد يكون ببساطة داخل <strong>process (العملية)</strong> تعمل على ذلك النظام (أي تطبيق في <strong>user mode (نمط المستخدم)</strong>).</p>
+<p>لنفترض أننا نعمل على معالج واحد، ونرغب في التوزيع بين آلتين افتراضيتين، أي بين نظامي تشغيل و تطبيقات كل منهما. وبطريقة شبيهة جدًا بما يفعله نظام التشغيل حين يبدّل بين الـ <strong>processes (العمليات)</strong> العاملة (<strong>context switch (تبديل السياق)</strong>، context switch)، يجب على مراقب الآلة الافتراضية أن ينفّذ تبديل آلة (machine switch) بين الآلات الافتراضية العاملة. فحين ينفّذ تبديلًا كهذا، عليه أن يحفظ حالة الآلة بأكملها لنظام تشغيل واحد (بما فيها الـ <strong>registers (السجلات)</strong>، وPC، وأي حالة عتادية مميّزة، خلافًا لما يحدث في context switch)، ثم يستعيد حالة الآلة للآلة الافتراضية المطلوب تشغيلها، ثم يقفز إلى PC الخاص بتلك الآلة ويكمل بذلك التبديل. ولاحظ أن PC للآلة المطلوب تشغيلها قد يكون داخل نظام التشغيل نفسه (أي أن النظام كان ينفّذ <strong>system call (نداء النظام)</strong>)، أو قد يكون ببساطة داخل <strong>process (العملية)</strong> تعمل على ذلك النظام (أي تطبيق في <strong>user mode (نمط المستخدم)</strong>).</p>
 <p>نصطدم بمسائل أعقد قليلًا حين تحاول عملية أو نظام تشغيل عامل تنفيذ نوع من العمليات المميّزة (privileged operation). فمثلًا، في نظام يستخدم TLB تديره البرمجيات، سيستخدم نظام التشغيل <strong>instructions (التعليمات)</strong> مميّزة خاصة لتحديث TLB بترجمة ما قبل إعادة تشغيل تعليمة عانت من فقدان في TLB. وفي بيئة مُجسَّدة، لا يجوز السماح لنظام التشغيل بتنفيذ instructions مميّزة، لأنه بذلك سيتحكم في الآلة بدلًا من VMM الواقع تحته. لذا يجب على VMM أن يعترض محاولات الـ <strong>performance (الأداء)</strong> العمليات المميّزة بطريقة ما، فيحتفظ بسيطرته على الآلة.</p>
 <p>ثمة مثال بسيط على كيفية وجوب تدخّل VMM في بعض العمليات، وهو عندما تحاول عملية عاملة على نظام تشغيل معيّن إجراء system call. فمثلًا، قد تحاول العملية استدعاء open() على ملف، أو قد تستدعي read() لجلب بيانات منه، أو قد تستدعي fork() لإنشاء عملية جديدة. وفي نظام بلا محاكاة افتراضية، يتحقق system call بتعليمة خاصة؛ فعلى MIPS هي تعليمة trap، وعلى x86 هي التعليمة int (<strong>interrupt (المقاطعة)</strong>) مع الوسيط 0x80. وهذا هو نداء المكتبة open على FreeBSD [B00] (تذكّر أن الشيفرة C لديك تجري أولًا نداء مكتبة إلى مكتبة C، التي تنفّذ بعد ذلك تسلسل التجميع المناسب لإصدار تعليمة المصيدة فعليًا وإجراء system call):</p>
 <blockquote>
@@ -109,7 +109,7 @@ mov eax, 5
 push eax
 int 80h</p>
 </blockquote>
-<p>في الأنظمة القائمة على UNIX، يأخذ open() ثلاثة وسائط فقط: int open(char *path, int flags, mode t mode). ويمكنك أن ترى في الشيفرة أعلاه كيف يُنفَّذ نداء المكتبة open(): أولًا تُدفع الوسائط إلى الـ <strong>stack (المكدّس)</strong> (mode، flags، path)، ثم يُدفع الرقم 5 إلى المكدّس، ثم يُستدعى int 80h، الذي ينقل التحكم إلى الـ <strong>kernel (النواة)</strong>. والرقم 5، إن كنت تتساءل، هو الاصطلاح المتفق عليه مسبقًا بين التطبيقات نمط المستخدم والنواة لـ system call open() في FreeBSD؛ و<strong>system calls (نداءات النظام)</strong> المختلفة تضع أرقامًا مختلفة على المكدّس (في الموضع نفسه) قبل استدعاء تعليمة المصيدة int، فتُجري بذلك system call<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>.</p>
+<p>في الأنظمة القائمة على UNIX، يأخذ open() ثلاثة وسائط فقط: int open(char *path, int flags, mode t mode). ويمكنك أن ترى في الشيفرة أعلاه كيف يُنفَّذ نداء المكتبة open(): أولًا تُدفع الوسائط إلى الـ <strong>stack (المكدّس)</strong> (mode، flags، path)، ثم يُدفع الرقم 5 إلى المكدّس، ثم يُستدعى int 80h، الذي ينقل التحكم إلى الـ <strong>kernel (النواة)</strong>. والرقم 5، إن كنت تتساءل، هو الاصطلاح المتفق عليه مسبقًا بين تطبيقات نمط المستخدم والنواة لـ system call open() في FreeBSD؛ و<strong>system calls (نداءات النظام)</strong> المختلفة تضع أرقامًا مختلفة على المكدّس (في الموضع نفسه) قبل استدعاء تعليمة المصيدة int، فتُجري بذلك system call<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>.</p>
 <p>عند تنفيذ تعليمة مصيدة، وكما ناقشنا سابقًا، فإنها تفعل عادة عددًا من الأمور المثيرة. والأهم في مثالنا هنا أنها تنقل التحكم أولًا (أي تغيّر PC) إلى معالج المصيدة محدّد جيدًا داخل نظام التشغيل. ونظام التشغيل، حين يبدأ العمل أول مرة، يثبّت عنوان روتين كهذا لدى العتاد (وهي أيضًا عملية مميّزة)، وبذلك يعرف العتاد عند المصائد اللاحقة من أين يبدأ تشغيل الشيفرة لمعالجة المصيدة. وفي الوقت نفسه الذي تحدث فيه المصيدة، يفعل العتاد أمرًا حاسمًا آخر: يغيّر نمط المعالج من user mode إلى <strong>kernel mode (نمط النواة)</strong>. ففي user mode تكون العمليات مقيّدة، ومحاولات تنفيذ عمليات مميّزة تؤدي إلى مصيدة وعلى الأرجح إلى إنهاء العملية المخالفة؛ أما في kernel mode فكل قوة الآلة متاحة، وبذلك يمكن تنفيذ جميع العمليات المميّزة. وهكذا، وفي وضع تقليدي (مرة أخرى، بلا محاكاة افتراضية)، يكون مسار التحكم كما ترى في الشكل B.1.</p>
 <blockquote>
 <p><strong>الشكل B.1: تنفيذ نداء نظام</strong></p>
@@ -283,7 +283,7 @@ int 80h</p>
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -291,8 +291,8 @@ int 80h</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p25",
+  "title": "تمرين: الصور",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما مطلوب التمرين؟",
+      "options": [
+        "شريحة بيانات فقط دون واجهة",
+        "قراءة صورة من ملف على القرص",
+        "طباعة صورة على الشاشة مباشرةً",
+        "تنفيذ image.Image لا شريحة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "لنكتب مولّدًا آخر يُرجع هذه المرة تنفيذًا للواجهة image.Image بدلًا من شريحة بيانات."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في التمرين؟",
+      "options": [
+        "تعريف نوع Image خاص بك",
+        "استيراد حزمة الصور وحدها",
+        "حذف التابع At من النوع",
+        "تحويل الصورة إلى ملف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "عرّف نوع Image خاصًا بك، ونفّذ التوابع اللازمة، واستدعِ pic.ShowImage."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينبغي أن يُرجع Bounds؟",
+      "options": [
+        "قيمة من النوع color.Color دائمًا",
+        "قيمة من النوع image.Rectangle",
+        "عددًا صحيحًا يمثّل العرض فقط",
+        "شريحة من البكسلات بألوانها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "Bounds ينبغي أن يُرجع قيمة من النوع image.Rectangle، مثل image.Rect(0, 0, w, h)."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "وماذا ينبغي أن يُرجع ColorModel؟",
+      "options": [
+        "قيمة من نوع color.Color",
+        "شريحة من البكسلات",
+        "قيمة من نوع color.Model",
+        "قيمة من النوع image.Rectangle"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ColorModel ينبغي أن يُرجع نموذج الألوان من نوع color.Model، كما في توقيع الواجهة."
+    }
+  ]
+}

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي صنف في Tailwind يقابل `display: grid`؟",
       "options": [
-        "`grid`",
         "`flex`",
         "`block`",
-        "`inline-grid`"
+        "`inline-grid`",
+        "`grid`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لإنشاء تخطيط grid، عرّف أولًا حاوية grid. وفي CSS القياسية يكون ذلك `display: grid;`. ويستخدم Tailwind صنف الأداة `grid`.»"
     }

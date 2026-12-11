@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/cache",
+  "title": "برمجية وسيطة للتخزين المؤقت",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cache-platforms",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي المنصات يعمل وسيط Cache كما تذكر الصفحة؟",
+      "options": [
+        "Cloudflare Workers وحدها دون Deno أو Deno Deploy",
+        "Node.js وBun فقط، لأنه يعتمد على نظام ملفات محلي",
+        "Cloudflare Workers بنطاقات مخصصة، وDeno 1.26+",
+        "كل بيئات التشغيل بما فيها Node.js وBun دون إعداد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يدعم وسيط Cache حاليًا مشاريع Cloudflare Workers التي تستخدم نطاقات مخصصة، ومشاريع Deno التي تستخدم Deno 1.26+»، و«متاح أيضًا مع Deno Deploy»."
+    },
+    {
+      "id": "deno-wait",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يُضبط wait: true على Deno؟",
+      "options": [
+        "لانتظار cache.put قبل المتابعة",
+        "لتعطيل التخزين المؤقت في التطوير المحلي",
+        "لأن Deno لا يدعم Cache API إلا مع هذا الخيار",
+        "لتخزين الاستجابات في الذاكرة بدل القرص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "wait «مطلوب أن يكون true لبيئة Deno»، وقيمته الافتراضية false، ومعناه أن Hono ينتظر انتهاء cache.put قبل متابعة الطلب."
+    },
+    {
+      "id": "query-body-size",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث لطلب QUERY يتجاوز maxQueryBodySize؟",
+      "options": [
+        "يُخزَّن مؤقتًا كاملًا مهما بلغ حجمه",
+        "يُرفض بخطأ 413 قبل وصوله إلى المعالج",
+        "يُخزَّن مؤقتًا بمفتاح عنوان URL وحده دون ملخص",
+        "يتجاوز الذاكرة المؤقتة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«طلبات QUERY بجسم أكبر من maxQueryBodySize (64 KiB افتراضيًا) تتجاوز الذاكرة المؤقتة»، والقيمة الافتراضية 65536 بايت."
+    },
+    {
+      "id": "deno-cache-control",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين Cloudflare Workers وDeno في احترام Cache-Control؟",
+      "options": [
+        "كلاهما يتجاهلها، ويُعتمد على keyGenerator وحده",
+        "Cloudflare يحترمها وDeno لا",
+        "Deno يحترم الترويسة، وCloudflare يتجاهلها تمامًا",
+        "كلاهما يحترمها، والفرق في اسم ذاكرة التخزين المؤقت فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يحترم Cloudflare Workers الـ Cache-Control الترويسة»، أما «لا يحترم Deno الترويسات، لذا إذا كنت بحاجة إلى تحديث ذاكرة التخزين المؤقت (cache)، ستحتاج إلى تنفيذ آلية خاصة بك»."
+    }
+  ]
+}

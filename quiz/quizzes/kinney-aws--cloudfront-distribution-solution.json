@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل استجابة الخطأ المخصّصة بالرمز 403 القادم من S3؟",
       "options": [
-        "تعيد `/index.html` برمز 200",
         "تعيد صفحة خطأ ثابتة",
         "تعيد 404",
+        "تعيد `/index.html` برمز 200",
         "تحوّل الطلب إلى API"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تعترض **custom error response** رمز 403 القادم من S3 (لأن `/dashboard/settings` غير موجود ككائن) وتعيد `/index.html` برمز حالة 200.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما المعرّف والنطاق اللذان يجب حفظهما بعد الإنشاء؟",
       "options": [
-        "`E1A2B3C4D5E6F7` و`d1234abcdef.cloudfront.net`",
         "`123456789012` و`us-east-1`",
+        "`E1A2B3C4D5E6F7` و`d1234abcdef.cloudfront.net`",
         "`Z2FDTNDATAQYW2` و`index.html`",
         "`E3ETAG3EXAMPLE` و`/index.html`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«احفظ معرّف التوزيع (`E1A2B3C4D5E6F7`) واسم النطاق (`d1234abcdef.cloudfront.net`).»"
     }

@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-07/exercises",
+  "title": "المحاضرة ٧: التمارين القصيرة وحلولها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "l7ex-eval-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تُرجعه eval_quadratic(1, 1, 1, 1) في التمرين؟",
+      "options": [
+        "3",
+        "6",
+        "None",
+        "1"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحل الرسمي هو return a*x*x + b*x + c، وبالتعويض 1+1+1 يساوي 3، ولهذا يطبع المثال القيمة 3."
+    },
+    {
+      "id": "l7ex-two-quadratics",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يطبع print(two_quadratics(1,1,1,1,1,1,1,1)) في التمرين؟",
+      "options": [
+        "12 ثم None",
+        "6 وحده",
+        "None وحده",
+        "6 ثم None"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المواصفة تقول إن الدالة تطبع المجموع ولا تُرجع شيئًا، فتُطبع 6 من داخلها، ثم يطبع print القيمة المعادة None."
+    },
+    {
+      "id": "l7ex-spec-source",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تُرجم في التمرين وما الذي بقي بالإنجليزية؟",
+      "options": [
+        "كل شيء تُرجم إلى العربية بما فيه أسماء الدوال والمعاملات والتعليقات",
+        "المواصفات تُرجمت خارج كتل الشيفرة وبقيت الشيفرة والتعليقات",
+        "الشيفرة والتعليقات تُرجمت وبقيت المواصفات الإنجليزية كما هي",
+        "كل شيء بقي بالإنجليزية لأن الملف مصدر رسمي لا يجوز تعديله"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تقول إن الشيفرة والتعليقات «الشيفرة والتعليقات الإنجليزية كما في المصدر»، وتُترجم المواصفات خارج كتل الشيفرة."
+    },
+    {
+      "id": "l7ex-example-line",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التعليق الذي يظهر في محرر الإجابة بالسطر 1 في نسخة السؤال الأصلية؟",
+      "options": [
+        "# Your code here",
+        "# TODO: implement",
+        "# your function here",
+        "# Write your code here"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تذكر أن محرر الإجابة يعرض بالسطر الأول التعليق «# your function here»، وهو غير تعليق تمرين المحاضرة الخامسة."
+    }
+  ]
+}

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار التبديل إلى Dev Mode؟",
       "options": [
-        "`Shift+D`",
         "`Shift-A`",
+        "`Shift+D`",
         "`Command-D`",
         "`Control-Shift-?`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يمكنك التبديل إلى Dev Mode في أي وقت باستخدام **Shift+D**»"
     },

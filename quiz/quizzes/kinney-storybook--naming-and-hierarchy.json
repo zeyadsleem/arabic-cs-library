@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تظهر قصة `Button` إن سمّيت المكوّن `Components/Button`؟",
       "options": [
-        "تحت قسم `Components`",
         "في الجذر",
         "تحت `Button`",
-        "تحت `Stories`"
+        "تحت `Stories`",
+        "تحت قسم `Components`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«فمثلًا، إن سمّيت مكوّنًا `Components/Button`، فسيضع قصة `Button` لديك تحت قسم `Components`.»"
     }

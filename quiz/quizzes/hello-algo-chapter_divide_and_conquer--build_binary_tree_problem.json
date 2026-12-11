@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_divide_and_conquer/build_binary_tree_problem",
+  "title": "Building a Binary Tree Problem (مسألة بناء شجرة ثنائية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem//root-from-preorder",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُعرف جذر الشجرة من الاجتيازين المسبق والوسطي؟",
+      "options": [
+        "الجذر هو أول عنصر في الاجتياز المسبق",
+        "الجذر هو العنصر الأوسط في الاجتياز الوسطي",
+        "الجذر هو آخر عنصر في الاجتياز المسبق",
+        "الجذر هو العنصر الأكبر بين قيم الاجتيازين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ترتيب المسبق يبدأ بالجذر: «الاجتياز المسبق: [ عقدة الجذر | الشجرة الفرعية اليسرى | الشجرة الفرعية اليمنى ]»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem//subtree-parts",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يمكن بناء كل شجرة فرعية باستقلال عن الأخرى؟",
+      "options": [
+        "لأن الاجتيازين يحفظان قيم كل عقدة مرتين",
+        "لأن كل فرع يحتاج الجزء المقابل له",
+        "لأن الشجرة الفرعية اليمنى تُبنى قبل اليسرى دائمًا",
+        "لأن الجذر يُحذف من الاجتيازين بعد كل خطوة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الأجزاء المقابلة فقط: «فعند بناء الشجرة الفرعية اليسرى، لا نحتاج إلا إلى التركيز على الأجزاء المقابلة للشجرة الفرعية اليسرى في الاجتيازين الوسطي والمسبق»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem//attach-to-root",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُدمج حلول المسألتين الفرعيتين؟",
+      "options": [
+        "بدمج الاجتيازين في مصفوفة واحدة جديدة",
+        "بإعادة ترتيب العقد حسب قيمها تصاعديًّا",
+        "بربط الشجرتين الفرعيتين بعقدة الجذر",
+        "بتخزين الشجرتين في مصفوفة واحدة بالترتيب"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الربط بالجذر: «يمكننا ربطهما بعقدة الجذر للحصول على حل المسألة الأصلية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem//smallest-subproblem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أصغر مسألة فرعية في بناء الشجرة؟",
+      "options": [
+        "شجرة فرعية من عقدتين متجاورتين",
+        "عقدة الجذر وحدها دون أبنائها",
+        "الورقة الوحيدة في أقصى اليسار",
+        "شجرة فرعية فارغة لا عقد فيها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الفراغ هو النهاية: «حتى الوصول إلى أصغر مسألة فرعية (شجرة فرعية فارغة)»"
+    }
+  ]
+}

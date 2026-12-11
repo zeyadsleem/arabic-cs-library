@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -163,7 +163,7 @@ wal_level = replica
 <li>موضع LSN الذي أعادت فيه عملية startup تنفيذ أحدث بيانات WAL.</li>
 <li>الطابع الزمني لإرسال الاستجابة.</li>
 </ul>
-<p>** ** XLogWalRcvSendReply</p>
+<p><strong>XLogWalRcvSendReply</strong></p>
 <pre><code>XLogWalRcvSendReply(void)@src/backend/replication/walreceiver.c
 	/* Construct a new message */
 	writePtr = LogstreamResult.Write;
@@ -190,7 +190,7 @@ wal_level = replica
  standby2 | 0/5000280 | 0/5000280 | 0/5000280
 (2 rows)
 </code></pre>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>تُضبط فترة نَبْضة القلب بالمعلمة <a href="https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-WAL-RECEIVER-STATUS-INTERVAL">wal_receiver_status_interval</a> (الافتراضي: 10 ثوانٍ).</p>
 <h2 id="1122-detecting-failures-of-standby-servers-اكتشاف-أعطال-خوادم-النسخ-الاحتياطي"><bdi>11.2.2. Detecting Failures of Standby Servers </bdi>(اكتشاف أعطال خوادم النسخ الاحتياطي)</h2>
 <p>يستخدم النسخ المتماثل المتدفّق إجراءين شائعين لاكتشاف الأعطال:</p>
@@ -298,7 +298,7 @@ DETAIL:  User query might have needed to see row versions that must be removed.
 <li><strong>انتفاخ الجداول والفهارس</strong>: يحول الاحتفاظ بالصفوف القديمة المرئية للخادم الاحتياطي دون تنفيذ vacuum، ما يزيد انتفاخ الجداول والفهارس على الخادم الأساسي.</li>
 <li><strong>مشكلات تراكم WAL:</strong> قد يؤدي تراكم بيانات إضافية من أجل اتساق الخادم الاحتياطي إلى زيادة استهلاك WAL.</li>
 </ul>
-<p>** pg_stat_database_conflicts</p>
+<p><strong>pg_stat_database_conflicts</strong></p>
 <p>يؤدي الاستعلام عن العرض <a href="https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-DATABASE-CONFLICTS-VIEW">pg_stat_database_conflicts</a> على خادم احتياطي إلى عرض أسباب التعارضات وعددها:</p>
 <pre><code>testdb=# -- Standby
 testdb=# \x
@@ -314,7 +314,7 @@ confl_bufferpin          | 0
 confl_deadlock           | 0
 confl_active_logicalslot | 0
 </code></pre>
-<p>** معلومات تاريخية</p>
+<p><strong>معلومات تاريخية</strong></p>
 <p>حتى الإصدار 15، كانت المعلمة <a href="https://www.postgresql.org/docs/14/runtime-config-replication.html#GUC-VACUUM-DEFER-CLEANUP-AGE">vacuum_defer_cleanup_age</a> تدعم تأخير حذف الصفوف الميتة. وإذا ضُبطت على عدد موجب، أخّرت عمليات vacuum حذف الصفوف الميتة لعدد المعاملات المحدد.</p>
 <p>وأُزيلت هذه المعلمة في الإصدار 16 لأنها لم تكن تزيل التعارضات دائمًا.</p>
 <p>ويؤدي استخدام <a href="https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-HOT-STANDBY-FEEDBACK">hot_standby_feedback</a> وفتحات النسخ (الموصوفة في القسم 11.4) إلى إدارة التعارضات بفعالية أكبر.</p>
@@ -434,7 +434,7 @@ confl_active_logicalslot | 0
 <li>ضمان عمل النسخ المتماثل المتدفّق دون فقدان قطع WAL المطلوبة: تتتبّع فتحات النسخ قطع WAL المطلوبة وتمنع إزالتها. وفي المقابل، عند استخدام wal_keep_size وحدها، قد يحذف PostgreSQL قطعًا ضرورية إذا لم تقرأها خوادم النسخ الاحتياطي لفترة طويلة.</li>
 <li>الاحتفاظ بالحد الأدنى الضروري فقط من قطع WAL: مع فتحات النسخ، يحتفظ الدليل pg_wal بقطع WAL المطلوبة فقط ويحذف غير الضرورية. وبالعكس، تحتفظ wal_keep_size بكمية ثابتة من قطع WAL بصرف النظر عن الحاجة الفعلية.</li>
 </ol>
-<p>** max_slot_wal_keep_size</p>
+<p><strong>max_slot_wal_keep_size</strong></p>
 <p>بما أن فتحات النسخ قد تحتفظ بقطع WAL إلى أجل غير مسمى، فقد تمتلئ مساحة التخزين في أسوأ الحالات، ما قد يؤدي إلى ذعر في نظام التشغيل.</p>
 <p>ولمعالجة هذه المشكلة، قدّم الإصدار 13 معلمة الإعداد <a href="https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-SLOT-WAL-KEEP-SIZE">max_slot_wal_keep_size</a>. وتحدّ هذه المعلمة الحجم الأقصى لقطع WAL في الدليل pg_wal عند نقطة التفتيش.</p>
 <p>ويكمن الفرق الجوهري بين استخدام max_slot_wal_keep_size مع فتحات النسخ واستخدام wal_keep_size في طريقة إدارتهما لقطع WAL:</p>
@@ -462,7 +462,7 @@ confl_active_logicalslot | 0
 </ul>
 <h2 id="1143-data-structure-بنية-البيانات"><bdi>11.4.3. Data Structure </bdi>(بنية البيانات)</h2>
 <p>تُعرَّف فتحات النسخ بالبنية <code>ReplicationSlot</code> في <a href="https://github.com/postgres/postgres/blob/master/src/include/replication/slot.h">slot.h</a>.</p>
-<p>** ** ReplicationSlot</p>
+<p><strong>ReplicationSlot</strong></p>
 <pre><code class="language-python">/*
  * Shared memory state of a single replication slot.
  *
@@ -562,7 +562,7 @@ typedef struct ReplicationSlotCtlData
 <li><strong>restart_lsn</strong>: أقدم LSN قد تحتاج إليه فتحة النسخ هذه. وتقرأ عملية نقاط التفتيش أصغر قيمة restart_lsn بين جميع الفتحات لتحديد ما إذا كان يمكن حذف قطع WAL.</li>
 </ul>
 <p>ويُحفظ العنصر ReplicationSlotPersistentData data بانتظام في الدليل pg_replslot.</p>
-<p>** ** ReplicationSlotPersistentData</p>
+<p><strong>ReplicationSlotPersistentData</strong></p>
 <pre><code class="language-python">/*
  * On-Disk data of a replication slot, preserved across restarts.
  */
@@ -706,7 +706,7 @@ synced              | f
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -714,8 +714,8 @@ synced              | f
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

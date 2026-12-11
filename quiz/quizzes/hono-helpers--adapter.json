@@ -1,0 +1,71 @@
+{
+  "id": "hono/helpers/adapter",
+  "title": "مساعد `Adapter`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "env-cross-runtime",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل الدالة env(c) من hono/adapter؟",
+      "options": [
+        "تضبط متغيرات البيئة في وقت التشغيل قبل تشغيل التطبيق",
+        "تحوّل متغيرات البيئة إلى ارتباطات مكتوبة في Bindings",
+        "تسترجع متغيرات البيئة عبر أوقات تشغيل مختلفة",
+        "تقرأ متغيرات البيئة من ارتباطات Cloudflare Workers وحدها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الـ env() تسهل الدالة استرجاع متغيرات البيئة عبر أوقات تشغيل مختلفة»، فتُقرأ NAME من process.env على Node.js وBun ومن wrangler.toml على Cloudflare."
+    },
+    {
+      "id": "runtime-key-arg",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تطلب من env() قراءة متغيرات بيئة وقت تشغيل بعينه؟",
+      "options": [
+        "باستيراد env من حزمة المحوّل الخاص بذلك الوقت وحده",
+        "بتمرير مفتاح وقت التشغيل وسيطًا ثانيًا",
+        "بتعيين getRuntimeKey() قبل الاستدعاء داخل المعالج",
+        "بتمرير اسم الملف wrangler.toml كوسيط ثالث إلى env"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يمكنك تحديد بيئة التشغيل للحصول على متغيرات البيئة بتمرير مفتاح بيئة التشغيل كوسيطة ثانية»، مثل env<{ NAME: string }>(c, 'workerd')."
+    },
+    {
+      "id": "runtime-keys",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي المفاتيح تعيده getRuntimeKey() لـ Cloudflare Workers؟",
+      "options": [
+        "workerd",
+        "cloudflare-workers",
+        "worker",
+        "edge-cloudflare"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ getRuntimeKey() تُعيد الدالة معرّف بيئة التشغيل (runtime) الحالية»، والمفاتيح تشمل workerd لـ Cloudflare Workers وdeno وbun وnode وedge-light وfastly وother."
+    },
+    {
+      "id": "fastly-configstore",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُدار البيانات المعرّفة من المستخدم على Fastly Compute كما تذكر الصفحة؟",
+      "options": [
+        "في متغيرات البيئة وحدها",
+        "في ارتباطات wrangler.toml",
+        "في Deno.env قبل التشغيل",
+        "في ConfigStore"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«على Fastly Compute، يمكنك استخدام ConfigStore لإدارة البيانات المُعرَّفة من قبل المستخدم»، وعلى Netlify تُستخدم سياقات Netlify للغرض نفسه."
+    }
+  ]
+}

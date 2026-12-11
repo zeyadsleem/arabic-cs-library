@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -290,7 +290,7 @@ void unlock() {
 <p>وثمة حل آخر قد يمرّر الحارس إلى الـ <strong>kernel (النواة)</strong>. وفي هذه الحالة تستطيع النواة أن تتخذ احتياطات لإطلاق القفل وإخراج الخيط العامل من الطابور ذرّيًا.</p>
 <h2 id="2815-different-os-different-support-نظام-تشغيل-مختلف-دعم-مختلف"><bdi>28.15 Different OS, Different Support </bdi>(نظام تشغيل مختلف، دعم مختلف)</h2>
 <p>رأينا حتى الآن نوعًا واحدًا من الدعم الذي يستطيع نظام التشغيل تقديمه لبناء قفل أكثر فعالية في مكتبة خيوط. وتوفّر أنظمة تشغيل أخرى دعمًا مشابهًا؛ والتفاصيل تختلف.</p>
-<p>فمثلًا يوفّر لينكس futex، وهو شبيه بواجهة Solaris لكنه يقدّم وظائف أكثر داخل النواة. وتحديدًا، لكل futex موضع ذاكرة مادية محدّد مرتبط به، وطابور داخل النواة خاص بذلك الـ futex. ويستطيع المستدعون استخدام نداءات futex (الموصوفة أدناه) للنوم والإيقاظ حسب الحاجة.</p>
+<p>فمثلًا يوفّر لينكس futex، وهو شبيه بواجهة Solaris لكنه يقدّم وظائف أكثر داخل النواة. وتحديدًا، لكل futex موضع ذاكرة مادية محدّد مرتبط به، وطابور داخل النواة خاص بذلك الـfutex. ويستطيع المستدعون استخدام نداءات futex (الموصوفة أدناه) للنوم والإيقاظ حسب الحاجة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-locks-10.png" alt="الشكل 28.10"></p>
 <p><strong>الشكل 28.10:</strong> أقفال futex في لينكس</p>
 <p>وتحديدًا، ثمة نداءان متاحان. فالنداء futex_wait(address, expected) يُنيم الخيط المستدعي، بافتراض أن القيمة في العنوان address تساوي expected. فإن لم تكن مساوية، عاد النداء فورًا. والنداء futex_wake(address) يوقظ خيطًا واحدًا ينتظر في الطابور. ويُعرض استخدام هذه النداءات في قفل لينكس في الشكل 28.10 (الصفحة 19).</p>
@@ -382,7 +382,7 @@ void unlock() {
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -390,8 +390,8 @@ void unlock() {
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

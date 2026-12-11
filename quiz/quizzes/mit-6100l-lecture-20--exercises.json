@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-20/exercises",
+  "title": "تمرين المحاضرة 20 وحلّه: الحاوية والطابور",
+  "questions": [
+    {
+      "id": "l20ex-which",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي عنصر يحذفه remove في Queue؟",
+      "options": [
+        "كل العناصر دفعةً واحدة وتُرجع قائمة بها",
+        "أقدم عنصر في القائمة",
+        "أحدث عنصر في القائمة كما في المكدّس",
+        "العنصر الذي يساوي الوسيط إن وُجد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المواصفات تقول إن remove يحذف «أقدم عنصر من قائمة الحاوية»، والحل يكتب self.myList.pop(0) أي من مقدمة القائمة."
+    },
+    {
+      "id": "l20ex-inherit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تحصل Queue على size وadd في الحل المنشور؟",
+      "options": [
+        "من الصنف object لأن كل الأصناف ترثه في بايثون",
+        "من دالة pop التي تعرّفها Queue في الحل وحده",
+        "بوراثتهما من Container دون تعريفهما من جديد",
+        "بتعريفهما من جديد داخل Queue مع نسخ الشيفرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "Queue صنف فرعي من Container، والحل يعرّف remove وحدها فيه، فيرث size وadd من الأب ويستدعي self.size() داخلهما."
+    },
+    {
+      "id": "l20ex-remove-empty",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُرجع remove في الحل إذا كانت الحاوية فارغة؟",
+      "options": [
+        "None",
+        "0",
+        "رسالة خطأ IndexError من pop",
+        "أقدم عنصر محفوظ سابقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحل يفحص self.size() > 0 قبل pop(0)، وإلا يُرجع None كما تشترط المواصفات عند خلو الحاوية."
+    },
+    {
+      "id": "l20ex-run",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لو كان q = Queue() ثم q.add(1) ثم q.add(2)، فماذا يطبع print(q.remove(), q.size())؟",
+      "options": [
+        "2 1",
+        "1 2",
+        "2 2",
+        "1 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "remove يحذف أقدم عنصر أي 1، وsize بعد الحذف تُرجع 1، فيُطبع 1 ثم 1، بخلاف المكدّس الذي يحذف الأحدث."
+    }
+  ],
+  "version": 1
+}

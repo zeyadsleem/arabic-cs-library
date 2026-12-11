@@ -1,0 +1,71 @@
+{
+  "id": "hono/agents/index",
+  "title": "Hono لوكلاء البرمجة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "markdown-accept",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يجلب الوكيل صفحة من موقع hono.dev بصيغة Markdown؟",
+      "options": [
+        "بتشغيل hono request على مسار الصفحة مع --plain",
+        "بترويسة Accept: text/markdown في الطلب",
+        "بإضافة .md إلى مسار الصفحة نفسها",
+        "بطلب /llms-full.txt ثم اختيار الصفحة منه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«كل صفحة في هذا الموقع متاحة بصيغة Markdown» ويُطلب ذلك بالترويسة Accept: text/markdown، مثل curl -H على مسار الصفحة."
+    },
+    {
+      "id": "template-ships",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تجد في قالب create-hono مما يخصّ الوكلاء؟",
+      "options": [
+        "ملف AGENTS.md وHono CLI كاعتمادية تطوير",
+        "خادم تطوير جاهز يعمل على منفذ ثابت ومهارات مثبَّتة مسبقًا",
+        "ملف llms.txt محلي ونسخة من التوثيق الكامل داخل المشروع",
+        "إعداد wrangler ومهارة hono-jsx دون أن يضيف شيئًا غير ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تأتي القوالب بما يحتاجه الوكيل»: ملف AGENTS.md يشرح كيف يفحص الوكيل التطبيق، وHono CLI كاعتمادية تطوير، ولا شيء آخر لإعداده."
+    },
+    {
+      "id": "llms-txt",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما وظيفة /llms.txt؟",
+      "options": [
+        "يحوي التوثيق كاملًا في ملف واحد",
+        "نسخة أقصر من التوثيق تُقرأ في السياق الصغير",
+        "يسرد أوامر Hono CLI مع أمثلتها وخياراتها",
+        "يسرد كل صفحة مع وصف من سطر واحد"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«للعثور على الصفحة الصحيحة، ابدأ من /llms.txt. يسرد كل صفحة مع وصف من سطر واحد»، أما /llms-full.txt ففيه التوثيق كاملًا و/llms-small.txt نسخة أقصر."
+    },
+    {
+      "id": "agents-md-line",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يكفي لدفع الوكيل إلى استخدام Hono CLI بدل خادم التطوير؟",
+      "options": [
+        "إضافة مهارة hono عبر npx skills add honojs/skills",
+        "سكربت dev في package.json يشغّل hono بدل vite",
+        "سطر واحد في AGENTS.md يطلب ذلك صراحةً",
+        "تثبيت الحزمة @hono/cli عالميًا على جهاز الوكيل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«سطر واحد في AGENTS.md كافٍ لدفعهم لاستخدام Hono CLI بدلاً من خادم التطوير»، والباقي يتعلمه الوكيل من hono --help."
+    }
+  ]
+}

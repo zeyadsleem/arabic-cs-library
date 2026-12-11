@@ -1,0 +1,71 @@
+{
+  "id": "hono/getting-started/azure-functions",
+  "title": "Azure Functions",
+  "version": 1,
+  "questions": [
+    {
+      "id": "route-prefix",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا تُضاف خاصية routePrefix فارغة تحت extensions.http في host.json؟",
+      "options": [
+        "لأن Azure يرفض أي تطبيق مساراته لا تبدأ ببادئة",
+        "لإزالة البادئة /api الافتراضية من مسارات Azure",
+        "لتحويل مسارات Hono إلى بادئة /api تلقائيًا في كل بيئة",
+        "لتقييد التطبيق بالمسارات التي تبدأ بـ /api وحدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بادئة مسار Azure Functions الافتراضية هي /api. إذا لم تغيّره كما هو موضّح أعلاه، فتأكد من بدء جميع مسارات Hono الخاصة بك بـ /api»."
+    },
+    {
+      "id": "azure-handler",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يُمرَّر إلى azureHonoHandler في مُشغّل HTTP؟",
+      "options": [
+        "دالة fetch الخاصة بتطبيق Hono: honoApp.fetch",
+        "تطبيق Hono نفسه: honoApp كما هو",
+        "كائن app من @azure/functions بعد إعداده",
+        "نوع الطلب Request ليُبنى منه التطبيق في كل نداء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المُشغّل يعرَّف بـ handler: azureHonoHandler(honoApp.fetch)، فالمحوّل يتولى تحويل طلب Azure إلى طلب يفهمه Hono."
+    },
+    {
+      "id": "trigger-methods",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث لطلب PATCH إن لم يُذكر في مصفوفة methods داخل app.http؟",
+      "options": [
+        "يصل ويُرفض بخطأ 405 من Hono نفسه",
+        "يصل ويُعالَج بعد أن يحوّله المحوّل إلى POST",
+        "لا يصل إلى Hono، لأن المُشغّل لا يستقبله",
+        "يصل إلى Hono ويُوجَّه كما لو كان GET تلقائيًا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التعليق في الشيفرة يطلب «Add all your supported HTTP methods here»، فالطرق المعلنة وحدها تصل إلى تطبيق Hono."
+    },
+    {
+      "id": "azure-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما إصدار Azure Functions وبيئة Node.js المطلوبان؟",
+      "options": [
+        "V3 على Node.js 16 أو أحدث",
+        "V4 على Node.js 20 أو أحدث حصرًا",
+        "أي إصدار من V2 وما بعده على Node.js 18",
+        "V4 على Node.js 18 أو أحدث"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يعمل مع Azure Functions V4 التي تعمل على Node.js 18 أو أحدث»، ويُهيَّأ المشروع بأمر func init --typescript."
+    }
+  ]
+}

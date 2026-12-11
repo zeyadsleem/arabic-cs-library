@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -100,7 +100,7 @@
     pre_order(root.right)
 </code></pre>
 </div>
-![البحث عن العقد في الاجتياز المسبق](/images/hello-algo/chapter_backtracking--preorder_find_nodes.png)
+<p><img src="/arabic-cs-library/images/hello-algo/chapter_backtracking--preorder_find_nodes.png" alt="البحث عن العقد في الاجتياز المسبق"></p>
 <h2 id="attempt-and-backtrack-المحاولة-والتتبع-الرجعي"><bdi>Attempt and Backtrack </bdi>(المحاولة والتتبّع الرجعي)</h2>
 <p><strong>سُمّيت خوارزمية التتبّع الرجعي بهذا الاسم لأنها تستخدم استراتيجيتَي «المحاولة» و«التتبّع الرجعي» عند البحث في فضاء الحلول</strong>. وعندما تصادف الخوارزمية حالة لا تستطيع فيها المضي قدماً أو لا تجد حلاً يحقق القيود، فإنها تلغي الاختيار السابق، وتعود إلى حالة سابقة، وتجرب خيارات ممكنة أخرى.</p>
 <p>في المثال 1، تمثل زيارة كل عقدة «محاولة»، بينما يمثل تجاوز عقدة ورقية أو عبارة <code>return</code> التي تعيد الاجتياز إلى العقدة الأب «تتبّعاً رجعياً».</p>
@@ -127,7 +127,7 @@
     path.pop()
 </code></pre>
 </div>
-في كل «محاولة»، نسجّل المسار بإضافة العقدة الحالية إلى `path`؛ وقبل «التتبّع الرجعي»، نحتاج إلى إزالة العقدة من `path`، **لاستعادة الحالة قبل هذه المحاولة**.
+<p>في كل «محاولة»، نسجّل المسار بإضافة العقدة الحالية إلى <code>path</code>؛ وقبل «التتبّع الرجعي»، نحتاج إلى إزالة العقدة من <code>path</code>، <strong>لاستعادة الحالة قبل هذه المحاولة</strong>.</p>
 <p>وبمراقبة العملية الموضحة في الشكل التالي، <strong>يمكننا فهم المحاولة والتتبّع الرجعي على أنهما «التقدم» و«الإلغاء»</strong>، وهما عمليتان متعاكستان.</p>
 <h2 id="pruning-التشذيب"><bdi>Pruning </bdi>(التشذيب)</h2>
 <p>تحتوي مسائل التتبّع الرجعي المعقدة عادةً على قيد واحد أو أكثر. <strong>ويمكن عادةً استخدام القيود في «التشذيب»</strong>.</p>
@@ -154,7 +154,7 @@
     path.pop()
 </code></pre>
 </div>
-«التشذيب» مصطلح معبّر. وكما يوضح الشكل التالي، أثناء عملية البحث، **نقوم «بتشذيب» فروع البحث التي لا تحقق القيود**، متجنبين بذلك كثيراً من المحاولات بلا معنى، وبالتالي نحسّن كفاءة البحث.
+<p>«التشذيب» مصطلح معبّر. وكما يوضح الشكل التالي، أثناء عملية البحث، <strong>نقوم «بتشذيب» فروع البحث التي لا تحقق القيود</strong>، متجنبين بذلك كثيراً من المحاولات بلا معنى، وبالتالي نحسّن كفاءة البحث.</p>
 <p><img src="/arabic-cs-library/images/hello-algo/chapter_backtracking--preorder_find_constrained_paths.png" alt="التشذيب وفق القيود"></p>
 <h2 id="framework-code-شيفرة-الإطار"><bdi>Framework Code </bdi>(شيفرة الإطار)</h2>
 <p>بعد ذلك، نحاول استخلاص إطار عام يتمحور حول «المحاولة والتتبّع الرجعي والتشذيب» في التتبّع الرجعي لتحسين عمومية الشيفرة.</p>
@@ -180,14 +180,14 @@
             undo_choice(state, choice)
 </code></pre>
 </div>
-بعد ذلك، نحل المثال 3 استناداً إلى شيفرة الإطار. فالحالة `state` هي مسار اجتياز العقد، والخيارات `choices` هي عقدتا الابن اليسرى واليمنى للعقدة الحالية، والنتيجة `res` هي قائمة مسارات:
+<p>بعد ذلك، نحل المثال 3 استناداً إلى شيفرة الإطار. فالحالة <code>state</code> هي مسار اجتياز العقد، والخيارات <code>choices</code> هي عقدتا الابن اليسرى واليمنى للعقدة الحالية، والنتيجة <code>res</code> هي قائمة مسارات:</p>
 <div class="lang-tab">
 <p class="lang-tab__label">Python</p>
 <pre><code class="language-py"><span class="hljs-keyword">def</span> <span class="hljs-title function_">backtrack</span>(<span class="hljs-params">
     state: <span class="hljs-built_in">list</span>[TreeNode], choices: <span class="hljs-built_in">list</span>[TreeNode], res: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">list</span>[TreeNode]]
 </span></code></pre>
 </div>
-وفق نص المسألة، ينبغي أن نواصل البحث بعد العثور على عقدة قيمتها $7$. **لذلك نحتاج إلى إزالة عبارة `return` بعد تسجيل الحل**. ويقارن الشكل التالي عملية البحث مع وجود عبارة `return` وبدونها.
+<p>وفق نص المسألة، ينبغي أن نواصل البحث بعد العثور على عقدة قيمتها <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn></mrow><annotation encoding="application/x-tex">7</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span>. <strong>لذلك نحتاج إلى إزالة عبارة <code>return</code> بعد تسجيل الحل</strong>. ويقارن الشكل التالي عملية البحث مع وجود عبارة <code>return</code> وبدونها.</p>
 <p><img src="/arabic-cs-library/images/hello-algo/chapter_backtracking--backtrack_remove_return_or_not.png" alt="مقارنة عملية البحث مع عبارة return وبدونها"></p>
 <p>وبالمقارنة مع الشيفرة المبنية على الاجتياز المسبق، تبدو الشيفرة المبنية على إطار خوارزمية التتبّع الرجعي أكثر إسهاباً، لكنها أكثر عمومية. وفي الواقع، <strong>يمكن حل كثير من مسائل التتبّع الرجعي داخل هذا الإطار</strong>. ولا نحتاج إلا إلى تعريف <code>state</code> و<code>choices</code> للمسألة المحددة وتنفيذ كل دالة في الإطار.</p>
 <h2 id="common-terminology-المصطلحات-الشائعة"><bdi>Common Terminology </bdi>(المصطلحات الشائعة)</h2>
@@ -275,13 +275,13 @@
 <li>مسألة البائع المتجول مسألة شهيرة من صنف NP-Hard؛ ومن الحلول الشائعة لها الخوارزميات الجينية وخوارزميات مستعمرة النمل.</li>
 <li>مسألة الزمرة العظمى مسألة كلاسيكية في نظرية الرسوم البيانية، ويمكن حلها باستخدام خوارزميات استكشافية مثل الخوارزميات الجشعة.</li>
 </ul>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hello-algo/chapter_backtracking/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>التتبّع الرجعي</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hello-algo/chapter_backtracking/permutations_problem"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Permutations Problem (مسألة التباديل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/hello-algo-chapter_backtracking--backtracking_algorithm.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hello-algo/chapter_backtracking/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>التتبّع الرجعي</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hello-algo/chapter_backtracking/permutations_problem"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Permutations Problem (مسألة التباديل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -289,8 +289,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

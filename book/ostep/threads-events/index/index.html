@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -122,7 +122,7 @@
 <h2 id="333-using-select-استخدام-select">33.3 Using select() (استخدام select())</h2>
 <p>ولنجعل هذا أكثر تحديدًا، لنفحص كيف نستخدم select() لمعرفة أي واصفات الشبكة عليها رسائل واردة. ويعرض الشكل 33.1 مثالًا بسيطًا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-events-1.png" alt="الشكل 33.1"></p>
-<p><strong>الشكل 33.1:</strong> الشيفرة بسيطة تستخدم select()</p>
+<p><strong>الشكل 33.1:</strong> شيفرة بسيطة تستخدم select()</p>
 <p>هذه الشيفرة سهلة الفهم فعلًا. فبعد بعض التهيئة يدخل الخادم حلقة لا نهائية. وداخل الحلقة يستخدم الماكرو FD_ZERO() ليفرّغ أولًا مجموعة واصفات الملفات، ثم يستخدم FD_SET() ليدرج كل واصفات الملفات من minFD إلى maxFD في المجموعة. وهذه المجموعة من الواصفات قد تمثّل، مثلًا، كل مقابس الشبكة التي ينتبه إليها الخادم. وأخيرًا يستدعي الخادم select() ليرى أي الاتصالات لديها بيانات متاحة عليها. ثم باستخدام FD_ISSET() داخل حلقة يستطيع خادم الأحداث أن يرى أي الواصفات لديها بيانات جاهزة ويعالج البيانات الواردة.</p>
 <p>وبطبيعة الحال سيكون خادم حقيقي أعقد من هذا، ويحتاج إلى منطق يستخدمه عند إرسال الرسائل وإصدار I/O القرص وتفاصيل أخرى كثيرة. ولمزيد من المعلومات انظر Stevens وRago [SR05] لمعلومات الواجهة البرمجية، أو Pai وآخرين أو Welsh وآخرين لنظرة عامة جيدة على التدفق العام للخوادم القائمة على الأحداث [PDZ99, WCB01].</p>
 <blockquote>
@@ -197,7 +197,7 @@ stop wakin' me up...
 <p>وفي هذه الحالة المحدّدة، يكون الحل هو تسجيل واصف المقبس (sd) في بنية بيانات من نوع ما (مثل جدول تجزئة)، مفهرسةً بواصف الملف (fd). فحين يكتمل I/O القرص، يستخدم المعالج الحدث واصف الملف للبحث عن المتابعة، التي ستعيد قيمة واصف المقبس إلى المستدعي. وعند هذه النقطة (أخيرًا) يستطيع الخادم أن يؤدي آخر قطعة عمل لكتابة البيانات إلى المقبس.</p>
 <h2 id="338-what-is-still-difficult-with-events-ما-يزال-صعبا-مع-الأحداث"><bdi>33.8 What Is Still Difficult With Events </bdi>(ما يزال صعبًا مع الأحداث)</h2>
 <p>ثمة بضع صعوبات أخرى في المقاربة القائمة على الأحداث يجدر ذكرها. فمثلًا، حين انتقلت الأنظمة من معالج واحد إلى معالجات متعددة، اختفى بعض بساطة المقاربة القائمة على الأحداث. فتحديدًا، للاستفادة من أكثر من المعالج، على خادم الأحداث أن يشغّل معالجات أحداث متعددة على التوازي؛ وحين يفعل ذلك تنشأ مشكلات المزامنة المعتادة (مثل الأقسام الحرجة)، ويجب استخدام الحلول المعتادة (مثل الأقفال). ومن ثمّ، على الأنظمة الحديثة متعددة النوى، لم يعد معالجة الأحداث البسيطة دون أقفال ممكنة.</p>
-<p>وثمة مشكلة أخرى في المقاربة القائمة على الأحداث، وهي أنها لا تتكامل جيدًا مع بعض أنواع نشاط النظام، مثل الترقيم (paging). فمثلًا، إن أصاب خطأ صفحة المعالج حدث، فسيحجب، ومن ثمّ لن يتقدّم الخادم إلى أن يكتمل خطأ الصفحة. ومع أن الخادم بُني ليتجنّب الحجب الصريح، فهذا النوع من الحجب الضمني بسبب أخطاء الصفحات يصعب تجنّبه، ومن ثمّ قد يفضي إلى مشكلات الأداء كبيرة حين يشيع.</p>
+<p>وثمة مشكلة أخرى في المقاربة القائمة على الأحداث، وهي أنها لا تتكامل جيدًا مع بعض أنواع نشاط النظام، مثل الترقيم (paging). فمثلًا، إن أصاب خطأ صفحة المعالج حدث، فسيحجب، ومن ثمّ لن يتقدّم الخادم إلى أن يكتمل خطأ الصفحة. ومع أن الخادم بُني ليتجنّب الحجب الصريح، فهذا النوع من الحجب الضمني بسبب أخطاء الصفحات يصعب تجنّبه، ومن ثمّ قد يفضي إلى مشكلات أداء كبيرة حين يشيع.</p>
 <p>وثمة مسألة ثالثة، وهي أن الشيفرة القائمة على الأحداث قد يصعب إدارتها بمرور الوقت، لأن الدلالة الدقيقة لروتينات مختلفة تتغيّر [A+02]. فمثلًا، إن تغيّر روتين من غير حاجز إلى حاجز، فعلى المعالج الحدث الذي يستدعيه أن يتغيّر هو أيضًا ليتلاءم مع طبيعته الجديدة، بتمزيق نفسه إلى قطعتين. ولأن الحجب كارثي إلى هذا الحد على الخوادم القائمة على الأحداث، فعلى المبرمج أن يظل مترصدًا لتغيّرات كهذه في دلالات الواجهات التي يستخدمها كل حدث.</p>
 <p>وأخيرًا، ومع أن I/O القرص اللامتزامن صار ممكنًا الآن على معظم المنصّات، فقد استغرق الوصول إليه وقتًا طويلًا [PDZ99]، وهو لا يتكامل أبدًا مع I/O الشبكة اللامتزامن بالبساطة والتوحّد اللذين قد تتوقعهما. فمثلًا، مع أن المرء يودّ ببساطة أن يستخدم واجهة select() لإدارة كل عمليات الإدخال/الإخراج المعلّقة، فالمطلوب عادةً بعض الجمع بين select() للشبكات ونداءات AIO لـ I/O القرص.</p>
 <h2 id="339-summary-الخلاصة"><bdi>33.9 Summary </bdi>(الخلاصة)</h2>
@@ -244,7 +244,7 @@ stop wakin' me up...
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -252,8 +252,8 @@ stop wakin' me up...
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

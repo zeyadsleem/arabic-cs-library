@@ -1,0 +1,71 @@
+{
+  "id": "backend-first-principles/serialization/index",
+  "title": "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "من العميل في المثال؟",
+      "options": [
+        "خادم مكتوب بـRust",
+        "قاعدة بيانات علائقية",
+        "أداة سطر أوامر",
+        "تطبيق JavaScript"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "العميل في الصورة متصفح أو تطبيق JavaScript بـReact أو Angular أو Vue، يخاطب خادمًا عبر الشبكة."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا كُتب الخادم في المثال؟",
+      "options": [
+        "Rust",
+        "JavaScript",
+        "Python",
+        "Go"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخادم مكتوب بـRust، وJavaScript لغة ديناميكية لا تُترجم، وRust صارمة في الأنواع ومترجمة، وأنواع البيانات فيهما مختلفة."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما السؤال الذي يبنى عليه الدرس؟",
+      "options": [
+        "كيف يُختار رقم المنفذ",
+        "كيف يفهم كل طرف الآخر",
+        "كيف تُنسخ المسارات بين النسخ",
+        "كيف تُحسب رموز الحالة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "السؤال: كيف يصل كائن من JavaScript إلى Rust فتفهمه وتنفّذ عليه منطقها ثم تردّ بما يفهمه الأول؟"
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعرّف المؤلف قبل الإجابة؟",
+      "options": [
+        "رموز الحالة",
+        "معاملات الاستعلام",
+        "نموذج الطبقات",
+        "أنواع قواعد البيانات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قبل الإجابة يعرّف المؤلف بنموذج الطبقات (OSI) على مستوى عالٍ، بدءًا من طبقة التطبيق."
+    }
+  ]
+}

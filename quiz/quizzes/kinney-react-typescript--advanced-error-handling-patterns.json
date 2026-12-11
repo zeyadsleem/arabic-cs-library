@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما المشكلات التي تُذكر في التعامل مع الأخطاء؟",
       "options": [
-        "رسائل عامّة وضياع معلومات التشخيص واستحالة التعافي",
         "بطء التصيير",
         "حجم الحزمة",
-        "تعارض الأنواع"
+        "تعارض الأنواع",
+        "رسائل عامّة وضياع معلومات التشخيص واستحالة التعافي"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يرى المستخدمون رسائل عامّة من نوع «حدث خطأ ما»، ويضيع المطوّرون معلومات أساسية عن التشخيص، ويصبح التعافي من الخطأ مستحيلًا.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أنواع الخطأ في نوع `AppError`؟",
       "options": [
-        "NetworkError وValidationError وBusinessError وSystemError",
         "Error وTypeError فقط",
+        "NetworkError وValidationError وBusinessError وSystemError",
         "Promise وResponse",
         "Client وServer"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«export type AppError = NetworkError | ValidationError | BusinessError | SystemError;»"
     }

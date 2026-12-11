@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما هذه الصفحة؟",
       "options": [
-        "كل ملاحظات دورة Tailwind 4 في Frontend Masters",
         "مقدّمة قصيرة",
+        "كل ملاحظات دورة Tailwind 4 في Frontend Masters",
         "فهرس روابط",
         "تمرين"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«هذه هي *كل* ملاحظاتي لدورة [Tailwind 4 في Frontend Masters](https://frontendmasters.com/workshops/tailwind-css-v2/?utm_source=kinney&utm_medium=social&code=kinney). من المؤكد أنها أكثر بك»"
     },

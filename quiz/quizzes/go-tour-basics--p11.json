@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/basics/p11",
+  "title": "الأنواع الأساسية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أيّ هذه الأنواع نوع منطقي في Go؟",
+      "options": [
+        "string",
+        "rune",
+        "byte",
+        "bool"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الأنواع الأساسية تشمل bool للنوع المنطقي وstring للسلاسل النصية."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النوع الذي يمثّل نقطة شيفرة يونيكود؟",
+      "options": [
+        "rune",
+        "byte",
+        "uintptr",
+        "int8"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "النوع rune اسم بديل لـ int32 ويمثّل نقطة شيفرة يونيكود."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما النوع byte في Go؟",
+      "options": [
+        "نوع جديد مستقلّ تمامًا",
+        "اسم بديل لـ uint8",
+        "اسم بديل لـ int32",
+        "اسم بديل لـ rune"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "النوع byte اسم بديل لـ uint8، كما أن rune اسم بديل لـ int32."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يوضّحه المثال في هذه الصفحة؟",
+      "options": [
+        "منع تجميع التصريحات في كتل داخل الدوال",
+        "استعمال const بدلًا من var في الملف",
+        "تجميع تصريحات المتغيرات في كتل",
+        "تحويل الأنواع بعضها إلى بعض صراحةً"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يعرض المثال متغيرات من عدة أنواع، ويوضّح إمكانية تجميع تصريحات المتغيرات في كتل كما في تعليمات الاستيراد."
+    }
+  ]
+}

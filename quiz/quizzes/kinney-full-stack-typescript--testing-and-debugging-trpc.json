@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما التابع الذي يستدعي إجراءاتك دون تشغيل خادم Express؟",
       "options": [
-        "`createCaller()`",
         "`createServer()`",
         "`initTRPC.create()`",
+        "`createCaller()`",
         "`createContext()`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يوفّر tRPC تابعًا مفيدًا هو `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تضيف تسجيل الأخطاء في tRPC؟",
       "options": [
-        "بإضافة `onError` إلى وسيط tRPC",
         "بتعديل Express",
+        "بإضافة `onError` إلى وسيط tRPC",
         "بـ`console.log` في كل إجراء",
         "بإعداد قاعدة البيانات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أضف `onError` إلى وسيط tRPC أو استخدم وسيطًا للتسجيل.»"
     }

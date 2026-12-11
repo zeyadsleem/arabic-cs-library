@@ -1,0 +1,71 @@
+{
+  "id": "hono/middleware-builtin/request-id",
+  "title": "البرمجية الوسيطة Request ID",
+  "version": 1,
+  "questions": [
+    {
+      "id": "reuse-header",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ماذا يحدث إذا أرسل العميل ترويسة X-Request-Id؟",
+      "options": [
+        "يتجاهلها ويولّد معرّفًا جديدًا دائمًا",
+        "يرفض الطلب لأن المعرّف يجب أن يكون فريدًا",
+        "ينسخها إلى ترويسة أخرى ثم يولّد معرّفًا",
+        "يستخدم قيمتها بدل توليد معرّف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تعيّن معرّف طلب مخصّصًا في الترويسة (الافتراضي: X-Request-Id)، سيستخدم الوسيط (middleware) تلك القيمة بدلًا من توليد قيمة جديدة»."
+    },
+    {
+      "id": "disable-reuse",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تعطّل استخدام المعرّف الوارد من العميل؟",
+      "options": [
+        "بضبط headerName على سلسلة فارغة",
+        "بحذف requestId من معالجات التطبيق",
+        "بتعيين limitLength إلى صفر",
+        "بتمرير generator يعيد سلسلة فارغة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت تريد تعطيل هذه الميزة، اضبط headerName خيار إلى سلسلة نصية فارغة»، فيولّد الوسيط المعرّف دائمًا."
+    },
+    {
+      "id": "node-crypto",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما شرط عمل الوسيط على Node.js دون generator مخصّص؟",
+      "options": [
+        "تثبيت حزمة crypto خارجية قبل التشغيل",
+        "لا شرط، فالوسيط لا يستخدم crypto أصلًا",
+        "Node.js 20 أو أحدث، أو محوّل Node",
+        "Node.js 18 أو أحدث دون أي شرط آخر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«تستخدم هذه البرمجية الوسيطة crypto.randomUUID()»، و«العام crypto تم تقديمه في Node.js الإصدار 20 أو أحدث»، ومحوّل Node «يضبط تلقائيًا crypto عالميًا»."
+    },
+    {
+      "id": "limit-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحد الأقصى الافتراضي لطول معرّف الطلب؟",
+      "options": [
+        "1024 بايت في أبعد حد",
+        "255",
+        "64",
+        "128"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«الحد الأقصى لطول معرّف الطلب. الافتراضي هو 255»، ويُقرأ المعرّف في المعالج بـ c.get('requestId')."
+    }
+  ]
+}

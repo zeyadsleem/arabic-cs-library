@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفقد المستخدمون عند التغيّر الفجائي للصفحة؟",
       "options": [
-        "السياق فلا يرون كيف ترتبط الصفحة القديمة بالجديدة",
         "الاتصال",
         "التركيز",
-        "الحالة"
+        "الحالة",
+        "السياق فلا يرون كيف ترتبط الصفحة القديمة بالجديدة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«عندما تتغير الصفحة فجأة، يفقد المستخدمون السياق.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الواجهة التي تجلب انتقالات سلسة إلى الويب؟",
       "options": [
-        "View Transitions API",
         "Speculation Rules API",
         "Resource Preloading API",
+        "View Transitions API",
         "Navigation API"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«والآن، تجلب واجهة انتقالات العرض (View Transitions API) القوة نفسها إلى الويب.»"
     }

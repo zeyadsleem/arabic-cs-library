@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي واجهة تُستخدم في المثال؟",
       "options": [
-        "JSONPlaceholder",
         "GitHub API",
+        "JSONPlaceholder",
         "Stripe",
         "Open Library"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لننشئ دالة أساسية تطلق نداء fetch في البرية وتعيد البيانات. سنبقي الأمور بسيطة باستخدام واجهة برمجة تطبيقات JSON placeholder.»"
     }

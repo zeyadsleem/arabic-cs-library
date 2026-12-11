@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ الأذونات يجب أن تسمح بها السياسة في سير العمل؟",
       "options": [
-        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation`",
         "`s3:*` على كل الموارد",
         "`iam:*` فقط",
-        "لا أذونات"
+        "لا أذونات",
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تحقّق من أن السياسة تسمح بـ `s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` و`cloudfront:CreateInvalidation` على الموارد الصحيحة.»"
     },

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/edit_distance_problem",
+  "title": "Edit Distance Problem (مشكلة مسافة التحرير)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem//edit-distance-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تقيس مسافة التحرير بين سلسلتين؟",
+      "options": [
+        "أقل عدد تحريرات للتحويل",
+        "عدد المحارف المختلفة بين السلسلتين",
+        "طول أطول متتابعة مشتركة بينهما",
+        "عدد الكلمات المشتركة في السلسلتين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "التحويل بأقل تحرير: «تشير مسافة التحرير (Edit distance)، وتُعرف أيضاً بمسافة ليفنشتاين (Levenshtein distance)، إلى أقل عدد من التحريرات اللازمة لتحويل سلسلة نصية إلى أخرى»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem//three-operations",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عمليات التحرير المسموح بها؟",
+      "options": [
+        "إدراج سلسلة كاملة أو حذفها أو قلبها",
+        "إدراج محرف أو حذفه أو استبداله",
+        "نسخ محرف أو نقله أو مضاعفته",
+        "ترتيب المحارف أو عكسها أو دمجها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ثلاث عمليات: «ويمكنك إجراء ثلاثة أنواع من عمليات التحرير على السلسلة النصية: إدراج محرف، أو حذف محرف، أو استبدال محرف بأي محرف آخر»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem//shortest-path",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "إلى ماذا يهدف الحل من منظور شجرة القرار؟",
+      "options": [
+        "إلى أكبر عدد من المسارات بين العقدتين",
+        "إلى ترتيب العقد حسب طول السلسلة المقابلة",
+        "إلى أقصر مسار بين عقدتي السلسلتين",
+        "إلى حذف العقد التي لا تحقق شرط الطول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "أقصر مسار: «يهدف هذا السؤال إلى إيجاد أقصر مسار بين العقدة hello والعقدة algo»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem//smaller-subproblem",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يتيح إجراء تحرير واحد عند اختلاف المحرفين الأخيرين؟",
+      "options": [
+        "أن تُحذف السلسلة الأقصر من المسألة",
+        "أن يُعاد ترتيب المحارف قبل المقارنة التالية",
+        "أن يُضاف محرف جديد إلى نهاية السلسلتين",
+        "أن يتماثل الطرفان فيُتجاوزا إلى مسألة أصغر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تصغير المسألة: «مما يتيح تجاوزهما والنظر في مسألة أصغر حجماً»"
+    }
+  ]
+}

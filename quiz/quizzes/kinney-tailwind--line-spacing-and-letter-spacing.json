@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتولّى Tailwind عبر utilities؟",
       "options": [
-        "تباعد الأسطر وتباعد الأحرف",
         "الألوان",
         "الظلال",
+        "تباعد الأسطر وتباعد الأحرف",
         "الحدود"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يتولّى Tailwind إدارة **line height (تباعد الأسطر)** و**letter spacing (تباعد الأحرف)** عبر **utilities (أصناف مساعدة)** داخل HTML لديك.»"
     },

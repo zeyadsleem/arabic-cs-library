@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -94,7 +94,7 @@
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql02-fig-2-01.webp" alt="يوضّح هذا الشكل معمارية العمليات في خادم PostgreSQL، بما في ذلك عملية خادم postgres، وعمليتا خلفية (backend)، وسبع عمليات في الخلفية (background)، وعمليتا عميل. ويظهر أيضًا عنقود قواعد البيانات والذاكرة المشتركة."></p>
 <h4><bdi>Figure 2.1. An example of the process architecture in PostgreSQL. </bdi>(الشكل 2.1. مثال على معمارية العمليات في PostgreSQL.)</h4>
 <p>يوضّح هذا الشكل معمارية العمليات في خادم PostgreSQL، بما في ذلك عملية خادم postgres، وعمليتا خلفية (backend)، وسبع عمليات في الخلفية (background)، وعمليتا عميل. ويظهر أيضًا عنقود قواعد البيانات والذاكرة المشتركة.</p>
-<p>** لماذا يستخدم PostgreSQL نموذج العمليات.</p>
+<p><strong>لماذا يستخدم PostgreSQL نموذج العمليات.</strong></p>
 <p>في أوائل التسعينيات من القرن العشرين، عندما بدأ تطوير PostgreSQL، كان استخدام نموذج قائم على العمليات هو الخيار العملي الوحيد. في ذلك الوقت، لم تكن خيوط POSIX (POSIX Threads) قد وُحِّدت بعد، وكانت تطبيقات الخيوط غير مستقرة للغاية. وبالحفاظ على هذه المعمارية حتى اليوم، يواصل PostgreSQL جني الفوائد التالية:</p>
 <ul>
 <li><strong>عزل متين (Robust Isolation):</strong> بما أن كل عملية خلفية تعمل باستقلالية، فإن انهيار جلسة معينة يُمنع من الانتقال إلى بقية النظام.</li>
@@ -178,7 +178,7 @@
 </tr>
 </tbody>
 </table>
-<p>** معلومة</p>
+<p><strong>معلومة</strong></p>
 <p>تظهر العمليات الفعلية لخادم PostgreSQL أدناه.</p>
 <p>في هذا المثال، توجد عملية خادم postgres واحدة (PID 6541)، وعمليتان خلفيتان (PID 8412 و8482)، وعدة عمليات في الخلفية كما هو مسرود في الجدول 2.1. انظر أيضًا الشكل 2.1.</p>
 <pre><code class="language-bash">$ pstree -p 6541
@@ -281,7 +281,7 @@
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -289,8 +289,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

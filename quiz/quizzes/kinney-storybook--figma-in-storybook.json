@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الخطوتان المذكورتان؟",
       "options": [
-        "زر Share ثم Copy Link",
         "زر Export ثم Save",
         "زر File ثم New",
-        "زر Edit ثم Duplicate"
+        "زر Edit ثم Duplicate",
+        "زر Share ثم Copy Link"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«انتقل إلى Figma وانقر على زر **Share** نحو اليمين في شريط الأدوات، ثم اختر **Copy Link**.»"
     }

@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-19/exercises",
+  "title": "تمرين المحاضرة 19 وحلّه: الحاوية والمكدّس",
+  "questions": [
+    {
+      "id": "l19ex-size",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تُرجع size في الحل المنشور؟",
+      "options": [
+        "len(self.myList)",
+        "عدد العناصر التي أُضيفت منذ إنشاء الكائن وحده",
+        "آخر عنصر في self.myList بعد حذفه منها",
+        "نسخة جديدة من القائمة self.myList نفسها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحل يكتب size على أنها return len(self.myList)، أي طول القائمة الداخلية للحاوية."
+    },
+    {
+      "id": "l19ex-add",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل add في الحل المنشور؟",
+      "options": [
+        "يضيف elem إلى بداية self.myList ويُرجعه",
+        "يُرجع طول القائمة بعد إضافة elem إليها",
+        "ينشئ Container جديدًا فيه elem وحده",
+        "يضيف elem إلى نهاية القائمة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المواصفات تطلب الإضافة إلى طرف واحد ثابت دون إرجاع، والحل يكتب self.myList.append(elem) بلا return."
+    },
+    {
+      "id": "l19ex-remove",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُرجع remove في الحل إذا كانت الحاوية فارغة؟",
+      "options": [
+        "قائمة فارغة جديدة",
+        "None",
+        "0",
+        "رسالة خطأ IndexError من بايثون"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الحل يفحص self.size() > 0 قبل الحذف، وإلا يُرجع None كما تشترط المواصفات للعنصر المحذوف عند خلو الحاوية."
+    },
+    {
+      "id": "l19ex-run",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لو كان s = Stack() ثم s.add(1) ثم s.add(2)، فماذا يطبع print(s.remove(), s.size())؟",
+      "options": [
+        "2 2",
+        "None 2",
+        "2 1",
+        "1 1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "remove يحذف أحدث عنصر فيُعيد 2، وsize بعد الحذف تُرجع 1، فيُطبع 2 ثم 1."
+    }
+  ],
+  "version": 1
+}

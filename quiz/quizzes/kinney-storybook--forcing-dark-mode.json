@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي ميزة تُفرض القصة في الوضع الداكن؟",
       "options": [
-        "parameters (المعاملات)",
         "decorators",
+        "parameters (المعاملات)",
         "argTypes",
         "globals"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«مثلما لا أريد تعيين الوسائط افتراضيًا، أريد أحيانًا فرض قصة في الوضع الداكن. ويُفعل ذلك بسهولة بميزة في Storybook تُسمّى **parameters (المعاملات)**.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي ميزة في Storybook يمكن فرض الوضع الداكن لقصة؟",
       "options": [
-        "parameters",
         "decorators",
         "args",
+        "parameters",
         "globals"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ويُفعل ذلك بسهولة بميزة في Storybook تُسمّى **parameters (المعاملات)**.»"
     }

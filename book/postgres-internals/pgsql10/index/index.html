@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -93,9 +93,9 @@
 <h4><bdi>Figure 10.1. Making a base backup. </bdi>(الشكل 10.1. أخذ نسخة احتياطية أساسية.)</h4>
 <p>لا يتطلب هذا الإجراء أي أقفال على الجداول، لذا يواصل المستخدمون إصدار الاستعلامات دون انقطاع. ويوفّر ذلك ميزة كبيرة مقارنة بأنظمة إدارة قواعد البيانات المفتوحة المصدر الرئيسية الأخرى.</p>
 <p>تستدعي أداة pg_basebackup هذين الأمرين داخليًا وترث ميزاتهما.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>الأمران pg_backup_start وpg_backup_stop معرّفان في <a href="https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xlogfuncs.c">xlogfuncs.c</a>.</p>
-<p>** معلومات تاريخية</p>
+<p><strong>معلومات تاريخية</strong></p>
 <p>حتى الإصدار 14، كان الأمر pg_backup_start والأمر pg_backup_stop يُسمّيان pg_start_backup وpg_stop_backup على الترتيب.</p>
 <p>محتويات القسم</p>
 <ul>
@@ -136,7 +136,7 @@ LABEL: pg_basebackup base backup
 START TIMELINE: 1
 </code></pre>
 <p>أثناء الاستعادة، يسترجع PostgreSQL القيمة <em>CHECKPOINT LOCATION</em> من ملف backup_label ليقرأ سجل نقطة التفتيش من سجل الأرشيف المناسب. ثم يحدّد نقطة إعادة التنفيذ ويبدأ عملية الاستعادة.</p>
-<p>** لماذا يمكن إنشاء نسخة احتياطية أساسية باستخدام أدوات أرشفة عامة مثل cp أو scp؟</p>
+<p><strong>لماذا يمكن إنشاء نسخة احتياطية أساسية باستخدام أدوات أرشفة عامة مثل cp أو scp؟</strong></p>
 <p>الجواب يكمن في عملية الاستعادة. فهي تستعيد تجمّع قاعدة البيانات إلى حالة متسقة حتى إذا كانت الملفات غير متسقة فيزيائيًا.</p>
 <p>قد تنسخ الأدوات القياسية الملفات في أوقات مختلفة، ما يؤدي إلى عدم اتساق داخلي. ومع ذلك، يمكن لتجمّع قاعدة البيانات أن يبلغ حالة متسقة بإعادة تنفيذ ملفات WAL المؤرشفة.</p>
 <p>لذلك، لا تُعدّ اللقطات على مستوى نظام الملفات أو أدوات النسخ الاحتياطي المتخصصة ضرورة حتمية.</p>
@@ -183,7 +183,7 @@ backup_manifest   pg_commit_ts  pg_multixact   pg_stat       pg_wal
 base              pg_dynshmem   pg_notify      pg_stat_tmp   pg_xact
 current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.conf
 </code></pre>
-<p>** لماذا تستخدم pg_basebackup عملية walsender؟</p>
+<p><strong>لماذا تستخدم pg_basebackup عملية walsender؟</strong></p>
 <p>تتولّى عملية walsender النسخ المتماثل، كما هو موضّح في <a href="/arabic-cs-library/book/postgres-internals/pgsql11/index">الفصل 11</a>.</p>
 <p>ومع أن pg_basebackup ليست نسخًا متماثلًا مباشرةً، فإن <strong>postgres</strong> و<strong>walsender</strong> كانتا العمليتين الوحيدتين المتاحتين لاتصالات البرامج الخارجية أثناء تطويرها. ونتيجة لذلك، وُسِّع بروتوكول walsender ليدعم pg_basebackup.</p>
 <h3 id="10131-backup-manifest-files-ملفات-بيان-النسخ-الاحتياطي"><bdi>10.1.3.1. Backup Manifest Files </bdi>(ملفات بيان النسخ الاحتياطي)</h3>
@@ -207,7 +207,7 @@ current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.con
 </tr>
 <tr>
 <td>WAL-Ranges</td>
-<td>الخط الزمني ونطاق LSN أثناء إجراء النسخ الاحتياطي: <strong>Start-LSN</strong>: LSN الخاص بنقطة إعادة التنفيذ الناتجة عن CHECKPOINT عند استدعاء الدالة do_pg_backup_start(). ** End-LSN**: LSN الخاص بسجل WAL الذي أنشأته الدالة do_pg_backup_stop().</td>
+<td>الخط الزمني ونطاق LSN أثناء إجراء النسخ الاحتياطي: <strong>Start-LSN</strong>: LSN الخاص بنقطة إعادة التنفيذ الناتجة عن CHECKPOINT عند استدعاء الدالة do_pg_backup_start(). <strong>End-LSN</strong>: LSN الخاص بسجل WAL الذي أنشأته الدالة do_pg_backup_stop().</td>
 </tr>
 <tr>
 <td>Manifest-Checksum</td>
@@ -254,7 +254,7 @@ restore_command = 'cp /mnt/server/archivedir/%f %p'
 recovery_target_time = &quot;2024-1-1 12:05 GMT&quot;
 </code></pre>
 <p>عند تشغيل PostgreSQL، يدخل وضع PITR إذا كان تجمّع قاعدة البيانات يحتوي على ملف <strong>backup_label</strong> وملف <strong>recovery.signal</strong> (أو recovery.conf في الإصدار 11 أو أقدم).</p>
-<p>** recovery.conf / recovery.signal</p>
+<p><strong>recovery.conf / recovery.signal</strong></p>
 <p>أزال الإصدار 12 (2019) ملف recovery.conf؛ وأصبحت جميع معلمات الاستعادة تُكتب الآن في postgresql.conf.</p>
 <p>لمعلومات مفصّلة، راجع <a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#RUNTIME-CONFIG-WAL-ARCHIVE-RECOVERY">التوثيق الرسمي</a>.</p>
 <p>في الإصدار 12 وما بعده، تتطلب استعادة خادم من نسخة احتياطية أساسية وجود ملف فارغ باسم <strong>recovery.signal</strong> في دليل تجمّع قاعدة البيانات.</p>
@@ -278,7 +278,7 @@ recovery_target_time = &quot;2024-1-1 12:05 GMT&quot;
 <li>عند اكتمال عملية الاستعادة، يُنشأ <strong>ملف تاريخ الخط الزمني</strong> (مثل 00000002.history) في الدليل الفرعي pg_wal. وإذا كانت ميزة الأرشفة مفعّلة، تُنشأ نسخة أيضًا في دليل الأرشيف. راجع القسم 10.3.2 للتفاصيل.</li>
 </ol>
 <p>تحتوي سجلات عمليتي الالتزام والإلغاء على طابع زمني يشير إلى وقت حدوث كل عملية (معرّف في <code>xl_xact_commit</code> و<code>xl_xact_abort</code>).</p>
-<p>** ** xl_xact_commit</p>
+<p><strong>xl_xact_commit</strong></p>
 <pre><code>/* Version 9.5 or later */
 typedef struct xl_xact_commit
 {
@@ -311,7 +311,7 @@ typedef struct xl_xact_commit
         /* ARRAY OF SHARED INVALIDATION MESSAGES FOLLOWS */
 } xl_xact_commit;
 </code></pre>
-<p>** ** xl_xact_abort</p>
+<p><strong>xl_xact_abort</strong></p>
 <pre><code>/* Version 9.5 or later */
 typedef struct xl_xact_abort
 {
@@ -340,7 +340,7 @@ typedef struct xl_xact_abort
 } xl_xact_abort;
 </code></pre>
 <p>لذلك، إذا ضُبط <a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIME">recovery_target_time</a>، يقرّر PostgreSQL ما إذا كان سيواصل الاستعادة كلما أعاد تنفيذ سجل التزام أو إلغاء. ويقارن PostgreSQL وقت الهدف بالطابع الزمني في السجل؛ فإذا تجاوز الطابع الزمني وقت الهدف، تنتهي عملية PITR.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>الدالة read_backup_label() معرّفة في <a href="https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xlog.c">xlog.c</a>. والبنيتان xl_xact_commit وxl_xact_abort معرّفتان في <a href="https://github.com/postgres/postgres/blob/master/src/include/access/xact.h">xact.h</a>.</p>
 <h1><bdi>10.3. timelineId and Timeline History File </bdi>(معرّف الخط الزمني وملف تاريخ الخط الزمني)</h1>
 <p>يستخدم PostgreSQL <strong>الخط الزمني</strong> (timeline) للتمييز بين تجمّع قاعدة البيانات الأصلي والتجمّعات المستعادة. وهو مفهوم محوري في PITR. ويصف هذا القسم عنصرين مرتبطين بالخط الزمني: معرّف الخط الزمني (timelineId) وملفات تاريخ الخط الزمني.</p>
@@ -387,7 +387,7 @@ typedef struct xl_xact_abort
 <p>يستند تجمّع قاعدة البيانات (معرّف الخط الزمني 2) إلى النسخة الاحتياطية الأساسية من معرّف الخط الزمني 1. وقد استُعيد إلى ما قبل ‘2024-1-1 12:05:00.861324+00’ بإعادة تنفيذ سجلات الأرشيف حتى LSN ‘0/A000198’.</p>
 </blockquote>
 <p>وبهذه الطريقة، يوفّر كل ملف تاريخ خط زمني سجلًا كاملًا لتجمّع قاعدة بيانات مستعاد بعينه. علاوة على ذلك، تستخدم عملية PITR نفسها هذا الملف. ويشرح القسم التالي التفاصيل.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>تغيّر تنسيق ملف تاريخ الخط الزمني في الإصدار 9.3 (2013).</p>
 <p>والتنسيقان معروضان أدناه:</p>
 <p>في الإصدار 9.3 وما بعده:</p>
@@ -524,7 +524,7 @@ INCREMENTAL.16551
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -532,8 +532,8 @@ INCREMENTAL.16551
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

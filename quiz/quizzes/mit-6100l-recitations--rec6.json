@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/recitations/rec6",
+  "title": "الجلسة التطبيقية 6: التشارك بالاسم والاستنساخ، وقوائم الفهم",
+  "questions": [
+    {
+      "id": "lrec6-string",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بعد word = \"the\" ثم word_copy = word ثم word += \" bird\"، ماذا يطبع print(word_copy)؟",
+      "options": [
+        "the bird",
+        "None",
+        "خطأ لأن السلاسل لا تُجمع",
+        "the"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المثال في الجلسة يطبع the، لأن السلاسل النصية غير قابلة للتغيير، فـ += يُنشئ سلسلة جديدة ويترك word_copy على قيمتها الأصلية."
+    },
+    {
+      "id": "lrec6-listcomp",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا ينتج [x for x in fruits if \"a\" in x] إذا كانت fruits = [\"apple\", \"banana\", \"cherry\", \"kiwi\", \"mango\"]؟",
+      "options": [
+        "['banana', 'kiwi', 'mango']",
+        "['apple', 'banana', 'mango']",
+        "['apple', 'banana', 'cherry']",
+        "['apple', 'mango']"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الشرط يبقي العناصر التي تحتوي الحرف a، وهي apple وbanana وmango، أما cherry وkiwi فلا تحتويانه، وهو نفس ناتج الحلقة العادية في المثال."
+    },
+    {
+      "id": "lrec6-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يطبع print(multiply(3)) مع def multiply(x, y=2)؟",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "خطأ لأن المعامل الثاني ناقص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المثال في الجلسة يعطي 6، لأن y يأخذ قيمته الافتراضية 2 حين لا يُمرَّر، بينما multiply(3, 4) يعطي 12."
+    },
+    {
+      "id": "lrec6-blackbox",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما خصيصة اختبار الصندوق الأسود؟",
+      "options": [
+        "لا يصلح إلا مع الدوال التي لا تُرجع قيمة",
+        "يُطبَّق بعد التسليم على شيفرة الطلاب جميعًا",
+        "يُصمَّم دون النظر في الشيفرة",
+        "يستخدم الشيفرة لتوجيه تصميم حالات الاختبار"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الجلسة تقول إن اختبار الصندوق الأسود «يُصمَّم دون النظر في الشيفرة»، ويتجنّب تحيّز المنفّذ، ويمكن إعادة استخدامه إن تغيّر التنفيذ، بخلاف الصندوق الزجاجي."
+    }
+  ],
+  "version": 1
+}

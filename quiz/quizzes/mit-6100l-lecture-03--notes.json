@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-03/notes",
+  "title": "المحاضرة 3: شرائح التكرار كاملة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "infinite-condition",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تستمر حلقة while إلى ما لا نهاية إذا لم يتغيّر متغير الشرط داخلها؟",
+      "options": [
+        "لأن الشرط يبقى True فلا تتوقف الحلقة",
+        "لأن بايثون تعيد تنفيذ الشرط مرة واحدة",
+        "لأن الكتلة تُنفَّذ قبل فحص الشرط",
+        "لأن متغير الشرط يُصفَّر تلقائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا لم يصبح <condition> مساويًا لـ False أبدًا، تستمر الحلقة إلى الأبد» وهذا ما تحذّر منه الشريحة."
+    },
+    {
+      "id": "count-x-lines",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "n = 4 ثم while n > 0: print('x') ثم n = n-1 داخل الحلقة. كم مرة تُطبع x؟",
+      "options": [
+        "5",
+        "لا نهائية",
+        "4",
+        "3"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«يُزال ارتباط n بالقيمة 4، ويُعاد ربطه بالتتابع بالقيم 3، ثم 2، ثم 1، ثم 0» فيُطبع x أربع مرات."
+    },
+    {
+      "id": "loop-variable-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوات الثلاث لإدارة loop variable في حلقة عدّ؟",
+      "options": [
+        "تعريفه عامًّا وفحصه مرة واحدة قبل الدخول",
+        "ضبطه قبل الحلقة وفحصه في الشرط وتغييره داخلها",
+        "تعريفه داخل الشرط وتغييره بعده وطباعته في كل دورة",
+        "ضبطه داخل الحلقة وفحصه بعدها ثم تصفيره"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الشريحة تعدّدها: «اضبط الـ loop variable (متغير الحلقة) خارج الـ while loop» ثم افحصه ثم زده داخلها."
+    },
+    {
+      "id": "factorial-tracker",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في مثال factorial، أي سطر يتتبّع حاصل الضرب المتراكم؟",
+      "options": [
+        "i += 1",
+        "print(f'{x} factorial is {factorial}')",
+        "while i <= x:",
+        "factorial *= i"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«factorial *= i» يضرب الحاصل الحالي في قيمة متغير الحلقة في كل دورة، بينما i += 1 يحرّك العدّاد."
+    }
+  ]
+}

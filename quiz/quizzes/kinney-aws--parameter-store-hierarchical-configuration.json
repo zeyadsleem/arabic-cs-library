@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تطلب فك تشفير قيمة `SecureString`؟",
       "options": [
-        "صراحةً عبر `--with-decryption`",
         "تلقائيًا دائمًا",
+        "صراحةً عبر `--with-decryption`",
         "بتغيير نوع المعامل",
         "بإعادة كتابة القيمة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يجب أن تطلب فك التشفير صراحةً عبر العلم `--with-decryption` (CLI)»"
     }

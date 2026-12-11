@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي خاصية تتجاوز الأخرى؟",
       "options": [
-        "`align-self` تتجاوز `align-items`",
         "`align-items` تتجاوز `align-self`",
         "لا تتجاوز أي منهما",
-        "`order` تتجاوزهما"
+        "`order` تتجاوزهما",
+        "`align-self` تتجاوز `align-items`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تتجاوز خاصية `align-self` قيمة `align-items` في الحاوية بالنسبة إلى عنصر flex محدّد.»"
     }

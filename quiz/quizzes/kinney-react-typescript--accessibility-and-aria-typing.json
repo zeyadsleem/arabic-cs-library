@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يمكنك ترميزه مباشرة في أنواعك؟",
       "options": [
-        "قيود ARIA",
         "أنماط CSS",
         "مسارات API",
+        "قيود ARIA",
         "إعدادات البناء"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يمكنك ترميز قيود ARIA (Accessible Rich Internet Applications) مباشرةً في أنواعك»"
     },

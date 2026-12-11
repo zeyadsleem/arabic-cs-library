@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الجديد الذي يُنشأ لتحويل المخططات إلى OpenAPI؟",
       "options": [
-        "`openapi.ts`",
         "`swagger.ts`",
         "`api.ts`",
+        "`openapi.ts`",
         "`zod.ts`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«أنشئ ملفًا جديدًا `openapi.ts` سيحوّل مخططات Zod لديك إلى صيغة OpenAPI:»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تُقدَّم مواصفة OpenAPI الخام؟",
       "options": [
-        "على المسار `/api-docs`",
         "على `/swagger`",
+        "على المسار `/api-docs`",
         "على `/openapi.yaml`",
         "على الجذر"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«import { extendZodWithOpenApi, generateSchema } from '@anatine/zod-openapi';\nimport { OpenAPIObject } from 'openapi3-ts/oas31';\nimport { z } from 'zod';\nimport * as schemas from './your-schemas'; // Import your Zod schemas\n\nextendZodWithOpenApi(z);»"
     }

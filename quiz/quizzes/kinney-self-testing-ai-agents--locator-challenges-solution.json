@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما المحدِّد الذي ينبغي أن تمدّ يدك إليه أولًا؟",
       "options": [
-        "`getByRole` مع مطابقة `name`",
         "محدِّد CSS",
         "محدِّد XPath",
+        "`getByRole` مع مطابقة `name`",
         "`locator('div')`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«أبسط حالة. `getByRole` مع مطابقة `name`. وهذا هو **locator (المحدِّد)** الذي ينبغي أن تمدّ يدك إليه أولًا، في كل مرة.»"
     }

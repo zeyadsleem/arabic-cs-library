@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/flowcontrol/p11",
+  "title": "switch بلا شرط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بماذا تعادل تعليمة switch بلا شرط؟",
+      "options": [
+        "switch true",
+        "switch false",
+        "switch 0",
+        "switch nil"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعليمة switch بلا شرط تعادل switch true."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تُستعمل هذه البنية؟",
+      "options": [
+        "لكتابة حلقات لا نهائية بلا شرط",
+        "لكتابة سلاسل طويلة من إذا وإلا",
+        "لتصريح المتغيرات في كتل مجمّعة",
+        "لتأجيل تنفيذ الدوال حتى العودة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يمكن أن تكون طريقة واضحة لكتابة سلاسل طويلة من «إذا، فإن، وإلا»."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط الذي تُقيَّم به كل حالة في switch بلا شرط؟",
+      "options": [
+        "عدد الحالات السابقة",
+        "ترتيب الحالة في القائمة",
+        "شرط الحالة نفسه",
+        "قيمة متغيّر خارجي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "كل حالة تحمل شرطها، فتُنفَّذ أول حالة يتحقّق شرطها من الأعلى إلى الأسفل."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل تحتاج switch بلا شرط إلى تعبير بعد الكلمة؟",
+      "options": [
+        "نعم، تعبير true صريح",
+        "نعم، تعبير منطقي دائمًا",
+        "نعم، متغيّر من النوع int",
+        "لا، تُكتب switch وحدها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصيغة switch بلا تعبير تعادل switch true، فلا حاجة إلى كتابة التعبير."
+    }
+  ]
+}

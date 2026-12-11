@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الدالة التي تولّد إعلان الوحدة في الشيفرة؟",
       "options": [
-        "`generateModuleDeclaration`",
         "`generateModule`",
+        "`generateModuleDeclaration`",
         "`declareModule`",
         "`writeModule`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«private generateModuleDeclaration»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تحذف مجموعة سجلات CloudWatch للدالة؟",
       "options": [
-        "`aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api`",
         "`aws lambda delete-function`",
+        "`aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api`",
         "`aws apigatewayv2 delete-api`",
         "`aws s3 rm --recursive`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api»"
     },

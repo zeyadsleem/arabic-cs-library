@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_computational_complexity/performance_evaluation",
+  "title": "Algorithm Efficiency Evaluation (تقييم كفاءة الخوارزمية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//two-dimensions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما البعدان اللذان تقيسهما كفاءة الخوارزمية؟",
+      "options": [
+        "الكفاءة الزمنية والكفاءة المكانية",
+        "عدد الأسطر وسهولة القراءة في الشيفرة",
+        "دقّة النتيجة وموثوقيتها في كل تشغيل",
+        "زمن التصريف وحجم الملف التنفيذي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "البعدان معلنان: «الكفاءة الزمنية: طول المدة التي تستغرقها الخوارزمية في التشغيل»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//hardware-noise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يصعب الاعتماد على الاختبار الفعلي وحده لمقارنة خوارزميتين؟",
+      "options": [
+        "لأن الخوارزميتين لا تستطيعان العمل على البيانات نفسها",
+        "لأن إعداد العتاد يؤثّر في الأداء فيختلف القياس",
+        "لأن القياس يحتاج إلى تعديل الشيفرة المصدرية للخوارزمية",
+        "لأن زمن التشغيل لا يمكن قياسه إلا في لغة برمجة واحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "العتاد عامل مشوّش: «فإعداد العتاد يؤثر في أداء الخوارزمية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//what-analysis-reflects",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يعكسه تحليل التعقيد؟",
+      "options": [
+        "القيمة الدقيقة لزمن التشغيل بالثواني على منصة معيّنة",
+        "عدد الدورات التي تحتاجها المعالجات المتعددة الأنوية",
+        "العلاقة بين موارد الزمن والمساحة وحجم بيانات الإدخال",
+        "مقدار الطاقة التي يستهلكها البرنامج أثناء تشغيله"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العلاقة بالحجم: «يستطيع تحليل التعقيد أن يعكس العلاقة بين موارد الزمن والمساحة اللازمة لتنفيذ الخوارزمية وحجم بيانات الإدخال»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/performance_evaluation//analysis-advantage",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المزية الأساسية لتحليل التعقيد على الاختبار الفعلي؟",
+      "options": [
+        "يعطي زمنًا مقيسًا بالنانوثانية لكل عملية حسابية",
+        "لا يحتاج إلى كتابة الشيفرة بل إلى وصف المسألة فقط",
+        "يقيس استهلاك الطاقة إلى جانب الزمن والذاكرة",
+        "مستقلّ عن بيئة الاختبار فتنطبق على كل المنصات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الاستقلال عن البيئة: «وهو مستقل عن بيئة الاختبار، وتنطبق نتائج التحليل على جميع منصات التشغيل»"
+    }
+  ]
+}

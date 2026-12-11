@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_searching/replace_linear_by_hashing",
+  "title": "Hash Optimization Strategy (استراتيجية التحسين بالتجزئة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_searching/replace_linear_by_hashing//brute-two-sum",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تكلفة الحلّ بالقوة الغاشمة لمسألة مجموع عددين؟",
+      "options": [
+        "زمن تربيعي ومساحة ثابتة",
+        "زمن خطّي ومساحة خطية، فيثقل عند التكرار",
+        "زمن لوغاريتمي ومساحة ثابتة في كل الحالات",
+        "زمن ثابت ومساحة تربيعية عند الإدخال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "التعداد المزدوج مكلف: «مما يجعلها مستهلكة للوقت للغاية عند المدخلات الكبيرة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/replace_linear_by_hashing//hash-mapping",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يخزّنه جدول التجزئة المساعد في حلّ مجموع عددين؟",
+      "options": [
+        "مجموع كل زوج من العناصر مع فهرسه",
+        "عناصر المصفوفة مفاتيح وفهارسها قيم",
+        "الفهارس مفاتيح والقيم نفسها مخزّنة",
+        "الهدف ناقص كل عنصر مع عدد تكراره"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المفاتيح والقيم: «فكّر في استخدام جدول تجزئة تكون مفاتيحه عناصر المصفوفة وقيمه فهارسها»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/replace_linear_by_hashing//complement-check",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يُفحص في كل تكرار أثناء الحلّ بالتجزئة؟",
+      "options": [
+        "هل يساوي العنصر الحالي العنصر الذي قبله",
+        "هل يتجاوز مجموع العنصرين حجم الذاكرة المتاحة",
+        "هل المتمّم target - nums[i] موجود في الجدول",
+        "هل يقع فهرس العنصر في النصف الأول من المصفوفة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "المتمّم هو المفتاح: «تحقق مما إذا كان العدد target - nums[i] موجوداً في جدول التجزئة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/replace_linear_by_hashing//space-tradeoff",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما المقايضة التي يقدّمها الحلّ القائم على التجزئة؟",
+      "options": [
+        "زمن ثابت مقابل حذف نصف عناصر المصفوفة",
+        "مساحة أقل مقابل زمن تربيعي في كل حالة",
+        "زمن لوغاريتمي مقابل ترتيب المصفوفة أولًا",
+        "زمن خطّي مقابل مساحة إضافية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "مساحة إضافية: «وبما أنه يلزم الاحتفاظ بجدول تجزئة إضافي، فإن التعقيد المكاني هو»"
+    }
+  ]
+}

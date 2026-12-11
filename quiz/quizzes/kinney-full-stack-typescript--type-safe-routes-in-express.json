@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُسجَّل المسارات المُعرَّفة في المصفوفة؟",
       "options": [
-        "بتكرار المصفوفة واستدعاء `app.get` لكل مسار",
         "يدويًا مسارًا مسارًا",
         "بـ`app.use` فقط",
-        "بملف إعداد"
+        "بملف إعداد",
+        "بتكرار المصفوفة واستدعاء `app.get` لكل مسار"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«userRoutes.forEach(({ path, handlers }) => {\n  app.get(path, …handlers);»"
     }

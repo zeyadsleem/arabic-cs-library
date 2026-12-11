@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا يُوصف ملف `tsconfig.json`؟",
       "options": [
-        "بمركز القيادة لـ TypeScript في مشروعك",
         "بملف تنسيق",
         "بملف اختبار",
+        "بمركز القيادة لـ TypeScript في مشروعك",
         "بملف نشر"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«فإن ملف `tsconfig.json` هو مركز القيادة لـ TypeScript في مشروعك.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من يترجم الشيفرة في مشروع React + Vite؟",
       "options": [
-        "Vite، ولهذا نستخدم `noEmit: true`",
         "TypeScript",
         "SWC",
-        "esbuild"
+        "esbuild",
+        "Vite، ولهذا نستخدم `noEmit: true`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«في مشروع React + Vite، لا يترجم TypeScript شيفرتك فعليًا — بل يتولّى ذلك Vite. وبدلًا من ذلك، يوفّر TypeScript فحص الأنواع فقط. ولهذا نستخدم `noEmit: true`.»"
     }

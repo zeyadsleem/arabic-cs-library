@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -101,7 +101,7 @@
 <li>(3) إذا تعطّل نظام التشغيل أو خادم PostgreSQL (مثلًا بسبب انقطاع التيار الكهربائي)، تُفقد كل البيانات المُدرَجة في الذاكرة.</li>
 </ul>
 <p>لذلك فإن قاعدة بيانات بلا WAL معرّضة لأعطال النظام.</p>
-<p>** معلومات تاريخية</p>
+<p><strong>معلومات تاريخية</strong></p>
 <p>قبل الإصدار 7.1، كان PostgreSQL ينفّذ كتابات متزامنة على القرص بإصدار استدعاء النظام sync كلما تغيّرت صفحة في الذاكرة.</p>
 <p>ومع أن ذلك كان يضمن المتانة، فقد أدى إلى أداء ضعيف لأوامر التعديل مثل INSERT وUPDATE وDELETE.</p>
 <h2 id="912-insertion-operations-and-database-recovery-عمليات-الإدراج-واستعادة-قاعدة-البيانات"><bdi>9.1.2. Insertion Operations and Database Recovery </bdi>(عمليات الإدراج واستعادة قاعدة البيانات)</h2>
@@ -109,12 +109,12 @@
 <p>يسجّل PostgreSQL جميع التعديلات كبيانات تاريخية في وسيط تخزين دائم. وتُعرف هذه البيانات التاريخية باسم سجلات <strong>XLOG</strong> أو <strong>بيانات WAL</strong>.</p>
 <p>تكتب عمليات التغيير، مثل الإدراج أو الحذف أو الالتزام، سجلات XLOG في <strong>مخزن WAL المؤقت</strong> في الذاكرة. وتُدفع هذه السجلات إلى <strong>ملف قطعة WAL</strong> (WAL segment file) على وسيط التخزين عند الالتزام بالمعاملة أو إلغائها. (تُوصف مُطلِقات أخرى لكتابة سجلات XLOG في القسم 9.5.) ويمثّل <strong>رقم تسلسل السجل (LSN)</strong> المعرّف الفريد والموقع المحدد لسجل XLOG داخل سجل المعاملات.</p>
 <p>عند التفكير في استعادة قاعدة البيانات، يتبادر إلى الذهن سؤال مباشر: من أين تبدأ الاستعادة بالضبط؟ الجواب هو <strong>نقطة إعادة التنفيذ</strong> (REDO point). ونقطة إعادة التنفيذ هي موقع سجل XLOG المكتوب في اللحظة التي بدأت فيها أحدث <strong>نقطة تفتيش</strong> (checkpoint). (تُوصف نقاط التفتيش في القسم 9.7.) ولا تنفصل عملية الاستعادة عن عملية نقطة التفتيش.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>نُفِّذت آلية WAL وعملية نقطة التفتيش في الوقت نفسه في الإصدار 7.1.</p>
 <p>يصف الشكل 9.2 والخطوات التالية إدراج صف باستخدام WAL.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql09-fig-9-02.webp" alt=""></p>
 <h4><bdi>Figure 9.2. Insertion operations with WAL. </bdi>(الشكل 9.2. عمليات الإدراج باستخدام WAL.)</h4>
-<p>** إشارات</p>
+<p><strong>إشارات</strong></p>
 <p>يوضّح «LSN الخاص بالجدول TABLE_A» قيمة 'pd_lsn' داخل ترويسة صفحة TABLE_A. ويُقصد بـ«LSN الخاص بالصفحة» الأمر نفسه.</p>
 <ul>
 <li>(1) تُجري <strong>عملية نقاط التفتيش</strong> (checkpointer) — وهي عملية خلفية — نقاط تفتيش دورية. وفي بداية نقطة التفتيش، تكتب <strong>سجل نقطة تفتيش</strong> يحتوي على أحدث نقطة إعادة تنفيذ إلى قطعة WAL.</li>
@@ -157,14 +157,14 @@
 <li>(3) تُعاد بعد ذلك تنفيذ الكتل غير الاحتياطية باستخدام قاعدة مقارنة LSN المعتادة.</li>
 </ul>
 <p>تضمن هذه الآلية استعادة قاعدة البيانات حتى إذا حدثت أخطاء في كتابة البيانات بسبب انهيار.</p>
-<p>** WAL والنسخ الاحتياطي والنسخ المتماثل</p>
+<p><strong>WAL والنسخ الاحتياطي والنسخ المتماثل</strong></p>
 <p>كما ذُكر أعلاه، يمنع WAL فقدان البيانات بسبب انهيار العمليات أو نظام التشغيل. ومع ذلك، تُفقد البيانات إذا حدث عطل في نظام الملفات أو في وسيط التخزين. ولمعالجة مثل هذه الأعطال، يوفّر PostgreSQL ميزتي <a href="/arabic-cs-library/book/postgres-internals/pgsql10/index">النسخ الاحتياطي المتصل</a> و<a href="/arabic-cs-library/book/postgres-internals/pgsql11/index">النسخ المتماثل</a>.</p>
 <ul>
 <li>تتيح النسخ الاحتياطية المتصلة المنتظمة استعادة قاعدة البيانات من أحدث نسخة احتياطية حتى بعد عطل وسيط التخزين. ومع ذلك، لا يمكن استعادة التغييرات التي أُجريت بعد آخر نسخة احتياطية باستخدام تلك النسخة وحدها. فمثلًا، حتى مع نسخة احتياطية يومية تُؤخذ عند الساعة 0:00، إذا حدث عطل في نظام الملفات عند الساعة 8:00، فستُفقد كل التغييرات من 0:00 حتى لحظة العطل.</li>
 <li>تخزّن ميزة النسخ المتماثل المتزامن جميع التغييرات في وسيط تخزين أو مضيف آخر في الوقت الحقيقي. وإذا حدث عطل في وسيط التخزين على الخادم الأساسي، يمكن استعادة البيانات من الخادم الاحتياطي.</li>
 </ul>
 <p>لمزيد من المعلومات، انظر الفصول <a href="/arabic-cs-library/book/postgres-internals/pgsql10/index">10</a> و<a href="/arabic-cs-library/book/postgres-internals/pgsql11/index">11</a> و<a href="/arabic-cs-library/book/postgres-internals/pgsql12/index">12</a> على الترتيب.</p>
-<p>** هل يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي؟</p>
+<p><strong>هل يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي؟</strong></p>
 <p>لا. لا يُغني النسخ المتماثل المتزامن عن النسخ الاحتياطي.</p>
 <p>يتطلب تشغيل نظام إدارة قواعد البيانات معالجة ليس فقط أعطال العتاد أو البرمجيات، بل أيضًا فقدان البيانات الناتج عن الخطأ البشري أو أخطاء البرمجيات.</p>
 <p>فمثلًا، إذا حُذفت بيانات حساسة عن طريق الخطأ، ينعكس الحذف فورًا على الخادم الاحتياطي. وبالمثل، إذا كُتبت بيانات خاطئة بسبب خطأ ما، ينتشر الخطأ فورًا عبر جميع خوادم النسخ المتماثل.</p>
@@ -172,17 +172,17 @@
 <h1><bdi>9.2. Transaction Log and WAL Segment Files </bdi>(سجل المعاملات وملفات قطع WAL)</h1>
 <p>منطقيًا، يكتب PostgreSQL سجلات XLOG في ملف افتراضي بمساحة عناوين من 8 بايتات (16 إكسابايت).</p>
 <p>سعة سجل المعاملات غير محدودة فعليًا. ومع أن مساحة عناوين من 8 بايتات هائلة، فإن إدارة ملف واحد بهذا الحجم مستحيلة. لذلك يقسّم PostgreSQL سجل المعاملات إلى ملفات أصغر، عادةً 16 ميغابايت لكل ملف. ويُعرف كل ملف باسم <strong>قطعة WAL</strong> (WAL segment). انظر الشكل 9.6.</p>
-<p>** حجم ملف قطعة WAL</p>
+<p><strong>حجم ملف قطعة WAL</strong></p>
 <p>في الإصدار 11 أو أحدث، يمكن ضبط حجم ملف قطعة WAL عبر خيار <a href="https://www.postgresql.org/docs/current/static/app-initdb.html">–wal-segsize</a> عند إنشاء تجمّع PostgreSQL باستخدام الأمر <code>initdb</code>.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql09-fig-9-06.webp" alt=""></p>
 <h4><bdi>Figure 9.6. Transaction log and WAL segment files </bdi>(الشكل 9.6. سجل المعاملات وملفات قطع WAL)</h4>
 <p>اسم ملف قطعة WAL عدد سداسي عشري من 24 خانة. وقاعدة التسمية كما يلي:</p>
-<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>WAL segment file name</mtext><mo>=</mo><mtext>timelineId</mtext><mo>+</mo><mo stretchy="false">(</mo><mtext>uint32</mtext><mo stretchy="false">)</mo><mfrac><mrow><mtext>LSN</mtext><mo>−</mo><mn>1</mn></mrow><mrow><mn>16</mn><mtext>M</mtext><mo>∗</mo><mn>256</mn></mrow></mfrac><mo>+</mo><mo stretchy="false">(</mo><mtext>uint32</mtext><mo stretchy="false">)</mo><mrow><mo fence="true">(</mo><mfrac><mrow><mtext>LSN</mtext><mo>−</mo><mn>1</mn></mrow><mrow><mn>16</mn><mtext>M</mtext></mrow></mfrac><mo fence="true">)</mo></mrow><mi mathvariant="normal">%</mi><mn>256</mn></mrow><annotation encoding="application/x-tex"> \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\text{LSN}-1}{16\text{M}*256} + ( \text{uint32})\left(\frac{\text{LSN}-1}{16\text{M}}\right) \% 256 </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">WAL segment file name</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">timelineId</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0463em;vertical-align:-0.686em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord">uint32</span></span><span class="mclose">)</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">16</span><span class="mord text"><span class="mord">M</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">256</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord">uint32</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">16</span><span class="mord text"><span class="mord">M</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">%256</span></span></span></span></span> ** timelineId</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>WAL segment file name</mtext><mo>=</mo><mtext>timelineId</mtext><mo>+</mo><mo stretchy="false">(</mo><mtext>uint32</mtext><mo stretchy="false">)</mo><mfrac><mrow><mtext>LSN</mtext><mo>−</mo><mn>1</mn></mrow><mrow><mn>16</mn><mtext>M</mtext><mo>∗</mo><mn>256</mn></mrow></mfrac><mo>+</mo><mo stretchy="false">(</mo><mtext>uint32</mtext><mo stretchy="false">)</mo><mrow><mo fence="true">(</mo><mfrac><mrow><mtext>LSN</mtext><mo>−</mo><mn>1</mn></mrow><mrow><mn>16</mn><mtext>M</mtext></mrow></mfrac><mo fence="true">)</mo></mrow><mi mathvariant="normal">%</mi><mn>256</mn></mrow><annotation encoding="application/x-tex"> \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\text{LSN}-1}{16\text{M}*256} + ( \text{uint32})\left(\frac{\text{LSN}-1}{16\text{M}}\right) \% 256 </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">WAL segment file name</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">timelineId</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0463em;vertical-align:-0.686em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord">uint32</span></span><span class="mclose">)</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">16</span><span class="mord text"><span class="mord">M</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">256</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord">uint32</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">16</span><span class="mord text"><span class="mord">M</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">LSN</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">%256</span></span></span></span></span> <strong>timelineId</strong></p>
 <p>يستخدم WAL في PostgreSQL مفهوم <strong>timelineId</strong> (عدد صحيح غير مُوقَّع من 4 بايتات) من أجل الاستعادة الزمنية (PITR)، وهو ما يُوصف في <a href="/arabic-cs-library/book/postgres-internals/pgsql10/index">الفصل 10</a>.</p>
 <p>ومع ذلك، يبقى timelineId ثابتًا عند 0x00000001 في هذا الفصل لتبسيط الأوصاف التالية.</p>
 <p>أول ملف قطعة WAL هو 000000010000000000000001. وعندما تمتلئ سجلات XLOG الملف الأول، يوفّر PostgreSQL الملف الثاني: 000000010000000000000002. وتُستخدم الملفات بترتيب تصاعدي. وبعد امتلاء 0000000100000000000000FF، يكون الملف الموفَّر هو 000000010000000100000000. وبهذه الطريقة يزداد العدد المكوّن من 8 خانات في الوسط بمقدار واحد كلما حُملت الخانتان الأخيرتان.</p>
 <p>وبالمثل، بعد امتلاء 0000000100000001000000FF، يوفّر PostgreSQL الملف 000000010000000200000000، وهكذا.</p>
-<p>** pg_xlogfile_name / pg_walfile_name</p>
+<p><strong>pg_xlogfile_name / pg_walfile_name</strong></p>
 <p>تحدّد الدالة المدمجة pg_xlogfile_name (في الإصدار 9.6 أو أقدم) أو pg_walfile_name (في الإصدار 10 أو أحدث) اسم ملف قطعة WAL الذي يحتوي على LSN محدَّد.</p>
 <p>وفيما يلي مثال:</p>
 <pre><code>testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, &quot;SELECT pg_walfile_name('1/00002D3E');&quot;
@@ -194,7 +194,7 @@
 <h1><bdi>9.3. Internal Layout of WAL Segment </bdi>(التخطيط الداخلي لقطعة WAL)</h1>
 <p>قطعة WAL ملف بحجم 16 ميغابايت افتراضيًا. وهي مقسّمة داخليًا إلى صفحات من 8192 بايت (8 كيلوبايت). وتحتوي الصفحة الأولى على ترويسة معرّفة بالبنية <code>XLogLongPageHeaderData</code>.</p>
 <p>في المقابل، تحتوي كل الصفحات التالية على معلومات صفحة معرّفة بالبنية <code>XLogPageHeaderData</code>. وبعد ترويسة الصفحة، تُكتب سجلات XLOG في كل صفحة بالتسلسل من البداية. انظر الشكل 9.7.</p>
-<p>** ** XLogLongPageHeaderData</p>
+<p><strong>XLogLongPageHeaderData</strong></p>
 <pre><code class="language-python">typedef XLogPageHeaderData *XLogPageHeader;
 
 /*
@@ -210,7 +210,7 @@ typedef struct XLogLongPageHeaderData
 	uint32		xlp_xlog_blcksz;	/* just <span class="hljs-keyword">as</span> a cross-check */
 } XLogLongPageHeaderData;
 </code></pre>
-<p>** ** XLogPageHeaderData</p>
+<p><strong>XLogPageHeaderData</strong></p>
 <pre><code class="language-python">/*
  * Each page of XLOG file has a header like this:
  */
@@ -258,9 +258,9 @@ typedef struct XLogPageHeaderData
    pg_crc32        xl_crc;       /* CRC for this record */
 } XLogRecord;
 </code></pre>
-<p>** جزء الترويسة من سجل XLOG في الإصدار 9.5 أو أحدث.</p>
+<p><strong>جزء الترويسة من سجل XLOG في الإصدار 9.5 أو أحدث.</strong></p>
 <p>في الإصدار 9.5 أو أحدث، حُذف المتغيّر xl_len من بنية XLogRecord لتحسين التنسيق وتقليل الحجم ببضعة بايتات.</p>
-<p>** ** XLogRecord</p>
+<p><strong>XLogRecord</strong></p>
 <pre><code>typedef struct XLogRecord
 {
         uint32          xl_tot_len;             /* total len of entire record */
@@ -316,7 +316,7 @@ typedef struct XLogPageHeaderData
 <li>في عبارة UPDATE، يُضبط xl_info على XLOG_HEAP_UPDATE. وتعيد الدالة heap_xlog_update() تنفيذ السجل أثناء الاستعادة.</li>
 <li>عند الالتزام بمعاملة، يُضبط xl_rmid وxl_info على RM_XACT وXLOG_XACT_COMMIT على الترتيب. وتعيد الدالة xact_redo_commit() تنفيذ هذا السجل أثناء الاستعادة.</li>
 </ul>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>بنية XLogRecord في الإصدار 9.4 أو أقدم معرّفة في <a href="https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/access/xlog.h">xlog.h</a>، وفي الإصدار 9.5 أو أحدث توجد في <a href="https://github.com/postgres/postgres/blob/master/src/include/access/xlogrecord.h">xlogrecord.h</a>.</p>
 <p>الدالتان heap_xlog_insert وheap_xlog_update معرّفتان في <a href="https://github.com/postgres/postgres/blob/master/src/backend/access/heap/heapam.c">heapam.c</a>؛ وxact_redo_commit معرّفة في <a href="https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xact.c">xact.c</a>.</p>
 <h2 id="942-data-portion-of-xlog-record-versions-94-or-earlier-جزء-البيانات-من-سجل-xlog-الإصدار-94-أو-أقدم"><bdi>9.4.2. Data Portion of XLOG Record (versions 9.4 or earlier) (جزء البيانات من سجل XLOG </bdi>(الإصدار 9.4 أو أقدم))</h2>
@@ -332,7 +332,7 @@ typedef struct XLogPageHeaderData
 <li>الصفحة كاملة، باستثناء مساحتها الحرة.</li>
 </ol>
 <p>تحتوي بنية <code>BkpBlock</code> على متغيّرات تحدّد الصفحة في تجمّع قاعدة البيانات (relfilenode، ورقم التفريعة (fork) للعلاقة، ورقم الكتلة). كما تخزّن موضع البداية وطول المساحة الحرة في الصفحة.</p>
-<p>** ** BkpBlock</p>
+<p><strong>BkpBlock</strong></p>
 <pre><code>typedef struct BkpBlock @ include/access/xlog_internal.h
 {
   RelFileNode node;        /* relation containing block */
@@ -352,7 +352,7 @@ typedef struct XLogPageHeaderData
 <li>الصف المُدرَج، بعد إزالة بضعة بايتات منه.</li>
 </ol>
 <p>تحتوي بنية <code>xl_heap_insert</code> على متغيّرات تحدّد الصف المُدرَج في تجمّع قاعدة البيانات (relfilenode الخاص بالجدول وTID الخاص بالصف) وعلى علامة ظهور الصف.</p>
-<p>** ** xl_heap_insert</p>
+<p><strong>xl_heap_insert</strong></p>
 <pre><code>typedef struct BlockIdData
 {
    uint16          bi_hi;
@@ -386,7 +386,7 @@ typedef struct xl_heap_insert
    bool            all_visible_cleared; /* PD_ALL_VISIBLE was cleared */
 } xl_heap_insert;
 </code></pre>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>يرد سبب إزالة بضعة بايتات من الصف المُدرَج في تعليق الشيفرة المصدرية لبنية xl_heap_header:</p>
 <blockquote>
 <p>لا نخزّن الجزء الثابت كاملًا (HeapTupleHeaderData) من الصف المُدرَج أو المُحدَّث في WAL؛ فيمكننا توفير بضعة بايتات بإعادة بناء الحقول المتاحة في مكان آخر من سجل WAL، أو التي لا حاجة أصلًا إلى إعادة بنائها.</p>
@@ -397,7 +397,7 @@ typedef struct xl_heap_insert
 <li>بنية XLogRecord (جزء الترويسة).</li>
 <li>بنية CheckPoint، التي تحتوي على معلومات نقطة التفتيش (انظر القسم 9.7 للتفاصيل).</li>
 </ol>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>بنية xl_heap_header (الإصدار 9.4 أو أقدم) معرّفة في <a href="https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/access/heapam_xlog.h">heapam_xlog.h</a>، بينما بنية CheckPoint معرّفة في <a href="https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/catalog/pg_control.h">pg_control.h</a>.</p>
 <h2 id="943-data-portion-of-xlog-record-versions-95-or-later-جزء-البيانات-من-سجل-xlog-الإصدار-95-أو-أحدث"><bdi>9.4.3. Data Portion of XLOG Record (versions 9.5 or later) (جزء البيانات من سجل XLOG </bdi>(الإصدار 9.5 أو أحدث))</h2>
 <p>في الإصدار 9.4 أو أقدم، لم يكن لسجلات XLOG تنسيق موحّد، إذ كان كل مدير موارد يعرّف تنسيقه الخاص. وقد جعل ذلك صيانة الشيفرة المصدرية وتنفيذ ميزات WAL جديدة يتزايد صعوبة.</p>
@@ -407,7 +407,7 @@ typedef struct xl_heap_insert
 <h4><bdi>Figure 9.9. Common XLOG record format. </bdi>(الشكل 9.9. التنسيق الموحّد لسجل XLOG.)</h4>
 <p>يحتوي جزء الترويسة على صفر أو أكثر من <code>XLogRecordBlockHeaders</code> وصفر أو واحد من <code>XLogRecordDataHeaderShort</code> (أو <code>XLogRecordDataHeaderLong</code>). ويجب أن يحتوي على واحد منها على الأقل.</p>
 <p>عندما يخزّن السجل صورة صفحة كاملة (FPI)، تتضمّن بنية XLogRecordBlockHeader البنية <code>XLogRecordBlockImageHeader</code>. كما تتضمّن البنية <code>XLogRecordBlockCompressHeader</code> إذا كانت الكتلة مضغوطة.</p>
-<p>** ** XLogRecordBlockHeader</p>
+<p><strong>XLogRecordBlockHeader</strong></p>
 <pre><code>/*
  * Header info for block data appended to an XLOG record.
  *
@@ -442,7 +442,7 @@ typedef struct XLogRecordBlockHeader
 #define BKPBLOCK_SAME_REL	0x80	/* RelFileLocator omitted, same as
 									 * previous */
 </code></pre>
-<p>** ** XLogRecordBlockImageHeader</p>
+<p><strong>XLogRecordBlockImageHeader</strong></p>
 <pre><code class="language-python">/*
  * Additional header information when a full-page image <span class="hljs-keyword">is</span> included
  * (i.e. when BKPBLOCK_HAS_IMAGE <span class="hljs-keyword">is</span> <span class="hljs-built_in">set</span>).
@@ -492,7 +492,7 @@ typedef struct XLogRecordBlockImageHeader
 	((info &amp; (BKPIMAGE_COMPRESS_PGLZ | BKPIMAGE_COMPRESS_LZ4 | \
 			  BKPIMAGE_COMPRESS_ZSTD)) != <span class="hljs-number">0</span>)
 </code></pre>
-<p>** ** XLogRecordBlockCompressHeader</p>
+<p><strong>XLogRecordBlockCompressHeader</strong></p>
 <pre><code>/*
  * Extra header information used when page image has &quot;hole&quot; and
  * is compressed.
@@ -502,7 +502,7 @@ typedef struct XLogRecordBlockCompressHeader
 	uint16		hole_length;	/* number of bytes in &quot;hole&quot; */
 } XLogRecordBlockCompressHeader;
 </code></pre>
-<p>** ** XLogRecordDataHeader</p>
+<p><strong>XLogRecordDataHeader</strong></p>
 <pre><code>/*
  * XLogRecordDataHeaderShort/Long are used for the &quot;main data&quot; portion of
  * the record. If the length of the data is less than 256 bytes, the short
@@ -529,7 +529,7 @@ typedef struct XLogRecordDataHeaderLong
 #define SizeOfXLogRecordDataHeaderLong (sizeof(uint8) + sizeof(uint32))
 </code></pre>
 <p>يتكوّن جزء البيانات من صفر أو أكثر من بيانات الكتل وصفر أو واحد من البيانات الرئيسية، وهما يقابلان XLogRecordBlockHeader (أو أكثر) وXLogRecordDataHeader على الترتيب.</p>
-<p>** ضغط WAL</p>
+<p><strong>ضغط WAL</strong></p>
 <p>في الإصدار 9.5 أو أحدث، يمكن ضغط صور الصفحات الكاملة داخل سجلات XLOG بطريقة LZ عبر ضبط “wal_compression = enable”. وفي هذه الحالة تُضاف بنية XLogRecordBlockCompressHeader.</p>
 <p>توفّر هذه الميزة ميزتين: تقليل كلفة الإدخال/الإخراج لكتابة السجلات، وكبح استهلاك ملفات قطع WAL.</p>
 <p>أما العيب فهو زيادة استهلاك موارد المعالج اللازمة للضغط.</p>
@@ -551,7 +551,7 @@ typedef struct XLogRecordDataHeaderLong
 <p>تحوي بنية XLogRecordDataHeaderShort طول بنية xl_heap_insert، التي تعمل كبيانات رئيسية للسجل.</p>
 <p>ويختلف محتوى قسم البيانات الرئيسية في سجل WAL الذي يحتوي على FPI وفقًا للعملية. فمثلًا، تضيف عبارة UPDATE بنى مثل xl_heap_lock أو xl_heap_update.</p>
 <p>وفي سياق الاستعادة الفيزيائية المعتمدة على WAL، تكون البيانات في قسم البيانات الرئيسية للكتلة الاحتياطية زائدة عن الحاجة وتبقى غير مستخدمة، لأن FPI نفسها توفّر الحالة الكاملة للصفحة.</p>
-<p>** النسخ المتماثل المنطقي</p>
+<p><strong>النسخ المتماثل المنطقي</strong></p>
 <p>عندما يُضبط <em>wal_level</em> على <strong>logical</strong>، يتغيّر السلوك: فتُلحق بيانات الصف الفعلية صراحةً بقسم البيانات الرئيسية، حتى إذا كانت FPI موجودة. انظر الشكل 9.11.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql09-fig-9-11.webp" alt=""></p>
 <h4><bdi>Figure 9.11. XLOG record with a Backup Block (wal_level = logical). </bdi>(الشكل 9.11. سجل XLOG يحتوي على كتلة احتياطية.)</h4>
@@ -569,7 +569,7 @@ typedef struct XLogRecordDataHeaderLong
 <p>تحتوي بنية XLogRecordBlockHeader على ثلاث قيم (relfilenode، ورقم التفريعة، ورقم الكتلة) لتحديد الكتلة الهدف، وعلى طول جزء بيانات الصف المُدرَج.</p>
 <p>وتحوي بنية XLogRecordDataHeaderShort طول بنية xl_heap_insert.</p>
 <p>وتحوي بنية xl_heap_insert قيمتين فقط: رقم إزاحة الصف داخل الكتلة وعلامة الظهور. وقد بُسِّطت هذه البنية لأن بنية XLogRecordBlockHeader تخزّن الآن معظم البيانات التي كانت تحتوي عليها xl_heap_insert سابقًا.</p>
-<p>** ** xl_heap_insert</p>
+<p><strong>xl_heap_insert</strong></p>
 <pre><code>typedef struct xl_heap_insert
 {
         OffsetNumber	offnum;            /* inserted tuple's offset */
@@ -584,7 +584,7 @@ typedef struct XLogRecordDataHeaderLong
 <li>بنية XLogRecordDataHeaderShort، التي تحوي طول البيانات الرئيسية.</li>
 <li>بنية CheckPoint (البيانات الرئيسية).</li>
 </ol>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>بنية xl_heap_header معرّفة في <a href="https://github.com/postgres/postgres/blob/master/src/include/access/htup.h">htup.h</a>، وبنية CheckPoint معرّفة في <a href="https://github.com/postgres/postgres/blob/master/src/include/catalog/pg_control.h">pg_control.h</a>.</p>
 <p>تنسيق XLOG الجديد مُحسَّن لكفاءة التحليل، على الرغم من كونه أكثر تعقيدًا على الإنسان. وبالإضافة إلى ذلك، أصبحت أنواع كثيرة من سجلات XLOG الآن أصغر حجمًا.</p>
 <p>يوضّح الشكلان 9.8 و9.10 أحجام البنى الرئيسية، ما يتيح حساب أحجام السجلات ومقارنتها<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>.</p>
@@ -880,7 +880,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 <li>توقف خادم PostgreSQL في الوضع <em>smart</em> أو <em>fast</em>.</li>
 <li>إصدار مستخدم فائق الأمر <a href="https://www.postgresql.org/docs/current/sql-checkpoint.html">CHECKPOINT</a> يدويًا.</li>
 </ol>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>في الإصدار 9.1 أو أقدم، وكما ذُكر في القسم 8.6، كانت عملية الكاتب الخلفي تنفّذ كلًا من نقاط التفتيش وكتابة الصفحات القذرة.</p>
 <p>تصف الأقسام الفرعية التالية مخطط نقاط التفتيش وملف <strong>pg_control</strong>، الذي يحتفظ بالبيانات الوصفية لنقطة التفتيش الحالية.</p>
 <p>محتويات القسم</p>
@@ -900,7 +900,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 <li>(4) <strong>كتابة سجل نقطة التفتيش</strong>: تكتب عملية نقاط التفتيش سجل XLOG لنقطة التفتيش هذه في مخزن WAL المؤقت. وتعرّف بنية <code>CheckPoint</code> جزء البيانات من هذا السجل، وتحتوي على متغيّرات مثل نقطة إعادة التنفيذ. ويسمى موضع كتابة سجل نقطة التفتيش <em>checkpoint</em>.</li>
 <li>(5) <strong>تحديث pg_control</strong>: تحدّث عملية نقاط التفتيش <strong>ملف pg_control</strong>. ويحتوي هذا الملف على معلومات أساسية، مثل موضع نقطة التفتيش.</li>
 </ul>
-<p>** ** struct CheckPoint</p>
+<p><strong>struct CheckPoint</strong></p>
 <pre><code class="language-python">typedef struct CheckPoint
 {
   XLogRecPtr      redo;           /* <span class="hljs-built_in">next</span> RecPtr available when we began to
@@ -951,7 +951,7 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 
 ... snip ...
 </code></pre>
-<p>** إزالة نقطة التفتيش السابقة في PostgreSQL 11</p>
+<p><strong>إزالة نقطة التفتيش السابقة في PostgreSQL 11</strong></p>
 <p>حتى الإصدار 10، كان PostgreSQL يحتفظ بقطع WAL تحتوي على آخر نقطتَي إعادة تنفيذ — «نقطة إعادة التنفيذ لأحدث نقطة تفتيش» و«نقطة إعادة التنفيذ لنقطة التفتيش السابقة». وكان ذلك احتياطًا في حال تعذّر قراءة أحدث نقطة إعادة تنفيذ.</p>
 <p>ومع ذلك، تخزّن الإصدارات 11 (2018) وما بعدها أحدث نقطة إعادة تنفيذ فقط لتوفير مساحة التخزين. ويعكس هذا التغيير تحسّن موثوقية التخزين.</p>
 <p>انظر <a href="https://www.postgresql.org/message-id/E1eC87v-0008E6-Ih%40gemulon.postgresql.org">هذا الموضوع</a> لمزيد من التفاصيل.</p>
@@ -1021,7 +1021,7 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 <p>وعند بدء نقطة تفتيش، يحتفظ PostgreSQL بملفات قطع WAL اللازمة أو يعيد تدويرها، ويحذف غير اللازمة منها.</p>
 <p>يوضّح الشكل 9.23 مثالًا محددًا.</p>
 <p>لنفترض وجود ستة ملفات قطع WAL قبل بدء نقطة تفتيش، وأن WAL_3 يحتوي على نقطة إعادة التنفيذ. وإذا قدّر PostgreSQL أن خمسة ملفات مطلوبة، يُعاد تسمية WAL_1 إلى WAL_7 لإعادة تدويره، ويُحذف WAL_2.</p>
-<p>** معلومات</p>
+<p><strong>معلومات</strong></p>
 <p>يمكن حذف الملفات الأقدم من الملف الذي يحتوي على نقطة إعادة التنفيذ لأن آلية الاستعادة الموصوفة في القسم 9.8 لا تحتاج إليها أبدًا.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql09-fig-9-23.webp" alt=""></p>
 <h4><bdi>Figure 9.23. Recycling and removing WAL segment files at a checkpoint. </bdi>(الشكل 9.23. إعادة تدوير ملفات قطع WAL وحذفها عند نقطة تفتيش.)</h4>
@@ -1045,10 +1045,10 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 <h4><bdi>Figure 9.26. Continuous archiving. </bdi>(الشكل 9.26. الأرشفة المستمرة.)</h4>
 <p>عند تبديل ملف قطعة WAL المسمى WAL_7، يُنسخ الملف إلى منطقة الأرشيف باسم Archive log 7.</p>
 <p>تقبل المعلمة archive_command أي أمر أو أداة يونكس. ويتيح ذلك استخدام <em>scp</em> أو أدوات نسخ احتياطي أخرى لنقل سجلات الأرشيف إلى مضيفات بعيدة، بدلًا من الاعتماد على أوامر النسخ البسيطة.</p>
-<p>** archive_library</p>
+<p><strong>archive_library</strong></p>
 <p>اعتمدت إصدارات PostgreSQL 14 وما قبلها على أوامر الصدفة للأرشفة المستمرة. ومع ذلك، قدّم الإصدار 15 ميزة مكتبة قابلة للتحميل لتمكين الأرشفة المستمرة عبر آليات قائمة على المكتبات.</p>
 <p>لمزيد من التفاصيل، راجع التوثيق الخاص بـ<a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-ARCHIVE-LIBRARY">archive_library</a> و<a href="https://www.postgresql.org/docs/current/basic-archive.html">basic_archive</a>.</p>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>لا ينظّف PostgreSQL سجلات الأرشيف تلقائيًا، لذا يجب على المسؤولين إدارة هذه الملفات. وبدون تدخّل، يتزايد عدد سجلات الأرشيف باستمرار.</p>
 <p>وتُعدّ أداة <a href="http://www.postgresql.org/docs/current/static/pgarchivecleanup.html">pg_archivecleanup</a> أداة مفيدة لإدارة ملفات سجل الأرشيف.</p>
 <p>وبالإضافة إلى ذلك، يمكن لأمر <em>find</em> حذف سجلات الأرشيف القديمة. فمثلًا، يحذف الأمر التالي السجلات الأقدم من ثلاثة أيام:</p>
@@ -1067,7 +1067,7 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1075,8 +1075,8 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أي لون يبدأ التدرّج في المثال؟",
       "options": [
-        "`from-blue-500`",
         "`from-purple-500`",
+        "`from-blue-500`",
         "`from-pink-500`",
         "`to-blue-500`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«class=\"bg-linear-to-r from-blue-500»"
     }

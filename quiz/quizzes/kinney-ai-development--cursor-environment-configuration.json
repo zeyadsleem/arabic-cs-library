@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الملف المستخدم لتهيئة بيئة Cursor السحابية؟",
       "options": [
-        "`.cursor/environment.json`",
         "`.cursor/rules`",
         "`package.json`",
+        "`.cursor/environment.json`",
         "`.env.example`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«استخدم `.cursor/environment.json` للتهيئة الخاصة بالسحابة.»"
     },

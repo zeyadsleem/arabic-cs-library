@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -122,7 +122,7 @@ for (i = 0; i &lt; 10; i++) {
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-tlbs-3.png" alt="الشكل 19.3"></p>
 <p><strong>الشكل 19.3:</strong> خوارزمية التحكّم في TLB (يعالجه نظام التشغيل)</p>
 <p>ثمّة سؤال يجب أن نجيب عنه: من يتولّى معالجة الإخفاق في TLB؟ جوابان ممكنان: العتاد، أو البرمجيات (نظام التشغيل). ففي الأيام الغابرة كانت للعتاد مجموعات تعليمات معقدة (تُسمّى أحيانًا CISC، أي حواسيب مجموعات التعليمات المعقدة)، ولم يكن من بنى العتاد يثق كثيرًا بهؤلاء الناس الماكرين في نظام التشغيل. ولذلك كان العتاد يتولّى إخفاق TLB بالكامل. وللقيام بذلك يجب أن يعرف العتاد بدقة أين تقع جداول الصفحات في الذاكرة (عبر سجل قاعدة جدول الصفحات، <strong>user (المستخدم)</strong> في السطر 11 من الشكل 19.1)، وأن يعرف صيغتها الدقيقة أيضًا؛ فعند الإخفاق كان العتاد «يمشي» على جدول الصفحات، فيجد مدخل جدول الصفحات الصحيح ويستخرج الترجمة المطلوبة، ويحدّث TLB بالترجمة، ويعيد محاولة تنفيذ التعليمة. ومن أمثلة المعماريات «الأقدم» التي لديها مخازن TLB يديرها العتاد معمارية إنتل x86، التي تستخدم جدول صفحات متعدد المستويات ثابتًا (انظر الفصل التالي للتفاصيل)؛ ويشير سجل CR3 إلى جدول الصفحات الحالي [I09].</p>
-<p>أما المعماريات الأحدث (مثل MIPS R10k [H93] أو SPARC v9 من صن [WG00]، وكلاهما من حواسيب RISC، أي مجموعات التعليمات المختزلة) فلديها ما يُعرف بـ TLB الذي يديره نظام التشغيل. فعند إخفاق في TLB يرفع العتاد ببساطة **exception (الاستثناء)**ً (السطر 11 في الشكل 19.3)، فيوقف تدفّق التعليمات الحالي، ويرفع مستوى الامتياز إلى وضع النواة، ويقفز إلى المعالج <strong>trap (الفخّ)</strong>. وكما قد تتوقّع، فإن <strong>trap handler (معالج الفخّ)</strong> هذا <strong>code (الشيفرة)</strong> داخل نظام التشغيل كُتبت لغرض معالجة إخفاقات TLB صراحةً. وحين يعمل، يبحث عن الترجمة في جدول الصفحات، ويستخدم تعليمات «مميّزة» خاصة لتحديث TLB، ثم يعود من الفخ؛ وعند هذه النقطة يعيد العتاد محاولة تنفيذ التعليمة (فينتج إصابة في TLB).</p>
+<p>أما المعماريات الأحدث (مثل MIPS R10k [H93] أو SPARC v9 من صن [WG00]، وكلاهما من حواسيب RISC، أي مجموعات التعليمات المختزلة) فلديها ما يُعرف بـ TLB الذي يديره نظام التشغيل. فعند إخفاق في TLB يرفع العتاد ببساطة <strong>exception (الاستثناء)</strong> ً (السطر 11 في الشكل 19.3)، فيوقف تدفّق التعليمات الحالي، ويرفع مستوى الامتياز إلى وضع النواة، ويقفز إلى المعالج <strong>trap (الفخّ)</strong>. وكما قد تتوقّع، فإن <strong>trap handler (معالج الفخّ)</strong> هذا <strong>code (الشيفرة)</strong> داخل نظام التشغيل كُتبت لغرض معالجة إخفاقات TLB صراحةً. وحين يعمل، يبحث عن الترجمة في جدول الصفحات، ويستخدم تعليمات «مميّزة» خاصة لتحديث TLB، ثم يعود من الفخ؛ وعند هذه النقطة يعيد العتاد محاولة تنفيذ التعليمة (فينتج إصابة في TLB).</p>
 <p>ولنناقش تفصيلين مهمين. أولًا، تحتاج تعليمة <strong>return-from-trap (العودة من الفخّ)</strong> إلى أن تكون مختلفة قليلًا عن العودة من الفخ التي رأيناها قبلًا عند خدمة استدعاء نظام. ففي الحالة الأخيرة ينبغي أن تستأنف العودة من الفخ التنفيذ عند التعليمة التالية للفخ الداخل إلى نظام التشغيل، تمامًا كما تعود العودة من استدعاء إجراء إلى التعليمة التي تلي الاستدعاء الإجراء مباشرة. أما في الحالة الأولى، أي عند العودة من فخّ معالجة إخفاق TLB، فيجب على العتاد أن يستأنف التنفيذ عند التعليمة التي تسبّبت في الفخ؛ وهذه الإعادة تجعل التعليمة تُنفّذ مرة أخرى، فتنتهي هذه المرة بإصابة في TLB. وهكذا يجب على العتاد، بحسب طريقة حدوث الفخ أو الاستثناء، أن يحفظ عدّاد برنامج مختلفًا عند الدخول إلى نظام التشغيل، ليستأنف على النحو الصحيح حين يحين ذلك.</p>
 <blockquote>
 <p><strong>Aside: RISC vs. CISC (استطراد: RISC مقابل CISC)</strong></p>
@@ -267,7 +267,7 @@ for (i = 0; i &lt; NUMPAGES * jump; i += jump)
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -275,8 +275,8 @@ for (i = 0; i &lt; NUMPAGES * jump; i += jump)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

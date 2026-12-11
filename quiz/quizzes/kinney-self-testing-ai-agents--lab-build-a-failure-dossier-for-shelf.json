@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يُكتب الملخّص بصيغة ماركداون؟",
       "options": [
-        "`playwright-report/dossier.md`",
         "`playwright-report/report.json`",
+        "`playwright-report/dossier.md`",
         "`playwright-report/html/`",
         "`test-results/`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«حين تُوصَّل البنية، يكتب Shelf الآثار تحت `playwright-report/test-results/`، وتقرير HTML إلى `playwright-report/html/`، وتقرير JSON إلى `playwright-report/report.json`»"
     }

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيهما يعمل قبل أن يرسم المتصفح؟",
       "options": [
-        "`useLayoutEffect`",
         "`useEffect`",
         "كلاهما",
-        "لا شيء منهما"
+        "لا شيء منهما",
+        "`useLayoutEffect`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أحدهما يعمل بعد تحديث DOM، والآخر يعمل بشكل متزامن قبل أن يرسم المتصفح»"
     }

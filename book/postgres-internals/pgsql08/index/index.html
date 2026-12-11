@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -138,7 +138,7 @@
 <h2 id="815-flushing-dirty-pages-إفراغ-الصفحات-المعدلة"><bdi>8.1.5. Flushing Dirty Pages </bdi>(إفراغ الصفحات المعدَّلة)</h2>
 <p>يجب في النهاية إفراغ الصفحات المعدَّلة إلى التخزين. غير أن مدير المخزن المؤقت يحتاج إلى مساعدة لتنفيذ هذه المهمة. وفي PostgreSQL، تتولّى عمليتان خلفيتان، هما <strong>كاتب نقاط التحقق (checkpointer)</strong> و<strong>الكاتب الخلفي (background writer)</strong>، هذه المهمة.</p>
 <p>ويصف القسم 8.6 كاتب نقاط التحقق والكاتب الخلفي.</p>
-<p>** الإدخال/الإخراج المباشر (Direct I/O)</p>
+<p><strong>الإدخال/الإخراج المباشر (Direct I/O)</strong></p>
 <p>لا تدعم إصدارات PostgreSQL 15 وما قبلها الإدخال/الإخراج المباشر. راجع <a href="http://www.postgresql.org/message-id/529E267F.4050700@agliodbs.com">هذا المقال</a> في قائمة pgsql-ML البريدية و<a href="http://lwn.net/Articles/580542/">هذا المقال</a>.</p>
 <p>وفي الإصدار 16، أُضيف الخيار <a href="https://www.postgresql.org/docs/current/runtime-config-developer.html#GUC-DEBUG-IO-DIRECT">debug_io_direct</a>. ويتيح هذا الخيار للمطوّرين تحسين استخدام الإدخال/الإخراج المباشر في PostgreSQL. وإذا مضى التطوير بنجاح، فسيدعم PostgreSQL الإدخال/الإخراج المباشر رسمياً في المستقبل القريب.</p>
 <h1><bdi>8.2. Buffer Manager Structure </bdi>(بنية مدير المخزن المؤقت)</h1>
@@ -238,11 +238,11 @@ typedef struct BufferDesc
 </ul>
 <h3 id="8222-operations-on-the-state-field-العمليات-على-الحقل-state"><bdi>8.2.2.2. Operations on the state field </bdi>(العمليات على الحقل state)</h3>
 <p>تحدّث عمليات CPU الذرّية هذه المتغيرات لضمان الكفاءة.</p>
-<p>** العمليات الذرّية</p>
+<p><strong>العمليات الذرّية</strong></p>
 <p>تُنفَّذ العملية الذرّية كوحدة واحدة غير قابلة للتجزئة ودون انقطاع. ويضمن ذلك الاتساق عندما تصل عمليات متعددة إلى القيمة نفسها بالتزامن دون أقفال صريحة.</p>
 <p>فمثلاً، لتغيير <em>usage_count</em>، يقنع النظام البتّات المعنية ويحدّث الحقل state بكامله (32 بت) دفعةً واحدة باستخدام عملية ذرّية. ويحسّن هذا النهج الأداء بتجنّب الحصول على قفل دوّار (spinlock) لهذه التحديثات.</p>
 <p>ومن الآن فصاعداً، يعبّر هذا التوثيق عن العمليات على هذه المتغيرات بصيغة مبسّطة. فمثلاً، يُعبَّر عن زيادة refcount بـ “refcount++”، على غرار متغير C عادي.</p>
-<p>** معلومات تاريخية</p>
+<p><strong>معلومات تاريخية</strong></p>
 <p>حتى الإصدار 9.5، كانت flags وusage_count وrefcount متغيرات منفصلة. وكانت العمليات تستخدم قفلاً دوّاراً لتجنّب التعارضات مع العمليات الأخرى.</p>
 <p>فمثلاً، في كل مرة كانت usage_count تزداد، كان النظام يحصل على قفل دوّار كما يلي:</p>
 <pre><code>LockBufHdr(bufferdesc); /* Acquire a spinlock */
@@ -269,7 +269,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <p>عند بدء تشغيل خادم PostgreSQL، تكون جميع واصفات المخازن ’فارغة’. وتشكّل هذه الواصفات قائمة مترابطة تُسمى <strong>القائمة الحرة (freelist)</strong> (الشكل 8.6).</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql08-fig-8-06.webp" alt=""></p>
 <h4><bdi>Figure 8.6. Buffer manager initial state. </bdi>(الشكل 8.6. الحالة الأولية لمدير المخزن المؤقت.)</h4>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>تختلف <strong>القائمة الحرة</strong> في PostgreSQL عن القوائم الحرة في Oracle.</p>
 <p>فالقائمة الحرة في PostgreSQL مجرّد قائمة مترابطة من واصفات المخازن الفارغة. وفي PostgreSQL، تؤدي <strong>خرائط المساحة الحرة (FSM)</strong>، الموضّحة في القسم 5.3.4، الغرض نفسه الذي تؤديه القوائم الحرة في Oracle.</p>
 <p>ويوضّح الشكل 8.7 كيفية تحميل الصفحة الأولى.</p>
@@ -288,7 +288,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <li>إسقاط قواعد بيانات.</li>
 <li>تنظيف جداول أو فهارس باستخدام الأمر VACUUM FULL.</li>
 </ol>
-<p>** لماذا تتكوّن القائمة الحرة من الواصفات الفارغة؟</p>
+<p><strong>لماذا تتكوّن القائمة الحرة من الواصفات الفارغة؟</strong></p>
 <p>تتيح القائمة الحرة الاسترجاع الفوري للواصف الأول. وهذه ممارسة شائعة في التخصيص الديناميكي لموارد الذاكرة. ولمزيد من المعلومات، راجع <a href="https://en.wikipedia.org/wiki/Free_list">هذا الشرح</a>.</p>
 <p>تحتوي طبقة واصفات المخازن على متغير صحيح غير سالب بعرض 32 بت هو <strong>nextVictimBuffer</strong>. ويُستخدم هذا المتغير في خوارزمية استبدال الصفحات الموضّحة في القسم 8.4.2.</p>
 <h2 id="824-buffer-pool-مجمع-المخازن"><bdi>8.2.4. Buffer Pool </bdi>(مجمّع المخازن)</h2>
@@ -296,7 +296,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <p>حجم خانة مجمّع المخازن 8 كيلوبايت، وهو يساوي حجم الصفحة. لذلك يمكن لكل خانة أن تخزّن صفحة كاملة.</p>
 <h1><bdi>8.3. Buffer Manager Locks </bdi>(أقفال مدير المخزن المؤقت)</h1>
 <p>يستخدم مدير المخزن المؤقت أقفالاً كثيرة لأغراض متنوعة. ويصف هذا القسم الأقفال اللازمة للشروح الواردة في الأقسام اللاحقة.</p>
-<p>** ملاحظة</p>
+<p><strong>ملاحظة</strong></p>
 <p>الأقفال الموصوفة في هذا القسم جزء من آلية مزامنة خاصة بمدير المخزن المؤقت. وهي <strong>لا</strong> تتعلق بأوامر SQL أو خيارات SQL.</p>
 <p>محتويات القسم</p>
 <ul>
@@ -309,7 +309,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <p>ويوضّح الشكل 8.8 أثر تقسيم BufMappingLock. فبإمكان عمليتين خلفيتين أن تحتفظا في الوقت نفسه بقسمين مختلفين من BufMappingLock في النمط الحصري لإدراج مدخلات بيانات جديدة. ولو كان BufMappingLock قفلاً واحداً على مستوى النظام بأكمله، لاضطرّت إحدى العمليتين إلى انتظار الأخرى حتى تنتهي.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql08-fig-8-08.webp" alt=""></p>
 <h4><bdi>Figure 8.8. Two processes simultaneously acquire the respective partitions of BufMappingLock in exclusive mode to insert new data entries. </bdi>(الشكل 8.8. عمليتان تحصلان في الوقت نفسه على قسمي BufMappingLock الخاصين بهما في النمط الحصري لإدراج مدخلات بيانات جديدة.)</h4>
-<p>** معلومات تاريخية</p>
+<p><strong>معلومات تاريخية</strong></p>
 <p>أُدخل BufMappingLock في الإصدار 8.1 (عام 2005). وحتى الإصدار 9.4 (عام 2014)، كان BufMappingLock يُقسَّم افتراضياً إلى 16 قسماً.</p>
 <p>قبل إدخال BufMappingLock، كان PostgreSQL يستخدم <a href="https://github.com/postgres/postgres/blob/REL8_0_STABLE/src/backend/storage/buffer/buf_init.c">BufMgrLock</a>. وكان لا بدّ من الحصول على هذا القفل العملاق كلما وُصل إلى المخزن المؤقت المشترك، ما أدّى إلى تزامن ضعيف.</p>
 <h2 id="832-contentlock-قفل-المحتوى-contentlock"><bdi>8.3.2. content_lock </bdi>(قفل المحتوى content_lock)</h2>
@@ -382,7 +382,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 </code></pre>
 <p>عند قراءة صفحة واحدة، يستدعي PostgreSQL الدالة <code>ReadBuffer()</code>، التي تستدعي بالتتابع <code>StartReadBuffer()</code> و<code>PinBufferForBlock()</code> و<code>BufferAlloc()</code>.</p>
 <p>وتنفّذ الدالة BufferAlloc() داخلياً العمليات على واصف المخزن (الخطوات (1) إلى (5)).</p>
-<p>** الإصدار 16 وما قبله</p>
+<p><strong>الإصدار 16 وما قبله</strong></p>
 <p>قبل إدخال AIO، كانت الدالة ReadBuffer() أبسط، كما هو موضّح فيما يلي:</p>
 <pre><code>ReadBuffer()
 
@@ -462,7 +462,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 
     return bufDesc;
 </code></pre>
-<p>** الإصدار 16 وما قبله</p>
+<p><strong>الإصدار 16 وما قبله</strong></p>
 <pre><code>ReadBuffer()
 
     BufferAlloc()
@@ -569,7 +569,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 </ol>
 <p>ويحرّر PostgreSQL المخزن المؤقت الحلقي فور انتهاء استخدامه.</p>
 <p>وفائدة المخزن المؤقت الحلقي واضحة. فإذا قرأت عملية خلفية جدولاً كبيراً دون مخزن مؤقت حلقي، فقد تُخرج العملية جميع الصفحات من مجمّع المخازن، ما يقلّل نسبة إصابة الذاكرة المؤقتة. ويمنع المخزن المؤقت الحلقي ذلك بتوفير منطقة مؤقتة مخصّصة للجداول الكبيرة.</p>
-<p>** لماذا يكون الحجم الافتراضي للمخزن المؤقت الحلقي في القراءة بالجملة ومعالجة التفريغ 256 كيلوبايت؟</p>
+<p><strong>لماذا يكون الحجم الافتراضي للمخزن المؤقت الحلقي في القراءة بالجملة ومعالجة التفريغ 256 كيلوبايت؟</strong></p>
 <p>يشرح ملف <a href="https://github.com/postgres/postgres/blob/master/src/backend/storage/buffer/README">README</a> في دليل الشيفرة المصدرية لمدير المخزن المؤقت السبب:</p>
 <blockquote>
 <p>تُستخدم حلقة بحجم 256 كيلوبايت في المسوح التسلسلية. وهذا الحجم صغير بما يكفي ليتّسع في ذاكرة L2 المؤقتة، ما يجعل نقل الصفحات من ذاكرة نظام التشغيل المؤقتة إلى ذاكرة المخازن المؤقتة المشتركة فعّالاً. وغالباً ما يكفي حجم أقل من ذلك، لكن يجب أن تكون الحلقة كبيرة بما يكفي لاستيعاب جميع الصفحات المثبَّتة بالتزامن أثناء المسح. (مقتطف)</p>
@@ -599,7 +599,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <li>8.5.3. المفهوم الأساسي للمسح التسلسلي غير المتزامن</li>
 <li>8.5.4. التنفيذ الفعلي للمسح التسلسلي غير المتزامن</li>
 </ul>
-<p>** تقييم نتائج قياس أداء AIO</p>
+<p><strong>تقييم نتائج قياس أداء AIO</strong></p>
 <p>يُبرز عدد كبير من اختبارات الأداء والمقالات تحسينات الأداء التي حقّقها AIO بعد إدخاله في PostgreSQL.</p>
 <p>غير أن تنفيذ AIO في PostgreSQL يحسّن أساساً قراءات الكتل التسلسلية للمسوح التسلسلية والعمليات المشابهة؛ ولا يُستخدم في مسوح الفهارس. وتكون فائدته أكبر عندما يكون مجمّع المخازن بارداً. ومع ارتفاع حرارة مجمّع المخازن وزيادة نسبة إصابة الذاكرة المؤقتة، تتضاءل الفائدة تدريجياً.</p>
 <p>لذلك قد تبالغ نتائج قياس الأداء المحصَّلة في ظروف الذاكرة المؤقتة الباردة فقط في تقدير الأثر الفعلي لـ AIO بدرجة كبيرة.</p>
@@ -658,7 +658,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <li>تنفّذ عمال io_worker الخلفيون طلبات الإدخال/الإخراج باستخدام نداءات نظام القراءة المتزامنة التقليدية. ومع أن عمالاً متعددين قد يعالجون الطلبات بالتزامن، فإن التوازي وقابلية التوسّع الممكنين أقل عموماً من io_uring.</li>
 <li>يتطلّب تنفيذ الطلبات تنسيقاً بين العمليات الخلفية وعمليات io_worker عبر طوابير الذاكرة المشتركة وإيقاظ العمليات. ونتيجة لذلك، تنشأ كلف إضافية للاتصال والجدولة.</li>
 </ul>
-<p>** عدد عمال الإدخال/الإخراج</p>
+<p><strong>عدد عمال الإدخال/الإخراج</strong></p>
 <p>في الإصدار 18، كان عدد عمال الإدخال/الإخراج ثابتاً عند القيمة المحدّدة بمعامل <a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-IO-WORKERS">io_workers</a>.</p>
 <p>وابتداءً من الإصدار 19، يمكن ضبط عدد عمال الإدخال/الإخراج ديناميكياً عبر المعاملات التالية: <a href="https://www.postgresql.org/docs/19/runtime-config-resource.html#GUC-IO-MIN-WORKERS">io_min_workers</a> و<a href="https://www.postgresql.org/docs/19/runtime-config-resource.html#GUC-IO-MAX-WORKERS">io_max_workers</a> و<a href="https://www.postgresql.org/docs/19/runtime-config-resource.html#GUC-IO-WORKER-IDLE-TIMEOUT">io_worker_idle_timeout</a> و<a href="https://www.postgresql.org/docs/19/runtime-config-resource.html#GUC-IO-WORKER-LAUNCH-INTERVAL">io_worker_launch_interval</a>.</p>
 <h2 id="853-basic-concept-of-asynchronous-sequential-scan-المفهوم-الأساسي-للمسح-التسلسلي-غير-المتزامن"><bdi>8.5.3. Basic Concept of Asynchronous Sequential Scan </bdi>(المفهوم الأساسي للمسح التسلسلي غير المتزامن)</h2>
@@ -680,7 +680,7 @@ UnlockBufHdr(bufferdesc); /* Release the spinlock */
 <li>معالجة صفحات الجدول الهدف بالتتابع من البداية. والقراءة المسبقة لعدد معيّن من الكتل بشكل غير متزامن مقدماً.</li>
 </ul>
 <p>ويتتبّع مدير المخزن المؤقت هذه الكتل المقروءة مسبقاً ويديرها باستخدام بنية بيانات مخصّصة تُسمى بنية <code>ReadStream</code>.</p>
-<p>** ** ReadStream</p>
+<p><strong>ReadStream</strong></p>
 <pre><code>typedef struct InProgressIO
 {
     int16       buffer_index;
@@ -780,7 +780,7 @@ struct ReadStream
 <h4><bdi>Figure 8.20. Dequeue operation in the actual implementation and its simplified representation. </bdi>(الشكل 8.20. عملية الإخراج من الطابور في التنفيذ الفعلي وتمثيلها المبسّط.)</h4>
 <p>وكما هو موضّح في الشكل 8.20 [1]، عند إخراج معرّف المخزن في الرأس من الطابور، يتقدّم <em>oldest_buffer_index</em> خانة واحدة إلى اليمين. وينخفض وفقاً لذلك العدد الإجمالي للمخازن المتبقية التي يتتبّعها <em>pinned_buffers</em>.</p>
 <p>وفي تمثيل stream_buffers (الشكل 8.20 [2])، تُمثَّل عملية الإخراج هذه بحذف العنصر الأيسر من القائمة.</p>
-<p>** تحديد حجم الطابور</p>
+<p><strong>تحديد حجم الطابور</strong></p>
 <p>تحسب الدالة <a href="https://github.com/postgres/postgres/blob/cdae794af31b3e9cfc323fc654292d86fa746f77/src/backend/storage/aio/read_stream.c#L759">read_stream_begin_impl()</a> قيمة queue_size بناءً على معاملات تهيئة مثل <a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-EFFECTIVE-IO-CONCURRENCY">effective_io_concurrency</a> و<a href="https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-IO-COMBINE-LIMIT">io_combine_limit</a>.</p>
 <p>ويبدأ حساب queue_size بالقيمة العظمى التالية:</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right" columnspacing=""><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mtext>queue_size</mtext><mo>=</mo><mo stretchy="false">(</mo><mtext>effective_io_concurrency</mtext><mo>+</mo><mn>2</mn><mo stretchy="false">)</mo><mo>×</mo><mfrac><mtext>io_combine_limit</mtext><mtext>BLCKSZ</mtext></mfrac><mo>+</mo><mn>1</mn></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex"> \begin{align*} \text{queue\_size} = (\text{effective\_io\_concurrency} + 2) \times \frac{\text{io\_combine\_limit}}{\text{BLCKSZ}} + 1 \end{align*} </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.0804em;vertical-align:-0.7902em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.2902em;"><span style="top:-3.2902em;"><span class="pstrut" style="height:3.3944em;"></span><span class="mord"><span class="mord text"><span class="mord">queue_size</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord">effective_io_concurrency</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3944em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">BLCKSZ</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.7em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">io_combine_limit</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7902em;"><span></span></span></span></span></span></span></span></span></span></span></span>
@@ -878,7 +878,7 @@ WaitReadBuffers(stream_buffers)
 <li><strong>معالجة blockNum = <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> و<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n+2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> و<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n+3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>:</strong> هذه المخازن صالحة بالفعل (وُضعت علامتها بواسطة استدعاء WaitReadBuffers() السابق)، لذلك تواصل المعالجة دون وقت انتظار إضافي.</li>
 <li><strong>نهاية الجولة - stream_buffers فارغ:</strong> يُدرج read_ahead() الكتل من <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n+4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> إلى <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n+7</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span>، ويرسل prepare_and_submit() طلب القراءة غير المتزامن التالي.</li>
 </ol>
-<p>** المقارنة مع المسح التسلسلي المتزامن (الإصدار 16 وما قبله)</p>
+<p><strong>المقارنة مع المسح التسلسلي المتزامن (الإصدار 16 وما قبله)</strong></p>
 <p>قبل إدخال AIO، كان PostgreSQL ينفّذ المسوح التسلسلية بطريقة متزامنة ومتسلسلة صارمة، كما هو موضّح في الشكل 8.22.</p>
 <p><img src="/arabic-cs-library/images/postgres-internals/pgsql08-fig-8-22.webp" alt=""></p>
 <h4><bdi>Figure 8.22. Sequence diagram of a traditional synchronous sequential scan. </bdi>(الشكل 8.22. مخطط تسلسلي لمسح تسلسلي متزامن تقليدي.)</h4>
@@ -957,7 +957,7 @@ WaitReadBuffers(stream_buffers)
 <p>يخفّف الكاتب الخلفي حمل الإدخال/الإخراج المكثّف المصاحب لنقاط التحقق. وتُفرّغ هذه العملية الصفحات المعدَّلة باستمرار وتدريجياً مع أقل تأثير ممكن على نشاط قاعدة البيانات ككل.</p>
 <p>وبشكل افتراضي، يستيقظ الكاتب الخلفي كل 200 ملّي ثانية (وفق <a href="http://www.postgresql.org/docs/current/static/runtime-config-resource.html#GUC-BGWRITER-DELAY">bgwriter_delay</a>) ويُفرّغ بحدّ أقصى <a href="http://www.postgresql.org/docs/current/static/runtime-config-resource.html#GUC-BGWRITER-LRU-MAXPAGES">bgwriter_lru_maxpages</a> (القيمة الافتراضية 100 صفحة).</p>
 <p>ويتمثّل فرق رئيسي عن كاتب نقاط التحقق في اختيار الصفحات الهدف. فبينما يكتب كاتب نقاط التحقق جميع الصفحات المعدَّلة، يستهدف الكاتب الخلفي أساساً الصفحات التي يكون usage_count فيها 0. وتقلّل هذه الاستراتيجية حمل الكتابة بإبقاء الصفحات كثيرة الاستخدام، أو «الساخنة»، (تلك التي لها usage_count مرتفع) في الذاكرة، ما يقلّل احتمال تكرار عمليات الإدخال/الإخراج.</p>
-<p>** لماذا فُصل كاتب نقاط التحقق عن الكاتب الخلفي؟</p>
+<p><strong>لماذا فُصل كاتب نقاط التحقق عن الكاتب الخلفي؟</strong></p>
 <p>في الإصدار 9.1 وما قبله، كان الكاتب الخلفي ينفّذ معالجة نقاط التحقق بانتظام.</p>
 <p>وفي الإصدار 9.2 (عام 2012)، فُصلت عملية كاتب نقاط التحقق عن عملية الكاتب الخلفي. ويشرح الاقتراح المعنون «<a href="https://www.postgresql.org/message-id/CA%2BU5nMLv2ah-HNHaQ%3D2rxhp_hDJ9jcf-LL2kW3sE4msfnUw9gA%40mail.gmail.com">Separating bgwriter and checkpointer</a>» سبب ذلك. وفيما يلي مقتطفات ذات صلة:</p>
 <blockquote>
@@ -969,7 +969,7 @@ WaitReadBuffers(stream_buffers)
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -977,8 +977,8 @@ WaitReadBuffers(stream_buffers)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

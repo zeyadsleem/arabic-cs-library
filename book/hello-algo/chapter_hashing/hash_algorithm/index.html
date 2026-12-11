@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -126,7 +126,7 @@
     <span class="hljs-keyword">return</span> <span class="hljs-built_in">hash</span> % modulus
 </code></pre>
 </div>
-يمكننا ملاحظة أن الخطوة الأخيرة في كل خوارزمية تجزئة هي أخذ باقي قسمة النتيجة على العدد الأولي الكبير $1000000007$، بما يضمن بقاء قيمة التجزئة ضمن نطاق مناسب. وهذا يطرح سؤالاً طبيعياً: لِمَ التأكيد على استخدام مقياس أولي، وما عيوب استخدام مقياس مركب؟
+<p>يمكننا ملاحظة أن الخطوة الأخيرة في كل خوارزمية تجزئة هي أخذ باقي قسمة النتيجة على العدد الأولي الكبير <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000000007</mn></mrow><annotation encoding="application/x-tex">1000000007</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1000000007</span></span></span></span>، بما يضمن بقاء قيمة التجزئة ضمن نطاق مناسب. وهذا يطرح سؤالاً طبيعياً: لِمَ التأكيد على استخدام مقياس أولي، وما عيوب استخدام مقياس مركب؟</p>
 <p>باختصار: <strong>استخدام عدد أولي كبير كمقياس يساعد على تعظيم انتظام قيم التجزئة</strong>. ولأن العدد الأولي لا يشارك أعداداً أخرى في عوامل مشتركة، فإنه يقلل الأنماط الدورية التي تُدخلها عملية باقي القسمة، وبذلك يخفف تصادمات التجزئة.</p>
 <p>على سبيل المثال، لنفترض أننا اخترنا العدد المركب <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span> كمقياس، وهو يقبل القسمة على <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>، فستُعيَّن جميع المفاتيح <code>key</code> القابلة للقسمة على <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> إلى قيم التجزئة <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> و<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> و<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn></mrow><annotation encoding="application/x-tex">6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span>.</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mtext>modulus</mtext></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>9</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mtext>key</mtext></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mo stretchy="false">{</mo><mn>0</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>9</mn><mo separator="true">,</mo><mn>12</mn><mo separator="true">,</mo><mn>15</mn><mo separator="true">,</mo><mn>18</mn><mo separator="true">,</mo><mn>21</mn><mo separator="true">,</mo><mn>24</mn><mo separator="true">,</mo><mn>27</mn><mo separator="true">,</mo><mn>30</mn><mo separator="true">,</mo><mn>33</mn><mo separator="true">,</mo><mo>…</mo><mtext> </mtext><mo stretchy="false">}</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mtext>hash</mtext></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mo stretchy="false">{</mo><mn>0</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mo>…</mo><mtext> </mtext><mo stretchy="false">}</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">
@@ -242,16 +242,16 @@ hash_obj = <span class="hljs-built_in">hash</span>(obj)
 <span class="hljs-comment"># Hash value of ListNode object at 0x1058fd810 is 274267521</span>
 </code></pre>
 </div>
-في كثير من لغات البرمجة، **لا يمكن إلا للكائنات غير القابلة للتغيير أن تكون `key` في جدول تجزئة**. فإذا استخدمنا قائمة (مصفوفة ديناميكية) كـ`key`، فعند تغيّر محتوى القائمة تتغير قيمة تجزئتها أيضاً، ولن نستطيع بعد ذلك العثور على `value` الأصلي في جدول التجزئة.
+<p>في كثير من لغات البرمجة، <strong>لا يمكن إلا للكائنات غير القابلة للتغيير أن تكون <code>key</code> في جدول تجزئة</strong>. فإذا استخدمنا قائمة (مصفوفة ديناميكية) كـ<code>key</code>، فعند تغيّر محتوى القائمة تتغير قيمة تجزئتها أيضاً، ولن نستطيع بعد ذلك العثور على <code>value</code> الأصلي في جدول التجزئة.</p>
 <p>وعلى الرغم من أن متغيّرات الأعضاء للكائن المخصص (مثل عقدة قائمة مترابطة) قابلة للتغيير، فإنها قابلة للتجزئة. <strong>وهذا لأن قيمة تجزئة الكائن تُولَّد عادةً استناداً إلى عنوانه في الذاكرة</strong>، وحتى إذا تغيّر محتوى الكائن، يبقى عنوان الذاكرة نفسه، فتبقى قيمة التجزئة دون تغيير.</p>
 <p>ربما لاحظت أن قيم التجزئة المطبوعة في وحدات تحكم مختلفة تختلف. <strong>وهذا لأن مفسّر Python يضيف ملحاً عشوائياً إلى دالة تجزئة السلاسل النصية في كل مرة يبدأ فيها</strong>. وهذا الأسلوب يمنع هجمات HashDoS بفعالية ويعزز أمان خوارزمية التجزئة.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hello-algo/chapter_hashing/hash_collision"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Hash Collision (تصادم التجزئة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hello-algo/chapter_hashing/summary"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Summary (ملخص)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/hello-algo-chapter_hashing--hash_algorithm.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hello-algo/chapter_hashing/hash_collision"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Hash Collision (تصادم التجزئة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hello-algo/chapter_hashing/summary"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Summary (ملخص)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -259,8 +259,8 @@ hash_obj = <span class="hljs-built_in">hash</span>(obj)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

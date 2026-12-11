@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يُستورد في المثال؟",
       "options": [
-        "`reducer` و`add` و`remove` و`toggle`",
         "`useReducer` فقط",
         "`createStore`",
-        "`configureStore`"
+        "`configureStore`",
+        "`reducer` و`add` و`remove` و`toggle`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«import reducer»"
     },

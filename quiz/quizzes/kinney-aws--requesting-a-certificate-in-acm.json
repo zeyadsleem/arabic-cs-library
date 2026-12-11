@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يجب أن تُنشأ شهادات CloudFront دائمًا؟",
       "options": [
-        "في `us-east-1`",
         "في `us-west-2`",
         "في منطقة التوزيع",
-        "في أي منطقة"
+        "في أي منطقة",
+        "في `us-east-1`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أنشئ دائمًا شهادات CloudFront في `us-east-1`.»"
     },

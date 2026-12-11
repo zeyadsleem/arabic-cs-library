@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دليل رسمي يُذكر؟",
       "options": [
-        "Mock browser APIs",
         "Network mocking",
+        "Mock browser APIs",
         "Test isolation",
         "Trace viewer"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«دليل رسمي هو [Mock browser APIs](https://playwright.dev/docs/mock-browser-apis)، والفكرة الكبرى فيه بسيطة للغاية: إن كان Playwright يمنحك أصلًا **knob (المقبض)** من الدرجة الأولى»"
     }

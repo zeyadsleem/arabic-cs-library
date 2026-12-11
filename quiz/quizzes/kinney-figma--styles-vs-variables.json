@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّهما يمكن بناؤه فوق الآخر؟",
       "options": [
-        "styles فوق variables لا العكس",
         "variables فوق styles",
         "كلاهما فوق الآخر",
+        "styles فوق variables لا العكس",
         "لا يمكن بناء أحدهما فوق الآخر"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«**يمكن بناء styles فوق variables، لكن لا يمكن بناء variables فوق styles.**»"
     },

@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/others",
+  "title": "متفرقات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "report-bug",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُبلّغ عن خطأ كما تذكر الصفحة؟",
+      "options": [
+        "بمنشور على المدونة أو X يذكر الخطأ",
+        "بإنشاء Issue تشرح فيه الخطأ أو تقترح ميزة",
+        "بإرسال بريد إلى فريق Hono على عنوان الدعم",
+        "بفتح طلب سحب يصلح الخطأ قبل الإبلاغ عنه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "قائمة المساهمة تبدأ بـ «أنشئ Issue - اقترح ميزة جديدة. أبلِغ عن خطأ»، ثم طلب السحب لإصلاح خطأ أو خطأ مطبعي."
+    },
+    {
+      "id": "typo-fix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الطريق الذي تذكره الصفحة لإصلاح خطأ مطبعي أو إعادة هيكلة الكود؟",
+      "options": [
+        "تعليق على Issue قائم يطلب التغيير من الفريق",
+        "فرع في مستودع خاص يُشارَك مع المصرفين",
+        "إضافة وسيطة خارجية تُصلح السلوك دون تعديل النواة",
+        "طلب سحب (Pull Request) يصلح الخطأ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«طلب سحب (Pull Request) - أصلِح خطأً أو خطأً مطبعياً. أعد هيكلة الكود»، وهو غير إنشاء Issue الذي يُخصَّص للاقتراح والإبلاغ."
+    },
+    {
+      "id": "sponsor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يمكن رعاية مؤلفي Hono؟",
+      "options": [
+        "عبر GitHub Sponsors",
+        "عبر حساب الرعاية في Open Collective",
+        "بالتبرع عبر صفحة npm للحزمة",
+        "بشراء دعم تجاري من Cloudflare"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك رعاية مؤلفي Hono عبر برنامج الرعاية في GitHub»، وتسمّي الصفحة @yusukebe و@usualoma ضمن GitHub Sponsors."
+    },
+    {
+      "id": "repo-links",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مستودع Hono الذي تذكره الصفحة؟",
+      "options": [
+        "github.com/yusukebe/hono",
+        "github.com/honojs/hono-server",
+        "github.com/honojs",
+        "github.com/hono-framework/hono"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قائمة الموارد تذكر «مستودع GitHub: https://github.com/honojs» مع سجل npm على npmjs.com/package/hono وJSR على jsr.io/@hono/hono."
+    }
+  ]
+}

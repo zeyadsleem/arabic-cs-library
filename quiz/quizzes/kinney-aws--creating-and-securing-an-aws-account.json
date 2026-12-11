@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما توصية 2026 للحساب الإنتاجي بدل مفاتيح وصول طويلة الأجل؟",
       "options": [
-        "تمكين IAM Identity Center واستخدام `aws configure sso`",
         "إنشاء مستخدمي IAM بمفاتيح",
+        "تمكين IAM Identity Center واستخدام `aws configure sso`",
         "تعطيل MFA",
         "استخدام حساب جذر واحد"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«فتوصية 2026 هي تمكين **IAM Identity Center** واستخدام `aws configure sso` لتسجيل الدخول عبر جلسة SSO قصيرة الأجل بدلًا من إنشاء IAM users بـ access keys طويلة الأجل.»"
     },

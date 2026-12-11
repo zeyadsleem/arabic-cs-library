@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا ينشئ أمر Prisma التمهيدي؟",
       "options": [
-        "مجلد `prisma/` فيه `schema.prisma`",
         "قاعدة بيانات SQLite",
+        "مجلد `prisma/` فيه `schema.prisma`",
         "ملف `.env`",
         "مجلد `migrations/`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ينشئ هذا مجلد `prisma/` يحتوي على ملف `schema.prisma`.»"
     },

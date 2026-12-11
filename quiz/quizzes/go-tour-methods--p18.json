@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p18",
+  "title": "تمرين: أنواع التمثيل النصي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يُطلب في التمرين؟",
+      "options": [
+        "جعل IPAddr ينفّذ fmt.Stringer",
+        "جعل IPAddr بنية جديدة كليًّا",
+        "حذف IPAddr من الملف المصدري",
+        "تحويل IPAddr إلى خريطة مفاتيح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "اجعل النوع IPAddr ينفّذ fmt.Stringer لطباعة العنوان على هيئة أربعة أعداد تفصل بينها نقاط."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينبغي أن يُطبَع IPAddr{1, 2, 3, 4}؟",
+      "options": [
+        "1-2-3-4",
+        "1.2.3.4",
+        "1,2,3,4",
+        "[1 2 3 4]"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "على سبيل المثال ينبغي أن تُطبَع IPAddr{1, 2, 3, 4} على هيئة 1.2.3.4."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التابع المطلوب لتلبية Stringer؟",
+      "options": [
+        "Error() string في الواجهة",
+        "Read([]byte) في الواجهة",
+        "String() string",
+        "At(x, y int) في الواجهة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "واجهة fmt.Stringer تتطلّب تابع String() string، وهو الذي يعطي الصيغة المطلوبة."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تفصل بين الأعداد؟",
+      "options": [
+        "بفاصلة",
+        "بشرطة",
+        "بمسافة",
+        "بنقطة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصيغة المطلوبة تفصل بين الأعداد الأربعة بنقاط، كما في 1.2.3.4."
+    }
+  ]
+}

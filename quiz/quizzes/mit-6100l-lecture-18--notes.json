@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-18/notes",
+  "title": "المحاضرة 18: المزيد من دوال الأصناف في Python (More Python Class Methods)",
+  "questions": [
+    {
+      "id": "l18n-str",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "متى تستدعي Python دالة __str__؟",
+      "options": [
+        "عند مقارنة كائنَين بعلامة المساواة",
+        "عند حذف الكائن من الذاكرة بجمع القمامة",
+        "عند استخدام print على كائن الصنف",
+        "عند إنشاء نسخة جديدة من الصنف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الشريحة تقول «تستدعي Python دالة __str__ عند استخدامها مع print على كائن صنفك»، وأنت تقرّر ماذا تُرجع."
+    },
+    {
+      "id": "l18n-equiv",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي استدعاء يكافئ print(a * b) بحسب الشريحة 32؟",
+      "options": [
+        "print(a.mul(b)) بالاسم المجرّد دون شرطتين",
+        "print(a.__mul__(b))",
+        "print(a.__str__(b)) من داخل الصنف نفسه",
+        "print(__mul__(a, b)) بلا إشارة إلى الصنف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الشريحة تعدّد ثلاث صيغ متكافئة تمامًا: print(a * b) وprint(a.__mul__(b)) وprint(Fraction.__mul__(a, b))."
+    },
+    {
+      "id": "l18n-type-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُطبع من print(type(Coordinate)) في الشريحة 24؟",
+      "options": [
+        "<type 'type'>",
+        "<class __main__.Coordinate> كما في طباعة الكائن نفسه",
+        "<class 'type'> بصيغة بايثون 3 الحديثة للأنواع",
+        "<type 'class'> لأن الصنف نوع من نوع الفئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الشريحة تعرض print(type(Coordinate)) فتكون النتيجة <type 'type'>، بينما print(Coordinate) يعطي <class __main__.Coordinate>."
+    },
+    {
+      "id": "l18n-reduce-int",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يظهر نوع ar هو int في الشريحة 38؟",
+      "options": [
+        "لأن الكسر 4/1 يُبسَّط تلقائيًا إلى عدد صحيح في بايثون",
+        "لأن int() داخل reduce تُحوّل الكائن كله إلى عدد صحيح",
+        "لأن print تُخفي نوع الكائن الحقيقي عند الطباعة",
+        "لأن reduce تُرجع self.num في فرع المقام 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "دالة reduce تُرجع self.num حين يكون المقام 1، فيكون الناتج عددًا صحيحًا لا كائن Fraction، ولهذا اختلف نوع ar عن نوع br."
+    }
+  ],
+  "version": 1
+}

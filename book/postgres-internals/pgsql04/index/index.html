@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -136,7 +136,7 @@
 <li>(5-3) <strong>الاسترداد والتحويل:</strong> تستقبل النتائج من الخادم البعيد. وفي هذه المرحلة، يحوّل mysql_fdw البيانات إلى صيغة يقرأها PostgreSQL.</li>
 </ul>
 <p>وعلى جميع إضافات FDW تنفيذ ميزة تحويل لضمان توافق البيانات البعيدة مع منفِّذ PostgreSQL.</p>
-<p>** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>mysql&gt; SELECT command_type,argument FROM mysql.general_log;
 +--------------+-----------------------------------------------------------------------+
 | command_type | argument                                                              |
@@ -159,7 +159,7 @@
 <li>(5-7) <strong>إغلاق المؤشر:</strong> يُغلق المؤشر بعد استرداد جميع الصفوف المطلوبة.</li>
 <li>(5-8) <strong>الالتزام:</strong> تُلتزم المعاملة البعيدة.</li>
 </ul>
-<p>** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR SELECT id, data FROM public.tbl_a WHERE ((id &lt; 10))
 LOG:  bind &lt;unnamed&gt;: DECLARE c1 CURSOR FOR SELECT id, data FROM public.tbl_a WHERE ((id &lt; 10))
@@ -168,7 +168,7 @@ LOG:  statement: FETCH 100 FROM c1
 LOG:  statement: CLOSE c1
 LOG:  statement: COMMIT TRANSACTION
 </code></pre>
-<p>** مستوى العزل الافتراضي للمعاملة البعيدة.</p>
+<p><strong>مستوى العزل الافتراضي للمعاملة البعيدة.</strong></p>
 <p>يشرح <a href="https://www.postgresql.org/docs/current/postgres-fdw.html#POSTGRES-FDW-TRANSACTION-MANAGEMENT">التوثيق الرسمي</a> سبب كون REPEATABLE READ هو مستوى العزل الافتراضي للمعاملة البعيدة.</p>
 <h1><bdi>4.2. How the Postgres_fdw Extension Performs </bdi>(كيفية عمل إضافة Postgres_fdw)</h1>
 <p>إضافة postgres_fdw وحدة متخصصة تصونها رسميًا مجموعة تطوير PostgreSQL العالمية. وشيفرتها المصدرية مدمجة مباشرةً في شجرة الشيفرة المصدرية لـ PostgreSQL.</p>
@@ -313,7 +313,7 @@ localdb<span class="hljs-operator">=</span># <span class="hljs-keyword">UPDATE</
 <p>(5-7) <strong>إغلاق المؤشر (c2):</strong> يُغلق المؤشر c2.</p>
 <p>(5-8) <strong>الالتزام:</strong> تُلتزم المعاملة البعيدة.</p>
 <p>بعد استقبال الصفوف، يفرز المنفِّذ البيانات من كل من tbl_a وtbl_b ثم يُكمل عملية الربط بالدمج باستخدام النتائج المفروزة.</p>
-<p>** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR
       SELECT id, data FROM public.tbl_a WHERE ((id &lt; 200))
@@ -377,7 +377,7 @@ LOG:  statement: COMMIT TRANSACTION
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> r1.id, r1.data, r2.id, r2.data <span class="hljs-keyword">FROM</span> (public.tbl_a r1 <span class="hljs-keyword">INNER</span> <span class="hljs-keyword">JOIN</span> public.tbl_b r2
   <span class="hljs-keyword">ON</span> (((r1.id <span class="hljs-operator">=</span> r2.id)) <span class="hljs-keyword">AND</span> ((r1.id <span class="hljs-operator">&lt;</span> <span class="hljs-number">200</span>))))
 </code></pre>
-<p>(5-2) <strong>استرداد النتائج:</strong> تُستقبل النتائج المربوطة من الخادم البعيد. (5-3) <strong>إغلاق المؤشر (c1):</strong> يُغلق المؤشر c1. (5-4) <strong>الالتزام:</strong> تُلتزم المعاملة البعيدة. ** ** السجل الفعلي للخادم البعيد</p>
+<p>(5-2) <strong>استرداد النتائج:</strong> تُستقبل النتائج المربوطة من الخادم البعيد. (5-3) <strong>إغلاق المؤشر (c1):</strong> يُغلق المؤشر c1. (5-4) <strong>الالتزام:</strong> تُلتزم المعاملة البعيدة. <strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  statement: EXPLAIN SELECT id, data FROM public.tbl_a WHERE ((id &lt; 200))
 LOG:  statement: EXPLAIN SELECT id, data FROM public.tbl_b
@@ -421,7 +421,7 @@ LOG:  statement: COMMIT TRANSACTION
 <p><strong>السطر 6:</strong> يرسل المنفِّذ الاستعلام التالي إلى الخادم البعيد ويسترد النتائج:</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> id, data <span class="hljs-keyword">FROM</span> public.tbl_a <span class="hljs-keyword">WHERE</span> ((id <span class="hljs-operator">&lt;</span> <span class="hljs-number">200</span>))
 </code></pre>
-<p><strong>السطر 4:</strong> ينفّذ المنفِّذ عملية الفرز على الصفوف المستردة من tbl_a محليًا. ** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السطر 4:</strong> ينفّذ المنفِّذ عملية الفرز على الصفوف المستردة من tbl_a محليًا. <strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR
       SELECT id, data FROM public.tbl_a WHERE ((id &lt; 200))
@@ -451,7 +451,7 @@ LOG:  statement: COMMIT TRANSACTION
 <p><strong>السطر 4:</strong> يرسل المنفِّذ استعلامًا يحتوي على عبارة ORDER BY إلى الخادم البعيد. والنتائج المستردة مفروزة بالفعل، ما يغني عن الفرز المحلي:</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> id, data <span class="hljs-keyword">FROM</span> public.tbl_a <span class="hljs-keyword">WHERE</span> ((id <span class="hljs-operator">&lt;</span> <span class="hljs-number">200</span>)) <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> id <span class="hljs-keyword">ASC</span> <span class="hljs-keyword">NULLS LAST</span>
 </code></pre>
-<p>** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR
 	   SELECT id, data FROM public.tbl_a WHERE ((id &lt; 200)) ORDER BY id ASC NULLS LAST
@@ -485,7 +485,7 @@ LOG:  statement: COMMIT TRANSACTION
 <p><strong>السطر 5:</strong> يسترد المنفِّذ جميع الصفوف الهدف من الخادم البعيد بإرسال الاستعلام التالي:</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> id, data <span class="hljs-keyword">FROM</span> public.tbl_a <span class="hljs-keyword">WHERE</span> ((id <span class="hljs-operator">&lt;</span> <span class="hljs-number">200</span>))
 </code></pre>
-<p><strong>السطر 4:</strong> يحسب المنفِّذ متوسط الصفوف المستردة على الخادم المحلي. ** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السطر 4:</strong> يحسب المنفِّذ متوسط الصفوف المستردة على الخادم المحلي. <strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR
       SELECT data FROM public.tbl_a WHERE ((id &lt; 200))
@@ -518,7 +518,7 @@ LOG:  statement: COMMIT TRANSACTION
 <p><strong>السطر 4:</strong> يرسل المنفِّذ استعلامًا يحتوي على الدالة AVG() إلى الخادم البعيد ويسترد النتيجة النهائية فقط.</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">avg</span>(data) <span class="hljs-keyword">FROM</span> public.tbl_a <span class="hljs-keyword">WHERE</span> ((id <span class="hljs-operator">&lt;</span> <span class="hljs-number">200</span>))
 </code></pre>
-<p>** ** السجل الفعلي للخادم البعيد</p>
+<p><strong>السجل الفعلي للخادم البعيد</strong></p>
 <pre><code>LOG:  statement: START TRANSACTION ISOLATION LEVEL REPEATABLE READ
 LOG:  parse &lt;unnamed&gt;: DECLARE c1 CURSOR FOR
 	   SELECT avg(data) FROM public.tbl_a WHERE ((id &lt; 200))
@@ -531,7 +531,7 @@ LOG:  statement: CLOSE c1
 LOG:  statement: COMMIT TRANSACTION
 </code></pre>
 <p>وهذه العملية أكثر كفاءة بكثير لأن الخادم البعيد يُجري الحساب ويرسل صفًا واحدًا فقط كنتيجة، ما يقلّل حركة الشبكة إلى الحد الأدنى.</p>
-<p>** الدفع للأسفل (Push-Down)</p>
+<p><strong>الدفع للأسفل (Push-Down)</strong></p>
 <p><strong>الدفع للأسفل</strong> هو عملية تفويض مهام، مثل التجميع أو الفرز، إلى الخادم البعيد.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/postgres-internals/pgsql03/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Query Processing (معالجة الاستعلامات)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/postgres-internals/pgsql05/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Concurrency Control (التحكّم بالتزامن)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
@@ -539,7 +539,7 @@ LOG:  statement: COMMIT TRANSACTION
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -547,8 +547,8 @@ LOG:  statement: COMMIT TRANSACTION
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

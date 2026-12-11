@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "أيّ الأوامر تشكّل لغة تعديل البيانات (DML)؟",
       "options": [
-        "`insert` و`delete` و`update`",
         "`select` و`where` و`order by`",
         "`create index` و`drop index`",
-        "`commit` و`rollback`"
+        "`commit` و`rollback`",
+        "`insert` و`delete` و`update`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«وتشكّل الأوامر الخاصة بذلك — `insert` و`delete` و`update` — ما يُسمى **data manipulation language (لغة تعديل البيانات، DML)»"
     },

@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BXoDj7LR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CNlRbUEE.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CSVk2Lyi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B16TUu4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B5YAAO3R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/70SiWPZa.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C1u2ailn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DFy1KmM0.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.CrAXH1Nq.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B48p07fO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -115,7 +115,7 @@ release(&amp;lk);
       <span class="hljs-built_in">list</span> = l;
    }
 </code></pre>
-<p>** <img src="/arabic-cs-library/images/xv6/lock-1-race.webp" alt="" id="fig:race"></p>
+<p><img src="/arabic-cs-library/images/xv6/lock-1-race.webp" alt="" id="fig:race"></p>
 <p><strong>الشكل 7.2: مثال على تسابق</strong></p>
 <p>هذا التنفيذ صحيح إذا نُفّذ منفردًا. أمّا الشيفرة فليست صحيحة إذا نُفّذت أكثر من نسخةٍ منها تزامنيًا. فإن نفّذت معالجتان <code>push</code> في الوقت نفسه، فقد تنفّذ كلتاهما السطر 15 كما هو موضّح في الشكل <a href="#fig:smp">7.1</a>، قبل أن تنفّذ أيّهما السطر 16، مما ينتج عنه نتيجة خاطئة كما يوضّحه الشكل <a href="#fig:race">7.2</a>. سيكون هناك عندئذٍ عنصران في القائمة قيمة <code>next</code> فيهما هي القيمة السابقة نفسها لـ<code>list</code>. وحين يحدث إسنادان إلى <code>list</code> في السطر 16، فسيطغى الثاني على الأول؛ وسيضيع العنصر الذي أتمّ الإسناد الأول.</p>
 <p>إنّ التحديث الضائع في السطر 16 مثالٌ على <em>حالة التسابق (race)</em>. وحالة التسابق وضعٌ يُنال فيه موضع ذاكرة تزامنيًا، ويكون أحد الوصولين فيه كتابةً على الأقلّ. وكثيرًا ما تكون حالة التسابق علامةً على علة: إمّا تحديث ضائع (إذا كانت عمليات الوصول كتابات) أو قراءة بنية بياناتٍ لم تكتمل تحديثاتها. وتعتمد نتيجة حالة التسابق على الشيفرة الآلية التي يُنشئها المصرّف، وعلى توقيت المعالجتين المعنيتين، وعلى كيفية ترتيب نظام الذاكرة لعملياتهما، وكلّ ذلك قد يجعل الأخطاء الناجمة عن التسابق صعبة الإعادة والتنقيح. فمثلًا، قد تُغيّر إضافة عبارات الطباعة أثناء تنقيح <code>push</code> توقيت التنفيذ بما يكفي لإخفاء التسابق.</p>
@@ -136,7 +136,6 @@ release(&amp;lk);
      release(&amp;listlock);
    }
 </code></pre>
-<p>**</p>
 <p>ويُسمّى تتابع التعليمات الواقع بين <code>acquire</code> و<code>release</code> غالبًا <em>القسم الحرج (critical section)</em>. ويُقال إنّ القفل يحمي <code>list</code>.</p>
 <p>وحين نقول إنّ قفلًا يحمي بيانات، فإنّنا نعني في الحقيقة أنّ القفل يحمي مجموعةً من الثوابت التي تنطبق على البيانات. والثوابت خصائص بنى البيانات التي تُصان على مرّ العمليات. وعادةً ما يعتمد السلوك الصحيح لعمليّةٍ ما على تحقّق الثوابت عند بدء العمليّة. وقد تخالف العمليّة الثوابت مؤقتًا، لكنّها ينبغي أن تُعيد ترسيخها قبل أن تتم. فمثلًا، في حالة القائمة المترابطة، الثابت هو أنّ <code>list</code> تشير إلى أوّل عنصرٍ في القائمة، وأنّ حقل <code>next</code> في كلّ عنصرٍ يشير إلى العنصر التالي. وتنفيذ <code>push</code> يخالف هذا الثابت مؤقتًا: في السطر 17، تشير <code>l</code> إلى عنصر القائمة التالي، لكنّ <code>list</code> لا تشير إلى <code>l</code> بعد (ويُعاد ترسيخ الثابت في السطر 18). وحدث التسابق الذي فحصناه أعلاه لأنّ معالجةً ثانيةً نفّذت شيفرةً تعتمد على ثوابت القائمة في حين كانت مخالَفةً (مؤقتًا). والاستخدام السليم للقفل يضمن أنّ معالجةً واحدةً فقط في كل مرة تستطيع العمل على بنية البيانات داخل القسم الحرج، فلا تنفّذ أيّ معالجة عمليّةً على بنية البيانات حين لا تصدق ثوابتها.</p>
 <p>ويمكنك النظر إلى القفل بوصفه <em>مُسلسِلًا</em> للأقسام الحرجة المتزامنة بحيث تعمل قسمًا بعد آخر، فتصان بذلك الثوابت (على افتراض أنّ الأقسام الحرجة صحيحةٌ منفردةً). ويمكنك أيضًا النظر إلى الأقسام الحرجة التي يحرسها القفل نفسه بوصفها ذرّيةً نسبةً إلى بعضها، فيرى كلٌّ منها المجموعة الكاملة من تغييرات الأقسام الحرجة السابقة فقط، ولا يرى أبدًا تحديثاتٍ لم تكتمل.</p>
@@ -156,7 +155,6 @@ release(&amp;lk);
      }
    }
 </code></pre>
-<p>**</p>
 <p>للأسف، لا يضمن هذا التنفيذ استبعادًا متبادلًا في وجه التزامن. فقد تصل معالجتان إلى السطر 25 في الوقت نفسه، وترى أنّ <code>lk-&gt;locked</code> صفر، ثم تحوزان القفل معًا بتنفيذ السطر 26. وعند تلك النقطة، تحوز القفل معالجتان مختلفتان، وهو ما يخالف خاصيّة الاستبعاد المتبادل. وما نحتاجه هو طريقةٌ تجعل السطرين 25 و26 يُنفّذان كخطوةٍ <em>ذرّية (atomic)</em> غير قابلة للانقسام.</p>
 <p>ولأنّ الأقفال تُستخدم على نطاقٍ واسع، فإنّ المعالجات متعدّدة الأنوية توفّر عادةً تعليمةً يمكن استخدامها لجعل السطرين 25 و26 ذرّيّين. وفي RISC-V هذه التعليمة هي <code>amoswap r, r, a</code>. فتعليمة <code>amoswap</code> تقرأ القيمة عند عنوان الذاكرة <code>a</code>، وتكتب محتويات المسجّل <code>r</code> في ذلك العنوان، وتضع ما قرأته في <code>r</code>. أي أنّها تبدّل محتويات المسجّل وموضع الذاكرة المُعنون. وهي تؤدّي هذا التتابع ذرّيًا، مستخدمةً عتادًا خاصًّا لمنع أيّ معالجةٍ أخرى من استخدام عنوان الذاكرة بين القراءة والكتابة.</p>
 <p>ويوفّر مصرف C عائلةً من الدوالّ المدمجة «الذرّية» التي تُنشئ تعليماتٍ ذرّية. وتستخدم <code>acquire()</code> في xv6 الدالّة <code>__atomic_exchange_n(addr, value, ...)</code> التي تنزل إلى تعليمة <code>amoswap</code>؛ وتُعيد الدالّة المحتويات القديمة (المبدّلة) للعنوان <code>addr</code>. وهذه طريقةٌ جيّدةٌ لكتابة الحلقة في <code>acquire</code>:</p>
@@ -270,7 +268,6 @@ release(&amp;lk);
       <span class="hljs-built_in">list</span> = l;
       release(&amp;listlock);
 </code></pre>
-<p>**</p>
 <p>فلو وقعت مثل هذه إعادة الترتيب، لكانت هناك نافذةٌ يستطيع معالجٌ آخر فيها أن يحوز القفل فيرى <code>list</code> المُحدَّثة، لكنّه يرى <code>list-&gt;next</code> غير مُهيّأ.</p>
 <p>والخبر السارّ أنّ المصرّفات والمعالجات توفّر للمبرمجين وسائلَ لمنع إعادة الترتيب. وتظهر هذه في xv6 في الوسيطين <code>__ATOMIC_ACQUIRE</code> و<code>__ATOMIC_RELEASE</code> للدالّات الذرّيّة في C المستخدمة في <code>acquire</code> و<code>release</code>. ولكلٍّ من الوسيطين تأثيران. أوّلًا، يطلب كلٌّ منهما من المصرّف ألّا ينقل مراجع الذاكرة إلى ما بعد النداء الذرّي. وثانيًا، يطلب كلٌّ منهما من المصرّف أن يُنبِق تعليماتٍ تأمر المعالج بألّا ينقل مراجع الذاكرة زمن التنفيذ إلى ما بعد التعليمات المُنبَقة عن النداء الذرّي. وتُسمّى مثل هذه النقطة «لا تتجاوزني» <em>حاجز ذاكرة (memory barrier)</em> أو <em>سيّاج (fence)</em>.</p>
 <p>وللحواجز في دالّات الأقفال الدورانية في xv6 تأثيران مهمّان على الشيفرة التي تستخدم الأقفال. أوّلًا، جميع مراجع الذاكرة (القراءات والكتابات) التي تقع في شيفرة C قبل <code>release()</code> مضمونٌ أن تؤثّر في نظام الذاكرة قبل إتمام <code>release()</code>. ويشمل ذلك مراجع الذاكرة في القسم الحرج ومراجع الذاكرة التي قبله على حدّ سواء. وثانيًا، جميع مراجع الذاكرة في شيفرة C بعد <code>acquire</code> مضمونٌ <strong>ألّا</strong> تؤثّر قبل أن تُكمل <code>amoswap</code> في <code>acquire()</code> عملها بنجاح. ومرّة أخرى، يشمل ذلك المراجع الواقعة داخل القسم الحرج والمراجع التي بعد <code>release</code> على حدّ سواء.</p>
@@ -314,7 +311,7 @@ release(&amp;lk);
 			
 			<script>
 				{
-					__sveltekit_lve19z = {
+					__sveltekit_1l0yi5b = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -322,8 +319,8 @@ release(&amp;lk);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BXoDj7LR.js"),
-						import("../../../../_app/immutable/entry/app.B16TUu4f.js")
+						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
+						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
