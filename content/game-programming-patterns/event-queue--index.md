@@ -297,7 +297,7 @@ href="/book/game-programming-patterns/observer/index">المراقب</a> و<a hr
 
 <aside name="log">
 
-من المفيد أيضاً وضع قدر من سجلّات التنقيح (debug logging) في نظام الأحداث لديك.
+من المفيد أيضاً وضع قدر من سجلّات تصحيح الأخطاء (debug logging) في نظام الأحداث لديك.
 
 </aside>
 
