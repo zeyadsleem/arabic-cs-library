@@ -13065,6 +13065,12 @@
         "firstSection": ""
       },
       {
+        "en": "buffer overflow exploit",
+        "ar": "استغلال تجاوز المخزن المؤقت",
+        "firstPage": "c7-x86-64--index",
+        "firstSection": ""
+      },
+      {
         "en": "buffer overflows",
         "ar": "فيض المكدس",
         "firstPage": "c10-asm-takeaways--index",
@@ -13240,7 +13246,7 @@
       },
       {
         "en": "compiler",
-        "ar": "مصرف",
+        "ar": "مصرّف",
         "firstPage": "c0-introduction--index",
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
@@ -13336,7 +13342,7 @@
       },
       {
         "en": "core",
-        "ar": "نواة",
+        "ar": "نواة المعالج",
         "firstPage": "c15-parallel--index",
         "firstSection": "CUDA"
       },
@@ -13375,6 +13381,12 @@
         "ar": "قسم حرج",
         "firstPage": "c14-sharedmemory--index",
         "firstSection": "Data Races (حالات سباق البيانات)"
+      },
+      {
+        "en": "daemon",
+        "ar": "العفريت",
+        "firstPage": "c7-x86-64--index",
+        "firstSection": ""
       },
       {
         "en": "data",
@@ -13426,7 +13438,7 @@
       },
       {
         "en": "debugging",
-        "ar": "تنقيح",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "c0-introduction--index",
         "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
       },
@@ -13486,7 +13498,7 @@
       },
       {
         "en": "DRAM",
-        "ar": "memory ذات الـ access العشوائي الديناميكية",
+        "ar": "ذاكرة الوصول العشوائي الديناميكية",
         "firstPage": "c5-arch--index",
         "firstSection": "Arithmetic Circuits"
       },
@@ -13726,7 +13738,7 @@
       },
       {
         "en": "GNU C Compiler",
-        "ar": "مصرف GNU للغة C",
+        "ar": "مصرّف GNU للغة C",
         "firstPage": "c0-introduction--index",
         "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
       },
@@ -13747,6 +13759,12 @@
         "ar": "شبكة",
         "firstPage": "c15-parallel--index",
         "firstSection": "CUDA"
+      },
+      {
+        "en": "hard disk drive",
+        "ar": "محرك أقراص صلب",
+        "firstPage": "c11-memhierarchy--index",
+        "firstSection": ""
       },
       {
         "en": "hardware multithreading",
@@ -14151,12 +14169,6 @@
         "firstSection": "11"
       },
       {
-        "en": "Memory Hierarchy",
-        "ar": "تسلسل هرمي للذاكرة",
-        "firstPage": "c0-introduction--index",
-        "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-      },
-      {
         "en": "memory leak",
         "ar": "تسريب الذاكرة",
         "firstPage": "c3-debug--index",
@@ -14170,13 +14182,13 @@
       },
       {
         "en": "memory locality",
-        "ar": "الـ locality في الـ memory",
+        "ar": "موضعية الذاكرة",
         "firstPage": "c11-memhierarchy--index",
         "firstSection": "11. التخزين وهرم الذاكرة"
       },
       {
         "en": "memory management unit",
-        "ar": "وحدة إدارة الـ memory",
+        "ar": "وحدة إدارة الذاكرة",
         "firstPage": "c13-os--index",
         "firstSection": "13.3.2. Virtual Address to Physical Address Translation (13.3.2. ترجمة العنوان الافتراضي إلى عنوان فيزيائي)"
       },
@@ -14392,7 +14404,7 @@
       },
       {
         "en": "page table base register",
-        "ar": "سجل قاعدة جدول الـ pages",
+        "ar": "سجل قاعدة جدول الصفحات",
         "firstPage": "c13-os--index",
         "firstSection": "13.3.3. Paging (13.3.3. الترقيم)"
       },
@@ -14422,7 +14434,7 @@
       },
       {
         "en": "parameters",
-        "ar": "وسائط",
+        "ar": "معامل",
         "firstPage": "c1-intro--index",
         "firstSection": "call the main function:"
       },
@@ -14578,7 +14590,7 @@
       },
       {
         "en": "process id",
-        "ar": "معرف عمليتها",
+        "ar": "معرّف العملية",
         "firstPage": "c17-appendix-2--index",
         "firstSection": "Running in the foreground and background (17.9.1. التشغيل في المقدمة والخلفية)"
       },
@@ -14883,6 +14895,12 @@
         "firstSection": "15.3.1. Cloud Computing (15.3.1. الحوسبة السحابية)"
       },
       {
+        "en": "solid-state drive",
+        "ar": "محرك أقراص ذو حالة صلبة",
+        "firstPage": "c11-memhierarchy--index",
+        "firstSection": ""
+      },
+      {
         "en": "special purpose",
         "ar": "خاصة الغرض",
         "firstPage": "c10-asm-takeaways--index",
@@ -14896,7 +14914,7 @@
       },
       {
         "en": "SRAM",
-        "ar": "memory ذات الـ access العشوائي الساكنة",
+        "ar": "ذاكرة الوصول العشوائي الساكنة",
         "firstPage": "c5-arch--index",
         "firstSection": "Arithmetic Circuits"
       },
@@ -15253,12 +15271,6 @@
         "ar": "زومبي",
         "firstPage": "c13-os--index",
         "firstSection": "exit وwait"
-      },
-      {
-        "en": "الجدول 1. النسخة التكرارية",
-        "ar": "sumDown) والنسخة العودية (sumr",
-        "firstPage": "c7-x86-64--index",
-        "firstSection": "7.5.3"
       }
     ]
   },
