@@ -2700,6 +2700,10 @@
     "/book/patterns-dev/react/client-side-rendering/": "quizzes/patterns-dev-react--client-side-rendering.json",
     "/book/patterns-dev/react/nextjs-vitals/": "quizzes/patterns-dev-react--nextjs-vitals.json",
     "/book/patterns-dev/react/nextjs/": "quizzes/patterns-dev-react--nextjs.json",
-    "/book/patterns-dev/react/react-2026/": "quizzes/patterns-dev-react--react-2026.json"
+    "/book/patterns-dev/react/react-2026/": "quizzes/patterns-dev-react--react-2026.json",
+    "/book/patterns-dev/vue/components/": "quizzes/patterns-dev-vue--components.json",
+    "/book/patterns-dev/vue/composables/": "quizzes/patterns-dev-vue--composables.json",
+    "/book/patterns-dev/vue/index/": "quizzes/patterns-dev-vue--index.json",
+    "/book/patterns-dev/vue/script-setup/": "quizzes/patterns-dev-vue--script-setup.json"
   }
 }
