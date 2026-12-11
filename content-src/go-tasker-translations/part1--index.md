@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على المشروع"
+title: "Project overview (نظرة عامة على المشروع)"
 ---
 
 ## What we build in this course (ماذا نبني في هذه الدورة؟)

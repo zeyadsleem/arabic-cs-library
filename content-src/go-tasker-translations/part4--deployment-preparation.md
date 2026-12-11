@@ -1,5 +1,5 @@
 ---
-title: "التهيئة للنشر"
+title: "Deployment preparation (التهيئة للنشر)"
 ---
 
 ## The problem: one repository and two applications (المشكلة: مستودع واحد وتطبيقان)

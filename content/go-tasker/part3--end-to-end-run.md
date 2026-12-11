@@ -1,5 +1,5 @@
 ---
-title: "تشغيل شامل عبر اختبارات الواجهة"
+title: "End-to-end run with the API tests (تشغيل شامل عبر اختبارات الواجهة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=3660s"
 ---

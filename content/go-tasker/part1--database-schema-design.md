@@ -1,5 +1,5 @@
 ---
-title: "تصميم مخطط قاعدة البيانات"
+title: "Database schema design (تصميم مخطط قاعدة البيانات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=1546s"
 ---

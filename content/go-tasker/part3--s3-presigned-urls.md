@@ -1,5 +1,5 @@
 ---
-title: "عميل S3 والروابط الموقّعة مسبقًا"
+title: "S3 client and pre-signed URLs (عميل S3 والروابط الموقّعة مسبقًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=300s"
 ---

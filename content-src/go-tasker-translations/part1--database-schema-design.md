@@ -1,5 +1,5 @@
 ---
-title: "تصميم مخطط قاعدة البيانات"
+title: "Database schema design (تصميم مخطط قاعدة البيانات)"
 ---
 
 ## From the feature list to the tables (من قائمة الميزات إلى الجداول)

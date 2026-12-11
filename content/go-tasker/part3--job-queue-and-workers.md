@@ -1,5 +1,5 @@
 ---
-title: "طابور المهام والعمّال"
+title: "Job queue and workers (طابور المهام والعمّال)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=2280s"
 ---

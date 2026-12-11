@@ -1,5 +1,5 @@
 ---
-title: "تهيئة وحدة العمليات المجدولة"
+title: "Cron module setup (تهيئة وحدة العمليات المجدولة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=2700s"
 ---

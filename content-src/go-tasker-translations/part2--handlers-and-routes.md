@@ -1,5 +1,5 @@
 ---
-title: "المعالجات (Handlers)"
+title: "Handlers and routes (المعالجات)"
 ---
 
 ## The shape of the handler (بنية المعالج)

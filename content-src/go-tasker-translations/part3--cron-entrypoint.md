@@ -1,5 +1,5 @@
 ---
-title: "سطر الأوامر وسجلّ المهام"
+title: "Cron entrypoint and registry (سطر الأوامر وسجلّ المهام)"
 ---
 
 ## The log (السجلّ)

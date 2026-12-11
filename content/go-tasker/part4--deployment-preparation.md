@@ -1,5 +1,5 @@
 ---
-title: "التهيئة للنشر"
+title: "Deployment preparation (التهيئة للنشر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1193s"
 ---

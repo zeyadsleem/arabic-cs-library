@@ -1,5 +1,5 @@
 ---
-title: "طبقة الخدمة ومنطق العمل"
+title: "Service layer (طبقة الخدمة ومنطق العمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=3274s"
 ---

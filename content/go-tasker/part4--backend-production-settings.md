@@ -1,5 +1,5 @@
 ---
-title: "إعدادات الإنتاج في الخلفية"
+title: "Backend production settings (إعدادات الإنتاج في الخلفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1403s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من النشر"
+title: "Verifying the deployment (التحقّق من النشر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=2043s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "إعدادات الإنتاج في الخلفية"
+title: "Backend production settings (إعدادات الإنتاج في الخلفية)"
 ---
 
 ## All the settings in one struct (الإعدادات كلها في بنية واحدة)

@@ -1,5 +1,5 @@
 ---
-title: "إعادة تسمية المشروع وتهيئته"
+title: "Project renaming and setup (إعادة تسمية المشروع وتهيئته)"
 ---
 
 ## The problem this chapter solves (المشكلة التي يحلّها هذا الفصل)

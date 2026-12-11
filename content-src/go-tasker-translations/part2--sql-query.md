@@ -1,5 +1,5 @@
 ---
-title: "كتابة الاستعلام وإرجاع الصفّ"
+title: "SQL query implementation (كتابة الاستعلام وإرجاع الصفّ)"
 ---
 
 ## The query (الاستعلام)

@@ -7,57 +7,57 @@
       "sections": [
         {
           "slug": "index",
-          "title": "نظرة عامة على المشروع",
+          "title": "Project overview (نظرة عامة على المشروع)",
           "order": 0
         },
         {
           "slug": "cloning-the-boilerplate",
-          "title": "نسخ المشروع الأساسي (Boilerplate)",
+          "title": "Cloning the boilerplate (نسخ المشروع الأساسي)",
           "order": 1
         },
         {
           "slug": "project-renaming",
-          "title": "إعادة تسمية المشروع وتهيئته",
+          "title": "Project renaming and setup (إعادة تسمية المشروع وتهيئته)",
           "order": 2
         },
         {
           "slug": "environment-configuration",
-          "title": "إعداد متغيّرات البيئة",
+          "title": "Environment configuration (إعداد متغيّرات البيئة)",
           "order": 3
         },
         {
           "slug": "observability-and-email",
-          "title": "المراقبة والبريد الإلكتروني",
+          "title": "Observability and email (المراقبة والبريد الإلكتروني)",
           "order": 4
         },
         {
           "slug": "object-storage-setup",
-          "title": "تهيئة تخزين الملفات (S3)",
+          "title": "Object storage setup (تهيئة تخزين الملفات)",
           "order": 5
         },
         {
           "slug": "database-configuration",
-          "title": "إعداد قاعدة البيانات",
+          "title": "Database configuration (إعداد قاعدة البيانات)",
           "order": 6
         },
         {
           "slug": "api-testing-and-docs",
-          "title": "اختبار الواجهة وتوثيقها",
+          "title": "API testing and docs (اختبار الواجهة وتوثيقها)",
           "order": 7
         },
         {
           "slug": "database-schema-design",
-          "title": "تصميم مخطط قاعدة البيانات",
+          "title": "Database schema design (تصميم مخطط قاعدة البيانات)",
           "order": 8
         },
         {
           "slug": "data-models",
-          "title": "بناء النماذج (Models)",
+          "title": "Data model creation (بناء النماذج)",
           "order": 9
         },
         {
           "slug": "dto-and-validation",
-          "title": "كائنات النقل والتحقّق (DTOs)",
+          "title": "DTO and validation (كائنات النقل والتحقّق)",
           "order": 10
         }
       ]
@@ -69,72 +69,72 @@
       "sections": [
         {
           "slug": "index",
-          "title": "نظرة عامة على الجزء الثاني",
+          "title": "Project overview (نظرة عامة على الجزء الثاني)",
           "order": 0
         },
         {
           "slug": "repository-pattern",
-          "title": "نمط المستودع: الطبقات والمسؤوليات",
+          "title": "Repository pattern setup (نمط المستودع: الطبقات والمسؤوليات)",
           "order": 1
         },
         {
           "slug": "create-todo",
-          "title": "إنشاء مهمة: من الخدمة إلى الاستعلام",
+          "title": "Create todo method (إنشاء مهمة: من الخدمة إلى الاستعلام)",
           "order": 2
         },
         {
           "slug": "sql-query",
-          "title": "كتابة الاستعلام وإرجاع الصفّ",
+          "title": "SQL query implementation (كتابة الاستعلام وإرجاع الصفّ)",
           "order": 3
         },
         {
           "slug": "finalizing-create-todo",
-          "title": "إتمام الإنشاء وربط المرفقات",
+          "title": "Finalizing create todo (إتمام الإنشاء وربط المرفقات)",
           "order": 4
         },
         {
           "slug": "get-todo-by-id",
-          "title": "جلب مهمة واحدة بمعرّفها",
+          "title": "Get todo by id (جلب مهمة واحدة بمعرّفها)",
           "order": 5
         },
         {
           "slug": "complex-query-logic",
-          "title": "استعلام مركّب للمهمة المكتملة",
+          "title": "Complex query logic (استعلام مركّب للمهمة المكتملة)",
           "order": 6
         },
         {
           "slug": "paginated-list",
-          "title": "قائمة مُصفَّحة بالصفحات",
+          "title": "Paginated list (قائمة مُصفَّحة بالصفحات)",
           "order": 7
         },
         {
           "slug": "update-and-delete",
-          "title": "التعديل والحذف",
+          "title": "Update and delete (التعديل والحذف)",
           "order": 8
         },
         {
           "slug": "stats-and-category-repository",
-          "title": "الإحصاءات ومستودع التصنيفات",
+          "title": "Stats and category repository (الإحصاءات ومستودع التصنيفات)",
           "order": 9
         },
         {
           "slug": "comment-and-category-logic",
-          "title": "التعليقات ومنطق التصنيفات",
+          "title": "Comment and category logic (التعليقات ومنطق التصنيفات)",
           "order": 10
         },
         {
           "slug": "service-layer",
-          "title": "طبقة الخدمة ومنطق العمل",
+          "title": "Service layer (طبقة الخدمة ومنطق العمل)",
           "order": 11
         },
         {
           "slug": "handlers-and-routes",
-          "title": "المعالجات (Handlers)",
+          "title": "Handlers and routes (المعالجات)",
           "order": 12
         },
         {
           "slug": "schema-and-api-testing",
-          "title": "المسارات، عقد OpenAPI واختبار الواجهة",
+          "title": "Schema and API testing (المسارات، عقد OpenAPI واختبار الواجهة)",
           "order": 13
         }
       ]
@@ -146,57 +146,57 @@
       "sections": [
         {
           "slug": "index",
-          "title": "نظرة عامة على الجزء الثالث",
+          "title": "Attachments models and DTOs (نظرة عامة على الجزء الثالث)",
           "order": 0
         },
         {
           "slug": "s3-presigned-urls",
-          "title": "عميل S3 والروابط الموقّعة مسبقًا",
+          "title": "S3 client and pre-signed URLs (عميل S3 والروابط الموقّعة مسبقًا)",
           "order": 1
         },
         {
           "slug": "attachment-repository",
-          "title": "مستودع المرفقات وخدمتها",
+          "title": "Attachment repository and service (مستودع المرفقات وخدمتها)",
           "order": 2
         },
         {
           "slug": "attachment-endpoints",
-          "title": "نقاط الرفع والتنزيل والحذف",
+          "title": "Upload, download and delete endpoints (نقاط الرفع والتنزيل والحذف)",
           "order": 3
         },
         {
           "slug": "email-templates",
-          "title": "قوالب البريد بـ React Email",
+          "title": "Email templates with React Email (قوالب البريد بـ React Email)",
           "order": 4
         },
         {
           "slug": "reminder-email-job",
-          "title": "مهمة بريد التذكير",
+          "title": "Reminder email job (مهمة بريد التذكير)",
           "order": 5
         },
         {
           "slug": "job-queue-and-workers",
-          "title": "طابور المهام والعمّال",
+          "title": "Job queue and workers (طابور المهام والعمّال)",
           "order": 6
         },
         {
           "slug": "cron-module-setup",
-          "title": "تهيئة وحدة العمليات المجدولة",
+          "title": "Cron module setup (تهيئة وحدة العمليات المجدولة)",
           "order": 7
         },
         {
           "slug": "notification-jobs",
-          "title": "مهام التذكير والتنبيه بالمتأخرات",
+          "title": "Reminder and overdue notification jobs (مهام التذكير والتنبيه بالمتأخرات)",
           "order": 8
         },
         {
           "slug": "cron-entrypoint",
-          "title": "سطر الأوامر وسجلّ المهام",
+          "title": "Cron entrypoint and registry (سطر الأوامر وسجلّ المهام)",
           "order": 9
         },
         {
           "slug": "end-to-end-run",
-          "title": "تشغيل شامل عبر اختبارات الواجهة",
+          "title": "End-to-end run with the API tests (تشغيل شامل عبر اختبارات الواجهة)",
           "order": 10
         }
       ]
@@ -208,72 +208,72 @@
       "sections": [
         {
           "slug": "index",
-          "title": "نظرة عامة على الجزء الرابع",
+          "title": "Introduction to the deployment (نظرة عامة على الجزء الرابع)",
           "order": 0
         },
         {
           "slug": "overview-and-testing-setup",
-          "title": "الاختبارات التكاملية: الإعداد",
+          "title": "Overview and testing setup (الاختبارات التكاملية: الإعداد)",
           "order": 1
         },
         {
           "slug": "frontend-server-launch",
-          "title": "تشغيل الواجهة الأمامية",
+          "title": "Frontend server launch (تشغيل الواجهة الأمامية)",
           "order": 2
         },
         {
           "slug": "frontend-feature-demonstration",
-          "title": "استعراض الميزات في الواجهة",
+          "title": "Frontend feature demonstration (استعراض الميزات في الواجهة)",
           "order": 3
         },
         {
           "slug": "frontend-api-contract-benefits",
-          "title": "عقد الواجهة كما يراه العميل",
+          "title": "Frontend API contract benefits (عقد الواجهة كما يراه العميل)",
           "order": 4
         },
         {
           "slug": "repository-integration-tests",
-          "title": "اختبار إنشاء المهمة",
+          "title": "Todo repository integration tests (اختبار إنشاء المهمة)",
           "order": 5
         },
         {
           "slug": "remaining-repository-tests",
-          "title": "اختبار بقية دوال المستودع",
+          "title": "Testing remaining repository methods (اختبار بقية دوال المستودع)",
           "order": 6
         },
         {
           "slug": "deployment-preparation",
-          "title": "التهيئة للنشر",
+          "title": "Deployment preparation (التهيئة للنشر)",
           "order": 7
         },
         {
           "slug": "backend-production-settings",
-          "title": "إعدادات الإنتاج في الخلفية",
+          "title": "Backend production settings (إعدادات الإنتاج في الخلفية)",
           "order": 8
         },
         {
           "slug": "deploying-on-sevalla",
-          "title": "النشر على المنصّة",
+          "title": "Deploying on Sevalla (النشر على المنصّة)",
           "order": 9
         },
         {
           "slug": "verifying-the-deployment",
-          "title": "التحقّق من النشر",
+          "title": "Verifying the deployment (التحقّق من النشر)",
           "order": 10
         },
         {
           "slug": "post-deployment-validation",
-          "title": "التحقّق بعد النشر بالمهام الحقيقية",
+          "title": "Post-deployment validation (التحقّق بعد النشر بالمهام الحقيقية)",
           "order": 11
         },
         {
           "slug": "cron-jobs-in-production",
-          "title": "المهامّ المجدولة في الإنتاج",
+          "title": "Cron jobs in production (المهامّ المجدولة في الإنتاج)",
           "order": 12
         },
         {
           "slug": "observability-and-final-review",
-          "title": "المراقبة ومراجعة المشروع",
+          "title": "Observability and final review (المراقبة ومراجعة المشروع)",
           "order": 13
         }
       ]
