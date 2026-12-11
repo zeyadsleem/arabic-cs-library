@@ -16,6 +16,7 @@
     "check:kinney": "node scripts/check-kinney.mjs",
     "check:links": "node scripts/check-links.mjs",
     "check:glosses": "node scripts/check-glosses.mjs",
+    "check:markers": "node scripts/check-conflict-markers.mjs",
     "check:headings": "node scripts/check-headings.mjs",
     "check:anchors": "node scripts/check-anchors.mjs",
     "check:quiz": "node scripts/check-quiz.mjs",
