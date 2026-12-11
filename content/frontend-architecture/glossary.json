@@ -4,8 +4,8 @@
   "updated": "2026-12-11",
   "terms": [
     {
-      "en": "API",
-      "ar": "واجهة برمجة",
+      "en": "APIs",
+      "ar": "واجهات البرمجة",
       "firstPage": "foundations--what-is-frontend-architecture",
       "firstSection": "foundations",
       "note": "the pages write واجهة البرمجة الأساسية for Core API"
@@ -28,6 +28,13 @@
       "ar": "تعقيد معرفي",
       "firstPage": "implementing--guardrails-and-constraints",
       "firstSection": "implementing"
+    },
+    {
+      "en": "Core API",
+      "ar": "واجهة البرمجة الأساسية",
+      "firstPage": "designing--exercise-4-sequence-diagram",
+      "firstSection": "designing",
+      "note": "the course's own API, named Core API on the pages"
     },
     {
       "en": "Core Web Vitals",
@@ -55,7 +62,7 @@
       "firstSection": "foundations"
     },
     {
-      "en": "islands architecture",
+      "en": "islands",
       "ar": "معمارية الجزر",
       "firstPage": "foundations--software-design-vs-architecture",
       "firstSection": "foundations"
@@ -85,11 +92,11 @@
       "firstSection": "designing"
     },
     {
-      "en": "monorepo",
-      "ar": "مستودع أحادي",
+      "en": "monorepos",
+      "ar": "مستودعات أحادية",
       "firstPage": "understanding--architectural-decisions",
       "firstSection": "understanding",
-      "note": "the setup page names it المستودعات الأحادية; مستودع واحد described it"
+      "note": "the page glosses the plural (monorepos); the singular مستودع أحادي is the same term"
     },
     {
       "en": "orchestration",
@@ -116,8 +123,8 @@
       "firstSection": "foundations"
     },
     {
-      "en": "route",
-      "ar": "مسار",
+      "en": "routes",
+      "ar": "مسارات",
       "firstPage": "designing--breaking-things-down",
       "firstSection": "designing"
     },
