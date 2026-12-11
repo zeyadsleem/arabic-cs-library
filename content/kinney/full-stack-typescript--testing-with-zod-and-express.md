@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/testing-with-zod-
 
 ## Installing dependencies (تثبيت الاعتمادات)
 
-ثبّت **dependencies (الاعتمادات)** اللازمة:
+ثبّت **dependencies (الاعتماديات)** اللازمة:
 
 ```bash
 npm install superagent zod zod-fixture --save-dev

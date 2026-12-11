@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/react-performance/measuring-performance
 
 أولًا، ثبّت [إضافة المتصفّح React Developer Tools](https://react.dev/learn/react-developer-tools). بعد التثبيت، سترى تبويب «Profiler» في أدوات تطوير المتصفّح عندما تعرض تطبيق React.
 
-إليك كيفية التقاط **profile (ملف تعريف للأداء)**:
+إليك كيفية التقاط **profile (ملف التعريف)**:
 
 ```typescript
 // Sample component that might have performance issues
@@ -57,7 +57,7 @@ const ExpensiveList = ({ items, filter }: { items: Item[]; filter: string }) => 
 
 ### Reading the results (قراءة نتائج Profiler)
 
-تعرض أداة Profiler **flamegraph (مخطط لهب)** لشجرة مكوّناتك. يمثّل كل شريط مكوّنًا، ويُظهر العرض مدّة تصييره. إليك ما ينبغي أن تبحث عنه:
+تعرض أداة Profiler **flamegraph (مخططات اللهب)** لشجرة مكوّناتك. يمثّل كل شريط مكوّنًا، ويُظهر العرض مدّة تصييره. إليك ما ينبغي أن تبحث عنه:
 
 - **أشرطة عريضة**: مكوّنات تستغرق وقتًا طويلًا في التصيير
 - **مكدّسات عالية**: تسلسلات هرمية عميقة للمكوّنات قد تستفيد من التحسين

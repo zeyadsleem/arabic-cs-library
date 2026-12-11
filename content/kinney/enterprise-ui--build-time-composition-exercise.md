@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/build-time-composition-exercise"
 ---
 
-لقد رأيت التركيب **runtime (وقت التنفيذ)** (runtime composition) في [Module Federation](https://stevekinney.com/courses/enterprise-ui/module-federation) ضمن [التمرين 1](https://stevekinney.com/courses/enterprise-ui/runtime-composition-exercise)—خادمَي تطوير، وبيانات مدخل الطرف البعيد (remote entry manifests)، والتفاوض على الاعتمادات المشتركة، وإدارة الحالة عبر الحدود. الآن خُذ وحدة التحليلات نفسها واستهلكها كحزمة مساحة عمل عادية. لا مدخل طرف بعيد، ولا تفاوض على اعتمادات مشتركة—مجرد استيراد npm داخل مستودع أحادي (monorepo).
+لقد رأيت التركيب **runtime (وقت التشغيل)** (runtime composition) في [Module Federation](https://stevekinney.com/courses/enterprise-ui/module-federation) ضمن [التمرين 1](https://stevekinney.com/courses/enterprise-ui/runtime-composition-exercise)—خادمَي تطوير، وبيانات مدخل الطرف البعيد (remote entry manifests)، والتفاوض على الاعتمادات المشتركة، وإدارة الحالة عبر الحدود. الآن خُذ وحدة التحليلات نفسها واستهلكها كحزمة مساحة عمل عادية. لا مدخل طرف بعيد، ولا تفاوض على اعتمادات مشتركة—مجرد استيراد npm داخل مستودع أحادي (monorepo).
 
 ## Why it matters (لماذا يهم هذا)
 
