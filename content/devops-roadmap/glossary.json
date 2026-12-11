@@ -18,8 +18,8 @@
     {
       "en": "Admin processes",
       "ar": "عمليات الإدارة",
-      "firstPage": "foundations--module-01",
-      "firstSection": "Resources"
+      "firstPage": "foundations--module-04",
+      "firstSection": "What you need to know"
     },
     {
       "en": "Backing services",
@@ -84,7 +84,7 @@
     {
       "en": "Database",
       "ar": "قاعدة البيانات",
-      "firstPage": "foundations--module-06",
+      "firstPage": "foundations--module-05",
       "firstSection": "What you need to know"
     },
     {
@@ -126,13 +126,13 @@
     {
       "en": "End-to-end Testing",
       "ar": "اختبار من البداية إلى النهاية",
-      "firstPage": "foundations--module-01",
+      "firstPage": "foundations--module-03",
       "firstSection": "What you need to know"
     },
     {
       "en": "Extensible",
       "ar": "قابل للتوسيع",
-      "firstPage": "foundations--module-04",
+      "firstPage": "foundations--module-05",
       "firstSection": "What you need to know"
     },
     {
@@ -168,8 +168,8 @@
     {
       "en": "Integration Testing",
       "ar": "اختبار التكامل",
-      "firstPage": "getting-started--detailed-index",
-      "firstSection": "[Module 5: Transform - Finishing the Structure"
+      "firstPage": "foundations--module-03",
+      "firstSection": "What you need to know"
     },
     {
       "en": "Jobs",
@@ -288,7 +288,7 @@
     {
       "en": "Security Testing",
       "ar": "اختبار الأمان",
-      "firstPage": "foundations--module-01",
+      "firstPage": "foundations--module-03",
       "firstSection": "What you need to know"
     },
     {
@@ -348,7 +348,7 @@
     {
       "en": "Workflows",
       "ar": "مسارات العمل",
-      "firstPage": "foundations--module-03",
+      "firstPage": "foundations--module-02",
       "firstSection": "What you need to know"
     }
   ]
