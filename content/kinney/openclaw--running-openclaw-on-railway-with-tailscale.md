@@ -55,7 +55,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 
 > **استخدم بيئة Railway جديدة**
 >
-> لا تستطيع البوابة الارتباط إلا بـ IPv4، وبيئات Railway التي أُنشئت قبل 2025-10-16 تُحلّ أسماء المضيفين الخاصة فيها إلى IPv6 فقط. وبيئة `production` في مشروع جديد سليمة. أما بيئة قديمة فسيفشل اتصالها.
+> لا تستطيع البوابة الارتباط إلا بـ IPv4، وبيئات Railway التي أُنشئت قبل <span dir="ltr">2025-10</span>-16 تُحلّ أسماء المضيفين الخاصة فيها إلى IPv6 فقط. وبيئة `production` في مشروع جديد سليمة. أما بيئة قديمة فسيفشل اتصالها.
 
 ## Step 1: Prepare Your Tailnet’s Access Policy (الخطوة 1: جهّز سياسة الوصول لشبكة tailnet)
 

@@ -32,6 +32,6 @@ source: https://selectstarsql.com/questions.html
 
 ### Authored by: Kao (من إعداد: Kao)
 
-في هذا القسم، نقدّم مجموعة بيانات جديدة من الدورة 114 للكونغرس (2015-2016) [جمعها James Fowler وآخرون](http://jhfowler.ucsd.edu/cosponsorship.htm). وقد أعدت معالجة مجموعة البيانات لتتيح لنا دراسة علاقات المشاركة في رعاية مشاريع القوانين بين أعضاء مجلس الشيوخ.
+في هذا القسم، نقدّم مجموعة بيانات جديدة من الدورة 114 للكونغرس (<span dir="ltr">2015-2016</span>) [جمعها James Fowler وآخرون](http://jhfowler.ucsd.edu/cosponsorship.htm). وقد أعدت معالجة مجموعة البيانات لتتيح لنا دراسة علاقات المشاركة في رعاية مشاريع القوانين بين أعضاء مجلس الشيوخ.
 
 يُسمى عضو مجلس الشيوخ الذي يقدّم مشروع القانون "الراعي" (sponsor). ويمكن لأعضاء آخرين إظهار دعمهم بالانضمام إلى رعاية مشروع القانون. ويُسمى المنضمون إلى الرعاية وقت التقديم "الرعاة الأصليين" ([المصدر](https://www.congress.gov/resources/display/content/How+Our+Laws+Are+Made+-+Learn+About+the+Legislative+Process#HowOurLawsAreMade-LearnAbouttheLegislativeProcess-IntroductionandReferraltoCommittee)). ويوضح كل صف (row) في الجدول مشروع القانون، والراعي، وأحد الرعاة الأصليين، والولايتين التي يمثلها عضوا المجلس. ولاحظ أنه يمكن أن يكون لمشروع القانون أكثر من راعٍ مشارك.

@@ -722,7 +722,7 @@ AFS on /afs type afs (rw)
 
 > [BD96] «Checking for Race Conditions in File Accesses» لـ Matt Bishop وMichael Dilger. Computing Systems 9:2، 1996. وصف عظيم لمشكلة TOCTTOU ووجودها في نظم الملفات.
 
-> [CK+08] «The xv6 Operating System» لـ Russ Cox وFrans Kaashoek وRobert Morris وNickolai Zeldovich. من: https://github.com/mit-pdos/xv6-public. وكما ذُكر سابقًا، تنفيذ يونكس رائع وبسيط. وقد كنا نستخدم إصدارًا أقدم (2012-01-30-1-g1c41342)، ومن ثمّ فقد لا تطابق بعض الأمثلة في الكتاب آخر ما في الشيفرة.
+> [CK+08] «The xv6 Operating System» لـ Russ Cox وFrans Kaashoek وRobert Morris وNickolai Zeldovich. من: https://github.com/mit-pdos/xv6-public. وكما ذُكر سابقًا، تنفيذ يونكس رائع وبسيط. وقد كنا نستخدم إصدارًا أقدم (<span dir="ltr">2012-01</span>-30-1-g1c41342)، ومن ثمّ فقد لا تطابق بعض الأمثلة في الكتاب آخر ما في الشيفرة.
 
 > [H+18] «TxFS: Leveraging File-System Crash Consistency to Provide ACID Transactions» لـ Y. Hu وZ. Zhu وI. Neal وY. Kwon وT. Cheng وV. Chidambaram وE. Witchel. USENIX ATC '18، يونيو 2018. أفضل ورقة في USENIX ATC '18، ونقطة بداية حديثة جيدة لتعلّم نظم الملفات التعاملية.
 

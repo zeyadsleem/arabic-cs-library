@@ -92,7 +92,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-sc
 
 **المفاهيم**: `.transform()`
 
-1. أنشئ مخططًا يقبل نصًا بصيغة `YYYY-MM-DD` (مثل «2025-03-20»).
+1. أنشئ مخططًا يقبل نصًا بصيغة `YYYY-MM-DD` (مثل «<span dir="ltr">2025-03</span>-20»).
 2. بعد التحقّق من الصيغة، حوّله إلى كائن `Date` في JavaScript.
 3. تأكّد أن ناتج .parse() النهائي فعلًا نوع `Date` (وليس نصًا).
 
