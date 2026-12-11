@@ -15,6 +15,7 @@
   const navItems = [
     { href: withBasePath('/'), label: 'المكتبة' },
     { href: withBasePath('/path'), label: 'خارطة التعلّم' },
+    { href: withBasePath('/path/career'), label: 'خطة العمل' },
     { href: withBasePath('/about'), label: 'عن المكتبة' },
   ];
 
