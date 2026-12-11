@@ -21,6 +21,37 @@ const structurePath = path.join(root, 'content', 'hono-structure.json');
 const catalogPath = path.join(sourceDir, 'hono.json');
 const translationsPath = path.join(sourceDir, 'hono-translations.json');
 
+/** Write `content/hono/glossary.json` from the authored source.
+ *
+ * `content/hono/` is wiped on every run, so the pairs cannot live there, and
+ * `scripts/build-content.mjs` reads `content/<course>/glossary.json` to build
+ * `src/lib/generated/glossaries.json`. The pairs therefore live in
+ * `content-src/hono-glossary.json`, in the same shape the other courses use.
+ * No source file means no glossary file.
+ */
+const writeGlossary = () => {
+  const sourcePath = path.join(root, 'content-src', 'hono-glossary.json');
+  if (!fs.existsSync(sourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      ...(term.note ? { note: term.note } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: 'hono',
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDir, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`hono: ${terms.length} glossary terms`);
+};
+
 const FENCE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 /** VitePress container markers (`::: code-group`, `::: info`, closing `:::`). The
  * site's markdown-it has no container plugin, so the wrappers are dropped and the
@@ -115,6 +146,7 @@ const translateBody = (body) => {
 const run = () => {
   fs.rmSync(outputDir, { recursive: true, force: true });
   fs.mkdirSync(outputDir, { recursive: true });
+  writeGlossary();
 
   const structure = HONO_CHAPTERS.map((chapter) => ({ key: chapter.key, title: chapter.title, titleAr: chapter.titleAr, sections: [] }));
   const chapters = new Map(structure.map((chapter) => [chapter.key, chapter]));

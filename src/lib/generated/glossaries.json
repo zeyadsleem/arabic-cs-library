@@ -14156,6 +14156,80 @@
       }
     ]
   },
+  "hono": {
+    "course": "hono",
+    "source": "Hono documentation",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "batteries included",
+        "ar": "بطاريات مشمولة",
+        "firstPage": "getting-started--index",
+        "firstSection": "Getting started"
+      },
+      {
+        "en": "caching",
+        "ar": "التخزين المؤقت",
+        "firstPage": "middleware-builtin--language",
+        "firstSection": "Language middleware"
+      },
+      {
+        "en": "chained methods",
+        "ar": "طرق متسلسلة",
+        "firstPage": "helpers--testing",
+        "firstSection": "Testing"
+      },
+      {
+        "en": "dx",
+        "ar": "تجربة مطور ممتعة",
+        "firstPage": "getting-started--index",
+        "firstSection": "Getting started",
+        "note": "developer experience, as the page glosses it"
+      },
+      {
+        "en": "elapsed time",
+        "ar": "الوقت المنقضي",
+        "firstPage": "middleware-builtin--logger",
+        "firstSection": "Logger middleware"
+      },
+      {
+        "en": "middleware",
+        "ar": "وسائط",
+        "firstPage": "guides--best-practices",
+        "firstSection": "Best practices"
+      },
+      {
+        "en": "middleware compatibility",
+        "ar": "توافق الوسائط",
+        "firstPage": "guides--best-practices",
+        "firstSection": "Best practices"
+      },
+      {
+        "en": "multi-runtime",
+        "ar": "متعدد أوقات التشغيل",
+        "firstPage": "getting-started--index",
+        "firstSection": "Getting started"
+      },
+      {
+        "en": "order",
+        "ar": "الترتيب",
+        "firstPage": "middleware-builtin--language",
+        "firstSection": "Language middleware"
+      },
+      {
+        "en": "presets",
+        "ar": "قوالب جاهزة",
+        "firstPage": "api--presets",
+        "firstSection": "Presets"
+      },
+      {
+        "en": "web standards",
+        "ar": "معايير الويب",
+        "firstPage": "getting-started--index",
+        "firstSection": "Getting started"
+      }
+    ]
+  },
   "kinney": {
     "course": "kinney",
     "source": "converted from stevekinney.com course pages (slice 1 of 5, pages 1-173)",
