@@ -2731,6 +2731,7 @@
     "/book/dive-into-systems/c5-arch/index/": "quizzes/dive-into-systems-c5-arch--index.json",
     "/book/dive-into-systems/c7-x86-64/index/": "quizzes/dive-into-systems-c7-x86-64--index.json",
     "/book/dive-into-systems/c8-ia32/index/": "quizzes/dive-into-systems-c8-ia32--index.json",
-    "/book/dive-into-systems/c9-arm64/index/": "quizzes/dive-into-systems-c9-arm64--index.json"
+    "/book/dive-into-systems/c9-arm64/index/": "quizzes/dive-into-systems-c9-arm64--index.json",
+    "/book/dive-into-systems/c11-memhierarchy/index/": "quizzes/dive-into-systems-c11-memhierarchy--index.json"
   }
 }
