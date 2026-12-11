@@ -1,0 +1,39 @@
+{
+  "id": "introtcs/lec_14a_space_complexity/index",
+  "title": "Space bounded computation (الحساب المقيّد بالمساحة { #spacechap })",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/introtcs/lec_14a_space_complexity/index//classes-named",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنفين تذكر الخطة إلى جانب نظرية تدرّج المساحة؟",
+      "options": [
+        "الصنفان L وPSPACE",
+        "الصنفان BPP وRP",
+        "الصنفان P وNP",
+        "الصنفان NC وAC المتوازيان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الخطة تسمّي الصنفين L وPSPACE مع نظرية تدرّج المساحة (space hierarchy theorem) والمساواة PSPACE=NPSPACE."
+    },
+    {
+      "id": "/book/introtcs/lec_14a_space_complexity/index//constant-space",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بأي شيء تساوي الخطة المساحة الثابتة؟",
+      "options": [
+        "اللغات المنتظمة",
+        "اللغات المحدودة فقط",
+        "اللغات غير القابلة للحسم",
+        "لغات الآلة الحاسبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "آخر بند في الخطة يجعل المساحة الثابتة مساوية للغات المنتظمة، وهو حدّ أدنى من L نفسها."
+    }
+  ]
+}

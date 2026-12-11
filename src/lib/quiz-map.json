@@ -991,6 +991,8 @@
     "/book/introtcs/lec_19_cryptography/index/": "quizzes/introtcs-lec_19_cryptography--index.json",
     "/book/introtcs/lec_24_proofs/index/": "quizzes/introtcs-lec_24_proofs--index.json",
     "/book/introtcs/lec_26_quantum_computing/index/": "quizzes/introtcs-lec_26_quantum_computing--index.json",
+    "/book/introtcs/lec_20_alg_society/index/": "quizzes/introtcs-lec_20_alg_society--index.json",
+    "/book/introtcs/lec_14a_space_complexity/index/": "quizzes/introtcs-lec_14a_space_complexity--index.json",
     "/book/kinney/ai-development-setup/agent-communication/": "quizzes/kinney-ai-development-setup--agent-communication.json",
     "/book/kinney/ai-development-setup/agent-teams/": "quizzes/kinney-ai-development-setup--agent-teams.json",
     "/book/kinney/ai-development-setup/agentic-coding-patterns/": "quizzes/kinney-ai-development-setup--agentic-coding-patterns.json",
