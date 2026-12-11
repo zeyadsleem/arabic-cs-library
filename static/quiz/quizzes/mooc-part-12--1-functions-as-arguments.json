@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-12/1-functions-as-arguments",
+  "title": "الدوال كوسائط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-12/1-functions-as-arguments//key-arg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة الوسيط الثاني في تابع الترتيب؟",
+      "options": [
+        "دالة تحدّد كيف تُحسب قيمة كل عنصر للترتيب",
+        "عدد يحدّد عدد العناصر التي تُرتَّب",
+        "قيمة تُضاف إلى نهاية القائمة بعد الترتيب",
+        "كلمة تحدد الترتيب تصاعديًّا أو تنازليًّا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "دالة المفتاح: «وهذا الوسيط الثاني دالة تحدّد كيف تُحسب قيمة كل عنصر في القائمة»"
+    },
+    {
+      "id": "/book/mooc/part-12/1-functions-as-arguments//tuple-default-sort",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُرتَّب قائمة الصفوف افتراضيًّا؟",
+      "options": [
+        "بناءً على العنصر الأخير في كل صف",
+        "بناءً على العنصر الأول في كل صف",
+        "بناءً على طول الصف الواحد",
+        "بلا ترتيب فتبقى كما أُضيفت"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "العنصر الأول: «تُرتَّب قائمة الصفوف افتراضيًا بناءً على العنصر الأول في كل صف»"
+    },
+    {
+      "id": "/book/mooc/part-12/1-functions-as-arguments//order-by-price",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُرجع الدالة order_by_price؟",
+      "options": [
+        "العنصر الأول في الصف، وهو الاسم",
+        "مجموع العنصرين في الصف",
+        "العنصر الثاني في الصف، وهو السعر",
+        "طول الصف الممرَّر إليها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "السعر هو الثاني: «Return the price, which is the second item within the tuple»"
+    },
+    {
+      "id": "/book/mooc/part-12/1-functions-as-arguments//when-called",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى تستدعي بايثون دالة المفتاح؟",
+      "options": [
+        "مرة واحدة قبل بدء الترتيب لكل القائمة",
+        "بعد انتهاء الترتيب للتحقّق من النتيجة",
+        "عند طباعة كل عنصر من القائمة",
+        "عندما تقارن العناصر بعضها ببعض أثناء الترتيب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "أثناء المقارنة: «وأثناء ترتيب القائمة تستدعي Python هذه الدالة عندما تقارن العناصر بعضها ببعض»"
+    }
+  ]
+}
