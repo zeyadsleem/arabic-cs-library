@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/aws/automating-deploys-with-aws-cli"
 ---
 
-تشغيل أمرين من أوامر CLI بعد كل عملية بناء لا بأس به في مشروع تعمل عليه في أصيل يوم سبت. لكنه ليس مقبولًا لفريق يشحن إلى الإنتاج. أنت تريد أمرًا واحدًا: `./deploy.sh`—ابنِ الموقع، وارفع الملفات، وأبطل صلاحية **cache (تخزين مؤقت)**، وانتهيت. يحوّل هذا الدرس عملية النشر اليدوية من [خط أنابيب الموقع الثابت الكامل](https://stevekinney.com/courses/aws/full-static-pipeline) إلى سكربت نشر قابل للتكرار ويسهل نسخه ولصقه.
+تشغيل أمرين من أوامر CLI بعد كل عملية بناء لا بأس به في مشروع تعمل عليه في أصيل يوم سبت. لكنه ليس مقبولًا لفريق يشحن إلى الإنتاج. أنت تريد أمرًا واحدًا: `./deploy.sh`—ابنِ الموقع، وارفع الملفات، وأبطل صلاحية **cache (ذاكرة مؤقتة)**، وانتهيت. يحوّل هذا الدرس عملية النشر اليدوية من [خط أنابيب الموقع الثابت الكامل](https://stevekinney.com/courses/aws/full-static-pipeline) إلى سكربت نشر قابل للتكرار ويسهل نسخه ولصقه.
 
 إن أردت الاطلاع على نسخة AWS من أسطح الأوامر الدقيقة أثناء قراءتك، فأبقِ [مرجع الأمر `aws s3 sync`](https://docs.aws.amazon.com/cli/latest/reference/s3/sync.html) و[مرجع الأمر `aws cloudfront create-invalidation`](https://docs.aws.amazon.com/cli/latest/reference/cloudfront/create-invalidation.html) مفتوحين.
 

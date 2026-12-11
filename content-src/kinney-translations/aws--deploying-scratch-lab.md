@@ -54,7 +54,7 @@ aws s3 sync ./dist s3://my-frontend-app-assets \
 
 يزيل علم `--delete` ملفات الموقع التجريبي القديمة (`app.js` و`styles.css` و`error.html`). وتحتوي حاوية S3 لديك الآن على بناء Scratch Lab فقط.
 
-أبطل **cache (ذاكرة CloudFront المؤقتة)** كي تلتقط مواقع الحافة الملفات الجديدة:
+أبطل **cache (ذاكرة مؤقتة)** كي تلتقط مواقع الحافة الملفات الجديدة:
 
 ```bash
 aws cloudfront create-invalidation \
@@ -68,7 +68,7 @@ aws cloudfront create-invalidation \
 
 ## What Happens with Client-Side Routes (ما يحدث مع المسارات على جانب العميل)
 
-يُحمَّل التطبيق جيدًا على عنوان URL الجذري. تنقّل فيه — أنشئ ملاحظة، وانتقل إليها. يتحدّث شريط العنوان إلى شيء مثل `/notes/abc123`. وكل شيء يعمل لأن **client-side router (الموجّه على جانب العميل)** يتولى التنقل باستخدام `history.pushState`، ولا يجري المتصفح طلبًا جديدًا إلى CloudFront أبدًا.
+يُحمَّل التطبيق جيدًا على عنوان URL الجذري. تنقّل فيه — أنشئ ملاحظة، وانتقل إليها. يتحدّث شريط العنوان إلى شيء مثل `/notes/abc123`. وكل شيء يعمل لأن **client-side router (موجّه جهة العميل)** يتولى التنقل باستخدام `history.pushState`، ولا يجري المتصفح طلبًا جديدًا إلى CloudFront أبدًا.
 
 الآن **حدّث الصفحة** بينما أنت على `/notes/abc123`.
 

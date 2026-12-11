@@ -125,7 +125,7 @@ cacheChannel.postMessage({
 
 ### Service Worker coordination (التنسيق مع عامل الخدمة Service Worker)
 
-تستطيع Service Workers إنشاء نسخ `BroadcastChannel`، ما يعني أنها تستطيع إخطار العملاء بإشعارات الدفع، واكتمال المزامنة الخلفية، وتحديثات **cache (الذاكرة المؤقتة)**، أو الانتقالات من دون اتصال إلى متصل. والبديل هو `postMessage` عبر واجهة `ServiceWorkerRegistration`، وهو أكثر صراحة لكنه أيضًا أكثر إسهابًا ويتطلب إدارة قائمة العملاء.
+تستطيع Service Workers إنشاء نسخ `BroadcastChannel`، ما يعني أنها تستطيع إخطار العملاء بإشعارات الدفع، واكتمال المزامنة الخلفية، وتحديثات **cache (ذاكرة مؤقتة)**، أو الانتقالات من دون اتصال إلى متصل. والبديل هو `postMessage` عبر واجهة `ServiceWorkerRegistration`، وهو أكثر صراحة لكنه أيضًا أكثر إسهابًا ويتطلب إدارة قائمة العملاء.
 
 ```typescript
 // In the Service Worker
