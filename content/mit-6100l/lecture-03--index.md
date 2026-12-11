@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**program flow (مسار البرنامج)**: **control flow (تدفق التحكم)**، و**loops (التكرارات)**.
+**program flow (مسار البرنامج)**: **control flow (تدفق التحكم)**، و**loops (الحلقات)**.
 
 ## Lecture materials (مواد المحاضرة)
 
