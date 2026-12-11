@@ -10684,8 +10684,8 @@
       {
         "en": "alternate key",
         "ar": "مفتاح بديل",
-        "firstPage": "chapter-7--index",
-        "firstSection": "Terminology Key"
+        "firstPage": "chapter-8--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "analysis",
@@ -10696,14 +10696,14 @@
       {
         "en": "application programmer",
         "ar": "مبرمج التطبيقات",
-        "firstPage": "chapter-1--index",
-        "firstSection": "Data redundancy"
+        "firstPage": "chapter-14--index",
+        "firstSection": "Application Programmers"
       },
       {
         "en": "application user",
         "ar": "مستخدم التطبيق",
-        "firstPage": "chapter-1--index",
-        "firstSection": "File-based System"
+        "firstPage": "chapter-14--index",
+        "firstSection": "Application user"
       },
       {
         "en": "Armstrong’s axioms",
@@ -10738,8 +10738,8 @@
       {
         "en": "business rules",
         "ar": "قواعد الأعمال",
-        "firstPage": "chapter-1--index",
-        "firstSection": "Database Approach"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Degrees of Data Abstraction"
       },
       {
         "en": "candidate key",
@@ -10786,8 +10786,8 @@
       {
         "en": "conceptual model",
         "ar": "نموذج مفاهيمي",
-        "firstPage": "chapter-4--index",
-        "firstSection": "Exercises"
+        "firstPage": "chapter-5--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "conceptual schema",
@@ -10810,8 +10810,8 @@
       {
         "en": "connectivity",
         "ar": "ترابط",
-        "firstPage": "chapter-2--index",
-        "firstSection": "Key Terms"
+        "firstPage": "chapter-8--index",
+        "firstSection": "Exercises"
       },
       {
         "en": "constraints",
@@ -10871,7 +10871,7 @@
         "en": "data model",
         "ar": "نموذج البيانات",
         "firstPage": "chapter-4--index",
-        "firstSection": "Key Terms"
+        "firstSection": "Exercises"
       },
       {
         "en": "data modelling",
@@ -10894,7 +10894,7 @@
       {
         "en": "data type",
         "ar": "نوع البيانات",
-        "firstPage": "chapter-1--index",
+        "firstPage": "chapter-3--index",
         "firstSection": "Key Terms"
       },
       {
@@ -10984,8 +10984,8 @@
       {
         "en": "dependent",
         "ar": "تابع",
-        "firstPage": "chapter-8--index",
-        "firstSection": "Exercises"
+        "firstPage": "chapter-11--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "dependent entities",
@@ -11014,8 +11014,8 @@
       {
         "en": "determinant",
         "ar": "محدِّد",
-        "firstPage": "chapter-1--index",
-        "firstSection": "Integrity problems"
+        "firstPage": "chapter-2--index",
+        "firstSection": "Database Properties"
       },
       {
         "en": "distributed database system",
@@ -11068,8 +11068,8 @@
       {
         "en": "entity set",
         "ar": "مجموعة الكيانات",
-        "firstPage": "chapter-5--index",
-        "firstSection": "Conceptual models"
+        "firstPage": "chapter-8--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "entity type",
@@ -11080,7 +11080,7 @@
       {
         "en": "establishing requirements",
         "ar": "تحديد المتطلبات",
-        "firstPage": "chapter-9--index",
+        "firstPage": "chapter-13--index",
         "firstSection": "Key Terms"
       },
       {
@@ -11105,7 +11105,7 @@
         "en": "file",
         "ar": "ملف",
         "firstPage": "chapter-1--index",
-        "firstSection": "Key Terms"
+        "firstSection": "Exercises"
       },
       {
         "en": "file-based system",
@@ -11176,8 +11176,8 @@
       {
         "en": "independent entity",
         "ar": "كيان مستقل",
-        "firstPage": "chapter-5--index",
-        "firstSection": "Conceptual models"
+        "firstPage": "chapter-8--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "inner join",
@@ -11219,7 +11219,7 @@
         "en": "join",
         "ar": "دمج",
         "firstPage": "chapter-3--index",
-        "firstSection": "Key Terms"
+        "firstSection": "Data sharing"
       },
       {
         "en": "kernel",
@@ -11284,8 +11284,8 @@
       {
         "en": "multiuser database system",
         "ar": "نظام قاعدة بيانات متعدد المستخدمين",
-        "firstPage": "chapter-3--index",
-        "firstSection": "Support for multiple views of data"
+        "firstPage": "chapter-6--index",
+        "firstSection": "Key Terms"
       },
       {
         "en": "multivalued attributes",
@@ -11440,7 +11440,7 @@
       {
         "en": "row",
         "ar": "صف",
-        "firstPage": "chapter-2--index",
+        "firstPage": "chapter-5--index",
         "firstSection": "Exercises"
       },
       {
@@ -11482,8 +11482,8 @@
       {
         "en": "semantic rules",
         "ar": "قواعد دلالية",
-        "firstPage": "chapter-5--index",
-        "firstSection": "Conceptual models"
+        "firstPage": "chapter-12--index",
+        "firstSection": "Key Terms and Abbreviations"
       },
       {
         "en": "set type",
@@ -11583,9 +11583,10 @@
       },
       {
         "en": "tuple",
-        "ar": "صف",
-        "firstPage": "chapter-2--index",
-        "firstSection": "Exercises"
+        "ar": "زوج",
+        "firstPage": "chapter-7--index",
+        "firstSection": "Key Terms",
+        "note": "chapter-7 treats row, record and tuple as three names for one idea: صف، سجل، زوج"
       },
       {
         "en": "unary relationship",
