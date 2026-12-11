@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/routing-and-parameters-typing",
-  "title": "التوجيه والمعاملات المُنوَّعة النوع",
+  "title": "Routing and Typed URL Parameters (التوجيه والمعاملات المُنوَّعة النوع)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "بماذا تُوصف عناوين URL؟",
       "options": [
         "بواجهة برمجة الويب (API) للويب",
-        "بمجرد نصوص غير مهمة",
-        "بملفات إعداد",
-        "بمسارات ثابتة"
+        "بينما بجدول مسارات في قاعدة البيانات",
+        "بواجهة برمجة التطبيقات للخادم",
+        "بملفّ إعداد التوجيه في المشروع"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي مكتبات توجيه حديثة تُذكر؟",
       "options": [
-        "Vue Router فقط",
-        "SvelteKit فقط",
-        "React Router وTanStack Router وNext.js App Router",
-        "Angular Router فقط"
+        "Vite وWebpack وParcel مع إضافاتها الرسمية",
+        "بينما Jest وVitest وPlaywright مع تقاريرها",
+        "Redux وZustand وJotai مع أدواتها المساعدة",
+        "React Router وTanStack Router وNext.js App Router"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع.»"
     }

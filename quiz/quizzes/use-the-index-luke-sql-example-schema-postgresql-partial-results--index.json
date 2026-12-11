@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-postgresql-partial-results/index",
-  "title": "سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»",
+  "title": "PostgreSQL Example Scripts for “Partial Results” (سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من أين يأتي نهج اختبار قابلية التوسّع في استعلامات Top-N؟",
       "options": [
-        "من فصل الترتيب والتجميع",
         "من فصل الاختبار وقابلية التوسّع",
+        "من فصل الربط",
         "من فصل جملة WHERE",
-        "من فصل الربط"
+        "من فصل الترتيب والتجميع"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع»"
     }

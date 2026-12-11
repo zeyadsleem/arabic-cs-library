@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/creating-a-cloudfront-distribution",
-  "title": "إنشاء توزيع CloudFront",
+  "title": "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما صيغة اسم نطاق الأصل الصحيحة؟",
       "options": [
-        "`<bucket>.s3.<region>.amazonaws.com`",
         "`<bucket>.s3-website-<region>.amazonaws.com`",
-        "`<bucket>.cloudfront.net`",
-        "`<bucket>.s3.amazonaws.com/index.html`"
+        "`<bucket>.s3.<region>.amazonaws.com`",
+        "`<bucket>.s3.amazonaws.com/index.html`",
+        "`<bucket>.cloudfront.net`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«استخدم الصيغة `<bucket>.s3.<region>.amazonaws.com`، لا نقطة نهاية موقع S3.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الذي لا يُستخدم كاسم نطاق الأصل؟",
       "options": [
-        "نقطة نهاية REST لـ S3",
         "اسم الحاوية نفسه",
-        "نطاق مخصّص",
-        "عنوان URL لنقطة نهاية موقع S3"
+        "عنوان URL لنقطة نهاية موقع S3",
+        "نقطة نهاية REST لـ S3",
+        "نطاق مخصّص"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«لا تستخدم عنوان URL لنقطة نهاية موقع S3 (مثل `my-frontend-app-assets.s3-website-us-east-1.amazonaws.com`) كاسم نطاق الأصل.»"
     }

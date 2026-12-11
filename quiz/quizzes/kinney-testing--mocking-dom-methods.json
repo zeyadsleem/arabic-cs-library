@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/mocking-dom-methods",
-  "title": "محاكاة توابع DOM",
+  "title": "Mocking DOM Methods (محاكاة توابع DOM)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا جعلنا يعمل في البداية؟",
       "options": [
+        "`add`",
         "`subtract`",
-        "`reset`",
         "`fetch`",
-        "`add`"
+        "`reset`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«جعلنا `add` يعمل، لكن لنرفع مستوى لعبتنا.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "بدلًا من الحالة الداخلية، ما الذي نتحقق منه؟",
       "options": [
-        "عدد الاستدعاءات",
         "الأنواع",
+        "الحجم",
         "ما يراه المستخدم",
-        "الحجم"
+        "عدد الاستدعاءات"
       ],
       "answer": [
         "2"

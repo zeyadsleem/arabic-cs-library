@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/static-site-deployment-solution",
-  "title": "الحل: نشر موقع ثابت من البداية إلى النهاية",
+  "title": "Solution: End-to-End Static Site Deployment (الحل: نشر موقع ثابت من البداية إلى النهاية)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "على أي عنوان أصبح الموقع مباشرًا؟",
       "options": [
-        "`https://example.com`",
+        "`https://abc123def4.execute-api.us-east-1.amazonaws.com`",
         "`https://d1234abcdef.cloudfront.net`",
         "`https://my-frontend-app-assets.s3.us-east-1.amazonaws.com`",
-        "`https://abc123def4.execute-api.us-east-1.amazonaws.com`"
+        "`https://example.com`"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اسم الملف الذي تُحفظ فيه إعدادات التوزيع؟",
       "options": [
-        "`bucket-policy-oac.json`",
+        "`distribution-config.json`",
         "`function.zip`",
-        "`lambda-s3-policy.json`",
-        "`distribution-config.json`"
+        "`bucket-policy-oac.json`",
+        "`lambda-s3-policy.json`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«احفظ ما يلي باسم `distribution-config.json`»"
     }

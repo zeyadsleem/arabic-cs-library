@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -109,7 +109,7 @@
 <p>فمثلًا، لا يبدأ مقطع الشيفرة أبدًا من الصفحة صفر. بل تُعلَّم هذه الصفحة غير قابلة للوصول، لتوفير بعض الدعم في اكتشاف الوصولات عبر المؤشرات الفارغة. ومن ثمّ فإن من القضايا عند تصميم فضاء عناوين دعم التنقيح، وهو ما توفّره الصفحة الصفرية غير القابلة للوصول هنا بشكل ما.</p>
 <p>وربما الأهم من ذلك أن فضاء العناوين الافتراضي للنواة (أي بناه البياناتية وشيفرته) جزء من فضاء عناوين كل user. وعند <strong>context switch (تبديل السياق)</strong>، يغيّر نظام التشغيل سجلي P0 وP1 ليشيرا إلى جدولي الصفحات المناسبين للعملية التي سيُشرع في تشغيلها؛ لكنه لا يغيّر سجلي القاعدة والحدود للمقطع S، ونتيجة لذلك تُقابل بنى النواة «نفسها» في فضاء عناوين كل user.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-complete-1.png" alt="الشكل 23.1"></p>
-<p><strong>الشكل 23.1:</strong> فضاء عناوين VAX/VMS</p>
+<span class="content-anchor" id="Fig23.1"></span><p id="fig-23-1"><strong>الشكل 23.1:</strong> فضاء عناوين VAX/VMS</p>
 <p>وتُقابل النواة في كل فضاء عناوين لأسباب عدة. فهذا التركيب يجعل حياة النواة أسهل؛ فحين يُسلَّم نظام التشغيل مؤشرًا من برنامج user (عند استدعاء <code>write()</code> مثلًا)،</p>
 <blockquote>
 <p><strong>Aside: Why NULL Pointer Accesses Cause Seg Faults (استطراد: لماذا يسبب الوصول إلى المؤشر الفارغ خطأ تقسيم؟)</strong></p>
@@ -150,7 +150,7 @@
 <h3 id="the-linux-address-space-فضاء-العناوين-في-لينكس"><bdi>The Linux Address Space </bdi>(فضاء العناوين في لينكس)</h3>
 <p>شأنه شأن أنظمة تشغيل حديثة أخرى، وشأن VAX/VMS كذلك، يتكوّن فضاء العناوين الافتراضي في لينكس<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> من جزء خاص بالمستخدم (تقيم فيه شيفرة برنامج المستخدم والمكدّس والكومة وأجزاء أخرى) وجزء خاص بالنواة (تقيم فيه شيفرة النواة ومكدّساتها وكومتها وأجزاء أخرى). وكما في تلك الأنظمة، يتغيّر عند context switch الجزء الخاص بالمستخدم من فضاء العناوين الجاري تشغيله؛ أما الجزء الخاص بالنواة فهو نفسه في كل العمليات. وكما في تلك الأنظمة، لا يستطيع برنامج يعمل في وضع المستخدم الوصول إلى صفحات النواة الافتراضية؛ ولا يمكن الوصول إلى الذاكرة كهذه إلا بالـ <strong>trap (الفخّ)</strong> إلى النواة والانتقال إلى الوضع المميّز.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-complete-2.png" alt="الشكل 23.2"></p>
-<p><strong>الشكل 23.2:</strong> فضاء عناوين لينكس</p>
+<span class="content-anchor" id="Fig23.2"></span><p id="fig-23-2"><strong>الشكل 23.2:</strong> فضاء عناوين لينكس</p>
 <p>وفي لينكس الكلاسيكي ذي الـ32 بت (أي لينكس بفضاء عناوين افتراضي بعرض 32 بت)، يقع الفصل بين جزأي المستخدم والنواة عند العنوان 0xC0000000، أي عند ثلاثة أرباع فضاء العناوين. وهكذا تكون العناوين الافتراضية من 0 إلى 0xBFFFFFFF عناوين مستخدم افتراضية؛ أما العناوين الافتراضية الباقية (من 0xC0000000 إلى 0xFFFFFFFF) ففي فضاء العناوين الافتراضي للنواة. ولينكس ذو الـ64 بت له فصل مشابه لكن عند نقاط مختلفة قليلًا. ويعرض الشكل 23.2 تصويرًا لفضاء عناوين نمطي (مبسّط).</p>
 <p>وثمة جانب مثير قليلًا في لينكس، وهو أنه يحتوي على نوعين من العناوين الافتراضية للنواة. الأول يُعرف بالعناوين المنطقية للنواة [O16]. وهو ما تعتبره فضاء العناوين الافتراضي العادي للنواة؛ وللحصول على مزيد من الذاكرة من هذا النوع، على شيفرة النواة أن تستدعي <code>kmalloc</code> فحسب. وهنا تقيم معظم بنى بيانات النواة، مثل جداول الصفحات ومكدّسات النواة الخاصة بالعمليات وما شابه. وبخلاف معظم الذاكرة الأخرى في النظام، لا يمكن تبديل الذاكرة المنطقية للنواة إلى القرص.</p>
 <p>وأكثر ما يثير في العناوين المنطقية للنواة هو اتصالها بالذاكرة المادية. فتحديدًا، هناك مقابل مباشر بين العناوين المنطقية للنواة والجزء الأول من الذاكرة المادية. وهكذا يُترجم العنوان المنطقي 0xC0000000 إلى العنوان المادي 0x00000000، و0xC0000FFF إلى 0x00000FFF، وهكذا. ولهذا المقابل المباشر أثران. الأول أنه سهل الترجمة ذهابًا وإيابًا بين العناوين المنطقية للنواة والعناوين المادية؛ ونتيجة لذلك كثيرًا ما تُعامَل هذه العناوين كأنها مادية فعلًا. والثاني أنه إن كانت كتلة الذاكرة متصلة في فضاء العناوين المنطقية للنواة، فهي متصلة أيضًا في الذاكرة المادية. وهذا يجعل الذاكرة المخصَّصة في هذا الجزء من فضاء عناوين النواة ملائمة للعمليات التي تحتاج إلى الذاكرة مادية متصلة لتعمل صحيحًا، مثل نقل الإدخال والإخراج من الأجهزة وإليها بالوصول المباشر إلى الذاكرة (وهو أمر سنتعلمه في الجزء الثالث من هذا الكتاب).</p>
@@ -304,7 +304,7 @@ prompt&gt; ./random
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -312,8 +312,8 @@ prompt&gt; ./random
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

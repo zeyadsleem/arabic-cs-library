@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-8/4-defining-methods",
+  "title": "تعريف التوابع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-8/4-defining-methods//method-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التابع (method) في الصنف؟",
+      "options": [
+        "اسم بديل للصنف عند استدعاء الباني",
+        "دالة مرتبطة بصنف معيّن",
+        "وحدة تُستورد لإنشاء كائنات الصنف",
+        "متغيّر يحمل قيمة خاصة بكائن واحد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "دالة على صنف: «التابع هو برنامج فرعي أو دالة مرتبطة بصنف معيّن»"
+    },
+    {
+      "id": "/book/mooc/part-8/4-defining-methods//object-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع الكائن الناتج عن استدعاء BankAccount؟",
+      "options": [
+        "dict لأن الباني يبني قاموسًا",
+        "str لأن رقم الحساب نص",
+        "BankAccount لا dict",
+        "float لأن الرصيد عدد عشري"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "النوع من الصنف: «ويكون نوع الكائن BankAccount لا dict»"
+    },
+    {
+      "id": "/book/mooc/part-8/4-defining-methods//class-beyond-dict",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الميزة الإضافية للأصناف على القواميس؟",
+      "options": [
+        "أنها ترتّب الخصائص أبجديًّا تلقائيًّا",
+        "أنها تستهلك ذاكرة أقل عند الإنشاء",
+        "أنها تسمح بمفاتيح نصية بدل الفهارس",
+        "أنها تحوي وظائف إلى جانب البيانات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "بيانات ووظائف: «ومن المزايا المهمّة الأخرى للأصناف أنها، إضافة إلى البيانات، يمكن أن تحتوي على وظائف»"
+    },
+    {
+      "id": "/book/mooc/part-8/4-defining-methods//method-access",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يستطيع التابع الوصول إليه؟",
+      "options": [
+        "خصائص كل الكائنات الأخرى في البرنامج",
+        "المتغيّرات المحلية في دوال أخرى فقط",
+        "خصائص بيانات الصنف كما أي متغيّر آخر",
+        "ملفات البرنامج على القرص"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "وصول للخصائص: «ويُعرَّف التابع داخل تعريف الصنف، ويمكنه الوصول إلى خصائص بيانات الصنف»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-10/2-access-modifiers",
+  "title": "مُعدِّلات الوصول",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-10/2-access-modifiers//private-derived",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تبقى الخاصية الخاصة متاحة في الأصناف المشتقّة؟",
+      "options": [
+        "نعم، فالأصناف المشتقّة ترى كل الخصائص",
+        "لا، فلم تعد متاحة مباشرة فيها",
+        "لا، لكنها تصبح عامة بعد الوراثة",
+        "نعم، لكن بعد استدعاء super فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "غير متاحة للمشتق: «فلم تعد متاحة مباشرة في أي من الأصناف المشتقّة»"
+    },
+    {
+      "id": "/book/mooc/part-10/2-access-modifiers//find-notes-error",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يظهر خطأ في التابع find_notes؟",
+      "options": [
+        "لأن القائمة notes فارغة عند الاختبار",
+        "لأن الصنف NotebookPro لم يستدعِ الباني",
+        "لأن search_term من نوع خاطئ",
+        "لأنها خاصة لا يراها المشتق"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "خاصية مخفية: «فالخاصية notes الخاصة غير متاحة للعميل، لكنها كذلك غير متاحة للأصناف المشتقّة»"
+    },
+    {
+      "id": "/book/mooc/part-10/2-access-modifiers//super-init",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل super().__init__() في الصنف المشتق؟",
+      "options": [
+        "ينشئ نسخة جديدة من الصنف الأساسي منفصلة",
+        "يستدعي باني الصنف الأساسي",
+        "يجعل خصائص الصنف الأساسي عامة",
+        "يمنع توريث توابع الصنف الأساسي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "باني الأصل عام: «This is OK, the constructor is public despite the underscores»"
+    },
+    {
+      "id": "/book/mooc/part-10/2-access-modifiers//protected-purpose",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح ميزة الخصائص المحمية في لغات كائنية كثيرة؟",
+      "options": [
+        "حماية الخصائص من الوصول",
+        "منع وراثة الصنف من أصناف أخرى",
+        "تشغيل التوابع الخاصة قبل الباني",
+        "تحويل الخصائص الخاصة إلى عالمية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "حماية الخصائص: «تمتلك كثير من لغات البرمجة الكائنية ميزة»"
+    }
+  ]
+}

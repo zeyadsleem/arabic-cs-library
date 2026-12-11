@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sqlbase-where-clause/index",
-  "title": "سكربتات أمثلة SQLBase لـ«جملة WHERE»",
+  "title": "SQLBase Example Scripts for “The Where Clause” (سكربتات أمثلة SQLBase لـ«جملة WHERE»)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما الذي ينشئه السكربت في هذه الصفحة؟",
       "options": [
-        "جدول `SALES` بألف صف",
         "فهرسًا على `SALE_DATE`",
         "دالة عشوائية",
+        "جدول `SALES` بألف صف",
         "جدول `EMPLOYEES` بألف صف"
       ],
       "answer": [

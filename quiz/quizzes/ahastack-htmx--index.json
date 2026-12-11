@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/htmx/index",
+  "title": "htmx",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/htmx/index//any-element",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يستطيع بدء طلب HTTP مع htmx؟",
+      "options": [
+        "أي عنصر HTML",
+        "النماذج والروابط فقط",
+        "عناصر الجدول فقط",
+        "وسم script وحده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أي عنصر: «يستطيع أي عنصر HTML أن يبدأ طلب HTTP (لا النماذج (forms) أو الروابط وحدها)»"
+    },
+    {
+      "id": "/book/ahastack/htmx/index//role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تُستعمل htmx في هذا الكتاب؟",
+      "options": [
+        "لتوليد HTML على الخادم",
+        "لتصيير الأنماط في المتصفّح",
+        "اتصالات HTTP بعد التحميل",
+        "لتخزين البيانات في المتصفّح"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "اتصالات بعد التحميل: «نستعمل htmx للتعامل مع اتصالات HTTP بين العميل والخادم بعد تحميل الصفحة»"
+    },
+    {
+      "id": "/book/ahastack/htmx/index//install",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُثبَّت htmx؟",
+      "options": [
+        "بإضافة ملف CSS فقط",
+        "بوسم script وبلا أي اعتماديات",
+        "بتثبيت خادم خاصّ بها",
+        "بحزمة npm مع عشرات الاعتماديات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بلا اعتماديات: «إنها مكتبة (library) صغيرة عبقرية، بلا أي اعتماديات، تُثبَّت عبر وسم script (script tag)»"
+    },
+    {
+      "id": "/book/ahastack/htmx/index//http-methods",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي طرق HTTP يمكن استعمالها تصريحيًّا؟",
+      "options": [
+        "PUT وDELETE وPATCH",
+        "GET وحده",
+        "PUT وDELETE فقط بلا PATCH",
+        "GET وPOST فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كل الطرق: «يمكنك استعمال جميع طرق HTTP»"
+    }
+  ]
+}

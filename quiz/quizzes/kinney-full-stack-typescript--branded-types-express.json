@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/branded-types-express",
-  "title": "الأنواع الموسومة مع Express",
+  "title": "Branded Types with Express (الأنواع الموسومة مع Express)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "لأيّ قيم تُستخدم الأنواع الموسومة؟",
       "options": [
-        "الأرقام العشرية",
         "المعرّفات والرموز وغيرها من النصوص الخاصة",
-        "المصفوفات",
-        "التواريخ"
+        "المصفوفات والكائنات",
+        "الأرقام العشرية والكسور فقط لا غير",
+        "التواريخ والأوقات"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«فالمعرّفات والرموز (tokens) وغيرها من النصوص الخاصة يمكن أن نستخدم لها الأنواع الموسومة (branded types):»"
     },
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "كيف تُنشأ قيمة من نوع موسوم؟",
       "options": [
-        "بدالة تحويل مثل `createUserId` تعيد النوع الموسوم",
-        "بتحويل ضمني",
-        "بـ`JSON.parse`",
-        "بـ`as any` في كل مكان"
+        "بـ`as any` في كل مكان من الشيفرة بلا استثناء",
+        "بتحويل ضمني في TypeScript",
+        "بـ`JSON.parse` على النص",
+        "بدالة تحويل مثل `createUserId` تعيد النوع الموسوم"
       ],
       "answer": [
-        "0"
+        "3"
       ],
-      "explanation": "«const userId = createUserId('123');\n  const user = getUserById(userId);»"
+      "explanation": "«const userId = createUserId('123'); const user = getUserById(userId);»"
     }
   ]
 }

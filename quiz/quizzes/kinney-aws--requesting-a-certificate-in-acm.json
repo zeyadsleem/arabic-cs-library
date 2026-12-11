@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/requesting-a-certificate-in-acm",
-  "title": "طلب شهادة في ACM",
+  "title": "Requesting a Certificate in ACM (طلب شهادة في ACM)",
   "version": 1,
   "questions": [
     {
@@ -26,9 +26,9 @@
       "prompt": "لمن تكون الشهادة الموفَّرة في `us-west-2` متاحة؟",
       "options": [
         "فقط للخدمات العاملة في `us-west-2`",
-        "لكل الخدمات العالمية",
-        "لـ CloudFront فقط",
-        "لمنطقة `us-east-1`"
+        "لمنطقة `us-east-1` وحدها",
+        "لكل الخدمات العالمية بلا أي استثناء",
+        "لـ CloudFront فقط لا غير"
       ],
       "answer": [
         "0"

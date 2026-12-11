@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/typing-headers-and-cookies-in-express",
-  "title": "تحديد أنواع الترويسات وملفات تعريف الارتباط",
+  "title": "Typing Headers and Cookies (تحديد أنواع الترويسات وملفات تعريف الارتباط)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يوسّع وسيط `cookie-parser`؟",
       "options": [
-        "كائن الاستجابة",
+        "ملف الإعداد",
         "كائن الطلب",
-        "نوع الطلب في TypeScript",
-        "ملف الإعداد"
+        "كائن الاستجابة",
+        "نوع الطلب في TypeScript"
       ],
       "answer": [
         "1"
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل الوسيط إذا غابت الترويسة المطلوبة؟",
       "options": [
-        "يعيد 400 مع تفاصيل الخطأ",
-        "يكمل الطلب",
+        "يحذف الترويسة",
+        "يكمل الطلب بلا تحقّق",
         "يعيد 401",
-        "يحذف الترويسة"
+        "يعيد 400 مع تفاصيل الخطأ"
       ],
       "answer": [
-        "0"
+        "3"
       ],
-      "explanation": "«if (!req.headers[headerName]) {\n      return res.status(400).json({»"
+      "explanation": "«if (!req.headers[headerName]) { return res.status(400).json({»"
     }
   ]
 }

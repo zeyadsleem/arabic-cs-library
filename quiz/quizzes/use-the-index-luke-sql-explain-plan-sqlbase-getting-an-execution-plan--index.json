@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlbase-getting-an-execution-plan/index",
-  "title": "الحصول على خطة تنفيذ من SQLBase",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "كم طريقة للحصول على خطة تنفيذ في SQLBase؟",
       "options": [
+        "أربع طرق",
         "طريقتان",
-        "ثلاث طرق",
         "طريقة واحدة",
-        "أربع طرق"
+        "ثلاث طرق"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«هناك طريقتان للحصول على خطة تنفيذ»"
     }

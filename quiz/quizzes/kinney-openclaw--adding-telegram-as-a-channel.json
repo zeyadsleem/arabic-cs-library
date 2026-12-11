@@ -1,6 +1,6 @@
 {
   "id": "kinney/openclaw/adding-telegram-as-a-channel",
-  "title": "إضافة Telegram بوصفها قناة",
+  "title": "Adding Telegram as a Channel (إضافة Telegram بوصفها قناة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي قيمة يُضبط `session.dmScope` إن أمكن لآخرين التواصل مع الوكيل؟",
       "options": [
+        "`none`",
         "`per-channel-peer`",
-        "`shared`",
-        "`global`",
-        "`none`"
+        "`shared` أو `global`",
+        "`global` وحده"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«فاضبط `session.dmScope` على `\"per-channel-peer\"`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من يستطيع التحكّم في الروبوت؟",
       "options": [
-        "مالك الحساب فقط",
         "المشرفون فقط",
         "كل من يملك رمزه",
+        "مالك الحساب فقط",
         "لا أحد"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«كل من يملك ذلك الرمز يستطيع التحكّم في روبوتك.»"
     }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/testing-with-zod-and-express",
-  "title": "الاختبار مع Zod وExpress",
+  "title": "Testing with Zod and Express (الاختبار مع Zod وExpress)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة تولّد بيانات اختبار من مخططات Zod؟",
       "options": [
-        "`zod-fixture`",
         "`superagent`",
-        "`orval`",
-        "`vitest`"
+        "`vitest`",
+        "`zod-fixture`",
+        "`orval`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«استخدم `zod-fixture` لتوليد بيانات اختبار انطلاقًا من مخططات Zod لديك.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة توجّه طلبات HTTP إلى API؟",
       "options": [
-        "`supertest`",
         "`fetch`",
-        "`axios`",
-        "`superagent`"
+        "`supertest`",
+        "`superagent`",
+        "`axios`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«استخدم `superagent` لتوجيه طلبات HTTP إلى API الخاص بـ Express، و`zod-fixture` لتوليد بيانات **testing (الاختبار)**.»"
     }

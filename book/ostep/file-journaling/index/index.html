@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -283,11 +283,11 @@
 <h3 id="wrapping-up-journaling-a-timeline-ختام-الحديث-عن-السجل-خط-زمني"><bdi>Wrapping Up Journaling: A Timeline </bdi>(ختام الحديث عن السجل: خط زمني)</h3>
 <p>قبل إنهاء مناقشتنا للتسجيل، نلخّص البروتوكولات التي ناقشناها بخطوط زمنية تصوّر كلًّا منها. ويعرض الشكل 42.1 البروتوكول عند تسجيل البيانات والبيانات الوصفية، بينما يعرض الشكل 42.2 البروتوكول عند تسجيل البيانات الوصفية فقط.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-journaling-1.png" alt="الشكل 42.1"></p>
-<p><strong>الشكل 42.1:</strong> خط زمني لتسجيل البيانات</p>
+<span class="content-anchor" id="Fig42.1"></span><p id="fig-42-1"><strong>الشكل 42.1:</strong> خط زمني لتسجيل البيانات</p>
 <p>في كل شكل، يزداد الزمن في اتجاه الأسفل، ويعرض كل صف في الشكل الزمن المنطقي الذي يمكن فيه إصدار كتابة أو اكتمالها. فمثلًا في بروتوكول تسجيل البيانات (الشكل 42.1)، يمكن منطقيًا إصدار كتابات كتلة بداية المعاملة (TxB) ومحتويات المعاملة في الوقت نفسه، ومن ثمّ يمكن أن تكتمل بأي ترتيب؛ غير أن الكتابة إلى كتلة نهاية المعاملة (TxE) يجب ألا تُصدر حتى تكتمل الكتابات السابقة. وعلى نحو مشابه، لا يمكن أن تبدأ كتابات الإثبات إلى كتل البيانات والبيانات الوصفية حتى تُودع كتلة نهاية المعاملة. وتعرض الخطوط الأفقية المتقطّعة مواضع وجوب احترام متطلبات ترتيب الكتابة.</p>
 <p>ويُعرض خط زمني مشابه لبروتوكول تسجيل البيانات الوصفية. ولاحظ أن كتابة البيانات يمكن منطقيًا إصدارها في الوقت نفسه الذي تُصدر فيه الكتابات إلى كتلة بداية المعاملة وإلى محتويات السجل؛ غير أنه يجب إصدارها وإكمالها قبل إصدار نهاية المعاملة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-journaling-2.png" alt="الشكل 42.2"></p>
-<p><strong>الشكل 42.2:</strong> خط زمني لتسجيل البيانات الوصفية</p>
+<span class="content-anchor" id="Fig42.2"></span><p id="fig-42-2"><strong>الشكل 42.2:</strong> خط زمني لتسجيل البيانات الوصفية</p>
 <p>وأخيرًا، لاحظ أن وقت الاكتمال الموسوم لكل كتابة في الخطوط الزمنية اعتباطي. ففي نظام حقيقي يحدّد نظام الإدخال/الإخراج وقت الاكتمال، وقد يعيد ترتيب الكتابات لتحسين الأداء. والضمانات الوحيدة في الترتيب هي تلك التي يجب فرضها لصحة البروتوكول (وهي المعروضة في الخطوط الأفقية المتقطّعة في الشكلين).</p>
 <h2 id="424-solution-3-other-approaches-الحل-الثالث-مقاربات-أخرى"><bdi>42.4 Solution #3: Other Approaches </bdi>(الحل الثالث: مقاربات أخرى)</h2>
 <p>وصفنا حتى الآن خيارين لحفظ اتساق البيانات الوصفية لنظام الملفات: مقاربة كسولة قائمة على fsck، ومقاربة أكثر نشاطًا تُعرف بالتسجيل. غير أن هاتين ليستا المقاربتين الوحيدتين.</p>
@@ -377,7 +377,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -385,8 +385,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

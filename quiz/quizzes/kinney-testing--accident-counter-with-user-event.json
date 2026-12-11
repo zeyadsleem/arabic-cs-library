@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/accident-counter-with-user-event",
-  "title": "تثبيت userEvent",
+  "title": "Install userEvent (تثبيت userEvent)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الفرق بين `fireEvent` و`userEvent`؟",
       "options": [
-        "`fireEvent` أبطأ",
+        "`fireEvent` يعمل في المتصفّح الحقيقي بينما `userEvent` يعمل في بيئة معزولة",
         "`fireEvent` يطلق الأحداث مباشرة ولا يحاكي سلوك المستخدم بواقعية",
-        "`userEvent` لا يعمل",
-        "لا فرق بينهما"
+        "`userEvent` يطلق الأحداث مباشرة بينما `fireEvent` يحاكي التأخير بين الضغطات",
+        "الاثنان متطابقان، والفرق في الاسم وحده بحسب إصدار المكتبة المستعمل"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي حدث يُستخدم في الشيفرة؟",
       "options": [
-        "`userEvent.click`",
+        "`fireEvent.change`",
         "`fireEvent.click`",
         "`userEvent.type`",
-        "`fireEvent.change`"
+        "`userEvent.click`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«await userEvent.click»"
     }

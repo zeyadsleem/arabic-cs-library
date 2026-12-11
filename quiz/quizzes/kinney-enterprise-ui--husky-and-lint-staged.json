@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/husky-and-lint-staged",
-  "title": "Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة",
+  "title": "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ إصدار من Git مطلوب لعمل الخُطّافات؟",
       "options": [
-        "أحدث من 2.9",
         "2.0 فأحدث",
+        "أحدث من 2.9",
         "أحدث من 3.0",
         "أي إصدار"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يجب أن يكون اسم الملف اسم خُطّاف حقيقيًا مثل `pre-commit`، وينبغي أن يشير `core.hooksPath` إلى `.husky/_` أو إلى مجلد hooks الذي اخترته، وأن يكون Git أحدث من 2.9.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تعطّل Husky في CI؟",
       "options": [
-        "بحذف مجلد `.husky`",
         "بضبط `HUSKY=0` وتشغيل الأوامر الفعلية",
-        "بـ`--no-verify` فقط",
-        "بتعطيل lint-staged"
+        "بـ`--no-verify` فقط لا غير",
+        "بحذف مجلد `.husky` من المستودع",
+        "بتعطيل lint-staged وحده"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«وفي CI، عطّل Husky بـ`HUSKY=0` وشغّل الأوامر الفعلية التي تهمك، مع استخدام lint-staged اختياريًا مع `--diff` عندما يكون سلوك اختيار الملفات هذا ذا قيمة.»"
     }

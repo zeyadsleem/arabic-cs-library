@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -169,7 +169,7 @@
 <p>وتحديدًا سنستخدم تتبّعات SEER [K94] ونحلّل مدى «بعد» عمليات الوصول إلى الملفات بعضها عن بعض في شجرة الأدلّة. فمثلًا، إن فُتح الملف f ثم أُعيد فتحه تاليًا في التتبّع (قبل فتح أي ملفات أخرى)، فالمسافة بين هذين الفتحين في شجرة الأدلّة صفر (لأنهما الملف نفسه). وإن فُتح ملف f في الدليل dir (أي dir/f) وتلاه فتح للملف g في الدليل نفسه (أي dir/g)، فالمسافة بين الوصولين واحد، لأنهما يتشاركان الدليل نفسه لكنهما ليسا الملف نفسه. وبتعبير آخر، يقيس مقياس المسافة لدينا مدى صعودك في شجرة الأدلّة لتجد الجدّ المشترك لملفين؛ فكلما اقتربا في الشجرة قلّ المقياس.</p>
 <p>ويعرض الشكل 41.1 المحلّية الملاحَظة في تتبّعات SEER على كل محطات العمل في عنقود SEER خلال كل التتبّعات. ويرسم التخطيط مقياس الفرق على المحور الأفقي، ويعرض النسبة المتراكمة لفتحات الملفات التي كانت بذلك الفرق على المحور الرأسي. وتحديدًا، في تتبّعات SEER (المؤشَّرة بـ«Trace» في التخطيط) ترى أن نحو 7% من عمليات الوصول إلى الملفات كانت إلى الملف الذي فُتح سابقًا، وأن قرابة 40% منها كانت إما إلى الملف نفسه وإما إلى ملف في الدليل نفسه (أي فرقًا صفرًا أو واحدًا). ومن ثمّ يبدو افتراض المحلّية في FFS منطقيًا (لهذه التتبّعات على الأقل).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-ffs-1.png" alt="الشكل 41.1"></p>
-<p><strong>الشكل 41.1:</strong> محلّية FFS في تتبّعات SEER</p>
+<span class="content-anchor" id="Fig41.1"></span><p id="fig-41-1"><strong>الشكل 41.1:</strong> محلّية FFS في تتبّعات SEER</p>
 <p>ومن المثير للاهتمام أن نحو 25% أخرى من عمليات الوصول إلى الملفات كانت إلى ملفات ذات مسافة اثنين. وهذه المحلّية تحدث حين ينظّم المستخدم مجموعة أدلّة متعلّقة على نحو متعدد المستويات وينتقل بينها باطراد. فمثلًا، إن كان للمستخدم دليل src ويبني ملفات الكائنات (ملفات .o) في دليل obj، وكان هذان الدليلان دليلين فرعيين من دليل رئيسي proj، فسيكون نمط الوصول الشائع proj/src/foo.c يتلوه proj/obj/foo.o. والمسافة بين هذين الوصولين اثنان، لأن proj هو الجدّ المشترك. ولا يلتقط FFS هذا النوع من المحلّية في سياساته، ومن ثمّ سيحدث بحث أكثر بين هذه الوصولات.</p>
 <p>وللمقارنة، يعرض التخطيط أيضًا المحلّية في تتبّع «عشوائي». فقد وُلّد التتبّع العشوائي باختيار ملفات من داخل تتبّع SEER موجود بترتيب عشوائي، ثم حساب مقياس المسافة بين هذه الوصولات العشوائية الترتيب. وكما ترى، المحلّية في فضاء الأسماء أقل في التتبّعات العشوائية، كما هو متوقع. غير أنه، لأن كل الملفات تتشارك في النهاية جدًّا مشتركًا (مثل الجذر)، فثمة بعض المحلّية، ومن ثمّ فالعشوائي مفيد كنقطة مقارنة.</p>
 <h2 id="416-the-large-file-exception-استثناء-الملفات-الكبيرة"><bdi>41.6 The Large-File Exception </bdi>(استثناء الملفات الكبيرة)</h2>
@@ -201,7 +201,7 @@
 <p>وبشكل أساسي تقول هذه المعادلة ما يلي: إن كنت تنقل البيانات بسرعة 40 ميغابايت/ثانية، فلا تحتاج إلى نقل سوى 409.6 كيلوبايت في كل مرة تبحث فيها كي تنفق نصف وقتك في البحث ونصفه في النقل. وبالمثل تستطيع حساب حجم المقطع اللازم لتحقيق 90% من عرض النطاق في الذروة (وتبيّن أنه نحو 3.6 ميغابايت)، أو حتى 99% من عرض النطاق في الذروة (39.6 ميغابايت!). وكما ترى، كلما أردت الاقتراب من الذروة كبرت هذه المقاطع (انظر الشكل 41.2 لرسم هذه القيم).</p>
 <p>غير أن FFS لم يستخدم هذا النوع من الحساب لنثر الملفات الكبيرة عبر المجموعات. بل اتّخذ مقاربة بسيطة، قائمة على بنية العقدة الفهرسة نفسها. فوُضعت الكتل المباشرة الاثنتا عشرة الأولى في المجموعة نفسها التي فيها العقدة الفهرسة؛ ووُضعت كل كتلة غير مباشرة تالية، وكل الكتل التي تشير إليها، في مجموعة مختلفة. وبحجم كتلة 4 كيلوبايت وعناوين القرص بطول 32 بتًا، تعني هذه الاستراتيجية أن كل 1024 كتلة من الملف (4 ميغابايت) تُوضع في مجموعات منفصلة، والاستثناء الوحيد هو أول 48 كيلوبايت من الملف كما تشير إليها المؤشّرات المباشرة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-ffs-2.png" alt="الشكل 41.2"></p>
-<p><strong>الشكل 41.2:</strong> الإطفاء: ما حجم المقاطع اللازم؟</p>
+<span class="content-anchor" id="Fig41.2"></span><p id="fig-41-2"><strong>الشكل 41.2:</strong> الإطفاء: ما حجم المقاطع اللازم؟</p>
 <p>لاحظ أن اتجاه محرّكات الأقراص هو أن معدّل النقل يتحسّن بسرعة معقولة، فمصنّعو الأقراص بارعون في حشو بتات أكثر في السطح نفسه، أما الجوانب الميكانيكية للمحرّكات المتعلّقة بالبحث (سرعة ذراع القرص ومعدّل الدوران) فتَحسّن ببطء شديد [P98]. والمؤدّى أن الكلف الميكانيكية تصير بمرور الوقت أغلى نسبيًا، ومن ثمّ يجب، لإطفاء هذه الكلف، أن تنقل بيانات أكثر بين عمليات البحث.</p>
 <h2 id="417-a-few-other-things-about-ffs-أمور-أخرى-قليلة-عن-ffs"><bdi>41.7 A Few Other Things About FFS </bdi>(أمور أخرى قليلة عن FFS)</h2>
 <p>قدّم FFS بضع ابتكارات أخرى أيضًا. وتحديدًا كان المصمّمون قلقين جدًا من استيعاب الملفات الصغيرة؛ فقد تبيّن أن ملفات كثيرة كانت بحجم 2 كيلوبايت أو نحو ذلك في ذلك الزمان، وأن استخدام كتل بحجم 4 كيلوبايت، مع أنه جيد لنقل البيانات، لم يكن جيدًا كثيرًا لكفاءة المساحة. ومن ثمّ قد يؤدي هذا التفتّت الداخلي إلى هدر نحو نصف القرص في نظام ملفات نمطي.</p>
@@ -209,7 +209,7 @@
 <p>وقد تلاحظ أن هذه العملية غير فعّالة، فهي تستلزم عملًا إضافيًا كثيرًا لنظام الملفات (وتحديدًا إدخالًا/إخراجًا إضافيًا كثيرًا لإجراء النسخ). وستكون محقًا مرة أخرى! ومن ثمّ تجنّب FFS عمومًا هذا السلوك الأسوأ بتعديل مكتبة libc؛ فكانت المكتبة تخزّن الكتابات مؤقتًا ثم تصدرها إلى نظام الملفات في مقاطع بحجم 4 كيلوبايت، متجنبةً بذلك تخصيص الكتل الفرعية تمامًا في معظم الحالات.</p>
 <p>وثاني أمر أنيق قدّمه FFS تخطيط القرص المحسَّن للأداء. ففي تلك الأزمنة (قبل SCSI وغيره من واجهات الأجهزة الأحدث) كانت الأقراص أقل تطورًا بكثير وكانت تستلزم من <strong>CPU (المعالج)</strong> المضيف أن يتحكّم في عملها تحكمًا مباشرًا أكثر. وقد نشأت مشكلة في FFS حين وُضع ملف في قطاعات متتالية من القرص، كما في يسار الشكل 41.3.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-ffs-3.png" alt="الشكل 41.3"></p>
-<p><strong>الشكل 41.3:</strong> FFS: التوزيع النمطي مقابل التوزيع المُعامَل</p>
+<span class="content-anchor" id="Fig41.3"></span><p id="fig-41-3"><strong>الشكل 41.3:</strong> FFS: التوزيع النمطي مقابل التوزيع المُعامَل</p>
 <p>وتحديدًا نشأت المشكلة في أثناء القراءات التتابعية. فقد كان FFS يصدر أولًا قراءة للكتلة 0؛ وحين تكتمل القراءة ويصدر FFS قراءة للكتلة 1 كان الوقت قد فات: فقد دارت الكتلة 1 تحت الرأس، ومن ثمّ ستستلزم القراءة من الكتلة 1 دورة كاملة.</p>
 <p>وحلّ FFS هذه المشكلة بتخطيط مختلف، كما ترى في يمين الشكل 41.3. فبتخطّي كل كتلة ثانية (في المثال) يكون لدى FFS وقت كافٍ لطلب الكتلة التالية قبل أن تمرّ برأس القرص. بل كان FFS ذكيًا بما يكفي ليحدّد لقرص معيّن كم كتلة ينبغي أن يتخطاها في التخطيط لتجنّب الدورات الإضافية؛ وسُمّيت هذه التقنية «التعميل»، إذ كان FFS يستنتج معاملات الأداء المحدّدة للقرص ثم يستخدمها ليقرّر نمط التخطيط المتدرّج الدقيق.</p>
 <p>وقد تفكّر: هذه الطريقة ليست عظيمة بعد كل شيء. بل ستحصل على 50% فقط من عرض النطاق في الذروة مع تخطيط كهذا، لأن عليك أن تدور حول كل مسار مرتين لمجرد قراءة كل كتلة مرة واحدة. لحسن الحظ، الأقراص الحديثة أذكى بكثير: فهي تقرأ المسار بأكمله داخليًا وتخزّنه مؤقتًا في ذاكرة القرص الداخلية (تُسمّى ذاكرة المسار المؤقتة لهذا السبب بالذات). ثم، في القراءات التالية من المسار، يعيد القرص البيانات المطلوبة من ذاكرته المؤقتة فحسب. ومن ثمّ لم يعد على نظم الملفات أن تقلق من هذه التفاصيل المنخفضة المستوى بشكل لا يصدّق. فالتجريد والواجهات الأعلى مستوى قد يكونان أمرًا جيدًا حين تُصمَّم تصميمًا سليمًا.</p>
@@ -263,7 +263,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -271,8 +271,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

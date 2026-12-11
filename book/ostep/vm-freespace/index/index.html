@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -131,7 +131,7 @@ head   len:30   NULL
 <p>لعلك لاحظت أن واجهة <code>free(void *ptr)</code> لا تأخذ معامل حجم؛ لذا يُفترض أنه بمجرد إعطاء مؤشر تستطيع مكتبة <code>malloc</code> تحديد حجم منطقة الذاكرة التي تُحرَّر بسرعة، وبالتالي إعادة المساحة إلى القائمة الحرة.</p>
 <p>ولإنجاز هذه المهمة، تخزّن معظم المخصِّصات قليلًا من المعلومات الإضافية في ترويسة تُحفظ في الذاكرة، عادة قبل الكتلة المسلَّمة مباشرة. لننظر إلى مثال مرة أخرى (الشكل 17.1). في هذا المثال نفحص كتلة مخصَّصة حجمها 20 بايتًا، يشير إليها <code>ptr</code>؛ تخيّل أن المستخدم استدعى <code>malloc()</code> وخزّن النتيجة في <code>ptr</code>، مثل <code>ptr = malloc(20);</code>.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-1.png" alt="الشكل 17.1"></p>
-<p><strong>الشكل 17.1:</strong> منطقة مخصَّصة مع ترويسة</p>
+<span class="content-anchor" id="Fig17.1"></span><p id="fig-17-1"><strong>الشكل 17.1:</strong> منطقة مخصَّصة مع ترويسة</p>
 <p>تحتوي الترويسة كحد أدنى على حجم المنطقة المخصَّصة (وهو 20 هنا)؛ وقد تحتوي أيضًا على مؤشرات إضافية لتسريع إلغاء التخصيص، ورقم سحري لتوفير تحقّق إضافي من السلامة، ومعلومات أخرى. لنفترض ترويسة بسيطة تحتوي حجم المنطقة ورقمًا سحريًا، هكذا:</p>
 <pre><code>typedef struct {
     int size;
@@ -139,7 +139,7 @@ head   len:30   NULL
 } header_t;
 </code></pre>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-2.png" alt="الشكل 17.2"></p>
-<p><strong>الشكل 17.2:</strong> المحتويات التفصيلية للترويسة</p>
+<span class="content-anchor" id="Fig17.2"></span><p id="fig-17-2"><strong>الشكل 17.2:</strong> المحتويات التفصيلية للترويسة</p>
 <p>سيبدو المثال أعلاه كما ترى في الشكل 17.2. وحين يستدعي المستخدم <code>free(ptr)</code>، تستخدم المكتبة حسابًا بسيطًا على المؤشرات لمعرفة أين تبدأ الترويسة:</p>
 <pre><code>void free(void *ptr) {
     header_t *hptr = (header_t *) ptr - 1;
@@ -164,23 +164,23 @@ head-&gt;next   = NULL;
 </code></pre>
 <p>بعد تشغيل هذه الشيفرة تصبح حالة القائمة أنها تحتوي عنصرًا واحدًا حجمه 4088. نعم، هذه كومة صغيرة جدًا، لكنها تصلح مثالًا جيدًا لنا هنا. يحتوي المؤشر <code>head</code> على عنوان البداية لهذا النطاق؛ لنفترض أنه 16 ك.ب (وإن كان أي عنوان افتراضي آخر سيكون مناسبًا). وبهذا تبدو الكومة بصريًا كما ترى في الشكل 17.3.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-3.png" alt="الشكل 17.3"></p>
-<p><strong>الشكل 17.3:</strong> كومة فيها كتلة حرة واحدة</p>
+<span class="content-anchor" id="Fig17.3"></span><p id="fig-17-3"><strong>الشكل 17.3:</strong> كومة فيها كتلة حرة واحدة</p>
 <p>الآن لنتخيّل أن كتلة الذاكرة طُلبت، بحجم 100 بايت مثلًا. لتلبية هذا الطلب، ستجد المكتبة أولًا كتلة كبيرة بما يكفي لاستيعاب الطلب؛ ولأن هناك كتلة حرة واحدة فقط (حجمها 4088)، فستُختار هذه الكتلة. ثم تُقسم الكتلة إلى اثنتين: كتلة كبيرة بما يكفي لتلبية الطلب (مع الترويسة، كما وصفنا)، والكتلة الحرة المتبقية. وبافتراض ترويسة حجمها 8 بايتات (عددان صحيحان: الحجم والرقم السحري)، تبدو المساحة في الكومة الآن كما ترى في الشكل 17.4.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-4.png" alt="الشكل 17.4"></p>
-<p><strong>الشكل 17.4:</strong> الكومة: بعد تخصيص واحد</p>
+<span class="content-anchor" id="Fig17.4"></span><p id="fig-17-4"><strong>الشكل 17.4:</strong> الكومة: بعد تخصيص واحد</p>
 <p>وهكذا، عند طلب 100 بايت، خصّصت المكتبة 108 بايتات من الكتلة الحرة الواحدة القائمة، وأعادت مؤشرًا إليها (معلَّمًا بـ <code>ptr</code> في الشكل أعلاه)، وخزّنت معلومات الترويسة قبل المساحة المخصَّصة مباشرة لاستخدامها لاحقًا عند <code>free()</code>، وقلّصت العقدة الحرة الوحيدة في القائمة إلى 3980 بايتًا (4088 ناقص 108).</p>
 <p>لننظر الآن إلى الكومة حين تكون هناك ثلاث مناطق مخصَّصة، كل منها 100 بايت (أو 108 مع الترويسة). يوضّح الشكل 17.5 تصوّرًا لهذه الكومة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-5.png" alt="الشكل 17.5"></p>
-<p><strong>الشكل 17.5:</strong> المساحة الحرة مع ثلاث كتل مخصَّصة</p>
+<span class="content-anchor" id="Fig17.5"></span><p id="fig-17-5"><strong>الشكل 17.5:</strong> المساحة الحرة مع ثلاث كتل مخصَّصة</p>
 <p>وكما ترى فيه، أصبحت أول 324 بايتًا من الكومة مخصَّصة، ولذا نرى ثلاث ترويسات في تلك المساحة فضلًا عن ثلاث مناطق بحجم 100 بايت تستخدمها البرمجة المستدعية. وتبقى القائمة الحرة غير مشوّقة: عقدة واحدة فقط (يشير إليها <code>head</code>)، لكن حجمها الآن 3764 بايتًا فقط بعد التقسيمات الثلاثة. لكن ماذا يحدث حين تعيد البرمجة المستدعية بعض الذاكرة عبر <code>free()</code>؟</p>
 <p>في هذا المثال يعيد التطبيق الكتلة الوسطى من الذاكرة المخصَّصة، باستدعاء <code>free(16500)</code> (والقيمة 16500 نحصل عليها بإضافة بداية منطقة الذاكرة، 16384، إلى 108 الخاصة بالكتلة السابقة و8 بايتات ترويسة هذه الكتلة). وتظهر هذه القيمة في المخطط السابق بالمؤشر <code>sptr</code>.</p>
 <p>وتحدّد المكتبة فورًا حجم المنطقة الحرة، ثم تضيف الكتلة الحرة مرة أخرى إلى القائمة الحرة. وبافتراض أننا نُدرج في رأس القائمة الحرة، تبدو المساحة الآن هكذا (الشكل 17.6).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-6.png" alt="الشكل 17.6"></p>
-<p><strong>الشكل 17.6:</strong> المساحة الحرة مع كتلتين مخصَّصتين</p>
+<span class="content-anchor" id="Fig17.6"></span><p id="fig-17-6"><strong>الشكل 17.6:</strong> المساحة الحرة مع كتلتين مخصَّصتين</p>
 <p>أصبحت لدينا الآن قائمة تبدأ بكتلة حرة صغيرة (100 بايت، يشير إليها رأس القائمة) وكتلة حرة كبيرة (3764 بايتًا). وأخيرًا تحتوي قائمتنا على أكثر من عنصر واحد! ونعم، المساحة الحرة مجزأة، وهو أمر مؤسف لكنه شائع.</p>
 <p>مثال أخير: لنفترض الآن أن الكتلتين المستخدمتين الأخيرتين حُرّرت. بدون الالتئام تنتهي بتجزئة (الشكل 17.7).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-7.png" alt="الشكل 17.7"></p>
-<p><strong>الشكل 17.7:</strong> قائمة حرة غير ملتئمة</p>
+<span class="content-anchor" id="Fig17.7"></span><p id="fig-17-7"><strong>الشكل 17.7:</strong> قائمة حرة غير ملتئمة</p>
 <p>وكما ترى من الشكل، أصبح لدينا فوضى كبيرة الآن! لماذا؟ ببساطة، نسينا التئام القائمة. فرغم أن الذاكرة كلها حرة، فهي مقطّعة إلى قطع، فتبدو الذاكرة مجزأة رغم أنها ليست كذلك. والحل بسيط: تجوّل في القائمة والئم بين الكتل المتجاورة؛ وحين تنتهي، ستعود الكومة كاملة مرة أخرى.</p>
 <h3 id="growing-the-heap-تنمية-الكومة"><bdi>Growing The Heap </bdi>(تنمية الكومة)</h3>
 <p>ينبغي أن نناقش آلية أخيرة موجودة في كثير من مكتبات التخصيص. وبالتحديد، ماذا تفعل إذا نفدت مساحة الكومة؟ أبسط مقاربة هي الإخفاق فقط. وفي بعض الحالات يكون ذلك الخيار الوحيد، ومن ثم فإن إعادة <code>NULL</code> مقاربة كريمة. لا تشعر بالسوء! فقد حاولت، ومع أنك فشلت، فقد قاتلت قتال الشرفاء.</p>
@@ -226,7 +226,7 @@ head-&gt;next   = NULL;
 <p>لأن الالتئام حاسم للمخصِّص، صُمّمت بعض المقاربات حول جعل الالتئام بسيطًا. ومن الأمثلة الجيدة المخصِّص الرفيقي الثنائي [K65].</p>
 <p>في نظام كهذا، تُتصوَّر الذاكرة الحرة أولًا كمساحة واحدة كبيرة حجمها 2 أس N. وعند تقديم طلب الذاكرة، يقسم البحث عن المساحة الحرة المساحة بالتنصيف تكرارًا حتى يُعثر على كتلة كبيرة بما يكفي لاستيعاب الطلب (وحيث يؤدي تقسيم آخر إلى اثنتين إلى مساحة صغيرة جدًا). وعند هذه النقطة تُعاد الكتلة المطلوبة إلى المستخدم. وهذا مثال على مساحة حرة حجمها 64 ك.ب تُقسَّم في البحث عن كتلة بحجم 7 ك.ب (الشكل 17.8، صفحة 15).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-freespace-8.png" alt="الشكل 17.8"></p>
-<p><strong>الشكل 17.8:</strong> مثال على كومة يديرها المخصِّص الرفيقي</p>
+<span class="content-anchor" id="Fig17.8"></span><p id="fig-17-8"><strong>الشكل 17.8:</strong> مثال على كومة يديرها المخصِّص الرفيقي</p>
 <p>في المثال تُخصَّص الكتلة اليسرى التي حجمها 8 ك.ب (كما يدل على ذلك الظل الأغمق من الرمادي) وتُعاد إلى المستخدم؛ لاحظ أن هذا المخطط قد يعاني من التجزئة الداخلية، لأنك لا تستطيع منح سوى كتل بأحجام قوى العدد اثنين.</p>
 <p>ويكمن جمال التخصيص الرفيقي في ما يحدث حين تُحرَّر تلك الكتلة. فعند إعادة كتلة 8 ك.ب إلى القائمة الحرة، يتحقق المخصِّص مما إذا كانت «رفيقتها» البالغة 8 ك.ب حرة؛ فإن كانت، يلئم الكتلتين في كتلة بحجم 16 ك.ب. ثم يتحقق المخصِّص مما إذا كانت رفيقة كتلة 16 ك.ب لا تزال حرة؛ فإن كانت، يلئم تلك الكتلتين. وتستمر عملية الالتئام التعاودية هذه صعودًا في الشجرة، إما مستعادة المساحة الحرة كلها أو متوقفة حين تُوجد رفيقة قيد الاستخدام.</p>
 <p>سبب نجاح التخصيص الرفيقي على هذا النحو هو سهولة تحديد رفيقة كتلة معيّنة. وكيف ذلك، تسأل؟ فكّر في عناوين الكتل في المساحة الحرة أعلاه. فإن فكّرت بعناية كافية، سترى أن عنوان كل زوج رفيقين يختلف ببت واحد فقط؛ وأي بت يُحدده المستوى في شجرة الرفاق. وبهذا أصبحت لديك فكرة أساسية عن كيفية عمل مخططات التخصيص الرفيقي الثنائي. ولمزيد من التفاصيل، كما هو الحال دائمًا، انظر مسح ويلسون [W+95].</p>
@@ -286,7 +286,7 @@ head-&gt;next   = NULL;
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -294,8 +294,8 @@ head-&gt;next   = NULL;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

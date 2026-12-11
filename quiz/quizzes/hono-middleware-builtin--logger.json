@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما الذي يسجّله وسيط logger لكل طلب؟",
       "options": [
-        "أسماء الوسائط التي عملت في الطلب",
+        "محتوى جسم الطلب والاستجابة كاملين",
         "الطلب الوارد والاستجابة الصادرة",
         "أخطاء التطبيق وحدها دون الطلبات الناجحة",
-        "محتوى جسم الطلب والاستجابة كاملين"
+        "أسماء الوسائط التي عملت في الطلب"
       ],
       "answer": [
         "1"
@@ -25,10 +25,10 @@
       "difficulty": 4,
       "prompt": "كيف تعطّل تلوين رموز الحالة في السجل؟",
       "options": [
-        "بضبط NODE_ENV على production",
         "باستخدام PrintFunc يطبع نصًا عاديًا",
+        "بتمرير colorize: false إلى logger",
         "بتعيين متغير البيئة NO_COLOR",
-        "بتمرير colorize: false إلى logger"
+        "بضبط NODE_ENV على production"
       ],
       "answer": [
         "2"
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "لماذا تخرج السجلات نصًا عاديًا على Cloudflare Workers؟",
       "options": [
-        "لأن Workers ليس لديها process.env",
-        "لأن logger لا يعمل على Workers إلا بنص عادي",
         "لأن NO_COLOR مضبوط افتراضيًا في Workers",
-        "لأن وسيط secureHeaders يمنع رموز ANSI"
+        "لأن Workers ليس لديها process.env",
+        "لأن وسيط secureHeaders يمنع رموز ANSI",
+        "لأن logger لا يعمل على Workers إلا بنص عادي"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لاحظ أن Cloudflare Workers ليس لديها process.env كائن، لذا سيتحوّل افتراضيًا إلى مخرجات سجل نصية عادية»، فلا تُقرأ NO_COLOR منه."
     },
@@ -58,12 +58,12 @@
       "prompt": "كيف تخصص شكل السجل؟",
       "options": [
         "بتعيين app.logger إلى دالة مخصّصة",
-        "بتمرير كائن خيارات فيه format نصي",
         "بتركيب logger مرتين بأسماء مختلفة",
-        "بتمرير دالة PrintFunc إلى logger"
+        "بتمرير دالة PrintFunc إلى logger",
+        "بتمرير كائن خيارات فيه format نصي"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يقبل وسيط السجل (Logger Middleware) خيارًا اختياريًا PrintFunc كدالة كمعامل»، وتوقيعه (str: string, ...rest: string[]) كما في customLogger."
     }

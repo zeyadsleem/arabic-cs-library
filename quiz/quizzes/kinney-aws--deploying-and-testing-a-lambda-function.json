@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/deploying-and-testing-a-lambda-function",
-  "title": "نشر دالة Lambda واختبارها",
+  "title": "Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "إلى أيّ حجم ينتفخ ملف zip عند استيراد AWS SDK؟",
       "options": [
         "50 MB",
+        "37 MB",
         "3.7 MB",
-        "370 MB",
-        "37 MB"
+        "370 MB"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«ينتفخ ملف zip إلى **37 MB**»"
     },
@@ -27,8 +27,8 @@
       "options": [
         "37 MB",
         "50 MB",
-        "10 MB",
-        "500 MB"
+        "500 MB",
+        "10 MB"
       ],
       "answer": [
         "1"

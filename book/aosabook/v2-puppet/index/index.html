@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -124,7 +124,7 @@
 <li>يستخدم الـ <strong>parser (المُحلِّل)</strong> معلومات النظام تلك ووحدات Puppet الموجودة على القرص المحلي لتجميع إعداد لهذا المضيف بعينه، ثم يعيده إلى الوكيل.</li>
 <li>يطبّق الوكيل ذلك الإعداد محليًا، مما يؤثّر في الحالة المحلية للمضيف، ثم يودع التقرير الناتج لدى الخادم.</li>
 </ol>
-<p><img src="/arabic-cs-library/images/aosabook/v2-puppet-dataflow.webp" alt="" id="fig.puppet.dataflow"> الشكل 18.1: تدفّق بيانات Puppet <img src="/arabic-cs-library/images/aosabook/v2-puppet-TimingDiagram.webp" alt="" id="fig.puppet.timing"> الشكل 18.2: تنسيق تدفّق البيانات بين عمليات Puppet ومكوّناته</p>
+<span class="content-anchor" id="Fig18.1"></span><p id="fig-18-1"><img src="/arabic-cs-library/images/aosabook/v2-puppet-dataflow.webp" alt="" id="fig.puppet.dataflow"> الشكل 18.1: تدفّق بيانات Puppet <img src="/arabic-cs-library/images/aosabook/v2-puppet-TimingDiagram.webp" alt="" id="fig.puppet.timing"> الشكل 18.2: تنسيق تدفّق البيانات بين عمليات Puppet ومكوّناته</p>
 <p>وهكذا يملك الوكيل وصولًا إلى معلومات نظامه، وإعداده، وكل تقرير ينتجه. أمّا الخادم فيملك نسخًا من كل هذه البيانات، إضافةً إلى الوصول إلى جميع وحدات Puppet، وإلى أي قواعد بيانات وخدمات خلفية قد تلزم لتجميع الإعداد.</p>
 <p>إلى جانب المكوّنات التي تدخل في مسار العمل هذا، والتي سنتناولها تاليًا، هناك كثير من أنواع البيانات التي يستخدمها Puppet في التواصل الداخلي. وهذه الأنواع حاسمة، لأنها الوسيلة التي يتم بها كل التواصل، وهي أنواع عامة يمكن لأي أدوات أخرى أن تنتجها أو تستهلكها.</p>
 <p>أهم أنواع البيانات هي:</p>
@@ -247,7 +247,7 @@ end
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -255,8 +255,8 @@ end
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

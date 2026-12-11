@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -138,7 +138,7 @@ MyProject
 </code></pre>
 <p>وعليه، فإنَّ تثبيتَ مشروعٍ ما أو الحصولَ على معلوماتٍ عنه يتمّ دائمًا باستدعاء <code>Distutils</code> من خلال هذا الملف. فمثلًا، لمعرفة اسم المشروع:</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-setup-py.webp" alt="الإعداد" id="fig.packaging.setup"></p>
-<p>الشكل 14.1: الإعداد</p>
+<span class="content-anchor" id="Fig14.1"></span><p id="fig-14-1">الشكل 14.1: الإعداد</p>
 <p>وبذلك يكون <code>setup.py</code> هو الطريقة التي يتفاعل بها الجميع مع المشروع، سواء لبنائه أو تغليفه أو نشره أو تثبيته. يصف المطوّر محتوى مشروعه عبر الخيارات التي يمرّرها إلى دالة، ويستعمل ذلك الملف في كلِّ مهامِّ التغليف التي يقوم بها. كما تستخدمه أدواتُ التثبيت لتثبيت المشروع على النظام الهدف.</p>
 <pre><code class="language-bash">$ python setup.py --name
 Building lxml version 2.2.
@@ -164,7 +164,7 @@ Building against libxml2/libxslt <span class="hljs-keyword">in</span> the follow
 <p>هذه الحقولُ قابلةٌ في معظمها بسهولةٍ لمطابقةِ نظائرها في أنظمة التغليف الأخرى.</p>
 <p>وفهرسُ حزم بايثون (Python Package Index) أي PyPI<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>، وهو مستودعٌ مركزيٌّ للحزم مثل CPAN، يستطيع تسجيلَ المشاريع ونشرَ الإصدارات عبر أوامر <code>register</code> و <code>upload</code> في <code>Distutils</code>. يبني الأمرُ <code>register</code> ملفَّ <code>Metadata</code> ويرسله إلى PyPI، مما يتيح للناس والأدوات—مثل أدوات التثبيت—تصفّحَها عبر صفحات الويب أو عبر خدمات الويب.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-pypi.webp" alt="مستودع PyPI" id="fig.packaging.pypi"></p>
-<p>الشكل 14.2: مستودع PyPI</p>
+<span class="content-anchor" id="Fig14.2"></span><p id="fig-14-2">الشكل 14.2: مستودع PyPI</p>
 <p>يمكنك تصفّحَ المشاريع حسب <code>Classifiers</code>، والحصولَ على اسم المؤلِّف وعنوان المشروع. وفي الوقت نفسه، يمكن استعمالُ <code>Requires</code> لتعريف تبعياتٍ على وحدات بايثون. ويُستخدَم الخيارُ <code>requires</code> لإضافة عنصر بياناتٍ وصفيةٍ من نوع <code>Requires</code> إلى المشروع:</p>
 <pre><code class="language-python"><span class="hljs-keyword">from</span> distutils.core <span class="hljs-keyword">import</span> setup
 
@@ -188,7 +188,7 @@ else:
 <p>وهذا يفاقم المشكلةَ فعليًّا. تذكَّر أنَّ السكربت يُستخدَم لبناء أرشيفاتِ المصدر التي تُنشر بعد ذلك للعالم عبر PyPI. وهذا يعني أنَّ ملفَّ <code>Metadata</code> الساكنَ المُرسَل إلى PyPI يعتمد على المنصّة التي صُرِّف عليها. بمعنىً آخر، لا سبيلَ إلى الإشارة في الحقل بياناتٍ وصفية إلى أنَّه خاصٌّ بمنصّة بعينها.</p>
 <h3 id="1433-architecture-of-pypi-بنية-pypi"><bdi>14.3.3. Architecture of PyPI </bdi>(بنيةُ PyPI)</h3>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-pypi-workflow.webp" alt="سير عمل PyPI" id="fig.packaging.workflow"></p>
-<p>الشكل 14.3: سير عمل PyPI</p>
+<span class="content-anchor" id="Fig14.3"></span><p id="fig-14-3">الشكل 14.3: سير عمل PyPI</p>
 <p>وكما ذُكر سابقًا، فإنَّ PyPI فهرسٌ مركزيٌّ لمشاريع بايثون، يستطيع الناسُ تصفّحَ المشاريع القائمة حسب الفئة أو تسجيلَ أعمالهم الخاصة. ويمكن رفع التوزيعات المصدرية أو الثنائية وإضافتُها إلى مشروعٍ قائم، ثمَّ تنزيلُها للتثبيت أو للدراسة. كما يقدِّم PyPI خدماتِ ويبٍ يمكن أن تستعملَها أدواتٌ مثل أدوات التثبيت.</p>
 <h4><bdi>Registering Projects and Uploading Distributions </bdi>(تسجيل المشاريع ورفع التوزيعات)</h4>
 <p>يتم تسجيلُ مشروعٍ في PyPI باستعمال الأمر <code>register</code> في <code>Distutils</code>. وهو يبني طلبَ POST يحتوي بيانات المشروع الوصفية، أيًّا كان إصدارُه. ويتطلَّب الطلبُ ترويسةَ Authorization، لأنَّ PyPI يستعمل <strong>Basic Authentication (المصادقةَ الأساسية)</strong> للتأكّد من أنَّ كلَّ مشروعٍ مسجَّلٍ مرتبطٌ بمستخدمٍ سجَّل مع PyPI أوّلًا. وتُحفَظ بياناتُ الاعتماد في إعدادات <code>Distutils</code> المحلية أو تُكتب في نافذة الاستجابة كلَّما استُدعي أمرُ <code>register</code>. وفيما يلي مثالٌ على استعماله:</p>
@@ -428,7 +428,7 @@ cfg = pkgutil.<span class="hljs-built_in">open</span>(<span class="hljs-string">
 </code></pre>
 <p>وهنا يشير المتغيِّر <code>{confdir}</code> إلى دليل إعدادات النظام، ويتضمَّن <code>{distribution.name}</code> اسمَ مشروع بايثون كما يوجد في البيانات الوصفية.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-find-file.webp" alt="العثور على ملف" id="fig.packaging.findfile"></p>
-<p>الشكل 14.4: العثور على ملف</p>
+<span class="content-anchor" id="Fig14.4"></span><p id="fig-14-4">الشكل 14.4: العثور على ملف</p>
 <p>ما دام ملفُّ البيانات الوصفية <code>RESOURCES</code> هذا يُنشأ وقت التثبيت، فإنَّ الواجهةَ البرمجيةَ ستجد للمطوّر موضعَ <code>mopy.cfg</code>. وبما أنَّ <code>config/mopy.cfg</code> هو المسارُ النسبيُّ بالنسبة إلى شجرة المشروع، فهذا يعني أننا نستطيع أيضًا أن نوفِّر وضعَ تطويرٍ تُولَّد فيه بياناتُ المشروع الوصفيةُ في موضعها وتُضاف إلى مسارات البحث في <code>pkgutil</code>.</p>
 <h4><bdi>Declaring Data Files </bdi>(تصريحُ ملفات البيانات)</h4>
 <p>عمليًّا، يستطيع المشروعُ تحديدُ مواضع ملفاتِ البياناتِ التي ينبغي أن تصل إليها بتعريفِ <strong>mapper (مُوجِّه)</strong> في ملفِّ <code>setup.cfg</code> الخاصِّ به. والمُوجِّهُ قائمةٌ من ثنائيات <code>(نمط بأسلوب glob، هدف)</code>. ويشير كلُّ نمطٍ إلى أحد عدّة ملفاتٍ في شجرة المشروع، بينما الهدفُ هو مسارُ تثبيتٍ قد يحتوي متغيّراتٍ بين أقواس مربّعة. فمثلًا، قد يبدو ملفُ <code>setup.cfg</code> الخاصُّ بـ <code>MPTools</code> كما يلي:</p>
@@ -439,11 +439,11 @@ resources =
 </span></code></pre>
 <p>وستوفِّر وحدةُ <code>sysconfig</code> وتوثِّق قائمةً محدَّدةً من المتغيّرات التي يمكن استخدامها، مع قيمٍ افتراضيةٍ لكل منصّة. فمثلًا، <code>{confdir}</code> هو <code>/etc</code> على Linux. ويستطيع المُثبِّتاتُ إذن استخدامَ هذا المُوجِّهِ مقترنًا بـ <code>sysconfig</code> وقتَ التثبيت ليعرفوا أين ينبغي وضعُ الملفات. وفي النِّهاية، سيولِّدون ملفَّ <code>RESOURCES</code> المذكورَ سابقًا ضمن البيانات الوصفية المُثبَّتة، ليتمكّن <code>pkgutil</code> من العثور على الملفات مجدَّدًا.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-installer.webp" alt="المُثبِّت" id="fig.packaging.installer"></p>
-<p>الشكل 14.5: المُثبِّت</p>
+<span class="content-anchor" id="Fig14.5"></span><p id="fig-14-5">الشكل 14.5: المُثبِّت</p>
 <h3 id="1444-pypi-improvements-تحسينات-pypi"><bdi>14.4.4. PyPI Improvements </bdi>(تحسيناتُ PyPI)</h3>
 <p>ذكرتُ سابقًا أنَّ PyPI كان نقطةَ فشلٍ وحيدةً فعليًّا. يعالج PEP 380 هذه المشكلةَ بتعريفِ بروتوكولِ <strong>mirroring (نسخٍ متطابق)</strong> كي يتمكّن المستخدمون من الرجوعِ إلى خوادمَ بديلةٍ حين يتعطَّل PyPI. والهدفُ هو تمكين أعضاء المجتمع من تشغيل <strong>mirrors (مرايا)</strong> حول العالم.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-packaging-mirroring.webp" alt="النسخ المتطابق" id="fig.packaging.mirroring"></p>
-<p>الشكل 14.6: النسخ المتطابق</p>
+<span class="content-anchor" id="Fig14.6"></span><p id="fig-14-6">الشكل 14.6: النسخ المتطابق</p>
 <p>تُتاح قائمةُ المرايا في صورةِ قائمةٍ من أسماءِ المضيفات على الشكل <code>X.pypi.python.org</code>، حيث يقع <code>X</code> في التسلسل <code>a,b,c,&amp;hellip;,aa,ab,&amp;hellip;</code>. إنَّ <code>a.pypi.python.org</code> هو <strong>master (الخادمُ الرئيس)</strong>، وتبدأ المرايا من b. ويشير سجلُّ CNAME باسم <code>last.pypi.python.org</code> إلى اسمِ المضيف الأخير، فيستطيع العملاءُ الذين يستخدمون PyPI الحصولَ على قائمةِ المرايا بالنظر في سجلّ CNAME.</p>
 <p>فمثلًا، يخبرنا هذا الاستدعاء بأنَّ آخر مرآةٍ هي <code>h.pypi.python.org</code>، ما يعني أنَّ لدى PyPI حاليًّا ستَّ مرايا (من b إلى h):</p>
 <pre><code class="language-python"><span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">import</span> socket
@@ -573,7 +573,7 @@ resources =
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -581,8 +581,8 @@ resources =
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

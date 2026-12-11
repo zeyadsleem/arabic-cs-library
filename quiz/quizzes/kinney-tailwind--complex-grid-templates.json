@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/complex-grid-templates",
-  "title": "قوالب Grid المعقّدة",
+  "title": "Complex Grid Templates (قوالب Grid المعقّدة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "فيمَ تتحكّم أدوات الشبكة في Tailwind؟",
       "options": [
-        "الألوان",
+        "ترتيب العناصر في الصفحة بحسب قيمة `order` لكلّ عنصر",
+        "المسافات بين الأعمدة وقيم `gap` داخل الشبكة فقط",
         "بنية الشبكة ووضع العناصر",
-        "الخطوط",
-        "الظلال"
+        "ألوان الأعمدة والصفوف وحدودها الداخلية عند التصيير"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«يوفّر Tailwind CSS **utilities (أدوات)** لتخطيطات **grid (الشبكة)**، تتحكّم في بنية الـ grid وفي وضع العناصر.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أي خاصيتي CSS تقابلان هذه الأدوات؟",
       "options": [
-        "`grid-gap` و`grid-auto-flow`",
-        "`flex` و`order`",
-        "`columns` و`rows`",
+        "`grid-auto-flow` و`grid-gap` معًا في قاعدة واحدة",
+        "`grid-template-areas` و`grid-auto-rows` في قاعدة واحدة",
+        "`grid-area` و`grid-row-start` لكلّ عنصر على حِدة",
         "`grid-template-columns` و`grid-template-rows`"
       ],
       "answer": [

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-cs3110/conc/index",
+  "title": "التزامن",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-cs3110/conc/index//gui-concurrency",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تحتاج واجهات المستخدم الرسومية التزامن؟",
+      "options": [
+        "إبقاء الواجهة مستجيبة",
+        "لتقليل استهلاك الذاكرة",
+        "لتجنّب فحص الأنواع",
+        "لتسريع التصريف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "استجابة الواجهة: «تعتمد على التزامن لإبقاء الواجهة مستجيبة بينما يستمر الحساب في الخلفية»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/conc/index//promises",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوعود؟",
+      "options": [
+        "مكتبة لاختبار الوحدات",
+        "نوع من أنواع البيانات الجبرية",
+        "تنظيم الحسابات المتزامنة",
+        "آلية لتصريف الوحدات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تنظيم التزامن: «سنتعلم الوعود (promises)، وهي طريقة لتنظيم الحسابات المتزامنة»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/conc/index//lwt-lib",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة OCaml تنفّذ الوعود؟",
+      "options": [
+        "OUnit",
+        "Lwt",
+        "Core",
+        "Base"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مكتبة الوعود: «وسنرى مكتبة في OCaml تُسمى Lwt تنفّذ الوعود»"
+    },
+    {
+      "id": "/book/ocaml-cs3110/conc/index//monad",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "على أي مفهوم تستند هذه المكتبة جزئيًّا؟",
+      "options": [
+        "الاستدلال المحلي",
+        "الموناد",
+        "المتتاليات الكسولة",
+        "التحليل المُستهلَك"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "موناد: «إلى مفهوم الموناد»"
+    }
+  ]
+}

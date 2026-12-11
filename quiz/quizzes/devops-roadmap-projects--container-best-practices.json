@@ -1,0 +1,71 @@
+{
+  "id": "devops-roadmap/projects/container-best-practices",
+  "title": "Use-Case Project: Apply Docker Containers Best Practices (مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "three-tasks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المهام الثلاث لمشروع الحاويات؟",
+      "options": [
+        "كتابة Dockerfile وتطبيق الممارسات وخط CI",
+        "إعادة كتابة التطبيق بلغة أخرى ثم تغليفه",
+        "بناء صورة واختبارها ثم رفعها إلى مستودع خاص",
+        "كتابة Kubernetes manifests ونشرها على عنقود"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ Dockerfile لتغليف المشروع في حاوية» و«طبّق أفضل ممارسات حاويات Docker» و«أنشئ خط أنابيب CI لأتمتة فحوص أفضل الممارسات»"
+    },
+    {
+      "id": "security-practices",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي الممارسات التالية من ممارسات الأمان في المشروع؟",
+      "options": [
+        "استخدام المراحل المتعدّدة للصورة",
+        "استخدام ذاكرة بناء Docker المؤقّتة",
+        "استخدام ENTRYPOINT مع CMD",
+        "مستخدم غير جذري وفحص ثغرات الصورة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استخدم مستخدمًا غير جذري (non-root)» و«افحص ثغرات الصورة» ضمن ممارسات الأمان"
+    },
+    {
+      "id": "image-practices",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الممارسة التي تخصّ حجم الصورة وبنائها؟",
+      "options": [
+        "تثبيت آخر إصدار من كل مكتبة داخل الصورة",
+        "استخدام المراحل المتعدّدة متى أمكن",
+        "تشغيل عدّة تطبيقات في الصورة الواحدة",
+        "نسخ مجلّد المشروع كاملاً بلا ملفّ تجاهل"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«استخدم المراحل المتعدّدة (multi-stage) متى أمكن» ضمن ممارسات الصورة، ومنها «أنشئ صورة بالحجم الأمثل»"
+    },
+    {
+      "id": "entrypoint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي ممارسة تُذكر في قسم الممارسات المتنوّعة؟",
+      "options": [
+        "تشغيل الحاوية بمستخدم الجذر افتراضياً",
+        "تضمين ملفّات .env داخل الصورة",
+        "استخدام ADD بدل COPY دائماً",
+        "استخدام ENTRYPOINT مع CMD"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«استخدم ENTRYPOINT مع CMD» في قسم الممارسات المتنوّعة"
+    }
+  ]
+}

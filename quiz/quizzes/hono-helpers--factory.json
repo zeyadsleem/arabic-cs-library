@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يوفّره الجمع بين createFactory<Env>() وfactory.createApp()؟",
       "options": [
-        "ضبط نوع Env في مكان واحد",
-        "إنشاء نسخة تطبيق مستقلة لكل طلب تلقائيًا",
         "تحويل المتغيرات إلى ارتباطات مكتوبة في Bindings",
-        "تسجيل الوسائط تلقائيًا على كل المسارات"
+        "تسجيل الوسائط تلقائيًا على كل المسارات",
+        "ضبط نوع Env في مكان واحد",
+        "إنشاء نسخة تطبيق مستقلة لكل طلب تلقائيًا"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "بدون المصنع يُضبط Env مرتين: في new Hono<Env>() وفي createMiddleware<Env>()، أما «باستخدام createFactory() و createApp()، يمكنك ضبط Env في مكان واحد فقط»."
     },
@@ -25,9 +25,9 @@
       "difficulty": 4,
       "prompt": "كيف تُركَّب المعالجات التي أنشأها factory.createHandlers() على مسار؟",
       "options": [
-        "باستدعاء كل معالج يدويًا داخل معالج واحد",
-        "بنشرها في app.get: ...handlers",
         "بتمريرها إلى app.use وحدها دون app.get",
+        "بنشرها في app.get: ...handlers",
+        "باستدعاء كل معالج يدويًا داخل معالج واحد",
         "بتسجيلها عبر factory.mount على المسار"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما علاقة createMiddleware() بـ factory.createMiddleware()؟",
       "options": [
-        "كلاهما مستقل، والفرق أن الأولى لا تحفظ الأنواع",
         "createMiddleware() تُنشئ مصنعًا جديدًا في كل استدعاء",
-        "factory.createMiddleware() مهجورة لصالح createMiddleware()",
-        "createMiddleware() اختصار لـ factory.createMiddleware()"
+        "كلاهما مستقل، والفرق أن الأولى لا تحفظ الأنواع",
+        "createMiddleware() اختصار لـ factory.createMiddleware()",
+        "factory.createMiddleware() مهجورة لصالح createMiddleware()"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«createMiddleware() اختصار لـ factory.createMiddleware()»، وكلاهما ينشئ وسيطًا مخصّصًا مع الحفاظ على الأنواع."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "ما وظيفة خيار initApp في createFactory؟",
       "options": [
-        "تحميل متغيرات البيئة قبل إنشاء المصنع",
-        "تسجيل معالجات الأخطاء في التطبيق الجديد",
         "تهيئة التطبيق الذي أنشأه createApp",
-        "تشغيل التطبيق على منفذ محدد عند الاستيراد"
+        "تحميل متغيرات البيئة قبل إنشاء المصنع",
+        "تشغيل التطبيق على منفذ محدد عند الاستيراد",
+        "تسجيل معالجات الأخطاء في التطبيق الجديد"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«createFactory() يمكنه استقبال initApp خيار لتهيئة app أنشأه createApp()»، كما في مثال factory-with-db الذي يضيف وسيطًا يضبط c.set('db', ...)."
     }

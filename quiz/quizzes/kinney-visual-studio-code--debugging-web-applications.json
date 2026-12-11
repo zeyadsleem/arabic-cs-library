@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/debugging-web-applications",
-  "title": "تنقيح تطبيقات الويب",
+  "title": "Debugging Web Applications (تنقيح تطبيقات الويب)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يُضاف إليه إعداد التنقيح؟",
       "options": [
+        "`tasks.json`",
         "`.vscode/launch.json`",
         "`settings.json`",
-        "`tasks.json`",
         "`package.json`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
     },
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "ما نوع المُنقّح في الإعداد؟",
       "options": [
-        "`node`",
-        "`chrome`",
         "`edge`",
-        "`firefox`"
+        "`node`",
+        "`firefox`",
+        "`chrome`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
-      "explanation": "«\"type\": \"chrome»"
+      "explanation": "الإعداد يحدّد النوع chrome، أي أن المُنقّح هو متصفح Chrome عبر إضافة التنقيح المرفقة بـ Visual Studio Code."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/typeset",
-  "title": "عرض الخطوط باستخدام Typeset",
+  "title": "Type Set (عرض الخطوط باستخدام Typeset)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُشبَّه كتلة Typeset؟",
       "options": [
+        "بالملحقات في Storybook",
         "بلوحات الألوان ومعارض الأيقونات",
-        "بأدوات التحكم",
-        "بالاختبارات",
-        "بالملحقات"
+        "بالاختبارات في التكامل",
+        "بأدوات التحكّم في اللوحة"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«مثل [لوحات الألوان](https://stevekinney.com/courses/storybook/color-palette) و[معارض الأيقونات](https://stevekinney.com/courses/storybook/icon-gallery)، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات»"
     },
@@ -26,12 +26,12 @@
       "prompt": "من أي حزمة يُستورد Meta وTypeset؟",
       "options": [
         "@storybook/react",
-        "@storybook/blocks",
+        "storybook",
         "@storybook/addon-docs",
-        "storybook"
+        "@storybook/blocks"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«import { Meta, Typeset } from '@storybook/blocks'»"
     }

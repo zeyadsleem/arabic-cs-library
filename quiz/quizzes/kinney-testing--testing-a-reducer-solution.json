@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-a-reducer-solution",
-  "title": "الحل: اختبار مخفّض (reducer) في Zod",
+  "title": "Solution: Testing a Reducer in Zod (الحل: اختبار مخفّض في Zod)",
   "version": 1,
   "questions": [
     {
@@ -9,15 +9,15 @@
       "difficulty": 2,
       "prompt": "ماذا يُستورد في المثال؟",
       "options": [
-        "`useReducer` فقط",
-        "`createStore`",
-        "`configureStore`",
-        "`reducer` و`add` و`remove` و`toggle`"
+        "بينما يُستورد `toggle` وحده من ملفّ الاختبار نفسه",
+        "`useReducer` و`useState` من مكتبة React",
+        "`reducer` و`add` و`remove` و`toggle`",
+        "`createStore` و`dispatch` و`subscribe` معًا"
       ],
       "answer": [
-        "3"
+        "2"
       ],
-      "explanation": "«import reducer»"
+      "explanation": "المثال يستورد reducer وadd وremove وtoggle من ملف المخفّض، ثم يختبر كل انتقال حالة على حدة."
     },
     {
       "id": "trs-kinds",
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما نوعا الاختبارات اللذان يذكرهما الكاتب؟",
       "options": [
-        "اختبارات أثناء التطوير واختبارات أثناء الصيانة",
-        "اختبارات الوحدة والتكامل",
-        "اختبارات الشبكة والواجهة",
-        "اختبارات الأداء والأمان"
+        "اختبارات اللقطات واختبارات الأداء تحت الحمل",
+        "بينما يذكر اختبارات قبل النشر واختبارات بعده",
+        "اختبارات الوحدة واختبارات التكامل بينها",
+        "اختبارات أثناء التطوير واختبارات أثناء الصيانة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«هناك الاختبارات التي أكتبها عندما أطوّر الشيفرة، والاختبارات التي أكتبها عندما أصون الشيفرة.»"
     }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/icon-gallery",
-  "title": "معرض الأيقونات",
+  "title": "Icon Gallery (معرض الأيقونات)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما القاعدة العملية للأيقونات في نظام التصميم؟",
       "options": [
-        "أكبر عدد ممكن",
-        "أيقونة واحدة",
-        "لا أيقونات",
+        "أيقونة واحدة فقط في كلّ مكوّن من المكوّنات",
+        "أكبر عدد ممكن من الأيقونات في النظام",
+        "لا أيقونات إطلاقًا في نظام التصميم",
         "أكبر عدد تحتاج إليه وأقل عدد يمكنك تدبّره"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي كتلة في Storybook تُستخدم لعرض الأيقونات؟",
       "options": [
-        "`IconGallery`",
         "`ColorPalette`",
-        "`Typeset`",
-        "`Canvas`"
+        "`IconGallery`",
+        "`Canvas`",
+        "`Typeset`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«وكتلة `IconGallery`»"
     }

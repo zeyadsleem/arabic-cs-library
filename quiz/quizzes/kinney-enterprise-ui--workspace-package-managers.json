@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/workspace-package-managers",
-  "title": "npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل",
+  "title": "npm vs pnpm vs Bun: Workspace Package Managers (npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ أوامر تفرض تثبيتًا مجمّدًا في CI؟",
       "options": [
-        "`npm ci` و`pnpm install --frozen-lockfile` و`bun install --frozen-lockfile`",
-        "`npm install`",
-        "`pnpm add`",
-        "`bun run`"
+        "تثبيت عادي بلا أي قفل مجمّد في خط CI",
+        "`bun run` فقط لا غير",
+        "`npm install` و`pnpm add` و`bun add` معًا في كل خط تكامل مستمر في المستودع",
+        "`npm ci` و`pnpm install --frozen-lockfile` و`bun install --frozen-lockfile`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«افرض سلوك التثبيت المجمّد في CI (`npm ci`، و`pnpm install --frozen-lockfile`، و`bun install --frozen-lockfile`).»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أيّ مدير حزم يتبع نموذج `node_modules` الأكثر ألفة؟",
       "options": [
-        "pnpm",
-        "npm",
         "Yarn PnP",
-        "Bun"
+        "npm",
+        "Bun",
+        "pnpm"
       ],
       "answer": [
         "1"

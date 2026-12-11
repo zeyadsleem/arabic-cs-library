@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/using-zod-with-express",
-  "title": "استخدام Zod مع Express",
+  "title": "Using Zod with Express (استخدام Zod مع Express)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الصيغة المفضّلة للبريد في Zod v4؟",
       "options": [
-        "`z.string().email()`",
         "`z.mail()`",
         "`z.format('email')`",
-        "`z.email()`"
+        "`z.email()`",
+        "`z.string().email()`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«في Zod v4، يُفضَّل استخدام `z.email()` بدلًا من `z.string().email()`.»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "`z.uuid()`",
         "`z.id()`",
-        "`z.guid()`",
-        "`z.string()`"
+        "`z.string()`",
+        "`z.guid()`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«فاستخدم `z.guid()` للحصول على السلوك المتوافق مع v3.»"
     }

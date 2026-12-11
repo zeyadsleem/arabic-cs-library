@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/writing-a-lambda-at-edge-function",
-  "title": "كتابة دالة Lambda@Edge",
+  "title": "Writing a Lambda@Edge Function (كتابة دالة Lambda@Edge)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يعيش الطلب في حدث Lambda@Edge؟",
       "options": [
-        "في `event.request`",
-        "في `event.body`",
-        "في `event.Records[0].cf.request`",
-        "في `event.headers`"
+        "في `event.request` مباشرة",
+        "في `event.headers` فقط",
+        "في `event.body` كما في CloudFront",
+        "في `event.Records[0].cf.request`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يعيش الطلب في `event.Records[0].cf.request` — لا في `event.request` كما في CloudFront Functions.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم مجموعة سجلات ينشئ Lambda@Edge؟",
       "options": [
-        "مجموعة واحدة في `us-east-1`",
         "مجموعة لكل منطقة نُفّذت فيها الدالة لا في `us-east-1` فقط",
-        "لا مجموعات",
-        "مجموعتان"
+        "لا مجموعات إطلاقًا",
+        "مجموعتان لكل توزيع",
+        "مجموعة واحدة في `us-east-1` لكل توزيع وكل نسخة حافة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«فـ Lambda@Edge ينشئ مجموعة سجلات لكل منطقة، لا في `us-east-1` فقط:»"
     }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/vscode-extension-scaffold",
-  "title": "تهيئة هيكل إضافة",
+  "title": "Scaffolding an Extension (تهيئة هيكل إضافة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي أداة تُستخدم لوضع الشيفرة القالبية؟",
       "options": [
+        "Nx",
         "Vite",
         "Webpack",
-        "Yeoman",
-        "Nx"
+        "Yeoman"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«وضع الشيفرة القالبية (boilerplate) لإضافة أمر مباشر نسبيًا بمساعدة صديقنا القديم [Yeoman]»"
     },

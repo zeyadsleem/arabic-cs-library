@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/api-gateway-stages-and-custom-domains",
-  "title": "المراحل والنشر والنطاقات المخصّصة",
+  "title": "Stages, Deployments, and Custom Domains (المراحل والنشر والنطاقات المخصّصة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل التعيين بـ `--api-mapping-key v1`؟",
       "options": [
-        "يحذف المرحلة",
-        "ينشئ نطاقًا جديدًا",
-        "يعطّل الشهادة",
-        "يجعل واجهة API متاحة على `api.example.com/v1/items`"
+        "يعطّل الشهادة حتى تجديدها القادم تلقائيًا",
+        "يحذف المرحلة الافتراضية من النطاق",
+        "يجعل واجهة API متاحة على `api.example.com/v1/items`",
+        "ينشئ نطاقًا مخصّصًا جديدًا للـ API"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«التعيين باستخدام `--api-mapping-key v1` يجعل واجهة API متاحة على `api.example.com/v1/items` بدلًا من `api.example.com/items`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين تُنشأ شهادة ACM لواجهة HTTP API؟",
       "options": [
-        "في `us-east-1` دائمًا",
-        "في المنطقة التي تعيش فيها API",
+        "في منطقة Route 53",
         "في منطقة CloudFront",
-        "في منطقة Route 53"
+        "في `us-east-1` دائمًا",
+        "في المنطقة التي تعيش فيها API"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«تغطي النطاق — تُنشأ في المنطقة نفسها التي توجد فيها واجهة API (بالنسبة إلى HTTP APIs، هذه هي المنطقة التي تعيش فيها API، على خلاف CloudFront الذي يتطلّب `us-east-1`).»"
     }

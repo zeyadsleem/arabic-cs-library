@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-13/4-more-pygame-techniques",
+  "title": "تقنيات pygame إضافية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-13/4-more-pygame-techniques//window-title",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يُعيَّن عنوان نافذة pygame؟",
+      "options": [
+        "بالدالة pygame.image.load",
+        "بالدالة set_caption",
+        "بالدالة pygame.draw.rect",
+        "بالدالة pygame.font.SysFont"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعيين العنوان: «يُعيَّن العنوان عبر الدالة pygame.display.set_caption»"
+    },
+    {
+      "id": "/book/mooc/part-13/4-more-pygame-techniques//text-two-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُرسم النص في pygame؟",
+      "options": [
+        "بتمرير النص إلى الطريقة fill",
+        "بصورة للنص ثم رسمها",
+        "برسم كل محرف بخط مستقيم منفصل",
+        "بكتابة النص في ملف ثم تحميله"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خطوتان: «يُرسم النص في pygame على خطوتين: ننشئ أولًا صورةً تحتوي على النص المطلوب، ثم نرسم هذه الصورة على الشاشة»"
+    },
+    {
+      "id": "/book/mooc/part-13/4-more-pygame-techniques//sysfont",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنشئ الطريقة pygame.font.SysFont؟",
+      "options": [
+        "نافذة جديدة بحجم 640 في 480",
+        "كائن خط Arial بحجم 24",
+        "صورة جاهزة تحتوي على النص المطلوب",
+        "مستطيلًا مرسومًا باللون الأخضر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "كائن خط: «هنا تنشئ الطريقة pygame.font.SysFont object (كائنًا) للخط، يستخدم خط النظام Arial بحجم 24»"
+    },
+    {
+      "id": "/book/mooc/part-13/4-more-pygame-techniques//render-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل الطريقة render؟",
+      "options": [
+        "ترسم الصورة في إحداثيات على الشاشة",
+        "تقرأ أحداث لوحة المفاتيح",
+        "تحدّد عنوان النافذة",
+        "تنشئ صورة للنص باللون المُعطى"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صورة من نص: «ثم تنشئ الطريقة render صورةً للنص المحدّد باللون المُعطى»"
+    }
+  ]
+}

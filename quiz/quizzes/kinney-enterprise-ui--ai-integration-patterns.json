@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/ai-integration-patterns",
-  "title": "أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية (AI and LLM Integration Patterns)",
+  "title": "AI and LLM Integration Patterns (أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية)",
   "version": 1,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "options": [
         "يقاطع المستخدم عند كل رمز تقريبًا",
         "لا يعلن شيئًا",
-        "يعلن عند اكتمال الرد فقط",
-        "يعطّل قارئ الشاشة"
+        "يعطّل قارئ الشاشة",
+        "يعلن عند اكتمال الرد فقط"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ معرّف نموذج يظهر في مثال الاستدعاء؟",
       "options": [
-        "`claude-opus-4`",
         "`claude-sonnet-4-5-20250929`",
-        "`gpt-4o`",
-        "`claude-haiku-3`"
+        "`claude-opus-4-20250514`",
+        "`claude-haiku-3-5-20241022`",
+        "`gpt-4o-2024-11-20`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«claude-sonnet-4-5-20250929»"
     }

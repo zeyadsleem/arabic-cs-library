@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/assert-versus-expect",
-  "title": "الفرق الجوهري بين assert و expect",
+  "title": "The Key Difference Between assert and expect (الفرق الجوهري بين assert و expect)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أين يكمن الفرق الجوهري بين `assert` و`expect`؟",
       "options": [
-        "في السرعة",
+        "في أنّ `expect` أسرع لأنّه يُجمّع الفحوص كلها إلى نهاية الملفّ",
         "في أنماط الاستخدام وأنماط الواجهة",
-        "في حجم المكتبة",
-        "في الدعم"
+        "في أنّ `assert` لا يعمل إلّا مع Node بينما `expect` يعمل في المتصفّح",
+        "في أنّ `assert` يرمي استثناءً و`expect` يعيد قيمة منطقية فقط"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيهما أكثر مرونة وتعبيرية؟",
       "options": [
-        "`assert`",
+        "لا شيء",
         "كلاهما متساويان",
-        "`expect`",
-        "لا شيء"
+        "`assert`",
+        "`expect`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«باختصار، يُستخدم كلاهما لكتابة التحققات، لكن `expect` أكثر مرونة وتعبيرية وأنسب للتطوير المدفوع بالسلوك، بينما `assert` أبسط وأكثر»"
     }

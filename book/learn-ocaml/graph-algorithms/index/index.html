@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -84,7 +84,7 @@
 <p>نعرض في هذا الفصل خوارزميات الرسوم البيانية. هذه الخوارزميات مستقلة عن بنية
 بيانات الرسم البياني الأساسية. ويمكن استخدامها، على وجه الخصوص، مع جميع بنى
 الرسوم البيانية الواردة في الفصل <a href="https://usr.lmf.cnrs.fr/lpo/mainch7.html#graphs">7</a>. فيما يلي، سنعتبر معطاةً وحدة <code>G</code> يتضمّن
-توقيعها على الأقل الأنواع والدوال والوحدات الخاصة بالبرنامج <a href="#x29-304002r98">98</a>. الرسوم البيانية من النوع
+توقيعها على الأقل الأنواع والدوال والوحدات الخاصة بالبرنامج 98. الرسوم البيانية من النوع
 <code>graph</code>، ورؤوسها من النوع <code>vertex</code>. الدالة <code>iter_vertex</code> تمرّ على رؤوس رسم بياني معطى،
 وتطبّق دالةً تُمرَّر كوسيط على كل واحد منها. والدالة <code>iter_succ</code> تمرّ على الرؤوس
 اللاحقة (successors) لرأس معطى. وتوفّر الوحدة <code>H</code> بنية جدول تجزئة (hash table)
@@ -101,7 +101,7 @@
 الرسم البياني، مع المسافات إلى الجذر مكتوبةً كأُسُس، على
 اليمين.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-0-bfs_queue_0-mps-.webp" alt="" id="breadthfirst-search-of-a-graph"></p>
-<p><strong>الشكل 13.1: البحث بالعرض أولاً في رسم بياني.</strong></p>
+<span class="content-anchor" id="Fig13.1"></span><p id="fig-13-1"><strong>الشكل 13.1: البحث بالعرض أولاً في رسم بياني.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-1-bfs_queue_6-mps-.webp" alt="PIC"></p>
 <p>نكتب البحث بالعرض أولاً في صورة دالة <code>iter_bfs</code> تأخذ كوسائط
 رسمًا بيانيًا <code>g</code> وجذرًا <code>s</code> ودالةً <code>f</code> ستُطبَّق على عناصر <code>g</code> أثناء
@@ -150,7 +150,7 @@
     <span class="hljs-keyword">done</span>
 </code></pre>
 <p>وبذلك تكتمل حلقة <code>while</code> والدالة <code>iter_bfs</code>. ويُعطى الكود الكامل في
-البرنامج <a href="#x29-305020r99">99</a> أدناه.</p>
+البرنامج 99 أدناه.</p>
 <blockquote></blockquote>
 <p>ينطبق هذا الكود بالقدر نفسه على الرسوم البيانية غير الموجّهة والموجّهة. لاحظ أن بعض
 الرؤوس قد لا يكتشفها هذا الخوارزم. وهذه هي الرؤوس v التي
@@ -190,7 +190,7 @@
 الاجتياز. وإذا أعدنا رسم الرسم البياني بترتيب اكتشاف
 الرؤوس مكتوبًا كأُسُس، نحصل على الرسم البياني على اليمين في الشكل <a href="#example-of-depthfirst-search">13.2</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-2-dfs1-mps-.webp" alt="" id="example-of-depthfirst-search"></p>
-<p><strong>الشكل 13.2: مثال على البحث بالعمق أولاً.</strong></p>
+<span class="content-anchor" id="Fig13.2"></span><p id="fig-13-2"><strong>الشكل 13.2: مثال على البحث بالعمق أولاً.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-3-dfs2-mps-.webp" alt="PIC"></p>
 <p>وكما في البحث بالعرض أولاً، سنستخدم جدول تجزئة يحتوي على
 الرؤوس المكتشَفة سابقًا.</p>
@@ -215,7 +215,7 @@
 <pre><code class="language-ocaml">    <span class="hljs-keyword">in</span>
     visit s
 </code></pre>
-<p>يُعطى الكود الكامل في البرنامج <a href="#x29-306017r100">100</a>.</p>
+<p>يُعطى الكود الكامل في البرنامج 100.</p>
 <blockquote></blockquote>
 <p>التعقيد هو O(N + E)، بالمنطق نفسه كما في حالة البحث بالعرض أولاً.
 أما تعقيد المكان فمنطقه أدقّ، إذ إنّ مكدّس الاستدعاءات العودية هو الذي يحتوي على
@@ -235,7 +235,7 @@
 حالة البحث بالعرض أولاً. وللبحث بالعمق أولاً تطبيقات كثيرة أخرى
 تقع خارج نطاق هذا الكتاب. انظر، على سبيل المثال، <em>Introduction to Algorithms</em> [<a href="https://usr.lmf.cnrs.fr/lpo/mainli3.html#Xcormen">7</a>].</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-4-dfs3-mps-.webp" alt="" id="another-depthfirst-search"></p>
-<p><strong>الشكل 13.3: بحث بالعمق أولاً آخر.</strong></p>
+<span class="content-anchor" id="Fig13.3"></span><p id="fig-13-3"><strong>الشكل 13.3: بحث بالعمق أولاً آخر.</strong></p>
 <h3 id="133-shortest-path-المسار-الأقصر"><bdi>13.3 Shortest Path </bdi>(المسار الأقصر)</h3>
 <p>ننظر هنا في رسوم بيانية موسومة أقواسها بأوزان (تمثّل مسافات،
 مثلًا). ونبحث عن المسار الأقصر بين رأسين، حيث لا يكون الطول
@@ -245,7 +245,7 @@
 المسار 2 → 1 → 0 الذي طوله 6، حتى إن كان الأخير يحتوي على أقواس أقل. وبالمثل،
 فإنّ المسار الأقصر من الرأس 2 إلى الرأس 5، مرورًا بالرأس 4، طوله 2.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-5-dijkstra1-mps-.webp" alt="" id="example-of-a-weighted-graph"></p>
-<p><strong>الشكل 13.4: مثال على رسم بياني موزون.</strong></p>
+<span class="content-anchor" id="Fig13.4"></span><p id="fig-13-4"><strong>الشكل 13.4: مثال على رسم بياني موزون.</strong></p>
 <p>وكما في البحث بالعرض والعمق أولاً، نعتبر معطىً رأسًا <code>s</code> نبحث منه عن
 تحديد المسارات الأقصر إلى الرؤوس الأخرى. ونحتاج كذلك إلى
 وزن كل قوس. ومن الممكن تعديل بنية الرسم البياني لتضمين ذلك.
@@ -350,14 +350,14 @@
     <span class="hljs-keyword">done</span>
 </code></pre>
 <p>وبعد الخروج من حلقة <code>while</code>، يكون قد زُير كل رأس يمكن الوصول إليه من <code>s</code>.
-ويُعطى الكود الكامل في البرنامج <a href="#x29-308034r101">101</a> أعلاه.</p>
+ويُعطى الكود الكامل في البرنامج 101 أعلاه.</p>
 <p>ويُظهر الشكل <a href="#result-of-dijkstras-algorithm">13.5</a> نتيجة خوارزمية ديكسترا على الرسم البياني المعطى في
 المثال السابق، مع 2 جذرًا. وقد رُسم الرسم البياني بالمسافات النهائية
 المتحصَّلة لكل رأس مكتوبةً كأُسُس. وفي هذا المثال، وُصل إلى جميع الرؤوس
 بواسطة الاجتياز. أما في البحث بالعرض والعمق أولاً، فليس الأمر
 كذلك دائمًا: فلا يُوصل إلا إلى الرؤوس التي يوجد لها مسار من الجذر.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-6-dijkstra2-mps-.webp" alt="" id="result-of-dijkstras-algorithm"></p>
-<p><strong>الشكل 13.5: نتيجة خوارزمية ديكسترا.</strong></p>
+<span class="content-anchor" id="Fig13.5"></span><p id="fig-13-5"><strong>الشكل 13.5: نتيجة خوارزمية ديكسترا.</strong></p>
 <h5><bdi>Complexity </bdi>(التعقيد)</h5>
 <p>لنقيّم كلفة خوارزمية ديكسترا في أسوأ الحالات. قد يحتوي طابور الأولوية
 على ما يصل إلى E عنصر، لأنّ الخوارزمية تمرّ على كل قوس مرة واحدة على الأكثر،
@@ -422,9 +422,9 @@ O(E log N).</p>
         raise <span class="hljs-type">NegativeCycle</span>
 </code></pre>
 <p>وبذلك تكتمل خوارزمية بلمان-فورد. ويمكننا إرجاع الجدول <code>h</code> الذي يعطي
-مسافة كل رأس إلى المصدر. وهذا ما يُفعل في البرنامج <a href="#x29-310014r102">102</a>.</p>
+مسافة كل رأس إلى المصدر. وهذا ما يُفعل في البرنامج 102.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-7-bf_1-mps-.webp" alt="" id="illustration-of-the-bellmanford-algorithm"></p>
-<p><strong>الشكل 13.6: توضيح لخوارزمية بلمان-فورد.</strong></p>
+<span class="content-anchor" id="Fig13.6"></span><p id="fig-13-6"><strong>الشكل 13.6: توضيح لخوارزمية بلمان-فورد.</strong></p>
 <p>نوضّح خوارزمية بلمان-فورد بمثال. خُذ الرسم البياني في
 الشكل <a href="#illustration-of-the-bellmanford-algorithm">13.6</a>، الذي نبحث فيه عن تحديد المسافات من الرأس 5. والجدول الواقع
 على يمين الرسم البياني يعطي المسافة المكتشَفة لكل رأس بعد كل خطوة.
@@ -515,7 +515,7 @@ u وv. وهذا يجسّد وجود مسار الآن
     <span class="hljs-type">List</span>.iter cover edges;
     !st
 </code></pre>
-<p>ويُعطى كود خوارزمية كروسكال في البرنامج <a href="#x29-312031r103">103</a>.</p>
+<p>ويُعطى كود خوارزمية كروسكال في البرنامج 103.</p>
 <blockquote></blockquote>
 <p>نوضّح خوارزمية كروسكال بمثال. خُذ الرسم البياني الواقع في أعلى
 يسار الشكل <a href="#illustration-of-kruskals-algorithm">13.7</a>. وتُنظر الأقواس بترتيب تصاعدي للوزن، كما هو معروض في
@@ -528,7 +528,7 @@ u وv. وهذا يجسّد وجود مسار الآن
 الممتدة ستختلف، لكن وزنها الكلي كان سيظل
 هو نفسه.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-8-kruskal_1-mps-.webp" alt="" id="illustration-of-kruskals-algorithm"></p>
-<p><strong>الشكل 13.7: توضيح لخوارزمية كروسكال.</strong></p>
+<span class="content-anchor" id="Fig13.7"></span><p id="fig-13-7"><strong>الشكل 13.7: توضيح لخوارزمية كروسكال.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/graph-algorithms-9-kruskal_2-mps-.webp" alt="PIC"></p>
 <p>وثمة عدد من التنويعات والتحسينات الممكنة. فالتمرين <a href="#x29-318003r26">13.26</a> مثلًا
 يقترح قطع اجتياز الأقواس بمجرّد اختيار N − 1 قوسًا.
@@ -589,7 +589,7 @@ O(E log E).</p>
 <p><strong>13.11</strong> ليكن G رسمًا بيانيًا موجّهًا لا يحتوي على دورة. ونسمّي مثل هذه الرسوم البيانية
 <em>الرسوم البيانية الموجّهة اللادورية</em>(DAG). و<em>الترتيب الطوبولوجي</em> لـ G هو اجتياز لرؤوسه
 متوافق مع الأقواس، أي حيث يُزار الرأس x قبل الرأس y إذا
-وُجد قوس x → y. عدّل البرنامج <a href="#x29-306017r100">100</a> بحيث يُجري ترتيبًا طوبولوجيًا،
+وُجد قوس x → y. عدّل البرنامج 100 بحيث يُجري ترتيبًا طوبولوجيًا،
 في صورة دالة من النوع التالي:</p>
 <pre><code class="language-ocaml">  topological_sort: (vertex -&gt; <span class="hljs-built_in">unit</span>) -&gt; graph -&gt; <span class="hljs-built_in">unit</span>
 </code></pre>
@@ -746,7 +746,7 @@ A⋆ مطابقة لخوارزمية ديكسترا، إلا أنّ الطابو
 المسار الأقصر بدورها، لكن العدد الكلي للعقد المزارة كان سيكون
 أكبر بكثير (أكثر من 800).</p>
 <p>افترض أننا معطون دالة <code>heuristic:graph-&gt;vertex-&gt;vertex-&gt;float</code>،
-ونفّذ خوارزمية A⋆ بتعديل كود البرنامج <a href="#x29-308034r101">101</a>. وطبّق ذلك على
+ونفّذ خوارزمية A⋆ بتعديل كود البرنامج 101. وطبّق ذلك على
 المثال السابق وتحقّق من أننا نصل فعلًا إلى نتيجة الشكل
 أعلاه.</p>
 <p><strong>13.21</strong>«سوليتير الفرنسية» تختلف عن سوليتير التمرين <a href="#x29-316021r14">13.14</a>، المسمّى «سوليتير الإنجليزية»,
@@ -816,9 +816,9 @@ IDA⋆ (<em>iterative deepening A</em>⋆). والفكرة كما يلي: في �
 شجرة.</p>
 <p><strong>13.25</strong>بيّن أنّ نتيجة خوارزمية كروسكال هي فعلًا شجرة ممتدة
 دنيا.</p>
-<p><strong>13.26</strong>حسّن كود البرنامج <a href="#x29-312031r103">103</a> بحيث يتوقف بمجرّد إضافة N − 1 قوسًا
+<p><strong>13.26</strong>حسّن كود البرنامج 103 بحيث يتوقف بمجرّد إضافة N − 1 قوسًا
 إلى الشجرة الممتدة.</p>
-<p><strong>13.27</strong>أعد تنفيذ البرنامج <a href="#x29-312031r103">103</a> باستخدام طابور أولوية بدلًا من خوارزمية
+<p><strong>13.27</strong>أعد تنفيذ البرنامج 103 باستخدام طابور أولوية بدلًا من خوارزمية
 ترتيب. وفيم يختلف عن التمرين السابق؟</p>
 <hr class="footnotes-sep">
 <section class="footnotes">
@@ -835,13 +835,13 @@ IDA⋆ (<em>iterative deepening A</em>⋆). والفكرة كما يلي: في �
 </li>
 </ol>
 </section>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/sorting/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Sorting Algorithms (خوارزميات الترتيب)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/references/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Bibliography (المراجع)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/learn-ocaml-graph-algorithms--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/sorting/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Sorting Algorithms (خوارزميات الترتيب)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/references/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Bibliography (المراجع)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -849,8 +849,8 @@ IDA⋆ (<em>iterative deepening A</em>⋆). والفكرة كما يلي: في �
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

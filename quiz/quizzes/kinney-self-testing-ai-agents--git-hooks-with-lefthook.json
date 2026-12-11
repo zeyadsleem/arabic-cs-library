@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/git-hooks-with-lefthook",
-  "title": "خطّافات Git مع Lefthook",
+  "title": "Git Hooks with Lefthook (خطّافات Git مع Lefthook)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تتضمّن رقصة خطّافات git المعتادة؟",
       "options": [
+        "بينما Playwright وaxe-core وسكربت pre-merge",
         "Husky وlint-staged وسكربت pre-commit",
-        "Lefthook فقط",
-        "ESLint فقط",
-        "Prettier فقط"
+        "ESLint وPrettier وسكربت commit-msg",
+        "Lefthook وknip وسكربت pre-push"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«إن كنت قد جرّبت رقصة خطّافات git من قبل، فأنت تعرف كيف تسير عادةً: ثبّت [Husky](https://typicode.github.io/husky/)، وثبّت [lint-staged](https://github.com/lint-staged/lint-staged)، واربط سكربت صدفة `.husky/pre-commit` ينادي سكربتًا في `package.json`»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الشكّ الذي يعبّر عنه الكاتب؟",
       "options": [
-        "أن الأدوات لا تعمل",
-        "أن الخطّافات بطيئة جدًا",
         "أن الالتفاف كبير مقابل تشغيل ESLint على الملفات قبل الالتزام",
-        "أن git لا يدعمها"
+        "بينما أنّ ESLint لا يعمل داخل الخطّافات أصلًا",
+        "أنّ الالتفاف صغير مقابل تشغيل ESLint على المشروع",
+        "أنّ الخطّافات تُبطئ كلّ عملية دفع بشكل ملحوظ"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«إنه يعمل. وقد شحنته في كثير من المشاريع. لكن في كل مرة أُعِدّه أفكّر: هذا قدر كبير من الالتفاف مقابل «شغّل ESLint على الملفات التي أنا على وشك الالتزام بها».»"
     }

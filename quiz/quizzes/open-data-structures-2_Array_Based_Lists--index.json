@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/2_Array_Based_Lists/index",
+  "title": "2. Array-Based Lists (2. القوائم المعتمدة على المصفوفات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/2_Array_Based_Lists/index//constant-get",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُنفَّذ get(i) بزمن ثابت في البنى المعتمدة على المصفوفات؟",
+      "options": [
+        "لأن العناصر محفوظة مرتّبة",
+        "وصول مباشر بزمن ثابت",
+        "لأن المصفوفة صغيرة دائمًا",
+        "لأن كل عنصر يعرف موقعه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "وصول مباشر: «توفِّر المصفوفات وصولًا بزمن ثابت إلى أي قيمة فيها»"
+    },
+    {
+      "id": "/book/open-data-structures/2_Array_Based_Lists/index//add-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تعتمد تكلفة add(i,x) على i؟",
+      "options": [
+        "إزاحة العناصر",
+        "لأنها تبحث عن القيمة قبل الإضافة",
+        "لأنها تعيد ترتيب المصفوفة كاملة",
+        "لأنها تخصّص مصفوفة جديدة في كل مرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "إزاحة العناصر: «فإضافة عنصر قرب منتصف قائمة أو إزالته يستلزم إزاحة عدد كبير من عناصر المصفوفة»"
+    },
+    {
+      "id": "/book/open-data-structures/2_Array_Based_Lists/index//resize-amortized",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التكلفة الكلية لنمو المصفوفة الخلفية على m عملية؟",
+      "options": [
+        "O(m²) في أسوأ الحالات",
+        "O(m log m) دائمًا",
+        "O(1) لكل عملية منفردة",
+        "O(m)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تكلفة كلية خطية: «التكلفة الكلية لنمو المصفوفة الخلفية وانكماشها»"
+    },
+    {
+      "id": "/book/open-data-structures/2_Array_Based_Lists/index//array-limit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قيد تفرضه المصفوفة الخلفية على بنية البيانات؟",
+      "options": [
+        "أنها لا تقبل إلا الأعداد الصحيحة",
+        "أنها تحتاج ترتيبًا مسبقًا",
+        "حجمها ثابت",
+        "أنها تمنع الوصول المباشر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قيد الحجم: «لا يمكن للمصفوفات أن تتوسَّع أو تنكمش»"
+    }
+  ]
+}

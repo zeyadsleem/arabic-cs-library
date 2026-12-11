@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/certificate-renewal-and-us-east-1",
-  "title": "تجديد الشهادات وشرط us-east-1",
+  "title": "Certificate Renewal and the us-east-1 Requirement (تجديد الشهادات وشرط us-east-1)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يبحث CloudFront عن الشهادة عند ربطها بتوزيع؟",
       "options": [
-        "في منطقة التوزيع",
-        "في سجل ACM في `us-east-1` ولا مكان آخر",
-        "في `us-west-2`",
-        "في كل المناطق"
+        "في كل المناطق بحثًا عن أقرب نسخة مطابقة",
+        "في `us-west-2` حيث يُدار ACM",
+        "في منطقة التوزيع نفسها",
+        "في سجل ACM في `us-east-1` ولا مكان آخر"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يبحث CloudFront عن تلك الشهادة في سجل ACM في `us-east-1` ولا مكان آخر.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "هل تعمل شهادة موجودة في `us-west-2` مع CloudFront؟",
       "options": [
-        "لا",
         "نعم",
         "نعم بعد التجديد",
-        "نعم إن كانت صالحة"
+        "نعم إن كانت صالحة",
+        "لا"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«الشهادة في `us-west-2` لا تعمل مع CloudFront.»"
     }

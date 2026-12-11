@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -102,7 +102,7 @@
 <h2 id="222-web-application-interface-واجهة-تطبيقات-الويب"><bdi>22.2. Web Application Interface </bdi>(واجهة تطبيقات الويب)</h2>
 <p>يحتاج تطبيق الويب إلى وسيلة ما للتواصل مع خادم. وأحد النهوج الممكنة هو دمج الخادم مباشرةً داخل الإطار، لكن ذلك يقيّد خياراتك في النشر بالضرورة ويؤدي إلى واجهات رديئة. وقد أنشأت لغات كثيرة واجهات قياسية لمعالجة هذه المسألة: لدى Python واجهة WSGI، ولدى Ruby واجهة Rack. وفي هاسكل لدينا WAI: واجهة تطبيقات الويب (Web Application Interface).</p>
 <p>ليست WAI واجهة عالية المستوى. لها هدفان محدَّدان: <strong>generality (العمومية)</strong> والأداء. وبفضل بقائها عامّة، تمكّنت WAI من دعم الـ <strong>backends (الواجهات الخلفية)</strong> لكل شيء، من الخوادم المستقلّة إلى CGI الكلاسيكي القديم، وتعمل حتى مباشرةً مع Webkit لإنتاج تطبيقات سطح مكتب وهمية. أما جانب الأداء فسيقدّم لنا إلى عدد من مزايا هاسكل الرائعة.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-yesod-overview.webp" alt="" id="fig.yesod.overall"> الشكل 22.1: البنية العامة لتطبيق Yesod</p>
+<span class="content-anchor" id="Fig22.1"></span><p id="fig-22-1"><img src="/arabic-cs-library/images/aosabook/v2-yesod-overview.webp" alt="" id="fig.yesod.overall"> الشكل 22.1: البنية العامة لتطبيق Yesod</p>
 <h3 id="datatypes-أنواع-البيانات"><bdi>Datatypes </bdi>(أنواع البيانات)</h3>
 <p>من أكبر مزايا هاسكل—ومن الأشياء التي نستعين بها أكثر من غيرها في Yesod—هو <strong>strong static typing (التنميط الساكن القوي)</strong>. وقبل أن نبدأ كتابة الشيفرة التي تحلّ مسألة ما، نحتاج أن نفكّر في شكل البيانات. وWAI مثال مثالي على هذا النمط. فالمفهوم الأساسي الذي نريد التعبير عنه هو مفهوم التطبيق. وأبسط تعبير عن تطبيق هو دالة تأخذ طلبًا وتعيد استجابة. بمصطلحات هاسكل:</p>
 <pre><code>type Application = Request -&gt; Response
@@ -129,7 +129,7 @@
 </ul>
 <p>على الأرجح أن يستخدم معظم المطوّرين Warp. فهو خفيف بما يكفي لاستخدامه في الاختبار. ولا يحتاج إلى ملفات إعدادات، ولا إلى تسلسل مجلدات، ولا إلى عملية طويلة الأمد يملكها مدير النظام. إنه مكتبة بسيطة تُدمَج في تطبيقك عند التصريف أو تُشغَّل عبر مُفسِّر هاسكل. وWarp خادم سريع للغاية، مع حماية من جميع مسارات الهجوم، مثل Slowloris والترويسات اللانهائية. ويمكن أن يكون Warp هو خادم الويب الوحيد الذي تحتاجه، رغم أنه مريح أيضًا للعمل خلف <strong>proxy (وكيل)</strong> عكسي لـHTTP.</p>
 <p>يقيس معيار الأداء PONG عدد الطلبات في الثانية لدى مختلف الخوادم لجسم استجابة من 4 بايت هو «PONG». وفي الرسم البياني المعروض في <a href="#fig.yesod.warp">الشكل 22.2</a>، يُقاس Yesod بوصفه إطارًا فوق Warp. وكما يتبيّن، تتصدّر الخوادم المكتوبة بهاسكل (Warp وHappstack وSnap) المشهد.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-yesod-extra-large.webp" alt="" id="fig.yesod.warp"> الشكل 22.2: معيار أداء PONG لـWarp</p>
+<span class="content-anchor" id="Fig22.2"></span><p id="fig-22-2"><img src="/arabic-cs-library/images/aosabook/v2-yesod-extra-large.webp" alt="" id="fig.yesod.warp"> الشكل 22.2: معيار أداء PONG لـWarp</p>
 <p>معظم أسباب سرعة Warp سبق بيانها في الوصف العام لـWAI: الـ enumerators والـ builders وأنواع البيانات المحزومة. والقطعة الأخيرة في اللغز تأتي من بيئة تشغيل مُصرِّف غلاسكو للغة هاسكل متعدّدة الخيوط (GHC). فـGHC، مُصرِّف هاسكل الرئيسي، يملك <strong>light-weight green threads (خيوطًا خضراء خفيفة الوزن)</strong>. وبخلاف خيوط النظام، من الممكن إطلاق آلاف منها دون عقوبات أداء كبيرة. لذا في Warp يتولّى كل اتصال خيطه الأخضر الخاص.</p>
 <p>الحيلة التالية هي <strong>asynchronous I/O (الإدخال/الإخراج اللامتزامن)</strong>. فأي خادم ويب يطمح في التوسّع إلى عشرات الآلاف من الطلبات في الثانية سيحتاج إلى شكل من أشكال الاتصال اللامتزامن. وفي معظم اللغات ينطوي هذا على برمجة معقّدة تتضمّن <strong>callbacks (دوالّ استدعاء)</strong>. أما GHC فيتيح لنا الغشّ: نبرمج وكأننا نستخدم <strong>synchronous API (واجهة متزامنة)</strong>، ويبدّل GHC تلقائيًا بين الخيوط الخضراء المختلفة التي تنتظر النشاط.</p>
 <p>تحت السطح، يستخدم GHC النظام الذي يوفّره نظام التشغيل المضيف، مثل <code>kqueue</code> و<code>epoll</code> و<code>select</code>. ومنح هذا كل أداء نظام الإدخال/الإخراج الـ <strong>event-based (قائم على الأحداث)</strong>، دون قلق بشأن مسائل قابلية النقل عبر المنصات أو الكتابة بأسلوب قائم على دوال النداء.</p>
@@ -367,7 +367,7 @@ toWidget [julius|alert(&quot;Some special Javascript to play with my navbar&quot
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -375,8 +375,8 @@ toWidget [julius|alert(&quot;Some special Javascript to play with my navbar&quot
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

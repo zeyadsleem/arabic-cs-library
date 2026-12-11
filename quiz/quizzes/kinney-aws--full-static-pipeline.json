@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/full-static-pipeline",
-  "title": "خط أنابيب الموقع الثابت الكامل",
+  "title": "The Full Static Site Pipeline (خط أنابيب الموقع الثابت الكامل)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل استجابة الخطأ المخصّصة في CloudFront عند 403؟",
       "options": [
-        "تعيد 403 كما هو",
-        "تعيد توجيهًا إلى الجذر",
-        "تحذف الطلب",
-        "تقدّم `/index.html` وتُرجع رمز الحالة 200"
+        "تعيد 403 كما هو إلى المتصفح دون تغيير",
+        "تحذف الطلب ولا تعيد شيئًا",
+        "تقدّم `/index.html` وتُرجع رمز الحالة 200",
+        "تعيد توجيهًا إلى الجذر برمز 301"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«تعترض استجابة الخطأ المخصّصة في CloudFront الرمز 403، وتقدّم `/index.html` بدلًا منه، وتُرجع رمز الحالة 200.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ أذونات على الحاوية يحتاجها خط الأنابيب؟",
       "options": [
-        "`s3:GetObject` فقط",
-        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`",
-        "`s3:DeleteBucket`",
-        "`s3:*`"
+        "`s3:GetObject` فقط للقراءة",
+        "`s3:*` على كل الموارد",
+        "`s3:DeleteBucket` و`s3:CreateBucket` معًا",
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` على حاويتك.»"
     }

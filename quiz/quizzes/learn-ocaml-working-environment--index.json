@@ -1,0 +1,71 @@
+{
+  "id": "learn-ocaml/working-environment/index",
+  "title": "The Working Environment (بيئة العمل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/learn-ocaml/working-environment/index//two-compilers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين ocamlc وocamlopt؟",
+      "options": [
+        "الأول للمتصفّح والثاني لسطر الأوامر",
+        "محمول مقابل أصلي",
+        "الأول لنظام Linux والثاني لـ Windows",
+        "الأول يترجم والثاني يفسّر"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مصرِّفان: «يُنشئ الأول كودًا قابلاً للنقل (portable)، مستقلاً عن بنية الأجهزة؛ ويُنشئ الثاني كودًا أصليًا (native) أكثر كفاءة»"
+    },
+    {
+      "id": "/book/learn-ocaml/working-environment/index//toplevel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة البرنامج ocaml؟",
+      "options": [
+        "أنه محرّر نصوص للبرامج",
+        "أنه مدير حزم لمكتبات OCaml",
+        "مفسّر REPL",
+        "أنه مصرِّف كود أصلي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مفسّر: «هذا مفسّر (interpreter) أو toplevel (البيئة التفاعلية) ينفّذ حلقة قراءة-تقييم-طباعة (REPL)»"
+    },
+    {
+      "id": "/book/learn-ocaml/working-environment/index//terminator",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُنهى التعبير في البيئة التفاعلية؟",
+      "options": [
+        "بسطر فارغ",
+        "بفاصلة منقوطة واحدة",
+        "فاصلتان منقوطتان",
+        "بكلمة end"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "فاصلتان: «لتقييم التعبير، يجب أن ينتهي بفاصلتين منقوطتين ;; تتبعهما عودة carriage return»"
+    },
+    {
+      "id": "/book/learn-ocaml/working-environment/index//output-name",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تختار اسم الملف التنفيذي الناتج؟",
+      "options": [
+        "بتسمية الملف المصدري hello.out",
+        "بخيار o- متبوعًا بالاسم",
+        "لا يمكن تغييره ويبقى a.out",
+        "بخيار c- قبل اسم الملف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خيار التسمية: «يمكن إعطاء الملف (binary) اسمًا مختلفًا باستخدام خيار -o للمصرِّف»"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-sqlite/index",
-  "title": "خطط التنفيذ في SQLite",
+  "title": "Working With Execution Plans in SQLite (العمل مع خطط التنفيذ في SQLite)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 1,
       "prompt": "ماذا يشرح هذا الملحق؟",
       "options": [
-        "كيفية تثبيت SQLite3",
+        "إعدادات الشبكة",
         "كيفية العمل مع خطط التنفيذ في SQLite3",
-        "أمثلة فصل الربط",
-        "إعدادات الشبكة"
+        "كيفية تثبيت SQLite3 على الجهاز",
+        "أمثلة فصل الربط"
       ],
       "answer": [
         "1"

@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-9/1-objects-and-references",
+  "title": "الكائنات والمراجع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//every-value-object",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل كل قيمة في بايثون كائن؟",
+      "options": [
+        "لا، فالكائنات ما ينشئه المبرمج فقط",
+        "نعم، وكل قيمة كائن",
+        "نعم، لكن القوائم وحدها كائنات",
+        "لا، فالأعداد ليست كائنات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "كل قيمة كائن: «كل قيمة في Python هي كائن»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//objects-in-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يمكن تخزين الكائنات في قائمة؟",
+      "options": [
+        "نعم، كائنات أصنافك تعمل كأي كائن عادي",
+        "نعم، لكن بعد تحويل كل كائن إلى نص",
+        "لا، إلا إذا كان الصنف مدمجًا في بايثون",
+        "لا، فالقوائم للقيم البسيطة فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "التخزين ممكن: «وعلى سبيل المثال، يمكن تخزين الكائنات في قائمة»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//fastest-car-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن تُرجع دالة fastest_car؟",
+      "options": [
+        "قائمة مرتّبة بكل السيارات",
+        "سرعة السيارة الأسرع في القائمة",
+        "العلامة المصنّعة للأسرع",
+        "عدد السيارات في القائمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العلامة لا السرعة: «يجب أن تُرجع الدالة العلامة المصنّعة للسيارة الأسرع»"
+    },
+    {
+      "id": "/book/mooc/part-9/1-objects-and-references//dont-modify-list",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الشرط المفروض على دالة fastest_car تجاه القائمة؟",
+      "options": [
+        "ألا تغيّر القائمة وسيطًا",
+        "أن تحذف السيارات البطيئة منها",
+        "أن ترتّب القائمة تصاعديًّا",
+        "أن تضيف سيارة جديدة إلى القائمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "دون تغيير: «لا تغيّر القائمة المُعطاة بوصفها وسيطًا»"
+    }
+  ]
+}

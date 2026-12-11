@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "من أين يُستورد getConnInfo في تطبيق على Cloudflare Workers؟",
       "options": [
-        "من hono/conninfo في النواة",
+        "من @hono/cloudflare-workers",
         "من @hono/node-server/conninfo لكل البيئات",
         "من hono/adapter مع مفتاح وقت التشغيل",
-        "من @hono/cloudflare-workers"
+        "من hono/conninfo في النواة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«محوّل كل بيئة تشغيل حزمة منفصلة (@hono/cloudflare-workers, @hono/deno, @hono/bun، ...)»، ويُستورد getConnInfo من حزمة بيئتك."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تحصل على العنوان البعيد للعميل من getConnInfo؟",
       "options": [
-        "من info.remote.hostname",
         "من info.remote.address",
+        "من info.remote.hostname",
         "من info.address.remote",
         "من info.client.ip مباشرة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "مثال الصفحة: const info = getConnInfo(c) ثم يُطبع info.remote.address، لأن ConnInfo يحمل remote من نوع NetAddrInfo."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يتضمّنه ConnInfo؟",
       "options": [
+        "حقل remote واحد من نوع NetAddrInfo",
         "مصفوفة من عناوين الاتصال بترتيب وصولها",
         "كائن فيه transport وport وaddress في المستوى الأعلى",
-        "حقل remote واحد من نوع NetAddrInfo",
         "حقلا remote وlocal معًا في كل استجابة"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "التعريف في الصفحة: interface ConnInfo { remote: NetAddrInfo }، وحقول NetAddrInfo تشمل transport وport وaddress وaddressType."
     },
@@ -58,9 +58,9 @@
       "prompt": "أي القيم يقبلها حقل transport في NetAddrInfo؟",
       "options": [
         "tcp أو udp",
-        "http أو https",
         "IPv4 أو IPv6",
-        "tcp أو quic"
+        "tcp أو quic",
+        "http أو https"
       ],
       "answer": [
         "0"

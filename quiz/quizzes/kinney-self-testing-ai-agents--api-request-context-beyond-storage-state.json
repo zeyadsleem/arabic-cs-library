@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/api-request-context-beyond-storage-state",
-  "title": "APIRequestContext: ما هو أبعد من حالة التخزين",
+  "title": "APIRequestContext: Beyond Storage State (APIRequestContext: ما هو أبعد من حالة التخزين)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما حقيقة تجهيزة `request`؟",
       "options": [
-        "أنها مجرد غلاف حول `page`",
-        "أنها تخزين مؤقت",
+        "أنها صفحة متصفّح بلا واجهة مرئية",
+        "بينما أنها مجرّد كائن إعداد لطلبات الشبكة",
         "أنها عميل HTTP كامل باسم `APIRequestContext`",
-        "أنها أداة تنسيق"
+        "أنها غلاف حول `fetch` لا يحفظ الكوكيز"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تذكر وثائق اختبار API؟",
       "options": [
-        "لا شيء عن الموضوع",
-        "أنها للمتصفح فقط",
-        "أنها مهمَلة",
-        "حقيقتين مفيدتين أخريين بوضوح"
+        "بينما لا تذكر الوثائق شيئًا عن هذا الموضوع",
+        "حقيقتين مفيدتين أخريين بوضوح",
+        "حقيقة واحدة فقط عن المصادقة",
+        "ثلاث حقائق غامضة تحتاج تجربة طويلة"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«تذكر [وثائق اختبار API](https://playwright.dev/docs/api-testing) حقيقتين مفيدتين أخريين بوضوح:»"
     }

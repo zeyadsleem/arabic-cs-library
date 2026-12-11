@@ -1,6 +1,6 @@
 {
   "id": "kinney/openclaw/connecting-securely-with-tailscale",
-  "title": "الاتصال بـ OpenClaw بأمان عبر Tailscale",
+  "title": "Connecting to Your OpenClaw Securely with Tailscale (الاتصال بـ OpenClaw بأمان عبر Tailscale)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي عنوان يجب أن يكون المستمع؟",
       "options": [
-        "`127.0.0.1:18789`",
         "`0.0.0.0:18789`",
         "`443`",
-        "`18800`"
+        "`18800`",
+        "`127.0.0.1:18789`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يجب أن يكون المستمع على `127.0.0.1:18789`.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يطلب OpenClaw من Tailscale؟",
       "options": [
-        "فتح منفذ عام",
+        "تعطيل TLS كليًا",
         "تقديم HTTPS على المنفذ 443 وتمريره عبر وسيط إلى مستمع محلي خاص",
-        "إعادة توجيه المنافذ",
-        "تعطيل TLS"
+        "فتح منفذ عام للإنترنت على الخادم مباشرة بلا أي وسيط بينهما",
+        "إعادة توجيه المنافذ"
       ],
       "answer": [
         "1"

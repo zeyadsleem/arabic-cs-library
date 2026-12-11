@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/compare-web-1/index",
+  "title": "مقارنة مع تطبيق Web 1.0",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/compare-web-1/index//web1-pain",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عيب تطبيقات Web 1.0 التقليدية؟",
+      "options": [
+        "أنها لا تستطيع الاتصال بالخادم",
+        "أنها تحتاج قاعدة بيانات خارجية",
+        "أنها تمنع استخدام CSS",
+        "إعادة تحميل الصفحة الكاملة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تجربة قديمة: «كل طلب يستبدل الشاشة. ويحدث وميض أثناء التنقّل. وتفقد موضع التمرير»"
+    },
+    {
+      "id": "/book/ahastack/compare-web-1/index//client-interactivity",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُضاف التفاعلية في جهة العميل؟",
+      "options": [
+        "بكتابة كل الواجهة بـ React",
+        "بشيفرة JavaScript أمرية كثيفة",
+        "بإعادة تحميل الصفحة عند كل نقرة",
+        "تصريحية عبر Alpine"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تصريحية: «التفاعلية في جهة العميل هي تفاعلية تصريحية (declarative) بفضل Alpine.js»"
+    },
+    {
+      "id": "/book/ahastack/compare-web-1/index//partials-in-place",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تظهر أجزاء HTML الجزئية؟",
+      "options": [
+        "بعد إعادة تحميل الصفحة كاملة",
+        "في نافذة منبثقة منفصلة",
+        "داخل الصفحة مباشرة",
+        "في ملف يُحمَّل يدويًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "داخل الصفحة: «تُعرَض أجزاء HTML جزئية (HTML partials) مباشرةً داخل الصفحة، دون التنقّل بعيدًا عنها»"
+    },
+    {
+      "id": "/book/ahastack/compare-web-1/index//older-stacks",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي أطر تُذكر كمثال على المقاربة التقليدية؟",
+      "options": [
+        "Astro وAlpine وhtmx",
+        "Django وRails وLaravel",
+        "Flask وPocketBase وhtmx",
+        "React وSvelte وVue"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أطر خادمية: «فكّر مثلًا في تطبيق مبنيّ باستخدام Django أو Rails أو Laravel»"
+    }
+  ]
+}

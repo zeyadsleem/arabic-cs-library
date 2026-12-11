@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/astro/index",
+  "title": "Astro",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/astro/index//why-astro",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ Astro الأداة المفضّلة في الحزمة؟",
+      "options": [
+        "لأنها أسرع أداة في العالم",
+        "لأنها تُثبَّت بلا أي إعداد",
+        "لأنها تعمل بلا JavaScript إطلاقًا",
+        "لأنها مجرّدة وغنية بالميزات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تجريد وميزات: «Astro هي الأداة المفضّلة في حزمة AHA (AHA Stack) لأنها مجرّدة في أنقى صورها، ومليئة في الوقت نفسه بميزات قيّمة»"
+    },
+    {
+      "id": "/book/ahastack/astro/index//basics",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أساسيات تمنحها Astro؟",
+      "options": [
+        "خادم بريد وطابور رسائل",
+        "توجيه ملفات وعرض Markdown",
+        "نظام صلاحيات وإدارة مستخدمين",
+        "قاعدة بيانات مدمجة ومصادقة جاهزة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أساسيات حديثة: «مثل التوجيه المعتمد على الملفات (file-based routing)، وعرض Markdown المدمج، ولغة قوالب (template) ممتازة»"
+    },
+    {
+      "id": "/book/ahastack/astro/index//server-requirement",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تحتاجه الأداة من الخادم؟",
+      "options": [
+        "HTTP وأجزاء جزئية",
+        "تشغيل Node.js على الخادم دائمًا",
+        "قاعدة بيانات علائقية بعينها",
+        "خادم ويب خاصًّا بـ Astro"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "HTTP وأجزاء: «كل ما تحتاجه هذه الأداة هو القدرة على التعامل مع استجابات HTTP، والتواصل مع قاعدة بيانات عند الحاجة، والردّ بأجزاء HTTP جزئية (HTTP partials)»"
+    },
+    {
+      "id": "/book/ahastack/astro/index//components",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما نوع المكوّنات التي تستعملها Astro؟",
+      "options": [
+        "مكوّنات لا يمكن الإشارة إليها كوسم",
+        "مكوّنات بأسلوب React",
+        "مكوّنات الويب القياسية حصرًا",
+        "مكوّنات تُكتب بلغة Go"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ليست Web Components: «وليست «مكوّنات الويب» (Web Components)، بل مكوّنات بأسلوب React»"
+    }
+  ]
+}

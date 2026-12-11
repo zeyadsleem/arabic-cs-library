@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-glossary-index-organized-table/index",
-  "title": "الجدول المنظَّم بالفهرس",
+  "title": "Index-Organized Table (جدول منظَّم بالفهرس)",
   "version": 1,
   "questions": [
     {
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ جملة يُنشأ الجدول المنظَّم بالفهرس في Oracle؟",
       "options": [
-        "`ORGANIZATION INDEX`",
         "`CLUSTER BY`",
-        "`ORGANIZED TABLE`",
-        "`INDEX ONLY`"
+        "`INDEX ONLY`",
+        "`ORGANIZATION INDEX`",
+        "`ORGANIZED TABLE`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يُنشأ الجدول المنظَّم بالفهرس بجملة `ORGANIZATION INDEX`»"
     }

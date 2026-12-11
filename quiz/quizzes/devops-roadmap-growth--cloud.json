@@ -1,0 +1,71 @@
+{
+  "id": "devops-roadmap/growth/cloud",
+  "title": "Cloud Engineering - Advanced (هندسة السحابة - متقدّم)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "finops-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما FinOps؟",
+      "options": [
+        "أداة لمراقبة أداء الخدمات في الإنتاج",
+        "بروتوكول لنقل البيانات بين مزوّدي السحابة",
+        "معيار لتقسيم الشبكات بين عدّة سحابات",
+        "نهج لتحسين تكاليف السحابة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«FinOps هو نهج لتحسين تكاليف السحابة، يضمن المساءلة المالية والكفاءة وإدارة الموارد»"
+    },
+    {
+      "id": "augmented",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يضيفه FinOps المعزّز؟",
+      "options": [
+        "تحويل الميزانية إلى عقود سنوية مسبقة الدفع",
+        "ربط الفوترة بنظام محاسبي خارجي تلقائياً",
+        "تطبيق الذكاء الاصطناعي لأتمتة التحسين",
+        "توزيع التكاليف على الفرق بحسب عدد المطوّرين"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ويؤتمت FinOps المعزّز (Augmented FinOps) هذه العملية بتطبيق ممارسات الذكاء الاصطناعي (AI) والتعلّم الآلي (ML)»"
+    },
+    {
+      "id": "subnets",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كم شبكة فرعية تكفي لتوفّر 99.9٪ بحسب الصفحة؟",
+      "options": [
+        "أربع شبكات فرعية موزّعة على منطقتين",
+        "شبكتان فرعيتان",
+        "شبكة فرعية واحدة مع بوّابة NAT واحدة",
+        "ثلاث شبكات فرعية مع ثلاث بوّابات NAT"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وفي معظم الحالات تكفي شبكتان فرعيتان (subnets) بتوفّر 99.9٪. ولموفّرية 99.99٪ استخدم ثلاث شبكات فرعية مع ثلاث بوّابات NAT»"
+    },
+    {
+      "id": "finops-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خدمة تُعدّ مدمجة لـFinOps في Azure؟",
+      "options": [
+        "AWS: CloudTrail و AWS Config",
+        "Azure: Cost Management",
+        "Google: Cloud Billing",
+        "AWS: Cost Explorer و AWS Budgets"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«لكل مزوّد سحابي خدمات مدمجة لـ FinOps» ومنها «Azure: Cost Management»، مقابل «AWS: Cost Explorer و AWS Budgets» و«Google: Cloud Billing»"
+    }
+  ]
+}

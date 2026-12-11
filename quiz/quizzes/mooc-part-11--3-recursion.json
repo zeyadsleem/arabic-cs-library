@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-11/3-recursion",
+  "title": "التعاود",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-11/3-recursion//recursion-error",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي خطأ يظهر عند استدعاء الدالة نفسها بلا توقف؟",
+      "options": [
+        "NameError لأن الدالة غير معرّفة",
+        "ValueError لأن الوسائط نصية",
+        "AttributeError لأن الكائن لا يملك التابع",
+        "RecursionError بتجاوز عمق التعاود الأقصى"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عمق التعاود: «RecursionError: maximum recursion depth exceeded»"
+    },
+    {
+      "id": "/book/mooc/part-11/3-recursion//recursion-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التعاود في البرمجة؟",
+      "options": [
+        "حلقة while تتكرر بلا شرط",
+        "دالة تستدعي نفسها",
+        "دالة تستدعي دالة أخرى مرة واحدة",
+        "دالتان تستدعيان بعضهما بالتناوب دائمًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "استدعاء الذات: «يشير التعاود المذكور في الخطأ أعلاه إلى تعريف شيء ما بدلالة نفسه»"
+    },
+    {
+      "id": "/book/mooc/part-11/3-recursion//args-change",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط اللازم كي لا تحدث حلقة لا نهائية في التعاود؟",
+      "options": [
+        "أن تُعرَّف الدالة داخل الصنف",
+        "أن تُستدعى الدالة مرتين فقط",
+        "أن يُستخدم المتغيّر global داخل الدالة",
+        "أن تتغيّر الوسائط في كل استدعاء"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "وسائط متغيّرة: «يجب أن تتغيّر الوسائط الممرّرة إلى الدالة في كل مرة»"
+    },
+    {
+      "id": "/book/mooc/part-11/3-recursion//stop-condition",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما المبدأ المشترك بين التعاود وحلقات while؟",
+      "options": [
+        "أن تُطبع القيمة في كل دورة",
+        "وجود شرط توقف يُستوفى في نقطة ما",
+        "أن يُنفَّذ جسم الحلقة مرة واحدة على الأقل",
+        "أن يُستخدم متغيّر عدّاد صحيح"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "شرط توقف: «يجب أن يوجد دائمًا شرط توقف من نوع ما، وأن يُستوفى هذا الشرط في نقطة ما أثناء التنفيذ»"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/callout-component-solution",
-  "title": "تنفيذ مكوّن Callout",
+  "title": "Implementing a Calllout Component (تنفيذ مكوّن Callout)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يصف الكاتب هذا الجزء؟",
       "options": [
+        "بجزء جديد تمامًا لا صلة له بالسابق",
         "بتكرار لما سبق مع فحص سريع للجزء الأول",
-        "بجزء جديد تمامًا",
-        "بحل معقّد",
-        "بمشكلة"
+        "بمشكلة تحتاج تصحيحًا في القسم السابق",
+        "بحل معقّد يحتاج شرحًا طويلًا جدًّا"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يمكن القول إن هذا تكرار لِما سبق، لكني أردت إجراء فحص سريع على الجزء الأول قبل الغوص بعيدًا.»"
     },
@@ -26,8 +26,8 @@
       "prompt": "أي صنف يمثّل خلفية المعلومات؟",
       "options": [
         "`border-information-500`",
-        "`text-information-900`",
         "`bg-information-500`",
+        "`text-information-900`",
         "`bg-information-200`"
       ],
       "answer": [

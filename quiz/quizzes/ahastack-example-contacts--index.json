@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/example-contacts/index",
+  "title": "مثال من كتاب Hypermedia Systems",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ahastack/example-contacts/index//source-book",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي كتاب يُنصح به عند بدء استخدام htmx؟",
+      "options": [
+        "كتاب Design Patterns",
+        "كتاب The Pragmatic Programmer",
+        "كتاب Refactoring UI",
+        "كتاب Hypermedia Systems"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الكتاب الضروري: «كتاب Hypermedia Systems هو الكتاب الضروري الذي يجب أن تقرأه عندما تبدأ باستخدام htmx»"
+    },
+    {
+      "id": "/book/ahastack/example-contacts/index//stack-change",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي حزمة بُني المستودع بدل حزمة الكتاب؟",
+      "options": [
+        "React وNode مع MongoDB",
+        "Django وAlpine مع PostgreSQL",
+        "Astro وhtmx وPocketBase",
+        "Flask وhtmx كما في الكتاب"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تبديل الحزمة: «أنشأت مستودعًا يتبع الكتاب باستخدام Astro و htmx بدلًا من ذلك، مع استخدام PocketBase كواجهة خلفية»"
+    },
+    {
+      "id": "/book/ahastack/example-contacts/index//fields",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حقول تحوي مجموعة PocketBase؟",
+      "options": [
+        "first وlast وphone وemail",
+        "title وbody وtags وdate",
+        "name وrole وstatus وnotes",
+        "id وprice وquantity وtotal"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "أربعة حقول: «تحتوي مجموعة PocketBase على خمسة حقول: first وlast وphone وemail»"
+    },
+    {
+      "id": "/book/ahastack/example-contacts/index//htmx-version",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي إصدار من htmx يستخدمه المستودع؟",
+      "options": [
+        "الإصدار الثاني فقط",
+        "الإصدار الأول",
+        "لا يستخدم htmx إطلاقًا",
+        "الإصدار الرابع نفسه"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "إصدار أقدم: «لاحظ أن المستودع يستخدم htmx 1. والمفاهيم نفسها في htmx 4»"
+    }
+  ]
+}

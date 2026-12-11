@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/runtime-composition-exercise",
-  "title": "تمرين 1: التركيب وقت التشغيل",
+  "title": "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل)",
   "version": 1,
   "questions": [
     {
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا ترى في تبويب الشبكة؟",
       "options": [
-        "لا طلبات شبكة",
         "`mf-manifest.json` وملفات الحزم قادمة من `localhost:3001`",
-        "ملفات من `localhost:3000` فقط",
-        "طلبات إلى CDN"
+        "ملفات من `localhost:3000` فقط لا غير في كل الحالات",
+        "لا طلبات شبكة إطلاقًا",
+        "طلبات إلى CDN خارجي"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«وفي تبويب الشبكة، يمكنك رؤية `mf-manifest.json` وملفات الحزم قادمة من `localhost:3001`.»"
     }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/zod-schemas-from-prisma",
-  "title": "توليد مخططات Zod من Prisma",
+  "title": "Generate Zod Schemas from Prisma (توليد مخططات Zod من Prisma)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يقول الدرس بعد إعداد Prisma؟",
       "options": [
-        "أن العمل انتهى",
         "أن Prisma غير مدعوم",
         "أن Zod لا يلزم",
-        "أن الجزء التالي سهل"
+        "أن الجزء التالي سهل",
+        "أن العمل انتهى"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«الآن وقد أعددنا Prisma، الجزء التالي سهل.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما اسم الأداة المستخدمة لتوليد المخططات؟",
       "options": [
+        "prisma-types",
         "prisma-zod",
-        "zodgen",
         "zod-prisma-types",
-        "prisma-types"
+        "zodgen"
       ],
       "answer": [
         "2"

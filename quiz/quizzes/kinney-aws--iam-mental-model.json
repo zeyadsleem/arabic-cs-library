@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/iam-mental-model",
-  "title": "نموذج IAM الذهني",
+  "title": "The IAM Mental Model (نموذج IAM الذهني)",
   "version": 1,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "options": [
         "سماحًا في كل من identity-based policy وresource-based policy",
         "سماحًا في identity-based فقط",
-        "سماحًا في resource-based فقط",
-        "لا سماح على الإطلاق"
+        "لا سماح على الإطلاق بين الحسابات مهما كانت السياسة",
+        "سماحًا في resource-based فقط"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ سياسة مُدارة يجب تجنّب استخدامها خارج مستخدم المسؤول؟",
       "options": [
-        "`AmazonS3ReadOnlyAccess`",
         "`AdministratorAccess`",
+        "`AmazonS3ReadOnlyAccess`",
         "`AWSLambdaBasicExecutionRole`",
         "`ReadOnlyAccess`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تجنّب استخدام AWS managed policy `AdministratorAccess` في أي شيء عدا admin user الخاص بك.»"
     }

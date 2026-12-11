@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -102,12 +102,12 @@
 <p>في هذا القسم، سنستعرض البنية المعمارية لمكتبة Berkeley DB، بدءًا من LIBTP، ونبرز الجوانب الرئيسية في تطورها.</p>
 <p>يُظهر <a href="#fig.bdb.libtp">الشكل 4.1</a>، المأخوذ من ورقة Seltzer و Olson الأصلية، بنية LIBTP الأصلية، بينما يعرض <a href="#fig.bdb.bdb20">الشكل 4.2</a> البنية المعمارية المصمَّمة لـ Berkeley DB 2.0.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-bdb-libtp.webp" alt="بنية نظام LIBTP النموذجي" id="fig.bdb.libtp"></p>
-<p>الشكل 4.1: بنية نظام LIBTP النموذجي</p>
+<span class="content-anchor" id="Fig4.1"></span><p id="fig-4-1">الشكل 4.1: بنية نظام LIBTP النموذجي</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-bdb-bdb20.webp" alt="البنية المعمارية المقصودة لـ Berkeley DB-2.0." id="fig.bdb.bdb20"></p>
-<p>الشكل 4.2: البنية المعمارية المقصودة لـ Berkeley DB-2.0.</p>
+<span class="content-anchor" id="Fig4.2"></span><p id="fig-4-2">الشكل 4.2: البنية المعمارية المقصودة لـ Berkeley DB-2.0.</p>
 <p>كان الاختلاف الوحيد ذو الأهمية بين تنفيذ LIBTP والتصميم المعماري لـ Berkeley DB 2.0 هو إزالة <strong>process manager (مدير العمليات)</strong>. فقد تطلّب LIBTP أن يسجّل كل خيط تحكّم نفسه لدى المكتبة، ثم يزامن الخيوط/العمليات الفردية بدلًا من توفير مزامنة على مستوى الأنظمة الفرعية. وكما هو مبيَّن في <a href="#sec.bdb.int">القسم 4.4</a>، كان هذا التصميم الأصلي قد يكون في صالحنا أكثر.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-bdb-bdb20-actual.webp" alt="البنية المعمارية الفعلية لـ Berkeley DB 2.0.6." id="fig.bdb.bdbact"></p>
-<p>الشكل 4.3: البنية المعمارية الفعلية لـ Berkeley DB 2.0.6.</p>
+<span class="content-anchor" id="Fig4.3"></span><p id="fig-4-3">الشكل 4.3: البنية المعمارية الفعلية لـ Berkeley DB 2.0.6.</p>
 <p>يكشف الفرق بين التصميم وبين بنية db-2.0.6 المُصدَرة فعليًا، والموضحة في <a href="#fig.bdb.bdbact">الشكل 4.3</a>، واقع تنفيذ مدير تعافٍ متين. ويُظهر <strong>recovery subsystem (نظام التعافي)</strong> باللون الرمادي. يشمل التعافي <strong>driver infrastructure (بنية التوجيه)</strong> المصوّرة في صندوق التعافي، فضلًا عن مجموعة من إجراءات <strong>redo (إعادة التنفيذ)</strong> و<strong>undo (التراجع)</strong> تستعيد العمليات التي أدتها طرق الوصول. ويمثّلها الدائرة الموسومة بـ «إجراءات تعافي طرق الوصول». وهناك تصميم متّسق لطريقة التعامل مع التعافي في Berkeley DB 2.0، على النقيض من إجراءات يدوية خاصة بطرق وصول بعينها في LIBTP. وهذا التصميم العام الغرض ينتج أيضًا واجهة أغنى بكثير بين الوحدات المختلفة.</p>
 <p>يوضح <a href="#fig.bdb.bdb50">الشكل 4.4</a> بنية Berkeley DB-5.0.21. وتشير الأرقام في المخطط إلى الواجهات البرمجية المدرجة في الجدول في <a href="#42-architectural-overview-%D9%86%D8%B8%D8%B1%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9">الجدول 4.1</a>. ورغم أن البنية الأصلية لا تزال ظاهرة، فإن البنية الحالية تُظهر شيخوختها بإضافة وحدات جديدة، وتفكيك الوحدات القديمة (مثلًا، لقد أصبح <code>log</code> هو <code>log</code> و <code>dbreg</code>)، وزيادة كبيرة في عدد الواجهات البرمجية بين الوحدات).</p>
 <p>بعد أكثر من عقد من التطور، وعشرات الإصدارات التجارية، ومئات الميزات الجديدة، نرى أن البنية أصبحت أعقد بكثير من أسلافها. والأمور الجوهرية التي يجب الإشارة إليها هي: أولًا، النسخ الاحتياطي يضيف طبقة جديدة كليًا إلى النظام، لكنه يفعل ذلك بنظافة، إذ يتفاعل مع بقية النظام عبر الواجهات البرمجية نفسها التي يتفاعل بها الكود التاريخي. ثانيًا، تُقسَّم الوحدة <code>log</code> إلى <code>log</code> و <code>dbreg</code> (تسجيل قواعد البيانات). وهذا مشروح بمزيد من التفصيل في <a href="#sec.bdb.log">القسم 4.8</a>. ثالثًا، لقد وضعنا جميع الاستدعاءات بين الوحدات في <strong>namespace (فضاء أسماء)</strong> يُحدَّد ببادئة من الشرطة السفلية، بحيث لا تتعارض التطبيقات مع أسماء دوالنا. نتناول هذا الأمر بمزيد من التفصيل في الدرس التصميمي 6.</p>
@@ -115,7 +115,7 @@
 <p>الدرس التصميمي الثاني</p>
 <p>التصميم البرمجي ليس سوى إحدى الطرق التي تجعلك تفرض على نفسك التفكير في المشكلة كاملة قبل محاولة حلّها. ويستخدم المبرمجون المهرة تقنيات مختلفة لهذا الغرض: فبعضهم يكتب نسخة أولى ويتخلص منها، وبعضهم يكتب صفحات يدوية شاملة أو مستندات تصميم، وبعضهم الآخر يملأ قالب شيفرة يُحدَّد فيه كل متطلب ويُسنَد إلى دالة أو تعليق محدد. على سبيل المثال، في Berkeley DB أنشأنا مجموعة كاملة من الصفحات اليدوية بأسلوب Unix لِطُرق الوصول ومكوناتها الأساسية قبل كتابة أي شيفرة. وبغض النظر عن التقنية المستخدمة، من الصعب التفكير بوضوح في بنية البرنامج بعد بدء تنقيح الشيفرة، فضلًا عن أن التغييرات المعمارية الكبيرة كثيرًا ما تُهدِر مجهود التنقيح السابق. تتطلب بنية البرمجيات عقلية مختلفة عن تنقيح الشيفرة، والبنية التي تبدأ بها التنقيح هي عادةً البنية التي ستُسلِّمها في ذلك الإصدار.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-bdb-bdb50.webp" alt="بنية Berkeley DB-5.0.21" id="fig.bdb.bdb50"></p>
-<p>الشكل 4.4: بنية Berkeley DB-5.0.21</p>
+<span class="content-anchor" id="Fig4.4"></span><p id="fig-4-4">الشكل 4.4: بنية Berkeley DB-5.0.21</p>
 <table>
 <thead>
 <tr>
@@ -514,7 +514,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 4.1: واجهات Berkeley DB 5.0.21 البرمجية</p>
+<span class="content-anchor" id="Tab4.1"></span><p id="tab-4-1">الجدول 4.1: واجهات Berkeley DB 5.0.21 البرمجية</p>
 <p>لماذا نُصمّم المكتبة المعاملية من <strong>components (مكونات)</strong> بدلًا من ضبطها لاستخدام واحد متوقَّع؟ هناك ثلاثة أجوبة لهذا السؤال. أولًا، لأنه يفرض تصميمًا أكثر انضباطًا. ثانيًا، فبدون حدود قوية في الشيفرة، تتراجع حزم البرمجيات المعقّدة حتمًا إلى أكوام من الفوضى غير القابلة للصيانة. ثالثًا، يمكنك أبدًا توقّع كل الطرق التي سيستخدم بها العملاء برمجياتك؛ فإذا خوّلت المستخدمين الوصول إلى مكوّنات البرمجيات، فسيستخدمونها بطرق لم تفكّر فيها قط.</p>
 <p>في الأقسام اللاحقة، سندرس كل مكوّن من مكوّنات Berkeley DB، ونفهم ما يفعله وكيف يندمج في الصورة الأكبر.</p>
 <h2 id="43-the-access-methods-btree-hash-recno-queue-طرق-الوصول-btree-و-hash-و-recno-و-queue"><bdi>4.3. The Access Methods: Btree, Hash, Recno, Queue </bdi>(طرق الوصول: Btree و Hash و Recno و Queue)</h2>
@@ -711,7 +711,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 4.2: مصفوفة تعارض القراءة والكتابة.</p>
+<span class="content-anchor" id="Tab4.2"></span><p id="tab-4-2">الجدول 4.2: مصفوفة تعارض القراءة والكتابة.</p>
 <h3 id="473-supporting-hierarchical-locking-دعم-الأقفال-الهرمية"><bdi>4.7.3. Supporting Hierarchical Locking </bdi>(دعم الأقفال الهرمية)</h3>
 <p>قبل شرح أوضاع الأقفال المختلفة في مصفوفة تعارض Berkeley DB، لنتحدث عن كيفية دعم النظام الفرعي للأقفال للقفل الهرمي. والقفل الهرمي هو القدرة على قفل عناصر مختلفة ضمن <strong>hierarchy (تدرّج احتواء)</strong>. على سبيل المثال، تحتوي الملفات على صفحات، وتحتوي الصفحات على عناصر فردية. وحين نعدّل عنصرًا واحدًا في صفحة ضمن نظام أقفال هرمي، نريد قفل ذلك العنصر وحده؛ أما إذا كنا نعدّل كل عناصر الصفحة، فالأكثر كفاءة هو قفل الصفحة ببساطة، وإذا كنا نعدّل كل الصفحات في ملف، فالأفضل قفل الملف بأكمله. وإلى جانب ذلك، يجب أن يفهم القفل الهرمي تدرّج <strong>containers (الحاويات)</strong>، لأن قفل صفحة يقول الشيء نفسه أيضًا عن قفل الملف: لا يمكنك تعديل الملف الذي يحتوي صفحة ما في الوقت نفسه الذي تُعدَّل فيه صفحات في ذلك الملف.</p>
 <p>السؤال إذن هو كيف نسمح لخزانات مختلفة بالقفل على مستويات هرمية مختلفة دون أن ينتج عن ذلك فوضى. والجواب يكمن في بنية تُسمّى <strong>intention lock (قفل النية)</strong>. يكتسب الخزان قفل نيّة على حاوية للدلالة على نيّته قفل أشياء داخل تلك الحاوية. وهكذا، فإن الحصول على قفل قراءة على صفحة يستلزم الحصول على قفل نيّة القراءة على الملف. وبالمثل، لكتابة عنصر واحد في صفحة، عليك اكتساب قفل نيّة الكتابة على الصفحة وعلى الملف معًا. وفي مصفوفة التعارض أعلاه، فإن الأقفال <code>iRead</code> و <code>iWrite</code> و <code>iWR</code> هي جميعها أقفال نيّة تدلّ على نيّة القراءة أو الكتابة أو كليهما على التوالي.</p>
@@ -788,7 +788,7 @@ while (cur_lsn &gt; ckp_lsn) {
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -796,8 +796,8 @@ while (cur_lsn &gt; ckp_lsn) {
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

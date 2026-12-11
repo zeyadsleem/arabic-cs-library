@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sqlite-where-clause/index",
-  "title": "سكربتات أمثلة SQLite لـ«جملة WHERE»",
+  "title": "SQLite Example Scripts for “The Where Clause” (سكربتات أمثلة SQLite لـ«جملة WHERE»)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي ينشئه السكربت في هذه الصفحة؟",
       "options": [
-        "جدول `EMPLOYEES` بألف صف",
         "جدول `SALES` بألف صف",
-        "فهرسًا على `SALE_DATE`",
-        "دالة عشوائية"
+        "جدول `EMPLOYEES` بألف صف",
+        "دالة عشوائية",
+        "فهرسًا على `SALE_DATE`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
     }

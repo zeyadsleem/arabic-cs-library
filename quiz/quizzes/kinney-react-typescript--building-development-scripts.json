@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/building-development-scripts",
-  "title": "سكربتات البناء والتطوير",
+  "title": "Building and Development Scripts (سكربتات البناء والتطوير)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل سكربت `build`؟",
       "options": [
-        "يشغّل `vite` فقط",
-        "يشغّل ESLint",
         "يشغّل `tsc` ثم `vite build`",
-        "يشغّل Prettier"
+        "يشغّل `vite build` ثم `tsc` للتحقّق بعد البناء",
+        "بينما يشغّل `eslint` ثم `vite build` بلا `tsc`",
+        "يشغّل `vite build` وحده بلا فحص أنواع"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«\"build\": \"tsc && vite build»"
     },
@@ -26,12 +26,12 @@
       "prompt": "ماذا يفعل سكربت `type-check`؟",
       "options": [
         "يشغّل `tsc --build`",
+        "يشغّل `eslint --fix`",
         "يشغّل `tsc --noEmit`",
-        "يشغّل `vite build`",
-        "يشغّل `eslint --fix`"
+        "يشغّل `vite build`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«\"type-check\": \"tsc --noEmit»"
     }

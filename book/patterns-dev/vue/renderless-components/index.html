@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -86,7 +86,7 @@
 <p>تخيّل أن لديك عنصر واجهة تبديل (toggle) يحتاج إلى الاستخدام في أجزاء مختلفة من تطبيقك، لكن قد تكون لكل نسخة تمثيل بصري مختلف. فبعض مفاتيح التبديل قد تُعرض كأزرار، بينما قد تكون أخرى مربّعات اختيار أو مفاتيح تحويل.</p>
 <p><img src="/arabic-cs-library/images/patterns-dev/vue-renderless-components-0-renderless_toggles.gif" alt="مكوّنات بلا عرض بأزرار تبديل"></p>
 <p>يمكننا ببساطة إنشاء ثلاثة مكوّنات تبديل مختلفة للمثال أعلاه، لكننا نلاحظ أن كل عنصر تبديل يتشارك المنطق والسلوك نفسه. ولكل مفتاح تبديل حالة خاملة وأخرى نشطة تُتابَع عبر خاصية بيانات في المكوّن (مثل <code>checked</code>). وعندما يُنقر على مفتاح التبديل، تنتقل حالة المكوّن من الخاملة إلى النشطة والعكس (أي <code>checked = !checked</code>).</p>
-<p>إليك صورة توضّح كيف يُبنى القسمان <code> و</code> في كل مكوّن:</p>
+<p>إليك صورة توضّح كيف يُبنى القسمان  و في كل مكوّن:</p>
 <p><img src="/arabic-cs-library/images/patterns-dev/vue-renderless-components-1-renderless_toggles_visual.webp" alt="الشكل البصري لأزرار التبديل في المكوّنات بلا عرض"></p>
 <p>نرى فورًا أننا يمكننا إنشاء نمط أكثر قابلية لإعادة الاستخدام عبر استخراج المنطق والسلوك المشتركين بحيث لا نضطر إلى تعريف الحالة وطرق التبديل مرارًا وتكرارًا في كل مكوّن تبديل على حدة. وهذه حالة ممتازة لاستخدام <a href="/arabic-cs-library/book/patterns-dev/vue/composables">الدوال المركّبة (composables)</a>، إذ تتيح لنا هذه الدوال تغليف المنطق ذي الحالة المشترك ومشاركته عبر مكوّنات التبديل المختلفة.</p>
 <p><strong>useCheckboxToggle</strong>:</p>
@@ -121,7 +121,7 @@ toggleCheckbox,
 <p>الفكرة الأساسية وراء المكوّنات بلا عرض هي إنشاء مكوّن لا يعرض أي HTML أو عناصر واجهة مستخدم بنفسه، بل يعرض حالته الداخلية وطرقه إلى المكوّن الأصل. ثم يتولّى المكوّن الأصل مهمة عرض واجهة المستخدم المناسبة بناءً على البيانات والسلوك المُتاح من المكوّن بلا عرض.</p>
 <p>أما القدرة على جعل المكوّن الأصل يقرّر ما ينبغي عرضه فهي ممكنة بفضل المفهوم المعروف بـ <strong>الفتحات (slots)</strong>.</p>
 <p>تتيح الفتحات للمكوّن الأصل حقن محتوى القالب في مكوّن فرعي، ويمكن اعتبارها أشبه بالخصائص (props)، لكن بدلًا من تمرير قيم JavaScript إلى الأسفل، فإنها تسمح بتمرير أجزاء من القالب إلى المكوّنات الفرعية.</p>
-<p>لنبدأ بإنشاء مكوّن التبديل بلا عرض لدينا. وفي قسم `` من المكوّن، ستحتوي المنطق ذي الحالة المسؤول عن تبديل قيمة حالة <code>checkbox</code>.</p>
+<p>لنبدأ بإنشاء مكوّن التبديل بلا عرض لدينا. وفي قسم  من المكوّن، ستحتوي المنطق ذي الحالة المسؤول عن تبديل قيمة حالة <code>checkbox</code>.</p>
 <pre><code class="language-javascript">&lt;script setup&gt;
 <span class="hljs-keyword">import</span> { ref } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;vue&quot;</span>;
 <span class="hljs-keyword">const</span> checkbox = <span class="hljs-title function_">ref</span>(<span class="hljs-literal">false</span>);
@@ -130,7 +130,7 @@ checkbox.<span class="hljs-property">value</span> = !checkbox.<span class="hljs-
 };
 &lt;/script&gt;
 </code></pre>
-<p>وفي قسم <code>من المكوّن، سنستخدم عنصر</code> الخاص لنقرّر أن هذا هو المكان الذي سيوضع فيه محتوى القالب الذي يوفّره المكوّن الأصل.</p>
+<p>وفي قسم  من المكوّن، سنستخدم عنصر  الخاص لنقرّر أن هذا هو المكان الذي سيوضع فيه محتوى القالب الذي يوفّره المكوّن الأصل.</p>
 <pre><code class="language-javascript">&lt;template&gt;
 <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">slot</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">slot</span>&gt;</span></span>
 &lt;/template&gt;
@@ -142,7 +142,7 @@ checkbox.<span class="hljs-property">value</span> = !checkbox.<span class="hljs-
 };
 </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span></span>
 </code></pre>
-<p>سنحتاج إلى إتاحة الخصائص <code>checkbox</code> و<code>toggleCheckbox()</code> في المكوّن الأصل عندما نصرّح بالقالب الذي نريد عرضه في المكوّن الفرعي. ولتحقيق ذلك، يمكننا تمرير هاتين الخاصيتين إلى مخرج `` تمامًا كما نمرّر الخصائص إلى مكوّن.</p>
+<p>سنحتاج إلى إتاحة الخصائص <code>checkbox</code> و<code>toggleCheckbox()</code> في المكوّن الأصل عندما نصرّح بالقالب الذي نريد عرضه في المكوّن الفرعي. ولتحقيق ذلك، يمكننا تمرير هاتين الخاصيتين إلى مخرج  تمامًا كما نمرّر الخصائص إلى مكوّن.</p>
 <pre><code class="language-javascript">&lt;template&gt;
 <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">slot</span> <span class="hljs-attr">:checkbox</span>=<span class="hljs-string">&quot;checkbox&quot;</span> <span class="hljs-attr">:toggleCheckbox</span>=<span class="hljs-string">&quot;toggleCheckbox&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">slot</span>&gt;</span></span>
 &lt;/template&gt;
@@ -161,7 +161,7 @@ checkbox.<span class="hljs-property">value</span> = !checkbox.<span class="hljs-
 <span class="hljs-keyword">import</span> <span class="hljs-title class_">ToggleComponent</span> <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;./components/ToggleComponent&quot;</span>;
 &lt;/script&gt;
 </code></pre>
-<p>الآن يمكننا محاولة عرض `` وأي ما نضعه داخل العناصر الفرعية للمكوّن سيكون هو محتوى فتحة القالب المُعرَض.</p>
+<p>الآن يمكننا محاولة عرض  وأي ما نضعه داخل العناصر الفرعية للمكوّن سيكون هو محتوى فتحة القالب المُعرَض.</p>
 <pre><code class="language-javascript">&lt;template&gt;
 <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">ToggleComponent</span>&gt;</span>
 <span class="hljs-comment">&lt;!-- slot content --&gt;</span>
@@ -172,7 +172,7 @@ checkbox.<span class="hljs-property">value</span> = !checkbox.<span class="hljs-
 <span class="hljs-keyword">import</span> <span class="hljs-title class_">ToggleComponent</span> <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;./components/ToggleComponent&quot;</span>;
 </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span></span>
 </code></pre>
-<p>وحين نعرض محتوى فتحة المكوّن، سنحتاج إلى الوصول إلى الخصائص الموجودة في نطاق المكوّن الفرعي (<code>checkbox</code> و<code>toggleCheckbox()</code>). ولأننا مرّرنا هاتين السمتين إلى مخرج الفتحة (``) في وقت سابق، يمكننا استخدام التوجيه <code>v-slot</code> لاستلام خصائص الفتحة هذه.</p>
+<p>وحين نعرض محتوى فتحة المكوّن، سنحتاج إلى الوصول إلى الخصائص الموجودة في نطاق المكوّن الفرعي (<code>checkbox</code> و<code>toggleCheckbox()</code>). ولأننا مرّرنا هاتين السمتين إلى مخرج الفتحة () في وقت سابق، يمكننا استخدام التوجيه <code>v-slot</code> لاستلام خصائص الفتحة هذه.</p>
 <pre><code class="language-javascript">&lt;template&gt;
 <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">ToggleComponent</span> <span class="hljs-attr">v-slot</span>=<span class="hljs-string">&quot;{ checkbox, toggleCheckbox }&quot;</span>&gt;</span>
 <span class="hljs-comment">&lt;!-- slot content --&gt;</span>
@@ -292,13 +292,13 @@ Off
 <li><a href="https://vuejs.org/guide/components/slots.html#slots">الفتحات | توثيق Vue</a></li>
 <li><a href="https://vuejs.org/guide/components/slots.html#scoped-slots">المكوّنات بلا عرض | توثيق Vue</a></li>
 </ul>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vue/render-functions"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Render functions (دوال العرض)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vue/script-setup"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>&lt;script setup> (إعداد السكربت)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/patterns-dev-vue--renderless-components.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vue/render-functions"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Render functions (دوال العرض)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vue/script-setup"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>&lt;script setup> (إعداد السكربت)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -306,8 +306,8 @@ Off
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

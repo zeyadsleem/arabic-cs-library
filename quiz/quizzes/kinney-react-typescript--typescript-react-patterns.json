@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/typescript-react-patterns",
-  "title": "أنماط React الخاصة بـ TypeScript",
+  "title": "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يغطي هذا الدليل؟",
       "options": [
-        "أدوات البناء",
-        "الاختبارات",
-        "النشر",
-        "الأنماط الأساسية لـ TypeScript الخاصة بـ React"
+        "الأنماط الأساسية لـ TypeScript الخاصة بـ React",
+        "الأنماط المتقدّمة لتحسين الأداء فقط",
+        "أساسيات JavaScript قبل TypeScript",
+        "بينما مكتبات إدارة الحالة في React"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«TypeScript وReact خُلِقا لبعضهما، لكن هناك أنماطًا واصطلاحات محددة يمكن أن تصنع أو تكسر تجربة تطويرك. يغطّي هذا الدليل الأنماط الأساسية لـ TypeScript الخاصة بـ React التي يجب على كل مطوّر React إتقانها.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يجلب React 19؟",
       "options": [
-        "حذف الأنواع",
+        "بينما مكتبة مكوّنات جديدة تُغني عن الأنواع",
         "أنماط TypeScript أنظف تقلّل من كمّ الشيفرة",
-        "إطارًا جديدًا",
-        "أدوات اختبار"
+        "أنماط TypeScript أكثر تعقيدًا تحتاج مراجع إضافية",
+        "إلغاء الحاجة إلى TypeScript في المشروع"
       ],
       "answer": [
         "1"

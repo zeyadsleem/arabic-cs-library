@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/problem-sets/ps3",
-  "title": "مجموعة المسائل 3 — المسافة بين المستندات",
+  "title": "Problem Set 3: Document Distance (مجموعة المسائل 3 — المسافة بين المستندات)",
   "questions": [
     {
       "id": "lps3-text2list",
@@ -8,13 +8,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعطي text_to_list('hello world hello')؟",
       "options": [
-        "['hello', 'world', 'hello']",
         "['hello world hello']",
-        "['hello', 'hello'] لأن التكرار يُحذف",
-        "('hello', 'world', 'hello') كصف لا قائمة"
+        "['hello', 'world', 'hello']",
+        "('hello', 'world', 'hello') كصف لا قائمة",
+        "['hello', 'hello'] لأن التكرار يُحذف"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "المثال في التعليمات يعطي ['hello', 'world', 'hello']، فالدالة تقسم السلسلة على المسافات وتُبقي التكرار كما هو في القائمة."
     },
@@ -24,13 +24,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعطي get_frequencies(['hello', 'world', 'hello'])؟",
       "options": [
-        "{'hello': 1, 'world': 1}",
         "{'hello': 2, 'world': 2}",
-        "{'hello': 1, 'world': 2}",
-        "{'hello': 2, 'world': 1}"
+        "{'hello': 1, 'world': 1}",
+        "{'hello': 2, 'world': 1}",
+        "{'hello': 1, 'world': 2}"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "المثال الثاني في التعليمات يعطي {'hello': 2, 'world': 1}، فالقاموس يجعل كل عنصر فريد مفتاحًا وعدد مرات وروده قيمة."
     },
@@ -40,10 +40,10 @@
       "difficulty": 2,
       "prompt": "ماذا يعطي get_letter_frequencies('that')؟",
       "options": [
-        "{'t': 2, 'h': 1, 'a': 2}",
+        "{'t': 1, 'h': 2, 'a': 1}",
         "{'t': 1, 'h': 1, 'a': 1}",
         "{'t': 2, 'h': 1, 'a': 1}",
-        "{'t': 1, 'h': 2, 'a': 1}"
+        "{'t': 2, 'h': 1, 'a': 2}"
       ],
       "answer": [
         "2"
@@ -56,9 +56,9 @@
       "difficulty": 1,
       "prompt": "ما الدرجة التي تعطيها calculate_similarity_score لنصين متطابقين؟",
       "options": [
-        "طول النص المشترك بينهما",
-        "1",
         "0",
+        "1",
+        "طول النص المشترك بينهما",
         "0.5 لأن الدرجة تتوزّع على النصين"
       ],
       "answer": [

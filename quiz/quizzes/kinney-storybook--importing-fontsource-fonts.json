@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/importing-fontsource-fonts",
-  "title": "استيراد الخطوط من Fontsource",
+  "title": "Importing Fonts from Fontsource (استيراد الخطوط من Fontsource)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما الطريقة المفضّلة لتضمين الخطوط؟",
       "options": [
-        "تحميلها يدويًا",
-        "تثبيتها من npm من Fontsource",
         "استخدام خط النظام",
+        "تثبيتها من npm من Fontsource",
+        "تحميلها يدويًا",
         "استخدام Google Fonts عبر رابط"
       ],
       "answer": [
@@ -27,11 +27,11 @@
       "options": [
         "Roboto",
         "Open Sans",
-        "Inter",
-        "Lato"
+        "Lato",
+        "Inter"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«سيستخدم نظام التصميم لدينا خط Inter، أساسًا لأنه ما نستخدمه في مكان عملي ولأنني لا أكرهه. وتثبيت الخط بهذه السهولة:»"
     }

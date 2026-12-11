@@ -1,0 +1,71 @@
+{
+  "id": "algorithms-unplugged/backmatter/index",
+  "title": "Author Details (تفاصيل المؤلفين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ch41-author",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من كتب فصل التلدين المحاكى، الفصل 41؟",
+      "options": [
+        "Stefan Näher، من جامعة تريير",
+        "Peter Rossmanith، من RWTH آخن",
+        "Emo Welzl، من ETH زيورخ",
+        "Rolf Wanka، من جامعة إيرلانغن-نورنبرغ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يُذكر Rossmanith عند جامعة RWTH آخن، ويُلحق باسمه «[الفصل 41، التلدين المحاكى]»."
+    },
+    {
+      "id": "ch28-authors",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كم مؤلفًا كتب فصل الدورات الأويلرية، الفصل 28؟",
+      "options": [
+        "مؤلفان: Behrisch وLiske وحدهما",
+        "ثلاثة: Behrisch وCoja-Oghlan وLiske",
+        "أربعة: الثلاثة السابقون وNiedermeier",
+        "مؤلف واحد: Michael Behrisch وحده"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يتكرّر «[الفصل 28، الدورات الأويلرية]» في القائمة ثلاث مرات: عند Michael Behrisch، وAmin Coja-Oghlan، وPeter Liske."
+    },
+    {
+      "id": "google-zurich",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مؤلف يذكر أنه انتقل من معهد ماكس بلانك إلى Google في زيورخ؟",
+      "options": [
+        "Emo Welzl، من ETH زيورخ، وهو يعمل هناك حتى اليوم",
+        "Rene Beier، من معهد ماكس بلانك في زاربروكين أيضًا",
+        "Kurt Mehlhorn، من معهد ماكس بلانك في زاربروكين",
+        "Arno Eigenwillig، من معهد ماكس بلانك في زاربروكين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يُذكر Eigenwillig في معهد ماكس بلانك في زاربروكين، ثم يُقال عنه: «وهو الآن في Google، زيورخ، سويسرا»، وهو كاتب الفصل 11."
+    },
+    {
+      "id": "school-author",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مؤلف في القائمة يعمل في مدرسة ثانوية لا في جامعة أو معهد بحث؟",
+      "options": [
+        "Sigrid Knust، من جامعة أوسنابروك",
+        "Dirk Bongartz، من Gymnasium St. Wolfhelm",
+        "Holger Petersen، من جامعة شتوتغارت",
+        "Holger Schlingloff، من جامعة هومبولت في برلين"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«Dirk Bongartz — Gymnasium St. Wolfhelm، شفالتمال، ألمانيا [الفصل 16، التشفير بالمفتاح العام]»، والباقون في جامعات."
+    }
+  ]
+}

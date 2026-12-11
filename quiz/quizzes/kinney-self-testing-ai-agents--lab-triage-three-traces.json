@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/lab-triage-three-traces",
-  "title": "مختبر",
+  "title": "Lab (مختبر)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي درسين يُحصَّلان هنا؟",
       "options": [
-        "التجهيزات والمحدِّدات",
-        "CI والأداء",
-        "المراجعة والنشر",
-        "قراءة التتبّع وفرز الاختبارات المتذبذبة"
+        "قراءة التتبّع وفرز الاختبارات المتذبذبة",
+        "قراءة التتبّع وإصلاح كلّ الاختبارات",
+        "بينما فرز الاختبارات وحذف التتبّعات",
+        "كتابة التتبّع وفرز الاختبارات السريعة"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«حان وقت تحصيل ما ادّخرته من الدرسين الأخيرين. [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) علّمك الألواح الأربعة.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أين المواصفات المعطوبة الثلاث؟",
       "options": [
-        "`tests/playground.spec.ts`",
         "`tests/smoke.spec.ts`",
+        "`tests/labs/fixtures/`",
         "`tests/labs/broken-traces/`",
-        "`tests/labs/fixtures/`"
+        "`tests/playground.spec.ts`"
       ],
       "answer": [
         "2"

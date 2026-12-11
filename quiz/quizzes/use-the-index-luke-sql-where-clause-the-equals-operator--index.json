@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator/index",
-  "title": "معامل التساوي",
+  "title": "The Equality Operator (معامل التساوي)",
   "version": 1,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "options": [
         "أكثر معاملات SQL بداهةً وأكثرها استخداماً",
         "أقل المعاملات استخداماً",
-        "معامل خاص بـOracle",
-        "معامل لا يستخدم الفهارس"
+        "معامل لا يستخدم الفهارس",
+        "معامل خاص بـOracle وحدها دون غيرها"
       ],
       "answer": [
         "0"

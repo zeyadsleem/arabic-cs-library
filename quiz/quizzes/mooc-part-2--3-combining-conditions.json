@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-2/3-combining-conditions",
+  "title": "دمج الشروط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-2/3-combining-conditions//and-requires",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يشترط المشغّل and؟",
+      "options": [
+        "أن تكون جميع الشروط خاطئة في الوقت نفسه",
+        "أن يكون أحد الشروط صحيحًا على الأقل",
+        "أن يكون الشرط الأول صحيحًا والبقية خاطئة",
+        "أن تكون جميع الشروط صحيحة في الوقت نفسه"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "and للجميع: «ويُحدّد المشغّل and أن جميع الشروط المعطاة يجب أن تكون صحيحة في الوقت نفسه»"
+    },
+    {
+      "id": "/book/mooc/part-2/3-combining-conditions//not-negates",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة المشغّل not؟",
+      "options": [
+        "يوقف تنفيذ البرنامج عند الشرط",
+        "يختار أحد الشرطين عشوائيًّا",
+        "يجمع شرطين في شرط واحد",
+        "ينفي الشرط فيقلب نتيجته"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "not يقلب: «ويُنفي المشغّل not الشرط»"
+    },
+    {
+      "id": "/book/mooc/part-2/3-combining-conditions//range-shorthand",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يفعله 5 <= x <= 8؟",
+      "options": [
+        "يتحقّق من أن x يساوي 5 أو 8 فقط",
+        "يعطي نتيجة x >= 5 and x <= 8 نفسها",
+        "يُنشئ متغيّرين جديدين بالقيمتين 5 و8",
+        "يقارن x بالعددين ويطبع الأكبر منهما"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "صيغة مختصرة: «a <= x <= b يحقق النتيجة نفسها التي تحققها الصيغة الأطول باستخدام and»"
+    },
+    {
+      "id": "/book/mooc/part-2/3-combining-conditions//or-requires",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون الشرط number < 5 or number > 8 صحيحًا؟",
+      "options": [
+        "عندما لا يتحقّق أي من الشرطين",
+        "عندما يتحقّق الشرطان معًا في الوقت نفسه",
+        "عندما يكون number بين 5 و8",
+        "عندما يتحقّق شرط واحد على الأقل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "or لأحدهما: «ويُحدّد المشغّل or أن واحدًا على الأقل من الشروط المعطاة يجب أن يكون صحيحًا»"
+    }
+  ]
+}

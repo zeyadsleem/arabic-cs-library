@@ -11,8 +11,8 @@
       "options": [
         "غلاف لها، والمعاملات وقيمة الإرجاع هي نفسها",
         "بديل كامل لا يشترك معها في أي معامل أو توقيع",
-        "دالة تحوّل fetch إلى معالج وسيط داخلي",
-        "نسخة من fetch تعمل على Cloudflare Workers وحدها"
+        "نسخة من fetch تعمل على Cloudflare Workers وحدها",
+        "دالة تحوّل fetch إلى معالج وسيط داخلي"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "لماذا يتجاهل proxy() ترويسة Connection افتراضيًا؟",
       "options": [
-        "لأن Connection تُحذف تلقائيًا في HTTP/2 وحدها",
         "لتسريع الاستجابة بإسقاط كل ترويسات الوسيط",
+        "لمنع هجمات حقن الترويسات المتتابعة (hop-by-hop)",
         "لأن fetch يرفض الترويسات التي تبدأ بـ Connection",
-        "لمنع هجمات حقن الترويسات المتتابعة (hop-by-hop)"
+        "لأن Connection تُحذف تلقائيًا في HTTP/2 وحدها"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«بشكل افتراضي، proxy() يتجاهل Connection ترويسة لمنع هجمات حقن الترويسات المتتابعة (Hop-by-Hop Header Injection)»، والامتثال الصارم يُطلب بخيار strictConnectionProcessing في بيئات موثوقة."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تمنع تمرير ترويسة Authorization إلى الخادم الأصلي في مثال الصفحة؟",
       "options": [
-        "بتمرير replaceRequest: false إلى proxy",
-        "بتمرير c.req وحده دون أي ترويسات إضافية",
         "بضبط Authorization: undefined",
-        "بحذفها من c.req.header() قبل نشر الكائن"
+        "بحذفها من c.req.header() قبل نشر الكائن",
+        "بتمرير replaceRequest: false إلى proxy",
+        "بتمرير c.req وحده دون أي ترويسات إضافية"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "المثال ينشر ترويسات الطلب ثم يضع Authorization: undefined مع تعليق «do not propagate request headers contained in c.req.header('Authorization')»."
     },
@@ -57,10 +57,10 @@
       "difficulty": 4,
       "prompt": "كيف تستبدل دالة fetch العامة داخل proxy؟",
       "options": [
-        "بتمرير Request كامل بدل عنوان نصي",
+        "بتعيين globalThis.fetch قبل الاستدعاء",
         "بخيار customFetch",
-        "بتمرير دالة fetch بدل مسار الوكيل",
-        "بتعيين globalThis.fetch قبل الاستدعاء"
+        "بتمرير Request كامل بدل عنوان نصي",
+        "بتمرير دالة fetch بدل مسار الوكيل"
       ],
       "answer": [
         "1"

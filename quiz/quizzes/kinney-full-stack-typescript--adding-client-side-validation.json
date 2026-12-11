@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/adding-client-side-validation",
-  "title": "إضافة التحقق من جهة العميل",
+  "title": "Adding Client-Side Validation (إضافة التحقق من جهة العميل)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا نحتاج لطلبات `POST`؟",
       "options": [
-        "تجاهل الجسم",
-        "التحقق من الجسم",
+        "إضافة ترويسة",
         "تحويل الطلب إلى GET",
-        "إضافة ترويسة"
+        "التحقق من الجسم",
+        "تجاهل الجسم"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«بالنسبة إلى طلبات `POST`، سنرغب في **validation (التحقق)** من الجسم.»"
     },
@@ -27,8 +27,8 @@
       "options": [
         "`http://localhost:4001`",
         "`http://localhost:3000`",
-        "`http://localhost:4000`",
-        "`http://localhost:5173`"
+        "`http://localhost:5173`",
+        "`http://localhost:4000`"
       ],
       "answer": [
         "0"

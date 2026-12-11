@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/prototype/index",
+  "title": "The Prototype Design Pattern (النموذج الأولي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/prototype/index//parallel-classes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مشكلة صنف منشأة إنشاء لكل صنف وحش؟",
+      "options": [
+        "بطء تحميل الوحوش من القرص",
+        "استهلاك الذاكرة لكل نسخة وحش",
+        "تعارض الأسماء بين الأصناف",
+        "تسلسل أصناف متوازٍ"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تسلسل متوازٍ: «يمكننا أن نلجأ إلى الحلّ الأعمى بصنف منشأة إنشاء لكل صنف وحش، مما يقود إلى تسلسل أصناف متوازٍ»"
+    },
+    {
+      "id": "/book/game-programming-patterns/prototype/index//sketchpad",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مشروع يُستشهد به كمثال مبكّر للنمط؟",
+      "options": [
+        "لعبة Gauntlet في الثمانينيات",
+        "Sketchpad عام 1963",
+        "مشروع Lisp في الستينيات",
+        "نظام Smalltalk في السبعينيات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ساذرلاند 1963: «يستشهد بمشروع Sketchpad الأسطوري لإيفان ساذرلاند عام 1963 بوصفه أحد الأمثلة الأولى لهذا النمط»"
+    },
+    {
+      "id": "/book/game-programming-patterns/prototype/index//spawners",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تدخل الوحوش الحلبة؟",
+      "options": [
+        "عبر منشآت إنشاء لكل نوع",
+        "عبر حلقة تحديث تولّدها كل إطار",
+        "عبر نسخ الوحش الأول عند الحاجة",
+        "عبر ملف إعدادات يُقرأ عند بدء اللعبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "منشأة لكل نوع: «ولكل نوع من الأعداء منشأة إنشاء خاصة به»"
+    },
+    {
+      "id": "/book/game-programming-patterns/prototype/index//spawner-builds",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تبني منشأة الإنشاء؟",
+      "options": [
+        "ملف رسوميات الوحش",
+        "قائمة بكل أنواع الوحوش",
+        "نسخًا من نوع وحش بعينه",
+        "خريطة المستوى كاملة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "نسخ من نوع: «تبني منشأة الإنشاء نسخاً من نوع وحش بعينه»"
+    }
+  ]
+}

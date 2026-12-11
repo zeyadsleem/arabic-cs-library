@@ -1,6 +1,6 @@
 {
   "id": "kinney/figma/getting-started",
-  "title": "البدء",
+  "title": "Getting Started (البدء)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر لوحة الأوامر؟",
       "options": [
-        "بـ`Shift-A`",
-        "بـ`Control-Shift-?`",
-        "بـ`Space`",
-        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`"
+        "بـ`Command-P`/`Control-P` أو `Command-/`/`Control-/`",
+        "بـ`Shift-A` على الإطار المحدّد في اللوحة اليمنى",
+        "بمفتاح `Space`",
+        "بـ`Control-Shift-?`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«الضغط على `Command-P`/`Control-P` *أو* `Command-/`/`Control-/` سيُظهر لك لوحة الأوامر»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُظهر دليل الاختصارات؟",
       "options": [
-        "بـ`Shift-D`",
         "بـ`Control-Shift-?`",
+        "بـ`Shift-D`",
         "بـ`Command-P`",
         "بـ`Space`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«الضغط على `Control-Shift-?` لإظهار هذا الدليل المفيد لتعلّم كل اختصارات keyboard التي يدعمها Figma.»"
     }

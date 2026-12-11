@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/prisma-trpc",
-  "title": "توليد tRPC من Prisma",
+  "title": "Generate tRPC with Prisma (توليد tRPC من Prisma)",
   "version": 1,
   "questions": [
     {
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "ما اسم كتلة المولّد في مخطط Prisma؟",
       "options": [
+        "`datasource trpc`",
         "`provider trpc`",
         "`generator client`",
-        "`generator trpc`",
-        "`datasource trpc`"
+        "`generator trpc`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
-      "explanation": "«generator trpc {»"
+      "explanation": "كتلة المولّد في مخطط Prisma تبدأ بالكلمة generator ويتبعها اسم المولّد، وهو هنا trpc، ثم إعداداته."
     }
   ]
 }

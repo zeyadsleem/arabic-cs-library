@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -200,7 +200,7 @@
 <li>Terraform من اللاعبين الرئيسيين في سوق البنية التحتية كشيفرة. ويمكن القول إنه أكثر أدوات IaC شيوعًا مع دعم السحابات المتعدّدة (multi-cloud).</li>
 <li>يُعرف Terraform بما يلي:
 <ul>
-<li><strong>قابل للتوسيع (Extensible)</strong>: يستخدم <code>المزوّدات</code> (Providers) (فكّر فيها كإضافات <code>plugins</code>)، التي تتيح لـ Terraform العمل مع أنظمة مختلفة، مثل مزوّدي السحابة أو تطبيقات مثل PostgreSQL.</li>
+<li><strong>قابل للتوسيع (Extensible)</strong>: يستخدم <code>providers</code> (المزوّدات) (فكّر فيها كإضافات <code>plugins</code>)، التي تتيح لـ Terraform العمل مع أنظمة مختلفة، مثل مزوّدي السحابة أو تطبيقات مثل PostgreSQL.</li>
 <li><strong>تصريحي (Declarative)</strong>: يستخدم مقاربة تصريحية عبر لغته الخاصة بالمجال المسماة <code>لغة إعداد HashiCorp (HCL)</code> (HashiCorp Configuration Language) (يدعم JSON أيضًا)، حيث تعرّف الشكل المطلوب للبنية التحتية (مثل &quot;أنشئ ثلاث نسخ AWS EC2&quot;) بدلًا من وصف كيفية تحقيقه.</li>
 <li><strong>ذو حالة (Stateful)</strong>: له مصدر حقيقة يتمثّل في ملف حالة <code>terraform.tfstate</code> لتتبّع البنية التحتية الحالية. يقارن Terraform الحالة الفعلية للبنية التحتية بالحالة المطلوبة المعرّفة في ملفات الإعداد.</li>
 <li><strong>معياري (Modular)</strong>: يدعم ويوصي باستخدام الوحدات (modules)، التي تتيح لك تجريد أنماط البنية التحتية وإعادة استخدامها عبر مشاريع متعدّدة وتقليل تكرار الشيفرة.</li>
@@ -248,7 +248,7 @@
 <h3 id="what-you-need-to-know-ما-تحتاج-إلى-معرفته-6"><bdi>What you need to know </bdi>(ما تحتاج إلى معرفته) <span class="content-anchor" id="57-what-you-need-to-know"></span></h3>
 <ul>
 <li>
-<p>التسجيل هو الركيزة الثانية للرصد (<code>السجلات</code> و<code>المقاييس</code> و<code>التتبّعات</code>). وكما ذُكر آنفًا، كلّ واحدة تعمل بشكل مختلف وتخدم غرضًا مختلفًا.</p>
+<p>التسجيل هو الركيزة الثانية للرصد (<code>logs</code> (السجلات) و<code>metrics</code> (المقاييس) و<code>traces</code> (التتبّعات)). وكما ذُكر آنفًا، كلّ واحدة تعمل بشكل مختلف وتخدم غرضًا مختلفًا.</p>
 </li>
 <li>
 <p>مع تزايد تعقيد البنية التحتية الحديثة، صار من الضروري وجود نظام تسجيل مركزي لمراقبة الأنظمة قيد التشغيل وتحليلها.</p>
@@ -266,12 +266,12 @@
 <p>يبسّط نظام السجلات المركزي الوصول إلى السجلات وتنقيحها وربط الأحداث عبر الأنظمة. كما سيسهّل إدارة مدّة الاحتفاظ بالسجلات.</p>
 </li>
 <li>
-<p>هناك أنواع مختلفة من السجلات: <code>المنظّمة</code> (Structured) و<code>غير المنظّمة</code> (Unstructured) و<code>شبه المنظّمة</code> (Semi-Structured)، تعلّم عن كلّ منها.</p>
+<p>هناك أنواع مختلفة من السجلات: <code>structured</code> (المنظّمة) و<code>unstructured</code> (غير المنظّمة) و<code>semi-structured</code> (شبه المنظّمة)، تعلّم عن كلّ منها.</p>
 </li>
 <li>
 <p>فيما يلي بعض النقاط الأساسية التي ينبغي تذكّرها عند العمل بالسجلات:</p>
 <ul>
-<li>استخدم السجلات <code>المنظّمة</code> دائمًا كلما كان ذلك مدعومًا لأنها تجعل كل شيء أسهل (التخزين والاستعلام والتحليل).</li>
+<li>استخدم السجلات <code>structured</code> (المنظّمة) دائمًا كلما كان ذلك مدعومًا لأنها تجعل كل شيء أسهل (التخزين والاستعلام والتحليل).</li>
 <li>تجنّب تحليل السجلات (parsing) بالتعبيرات النمطية (regex) قدر الإمكان. تحقّق أولًا مما إذا كان نوع السجل يملك محلّلًا (parser) بالفعل.</li>
 <li>أثرِ السجلات بكل البيانات الوصفية (metadata) اللازمة لتكون مستقلّة، بحيث يمكن فهمها في أي لحظة بخلفية معدومة أو قليلة عن مُنتِج السجلات.</li>
 <li>اضمن إخفاء هوية المعلومات الحسّاسة (مثل البيانات الشخصية وبيانات الاعتماد) قبل تخزينها، وأن تتّبع الأنظمة المتعلّقة بالامتثال مثل GDPR.</li>
@@ -294,7 +294,7 @@
 <h3 id="what-you-need-to-know-ما-تحتاج-إلى-معرفته-7"><bdi>What you need to know </bdi>(ما تحتاج إلى معرفته) <span class="content-anchor" id="58-what-you-need-to-know"></span></h3>
 <ul>
 <li>كما ذُكر سابقًا، قد يشير <code>CD</code> إلى أمرين مختلفين: <code>التسليم المستمر</code> (Continuous Delivery) و<code>النشر المستمر</code> (Continuous Deployment). وهما يُستخدمان عادةً بالتبادل، لكنهما في الواقع مرحلتان متميّزتان.</li>
-<li>نغطّي هنا <code>التسليم</code> فقط (سيُغطّى النشر المستمر في الوحدة التالية)، حيث تُجهَّز تغييرات الشيفرة تلقائيًّا للنشر إلى بيئات متعدّدة، وخاصة الإنتاج إن كانت خدمة أو العلن إن كانت حزمة (artifact).</li>
+<li>نغطّي هنا <code>delivery</code> (التسليم) فقط (سيُغطّى النشر المستمر في الوحدة التالية)، حيث تُجهَّز تغييرات الشيفرة تلقائيًّا للنشر إلى بيئات متعدّدة، وخاصة الإنتاج إن كانت خدمة أو العلن إن كانت حزمة (artifact).</li>
 <li>فيما يلي بعض أفضل ممارسات التسليم المستمر التي ينبغي تذكّرها:
 <ul>
 <li>كما في التكامل المستمر، الأتمتة هي مفتاح التسليم المستمر الفعّال. أتمت أكبر قدر ممكن من خط أنابيب التسليم المستمر.</li>
@@ -318,13 +318,13 @@
 <p>اتّبع التعليمات في <a href="/arabic-cs-library/book/devops-roadmap/projects/hivebox#phase-5">المرحلة 5 من مشروع HiveBox</a>.</p>
 <h2 id="interview-questions-أسئلة-المقابلات"><bdi>Interview Questions </bdi>(أسئلة المقابلات) <span class="content-anchor" id="interview-questions"></span></h2>
 <p>راجع أسئلة المقابلة المتعلّقة بـ <a href="/arabic-cs-library/book/devops-roadmap/interview/common-questions#module-5">الوحدة 5</a>.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/devops-roadmap/foundations/module-04"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/devops-roadmap/foundations/module-06"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/devops-roadmap-foundations--module-05.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/devops-roadmap/foundations/module-04"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/devops-roadmap/foundations/module-06"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -332,8 +332,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

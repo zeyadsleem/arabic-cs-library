@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/infrastructure-as-code-and-cdk",
-  "title": "البنية التحتية كشيفرة: متى تلجأ إلى CDK",
+  "title": "Infrastructure as Code: When to Reach for CDK (البنية التحتية كشيفرة: متى تلجأ إلى CDK)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "أيّ نسخة CDK يستخدم كل ما في الدرس؟",
       "options": [
         "CDK v2 (`aws-cdk-lib`)",
-        "CDK v1",
+        "CloudFormation فقط",
         "Terraform",
-        "CloudFormation فقط"
+        "CDK v1"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تعرف أن درسًا يستورد حزم v1؟",
       "options": [
-        "إذا استخدم `aws-cdk-lib`",
-        "إذا استخدم `constructs`",
+        "إذا استخدم TypeScript بلا أي أنواع صريحة في الملف كله",
         "إذا استورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda`",
-        "إذا استخدم TypeScript"
+        "إذا استخدم `aws-cdk-lib` فقط",
+        "إذا استخدم `constructs` وحدها"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«إن صادفت دروسًا تستورد من `@aws-cdk/aws-s3` أو `@aws-cdk/aws-lambda` (حزمة واحدة لكل خدمة)، فذلك v1 — لا تنسخه.»"
     }

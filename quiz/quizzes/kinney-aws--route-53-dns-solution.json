@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/route-53-dns-solution",
-  "title": "الحل",
+  "title": "Solution (الحل)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تجد معرّف المنطقة المستضافة الصحيح؟",
       "options": [
-        "`aws route53 list-hosted-zones --output json`",
-        "`aws route53 list-resource-record-sets`",
+        "`aws acm list-certificates`",
         "`aws cloudfront list-distributions`",
-        "`aws acm list-certificates`"
+        "`aws route53 list-hosted-zones --output json`",
+        "`aws route53 list-resource-record-sets`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«شغّل `aws route53 list-hosted-zones --output json` للعثور على المعرّف الصحيح.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يعرض عنوان URL بعد النجاح؟",
       "options": [
+        "`https://example.com.s3.amazonaws.com`",
         "`https://d111111abcdef8.cloudfront.net`",
         "`http://example.com`",
-        "`https://example.com` لا نطاق CloudFront",
-        "`https://example.com.s3.amazonaws.com`"
+        "`https://example.com` لا نطاق CloudFront"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«عنوان URL يعرض `https://example.com` (لا نطاق CloudFront»"
     }

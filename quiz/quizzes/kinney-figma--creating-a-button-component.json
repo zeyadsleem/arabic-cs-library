@@ -1,6 +1,6 @@
 {
   "id": "kinney/figma/creating-a-button-component",
-  "title": "إنشاء مكوّن زرّ",
+  "title": "Creating a Button Component (إنشاء مكوّن زرّ)",
   "version": 1,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "options": [
         "8 أزرار",
         "16 زرًا",
-        "4 أزرار",
-        "32 زرًا"
+        "32 زرًا",
+        "4 أزرار"
       ],
       "answer": [
         "1"

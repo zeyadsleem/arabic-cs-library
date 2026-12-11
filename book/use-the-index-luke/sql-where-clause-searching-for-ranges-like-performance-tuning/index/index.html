@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -135,7 +135,7 @@ Index Scan using emp_up_name on employees
 <h4><bdi>Caution </bdi>(تنبيه)</h4>
 <p>يعمل المعامل <code>LIKE</code> على أساس محرف بمحرف، بينما يمكن للترتيبات المحرّفية أن تعالج محارف متعددة كعنصر فرز واحد. ولذلك تمنع بعض <strong>collations (الترتيبات المحرّفية)</strong> استخدام الفهارس مع <code>LIKE</code>. اقرأ <a href="https://www.cybertec-postgresql.com/en/indexing-like-postgresql-oracle/">فهرسة «LIKE» في PostgreSQL وOracle</a> لـLaurenz Albe لمزيد من التفاصيل.</p>
 <p>وكلما زادت انتقائية البادئة الواقعة قبل المحرف البديل الأول، صغر نطاق الفهرس الممسوح، ما يجعل البحث في الفهرس أسرع بدوره. ويوضح <a href="#fig-like">الشكل 2.4</a> هذه العلاقة بثلاثة تعبيرات <code>LIKE</code> مختلفة. وجميعها تختار الصف نفسه، لكن نطاق الفهرس الممسوح — وبالتالي الأداء — مختلف اختلافاً كبيراً.</p>
-<p>الشكل 2.4 عمليات بحث <code>LIKE</code> متنوعة <span class="content-anchor" id="fig-like"></span></p>
+<span class="content-anchor" id="Fig2"></span><p id="fig-2">الشكل 2.4 عمليات بحث <code>LIKE</code> متنوعة <span class="content-anchor" id="fig-like"></span></p>
 <p>للتعبير الأول محرفان قبل المحرف البديل، ويقصران نطاق الفهرس الممسوح على 18 صفاً؛ ولا يطابق التعبير <code>LIKE</code> بكامله سوى واحد منها، بينما تُجلب الـ17 الأخرى ثم تُستبعد. وللتعبير الثاني بادئة أطول تضيّق نطاق الفهرس الممسوح إلى صفين، فلا تقرأ قاعدة البيانات سوى صف واحد إضافي غير ذي صلة بالنتيجة. أما التعبير الأخير فليس له مُسند ترشيح إطلاقاً؛ إذ تقرأ قاعدة البيانات المدخل المطابق لتعبير <code>LIKE</code> بأكمله فقط.</p>
 <h4><bdi>Important </bdi>(مهم)</h4>
 <p>لا يعمل إلا الجزء الواقع قبل المحرف البديل الأول كمُسند وصول.</p>
@@ -172,7 +172,7 @@ Index Scan using emp_up_name on employees
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -180,8 +180,8 @@ Index Scan using emp_up_name on employees
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

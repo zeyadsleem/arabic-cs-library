@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -96,13 +96,13 @@
 <h2 id="101-background-multiprocessor-architecture-خلفية-معمارية-المعالج-المتعدد"><bdi>10.1 Background: Multiprocessor Architecture </bdi>(خلفية: معمارية المعالج المتعدد)</h2>
 <p>لفهم المسائل الجديدة المحيطة بجدولة المعالجات المتعددة، علينا أن نفهم فرقًا جديدًا وأساسيًا بين <strong>hardware (العتاد)</strong> المعالج الواحد وعتاد المعالجات المتعددة. ويتمحور هذا الفرق حول استخدام <strong>memory (الذاكرة)</strong> المخبئية العتادية (مثل الشكل 10.1)، وحول الكيفية التي تُشارَك بها البيانات بالضبط بين معالجات متعددة. وسنناقش هذه المسألة الآن بمزيد من التفصيل، على مستوى عالٍ. والتفاصيل متاحة في مكان آخر [CSG99]، ولا سيما في مقرر معمارية حواسيب على المستوى الأعلى أو مستوى الدراسات العليا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-multi-1.png" alt="الشكل 10.1"></p>
-<p><strong>الشكل 10.1:</strong> معالج واحد مع ذاكرة مخبئية</p>
+<span class="content-anchor" id="Fig10.1"></span><p id="fig-10-1"><strong>الشكل 10.1:</strong> معالج واحد مع ذاكرة مخبئية</p>
 <p>في نظام فيه معالج واحد، توجد هرمية من الذاكرة المخبئية العتادية تساعد المعالج عمومًا على تشغيل <strong>programs (البرامج)</strong> أسرع. فالذاكرة المخبئية ذاكرة صغيرة سريعة تحتفظ (عمومًا) بنسخ من البيانات الشائعة الموجودة في الذاكرة الرئيسية للنظام. أما الذاكرة الرئيسية فتحتفظ بكل البيانات، لكن الوصول إلى هذه الذاكرة الأكبر أبطأ. وبإبقاء البيانات كثيرة الوصول في ذاكرة مخبئية، يستطيع النظام أن يجعل الذاكرة الكبيرة البطيئة تبدو سريعة.</p>
 <p>وكمثال، تخيّل برنامجًا يصدر تعليمة تحميل صريحة لجلب قيمة من الذاكرة، ونظامًا بسيطًا فيه معالج واحد فقط؛ وللمعالج ذاكرة مخبئية صغيرة (لنقل 64 كيلوبايت) وذاكرة رئيسية كبيرة. في المرة الأولى التي يصدر فيها البرنامج تعليمة التحميل هذه تكون البيانات في الذاكرة الرئيسية، ولذلك يستغرق جلبها وقتًا طويلًا (ربما عشرات النانوثانية أو حتى مئاتها). ثم يضع المعالج، وهو يتوقع أن تُعاد البيانات استخدامًا، نسخة من البيانات المحمّلة في ذاكرة المعالج المخبئية. وإذا جلب البرنامج لاحقًا عنصر البيانات نفسه مرة أخرى، فحص المعالج أولًا الذاكرة مخبئيته؛ فإن وجده هناك جُلبت البيانات أسرع بكثير (لنقل بضعة نانوثانية فقط)، ومن ثم يعمل البرنامج أسرع.</p>
 <p>وعلى ذلك تقوم الذاكرة المخبئية على فكرة المحلية، وهي نوعان: المحلية الزمنية والمحلية المكانية. فالفكرة وراء المحلية الزمنية هي أنَّ قطعة البيانات متى جرى الوصول إليها، يُرجَّح أن يُعاد الوصول إليها في المستقبل القريب؛ تخيّل متغيرات أو حتى <strong>instructions (التعليمات)</strong> يجري الوصول إليها مرارًا وتكرارًا داخل حلقة. والفكرة وراء المحلية المكانية هي أنه إذا وصل برنامج إلى عنصر بيانات عند العنوان x، فمن المرجّح أن يصل كذلك إلى عناصر بيانات قريبة من x؛ وهنا فكّر في برنامج يمرّ عبر مصفوفة بالتتابع، أو تعليمات تُنفَّذ واحدة بعد أخرى. ولأن هذه الأنواع من المحلية موجودة في برامج كثيرة، تستطيع أنظمة العتاد أن تخمّن تخمينًا جيدًا أيَّ البيانات تضع في الذاكرة المخبئية، ومن ثم تعمل جيدًا.</p>
 <p>والآن الجزء الصعب: ماذا يحدث حين يكون لديك عدة معالجات في نظام واحد، مع ذاكرة رئيسية واحدة مشتركة، كما نرى في الشكل 10.2؟</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-multi-2.png" alt="الشكل 10.2"></p>
-<p><strong>الشكل 10.2:</strong> معالجان بذاكرتين مخبئيتين تتشاركان الذاكرة</p>
+<span class="content-anchor" id="Fig10.2"></span><p id="fig-10-2"><strong>الشكل 10.2:</strong> معالجان بذاكرتين مخبئيتين تتشاركان الذاكرة</p>
 <p>وتبيّن أن التخزين المؤقت مع معالجات متعددة أكثر تعقيدًا بكثير. تخيّل، على سبيل المثال، أن برنامجًا يعمل على المعالج 1 يقرأ عنصر بيانات (قيمته D) عند العنوان A؛ ولأن البيانات ليست في الذاكرة المخبئية على المعالج 1، يجلبها النظام من الذاكرة الرئيسية ويحصل على القيمة D. ثم يعدّل البرنامج القيمة عند العنوان A، مكتفيًا بتحديث ذاكرته المخبئية بالقيمة الجديدة D′؛ وكتابة البيانات على طول الطريق حتى الذاكرة الرئيسية <strong>process (العملية)</strong> بطيئة، لذلك سيفعل النظام ذلك (عادةً) لاحقًا. ثم افترض أن نظام التشغيل يقرّر إيقاف تشغيل البرنامج ونقله إلى المعالج 2. فيعيد البرنامج قراءة القيمة عند العنوان A؛ ولا توجد بيانات كهذه في الذاكرة المعالج 2 المخبئية، فيجلب النظام القيمة من الذاكرة الرئيسية ويحصل على القيمة القديمة D بدلًا من القيمة الصحيحة D′. عذرًا!</p>
 <p>تُسمّى هذه المشكلة العامة مشكلة <strong>cache coherence (تماسك الذاكرة المخبئية)</strong>، وهناك أدبيات بحثية واسعة تصف كثيرًا من الدقائق المتعلقة بحلّها [SHW11]. وسنتجاوز هنا كل التفاصيل الدقيقة ونذكر بعض النقاط الكبرى؛ خُذ مقررًا في معمارية الحواسيب (أو ثلاثة) لتعرف المزيد.</p>
 <p>يوفّر العتاد الحل الأساسي: فبرصد وصولات الذاكرة، يستطيع العتاد أن يضمن حدوث «الشيء الصحيح» في الأساس، وأن تبقى صورة الذاكرة المشتركة الواحدة محفوظة. وإحدى طرق فعل ذلك في نظام قائم على ناقل (كما وُصف أعلاه) استخدام تقنية قديمة تُعرف بالتنصّت على الناقل [G83]؛ فكل ذاكرة مخبئية تنتبه إلى تحديثات الذاكرة عبر مراقبة الناقل الذي يصلها بالذاكرة الرئيسية. وحين يرى المعالج تحديثًا لعنصر بيانات يحتفظ به في ذاكرته المخبئية، فسيلحظ التغيير إما بأن يُبطل نسخته (أي يحذفها من الذاكرة مخبئيته) أو بأن يحدّثها (أي يضع القيمة الجديدة في الذاكرة مخبئيته أيضًا). والذاكرات المخبئية بنمط الكتابة المرجأة، كما أُشير أعلاه، تجعل هذا أعقد (لأن الكتابة إلى الذاكرة الرئيسية لا تكون مرئية إلا لاحقًا)، لكنك تستطيع أن تتخيّل كيف قد يعمل المخطط الأساسي.</p>
@@ -275,7 +275,7 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -283,8 +283,8 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

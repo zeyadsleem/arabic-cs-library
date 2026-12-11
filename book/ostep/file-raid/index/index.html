@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -114,11 +114,11 @@
 <p>مستوى RAID الأول ليس مستوى RAID على الإطلاق، من حيث إنه لا تكرار فيه. غير أن مستوى RAID 0، أو التخطيط كما يُعرف على نحو أفضل، يصلح حدًّا أعلى ممتازًا للأداء والسعة، ومن ثمّ يجدر فهمه.</p>
 <p>وأبسط أشكال التخطيط أن تُخطَّط الكتل عبر أقراص النظام كما يلي (لنفترض هنا مصفوفة من 4 أقراص):</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-1.png" alt="الشكل 38.1"></p>
-<p><strong>الشكل 38.1:</strong> RAID-0: تخطيط بسيط</p>
+<span class="content-anchor" id="Fig38.1"></span><p id="fig-38-1"><strong>الشكل 38.1:</strong> RAID-0: تخطيط بسيط</p>
 <p>من الشكل 38.1 تأخذ الفكرة الأساسية: انشر كتل المصفوفة عبر الأقراص بالدور. وهذا المخطط مصمّم لاستخلاص أكبر قدر من التوازي من المصفوفة حين تُقدَّم طلبات إلى مقاطع متجاورة منها (كما في قراءة تتابعية كبيرة مثلًا). ونسمّي الكتل الموجودة في الصف نفسه شريطًا (stripe)؛ ومن ثمّ فإن الكتل 0 و1 و2 و3 في الشريط نفسه أعلاه.</p>
 <p>وقد افترضنا في المثال افتراضًا مبسّطًا، وهو أن كتلة واحدة فقط (سعتها 4KB مثلًا) تُوضَع على كل القرص قبل الانتقال إلى التالي. غير أن هذا الترتيب ليس لازمًا. فمثلًا، يمكننا ترتيب الكتل عبر الأقراص كما في الشكل 38.2:</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-2.png" alt="الشكل 38.2"></p>
-<p><strong>الشكل 38.2:</strong> التخطيط بحجم مقطع أكبر</p>
+<span class="content-anchor" id="Fig38.2"></span><p id="fig-38-2"><strong>الشكل 38.2:</strong> التخطيط بحجم مقطع أكبر</p>
 <p>في هذا المثال، نضع كتلتين سعة كل منهما 4KB على كل القرص قبل الانتقال إلى القرص التالي. ومن ثمّ فإن حجم المقطع في مصفوفة RAID هذه 8KB، ويتكوّن الشريط بذلك من 4 مقاطع، أو 32KB من البيانات.</p>
 <blockquote>
 <p><strong>Aside: The RAID Mapping Problem (استطراد: مسألة تعيين RAID)</strong></p>
@@ -166,7 +166,7 @@ Transfer rate of disk        50 MB/s
 <p>أول مستوى RAID يتجاوز التخطيط يُعرف بمستوى RAID 1، أو النسخ المعكوس. ففي نظام معكوس، نصنع ببساطة أكثر من نسخة واحدة لكل كتلة في النظام؛ وينبغي أن توضع كل نسخة على القرص منفصل بالطبع. وبفعل ذلك نستطيع تحمّل أعطال الأقراص.</p>
 <p>وفي نظام معكوس نمطي، سنفترض أن مصفوفة RAID تحتفظ لكل كتلة منطقية بنسختين ماديتين منها. وهذا مثال:</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-3.png" alt="الشكل 38.3"></p>
-<p><strong>الشكل 38.3:</strong> RAID-1 بسيط: النسخ المعكوس</p>
+<span class="content-anchor" id="Fig38.3"></span><p id="fig-38-3"><strong>الشكل 38.3:</strong> RAID-1 بسيط: النسخ المعكوس</p>
 <p>في المثال، للقرصين 0 و1 محتويات متطابقة، وكذلك للقرصين 2 و3؛ والبيانات مخطَّطة عبر أزواج النسخ هذه. بل لعلك لاحظت أن ثمة طرقًا مختلفة كثيرة لوضع نسخ الكتل عبر الأقراص. والترتيب أعلاه شائع، ويُسمّى أحيانًا RAID-10 (أو RAID 1+0، أي تخطيط النسخ) لأنه يستخدم أزواجًا معكوسة (RAID-1) ثم يخطّط (RAID-0) فوقها؛ وثمة ترتيب شائع آخر هو RAID-01 (أو RAID 0+1، أي نسخ التخطيطات)، ويحتوي مصفوفتَي تخطيط كبيرتين (RAID-0)، ثم ينسخ (RAID-1) فوقهما. وسنتحدث الآن عن النسخ المعكوس فحسب بافتراض الترتيب أعلاه.</p>
 <p>وعند قراءة كتلة من مصفوفة معكوسة، يكون لمصفوفة RAID خيار: في وسعها قراءة أي من النسختين. فمثلًا، إن صدرت قراءة للكتلة المنطقية 5 إلى مصفوفة RAID، فلها أن تقرأها من القرص 2 أو القرص 3. أما عند كتابة كتلة فلا يوجد خيار كهذا: فعلى مصفوفة RAID أن تحدّث نسختي البيانات معًا، للمحافظة على الموثوقية. غير أنه لاحظ أن هذه الكتابات يمكن أن تحدث بالتوازي؛ فمثلًا، يمكن أن تمضي كتابة إلى الكتلة المنطقية 5 إلى القرصين 2 و3 في الوقت نفسه.</p>
 <h3 id="raid-1-analysis-تحليل-raid-1"><bdi>RAID-1 Analysis </bdi>(تحليل RAID-1)</h3>
@@ -189,7 +189,7 @@ Transfer rate of disk        50 MB/s
 <h2 id="386-raid-level-4-saving-space-with-parity-مستوى-raid-4-توفير-المساحة-بالتكافؤ"><bdi>38.6 RAID Level 4: Saving Space With Parity </bdi>(مستوى RAID 4: توفير المساحة بالتكافؤ)</h2>
 <p>نقدّم الآن طريقة مختلفة لإضافة التكرار إلى مصفوفة أقراص، تُعرف بالتكافؤ. فالمقاربات القائمة على التكافؤ تحاول استخدام سعة أقل، فتتجاوز بذلك عقوبة المساحة الهائلة التي تدفعها الأنظمة المعكوسة. غير أنها تفعل ذلك بكلفة: الأداء.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-4.png" alt="الشكل 38.4"></p>
-<p><strong>الشكل 38.4:</strong> RAID-4 مع التكافؤ</p>
+<span class="content-anchor" id="Fig38.4"></span><p id="fig-38-4"><strong>الشكل 38.4:</strong> RAID-4 مع التكافؤ</p>
 <p>وهذا مثال لنظام RAID-4 من خمسة أقراص (الشكل 38.4). فلكل شريط من البيانات أضفنا كتلة تكافؤ واحدة تخزّن المعلومات الزائدة لذلك الشريط من الكتل. فمثلًا، كتلة التكافؤ P1 تحمل معلومات زائدة حسبتها من الكتل 4 و5 و6 و7.</p>
 <p>ولحساب التكافؤ، نحتاج إلى دالة رياضية تمكّننا من تحمّل ضياع أي كتلة واحدة من شريطنا. وقد تبيّن أن الدالة البسيطة XOR تؤدي الغرض بأداء جميل. فبمعطى مجموعة من البتات، يُعيد XOR لجميع تلك البتات القيمة 0 إن كان عدد الآحاد في البتات زوجيًا، و1 إن كان عدد الآحاد فرديًا. فمثلًا:</p>
 <pre><code>C0   C1   C2   C3          P
@@ -208,7 +208,7 @@ Transfer rate of disk        50 MB/s
 <p>لنحلّل الآن RAID-4. من منظور السعة، تستخدم RAID-4 قرصًا واحدًا لمعلومات التكافؤ مقابل كل مجموعة أقراص تحميها. ومن ثمّ فسعتنا المفيدة لمجموعة RAID هي (N − 1) · B.</p>
 <p>والموثوقية سهلة الفهم كذلك: تتحمّل RAID-4 عطل قرص واحد ولا أكثر. فإن فُقد أكثر من قرص واحد، فليس ثمة سبيل لإعادة بناء البيانات المفقودة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-5.png" alt="الشكل 38.5"></p>
-<p><strong>الشكل 38.5:</strong> كتابات الشريط الكامل في RAID-4</p>
+<span class="content-anchor" id="Fig38.5"></span><p id="fig-38-5"><strong>الشكل 38.5:</strong> كتابات الشريط الكامل في RAID-4</p>
 <p>وأخيرًا، الأداء. هذه المرة لنبدأ بتحليل الإنتاجية في الحالة المستقرة. يستطيع أداء القراءة التتابعية استخدام كل الأقراص ما عدا القرص التكافؤ، ومن ثمّ تقديم عرض نطاق فعلي أقصى مقداره (N − 1) · S ميجابايت/ثانية (حالة سهلة).</p>
 <p>ولفهم الأداء الكتابات التتابعية، علينا أولًا أن نفهم كيف تُنفَّذ. فعند كتابة مقطع كبير من البيانات إلى القرص، تستطيع RAID-4 أن تجري تحسينًا بسيطًا يُعرف بكتابة الشريط الكامل. فمثلًا، تخيّل الحالة التي أُرسلت فيها الكتل 0 و1 و2 و3 إلى مصفوفة RAID كجزء من طلب كتابة (الشكل 38.5).</p>
 <p>في هذه الحالة، تستطيع مصفوفة RAID ببساطة حساب القيمة الجديدة لـ P0 (بإجراء XOR على الكتل 0 و1 و2 و3)، ثم كتابة كل الكتل (بما فيها كتلة التكافؤ) إلى الأقراص الخمسة أعلاه بالتوازي (وهي مظلّلة بالرمادي في الشكل). ومن ثمّ فكتابات الشريط الكامل هي الطريقة الأكثر فعالية لتكتب RAID-4 إلى القرص.</p>
@@ -229,13 +229,13 @@ Transfer rate of disk        50 MB/s
 <p>ينبغي أن تكون الآن قادرًا على أن تستنتج متى نستخدم حساب التكافؤ الجمعي ومتى نستخدم الطريقة الطرح. فكّر في كم الأقراص يلزم أن يكون في النظام حتى تنفّذ الطريقة الجمعية عمليات إدخال/إخراج أقل من الطريقة الطرح؛ وما نقطة التقاطع؟</p>
 <p>ولتحليل الأداء هذا، لنفترض أننا نستخدم الطريقة الطرح. ومن ثمّ، في كل كتابة، على مصفوفة RAID أن تنفّذ 4 عمليات إدخال/إخراج مادية (قراءتان وكتابتان). والآن تخيّل أن كتابات كثيرة قُدّمت إلى مصفوفة RAID؛ فكم تستطيع RAID-4 أن تنفّذ بالتوازي؟ لتفهم ذلك، لننظر مرة أخرى إلى تخطيط RAID-4 (الشكل 38.6).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-6.png" alt="الشكل 38.6"></p>
-<p><strong>الشكل 38.6:</strong> مثال: كتابات إلى 4 و13 وكتلتَي التكافؤ المقابلتين</p>
+<span class="content-anchor" id="Fig38.6"></span><p id="fig-38-6"><strong>الشكل 38.6:</strong> مثال: كتابات إلى 4 و13 وكتلتَي التكافؤ المقابلتين</p>
 <p>تخيّل الآن أن كتابتين صغيرتين قُدّمتا إلى RAID-4 في وقت واحد تقريبًا، إلى الكتلتين 4 و13 (معلَّمتين بـ∗ في المخطط). فبيانات هاتين الكتلتين على القرصين 0 و1، ومن ثمّ يمكن أن تحدث القراءة والكتابة إلى البيانات بالتوازي، وهو أمر جيد. أما المشكلة التي تنشأ فهي مع قرص التكافؤ؛ فعلى الطلبين أن يقرآ كتلتَي التكافؤ المرتبطتين بالكتلتين 4 و13، وهما كتلتا التكافؤ 1 و3 (معلَّمتان بـ+). وأرجو أن تكون المسألة واضحة الآن: قرص التكافؤ عنق زجاجة في ظل هذا النوع من أحمال العمل؛ ومن ثمّ نسمّي هذا أحيانًا مشكلة الكتابة الصغيرة في مصفوفات RAID القائمة على التكافؤ. ومن ثمّ، مع أن أقراص البيانات كان يمكن الوصول إليها بالتوازي، يمنع قرص التكافؤ أي توازٍ من التحقّق؛ فكل الكتابات إلى النظام ستُسلسَل بسبب قرص التكافؤ. ولأن قرص التكافؤ عليه أن ينفّذ عمليتَي إدخال/إخراج (قراءة وكتابة) لكل عملية منطقية، نستطيع حساب أداء الكتابات العشوائية الصغيرة في RAID-4 بحساب أداء قرص التكافؤ في هاتين العمليتين، ومن ثمّ نحصل على (R/2) ميجابايت/ثانية. وإنتاجية RAID-4 في ظل الكتابات العشوائية الصغيرة فظيعة؛ ولا تتحسّن بإضافة أقراص إلى النظام.</p>
 <p>ونختم بتحليل زمن تأخير الإدخال/الإخراج في RAID-4. وكما تعلم الآن، تُعيَّن القراءة الواحدة (بافتراض غياب الأعطال) إلى قرص واحد فحسب، ومن ثمّ فزمن تأخيرها مكافئ لزمن تأخير طلب قرص واحد. أما زمن تأخير الكتابة الواحدة فيتطلب قراءتين ثم كتابتين؛ ويمكن أن تحدث القراءتان بالتوازي، وكذلك الكتابتان، ومن ثمّ فزمن التأخير الكلي نحو ضعف زمن قرص واحد (مع بعض الفروق لأن علينا انتظار اكتمال القراءتين، ومن ثمّ نحصل على أسوأ زمن تموضع، لكن التحديثات بعد ذلك لا تتكبّد كلفة بحث، ومن ثمّ قد تتكبّد كلفة تموضع أفضل من المتوسط).</p>
 <h2 id="387-raid-level-5-rotating-parity-مستوى-raid-5-التكافؤ-الدوار"><bdi>38.7 RAID Level 5: Rotating Parity </bdi>(مستوى RAID 5: التكافؤ الدوّار)</h2>
 <p>لمعالجة مشكلة الكتابة الصغيرة (جزئيًا على الأقل)، قدّم باترسون وغيبسون وكاتز المستوى RAID-5. فتعمل RAID-5 عملًا مطابقًا تقريبًا لمصفوفة RAID-4، إلا أنها تدوّر كتلة التكافؤ عبر الأقراص (الشكل 38.7).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-7.png" alt="الشكل 38.7"></p>
-<p><strong>الشكل 38.7:</strong> RAID-5 مع التكافؤ الدوّار</p>
+<span class="content-anchor" id="Fig38.7"></span><p id="fig-38-7"><strong>الشكل 38.7:</strong> RAID-5 مع التكافؤ الدوّار</p>
 <p>وكما ترى، فكتلة التكافؤ لكل شريط صارت الآن دوّارة عبر الأقراص، لإزالة عنق الزجاجة الذي يمثّله القرص التكافؤ في RAID-4.</p>
 <h3 id="raid-5-analysis-تحليل-raid-5"><bdi>RAID-5 Analysis </bdi>(تحليل RAID-5)</h3>
 <p>معظم تحليل RAID-5 مطابق لتحليل RAID-4. فمثلًا، السعة الفعلية وقدرة تحمّل الأعطال في المستويين متطابقتان. وكذلك أداء القراءة والكتابة التتابعيتين. وزمن تأخير الطلب الواحد (سواء كان قراءة أو كتابة) هو أيضًا نفسه في RAID-4.</p>
@@ -244,7 +244,7 @@ Transfer rate of disk        50 MB/s
 <h2 id="388-raid-comparison-a-summary-مقارنة-raid-خلاصة"><bdi>38.8 RAID Comparison: A Summary </bdi>(مقارنة RAID: خلاصة)</h2>
 <p>نلخّص الآن مقارنتنا المبسّطة لمستويات RAID في الشكل 38.8. ولاحظ أننا حذفنا عددًا من التفاصيل لتبسيط تحليلنا. فمثلًا، عند الكتابة في نظام معكوس، يكون متوسط زمن البحث أعلى قليلًا من الكتابة إلى قرص واحد فحسب، لأن زمن البحث هو الحد الأقصى للبحثين (واحد على كل القرص). ومن ثمّ فسيكون أداء الكتابة العشوائية إلى قرصين أقل قليلًا عمومًا من أداء الكتابة العشوائية في قرص واحد. وكذلك، عند تحديث القرص التكافؤ في RAID-4/5، فمن المرجّح أن تتسبب أول قراءة للتكافؤ القديم في بحث ودوران كاملين، أما الكتابة الثانية للتكافؤ فلن تنتج إلا دورانًا. وأخيرًا، يدفع الإدخال/الإخراج التتابعي إلى مصفوفات RAID المعكوسة عقوبة الأداء مقدارها 2× بالمقارنة مع المقاربات الأخرى<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-raid-8.png" alt="الشكل 38.8"></p>
-<p><strong>الشكل 38.8:</strong> سعة RAID وموثوقيته وأداؤه</p>
+<span class="content-anchor" id="Fig38.8"></span><p id="fig-38-8"><strong>الشكل 38.8:</strong> سعة RAID وموثوقيته وأداؤه</p>
 <p>غير أن المقارنة في الشكل 38.8 تُمسك بالفروق الجوهرية، وهي مفيدة لفهم المقايضات بين مستويات RAID. وفي تحليل زمن التأخير، نستخدم T ببساطة للتعبير عن الوقت الذي يستغرقه طلب إلى قرص واحد.</p>
 <p>وختامًا، إن كنت تريد الأداء الصرف ولا تهتم بالموثوقية، فالتخطيط هو الأفضل بلا شك. أما إن كنت تريد الأداء الإدخال/الإخراج العشوائي والموثوقية معًا، فالنسخ المعكوس هو الأفضل؛ والكلفة التي تدفعها هي السعة المفقودة. وإن كانت السعة والموثوقية هما هدفيك الرئيسيين، فمصفوفة RAID-5 هي الفائزة؛ والكلفة التي تدفعها هي أداء الكتابة الصغيرة. وأخيرًا، إن كنت تُجري إدخالًا/إخراجًا تتابعيًا دائمًا وتريد تعظيم السعة، فمصفوفة RAID-5 هي أيضًا الأكثر منطقية.</p>
 <h2 id="389-other-interesting-raid-issues-مسائل-أخرى-مثيرة-في-raid"><bdi>38.9 Other Interesting RAID Issues </bdi>(مسائل أخرى مثيرة في RAID)</h2>
@@ -316,7 +316,7 @@ Transfer rate of disk        50 MB/s
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -324,8 +324,8 @@ Transfer rate of disk        50 MB/s
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

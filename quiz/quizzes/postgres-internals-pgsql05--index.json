@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql05/index",
+  "title": "Concurrency Control (التحكّم بالتزامن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql05/index//txid-width",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عرض معرّف المعاملة (txid) في PostgreSQL؟",
+      "options": [
+        "عدد صحيح غير سالب بعرض 16 بت",
+        "عدد صحيح سالب بعرض 32 بت",
+        "عدد صحيح غير سالب بعرض 64 بت",
+        "عدد صحيح غير سالب بعرض 32 بت"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "اثنان وثلاثون بت: «ومعرّف المعاملة في PostgreSQL عدد صحيح غير سالب بعرض 32 بت»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql05/index//txid-assigned",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُمنح معرّف المعاملة؟",
+      "options": [
+        "عند إنشاء قاعدة البيانات",
+        "عند إغلاق المعاملة بالالتزام",
+        "عند أول أمر بعد BEGIN",
+        "عند تنفيذ الأمر BEGIN نفسه"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بعد BEGIN لا معه: «لا يمنح مدير المعاملات معرّف معاملة إلا عند تنفيذ أول أمر بعد BEGIN»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql05/index//circular-space",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُتعامل مع فضاء المعرّفات كدائرة؟",
+      "options": [
+        "لأن المعرّفات تُحذف عند التفريغ",
+        "لأن المعرّفات السالبة لا يمكن مقارنتها",
+        "لأن فضاء 32 بت غير كافٍ في الأنظمة العملية",
+        "لأن المعاملات تُنفَّذ بالتوازي على عدّة خوادم"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "فضاء غير كافٍ: «لأن فضاء معرّفات المعاملات البالغ 32 بت غير كافٍ في الأنظمة العملية، يتعامل معه PostgreSQL كدائرة»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql05/index//reserved-txids",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمثّل المعرّف 2 المحجوز؟",
+      "options": [
+        "معرّف معاملة الإقلاع",
+        "معرّف المعاملة غير الصالح",
+        "معرّف المعاملة المجمَّد",
+        "أول معرّف تُنشئه المعاملات العادية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "محجوزة ثلاثة: «يحجز PostgreSQL ثلاثة معرّفات معاملات خاصة»"
+    }
+  ]
+}

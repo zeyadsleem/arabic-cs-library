@@ -1,6 +1,6 @@
 {
   "id": "mit-6100l/lecture-19/exercises",
-  "title": "تمرين المحاضرة 19 وحلّه: الحاوية والمكدّس",
+  "title": "Finger Exercises Lecture 19 (التمرين القصير للمحاضرة 19)",
   "questions": [
     {
       "id": "l19ex-size",
@@ -8,13 +8,13 @@
       "difficulty": 1,
       "prompt": "ماذا تُرجع size في الحل المنشور؟",
       "options": [
-        "len(self.myList)",
+        "نسخة جديدة من القائمة self.myList نفسها",
         "عدد العناصر التي أُضيفت منذ إنشاء الكائن وحده",
-        "آخر عنصر في self.myList بعد حذفه منها",
-        "نسخة جديدة من القائمة self.myList نفسها"
+        "len(self.myList)",
+        "آخر عنصر في self.myList بعد حذفه منها"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "الحل يكتب size على أنها return len(self.myList)، أي طول القائمة الداخلية للحاوية."
     },
@@ -25,12 +25,12 @@
       "prompt": "ماذا يفعل add في الحل المنشور؟",
       "options": [
         "يضيف elem إلى بداية self.myList ويُرجعه",
-        "يُرجع طول القائمة بعد إضافة elem إليها",
+        "يضيف elem إلى نهاية القائمة",
         "ينشئ Container جديدًا فيه elem وحده",
-        "يضيف elem إلى نهاية القائمة"
+        "يُرجع طول القائمة بعد إضافة elem إليها"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "المواصفات تطلب الإضافة إلى طرف واحد ثابت دون إرجاع، والحل يكتب self.myList.append(elem) بلا return."
     },
@@ -40,10 +40,10 @@
       "difficulty": 2,
       "prompt": "ماذا تُرجع remove في الحل إذا كانت الحاوية فارغة؟",
       "options": [
-        "قائمة فارغة جديدة",
+        "رسالة خطأ IndexError من بايثون",
         "None",
         "0",
-        "رسالة خطأ IndexError من بايثون"
+        "قائمة فارغة جديدة"
       ],
       "answer": [
         "1"
@@ -56,13 +56,13 @@
       "difficulty": 3,
       "prompt": "لو كان s = Stack() ثم s.add(1) ثم s.add(2)، فماذا يطبع print(s.remove(), s.size())؟",
       "options": [
+        "1 1",
         "2 2",
         "None 2",
-        "2 1",
-        "1 1"
+        "2 1"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "remove يحذف أحدث عنصر فيُعيد 2، وsize بعد الحذف تُرجع 1، فيُطبع 2 ثم 1."
     }

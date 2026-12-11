@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/building-a-button",
-  "title": "بناء زر",
+  "title": "Building a Button (بناء زر)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `rounded-md`؟",
       "options": [
-        "يضيف ظلًا",
+        "يضيف ظلًّا خفيفًا أسفل الزر يفصله عن خلفية الصفحة",
+        "يرفع وزن الخط إلى 600 فيجعل النص أبرز على الخلفية",
         "يمنح الزر زوايا ناعمة مستديرة",
-        "يغيّر اللون",
-        "يزيد الحشو"
+        "يزيد الحشو الأفقي والرأسي بمقدار 6px حول نص الزر"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«يمكنك رؤية جميع الخيارات المختلفة [هنا](https://tailwindcss.com/docs/border-radius). يمنح `rounded-md` الزرَ زوايا ناعمة مستديرة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي أداة يُضاف ظل خفيف؟",
       "options": [
-        "`shadow-xs`",
-        "`shadow-lg`",
         "`border`",
-        "`ring`"
+        "`shadow-xs`",
+        "`ring`",
+        "`shadow-lg`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يمكننا أيضًا إضافة ظل خفيف إلى الزر بسهولة باستخدام `shadow-xs`.»"
     }

@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/tag-and-step-annotate-the-shelf-suite-solution",
-  "title": "الحل",
+  "title": "Solution (الحل)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "أي ملفين يبدأ منهما الحل؟",
       "options": [
         "`playground.spec.ts` و`smoke.spec.ts`",
-        "ملفان جديدان",
         "`rate-book.spec.ts` و`smoke.spec.ts`",
-        "ملف الإعداد والتشغيل"
+        "ملف الإعداد والتشغيل",
+        "ملفان جديدان"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«هذا مسار معقول واحد من الحالة الابتدائية للملفّين `rate-book.spec.ts` و`smoke.spec.ts` إلى نسخة أفضل تجهيزًا بالأدوات.»"
     },
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "كم مرحلة طبيعية في التدفق؟",
       "options": [
-        "ثلاث",
-        "خمس",
         "ست",
+        "خمس",
+        "ثلاث",
         "أربع"
       ],
       "answer": [

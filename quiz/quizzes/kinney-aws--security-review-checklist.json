@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/security-review-checklist",
-  "title": "قائمة مراجعة الأمان",
+  "title": "Security Review Checklist (قائمة مراجعة الأمان)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "إلى أي ARN يجب أن تشير سياسة الدور بدقة؟",
       "options": [
-        "`*`",
-        "ARN الحساب",
+        "`*` لكل الموارد",
+        "ARN الحاوية وحدها بلا الجدول",
         "ARN الجدول المحدّد لا `arn:...:table/*`",
-        "ARN الحاوية"
+        "ARN الحساب كله"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الأذونات التي يحتاجها الدور الذي يقرأ من DynamoDB؟",
       "options": [
-        "`dynamodb:GetItem` و`dynamodb:Query` على الجدول المحدّد",
+        "`lambda:InvokeFunction` على الدالة نفسها في الحساب",
+        "`s3:GetObject` على الحاوية",
         "`dynamodb:*` على `*`",
-        "`s3:GetObject`",
-        "`lambda:InvokeFunction`"
+        "`dynamodb:GetItem` و`dynamodb:Query` على الجدول المحدّد"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«فيحتاج الدور إلى `dynamodb:GetItem` و`dynamodb:Query` على جدولك المحدّد»"
     }

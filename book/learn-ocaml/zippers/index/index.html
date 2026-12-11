@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -94,7 +94,7 @@
 <p>لنأخذ قائمة تحتوي على سبعة عناصر، مع وضع المؤشّر بعد العنصر الثالث،
 كما هو مبيّن في الشكل <a href="#a-cursor-on-a-list">9.1</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-0-zipper_list-mps-.webp" alt="" id="a-cursor-on-a-list"></p>
-<p><strong>الشكل 9.1: مؤشّر على قائمة.</strong></p>
+<span class="content-anchor" id="Fig9.1"></span><p id="fig-9-1"><strong>الشكل 9.1: مؤشّر على قائمة.</strong></p>
 <p>نمثّل هذه الحالة بقائمتين، تحتوي إحداهما على العناصر
 الواقعة إلى يسار المؤشّر، والأخرى على العناصر الواقعة
 إلى اليمين. ومن المناسب تمثيل القائمة الأولى بترتيب
@@ -102,7 +102,7 @@
 سهل الوصول. يوضّح الشكل <a href="#a-zipper-on-a-list">9.2</a> هذا التمثيل على المثال
 السابق.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-1-zipper_list_expl-mps-.webp" alt="" id="a-zipper-on-a-list"></p>
-<p><strong>الشكل 9.2: سحّاب على قائمة.</strong></p>
+<span class="content-anchor" id="Fig9.2"></span><p id="fig-9-2"><strong>الشكل 9.2: سحّاب على قائمة.</strong></p>
 <p>تُسمّى هذه البنية المكوّنة من قائمتين <em>سحّاباً (zipper)</em>. ونعرّفها باستخدام
 النمط التالي:</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">type</span> ’a zipper = { left: ’a <span class="hljs-built_in">list</span>; right: ’a <span class="hljs-built_in">list</span>; }
@@ -125,9 +125,9 @@
 <p>يُرجع تطبيق الدالة <code>move_right</code> على مثال الشكل <a href="#a-zipper-on-a-list">9.2</a> السحّاب
 المبيّن في الشكل <a href="#the-zipper-after-a-move-to-the-right">9.3</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-2-zipper_list_expl2-mps-.webp" alt="" id="the-zipper-after-a-move-to-the-right"></p>
-<p><strong>الشكل 9.3: السحّاب بعد الانتقال إلى اليمين.</strong></p>
+<span class="content-anchor" id="Fig9.3"></span><p id="fig-9-3"><strong>الشكل 9.3: السحّاب بعد الانتقال إلى اليمين.</strong></p>
 <p>وبالمثل نكتب دالة <code>move_left</code> لتحريك المؤشّر إلى اليسار (انظر
-البرنامج <a href="#x23-239012r73">73</a>، الصفحة التالية).</p>
+البرنامج 73، الصفحة التالية).</p>
 <p>لتحويل سحّاب <code>z</code> إلى قائمة، يكفي وصل القائمتين <code>z.left</code> و
 <code>z.right</code> مع عكس الأولى. وهذا بالضبط ما تفعله الدالة <code>List.rev_append</code>.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> to_list z =
@@ -172,7 +172,7 @@
 الشجرة الجزئية اليسرى أو اليمنى. فعلى سبيل المثال، المسار للوصول إلى العقدة <code>5</code> هو المتتالية <code>[</code><em>left</em><code>;</code>
 <em>right</em><code>]</code>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-3-zipper_tree_expl-mps-.webp" alt="" id="a-cursor-on-a-tree"></p>
-<p><strong>الشكل 9.4: مؤشّر على شجرة.</strong></p>
+<span class="content-anchor" id="Fig9.4"></span><p id="fig-9-4"><strong>الشكل 9.4: مؤشّر على شجرة.</strong></p>
 <p>نُعرّف النمط التالي لتمثيل مثل هذه المسارات. يمثّل الباني <code>Top</code>
 المسار الفارغ، أي موضع جذر الشجرة. ويدلّ البانيان <code>Left</code> و <code>Right</code> على
 حركة على طول الشجرتين الجزئيتين اليسرى أو اليمنى على التوالي.</p>
@@ -192,7 +192,7 @@
 <em>نحو</em> الجذر، بدلاً من <em>من</em> الجذر. ويعطي الشكل <a href="#a-zipper-on-a-tree">9.5</a> السحّاب للمثال
 السابق.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-4-zipper_tree_expl2-mps-.webp" alt="" id="a-zipper-on-a-tree"></p>
-<p><strong>الشكل 9.5: سحّاب على شجرة.</strong></p>
+<span class="content-anchor" id="Fig9.5"></span><p id="fig-9-5"><strong>الشكل 9.5: سحّاب على شجرة.</strong></p>
 <p>الباني الأول للمسار هو <code>Right</code> لأن المؤشّر يعيّن شجرة جزئية
 يمنى. والخطوة التالية في المسار هي <code>Left</code> لأن العقدة 3 هي جذر شجرة جزئية يسرى.
 وأخيراً يبلغ المسار جذر الشجرة، 8.</p>
@@ -239,7 +239,7 @@
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> <span class="hljs-keyword">rec</span> to_tree z =
     <span class="hljs-keyword">if</span> z.path = <span class="hljs-type">Top</span> <span class="hljs-keyword">then</span> z.tree <span class="hljs-keyword">else</span> to_tree (up z)
 </code></pre>
-<p>تُعطى الشيفرة الكاملة للسحّاب على الأشجار الثنائية في البرنامج <a href="#x23-241033r74">74</a>.</p>
+<p>تُعطى الشيفرة الكاملة للسحّاب على الأشجار الثنائية في البرنامج 74.</p>
 <p>ملاحظة: قد تتساءل عن أوجه الشبه بين السحّابات على القوائم
 وتلك على الأشجار. ففي الواقع، يبدو السحّاب على القوائم بنية
 متناظرة تماماً، إذ إن حقليه <code>left</code> و <code>right</code> من النمط نفسه. غير أنك قد
@@ -265,7 +265,7 @@
 من دون أن يكون لهما البنية نفسها، كما هو مبيّن في الشكل <a href="#two-binary-search-trees-containing-the-same-elements">9.6</a>. ويتمثّل أحد الحلول
 في استخدام بنية السحّاب لتنفيذ اجتياز وُسْطي <em>متزامن</em> للشجرتين.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-5-zipper_sf-mps-.webp" alt="" id="two-binary-search-trees-containing-the-same-elements"></p>
-<p><strong>الشكل 9.6: شجرتان ثنائيتان للبحث تحتويان على العناصر نفسها.</strong></p>
+<span class="content-anchor" id="Fig9.6"></span><p id="fig-9-6"><strong>الشكل 9.6: شجرتان ثنائيتان للبحث تحتويان على العناصر نفسها.</strong></p>
 <p>نبدأ بكتابة دالة تنزل إلى أقصى أسفل يسار شجرة
 وتُرجع السحّاب المقابل لهذا الموضع. وهذا يعادل تكرار
 الدالة <code>down_left</code> قدر الإمكان.</p>
@@ -286,7 +286,7 @@
 <p>يصور الشكل <a href="#the-two-zippers-for-the-trees-of-figureref-figcomparbres">9.7</a> السحّابين. ويمكننا التحقق من أن كليهما يبدأ بالقيمة
 الصغرى، وهي 1.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-6-zipper_sf1-mps-.webp" alt="" id="the-two-zippers-for-the-trees-of-figureref-figcomparbres"></p>
-<p><strong>الشكل 9.7: السحّابان للشجرتين في الشكل 9.6.</strong></p>
+<span class="content-anchor" id="Fig9.7"></span><p id="fig-9-7"><strong>الشكل 9.7: السحّابان للشجرتين في الشكل 9.6.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/zippers-7-zipper_sf2-mps-.webp" alt="PIC"></p>
 <p>التالي، علينا كتابة دالة <code>compare</code> لتنفيذ المقارنة الفعلية. تأخذ هذه
 الدالة كوسيطين سحّابين ودالة <code>cmp</code> لمقارنة العناصر.
@@ -328,7 +328,7 @@
     compare cmp (leftmost <span class="hljs-type">Top</span> t1) (leftmost <span class="hljs-type">Top</span> t2)
 </code></pre>
 <blockquote></blockquote>
-<p>تُعطى الشيفرة الكاملة في البرنامج <a href="#x23-242032r75">75</a>. لاحظ أن الدالتين <code>leftmost</code>
+<p>تُعطى الشيفرة الكاملة في البرنامج 75. لاحظ أن الدالتين <code>leftmost</code>
 و <code>compare</code> عوديتان ذيليّتان.</p>
 <h3 id="93-cursors-المؤشرات"><bdi>9.3 Cursors </bdi>(المؤشّرات)</h3>
 <p>عند مناقشة مشكلة مقارنة الأشجار الثنائية، رأينا أهمية
@@ -337,7 +337,7 @@
 أن نحلّ بها تلك المشكلة.</p>
 <p>وبشكل عام، بالنظر إلى بنية معطيات اعتباطية من النمط <code>’at</code>، نرغب في واجهة <em>مؤشّر (cursor)</em>
 لاجتياز عناصرها واحداً واحداً. وتُعطى مثل هذه الواجهة في
-البرنامج <a href="#x23-243002r76">76</a>.</p>
+البرنامج 76.</p>
 <blockquote></blockquote>
 <p>تحتوي الواجهة على نمط مجرّد متعدّد الأشكال، <code>’aenum</code>، للمؤشّر،
 حيث المتغيّر <code>’a</code> هو نمط العناصر. وتُرجع الدالة <code>start</code> مؤشّراً
@@ -365,7 +365,7 @@
     | x :: r -&gt; x, r
 </code></pre>
 <p>لاحظ أن الطبيعة الدائمة للقوائم تضمن ديمومة المؤشّر. وتُعطى الشيفرة
-الكاملة في البرنامج <a href="#x23-244007r77">77</a>.</p>
+الكاملة في البرنامج 77.</p>
 <blockquote></blockquote>
 <h4><bdi>Cursors on Trees </bdi>(المؤشّرات على الأشجار)</h4>
 <blockquote></blockquote>
@@ -381,7 +381,7 @@
 </code></pre>
 <p>تضع الدالة <code>start</code> المؤشّر على العنصر الواقع في أسفل
 يسار الشجرة. ولهذا نستخدم الدالة <code>leftmost</code> التي كُتبت من أجل
-البرنامج <a href="#x23-242032r75">75</a>.</p>
+البرنامج 75.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> start t =
     leftmost t <span class="hljs-type">Top</span>
 </code></pre>
@@ -392,9 +392,9 @@
     | <span class="hljs-type">Top</span> -&gt; raise <span class="hljs-type">Exit</span>
     | <span class="hljs-type">Left</span> (x, r, e) -&gt; x, leftmost r e
 </code></pre>
-<p>وهذا بالضبط ما فعلناه في البرنامج <a href="#x23-242032r75">75</a> للانتقال إلى العنصر التالي.</p>
+<p>وهذا بالضبط ما فعلناه في البرنامج 75 للانتقال إلى العنصر التالي.</p>
 <p>وكما في حالة القوائم، تضمن الطبيعة غير القابلة للتغيير للنمط <code>enum</code>
-ديمومة المؤشّر. وتُعطى الشيفرة الكاملة في البرنامج <a href="#x23-245001r78">78</a> (انظر الصفحة
+ديمومة المؤشّر. وتُعطى الشيفرة الكاملة في البرنامج 78 (انظر الصفحة
 السابقة).</p>
 <blockquote></blockquote>
 <div class="exercises"><h3 id="94-exercises-التمارين"><bdi>9.4 Exercises </bdi>(التمارين)</h3>
@@ -451,8 +451,8 @@ n − 1، وهو ما يقابل عقدة داخلية.</li>
 اجتيازاً تُزار فيه كل عقدة قبل شجرتيها الجزئيتين.</p>
 <p><strong>9.9</strong> اكتب مؤشّراً على الأشجار الثنائية يقابل اجتيازاً لاحقاً (postfix)، أي
 اجتيازاً تُزار فيه كل عقدة بعد شجرتيها الجزئيتين.</p>
-<p><strong>9.10</strong> أعد كتابة مقارنة الأشجار الثنائية (البرنامج <a href="#x23-242032r75">75</a>) باستخدام المؤشّر على الأشجار
-(البرنامج <a href="#x23-245001r78">78</a>).</p>
+<p><strong>9.10</strong> أعد كتابة مقارنة الأشجار الثنائية (البرنامج 75) باستخدام المؤشّر على الأشجار
+(البرنامج 78).</p>
 <p><strong>9.11</strong> بدلاً من رفع الاستثناء <code>Exit</code> عندما يبلغ المؤشّر نهاية
 الاجتياز، يمكن للدالة <code>step</code> أن تُرجع قيمة من النمط <code>option</code>، أي
 <code>step:’aenum-&gt;(’a*’aenum)option</code>. أعد كتابة المؤشّرات على القوائم والأشجار بهذه
@@ -462,13 +462,13 @@ n − 1، وهو ما يقابل عقدة داخلية.</li>
 العنصر التالي بأثر جانبي، أي <code>step:’aenum-&gt;’a</code>. أعد كتابة المؤشّرات على
 القوائم والأشجار بهذه الواجهة الجديدة.</p>
 <p><strong>9.13</strong> نفّذ مؤشّراً على المصفوفات.</p>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/disjoint-sets/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Disjoint Sets (المجموعات المنفصلة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/arithmetic/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Arithmetic (الحسابيات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/learn-ocaml-zippers--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/disjoint-sets/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Disjoint Sets (المجموعات المنفصلة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/arithmetic/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Arithmetic (الحسابيات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -476,8 +476,8 @@ n − 1، وهو ما يقابل عقدة داخلية.</li>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

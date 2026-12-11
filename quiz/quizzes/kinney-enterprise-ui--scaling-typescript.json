@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/scaling-typescript",
-  "title": "توسيع نطاق TypeScript",
+  "title": "Scaling TypeScript (توسيع نطاق TypeScript)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "منذ أي إصدار يستطيع `--noCheck` تخطي الفحص الكامل؟",
       "options": [
-        "TypeScript 5.6",
         "TypeScript 4.9",
+        "TypeScript 5.6",
         "TypeScript 5.0",
         "TypeScript 5.3"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«منذ TypeScript 5.6، يستطيع **`--noCheck`** تخطي الفحص الكامل لسير عمل إصدار أسرع، وعندما يقترن بـ**`--isolatedDeclarations`** يصبح توليد التعريفات تركيبيًا في معظمه وبالتالي أسرع بكثير.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "ماذا لا يفعل `paths`؟",
       "options": [
         "لا يحلّ الأسماء محليًا",
+        "لا يدعم الحزم في المستودع الأحادي",
         "لا يعمل مع TypeScript",
-        "لا يعيد كتابة محددات الاستيراد المُصدَرة",
-        "لا يدعم الحزم"
+        "لا يعيد كتابة محددات الاستيراد المُصدَرة"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«لكن `paths` لا يعلّم compiler سوى كيفية حل اسم محليًا—فهو لا يعيد كتابة محددات الاستيراد المُصدَرة.»"
     }

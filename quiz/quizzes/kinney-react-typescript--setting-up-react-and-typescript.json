@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/setting-up-react-and-typescript",
-  "title": "تهيئة React و TypeScript",
+  "title": "Setting Up React and TypeScript (تهيئة React و TypeScript)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا لا يقتصر عليه بناء تطبيقات React مع TypeScript؟",
       "options": [
-        "ضبط `tsconfig.json`",
-        "كتابة الأنماط",
+        "بينما تثبيت حزم الأنواع لكلّ مكتبة خارجية",
+        "كتابة إعداد `tsconfig` صارم قبل أيّ شيفرة",
         "إضافة بعض تعليقات الأنواع والأمل أن ينجح الأمر",
-        "اختبار المكوّنات"
+        "البدء بترحيل ملفّات الأنواع وحده"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يبني هذا الدليل من الصفر؟",
       "options": [
+        "بينما مشروع React 18 مع JavaScript",
+        "خادم Node.js بواجهة REST",
         "مشروع React 19 + TypeScript",
-        "مشروع Vue",
-        "خادم Node",
-        "مكتبة أنماط"
+        "مكتبة مكوّنات تُنشر على npm"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«في هذا الدليل، سنبني مشروع React 19 + TypeScript من الصفر، مغطّين كل شيء من ضبط `tsconfig.json` إلى أنماط المكوّنات التي ستجعلك تشكر نفسك لاحقًا.»"
     }

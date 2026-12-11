@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/data-attribute-variants",
-  "title": "صيغ خصائص البيانات",
+  "title": "Data Attribute Variants (صيغ خصائص البيانات)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي أساس تُنسّق العناصر في هذه الصفحة؟",
       "options": [
-        "خصائص بياناتها",
         "حالة الشبكة",
+        "نوع المتصفح",
         "حجم الشاشة",
-        "نوع المتصفح"
+        "خصائص بياناتها"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«نسّق العناصر بناءً على خصائص بياناتها — مثالي للحالة التي تديرها أطر JavaScript.»"
     },
@@ -27,11 +27,11 @@
       "options": [
         "غياب الخاصية",
         "قيمة تساوي true",
-        "التمرير بالفأرة",
-        "وجود الخاصية data-active"
+        "وجود الخاصية data-active",
+        "التمرير بالفأرة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«<!-- Styles apply when data-active exists -->»"
     }

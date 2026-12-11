@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -94,7 +94,7 @@
 <h2 id="51-the-fork-system-call-نداء-النظام-fork">5.1 The fork() System Call (نداء النظام fork())</h2>
 <p>يُستعمل نداء النظام <code>fork()</code> لإنشاء عملية جديدة [C63]. لكن خُذ حذرك: إنه بلا شك أغرب روتين ستستدعيه في حياتك<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>. وبتحديد أدقّ: لديك برنامج قيد التشغيل تبدو شيفرته كما ترى في الشكل 5.1؛ تأمّل الشيفرة، أو الأفضل من ذلك أن تكتبها وتشغّلها بنفسك!</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-api-1.png" alt="الشكل 5.1"></p>
-<p><strong>الشكل 5.1:</strong> استدعاء fork() (p1.c)</p>
+<span class="content-anchor" id="Fig5.1"></span><p id="fig-5-1"><strong>الشكل 5.1:</strong> استدعاء fork() (p1.c)</p>
 <p>وحين تشغّل هذا البرنامج (المسمّى p1.c) سترى ما يلي:</p>
 <pre><code class="language-c">prompt&gt; ./p1
 <span class="hljs-title function_">hello</span> <span class="hljs-params">(pid:<span class="hljs-number">29146</span>)</span>
@@ -105,7 +105,7 @@ prompt&gt;
 <p>لنفهم ما حدث بتفصيل أكبر في p1.c. حين بدأ التشغيل أول مرة، طبعت العملية رسالة ترحيب؛ وتضمّنت تلك الرسالة <strong>PID (معرّف عمليتها)</strong>. فمعرّف العملية هو 29146؛ ويُستعمل هذا المعرّف في أنظمة UNIX لتسمية العملية إن أراد المرء أن يفعل بها شيئًا، كأن يوقف تشغيلها مثلًا. حتى هنا، كل شيء سليم.</p>
 <p>والآن يبدأ الجزء المثير للاهتمام. تستدعي العملية نداء النظام <code>fork()</code>، الذي يقدّمه نظام التشغيل طريقةً لإنشاء عملية جديدة. والغريب في الأمر: العملية التي تُنشأ نسخة (شبه) مطابقة للعملية المستدعية. ويعني ذلك أن نظام التشغيل يرى الآن نسختين من البرنامج p1 تعملان، وكلتاهما على وشك العودة من نداء النظام <code>fork()</code>. أما العملية المنشأة حديثًا (وتسمّى <strong>child (الابن)</strong>، في مقابل <strong>parent (الأب)</strong> المنشئ) فلا تبدأ التشغيل عند <code>main()</code> كما قد تتوقّع (لاحظ أن رسالة «hello» طُبعت مرة واحدة فقط)؛ بل تدخل الحياة كأنها هي التي استدعت <code>fork()</code>.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-api-2.png" alt="الشكل 5.2"></p>
-<p><strong>الشكل 5.2:</strong> استدعاء fork() وwait() (p2.c)</p>
+<span class="content-anchor" id="Fig5.2"></span><p id="fig-5-2"><strong>الشكل 5.2:</strong> استدعاء fork() وwait() (p2.c)</p>
 <p>قد تكون لاحظت: الابن ليس نسخة مطابقة. فبتحديد أدقّ، مع أنه يملك الآن نسخته الخاصة من <strong>address space (فضاء العناوين)</strong> (أي ذاكرته الخاصة)، و<strong>registers (سجلاته)</strong> الخاصة، وعدّاد برنامجه الخاص، وما إلى ذلك، فإن القيمة التي يعيدها إلى مستدعي <code>fork()</code> مختلفة. فبينما يتلقّى الأب معرّف العملية للابن المنشأ حديثًا، ويتلقّى الابن رمز عودة صفرًا. وهذا التفريق نافع، لأن كتابة الشيفرة التي تتعامل مع الحالتين المختلفتين تصبح بسيطة حينها (كما في الأعلى).</p>
 <p>قد تكون لاحظت أيضًا أن الخَرْج (من p1.c) غير حتمي. فحين تُنشأ العملية الابنة، يصبح في النظام عمليتان نشطتان تعنينا: الأب والابن. وبافتراض أننا نعمل على نظام بـ CPU واحد (للتبسيط)، فقد يعمل الابن أو الأب عند تلك اللحظة. في مثالنا (أعلاه) عمل الأب، فطبع رسالته أولًا. وفي حالات أخرى قد يحدث العكس، كما نُظهر في أثر الخَرْج هذا:</p>
 <pre><code class="language-c">prompt&gt; ./p1
@@ -131,7 +131,7 @@ prompt&gt;
 <h2 id="53-finally-the-exec-system-call-وأخيرا-نداء-النظام-exec">5.3 Finally, The exec() System Call (وأخيرًا، نداء النظام exec())</h2>
 <p>ثمّة قطعة أخيرة ومهمة في <strong>process API (واجهة برمجة العمليات)</strong> هي نداء النظام <code>exec()</code><sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup>. وهذا النداء نافع حين تريد تشغيل برنامج مختلف عن البرنامج المستدعي. فمثلًا، استدعاء <code>fork()</code> في p2.c لا يفيد إلا إن أردت الاستمرار في تشغيل نسخ من البرنامج نفسه. لكنك تريد غالبًا تشغيل برنامج مختلف؛ و<code>exec()</code> يفعل ذلك بالضبط (الشكل 5.3).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-api-3.png" alt="الشكل 5.3"></p>
-<p><strong>الشكل 5.3:</strong> استدعاء fork() وwait() وexec() (p3.c)</p>
+<span class="content-anchor" id="Fig5.3"></span><p id="fig-5-3"><strong>الشكل 5.3:</strong> استدعاء fork() وwait() وexec() (p3.c)</p>
 <p>في هذا المثال يستدعي الابن <code>execvp()</code> لتشغيل البرنامج wc، وهو برنامج عدّ الكلمات. بل إنه يشغّل wc على الملف المصدري p3.c، فيخبرنا بعدد الأسطر والكلمات والبايتات في الملف:</p>
 <pre><code class="language-c">prompt&gt; ./p3
 <span class="hljs-title function_">hello</span> <span class="hljs-params">(pid:<span class="hljs-number">29383</span>)</span>
@@ -158,7 +158,7 @@ prompt&gt;
 </code></pre>
 <p>ستلاحظ (على الأقل) فائدتين مثيرتين في هذا الخَرْج. أولًا، حين يُشغَّل p4 يبدو أنه لم يحدث شيء؛ فالصدفة تطبع دعوة الأمر فحسب وتكون مستعدة فورًا لأمرك التالي. لكن الأمر ليس كذلك؛ فالبرنامج p4 استدعى <code>fork()</code> فعلًا لإنشاء ابن جديد، ثم شغّل برنامج wc عبر استدعاء <code>execvp()</code>. ولا ترى أي خَرْج مطبوع على الشاشة لأنه وُجّه إلى الملف p4.output. ثانيًا، ترى أننا حين نقرأ ملف الخَرْج نجد كل الخَرْج المتوقّع من تشغيل wc. جميل، أليس كذلك؟</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-api-4.png" alt="الشكل 5.4"></p>
-<p><strong>الشكل 5.4:</strong> كل ما سبق مع التوجيه (p4.c)</p>
+<span class="content-anchor" id="Fig5.4"></span><p id="fig-5-4"><strong>الشكل 5.4:</strong> كل ما سبق مع التوجيه (p4.c)</p>
 <p>وتُنفَّذ <strong>pipes (أنابيب)</strong> UNIX بطريقة مشابهة، لكن بنداء النظام <code>pipe()</code>. وفي هذه الحالة يُوصَل خَرْج عملية ما بـ pipe داخل <strong>kernel (النواة)</strong> (أي طابور)، ويُوصَل دخل عملية أخرى بالأنبوب نفسه؛ وبذلك يُستعمل خَرْج عملية ما دخلًا للتالية بسلاسة، ويمكن نظم سلاسل طويلة نافعة من الأوامر. وخُذ مثالًا بسيطًا: البحث عن كلمة في ملف ثم عدّ مرات ورودها؛ وباستعمال الأنابيب والأداتين grep وwc، الأمر سهل: ما عليك إلا كتابة <code>grep -o foo file | wc -l</code> في سطر الأوامر والتمتع بالنتيجة.</p>
 <p>وأخيرًا، مع أننا رسمنا واجهة برمجة العمليات رسمًا سريعًا على مستوى عالٍ، فثمّة تفاصيل أكثر كثيرة عن هذه النداءات يمكن تعلّمها وهضمها؛ فسنتعلّم مثلًا أكثر عن file descriptors حين نتحدّث عن <strong>file systems (نظم الملفات)</strong> في الجزء الثالث من الكتاب. ويكفي الآن أن نقول إن الجمع بين <code>fork()</code> و<code>exec()</code> طريقة قوية لإنشاء العمليات والتلاعب بها.</p>
 <h2 id="55-process-control-and-users-التحكم-في-العمليات-والمستخدمون"><bdi>5.5 Process Control and Users </bdi>(التحكّم في العمليات والمستخدمون)</h2>
@@ -305,7 +305,7 @@ prompt&gt;
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -313,8 +313,8 @@ prompt&gt;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

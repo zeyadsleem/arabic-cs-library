@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-oracle-join/index",
-  "title": "سكربتات أمثلة Oracle لـ«عملية الربط»",
+  "title": "Oracle Example Scripts for “The Join Operation” (سكربتات أمثلة Oracle لـ«عملية الربط»)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ لغة برمجة تحتويها سكربتات أمثلة الربط في Oracle؟",
       "options": [
-        "`create` فقط",
-        "Python وPL/SQL",
+        "Python وPL/SQL معًا",
         "`create` و`insert` وPL/SQL",
+        "`create` فقط",
         "لا شيفرة فيها"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات Oracle 11gR2.»"
     }

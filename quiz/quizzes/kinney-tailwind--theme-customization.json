@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/theme-customization",
-  "title": "تخصيص السمة (Theme)",
+  "title": "Theme Customization (تخصيص السمة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستخدم Tailwind 4 بدل ملفات إعداد JavaScript؟",
       "options": [
-        "ملفات JSON",
-        "متغيّرات سمة أصلية في CSS",
-        "ملفات YAML",
-        "متغيّرات Sass"
+        "متغيّرات بيئة تُقرأ في وقت التشغيل من خادم التطبيق",
+        "ملفّ إعداد JavaScript باسم `tailwind.config.js` في الجذر",
+        "ملفّ JSON للألوان يُقرأ عند البناء ثم يُحقن في CSS",
+        "متغيّرات سمة أصلية في CSS"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«بخلاف الإصدارات السابقة التي كانت تعتمد على ملفات إعداد JavaScript، يستخدم Tailwind 4 متغيّرات سمة أصلية في CSS»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُعرَّف متغيّرات السمة؟",
       "options": [
-        "بالتوجيه `@theme`",
-        "بـ`@apply`",
         "بـ`@layer`",
-        "بـ`@import`"
+        "بالتوجيه `@theme`",
+        "بـ`@import`",
+        "بـ`@apply`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«متغيّرات السمة في Tailwind 4 هي متغيّرات CSS خاصّة تُعرَّف باستخدام التوجيه `@theme`.»"
     }

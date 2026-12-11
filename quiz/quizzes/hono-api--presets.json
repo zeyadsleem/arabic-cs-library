@@ -10,12 +10,12 @@
       "prompt": "أي إعداد مسبق تختار لبيئة تُهيَّأ فيها نسخة التطبيق مع كل طلب؟",
       "options": [
         "hono",
-        "hono/tiny",
         "لا فرق بينها في هذه الحالة، فجميعها تُسجّل المسارات بالطريقة نفسها",
-        "hono/quick"
+        "hono/quick",
+        "hono/tiny"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«هذا الإعداد المسبق مصمم للبيئات التي تتم فيها تهيئة التطبيق لكل طلب»، لأن تسجيل المسار فيه أسرع من hono."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الموجّهان اللذان يضمّهما hono الافتراضي داخل SmartRouter؟",
       "options": [
-        "LinearRouter وRegExpRouter",
         "RegExpRouter وTrieRouter",
+        "PatternRouter وRegExpRouter",
         "LinearRouter وTrieRouter",
-        "PatternRouter وRegExpRouter"
+        "LinearRouter وRegExpRouter"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "في hono يُبنى SmartRouter على RegExpRouter ثم TrieRouter: «routers: [new RegExpRouter(), new TrieRouter()]»، أما hono/quick فيبدأ بـ LinearRouter."
     },
@@ -57,10 +57,10 @@
       "difficulty": 3,
       "prompt": "ما الفرق بين ما تستورده من hono وhono/quick وhono/tiny؟",
       "options": [
-        "hono/tiny يفتقد توجيه المعاملات، وhono/quick يفتقد الوسيطة",
         "hono/quick لا يوفّر app.request() الذي تستخدمه في الاختبار",
+        "لكل منها كلاس Hono مستقل بواجهة برمجية مختلفة قليلًا",
         "لا فرق في الكلاس، والفرق الوحيد هو الموجّه المستخدم داخله",
-        "لكل منها كلاس Hono مستقل بواجهة برمجية مختلفة قليلًا"
+        "hono/tiny يفتقد توجيه المعاملات، وhono/quick يفتقد الوسيطة"
       ],
       "answer": [
         "2"

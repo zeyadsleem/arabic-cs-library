@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-postgresql/index",
-  "title": "خطط التنفيذ في PostgreSQL",
+  "title": "PostgreSQL (قاعدة بيانات PostgreSQL)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "على أيّ إصدارات PostgreSQL تنطبق الطرق الموصوفة؟",
       "options": [
         "9.6 وما قبله",
-        "10 فقط",
+        "12 وما بعده",
         "جميع الإصدارات",
-        "12 وما بعده"
+        "10 فقط"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«تنطبق الطرق الموصوفة في هذا القسم على PostgreSQL 12 وما بعده.»"
     }

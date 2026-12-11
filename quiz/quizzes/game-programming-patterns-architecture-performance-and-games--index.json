@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/architecture-performance-and-games/index",
+  "title": "What is Software Architecture? (المعمارية والأداء والألعاب)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/architecture-performance-and-games/index//book-focus",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عمّ يتحدث الكتاب في جوهره؟",
+      "options": [
+        "عن تحسين الأداء بقياس الإطارات وتقليل زمن الرسم",
+        "عن تنظيم الشيفرة لا عن كتابتها",
+        "عن تاريخ هندسة البرمجيات وأصل أنماط التصميم",
+        "عن مقارنة أنماط التصميم ببعضها واختيار أفضلها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تنظيم لا كتابة: «فهو أقل عن كتابة الشيفرة منه عن تنظيمها»"
+    },
+    {
+      "id": "/book/game-programming-patterns/architecture-performance-and-games/index//not-covered",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا يعلّمه الكتاب؟",
+      "options": [
+        "كيفية تنظيم الشيفرة في طبقات",
+        "كيف تُفصل الأنظمة بعضها عن بعض",
+        "الجبر الخطّي للرسوميات",
+        "متى يكون النمط مفيدًا ومتى يضرّ"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ليس كتاب رياضيات: «فلن تخرج منه عارفاً بالجبر الخطّي الكامن وراء الرسوميات ثلاثية الأبعاد»"
+    },
+    {
+      "id": "/book/game-programming-patterns/architecture-performance-and-games/index//central-question",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما السؤال الذي يشغل المؤلف؟",
+      "options": [
+        "كيف نسرّع ترجمة المشاريع الكبيرة",
+        "كيف نكتب أكبر عدد من الأنماط في أقل شيفرة",
+        "كيف نختار لغة البرمجة المناسبة للعبة",
+        "كيف نميّز المعمارية الجيدة من السيّئة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تمييز الجيد: «فكيف نميّز المعمارية الجيدة من السيّئة؟»"
+    },
+    {
+      "id": "/book/game-programming-patterns/architecture-performance-and-games/index//every-program",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل لكل برنامج تنظيم ما؟",
+      "options": [
+        "نعم، لكن للبرامج الكبيرة فقط",
+        "لا، فالتنظيم يحتاج تخطيطًا مسبقًا",
+        "نعم، لكل برنامج بعض التنظيم",
+        "لا، فالتنظيم يُضاف في نهاية المشروع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تنظيم دائم: «ولكل برنامج بعض التنظيم»"
+    }
+  ]
+}

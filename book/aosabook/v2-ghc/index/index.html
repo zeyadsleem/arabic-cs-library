@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -275,7 +275,7 @@
 </tr>
 </tbody>
 </table>
-<p>الشكل 5.1: عدد أسطر الشيفرة في GHC، في الماضي والحاضر</p>
+<span class="content-anchor" id="Fig5.1"></span><span class="content-anchor" id="f:lines"></span><p id="fig-5-1">الشكل 5.1: عدد أسطر الشيفرة في GHC، في الماضي والحاضر</p>
 <p>وهناك جوانب لافتة في هذه الأرقام:</p>
 <ul>
 <li>رغم نحو عشرين عامًا من التطوير المتواصل، زاد حجم المُصرِّف بمعامل 5 فقط، من نحو 28,000 سطر إلى نحو 140,000 سطر من شيفرة هاسكل. ونحن نُعيد الهيكلة (refactor) بإصرار أثناء إضافة شيفرة جديدة، لنُبقي قاعدة الشيفرة طازجة قدر الإمكان.</li>
@@ -295,7 +295,7 @@
 <p>المُصرِّف ليس مجرّد ملف تنفيذي يؤدّي هذه الوظائف؛ بل هو في نفسه <em>مكتبة</em> ذات <strong>API (واجهة برمجية)</strong> واسعة يمكن استخدامها لبناء أدوات أخرى تعمل على الشيفرة المصدرية لهاسكل، مثل بيئات التطوير المتكاملة وأدوات التحليل.</p>
 <h3 id="compiling-haskell-code-تصريف-شيفرة-هاسكل"><bdi>Compiling Haskell Code </bdi>(تصريف شيفرة هاسكل)</h3>
 <p>كما في معظم المُصرِّفات، يسير تصريف ملف مصدر بلغة هاسكل في تسلسل من المراحل، حيث يصير ناتج كل مرحلة مدخلًا للمرحلة التالية. ويوضّح <a href="#fig.ghc.pipeline">الشكل 5.2</a> البنية العامة للمراحل المختلفة.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-ghc-hscpipe2.webp" alt="" id="fig.ghc.pipeline"> الشكل 5.2: مراحل المُصرِّف</p>
+<span class="content-anchor" id="Fig5.2"></span><p id="fig-5-2"><img src="/arabic-cs-library/images/aosabook/v2-ghc-hscpipe2.webp" alt="" id="fig.ghc.pipeline"> الشكل 5.2: مراحل المُصرِّف</p>
 <h4><bdi>Parsing </bdi>(التحليل النحوي)</h4>
 <p>نبدأ بالطريقة التقليدية، أي بالتحليل النحوي، الذي يأخذ كمدخل ملفًا مصدرًا بلغة هاسكل وينتج كناتج الصيغة المجرّدة. في GHC يكون نوع بيانات الصيغة المجرّدة <code>HsSyn</code> <strong>parameterised (مُعاملًا)</strong> بأنواع المعرّفات التي يحتويها، ومن ثمّ يكون نوع شجرة الصيغة المجرّدة هو <code>HsSyn t</code> حيث <code>t</code> هو نوع معرّفات ما. ويتيح ذلك لنا إضافة المزيد من المعلومات إلى المعرّفات بينما يمرّ البرنامج عبر مراحل المُصرِّف المختلفة، مع إعادة استخدام النوع نفسه من أشجار الصيغة المجرّدة.</p>
 <p>ونتاج المحلّل هو شجرة صيغة مجرّدة تكون فيها المعرّفات نصوصًا بسيطة، نسمّيها <code>RdrName</code>. وعليه، تكون الصيغة المجرّدة التي ينتجها المحلّل من النوع <code>HsSyn RdrName</code>.</p>
@@ -401,7 +401,7 @@
 </tr>
 </tbody>
 </table>
-<p>الشكل 5.3: صيغة <code>Core</code></p>
+<span class="content-anchor" id="Fig5.3"></span><p id="fig-5-3">الشكل 5.3: صيغة <code>Core</code></p>
 <p>البنية المعتادة لمُصرِّف لغة ذات <strong>statically-typed (أنواع ساكنة)</strong> هي هذه: يُفحص البرنامج من حيث الأنواع، ثم يُحوَّل إلى لغة وسيطة <strong>untyped (بلا أنواع)</strong> قبل تحسينه. أما GHC فمختلف: لديه <em>لغة وسيطة ذات أنواع ساكنة</em>. وقد اتضح أن هذا الخيار التصميمي كان له أثر شامل في تصميم GHC وتطويره.</p>
 <p>واللغة الوسيطة في GHC تسمّى <code>Core</code> (عند التفكير في التنفيذ) أو System FC (عند التفكير في النظرية). وصيغتها معطاة في <a href="#the-intermediate-language-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7%D8%A9">الشكل 5.3</a>. والتفاصيل الدقيقة ليست مهمة هنا؛ فالقارئ المهتمّ يستطيع الرجوع إلى <a href="https://aosabook.org/en/v2/bib2.html#system-f">SCPD07</a> لمزيد من التفاصيل. لكن لأغراضنا الحالية، النقاط التالية هي الجوهرية:</p>
 <ul>
@@ -647,7 +647,7 @@ bdescr * Bdescr     (void *p);  // a macro
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -655,8 +655,8 @@ bdescr * Bdescr     (void *p);  // a macro
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

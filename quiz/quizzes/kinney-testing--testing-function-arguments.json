@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/testing-function-arguments",
-  "title": "التجسس على وسائط الدوال (Spying on Function Arguments)",
+  "title": "Spying on Function Arguments (التجسس على وسائط الدوال)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "لماذا التحقق من الوسائط مهم؟",
       "options": [
-        "لأنه يسرّع التنفيذ",
-        "لأنه يقلّل الحزمة",
+        "بينما يضمن أن تُستدعى الدالّة مرّة واحدة فقط",
+        "لأنّه يقلّل عدد الاختبارات المطلوبة في الملفّ",
         "لأنه يضمن أن تمر شيفرتك بالبيانات الصحيحة",
-        "لأنه يضيف أنواعًا"
+        "لأنّه يمنع الأخطاء من الظهور في بيئة الإنتاج"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي ملف يُذكر؟",
       "options": [
-        "`examples/basic-math`",
-        "`examples/logjam/src/log.test.js`",
-        "`examples/characters`",
-        "`tests/smoke.spec.ts`"
+        "بينما يُشار إلى ملفّ `log.test.ts` في المجلّد نفسه",
+        "`examples/logjam/src/log.js` نفسه في المجلّد",
+        "`examples/scratchpad/index.test.js` في الأمثلة",
+        "`examples/logjam/src/log.test.js`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«إليك كيف تُنشئ جاسوسًا وتتحقق من الوسائط. لنلقِ نظرة على `examples/logjam/src/log.test.js`.»"
     }

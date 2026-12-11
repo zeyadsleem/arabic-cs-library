@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/recording-hars-for-network-isolation",
-  "title": "تسجيل ملفات HAR لعزل الشبكة",
+  "title": "Recording HARs for Network Isolation (تسجيل ملفات HAR لعزل الشبكة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "مع أي واجهة يتحدّث Shelf للبحث عن الكتب؟",
       "options": [
-        "Google Books",
-        "GitHub API",
-        "Stripe",
-        "واجهة Open Library البرمجية"
+        "واجهة GitHub البرمجية",
+        "واجهة Google Books البرمجية",
+        "واجهة Open Library البرمجية",
+        "واجهة Stripe للمدفوعات"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما مشكلة خط CI المذكورة؟",
       "options": [
-        "لا يشغّل اختبارات",
-        "يستخدم قاعدة بيانات خاطئة",
+        "يستخدم قاعدة بيانات خاطئة في كلّ اختبار تقريبًا",
+        "لا يشغّل اختبارات في التكامل المستمر على الإطلاق",
         "يشغّل اختبارًا يعتمد على واجهة Open Library الحقيقية",
-        "ينشر تلقائيًا"
+        "ينشر تلقائيًّا بعد كلّ دفع ناجح إلى الإنتاج"
       ],
       "answer": [
         "2"

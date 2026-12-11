@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -93,11 +93,11 @@
 <h2 id="overview-101-نظرة-عامة"><bdi>Overview </bdi>(10.1 نظرة عامة)</h2>
 <p>تُنظَّم تنفيذ نظام الملفات في xv6 في سبع طبقات، كما يظهر في الشكل <a href="#fig:fslayer">10.1</a>. تقرأ طبقة القرص الكتل من قرص virtio وتكتبها؛ وvirtio قرصٌ محاكى توفّره <code>qemu</code>. وتُخزّن طبقة ذاكرة التخزين المؤقت كتل القرص مؤقتًا وتزامن الوصول إليها، بما يضمن أنّ عمليّة نوويّة واحدة فقط في كل مرة يمكنها تعديل البيانات المخزّنة في أيّ كتلة معيّنة. وتتيح طبقة السجلّات للطبقات الأعلى منها تغليف تحديثات عدّة كتل في <em>معاملة (transaction)</em>، وتضمن تحديث الكتل ذرّيًّا في مواجهة الانهيارات (أي تحديثها كلّها أو لا شيء). وتوفّر طبقة العقد ملفات منفردة، يمثّل كلٌّ منها <em>عقدة (inode)</em> لها رقم i فريد وبعض الكتل التي تحمل بيانات الملف. وتنفّذ طبقة المجلدات كل مجلد بوصفه نوعًا خاصًا من العقد، محتواه سلسلة من مدخلات المجلد، يحتوي كلٌّ منها على اسم الملف ورقمه i. وتوفّر طبقة أسماء المسارات أسماء مسارات هرميّة مثل <code>/usr/rtm/xv6/fs.c</code>، وتحلّها بالبحث التعاودي. وتجرّد طبقة أواصف الملفات العديد من موارد Unix (كالأنابيب والأجهزة والملفات وغيرها) باستخدام واجهة نظام الملفات، ما يبسّط حياة مبرمجي التطبيقات.</p>
 <p><img src="/arabic-cs-library/images/xv6/fs-0-fslayer.webp" alt="" id="fig:fslayer"></p>
-<p><strong>الشكل 10.1: طبقات نظام ملفات xv6.</strong></p>
+<span class="content-anchor" id="Fig10.1"></span><p id="fig-10-1"><strong>الشكل 10.1: طبقات نظام ملفات xv6.</strong></p>
 <p>يعرض عتاد القرص تقليديًّا البيانات المخزّنة عليه بوصفها سلسلةً مرقّمةً من <em>القطاعات (sectors)</em> بحجم 512 بايت: القطاع 0 هو أوّل 512 بايت، والقطاع 1 هو الذي يليه، وهكذا. ولا يدعم عتاد القرص القراءة والكتابة إلّا بمضاعفات كاملة من القطاعات. فإن احتاج نظام التشغيل مثلًا إلى تغيير بايت واحد على القرص، فيجب أن يقرأ القطاع المحيط به إلى الذاكرة، ويعدّل البايت الواحد، ثم يكتب القطاع بأكمله ثانيةً إلى القرص. ولهذا السبب، تخصّص أنظمة الملفات مساحة القرص للملفات بوحدات قطاع واحد أو أكثر. وتُسمّى دقّة التخصيص التي يستخدمها نظام الملفات حجم الكتلة. وتستخدم معظم أنظمة الملفات كتلًا متعدّدة القطاعات لكفاءة أعلى؛ ويستخدم xv6 حجم كتلة مقدار قطاعين (يحدّده <code>BSIZE</code> في <code>fs.h</code>).</p>
 <p>يحتفظ xv6 بنسخ الكتل التي قرأها إلى الذاكرة في كائنات من النوع <code>struct buf</code>. والبيانات المخزّنة في هذه البنية قد تختلف أحيانًا عن البيانات على القرص: إذ قد تكون لم تُقرأ بعد من القرص (القرص يعمل على ذلك لكنّه لم يُعِد محتوى الكتلة بعد)، أو قد تكون حُدّثت بالبرمجيّات لكن لم تُكتب بعد إلى القرص.</p>
 <p><img src="/arabic-cs-library/images/xv6/fs-1-fslayout.webp" alt="" id="fig:fslayout"></p>
-<p><strong>الشكل 10.2: بنية نظام ملفات xv6.</strong></p>
+<span class="content-anchor" id="Fig10.2"></span><p id="fig-10-2"><strong>الشكل 10.2: بنية نظام ملفات xv6.</strong></p>
 <p>يجب أن يكون لنظام الملفات خطّةٌ لمكان تخزين العقد وكتل المحتوى على القرص. ولهذا يقسّم xv6 القرص إلى عدّة أقسام، كما يظهر في الشكل <a href="#fig:fslayout">10.2</a>. ولا يستخدم نظام الملفات الكتلة 0 (الكتلة 0 تحمل غالبًا شيفرة الإقلاع، وإن كانت في xv6 غير مستخدمةٍ فحسب). وتُسمّى الكتلة 1 <em>الكتلة الفائقة (superblock)</em>؛ وهي تحتوي على البيانات الوصفية لنظام الملفات (حجم نظام الملفات بالكتل، وعدد كتل البيانات، وعدد العقد، وعدد كتل السجلّات). والكتل بدءًا من 2 تحمل السجلّات. وبعد السجلّات تأتي العقد، وعقد متعددة في الكتلة الواحدة. ثم تأتي بعدها كتل خريطة البتّات التي تتتبّع كتل البيانات المستخدمة. والكتل الباقية هي كتل بيانات؛ كلٌّ منها إمّا مسجَّلٌ حرًّا في كتلة خريطة البتّات، أو يحمل محتوى لملف أو مجلد.</p>
 <p>يُنشأ نظام ملفات xv6 ابتداءً ببرنامج خارج xv6 يُسمّى <code>mkfs</code>. ويكتب <code>mkfs</code> الكتلة الفائقة، ويهيّئ عقدةً للمجلد الجذر (الفارغ)، ويسجّل جميع العقد وكتل البيانات حرّة.</p>
 <p>وفي هذه المرحلة يُرجى قراءة الملفات <code>kernel/buf.h</code> و<code>kernel/fs.h</code> و<code>kernel/fs.c</code> و<code>kernel/sysfile.c</code> و<code>kernel/file.c</code>.</p>
@@ -145,7 +145,7 @@
 <p>أمّا الحلّ الثاني فلا يستلزم مسح نظام الملفات. وفي هذا الحلّ، يسجّل نظام الملفات على القرص (في الكتلة الفائقة مثلًا) الرقم i لعقدة ملف هبط عدد روابطه إلى الصفر لكن عدد إشاراته ليس صفرًا. فإذا أزال نظام الملفات الملف عندما يبلغ عدد إشاراته الصفر، حدّث القائمة على القرص بإزالة تلك العقدة منها. وعند الاستعادة، يحرّر نظام الملفات أيّ ملف في القائمة.</p>
 <h2 id="code-inode-content-107-الشيفرة-محتوى-العقدة"><bdi>Code: Inode content </bdi>(10.7 الشيفرة: محتوى العقدة)</h2>
 <p><img src="/arabic-cs-library/images/xv6/fs-2-inode.webp" alt="" id="fig:inode"></p>
-<p><strong>الشكل 10.3: تمثيل ملف على القرص.</strong></p>
+<span class="content-anchor" id="Fig10.3"></span><p id="fig-10-3"><strong>الشكل 10.3: تمثيل ملف على القرص.</strong></p>
 <p>تحتوي بنية العقدة على القرص، <code>struct dinode</code>، على حجم ومصفوفة من أرقام الكتل (انظر الشكل <a href="#fig:inode">10.3</a>). وتوجد بيانات العقدة في الكتل المدرجة في مصفوفة <code>dinode</code> المسماة <code>addrs</code>. وتُدرج أوّل <code>NDIRECT</code> كتلة بيانات في أوّل <code>NDIRECT</code> مدخلات المصفوفة؛ وتُسمّى هذه الكتل <em>كتلًا مباشرة</em>. أمّا <code>NINDIRECT</code> كتلة البيانات التالية فتُدرج ليس في العقدة بل في كتلة بيانات تُسمّى <em>الكتلة غير المباشرة</em>. والمدخل الأخير في مصفوفة <code>addrs</code> يعطي عنوان الكتلة غير المباشرة. وبالتالي، يمكن تحميل أوّل 12 كيلوبايت ( <code>NDIRECT</code> <code>x</code> <code>BSIZE</code>) بايت من الملف من كتل مدرجة في العقدة، بينما لا يمكن تحميل <code>256</code> كيلوبايت ( <code>NINDIRECT</code> <code>x</code> <code>BSIZE</code>) بايت التالية إلّا بعد استشارة الكتلة غير المباشرة. وهذا تمثيل جيّد على القرص لكنّه معقّد بالنسبة إلى العملاء. وتدير الدالّة <code>bmap</code> هذا التمثيل كي لا تحتاج الإجراءات ذات المستوى الأعلى، مثل <code>readi</code> و<code>writei</code>، التي سنراها بعد قليل، إلى إدارة هذا التعقيد. وتعيد <code>bmap</code> رقم كتلة القرص الخاصّة بكتلة البيانات رقم <code>bn</code> للعقدة <code>ip</code>. فإذا لم تكن <code>ip</code> تملك مثل هذه الكتلة بعد، تخصّص <code>bmap</code> واحدةً.</p>
 <p>تبدأ الدالّة <code>bmap</code> باستبعاد الحالة السهلة: فأوّل <code>NDIRECT</code> كتلة مدرجة في العقدة ذاتها <code>(fs.c:426-434)</code>. أمّا <code>NINDIRECT</code> كتلة التالية فمدرجة في الكتلة غير المباشرة عند <code>ip-&gt;addrs[NDIRECT]</code>. وتقرأ <code>bmap</code> الكتلة غير المباشرة <code>(fs.c:445)</code> ثم تقرأ رقم كتلة من الموضع الصحيح داخل الكتلة <code>(fs.c:446)</code>. فإذا تجاوز رقم الكتلة القيمة <code>NDIRECT+NINDIRECT</code>، هلعت <code>bmap</code>؛ أمّا <code>writei</code> فتحتوي على الفحص الذي يمنع حدوث ذلك <code>(fs.c:551)</code>.</p>
 <p>تخصّص <code>bmap</code> كتلًا حسب الحاجة. والمدخل الصفري في <code>ip-&gt;addrs[]</code> أو في الكتلة غير المباشرة يشير إلى عدم تخصيص أيّ كتلة. وحين تصادف <code>bmap</code> أصفارًا، تستبدلها بأرقام كتل جديدة، مخصّصةً عند الطلب <code>(fs.c:427-428)</code> <code>(fs.c:439-440)</code>.</p>
@@ -197,13 +197,13 @@
 <li>عدّل نظام الملفات ليدعم الأنابيب المسماة.</li>
 <li>عدّل نظام الملفات ونظام الذاكرة الافتراضيّة ليدعم الملفات المُقابَلة في الذاكرة.</li>
 </ol>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/sleep/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Sleep and Wakeup (النوم والإيقاظ)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/log/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Logging (التسجيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/xv6-fs--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/sleep/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Sleep and Wakeup (النوم والإيقاظ)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/log/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Logging (التسجيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -211,8 +211,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/organizing-and-annotating-tests",
-  "title": "تنظيم الاختبارات والتعليق عليها",
+  "title": "Organizing and Annotating Tests (تنظيم الاختبارات والتعليق عليها)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي تابع تُجمع الاختبارات في مجموعة؟",
       "options": [
-        "`group`",
-        "`suite`",
+        "`describe`",
         "`context`",
-        "`describe`"
+        "`group`",
+        "`suite`"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«يمكنك تجميع مجموعة من الاختبارات في مجموعة واحدة باستخدام `describe`.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "فيمَ يفيد هذا التجميع؟",
       "options": [
-        "في تسريع التشغيل",
         "في تقليل الملفات",
+        "في توليد الأنواع",
         "في تجاوز مجموعة أو عزلها",
-        "في توليد الأنواع"
+        "في تسريع التشغيل"
       ],
       "answer": [
         "2"

@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/double-buffer/index",
+  "title": "Intent (المخزن المزدوج)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/double-buffer/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط المخزن المزدوج؟",
+      "options": [
+        "تأجيل العمل حتى الحاجة",
+        "تخزين الإطارات السابقة لاستعادتها لاحقًا",
+        "تقليل عدد البكسلات المرسومة في الإطار",
+        "تقسيم العمل على عدّة خيوط متوازية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تأجيل العمل: «تجنّب العمل غير الضروري بتأجيله حتى تصبح النتيجة مطلوبة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/double-buffer/index//rendering-illusion",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يصحّ رسم المشهد جزءًا بعد جزء أمام اللاعب؟",
+      "options": [
+        "لأن الشاشة لا تستطيع عرض الأجزاء المتفرّقة",
+        "لأنه ينهار وهم العالم المتّسق",
+        "لأن الرسم التدريجي يستهلك ذاكرة أكبر",
+        "لأن اللاعب يرى البكسلات غير المرسومة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "انهيار الوهم: «لو شاهد المستخدم ذلك المشهد يُرسم تدريجياً على هذا النحو، لانهار وهم العالم المتّسق»"
+    },
+    {
+      "id": "/book/game-programming-patterns/double-buffer/index//scan-rate",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي سرعة تمسح الشاشة البكسلات؟",
+      "options": [
+        "نحو ست مرات في الثانية",
+        "نحو ستّ مئة مرة في الثانية",
+        "نحو ستّين مرة في الثانية",
+        "مرة واحدة عند بدء التشغيل"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "سرعة المسح: «وهي تفعل ذلك بسرعة -- نحو ستّين مرة في الثانية»"
+    },
+    {
+      "id": "/book/game-programming-patterns/double-buffer/index//one-pixel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تفرض الشاشة العرض؟",
+      "options": [
+        "كل بكسلات الشاشة دفعة واحدة",
+        "بكسلاً واحداً في كل مرة",
+        "صفًّا كاملاً من البكسلات مرة واحدة",
+        "إطاراً كاملاً في كل مرة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "بكسل بعد بكسل: «تفرض شاشة العرض، مثل شاشة حاسوب، بكسلاً واحداً في كل مرة»"
+    }
+  ]
+}

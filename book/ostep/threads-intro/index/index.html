@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -86,7 +86,7 @@
 <p>وهكذا فحالة الخيط الواحد شبيهة جدًا بحالة العملية. فللخيط عدّاد برنامج (PC) يتتبّع من أين يجلب البرنامج تعليماته. ولكل خيط مجموعته الخاصة من الـ <strong>registers (السجلات)</strong> التي يستخدمها في الحساب؛ ومن ثمّ، إذا كان لدينا خيطان يعملان على معالج واحد، فحين ننتقل من تشغيل أحدهما (T1) إلى تشغيل الآخر (T2) يجب أن يحدث تبديل سياق. و<strong>context switch (تبديل السياق)</strong> بين الخيوط شبيه جدًا بتبديل السياق بين الـ <strong>processes (العمليات)</strong>، إذ يجب حفظ حالة سجلات T1 واستعادة حالة سجلات T2 قبل تشغيل T2. وكنا في العمليات نحفظ الحالة في كتلة تحكم بالعملية (PCB)؛ أما الآن فسنحتاج إلى كتلة تحكم بالخيط (TCB) واحدة أو أكثر لتخزين حالة كل خيط من خيوط العملية. غير أن هناك فرقًا جوهريًا واحدًا في تبديل السياق الذي نُجريه بين الخيوط مقارنةً بالعمليات: ففضاء العناوين يبقى هو نفسه (أي لا حاجة إلى تبديل جدول الصفحات الذي نستخدمه).</p>
 <p>وثمة فرق جوهري آخر بين الخيوط والعمليات يتعلق بالـ <strong>stack (المكدّس)</strong>. ففي نموذجنا البسيط لفضاء عناوين عملية كلاسيكية (يمكننا الآن أن نسمّيها عملية أحادية الخيط)، يوجد المكدّس واحد، يقيم عادةً في أسفل فضاء العناوين (الشكل 26.1، يسارًا).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-1.png" alt="الشكل 26.1"></p>
-<p><strong>الشكل 26.1:</strong> فضاءات عناوين أحادية الخيط ومتعددة الخيوط</p>
+<span class="content-anchor" id="Fig26.1"></span><p id="fig-26-1"><strong>الشكل 26.1:</strong> فضاءات عناوين أحادية الخيط ومتعددة الخيوط</p>
 <p>غير أن في العملية متعددة الخيوط يعمل كل خيط باستقلال، وله أن يستدعي بالطبع روتينات متنوعة ليؤدي العمل الذي يقوم به. وبدلًا من مكدّس واحد في فضاء العناوين، سيكون لكل خيط المكدّس خاص. ولنقل إن لدينا عملية متعددة الخيوط فيها خيطان؛ ففضاء العناوين الناتج يبدو مختلفًا (الشكل 26.1، يمينًا).</p>
 <p>ترى في هذا الشكل مكدّسين منتشرين في فضاء عناوين العملية. وهكذا فإن أي متغيّرات مخصَّصة على المكدّس، أو وسائط، أو قيم عائدة، أو أشياء أخرى نضعها على المكدّس، ستوضع فيما يُسمّى أحيانًا التخزين الخاص بالخيط، أي مكدّس الخيط المعني.</p>
 <p>وربما تلاحظ أيضًا كيف يفسد هذا تخطيط فضاء عناويننا الجميل. فسابقًا كان المكدّس والكومة ينموان باستقلال، ولم تكن المشكلة تظهر إلا حين تنفد المساحة في فضاء العناوين. أما هنا فلم تعد لدينا تلك الحالة الجميلة. لحسن الحظ، هذا مقبول عادةً، لأن المكدّسات ليست في العادة بحاجة إلى أن تكون كبيرة جدًا (فيما عدا البرامج التي تكثر فيها الاستدعاءات العودية).</p>
@@ -98,25 +98,25 @@
 <h2 id="262-an-example-thread-creation-مثال-إنشاء-الخيوط"><bdi>26.2 An Example: Thread Creation </bdi>(مثال: إنشاء الخيوط)</h2>
 <p>لندخل في بعض التفاصيل. لنقل إننا أردنا تشغيل برنامج ينشئ خيطين، يقوم كل منهما بعمل مستقل، وهو في هذه الحالة طباعة «A» أو «B». والـ <strong>code (الشيفرة)</strong> موضّحة في الشكل 26.2 (الصفحة 4).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-2.png" alt="الشكل 26.2"></p>
-<p><strong>الشكل 26.2:</strong> شيفرة بسيطة لإنشاء الخيوط (t0.c)</p>
+<span class="content-anchor" id="Fig26.2"></span><p id="fig-26-2"><strong>الشكل 26.2:</strong> شيفرة بسيطة لإنشاء الخيوط (t0.c)</p>
 <p>ينشئ البرنامج الرئيسي خيطين، سيشغّل كل منهما الدالة mythread()، لكن بوسيطين مختلفين (السلسلة A أو B). وحالما يُنشأ الخيط فقد يبدأ التشغيل فورًا (رهنًا بأهواء المجدول)؛ أو قد يوضع في حالة «جاهز» لا «قيد التشغيل»، فلا يعمل بعد. وبالطبع، على المعالج متعدد قد يعمل الخيطان في الوقت نفسه، لكن لا نقلق لهذا الاحتمال الآن.</p>
 <p>بعد إنشاء الخيطين (ولنسمّهما T1 وT2)، يستدعي الخيط الرئيسي pthread_join() التي تنتظر انتهاء خيط معيّن. وهو يفعل ذلك مرتين، ضامنًا بذلك أن T1 وT2 سيعملان وينتهيان قبل أن يُسمح للخيط الرئيسي أخيرًا بالعمل من جديد؛ وحينها سيطبع «main: end» ويخرج. وإجمالًا، استُخدم ثلاثة خيوط في هذا التشغيل: الخيط الرئيسي وT1 وT2.</p>
 <p>ولنفحص ترتيب التنفيذ المحتمل لهذا البرنامج الصغير. في مخطط التنفيذ (الشكل 26.3، الصفحة 5) يزداد الزمن في اتجاه الأسفل، ويُظهر كل عمود متى يعمل خيط مختلف (الرئيسي، أو الخيط 1، أو الخيط 2).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-3.png" alt="الشكل 26.3"></p>
-<p><strong>الشكل 26.3:</strong> تتبّع الخيوط (1)</p>
+<span class="content-anchor" id="Fig26.3"></span><p id="fig-26-3"><strong>الشكل 26.3:</strong> تتبّع الخيوط (1)</p>
 <p>غير أن هذا الترتيب ليس الترتيب المحتمل الوحيد. ففي الواقع، وبالنظر إلى تسلسل من التعليمات، هناك احتمالات كثيرة، تبعًا للخيط الذي يقرّر المجدول تشغيله في نقطة معينة. فمثلًا، قد يعمل الخيط فور إنشائه، مما يؤدي إلى التنفيذ الموضّح في الشكل 26.4 (الصفحة 5).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-4.png" alt="الشكل 26.4"></p>
-<p><strong>الشكل 26.4:</strong> تتبّع الخيوط (2)</p>
+<span class="content-anchor" id="Fig26.4"></span><p id="fig-26-4"><strong>الشكل 26.4:</strong> تتبّع الخيوط (2)</p>
 <p>بل قد نرى «B» مطبوعة قبل «A»، إن قرّر المجدول مثلًا تشغيل الخيط 2 أولًا مع أن الخيط 1 أُنشئ قبله؛ فليس هناك سبب لافتراض أن الخيط الذي يُنشأ أولًا سيعمل أولًا. ويعرض الشكل 26.5 (الصفحة 6) ترتيب التنفيذ الأخير هذا، وقد أخذ الخيط 2 فرصته في التبختر قبل الخيط 1.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-5.png" alt="الشكل 26.5"></p>
-<p><strong>الشكل 26.5:</strong> تتبّع الخيوط (3)</p>
+<span class="content-anchor" id="Fig26.5"></span><p id="fig-26-5"><strong>الشكل 26.5:</strong> تتبّع الخيوط (3)</p>
 <p>وكما قد ترى، فمن طرق التفكير في إنشاء الخيوط أنها تشبه قليلًا استدعاء دالة؛ غير أن النظام، بدلًا من أن ينفّذ الدالة أولًا ثم يعود إلى المستدعي، ينشئ نقطة تنفيذ جديدة للروتين المستدعى، فتعمل باستقلال عن المستدعي، وربما قبل أن يعود الاستدعاء، وربما بعد ذلك بكثير. وما يعمل بعد ذلك يحدّده مجدول نظام التشغيل، ومع أن المجدول ينفّذ على الأرجح <strong>algorithm (الخوارزمية)</strong> معقولة، فمن الصعب معرفة ما الذي سيعمل في لحظة معينة.</p>
 <p>وكما قد تستنتج من هذا المثال أيضًا، فإن الخيوط تعقّد الحياة: فمن الصعب أصلًا معرفة ما الذي سيعمل ومتى! والحواسيب صعبة الفهم بما يكفي دون الـ <strong>concurrency (التزامن)</strong>. ومع التزامن، يصير الأمر أسوأ. أسوأ بكثير.</p>
 <h2 id="263-why-it-gets-worse-shared-data-لماذا-يزداد-الأمر-سوءا-البيانات-المتشاركة"><bdi>26.3 Why It Gets Worse: Shared Data </bdi>(لماذا يزداد الأمر سوءًا: البيانات المتشاركة)</h2>
 <p>كان مثال الخيوط البسيط الذي عرضناه مفيدًا في بيان كيف تُنشأ الخيوط وكيف تعمل بترتيبات مختلفة تبعًا لقرار المجدول. غير أنه لا يبيّن لك كيف تتفاعل الخيوط حين تصل إلى بيانات متشاركة.</p>
 <p>لنتخيّل مثالًا بسيطًا يريد فيه خيطان تحديث متغيّر عام متشارك. والشيفرة التي سندرسها في الشكل 26.6 (الصفحة 7).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-6.png" alt="الشكل 26.6"></p>
-<p><strong>الشكل 26.6:</strong> تشارك البيانات: أوه أوه (t1.c)</p>
+<span class="content-anchor" id="Fig26.6"></span><p id="fig-26-6"><strong>الشكل 26.6:</strong> تشارك البيانات: أوه أوه (t1.c)</p>
 <p>وفيما يلي ملاحظات قليلة عن الشيفرة. أولًا، وكما يقترح ستيفنز [SR05]، نغلّف روتينات إنشاء الخيوط وضمّها بحيث تخرج ببساطة عند الفشل؛ فالبرنامج بهذه البساطة يعنينا أن نلحظ وقوع خطأ ما (إن وقع)، لا أن نتصرف معه بذكاء (كأن نخرج فحسب). وهكذا فإن Pthread_create() تستدعي pthread_create() ببساطة وتتأكد أن رمز العودة صفر؛ وإن لم يكن، تطبع Pthread_create() رسالة وتخرج.</p>
 <p>وثانيًا، بدلًا من استخدام جسمين منفصلين من الشيفرة لخيطَي العمل، نستخدم قطعة شيفرة واحدة، ونمرّر للخيط وسيطًا (سلسلة في هذه الحالة) حتى يطبع كل خيط حرفًا مختلفًا قبل رسائله.</p>
 <p>وأخيرًا، والأهم، يمكننا الآن أن ننظر في ما يحاول كل عامل فعله: إضافة عدد إلى المتغيّر المتشارك counter، وفعل ذلك عشرة ملايين مرة (1e7) في حلقة. وهكذا فالناتج النهائي المطلوب هو: 20,000,000.</p>
@@ -173,7 +173,7 @@ mov %eax, 0x8049a1c
 </code></pre>
 <p>وبهذه الافتراضات، يوضّح الشكل 26.7 (الصفحة 10) ما يحدث. افترض أن counter يبدأ عند القيمة 50، وتتبّع هذا المثال لتتأكد من فهمك لما يجري.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-intro-7.png" alt="الشكل 26.7"></p>
-<p><strong>الشكل 26.7:</strong> المشكلة: عن قرب</p>
+<span class="content-anchor" id="Fig26.7"></span><p id="fig-26-7"><strong>الشكل 26.7:</strong> المشكلة: عن قرب</p>
 <p>وما بيّنّاه هنا يُسمّى حالة تسابق (أو، على نحو أدق، تسابق بيانات): فالنتائج تعتمد على توقيت تنفيذ الشيفرة. وبقليل من الحظ السيّئ (أي تبديلات السياق التي تحدث في نقاط غير مناسبة من التنفيذ) نحصل على النتيجة الخاطئة. بل قد نحصل على نتيجة مختلفة في كل مرة؛ ومن ثمّ، بدلًا من حساب حتمي أنيق (وهو ما اعتدناه من الحواسيب)، نسمّي هذه النتيجة غير محدّدة، إذ لا يُعرف ما سيكون الناتج، بل يُرجَّح أن يختلف بين تشغيل وآخر.</p>
 <p>ولأن خيوطًا متعددة تنفّذ هذه الشيفرة قد تنتج حالة تسابق، فإننا نسمّي هذه الشيفرة قسمًا حرجًا. والقسم الحرج قطعة من الشيفرة تصل إلى متغيّر متشارك (أو، بوجه أعم، إلى مورد متشارك)، ولا يجوز أن ينفّذها أكثر من خيط في الوقت نفسه.</p>
 <p>وما نريده فعلًا لهذه الشيفرة هو ما نسمّيه الاستبعاد المتبادل. فهذه الخاصية تضمن أنه إذا كان خيط ينفّذ داخل القسم الحرج، مُنع غيره من فعل ذلك.</p>
@@ -278,7 +278,7 @@ mov %eax, 0x8049a1c
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -286,8 +286,8 @@ mov %eax, 0x8049a1c
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

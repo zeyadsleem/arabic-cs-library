@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -95,7 +95,7 @@
 <tr>
 <td><strong>الدفع</strong></td>
 <td>تسليم الموارد الحرجة إلى جانب المستند عبر دفع خادم HTTP/2</td>
-<td><code>، </code>، و<code>103 Early Hints</code> عبر HTTP</td>
+<td>، ، و<code>103 Early Hints</code> عبر HTTP</td>
 </tr>
 <tr>
 <td><strong>العرض</strong></td>
@@ -105,7 +105,7 @@
 <tr>
 <td><strong>التخزين المسبق</strong></td>
 <td>استخدام عامل خدمة لملء ذاكرة المسارات المرجّحة التالية</td>
-<td>ذاكرة Workbox وقت التشغيل، ``، والجلب المسبق على مستوى الإطار (Next/Remix/SvelteKit)</td>
+<td>ذاكرة Workbox وقت التشغيل، ، والجلب المسبق على مستوى الإطار (Next/Remix/SvelteKit)</td>
 </tr>
 <tr>
 <td><strong>التحميل الكسول</strong></td>
@@ -121,7 +121,7 @@
 <p>عند نشر PRPL، كانت التوصية بدفع CSS الحرج وأجزاء JavaScript الأولية مع استجابة HTML كي لا يضطر المتصفح إلى اكتشافها وطلبها. كانت الآلية هي دفع خادم HTTP/2.</p>
 <p><strong>دفع الخادم مات عمليًا.</strong> عطّل Chrome <a href="https://developer.chrome.com/blog/removing-push">دفع خادم HTTP/2 افتراضيًا في الإصدار 106 (أواخر 2022)</a> بعد أن أظهرت سنوات من القياس أنه لم يكن ناجحًا؛ إذ استخدمه نحو 1.25% فقط من مواقع HTTP/2، وفي كثير من الحالات كررت الموارد المدفوعة بايتات كانت الذاكرة المؤقتة تحتوي عليها بالفعل. وتخلت مواصفة HTTP/3 من الدفع إلى حد كبير.</p>
 <p>ما الذي حل محل ذلك:</p>
-<p><strong>``</strong> يعلن جلبًا عالي الأولوية مباشرة في HTML. إنه الأداة الأساسية لإخبار المتصفح: «سوف تحتاج إلى هذا الخط أو السكربت أو الصورة؛ لا تنتظر حتى تحلل ما يكفي لاكتشافه».</p>
+<p>يعلن جلبًا عالي الأولوية مباشرة في HTML. إنه الأداة الأساسية لإخبار المتصفح: «سوف تحتاج إلى هذا الخط أو السكربت أو الصورة؛ لا تنتظر حتى تحلل ما يكفي لاكتشافه».</p>
 <pre><code class="language-javascript">&lt;link rel=<span class="hljs-string">&quot;preload&quot;</span> href=<span class="hljs-string">&quot;/fonts/inter.woff2&quot;</span> <span class="hljs-keyword">as</span>=<span class="hljs-string">&quot;font&quot;</span> type=<span class="hljs-string">&quot;font/woff2&quot;</span> crossorigin&gt;
 <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">&quot;modulepreload&quot;</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;/assets/app.js&quot;</span>&gt;</span>
 </span></code></pre>
@@ -134,14 +134,14 @@
 ...
 </code></pre>
 <p>على عكس دفع الخادم، تترك Early Hints المتصفح مسؤولًا: يمكنه تجاهل التلميح إذا كان المورد مخزنًا بالفعل، فلا تهدر بايتات. وهي مدعومة في Chrome وEdge وFirefox، وتتاح عبر Cloudflare وFastly وVercel.</p>
-<p><strong>تلميحات الأولوية</strong> (<code>fetchpriority=&quot;high&quot;</code>) و`` تكملان مجموعة الأدوات. استخدم preconnect مع مضيفات الأصول عبر النطاقات، واستخدم <code>fetchpriority</code> لدفع صورة LCP إلى مقدمة قائمة الانتظار.</p>
+<p><strong>تلميحات الأولوية</strong> (<code>fetchpriority=&quot;high&quot;</code>) و تكملان مجموعة الأدوات. استخدم preconnect مع مضيفات الأصول عبر النطاقات، واستخدم <code>fetchpriority</code> لدفع صورة LCP إلى مقدمة قائمة الانتظار.</p>
 <h2 id="render-optimize-for-lcp-not-interactive-العرض-تحسين-lcp-لا-التفاعلية"><bdi>Render: optimize for LCP, not “interactive” </bdi>(العرض: تحسين LCP، لا «التفاعلية»)</h2>
 <p>كان حرف «R» في PRPL يعني عرض المسار الأولي في أسرع وقت ممكن. النصيحة نفسها؛ لكن المقياس قد تغير.</p>
 <p>الأرقام المهمة حاليًا هي Core Web Vitals: <strong>LCP</strong> (Largest Contentful Paint، الهدف ≤ 2.5s)، و<strong>INP</strong> (Interaction to Next Paint، الذي <a href="https://web.dev/articles/inp">حل محل FID في مارس 2024</a>، الهدف ≤ 200ms)، و<strong>CLS</strong> (Cumulative Layout Shift، الهدف ≤ 0.1). LCP هو المقياس الأكثر تأثرًا بعمود العرض.</p>
 <p>أساليب ملموسة تحسّن LCP اليوم:</p>
 <ul>
 <li><strong>اعرض المحتوى الموجود أعلى الطية من جانب الخادم</strong> بحيث يكون عنصر LCP في HTML الأولي. تفعل أطر مثل Next.js وRemix وSvelteKit وNuxt وAstro ذلك افتراضيًا.</li>
-<li><strong>بث الاستجابة</strong> كي يبدأ المتصفح في تحليل الأصول واكتشافها قبل أن ينتهي الخادم من العرض. تجعل <code>renderToPipeableStream</code> في React 18 و`` الحدود هذا التقدم تدريجيًا: تُشحن القشرة فورًا وتصل الأجزاء الأبطأ مع حلها.</li>
+<li><strong>بث الاستجابة</strong> كي يبدأ المتصفح في تحليل الأصول واكتشافها قبل أن ينتهي الخادم من العرض. تجعل <code>renderToPipeableStream</code> في React 18 و الحدود هذا التقدم تدريجيًا: تُشحن القشرة فورًا وتصل الأجزاء الأبطأ مع حلها.</li>
 <li><strong>ضمّن CSS الحرج</strong> الخاص بأنماط أعلى الطية كي لا يتأخر أول رسم بسبب رحلة ذهاب وإياب إلى ورقة أنماط.</li>
 <li><strong>استضف الخطوط محليًا وحمّلها مسبقًا</strong> مع <code>crossorigin</code>؛ فالخطوط على الويب سبب شائع للتراجع في LCP.</li>
 <li><strong>امنح صورة LCP أولوية <code>fetchpriority=&quot;high&quot;</code></strong> وتجاوز التحميل الكسول لها.</li>
@@ -165,13 +165,13 @@
 })
 );
 </code></pre>
-<p><strong>الجلب المسبق للروابط على مستوى الإطار.</strong> جلب Next.js وRemix وSvelteKit وNuxt حزم JavaScript للروابط الموجودة في إطار العرض (أو عند التحويم) كي يبدو التنقل فوريًا. لا تحتاج عادةً إلى إعداد ذلك؛ فهو مفعّل افتراضيًا. إذا كنت تبني يدويًا، فإن `` هي الأولية منخفضة المستوى.</p>
+<p><strong>الجلب المسبق للروابط على مستوى الإطار.</strong> جلب Next.js وRemix وSvelteKit وNuxt حزم JavaScript للروابط الموجودة في إطار العرض (أو عند التحويم) كي يبدو التنقل فوريًا. لا تحتاج عادةً إلى إعداد ذلك؛ فهو مفعّل افتراضيًا. إذا كنت تبني يدويًا، فإن  هي الأولية منخفضة المستوى.</p>
 <p><strong>التخزين المؤقت على حافة CDN.</strong> الكثير مما كان يفعله إعداد هيكل التطبيق مع عامل الخدمة صار الآن مشمولًا عبر وضع ذاكرة مؤقتة على الحافة (Cloudflare أو Fastly أو Vercel أو Netlify) أمام المصدر وتخزين HTML الخاص بـ SSR طالما تسمح البيانات بذلك. أصبحت ISR (Next.js) والتخزين مع إعادة التحقق على الحافة هما البديلان الحديثان لـ«تسخين الصفحة التالية في الخلفية».</p>
 <h2 id="lazy-load-native-primitives-are-usually-enough-التحميل-الكسول-الأوليات-الأصلية-تكفي-عادة"><bdi>Lazy-load: native primitives are usually enough </bdi>(التحميل الكسول: الأوليات الأصلية تكفي عادةً)</h2>
 <p>كان التحميل الكسول أكثر الأعمدة تطلبًا للعمل عام 2016؛ إذ كان يعني تقسيم الشيفرة حسب المسار، والاستيرادات الديناميكية اليدوية، وتحميل الصور بواسطة IntersectionObserver. معظم ذلك مدمج الآن في منصة الويب.</p>
 <ul>
 <li><strong><code>import()</code> الديناميكي</strong> هو الطريقة الأصلية لتقسيم JavaScript وقت التشغيل. تحوّل أدوات التجميع كل استدعاء <code>import()</code> تلقائيًا إلى جزء منفصل.</li>
-<li><strong><code>** و**</code></strong> يؤجلان الوسائط خارج الشاشة من دون سطر واحد من JavaScript. ادمجهما مع <code>decoding=&quot;async&quot;</code> للصور.</li>
+<li>يؤجلان الوسائط خارج الشاشة من دون سطر واحد من JavaScript. ادمجهما مع <code>decoding=&quot;async&quot;</code> للصور.</li>
 <li><strong><code>content-visibility: auto</code></strong> يتيح للمتصفح تخطي التخطيط والرسم للأقسام خارج الشاشة، وهو مكسب كبير للصفحات الطويلة.</li>
 <li><strong>التقسيم على مستوى المسار</strong> هو الوضع الافتراضي في كل إطار عمل حديث؛ ونادرًا ما تحتاج إلى تهيئته.</li>
 </ul>
@@ -203,13 +203,13 @@
 <li><a href="https://developer.chrome.com/docs/workbox">Workbox</a> - Chrome Developers</li>
 <li><a href="https://web.dev/articles/apply-instant-loading-with-prpl">نمط PRPL</a> - web.dev (مؤرشف)</li>
 </ul>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vanilla/proxy-pattern"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Proxy Pattern (نمط الوسيط)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vanilla/route-based"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Route Based Splitting (التقسيم حسب المسار)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/patterns-dev-vanilla--prpl.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vanilla/proxy-pattern"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Proxy Pattern (نمط الوسيط)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vanilla/route-based"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Route Based Splitting (التقسيم حسب المسار)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -217,8 +217,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/jsx-types-reactnode-reactelement",
-  "title": "أنواع JSX: ReactNode وReactElement",
+  "title": "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode وReactElement)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الأنواع الثلاثة الأساسية التي يكمن المفتاح في فهمها؟",
       "options": [
-        "React وRedux وRouter",
-        "Props وState وContext",
         "ReactNode وReactElement وJSX.Element",
-        "Node وElement وFragment"
+        "ReactNode وReactFragment وReactPortal",
+        "ReactElement وReactComponent وJSX.Node",
+        "بينما الأنواع الثلاثة هي `Element` و`Node` و`Component`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«المفتاح يكمن في فهم ثلاثة أنواع أساسية: `ReactNode` و`ReactElement` و`JSX.»"
     },
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "أي نوع يُوصف بأنه الأوسع تسامحًا؟",
       "options": [
+        "JSX.Element",
         "ReactNode",
         "ReactElement",
-        "JSX.Element",
         "children"
       ],
       "answer": [
-        "0"
+        "1"
       ],
-      "explanation": "«- **`ReactNode`**: أي شيء يستطيع React تصييره (الأوسع تسامحًا)»"
+      "explanation": "«ReactNode: أي شيء يستطيع React تصييره (الأوسع تسامحًا)»"
     }
   ]
 }

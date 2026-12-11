@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -175,7 +175,7 @@
 <p>باختصار، قيمة OCaml إما عدد صحيح وإما مؤشر. فإذا كانت عددًا صحيحًا، فيمكنها تمثيل قيمة من النوع <code>int</code>، أو حرف، أو قيمة منطقية، أو حتى باني ثابت (constant constructor) مثل <code>[]</code> أو <code>None</code>. لاحظ أن هذا يفسّر قصر النوع <code>int</code> على 31 بت (63 بت في آلة 64 بت)، كما ذُكر سابقًا. أما إذا كانت القيمة مؤشرًا، فإنه يشير إلى <em>كتلة</em> (block) مخصَّصة في الذاكرة. وتشغل الكتلة k + 1 كلمة ذاكرة، مع k ≥ 1.</p>
 <p>وتؤدي الكلمة الأولى من الكتلة، المسماة <em>الترويسة</em> (header)، دورًا خاصًّا سنشرحه لاحقًا. وتحتوي الكلمات k التالية على قيم OCaml، ونقول إن k هو حجم الكتلة. وسنُمثّل كتلة بحجم 5 على النحو التالي:</p>
 <p>وهكذا، يُمثَّل الزوج <code>(1,2)</code> بمؤشر إلى كتلة تحتوي على قيمتين، هما القيمتان الصحيحتان 3 و5 اللتان تمثّلان على التوالي العددين الصحيحين 1 و2:</p>
-<p>وبشكل أعم، يُمثَّل الصفّ المكوَّن من n عنصرًا (n-tuple) بمؤشر إلى كتلة بحجم n. كما تُمثَّل المصفوفات والسجلات في الذاكرة بمؤشرات إلى كتل. وهكذا، فإن المصفوفة <code>[|1;2|]</code> والسجل {a=1; b=2} لهما <em>بالضبط</em> التمثيل نفسه في الذاكرة الذي للزوج <code>(1,2)</code>. وقد شرحنا سابقًا أن المرجع ليس إلا حالة خاصة من السجلات، بحقل واحد هو <code>contents</code> (انظر المعلومات الإضافية في القسم <a href="https://usr.lmf.cnrs.fr/lpo/mainch2.html#drawing-a-curve"><em>2.6</em></a> <em>تتبّع منحنى</em>). ونستنتج من ذلك أن القيمة <code>ref1</code> تُمثَّل في الذاكرة على هيئة كتلة بحجم 1، أي:</p>
+<p>وبشكل أعم، يُمثَّل الصفّ المكوَّن من n عنصرًا (n-tuple) بمؤشر إلى كتلة بحجم n. كما تُمثَّل المصفوفات والسجلات في الذاكرة بمؤشرات إلى كتل. وهكذا، فإن المصفوفة <code>[|1;2|]</code> والسجل  لهما <em>بالضبط</em> التمثيل نفسه في الذاكرة الذي للزوج <code>(1,2)</code>. وقد شرحنا سابقًا أن المرجع ليس إلا حالة خاصة من السجلات، بحقل واحد هو <code>contents</code> (انظر المعلومات الإضافية في القسم <a href="https://usr.lmf.cnrs.fr/lpo/mainch2.html#drawing-a-curve"><em>2.6</em></a> <em>تتبّع منحنى</em>). ونستنتج من ذلك أن القيمة <code>ref1</code> تُمثَّل في الذاكرة على هيئة كتلة بحجم 1، أي:</p>
 <p>وتعني صفة <code>mutable</code> للحقل <code>contents</code> أن القيمة الموجودة في هذه الكتلة، وهي هنا 3، يمكن تعديلها في مكانها. وينطبق الأمر نفسه على قيم المصفوفة.</p>
 <p>لنتأمل الآن تمثيل الأنواع الملموسة. الفكرة بسيطة: تُمثَّل البواني الثابتة أعدادًا صحيحة، بينما تُمثَّل البواني الأخرى بـ(مؤشرات إلى) كتل. خذ على سبيل المثال النوع:</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">type</span> t = <span class="hljs-type">A</span> | <span class="hljs-type">B</span> <span class="hljs-keyword">of</span> t * t | <span class="hljs-type">C</span> | <span class="hljs-type">D</span> <span class="hljs-keyword">of</span> <span class="hljs-built_in">char</span>
@@ -212,7 +212,7 @@
   - : <span class="hljs-built_in">bool</span> = <span class="hljs-literal">true</span>
   # l = l ;;
 </code></pre>
-<p>توفّر OCaml معامِلات مقارنة بنيوية أخرى: من جهة، ``, <code>=</code> من النوع <code>’a-&gt;’a-&gt;bool</code>؛ ومن جهة أخرى، علاقة ترتيب <code>Stdlib.compare</code> من النوع <code>’a-&gt;’a-&gt;int</code>، متوافقة مع المعامِلات السابقة.</p>
+<p>توفّر OCaml معامِلات مقارنة بنيوية أخرى: من جهة، , <code>=</code> من النوع <code>’a-&gt;’a-&gt;bool</code>؛ ومن جهة أخرى، علاقة ترتيب <code>Stdlib.compare</code> من النوع <code>’a-&gt;’a-&gt;int</code>، متوافقة مع المعامِلات السابقة.</p>
 <pre><code class="language-ocaml">  # <span class="hljs-type">C</span> &lt; <span class="hljs-type">A</span> <span class="hljs-number">1</span> ;;
   - : <span class="hljs-built_in">bool</span> = <span class="hljs-literal">true</span>
   # <span class="hljs-type">A</span> <span class="hljs-number">1</span> &lt; <span class="hljs-type">B</span> <span class="hljs-literal">true</span> ;;
@@ -292,7 +292,7 @@
 <h4><bdi>Informal Notions of Complexity </bdi>(مفاهيم غير صورية للتعقيد)</h4>
 <p>من المفيد قياس زمن تنفيذ برنامج لتقييم كفاءته، على سبيل المثال لمقارنته ببرنامج آخر، وكذلك لتحديد ما إذا كان يمكن استخدامه لحل مسألة معيّنة. فإذا كتبنا برنامجًا يفرز مصفوفة من n مدخلة، أمكننا قياس زمن تنفيذه لقيم صغيرة من n ثم محاولة الاستقراء إلى قيم أكبر. فإذا تمكّنّا، على سبيل المثال، من فرز n = 1000 مدخلة في جزء من مئة من الثانية، ولاحظنا أن زمن التنفيذ يتضاعف أربع مرات كلما تضاعفت n، فيمكننا أن نقدّر أننا سنحتاج إلى أكثر من ساعتين ونصف لفرز مليون مدخلة.</p>
 <p>يُعرَّف <em>تعقيد</em> برنامج، أو بشكل أعم تعقيد خوارزمية، بأنه عدد العمليات الأولية التي يجب أن ينفّذها بدلالة حجم بيانات الإدخال. وفي المثال أعلاه، يمكن التعبير عن التعقيد بدالة f للعدد n من المدخلات: f(n) هو عدد العمليات الأولية المنفَّذة لفرز n من المدخلات.</p>
-<p><strong>الشكل 3.1: زمن تنفيذ f(n) عملية، بافتراض مليار عملية في الثانية. لاحظ أن «–» تشير إلى أن الزمن أقل من ثانية واحدة، وأن «∞» تشير إلى أنه أكبر من سنة.</strong></p>
+<span class="content-anchor" id="Fig3.1"></span><span class="content-anchor" id="execution-time-of-fn-operations-assuming-a-billion-operations-per-second-note-that-indicates-that-the-time-is-less-than-one-second-and-that-it-is-greater-than-one-year"></span><p id="fig-3-1"><strong>الشكل 3.1: زمن تنفيذ f(n) عملية، بافتراض مليار عملية في الثانية. لاحظ أن «–» تشير إلى أن الزمن أقل من ثانية واحدة، وأن «∞» تشير إلى أنه أكبر من سنة.</strong></p>
 <table>
 <thead>
 <tr>
@@ -443,13 +443,13 @@
 <p><strong>3.3</strong> اكتب دالة <code>time:(unit-&gt;unit)-&gt;float</code> تقيس زمن تنفيذ الدالة المُمرَّرة كوسيط. استخدم الدالة <code>Unix.times</code> كما شُرح أعلاه.</p>
 <p><strong>3.4</strong> اكتب دالة <code>time5:(unit-&gt;unit)-&gt;float</code> تفعل ما يلي: تنفّذ الدالة المُمرَّرة كوسيط خمس مرات، مع قياس زمن التنفيذ في كل مرة؛ وتحذف أصغر القيم الناتجة وأكبرها؛ وتُرجع متوسط القيم الثلاث المتبقية.</p>
 <p><strong>3.5</strong> اكتب برنامجًا يُنتج الجدول الوارد في الشكل <a href="#execution-time-of-fn-operations-assuming-a-billion-operations-per-second-note-that-indicates-that-the-time-is-less-than-one-second-and-that-it-is-greater-than-one-year">3.1</a>.</p>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/first-steps/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>First Steps with OCaml (الخطوات الأولى)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/arrays/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Arrays (المصفوفات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/learn-ocaml-ocaml-concepts--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/first-steps/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>First Steps with OCaml (الخطوات الأولى)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/arrays/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Arrays (المصفوفات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -457,8 +457,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

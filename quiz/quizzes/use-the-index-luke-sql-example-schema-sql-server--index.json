@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sql-server/index",
-  "title": "سكربتات أمثلة SQL Server",
+  "title": "SQL Server Example Scripts (سكربتات أمثلة SQL Server)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "على أيّ إصدارٍ من SQL Server اختُبرت السكربتات؟",
       "options": [
         "2008R2",
-        "2012",
+        "2019",
         "2005",
-        "2019"
+        "2012"
       ],
       "answer": [
         "0"

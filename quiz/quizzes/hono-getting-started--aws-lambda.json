@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "كيف تُعاد البيانات الثنائية من تطبيق Hono على AWS Lambda؟",
       "options": [
-        "بتمرير الجسم كسلسلة نصية بعد ترميزه يدويًا في المعالج",
-        "بإرجاع ArrayBuffer كما هو، لأن Lambda يفكّ ترميزه بنفسه",
         "بإضافة ترويسة isBase64Encoded: true إلى الاستجابة صراحةً",
-        "بضبط Content-Type ثنائي فيُرمّز Hono الجسم base64"
+        "بضبط Content-Type ثنائي فيُرمّز Hono الجسم base64",
+        "بتمرير الجسم كسلسلة نصية بعد ترميزه يدويًا في المعالج",
+        "بإرجاع ArrayBuffer كما هو، لأن Lambda يفكّ ترميزه بنفسه"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«بمجرد تعيين النوع الثنائي إلى Content-Type الترويسة، يُرمّز Hono البيانات تلقائيًا إلى base64»، فتكفي ترويسة مثل image/png مع c.body(buffer)."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يلزم لبث استجابة من تطبيق Hono على Lambda؟",
       "options": [
-        "استدعاء awslambda.streamifyResponse داخل كل معالج بنفسك",
-        "تمرير كائن WritableStream كوسيط ثالث إلى app.fetch",
         "streamHandle بدل handle مع RESPONSE_STREAM",
-        "handle كما هو، لأن البث يعمل تلقائيًا في كل استجابات Hono"
+        "تمرير كائن WritableStream كوسيط ثالث إلى app.fetch",
+        "handle كما هو، لأن البث يعمل تلقائيًا في كل استجابات Hono",
+        "استدعاء awslambda.streamifyResponse داخل كل معالج بنفسك"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«يمكنك تحقيق استجابة البث التقليدية لـ Hono باستخدام streamHandle بدلًا من handle»، مع تغيير وضع الاستدعاء إلى RESPONSE_STREAM في رابط الدالة."
     },
@@ -41,10 +41,10 @@
       "difficulty": 3,
       "prompt": "كيف تصل إلى حدث Lambda وسياقه داخل المعالج؟",
       "options": [
-        "بتمريرهما إلى app.request كوسيطين ثالث ورابع",
+        "باستيراد الحدث مباشرة من @hono/aws-lambda داخل المعالج",
         "بربط LambdaEvent وLambdaContext ثم قراءة c.env",
         "بقراءة c.req.raw.event وc.req.raw.context من الطلب الخام",
-        "باستيراد الحدث مباشرة من @hono/aws-lambda داخل المعالج"
+        "بتمريرهما إلى app.request كوسيطين ثالث ورابع"
       ],
       "answer": [
         "1"
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما أقل إصدار Node.js يعمل عليه Hono على AWS Lambda كما تذكر الصفحة؟",
       "options": [
-        "Node.js 18 أو أحدث",
+        "لا يشترط إصدارًا محددًا من Node.js",
         "Node.js 16 أو أحدث",
         "Node.js 20 أو أحدث حصرًا",
-        "لا يشترط إصدارًا محددًا من Node.js"
+        "Node.js 18 أو أحدث"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يعمل Hono على AWS Lambda مع بيئة Node.js 18+»، وفي مثال CDK يُستخدم runtime من نوع NODEJS_22_X."
     }

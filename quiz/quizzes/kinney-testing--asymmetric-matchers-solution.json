@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/asymmetric-matchers-solution",
-  "title": "الحل",
+  "title": "Solution (الحل)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "ما المقاربة المستخدمة في الحل؟",
       "options": [
         "اللقطات",
-        "المحاكاة الكاملة",
         "المطابقات غير المتماثلة",
+        "المحاكاة الكاملة",
         "اختبارات Playwright"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«إليك طريقة واحدة لتنفيذ اختبارات لصنف `Character` لدينا»"
     },
@@ -26,9 +26,9 @@
       "prompt": "من أي ملف يُستورد الصنف Character في هذا الحل؟",
       "options": [
         "./character.js",
-        "./character.ts",
+        "character",
         "../character",
-        "character"
+        "./character.ts"
       ],
       "answer": [
         "0"

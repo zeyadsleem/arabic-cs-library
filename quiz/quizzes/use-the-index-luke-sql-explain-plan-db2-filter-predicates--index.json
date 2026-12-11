@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-db2-filter-predicates/index",
-  "title": "مُسندات الترشيح في Db2",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ قاعدة بيانات تقول في خطة التنفيذ صراحةً هل يُستخدم المُسند كشرط بدء و/أو توقف أم كمُسند ترشيح محض؟",
       "options": [
-        "Db2",
-        "MySQL",
+        "SQL Server",
         "PostgreSQL",
-        "SQL Server"
+        "MySQL",
+        "Db2"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لا تقدّم أي قاعدة بيانات أخرى معلومات أفضل عن نمط تقييم المُسندات كما تفعل Db2»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعني اختصار SARG؟",
       "options": [
-        "Sort Argument",
-        "Search ARGument",
         "Scan Argument",
-        "Shared Argument"
+        "Shared Argument",
+        "Search ARGument",
+        "Sort Argument"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«لأن SARG اختصار لعبارة Search ARGument.»"
     }

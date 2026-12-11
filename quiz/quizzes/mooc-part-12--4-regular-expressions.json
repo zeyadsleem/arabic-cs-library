@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-12/4-regular-expressions",
+  "title": "التعبيرات النمطية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-12/4-regular-expressions//regex-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التعبيرات النمطية؟",
+      "options": [
+        "وحدة تقرأ الملفات سطرًا سطرًا",
+        "دالة تحوّل النصوص إلى أعداد صحيحة",
+        "طريقة لاختيار سلاسل بنمط",
+        "طريقة لترتيب السلاسل النصية أبجديًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "اختيار بالنمط: «وهي طريقة لاختيار السلاسل النصية التي تتبع نمطًا معيّنًا والبحث عنها»"
+    },
+    {
+      "id": "/book/mooc/part-12/4-regular-expressions//re-module",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي وحدة تُستورد لاستخدام التعبيرات النمطية؟",
+      "options": [
+        "الوحدة datetime",
+        "الوحدة random",
+        "الوحدة re",
+        "الوحدة csv"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الوحدة re: «نحتاج إلى import الوحدة re لكي نستخدم التعبيرات النمطية في بايثون»"
+    },
+    {
+      "id": "/book/mooc/part-12/4-regular-expressions//findall-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُعيد الدالة findall؟",
+      "options": [
+        "أول موضع مطابق في السلسلة فقط",
+        "عدد المواضع المطابقة في السلسلة",
+        "السلسلة الهدف بعد إزالة المطابقات",
+        "قائمة بكل المواضع المطابقة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "كل المطابقات: «وتعيد الدالة findall قائمة بجميع المواضع التي تطابق النمط»"
+    },
+    {
+      "id": "/book/mooc/part-12/4-regular-expressions//search-args",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الوسيطان اللذان تأخذهما الدالة search؟",
+      "options": [
+        "الفهرس وعدد المحارف المطلوبة",
+        "سلسلة النمط والسلسلة الهدف",
+        "الوحدة والسلسلة الهدف",
+        "قائمة السلاسل وطول كل سلسلة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "نمط وهدف: «تأخذ الدالة search وسيطين من نوع سلسلة نصية: سلسلة النمط، والسلسلة الهدف التي يُبحث فيها عن النمط»"
+    }
+  ]
+}

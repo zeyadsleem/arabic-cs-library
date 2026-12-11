@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/tailwind-cva-typed-variants",
-  "title": "متغيّرات Tailwind المكتوبة (Typed) باستخدام CVA",
+  "title": "Tailwind Cva Typed Variants (متغيّرات Tailwind المكتوبة باستخدام CVA)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا اقترن Tailwind في هذه الصفحة؟",
       "options": [
+        "بينما بـ`styled-components` بدل Tailwind",
+        "بـ`tailwind-merge` وحده دون غيره",
         "بـ`class-variance-authority` (CVA)",
-        "بـstyled-components",
-        "بـSass",
-        "بـCSS Modules"
+        "بـ`clsx` وحدها دون مكتبة أخرى"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«اقترن Tailwind بـ `class-variance-authority` (CVA) لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع — لا مزيد من «حساء» الأصناف stringly-typed.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "أي دالة تُستخدم لبناء مكوّن الزرّ في الشيفرة؟",
       "options": [
         "`clsx`",
-        "`twMerge`",
         "`cva`",
-        "`styled`"
+        "`styled`",
+        "`twMerge`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«const button = cva(»"
     }

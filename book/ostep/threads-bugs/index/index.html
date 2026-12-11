@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -91,29 +91,29 @@
 <p>تركّز الدراسة على أربعة التطبيقات مفتوحة المصدر كبيرة ومهمة: MySQL (نظام شائع لإدارة قواعد البيانات)، وApache (خادم ويب معروف)، وMozilla (متصفّح الويب الشهير)، وOpenOffice (نسخة مجانية من حزمة MS Office، يستخدمها بعض الناس فعلًا). ويفحص المؤلفون في الدراسة أخطاء التزامن التي وُجدت وأُصلحت في كل من قواعد الشيفرة هذه، فيحوّلون عمل المطوّرين إلى تحليل كمّي للأخطاء؛ وفهم هذه النتائج يساعدك على فهم أنواع المشكلات التي تحدث فعلًا في قواعد الشيفرة ناضجة.</p>
 <p>ويعرض الشكل 32.1 خلاصة الأخطاء التي درسها لو وزملاؤه. وترى من الشكل أن مجموع الأخطاء 105، ومعظمها لم يكن جمودًا (74)؛ أما الـ31 الباقية فكانت أخطاء جمود. وترى كذلك عدد الأخطاء المدروسة من كل تطبيق؛ فبينما لم يكن لدى OpenOffice إلا 8 أخطاء concurrency في المجموع، كان لدى Mozilla قرابة 60.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-1.png" alt="الشكل 32.1"></p>
-<p><strong>الشكل 32.1:</strong> أخطاء في التطبيقات الحديثة</p>
+<span class="content-anchor" id="Fig32.1"></span><p id="fig-32-1"><strong>الشكل 32.1:</strong> أخطاء في التطبيقات الحديثة</p>
 <p>سنخوض الآن في هاتين الطائفتين المختلفتين من الأخطاء (غير الجمود، والجمود) خوضًا أعمق قليلًا. وفي الطائفة الأولى، أي الأخطاء غير المتصلة بالجمود، نستخدم أمثلة من الدراسة لتدفع مناقشتنا. وفي الطائفة الثانية، أي أخطاء الجمود، نناقش السلسلة الطويلة من العمل المنجز في منع الجمود أو تجنّبه أو التعامل معه.</p>
 <h2 id="322-non-deadlock-bugs-أخطاء-غير-الجمود"><bdi>32.2 Non-Deadlock Bugs </bdi>(أخطاء غير الجمود)</h2>
 <p>تشكّل الأخطاء غير المتصلة بالجمود أغلبية أخطاء التزامن، بحسب دراسة لو. لكن ما أنواع هذه الأخطاء؟ وكيف تنشأ؟ وكيف نصلحها؟ سنناقش الآن النوعين الرئيسيين من الأخطاء غير المتصلة بالجمود التي وجدها لو وزملاؤه: أخطاء انتهاك الذرّية وأخطاء انتهاك الترتيب.</p>
 <h3 id="atomicity-violation-bugs-أخطاء-انتهاك-الذرية"><bdi>Atomicity-Violation Bugs </bdi>(أخطاء انتهاك الذرّية)</h3>
 <p>يُشار إلى النوع الأول من المشكلات التي نواجهها بانتهاك الذرّية. وهذه مثال بسيط، وُجد في MySQL. وقبل قراءة الشرح، حاول أن تكتشف ما الخطأ. افعلها!</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-2.png" alt="الشكل 32.2"></p>
-<p><strong>الشكل 32.2:</strong> انتهاك الذرّية (atomicity.c)</p>
+<span class="content-anchor" id="Fig32.2"></span><p id="fig-32-2"><strong>الشكل 32.2:</strong> انتهاك الذرّية (atomicity.c)</p>
 <p>في المثال يصل خيطان مختلفان إلى الحقل proc_info في البنية thd. فالخيط الأول يفحص ما إذا كانت القيمة ليست NULL ثم يطبع قيمتها؛ والخيط الثاني يضبطها على NULL. ومن الواضح أنه إن أجرى الخيط الأول الفحص ثم قُطع قبل استدعاء fputs، فقد يعمل الخيط الثاني في ما بينهما، فيضبط المؤشّر على NULL؛ وحين يستأنف الخيط الأول عمله سينهار، لأن fputs ستصل إلى مؤشّر NULL وتقرأ منه.</p>
 <p>والتعريف الأكثر رسمية لانتهاك الذرّية، بحسب لو وزملائه، هو: «يُنتَهك التتابعية المطلوبة بين وصولات الـ <strong>memory (الذاكرة)</strong> متعددة (أي أن منطقة من الشيفرة يُقصد أن تكون ذرّية، لكن الذرّية لا تُفرض في أثناء التنفيذ).» وفي مثالنا أعلاه تحمل الشيفرة افتراضًا بذرّية (بكلمات لو) عن فحص proc_info بحثًا عن NULL وعن استخدام proc_info في النداء fputs()؛ وحين يكون الافتراض خاطئًا، لا تعمل الشيفرة كما هو مطلوب.</p>
 <p>والعثور على إصلاح لهذا النوع من المشكلات مباشر غالبًا (لكنه ليس كذلك دائمًا). فهل تستطيع التفكير في كيفية إصلاح الشيفرة أعلاه؟</p>
 <p>في هذا الحل (الشكل 32.3) نضيف ببساطة أقفالًا حول مراجع المتغيّرات المتشاركة، فنضمن أن أيًا من الخيطين حين يصل إلى الحقل proc_info يحمل قفلًا (proc_info_lock). وبطبيعة الحال، ينبغي لأي الشيفرة أخرى تصل إلى البنية أن تحصل على هذا القفل قبل ذلك.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-3.png" alt="الشكل 32.3"></p>
-<p><strong>الشكل 32.3:</strong> انتهاك الذرّية مُصلَح (atomicity_fixed.c)</p>
+<span class="content-anchor" id="Fig32.3"></span><p id="fig-32-3"><strong>الشكل 32.3:</strong> انتهاك الذرّية مُصلَح (atomicity_fixed.c)</p>
 <h3 id="order-violation-bugs-أخطاء-انتهاك-الترتيب"><bdi>Order-Violation Bugs </bdi>(أخطاء انتهاك الترتيب)</h3>
 <p>ثمة نوع شائع آخر من الأخطاء غير المتصلة بالجمود وجده لو وزملاؤه يُعرف بانتهاك الترتيب. وهذه مثال بسيط آخر؛ ومرة أخرى، انظر هل تستطيع أن تكتشف لماذا في الشيفرة أدناه خطأ.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-4.png" alt="الشكل 32.4"></p>
-<p><strong>الشكل 32.4:</strong> خطأ في الترتيب (ordering.c)</p>
+<span class="content-anchor" id="Fig32.4"></span><p id="fig-32-4"><strong>الشكل 32.4:</strong> خطأ في الترتيب (ordering.c)</p>
 <p>وكما اكتشفت على الأرجح، يبدو أن الشيفرة في الخيط 2 تفترض أن المتغيّرة mThread هُيّئت بالفعل (وأنها ليست NULL)؛ غير أنه إن عمل الخيط 2 فور إنشائه، فلن تكون قيمة mThread قد ضُبطت حين يُصل إليها داخل mMain() في الخيط 2، ويُرجَّح أن ينهار بقراءة من مؤشّر NULL. ولاحظ أننا نفترض أن قيمة mThread هي NULL في البداية؛ وإلا فقد تحدث أمور أغرب، إذ يُصل إلى مواضع الذاكرة اعتباطية عبر القراءة من المؤشّر في الخيط 2.</p>
 <p>والتعريف الأكثر رسمية لانتهاك الترتيب كما يلي: «يُقلَب الترتيب المطلوب بين (مجموعتين من) وصولات الذاكرة (أي ينبغي أن يُنفَّذ A دائمًا قبل B، لكن الترتيب لا يُفرض في أثناء التنفيذ)» [L+08].</p>
 <p>والإصلاح لهذا النوع من الأخطاء هو فرض الترتيب عمومًا. وكما نوقش سابقًا، فإن استخدام متغيّرات الشرط طريقة سهلة ومتينة لإضافة هذا النمط من المزامنة إلى قواعد الشيفرة الحديثة. وفي المثال أعلاه يمكننا إذن إعادة كتابة الشيفرة كما في الشكل 32.5.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-5.png" alt="الشكل 32.5"></p>
-<p><strong>الشكل 32.5:</strong> إصلاح انتهاك الترتيب (ordering_fixed.c)</p>
+<span class="content-anchor" id="Fig32.5"></span><p id="fig-32-5"><strong>الشكل 32.5:</strong> إصلاح انتهاك الترتيب (ordering_fixed.c)</p>
 <p>في تسلسل الشيفرة المُصلَح هذا، أضفنا متغيّرة شرط (mtCond) وقفلًا يقابلها (mtLock)، إضافةً إلى متغيّرة حالة (mtInit). فحين تعمل الشيفرة التهيئة، تضبط حالة mtInit على 1 وتشير إلى أنها فعلت ذلك. وإن كان الخيط 2 قد عمل قبل هذه النقطة، فسينتظر هذه الإشارة وتغيّر الحالة المقابل؛ وإن عمل بعدها، فسيفحص الحالة فيرى أن التهيئة قد حدثت بالفعل (أي أن mtInit مضبوطة على 1)، ومن ثمّ يمضي كما ينبغي. ولاحظ أننا قد نستطيع استخدام mThread نفسها متغيّرة حالة، لكننا لا نفعل ذلك توخّيًا للبساطة هنا. وحين يهمّ الترتيب بين الخيوط، تستطيع متغيّرات الشرط (أو الإشارات) أن تأتي بالفرج.</p>
 <h3 id="non-deadlock-bugs-summary-أخطاء-غير-الجمود-خلاصة"><bdi>Non-Deadlock Bugs: Summary </bdi>(أخطاء غير الجمود: خلاصة)</h3>
 <p>كسر كبير (97%) من الأخطاء غير المتصلة بالجمود التي درسها لو وزملاؤه إما انتهاكات ذرّية وإما انتهاكات ترتيب. ومن ثمّ، بالتفكير الدقيق في أنماط الأخطاء هذه، يستطيع المبرمجون على الأرجح أن ينجزوا عملًا أفضل في تجنّبها. ثم إنه، مع تطوّر مزيد من أدوات فحص الشيفرة الآلية، ينبغي لها على الأرجح أن تركّز على هذين النوعين من الأخطاء، لأنهما يشكّلان كسرًا كبيرًا من الأخطاء غير المتصلة بالجمود الموجودة في النشر الفعلي.</p>
@@ -121,10 +121,10 @@
 <h2 id="323-deadlock-bugs-أخطاء-الجمود"><bdi>32.3 Deadlock Bugs </bdi>(أخطاء الجمود)</h2>
 <p>إضافةً إلى أخطاء التزامن المذكورة أعلاه، ثمة مشكلة كلاسيكية تنشأ في أنظمة متزامنة كثيرة ذات بروتوكولات قفل معقّدة تُعرف بالجمود. فالجمود يحدث، مثلًا، حين يحمل خيط (قل الخيط 1) قفلًا (L1) وينتظر آخر (L2)؛ وللأسف يكون الخيط (الخيط 2) الذي يحمل القفل L2 منتظرًا لأن يُطلق L1. وهذا مقطع الشيفرة يبيّن جمودًا محتملًا كهذا:</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-6.png" alt="الشكل 32.6"></p>
-<p><strong>الشكل 32.6:</strong> جمود بسيط (deadlock.c)</p>
+<span class="content-anchor" id="Fig32.6"></span><p id="fig-32-6"><strong>الشكل 32.6:</strong> جمود بسيط (deadlock.c)</p>
 <p>ولاحظ أن الجمود لا يحدث بالضرورة إن عملت هذه الشيفرة؛ بل قد يحدث، مثلًا، إن أمسك الخيط 1 بالقفل L1 ثم حدث تبديل سياق إلى الخيط 2. وعند هذه النقطة يمسك الخيط 2 بـ L2، ويحاول الحصول على L1. ومن ثمّ يقع جمود، لأن كل خيط ينتظر الآخر ولا يستطيع أي منهما العمل. وانظر الشكل 32.7 لتصوير بياني؛ فوجود دورة في المخطّط يدلّ على الجمود.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-bugs-7.png" alt="الشكل 32.7"></p>
-<p><strong>الشكل 32.7:</strong> مخطّط اعتماد الجمود</p>
+<span class="content-anchor" id="Fig32.7"></span><p id="fig-32-7"><strong>الشكل 32.7:</strong> مخطّط اعتماد الجمود</p>
 <p>ينبغي أن يوضّح الشكل المشكلة. فكيف ينبغي للمبرمجين كتابة الشيفرة للتعامل مع الجمود على نحو ما؟</p>
 <blockquote>
 <p><strong>The Crux: How To Deal With Deadlock (جوهر المسألة: كيف نتعامل مع الجمود)</strong></p>
@@ -344,7 +344,7 @@ CPU 2             T1         T2         T3
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -352,8 +352,8 @@ CPU 2             T1         T2         T3
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

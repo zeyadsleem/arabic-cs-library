@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -132,10 +132,10 @@
 <p>اعتمد MediaWiki في الماضي بشكل مفرط على المتغيّرات العامة، بما في ذلك الإعدادات ومعالجة السياق. وتسبّب المتغيّرات العامة في آثار أمنية خطيرة مع دالة <code>register_globals</code> في PHP (والتي لم يحتج MediaWiki إليها منذ الإصدار 1.2). كما يحدّ هذا النظام من إمكانات التجريد في الإعدادات، ويجعل تحسين عملية بدء التشغيل أصعب. وإلى ذلك، تتشارك مساحة أسماء الإعدادات مع المتغيّرات المستخدمة في التسجيل وكائن السياق، مما يوحي بتعارضات محتملة. ومن منظور المستخدم، جعلت متغيّرات الإعداد العامة MediaWiki يبدو صعب التهيئة والصيانة. وكان تطوير MediaWiki قصّة نقلٍ بطيء للسياق من المتغيّرات العامة إلى الكائنات. وتخزين سياق المعالجة في متغيّرات أعضاء الكائنات يتيح إعادة استخدام تلك الكائنات بطريقة أكثر مرونة بكثير.</p>
 <h2 id="123-database-and-text-storage-قاعدة-البيانات-وتخزين-النصوص"><bdi>12.3. Database and Text Storage </bdi>(قاعدة البيانات وتخزين النصوص)</h2>
 <p>استخدم MediaWiki خلفية قاعدة بيانات علائقية منذ برمجية المرحلة الثانية. و<strong>DBMS (نظام إدارة قواعد البيانات)</strong> الافتراضي (والأفضل دعمًا) لـ MediaWiki هو MySQL، وهو النظام الذي تستخدمه جميع مواقع ويكيميديا، لكن لأنظمة DBMS أخرى (مثل PostgreSQL وOracle وSQLite) تطبيقات مدعومة من المجتمع. ويمكن لمدير النظام اختيار DBMS أثناء تثبيت MediaWiki، كما يوفّر MediaWiki كلاً من طبقة تجريد لقاعدة البيانات وطبقة تجريد للاستعلامات تُبسّطان الوصول إلى قاعدة البيانات للمطوّرين.</p>
-<p><a href="https://aosabook.org/en/v2/static/mediawiki/database-schema.png"><img src="/arabic-cs-library/images/aosabook/v2-mediawiki-database-schema.webp" alt="" id="fig.mediawiki.schema"></a> الشكل 12.1: مخطط قاعدة البيانات</p>
+<span class="content-anchor" id="Fig12.1"></span><p id="fig-12-1"><a href="https://aosabook.org/en/v2/static/mediawiki/database-schema.png"><img src="/arabic-cs-library/images/aosabook/v2-mediawiki-database-schema.webp" alt="" id="fig.mediawiki.schema"></a> الشكل 12.1: مخطط قاعدة البيانات</p>
 <p>يحتوي التخطيط الحالي على عشرات الجداول. وكثير منها يتعلق بمحتوى الويكي (مثل <code>page</code> و<code>revision</code> و<code>category</code> و<code>recentchanges</code>). وتشمل جداول أخرى بيانات عن المستخدمين (<code>user</code> و<code>user_groups</code>)، وملفات الوسائط (<code>image</code> و<code>filearchive</code>)، والتخزين المؤقت (<code>objectcache</code> و<code>l10n_cache</code> و<code>querycache</code>)، والأدوات الداخلية (<code>job</code> لقائمة المهام)، وغيرها، كما يبيّن <a href="#fig.mediawiki.restructure">الشكل 12.2</a>. (تتوفّر <a href="https://www.mediawiki.org/wiki/Manual:Database_layout">وثائق كاملة لتخطيط قاعدة البيانات</a> في MediaWiki.) وتُستخدم الفهارس وجداول الملخّص على نطاق واسع في MediaWiki، لأن استعلامات SQL التي تفحص أعدادًا هائلة من الصفوف قد تكون باهظة الثمن، ولا سيما في مواقع ويكيميديا. وعادةً ما يُحذَّر من الاستعلامات غير المفهرَسة.</p>
 <p>مرّت قاعدة البيانات بعشرات تغييرات المخطّط عبر السنين، كان أبرزها فصل تخزين النصوص عن تتبّع التنقيحات في MediaWiki 1.5.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-mediawiki-database-restructure.webp" alt="" id="fig.mediawiki.restructure"> الشكل 12.2: جداول المحتوى الرئيسة في MediaWiki 1.4 و1.5</p>
+<span class="content-anchor" id="Fig12.2"></span><p id="fig-12-2"><img src="/arabic-cs-library/images/aosabook/v2-mediawiki-database-restructure.webp" alt="" id="fig.mediawiki.restructure"> الشكل 12.2: جداول المحتوى الرئيسة في MediaWiki 1.4 و1.5</p>
 <p>في نموذج 1.4، كان المحتوى يُخزَّن في جدولين مهمّين، <code>cur</code> (يحوي نصّ وبيانات تنقيحة الصفحة الحالية الوصفية) و<code>old</code> (يحوي التنقيحات السابقة)؛ وكانت الصفحات المحذوفة تُحفظ في <code>archive</code>. وعندما يجري تحرير، تُنسَخ التنقيحة السابقة الحالية إلى جدول <code>old</code>، ويُحفظ التحرير الجديد في <code>cur</code>. وعندما تُعاد تسمية صفحة، كان يتعيّن تحديث عنوان الصفحة في البيانات الوصفية لجميع تنقيحات <code>old</code>، وهذه عملية قد تستغرق وقتًا طويلًا. وعندما تُحذف صفحة، كان يتعيّن نسخ مدخلاتها في جدولي <code>cur</code> و<code>old</code> إلى جدول <code>archive</code> قبل حذفها؛ وهذا يعني نقل نصّ جميع التنقيحات، وقد يكون بالغ الكبر ومن ثم يستغرق وقتًا.</p>
 <p>في نموذج 1.5، فُصلت البيانات الوصفية للتنقيحات عن نصّ التنقيحات: استُبدل جدولا <code>cur</code> و<code>old</code> بالجداول <code>page</code> (البيانات الوصفية للصفحات) و<code>revision</code> (البيانات الوصفية لجميع التنقيحات، القديمة أو الحالية) و<code>text</code> (نصّ جميع التنقيحات، القديمة أو الحالية أو المحذوفة). الآن، عندما يجري تحرير، لم تعد البيانات الوصفية للتنقيحات بحاجة إلى النسخ بين الجداول: يكفي إدراج مدخل جديد وتحديث المؤشّر <code>page_latest</code>. وإلى ذلك، لم تعد البيانات الوصفية للتنقيحات تتضمّن عنوان الصفحة، بل مُعرّفها فقط: وهذا يُغني عن إعادة تسمية جميع التنقيحات عند إعادة تسمية الصفحة</p>
 <p>يخزّن جدول <code>revision</code> البيانات الوصفية لكل تنقيحة، لكن ليس نصوصها؛ بل تحتوي على مُعرّف نصّي يشير إلى جدول <code>text</code> الذي يحوي النص الفعلي. وعندما تُحذف صفحة، يبقى نصّ جميع تنقيحاتها في ذلك الجدول ولا يحتاج إلى النقل إلى جدول آخر. ويتألف جدول <code>text</code> من ربط بين مُعرّفات وكُتَل نصّية؛ ويشير حقل <code>flags</code> إلى ما إذا كانت الكتلة النصية مضغوطة بـ gzip (لتوفير المساحة) أو أنها مجرّد مؤشّر إلى تخزين نصّي خارجي. تستخدم مواقع ويكيميديا عنقود تخزين خارجي مدعومًا بـ MySQL يضمّ كُتَلًا من بضع عشرات التنقيحات. وتُخزَّن التنقيحة الأولى من الكتلة كاملة، فيما تُخزَّن التنقيحات التالية للصفحة نفسها فروقًا نسبةً إلى التنقيحة السابقة؛ ثم تُضغط الكُتَل بـ gzip. ولأن التنقيحات مجموعة لكل صفحة، فإنها تميل إلى التشابه، فيكون الفروق نسبيًا صغيرًا ويعمل gzip بجودة عالية. وتقترب نسبة الضغط المحقَّقة في مواقع ويكيميديا من 98%.</p>
@@ -247,7 +247,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -255,8 +255,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

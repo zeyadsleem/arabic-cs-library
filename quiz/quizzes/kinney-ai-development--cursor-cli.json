@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development/cursor-cli",
-  "title": "واجهة سطر أوامر Cursor",
+  "title": "Cursor Command Line Interface (واجهة سطر أوامر Cursor)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "ما الأمر الذي تستخدمه واجهة سطر أوامر Cursor؟",
       "options": [
         "`cursor-cli`",
+        "`curs`",
         "`agent`",
-        "`cc`",
-        "`curs`"
+        "`cc`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«تستخدم [واجهة سطر أوامر Cursor](https://cursor.com/docs/cli/overview) الأمر `agent`.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "كيف تُسلّم العمل إلى السحابة من الواجهة؟",
       "options": [
+        "بحذف الفرع",
         "بكتابة `--cloud`",
-        "بفتح المحرّر",
         "بسبق طلب الوكيل بـ `&`",
-        "بحذف الفرع"
+        "بفتح المحرّر"
       ],
       "answer": [
         "2"

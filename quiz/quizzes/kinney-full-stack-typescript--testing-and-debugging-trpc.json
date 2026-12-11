@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/testing-and-debugging-trpc",
-  "title": "الاختبار وتصحيح الأخطاء في tRPC",
+  "title": "Testing and Debugging with tRPC (الاختبار وتصحيح الأخطاء في tRPC)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما التابع الذي يستدعي إجراءاتك دون تشغيل خادم Express؟",
       "options": [
-        "`createServer()`",
+        "`createContext()`",
         "`initTRPC.create()`",
-        "`createCaller()`",
-        "`createContext()`"
+        "`createServer()`",
+        "`createCaller()`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«يوفّر tRPC تابعًا مفيدًا هو `createCaller()` لاستدعاء إجراءاتك مباشرةً دون تشغيل خادم Express.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "كيف تضيف تسجيل الأخطاء في tRPC؟",
       "options": [
         "بتعديل Express",
-        "بإضافة `onError` إلى وسيط tRPC",
         "بـ`console.log` في كل إجراء",
-        "بإعداد قاعدة البيانات"
+        "بإعداد قاعدة البيانات",
+        "بإضافة `onError` إلى وسيط tRPC"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«أضف `onError` إلى وسيط tRPC أو استخدم وسيطًا للتسجيل.»"
     }

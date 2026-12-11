@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/mocking-environment-variables",
-  "title": "محاكاة متغيرات البيئة (Mocking Environment Variables)",
+  "title": "Mocking Environment Variables (محاكاة متغيرات البيئة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا قد تريد التأكد منه؟",
       "options": [
-        "أن الشيفرة أسرع",
-        "أن الأنواع سليمة",
-        "أن الملفات موجودة",
-        "أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة"
+        "أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة",
+        "لا تحتاج إلى محاكاة متغيّرات البيئة لأنّها ثابتة في كلّ البيئات",
+        "أنّ متغيّرات البيئة لا تتغيّر بين بيئة التطوير والإنتاج",
+        "أنّ ملفّ الإعداد يقرأ متغيّرات البيئة قبل تشغيل الاختبارات"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«ربما تريد التأكد من أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "ما ملف الاختبار المستخدم في المثال؟",
       "options": [
         "examples/logjam/log.js",
-        "src/log.test.js",
         "examples/logjam/src/log.test.js",
+        "src/log.test.js",
         "log.test.ts"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«تأمل هذا المثال في `examples/logjam/src/log.test.js`.»"
     }

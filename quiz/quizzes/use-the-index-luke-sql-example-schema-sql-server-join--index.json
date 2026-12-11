@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sql-server-join/index",
-  "title": "سكربتات أمثلة SQL Server لـ«معامل الربط»",
+  "title": "SQL Server Scripts for “The Join Operation” (سكربتات SQL Server لـ«عملية الربط»)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يتطلب هذا القسم إضافةً إلى شيفرة `create` و`insert`؟",
       "options": [
-        "إضافة `postgis`",
+        "لا شيء",
         "الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`",
-        "مستخدمًا بصلاحيات المدير",
-        "لا شيء"
+        "مستخدمًا بصلاحيات المدير على الخادم نفسه له",
+        "إضافة `postgis`"
       ],
       "answer": [
         "1"

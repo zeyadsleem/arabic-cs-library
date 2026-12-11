@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -112,7 +112,7 @@
 <h4><bdi>Slow-Start Restart </bdi>(إعادة تشغيل البداية البطيئة) <span class="content-anchor" id="slow-start-restart"></span></h4>
 <p>إلى جانب تنظيم معدِّل الإرسال في الاتصالات الجديدة، ينفِّذ TCP أيضاً آلية إعادة تشغيل البداية البطيئة (slow-start restart، SSR)، التي تعيد ضبط نافذة الازدحام في الاتصال بعد أن يظلَّ خاملاً لفترةٍ محدَّدة من الوقت. والمنطق بسيط: فقد تتغيَّر ظروف الشبكة أثناء خمول الاتصال، ولتجنُّب الازدحام تُعاد النافذة إلى قيمةٍ افتراضية «آمنة». ومن غير المستغرب أنَّ يكون لـ SSR تأثيرٌ كبير على أداء اتصالات TCP طويلة العمر قد تظلُّ خاملة لفتراتٍ متقطِّعة — مثلاً بسبب خمول المستخدم. ونتيجةً لذلك، يُنصح عموماً بتعطيل SSR على الخادم للمساعدة في تحسين أداء اتصالات HTTP طويلة العمر. وعلى منصَّات لينكس، يمكن فحص إعداد SSR وتعطيله عبر الأوامر التالية:</p>
 <p>ولتوضيح أثر المصافحة الثلاثية ومرحلة البداية البطيئة في عملية نقل HTTP بسيطة، فلنفترض أنَّ عميلنا في نيويورك يطلب ملفاً بحجم 64 KB من الخادم في لندن عبر اتصال TCP جديد (الشكل 2-5)، وأنَّ معاملات الاتصال التالية قائمة:</p>
-<p><img src="/arabic-cs-library/images/hpbn/building-blocks-of-tcp-030c9cc04270134bf2ca3f324980d2bc.svg.svg" alt="" id="aimd-nyc-london"> الشكل 2-5. جلب ملف عبر اتصال TCP جديد <code>0 ms</code> يبدأ العميل مصافحة TCP بحزمة SYN. <code>28 ms</code> يردُّ الخادم بـ SYN-ACK ويحدِّد حجم rwnd الخاص به. <code>56 ms</code> يقرِّر العميلُ حزمةَ SYN-ACK، ويحدِّد حجم rwnd الخاص به، ويرسل فوراً طلب HTTP GET. <code>84 ms</code> يستقبل الخادم طلب HTTP. <code>124 ms</code> يُكمل الخادم توليد الاستجابة بحجم 64 KB ويرسل 10 مقاطع TCP قبل أن يتوقَّف منتظراً إقراراً (حجم cwnd الابتدائي هو 10). <code>152 ms</code> يستقبل العميل 10 مقاطع TCP ويقرِّر كلاً منها. <code>180 ms</code> يزيد الخادم قيمة cwnd لكل إقرار ويرسل 20 مقطع TCP. <code>208 ms</code> يستقبل العميل 20 مقطع TCP ويقرِّر كلاً منها. <code>236 ms</code> يزيد الخادم قيمة cwnd لكل إقرار ويرسل مقاطع TCP الـ 15 المتبقِّية. <code>264 ms</code> يستقبل العميل 15 مقطع TCP ويقرِّر كلاً منها. 264 مللي ثانية لنقل ملف بحجم 64 KB على اتصال TCP جديد ذا زمن ذهاب وإياب قدره 56 مللي ثانية بين العميل والخادم! وللمقارنة، فلنفترض الآن أنَّ العميل قادر على إعادة استخدام اتصال TCP نفسه (<a href="#aimd-nyc-london-warm">الشكل 2-6</a>) ويصدر الطلب نفسه مرَّةً أخرى. <img src="/arabic-cs-library/images/hpbn/building-blocks-of-tcp-57c4f352ad8414417d225ecb3665ad07.svg.svg" alt="" id="aimd-nyc-london-warm"> الشكل 2-6. جلب ملف عبر اتصال TCP قائم <code>0 ms</code> يرسل العميل طلب HTTP. <code>28 ms</code> يستقبل الخادم طلب HTTP. <code>68 ms</code> يُكمل الخادم توليد الاستجابة بحجم 64 KB، لكنَّ قيمة cwnd أصبحت أكبر بالفعل من الـ 45 مقطعاً المطلوبة لإرسال الملف؛ ومن ثمَّ يرسل كلَّ المقاطع دفعةً واحدة. <code>96 ms</code> يستقبل العميل المقاطع الـ 45 كلها ويقرِّر كلاً منها. الطلبُ نفسه على الاتصال نفسه، لكن من دون تكلفة المصافحة الثلاثية ولا عقوبة مرحلة البداية البطيئة، استغرق الآن 96 مللي ثانية، أي ما يمثِّل تحسُّناً بنسبة 275% في الأداء! وفي الحالتين معاً، كانت حقيقةُ أنَّ كلاً من الخادم والعميل لديه 5 Mbps من عرض النطاق الصاعد بلا أثرٍ في مرحلة بدء تشغيل اتصال TCP. وبدلاً من ذلك، كانت أحجامُ نافذة الازدحام وزمنُ الاستجابة هي العوامل المحدِّدة. وفي الواقع، ستزداد الفجوة في الأداء بين الطلب الأول والطلب الثاني المُرسَلَين على اتصالٍ قائم اتساعاً إذا زدنا زمن الذهاب والإياب؛ وكتمرين، جرِّب ذلك بعدة قيمٍ مختلفة. متى ما بنت لك حدسٌ بآليات التحكُّم في ازدحام TCP، لن تحتاج إلى تبريرٍ إضافي لعشرات التحسينات مثل رسائل الإبقاء على الحياة (keepalive) والتجزئة (pipelining) وتعدُّد الإرسال (multiplexing).</p>
+<span class="content-anchor" id="Fig2.5"></span><p id="fig-2-5"><img src="/arabic-cs-library/images/hpbn/building-blocks-of-tcp-030c9cc04270134bf2ca3f324980d2bc.svg.svg" alt="" id="aimd-nyc-london"> الشكل 2-5. جلب ملف عبر اتصال TCP جديد <code>0 ms</code> يبدأ العميل مصافحة TCP بحزمة SYN. <code>28 ms</code> يردُّ الخادم بـ SYN-ACK ويحدِّد حجم rwnd الخاص به. <code>56 ms</code> يقرِّر العميلُ حزمةَ SYN-ACK، ويحدِّد حجم rwnd الخاص به، ويرسل فوراً طلب HTTP GET. <code>84 ms</code> يستقبل الخادم طلب HTTP. <code>124 ms</code> يُكمل الخادم توليد الاستجابة بحجم 64 KB ويرسل 10 مقاطع TCP قبل أن يتوقَّف منتظراً إقراراً (حجم cwnd الابتدائي هو 10). <code>152 ms</code> يستقبل العميل 10 مقاطع TCP ويقرِّر كلاً منها. <code>180 ms</code> يزيد الخادم قيمة cwnd لكل إقرار ويرسل 20 مقطع TCP. <code>208 ms</code> يستقبل العميل 20 مقطع TCP ويقرِّر كلاً منها. <code>236 ms</code> يزيد الخادم قيمة cwnd لكل إقرار ويرسل مقاطع TCP الـ 15 المتبقِّية. <code>264 ms</code> يستقبل العميل 15 مقطع TCP ويقرِّر كلاً منها. 264 مللي ثانية لنقل ملف بحجم 64 KB على اتصال TCP جديد ذا زمن ذهاب وإياب قدره 56 مللي ثانية بين العميل والخادم! وللمقارنة، فلنفترض الآن أنَّ العميل قادر على إعادة استخدام اتصال TCP نفسه (<a href="#aimd-nyc-london-warm">الشكل 2-6</a>) ويصدر الطلب نفسه مرَّةً أخرى. <img src="/arabic-cs-library/images/hpbn/building-blocks-of-tcp-57c4f352ad8414417d225ecb3665ad07.svg.svg" alt="" id="aimd-nyc-london-warm"> الشكل 2-6. جلب ملف عبر اتصال TCP قائم <code>0 ms</code> يرسل العميل طلب HTTP. <code>28 ms</code> يستقبل الخادم طلب HTTP. <code>68 ms</code> يُكمل الخادم توليد الاستجابة بحجم 64 KB، لكنَّ قيمة cwnd أصبحت أكبر بالفعل من الـ 45 مقطعاً المطلوبة لإرسال الملف؛ ومن ثمَّ يرسل كلَّ المقاطع دفعةً واحدة. <code>96 ms</code> يستقبل العميل المقاطع الـ 45 كلها ويقرِّر كلاً منها. الطلبُ نفسه على الاتصال نفسه، لكن من دون تكلفة المصافحة الثلاثية ولا عقوبة مرحلة البداية البطيئة، استغرق الآن 96 مللي ثانية، أي ما يمثِّل تحسُّناً بنسبة 275% في الأداء! وفي الحالتين معاً، كانت حقيقةُ أنَّ كلاً من الخادم والعميل لديه 5 Mbps من عرض النطاق الصاعد بلا أثرٍ في مرحلة بدء تشغيل اتصال TCP. وبدلاً من ذلك، كانت أحجامُ نافذة الازدحام وزمنُ الاستجابة هي العوامل المحدِّدة. وفي الواقع، ستزداد الفجوة في الأداء بين الطلب الأول والطلب الثاني المُرسَلَين على اتصالٍ قائم اتساعاً إذا زدنا زمن الذهاب والإياب؛ وكتمرين، جرِّب ذلك بعدة قيمٍ مختلفة. متى ما بنت لك حدسٌ بآليات التحكُّم في ازدحام TCP، لن تحتاج إلى تبريرٍ إضافي لعشرات التحسينات مثل رسائل الإبقاء على الحياة (keepalive) والتجزئة (pipelining) وتعدُّد الإرسال (multiplexing).</p>
 <h4><bdi>Increasing TCP’s Initial Congestion Window </bdi>(زيادة نافذة الازدحام الابتدائية لـ TCP)</h4>
 <p>رفعُ حجم cwnd الابتدائي على الخادم إلى القيمة الجديدة في RFC 6928 وهي 10 مقاطع (IW10) هو إحدى أبسط الطرق لتحسين الأداء لجميع المستخدمين وجميع التطبيقات التي تعمل فوق TCP. والخبرُ الجيِّد أنَّ كثيراً من أنظمة التشغيل قد حدَّثت أنويتها (kernels) الأخيرة بالفعل لاستخدام القيمة المزدوجة — فراجع الوثائق وملاحظات الإصدار المناسبة. بالنسبة إلى لينكس، أصبحت IW10 هي القيمة الافتراضية الجديدة في جميع الأنوية التي تتجاوز 2.6.39. لكنَّ لا تتوقَّف عند ذلك: رقِّ إلى 3.2+ أيضاً للاستفادة من تحديثاتٍ مهمَّة أخرى؛ انظر التخفيض التناسبي للمعدِّل في TCP (Proportional Rate Reduction for TCP).</p>
 <h3 id="congestion-avoidance-تجنب-الازدحام"><bdi>Congestion Avoidance </bdi>(تجنُّب الازدحام)</h3>
@@ -137,13 +137,13 @@
 <p>وإزالةُ عمليات نقل البيانات غير الضرورية بالطبع هي أفضلُ تحسينٍ على الإطلاق — أي إزالةُ الموارد غير اللازمة أو ضمانُ نقلِ أقلِّ عددٍ ممكنٍ من البتات عبر تطبيقِ خوارزمية الضغط المناسبة. وبعد ذلك، فإنَّ وضعُ البتات أقربَ إلى العميل، عبر توزيع الخوادم جغرافياً حول العالم — باستخدام شبكةِ توصيلِ محتوى (CDN) مثلاً — سيساعد في تقليل زمن استجابة رحلات الذهاب والإياب على الشبكة ويحسِّن أداء TCP بشكلٍ كبير. وأخيراً، كلما كان ذلك ممكناً، ينبغي إعادةُ استخدام اتصالات TCP القائمة للحدِّ من العبء الذي تفرضه البداية البطيئة وآلياتُ الازدحام الأخرى.</p>
 <h3 id="performance-checklist-قائمة-تحقق-الأداء"><bdi>Performance Checklist </bdi>(قائمة تحقُّق الأداء)</h3>
 <p>إنَّ تحسينَ أداء TCP يعود بعوائدَ كبيرة، مهما كان نوع التطبيق، مع كل اتصالٍ جديدٍ بخوادمك. وهذه قائمةٌ قصيرةٌ لوضعها على جدول الأعمال:</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/primer-on-latency-and-bandwidth/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Primer on Latency and Bandwidth (مقدمة في زمن الانتقال وعرض النطاق)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hpbn/building-blocks-of-udp/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Building Blocks of UDP (الوحدات الأساسية لـ UDP)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/hpbn-building-blocks-of-tcp--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/primer-on-latency-and-bandwidth/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Primer on Latency and Bandwidth (مقدمة في زمن الانتقال وعرض النطاق)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hpbn/building-blocks-of-udp/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Building Blocks of UDP (الوحدات الأساسية لـ UDP)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -151,8 +151,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

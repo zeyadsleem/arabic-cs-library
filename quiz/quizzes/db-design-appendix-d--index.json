@@ -1,0 +1,103 @@
+{
+  "id": "db-design/appendix-d/index",
+  "title": "SQL Lab with Solution (الملحق D: مختبر SQL مع الحلول)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما القيمة الافتراضية التي يضبطها السكربت لحقل Country في جدول tblCustomers؟",
+      "options": [
+        "Canada",
+        "NULL",
+        "United States",
+        "United Kingdom"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "السكربت يعرّف قيدًا افتراضيًا على العمود Country بقيمة Canada، فتأخذ الصفوف هذه القيمة إن لم تُحدَّد قيمة أخرى للحقل."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قيد يضمن أن تكون الكمية في جدول tblOrderDetails أكبر من صفر؟",
+      "options": [
+        "قيد CHECK على العمود",
+        "المفتاح الأساسي المركّب",
+        "المفتاح الأجنبي إلى tblProducts",
+        "قيد UNIQUE على العمود"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجدول يعرّف قيد CHECK باسم Valid_Qty على العمود Quantity بشرط أن تكون أكبر من صفر. أما المفتاح الأساسي فيمنع التكرار، والمفتاح الأجنبي يحفظ السلامة المرجعية."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يشترط السكربت في حقل ShippedDate في جدول tblOrders؟",
+      "options": [
+        "أن يساوي تاريخ الطلب",
+        "أن يكون دائمًا NULL",
+        "أن يكون قبل تاريخ الطلب دائمًا",
+        "أن يكون أكبر من تاريخ الطلب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الجدول يعرّف قيدًا باسم valid_ShipDate يشترط أن يكون ShippedDate أكبر من OrderDate، فلا يُسجَّل شحن قبل الطلب."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قيد يجعل CompanyName فريدة في جدول tblShippers؟",
+      "options": [
+        "قيد UNIQUE على CompanyName",
+        "المفتاح الأجنبي إلى tblOrders",
+        "قيد CHECK على الاسم",
+        "المفتاح الأساسي على ShipperID"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "السكربت يضيف قيدًا باسم uc_CompanyName من نوع UNIQUE على العمود CompanyName، فلا يتكرر اسم شركة الشحن. والمفتاح الأساسي على ShipperID يضمن تفرّد المعرّف لا الاسم."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تعرض استعلامات LEFT JOIN مع شرط IS NULL على المنتجات؟",
+      "options": [
+        "الطلبات التي لا تحتوي منتجات",
+        "المنتجات التي لم تُطلب قط",
+        "العملاء الذين لم يشتروا شيئًا",
+        "الموردين الذين لا يوفّرون منتجات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الربط الأيسر يجلب كل المنتجات ثم يبقي الصفوف التي لا يقابلها صف في جدول تفاصيل الطلب، وشرط أن يكون OrderID فارغًا يحصر النتيجة في المنتجات التي لم تُطلب قط."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المفتاح الأساسي لجدول tblOrderDetails؟",
+      "options": [
+        "OrderID وProductID معًا",
+        "UnitPrice وQuantity معًا",
+        "ProductID وحده",
+        "OrderID وحده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الجدول يعرّف المفتاح الأساسي على العمودين معًا: OrderID وProductID، لأن الطلب الواحد قد يحمل منتجات عدة، والمنتج الواحد قد يظهر في طلبات عدة."
+    }
+  ]
+}

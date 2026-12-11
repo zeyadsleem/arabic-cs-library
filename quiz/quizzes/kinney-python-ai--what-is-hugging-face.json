@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/what-is-hugging-face",
-  "title": "ما هو Hugging Face؟",
+  "title": "What is Hugging Face? (ما هو Hugging Face؟)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبتين ستُستخدمان غالبًا من Hugging Face؟",
       "options": [
-        "`transformers` و`diffusers`",
+        "`gradio` و`spaces`",
         "`datasets` و`tokenizers`",
         "`accelerate` و`peft`",
-        "`gradio` و`spaces`"
+        "`transformers` و`diffusers`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«سنستخدم في الغالب مكتبتَي `transformers` و`diffusers` من Hugging Face.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بماذا تعمل منصة Hub على نحو مشابه؟",
       "options": [
-        "Docker Hub",
+        "npm للحزم البرمجية",
+        "PyPI للحزم",
         "GitHub في ما يخص أصول تعلّم الآلة",
-        "npm",
-        "PyPI"
+        "Docker Hub للحزم الجاهزة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«التي تعمل على نحو مشابه لـ GitHub في ما يخص أصول تعلّم الآلة.»"
     }

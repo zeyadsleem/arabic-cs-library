@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -177,7 +177,7 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 </code></pre>
 <p>وداخل كل عقدة فهرسة يوجد فعليًا كل ما تحتاجه من معلومات عن ملف: نوعه (ملف عادي، أو دليل، إلخ)، وحجمه، وعدد الكتل المحجوزة له، ومعلومات الحماية (مثل من يملك الملف ومن يستطيع الوصول إليه)، وبعض معلومات الوقت، ومنها متى أُنشئ الملف ومتى عُدّل ومتى أُوصل إليه آخر مرة، إضافة إلى معلومات عن موضع كتل بياناته على القرص (مثل مؤشرات من نوع ما). ونحن نسمّي كل هذه المعلومات عن الملف بيانات وصفية؛ وفي الحقيقة، كل معلومات داخل نظام الملفات ليست بيانات user خالصة تُسمّى غالبًا بهذا الاسم. ويُعرض مثال لعقدة فهرسة من ext2 [P09] في الشكل 40.1<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-implementation-1.png" alt="الشكل 40.1"></p>
-<p><strong>الشكل 40.1:</strong> العقدة الفهرسة المبسّطة في ext2</p>
+<span class="content-anchor" id="Fig40.1"></span><p id="fig-40-1"><strong>الشكل 40.1:</strong> العقدة الفهرسة المبسّطة في ext2</p>
 <p>ومن أهم القرارات في تصميم العقدة الفهرسة كيف تشير إلى موضع الكتل البياناتية. وثمة مقاربة بسيطة هي أن يكون داخل العقدة مؤشر مباشر واحد أو أكثر (عناوين القرص)؛ ويشير كل مؤشر إلى كتلة قرص واحدة تنتمي إلى الملف. لكن هذه المقاربة محدودة: فمثلًا، إن أردت ملفًا كبيرًا حقًا (أكبر من حجم الكتلة مضروبًا في عدد المؤشرات المباشرة في العقدة)، فلا حظ لك.</p>
 <h3 id="the-multi-level-index-الفهرس-متعدد-المستويات"><bdi>The Multi-Level Index </bdi>(الفهرس متعدّد المستويات)</h3>
 <p>لدعم ملفات أكبر، اضطُرّ مصمّمو نظم الملفات إلى إدخال بنى مختلفة داخل العقد الفهرسة. ومن الأفكار الشائعة أن يكون ثمة مؤشر خاص يُعرف بالمؤشر غير المباشر. فهو بدلًا من أن يشير إلى كتلة تحتوي بيانات user، يشير إلى كتلة تحتوي مزيدًا من المؤشرات، كل منها يشير إلى بيانات user. ومن ثمّ قد يكون في العقدة عدد ثابت من المؤشرات المباشرة (مثل 12)، ومؤشر غير مباشر واحد. فإن كبر الملف بما يكفي، تُحجز كتلة غير مباشرة (من منطقة كتل البيانات في القرص)، ويُضبط موضع المؤشر غير المباشر في العقدة ليشير إليها. وبافتراض كتل من 4 كيلوبايت وعناوين القرص من 4 بايت، فإن ذلك يضيف 1024 مؤشرًا آخر؛ فيستطيع الملف أن يكبر إلى (12 + 1024) · 4K أو 4144 كيلوبايت.</p>
@@ -191,7 +191,7 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 <p>وتستخدم نظم ملفات كثيرة فهرسًا متعدّد المستويات، ومنها نظم شائعة مثل Linux ext2 [P09] وext3، وWAFL من NetApp، وكذلك نظام ملفات UNIX الأصلي. أما نظم ملفات أخرى، ومنها SGI XFS وLinux ext4، فتستخدم مقاطع بدلًا من مؤشرات بسيطة؛ وانظر الاستطراد السابق لتفاصيل كيف تعمل المخططات القائمة على المقاطع (وهي شبيهة بالمقاطع في مناقشة الذاكرة الافتراضية).</p>
 <p>وقد تتساءل: لماذا نستخدم شجرة غير متوازنة كهذه؟ ولماذا لا نقاربة مختلفة؟ حسنًا، كما تبيّن، درس باحثون كثيرون نظم الملفات وكيف تُستخدم، وفي كل مرة تقريبًا يجدون «حقائق» معيّنة تصحّ على مرّ العقود. ومن هذه النتائج أن معظم الملفات صغيرة. ويعكس هذا التصميم غير المتوازن هذه الحقيقة؛ فإن كانت معظم الملفات صغيرة فعلًا، فمن المنطقي أن نحسّن من أجل هذه الحالة. ومن ثمّ، بعدد صغير من المؤشرات المباشرة (12 رقم نمطي)، تستطيع العقدة الفهرسة أن تشير مباشرة إلى 48 كيلوبايت من البيانات، محتاجة إلى كتلة غير مباشرة واحدة (أو أكثر) للملفات الأكبر. وانظر عمل أجراوال وغيره [A+07] لدراسة حديثة نسبيًا؛ والشكل 40.2 يلخّص تلك النتائج.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-implementation-2.png" alt="الشكل 40.2"></p>
-<p><strong>الشكل 40.2:</strong> خلاصة قياسات نظم الملفات</p>
+<span class="content-anchor" id="Fig40.2"></span><p id="fig-40-2"><strong>الشكل 40.2:</strong> خلاصة قياسات نظم الملفات</p>
 <p>وبالطبع، ثمة احتمالات أخرى كثيرة في فضاء تصميم العقد الفهرسة؛ فالعقدة الفهرسة في النهاية بنية بيانات فحسب، وأي بنية بيانات تخزّن المعلومات ذات الصلة وتستطيع الاستعلام عنها بفعالية كافية. ولأن برمجيات نظام الملفات قابلة للتغيير بسهولة، ينبغي أن تكون راغبًا في استكشاف تصاميم مختلفة إن تغيّرت أحمال العمل أو التقنيات.</p>
 <h2 id="404-directory-organization-تنظيم-الأدلة"><bdi>40.4 Directory Organization </bdi>(تنظيم الأدلّة)</h2>
 <p>في vsfs (كما في نظم ملفات كثيرة)، للأدلّة تنظيم بسيط؛ فالدليل يحتوي في الأساس قائمة من أزواج (اسم الإدخال، رقم العقدة الفهرسة). فلكل ملف أو دليل في دليل معيّن، ثمة سلسلة نصية ورقم في كتلة (أو كتل) بيانات الدليل. ولكل سلسلة نصية، قد يكون ثمة طول أيضًا (بافتراض أسماء متغيّرة الحجم).</p>
@@ -235,7 +235,7 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 <p>وفي وقت ما، سيُغلق الملف. والعمل هنا أقل بكثير؛ فمن الواضح أنه ينبغي تحرير واصف الملف، لكن ذلك كل ما يحتاجه نظام الملفات حقًا في الوقت الحالي. ولا يحدث أي <strong>I/O (الإدخال/الإخراج)</strong> إلى القرص.</p>
 <p>ويوجد تصوير لهذه العملية كلها في الشكل 40.3 (الصفحة 11)؛ والزمن يزيد إلى أسفل في الشكل. وفي الشكل، يسبّب الفتح قراءات عديدة تجري لإيجاد عقدة الملف الفهرسة في النهاية. وبعد ذلك، تتطلب قراءة كل كتلة أن يستشير نظام الملفات العقدة الفهرسة أولًا، ثم يقرأ الكتلة، ثم يحدّث حقل وقت الوصول الأخير في العقدة بكتابة. خذ وقتك وافهم ما يجري.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-implementation-3.png" alt="الشكل 40.3"></p>
-<p><strong>الشكل 40.3:</strong> الخطّ الزمني لقراءة ملف (الزمن يزيد إلى أسفل)</p>
+<span class="content-anchor" id="Fig40.3"></span><p id="fig-40-3"><strong>الشكل 40.3:</strong> الخطّ الزمني لقراءة ملف (الزمن يزيد إلى أسفل)</p>
 <p>ولاحظ أيضًا أن كمية الإدخال/الإخراج التي يولّدها الفتح تتناسب مع طول المسار. فلكل دليل إضافي في المسار، علينا أن نقرأ عقدته الفهرسة وبياناته. ويزيد الأمر سوءًا وجود أدلّة كبيرة؛ فهنا لا نقرأ إلا كتلة واحدة للحصول على محتويات الدليل، بينما في دليل كبير قد نضطر إلى قراءة كتل بيانات كثيرة لإيجاد الإدخال المطلوب. نعم، قد تصير الحياة سيئة إلى حد بعيد عند قراءة ملف؛ وكما ستكتشف حالًا، فإن كتابة ملف (وخصوصًا إنشاء ملف جديد) أسوأ من ذلك.</p>
 <blockquote>
 <p><strong>Aside: Reads Don't Access Allocation Structures (استطراد: القراءات لا تصل إلى بنى الحجز)</strong></p>
@@ -247,7 +247,7 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 <p>وتزداد حركة الكتابة سوءًا حين ننظر في process بسيطة وشائعة مثل إنشاء ملف. فلبناء ملف، على نظام الملفات ألّا يحجز عقدة فهرسة فحسب، بل يحجز مساحة داخل الدليل الذي يحتوي الملف الجديد. والكمية الكلية من حركة الإدخال/الإخراج للقيام بذلك عالية جدًا: قراءة واحدة لخريطة بتات العقد (لإيجاد عقدة حرة)، وكتابة واحدة لخريطة بتات العقد (لتعليمها محجوزة)، وكتابة واحدة إلى العقدة الجديدة نفسها (لتهيئتها)، وواحدة إلى بيانات الدليل (لربط الاسم عالي المستوى للملف برقم عقدته الفهرسة)، وقراءة وكتابة إلى العقدة الفهرسة للدليل لتحديثها. وإن احتاج الدليل إلى النمو لاستيعاب الإدخال الجديد، فستلزم عمليات إدخال/إخراج إضافية (إلى خريطة بتات البيانات، وإلى كتلة الدليل الجديدة). كل هذا لمجرد إنشاء ملف!</p>
 <p>ولننظر في مثال محدد، حيث يُنشأ الملف /foo/bar، وتُكتب فيه ثلاث كتل. ويُظهر الشكل 40.4 (الصفحة 13) ما يحدث في أثناء open() (الذي ينشئ الملف) وفي أثناء كل كتابة من ثلاث كتابات بحجم 4 كيلوبايت.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-implementation-4.png" alt="الشكل 40.4"></p>
-<p><strong>الشكل 40.4:</strong> الخطّ الزمني لإنشاء ملف (الزمن يزيد إلى أسفل)</p>
+<span class="content-anchor" id="Fig40.4"></span><p id="fig-40-4"><strong>الشكل 40.4:</strong> الخطّ الزمني لإنشاء ملف (الزمن يزيد إلى أسفل)</p>
 <p>وفي الشكل، تُجمَّع القراءات والكتابات إلى القرص تحت نداء النظام الذي تسبّب في حدوثها، والترتيب التقريبي الذي قد تجري فيه يسير من أعلى الشكل إلى أسفله. وتستطيع أن ترى كم من العمل يلزم لإنشاء الملف: 10 عمليات إدخال/إخراج في هذه الحالة، لاجتياز المسار ثم إنشاء الملف أخيرًا<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. وتستطيع أن ترى أيضًا أن كل كتابة تحجز تكلّف 5 عمليات إدخال/إخراج: زوج لقراءة العقدة الفهرسة وتحديثها، وزوج آخر لقراءة خريطة بتات البيانات وتحديثها، وأخيرًا كتابة البيانات نفسها. فكيف يستطيع نظام ملفات أن ينجز أيًا من هذا بكفاءة معقولة؟</p>
 <blockquote>
 <p><strong>The Crux: How To Reduce File System I/O Costs (جوهر المسألة: كيف نخفّض كلفة الإدخال/الإخراج في نظام الملفات)</strong></p>
@@ -331,7 +331,7 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -339,8 +339,8 @@ sector = ((blk * blockSize) + inodeStartAddr) / sectorSize;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kinney/figma/layers",
-  "title": "العمل مع الطبقات",
+  "title": "Working with Layers (العمل مع الطبقات)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "ما اختصار فكّ مجموعة أو إطار؟",
       "options": [
         "`Command-Shift-G` أو `Control-Shift-G`",
+        "`F`",
         "`Command-Option-G` أو `Control-Alt-G`",
-        "`Shift-S`",
-        "`F`"
+        "`Shift-S`"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما اختصار إنشاء قسم؟",
       "options": [
-        "`F`",
-        "`Shift-S`",
         "`Command-Option-G`",
-        "`Shift-G`"
+        "`Shift-G`",
+        "`Shift-S`",
+        "`F`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«لإنشاء قسم، اضغط `Shift-S` أو اختره من شريط الأدوات.»"
     }

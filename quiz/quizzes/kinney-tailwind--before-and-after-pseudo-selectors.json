@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/before-and-after-pseudo-selectors",
-  "title": "المحدِّدات الزائفة before وafter",
+  "title": "Before & After Pseudo-Selectors (المحدِّدات الزائفة before وafter)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تنسّق العناصر الزائفة في Tailwind؟",
       "options": [
+        "بتعريف قاعدة `::before` داخل `@layer components` في ملف الأنماط",
+        "باستخدام الصيغة `group-before:` على عنصر أب معلَّم بالصنف `group`",
         "بإضافة البادئة `before:` أو `after:` إلى أي أداة",
-        "بكتابة CSS منفصل",
-        "بملحق خاص",
-        "بمتغيّرات CSS"
+        "بإضافة الصنف `content-['']` وحده إلى العنصر، فتتولّى الأداة الباقي"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«أضف البادئة `before:` أو `after:` إلى أي أداة لتنسيق العناصر الزائفة:»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يضيف Tailwind افتراضيًا مع هذه الصيغ؟",
       "options": [
-        "`display: none`",
-        "`content: ''`",
         "`position: absolute`",
-        "`z-index: 1`"
+        "`z-index: 1`",
+        "`display: none`",
+        "`content: ''`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يضيف Tailwind `content: ''` افتراضيًا عند استخدام هذه الصيغ.»"
     }

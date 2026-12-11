@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch19/index",
+  "title": "19 The documentation generator (ocamldoc) (مولّد التوثيق (ocamldoc))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch19/index//doc-comment-form",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما شكل التعليقات التي يستعملها OCamldoc؟",
+      "options": [
+        "تعليقات بين (* و*) العادية",
+        "أسطر تبدأ بـ let rec",
+        "أسطر تبدأ بعلامة الخبز `",
+        "تعليقات بين (** و*)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نجمتان مزدوجتان: «التعليقات التي يستعملها OCamldoc من الشكل (**…*)»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//output-formats",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صيغ توثيق يستطيع OCamldoc إنتاجها؟",
+      "options": [
+        "HTML وPDF وMarkdown فقط",
+        "شيفرة بايتية وشيفرة أصلية",
+        "ملفات cmi وcmo وcma",
+        "HTML وLATEX وman وdot"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صيغ متعدّدة: «يستطيع OCamldoc إنتاج التوثيق بصيغ متعدّدة: HTML، وLATEX، وTeXinfo، وصفحات man في Unix، ومخطّطات التبعيات بصيغة dot»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//latex-default-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُحفظ وثيقة LATEX افتراضيًّا؟",
+      "options": [
+        "في الملف ocamldoc.out",
+        "في الملف ocamldoc.sty",
+        "في المجلد المحدَّد بالخيار -d",
+        "في الملف style.css"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ملف الخرج: «أو في الملف المحدَّد بالخيار -o»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch19/index//d-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدّد الخيار -d؟",
+      "options": [
+        "اسم ملف الخرج المفرد",
+        "ورقة الأنماط المستعملة في الصفحات",
+        "المجلد الذي تُخزَّن فيه الصفحات",
+        "صيغة التوثيق المطلوبة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "مجلد الخرج: «أو في المجلد المحدَّد بالخيار -d»"
+    }
+  ]
+}

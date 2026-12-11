@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -94,7 +94,7 @@
 <li>إلى أي حدّ تستطيع التحكّم فيه؟</li>
 </ol>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch11-1.jpg" alt="مخطط فنّي لتركيز تحسين الأداء. فيه ثلاث دوائر تدلّ على أثر الأداء والأثر التجاري والقابلية للتحكّم. والتركيز موجود في تقاطع الدوائر الثلاث"></p>
-<p><strong>الشكل 11-1. قاعدة عامّة سريعة لتحديد أين تركّز تحسينات الأداء المتعلّقة بالإدارة</strong></p>
+<span class="content-anchor" id="Fig11.1"></span><p id="fig-11-1"><strong>الشكل 11-1. قاعدة عامّة سريعة لتحديد أين تركّز تحسينات الأداء المتعلّقة بالإدارة</strong></p>
 <p>إذا لم يكن هناك أثر ملحوظ في الأداء في سيناريوك، فلا يهمّ السؤالان الثاني والثالث حقًا. وإذا كان هناك أثر مهم وحرج للأعمال لكنك لا تستطيع التحكّم فيه، فأنت في موقف صعب يتعيّن فيه أن تقرّر قبوله أو التفكير في الانتقال إلى قاعدة بيانات بديلة. وإذا اصطفّت النجوم واستطعت التحكّم في أمر له أثر مهم وحرج للأعمال، فذلك موضع ممتاز للتركيز.</p>
 <p>فمثلًا تأمّل وظيفة autovacuum في PostgreSQL. وقت كتابة هذه السطور، يُطلق autovacuum حين يُتجاوز عامل تحجيم أو حدّ معيّن. وهذا مرجّح أن يتزامن مع نشاط كثيف على الجدول، وهو على الأرجح ليس الوقت الذي تريد فيه أن تنطلق مهام إدارية خلفية. وتجويع بعض الجداول مع تكرار تفريغ أخرى شائع، وقد ينتهي المستخدمون الذين يحاولون إجبار autovacuum على الوصول إلى الجداول الجائعة بسهولة إلى دفع النظام بما يتجاوز حدّه. وما الأثر المرجّح على العمل؟ مرتفع نسبيًا في أي حالة استخدام حسّاسة للأداء على الأرجح. وإلى أي حدّ تستطيع التحكّم فيه؟ إلى حدّ جيد جدًا. فمثلًا يمكنك ضبط إعدادات autovacuum على المستويين العام ومستوى الجدول، وتطبيق استراتيجيات مثل تعزيز autovacuum بمهام تفريغ مجدولة إضافية. والخلاصة هنا أن هذه فرصة ممتازة لتحسين الأداء.</p>
 <p>ومن جهة أخرى، إذا كنت تستخدم DBaaS مدارًا مثل DynamoDB، فقد تكون العمليات الإدارية مثل تنظيف البيانات خارج نطاق رؤيتك وتحكّمك إلى حدّ كبير. ولا يضرّ بالتأكيد أن تسأل مورّدك عمّا يرغب في إفشائه بشأن أي العمليات الإدارية تُنفَّذ ومتى وكيف. وحتى لو اكتشفت أن عملية إدارية تقوّض الأداء بطريقة تهمّك، فقد لا تستطيع التحكّم فيها، لكنك على الأقل تستطيع الاستعداد لها على نحو أفضل وتشخيص ضربة الأداء حين تحدث.</p>
@@ -143,7 +143,7 @@
 <h3 id="impacts-الآثار-1"><bdi>Impacts </bdi>(الآثار)</h3>
 <p>يتفاوت أثر الضغط في الأداء تفاوتًا هائلًا من قاعدة بيانات إلى أخرى أيضًا. ومن العوامل الأساسية التي تؤثر في سرعة الضغط ما إذا كانت قاعدة البيانات تنفّذ عمليات الضغط الكبرى في كل جزء/معالج بالتوازي، أم أن الضغط مرتبط بخيط واحد. وكما يُظهر الشكل 11-2، وجدت القياسات المرجعية أن ذلك قد يعكس فرقًا يقارب 60 ضعفًا في الزمن اللازم لتنفيذ ضغط كبير لبيانات بحجم 1 تيرابايت عند عامل نسخ RF=1 على أجهزة i3.4xlarge.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch11-2.jpg" alt="رسم بياني بالأعمدة للزمن المستغرق مقابل الضغط عبر قواعد بيانات. أقل زمن مستغرق هو 36 دقيقة لـScylla 4.4.3 وأعلى زمن هو 37 ساعة و56 دقيقة لـCassandra 4.0.0"></p>
-<p><strong>الشكل 11-2. الطيف الواسع للأزمنة اللازمة لتنفيذ الضغط في قواعد بيانات متشابهة، من 36 دقيقة إلى 37 ساعة و56 دقيقة</strong></p>
+<span class="content-anchor" id="Fig11.2"></span><p id="fig-11-2"><strong>الشكل 11-2. الطيف الواسع للأزمنة اللازمة لتنفيذ الضغط في قواعد بيانات متشابهة، من 36 دقيقة إلى 37 ساعة و56 دقيقة</strong></p>
 <p>ومن العوامل الإضافية التي تؤثر في أثر الضغط:</p>
 <ul>
 <li><strong>تراكم الضغط المتخلّف</strong>: بما أن ضغط البيانات عملية تعمل دائمًا في الخلفية، فمقدار البيانات التي يجب ضغطها يُعبَّر عنه بتراكمه المتزايد. وإذا تخلّف الضغط عن الركب، فسيحاول في النهاية اللحاق به سعيًا إلى إبقاء قاعدة البيانات من نفاد الموارد وتقليل تضخيم القراءة. ويشير تراكم ضغط متزايد إلى أن العنقود غير محجّم على نحو مناسب، أو أن حالة الاستخدام المعنيّة تستخدم استراتيجية ضغط غير مناسبة، أو أن العملية تُخنَق بشدّة أكبر من اللازم في إعدادات قاعدة البيانات.</li>
@@ -160,7 +160,7 @@
 <li>بقاء بيانات مكتوب فوقها أو محذوفة أو منتهية الصلاحية على القرص، فتُبطئ مسار القراءة لديك</li>
 </ul>
 <p>وبما أن ليس الجميع يستخدم قاعدة بيانات تنفّذ الضغط، لا يغوص هذا الفصل في تفاصيل مزايا استراتيجيات محدّدة وعيوبها. ويقدّم الجدول 11-1 نظرة عامة على استراتيجية الضغط التي تعمل عمومًا على أفضل وجه مع أحمال العمل المختلفة (وقد تختلف نتائجك).</p>
-<p><strong>الجدول 11-1 مقارنة استراتيجيات الضغط</strong></p>
+<span class="content-anchor" id="Tab11"></span><p id="tab-11"><strong>الجدول 11-1 مقارنة استراتيجيات الضغط</strong></p>
 <table>
 <thead>
 <tr>
@@ -231,13 +231,13 @@
 </ul>
 <p>هذا الفصل متاح بموجب شروط رخصة Creative Commons Attribution 4.0 International (<a href="http://creativecommons.org/licenses/by/4.0/">http://​creativecommons.​org/​licenses/​by/​4.​0/​</a>)، التي تسمح بالاستخدام والمشاركة والتكييف والتوزيع وإعادة الإنتاج بأي وسيط أو صيغة، ما دمت تُنسب الأعمال إلى المؤلف أو المؤلفين الأصليين وتوفّر رابطًا إلى رخصة Creative Commons وتشير إلى ما إذا أُجريت تغييرات.</p>
 <p>أما الصور أو المواد الأخرى التابعة لأطراف ثالثة في هذا الفصل فهي مشمولة برخصة Creative Commons الخاصة بالفصل، ما لم يُشر إلى خلاف ذلك في سطر نسبة إلى المادة. وإذا لم تكن المادة مشمولة برخصة Creative Commons الخاصة بالفصل ولم يكن استخدامك المقصود مسموحًا بموجب نظام قانوني أو يتجاوز الاستخدام المسموح، فستحتاج إلى الحصول على إذن مباشر من صاحب حقوق النشر.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch10/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Monitoring (المراقبة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/appendix-a/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Appendix A: A Brief Look at Fundamental Database Design Decisions (الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/db-performance-at-scale-ch11--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch10/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Monitoring (المراقبة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/appendix-a/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Appendix A: A Brief Look at Fundamental Database Design Decisions (الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -245,8 +245,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

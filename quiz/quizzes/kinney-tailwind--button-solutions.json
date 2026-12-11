@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/button-solutions",
-  "title": "الأزرار الثانوية والخطرة",
+  "title": "Secondary and Dangerous Buttons (الأزرار الثانوية والخطرة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "إلى أي لون ينتقل خلفية الزر ذي الحدود عند التمرير؟",
       "options": [
-        "`bg-gray-50`",
-        "`bg-white`",
         "`bg-gray-300`",
+        "`bg-white`",
+        "`bg-gray-50`",
         "`bg-gray-900`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«class=\"rounded-md border border-gray-300 bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs hover:bg-gray-50»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما صنف خلفية زر الحذف؟",
       "options": [
-        "`bg-red-500`",
-        "`bg-gray-50`",
         "`bg-red-600`",
+        "`bg-gray-50`",
+        "`bg-red-500`",
         "`bg-white`"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«class=\"rounded-md bg-red-600»"
     }

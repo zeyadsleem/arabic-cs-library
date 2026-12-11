@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -181,35 +181,35 @@
 <h3 id="one-replica-is-lagging-in-acknowledging-requests-نسخة-متماثلة-متأخرة-في-الإقرار-بالطلبات"><bdi>One Replica Is Lagging in Acknowledging Requests </bdi>(نسخة متماثلة متأخّرة في الإقرار بالطلبات)</h3>
 <p>افترض أنك تنظر إلى لوحة المعلومات في الشكل 10-1 وتلاحظ أن نسخة متماثلة واحدة تستغرق وقتًا أطول بكثير من غيرها للإقرار بالطلبات. وبما أن معدّل الطلبات الواردة من التطبيق ثابت (أنت لا تخنق الطلبات)، فستبدأ النسخ الأخرى أيضًا في المعاناة بعد مدة.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-1.jpg" alt="رسم بياني للكتابات في الثانية مقابل النسخة. تتراوح الكتابات في الثانية بين 14 و23"></p>
-<p><strong>الشكل 10-1. نسخة متماثلة واحدة تستغرق وقتًا أطول بكثير من غيرها للإقرار بالطلبات</strong></p>
+<span class="content-anchor" id="Fig10.1"></span><p id="fig-10-1"><strong>الشكل 10-1. نسخة متماثلة واحدة تستغرق وقتًا أطول بكثير من غيرها للإقرار بالطلبات</strong></p>
 <p>لرؤية ما يجري هنا، لننظر إلى طوابير الكتابة في المقدّمة والخلفية. لكن أولًا: ما هو الطابور في المقدّمة والطابور في الخلفية؟ طوابير المقدّمة هي طلبات وجّهها التطبيق إلى العقدة المعنيّة لكنها لم تُقرّ بعد إلى العميل. أي أن الطلبات استُقبلت لكنها تنتظر المعالجة لأن قاعدة البيانات مشغولة حاليًا بخدمة طلبات أخرى. وطوابير الخلفية هي طلبات تطبيق أُقرّت فعلًا إلى التطبيق، لكنها ما زالت تحتاج إلى عمل إضافي في قاعدة البيانات قبل أن تُعدّ منتهية. وتأخيرات نسخ البيانات عبر العقد هي السبب المعتاد لارتفاع طوابير الخلفية. وارتفاع طوابير المقدّمة وطوابير الخلفية كلاهما يرتبط بأزمنة استجابة عالية.</p>
 <p>فما المشكلة الحقيقية هنا؟ يدلّ الشكل 10-2 على أن التطبيق يُحمّل النظام زيادة عن الحدّ. فهو يرسل طلبات أكثر مما تستطيع قاعدة البيانات التعامل معه. وبما أن زمن تشغيل مهمّة واحدة في نظام موزّع يحكمه أبطأ عقدة، فسينخفض النظام كله إلى سرعة تلك العقدة البطيئة.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-2.jpg" alt="رسم خطي للكتابات في المقدّمة لكل نسخة من 0 إلى 200 مقابل الزمن من الساعة 18:30 إلى الساعة 19:55. معظم الخطوط دون 40 كتابة لكل نسخة"></p>
-<p><strong>الشكل 10-2. الكتابات في المقدّمة لكل جزء</strong></p>
+<span class="content-anchor" id="Fig10.2"></span><p id="fig-10-2"><strong>الشكل 10-2. الكتابات في المقدّمة لكل جزء</strong></p>
 <p>ويُظهر الشكل 10-3 أن طوابير الخلفية في العقد الأخرى تبدأ في الصعود مباشرة بعد أن تغمر عقدة واحدة طلبات لا تستطيع التعامل معها. وهذا منطقي، لأن العقدة المشغولة تستغرق وقتًا أطول بوضوح للإقرار بالطلبات المرسلة إليها.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-3.jpg" alt="رسم خطي للكتابات في الخلفية لكل نسخة من 0 إلى 17.5 مقابل الزمن من الساعة 18:30 إلى الساعة 19:55. معظم الخطوط دون 15 كتابة لكل نسخة"></p>
-<p><strong>الشكل 10-3. الكتابات في الخلفية لكل جزء</strong></p>
+<span class="content-anchor" id="Fig10.3"></span><p id="fig-10-3"><strong>الشكل 10-3. الكتابات في الخلفية لكل جزء</strong></p>
 <p>وثمّة خياران لحلّ ذلك. أولًا، فكّر في تعديل التطبيق ليخنق الطلبات. وإذا لم تستطع فعل ذلك، فتوسّع في العنقود لتمنحه سعة أكثر.</p>
 <h3 id="disappointing-p99-read-latencies-أزمنة-استجابة-قراءة-p99-مخيبة"><bdi>Disappointing P99 Read Latencies </bdi>(أزمنة استجابة قراءة P99 مخيبة)</h3>
 <p>افترض أنك تنظر إلى لوحة المعلومات المعروضة في الشكل 10-4 وتلاحظ أن أزمنة استجابة القراءة تبدو مخيبة. فزمن استجابة القراءة P99 هو 40 ميلي ثانية معظم الوقت، مع طفرة تتجاوز 100 ميلي ثانية في بعض الظروف. فما الذي يجري هنا؟</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-4.jpg" alt="رسم خطي لزمن استجابة القراءة لكل نسخة من 0 إلى 120 ميلي ثانية مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. أعلى زمن استجابة هو 112 قرابة الساعة 20:48"></p>
-<p><strong>الشكل 10-4. أزمنة استجابة قراءة P99 مخيبة</strong></p>
+<span class="content-anchor" id="Fig10.4"></span><p id="fig-10-4"><strong>الشكل 10-4. أزمنة استجابة قراءة P99 مخيبة</strong></p>
 <p>لتحليل ذلك، لننظر إلى مقاييس الذاكرة المؤقتة الداخلية. يُظهر رسم «القراءات مع الإخفاقات» في الشكل 10-5 أن القراءات لا تصيب الذاكرة المؤقتة، بل تذهب كلها إلى القرص بدلًا منها. وجلب المعلومات من القرص أبطأ بمقدار رتبة حجم من جلبها من الذاكرة. وعند هذه النقطة تعرف أن شيئًا غريبًا يجري.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-5.jpg" alt="رسم خطي للقراءات مع الإخفاقات من 0 إلى 70 مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. يبدأ من 0 ثم يرتفع إلى نحو 65 ويصبح شبه مستوٍ حتى الساعة 21:05 ثم يهبط إلى 0"></p>
-<p><strong>الشكل 10-5. قراءات قاعدة البيانات مع إخفاقات في الذاكرة المؤقتة؛ القراءات تذهب إلى القرص بدلًا من الذاكرة المؤقتة</strong></p>
+<span class="content-anchor" id="Fig10.5"></span><p id="fig-10-5"><strong>الشكل 10-5. قراءات قاعدة البيانات مع إخفاقات في الذاكرة المؤقتة؛ القراءات تذهب إلى القرص بدلًا من الذاكرة المؤقتة</strong></p>
 <p>وبالمثل يُظهر الشكل 10-6 إصابات الذاكرة المؤقتة. ويمكنك أن ترى أن الذاكرة المؤقتة لا تخدم أي طلبات تقريبًا. وهذا دليل مرجّح على أن حمل العمل المعني يعتمد اعتمادًا كبيرًا على قراءة بيانات باردة (غير مخزّنة مؤقتًا).</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-6.jpg" alt="رسم خطي للقراءات دون إخفاقات من 0 إلى 500 مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. يبدأ من نحو 10 ثم يرتفع بحدّة إلى نحو 500 ثم يهبط بحدّة إلى نحو 10"></p>
-<p><strong>الشكل 10-6. قراءات قاعدة البيانات مع إصابات في الذاكرة المؤقتة</strong></p>
+<span class="content-anchor" id="Fig10.6"></span><p id="fig-10-6"><strong>الشكل 10-6. قراءات قاعدة البيانات مع إصابات في الذاكرة المؤقتة</strong></p>
 <p>وللتحقيق أكثر، انظر إلى رسم «قراءات SSTable النشطة» في الشكل 10-7. وهنا يمكنك أن ترى أن مقدار طلبات القراءة النشطة الذاهبة إلى القرص عالٍ جدًا.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-7.jpg" alt="رسم خطي لقراءات SSTable النشطة من 0 إلى 200 مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. معظم القراءات بين 30 و150"></p>
-<p><strong>الشكل 10-7. رسم قراءات SSTable النشطة يبيّن أن مقدار طلبات القراءة النشطة الذاهبة إلى القرص عالٍ جدًا</strong></p>
+<span class="content-anchor" id="Fig10.7"></span><p id="fig-10-7"><strong>الشكل 10-7. رسم قراءات SSTable النشطة يبيّن أن مقدار طلبات القراءة النشطة الذاهبة إلى القرص عالٍ جدًا</strong></p>
 <p>وفي رسم «القراءات المصطفّة» في الشكل 10-8، يمكنك أن ترى قدرًا من الاصطفاف. وهذا الاصطفاف يعني أن نظام التخزين تحته لا يستطيع مواكبة معدّل الطلبات. فالطلبات تحتاج إلى انتظار أطول قبل أن تُخدم، ويزيد زمن الاستجابة.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-8.jpg" alt="رسم خطي للقراءات المصطفّة من 0 إلى 3.5 مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. معظم القراءات بين 0 و1"></p>
-<p><strong>الشكل 10-8. رسم القراءات المصطفّة يبيّن أن عدة طلبات تصطفّ</strong></p>
+<span class="content-anchor" id="Fig10.8"></span><p id="fig-10-8"><strong>الشكل 10-8. رسم القراءات المصطفّة يبيّن أن عدة طلبات تصطفّ</strong></p>
 <p>فكيف تحلّ ذلك؟ راجع استعلاماتك وأنماط وصولك لاستخدام الذاكرة المؤقتة على نحو أكفأ. وهنا يفيد تحليل الاستعلامات. فمثلًا مع CQL، يمكنك النظر في توزيع الإدراجات والقراءات والحذف والتحديثات، وعدد الاتصالات لكل عقدة أو جزء، وعدد الصفوف التي تقرأها حاليًا. وإذا كان متاحًا، فتحقّق أيضًا مما إذا كانت استعلاماتك تتبع أفضل الممارسات ذات الصلة (في CQL قد يعني ذلك استخدام عبارات مُعدّة مسبقًا، واستعلامات واعية بالرمز المميّز، واستعلامات مرقّمة صفحات، وهكذا).</p>
 <p>واحترس أيضًا من الاستعلامات التي تتطلّب مشاركة عقد عبر مراكز بيانات قبل أن تُعدّ ناجحة. فحركة المرور بين مراكز البيانات أكثر كلفة عادةً من حيث أزمنة الاستجابة والتكلفة الفعلية. ويُظهر الشكل 10-9 مثالًا على كيفية تحديد الاستعلامات التي تعبر إلى مناطق بعيدة.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch10-9.jpg" alt="رسم بياني لاستعلامات مراكز البيانات المتقاطعة في الثانية مقابل الزمن من الساعة 20:05 إلى الساعة 21:05. يبدأ خط البيانات المتقاطعة من 0 ويرتفع بحدّة إلى نحو 32 ويستقرّ حتى الساعة 21:00 ثم يهبط بحدّة إلى 0"></p>
-<p><strong>الشكل 10-9. تتبّع حركة المرور بين مراكز البيانات، وهي أكثر كلفة عادةً من حيث أزمنة الاستجابة والتكلفة</strong></p>
+<span class="content-anchor" id="Fig10.9"></span><p id="fig-10-9"><strong>الشكل 10-9. تتبّع حركة المرور بين مراكز البيانات، وهي أكثر كلفة عادةً من حيث أزمنة الاستجابة والتكلفة</strong></p>
 <h2 id="monitoring-options-خيارات-المراقبة"><bdi>Monitoring Options </bdi>(خيارات المراقبة)</h2>
 <p>بعد أن صار لديك إمساك جيد بما تبحث عنه، كيف تجده؟ ثمّة عدد من الأدوات والتقنيات المتاحة؛ وإليك عرضًا سريعًا لمزايا الخيارات الشائعة وعيوبها.</p>
 <h3 id="the-database-vendors-monitoring-stack-حزمة-مراقبة-مورد-قاعدة-البيانات"><bdi>The Database Vendor’s Monitoring Stack </bdi>(حزمة مراقبة مورّد قاعدة البيانات)</h3>
@@ -227,13 +227,13 @@
 <p>بدأ هذا الفصل بالتوصية بجعل المراقبة عادة منتظمة كي تكون مستعدًا جيدًا لكشف المشكلات الناشئة وتشخيص المشكلة بفعالية حين يخفق شيء ما. وعرض عددًا من مؤشّرات الأداء الرئيسية التي ثبتت فائدتها في تتبّع عمليات نشر مؤسسية حرجة للأعمال. ولكل مؤشّر، شرح ما تبحث عنه وقدّم بعض النصائح لكيفية التفاعل حين تدلّ الاتجاهات على مشكلة. وقدّم الفصل بعض الإرشادات عالية المستوى لإنشاء تنبيهات مخصّصة. وأخيرًا استعرضنا سيناريوهي مراقبة نموذجيين وشاركنا رأينا في مزايا وعيوب خيارات منصّات المراقبة المختلفة. وينظر الفصل التالي (الأخير) في الآثار التي تُحدثها العمليات الإدارية الشائعة في الأداء ويقدّم بعض النصائح لكيفية تخفيفها.</p>
 <p>هذا الفصل متاح بموجب شروط رخصة Creative Commons Attribution 4.0 International (<a href="http://creativecommons.org/licenses/by/4.0/">http://​creativecommons.​org/​licenses/​by/​4.​0/​</a>)، التي تسمح بالاستخدام والمشاركة والتكييف والتوزيع وإعادة الإنتاج بأي وسيط أو صيغة، ما دمت تُنسب الأعمال إلى المؤلف أو المؤلفين الأصليين وتوفّر رابطًا إلى رخصة Creative Commons وتشير إلى ما إذا أُجريت تغييرات.</p>
 <p>أما الصور أو المواد الأخرى التابعة لأطراف ثالثة في هذا الفصل فهي مشمولة برخصة Creative Commons الخاصة بالفصل، ما لم يُشر إلى خلاف ذلك في سطر نسبة إلى المادة. وإذا لم تكن المادة مشمولة برخصة Creative Commons الخاصة بالفصل ولم يكن استخدامك المقصود مسموحًا بموجب نظام قانوني أو يتجاوز الاستخدام المسموح، فستحتاج إلى الحصول على إذن مباشر من صاحب حقوق النشر.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch09/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Benchmarking (القياس المرجعي)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/ch11/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Administration (الإدارة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/db-performance-at-scale-ch10--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch09/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Benchmarking (القياس المرجعي)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/ch11/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Administration (الإدارة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -241,8 +241,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

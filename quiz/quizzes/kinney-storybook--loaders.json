@@ -1,6 +1,6 @@
 {
   "id": "kinney/storybook/loaders",
-  "title": "استخدام المحمّلات (Loaders) لجلب البيانات",
+  "title": "Using Loaders to Fetch Data (استخدام المحمّلات لجلب البيانات)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تقدّم المحمّلات في Storybook؟",
       "options": [
-        "بديلًا عن القصص",
         "طريقة لتحميل البيانات أو تنفيذ إجراءات قبل تصيير القصة",
-        "أداة اختبار",
-        "ملحق ألوان"
+        "أداة اختبار للقصص تعمل في التكامل المستمر فقط",
+        "بديلًا كاملًا عن القصص في لوحة Storybook كلها",
+        "ملحق ألوان للوحة القصص في Storybook دون غيره"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تقدّم **loaders (المحمّلات)** (loaders) في Storybook طريقة لتحميل البيانات أو تنفيذ إجراءات *قبل* تصيير القصة بشكل غير متزامن.»"
     },
@@ -26,8 +26,8 @@
       "prompt": "أين تُعرَّف المحمّلات العالمية؟",
       "options": [
         "`.storybook/preview.ts`",
-        "`package.json`",
         "`tailwind.config.js`",
+        "`package.json`",
         "`src/colors.mdx`"
       ],
       "answer": [

@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما أشهر واجهة تعرّفها حزمة fmt؟",
       "options": [
-        "Abser في حزمة fmt",
         "Reader في حزمة fmt",
         "Writer في حزمة fmt",
-        "Stringer"
+        "Stringer",
+        "Abser في حزمة fmt"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "من أكثر الواجهات انتشارًا واجهة Stringer التي تعرّفها حزمة fmt."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما التابع الوحيد في واجهة Stringer؟",
       "options": [
-        "String() string",
         "Abs() float64",
-        "Read(p []byte)",
-        "Write(p []byte)"
+        "String() string",
+        "Write(p []byte)",
+        "Read(p []byte)"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "واجهة Stringer تعرّف تابعًا واحدًا هو String() string."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستطيع النوع الذي ينفّذ Stringer؟",
       "options": [
-        "حذف حقوله من الذاكرة",
-        "وصف نفسه بسلسلة نصية",
         "نسخ نفسه إلى ملف",
-        "تحويل نفسه إلى مؤشر"
+        "تحويل نفسه إلى مؤشر",
+        "وصف نفسه بسلسلة نصية",
+        "حذف حقوله من الذاكرة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "النوع الذي ينفّذ Stringer هو نوع يمكنه وصف نفسه بسلسلة نصية."
     },
@@ -58,9 +58,9 @@
       "prompt": "من يبحث عن هذه الواجهة؟",
       "options": [
         "حزمة fmt وحدها دون سواها",
-        "حزمة main فقط دون غيرها",
+        "حزمة الاختبار وحدها دون غيرها",
         "fmt وحزم كثيرة غيرها",
-        "حزمة الاختبار وحدها دون غيرها"
+        "حزمة main فقط دون غيرها"
       ],
       "answer": [
         "2"

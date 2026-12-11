@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/route-based-network-interception",
-  "title": "اعتراض الشبكة القائم على المسارات",
+  "title": "Route-Based Network Interception (اعتراض الشبكة القائم على المسارات)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا غطّت دروس HAR؟",
       "options": [
-        "نهج الاعتراض بالمسار",
-        "نهج تعطيل الشبكة",
+        "نهج تعطيل الشبكة بالكامل في الاختبار",
         "نهج سجّل كل شيء وأعِد تشغيله إلى الأبد",
-        "نهج المحاكاة اليدوية"
+        "نهج الاعتراض بالمسار في كلّ طلب",
+        "نهج المحاكاة اليدوية لكلّ واجهة"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«غطّت [دروس HAR](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) نهج «سجّل كل شيء، وأعِد تشغيله إلى الأبد» في عزل الشبكة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يأخذ `page.route`؟",
       "options": [
+        "شهادة TLS للخادم",
+        "مسار ملف على القرص",
         "نمط URL ودالة معالج",
-        "مسار ملف",
-        "رقم منفذ",
-        "شهادة"
+        "رقم منفذ الخادم"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يأخذ [`page.route`](https://playwright.dev/docs/api/class-page#page-route) نمط URL ودالة معالج.»"
     }

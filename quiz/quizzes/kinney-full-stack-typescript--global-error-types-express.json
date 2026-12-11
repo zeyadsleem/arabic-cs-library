@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/global-error-types-express",
-  "title": "أنواع الأخطاء العامة مع Express",
+  "title": "Global Error Types with Express (أنواع الأخطاء العامة مع Express)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "أين يُنصح بتعريف أنواع الأخطاء؟",
       "options": [
-        "في كل ملف مسار",
-        "في موضع مركزي",
         "في ملف الاختبار",
+        "في موضع مركزي",
+        "في كل ملف مسار",
         "في إعداد TypeScript"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ رمز وحالة يمرّرهما خطأ `NotFoundError` إلى الأصل؟",
       "options": [
-        "`ErrorCode.VALIDATION_ERROR` و400",
-        "`ErrorCode.INTERNAL` و500",
+        "لا شيء",
         "`ErrorCode.NOT_FOUND` و404",
-        "لا شيء"
+        "`ErrorCode.INTERNAL` و500",
+        "`ErrorCode.VALIDATION_ERROR` و400"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«super(message, ErrorCode.NOT_FOUND, 404»"
     }

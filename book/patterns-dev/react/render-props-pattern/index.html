@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -101,7 +101,7 @@ render={<span class="hljs-function">(<span class="hljs-params">{ coords, error, 
 </code></pre>
 <p>لا يلزم أن تسمى خاصية العرض باسم <code>render</code>. أي خاصية تكون قيمتها دالة تعيد JSX تنطبق عليها هذه القاعدة، سواء كانت <code>children</code> أو <code>renderItem</code> أو <code>renderEmpty</code> أو أي اسم آخر.</p>
 <h2 id="a-complete-example-a-reusable-form-validator-مثال-كامل-مدقق-نموذج-قابل-لإعادة-الاستخدام"><bdi>A complete example: a reusable form validator </bdi>(مثال كامل: مدقّق نموذج قابل لإعادة الاستخدام)</h2>
-<p>تخيّل مكوّنًا `` يملك القواعد وحالة (state) الحقول، لكنه يترك للصفحة المستدعية أن تقرّر شكل حقول الإدخال ورسائل الخطأ.</p>
+<p>تخيّل مكوّنًا  يملك القواعد وحالة (state) الحقول، لكنه يترك للصفحة المستدعية أن تقرّر شكل حقول الإدخال ورسائل الخطأ.</p>
 <pre><code class="language-javascript"><span class="hljs-keyword">import</span> { useState } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;react&quot;</span>;
 type <span class="hljs-title class_">Errors</span>&lt;T&gt; = <span class="hljs-title class_">Partial</span>&lt;<span class="hljs-title class_">Record</span>&lt;keyof T, string&gt;&gt;;
 type <span class="hljs-title class_">FormApi</span>&lt;T&gt; = {
@@ -200,23 +200,23 @@ renderHeader?: <span class="hljs-function">() =&gt;</span> <span class="hljs-tit
 );
 }
 </code></pre>
-<p>صمد هذا الأسلوب، الذي يعتمد على مواضع عرض صغيرة ومكتوبة أنواعها جيدًا، صمودًا أفضل من أغلفة خصائص العرض الاحادية. وهو في جوهره الأسلوب الذي تعمل به `` في React Native (<code>renderItem</code> و<code>ListEmptyComponent</code> و<code>ListHeaderComponent</code>) منذ سنوات.</p>
+<p>صمد هذا الأسلوب، الذي يعتمد على مواضع عرض صغيرة ومكتوبة أنواعها جيدًا، صمودًا أفضل من أغلفة خصائص العرض الاحادية. وهو في جوهره الأسلوب الذي تعمل به  في React Native (<code>renderItem</code> و<code>ListEmptyComponent</code> و<code>ListHeaderComponent</code>) منذ سنوات.</p>
 <h2 id="where-render-props-still-shine-أين-تظل-خصائص-العرض-مفيدة"><bdi>Where render props still shine </bdi>(أين تظل خصائص العرض مفيدة)</h2>
 <p>في قاعدة شيفرة عام 2025، لم تعد خصائص العرض الأداة الافتراضية لمشاركة المنطق؛ أصبحت الخطافات (hooks) هي كذلك. لكن النمط يظل مفيدًا في بعض الحالات التي تواجه فيها الخطافات صعوبة:</p>
 <ul>
-<li><strong>المكوّنات التي تحتاج إلى امتلاك شجرة فرعية وإدراج JSX الخاص بالمستهلك فيها.</strong> فكّر في أغلفة السحب والإفلات مثل <a href="https://github.com/atlassian/react-beautiful-dnd"><code>react-beautiful-dnd</code></a>، التي تتيح لك وسيطي <code>provided</code> و<code>snapshot</code> لربطهما بـ JSX الخاص بك. يمكن للخطاف أن يوفّر لك الحالة، لكنه لا يستطيع التفاف JSX داخل حدود <code>/</code>.</li>
+<li><strong>المكوّنات التي تحتاج إلى امتلاك شجرة فرعية وإدراج JSX الخاص بالمستهلك فيها.</strong> فكّر في أغلفة السحب والإفلات مثل <a href="https://github.com/atlassian/react-beautiful-dnd"><code>react-beautiful-dnd</code></a>، التي تتيح لك وسيطي <code>provided</code> و<code>snapshot</code> لربطهما بـ JSX الخاص بك. يمكن للخطاف أن يوفّر لك الحالة، لكنه لا يستطيع التفاف JSX داخل حدود /.</li>
 <li><strong>مكتبات المكوّنات بلا واجهة.</strong> تستخدم <a href="https://github.com/downshift-js/downshift">Downshift</a> و<a href="https://react-spectrum.adobe.com/react-aria/">React Aria</a> (واجهات <code>*Builder</code> فيها) و<a href="https://tanstack.com/table">TanStack Table</a> كلها خصائص العرض أو الأبناء في صورة دوال، حتى تتمكن من توفير <em>السلوك</em> (إمكانية الوصول، ومعالجة لوحة المفاتيح، وإدارة التركيز) من دون فرض ترميز محدد.</li>
-<li><strong>عناصر الحركة الأساسية.</strong> يستخدم `` من <a href="https://www.framer.com/motion/">Framer Motion</a> و<code>Transition</code> من React Spring الأبناء في صورة دوال لتمرير القيم المستقيمة إلى JSX الخاص بك في كل إطار.</li>
+<li><strong>عناصر الحركة الأساسية.</strong> يستخدم  من <a href="https://www.framer.com/motion/">Framer Motion</a> و<code>Transition</code> من React Spring الأبناء في صورة دوال لتمرير القيم المستقيمة إلى JSX الخاص بك في كل إطار.</li>
 </ul>
 <p>القاسم المشترك: تتفوق خصائص العرض عندما يحتاج الغلاف إلى أن <em>يكون</em> جزءًا من شجرتك (لأنه يوفّر سياقًا أو مراجع أو بوابة) <em>وأيضًا</em> عندما يحتاج المستهلك إلى كتابة JSX داخله.</p>
 <h2 id="when-not-to-use-render-props-متى-لا-تستخدم-خصائص-العرض"><bdi>When NOT to use render props </bdi>(متى لا تستخدم خصائص العرض)</h2>
 <ul>
 <li><strong>لمشاركة البيانات الخالصة.</strong> إذا لم يكن وجود مكوّن غلاف إلا لاستدعاء <code>props.children(data)</code>، فسيكون الخطاف المخصص أنظف على نحو شبه دائم. فـ<code>const data = useThing()</code> أفضل من <code>{(data) =&gt; ...}</code> من حيث سهولة القراءة.</li>
-<li><strong>عندما تضطر إلى تداخل عدة منها.</strong> يصبح مكوّن <code>داخل مكوّن</code> سريعًا <a href="https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)">ألم أهرامات الاستدعاءات</a> التي صُممت الخطافات جزئيًا لحلها.</li>
+<li><strong>عندما تضطر إلى تداخل عدة منها.</strong> يصبح مكوّن  داخل مكوّن  سريعًا <a href="https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)">ألم أهرامات الاستدعاءات</a> التي صُممت الخطافات جزئيًا لحلها.</li>
 <li><strong>عندما يعرض المستهلك الشيء نفسه دائمًا.</strong> هذا هو غرض المكوّن العادي مع الخصائص. لا تكلّف خصائص العرض ثمنها إلا عندما يختلف الناتج المعروض على نحو مشروع بين مواضع الاستدعاء.</li>
 </ul>
 <h2 id="modernizing-render-props-with-hooks-تحديث-خصائص-العرض-إلى-الصيغة-الحديثة-باستخدام-الخطافات"><bdi>Modernizing render props with hooks </bdi>(تحديث خصائص العرض إلى الصيغة الحديثة باستخدام الخطافات)</h2>
-<p>شجعت معظم المكتبات التي روّجت لنمط خصائص العرض على إطلاق واجهة للخطافات إلى جانبها. ما زالت مكوّنات <code> و</code> في Apollo مصدَّرة، لكن الوثائق تبدأ الآن بـ<code>useQuery</code> و<code>useMutation</code>. واستبدل React Router مكوّن <code>بمكوّن</code> وخطافي <code>useParams</code> و<code>useLoaderData</code>. وانتقل مستخدمو Formik إلى حد كبير إلى واجهة React Hook Form التي تبدأ بالخطافات.</p>
+<p>شجعت معظم المكتبات التي روّجت لنمط خصائص العرض على إطلاق واجهة للخطافات إلى جانبها. ما زالت مكوّنات  و في Apollo مصدَّرة، لكن الوثائق تبدأ الآن بـ<code>useQuery</code> و<code>useMutation</code>. واستبدل React Router مكوّن  بمكوّن  وخطافي <code>useParams</code> و<code>useLoaderData</code>. وانتقل مستخدمو Formik إلى حد كبير إلى واجهة React Hook Form التي تبدأ بالخطافات.</p>
 <p>إليك مشكلة <code>Geolocation</code> نفسها في أعلى هذه المقالة، لكن هذه المرة في صورة خطاف مخصص:</p>
 <pre><code class="language-javascript"><span class="hljs-keyword">function</span> <span class="hljs-title function_">useGeolocation</span>(<span class="hljs-params"></span>) {
 <span class="hljs-keyword">const</span> [state, setState] = useState&lt;<span class="hljs-title class_">GeoState</span>&gt;({ <span class="hljs-attr">status</span>: <span class="hljs-string">&quot;pending&quot;</span> });
@@ -273,13 +273,13 @@ renderHeader?: <span class="hljs-function">() =&gt;</span> <span class="hljs-tit
 <li><a href="https://github.com/downshift-js/downshift">Downshift — مكتبة combobox بلا واجهة مبنية على خصائص العرض</a></li>
 <li><a href="https://react-spectrum.adobe.com/react-aria/">React Aria — عناصر وصولية تستخدم خصائص العرض للسلوك</a></li>
 </ul>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/react/react-server-components"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>React Server Components (مكوّنات React الخادمية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/react/server-side-rendering"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Server-side Rendering (العرض في جانب الخادم)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/patterns-dev-react--render-props-pattern.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/react/react-server-components"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>React Server Components (مكوّنات React الخادمية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/react/server-side-rendering"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Server-side Rendering (العرض في جانب الخادم)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -287,8 +287,8 @@ renderHeader?: <span class="hljs-function">() =&gt;</span> <span class="hljs-tit
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

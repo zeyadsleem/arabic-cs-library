@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-4/5-print-statement-formatting",
+  "title": "تنسيق أمر الطباعة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-4/5-print-statement-formatting//str-needed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا حُوِّل age بالدالة str في طريقة الدمج بالمشغّل +؟",
+      "options": [
+        "لأن المتغيّر age لم يُعرَّف قبل الطباعة",
+        "لأن العدد الصحيح يُطبع دائمًا بصيغة عشرية",
+        "لأن الدمج بالمشغّل + للنصوص فقط",
+        "لأن الأمر print يحتاج إلى سلسلة واحدة فقط"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الدمج للنصوص: «لن تعمل هذه الطريقة إذا لم يكن أيّ من الأجزاء سلسلة نصية»"
+    },
+    {
+      "id": "/book/mooc/part-4/5-print-statement-formatting//sep-empty",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل sep=\"\" في أمر الطباعة؟",
+      "options": [
+        "يحذف الوسائط الفارغة من الطباعة",
+        "يطبع كل وسيط في سطر منفصل",
+        "يضيف مسافة إضافية بين كل وسيطين",
+        "يجعل الفاصل سلسلة فارغة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فاصل فارغ: «وهو يحدّد أن فصل الوسائط الأخرى ينبغي أن يتم الآن بسلسلة نصية فارغة»"
+    },
+    {
+      "id": "/book/mooc/part-4/5-print-statement-formatting//end-argument",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحدّده الوسيط المسمّى end؟",
+      "options": [
+        "الفاصل الذي يوضع بين كل وسيطين",
+        "عدد الوسائط التي تُطبع في كل سطر",
+        "نوع البيانات الذي تُعيده الطباعة",
+        "ما يُوضع في نهاية السطر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نهاية السطر: «فالوسيط المسمّى end يحدّد ما يُوضع في نهاية السطر»"
+    },
+    {
+      "id": "/book/mooc/part-4/5-print-statement-formatting//default-space",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يضيف الأمر print بين الوسائط افتراضيًّا؟",
+      "options": [
+        "محرف مسافة بين كل وسيطين",
+        "علامة فاصلة بين كل وسيطين",
+        "محرف سطر جديد بين كل وسيطين",
+        "لا يضيف شيئًا بين الوسائط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مسافة تلقائية: «فالأمر print يضيف عادةً محرف مسافة بين كل وسيطين»"
+    }
+  ]
+}

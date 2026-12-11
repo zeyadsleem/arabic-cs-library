@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -89,14 +89,14 @@
 <p>وحين تحتاج عمليّة إلى استدعاء خدمةٍ من النواة، فإنّها تستدعي نداء نظام (system call)، أي واحدًا من النداءات في واجهة نظام التشغيل. ويدخل نداء النظام إلى النواة؛ فتنفّذ النواة الخدمة ثمّ تعود. وبذلك تتناوب العمليّة بين التنفيذ في فضاء المستخدم (user space) وفي فضاء النواة (kernel space).</p>
 <p>وكما سنفصّل في الفصول التالية، تستخدم النواة آليّات الحماية التي يوفّرها المعالج CPU<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> للتأكّد من أنّ كلّ عمليّةٍ تنفّذ في فضاء المستخدم لا تستطيع الوصول إلّا إلى ذاكرتها هي. وتنفّذ النواة بالصلاحيّات العتاديّة اللازمة لتنفيذ هذه الحمايات؛ أمّا برامج المستخدم فتنفّذ دون تلك الصلاحيّات. وحين يستدعي برنامجٌ من برامج المستخدم نداء نظام، يرفع العتاد مستوى الصلاحية ويبدأ تنفيذ دالّةٍ مُعدّةً سلفًا في النواة.</p>
 <p><img src="/arabic-cs-library/images/xv6/unix-0-os.webp" alt="" id="fig:os"></p>
-<p><strong>الشكل 1.1: نواة وعمليّتا مستخدم.</strong></p>
+<span class="content-anchor" id="Fig1.1"></span><p id="fig-1-1"><strong>الشكل 1.1: نواة وعمليّتا مستخدم.</strong></p>
 <p>ومجموعة نداءات النظام التي توفّرها النواة هي الواجهة التي تراها برامج المستخدم. وتوفّر نواة xv6 مجموعةً فرعيّةً من الخدمات ونداءات النظام التي تقدّمها نوى Unix تقليديًّا. ويعرض الشكل <a href="#fig:api">1.2</a> جميع نداءات النظام في xv6.</p>
 <p>ويستعرض باقي هذا الفصل خدمات xv6—العمليّات، والذاكرة، وواصفات الملفّات، والأنابيب، ونظام الملفّات—ويوضّحها بمقاطع شيفرةٍ ونقاشاتٍ حول كيفيّة استخدام الصدفة (shell)، وهي واجهة مستخدم سطر أوامر Unix، لها. ويُبرِز استخدام الصدفة لنداءات النظام مدى حرص تصميمها.</p>
 <p>والصدفة برنامجٌ عاديّ يقرأ الأوامر من المستخدم وينفّذها. وحقيقة أنّ الصدفة برنامجٌ من برامج المستخدم، وليست جزءًا من النواة، تُبرِز قوة واجهة نداء النظام: فلا شيء مميّز في الصدفة. ويعني ذلك أيضًا أنّ الصدفة سهلة الاستبدال؛ ونتيجةً لذلك، فإنّ أنظمة Unix الحديثة فيها تشكيلةٌ من الصدفات للاختيار من بينها، لكلٍّ منها واجهة مستخدمها وميزاتها في كتابة السكربتات. وصدفة xv6 تنفيذٌ مبسّطٌ لجوهر صدفة Bourne في Unix.</p>
 <p>ويُمكن العثور على تنفيذ صدفة xv6 في <code>user/sh.c</code>. وهو رابطٌ فائقيّ إلى الشيفرة المصدرية ذات الصلة على <a href="https://github.com/mit-pdos/xv6-riscv/">https://github.com/mit-pdos/xv6-riscv/</a>، أمّا الرقم المحدّد فيشير إلى رقم الورقة ورقم السطر في <a href="https://mit-pdos.github.io/xv6-riscv-book/xv6-src-booklet.pdf">xv6-src-booklet.pdf</a>، كما في تعليق ليونز على الإصدار السادس من UNIX (<a href="https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-lions">ليونز 2000</a>). ومن الممارسات الحسنة أن تحاول قراءة الشيفرة المصدرية بنفسك أوّلًا (في بيئة التطوير المفضّلة لديك، أو على GitHub، أو في قارئ PDF) ثمّ تعود إلى هذا الكتاب. وبحلول نهاية هذا الكتاب ينبغي أن تكون قادرًا على فهم كلّ سطرٍ من شيفرة xv6 المصدرية دون الحاجة إلى الرجوع إلى هذا الكتاب.</p>
 <h2 id="processes-and-memory-11-العمليات-والذاكرة"><bdi>Processes and memory </bdi>(1.1 العمليّات والذاكرة)</h2>
 <p>تتكوّن عمليّة xv6 من ذاكرةٍ في فضاء المستخدم (تعليمات، وبيانات، ومكدّس) ومن حالةٍ مرتبطةٍ بتلك العمليّة خاصّةٌ بالنواة. وتشارك xv6 العمليّات زمنيًّا (time-share): فتبدّل وحدات المعالجة المركزيّة المتاحة شفّافةً بين مجموعة العمليّات المنتظرة للتنفيذ. وحين لا تكون عمليّةٌ في وضع التنفيذ، تحفظ xv6 مسجّلات المعالج الخاصّة بها، وتستعيدها عند تشغيلها مرّةً أخرى. وتربط النواة معرّف عمليّة، أو <code>PID</code>، بكلّ عمليّة.</p>
-<p><strong>الشكل 1.2: نداءات النظام في xv6. إن لم يُنصّ على خلاف ذلك، فتُعيد هذه النداءات 0 عند عدم وجود خطأ، و-1 عند حدوث خطأ.</strong></p>
+<span class="content-anchor" id="Fig1.2"></span><span class="content-anchor" id="fig:api"></span><p id="fig-1-2"><strong>الشكل 1.2: نداءات النظام في xv6. إن لم يُنصّ على خلاف ذلك، فتُعيد هذه النداءات 0 عند عدم وجود خطأ، و-1 عند حدوث خطأ.</strong></p>
 <table>
 <thead>
 <tr>
@@ -375,13 +375,13 @@ unlink(<span class="hljs-string">&quot;/tmp/xyz&quot;</span>);
 </li>
 </ol>
 </section>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/foreword/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Foreword and acknowledgments (تمهيد وشكر وتقدير)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/first/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Operating system organization (تنظيم نظام التشغيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/xv6-unix--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/foreword/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Foreword and acknowledgments (تمهيد وشكر وتقدير)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/first/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Operating system organization (تنظيم نظام التشغيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -389,8 +389,8 @@ unlink(<span class="hljs-string">&quot;/tmp/xyz&quot;</span>);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/prebuilt-dev-containers-in-vscode",
-  "title": "حاويات التطوير الجاهزة في Visual Studio Code",
+  "title": "Prebuilt Dev Containers in Visual Studio Code (حاويات التطوير الجاهزة في Visual Studio Code)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يوفّر Visual Studio Code والمجتمع؟",
       "options": [
-        "مشاريع كاملة",
-        "اختبارات جاهزة",
-        "خوادم",
-        "مجموعة غنية من تعريفات حاويات التطوير الجاهزة"
+        "مجموعة غنية من تعريفات حاويات التطوير الجاهزة",
+        "بينما يوفّر ملفّات Dockerfile فقط بلا أيّ إعدادات",
+        "قائمة إضافات موصى بها لكلّ لغة برمجة",
+        "قالبًا واحدًا رسميًّا لا يمكن تعديله"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«يوفّر Visual Studio Code والمجتمع مجموعة غنية من تعريفات حاويات التطوير الجاهزة.»"
     },
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "أي أمر يعرض قائمة التعريفات المعرّفة مسبقًا؟",
       "options": [
+        "بينما الأمر هو Dev Containers: Show Container Log",
+        "Dev Containers: Open Container Configuration File",
         "Dev Containers: Add Dev Container Configuration Files…",
-        "Dev Containers: Rebuild",
-        "Preferences: Create Settings Profile",
-        "Tasks: Run Task"
+        "Dev Containers: Rebuild Container Without Cache"
       ],
       "answer": [
-        "0"
+        "2"
       ],
-      "explanation": "«عندما تستخدم الأمر “Dev Containers: Add Dev Container Configuration Files…“، سيعرض عليك Visual Studio Code قائمة من التعريفات المعرّفة مسبقًا.»"
+      "explanation": "«سيعرض عليك Visual Studio Code قائمة من التعريفات المعرّفة مسبقًا.»"
     }
   ]
 }

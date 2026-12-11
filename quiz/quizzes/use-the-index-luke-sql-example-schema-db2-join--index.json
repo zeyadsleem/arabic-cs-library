@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-db2-join/index",
-  "title": "سكربتات أمثلة Db2 (LUW) لـ«عملية الربط»",
+  "title": "Db2 (LUW) Example Scripts for “The Join Operation” (سكربتات أمثلة Db2 (LUW) لـ«عملية الربط»)",
   "version": 1,
   "questions": [
     {
@@ -10,12 +10,12 @@
       "prompt": "ما العبارتان اللتان يحتويهما هذا القسم لتشغيل أمثلة فصل عملية الربط؟",
       "options": [
         "`select` و`update`",
+        "`create` و`insert`",
         "`grant` و`revoke`",
-        "`explain` و`analyze`",
-        "`create` و`insert`"
+        "`explain` و`analyze`"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يحتوي هذا القسم على عبارتَي `create` و`insert`»"
     }

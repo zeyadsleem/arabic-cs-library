@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/validating-zod-schema-exercises",
-  "title": "التحقّق من مخطط Zod (تمرين)",
+  "title": "Validating Zod Schema (Exercise) [التحقّق من مخطط Zod (تمرين)]",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "كم تحدّيًا في قائمة التمارين؟",
       "options": [
-        "خمسة",
+        "ثمانية",
         "عشرة",
         "عشرون",
-        "ثمانية"
+        "خمسة"
       ],
       "answer": [
         "1"
@@ -27,11 +27,11 @@
       "options": [
         "أن `quantity` موجب",
         "أن `quantity` نص",
-        "أن `quantity` عدد أولي",
-        "أن `quantity` اختياري"
+        "أن `quantity` اختياري",
+        "أن `quantity` عدد أولي"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«أضف فحص `.refine()` يضمن أن quantity عدد أولي (مثل 2 و3 و5 و7 وغيرها).»"
     }

@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -91,7 +91,7 @@
 <h2 id="391-files-and-directories-الملفات-والأدلة"><bdi>39.1 Files And Directories </bdi>(الملفات والأدلّة)</h2>
 <p>طوّر تجريدا تخزين رئيسيان على مرّ الزمن في محاكاة التخزين الافتراضية. الأول هو الملف. فالملف ليس إلا مصفوفة خطية من البايتات، يمكنك قراءة كل منها أو كتابته. ولكل ملف اسم منخفض المستوى من نوع ما، وهو عادةً عدد ما؛ وفي كثير من الأحيان لا يكون <strong>user (المستخدم)</strong> على علم بهذا الاسم (كما سنرى). ولأسباب تاريخية، يُشار إلى الاسم منخفض المستوى للملف كثيرًا برقم عقدة الفهرس (رقم i). وسنتعلّم الكثير عن عقدة الفهرس في الفصول القادمة؛ افترض الآن فقط أن لكل ملف رقم inode مرتبطًا به.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-intro-1.png" alt="الشكل 39.1"></p>
-<p><strong>الشكل 39.1:</strong> شجرة أدلّة مثال</p>
+<span class="content-anchor" id="Fig39.1"></span><p id="fig-39-1"><strong>الشكل 39.1:</strong> شجرة أدلّة مثال</p>
 <p>وفي معظم الأنظمة لا يعرف نظام التشغيل الكثير عن بنية الملف (مثلًا، هل هو صورة أم ملف نصي أم <strong>code (الشيفرة)</strong> C)؛ بل إن مسؤولية <strong>file system (نظام الملفات)</strong> ببساطة أن يخزّن هذه البيانات تخزينًا دائمًا على <strong>disk (القرص)</strong>، وأن يضمن أنك حين تطلب البيانات مرة أخرى تحصل على ما وضعته هناك في المقام الأول. وهذا ليس بسيطًا كما يبدو!</p>
 <p>أما التجريد الثاني فهو الدليل. فالدليل، مثل الملف، له اسم منخفض المستوى أيضًا (أي رقم inode)، لكن محتوياته محدّدة تمامًا: فهو يحتوي قائمة من الأزواج (اسم يقرأه المستخدم، اسم منخفض المستوى). فلنفترض، على سبيل المثال، أن ثمة ملفًا اسمه منخفض المستوى «10»، ويُشار إليه بالاسم الذي يقرأه المستخدم «foo». ومن ثمّ يكون في الدليل الذي يقيم فيه «foo» إدخال («foo»، «10») يربط الاسم الذي يقرأه المستخدم بالاسم منخفض المستوى. وكل إدخال في دليل يشير إما إلى ملفات أو إلى أدلّة أخرى. وبوضع الأدلّة داخل أدلّة أخرى، يستطيع المستخدمون بناء شجرة أدلّة (أو هرمية أدلّة) اعتباطية تُخزَّن تحتها كل الملفات والأدلّة.</p>
 <p>وتبدأ هرمية الأدلّة عند دليل جذر (في الأنظمة القائمة على يونكس، يُشار إلى دليل الجذر ببساطة بـ /)، وتستخدم نوعًا من الفواصل لتسمية الأدلّة الفرعية التالية إلى أن يُسمّى الملف أو الدليل المطلوب. فمثلًا، إن أنشأ user دليلًا foo في دليل الجذر /، ثم أنشأ ملفًا bar.txt في الدليل foo، أمكننا الإشارة إلى الملف بمساره المطلق، وهو في هذه الحالة /foo/bar.txt. وانظر الشكل 39.1 لشجرة أدلّة أعقد؛ والأدلّة الصحيحة في المثال هي /، و/foo، و/bar، و/bar/bar، و/bar/foo، والملفات الصحيحة هي /foo/bar.txt و/bar/foo/bar.txt.</p>
@@ -231,7 +231,7 @@ If whence is SEEK_END, the offset is set to the size of
 <h2 id="396-shared-file-table-entries-fork-and-dup-إدخالات-جدول-الملفات-المتشاركة-fork-وdup">39.6 Shared File Table Entries: fork() And dup() (إدخالات جدول الملفات المتشاركة: fork() وdup())</h2>
 <p>في كثير من الحالات (كما في الأمثلة المعروضة أعلاه)، يكون ربط واصف الملف بإدخال في جدول الملفات المفتوحة ربطًا متقابلًا واحدًا بواحد. فمثلًا، حين تعمل process ما، قد تقرّر أن تفتح ملفًا وتقرأه ثم تغلقه؛ وفي هذا المثال سيكون للملف إدخال فريد في جدول الملفات المفتوحة. وحتى إن قرأت process أخرى الملف نفسه في الوقت نفسه، فسيكون لكل منهما إدخالها الخاص في جدول الملفات المفتوحة. وبهذه الطريقة تكون كل قراءة أو كتابة منطقية لملف مستقلة، ولكل منها إزاحتها الحالية أثناء الوصول إلى الملف المعطى.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-intro-2.png" alt="الشكل 39.2"></p>
-<p><strong>الشكل 39.2:</strong> إدخالات جدول ملفات متشاركة بين أب وابنه (fork-seek.c)</p>
+<span class="content-anchor" id="Fig39.2"></span><p id="fig-39-2"><strong>الشكل 39.2:</strong> إدخالات جدول ملفات متشاركة بين أب وابنه (fork-seek.c)</p>
 <p>غير أن ثمة حالات قليلة مثيرة تُشارَك فيها إدخالات في جدول الملفات المفتوحة. وإحدى تلك الحالات تحدث حين تنشئ process أب process ابن بـ fork(). ويعرض الشكل 39.2 مقطع شيفرة صغيرًا ينشئ فيه الأب ابنًا ثم ينتظر اكتماله. ويعدّل الابن الإزاحة الحالية عبر استدعاء lseek() ثم يخرج. وأخيرًا يفحص الأب، بعد انتظاره الابن، الإزاحة الحالية ويطبع قيمتها.</p>
 <p>وحين نشغّل هذا البرنامج نرى الخرج التالي:</p>
 <pre><code>prompt&gt; ./fork-seek
@@ -241,13 +241,13 @@ prompt&gt;
 </code></pre>
 <p>ويعرض الشكل 39.3 العلاقات التي تربط مصفوفة الواصفات الخاصة بكل process، وإدخال جدول الملفات المفتوحة المتشارك، والمرجع منه إلى عقدة الفهرس الأساسي في نظام الملفات. ولاحظ أننا نستفيد هنا أخيرًا من عدّاد المراجع. فحين يُشارَك إدخال جدول ملفات، يزداد عدّاد مراجعه؛ ولا يُزال الإدخال إلا حين تغلق العمليتان الملف (أو تخرجان).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-intro-3.png" alt="الشكل 39.3"></p>
-<p><strong>الشكل 39.3:</strong> processes تتشارك إدخالًا في جدول الملفات المفتوحة</p>
+<span class="content-anchor" id="Fig39.3"></span><p id="fig-39-3"><strong>الشكل 39.3:</strong> processes تتشارك إدخالًا في جدول الملفات المفتوحة</p>
 <p>ومشاركة إدخالات جدول الملفات المفتوحة بين الأب والابن مفيدة أحيانًا. فمثلًا، إن أنشأت عددًا من العمليات تعمل تعاونًا على مهمة، فبإمكانها أن تكتب إلى ملف الخرج نفسه دون أي تنسيق إضافي. ولمزيد عن ما تتشاركه العمليات عند استدعاء fork()، انظر صفحات الدليل.</p>
 <p>وثمة حالة أخرى مثيرة للمشاركة، وربما أكثر فائدة، تحدث مع system call dup() (وأبناء عمومته dup2() وdup3()).</p>
 <p>فنداء dup() يتيح لعملية أن تنشئ واصف ملف جديدًا يشير إلى الملف المفتوح الأساسي نفسه الذي يشير إليه واصف موجود. ويعرض الشكل 39.4 مقطع شيفرة صغيرًا يُظهر كيف يمكن استخدام dup().</p>
 <p>ونداء dup() (وخصوصًا dup2()) مفيد عند كتابة صدفة يونكس و performance processes مثل إعادة توجيه الخرج؛ خصّص بعض الوقت وفكّر في السبب! والآن أنت تفكّر: لماذا لم يخبروني بهذا حين كنت أعمل على مشروع الصدفة؟ لا بأس، فلا يمكنك أن تحصل على كل شيء بالترتيب الصحيح، حتى في كتاب مذهل عن أنظمة التشغيل. آسفون!</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-intro-4.png" alt="الشكل 39.4"></p>
-<p><strong>الشكل 39.4:</strong> إدخال جدول ملفات متشارك مع dup() (dup.c)</p>
+<span class="content-anchor" id="Fig39.4"></span><p id="fig-39-4"><strong>الشكل 39.4:</strong> إدخال جدول ملفات متشارك مع dup() (dup.c)</p>
 <h2 id="397-writing-immediately-with-fsync-الكتابة-الفورية-باستخدام-fsync">39.7 Writing Immediately With fsync() (الكتابة الفورية باستخدام fsync())</h2>
 <p>في معظم الأوقات التي يستدعي فيها program write()، فإنه يقول لنظام الملفات ببساطة: اكتب هذه البيانات إلى التخزين الدائم في وقت ما في المستقبل. ويدّخر نظام الملفات، لأسباب تتعلق بالأداء، مثل هذه الكتابات في الذاكرة لبعض الوقت (قل 5 ثوانٍ أو 30)؛ وفي ذلك الوقت اللاحق تُوجَّه الكتابات فعلًا إلى جهاز التخزين. ومن منظور التطبيق المستدعي، تبدو الكتابات سريعة الاكتمال، ولن تضيع البيانات إلا في حالات نادرة (مثلًا، أعطبت الآلة بعد نداء write() وقبل الكتابة إلى القرص).</p>
 <p>غير أن بعض <strong>applications (التطبيقات)</strong> تتطلب شيئًا أكثر من هذا الضمان النهائي. فمثلًا، في نظام إدارة قواعد بيانات (DBMS)، يتطلب تطوير بروتوكول استعادة سليم القدرة على فرض الكتابة إلى القرص من وقت لآخر.</p>
@@ -300,7 +300,7 @@ rename(&quot;foo.txt.tmp&quot;, &quot;foo.txt&quot;);
 <h2 id="399-getting-information-about-files-الحصول-على-معلومات-عن-الملفات"><bdi>39.9 Getting Information About Files </bdi>(الحصول على معلومات عن الملفات)</h2>
 <p>فيما هو أبعد من الوصول إلى الملفات، نتوقع من نظام الملفات أن يحفظ قدرًا وافرًا من المعلومات عن كل ملف يخزّنه. ونسمّي عمومًا هذه البيانات عن الملفات البيانات الوصفية. ولرؤية البيانات الوصفية لملف معيّن، نستطيع استخدام نداءي النظام stat() أو fstat(). ويأخذ هذان النداءان مسارًا (أو واصف ملف) لملف، ويملآن بنية stat كما في الشكل 39.5.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-file-intro-5.png" alt="الشكل 39.5"></p>
-<p><strong>الشكل 39.5:</strong> بنية stat.</p>
+<span class="content-anchor" id="Fig39.5"></span><p id="fig-39-5"><strong>الشكل 39.5:</strong> بنية stat.</p>
 <p>تستطيع أن ترى أن قدرًا كبيرًا من المعلومات يُحفظ عن كل ملف، منها حجمه (بالبايت)، واسمه منخفض المستوى (أي رقم inode)، وبعض معلومات الملكية، وبعض المعلومات عن وقت الوصول إلى الملف أو تعديله، من بين أمور أخرى. ولرؤية هذه المعلومات، يمكنك استخدام أداة سطر الأوامر stat. وفي هذا المثال ننشئ أولًا ملفًا (اسمه file) ثم نستخدم أداة سطر الأوامر stat لمعرفة بعض الأشياء عن الملف.</p>
 <p>وها هو الخرج على لينكس:</p>
 <pre><code>prompt&gt; echo hello &gt; file
@@ -619,7 +619,7 @@ AFS on /afs type afs (rw)
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -627,8 +627,8 @@ AFS on /afs type afs (rw)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

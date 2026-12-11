@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -127,14 +127,14 @@
 <p>بمجرد تحديد موضع <code>x</code>، يكفي عكس المركم
 <code>acc</code> وربط (concatenate) النتيجة بـ <code>l</code>. وتفعل الدالة <code>List.rev_append</code>
 هذا بالضبط، وهي عودية ذيلية. ويُعطى الرمز النهائي للترتيب بالإدراج في
-البرنامج <a href="#x28-277013r89">89</a>.</p>
+البرنامج 89.</p>
 <blockquote></blockquote>
 <h5><bdi>Complexity </bdi>(التعقيد)</h5>
 <p>عندما تُدرج الدالة <code>insert</code> عنصرًا <code>x</code> في الموضع k ضمن <code>l</code>، فإنها تُجري k
 مقارنة و2k تخصيصًا (k لبناء المركم وk في
 <code>List.rev_append</code>). وفي أفضل الحالات يكون k دائمًا مساويًا 1، وفي أسوئها
 يساوي طول القائمة، ما يعطي في النهاية الجدول في الشكل <a href="#complexity-of-insertion-sort-on-lists">12.1</a>.</p>
-<p><strong>الشكل 12.1: تعقيد الترتيب بالإدراج على القوائم.</strong></p>
+<span class="content-anchor" id="Fig12.1"></span><span class="content-anchor" id="complexity-of-insertion-sort-on-lists"></span><p id="fig-12-1"><strong>الشكل 12.1: تعقيد الترتيب بالإدراج على القوائم.</strong></p>
 <table>
 <thead>
 <tr>
@@ -196,14 +196,14 @@
 <pre><code class="language-ocaml">       a.(!j) &lt;- v
     <span class="hljs-keyword">done</span>
 </code></pre>
-<p>ويُعطى الرمز الكامل للترتيب بالإدراج على المصفوفات في البرنامج <a href="#x28-279016r90">90</a>.</p>
+<p>ويُعطى الرمز الكامل للترتيب بالإدراج على المصفوفات في البرنامج 90.</p>
 <blockquote></blockquote>
 <h5><bdi>Complexity </bdi>(التعقيد)</h5>
 <p>لاحظ أن الدالة <code>insertion_sort</code> تُجري من المقارنات مثل ما تُجريه من
 الإسنادات. وعندما تُدرج حلقة <code>while</code> العنصر <code>a.(i)</code> في الموضع <code>i</code>− k، فإنها
 تُجري k + 1 مقارنة. وفي أفضل الحالات يساوي k الصفر، وفي أسوئها يساوي <code>i</code>، ما يعطي
 في النهاية الجدول في الشكل <a href="#complexity-of-insertion-sort-on-arrays">12.2</a>.</p>
-<p><strong>الشكل 12.2: تعقيد الترتيب بالإدراج على المصفوفات.</strong></p>
+<span class="content-anchor" id="Fig12.2"></span><span class="content-anchor" id="complexity-of-insertion-sort-on-arrays"></span><p id="fig-12-2"><strong>الشكل 12.2: تعقيد الترتيب بالإدراج على المصفوفات.</strong></p>
 <table>
 <thead>
 <tr>
@@ -272,7 +272,7 @@
 إدراج المحور <code>p</code> في الوسط.</p>
 <pre><code class="language-ocaml">        (quicksort left) @ (p :: quicksort right)
 </code></pre>
-<p>ويُعطى الرمز الكامل للترتيب السريع على القوائم في البرنامج <a href="#x28-282020r91">91</a>.</p>
+<p>ويُعطى الرمز الكامل للترتيب السريع على القوائم في البرنامج 91.</p>
 <blockquote></blockquote>
 <p>من المهم ملاحظة أن كلا الاستدعاءين العوديين للدالة
 <code>quicksort</code> ليس عوديًا ذيليًا. ولذلك يكون تجاوز سعة المكدس ممكنًا. ويناقش التمرين <a href="#x28-302001r4">12.4</a>
@@ -298,7 +298,7 @@ K = N∕2. ومن ذلك نستنتج بسهولة C(N) ∼ N log N. وفي ما
 نسير على نحو مشابه، بمعادلة مختلفة قليلًا:</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo><mo>=</mo><mi>N</mi><mo>+</mo><mi>K</mi><mo>+</mo><mi>A</mi><mo stretchy="false">(</mo><mi>K</mi><mo stretchy="false">)</mo><mo>+</mo><mi>A</mi><mo stretchy="false">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo>−</mo><mi>K</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">A(N ) = N + K + A(K ) + A (N - 1 - K ).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span>
 <p>وفي النهاية نحصل على النتائج المعطاة في جدول الشكل <a href="#complexity-of-quicksort-on-lists">12.3</a>.</p>
-<p><strong>الشكل 12.3: تعقيد الترتيب السريع على القوائم.</strong></p>
+<span class="content-anchor" id="Fig12.3"></span><span class="content-anchor" id="complexity-of-quicksort-on-lists"></span><p id="fig-12-3"><strong>الشكل 12.3: تعقيد الترتيب السريع على القوائم.</strong></p>
 <table>
 <thead>
 <tr>
@@ -352,7 +352,7 @@ K = N∕2. ومن ذلك نستنتج بسهولة C(N) ∼ N log N. وفي ما
 <pre><code class="language-ocaml">      <span class="hljs-keyword">if</span> le a.(i) p <span class="hljs-keyword">then</span> <span class="hljs-keyword">begin</span> incr m; swap a i !m <span class="hljs-keyword">end</span>
     <span class="hljs-keyword">done</span>;
 </code></pre>
-<p>ويُعطى رمز الدالة <code>swap</code> في البرنامج <a href="#x28-284024r92">92</a> أدناه. وبمجرد اجتياز جميع العناصر،
+<p>ويُعطى رمز الدالة <code>swap</code> في البرنامج 92 أدناه. وبمجرد اجتياز جميع العناصر،
 نُجري تبديلًا آخر لوضع المحور في موضعه، أي في
 الموضع <code>!m</code>، ونُعيد هذا الفهرس.</p>
 <pre><code class="language-ocaml">    <span class="hljs-keyword">if</span> l &lt;&gt; !m <span class="hljs-keyword">then</span> swap a l !m;
@@ -377,7 +377,7 @@ K = N∕2. ومن ذلك نستنتج بسهولة C(N) ∼ N log N. وفي ما
 <p>ولترتيب مصفوفة، يكفي استدعاء <code>quick_rec</code> على جميع عناصرها.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> quicksort a = quick_rec a <span class="hljs-number">0</span> (<span class="hljs-type">Array</span>.length a)
 </code></pre>
-<p>ويُعطى الرمز الكامل في البرنامج <a href="#x28-284024r92">92</a>.</p>
+<p>ويُعطى الرمز الكامل في البرنامج 92.</p>
 <blockquote></blockquote>
 <p>وكما في حالة الترتيب السريع على القوائم، قد يحدث تجاوز لسعة المكدس. فبالفعل، الاستدعاء الأول لـ
 <code>quick_rec</code> ليس عوديًا ذيليًا، وفي أسوأ الحالات قد يساوي عدد هذه الاستدعاءات
@@ -400,7 +400,7 @@ K = N∕2. ومن ذلك نستنتج بسهولة C(N) ∼ N log N. وفي ما
 <code>partition</code> ما مجموعه 2(<code>r</code>−<code>l</code>) إسناد. ويوجد، بالتالي، ما مجموعه N2
 إسناد. وفي النهاية نحصل على النتائج المعطاة في جدول الشكل
 <a href="#complexity-of-quicksort-on-arrays">12.4</a>.</p>
-<p><strong>الشكل 12.4: تعقيد الترتيب السريع على المصفوفات.</strong></p>
+<span class="content-anchor" id="Fig12.4"></span><span class="content-anchor" id="complexity-of-quicksort-on-arrays"></span><p id="fig-12-4"><strong>الشكل 12.4: تعقيد الترتيب السريع على المصفوفات.</strong></p>
 <table>
 <thead>
 <tr>
@@ -480,7 +480,7 @@ K = N∕2. ومن ذلك نستنتج بسهولة C(N) ∼ N log N. وفي ما
 </code></pre>
 <p>وعلى خلاف الدالة <code>merge</code>، لا تخاطر الدالة <code>mergesort</code> بإحداث تجاوز
 لسعة المكدس: فلأن القائمة <code>l</code> تُقسَّم إلى نصفين متساويين، يكون حجم المكدس
-لوغاريتميًا. ويحوي البرنامج <a href="#x28-287023r93">93</a> أدناه الرمز الكامل، مع الدالة <code>merge</code>
+لوغاريتميًا. ويحوي البرنامج 93 أدناه الرمز الكامل، مع الدالة <code>merge</code>
 في نسختها العودية الذيلية.</p>
 <blockquote></blockquote>
 <p>يمكننا تفادي تخصيص القائمتين <code>l1</code> و<code>l2</code> بإعادة استعمال القائمة <code>l</code> نفسها ببراعة.
@@ -505,7 +505,7 @@ f(N) = N − 1؛ ومن ثم C(N) ∼ N log N. والتحليل في
 <p>C(N) ∼ N log N أيضًا. ويُستنتج عدد الإسنادات بسهولة من
 عدد المقارنات. وفي النهاية نحصل على النتائج المعطاة في جدول
 الشكل <a href="#complexity-of-merge-sort-on-lists">12.5</a>.</p>
-<p><strong>الشكل 12.5: تعقيد الترتيب بالدمج على القوائم.</strong></p>
+<span class="content-anchor" id="Fig12.5"></span><span class="content-anchor" id="complexity-of-merge-sort-on-lists"></span><p id="fig-12-5"><strong>الشكل 12.5: تعقيد الترتيب بالدمج على القوائم.</strong></p>
 <table>
 <thead>
 <tr>
@@ -601,7 +601,7 @@ f(N) = N − 1؛ ومن ثم C(N) ∼ N log N. والتحليل في
 <pre><code class="language-ocaml">    <span class="hljs-keyword">in</span>
     mergesort_rec <span class="hljs-number">0</span> (<span class="hljs-type">Array</span>.length a)
 </code></pre>
-<p>ويحوي البرنامج <a href="#x28-289025r94">94</a> الرمز الكامل. ويمكن تحسين كفاءته أكثر: فكما في
+<p>ويحوي البرنامج 94 الرمز الكامل. ويمكن تحسين كفاءته أكثر: فكما في
 حالة الترتيب السريع، يمكننا التحوّل إلى الترتيب بالإدراج عندما يصبح الجزء المطلوب
 ترتيبه صغيرًا بدرجة كافية (انظر التمرين <a href="#x28-302004r7">12.7</a>). وتتمثل فكرة أخرى في تفادي نسخ <code>a</code>
 إلى <code>tmp</code>، وهو ما يستعمل <code>Array.blit</code> (انظر التمرين <a href="#x28-303003r12">12.12</a>).</p>
@@ -614,7 +614,7 @@ f(N) = N − 1؛ ومن ثم C(N) ∼ N log N. والتحليل في
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mi>A</mi><mo stretchy="false">(</mo><mi>N</mi><mi mathvariant="normal">/</mi><mn>2</mn><mo stretchy="false">)</mo><mo>+</mo><mn>2</mn><mi>N</mi><mo separator="true">,</mo></mrow><annotation encoding="application/x-tex">A(N ) = 2A(N /2) + 2N,</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mord mathnormal">A</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mord">/2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mpunct">,</span></span></span></span></span>
 <p>أي ما مجموعه 2N log N إسناد. وفي النهاية نحصل على نتائج
 الشكل <a href="#complexity-of-merge-sort-on-arrays">12.6</a>.</p>
-<p><strong>الشكل 12.6: تعقيد الترتيب بالدمج على المصفوفات.</strong></p>
+<span class="content-anchor" id="Fig12.6"></span><span class="content-anchor" id="complexity-of-merge-sort-on-arrays"></span><p id="fig-12-6"><strong>الشكل 12.6: تعقيد الترتيب بالدمج على المصفوفات.</strong></p>
 <table>
 <thead>
 <tr>
@@ -654,7 +654,7 @@ f(N) = N − 1؛ ومن ثم C(N) ∼ N log N. والتحليل في
 ومن حيث المبدأ، يمكننا الاختيار بين بنيتين أمرية (imperative) ودائمة (persistent).
 غير أنه لا فائدة من اختيار بنية دائمة هنا. ولذلك
 نستعمل بنية الكومة الأمرية الموصوفة في القسم <a href="https://usr.lmf.cnrs.fr/lpo/mainch6.html#imperative-priority-queues"><em>6.3</em></a> <em>طوابير الأولوية الأمرية</em>.
-وتُعطى واجهتها مجددًا في البرنامج <a href="#x28-292001r95">95</a>.</p>
+وتُعطى واجهتها مجددًا في البرنامج 95.</p>
 <blockquote></blockquote>
 <p>نُطبّق الدالة التصنيفية <code>PriorityQueue</code> بتمرير وحدة (module) تقارن العناصر
 بـ <code>compare</code> كوسيطة. ولتفادي الاضطرار إلى عكس القائمة في النهاية، نرتّب
@@ -691,7 +691,7 @@ f(N) = N − 1؛ ومن ثم C(N) ∼ N log N. والتحليل في
 <pre><code class="language-ocaml">    !res
 </code></pre>
 <p>لاحظ أن عكس علاقة الترتيب في بنية الكومة يعني أننا
-لا نضطر إلى عكس القائمة <code>!res</code> في نهاية <code>heapsort</code>. ويحوي البرنامج <a href="#x28-292032r96">96</a>
+لا نضطر إلى عكس القائمة <code>!res</code> في نهاية <code>heapsort</code>. ويحوي البرنامج 96
 الرمز الكامل.</p>
 <blockquote></blockquote>
 <h5><bdi>Complexity </bdi>(التعقيد)</h5>
@@ -775,7 +775,7 @@ v إلى موضعه في الكومة ذات الحجم <code>n-1</code> وال�
     <span class="hljs-keyword">done</span>
 </code></pre>
 <p>لاحظ أن مواصفة <code>move_down</code> تتيح لنا تفادي إسناد <code>v</code> إلى <code>a.(0)</code> قبل
-بدء الإنزال. ويحوي البرنامج <a href="#x28-294025r97">97</a> أدناه الرمز الكامل.</p>
+بدء الإنزال. ويحوي البرنامج 97 أدناه الرمز الكامل.</p>
 <blockquote></blockquote>
 <h5><bdi>Complexity </bdi>(التعقيد)</h5>
 <p>لنعتبر أولًا تكلفة استدعاء واحد لـ <code>move_downakvn</code>. عدد الاستدعاءات
@@ -823,18 +823,18 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 <h4><bdi>Evaluation on Lists </bdi>(التقييم على القوائم)</h4>
 <p>نقارن الخوارزميات المدرجة في الشكل <a href="#sorting-algorithms-on-lists">12.7</a>. ويعرض الشكلان <a href="#comparison-of-sorting-algorithms-on-random-lists">12.8</a> و<a href="#comparison-of-sorting-algorithms-on-already-sorted-lists">12.9</a>
 النتائج.</p>
-<p><strong>الشكل 12.7: خوارزميات الترتيب على القوائم.</strong></p>
+<span class="content-anchor" id="Fig12.7"></span><span class="content-anchor" id="sorting-algorithms-on-lists"></span><p id="fig-12-7"><strong>الشكل 12.7: خوارزميات الترتيب على القوائم.</strong></p>
 <table>
 <thead>
 <tr>
 <th><code>insertion</code></th>
-<th>الترتيب بالإدراج من البرنامج <a href="#x28-277013r89">89</a></th>
+<th>الترتيب بالإدراج من البرنامج 89</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>quicksort</code></td>
-<td>الترتيب السريع من البرنامج <a href="#x28-282020r91">91</a></td>
+<td>الترتيب السريع من البرنامج 91</td>
 </tr>
 <tr>
 <td><code>quicksort (log stack)</code></td>
@@ -854,7 +854,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tr>
 <tr>
 <td><code>mergesort</code></td>
-<td>الترتيب بالدمج من البرنامج <a href="#x28-287023r93">93</a></td>
+<td>الترتيب بالدمج من البرنامج 93</td>
 </tr>
 <tr>
 <td><code>mergesort (reuse)</code></td>
@@ -878,7 +878,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tr>
 <tr>
 <td><code>heapsort (arrays)</code></td>
-<td>الترتيب بالكومة من البرنامج <a href="#x28-292032r96">96</a>، باستعمال البنية المعتمدة</td>
+<td>الترتيب بالكومة من البرنامج 96، باستعمال البنية المعتمدة</td>
 </tr>
 <tr>
 <td>على المصفوفات المعروضة في القسم <a href="https://usr.lmf.cnrs.fr/lpo/mainch6.html#imperative-priority-queues">6.3</a></td>
@@ -886,7 +886,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tr>
 <tr>
 <td><code>heapsort (trees)</code></td>
-<td>الترتيب بالكومة من البرنامج <a href="#x28-292032r96">96</a>، باستعمال البنية المعتمدة</td>
+<td>الترتيب بالكومة من البرنامج 96، باستعمال البنية المعتمدة</td>
 </tr>
 <tr>
 <td>على الأشجار الثنائية المعروضة في القسم <a href="https://usr.lmf.cnrs.fr/lpo/mainch6.html#persistent-priority-queues">6.4</a></td>
@@ -903,9 +903,9 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 خوارزميات الترتيب الأخرى فكفاءتها متقاربة، وأسرعها هي خوارزمية المكتبة
 المعيارية لـ OCaml.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/sorting-0-sorting-random-lists-.webp" alt="" id="comparison-of-sorting-algorithms-on-random-lists"></p>
-<p><strong>الشكل 12.8: مقارنة خوارزميات الترتيب على القوائم العشوائية.</strong></p>
+<span class="content-anchor" id="Fig12.8"></span><p id="fig-12-8"><strong>الشكل 12.8: مقارنة خوارزميات الترتيب على القوائم العشوائية.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/sorting-1-sorting-sorted-lists-.webp" alt="" id="comparison-of-sorting-algorithms-on-already-sorted-lists"></p>
-<p><strong>الشكل 12.9: مقارنة خوارزميات الترتيب على القوائم المرتّبة بالفعل.</strong></p>
+<span class="content-anchor" id="Fig12.9"></span><p id="fig-12-9"><strong>الشكل 12.9: مقارنة خوارزميات الترتيب على القوائم المرتّبة بالفعل.</strong></p>
 <p>وفي حالة القوائم المرتّبة بالفعل (الشكل <a href="#comparison-of-sorting-algorithms-on-already-sorted-lists">12.9</a>)، نلاحظ ما يلي: للترتيب بالإدراج
 (<code>insertion</code>) تعقيد تربيعي. (كانت الحالة المواتية ستكون
 حالة قائمة مرتّبة ترتيبًا تنازليًا.) ولخوارزميتَي الترتيب السريع الأوليين،
@@ -926,18 +926,18 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 <h4><bdi>Evaluation on Arrays </bdi>(التقييم على المصفوفات)</h4>
 <p>نقارن الآن التقنيات المختلفة لترتيب مصفوفات من الأعداد الصحيحة استنادًا
 إلى الخوارزميات المدرجة في الشكل <a href="#sorting-algorithms-on-arrays-of-integers">12.10</a>. ويعرض الشكلان <a href="#comparison-of-sorting-on-random-arrays">12.11</a> و<a href="#comparison-of-sorting-on-already-sorted-arrays">12.12</a> النتائج.</p>
-<p><strong>الشكل 12.10: خوارزميات الترتيب على مصفوفات من الأعداد الصحيحة.</strong></p>
+<span class="content-anchor" id="Fig12.10"></span><span class="content-anchor" id="sorting-algorithms-on-arrays-of-integers"></span><p id="fig-12-10"><strong>الشكل 12.10: خوارزميات الترتيب على مصفوفات من الأعداد الصحيحة.</strong></p>
 <table>
 <thead>
 <tr>
 <th><code>insertion</code></th>
-<th>الترتيب بالإدراج من البرنامج <a href="#x28-279016r90">90</a></th>
+<th>الترتيب بالإدراج من البرنامج 90</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>quicksort</code></td>
-<td>الترتيب السريع من البرنامج <a href="#x28-284024r92">92</a></td>
+<td>الترتيب السريع من البرنامج 92</td>
 </tr>
 <tr>
 <td><code>quicksort (insertion)</code></td>
@@ -965,7 +965,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tr>
 <tr>
 <td><code>mergesort</code></td>
-<td>الترتيب بالدمج من البرنامج <a href="#x28-289025r94">94</a></td>
+<td>الترتيب بالدمج من البرنامج 94</td>
 </tr>
 <tr>
 <td><code>merge sort (swap)</code></td>
@@ -989,7 +989,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tr>
 <tr>
 <td><code>heapsort</code></td>
-<td>الترتيب بالكومة من البرنامج <a href="#x28-294025r97">97</a></td>
+<td>الترتيب بالكومة من البرنامج 97</td>
 </tr>
 <tr>
 <td><code>Array.sort</code></td>
@@ -998,9 +998,9 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 </tbody>
 </table>
 <p><img src="/arabic-cs-library/images/learn-ocaml/sorting-2-sorting-random-arrays-.webp" alt="" id="comparison-of-sorting-on-random-arrays"></p>
-<p><strong>الشكل 12.11: مقارنة الترتيب على المصفوفات العشوائية.</strong></p>
+<span class="content-anchor" id="Fig12.11"></span><p id="fig-12-11"><strong>الشكل 12.11: مقارنة الترتيب على المصفوفات العشوائية.</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/sorting-3-sorting-sorted-arrays-.webp" alt="" id="comparison-of-sorting-on-already-sorted-arrays"></p>
-<p><strong>الشكل 12.12: مقارنة الترتيب على المصفوفات المرتّبة بالفعل.</strong></p>
+<span class="content-anchor" id="Fig12.12"></span><p id="fig-12-12"><strong>الشكل 12.12: مقارنة الترتيب على المصفوفات المرتّبة بالفعل.</strong></p>
 <p>بالنسبة إلى المصفوفات العشوائية (الشكل <a href="#comparison-of-sorting-on-random-arrays">12.11</a>)، نلاحظ ما يلي: كما في حالة القوائم،
 لا يمكن استعمال الترتيب بالإدراج إلا من أجل مصفوفات صغيرة. وخوارزميتا
 الترتيب بالكومة، <code>heapsort</code> و<code>Array.sort</code>، أقل كفاءة بقليل من الترتيب بالدمج والترتيب السريع.
@@ -1058,7 +1058,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 بالإدراج عندما يكون عدد العناصر المطلوب ترتيبها صغيرًا، أي أقل من ثابت
 محدَّد مسبقًا (مثلًا 5). عدّل تطبيق الترتيب السريع على المصفوفات
 آخذًا هذه الفكرة في الحسبان. استعمل الدالة <code>insertion_sort</code> على المصفوفات
-(البرنامج <a href="#x28-279016r90">90</a>) وعمّمها بتمرير فهرسين، <code>l</code> و<code>r</code>، لتحديد الجزء
+(البرنامج 90) وعمّمها بتمرير فهرسين، <code>l</code> و<code>r</code>، لتحديد الجزء
 المطلوب ترتيبه من المصفوفة.</p>
 <p><strong>12.8</strong> عدّل تطبيق الترتيب السريع على المصفوفات بحيث يستعمل محورًا مختارًا عشوائيًا
 في المقطع <code>a</code>[<code>l</code>..<code>r</code>[. وكما في حالة القوائم، تتمثل الفكرة في تفادي الحالة غير المواتية
@@ -1086,7 +1086,7 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 أما <code>l1</code>، فيكفي تمثيلها بادئةً من <code>l</code>، أي إضافة وسيطة <code>n1</code> إلى
 الدالة <code>mergesort</code>، تشير إلى وجوب ترتيب العناصر <code>n1</code> الأولى من <code>l</code>.
 أعد كتابة الدالة <code>mergesort</code> باستعمال هذه الفكرة. وأعد استعمال الدالة <code>merge</code> من
-البرنامج <a href="#x28-287023r93">93</a>. واحسب التعقيد من حيث عدد التخصيصات للدالة
+البرنامج 93. واحسب التعقيد من حيث عدد التخصيصات للدالة
 <code>mergesort</code>.</p>
 <p><strong>12.11</strong> من طرق تحسين الدالة <code>mergesort</code> على المصفوفات شبه المرتّبة
 تفادي الدمج عندما تكون، بعد الاستدعاءين العوديين،
@@ -1105,13 +1105,13 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 الفكرة.</p>
 <p><strong>12.13</strong> في الترتيب بالدمج، كما في الترتيب السريع، يمكننا التحوّل إلى الترتيب بالإدراج عندما يكون</p>
 <p>عدد العناصر المطلوب ترتيبها صغيرًا (انظر التمرين <a href="#x28-302004r7">12.7</a>).</p>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/dynamic-programming/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Dynamic Programming and Memoization (البرمجة الديناميكية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/graph-algorithms/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Graph Algorithms (خوارزميات الرسوم البيانية)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/learn-ocaml-sorting--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/dynamic-programming/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Dynamic Programming and Memoization (البرمجة الديناميكية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/graph-algorithms/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Graph Algorithms (خوارزميات الرسوم البيانية)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1119,8 +1119,8 @@ log N!. وبصيغة ستيرلينغ (Stirling’s formula)، نعلم أن log
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

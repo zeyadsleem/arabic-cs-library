@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -94,7 +94,7 @@ release(&amp;lk);
 <p>ويشرح ما بقي من هذا الفصل لماذا يحتاج xv6 إلى الأقفال، وكيف ينفّذها، وكيف يستخدمها.</p>
 <h2 id="races-71-حالات-التسابق"><bdi>Races </bdi>(7.1 حالات التسابق)</h2>
 <p><img src="/arabic-cs-library/images/xv6/lock-0-smp.webp" alt="" id="fig:smp"></p>
-<p><strong>الشكل 7.1: معمارية SMP مبسّطة</strong></p>
+<span class="content-anchor" id="Fig7.1"></span><p id="fig-7-1"><strong>الشكل 7.1: معمارية SMP مبسّطة</strong></p>
 <p>ومثلًا على سبب حاجتنا إلى الأقفال، لنأخذ عمليتين لهما أولادٌ قد خرجوا، وتستدعيان نداء النظام <code>wait</code> على معالجتين مختلفتين. فـ<code>wait</code> يحرّر ذاكرة الولد. وعليه، على كلّ معالجة، ستستدعي النواة <code>kfree</code> لتحرير صفحات ذاكرة الولدين. ويحتفظ مخصّص النواة بقائمةٍ مترابطةٍ من الصفحات الحرّة: يستخرج <code>kalloc()</code> صفحةً من القائمة، ويدفع <code>kfree()</code> صفحةً إليها. ولكي نحصل على أفضل أداء، قد نأمل أن تُنفّذ نداءات <code>kfree</code> للعمليتين الأبَويتين على التوازي دون أن تنتظر إحداهما الأخرى، لكنّ ذلك لن يكون صحيحًا نظرًا إلى تنفيذ <code>kfree</code> في xv6.</p>
 <p>يفصّل الشكل <a href="#fig:smp">7.1</a> هذا السياق تفصيلًا أوسع: فقائمة الصفحات الحرّة المترابطة موجودةٌ في ذاكرةٍ تتشاركها المعالجتان، وهما تتعاملان مع القائمة باستخدام تعليمات التحميل والتخزين. (وفي الواقع، تملك المعالجات مخابئ، لكنّ نظم تعدد المعالجات تتصرف من ناحية المفهوم كما لو كانت هناك ذاكرة واحدة مشتركة.) فلو لم تكن هناك طلبات متزامنة، فلربما نفّذت عمليةَ الدفع <code>push</code> إلى قائمةٍ على النحو التالي:</p>
 <pre><code class="language-c">    <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">element</span> {</span>
@@ -116,7 +116,7 @@ release(&amp;lk);
    }
 </code></pre>
 <p><img src="/arabic-cs-library/images/xv6/lock-1-race.webp" alt="" id="fig:race"></p>
-<p><strong>الشكل 7.2: مثال على تسابق</strong></p>
+<span class="content-anchor" id="Fig7.2"></span><p id="fig-7-2"><strong>الشكل 7.2: مثال على تسابق</strong></p>
 <p>هذا التنفيذ صحيح إذا نُفّذ منفردًا. أمّا الشيفرة فليست صحيحة إذا نُفّذت أكثر من نسخةٍ منها تزامنيًا. فإن نفّذت معالجتان <code>push</code> في الوقت نفسه، فقد تنفّذ كلتاهما السطر 15 كما هو موضّح في الشكل <a href="#fig:smp">7.1</a>، قبل أن تنفّذ أيّهما السطر 16، مما ينتج عنه نتيجة خاطئة كما يوضّحه الشكل <a href="#fig:race">7.2</a>. سيكون هناك عندئذٍ عنصران في القائمة قيمة <code>next</code> فيهما هي القيمة السابقة نفسها لـ<code>list</code>. وحين يحدث إسنادان إلى <code>list</code> في السطر 16، فسيطغى الثاني على الأول؛ وسيضيع العنصر الذي أتمّ الإسناد الأول.</p>
 <p>إنّ التحديث الضائع في السطر 16 مثالٌ على <em>حالة التسابق (race)</em>. وحالة التسابق وضعٌ يُنال فيه موضع ذاكرة تزامنيًا، ويكون أحد الوصولين فيه كتابةً على الأقلّ. وكثيرًا ما تكون حالة التسابق علامةً على علة: إمّا تحديث ضائع (إذا كانت عمليات الوصول كتابات) أو قراءة بنية بياناتٍ لم تكتمل تحديثاتها. وتعتمد نتيجة حالة التسابق على الشيفرة الآلية التي يُنشئها المصرّف، وعلى توقيت المعالجتين المعنيتين، وعلى كيفية ترتيب نظام الذاكرة لعملياتهما، وكلّ ذلك قد يجعل الأخطاء الناجمة عن التسابق صعبة الإعادة والتنقيح. فمثلًا، قد تُغيّر إضافة عبارات الطباعة أثناء تنقيح <code>push</code> توقيت التنفيذ بما يكفي لإخفاء التسابق.</p>
 <p>والطريقة المعتادة لتجنّب التسابق هي استخدام قفل. وتضمن الأقفال <em>استبعادًا متبادلًا (mutual exclusion)</em>، فلا تستطيع معالجةٌ واحدةٌ في كل مرة سوى تنفيذ الأسطر الحسّاسة من <code>push</code>؛ وهذا يجعل السيناريو أعلاه مستحيلًا. والإصدار المُقفَل الصحيح من الشيفرة أعلاه يضيف بضعة أسطر فقط (المُظلّلة بالأصفر):</p>
@@ -171,7 +171,7 @@ release(&amp;lk);
 <p>ومثالٌ على الإقفال خشن الحُبيبات، فإنّ مخصّص xv6 في <code>kalloc.c</code> يملك قائمةً حرّةً واحدةً يحميها قفلٌ وحيد. فإن حاولت عمليّات متعددة على معالجات مختلفة أن تُخصّص صفحات في الوقت نفسه، فسيلزم كلٌّ منها أن ينتظر دوره بالدوران في <code>acquire</code>. والدوران يُهدر وقت المعالج، إذ ليس عملًا نافعًا. فإن أهدر تنازع القفل جزءًا ذا شأنٍ من وقت المعالج، فلربّما تحسّن الأداء بتغيير المخصّص ليكون له قائمة حرّة منفصلة لكلّ معالجة، لكلٍّ منها قفلها الخاصّ، بما يسمح بتخصيصٍ متوازيٍّ حقيقيّ.</p>
 <p>ومثالٌ على الإقفال دقيق الحُبيبات، فإنّ xv6 يملك قفلًا منفصلًا لكلّ ملفٍ، حتّى تستطيع العمليّات التي تُعالج ملفّات مختلفة أن تمضي غالبًا دون انتظار أقفال بعضها بعضًا. ويمكن جعل نظام إقفال الملفّات أدقّ حُبيباتٍ إن أراد المرء أن يسمح للعمليّات بالكتابة في مناطق مختلفة من الملفّ نفسه تزامنيًا. وفي نهاية المطاف، يلزم أن تستند قرارات حُبيبات الإقفال إلى متطلّبات الأداء وكذلك إلى اعتبارات التعقيد.</p>
 <p>وبينما تشرح الفصول اللاحقة كلّ جزءٍ من xv6، فإنّها ستذكر أمثلةً على استخدام xv6 الأقفال للتعامل مع التزامن. ولمحةً استباقية، يسرد الشكل <a href="#fig:locktable">7.3</a> جميع الأقفال في xv6.</p>
-<p><strong>الشكل 7.3: الأقفال في xv6</strong></p>
+<span class="content-anchor" id="Fig7.3"></span><span class="content-anchor" id="fig:locktable"></span><p id="fig-7-3"><strong>الشكل 7.3: الأقفال في xv6</strong></p>
 <table>
 <thead>
 <tr>
@@ -305,13 +305,13 @@ release(&amp;lk);
 </li>
 </ol>
 </section>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/interrupt/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Interrupts and device drivers (المقاطعات ومُشغّلات الأجهزة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/sched/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Scheduling (الجدولة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/xv6-lock--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/interrupt/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Interrupts and device drivers (المقاطعات ومُشغّلات الأجهزة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/sched/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Scheduling (الجدولة)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -319,8 +319,8 @@ release(&amp;lk);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

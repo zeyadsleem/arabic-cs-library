@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/framework-migration-patterns",
-  "title": "أنماط ترحيل أطر العمل",
+  "title": "Framework Migration Patterns (أنماط ترحيل أطر العمل)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبات تؤتمت نمط المغلّف المتكرر؟",
       "options": [
-        "`react-dom` و`vue`",
-        "`single-spa` و`qiankun`",
+        "`webpack` و`vite`",
         "`react2angular` و`ngVue`",
-        "`webpack` و`vite`"
+        "`single-spa` و`qiankun`",
+        "`react-dom` و`vue`"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«وتُؤتمت مكتبات مثل `react2angular` و`ngVue` الشكل المتكرر للمغلّف.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى يضيف GraphQL تعقيدًا دون حل مشكلة؟",
       "options": [
-        "حين تكون الواجهة بطيئة",
-        "حين تتعدد الفرق",
-        "حين تستخدم TypeScript",
-        "حين تكون واجهات REST مصمّمة جيدًا ولا يوجد جلب زائد أو N+1"
+        "حين تكون واجهات REST مصمّمة جيدًا ولا يوجد جلب زائد أو N+1",
+        "حين تستخدم TypeScript في المشروع بلا أي استثناء يُذكر",
+        "حين تتعدد الفرق على المنتج",
+        "حين تكون الواجهة بطيئة في التحميل"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«فإذا كانت واجهات REST لديك مصمّمة جيدًا وواجهتك الأمامية لا تعاني من الجلب الزائد أو مشكلات N+1، فـGraphQL يضيف تعقيدًا دون حل مشكلة.»"
     }

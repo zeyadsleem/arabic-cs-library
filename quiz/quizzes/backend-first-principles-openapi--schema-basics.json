@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما الحقول الثلاثة التي يبدأ بها الملف؟",
       "options": [
-        "title وversion وurl",
+        "openapi وinfo وpaths",
         "servers وtags وsecurity",
-        "components وwebhooks وinfo",
-        "openapi وinfo وpaths"
+        "title وversion وurl",
+        "components وwebhooks وinfo"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "الملف يبدأ بثلاثة حقول: openapi الذي يقول أي إصدار من المواصفة يتبع الملف، وinfo وفيه عنوان وإصدار، وpaths الذي يسرد endpoints الخدمة."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإلزامي في الجذر؟",
       "options": [
-        "openapi وinfo وأحد ثلاثة",
+        "كل الحقول بلا أي استثناء",
         "paths وservers وtags فقط",
-        "info وsecurity وtags معًا",
-        "كل الحقول بلا أي استثناء"
+        "openapi وinfo وأحد ثلاثة",
+        "info وsecurity وtags معًا"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "في الجذر ثلاثة حقول إلزامية هي openapi وinfo وواحد على الأقل من paths أو components أو webhooks، ثم اختياريًا servers وsecurity وtags."
     },
@@ -41,9 +41,9 @@
       "difficulty": 2,
       "prompt": "ما الإصداران المختلفان؟",
       "options": [
-        "الخادم والعميل في المشروع",
-        "المواصفة والـ API",
         "المسار والمورد في الخدمة",
+        "المواصفة والـ API",
+        "الخادم والعميل في المشروع",
         "الطلب والردّ في النقل"
       ],
       "answer": [
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "كيف يُكتب الجزء المتغيّر من المسار؟",
       "options": [
-        "بنقطة في آخره",
         "بشرطة مائلة قبله",
         "بين قوسين معقوفين",
+        "بنقطة في آخره",
         "بعد علامة استفهام"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "الجزء المتغيّر من المسار مثل معرّف المهمة يُكتب بين قوسين معقوفين لأنه لا يُعرف قبل النداء."
     }

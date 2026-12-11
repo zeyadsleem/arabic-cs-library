@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-7/4-data-processing",
+  "title": "معالجة البيانات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-7/4-data-processing//csv-delimiter",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل csv.reader بالوسيط delimiter=\";\"؟",
+      "options": [
+        "يقرأ كل سطر سلسلة واحدة بلا فصل",
+        "يحذف كل فاصلة منقوطة من الملف",
+        "يفصل الأسطر عند محرف السطر الجديد فقط",
+        "يفصل كل سطر عند الفاصلة المنقوطة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الفصل بالفاصل: «وتفصل محتوى كل سطر إلى قائمة باستخدام الفاصل ;»"
+    },
+    {
+      "id": "/book/mooc/part-7/4-data-processing//why-not-split",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا تكفي الدالة split بدل وحدة csv؟",
+      "options": [
+        "لأن split لا تعمل إلا على الأعداد الصحيحة",
+        "لأن split تفصل داخل السلاسل المقتبسة",
+        "لأن split تحذف الفواصل من نهاية الملف",
+        "لأن split أبطأ من وحدة csv في كل الحالات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الفصل الخاطئ: «واستخدام الدالة split سيفصل أيضًا داخل السلاسل النصية، وهو ما يُرجَّح أن يُفسد البيانات»"
+    },
+    {
+      "id": "/book/mooc/part-7/4-data-processing//json-purpose",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تُستخدم صيغة JSON كثيرًا؟",
+      "options": [
+        "في تخزين الصور داخل الملفات النصية",
+        "في حساب التواريخ والفروق بينها",
+        "في تشغيل الاختبارات الآلية للتمارين",
+        "في نقل البيانات بين التطبيقات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نقل البيانات: «وتُستخدم كثيرًا حين يلزم نقل البيانات بين التطبيقات»"
+    },
+    {
+      "id": "/book/mooc/part-7/4-data-processing//json-strict",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع ملفات JSON؟",
+      "options": [
+        "ملفات نصية بلا أي قواعد صياغة",
+        "ملفات نصية ذات صيغة صارمة",
+        "ملفات ثنائية لا تُقرأ بالمحررات",
+        "ملفات جداول تُفتح في برامج الجداول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "صيغة صارمة: «ملفات JSON هي ملفات نصية ذات صيغة صارمة»"
+    }
+  ]
+}

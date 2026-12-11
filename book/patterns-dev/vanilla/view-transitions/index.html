@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -84,7 +84,7 @@
 <h2 id="introduction-to-view-transitions-مقدمة-إلى-انتقال-العرض"><bdi>Introduction to View Transitions </bdi>(مقدمة إلى انتقال العرض)</h2>
 <p>تقدّم <a href="https://developer.chrome.com/docs/web-platform/view-transitions/">View Transitions API</a> طريقة بسيطة لانتقال أي تغيير بصري في DOM من حالة إلى الحالة التالية. وقد يشمل ذلك تغييرات صغيرة مثل إظهار محتوى أو إخفائه، أو تغييرات أوسع مثل الانتقال من صفحة إلى أخرى. وفيما يلي <a href="https://astro-movies.pages.dev/">عرض توضيحي</a> لـ View Transitions API في تطبيق SPA (تطبيق صفحة واحدة) <a href="https://github.com/Charca/astro-movies">src</a>:</p>
 <p>تتمركز واجهة JavaScript حول <code>document.startViewTransition(callback)</code>، حيث <code>callback</code> دالة تنشئ DOM عادةً ليحدّثه إلى الحالة الجديدة.</p>
-<p>لنأخذ إظهار عنصر `` وإخفائه مثالًا بسيطًا:</p>
+<p>لنأخذ إظهار عنصر  وإخفائه مثالًا بسيطًا:</p>
 <pre><code class="language-javascript"><span class="hljs-keyword">if</span> (<span class="hljs-variable language_">document</span>.<span class="hljs-property">startViewTransition</span>) {
 <span class="hljs-comment">// (check for browser support)</span>
 <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;click&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params">event</span>) {
@@ -105,7 +105,7 @@ animation-<span class="hljs-attr">duration</span>: 2s;
 </code></pre>
 <p>يمكن أيضًا لانتقالات العرض تحريك تغييرات متعددة بحركات أكثر تقدمًا تتجاوز التلاشي المتبادل الافتراضي. ومنح عناصر محددة اسم CSS خاصًا بـ<code>view-transition-name</code>، مع <code>containment</code> بقيمة <code>layout</code> أو <code>paint</code>، يمنح المطوّرين تحكمًا دقيقًا في كيفية انتقال العناصر، بما في ذلك عرضها وارتفاعها وموضعها. ويمكن لهذه الانتقالات المتقدمة أن تساعد فعليًا في توضيح التدفق من صفحة إلى أخرى.</p>
 <p>لنأخذ <a href="https://charming-crumble-af45ba.netlify.app/">معرض الصور</a> مثالًا:</p>
-<p>أوضح انتقال هو حجم الصورة وموضعها، إذ يتحقق تلقائيًا عند منح عنصر `` في كل صفحة الاسم الفريد نفسه <code>view-transition-name</code>، وقيمة CSS <code>containment</code> بقيمة <code>layout</code>. وفي هذا العرض التوضيحي، تكون أسماء <code>view-transition-name</code> مكتوبة مباشرة في سمتَي <code>style</code>، لكن يمكنك إضافتها ديناميكيًا أيضًا، مثلًا في معالج <code>onclick</code>، طالما كانت فريدة داخل الصفحة وأُضيفت قبل بدء الانتقال.</p>
+<p>أوضح انتقال هو حجم الصورة وموضعها، إذ يتحقق تلقائيًا عند منح عنصر  في كل صفحة الاسم الفريد نفسه <code>view-transition-name</code>، وقيمة CSS <code>containment</code> بقيمة <code>layout</code>. وفي هذا العرض التوضيحي، تكون أسماء <code>view-transition-name</code> مكتوبة مباشرة في سمتَي <code>style</code>، لكن يمكنك إضافتها ديناميكيًا أيضًا، مثلًا في معالج <code>onclick</code>، طالما كانت فريدة داخل الصفحة وأُضيفت قبل بدء الانتقال.</p>
 <p>تحتاج تفاصيل الصورة أدناه إلى قدر قليل من التنسيق الإضافي. لاحظ أن هناك حركة منزلقة متدرجة للدخول أو الخروج لكل سطر في التفاصيل.</p>
 <p>نمنح كل عنصر سطر اسم <code>view-transition-name</code> خاصًا به:</p>
 <pre><code class="language-javascript">figcaption h2 {
@@ -216,8 +216,8 @@ view-transition-<span class="hljs-attr">name</span>: photo-meta;
 <p>لتنفيذ ذلك، سنحتاج إلى الارتباط بأحداث التوجيه، وسيعتمد ذلك على الإطار أو المكتبة التي تستخدمها. على وجه الخصوص، سنحتاج إلى إشعارنا عندما ينتقل المستخدم. ومع Next.js، يمكننا استخدام <a href="https://nextjs.org/docs/api-reference/next/router#routerevents">حدث الموجّه <code>routeChangeStart</code></a> لبدء حركات الخروج، لكن لنرَ كيف يمكننا تحقيق ذلك <em>من دون</em> Next.js أو React أو HTML معروض بالكامل على العميل (client).</p>
 <h3 id="animating-server-side-rendered-multi-page-applications-with-turbo-and-turn-تحريك-تطبيقات-الصفحات-المتعددة-المعروضة-من-الخادم-باستخدام-turbo-وturn"><bdi>Animating Server-side Rendered Multi-page Applications with Turbo and Turn </bdi>(تحريك تطبيقات الصفحات المتعددة المعروضة من الخادم باستخدام Turbo وTurn)</h3>
 <p><strong>ملاحظة:</strong> هناك خطط لتعمل View Transition API مع التنقل متعدد الصفحات، أي من دون JavaScript. لكن قد تبقى واجهة JavaScript ضرورية للانتقالات الأكثر تقدمًا.</p>
-<p>يقدم <a href="https://turbo.hotwired.dev/">Turbo</a>، وهو جزء من مجموعة مكتبات <a href="https://hotwired.dev/">Hotwire</a> (لا ينبغي الخلط بينه وبين <a href="https://turbo.build/">Turbo من Vercel</a>)، نهج عرض يحسّن تطبيقات الصفحات المتعددة (MPAs) تدريجيًا. ويهدف إلى تحقيق سرعة SPA من دون الحاجة إلى هندسة شيفرتك كتطبيق معروض بالكامل على العميل (client)، وذلك من خلال التقاط نقرات الروابط وإرسال النماذج، وتنفيذ الطلب باستخدام JavaScript، واستبدال <code> بـ</code> الجديد من الاستجابة. وهكذا، إنه نهج هجين: يُنشأ HTML على الخادم (server)، لكن يُحدّث DOM عبر JavaScript.</p>
-<p><a href="https://github.com/domchristie/turn">Turn</a> مكتبة لتحريك التنقل بين الصفحات باستخدام Turbo. وهي تدعم منهجَي الحركة، رغم أن انتقالات العرض تجريبية حاليًا. يضيف Turn الصنفين <code>turn-before-exit</code> و<code>turn-exit</code> و<code>turn-enter</code> إلى عنصر `` في الأوقات المناسبة، مما يتيح للمطورين تخصيص الحركات.</p>
+<p>يقدم <a href="https://turbo.hotwired.dev/">Turbo</a>، وهو جزء من مجموعة مكتبات <a href="https://hotwired.dev/">Hotwire</a> (لا ينبغي الخلط بينه وبين <a href="https://turbo.build/">Turbo من Vercel</a>)، نهج عرض يحسّن تطبيقات الصفحات المتعددة (MPAs) تدريجيًا. ويهدف إلى تحقيق سرعة SPA من دون الحاجة إلى هندسة شيفرتك كتطبيق معروض بالكامل على العميل (client)، وذلك من خلال التقاط نقرات الروابط وإرسال النماذج، وتنفيذ الطلب باستخدام JavaScript، واستبدال  بـ الجديد من الاستجابة. وهكذا، إنه نهج هجين: يُنشأ HTML على الخادم (server)، لكن يُحدّث DOM عبر JavaScript.</p>
+<p><a href="https://github.com/domchristie/turn">Turn</a> مكتبة لتحريك التنقل بين الصفحات باستخدام Turbo. وهي تدعم منهجَي الحركة، رغم أن انتقالات العرض تجريبية حاليًا. يضيف Turn الصنفين <code>turn-before-exit</code> و<code>turn-exit</code> و<code>turn-enter</code> إلى عنصر  في الأوقات المناسبة، مما يتيح للمطورين تخصيص الحركات.</p>
 <p>لتشغيله، أضف السمتين <code>data-turn-exit</code> و<code>data-turn-enter</code> إلى العناصر التي تريد تحريكها، ثم طبّق أنماط CSS. على سبيل المثال، لحركة التلاشي عند الدخول والخروج:</p>
 <pre><code class="language-javascript">html.<span class="hljs-property">turn</span>-exit [data-turn-exit] {
 animation-<span class="hljs-attr">name</span>: fade-out;
@@ -263,13 +263,13 @@ animation-fill-<span class="hljs-attr">mode</span>: forwards;
 <p>Twitter</p>
 <p>الموقع</p>
 <p>Github</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vanilla/tree-shaking"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Tree Shaking (إزالة الشيفرة الميتة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vanilla/virtual-lists"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>List Virtualization (افتراضية القوائم)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/patterns-dev-vanilla--view-transitions.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/vanilla/tree-shaking"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Tree Shaking (إزالة الشيفرة الميتة)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/vanilla/virtual-lists"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>List Virtualization (افتراضية القوائم)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -277,8 +277,8 @@ animation-fill-<span class="hljs-attr">mode</span>: forwards;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

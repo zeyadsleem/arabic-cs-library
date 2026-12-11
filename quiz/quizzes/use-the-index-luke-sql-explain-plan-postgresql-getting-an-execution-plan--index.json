@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-postgresql-getting-an-execution-plan/index",
-  "title": "الحصول على خطة تنفيذ من PostgreSQL",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "منذ أيّ إصدارٍ يؤجّل PostgreSQL إنشاء خطة التنفيذ إلى وقت التنفيذ؟",
       "options": [
         "9.2",
-        "8.4",
         "12",
-        "16"
+        "16",
+        "8.4"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما القيد المهم عند استخدام `explain` مع وسائط الربط في PostgreSQL؟",
       "options": [
-        "يجب حذف الفهرس أولاً",
-        "تعمل فقط على PostgreSQL 9",
         "لا يمكن شرحها بهذه الطريقة بل يجب تحضير العبارة أولاً",
-        "تعطي خطة خاطئة دائماً"
+        "تعطي خطة خاطئة دائماً في كل نسخة من نسخها منها",
+        "يجب حذف الفهرس أولاً",
+        "تعمل فقط على PostgreSQL 9"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«لا يمكن شرحها بهذه الطريقة — بل يجب تحضيرها أولاً:»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 3,
       "prompt": "ما الخيار الذي أدخله PostgreSQL 16 للحصول على خطة تنفيذ لا تراعي القيم الفعلية لوسائط الربط؟",
       "options": [
-        "`force_generic`",
-        "`generic_plan`",
         "`plan_cache_off`",
-        "`no_bind`"
+        "`force_generic`",
+        "`no_bind`",
+        "`generic_plan`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«وللحصول على خطة تنفيذ لا تراعي القيم الفعلية لوسائط الربط، أدخل PostgreSQL 16 [خيار `generic_plan` في `explain`»"
     }

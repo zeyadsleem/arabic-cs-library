@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -129,7 +129,7 @@
 </ul>
 <p>ويستخدم Git أيضًا رسمًا بيانيًا موجَّهًا خاليًا من الدورات، غير أنّ ذلك هذه المرة لتخزين تاريخه. ويتضمّن كل إصدار بيانات وصفية عن أسلافه؛ ويمكن أن يكون لأحد الإصدارات في Git عددٌ من إصداراته الـ <strong>parent commits (الأبيّة)</strong> يساوي صفرًا أو كثيرًا (نظريًّا بلا حدّ). فعلى سبيل المثال، يكون للإصدار الأول في مستودع Git عدد أباء يساوي صفرًا، في حين تكون لنتائج <strong>three-way merge (الدمج الثلاثي)</strong> ثلاثة أباء.</p>
 <p>وهناك فرق أساسي آخر بين Git وبين Subversion وأسلافه ذوي التاريخ الخطّي، وهو قدرته على دعم الـ <strong>branching (التفريع)</strong> مباشرةً، بحيث يسجّل معظم حالات تاريخ الدمج.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-git-dag-example.webp" alt="" id="fig.git.dag"> الشكل 6.1: مثال على تمثيل بـ DAG في Git</p>
+<span class="content-anchor" id="Fig6.1"></span><p id="fig-6-1"><img src="/arabic-cs-library/images/aosabook/v2-git-dag-example.webp" alt="" id="fig.git.dag"> الشكل 6.1: مثال على تمثيل بـ DAG في Git</p>
 <p>يتيح Git قدرةً كاملة على التفريع باستخدام DAGs لتخزين المحتوى. ويرتبط تاريخ الملف صعودًا عبر بنيته الدائرية (عبر عقدٍ تمثّل الأدلّة) حتى دليل الجذر، الذي يُربط بدوره بعقدة إصدار. ويمكن بدورها لعقدة الإصدار هذه أن يكون لها واحد أو أكثر من الآباء. وهذا يمنح Git خاصيتين تتيحان لنا استنتاج التاريخ والمحتوى على نحو أكثر تحديدًا مما تفعله عائلة VCS المشتقّة من RCS، وهي:</p>
 <ul>
 <li>عندما تمتلك عقدة محتوى (أي ملف أو دليل) في الرسم البياني هوية المرجع نفسها (تجزئة SHA في Git) التي تمتلكها في إصدار آخر، فإنّ العقدتين مضمونَتان على احتوائهما المحتوى نفسه، مما يتيح لـ Git اختصار مقارنة المحتوى بكفاءة.</li>
@@ -230,7 +230,7 @@
 </code></pre>
 <p>وما نراه هنا في بدايته هو تمثيل المحتوى داخل قاعدة بيانات كائنات Git.</p>
 <h2 id="66-the-object-database-قاعدة-بيانات-الكائنات"><bdi>6.6. The Object Database </bdi>(قاعدة بيانات الكائنات)</h2>
-<p><img src="/arabic-cs-library/images/aosabook/v2-git-object-hierarchy.webp" alt="" id="fig.git.objects"> الشكل 6.2: كائنات Git</p>
+<span class="content-anchor" id="Fig6.2"></span><p id="fig-6-2"><img src="/arabic-cs-library/images/aosabook/v2-git-object-hierarchy.webp" alt="" id="fig.git.objects"> الشكل 6.2: كائنات Git</p>
 <p>يمتلك Git أربعة أنواع أساسية من الكائنات البدائية التي يُبنى حولها كل نوع من المحتوى في المستودع المحلّي. ولكل نوع من الكائنات السمات التالية: <em>النوع</em> و<em>الحجم</em> و<em>المحتوى</em>. وأنواع الكائنات البدائية هي:</p>
 <ul>
 <li>*الـ <strong>tree (الشجرة)</strong>: قد يكون عنصر في الشجرة شجرةً أخرى أو كائنًا ثنائيًا (blob) عند تمثيل دليل محتوى.</li>
@@ -248,13 +248,13 @@
 <p>ورغم النتائج المرغوبة للتخزين القائم على DAGs، سواءً لتخزين المحتوى أو لتواريخ الدمج، فإنّ التخزين بالفروق (delta) سيكون أكثر إحكامًا للمساحة من استخدام كائنات DAG *الـ <strong>loose (منفصلة)</strong> في كثير من المستودعات.</p>
 <h2 id="67-storage-and-compression-techniques-تقنيات-التخزين-والضغط"><bdi>6.7. Storage and Compression Techniques </bdi>(تقنيات التخزين والضغط)</h2>
 <p>يعالج Git مشكلة مساحة التخزين بحزم الكائنات في صيغة مضغوطة، مستخدمًا ملف فهرس يشير إلى إزاحات (offsets) لتحديد مواضع كائنات بعينها في الملف *الـ <strong>packed (المحزوم)</strong> المقابل.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-git-packed-format.webp" alt="" id="fig.git.pack"> الشكل 6.3: مخطّط لملف حزمة مع ملف الفهرس المقابل</p>
+<span class="content-anchor" id="Fig6.3"></span><p id="fig-6-3"><img src="/arabic-cs-library/images/aosabook/v2-git-packed-format.webp" alt="" id="fig.git.pack"> الشكل 6.3: مخطّط لملف حزمة مع ملف الفهرس المقابل</p>
 <p>يمكننا عدّ الكائنات المنفصلة (أي غير المحزومة) في مستودع Git المحلّي باستخدام <code>git count-objects</code>. ويمكننا الآن أن نطلب من Git حزم الكائنات المنفصلة في قاعدة بيانات الكائنات، وحذف الكائنات المنفصلة المحزومة سلفًا، والبحث عن ملفات حزم مكرّرة باستخدام أوامر Git من نوع plumbing إن رغبنا في ذلك.</p>
 <p>لقد تطوّرت <strong>pack file (صيغة ملف الحزمة)</strong> في Git، إذ خزّنت الصيغة الأولية مجاميع التحقّق CRC لملف الحزمة وملف الفهرس داخل ملف الفهرس نفسه. غير أنّ هذا ترك احتمالًا لتلف في البيانات المضغوطة لا يمكن اكتشافه، إذ إنّ مرحلة <strong>repacking (إعادة الحزم)</strong> لم تتضمّن أي فحوص إضافية. وتُغلب النسخة الثانية من صيغة ملف الحزمة هذه المشكلة بإدراج مجاميع تحقّق CRC لكل كائن مضغوط في ملف فهرس الحزمة. كما تسمح النسخة الثانية بملفات حزم تتجاوز 4 غيغابايت، وهو ما لم تدعمه الصيغة الأولية. وللكشف السريع عن تلف ملف الحزمة، يحتوي طرف ملف الحزمة على تجزئة SHA1 بطول 20 بايت تمثّل مجموع القائمة المرتّبة لجميع تجزئات SHA في ذلك الملف. ويصبّ تركيز صيغة ملف الحزمة الأحدث في تلبية هدف Git الثاني في سهولة الاستخدام، وهو الحماية من تلف البيانات.</p>
 <p>أمّا الاتصال البعيد، فإنّ Git يحسب الإصدارات والمحتوى الذي يلزم إرساله عبر الشبكة لمزامنة المستودعات (أو فرع واحد فحسب)، ويولّد صيغة ملف الحزمة أثناء التشغيل <strong>on the fly</strong> ليُرسلها لاحقًا باستخدام البروتوكول الذي يطلبه العميل.</p>
 <h2 id="68-merge-histories-تواريخ-الدمج"><bdi>6.8. Merge Histories </bdi>(تواريخ الدمج)</h2>
 <p>كما ذُكر سابقًا، يختلف Git جوهريًا في نهج تواريخ الدمج عن عائلة VCS المشتقّة من RCS. فمثلًا يمثّل Subversion تاريخ الملفات أو الأشجار في تسلسل خطّي؛ فأيّ ما يحمل رقم مراجعة أعلى يحلّ محلّ كلّ ما سبقه. والتفريع (branching) غير مدعوم بشكل مباشر، بل فقط عبر بنية أدلّة غير مفروضة الضوابط داخل المستودع.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-git-merge-history.webp" alt="" id="fig.git.merge"> الشكل 6.4: مخطّط يُظهر نَسَب تاريخ الدمج</p>
+<span class="content-anchor" id="Fig6.4"></span><p id="fig-6-4"><img src="/arabic-cs-library/images/aosabook/v2-git-merge-history.webp" alt="" id="fig.git.merge"> الشكل 6.4: مخطّط يُظهر نَسَب تاريخ الدمج</p>
 <p>لنستخدم أولًا مثالًا لنبيّن كيف يمكن أن يكون هذا إشكاليًا عند صيانة عدة فروع لعمل ما. ثمّ سننظر في سيناريو لنظهر حدوده.</p>
 <p>عند العمل على «فرع» في Subversion عند الموقع المعتاد <code>branches/branch-name</code>، فإنّنا نعمل في شجرة أدلّة فرعية مجاورة لـ <code>trunk</code> (حيث تقيم عادةً الشيفرة الحيّة أو ما يقابلها من <em>master</em>). ولنفترض أنّ هذا الفرع يمثّل تطويرًا متوازيًا لشجرة <code>trunk</code>.</p>
 <p>فمثلًا، قد نكون نعيد كتابة قاعدة شيفرة لاستخدام قاعدة بيانات مختلفة. وفي منتصف إعادة الكتابة نرغب في دمج تغييرات <strong>upstream (المصدر الأصلي)</strong> من شجرة فرع أخرى (ليست trunk). ندمج هذه التغييرات، يدويًا عند الضرورة، ثمّ نُكمل إعادة الكتابة. وفي وقت لاحق من اليوم نفسه ننهي تغييرات شيفرة الترحيل إلى مورّد قاعدة بيانات جديد على فرعنا <code>branches/branch-name</code> وندمج تغييراتنا في <code>trunk</code>. والمشكلة في طريقة تعامل VCS ذات التاريخ الخطّي مثل Subversion مع هذا الموقف هي عدم وجود أي وسيلة لمعرفة أنّ مجموعات التغييرات من الفرع الآخر صارت مشمولة الآن داخل trunk.</p>
@@ -286,7 +286,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -294,8 +294,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

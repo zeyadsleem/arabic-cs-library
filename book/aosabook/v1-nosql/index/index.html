@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -195,7 +195,7 @@
 <p>توزّع <strong>hash functions (دوالّ التجزئة)</strong> الجيدة مجموعةَ مفاتيحٍ بطريقةٍ متّسمة. وهذا يجعلها أداةً قويّةً لتوزيع أزواج المفتاح والقيمة على عدّة خوادم. والأدبيّة العلمية حول تقنيةٍ تُدعى <strong>consistent hashing (التجزئة المتّسقة)</strong> واسعة، وكانت أولى تطبيقاتها على مخازن البيانات في أنظمةٍ تُدعى <strong>distributed hash tables, DHTs (جداولُ التجزئة الموزّعة)</strong>. وقد تبنّت أنظمة NoSQL المبنيّة على مبادئ Dynamo من Amazon تقنية التوزيع هذه، وهي تظهر في Cassandra وVoldemort وRiak.</p>
 <h4><bdi>Hash Rings by Example </bdi>(حلقات التجزئة بالأمثلة)</h4>
 <p><img src="/arabic-cs-library/images/aosabook/v1-nosql-hashring.webp" alt="حلقة جدول تجزئة موزّع" id="fig.nosql.hashring"></p>
-<p>الشكل 13.1: حلقة جدول تجزئة موزّع</p>
+<span class="content-anchor" id="Fig13.1"></span><p id="fig-13-1">الشكل 13.1: حلقة جدول تجزئة موزّع</p>
 <p>تعمل حلقاتُ التجزئة المتّسقة على النحو التالي. لنفترض لدينا دالةُ تجزئة <code>H</code> تربط المفاتيح بقيمَ أعدادٍ صحيحةٍ كبيرةٍ موزّعةٍ بانتظام. يمكننا تشكيل حلقةِ أعدادٍ في المدى [1, L] تلتفّ حول نفسها بهذه القيم، عبر أخذ H(key) mod L من أجل عددٍ صحيح L كبيرٍ نسبيًّا. وسيُنتج هذا ربطًا لكلّ مفتاحٍ ضمن المدى [1,L]. أمّا حلقةُ التجزئة المتّسقة للخوادم فتُشكَّل بأخذ المعرّف الفريد لكلّ خادم (ولعنوانه IP مثلًا)، وتطبيق H عليه. ويمكنك استكشاف طريقة عمل هذه الآلية بالنظر إلى حلقة التجزئة المشكلة من خمسة خوادم (<code>A</code>-<code>E</code>) في <a href="#fig.nosql.hashring">الشكل 13.1</a>.</p>
 <p>وهناك اخترنا <code>L = 1000</code>. لنفترض أنّ <code>H(A) mod L = 7</code>، و<code>H(B) mod L = 234</code>، و<code>H(C) mod L = 447</code>، و<code>H(D) mod L = 660</code>، و<code>H(E) mod L = 875</code>. أصبحنا الآن قادرين على تحديد الخادم الذي ينبغي أن يعيش فيه أيّ مفتاح. ونفعل ذلك بربط كلّ المفاتيح بخادمٍ بمعرفة ما إذا كان يقع في المدى بين ذلك الخادم والتالي له في الحلقة. فمثلًا، الخادم <code>A</code> مسؤول عن المفاتيح التي تقع قيمةُ تجزئتها في المدى [7,233]، والخادم <code>E</code> مسؤول عن المفاتيح الواقعة في المدى [875, 6] (وهذا المدى يلتفّ حول نفسه عند 1000). فإذا كان <code>H('employee30') mod L = 899</code>، فسيخزّنه الخادم <code>E</code>، وإذا كان <code>H('employee31') mod L = 234</code>، فسيخزَّن على الخادم <code>B</code>.</p>
 <h4><bdi>Replicating Data </bdi>(تكرار البيانات)</h4>
@@ -211,7 +211,7 @@
 <p>تصف ورقة BigTable من Google تقنيةً هرميةً للتقسيم حسب المدى لتجزئة البيانات إلى <strong>tablets (ألواح)</strong>. ويخزّن اللوح مدىً من مفاتيح الصفوف وقيمَها داخل عائلة أعمدة. ويحتفظ بجميع السجلّات وبنى البيانات اللازمة للإجابة عن الاستعلامات الخاصة بالمفاتيح في مداه المُسند إليه. وتخدم خوادمُ الألواح عدّة ألواحٍ بحسب الحمل الذي يتعرّض له كلّ لوح.</p>
 <p>يُحتفظ بحجم كلّ لوحٍ في المدى 100-200 ميغابايت. ومع تغيّر أحجام الألواح، يمكن أن يُدمج لوحان صغيران لهما مدَياتٌ متجاورة، أو أن يُقسَّم لوحٌ كبيرٌ إلى اثنين. ويحلّل خادمٌ <strong>master (رئيسي)</strong> حجمَ اللوح وحمولَه وتوافرَ خوادم الألواح. ويضبط الخادمُ الرئيسي أيّ خادم ألواحٍ يخدم أيّ ألواحٍ في كلّ لحظة.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-nosql-bigtable.webp" alt="التقسيم حسب المدى المعتمد على BigTable" id="fig.nosql.bigtable"></p>
-<p>الشكل 13.2: التقسيم حسب المدى المعتمد على BigTable</p>
+<span class="content-anchor" id="Fig13.2"></span><p id="fig-13-2">الشكل 13.2: التقسيم حسب المدى المعتمد على BigTable</p>
 <p>يحتفظ الخادمُ الرئيسي بإسناد الألواح في جدولٍ للبيانات الوصفية. ولأنّ هذه البيانات الوصفية يمكن أن تكبر، فإنّ جدول البيانات الوصفية نفسه مجزَّعٌ إلى ألواحٍ تربط مدَيات المفاتيح بالألواح وبخوادم الألواح المسؤولة عن تلك المدَيات. ويؤدّي هذا إلى تسلسلٍ هرميٍّ من ثلاث طبقاتٍ يتبعه العميل للعثور على مفتاحٍ على خادم الألواح الذي يستضيفه، كما هو مبيَّن في <a href="#fig.nosql.bigtable">الشكل 13.2</a>.</p>
 <p>ولننظر إلى مثال. عميلٌ يبحث عن المفتاح <code>900</code> سيُرسل الاستعلام إلى الخادم <code>A</code>، الذي يخزّن لوح البيانات الوصفية من المستوى 0. ويحدّد هذا اللوحُ لوحَ البيانات الوصفية من المستوى 1 على الخادم 6 الذي يحتوي مدَيات المفاتيح 500-1500. فيرسل العميلُ طلبًا إلى الخادم <code>B</code> بهذا المفتاح، فيردّ بأنّ اللوح الذي يحتوي المفاتيح 850-950 موجودٌ في لوحٍ على الخادم C. وأخيرًا، يرسل العميلُ طلبَ المفتاح إلى الخادم <code>C</code>، فيحصل على بيانات الصفّ لاستعلامه. وقد تكون ألواحُ البيانات الوصفية في المستويين 0 و1 مخزَّنةً في ذاكرة العميل المؤقتة، ما يتجنّب تحميل خوادم ألواحها حمولةً زائدةً بسبب الاستعلامات المتكرّرة. وتشرح ورقة BigTable أنّ هذا التسلسل الهرمي ثلاثي الطبقات يمكنه استيعاب 261 بايتٍ من التخزين باستخدام ألواحٍ حجمها 128 ميغابايت.</p>
 <h4><bdi>Handling Failures </bdi>(معالجة الأعطال)</h4>
@@ -317,7 +317,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -325,8 +325,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

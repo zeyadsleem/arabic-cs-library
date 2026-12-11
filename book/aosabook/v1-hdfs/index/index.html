@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -112,7 +112,7 @@
 <p>وكما في معظم أنظمة الملفات التقليدية، يوفّر HDFS عمليات قراءة الملفات وكتابتها وحذفها، وعمليات إنشاء المجلّدات وحذفها. ويُشير المستخدم إلى الملفات والمجلّدات عبر مسارات داخل مساحة الأسماء. ولا يحتاج تطبيق المستخدم إلى معرفة أنّ البيانات الوصفية لنظام الملفات والتخزين موزّعان على خوادم مختلفة، أو أنّ للكتل نسخًا متعدّدة.</p>
 <p>عندما يقرأ تطبيق ملفًّا، يسأل عميل HDFS أوّلًا NameNode عن قائمة DataNodes التي تستضيف نسخ كتل الملف. وتُرتَّب هذه القائمة حسب مسافة طوبولوجيا الشبكة عن العميل. ثمّ يتواصل العميل مع DataNode مباشرةً ويطلب نقل الكتلة المطلوبة. أمّا حين يكتب العميل، فيسأل أوّلًا NameNode أن يختار DataNodes تستضيف نسخ الكتلة الأولى من الملف. ثمّ ينظّم العميل خطّ أنابيب (pipeline) من عقدة إلى عقدة ويرسل البيانات. وحين تمتلئ الكتلة الأولى، يطلب العميل اختيار DataNodes جديدة تستضيف نسخ الكتلة التالية. ويُنظَّم خطّ أنابيب جديد، ويرسل العميل بقية بايتات الملف. ومن المرجَّح أن يكون اختيار DataNodes مختلفًا لكلّ كتلة. وتمرّ التفاعلات بين العميل وNameNode وDataNodes كما هي موضَّحة في <a href="#fig.hdfs.file">الشكل 8.1</a>.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-hdfs-CreateFile.webp" alt="عميل HDFS ينشئ ملفًّا جديدًا" id="fig.hdfs.file"></p>
-<p>الشكل 8.1: عميل HDFS ينشئ ملفًّا جديدًا</p>
+<span class="content-anchor" id="Fig8.1"></span><p id="fig-8-1">الشكل 8.1: عميل HDFS ينشئ ملفًّا جديدًا</p>
 <p>وبخلاف أنظمة الملفات التقليدية، يوفّر HDFS الـ API تكشف مواضع كتل الملف. ويتيح ذلك للتطبيقات مثل إطار عمل MapReduce أن تجدول المهمة حيث توجد البيانات، وبذلك يتحسّن أداء القراءة. كما يتيح للتطبيق ضبط <strong>replication factor (عامل التكرار)</strong> للملف. ويكون عامل التكرار الافتراضي للملف ثلاثة. أمّا الملفات الحرجة أو كثيرة الاستخدام، فإنّ رفع عامل التكرار يزيد تحمّلها للأعطال ويرفع عرض نطاق القراءة.</p>
 <h3 id="825-checkpointnode">8.2.5. CheckpointNode</h3>
 <p>إضافةً إلى دوره الرئيسي في خدمة طلبات العملاء، يمكن لـ NameNode في HDFS أن يؤدّي بدلًا من ذلك أحد دورين آخرين: CheckpointNode أو BackupNode. ويُحدَّد الدور عند بدء تشغيل العقدة.</p>
@@ -138,7 +138,7 @@
 <p>يتألّف ملفّ HDFS من كتل. وحين تظهر الحاجة إلى كتلة جديدة، يخصّص NameNode كتلة بمعرّف كتلة فريد ويحدّد قائمة DataNodes تستضيف نسخها. وتُشكّل DataNodes <strong>pipeline (خط الأنابيب)</strong>، يكون ترتيبه بحيث يُصغّر مجموع مسافة الشبكة من العميل إلى آخر DataNode في الخطّ. وتُدفع البايتات إلى خطّ الأنابيب على هيئة تسلسل من الـ <strong>packets (الحِزَم)</strong>. أمّا البايتات التي يكتبها التطبيق أوّلًا فتُخزَّن مؤقّتًا عند العميل. وبعد امتلاء مخزن الحزمة (عادةً 64 كيلوبايت)، تُدفع البيانات إلى خطّ الأنابيب. ويمكن دفع الحزمة التالية إلى خطّ الأنابيب قبل تسلّم إيذاك الحزم السابقة. ويحدّ حجم نافذة الحزم المعلّقة عند العميل من عدد الحزم المعلّقة.</p>
 <p>بعد كتابة البيانات في ملفّ HDFS، لا يقدّم HDFS أيّ ضمان بأنّ البيانات ستكون مرئية لقارئ جديد قبل إغلاق الملف. فإذا احتاج تطبيق المستخدم إلى هذا الضمان، فيستطيع أن يستدعي صراحةً عملية <code>hflush</code>. عندئذٍ تُدفع الحزمة الحالية فورًا إلى خطّ الأنابيب، وتنتظر عملية <code>hflush</code> حتى إيذاك جميع DataNodes في الخطّ بنجاح الإرسال. وعندئذٍ نكون على يقين من أنّ جميع البيانات المكتوبة قبل عملية <code>hflush</code> أصبحت مرئية للقرّاء.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-hdfs-Pipeline.webp" alt="خطّ أنابيب البيانات أثناء كتابة كتلة" id="fig.hdfs.pipe"></p>
-<p>الشكل 8.2: خطّ أنابيب البيانات أثناء كتابة كتلة</p>
+<span class="content-anchor" id="Fig8.2"></span><p id="fig-8-2">الشكل 8.2: خطّ أنابيب البيانات أثناء كتابة كتلة</p>
 <p>إذا لم يحدث أيّ خطأ، فإنّ بناء الكتلة يمرّ بثلاث مراحل كما هو مبيَّن في <a href="#fig.hdfs.pipe">الشكل 8.2</a>، ويوضّح ذلك خطّ أنابيب من ثلاث DataNodes (DN) وكتلة من خمس حِزَم. وفي الصورة، تمثّل الخطوط الغامقة حِزَم البيانات، والخطوط المتقطّعة رسائل الإيذاك، والخطوط الرفيعة رسائل التحكّم في إعداد خطّ الأنابيب وإغلاقه. وتمثّل الخطوط الرأسية النشاط عند العميل وعند DataNodes الثلاثة، حيث يتقدّم الزمن من الأعلى إلى الأسفل. الفترة من <code>t0</code> إلى <code>t1</code> هي مرحلة إعداد خطّ الأنابيب. أمّا الفترة من <code>t1</code> إلى <code>t2</code> فهي مرحلة بثّ البيانات، حيث <code>t1</code> هو الوقت الذي تُرسَل فيه أول حزمة بيانات و<code>t2</code> هو الوقت الذي يُستلم فيه إيذاك آخر حزمة. وهنا تنقل عملية <code>hflush</code> الحزمة <code>packet 2</code>. ويصاحب تنبيه hflush بيانات الحزمة ولا يُعدّ عملية منفصلة. أمّا الفترة الأخيرة من <code>t2</code> إلى <code>t3</code> فهي مرحلة إغلاق خطّ الأنابيب لهذه الكتلة.</p>
 <p>في عنقود يتألّف من آلاف العقد، تكون أعطال العقد (وأكثرها شيوعًا أعطال التخزين) أمرًا يوميًّا. وقد تتلف النسخة المخزَّنة على DataNode بسبب أعطال في الذاكرة أو القرص أو الشبكة. ويولّد HDFS <strong>checksums (مجاميع التحقّق)</strong> لكلّ كتلة بيانات في ملفّ HDFS ويخزّنها. وتتحقّق منها عميل HDFS أثناء القراءة، ليساعد ذلك في كشف أيّ تلف ينشأ عن العميل أو DataNodes أو الشبكة. وحين ينشئ العميل ملفّ HDFS، فإنّه يحسب تسلسل مجاميع التحقّق لكلّ كتلة ويرسله إلى DataNode مع البيانات. ويخزّن DataNode مجاميع التحقّق في ملفّ بيانات وصفية منفصل عن ملفّ بيانات الكتلة. وحين يقرأ HDFS ملفًّا، تُشحن بيانات كلّ كتلة ومجاميع تحقّقها إلى العميل. فيحسب العميل مجموع التحقّق للبيانات المستلَمة ويتحقّق من أنّ مجاميع التحقّق المحسوبة حديثًا تطابق المجاميع التي استلمها. فإن لم تتطابق، يُبلّغ العميل NameNode بأنّ النسخة تالفة، ثمّ يجلب نسخة أخرى من الكتلة من DataNode آخر.</p>
 <p>حين يفتح العميل ملفًّا للقراءة، فإنّه يجلب من NameNode قائمة الكتل ومواضع كلّ نسخة كتلة. وتُرتَّب مواضع كلّ كتلة حسب مسافتها عن القارئ. وحين يقرأ محتوى كتلة، يجرّب العميل أقرب نسخة أولًا. فإذا أخفقت محاولة القراءة، يجرّب العميل النسخة التالية بالتسلسل. وقد تفشل القراءة إذا كانت DataNode الهدف غير متاحة، أو إذا لم تعد العقدة تستضيف نسخة من الكتلة، أو إذا ثبت تلف النسخة عند اختبار مجاميع التحقّق.</p>
@@ -147,7 +147,7 @@
 <h3 id="832-block-placement-موضع-الكتل"><bdi>8.3.2. Block Placement </bdi>(موضع الكتل)</h3>
 <p>في العنقود الكبير، قد لا يكون عمليًّا وصل كلّ العُقد في طوبولوجيا مسطّحة. ومن الممارسات الشائعة توزيع العُقد على عدّة <strong>racks (رفوف)</strong>. تتشارك عقد الرفّ الواحد <strong>switch (مفتاح تبديل)</strong>، وترتبط مفاتيح تبديل الرفوف بـ<strong>core switches (مفاتيح تبديل أساسية)</strong> أو أكثر. ولا بدّ من أن يمرّ الاتصال بين عقدتين في رفوف مختلفين عبر عدّة مفاتيح تبديل. وفي معظم الحالات، يكون عرض نطاق الشبكة بين العُقد داخل الرفّ الواحد أكبر من عرض نطاق الشبكة بين العُقد في رفوف مختلفة. ويصف <a href="#fig.hdfs.clus">الشكل 8.3</a> عنقودًا من رفّين، في كلّ منهما ثلاث عقد.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-hdfs-Cluster.webp" alt="طوبولوجيا العنقود" id="fig.hdfs.clus"></p>
-<p>الشكل 8.3: طوبولوجيا العنقود</p>
+<span class="content-anchor" id="Fig8.3"></span><p id="fig-8-3">الشكل 8.3: طوبولوجيا العنقود</p>
 <p>يقدّر HDFS عرض نطاق الشبكة بين عقدتين بواسطة المسافة بينهما. وتُفترض المسافة من العقدة إلى العقدة الأمّ مساويةً واحدًا. ويمكن حساب المسافة بين عقدتين بجمع المسافتين إلى <strong>closest common ancestor (أقرب سلف مشترك)</strong> بينهما. كلّما قصُرت المسافة بين عقدتين، زاد عرض النطاق الذي يمكنهما استخدامه لنقل البيانات.</p>
 <p>يسمح HDFS للمدير بتهيئة <strong>script (سكربت)</strong> يُعيد تعريف رفّ عقدة ما انطلاقًا من عنوانها. وNameNode هو المكان المركزي الذي يحلّ موقع كلّ DataNode من حيث الرفّ. وحين يسجّل DataNode نفسه لدى NameNode، ينفّذ NameNode السكربت المهيّأ ليقرّر أيّ رفّ تنتمي إليه العقدة. وإذا لم تكن هناك سكربتات مهيّأة من هذا النوع، فإنّ NameNode يفترض أنّ جميع العُقد تنتمي إلى رفّ افتراضيّ واحد.</p>
 <p>إنّ موضع النسخ المكرّرة أمر حاسم في موثوقية بيانات HDFS وفي أداء القراءة/الكتابة. وينبغي لسياسة جيدة لوضع النسخ أن تحسّن موثوقية البيانات وتوافرها واستخدام عرض نطاق الشبكة. ويوفّر HDFS حاليًا واجهة قابلة للتهيئة لسياسة وضع الكتل، كي يتمكّن المستخدمون والباحثون من تجربة واختبار سياسات بديلة تكون مثلى لتطبيقاتهم.</p>
@@ -216,7 +216,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -224,8 +224,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

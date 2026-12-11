@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -107,7 +107,7 @@
 <p>إنّ بناء نظام تحكّم بالإصدارات موزّع يستتبع بطبيعة الحال تحديات، وكثير منها متأصّل في أي نظام موزّع. أولًا، بينما كان خادم التحكّم بالمصادر في الأنظمة المركزية يوفّر دائمًا <strong>canonical (رؤية معتمدة)</strong> للتاريخ، فإنّ الأمر لا يقابله شيءٌ في نظام التحكّم الموزّع. إذ يمكن إصدار مجموعات التغييرات على التوازي، ممّا يجعل ترتيب المراجعات زمنيًا في أي مستودع بعينه مستحيلًا.</p>
 <p>الحل الذي تبنّته الأنظمة كلها تقريبًا هو استخدام <strong>directed acyclic graph (رسم بياني موجَّه خالٍ من الدورات، DAG)</strong> لمجموعات التغييرات بدلًا من ترتيب خطّي (<a href="#fig.hg.dag">الشكل 12.1</a>). أي أنّ مجموعة التغييرات المُصدَرة حديثًا هي المراجعة الفرعية للمراجعة التي استُنِدَت إليها، ولا يمكن لأي مراجعة أن تعتمد على نفسها أو على مراجعاتها التفرعية. وفي هذا المخطّط لدينا ثلاثة أنواع خاصة من المراجعات: <em>root revisions (المراجعات الجذرية)</em> التي لا أب لها (ويمكن أن يكون للمستودع جذور متعدّدة)، و<em>merge revisions (مراجعات الدمج)</em> التي لها أكثر من أب، و<em>head revisions (مراجعات الرؤوس)</em> التي لا أبناء لها. يبدأ كل مستودع من مراجعة جذرية فارغة ثم يمضي من هناك على امتداد خطّ مجموعات التغييرات، لينتهي برأس أو أكثر. وحين يكون مستخدمان قد أصدرا تغييراتهما بصورة مستقلة وأراد أحدهما سحب تغييرات الآخر، فإنّه سيضطر إلى دمج تغييرات الآخر صراحةً في مراجعة جديدة، ثم يصدرها لاحقًا كمراجعة دمج.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-mercurial-dag.webp" alt="الرسم البياني الموجَّه الخالي من الدورات للمراجعات" id="fig.hg.dag"></p>
-<p>الشكل 12.1: الرسم البياني الموجَّه الخالي من الدورات للمراجعات</p>
+<span class="content-anchor" id="Fig12.1"></span><p id="fig-12-1">الشكل 12.1: الرسم البياني الموجَّه الخالي من الدورات للمراجعات</p>
 <p>لاحظ أنّ نموذج DAG يساعد في حلّ بعض المشكلات الصعبة في أنظمة التحكّم المركزي بالإصدارات: إذ تُستخدم مراجعات الدمج لتسجيل معلومات عن الفروع التي دُمجت حديثًا في DAG. ويمكن بالرسم البياني الناتج أن يمثّل بصورة مفيدة مجموعة كبيرة من الفروع المتوازية، تندمج في مجموعات أصغر، ثم تندمج في النهاية في فرع واحد خاص يُعدّ معتمدًا (canonical).</p>
 <p>يتطلّب هذا الأسلوب أن يتابع النظام <strong>ancestry (علاقات النسب)</strong> بين مجموعات التغييرات؛ ولتسهيل تبادل بيانات مجموعات التغييرات، يُنفَّذ ذلك عادةً بجعل كل مجموعة تغييرات تتابع آباءها. ولهذا تحتاج مجموعات التغييرات بطبيعة الحال إلى نوع من المعرّفات. وبينما تستخدم بعض الأنظمة UUID أو مخطّطًا مشابهًا، فإنّ Git وMercurial قد اختارا استخدام تجزئات SHA1 لمحتويات مجموعات التغييرات. وهذه خاصية مفيدة إضافية: إذ يمكن استخدام معرّف مجموعة التغييرات للتحقّق من محتواها. وفي الواقع، لأنّ الآباء مُدرَجون ضمن البيانات المُجزَّأة، يمكن التحقّق من كامل التاريخ المؤدّي إلى أي مراجعة باستخدام تجزئتها. كما أنّ أسماء المؤلّفين ورسائل الإصدار والطوابع الزمنية وسائر البيانات الوصفية لمجموعة التغييرات تُجزَّأ تمامًا مثل محتويات الملفات الفعلية للمراجعة الجديدة، بحيث يمكن التحقّق منها هي الأخرى. وبما أنّ الطوابع الزمنية تُسجَّل لحظة الإصدار، فإنّها أيضًا لا تتقدّم بالضرورة خطيًا في أي مستودع بعينه.</p>
 <p>قد يكون كلّ هذا صعبًا على من اعتاد سابقًا على الأنظمة المركزية وحدها: إذ لا يوجد عدد صحيح أنيق لتسمية المراجعة عالميًا، بل مجرّد سلسلة سداسية عشرية من 40 محرفًا. فضلًا عن ذلك، لم يعد هناك أي ترتيب عالمي، بل ترتيب محلّي فقط؛ والترتيب «العالمي» الوحيد هو DAG بدلًا من خطّ. وقد يكون بدء رأس جديد من التطوير بالخطأ، عبر الإصدار مقابل مراجعة أب كانت لها بالفعل مجموعة تغييرات فرعية أخرى، مربكًا لمن اعتاد أن يصدِّر له نظام التحكّم بالإصدارات تحذيرًا عند حدوث هذا الأمر.</p>
@@ -175,14 +175,14 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 12.1: تنسيق سجلّات Mercurial</p>
+<span class="content-anchor" id="Tab12.1"></span><p id="tab-12-1">الجدول 12.1: تنسيق سجلّات Mercurial</p>
 <p>يتكوّن الفهرس من سجلّات ذات طول ثابت، تفاصيل محتواها في <a href="#1222-fast-revision-storage-revlogs-%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%B3%D8%B1%D9%8A%D8%B9-%D9%84%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA-%D8%B3%D8%AC%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA">الجدول 12.1</a>. والسجلّات ذات الطول الثابت ميزة جيّدة، لأنّها تعني أنّ معرفة رقم المراجعة المحلّي تتيح الوصول المباشر (أي في زمن ثابت) إلى المراجعة: يمكننا ببساطة القراءة حتى الموضع (index-length×revision) في ملف الفهرس لتحديد موقع البيانات. ويعني فصل الفهرس عن البيانات أيضًا أننا نستطيع قراءة بيانات الفهرس بسرعة من دون أن نضطر إلى تحريك رأس القرص في جميع بيانات الملفات.</p>
 <p>تحدّد إزاحة الكتلة وطولها مقطعًا من ملف البيانات الذي يُقرأ للحصول على البيانات المضغوطة لتلك المراجعة. للحصول على البيانات الأصلية، علينا أن نبدأ بقراءة المراجعة الأساس ثم نطبّق الفروق حتى الوصول إلى هذه المراجعة. والحيلة هنا هي القرار المتعلّق بزمن تخزين مراجعة أساس جديدة. ويستند هذا القرار إلى الحجم التراكمي للفروق مقارنةً بالطول غير المضغوط للمراجعة (تُضغط البيانات باستخدام zlib لاستهلاك مساحة أقل على القرص). وبتحديد طول سلسلة الفروق بهذه الطريقة، نتأكّد من أنّ إعادة بناء بيانات مراجعة معيّنة لا تتطلّب قراءة وتطبيق كمّ كبير من الفروق.</p>
 <p>تُستخدم <strong>link revisions (مراجعات الارتباط)</strong> كي تُشير سجلّات المراجعات التابعة إلى سجلّ المراجعات في أعلى المستويات (وسنعود إلى هذا بعد قليل)، وتُخزَّن المراجعات الآباء باستخدام رقم المراجعة العددي المحلّي. وهذا أيضًا يجعل من السهل العثور على بياناتها في سجلّ المراجعات المعنيّ. أمّا الـ <strong>hash (التجزئة)</strong> فتُستخدم لحفظ المعرّف الفريد لمجموعة التغييرات هذه. ولدينا 32 بايت بدلًا من الـ 20 بايت التي يتطلّبها SHA1، من أجل السماح بالتوسّع مستقبلًا.</p>
 <h3 id="1223-the-three-revlogs-سجلات-المراجعات-الثلاثة"><bdi>12.2.3. The Three Revlogs </bdi>(سجلّات المراجعات الثلاثة)</h3>
 <p>ولما كانت سجلّات المراجعات توفّر بنية عامّة للبيانات التاريخية، يمكننا أن نبني نموذج بيانات شجرة الملفات فوق ذلك. ويتكوّن من ثلاثة أنواع من سجلّات المراجعات: <em>changelog (سجلّ التغييرات)</em>، و<em>manifests (البيانات الوصفية، وتُعرف بالرمز man)</em>، و<em>filelogs (سجلّات الملفات)</em>. ويحتوي سجلّ التغييرات على البيانات الوصفية لكل مراجعة، مع مؤشّر إلى سجلّ البيانات الوصفية (أي معرّف عقدة لمراجعة واحدة فيه). وفي المقابل، البيانات الوصفية ملف يحوي قائمة بأسماء الملفات إضافةً إلى معرّف العقدة لكل ملف، ويشير إلى مراجعة في سجلّ ملفات ذلك الملف. أمّا في الشيفرة، لدينا <strong>classes (أصناف)</strong> لسجلّ التغييرات والبيانات الوصفية وسجلّ الملفات، وهي أصناف فرعية من الصنف العام revlog، ما يوفّر طبقة أنظف للمفهومين معًا.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-mercurial-revlogs.webp" alt="بنية السجلّات" id="fig.hg.revlog"></p>
-<p>الشكل 12.2: بنية السجلّات</p>
+<span class="content-anchor" id="Fig12.2"></span><p id="fig-12-2">الشكل 12.2: بنية السجلّات</p>
 <p>تبدو مراجعة في سجلّ التغييرات هكذا:</p>
 <pre><code>0a773e3480fe58d62dcc67bd9f7380d6403e26fa
 Dirkjan Ochtman &lt;dirkjan@ochtman.nl&gt;
@@ -230,7 +230,7 @@ COPYING\x005ac863e17c7035f1d11828d848fb2ca450d89794
 <li>قد يشغّل <code>hg</code> برنامجًا خارجيًا (مثل محرّر لرسالة الإصدار أو برنامج للمساعدة في دمج تعارضات الشيفرة)</li>
 </ul>
 <p><img src="/arabic-cs-library/images/aosabook/v1-mercurial-modules.webp" alt="رسم بياني للاستيراد" id="fig.hg.importgraph"></p>
-<p>الشكل 12.3: رسم بياني للاستيراد</p>
+<span class="content-anchor" id="Fig12.3"></span><p id="fig-12-3">الشكل 12.3: رسم بياني للاستيراد</p>
 <p>يمكن ملاحظة بداية هذه العملية بوضوح من رسم الاستيراد في <a href="#fig.hg.importgraph">الشكل 12.3</a>. إذ تُمرَّر جميع وسائط سطر الأوامر إلى دالة في وحدة dispatch. وأول ما يحدث هو إنشاء كائن <code>ui</code>. وسيحاول صنف <code>ui</code> أوّلًا العثور على ملفات الإعداد في عدد من الأماكن المعروفة (مثل مجلّد المنزل الخاص بك)، وحفظ خيارات الإعداد في كائن <code>ui</code>. وقد تحتوي ملفات الإعداد أيضًا على مسارات إلى امتدادات، ويجب تحميلها هي أيضًا في هذه اللحظة. كما تُحفظ أي خيارات عامة ممرَّرة في سطر الأوامر في كائن <code>ui</code> عند هذه اللحظة أيضًا.</p>
 <p>وبعد أن يتمّ ذلك، علينا أن نقرّر ما إذا كنّا سننشئ كائن مستودع. فبينما تتطلّب معظم الأوامر مستودعًا محلّيًا (يمثّله الصنف <code>localrepo</code> من الوحدة <code>localrepo</code>)، قد تعمل بعض الأوامر على مستودعات بعيدة (إما عبر HTTP أو SSH أو شكل آخر مسجَّل)، بينما يمكن لبعض الأوامر أن تنجز عملها دون الإشارة إلى أي مستودع. وتشمل هذه الفئة الأخيرة مثلًا أمر <code>init</code> المستخدَم لتهيئة مستودع جديد.</p>
 <p>تُمثَّل جميع الأوامر الأساسية بدالة واحدة في وحدة <code>commands</code>؛ وهذا يجعل العثور على شيفرة أي أمر بعينه سهلًا جدًّا. كما تحتوي وحدة commands على جدول تجزئة (hashtable) يربط اسم الأمر بالدالة ويصف الخيارات التي يأخذها. وتتيح طريقة التنفيذ هذه أيضًا مشاركة مجموعات شائعة من الخيارات (فالكثير من الأوامر لها خيارات تشبه خيارات أمر <code>log</code>). ويتيح وصف الخيارات لوحدة dispatch التحقّق من الخيارات المُعطاة لأي أمر، وتحويل أي قيم ممرَّرة إلى النوع الذي تتوقّعه دالة الأمر. ويحصل كل دالة تقريبًا أيضًا على كائن <code>ui</code> وكائن <code>repository</code> للعمل بهما.</p>
@@ -267,7 +267,7 @@ COPYING\x005ac863e17c7035f1d11828d848fb2ca450d89794
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -275,8 +275,8 @@ COPYING\x005ac863e17c7035f1d11828d848fb2ca450d89794
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

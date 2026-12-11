@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -111,7 +111,7 @@ pthread_create(pthread_t      *thread,
 <p>وأخيرًا، الوسيط الرابع arg هو بالضبط الوسيط الذي سيُمرَّر إلى الدالة التي يبدأ الخيط تنفيذه عندها. وقد تسأل: لماذا نحتاج إلى مؤشرات void هذه؟ والجواب بسيط جدًا: كون وسيط الدالة start_routine مؤشر void يتيح لنا تمرير أي نوع من الوسائط؛ وكون قيمة الإرجاع كذلك يتيح للخيط أن يُعيد أي نوع من النتائج.</p>
 <p>لننظر إلى مثال في الشكل 27.1. هنا ننشئ فقط خيطًا يُمرَّر إليه وسيطان، مجمّعين في نوع واحد نعرّفه بأنفسنا (myarg_t). والخيط، بعد إنشائه، يستطيع ببساطة أن يحوّل وسيطه إلى النوع الذي يتوقعه وأن يفكّ حزمة الوسائط كما يشاء.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-1.png" alt="الشكل 27.1"></p>
-<p><strong>الشكل 27.1:</strong> إنشاء خيط</p>
+<span class="content-anchor" id="Fig27.1"></span><p id="fig-27-1"><strong>الشكل 27.1:</strong> إنشاء خيط</p>
 <p>وهذا كل شيء! فبمجرد أن تنشئ خيطًا، تصبح لديك فعلًا كينونة تنفيذ حيّة أخرى، لها مكدّس استدعاء خاص بها، تعمل داخل الـ <strong>address space (فضاء العناوين)</strong> نفسه الذي تعمل فيه كل الخيوط الموجودة حاليًا في البرنامج. وهنا يبدأ المرح!</p>
 <h2 id="272-thread-completion-اكتمال-الخيوط"><bdi>27.2 Thread Completion </bdi>(اكتمال الخيوط)</h2>
 <p>يعرض المثال السابق كيفية إنشاء خيط. لكن ماذا يحدث إن أردت أن تنتظر حتى يكتمل خيط ما؟ عليك أن تفعل شيئًا خاصًا لتنتظر اكتماله؛ وتحديدًا، عليك أن تستدعي الدالة pthread_join().</p>
@@ -120,7 +120,7 @@ pthread_create(pthread_t      *thread,
 <p>تأخذ هذه الدالة وسيطين. الأول من النوع pthread_t، ويُستخدم لتحديد الخيط الذي تريد انتظاره. وتُهيَّأ هذه المتغيّرة بواسطة دالة إنشاء الخيوط (حين تمرّر مؤشرًا إليها وسيطًا إلى pthread_create())؛ فإن احتفظت بها، أمكنك استخدامها لانتظار انتهاء ذلك الخيط.</p>
 <p>أما الوسيط الثاني فمؤشر إلى قيمة الإرجاع التي تتوقع الحصول عليها. ولأن الدالة يمكن أن تُعيد أي شيء، عُرّفت بحيث تُعيد مؤشرًا إلى void؛ ولأن الدالة pthread_join() تغيّر قيمة الوسيط الممرَّر، فعليك أن تمرّر مؤشرًا إلى تلك القيمة، لا القيمة نفسها.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-2.png" alt="الشكل 27.2"></p>
-<p><strong>الشكل 27.2:</strong> انتظار اكتمال خيط</p>
+<span class="content-anchor" id="Fig27.2"></span><p id="fig-27-2"><strong>الشكل 27.2:</strong> انتظار اكتمال خيط</p>
 <p>لننظر إلى مثال آخر (الشكل 27.2، الصفحة 4). في الـ <strong>code (الشيفرة)</strong>، يُنشأ خيط واحد مرة أخرى، وتُمرَّر إليه بضعة وسائط عبر البنية myarg_t. ولإرجاع القيم يُستخدم النوع myret_t. وما إن ينتهي الخيط من التنفيذ حتى يعود الخيط الرئيسي، الذي كان ينتظر داخل الدالة pthread_join()<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>، فنستطيع عندئذٍ الوصول إلى القيم التي أعادها الخيط، أيًا كان ما في myret_t.</p>
 <p>وثمة أمور قليلة يجدر التنبّه إليها في هذا المثال. أولًا، كثيرًا ما لا نضطر إلى كل هذا التجميع والتفكيك المؤلم للوسائط. فمثلًا، إن أنشأنا خيطًا بلا وسائط، أمكننا تمرير NULL وسيطًا عند إنشاء الخيط. وبالمثل، يمكننا تمرير NULL إلى pthread_join() إن لم تكن تهمّنا قيمة الإرجاع.</p>
 <p>وثانيًا، إن كنا نمرّر قيمة واحدة فقط (مثل long long int)، فلا حاجة إلى تجميعها في وسيط. ويعرض الشكل 27.3 (الصفحة 5) مثالًا على ذلك. وفي هذه الحالة تصبح الحياة أبسط قليلًا، إذ لا نضطر إلى تجميع الوسائط وقيم الإرجاع داخل بنى.</p>
@@ -136,7 +136,7 @@ pthread_create(pthread_t      *thread,
 </code></pre>
 <p>في هذه الحالة، تُخصَّص المتغيّرة oops على مكدّس الدالة mythread. غير أنها تُحرَّر تلقائيًا حين تعود الدالة (وهذا سبب سهولة استخدام المكدّس بعد كل شيء!)، ومن ثمّ فإن إرجاع مؤشر إلى متغيّرة محرّرة الآن سيؤدي إلى شتى النتائج السيئة. وبالتأكيد، حين تطبع القيم التي تظن أنك أرجعتَها، فستُدهَش على الأرجح (لكن ليس بالضرورة!). جرّب ذلك واكتشف بنفسك<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>!</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-3.png" alt="الشكل 27.3"></p>
-<p><strong>الشكل 27.3:</strong> تمرير وسائط أبسط إلى خيط</p>
+<span class="content-anchor" id="Fig27.3"></span><p id="fig-27-3"><strong>الشكل 27.3:</strong> تمرير وسائط أبسط إلى خيط</p>
 <p>وأخيرًا، قد تلاحظ أن استخدام pthread_create() لإنشاء خيط، يتبعه مباشرةً استدعاء pthread_join()، طريقة غريبة جدًا لإنشاء خيط. وفي الحقيقة، ثمة طريقة أسهل لإنجاز هذه المهمة بالضبط؛ وتُسمّى استدعاء إجراء. فمن الواضح أننا سننشئ عادةً أكثر من خيط واحد ثم ننتظر اكتماله، وإلا لم يكن لاستخدام الخيوط كبير فائدة.</p>
 <p>وينبغي أن ننوّه إلى أن ليست كل الشيفرة متعددة الخيوط تستخدم دالة join. فمثلًا، قد ينشئ خادم ويب متعدد الخيوط عددًا من خيوط العمل، ثم يستخدم الخيط الرئيسي لقبول الطلبات وتمريرها إلى خيوط العمل، بلا نهاية. وهكذا قد لا تحتاج الـ <strong>programs (البرامج)</strong> طويلة العمر هذه إلى join. أما البرنامج المتوازي الذي ينشئ خيوطًا لتنفيذ مهمة معينة (على التوازي) فسيستخدم join على الأرجح ليتأكد من اكتمال كل هذا العمل قبل الخروج أو الانتقال إلى المرحلة التالية من الحساب.</p>
 <h2 id="273-locks-الأقفال"><bdi>27.3 Locks </bdi>(الأقفال)</h2>
@@ -162,7 +162,7 @@ assert(rc == 0); // always check success!
 <p>الوسيط الأول لهذه الدالة هو عنوان القفل نفسه، والثاني مجموعة اختيارية من السمات. اقرأ المزيد عن السمات بنفسك؛ فتمرير NULL يستخدم الافتراضيات ببساطة. والطريقتان تعملان، لكننا نستخدم عادةً الطريقة الديناميكية (الأخيرة). ولاحظ أنه ينبغي أيضًا استدعاء مقابل هو pthread_mutex_destroy() حين تنتهي من القفل؛ راجع صفحة الدليل لكل التفاصيل.</p>
 <p>أما المشكلة الثانية في الشيفرة أعلاه فهي أنها لا تفحص رموز الأخطاء عند استدعاء lock وunlock. فمثل أي دالة مكتبة تقريبًا تستدعيها في نظام UNIX، يمكن أن تفشل هذه الدوال أيضًا! وإن لم تفحص شيفرتك رموز الأخطاء على نحو صحيح، فسيحدث الفشل صامتًا، وهو ما قد يتيح في حالتنا هذه دخول خيوط متعددة إلى القسم الحرج. فاستخدم في الحد الأدنى أغلفة تؤكد (assert) نجاح الدالة، كما في الشكل 27.4 (الصفحة 7)؛ أما البرامج الأكثر تعقيدًا (غير اللعبية)، التي لا تستطيع أن تخرج ببساطة حين يحدث خطأ ما، فينبغي أن تفحص الفشل وأن تفعل ما يناسب حين لا ينجح الاستدعاء.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-threads-api-4.png" alt="الشكل 27.4"></p>
-<p><strong>الشكل 27.4:</strong> مثال على غلاف</p>
+<span class="content-anchor" id="Fig27.4"></span><p id="fig-27-4"><strong>الشكل 27.4:</strong> مثال على غلاف</p>
 <p>وليست دالتا lock وunlock الوحيدتين في مكتبة pthreads اللتين تتفاعلان مع الأقفال. وثمة دالتان أخريان جديرتان بالاهتمام:</p>
 <pre><code>int pthread_mutex_trylock(pthread_mutex_t *mutex);
 int pthread_mutex_timedlock(pthread_mutex_t *mutex,
@@ -290,7 +290,7 @@ Pthread_mutex_unlock(&amp;lock);
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -298,8 +298,8 @@ Pthread_mutex_unlock(&amp;lock);
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

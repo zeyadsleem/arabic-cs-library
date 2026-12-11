@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-mysql-clustering-data/index",
-  "title": "سكربتات أمثلة MySQL لـ«تجميع البيانات»",
+  "title": "MySQL Example Scripts for “Clustering Data” (سكربتات أمثلة MySQL لـ«تجميع البيانات»)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "كيف يُنشأ جدول `SALES` في سكربت MySQL، وأيّ فهرس يُضاف إليه؟",
       "options": [
-        "بمحرّك MyISAM ويُضاف فهرس أوّليّ على `SALE_ID`",
         "بلا محرّك محدّد وبلا فهارس",
         "بوصفه جدولًا مؤقّتًا بلا فهارس",
+        "بمحرّك MyISAM ويُضاف فهرس أوّليّ على العمود `SALE_ID` فقط لا غيره",
         "بمحرّك InnoDB فيكون فهرسًا عنقوديًّا، ويُضاف فهرس ثانوي على `SALE_DATE`"
       ],
       "answer": [

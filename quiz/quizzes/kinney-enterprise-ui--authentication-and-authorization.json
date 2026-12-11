@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/authentication-and-authorization",
-  "title": "المصادقة والتخويل وتعدّد المستأجرين (Authentication, Authorization, and Multi-Tenancy)",
+  "title": "Authentication, Authorization, and Multi-Tenancy (المصادقة والتخويل وتعدّد المستأجرين)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا يُوسَم ملف تعريف ارتباط الجلسة؟",
       "options": [
-        "`SameSite=None` فقط",
-        "`Secure` فقط",
-        "بلا وسوم",
-        "`HttpOnly` و`Secure` و`SameSite=Strict`"
+        "`SameSite=None` فقط بلا HttpOnly",
+        "بلا أي وسوم إطلاقًا",
+        "`HttpOnly` و`Secure` و`SameSite=Strict`",
+        "`Secure` و`HttpOnly` فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«يُوسَم ملف تعريف ارتباط **session (الجلسة)** بـ `HttpOnly` (لا تستطيع JavaScript قراءته)، و`Secure` (يُرسَل فقط عبر HTTPS)، و`SameSite=Strict` (لا يُرسَل في **requests (الطلبات)** عابرة الأصل).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستطيع هجوم XSS ناجح فعله رغم أن الكوكي `HttpOnly`؟",
       "options": [
-        "إجراء طلبات بالنيابة عن المستخدم خلال مدة الجلسة لا سرقة الرموز",
-        "سرقة الرموز واستخدامها من جهاز آخر",
-        "قراءة الكوكي",
-        "تعطيل HTTPS"
+        "قراءة الكوكي من JavaScript",
+        "تعطيل HTTPS على الجلسة",
+        "سرقة الرموز واستخدامها من جهاز آخر في أي وقت لاحق بلا قيود",
+        "إجراء طلبات بالنيابة عن المستخدم خلال مدة الجلسة لا سرقة الرموز"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يمكن لهجوم XSS ناجح أن يجري طلبات *بالنيابة عن* المستخدم خلال مدة session، لكنه لا يستطيع سرقة tokens واستخدامها من جهاز آخر.»"
     }

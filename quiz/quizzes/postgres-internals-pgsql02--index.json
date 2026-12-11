@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql02/index",
+  "title": "Process and Memory Architecture (معمارية العمليات والذاكرة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql02/index//server-process",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما عملية خادم Postgres؟",
+      "options": [
+        "عملية تنفّذ الاستعلامات لعميل واحد",
+        "عملية النسخ المتماثل المتدفق",
+        "الأصل لجميع عمليات إدارة العنقود",
+        "عملية VACUUM الدورية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الأصل: «الأصل لجميع العمليات المتعلقة بإدارة عنقود قواعد البيانات»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql02/index//backend-process",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتولّى العملية الخلفية؟",
+      "options": [
+        "تنفيذ CHECKPOINT بشكل دوري",
+        "إدارة اتصالات النسخ المتماثل",
+        "إدارة الذاكرة المشتركة بين العمليات",
+        "معالجة كل استعلامات عميل واحد متصل"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "عميل واحد لكل عملية: «تتولى كل عملية خلفية معالجة جميع الاستعلامات والعبارات التي يصدرها عميل متصل»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql02/index//why-processes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا اختير نموذج العمليات في أوائل التسعينيات؟",
+      "options": [
+        "لأن نظام التشغيل لم يكن يدعم الخيوط إطلاقًا",
+        "لأن خيوط POSIX لم تكن موحّدة بعد",
+        "لأن العمليات أسرع من الخيوط في كل الأحوال",
+        "لأن الخيوط تمنع مشاركة الذاكرة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خيوط غير موحّدة: «في ذلك الوقت، لم تكن خيوط POSIX (POSIX Threads) قد وُحِّدت بعد»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql02/index//isolation-benefit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فائدة العزل الذي يوفّره نموذج العمليات؟",
+      "options": [
+        "أن انهيار جلسة لا ينتقل إلى بقية النظام",
+        "أن الاستعلامات تُنفَّذ بالتوازي داخل العملية",
+        "أن كل جلسة تعمل بلا عملية خاصة",
+        "أن الذاكرة المشتركة تصبح غير ضرورية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "عزل الجلسات: «فإن انهيار جلسة معينة يُمنع من الانتقال إلى بقية النظام»"
+    }
+  ]
+}

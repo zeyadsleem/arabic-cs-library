@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/custom-matchers",
-  "title": "مطابِقات مخصّصة في Vitest",
+  "title": "Customer Matchers in Vitest (مطابِقات مخصّصة في Vitest)",
   "version": 1,
   "questions": [
     {
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما المجال المستخدم كمثال؟",
       "options": [
-        "الصور",
+        "الملفات",
         "الشبكة",
         "التواريخ",
-        "الملفات"
+        "الصور"
       ],
       "answer": [
         "2"

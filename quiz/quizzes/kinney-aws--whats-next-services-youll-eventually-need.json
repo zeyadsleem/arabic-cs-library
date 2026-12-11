@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/whats-next-services-youll-eventually-need",
-  "title": "ما التالي: خدمات ستحتاجها في النهاية",
+  "title": "What's Next: Services You'll Eventually Need (ما التالي: خدمات ستحتاجها في النهاية)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تحذف مجموعة سجلات CloudWatch للدالة؟",
       "options": [
-        "`aws lambda delete-function`",
         "`aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api`",
-        "`aws apigatewayv2 delete-api`",
-        "`aws s3 rm --recursive`"
+        "`aws lambda delete-function` مع انتظار انتهاء نسخ الحافة قبل الحذف",
+        "`aws apigatewayv2 delete-api` على نفس المنطقة",
+        "`aws cloudwatch delete-alarm --alarm-name`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث لمجموعة سجلات CloudWatch بعد حذفها؟",
       "options": [
+        "تُؤرشف في S3 بعد 30 يومًا",
+        "تُنقل إلى حساب آخر تلقائيًا عند الحذف",
         "تعيد Lambda إنشاءها عند النشر",
-        "تُحذف نهائيًا",
-        "تُنقل إلى حساب آخر",
-        "تُؤرشف تلقائيًا"
+        "تُحذف نهائيًا بلا أثر"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«احذف مجموعة سجلات CloudWatch (تعيد Lambda إنشاءها عند النشر)»"
     }

@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-4/2-more-functions",
+  "title": "المزيد من الدوال",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-4/2-more-functions//parameter-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المعامل (parameter) في الدالة؟",
+      "options": [
+        "القيمة التي تعيدها الدالة إلى الشيفرة المستدعية",
+        "متغيّر يُعرَّف في التعريف وتُسنَد إليه الوسائط",
+        "اسم الدالة كما يُكتب في سطر def",
+        "القيمة التي تُمرَّر إلى الدالة عند استدعائها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المعامل متغيّر في التعريف: «تُسمّى هذه المتغيّرات parameters (المعاملات)، وتُسرد بين القوسين الواقعين بعد اسم الدالة»"
+    },
+    {
+      "id": "/book/mooc/part-4/2-more-functions//call-assigns",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث عند تنفيذ greet(\"Emily\")؟",
+      "options": [
+        "يُطبع الوسيط ويُحفظ في متغيّر عام خارج الدالة",
+        "يُستبدل تعريف الدالة بنسخة جديدة تحمل الاسم",
+        "تُسنَد قيمة الوسيط إلى متغيّر المعامل name",
+        "يُحوَّل الوسيط إلى نص قبل تمريره إلى الدالة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الإسناد عند الاستدعاء: «عند تنفيذ استدعاء الدالة، تُسنَد قيمة الوسيط \"Emily\" إلى متغيّر المعامل name»"
+    },
+    {
+      "id": "/book/mooc/part-4/2-more-functions//python-terms",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مصطلحين يعتمدهما توثيق بايثون وحدهما؟",
+      "options": [
+        "actual للوسيط وparameter للشكلي",
+        "argument وparameter فقط",
+        "formal للشكلي وargument للمعامل",
+        "formal للشكلي وactual للفعلي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مصطلحان لا أكثر: «أما توثيق Python فيحدد مصطلحَي argument (الوسيط) وparameter (المعامل) وحدهما»"
+    },
+    {
+      "id": "/book/mooc/part-4/2-more-functions//many-params",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم وسيطًا يمكن أن تأخذ الدالة؟",
+      "options": [
+        "واحدًا أو أكثر",
+        "اثنين على الأكثر",
+        "ثلاثة على الأقل",
+        "واحدًا فقط لا غير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "وسيط أو أكثر: «يمكن أن تأخذ الدالة وسيطًا واحدًا أو أكثر»"
+    }
+  ]
+}

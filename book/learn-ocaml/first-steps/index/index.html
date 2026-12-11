@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -175,7 +175,7 @@
   - : <span class="hljs-built_in">bool</span> = <span class="hljs-literal">true</span>
 </code></pre>
 <p>ترتيب تقييم المعاملتين <code>&amp;&amp;</code> و<code>||</code> ثابت من اليسار إلى اليمين. وعلاوةً على ذلك، لا يُقيَّم الوسيط الثاني إلا عند الحاجة، أي فقط إذا كان الوسيط الأول للمعاملة <code>&amp;&amp;</code> (أو <code>||</code> على التوالي) صحيحًا (أو خاطئًا على التوالي). وهاتان هما المعاملتان الوحيدتان المحدَّد لهما ترتيب التقييم. وعلاوةً على ذلك، هاتان هما المعاملتان الوحيدتان اللتان يكون تقييمهما كسولًا (lazy).</p>
-<p>تُعيد عمليات المقارنة <code>=</code>, <code>&lt;&gt;</code>, ``, <code>=</code> قيمة منطقية.</p>
+<p>تُعيد عمليات المقارنة <code>=</code>, <code>&lt;&gt;</code>, , <code>=</code> قيمة منطقية.</p>
 <pre><code class="language-ocaml">  # <span class="hljs-number">1</span> &lt; <span class="hljs-number">2</span> &amp;&amp; <span class="hljs-number">3</span> = <span class="hljs-number">4</span>;;
   - : <span class="hljs-built_in">bool</span> = <span class="hljs-literal">false</span>
 </code></pre>
@@ -185,7 +185,7 @@
 </code></pre>
 <p>وكما هو واضح في هذا المثال، فإن البنية <code>ifthenelse</code> تعبير كأي تعبير آخر. وبوجه خاص، لكي يكون هذا التعبير سليم النوع (well-typed)، يجب أن يكون للفرعين <code>e2</code> و<code>e3</code> النوع نفسه، الذي يصبح عندئذ نوع التعبير ككل.</p>
 <h5><bdi>Types char and string </bdi>(النوعان char و string)</h5>
-<p>تُمثَّل المحارف بالنوع <code>char</code>. وتُكتَب بين علامتي تنصيص مفردتين: <code>’a’</code>. أما المحارف غير القابلة للطباعة فتُدخَل باستخدام ترميز بالشكل <code>’``\</code>c<code>’</code>، حيث يمكن أن يكون c محرفًا (<code>n</code> أو <code>r</code> أو <code>t</code> أو ) أو رمز ASCII (بين 0 و255)، مكتوبًا بثلاثة أرقام عشرية (\ddd) أو رقمين سداسيَّين عشريَّين (\xdd).</p>
+<p>تُمثَّل المحارف بالنوع <code>char</code>. وتُكتَب بين علامتي تنصيص مفردتين: <code>’a’</code>. أما المحارف غير القابلة للطباعة فتُدخَل باستخدام ترميز بالشكل <code>’\</code>c<code>’</code>، حيث يمكن أن يكون c محرفًا (<code>n</code> أو <code>r</code> أو <code>t</code> أو ) أو رمز ASCII (بين 0 و255)، مكتوبًا بثلاثة أرقام عشرية (\ddd) أو رقمين سداسيَّين عشريَّين (\xdd).</p>
 <pre><code class="language-ocaml">  # ’a’;;
   - : <span class="hljs-built_in">char</span> = ’a’
   # ’\n’;;
@@ -221,9 +221,9 @@
 <p>أبسط دوال الإدخال/الإخراج هي تلك التي تطبع قيمًا من الأنواع الأساسية، مثل <code>print_string</code>، التي استُخدمت أعلاه لطباعة <code>Hello world</code>. ومن هذه الدوال أيضًا <code>print_char</code> و<code>print_int</code> و<code>print_float</code>؛ و<code>print_newline</code> لطباعة إرجاع عربة؛ و<code>print_endline</code> لطباعة سلسلة نصية يتبعها إرجاع عربة. وتكتب دوال الطباعة الست هذه إلى الخرج القياسي. أما الكتابة إلى الخطأ القياسي، فثمّ ست دوال أخرى: <code>prerr_char</code> و<code>prerr_string</code> وغيرها. وبالمثل، توجد دوال تقرأ من الدخل القياسي، وهي <code>read_int</code> و<code>read_float</code> و<code>read_line</code>. وهناك أيضًا صيغة من الدالة <code>printf</code> للكتابة إلى الخطأ القياسي، هي <code>Printf.eprintf</code>. وستجد مزيدًا من التفاصيل بشأن الإدخال/الإخراج في القسم <a href="#copying-a-file"><em>2.7</em></a> <em>نسخ ملف</em>.</p>
 <h3 id="22-the-monte-carlo-method-طريقة-مونت-كارلو"><bdi>2.2 The Monte-Carlo Method </bdi>(طريقة مونت كارلو)</h3>
 <blockquote></blockquote>
-<p>برنامجنا الثاني (انظر الصفحة <a href="#x7-22014r2">46</a>)، <code>approx_pi.ml</code>، يحسب قيمة π تجريبيًا باستخدام طريقة مونت كارلو (Monte-Carlo). وتتمثّل هذه الطريقة في توليد نقاط عشوائيًا داخل مربع طول ضلعه 1، ومساحته بالتالي 1، ثم عدّ عدد هذه النقاط الواقعة داخل ربع دائرة نصف قطرها 1 مرسوم داخل هذا المربع. ومساحة ربع الدائرة هي π∕4. ويوضّح الشكل <a href="#computation-of-using-the-montecarlo-method">2.1</a> الفكرة.</p>
+<p>برنامجنا الثاني (انظر الصفحة 46)، <code>approx_pi.ml</code>، يحسب قيمة π تجريبيًا باستخدام طريقة مونت كارلو (Monte-Carlo). وتتمثّل هذه الطريقة في توليد نقاط عشوائيًا داخل مربع طول ضلعه 1، ومساحته بالتالي 1، ثم عدّ عدد هذه النقاط الواقعة داخل ربع دائرة نصف قطرها 1 مرسوم داخل هذا المربع. ومساحة ربع الدائرة هي π∕4. ويوضّح الشكل <a href="#computation-of-using-the-montecarlo-method">2.1</a> الفكرة.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-0-pi_monte_carlo-mps-.webp" alt="" id="computation-of-using-the-montecarlo-method"></p>
-<p><strong>الشكل 2.1: حساب π باستخدام طريقة مونت كارلو.</strong></p>
+<span class="content-anchor" id="Fig2.1"></span><p id="fig-2-1"><strong>الشكل 2.1: حساب π باستخدام طريقة مونت كارلو.</strong></p>
 <p>نترجم البرنامج <code>approx_pi.ml</code>، مثلًا باستخدام <code>ocamlopt</code> (لكفاءة أكبر)، على النحو التالي:</p>
 <pre><code class="language-console"><span class="hljs-meta prompt_">  &gt;</span><span class="language-bash"> ocamlopt -o approx_pi approx_pi.ml</span>
 </code></pre>
@@ -359,7 +359,7 @@
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> y = x+<span class="hljs-number">2</span>
   <span class="hljs-keyword">let</span> x = <span class="hljs-number">10</span>
 </code></pre>
-<p>من المهم ملاحظة أنه في التعبير <code>letx=e1ine2;e3</code>، يمتد نطاق المتغير <code>x</code> إلى التعبير <code>e2;e3</code> بأكمله. وأسبقية المعاملة <code>;</code> أعلى من أسبقية البنية <code>let</code>. وبعبارة أخرى، يجب قراءة هذا التعبير على النحو التالي: <code>letx=e1in(e2;e3)</code>. ويستفيد البرنامج <a href="#x7-22014r2">2</a> من قاعدة النطاق هذه في إعلان المتغير المحلي <code>p</code>.</p>
+<p>من المهم ملاحظة أنه في التعبير <code>letx=e1ine2;e3</code>، يمتد نطاق المتغير <code>x</code> إلى التعبير <code>e2;e3</code> بأكمله. وأسبقية المعاملة <code>;</code> أعلى من أسبقية البنية <code>let</code>. وبعبارة أخرى، يجب قراءة هذا التعبير على النحو التالي: <code>letx=e1in(e2;e3)</code>. ويستفيد البرنامج 2 من قاعدة النطاق هذه في إعلان المتغير المحلي <code>p</code>.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> <span class="hljs-literal">()</span> =
     <span class="hljs-keyword">let</span> p = ... <span class="hljs-keyword">in</span>
     <span class="hljs-keyword">for</span> k = <span class="hljs-number">1</span> <span class="hljs-keyword">to</span> n <span class="hljs-keyword">do</span>
@@ -397,7 +397,7 @@
     <span class="hljs-keyword">done</span>
 </code></pre>
 <p>لاحظ أن الفهرس يمكن أن يزداد أو ينقص بمقدار 1 فقط في كل تكرار. ولتحقيق زيادات أخرى، يمكن استخدام حلقة <code>while</code>، التي ستُناقَش لاحقًا.</p>
-<p>من باب الاستيفاء، لنلاحظ أن جسم حلقة <code>for</code> في البرنامج <a href="#x7-22014r2">2</a> لا يستخدم فهرس الحلقة <code>k</code>. ويمكن لمترجم أوسمل كشف ذلك وإصدار تحذير، إذا أضفنا خيار سطر الأوامر <code>-w +a</code>:</p>
+<p>من باب الاستيفاء، لنلاحظ أن جسم حلقة <code>for</code> في البرنامج 2 لا يستخدم فهرس الحلقة <code>k</code>. ويمكن لمترجم أوسمل كشف ذلك وإصدار تحذير، إذا أضفنا خيار سطر الأوامر <code>-w +a</code>:</p>
 <pre><code class="language-console"><span class="hljs-meta prompt_">  &gt;</span><span class="language-bash"> ocamlopt -w +a -o approx_pi approx_pi.ml</span>
   Warning 35 [unused-for-index]: unused for-loop index k.
 </code></pre>
@@ -407,9 +407,9 @@
 <p>لا يغيّر هذا سلوك حلقة <code>for</code> بأي شكل.</p>
 <h3 id="23-drawing-a-cardioid-رسم-قلب"><bdi>2.3 Drawing a Cardioid </bdi>(رسم قلب)</h3>
 <blockquote></blockquote>
-<p>برنامجنا الثالث (انظر الصفحة <a href="#x7-27006r3">62</a>)، <code>cardioid.ml</code>، يرسم قلبًا (cardioid)، وهو منحنى يمثّل مسار نقطة ثابتة على دائرة تدور حول دائرة ثانية بالقطر نفسه، كما هو مبيّن في الشكل <a href="#drawing-a-cardioid1">2.2</a>.</p>
+<p>برنامجنا الثالث (انظر الصفحة 62)، <code>cardioid.ml</code>، يرسم قلبًا (cardioid)، وهو منحنى يمثّل مسار نقطة ثابتة على دائرة تدور حول دائرة ثانية بالقطر نفسه، كما هو مبيّن في الشكل <a href="#drawing-a-cardioid1">2.2</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-1-cardioide_expl-mps-.webp" alt="" id="drawing-a-cardioid1"></p>
-<p><strong>الشكل 2.2: رسم قلب (cardioid).</strong></p>
+<span class="content-anchor" id="Fig2.2"></span><p id="fig-2-2"><strong>الشكل 2.2: رسم قلب (cardioid).</strong></p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-2-cardioide-mps-.webp" alt="PIC"></p>
 <p>رياضيًا، القلب (cardioid) منحنى جبري مستوٍ يمكن تعريفه بالمعادلتين الوسيطيتين (parametric equations) التاليتين:
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo fence="true">{</mo><mtable rowspacing="0.36em" columnalign="left left" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mi>x</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mo>=</mo><mi>a</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mi>y</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mo>=</mo><mi>a</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr></mtable></mrow><annotation encoding="application/x-tex">\begin{cases} x(\theta ) = a(1 - sin(\theta )) cos(\theta ) y(\theta ) = a(1 - sin(\theta )) sin(\theta ) \end{cases}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size2">{</span></span><span class="mord"><span class="mtable"><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.97em;"><span style="top:-2.97em;"><span class="pstrut" style="height:3.008em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">s</span><span class="mord mathnormal">in</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">))</span><span class="mord mathnormal">cos</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">s</span><span class="mord mathnormal">in</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">))</span><span class="mord mathnormal">s</span><span class="mord mathnormal">in</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.47em;"><span></span></span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></p>
@@ -424,7 +424,7 @@
 </code></pre>
 <p>تفتح هذه التعليمة نافذة بحجم 300 × 200، أي بعرض 300 بكسل وارتفاع 200 بكسل. (لاحظ أن الفراغ في بداية السلسلة إلزامي.) ثم نرسم داخل هذه النافذة باستخدام إحداثيات صحيحة، حيث يقع أصل الإحداثيات في أسفل يسار النافذة، وتأخذ إحداثيات x القيم من 0 إلى 299 وإحداثيات y من 0 إلى 199 (انظر الشكل <a href="#coordinate-system-of-the-library-graphics">2.3</a>).</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-3-main1x.webp" alt="0x0yxy∙2199-a-a99xxiiss" id="coordinate-system-of-the-library-graphics"></p>
-<p><strong>الشكل 2.3: نظام إحداثيات مكتبة الرسوميات.</strong></p>
+<span class="content-anchor" id="Fig2.3"></span><p id="fig-2-3"><strong>الشكل 2.3: نظام إحداثيات مكتبة الرسوميات.</strong></p>
 <p>يرسم باقي البرنامج القلب. وبما أن هذا الجزء من الشيفرة لا يُعيد قيمة، فإننا نضعه داخل إعلان بالشكل التالي:</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> <span class="hljs-literal">()</span> = ...
 </code></pre>
@@ -489,7 +489,7 @@
 <p>هذه القائمة ليست شاملة.</p>
 <h3 id="24-the-mandelbrot-set-مجموعة-ماندلبروت"><bdi>2.4 The Mandelbrot Set </bdi>(مجموعة ماندلبروت)</h3>
 <blockquote></blockquote>
-<p>يُرسِم البرنامج <a href="#x7-30015r4">4</a> (انظر الصفحة <a href="#x7-30015r4">80</a>) مجموعة ماندلبروت (انظر الشكل <a href="#mandelbrot-set">2.4</a>). وتُعرَّف بأنها مجموعة النقاط (a,b) من المستوى التي لا يميل أيٌّ من التتابعين العوديين (recursive sequences) التاليين إلى اللانهاية في قيمته المطلقة.</p>
+<p>يُرسِم البرنامج 4 (انظر الصفحة 80) مجموعة ماندلبروت (انظر الشكل <a href="#mandelbrot-set">2.4</a>). وتُعرَّف بأنها مجموعة النقاط (a,b) من المستوى التي لا يميل أيٌّ من التتابعين العوديين (recursive sequences) التاليين إلى اللانهاية في قيمته المطلقة.</p>
 <table>
 <thead>
 <tr>
@@ -517,7 +517,7 @@
 </tbody>
 </table>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-4-mandelbrot-mps-.webp" alt="" id="mandelbrot-set"></p>
-<p><strong>الشكل 2.4: مجموعة ماندلبروت.</strong></p>
+<span class="content-anchor" id="Fig2.4"></span><p id="fig-2-4"><strong>الشكل 2.4: مجموعة ماندلبروت.</strong></p>
 <p>على الرغم من عدم وجود طريقة دقيقة لتحديد ما إذا كان هذا الشرط متحققًا، يمكن إثبات أن أحد هذين التتابعين لا بد أن يميل إلى اللانهاية حالما تكون xn2 + yn2 &gt; 4. تتيح لنا هذه النتيجة، أولًا، أن نستنتج أن نقاط مجموعة ماندلبروت تنتمي إلى قرص (disc) نصف قطره 2 ومركزه (0,0). وثانيًا، تمكننا من رسم تقريب لمجموعة ماندلبروت، معرَّفةً بمجموعة النقاط (a,b) التي تحقق xn2 + yn2 ≤ 4 لأول k حدٍّ من هذين التتابعين. ولاحظ أن دقة هذا التقريب تعتمد فقط على عدد الحدود k.</p>
 <p>يبدأ البرنامج بتوجيه (directive) <code>openGraphics</code> لتبسيط استخدام دوال مكتبة الرسوميات. ويستمر بتعريف متغيرين عامين <code>width</code> و<code>height</code>، يحويان على التوالي عرض النافذة الرسومية التي نرغب في فتحها وارتفاعها (هنا 800 × 800):</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> width = <span class="hljs-number">800</span>
@@ -583,7 +583,7 @@
     <span class="hljs-keyword">let</span> dim = <span class="hljs-type">Printf</span>.sprintf <span class="hljs-string">&quot; %dx%d&quot;</span> width height <span class="hljs-keyword">in</span>
     open_graph dim;
 </code></pre>
-<p>تُبنى السلسلة النصية باستدعاء الدالة <code>Printf.sprintf</code> بسلسلة تنسيق <code>&quot;``%``dx``%``d&quot;</code> والوسيطين <code>width</code> و<code>height</code>. والدالة <code>Printf.sprintf</code> مشابهة للدالة <code>printf</code>، إلا أنها تُعيد السلسلة نتيجةً بدلًا من عرضها.</p>
+<p>تُبنى السلسلة النصية باستدعاء الدالة <code>Printf.sprintf</code> بسلسلة تنسيق <code>&quot;%dx%d&quot;</code> والوسيطين <code>width</code> و<code>height</code>. والدالة <code>Printf.sprintf</code> مشابهة للدالة <code>printf</code>، إلا أنها تُعيد السلسلة نتيجةً بدلًا من عرضها.</p>
 <p>أخيرًا، نرسم مجموعة ماندلبروت باستدعاء الدالة <code>draw</code>. ثم ننتظر حتى يُضغَط مفتاح لإنهاء البرنامج:</p>
 <pre><code class="language-ocaml">    draw <span class="hljs-literal">()</span>;
     ignore (read_key <span class="hljs-literal">()</span>)
@@ -594,7 +594,7 @@
 <pre><code class="language-ocaml">  # <span class="hljs-keyword">let</span> f x = x + <span class="hljs-number">1</span>;;
   <span class="hljs-keyword">val</span> f : <span class="hljs-built_in">int</span> -&gt; <span class="hljs-built_in">int</span> = &lt;<span class="hljs-keyword">fun</span>&gt;
 </code></pre>
-<p>وكما هو الحال مع المتغيرات، يُستنتَج نوعها تلقائيًا. وبشكل أدق، يُستنتَج نوع وسيطها (هنا <code>int</code>) ونوع نتيجتها (وهو أيضًا <code>int</code>) معًا. ونوع <code>f</code> بالشكل <code>int-&gt;int</code>، حيث يكون النوع الواقع على يسار السهم <code>-&gt;</code> هو نوع الوسيط، والنوع الواقع على يمينه هو نوع النتيجة. غير أن قيمة <code>f</code> لا تُعرض. ولا يُعرض سوى ``، ما يدل على أنها دالة.</p>
+<p>وكما هو الحال مع المتغيرات، يُستنتَج نوعها تلقائيًا. وبشكل أدق، يُستنتَج نوع وسيطها (هنا <code>int</code>) ونوع نتيجتها (وهو أيضًا <code>int</code>) معًا. ونوع <code>f</code> بالشكل <code>int-&gt;int</code>، حيث يكون النوع الواقع على يسار السهم <code>-&gt;</code> هو نوع الوسيط، والنوع الواقع على يمينه هو نوع النتيجة. غير أن قيمة <code>f</code> لا تُعرض. ولا يُعرض سوى ، ما يدل على أنها دالة.</p>
 <p>يمكن أن تكون الدوال محلية، وتخضع لقواعد النطاق نفسها التي تخضع لها المتغيرات.</p>
 <pre><code class="language-ocaml">  # <span class="hljs-keyword">let</span> sqr x = x * x <span class="hljs-keyword">in</span> sqr <span class="hljs-number">3</span> + sqr <span class="hljs-number">4</span>;;
   - : <span class="hljs-built_in">int</span> = <span class="hljs-number">25</span>
@@ -626,7 +626,7 @@
 <h3 id="25-sieve-of-eratosthenes-غربال-إراتوستينس"><bdi>2.5 Sieve of Eratosthenes </bdi>(غربال إراتوستينس)</h3>
 <blockquote></blockquote>
 <blockquote></blockquote>
-<p>يحدد برنامجنا التالي (انظر الصفحة <a href="#x7-32006r5">88</a>) أولية الأعداد الصحيحة n ≤ N بالنسبة إلى عدد صحيح معطى N. وللقيام بذلك، يستخدم خوارزمية تُسمّى <em>غربال إراتوستينس</em> (sieve of Eratosthenes). فلنوضّح كيف تعمل من أجل N = 23. نكتب جميع الأعداد الصحيحة من 0 إلى N، ثم نحذف تدريجيًا جميع الأعداد الصحيحة غير الأولية. ومن هنا جاء اسم <em>الغربال</em>. ونبدأ بملاحظة أن 0 و1 ليسا أوليين.</p>
+<p>يحدد برنامجنا التالي (انظر الصفحة 88) أولية الأعداد الصحيحة n ≤ N بالنسبة إلى عدد صحيح معطى N. وللقيام بذلك، يستخدم خوارزمية تُسمّى <em>غربال إراتوستينس</em> (sieve of Eratosthenes). فلنوضّح كيف تعمل من أجل N = 23. نكتب جميع الأعداد الصحيحة من 0 إلى N، ثم نحذف تدريجيًا جميع الأعداد الصحيحة غير الأولية. ومن هنا جاء اسم <em>الغربال</em>. ونبدأ بملاحظة أن 0 و1 ليسا أوليين.</p>
 <p>بعد ذلك، نحدد أول عدد صحيح لم يُحذف بعد، ألا وهو 2. فنحذف جميع مضاعفاته، أي جميع الأعداد الزوجية الأكبر من 2. وهذه مظلَّلة أدناه.</p>
 <p>ثم نكرر العملية. العدد الصحيح التالي الذي لم يُحذف بعد هو 3. فنحذف جميع مضاعفات 3، كما هي مظلَّلة أدناه.</p>
 <p>لاحظ أن بعض الأعداد الصحيحة سبق حذفها (مضاعفات 6 في هذه الحالة).</p>
@@ -642,7 +642,7 @@
     prime.(<span class="hljs-number">0</span>) &lt;- <span class="hljs-literal">false</span>;
     prime.(<span class="hljs-number">1</span>) &lt;- <span class="hljs-literal">false</span>;
 </code></pre>
-<p>ولهذا، استخدمنا البنية t<code>.(</code>i<code>). وكان يمكننا أيضًا أن نكتب </code>Array.setprime0false`.</p>
+<p>ولهذا، استخدمنا البنية t<code>.(</code>i<code>). وكان يمكننا أيضًا أن نكتب </code>Array.setprime0false.</p>
 <p>نواصل البرنامج بتحديد أكبر عدد يجب أخذه في الاعتبار. هذا العدد هو ⌊⌋، الذي يمكن حسابه على النحو التالي:</p>
 <pre><code class="language-ocaml">    <span class="hljs-keyword">let</span> limit = truncate (sqrt (<span class="hljs-built_in">float</span> max)) <span class="hljs-keyword">in</span>
 </code></pre>
@@ -725,13 +725,13 @@
 <p>بطبيعة الحال، هذا ليس ما نريده، لأن لدينا أربعة عناصر فقط بدلًا من اثني عشر. ولبناء مصفوفة من المصفوفات بشكل صحيح، يمكنك استخدام الدالة <code>Array.make_matrix</code> من المكتبة القياسية، بكتابة <code>Array.make_matrix34v</code>، الذي يؤدي إلى بناء المصفوفة المطلوبة، أي:</p>
 <h3 id="26-drawing-a-curve-رسم-منحنى"><bdi>2.6 Drawing a Curve </bdi>(رسم منحنى)</h3>
 <blockquote></blockquote>
-<p>برنامجنا السادس (انظر الصفحة <a href="#x7-39025r6">104</a>)، <code>plot.ml</code>، يرسم منحنى محدَّدًا بمجموعة من
+<p>برنامجنا السادس (انظر الصفحة 104)، <code>plot.ml</code>، يرسم منحنى محدَّدًا بمجموعة من
 النقاط في المستوى. وتقوم الخوارزمية على وصل هذه النقاط بقطع مستقيمة
 (line segments)، متجهين بترتيب تزايدي لإحداثياتها السينية. فعلى سبيل المثال،
 يُعرض المنحنى المرسوم لمجموعة النقاط {(20,15),(2,2),(30,10),(10,15)} في
 الشكل <a href="#drawing-a-curve1">2.5</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-5-main6x.webp" alt="0x0y11∙2∙22∙3∙1--05000aaxxiiss" id="drawing-a-curve1"></p>
-<p><strong>الشكل 2.5: رسم منحنى.</strong></p>
+<span class="content-anchor" id="Fig2.5"></span><p id="fig-2-5"><strong>الشكل 2.5: رسم منحنى.</strong></p>
 <p>لرسم هذا المنحنى، نبدأ بقراءة عدد صحيح من الدخل القياسي
 يدل على عدد النقاط في المجموعة.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> n = read_int <span class="hljs-literal">()</span>
@@ -1443,7 +1443,7 @@
 لتخزين وسائط كلٍّ من الاستدعاءات الأربعة، كما هو موضح في
 الشكل <a href="#representation-of-a-call-stack">2.6</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-6-length_123-mps-.webp" alt="" id="representation-of-a-call-stack"></p>
-<p><strong>الشكل 2.6: تمثيل مكدس الاستدعاءات.</strong></p>
+<span class="content-anchor" id="Fig2.6"></span><p id="fig-2-6"><strong>الشكل 2.6: تمثيل مكدس الاستدعاءات.</strong></p>
 <p>كما يتضح في الرسم، يتيح تدرج استدعاءات الدوال تنظيم
 الذاكرة المطلوبة لها على شكل <em>مكدس</em> (stack). ومن هنا جاء مصطلح <em>مكدس الاستدعاءات</em>. ويدفع كل استدعاء
 لدالة مساحة الذاكرة المطلوبة لمتغيراتها (هنا، المتغير الوحيد <code>l</code>) إلى مكدس الاستدعاءات، ويزيل هذه المساحة عند انتهاء
@@ -1493,7 +1493,7 @@
 </code></pre>
 <h3 id="29-converting-integers-from-an-arbitrary-base-تحويل-الأعداد-الصحيحة-من-أساس-تعسفي"><bdi>2.9 Converting Integers from an Arbitrary Base </bdi>(تحويل الأعداد الصحيحة من أساس تعسّفي)</h3>
 <blockquote></blockquote>
-<p>برنامجنا التالي (انظر الصفحة <a href="#x7-60004r9">144</a>)، <code>radix.ml</code>، يستقبل أعدادًا مكتوبةً بأساسٍ ما B،
+<p>برنامجنا التالي (انظر الصفحة 144)، <code>radix.ml</code>، يستقبل أعدادًا مكتوبةً بأساسٍ ما B،
 حيث 2 ≤ B ≤ 36، ويحوّلها إلى الأساس 10. يُمرَّر الأساس عبر سطر الأوامر (command line).
 بعد ذلك، يقرأ البرنامج أعدادًا من الدخل القياسي (standard input) ويعرضها بالأساس
 10.</p>
@@ -1670,9 +1670,9 @@
 <p>غير أنه في هذه الحالة، فإن كتابة دالة عودية تنتهي عند مواجهتها 0 أبسط وأكثر أناقة.</p>
 <h3 id="210-breakout-without-bricks-بريك-أوت-دون-الطوب"><bdi>2.10 Breakout without Bricks </bdi>(بريك أوت دون الطوب)</h3>
 <blockquote></blockquote>
-<p>برنامجنا العاشر (انظر الصفحة <a href="#x7-64018r10">160</a>) نسخة مبسطة من لعبة بريك أوت (Breakout)، دون الطوب. تتمثل اللعبة في جعل كرة ترتد داخل إطار، بواسطة مجداف (paddle) يُتحكم فيه باستخدام الفأرة.</p>
+<p>برنامجنا العاشر (انظر الصفحة 160) نسخة مبسطة من لعبة بريك أوت (Breakout)، دون الطوب. تتمثل اللعبة في جعل كرة ترتد داخل إطار، بواسطة مجداف (paddle) يُتحكم فيه باستخدام الفأرة.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-7-breakout.webp" alt="" id="breakout-without-bricks1"></p>
-<p><strong>الشكل 2.7: بريك أوت دون الطوب.</strong></p>
+<span class="content-anchor" id="Fig2.7"></span><p id="fig-2-7"><strong>الشكل 2.7: بريك أوت دون الطوب.</strong></p>
 <p>بيانيًا، تكون نافذة اللعبة كما في الشكل <a href="#breakout-without-bricks1">2.7</a>، ممثلة بإطار رمادي، مع دائرة سوداء تمثل الكرة، ومستطيل أسود في أسفل نافذة اللعبة يمثل المجداف.</p>
 <p>تتضمن برمجة مثل هذه اللعبة ثلاثة مكونات رئيسية. أولًا، يجب أن نعرّف <em>ثوابت</em> (constants) اللعبة، أي أبعاد النافذة (ارتفاعها وعرضها، بالبكسل)، وأبعاد الكرة (أي نصف قطر الدائرة)، والمجداف (ارتفاع المستطيل وعرضه). ثانيًا، يجب أن نحدد <em>حالة</em> (state) اللعبة، أي مجموعة القيم التي تميزها في أي لحظة. وهنا، هي إحداثيات مركز الكرة، وسرعتها، وموضع المجداف، الذي يمكن تحديده بإحداثيات زاويته السفلية اليسرى. وتبسيطًا للأمور، يمكننا استخدام نظام الإحداثيات نفسه الذي تستخدمه المكتبة <code>Graphics</code>؛ أي أن النقطة ذات الإحداثيات (0,0) تقع في أسفل يسار النافذة، وأن محوري x وy هما على التوالي الحافتان السفلية واليسرى للنافذة. وأخيرًا، تُلعب اللعبة باستخدام خوارزمية تنفذ الخطوات التالية:</p>
 <ol>
@@ -1706,7 +1706,7 @@
         draw.ml breakout.ml</span>
 </code></pre>
 <p>وكما سنرى قريبًا، فإن ترتيب أسماء الملفات على سطر الأوامر مهم.</p>
-<p>يبدأ الجزء البياني (الملف <code>draw.ml</code>، البرنامج <a href="#x7-64018r10">10</a>) بتعريف أبعاد نافذة اللعبة، مع الإعلان عن أربعة ثوابت: <code>left</code> و<code>right</code> و<code>down</code> و<code>up</code>.</p>
+<p>يبدأ الجزء البياني (الملف <code>draw.ml</code>، البرنامج 10) بتعريف أبعاد نافذة اللعبة، مع الإعلان عن أربعة ثوابت: <code>left</code> و<code>right</code> و<code>down</code> و<code>up</code>.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> left = <span class="hljs-number">0.</span>
   <span class="hljs-keyword">let</span> right = <span class="hljs-number">300.</span>
   <span class="hljs-keyword">let</span> down = <span class="hljs-number">0.</span>
@@ -1748,7 +1748,7 @@
     synchronize <span class="hljs-literal">()</span>;
     x
 </code></pre>
-<p>ينفذ الملف الثاني، <code>breakout.ml</code> (انظر الصفحة <a href="#x7-64103r11">166</a>)، الخطوات 1 و5 و6 من الخوارزمية. تُرمَّز حالة اللعبة بزوجين من الأعداد الكسرية: <code>(x,y)</code> و<code>(vx,vy)</code>، يمثلان على التوالي إحداثيات الكرة وسرعتها.</p>
+<p>ينفذ الملف الثاني، <code>breakout.ml</code> (انظر الصفحة 166)، الخطوات 1 و5 و6 من الخوارزمية. تُرمَّز حالة اللعبة بزوجين من الأعداد الكسرية: <code>(x,y)</code> و<code>(vx,vy)</code>، يمثلان على التوالي إحداثيات الكرة وسرعتها.</p>
 <p>تحسب الدالة الأولى في هذا الملف، <code>bounce</code>، السرعة الجديدة للكرة، مراعيةً أن الكرة قد ترتد عن جانبي النافذة أو عن المجداف. لذلك تأخذ الدالة <code>bounce</code> أيضًا موضع المجداف <code>xp</code> بوصفه وسيطًا.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">let</span> bounce (x, y) (vx, vy) xp =
     ...
@@ -1820,7 +1820,7 @@
 </code></pre>
 <p>غير أننا قد نرغب في جعل بعض هذه القيم غير قابلة للوصول من بقية البرنامج. مثلًا، قد نرغب في إخفاء الدالة <code>clear</code>. ولتحقيق ذلك، يمكننا تعريف <em>واجهة</em> (interface) للملف <code>draw.ml</code>، في شكل ملف <code>draw.mli</code>.</p>
 <blockquote></blockquote>
-<p>يُعطى مثل هذا الملف في البرنامج <a href="#x7-67002r12">12</a>. نكتبه باستخدام الصياغة نفسها التي يستخدمها خيار المترجم <code>-i</code>. ونترجم <code>draw.mli</code> قبل ترجمة <code>draw.ml</code>.</p>
+<p>يُعطى مثل هذا الملف في البرنامج 12. نكتبه باستخدام الصياغة نفسها التي يستخدمها خيار المترجم <code>-i</code>. ونترجم <code>draw.mli</code> قبل ترجمة <code>draw.ml</code>.</p>
 <pre><code class="language-console"><span class="hljs-meta prompt_">  &gt;</span><span class="language-bash"> ocamlc -c draw.mli</span>
 <span class="hljs-meta prompt_">  &gt;</span><span class="language-bash"> ocamlc -I ‘ocamlfind query graphics‘ -c draw.ml</span>
 </code></pre>
@@ -1857,7 +1857,7 @@
 <p>برنامجنا التالي، <code>turtle.ml</code>، نسخة مبسطة من سلحفاة لوجو (Logo turtle). فعلى الرغم من أن
 لغة البرمجة لوجو قد خرجت من الاستخدام اليوم، فإنها تبقى من الناحية المفاهيمية مثيرة للاهتمام كما كانت دائمًا. وأبرز ما تتميز به سلحفاة يمكن تحريكها بتعليمات على غرار «تقدَّم 3 وحدات» أو «انعطف يمينًا 30 درجة»، ثم يُعرَض مسارها على الشاشة.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-8-turtle_squares-mps-.webp" alt="" id="example-of-a-drawing-using-the-logo-turtle"></p>
-<p><strong>الشكل 2.8: مثال على رسم باستخدام سلحفاة لوجو.</strong></p>
+<span class="content-anchor" id="Fig2.8"></span><p id="fig-2-8"><strong>الشكل 2.8: مثال على رسم باستخدام سلحفاة لوجو.</strong></p>
 <p>يمكننا بالتالي تتبّع مربع بسهولة، عبر تكرار التسلسل «تقدَّم، ثم انعطف يسارًا 90 درجة»، أو حتى رسم الشكل <a href="#example-of-a-drawing-using-the-logo-turtle">2.8</a> بتكرار التسلسل «ارسم مربعًا، ثم انعطف بمقدار 20 درجة» عدة مرات.</p>
 <p>هدفنا هنا هو تنفيذ بعض العمليات الأساسية للسلحفاة، مثل التقدُّم إلى الأمام، والانعطاف، ورفع القلم.</p>
 <p>يتبادر إلى الذهن سؤال طبيعي عند كتابة شيفرة السلحفاة: كيف نمثّل الزاوية التي تحدّد اتجاه السلحفاة؟</p>
@@ -1881,7 +1881,7 @@
 <p>يمكننا أيضًا كتابة دالة <code>rotate_left</code> لجعل السلحفاة تنعطف <code>d</code> درجة إلى اليسار:</p>
 <pre><code class="language-ocaml">    <span class="hljs-keyword">let</span> rotate_left d = angle := <span class="hljs-type">A</span>.add !angle (<span class="hljs-type">A</span>.of_degrees d)
 </code></pre>
-<p>تُعطى الشيفرة الكاملة للسلحفاة المبارَمة في البرنامج <a href="#x7-70023r13">13</a> (انظر أدناه). وهناك نجد المرجعين <code>tx</code> و<code>ty</code> اللذين يتابعان الموضع الحالي للسلحفاة، ودالة <code>advance</code> لجعلها تتقدّم إلى الأمام. ويشير المرجع المنطقي (boolean) <code>draw</code> إلى ما إذا كان قلم السلحفاة مرفوعًا أم منخفضًا، ويُعدَّل بالدالتين <code>pen_up</code> و<code>pen_down</code>.</p>
+<p>تُعطى الشيفرة الكاملة للسلحفاة المبارَمة في البرنامج 13 (انظر أدناه). وهناك نجد المرجعين <code>tx</code> و<code>ty</code> اللذين يتابعان الموضع الحالي للسلحفاة، ودالة <code>advance</code> لجعلها تتقدّم إلى الأمام. ويشير المرجع المنطقي (boolean) <code>draw</code> إلى ما إذا كان قلم السلحفاة مرفوعًا أم منخفضًا، ويُعدَّل بالدالتين <code>pen_up</code> و<code>pen_down</code>.</p>
 <blockquote></blockquote>
 <p>لاستخدام المُبَرْمِج <code>Turtle</code>، يجب أن نبدأ بتوفير وحدة محدَّدة ذات الواجهة <code>ANGLE</code>. فإذا اخترنا تمثيل الزوايات بالتقديرات الدائرية (radians) وبأعداد كسرية، فيمكن تعريف وحدة <code>Angle</code> على النحو التالي:</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">module</span> <span class="hljs-type">Angle</span>: <span class="hljs-type">ANGLE</span> = <span class="hljs-keyword">struct</span>
@@ -1929,7 +1929,7 @@
 <pre><code class="language-ocaml">  # <span class="hljs-keyword">let</span> x = <span class="hljs-type">Int31</span>.create <span class="hljs-number">7</span>;;
   x : <span class="hljs-type">Int31</span>.t = &lt;abstr&gt;
 </code></pre>
-<p>هنا، القيمة المعروضة لـ<code>x</code> هي ``، وهي تُشير إلى قيمة ذات نوع مجرَّد. وبالتالي، لا يمكن استخدام <code>x</code> كعدد صحيح:</p>
+<p>هنا، القيمة المعروضة لـ<code>x</code> هي ، وهي تُشير إلى قيمة ذات نوع مجرَّد. وبالتالي، لا يمكن استخدام <code>x</code> كعدد صحيح:</p>
 <pre><code class="language-ocaml">  # x + <span class="hljs-number">10</span>;;
   <span class="hljs-type">Error</span>: <span class="hljs-type">This</span> expression has <span class="hljs-keyword">type</span> <span class="hljs-type">Int31</span>.t
          but an expression was expected <span class="hljs-keyword">of</span> <span class="hljs-keyword">type</span> <span class="hljs-built_in">int</span>
@@ -1965,9 +1965,9 @@
 <p>تتيح لنا المُبَرْمِجات بناء بنى بيانات مبارَمة ببنى بيانات أخرى. فالمكتبة القياسية لأوسمل تحوي أربعة أمثلة على بنى بيانات مُعرَّفة على هيئة مُبَرْمِجات: <code>Hashtbl.Make</code> و<code>Set.Make</code> و<code>Map.Make</code> و<code>Weak.Make</code>. كما يحوي الجزء الثاني من هذا الكتاب أمثلة عديدة من هذا القبيل. ويمكن للمُبَرْمِجات أن تساعدنا أيضًا على كتابة خوارزميات مبارَمة ببنى بيانات أو حتى بخوارزميات أخرى (انظر الأمثلة المتنوعة في الجزء الثالث). وبصفة عامة، تُعدّ المُبَرْمِجات طريقة أنيقة لإعادة استخدام الشيفرة، عبر كتابتها بأكبر قدر ممكن من العمومية. ورغم الاختلافات العديدة بينهما، فإنها تُقارَن بـ<em>قوالب</em> C++ (templates).</p>
 <h3 id="212-playing-a-musical-score-عزف-مقطوعة-موسيقية"><bdi>2.12 Playing a Musical Score </bdi>(عزف مقطوعة موسيقية)</h3>
 <blockquote></blockquote>
-<p>برنامجنا التالي (انظر الصفحة <a href="#x7-76005r14">202</a>)، <code>music.ml</code>، يعزف مقطوعة موسيقية. والمقطوعات البسيطة التي سنعزفها مُمثَّلة بيانيًا كما في الشكل <a href="#musical-score">2.9</a>.</p>
+<p>برنامجنا التالي (انظر الصفحة 202)، <code>music.ml</code>، يعزف مقطوعة موسيقية. والمقطوعات البسيطة التي سنعزفها مُمثَّلة بيانيًا كما في الشكل <a href="#musical-score">2.9</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-9-partition-.webp" alt="" id="musical-score"></p>
-<p><strong>الشكل 2.9: مقطوعة موسيقية.</strong></p>
+<span class="content-anchor" id="Fig2.9"></span><p id="fig-2-9"><strong>الشكل 2.9: مقطوعة موسيقية.</strong></p>
 <p>هناك عدة أنواع من <em>الإشارات</em> (signs) هنا:</p>
 <ul>
 <li>تُحدَّد النوتات (notes) بدرجتها (أي بموضعها) على المقطوعة وبمدّتها. ونحن مهتمون فقط بالنوتات ذات مدتين محددتين: نصف النوتات (half notes) وربع النوتات (quarter notes). فنصف النوتة ضعف ربع النوتة طولًا.</li>
@@ -1982,7 +1982,7 @@
 <p>يتيح لنا هذا التمثيل تحديد تردد النوتة بسهولة، باستخدام الصيغة التالية:</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>o</mi><mi>f</mi><mo>=</mo><mi>f</mi><mn>0</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">o f = f0 \times 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>
 <p>هنا، f0 هو تردد نوتتها الرئيسة في الأوكتاف 0، وo هو أوكتافها. ويعطي الجدول <a href="#frequencies-for-octave-of-the-main-musical-notes">2.10</a> الترددات في الأوكتاف 0 للنوتات الرئيسة.</p>
-<p><strong>الشكل 2.10: الترددات في الأوكتاف 0 للنوتات الموسيقية الرئيسة.</strong></p>
+<span class="content-anchor" id="Fig2.10"></span><p id="fig-2-10"><strong>الشكل 2.10: الترددات في الأوكتاف 0 للنوتات الموسيقية الرئيسة.</strong></p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>N</mi><mi>o</mi><mi>t</mi><mi>e</mi><mi>F</mi><mi>r</mi><mi>e</mi><mi>q</mi><mi>u</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>y</mi><mo stretchy="false">(</mo><mi>H</mi><mi>z</mi><mo stretchy="false">)</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mi>f</mi><mi>o</mi><mi>r</mi><mo>−</mo><mi>o</mi><mi>c</mi><mi>t</mi><mi>a</mi><mi>v</mi><mi>e</mi><mn>0</mn><mo>−</mo><mo>−</mo><mo>−</mo><mo>−</mo><mi>d</mi><mi>o</mi><mn>33</mn><mi>r</mi><mi>e</mi><mn>37</mn><mi>m</mi><mi>i</mi><mn>41</mn><mi>f</mi><mi>a</mi><mn>44</mn><mi>s</mi><mi>o</mi><mi>l</mi><mn>49</mn><mi>l</mi><mi>a</mi><mn>55</mn><mi>s</mi><mi>i</mi><mn>62</mn></mrow><annotation encoding="application/x-tex">Note Frequency (Hz) - - - - - - - - - - for - octave 0 - - - - do 33 re 37 mi 41 fa 44 sol 49 la 55 si 62</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mord mathnormal">o</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mord mathnormal">u</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal" style="margin-right:0.0359em;">cy</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">oc</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">e</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord">33</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mord">37</span><span class="mord mathnormal">mi</span><span class="mord">41</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal">a</span><span class="mord">44</span><span class="mord mathnormal">so</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord">49</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">a</span><span class="mord">55</span><span class="mord mathnormal">s</span><span class="mord mathnormal">i</span><span class="mord">62</span></span></span></span></span>
 <blockquote></blockquote>
 <p>كي يتمكن برنامجنا من تمثيل جميع عناصر المقطوعة، يبدأ بتعريف عدة أنواع. فالنوتات الرئيسة مُمثَّلة بالنوع <code>note</code> على النحو التالي <sup class="footnote-ref"><a href="#fn5" id="fnref5">[5]</a></sup>:</p>
@@ -2147,12 +2147,12 @@
 </code></pre>
 <h3 id="213-quadtrees-الأشجار-الرباعية"><bdi>2.13 Quadtrees </bdi>(الأشجار الرباعية)</h3>
 <blockquote></blockquote>
-<p>برنامجنا التالي (الصفحة <a href="#x7-80021r15">219</a>)، <code>quad.ml</code>، يعالج صورًا مربّعة بالأبيض والأسود
+<p>برنامجنا التالي (الصفحة 219)، <code>quad.ml</code>، يعالج صورًا مربّعة بالأبيض والأسود
 بحجم 2n × 2n. إذا كانت الصورة سوداء أو بيضاء بالكامل، فتُعرض باستخدام ثابت
 يدل على لونها. وإلا، فتُفكَّك إلى أربع صور جزئية، كلٌّ منها بحجم
 2n−1 × 2n−1، وفق الترتيب الموضَّح في الشكل <a href="#breaking-up-an-image">2.11</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-10-quad_tree-mps-.webp" alt="" id="breaking-up-an-image"></p>
-<p><strong>الشكل 2.11: تفكيك صورة.</strong></p>
+<span class="content-anchor" id="Fig2.11"></span><p id="fig-2-11"><strong>الشكل 2.11: تفكيك صورة.</strong></p>
 <p>الصورة هي اتحاد الصور الجزئية الأربع. وفي برنامجنا، يقابل النوع <code>quad</code>
 هذا التمثيل.</p>
 <pre><code class="language-ocaml">  <span class="hljs-keyword">type</span> quad = <span class="hljs-type">White</span> | <span class="hljs-type">Black</span> | <span class="hljs-type">Node</span> <span class="hljs-keyword">of</span> quad * quad * quad * quad
@@ -2168,14 +2168,14 @@
         <span class="hljs-type">White</span>)
 </code></pre>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-11-quad_tree_example-mps-.webp" alt="" id="an-image-of-size-"></p>
-<p><strong>الشكل 2.12: صورة بحجم 4 × 4.</strong></p>
+<span class="content-anchor" id="Fig2.12"></span><p id="fig-2-12"><strong>الشكل 2.12: صورة بحجم 4 × 4.</strong></p>
 <p>ويمكننا أيضًا أن نعرض هذه القيمة بيانيًا على النحو التالي:</p>
 <p>ولهذا نتحدَّث عن <em>أشجار</em> (trees) فيما يتعلق بمثل هذه القيم.</p>
 <p>فلنكتب الآن دالة <code>checker_board</code>، التي تبني شجرةً ربعيةً مقابلةً
 لرقعة شطرنج بحجم 2n × 2n. وبذلك، تقابل <code>checker_board3</code> الصورة
 الواردة في الشكل <a href="#an-checkerboard">2.13</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-12-damier3-mps-.webp" alt="" id="an-checkerboard"></p>
-<p><strong>الشكل 2.13: رقعة شطرنج بحجم 8 × 8.</strong></p>
+<span class="content-anchor" id="Fig2.13"></span><p id="fig-2-13"><strong>الشكل 2.13: رقعة شطرنج بحجم 8 × 8.</strong></p>
 <p>نسلك طريقة التعاود (recursion) على n. فإذا كان n يساوي 0، فنجري اختيارًا
 اعتباطيًا ونُعيد مربعًا أسود.</p>
 <pre><code class="language-ocaml"><span class="hljs-keyword">let</span> <span class="hljs-keyword">rec</span> checker_board = <span class="hljs-keyword">function</span>
@@ -2307,7 +2307,7 @@
 بحجم N × N بحيث لا تتهدَّد أيٌّ منها الأخرى. ويعرض الشكل
 <a href="#one-solution-of-the-queens-problem">2.14</a> أحد الحلول الـ92 عندما N = 8.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-13-solution8-mps-.webp" alt="" id="one-solution-of-the-queens-problem"></p>
-<p><strong>الشكل 2.14: أحد حلول مسألة الملكات الثماني.</strong></p>
+<span class="content-anchor" id="Fig2.14"></span><p id="fig-2-14"><strong>الشكل 2.14: أحد حلول مسألة الملكات الثماني.</strong></p>
 <p>وعلى نحو أدق، نهتم بمسألة حصر جميع الحلول، دون أن نأخذ تماثلات المسألة
 في الحسبان. ونسلك طريقةً قاسيةً نسبيًا باستكشاف جميع الاحتمالات، مع
 الملاحظة مع ذلك أن الحلول يجب أن تضم بالضرورة ملكةً واحدةً فقط على كل
@@ -2627,10 +2627,10 @@
 هذا الكتاب على أمثلة عديدة من مثل هذه البنى. وقد وُضّح هذا الموقف في
 الشكل <a href="#different-classes-of-data-structures">2.15</a>.</p>
 <p><img src="/arabic-cs-library/images/learn-ocaml/first-steps-14-persistence_en-mps-.webp" alt="" id="different-classes-of-data-structures"></p>
-<p><strong>الشكل 2.15: أصناف مختلفة من بنى البيانات.</strong></p>
+<span class="content-anchor" id="Fig2.15"></span><p id="fig-2-15"><strong>الشكل 2.15: أصناف مختلفة من بنى البيانات.</strong></p>
 <div class="exercises"><h3 id="215-exercises-تمارين"><bdi>2.15 Exercises </bdi>(تمارين)</h3>
 <h4><bdi>Drawing a Cardioid </bdi>(رسم قلب)</h4>
-<p><strong>2.1</strong> عدِّل البرنامج <a href="#x7-22014r2">2</a> ليرسم مجموعة النقاط الواردة في الشكل <a href="#computation-of-using-the-montecarlo-method">2.1</a>.</p>
+<p><strong>2.1</strong> عدِّل البرنامج 2 ليرسم مجموعة النقاط الواردة في الشكل <a href="#computation-of-using-the-montecarlo-method">2.1</a>.</p>
 <p><strong>2.2</strong> اكتب برنامجًا يرسم الشكل أدناه.</p>
 <h4><bdi>The Mandelbrot Set </bdi>(مجموعة ماندلبروت)</h4>
 <p><strong>2.3</strong> عدِّل رسم مجموعة ماندلبروت عبر تلوين النقاط التي لا تنتمي إلى المجموعة بحسب أول قيمة للعدد i تتحقق عندها المتراجحة xi2 + yi2 &gt; 4. ويمكن اختيار اللون، مثلًا، بالاستكمال الخطي (interpolation) بين لونين محدَّدين سابقًا، ثم باستعمال الدالة <code>Graphics.rgb</code> (انظر القسم <a href="#breakout-without-bricks"><em>2.10</em></a><em>بريك أوت دون الطوب</em>) وقاعدة الثلاثة البسيطة.</p>
@@ -2695,7 +2695,7 @@
 [a,x] أو [x,b]. توقف عندما يكون a و b قريبين من بعضهما بما يكفي. يمكنك افتراض
 أن [a,b] تحتوي صفرًا للدالة f.</p>
 <h4><bdi>Copying a File </bdi>(نسخ ملف)</h4>
-<p><strong>2.14</strong> عدِّل البرنامج <a href="#x7-48016r7">7</a> بحيث يعالج بشكل صحيح الحالة التي يتعذر فيها فتح
+<p><strong>2.14</strong> عدِّل البرنامج 7 بحيث يعالج بشكل صحيح الحالة التي يتعذر فيها فتح
 أحد الملفين. وهذا يثير استثناءً (exception) من الشكل <code>Sys_error</code> s، حيث s
 سلسلة تشرح طبيعة الخطأ (الملف غير موجود، الإذن مرفوض،
 إلى آخره). ويجب عرض هذه الرسالة قبل إنهاء البرنامج باستعمال
@@ -2820,7 +2820,7 @@
 <p><strong>2.48</strong> اكتب دالة <code>mirror:quad-&gt;quad</code> تبني التماثل المرآتي على المحور العمودي لصورة ممثلة بشجرة رباعية. هكذا، تسمح الدالة <code>mirror</code> بالتبديل بين الصورتين التاليتين:</p>
 <p><strong>2.49</strong> اكتب دالة <code>fractal:int-&gt;quad</code> تبني شجرة رباعية تمثل كسير سجادة سيربينسكي (Sierpiński carpet fractal)، بتكرار عملية التحلل التالية:</p>
 <h4><bdi>Solving the N-Queens Problem (حل مشكلة N-Queens </bdi>(الملكات N))</h4>
-<p><strong>2.50</strong> عدِّل البرنامج <a href="#x7-87006r16">16</a> ليعيد أول حل موجود، في شكل مصفوفة a تعطي العمود a[i] للملكة الموجودة في الصف i. عندما لا يوجد حل، يجب رفع الاستثناء <code>Not_found</code>.</p>
+<p><strong>2.50</strong> عدِّل البرنامج 16 ليعيد أول حل موجود، في شكل مصفوفة a تعطي العمود a[i] للملكة الموجودة في الصف i. عندما لا يوجد حل، يجب رفع الاستثناء <code>Not_found</code>.</p>
 <hr class="footnotes-sep">
 <section class="footnotes">
 <ol class="footnotes-list">
@@ -2836,13 +2836,13 @@
 </li>
 </ol>
 </section>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/working-environment/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>The Working Environment (بيئة العمل)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/ocaml-concepts/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>OCaml Concepts: A Closer Look (مفاهيم OCaml)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/learn-ocaml-first-steps--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/learn-ocaml/working-environment/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>The Working Environment (بيئة العمل)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/learn-ocaml/ocaml-concepts/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>OCaml Concepts: A Closer Look (مفاهيم OCaml)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -2850,8 +2850,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

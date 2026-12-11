@@ -1,6 +1,6 @@
 {
   "id": "kinney/self-testing-ai-agents/mocking-browser-apis",
-  "title": "محاكاة واجهات المتصفح البرمجية",
+  "title": "Mocking Browser APIs (محاكاة واجهات المتصفح البرمجية)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "لماذا تبدو محاكاة واجهات المتصفح أهدأ؟",
       "options": [
         "لأن محاكاة الشبكة تحظى بكل الاهتمام لأنها صاخبة",
-        "لأنها غير مهمة",
-        "لأنها لا تعمل",
-        "لأنها أسرع"
+        "لأنها غير مهمة ولا تُقاس بأيّ مقياس تقريبًا",
+        "لأنها أسرع من الشبكة الحقيقية كثيرًا في كلّ تشغيل",
+        "لأنها لا تعمل داخل المتصفّح إلّا في التكامل المستمر"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دليل رسمي يُذكر؟",
       "options": [
-        "Network mocking",
         "Mock browser APIs",
         "Test isolation",
-        "Trace viewer"
+        "Trace viewer",
+        "Network mocking"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«دليل رسمي هو [Mock browser APIs](https://playwright.dev/docs/mock-browser-apis)، والفكرة الكبرى فيه بسيطة للغاية: إن كان Playwright يمنحك أصلًا **knob (المقبض)** من الدرجة الأولى»"
     }

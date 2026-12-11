@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -91,18 +91,18 @@
 <p>ومن المقاربات الأخرى إدراجُ <em>قيمةٍ عشوائيةٍ وحيدة</em> (nonce) — أي عددٍ عشوائيٍّ لا يُستعمل إلّا مرّةً واحدة — في الرسالة. فيستطيع المشاركون كشفَ هجمات إعادة الإرسال بالتحقّق ممّا إذا كانت القيمةُ العشوائية قد استُعملت من قبل. لكنّ هذا بمفرده يتطلّب تتبّعَ القيم العشوائية السابقة، وقد تتراكم منها كمياتٌ كبيرة.</p>
 <p>ومن حلول عيوب الأختام الزمنية والقيم العشوائية استعمالُ واحدٍ منهما أو كليهما في بروتوكول <em>تحدٍّ واستجابة</em> (challenge-response). فلنفترض أنّنا نستعمل ختمًا زمنيًّا. وفي بروتوكول تحدٍّ واستجابة، ترسل أليس إلى بوب ختمًا زمنيًّا، وتطلب منه تشفيرَه في رسالة استجابة (إن كانا يتشاركان مفتاحًا سرّيًّا) أو توقيعَه رقميًّا في رسالة استجابة (إن كان لدى بوب مفتاحٌ عامّ، كما في <a href="#fig-challenge-response">الشكل 8</a>). والختمُ الزمني المشفّر يشبه رمزَ مصادقةٍ يثبت التوقيتَ زيادةً. ويمكن لأليس بسهولة التحقّق من التوقيت في الاستجابة القادمة من بوب، لأنّ ذلك الختمَ قد وَلّدته ساعتها هي — ولا حاجة إلى مزامنة ساعات موزّعة. فلنفترض بدلًا من ذلك أنّ البروتوكول يستعمل قيمًا عشوائية. عندئذٍ لا على أليس سوى تتبّعِ تلك القيم التي ما تزال ردودُها قائمةً ولم تمضِ عليها مدّةٌ طويلة؛ فأيّ استجابةٍ مدَّعَية تحمل قيمةً عشوائية غيرَ معروفة يجب أن تكون زائفة.</p>
 <p><a href="/arabic-cs-library/images/network-security/authentication-0-f08-07-9780123850591.webp"><img src="/arabic-cs-library/images/network-security/authentication-0-f08-07-9780123850591.webp" alt="الشكل 8. بروتوكولُ تحدٍّ واستجابة." id="id1"><span class="content-anchor" id="fig-challenge-response"></span></a></p>
-<p>الشكل 8. بروتوكولُ تحدٍّ واستجابة.<a href="#id1"></a></p>
+<span class="content-anchor" id="Fig8"></span><p id="fig-8">الشكل 8. بروتوكولُ تحدٍّ واستجابة.<a href="#id1"></a></p>
 <p>وجمالُ بروتوكول التحدّي والاستجابة يكمن في أنّه يجمع بين التوقيت والمصادقة؛ فبعد كلّ شيء، بوب وحده (وربما أليس أيضًا، إن كانت الشيفرة بمفتاحٍ سرّيّ) هو من يعرف المفتاحَ الضروري لتشفير الختم الزمني أو القيمة العشوائية التي لم تُرَ من قبل. وتُستعمل الأختامُ الزمنية أو القيمُ العشوائية في معظم بروتوكولات المصادقة التالية.</p>
 <h2 id="52-public-key-authentication-protocols-بروتوكولات-المصادقة-بالمفاتيح-العامة"><bdi>5.2 Public-Key Authentication Protocols </bdi>(بروتوكولاتُ المصادقة بالمفاتيح العامة) <span class="content-anchor" id="public-key-authentication-protocols"></span></h2>
 <p>وفي المناقشة التالية نفترض أنّ المفتاحَين العامَّين لأليس وبوب قد توزّعا مسبقًا بينهما بوسيلةٍ ما كما وُصف في الفصل السابق. وقد يشمل ذلك الحالةَ التي ترفق فيها أليس شهادتها في أول رسالةٍ ترسلها إلى بوب، والحالةَ التي يبحث فيها بوب في نوعٍ ما من البنية التحتية للمفاتيح العامة عن شهادةٍ تخصّ أليس حين يتلقّى أولَ رسالةٍ منها.</p>
 <p>ونصف هنا بروتوكولَ مصادقةٍ بسيطًا يستعمل الأختامَ الزمنية، وهو موضَّحٌ في <a href="#fig-pkauthnosync">الشكل 9</a>. وفي هذا البروتوكول ترسل أليس إلى بوب رسالةً موقَّعةً رقميًّا تتضمّن ختمًا زمنيًّا من ساعتها المحلّية وهويّتها. ولأنّ ساعتَيهما غير متزامنتَين، لا يستطيع بوب التأكّد من أنّ الرسالة طازجة. فيردّ بوب رسالةً موقَّعةً رقميًّا تتضمّن الختمَ الزمنيَّ الأصلي لأليس، وختمًا زمنيًّا جديدًا ولّده محلّيًّا، وهويّته. ويستطيع أليس التحقّق من طزاجة ردّ بوب بمقارنة وقتها الحاليّ بالختم الزمني الذي انطلق منها. ثمّ ترسل أليس إلى بوب رسالةً موقَّعةً رقميًّا تتضمّن ختمَه الزمنيَّ الأصلي ومفتاحَ جلسةٍ جديدًا مشفَّرًا باستعمال المفتاح العامّ لبوب. ويستطيع بوب التحقّق من طزاجة الرسالة لأنّ الختمَ الزمني جاء من ساعته هو، فيعرف أنّه يستطيع الوثوق بمفتاح الجلسة الجديد.</p>
 <p>والأختامُ الزمنية في هذا المثال تؤدّي في جوهرها دورَ قيمٍ عشوائيةٍ مريحة، وفي الواقع يمكن لهذا البروتوكول أن يستعمل القيمَ العشوائية بدلًا منها. وسنرى بعض الأمثلة على ذلك حين ننظر إلى أمن طبقة النقل (Transport Layer Security, TLS) في فصلٍ لاحق.</p>
 <p><a href="/arabic-cs-library/images/network-security/authentication-1-f08-09-9780123850591.webp"><img src="/arabic-cs-library/images/network-security/authentication-1-f08-09-9780123850591.webp" alt="الشكل 9. بروتوكولُ مصادقةٍ بالمفاتيح العامة. تقارن أليس ختمَها الزمنيَّ، الموقَّعَ من بوب، بساعتها هي، ويفعل بوب الشيءَ نفسَه بختمِه الموقَّعَ من أليس." id="id2"><span class="content-anchor" id="fig-pkauthnosync"></span></a></p>
-<p>الشكل 9. بروتوكولُ مصادقةٍ بالمفاتيح العامة. تقارن أليس ختمَها الزمنيَّ، الموقَّعَ من بوب، بساعتها هي، ويفعل بوب الشيءَ نفسَه بختمِه الموقَّعَ من أليس.<a href="#id2"></a></p>
+<span class="content-anchor" id="Fig9"></span><p id="fig-9">الشكل 9. بروتوكولُ مصادقةٍ بالمفاتيح العامة. تقارن أليس ختمَها الزمنيَّ، الموقَّعَ من بوب، بساعتها هي، ويفعل بوب الشيءَ نفسَه بختمِه الموقَّعَ من أليس.<a href="#id2"></a></p>
 <h2 id="53-secret-key-authentication-protocols-بروتوكولات-المصادقة-بالمفاتيح-السرية"><bdi>5.3 Secret-Key Authentication Protocols </bdi>(بروتوكولاتُ المصادقة بالمفاتيح السرّية) <span class="content-anchor" id="secret-key-authentication-protocols"></span></h2>
 <p>لا يكون توزيعُ المفاتيح السرّية مسبقًا على كلّ زوجٍ من الكيانات عمليًّا إلّا في الأنظمة الصغيرة نسبيًّا. وهنا نركّز على الأنظمة الأكبر، حيث يكون لكلّ كيانٍ <em>مفتاحُه الرئيسيّ</em> (master key) الذي لا يتشاركه إلّا مع مركز توزيع المفاتيح (Key Distribution Center, KDC). وفي هذه الحالة، تتضمّن بروتوكولاتُ المصادقة القائمةُ على المفاتيح السرّية ثلاثةَ أطراف: أليس، وبوب، ومركزَ توزيع المفاتيح. والناتجُ النهائي لبروتوكول المصادقة هو مفتاحُ جلسةٍ مشتركٌ بين أليس وبوب يستعملانه للتواصل مباشرةً من دون إشراك مركز توزيع المفاتيح.</p>
 <p><a href="/arabic-cs-library/images/network-security/authentication-2-f08-10-9780123850591.webp"><img src="/arabic-cs-library/images/network-security/authentication-2-f08-10-9780123850591.webp" alt="الشكل 10. بروتوكولُ مصادقة نيدام-شرويدر." id="id3"><span class="content-anchor" id="fig-needhamschroeder"></span></a></p>
-<p>الشكل 10. بروتوكولُ مصادقة نيدام-شرويدر.<a href="#id3"></a></p>
+<span class="content-anchor" id="Fig10"></span><p id="fig-10">الشكل 10. بروتوكولُ مصادقة نيدام-شرويدر.<a href="#id3"></a></p>
 <p>شكّل بروتوكولُ مصادقة نيدام-شرويدر أساسَ كثيرٍ من أنظمة المصادقة اللاحقة، وهو موضَّحٌ في <a href="#fig-needhamschroeder">الشكل 10</a>. ولاحظ أنّ مركز توزيع المفاتيح لا يصحّح في الواقع رسالةَ أليس الأولى ولا يتواصل مع بوب البتّة. وبدلًا من ذلك، يستخدم مركزُ توزيع المفاتيح معرفتهَ بالمفتاحين الرئيسيين لأليس وبوب لبناء ردٍّ لا يفيد أيَّ شخصٍ سوى أليس (لأنّ أليس وحدها تستطيع فكّ تشفيره)، ويحتوي على المكوّناتِ اللازمة ليقوم أليس وبوب بأنفسهما بتنفيذ بقية بروتوكول المصادقة.</p>
 <p>وتبدأ العمليّةُ بأن ترسل أليس رسالةً إلى مركز توزيع المفاتيح تتضمّن قيمةً عشوائيةً وحيدةَ وأسماءَ الجهدين (principal) الاثنين، وهما A(lice) وB(ob). ويردّ مركزُ توزيع المفاتيح بأن ينشئ مفتاحَ جلسةٍ جديدًا، ويشفّره بالمفتاح الذي يتشاركه مع بوب (وهو ما تدلّ عليه المغلفُ الداخلي الصغير)، ويضعه في رسالةٍ تُرسَل إلى أليس. ثمّ تُشفَّر هذه الرسالة بدورها باستعمال المفتاح المشترك بين مركز توزيع المفاتيح وأليس (كما تدلّ عليه المغلفُ الخارجي). وهكذا لا تستطيع سوى أليس فكّ تشفير هذه الرسالة، وأصبح لديها الآن مفتاحُ الجلسة غير المشفَّر ونسخةٌ مشفَّرةٌ منه لإرسالها إلى بوب. وحين يستلم بوب الرسالةَ من أليس يتمكّن من فكّ تشفيرها والحصول على مفتاح الجلسة. ثمّ ينشئ قيمةً عشوائيةً أخرى ويشفّرها بمفتاح الجلسة ويردّ بها على أليس. وأخيرًا، تفكّ أليس تشفيرَ القيمة العشوائية، وتزيدها بمقدار واحد، وتردّ على بوب بالنتيجة المشفَّرة، مُثبتةً أنها رأت القيمةَ العشوائية. ومع أنّ القيمةَ العشوائية التي أنشأها بوب واستُعملت في آخر رسالتين تُظهر أنّ الرسالةَ الأخيرة من أليس طازجة، فإنّها لا تضمن طزاجةَ الرسالةِ الأولى التي تلقّاها بوب من أليس في الخطوة 3. ويعالج كيربيروس هذا القصور.</p>
 <h3 id="531-kerberos-كيربيروس"><bdi>5.3.1 Kerberos </bdi>(كيربيروس) <span class="content-anchor" id="kerberos"></span></h3>
@@ -110,17 +110,17 @@
 <p>عملاءُ كيربيروس عمومًا مستخدمونٍ بشريّون، والمستخدمون يصحّحون هوياتهم باستعمال كلمات المرور. أمّا المفتاحُ الرئيسيّ لأليس، الذي يتشاركه مع مركز توزيع المفاتيح، فيُشتقّ من كلمة مرورها — فإذا كنت تعرف كلمةَ المرور استطعتَ حسابَ المفتاح. ويفترض كيربيروس أنّ أيّ شخصٍ يستطيع الوصولَ الماديّ إلى أيّ آلةٍ عميلة؛ ومن ثمّ فإنّ من المهمّ تقليلُ انكشاف كلمة مرور أليس أو مفتاحها الرئيسيّ ليس في الشبكة فحسب بل وعلى أيّ آلةٍ تسجّل الدخولَ إليها أيضًا. ويستفيد كيربيروس من مقاربةٍ مشتقّةٍ من نيدام-شرويدر لتحقيق ذلك. ففي نيدام-شرويدر، الوقتُ الوحيد الذي تحتاج فيه أليس إلى استعمال كلمة مرورها للوصول إلى مفتاحها الرئيسيّ هو حين تفكّ تشفيرَ ردّ مركز توزيع المفاتيح. وينتظر برمجياتُ كيربيروس في جانب العميل حتى يصل ردّ مركز توزيع المفاتيح، ثمّ تطلب من أليس إدخالَ كلمة مرورها، فتحسب المفتاحَ الرئيسيَّ وتفكّ تشفيرَ ردّ مركز توزيع المفاتيح، ثمّ تمحو جميعَ المعلومات المتعلقة بكلمة المرور والمفتاح الرئيسيّ لتقليل انكشافهما. ولاحظ أيضًا أنّ العلامةَ الوحيدة التي يراها المستخدم من كيربيروس هي حين يُطلب منه إدخالُ كلمة المرور.</p>
 <p>وفي نيدام-شرويدر، يؤدي ردُّ مركز توزيع المفاتيح إلى أليس دورين: فهو يمنحها وسيلةَ إثبات هويّتها (لأنّ أليس وحدها تستطيع فكّ تشفير الردّ)، ويمنحها أيضًا نوعًا من شهادات المفاتيح السرّية أو «تذكرة» (ticket) تقدّمها إلى بوب — وهي مفتاحُ الجلسة ومُعرِّفُ أليس، مشفَّران بالمفتاح الرئيسيّ لبوب. وفي كيربيروس، يُفصل هذان الدوران — وكذلك مركزُ توزيع المفاتيح ذاتُه عمليًّا — (<a href="#fig-kerberos">الشكل 11</a>). فخادمٌ موثوقٌ يُسمّى خادمَ المصادقة (Authentication Server, AS) يؤدّي الدورَ الأول لمركز توزيع المفاتيح، إذ يوفّر لأليس ما تستطيع استعمالَه لإثبات هويّتها — لا تجاه بوب هذه المرّة، بل تجاه خادمٍ موثوقٍ ثانٍ يُسمّى خادمَ منح التذاكر (Ticket Granting Server, TGS). ويؤدّي خادمُ منح التذاكر الدورَ الثاني لمركز توزيع المفاتيح، فيردّ على أليس بتذكرةٍ تستطيع تقديمها إلى بوب. وجمالُ هذا المخطّط أنّه إذا احتاجت أليس إلى التواصل مع عدّة خوادم، لا مع بوب وحده، أمكنها الحصولُ على تذاكرَ لكلٍّ منها من خادم منح التذاكر من دون العودة إلى خادم المصادقة.</p>
 <p><a href="/arabic-cs-library/images/network-security/authentication-3-f08-11-9780123850591.webp"><img src="/arabic-cs-library/images/network-security/authentication-3-f08-11-9780123850591.webp" alt="الشكل 11. مصادقةُ كيربيروس." id="id4"><span class="content-anchor" id="fig-kerberos"></span></a></p>
-<p>الشكل 11. مصادقةُ كيربيروس.<a href="#id4"></a></p>
+<span class="content-anchor" id="Fig11"></span><p id="fig-11">الشكل 11. مصادقةُ كيربيروس.<a href="#id4"></a></p>
 <p>ومتى تستلم أليس التذكرةَ من خادم المصادقة، تستطيع التواصلَ مع خادم منح التذاكر. وهي تقدّم له التذكرة، ومُعرِّفَ بوب، وختمًا زمنيًّا مشفَّرًا (بدلًا من القيمة العشوائية المستعملة في نيدام-شرويدر). ويردّ خادمُ منح التذاكر بتذكرةٍ يستطيع بوب قراءتَها، لأنّها مشفَّرةٌ بمفتاحه الرئيسيّ، وبمفتاحِ جلسةٍ مشفَّرٍ باستعمال المفتاح المشترك بين أليس وخادم منح التذاكر. وبذلك تستطيع أليس الآن بدءُ التواصل مع بوب، مُرسِلةً التذكرةَ وختمًا زمنيًّا آخر مشفَّرًا باستعمال مفتاح الجلسة الجديد المُقدَّم.</p>
 <p>وفي مجال تطبيقات العميل/الخادم الذي صُمِّم له كيربيروس، يكون من المعقول افتراضُ درجةٍ من مزامنة الساعات. ويتيح ذلك لكيربيروس استعمالَ الأختام الزمنية وأعمارَ الصلاحية بدلًا من القيم العشوائية في نيدام-شرويدر. وهذا يعني أنّ خادمَ منح التذاكر وبوب كلاهما يمكنه الطمأنينةُ إلى أنّ الرسائلَ القادمة من أليس طازجةٌ وليست إعادةَ إرسال، ومن ثمّ يُلغى ضعفُ الأمان في نيدام-شرويدر الذي أشرنا إليه أعلاه. أمّا طزاجةُ ردّ بوب إلى أليس فهي مضمونةٌ لأنّه استجابةٌ لتحدّي أليس.</p>
 <p>وقد خضع كيربيروس لتطويرٍ وتوحيدِ قياسيٍّ كبيرٍ على مدى العقود. وهو يدعم مجموعةَ خياراتٍ من دوالّ التجزئة وشيفرات المفاتيح السرّية، وقد سمح له ذلك بالتطوّر مع المعايير الخاصّة بالخوارزميات التشفيرية.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/network-security/firewall/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Chapter 9. Firewalls (جدران الحماية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/network-security/tls/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Chapter 6. Transport Security (أمن طبقة النقل (TLS))</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/network-security-authentication--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/network-security/firewall/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Chapter 9. Firewalls (جدران الحماية)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/network-security/tls/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Chapter 6. Transport Security (أمن طبقة النقل (TLS))</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -128,8 +128,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

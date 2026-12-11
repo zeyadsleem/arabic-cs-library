@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -110,7 +110,7 @@
 <p>‏Twisted هو محرّك شبكات مدفوع بالأحداث. والبرمجة المدفوعة بالأحداث جزء جوهري من فلسفة تصميم Twisted إلى حدّ يستحق أن نُخصص لحظة لمراجعة ما تعنيه هذه البرمجة بالضبط.</p>
 <p><strong>event-driven programming (البرمجة المدفوعة بالأحداث)</strong> هي نموذج برمجي يحدّد تدفّق البرنامج أحداثٌ خارجية. ويتميز بـ<strong>event loop (حلقة أحداث)</strong> وباستعمال <strong>callbacks (دوالّ استدعاء)</strong> لتشغيل الإجراءات عند وقوع الأحداث. أمّا النموذجان البرمجيان الشائعان الآخران فهما البرمجة المتزامنة (أحادية الخيط) والبرمجة متعددة الخيوط.</p>
 <p>لنقارن نماذج البرمجة أحادية الخيط ومتعددة الخيوط والمدفوعة بالأحداث، ونقابل بينها بمثال واحد. يعرض <a href="#fig.twisted.threadingmodels">الشكل 21.1</a> العمل الذي يؤدّيه برنامج مع مرور الوقت في هذه النماذج الثلاثة. لدى البرنامج ثلاث مهام لإتمامها، تحجز كل منها التنفيذ في انتظار انتهاء المدخلات/المخرجات. وأمّا الوقت الذي تقضيه محجزةً في انتظار المدخلات/المخرجات فهو مشطَّط بمنطقة رمادية.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-twisted-threading_models.webp" alt="" id="fig.twisted.threadingmodels"> الشكل 21.1: نماذج الخيوط</p>
+<span class="content-anchor" id="Fig21.1"></span><p id="fig-21-1"><img src="/arabic-cs-library/images/aosabook/v2-twisted-threading_models.webp" alt="" id="fig.twisted.threadingmodels"> الشكل 21.1: نماذج الخيوط</p>
 <p>في النسخة أحادية الخيط المتزامنة من البرنامج، تُنجَز المهام تسلسليًا. فإذا حجزت إحدى المهام تنفيذها لفترة على المدخلات/المخرجات، وجب على بقية المهام الانتظار حتى تنتهي، ثم تُنفَّذ واحدة تلو الأخرى. هذا الترتيب المحسوم والمعالجة المتسلسلة يسهّلان التبرير المنطقي، لكن البرنامج يصبح بطيئًا على غير الضرورية إذا لم تكن المهام تعتمد على بعضها، ومع ذلك تضطر إلى انتظار بعضها بعضًا.</p>
 <p>في النسخة متعددة الخيوط من البرنامج، تُنفَّذ المهام الثلاث التي تحجز تنفيذها أثناء عملها في خيوط تحكّم منفصلة. ويدير نظام التشغيل هذه الخيوط، وقد تعمل على عدّة معالجات في الوقت نفسه أو بالتناوب على معالج واحد. وهذا يتيح لبعض الخيوط أن تحقق تقدّمًا بينما يحجز غيرها على موارد. وهو غالبًا أكثر كفاءة زمنيًا من البرنامج المتزامن المكافئ، لكن على المبرمج أن يكتب شيفرة تحمي الموارد المشتركة التي يمكن الوصول إليها من عدّة خيوط في الوقت نفسه. وقد يصعب التبرير المنطقي للبرامج متعددة الخيوط، لأن على المبرمج الآن أن ينتبه إلى سلامة الخيوط عبر الـ <strong>locking (الأقفال)</strong>، أو الـ <strong>reentrancy (إعادة الدخول)</strong>، أو الـ <strong>thread-local storage (التخزين المحلي لكل خيط)</strong>، أو آليات أخرى، وكلّها عند تنفيذها على نحو خاطئ قد تؤدّي إلى أخطاء دقيقة ومؤلمة.</p>
 <p>أما النسخة المدفوعة بالأحداث من البرنامج فتتناوب على تنفيذ المهام الثلاث، لكن في خيط تحكّم واحد. وعند إجراء المدخلات/المخرجات أو العمليات المكلفة الأخرى، يُسجَّل callback مع حلقة الأحداث، ثم يتواصل التنفيذ ريثما تكتمل المدخلات/المخرجات. ويصف الاستدعاء كيفية التعامل مع الحدث بعد اكتماله. وتستطلع حلقة الأحداث بحثًا عن الأحداث وتوزّعها فور ورودها على الاستدعاءات التي تنتظرها. وهذا يتيح للبرنامج أن يحقق تقدّمًا متى أمكن ذلك دون استعمال خيوط إضافية. وقد تكون البرامج المدفوعة بالأحداث أسهل في التبرير المنطقي من البرامج متعددة الخيوط، لأن المبرمج لا يحتاج إلى التفكير في سلامة الخيوط.</p>
@@ -224,7 +224,7 @@ reactor.run()
 </code></pre>
 <p>في هذه النسخة، تُستدعى معالجات الأحداث نفسها، لكنها جميعًا مسجّلة مع كائن <code>Deferred</code> واحد، بدلًا من انتشارها في الشيفرة وتمريرها وسائط إلى <code>getPage</code>.</p>
 <p>يُنشَأ كائن <code>Deferred</code> بمرحلتين من الاستدعاءات. أولًا، تضيف <code>addCallbacks</code> الاستدعاءَ <code>processPage</code> ومعالجَ الأخطاء <code>logError</code> إلى المرحلة الأولى من سلسلتيهما. ثم تضيف <code>addBoth</code> الدالة <code>finishProcessing</code> إلى المرحلة الثانية من السلسلتين معًا. وعلى نحو بياني، تبدو سلاسل الاستدعاءات كما في <a href="#fig.twisted.callback">الشكل 21.2</a>.</p>
-<p><img src="/arabic-cs-library/images/aosabook/v2-twisted-deferred.webp" alt="" id="fig.twisted.callback"> الشكل 21.2: سلاسل الاستدعاءات</p>
+<span class="content-anchor" id="Fig21.2"></span><p id="fig-21-2"><img src="/arabic-cs-library/images/aosabook/v2-twisted-deferred.webp" alt="" id="fig.twisted.callback"> الشكل 21.2: سلاسل الاستدعاءات</p>
 <p>لا يمكن إطلاق الكائن <code>Deferred</code> إلا مرة واحدة؛ ومحاولة إطلاقه مرّة أخرى تُطلق استثناء <code>Exception</code>. وهذا يمنح كائنات <code>Deferred</code> دلالة أقرب إلى دلالة كتل <code>try/except</code> في نظائرها المتزامنة، مما يجعل معالجة الأحداث غير المتزامنة أسهل في التتبّع المنطقي ويتفادى الأخطاء الدقيقة الناتجة عن استدعاء الاستدعاءات أكثر من مرة أو أقل من مرة لحدث واحد.</p>
 <p>فهم كائنات <code>Deferred</code> جزء مهم من فهم تدفّق برامج Twisted. غير أنه عند استعمال التجريدات عالية المستوى التي يوفّرها Twisted لبروتوكولات الشبكات، فكثيرًا ما لا حاجة إلى استعمال كائنات <code>Deferred</code> مباشرةً على الإطلاق.</p>
 <p>تجريد <code>Deferred</code> قوي، وقد اقتبسته منصّات مدفوعة بالأحداث كثيرة أخرى، منها jQuery وDojo وMochikit.</p>
@@ -473,7 +473,7 @@ serviceMaker = EchoServiceMaker()
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -481,8 +481,8 @@ serviceMaker = EchoServiceMaker()
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

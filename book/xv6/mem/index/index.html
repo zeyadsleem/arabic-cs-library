@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -85,10 +85,10 @@
 <h2 id="paging-hardware-31-عتاد-الصفحات"><bdi>Paging hardware </bdi>(3.1 عتاد الصفحات)</h2>
 <p>وكما يُذكَّر، فإنّ تعليمات RISC-V (تعليمات المستخدم والنواة معًا) تتعامل مع عناوين افتراضيّة. أمّا ذاكرة الجهاز (RAM)، أو الذاكرة الفيزيائيّة، فتُفهرَس بعناوين فيزيائيّة. ويربط عتاد جدول صفحات RISC-V بين هذين النوعين من العناوين بتعيين كلّ عنوانٍ افتراضيٍّ إلى عنوانٍ فيزيائيّ.</p>
 <p><img src="/arabic-cs-library/images/xv6/mem-0-riscv_address.webp" alt="" id="fig:riscv_address"></p>
-<p><strong>الشكل 3.1: عرضٌ تجريديّ لجدول صفحاتٍ مسطّحٍ يعيّن العناوين الافتراضيّة إلى الفيزيائيّة.</strong></p>
+<span class="content-anchor" id="Fig3.1"></span><p id="fig-3-1"><strong>الشكل 3.1: عرضٌ تجريديّ لجدول صفحاتٍ مسطّحٍ يعيّن العناوين الافتراضيّة إلى الفيزيائيّة.</strong></p>
 <p>يستخدم xv6 وضع Sv39، ومعناه أنّ الـ39 بتًّا الدنيا فقط من العنوان الافتراضيّ ذي الـ64 بتًّا هي المستخدمة؛ أمّا الـ25 بتًّا العلويّة فلا تُستخدم. وفي تلك الهيئة، يكون جدول الصفحات منطقيًّا مصفوفةً من <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>27</mn></msup></mrow><annotation encoding="application/x-tex">2^{27}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">27</span></span></span></span></span></span></span></span></span></span></span></span> (134,217,728) <em>مدخلة جدول صفحات (PTEs)</em>، تحتوي كلٌّ منها على رقم صفحةٍ فيزيائيّةٍ من 44 بتًّا وبعض الرايات. ويترجم عتاد الصفحات عنوانًا افتراضيًّا باستخدام الـ27 بتًّا العلويّة من الـ39 بتًّا لفهرسة جدول الصفحات بحثًا عن مدخلةٍ، وبصنع عنوانٍ فيزيائيٍّ من 56 بتًّا تأتي بتّاته الـ44 العلويّة من رقم الصفحة الفيزيائيّة في المدخلة، وتُنسَخ بتّاته الـ12 الدنيا من العنوان الافتراضيّ الأصليّ. ويُبيّن الشكل <a href="#fig:riscv_address">3.1</a> هذه العمليّة بعرضٍ منطقيٍّ لجدول الصفحات بوصفه مصفوفةً بسيطةً من المدخلات (أمّا جدول صفحات RISC-V فشجرةٌ في الحقيقة؛ انظر الشكل <a href="#fig:riscv_pagetable">3.2</a> للقصة الأكمل). ويمنح جدول الصفحات نظام التشغيل تحكّمًا في ترجمات العناوين الافتراضيّة إلى الفيزيائيّة بدقّة كتلٍ محاذيةٍ من 4096 ( <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>12</mn></msup></mrow><annotation encoding="application/x-tex">2^{12}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">12</span></span></span></span></span></span></span></span></span></span></span></span> ) بايت، وتُسمّى الكتلة الواحدة صفحةً (<em>page</em>).</p>
 <p><img src="/arabic-cs-library/images/xv6/mem-1-riscv_pagetable.webp" alt="" id="fig:riscv_pagetable"></p>
-<p><strong>الشكل 3.2: تفاصيل ترجمة العناوين في RISC-V.</strong></p>
+<span class="content-anchor" id="Fig3.2"></span><p id="fig-3-2"><strong>الشكل 3.2: تفاصيل ترجمة العناوين في RISC-V.</strong></p>
 <p>تترك تصميمات RISC-V مجالًا لتوسيع العناوين الافتراضيّة والفيزيائيّة على حدٍّ سواء. فإذا لزم مزيدٌ من فضاء العناوين الافتراضي، يدعم RISC-V وضع Sv48 ذا العناوين الافتراضيّة من 48 بتًّا (<a href="https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-riscv:priv">ووترمان وآخرون 2024</a>). وللعناوين الفيزيائيّة أيضًا مجالٌ للنموّ: فهناك متّسعٌ في صيغة المدخلة لينمو رقم الصفحة الفيزيائيّة بعشرة بتّاتٍ أخرى. وقد اختار مصمّمو RISC-V أحجام العناوين بناءً على تنبّؤاتٍ تقنيّة. فـ<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>48</mn></msup></mrow><annotation encoding="application/x-tex">2^{48}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">48</span></span></span></span></span></span></span></span></span></span></span></span> بايت تساوي 262,144 غيغابايت، أيّ فضاء عناوينٍ افتراضيٍّ للمستخدم أكبر بكثيرٍ ممّا يُرجّح أن يستخدمه أيُّ تطبيقٍ اليوم. و<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>56</mn></msup></mrow><annotation encoding="application/x-tex">2^{56}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">56</span></span></span></span></span></span></span></span></span></span></span></span> بايت من فضاء العناوين الفيزيائيّة تساوي 65,536 تيرابايت، أيّ RAM أكثرَ بكثيرٍ مما يمكن تجهيز أيّ حاسوبٍ به اليوم.</p>
 <p>وكما يُبيّن الشكل <a href="#fig:riscv_pagetable">3.2</a>، يُخزَّن جدول صفحات وحدة المعالجة المركزيّة في RISC-V في الذاكرة الفيزيائيّة على هيئة شجرةٍ ثلاثيّة المستويات. وجذر الشجرة صفحة جدول صفحاتٍ من 4096 بايت تحتوي 512 مدخلةً، وهي التي تحتوي العناوين الفيزيائيّة لصفحات جداول الصفحات في المستوى التالي من الشجرة. وتحتوي كلٌّ من تلك الصفحات 512 مدخلةً للمستوى الأخير في الشجرة. ويستخدم عتاد الصفحات الـ9 بتّاتٍ العلويّة من الـ27 بتًّا لانتقاء مدخلةٍ في صفحة جدول الصفحات الجذريّة، والـ9 بتّات الوسطى لانتقاء مدخلةٍ في صفحة جدول صفحاتٍ في المستوى التالي من الشجرة، والـ9 بتّاتٍ الأدنى لانتقاء المدخلة الأخيرة. (ووضع Sv48 في RISC-V ذو أربعة مستويات لجدول الصفحات، والبتّات من 39 إلى 47 من العنوان الافتراضيّ تفهرس في المستوى الأعلى.)</p>
 <p>فإذا كانت أيٌّ من المدخلات الثلاث اللازمة لترجمة عنوانٍ غير موجودة، يرفع عتاد الصفحات <em>استثناءَ خطأ الصفحة</em>، تاركًا أمر التعامل مع خطأ الصفحة للنواة (انظر الفصلين <a href="https://mit-pdos.github.io/xv6-riscv-book/trap.html#CH:TRAP">4</a> و<a href="https://mit-pdos.github.io/xv6-riscv-book/pgfault.html#CH:PGFAULTS">5</a>).</p>
@@ -99,7 +99,7 @@
 <p>ومن وجهة نظر النواة، جدول الصفحات بياناتٌ مخزَّنةٌ في الذاكرة، وتُنشئ النواة جداول الصفحات وتعدّلها بشيفرةٍ تشبه كثيرًا ما قد تراه لأيّ بنية بياناتٍ على هيئة شجرة.</p>
 <p>وبضع ملاحظاتٍ حول المصطلحات المستخدمة في هذا الكتاب. فتشير <em>الذاكرة الفيزيائيّة</em> إلى خلايا التخزين في RAM. ولكلّ بايتٍ من الذاكرة الفيزيائيّة عنوانٌ يُسمّى <em>العنوان الفيزيائيّ</em>. والتعليمات التي تفسّر العناوين (مثل التحميل والتخزين والقفزات ونداءات الدوالّ) لا تستخدم إلّا عناوين افتراضيّة، يترجمها عتاد الصفحات إلى عناوين فيزيائيّة، ثمّ يرسلها إلى عتاد RAM لقراءة خلية التخزين أو الكتابة فيها. و<em>فضاء العناوين</em> هو مجموعة العناوين الافتراضيّة الصالحة في جدول صفحاتٍ معيَّن؛ ولكلّ عمليّة xv6 فضاء عناوين مستخدمٍ منفصل، ولنواة xv6 فضاء عناوينها الخاصّ هي أيضًا. وتشير <em>ذاكرة المستخدم</em> إلى فضاء عناوين مستخدم العمليّة مضافًا إليه الذاكرة الفيزيائيّة التي يسمح جدول الصفحات للعمليّة بالوصول إليها. وتشير <em>الذاكرة الافتراضيّة (virtual memory)</em> إلى الأفكار والتقنيّات المرتبطة بإدارة جداول الصفحات واستخدامها لتحقيق أهدافٍ كالعزل.</p>
 <p><img src="/arabic-cs-library/images/xv6/mem-2-xv6_layout.webp" alt="" id="fig:xv6_layout"></p>
-<p><strong>الشكل 3.3: على اليسار، فضاء العناوين الافتراضيّ لنواة xv6. وتشير RWX إلى أذونات القراءة والكتابة والتنفيذ في PTE. وعلى اليمين، فضاء العناوين الفيزيائيّة في RISC-V الذي تتوقّع xv6 رؤيته.</strong></p>
+<span class="content-anchor" id="Fig3.3"></span><p id="fig-3-3"><strong>الشكل 3.3: على اليسار، فضاء العناوين الافتراضيّ لنواة xv6. وتشير RWX إلى أذونات القراءة والكتابة والتنفيذ في PTE. وعلى اليمين، فضاء العناوين الفيزيائيّة في RISC-V الذي تتوقّع xv6 رؤيته.</strong></p>
 <h2 id="kernel-address-space-32-فضاء-عناوين-النواة"><bdi>Kernel address space </bdi>(3.2 فضاء عناوين النواة)</h2>
 <p>عند بدء تشغيلها، تُنشئ xv6 جدول صفحاتٍ وحيدًا يصف فضاء عناوين النواة. وتضبط النواة هيئة فضاء عناوينها لتمنح نفسها وصولًا إلى الذاكرة الفيزيائيّة وإلى موارد عتاديّة مختلفة عند عناوين افتراضيّةٍ متوقَّعةٍ. ويُبيّن الشكل <a href="#fig:xv6_layout">3.3</a> كيف تعيّن هذه الهيئة عناوين النواة الافتراضيّة إلى عناوين فيزيائيّة. ويُعلن الملفّ <code>kernel/memlayout.h</code> الثوابت الخاصّة بهيئة ذاكرة النواة في xv6.</p>
 <p>يحاكي QEMU حاسوبًا يضمّ ذاكرة عشوائيّة (RAM) تبدأ عند العنوان الفيزيائيّ <code>0x80000000</code> وتمتدّ إلى <code>0x88000000</code> على الأقلّ، وهو ما تُسمّيه xv6 <code>PHYSTOP</code>. وتضمّ محاكاة QEMU أيضًا أجهزة إدخال/إخراج، كواجهة القرص. ويعرض QEMU واجهات الأجهزة على البرمجيّات في صورة مسجّلات تحكّمٍ <em>معيَّنةٍ في الذاكرة (memory-mapped)</em> واقعةٍ دون <code>0x80000000</code> في فضاء العناوين الفيزيائيّة. وتستطيع النواة التفاعل مع الأجهزة بقراءة تلك العناوين الفيزيائيّة الخاصّة والكتابة إليها؛ وهذه القراءات والكتابات تتواصل مع عتاد الجهاز لا مع الذاكرة العشوائيّة. ويشرح الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/trap.html#CH:TRAP">4</a> كيف تتفاعل xv6 مع الأجهزة.</p>
@@ -141,7 +141,7 @@
 <p>ولكشف فيضان مكدّس مستخدمٍ خارج ذاكرة المكدّس المخصّصة، يضع xv6 صفحة حراسةٍ لا يمكن الوصول إليها تحت المكدّس مباشرةً بمسح راية <code>PTE_U</code>. فإذا فاض مكدّس المستخدم وحاولت العمليّة استخدام عنوانٍ تحت المكدّس، فسيولّد العتاد استثناءَ خطأ الصفحة لأنّ صفحة الحراسة لا يمكن الوصول إليها من برنامجٍ يعمل في وضع المستخدم. أمّا نظام التشغيل في العالم الحقيقيّ فقد يخصّص ذاكرةً أكثر لمكدّس المستخدم تلقائيًّا حين يفيض بدلًا من ذلك.</p>
 <p>ونرى هنا بضعة أمثلةٍ حسنةٍ على استخدام جداول الصفحات. أوّلًا، تُترجم جداول صفحات العمليّات المختلفة عناوين المستخدم إلى صفحات مختلفةٍ من الذاكرة الفيزيائيّة، حتّى تكون لكلّ عمليّةٍ ذاكرة مستخدمٍ خاصّةٌ بها. وثانيًا، ترى كلّ عمليّةٍ ذاكرتها ذات عناوين افتراضيّةٍ متتاليةٍ تبدأ من الصفر، بينما قد تكون ذاكرة العمليّة الفيزيائيّة غير متتالية. وثالثًا، تعيّن النواة صفحةً تحتوي شيفرة الترامبولين في أعلى فضاء عناوين المستخدم (بغير <code>PTE_U</code>)، وبذلك تظهر صفحةٌ فيزيائيّةٌ واحدةٌ في جميع فضاءات العناوين، لكنّها لا يمكن استخدامها إلّا من قبل النواة.</p>
 <p><img src="/arabic-cs-library/images/xv6/mem-3-processlayout.webp" alt="" id="fig:processlayout"></p>
-<p><strong>الشكل 3.4: فضاء عناوين مستخدم عمليّةٍ، مع مكدّسه الأوّليّ.</strong></p>
+<span class="content-anchor" id="Fig3.4"></span><p id="fig-3-4"><strong>الشكل 3.4: فضاء عناوين مستخدم عمليّةٍ، مع مكدّسه الأوّليّ.</strong></p>
 <h2 id="code-exec-37-الشيفرة-exec"><bdi>Code: exec </bdi>(3.7 الشيفرة: exec)</h2>
 <p>يُرجى قراءة <code>kernel/exec.c</code> و<code>kernel/vm.c</code> بدءًا من <code>uvmcreate()</code>.</p>
 <p><code>exec</code> نداء نظامٍ يستبدل فضاء عناوين مستخدم العمليّة ببياناتٍ تُقرَأ من ملفٍّ يُسمّى ملفًّا ثنائيًّا أو تنفيذيًّا. والملفّ الثنائيّ هو عادةً مخرج المصرِّف والرابط، ويحتوي تعليمات الآلة وبيانات البرنامج. و<code>kexec</code>، وهو التنفيذ الداخليّ في النواة لـ<code>exec</code>، يفتح الملفّ الثنائيّ المسمّى <code>path</code> باستخدام <code>namei</code>، الذي يُشرَح في الفصل <a href="https://mit-pdos.github.io/xv6-riscv-book/fs.html#CH:FS">10</a>. ثمّ يقرأ ترويسة ELF. والملفّات الثنائيّة في xv6 منسّقةٌ بصيغة ELF الشائعة الاستخدام، المعرَّفة في <code>(elf.h)</code>. ويتألّف الملفّ الثنائيّ ELF من ترويسة ELF، <code>struct elfhdr</code>، يتبعها تسلسلٌ من ترويسات أقسام البرنامج، <code>struct proghdr</code>. وتصف كلّ <code>proghdr</code> قسمًا من التطبيق يلزم تحميله في الذاكرة؛ وبرامج xv6 لها ترويستا قسم برنامج: واحدةٌ للتعليمات وأخرى للبيانات.</p>
@@ -189,13 +189,13 @@ Program Header:
 <li>تستخدم تنفيذات Unix التقليديّة لـ<code>exec</code> معالجةً خاصّةً للسكربتات. فإذا بدأ الملفّ المطلوب تنفيذه بالنصّ <code>#!</code>، فسيُعتَبر السطر الأوّل برنامجًا يُشغَّل لتفسير الملفّ. فمثلًا، إذا نُودي <code>exec</code> لتشغيل <code>myprog</code> <code>arg1</code> وكان السطر الأوّل في <code>myprog</code> هو <code>#!/interp</code>، فإنّ <code>exec</code> يُشغّل <code>/interp</code> بسطر الأوامر <code>/interp</code> <code>myprog</code> <code>arg1</code>. نفّذ دعم هذا الاصطلاح في xv6.</li>
 <li>نفّذ العشوائيّة في هيئة فضاء العناوين من أجل النواة.</li>
 </ol>
-</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/first/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Operating system organization (تنظيم نظام التشغيل)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/trap/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Traps and system calls (المصائد ونداءات النظام)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+</div><!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/xv6-mem--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/xv6/first/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Operating system organization (تنظيم نظام التشغيل)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/xv6/trap/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Traps and system calls (المصائد ونداءات النظام)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -203,8 +203,8 @@ Program Header:
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

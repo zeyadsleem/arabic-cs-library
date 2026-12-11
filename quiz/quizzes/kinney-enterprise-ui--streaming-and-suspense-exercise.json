@@ -1,6 +1,6 @@
 {
   "id": "kinney/enterprise-ui/streaming-and-suspense-exercise",
-  "title": "تمرين 3: البث وSuspense",
+  "title": "Exercise 3: Streaming & Suspense (تمرين 3: البث وSuspense)",
   "version": 1,
   "questions": [
     {
@@ -10,9 +10,9 @@
       "prompt": "ماذا يحدث عند استخدام `Promise.all` للجلب؟",
       "options": [
         "ينتظر المستخدم 2000ms لكل شيء لأن `Promise.all` يحجب حتى تُحلّ أبطأ استجابة",
-        "تُصيَّر كل قطعة عند جاهزيتها",
-        "يُلغى الطلب",
-        "تُخزَّن الاستجابة مؤقتًا"
+        "تُخزَّن الاستجابة مؤقتًا",
+        "تُصيَّر كل قطعة فور جاهزيتها بلا أي انتظار لبقية الطلبات البطيئة في الصفحة",
+        "يُلغى الطلب البطيء"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تغلّف نقطة النهاية `/api/analytics/table?page=1`؟",
       "options": [
-        "مصفوفة صفوف مسطّحة",
-        "نصًا خامًا",
-        "ملف CSV",
-        "الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`"
+        "الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`",
+        "نصًا خامًا بلا هيكل",
+        "مصفوفة صفوف مسطّحة بلا أي بيانات وصفية للصفحات أو العدد الكلي للصفوف في الجدول",
+        "ملف CSV جاهز للتنزيل"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«تغلّف نقطة النهاية `/api/analytics/table?page=1` الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`.»"
     }

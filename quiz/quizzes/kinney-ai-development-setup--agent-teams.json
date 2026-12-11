@@ -1,6 +1,6 @@
 {
   "id": "kinney/ai-development-setup/agent-teams",
-  "title": "فرق الوكلاء (Agent Teams)",
+  "title": "Agent Teams (فرق الوكلاء)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تُفعّل فرق الوكلاء؟",
       "options": [
-        "بتثبيت حزمة إضافية",
-        "بتعديل `package.json`",
-        "بأمر `claude teams`",
-        "بضبط `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`"
+        "بتثبيت حزمة إضافية عبر مدير الحزم",
+        "بضبط `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`",
+        "بتعديل `package.json` وإضافة سكربت",
+        "بأمر `claude teams` من سطر الأوامر مباشرة"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«اضبط متغيّر البيئة `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` في صدفة الطرفية أو ملف إعدادات.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم يستهلك الزملاء في وضع الخطة مقارنةً بالوضع العادي؟",
       "options": [
-        "نصف الاستهلاك",
         "نحو 7 أضعاف",
+        "ضعفان",
         "الاستهلاك نفسه",
-        "ضعفان"
+        "نصف الاستهلاك"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«الزملاء في وضع الخطة (وضع الإذن `plan` للقراءة فقط، حيث يقترح الوكيل خطة قبل تغيير أي شيء) يستهلكون نحو 7 أضعاف.»"
     }

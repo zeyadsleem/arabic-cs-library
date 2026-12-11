@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -135,7 +135,7 @@ end
 <p>سلوكيات OTP تُقدَّم كوحدات مكتبية في تطبيق <code>stdlib</code> الذي يأتي جزءًا من توزيع Erlang/OTP. أمّا الشيفرة الخاصّة التي يكتبها المطوّر فتوضع في وحدة منفصلة وتُستدعى عبر مجموعة من <strong>callbacks (دوالّ استدعاء)</strong> المعرَّفة مسبقًا والمعياريّة لكل سلوك. وسيحتوي وحدة الاستدعاء الراجعة هذه على كامل الشيفرة الخاصّة اللازمة لتقديم الوظيفة المطلوبة.</p>
 <p>تتضمّن سلوكيات OTP عمليات العمّال التي تؤدّي المعالجة الفعلية، وكذلك المشرفين مهمّتهم مراقبة العمّال والمشرفين الآخرين. وتشمل سلوكيات العمّال، التي يُشار إليها في المخطّطات عادةً بالدوائر، الخوادم ومعالجات الأحداث وآلات الحالات المنتهية. أمّا المشرفون، فيشار إليهم في الرسوم التوضيحية بالمربّعات، فيراقبون أبنائهم من عمّال ومشرفين آخرين، بما ينشئ ما يُسمّى شجرة إشراف (supervision tree).</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-riak-supervision-tree.webp" alt="شجرة إشراف Riak في OTP" id="fig.erlang.supervision"></p>
-<p>الشكل 15.1: شجرة إشراف Riak في OTP</p>
+<span class="content-anchor" id="Fig15.1"></span><p id="fig-15-1">الشكل 15.1: شجرة إشراف Riak في OTP</p>
 <p>تُحزَّم أشجار الإشراف داخل سلوك يُسمّى <strong>application (تطبيق)</strong>. وتطبيقات OTP ليست لبنات بناء أنظمة Erlang فحسب، بل هي أيضًا وسيلة لتغليف مكوّنات قابلة لإعادة الاستعمال. وتتألّف الأنظمة بمستوى الصناعي مثل Riak من مجموعة تطبيقات مترابطة ربطًا ضعيفًا، وموزّعة على الأرجح. وبعض هذه التطبيقات جزء من توزيع Erlang القياسي، وبعضها الآخر القطع التي تشكّل الوظيفة الخاصّة بـ Riak.</p>
 <p>ومن أمثلة تطبيقات OTP <strong>Corba ORB (معرّف كائن Corba)</strong> أو وكيل <strong>SNMP (بروتوكول إدارة الشبكة البسيط)</strong>. وتطبيق OTP هو مكوّن قابل لإعادة الاستعمال يحزم وحدات مكتبية معًا مع عمليات مشرف وعمّال. ومن الآن فصاعدًا، حين نشير إلى تطبيق، فإنّنا نعني تطبيق OTP.</p>
 <p>تحتوي وحدات السلوك على كامل الشيفرة العامّة لكل نوع سلوك معطى. ومع أنّه من الممكن تنفيذ وحدة سلوك خاصة بك، فإنّ ذلك نادر، لأنّ الوحدات التي تأتي مع توزيع Erlang/OTP تخدم معظم أنماط التصميم التي ستستعملها في شيفرتك. وتشمل الوظيفة العامّة التي توفّرها وحدة السلوك عمليات مثل:</p>
@@ -352,7 +352,7 @@ init([]) -&gt;
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -360,8 +360,8 @@ init([]) -&gt;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

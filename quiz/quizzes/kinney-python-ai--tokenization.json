@@ -1,6 +1,6 @@
 {
   "id": "kinney/python-ai/tokenization",
-  "title": "الترميز — من النص إلى الموتّرات",
+  "title": "Tokenization — From Text to Tensors (الترميز — من النص إلى الموتّرات)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما الرمز الذي يحدّد بداية الـsequence؟",
       "options": [
-        "`[SEP]` ورمزه 102",
         "`[PAD]` ورمزه 0",
         "`[MASK]`",
+        "`[SEP]` ورمزه 102",
         "`[CLS]` ورمزه 101"
       ],
       "answer": [
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `[PAD]`؟",
       "options": [
-        "يحذف الرموز",
+        "يبدأ الجملة الجديدة",
         "يملأ الـsequences الأقصر لتوافق طول الـbatch",
-        "يبدأ الجملة",
-        "يفصل المقاطع"
+        "يحذف الرموز الزائدة من الجملة كلها",
+        "يفصل المقاطع عن بعضها"
       ],
       "answer": [
         "1"

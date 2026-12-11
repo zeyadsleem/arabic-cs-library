@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/flexbox-aligning-individual-items",
-  "title": "محاذاة العناصر المفردة",
+  "title": "Aligning Individual Items (محاذاة العناصر المفردة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تختلف `align-self` عن `align-items`؟",
       "options": [
-        "تضبط محاذاة عنصر مفرد لا جميع العناصر",
+        "تضبط محاذاة العنصر الأخير في سطر flex ثم توقف المحاذاة",
         "تفعل الشيء نفسه",
         "تضبط الاتجاه",
-        "تضبط الترتيب"
+        "تضبط محاذاة عنصر مفرد لا جميع العناصر"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«بينما تتحكّم `align-items` في محاذاة جميع العناصر الفرعية المباشرة في حاوية flex، تتيح `align-self` ضبطًا دقيقًا لمحاذاة عنصر مفرد.»"
     },
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "أي خاصية تتجاوز الأخرى؟",
       "options": [
-        "`align-items` تتجاوز `align-self`",
         "لا تتجاوز أي منهما",
+        "`align-items` تتجاوز `align-self`",
         "`order` تتجاوزهما",
         "`align-self` تتجاوز `align-items`"
       ],

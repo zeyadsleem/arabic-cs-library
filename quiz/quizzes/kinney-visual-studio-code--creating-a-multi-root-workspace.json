@@ -1,6 +1,6 @@
 {
   "id": "kinney/visual-studio-code/creating-a-multi-root-workspace",
-  "title": "إنشاء مساحات عمل متعدّدة الجذور",
+  "title": "Creating Multi-Root Workspaces (إنشاء مساحات عمل متعدّدة الجذور)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تغلق مجلدًا مفتوحًا؟",
       "options": [
-        "File > Exit",
         "File > Close Folder",
+        "File > Exit",
         "View > Close",
         "Edit > Close"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«**أغلق أي مجلد أو مساحة عمل مفتوحة:** إن كانت لديك مساحة عمل أو مجلد مفتوح، فأغلقه بالانتقال إلى **File > Close Folder**»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تنشئ مساحة عمل فارغة؟",
       "options": [
-        "File > New Window",
-        "File > Open Folder",
         "File > Save Workspace As…",
+        "File > Open Folder",
+        "File > New Window",
         "File > Add Folder"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "«**أنشئ مساحة عمل فارغة:** انتقل إلى **File > Save Workspace As…**»"
     }

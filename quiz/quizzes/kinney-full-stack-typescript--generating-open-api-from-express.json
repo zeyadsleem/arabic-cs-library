@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/generating-open-api-from-express",
-  "title": "توليد OpenAPI من Express",
+  "title": "Generating OpenAPI from Express (توليد OpenAPI من Express)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يتضمّن سرد النقاط عند فحص المسارات؟",
       "options": [
-        "ملفات المشروع",
-        "أنواع الاختبارات",
-        "إعدادات الخادم",
-        "جميع نقاط API مثل `/users` و`/products/{id}`"
+        "إعدادات الخادم والمنافذ المستخدمة فيه دائمًا",
+        "ملفات المشروع كلها",
+        "جميع نقاط API مثل `/users` و`/products/{id}`",
+        "أنواع الاختبارات فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«**النقاط (Endpoints):** اسرد جميع نقاط API (مثلاً `/users`, `/products/{id}`).»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الخطوة الأولى قبل توليد عقد OpenAPI؟",
       "options": [
-        "تثبيت مكتبة SDK",
+        "تثبيت مكتبة SDK للعميل أولًا",
         "فحص مسارات Express الموجودة بعناية",
-        "كتابة الاختبارات",
-        "نشر الخادم"
+        "كتابة الاختبارات أولًا",
+        "نشر الخادم على الإنتاج"
       ],
       "answer": [
         "1"

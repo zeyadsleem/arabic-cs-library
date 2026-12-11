@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/10_Heaps/index",
+  "title": "10. Heaps (10. الأكوام)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/10_Heaps/index//eytzinger",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تقع الابنة اليسرى للعقدة ذات الفهرس i؟",
+      "options": [
+        "عند الفهرس i / 2",
+        "عند الفهرس 2i + 2",
+        "عند الفهرس 2i",
+        "عند الفهرس 2i + 1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فهرس الابنة اليسرى: «الابنة اليسرى للعقدة ذات الفهرس»"
+    },
+    {
+      "id": "/book/open-data-structures/10_Heaps/index//parent-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تقع أمّ العقدة ذات الفهرس i؟",
+      "options": [
+        "عند الفهرس i − 2",
+        "عند الفهرس i / 2",
+        "(i − 1) / 2",
+        "عند الفهرس 2i − 1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "فهرس الأم: «فتقع عند الفهرس»"
+    },
+    {
+      "id": "/book/open-data-structures/10_Heaps/index//heap-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي ترتيب تُخزَّن عقد الشجرة في المصفوفة؟",
+      "options": [
+        "بالعمق بدءًا من الورقة اليسرى",
+        "بترتيب عشوائي",
+        "بالعرض بدءًا من الجذر",
+        "بترتيب القيم تصاعديًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ترتيب بالعرض: «بترتيب عقد الشجرة في تسلسلٍ بالعرض (breadth-first order)»"
+    },
+    {
+      "id": "/book/open-data-structures/10_Heaps/index//meld",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العملية التي يدعمها التنفيذ الثاني وحده؟",
+      "options": [
+        "إضافة عنصر واحد",
+        "إيجاد أصغر عنصر",
+        "دمج طابور آخر",
+        "حذف العنصر الأصغر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "عملية الدمج: «التي تتيح لطابور الأولوية أن يمتصّ عناصر طابور أولوية ثانٍ»"
+    }
+  ]
+}

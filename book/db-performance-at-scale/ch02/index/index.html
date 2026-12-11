@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -139,7 +139,7 @@
 <h3 id="competing-workloads-real-time-vs-batch-أعباء-العمل-المتنافسة-الفوري-مقابل-الدفعي"><bdi>Competing Workloads (Real-Time vs Batch) (أعباء العمل المتنافسة </bdi>(الفوري مقابل الدفعي))</h3>
 <p>إذا كنت تعمل بنوعين مختلفين من أعباء العمل — أحدهما أكثر حساسية لزمن الاستجابة من الآخر — فالحل الأمثل أن تخصّص قاعدة البيانات موارد أكثر لأعباء العمل الأكثر حساسية لزمن الاستجابة حتى لا تتعثّر بسبب نقص الموارد. وهذا هو الحال الشائع عندما تحاول الموازنة بين أعباء عمل OLTP (الفورية)، التي تواجه المستخدم وتتطلب استجابات منخفضة الزمن، وأعباء عمل OLAP (التحليلية)، التي يمكن تشغيلها في وضع الدفعي وتركّز أكثر على القدرة الإنتاجية (انظر الشكل 2-1). أو يمكنك إعطاء الأولوية للتحليلات. وكلاهما ممكن تقنيًا؛ والمسألة تتلخّص في ما هو الأهم لحالة استخدامك.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch02-1.jpg" alt="مخطط كتلة يوضّح OLTP وOLAP. عنقود قاعدة بيانات يرسل البيانات ويستقبلها من عميل OLTP وعميل OLAP."></p>
-<p><strong>الشكل 2-1. أعباء عمل OLTP مقابل OLAP</strong></p>
+<span class="content-anchor" id="Fig2.1"></span><p id="fig-2-1"><strong>الشكل 2-1. أعباء عمل OLTP مقابل OLAP</strong></p>
 <p>على سبيل المثال، افترض أن لديك قاعدة بيانات خادم ويب مع تحليلات. وعليها أن تدعم عبأي عمل:</p>
 <ul>
 <li>يتكوّن عبء العمل الرئيسي من استعلامات يطلقها المستخدم بالنقر أو التنقّل في بعض مناطق صفحة الويب. وهنا يتوقع المستخدمون استجابة عالية، وهو ما يُترجم عادةً إلى متطلبات زمن استجابة منخفض. فتحتاج إلى مهلات قصيرة مع إسقاط الحمل (load shedding) كاستجابة للتحميل الزائد، وتريد أن تكون لديك موارد مخصّصة كثيرة متاحة متى احتاج عبء العمل هذا إليها.</li>
@@ -192,7 +192,7 @@
 <p>وكما في القدرة الإنتاجية، تجنّب التركيز على قياسات متوسط زمن الاستجابة أو وسيطه (P50). فمتوسط زمن الاستجابة قياس نظري لا يرتبط مباشرةً بأي شيء يمرّ به النظام أو المستخدمون في الواقع. فالمتوسطات تخفي الشواذ: انحرافات شديدة عن القاعدة قد يكون لها أثر كبير وغير متوقّع على أداء النظام الكلي، وبالتالي على تجربة المستخدم.</p>
 <p>على سبيل المثال، انظر إلى الفرق بين متوسطات أزمنة الاستجابة وأزمنة P99 في الشكل 2-2 (تمثّل الألوان المختلفة عقد قاعدة بيانات مختلفة). كانت أزمنة P99 في الغالب ضعف المتوسط في القراءات، وأسوأ من ذلك في الكتابات.</p>
 <p><img src="/arabic-cs-library/images/db-performance-at-scale/fig-ch02-2.jpg" alt="ستة مخططات لقاعدة بيانات تقارن متوسط زمن استجابة القراءة أو الكتابة بحسب النسخة. في المخطط الأول، يقع متوسط زمن استجابة القراءة في معظمه بين 2 و6 مللي ثانية."></p>
-<p><strong>الشكل 2-2. نموذج لوحة مراقبة قاعدة بيانات. لاحظ الفرق بين متوسط أزمنة الاستجابة وأزمنة P99</strong></p>
+<span class="content-anchor" id="Fig2.2"></span><p id="fig-2-2"><strong>الشكل 2-2. نموذج لوحة مراقبة قاعدة بيانات. لاحظ الفرق بين متوسط أزمنة الاستجابة وأزمنة P99</strong></p>
 <p>لاحظ أن أنظمة المراقبة تُضبط أحيانًا بطرق تُسقط الشواذ. مثلًا إذا كان نظام مراقبة معايرًا لقياس زمن الاستجابة على مقياس من 0 إلى 1000 مللي ثانية، فسيتجاهل أي قياسات أكبر — وبذلك يفشل في كشف المشاكل الخطيرة المتعلقة بمهلات الاستعلام وإعادة المحاولة.</p>
 <p>أزمنة P99 وما فوقها ليست مثالية.^11 لكن في حالات الاستخدام الحسّاسة لزمن الاستجابة، فهي الرقم الذي تريد أن تضعه في حسبانك وأنت تختار بنيتك التحتية وتُجري القياس المرجعي والمراقبة وما شابه.</p>
 <p>وكن واضحًا أيضًا بشأن ما يدخل بالضبط في P99 التي تسعى إلى تحقيقه. فزمن استجابة قاعدة البيانات هو الوقت المنقضي بين تلقّي قاعدة البيانات لطلب ما ومعالجتها له وإرسالها استجابة مناسبة. أما زمن الاستجابة من جانب العميل فأوسع: إذ يبدأ القياس بإرسال العميل للطلب وينتهي بتلقّي العميل لاستجابة قاعدة البيانات. وهو يشمل زمن الشبكة والمعالجة في جانب العميل. وقد يكون الفرق بين زمن استجابة قاعدة البيانات وزمن الاستجابة من جانب العميل كبيرًا؛ فزمن استجابة من جانب العميل أعلى بعشرة أضعاف ليس نادرًا للغاية (وإن كان بالطبع غير مرغوب). وقد تكون أسباب كثيرة وراء ارتفاع زمن الاستجابة من جانب العميل ارتفاعًا كبيرًا فوق زمن استجابة قاعدة البيانات: التزامن المفرط، وبنية تطبيق غير كفأة، ومشاكل برمجية، وما شابه. لكن ذلك خارج نطاق هذا الحديث — بل خارج نطاق هذا الكتاب.</p>
@@ -264,13 +264,13 @@
 <p>تتوقف تحديات قواعد البيانات التي تواجهها، وخياراتك لمعالجتها، بدرجة كبيرة على وضعك. مثلًا حالة استخدام AdTech تتطلب أزمنة P99 أحادية بالمللي ثانية لمجموعة بيانات كبيرة بأحجام عناصر صغيرة تحتاج إلى معاملة مختلفة عن حالة استخدام كشف الاحتيال التي تعطي أولوية لاستقبال كميات هائلة من البيانات بأسرع ما يمكن. وأحد العوامل الأساسية المؤثرة في كيفية التعامل مع أعباء العمل هذه هو كيفية تصميم قاعدة بياناتك. وهذا محور الفصلين التاليين، اللذين يغوصان في داخليات قواعد البيانات.</p>
 <p>هذا الفصل متاح وصولًا مفتوحًا بموجب شروط رخصة Creative Commons Attribution 4.0 International (<a href="http://creativecommons.org/licenses/by/4.0/">http://​creativecommons.​org/​licenses/​by/​4.​0/​</a>)، التي تسمح باستخدام هذا الفصل ومشاركته وتكييفه وتوزيعه وإعادة إنتاجه بأي وسيط أو صيغة، شرط الإسناد المناسب للمؤلّف أو المؤلّفين الأصليين ورابط إلى رخصة Creative Commons وبيان ما إذا أُجريت تغييرات.</p>
 <p>الصور أو المواد الأخرى المقدّمة من طرف ثالث في هذا الفصل مشمولة برخصة Creative Commons الخاصة بالفصل، ما لم يُنَصّ على خلاف ذلك في سطر إسناد المادة. وإذا لم تكن المادة مشمولة برخصة Creative Commons الخاصة بالفصل ولم يكن استخدامك المقصود مسموحًا به بموجب الأنظمة أو يتجاوز الاستخدام المسموح به، فستحتاج إلى الحصول على إذن مباشر من صاحب حقوق النشر.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch01/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>A Taste of What You’re Up Against: Two Tales (طعم ما أنت مقبل عليه: حكايتان)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/ch03/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Database Internals: Hardware and Operating System Interactions (داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/db-performance-at-scale-ch02--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/db-performance-at-scale/ch01/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>A Taste of What You’re Up Against: Two Tales (طعم ما أنت مقبل عليه: حكايتان)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/db-performance-at-scale/ch03/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Database Internals: Hardware and Operating System Interactions (داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -278,8 +278,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

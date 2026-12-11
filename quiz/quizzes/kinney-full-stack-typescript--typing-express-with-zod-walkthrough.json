@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/typing-express-with-zod-walkthrough",
-  "title": "إضافة الأنواع إلى Express مع Zod",
+  "title": "Adding Types to Express with Zod (إضافة الأنواع إلى Express مع Zod)",
   "version": 1,
   "questions": [
     {
@@ -9,8 +9,8 @@
       "difficulty": 2,
       "prompt": "لماذا ينفجر الأمر تقنيًا مع SQLite؟",
       "options": [
-        "لأن SQLite لا يدعم JSON",
-        "لأن Zod لا يعمل",
+        "لأن SQLite لا يدعم JSON في أعمدتها أصلًا",
+        "لأن Zod لا يعمل معها",
         "لأن SQLite تخزّن القيمة المنطقية إما كـ `1` أو `0`",
         "لأن Express يرفض PUT"
       ],

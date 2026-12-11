@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -119,7 +119,7 @@
 </table>
 <p>يُفهم العرض في جانب الخادم على أفضل نحو بوصفه مقايضة ضد <strong>العرض الثابت (static rendering)</strong> (TTFB أسرع، ودون عمل لكل طلب) وضد <strong>العرض في جانب العميل (CSR)</strong> (كلفة ترطيب أقل بكثير، وأول رسم أصغر حجماً).</p>
 <h2 id="a-modern-ssr-pipeline-with-rendertopipeablestream-خط-عرض-في-جانب-الخادم-حديث-باستخدام-rendertopipeablestream"><bdi>A modern SSR pipeline with <code>renderToPipeableStream</code> </bdi>(خط عرض في جانب الخادم حديث باستخدام <code>renderToPipeableStream</code>)</h2>
-<p>استبدلت React 18 واجهات الخادم الأقدم المعتمدة على النصوص بمتغيّرات تعتمد على البث (streaming). على بيئات تشغيل Node تستخدم <code>renderToPipeableStream</code>؛ وعلى بيئات Web/Edge (Cloudflare Workers، Vercel Edge، Deno) تستخدم <code>renderToReadableStream</code>. كلاهما يدعم `` للبث الجزئي ويفتح ميزات React المتزامنة على الخادم.</p>
+<p>استبدلت React 18 واجهات الخادم الأقدم المعتمدة على النصوص بمتغيّرات تعتمد على البث (streaming). على بيئات تشغيل Node تستخدم <code>renderToPipeableStream</code>؛ وعلى بيئات Web/Edge (Cloudflare Workers، Vercel Edge، Deno) تستخدم <code>renderToReadableStream</code>. كلاهما يدعم  للبث الجزئي ويفتح ميزات React المتزامنة على الخادم.</p>
 <p>الطرف المقابل في جانب العميل للعرض في جانب الخادم هو <code>hydrateRoot</code> (وليست <code>createRoot</code>، وليست <code>ReactDOM.hydrate</code> القديمة التي أُزيلت في React 19).</p>
 <p>إليك خادم Express بسيطًا يعرض صفحة تفاصيل منتج:</p>
 <p><code>server.jsx</code> · <code>client.jsx</code> · <code>ProductPage.jsx</code></p>
@@ -160,7 +160,7 @@ app.<span class="hljs-title function_">listen</span>(<span class="hljs-number">3
 </code></pre>
 <p>هناك بعض التفاصيل التي تستحق إبرازها:</p>
 <ul>
-<li><strong><code>onShellReady</code></strong> يُطلق بمجرد أن يصبح الجزء <em>الخارج</em> لأي حدود من نوع `` قابلًا للعرض. فيُرسل الخادم ذلك الهيكل فورًا، فيبدأ المتصفح الرسم بينما تستمر البيانات الأبطأ في الوصول.</li>
+<li><strong><code>onShellReady</code></strong> يُطلق بمجرد أن يصبح الجزء <em>الخارج</em> لأي حدود من نوع  قابلًا للعرض. فيُرسل الخادم ذلك الهيكل فورًا، فيبدأ المتصفح الرسم بينما تستمر البيانات الأبطأ في الوصول.</li>
 <li><strong><code>onAllReady</code></strong> هو الاستدعاء البديل — انتظره بدلًا من ذلك عندما تحتاج إلى HTML الكامل (زواحف البحث التي لا تنفّذ السكربتات المتدفقة، وخلاصات RSS، وعرض البريد الإلكتروني).</li>
 <li><strong><code>bootstrapModules</code></strong> تخبر React بأي السكربتات أن تحقنها، بحيث يبدأ الترطيب تلقائيًا عند وصول الهيكل.</li>
 <li>يمكن لمكوّن <code>Reviews</code> أن يرمي Promise (عبر طبقة بيانات متوافقة مع Suspense). وعندما يُحلّ، تبثّ React قطعة HTML إضافية <em>مع</em> سكربت مضمّن يستبدل المحتوى الاحتياطي في موضعه. ولا حاجة إلى أي استطلاع (polling) في جانب العميل.</li>
@@ -170,7 +170,7 @@ app.<span class="hljs-title function_">listen</span>(<span class="hljs-number">3
 <p>هذا يخلق «وادي الغرابة» الخاص بالعرض في جانب الخادم: تبدو الصفحة جاهزة، لكن النقرات والمدخلات تُسقَط بصمت حتى يُحلَّل الحزمة ويكتمل الترطيب. والمقياس الذي تتابعه Google الآن لهذا الغرض هو <strong>التفاعل حتى الرسم التالي (Interaction to Next Paint, INP)</strong>، الذي حلّ محل FID في مؤشرات Core Web Vitals في مارس 2024.</p>
 <p>ثلاثة أنماط تخفّض كلفة الترطيب:</p>
 <ul>
-<li><strong>البث من الخادم (streaming SSR) مع ``</strong> يتيح لأجزاء من الصفحة أن تُرطَّب عند وصول شيفرتها، بدلًا من الانتظار حتى الحزمة كاملة.</li>
+<li><strong>البث من الخادم (streaming SSR) مع</strong> يتيح لأجزاء من الصفحة أن تُرطَّب عند وصول شيفرتها، بدلًا من الانتظار حتى الحزمة كاملة.</li>
 <li><strong>الترطيب الانتقائي (Selective hydration)</strong> (المدمج في React 18+) يعطي الأولوية لترطيب المكوّن الذي يتفاعل معه المستخدم حاليًا.</li>
 <li><strong>مكوّنات خادم React (React Server Components)</strong> تلغي الترطيب لأي مكوّن لا يحتاج إلى أن يكون تفاعليًا — فشيفرته لا تُرسَل أصلًا.</li>
 </ul>
@@ -217,18 +217,18 @@ app.<span class="hljs-title function_">listen</span>(<span class="hljs-number">3
 <li>أنك تستخدم <code>renderToPipeableStream</code> (في Node) أو <code>renderToReadableStream</code> (عند الحافة)، لا <code>renderToString</code> المُهملة للعرض الأساسي.</li>
 <li>أن جانب العميل يستخدم <code>hydrateRoot</code> لا <code>ReactDOM.hydrate</code>.</li>
 <li>من أن هناك معالج <code>onError</code> يسجّل أخطاء البث، وأن هناك حدًا واحدًا على الأقل يلتقط فشل العرض.</li>
-<li>من أن `` يغلّف البيانات البطيئة كي يتمكّن الهيكل من البث أولًا.</li>
+<li>من أن  يغلّف البيانات البطيئة كي يتمكّن الهيكل من البث أولًا.</li>
 <li>من أن عمليات جلب البيانات طويلة المدة لديك تملك ذاكرة مؤقتة (caching) على نطاق الطلب (لكل عملية عرض) لتفادي الاستدعاءات المكرّرة.</li>
 <li>من أن حزمتك مقسّمة على مستوى المسار — فترطيب الصفحة الحالية لا يحتاج إلا إلى شيفرة JS الخاصة بها.</li>
 </ul>
 <p>الأنماط التالية التي سننظر إليها — البث من الخادم، والعرض الثابت، وإعادة التوليد التدريجي (ISR)، والترطيب التدرّجي (Progressive Hydration)، ومكوّنات خادم React — تُحسّن كل منها جزءًا من هذه القاعدة.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/react/render-props-pattern"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Render Props Pattern (نمط خصائص العرض)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/react/static-rendering"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Static Rendering (العرض الساكن)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/patterns-dev-react--server-side-rendering.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/patterns-dev/react/render-props-pattern"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Render Props Pattern (نمط خصائص العرض)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/patterns-dev/react/static-rendering"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Static Rendering (العرض الساكن)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -236,8 +236,8 @@ app.<span class="hljs-title function_">listen</span>(<span class="hljs-number">3
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

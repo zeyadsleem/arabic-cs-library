@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -89,12 +89,12 @@
 <h2 id="71-the-database-library-storing-time-series-data-مكتبة-قاعدة-البيانات-تخزين-بيانات-السلاسل-الزمنية"><bdi>7.1. The Database Library: Storing Time-Series Data </bdi>(مكتبة قاعدة البيانات: تخزين بيانات السلاسل الزمنية)</h2>
 <p>Graphite مكتوبة بالكامل بلغة Python، وتتألّف من ثلاثة مكوّنات رئيسية: مكتبة قواعد بيانات اسمها <code>whisper</code>، و<strong>daemon (البرنامج الخفي)</strong> للواجهة الخلفية اسمه <code>carbon</code>، وتطبيق ويب لـ <strong>front end (الواجهة الأمامية)</strong> يرسم الرسوم البيانية ويوفّر واجهة مستخدم أساسية. ورغم أنّ <code>whisper</code> كُتبت خصيصًا لـ Graphite، فإنّها يمكن أن تُستخدم بصورة مستقلّة أيضًا. وهي مشابهة إلى حدٍّ كبير في التصميم لـ <strong>round-robin database (قاعدة بيانات الدوران)</strong> المستخدَمة في RRDtool، ولا تخزّن سوى <strong>time-series (بيانات متسلسلة زمنيًّا)</strong>. عادةً ما نتخيَّل قواعد البيانات بوصفها <strong>server processes (عمليات خادمية)</strong> تتحدّث إليها تطبيقات الـ <strong>client (العميل)</strong> عبر <strong>sockets (المقابس)</strong>. لكنّ <code>whisper</code>، مثل RRDtool إلى حدٍّ بعيد، هي مكتبة قواعد بيانات تستخدمها التطبيقات للتعامل مع البيانات المخزَّنة في ملفات ذات تنسيق خاص واسترجاعها. أمّا أبسط عمليات <code>whisper</code> فهي <code>create</code> لإنشاء ملف <code>whisper</code> جديد، و<code>update</code> لكتابة نقاط بيانات جديدة في ملف، و<code>fetch</code> لاسترجاع نقاط البيانات.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-graphite-whisper-file.webp" alt="التشريح الأساسي لملف whisper" id="fig.gra.whis"></p>
-<p>الشكل 7.1: التشريح الأساسي لملف <code>whisper</code></p>
+<span class="content-anchor" id="Fig7.1"></span><p id="fig-7-1">الشكل 7.1: التشريح الأساسي لملف <code>whisper</code></p>
 <p>وكما هو مبيَّن في <a href="#fig.gra.whis">الشكل 7.1</a>، تتكوّن ملفات <code>whisper</code> من قسم <strong>header (ترويسة)</strong> يحوي <strong>metadata (البيانات الوصفية)</strong> متنوّعة، يليها قسم واحد أو أكثر من أقسام الـ <strong>archive (الأرشيف)</strong>. كل أرشيف هو تسلسل من نقاط البيانات المتتالية، وهي أزواج من الشكل <code>(timestamp, value)</code>. وحين تُنفَّذ عملية <code>update</code> أو <code>fetch</code>، يحدّد <code>whisper</code> الـ <strong>offset (الإزاحة)</strong> في الملف التي ينبغي أن تُكتب البيانات إليها أو تُقرأ منها، بناءً على الطابع الزمني وإعداد الأرشيف.</p>
 <h2 id="72-the-back-end-a-simple-storage-service-الواجهة-الخلفية-خدمة-تخزين-بسيطة"><bdi>7.2. The Back End: A Simple Storage Service </bdi>(الواجهة الخلفية: خدمة تخزين بسيطة)</h2>
 <p>الواجهة الخلفية في Graphite هي <strong>daemon process (عملية خادمية)</strong> اسمها <code>carbon-cache</code>، ويشار إليها عادةً ببساطة باسم <code>carbon</code>. وهي مبنيّة على Twisted، وهو إطار عمل للغة Python قابل للتوسّع بدرجة عالية في عمليات I/O ومبني على <strong>event-driven (الأحداث)</strong>. ويتيح Twisted لـ <code>carbon</code> التخاطب بكفاءة مع عدد كبير من تطبيقات الـ client والتعامل مع حجم كبير من حركة البيانات بـ<strong>overhead (حمولة زائدة)</strong> منخفض. ويبيّن <a href="#fig.gra.carbon">الشكل 7.2</a> تدفّق البيانات بين <code>carbon</code> و<code>whisper</code> وتطبيق الويب: تجمع تطبيقات الـ client البيانات وترسلها إلى الـ back end لـ Graphite وهي <code>carbon</code>، الذي يخزّن البيانات باستخدام <code>whisper</code>. ثم يمكن لتطبيق Graphite على الويب أن يستخدم هذه البيانات في توليد الرسوم البيانية.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-graphite-dataflow.webp" alt="تدفّق البيانات" id="fig.gra.carbon"></p>
-<p>الشكل 7.2: تدفّق البيانات</p>
+<span class="content-anchor" id="Fig7.2"></span><p id="fig-7-2">الشكل 7.2: تدفّق البيانات</p>
 <p>الوظيفة الأساسية لـ <code>carbon</code> هي تخزين نقاط البيانات لـ <strong>metrics (المقاييس)</strong> التي يوفّرها تطبيقات الـ client. وفي مصطلح Graphite، الـ <strong>metric (المقياس)</strong> هو أي كمية قابلة للقياس يمكن أن تتغيّر مع الزمن (مثل معدّل استخدام المعالج في خادم أو عدد مبيعات منتج). أمّا <strong>data point (نقطة البيانات)</strong> فهي مجرّد زوج من الشكل <code>(timestamp, value)</code> يقابل القيمة المقاسة لـ metric معيّن عند لحظة زمنية بعينها. وتُعرَّف الـ metrics تعريفًا فريدًا بأسمائها، ويقدّم اسم كل metric ونقاط بياناته تطبيقات الـ client. ومن الأنواع الشائعة لتطبيقات الـ client <strong>monitoring agent (وكيل مراقبة)</strong> يجمع metrics النظام أو التطبيق، ويرسل القيم التي جمعها إلى <code>carbon</code> ليسهل تخزينها وعرضها. أمّا أسماء الـ metrics في Graphite فبسيطة و<strong>hierarchical (هرمية)</strong>، تشبه مسارات نظام الملفات، إلّا أن الـ <strong>dot (النقطة)</strong> هو ما يفصل بين مستويات التدرّج بدلًا من الشرطة المائلة أو الشرطة المائلة العكسية. وسيقبل <code>carbon</code> أي اسم قانوني، وينشئ ملف <code>whisper</code> لكل metric لتخزين نقاط بياناته. وتُخزَّن ملفات <code>whisper</code> داخل دليل بيانات <code>carbon</code> ضمن تدرّج لنظام الملفات يعكس التدرّج المفصول بنقاط في اسم كل metric، بحيث — على سبيل المثال — يقابل <code>servers.www01.cpuUsage</code> المسار <code>&amp;hellip;/servers/www01/cpuUsage.wsp</code>.</p>
 <p>حين يرغب تطبيق الـ client في إرسال نقاط بيانات إلى Graphite، عليه أن ينشئ اتصال TCP مع <code>carbon</code>، عادةً على المنفذ 2003<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. والـ client هو من يُجري كل عملية الكلام؛ إذ لا يرسل <code>carbon</code> أي شيء عبر الاتصال. ويرسل الـ client نقاط البيانات بتنسيق نصّي عادي (plain-text) بسيط، مع إمكان ترك الاتصال مفتوحًا وإعادة استخدامه عند الحاجة. ويتكوّن التنسيق من سطر نصّي واحد لكل نقطة بيانات، ويحتوي كل سطر على اسم الـ metric المفصول بنقاط، وقيمته، وطابع زمني بالثواني منذ حقبة Unix (Unix epoch)، مفصولةً بمسافات. فمثلًا قد يرسل الـ client ما يلي:</p>
 <pre><code>servers.www01.cpuUsage 42 1286269200
@@ -119,7 +119,7 @@ width=500&amp;height=300&amp;from=-24h
 </code></pre>
 <p>تحسب الدالة <code>sumSeries</code> سلسلة زمنية تمثّل مجموع كل metric يطابق النمط <code>products.*.salesPerMinute</code>. ثم تحسب <code>integral</code> مجموعًا تراكميًّا بدلًا من عدد لكل دقيقة. ومن هنا ليس من الصعب تصوّر كيفية بناء واجهة ويب لعرض الرسوم البيانية ومعالجتها. ويأتي Graphite مع واجهة Composer خاصة به، المبيَّنة في <a href="#fig.gra.ui">الشكل 7.3</a>، تؤدّي ذلك باستخدام Javascript لتعديل معاملات عنوان URL الخاص بالرسم البياني أثناء تنقّل المستخدم في قوائم المزايا المتاحة.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-graphite-composer-ui.webp" alt="واجهة Composer في Graphite" id="fig.gra.ui"></p>
-<p>الشكل 7.3: واجهة Composer في Graphite</p>
+<span class="content-anchor" id="Fig7.3"></span><p id="fig-7-3">الشكل 7.3: واجهة Composer في Graphite</p>
 <h2 id="74-dashboards-لوحات-المعلومات"><bdi>7.4. Dashboards </bdi>(لوحات المعلومات)</h2>
 <p>منذ بدايتها استُخدم Graphite أداةً لإنشاء dashboards قائمة على الويب. وتجعل واجهة URL هذا حالة استخدام طبيعية إلى حدٍّ تامّ. فصناعة dashboard لا تتجاوز بساطة إنشاء صفحة HTML مليئة بوسوم من هذا النوع:</p>
 <pre><code>&lt;img src=&quot;../http://graphite.example.com/render?parameters-for-my-awesome-graph&quot;&gt;
@@ -137,7 +137,7 @@ width=500&amp;height=300&amp;from=-24h
 <p>ثم نفّذتُ آليّة <strong>buffering (التخزين المؤقت)</strong> في <code>carbon</code>. فتُوجَّه كل data point واردة إلى <strong>queue (طابور)</strong> بناءً على اسم الـ metric، ثم تُضاف إلى ذلك الـ queue. ويعود <strong>thread (خيط)</strong> آخر على نحو متكرّر إلى جميع الـ queues، ويسحب من كلٍّ منها كل نقاط البيانات ويكتبها في ملف <code>whisper</code> المناسب بواسطة <code>update_many</code>. وبالعودة إلى مثالنا، إذا كان لدينا 600,000 metrics تتحدّث كل دقيقة وكان تخزيننا لا يستطيع مجاراة سوى كتابة واحدة لكل جزء من الثانية، فإنّ الـ queues ستنتهي إلى احتواء نحو 10 نقاط بيانات لكلٍّ منها في المتوسط. والمورد الوحيد الذي يكلّفنا إياه هو الذاكرة، وهي وفيرة نسبيًّا لأنّ كل نقطة بيانات لا تتجاوز بضعة بايتات.</p>
 <p>تتكفّل هذه الاستراتيجة بتخزين عدد من نقاط البيانات في <strong>buffer (مخزن مؤقّت)</strong> وبكمّية ديناميكية على النحو اللازم للحفاظ على معدّل وارد من نقاط البيانات قد يتجاوز معدّل عمليات I/O الذي يستطيع تخزينك مجاراته. ومن مزايا هذا النهج اللافتة أنه يضيف درجةً من <strong>resiliency (المرونة)</strong> للتعامل مع تباطؤات I/O المؤقّتة. فإذا احتاج النظام إلى تنفيذ أعمال إدخال وإخراج أخرى خارج Graphite، فمن المرجّح أن ينخفض معدّل عمليات الكتابة، وعندئذٍ ستكبر طوابير <code>carbon</code> ببساطة. وكلّما كبرت الـ queues، كبرت عمليات الكتابة. وبما أنّ الإنتاجية الكلية لنقاط البيانات تساوي معدّل عمليات الكتابة مضروبًا في متوسّط حجم كل كتابة، فإنّ <code>carbon</code> قادر على المجاراة ما دام هناك ذاكرة كافية للطوابير. ويُصوَّر آليّة الـ queues في <code>carbon</code> في <a href="#fig.gra.queue">الشكل 7.4</a>.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-graphite-carbon-queues.webp" alt="آليّة الـ queues في Carbon" id="fig.gra.queue"></p>
-<p>الشكل 7.4: آليّة الـ queues في Carbon</p>
+<span class="content-anchor" id="Fig7.4"></span><p id="fig-7-4">الشكل 7.4: آليّة الـ queues في Carbon</p>
 <h2 id="77-keeping-it-real-time-إبقاء-البيانات-فورية"><bdi>7.7. Keeping It Real-Time </bdi>(إبقاء البيانات فورية)</h2>
 <p>كان تخزين نقاط البيانات في buffer طريقةً جيّدة لتحسين عمليات I/O في <code>carbon</code>، لكنّه لم يمرّ وقت طويل قبل أن يلاحظ مستخدمي تأثيرًا جانبيًّا مزعجًا إلى حدٍّ كبير. وبالعودة إلى مثالنا مرّة أخرى، لدينا 600,000 metrics تتحدّث كل دقيقة، ونفترض أنّ تخزيننا لا يستطيع مجاراة سوى 60,000 عملية كتابة في الدقيقة. وهذا يعني أنّ لدينا في أي لحظة معطاة نحو عشر دقائق من البيانات جالسةً في طوابير <code>carbon</code>. وبالنسبة إلى المستخدم، يعني هذا أنّ الرسوم البيانية التي يطلبها من تطبيق Graphite على الويب ستفتقر إلى أحدث عشر دقائق من البيانات: وهذا ليس جيّدًا!</p>
 <p>ولحسن الحظ فإنّ الحلّ مباشر إلى حدٍّ كبير. فأضفت ببساطة <strong>socket listener (مستمع مقابس)</strong> إلى <code>carbon</code> يوفّر واجهة استعلام للوصول إلى نقاط البيانات المخزَّنة مؤقتًا، ثم عدّلت تطبيق Graphite على الويب ليستخدم هذه الواجهة في كلّ مرّة يحتاج فيها إلى استرجاع البيانات. ثم يدمج التطبيق نقاط البيانات التي استرجعها من <code>carbon</code> مع نقاط البيانات التي استرجعها من القرص، وبذلك تصبح الرسوم البيانية فورية. صحيح أنّ نقاط البيانات في مثالنا تتحدّث كل دقيقة، ومن ثمّ ليست «فورية» على وجه الدقّة، لكنّ واقعة أنّ كل نقطة بيانات تصبح متاحة فورًا داخل الرسم البياني بمجرّد استلامها من <code>carbon</code> هي ما يجعل الأمر فوريًّا.</p>
@@ -193,7 +193,7 @@ width=500&amp;height=300&amp;from=-24h
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -201,8 +201,8 @@ width=500&amp;height=300&amp;from=-24h
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

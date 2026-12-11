@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/flyweight/index",
+  "title": "Forest for the Trees (الوزن الخفيف)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/flyweight/index//forest-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة في عرض غابة كاملة من أشجار منفردة؟",
+      "options": [
+        "الذاكرة لا تكفي لتعريف الأشجار",
+        "الأشجار تُحمَّل من القرص عند كل إطار",
+        "المعالج المركزي لا يستطيع رسم أي شجرة",
+        "ملايين المضلّعات على المعالج"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "كلفة الرسم: «لا يرى مبرمج الرسوميات سوى الملايين من المضلّعات التي عليه أن يكدّسها بطريقة ما على المعالج الرسومي»"
+    },
+    {
+      "id": "/book/game-programming-patterns/flyweight/index//big-data",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي جزء من بيانات الشجرة كبير بدرجة خاصة؟",
+      "options": [
+        "عدد الأشجار في الغابة",
+        "الموقع والاتجاه",
+        "معاملات الحجم والدرجة اللونية",
+        "الشبكة والخامات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الشبكة والخامات: «مع أن الشبكة والخامات كبيرتان بدرجة خاصة»"
+    },
+    {
+      "id": "/book/game-programming-patterns/flyweight/index//bus-transfer",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يجب أن يعبر الناقل لعرض الأشجار؟",
+      "options": [
+        "الصور من المعالج الرسومي إلى الشاشة",
+        "من المعالج المركزي إلى الرسومي",
+        "البيانات من القرص إلى الذاكرة العشوائية",
+        "الأوامر من اللاعب إلى محرّك الفيزياء"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عبور الناقل: «لا بدّ أن تعبر الناقل من وحدة المعالجة المركزية إلى المعالج الرسومي»"
+    },
+    {
+      "id": "/book/game-programming-patterns/flyweight/index//per-tree-bits",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي بند من بيانات الشجرة يخصّ موضعها؟",
+      "options": [
+        "موقعها واتجاهها",
+        "خامات اللحاء والأوراق",
+        "شبكة المضلّعات للجذع",
+        "معامل درجة اللون"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الموضع والاتجاه: «موقعها واتجاهها في الغابة»"
+    }
+  ]
+}

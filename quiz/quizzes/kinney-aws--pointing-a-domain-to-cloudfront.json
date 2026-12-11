@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/pointing-a-domain-to-cloudfront",
-  "title": "توجيه نطاق إلى CloudFront",
+  "title": "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "في أي منطقة يجب أن تكون الشهادة؟",
       "options": [
-        "`us-west-2`",
         "`us-east-1`",
-        "منطقة التوزيع نفسها",
-        "أي منطقة"
+        "أي منطقة",
+        "`us-west-2`",
+        "منطقة التوزيع نفسها"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يجب أن تكون الـ certificate في `us-east-1`.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "هل تدعم CloudFront فحوص صحة Route 53؟",
       "options": [
-        "نعم، وهي مطلوبة",
-        "نعم، لكنها اختيارية",
+        "فقط في `us-east-1` عند النشر",
+        "نعم، وهي مطلوبة في كل توزيع CloudFront بلا استثناء على الإطلاق ولا تُترك فارغة",
         "لا، لذا يجب أن تكون قيمة الفحص `false` دائمًا لأهداف alias الخاصة بـ CloudFront",
-        "فقط في `us-east-1`"
+        "نعم، لكنها اختيارية تمامًا"
       ],
       "answer": [
         "2"

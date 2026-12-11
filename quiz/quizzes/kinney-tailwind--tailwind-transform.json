@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/tailwind-transform",
-  "title": "التحويلات",
+  "title": "Transforms (التحويلات)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا تتيح تحويلات CSS؟",
       "options": [
-        "تغيير الألوان",
-        "ضبط الخطوط",
-        "إضافة ظلال",
+        "قصّ العناصر وإخفاؤها عند تجاوز حدود الحاوية",
+        "تبديل الألوان والحدود عند تغيّر حالة العنصر",
+        "ضبط المسافات بين العناصر داخل الحاوية المرنة",
         "تدوير العناصر وتحجيمها وإمالتها وإزاحتها"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دوال تُذكر في الخاصية `transform`؟",
       "options": [
-        "`blur()` و`grayscale()`",
-        "`calc()` و`var()`",
-        "`rotate()` و`scale()` و`translate()` و`skew()`",
-        "`clamp()` و`min()`"
+        "`scale()` و`opacity()` و`filter()` و`backdrop()` معًا",
+        "`translate()` و`rotate()` و`skew()` و`blur()` معًا في خاصية واحدة",
+        "`blur()` و`brightness()` و`contrast()` و`saturate()`",
+        "`rotate()` و`scale()` و`translate()` و`skew()`"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«تطبّق الخاصية `transform` دالة تحويل واحدة أو أكثر (`rotate()`، `scale()`، `translate()`، `skew()`، ونظائرها ثلاثية الأبعاد).»"
     }

@@ -1,0 +1,71 @@
+{
+  "id": "open-data-structures/9_Red_Black_Trees/index",
+  "title": "9. Red-Black Trees (9. الأشجار الحمراء-السوداء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/open-data-structures/9_Red_Black_Trees/index//height-bound",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حدّ الارتفاع في شجرة حمراء-سوداء تحمل n قيمة؟",
+      "options": [
+        "2 log n على الأكثر",
+        "الجذر التربيعي لـ n",
+        "n − 1 على الأكثر",
+        "log log n على الأكثر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "حدّ الارتفاع: «شجرة أحمر وأسود تخزّن»"
+    },
+    {
+      "id": "/book/open-data-structures/9_Red_Black_Trees/index//worst-case-ops",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تعمل add وremove في هذه الشجرة؟",
+      "options": [
+        "بزمن لوغاريتمي في الزمن المُستهلك فقط",
+        "بزمن ثابت دائمًا",
+        "بزمن لوغاريتمي في أسوأ الحالات",
+        "بزمن خطّي في أسوأ الحالات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "أسوأ الحالات: «تعمل العمليتان»"
+    },
+    {
+      "id": "/book/open-data-structures/9_Red_Black_Trees/index//rotations",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تكلفة عمليات الدوران أثناء الإضافة أو الحذف؟",
+      "options": [
+        "عددها المُستهلك ثابت",
+        "لا تُنفَّذ أي عملية دوران",
+        "عددها خطّي في n",
+        "عددها لوغاريتمي في كل عملية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "دوران ثابت: «العدد المُستهلك»"
+    },
+    {
+      "id": "/book/open-data-structures/9_Red_Black_Trees/index//vs-skiplist",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "بمَ تتفوّق هذه الشجرة على قوائم التخطي وأشجار ترياب؟",
+      "options": [
+        "أنها تعمل في زمن ثابت",
+        "أن تنفيذها أبسط بكثير",
+        "أنها لا تحتاج مقارنات",
+        "حدّ مضمون"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "حدّ مضمون: «على العشوائية»"
+    }
+  ]
+}

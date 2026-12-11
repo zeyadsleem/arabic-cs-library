@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/s3-static-site-exercise",
-  "title": "تمرين: نشر موقع ثابت على S3",
+  "title": "Exercise: Deploy a Static Site to S3 (تمرين: نشر موقع ثابت على S3)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تتحقق من ظهور الحاوية في القائمة؟",
       "options": [
-        "`aws s3api get-bucket-policy`",
-        "`aws s3 sync`",
         "`aws s3api put-public-access-block`",
-        "`aws s3 ls --region us-east-1`"
+        "`aws s3 sync`",
+        "`aws s3 ls --region us-east-1`",
+        "`aws s3api get-bucket-policy`"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«شغّل `aws s3 ls --region us-east-1` وتأكد من ظهور bucket في القائمة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم ملفًا يجب أن ترى عند سرد محتوى الحاوية؟",
       "options": [
-        "ملف واحد",
+        "عشرة ملفات كاملة",
+        "ملفان فقط",
         "الملفات الأربعة كلها",
-        "ملفان",
-        "عشرة ملفات"
+        "ملف واحد فقط هو index.html"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«شغّل `aws s3 ls s3://my-frontend-app-assets/ --region us-east-1` وتأكد من رؤية الملفات الأربعة كلها»"
     }

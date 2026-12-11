@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-safe-middleware-with-express",
-  "title": "وسيط آمن الأنواع مع Express",
+  "title": "Type Safe Middleware with Express (وسيط آمن الأنواع مع Express)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يضمن نمط الوسيط المكتوب؟",
       "options": [
-        "أن الطلب موثّق",
-        "أن الوسيط أسرع",
+        "أن الوسيط أسرع في التنفيذ من بقية الوسيطات في التطبيق",
+        "أن الاستجابة تكون JSON",
         "وجود `req.user` وتحديد نوعه بفحوصات وقت التصريف والتشغيل معًا",
-        "أن الاستجابة JSON"
+        "أن الطلب موثّق بالكامل"
       ],
       "answer": [
         "2"
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل الوسيط إذا لم يكن `user` موجودًا في الطلب؟",
       "options": [
-        "يكمل الطلب",
-        "يعيد 401 مع Unauthorized",
         "يعيد 500",
-        "يحذف الطلب"
+        "يحذف الطلب",
+        "يكمل الطلب بلا تحقّق",
+        "يعيد 401 مع Unauthorized"
       ],
       "answer": [
-        "1"
+        "3"
       ],
-      "explanation": "«if (!('user' in req)) {\n    return res.status(401).send('Unauthorized');»"
+      "explanation": "«if (!('user' in req))»"
     }
   ]
 }

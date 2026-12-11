@@ -1,6 +1,6 @@
 {
   "id": "kinney/testing/mocking-time",
-  "title": "اختبار الوقت (Testing Time)",
+  "title": "Testing Time (اختبار الوقت)",
   "version": 1,
   "questions": [
     {
@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "لماذا نريد اختبارات متسقة بشأن الوقت؟",
       "options": [
-        "لأن الوقت بطيء",
-        "لأن التواريخ صعبة",
-        "لأن الشبكة تتغيّر",
+        "لأنّ الاختبارات تفشل إن اختلفت منطقة الجهاز الزمنية عن الخادم",
+        "لأنّ المحاكاة تجعل الاختبارات أسرع في كلّ الحالات بلا استثناء",
+        "لأنّ التواريخ تختلف بين المتصفّح وخادم Node في بيئة الإنتاج",
         "لأن كثيرًا من الواجهات تعرض الوقت والتواريخ"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي مكتبة يستخدمها Vitest في العمق؟",
       "options": [
+        "`luxon`",
         "`@sinonjs/fake-timers`",
-        "`jest-fake-timers`",
         "`date-fns`",
-        "`luxon`"
+        "`jest-fake-timers`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«في العمق، يستخدم Vitest [`@sinonjs/fake-timers`]»"
     }

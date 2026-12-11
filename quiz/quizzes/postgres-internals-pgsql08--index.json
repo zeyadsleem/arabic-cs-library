@@ -1,0 +1,71 @@
+{
+  "id": "postgres-internals/pgsql08/index",
+  "title": "Buffer Manager (مدير المخزن المؤقت)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/postgres-internals/pgsql08/index//pool-stores",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تخزّن طبقة مجمّع المخازن؟",
+      "options": [
+        "نتائج الاستعلامات الجاهزة لإعادة الاستخدام",
+        "سجلات ما قبل الكتابة قبل كتابتها للقرص",
+        "معرّفات المعاملات النشطة في النظام",
+        "صفحات البيانات والخريطتين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صفحات وخريطتان: «تخزّن طبقة مجمّع المخازن (buffer pool) صفحات ملفات البيانات، مثل الجداول والفهارس، وكذلك خرائط المساحة الحرة وخرائط الظهور»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql08/index//tag-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وسم المخزن المؤقت (buffer tag)؟",
+      "options": [
+        "رقم الصفحة داخل ملف البيانات فقط",
+        "اسم مؤقّت يُسنَد إلى كل عملية خلفية",
+        "وسم فريد لكل صفحة",
+        "عدّاد يزيد مع كل قراءة من المخزن"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "وسم فريد: «يمكن إسناد وسم فريد لكل صفحة من جميع ملفات البيانات، أي وسم المخزن المؤقت (buffer tag)»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql08/index//tag-fields",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من كم قيمة يتكوّن buffer_tag؟",
+      "options": [
+        "من أربع قيم",
+        "من ثلاث قيم",
+        "من ست قيم",
+        "من خمس قيم"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "خمس قيم: «يتكوّن buffer_tag من خمس قيم»"
+    },
+    {
+      "id": "/book/postgres-internals/pgsql08/index//fork-numbers",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تعني أرقام التفرّع 0 و1 و2؟",
+      "options": [
+        "الجداول ثم المساحة الحرة ثم الظهور",
+        "قاعدة البيانات ثم فضاء الجداول ثم الجدول",
+        "الكتلة الأولى ثم الثانية ثم الثالثة",
+        "الجداول ثم الفهارس ثم سجلات الالتزام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الترتيب نفسه: «وتُعرَّف أرقام التفرّع للجداول وخرائط المساحة الحرة وخرائط الظهور بالقيم 0 و1 و2 على الترتيب»"
+    }
+  ]
+}

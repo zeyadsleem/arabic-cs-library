@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/design-patterns-revisited/index",
+  "title": "The Patterns (أنماط التصميم من جديد)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "overused",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نمط يراه مُفرطاً في الاستخدام؟",
+      "options": [
+        "الأمر (Command)",
+        "المفرد (Singleton)",
+        "المراقب (Observer)",
+        "الوزن الخفيف (Flyweight)"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«أعتقد أن بعض الأنماط مُفرطة في الاستخدام (المفرد (Singleton))»"
+    },
+    {
+      "id": "underused",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نمط يراه مُهمَلاً إلى حدٍّ ما؟",
+      "options": [
+        "الأمر (Command)",
+        "الحالة (State)",
+        "المفرد (Singleton)",
+        "النموذج الأولي (Prototype)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بينما آخر منها مُهمَل إلى حدٍّ ما (الأمر (Command))»"
+    },
+    {
+      "id": "games",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نمطين اختارهما لاستكشاف صلتهما بالألعاب؟",
+      "options": [
+        "المفرد والأمر",
+        "المكوّن ومحدّد الخدمات",
+        "الوزن الخفيف والمراقب",
+        "الحالة والنموذج الأولي"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«وهناك اثنان أدرجتهما هنا لأنني أريد أن أستكشف صلتهما بالألعاب تحديداً (الوزن الخفيف (Flyweight) والمراقب (Observer))»"
+    },
+    {
+      "id": "longevity",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يقول انتشار كتاب أنماط التصميم الدائم؟",
+      "options": [
+        "إن الأنماط لم تعد صلة بالممارسة",
+        "إن الأطر أسرع تطوراً من التصميم",
+        "إن الكتاب يصلح للمبتدئين دون غيرهم",
+        "إن التصميم أخلد من كثير من الأطر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«والانتشار الدائم لهذا الكتاب يقول الكثير عن مدى خلود التصميم مقارنةً بكثير من الأطر ومنهجيات العمل»"
+    }
+  ]
+}

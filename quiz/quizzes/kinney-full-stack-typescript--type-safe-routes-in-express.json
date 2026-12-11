@@ -1,6 +1,6 @@
 {
   "id": "kinney/full-stack-typescript/type-safe-routes-in-express",
-  "title": "المسارات الآمنة الأنواع في Express",
+  "title": "Type Safe Routes in Express (المسارات الآمنة الأنواع في Express)",
   "version": 1,
   "questions": [
     {
@@ -25,15 +25,15 @@
       "difficulty": 2,
       "prompt": "كيف تُسجَّل المسارات المُعرَّفة في المصفوفة؟",
       "options": [
-        "يدويًا مسارًا مسارًا",
+        "بملف إعداد خارجي",
+        "يدويًا مسارًا مسارًا في ملف الخادم نفسه",
         "بـ`app.use` فقط",
-        "بملف إعداد",
         "بتكرار المصفوفة واستدعاء `app.get` لكل مسار"
       ],
       "answer": [
         "3"
       ],
-      "explanation": "«userRoutes.forEach(({ path, handlers }) => {\n  app.get(path, …handlers);»"
+      "explanation": "«userRoutes.forEach(({ path, handlers }) =>»"
     }
   ]
 }

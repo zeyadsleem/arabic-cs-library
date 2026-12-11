@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -410,7 +410,7 @@ pc.<span class="hljs-property">oniceconnectionstatechange</span> = <span class="
 <p>إلى جانب نقل بيانات الصوت والفيديو، تتيح WebRTC نقلَ بيانات تطبيقات اعتباطية من نظير إلى نظير عبر واجهة DataChannel API. وبروتوكول SRTP الذي تناولناه في القسم السابق مصمَّم خصّيصًا لنقل الوسائط، وهو غير مناسب للأسف كنقلٍ لبيانات التطبيقات. ونتيجةً لذلك، تعتمد DataChannel على بروتوكول التحكم في التدفّقات (Stream Control Transmission Protocol (SCTP))، الذي يعمل فوق (<a href="#webrtc-stack">الشكّل 18-3</a>) نفق DTLS المُنشأ بين الطرفين. غير أنّه قبل أن نغوص في بروتوكول SCTP نفسه، لنراجع أولًا متطلبات WebRTC الخاصة بواجهة RTCDataChannel وبروتوكول النقل الخاص بها:</p>
 <p>يجب أن يوفّر النقل واجهةً برمجية موجَّهةً نحو الرسائل.</p>
 <p>يجب أن ينفّذ النقل آليّات التحكم في التدفق وفي الازدحام. ويجب أن يوفّر النقل السرية والسلامة لبيانات المنقولة. والخبر السارّ هو أنّ استخدام DTLS يستوفي المعيار الأخير بالفعل: فجميع بيانات التطبيق مشفّرة ضمن حمولة السجل، مع ضمان السرية والسلامة. غير أنّ بقية المتطلبات مجموعة غير تافهة الوفاء بها! إذ يوفّر UDP تسليمَ مخططات بيانات غير موثوق وخارج الترتيب، لكنّنا نحتاج أيضًا إلى تسليم موثوق شبيه بـ TCP، وتعدّد القنوات (multiplexing)، ودعم الأولويات، وتجزئة الرسائل، وغيرها. وهنا يأتي دور SCTP.</p>
-<p>الجدول 18-1. مقارنة بين TCP وUDP وSCTP SCTP بروتوكول نقل، شبيه بـ TCP وUDP، يمكن أن يعمل مباشرةً فوق بروتوكول IP. غير أنّه في حالة WebRTC، يُمرَّر SCTP عبر نفق DTLS آمن يعمل بدوره فوق UDP. ويوفّر SCTP أفضلَ مزايا TCP وUDP: واجهةً برمجية موجَّهةً نحو الرسائل، وقابليةً لضبط الموثوقية ودلالات التسليم، وآليّات مدمجة للتحكم في التدفق والازدحام. والتحليل الكامل للبروتوكول خارج نطاق مناقشتنا، لكنّ دعنا نقدّم بإيجاز بعض مفاهيم SCTP ومصطلحاته: الارتباط (Association): مرادف للاتصال. المسار (Stream): قناة أحادية الاتجاه تُسلَّم ضمنها رسائل التطبيق بالترتيب، ما لم تُهيَّأ القناة لاستخدام خدمة التسليم غير المرتّب. الرسالة (Message): بيانات التطبيق المقدَّمة إلى البروتوكول. الجزء (Chunk): أصغر وحدة اتصال داخل حزمة SCTP. قد تحمل ارتباطات SCTP الواحد بين نقطتين طرفيتين عدّةَ مسارات مستقلة، يتواصل كل منها عبر نقل رسائل التطبيق. وبدورها، قد تُقسَّم كل رسالة إلى جزء واحد أو أكثر، تُسلَّم داخل حزم SCTP (<a href="#sctp-packet">الشكّل 18-15</a>) ثمّ تُعاد تجميعها في الطرف الآخر. هل يبدو هذا الوصف مألوفًا؟ ينبغي أن يكون كذلك بالتأكيد! فالمصطلحات مختلفة، لكنّ المفاهيم الأساسية مطابقة لتلك الموجودة في طبقة تأطير HTTP/2؛ انظر «المسارات والرسائل والإطارات» (Streams, Messages, and Frames). والفرق هنا أنّ SCTP ينفّذ هذه الوظيفة عند «طبقة أدنى»، ما يتيح نقلَ بيانات التطبيقات الاعتباطية وتعدّدها بكفاءة. <img src="/arabic-cs-library/images/hpbn/webrtc-e86b7a4f06d7dad1ce67ee4646c3941b.svg.svg" alt="" id="sctp-packet"> الشكل 18-15. ترويسة SCTP وجزء البيانات تتكوّن حزمة SCTP من ترويسة مشتركة ومن جزء تحكّم واحد أو أكثر أو جزء بيانات. وتحمل الترويسة 12 بايت من البيانات تحدّد منفذ المصدر ومنفذ الوجهة، ووسم تحقّق مُولَّد عشوائيًا لارتباط SCTP الحالي، وبصمةَ التحقّق للحزمة بالكامل. وبعد الترويسة، تحمل الحزمة جزءَ تحكّم واحدًا أو أكثر أو جزء بيانات؛ ويعرض المخطط السابق حزمة SCTP تحتوي على جزء بيانات واحد:</p>
+<span class="content-anchor" id="Tab18.1"></span><p id="tab-18-1">الجدول 18-1. مقارنة بين TCP وUDP وSCTP SCTP بروتوكول نقل، شبيه بـ TCP وUDP، يمكن أن يعمل مباشرةً فوق بروتوكول IP. غير أنّه في حالة WebRTC، يُمرَّر SCTP عبر نفق DTLS آمن يعمل بدوره فوق UDP. ويوفّر SCTP أفضلَ مزايا TCP وUDP: واجهةً برمجية موجَّهةً نحو الرسائل، وقابليةً لضبط الموثوقية ودلالات التسليم، وآليّات مدمجة للتحكم في التدفق والازدحام. والتحليل الكامل للبروتوكول خارج نطاق مناقشتنا، لكنّ دعنا نقدّم بإيجاز بعض مفاهيم SCTP ومصطلحاته: الارتباط (Association): مرادف للاتصال. المسار (Stream): قناة أحادية الاتجاه تُسلَّم ضمنها رسائل التطبيق بالترتيب، ما لم تُهيَّأ القناة لاستخدام خدمة التسليم غير المرتّب. الرسالة (Message): بيانات التطبيق المقدَّمة إلى البروتوكول. الجزء (Chunk): أصغر وحدة اتصال داخل حزمة SCTP. قد تحمل ارتباطات SCTP الواحد بين نقطتين طرفيتين عدّةَ مسارات مستقلة، يتواصل كل منها عبر نقل رسائل التطبيق. وبدورها، قد تُقسَّم كل رسالة إلى جزء واحد أو أكثر، تُسلَّم داخل حزم SCTP (<a href="#sctp-packet">الشكّل 18-15</a>) ثمّ تُعاد تجميعها في الطرف الآخر. هل يبدو هذا الوصف مألوفًا؟ ينبغي أن يكون كذلك بالتأكيد! فالمصطلحات مختلفة، لكنّ المفاهيم الأساسية مطابقة لتلك الموجودة في طبقة تأطير HTTP/2؛ انظر «المسارات والرسائل والإطارات» (Streams, Messages, and Frames). والفرق هنا أنّ SCTP ينفّذ هذه الوظيفة عند «طبقة أدنى»، ما يتيح نقلَ بيانات التطبيقات الاعتباطية وتعدّدها بكفاءة. <img src="/arabic-cs-library/images/hpbn/webrtc-e86b7a4f06d7dad1ce67ee4646c3941b.svg.svg" alt="" id="sctp-packet"> الشكل 18-15. ترويسة SCTP وجزء البيانات تتكوّن حزمة SCTP من ترويسة مشتركة ومن جزء تحكّم واحد أو أكثر أو جزء بيانات. وتحمل الترويسة 12 بايت من البيانات تحدّد منفذ المصدر ومنفذ الوجهة، ووسم تحقّق مُولَّد عشوائيًا لارتباط SCTP الحالي، وبصمةَ التحقّق للحزمة بالكامل. وبعد الترويسة، تحمل الحزمة جزءَ تحكّم واحدًا أو أكثر أو جزء بيانات؛ ويعرض المخطط السابق حزمة SCTP تحتوي على جزء بيانات واحد:</p>
 <p>تستخدم DataChannel حقل PPID في ترويسة SCTP للإبلاغ عن نوع البيانات المنقولة: ‎0×51 لبيانات UTF-8 و‎0×52 لحِمل التطبيقات الثنائي. وتفاصيلٌ كثيرة يجب استيعابها دفعةً واحدة. لنراجعها مرّة أخرى، هذه المرّة في سياق متطلبات WebRTC وواجهة DataChannel API التي سبق ذكرها:</p>
 <p>في المجموع، يضيف SCTP ما مقداره 28 بايت من التكلفة الإضافية إلى كل جزء بيانات: 12 بايت للترويسة المشتركة و16 بايت لترويسة جزء البيانات يليها الحِمل الخاص بالتطبيق. وكيف يتفاوض SCTP على معاملات البداية للارتباط؟ يتطلّب كل اتصال SCTP تسلسلَ مصافحة شبيهًا بـ TCP! وعلى نحو مماثل، ينفّذ SCTP أيضًا آليّات تحكّم في التدفق والازدحام ملائمةً لـ TCP: إذ يستخدم البروتوكومان حجم نافذة ازدحام أوليًا متطابقًا، وينفّذان منطقًا مشابهًا لتوسيع نافذة الازدحام وتقليصها بمجرد انتقال الاتصال إلى مرحلة تفادي الازدحام. ولمُراجعة زمن استجابة مصافحة TCP والبدء البطيء والتحكم في التدفق، راجع «لبنات بناء TCP» (Building Blocks of TCP). وخوارزميات مصافحة SCTP وتَحكّم الازدحام والتدفق المستخدمة في WebRTC مختلفة، لكنّها تحقّق الغرض نفسه ولها تكاليف وآثار أداء مماثلة. اقتربنا من استيفاء جميع متطلبات WebRTC، لكنّه للأسف، حتى مع كل تلك الوظائف، ما زلنا نفتقر إلى بعض المزايا المطلوبة:</p>
 <p>وباختصار، يوفّر SCTP خدمات مشابهة لتلك التي يوفّرها TCP، لكنّه لأنّه يمرّ عبر نفق فوق UDP وينفّذه عميل WebRTC، فإنّه يقدّم واجهةً برمجية أقوى بكثير: التسليم بالترتيب وخارجه، والموثوقية الجزئية، وواجهةً موجَّهةً نحو الرسائل، وغيرها. وفي الوقت نفسه، يخضع SCTP أيضًا لتأخير المصافحة والبدء البطيء والتحكم في التدفق والازدحام—وكلّها مكوّنات جوهرية يجب مراعاتها عند التفكير في أداء واجهة DataChannel API.</p>
@@ -448,7 +448,7 @@ pc.<span class="hljs-property">ondatachannel</span> = handleChannel;
 <p>تسعى واجهة DataChannel API عمدًا إلى محاكاة واجهة WebSocket: فكل قناة مُنشأة تُطلق الاستدعاءات نفسها <code>onerror</code> و<code>onclose</code> و<code>onopen</code> و<code>onmessage</code>، فضلًا عن إتاحة الحقول نفسها <code>binaryType</code> و<code>bufferedAmount</code> و<code>protocol</code> على القناة. غير أنّ DataChannel، كونها من نظير إلى نظير وتعمل فوق بروتوكول نقلٍ أكثر مرونة، تقدّم أيضًا عددًا من المزايا الإضافية غير المتاحة في WebSocket. ويبرز مثال الشيفرة السابق بعض أهم الفروق:</p>
 <h4><bdi>DataChannel vs. WebSocket APIs </bdi>(واجهة DataChannel مقابل واجهة WebSocket)</h4>
 <p>واجهة DataChannel API هي مجموعةٌ شاملة لواجهة WebSocket API. ونتيجةً لذلك، تنطبق كلّ مناقشاتنا السابقة حول استدعاءات WebSocket وعلمها وتحسينات معالجة البيانات النصّية والثنائية والتفاوض على البروتوكولات الفرعية مباشرةً على واجهة DataChannel API؛ راجع <a href="/arabic-cs-library/book/hpbn/websocket/index#%D9%88%D8%A7%D8%AC%D9%87%D8%A9-websocket-api-websocket-api">واجهة WebSocket API</a>.</p>
-<p>الجدول 18-2. WebSocket مقابل DataChannel أكبرُ فرق بين WebSocket وDataChannel هو، بطبيعة الحال، النقل الأساسي. تعمل WebSocket فوق TCP الذي يوفّر تسليمًا موثوقًا وبالترتيب لكل رسالة، في حين تستند DataChannel إلى ثلاث بروتوكولات:</p>
+<span class="content-anchor" id="Tab18.2"></span><p id="tab-18-2">الجدول 18-2. WebSocket مقابل DataChannel أكبرُ فرق بين WebSocket وDataChannel هو، بطبيعة الحال، النقل الأساسي. تعمل WebSocket فوق TCP الذي يوفّر تسليمًا موثوقًا وبالترتيب لكل رسالة، في حين تستند DataChannel إلى ثلاث بروتوكولات:</p>
 <p>يمكن تهيئة DataChannel لتسلّم ضمانات الموثوقية وتسليم الرسائل بالترتيب نفسها التي توفّرها WebSocket. غير أنّ الأهمّ، والأقوى فعليًا في DataChannel، هو قدرتها على عدم الالتزام بدلالات التسليم بالترتيب والموثوقية! إذ تستطيع كل قناة تحديد متطلبات التسليم والموثوقية الخاصة بها، ويمكن نقل البيانات مباشرةً من نظير إلى نظير.</p>
 <h3 id="setup-and-negotiation-الإعداد-والتفاوض"><bdi>Setup and Negotiation </bdi>(الإعداد والتفاوض)</h3>
 <p>بغضّ النظر عن نوع البيانات المنقولة—صوتًا أو فيديو أو بيانات تطبيقات—يجب على الأقران المشاركين اثنين أوّلًا إكمال دورة عمل العرض/الإجابة كاملةً، والتفاوض على البروتوكولات والمنافذ المستخدمة، وإكمال فحوص الاتصال بنجاح؛ انظر <a href="#establishing-a-peer-to-peer-connection">إنشاء اتصال من نظير إلى نظير</a>. وفي الواقع، كما نعلم الآن، فإنّ نقل الوسائط يجري عبر SRTP، في حين تستخدم DataChannel بروتوكول SCTP. ونتيجةً لذلك، عندما يقدّم الأقران البادئ عرض الاتصال أوّلًا، أو عندما يُولَّد الرد من الطرف الآخر، على الطرفين تحديدًا أن يعلنا معاملات ارتباط SCTP ضمن سلاسل SDP المولَّدة:</p>
@@ -501,7 +501,7 @@ signalingChannel.onmessage = function(msg) {
 <h3 id="configuring-message-order-and-reliability-ضبط-ترتيب-الرسائل-وموثوقيتها"><bdi>Configuring Message Order and Reliability </bdi>(ضبط ترتيب الرسائل وموثوقيتها)</h3>
 <p>تتيح DataChannel نقلَ بيانات تطبيق اعتباطية من نظير إلى نظير عبر واجهة متوافقة مع WebSocket: وهذه وحدها ميزةٌ فريدة وقوية. غير أنّ DataChannel تقدّم أيضًا نقلًا أكثر مرونة بكثير، يتيح لنا تخصيص دلالات التسليم لكل قناة بما يناسب متطلبات التطبيق ونوع البيانات المنقولة.</p>
 <p>ضبط القناة لاستخدام التسليم بالترتيب والموثوقية الكاملة هو، بالطبع، مكافئ لـ TCP: نفس ضمانات التسليم التي يوفّرها اتصال WebSocket العادي. غير أنّه، وهنا تحديدًا، يبدأ الأمر إثارةَ الاهتمام حقًّا، تقدّم DataChannel أيضًا سياستين مختلفتين لضبط الموثوقية الجزئية لكل قناة: التسليم الموثوق جزئيًا مع إعادة الإرسال: لن تُعاد الرسائل إرسالَها أكثر من عدد المرات الذي يحدّده التطبيق. التسليم الموثوق جزئيًا مع المهلة: لن تُعاد الرسائل إرسالَها بعد عمرٍ محدّد (بالميللي ثانية) يحدّده التطبيق. وتُنفَّذ كلتا الاستراتيجيتين بواسطة عميل WebRTC، ما يعني أنّ كل ما على التطبيق فعله هو اختيار نموذج التسليم المناسب وضبط المعاملات الصحيحة على القناة. ولا حاجة إلى إدارة مؤقّتات التطبيق أو عدّادات إعادة الإرسال. لننظر عن قرب إلى خيارات الضبط لدينا:</p>
-<p>الجدول 18-3. إعدادات موثوقية DataChannel وتسليمها التسليمُ بالترتيب والموثوقية الكاملة بديهي: إنّه TCP. وعلى النقيض من ذلك، فإنّ التسليم غير المرتّب والموثوق أكثرُ إثارةً للاهتمام بكثير—إنّه TCP، لكن دون مشكلة حجب رأس الطابور؛ انظر «حجب رأس الطابور» (Head-of-Line Blocking). وعند تهيئة قناة موثوقة جزئيًا، من المهمّ التذكّر بأنّ استراتيجيتي إعادة الإرسال متنافستان. إذ يمكن للتطبيق تحديد المهلة أو عدد مرّات إعادة الإرسال، لكن ليس الأمرين معًا؛ والقيام بذلك يسبّب خطأً. وبناءً على ذلك، لننظر إلى واجهة JavaScript البرمجية لضبط القناة:</p>
+<span class="content-anchor" id="Tab18.3"></span><p id="tab-18-3">الجدول 18-3. إعدادات موثوقية DataChannel وتسليمها التسليمُ بالترتيب والموثوقية الكاملة بديهي: إنّه TCP. وعلى النقيض من ذلك، فإنّ التسليم غير المرتّب والموثوق أكثرُ إثارةً للاهتمام بكثير—إنّه TCP، لكن دون مشكلة حجب رأس الطابور؛ انظر «حجب رأس الطابور» (Head-of-Line Blocking). وعند تهيئة قناة موثوقة جزئيًا، من المهمّ التذكّر بأنّ استراتيجيتي إعادة الإرسال متنافستان. إذ يمكن للتطبيق تحديد المهلة أو عدد مرّات إعادة الإرسال، لكن ليس الأمرين معًا؛ والقيام بذلك يسبّب خطأً. وبناءً على ذلك، لننظر إلى واجهة JavaScript البرمجية لضبط القناة:</p>
 <pre><code class="language-javascript">conf = {}; 
 conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">false</span> }; 
 conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">true</span>, <span class="hljs-attr">maxRetransmits</span>: customNum }; 
@@ -552,13 +552,13 @@ conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">fals
 <p>توزيع البيانات</p>
 <p>كفاءة البيانات</p>
 <p>التسليم والموثوقية</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/websocket/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>WebSocket: اتصالات ثنائية الاتجاه</bdi></span></a><!--]--> <!--[-1--><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/hpbn-webrtc--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/websocket/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>WebSocket: اتصالات ثنائية الاتجاه</bdi></span></a><!--]--> <!--[-1--><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -566,8 +566,8 @@ conf = { <span class="hljs-attr">ordered</span>: <span class="hljs-literal">fals
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

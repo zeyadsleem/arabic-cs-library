@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -127,14 +127,14 @@ User B -&gt; 10 (B's currency) to B1 -&gt; 100 (global currency)
 <p>لاتخاذ قرار الجدولة، علينا أولًا اختيار رقم عشوائي (الفائز) من العدد الكلي للتذاكر (400)<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. ولنقل إننا اخترنا الرقم 300. عندئذ نمرّ على القائمة ببساطة، مع عدّاد بسيط يساعدنا في إيجاد الفائز (الشكل 9.1).</p>
 <p>تمرّ <strong>code (الشيفرة)</strong> على <strong>process list (قائمة العمليات)</strong>، وتضيف قيمة تذاكر كل عملية إلى العدّاد <code>counter</code> حتى تتجاوز القيمة <code>winner</code>. وحين يحدث ذلك، يكون عنصر القائمة الحالي هو الفائز. وفي مثالنا، حيث التذكرة الفائزة 300، يجري ما يلي. أولًا يُزاد <code>counter</code> إلى 100 احتسابًا لتذاكر A؛ ولأن 100 أقل من 300، تستمر الحلقة. ثم يُحدّث <code>counter</code> إلى 150 (تذاكر B)، وما زال أقل من 300، فنستمر مرة أخرى. وأخيرًا يُحدّث <code>counter</code> إلى 400 (وهو أكبر من 300 بوضوح)، فنخرج من الحلقة و<code>current</code> يشير إلى C (الفائز).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-lottery-1.png" alt="الشكل 9.1"></p>
-<p><strong>الشكل 9.1:</strong> شيفرة قرار الجدولة بالقرعة</p>
+<span class="content-anchor" id="Fig9.1"></span><p id="fig-9-1"><strong>الشكل 9.1:</strong> شيفرة قرار الجدولة بالقرعة</p>
 <p>ولجعل هذه العملية في أعلى كفاءتها، قد يكون الأفضل عمومًا ترتيب القائمة ترتيبًا تنازليًا بحسب عدد التذاكر. فالترتيب لا يؤثر في صحة الخوارزمية؛ لكنه يضمن عمومًا أقلّ عدد من دورات المرور على القائمة، خصوصًا إذا كانت هناك عمليات قليلة تملك معظم التذاكر.</p>
 <h2 id="94-an-example-مثال"><bdi>9.4 An Example </bdi>(مثال)</h2>
 <p>لجعل ديناميكية الجدولة بالقرعة أوضح، نجري الآن دراسة موجزة لزمن إكمال عملين متنافسين، لكل منهما العدد نفسه من التذاكر (100) وزمن التشغيل نفسه (R، وسنغيّره).</p>
 <p>في هذا السيناريو نريد أن ينتهي كل عمل في الوقت نفسه تقريبًا، لكن بسبب عشوائية الجدولة بالقرعة ينتهي أحد العملين قبل الآخر أحيانًا. ولقياس هذا الفرق نعرّف <strong>metric (المقياس)</strong> <strong>fairness (العدالة)</strong> بسيطًا، F، هو ببساطة زمن إكمال العمل الأول مقسومًا على زمن إكمال العمل الثاني. فمثلًا، إذا كان R = 10 وانتهى العمل الأول عند الزمن 10 (والثاني عند 20)، فإن F = 10/20 = 0.5. وحين ينتهي العملان في الوقت نفسه تقريبًا، يقترب F كثيرًا من 1. وهذا هو هدفنا في هذا السيناريو: المجدول العادل تمامًا يحقّق F = 1.</p>
 <p>ويرسم الشكل 9.2 متوسط العدالة مع تغيّر طول العملين (R) من 1 إلى 1000 على مدى ثلاثين تجربة (وتُولّد النتائج بالمحاكي المقدّم في نهاية الفصل). وكما ترى من الرسم، حين لا يكون طول العمل طويلًا جدًا، قد يكون متوسط العدالة منخفضًا جدًا. ولا يقترب مجدول القرعة من النتيجة العادلة المرجوّة إلا حين تعمل الأعمال عددًا معتبرًا من الشرائح الزمنية.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-lottery-2.png" alt="الشكل 9.2"></p>
-<p><strong>الشكل 9.2:</strong> دراسة العدالة في الجدولة بالقرعة</p>
+<span class="content-anchor" id="Fig9.2"></span><p id="fig-9-2"><strong>الشكل 9.2:</strong> دراسة العدالة في الجدولة بالقرعة</p>
 <h2 id="95-how-to-assign-tickets-كيف-نوزع-التذاكر"><bdi>9.5 How To Assign Tickets? </bdi>(كيف نوزّع التذاكر؟)</h2>
 <p>ثمة مشكلة لم نعالجها في الجدولة بالقرعة: كيف نوزّع التذاكر على الأعمال؟ وهذه مشكلة عسيرة، لأن سلوك النظام يعتمد اعتمادًا قويًا بالطبع على كيفية توزيع التذاكر. وإحدى المقاربات افتراض أن المستخدمين أعلم؛ وفي هذه الحالة يُمنح كل مستخدم عددًا من التذاكر، ويستطيع توزيعها على أي أعمال يشغّلها كما يريد. غير أن هذا الحل ليس حلًّا في الحقيقة: فهو لا يخبرك بما ينبغي فعله. ومن ثمّ تظلّ «مسألة توزيع التذاكر» مفتوحة، بمعلومية مجموعة من الأعمال.</p>
 <h2 id="96-stride-scheduling-الجدولة-بالخطوة"><bdi>9.6 Stride Scheduling </bdi>(الجدولة بالخطوة)</h2>
@@ -148,14 +148,14 @@ insert(queue, curr);        // return curr to queue
 </code></pre>
 <p>في مثالنا نبدأ بثلاث عمليات (A وB وC) بقيم خطوة 100 و200 و40، وجميع قيم المرور لديها صفر في البداية. ومن ثمّ يمكن أن تعمل أي عملية في البداية، لأن قيم مرورها متساوية الانخفاض. لنفترض أننا اخترنا A (اعتباطيًا؛ كان يمكن اختيار أي عملية ذات قيمة مرور منخفضة مساوية). فتعمل A؛ وعند انتهاء الشريحة الزمنية نحدّث قيمة مرورها إلى 100. ثم نشغّل B، فتُضبط قيمة مرورها عند 200. وأخيرًا نشغّل C، فتُزاد قيمة مرورها إلى 40. عند هذه النقطة تختار الخوارزمية أدنى قيمة مرور، وهي قيمة C، وتشغّلها، فتُحدّث قيمة مرورها إلى 80 (فخطوة C هي 40 كما تذكر). ثم ستعمل C مرة أخرى (فهي ما زالت أدنى قيمة مرور)، فترفع قيمة مرورها إلى 120. وستعمل A الآن، فتُحدّث قيمة مرورها إلى 200 (وهي الآن مساوية لقيمة B). ثم ستعمل C مرتين أخريين، فترفع قيمة مرورها إلى 160 ثم 200. وعند هذه النقطة تتساوى قيم المرور كلها مرة أخرى، وتتكرّر العملية إلى ما لا نهاية. ويتتبّع الشكل 9.3 سلوك المجدول عبر الزمن.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-lottery-3.png" alt="الشكل 9.3"></p>
-<p><strong>الشكل 9.3:</strong> الجدولة بالخطوة: تتبّع</p>
+<span class="content-anchor" id="Fig9.3"></span><p id="fig-9-3"><strong>الشكل 9.3:</strong> الجدولة بالخطوة: تتبّع</p>
 <p>وكما نرى من الشكل، عملت C خمس مرات، وA مرتين، وB مرة واحدة فقط، وذلك بتناسب تام مع قيم تذاكرها 250 و100 و50. فالجدولة بالقرعة تحقّق النسب احتماليًا مع مرور الوقت؛ أما الجدولة بالخطوة فتحقّقها بدقة في نهاية كل دورة الجدولة.</p>
 <p>فلعلك تتساءل الآن: على دقة الجدولة بالخطوة، لماذا نستعمل الجدولة بالقرعة إطلاقًا؟ حسنًا، للجدولة بالقرعة خاصية جميلة لا تملكها الجدولة بالخطوة: لا حالة كلية. تخيّل أن عملًا جديدًا يدخل في منتصف مثال الجدولة بالخطوة أعلاه؛ فماذا ينبغي أن تكون قيمة مروره؟ هل تُضبط عند صفر؟ إن كان الأمر كذلك، فسيحتكر المعالج. أما في الجدولة بالقرعة فلا حالة كلية لكل عملية؛ بل نضيف ببساطة عملية جديدة بما تملكه من تذاكر، ونحدّث المتغيّر الكلي الوحيد لتتبّع العدد الكلي للتذاكر، وننطلق من هناك. وبهذه الطريقة تجعل الجدولة بالقرعة إدماج العمليات الجديدة على نحو معقول أسهل بكثير.</p>
 <h2 id="97-the-linux-completely-fair-scheduler-cfs-المجدول-العادل-تماما-في-لينكس"><bdi>9.7 The Linux Completely Fair Scheduler (CFS) </bdi>(المجدول العادل تمامًا في لينكس)</h2>
 <p>على الرغم من هذه الأعمال المبكّرة في جدولة الحصة العادلة، فإن مقاربة لينكس واحدة (أقدم) تحقّق أهدافًا مشابهة بطريقة بديلة. فالمجدول المسمّى المجدول العادل تمامًا (CFS) [J09] ينفّذ الجدولة الحصة العادلة، لكنه يفعل ذلك بكفاءة عالية وقابلية توسّع.</p>
 <p>ولتحقيق أهداف كفاءته، يهدف CFS إلى إنفاق وقت قليل جدًا في اتخاذ قرارات الجدولة، بفضل تصميمه المتأصّل واستعماله الذكي لبنى بيانات ملائمة لـ <strong>job (المهمة)</strong>. وقد أظهرت دراسات حديثة أن كفاءة المجدول مهمة على نحو مفاجئ؛ ففي دراسة لمراكز بيانات جوجل، يبيّن Kanev وآخرون أن الجدولة تستهلك نحو 5% من زمن المعالج مركز البيانات الكلي حتى بعد تحسين عدواني [K+15]. ومن ثمّ فإن تقليل تلك الكلفة إلى أدنى حدّ ممكن هدف أساسي في معمارية المجدولات الحديثة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-lottery-4.png" alt="الشكل 9.4"></p>
-<p><strong>الشكل 9.4:</strong> مثال مبسّط على CFS</p>
+<span class="content-anchor" id="Fig9.4"></span><p id="fig-9-4"><strong>الشكل 9.4:</strong> مثال مبسّط على CFS</p>
 <h3 id="basic-operation-التشغيل-الأساسي"><bdi>Basic Operation </bdi>(التشغيل الأساسي)</h3>
 <p>بينما تقوم معظم المجدولات على مفهوم الشريحة الزمنية الثابتة، يعمل CFS على نحو مختلف قليلًا. فهدفه بسيط: أن يقسم المعالج بين جميع العمليات المتنافسة قسمة عادلة متساوية. ويحقّق ذلك بتقنية بسيطة قائمة على العدّ تُعرف بزمن التشغيل الافتراضي.</p>
 <p>وكلما عملت عملية، راكمت زمن التشغيل الافتراضي. وفي الحالة الأساسية، يزيد زمن التشغيل الافتراضي لكل عملية بالمعدّل نفسه، تناسبًا مع الزمن الفيزيائي (الحقيقي). وحين يحدث قرار الجدولة، يختار CFS العملية ذات أدنى زمن تشغيل افتراضي لتعمل تاليًا.</p>
@@ -196,7 +196,7 @@ insert(queue, curr);        // return curr to queue
 <p>ويعالج CFS ذلك بحفظ العمليات في شجرة حمراء-سوداء [B72]. والشجرة الحمراء-السوداء نوع من أنواع كثيرة من الأشجار المتوازنة؛ وخلافًا للشجرة الثنائية البسيطة (التي قد تتدهوّر إلى الأداء شبيه بالقائمة في أنماط إدراج أسوأ الحالات)، تبذل الأشجار المتوازنة عملًا إضافيًا للحفاظ على أعماق منخفضة، فتضمن بذلك أن تكون العمليات لوغاريتمية (لا خطية) في الزمن.</p>
 <p>ولا يحفظ CFS جميع العمليات في هذه البنية؛ بل لا يُحفظ فيها إلا العمليات العاملة (أو القابلة للعمل). فإذا نامت عملية (بأن انتظرت إكمال <strong>I/O (الإدخال/الإخراج)</strong>، أو وصول حزمة شبكة)، أُزيلت من الشجرة وتُتبع في مكان آخر.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-lottery-5.png" alt="الشكل 9.5"></p>
-<p><strong>الشكل 9.5:</strong> شجرة CFS الحمراء-السوداء</p>
+<span class="content-anchor" id="Fig9.5"></span><p id="fig-9-5"><strong>الشكل 9.5:</strong> شجرة CFS الحمراء-السوداء</p>
 <p>ولننظر إلى مثال لجعل هذا أوضح. افترض وجود عشر أعمال، ولها قيم زمن التشغيل الافتراضي الآتية: 1 و5 و9 و10 و14 و18 و17 و21 و22 و24. ولو حفظنا هذه الأعمال في قائمة مرتّبة، لأصبح إيجاد العمل التالي بسيطًا: ما عليك إلا إزالة العنصر الأول. لكن عند إعادة ذلك العمل إلى القائمة (بالترتيب)، علينا أن نمسح القائمة بحثًا عن الموضع الصحيح لإدراجه، وهي عملية من الرتبة O(n). وأي بحث غير كفؤ أيضًا، فهو يستغرق زمنًا خطيًا في المتوسط.</p>
 <p>وحفظ القيم نفسها في شجرة حمراء-سوداء يجعل معظم العمليات أكثر كفاءة، كما يُصوّر الشكل 9.5. فالعمليات مرتّبة في الشجرة حسب زمن التشغيل الافتراضي، ومعظم العمليات (كالإدراج والحذف) لوغاريتمية في الزمن، أي O(log n). وحين تكون n بالآلاف، تكون اللوغاريتمية أكثر كفاءة بشكل ملحوظ من الخطية.</p>
 <h3 id="dealing-with-io-and-sleeping-processes-التعامل-مع-الإدخالالإخراج-والعمليات-النائمة"><bdi>Dealing With I/O And Sleeping Processes </bdi>(التعامل مع الإدخال/الإخراج والعمليات النائمة)</h3>
@@ -287,7 +287,7 @@ insert(queue, curr);        // return curr to queue
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -295,8 +295,8 @@ insert(queue, curr);        // return curr to queue
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

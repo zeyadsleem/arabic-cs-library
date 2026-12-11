@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -119,7 +119,7 @@
 <p>البروتوكولات النصية المبنية على ASCII سهلة الفحص وسهلة الانطلاق. غير أنها ليست بالغة الكفاءة، وهي عادةً أصعب في التنفيذ على نحو صحيح: فالمسافات البيضاء الاختيارية، وتسلسلات الإنهاء المتفاوتة، وسائر peculiarities الغريبة تجعل من الصعب تمييز البروتوكول عن الحمولة، وتفضي إلى أخطاء في التحليل (parsing) وفي الأمان. وبالمقابل، فرغم أن البروتوكولات الثنائية قد تتطلب جهدًا أكبر في الانطلاق، فإنها تميل إلى أن تقود إلى تنفيذات أكثر أداءً ومتانة وقابلية للإثبات من حيث الصحة. ويستخدم HTTP/2 التأطير الثنائي. ونتيجة لذلك، ستحتاج إلى أداة تفهمه كي تفحص البروتوكول وتُصلح أخطاءه — مثل Wireshark أو ما يعادلها. وعلى أرض الواقع، فإن هذه المسألة أقلّ حدّة مما تبدو، إذ كنت ستضطر إلى استخدام الأدوات نفسها لفحص تدفقات TLS المشفَّرة — والتي تعتمد هي الأخرى على التأطير الثنائي (انظر «بروتوكول سجل TLS») — الحاملة لبيانات HTTP/1.x وHTTP/2.</p>
 <h2 id="streams-messages-and-frames-التدفقات-والرسائل-والإطارات"><bdi>Streams, Messages, and Frames </bdi>(التدفقات والرسائل والإطارات)</h2>
 <p>يغيّر إدخال آلية التأطير الثنائية الجديدة طريقة تبادل البيانات (الشكل 12-2) بين العميل والخادم. ولوصف هذه العملية، لنُلمّ أولًا بمصطلحات HTTP/2: التدفق (Stream) هو تدفق ثنائي الاتجاه للبايتات ضمن اتصال قائم، وقد يحمل رسالة واحدة أو أكثر. الرسالة (Message) هي تسلسل كامل من الإطارات يقابل رسالة طلب أو استجابة منطقية. الإطار (Frame) هو أصغر وحدة اتصال في HTTP/2، ويحتوي كل منها على ترويسة إطار تُعرّف على الأقل التدفق الذي ينتمي إليه الإطار.</p>
-<p><img src="/arabic-cs-library/images/hpbn/http2-8e6931bb40fc26c511ad15645e7b6113.svg.svg" alt=""> الشكل 12-2. تدفقات HTTP/2 ورسائلها وإطاراتها باختصار، يقسّم HTTP/2 اتصالات بروتوكول HTTP إلى تبادل لإطارات مرمَّزة ثنائيًا، تُرسَم بعدها إلى رسائل تنتمي إلى تدفق بعينه، وتُضاعَف جميعها ضمن اتصال TCP واحد. وهذه هي القاعدة التي تتيح جميع الميزات وتحسينات الأداء التي يوفرها بروتوكول HTTP/2.</p>
+<span class="content-anchor" id="Fig12.2"></span><p id="fig-12-2"><img src="/arabic-cs-library/images/hpbn/http2-8e6931bb40fc26c511ad15645e7b6113.svg.svg" alt=""> الشكل 12-2. تدفقات HTTP/2 ورسائلها وإطاراتها باختصار، يقسّم HTTP/2 اتصالات بروتوكول HTTP إلى تبادل لإطارات مرمَّزة ثنائيًا، تُرسَم بعدها إلى رسائل تنتمي إلى تدفق بعينه، وتُضاعَف جميعها ضمن اتصال TCP واحد. وهذه هي القاعدة التي تتيح جميع الميزات وتحسينات الأداء التي يوفرها بروتوكول HTTP/2.</p>
 <h2 id="request-and-response-multiplexing-مضاعفة-الطلبات-والاستجابات"><bdi>Request and Response Multiplexing </bdi>(مضاعفة الطلبات والاستجابات) <span class="content-anchor" id="request-and-response-multiplexing"></span></h2>
 <p>مع HTTP/1.x، إذا أراد العميل إجراء طلبات متوازية متعددة لتحسين الأداء، فيتعين حينئذٍ استخدام اتصالات TCP متعددة؛ انظر <a href="/arabic-cs-library/book/hpbn/http1x/index#%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-tcp-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9">استخدام اتصالات TCP متعددة</a>. وهذا السلوك نتيجة مباشرة لنموذج التسليم في HTTP/1.x، الذي يضمن إمكانية تسليم استجابة واحدة فقط في كل مرة (طابور الاستجابات) لكل اتصال. والأسوأ أن هذا يؤدي أيضًا إلى حجب رأس الطابور (head-of-line blocking) وإلى استخدام غير كفء للاتصال TCP الأساسي. تزيل طبقة التأطير الثنائية الجديدة في HTTP/2 هذه القيود، وتتيح مضاعفة الطلبات والاستجابات كاملةً، إذ تتيح للعميل والخادم تفكيك رسالة HTTP إلى إطارات مستقلة (<a href="#http2-multiplexing">الشكل 12-3</a>)، ثم تشابكها، ثم إعادة تجميعها في الطرف الآخر. <img src="/arabic-cs-library/images/hpbn/http2-47ba5b32e42cf5a06c3741d29ef9b94a.svg.svg" alt="" id="http2-multiplexing"> الشكل 12-3. مضاعفة الطلبات والاستجابات في HTTP/2 ضمن اتصال مشترك تلتقط اللقطة في الشكل 12-3 عدة تدفقات قيد التنفيذ داخل الاتصال نفسه: فالعميل يرسل إطار <code>DATA</code> (التدفق 5) إلى الخادم، بينما يرسل الخادم تسلسلًا من الإطارات المتشابكة إلى العميل من أجل التدفقات 1 و3. ونتيجة لذلك، هناك ثلاثة تدفقات متوازية قيد التنفيذ! وتُعدّ القدرة على تفكيك رسالة HTTP إلى إطارات مستقلة ثم تشابكها ثم إعادة تجميعها في الطرف الآخر أهم تحسين منفرد في HTTP/2. وفي الواقع، تُطلق هذه القدرة موجةً من الفوائد الأداءية في كامل منظومة تقنيات الويب، مما يتيح لنا:</p>
 <p>طبقة التأطير الثنائية الجديدة في HTTP/2 تحلّ مشكلة حجب رأس الطابور الموجودة في HTTP/1.x، وتُلغي الحاجة إلى اتصالات متعددة لتمكين المعالجة والتسليم المتوازيين للطلبات والاستجابات. ونتيجة لذلك، يجعل هذا تطبيقاتنا أسرع، وأبسط، وأقل كلفة في النشر.</p>
@@ -208,13 +208,13 @@ Upgrade: h2c
 <h3 id="analyzing-http2-frame-data-flow-تحليل-تدفق-بيانات-إطارات-http2"><bdi>Analyzing HTTP/2 Frame Data Flow </bdi>(تحليل تدفق بيانات إطارات HTTP/2)</h3>
 <p>وبفضل معرفتنا بأنواع الإطارات المختلفة، يمكننا الآن العودة إلى المخطط (الشكل 12-10) الذي صادفناه سابقًا في <a href="#request-and-response-multiplexing">مضاعفة الطلبات والاستجابات</a> وتحليل تبادل HTTP/2: <img src="/arabic-cs-library/images/hpbn/http2-47ba5b32e42cf5a06c3741d29ef9b94a.svg.svg" alt=""> الشكل 12-10. مضاعفة الطلبات والاستجابات في HTTP/2 ضمن اتصال مشترك</p>
 <p>التحليل أعلاه يقوم بطبيعة الحال على تمثيل مبسَّط لتبادل HTTP/2 حقيقي، لكنه يوضح مع ذلك الكثير من نقاط القوة والميزات في البروتوكول الجديد. وحتى هذه اللحظة، ينبغي أن تكون قد تسلّحت بالمعرفة الضرورية لتسجيل وتحليل تتبّع HTTP/2 من العالم الحقيقي — فجرّب ذلك!</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/http1x/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>HTTP/1.X: بروتوكول HTTP الأول</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hpbn/optimizing-application-delivery/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Optimizing Application Delivery (تحسين تسليم التطبيقات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/hpbn-http2--index.json"></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/hpbn/http1x/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>HTTP/1.X: بروتوكول HTTP الأول</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/hpbn/optimizing-application-delivery/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Optimizing Application Delivery (تحسين تسليم التطبيقات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -222,8 +222,8 @@ Upgrade: h2c
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

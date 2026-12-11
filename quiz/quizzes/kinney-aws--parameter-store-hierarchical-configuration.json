@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/parameter-store-hierarchical-configuration",
-  "title": "Parameter Store: التهيئة الهرمية",
+  "title": "Parameter Store: Hierarchical Configuration (Parameter Store: التهيئة الهرمية)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كم معاملًا يعيده `GetParametersByPath` في الاستدعاء الواحد؟",
       "options": [
-        "10 معاملات كحد أقصى",
-        "100 معامل",
         "1000 معامل",
+        "100 معامل",
+        "10 معاملات كحد أقصى",
         "بلا حد"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يقتصر `GetParametersByPath` على **10 معاملات في كل استدعاء**.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تطلب فك تشفير قيمة `SecureString`؟",
       "options": [
-        "تلقائيًا دائمًا",
-        "صراحةً عبر `--with-decryption`",
-        "بتغيير نوع المعامل",
-        "بإعادة كتابة القيمة"
+        "تلقائيًا دائمًا بلا علم",
+        "بإعادة كتابة القيمة في الملف",
+        "بتغيير نوع المعامل إلى String",
+        "صراحةً عبر `--with-decryption`"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«يجب أن تطلب فك التشفير صراحةً عبر العلم `--with-decryption` (CLI)»"
     }

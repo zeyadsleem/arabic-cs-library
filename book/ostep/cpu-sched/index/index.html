@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -123,13 +123,13 @@
 <p>ولـ FIFO خصائص إيجابية عدة: فهي واضحة البساطة، ومن ثمّ سهلة التنفيذ. وهي، وفق افتراضاتنا، تعمل على نحو جيد جدًا.</p>
 <p>ولنأخذ مثالًا سريعًا معًا. تخيّل ثلاث jobs تصل إلى النظام، هي A وB وC، في وقت واحد تقريبًا (زمن الوصول = 0). ولأن FIFO لا بدّ أن تقدّم بعض الـ jobs أولًا، لنفترض أنها وصلت كلها في الوقت نفسه، لكن A وصلت قبل B بشعرة، وB وصلت قبل C بشعرة. ولنفترض أيضًا أن كل job تعمل 10 ثوانٍ. فما متوسط الـ turnaround time لهذه الـ jobs؟</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-1.png" alt="الشكل 7.1"></p>
-<p><strong>الشكل 7.1:</strong> مثال بسيط على FIFO</p>
+<span class="content-anchor" id="Fig7.1"></span><p id="fig-7-1"><strong>الشكل 7.1:</strong> مثال بسيط على FIFO</p>
 <p>من الشكل 7.1 ترى أن A انتهت عند 10، وB عند 20، وC عند 30. ومن ثمّ فإن متوسط الـ turnaround time للـ jobs الثلاث هو ببساطة (10+20+30)/3 = 20. وحساب الـ turnaround time بهذه السهولة.</p>
 <p>لنخفّف الآن أحد افتراضاتنا. وبالتحديد، لنخفّف الافتراض الأول، فلم نعد نفترض أن كل job تعمل للمدة نفسها. فكيف تؤدّي FIFO الآن؟ وأي نوع من أحمال العمل يمكنك بناؤه ليجعل FIFO تؤدّي أداءً سيئًا؟</p>
 <p>(فكّر في ذلك قبل المتابعة … استمر في التفكير … أليس كذلك؟!)</p>
 <p>لعلّك اكتشفت ذلك الآن، لكن لنعمل مثالًا يبيّن كيف يمكن لـ jobs مختلفة الأطوال أن توقع FIFO في مشكلة. وبالتحديد، لنفترض مرة أخرى ثلاث jobs (A وB وC)، لكن A تعمل هذه المرّة 100 ثانية بينما تعمل B وC عشرًا لكل منهما.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-2.png" alt="الشكل 7.2"></p>
-<p><strong>الشكل 7.2:</strong> لماذا FIFO ليست بهذه الجودة</p>
+<span class="content-anchor" id="Fig7.2"></span><p id="fig-7-2"><strong>الشكل 7.2:</strong> لماذا FIFO ليست بهذه الجودة</p>
 <p>كما ترى في الشكل 7.2، تعمل الـ job A أولًا طوال المئة ثانية قبل أن تحصل B أو C على أي فرصة للعمل. ومن ثمّ فإن متوسط الـ turnaround time في النظام مرتفع: 110 ثانية مؤلمة ((100+110+120)/3 = 110).</p>
 <p>وتُعرف هذه المشكلة عمومًا بأثر الرتل [B+79]، حيث تصطفّ عدد من المستهلكين قصار الأمد نسبيًا لمورد ما خلف مستهلك ثقيل الوزن لذلك المورد. وقد يذكّرك هذا السيناريو الجدولي بـ <strong>queue (الطابور)</strong> واحد في متجر بقالة، وبما تشعر به حين ترى من أمامك يحمل ثلاث عربات مؤنٍ ودفتر شيكات جاهزًا؛ سيستغرق الأمر وقتًا<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>.</p>
 <p>فماذا نفعل؟ كيف نطوّر algorithm أفضل لمواجهة واقعنا الجديد: jobs تعمل لأزمنة مختلفة؟ فكّر أولًا، ثم تابع القراءة.</p>
@@ -140,7 +140,7 @@
 <h2 id="74-shortest-job-first-sjf-الأقصر-مهمة-أولا"><bdi>7.4 Shortest Job First (SJF) </bdi>(الأقصر مهمة أولًا)</h2>
 <p>يتبيّن أن مقاربة بسيطة جدًا تحلّ هذه المشكلة؛ بل هي فكرة مسروقة من بحوث العمليات [C54,PV56] وطُبّقت على جدولة الـ jobs في أنظمة الحاسوب. وهذا التخصص الجدولي الجديد يُعرف بـ«الأقصر job أولًا» (SJF)، والاسم سهل التذكّر لأنه يصف الـ <strong>policy (السياسة)</strong> وصفًا كاملًا تقريبًا: يشغّل أقصر job أولًا، ثم التالية في القِصَر، وهكذا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-3.png" alt="الشكل 7.3"></p>
-<p><strong>الشكل 7.3:</strong> مثال بسيط على SJF</p>
+<span class="content-anchor" id="Fig7.3"></span><p id="fig-7-3"><strong>الشكل 7.3:</strong> مثال بسيط على SJF</p>
 <p>لنأخذ مثالنا السابق لكن بـ policy SJF. يعرض الشكل 7.3 نتائج تشغيل A وB وC. ونرجو أن يوضّح المخطّط لماذا تؤدّي SJF أفضل بكثير من حيث متوسط الـ turnaround time. فبتشغيل B وC قبل A فقط، تخفّض SJF متوسط الـ turnaround time من 110 ثانية إلى 50 ((10+20+120)/3 = 50)، أي أكثر من ضعف التحسّن.</p>
 <blockquote>
 <p><strong>Aside: Preemptive Schedulers (استطراد: المجدولات الاستباقية)</strong></p>
@@ -151,13 +151,13 @@
 <p>(وقفة أخرى للتفكير … هل تفكّر؟ هيّا، يمكنك ذلك)</p>
 <p>هنا يمكننا توضيح المشكلة مرة أخرى بمثال. هذه المرّة، افترض أن A تصل عند الزمن 0 وتحتاج إلى العمل 100 ثانية، بينما تصل B وC عند الزمن 10 وتحتاج كل منهما إلى العمل 10 ثوانٍ. وبـ SJF الصرفة، سنحصل على الجدول الذي نراه في الشكل 7.4.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-4.png" alt="الشكل 7.4"></p>
-<p><strong>الشكل 7.4:</strong> SJF مع وصول B وC متأخرتين</p>
+<span class="content-anchor" id="Fig7.4"></span><p id="fig-7-4"><strong>الشكل 7.4:</strong> SJF مع وصول B وC متأخرتين</p>
 <p>كما ترى في الشكل، فرغم أن B وC وصلتا بعد A بقليل، فإنهما مضطرّتان إلى الانتظار حتى تنتهي A، ومن ثمّ تعانيان مشكلة الرتل نفسها. ومتوسط الـ turnaround time لهذه الـ jobs الثلاث 103.33 ثانية ((100+(110−10)+(120−10))/3). فماذا يمكن للـ scheduler أن يفعل؟</p>
 <h2 id="75-shortest-time-to-completion-first-stcf-الأقصر-حتى-الإكمال-أولا"><bdi>7.5 Shortest Time-to-Completion First (STCF) </bdi>(الأقصر حتى الإكمال أولًا)</h2>
 <p>لمعالجة هذا الشأن، نحتاج إلى تخفيف الافتراض الثالث (أن الـ jobs يجب أن تعمل حتى تنتهي)، فلنفعل ذلك. ونحتاج أيضًا إلى بعض الأدوات داخل الـ scheduler نفسه. وكما خمّنت على الأرجح، فبفضل مناقشتنا السابقة لـ <strong>interrupts (المقاطعات)</strong> الـ <strong>timer (المؤقّت)</strong> و context switch، يستطيع الـ scheduler أن يفعل شيئًا آخر بالتأكيد حين تصل B وC: أن يستبق الـ job A ويقرّر تشغيل job أخرى، وربما متابعة A لاحقًا. أما SJF بتعريفنا فهي scheduler غير استباقي، ومن ثمّ تعاني المشكلات الموصوفة أعلاه.</p>
 <p>لحسن الحظ، ثمة scheduler يفعل ذلك بالضبط: يضيف الاستباق إلى SJF، ويُعرف بـ«الأقصر حتى الإكمال أولًا» (STCF) أو «الأقصر job أولًا الاستباقي» (PSJF) [CK68]. فكلما دخلت job جديدة إلى النظام، يحدّد scheduler STCF أي الـ jobs المتبقية (بما فيها الـ job الجديدة) لديها أقلّ وقت متبقٍّ، ويجدولها. وهكذا، في مثالنا، يستبق STCF الـ job A ويشغّل B وC حتى تنتهيا؛ وحين تفرغان فقط يُجدول الوقت المتبقي لـ A. ويعرض الشكل 7.5 مثالًا على ذلك.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-5.png" alt="الشكل 7.5"></p>
-<p><strong>الشكل 7.5:</strong> مثال بسيط على STCF</p>
+<span class="content-anchor" id="Fig7.5"></span><p id="fig-7-5"><strong>الشكل 7.5:</strong> مثال بسيط على STCF</p>
 <p>والنتيجة متوسط زمن استدارة محسّن كثيرًا: 50 ثانية (((120−0)+(20−10)+(30−10))/3). وكما كان من قبل، فوفق افتراضاتنا الجديدة، STCF مثلى بالبرهان؛ وبما أن SJF مثلى إذا وصلت جميع الـ jobs في الوقت نفسه، فسيصير بوسعك على الأرجح أن ترى الحدس الكامن وراء أمثلية STCF.</p>
 <h2 id="76-a-new-metric-response-time-مقياس-جديد-زمن-الاستجابة"><bdi>7.6 A New Metric: Response Time </bdi>(مقياس جديد: زمن الاستجابة)</h2>
 <p>إذن، لو عرفنا أطوال الـ jobs، وعرفنا أن الـ jobs تستعمل الـ CPU فحسب، وكان مقياسنا الوحيد الـ turnaround time، لكانت سياسة STCF رائعة. بل إن هذه الأنواع من خوارزميات الـ <strong>scheduling (الجدولة)</strong> كانت منطقية في عدد من أنظمة الحوسبة بالدفعات المبكّرة. لكن ظهور الآلات المشتركة زمنيًا غيّر كل ذلك. فصار المستخدمون يجلسون أمام طرفية ويطالبون النظام بـ performance تفاعلي أيضًا. وهكذا وُلد metric جديد: الـ <strong>response time (زمن الاستجابة)</strong>.</p>
@@ -176,9 +176,9 @@
 <p>تُستعمل تقنية الـ <strong>amortization (الإطفاء)</strong> العامة عادةً في الأنظمة حين تكون لبعض الـ processes كلفة ثابتة. فبتحمّل تلك الكلفة على نحو أقلّ تواترًا (أي بإجراء الـ process مرات أقلّ)، تنخفض الكلفة الكلية على النظام. فمثلًا، إن ضُبطت الشريحة الزمنية على 10 ميلي ثانية وكانت كلفة context switch 1 ميلي ثانية، فالزمن المستغرق في context switch نحو 10% ومن ثمّ مهدور. وإن أردنا إطفاء هذه الكلفة، يمكننا زيادة الشريحة الزمنية، إلى 100 ميلي ثانية مثلًا. وفي هذه الحالة، يُستغرق أقلّ من 1% في context switch، ومن ثمّ تكون كلفة التقسيم الزمني قد أُطفئت.</p>
 </blockquote>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-6.png" alt="الشكل 7.6"></p>
-<p><strong>الشكل 7.6:</strong> SJF مرة أخرى (سيئة لـ response time)</p>
+<span class="content-anchor" id="Fig7.6"></span><p id="fig-7-6"><strong>الشكل 7.6:</strong> SJF مرة أخرى (سيئة لـ response time)</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-7.png" alt="الشكل 7.7"></p>
-<p><strong>الشكل 7.7:</strong> الجولة المستديرة (جيدة لـ response time)</p>
+<span class="content-anchor" id="Fig7.7"></span><p id="fig-7-7"><strong>الشكل 7.7:</strong> الجولة المستديرة (جيدة لـ response time)</p>
 <p>ومتوسط الـ response time لـ RR هو: (0+1+2)/3 = 1؛ أما لـ SJF فمتوسط الـ response time هو: (0+5+10)/3 = 5.</p>
 <p>وكما ترى، فطول الشريحة الزمنية حاسم لـ RR. فكلما قصر، كان الـ performance RR أفضل وفق metric الـ response time. غير أن جعل الشريحة الزمنية قصيرة جدًا مشكل: فستسيطر كلفة context switch فجأة على الـ performance الكلي. ومن ثمّ فإن تحديد طول الشريحة الزمنية يمثّل موازنة لمصمّم النظام، فيجعلها طويلة بما يكفي لـ amortization كلفة التبديل دون أن يجعلها طويلة إلى حدّ يصير النظام معه غير متفاعل.</p>
 <p>ولاحظ أن كلفة context switch لا تنشأ من أفعال الـ operating system وحدها، أي من حفظ عدد من الـ <strong>registers (السجلات)</strong> واستعادتها. فحين تعمل الـ <strong>programs (البرامج)</strong>، تبني قدرًا كبيرًا من الحالة في مخابئ الـ CPU وTLB ومتوقّعات التفرّع وغيرها من الـ <strong>hardware (العتاد)</strong> الشريحة. والانتقال إلى job أخرى يتسبّب في إفراغ هذه الحالة وجلب حالة جديدة تتعلّق بالـ job العاملة حاليًا، وقد تفرض كلفة أداء ملحوظة [MB91].</p>
@@ -196,11 +196,11 @@
 <p>وعلى الـ scheduler أن يتّخذ قرارًا أيضًا عند اكتمال الإدخال/الإخراج. فحين يحدث ذلك، تُرفع interrupt، فيعمل الـ operating system وينقل الـ process التي أجرت الإدخال/الإخراج من المحجوبة إلى الحالة الجاهزة. بل قد يقرّر تشغيل الـ job في تلك اللحظة. فكيف ينبغي لـ operating system أن يعامل كل job؟</p>
 <p>ولفهم هذا الشأن على نحو أفضل، لنفترض أن لدينا مهمتين، A وB، تحتاج كل منهما إلى 50 ميلي ثانية من وقت الـ CPU. غير أن ثمّة فرقًا واضحًا واحدًا: A تعمل 10 ميلي ثانية ثم تجري طلب I/O (افترض هنا أن كل I/O يستغرق 10 ميلي ثانية)، بينما B تستعمل الـ CPU 50 ميلي ثانية ببساطة ولا تجري إدخالًا/إخراجًا. ويشغّل الـ scheduler A أولًا، ثم B بعدها (الشكل 7.8).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-8.png" alt="الشكل 7.8"></p>
-<p><strong>الشكل 7.8:</strong> الـ utilization رديء للـ <strong>resources (الموارد)</strong></p>
+<span class="content-anchor" id="Fig7.8"></span><p id="fig-7-8"><strong>الشكل 7.8:</strong> الـ utilization رديء للـ <strong>resources (الموارد)</strong></p>
 <p>افترض أننا نحاول بناء scheduler STCF. فكيف ينبغي لهذا الـ scheduler أن يحسب أن A مقسّمة إلى خمس jobs فرعية كل منها 10 ميلي ثانية، بينما B مجرّد طلب واحد على الـ CPU مقداره 50 ميلي ثانية؟ فمن الواضح أن تشغيل job ثم الأخرى ببساطة، دون النظر في كيفية مراعاة الإدخال/الإخراج، قليل المعنى.</p>
 <p>والمقاربة الشائعة أن تُعامل كل job فرعية من A مقدارها 10 ميلي ثانية معاملة job مستقلة. وهكذا، حين يبدأ النظام، يكون خياره بين الـ scheduling A مقدارها 10 أو B مقدارها 50. وبـ STCF يكون الخيار واضحًا: اختر الأقصر، وهي A في هذه الحالة. ثم حين تكتمل الـ job الفرعية الأولى من A، لا تبقى إلا B فتبدأ العمل. ثم تُقدَّم job فرعية جديدة من A، فتستبق B وتعمل 10 ميلي ثانية. ويتيح ذلك الـ overlap، فيستعمل الـ CPU الـ process بينما تنتظر أخرى اكتمال إدخالها/إخراجها؛ ومن ثمّ يُستغل النظام على نحو أفضل (انظر الشكل 7.9).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-cpu-sched-9.png" alt="الشكل 7.9"></p>
-<p><strong>الشكل 7.9:</strong> الـ overlap يتيح utilization أفضل للـ resources</p>
+<span class="content-anchor" id="Fig7.9"></span><p id="fig-7-9"><strong>الشكل 7.9:</strong> الـ overlap يتيح utilization أفضل للـ resources</p>
 <p>وهكذا نرى كيف يمكن للـ scheduler أن يدمج الإدخال/الإخراج. فبمعاملة كل اندفاعة CPU معاملة job، يضمن الـ scheduler أن تعمل الـ processes «التفاعلية» على نحو متكرّر. وبينما تجري هذه الـ jobs التفاعلية إدخالها/إخراجها، تعمل jobs أخرى مكثّفة على الـ CPU، فيُستغل الـ CPU على نحو أفضل.</p>
 <h2 id="79-no-more-oracle-لا-عراف-بعد-الآن"><bdi>7.9 No More Oracle </bdi>(لا عرّاف بعد الآن)</h2>
 <p>إذ صارت لدينا مقاربة أساسية للإدخال/الإخراج، وصلنا إلى افتراضنا الأخير: أن الـ scheduler يعرف طول كل job. وكما قلنا سابقًا، هذا على الأرجح أسوأ افتراض يمكن أن نضعه. ففي نظام تشغيل عام الأغراض (كالأنظمة التي تهمّنا)، يعرف الـ operating system عادةً القليل جدًا عن طول كل job. فكيف نبني مقاربة تتصرّف كـ SJF/STCF دون هذه المعرفة المسبقة؟ وفضلًا عن ذلك، كيف ندمج بعض الأفكار التي رأيناها مع scheduler RR بحيث يصير الـ response time جيدًا أيضًا؟</p>
@@ -279,7 +279,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -287,8 +287,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

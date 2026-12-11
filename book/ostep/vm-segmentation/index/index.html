@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -90,14 +90,14 @@
 <h2 id="161-segmentation-generalized-basebounds-التقطيع-قاعدةحدود-معممة"><bdi>16.1 Segmentation: Generalized Base/Bounds </bdi>(التقطيع: قاعدة/حدود معمّمة)</h2>
 <p>لحلّ هذه المشكلة وُلدت فكرة تُسمّى التقطيع. وهي فكرة قديمة جدًا، تعود على الأقل إلى أوائل ستينيات القرن الماضي [H61, G62]. والفكرة بسيطة: بدل أن يكون لدينا زوج واحد من القاعدة والحدود في وحدة إدارة الـ memory، لمَ لا يكون لدينا زوج قاعدة وحدود لكل مقطع منطقي من الـ address space؟ والمقطع ليس إلا جزءًا متصلًا من الـ address space بطول معيّن، وفي فضاء عناويننا القياسي لدينا ثلاثة مقاطع مختلفة منطقيًا: الـ <strong>code (الشيفرة)</strong>، والـ stack، والـ heap. وما يتيحه التقطيع للـ operating system هو وضع كل واحد من تلك المقاطع في موضع مختلف من الـ memory المادية، ومن ثم تجنّب ملء الـ memory المادية بفضاء عناوين افتراضي غير مستخدم.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-1.png" alt="الشكل 16.1"></p>
-<p><strong>الشكل 16.1:</strong> الـ address space (مرة أخرى)</p>
+<span class="content-anchor" id="Fig16.1"></span><p id="fig-16-1"><strong>الشكل 16.1:</strong> الـ address space (مرة أخرى)</p>
 <p>لننظر إلى مثال. افترض أننا نريد وضع الـ address space من الشكل 16.1 في الـ memory المادية. وبزوج قاعدة وحدود لكل مقطع، نستطيع أن نضع كل مقطع مستقلًا في الـ memory المادية. فانظر مثلًا إلى الشكل 16.2 (الصفحة 3)؛ ترى فيه الـ memory المادية بحجم 64 ك.ب تضمّ تلك المقاطع الثلاثة (و16 ك.ب محجوزة للـ operating system).</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-2.png" alt="الشكل 16.2"></p>
-<p><strong>الشكل 16.2:</strong> وضع المقاطع في الـ memory المادية</p>
+<span class="content-anchor" id="Fig16.2"></span><p id="fig-16-2"><strong>الشكل 16.2:</strong> وضع المقاطع في الـ memory المادية</p>
 <p>وكما ترى في الرسم، لا تُخصَّص مساحة في الـ memory المادية إلا للـ memory المستخدمة، ومن ثم يمكن استيعاب فضاءات عناوين كبيرة فيها كميات ضخمة من العناوين غير المستخدمة (ونسمّيها أحيانًا فضاءات عناوين متناثرة).</p>
 <p>والبنية العتادية اللازمة في وحدة إدارة الـ memory لدعم التقطيع هي بالضبط ما تتوقّعه: في هذه الحالة مجموعة من ثلاثة أزواج من الـ <strong>registers (السجلات)</strong> القاعدة والحدود. ويعرض الشكل 16.3 أدناه قيم الـ registers للمثال السابق؛ وكل سجل حدود يحمل حجم مقطع.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-3.png" alt="الشكل 16.3"></p>
-<p><strong>الشكل 16.3:</strong> قيم سجلات المقاطع</p>
+<span class="content-anchor" id="Fig16.3"></span><p id="fig-16-3"><strong>الشكل 16.3:</strong> قيم سجلات المقاطع</p>
 <p>ترى من الشكل أن مقطع الـ code موضوع عند العنوان المادي 32 ك.ب وحجمه 2 ك.ب، وأن مقطع الكومة موضوع عند 34 ك.ب وحجمه 3 ك.ب. وسجل الحجم هنا هو بالضبط سجل الحدود الذي قدّمناه سابقًا؛ فهو يخبر الـ <strong>hardware (العتاد)</strong> بعدد البايتات الصحيحة في هذا المقطع بالضبط (وبذلك يمكّن الـ hardware من تحديد متى قام الـ program بوصول غير قانوني خارج تلك الحدود).</p>
 <p>لنُجرِ ترجمة كمثال، باستخدام الـ address space في الشكل 16.1. افترض أن إشارة وُجّهت إلى العنوان الافتراضي 100 (وهو في مقطع الـ code، كما ترى بصريًا في الشكل 16.1، الصفحة 2). وحين تقع الإشارة (في جلب تعليمة مثلًا)، يضيف الـ hardware قيمة القاعدة إلى الإزاحة داخل هذا المقطع (100 في هذه الحالة) للوصول إلى العنوان المادي المطلوب: 100 + 32 ك.ب، أو 32868. ثم يتحقق من أن العنوان داخل الحدود (100 أقل من 2 ك.ب)، فيجد أنه كذلك، ويصدر الإشارة إلى العنوان المادي 32868.</p>
 <blockquote>
@@ -138,7 +138,7 @@ Segment                      Offset
 <p>حتى الآن أهملنا مكوّنًا مهمًا من مكوّنات الـ address space: الـ stack. لقد نُقل الـ stack إلى العنوان المادي 28 ك.ب في الرسم أعلاه، لكن بفارق حرج واحد: إنه ينمو بالعكس (أي نحو العناوين الأدنى). ففي الـ memory المادية «يبدأ» عند 28 ك.ب<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> وينمو عائدًا إلى 26 ك.ب، وهو ما يقابل العنوانين الافتراضيين 16 ك.ب و14 ك.ب؛ ومن ثم يجب أن تسير الترجمة على نحو مختلف.</p>
 <p>أول ما نحتاجه هو دعم عتادي إضافي صغير. فبدلًا من قيم القاعدة والحدود فقط، يحتاج الـ hardware أيضًا إلى معرفة الاتجاه الذي ينمو فيه المقطع (بتّة، مثلًا، تُضبط على 1 حين ينمو المقطع في الاتجاه الموجب، وعلى 0 حين ينمو في السالب). ورؤيتنا المحدّثة لما يتتبّعه الـ hardware تُرى في الشكل 16.4:</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-4.png" alt="الشكل 16.4"></p>
-<p><strong>الشكل 16.4:</strong> قيم سجلات المقاطع (مع دعم النمو السالب)</p>
+<span class="content-anchor" id="Fig16.4"></span><p id="fig-16-4"><strong>الشكل 16.4:</strong> قيم سجلات المقاطع (مع دعم النمو السالب)</p>
 <p>وبعد أن صار الـ hardware يفهم أن المقاطع يمكن أن تنمو في الاتجاه السالب، عليه الآن أن يترجم مثل هذه العناوين الافتراضية على نحو مختلف قليلًا. ولنأخذ عنوان الـ stack افتراضيًا كمثال ونترجمه لنفهم الـ process.</p>
 <p>في هذا المثال، افترض أننا نريد الوصول إلى العنوان الافتراضي 15 ك.ب، وهو ما ينبغي أن يُقابل العنوان المادي 27 ك.ب. وعنواننا الافتراضي، في صورته الثنائية، يُرى هكذا: 11 1100 0000 0000 (ست عشري 0x3C00). يستخدم الـ hardware البتّين العليين (11) لتعيين المقطع، لكن تبقى لدينا إزاحة مقدارها 3 ك.ب. وللحصول على الإزاحة السالبة الصحيحة، علينا أن نطرح الحجم الأقصى للمقطع من 3 ك.ب: في هذا المثال يمكن أن يكون المقطع 4 ك.ب، ومن ثم فالإزاحة السالبة الصحيحة هي 3 ك.ب ناقص 4 ك.ب، أي -1 ك.ب. ونضيف ببساطة الإزاحة السالبة (-1 ك.ب) إلى القاعدة (28 ك.ب) لنصل إلى العنوان المادي الصحيح: 27 ك.ب. ويمكن حساب فحص الحدود بالتأكّد من أن القيمة المطلقة للإزاحة السالبة أقل من حجم المقطع الحالي أو تساويه (2 ك.ب في هذه الحالة).</p>
 <h2 id="164-support-for-sharing-دعم-المشاركة"><bdi>16.4 Support for Sharing </bdi>(دعم المشاركة)</h2>
@@ -146,13 +146,13 @@ Segment                      Offset
 <p>وللدعم المشاركة نحتاج إلى دعم إضافي قليل من الـ hardware، في صورة بتات حماية. فالدعم الأساسي يضيف بضع بتات لكل مقطع، تشير إلى ما إذا كان الـ program يستطيع أن يقرأ مقطعًا أو يكتب فيه، أو أن ينفّذ شيفرة تقع داخل المقطع. فبضبط مقطع الـ code على القراءة فقط، يمكن مشاركة الـ code نفسها بين processes متعددة دون خوف على العزل؛ فبينما ما تزال كل process تظنّ أنها تنفذ إلى ذاكرتها الخاصة، يشارك اللـ operating system الـ memory سرًا على نحو لا تستطيع الـ process تعديله، ومن ثم تُحفظ الوهم.</p>
 <p>وثمّة مثال على المعلومات الإضافية التي يتتبّعها الـ hardware (و operating system) في الشكل 16.5. وكما ترى، مقطع الـ code مضبوط على القراءة والتنفيذ، ومن ثم يمكن أن يُخطَّط المقطع المادي نفسه في الـ memory في فضاءات عناوين افتراضية متعددة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-5.png" alt="الشكل 16.5"></p>
-<p><strong>الشكل 16.5:</strong> قيم سجلات المقاطع (مع الحماية)</p>
+<span class="content-anchor" id="Fig16.5"></span><p id="fig-16-5"><strong>الشكل 16.5:</strong> قيم سجلات المقاطع (مع الحماية)</p>
 <p>وببتات الحماية، ستتغيّر أيضًا الـ <strong>algorithm (الخوارزمية)</strong> العتادية الموصوفة سابقًا. فإضافة إلى التحقق من أن عنوانًا افتراضيًا داخل الحدود، على الـ hardware أن يتحقق أيضًا من أن وصولًا معيّنًا مسموح. فإن حاولت إحدى processes الـ user أن تكتب في مقطع للقراءة فقط، أو أن تنفّذ من مقطع غير قابل للتنفيذ، فعلى الـ hardware أن يرفع <strong>exception (الاستثناء)</strong>، ويتيح بذلك للـ operating system أن يتعامل مع الـ process المخالفة.</p>
 <h2 id="165-fine-grained-vs-coarse-grained-segmentation-التقطيع-الناعم-مقابل-الخشن"><bdi>16.5 Fine-grained vs. Coarse-grained Segmentation </bdi>(التقطيع الناعم مقابل الخشن)</h2>
 <p>ركّزت معظم أمثلتنا حتى الآن على أنظمة ليس فيها إلا بضعة مقاطع (أي الـ code والـ stack والـ heap)؛ ويمكن أن نعدّ هذا التقطيع خشنًا، لأنه يجزّئ الـ address space إلى قطع كبيرة خشنة نسبيًا. لكن بعض الأنظمة المبكرة (مثل Multics [CV65, DD68]) كانت أكثر مرونة وأتاحت أن يتكوّن الـ address space من عدد كبير من المقاطع الأصغر، ويُسمّى ذلك التقطيع الناعم.</p>
 <p>ودعم مقاطع كثيرة يتطلب دعمًا عتاديًا أبعد من ذلك، بجدول مقاطع من نوع ما مخزّن في الـ memory. وعادةً تدعم جداول المقاطع هذه إنشاء عدد هائل من المقاطع، فتمكّن النظام من استخدام المقاطع بطرائق أكثر مرونة مما ناقشناه حتى الآن. فمثلًا، كانت الآلات المبكرة كـ Burroughs B5000 تدعم آلاف المقاطع، وتتوقع من المترجم أن يجزّئ الـ code والبيانات إلى مقاطع منفصلة يدعمها اللـ operating system والـ hardware بعد ذلك [RK68]. وكان التفكير آنذاك أن اللـ operating system، بوجود مقاطع ناعمة، يستطيع أن يعرف على نحو أفضل أي المقاطع مستخدمة وأيها ليس، فيستفيد من الـ memory الرئيسية على نحو أنجع.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-segmentation-6.png" alt="الشكل 16.6"></p>
-<p><strong>الشكل 16.6:</strong> الـ memory غير المدموجة والمدموجة</p>
+<span class="content-anchor" id="Fig16.6"></span><p id="fig-16-6"><strong>الشكل 16.6:</strong> الـ memory غير المدموجة والمدموجة</p>
 <h2 id="166-os-support-دعم-نظام-التشغيل"><bdi>16.6 OS Support </bdi>(دعم نظام التشغيل)</h2>
 <p>ينبغي أن تكون لديك الآن فكرة أساسية عن كيفية عمل التقطيع. تُنقل قطع من الـ address space إلى الـ memory المادية أثناء عمل النظام، ومن ثم يتحقق توفير هائل في الـ memory المادية مقارنةً بمقاربتنا الأبسط التي فيها زوج قاعدة/حدود واحد لـ address space كله. وتحديدًا، لا حاجة إلى تخصيص كل المساحة غير المستخدمة بين الـ stack والـ heap في الـ memory المادية، ما يتيح لنا أن نضمّ فضاءات عناوين أكثر في الـ memory المادية، وأن ندعم فضاء عناوين افتراضيًا كبيرًا ومتناثرًا لكل process.</p>
 <p>لكن التقطيع يثير عددًا من المسائل الجديدة للـ operating system. الأولى قديمة: ماذا ينبغي أن يفعل اللـ operating system عند <strong>context switch (تبديل السياق)</strong>؟ ينبغي أن يكون تخمينك جيدًا الآن: لا بد من حفظ سجلات المقاطع واستعادتها. فمن الواضح أن لكل process فضاء عناوين افتراضيًا خاصًا بها، وعلى اللـ operating system أن يحرص على إعداد هذه الـ registers إعدادًا صحيحًا قبل أن يتيح للـ process أن تعمل مرة أخرى.</p>
@@ -253,7 +253,7 @@ Segment                      Offset
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -261,8 +261,8 @@ Segment                      Offset
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

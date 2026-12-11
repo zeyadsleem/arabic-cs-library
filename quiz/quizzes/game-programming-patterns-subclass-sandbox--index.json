@@ -1,0 +1,71 @@
+{
+  "id": "game-programming-patterns/subclass-sandbox/index",
+  "title": "Intent (صندوق الصنف الفرعي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/game-programming-patterns/subclass-sandbox/index//intent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نيّة نمط صندوق الصنف الفرعي؟",
+      "options": [
+        "توليد أصناف فرعية تلقائيًّا من البيانات",
+        "تعريف السلوك بعمليات الأساس",
+        "توزيع الأصناف الفرعية على عدّة ملفات",
+        "منع الأصناف الفرعية من الوصول إلى الصنف الأساس"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عمليات من الأساس: «عرّف السلوك في صنف فرعي باستخدام مجموعة عمليات توفّرها صنفه الأساس»"
+    },
+    {
+      "id": "/book/game-programming-patterns/subclass-sandbox/index//many-subclasses",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني كثرة الأصناف الفرعية عادةً؟",
+      "options": [
+        "أن نهجًا بالبيانات أفضل",
+        "أن الأصناف الفرعية ستُحذف قريبًا",
+        "أن الشيفرة صارت أسرع في التنفيذ",
+        "أن الصنف الأساس لم يُعرَّف جيدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "بيانات لا شيفرة: «فذلك يعني غالباً أن نهجاً قائماً على البيانات سيكون أفضل»"
+    },
+    {
+      "id": "/book/game-programming-patterns/subclass-sandbox/index//helping-patterns",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي أنماط تساعد بدل كثرة الأصناف الفرعية؟",
+      "options": [
+        "المخزن المزدوج وعلامة الوسخ",
+        "المفرد والمراقب وطابور الأحداث",
+        "حلقة اللعبة ودالة التحديث",
+        "كائن النوع وشيفرة البايت"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "ثلاثة أنماط: «وأنماط مثل كائن النوع (Type Object)، وشيفرة البايت (Bytecode)، والمُفسِّر (Interpreter) يمكنها جميعها أن تساعد»"
+    },
+    {
+      "id": "/book/game-programming-patterns/subclass-sandbox/index//duplication",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يحدث إذا كتب الفريق أصناف القوى بحرّية؟",
+      "options": [
+        "تظهر شيفرة مكرّرة وفيرة",
+        "تصبح الأصناف أسرع في الترجمة",
+        "تختفي الحاجة إلى الصنف الأساس",
+        "يقلّ عدد الأصناف المطلوبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تكرار: «ستكون هناك شيفرة مكرّرة وفيرة»"
+    }
+  ]
+}

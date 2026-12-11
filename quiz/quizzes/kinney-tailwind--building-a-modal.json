@@ -1,6 +1,6 @@
 {
   "id": "kinney/tailwind/building-a-modal",
-  "title": "بناء نافذة منبثقة",
+  "title": "Modal (بناء نافذة منبثقة)",
   "version": 1,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "options": [
         "`<div>`",
         "`<dialog>` دلالي",
-        "`<section>`",
-        "`<aside>`"
+        "`<aside>`",
+        "`<section>`"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يختلف بين المتصفحات؟",
       "options": [
-        "دعم JavaScript",
         "دعم CSS",
-        "مظهر الحوار الأصلي",
-        "بنية HTML"
+        "بنية HTML",
+        "دعم JavaScript",
+        "مظهر الحوار الأصلي"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«ويختلف مظهر الحوار الأصلي اختلافًا كبيرًا بين المتصفحات.»"
     }

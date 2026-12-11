@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -98,7 +98,7 @@
 <p>وحجم مساحة التبديل مهم، لأنه يحدّد في نهاية المطاف أقصى عدد من صفحات الذاكرة يمكن أن يستخدمها النظام في وقت معين. ولنفترض للتبسيط أنها كبيرة جدًا في الوقت الحالي.</p>
 <p>في المثال الصغير (الشكل 21.1)، ترى مثالًا مصغّرًا لذاكرة مادية من أربع صفحات ومساحة تبديل من ثماني صفحات. في المثال، تتشارك ثلاث عمليات (العملية 0 والعملية 1 والعملية 2) الذاكرة المادية على نحو نشط؛ غير أن كل واحدة من الثلاث لا يملك في الذاكرة إلا بعض صفحاته الصالحة، والبقية تقع في مساحة التبديل على القرص. أما العملية الرابعة (العملية 3) فقد بُدّلت كل صفحاتها إلى القرص، ولذلك فهي بوضوح ليست قيد التشغيل حاليًا. وتبقى كتلة واحدة من مساحة التبديل حرًّا. وحتى من هذا المثال الصغير، آمل أن ترى كيف تتيح مساحة التبديل للنظام أن يتظاهر بأن الذاكرة أكبر مما هي عليه فعليًا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-beyondphys-1.png" alt="الشكل 21.1"></p>
-<p><strong>الشكل 21.1:</strong> الذاكرة المادية ومساحة التبديل</p>
+<span class="content-anchor" id="Fig21.1"></span><p id="fig-21-1"><strong>الشكل 21.1:</strong> الذاكرة المادية ومساحة التبديل</p>
 <p>يجدر بنا أن نلاحظ أن مساحة التبديل ليست المكان الوحيد على القرص لحركة التبديل. فمثلًا، افترض أنك تشغّل ملفًا برمجيًا تنفيذيًا (مثل <code>ls</code>، أو برنامجك الرئيسي المترجم). إن صفحات الشيفرة من هذا الملف توجد في البداية على القرص، وحين يعمل البرنامج تُحمَّل صفحاته في الذاكرة (إما دفعة واحدة عند بدء تنفيذ البرنامج، أو، كما في الأنظمة الحديثة، صفحة واحدة في كل مرة عند الحاجة). غير أنه إن احتاج النظام إلى إخلاء مساحة في الذاكرة المادية لأغراض أخرى، فيمكنه أن يعيد استخدام مساحة الذاكرة هذه لصفحات الشيفرة بأمان، عالمًا أنه يستطيع لاحقًا إعادتها إلى الذاكرة مرة أخرى من الملف التنفيذي الموجود على القرص في الـ <strong>file system (نظام الملفات)</strong>.</p>
 <h2 id="212-the-present-bit-بت-الحضور"><bdi>21.2 The Present Bit </bdi>(بت الحضور)</h2>
 <p>بعد أن صارت لدينا بعض المساحة على القرص، علينا أن نضيف آليات أعلى في النظام لدعم تبديل الصفحات من القرص وإليه. ولنفترض للتبسيط أن لدينا نظامًا بمخزن ترجمة مؤقت (TLB) يُدار بالـ <strong>hardware (العتاد)</strong>.</p>
@@ -126,12 +126,12 @@
 <p>قد تلاحظ في العملية الموصوفة أعلاه أننا افترضنا توفّر الذاكرة حرة وفيرة لجلب صفحة من مساحة التبديل إليها. وهذا بالطبع قد لا يكون صحيحًا؛ فقد تكون الذاكرة ممتلئة (أو قريبة من ذلك). ولذلك قد يرغب نظام التشغيل في أن يُبدّل أولًا صفحة أو أكثر إلى الخارج ليخلو مكان للصفحات الجديدة التي هو على وشك جلبها. وتُعرف عملية اختيار الصفحة التي تُطرد أو تُستبدل باسم <strong>policy (السياسة)</strong> إحلال الصفحات.</p>
 <p>وكما تبيّن، فقد بُذل تفكير كثير في ابتكار سياسة إحلال صفحات جيدة، لأن طرد الصفحة الخطأ قد يفرض كلفة باهظة على أداء البرنامج. فاتخاذ القرار الخطأ قد يجعل برنامجًا يعمل بسرعات شبيهة بسرعة القرص بدلًا من سرعات شبيهة بسرعة الذاكرة؛ وهذا يعني في التقنية الحالية أن برنامجًا قد يعمل أبطأ بـ10,000 أو 100,000 مرة. ولذلك فإن هذه السياسة أمر ينبغي أن ندرسه بقدر من التفصيل؛ وهذا بالضبط ما سنفعله في الفصل القادم. أما الآن فيكفي أن نفهم أن سياسة كهذه موجودة، مبنية فوق الآليات الموصوفة هنا.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-beyondphys-2.png" alt="الشكل 21.2"></p>
-<p><strong>الشكل 21.2:</strong> خوارزمية مسار التحكّم عند خطأ الصفحة (العتاد)</p>
+<span class="content-anchor" id="Fig21.2"></span><p id="fig-21-2"><strong>الشكل 21.2:</strong> خوارزمية مسار التحكّم عند خطأ الصفحة (العتاد)</p>
 <h2 id="215-page-fault-control-flow-مسار-التحكم-عند-خطأ-الصفحة"><bdi>21.5 Page Fault Control Flow </bdi>(مسار التحكّم عند خطأ الصفحة)</h2>
 <p>بعد أن صارت كل هذه المعرفة في مكانها، يمكننا الآن أن نرسم رسمًا تقريبيًا لمسار التحكّم الكامل للوصول إلى الذاكرة. بعبارة أخرى، حين يسألك أحدهم: «ماذا يحدث حين يجلب برنامج بعض البيانات من الذاكرة؟»، ينبغي أن تكون لديك فكرة جيدة عن كل الاحتمالات المختلفة. انظر إلى مسار التحكّم في الشكلين 21.2 و21.3 لمزيد من التفاصيل؛ فالشكل الأول يعرض ما يفعله العتاد أثناء الترجمة، والثاني ما يفعله نظام التشغيل عند خطأ صفحة.</p>
 <p>من مخطط مسار التحكّم العتادي في الشكل 21.2، لاحظ أن ثمة الآن ثلاث حالات مهمة ينبغي فهمها عند حدوث إخفاق في TLB. أولًا، أن الصفحة كانت حاضرة وصالحة معًا (السطور 18–21)؛ وفي هذه الحالة يستطيع المعالج الإخفاق في TLB أن يأخذ رقم الإطار المادي من مدخل الجدول ببساطة، ثم يعيد محاولة تنفيذ التعليمة (فيُنتج هذه المرة إصابة في TLB)، وهكذا يمضي كما وصفنا (مرارًا) من قبل. وفي الحالة الثانية (السطور 22–23)، يجب أن يشغّل المعالج معالج خطأ الصفحة؛ فمع أن هذه كانت صفحة مشروعة للعملية كي تصل إليها (فهي صالحة، بعد كل شيء)، فإنها ليست حاضرة في الذاكرة المادية. وثالثًا (وأخيرًا)، قد يكون الوصول إلى صفحة غير صالحة، بسبب خطأ في البرنامج مثلًا (السطور 13–14). وفي هذه الحالة لا تهم بقية البتات في مدخل الجدول حقًا؛ فيمسك العتاد بهذا الوصول غير الصالح ويرفع فخًّا إلى نظام التشغيل، ومن المرجّح أن يُنهي العملية المخالفة.</p>
 <p><img src="/arabic-cs-library/images/ostep/fig-vm-beyondphys-3.png" alt="الشكل 21.3"></p>
-<p><strong>الشكل 21.3:</strong> خوارزمية مسار التحكّم عند خطأ الصفحة (البرمجيات)</p>
+<span class="content-anchor" id="Fig21.3"></span><p id="fig-21-3"><strong>الشكل 21.3:</strong> خوارزمية مسار التحكّم عند خطأ الصفحة (البرمجيات)</p>
 <p>ومن مسار التحكّم البرمجي في الشكل 21.3، نرى ما يجب على نظام التشغيل أن يفعله تقريبًا لخدمة خطأ الصفحة. أولًا، على نظام التشغيل أن يجد إطارًا ماديًا تقيم فيه الصفحة التي يُنتظر أن تُجلب؛ فإن لم يكن ثمة إطار كهذا، فسيتعيّن علينا انتظار خوارزمية الإحلال لتعمل وتطرد بعض الصفحات من الذاكرة، فتحرّرها للاستخدام هنا. وبعد أن يصير الإطار المادي في اليد، يصدر المعالج طلب الإدخال والإخراج لقراءة الصفحة من مساحة التبديل. وأخيرًا، حين تكتمل تلك العملية البطيئة، يحدّث نظام التشغيل جدول الصفحات ويعيد محاولة تنفيذ التعليمة. وستولّد إعادة المحاولة إخفاقًا في TLB، ثم، عند محاولة أخرى، إصابة في TLB، وعند ذلك يستطيع العتاد الوصول إلى العنصر المطلوب.</p>
 <h2 id="216-when-replacements-really-occur-متى-تحدث-عمليات-الإحلال-فعلا"><bdi>21.6 When Replacements Really Occur </bdi>(متى تحدث عمليات الإحلال فعلًا)</h2>
 <p>افترضنا حتى الآن، في طريقة وصفنا لكيفية حدوث عمليات الإحلال، أن نظام التشغيل ينتظر حتى تمتلئ الذاكرة تمامًا، وعندها فقط يستبدل (يطرد) صفحة ليخلو مكان لصفحة أخرى. وكما تتخيّل، فهذا غير واقعي قليلًا، وثمة أسباب كثيرة تجعل نظام التشغيل يبقي جزءًا صغيرًا من الذاكرة حرًّا على نحو أكثر استباقية.</p>
@@ -184,7 +184,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -192,8 +192,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

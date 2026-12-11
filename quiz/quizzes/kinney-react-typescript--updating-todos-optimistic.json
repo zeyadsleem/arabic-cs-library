@@ -1,6 +1,6 @@
 {
   "id": "kinney/react-typescript/updating-todos-optimistic",
-  "title": "التحديثات المتفائلة",
+  "title": "Optimistic Updates (التحديثات المتفائلة)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يتوقّعه المستخدمون عند تعليم مهمة كمنجزة؟",
       "options": [
-        "انتظار الشبكة",
         "تغذية راجعة فورية",
-        "إعادة تحميل الصفحة",
-        "تأكيدًا بريديًا"
+        "انتظار الشبكة",
+        "تأكيدًا بريديًا",
+        "إعادة تحميل الصفحة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تحديث المهام هو النقطة التي تلتقي فيها تجربة المستخدم بالتعقيد التقني. يتوقّع المستخدمون تغذية راجعة فورية حين يعلّمون مهمة على أنها منجزة، لكن طلبات الشبكة تستغرق وقتًا.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "أي واجهة تُستخدم في المثال؟",
       "options": [
-        "`api.github.com`",
-        "`example.com`",
+        "`reqres.in/api/todos`",
+        "بينما الواجهة هي `localhost:3000/api/todos`",
         "`jsonplaceholder.typicode.com`",
-        "`localhost`"
+        "`api.example.com/todos`"
       ],
       "answer": [
         "2"

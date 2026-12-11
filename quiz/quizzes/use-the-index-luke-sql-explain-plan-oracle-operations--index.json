@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-oracle-operations/index",
-  "title": "عمليات خطة التنفيذ في Oracle",
+  "title": "Operations (العمليات)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ما البديل الذي قد يستخدمه المُحسِّن بدلاً من `INDEX FULL SCAN`؟",
       "options": [
+        "لا بديل",
         "`TABLE ACCESS FULL` دائماً",
-        "`INDEX UNIQUE SCAN`",
         "`INDEX FAST FULL SCAN` مع فرز إضافي",
-        "لا بديل"
+        "`INDEX UNIQUE SCAN`"
       ],
       "answer": [
         "2"
@@ -26,12 +26,12 @@
       "prompt": "متى تستخدم Oracle العملية `INDEX UNIQUE SCAN`؟",
       "options": [
         "إذا احتاجت جميع الصفوف بترتيب الفهرس",
+        "إذا ضمن قيد فريد أن البحث لن يطابق أكثر من مدخل واحد",
         "إذا احتاجت مسح الجدول كاملاً",
-        "إذا احتاجت فرزاً إضافياً",
-        "إذا ضمن قيد فريد أن البحث لن يطابق أكثر من مدخل واحد"
+        "إذا احتاجت فرزاً إضافياً"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«وتستخدم قاعدة البيانات هذه العملية إذا ضمن قيد فريد أن معايير البحث لن تطابق أكثر من مدخل واحد.»"
     }

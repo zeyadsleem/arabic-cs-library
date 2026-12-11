@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-example-schema-sqlite-join/index",
-  "title": "سكربتات أمثلة SQLite لـ«معامل الربط»",
+  "title": "SQLite Example Scripts for “The Join Operation” (سكربتات أمثلة SQLite لـ«عملية الربط»)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الغرض من الشيفرة في هذا القسم؟",
       "options": [
-        "تشغيل أمثلة فصل الترتيب",
         "تشغيل أمثلة فصل معامل الربط",
+        "إنشاء فهارس فقط",
         "اختبار قابلية التوسّع",
-        "إنشاء فهارس فقط"
+        "تشغيل أمثلة فصل الترتيب"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة»"
     }

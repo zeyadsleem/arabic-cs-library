@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -119,12 +119,12 @@
 <li>حزمة التحكم (<strong>Control Stack</strong>): تعمل الخدمات الخفية (<strong>daemons</strong>) على كل مضيف فيزيائي لتنسيق بقية المكوّنات وإدارة آلات SnowFlock الأم وآلاتها المنسوخة.</li>
 </ul>
 <p><img src="/arabic-cs-library/images/aosabook/v1-snowflock-drawing.webp" alt="بنية نسخ الآلات الافتراضية في SnowFlock" id="fig.snowflock.arch"></p>
-<p>الشكل 18.1: بنية نسخ الآلات الافتراضية في SnowFlock</p>
+<span class="content-anchor" id="Fig18.1"></span><p id="fig-18-1">الشكل 18.1: بنية نسخ الآلات الافتراضية في SnowFlock</p>
 <p>وتصويريًا، يوضّح <a href="#fig.snowflock.arch">الشكل 18.1</a> عملية استنساخ آلة افتراضية، مبينًا الخطوات الرئيسية الأربع: (1) تعليق الآلة الافتراضية الأم لإنتاج وصف معماري؛ (2) توزيع هذا الوصف على جميع المضيفات الهدف؛ (3) إطلاق نسخ تكون فارغة في معظمها من حيث الحالة؛ و(4) نشر الحالة عند الطلب. ويوضّح الشكل أيضًا استخدام التوزيع بالبث المتعدد عبر <code>mcdist</code>، وتجنّب الجلب بواسطة استنارة الضيف.</p>
 <p>إن كنت مهتمًا بتجربة SnowFlock، فله نسختان. التوثيق والشيفرة مفتوحة المصدر لمشروع SnowFlock البحثي الأصلي في جامعة تورونتو متاحان<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>. وإذا كنت تفضّل تجربة النسخة ذات القوة الصناعية، فترخيص مجاني غير تجاري متاح من GridCentric Inc.<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. ولأن SnowFlock يتضمّن تغييرات على الناظر الفائق ويتطلب الوصول إلى dom0، فإن تثبيته يتطلب صلاحيات مميّزة على الأجهزة الحاضنة. ولهذا السبب ستحتاج إلى استخدام عتادك الخاص، ولن تتمكّن من تجربته كمستخدم في بيئة سحابية تجارية مثل Amazon's EC2.</p>
 <p>سنصف في الأقسام التالية بضع القطع المختلفة التي تتعاون لتحقيق استنساخ فوري وفعّال. وتتلاءم كل القطع التي سنتناولها معًا كما يوضّح <a href="#fig.snowflock.components">الشكل 18.2</a>.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-snowflock-drawing-arch.webp" alt="المكوّنات البرمجية لـ SnowFlock" id="fig.snowflock.components"></p>
-<p>الشكل 18.2: المكوّنات البرمجية لـ SnowFlock</p>
+<span class="content-anchor" id="Fig18.2"></span><p id="fig-18-2">الشكل 18.2: المكوّنات البرمجية لـ SnowFlock</p>
 <h2 id="184-architectural-vm-descriptor-الوصف-المعماري-للآلة-الافتراضية"><bdi>18.4. Architectural VM Descriptor </bdi>(الوصف المعماري للآلة الافتراضية)</h2>
 <p>القرار التصميمي المحوري في SnowFlock هو تأجيل نسخ حالة الآلة الافتراضية ليصبح عملية كسولة أثناء التشغيل. وبعبارة أخرى، فإن نسخ ذاكرة الآلة الافتراضية عملية ربط متأخر (<strong>late binding</strong>)، مما يتيح فرصًا كثيرة للتحسين.</p>
 <p>الخطوة الأولى لتنفيذ هذا القرار التصميمي هي توليد وصف معماري (<strong>architectural descriptor</strong>) لحالة الآلة الافتراضية. وهذه هي البذرة التي ستُستخدم لإنشاء نسخ الآلات الافتراضية. وهي تحتوي على أدنى حد لازم لإنشاء آلة افتراضية وجعلها قابلة للجدولة. وكما يوحي الاسم، فإن هذا أدنى حد يتكوّن من بنى البيانات التي تتطلبها المواصفة المعمارية الأساسية. وفي حالة SnowFlock، تجمع المعمارية بين متطلبات معالج Intel x86 ومتطلبات Xen. ووصف المعماري يحتوي بالتالي على بنى بيانات مثل جداول الصفحات والسجلات الافتراضية وبيانات تعريف الأجهزة والطوابع الزمنية وغيرها. ونحيل القارئ المهتم إلى <a href="https://aosabook.org/en/v1/bib1.html#bib:snowflock:tocs">LCWB+11</a> للحصول على وصف معمّق لمحتويات الوصف المعماري.</p>
@@ -198,7 +198,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 18.1: واجهة SnowFlock البرمجية لاستنساخ الآلات الافتراضية</p>
+<span class="content-anchor" id="Tab18.1"></span><p id="tab-18-1">الجدول 18.1: واجهة SnowFlock البرمجية لاستنساخ الآلات الافتراضية</p>
 <p>لا تفعل واجهة البرمجة سوى ترميز الرسائل (<strong>marshalling</strong>) ونشرها إلى XenStore، وهي واجهة منخفضة الإنتاجية قائمة على الذاكرة المشتركة تستخدمها Xen لعمليات مستوى التحكم. وتعمل خدمة SnowFlock المحلية (<strong>SnowFlock Local Daemon, SFLD</strong>) على الناظر الفائق وتستمع إلى هذه الطلبات. إذ تُفكّ ترميز الرسائل، وتُنفَّذ، وتُنشر الردود.</p>
 <p>يمكن للبرامج التحكّم في VM Cloning مباشرةً عبر واجهة البرمجة، المتوفّرة لـ C وC++ وPython وJava. ويمكن لسكربتات الصدفة التي تتولّى تشغيل برنامج ما أن تستخدم سكربتات سطر الأوامر المقدَّمة بدلًا من ذلك. ويمكن لأطر العمل المتوازية مثل MPI أن تضمّ واجهة البرمجة داخلها: وعندئذٍ تستطيع برامج MPI استخدام SnowFlock دون أن تعرف به أصلًا، ودون أي تعديل في شيفرتها المصدرية. كما يمكن لموازنات الحمل (<strong>load balancers</strong>) الواقعة أمام خوادم الويب أو خوادم التطبيقات أن تستخدم الواجهة لاستنساخ الخوادم التي تديرها.</p>
 <p>تنظّف خدمات SFLD تنفيذ طلبات VM Cloning. فهي تنشئ الوصفات المعمارية وتنقلها، وتنشئ الآلات الافتراضية المنسوخة، وتطلق خوادم القرص والذاكرة، وتطلق عمليات <code>memtap</code> المساعدة. وهي نظام موزّع مصغّر مسؤول عن إدارة الآلات الافتراضية في عنقود فيزيائي.</p>
@@ -235,7 +235,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -243,8 +243,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/deploying-scratch-lab",
-  "title": "نشر Scratch Lab إلى CloudFront",
+  "title": "Deploying Scratch Lab to CloudFront (نشر Scratch Lab إلى CloudFront)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل CloudFront Function في مختبر scratch؟",
       "options": [
+        "تعيد التوجيه إلى API Gateway",
+        "تخزّن الصفحات مؤقتًا في الحافة",
         "تعيد كتابة عناوين URL قبل أن تصل إلى S3 لتطلب `/index.html` مباشرة",
-        "تحذف المسارات غير الموجودة",
-        "تعيد التوجيه إلى API",
-        "تخزّن الصفحات مؤقتًا"
+        "تحذف المسارات غير الموجودة من التوزيع بعد كل استجابة خطأ"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تعيد كتابة عناوين URL قبل أن تصل إلى S3 — بحيث يطلب CloudFront الملف `/index.html` مباشرة بدلًا من انتظار S3 ليُرجع 403 ثم اعتراضه.»"
     },
@@ -26,12 +26,12 @@
       "prompt": "من يتولى مسارات التطبيق مثل `/notes/abc123`؟",
       "options": [
         "S3 كملفات ثابتة",
-        "API Gateway",
-        "JavaScript على جانب العميل",
-        "Lambda"
+        "API Gateway ومساراته",
+        "دالة Lambda تُوجّه الطلب إلى S3",
+        "JavaScript على جانب العميل"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«فكل مسار في التطبيق — `/` و`/notes/abc123` و`/not-found` — يتولاه JavaScript على جانب العميل.»"
     }

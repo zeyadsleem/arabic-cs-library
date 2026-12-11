@@ -1,6 +1,6 @@
 {
   "id": "kinney/aws/cloudfront-distribution-solution",
-  "title": "الحل",
+  "title": "Solution (الحل)",
   "version": 1,
   "questions": [
     {
@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل استجابة الخطأ المخصّصة بالرمز 403 القادم من S3؟",
       "options": [
-        "تعيد صفحة خطأ ثابتة",
+        "تحوّل الطلب إلى API",
         "تعيد 404",
         "تعيد `/index.html` برمز 200",
-        "تحوّل الطلب إلى API"
+        "تعيد صفحة خطأ ثابتة"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما المعرّف والنطاق اللذان يجب حفظهما بعد الإنشاء؟",
       "options": [
-        "`123456789012` و`us-east-1`",
         "`E1A2B3C4D5E6F7` و`d1234abcdef.cloudfront.net`",
+        "`E3ETAG3EXAMPLE` و`/index.html`",
         "`Z2FDTNDATAQYW2` و`index.html`",
-        "`E3ETAG3EXAMPLE` و`/index.html`"
+        "`123456789012` و`us-east-1`"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«احفظ معرّف التوزيع (`E1A2B3C4D5E6F7`) واسم النطاق (`d1234abcdef.cloudfront.net`).»"
     }

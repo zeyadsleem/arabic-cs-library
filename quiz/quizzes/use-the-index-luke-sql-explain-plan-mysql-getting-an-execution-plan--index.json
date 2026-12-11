@@ -1,6 +1,6 @@
 {
   "id": "use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan/index",
-  "title": "الحصول على خطة تنفيذ من MySQL",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
   "version": 1,
   "questions": [
     {
@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "كيف تُسترجع خطة التنفيذ في MySQL؟",
       "options": [
+        "بوضع `explain` قبل عبارة SQL",
         "بتشغيل `show tables`",
         "بإعادة تشغيل الخادم",
-        "بإنشاء فهرس جديد",
-        "بوضع `explain` قبل عبارة SQL"
+        "بإنشاء فهرس جديد"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«ضع `explain` قبل عبارة SQL لاسترجاع خطة التنفيذ.»"
     }

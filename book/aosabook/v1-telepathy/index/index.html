@@ -50,28 +50,28 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.DG7ZcqHK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DfOAVFU5.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DTK-VBnX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdKANHjQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CZPpJDKg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/eZ7J7D02.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Ms5Mrlaz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Ndzh2Fj5.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BlJ10Ci1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.X5lW_WdG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BLGnnAO2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKMpjzmR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DhkJMf4m.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CAcr5TRb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.Cw0-Rpgb.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B8nvAo4l.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CARsv0cC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P9_OkvnQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CnaHInUe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dta74OWF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -102,7 +102,7 @@
 </ul>
 <p>داخل التنفيذ الحالي لـ Telepathy، يوفّر مدير الحسابات وموزّع القنوات معًا عملية واحدة تُعرف بـ Mission Control.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-telepathy-telepathy-components.webp" alt="مثال مكوّنات Telepathy" id="fig.telepathy.components"></p>
-<p>الشكل 20.1: مثال مكوّنات Telepathy</p>
+<span class="content-anchor" id="Fig20.1"></span><p id="fig-20-1">الشكل 20.1: مثال مكوّنات Telepathy</p>
 <p>هذا التصميم المعياري استند إلى فلسفة Doug McIlroy، «اكتب برامج تفعل شيئًا واحدًا وتفعله جيدًا»، وهو يجلب عدة مزايا مهمة:</p>
 <ul>
 <li><strong>Robustness (المتانة):</strong> لا يؤدّي خلل في أحد المكوّنات إلى إسقاط الخدمة كاملة.</li>
@@ -116,7 +116,7 @@
 <h2 id="202-how-telepathy-uses-d-bus-كيف-يستخدم-telepathy-d-bus"><bdi>20.2. How Telepathy uses D-Bus </bdi>(كيف يستخدم Telepathy D-Bus)</h2>
 <p>تتواصل مكوّنات Telepathy عبر ناقل رسائل D-Bus، وهو عادةً ناقل جلسة المستخدم. ويوفّر D-Bus مزايا شائعة في كثير من أنظمة التواصل بين العمليات (IPC): فكل خدمة تنشر كائنات تملك <strong>object path (مسار كائن)</strong> مُوَقَّعًا في نطاق أسماء صارم، مثل <code>/org/freedesktop/Telepathy/AccountManager</code><sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup>. وينفّذ كل كائن عددًا من الواجهات. وهي أيضًا مُعرَّفة في نطاق أسماء صارم، بصيغ مثل <code>org.freedesktop.DBus.Properties</code> و<code>ofdT.Connection</code>. وتوفّر كل واجهة أساليب وإشارات وخصائص يمكنك استدعاؤها، أو مراقبتها، أو طلبها.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-telepathy-bus-hierarchy-conceptual.webp" alt="التمثيل التصوّري للكائنات التي تنشرها خدمة D-Bus" id="fig.telepathy.conceptual"></p>
-<p>الشكل 20.2: التمثيل التصوّري للكائنات التي تنشرها خدمة D-Bus</p>
+<span class="content-anchor" id="Fig20.2"></span><p id="fig-20-2">الشكل 20.2: التمثيل التصوّري للكائنات التي تنشرها خدمة D-Bus</p>
 <p>نشر كائنات D-Bus</p>
 <p>يتم التوفيق بين نشر كائنات D-Bus بالكامل عبر مكتبة D-Bus المستخدَمة. وبالمعنى الفعلي فإن ذلك <strong>mapping (ربط)</strong> بين مسار كائن D-Bus والكائن البرمجي الذي ينفّذ تلك الواجهات. وتُعرَض مسارات الكائنات التي تنشرها خدمة عبر الواجهة الاختيارية <code>org.freedesktop.DBus.Introspectable</code>.</p>
 <p>عندما تتلقّى خدمة استدعاء أسلوب واردًا بمسار وجهة معيّن (مثل <code>/ofdT/AccountManager</code>)، تتولّى مكتبة D-Bus مهمّة تحديد الكائن البرمجي الذي يوفّر كائن D-Bus هذا، ثم إجراء استدعاء الأسلوب المناسب على ذلك الكائن.</p>
@@ -134,7 +134,7 @@
 <p>توقيعات أنواع D-Bus هي التدوين منخفض المستوى للنوع الذي يُسلسَل عبر الناقل. وقد تبدو توقيعات أنواع D-Bus مثل <code>(ii)</code> (وهي بنية تحتوي على عدد صحيح int32 اثنين)، أو قد تكون أعقد من ذلك. فمثلًا، <code>a{sa(usuu)}</code> هي <strong>map (خريطة)</strong> من سلسلة نصية إلى مصفوفة من البنى تحتوي كل منها على uint32 وسلسلة نصية وuint32 وuint32 (<a href="#fig.telepathy.dbustypes">الشكل 20.3</a>). وهذه الأنواع، وإن كانت تصف صيغة البيانات، فلا توفّر أي معنى دلالي للمعلومات التي يحتوي عليها النوع.</p>
 <p>سعيًا إلى توفير وضوح دلالي للمبرمجين، وتعزيز الأنواع في روابط اللغات، أُضيفت عناصر جديدة لتسمية الأنواع البسيطة، والبنى، والخرائط، والتعدادات، والأعلام، مع توفير توقيع نوعها، فضلًا عن التوثيق. وأُضيفت عناصر أيضًا من أجل محاكاة وراثة الكائنات في كائنات D-Bus.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-telepathy-telepathy-types-unpacked.webp" alt="أنواع D-Bus (ii) و a{sa(usuu)}" id="fig.telepathy.dbustypes"></p>
-<p>الشكل 20.3: أنواع D-Bus (ii) و a{sa(usuu)}</p>
+<span class="content-anchor" id="Fig20.3"></span><p id="fig-20-3">الشكل 20.3: أنواع D-Bus (ii) و a{sa(usuu)}</p>
 <h3 id="2021-handles-المعرفات-handles">20.2.1. Handles (المُعرِّفات (Handles))</h3>
 <p>تُستخدم <strong>handles (المُعرِّفات)</strong> في Telepathy لتمثيل المعرّفات (identifiers)، مثل جهات الاتصال وأسماء الغرف. وهي قيمة عدد صحيح غير سالب يعيّنها مدير الاتصال، بحيث تشير المجموعة (الاتصال، نوع المُعرِّف، المُعرِّف) بشكل فريد إلى جهة اتصال أو غرفة بعينها.</p>
 <p>لأن بروتوكولات الاتصال المختلفة تطبّع المعرّفات بطرق مختلفة (مثل التمييز في حالة الأحرف، والموارد)، توفّر المُعرِّفات طريقةً للعملاء كي يحدّدوا ما إذا كان مُعرّفان هما نفسه. إذ يمكنهم طلب المُعرِّف الخاص بمُعرّفين مختلفين، وإذا تطابق رقم المُعرِّف فإن المُعرّفَين يشيران إلى جهة الاتصال أو الغرفة نفسها.</p>
@@ -224,7 +224,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 20.1: مثال على قناة نصية</p>
+<span class="content-anchor" id="Tab20.1"></span><p id="tab-20-1">الجدول 20.1: مثال على قناة نصية</p>
 <p>قنوات قوائم جهات الاتصال: خطأ</p>
 <p>في النسخ الأولى من مواصفة Telepathy، كانت قوائم جهات الاتصال تُعدّ نوعًا من القنوات. وكانت هناك عدّة قوائم لجهات الاتصال يعرّفها الخادم (المشتركون، ومن يُنشر لهم، والمستخدمون المحظورون)، يمكن طلبها من كل اتصال. ثم كانت أعضاء القائمة يُكتشفون باستخدام واجهة <code>Group</code>، كما في محادثة متعددة المستخدمين.</p>
 <p>وكان هذا يعني أصلًا أن لا يُنشأ أي ارتباط بالقناة إلا بعد استرجاع قائمة جهات الاتصال، وهو ما يستغرق وقتًا لدى بعض البروتوكولات. وكان بإمكان العميل طلب القناة في أي وقت، فتسلَّم له حين تصبح جاهزة، لكن بالنسبة للمستخدمين الذين لديهم جهات اتصال كثيرة كان ذلك يعني أن الطلب ينتهي مهله من حين لآخر. وكان تحديد حالة الاشتراك/النشر/الحظر لعميل ما يتطلب فحص ثلاث قنوات.</p>
@@ -255,7 +255,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 20.2: أمثلة على طلبات القنوات</p>
+<span class="content-anchor" id="Tab20.2"></span><p id="tab-20-2">الجدول 20.2: أمثلة على طلبات القنوات</p>
 <p>يطلب المثال الأكثر تعقيدًا في <a href="#2033-requesting-channels-channel-properties-and-dispatching-%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D9%88%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%D9%87%D8%A7-%D9%88%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%D9%87%D8%A7">الجدول 20.3</a> قناة نقل ملف. ولاحظ كيف تكون الخصائص المطلوبة مُنقَّطة بالواجهة التي جاءت منها. (ولأجل الاختصار، لا تُعرض كل الخصائص المطلوبة.)</p>
 <table>
 <thead>
@@ -287,7 +287,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 20.3: طلب قناة نقل ملف</p>
+<span class="content-anchor" id="Tab20.3"></span><p id="tab-20-3">الجدول 20.3: طلب قناة نقل ملف</p>
 <p>يمكن إمّا <em>إنشاء</em> القنوات أو <em>تأمينها</em>. وتأمين القناة يعني إنشاءها فقط إذا لم تكن موجودة أصلًا. أما طلب إنشاء قناة فسيؤدي إمّا إلى إنشاء قناة جديدة تمامًا منفصلة، أو إلى توليد خطأ إذا تعذّر وجود نسخ متعددة من تلك القناة. وعادةً ما ترغب في تأمين القنوات النصية والمكالمات (أي أنك تحتاج محادثة واحدة مفتوحة فقط مع شخص ما، بل إن كثيرًا من البروتوكولات لا تدعم محادثات منفصلة متعددة مع جهة الاتصال نفسها)، بينما ترغب في إنشاء قنوات نقل الملفات والقنوات ذات الحالة.</p>
 <p>تُعلَن القنوات المُنشأة حديثًا (السواء كانت مطلوبة أو غير ذلك) عبر إشارة من الاتصال. وتتضمّن هذه الإشارة خريطة من خصائص القناة <em>الثابتة</em> (immutable). وهذه هي الخصائص المضمون ألّا تتغيّر طوال عمر القناة. أما الخصائص التي تُعدّ ثابتة فهي موسومة كذلك في مواصفة Telepathy، لكنها عادةً ما تشمل نوع القناة، ونوع مُعرِّف الهدف، والهدف، والبادئ (من أنشأ القناة)، وواجهاتها. أما خصائص مثل حالة القناة فلا تتضمّنها بطبيعة الحال.</p>
 <p>الطريقة القديمة لطلب القنوات</p>
@@ -333,11 +333,11 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 20.4: مثال على الخصائص الثابتة التي تعيدها قناة جديدة</p>
+<span class="content-anchor" id="Tab20.4"></span><p id="tab-20-4">الجدول 20.4: مثال على الخصائص الثابتة التي تعيدها قناة جديدة</p>
 <p>يطلب البرنامج الطالب عادةً قناة من موزّع القنوات، معطّيًا الحساب الذي يخصّه الطلب، وطلب القناة، واختياريًا اسم المُعالِج المطلوب (وهذا مفيد إن كان البرنامج يريد معالجة القناة بنفسه). وتمرير اسم حساب بدلًا من اتصال يعني أن بوسع موزّع القنوات أن يطلب من مدير الحسابات إحضار الحساب إلى حالة الاتصال إذا لزم الأمر.</p>
 <p>بعد اكتمال الطلب، إمّا يسلّم موزّع القنوات القناة إلى المُعالِج المسمّى بالاسم، أو يبحث عن مُعالِج مناسب (انظر المناقشة أدناه عن المُعالِجات والعملاء الآخرين). ويجعل اسم المُعالِج المطلوب اختياريًا من الممكن للبرامج التي لا تهتم بقنوات الاتصال سوى الطلب الأوّلي أن تطلب قنوات وتُعالَج بواسطة أفضل برنامج متاح (مثل إطلاق محادثة نصية من عميل البريد لديك).</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-telepathy-dispatching-model.webp" alt="طلب القناة وتوزيعها" id="fig.telepathy.request"></p>
-<p>الشكل 20.4: طلب القناة وتوزيعها</p>
+<span class="content-anchor" id="Fig20.4"></span><p id="fig-20-4">الشكل 20.4: طلب القناة وتوزيعها</p>
 <p>يُجري البرنامج الطالب طلب قناة إلى موزّع القنوات، الذي يمرّر الطلب بدوره إلى الاتصال المناسب. ويُصدر الاتصال إشارة NewChannels التي يلتقطها موزّع القنوات، ثم يبحث عن العميل المناسب لمعالجة القناة. أما القنوات الواردة التي لم يُطلبها أحد فتُوزَّع بنحو مشابه جدًّا، عبر إشارة من الاتصال يلتقطها موزّع القنوات، لكن من دون الطلب الأوّلي من البرنامج بطبيعة الحال.</p>
 <h3 id="2034-clients-العملاء"><bdi>20.3.4. Clients </bdi>(العملاء)</h3>
 <p>يعالج العملاء قنوات الاتصال الواردة والصادرة أو يراقبونها. والعميل هو أي شيء مسجَّل لدى موزّع القنوات. وهناك ثلاثة أنواع من العملاء (مع أن عميلًا واحدًا قد يكون نوعين أو الأنواع الثلاثة جميعًا إن رغب المطوّر في ذلك):</p>
@@ -367,7 +367,7 @@
 </tr>
 </tbody>
 </table>
-<p>الجدول 20.5: مثال على مرشِّح قناة</p>
+<span class="content-anchor" id="Tab20.5"></span><p id="tab-20-5">الجدول 20.5: مثال على مرشِّح قناة</p>
 <p>يمكن اكتشاف العملاء عبر D-Bus لأنهم ينشرون خدمات تبدأ بالاسم المعروف <code>ofdT.Client</code> (مثل <code>ofdT.Client.Empathy.Chat</code>). ويمكنهم كذلك، اختياريًا، تثبيت ملف يقرأه موزّع القنوات ويحدّد مرشِّحات القنوات. ويتيح ذلك لموزّع القنوات أن يشغّل عميلًا إن لم يكن قيد التشغيل أصلًا. ويجعل اكتشاف العملاء بهذه الطريقة اختيار واجهة المستخدم قابلًا للتهيئة والتغيير في أي وقت دون الحاجة إلى استبدال أي جزء آخر من Telepathy.</p>
 <p>الكل أو لا شيء</p>
 <p>من الممكن توفير مرشِّح يشير إلى أنك مهتم بكل القنوات، لكن عمليًا لا يكون ذلك مفيدًا إلا كمثال على مراقبة القنوات. فالعملاء الحقيقيون يحتويون شيفرة خاصة بأنواع القنوات.</p>
@@ -425,7 +425,7 @@
 <p>تُكتب معظم مديرات الاتصال باستخدام ربط اللغة C/GLib، وقد طُوّرت عدد من الأصناف الأساسية عالية المستوى لتبسيط كتابة مدير الاتصال. وكما ناقشنا سابقًا، تُنشر كائنات D-Bus انطلاقًا من كائنات برمجية تنفّذ عددًا من الواجهات البرمجية التي تقابل واجهات D-Bus. ويوفّر Telepathy-GLib كائنات أساسية لتنفيذ كائنات مدير الاتصال والاتصال والقناة. كما يوفّر واجهة لتنفيذ <strong>Channel Manager (مدير قناة)</strong>. ومديري القنوات <strong>factories (المصانع)</strong> يمكن لـ <code>BaseConnection</code> استخدامها لإنشاء كائنات القنوات وإدارتها لنشرها على الناقل.</p>
 <p>كما تقدّم الروابط ما يُعرف بـ <strong>mixins (المزيجات)</strong>. ويمكن إضافتها إلى صنف لتوفير وظائف إضافية، وتجريد واجهة المواصفة البرمجية، وتوفير التوافق الخلفي بين النسخ الجديدة والمهملة من الواجهة عبر آلية واحدة. وأكثر المزيجات استخدامًا هو مزيج يضيف واجهة خصائص D-Bus إلى كائن. وهناك أيضًا مزيجات لتنفيذ واجهتَي <code>ofdT.Connection.Interface.Contacts</code> و<code>ofdT.Channel.Interface.Group</code>، ومزيجات تجعل من الممكن تنفيذ واجهات الحضور القديمة والجديدة، وواجهات الرسائل النصية القديمة والجديدة عبر مجموعة واحدة من الأساليب.</p>
 <p><img src="/arabic-cs-library/images/aosabook/v1-telepathy-cm.webp" alt="مثال معمارية مدير الاتصال" id="fig.telepathy.manager"></p>
-<p>الشكل 20.5: مثال على معمارية مدير الاتصال</p>
+<span class="content-anchor" id="Fig20.5"></span><p id="fig-20-5">الشكل 20.5: مثال على معمارية مدير الاتصال</p>
 <p>استخدام المزيجات لحل أخطاء واجهة البرمجة: أحد المواضع التي استُخدمت فيها المزيجات لحل خطأ في مواصفة Telepathy هو <code>TpPresenceMixin</code>. فالواجهة الأصلية التي كشفها Telepathy (<code>odfT.Connection.Interface.Presence</code>) كانت معقّدة إلى حدٍّ لا يُصدَّق، يصعب تنفيذها على كلٍّ من الاتصالات والعملاء، وكانت تكشف وظائف غير موجودة في معظم بروتوكولات الاتصال، ونادرة الاستخدام جدًا في غيرها. وقد استُبدلت الواجهة بواجهة أبسط كثيرًا (<code>odfT.Connection.Interface.SimplePresence</code>)، كشفت كل الوظائف التي كان المستخدمون يهتمّون بها والتي نُفِّذت بالفعل في مديري الاتصال.</p>
 <p>ونفّذ مزيج الحضور الواجهتين معًا على الاتصال كي يستمر العملاء القدامى في العمل، لكن على مستوى وظائف الواجهة الأبسط فقط.</p>
 <h2 id="208-lessons-learned-الدروس-المستفادة"><bdi>20.8. Lessons Learned </bdi>(الدروس المستفادة)</h2>
@@ -458,7 +458,7 @@
 			
 			<script>
 				{
-					__sveltekit_1l0yi5b = {
+					__sveltekit_cdvvh1 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -466,8 +466,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DG7ZcqHK.js"),
-						import("../../../../_app/immutable/entry/app.Ms5Mrlaz.js")
+						import("../../../../_app/immutable/entry/start.DTK-VBnX.js"),
+						import("../../../../_app/immutable/entry/app.Ndzh2Fj5.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
