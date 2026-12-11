@@ -56,7 +56,7 @@ title: "Visual Studio Code Snippet Exercise Solutions (حلول تمارين م�
 }
 ```
 
-## Class Method (تابع داخل الصنف)
+## Class Method (طريقة داخل الصنف)
 
 ```json
 {

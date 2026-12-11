@@ -129,7 +129,7 @@ test('fetches data successfully from an API', async () => {
 - *التنفيذ*: نادِ دالة `fetchData`.
 - *التحقق*: تأكد من أن البيانات المُعادة تطابق البيانات المُحاكاة وأن `fetch` نُوديت بعنوان URL الصحيح.
 
-#### Example 4: Testing a Class Method (المثال 4: اختبار تابع في صنف)
+#### Example 4: Testing a Class Method (المثال 4: اختبار طريقة في صنف)
 
 تأمّل صنف `Calculator` بسيطًا:
 

@@ -30,7 +30,7 @@ expect(getNumber).toHaveBeenCalled();
 expect(number).toHaveReturnedWith(5000);
 ```
 
-## Methods (التوابع)
+## Methods (الطرائق)
 
 - `mockImplementation`: يأخذ دالة تريد أن تستدعيها دالتك البديلة المُحاكاة في كل مرة تُستدعى فيها.
 - `mockImplementationOnce`: يقبل دالة تُستخدم فقط في *المرة التالية* التي تُستدعى فيها الدالة.

@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/refactoring-in-vscod
 
 > **إذا كان مشروعك يحتوي على خادم لغة (مثل TypeScript Language Server)، فيمكن لميزة إعادة التسمية أن تعمل بسلاسة عبر ملفات متعددة، فتضمن ألّا يبقى شيء دون تحديث.**
 
-## Extract Method or Function (استخراج تابع أو دالة)
+## Extract Method or Function (استخراج طريقة أو دالة)
 
 أحيانًا تكبر كتلة شيفرة في دالة كثيرًا أو تتولّى مسؤوليات متعددة. ويمكنك إبراز مقطع الشيفرة هذا، ثم البحث عن إجراء «Extract Method» أو «Extract Function». وغالبًا ما توفّره إضافات اللغات، مثل إضافتي TypeScript و JavaScript الرسميتين. وحينها يلفّ Visual Studio Code الشيفرة المبرزة في دالة جديدة، ويستبدل المقطع الأصلي باستدعاء للدالة.
 

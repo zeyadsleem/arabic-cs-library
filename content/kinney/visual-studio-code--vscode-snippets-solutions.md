@@ -58,7 +58,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## Class Method (تابع داخل الصنف)
+## Class Method (طريقة داخل الصنف)
 
 ```json
 {
