@@ -2033,6 +2033,17 @@
     "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
     "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
     "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
-    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json"
+    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json",
+    "/book/open-workbook-cryptology/ch01/index/": "quizzes/open-workbook-cryptology-ch01--index.json",
+    "/book/open-workbook-cryptology/ch02/index/": "quizzes/open-workbook-cryptology-ch02--index.json",
+    "/book/open-workbook-cryptology/ch03/index/": "quizzes/open-workbook-cryptology-ch03--index.json",
+    "/book/open-workbook-cryptology/preface/index/": "quizzes/open-workbook-cryptology-preface--index.json",
+    "/book/open-workbook-cryptology/release-notes/index/": "quizzes/open-workbook-cryptology-release-notes--index.json",
+    "/book/go-style/index/index/": "quizzes/go-style-index--index.json",
+    "/book/go-style/guide/index/": "quizzes/go-style-guide--index.json",
+    "/book/go-style/decisions-1/index/": "quizzes/go-style-decisions-1--index.json",
+    "/book/go-style/decisions-2/index/": "quizzes/go-style-decisions-2--index.json",
+    "/book/go-style/best-practices-1/index/": "quizzes/go-style-best-practices-1--index.json",
+    "/book/go-style/best-practices-2/index/": "quizzes/go-style-best-practices-2--index.json"
   }
 }
