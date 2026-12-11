@@ -148,9 +148,17 @@ function sourceFilesFor(course, pageFile) {
   // Some courses keep their source as HTML (xv6), so try the same path with
   // that extension before giving up on it.
   const push = (candidate) => {
-    const variants = candidate.endsWith('.md') ? [candidate, `${candidate.slice(0, -3)}.html`] : [candidate];
+    // `path#key` names one page inside a JSON source bundle the course commits
+    // instead of per-page files (frontend-architecture keeps all 38 lessons in
+    // source.json), so only the path half is asked to exist.
+    const variants = candidate.includes('#')
+      ? [candidate]
+      : candidate.endsWith('.md')
+        ? [candidate, `${candidate.slice(0, -3)}.html`]
+        : [candidate];
     for (const variant of variants) {
-      if (fs.existsSync(variant) && !candidates.includes(variant)) candidates.push(variant);
+      const onDisk = variant.split('#')[0];
+      if (fs.existsSync(onDisk) && !candidates.includes(variant)) candidates.push(variant);
     }
   };
 
@@ -178,6 +186,18 @@ function sourceFilesFor(course, pageFile) {
         .sort(naturalCompare);
       for (const section of sections) push(path.join(chapterDir, section));
     }
+    // The same merge, for a course whose sources are flat: ocaml-cs3110 keeps
+    // `basics--compiling.md` beside the page `basics--index.md`, and the page is
+    // every section of the chapter joined, so all of them are the source.
+    if (parts[parts.length - 1] === 'index' && fs.existsSync(path.join(sourceRoot, course))) {
+      const flatDir = path.join(sourceRoot, course);
+      const prefix = `${parts[0]}--`;
+      const sections = fs
+        .readdirSync(flatDir)
+        .filter((name) => name.startsWith(prefix) && name.endsWith('.md') && name !== `${parts[0]}--index.md`)
+        .sort(naturalCompare);
+      for (const section of sections) push(path.join(flatDir, section));
+    }
   }
   if (candidates.length) return candidates;
 
@@ -191,7 +211,8 @@ function sourceFilesFor(course, pageFile) {
       for (const entry of mapped) {
         push(path.resolve(root, entry));
         push(path.resolve(sourceRoot, course, entry));
-        if (!fs.existsSync(path.resolve(root, entry)) && !fs.existsSync(path.resolve(sourceRoot, course, entry))) {
+        const entryPath = entry.split('#')[0];
+        if (!fs.existsSync(path.resolve(root, entryPath)) && !fs.existsSync(path.resolve(sourceRoot, course, entryPath))) {
           missingMapped.add(entry);
         }
       }
@@ -199,6 +220,20 @@ function sourceFilesFor(course, pageFile) {
     }
   }
   return candidates;
+}
+
+// A source may be a file, or one page inside a JSON bundle the course commits
+// instead of per-page files. `path#key` selects the entry whose `key` or `slug`
+// field matches, or the entry at that numeric position.
+function readSource(spec) {
+  const [file, selector] = spec.split('#');
+  if (!selector) return fs.readFileSync(file, 'utf8');
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const list = Array.isArray(raw) ? raw : Array.isArray(raw.lessons) ? raw.lessons : Object.values(raw);
+  const entry = list.find((item) => item && typeof item === 'object' && (item.key === selector || item.slug === selector)) ?? list[Number(selector)];
+  if (!entry) return '';
+  if (typeof entry === 'string') return entry;
+  return entry.html ?? entry.text ?? entry.body ?? '';
 }
 
 function latinRatio(text) {
@@ -300,7 +335,7 @@ function checkCourse(course) {
       }
       continue;
     }
-    const sourceText = normalize(sources.map((s) => fs.readFileSync(s, 'utf8')).join('\n\n'));
+    const sourceText = normalize(sources.map(readSource).join('\n\n'));
     const sourceLoose = loose(sourceText);
     for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
       result.glosses += 1;
@@ -320,7 +355,7 @@ function checkCourse(course) {
         const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
         const reason = allowlist.get(key);
         if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
-        else result.misses.push({ page, line: gloss.line, term: gloss.term, source: path.relative(root, sources[0]) });
+        else result.misses.push({ page, line: gloss.line, term: gloss.term, source: path.relative(root, sources[0].split('#')[0]) });
       }
     }
   }
