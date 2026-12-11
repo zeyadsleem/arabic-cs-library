@@ -2704,6 +2704,10 @@
     "/book/patterns-dev/vue/components/": "quizzes/patterns-dev-vue--components.json",
     "/book/patterns-dev/vue/composables/": "quizzes/patterns-dev-vue--composables.json",
     "/book/patterns-dev/vue/index/": "quizzes/patterns-dev-vue--index.json",
-    "/book/patterns-dev/vue/script-setup/": "quizzes/patterns-dev-vue--script-setup.json"
+    "/book/patterns-dev/vue/script-setup/": "quizzes/patterns-dev-vue--script-setup.json",
+    "/book/ahastack/alpine/index/": "quizzes/ahastack-alpine--index.json",
+    "/book/ahastack/faq-mobile/index/": "quizzes/ahastack-faq-mobile--index.json",
+    "/book/ahastack/faq-scale/index/": "quizzes/ahastack-faq-scale--index.json",
+    "/book/ahastack/faq-too-simple/index/": "quizzes/ahastack-faq-too-simple--index.json"
   }
 }
