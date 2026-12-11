@@ -228,8 +228,15 @@ export function loadStructurePatterns(root) {
   if (!fs.existsSync(file)) return null;
   try {
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-    const list = Array.isArray(data) ? data : data.patterns;
-    return Array.isArray(list) && list.length ? list.map((item) => (typeof item === 'string' ? item : item.pattern)) : null;
+    if (Array.isArray(data)) return { regexes: data, literals: [] };
+    // The shared file carries the Arabic chrome as literal prefixes (قسم فرعي:)
+    // and the English as regular expressions, because the two languages need
+    // different anchoring.
+    if (Array.isArray(data.arabicChromePrefixes) || Array.isArray(data.englishStructural)) {
+      return { regexes: data.englishStructural || [], literals: data.arabicChromePrefixes || [] };
+    }
+    const list = data.patterns;
+    return Array.isArray(list) && list.length ? { regexes: list, literals: [] } : null;
   } catch {
     return null;
   }
@@ -237,13 +244,29 @@ export function loadStructurePatterns(root) {
 
 export function stripChrome(text) {
   let out = text;
-  const patterns = structurePatterns || BUILTIN_STRUCTURE;
-  for (const pattern of patterns) {
+  const shared = structurePatterns && !Array.isArray(structurePatterns) ? structurePatterns : null;
+  // The shared list and the built-in one are merged, not swapped: the shared
+  // file is the place to add a form, and the built-in list keeps the labels it
+  // already covers until the shared one catches up.
+  const builtinLiterals = BUILTIN_STRUCTURE.filter((p) => /[\u0600-\u06FF]/.test(p));
+  const builtinRegexes = BUILTIN_STRUCTURE.filter((p) => !/[\u0600-\u06FF]/.test(p));
+  const literals = [...new Set([...(shared ? shared.literals : []), ...builtinLiterals])];
+  const regexes = [...new Set([...(shared ? shared.regexes : []), ...builtinRegexes])];
+
+  // Arabic chrome arrives as literal prefixes, longest first so قسم فرعي: wins
+  // over قسم. \b cannot be used: Arabic letters are not word characters, which
+  // is why the first version of this never fired.
+  for (const literal of [...literals].sort((a, b) => b.length - a.length)) {
+    if (!out.startsWith(literal)) continue;
+    // The label has to end where the label ends: القسم must not eat the first
+    // letters of القسمة, and تعريف must not eat تعريفات.
+    const rest = out.slice(literal.length);
+    if (rest && !/^[\s:.،؛)\]\d\u0660-\u0669\u06F0-\u06F9]/.test(rest)) continue;
+    out = rest.trim();
+    break;
+  }
+  for (const pattern of regexes) {
     if (!pattern) continue;
-    // \b does not work on Arabic: its letters are not word characters to the
-    // regex engine, so تعريف\b never matches. The label has to be followed by a
-    // space, a number, a colon or the end of the string instead, and the
-    // definite article may sit in front of it (التعريف, القسم).
     const arabic = /[\u0600-\u06FF]/.test(pattern);
     const source = pattern.startsWith('^')
       ? pattern
@@ -256,7 +279,8 @@ export function stripChrome(text) {
       // A pattern the shared file wrote badly must not stop the run.
     }
   }
-  // A label is often followed by a colon or by a number's full stop.
+  // A label is often followed by a colon or by a section number's full stop, in
+  // either digit set (2.6.13. and ٢.٦.١٣.).
   out = out.replace(/^[:.،؛]+\s*/u, '');
   out = out.replace(ENUMERATION, '').trim();
   out = out.replace(/^[:.،؛]+\s*/u, '');
