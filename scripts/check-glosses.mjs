@@ -358,8 +358,53 @@ function checkCourse(course) {
   result.sourcesChecked = resolvedSources.size;
   // A course that resolves no source, or yields no gloss at all, has not been
   // checked, and must not look as if it passed.
-  if (result.pagesWithoutSource.length === result.pages) result.vacuous = 'resolved no source files';
-  else if (result.glosses === 0) result.vacuous = 'found no glosses';
+  // Three states, not two. No source tree at all, a source tree the gate could
+  // not match a page to, and a course with both but no glosses are different
+  // problems with different owners: the second is a tool gap.
+  if (result.pagesWithoutSource.length === result.pages) {
+    const tree = path.join(sourceRoot, course);
+    const rel = path.relative(root, tree);
+    const hasTree = fs.existsSync(tree) && fs.statSync(tree).isDirectory();
+    const map = sourceMapFor(course);
+    const importer = `scripts/import-${course}.mjs`;
+    const canImport = fs.existsSync(path.join(root, importer));
+    if (!hasTree && map.size === 0) {
+      result.sourceState = 'absent';
+      result.vacuous = 'no source in content-src to align against';
+    } else {
+      result.sourceState = 'unmatched';
+      // Say which of the ways it failed, because the fix differs: a source map
+      // whose files are build artifacts needs the importer run; a tree of only
+      // metadata needs the source fetched; a tree of one unreadable format is a
+      // format gap in this gate.
+      const pageFiles = hasTree
+        ? fs.readdirSync(tree, { withFileTypes: true, recursive: true })
+            .filter((e) => e.isFile() && e.name.toLowerCase() !== 'readme.md')
+            .map((e) => path.extname(e.name).toLowerCase())
+        : [];
+      const exts = [...new Set(pageFiles.filter((e) => e && e !== '.json'))];
+      const readable = exts.some((e) => e === '.md' || e === '.html' || e === '.htm');
+      const sourceJson = path.join(tree, 'source.json');
+      if (map.size && !readable) {
+        result.vacuous = `source-map.json names ${map.size} source files and none of them is in the repository`
+          + (canImport ? `; they are build artifacts of ${importer}, so run it before checking this course` : '');
+      } else if (readable) {
+        result.vacuous = `${rel}/ holds ${exts.join(', ')} but no page matched a file in it`;
+      } else if (fs.existsSync(sourceJson)) {
+        const lessons = JSON.parse(fs.readFileSync(sourceJson, 'utf8')).length;
+        result.vacuous = `${rel}/source.json holds the source HTML for ${lessons} lessons, but this gate aligns .md and .html files on disk and does not read it`;
+      } else {
+        result.vacuous = `${rel}/ holds no page sources`
+          + (exts.length ? ` (only ${exts.join(', ')})` : '')
+          + (canImport ? `; they are build artifacts of ${importer}, so run it before checking this course` : '');
+      }
+    }
+  } else if (result.glosses === 0) {
+    result.sourceState = 'checked';
+    result.vacuous = 'found no glosses';
+  } else {
+    result.sourceState = 'checked';
+  }
   return result;
 }
 
@@ -444,10 +489,21 @@ if (flags.json) {
       `Checked with misses: ${checked.length - clean.length} courses, ${totals.misses} glosses not in source`,
     );
   }
+  const unmatched = unverified.filter((r) => r.sourceState === 'unmatched');
+  const absent = unverified.filter((r) => r.sourceState !== 'unmatched');
   console.log(
     `Not checked: ${unverified.length} courses, ${unverifiedGlosses} glosses never verified` +
       (unverifiedGlosses === 0 ? ' (their pages carry no glosses)' : ''),
   );
+  if (unmatched.length) {
+    console.log(
+      `  of those, ${unmatched.length} HAVE a source the gate could not read or match, which is a tool problem: `
+        + unmatched.map((r) => r.course).join(', '),
+    );
+  }
+  if (absent.length) {
+    console.log(`  and ${absent.length} have no source tree at all: ${absent.map((r) => r.course).join(', ')}`);
+  }
 } else {
   printCourse(results[0], results[0].course);
 }

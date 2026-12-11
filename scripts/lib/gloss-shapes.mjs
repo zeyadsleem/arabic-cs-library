@@ -233,8 +233,20 @@ export function loadStructurePatterns(root) {
     // The shared file carries the Arabic chrome as literal prefixes (قسم فرعي:)
     // and the English as regular expressions, because the two languages need
     // different anchoring.
-    if (Array.isArray(data.arabicChromePrefixes) || Array.isArray(data.englishStructural)) {
-      return { regexes: data.englishStructural || [], literals: data.arabicChromePrefixes || [] };
+    if (
+      Array.isArray(data.arabicChromePrefixes) ||
+      Array.isArray(data.englishStructural) ||
+      Array.isArray(data.arabicChromeWithNumber)
+    ) {
+      // Two Arabic keys, because a bare noun is not safe as a blind prefix. The
+      // first holds forms anchored by a colon or a dash, which cannot run into
+      // the next word. The second holds bare nouns that may only be stripped
+      // when a digit or a numbering mark follows, or الحل eats الحلقة.
+      return {
+        regexes: data.englishStructural || [],
+        literals: data.arabicChromePrefixes || [],
+        numbered: data.arabicChromeWithNumber || [],
+      };
     }
     const list = data.patterns;
     return Array.isArray(list) && list.length ? { regexes: list, literals: [] } : null;
@@ -269,6 +281,16 @@ export function stripChrome(text) {
     const allowed = explicit ? /^[\s\d\u0660-\u0669\u06F0-\u06F9:.،؛]|^$/ : /^\s*[:.،؛\d\u0660-\u0669\u06F0-\u06F9]|^$/;
     if (rest && !allowed.test(rest)) continue;
     out = rest.replace(/^[:.،؛]+\s*/u, '').trim();
+    break;
+  }
+  // A bare noun from the shared list is only furniture when something numbers
+  // it: الحل + ة is الحلقة (loop), not a solution heading.
+  const numbered = [...new Set(shared ? shared.numbered || [] : [])];
+  for (const literal of numbered.sort((a, b) => b.length - a.length)) {
+    if (!literal || !out.startsWith(literal)) continue;
+    const rest = out.slice(literal.length);
+    if (rest && !/^\s*[:.،؛\-)\d\u0660-\u0669\u06F0-\u06F9]/u.test(rest)) continue;
+    out = rest.replace(/^\s*[:.،؛\-)]*\s*/u, '').trim();
     break;
   }
   for (const pattern of regexes) {
