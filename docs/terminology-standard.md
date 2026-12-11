@@ -361,6 +361,20 @@ committing.
 its source. This is safe only when the page's heading count equals its source's,
 which is the check that has made the scripted passes in this repo safe so far.
 
+**A page that carries its title twice is its own check.** Where a page has a
+title in more than one place - a page title field and the first heading, or
+front matter and an `H1` - the two must agree, in both languages, on every page.
+Pair by position, then assert three things per page: the source's two English
+copies are equal, the translation's two Arabic copies are equal, and the pair you
+produced is the pair the page's own two copies describe. An off-by-one pair fails
+all three, which is exactly what the structure validator cannot see, because the
+node count matches whether or not the pairs are right.
+
+go-tour was converted with this and it held on all 103 pages, while turning up
+the one page where the copies differ in encoding and not in text: flowcontrol p3
+has `&#39;` and `&#34;` in its heading and plain quotes in its title. Nothing else
+would have caught that, and nothing else would have caught a shifted pair either.
+
 Whichever method is used, run it first over one page whose headings are visibly
 different from its neighbour's, and read the result. A wrong pair is the worst
 outcome this work can produce, worse than an unconverted heading, because it is
