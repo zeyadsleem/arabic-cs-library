@@ -1,5 +1,5 @@
 ---
-title: "حوار مع المدرّسة **Instructor Insights (آنّا بيل)**"
+title: "Instructor Insights (حوار مع المدرّسة آنّا بيل)"
 lang: ar
 ---
 

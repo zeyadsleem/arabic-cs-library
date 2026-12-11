@@ -29,7 +29,7 @@ title: "المحاضرة 16: الاستدعاء الذاتي (Recursion) على 
 - (download slides and .py files to follow along)
 - 6.100L Lecture 16 — Ana Bell
 
-## Slide 2: **review of recursion from last lecture, with an example ** (الشريحة 2: مراجعة الاستدعاء الذاتي (Recursion) من المحاضرة السابقة، مع مثال)
+## Slide 2: **review of recursion from last lecture, with an example** (الشريحة 2: مراجعة الاستدعاء الذاتي (Recursion) من المحاضرة السابقة، مع مثال)
 - **Fibonacci numbers (أعداد فيبوناتشي)** (حوالي عام 1202)
 - ليوناردو بيزا (aka Fibonacci) صوّر تكاثر الأرانب (تحت افتراضات معيّنة) على هيئة متسلسلة فيبوناتشي
 - زوجٌ من الأرانب حديثي الولادة (أنثى وذكر) يوضع في حظيرة
@@ -59,7 +59,7 @@ $$females(n) = females(n-1) + females(n-2)$$
 - **Recursive case (الحالة العودية)**
   - `Females(n) = Females(n-1) + Females(n-2)`
 
-## Slide 4: **fibonacci recursive code**—**multiple base cases** (الشريحة 4: شيفرة فيبوناتشي العودية (حالات أساس متعدّدة) — FIBONACCI RECURSIVE CODE)
+## Slide 4: **fibonacci recursive code** —**multiple base cases** (الشريحة 4: شيفرة فيبوناتشي العودية (حالات أساس متعدّدة) — FIBONACCI RECURSIVE CODE)
 ```python
 def fib(x):
     if x == 1 or x == 2:
@@ -72,7 +72,7 @@ def fib(x):
 - تنادي نفسها مرّتين (Calls itself twice)
 - لكن! عليها أن تصل إلى حالة الأساس في الاستدعاء الأول لـ `fib` قبل أن يُكمل الاستدعاء الثاني لـ `fib`
 
-## Slide 5: **high-level view**— python tutor (الشريحة 5: رؤية عالية المستوى (HIGH-LEVEL VIEW) لفيبوناتشي مع الاستدعاء الذاتي — رابط PYTHON TUTOR)
+## Slide 5: **high-level view** — python tutor (الشريحة 5: رؤية عالية المستوى (HIGH-LEVEL VIEW) لفيبوناتشي مع الاستدعاء الذاتي — رابط PYTHON TUTOR)
 
 ```python
 def fib(x):
@@ -122,7 +122,7 @@ def fib(x):
 - نُعيد حساب القيم نفسها مرّات كثيرة! (Recalculating the same values many times!)
 - يمكننا تتبّع القيم التي حُسبت بالفعل
 
-## Slide 7: **fibonacci with memoization**— python tutor (الشريحة 7: فيبوناتشي مع الحفظ المؤقّت (MEMOIZATION) — رابط PYTHON TUTOR)
+## Slide 7: **fibonacci with memoization** — python tutor (الشريحة 7: فيبوناتشي مع الحفظ المؤقّت (MEMOIZATION) — رابط PYTHON TUTOR)
 
 ```python
 def fib_efficient(n, d):
@@ -390,7 +390,7 @@ print(total_recur(test))
 - **Base case (حالة الأساس)**
 - **Recursive step (الخطوة العودية)**
 
-## Slide 31: **sum of list elements: ** (الشريحة 31: مجموع عناصر القائمة: حالة الأساس (خيار واحد))
+## Slide 31: **sum of list elements:** (الشريحة 31: مجموع عناصر القائمة: حالة الأساس (خيار واحد))
 
 ```python
 def total_recur(L):
@@ -410,7 +410,7 @@ print(total_recur(test))
 - ما هي حالة الأساس؟ (What is the base case?)
 - خيار واحد: قائمة فارغة مجموعها 0
 
-## Slide 32: **sum of list elements: ** (الشريحة 32: مجموع عناصر القائمة: حالة الأساس (خيار آخر))
+## Slide 32: **sum of list elements:** (الشريحة 32: مجموع عناصر القائمة: حالة الأساس (خيار آخر))
 
 ```python
 def total_recur(L):
@@ -432,7 +432,7 @@ print(total_recur(test))
 - مثال: `L = [50]`
 - تُعيد: `50`
 
-## Slide 33: **sum of list elements: ** (الشريحة 33: مجموع عناصر القائمة: الخطوة العودية)
+## Slide 33: **sum of list elements:** (الشريحة 33: مجموع عناصر القائمة: الخطوة العودية)
 
 ```python
 def total_recur(L):
@@ -459,7 +459,7 @@ print(total_recur(test))
 - مثال: `L = [30, 40, 50]`
 - تُعيد: `30 + <something>`
 
-## Slide 34: **sum of list elements: ** (الشريحة 34: مجموع عناصر القائمة: الخطوة العودية ستنتهي في النهاية)
+## Slide 34: **sum of list elements:** (الشريحة 34: مجموع عناصر القائمة: الخطوة العودية ستنتهي في النهاية)
 
 ```python
 def total_recur(L):
@@ -479,7 +479,7 @@ print(total_recur(test))
 
 - استدعاء الدالة يجد مجموع عناصر القائمة المتبقّية
 
-## Slide 35: **sum of list elements: **— python tutor (الشريحة 35: مجموع عناصر القائمة: الخلاصات — رابط PYTHON TUTOR)
+## Slide 35: **sum of list elements:** — python tutor (الشريحة 35: مجموع عناصر القائمة: الخلاصات — رابط PYTHON TUTOR)
 
 ```python
 def total_recur(L):
@@ -542,7 +542,7 @@ def in_list(L, e):
 - الخطوة العودية تنظر إلى العناصر المتبقّية
 - خذ القائمة من المؤشر 1 فما بعد وابحث عن `e` فيها
 
-## Slide 39: **another example: is the element in the list?**— python tutor (الشريحة 39: مثال آخر: هل العنصر موجود في القائمة؟ (جرّبها) — PYTHON TUTOR)
+## Slide 39: **another example: is the element in the list?** — python tutor (الشريحة 39: مثال آخر: هل العنصر موجود في القائمة؟ (جرّبها) — PYTHON TUTOR)
 ```python
 def in_list(L, e):
     if len(L) == 1:
@@ -583,7 +583,7 @@ def in_list(L, e):
 - ما زلنا نريد النظر إلى العناصر واحدًا تلو الآخر
 - أضِف التحقّق في الخطوة العودية، قبل النظر في بقيّة القائمة
 
-## Slide 42: **another example: is the element in the list?**— python tutor (الشريحة 42: مثال آخر: هل العنصر موجود في القائمة؟ (اختبر النسخة) — PYTHON TUTOR)
+## Slide 42: **another example: is the element in the list?** — python tutor (الشريحة 42: مثال آخر: هل العنصر موجود في القائمة؟ (اختبر النسخة) — PYTHON TUTOR)
 ```python
 def in_list(L, e):
     # Test it now
@@ -679,7 +679,7 @@ def flatten(L):
 - تذكّر أن `+` بين قائمتين يُلحق عناصرهما في قائمة جديدة
 - اصنع قائمة جديدة تحتوي العنصر الأول و…
 
-## Slide 49: **flattening a list containing**— python tutor (الشريحة 49: تسطيح قائمة تحتوي قوائم من أعداد صحيحة — رابط PYTHON TUTOR)
+## Slide 49: **flattening a list containing** — python tutor (الشريحة 49: تسطيح قائمة تحتوي قوائم من أعداد صحيحة — رابط PYTHON TUTOR)
 
 ```python
 def flatten(L):
@@ -841,7 +841,7 @@ def my_rev(L):
 
 - حالة الأساس (Base case)
 
-## Slide 63: **reversing a list: ** (الشريحة 63: عكس قائمة عناصر: المستوى الأعلى فقط)
+## Slide 63: **reversing a list:** (الشريحة 63: عكس قائمة عناصر: المستوى الأعلى فقط)
 
 ```python
 def my_rev(L):
@@ -855,7 +855,7 @@ def my_rev(L):
 - حالة الأساس
 - عكس قائمة ذات عنصر واحد هو تلك القائمة نفسها.
 
-## Slide 64: **reversing a list: ** (الشريحة 64: عكس قائمة عناصر: المستوى الأعلى فقط)
+## Slide 64: **reversing a list:** (الشريحة 64: عكس قائمة عناصر: المستوى الأعلى فقط)
 
 ```python
 def my_rev(L):
@@ -871,7 +871,7 @@ def my_rev(L):
 - مثال: `[10,20,30,40]`
 - تُعيد: `<something> + [10]`
 
-## Slide 65: **reversing a list: ** (الشريحة 65: عكس قائمة عناصر: المستوى الأعلى فقط)
+## Slide 65: **reversing a list:** (الشريحة 65: عكس قائمة عناصر: المستوى الأعلى فقط)
 
 ```python
 def my_rev(L):
@@ -886,7 +886,7 @@ def my_rev(L):
 - مثال: `[10,20,30,40]`
 - تُعيد: `my_rev([20,30,40]) + [10]`
 
-## Slide 66: **reversing a list: **— python tutor (الشريحة 66: عكس قائمة عناصر: المستوى الأعلى فقط — رابط PYTHON TUTOR)
+## Slide 66: **reversing a list:** — python tutor (الشريحة 66: عكس قائمة عناصر: المستوى الأعلى فقط — رابط PYTHON TUTOR)
 
 ```python
 def my_rev(L):
@@ -989,7 +989,7 @@ print(my_rev(test))
 
 - القوائم داخل القوائم تُعكس كل واحدة منها
 
-## Slide 75: **reversing a list: ** (الشريحة 75: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 75: **reversing a list:** (الشريحة 75: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):
@@ -1007,7 +1007,7 @@ def deep_rev(L):
 - حالة الأساس **ليست** نفسها
 - العنصر الواحد قد يكون إمّا
 
-## Slide 76: **reversing a list: ** (الشريحة 76: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 76: **reversing a list:** (الشريحة 76: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):
@@ -1025,7 +1025,7 @@ def deep_rev(L):
 - غير قائمة: إنها القائمة نفسها، كما في السابق
 - قائمة: لا بدّ من عكسها!
 
-## Slide 77: **reversing a list: ** (الشريحة 77: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 77: **reversing a list:** (الشريحة 77: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):
@@ -1041,7 +1041,7 @@ def deep_rev(L):
 - غير قائمة: إنها القائمة نفسها، كما في السابق
 - قائمة: لا بدّ من عكسها!
 
-## Slide 78: **reversing a list: ** (الشريحة 78: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 78: **reversing a list:** (الشريحة 78: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):
@@ -1062,7 +1062,7 @@ def deep_rev(L):
 - الخطوة العودية
 - استخرج العنصر الأول. قد يكون إمّا
 
-## Slide 79: **reversing a list: ** (الشريحة 79: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 79: **reversing a list:** (الشريحة 79: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):
@@ -1085,7 +1085,7 @@ def deep_rev(L):
 - غير قائمة: اعكس العناصر المتبقّية وألحق الناتج بالعنصر الأول
 - قائمة:
 
-## Slide 80: **reversing a list: ** (الشريحة 80: عكس قائمة عناصر: كل العناصر تُعكس)
+## Slide 80: **reversing a list:** (الشريحة 80: عكس قائمة عناصر: كل العناصر تُعكس)
 
 ```python
 def deep_rev(L):

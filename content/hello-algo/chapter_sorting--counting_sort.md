@@ -43,6 +43,7 @@ def counting_sort_naive(nums: list[int]):
 ```
 
 </div>
+
 <div class="note">
 <p class="note__title">الصلة بين الترتيب بالعد وترتيب الدلاء</p>
 
@@ -101,6 +102,7 @@ def counting_sort(nums: list[int]):
 ```
 
 </div>
+
 ## Algorithm Characteristics (خصائص الخوارزمية)
 
 - **التعقيد الزمني $O(n + m)$، والترتيب بالعد غير تكيّفي (non-adaptive)**: يستغرق اجتياز `nums` و`counter` زمناً خطياً. وبشكل عام، عندما $n \gg m$، يقترب التعقيد الزمني من $O(n)$.

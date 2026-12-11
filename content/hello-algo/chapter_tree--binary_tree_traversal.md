@@ -44,6 +44,7 @@ def level_order(root: TreeNode | None) -> list[int]:
 ```
 
 </div>
+
 ### Complexity Analysis (تحليل التعقيد)
 
 - **التعقيد الزمني هو $O(n)$**: تُزار جميع العقد مرة واحدة، مستخدماً زمن $O(n)$، حيث $n$ هو عدد العقد.
@@ -76,6 +77,7 @@ def post_order(root: TreeNode | None):
 ```
 
 </div>
+
 <div class="note">
 
 يمكن أيضاً تنفيذ البحث بالعمق أولاً تكرارياً، ويمكن للقارئ المهتم أن يستكشف ذلك بنفسه.

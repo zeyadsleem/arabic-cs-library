@@ -123,7 +123,7 @@ print(y(4))  # this prints 9 to the console
 
 ### Common operations on lists and tuples (عمليات شائعة على القوائم والصفوف)
 
-****Indexing (الفهرسة)**:**
+**Indexing (الفهرسة):**
 
 ```python
 my_list = [1, 2, "test", 4, "hello]
@@ -134,7 +134,7 @@ my_tuple = (1, 2, "test", 4)
 print(my_tuple[2])  # this prints test
 ```
 
-****Slicing (التقطيع)**:**
+**Slicing (التقطيع):**
 
 ```python
 my_list = [1, 2, "test", 4, "hello]

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-23
 slug: notes
 lang: ar
-title: "المحاضرة 23: أمثلة على **Complexity Classes (أصناف التعقيد)**"
+title: "المحاضرة 23: أمثلة على Complexity Classes (أصناف التعقيد)"
 ---
 
 # Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)
@@ -28,7 +28,7 @@ title: "المحاضرة 23: أمثلة على **Complexity Classes (أصناف 
 
 هذه المحاضرة أمثلة على أصناف التعقيد (Complexity Classes). يُرفق ملف الشرائح وملفات `.py` للمتابعة الجانبيًا.
 
-## Slide 2: **theta ** (الشريحة 2: ثيتا)
+## Slide 2: **theta** (الشريحة 2: ثيتا)
 
 - **asymptotic complexity (نرمز إلى التعقيد الحتمي)** بالحرف ثيتا Θ.
 - ننظر إلى حدّ المدخل الذي يهيمن على الدالة.
@@ -665,11 +665,11 @@ def digit_add(n):
 
 ## Slide 53: **search algorithms, continued** (الشريحة 53: خوارزميات البحث)
 
-**linear search (البحث الخطّي)**:**
+**linear search (البحث الخطّي):**
 - **brute force (بحث بالقوة الغاشمة)**.
 - لا يلزم أن تكون القائمة مرتّبة.
 
-**bisection search (البحث بالتنصيف)**:**
+**bisection search (البحث بالتنصيف):**
 - يجب أن تكون القائمة مرتّبة (MUST) حتى تعطي إجابة صحيحة.
 - سنرى تنفيذين مختلفين للخوارزمية.
 

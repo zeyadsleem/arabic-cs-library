@@ -1,0 +1,71 @@
+{
+  "id": "mit-6100l/lecture-13/notes",
+  "title": "المحاضرة 13: الاستثناءات والتأكيدات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "l13n-indexerror",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي استثناء ينتج عن test[4] وtest هي [1,7,4]؟",
+      "options": [
+        "TypeError لأن العنصر الرابع غير موجود",
+        "NameError لأن الاسم test غير معرّف",
+        "ValueError لأن القيمة 4 ليست في القائمة",
+        "IndexError لأن الفهرس خارج حدود القائمة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الشريحة 3 تسجّل أن test[4] يعطي IndexError، وتعلّق بأن سببه محاولة الوصول إلى ما وراء حدود القائمة."
+    },
+    {
+      "id": "l13n-else-finally",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى يُنفَّذ جسم finally في بنية try؟",
+      "options": [
+        "دائمًا بعد try وelse وexcept حتى لو رفعت استثناءً",
+        "فقط عندما يكتمل جسم try دون أي استثناء يذكر",
+        "فقط عندما يُرفع استثناء داخل كتلة except نفسها",
+        "فقط عندما تكون كتلة except فارغة تمامًا من الشيفرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الشريحة 8 تقول إن finally يُنفَّذ «دائمًا بعد عبارات try وelse وexcept، حتى لو رفعت هي نفسها خطأً»، ولهذا تُستخدم لشيفرة التنظيف."
+    },
+    {
+      "id": "l13n-assert-form",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما صيغة عبارة assert كما تعرضها المحاضرة؟",
+      "options": [
+        "assert <statement> else \"message if not true\" في نهاية السطر نفسه",
+        "assert <statement that should be true>, \"message if not true\"",
+        "assert \"message if not true\" ثم الشرط في السطر الذي يليه في الملف",
+        "try assert <statement> except AssertionError ثم الرسالة بعدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الشريحة 13 تعرض الصيغة assert <statement that should be true>, \"message if not true\"، وتصفها بأنها أداة برمجة دفاعية توقف التنفيذ عند عدم تحقّق الافتراض."
+    },
+    {
+      "id": "l13n-sum-digits-assert",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما التأكيد الذي تضيفه المحاضرة إلى sum_digits؟",
+      "options": [
+        "assert len(s) > 1, \"s is too short\"",
+        "assert type(s) == str, \"s is not a string\"",
+        "assert len(s) != 0, \"s is empty\"",
+        "assert s != \"\", \"s has no digits\""
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الشريحة 14 تضيف assert len(s) != 0, \"s is empty\"، لأن المواصفة تنصّ على أن s سلسلة غير فارغة، فتوقف التنفيذ إن خالفت المدخلات الافتراض."
+    }
+  ]
+}

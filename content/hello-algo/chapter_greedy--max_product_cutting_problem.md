@@ -93,6 +93,7 @@ def max_product_cutting(n: int) -> int:
 ```
 
 </div>
+
 ![طريقة حساب مسألة القطع بأقصى حاصل ضرب](/images/hello-algo/chapter_greedy--max_product_cutting_greedy_calculation.png)
 
 **يعتمد التعقيد الزمني على كيفية تنفيذ الرفع إلى قوة في لغة البرمجة**. وباتخاذ Python مثالاً، توجد ثلاث طرق شائعة لحساب القوى.
