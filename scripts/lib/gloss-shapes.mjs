@@ -59,14 +59,23 @@ export const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ا�
 
 export function arabicWordKey(word) {
   let w = word;
-  for (const prefix of AR_PREFIXES) {
-    // The bare article is stripped down to two letters, because الصف is a
-    // three-letter word; the longer clitics need three left behind.
-    const floor = prefix === 'ال' ? 2 : 3;
-    if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
-      w = w.slice(prefix.length);
-      break;
+  // The article can be written twice: الالتباسات is ال + التباسات. And because
+  // the hamza is folded to a bare alif first, الألياف reads as الالياف, so one
+  // strip leaves الياف against a bare ياف and the two names never meet. Strip
+  // until the word stops changing, at most twice, so the doubled form and the
+  // bare headword land on the same key.
+  for (let pass = 0; pass < 2; pass += 1) {
+    const before = w;
+    for (const prefix of AR_PREFIXES) {
+      // The bare article is stripped down to two letters, because الصف is a
+      // three-letter word; the longer clitics need three left behind.
+      const floor = prefix === 'ال' ? 2 : 3;
+      if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
+        w = w.slice(prefix.length);
+        break;
+      }
     }
+    if (w === before) break;
   }
   // Sound plurals: the feminine -ات (سجلات / سجل) and the masculine -ون / -ين
   // (متغيّرون / متغيّر). Broken plurals (أدوات / أداة, وكلاء / وكيل) are a
