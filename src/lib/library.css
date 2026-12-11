@@ -1019,6 +1019,15 @@ html[dir='ltr'] .press-header__rule {
   unicode-bidi: isolate;
 }
 
+/* A table cell or a caption can be narrower than the phrase itself. Held
+   together there, the phrase sets the cell's minimum width, the table grows
+   past the column and the page clips it, so in those containers the unit wraps
+   inside the box instead. */
+.reader-content table .latin-unit,
+.reader-content :is(figcaption, .caption) .latin-unit {
+  white-space: normal;
+}
+
 /* A bilingual heading is one left-to-right paragraph: English first, with the
    Arabic gloss isolated after it, so its lines wrap in reading order instead of
    the browser ordering the gloss between the wrapped lines. The page itself runs
