@@ -23,7 +23,7 @@ import { Hono } from 'hono'
 import { cache } from 'hono/cache'
 ```
 
-## Usage (الاستخدام)
+## Usage (الاستخدام) {#usage}
 
 
 ```ts [Cloudflare Workers]

@@ -147,7 +147,7 @@ console.log('Decoded Payload:', payload)
 
 > ال `decode` تتيح لك الدالة فحص الترويسة (header) والحمولة (payload) لرمز JWT _**دون**_ إجراء التحقق. يمكن أن يكون هذا مفيدًا لتصحيح الأخطاء أو استخراج المعلومات من رموز JWT.
 
-## Payload Validation (التحقق من الحمولة)
+## Payload Validation (التحقق من الحمولة) {#payload-validation}
 
 عند التحقق من رمز JWT المميز (token)، يتم تنفيذ عمليات التحقق التالية على الحمولة (payload):
 
@@ -173,7 +173,7 @@ console.log('Decoded Payload:', payload)
 - `JwtTokenAudience`: يشير إلى أن `aud` لا يطابق الجمهور (audience) المتوقّع.
 - `JwtTokenSignatureMismatched`: يشير إلى عدم تطابق التوقيع في الرمز.
 
-## Supported AlgorithmTypes (AlgorithmTypes المدعومة)
+## Supported AlgorithmTypes (AlgorithmTypes المدعومة) {#supported-algorithmtypes}
 
 يدعم هذا الوحدة خوارزميات التشفير التالية الخاصة بـ JWT (JSON Web Token):
 

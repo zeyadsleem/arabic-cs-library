@@ -701,7 +701,7 @@ const App = () => {
 export default App
 ```
 
-## Using RPC with larger applications (استخدام RPC مع تطبيقات أكبر)
+## Using RPC with larger applications (استخدام RPC مع تطبيقات أكبر) {#using-rpc-with-larger-applications}
 
 في حالة تطبيق أكبر، مثل المثال المذكور في [بناء تطبيق أكبر](https://hono.dev/docs/guides/best-practices#building-a-larger-application)، عليك الحذر بشأن نوع الاستنتاج (inference).
 طريقة بسيطة للقيام بذلك هي ربط المعالجات بحيث يتم دائمًا استنتاج الأنواع.
@@ -779,7 +779,7 @@ export const app = Hono<BlankEnv, BlankSchema, '/'>().get<
 
 ومع ذلك، لدينا بعض النصائح للتخفيف من هذه المشكلة.
 
-#### Hono version mismatch (عدم تطابق إصدار Hono)
+#### Hono version mismatch (عدم تطابق إصدار Hono) {#hono-version-mismatch}
 
 إذا كانت الواجهة الخلفية (backend) منفصلة عن الواجهة الأمامية (frontend) وتعيش في دليل مختلف، فأنت بحاجة إلى التأكد من تطابق إصدارات Hono. إذا استخدمت إصدار Hono على الواجهة الخلفية وإصدارًا آخر على الواجهة الأمامية، فستواجه مشكلات مثل "_Type instantiation is excessively deep and possibly infinite_".
 

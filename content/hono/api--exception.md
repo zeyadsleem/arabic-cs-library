@@ -24,7 +24,7 @@ import { HTTPException } from 'hono/http-exception'
 throw new HTTPException(401, { message: 'Unauthorized' })
 ```
 
-### Custom Response (استجابة مخصصة)
+### Custom Response (استجابة مخصصة) {#custom-response}
 
 لأنواع استجابات أخرى، أو لضبط ترويسات الاستجابة (response headers)، استخدم `res` خيار. _لاحظ أن الحالة التي يتم تمريرها إلى المُنشئ (constructor) هي المستخدمة لإنشاء الاستجابات._
 
@@ -62,7 +62,7 @@ app.post('/login', async (c) => {
 })
 ```
 
-## Handling HTTPExceptions (معالجة HTTPExceptions)
+## Handling HTTPExceptions (معالجة HTTPExceptions) {#handling-httpexceptions}
 
 يمكنك معالجة HTTPExceptions غير المُلتقَطة باستخدام [`app.onError`](https://hono.dev/docs/api/hono#error-handling). تتضمن `getResponse` دالة تُعيد `Response` المُنشأة من الخطأ `status`، وإما الخطأ `message`، أو [استجابة مخصصة](#custom-response) المعيّن عند رفع الخطأ.
 
