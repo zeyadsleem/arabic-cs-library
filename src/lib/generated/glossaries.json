@@ -27141,7 +27141,7 @@
       },
       {
         "en": "cache behavior",
-        "ar": "سلوك الذاكرة المؤقتة",
+        "ar": "سلوك التخزين المؤقت",
         "firstPage": "aws--creating-a-cloudfront-distribution"
       },
       {
@@ -27666,7 +27666,7 @@
       },
       {
         "en": "container queries",
-        "ar": "استعلامات الحاوية",
+        "ar": "استعلامات الحاويات",
         "firstPage": "tailwind--building-a-dashboard",
         "firstSection": "tailwind"
       },
@@ -27979,7 +27979,7 @@
       },
       {
         "en": "debugging",
-        "ar": "التصحيح",
+        "ar": "تصحيح الأخطاء",
         "firstPage": "visual-studio-code--index",
         "firstSection": "visual-studio-code"
       },
@@ -28950,7 +28950,7 @@
       },
       {
         "en": "gaps",
-        "ar": "المسافات",
+        "ar": "الفجوات",
         "firstPage": "tailwind--complex-grid-templates",
         "firstSection": "tailwind"
       },
@@ -29154,7 +29154,7 @@
       },
       {
         "en": "harness",
-        "ar": "المنصة",
+        "ar": "منصة الاختبار",
         "firstPage": "ai-development-setup--sentinels"
       },
       {
@@ -29868,6 +29868,12 @@
         "en": "line height",
         "ar": "ارتفاع السطر",
         "firstPage": "tailwind--text-styles-and-font-families",
+        "firstSection": "tailwind"
+      },
+      {
+        "en": "line spacing",
+        "ar": "تباعد الأسطر",
+        "firstPage": "tailwind--line-spacing-and-letter-spacing",
         "firstSection": "tailwind"
       },
       {
@@ -33416,7 +33422,7 @@
       },
       {
         "en": "virtual DOM",
-        "ar": "دومًا افتراضيًا",
+        "ar": "الدوم الافتراضي",
         "firstPage": "react-performance--virtual-dom-fiber-architecture"
       },
       {
