@@ -2464,6 +2464,9 @@
     "/book/algorithms-unplugged/ch07_depth_first_search/index/": "quizzes/algorithms-unplugged-ch07_depth_first_search--index.json",
     "/book/algorithms-unplugged/ch08_pledges_algorithm/index/": "quizzes/algorithms-unplugged-ch08_pledges_algorithm--index.json",
     "/book/algorithms-unplugged/ch09_cycles_in_graphs/index/": "quizzes/algorithms-unplugged-ch09_cycles_in_graphs--index.json",
-    "/book/algorithms-unplugged/ch10_pagerank/index/": "quizzes/algorithms-unplugged-ch10_pagerank--index.json"
+    "/book/algorithms-unplugged/ch10_pagerank/index/": "quizzes/algorithms-unplugged-ch10_pagerank--index.json",
+    "/book/algorithms-unplugged/ch11_long_integer_multiplication/index/": "quizzes/algorithms-unplugged-ch11_long_integer_multiplication--index.json",
+    "/book/algorithms-unplugged/ch12_euclidean_algorithm/index/": "quizzes/algorithms-unplugged-ch12_euclidean_algorithm--index.json",
+    "/book/algorithms-unplugged/ch13_sieve_of_eratosthenes/index/": "quizzes/algorithms-unplugged-ch13_sieve_of_eratosthenes--index.json"
   }
 }
