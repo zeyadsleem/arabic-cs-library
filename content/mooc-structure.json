@@ -113,7 +113,7 @@
         },
         {
           "slug": "1-vscode",
-          "title": "محرر Visual Studio Code ومفسر Python وأداة التنقيح المدمجة",
+          "title": "محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة",
           "order": 34
         },
         {
@@ -276,7 +276,7 @@
         },
         {
           "slug": "4-defining-methods",
-          "title": "Defining Methods (تعريف التوابع)",
+          "title": "Defining Methods (تعريف الطرق)",
           "order": 57
         },
         {

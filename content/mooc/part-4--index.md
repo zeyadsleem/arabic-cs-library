@@ -6,7 +6,7 @@ source: "https://programming-26.mooc.fi/part-4"
 
 **صفحات هذا القسم:**
 
-- [محرر Visual Studio Code ومفسر Python وأداة التنقيح المدمجة](/book/mooc/part-4/1-vscode)
+- [محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة](/book/mooc/part-4/1-vscode)
 - [More Functions (المزيد من الدوال)](/book/mooc/part-4/2-more-functions)
 - [Lists (القوائم)](/book/mooc/part-4/3-lists)
 - [Definite Iteration (التكرار المحدَّد)](/book/mooc/part-4/4-definite-iteration)

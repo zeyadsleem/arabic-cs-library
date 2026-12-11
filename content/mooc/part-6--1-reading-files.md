@@ -141,7 +141,7 @@ Total length of lines: 81
 
 ![6_1_3.png](/images/mooc/part-6/6_1_3.png)
 
-## Debugging code which handles files (تنقيح شيفرة تتعامل مع الملفات) {#debugging-code-which-handles-files}
+## Debugging code which handles files (تصحيح شيفرة تتعامل مع الملفات) {#debugging-code-which-handles-files}
 
 يؤدي استخدام [المنقّح](/book/mooc/part-4/1-vscode#the-built-in-debugger) المرئي في Visual Studio Code مع البرامج التي تتعامل مع الملفات غالبًا إلى رسالة خطأ قبيحة المظهر:
 
