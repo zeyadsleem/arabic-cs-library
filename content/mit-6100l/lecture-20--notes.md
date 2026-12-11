@@ -221,7 +221,7 @@ class Workout:
 
 > **ملاحظة المترجم:** الشرط `if (calories == None)` في الملف الأصلي يشير إلى `calories` غير المعرَّفة بدل `self.calories`، وهو خطأ في الأصل المطبوع؛ نُقل كما هو. (وفي ملفات الشيفرة المرافقة صُحّح إلى `self.calories`.)
 
-## Slide 13: **aside**: `datetime` Python (الشريحة 13: ملاحظة جانبية: كائنات `datetime` ومكتبات بايثون أخرى)
+## Slide 13: **aside: `datetime` objects, other Python libraries** (الشريحة 13: ملاحظة جانبية: كائنات `datetime` ومكتبات بايثون أخرى)
 
 - تأخذ السلسلة التي تمثّل التاريخ والوقت وتحوّلها إلى كائن `datetime`:
 
@@ -305,7 +305,7 @@ print(w.cal_per_hr)
 - `Treadmill` — ابن `Indoor Workout`
 - `Weights` — ابن `Indoor Workout`
 
-## Slide 19: **fitness tracker** (الشريحة 19: Fitness Tracker — أنواع مختلفة من التمارين)
+## Slide 19: **fitness tracker: different kinds of workouts** (الشريحة 19: Fitness Tracker — أنواع مختلفة من التمارين)
 
 **خصائص مشتركة:**
 
