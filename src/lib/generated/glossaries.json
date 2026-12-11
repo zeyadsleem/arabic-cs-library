@@ -15819,7 +15819,7 @@
       },
       {
         "en": "non-scalar object",
-        "ar": "كائن غير مفرد",
+        "ar": "كائن غير قياسي",
         "firstPage": "recitations--index",
         "firstSection": "recitation 1"
       },
@@ -16185,7 +16185,7 @@
       },
       {
         "en": "scalar object",
-        "ar": "كائن مفرد",
+        "ar": "كائن قياسي",
         "firstPage": "recitations--index",
         "firstSection": "recitation 1"
       },
