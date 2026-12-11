@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا نظرنا في القسم السابق؟",
       "options": [
-        "استخدام Class Variance Authority لتطبيق أصناف Tailwind برمجيًا",
         "كتابة CSS يدويًا",
+        "استخدام Class Variance Authority لتطبيق أصناف Tailwind برمجيًا",
         "إعداد Figma",
         "اختبار القصص"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«في [القسم السابق](https://stevekinney.com/courses/storybook/class-variance-authority)، نظرنا في استخدام [Class Variance Authority](https://cva.style/) لتطبيق أصناف Tailwind المساعدة برمجيًا»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما القيم الافتراضية للوسيطين في المكوّن؟",
       "options": [
-        "`variant` بقيمة `primary` و`size` بقيمة `medium`",
         "`variant` بقيمة `small`",
         "`size` بقيمة `large`",
-        "لا قيم افتراضية"
+        "لا قيم افتراضية",
+        "`variant` بقيمة `primary` و`size` بقيمة `medium`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«export const Button = ({ variant = 'primary', size»"
     }

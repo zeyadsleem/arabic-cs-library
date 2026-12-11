@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي خيارات شحن يذكر النص؟",
       "options": [
-        "شحن عادي 5-7 أيام عمل وشحن سريع 2-3 أيام عمل",
         "شحن عادي وشحن جوّي",
         "شحن واحد فقط",
-        "لا شحن"
+        "لا شحن",
+        "شحن عادي 5-7 أيام عمل وشحن سريع 2-3 أيام عمل"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«We offer standard shipping (5-7 business days) and express shipping (2-3 business days).»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الوسم الذي يحمل سؤال الكشف في المثال؟",
       "options": [
-        "summary",
         "details",
         "dialog",
+        "summary",
         "section"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«<summary>What are your shipping options?</summary>»"
     }

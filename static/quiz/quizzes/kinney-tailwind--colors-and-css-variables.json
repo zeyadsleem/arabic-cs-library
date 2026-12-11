@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا ينقل Tailwind الإعداد من JavaScript إلى CSS؟",
       "options": [
-        "الألوان والإعداد عبر `@theme` ومتغيّرات CSS",
         "الاختبارات",
         "الأنواع",
+        "الألوان والإعداد عبر `@theme` ومتغيّرات CSS",
         "الخطوط فقط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ينقل Tailwind الإعداد من JavaScript إلى CSS باستخدام توجيه `@theme` ومتغيّرات CSS.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي توجيه تُضاف الألوان في ملف CSS؟",
       "options": [
-        "@theme",
         "@apply",
+        "@theme",
         "@layer",
         "@import"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«أضف ألوانًا في ملف CSS باستخدام `@theme`»"
     }

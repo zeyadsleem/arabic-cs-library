@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ صنف يُستخدم لتهيئة الذاكرة المؤقتة؟",
       "options": [
-        "`InMemoryCache`",
         "`PersistedCache`",
         "`QueryCache`",
+        "`InMemoryCache`",
         "`CacheStore`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«// Cache configuration for performance\nimport { InMemoryCache»"
     }

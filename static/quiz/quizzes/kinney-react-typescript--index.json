@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
-        "من ورشة React && TypeScript على Frontend Masters",
         "من كتاب React",
         "من توثيق TypeScript",
-        "من مؤتمر"
+        "من مؤتمر",
+        "من ورشة React && TypeScript على Frontend Masters"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«هذه هي ملاحظات ورشة [React && TypeScript](https://frontendmasters.com/workshops/react-typescript-v3/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها لـ [Frontend Masters]»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على أي مستودع سنعمل في المحتوى؟",
       "options": [
-        "react-typescript-labs",
         "react-typescript-workshop",
         "typescript-labs",
+        "react-typescript-labs",
         "react-labs"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«سنعمل على المحتوى في [هذا المستودع](https://github.com/stevekinney/react-typescript-labs).»"
     }

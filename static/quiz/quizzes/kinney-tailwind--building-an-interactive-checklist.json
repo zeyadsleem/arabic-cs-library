@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي أداة تخطيط تبدأ؟",
       "options": [
-        "flexbox",
         "grid",
         "float",
-        "table"
+        "table",
+        "flexbox"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أولًا، لنؤسس تخطيطًا وتباعدًا مناسبين باستخدام flexbox لمحاذاة مربع الاختيار والنص.»"
     }

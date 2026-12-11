@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يسمّي Tailscale الجهاز الجديد إن وُجد جهاز باسم `openclaw`؟",
       "options": [
-        "`openclaw-1`",
         "`openclaw-new`",
         "`openclaw-2`",
-        "لا يمكن الإنشاء"
+        "لا يمكن الإنشاء",
+        "`openclaw-1`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«إن كان لديك جهاز باسم `openclaw` بالفعل، فسيسمّي Tailscale الجديد `openclaw-1`.»"
     }

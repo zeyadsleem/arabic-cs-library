@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما حرّاس الأنواع؟",
       "options": [
-        "استخدام منطق وقت التشغيل ليطمئن TypeScript أن الكائن هو النوع المتوقّع",
         "تحويل الأنواع في وقت الترجمة",
+        "استخدام منطق وقت التشغيل ليطمئن TypeScript أن الكائن هو النوع المتوقّع",
         "توليد المخططات",
         "حذف التحقّق"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«حرّاس الأنواع (type guards) طريقة لاستخدام منطق وقت التشغيل لتطمئن TypeScript»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف يتحقق الحارس من الشكل عبر المخطط؟",
       "options": [
-        "باستدعاء `userSchema.parse(data)`",
         "باستخدام `as any`",
         "بـ`JSON.stringify`",
+        "باستدعاء `userSchema.parse(data)`",
         "بحذف الحقول"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«return userSchema.parse(data);»"
     }

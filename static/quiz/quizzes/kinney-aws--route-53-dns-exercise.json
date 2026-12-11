@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما شكل معرّف المنطقة المستضافة المطلوب؟",
       "options": [
-        "`/hostedzone/Z1234567890ABC`",
         "`Z2FDTNDATAQYW2`",
         "`d111111abcdef8.cloudfront.net`",
-        "`E1A2B3C4D5E6F7`"
+        "`E1A2B3C4D5E6F7`",
+        "`/hostedzone/Z1234567890ABC`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«**معرّف الـ hosted zone** (مثل `/hostedzone/Z1234567890ABC`).»"
     },

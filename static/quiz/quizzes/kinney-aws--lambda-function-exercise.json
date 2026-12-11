@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ نوع يُستخدم من `@types/aws-lambda`؟",
       "options": [
-        "`APIGatewayProxyHandlerV2`",
         "`APIGatewayProxyHandler`",
         "`S3Handler`",
-        "`SQSEvent`"
+        "`SQSEvent`",
+        "`APIGatewayProxyHandlerV2`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يستخدم النوع `APIGatewayProxyHandlerV2` من `@types/aws-lambda`»"
     }

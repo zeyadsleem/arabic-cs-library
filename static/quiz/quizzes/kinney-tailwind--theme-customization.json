@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستخدم Tailwind 4 بدل ملفات إعداد JavaScript؟",
       "options": [
-        "متغيّرات سمة أصلية في CSS",
         "ملفات JSON",
+        "متغيّرات سمة أصلية في CSS",
         "ملفات YAML",
         "متغيّرات Sass"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«بخلاف الإصدارات السابقة التي كانت تعتمد على ملفات إعداد JavaScript، يستخدم Tailwind 4 متغيّرات سمة أصلية في CSS»"
     },

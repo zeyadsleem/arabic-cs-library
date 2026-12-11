@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي صنف يضيف انتقالًا سلسًا للظل؟",
       "options": [
-        "`transition-shadow`",
         "`transition-colors`",
+        "`transition-shadow`",
         "`animate-pulse`",
         "`duration-200`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«class=\"max-w-sm overflow-hidden rounded-lg bg-white shadow-md transition-shadow»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "على ماذا بُنيت البطاقة الحالية؟",
       "options": [
-        "أنماط درس البطاقة",
         "أنماط درس الجدول",
         "أنماط جاهزة من مكتبة",
-        "لا شيء"
+        "لا شيء",
+        "أنماط درس البطاقة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«لدينا بطاقة منتج مصقولة بتنسيق احترافي وتأثيرات تمرير خفيفة، مبنية على أنماط من [درس البطاقة]»"
     }

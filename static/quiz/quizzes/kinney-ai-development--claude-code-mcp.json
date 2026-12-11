@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يمكن أن تسكن الخوادم ذات النطاق المشروع؟",
       "options": [
-        "في `.mcp.json`",
         "في `package.json`",
+        "في `.mcp.json`",
         "في `.env`",
         "في `CLAUDE.md` فقط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يمكن أن تسكن الخوادم ذات النطاق المشروع في `.mcp.json`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الناقلات التي يدعمها Claude Code؟",
       "options": [
-        "`stdio` و HTTP و SSE",
         "`stdio` فقط",
         "WebSocket فقط",
-        "gRPC فقط"
+        "gRPC فقط",
+        "`stdio` و HTTP و SSE"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يدعم Claude Code ناقلات `stdio` و HTTP و SSE.»"
     }

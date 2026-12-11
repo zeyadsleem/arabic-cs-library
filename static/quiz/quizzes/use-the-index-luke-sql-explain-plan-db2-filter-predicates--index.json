@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يعني اختصار SARG؟",
       "options": [
-        "Search ARGument",
         "Sort Argument",
+        "Search ARGument",
         "Scan Argument",
         "Shared Argument"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لأن SARG اختصار لعبارة Search ARGument.»"
     }

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي دالة تُستخدم لبناء مكوّن الزرّ في الشيفرة؟",
       "options": [
-        "`cva`",
         "`clsx`",
         "`twMerge`",
+        "`cva`",
         "`styled`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«const button = cva(»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يضمن TypeScript في كتلة catch عند إرجاع الخطأ؟",
       "options": [
-        "أن الاستجابة تطابق شكل الخطأ المعلَن",
         "أن الخطأ يُحذف",
         "أن الحالة 200",
+        "أن الاستجابة تطابق شكل الخطأ المعلَن",
         "أن الاستجابة نصية"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«TypeScript ensures this matches the error shape we declared»"
     },

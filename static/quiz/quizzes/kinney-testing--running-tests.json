@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين الأمر معرّف؟",
       "options": [
-        "في `package.json`",
         "في `vitest.config.ts`",
         "في `README`",
-        "في `Makefile`"
+        "في `Makefile`",
+        "في `package.json`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«في حالتنا هذه، لدينا الأمر معرّفًا في `package.json`. على سبيل المثال، قد يكون لديك السكربت التالي في `package.json`.»"
     }

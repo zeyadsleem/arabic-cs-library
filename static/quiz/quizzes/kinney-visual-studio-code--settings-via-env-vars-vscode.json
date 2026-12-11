@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي متغيّر بيئة يُستخدم في المثال؟",
       "options": [
-        "`env:WSL_DISTRO_NAME`",
         "`env:HOME`",
+        "`env:WSL_DISTRO_NAME`",
         "`env:PATH`",
         "`env:SHELL`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«\"terminal.integrated.defaultProfile.windows»"
     }

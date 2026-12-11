@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي مواصفتين تُستخدمان؟",
       "options": [
-        "`tests/smoke.spec.ts` و`tests/rate-book.spec.ts`",
         "`tests/playground.spec.ts` و`tests/smoke.spec.ts`",
+        "`tests/smoke.spec.ts` و`tests/rate-book.spec.ts`",
         "مواصفتان جديدتان",
         "لا مواصفات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«مواصفتان من مواصفات Shelf — `tests/smoke.spec.ts` في البادئ و`tests/rate-book.spec.ts` الذي بنيته في المختبر السابق — تعملان على ما يرام.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا تضيف إلى المواصفتين؟",
       "options": [
-        "`test.step` بأثر رجعي ووسمًا وتعليقًا وتحقق `expect.soft`",
         "اختبارات جديدة",
         "حذف خطوات",
+        "`test.step` بأثر رجعي ووسمًا وتعليقًا وتحقق `expect.soft`",
         "تعطيل التحقق"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ومهمتك في هذا المختبر أن تزوّد المواصفتين بـ`test.step` بأثر رجعي، وتوسمهما وسمًا صحيحًا، وتضيف تعليقًا توضيحيًا واحدًا على الأقل، وتُدخل تحقّقًا واحدًا بـ`expect.soft`»"
     }

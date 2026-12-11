@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي توابع يوفّرها Vitest للمحاكاة؟",
       "options": [
-        "`vi.fn()` و`vi.mock()`",
         "`jest.fn()` فقط",
+        "`vi.fn()` و`vi.mock()`",
         "`sinon.spy()`",
         "`mock()` و`spy()`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يوفر Vitest توابع قوية مثل `vi.fn()` و`vi.mock()` لمحاكاة الدوال والوحدات والخدمات التي تعتمد عليها شيفرتك.»"
     }

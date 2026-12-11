@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أكثر طرق التثبيت شيوعًا المذكورة؟",
       "options": [
-        "استخدام Vite وTailwind CLI",
         "Webpack فقط",
         "Parcel فقط",
+        "استخدام Vite وTailwind CLI",
         "Rollup فقط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«يوفّر Tailwind CSS طرق تثبيت متعدّدة تناسب إعدادات المشاريع ومتطلباتها المختلفة. سنغطّي الأكثر شيوعًا: استخدام Vite لسير عمل البناء الحديث، وTailwind CLI»"
     }

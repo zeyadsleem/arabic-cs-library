@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ أداة تولّد أنواع TypeScript من مواصفة OpenAPI؟",
       "options": [
-        "`openapi-typescript`",
         "`orval`",
+        "`openapi-typescript`",
         "`zod-to-openapi`",
         "`prisma-trpc-generator`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«استخدام [`openapi-typescript`](https://npm.im/openapi-typescript) لتوليد الأنواع»"
     },

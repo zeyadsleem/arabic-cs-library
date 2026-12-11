@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يعرض عنوان URL بعد النجاح؟",
       "options": [
-        "`https://example.com` لا نطاق CloudFront",
         "`https://d111111abcdef8.cloudfront.net`",
         "`http://example.com`",
+        "`https://example.com` لا نطاق CloudFront",
         "`https://example.com.s3.amazonaws.com`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«عنوان URL يعرض `https://example.com` (لا نطاق CloudFront»"
     }

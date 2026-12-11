@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة توجّه طلبات HTTP إلى API؟",
       "options": [
-        "`superagent`",
         "`supertest`",
         "`fetch`",
-        "`axios`"
+        "`axios`",
+        "`superagent`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«استخدم `superagent` لتوجيه طلبات HTTP إلى API الخاص بـ Express، و`zod-fixture` لتوليد بيانات **testing (الاختبار)**.»"
     }

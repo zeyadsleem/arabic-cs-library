@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الملفات المستثناة من جمع التغطية في الإعداد؟",
       "options": [
-        "ملفات التعريف وملفات القصص (stories)",
         "كل ملفات tsx",
         "ملفات الاختبار",
+        "ملفات التعريف وملفات القصص (stories)",
         "ملفات الأنماط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«collectCoverageFrom: ['src/**/*.{ts,tsx}', '!src/**/*.d.ts', '!src/**/*.stories.tsx»"
     }

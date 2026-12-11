@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "على أي أساس يبني Turborepo رسم المهام؟",
       "options": [
-        "على علاقات الاعتماد في مدير الحزم ثم تهيئة `turbo.json`",
         "على ملف قفل فقط",
         "على git history",
-        "على `package.json` وحده"
+        "على `package.json` وحده",
+        "على علاقات الاعتماد في مدير الحزم ثم تهيئة `turbo.json`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«ووثائقه صريحة جدًا في أنه مبني فوق مساحات عمل مدير packages، وأنه يستخدم علاقات الاعتماد في مدير packages لتكوين رسم بياني للحزم، ثم يبني رسم مهام من تهيئة `turbo.json` لديك.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من تولّى رعاية Lerna في 2022؟",
       "options": [
-        "Nx",
         "Turborepo",
+        "Nx",
         "Rush",
         "pnpm"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تولّى Nx الرعاية في 2022، وLerna يستخدم Nx لاكتشاف packages والاعتمادات، ويفوّض Lerna إلى مشغّل مهام Nx للتنفيذ المتوازي وـ caching والتوزيع.»"
     }

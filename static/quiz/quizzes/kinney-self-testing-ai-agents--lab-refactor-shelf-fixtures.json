@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما نقطة البداية المُودَعة في البادئ؟",
       "options": [
-        "ملف تجهيزات في `tests/labs/fixtures/fixtures.ts`",
         "ملف اختبار كامل",
         "سير عمل CI",
-        "دليل تشغيل"
+        "دليل تشغيل",
+        "ملف تجهيزات في `tests/labs/fixtures/fixtures.ts`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«أعطاك درس التجهيزات القواعد. وهذا المختبر يجعلك تطبّقها على شيفرة حقيقية. يشحن بادئ Shelf نقطة بداية مُودَعة في `tests/labs/fixtures/fixtures.ts`»"
     },

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبات تؤتمت نمط المغلّف المتكرر؟",
       "options": [
-        "`react2angular` و`ngVue`",
         "`react-dom` و`vue`",
         "`single-spa` و`qiankun`",
+        "`react2angular` و`ngVue`",
         "`webpack` و`vite`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«وتُؤتمت مكتبات مثل `react2angular` و`ngVue` الشكل المتكرر للمغلّف.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى يضيف GraphQL تعقيدًا دون حل مشكلة؟",
       "options": [
-        "حين تكون واجهات REST مصمّمة جيدًا ولا يوجد جلب زائد أو N+1",
         "حين تكون الواجهة بطيئة",
         "حين تتعدد الفرق",
-        "حين تستخدم TypeScript"
+        "حين تستخدم TypeScript",
+        "حين تكون واجهات REST مصمّمة جيدًا ولا يوجد جلب زائد أو N+1"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«فإذا كانت واجهات REST لديك مصمّمة جيدًا وواجهتك الأمامية لا تعاني من الجلب الزائد أو مشكلات N+1، فـGraphQL يضيف تعقيدًا دون حل مشكلة.»"
     }

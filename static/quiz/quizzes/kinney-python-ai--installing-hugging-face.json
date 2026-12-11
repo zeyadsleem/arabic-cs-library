@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الحزمة التي يجب تثبيتها أساسًا لواجهة سطر الأوامر؟",
       "options": [
-        "`huggingface_hub`",
         "`transformers`",
         "`diffusers`",
+        "`huggingface_hub`",
         "`datasets`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ستحتاج أساسًا إلى **تثبيت مكتبة `huggingface_hub`**.»"
     },

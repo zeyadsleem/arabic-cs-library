@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تحدد العنصر نفسه الذي تمرّ عليه بالتحويم؟",
       "options": [
-        "بالضغط مطوّلًا على `Command` في macOS أو `Control` في Windows",
         "بالنقر المزدوج",
         "بالضغط على `Shift`",
-        "بالضغط على `Alt`"
+        "بالضغط على `Alt`",
+        "بالضغط مطوّلًا على `Command` في macOS أو `Control` في Windows"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«اضغط مطوّلًا على مفتاح `Command` في نظام macOS أو مفتاح `Control` في Windows لتحديد العنصر نفسه الذي تمرّ عليه بالتحويم.»"
     }

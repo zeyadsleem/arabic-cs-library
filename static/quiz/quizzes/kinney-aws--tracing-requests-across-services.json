@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يولّده API Gateway لكل طلب وارد؟",
       "options": [
-        "`requestId` في كائن الحدث الذي تتلقاه Lambda",
         "معرّف جلسة",
         "مفتاح API",
+        "`requestId` في كائن الحدث الذي تتلقاه Lambda",
         "رمز حالة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ويولّد API Gateway واحدًا لكل طلب وارد—وهو `requestId` في كائن الحدث الذي تتلقاه Lambda.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما معرّف الترابط لهذا الطلب كله؟",
       "options": [
-        "`requestId` من API Gateway",
         "`LogResult`",
+        "`requestId` من API Gateway",
         "`X-Ray` trace فقط",
         "معرّف الحساب"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«`requestId` من API Gateway يصبح معرّف الترابط لهذا الطلب كله.»"
     }

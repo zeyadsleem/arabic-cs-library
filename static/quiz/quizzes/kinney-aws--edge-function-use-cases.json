@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الحد الذي يجب أن تتّسع له دالتك كاملة عند استخدام CloudFront Functions؟",
       "options": [
-        "10 KB",
         "1 MB",
         "50 MB",
+        "10 KB",
         "37 MB"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«فيجب أن تتّسع دالتك كاملة في 10 KB عند استخدام CloudFront Functions.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "متى تتوفر ترويسة `cloudfront-viewer-country`؟",
       "options": [
-        "فقط إذا كانت تهيئة سلوك الذاكرة المؤقتة تمرّرها",
         "دائمًا",
+        "فقط إذا كانت تهيئة سلوك الذاكرة المؤقتة تمرّرها",
         "في Lambda@Edge فقط",
         "عند تفعيل HTTPS"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«لا تتوفر ترويسة `cloudfront-viewer-country` إلا إذا كانت تهيئة **cache behavior (سلوك الذاكرة المؤقتة)** لديك تمرّرها.»"
     }

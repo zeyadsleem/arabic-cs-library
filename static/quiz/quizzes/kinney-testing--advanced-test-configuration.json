@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما ملف الإعداد الذي يقودنا إليه التخصيص؟",
       "options": [
-        "`vitest.config.ts`",
         "`vite.config.ts`",
         "`package.json`",
+        "`vitest.config.ts`",
         "`.eslintrc`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«Vitest رائع جدًا خارج الصندوق، لكنك تحتاج أحيانًا إلى تخصيص الأشياء لتلائم مشروعك. وهذا يقودنا إلى ملف `vitest.config.ts`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي بيئة تُستخدم في الإعداد المعقول؟",
       "options": [
-        "`jsdom`",
         "`node`",
         "`happy-dom`",
-        "`browser`"
+        "`browser`",
+        "`jsdom`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يمنحك هذا إعدادًا معقولًا — متغيرات عامة متاحة عبر كل الاختبارات، باستخدام `jsdom`»"
     }

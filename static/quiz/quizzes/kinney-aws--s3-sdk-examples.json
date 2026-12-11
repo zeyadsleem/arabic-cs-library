@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث إذا لم تطابق ترويسة `Content-Type` في طلب PUT ما وُقّع؟",
       "options": [
-        "يرفض S3 الطلب بـ `SignatureDoesNotMatch`",
         "يُخزَّن الملف كما هو",
         "يُعاد توجيه الطلب",
-        "يُغيَّر النوع تلقائيًا"
+        "يُغيَّر النوع تلقائيًا",
+        "يرفض S3 الطلب بـ `SignatureDoesNotMatch`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يجب أن تطابق ترويسة `Content-Type` في طلب `PUT` ما وُقّع، وإلا رفض S3 الطلب بـ `SignatureDoesNotMatch`.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يحدث إذا اختلفت منطقة العميل عن منطقة الحاوية؟",
       "options": [
-        "تحصل على `PermanentRedirect` أو 301",
         "يعمل الطلب عادةً",
+        "تحصل على `PermanentRedirect` أو 301",
         "تحصل على 500",
         "يُعاد المحاولة تلقائيًا"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يجب أن تطابق منطقة العميل منطقة الـ bucket، وإلا حصلت على `PermanentRedirect` / 301.»"
     }

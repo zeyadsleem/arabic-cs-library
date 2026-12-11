@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي نداء نظام يُستعمل لإنشاء عملية جديدة؟",
       "options": [
-        "fork()",
         "exec()",
+        "fork()",
         "wait()",
         "exit()"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يُستعمل الـ system call `fork()` لإنشاء process جديدة [C63].»"
     }

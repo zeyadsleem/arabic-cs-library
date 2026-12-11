@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الخطان المستخدمان لنصّ المتن والعناوين كما يذكر بيانات النشر؟",
       "options": [
-        "Linux Libertine للمتن وLinux Biolinum للعناوين",
         "IBM Plex Sans Arabic للمتن وAmiri للعناوين",
         "Inconsolata للمتن وLinux Libertine للعناوين",
-        "Times للمتن وHelvetica للعناوين"
+        "Times للمتن وHelvetica للعناوين",
+        "Linux Libertine للمتن وLinux Biolinum للعناوين"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«والخطوط المستخدمة هي Linux Libertine لنصّ المتن، وLinux Biolinum للعناوين»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أداة يُحوَّل مصدر Texinfo إلى HTML؟",
       "options": [
-        "نسخة معدَّلة من texi2any في حزمة Texinfo 5.1",
         "MathJax",
         "Inkscape",
+        "نسخة معدَّلة من texi2any في حزمة Texinfo 5.1",
         "pandoc"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ويُحوَّل مصدر Texinfo إلى HTML باستخدام نسخة معدَّلة من أداة `texi2any` في حزمة Texinfo 5.1.»"
     },

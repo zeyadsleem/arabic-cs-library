@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يستخدم Tailwind 4 داخليًا؟",
       "options": [
-        "قاعدة CSS `@property`",
         "قاعدة `@layer`",
         "قاعدة `@media`",
-        "قاعدة `@supports`"
+        "قاعدة `@supports`",
+        "قاعدة CSS `@property`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يستخدم Tailwind 4 قاعدة CSS `@property` داخليًا لتفعيل الميزات الحديثة وتحسينات الأداء.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما أول ميزة تُذكر؟",
       "options": [
-        "حركات التدرّجات اللونية",
         "الظلال",
         "الحدود",
+        "حركات التدرّجات اللونية",
         "الشبكة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«1. **gradient animations (حركات التدرّجات اللونية)** - انتقالات سلسة بين نقاط التدرّج»"
     }

@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُشغَّل الأوامر على Railway؟",
       "options": [
-        "عبر `railway ssh` باسم مستخدم البوابة",
         "عبر `git push`",
+        "عبر `railway ssh` باسم مستخدم البوابة",
         "عبر واجهة الويب",
         "عبر Tailscale فقط"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«وتشغّله عبر `railway ssh` باسم مستخدم البوابة، هكذا:»"
     }

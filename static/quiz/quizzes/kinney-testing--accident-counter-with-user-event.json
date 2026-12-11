@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الفرق بين `fireEvent` و`userEvent`؟",
       "options": [
-        "`fireEvent` يطلق الأحداث مباشرة ولا يحاكي سلوك المستخدم بواقعية",
         "`fireEvent` أبطأ",
+        "`fireEvent` يطلق الأحداث مباشرة ولا يحاكي سلوك المستخدم بواقعية",
         "`userEvent` لا يعمل",
         "لا فرق بينهما"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يطلق `fireEvent` الأحداث مباشرة على عناصر DOM، لكنه لا يحاكي سلوك المستخدم بواقعية `userEvent`.»"
     },

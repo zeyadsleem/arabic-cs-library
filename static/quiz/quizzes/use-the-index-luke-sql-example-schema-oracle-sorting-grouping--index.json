@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يحتويه هذا القسم؟",
       "options": [
-        "شيفرة `create` و`insert` وPL/SQL لأمثلة فصل الترتيب والتجميع في Oracle",
         "شرحًا نظريًّا للتجميع",
+        "شيفرة `create` و`insert` وPL/SQL لأمثلة فصل الترتيب والتجميع في Oracle",
         "أمثلة فصل النتائج الجزئية",
         "إعدادات خادم Oracle"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.»"
     }

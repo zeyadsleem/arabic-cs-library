@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي مقتطف يُشغّل بـ`Ctrl+Alt+R`؟",
       "options": [
-        "`ReactFunctionalComponent`",
         "`ReactComponent`",
+        "`ReactFunctionalComponent`",
         "`FunctionalComponent`",
         "`ReactHooks`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يشغّل هذا المقتطف مقتطفًا معرّفًا مسبقًا اسمه `ReactFunctionalComponent` كلما ضغطت `Ctrl+Alt+R`»"
     }

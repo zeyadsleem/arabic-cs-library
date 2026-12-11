@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما العقدة التي يبحث عنها codemod عند البحث عن الاستيرادات؟",
       "options": [
-        "عُقد `ImportDeclaration`",
         "عُقد `JSXElement`",
         "عُقد `VariableDeclarator`",
+        "عُقد `ImportDeclaration`",
         "عُقد `CallExpression`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«فهو يبحث عن عُقد `ImportDeclaration` التي تطابق `source.value` فيها تلك السلسلة.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أيّ استيراد يحدث حاليًا دون أي منع؟",
       "options": [
-        "استيراد `packages/analytics` لمكوّن داخلي مباشرة من `@pulse/users/src/user-list`",
         "استيراد `@pulse/shared` من `apps/dashboard`",
         "استيراد React من الحزمة",
+        "استيراد `packages/analytics` لمكوّن داخلي مباشرة من `@pulse/users/src/user-list`",
         "استيراد `@pulse/ui` من `@pulse/shared`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«لا شيء يمنع حاليًا `packages/analytics` من استيراد مكوّن `UserList` الداخلي مباشرةً من `@pulse/users/src/user-list`، متجاوزًا الواجهة البرمجية العامة للحزمة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا ينبغي ألا تستورد الحزم في القاع أبدًا؟",
       "options": [
-        "حزمًا أعلى منها مثل `apps/dashboard`",
         "حزمًا أدنى منها",
+        "حزمًا أعلى منها مثل `apps/dashboard`",
         "React",
         "حزم مساحة العمل"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ينبغي ألا تستورد packages في القاع (مثل `@pulse/shared`) أبدًا من حزم أعلى منها (مثل `apps/dashboard`).»"
     }

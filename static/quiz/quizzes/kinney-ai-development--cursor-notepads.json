@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أين يصير الإرشاد السلوكي المتكرر في Cursor؟",
       "options": [
-        "في `.cursor/rules/*.mdc` كقاعدة مشروع",
         "في ذاكرة المحادثة",
+        "في `.cursor/rules/*.mdc` كقاعدة مشروع",
         "في `package.json`",
         "في ملف README"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«الإرشاد السلوكي المتكرر يصير قاعدة مشروع في `.cursor/rules/*.mdc`.»"
     },

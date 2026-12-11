@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تُكتب صيغة الوسم في v4؟",
       "options": [
-        "`z.uuid().brand<'UserId'>()`",
         "`z.string().uuid().brand()`",
         "`z.brand('UserId')`",
-        "لا يمكن الوسم في v4"
+        "لا يمكن الوسم في v4",
+        "`z.uuid().brand<'UserId'>()`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«z.uuid().brand<'UserId'>()»"
     }

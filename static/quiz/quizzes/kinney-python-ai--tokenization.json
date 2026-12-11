@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الرمز الذي يحدّد بداية الـsequence؟",
       "options": [
-        "`[CLS]` ورمزه 101",
         "`[SEP]` ورمزه 102",
         "`[PAD]` ورمزه 0",
-        "`[MASK]`"
+        "`[MASK]`",
+        "`[CLS]` ورمزه 101"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«يحدّد **`[CLS]`** (101) بداية الـ sequence، ويُستخدم في مهام الـ classification.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `[PAD]`؟",
       "options": [
-        "يملأ الـsequences الأقصر لتوافق طول الـbatch",
         "يحذف الرموز",
+        "يملأ الـsequences الأقصر لتوافق طول الـbatch",
         "يبدأ الجملة",
         "يفصل المقاطع"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ويملأ **`[PAD]`** (0) الـ sequences الأقصر لتوافق طول الـ batch.»"
     }

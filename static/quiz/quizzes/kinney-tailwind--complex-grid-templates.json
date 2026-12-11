@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "فيمَ تتحكّم أدوات الشبكة في Tailwind؟",
       "options": [
-        "بنية الشبكة ووضع العناصر",
         "الألوان",
+        "بنية الشبكة ووضع العناصر",
         "الخطوط",
         "الظلال"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يوفّر Tailwind CSS **utilities (أدوات)** لتخطيطات **grid (الشبكة)**، تتحكّم في بنية الـ grid وفي وضع العناصر.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي خاصيتي CSS تقابلان هذه الأدوات؟",
       "options": [
-        "`grid-template-columns` و`grid-template-rows`",
         "`grid-gap` و`grid-auto-flow`",
         "`flex` و`order`",
-        "`columns` و`rows`"
+        "`columns` و`rows`",
+        "`grid-template-columns` و`grid-template-rows`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تقابل utilities الـ Tailwind خاصيتي CSS `grid-template-columns` و`grid-template-rows` لتعريف **grid tracks (مسارات الشبكة)**»"
     }

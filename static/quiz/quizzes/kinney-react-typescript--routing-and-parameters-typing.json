@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي مكتبات توجيه حديثة تُذكر؟",
       "options": [
-        "React Router وTanStack Router وNext.js App Router",
         "Vue Router فقط",
         "SvelteKit فقط",
+        "React Router وTanStack Router وNext.js App Router",
         "Angular Router فقط"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع.»"
     }

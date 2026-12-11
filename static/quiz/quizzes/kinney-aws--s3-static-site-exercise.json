@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تتحقق من ظهور الحاوية في القائمة؟",
       "options": [
-        "`aws s3 ls --region us-east-1`",
         "`aws s3api get-bucket-policy`",
         "`aws s3 sync`",
-        "`aws s3api put-public-access-block`"
+        "`aws s3api put-public-access-block`",
+        "`aws s3 ls --region us-east-1`"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«شغّل `aws s3 ls --region us-east-1` وتأكد من ظهور bucket في القائمة.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كم ملفًا يجب أن ترى عند سرد محتوى الحاوية؟",
       "options": [
-        "الملفات الأربعة كلها",
         "ملف واحد",
+        "الملفات الأربعة كلها",
         "ملفان",
         "عشرة ملفات"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«شغّل `aws s3 ls s3://my-frontend-app-assets/ --region us-east-1` وتأكد من رؤية الملفات الأربعة كلها»"
     }

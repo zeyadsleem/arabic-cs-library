@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يضبطه المثال لملفات JavaScript؟",
       "options": [
-        "`tabSize` على 2",
         "`tabSize` على 4",
         "تمكين `pylint`",
+        "`tabSize` على 2",
         "تعطيل الأنواع"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«بينما يضبط `tabSize` على 2»"
     }

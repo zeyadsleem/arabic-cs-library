@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي لغة كُتب SWC؟",
       "options": [
-        "Rust",
         "Go",
+        "Rust",
         "C++",
         "Zig"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«SWC مُجمِّع JavaScript/TypeScript من الجيل التالي مكتوب بـ Rust.»"
     }

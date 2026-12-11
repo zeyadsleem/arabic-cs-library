@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ سياسة مُدارة يجب تجنّب استخدامها خارج مستخدم المسؤول؟",
       "options": [
-        "`AdministratorAccess`",
         "`AmazonS3ReadOnlyAccess`",
+        "`AdministratorAccess`",
         "`AWSLambdaBasicExecutionRole`",
         "`ReadOnlyAccess`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«تجنّب استخدام AWS managed policy `AdministratorAccess` في أي شيء عدا admin user الخاص بك.»"
     }

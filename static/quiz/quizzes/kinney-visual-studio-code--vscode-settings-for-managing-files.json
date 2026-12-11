@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "أي فئة إعدادات تضبط تعامل المحرّر مع الملفات والمجلدات ومساحات العمل؟",
       "options": [
-        "Files and Workspaces",
         "Editor",
         "Terminal",
-        "Extensions"
+        "Extensions",
+        "Files and Workspaces"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«تتيح لك فئة الإعدادات **Files and Workspaces** ضبط طريقة تعامل Visual Studio Code مع الملفات والمجلدات ومساحات العمل، ما يبسّط إدارة المشاريع وربط أنواع الملفات.»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل النمط \"**/*.conf\": \"ini\"؟",
       "options": [
-        "يعامل كل ملفات .conf كملفات INI",
         "يحذف ملفات .conf",
+        "يعامل كل ملفات .conf كملفات INI",
         "ينشئ ملفات .conf",
         "يمنع تعديل ملفات .conf"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«\"**/*.conf\": \"ini\" // Treat all .conf files as INI files»"
     }

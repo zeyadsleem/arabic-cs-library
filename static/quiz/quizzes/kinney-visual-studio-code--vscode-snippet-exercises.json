@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما البادئة الخاصة بمقتطف الدالة غير المتزامنة؟",
       "options": [
-        "`asyncfunc`",
         "`func`",
         "`arrfunc`",
+        "`asyncfunc`",
         "`class`"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«**دالة غير متزامنة:** طوّر مقتطفًا بادئته `asyncfunc` يولّد تعريف دالة TypeScript غير متزامنة.»"
     }

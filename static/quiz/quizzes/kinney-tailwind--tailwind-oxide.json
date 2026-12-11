@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأي لغة بُني Oxide؟",
       "options": [
-        "Rust",
         "Go",
+        "Rust",
         "C++",
         "JavaScript"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«**مبني بـ Rust»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف يقارن محلّل CSS المخصص بـPostCSS؟",
       "options": [
-        "أسرع مرتين",
         "أبطأ",
         "بمثل سرعته",
+        "أسرع مرتين",
         "لا يوجد محلّل"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«**محلّل CSS مخصص:** أسرع مرتين»"
     }

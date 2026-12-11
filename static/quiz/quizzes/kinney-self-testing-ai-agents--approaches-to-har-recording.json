@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أي واجهة يستخدم الأسلوب الذي عرضه الدرس السابق؟",
       "options": [
-        "`page.routeFromHAR` مع `update: true`",
         "`page.route` فقط",
+        "`page.routeFromHAR` مع `update: true`",
         "`request.get`",
         "`context.addCookies`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`.»"
     }

@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الجدول الذي ينشئه السكربت وبكم صفّ؟",
       "options": [
-        "جدول `EMPLOYEES` بألف صفّ",
         "جدول `SALES` بألف صفّ",
         "جدول `EMPLOYEES` بمئة صفّ",
+        "جدول `EMPLOYEES` بألف صفّ",
         "جدول `PRODUCTS` بألف صفّ"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
     }

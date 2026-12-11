@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ مدير حزم يتبع نموذج `node_modules` الأكثر ألفة؟",
       "options": [
-        "npm",
         "pnpm",
+        "npm",
         "Yarn PnP",
         "Bun"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يتبع npm نموذج `node_modules` الأكثر ألفة.»"
     }
