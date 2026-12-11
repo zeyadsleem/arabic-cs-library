@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,7 +85,7 @@
   
   
   <p>
-    تحدّد حزمة <code>io</code> واجهة <code>io.Reader</code>،
+    تحدّد حزمة <code>io</code> interface (الواجهة) <code>io.Reader</code>،
 
 
     التي تمثّل طرف القراءة لتدفّق من البيانات.
@@ -94,13 +94,13 @@
 
   
   <p>
-    تحتوي مكتبة غو القياسية على <a href="https://cs.opensource.google/search?q=Read%5C(%5Cw%2B%5Cs%5C%5B%5C%5Dbyte%5C)&ss=go%2Fgo" target="_blank" rel="noopener noreferrer">تنفيذات كثيرة</a> لهذه الواجهة، منها الملفات، واتصالات الشبكة، وأدوات الضغط، وأدوات التشفير، وغيرها.
+    تحتوي مكتبة Go القياسية على <a href="https://cs.opensource.google/search?q=Read%5C(%5Cw%2B%5Cs%5C%5B%5C%5Dbyte%5C)&ss=go%2Fgo" target="_blank" rel="noopener noreferrer">تنفيذات كثيرة</a> لهذه الـ interface، منها الملفات، واتصالات الشبكة، وأدوات الضغط، وأدوات التشفير، وغيرها.
   </p>
   
 
   
   <p>
-    لواجهة <code>io.Reader</code> طريقة <code>Read</code>:
+    للـ interface <code>io.Reader</code> method (طريقة) <code>Read</code>:
   </p>
   
 
@@ -110,10 +110,10 @@
 
   
   <p>
-    <code>Read</code> يملأ شريحة البايتات المعطاة بالبيانات ويُرجع عدد البايتات
+    <code>Read</code> يملأ slice (شريحة) الـ bytes (البايتات) المعطاة بالبيانات ويُرجع عدد الـ bytes
 
 
-    التي مُلئت وقيمة خطأ. ويُرجع خطأ <code>io.EOF</code> عندما يصل التدفّق
+    التي مُلئت وقيمة error (خطأ). ويُرجع error <code>io.EOF</code> عندما يصل التدفّق
 
 
     إلى نهايته.
@@ -128,7 +128,7 @@
     <a href="https://go.dev/pkg/strings/#Reader" target="_blank" rel="noopener noreferrer"><code>strings.Reader</code></a>
 
 
-    وتستهلك خرجه بمقدار 8 بايتات في كل مرة.
+    وتستهلك خرجه بمقدار 8 bytes في كل مرة.
   </p>
   
 
@@ -198,7 +198,7 @@
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -206,8 +206,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

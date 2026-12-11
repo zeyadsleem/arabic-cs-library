@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -777,7 +777,7 @@ Segmentation fault (core dumped)
 <p>قد يكون في program errors وصول إلى memory المكدّس والـ memory العامة لا يستطيع Valgrind إيجادها. غير أن هذه الـ errors تؤدي إلى سلوك program خاطئ أو انهيار program شبيه بالسلوك الذي قد يحدث مع access errors إلى memory الكومة. فمثلاً، قد تؤدي الكتابة فوق مواقع memory تتجاوز حدود مصفوفة معلَنة ساكنةً على المكدّس إلى تغيير values متغيّرات محلية أخرى «بشكل غامض» أو إلى الكتابة فوق حالة محفوظة على المكدّس تُستخدم للعودة من استدعاء function، ما يؤدي إلى انهيار عند عودة الـ function. وقد تساعد خبرة استخدام Valgrind لerrors memory الكومة المبرمجَ على تحديد errors مشابهة في الوصول إلى memory المكدّس والـ memory العامة وإصلاحها.</p>
 <h3 id="332-how-to-use-memcheck-كيفية-استخدام-memcheck" dir="ltr">3.3.2. How to Use Memcheck <bdi dir="rtl">(كيفية استخدام Memcheck) <span class="content-anchor" id="_how_to_use_memcheck"></span></bdi></h3>
 <p>نوضّح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على برنامج مثال، <a href="https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c">valgrindbadprog.c</a>، يحتوي على عدة أخطاء في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع كل خطأ). ويشغّل Valgrind أداة Memcheck افتراضيًا، ونعتمد على هذا السلوك الافتراضي في مقتطفات الشيفرة التالية. ويمكنك تحديد أداة Memcheck صراحةً بالخيار <code>--tool=memcheck</code>. وفي أقسام لاحقة سنستدعي أدوات تحليل أخرى من Valgrind بالخيار <code>--tool</code>.</p>
-<p>لتشغيل Memcheck، صرّف برنامج <code>valgrindbadprog.c</code> أولًا بالعلامة <code>-g</code> لتضيف معلومات التنقيح إلى الملف التنفيذي (مثل <code>a.out</code>). ثم شغّل الملف التنفيذي بـ <code>valgrind</code>. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:</p>
+<p>لتشغيل Memcheck، صرّف برنامج <code>valgrindbadprog.c</code> أولًا بالعلامة <code>-g</code> لتضيف معلومات تصحيح الأخطاء إلى الملف التنفيذي (مثل <code>a.out</code>). ثم شغّل الملف التنفيذي بـ <code>valgrind</code>. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:</p>
 <pre><code class="language-bash">$ gcc -g valgrindbadprog.c
 $ valgrind -v ./a.out
 
@@ -913,7 +913,7 @@ $ ddd ./a.out
 <pre><code class="language-bash">$ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 </code></pre>
 <h3 id="351-using-gdb-to-examine-binary-code-استخدام-gdb-لفحص-الشيفرة-الثنائية" dir="ltr">3.5.1. Using GDB to Examine Binary Code <bdi dir="rtl">(استخدام GDB لفحص الشيفرة الثنائية) <span class="content-anchor" id="_using_gdb_to_examine_binary_code"></span></bdi></h3>
-<p>نعرض في هذا القسم بعض أوامر GDB المفيدة لتنقيح برنامج C قصير على مستوى شيفرة لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:</p>
+<p>نعرض في هذا القسم أمثلة من أوامر GDB لتنقيح برنامج C قصير على مستوى شيفرة لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:</p>
 <table>
 <thead>
 <tr>
@@ -1000,7 +1000,7 @@ $ gdb ./simpleops
 <p>يعرض DDD عرض code لغة التجميع للـ program باختيار خيار القائمة <em>View</em> ← <em>Machine Code Window</em>. وينشئ هذا الخيار نافذة فرعية جديدة بها قائمة code لغة التجميع للـ program (قد ترغب على الأرجح في تغيير حجم هذه النافذة لتكبيرها).</p>
 <p>لعرض جميع values registers الـ program في نافذة منفصلة، فعّل خيار القائمة <em>Status</em> ← <em>Registers</em>.</p>
 <h3 id="353-gdb-assembly-code-debugging-commands-and-examples-أوامر-وأمثلة-تصحيح-شيفرة-لغة-التجميع-في-gdb" dir="ltr">3.5.3. GDB Assembly Code Debugging Commands and Examples <bdi dir="rtl">(أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) <span class="content-anchor" id="_gdb_assembly_code_debugging_commands_and_examples"></span></bdi></h3>
-<p>فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند التنقيح على مستوى شيفرة لغة التجميع (انظر <a href="https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands">قسم أوامر GDB الشائعة</a> لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في <code>print</code> و<code>x</code>):</p>
+<p>فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند تصحيح الأخطاء على مستوى شيفرة لغة التجميع (انظر <a href="https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands">قسم أوامر GDB الشائعة</a> لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في <code>print</code> و<code>x</code>):</p>
 <p><code>disass</code>: تفكيك شيفرة function أو نطاق من العناوين.</p>
 <pre><code>disass &lt;func_name&gt;   # Lists assembly code for function
 disass &lt;start&gt; &lt;end&gt; # Lists assembly instructions between start &amp; end address
@@ -1228,7 +1228,7 @@ $6 = 1
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1236,8 +1236,8 @@ $6 = 1
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

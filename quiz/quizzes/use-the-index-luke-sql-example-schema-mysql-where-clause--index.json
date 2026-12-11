@@ -18,6 +18,54 @@
         "0"
       ],
       "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
+    },
+    {
+      "id": "no-function-index-needed",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يحتاج البحث غير الحسّاس لحالة الأحرف في MySQL إلى فهرس قائم على الدوال؟",
+      "options": [
+        "لأنّ الترتيب المحرّفي الافتراضي غير حسّاس لحالة الأحرف",
+        "لأنّ الفهرس العادي يحوّل القيم إلى أحرف كبيرة",
+        "لأنّ الأسماء مولَّدة كلها بحالة أحرف واحدة متطابقة",
+        "لأنّ MySQL يخزّن الأسماء بلا حالة أحرف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم MySQL ترتيباً محرّفياً غير حسّاس لحالة الأحرف افتراضياً.»"
+    },
+    {
+      "id": "udf-in-generated",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يمكن استخدام دالة معرّفة من المستخدم في عمود مولَّد في MySQL؟",
+      "options": [
+        "لأنّ الدوال المعرّفة تعيد أنواعاً غير مدعومة",
+        "لأنّ ذلك يمنع استخدام محرّك InnoDB",
+        "لأنّ MySQL يمنع ذلك حتى للدوال الحتمية",
+        "لأنّ الأعمدة المولَّدة لا تُفهرس أصلاً"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«لا يمكن استخدام الدوال المعرّفة من المستخدم»"
+    },
+    {
+      "id": "generated-column-index",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يحصل السكربت على فهرس على UPPER(last_name) في MySQL 5.7؟",
+      "options": [
+        "بعمود مولَّد يخزّن UPPER(last_name) وفهرس عليه",
+        "بفهرس فريد على last_name مع شرط دالة",
+        "بفهرس مباشر على التعبير UPPER(last_name)",
+        "بتحويل العمود إلى ترتيب حسّاس لحالة الأحرف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ALTER TABLE employees ADD COLUMN last_name_up VARCHAR(255) AS (UPPER(last_name));»"
     }
   ]
 }

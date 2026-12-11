@@ -1,0 +1,71 @@
+{
+  "id": "mooc/auxiliary/support-and-assistance",
+  "title": "Support and Assistance (الدعم والمساعدة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/auxiliary/support-and-assistance//campus-room",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُعقد حصص الإرشاد في الحرم الجامعي؟",
+      "options": [
+        "في قناة Discord الصوتية",
+        "في قاعة المحاضرات الرئيسية",
+        "في مكتب المدرّس في الحرم",
+        "في القاعة Exactum BK107"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصفحة تحدّد القاعة بالاسم، وتذكر Discord بديلاً ومكمّلاً لا مكاناً للحصص الحضورية."
+    },
+    {
+      "id": "/book/mooc/auxiliary/support-and-assistance//schedule-update",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُحدَّث مواعيد الإرشاد بحسب الصفحة؟",
+      "options": [
+        "في مطلع سبتمبر مع مواعيد أكثر",
+        "لا تُحدَّث، بل تبقى ثابتة دائماً",
+        "في مطلع أغسطس قبل بدء الدورة",
+        "في مطلع أكتوبر بعد أول أسبوع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "التحديث معلن في مطلع سبتمبر، والمواعيد المعروضة تحمل تاريخ تحديث صريحاً هو 3 سبتمبر."
+    },
+    {
+      "id": "/book/mooc/auxiliary/support-and-assistance//english-channels",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي قناتين تذكرهما الصفحة للدعم بالإنجليزية؟",
+      "options": [
+        "ohjelmoinnin_mooc_help و ohjelmoinnin_mooc_ask",
+        "ohjelmoinnin_mooc_english و ohjelmoinnin_mooc_voice",
+        "ohjelmoinnin_mooc_finnish و ohjelmoinnin_mooc_text",
+        "ohjelmoinnin_mooc_chat و ohjelmoinnin_mooc_text_english"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تسمّي قناة نصية وأخرى صوتية للدعم الإنجليزي، وتنصح بالنظر إليهما خصوصاً."
+    },
+    {
+      "id": "/book/mooc/auxiliary/support-and-assistance//teacher-presence",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يتوفّر المدرّس في قنوات Discord بحسب الصفحة؟",
+      "options": [
+        "في أوقات الإرشاد فقط، دون الرسائل الخاصة",
+        "في أوقات الإرشاد، ويردّ على الرسائل الخاصة",
+        "في كل الأوقات، ولا يردّ على الرسائل الخاصة",
+        "قبل الاختبار فقط، في القناة الإنجليزية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التوفّر مرتبط بأوقات الإرشاد، والردّ على الرسائل الخاصة مذكور صريحاً إلى جانبه."
+    }
+  ]
+}

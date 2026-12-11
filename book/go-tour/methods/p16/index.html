@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,19 +85,19 @@
   
   
   <p>
-    إن <i>التبديل حسب النوع</i> بنية تتيح إجراء عدة تأكيدات للنوع بالتتابع.
+    إن <i>type switch (التبديل حسب النوع)</i> بنية تتيح إجراء عدة type assertions بالتتابع.
   </p>
   
 
   
   <p>
-    يشبه التبديل حسب النوع تعليمة switch العادية، لكن الحالات في التبديل حسب النوع
+    يشبه الـ type switch تعليمة switch العادية، لكن الحالات في التبديل حسب النوع
 
 
-    تحدّد أنواعًا (لا قيمًا)، وتُقارَن تلك القيم مع
+    تحدّد types (لا قيمًا)، وتُقارَن تلك القيم مع
 
 
-    نوع القيمة التي تحتوي عليها قيمة الواجهة المعطاة.
+    type القيمة التي تحتوي عليها قيمة الـ interface (الواجهة) المعطاة.
   </p>
   
 
@@ -114,31 +114,31 @@ default:
 
   
   <p>
-    للتصريح في التبديل حسب النوع الصيغة نفسها التي لتأكيد النوع <code>i.(T)</code>،
+    للتصريح في الـ type switch الصيغة نفسها التي لـ type assertion <code>i.(T)</code>،
 
 
-    لكن يُستبدَل النوع المحدّد <code>T</code> بالكلمة المحجوزة <code>type</code>.
+    لكن يُستبدَل النوع المحدّد <code>T</code> بالـ keyword (الكلمة المحجوزة) <code>type</code>.
   </p>
   
 
   
   <p>
-    تختبر تعليمة switch هذه ما إذا كانت قيمة الواجهة <code>i</code>
+    تختبر الـ statement (التعليمة) switch هذه ما إذا كانت قيمة الـ interface <code>i</code>
 
 
     تحتوي على قيمة من النوع <code>T</code> أو <code>S</code>.
 
 
-    في كلٍّ من الحالتين <code>T</code> و<code>S</code>، سيكون المتغير <code>v</code> من النوع
+    في كلٍّ من الحالتين <code>T</code> و<code>S</code>، سيكون الـ variable (المتغير) <code>v</code> من الـ type
 
 
     <code>T</code> أو <code>S</code> على الترتيب، وسيحتوي على القيمة التي تحتوي عليها <code>i</code>.
 
 
-    في حالة default (عندما لا يوجد تطابق)، يكون المتغير <code>v</code>
+    في حالة default (عندما لا يوجد تطابق)، يكون الـ variable <code>v</code>
 
 
-    من نوع الواجهة نفسه ويحمل القيمة نفسها التي تحملها <code>i</code>.
+    من type الـ interface نفسه ويحمل القيمة نفسها التي تحملها <code>i</code>.
   </p>
   
 
@@ -218,7 +218,7 @@ default:
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -226,8 +226,8 @@ default:
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

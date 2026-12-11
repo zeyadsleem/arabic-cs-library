@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,13 +85,13 @@
   
   
   <p>
-    من الشائع إلحاق عناصر جديدة بشريحة، ولذلك توفّر Go دالة مدمجة
+    من الشائع إلحاق عناصر جديدة بـ slice، ولذلك توفّر Go function (دالة) مدمجة
 
 
     هي <code>append</code>. ويصف <a href="https://go.dev/pkg/builtin/#append" target="_blank" rel="noopener noreferrer">توثيق</a>
 
 
-    الحزمة المدمجة الدالة <code>append</code>.
+    الحزمة المدمجة الـ function <code>append</code>.
   </p>
   
 
@@ -101,28 +101,28 @@
 
   
   <p>
-    المعامل الأول <code>s</code> للدالة <code>append</code> هو شريحة من النوع <code>T</code>، والبقية هي
+    المعامل الأول <code>s</code> للـ function <code>append</code> هو slice من الـ type (النوع) <code>T</code>، والبقية هي
 
 
-    قيم من النوع <code>T</code> تُلحَق بالشريحة.
+    قيم من الـ type <code>T</code> تُلحَق بالـ slice.
   </p>
   
 
   
   <p>
-    القيمة الناتجة من <code>append</code> هي شريحة تحتوي على جميع عناصر
+    القيمة الناتجة من <code>append</code> هي slice تحتوي على جميع عناصر
 
 
-    الشريحة الأصلية، بالإضافة إلى القيم المقدَّمة.
+    الـ slice الأصلية، بالإضافة إلى القيم المقدَّمة.
   </p>
   
 
   
   <p>
-    إذا كانت المصفوفة الكامنة لـ <code>s</code> أصغر من أن تستوعب جميع القيم المعطاة، فستُخصَّص ذاكرة لمصفوفة أكبر.
+    إذا كانت الـ array (المصفوفة) الكامنة لـ <code>s</code> أصغر من أن تستوعب جميع القيم المعطاة، فستُخصَّص ذاكرة لـ array أكبر.
 
 
-    وستشير الشريحة المُعادة إلى المصفوفة التي خُصّصت لها الذاكرة
+    وستشير الـ slice المُعادة إلى الـ array التي خُصّصت لها الذاكرة
 
 
     حديثًا.
@@ -131,7 +131,7 @@
 
   
   <p>
-    (لمعرفة المزيد عن الشرائح، اقرأ مقالة <a href="https://go.dev/blog/go-slices-usage-and-internals" target="_blank" rel="noopener noreferrer">الشرائح: الاستخدام وآلية العمل الداخلية</a>.)
+    (لمعرفة المزيد عن الـ slices، اقرأ مقالة <a href="https://go.dev/blog/go-slices-usage-and-internals" target="_blank" rel="noopener noreferrer">الشرائح: الاستخدام وآلية العمل الداخلية</a>.)
   </p>
   
 
@@ -204,7 +204,7 @@
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -212,8 +212,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

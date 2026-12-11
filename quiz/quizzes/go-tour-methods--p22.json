@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p22",
+  "title": "Exercise: Readers (تمرين: القرّاء)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/go-tour/methods/p22//read-signature",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التوقيع الذي يجب أن يُضاف إلى MyReader في هذا التمرين؟",
+      "options": [
+        "Write([]byte) (int, error) بدل Read",
+        "Read([]byte) (int, error) كما يشير التعليق",
+        "Read() (string, error) بلا أي وسيط",
+        "Validate([]byte) (int, error) في main مباشرةً"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "التعليق في الشيفرة يطلب الدالة Read بهذا التوقيع بالضبط، وهو ما تفحصه reader.Validate."
+    },
+    {
+      "id": "/book/go-tour/methods/p22//infinite-stream",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما معنى أن يُنتج النوع تدفّقاً لا نهائياً من المحرف A؟",
+      "options": [
+        "أن الدالة تعيد سلسلة واحدة طويلة مرةً",
+        "أن كل نداء يعيد محارف A بلا نهاية",
+        "أن الدالة تخزّن كل المحارف في الذاكرة",
+        "أن الدالة تعيد خطأ عند نهاية المحارف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "اللانهاية هنا في عدد المحارف المتاحة لا في حجم الذاكرة: لا نهاية للتدفّق ولا خطأ عند بلوغ آخره."
+    },
+    {
+      "id": "/book/go-tour/methods/p22//empty-struct",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا تحتوي MyReader على أي حقل؟",
+      "options": [
+        "لأن الحقول تُعرَّف في main فقط",
+        "لأن البنى الفارغة أسرع في التنفيذ",
+        "لأن Validate ترفض الأنواع ذات الحقول",
+        "لأنها لا تحتاج حالة بين النداءات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المحرف المعاد ثابت لا يعتمد على نداء سابق، فالنوع الفارغ يكفي لحمل السلوك وحده."
+    },
+    {
+      "id": "/book/go-tour/methods/p22//validate-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما دور reader.Validate(MyReader{}) في دالة main؟",
+      "options": [
+        "تضيف دالة Read إلى النوع تلقائياً",
+        "تنشئ نسخة من MyReader وتطبعها",
+        "تفحص أن النوع يلبّي واجهة Reader",
+        "تشغّل حلقة لا نهائية من المحارف"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "التمرين يُقاس بفحص يمرّره الحزمة reader، فلا بد أن يحقّق النوع الواجهة المطلوبة قبل أن ينجح."
+    }
+  ]
+}

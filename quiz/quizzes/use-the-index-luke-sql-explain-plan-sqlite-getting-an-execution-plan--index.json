@@ -18,6 +18,38 @@
         "2"
       ],
       "explanation": "«يقدّم SQLite مستويين مختلفين لخطط التنفيذ: (1) شيفرة الآلة للآلة الافتراضية؛ (2) **query plan (خطة الاستعلام)** عالية المستوى.»"
+    },
+    {
+      "id": "explain-query-plan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُسترجع خطة الاستعلام عالية المستوى في SQLite؟",
+      "options": [
+        "بإضافة EXPLAIN QUERY PLAN قبل الأمر",
+        "بتشغيل EXPLAIN ANALYZE بعد الأمر",
+        "بإضافة EXPLAIN قبل الأمر وحده",
+        "بأمر SHOW PLAN داخل الجلسة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك أن تسبق أي أمر SQL اعتباطي بـexplain query plan لاسترجاع خطة الاستعلام»"
+    },
+    {
+      "id": "scan-constant-row",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني SCAN CONSTANT ROW في مثال SQLite؟",
+      "options": [
+        "مسح فهرس ثابت على عمود",
+        "قراءة صف ثابت دون جدول",
+        "خطأ في صياغة خطة الاستعلام",
+        "مسح جدول كامل بصف واحد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المثال يختار RANDOM() دون أي جدول، فتظهر الخطة «SCAN CONSTANT ROW»."
     }
   ]
 }

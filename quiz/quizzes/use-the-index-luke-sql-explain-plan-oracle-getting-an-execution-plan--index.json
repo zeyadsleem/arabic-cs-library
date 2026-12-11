@@ -34,6 +34,38 @@
         "2"
       ],
       "explanation": "«للحصول على جميع إحصاءات زمن التشغيل، مثل زمن كل عملية، يجب تفعيل جمع هذه القيم أولاً.»"
+    },
+    {
+      "id": "gather-hint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التلميح الذي يفعّل جمع إحصاءات زمن التشغيل لجملة واحدة في Oracle؟",
+      "options": [
+        "ALLSTATS داخل تعليق في الجملة",
+        "GATHER_PLAN_STATISTICS داخل تعليق",
+        "COST داخل تعليق في الجملة",
+        "STATISTICS_LEVEL داخل التعليق"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بإضافة التلميح /*+ GATHER_PLAN_STATISTICS */»"
+    },
+    {
+      "id": "sql-area",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من أين تقرأ الحزمة DBMS_XPLAN خطة التنفيذ؟",
+      "options": [
+        "من ذاكرة الجلسة قبل تنفيذ الجملة",
+        "من جدول إحصاءات دائم في القاعدة",
+        "من ملف تتبّع منفصل على القرص",
+        "من منطقة SQL بعد تنفيذ الجملة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«تستطيع الحزمة DBMS_XPLAN عرض خطط التنفيذ من منطقة SQL.»"
     }
   ]
 }

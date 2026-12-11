@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -375,7 +375,7 @@
 <li><strong>misses السعة</strong> <span class="latin-unit" dir="ltr">(capacity misses)</span>: تخزّن الـ cache مجموعة جزئية من الـ memory الرئيسية، والمثالي أن تخزّن <em>بالضبط</em> المجموعة الجزئية التي يستخدمها البرنامج فعلًا. لكن إذا كان البرنامج يستخدم من الـ memory أكثر مما يتّسع له الـ cache، فإنه لا يستطيع أن يجد <em>كل</em> البيانات التي يريدها فيها، فيقع في misses.</li>
 <li><strong>misses التعارض</strong> <span class="latin-unit" dir="ltr">(conflict misses)</span>: لتقليل تعقيد إيجاد الـ data، تحدّ بعض تصاميم الـ caches من المواضع التي يمكن أن تقيم فيها الـ data، وقد تؤدي هذه القيود إلى misses. فمثلًا، قد ينتهي الأمر ببرنامج، حتى لو لم تكن الـ cache المُخطَّطة مباشرة ممتلئة تمامًا، إلى أن يخطّط عنوانَي متغيّرين كثيرَي الاستخدام إلى الموضع نفسه في الـ cache. وفي هذه الحالات، يُخلي كل وصول إلى أحد المتغيّرين الآخر من الـ cache، لأنهما يتنافسان على سطر الـ cache نفسه.</li>
 </ul>
-<p>ويتوقف التكرار النسبي لكل نوع من الـ misses على نمط وصول البرنامج إلى الـ memory. لكن تصميم الـ cache، عمومًا، لا يؤثر أساسًا، ما لم يتغيّر حجمه، إلا في معدل misses التعارض. ومع أن الـ caches المُخطَّطة مباشرة أقل تعقيدًا من التصاميم الأخرى، فإنها أكثرها معاناة من التعارضات.</p>
+<p>ويتوقف التكرار النسبي لكل نوع من الـ misses على نمط وصول البرنامج إلى الـ memory. لكن تصميم الـ cache، عمومًا، يؤثر أساسًا في معدل misses التعارض دون زيادة حجم الـ cache. ومع أن الـ caches المُخطَّطة مباشرة أقل تعقيدًا من التصاميم الأخرى، فإنها أكثرها معاناة من التعارضات.</p>
 <p>وبديل الـ cache المُخطَّطة مباشرة هو الـ cache <em>الترابطية</em>. فالتصميم الترابطي يمنح الـ cache مرونة الاختيار بين أكثر من موضع لتخزين منطقة من الـ memory. وبديهيًا، يقلّل تعدّد مواضع التخزين احتمال التعارض، لكنه يزيد التعقيد أيضًا، لأن مواضع أكثر يجب فحصها في كل وصول.</p>
 <p>وتتيح الـ cache <strong>fully associative (الترابطية الكاملة)</strong> لأي منطقة من الـ memory أن تحتل أي موضع في الـ cache. وتقدّم الـ caches الترابطية الكاملة أكبر قدر من المرونة، لكنها أيضًا الأعلى تعقيدًا في البحث والإخلاء، لأن كل موضع يجب أن يُنظر فيه في الوقت نفسه في أي عملية. ومع أن الـ caches الترابطية الكاملة قيّمة في بعض التطبيقات الصغيرة المتخصصة (مثل <a href="https://diveintosystems.org/book/C13-OS/vm.html#_making_page_accesses_faster">TLB</a>)، فإن تعقيدها العالي يجعلها غير مناسبة عمومًا لـ cache معالج عامة الغرض.</p>
 <p>وتحتل الـ caches <strong>set associative (ترابط المجموعات)</strong> موقعًا وسطًا بين التصميمين المُخطَّط مباشرة والترابطي الكامل، ما يجعلها مناسبة جيدًا للمعالجات عامة الغرض. وفي cache ترابط المجموعات، تخطّط كل منطقة من الـ memory إلى <strong>cache set (مجموعة ذاكرة مؤقتة)</strong> واحدة بالضبط، لكن كل مجموعة تخزّن عدة سطور cache. وعدد السطور المسموح به في المجموعة بُعد ثابت من أبعاد الـ cache، وتخزّن الـ caches الترابطية للمجموعات عادةً من سطرين إلى ثمانية سطور في المجموعة.</p>
@@ -700,7 +700,7 @@ $ <span class="hljs-built_in">cat</span> /sys/devices/system/cpu/cpu0/cache/inde
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -708,8 +708,8 @@ $ <span class="hljs-built_in">cat</span> /sys/devices/system/cpu/cpu0/cache/inde
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

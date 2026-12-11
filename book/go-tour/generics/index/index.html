@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,13 +85,13 @@
   
   
   <p>
-    يمكن كتابة دوال Go لتعمل على أنواع متعددة باستخدام معاملات الأنواع. وتظهر
+    يمكن كتابة دوال Go لتعمل على types (أنواع) متعددة باستخدام type parameters (معاملات الأنواع). وتظهر
 
 
-    معاملات الأنواع الخاصة بالدالة بين قوسين مربعين، قبل
+    الـ type parameters الخاصة بالـ function (الدالة) بين قوسين مربعين، قبل
 
 
-    وسائط الدالة.
+    arguments (وسائط) الـ function.
   </p>
   
 
@@ -101,25 +101,25 @@
 
   
   <p>
-    يعني هذا التصريح أن <code>s</code> شريحة من أي نوع <code>T</code> يستوفي
+    يعني هذا التصريح أن <code>s</code> slice (شريحة) من أي type <code>T</code> يستوفي
 
 
-    القيد المضمّن <code>comparable</code>. و<code>x</code> أيضًا قيمة من النوع نفسه.
+    الـ constraint (القيد) المضمّن <code>comparable</code>. و<code>x</code> أيضًا قيمة من الـ type نفسه.
   </p>
   
 
   
   <p>
-    <code>comparable</code> قيد مفيد يتيح استخدام العاملين <code>==</code> و
+    <code>comparable</code> constraint مفيد يتيح استخدام العاملين <code>==</code> و
 
 
-    <code>!=</code> على قيم النوع. في هذا المثال، نستخدمه لمقارنة
+    <code>!=</code> على قيم الـ type. في هذا المثال، نستخدمه لمقارنة
 
 
-    قيمة بجميع عناصر الشريحة حتى نجد تطابقًا. تعمل دالة <code>Index</code> هذه
+    قيمة بجميع عناصر الـ slice حتى نجد تطابقًا. تعمل function <code>Index</code> هذه
 
 
-    مع أي نوع يدعم المقارنة.
+    مع أي type يدعم المقارنة.
   </p>
   
 
@@ -180,7 +180,7 @@
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -188,8 +188,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

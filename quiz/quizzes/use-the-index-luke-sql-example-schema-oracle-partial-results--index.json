@@ -18,6 +18,38 @@
         "3"
       ],
       "explanation": "«ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع»"
+    },
+    {
+      "id": "restart-vs-continue",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "ما الفرق بين الطريقتين s_restart وs_continue في التنقّل بين الصفحات؟",
+      "options": [
+        "الأولى تعمل على الفهرس والثانية على الجدول",
+        "الأولى تجلب مئة صف والثانية عشرة صفوف",
+        "الأولى تستخدم rownum والثانية تستخدم rowid",
+        "الأولى تعدّ من البداية والثانية تكمل من آخر صف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«CURSOR s_continue (sec IN NUMBER, c IN last_fetched) IS»"
+    },
+    {
+      "id": "cover-order-by-index",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ فهرس يُستخدم في النهج الذي يغطّي بند order by؟",
+      "options": [
+        "scale_slow على section وid1 وid2",
+        "فهرس المفتاح الأساسي للجدول",
+        "فهرس على العمود id2 وحده",
+        "scale_fast على section وid2 وid1"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«CREATE INDEX scale_slow ON scale_data (section, id1, id2);»"
     }
   ]
 }

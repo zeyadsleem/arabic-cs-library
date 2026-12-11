@@ -10,14 +10,62 @@
       "prompt": "من أين يأتي نهج اختبار قابلية التوسّع في استعلامات Top-N؟",
       "options": [
         "من فصل الاختبار وقابلية التوسّع",
-        "من فصل الربط",
         "من فصل بند WHERE",
+        "من فصل الربط",
         "من فصل الفرز والتجميع"
       ],
       "answer": [
         "0"
       ],
       "explanation": "«ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع»"
+    },
+    {
+      "id": "offset-vs-keyset",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف تختلف sql_restart عن sql_continue في جلب الصفحات؟",
+      "options": [
+        "الأولى تستخدم FETCH NEXT والثانية OFFSET",
+        "الأولى تعمل على الجدول والثانية على الفهرس",
+        "الأولى تستخدم OFFSET والثانية تقارن بآخر مفتاح",
+        "الأولى تجلب كل الصفحات دفعة واحدة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«OFFSET 100*page FETCH NEXT 100 ROWS ONLY»"
+    },
+    {
+      "id": "window-no-index",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يستفيد PostgreSQL حتى الإصدار 9.1 من الفهرس في دوال النوافذ؟",
+      "options": [
+        "لأنّ ORDER BY داخل النافذة يُلغى دائماً",
+        "لأنّه يقرأ الجدول كاملاً ويفرزه دون Limit",
+        "لأنّ دوال النوافذ لا تدعم الفهارس أصلاً",
+        "لأنّ ROW_NUMBER يمنع استخدام الفهرس"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تقرأ قاعدة البيانات الجدول بأكمله (Seq Scan) وترتّبه (Sort).»"
+    },
+    {
+      "id": "pg-fast-index",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ فهرس يُستخدم في نهج Top-N المتدفّق في سكربت PostgreSQL؟",
+      "options": [
+        "فهرس على العمود id2 وحده",
+        "scale_slow على SECTION وID1 وID2",
+        "scale_fast على SECTION وID2 وID1",
+        "فهرس المفتاح الأساسي للجدول"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«CREATE INDEX scale_fast ON scale_data (SECTION, ID2, ID1);»"
     }
   ]
 }

@@ -18,6 +18,54 @@
         "0"
       ],
       "explanation": "«ينشئ ما يلي جدول مبيعات ثانياً بفهرس عنقودي وفهرس ثانوي على `SALE_DATE`.»"
+    },
+    {
+      "id": "rand-seed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُنفَّذ SELECT RAND(0) قبل الإدراج في سكربت SQL Server؟",
+      "options": [
+        "لتسريع الإدراج في الجدول العنقودي",
+        "لمنع تكرار المفاتيح الأساسية",
+        "لأنّ RANDOM_DATE تتطلّب بذرة صريحة",
+        "لتثبيت البذرة فتتكرّر القيم العشوائية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تثبّت البذرة تسلسل القيم العشوائية فيتكرّر المثال نفسه في كل تشغيل: «SELECT RAND(0);»"
+    },
+    {
+      "id": "maxrecursion",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يُستخدم OPTION(MAXRECURSION 2000) في الاستعلام؟",
+      "options": [
+        "لأنّ الجدول يحتوي ألفي صف فقط في الإدراج",
+        "لتجنّب خطأ تجاوز حجم الدفعة في الذاكرة",
+        "لأنّ ORDER BY يحتاج إلى خيار صريح دائماً",
+        "لأنّ المولّد يحتاج دورات أكثر من الافتراضي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«OPTION(MAXRECURSION 2000)»"
+    },
+    {
+      "id": "helper-functions",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الدالتان المساعدتان اللتان يتطلّبهما سكربت SQL Server؟",
+      "options": [
+        "NEWID وRAND",
+        "RANDOM_STRING وRANDOM_INT",
+        "RANDOM_DATE وGET_AGE",
+        "RANDOM_DATE وRANDOM_INT"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«يتطلب الدالتين المساعدتين RANDOM_DATE وRANDOM_INT»"
     }
   ]
 }

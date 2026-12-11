@@ -18,6 +18,54 @@
         "3"
       ],
       "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    },
+    {
+      "id": "pg-timing",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تقيس الدالة test_write_scalability زمن كل أمر في PostgreSQL؟",
+      "options": [
+        "بفارق CURRENT_TIMESTAMP بين الأمرين",
+        "بفارق NOW بين بداية المعاملة ونهايتها",
+        "بفارق CLOCK_TIMESTAMP قبل الأمر وبعده",
+        "بعدد الصفوف المتأثّرة في كل أمر"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«strt := CLOCK_TIMESTAMP();»"
+    },
+    {
+      "id": "pg-delete-check",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "لماذا يعيد run_delete القيمة NULL عندما لا تُحذف الصفوف المطلوبة كلها؟",
+      "options": [
+        "لأنّ الدالة تُستدعى خارج المعاملة دائماً",
+        "لأنّ الحذف فشل في المعاملة فتُلغى كلها",
+        "لأنّ الصفوف المحذوفة تُحسب مرّتين في العدّ",
+        "لأنّه يتحقّق من مطابقة الصفوف المتأثّرة للمطلوب"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«RETURN CASE WHEN aff = n THEN 'delete' ELSE NULL END;»"
+    },
+    {
+      "id": "pg-update-one",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "أيّ عمود يُحدَّث في run_update_one على الجدول scale_write_3؟",
+      "options": [
+        "id5، وهو عمود غير مفهرس",
+        "id3، فيتأثّر فهرس واحد فقط",
+        "id2، فيتأثّر فهران في الجدول",
+        "id1، وهو أوّل عمود في كل فهرس"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«WHEN 3 THEN -- one index updated UPDATE scale_write_3 SET id3 = r WHERE id1=d1;»"
     }
   ]
 }

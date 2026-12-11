@@ -50,27 +50,27 @@
     <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
     <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
     <script src="../../../../quiz/arabic-quiz.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BWIVMKbW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/O8gBNnEi.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Cddd6o7o.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dvs2rBWZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ECT7S7Et.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B6nJmtiI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DxWT1rAf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/ChKve10t.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.B1Y9K2UJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CKnBao6R.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BF4NY3YB.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D_d0fHXf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B0WuIQug.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CVRLskO4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CGDIsLKf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CQHg5nXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/D207zXwf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DRh5Nvnv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkdN8k3g.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/88EJhyBr.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BKuqSeVd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Csr_6A5h.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dbg5MfsC.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.D0ZG4u6d.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Crdbkm1k.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Be7MqGrY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CGdY6LH_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DS5jhxYc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/q4y0uIPA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dz0sLbOv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/7yyyn50Y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
@@ -85,7 +85,7 @@
   
   
   <p>
-    رأينا كيف تُعدّ القنوات وسيلة رائعة للاتصال بين مسارات التنفيذ الخفيفة.
+    رأينا كيف تُعدّ الـ channels (القنوات) وسيلة رائعة للاتصال بين الـ goroutines (مسارات التنفيذ الخفيفة).
   </p>
   
 
@@ -94,19 +94,19 @@
     لكن ماذا لو لم نحتج إلى الاتصال؟ ماذا لو أردنا فقط التأكد من أن
 
 
-    مسار تنفيذ خفيفًا واحدًا فقط يمكنه الوصول إلى متغير في كل مرة لتجنب التعارضات؟
+    واحدًا من الـ goroutines فقط يمكنه الوصول إلى variable (متغير) في كل مرة لتجنب التعارضات؟
   </p>
   
 
   
   <p>
-    يُسمّى هذا المفهوم <i>التنافي المتبادل</i>، والاسم المتعارف عليه لبنية البيانات التي توفره هو <i>قفل التنافي المتبادل</i>.
+    يُسمّى هذا المفهوم <i>mutual exclusion (التنافي المتبادل)</i>، والاسم المتعارف عليه لبنية البيانات التي توفره هو <i>قفل التنافي المتبادل</i>.
   </p>
   
 
   
   <p>
-    توفر مكتبة Go القياسية التنافي المتبادل باستخدام
+    توفر مكتبة Go القياسية الـ mutual exclusion باستخدام
 
 
     <a href="https://go.dev/pkg/sync/#Mutex" target="_blank" rel="noopener noreferrer"><code>sync.Mutex</code></a> وتابعيه:
@@ -126,13 +126,13 @@
     يمكننا تحديد كتلة من الشيفرة لتُنفّذ في ظل التنافي المتبادل بإحاطتها
 
 
-    باستدعاءَي <code>Lock</code> و<code>Unlock</code> كما هو موضح في الطريقة <code>Inc</code>.
+    باستدعاءَي <code>Lock</code> و<code>Unlock</code> كما هو موضح في الـ method (الطريقة) <code>Inc</code>.
   </p>
   
 
   
   <p>
-    يمكننا أيضًا استخدام <code>defer</code> لضمان تحرير قفل التنافي المتبادل كما في الطريقة <code>Value</code>.
+    يمكننا أيضًا استخدام <code>defer</code> لضمان تحرير قفل التنافي المتبادل كما في الـ method <code>Value</code>.
   </p>
   
 
@@ -206,7 +206,7 @@
 			
 			<script>
 				{
-					__sveltekit_1j6bdch = {
+					__sveltekit_17ikc9q = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -214,8 +214,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWIVMKbW.js"),
-						import("../../../../_app/immutable/entry/app.B1Y9K2UJ.js")
+						import("../../../../_app/immutable/entry/start.Cddd6o7o.js"),
+						import("../../../../_app/immutable/entry/app.CKnBao6R.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

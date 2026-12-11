@@ -34,6 +34,38 @@
         "0"
       ],
       "explanation": "«تمسح عملية `Seq Scan` العلاقة (الجدول) بأكملها كما هي مخزّنة على القرص»"
+    },
+    {
+      "id": "bitmap-vs-index-scan",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "prompt": "كيف يختلف مسح البتات عن Index Scan العادي؟",
+      "options": [
+        "يجلب كل المؤشرات ثم يزورها بترتيب فيزيائي",
+        "يجلب مؤشراً واحداً ويزور صفه فوراً",
+        "يقرأ الجدول كاملاً ثم يرشّح الصفوف",
+        "يبني فهرساً مؤقتاً في الذاكرة لكل صف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما bitmap scan (مسح البتات) فيجلب جميع مؤشرات الصفوف من الفهرس دفعة واحدة»"
+    },
+    {
+      "id": "hashaggregate-order",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ عملية تجميع في PostgreSQL لا تتطلّب مجموعة مرتّبة مسبقاً؟",
+      "options": [
+        "GroupAggregate لأنّها متدفّقة بالكامل",
+        "Limit لأنّها توقف التجميع مبكراً",
+        "HashAggregate لأنّها تستخدم جدول تجزئة",
+        "Sort ثم GroupAggregate في خطوتين"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ولا تتطلب عملية HashAggregate»"
     }
   ]
 }
