@@ -1,0 +1,14 @@
+[
+  {
+    "course": "use-the-index-luke",
+    "ar": "توسع أفقي",
+    "en": ["horizontal scalability", "scale-out"],
+    "reason": "the source uses both English terms for the one concept of adding machines; neither Arabic name is ambiguous to a reader"
+  },
+  {
+    "course": "use-the-index-luke",
+    "ar": "ذاكرة مؤقتة لخطط التنفيذ",
+    "en": ["execution plan cache", "plan cache"],
+    "reason": "the source's short form plan cache and its full form name the same cache; the Arabic name is not ambiguous"
+  }
+]
