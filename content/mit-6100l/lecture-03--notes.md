@@ -167,7 +167,7 @@ while <condition>:
     ...
 ```
 
-- يُقيَّم `<condition>` إلى **boolean (قيمة منطقية)**.
+- يُقيَّم `<condition>` إلى **boolean (منطقي)**.
 - إذا كان `<condition>` يساوي `True`، نفّذ جميع الخطوات داخل كتلة شيفرة `while`.
 - افحص `<condition>` مرة أخرى.
 - كرر حتى يصبح `<condition>` مساويًا لـ `False`.

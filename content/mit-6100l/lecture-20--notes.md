@@ -62,7 +62,7 @@ title: "Fitness tracker: an OOP example (المحاضرة 20: مثال البر�
 - **Start Time (وقت البداية)**
 - **End Time (وقت النهاية)**
 - **Heart Rate (معدل ضربات القلب)**
-- **Kind (النوع)**
+- **Kind (الصنف النوع)**
 - **Calories (السعرات الحرارية)**
 - **Distance (المسافة)**
 

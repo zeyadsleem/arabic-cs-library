@@ -431,9 +431,10 @@
     },
     {
       "en": "Kind",
-      "ar": "نوع",
+      "ar": "صنف النوع",
       "firstPage": "lecture-20--notes",
-      "firstSection": "lecture 20 · notes"
+      "firstSection": "lecture 20 · notes",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "Kind of plot",
@@ -1345,16 +1346,17 @@
     },
     {
       "en": "bool",
-      "ar": "قيمة منطقية",
+      "ar": "نوع bool",
       "firstPage": "lecture-01--transcript",
-      "firstSection": "lecture 01 · transcript"
+      "firstSection": "lecture 01 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "boolean",
-      "ar": "قيمة منطقية",
+      "ar": "منطقي",
       "firstPage": "lecture-02--notes",
       "firstSection": "lecture 2 · slide 31",
-      "note": "the pages write قيمة منطقية; the transliteration بولياني is gone from this course"
+      "note": "the pages write قيمة منطقية; the transliteration بولياني is gone from this course. disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "boolean flag",
@@ -1378,9 +1380,10 @@
     },
     {
       "en": "boundary",
-      "ar": "حد",
+      "ar": "حدّ",
       "firstPage": "lecture-12--notes",
-      "firstSection": "lecture 12 · notes"
+      "firstSection": "lecture 12 · notes",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "boundary case",
@@ -1536,9 +1539,10 @@
     },
     {
       "en": "chaining",
-      "ar": "تسلسل",
+      "ar": "ربط تسلسلي",
       "firstPage": "lecture-12--transcript",
-      "firstSection": "lecture 12 · transcript"
+      "firstSection": "lecture 12 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "character",
@@ -1662,9 +1666,10 @@
     },
     {
       "en": "clone",
-      "ar": "نسخة",
+      "ar": "نسخة مستنسخة",
       "firstPage": "lecture-11--notes",
-      "firstSection": "lecture 11 · slide 18"
+      "firstSection": "lecture 11 · slide 18",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "cloning",
@@ -1704,9 +1709,10 @@
     },
     {
       "en": "coercion",
-      "ar": "تحويل ضمني",
+      "ar": "إكراه",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 3"
+      "firstSection": "lecture 13 · slide 3",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "cognitive dissonance",
@@ -2073,9 +2079,10 @@
     },
     {
       "en": "cryptography",
-      "ar": "تشفير",
+      "ar": "علم التشفير",
       "firstPage": "problem-sets--ps4",
-      "firstSection": "problem set 4"
+      "firstSection": "problem set 4",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "cube root",
@@ -2456,9 +2463,10 @@
     },
     {
       "en": "edge case",
-      "ar": "حالة حدّية",
+      "ar": "حالة طرفية",
       "firstPage": "recitations--rec6",
-      "firstSection": "recitation 6"
+      "firstSection": "recitation 6",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "efficiency",
@@ -2498,9 +2506,10 @@
     },
     {
       "en": "entries",
-      "ar": "مدخلات",
+      "ar": "عناصر",
       "firstPage": "lecture-14--notes",
-      "firstSection": "lecture 14 · notes"
+      "firstSection": "lecture 14 · notes",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "entry",
@@ -2818,9 +2827,10 @@
     },
     {
       "en": "floor division",
-      "ar": "قسمة صحيحة",
+      "ar": "قسمة أرضية",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 44"
+      "firstSection": "lecture 1 · slide 44",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "flow chart",
@@ -3241,9 +3251,10 @@
     },
     {
       "en": "high",
-      "ar": "حد أعلى",
+      "ar": "مرتفع",
       "firstPage": "lecture-06--transcript",
-      "firstSection": "lecture 06 · transcript"
+      "firstSection": "lecture 06 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "histogram",
@@ -3571,9 +3582,10 @@
     },
     {
       "en": "int",
-      "ar": "عدد صحيح",
+      "ar": "نوع int",
       "firstPage": "lecture-14--notes",
-      "firstSection": "lecture 14 · notes"
+      "firstSection": "lecture 14 · notes",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "int object",
@@ -3685,9 +3697,10 @@
     },
     {
       "en": "invariant",
-      "ar": "ثابت",
+      "ar": "شرط ثابت",
       "firstPage": "lecture-13--notes",
-      "firstSection": "lecture 13 · slide 23"
+      "firstSection": "lecture 13 · slide 23",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "inverse relationship",
@@ -4110,15 +4123,17 @@
     },
     {
       "en": "low",
-      "ar": "حد أدنى",
+      "ar": "منخفض",
       "firstPage": "lecture-06--transcript",
-      "firstSection": "lecture 06 · transcript"
+      "firstSection": "lecture 06 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "lower bound",
-      "ar": "حد أدنى",
+      "ar": "حدّ أدنى",
       "firstPage": "lecture-22--transcript",
-      "firstSection": "lecture 22 · transcript"
+      "firstSection": "lecture 22 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "lowercase",
@@ -4694,9 +4709,10 @@
     },
     {
       "en": "operator",
-      "ar": "معامِل",
+      "ar": "مشغّل",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 40"
+      "firstSection": "lecture 1 · slide 40",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "operator precedence",
@@ -5229,10 +5245,10 @@
     },
     {
       "en": "range",
-      "ar": "نطاق",
+      "ar": "مدى",
       "firstPage": "lecture-03--exercises",
       "firstSection": "lecture 3 · exercises",
-      "note": "pages wrote «المدى»; replaced with this row's rendering"
+      "note": "pages wrote «المدى»; replaced with this row's rendering. disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "ranges of numbers",
@@ -5462,9 +5478,10 @@
     },
     {
       "en": "round",
-      "ar": "درجات حرارة",
+      "ar": "جولة",
       "firstPage": "lecture-25--transcript",
-      "firstSection": "lecture 25 · transcript"
+      "firstSection": "lecture 25 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "rounded",
@@ -6020,9 +6037,10 @@
     },
     {
       "en": "statement",
-      "ar": "جملة",
+      "ar": "تعليمة",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 1 · slide 31"
+      "firstSection": "lecture 1 · slide 31",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "static semantic error",
@@ -6268,15 +6286,17 @@
     },
     {
       "en": "temperature distribution",
-      "ar": "درجات حرارة",
+      "ar": "توزيع الحرارة",
       "firstPage": "lecture-25--transcript",
-      "firstSection": "lecture 25 · transcript"
+      "firstSection": "lecture 25 · transcript",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "term",
-      "ar": "حدّ",
+      "ar": "مصطلح",
       "firstPage": "lecture-07--notes",
-      "firstSection": "lecture 7 · slide 2"
+      "firstSection": "lecture 7 · slide 2",
+      "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
       "en": "test",

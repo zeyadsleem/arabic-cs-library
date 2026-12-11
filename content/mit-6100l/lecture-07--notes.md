@@ -189,7 +189,7 @@ def is_even( i ):
 ## Slide 16: **How to think about writing a function, continued** (الشريحة 16: كيف تفكّر في كتابة دالة)
 
 - هل تستطيع أن تجعل الشيفرة أنظف؟
-  - `i%2` **boolean (قيمة منطقية)** تُقيَّم إلى `True`/`False` أصلًا.
+  - `i%2` **boolean (منطقي)** تُقيَّم إلى `True`/`False` أصلًا.
 
 ```python
 def is_even( i ):
