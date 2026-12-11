@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 7: التفكيك (Decomposition) والتجريد (Abstraction) والدوال (Functions)"
+title: "Lecture 7: Decomposition, abstraction, functions (المحاضرة 7: التفكيك والتجريد والدوال)"
 lang: ar
 ---
 

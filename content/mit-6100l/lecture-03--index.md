@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 3: التكرار (Iteration)"
+title: "Lecture 3: Iteration (المحاضرة 3: التكرار)"
 lang: ar
 ---
 

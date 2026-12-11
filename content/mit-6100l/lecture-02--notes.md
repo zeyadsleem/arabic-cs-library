@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-02
 slug: notes
 lang: ar
-title: "المحاضرة 2: شرائح السلاسل النصية والإدخال/الإخراج والتفريع كاملة"
+title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: شرائح السلاسل النصية والإدخال/الإخراج والتفريع كاملة)"
 ---
 
 # Strings, input/output, and branching (المحاضرة 2: السلاسل النصية والإدخال/الإخراج والتفريع)
@@ -225,7 +225,7 @@ s = 'b'+s[1:len(s)]
 
 ## Slide 14: **Printing** (الشريحة 14: الطباعة)
 
-- تُستخدم لإخراج الأشياء إلى **console**.
+- تُستخدم لإخراج الأشياء إلى الـ console.
 
 ```text
 In [11]: 3+2
