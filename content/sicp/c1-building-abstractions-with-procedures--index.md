@@ -351,7 +351,7 @@ circumference
 
 تستخدم Lisp الـ applicative order، جزئيًّا بسبب الكفاءة الإضافيّة المتحصّلة من تجنّب التقييم المتكرّر لتعبيراتٍ مثل `(+ 5 1)` و`(* 5 2)` المذكورين أعلاه، والأهمّ من ذلك، لأنّ الـ normal order يصبح أعقدَ بكثيرٍ في التعامل حين نترك عالم الـ procedures التي يمكن نمذجتها بالـ substitution. ومن جهةٍ أخرى، قد يكون الـ normal order أداةً بالغة القيمة، وسنفحص بعض تبعاته في [الفصل 3](https://sarabander.github.io/sicp/html/Chapter-3.xhtml#Chapter-3) و[الفصل 4](https://sarabander.github.io/sicp/html/Chapter-4.xhtml#Chapter-4).[^16]
 
-#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمسندات) {#sec-1-1-6}
+#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمحمولات) {#sec-1-1-6}
 
 والقوّة التعبيريّة لصنف الـ procedures التي يمكننا تعريفها في هذه المرحلة محدودةٌ جدًّا، لأنّه ليس لدينا طريقةٌ لاختبار predicates ولأداء عمليّاتٍ مختلفة بحسب نتيجة الاختبار. فنحن لا نستطيع، مثلًا، تعريف procedure يحسب القيمة المطلقة لعددٍ باختبار ما إذا كان العدد موجبًا أو سالبًا أو صفرًا واتّخاذ إجراءاتٍ مختلفة في الحالات المختلفة وفقًا للقاعدة $| x | = \begin{cases} x & \text{if} x > 0 , \\ 0 & \text{if} x = 0 , \\ − x & \text{if} x < 0. \end{cases}$ وهذا البناء يُسمّى **case analysis (تحليل الحالات)**، وهناك special form في Lisp لترميز case analysis كهذا. وتُسمّى `cond` (وهو اختصارٌ لـ«conditional»)، وتُستخدم كما يلي:
 

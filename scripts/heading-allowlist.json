@@ -33,5 +33,12 @@
     "kind": "clipped-arabic",
     "text": "Slide 46: **print statements** (الشريحة 46: جملة print)",
     "reason": "Recorded correction: the heading said تعليمة print, and statement is جملة; same reason as slide 44 in lecture 7."
+  },
+  {
+    "course": "sicp",
+    "page": "content/sicp/c1-building-abstractions-with-procedures--index.md",
+    "kind": "clipped-arabic",
+    "text": "#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمحمولات) {#sec-1-1-6}",
+    "reason": "Recorded correction: the heading said المسندات while the course's glossary row and every page say محمول for predicate, and المسند appeared once in the whole course. The Arabic changed on purpose; the reason is in the commit message that made it."
   }
 ]

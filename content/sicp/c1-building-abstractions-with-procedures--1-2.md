@@ -298,7 +298,7 @@ $a ← a + b , b ← a .$
          (* b (fast-expt b (- n 1))))))
 ```
 
-حيث يُعرَّف **predicate (المسند)** الذي يختبر كون عددٍ صحيحٍ زوجيًّا بدلالة الـ **primitive procedure (procedure الأوّليّ)** ‏`remainder` بواسطة
+حيث يُعرَّف **predicate (محمول)** الذي يختبر كون عددٍ صحيحٍ زوجيًّا بدلالة الـ **primitive procedure (procedure الأوّليّ)** ‏`remainder` بواسطة
 
 ```scheme
 (define (even? n)
