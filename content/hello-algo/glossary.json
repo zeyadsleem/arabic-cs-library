@@ -22,6 +22,24 @@
       "firstSection": "6.3"
     },
     {
+      "en": "adjacency",
+      "ar": "تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "adjacency list",
+      "ar": "قائمة تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "adjacency matrix",
+      "ar": "مصفوفة تجاور",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
       "en": "avalanche effect",
       "ar": "تأثير الانهيار الجليدي",
       "firstPage": "chapter_hashing--hash_algorithm",
@@ -100,6 +118,12 @@
       "firstSection": "7.1"
     },
     {
+      "en": "connected graphs",
+      "ar": "رسوم بيانية متصلة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
       "en": "data integrity check",
       "ar": "فحص سلامة البيانات",
       "firstPage": "chapter_hashing--hash_algorithm",
@@ -136,16 +160,35 @@
       "firstSection": "6.3"
     },
     {
+      "en": "directed graphs",
+      "ar": "رسوم بيانية موجّهة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "disconnected graphs",
+      "ar": "رسوم بيانية غير متصلة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
       "en": "edge",
       "ar": "ضلع",
       "firstPage": "chapter_tree--binary_tree",
-      "firstSection": "7.1"
+      "firstSection": "7.1",
+      "note": "the tree chapter glosses the singular edge (الضلع); the graph chapter glosses the plural edges (أضلاع)"
     },
     {
       "en": "full binary tree",
       "ar": "شجرة ثنائية ممتلئة",
       "firstPage": "chapter_tree--binary_tree",
       "firstSection": "7.1"
+    },
+    {
+      "en": "graph",
+      "ar": "رسم بياني",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "hash algorithm",
@@ -170,6 +213,12 @@
       "ar": "خريطة تجزئة",
       "firstPage": "chapter_hashing--hash_map",
       "firstSection": "6.1"
+    },
+    {
+      "en": "hash set",
+      "ar": "مجموعة تجزئة",
+      "firstPage": "chapter_graph--graph_traversal",
+      "firstSection": "9.2"
     },
     {
       "en": "hash table",
@@ -206,6 +255,12 @@
       "ar": "كفاءة عالية",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "in-degree",
+      "ar": "درجة داخلية",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "lazy deletion",
@@ -276,10 +331,22 @@
       "firstSection": "6.2"
     },
     {
+      "en": "out-degree",
+      "ar": "درجة خارجية",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
       "en": "password storage",
       "ar": "تخزين كلمات المرور",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "path",
+      "ar": "مسار",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     },
     {
       "en": "perfect binary tree",
@@ -337,6 +404,12 @@
       "firstSection": "8.3"
     },
     {
+      "en": "undirected graphs",
+      "ar": "رسوم بيانية غير موجّهة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
       "en": "unidirectionality",
       "ar": "أحادية الاتجاه",
       "firstPage": "chapter_hashing--hash_algorithm",
@@ -347,6 +420,18 @@
       "ar": "توزيع منتظم",
       "firstPage": "chapter_hashing--hash_algorithm",
       "firstSection": "6.3"
+    },
+    {
+      "en": "vertices",
+      "ar": "رؤوس",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "weighted graphs",
+      "ar": "رسوم بيانية موزونة",
+      "firstPage": "chapter_graph--graph",
+      "firstSection": "9.1"
     }
   ]
 }
