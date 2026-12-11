@@ -1,7 +1,7 @@
 {
   "course": "use-the-index-luke",
   "source": "Use The Index, Luke! by Markus Winand",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "en": "access predicate",
@@ -29,7 +29,7 @@
     },
     {
       "en": "anti-patterns",
-      "ar": "أنماطاً مضادة شائعة",
+      "ar": "أنماط مضادة شائعة",
       "firstPage": "sql-where-clause",
       "firstSection": "2"
     },
@@ -59,13 +59,13 @@
     },
     {
       "en": "bind peeking",
-      "ar": "التطلّع إلى معاملات الربط",
+      "ar": "تطلّع إلى معاملات الربط",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
     },
     {
       "en": "bitmap index",
-      "ar": "الفهرس النقطي",
+      "ar": "فهرس نقطي",
       "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
       "firstSection": "2.4.3"
     },
@@ -83,13 +83,13 @@
     },
     {
       "en": "cluster",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "sql-clustering",
       "firstSection": "5"
     },
     {
       "en": "clustered index",
-      "ar": "الفهرس العنقودي",
+      "ar": "فهرس عنقودي",
       "firstPage": "sql-clustering-index-organized-clustered-index",
       "firstSection": "5.3"
     },
@@ -119,7 +119,7 @@
     },
     {
       "en": "collations",
-      "ar": "الترتيبات المحرّفية",
+      "ar": "ترتيبات محرّفية",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
     },
@@ -137,31 +137,31 @@
     },
     {
       "en": "compiler",
-      "ar": "المترجم",
+      "ar": "مترجم",
       "firstPage": "sql-where-clause-bind-parameters",
       "firstSection": "2.3"
     },
     {
       "en": "compiling",
-      "ar": "الترجمة",
+      "ar": "ترجمة",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
     {
       "en": "computed columns",
-      "ar": "الأعمدة المحسوبة",
+      "ar": "أعمدة محسوبة",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
     },
     {
       "en": "concatenated index",
-      "ar": "فهرساً مُسلسلاً",
+      "ar": "فهرس مُسلسل",
       "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
       "firstSection": "2.1.2"
     },
     {
       "en": "concatenated indexes",
-      "ar": "الفهارس المُسلسلة",
+      "ar": "فهارس مُسلسلة",
       "firstPage": "sql-where-clause-the-equals-operator",
       "firstSection": "2.1"
     },
@@ -173,7 +173,7 @@
     },
     {
       "en": "constant expressions",
-      "ar": "التعبيرات الثابتة",
+      "ar": "تعبيرات ثابتة",
       "firstPage": "sql-where-clause-null-not-null-constraint",
       "firstSection": "2.6.2"
     },
@@ -185,7 +185,7 @@
     },
     {
       "en": "cost-based optimizers",
-      "ar": "المُحسِّنات القائمة على التكلفة، CBO",
+      "ar": "مُحسِّنات قائمة على التكلفة، CBO",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
@@ -245,13 +245,13 @@
     },
     {
       "en": "deferrable constraints",
-      "ar": "القيود القابلة للتأجيل",
+      "ar": "قيود قابلة للتأجيل",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
       "firstSection": "2.1.1"
     },
     {
       "en": "degenerated index",
-      "ar": "الفهرس المتدهور",
+      "ar": "فهرس متدهور",
       "firstPage": "sql-anatomy-slow-indexes",
       "firstSection": "1.3"
     },
@@ -269,7 +269,7 @@
     },
     {
       "en": "deterministic functions",
-      "ar": "الدوال الحتمية",
+      "ar": "دوال حتمية",
       "firstPage": "sql-where-clause-partial-and-filtered-indexes",
       "firstSection": "2.5"
     },
@@ -293,7 +293,7 @@
     },
     {
       "en": "dynamic SQL",
-      "ar": "SQL الديناميكي",
+      "ar": "SQL ديناميكي",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
     },
@@ -305,7 +305,7 @@
     },
     {
       "en": "empty string",
-      "ar": "السلسلة الفارغة",
+      "ar": "سلسلة فارغة",
       "firstPage": "sql-where-clause-null",
       "firstSection": "2.6"
     },
@@ -317,7 +317,7 @@
     },
     {
       "en": "eventual consistency",
-      "ar": "الاتساق النهائي",
+      "ar": "اتساق نهائي",
       "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
       "firstSection": "3.3"
     },
@@ -365,7 +365,7 @@
     },
     {
       "en": "filtered",
-      "ar": "المُرشَّحة",
+      "ar": "مُرشَّحة",
       "firstPage": "sql-where-clause-partial-and-filtered-indexes",
       "firstSection": "2.5"
     },
@@ -377,7 +377,7 @@
     },
     {
       "en": "full outer join",
-      "ar": "الربط الخارجي الكامل",
+      "ar": "ربط خارجي كامل",
       "firstPage": "sql-join-sort-merge-join",
       "firstSection": "4.3"
     },
@@ -389,31 +389,31 @@
     },
     {
       "en": "full-text search",
-      "ar": "البحث النصي الكامل",
+      "ar": "بحث نصي كامل",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
     },
     {
       "en": "function based indexes",
-      "ar": "الفهارس القائمة على الدوال",
+      "ar": "فهارس قائمة على الدوال",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
     },
     {
       "en": "function-based index",
-      "ar": "فهرساً قائماً على دالة، FBI",
+      "ar": "فهرس قائم على دالة، FBI",
       "firstPage": "sql-where-clause-functions-case-insensitive-search",
       "firstSection": "2.2.1"
     },
     {
       "en": "function-based indexing",
-      "ar": "الفهرسة القائمة على الدوال",
+      "ar": "فهرسة قائمة على الدوال",
       "firstPage": "sql-where-clause-functions-user-defined-functions",
       "firstSection": "2.2.2"
     },
     {
       "en": "generated columns",
-      "ar": "الأعمدة المولّدة",
+      "ar": "أعمدة مولّدة",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
     },
@@ -431,7 +431,7 @@
     },
     {
       "en": "hash join",
-      "ar": "الربط بالتجزئة",
+      "ar": "ربط بالتجزئة",
       "firstPage": "sql-join-hash-join-partial-objects",
       "firstSection": "4.2"
     },
@@ -461,7 +461,7 @@
     },
     {
       "en": "horizontal scalability",
-      "ar": "التوسع الأفقي",
+      "ar": "توسع أفقي",
       "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
       "firstSection": "3.3"
     },
@@ -473,13 +473,13 @@
     },
     {
       "en": "independent predicates",
-      "ar": "المُسندات المستقلة",
+      "ar": "مُسندات مستقلة",
       "firstPage": "sql-join-hash-join-partial-objects",
       "firstSection": "4.2"
     },
     {
       "en": "index",
-      "ar": "الفهرس",
+      "ar": "فهرس",
       "firstPage": "sql-anatomy",
       "firstSection": "1"
     },
@@ -551,13 +551,13 @@
     },
     {
       "en": "indexed expression",
-      "ar": "التعبير المفهرس",
+      "ar": "تعبير مفهرس",
       "firstPage": "sql-where-clause-null-partial-index",
       "firstSection": "2.6.3"
     },
     {
       "en": "indexing",
-      "ar": "الفهرسة",
+      "ar": "فهرسة",
       "firstPage": "sql-preface",
       "firstSection": "preface"
     },
@@ -569,7 +569,7 @@
     },
     {
       "en": "infinite scrolling",
-      "ar": "التمرير اللانهائي",
+      "ar": "تمرير لانهائي",
       "firstPage": "sql-partial-results",
       "firstSection": "7"
     },
@@ -617,7 +617,7 @@
     },
     {
       "en": "leaf nodes",
-      "ar": "العقد الورقية",
+      "ar": "عقد ورقية",
       "firstPage": "sql-anatomy-the-leaf-nodes",
       "firstSection": "1.1"
     },
@@ -635,13 +635,13 @@
     },
     {
       "en": "multi-column indexes",
-      "ar": "الفهارس متعددة الأعمدة",
+      "ar": "فهارس متعددة الأعمدة",
       "firstPage": "sql-where-clause-searching-for-ranges",
       "firstSection": "2.4"
     },
     {
       "en": "Multiversion concurrency control",
-      "ar": "التحكم بالتزامن متعدد الإصدارات، MVCC",
+      "ar": "تحكم بالتزامن متعدد الإصدارات، MVCC",
       "firstPage": "sql-dml-delete",
       "firstSection": "8.2"
     },
@@ -653,31 +653,31 @@
     },
     {
       "en": "nested loops",
-      "ar": "الربط بالحلقات المتداخلة",
+      "ar": "ربط بالحلقات المتداخلة",
       "firstPage": "sql-join-nested-loops-join-n1-problem",
       "firstSection": "4.1"
     },
     {
       "en": "non-key columns",
-      "ar": "الأعمدة غير المفتاحية",
+      "ar": "أعمدة غير مفتاحية",
       "firstPage": "sql-clustering-index-only-scan-covering-index",
       "firstSection": "5.2"
     },
     {
       "en": "numeric strings",
-      "ar": "السلاسل الرقمية",
+      "ar": "سلاسل رقمية",
       "firstPage": "sql-where-clause-obfuscation-numeric-strings",
       "firstSection": "2.7.2"
     },
     {
       "en": "obfuscated conditions",
-      "ar": "الشروط المُعتَّمة",
+      "ar": "شروط مُعتَّمة",
       "firstPage": "sql-where-clause-obfuscation",
       "firstSection": "2.7"
     },
     {
       "en": "obfuscation",
-      "ar": "التشويش",
+      "ar": "تشويش",
       "firstPage": "sql-where-clause-obfuscation-dates",
       "firstSection": "2.7.1"
     },
@@ -689,13 +689,13 @@
     },
     {
       "en": "online transaction processing",
-      "ar": "المعالجة المعاملاتية الآنية، OLTP",
+      "ar": "معالجة معاملاتية آنية، OLTP",
       "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
       "firstSection": "2.4.3"
     },
     {
       "en": "optimizer",
-      "ar": "المُحسِّن",
+      "ar": "مُحسِّن",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
@@ -719,7 +719,7 @@
     },
     {
       "en": "pagination",
-      "ar": "الترقيم",
+      "ar": "ترقيم",
       "firstPage": "sql-partial-results-window-functions",
       "firstSection": "7.3"
     },
@@ -731,19 +731,19 @@
     },
     {
       "en": "parameterized queries",
-      "ar": "الاستعلامات ذات المعاملات",
+      "ar": "استعلامات ذات المعاملات",
       "firstPage": "sql-where-clause-bind-parameters",
       "firstSection": "2.3"
     },
     {
       "en": "parsing",
-      "ar": "التحليل",
+      "ar": "تحليل",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
     {
       "en": "partial",
-      "ar": "الجزئية",
+      "ar": "جزئية",
       "firstPage": "sql-where-clause-partial-and-filtered-indexes",
       "firstSection": "2.5"
     },
@@ -755,13 +755,13 @@
     },
     {
       "en": "partial indexes",
-      "ar": "الفهارس الجزئية",
+      "ar": "فهارس جزئية",
       "firstPage": "sql-where-clause-null-partial-index",
       "firstSection": "2.6.3"
     },
     {
       "en": "partial objects",
-      "ar": "الكائنات الجزئية",
+      "ar": "كائنات جزئية",
       "firstPage": "sql-join-hash-join-partial-objects",
       "firstSection": "4.2"
     },
@@ -773,7 +773,7 @@
     },
     {
       "en": "pipelining",
-      "ar": "التدفّق",
+      "ar": "تدفّق",
       "firstPage": "sql-join",
       "firstSection": "4"
     },
@@ -791,7 +791,7 @@
     },
     {
       "en": "primary key lookup",
-      "ar": "البحث بالمفتاح الأساسي",
+      "ar": "بحث بالمفتاح الأساسي",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
       "firstSection": "2.1.1"
     },
@@ -827,7 +827,7 @@
     },
     {
       "en": "redundant indexes",
-      "ar": "الفهارس المكرّرة",
+      "ar": "فهارس مكرّرة",
       "firstPage": "sql-where-clause-functions-over-indexing",
       "firstSection": "2.2.3"
     },
@@ -839,13 +839,13 @@
     },
     {
       "en": "reverse scans",
-      "ar": "المسوحات المعاكسة",
+      "ar": "مسوحات معاكسة",
       "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
       "firstSection": "6.2"
     },
     {
       "en": "root and branch nodes",
-      "ar": "العقدة الجذرية والعقد الفرعية",
+      "ar": "عقدة جذرية وعقد فرعية",
       "firstPage": "sql-anatomy-the-tree",
       "firstSection": "1.2"
     },
@@ -869,7 +869,7 @@
     },
     {
       "en": "rule-based optimizers",
-      "ar": "المُحسِّنات القائمة على القواعد، RBO",
+      "ar": "مُحسِّنات قائمة على القواعد، RBO",
       "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
       "firstSection": "2.1.3"
     },
@@ -887,13 +887,13 @@
     },
     {
       "en": "scale-out",
-      "ar": "التوسع الأفقي",
+      "ar": "توسع أفقي",
       "firstPage": "sql-testing-scalability",
       "firstSection": "3"
     },
     {
       "en": "scale-up",
-      "ar": "التوسع الرأسي",
+      "ar": "توسع رأسي",
       "firstPage": "sql-testing-scalability",
       "firstSection": "3"
     },
@@ -917,13 +917,13 @@
     },
     {
       "en": "secondary index",
-      "ar": "الفهرس الثانوي",
+      "ar": "فهرس ثانوي",
       "firstPage": "sql-clustering-index-organized-clustered-index",
       "firstSection": "5.3"
     },
     {
       "en": "secondary indexes",
-      "ar": "الفهارس الثانوية",
+      "ar": "فهارس ثانوية",
       "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
       "firstSection": "6.2"
     },
@@ -947,7 +947,7 @@
     },
     {
       "en": "slow query",
-      "ar": "استعلاماً بطيئاً",
+      "ar": "استعلام بطيء",
       "firstPage": "sql-where-clause-the-equals-operator",
       "firstSection": "2.1"
     },
@@ -995,7 +995,7 @@
     },
     {
       "en": "three-valued logic",
-      "ar": "المنطق الثلاثي القيمي",
+      "ar": "منطق ثلاثي قيمي",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
     },
@@ -1007,7 +1007,7 @@
     },
     {
       "en": "transaction",
-      "ar": "المعاملة",
+      "ar": "معاملة",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
       "firstSection": "2.1.1"
     },
@@ -1043,19 +1043,19 @@
     },
     {
       "en": "user-defined functions",
-      "ar": "الدوال المعرّفة من المستخدم",
+      "ar": "دوال معرّفة من المستخدم",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
     },
     {
       "en": "virtual columns",
-      "ar": "الأعمدة الافتراضية",
+      "ar": "أعمدة افتراضية",
       "firstPage": "sql-where-clause-functions",
       "firstSection": "2.2"
     },
     {
       "en": "wildcards",
-      "ar": "المحارف البديلة",
+      "ar": "محارف بديلة",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
     },
