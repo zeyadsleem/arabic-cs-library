@@ -2716,6 +2716,8 @@
     "/book/patterns-dev/vue/container-presentational/": "quizzes/patterns-dev-vue--container-presentational.json",
     "/book/patterns-dev/vue/data-provider/": "quizzes/patterns-dev-vue--data-provider.json",
     "/book/patterns-dev/vue/render-functions/": "quizzes/patterns-dev-vue--render-functions.json",
-    "/book/patterns-dev/vue/renderless-components/": "quizzes/patterns-dev-vue--renderless-components.json"
+    "/book/patterns-dev/vue/renderless-components/": "quizzes/patterns-dev-vue--renderless-components.json",
+    "/book/learn-ocaml/frontmatter/index/": "quizzes/learn-ocaml-frontmatter--index.json",
+    "/book/learn-ocaml/preface/index/": "quizzes/learn-ocaml-preface--index.json"
   }
 }
