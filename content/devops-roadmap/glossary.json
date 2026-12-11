@@ -18,8 +18,8 @@
     {
       "en": "Admin processes",
       "ar": "عمليات الإدارة",
-      "firstPage": "foundations--module-04",
-      "firstSection": "What you need to know"
+      "firstPage": "foundations--module-01",
+      "firstSection": "Resources"
     },
     {
       "en": "Backing services",
@@ -31,12 +31,6 @@
       "en": "Build, release, run",
       "ar": "بناء والإصدار والتشغيل",
       "firstPage": "foundations--module-04",
-      "firstSection": "What you need to know"
-    },
-    {
-      "en": "CPU Type",
-      "ar": "نوع المعالج",
-      "firstPage": "growth--cloud",
       "firstSection": "What you need to know"
     },
     {
@@ -66,31 +60,37 @@
     {
       "en": "Config",
       "ar": "إعدادات",
-      "firstPage": "foundations--module-04",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 5: Transform - Finishing the Structure"
     },
     {
       "en": "Containerization",
       "ar": "حاويات",
-      "firstPage": "growth--platform",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 2: Basics - DevOps Core"
     },
     {
       "en": "Containers",
       "ar": "حاويات",
-      "firstPage": "foundations--introduction",
-      "firstSection": "Focus Areas"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 2: Basics - DevOps Core"
     },
     {
-      "en": "DSL",
-      "ar": "لغة خاصة بالمجال",
-      "firstPage": "foundations--module-05",
+      "en": "CPU Type",
+      "ar": "نوع المعالج",
+      "firstPage": "growth--cloud",
       "firstSection": "What you need to know"
     },
     {
       "en": "Database",
       "ar": "قاعدة البيانات",
-      "firstPage": "growth--cloud",
+      "firstPage": "foundations--module-06",
+      "firstSection": "What you need to know"
+    },
+    {
+      "en": "debugging",
+      "ar": "تصحيح الأخطاء",
+      "firstPage": "foundations--module-02",
       "firstSection": "What you need to know"
     },
     {
@@ -102,7 +102,7 @@
     {
       "en": "Dependencies",
       "ar": "اعتماديات",
-      "firstPage": "foundations--module-04",
+      "firstPage": "foundations--module-03",
       "firstSection": "What you need to know"
     },
     {
@@ -118,15 +118,21 @@
       "firstSection": "What you need to know"
     },
     {
+      "en": "DSL",
+      "ar": "لغة خاصة بالمجال",
+      "firstPage": "foundations--module-05",
+      "firstSection": "What you need to know"
+    },
+    {
       "en": "End-to-end Testing",
       "ar": "اختبار من البداية إلى النهاية",
-      "firstPage": "foundations--module-03",
+      "firstPage": "foundations--module-01",
       "firstSection": "What you need to know"
     },
     {
       "en": "Extensible",
       "ar": "قابل للتوسيع",
-      "firstPage": "foundations--module-05",
+      "firstPage": "foundations--module-04",
       "firstSection": "What you need to know"
     },
     {
@@ -138,8 +144,8 @@
     {
       "en": "IaC",
       "ar": "بنية تحتية كشيفرة",
-      "firstPage": "foundations--module-06",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 5: Transform - Finishing the Structure"
     },
     {
       "en": "Idempotent",
@@ -162,26 +168,26 @@
     {
       "en": "Integration Testing",
       "ar": "اختبار التكامل",
-      "firstPage": "foundations--module-03",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 5: Transform - Finishing the Structure"
     },
     {
       "en": "Jobs",
       "ar": "مهام",
-      "firstPage": "foundations--module-03",
-      "firstSection": "What you need to know"
+      "firstPage": "general--faq",
+      "firstSection": "Is this roadmap for DevOps Engineers only?"
     },
     {
       "en": "Logs",
       "ar": "سجلات",
-      "firstPage": "foundations--module-04",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 5: Transform - Finishing the Structure"
     },
     {
       "en": "Modular",
       "ar": "معياري",
-      "firstPage": "foundations--module-05",
-      "firstSection": "What you need to know"
+      "firstPage": "foundations--module-03",
+      "firstSection": "Resources"
     },
     {
       "en": "Node",
@@ -192,8 +198,8 @@
     {
       "en": "Observability",
       "ar": "قابلية للملاحظة",
-      "firstPage": "interview--common-questions",
-      "firstSection": "Module 4"
+      "firstPage": "foundations--module-06",
+      "firstSection": "Module Overview"
     },
     {
       "en": "Performance Testing",
@@ -228,8 +234,8 @@
     {
       "en": "Processes",
       "ar": "عمليات",
-      "firstPage": "foundations--module-04",
-      "firstSection": "What you need to know"
+      "firstPage": "general--faq",
+      "firstSection": "The Problem"
     },
     {
       "en": "Public Cloud",
@@ -258,12 +264,18 @@
     {
       "en": "Runners",
       "ar": "مُشغّلات",
-      "firstPage": "foundations--module-03",
-      "firstSection": "What you need to know"
+      "firstPage": "getting-started--detailed-index",
+      "firstSection": "[Module 6: Optimize - Keep Improving"
     },
     {
       "en": "Savings Plans",
       "ar": "خطط التوفير",
+      "firstPage": "growth--cloud",
+      "firstSection": "What you need to know"
+    },
+    {
+      "en": "scheduled actions",
+      "ar": "إجراءات مجدولة",
       "firstPage": "growth--cloud",
       "firstSection": "What you need to know"
     },
@@ -276,7 +288,7 @@
     {
       "en": "Security Testing",
       "ar": "اختبار الأمان",
-      "firstPage": "foundations--module-03",
+      "firstPage": "foundations--module-01",
       "firstSection": "What you need to know"
     },
     {
@@ -294,8 +306,8 @@
     {
       "en": "Site Reliability Engineer",
       "ar": "مهندس موثوقية الموقع",
-      "firstPage": "foundations--module-01",
-      "firstSection": "What you need to know"
+      "firstPage": "foundations--introduction",
+      "firstSection": "Focus Areas"
     },
     {
       "en": "Software as a Service - SaaS",
@@ -313,42 +325,30 @@
       "en": "Steps",
       "ar": "خطوات",
       "firstPage": "getting-started--detailed-index",
-      "firstSection": "[Next Steps (الخطوات التالية)](/book/devops-roadmap/foundations/next-steps)"
+      "firstSection": "[Next Steps"
     },
     {
       "en": "Store",
       "ar": "مخزن",
       "firstPage": "projects--hivebox",
-      "firstSection": "5.2"
+      "firstSection": "Code"
     },
     {
       "en": "Unit Testing",
       "ar": "اختبار الوحدات",
-      "firstPage": "foundations--module-03",
+      "firstPage": "foundations--module-01",
       "firstSection": "What you need to know"
     },
     {
       "en": "Upgrades",
       "ar": "ترقيات",
-      "firstPage": "growth--cloud",
+      "firstPage": "foundations--module-06",
       "firstSection": "What you need to know"
     },
     {
       "en": "Workflows",
       "ar": "مسارات العمل",
       "firstPage": "foundations--module-03",
-      "firstSection": "What you need to know"
-    },
-    {
-      "en": "debugging",
-      "ar": "تصحيح الأخطاء",
-      "firstPage": "foundations--module-02",
-      "firstSection": "What you need to know"
-    },
-    {
-      "en": "scheduled actions",
-      "ar": "إجراءات مجدولة",
-      "firstPage": "growth--cloud",
       "firstSection": "What you need to know"
     }
   ]
