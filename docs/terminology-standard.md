@@ -392,6 +392,17 @@ otherwise be confused (`content/ocaml-cs3110/conc--index.md:334`).
 
 Where a course had both words at once, both passes were run: sicp's operator prose moved to العامل in 46 places, and 7 occurrences of مشغّل stayed because they are the runner sense, six in the driver loop of 4.3 and one for مشغّل إحلال. The split followed the section each site sat in, not a word list, which is the check to make before assuming a remaining مشغّل is a miss.
 
+**statement is جملة, plural الجمل.** Settled on the count, not on taste: statement
+was six names across eight gloss sites library-wide (الجمل 3, التصريحات 1, جملة 1,
+عبارات 1, عبارة 1, الأوامر 1), which is what a term looks like when nobody ever
+settled it. الجمل leads, it is the word Arabic uses for a sentence in grammar and
+in programming, and it leaves the other two words free. instruction is
+التعليمات (twenty of twenty-seven sites) and does not move; commands keeps
+الأوامر. The three must stay apart in any course that teaches all three, which is
+why `mit-6100l` holds commands الأوامر, statements الجمل and instructions
+التعليمات, and why pointing statements at التعليمات was the wrong fix even though
+it cleared a collision.
+
 **operand is المعامَل عليه.** It is the wordiest of the three and that is its cost, named here so nobody shortens it back: operator العامل, parameter المعامل, operand المعامَل عليه. The phrase is what keeps the three distinct in writing rather than only in diacritics, because معامَل with a fatha is invisible in running text and would give one course two meanings for one word. sicp carries the gloss at 1.1 and its 52 later mentions were converted under the collision exception above, sentence by sentence, because العوامل was also doing duty as operator in the same book. It is not a find-and-replace: العوامل المقيَّمة has no feminine-singular form of المعامَل عليه, so each sentence had to be re-agreed or re-phrased around the phrase. That is the cost of the wordiness.
 
 ## What the tools cannot see
