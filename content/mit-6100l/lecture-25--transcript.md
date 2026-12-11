@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-25
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 25: الرسم البياني"
+title: "Full transcript of lecture 25: Plotting (النص الكامل للمحاضرة 25: الرسم البياني)"
 ---
 
 # Full transcript of lecture 25: Plotting (النص الكامل للمحاضرة 25: الرسم البياني)

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-23
 slug: exercises
 lang: ar
-title: "تمارين المحاضرة 23 وحلولها: أصناف التعقيد"
+title: "Finger Exercises Lecture 23 (تمارين المحاضرة 23 وحلولها: أصناف التعقيد)"
 ---
 
 # Finger Exercises Lecture 23 (التمارين القصيرة للمحاضرة 23 وحلولها)
@@ -75,7 +75,7 @@ def sum_f(n):
 
 **الحل المنشور:** $\Theta(\log n)$.
 
-## **Attribution page in the source (صفحة النسبة في الأصل)**
+## Attribution page in the source (صفحة النسبة في الأصل)
 
 MIT OpenCourseWare — <https://ocw.mit.edu>.
 

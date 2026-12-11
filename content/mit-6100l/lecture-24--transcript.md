@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-24
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 24: خوارزميات الترتيب"
+title: "Full transcript of lecture 24: Sorting Algorithms (النص الكامل للمحاضرة 24: خوارزميات الترتيب)"
 ---
 
 # Full transcript of lecture 24: Sorting Algorithms (النص الكامل للمحاضرة 24: خوارزميات الترتيب)

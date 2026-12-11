@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)"
+title: "Lecture 23: Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)"
 lang: ar
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "المحاضرة 24: خوارزميات الترتيب (Sorting Algorithms)"
+title: "Lecture 24: Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)"
 lang: ar
 ---
 

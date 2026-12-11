@@ -1,9 +1,9 @@
 ---
-title: "الجدول الدراسي"
+title: "Calendar (الجدول الدراسي)"
 lang: ar
 ---
 
-# **Calendar (الجدول الدراسي)**
+# Calendar (الجدول الدراسي)
 كان حضور المحاضرات حضوريًا إلزاميًا، وكانت تُعقد يومي الاثنين والأربعاء. أما **recitations (جلسات التمارين)** فكانت يوم الجمعة، وكان حضورها اختياريًا.
 
 الاختصار **finger ex.** يعني **finger exercises (تمارين الإصبع)**، والاختصار **PS** يعني **problem set (مجموعة المسائل)**. «توزيع» يعني إتاحة التكليف، و«تسليم» يعني حلول موعده النهائي. المواعيد التالية تخص الفصل الأصلي، خريف 2022.
@@ -215,7 +215,7 @@ lang: ar
 
 **recitation:** لا توجد جلسة.
 
-## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
+## Source, attribution and licence (المصدر والنَّسب والترخيص)
 
 ترجمة عربية كاملة لصفحة [الجدول الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/calendar/)، من `extracted/pages/calendar/index.txt`، مع إعادة تنسيق الجدول إلى أسابيع دون تغيير التكليفات.
 
