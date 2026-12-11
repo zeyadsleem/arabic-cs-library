@@ -445,6 +445,22 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 **3. The build exiting 0 proves nothing.** In kinney, `build-kinney.mjs` exits 0 and publishes the page in English when a rule trips; only `scripts/check-kinney.mjs` catches it. Find that course's checker, run it after every batch, and read its report. The build exit code tells you nothing about whether the page is right.
 
+## What the tools cannot see
+
+Every checker here measures a proxy. These four blind spots cost a day to find, and each one was found by reading a page against its source, never by a number.
+
+**1. The variant report only sees a term that is glossed twice.** `check-term-variants` groups by the English term on the gloss sites it finds, so a page naming a term the glossary does not carry never appears in its page-variant list. Three aosabook sites sat in that gap: `traits` glossed as السمات against the glossary's خصائص, `compile time` as زمن التصريف against وقت التصريف, and `embedded Linux` as المدمجة alone against لينكس المدمج. Read the drift list as its own list of defects, not as an explanation of the variants printed above it.
+
+**2. A gloss that absorbs context reads as correct to every check.** One bdb page glossed the source's `API` as واجهة برمجية لنظام التسجيل, folding the sentence's "of the logging system" into the term. `check-glosses` finds `API` in the source, so the gloss passes, and nothing else looks at the Arabic at all. The English side of a gloss is the source's term and the Arabic side names that term alone; the sentence keeps its own words.
+
+**3. A headword borrowed from one sentence is not a lemma.** The aosabook glossary listed `maintainer` twice, once as مسؤولة, the feminine singular from one contributor's sentence. Both page descriptions were right and the row was still wrong, because a glossary is a list of terms. Use the lemma, and check that a term appears once before trusting a count.
+
+**4. Wording changes fan out into the quiz and the glossary.** Quiz files quote page text and glossary rows carry page spellings, so one changed gloss can strand both. On the aosabook pass, two quiz quotes and two glossary rows went stale in a single commit. `check-quiz` catches the quotes and `check-term-variants` catches the rows: run both after any batch that changes wording, not at the end of the branch.
+
+**5. One Arabic word can carry two English terms and still be right.** `iteration` and `redundancy` are both التكرار in aosabook, and each is the standard rendering in its own field: iteration in bdb's log-cursor sentence, redundancy in Graphite's data copies and the distributed-systems chapter's section heading. They never share a chapter, so no reader meets both at once, and the only substitutes are الاحتياط and التضاعف, which read as spare capacity and as doubling rather than duplicated copies. Left as an accepted residual: `check-term-collisions` will keep reporting it and nobody should go and change it.
+
+**6. A compound row is invisible to a search for its head word.** Renaming schema and wizards left three glossary rows stale: meta-schema, schema-less and protocol wizard still carried the old Arabic after the pages had moved. Each one is a separate row keyed by its whole English string, so a pass that looks for `schema` and `wizard` walks straight past them, and the drift only shows up when the variants checker is run over the finished pages. Rename a head word and check its compounds by hand.
+
 ## Typos are not this pass
 
 A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.

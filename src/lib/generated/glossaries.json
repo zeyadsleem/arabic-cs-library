@@ -2540,6 +2540,12 @@
         "firstSection": "12.1.2"
       },
       {
+        "en": "cascade",
+        "ar": "تعاقب",
+        "firstPage": "v2-sqlalchemy",
+        "firstSection": "20.9. Unit of Work"
+      },
+      {
         "en": "casefolding",
         "ar": "حالة الأحرف",
         "firstPage": "v1-mercurial--index",
@@ -2883,7 +2889,7 @@
       },
       {
         "en": "compile-time latency",
-        "ar": "زمن التصريف",
+        "ar": "كمون زمن التصريف",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.4.2"
       },
@@ -3399,7 +3405,7 @@
       },
       {
         "en": "demultiplexing",
-        "ar": "تعدّد الإرسال",
+        "ar": "فصل الإرسال",
         "firstPage": "v2-twisted--index",
         "firstSection": "The Reactor"
       },
@@ -3992,6 +3998,12 @@
         "firstSection": "22.5"
       },
       {
+        "en": "fragments",
+        "ar": "أجزاء",
+        "firstPage": "v1-eclipse",
+        "firstSection": "6.2.1. Runtime"
+      },
+      {
         "en": "frame object",
         "ar": "كائن الإطار",
         "firstPage": "v2-pypy--index",
@@ -4245,7 +4257,7 @@
       },
       {
         "en": "handles",
-        "ar": "مُعرِّفات",
+        "ar": "مقابض",
         "firstPage": "v1-telepathy--index",
         "firstSection": "20.2.1"
       },
@@ -4898,6 +4910,12 @@
         "firstSection": "7.6"
       },
       {
+        "en": "launcher",
+        "ar": "مُطلِق",
+        "firstPage": "v2-pjs",
+        "firstSection": "17.3. The Code Components"
+      },
+      {
         "en": "layer",
         "ar": "طبقة",
         "firstPage": "v2-yocto--index",
@@ -5150,12 +5168,6 @@
         "firstSection": "Contributors"
       },
       {
-        "en": "maintainer",
-        "ar": "مسؤولة",
-        "firstPage": "v2-intro2--index",
-        "firstSection": "Contributors"
-      },
-      {
         "en": "maintainers",
         "ar": "القائمون على الصيانة",
         "firstPage": "v2-gdb--index",
@@ -5199,7 +5211,7 @@
       },
       {
         "en": "mapper",
-        "ar": "مُوجِّه",
+        "ar": "مُحوِّل",
         "firstPage": "v1-packaging--index",
         "firstSection": "Declaring Data Files"
       },
@@ -5301,7 +5313,7 @@
       },
       {
         "en": "meta-schema",
-        "ar": "مخطّط فوقيًّا",
+        "ar": "بنية فوقية",
         "firstPage": "v1-vistrails--index",
         "firstSection": "23.3.3"
       },
@@ -5961,7 +5973,7 @@
       },
       {
         "en": "packets",
-        "ar": "حِزَم",
+        "ar": "حزم البيانات",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.3.1"
       },
@@ -6144,6 +6156,12 @@
         "ar": "إضافات",
         "firstPage": "v1-cmake--index",
         "firstSection": "5.1"
+      },
+      {
+        "en": "pointers",
+        "ar": "مؤشّرات الذاكرة",
+        "firstPage": "v1-bdb--index",
+        "firstSection": "4.5. The Underlying Components"
       },
       {
         "en": "POJO",
@@ -6351,7 +6369,7 @@
       },
       {
         "en": "protocol wizard",
-        "ar": "معالج البروتوكول",
+        "ar": "مرشد البروتوكول",
         "firstPage": "v1-jitsi--index",
         "firstSection": "10.4.2"
       },
@@ -6399,7 +6417,7 @@
       },
       {
         "en": "proxy",
-        "ar": "وكيل",
+        "ar": "وسيط",
         "firstPage": "v1-telepathy--index",
         "firstSection": "20.2"
       },
@@ -6690,6 +6708,12 @@
         "ar": "مُخصِّص السجلات",
         "firstPage": "v2-pypy--index",
         "firstSection": "19.5"
+      },
+      {
+        "en": "registry",
+        "ar": "مُسجِّل",
+        "firstPage": "v2-sqlalchemy--index",
+        "firstSection": "20.8. The Session"
       },
       {
         "en": "regression test",
@@ -7035,13 +7059,13 @@
       },
       {
         "en": "schema",
-        "ar": "مخطّط",
+        "ar": "بنية",
         "firstPage": "v1-vistrails--index",
         "firstSection": "23.3.3"
       },
       {
         "en": "schema-less",
-        "ar": "بلا مخطط",
+        "ar": "بلا بنية",
         "firstPage": "v2-yesod--index",
         "firstSection": "Cross-Database Syntax"
       },
@@ -7236,6 +7260,12 @@
         "ar": "شكسبرية",
         "firstPage": "v2-yesod--index",
         "firstSection": "22.3"
+      },
+      {
+        "en": "sharding",
+        "ar": "تشظية",
+        "firstPage": "v1-nosql--index",
+        "firstSection": "13.4.1. Sharding Through Coordinators"
       },
       {
         "en": "shards",
@@ -8126,6 +8156,12 @@
         "firstSection": "1.2.4"
       },
       {
+        "en": "transforms",
+        "ar": "تحويلات هندسية",
+        "firstPage": "v2-matplotlib--index",
+        "firstSection": "11.4. Transforms"
+      },
+      {
         "en": "translation path",
         "ar": "مسار ترجمة",
         "firstPage": "v1-asterisk--index",
@@ -8169,7 +8205,7 @@
       },
       {
         "en": "tuples",
-        "ar": "ثنائيات",
+        "ar": "صفوف",
         "firstPage": "v1-riak--index",
         "firstSection": "15.1"
       },
@@ -8493,7 +8529,7 @@
       },
       {
         "en": "wizards",
-        "ar": "معالجات",
+        "ar": "مرشدات",
         "firstPage": "v1-jitsi--index",
         "firstSection": "10.4.2"
       },
