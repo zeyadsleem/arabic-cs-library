@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الأدوات التي تتيح تحديد موضع استهلاك الوقت؟",
       "options": [
-        "console.log فقط",
+        "أدوات الشبكة في المتصفّح ولوحة الطرفية",
         "Profiler في React DevTools وتبويب Performance في Chrome ومخططات اللهب",
-        "Git blame",
-        "Lighthouse وحده"
+        "ملفّات Lighthouse وتقارير التغطية وحدها",
+        "بينما الأدوات هي مكتبة قياس خارجية تُثبَّت في المشروع"
       ],
       "answer": [
         "1"
