@@ -19058,6 +19058,12 @@
         "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
       },
       {
+        "en": "view",
+        "ar": "عرض",
+        "firstPage": "aggregates--index",
+        "firstSection": "22. Calculate a rolling average of total revenue"
+      },
+      {
         "en": "window functions",
         "ar": "دوال النافذة",
         "firstPage": "aggregates--index",
