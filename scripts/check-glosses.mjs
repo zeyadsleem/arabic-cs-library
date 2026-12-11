@@ -163,6 +163,10 @@ function sourceFilesFor(course, pageFile) {
   };
 
   push(path.join(sourceRoot, course, `${base}.md`));
+  // Derived sources live beside the course's own inputs, under a directory that
+  // is regenerated rather than committed (learn-ocaml extracts the text of its
+  // epub there, so the check is reproducible without committing the text).
+  push(path.join(sourceRoot, course, 'extracted', `${base}.md`));
   // ostep keeps its English under content-src/<course>/src/<slug>.en.md.
   push(path.join(sourceRoot, course, 'src', `${base}.en.md`));
   for (let i = 1; i < parts.length; i += 1) {
