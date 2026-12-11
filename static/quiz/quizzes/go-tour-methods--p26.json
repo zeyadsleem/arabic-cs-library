@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الخياران اللذان تذكرهما الصفحة؟",
       "options": [
-        "فتح ساحة التجارب أو إغلاقها",
         "قائمة الوحدات أو الدرس التالي",
         "إعادة الدرس من أوله أو حذفه",
-        "تثبيت الجولة أو إلغاء تثبيتها"
+        "تثبيت الجولة أو إلغاء تثبيتها",
+        "فتح ساحة التجارب أو إغلاقها"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "يمكنك العودة إلى قائمة الوحدات لتعرف ما ستتعلّمه بعد ذلك، أو المتابعة إلى الدرس التالي."
     },
@@ -41,13 +41,13 @@
       "difficulty": 1,
       "prompt": "أيّ وحدة تنتهي بهذه الصفحة؟",
       "options": [
-        "moretypes",
-        "concurrency",
         "methods",
-        "generics"
+        "generics",
+        "concurrency",
+        "moretypes"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "هذه آخر صفحة في وحدة methods، وتأتي بعد تمرين الصور."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما الوحدة التالية بعد methods؟",
       "options": [
-        "basics",
         "welcome",
         "flowcontrol",
-        "generics"
+        "generics",
+        "basics"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "ترتيب الوحدات بعد methods هو generics، ثم concurrency."
     }

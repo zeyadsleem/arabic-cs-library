@@ -8,13 +8,13 @@
       "difficulty": 1,
       "prompt": "ماذا تُرجع size في الحل المنشور؟",
       "options": [
-        "len(self.myList)",
-        "عدد العناصر التي أُضيفت منذ إنشاء الكائن وحده",
         "آخر عنصر في self.myList بعد حذفه منها",
-        "نسخة جديدة من القائمة self.myList نفسها"
+        "نسخة جديدة من القائمة self.myList نفسها",
+        "عدد العناصر التي أُضيفت منذ إنشاء الكائن وحده",
+        "len(self.myList)"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الحل يكتب size على أنها return len(self.myList)، أي طول القائمة الداخلية للحاوية."
     },
@@ -24,9 +24,9 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل add في الحل المنشور؟",
       "options": [
+        "ينشئ Container جديدًا فيه elem وحده",
         "يضيف elem إلى بداية self.myList ويُرجعه",
         "يُرجع طول القائمة بعد إضافة elem إليها",
-        "ينشئ Container جديدًا فيه elem وحده",
         "يضيف elem إلى نهاية القائمة"
       ],
       "answer": [
@@ -40,13 +40,13 @@
       "difficulty": 2,
       "prompt": "ماذا تُرجع remove في الحل إذا كانت الحاوية فارغة؟",
       "options": [
+        "رسالة خطأ IndexError من بايثون",
         "قائمة فارغة جديدة",
         "None",
-        "0",
-        "رسالة خطأ IndexError من بايثون"
+        "0"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "الحل يفحص self.size() > 0 قبل الحذف، وإلا يُرجع None كما تشترط المواصفات للعنصر المحذوف عند خلو الحاوية."
     },
@@ -56,10 +56,10 @@
       "difficulty": 3,
       "prompt": "لو كان s = Stack() ثم s.add(1) ثم s.add(2)، فماذا يطبع print(s.remove(), s.size())؟",
       "options": [
+        "1 1",
         "2 2",
-        "None 2",
         "2 1",
-        "1 1"
+        "None 2"
       ],
       "answer": [
         "2"

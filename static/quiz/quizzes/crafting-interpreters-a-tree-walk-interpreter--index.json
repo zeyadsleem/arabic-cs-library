@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "بأيّ حجم شيفرة نصف ما سنبنيه من interpreter لـLox؟",
       "options": [
-        "أقل من مئة سطر من code Java",
-        "أقل من ألفَي سطر من Java نظيفة",
         "أقل من ألف سطر من code C",
-        "أقل من عشرة آلاف سطر من code Java"
+        "أقل من ألفَي سطر من Java نظيفة",
+        "أقل من عشرة آلاف سطر من code Java",
+        "أقل من مئة سطر من code Java"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "ما ترتيب المراحل التي تمرّ بها الفصول الأولى من الأمام إلى الخلف؟",
       "options": [
-        "parsing ثمّ scanning ثمّ evaluating code",
         "evaluating code ثمّ scanning ثمّ parsing",
-        "scanning ثمّ parsing ثمّ evaluating code",
-        "scanning ثمّ evaluating code ثمّ parsing"
+        "scanning ثمّ evaluating code ثمّ parsing",
+        "parsing ثمّ scanning ثمّ evaluating code",
+        "scanning ثمّ parsing ثمّ evaluating code"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "هذا هو الترتيب المذكور: «تعمل الفصول الأولى من الأمام إلى الخلف عبر مراحل الـ interpreter -- scanning، وparsing، وevaluating code»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "كيف يتحوّل ما نبنيه مع تقدّم الفصول؟",
       "options": [
-        "من لغة كاملة إلى آلة حاسبة",
-        "من compiler إلى interpreter",
         "من آلة افتراضيّة إلى شجرة تحليل",
-        "من آلة حاسبة إلى لغة كاملة"
+        "من compiler إلى interpreter",
+        "من آلة حاسبة إلى لغة كاملة",
+        "من لغة كاملة إلى آلة حاسبة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "الصفحة تصف المسار: «وبعد ذلك، نضيف ميزات اللغة واحدةً تلو الأخرى، فنحوّل آلة حاسبة بسيطة إلى لغة برمجة نصّية مكتملة»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أيّ جانبين يطلبهما تنفيذ interpreter بحسب الصفحة؟",
       "options": [
-        "حيل معمارية وdesign patterns",
         "نظريّة لغات البرمجة الصارمة فقط",
+        "حيل معمارية وdesign patterns",
         "رياضيّات calculus فقط",
         "إدارة قواعد بيانات وتوازٍ"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "الصفحة تنفي وجود نظريّة كثيرة وتطلب هذين: «يتطلّب تنفيذ مفسّر بعض الحيل المعمارية وdesign patterns (أنماط التصميم) التي ليست شائعة في أنواع التطبيقات الأخرى»"
     }

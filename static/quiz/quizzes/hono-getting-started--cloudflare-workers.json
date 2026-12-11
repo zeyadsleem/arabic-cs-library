@@ -9,10 +9,10 @@
       "difficulty": 4,
       "prompt": "كيف تدمج Hono مع معالج scheduled في وضع Module Worker؟",
       "options": [
-        "تصدّر { scheduled } وتترك fetch لـ addEventListener",
         "تصدّر دالة fetch واحدة تستدعي scheduled عند الحاجة",
+        "تصدّر app وحده وتضيف scheduled داخل app.use",
         "تصدّر كائنًا فيه fetch: app.fetch وscheduled",
-        "تصدّر app وحده وتضيف scheduled داخل app.use"
+        "تصدّر { scheduled } وتترك fetch لـ addEventListener"
       ],
       "answer": [
         "2"
@@ -26,12 +26,12 @@
       "prompt": "كيف تقدّم ملفات ثابتة في تطبيق Hono على Cloudflare Workers؟",
       "options": [
         "باستخدام serveStatic من @hono/cloudflare-workers على المجلد",
+        "بضبط assets.directory في wrangler.jsonc على مجلد public",
         "برفع الملفات إلى KV وقراءتها في وسيط مخصّص",
-        "بتمرير مجلد public إلى مُنشئ Hono في خيار static",
-        "بضبط assets.directory في wrangler.jsonc على مجلد public"
+        "بتمرير مجلد public إلى مُنشئ Hono في خيار static"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يمكنك استخدام ميزة الأصول الثابتة (Static Assets) الخاصة بـ Cloudflare Workers»، فتضبط «\"assets\": { \"directory\": \"public\" }» ويُقدَّم ./public/static/hello.txt على /static/hello.txt."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "لماذا يُكتب وسيط المصادقة الأساسية على شكل app.use(async (c, next) => ...) في Workers؟",
       "options": [
+        "لأن app.use هي الطريقة الوحيدة لتركيب وسيطة في Hono",
         "لأن الوسيط لا يعمل إلا إذا استُدعي يدويًا داخل المعالج",
         "لأن قيم البيئة تُقرأ من c.env وقت الطلب لا عند التسجيل",
-        "لأن basicAuth لا تقبل اسم المستخدم وكلمة المرور في Workers",
-        "لأن app.use هي الطريقة الوحيدة لتركيب وسيطة في Hono"
+        "لأن basicAuth لا تقبل اسم المستخدم وكلمة المرور في Workers"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«هذه هي الحالة الوحيدة لوضع Module Worker»: تُبنى الوسيطة داخل دالة تأخذ c فتُقرأ c.env.USERNAME وc.env.PASSWORD وقت الطلب ثم تُستدعى auth(c, next)."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "كيف تحصل على متغيرات البيئة في Cloudflare Workers افتراضيًا؟",
       "options": [
-        "من c.env، فـ process.env معطّل افتراضيًا",
         "من process.env مباشرة كما في Node.js دون أي إعداد",
         "من globalThis.env الذي يعبّئه Wrangler عند البناء",
+        "من c.env، فـ process.env معطّل افتراضيًا",
         "من ملف .dev.vars يُقرأ في وقت التشغيل داخل العامل"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«بشكل افتراضي، process.env غير متاح في Cloudflare Workers، لذا يُنصح بالحصول على متغيرات البيئة من c.env»، ولا يعمل process.env إلا بعلم nodejs_compat_populate_process_env."
     }

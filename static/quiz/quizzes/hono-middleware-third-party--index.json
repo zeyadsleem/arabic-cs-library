@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يجعل الوسيطة من طرف ثالث؟",
       "options": [
-        "أنها تُركَّب بعد الوسائط المدمجة دائمًا",
         "أنها غير مضمّنة في حزمة Hono",
         "أنها مكتوبة بلغة أخرى غير TypeScript",
+        "أنها تُركَّب بعد الوسائط المدمجة دائمًا",
         "أنها تُنشر على JSR دون npm"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يشير مصطلح الوسائط من طرف ثالث (third-party middleware) إلى الوسائط غير المضمّنة داخل حزمة Hono»، و«يعتمد معظم هذه الوسيطة (middleware) على مكتبات خارجية»."
     },
@@ -26,9 +26,9 @@
       "prompt": "أي الوسائط تنتمي إلى المراقبة والتتبع في القائمة؟",
       "options": [
         "Sentry وOpenTelemetry",
+        "oRPC وtRPC وGraphQL Server",
         "Zod وValibot وTypeBox",
-        "Scalar وSwagger UI",
-        "oRPC وtRPC وGraphQL Server"
+        "Scalar وSwagger UI"
       ],
       "answer": [
         "0"
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أي مجموعة كلها مدقّقات (validators) كما في القائمة؟",
       "options": [
-        "Qwik City وReact Renderer",
-        "GlideMQ وIntlayer وStitchAPI",
         "Zod وValibot وArkType",
+        "GlideMQ وIntlayer وStitchAPI",
+        "Qwik City وReact Renderer",
         "Sentry وPrometheus وLogTape"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "قسم المدقّقات يضم Ajv وArkType وClass وConform وEffect Schema وStandard Schema وTypeBox وTypia وunknownutil وValibot وZod."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "أي الوسائط تُصنَّف خادمًا أو مهايئًا؟",
       "options": [
+        "GraphQL Server وoRPC وtRPC",
         "Swagger UI وScalar ومحرّر Swagger",
-        "Pino وLogTape وHighlight.io",
         "tsyringe وInferDI وHono Simple DI",
-        "GraphQL Server وoRPC وtRPC"
+        "Pino وLogTape وHighlight.io"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "تحت «الخادم / المهايئ» تُسرد خادم GraphQL وoRPC وخادم tRPC وmcp-use، أما Swagger وScalar فتحت OpenAPI والأدوات المساعدة تضم DI وغيرها."
     }

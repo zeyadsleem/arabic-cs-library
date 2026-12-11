@@ -10,12 +10,12 @@
       "prompt": "ما الفرق بين المساعدات والوسائط كما تصفه الصفحة؟",
       "options": [
         "المساعدات تعمل كمعالجات، والوسائط توفر دوالًا فقط",
-        "المساعدات تُركَّب بـ app.use، والوسائط تُستدعى داخل المعالج",
         "لا فرق بينهما إلا في الاسم الذي يختاره المستخدم",
-        "المساعدات لا تعمل كمعالجات، بل توفر دوالًا مفيدة"
+        "المساعدات لا تعمل كمعالجات، بل توفر دوالًا مفيدة",
+        "المساعدات تُركَّب بـ app.use، والوسائط تُستدعى داخل المعالج"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«تتوفر أدوات مساعدة (Helpers) للمساعدة في تطوير تطبيقك. على عكس الوسائط (middleware)، فهي لا تعمل كمعالجات، بل توفر دوالًا مفيدة»."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من أين تُستورد getCookie وsetCookie؟",
       "options": [
-        "من نواة hono مباشرة",
-        "من @hono/cookie-server",
+        "من hono/helper/cookie",
         "من hono/cookie",
-        "من hono/helper/cookie"
+        "من نواة hono مباشرة",
+        "من @hono/cookie-server"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "المثال يستورد «import { getCookie, setCookie } from 'hono/cookie'»، ثم يستخدمهما داخل معالج على مسار /cookie."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل setCookie(c, 'delicious_cookie', 'macha')؟",
       "options": [
-        "يسجّل قيمة ملف تعريف الارتباط في سجل الخادم",
-        "يضبط ملف ارتباط بهذا الاسم والقيمة",
         "يقرأ قيمة ملف تعريف ارتباط قائم من الطلب",
-        "يحذف ملف تعريف الارتباط من متصفح العميل"
+        "يحذف ملف تعريف الارتباط من متصفح العميل",
+        "يسجّل قيمة ملف تعريف الارتباط في سجل الخادم",
+        "يضبط ملف ارتباط بهذا الاسم والقيمة"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "setCookie(c, name, value) تكتب ملف تعريف ارتباط في الاستجابة، بينما getCookie(c, 'yummy_cookie') تقرأ قيمة من الطلب."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "أيٌّ من التالي يظهر في قائمة المساعدات المتاحة في الصفحة؟",
       "options": [
-        "SSG وStreaming وTesting",
-        "Cache وCompress وCORS",
+        "Serve Static وBasic Auth وLogger",
         "Bearer Auth وJWT Middleware وCSRF",
-        "Serve Static وBasic Auth وLogger"
+        "Cache وCompress وCORS",
+        "SSG وStreaming وTesting"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "القائمة تضم Cookie وcss وDev وFactory وhtml وJWT وSSG وStreaming وTesting وWebSocket، أما Cache وCompress وCORS فهي وسائط لا مساعدات."
     }

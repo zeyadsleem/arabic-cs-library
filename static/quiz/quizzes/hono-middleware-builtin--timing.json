@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "كيف تضيف مقياسًا بزمن بالمللي ثانية إلى الترويسة؟",
       "options": [
-        "بـ startTime(c, 'custom', 23.8) وحدها",
         "بـ endTime(c, 'custom', 23.8) بعد المعالج",
         "بـ setMetric(c, 'custom', 23.8)",
-        "بـ setMetric(c, 'custom', '23.8ms')"
+        "بـ setMetric(c, 'custom', '23.8ms')",
+        "بـ startTime(c, 'custom', 23.8) وحدها"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "المثال يضيف قيمة وصفية بـ setMetric(c, 'region', 'europe-west3')، ثم مقياسًا زمنيًا «must be in milliseconds» بـ setMetric(c, 'custom', 23.8, 'My custom Metric')."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ماذا توفّر wrapTime؟",
       "options": [
-        "تحويل المقياس إلى صيغة مقروءة للبشر",
         "تأخير بدء المؤقت حتى أول إدخال/إخراج",
         "إضافة المقياس إلى جسم الاستجابة بدل الترويسة",
-        "لفّ وعد لقياس زمنه"
+        "لفّ وعد لقياس زمنه",
+        "تحويل المقياس إلى صيغة مقروءة للبشر"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "التعليق في المثال: «...or you can also just wrap a Promise using this function: const data = await wrapTime(c, 'db', db.findMany(...))»، فتُقاس المدة وتُسجَّل تلقائيًا."
     },
@@ -42,8 +42,8 @@
       "prompt": "ما القيمة الافتراضية لخيار crossOrigin؟",
       "options": [
         "false، من الأصل الحالي فقط",
-        "true، فتُقرأ من جميع الأصول",
         "سلسلة فارغة تعني كل الأصول",
+        "true، فتُقرأ من جميع الأصول",
         "لا قيمة افتراضية، ويجب تعيينها"
       ],
       "answer": [

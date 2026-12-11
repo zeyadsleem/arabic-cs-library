@@ -9,10 +9,10 @@
       "difficulty": 1,
       "prompt": "ما الواجهة التي تعرّفها حزمة الصور؟",
       "options": [
-        "Stringer",
         "error",
+        "Reader",
         "Image",
-        "Reader"
+        "Stringer"
       ],
       "answer": [
         "2"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما التوابع التي تضمّها واجهة Image؟",
       "options": [
-        "Read وWrite وClose في الواجهة",
-        "String وError وAbs في الواجهة",
         "At وSet وحدهما دون غيرهما",
-        "ColorModel وBounds وAt"
+        "String وError وAbs في الواجهة",
+        "ColorModel وBounds وAt",
+        "Read وWrite وClose في الواجهة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "تضمّ الواجهة ColorModel() color.Model وBounds() Rectangle وAt(x, y int) color.Color."
     },
@@ -42,9 +42,9 @@
       "prompt": "ما نوع القيمة التي يُرجعها Bounds؟",
       "options": [
         "من النوع Rectangle",
-        "عددًا صحيحًا للعرض",
+        "من النوع color.Model",
         "شريحة من البكسلات",
-        "من النوع color.Model"
+        "عددًا صحيحًا للعرض"
       ],
       "answer": [
         "0"
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "لماذا تكون القيمة image.Rectangle؟",
       "options": [
-        "لأن At يعيد Rectangle",
-        "لأن التصريح داخل حزمة image",
         "لأن Rectangle اسم بديل لـ int",
-        "لأن الواجهة تُنفَّذ خارج الحزمة"
+        "لأن At يعيد Rectangle",
+        "لأن الواجهة تُنفَّذ خارج الحزمة",
+        "لأن التصريح داخل حزمة image"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "التصريح موجود داخل حزمة image، فالنوع الكامل للقيمة هو image.Rectangle."
     }

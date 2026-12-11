@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "بأيّ رمز نتجاهل الفهرس أو القيمة؟",
       "options": [
-        "بالشرطة السفلية _",
+        "بالكلمة nil في الموضع",
         "بالرمز * في الموضع الأول",
         "بالرمز & قبل المتغيّر",
-        "بالكلمة nil في الموضع"
+        "بالشرطة السفلية _"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "يمكنك تجاهل الفهرس أو القيمة بالإسناد إلى _."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "أيّ صيغة تأخذ القيمة وحدها؟",
       "options": [
-        "for i, _ := range pow نفسها",
-        "for i := range pow وحدها",
         "for _, value := range pow",
-        "for value := range pow تمامًا"
+        "for value := range pow تمامًا",
+        "for i := range pow وحدها",
+        "for i, _ := range pow نفسها"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "الصيغة for _, value := range pow تتجاهل الفهرس وتأخذ القيمة."
     },

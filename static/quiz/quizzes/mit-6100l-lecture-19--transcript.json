@@ -8,13 +8,13 @@
       "difficulty": 1,
       "prompt": "بأي أسماء يسمّي النص الصنف الأب؟",
       "options": [
+        "object class وtype class وroot class فقط",
         "base class وparent class وSuperclass",
         "subclass وchild class وderived class في النص",
-        "object class وtype class وroot class فقط",
         "abstract class وinterface class في النص"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "النص يقول عن صنف الحيوان إنه «base class (صنفي الأساسي)»، ثم يضيف أنه يُسمّى أيضًا parent class أو Superclass."
     },
@@ -24,10 +24,10 @@
       "difficulty": 2,
       "prompt": "كيف تخبر Python بأن Cat صنف فرعي من Animal؟",
       "options": [
-        "بنداء Animal.__init__ وحده دون ذكرها في القوسين",
+        "بتعريف Cat داخل جسم تعريف Animal نفسه",
         "بوضع اسم Animal بين قوسي تعريف الصنف",
-        "بكتابة inherit Animal في أول سطر من الصنف",
-        "بتعريف Cat داخل جسم تعريف Animal نفسه"
+        "بنداء Animal.__init__ وحده دون ذكرها في القوسين",
+        "بكتابة inherit Animal في أول سطر من الصنف"
       ],
       "answer": [
         "1"
@@ -41,12 +41,12 @@
       "prompt": "ماذا يحدث لو ناديت speak على كائن Animal؟",
       "options": [
         "يُطبع نص افتراضي من Animal بدل كلام القطة",
+        "خطأ لأن speak غير معرّفة في الأب",
         "يُستدعى speak في الصنف الابن تلقائيًا",
-        "يعمل النداء لكنه يُرجع None بلا طباعة",
-        "خطأ لأن speak غير معرّفة في الأب"
+        "يعمل النداء لكنه يُرجع None بلا طباعة"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "النص يقول إن صنف الحيوان لا يملك speak، وإن تشغيل النداء «يقول فقط إنه لا توجد سمة speak»، لأن الدالة عُرِّفت في الابن."
     },
@@ -56,13 +56,13 @@
       "difficulty": 3,
       "prompt": "من أي صنف يرث Student مباشرةً؟",
       "options": [
-        "Cat وPerson معًا في وراثة متعددة",
         "object فقط دون أي صنف وسيط",
-        "Person",
-        "Animal مباشرةً دون صنف وسيط بينهما"
+        "Animal مباشرةً دون صنف وسيط بينهما",
+        "Cat وPerson معًا في وراثة متعددة",
+        "Person"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "النص يقول إن الطالب «يرث من الشخص، لا من الحيوان، لكنه يرث بصورة غير مباشرة من الحيوان»، فسلسلته Student ثم Person ثم Animal."
     }

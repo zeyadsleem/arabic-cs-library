@@ -9,9 +9,9 @@
       "difficulty": 4,
       "prompt": "ماذا يحدث إن كان الرمز لا يطابق التعبير النمطي الذي يشترطه الوسيط؟",
       "options": [
-        "يُعاد خطأ 401 لأن الرمز غير صالح",
         "يُمرَّر الطلب ويُترك التحقق إلى verifyToken",
         "يُحذف الرمز وتُقرأ الترويسة مرة أخرى",
+        "يُعاد خطأ 401 لأن الرمز غير صالح",
         "يُعاد خطأ 400 قبل أي تحقق من قيمته"
       ],
       "answer": [
@@ -26,12 +26,12 @@
       "prompt": "كيف تتحقق من الرمز بمنطقك الخاص؟",
       "options": [
         "بتعيين hashFunction إلى دالة المقارنة الخاصة بك",
-        "بتركيب الوسيط مرتين، مرة لكل رمز ممكن",
         "بخيار verifyToken",
+        "بتركيب الوسيط مرتين، مرة لكل رمز ممكن",
         "بتمرير دالة بدل الرمز في خيار token"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«إذا أردت التحقق من قيمة الرمز المميز (token) بنفسك، فحدد verifyToken خيار؛ إرجاع true يعني أنه مقبول»، كما في مثال dynamic-token."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تسمح بالقراءة بأي رمز صالح وتقصر الكتابة على رمز مميز؟",
       "options": [
+        "بتمرير مصفوفة الرموز في token وضبط privilegedMethods",
         "باستخدام verifyToken وتجاهل الطريقة داخل الدالة",
         "بتركيب bearerAuth مختلف على مسار كل طريقة عبر app.on",
-        "بتمرير مصفوفة الرموز في token وضبط privilegedMethods",
         "بتعيين headerName مختلف لكل طريقة في الوسيط نفسه"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "المثال يركّب bearerAuth({ token: [readToken, privilegedToken] }) على GET، وbearerAuth({ token: privilegedToken }) على privilegedMethods عبر app.on."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما القيم الافتراضية لاسم الترويسة والبادئة في الوسيط؟",
       "options": [
-        "Authorization للاسم وBearer للبادئة",
         "Bearer للاسم وAuthorization للبادئة",
         "Authentication للاسم وToken للبادئة",
+        "Authorization للاسم وBearer للبادئة",
         "Authorization للاسم وToken للبادئة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«القيمة الافتراضية هي Authorization» وقيمتها Bearer."
     }

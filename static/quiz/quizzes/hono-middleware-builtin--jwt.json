@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من أين يقرأ وسيط jwt الرمز افتراضيًا؟",
       "options": [
-        "من ملف تعريف ارتباط باسم jwt دائمًا",
         "من معامل استعلام اسمه token في الرابط",
-        "من جسم الطلب في الحقل jwt فقط",
-        "من ترويسة Authorization"
+        "من ترويسة Authorization",
+        "من ملف تعريف ارتباط باسم jwt دائمًا",
+        "من جسم الطلب في الحقل jwt فقط"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«ستتحقق البرمجية الوسيطة من Authorization الترويسة إذا cookie لم يُضبط الخيار»، ويُغيَّر اسم الترويسة بخيار headerName."
     },
@@ -26,9 +26,9 @@
       "prompt": "كيف تقرأ الحمولة داخل المعالج بعد نجاح الوسيط؟",
       "options": [
         "بـ c.get('jwtPayload') مع نوع JwtVariables",
+        "بـ c.env.jwtPayload من الارتباطات",
         "بـ c.req.header('jwtPayload') مباشرة",
-        "بـ decode(c.req.header('Authorization')) في المعالج",
-        "بـ c.env.jwtPayload من الارتباطات"
+        "بـ decode(c.req.header('Authorization')) في المعالج"
       ],
       "answer": [
         "0"
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تستخدم سرًّا من متغيرات البيئة في الوسيط؟",
       "options": [
-        "بتعيين secret إلى undefined ليقرأه من البيئة",
         "بلفّ jwt() داخل دالة وسيط",
+        "بتركيب الوسيط قبل قراءة متغيرات البيئة",
         "بتمرير 'env:JWT_SECRET' نصًا في خيار secret",
-        "بتركيب الوسيط قبل قراءة متغيرات البيئة"
+        "بتعيين secret إلى undefined ليقرأه من البيئة"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«jwt() هي مجرد دالة وسيط (middleware). إذا أردت استخدام متغير بيئة (مثل: c.env.JWT_SECRET)»، فتُنشأ الوسيطة داخل app.use وتُستدعى بـ jwtMiddleware(c, next)."
     },
@@ -58,12 +58,12 @@
       "prompt": "ما القيم الافتراضية لفحوص nbf وiat وexp في خيارات التحقق؟",
       "options": [
         "exp فقط true، وnbf وiat false",
-        "nbf وiat true، وexp false",
         "true للمطالبات الثلاث إن وُجدت",
-        "كلها false، ولا يُفحص إلا التوقيع"
+        "كلها false، ولا يُفحص إلا التوقيع",
+        "nbf وiat true، وexp false"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "لكل من VerifyOptions.nbf وiat وexp: «إذا كانت موجودة وكان هذا مضبوطًا على true. القيمة الافتراضية هي true»، أما iss وaud فلا يُفحصان دون تعيينهما."
     }

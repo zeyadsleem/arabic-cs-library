@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تعيد الدالة accepts(c, {...})؟",
       "options": [
-        "قائمة كل القيم المذكورة في ترويسة Accept",
         "ترويسة Accept كما وصلت دون تحليل",
-        "القيمة المناسبة من ترويسة Accept",
-        "كائن Request كاملًا بعد تفكيك ترويسة Accept"
+        "قائمة كل القيم المذكورة في ترويسة Accept",
+        "كائن Request كاملًا بعد تفكيك ترويسة Accept",
+        "القيمة المناسبة من ترويسة Accept"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«الـ accepts() تنظر الدالة إلى ترويسة Accept، مثل Accept-Encoding و Accept-Language، وتعيد القيمة المناسبة»، كما في مثال Accept-Language الذي يعيد en أو ja أو zh."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما وظيفة الخيار default في accepts؟",
       "options": [
-        "القيمة التي تُعاد مع كل طلب بلا استثناء",
-        "ما يُعاد إذا لم تتحقق أي قيمة",
         "القيمة الأولى في مصفوفة supports دائمًا",
-        "اسم الترويسة الافتراضية عند حذف header"
+        "اسم الترويسة الافتراضية عند حذف header",
+        "ما يُعاد إذا لم تتحقق أي قيمة",
+        "القيمة التي تُعاد مع كل طلب بلا استثناء"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "الخيارات: header ترويسة الهدف، وsupports «قيم الترويسة التي يدعمها تطبيقك»، وdefault «القيم الافتراضية» أي ما يُعاد عند عدم التحقق."
     },
@@ -42,12 +42,12 @@
       "prompt": "ما وظيفة الخيار match؟",
       "options": [
         "تحديد اسم الترويسة التي تُقرأ منها القيمة",
+        "دالة مطابقة مخصصة",
         "ترتيب القيم المدعومة قبل المطابقة",
-        "تعطيل المطابقة وإرجاع default دائمًا",
-        "دالة مطابقة مخصصة"
+        "تعطيل المطابقة وإرجاع default دائمًا"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«دالة المطابقة المخصصة» أي (accepts: Accept[], config: acceptsConfig) => string، وتُستخدم عندما لا تكفي المطابقة الافتراضية."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "أي الترويسات يقبلها النوع AcceptHeader؟",
       "options": [
-        "Accept وAccept-Language وAccept-Ranges",
         "Content-Type وContent-Language وContent-Encoding",
+        "Cache-Control وVary وETag",
         "Authorization وCookie وUser-Agent",
-        "Cache-Control وVary وETag"
+        "Accept وAccept-Language وAccept-Ranges"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "تعريف AcceptHeader يضم Accept وAccept-Charset وAccept-Encoding وAccept-Language وAccept-Patch وAccept-Post وAccept-Ranges."
     }

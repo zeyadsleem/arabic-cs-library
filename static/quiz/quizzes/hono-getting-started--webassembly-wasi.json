@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يضيفه WASI إلى WebAssembly الأساسي؟",
       "options": [
+        "وصولًا إلى نظام الملفات والمآخذ وغيرها",
         "طبقة شبكة تعمل داخل المتصفح دون خادم",
         "نظام أنواع يمنع الأخطاء وقت الترجمة",
-        "وصولًا إلى نظام الملفات والمآخذ وغيرها",
         "مترجمًا يحوّل JavaScript إلى ملفات wasm"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "WebAssembly الأساسي لا يملك وصولًا إلى نظام الملفات المحلي أو المقابس، وWASI تتدخل لتمكين تعريف منصة ضمن أعباء عمل WebAssembly، فيعمل Hono على تلك البيئات."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما وظيفة componentize-js؟",
       "options": [
-        "يحوّل وحدات ES إلى مكونات WebAssembly",
         "يشغّل مكونات WebAssembly في Node.js والمتصفح",
         "يبني الأنواع من واجهات WIT فقط",
+        "يحوّل وحدات ES إلى مكونات WebAssembly",
         "يجمع ملفات المشروع في حزمة واحدة"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "الأدوات كما تسردها الصفحة: StarlingMonkey فرع من SpiderMonkey يُترجم إلى WebAssembly، و، وjco يبني المكونات ويولّد الأنواع ويشغّلها."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الذي يجب ضبطه لضمان استخدام المشروع لوحدات ES؟",
       "options": [
-        "لا شيء، فالأدوات تكتشف النوع من الامتداد",
-        "type على module وmodule على nodenext",
         "type على commonjs وmodule على esnext في tsconfig",
-        "target على es5 وحذف tsconfig كليًا"
+        "target على es5 وحذف tsconfig كليًا",
+        "لا شيء، فالأدوات تكتشف النوع من الامتداد",
+        "type على module وmodule على nodenext"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "ويُضبط compilerOptions.module على \"nodenext\" في tsconfig.json."
     },
@@ -59,11 +59,11 @@
       "options": [
         "لأن rolldown هو وقت تشغيل ملفات wasm الوحيد",
         "لأن Hono لا يعمل إلا بعد تصغير الشيفرة",
-        "لأن jco يرفض المشاريع غير المجمَّعة",
-        "لأن componentize-js يقبل ملفًا واحدًا"
+        "لأن componentize-js يقبل ملفًا واحدًا",
+        "لأن jco يرفض المشاريع غير المجمَّعة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "فيُستخدم rolldown بملف إعداد يُخرِج dist/component.js ويستثني /wasi:.*/."
     }

@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "من أين يستورد تطبيق Netlify كلاً من Hono والمعالج في المثال؟",
       "options": [
-        "من npm: حزمة hono وحزمة @hono/netlify معًا",
-        "من npx: hono/netlify وحزمة hono نفسها",
         "من CDN: esm.sh/hono وesm.sh/netlify",
-        "من JSR: jsr:@hono/hono وjsr:@hono/netlify"
+        "من JSR: jsr:@hono/hono وjsr:@hono/netlify",
+        "من npm: حزمة hono وحزمة @hono/netlify معًا",
+        "من npx: hono/netlify وحزمة hono نفسها"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "الملف يستورد Hono من jsr:@hono/hono وhandle من jsr:@hono/netlify، ثم يصدّر default handle(app) من netlify/edge-functions/index.ts."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يوضع ملف دالة الحافة في مشروع Netlify كما في المثال؟",
       "options": [
-        "netlify/edge-functions/index.ts",
         "src/functions/index.ts",
+        "public/edge-functions/index.ts في مجلد الأصول",
         "edge/index.ts في جذر المشروع",
-        "public/edge-functions/index.ts في مجلد الأصول"
+        "netlify/edge-functions/index.ts"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الخطوة الثانية تعدّل netlify/edge-functions/index.ts، ومنه يقرأ Netlify الدالة ويشغّلها على حافته."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "كيف تقرأ بلد الزائر من سياق Netlify؟",
       "options": [
-        "باستيراد context من jsr:@hono/netlify داخل المعالج",
         "بـ c.env.context.geo.country",
         "بـ c.req.header('x-country') الذي يعبّئه Netlify تلقائيًا",
-        "بـ c.env.geo مباشرة دون تعريف أي نوع"
+        "بـ c.env.geo مباشرة دون تعريف أي نوع",
+        "باستيراد context من jsr:@hono/netlify داخل المعالج"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«يمكنك الوصول إلى خاصية Netlify Context عبر c.env»، بعد استيراد نوع Context من edge.netlify.com وربطه في Bindings، فيُقرأ c.env.context.geo.country?.name."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "على أي منفذ يعمل خادم Netlify المحلي؟",
       "options": [
-        "3000",
         "7676",
         "8888",
+        "3000",
         "8787"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "بعد netlify dev «ادخل إلى http://localhost:8888 في متصفح الويب الخاص بك»، والنشر بـ netlify deploy --prod."
     }

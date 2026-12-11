@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الذي يغنيك عنه jsxRenderer؟",
       "options": [
-        "استخدام c.setRenderer",
-        "استخدام c.html لعرض مكوّنات JSX",
+        "تصدير التخطيط من ملف منفصل",
         "تركيب وسيط آخر لكل صفحة",
-        "تصدير التخطيط من ملف منفصل"
+        "استخدام c.setRenderer",
+        "استخدام c.html لعرض مكوّنات JSX"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«تتيح لك وسيطة عارض JSX (JSX Renderer Middleware) إعداد التخطيط (layout) عند عرض JSX باستخدام c.render() الدالة، دون الحاجة إلى استخدام c.setRenderer()»."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "كيف تمنع إضافة DOCTYPE في بداية HTML؟",
       "options": [
-        "بحذف الترويسة Content-Type",
-        "بتمرير stream: true في الخيارات",
+        "بضبط docType على false",
         "بتعريف ContextRenderer من نوع string",
-        "بضبط docType على false"
+        "بحذف الترويسة Content-Type",
+        "بتمرير stream: true في الخيارات"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "«إذا كنت لا تريد إضافة DOCTYPE في بداية HTML، فاضبط docType الخيار إلى false»، ويمكن أيضًا تحديد DOCTYPE نصًا."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "ما الترويسات التي تُضاف عند ضبط stream على true؟",
       "options": [
-        "Transfer-Encoding: gzip وtext/plain",
         "chunked وtext/html وIdentity",
-        "chunked وapplication/json وno-cache",
-        "Content-Length وtext/html وgzip"
+        "Transfer-Encoding: gzip وtext/plain",
+        "Content-Length وtext/html وgzip",
+        "chunked وapplication/json وno-cache"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "مع stream: true تُضاف Transfer-Encoding: chunked وContent-Type: text/html; charset=UTF-8 وContent-Encoding: Identity، ويمكن تخصيص قيمها بتسجيل (Record)."
     },
@@ -57,13 +57,13 @@
       "difficulty": 4,
       "prompt": "ما القيد المذكور على useRequestContext؟",
       "options": [
-        "يحتاج تعريف ContextRenderer قبل استخدامه",
         "لا يعمل مع التخطيطات المتداخلة أصلًا",
         "لا يعمل مع خيار Deno precompile للـ JSX",
+        "يحتاج تعريف ContextRenderer قبل استخدامه",
         "لا يعمل إلا داخل المعالجات لا المكوّنات"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«لا يمكنك استخدام useRequestContext() باستخدام Deno precompile خيار JSX. استخدم react-jsx»، فيُضبط jsx على react-jsx مع jsxImportSource hono/jsx."
     }

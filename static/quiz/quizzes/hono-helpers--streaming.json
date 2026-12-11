@@ -9,13 +9,13 @@
       "difficulty": 4,
       "prompt": "أي ترويسات يضبطها streamText؟",
       "options": [
+        "application/octet-stream مع Accept-Ranges",
         "text/plain مع chunked وnosniff",
-        "application/json مع chunked وCache-Control: no-store",
         "text/html مع Content-Length محسوب مسبقًا",
-        "application/octet-stream مع Accept-Ranges"
+        "application/json مع chunked وCache-Control: no-store"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يُرجع استجابة متدفقة (streaming) بـ Content-Type: text/plain, Transfer-Encoding: chunked، و X-Content-Type-Options: nosniff الترويسات»، ويُكتب النص بـ writeln وwrite."
     },
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ما الوسيطة الثالثة في stream(c, callback, ...)؟",
       "options": [
-        "دالة تُستدعى عند إغلاق المتصفح للاتصال",
         "خيارات البث مثل حجم القطعة وزمن المهلة",
-        "معالج أخطاء يُستدعى إن ألقى النداء خطأً",
-        "وسيط يُنفَّذ قبل بدء البث لضبط الترويسات"
+        "دالة تُستدعى عند إغلاق المتصفح للاتصال",
+        "وسيط يُنفَّذ قبل بدء البث لضبط الترويسات",
+        "معالج أخطاء يُستدعى إن ألقى النداء خطأً"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«الوسيطة الثالثة لمساعد البث (streaming helper) هي معالج الأخطاء (error handler)»، وهي اختيارية، وبدونها يُطبع الخطأ في وحدة التحكم."
     },
@@ -41,13 +41,13 @@
       "difficulty": 4,
       "prompt": "لماذا لا يعمل app.onError عند خطأ داخل نداء البث؟",
       "options": [
-        "لأن معالج أخطاء البث يحجب onError دائمًا",
         "لأن الدفق بدأ بالفعل",
         "لأن onError لا يُستدعى إلا في طلبات GET وحدها",
-        "لأن البث يُنفَّذ خارج دورة حياة الطلب في Hono"
+        "لأن البث يُنفَّذ خارج دورة حياة الطلب في Hono",
+        "لأن معالج أخطاء البث يحجب onError دائمًا"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«عند تنفيذ دالة الاستدعاء، يكون الدفق قد بدأ بالفعل، لذا لا يمكن إعادة كتابته»، ولهذا يُمرَّر معالج أخطاء خاص بالبث."
     },
@@ -58,12 +58,12 @@
       "prompt": "ما الحل الذي تذكره الصفحة إذا لم يعمل البث جيدًا على Wrangler؟",
       "options": [
         "تعطيل streamText واستخدام stream العادي",
-        "تعيين Transfer-Encoding إلى gzip في الاستجابة",
         "تشغيل التطبيق على workerd بدل Wrangler",
-        "بترويسة Content-Encoding: Identity"
+        "بترويسة Content-Encoding: Identity",
+        "تعيين Transfer-Encoding إلى gzip في الاستجابة"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«إذا كان الأمر كذلك، أضف Identity لـ Content-Encoding الترويسة» عبر c.header('Content-Encoding', 'Identity') قبل إرجاع streamText."
     }

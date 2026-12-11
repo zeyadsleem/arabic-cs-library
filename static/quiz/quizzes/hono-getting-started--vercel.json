@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يُهيَّأ تطبيق Hono للنشر على Vercel؟",
       "options": [
-        "بتصدير التطبيق تصديرًا افتراضيًا",
-        "بتصدير كائن فيه fetch: app.fetch كما في Cloudflare",
         "بتصدير handler مُغلَّف بدالة handle من @hono/vercel",
-        "بتمرير app إلى vercel dev في سكربت التشغيل"
+        "بتمرير app إلى vercel dev في سكربت التشغيل",
+        "بتصدير كائن فيه fetch: app.fetch كما في Cloudflare",
+        "بتصدير التطبيق تصديرًا افتراضيًا"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«صدّر تطبيق Hono كتصدير افتراضي (default export)» في index.ts أو src/index.ts، وقالب vercel يأتي مُهيَّأ بذلك."
     },
@@ -26,8 +26,8 @@
       "prompt": "ماذا يعني أن Hono يُنشر على Vercel دون أي تهيئة؟",
       "options": [
         "لا يحتاج حسابًا على Vercel ولا ربط مستودع",
-        "لا يحتاج تثبيت أي حزمة hono في المشروع",
         "لا يحتاج شبكة، فيُبنى التطبيق محليًا فقط",
+        "لا يحتاج تثبيت أي حزمة hono في المشروع",
         "لا يحتاج ملف إعداد خاصًا"
       ],
       "answer": [
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما أمر تشغيل خادم التطوير محليًا في مشروع Vercel؟",
       "options": [
+        "vercel start",
         "vercel run --dev",
         "vc serve",
-        "vercel dev",
-        "vercel start"
+        "vercel dev"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«لتشغيل خادم التطوير محليًا» يُستخدم vercel dev، وزيارة localhost:3000 تعيد استجابة نصية."
     },
@@ -57,9 +57,9 @@
       "difficulty": 2,
       "prompt": "ما أمر النشر إلى Vercel في هذه الصفحة؟",
       "options": [
-        "vercel build ثم vercel upload",
-        "vercel deploy",
         "vercel push --prod",
+        "vercel deploy",
+        "vercel build ثم vercel upload",
         "vc publish --prod"
       ],
       "answer": [

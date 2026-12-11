@@ -9,10 +9,10 @@
       "difficulty": 4,
       "prompt": "لماذا تُضاف خاصية routePrefix فارغة تحت extensions.http في host.json؟",
       "options": [
-        "لأن Azure يرفض أي تطبيق مساراته لا تبدأ ببادئة",
-        "لإزالة البادئة /api الافتراضية من مسارات Azure",
         "لتحويل مسارات Hono إلى بادئة /api تلقائيًا في كل بيئة",
-        "لتقييد التطبيق بالمسارات التي تبدأ بـ /api وحدها"
+        "لإزالة البادئة /api الافتراضية من مسارات Azure",
+        "لتقييد التطبيق بالمسارات التي تبدأ بـ /api وحدها",
+        "لأن Azure يرفض أي تطبيق مساراته لا تبدأ ببادئة"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 4,
       "prompt": "ماذا يُمرَّر إلى azureHonoHandler في مُشغّل HTTP؟",
       "options": [
-        "دالة fetch الخاصة بتطبيق Hono: honoApp.fetch",
         "تطبيق Hono نفسه: honoApp كما هو",
+        "دالة fetch الخاصة بتطبيق Hono: honoApp.fetch",
         "كائن app من @azure/functions بعد إعداده",
         "نوع الطلب Request ليُبنى منه التطبيق في كل نداء"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "المُشغّل يعرَّف بـ handler: azureHonoHandler(honoApp.fetch)، فالمحوّل يتولى تحويل طلب Azure إلى طلب يفهمه Hono."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما إصدار Azure Functions وبيئة Node.js المطلوبان؟",
       "options": [
-        "V3 على Node.js 16 أو أحدث",
-        "V4 على Node.js 20 أو أحدث حصرًا",
         "أي إصدار من V2 وما بعده على Node.js 18",
-        "V4 على Node.js 18 أو أحدث"
+        "V4 على Node.js 18 أو أحدث",
+        "V4 على Node.js 20 أو أحدث حصرًا",
+        "V3 على Node.js 16 أو أحدث"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«يعمل مع Azure Functions V4 التي تعمل على Node.js 18 أو أحدث»، ويُهيَّأ المشروع بأمر func init --typescript."
     }
