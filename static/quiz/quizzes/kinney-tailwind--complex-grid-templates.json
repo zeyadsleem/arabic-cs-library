@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "فيمَ تتحكّم أدوات الشبكة في Tailwind؟",
       "options": [
-        "الألوان",
+        "ألوان الأعمدة والصفوف وحدودها الداخلية عند التصيير",
         "بنية الشبكة ووضع العناصر",
-        "الخطوط",
-        "الظلال"
+        "المسافات بين الأعمدة وقيم `gap` داخل الشبكة فقط",
+        "ترتيب العناصر في الصفحة بحسب قيمة `order` لكلّ عنصر"
       ],
       "answer": [
         "1"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "أي خاصيتي CSS تقابلان هذه الأدوات؟",
       "options": [
-        "`grid-gap` و`grid-auto-flow`",
-        "`flex` و`order`",
-        "`columns` و`rows`",
+        "`grid-auto-flow` و`grid-gap` معًا في قاعدة واحدة",
+        "`grid-area` و`grid-row-start` لكلّ عنصر على حِدة",
+        "`grid-template-areas` و`grid-auto-rows` في قاعدة واحدة",
         "`grid-template-columns` و`grid-template-rows`"
       ],
       "answer": [
