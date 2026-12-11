@@ -12,6 +12,7 @@ It reports. It never edits, and it never picks a winner.
 node scripts/check-term-variants.mjs kinney             # one course
 node scripts/check-term-variants.mjs kinney --raw       # with the page and line of every site
 node scripts/check-term-variants.mjs kinney --headings  # headings count as gloss sites too
+node scripts/check-term-variants.mjs kinney --plain     # unemphasised pairs in prose too
 node scripts/check-term-variants.mjs kinney --strict    # drift against the glossary fails too
 node scripts/check-term-variants.mjs --all              # every course, one line each
 ```
@@ -35,6 +36,8 @@ Italic is the same claim and is counted the same way, with one asterisk or one u
 Both orders are counted. `**الصياغة (Syntax).**` is the same claim about a term as `**syntax (الصياغة)**`, and `ocaml-cs3110` is written that way throughout, so the tool reads it the same way and reports how many sites were written Arabic-first.
 
 Headings carry the same shape, but a heading is a translated title rather than a term, so they are off by default. `--headings` brings them in.
+
+`--plain` reads unemphasised pairs in running prose, Arabic with the Latin in parentheses: `الحالة العامة (global state)`. It is off by default because a bare parenthetical in Arabic prose is often a translation aside rather than a term, and `frontend-architecture` is the course that writes every term that way. The first line of output always splits the counts, so a course's own style is visible at a glance: `(2172 bold, 6 italic, 0 plain, 0 heading, 179 written Arabic-first)`.
 
 A course that yields no gloss site at all exits 1 and the message lists the shapes that were looked for, because the two possibilities are very different: the course may not be translated, or it may gloss in a shape this tool does not read. The count on the first line always splits bold, italic and heading sites, so a course that is mostly italic is visible as such.
 
@@ -65,6 +68,7 @@ The plural is folded in two places only, and this is the one asymmetry worth kno
 
 - **Broken plurals.** `أدوات` / `أداة` and `وكلاء` / `وكيل` are different words to the matcher. Only the sound plurals fold.
 - **Senses.** One English word with two genuinely different meanings (`wildcard` as a certificate and as a pattern) reads as one term with two names. The tool cannot tell those apart, and the reviewer's answer is often "both are right".
+- **A file name, a link, or a bracketed index entry.** A candidate has to be a pair in parentheses on both sides, and neither half may be a bracket, a markdown link, a file name or longer than the word limit. A bolded image alt text and a bolded index link are the two that showed up in the field.
 - **Order.** A gloss written Arabic-first is counted, but its order is not reported as a defect. Fixing gloss order is a separate pass.
 - **Terms missing from the glossary.** They are listed as a gap under NOT IN THE GLOSSARY, never as a conflict: a course that has not settled a term yet has not contradicted itself.
 - **A page that writes the entry's term in the other number.** `query strings` glossed `سلاسل الاستعلام` against the entry `query string = سلسلة استعلام` is the same name in another number, so it is listed apart under NUMBER FORMS and never fails the run.

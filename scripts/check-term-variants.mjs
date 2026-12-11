@@ -64,9 +64,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const contentRoot = path.join(root, 'content');
-const sourceRoot = path.join(root, 'content-src');
+// The repo the check runs against. Resolved from the script's own path unless
+// --root says otherwise, so the file can be run from anywhere, including a copy
+// that sits outside the worktree it is checking.
+let root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+let contentRoot = path.join(root, 'content');
+let sourceRoot = path.join(root, 'content-src');
 
 const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
 const LATIN = /[A-Za-z]/;
@@ -74,7 +77,7 @@ const LATIN = /[A-Za-z]/;
 function usage(message) {
   if (message) console.error(message + '\n');
   console.error(`Usage: node scripts/check-term-variants.mjs <course> [--raw] [--headings] [--strict] [--json]
-                                      [--glossary <file>] [--pages <dir>]
+                                      [--plain] [--root <repo>] [--glossary <file>] [--pages <dir>]
                                       [--max-words N] [--limit N]
        node scripts/check-term-variants.mjs --all [--json]`);
   process.exit(2);
@@ -86,8 +89,10 @@ const flags = {
   json: false,
   all: false,
   headings: false,
+  plain: false,
   glossary: null,
   pages: null,
+  root: null,
   maxWords: 5,
   limit: 20,
 };
@@ -101,8 +106,10 @@ const positional = [];
     else if (arg === '--json') flags.json = true;
     else if (arg === '--all') flags.all = true;
     else if (arg === '--headings') flags.headings = true;
+    else if (arg === '--plain') flags.plain = true;
     else if (arg === '--glossary') flags.glossary = args[++i];
     else if (arg === '--pages') flags.pages = args[++i];
+    else if (arg === '--root') flags.root = args[++i];
     else if (arg === '--max-words') flags.maxWords = Number(args[++i]);
     else if (arg === '--limit') flags.limit = Number(args[++i]);
     else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
@@ -110,6 +117,12 @@ const positional = [];
   }
 }
 if (!flags.all && positional.length !== 1) usage('Give one course name, or --all.');
+if (flags.root) {
+  root = path.resolve(flags.root);
+  contentRoot = path.join(root, 'content');
+  sourceRoot = path.join(root, 'content-src');
+  if (!fs.existsSync(contentRoot)) usage(`--root ${flags.root} has no content/ directory`);
+}
 
 // ---------------------------------------------------------------- normalising
 
@@ -312,6 +325,16 @@ const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)[.,؛]?
 // Italic is a gloss shape too: xv6 writes every pair as *العمليّة (process)*.
 // Single asterisk and single underscore, matched after the bold spans and the
 // inline code are taken out, so **bold** is not read a second time as italic.
+// Unemphasised pairs in running prose: الحالة العامة (global state). frontend-
+// architecture writes every term this way. Off by default, because a bare
+// parenthetical in Arabic prose is often a translation aside rather than a term.
+const AR_WORD = '[\\u0600-\\u06FF][\\u0600-\\u06FF\\u064B-\\u0652\\u0670\\u06D6-\\u06ED-]*';
+// One to five Arabic words sitting immediately before the parenthesis, so the
+// left half is the term and not the sentence it is in.
+const FILE_NAME = /\b[a-z0-9-]+\.(png|jpe?g|gif|webp|avif|svg|ico|mp4|mov|webm|pdf|zip|tar|gz|js|mjs|ts|tsx|jsx|json|css|html|md|py|go|rs|java|rb|sh|txt|csv|ya?ml|toml|lock|woff2?|ttf|eot)\b/i;
+
+const PLAIN_PAIR = new RegExp(`(${AR_WORD}(?:\\s+${AR_WORD}){0,4})\\s*\\(\\s*([^()\\n]{2,60}?)\\s*\\)`, 'g');
+
 const ITALIC_GLOSSES = [
   /(?<![*\w])\*([^*\n]{1,120}?)\*/g,
   /(?<![_\w])_([^_\n]{1,120}?)_(?!_)/g,
@@ -323,8 +346,13 @@ function splitGloss(left, right, maxWords) {
   const second = tidy(right.replace(/[*_`]/g, ''));
   if (!first || !second) return null;
   // A bold span holding a markdown link is a link whose text happens to be
-  // Arabic, not a term pair: **[تضييق الأنواع](https://…)**.
-  if (/\]\(|https?:|www\./.test(first) || /\]\(|https?:|www\./.test(second)) return null;
+  // Arabic, not a term pair: **[تضييق الأنواع](https://…)**. A bolded index
+  // entry is the same thing, and neither half of a term is ever bracketed.
+  if (/[\[\]]/.test(first) || /[\[\]]/.test(second)) return null;
+  // A file name is not a term: an image alt text or a link target shows up in a
+  // bold span and looks like a pair to everything downstream.
+  if (FILE_NAME.test(first) || FILE_NAME.test(second)) return null;
+  if (/https?:|www\./.test(first) || /https?:|www\./.test(second)) return null;
   const clean = (text) => text.split(' ').length <= maxWords + 2;
   // English on one side, Arabic on the other, and nothing of the other script
   // in either half: a bold Arabic sentence with an English parenthesis is a
@@ -342,8 +370,9 @@ function splitGloss(left, right, maxWords) {
   return null;
 }
 
-function extractSites(files, maxWords, withHeadings) {
+function extractSites(files, maxWords, withHeadings, withPlain) {
   const sites = [];
+  const stats = { boldSpans: 0, italicSpans: 0, headingSpans: 0, plainSpans: 0 };
   for (const file of files) {
     const lines = fs.readFileSync(file, 'utf8').split('\n');
     let fenced = false;
@@ -362,6 +391,7 @@ function extractSites(files, maxWords, withHeadings) {
         if (!paren) continue;
         // A numbered heading leads with its section number: 1.1.6 Conditional…
         const english = paren[1].replace(/^[\d.]+\s+/, '');
+        stats.headingSpans += 1;
         const gloss = splitGloss(english, paren[2], maxWords);
         if (gloss) sites.push({ ...gloss, ...where, kind: 'heading' });
         continue;
@@ -370,25 +400,37 @@ function extractSites(files, maxWords, withHeadings) {
       let match;
       let rest = line;
       while ((match = BOLD_GLOSS.exec(line))) {
+        stats.boldSpans += 1;
         const gloss = splitGloss(match[1], match[2], maxWords);
         if (gloss) sites.push({ ...gloss, ...where, kind: 'prose' });
       }
       // Everything the bold pass has already read, plus inline code, comes out
       // before italics are looked for.
       rest = line.replace(BOLD_GLOSS, ' ').replace(/`[^`\n]*`/g, ' ');
+      let afterItalics = rest;
       for (const pattern of ITALIC_GLOSSES) {
         pattern.lastIndex = 0;
         let italics;
         while ((italics = pattern.exec(rest))) {
+          stats.italicSpans += 1;
           const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(italics[1]);
           if (!paren) continue;
           const gloss = splitGloss(paren[1], paren[2], maxWords);
           if (gloss) sites.push({ ...gloss, ...where, kind: 'italic' });
         }
+        afterItalics = afterItalics.replace(pattern, ' ');
+      }
+      if (!withPlain) continue;
+      PLAIN_PAIR.lastIndex = 0;
+      let plain;
+      while ((plain = PLAIN_PAIR.exec(afterItalics))) {
+        stats.plainSpans += 1;
+        const gloss = splitGloss(plain[1], plain[2], maxWords);
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'plain' });
       }
     }
   }
-  return sites;
+  return { sites, stats };
 }
 
 // ------------------------------------------------------------------- analysis
@@ -444,7 +486,7 @@ function analyse(course) {
   const glossary = readGlossary(course);
   if (!files.length) throw new Error(`no pages found for ${course}`);
 
-  const sites = extractSites(files, flags.maxWords, flags.headings);
+  const { sites, stats } = extractSites(files, flags.maxWords, flags.headings, flags.plain);
 
   // 1. The glossary against itself. Two entries for one English term under two
   // Arabic names is the conflict; two entries that say the same thing in another
@@ -521,8 +563,10 @@ function analyse(course) {
     glossaryFiles: glossary.files,
     glossaryTerms: glossary.entries.length,
     glossSites: sites.length,
+    spanStats: stats,
     proseSites: sites.filter((site) => site.kind === 'prose').length,
     italicSites: sites.filter((site) => site.kind === 'italic').length,
+    plainSites: sites.filter((site) => site.kind === 'plain').length,
     headingSites: sites.filter((site) => site.kind === 'heading').length,
     arabicFirstSites: sites.filter((site) => site.order === 'arabic-first').length,
     glossaryConflicts,
@@ -563,8 +607,8 @@ function printRows(title, rows, limit, withSites, withEntry) {
 
 function printReport(result) {
   console.log(`${result.course}: ${result.pages} pages in ${result.pagesDir}/, ${result.glossSites} gloss sites`
-    + ` (${result.proseSites} bold, ${result.italicSites} italic, ${result.headingSites} heading,`
-    + ` ${result.arabicFirstSites} written Arabic-first)`);
+    + ` (${result.proseSites} bold, ${result.italicSites} italic, ${result.plainSites} plain,`
+    + ` ${result.headingSites} heading, ${result.arabicFirstSites} written Arabic-first)`);
   console.log(result.glossaryTerms
     ? `glossary: ${result.glossaryTerms} terms from ${result.glossaryFiles.join(', ')}`
     : 'glossary: none found, so only the page variants are checked (a course with no glossary has nothing to drift from yet)');
@@ -607,6 +651,12 @@ function courseNames() {
 
 try {
   if (flags.all) {
+    // Headings count here even though they are off for a single course: nearly
+    // every gloss in tanstack-form, tanstack-router and better-auth is a
+    // heading, and a library-wide table that reads those as zero is worse than
+    // no table.
+    const headingsForced = !flags.headings;
+    flags.headings = true;
     const summary = [];
     for (const course of courseNames()) {
       try {
@@ -618,19 +668,26 @@ try {
     if (flags.json) {
       console.log(JSON.stringify(summary, null, 2));
     } else {
+      const pad = (value, width) => String(value).padStart(width);
+      console.log(`${'course'.padEnd(24)}${pad('pages', 6)}${pad('glosses', 9)}${pad('terms', 7)}${pad('sites', 7)}${pad('drift', 7)}${pad('glossary', 10)}`);
       for (const row of summary) {
         if (row.error) {
           console.log(`${row.course.padEnd(24)} skipped: ${row.error}`);
           continue;
         }
         console.log(
-          `${row.course.padEnd(24)} terms ${String(row.pageVariants.length).padStart(3)}`
-          + `  sites ${String(row.variantSites).padStart(4)}`
-          + `  drift ${String(row.driftSites).padStart(4)}`
-          + `  glossary ${String(row.glossaryConflicts.length).padStart(2)}`
-          + `  pages ${row.pages}`,
+          row.course.padEnd(24)
+          + pad(row.pages, 6)
+          + pad(row.glossSites, 9)
+          + pad(row.pageVariants.length, 7)
+          + pad(row.variantSites, 7)
+          + pad(row.driftSites, 7)
+          + pad(row.glossaryConflicts.length, 10),
         );
       }
+      console.log('\nterms and sites: one English term under two Arabic names. drift: gloss sites that'
+        + ' disagree with their entry. glossary: terms entered twice under two names.');
+      if (headingsForced) console.log('Headings are included in this table (--all implies --headings).');
     }
     const failed = summary.filter((row) => !row.error && row.conflict);
     const broken = summary.filter((row) => row.error);
@@ -642,11 +699,23 @@ try {
     if (flags.json) console.log(JSON.stringify(result, null, 2));
     else printReport(result);
     if (!result.glossSites) {
-      console.error(`\nno gloss sites found in ${result.pages} pages.`
-        + ' Looked for bold (**english (عربي)**), italic (*english (عربي)* and _english (عربي)_),'
-        + ' and the same two shapes written Arabic-first (**(عربي) english**).'
-        + (flags.headings ? ' Headings were included.' : ' Headings were not included; --headings adds them.')
-        + ' Either the course is not translated, or it glosses in a shape this tool does not read.');
+      const st = result.spanStats || { boldSpans: 0, italicSpans: 0, headingSpans: 0 };
+      const spans = st.boldSpans + st.italicSpans + st.headingSpans + st.plainSpans;
+      const shapes = [
+        `${st.boldSpans} bold`,
+        `${st.italicSpans} italic`,
+        `${st.plainSpans} plain`,
+        flags.headings ? `${st.headingSpans} heading` : 'headings not read (--headings adds them)',
+      ].join(', ');
+      console.error(`\nno gloss sites in ${result.pages} page(s) under ${result.pagesDir}/.`
+        + ` Read: ${result.pages} file(s), ${spans} emphasised span(s) (${shapes}).`);
+      console.error(spans === 0
+        ? '  There is no bold, italic or plain parenthetical here, so this course has no glosses in the shapes'
+          + ' the tool reads: it is untranslated, or it pairs the terms some other way.'
+        : '  Spans were found but none carried an english/arabic pair in parentheses. The pairs may be'
+          + ' written differently, or every candidate may have been a link, a bracket, or longer than'
+          + ' the word limit.'
+          + (flags.plain ? '' : ' Unemphasised pairs are not read without --plain.'));
       process.exitCode = 1;
     } else {
       process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) ? 1 : 0;

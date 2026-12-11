@@ -30,6 +30,11 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputDirectory = path.join(root, 'content', 'kinney');
 const structurePath = path.join(root, 'content', 'kinney-structure.json');
 const glossarySourcePath = path.join(root, 'content-src', 'kinney-glossary.json');
+// The authored pairs are committed as numbered slices, because five agents wrote
+// them a slice each. The course still has one glossary, and the site reads
+// content/<course>/glossary.json like every other course, so the slices are
+// merged here.
+const glossarySlicePattern = /^kinney-glossary-part\d+\.json$/;
 
 const FENCE_LINE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 const HEADING_LINE = /^(#{1,6})[ \t]+(.*?)[ \t]*$/;
@@ -126,21 +131,49 @@ const restoreAnchors = (translated, source, anchors) => {
  * No source file means no glossary file, and nothing else changes: a branch that
  * has not merged its pairs yet still builds exactly as before.
  */
+const readGlossarySources = () => {
+  if (fs.existsSync(glossarySourcePath)) {
+    return [JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'))];
+  }
+  const directory = path.join(root, 'content-src');
+  return fs
+    .readdirSync(directory)
+    .filter((name) => glossarySlicePattern.test(name))
+    .sort()
+    .map((name) => JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8')));
+};
+
 const writeGlossary = () => {
-  if (!fs.existsSync(glossarySourcePath)) return;
-  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
-  const terms = (Array.isArray(source.terms) ? source.terms : [])
-    .map((term) => ({
-      en: term.en,
-      ar: term.ar,
-      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
-      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
-    }))
-    .sort((a, b) => a.en.localeCompare(b.en));
+  const sources = readGlossarySources();
+  if (!sources.length) return;
+  const seen = new Set();
+  const terms = [];
+  for (const source of sources) {
+    for (const term of Array.isArray(source.terms) ? source.terms : []) {
+      const row = {
+        en: term.en,
+        ar: term.ar,
+        ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+        ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+      };
+      const key = `${row.en}\u0000${row.ar}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      terms.push(row);
+    }
+  }
+  terms.sort((a, b) => a.en.localeCompare(b.en));
+  const updated = sources
+    .map((source) => source.updated)
+    .filter(Boolean)
+    .sort()
+    .pop();
   const glossary = {
     course: 'kinney',
-    ...(source.source ? { source: source.source } : {}),
-    ...(source.updated ? { updated: source.updated } : {}),
+    source: sources.length > 1
+      ? `converted from stevekinney.com course pages (slices 1-${sources.length} merged)`
+      : sources[0].source,
+    ...(updated ? { updated } : {}),
     terms,
   };
   fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
