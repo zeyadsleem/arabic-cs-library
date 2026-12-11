@@ -78,7 +78,7 @@ source: https://craftinginterpreters.com/
 يدويًا من [الفصل الأخير][]. والآلة الافتراضية جاهزة وفي انتظار، فلنُعلّمها أن تفعل
 شيئًا.
 
-[last chapter]: /book/crafting-interpreters/chunks-of-bytecode/index#disassembling-chunks
+[last chapter]: /book/crafting-interpreters/chunks-of-bytecode/index#disassembling-chunks-تفكيك-القطع
 
 ### Executing instructions (تنفيذ التعليمات)
 

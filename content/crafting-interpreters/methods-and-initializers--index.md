@@ -248,7 +248,7 @@ closure(argument);
 بالنسخة التي تمّ الوصول إلى الدالة منها. وهنا المثال من [حين أضفنا الدوال إلى
 jlox][jlox]:
 
-[jlox]: /book/crafting-interpreters/classes/index#الدوال-على-الأصناف
+[jlox]: /book/crafting-interpreters/classes/index#methods-on-classes-الدوال-على-الأصناف
 
 ```lox
 class Person {
@@ -275,9 +275,9 @@ method(); // ?
 [القيم الملتقَطة][upvalues]. ويفرض ذلك حلّاً أعقد قليلاً لتتبّع **receiver (المستقبِل)**
 الدالة في clox، ونوعاً زمنياً جديداً.
 
-[locals]: /book/crafting-interpreters/local-variables/index#تمثيل-المتغيرات-المحلية
-[globals]: /book/crafting-interpreters/global-variables/index#تصريحات-المتغيرات
-[upvalues]: /book/crafting-interpreters/closures/index#القيم-العليا
+[locals]: /book/crafting-interpreters/local-variables/index#representing-local-variables-تمثيل-المتغيرات-المحلية
+[globals]: /book/crafting-interpreters/global-variables/index#variable-declarations-تصريحات-المتغيرات
+[upvalues]: /book/crafting-interpreters/closures/index#upvalues-القيم-العليا
 
 ### Bound methods (الدوال المربوطة)
 

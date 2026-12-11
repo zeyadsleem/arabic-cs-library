@@ -366,7 +366,7 @@ runtime error منسّقة تحتوي بياناتٍ أخرى.
 منه اليوم. فهو يتيح لنا إضافة فحص الأنواع والتحويلات اللازمة في
 مكانٍ واحد.
 
-[few chapters ago]: /book/crafting-interpreters/a-virtual-machine/index#binary-operators
+[few chapters ago]: /book/crafting-interpreters/a-virtual-machine/index#binary-operators-المعاملات-الثنائية
 
 ^code binary-op (1 before, 2 after)
 

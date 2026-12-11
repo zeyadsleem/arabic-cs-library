@@ -125,7 +125,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟
 بيبني نصّاً يُعيده في النهاية. وهذا بالضبط ما يفعله مفسّر حقيقي تقريباً، باستثناء
 أنه بدلاً من دمج النصوص، يحسب القيم.
 
-[visitor pattern]: /book/crafting-interpreters/representing-code/index#the-visitor-pattern
+[visitor pattern]: /book/crafting-interpreters/representing-code/index#the-visitor-pattern-نمط-الزائر
 
 نبدأ بصنف جديد.
 

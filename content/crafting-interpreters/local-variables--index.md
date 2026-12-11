@@ -488,7 +488,7 @@ name="pop">لإسقاطه</span> من المكدّس.
 شيفرتنا بايت قائمة على *المكدّس*. وتتجنّب مجموعات تعليمات شيفرة البايت القائمة على
 *register-based (السجلات)* هذا التنقّل على المكدّس مقابل تعليمات أكبر ذات مُعاملات أكثر.
 
-[reg]: /book/crafting-interpreters/a-virtual-machine/index#design-note
+[reg]: /book/crafting-interpreters/a-virtual-machine/index#design-note-register-based-bytecode-ملاحظة-تصميم-شيفرة-بايت-قائمة-على-السجلات
 
 </aside>
 
@@ -541,7 +541,7 @@ name="pop">لإسقاطه</span> من المكدّس.
 لدينا حالة حدّية أخرى نتعامل معها قبل أن ننهي هذا الفصل. تذكّر هذا الوحش الغريب
 الذي التقيناه أول مرة في [تنفيذ jlox لحلّ المتغيّرات][shadow]:
 
-[shadow]: /book/crafting-interpreters/resolving-and-binding/index#حل-تصريحات-المتغيرات
+[shadow]: /book/crafting-interpreters/resolving-and-binding/index#resolving-variable-declarations-حل-تصريحات-المتغيرات
 
 ```lox
 {

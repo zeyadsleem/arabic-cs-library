@@ -110,7 +110,7 @@ classDecl      → "class" IDENTIFIER "{" function* "}" ;
 تعتمد قاعدة `classDecl` الجديدة على قاعدة `function` التي عرّفناها
 [سابقًا][function rule]. ولِتُذكّر ذاكرتك:
 
-[function rule]: /book/crafting-interpreters/functions/index#إعلانات-الدوال
+[function rule]: /book/crafting-interpreters/functions/index#function-declarations-إعلانات-الدوال
 
 ```ebnf
 function       → IDENTIFIER "(" parameters? ")" block ;
@@ -153,7 +153,7 @@ name="class-ast">عقدة</span> جملة خاصة بها.
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-class].
 
-[appendix-class]: /book/crafting-interpreters/appendix-ii/index#جملة-الصنف-class
+[appendix-class]: /book/crafting-interpreters/appendix-ii/index#class-statement-جملة-الصنف
 
 </aside>
 
@@ -340,7 +340,7 @@ call           → primary ( "(" arguments? ")" | "." IDENTIFIER )* ;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-get].
 
-[appendix-get]: /book/crafting-interpreters/appendix-ii/index#تعبير-الجلب-get
+[appendix-get]: /book/crafting-interpreters/appendix-ii/index#get-expression-تعبير-الجلب
 
 </aside>
 
@@ -458,7 +458,7 @@ assignment     → ( call "." )? IDENTIFIER "=" assignment
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-set].
 
-[appendix-set]: /book/crafting-interpreters/appendix-ii/index#تعبير-الضبط-set
+[appendix-set]: /book/crafting-interpreters/appendix-ii/index#set-expression-تعبير-الضبط
 
 </aside>
 
@@ -853,7 +853,7 @@ callback();
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-this].
 
-[appendix-this]: /book/crafting-interpreters/appendix-ii/index#تعبير-this
+[appendix-this]: /book/crafting-interpreters/appendix-ii/index#this-expression-تعبير-this
 
 </aside>
 

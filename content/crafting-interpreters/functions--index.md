@@ -102,7 +102,7 @@ arguments      → expression ( "," expression )* ;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-call].
 
-[appendix-call]: /book/crafting-interpreters/appendix-ii/index#تعبير-استدعاء
+[appendix-call]: /book/crafting-interpreters/appendix-ii/index#call-expression-تعبير-استدعاء
 
 </aside>
 
@@ -459,7 +459,7 @@ name="fun-ast">AST</span> الناتجة ليست سيّئة.
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-fun].
 
-[appendix-fun]: /book/crafting-interpreters/appendix-ii/index#جملة-دالة
+[appendix-fun]: /book/crafting-interpreters/appendix-ii/index#function-statement-جملة-دالة
 
 </aside>
 
@@ -701,7 +701,7 @@ return nil;
 
 الشيفرة المولّدة للعقدة الجديدة موجودة في [الملحق الثاني][appendix-return].
 
-[appendix-return]: /book/crafting-interpreters/appendix-ii/index#جملة-return
+[appendix-return]: /book/crafting-interpreters/appendix-ii/index#return-statement-جملة-return
 
 </aside>
 

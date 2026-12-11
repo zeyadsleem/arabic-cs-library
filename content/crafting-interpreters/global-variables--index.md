@@ -288,7 +288,7 @@ eat(brunch);
 وبالنسبة إلى Lox، اخترنا حدود التصاريح لتكون تلك النقطة. والآن بعد أن لدينا التصاريح، يمكننا
 تنفيذ المزامنة.
 
-[errors]: /book/crafting-interpreters/compiling-expressions/index#معالجة-أخطاء-الصياغة
+[errors]: /book/crafting-interpreters/compiling-expressions/index#handling-syntax-errors-معالجة-أخطاء-الصياغة
 
 ^code call-synchronize (1 before, 1 after)
 
