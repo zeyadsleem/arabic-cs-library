@@ -22,7 +22,7 @@ title: "Recitation 4 (الجلسة التطبيقية 4: الدوال والنط
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 9: دوال لامدا، والصفوف، والقوائم (Lambda Functions, Tuples, and Lists)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/). ويعرض ملخّصها مراجعةً للدوال والنطاق في المحاضرة 8، ثم مقدّمةً إلى دوال لامدا **Tuples (وإلى الصفوف)** **Lists (والقوائم)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 9: دوال لامدا، والصفوف، والقوائم (Lambda Functions, Tuples, and Lists)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/). ويعرض ملخّصها مراجعةً للدوال والنطاق في المحاضرة 8، ثم مقدّمةً إلى دوال لامدا **tuples (الصفوف)** **lists (القوائم)**.
 
 ## Reminders (تذكيرات)
 
@@ -37,7 +37,7 @@ title: "Recitation 4 (الجلسة التطبيقية 4: الدوال والنط
 - تلتقط الدوال العمل الحسابي داخل صندوق أسود.
 - نستخدمها لإعادة استخدام الشيفرة وكتابة برامج بصياغة أكثر إيجازًا.
 - تأخذ مدخلات وتُعيد مخرجات.
-- نسمّي **parameters (المدخلات معاملات)**.
+- نسمّي **parameters (المعاملات)**.
 - تُخرَج المخرجات بعبارة `return`.
 
 ### Defining a function (تعريف دالة)
@@ -64,7 +64,7 @@ print(count_letter_e("hello, this is a test")
 
 ### Scope (النطاق)
 
-- تُتابَع إسنادات المتغيّرات في **symbol table (جدول رموز)** أو **stack frame (إطار مكدّس)** يربط أسماء المتغيّرات بقيمها.
+- تُتابَع إسنادات المتغيّرات في **symbol table (جدول الرموز)** أو **stack frame (إطار المكدّس)** يربط أسماء المتغيّرات بقيمها.
 - عند استدعاء دالة، يُنشأ إطار مكدّس جديد.
 - عند إعادة الدالة، يُزال إطار المكدّس أو يُتلف.
 - يقدّم Python Tutor تصورًا جيّدًا لذلك: https://pythontutor.com/.
@@ -93,12 +93,12 @@ print(calc(add, 2, 3))
 ### Additional notes on functions (ملاحظات إضافية على الدوال)
 
 - للدوال نوع خاص بها.
-- يمكن **arguments (تمريرها كوسائط)** إلى دوال أخرى.
+- يمكن **arguments (الوسائط)** إلى دوال أخرى.
 - يمكن إرجاعها قيمةً من إجراء آخر.
 
 ### Lambda Functions (دوال لامدا)
 
-- **anonymous (طريقة مجهولة)** لكتابة دوال لا تكون مربوطة باسم محدّد.
+- **anonymous (مجهول)** لكتابة دوال لا تكون مربوطة باسم محدّد.
 
 **مثلًا:**
 
@@ -112,7 +112,7 @@ print(y(4))  # this prints 9 to the console
 - تسلسلات مرتّبة من الكائنات.
 - الصيغة: `my_tuple = (1, 2, "test", 4, "hello")`
 - يمكن أن تكون الكائنات من أي نوع.
-- وهي غير **immutable (قابلة للتغيير)** — أي لا يمكن تغييرها بعد إنشائها.
+- وهي غير **immutable (غير قابلة للتغيير)** — أي لا يمكن تغييرها بعد إنشائها.
 
 ### Lists (القوائم)
 
@@ -144,7 +144,7 @@ my_tuple = (1, 2, "test", 4)
 print(my_tuple[2:]). # this prints ("test", 4)
 ```
 
-**المرور **Looping over elements (على العناصر)**:** يمكن كتابة شيفرة مشابهة للصفوف والقوائم معًا.
+**المرور **looping over elements (المرور على العناصر)**:** يمكن كتابة شيفرة مشابهة للصفوف والقوائم معًا.
 
 ```python
 my_list = [1, 2, "test", 4, "hello]

@@ -125,6 +125,10 @@ echo "==> still modified but not staged (yours to judge):"
 git diff --name-status
 
 echo
+echo "==> conflict markers: a committed one is valid text, so nothing else sees it"
+node scripts/check-conflict-markers.mjs --self-test
+node scripts/check-conflict-markers.mjs
+
 echo "==> foreign-token gate: the shapes it must see and the ones it must leave alone"
 node scripts/check-foreign-tokens.mjs --self-test
 
