@@ -2536,6 +2536,19 @@
     "/book/algorithms-unplugged/ch40_travelling_salesman/index/": "quizzes/algorithms-unplugged-ch40_travelling_salesman--index.json",
     "/book/algorithms-unplugged/ch41_simulated_annealing/index/": "quizzes/algorithms-unplugged-ch41_simulated_annealing--index.json",
     "/book/algorithms-unplugged/part3/index/": "quizzes/algorithms-unplugged-part3--index.json",
-    "/book/algorithms-unplugged/part4/index/": "quizzes/algorithms-unplugged-part4--index.json"
+    "/book/algorithms-unplugged/part4/index/": "quizzes/algorithms-unplugged-part4--index.json",
+    "/book/db-performance-at-scale/introduction/index/": "quizzes/db-performance-at-scale-introduction--index.json",
+    "/book/db-performance-at-scale/ch01/index/": "quizzes/db-performance-at-scale-ch01--index.json",
+    "/book/db-performance-at-scale/ch02/index/": "quizzes/db-performance-at-scale-ch02--index.json",
+    "/book/db-performance-at-scale/ch03/index/": "quizzes/db-performance-at-scale-ch03--index.json",
+    "/book/db-performance-at-scale/ch04/index/": "quizzes/db-performance-at-scale-ch04--index.json",
+    "/book/db-performance-at-scale/ch05/index/": "quizzes/db-performance-at-scale-ch05--index.json",
+    "/book/db-performance-at-scale/ch06/index/": "quizzes/db-performance-at-scale-ch06--index.json",
+    "/book/db-performance-at-scale/ch07/index/": "quizzes/db-performance-at-scale-ch07--index.json",
+    "/book/db-performance-at-scale/ch08/index/": "quizzes/db-performance-at-scale-ch08--index.json",
+    "/book/db-performance-at-scale/ch09/index/": "quizzes/db-performance-at-scale-ch09--index.json",
+    "/book/db-performance-at-scale/ch10/index/": "quizzes/db-performance-at-scale-ch10--index.json",
+    "/book/db-performance-at-scale/ch11/index/": "quizzes/db-performance-at-scale-ch11--index.json",
+    "/book/db-performance-at-scale/appendix-a/index/": "quizzes/db-performance-at-scale-appendix-a--index.json"
   }
 }
