@@ -2610,6 +2610,9 @@
     "/book/effective-go/data/index/": "quizzes/effective-go-data--index.json",
     "/book/go-tasker/part2/complex-query-logic/": "quizzes/go-tasker-part2--complex-query-logic.json",
     "/book/go-tasker/part2/paginated-list/": "quizzes/go-tasker-part2--paginated-list.json",
-    "/book/go-tasker/part2/update-and-delete/": "quizzes/go-tasker-part2--update-and-delete.json"
+    "/book/go-tasker/part2/update-and-delete/": "quizzes/go-tasker-part2--update-and-delete.json",
+    "/book/go-tasker/part2/comment-and-category-logic/": "quizzes/go-tasker-part2--comment-and-category-logic.json",
+    "/book/go-tasker/part2/schema-and-api-testing/": "quizzes/go-tasker-part2--schema-and-api-testing.json",
+    "/book/go-tasker/part2/stats-and-category-repository/": "quizzes/go-tasker-part2--stats-and-category-repository.json"
   }
 }
