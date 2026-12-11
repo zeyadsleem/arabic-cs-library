@@ -1700,6 +1700,7 @@
     "/book/mit-6100l/recitations/rec7/": "quizzes/mit-6100l-recitations--rec7.json",
     "/book/mit-6100l/recitations/rec8/": "quizzes/mit-6100l-recitations--rec8.json",
     "/book/mit-6100l/recitations/rec9/": "quizzes/mit-6100l-recitations--rec9.json",
+    "/book/mooc/auxiliary/error_messages/": "quizzes/mooc-auxiliary--error_messages.json",
     "/book/mooc/part-1/1-getting-started/": "quizzes/mooc-part-1--1-getting-started.json",
     "/book/mooc/part-1/2-information-from-the-user/": "quizzes/mooc-part-1--2-information-from-the-user.json",
     "/book/mooc/part-1/3-more-about-variables/": "quizzes/mooc-part-1--3-more-about-variables.json",
