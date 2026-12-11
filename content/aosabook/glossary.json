@@ -1577,7 +1577,7 @@
     },
     {
       "en": "debugging stub",
-      "ar": "كعب التنقيح",
+      "ar": "كعب التصحيح",
       "firstPage": "v2-gdb--index",
       "firstSection": "The Remote Protocol"
     },
@@ -1625,7 +1625,7 @@
     },
     {
       "en": "delta debugging",
-      "ar": "تنقيح دلتا",
+      "ar": "تصحيح دلتا",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.6.3"
     },
@@ -1673,7 +1673,7 @@
     },
     {
       "en": "Design",
-      "ar": "أساس التصميم",
+      "ar": "تصميم",
       "firstPage": "v1-thousandparsec--index",
       "firstSection": "21.1.4"
     },
