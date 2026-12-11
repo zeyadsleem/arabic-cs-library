@@ -500,7 +500,7 @@ print(float(c))
 | الأمر | النتيجة |
 |---|---|
 | `print(c)` | `3/16` |
-| `print(float(c)) | `0.1875` |
+| `print(float(c))` | `0.1875` |
 
 ## Slide 35: **lets try it out some more** (الشريحة 35: لنجرّبها أكثر)
 ```python
