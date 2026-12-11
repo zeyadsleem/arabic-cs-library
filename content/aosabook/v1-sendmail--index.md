@@ -378,13 +378,6 @@ $++$*@$+.$={mydomain}
 
 ## Footnotes (الحواشي)
 
-1. `http://ftp.isc.org/www/survey/reports/2011/01/`
-2. `http://www.sendmail.com`
-3. `http://doc.cat-v.org/bell_labs/upas_mail_system/upas.pdf`
-4. "كن محافظًا فيما تفعله، وكن متساهلاً فيما تقبله من الآخرين"
-5. `http://milter.org`
-6. `http://postfix.org`
-7. لعلّ استخدام Unicode للتهيئة لن يجد قبولًا، فهذا ما أشك فيه.
 
 [^1]: `http://ftp.isc.org/www/survey/reports/2011/01/`
 [^2]: `http://www.sendmail.com`
