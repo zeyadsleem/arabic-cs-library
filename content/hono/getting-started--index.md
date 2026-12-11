@@ -8,11 +8,6 @@ source: https://hono.dev/docs/index
 lang: ar
 ---
 
----
-title: Hono - إطار ويب مبني على معايير الويب
-titleTemplate: ':title'
----
-
 # Hono
 
 Hono - _**تعني اللهب 🔥 باليابانية**_ - هو إطار عمل ويب صغير وبسيط وفائق السرعة مبني على معايير الويب.
