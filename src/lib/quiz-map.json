@@ -2494,6 +2494,10 @@
     "/book/algorithms-unplugged/ch17_share_a_secret/index/": "quizzes/algorithms-unplugged-ch17_share_a_secret--index.json",
     "/book/algorithms-unplugged/ch18_poker_by_email/index/": "quizzes/algorithms-unplugged-ch18_poker_by_email--index.json",
     "/book/algorithms-unplugged/ch19_fingerprinting/index/": "quizzes/algorithms-unplugged-ch19_fingerprinting--index.json",
-    "/book/algorithms-unplugged/part2/index/": "quizzes/algorithms-unplugged-part2--index.json"
+    "/book/algorithms-unplugged/part2/index/": "quizzes/algorithms-unplugged-part2--index.json",
+    "/book/algorithms-unplugged/ch20_hashing/index/": "quizzes/algorithms-unplugged-ch20_hashing--index.json",
+    "/book/algorithms-unplugged/ch21_codes/index/": "quizzes/algorithms-unplugged-ch21_codes--index.json",
+    "/book/algorithms-unplugged/ch22_broadcasting/index/": "quizzes/algorithms-unplugged-ch22_broadcasting--index.json",
+    "/book/algorithms-unplugged/ch23_numbers_into_words/index/": "quizzes/algorithms-unplugged-ch23_numbers_into_words--index.json"
   }
 }

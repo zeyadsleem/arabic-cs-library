@@ -1,0 +1,71 @@
+{
+  "id": "algorithms-unplugged/ch23_numbers_into_words/index",
+  "title": "تحويل الأعداد إلى كلمات إنجليزية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يُنطق المبلغ 31,264 دولارًا؟",
+      "options": [
+        "thirty-one thousand two hundred and sixty-four",
+        "three-one-two-six-four dollars only",
+        "thirty-one and two-six-four dollars",
+        "three hundred twelve sixty-four dollars"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يذكر الفصل أن مبلغًا قدره واحد وثلاثون ألفًا ومئتان وأربعة وستون دولارًا يُنطق بالكلمات على هيئة thirty-one thousand two hundred and sixty-four dollars، وهذا ما نفعله عند كتابة شيك مثلًا."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنطق أرقام الهواتف عادةً؟",
+      "options": [
+        "خانةً خانة بأرقامها المفردة",
+        "مجموعةً في مئات وآلاف",
+        "بأسمائها العربية الكاملة",
+        "بترتيبها تنازليًّا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تُنطق أرقام الهواتف غالبًا خانةً خانة، فرقم مثل 31264 يُنطق three-one-two-six-four، أي بأسماء الأرقام المفردة واحدًا واحدًا لا بوصفه عددًا مركّبًا."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتوقّع المرء من صوت نظام التوجيه؟",
+      "options": [
+        "أن يحسب المسافة بالميل دائمًا",
+        "أن ينطق المسافة عددًا بالكلمات",
+        "أن ينطق المسافة خانةً خانة",
+        "أن يعرض المسافة على الشاشة فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يتوقّع الفصل أن ينطق نظام التوجيه المسافة عددًا بالكلمات، فيقول one thousand seven hundred and twenty-three miles بدل النمط التليفوني one-seven-two-three، لأن السامع يفهم العدد لا الخانات."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ المسألة طبيعية لا غريبة؟",
+      "options": [
+        "لأنها خاصة بلغة واحدة فقط",
+        "لأنها تحتاج حاسوبًا فائقًا",
+        "لأننا نفعلها عند الحديث والشيك",
+        "لأنها لا تُستعمل في البرامج"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يبدأ الفصل بأن تحويل الأعداد إلى كلمات إنجليزية هو ما نفعله من تلقاء أنفسنا عند التحادث مع أحدهم أو عند كتابة شيك، فالمسألة طبيعية يمارسها الناس كل يوم دون أن يسموها خوارزمية."
+    }
+  ]
+}
