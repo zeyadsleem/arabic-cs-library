@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch28/index",
+  "title": "28 Runtime detection of data races with ThreadSanitizer (الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch28/index//race-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تسابق البيانات؟",
+      "options": [
+        "وصولات غير مرتّبة أحدها كتابة",
+        "تشابك عمليات الطباعة بين خيطين في آن واحد",
+        "استهلاك خيطين للذاكرة نفسها بالقراءة فقط",
+        "تجاوز حجم الكومة المخصّص للخيوط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "كتابة غير مرتّبة: «أي الوصولات غير المرتّبة إلى الموقع نفسه في الذاكرة مع كون أحدها على الأقل كتابة»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch28/index//parallel-since",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "منذ أي إصدار تتيح OCaml التوازي بالذاكرة المشتركة؟",
+      "options": [
+        "منذ الإصدار 4.14",
+        "منذ الإصدار 5.0",
+        "منذ الإصدار 5.2",
+        "منذ الإصدار 4.02"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الإصدار 5.0: «تتيح OCaml، منذ الإصدار 5.0، التوازي بالذاكرة المشتركة»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch28/index//enable-tsan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُعدّ المترجم لدعم TSan؟",
+      "options": [
+        "بالخيار -g عند الربط",
+        "بالخيار -afl-instrument",
+        "بالخيار --enable-tsan",
+        "بتمرير -P a إلى ocamlcp"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "خيار الإعداد: «لاستعمال TSan، يجب إعداد المترجم بالخيار --enable-tsan»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch28/index//tsan-instrument",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يختلف المترجم الممكَّن فيه TSan؟",
+      "options": [
+        "يمنع التوازي بين النطاقات كليًّا",
+        "يطبع تقريرًا بعد كل تنفيذ بلا تجهيز",
+        "يحوّل الشيفرة إلى شيفرة بايتية أولًا",
+        "يجعل برامج ocamlopt تستدعي TSan"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تجهيز البرامج: «تُجهَّز جميع البرامج التي يترجمها ocamlopt باستدعاءات إلى زمن تشغيل TSan»"
+    }
+  ]
+}

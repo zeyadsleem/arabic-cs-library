@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch25/index",
+  "title": "25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch25/index//fuzzer-def",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما afl-fuzz؟",
+      "options": [
+        "أداة اختبار بمدخلات عشوائية",
+        "منقّح يعيد تشغيل البرنامج خطوة بخطوة",
+        "مولّد توثيق من تعليقات المصدر",
+        "أداة قياس تغطية الاختبارات اليدوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مدخلات عشوائية: «أداة اختبار عشوائي (fuzzer)، أي أداة لاختبار البرمجيات بتزويدها مدخلات مولَّدة عشوائيًا»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch25/index//coverage-guided",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بمَ تتميّز afl-fuzz عن معظم أدوات الاختبار العشوائي؟",
+      "options": [
+        "تولّد مدخلات أطول من كل الأدوات الأخرى",
+        "تراقب السلوك الداخلي وتعدّل الحالات",
+        "تعمل بلا أي تجهيز في البرنامج المُختبَر",
+        "تختبر الشيفرة المصدرية دون تشغيلها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "مسارات جديدة: «تراقب afl-fuzz السلوك الداخلي للبرنامج المُختبَر، وتعدّل حالات الاختبار التي تولّدها كي تبلغ مسارات تنفيذ لم تُستكشف بعد»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch25/index//instrument-flag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُمكَّن التجهيز في ocamlopt؟",
+      "options": [
+        "بتمرير الخيار -g أثناء الربط",
+        "بتعريف متغيّر بيئة قبل الترجمة",
+        "بتمرير الخيار -afl-instrument",
+        "باستخدام ocamlcp بدل ocamlopt"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "خيار صريح: «بل يجب تمكينه صراحةً بتمرير الخيار -afl-instrument إلى ocamlopt»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch25/index//inst-ratio",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تفعل الوسيطة -afl-inst-ratio N؟",
+      "options": [
+        "تكرّر كل حالة اختبار N مرة",
+        "تحدّد عدد المدخلات المولَّدة في الثانية",
+        "تختار N مسارًا لاستبعاده من الاختبار",
+        "تولّد التجهيز لنسبة N بالمئة من الفروع"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "نسبة من الفروع: «يمكن توليد التجهيز لنسبة N بالمئة من الفروع فقط»"
+    }
+  ]
+}

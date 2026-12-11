@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch23/index",
+  "title": "23 Interfacing C with OCaml (الربط البيني مع لغة C)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch23/index//external-decl",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُعرَّف عملية أوّلية مكتوبة بلغة C؟",
+      "options": [
+        "بالكلمة external",
+        "بكلمة class متبوعة باسم الصنف ودواله",
+        "بكلمة module متبوعة بتوقيع الوحدة",
+        "بكلمة include متبوعة باسم ملف C"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعريف external: «external name : type = C-function-name»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch23/index//arity-detection",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُحدَّد رتبة العملية الأوّلية؟",
+      "options": [
+        "بعدد الوسائط في ترويسة دالة C",
+        "تلقائيًّا بعدّ أسهم الدوال في نوعها",
+        "بتمرير عدد الوسائط وسيطًا إلى external",
+        "بعدد الأسطر في جسم دالة C"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "عدّ الأسهم: «تُحدَّد رتبة العملية الأوّلية (أي عدد وسائطها) تلقائيًا من نوعها في OCaml في تعريف external، عن طريق عدّ عدد أسهم الدوال في النوع»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch23/index//abbrev-not-expanded",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل تُبسَّط اختصارات الأنواع عند تحديد الرتبة؟",
+      "options": [
+        "نعم، فتُبسَّط كل الاختصارات أولًا",
+        "نعم، لكن للاختصارات المعرَّفة في المكتبة فقط",
+        "لا، فلا تُبسَّط عند تحديد رتبة العملية",
+        "لا، فيُرفض التعريف إن وُجد اختصار"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "بلا تبسيط: «لا تُبسَّط اختصارات الأنواع عند تحديد رتبة العملية الأوّلية»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch23/index//visible-external",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ الصيغة الظاهرة للدوال الخارجية أكفأ؟",
+      "options": [
+        "لأنها تُخفي دالة C عن العملاء تمامًا",
+        "لأنها تلغي حاجة الملف إلى الربط",
+        "لأنها تُنشئ نسخة OCaml من دالة C",
+        "لأنها تستدعي دالة C مباشرة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "استدعاء مباشر: «الصيغة الأخيرة أكفأ قليلًا، لأنها تتيح لعملاء الوحدة استدعاء دالة C مباشرة بدلًا من المرور عبر دالة OCaml المقابلة»"
+    }
+  ]
+}

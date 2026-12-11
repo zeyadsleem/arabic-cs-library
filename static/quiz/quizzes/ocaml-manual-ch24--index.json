@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch24/index",
+  "title": "24 Optimisation with Flambda (التحسين باستخدام Flambda)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch24/index//flambda-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما Flambda؟",
+      "options": [
+        "تمريرات تحسين في المترجم",
+        "لغة وسيطة بديلة عن الشيفرة البايتية",
+        "أداة لقياس أداء البرامج بعد الترجمة",
+        "مكتبة للبرمجة المتوازية على عدّة نطاقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تمريرات تحسين: «Flambda هو المصطلح المستعمل لوصف سلسلة من تمريرات التحسين التي توفّرها مترجمات الشيفرة الأصلية بدءًا من OCaml 4.03»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch24/index//enable-flambda",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُمكَّن محسّنات Flambda؟",
+      "options": [
+        "بتمرير الخيار -O3 إلى ocamlopt",
+        "بالخيار -flambda",
+        "بتعريف متغيّر بيئة قبل الترجمة",
+        "باستخدام ocamlc بدل ocamlopt"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خيار الإعداد: «لاستعمال محسّنات Flambda يلزم تمرير الخيار -flambda إلى سكربت configure الخاص بـ OCaml»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch24/index//no-mixing-flambda",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "هل يمكن ربط شيفرة Flambda بشيفرة غير Flambda؟",
+      "options": [
+        "نعم، إذا استُخدم الخيار -Oclassic",
+        "نعم، لكن بشرط ترجمة كل الوحدات مرتين",
+        "لا، خطأ في المترجم",
+        "لا، إلا في الشيفرة البايتية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "لا خلط: «ولا يمكن ربط شيفرة مُترجمة باستعمال Flambda في البرنامج نفسه مع شيفرة مُترجمة من دونه؛ فمحاولة ذلك تؤدي إلى خطأ في المترجم»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch24/index//o3-extra",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يضيفه الخيار -O3 على -O2؟",
+      "options": [
+        "إزالة الشيفرة الميتة عبر كل الوحدات",
+        "فحص حدود المصفوفات والسلاسل",
+        "توليد شيفرة بايتية محسَّنة",
+        "احتمال فكّ حلقات الدوال العودية"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "فكّ الحلقات: «إجراء تحسين أكثر من المعتاد كذلك، بما في ذلك احتمال فكّ حلقات الدوال العودية»"
+    }
+  ]
+}
