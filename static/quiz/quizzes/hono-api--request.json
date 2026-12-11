@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«عندما c.req.header() تُستدعى بدون وسائط، فإن جميع المفاتيح في السجل (record) المُرجَع تكون بأحرف صغيرة (lowercase)»، وللاسم بحرفه الأصلي يُستدعى c.req.header('X-Foo')."
+      "explanation": "«عندما تُستدعى c.req.header() بدون وسائط، فإن جميع المفاتيح في السجل (record) المُرجَع تكون بأحرف صغيرة (lowercase)»، وللاسم بحرفه الأصلي يُستدعى c.req.header('X-Foo')."
     },
     {
       "id": "clone-raw-request",
