@@ -36230,9 +36230,10 @@
       },
       {
         "en": "behaviors",
-        "ar": "يعرف السلوك",
+        "ar": "السلوكيات",
         "firstPage": "lecture-17--notes",
-        "firstSection": "lecture 17 · notes"
+        "firstSection": "lecture 17 · notes",
+        "note": "the row carried يعرف السلوك, a verb phrase lifted from one sentence rather than a lemma; the pages say السلوكيات"
       },
       {
         "en": "bell curve",
