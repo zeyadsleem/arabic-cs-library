@@ -626,9 +626,7 @@ name="looping">التحكّم في مقدار *الوقت*</span> الذي تس�
 
 <aside name="dragon">
 
-أنا أعني بالطبع الكتاب النصّي الكلاسيكي [*Compilers: Principles, Techniques, and
-Tools*](http://en.wikipedia.org/wiki/Compilers:_Principles,_Tech
-niques,_and_Tools).
+أنا أعني بالطبع الكتاب النصّي الكلاسيكي [*Compilers: Principles, Techniques, and Tools*](http://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools).
 
 </aside>
 

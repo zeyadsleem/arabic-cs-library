@@ -446,9 +446,7 @@ name="inventing">اختراع</span> اسم جديد لشيء له اسم بال
 
 <aside name="inventing">
 
-لقد أعدنا اختراعها مرات لا تُحصى حتى إن سماها Steve Yegge ["النمط التصميمي
-العام"](http://steve-yegge.blogspot.com/2008/10/universal-design-patter
-n.html).
+لقد أعدنا اختراعها مرات لا تُحصى حتى إن سماها Steve Yegge ["النمط التصميمي العام"](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html).
 
 </aside>
 
