@@ -93,7 +93,7 @@ app.all(
 )
 ```
 
-لتمرير كائن `Request` دون تغيير، اضبطه على `false` كاختصار لـ `(req) => req`:
+لتمرير كائن `Request` الأصلي دون تغيير، اضبطه على `false` كاختصار لـ `(req) => req`:
 
 ```ts twoslash
 import { Hono } from 'hono'

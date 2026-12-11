@@ -8,7 +8,7 @@ source: https://hono.dev/docs/api/context
 lang: ar
 ---
 
-الـ `Context` يتم إنشاء مثيل للكائن لكل طلب والاحتفاظ به حتى يتم إرجاع الاستجابة. يمكنك وضع قيم فيه، وتعيين ترويسات ورمز حالة تريد إرجاعه، والوصول إلى كائنات HonoRequest و Response.
+الـ `Context` يُنشأ لكل طلب ويبقى حتى تُرجَع الاستجابة. يمكنك وضع قيم فيه، وتعيين ترويسات ورمز حالة تريد إرجاعه، والوصول إلى كائنَي HonoRequest و Response.
 
 ## req
 
@@ -88,7 +88,7 @@ app.get('/welcome', (c) => {
 })
 ```
 
-الاستجابة هي نفسها `Response` كائن كما أدناه.
+الاستجابة هي نفس كائن `Response` كما أدناه.
 
 ```ts twoslash
 new Response('Thank you for coming', {
@@ -141,7 +141,7 @@ app.get('/', (c) => {
 
 ## notFound()
 
-أعِد `Not Found` Response. يمكنك تخصيصها بـ [`app.notFound()`](https://hono.dev/docs/api/hono#not-found).
+أعِد استجابة `Not Found` ويمكنك تخصيصها بـ [`app.notFound()`](https://hono.dev/docs/api/hono#not-found).
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -154,7 +154,7 @@ app.get('/notfound', (c) => {
 
 ## redirect()
 
-Redirect، رمز الحالة الافتراضي هو `302`.
+إعادة توجيه (Redirect)، رمز الحالة الافتراضي هو `302`.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -187,7 +187,7 @@ app.use('/', async (c, next) => {
 
 ## set() / get()
 
-احصل على أزواج مفاتيح-قيم عشوائية وعيّنها، بعمر يساوي عمر الطلب الحالي. يتيح هذا تمرير قيم محددة بين الوسائط أو من الوسائط إلى معالجات المسارات.
+يمكنك الحصول على أزواج مفتاح-قيمة اعتباطية وتعيينها، بعمر يساوي عمر الطلب الحالي. يتيح ذلك تمرير قيم محددة بين الوسائط أو من الوسائط إلى معالجات المسارات.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -216,7 +216,7 @@ type Variables = {
 const app = new Hono<{ Variables: Variables }>()
 ```
 
-قيمة `c.set` / `c.get` تبقى محفوظة فقط داخل نفس الطلب. لا يمكن مشاركتها أو استمرارها عبر طلبات مختلفة.
+قيمة `c.set` / `c.get` تبقى محفوظة داخل الطلب نفسه فقط. لا يمكن مشاركتها بين طلبات مختلفة ولا حفظها بعد انتهائها.
 
 ## var
 
@@ -370,7 +370,7 @@ app.get('/pages/my-hobbies', (c) => {
 
 ## executionCtx
 
-يمكنك الوصول إلى الميزات الخاصة بـ Cloudflare Workers [ExecutionContext](https://developers.cloudflare.com/workers/runtime-apis/context/).
+يمكنك الوصول إلى الميزة الخاصة بـ Cloudflare Workers، وهي [ExecutionContext](https://developers.cloudflare.com/workers/runtime-apis/context/).
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -389,7 +389,7 @@ app.get('/foo', async (c) => {
 })
 ```
 
-الـ `ExecutionContext` يمتلك أيضًا [`exports`](https://developers.cloudflare.com/workers/runtime-apis/context/#exports) حقل. للحصول على الإكمال التلقائي مع الأنواع التي يولّدها Wrangler، يمكنك استخدام توسيع الوحدة (module augmentation):
+الـ `ExecutionContext` يمتلك أيضًا حقل [`exports`](https://developers.cloudflare.com/workers/runtime-apis/context/#exports) وللحصول على الإكمال التلقائي مع الأنواع التي يولّدها Wrangler، يمكنك استخدام توسيع الوحدة (module augmentation):
 
 ```ts
 import 'hono'
@@ -403,7 +403,7 @@ declare module 'hono' {
 
 ## event
 
-يمكنك الوصول إلى الميزات الخاصة بـ Cloudflare Workers `FetchEvent`. كان هذا مستخدمًا في صيغة "Service Worker". لكنه غير موصى به الآن.
+يمكنك الوصول إلى الميزة الخاصة بـ Cloudflare Workers، وهي `FetchEvent`. كان هذا مستخدمًا في صيغة "Service Worker". لكنه غير موصى به الآن.
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -427,7 +427,7 @@ app.get('/foo', async (c) => {
 
 ## env
 
-في Cloudflare Workers، تُعرف متغيرات البيئة والأسرار ومساحات أسماء KV وقاعدة بيانات D1 وحاوية R2 bucket وما إلى ذلك المرتبطة بالعامل (worker) باسم الارتباطات (bindings).
+في Cloudflare Workers، تُعرف متغيرات البيئة والأسرار ومساحات أسماء KV وقاعدة بيانات D1 وحاوية R2 وما إلى ذلك المرتبطة بالعامل (worker) باسم الارتباطات (bindings).
 بغض النظر عن النوع، تتوفر الارتباطات (bindings) دائمًا كمتغيرات عامة ويمكن الوصول إليها عبر السياق `c.env.BINDING_KEY`.
 
 ```ts twoslash
@@ -467,7 +467,7 @@ app.use(async (c, next) => {
 
 ## ContextVariableMap
 
-`ContextVariableMap` يضيف الأنواع **عمومًا** إلى جميع السياقات، بغض النظر عما إذا كان الوسيط الذي يعيّن المتغير قد تم تشغيله فعليًا. هذا يعني `c.get('result')` ستبدو آمنة من ناحية الأنواع حتى في المعالجات التي لم تُسجَّل فيها وسيطتك مطلقًا، مما قد يخفي `undefined` أخطاء أثناء التنفيذ.
+`ContextVariableMap` يضيف الأنواع **عمومًا** إلى جميع السياقات، بغض النظر عما إذا كان الوسيط الذي يعيّن المتغير قد تم تشغيله فعليًا. هذا يعني أن `c.get('result')` ستبدو آمنة من ناحية الأنواع حتى في المعالجات التي لم تُسجَّل فيها وسيطتك مطلقًا، مما قد يخفي أخطاء `undefined` أثناء التنفيذ.
 
 ألقِ نظرة على المثال التالي:
 
@@ -497,7 +497,7 @@ app.get('/bar', (c) => {
 ```
 
 
-يمكنك توسيع `ContextVariableMap` واجهة لتحديد أنواع متغيرات السياق عمومًا عبر تطبيقك بالكامل. هذا مناسب عندما يتم تعيين متغير بواسطة وسيط يُطبق على مستوى التطبيق ويكون مضمون الوجود في السياق.
+يمكنك توسيع واجهة `ContextVariableMap` لتحديد أنواع متغيرات السياق عمومًا عبر تطبيقك بالكامل. هذا مناسب عندما يعيّن متغيرًا ما وسيطٌ يُطبَّق على مستوى التطبيق ويُضمن وجوده في السياق.
 
 على سبيل المثال:
 
