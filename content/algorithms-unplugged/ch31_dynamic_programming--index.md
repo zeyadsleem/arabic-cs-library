@@ -1,10 +1,10 @@
 ---
-title: "البرمجة الديناميكية — المسافة التطورية"
+title: "Dynamic Programming – Evolutionary Distance (البرمجة الديناميكية — المسافة التطورية)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 31: البرمجة الديناميكية — المسافة التطورية
+# Chapter 31: Dynamic Programming – Evolutionary Distance (الفصل 31: البرمجة الديناميكية — المسافة التطورية)
 
 **Norbert Blum وMatthias Kretschmer**
 

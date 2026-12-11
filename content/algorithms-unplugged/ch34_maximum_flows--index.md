@@ -1,10 +1,10 @@
 ---
-title: "التدفقات العظمى — نحو الملعب في ساعة الذروة"
+title: "Maximum Flows – Towards the Stadium During Rush Hour (التدفقات العظمى — نحو الملعب في ساعة الذروة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 34: التدفقات العظمى — نحو الملعب في ساعة الذروة
+# Chapter 34: Maximum Flows – Towards the Stadium During Rush Hour (الفصل 34: التدفقات العظمى — نحو الملعب في ساعة الذروة)
 
 **Robert Görke, Steffen Mecke, and Dorothea Wagner**
 
@@ -228,7 +228,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 18. ارفع (B) إلى 10
 19. ادفع (B): 2 إلى S
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. الفصل 7 (البحث بالعمق أولًا (Ariadne & Co.))
    تقوم كثير من خوارزميات التدفق على ما يُسمى البحث بالعمق أولًا أو البحث بالعرض أولًا في الرسم البياني. وهذا صحيح أيضًا في خوارزمية Ford–Fulkerson مثلًا. ويمكنك في هذا الفصل أن تقرأ كيف يعمل البحث بالعمق أولًا في رسم بياني، وكيف يمكن استخدامه.

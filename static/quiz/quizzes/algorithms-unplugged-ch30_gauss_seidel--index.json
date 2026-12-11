@@ -1,6 +1,6 @@
 {
   "id": "algorithms-unplugged/ch30_gauss_seidel/index",
-  "title": "طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية",
+  "title": "Gauß–Seidel Iterative Method for the Computation of Physical Problems (طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية)",
   "version": 1,
   "questions": [
     {
