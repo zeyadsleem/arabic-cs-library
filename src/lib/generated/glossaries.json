@@ -1832,7 +1832,7 @@
       },
       {
         "en": "compile-time latency",
-        "ar": "زمن التصريف",
+        "ar": "كمون زمن التصريف",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.4.2"
       },
