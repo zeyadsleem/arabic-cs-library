@@ -2487,6 +2487,9 @@
     "/book/frontend-architecture/designing/exercise-3-solution/": "quizzes/frontend-architecture-designing--exercise-3-solution.json",
     "/book/frontend-architecture/designing/exercise-4-sequence-diagram/": "quizzes/frontend-architecture-designing--exercise-4-sequence-diagram.json",
     "/book/frontend-architecture/designing/exercise-4-solution/": "quizzes/frontend-architecture-designing--exercise-4-solution.json",
-    "/book/frontend-architecture/designing/index/": "quizzes/frontend-architecture-designing--index.json"
+    "/book/frontend-architecture/designing/index/": "quizzes/frontend-architecture-designing--index.json",
+    "/book/algorithms-unplugged/ch14_one_way_functions/index/": "quizzes/algorithms-unplugged-ch14_one_way_functions--index.json",
+    "/book/algorithms-unplugged/ch15_one_time_pad/index/": "quizzes/algorithms-unplugged-ch15_one_time_pad--index.json",
+    "/book/algorithms-unplugged/ch16_public_key_cryptography/index/": "quizzes/algorithms-unplugged-ch16_public_key_cryptography--index.json"
   }
 }
