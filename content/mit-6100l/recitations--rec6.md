@@ -73,7 +73,7 @@ print(a)  # [1,2,3,4,5]
 
 ### How do I avoid mutability problems? (كيف أتفادى مشكلات قابلية التغيير؟)
 
-- **clones (النسخ)**.
+- **clones (الاستنساخات)**.
 
 ```python
 List_copy = list[:]

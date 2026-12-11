@@ -1676,6 +1676,13 @@
       "note": "disambiguated against the term it collided with, so a reader who looks up either gets the right answer"
     },
     {
+      "en": "clones",
+      "ar": "الاستنساخات",
+      "firstPage": "lecture-11--transcript",
+      "firstSection": "",
+      "note": "النسخ already carries instances, so clone needs its own word"
+    },
+    {
       "en": "cloning",
       "ar": "استنساخ",
       "firstPage": "lecture-09--notes",
