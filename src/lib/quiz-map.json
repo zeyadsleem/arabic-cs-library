@@ -1064,6 +1064,7 @@
     "/book/mit-6100l/recitations/rec2/": "quizzes/mit-6100l-recitations--rec2.json",
     "/book/mit-6100l/recitations/rec3/": "quizzes/mit-6100l-recitations--rec3.json",
     "/book/mit-6100l/recitations/rec4/": "quizzes/mit-6100l-recitations--rec4.json",
+    "/book/mit-6100l/recitations/rec5/": "quizzes/mit-6100l-recitations--rec5.json",
     "/book/ostep/cpu-api/index/": "quizzes/ostep-cpu-api--index.json",
     "/book/ostep/cpu-dialogue/index/": "quizzes/ostep-cpu-dialogue--index.json",
     "/book/ostep/cpu-intro/index/": "quizzes/ostep-cpu-intro--index.json",
