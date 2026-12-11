@@ -2033,6 +2033,11 @@
     "/book/cryptopals/set-5/index/": "quizzes/cryptopals-set-5--index.json",
     "/book/cryptopals/set-6/index/": "quizzes/cryptopals-set-6--index.json",
     "/book/cryptopals/set-7/index/": "quizzes/cryptopals-set-7--index.json",
-    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json"
+    "/book/cryptopals/set-8/index/": "quizzes/cryptopals-set-8--index.json",
+    "/book/go-faq/faq/index/": "quizzes/go-faq-faq--index.json",
+    "/book/mckinsey-ar/agents-robots-us/index/": "quizzes/mckinsey-ar-agents-robots-us--index.json",
+    "/book/mckinsey-ar/gen-z-skills/index/": "quizzes/mckinsey-ar-gen-z-skills--index.json",
+    "/book/sql-mystery/index/index/": "quizzes/sql-mystery-index--index.json",
+    "/book/sql-mystery/walkthrough/index/": "quizzes/sql-mystery-walkthrough--index.json"
   }
 }
