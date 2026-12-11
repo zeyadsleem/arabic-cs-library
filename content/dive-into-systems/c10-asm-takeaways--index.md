@@ -20,7 +20,7 @@ Registers hold data (السجلات تحمل البيانات)
 
 Instructions specify what the CPU can do (التعليمات تحدد ما يمكن للمعالج فعله)
 
-تعرّف الـ ISA أيضًا سلسلة من **instructions (التعليمات)** التي تحدد العمليات التي يمكن للـ CPU تنفيذها. ولكل instruction **operation code (رمز عملية، opcode)** يحدد ما تفعله الـ instruction، و**operand (مُعامِل)** واحد أو أكثر يحدد الـ data المستخدمة. وتوثّق الـ ISA instructions محددة لنقل البيانات والعمليات الحسابية والشروط والتفرعات والوصول إلى الذاكرة. وغالبًا ما تُدمج هذه الـ instructions الأساسية لتمثيل بنى بيانات أكثر تعقيدًا مثل الـ arrays والـ **structs (البنى)** والـ **matrices (المصفوفات الرياضية)**.
+تعرّف الـ ISA أيضًا سلسلة من **instructions (التعليمات)** التي تحدد العمليات التي يمكن للـ CPU تنفيذها. ولكل instruction **operation code (رمز عملية، opcode)** يحدد ما تفعله الـ instruction، و**operand (المعامَل عليه)** واحد أو أكثر يحدد الـ data المستخدمة. وتوثّق الـ ISA instructions محددة لنقل البيانات والعمليات الحسابية والشروط والتفرعات والوصول إلى الذاكرة. وغالبًا ما تُدمج هذه الـ instructions الأساسية لتمثيل بنى بيانات أكثر تعقيدًا مثل الـ arrays والـ **structs (البنى)** والـ **matrices (المصفوفات الرياضية)**.
 
 The program stack holds local variables associated with a particular function (مكدّس البرنامج يحمل المتغيرات المحلية المرتبطة بدالة معينة)
 

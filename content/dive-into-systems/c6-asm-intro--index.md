@@ -80,7 +80,7 @@ x is: 42
 
 وكل صورة من صور الـ assembly هذه تنفّذ instruction set architecture (ISA) مختلفة. وتذكّر أن [ISA](https://diveintosystems.org/book/C5-Arch/index.html#_what_von_neumann_knew_computer_architecture) تحدّد مجموعة الـ instructions وترميزها الثنائي، ومجموعة **CPU registers (سجلات وحدة المعالجة المركزية)**، وآثار تنفيذ التعليمات على حالة المعالج والذاكرة.
 
-وسترى في الفصول الثلاثة التالية أوجه شبه عامة بين جميع الـ ISAs، منها أن الـ CPU registers تُستخدم **operands (معاملات)** لكثير من الـ instructions، وأن كل ISA توفّر أنواعًا متشابهة من الـ instructions:
+وسترى في الفصول الثلاثة التالية أوجه شبه عامة بين جميع الـ ISAs، منها أن الـ CPU registers تُستخدم **operands (المعامَل عليها)** لكثير من الـ instructions، وأن كل ISA توفّر أنواعًا متشابهة من الـ instructions:
 
 1. الـ instructions لحساب العمليات الحسابية والمنطقية، مثل الجمع أو عملية AND على مستوى البتات
 2. الـ instructions للتحكم في مسار التنفيذ تُستخدم لتنفيذ التفريعات مثل if-else والـ **loops (الحلقات)** واستدعاء الـ functions والعودة منها

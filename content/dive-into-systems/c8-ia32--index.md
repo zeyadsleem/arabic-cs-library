@@ -121,7 +121,7 @@ $ less output
 
 - الـ values **الثابتة (الحرفية)** تُسبق بعلامة `$`. فمثلًا في الـ instruction `add $0x2, %eax`، الـ value `$0x2` value حرفية تقابل الـ value السداسية العشرية 0x2.
 - تشير صيغ **الـ register** إلى registers فردية. وتحدّد الـ instruction `add $0x2, %eax` الـ register `%eax` كموقع هدف تُخزَّن فيه نتيجة عملية `add`.
-- صيغ ****memory (الذاكرة)**** تقابل value ما داخل الـ memory الرئيسية (RAM) وتُستخدم عادةً لعمليات البحث بالـ address. ويمكن أن تحتوي صيغ addresses الـ memory على مزيج من الـ registers والـ values الثابتة. فمثلًا، في الـ instruction `mov 0x8(%ebp),%eax`، **operand (المعامل)** `0x8(%ebp)` مثال على صيغة الـ memory. وهو يعني تقريبًا "أضف 0x8 إلى الـ value الموجودة في الـ register `%ebp`، ثم نفّذ بحثًا في الـ memory". وإذا كان هذا يبدو كإلغاء إشارة مؤشّر، فذلك لأنه كذلك فعلًا!
+- صيغ ****memory (الذاكرة)**** تقابل value ما داخل الـ memory الرئيسية (RAM) وتُستخدم عادةً لعمليات البحث بالـ address. ويمكن أن تحتوي صيغ addresses الـ memory على مزيج من الـ registers والـ values الثابتة. فمثلًا، في الـ instruction `mov 0x8(%ebp),%eax`، **operand (المعامَل عليه)** `0x8(%ebp)` مثال على صيغة الـ memory. وهو يعني تقريبًا "أضف 0x8 إلى الـ value الموجودة في الـ register `%ebp`، ثم نفّذ بحثًا في الـ memory". وإذا كان هذا يبدو كإلغاء إشارة مؤشّر، فذلك لأنه كذلك فعلًا!
 
 ### 8.1.4. An Example with Operands (8.1.4. مثال باستخدام المعاملات) {#_an_example_with_operands}
 
