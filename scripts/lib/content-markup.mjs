@@ -123,7 +123,7 @@ export function installSourceAttributes(markdown) {
   markdown.inline.ruler.before('escape', 'source_attributes', (state, silent) => {
     const tail = state.src.slice(state.pos);
     const label = tail.match(/^\\label\{([\w:.-]+)\}/);
-    const attributes = tail.match(/^\{((?:\s*[.#][\w:.-]+\s*)+)\}/);
+    const attributes = tail.match(/^\{((?:\s*(?:[.#][\w:.-]+|[A-Za-z][\w-]*=(?:"[^"]*"|'[^']*'|[^\s}]+))\s*)+)\}/);
     const match = label || attributes;
     if (!match) return false;
     // One target may carry several identities: Sphinx figures are reachable both
