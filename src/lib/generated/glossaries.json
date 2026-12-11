@@ -10670,6 +10670,253 @@
       }
     ]
   },
+  "discrete-math": {
+    "course": "discrete-math",
+    "source": "Mathematics for Computer Science (Lehman, Leighton, Meyer)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "Advanced Counting Using PIE",
+        "ar": "عدّ متقدّم باستخدام مبدأ الاحتواء والاستبعاد",
+        "firstPage": "ch_counting--secadvpie",
+        "firstSection": "3.8 Advanced Counting Using PIE"
+      },
+      {
+        "en": "Bit string counting.",
+        "ar": "عدّ السلاسل الثنائية",
+        "firstPage": "ch_counting--seccounting-non-disjoint",
+        "firstSection": "1"
+      },
+      {
+        "en": "Bit Strings",
+        "ar": "سلاسل ثنائية",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "4"
+      },
+      {
+        "en": "Building Generating Functions",
+        "ar": "بناء الدوال المولّدة",
+        "firstPage": "backmatter--secaddtops-genfun",
+        "firstSection": "Building Generating Functions"
+      },
+      {
+        "en": "Coloring",
+        "ar": "تلوين",
+        "firstPage": "ch_graphtheory--seccoloring",
+        "firstSection": "2.5 Coloring"
+      },
+      {
+        "en": "Coloring Edges",
+        "ar": "تلوين الحوافّ",
+        "firstPage": "ch_graphtheory--seccoloring",
+        "firstSection": "Coloring Edges"
+      },
+      {
+        "en": "Coloring Vertices",
+        "ar": "تلوين الرؤوس",
+        "firstPage": "ch_graphtheory--seccoloring",
+        "firstSection": "Coloring Vertices"
+      },
+      {
+        "en": "Combinatorial Proofs",
+        "ar": "براهين تركيبيّة",
+        "firstPage": "ch_counting--seccomb-proofs",
+        "firstSection": "3.6 Combinatorial Proofs"
+      },
+      {
+        "en": "Combining lists.",
+        "ar": "دمج القوائم",
+        "firstPage": "ch_counting--seccounting-non-disjoint",
+        "firstSection": "2"
+      },
+      {
+        "en": "Combining Outcomes",
+        "ar": "دمج النتائج",
+        "firstPage": "ch_counting--seccounting-combine-outcomes",
+        "firstSection": "3.2 Combining Outcomes"
+      },
+      {
+        "en": "Combining Principles",
+        "ar": "جمع المبادئ",
+        "firstPage": "ch_counting--seccounting-combine-outcomes",
+        "firstSection": "Combining Principles"
+      },
+      {
+        "en": "Congruence and Divisibility.",
+        "ar": "تطابق وقابلية القسمة",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Congruence and Divisibility."
+      },
+      {
+        "en": "Counting all paths.",
+        "ar": "عدّ جميع المسارات",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "4"
+      },
+      {
+        "en": "Counting Derangements",
+        "ar": "عدّ التبديلات غير المطابقة",
+        "firstPage": "ch_counting--secadvpie",
+        "firstSection": "Counting Derangements"
+      },
+      {
+        "en": "Counting Functions",
+        "ar": "عدّ الدوال",
+        "firstPage": "ch_counting--secadvpie",
+        "firstSection": "Counting Functions"
+      },
+      {
+        "en": "Counting Multisets",
+        "ar": "عدّ المجموعات المتعدّدة",
+        "firstPage": "ch_counting--seccounting-multisets",
+        "firstSection": "3.5 Counting Multisets"
+      },
+      {
+        "en": "Counting Sets",
+        "ar": "عدّ المجموعات",
+        "firstPage": "ch_counting--seccounting-combperm",
+        "firstSection": "Counting Sets"
+      },
+      {
+        "en": "Counting Subsets.",
+        "ar": "عدّ المجموعات الجزئية",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "Counting Subsets."
+      },
+      {
+        "en": "Counting vertices and edges.",
+        "ar": "عدّ الرؤوس والحواف",
+        "firstPage": "ch_graphtheory--secgt-intro",
+        "firstSection": "1"
+      },
+      {
+        "en": "Counting with Functions.",
+        "ar": "عدّ باستخدام الدوال",
+        "firstPage": "ch_counting--seccounting-multisets",
+        "firstSection": "Counting with Functions."
+      },
+      {
+        "en": "Degree sequence.",
+        "ar": "تتابع الدرجات",
+        "firstPage": "ch_graphtheory--secgt-intro",
+        "firstSection": "2"
+      },
+      {
+        "en": "Diophantine Equations.",
+        "ar": "معادلات ديوفانتية",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Diophantine Equations."
+      },
+      {
+        "en": "Divisibility",
+        "ar": "قابلية القسمة",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Divisibility"
+      },
+      {
+        "en": "Edge crossings.",
+        "ar": "تقاطعات الحواف",
+        "firstPage": "ch_graphtheory--secgt-intro",
+        "firstSection": "4"
+      },
+      {
+        "en": "Graph Theory",
+        "ar": "نظرية الرسوم البيانية",
+        "firstPage": "ch_graphtheory--index",
+        "firstSection": "Graph Theory"
+      },
+      {
+        "en": "Lattice Paths",
+        "ar": "مسارات الشبكية",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "4"
+      },
+      {
+        "en": "Non-Disjoint Outcomes",
+        "ar": "نتائج غير متباعدة",
+        "firstPage": "ch_counting--seccounting-non-disjoint",
+        "firstSection": "3.3 Non-Disjoint Outcomes"
+      },
+      {
+        "en": "Overlaps and the Product Principle",
+        "ar": "تداخلات ومبدأ الضرب",
+        "firstPage": "ch_counting--seccounting-non-disjoint",
+        "firstSection": "Overlaps and the Product Principle"
+      },
+      {
+        "en": "Pascal’s Arithmetical Triangle",
+        "ar": "مثلث باسكال الحسابي",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "3.1 Pascal’s Arithmetical Triangle"
+      },
+      {
+        "en": "PIE for Multisets",
+        "ar": "مبدأ الاحتواء والاستبعاد للمجموعات المتعددة",
+        "firstPage": "ch_counting--secadvpie",
+        "firstSection": "PIE for Multisets"
+      },
+      {
+        "en": "Properties of Congruence",
+        "ar": "خصائص التطابق",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Properties of Congruence"
+      },
+      {
+        "en": "Representing Multisets with Bit Strings",
+        "ar": "تمثيل المجموعات المتعدّدة بالسلاسل الثنائية",
+        "firstPage": "ch_counting--seccounting-multisets",
+        "firstSection": "Representing Multisets with Bit Strings"
+      },
+      {
+        "en": "Solving Congruences",
+        "ar": "حل التطابقات",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "Solving Congruences"
+      },
+      {
+        "en": "Solving Recurrence Relations with Generating Functions",
+        "ar": "حل العلاقات العودية باستخدام الدوال المولّدة",
+        "firstPage": "backmatter--secaddtops-genfun",
+        "firstSection": "Solving Recurrence Relations with Generating Functions"
+      },
+      {
+        "en": "Subsets and Pizzas",
+        "ar": "مجموعات جزئية والبيتزا",
+        "firstPage": "ch_counting--seccounting-pascal",
+        "firstSection": "Subsets and Pizzas"
+      },
+      {
+        "en": "The Divisibility Relation",
+        "ar": "علاقة قابلية القسمة",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "The Divisibility Relation"
+      },
+      {
+        "en": "The Division Algorithm.",
+        "ar": "خوارزمية القسمة",
+        "firstPage": "backmatter--secaddtops-numbth",
+        "firstSection": "The Division Algorithm."
+      },
+      {
+        "en": "The Principle of Inclusion/Exclusion",
+        "ar": "مبدأ الاحتواء/الاستبعاد",
+        "firstPage": "ch_counting--seccounting-non-disjoint",
+        "firstSection": "The Principle of Inclusion/Exclusion"
+      },
+      {
+        "en": "The Quotient Principle",
+        "ar": "مبدأ القسمة",
+        "firstPage": "ch_counting--seccounting-combperm",
+        "firstSection": "The Quotient Principle"
+      },
+      {
+        "en": "The Sum and Product Principles",
+        "ar": "مبدأا الجمع والضرب",
+        "firstPage": "ch_counting--seccounting-combine-outcomes",
+        "firstSection": "The Sum and Product Principles"
+      }
+    ]
+  },
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
