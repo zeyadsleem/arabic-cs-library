@@ -12,7 +12,7 @@ https://google.github.io/styleguide/go
 
 [نظرة عامة](https://google.github.io/styleguide/go/index) | [دليل](/book/go-style/guide/index) | [قرارات](/book/go-style/decisions-2/index) | [أفضل الممارسات](/book/go-style/best-practices-2/index)
 
-## About (حول)
+## About (نبذة)
 
 يُقنِّن دليل أسلوب Go (Style Guide) والمستندات المصاحبة له أفضل المقاربات الحالية لكتابة شيفرة Go قابلة للقراءة (readability) ومتوافقة مع أعراف اللغة (idiomatic). ليس المقصود أن يكون الالتزام بدليل الأسلوب مطلقًا، ولن تكون هذه المستندات شاملة أبدًا. غايتنا هي تقليل التخمين في كتابة شيفرة Go قابلة للقراءة كي يتجنب القادمون الجدد إلى اللغة الأخطاء الشائعة. كذلك يخدم دليل الأسلوب توحيد إرشادات الأسلوب التي يقدمها أي شخص يراجع شيفرة Go في Google.
 
