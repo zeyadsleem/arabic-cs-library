@@ -1,13 +1,13 @@
 {
   "id": "kinney/figma/variants",
-  "title": "Variants (الأنماط البديلة)",
+  "title": "Variants (المُبدّلات)",
   "version": 1,
   "questions": [
     {
       "id": "var-what",
       "type": "multiple-choice",
       "difficulty": 2,
-      "prompt": "ما النمط البديل variant؟",
+      "prompt": "ما المُبدّل variant؟",
       "options": [
         "مكوّن جديد تمامًا",
         "نسخة مختلفة من مكوّن",
@@ -26,7 +26,7 @@
       "prompt": "ما الذي يدعمه Figma إلى جانب variants؟",
       "options": [
         "تصدير PDF",
-        "حذف الأنماط البديلة القديمة",
+        "حذف المُبدّلات القديمة",
         "توليد الشيفرة تلقائيًا",
         "تسهيل استبدال مكوّن بآخر مشابه له"
       ],
