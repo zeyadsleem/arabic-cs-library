@@ -14072,7 +14072,7 @@
       },
       {
         "en": "non-scalar object",
-        "ar": "كائن غير مفرد",
+        "ar": "كائن غير قياسي",
         "firstPage": "recitations--index",
         "firstSection": "recitation 1"
       },
@@ -14402,13 +14402,13 @@
       },
       {
         "en": "scalar object",
-        "ar": "كائن مفرد",
+        "ar": "كائن قياسي",
         "firstPage": "recitations--index",
         "firstSection": "recitation 1"
       },
       {
         "en": "scalar type",
-        "ar": "نوع مفرد",
+        "ar": "نوع قياسي",
         "firstPage": "lecture-09--notes",
         "firstSection": "lecture 9 · slide 14"
       },
