@@ -258,7 +258,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [SCO90] «Disk Scheduling Revisited» لـ Margo Seltzer وPeter Chen وJohn Ousterhout. USENIX 1990. ورقة تتحدث عن أن الدوران مهم أيضًا في عالم جدولة القرص.
 
-> [SG04] «MEMS-based storage devices and standard disk interfaces: A square peg in a round hole?» لـ Steven W. Schlosser وGregory R. Ganger. FAST '04، الصفحات 87-100، 2004. وإن كان الجانب المتعلق بـ MEMS في هذه الورقة لم يُحدث أثرًا بعد، فالمناقشة عن العقد بين نظم الملفات والأقراص رائعة وإسهام باقٍ. وقد بنينا لاحقًا على هذا العمل لدراسة «العقد غير المكتوب لأقراص الحالة الصلبة» [HK+17]
+> [SG04] «MEMS-based storage devices and standard disk interfaces: A square peg in a round hole?» لـ Steven W. Schlosser وGregory R. Ganger. FAST '04، الصفحات <span dir="ltr">87-100</span>، 2004. وإن كان الجانب المتعلق بـ MEMS في هذه الورقة لم يُحدث أثرًا بعد، فالمناقشة عن العقد بين نظم الملفات والأقراص رائعة وإسهام باقٍ. وقد بنينا لاحقًا على هذا العمل لدراسة «العقد غير المكتوب لأقراص الحالة الصلبة» [HK+17]
 
 > [S09a] «Barracuda ES.2 data sheet» لـ Seagate, Inc.. متاح على هذا الموقع، على الأقل كان كذلك: http://www.seagate.com/docs/pdf/datasheet/disc/ds_barracuda_es.pdf. ورقة بيانات؛ اقرأها على مسؤوليتك. مسؤولية ماذا؟ الملل.
 

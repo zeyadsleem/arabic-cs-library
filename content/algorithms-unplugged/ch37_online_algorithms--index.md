@@ -74,9 +74,9 @@ f(x) = 140، إذا كان x ≥ 14.
    فصل يدرس مسألة تعبئة الصناديق، وهي تمثّل أيضًا مسألة فورية كلاسيكية.
 2. http://en.wikipedia.org/wiki/Paging
    مقال سهل الوصول عن مسألة التنقّل بين الصفحات.
-3. D.D. Sleator and R.E. Tarjan: Amortized efficiency of list update and paging rules. Communications of the ACM, 28:202–208, 1985.
+3. D.D. Sleator and R.E. Tarjan: Amortized efficiency of list update and paging rules. Communications of the ACM, <span dir="ltr">28:202–208</span>, 1985.
    ورقة بحثية أساسية في مجال التحليل التنافسي. وتتناول المقالة مسألة التنقّل بين الصفحات، وكذلك الخوارزميات الفورية لمسألة أساسية في بنى البيانات.
-4. S. Irani and A.R. Karlin: Online computation. In: Approximation Algorithms for NP-hard Problems. PWS Publishing Company, pp. 521–564, 1995.
+4. S. Irani and A.R. Karlin: Online computation. In: Approximation Algorithms for NP-hard Problems. PWS Publishing Company, pp. <span dir="ltr">521–564</span>, 1995.
    مقال مسح عن الخوارزميات الفورية يدرس، بين مسائل أخرى، استئجار الزلّاجات والتنقّل بين الصفحات.
 5. A. Borodin and Ran El-Yaniv: Online Computation and Competitive Analysis. Cambridge University Press, 1998.
    كتاب مدرسي شامل عن الخوارزميات الفورية.

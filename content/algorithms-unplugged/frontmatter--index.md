@@ -25,7 +25,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 - المحرّرون: Berthold Vöcking، Helmut Alt، Martin Dietzfelbinger، Rüdiger Reischuk، Christian Scheideler، Heribert Vollmer، Dorothea Wagner.
 - الناشر: Springer-Verlag Berlin Heidelberg، 2011.
-- ISBN: 978-3-642-15327-3؛ ISBN الإلكتروني: 978-3-642-15328-0.
+- ISBN: <span dir="ltr">978-3</span>-<span dir="ltr">642-15327-3</span>؛ ISBN الإلكتروني: <span dir="ltr">978-3</span>-<span dir="ltr">642-15328-0</span>.
 - DOI: [10.1007/978-3-642-15328-0](https://doi.org/10.1007/978-3-642-15328-0).
 - المصدر: [صفحة الكتاب على SpringerLink](https://link.springer.com/book/10.1007/978-3-642-15328-0).
 - الحقوق: © Springer-Verlag Berlin Heidelberg 2011. جميع الحقوق محفوظة.

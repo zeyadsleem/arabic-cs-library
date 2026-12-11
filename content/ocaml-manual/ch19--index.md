@@ -198,7 +198,7 @@ source: https://ocaml.org/manual/5.5/
 
 **`-charset` *charset***
 
-إضافة معلومات عن ترميز المحارف بوصفه *charset* (الافتراضي هو iso-8859-1).
+إضافة معلومات عن ترميز المحارف بوصفه *charset* (الافتراضي هو iso-<span dir="ltr">8859-1</span>).
 
 **`-colorize-code`**
 

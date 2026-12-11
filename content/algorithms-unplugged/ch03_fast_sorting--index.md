@@ -50,7 +50,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 ## 3.2 A Detailed Explanation of the Two Algorithms (شرح مفصّل لهاتين الخوارزميتين)
 
-تُسمّى أولى الخوارزميتين الترتيب بالدمج (Mergesort). وقد عرفها عالم الرياضيات المجري الشهير John (Janos, Johann) von Neumann (1903–1957) (انظر http://en.wikipedia.org/wiki/John_von_Neumann) في زمن لم يكن علم الحاسوب فيه بعد تخصصًا علميًّا قائمًا بذاته، وطُبِّقت في أجهزة ترتيب ميكانيكية.
+تُسمّى أولى الخوارزميتين الترتيب بالدمج (Mergesort). وقد عرفها عالم الرياضيات المجري الشهير John (Janos, Johann) von Neumann (<span dir="ltr">1903–1957</span>) (انظر http://en.wikipedia.org/wiki/John_von_Neumann) في زمن لم يكن علم الحاسوب فيه بعد تخصصًا علميًّا قائمًا بذاته، وطُبِّقت في أجهزة ترتيب ميكانيكية.
 
 أما الخوارزمية الثانية فتُسمّى الترتيب السريع (Quicksort). وقد طوّرها عام 1962 عالم الحاسوب البريطاني الشهير C. A. R. Hoare (انظر http://en.wikipedia.org/wiki/C._A._R._Hoare).
 

@@ -114,7 +114,7 @@ $ less output
 
 الـ registers الثمانية الأولى (`%rax` و`%rbx` و`%rcx` و`%rdx` و`%rdi` و`%rsi` و`%rsp` و`%rbp`) هي امتدادات ذات 64 bit لـ registers 32 bit في x86، ولها آلية مشتركة للوصول إلى بتاتها الـ32 السفلى وبتاتها الـ16 السفلى وبايتها الأقل أهمية. وللوصول إلى الـ bits الـ32 السفلى من الـ registers الثمانية الأولى، ما عليك سوى استبدال حرف `r` في اسم الـ register بحرف `e`. وهكذا، فإن الـ register المقابل للـ bits الـ32 السفلى من الـ register `%rax` هو الـ register `%eax`. وللوصول إلى الـ bits الـ16 السفلى من كل register من هذه الـ registers الثمانية، أشر إلى الحرفين الأخيرين من اسم الـ register. لذا، فإن آلية الوصول إلى البايتين السفليين من الـ register `%rax` هي `%ax`.
 
-![أسماء الـ register %rax للوصول إلى أجزاء فرعية من bits الـ register. يشير %eax إلى الـ bits الأدنى الـ32 منه، ويشير %ax إلى الـ bits الأدنى الـ16 منه، ويشير %al إلى الـ byte الأدنى (البتات 0-7)، ويشير %ah إلى الـ byte الثاني (البتات 8-15).](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-register.webp){#Register} الشكل 1. الأسماء التي تشير إلى مجموعات فرعية من bits الـ register %rax.
+![أسماء الـ register %rax للوصول إلى أجزاء فرعية من bits الـ register. يشير %eax إلى الـ bits الأدنى الـ32 منه، ويشير %ax إلى الـ bits الأدنى الـ16 منه، ويشير %al إلى الـ byte الأدنى (البتات من 0 إلى 7)، ويشير %ah إلى الـ byte الثاني (البتات من 8 إلى 15).](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-register.webp){#Register} الشكل 1. الأسماء التي تشير إلى مجموعات فرعية من bits الـ register %rax.
 
 توفّر بنية ISA آلية منفصلة للوصول إلى المكوّنات ذات الثماني bits داخل الـ bits الـ16 السفلى من الـ registers الأربعة الأولى المذكورة. ويوضّح [الشكل 1](#Register) آليات الوصول للسجل `%rax`. ويمكن الوصول إلى البايتين *العلوي* و*السفلي* داخل الـ bits الـ16 السفلى من الـ registers الأربعة الأولى المذكورة بأخذ الحرفين الأخيرين من اسم الـ register واستبدال الحرف الأخير إما بحرف `h` (لـ*الأعلى*) أو بحرف `l` (لـ*الأدنى*) حسب الـ byte المطلوب. فمثلًا، يشير `%al` إلى الـ bits الثماني السفلى من الـ register `%ax`، بينما يشير `%ah` إلى الـ bits الثماني العليا من الـ register `%ax`. وتُستخدم هذه الـ registers ذات الثماني bits عادةً لتخزين values byte واحد لعمليات معينة، مثل الـ offsets على مستوى الـ bits (فلا يمكن إزاحة سجل 32-بت أكثر من 32 موضعًا، والعدد 32 لا يحتاج إلا إلى بايت واحد للتخزين).
 
@@ -2375,7 +2375,7 @@ $ echo $?
 ### References (المراجع)
 
 1. Mohit Kumar. [ثغرة حرجة في Skype تتيح للقراصنة execution code خبيثة عن بُعد](https://thehackernews.com/2017/06/skype-crash-bug.html). 2017.
-2. Tamir Zahavi-Brunner. [CVE-2017-13253: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
+2. Tamir Zahavi-Brunner. [CVE-<span dir="ltr">2017-13253</span>: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
 3. Tom Spring. [Google ترقّع خطأ متصفح 'بالغ الخطورة'](https://threatpost.com/google-patches-high-severity-browser-bug/128661/). 2017.
 4. Christopher Kelty. [دودة موريس](https://limn.it/articles/the-morris-worm/) Limn Magazine، العدد 1: Systemic Risk. 2011.
 5. David Auerbach. [حروب الدردشة: Microsoft ضد AOL](https://nplusonemag.com/issue-19/essays/chat-wars/) NplusOne Magazine، العدد 19. ربيع 2014.

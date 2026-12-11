@@ -394,7 +394,7 @@ void unlock() {
 
 > [MS91] «Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors» لـ John M. Mellor-Crummey وM. L. Scott. ACM TOCS، المجلد 9، العدد 1، فبراير 1991. مسح ممتاز وشامل لخوارزميات قفل مختلفة. غير أنه لا يُستخدم أي دعم من نظام التشغيل، بل تعليمات عتادية بارعة فحسب.
 
-> [P81] «Myths About the Mutual Exclusion Problem» لـ G.L. Peterson. Information Processing Letters، 12(3)، الصفحتان 115–116، 1981. خوارزمية بيترسون مقدَّمة هنا.
+> [P81] «Myths About the Mutual Exclusion Problem» لـ G.L. Peterson. Information Processing Letters، 12(3)، الصفحتان <span dir="ltr">115–116</span>، 1981. خوارزمية بيترسون مقدَّمة هنا.
 
 > [R97] «What Really Happened on Mars?» لـ Glenn E. Reeves. متاح على موقعنا: https://pages.cs.wisc.edu/%7Eremzi/OSTEP/Citations/mars.html. وصف لانقلاب الأولوية على مسبار Mars Pathfinder. صحة الشيفرة المتزامنة تهمّ، خصوصًا في الفضاء!
 

@@ -378,7 +378,7 @@ long end  = start + chunk;
 
 بعد ذلك، نُسند إلى كل thread مجالًا مميزًا من العناصر لمعالجته. ويحسب كل thread فهرسي `start` و`end` لمجاله باستخدام حجم `chunk` ومعرّف خيطه الفريد.
 
-فمثلًا، مع أربعة threads (بمعرّفات 0-3) تعمل على مصفوفة من 100 مليون عنصر، يكون كل thread مسؤولًا عن معالجة `chunk` من 25 مليون عنصر. وإدراج معرّف الـ thread يُسند إلى كل thread مجموعة جزئية فريدة من الإدخال.
+فمثلًا، مع أربعة threads (بمعرّفات <span dir="ltr">0-3</span>) تعمل على مصفوفة من 100 مليون عنصر، يكون كل thread مسؤولًا عن معالجة `chunk` من 25 مليون عنصر. وإدراج معرّف الـ thread يُسند إلى كل thread مجموعة جزئية فريدة من الإدخال.
 
 ويعالج السطران التاليان حالة عدم قابلية `length` للقسمة على عدد الـ threads بالتساوي:
 
@@ -1450,7 +1450,7 @@ Time for Step 1 is 0.107649 s
 
 #### References (المراجع) {#_references}
 
-1. جين أمهدال. «Validity of the single processor approach to achieving large scale computing capabilities»، *Proceedings of the April 18-20, 1967, Spring Joint Computer Conference*. ص. 483—485. ACM. 1967.
+1. جين أمهدال. «Validity of the single processor approach to achieving large scale computing capabilities»، *Proceedings of the April <span dir="ltr">18-20</span>, 1967, Spring Joint Computer Conference*. ص. 483—485. ACM. 1967.
 
 #### Gustafson-Barsis Law (قانون Gustafson-Barsis) {#_gustafson_barsis_law}
 

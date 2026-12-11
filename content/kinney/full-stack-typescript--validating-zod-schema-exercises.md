@@ -144,7 +144,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-sc
 
 1. لنقل إن لديك نموذج تسجيل يتطلب:
 
-- `username` (نص، 4–16 حرفًا)
+- `username` (نص، <span dir="ltr">4–16</span> حرفًا)
 - `password` (نص، 8 أحرف على الأقل، ويجب أن يحتوي رقمًا)
 - `email` (نص، يجب أن يطابق نمط بريد إلكتروني أو تحسّنه عبر مكتبة خارجية)
 - `birthDate` (اختياري؛ إن وُجد، يجب أن يُحلَّل إلى تاريخ صالح عبر .transform())

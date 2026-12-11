@@ -137,8 +137,8 @@ openclaw config validate
 
 | الإعداد | الافتراضي | ما يحدّه |
 | --- | --- | --- |
-| `maxSpawnDepth` | `5` | إلى أي عمق يستطيع الأبناء توليد أبنائهم (1–5) |
-| `maxChildrenPerAgent` | `5` | الأبناء النشطون لكل جلسة (1–20) |
+| `maxSpawnDepth` | `5` | إلى أي عمق يستطيع الأبناء توليد أبنائهم (<span dir="ltr">1–5</span>) |
+| `maxChildrenPerAgent` | `5` | الأبناء النشطون لكل جلسة (<span dir="ltr">1–20</span>) |
 | `maxConcurrent` | `8` | الأبناء الذين يعملون في وقت واحد من جلسة واحدة |
 | `runTimeoutSeconds` | `0` | المدة التي يجوز أن يعملها الابن. **`0` تعني بلا حد** |
 | `archiveAfterMinutes` | `60` | متى تُؤرشف الأبناء المنتهون |

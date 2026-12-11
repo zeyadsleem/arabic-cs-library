@@ -105,7 +105,7 @@ source: "https://stevekinney.com/courses/aws/whats-next-services-youll-eventuall
 
 **CloudFront وDNS**
 
-- احذف توزيع CloudFront (عطّله أولًا، ثم احذفه بعد 10–15 دقيقة). راجع [تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise).
+- احذف توزيع CloudFront (عطّله أولًا، ثم احذفه بعد <span dir="ltr">10–15</span> دقيقة). راجع [تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise).
 - أزل سجل Alias في Route 53 الذي يشير إلى CloudFront. راجع [تمرين DNS في Route 53](https://stevekinney.com/courses/aws/route-53-dns-exercise).
 - احذف المنطقة المُستضافة. راجع [المناطق المُستضافة وأنواع السجلات](https://stevekinney.com/courses/aws/hosted-zones-and-record-types).
 - احذف شهادة ACM (فقط بعد حذف التوزيع — فلن تُحرّر CloudFront الشهادة وهي قيد الاستخدام). راجع [تمرين شهادة ACM](https://stevekinney.com/courses/aws/acm-certificate-exercise).

@@ -98,7 +98,7 @@ source: https://devopsroadmap.io/foundations/module-02
 ### Resources (المصادر) {#24-resources}
 
 - [مقدمة في Linux - LinuxFoundationX](https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux): نقطة بداية جيدة للتعوّد على نظام Linux (روّج لهذه الدورة Linus Torvalds، مؤسّس نواة Linux).
-- [مقدمة في Linux - الفصول 1-6 - freeCodeCamp](https://www.freecodecamp.org/news/introduction-to-linux/): مصدر ممتاز لتعلّم كل أساسيات Linux.
+- [مقدمة في Linux - الفصول <span dir="ltr">1-6</span> - freeCodeCamp](https://www.freecodecamp.org/news/introduction-to-linux/): مصدر ممتاز لتعلّم كل أساسيات Linux.
 
 ## 2.5 Operating System - Common Tools and Commands (نظام التشغيل - الأدوات والأوامر الشائعة) {#25-operating-system---common-tools-and-commands}
 

@@ -1100,7 +1100,7 @@ total 68M
 | --- | --- | --- |
 | **‘B’** | Byte1 | يحدّد الرسالة كرسالة BEGIN. |
 | **final_lsn** | Int64 (XLogRecPtr) | LSN النهائي للمعاملة. ويقابل عادةً *commit_lsn*، لكنه يعكس *prepare_lsn* في عمليات الالتزام على مرحلتين. |
-| **commit_timestamp** | Int64 (TimestampTz) | الطابع الزمني للالتزام بالميكروثانية منذ حقبة PostgreSQL (2000-01-01). |
+| **commit_timestamp** | Int64 (TimestampTz) | الطابع الزمني للالتزام بالميكروثانية منذ حقبة PostgreSQL (<span dir="ltr">2000-01-01</span>). |
 | **txid** | Int32 (TransactionId) | المعرّف XID (معرّف المعاملة) للمعاملة. |
 
 ### 12.5.2.2. Commit (‘C’) (الالتزام)

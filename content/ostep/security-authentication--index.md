@@ -210,7 +210,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [G13] «Anatomy of a hack: even your 'complicated' password is easy to crack» لـ Dan Goodin. http://www.wired.co.uk/article/password-cracking، مايو 2013. وصف لكيفية استخدام ثلاثة خبراء هجمات القاموس لتخمين عدد كبير من كلمات المرور الحقيقية، بنجاح بلغ 90%.
 
-> [JB-500] «Judges 12, verses 5-6» من الكتاب المقدّس، نحو القرن الخامس قبل الميلاد. مثال مبكّر على استخدام القياسات الحيوية. وكان للفشل في هذه المصادقة عواقب وخيمة، إذ قتل الجلعاديون مَن لم ينطقوا الكلمة نطقًا صحيحًا، وعددهم نحو 42000 بحسب سفر القضاة.
+> [JB-500] «Judges 12, verses <span dir="ltr">5-6</span>» من الكتاب المقدّس، نحو القرن الخامس قبل الميلاد. مثال مبكّر على استخدام القياسات الحيوية. وكان للفشل في هذه المصادقة عواقب وخيمة، إذ قتل الجلعاديون مَن لم ينطقوا الكلمة نطقًا صحيحًا، وعددهم نحو 42000 بحسب سفر القضاة.
 
 > [KA16] «VK.com Hacked! 100 Million Clear Text Passwords Leaked Online» لـ Swati Khandelwal. http://thehackernews.com/2016/06/vk-com-data-breach.html. أحد تقارير كثيرة عن كلمات مرور مسروقة مخزّنة في صورة نص صريح.
 

@@ -274,7 +274,7 @@ else
 
 > [MJLF84] «A Fast File System for UNIX» لـ Marshall K. McKusick وWilliam N. Joy وSam J. Leffler وRobert S. Fabry. ACM TOCS، المجلد 2:3، أغسطس 1984. ورقة FFS الأصلية؛ انظر فصل FFS لمزيد من التفاصيل.
 
-> [MR+97] «Improving the Performance of Log-structured File Systems with Adaptive Methods» لـ Jeanna Neefe Matthews وDrew Roselli وAdam M. Costello وRandolph Y. Wang وThomas E. Anderson. SOSP 1997، الصفحات 238-251، أكتوبر، سان مالو، فرنسا. ورقة أحدث تفصّل سياسات أفضل للتنظيف في LFS.
+> [MR+97] «Improving the Performance of Log-structured File Systems with Adaptive Methods» لـ Jeanna Neefe Matthews وDrew Roselli وAdam M. Costello وRandolph Y. Wang وThomas E. Anderson. SOSP 1997، الصفحات <span dir="ltr">238-251</span>، أكتوبر، سان مالو، فرنسا. ورقة أحدث تفصّل سياسات أفضل للتنظيف في LFS.
 
 > [M94] «A Better Update Policy» لـ Jeffrey C. Mogul. USENIX ATC ’94، يونيو 1994. يجد موغل في هذه الورقة أن أحمال القراءة قد تتضرر بتخزين الكتابات مؤقتًا وقتًا أطول من اللازم ثم إرسالها إلى القرص دفعة كبيرة. ومن ثمّ يوصي بإرسال الكتابات بوتيرة أعلى ودُفعات أصغر.
 

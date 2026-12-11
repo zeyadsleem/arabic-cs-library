@@ -240,7 +240,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
    http://i11www.iti.uni-karlsruhe.de/adw/jaws/GTVisualizer3D.jnlp (يتطلب Java Web Start).
    فلمَ لا تنظر إلى الارتفاع كبُعد ثالث فعلي؟ حلّق عبر الرسم البياني وشاهد عمليات Push وRaise تجري في ثلاثة أبعاد! وإذا كانت Java مثبّتة على حاسوبك (وهو الحال على الأرجح)، يمكنك تثبيت Flow Commander وتشغيله من هذا العنوان.
 5. من أسرع خوارزميات التدفقات العظمى: Lestor R. Ford, Jr. and D.R. Fulkerson. Flows in Networks. Princeton University Press, 1962.
-6. النشر الأصلي للخوارزمية المعروضة: Andrew V. Goldberg and Robert E. Tarjan: A new approach to the maximum-flow problem. Journal of the ACM 35:921–940, 1988.
+6. النشر الأصلي للخوارزمية المعروضة: Andrew V. Goldberg and Robert E. Tarjan: A new approach to the maximum-flow problem. Journal of the ACM <span dir="ltr">35:921–940</span>, 1988.
    http://dx.doi.org/10.1145/48014.61051
 7. مقال ويكيبيديا الإنجليزية عن خوارزمية Goldberg وTarjan:
    http://en.wikipedia.org/wiki/Push-relabel_algorithm

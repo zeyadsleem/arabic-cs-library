@@ -98,7 +98,7 @@ $ less output
 
 بالنسبة للـ registers الستة الأولى المذكورة، توفّر بنية ISA آلية للوصول إلى الـ bits الـ16 السفلى من كل register. وتوفّر بنية ISA أيضًا آلية منفصلة للوصول إلى المكوّنات ذات الثماني bits من الـ bits الـ16 السفلى للـ registers الأربعة الأولى من هذه الـ registers. ويسرد [الجدول 1](#RegisterList32) كل register من الـ registers الستة وآليات ISA (إن وُجدت) للوصول إلى مكوّناته من الـ bytes.
 
-| register 32-bit (البتات 31-0) | الـ bits الـ16 السفلى (البتات 15-0) | الـ bits 15-8 | الـ bits 7-0 |
+| register 32-bit (البتات <span dir="ltr">31-0</span>) | الـ bits الـ16 السفلى (البتات <span dir="ltr">15-0</span>) | الـ bits <span dir="ltr">15-8</span> | الـ bits <span dir="ltr">7-0</span> |
 | --- | --- | --- | --- |
 | `%eax` | `%ax` | `%ah` | `%al` |
 | `%ebx` | `%bx` | `%bh` | `%bl` |
@@ -2272,7 +2272,7 @@ $ echo $?
 ### References (المراجع)
 
 1. Mohit Kumar. [ثغرة حرجة في Skype تتيح للقراصنة execution code خبيثة عن بُعد](https://thehackernews.com/2017/06/skype-crash-bug.html). 2017.
-2. Tamir Zahavi-Brunner. [CVE-2017-13253: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
+2. Tamir Zahavi-Brunner. [CVE-<span dir="ltr">2017-13253</span>: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
 3. Tom Spring. [Google ترقّع خطأ متصفح 'بالغ الخطورة'](https://threatpost.com/google-patches-high-severity-browser-bug/128661/). 2017.
 4. Christopher Kelty. [دودة موريس](https://limn.it/articles/the-morris-worm/) Limn Magazine، العدد 1. العدد 1، Systemic Risk. 2011.
 5. David Auerbach. [حروب الدردشة: Microsoft ضد AOL](https://nplusonemag.com/issue-19/essays/chat-wars/) NplusOne Magazine، العدد 19. ربيع 2014.

@@ -55,7 +55,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/subagents"
 
 ## How many subagents (كم عدد الوكلاء الفرعيين)
 
-استهدف نحو 5–7 تعريفات وكلاء محدودة النطاق جيدًا، أي أدوار محفوظة يستطيع Claude الاختيار منها. هذا عدد ما تحتفظ به، لا عدد ما يعمل في الوقت نفسه؛ فـ Claude Code يضع سقفًا للتشغيلات المتزامنة على حدة. وإليك [Anthropic](https://claude.com/blog/subagents-in-claude-code) عن السبب:
+استهدف نحو <span dir="ltr">5–7</span> تعريفات وكلاء محدودة النطاق جيدًا، أي أدوار محفوظة يستطيع Claude الاختيار منها. هذا عدد ما تحتفظ به، لا عدد ما يعمل في الوقت نفسه؛ فـ Claude Code يضع سقفًا للتشغيلات المتزامنة على حدة. وإليك [Anthropic](https://claude.com/blog/subagents-in-claude-code) عن السبب:
 
 > «إغراق Claude بالخيارات يجعل التفويض التلقائي أقل موثوقية.»
 

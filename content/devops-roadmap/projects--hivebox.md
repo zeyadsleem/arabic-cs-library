@@ -193,7 +193,7 @@ source: https://devopsroadmap.io/projects/hivebox
 - المتطلّبات:
   - أضف حقل "status" استنادًا إلى قيمة متوسط درجة الحرارة.
     - أقل من 10: بارد جدًّا
-    - بين 11-36: جيد
+    - بين <span dir="ltr">11-36</span>: جيد
     - أكثر من 37: حار جدًّا
 
 ### 4.3 Containers (الحاويات)

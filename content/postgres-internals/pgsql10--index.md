@@ -244,7 +244,7 @@ $ touch /usr/local/pgsql/data/recovery.signal
 
 1. يقرأ PostgreSQL القيمة ‘CHECKPOINT LOCATION’ من ملف backup_label باستخدام الدالة الداخلية read_backup_label() للعثور على نقطة إعادة التنفيذ.
 2. يقرأ PostgreSQL قيم المعلمات من postgresql.conf (أو recovery.conf)، مثل [restore_command](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RESTORE-COMMAND) و[recovery_target_time](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIME).
-3. يبدأ PostgreSQL إعادة تنفيذ بيانات WAL من نقطة إعادة التنفيذ المستخرجة من ‘CHECKPOINT LOCATION’. ويقرأ النظام بيانات WAL من سجلات الأرشيف بتنفيذ [restore_command](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RESTORE-COMMAND). وينسخ هذا الأمر السجلات من منطقة الأرشيف إلى منطقة مؤقتة. ويحذف PostgreSQL ملفات السجل المنسوخة بعد استخدامها. وفي هذا المثال، يعيد PostgreSQL تنفيذ بيانات WAL من نقطة إعادة التنفيذ حتى اللحظة السابقة مباشرةً لـ‘2024-1-1 12:05:00’. وإذا لم يُضبط هدف استعادة في postgresql.conf، يعيد PostgreSQL التنفيذ حتى نهاية سجلات الأرشيف.
+3. يبدأ PostgreSQL إعادة تنفيذ بيانات WAL من نقطة إعادة التنفيذ المستخرجة من ‘CHECKPOINT LOCATION’. ويقرأ النظام بيانات WAL من سجلات الأرشيف بتنفيذ [restore_command](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RESTORE-COMMAND). وينسخ هذا الأمر السجلات من منطقة الأرشيف إلى منطقة مؤقتة. ويحذف PostgreSQL ملفات السجل المنسوخة بعد استخدامها. وفي هذا المثال، يعيد PostgreSQL تنفيذ بيانات WAL من نقطة إعادة التنفيذ حتى اللحظة السابقة مباشرةً لـ‘<span dir="ltr">2024-1-1</span> 12:05:00’. وإذا لم يُضبط هدف استعادة في postgresql.conf، يعيد PostgreSQL التنفيذ حتى نهاية سجلات الأرشيف.
 4. عند اكتمال عملية الاستعادة، يُنشأ **ملف تاريخ الخط الزمني** (مثل 00000002.history) في الدليل الفرعي pg_wal. وإذا كانت ميزة الأرشفة مفعّلة، تُنشأ نسخة أيضًا في دليل الأرشيف. راجع القسم 10.3.2 للتفاصيل.
 
 تحتوي سجلات عمليتي الالتزام والإلغاء على طابع زمني يشير إلى وقت حدوث كل عملية (معرّف في `xl_xact_commit` و`xl_xact_abort`).
@@ -430,7 +430,7 @@ recovery_target_timeline = 2
 2. يقرأ PostgreSQL قيم المعلمات من postgresql.conf (أو recovery.conf في الإصدار 11 أو أقدم)؛ وفي هذا المثال، [restore_command](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RESTORE-COMMAND) و[recovery_target_time](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIME) و[recovery_target_timeline](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIMELINE).
 3. يقرأ PostgreSQL ملف تاريخ الخط الزمني “00000002.history” المقابل لقيمة [recovery_target_timeline](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-RECOVERY-TARGET-TIMELINE).
 4. يعيد PostgreSQL تنفيذ بيانات WAL باستخدام هذه الخطوات: من نقطة إعادة التنفيذ حتى LSN ‘0/A000198’ (المحدد في ملف 00000002.history)، يقرأ PostgreSQL بيانات WAL من سجلات الأرشيف ذات معرّف الخط الزمني 1 ويعيد تنفيذها.
-5. من النقطة بعد LSN ‘0/A000198’ إلى النقطة قبل الطابع الزمني ‘2024-1-1 12:15:00’، يقرأ PostgreSQL بيانات WAL من سجلات الأرشيف ذات معرّف الخط الزمني 2 ويعيد تنفيذها.
+5. من النقطة بعد LSN ‘0/A000198’ إلى النقطة قبل الطابع الزمني ‘<span dir="ltr">2024-1-1</span> 12:15:00’، يقرأ PostgreSQL بيانات WAL من سجلات الأرشيف ذات معرّف الخط الزمني 2 ويعيد تنفيذها.
 
 عند اكتمال عملية الاستعادة، يتقدّم معرّف الخط الزمني الحالي إلى 3. وينشئ PostgreSQL ملف تاريخ خط زمني جديدًا “00000003.history” في الدليل الفرعي pg_wal (أو pg_xlog في الإصدار 9.6 أو أقدم) وفي دليل الأرشيف.
 

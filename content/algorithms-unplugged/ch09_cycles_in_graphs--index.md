@@ -224,12 +224,12 @@ search-cycle(A) // لم يبدأ A بعد
    كتاب دراسي كلاسيكي عن الخوارزميات يُحدَّث ويُوسَّع باستمرار.
 2. Thomas H. Cormen, Charles Leiserson, Ronald L. Rivest, Clifford Stein: Introduction to Algorithms. MIT Press, 2001.
    كتاب آخر واسع الاستخدام في هذا الموضوع.
-3. Robert E. Tarjan: Depth-first search and linear graph algorithms. SIAM Journal on Computing 1 (2), pp. 146–160, 1972.
+3. Robert E. Tarjan: Depth-first search and linear graph algorithms. SIAM Journal on Computing 1 (2), pp. <span dir="ltr">146–160</span>, 1972.
    المرجع الأصلي لخوارزمية المكوّنات المتصلة بقوة.
-4. Edsger W. Dijkstra: Hierarchical ordering of sequential processes. Acta Informatica 1 (2), pp. 115–138, 1971.
+4. Edsger W. Dijkstra: Hierarchical ordering of sequential processes. Acta Informatica 1 (2), pp. <span dir="ltr">115–138</span>, 1971.
    http://www.cs.utexas.edu/users/EWD/ewd03xx/EWD310.PDF
    المرجع الأصلي لمثال فلاسفة المائدة.
-5. Leslie Lamport: A new solution of Dijkstra's concurrent programming problem. Comm. ACM 17 (8), pp. 453–455, Aug. 1974.
+5. Leslie Lamport: A new solution of Dijkstra's concurrent programming problem. Comm. ACM 17 (8), pp. <span dir="ltr">453–455</span>, Aug. 1974.
    http://research.microsoft.com/en-us/um/people/lamport/pubs/bakery.pdf
    المرجع الأصلي لخوارزمية المخبز لمزامنة الوصول المتوازي إلى الموارد المشتركة.
 6. مقالات ويكيبيديا التي تصف موضوعات هذا الفصل:
