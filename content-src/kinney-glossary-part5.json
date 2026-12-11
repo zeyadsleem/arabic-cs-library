@@ -1385,13 +1385,13 @@
     },
     {
       "en": "variant",
-      "ar": "النمط البديل",
+      "ar": "المُبدّل",
       "firstPage": "tailwind--starting-style",
       "firstSection": "tailwind"
     },
     {
       "en": "variants",
-      "ar": "الأنماط البديلة",
+      "ar": "المُبدّلات",
       "firstPage": "tailwind--inert-utility",
       "firstSection": "tailwind"
     },

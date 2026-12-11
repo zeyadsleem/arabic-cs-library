@@ -811,7 +811,7 @@ function HintedComponent({ complexProp }: Props) {
 
 ## A performance comparison dashboard (لوحة مقارنة الأداء)
 
-ابنِ لوحة معلومات لتتبّع فعالية المصرّف:
+ابنِ لوحة تحكم لتتبّع فعالية المصرّف:
 
 ```typescript
 function CompilerDashboard() {

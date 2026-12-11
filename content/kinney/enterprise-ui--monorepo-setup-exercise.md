@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/monorepo-setup-exercise"
 ---
 
-تضم **workspace (مساحة العمل)** أربع حزم (`analytics` و`users` و`ui` و`shared`) وتطبيق لوحة معلومات، لكن لا يوجد تنسيق للبناء. وتشغيل `pnpm -r build` يعيد بناء كل شيء في كل مرة، حتى **packages (الحزم)** غير المتغيرة. وأنت ستنشئ تهيئة `turbo.json` وتربط Turborepo كي تصير البناءات مخزّنة مؤقتًا وواعية بالاعتمادات وسريعة.
+تضم **workspace (مساحة العمل)** أربع حزم (`analytics` و`users` و`ui` و`shared`) وتطبيق لوحة تحكم، لكن لا يوجد تنسيق للبناء. وتشغيل `pnpm -r build` يعيد بناء كل شيء في كل مرة، حتى **packages (الحزم)** غير المتغيرة. وأنت ستنشئ تهيئة `turbo.json` وتربط Turborepo كي تصير البناءات مخزّنة مؤقتًا وواعية بالاعتمادات وسريعة.
 
 ## Why it matters (لماذا يهمّ)
 

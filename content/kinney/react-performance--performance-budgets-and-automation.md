@@ -749,6 +749,6 @@ test.describe('Performance E2E Tests', () => {
 }
 ```
 
-## Wiring up a dashboard (دمج لوحة معلومات الأداء)
+## Wiring up a dashboard (دمج لوحة تحكم الأداء)
 
-ينبغي دمج لوحات معلومات الأداء وأنظمة التنبيه مع خط الأتمتة لديك لتوفير رؤية واضحة لمدى الالتزام بالميزانيات عبر الزمن. ولتنفيذ لوحة معلومات شاملة وتنبيهات في الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).
+ينبغي دمج لوحات معلومات الأداء وأنظمة التنبيه مع خط الأتمتة لديك لتوفير رؤية واضحة لمدى الالتزام بالميزانيات عبر الزمن. ولتنفيذ لوحة تحكم شاملة وتنبيهات في الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).
