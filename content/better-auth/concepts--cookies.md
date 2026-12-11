@@ -66,7 +66,7 @@ export const auth = betterAuth({
 })
 ```
 
-### Cross Subdomain Cookies (ملفات تعريف الارتباط عبر النطاقات الفرعية)
+### Cross Subdomain Cookies (ملفات تعريف الارتباط عبر النطاقات الفرعية) {#cross-subdomain-cookies}
 
 قد تحتاج أحيانًا إلى مشاركة ملفات تعريف الارتباط عبر النطاقات الفرعية.
 على سبيل المثال، إذا صادقت على `auth.example.com`، فقد ترغب أيضًا في الوصول إلى الجلسة نفسها على `app.example.com`.
