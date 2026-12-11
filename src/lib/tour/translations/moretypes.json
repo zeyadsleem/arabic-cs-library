@@ -51,8 +51,8 @@
       "Content": "\n  <h2>Nil slices (الشرائح المعدومة)</h2>\n  \n  \n  <p>\n    القيمة الصفرية للشريحة هي <code>nil</code>.\n  </p>\n  \n\n  \n  <p>\n    للشريحة المعدومة طول وسعة يساويان 0\n\n\n    وليس لها مصفوفة تستند إليها.\n  </p>\n  \n\n\t\n\t\t\n\t\n\n"
     },
     {
-      "Title": "إنشاء شريحة باستخدام make",
-      "Content": "\n  <h2>إنشاء شريحة باستخدام make</h2>\n  \n  \n  <p>\n    يمكن إنشاء الشرائح باستخدام الدالة المدمجة <code>make</code>؛\n\n\n    وهذه هي طريقة إنشاء مصفوفات ذات حجم ديناميكي.\n  </p>\n  \n\n  \n  <p>\n    تخصّص الدالة <code>make</code> ذاكرة لمصفوفة مهيّأة بقيم صفرية\n\n\n    وتُعيد شريحة تشير إلى تلك المصفوفة:\n  </p>\n  \n\n  \n  <pre>a := make([]int, 5)  // len(a)=5</pre>\n  \n\n  \n  <p>\n    لتحديد السعة، مرّر وسيطًا ثالثًا إلى <code>make</code>:\n  </p>\n  \n\n  \n  <pre>b := make([]int, 0, 5) // len(b)=0, cap(b)=5\n\nb = b[:cap(b)] // len(b)=5, cap(b)=5\nb = b[1:]      // len(b)=4, cap(b)=4</pre>\n  \n\n\t\n\t\t\n\t\n\n"
+      "Title": "Creating a slice with make (إنشاء شريحة باستخدام make)",
+      "Content": "\n  <h2>Creating a slice with make (إنشاء شريحة باستخدام make)</h2>\n  \n  \n  <p>\n    يمكن إنشاء الشرائح باستخدام الدالة المدمجة <code>make</code>؛\n\n\n    وهذه هي طريقة إنشاء مصفوفات ذات حجم ديناميكي.\n  </p>\n  \n\n  \n  <p>\n    تخصّص الدالة <code>make</code> ذاكرة لمصفوفة مهيّأة بقيم صفرية\n\n\n    وتُعيد شريحة تشير إلى تلك المصفوفة:\n  </p>\n  \n\n  \n  <pre>a := make([]int, 5)  // len(a)=5</pre>\n  \n\n  \n  <p>\n    لتحديد السعة، مرّر وسيطًا ثالثًا إلى <code>make</code>:\n  </p>\n  \n\n  \n  <pre>b := make([]int, 0, 5) // len(b)=0, cap(b)=5\n\nb = b[:cap(b)] // len(b)=5, cap(b)=5\nb = b[1:]      // len(b)=4, cap(b)=4</pre>\n  \n\n\t\n\t\t\n\t\n\n"
     },
     {
       "Title": "شرائح من الشرائح",
