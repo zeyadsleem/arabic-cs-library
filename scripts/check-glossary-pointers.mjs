@@ -123,7 +123,10 @@ const INFLECTION = 0.6;
 function pageInflection(pageText, headword) {
   const wanted = headword.split(' ').map(skeleton).filter((part) => part.length >= 2);
   if (!wanted.length) return null;
-  const words = pageText.split(/[^\u0621-\u064A]+/).filter(Boolean);
+  // Diacritics come out before the split, the same order fold() uses. A word
+  // like المُستقبِلَة otherwise shatters into الم, ستقب and لة, and the headword it
+  // belongs to reads as absent.
+  const words = String(pageText).replace(DIACRITICS, '').split(/[^\u0621-\u064A]+/).filter(Boolean);
   const plain = new Set(words.map((word) => word.replace(/[\u064B-\u0652\u0670\u0640]/g, '')));
   const folded = new Set(words.map(fold));
   // Every word of the headword has to have a counterpart on the page; they do
