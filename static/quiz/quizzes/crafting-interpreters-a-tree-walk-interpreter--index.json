@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بأيّ حجم شيفرة نصف ما سنبنيه من interpreter لـLox؟",
       "options": [
-        "أقل من ألفَي سطر من code Java نظيف",
         "أقل من مئة سطر من code Java",
+        "أقل من ألفَي سطر من Java نظيفة",
         "أقل من ألف سطر من code C",
         "أقل من عشرة آلاف سطر من code Java"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "الصفحة تعطي الرقم والمادّة: «من ألفَي سطر من code Java نظيف»"
     },
@@ -25,13 +25,13 @@
       "difficulty": 3,
       "prompt": "ما ترتيب المراحل التي تمرّ بها الفصول الأولى من الأمام إلى الخلف؟",
       "options": [
-        "scanning ثمّ parsing ثمّ evaluating code",
         "parsing ثمّ scanning ثمّ evaluating code",
         "evaluating code ثمّ scanning ثمّ parsing",
+        "scanning ثمّ parsing ثمّ evaluating code",
         "scanning ثمّ evaluating code ثمّ parsing"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "هذا هو الترتيب المذكور: «تعمل الفصول الأولى من الأمام إلى الخلف عبر مراحل الـ interpreter -- scanning، وparsing، وevaluating code»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "كيف يتحوّل ما نبنيه مع تقدّم الفصول؟",
       "options": [
-        "من آلة حاسبة بسيطة إلى لغة برمجة نصّيّة مكتملة",
         "من لغة كاملة إلى آلة حاسبة",
         "من compiler إلى interpreter",
-        "من آلة افتراضيّة إلى شجرة تحليل"
+        "من آلة افتراضيّة إلى شجرة تحليل",
+        "من آلة حاسبة إلى لغة كاملة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "الصفحة تصف المسار: «وبعد ذلك، نضيف ميزات اللغة واحدةً تلو الأخرى، فنحوّل آلة حاسبة بسيطة إلى لغة برمجة نصّية مكتملة»"
     },
@@ -57,7 +57,7 @@
       "difficulty": 3,
       "prompt": "أيّ جانبين يطلبهما تنفيذ interpreter بحسب الصفحة؟",
       "options": [
-        "حيل معمارية وdesign patterns، وجانب هندسي",
+        "حيل معمارية وdesign patterns",
         "نظريّة لغات البرمجة الصارمة فقط",
         "رياضيّات calculus فقط",
         "إدارة قواعد بيانات وتوازٍ"
