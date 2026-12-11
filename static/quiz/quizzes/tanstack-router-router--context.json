@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/context",
+  "title": "السياق (Context)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "router-vs-react",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما علاقة سياق الموجّه بسياق React؟",
+      "options": [
+        "سياق الموجّه هو نفسه سياق React لكن باسم آخر في التوثيق",
+        "سياق الموجّه بديل إلزامي عن سياق React فلا يجوز الجمع بينهما",
+        "شيئان مختلفان، ويمكن استخدامهما معاً في المشروع نفسه",
+        "سياق الموجّه يعمل داخل المكوّنات فقط، وسياق React داخل المُحمِّلات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ينبّه المؤلف فورًا إلى أنّ الفكرة قريبة من سياق React الذي قد تكون مألوفًا به، لكنّهما شيئان مختلفان في الحقيقة، ومن الممكن تمامًا استخدامهما معًا في المشروع ذاته»"
+    },
+    {
+      "id": "initial-value",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يتوقّف المشروع بعد استبدال createRootRoute بـcreateRootRouteWithContext؟",
+      "options": [
+        "لأن createRootRouteWithContext تحذف مسار الجذر القديم من الشجرة",
+        "لأن الموجّه صار يطالب بقيمة ابتدائية للسياق تُمرَّر في createRouter",
+        "لأن سياق React يفقد قيمته الافتراضية عند تغيير نوع سياق الموجّه",
+        "لأن الأنواع المولَّدة في routeTree.gen.ts تحتاج إلى إعادة توليد يدوية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«بعدها يتوقّف المشروعُ في main.tsx لأنّ الموجّه صار يطالب بقيمة ابتدائية للسياق، فنمرّرها عبر خيار context في createRouter»"
+    },
+    {
+      "id": "read-hook",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي خُطّاف يُقرأ السياق في مكوّن المسار الجذر؟",
+      "options": [
+        "useContext() من مكتبة React مباشرةً دون غلاف",
+        "router.useContext() من كائن الموجّه بعد تهيئته",
+        "createRootRouteWithContext() عند تصيير المكوّن نفسه",
+        "Route.useRouteContext()"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ونختم بقراءة السياق في مكوّن الجذر بخُطّاف (hook) اسمه Route.useRouteContext()»"
+    },
+    {
+      "id": "type-safety-twice",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يمنحه تمرير نوع السياق إلى createRootRouteWithContext؟",
+      "options": [
+        "أمان الأنواع مرّتين: عند ضبط السياق وعند قراءته",
+        "تحقّقاً من قيمة السياق في وقت التشغيل قبل كل تصيير للمسار",
+        "توليد ملفّ أنواع جديد لكل مسار يقرأ السياق في الشجرة كلها",
+        "منع تمرير سياق مختلف لكل مسار في الشجرة نفسها نهائياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ثم نستبدل createRootRoute بالبديلة createRootRouteWithContext مرّرنا لها نوعَ السياق كي يكسبنا TypeScript أمانَ الأنواع (type safety) مرّتين: عند ضبط السياق وعند قراءته»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "tanstack-router/router/passing-state-in-context",
+  "title": "تمرير الحالة في السياق (Passing State in Context)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "module-level",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا لا يستطيع الموجّه قراءة حالة المستخدم من useState مباشرة؟",
+      "options": [
+        "لأن useState لا يقبل القيم الفارغة التي يبدأ بها المستخدم",
+        "لأن سياق الموجّه يُقرأ في وقت البناء لا في وقت التشغيل",
+        "لأنه يُنشأ خارج المكوّنات، والخُطّافات لا تُستدعى إلا داخلها",
+        "لأن حالة المستخدم تُحفظ في الذاكرة المؤقّتة قبل إنشاء الموجّه"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«والمعضلة أنّ الموجّه يُنشأ في أعلى main.tsx على مستوى الوحدة، أي خارج أي مكوّن، والخُطّافات لا تُستدعى إلا داخل مكوّنات React»"
+    },
+    {
+      "id": "flush-sync",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يحلّ مشكلة ترتيب الحالة وإبطال الموجّه؟",
+      "options": [
+        "flushSync لتطبيق الحالة قبل إبطال الموجّه",
+        "استدعاء router.invalidate() مرتين متتاليتين بعد كل دخول",
+        "تمرير الحالة في خاصية search بدل سياق الموجّه",
+        "تأجيل الإبطال إلى ما بعد تصيير المكوّن التالي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تغيير الحالة لا يُعلم الموجّه من تلقاء نفسه، وrouter.invalidate() وحدها لا تكفي إن سبقت تطبيق الحالة؛ فنحلّها بـflushSync»"
+    },
+    {
+      "id": "props-drilling",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يقطعه السياق مقارنةً بتمرير الخصائص؟",
+      "options": [
+        "الحاجة إلى تعريف أنواع TypeScript لكل مكوّن",
+        "الحاجة إلى تقسيم الشيفرة على مستوى المسارات",
+        "الحاجة إلى تخزين بيانات المسار في الذاكرة المؤقّتة",
+        "سلسلة تمرير الخصائص عبر كل طبقة في الشجرة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«هذا هو تمرير الخصائص المتسلسل (props-drilling): كلّ طبقة تُضاف إلى الشجرة تفرض تعديلًا في الطبقات التي فوقها»"
+    },
+    {
+      "id": "where-context",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُمرَّر قيمة السياق بعد هذا الدرس؟",
+      "options": [
+        "في خيار context عند createRouter في main.tsx",
+        "في خاصية context عند RouterProvider",
+        "في خيار beforeLoad عند تعريف مسار الجذر",
+        "في خُطّاف Route.useRouteContext() داخل المكوّن"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ثم نمرّرها إليه عبر خاصيّة context في RouterProvider بدل قيمة createRouter الثابتة»"
+    }
+  ]
+}
