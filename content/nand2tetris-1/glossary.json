@@ -1,0 +1,43 @@
+{
+  "course": "nand2tetris-1",
+  "source": "The Elements of Computing Systems, Part I: Hardware",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "API",
+      "ar": "واجهة برمجة تطبيقات",
+      "firstPage": "project06--index",
+      "firstSection": "Proposed Implementation"
+    },
+    {
+      "en": "assembler",
+      "ar": "مُجمِّع",
+      "firstPage": "project04--index",
+      "firstSection": "Background"
+    },
+    {
+      "en": "assembly",
+      "ar": "لغة التجميع",
+      "firstPage": "project04--index",
+      "firstSection": "Background"
+    },
+    {
+      "en": "CPU Emulator",
+      "ar": "محاكي CPU",
+      "firstPage": "project04--index",
+      "firstSection": "Tools"
+    },
+    {
+      "en": "Hardware Simulator",
+      "ar": "محاكي العتاد",
+      "firstPage": "project01--index",
+      "firstSection": "Contract"
+    },
+    {
+      "en": "Instruction Memory",
+      "ar": "ذاكرة التعليمات",
+      "firstPage": "project04--index",
+      "firstSection": "Tools"
+    }
+  ]
+}
