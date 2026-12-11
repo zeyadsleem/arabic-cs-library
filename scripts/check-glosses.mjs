@@ -169,14 +169,24 @@ function sourceFilesFor(course, pageFile) {
     const chapterDir = path.join(sourceRoot, course, parts.slice(0, -1).join('/'));
     if (parts[parts.length - 1] === 'index' && fs.existsSync(chapterDir) && fs.statSync(chapterDir).isDirectory()) {
       push(path.join(chapterDir, 'index.md'));
-      // A chapter is merged from every section file beside its index, so a term
-      // can live in any of them. Reading only the first reported terms that the
-      // chapter does define as misses, which is the wrong direction for a gate.
-      const sections = fs
-        .readdirSync(chapterDir)
-        .filter((name) => name.endsWith('.md') && name !== 'index.md')
-        .sort(naturalCompare);
-      for (const section of sections) push(path.join(chapterDir, section));
+      push(path.join(chapterDir, 'index.html'));
+      // A chapter page is merged from every section file beside its index, so a
+      // term can live in any of them. Reading only the first reported terms
+      // that the chapter does define as misses, which is the wrong direction
+      // for a gate.
+      //
+      // Some courses keep their sections as HTML rather than Markdown (xv6,
+      // pgexercises), so the walk takes both and keeps one file per section:
+      // the Markdown when a course ships both renderings of the same page.
+      const sections = new Map();
+      for (const name of fs.readdirSync(chapterDir).sort(naturalCompare)) {
+        const match = /^(.*)\.(md|html)$/.exec(name);
+        if (!match || match[1] === 'index') continue;
+        const [, stem, ext] = match;
+        const current = sections.get(stem);
+        if (!current || (ext === 'md' && current.endsWith('.html'))) sections.set(stem, name);
+      }
+      for (const section of sections.values()) push(path.join(chapterDir, section));
     }
   }
   if (candidates.length) return candidates;
@@ -278,6 +288,10 @@ function checkCourse(course) {
   const result = {
     course,
     pages: files.length,
+    // Every distinct source file the course was checked against. A page that
+    // reads its chapter's whole source set reports the chapter's files here,
+    // so a walk that quietly stops at the index shows up in --json.
+    sourcesChecked: 0,
     pagesWithoutSource: [],
     glosses: 0,
     glossesUnverified: 0,
@@ -287,8 +301,10 @@ function checkCourse(course) {
     arabicFirst: [],
   };
 
+  const resolvedSources = new Set();
   for (const file of files) {
     const sources = sourceFilesFor(course, file);
+    for (const source of sources) resolvedSources.add(path.resolve(source));
     const page = path.relative(root, file);
     if (!sources.length) {
       result.pagesWithoutSource.push(page);
@@ -324,6 +340,7 @@ function checkCourse(course) {
       }
     }
   }
+  result.sourcesChecked = resolvedSources.size;
   // A course that resolves no source, or yields no gloss at all, has not been
   // checked, and must not look as if it passed.
   if (result.pagesWithoutSource.length === result.pages) result.vacuous = 'resolved no source files';
