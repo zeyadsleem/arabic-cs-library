@@ -491,19 +491,28 @@ wrong for a duplicated Latin gloss. Until the gate learns the difference, the
 heading stays as it is: allowlisting it would also excuse the Arabic change in the
 same heading, which is worse than the nesting.
 
+## One Arabic name for two terms: locator and selector
+
+**Settled.** In the testing courses `locator` is محدِّد الموقع and `selector` is
+المحدِّد. The glossary had both as المحدِّد, which is one Arabic name carrying two
+English terms a reader meets in the same paragraph: a Playwright locator and a
+CSS selector are different things, one of which finds elements and one of which
+is a pattern written into the other.
+
+The pages had already half-decided it: fifteen sites wrote Playwright's locator as
+محدِّد الموقع before the ruling, and every selector page wrote المحدِّد. The rows
+and the remaining gloss sites now follow, including the derived rows (locators,
+locator hierarchy, semantic locators).
+
+The test this pair passes is the one the collision gate exists for: could a reader
+be misled in one sentence? Here, yes, and that is why this pair was ruled on
+rather than counted.
+
 ## Open rulings, waiting on the owner
 
 These are the families the kinney pass could not settle from the source. Each one
 is written with its counts and with what I would pick, so a single sitting can
 close them; the sites are untouched until then.
-
-**locator against selector (kinney, 6 locator gloss sites).** The glossary carries
-two rows with one Arabic name: `locator = المحدِّد` and `selector = المحدِّد`. In the
-testing course a reader meets both, and 15 sites already write Playwright's
-locator as محدِّد الموقع while the CSS selector pages use المحدِّد. Proposed:
-locator = محدِّد الموقع, selector = المحدِّد, and the six locator gloss sites that say
-المحدِّد move to محدِّد الموقع. This is the collision the standard exists to catch,
-and the pages have already half-decided it.
 
 **microfrontends (32 sites الواجهات المصغّرة against 15 الواجهات الأمامية الدقيقة).**
 The row says the latter. Proposed: الواجهات المصغّرة, because micro is the head

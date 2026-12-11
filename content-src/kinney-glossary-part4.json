@@ -365,19 +365,19 @@
     },
     {
       "en": "locator",
-      "ar": "المحدِّد",
+      "ar": "محدِّد الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "locator hierarchy",
-      "ar": "تدرّج المحدِّدات",
+      "ar": "تدرّج محدِّدات الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "locators",
-      "ar": "المحدِّدات",
+      "ar": "محدِّدات الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -593,7 +593,7 @@
     },
     {
       "en": "semantic locators",
-      "ar": "المحددات الدلالية",
+      "ar": "محدّدات الموقع الدلالية",
       "firstPage": "self-testing-ai-agents--harden-the-flaky-rate-book-test-solution",
       "firstSection": "self-testing-ai-agents"
     },

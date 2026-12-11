@@ -38,7 +38,7 @@ npx playwright test tests/smoke.spec.ts --ui
 
 ![لوحة الـ locator في واجهة Playwright](/images/kinney/bf5825154c845e55.webp)
 
-انقر على زر «Pick locator» في شريط الأدوات، ثم مرّر المؤشر فوق أي عنصر في لقطة DOM. يقترح Playwright locatorًا لذلك العنصر، وهو يتبع التسلسل الهرمي نفسه من [**locators (المحدّدات)** وتدرّج إمكانية الوصول](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy). الدور أولًا، ثم التسمية، ثم النص، ثم معرّف الاختبار، وCSS كملاذ أخير.
+انقر على زر «Pick locator» في شريط الأدوات، ثم مرّر المؤشر فوق أي عنصر في لقطة DOM. يقترح Playwright locatorًا لذلك العنصر، وهو يتبع التسلسل الهرمي نفسه من [**locators (محدِّدات الموقع)** وتدرّج إمكانية الوصول](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy). الدور أولًا، ثم التسمية، ثم النص، ثم معرّف الاختبار، وCSS كملاذ أخير.
 
 انقر على العنصر فيظهر الـ locator المقترح في ساحة تجريب أسفل اللوحة. يمكنك تعديله، وتُبرز الساحة في الوقت الحقيقي أي العناصر في الصفحة يطابقها الـ locator المعدّل. هل المطابقات كثيرة جدًا؟ ضيّق الاستعلام. هل المطابقات صفر؟ إذن أخطأت في الإملاء، أو أن العنصر لا يحمل accessible name الذي افترضته.
 
