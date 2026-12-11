@@ -10682,6 +10682,19 @@
         "firstSection": "JOIN وGROUP BY"
       },
       {
+        "en": "attribute",
+        "ar": "خاصية",
+        "firstPage": "sql-intro--index",
+        "firstSection": "char()",
+        "note": "the course also writes الخواص as the section title"
+      },
+      {
+        "en": "cardinality",
+        "ar": "تعددية",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Entity Relationship Diagram (مخطط الكيانات والعلاقات (Entity Relationship Diagram))"
+      },
+      {
         "en": "clause",
         "ar": "جملة",
         "firstPage": "sql-intro--index",
@@ -10705,6 +10718,30 @@
         "firstPage": "sql-intro--index",
         "firstSection": "char()",
         "note": "pages also write نوع بيانات, the same term with a bare complement; one entry, not two"
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "model-data--index",
+        "firstSection": "Databases and DBMS (قواعد البيانات وأنظمة إدارة قواعد البيانات)"
+      },
+      {
+        "en": "entity",
+        "ar": "كيان",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Entity Relationship Diagram (مخطط الكيانات والعلاقات (Entity Relationship Diagram))"
+      },
+      {
+        "en": "entity relationship diagram",
+        "ar": "مخطط الكيانات والعلاقات",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Entity Relationship Diagram (مخطط الكيانات والعلاقات (Entity Relationship Diagram))"
+      },
+      {
+        "en": "entity type",
+        "ar": "نوع كيان",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Entity Relationship Diagram (مخطط الكيانات والعلاقات (Entity Relationship Diagram))"
       },
       {
         "en": "expression",
@@ -10732,6 +10769,12 @@
         "note": "دمج retired for the JOIN; it stays where it means merging data"
       },
       {
+        "en": "normal form",
+        "ar": "صيغة طبيعية",
+        "firstPage": "model-vraag-naar-data--index",
+        "firstSection": "Logical data model (نموذج البيانات المنطقي)"
+      },
+      {
         "en": "null",
         "ar": "لا شيء",
         "firstPage": "sql-intro--index",
@@ -10749,6 +10792,12 @@
         "ar": "استعلام",
         "firstPage": "sql-intro--index",
         "firstSection": "Adjust data with UPDATE (تعديل البيانات بـ UPDATE)"
+      },
+      {
+        "en": "relationship",
+        "ar": "علاقة",
+        "firstPage": "model-vraag-naar-data--index",
+        "firstSection": "Logical data model (نموذج البيانات المنطقي)"
       },
       {
         "en": "row",
@@ -10786,6 +10835,18 @@
         "ar": "استعلام فرعي",
         "firstPage": "sql-subquery--index",
         "firstSection": "Who lives farther from a campus than the average distance? (من يسكن أبعد عن الحرم الجامعي من متوسط المسافة؟)"
+      },
+      {
+        "en": "subtype",
+        "ar": "نوع فرعي",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Entity Relationship Diagram (مخطط الكيانات والعلاقات (Entity Relationship Diagram))"
+      },
+      {
+        "en": "supertype",
+        "ar": "نوع فائق",
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "Subtypes and supertypes (الأنواع الفرعية والأنواع الفائقة)"
       },
       {
         "en": "table",
