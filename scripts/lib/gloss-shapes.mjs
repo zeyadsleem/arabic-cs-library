@@ -240,16 +240,27 @@ export function stripChrome(text) {
   const patterns = structurePatterns || BUILTIN_STRUCTURE;
   for (const pattern of patterns) {
     if (!pattern) continue;
-    const source = pattern.startsWith('^') ? pattern : `^\\s*(?:${pattern})\\b`;
+    // \b does not work on Arabic: its letters are not word characters to the
+    // regex engine, so تعريف\b never matches. The label has to be followed by a
+    // space, a number, a colon or the end of the string instead, and the
+    // definite article may sit in front of it (التعريف, القسم).
+    const arabic = /[\u0600-\u06FF]/.test(pattern);
+    const source = pattern.startsWith('^')
+      ? pattern
+      : arabic
+        ? `^\\s*(?:ال)?(?:${pattern})(?=[\\s:.:،؛]|$)`
+        : `^\\s*(?:${pattern})\\b`;
     try {
       out = out.replace(new RegExp(source, 'iu'), '').trim();
     } catch {
       // A pattern the shared file wrote badly must not stop the run.
     }
   }
+  // A label is often followed by a colon or by a number's full stop.
+  out = out.replace(/^[:.،؛]+\s*/u, '');
   out = out.replace(ENUMERATION, '').trim();
-  // A trailing full stop or colon belongs to the sentence, not the name.
-  return out.replace(/[.:،؛!?]+$/u, '').trim();
+  out = out.replace(/^[:.،؛]+\s*/u, '');
+  return out.replace(/[:.،؛!?]+$/u, '').trim();
 }
 
 export function splitGloss(left, right, maxWords) {
@@ -327,7 +338,12 @@ export function extractSites(files, { maxWords, withHeadings, withPlain, root })
       let rest = line;
       while ((match = BOLD_GLOSS.exec(line))) {
         stats.boldSpans += 1;
-        const gloss = splitGloss(match[1], match[2], maxWords);
+        let gloss = splitGloss(match[1], match[2], maxWords);
+        if (!gloss) {
+          // **term** (gloss), with the parentheses just outside the bold.
+          const outside = /^\s*\(([^)]{1,80})\)/.exec(line.slice(match.index + match[0].length));
+          if (outside) gloss = splitGloss(match[1], outside[1], maxWords);
+        }
         if (!gloss) continue;
         // **concurrency (التزامن):** reads the same to a reader as the colon
         // outside the bold. Counted apart so the library can see how much of
