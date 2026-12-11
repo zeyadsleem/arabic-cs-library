@@ -1,5 +1,5 @@
 ---
-title: "البرمجة الديناميكية"
+title: "Dynamic Programming (البرمجة الديناميكية)"
 book: hello-algo
 chapter: chapter_dynamic_programming
 slug: index

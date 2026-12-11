@@ -10,10 +10,22 @@
       "firstSection": "10.5"
     },
     {
+      "en": "adaptive sorting",
+      "ar": "ترتيب تكيّفي",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "chapter_searching--binary_search",
       "firstSection": "10.1"
+    },
+    {
+      "en": "backtracking algorithm",
+      "ar": "خوارزمية تتبّع رجعي",
+      "firstPage": "chapter_backtracking--backtracking_algorithm",
+      "firstSection": "13.1"
     },
     {
       "en": "binary search",
@@ -34,10 +46,34 @@
       "firstSection": "10.5"
     },
     {
+      "en": "bubble sort",
+      "ar": "ترتيب فقاعات",
+      "firstPage": "chapter_sorting--bubble_sort",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "bucket sort",
+      "ar": "ترتيب دلاء",
+      "firstPage": "chapter_sorting--bucket_sort",
+      "firstSection": "11.8"
+    },
+    {
       "en": "closed interval",
       "ar": "مجال مغلق",
       "firstPage": "chapter_searching--binary_search",
       "firstSection": "10.1"
+    },
+    {
+      "en": "comparison-based sorting",
+      "ar": "ترتيب قائم على المقارنة",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "counting sort",
+      "ar": "ترتيب بالعد",
+      "firstPage": "chapter_sorting--counting_sort",
+      "firstSection": "11.9"
     },
     {
       "en": "depth-first search",
@@ -52,16 +88,34 @@
       "firstSection": "10.1"
     },
     {
+      "en": "dp table",
+      "ar": "جدول dp",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
+    },
+    {
       "en": "duplicate elements",
       "ar": "عناصر مكررة",
       "firstPage": "chapter_searching--binary_search_edge",
       "firstSection": "10.3"
     },
     {
+      "en": "dynamic programming",
+      "ar": "برمجة ديناميكية",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
+    },
+    {
       "en": "floating-point",
       "ar": "فاصلة عائمة",
       "firstPage": "chapter_searching--binary_search_edge",
       "firstSection": "10.3"
+    },
+    {
+      "en": "greedy algorithm",
+      "ar": "خوارزمية جشعة",
+      "firstPage": "chapter_greedy--greedy_algorithm",
+      "firstSection": "15.1"
     },
     {
       "en": "hash table",
@@ -76,10 +130,34 @@
       "firstSection": "10.1"
     },
     {
+      "en": "heap sort",
+      "ar": "ترتيب كومة",
+      "firstPage": "chapter_sorting--heap_sort",
+      "firstSection": "11.7"
+    },
+    {
+      "en": "in-place sorting",
+      "ar": "ترتيب في المكان",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "initial states",
+      "ar": "حالات ابتدائية",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
+    },
+    {
       "en": "insertion point",
       "ar": "نقطة إدراج",
       "firstPage": "chapter_searching--binary_search_insertion",
       "firstSection": "10.2"
+    },
+    {
+      "en": "insertion sort",
+      "ar": "ترتيب إدراج",
+      "firstPage": "chapter_sorting--insertion_sort",
+      "firstSection": "11.4"
     },
     {
       "en": "key-value pair",
@@ -112,6 +190,30 @@
       "firstSection": "10.5"
     },
     {
+      "en": "merge sort",
+      "ar": "ترتيب دمج",
+      "firstPage": "chapter_sorting--merge_sort",
+      "firstSection": "11.6"
+    },
+    {
+      "en": "non-comparison sorting",
+      "ar": "ترتيب غير قائم على المقارنة",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "quick sort",
+      "ar": "ترتيب سريع",
+      "firstPage": "chapter_sorting--quick_sort",
+      "firstSection": "11.5"
+    },
+    {
+      "en": "radix sort",
+      "ar": "ترتيب جذري",
+      "firstPage": "chapter_sorting--radix_sort",
+      "firstSection": "11.10"
+    },
+    {
       "en": "range queries",
       "ar": "استعلامات النطاق",
       "firstPage": "chapter_searching--summary",
@@ -130,16 +232,40 @@
       "firstSection": "10.5"
     },
     {
+      "en": "selection sort",
+      "ar": "ترتيب اختيار",
+      "firstPage": "chapter_sorting--selection_sort",
+      "firstSection": "11.2"
+    },
+    {
       "en": "sorted array",
       "ar": "مصفوفة مرتّبة",
       "firstPage": "chapter_searching--binary_search_insertion",
       "firstSection": "10.2"
     },
     {
+      "en": "sorting algorithm",
+      "ar": "خوارزمية ترتيب",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
       "en": "space complexity",
       "ar": "تعقيد مكاني",
       "firstPage": "chapter_searching--binary_search",
       "firstSection": "10.1"
+    },
+    {
+      "en": "stable sorting",
+      "ar": "ترتيب مستقر",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "state transition equation",
+      "ar": "معادلة انتقال الحالة",
+      "firstPage": "chapter_dynamic_programming--intro_to_dynamic_programming",
+      "firstSection": "14.1"
     },
     {
       "en": "time complexity",
@@ -158,6 +284,12 @@
       "ar": "بحث بالشجرة",
       "firstPage": "chapter_searching--searching_algorithm_revisited",
       "firstSection": "10.5"
+    },
+    {
+      "en": "unstable sorting",
+      "ar": "ترتيب غير مستقر",
+      "firstPage": "chapter_sorting--sorting_algorithm",
+      "firstSection": "11.1"
     }
   ]
 }

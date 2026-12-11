@@ -1,5 +1,5 @@
 ---
-title: "الملحق"
+title: "Appendix (الملحق)"
 book: hello-algo
 chapter: chapter_appendix
 slug: index
