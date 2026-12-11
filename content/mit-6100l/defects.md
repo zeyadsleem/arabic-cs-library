@@ -16,3 +16,4 @@ Problems the labelling passes left in place. Each row is a fix for whoever does 
 | lecture-26--transcript.md:99 | `حسنًا، الأمر يتعلق **hashing (تجزئة)**.` | CLOSED. The verb takes بـ; now «يتعلق بـ**hashing (تجزئة)**» |
 | lecture-25--transcript.md:31 | `ربما يتعلق أكثر **Machine Learning (تعلّم الآلة)**` | CLOSED. Same missing clitic; now «يتعلق أكثر بـ**Machine Learning (تعلّم الآلة)**» |
 | lecture-01--transcript.md | `ولديك قيمة على يمين علامة المساواة، وهي معامل الإسناد` | after operator settled as العامل, the bare repeat names the operand of the assignment, not the operator. Left as written: it is prose, not a gloss, and the pass does not rewrite prose |
+| problem-sets--ps4.md:12 | `**cryptography (العلم التشفير)**` | CLOSED. العلم التشفير is not Arabic; now علم التشفير, the settled name. A leaked defect from an earlier pass, not a naming choice |
