@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/stdlib-and-di",
-  "title": "المكتبة القياسية وحقن الاعتماديات",
+  "title": "Leveraging standard library (المكتبة القياسية وحقن الاعتماديات)",
   "version": 1,
   "questions": [
     {

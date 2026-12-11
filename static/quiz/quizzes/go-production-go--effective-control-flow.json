@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/effective-control-flow",
-  "title": "بنى التحكّم في Go الفعّالة",
+  "title": "Semicolon insertion rules (بنى التحكّم في Go الفعّالة)",
   "version": 1,
   "questions": [
     {

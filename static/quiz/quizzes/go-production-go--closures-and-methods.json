@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/closures-and-methods",
-  "title": "الدوال المجهولة والإغلاقات والطرائق",
+  "title": "anonymous functions (الدوال المجهولة والإغلاقات والطرائق)",
   "version": 1,
   "questions": [
     {

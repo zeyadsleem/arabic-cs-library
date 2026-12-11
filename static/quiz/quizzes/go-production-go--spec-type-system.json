@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/spec-type-system",
-  "title": "النظام النوعي والأجناس",
+  "title": "Advanced type system (النظام النوعي والأجناس)",
   "version": 1,
   "questions": [
     {
