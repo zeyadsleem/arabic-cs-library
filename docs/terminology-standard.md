@@ -80,6 +80,28 @@ One pair of parentheses holds the Arabic gloss and then the acronym, separated b
 
 Not `**instruction set architecture (معمارية مجموعة التعليمات) (ISA)**`. After the first appearance, the acronym alone carries the sentence: `فالـ ISA هي...`.
 
+## Assembly pages: what stays Latin, and what address means
+
+Assembly chapters (dive-into-systems `c5`, `c7`, `c8`, `c9`) are where a well-meant pass does the most damage, because half of what looks like English is the machine's own vocabulary. The rule for them:
+
+**Never touched.** Mnemonics (`mov`, `lea`, `push`), register names (`%rax`, `%eax`, `w0`, `x29`), hex and binary literals (`0x4006C5`, `0b0111`), AT&T `%` syntax, and the contents of a table cell. A pass does not edit these and does not translate a table cell: a table is data, not prose.
+
+**Latin term, Arabic gloss at first appearance on a page.** `instruction (التعليمة)`, `register (السجل)`, `operand (المعامل)`, `opcode (رمز التشغيل)`, `addressing mode (نمط العنونة)`, `effective address (العنوان الفعّال)`, `displacement (الإزاحة)`, `immediate value (قيمة فورية)`. After the first appearance the English term alone carries the sentence, as rule 2 says.
+
+**`address` is the exception, and the one a pass gets wrong.** It is a plain noun in most sentences and takes the Arabic word عنوان:
+
+- `يحسب الـ instruction عنوان المتغيّر في الـ memory.`
+- `تحمل السجلات عناوين تشير إلى مواضع في الـ memory.`
+
+It stays Latin only where the sentence is about an address as a value held in a register, a field or a table entry, where عنوان would read as the location rather than the bits:
+
+- `يخزّن الـ register `%rsp` الـ address 0x7ffd4a.`
+- `يحوّل جدول الصفحات الـ address الافتراضي إلى الـ address الفيزيائي.`
+
+The test: if the sentence says *where* something is, write عنوان; if it says *what bits* a register or a table entry holds, write address. The glossary row `address | عنوان` is the plain-noun rendering; the Latin form above is the exception, not a second term.
+
+**One vocabulary per course.** The Arabic for addressing mode, effective address, displacement and immediate value is settled in the course glossary, and a page pass uses those words rather than coining a second rendering.
+
 ## Do nots
 
 - **No unreviewed mechanical replacement.** A scripted first pass is allowed when all three of these hold: the script is guarded (it matches a known, narrow pattern rather than guessing), the whole diff is read line by line against `content-src/` before the push, and the pull request body says the pass was script-assisted. What stays forbidden is a find-and-replace nobody read, or a map applied to pages without reading them. A library-wide heading pass is the case this permits: it pairs each Arabic heading with its English source by position, which is alignment against the source, not a lexicon map. A script that did the bulk of a page earns extra suspicion, not less: on one course a scripted pass was wrong on about one changed line in ten (a matrix rendered as an array, a lost plural, an Arabic possessive suffix glued onto an English word), which is why the diff still has to be read.

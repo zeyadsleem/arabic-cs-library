@@ -183,7 +183,7 @@ fi
 NEW_COMMIT_ID=`echo $COMMIT | awk '{ print $2 }'`
 ```
 
-وأخيراً، إذا لم يطابق معرّف الـ commit المعرّف السابق، فنعرف لدينا commits جديدة ought to نتحقّق منها، ولذلك يخزّن السكربت أحدث معرّف commit في ملف `.commit_id`.
+وأخيراً، إذا لم يطابق معرّف الـ commit المعرّف السابق، فنعرف لدينا commits جديدة علينا أن نتحقّق منها، ولذلك يخزّن السكربت أحدث معرّف commit في ملف `.commit_id`.
 
 ```bash
 # if the id changed, then write it to a file

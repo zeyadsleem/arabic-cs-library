@@ -40,6 +40,12 @@
       "firstSection": ""
     },
     {
+      "en": "addressing mode",
+      "ar": "نمط العنونة",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.3. Instruction Structure (7.1.3. بنية التعليمة)"
+    },
+    {
       "en": "ALU",
       "ar": "وحدة الحساب والمنطق",
       "firstPage": "c5-arch--index",
@@ -616,6 +622,12 @@
       "firstSection": "11. التخزين وهرم الذاكرة"
     },
     {
+      "en": "displacement",
+      "ar": "إزاحة",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.2. Advanced Register Notation (7.1.2. ترميز السجلات المتقدم)"
+    },
+    {
       "en": "distributed memory system",
       "ar": "نظام الذاكرة الموزعة",
       "firstPage": "c15-parallel--index",
@@ -662,6 +674,12 @@
       "ar": "بيئات الحافة",
       "firstPage": "c15-parallel--index",
       "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "effective address",
+      "ar": "العنوان الفعّال",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.3.3. The Load Effective Address Instruction (7.3.3. تعليمة تحميل العنوان الفعّال)"
     },
     {
       "en": "embedded systems",
@@ -962,6 +980,12 @@
       "ar": "توازي على مستوى التعليمة",
       "firstPage": "c5-arch--index",
       "firstSection": "References"
+    },
+    {
+      "en": "immediate value",
+      "ar": "قيمة فورية",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.4. An Example with Operands (7.1.4. مثال باستخدام المعاملات)"
     },
     {
       "en": "index",

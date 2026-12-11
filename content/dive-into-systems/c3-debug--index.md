@@ -889,9 +889,9 @@ Invalid write
 
 ### 3.3.2. How to Use Memcheck (كيفية استخدام Memcheck) {#_how_to_use_memcheck}
 
-نوضح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على program مثال، [valgrindbadprog.c](https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c)، يحتوي عدة errors سيئة في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع الخطأ). ويشغّل Valgrind أداة Memcheck افتراضياً؛ ونعتمد على هذا السلوك الافتراضي في مقتطفات الـ code التالية. ويمكنك تحديد أداة Memcheck صراحةً باستخدام الخيار `--tool=memcheck`. وفي أقسام لاحقة، سنستدعي أدوات تحليل أخرى من Valgrind باستدعاء الخيار `--tool`.
+نوضّح بعض الميزات الرئيسية لأداة تحليل الـ memory Memcheck من Valgrind على برنامج مثال، [valgrindbadprog.c](https://diveintosystems.org/book/C3-C_debug/_attachments/valgrindbadprog.c)، يحتوي على عدة أخطاء في الوصول إلى الـ memory (تصف التعليقات في الشيفرة نوع كل خطأ). ويشغّل Valgrind أداة Memcheck افتراضيًا، ونعتمد على هذا السلوك الافتراضي في مقتطفات الشيفرة التالية. ويمكنك تحديد أداة Memcheck صراحةً بالخيار `--tool=memcheck`. وفي أقسام لاحقة سنستدعي أدوات تحليل أخرى من Valgrind بالخيار `--tool`.
 
-لتشغيل Memcheck، صرّف program `valgrindbadprog.c` أولاً بالعلامة `-g` لإضافة معلومات debug إلى الملف التنفيذي (مثل ملف `a.out`). ثم شغّل الملف التنفيذي بـ `valgrind`. ولاحظ أنه في الـ programs غير التفاعلية، قد يكون من المفيد إعادة توجيه ناتج Valgrind إلى ملف لعرضه بعد خروج الـ program:
+لتشغيل Memcheck، صرّف برنامج `valgrindbadprog.c` أولًا بالعلامة `-g` لتضيف معلومات التنقيح إلى الملف التنفيذي (مثل `a.out`). ثم شغّل الملف التنفيذي بـ `valgrind`. ولاحظ أن إعادة توجيه ناتج Valgrind إلى ملف قد تفيد في البرامج غير التفاعلية، لتعرضه بعد أن يخرج البرنامج:
 
 ```bash
 $ gcc -g valgrindbadprog.c
@@ -904,9 +904,9 @@ $ valgrind -v ./a.out >& output.txt
 $ vim output.txt
 ```
 
-تطبع أداة Memcheck من Valgrind access errors إلى الـ memory وتحذيراتها عند وقوعها أثناء الـ program execution. وفي نهاية الـ program execution، تطبع Memcheck أيضاً ملخصاً عن أي تسريبات memory في الـ program. ورغم أن إصلاح تسريبات الـ memory مهم، فإن الأنواع الأخرى من access errors إلى الـ memory أكثر حرجاً بكثير لصحة الـ program. ونتيجةً لذلك، وما لم تكن تسريبات الـ memory تسبب نفاد مساحة memory الكومة من الـ program وانهياره، ينبغي للمبرمج أن يركّز أولاً على إصلاح هذه الأنواع الأخرى من access errors إلى الـ memory قبل التفكير في تسريبات الـ memory. ولعرض تفاصيل تسريبات الـ memory الفردية، استخدم الخيار `--leak-check=yes`.
+تطبع أداة Memcheck من Valgrind أخطاء الوصول إلى الـ memory وتحذيراتها حين تقع في أثناء تنفيذ البرنامج. وفي نهاية التنفيذ تطبع Memcheck أيضًا ملخصًا عن أي تسريبات في الـ memory داخل البرنامج. ومع أن إصلاح تسريبات الـ memory مهم، فإن الأنواع الأخرى من أخطاء الوصول إلى الـ memory أخطر بكثير على صحة البرنامج. ولذلك ينبغي للمبرمج، ما لم تكن التسريبات هي التي تستنفد مساحة الكومة في البرنامج وتُنهيه، أن يبدأ بإصلاح هذه الأنواع الأخرى قبل أن يفكّر في التسريبات. ولعرض تفاصيل كل تسريب على حدة، استخدم الخيار `--leak-check=yes`.
 
-عند استخدام Valgrind أول مرة، قد يبدو ناتجه صعب التحليل بعض الشيء. غير أن الناتج كله يتبع الصيغة الأساسية نفسها، وبعد معرفتك بهذه الصيغة يصبح فهم المعلومات التي يعرضها Valgrind عن access errors إلى memory الكومة وتحذيراتها أسهل. وفيما يلي error Valgrind مثال من تشغيل program `valgrindbadprog.c`:
+عند أول استخدام لـ Valgrind، قد يبدو ناتجه عسير التحليل بعض الشيء. غير أن الناتج كله يتبع الصيغة الأساسية نفسها، ومتى عرفتها صار فهم ما يعرضه Valgrind من أخطاء الوصول إلى كومة الـ memory وتحذيراتها أسهل. وفيما يلي خطأ مثال من Valgrind عند تشغيل برنامج `valgrindbadprog.c`:
 
 ```
 ==31059== Invalid write of size 1
@@ -918,25 +918,25 @@ $ vim output.txt
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 ```
 
-كل سطر من ناتج Valgrind مسبوق برقم معرّف الـ process (PID) (31059 في هذا المثال):
+كل سطر من ناتج Valgrind مسبوق برقم معرّف الـ process (PID)، وهو 31059 في هذا المثال:
 
 ```
 ==31059==
 ```
 
-لمعظم errors Valgrind وتحذيراته الصيغة التالية:
+ولمعظم أخطاء Valgrind وتحذيراته الصيغة التالية:
 
-1. نوع الـ error أو التحذير.
-2. مكان وقوع الـ error (تتبّع مكدّس عند نقطة تنفيذ البرنامج التي يقع فيها الخطأ.)
-3. مكان تخصيص memory الكومة حول الـ error (عادةً تخصيص الذاكرة المرتبط بالخطأ.)
+1. نوع الخطأ أو التحذير.
+2. موضع وقوع الخطأ (تتبّع للمكدّس عند النقطة التي يقع فيها الخطأ في تنفيذ البرنامج).
+3. موضع تخصيص كومة الـ memory حول الخطأ (وهو عادةً التخصيص المرتبط بالخطأ).
 
-في مثال الـ error السابق، يشير السطر الأول إلى كتابة غير صالحة إلى الـ memory (الكتابة إلى ذاكرة غير مخصَّصة في الكومة — خطأ سيئ جداً!):
+في مثال الخطأ السابق، يشير السطر الأول إلى كتابة غير صالحة إلى الـ memory، أي الكتابة إلى ذاكرة غير مخصَّصة في الكومة، وهو خطأ بالغ السوء:
 
 ```
 ==31059== Invalid write of size 1
 ```
 
-تعرض الأسطر القليلة التالية تتبّع المكدّس حيث وقع الـ error. وتشير هذه الأسطر إلى وقوع كتابة غير صالحة عند السطر 29 في الـ function `foo()` التي استُدعيت من الـ function `main()` عند السطر 56:
+وتعرض الأسطر القليلة التالية تتبّع المكدّس عند موضع الخطأ. وهي تشير إلى أن كتابة غير صالحة وقعت عند السطر 29 في الـ function `foo()`، التي استُدعيت من الـ function `main()` عند السطر 56:
 
 ```
 ==31059== Invalid write of size 1
@@ -944,7 +944,7 @@ $ vim output.txt
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 ```
 
-تشير الأسطر المتبقية إلى مكان تخصيص مساحة الكومة القريبة من الكتابة غير الصالحة في الـ program. ويقول هذا القسم من ناتج Valgrind إن الكتابة غير الصالحة حدثت مباشرة بعد (`0 bytes after`) كتلة من 5 bytes من مساحة memory الكومة خصّصها استدعاء `malloc()` عند السطر 18 في الـ function `foo()` التي استدعتها `main()` عند السطر 56:
+أما الأسطر المتبقية فتشير إلى موضع تخصيص مساحة الكومة القريبة من الكتابة غير الصالحة. ويقول هذا القسم من ناتج Valgrind إن الكتابة غير الصالحة وقعت مباشرةً بعد (`0 bytes after`) كتلة من 5 bytes في كومة الـ memory، خصّصها استدعاء `malloc()` عند السطر 18 في الـ function `foo()` التي استدعتها `main()` عند السطر 56:
 
 ```
 ==31059==  Address 0x52045c5 is 0 bytes after a block of size 5 alloc'd
@@ -953,7 +953,7 @@ $ vim output.txt
 ==31059==    by 0x40079A: main (valgrindbadprog.c:56)
 ```
 
-تحدد المعلومات من هذا الـ error وجود error كتابة إلى memory كومة غير مخصَّصة في الـ program، وتوجّه المستخدم إلى أجزاء محددة في الـ program يقع فيها الـ error (السطر 29) ويُخصَّص فيها الـ memory حول الـ error (السطر 18). وبالنظر إلى هاتين النقطتين في الـ program، قد يرى المبرمج سبب الـ error وإصلاحه:
+وتكشف معلومات هذا الخطأ وجود كتابة إلى كومة الـ memory غير مخصَّصة في البرنامج، وتوجّه المستخدم إلى موضعين محدّدين فيه: موضع وقوع الخطأ (السطر 29)، وموضع تخصيص الـ memory حوله (السطر 18). وبالنظر إلى هذين الموضعين قد يتبيّن للمبرمج سبب الخطأ وطريقة إصلاحه:
 
 ```c
  18   c = (char *)malloc(sizeof(char) * 5);
@@ -965,11 +965,11 @@ $ vim output.txt
  30   }
 ```
 
-السبب أن loop `for` تُنفَّذ مرة زائدة، فتصل إلى `c[5]` الذي يتجاوز نهاية المصفوفة `c`. والإصلاح إما تغيير حدود الـ loop عند السطر 29 أو تخصيص مصفوفة أكبر عند السطر 18.
+والسبب أن حلقة `for` تُنفَّذ مرة زائدة، فتبلغ `c[5]` الذي يتجاوز نهاية المصفوفة `c`. والإصلاح إما تغيير حدود الحلقة عند السطر 29، وإما تخصيص مصفوفة أكبر عند السطر 18.
 
-إذا لم يكن فحص الـ code حول error Valgrind كافياً للمبرمج لفهم الـ error أو إصلاحه، فقد يكون استخدام GDB مفيداً. ويمكن أن يساعد ضبط نقاط توقّف حول النقاط في الـ code المرتبطة بـ errors Valgrind المبرمجَ على تقييم حالة الـ program وقت التشغيل وفهم سبب error Valgrind. فمثلاً، بوضع نقطة توقّف عند السطر 29 وطباعة قيمتي `i` و`str`، يستطيع المبرمج رؤية error تجاوز حدود المصفوفة عندما يكون `i` مساوياً 5. وفي هذه الحالة، يساعد الجمع بين استخدام Valgrind وGDB المبرمج على تحديد كيفية إصلاح access errors إلى الـ memory التي يجدها Valgrind.
+وإذا لم يكفِ فحص الشيفرة حول خطأ Valgrind لفهم الخطأ أو إصلاحه، فقد يفيد استخدام GDB. فضبط نقاط توقّف حول المواضع المرتبطة بأخطاء Valgrind يساعد المبرمج على تقييم حالة البرنامج وقت التشغيل وفهم سبب الخطأ. فمثلًا، بضبط نقطة توقّف عند السطر 29 وطباعة قيمتَي `i` و`str`، يرى المبرمج خطأ تجاوز حدود المصفوفة حين يكون `i` مساويًا 5. وفي هذه الحالة يساعده الجمع بين Valgrind وGDB على تحديد كيف يصلح أخطاء الوصول إلى الـ memory التي يجدها Valgrind.
 
-ورغم أن هذا الفصل ركّز على أداة Memcheck الافتراضية لـ Valgrind، فإننا نوصّف بعض قدرات Valgrind الأخرى لاحقاً في الكتاب، منها [أداة تحليل الـ memory المؤقتة Cachegrind (الفصل 11)](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind)، و[أداة تحليل الـ code Callgrind (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile)، و[أداة تحليل الـ memory Massif (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/memory_considerations.html#_memory_profiling_with_massif). ولمزيد من المعلومات عن استخدام Valgrind، انظر [الصفحة الرئيسية لـ Valgrind](http://valgrind.org) و[دليلها الإلكتروني](http://valgrind.org/docs/manual/).
+ومع أن هذا الفصل ركّز على أداة Memcheck الافتراضية لـ Valgrind، فإننا نعرض بعض قدرات Valgrind الأخرى لاحقًا في الكتاب، منها [أداة تحليل الـ memory المؤقتة Cachegrind (الفصل 11)](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind)، و[أداة تحليل الـ code Callgrind (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile)، و[أداة تحليل الـ memory Massif (الفصل 12)](https://diveintosystems.org/book/C12-CodeOpt/memory_considerations.html#_memory_profiling_with_massif). ولمزيد من المعلومات عن استخدام Valgrind، انظر [الصفحة الرئيسية لـ Valgrind](http://valgrind.org) و[دليلها الإلكتروني](http://valgrind.org/docs/manual/).
 
 يعرض هذا القسم ميزات GDB المتقدمة، وقد لا يكون بعضها مفهوماً إلا بعد قراءة [فصل أنظمة التشغيل](https://diveintosystems.org/book/C13-OS/index.html#_the_operating_system).
 
@@ -986,7 +986,7 @@ $ vim output.txt
 
 ### 3.4.2. Attaching GDB to a Running Process (إرفاق GDB بعملية قيد التشغيل) {#_attaching_gdb_to_a_running_process}
 
-يدعم GDB debug program قيد التشغيل بالفعل (بدلاً من بدء برنامج ليعمل من داخل جلسة GDB) بـ*إرفاق* GDB بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى الحصول على value معرّف الـ process (PID):
+يستطيع GDB أن ينقّح برنامجًا يعمل بالفعل، بدلًا من أن يبدأ هو تشغيله داخل جلسة GDB، بأن *يُرفَق* بـ process قيد التشغيل. وللقيام بذلك، يحتاج المستخدم إلى معرفة قيمة معرّف الـ process (PID):
 
 احصل على PID الـ process باستخدام أمر الصدفة `ps`:
 
@@ -1024,7 +1024,7 @@ $ gdb attach 12345 a.out
 
 ### 3.4.3. Following a Process on a Fork (متابعة عملية عند fork) {#_following_a_process_on_a_fork}
 
-عندما ينقّح GDB برنامجاً يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبط GDB لمتابعة (تصحيح) الـ process الأب أو الـ process الفرعية، مع ترك execution الـ process الأخرى دون تأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. ولضبط GDB ليتبع الـ process الفرعية بدلاً من ذلك، استخدم الأمر `set follow-fork-mode`:
+عندما ينقّح GDB برنامجًا يستدعي الـ function `fork()` لإنشاء process فرعية جديدة، يمكن ضبطه ليتبع الـ process الأب أو الـ process الفرعية عند التصحيح، تاركًا تنفيذ الـ process الأخرى دون أن يتأثر بـ GDB. وبشكل افتراضي، يتبع GDB الـ process الأب بعد استدعاء `fork()`. أما إن أردت أن يتبع الـ process الفرعية بدلًا من ذلك، فاستخدم الأمر `set follow-fork-mode`:
 
 ```
 (gdb) set follow-fork-mode child    # Set gdb to follow child on fork
@@ -1033,9 +1033,9 @@ $ gdb attach 12345 a.out
 (gdb) show follow-fork-mode         # Display gdb's follow mode
 ```
 
-ضبط نقاط توقّف عند استدعاءات `fork()` في الـ program مفيد عندما يريد المستخدم تغيير هذا السلوك أثناء جلسة GDB.
+ضبط نقاط توقّف عند استدعاءات `fork()` في البرنامج مفيد عندما يريد المستخدم تغيير هذا السلوك في أثناء جلسة GDB.
 
-يوضح مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c) طريقة لإتباع كلتا العمليتين عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة `SIGSTOP` لتوقف نفسها صراحةً بعد fork، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل متابعتها.
+ويوضح مثال [attach_example.c](https://diveintosystems.org/book/C3-C_debug/_attachments/attach_example.c) طريقة لإتباع العمليتين معًا عند fork: يتبع GDB الـ process الأب بعد fork، وترسل الـ process الفرعية لنفسها إشارة `SIGSTOP` لتوقف نفسها صراحةً بعده، ما يتيح للمبرمج إرفاق process GDB ثانية بالـ process الفرعية قبل أن تتابع.
 
 ### 3.4.4. Signal Control (التحكم في الإشارات) {#_signal_control}
 
@@ -1100,47 +1100,47 @@ $ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 
 ### 3.5.1. Using GDB to Examine Binary Code (استخدام GDB لفحص الشيفرة الثنائية) {#_using_gdb_to_examine_binary_code}
 
-نعرض في هذا القسم بعض أوامر GDB المثالية لـ debug program C القصير على مستوى code لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:
+نعرض في هذا القسم بعض أوامر GDB المفيدة لتنقيح برنامج C قصير على مستوى شيفرة لغة التجميع. ويلخّص الجدول التالي كثيراً من الأوامر التي يعرضها هذا القسم:
 
 | أمر GDB | الوصف |
 | --- | --- |
 | `break sum` | ضبط نقطة توقّف عند بداية الـ function `sum` |
-| `break *0x0804851a` | ضبط نقطة توقّف عند address الـ memory 0x0804851a |
+| `break *0x0804851a` | ضبط نقطة توقّف عند عنوان الـ memory 0x0804851a |
 | `disass main` | تفكيك الـ function `main` |
-| `ni` | execution الـ instruction التالية |
-| `si` | الدخول إلى استدعاء function (تعليمة الخطوة) |
+| `ni` | تنفيذ التعليمة التالية |
+| `si` | الدخول إلى استدعاء function (تعليمة خطوة) |
 | `info registers` | سرد محتويات الـ registers |
-| `p $eax` | طباعة الـ value المخزّنة في الـ register %eax |
-| `p *(int *)($ebp+8)` | طباعة value عدد صحيح عند address (%ebp+8) |
-| `x/d $ebp+8` | فحص محتويات الـ memory عند address |
+| `p $eax` | طباعة القيمة المخزّنة في الـ register %eax |
+| `p *(int *)($ebp+8)` | طباعة قيمة عدد صحيح عند العنوان (%ebp+8) |
+| `x/d $ebp+8` | فحص محتويات الـ memory عند عنوان |
 
-أولاً، صرّف إلى لغة تجميع IA32 وشغّل GDB على program IA32 التنفيذي `simpleops`:
+أولًا، صرّف البرنامج إلى لغة تجميع IA32، ثم شغّل GDB على الملف التنفيذي `simpleops`:
 
 ```bash
 $ gcc -m32 -fno-asynchronous-unwind-tables -o simpleops simpleops.c
 $ gdb ./simpleops
 ```
 
-بعد ذلك، اضبط نقطة توقّف في `main`، ثم ابدأ تشغيل الـ program بالأمر `run`:
+بعد ذلك، اضبط نقطة توقّف في `main`، ثم ابدأ تشغيل البرنامج بالأمر `run`:
 
 ```
 (gdb) break main
 (gdb) run
 ```
 
-يفكّك الأمر `disass` (يسرد شيفرة لغة التجميع المرتبطة بـ) أجزاء من الـ program. فمثلاً، لعرض instructions لغة التجميع للـ function main:
+يفكّك الأمر `disass` أجزاء من البرنامج، أي يسرد شيفرة لغة التجميع المرتبطة بها. فمثلًا، لعرض تعليمات لغة التجميع للـ function `main`:
 
 ```
 (gdb) disass main         # Disassemble the main function
 ```
 
-يتيح GDB للمبرمج ضبط نقاط توقّف عند instructions لغة تجميع فردية بإلغاء الإشارة إلى address memory الـ instruction:
+ويتيح GDB للمبرمج ضبط نقاط توقّف عند تعليمات لغة تجميع فردية، بإلغاء الإشارة إلى عنوان الـ memory الذي تحمله التعليمة:
 
 ```
 (gdb) break *0x080483c1   # Set breakpoint at instruction at 0x080483c1
 ```
 
-يمكن الـ program execution instruction تجميع واحدة في كل مرة باستخدام `si` أو `ni` للدخول إلى الـ instruction التالية أو تنفيذها:
+ويمكن تنفيذ تعليمة تجميع واحدة في كل مرة باستخدام `si` أو `ni`، للدخول إلى التعليمة التالية أو تنفيذها:
 
 ```
 (gdb) ni     # Execute the next instruction
@@ -1149,22 +1149,22 @@ $ gdb ./simpleops
              # then step into the function
 ```
 
-يدخل الأمر `si` إلى استدعاءات الـ functions، أي أن GDB سيوقف الـ program عند الـ instruction الأولى في الـ function المستدعاة. أما الأمر `ni` فيتجاوزها، أي أن GDB سيوقف الـ program عند الـ instruction التالية بعد instruction الاستدعاء (بعد أن تنفَّذ الدالة وتعود إلى المستدعي).
+يدخل الأمر `si` إلى استدعاءات الـ functions، أي أن GDB يوقف البرنامج عند التعليمة الأولى في الـ function المستدعاة. أما `ni` فيتجاوزها، أي أن GDB يوقف البرنامج عند التعليمة التالية لتعليمة الاستدعاء، بعد أن تنفَّذ الدالة وتعود إلى المستدعي.
 
-يمكن للمبرمج طباعة الـ values المخزّنة في registers الآلة باستخدام الأمر `print` واسم الـ register مسبوقاً بـ `$`:
+ويمكن للمبرمج طباعة القيم المخزّنة في registers الآلة بالأمر `print` واسم الـ register مسبوقًا بـ `$`:
 
 ```
 (gdb) print $eax    # print the value stored in register eax
 ```
 
-يعرض الأمر `display` الـ values تلقائياً عند الوصول إلى نقطة توقّف:
+ويعرض الأمر `display` القيم تلقائيًا عند الوصول إلى نقطة توقّف:
 
 ```
 (gdb) display $eax
 (gdb) display $edx
 ```
 
-يعرض الأمر `info registers` جميع الـ values المخزّنة في registers الآلة:
+ويعرض الأمر `info registers` جميع القيم المخزّنة في registers الآلة:
 
 ```
 (gdb) info registers
@@ -1188,9 +1188,9 @@ $ ddd ./simpleops
 
 ### 3.5.3. GDB Assembly Code Debugging Commands and Examples (أوامر وأمثلة تصحيح شيفرة لغة التجميع في GDB) {#_gdb_assembly_code_debugging_commands_and_examples}
 
-وفيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة للـ debug على مستوى code لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصاً خيارات التنسيق `print` و`x`):
+فيما يلي بعض التفاصيل والأمثلة على أوامر GDB المفيدة عند التنقيح على مستوى شيفرة لغة التجميع (انظر [قسم أوامر GDB الشائعة](https://diveintosystems.org/book/C3-C_debug/gdb_commands.html#_common_gdb_commands) لمزيد من التفاصيل عن بعض هذه الأوامر، وخصوصًا خيارات التنسيق في `print` و`x`):
 
-`disass`: تفكيك code function أو مجال addresses.
+`disass`: تفكيك شيفرة function أو نطاق من العناوين.
 
 ```
 disass <func_name>   # Lists assembly code for function
@@ -1200,7 +1200,7 @@ disass main          # Disassemble main function
 disass 0x1234 0x1248 # Disassemble instructions between addr 0x1234 & 0x1248
 ```
 
-`break`: ضبط نقطة توقّف عند address instruction.
+`break`: ضبط نقطة توقّف عند عنوان تعليمة.
 
 ```
 break *0x80dbef10  # Sets breakpoint at the instruction at address 0x80dbef10
@@ -1215,16 +1215,16 @@ nexti,  ni         # Execute next machine code instruction,
                    # treating function call as a single instruction
 ```
 
-`info registers`: يسرد جميع values الـ registers.
+`info registers`: يسرد جميع قيم الـ registers.
 
-`print`: عرض value تعبير.
+`print`: عرض قيمة تعبير.
 
 ```
 print $eax                # Print the value stored in the eax register
 print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 ```
 
-`x` عرض محتويات موقع الـ memory عند إعطاء address. وتذكّر أن صيغة `x` ثابتة، لذا يجب تغييرها صراحةً.
+`x`: عرض محتويات موضع في الـ memory عند إعطاء عنوانه. وتذكّر أن صيغة `x` ثابتة، لذا يجب تغييرها صراحةً.
 
 ```
 (gdb) x $ebp-4      # Examine memory at address: (contents of register ebp)-4
@@ -1244,7 +1244,7 @@ print *(int *)0x8ff4bc10  # Print int value stored at memory addr 0x8ff4bc10
 0x400000   100      # NOTE: units was 1 byte set, need to reset to w
 ```
 
-`set`: ضبط محتويات مواقع الـ memory والـ registers.
+`set`: ضبط محتويات مواضع الـ memory والـ registers.
 
 ```
 set $eax = 10                 Set the value of register eax to 10
