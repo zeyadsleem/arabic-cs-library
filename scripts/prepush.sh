@@ -115,6 +115,22 @@ for course in $touched; do
 done
 
 echo
+echo "==> merge commit: run the library-wide sweeps, not only the touched courses"
+# Everything above runs against the courses this push touches, which is right for a
+# branch and wrong for a merge: a merge carries every page it moved from the other
+# side, and a page whose quiz quote no longer matches it is invisible to a
+# touched-course check. When HEAD is a merge commit, the whole library is the
+# change, so the sweeps run whole.
+parents="$(git rev-list --parents -n1 HEAD | wc -w)"
+if [ "$parents" -gt 2 ]; then
+  echo "    merge commit detected ($((parents - 1)) parents): checking every course"
+  if [ -f scripts/check-quizzes.mjs ]; then
+    node scripts/check-quizzes.mjs || exit 1
+  fi
+  node scripts/check-headings.mjs --all || exit 1
+fi
+
+echo
 echo "==> staged by this script:"
 git diff --cached --name-status
 
