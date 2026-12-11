@@ -17916,7 +17916,7 @@
       },
       {
         "en": "data structures",
-        "ar": "بناه البيانية",
+        "ar": "بنى البيانات",
         "firstPage": "intro--index",
         "firstSection": "2.2"
       },
@@ -19057,7 +19057,7 @@
       },
       {
         "en": "process states",
-        "ar": "حالات",
+        "ar": "حالات العملية",
         "firstPage": "cpu-intro--index",
         "firstSection": "4.4"
       },
