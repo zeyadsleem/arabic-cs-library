@@ -245,7 +245,7 @@ title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى 
 
 - **primitive constructs (البنى البدائية)**:
   - الإنجليزية: كلمات.
-  - لغة البرمجة: أعداد، و**strings (نصوص)**، و**simple operators (عمليات بسيطة)**.
+  - لغة البرمجة: أعداد، و**strings (نصوص)**، و**simple operators (عوامل بسيطة)**.
 
 ## Slide 27: **Aspects of languages 2** (الشريحة 27: أوجه اللغات)
 
@@ -372,7 +372,7 @@ float
 
 ## Slide 40: **Expressions** (الشريحة 40: التعابير)
 
-- تُشكَّل **expressions (تعبيرات)** بدمج الكائنات و**operators (العاملات)**:
+- تُشكَّل **expressions (تعبيرات)** بدمج الكائنات و**operators (العوامل)**:
 
 ```text
 3+2
