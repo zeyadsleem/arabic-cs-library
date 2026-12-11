@@ -374,6 +374,8 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 **4. Measure a defect on the built page, not on its source.** The markdown and the rendered page disagree about in-page links, and the gap is large: 441 fragments in the sources name no id on their own page, the builder's `linkAcrossSections` repoints 274 of them at build time, and 183 are dead for a reader. A count taken on the sources would have sent someone to repair 258 links that work. Count a defect class on the built output, then look for the one cause that owns most of the number before treating the rows as independent work: in that same measurement 114 of the 183 dead fragments were ids like `x13-130001r3` that one course's import never emitted, so 62% of the population was a single conversion gap, and a per-link list hid it completely.
 
+The same lesson sits one layer below the built page, in the fragment itself. Of the 183 links that looked dead in the built html, 26 had a percent-encoded fragment (`#42-architectural-overview-%D9%86%D8%B8...`) while the id on the page is plain Arabic. The decoded form matched a real id every time, and a browser decodes a fragment before comparing it with ids, so those links work: the real population was 157. A string comparison is not the reader's experience. When a link "fails", check what the reader's browser would resolve before counting it, and do not repair an encoded fragment into a plain one for a checker's benefit.
+
 ## Terms settled, and the residuals we accept
 
 Each line here is a decision, not a preference. Read it before you "fix" one of these words.
