@@ -9,10 +9,10 @@
       "difficulty": 1,
       "prompt": "تحت أي ترخيص تُتاح النسخة الإنجليزية؟",
       "options": [
-        "MIT",
-        "CC BY SA 4.0",
         "GPL 3.0",
-        "Creative Commons Zero"
+        "CC BY SA 4.0",
+        "Creative Commons Zero",
+        "MIT"
       ],
       "answer": [
         "1"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "من موّل ترجمة الكتاب إلى الإنجليزية؟",
       "options": [
-        "مؤسسة OCaml",
-        "معهد INRIA الفرنسي",
+        "مؤسسة البرمجيات الحرة",
         "جامعة هلسنكي",
-        "مؤسسة البرمجيات الحرة"
+        "مؤسسة OCaml",
+        "معهد INRIA الفرنسي"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«موّلت مؤسسة OCaml Software Foundation ترجمة هذا الكِتاب إلى الإنجليزية»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 1,
       "prompt": "من ترجم الكتاب؟",
       "options": [
-        "Sylvain Conchon",
         "Jean-Christophe Filliâtre",
         "Urmila Nair",
+        "Sylvain Conchon",
         "Simon Peyton Jones"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«ترجمة: Urmila Nair»"
     }

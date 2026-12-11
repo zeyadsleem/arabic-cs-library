@@ -11,11 +11,11 @@
       "options": [
         "الشهادات الرقمية ومفاتيح SSH فقط",
         "التفويض بلا مصادقة إطلاقًا",
-        "البريد وكلمة المرور والدخول الاجتماعي",
-        "LDAP وActive Directory فقط"
+        "LDAP وActive Directory فقط",
+        "البريد وكلمة المرور والدخول الاجتماعي"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "يوفّر Better Auth دعمًا مدمجًا للمصادقة عبر البريد الإلكتروني وكلمة المرور ومزوّدي الدخول الاجتماعي مثل Google وGitHub وApple، ويمكن توسيعه بالإضافات."
     },
@@ -25,8 +25,8 @@
       "difficulty": 2,
       "prompt": "كيف تُفعّل المصادقة بالبريد وكلمة المرور؟",
       "options": [
-        "socialProviders.enabled",
         "plugins.enabled",
+        "socialProviders.enabled",
         "advanced.enabled",
         "emailAndPassword.enabled"
       ],
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الدالة المستخدمة للتسجيل؟",
       "options": [
-        "signUp.email",
         "signIn.social",
+        "getSession",
         "updateUser",
-        "getSession"
+        "signUp.email"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "لتسجيل مستخدم جديد تُستدعى طريقة العميل signUp.email مع معلومات المستخدم، فتعيد data وerror بحسب النتيجة."
     },
@@ -57,9 +57,9 @@
       "difficulty": 2,
       "prompt": "ما الحدّ الأدنى لكلمة المرور افتراضيًّا؟",
       "options": [
-        "بلا حدّ",
-        "ثمانية محارف",
         "أربعة محارف",
+        "ثمانية محارف",
+        "بلا حدّ",
         "اثنا عشر محرفًا"
       ],
       "answer": [

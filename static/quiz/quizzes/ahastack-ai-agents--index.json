@@ -10,9 +10,9 @@
       "prompt": "لماذا كُتبت قواعد الحزمة بصيغة يقرأها الوكيل؟",
       "options": [
         "لأنهم يميلون إلى JSON",
-        "لأن الوكلاء لا يستطيعون قراءة HTML",
         "لأن الوكلاء يرفضون العمل مع Astro",
-        "لأن الملف يُستخدم بدلًا من التوثيق الرسمي"
+        "لأن الملف يُستخدم بدلًا من التوثيق الرسمي",
+        "لأن الوكلاء لا يستطيعون قراءة HTML"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما ملف المهارة؟",
       "options": [
-        "حزمة npm تحوي شيفرة المكتبة",
-        "ملف Markdown",
         "ملف إعدادات لمحرّر VS Code",
-        "قاعدة بيانات صغيرة للتجارب"
+        "قاعدة بيانات صغيرة للتجارب",
+        "ملف Markdown",
+        "حزمة npm تحوي شيفرة المكتبة"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "ملف Markdown: «إنها مهارة (skill): ملف Markdown يضمّ النموذج الذهني، وتفاصيل Astro، وسمات htmx 4 وكيف تختلف عن htmx 2»"
     },
@@ -41,13 +41,13 @@
       "difficulty": 3,
       "prompt": "من يملك الحالة حسب قواعد الحزمة؟",
       "options": [
-        "العميل، ويحفظ الحالة في المتصفّح",
-        "الوكيل، ويولّد الصفحات عند الطلب",
         "الخادم، ويُرجع HTML",
-        "قاعدة D1 وحدها بلا خادم"
+        "قاعدة D1 وحدها بلا خادم",
+        "الوكيل، ويولّد الصفحات عند الطلب",
+        "العميل، ويحفظ الحالة في المتصفّح"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "الخادم يملك الحالة: «The server owns the state. Endpoints return HTML fragments, never JSON.»"
     },
@@ -57,13 +57,13 @@
       "difficulty": 1,
       "prompt": "بأي أمر تُثبَّت المهارة عبر Skills CLI؟",
       "options": [
-        "npm install ahastack-skill",
-        "npx astro add aha-stack",
         "curl -O ahastack.dev/SKILL.md",
-        "npx skills add"
+        "npm install ahastack-skill",
+        "npx skills add",
+        "npx astro add aha-stack"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "أمر التثبيت: «npx skills add flaviocopes/ahastack.dev@aha-stack»"
     }

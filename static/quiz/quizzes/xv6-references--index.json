@@ -9,13 +9,13 @@
       "difficulty": 1,
       "prompt": "ما نوع محتوى هذه الصفحة؟",
       "options": [
-        "جدول مقارنة بين الأنظمة",
-        "فهرس أبجدي للمصطلحات",
         "قائمة مراجع ببليوغرافية",
+        "فهرس أبجدي للمصطلحات",
+        "جدول مقارنة بين الأنظمة",
         "شيفرة مصدرية كاملة"
       ],
       "answer": [
-        "2"
+        "0"
       ],
       "explanation": "صفحة المراجع تسرد الأعمال التي استند إليها الكتاب، مرتّبة أبجديًّا بحسب اسم المؤلف، مثل كتاب كيرنيغان عن لغة C وتقرير ليونز عن الطبعة السادسة من يونكس."
     },
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما المرجع المذكور لديكسترا؟",
       "options": [
-        "The Art of Multiprocessor Programming",
+        "Cooperating Sequential Processes",
         "A New Solution of Dijkstra",
         "Commentary on UNIX",
-        "Cooperating Sequential Processes"
+        "The Art of Multiprocessor Programming"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "يذكر المرجع إدسخر دايكسترا بكتابه Cooperating Sequential Processes سنة 1965، وهو عمل أساسي في التزامن."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما موضوع مرجع بوهم 2005؟",
       "options": [
-        "الخيوط لا تُنفّذ كمكتبة",
-        "التحقّق الشكلي من النواة",
+        "مقاطعات الأجهزة الطرفية",
         "إدارة الذاكرة الافتراضية",
-        "مقاطعات الأجهزة الطرفية"
+        "التحقّق الشكلي من النواة",
+        "الخيوط لا تُنفّذ كمكتبة"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "مرجع هانس-جوزيف بوهم سنة 2005 عنوانه Threads Cannot Be Implemented as a Library، وهو يناقش حدود تنفيذ الخيوط على مستوى المكتبة."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما المرجع المتعلّق بالتحقق الشكلي للنواة؟",
       "options": [
+        "PostgreSQL",
         "Redis",
         "SeL4",
-        "PostgreSQL",
         "Nginx"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "المرجع المتعلّق بالتحقق الشكلي هو ورقة SeL4: Formal Verification of an OS Kernel لكلاين وإلفينستون وهايزر وآخرين سنة 2009."
     }

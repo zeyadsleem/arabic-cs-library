@@ -9,9 +9,9 @@
       "difficulty": 1,
       "prompt": "بأي لغة بُني العميل والخادم؟",
       "options": [
-        "JavaScript دون أنواع",
-        "Python",
         "Flow",
+        "Python",
+        "JavaScript دون أنواع",
         "TypeScript"
       ],
       "answer": [
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الوضع الذي يُوصى بتمكينه؟",
       "options": [
+        "وضع التطوير",
         "الوضع الصارم",
         "الوضع السريع",
-        "وضع التصحيح",
-        "وضع التطوير"
+        "وضع التصحيح"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "صُمّم Better Auth ليعمل مع الوضع الصارم في TypeScript، ويُوصى بتمكين strict في ملف تكوين TypeScript، وإن لم يمكن فتمكين strictNullChecks."
     },
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الخاصية المستخدمة لاستنتاج الأنواع؟",
       "options": [
-        "typeof",
-        "$Infer",
         "$Types",
-        "infer"
+        "infer",
+        "typeof",
+        "$Infer"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "يقدّم كل من SDK العميل والخادم أنواعًا يمكن استنتاجها باستخدام الخاصية $Infer، ويمكن للإضافات توسيع الأنواع الأساسية مثل User وSession ثم استنتاجها بها."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "prompt": "ما أثر ضبط strictNullChecks على false؟",
       "options": [
-        "تشفير تعريفات الأنواع",
         "حذف الحقول الفارغة",
-        "مشكلات في استنتاج الأنواع",
-        "تسريع مترجم TypeScript"
+        "تسريع مترجم TypeScript",
+        "تشفير تعريفات الأنواع",
+        "مشكلات في استنتاج الأنواع"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "عندما يكون strict مساويًا لـtrue يُفعَّل strictNullChecks أيضًا، أما ضبطه صراحةً على false فقد يسبّب مشكلات في استنتاج الأنواع."
     }

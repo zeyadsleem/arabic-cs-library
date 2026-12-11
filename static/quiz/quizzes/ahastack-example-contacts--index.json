@@ -10,9 +10,9 @@
       "prompt": "أي كتاب يُنصح به عند بدء استخدام htmx؟",
       "options": [
         "كتاب Hypermedia Systems",
-        "كتاب Design Patterns",
         "كتاب Refactoring UI",
-        "كتاب The Pragmatic Programmer"
+        "كتاب The Pragmatic Programmer",
+        "كتاب Design Patterns"
       ],
       "answer": [
         "0"
@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "بأي حزمة بُني المستودع بدل حزمة الكتاب؟",
       "options": [
-        "Flask وhtmx كما في الكتاب",
         "Astro وhtmx وPocketBase",
         "React وNode مع MongoDB",
-        "Django وAlpine مع PostgreSQL"
+        "Django وAlpine مع PostgreSQL",
+        "Flask وhtmx كما في الكتاب"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "تبديل الحزمة: «أنشأت مستودعًا يتبع الكتاب باستخدام Astro و htmx بدلًا من ذلك، مع استخدام PocketBase كواجهة خلفية»"
     },
@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": "أي حقول تحوي مجموعة PocketBase؟",
       "options": [
+        "id وprice وquantity وtotal",
         "title وbody وtags وdate",
-        "name وrole وstatus وnotes",
         "first وlast وphone وemail",
-        "id وprice وquantity وtotal"
+        "name وrole وstatus وnotes"
       ],
       "answer": [
         "2"
@@ -57,13 +57,13 @@
       "difficulty": 3,
       "prompt": "أي إصدار من htmx يستخدمه المستودع؟",
       "options": [
-        "الإصدار الرابع نفسه",
-        "الإصدار الثاني فقط",
         "لا يستخدم htmx إطلاقًا",
-        "الإصدار الأول"
+        "الإصدار الرابع نفسه",
+        "الإصدار الأول",
+        "الإصدار الثاني فقط"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "إصدار أقدم: «لاحظ أن المستودع يستخدم htmx 1. والمفاهيم نفسها في htmx 4»"
     }
