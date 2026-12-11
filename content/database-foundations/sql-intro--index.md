@@ -24,7 +24,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_intro/
 
 انظر إلى أحد المقررات، مثل "Front-End Development":
 
-![ورقة ECTS لمقرر تطوير الواجهة الأمامية للعام الأكاديمي 2023-2024](https://df.webontwerp.ucll.be/images/database-foundations/sql-intro-0-ECTS_EN.webp)
+![ورقة ECTS لمقرر تطوير الواجهة الأمامية للعام الأكاديمي ‎2023-2024](https://df.webontwerp.ucll.be/images/database-foundations/sql-intro-0-ECTS_EN.webp)
 
 وما المعلومات التي تجدها هنا؟ من الواضح أننا نقتصر في هذا المثال التمهيدي على الأساسيات إلى حد بعيد.
 
