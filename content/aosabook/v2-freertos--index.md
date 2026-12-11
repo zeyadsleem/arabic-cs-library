@@ -115,7 +115,7 @@ priority get an equal share of the processor time. */
 listGET_OWNER_OF_NEXT_ENTRY( pxCurrentTCB, &( pxReadyTasksLists[ uxTopReadyPriority ] ) );
 ```
 
-قبل بدء حلقة while، تكون `uxTopReadyPriority` مضمونًا أن تكون أكبر من أولوية المهمة الجاهزة الأعلى أولويةً أو مساوية لها. وتبدأ حلقة `while()` عند مستوى الأولوية `uxTopReadyPriority` وتهبط عبر مصفوفة `pxReadyTasksLists[]` باحثة عن مستوى الأولوية الأعلى الذي توجد فيه مهام جاهزة. ثم تلتقط `listGET_OWNER_OF_NEXT_ENTRY()` المهمة الجاهزة التالية من قائمة الجاهزية الخاصة بمستوى تلك الأولوية.
+قبل بدء حلقة `while`، تكون `uxTopReadyPriority` مضمونًا أن تكون أكبر من أولوية المهمة الجاهزة الأعلى أولويةً أو مساوية لها. وتبدأ حلقة `while()` عند مستوى الأولوية `uxTopReadyPriority` وتهبط عبر مصفوفة `pxReadyTasksLists[]` باحثة عن مستوى الأولوية الأعلى الذي توجد فيه مهام جاهزة. ثم تلتقط `listGET_OWNER_OF_NEXT_ENTRY()` المهمة الجاهزة التالية من قائمة الجاهزية الخاصة بمستوى تلك الأولوية.
 
 أصبح `pxCurrentTCB` الآن يشير إلى المهمة الأعلى أولويةً، وعندما تعود `vTaskSwitchContext()` تبدأ الشيفرة المعتمدة على العتاد في تشغيل تلك المهمة.
 
