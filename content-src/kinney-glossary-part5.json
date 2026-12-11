@@ -1061,7 +1061,7 @@
     },
     {
       "en": "runtime",
-      "ar": "زمن تشغيل",
+      "ar": "وقت التشغيل",
       "firstPage": "testing--testing-the-dom",
       "firstSection": "testing"
     },
@@ -1307,7 +1307,7 @@
     },
     {
       "en": "truncation",
-      "ar": "اقتطاعه",
+      "ar": "البتر",
       "firstPage": "tailwind--truncation-and-wrapping",
       "firstSection": "tailwind"
     },

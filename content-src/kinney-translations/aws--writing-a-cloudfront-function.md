@@ -6,7 +6,7 @@ title: "Writing a CloudFront Function (كتابة دالة CloudFront)"
 
 إذا أردت نسخة AWS من سلوك وقت التشغيل أثناء قراءتك، فإن [دليل دوال CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) هو المرجع الرسمي.
 
-لقد واجهت نسخة من هذه المشكلة سابقًا. فعندما أعددت [التحكم في الوصول إلى الأصل](https://stevekinney.com/courses/aws/origin-access-control-for-s3)، كفّت حاويتك على S3 عن كونها نقطة نهاية موقع وأصبحت مخزن كائنات خاصًا. ولم تعد S3 تحوّل `/about/` إلى `/about/index.html` — بل تبحث فقط عن كائن مفتاحه `about/` وتُرجع خطأ 403 عندما لا تجده. أما [استجابات الأخطاء المخصّصة](https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing) التي أعددتها فتعالج حالة **SPA (تطبيق الصفحة الواحدة)** (كل مسار مفقود يقدّم `index.html`)، لكنها أداة فظّة. ودالة CloudFront تمنحك تحكمًا دقيقًا: أعد كتابة المسار قبل فحص **cache (ذاكرة التخزين المؤقت)**، حتى تطلب CloudFront الكائن الصحيح من S3 من الأساس.
+لقد واجهت نسخة من هذه المشكلة سابقًا. فعندما أعددت [التحكم في الوصول إلى الأصل](https://stevekinney.com/courses/aws/origin-access-control-for-s3)، كفّت حاويتك على S3 عن كونها نقطة نهاية موقع وأصبحت مخزن كائنات خاصًا. ولم تعد S3 تحوّل `/about/` إلى `/about/index.html` — بل تبحث فقط عن كائن مفتاحه `about/` وتُرجع خطأ 403 عندما لا تجده. أما [استجابات الأخطاء المخصّصة](https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing) التي أعددتها فتعالج حالة **SPA (تطبيق الصفحة الواحدة)** (كل مسار مفقود يقدّم `index.html`)، لكنها أداة فظّة. ودالة CloudFront تمنحك تحكمًا دقيقًا: أعد كتابة المسار قبل فحص **cache (ذاكرة مؤقتة)**، حتى تطلب CloudFront الكائن الصحيح من S3 من الأساس.
 
 في هذا الدرس ستكتب دالة CloudFront تفعل ذلك بالضبط، ثم تختبرها وتنشرها وتربطها بتوزيعك.
 

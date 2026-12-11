@@ -220,27 +220,27 @@
     },
     {
       "en": "cache",
-      "ar": "ذاكرة",
+      "ar": "ذاكرة مؤقتة",
       "firstPage": "aws--iam-policy-exercise"
     },
     {
       "en": "cache behavior",
-      "ar": "سلوك التخزين المؤقت",
+      "ar": "سلوك الذاكرة المؤقتة",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
       "en": "cache behaviors",
-      "ar": "سلوكات التخزين المؤقت",
+      "ar": "سلوكات الذاكرة المؤقتة",
       "firstPage": "aws--what-is-a-cdn"
     },
     {
       "en": "cache busting",
-      "ar": "إبطال التخزين المؤقت",
+      "ar": "كسر الذاكرة المؤقتة",
       "firstPage": "aws--uploading-and-organizing-files"
     },
     {
       "en": "cache control",
-      "ar": "التحكم في التخزين المؤقت",
+      "ar": "التحكم في الذاكرة المؤقتة",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -255,12 +255,12 @@
     },
     {
       "en": "cache policy",
-      "ar": "سياسة تخزين مؤقت",
+      "ar": "سياسة الذاكرة المؤقتة",
       "firstPage": "aws--creating-a-cloudfront-distribution"
     },
     {
       "en": "caching",
-      "ar": "تخزين مؤقت",
+      "ar": "التخزين المؤقت",
       "firstPage": "aws--rest-apis-vs-http-apis"
     },
     {

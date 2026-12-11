@@ -4,7 +4,7 @@ title: "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)"
 
 لديك حاوية S3 تحتوي ملفات موقعك الثابت. الآن تحتاج إلى وضع شبكة توصيل محتوى (CDN) أمامها. وهذا يعني إنشاء **distribution (توزيع)** في CloudFront — المورد الذي يحدّد كيف تقدّم CloudFront محتواك للمستخدمين حول العالم.
 
-إذا أردت مصطلحات AWS الدقيقة إلى جانب هذا الدرس، فإن [دليل مطوّر CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) و[مرجع إعدادات **cache behavior (سلوك التخزين المؤقت)**](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html) هما المصدران الرسميان.
+إذا أردت مصطلحات AWS الدقيقة إلى جانب هذا الدرس، فإن [دليل مطوّر CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) و[مرجع إعدادات **cache behavior (سلوك الذاكرة المؤقتة)**](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html) هما المصدران الرسميان.
 
 على Vercel، يحدث هذا تلقائيًا عندما تدفع إلى فرع Git. وعلى AWS، تضبطه صراحةً. والميزة: تتحكم في كل تفصيل. والعيب: هناك تفاصيل كثيرة.
 
@@ -158,7 +158,7 @@ title: "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)"
 }
 ```
 
-**origin** هو المكان الذي تجلب منه CloudFront المحتوى عندما لا يكون لديها **cache (نسخة مخزّنة مؤقتًا)**. ولموقع ثابت، هذا هو حاوية S3 لديك. وبضعة أمور تستحق الملاحظة:
+**origin** هو المكان الذي تجلب منه CloudFront المحتوى عندما لا يكون لديها **cache (ذاكرة مؤقتة)**. ولموقع ثابت، هذا هو حاوية S3 لديك. وبضعة أمور تستحق الملاحظة:
 
 - **`Id`**: تسمية لهذا الأصل. وتشير إليها في سلوكات التخزين المؤقت لتخبر CloudFront أي أصل يستخدم لأي مسارات. والاسم اعتباطي.
 - **`DomainName`**: اسم النطاق الإقليمي لحاوية S3. استخدم الصيغة `<bucket>.s3.<region>.amazonaws.com`، لا نقطة نهاية موقع S3. فـ CloudFront يتحدث إلى S3 عبر REST API، لا عبر نقطة نهاية الموقع. (هذه أزعجتني أول مرة أعددت فيها هذا — استخدمت نقطة نهاية الموقع وأمضيت وقتًا طويلًا في التصحيح.)
@@ -187,11 +187,11 @@ title: "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)"
 }
 ```
 
-هذا هو **cache behavior (السلوك)** الافتراضي — القواعد التي تنطبق على كل طلب لا يطابق نمط مسار أكثر تحديدًا. والحقول المهمة:
+هذا هو **cache behavior (سلوك الذاكرة المؤقتة)** الافتراضي — القواعد التي تنطبق على كل طلب لا يطابق نمط مسار أكثر تحديدًا. والحقول المهمة:
 
 - **`TargetOriginId`**: يجب أن يطابق `Id` لأحد أصولك.
 - **`ViewerProtocolPolicy`**: تعني `"redirect-to-https"` أن أي طلب HTTP يحصل على إعادة توجيه 301 إلى HTTPS. وهذا ما تريده لأي موقع إنتاجي.
-- **`CachePolicyId`**: بدلًا من تحديد مدة الصلاحية والقيم الممرّرة يدويًا، تشير إلى **cache policy (سياسة تخزين مؤقت)** مُدارة. والمعرّف `658327ea-f89d-4fab-a63d-7e88639e58f6` هو سياسة **CachingOptimized** في AWS، التي تضبط **default TTL (مدة صلاحية افتراضية)** قدرها 86,400 ثانية (24 ساعة)، وحدًّا أقصى 31,536,000 ثانية (365 يومًا)، وحدًّا أدنى ثانية واحدة.
+- **`CachePolicyId`**: بدلًا من تحديد مدة الصلاحية والقيم الممرّرة يدويًا، تشير إلى **cache policy (سياسة الذاكرة المؤقتة)** مُدارة. والمعرّف `658327ea-f89d-4fab-a63d-7e88639e58f6` هو سياسة **CachingOptimized** في AWS، التي تضبط **default TTL (مدة صلاحية افتراضية)** قدرها 86,400 ثانية (24 ساعة)، وحدًّا أقصى 31,536,000 ثانية (365 يومًا)، وحدًّا أدنى ثانية واحدة.
 - **`Compress`**: عندما تكون `true`، تضغط CloudFront الملفات تلقائيًا باستخدام gzip أو Brotli قبل إرسالها إلى المتصفح. وتفحص CloudFront ترويسة `Accept-Encoding` وتختار Brotli عندما يعلن المتصفح دعمه (وكل متصفح حديث يفعل)، وإلا فترجع إلى gzip. وتحصل Brotli على حمولات أصغر بنحو 15–20% من gzip في المحتوى النصي. تحسين أداء مجاني في الحالتين.
 
 ### ViewerCertificate

@@ -26,7 +26,7 @@ const ExpensiveComponent = React.memo(({ data, onUpdate }) => {
 
 ## The compiler era (مُصرّف React 19 يغيّر كل شيء)
 
-يحدّد مُصرّف React (المعروف سابقًا بـ React Forget) فرص **memoization (حفظ النتائج)** تلقائيًا ويطبّقها خلف الكواليس. فهو يحلّل **dependency graph (مخطط اعتماديات)** مكوّنك ويُدرج التحسينات المناسبة في **build time (وقت البناء)**.
+يحدّد مُصرّف React (المعروف سابقًا بـ React Forget) فرص **memoization (الحفظ في الذاكرة)** تلقائيًا ويطبّقها خلف الكواليس. فهو يحلّل **dependency graph (مخطط اعتماديات)** مكوّنك ويُدرج التحسينات المناسبة في **build time (وقت البناء)**.
 
 ```typescript
 // Before: You'd manually wrap this

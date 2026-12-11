@@ -61,7 +61,7 @@ flowchart LR
 - ****origin (أصل)**** يشير إلى bucket S3 لديك. وقد أعددت هذا في [إنشاء توزيع CloudFront](https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution).
 - **الـ origin access control** يقيّد الـ bucket بحيث لا يقرأ منها إلا CloudFront. وقد أعددته في [التحكم في الوصول إلى الأصل في S3](https://stevekinney.com/courses/aws/origin-access-control-for-s3).
 - ****certificate (شهادة)** CloudFront الافتراضية** توفّر HTTPS على نطاق `*.cloudfront.net` تلقائيًا.
-- ****cache behaviors (سلوكات التخزين المؤقت)**** و****custom error responses (استجابات الأخطاء المخصّصة)**** تتولّيان التخزين المؤقت وتوجيه SPA. وقد أعددتهما في [سلوكات التخزين المؤقت والإبطال](https://stevekinney.com/courses/aws/cache-behaviors-and-invalidations) و[صفحات الأخطاء المخصّصة وتوجيه SPA](https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing).
+- ****cache behaviors (سلوكات الذاكرة المؤقتة)**** و****custom error responses (استجابات الأخطاء المخصّصة)**** تتولّيان التخزين المؤقت وتوجيه SPA. وقد أعددتهما في [سلوكات التخزين المؤقت والإبطال](https://stevekinney.com/courses/aws/cache-behaviors-and-invalidations) و[صفحات الأخطاء المخصّصة وتوجيه SPA](https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing).
 
 بعد إنشاء الـ distribution، تحدّث سياسة bucket S3 لتسمح فقط للكيان الخدمي (service principal) الخاص بـ CloudFront، وتعيد تمكين حجب الوصول العام على الـ bucket. وعند هذه النقطة، تُرجع عناوين URL المباشرة لـ S3 الرمز 403.
 

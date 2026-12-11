@@ -378,7 +378,7 @@ function AsyncDataView({ query }: { query: string }) {
 
 لنستكشف أنماطًا تستفيد من التصيير التزامني لتجربة مستخدمٍ أفضل.
 
-### Time slicing (نمط تقطيع الوقت)
+### Time slicing (نمط تقسيم الوقت)
 
 ```typescript
 // Break large renders into chunks

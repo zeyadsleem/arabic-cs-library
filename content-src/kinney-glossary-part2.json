@@ -105,33 +105,33 @@
     },
     {
       "en": "cache",
-      "ar": "تخزين مؤقت",
+      "ar": "ذاكرة مؤقتة",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
       "en": "cache behavior",
-      "ar": "سلوك التخزين المؤقت",
+      "ar": "سلوك الذاكرة المؤقتة",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
       "en": "cache behaviors",
-      "ar": "سلوكيات ذاكرة التخزين المؤقت",
+      "ar": "سلوكات الذاكرة المؤقتة",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
       "en": "cache hit",
-      "ar": "إصابة في الـ cache",
+      "ar": "إصابة في الذاكرة المؤقتة",
       "firstPage": "aws--full-static-pipeline",
       "note": "page pairs it with الزيارات اللاحقة (later requests), not a second rendering of the term"
     },
     {
       "en": "cache key",
-      "ar": "مفتاح التخزين المؤقت",
+      "ar": "مفتاح الذاكرة المؤقتة",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
       "en": "cache policy",
-      "ar": "سياسة التخزين المؤقت",
+      "ar": "سياسة الذاكرة المؤقتة",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
