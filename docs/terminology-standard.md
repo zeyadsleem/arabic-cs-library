@@ -383,6 +383,8 @@ Two residuals are accepted on purpose, and neither is a bug to be tidied later:
 - **عامل also renders factor** (`factors (عوامل)` in sicp, `load factor (عامل الحِمل)` in hello-algo). Operator and factor rarely share a sentence, and العامل as operator is what the pages overwhelmingly use. Do not disambiguate this by moving operator back to معامل.
 - **مشغّل stays runner** (`test runner` is مشغّل الاختبارات). It is not the word for operator even though a few pages used it that way; converting those sites to العامل is right, converting العامل to مشغّل is not.
 
+**A settled term takes the plural this document names, and a plural no course uses is a variant, not a choice.** operator is العامل and its plural is العوامل. mooc's operator pass wrote العاملات in six files, sixteen sites: a sound feminine plural that appears in no other course, invented inside one file, which gave a reader a fourth form for a term the library had already settled. When this document names only the singular, take the plural from the pages that already use it, and if a pass needs a plural form this document does not name, name it here first. Broken and sound plurals are not interchangeable: -ات and -ون/-ين are folded by the collision gate precisely because they are the same name in another number, while a broken plural like العوامل is a different form and the gate will report it against العاملات as two names for one term, which is right.
+
 **Accepted residual: متزامن for concurrent, تزامني for synchronous.** The two
 differ by one letter and a reader can blur them at a glance. The alternative is
 rewriting a chapter that says متزامن thirty-six times, so the distinction is
@@ -632,3 +634,15 @@ And the sentence that defines evaluation, before and after:
 ## Scope and size
 
 2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.
+
+## The collision gate, and the pairs that are not collisions
+
+`scripts/check-term-variants.mjs` asks whether one English term keeps one Arabic name, and it already folds what is spelling rather than naming: diacritics, hamza forms, ى against ي, ة against ه, the article and its clitics, and the sound plurals -ات and -ون/-ين. Those folds are right and should stay.
+
+What it cannot judge is a legitimate second label, and in aosabook sixteen of nineteen reported pairs were legitimate: an acronym and its expansion (GC and garbage collection, VM and virtual machine), a spelling variant (backend and back end), a noun and its derivation (reentrancy and reentrant, serialization and serializing), a compound and its head (prototype and prototype pattern), and the same concept written twice (dead code elimination and dead code removal).
+
+**Ruling.** The glossary row gains an optional `aliases` field: an array of the other labels the course uses for that concept. The gate treats a pair listed there as one concept with two labels and does not report it. The alias lives with the term in the course's own glossary, not in a list inside the gate, because the gate is shared and the vocabulary is the course's. A row without `aliases` behaves exactly as today, so no course has to be edited to satisfy the checker. `note` stays free text for the human reader; `aliases` is the machine-readable half.
+
+Two of the classes are folded mechanically instead of aliased, because the gate can see them: an initialism of a term in the same run (GC and garbage collection), and a pair sharing a stem with a part-of-speech suffix (-tion, -ing, -ent, -al, -ance). What still needs `aliases` is the spelling variant, the compound and its head, and the two names for one thing.
+
+**The shared-skeleton case is a separate rule, because no edit can clear it.** عقد for contract and عُقَد for nodes are two different terms whose consonants are identical, and the gate strips diacritics before comparing, so it reports a pair the glossary itself carries as two rows. Rule: when the pair appears as two distinct glossary rows keyed by two different English terms, the gate reports a skeleton overlap and does not fail the run; when it appears under one English term, it is a collision and fails. A gate that no edit can satisfy teaches everyone to ignore its output, which costs more than the check is worth.
