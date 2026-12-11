@@ -3034,6 +3034,13 @@
       "note": "one site on either side; the row decides"
     },
     {
+      "en": "glass box black box testing",
+      "ar": "اختبار الصندوق الزجاجي/الصندوق الأسود",
+      "firstPage": "lecture-12--index",
+      "firstSection": "",
+      "note": "الصندوق الزجاجي is the course's name (13 sites); الصندوق الشفاف has 2"
+    },
+    {
       "en": "glass box testing",
       "ar": "اختبار الصندوق الزجاجي",
       "firstPage": "lecture-12--notes",
