@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/knapsack_problem",
+  "title": "0-1 Knapsack Problem (مشكلة الحقيبة 0-1)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem//state-definition",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تحدّده الحالة في مشكلة الحقيبة 0-1؟",
+      "options": [
+        "رقم العنصر وسعة الحقيبة",
+        "قيمة العنصر الحالي ووزنه الكلي",
+        "عدد العناصر المتبقية وقيمة الحقيبة",
+        "ترتيب العناصر في المصفوفة وفهرسها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الحالة عنصر وسعة: «ومن ذلك يمكننا اشتقاق تعريف الحالة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem//table-size",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يحتاج الحل إلى جدول ثنائي الأبعاد بحجم (n+1)×(cap+1)؟",
+      "options": [
+        "لأن كل عنصر يحتاج إلى صفّين متتاليين في الجدول",
+        "لأن المطلوب قيمة عند العنصر n والسعة",
+        "لأن السعة تتغيّر مع كل عملية وضع في الحقيبة",
+        "لأن الجدول يحفظ ترتيب العناصر بعد الاختيار"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "حجم الجدول من الحالة النهائية: «لذا نحتاج إلى جدول dpdpdp ثنائي الأبعاد بحجم»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem//two-decisions",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم قرارًا لكل عنصر في هذه المشكلة؟",
+      "options": [
+        "قرار واحد: وضعه إن كان وزنه مناسبًا",
+        "ثلاثة قرارات: وضعه أو تأجيله أو حذفه",
+        "قراران: وضعه في الحقيبة أو عدم وضعه",
+        "قرارات بعدد العناصر المتبقية في الحقيبة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قراران لكل عنصر: «حيث يوجد لكل عنصر قراران: عدم وضعه ووضعه»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem//capacity-change",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث لسعة الحقيبة عند وضع عنصر فيها؟",
+      "options": [
+        "تبقى السعة كما هي ويُحسب الوزن من جديد",
+        "تزداد السعة بمقدار قيمة العنصر المضافة",
+        "تُصفَّر السعة ليبدأ حساب جديد للعناصر",
+        "تنقص السعة بمقدار وزن ذلك العنصر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الوضع يستهلك سعة: «وإذا وُضع فيها تنقص سعة الحقيبة»"
+    }
+  ]
+}

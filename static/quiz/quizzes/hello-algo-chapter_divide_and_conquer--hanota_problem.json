@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_divide_and_conquer/hanota_problem",
+  "title": "Hanota Problem (مسألة أبراج هانوي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem//move-rules",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القاعدة التي تحكم أخذ الأقراص؟",
+      "options": [
+        "لا يؤخذ إلا القرص الأعلى من العمود",
+        "يؤخذ أي قرص من الأعمدة ثم يُوضع في أي موضع",
+        "يؤخذ القرص الأكبر أولًا ثم الأصغر بعده",
+        "يؤخذ قرصان في المرة الواحدة إذا تجاورا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "من القمة فقط: «لا يمكن أخذ قرص إلا من قمة أحد الأعمدة ووضعه فوق عمود آخر»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem//two-disks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوة الأولى في نقل قرصين من A إلى C؟",
+      "options": [
+        "نقل القرص الأكبر من A إلى C مباشرةً",
+        "نقل القرص الأصغر من A إلى B",
+        "نقل القرص الأصغر من A إلى C أولًا",
+        "نقل القرصين معًا إلى العمود B"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الأصغر إلى العمود المساعد: «أولاً، انقل القرص الأصغر من A إلى B»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem//subproblems-independent",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي يُظهره تفكيك f(3) إلى مسألتين فرعيتين ومسألة واحدة؟",
+      "options": [
+        "أن حجم المسألة يتضاعف في كل مستوى تفكيك",
+        "أن العمود المساعد يتغيّر في كل خطوة نقل",
+        "أن المسائل الفرعية مستقلة",
+        "أن عدد الأقراص يحدّد عدد الأعمدة اللازمة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الاستقلال والدمج: «وهذا يدل على أن المسائل الفرعية مستقلة ويمكن دمج حلولها»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem//different-decomposition",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يختلف تفكيك مسألة هانوي عن تفكيك ترتيب الدمج؟",
+      "options": [
+        "يفكّك المسألة إلى مسألة فرعية واحدة فقط",
+        "يعيد استخدام الحل نفسه لكل الأقراص دون تفكيك",
+        "يفكّك المسألة بحسب حجم القرص لا عددها",
+        "يتبنّى استراتيجية تفكيك مختلفة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تفكيك مختلف: «فنتبنّى استراتيجية تفكيك مختلفة»"
+    }
+  ]
+}

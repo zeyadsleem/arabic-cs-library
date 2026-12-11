@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_dynamic_programming/dp_problem_features",
+  "title": "Characteristics of Dynamic Programming Problems (خصائص مسائل البرمجة الديناميكية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features//vs-divide-conquer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق الرئيسي بين البرمجة الديناميكية والتقسيم والتغلب؟",
+      "options": [
+        "أن مسائلها الفرعية مترابطة لا مستقلة",
+        "أنها تعمل على مصفوفات بدل الأشجار",
+        "أنها تستخدم التكرار بدل التعاود دائمًا",
+        "أنها تحلّ مسائل الترتيب وحدها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الترابط هو الفرق: «لكن الفرق الرئيسي عن خوارزميات التقسيم والتغلب هو أن المسائل الفرعية في البرمجة الديناميكية مترابطة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features//other-properties",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخاصيتان الأخريان لمسائل البرمجة الديناميكية؟",
+      "options": [
+        "الاستقرار والتكيّف مع حجم البيانات",
+        "البنية المثلى وانعدام التأثير",
+        "التوزيع المنتظم والكفاءة العالية",
+        "التشذيب والتجربة في فضاء الحلول"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "خاصيتان معلنتان: «بل تتمتع أيضاً بخاصيتين رئيسيتين أخريين: البنية الفرعية المثلى وانعدام التأثير اللاحق»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features//backtracking-vs-dp",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تختلف البرمجة الديناميكية عن التتبّع الرجعي في المسائل؟",
+      "options": [
+        "الديناميكية تعدّد الحلول كلها والرجعي يحسّنها",
+        "الديناميكية تعمل على البيانات غير المرتّبة فقط",
+        "الديناميكية تعيد استخدام الحلول والرجعي يعدّد",
+        "الرجعي يستخدم جدول dp والديناميكية تستخدم شجرة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العدّ والتجربة في الرجعي: «تعدّد خوارزميات التتبّع الرجعي جميع الحلول الممكنة عبر التجربة والخطأ»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features//optimization",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لأي نوع من المسائل تُستخدم البرمجة الديناميكية عادةً؟",
+      "options": [
+        "مسائل التعداد التي تطلب كل الحلول",
+        "مسائل الترتيب التي تطلب تسلسلًا محدّدًا",
+        "مسائل البحث التي تطلب وجود عنصر",
+        "مسائل التحسين التي تطلب الأقل أو الأكثر"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التحسين هو المجال: «تُستخدم البرمجة الديناميكية عادةً لحل مسائل التحسين»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_computational_complexity/exercises",
+  "title": "Exercises (تمارين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/exercises//sum-iter-values",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في sum_iter بقيمة n = 4، ما قيم المتغيّر i في دورات الحلقة؟",
+      "options": [
+        "1 ثم 2 ثم 3 ثم 4",
+        "0 ثم 1 ثم 2 ثم 3 ثم 4",
+        "1 ثم 2 ثم 3 فقط",
+        "4 ثم 3 ثم 2 ثم 1"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "قيم الحلقة صريحة: «يأخذ متغير الحلقة i القيم 1, 2, 3, 4»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/exercises//recursion-space",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يكون التعقيد المكاني للنسخة التعاودية خطيًّا بينما التكرارية ثابتة؟",
+      "options": [
+        "لأن كل استدعاء تعاودي ينشئ مصفوفة مساعدة بالحجم نفسه",
+        "لأن الاستدعاءات الأسبق تنتظر النتيجة فتبقى على المكدّس",
+        "لأن الوسائط التعاودية تُحفظ في الكومة بدل مكدّس الاستدعاءات",
+        "لأن النسخة التكرارية تحفظ نتائج كل دورة في قائمة مترابطة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الانتظار يكدّس الاستدعاءات: «وفي النسخة التعاودية، يجب أن تنتظر الاستدعاءات الأسبق نتيجةً قبل أن تعود»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/exercises//in-place-reverse",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي طريقة لعكس المصفوفة تكون «في المكان»؟",
+      "options": [
+        "إنشاء مصفوفة جديدة بالطول نفسه ونسخ العناصر معكوسة",
+        "ترتيب المصفوفة تنازليًّا ثم قراءتها من آخرها",
+        "تبديل الطرفين بمؤشّرين ينزلقان نحو الوسط",
+        "حفظ نسخة من المصفوفة ثم الكتابة فوق الأصلية منها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "متغيّران فقط: «لا تستخدم هذه الطريقة سوى متغيري فهرس»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_computational_complexity/exercises//when-not-in-place",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى لا يُفضَّل العكس في المكان؟",
+      "options": [
+        "حين يكون طول المصفوفة عددًا فرديًّا من العناصر",
+        "حين تحتوي المصفوفة على قيم مكرّرة في مواضع متجاورة",
+        "حين تُقرأ المصفوفة من ملف قبل بدء العكس",
+        "حين يجب الحفاظ على مصفوفة الإدخال كما هي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "شرط التعديل المسموح: «لذا لا يُفضَّل إلا عندما يكون تعديل الإدخال مسموحاً»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_data_structure/classification_of_data_structure",
+  "title": "Classification of Data Structures (تصنيف بنى البيانات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_data_structure/classification_of_data_structure//logical-structure",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تكشفه البنية المنطقية؟",
+      "options": [
+        "العلاقات المنطقية بين عناصر البيانات",
+        "طريقة توزيع البيانات على خلايا الذاكرة",
+        "المساحة التي تحتلها كل بنية في الذاكرة",
+        "زمن الوصول إلى كل عنصر داخل البنية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "العلاقات المنطقية: «تكشف البنية المنطقية عن العلاقات المنطقية بين عناصر البيانات»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_data_structure/classification_of_data_structure//tree-one-to-many",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا تُصنَّف الأشجار بنية غير خطية؟",
+      "options": [
+        "لأن عناصرها تُخزَّن في فضاءات ذاكرة متناثرة دائمًا",
+        "لأن العلاقة بين عناصرها واحد إلى متعدد",
+        "لأنها تحتاج إلى مساحة أكبر من المصفوفات في الذاكرة",
+        "لأن الوصول إلى عناصرها لا يحتاج إلى اجتياز أي عقدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "واحد إلى متعدد: «البنى الشجرية: الأشجار، والأكوام، وجداول التجزئة، حيث تكون بين العناصر علاقة واحد-إلى-متعدد»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_data_structure/classification_of_data_structure//scattered-storage",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "متى يجب أن تُختار بنية قابلة للتخزين في فضاءات ذاكرة متناثرة؟",
+      "options": [
+        "حين يكون عدد العناصر أقل من مئة عنصر",
+        "حين يُقرأ البرنامج بياناته من ملف على القرص",
+        "حين لا تتوفّر كتل ذاكرة كبيرة متجاورة",
+        "حين تحتاج الخوارزمية إلى ترتيب عناصرها تصاعديًّا"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "غياب الكتل المتجاورة: «وإذا لم تتوفر كتل ذاكرة كبيرة متجاورة، فيجب أن تكون بنية البيانات المختارة قابلة للتخزين في فضاءات ذاكرة متناثرة»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_data_structure/classification_of_data_structure//shared-memory",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُعدّ موارد الذاكرة اعتبارًا مهمًّا في تصميم البنى؟",
+      "options": [
+        "لأن الذاكرة تُحرَّر تلقائيًّا بعد كل عملية إدراج",
+        "لأن حجم الذاكرة المتاحة ثابت لا يتغيّر بين البرامج",
+        "لأن كل بنية بيانات تحتاج إلى نسخة من البيانات في القرص",
+        "لأن الذاكرة مشتركة وتعذّر على غيرك استخدام ما شغلته"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المشاركة هي السبب: «الذاكرة مورد مشترك بين جميع البرامج»"
+    }
+  ]
+}

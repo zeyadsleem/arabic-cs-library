@@ -1,0 +1,71 @@
+{
+  "id": "hello-algo/chapter_searching/binary_search_insertion",
+  "title": "Binary Search Insertion Point (نقطة الإدراج في البحث الثنائي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_insertion//insert-left-of-equals",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يُدرج الهدف إذا كانت المصفوفة تحتوي عناصر مساوية له؟",
+      "options": [
+        "على يسار العناصر المتساوية معه",
+        "على يمين العناصر المتساوية معه",
+        "في نهاية المصفوفة بعد آخر عنصر",
+        "في منتصف العناصر المتساوية تمامًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الإدراج يسارًا: «تتطلب المسألة إدراج target على يسار العناصر المتساوية»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_insertion//duplicates-limit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا يستطيعه البحث الثنائي العادي مع العناصر المكرّرة؟",
+      "options": [
+        "لا يستطيع العثور على أي منها في المصفوفة",
+        "لا يعيد إلا فهرسًا واحدًا منها لا عددها",
+        "لا يعمل إلا إذا كانت العناصر المكرّرة متجاورة",
+        "يعيد فهرس آخر تكرار دائمًا بدل أي فهرس"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "فهرس واحد فقط: «لا يستطيع البحث الثنائي العادي إلا إعادة فهرس واحد من target»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_insertion//insertion-when-present",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "حين يكون الهدف موجودًا في المصفوفة، ما فهرس نقطة الإدراج؟",
+      "options": [
+        "فهرس الهدف زائد واحد لأن الإدراج يزيحه",
+        "فهرس أول عنصر في المصفوفة دائمًا",
+        "فهرس الهدف نفسه",
+        "فهرس منتصف المجال بعد انتهاء البحث"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يحلّ موضعه: «يكون فهرس نقطة الإدراج هو فهرس ذلك target»"
+    },
+    {
+      "id": "/book/hello-algo/chapter_searching/binary_search_insertion//insertion-when-absent",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "حين لا يكون الهدف موجودًا، أي مؤشر يعطي نقطة الإدراج؟",
+      "options": [
+        "المؤشر j لأنه يقف عند آخر عنصر أصغر منه",
+        "فهرس المنتصف m من الجولة الأخيرة في البحث",
+        "مؤشر بداية المجال قبل أن يبدأ البحث",
+        "المؤشر i عند أول عنصر أكبر من الهدف"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الموضع هو i: «ومن ثمّ، عندما لا تحتوي المصفوفة على target، يكون فهرس الإدراج»"
+    }
+  ]
+}
