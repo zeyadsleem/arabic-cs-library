@@ -1,6 +1,6 @@
 {
   "id": "crafting-interpreters/a-bytecode-virtual-machine/index",
-  "title": "آلة افتراضية لشيفرة البايت",
+  "title": "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)",
   "version": 1,
   "questions": [
     {

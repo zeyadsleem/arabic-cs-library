@@ -1,6 +1,6 @@
 {
   "id": "crafting-interpreters/garbage-collection/index",
-  "title": "جمع النفايات",
+  "title": "Garbage Collection (جمع النفايات)",
   "version": 1,
   "questions": [
     {
