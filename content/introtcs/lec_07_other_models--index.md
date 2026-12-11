@@ -54,7 +54,7 @@ source: https://introtcs.org/
 انظر [turingcompletefig](#turingcompletefig){.ref} لمحة عامة عن نتائج هذا الفصل.
 :::
 
-![/images/introtcs/lec_07_other_models-1.webp](/images/introtcs/original-turingcomplete.webp){#turingcompletefig}
+![نماذج مكافئة لآلة تورينغ في القدرة الحسابية، تحسب الصف نفسه من الدوال اللانهائية، بخلاف الدوائر البولية التي تحسب دوال منتهية فقط](/images/introtcs/original-turingcomplete.webp){#turingcompletefig}
 
 ## RAM machines and NAND-RAM (آلات RAM وNAND-RAM)
 
@@ -74,7 +74,7 @@ source: https://introtcs.org/
 بالإضافة إلى مصفوفة الذاكرة، تحتوي آلة RAM أيضًا على عدد ثابت من _السجلات_ (registers) $r_0,\ldots,r_{k-1}$، يمكن لكل منها أن يحتوي كلمة واحدة أيضًا.
 
 
-![/images/introtcs/lec_07_other_models-2.webp](/images/introtcs/original-rammachine.webp){#rammachinefig  .margin }
+![آلة RAM: عدد منتهٍ من السجلات المحلية يحمل كل منها عددًا صحيحًا، ومصفوفة ذاكرة غير محدودة، وتستطيع إجراء عمليات حسابية وتحميل محتوى الذاكرة عند عنوان في سجل](/images/introtcs/original-rammachine.webp){#rammachinefig  .margin }
 
 
 تشمل العمليات التي تستطيع آلة RAM تنفيذها:
@@ -85,7 +85,7 @@ source: https://introtcs.org/
 
 * __مسار التنفيذ:__ كما في حالة آلات تورينج، يمكن أن يعتمد اختيار أمر التعليمات التالي على حالة آلة RAM، وهي محدَّدة بمحتوى سجلها.
 
-![/images/introtcs/lec_07_other_models-3.webp](/images/introtcs/original-ramvsturing.webp){#ramvsturingfig .margin}
+![مقارنة بين آلة RAM وآلة تورينغ: الأولى تخزّن أعدادًا في سجلات وتقرأ وتكتب في أي موضع تشير إليه، والثانية تصل إلى موضع الرأس وحده ويتحرّك خطوة واحدة في كل مرة](/images/introtcs/original-ramvsturing.webp){#ramvsturingfig .margin}
 
 
 لن نقدّم تعريفًا رسميًا لآلات RAM، وإن كان قسم ملاحظات المراجع ([othermodelsbibnotes](#othermodelsbibnotes){.ref}) يحتوي على مصادر لمثل هذه التعريفات.
@@ -277,7 +277,7 @@ stackpointer -= one
 ## Turing equivalence (discussion) (تكافؤ تورينج (مناقشة))
 
 
-![/images/introtcs/lec_07_other_models-4.webp](/images/introtcs/original-FortranProg.webp){#fortranfig .margin  }
+![بطاقة مثقّبة تقابل عبارة بلغة فورتران](/images/introtcs/original-FortranProg.webp){#fortranfig .margin  }
 
 
 
@@ -307,7 +307,7 @@ stackpointer -= one
 استخدامنا لآلات تورينج / NAND-TM وآلات RAM / NAND-RAM مشابه جدًا للطريقة التي يستخدم بها الناس في الممارسة لغات البرمجة عالية ومنخفضة المستوى.
 عندما يريد أحدهم إنتاج جهاز ينفّذ البرامج، يكون من الأنسب فعل ذلك بلغة برمجة بسيطة جدًا و"منخفضة المستوى". وعندما يريد أحدهم وصف خوارزمية، يكون من الأنسب استخدام أعلى صيغة رسمية ممكنة.
 
-![/images/introtcs/lec_07_other_models-5.webp](/images/introtcs/original-have_your_cake_and_eat_it_too-img-intro.webp){#cakefig .margin  }
+![مخطّط يبيّن الفائدة من وجود لغتين متكافئتين: NAND-TM لإثبات ما لا تستطيع البرامج فعله، وNAND-RAM أو لغة عالية المستوى لإثبات ما تستطيع فعله](/images/introtcs/original-have_your_cake_and_eat_it_too-img-intro.webp){#cakefig .margin  }
 
 ::: { .bigidea #eatandhavecake }
 باستخدام نتائج التكافؤ مثل التكافؤ بين آلات تورينج وآلات RAM، يمكننا أن «نأكل الكعكة ونحتفظ بها أيضًا».
@@ -349,7 +349,7 @@ Return "disconnected"
 وأخيرًا، إذا أردنا وصف التنفيذ بدقّة، لقَدّمنا الشيفرة الكاملة للبرنامج (أو تمثيلًا دقيقًا آخر تمامًا، مثلًا على شكل قائمة من الثنائيات (tuples)).
 ونسمّي هذا وصفًا _رسميًا_ أو _منخفض المستوى_.
 
-![/images/introtcs/lec_07_other_models-6.webp](/images/introtcs/original-levelsofdescription.webp){#levelsdescfig   }
+![مستويات وصف الخوارزمية: بالفكرة في كلمات، ثم بشبه الشيفرة، ثم بالتفاصيل الكاملة للتمثيل والتنفيذ](/images/introtcs/original-levelsofdescription.webp){#levelsdescfig   }
 
 
 رغم أننا بدأنا بوصف برامج NAND-CIRC وNAND-TM وNAND-RAM على المستوى الرسمي الكامل، فإننا مع تقدّمنا في هذا الكتاب سننتقل إلى التنفيذ والوصف عالي المستوى.
@@ -433,7 +433,7 @@ _النموذج الحوسبي_ هو دالة $\mathcal{M}:\{0,1\}^* \rightarrow
 
 
 
-![/images/introtcs/lec_07_other_models-8.webp](/images/introtcs/original-onetwodimensionalca.webp){#onetwodimcellularautomatafig}
+![مخطّط لمحرّك خلوي ثنائي الأبعاد: لكل خلية موضع ورمز من أبجدية منتهية، وتتحدّث حالتها في كل خطوة تبعًا لحالتها وحالات جيرانها](/images/introtcs/original-onetwodimensionalca.webp){#onetwodimcellularautomatafig}
 
 نظرًا لأن خلايا لعبة الحياة مرتَّبة في شبكة ثنائية البعد لا نهائية، فإنها مثال على _آلية خلوية ثنائية البعد_.
 ويمكننا أيضًا أن ندرس الحالة الأبسط هي حالة من _آلية خلوية أحادية البعد_، حيث تُرتَّب الخلايا في خط لا نهائي، انظر [onetwodimcellularautomatafig](#onetwodimcellularautomatafig){.ref}.
@@ -876,9 +876,9 @@ $$
 
 
 
-![/images/introtcs/lec_07_other_models-12.webp](/images/introtcs/original-lambdalist.webp){#lambdalistfig   }
+![بناء قائمة في حساب لامبدا من الذيل إلى الرأس: زوج من العنصر الأخير وNIL، ثم زوج يضمّ العنصر الذي قبله، حتى تُبنى القائمة كاملة](/images/introtcs/original-lambdalist.webp){#lambdalistfig   }
 
-![/images/introtcs/lec_07_other_models-13.webp](/images/introtcs/original-reducemapfilter.webp){#reduceetalfig   }
+![رسم يوضّح عمليات MAP وFILTER وREDUCE على قائمة](/images/introtcs/original-reducemapfilter.webp){#reduceetalfig   }
 
 ### Computing a function in the enhanced λ calculus (حساب دالة في حساب لامدا المعزّز)
 
