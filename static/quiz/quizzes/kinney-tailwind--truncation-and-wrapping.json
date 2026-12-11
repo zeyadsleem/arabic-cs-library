@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«ويوفّر Tailwind **utilities (أصنافًا مساعدة)** للتحكّم في **wrapping (التفاف النص»"
+      "explanation": "«سلوك النص داخل الحاويات أمر أساسي للواجهات المهيكلة جيدًا. ويوفّر Tailwind **utilities (أدوات)** للتحكّم في **wrapping (التفاف النص)** و**truncation (البتر)**.»"
     },
     {
       "id": "tw-wrap",
