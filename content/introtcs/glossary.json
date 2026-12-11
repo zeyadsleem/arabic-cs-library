@@ -161,7 +161,7 @@
     },
     {
       "en": "automata",
-      "ar": "المصفوفات الآلية",
+      "ar": "الأوتوماتا",
       "firstPage": "lec_08_uncomputability--index",
       "firstSection": "Halting and Rice's Theorem for other Turing-complete models"
     },

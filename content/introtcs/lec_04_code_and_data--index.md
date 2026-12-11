@@ -44,7 +44,7 @@ source: https://introtcs.org/
 العلاقة بين الشيفرة والبيانات تتجاوز حدود أجهزة الحاسوب الإلكترونية.
 فمثلاً يمكن التفكير في الـ DNA بوصفه برنامجاً وبيانات معاً (بعبارات شرودينغر، الذي كتب قبل اكتشاف بنية الـ DNA كتاباً ألهم واتسون وكريك، فإن الـ DNA هو في آنٍ واحد "مخطّط المهندس وحرفة البنّاء").
 
-![/images/introtcs/lec_04_code_and_data-1.webp](/images/introtcs/original-exploits_of_a_mom.webp){#XKCDmomexploitsfig .margin  }
+![كما يصوّر هذا الرسم الكاريكاتوري من xkcd، فإن كثيرًا من الاستغلالات، ومنها فيض المخزن المؤقت وحقن SQL وغيرهما، تستغل الحدّ الضبابي بين «البرامج النشطة» و«السلاسل النصية الساكنة».](/images/introtcs/original-exploits_of_a_mom.webp){#XKCDmomexploitsfig .margin  }
 
 
 
@@ -64,14 +64,14 @@ source: https://introtcs.org/
 :::
 
 
-![/images/introtcs/lec_04_code_and_data-2.webp](/images/introtcs/original-codedataoverview.webp){#codedataoverviewfig  }
+![نظرة عامة على نتائج هذا الفصل. نستعمل تمثيل البرامج/الدوائر بوصفها سلاسل نصية لاستنتاج نتيجتين رئيستين. أولًا نُبيّن وجود برنامج/دائرة شاملة، بل (بمزيد من العمل) وجود برنامج/دائرة كهذا حجمه لا يزيد على كثير حدود في حجم البرنامج/الدائرة التي يقيّمها. ثم نستعمل التمثيل بالسلسلة النصية في _عدّ_ عدد البرامج/الدوائر ذات حجم معطى، ونستعين بذلك لإثبات أن _بعض_ الدوال تحتاج عددًا _أسّيًا_ من الأسطر/البوابات لحسابها.](/images/introtcs/original-codedataoverview.webp){#codedataoverviewfig  }
 
 
 
 ## Representing programs as strings {#representprogramsec } (تمثيل البرامج كسلاسل) {#representprogramsec }
 
 
-![/images/introtcs/lec_04_code_and_data-3.webp](/images/introtcs/original-tapemarkI.webp){#markonerep .margin  }
+![في حاسوب Harvard Mark I، كان البرنامج يمثَّل بقائمة من ثلاثيات الأعداد، ثم تُرمَّز بثقب فتحات في بطاقة تحكّم.](/images/introtcs/original-tapemarkI.webp){#markonerep .margin  }
 
 يمكننا تمثيل البرامج أو الدوائر كسلاسل بطرق لا حصر لها.
 فمثلاً، بما أن الدوائر المنطقية رسومٌ موجّهة مُعطّلة الحلقات (directed acyclic graphs)، يمكننا استعمال تمثيل _مصفوفة التجاور_ (_adjacency matrix_) أو _قائمة التجاور_ (_adjacency list_) لها.
@@ -377,7 +377,7 @@ __ما يجب استخلاصه.__ التفاصيل الدقيقة لتعريف $
 
 
 
-![/images/introtcs/lec_04_code_and_data-4.webp](/images/introtcs/original-universalcircuit.webp){#universalcircfig .margin  }
+![_الدائرة الكونية_ $U$ دائرة تأخذ مدخلًا هو وصف دائرة (أصغر) اعتباطية $P$ بوصفه سلسلة نصية ثنائية، ومدخلًا آخر هو $x$، وتُخرج السلسلة النصية $P(x)$، أي تقييم $P$ على $x$. ويمكننا أيضًا أن نتصوّر $U$ برنامجًا مستقيمًا يأخذ مدخلًا هو شيفرة برنامج مستقيم $P$ ومدخلًا $x$، ويُخرج $P(x)$.](/images/introtcs/original-universalcircuit.webp){#universalcircfig .margin  }
 
 
 
@@ -727,7 +727,7 @@ def UPDATE_ell(V,i,b):
 
 
 
-![/images/introtcs/lec_04_code_and_data-6.webp](/images/introtcs/original-finitecomprecap.webp){#finiterecapfig }
+![تُحدَّد مهمة حسابية منتهية بدالة $f:\{0,1\}^n \rightarrow \{0,1\}^m$. ويمكننا نمذجة عملية حسابية بدوائر منطقية (من مجموعات بوابات مختلفة) أو ببرنامج مستقيم. وكل دالة يمكن حسابها ببرامج كثيرة. ونقول إن $f \in SIZE_{n,m}(s)$ إذا وُجدت دائرة NAND من $s$ بوابة على الأكثر (أو، على التكافؤ، برنامج NAND-CIRC من $s$ سطرًا على الأكثر) يحسب $f$. وكل دالة $f:\{0,1\}^n \rightarrow \{0,1\}^m$ يمكن حسابها بدائرة من $O(m \cdot 2^n/n)$ بوابة. وكثير من الدوال، مثل الضرب والجمع وحل المعادلات الخطية وحساب أقصر مسار في رسم بياني وغيرها، يمكن حسابها بدوائر عدد بواباتها أقل بكثير. وعلى وجه الخصوص، توجد دائرة حجمها $O(s^2 \log s)$ تحسب التقابل $C,x \mapsto C(x)$ حيث $C$ سلسلة نصية تصف دائرة من $s$ بوابة. غير أن حجة العد تُظهر أن ثمة بالفعل دوال $f:\{0,1\}^n \rightarrow \{0,1\}^m$ تحتاج $\Omega(m \cdot 2^n /n)$ بوابة لحسابها.](/images/introtcs/original-finitecomprecap.webp){#finiterecapfig }
 
 
 ## Recap of Part I: Finite Computation (خلاصة الجزء الأول: الحوسبة المنتهية)

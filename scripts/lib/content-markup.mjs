@@ -132,9 +132,16 @@ export function installSourceAttributes(markdown) {
     const ids = label ? [label[1]] : (attributes[1].match(/#([\w:.-]+)/g) ?? []).map((id) => id.slice(1));
     if (!silent && attributes && /\.(?:ref|eqref)\b/.test(attributes[1]) && state.tokens[state.tokens.length - 1]?.type === 'link_close') {
       const opening = state.tokens.findLastIndex((token) => token.type === 'link_open');
-      const reference = state.tokens.slice(opening + 1, -1).filter((token) => token.type === 'text').map((token) => token.content).join('');
+      const written = state.tokens.slice(opening + 1, -1).filter((token) => token.type === 'text').map((token) => token.content).join('');
+      // The source writes some references as `[#label]()`: the hash belongs to
+      // the anchor, not to the words, and the empty destination left the reader
+      // with a link that went nowhere. Take the label out of the text and give
+      // the link a fragment to fall back on when no page holds that anchor.
+      const reference = written.trim().replace(/^#/, '');
       if (opening >= 0 && /^[\w:.-]+$/.test(reference)) {
-        state.tokens[opening].attrSet('data-source-reference', reference);
+        const link = state.tokens[opening];
+        link.attrSet('data-source-reference', reference);
+        if (!link.attrGet('href')) link.attrSet('href', `#${reference}`);
       }
     }
     if (!silent) {
@@ -219,6 +226,15 @@ export function decodeHtmlEntities(text) {
     .replace(/&#(?:39|x27);/gi, "'")
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&');
+}
+
+/** A `{#label}` in a title names the anchor the source gives the heading; it is
+ * not part of what the title says, and a title carrying it printed the marker
+ * in the reader's header, the sidebar and the browser tab.
+ * @param {string} text @returns {string}
+ */
+export function stripTitleAnchors(text) {
+  return text.replace(/\s*\{\s*#[\w:.-]+\s*\}/g, '').replace(/[ \t]{2,}/g, ' ').trim();
 }
 
 /** @param {string} html @returns {string} */
