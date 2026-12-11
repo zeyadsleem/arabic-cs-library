@@ -24,8 +24,8 @@
     {
       "en": "channels of channels",
       "ar": "قنوات القنوات",
-      "firstPage": "data--index",
-      "firstSection": "Allocation with make"
+      "firstPage": "concurrency--index",
+      "firstSection": "Channels of channels"
     },
     {
       "en": "constants",
@@ -120,14 +120,14 @@
     {
       "en": "parallelization",
       "ar": "توازي",
-      "firstPage": "control-structures--index",
-      "firstSection": "for"
+      "firstPage": "concurrency--index",
+      "firstSection": "Parallelization"
     },
     {
       "en": "pointers vs. values",
       "ar": "مؤشرات مقابل قيم",
-      "firstPage": "data--index",
-      "firstSection": "Printing"
+      "firstPage": "methods--index",
+      "firstSection": "Pointers vs. Values"
     },
     {
       "en": "printing",
@@ -157,7 +157,7 @@
       "en": "type switch",
       "ar": "مبدِّل الأنواع",
       "firstPage": "control-structures--index",
-      "firstSection": "Type switch"
+      "firstSection": "if"
     },
     {
       "en": "unused imports and variables",
