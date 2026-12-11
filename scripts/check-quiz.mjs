@@ -15,7 +15,9 @@
 //
 // Warnings, because the older courses differ:
 //   - quiz title that is not the page's own rendered title
-//   - every question in a file sharing the same answer position
+//   - every question in a file sharing the same answer position, in files of five or
+//     more questions: in a shorter file the pattern is ordinary chance (25% at two
+//     questions, 6.25% at three, 1.56% at four)
 //   - a correct option that is the longest of its four
 
 import fs from 'node:fs';
@@ -142,7 +144,17 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
     }
   });
 
-  if (positions.length === questions.length && questions.length > 1 && new Set(positions).size === 1) {
+  // A shared position is expected by chance in a short file: with k questions the
+  // chance that all k land on the same one of four positions is 4^(1-k), which is 25%
+  // at k=2, 6.25% at k=3 and 1.56% at k=4 — about 26 files per run across the 1,656
+  // four-question pages. Warn only where the pattern is improbable by chance, k >= 5
+  // (0.39%).
+  const SHARED_POSITION_MIN_QUESTIONS = 5;
+  if (
+    positions.length === questions.length &&
+    questions.length >= SHARED_POSITION_MIN_QUESTIONS &&
+    new Set(positions).size === 1
+  ) {
     warnings.push(`${key}: every answer sits at position ${positions[0]}`);
   }
   checked.set(book, (checked.get(book) ?? 0) + questions.length);
