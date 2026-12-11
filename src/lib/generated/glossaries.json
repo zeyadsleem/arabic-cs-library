@@ -34281,6 +34281,13 @@
         "firstSection": "19.2.5"
       },
       {
+        "en": "debugger",
+        "ar": "المنقّح",
+        "firstPage": "ch20--index",
+        "firstSection": "20",
+        "note": "the instrument, not the activity: debugging is تصحيح الأخطاء, and the ten تنقيح sites left in this course are type refinement, not debugging"
+      },
+      {
         "en": "debugging",
         "ar": "تصحيح الأخطاء",
         "firstPage": "ch20--index",
