@@ -14536,7 +14536,8 @@
         "en": "big theta",
         "ar": "ثيتا كبير",
         "firstPage": "lecture-22--transcript",
-        "firstSection": "lecture 22 · transcript"
+        "firstSection": "lecture 22 · transcript",
+        "note": "also written big-Theta"
       },
       {
         "en": "big-Oh",
@@ -14549,12 +14550,6 @@
         "ar": "ترميز O الكبير",
         "firstPage": "lecture-22--index",
         "firstSection": "lecture 22 · overview"
-      },
-      {
-        "en": "big-Theta",
-        "ar": "ثيتا كبير",
-        "firstPage": "lecture-23--exercises",
-        "firstSection": "lecture 23 · exercises"
       },
       {
         "en": "big-Theta notation",
@@ -14821,13 +14816,8 @@
         "en": "built-in",
         "ar": "دالة مدمجة",
         "firstPage": "lecture-22--notes",
-        "firstSection": "lecture 22 · notes"
-      },
-      {
-        "en": "built-in function",
-        "ar": "دالة مدمجة",
-        "firstPage": "lecture-15--transcript",
-        "firstSection": "lecture 15 · transcript"
+        "firstSection": "lecture 22 · notes",
+        "note": "also written built-in function"
       },
       {
         "en": "Built-in functions",
@@ -15464,12 +15454,6 @@
         "ar": "صنف نقطة إحداثية",
         "firstPage": "lecture-18--transcript",
         "firstSection": "lecture 18 · transcript"
-      },
-      {
-        "en": "coordinates",
-        "ar": "إحداثيات",
-        "firstPage": "lecture-25--transcript",
-        "firstSection": "lecture 25 · transcript"
       },
       {
         "en": "copies",
@@ -16773,13 +16757,7 @@
         "ar": "تخمين وتحقّق",
         "firstPage": "lecture-04--index",
         "firstSection": "lecture 4 · overview",
-        "note": "pages wrote «التحقق والتخمين»، «خمن ثم افحص»; replaced with this row's rendering"
-      },
-      {
-        "en": "guess-and-check",
-        "ar": "تخمين وتحقّق",
-        "firstPage": "recitations--rec3",
-        "firstSection": "recitation 3"
+        "note": "pages wrote «التحقق والتخمين»، «خمن ثم افحص»; replaced with this row's rendering. also written guess-and-check on one page"
       },
       {
         "en": "guesses",
@@ -17075,19 +17053,14 @@
         "en": "import",
         "ar": "استيراد",
         "firstPage": "lecture-21--notes",
-        "firstSection": "lecture 21 · notes"
+        "firstSection": "lecture 21 · notes",
+        "note": "also written importing"
       },
       {
         "en": "import statement",
         "ar": "عبارة استيراد",
         "firstPage": "lecture-25--transcript",
         "firstSection": "lecture 25 · transcript"
-      },
-      {
-        "en": "importing",
-        "ar": "استيراد",
-        "firstPage": "lecture-22--notes",
-        "firstSection": "lecture 22 · notes"
       },
       {
         "en": "In a new window",
@@ -17839,23 +17812,11 @@
         "firstSection": "lecture 24 · slide 26"
       },
       {
-        "en": "Log linear",
-        "ar": "خطي لوغاريتمي",
-        "firstPage": "lecture-24--notes",
-        "firstSection": "lecture 24 · notes"
-      },
-      {
-        "en": "log scale",
-        "ar": "مقياس لوغاريتمي",
-        "firstPage": "lecture-25--notes",
-        "firstSection": "lecture 25 · slide 48"
-      },
-      {
         "en": "log-linear",
         "ar": "خطّي لوغاريتمي",
         "firstPage": "lecture-23--notes",
         "firstSection": "lecture 23 · slide 5",
-        "note": "pages wrote «زمن تشغيل خطي لوغاريتمي»; replaced with this row's rendering"
+        "note": "pages wrote «زمن تشغيل خطي لوغاريتمي»; replaced with this row's rendering. also written Log linear"
       },
       {
         "en": "logarithmic",
@@ -17874,7 +17835,8 @@
         "en": "logarithmic scale",
         "ar": "مقياس لوغاريتمي",
         "firstPage": "lecture-25--transcript",
-        "firstSection": "lecture 25 · transcript"
+        "firstSection": "lecture 25 · transcript",
+        "note": "also written log scale"
       },
       {
         "en": "logic",
@@ -18256,16 +18218,11 @@
         "firstSection": "lecture 21 · transcript"
       },
       {
-        "en": "modularize programs",
-        "ar": "تقسيم برامج إلى وحدات",
-        "firstPage": "lecture-12--notes",
-        "firstSection": "lecture 12 · notes"
-      },
-      {
         "en": "modularizing",
         "ar": "تقسيم برامج إلى وحدات",
         "firstPage": "lecture-12--transcript",
-        "firstSection": "lecture 12 · transcript"
+        "firstSection": "lecture 12 · transcript",
+        "note": "also written modularize programs"
       },
       {
         "en": "module",
@@ -18980,7 +18937,8 @@
         "en": "problem sets",
         "ar": "مجموعات مسائل",
         "firstPage": "course--index",
-        "firstSection": "course index"
+        "firstSection": "course index",
+        "note": "also written psets"
       },
       {
         "en": "problem solving",
@@ -19073,12 +19031,6 @@
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem set 4",
         "note": "this book's own vocabulary; no ordinary Arabic equivalent"
-      },
-      {
-        "en": "psets",
-        "ar": "مجموعات مسائل",
-        "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
       },
       {
         "en": "pseudocode",
@@ -19781,13 +19733,8 @@
         "en": "simple operations",
         "ar": "عمليات بسيطة",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
-      },
-      {
-        "en": "simple operators",
-        "ar": "عمليات بسيطة",
-        "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "also written simple operators"
       },
       {
         "en": "simple programs",
@@ -19802,16 +19749,11 @@
         "firstSection": "lecture 01 · notes"
       },
       {
-        "en": "simulate",
-        "ar": "محاكاة",
-        "firstPage": "lecture-17--transcript",
-        "firstSection": "lecture 17 · transcript"
-      },
-      {
         "en": "simulation",
         "ar": "محاكاة",
         "firstPage": "lecture-26--index",
-        "firstSection": "lecture 26 · overview"
+        "firstSection": "lecture 26 · overview",
+        "note": "also written simulate"
       },
       {
         "en": "sine",
@@ -19911,16 +19853,11 @@
         "firstSection": "problem-sets index"
       },
       {
-        "en": "sort",
-        "ar": "ترتيب",
-        "firstPage": "lecture-24--index",
-        "firstSection": "lecture 24 · overview"
-      },
-      {
         "en": "sorting",
         "ar": "ترتيب",
         "firstPage": "lecture-24--index",
-        "firstSection": "lecture 24 · overview"
+        "firstSection": "lecture 24 · overview",
+        "note": "sort and ordering also appear; sorting is kept as the name"
       },
       {
         "en": "sorting algorithms",
@@ -20052,7 +19989,8 @@
         "en": "state of computation",
         "ar": "حالة حساب",
         "firstPage": "lecture-13--notes",
-        "firstSection": "lecture 13 · notes"
+        "firstSection": "lecture 13 · notes",
+        "note": "also written state of the computation"
       },
       {
         "en": "state of the computation",
@@ -20732,16 +20670,11 @@
         "firstSection": "lecture 1 · slide 40"
       },
       {
-        "en": "Value Error",
-        "ar": "خطأ قيمة",
-        "firstPage": "lecture-19--transcript",
-        "firstSection": "lecture 19 · transcript"
-      },
-      {
         "en": "ValueError",
         "ar": "خطأ قيمة",
         "firstPage": "lecture-18--transcript",
-        "firstSection": "lecture 18 · transcript"
+        "firstSection": "lecture 18 · transcript",
+        "note": "also written Value Error"
       },
       {
         "en": "variability",
