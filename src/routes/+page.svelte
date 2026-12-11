@@ -86,6 +86,7 @@
       two: 'كتابان مكتملان',
       few: 'كتب مكتملة',
       many: 'كتاباً مكتملاً',
+      hundred: 'كتاب مكتمل',
     })
   );
   const inProgressBooks = $derived(
@@ -95,6 +96,7 @@
       two: 'كتابان قيد الإنجاز',
       few: 'كتب قيد الإنجاز',
       many: 'كتاباً قيد الإنجاز',
+      hundred: 'كتاب قيد الإنجاز',
     })
   );
   const pageCount = $derived(
@@ -104,6 +106,7 @@
       two: 'صفحتان مترجمتان',
       few: 'صفحات مترجمة',
       many: 'صفحة مترجمة',
+      hundred: 'صفحة مترجمة',
     })
   );
   const sectionCount = $derived(
@@ -113,6 +116,7 @@
       two: 'قسمان للقراءة',
       few: 'أقسام للقراءة',
       many: 'قسماً للقراءة',
+      hundred: 'قسم للقراءة',
     })
   );
   const queuedSources = $derived(
@@ -122,6 +126,7 @@
       two: 'مصدران في الطابور',
       few: 'مصادر في الطابور',
       many: 'مصدراً في الطابور',
+      hundred: 'مصدر في الطابور',
     })
   );
   const visibleBooks = $derived(
@@ -131,6 +136,7 @@
       two: 'كتابان',
       few: 'كتب',
       many: 'كتاباً',
+      hundred: 'كتاب',
     })
   );
 </script>

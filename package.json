@@ -22,7 +22,7 @@
     "check:quiz": "node scripts/check-quiz.mjs",
     "check:quiz-order": "node scripts/check-quiz-order.mjs",
     "respread:quiz": "node scripts/respread-quiz-options.mjs",
-    "test:content": "node --test tests/check-headings.test.mjs tests/generated-base-path.test.mjs tests/frontend-architecture.test.mjs tests/mit-6100l-content.test.mjs tests/tanstack.test.mjs tests/translation-rules.test.mjs tests/backend-first-principles.test.mjs tests/go-tasker.test.mjs tests/library-status.test.mjs tests/generated-content.test.mjs tests/caption-ids.test.mjs tests/check-glosses-source-walk.test.mjs",
+    "test:content": "node --test tests/check-headings.test.mjs tests/generated-base-path.test.mjs tests/frontend-architecture.test.mjs tests/mit-6100l-content.test.mjs tests/tanstack.test.mjs tests/translation-rules.test.mjs tests/backend-first-principles.test.mjs tests/go-tasker.test.mjs tests/library-status.test.mjs tests/generated-content.test.mjs tests/caption-ids.test.mjs tests/check-glosses-source-walk.test.mjs tests/arabic-count.test.mjs",
     "test:import": "node --test tests/mit-6100l.test.mjs",
     "test:tour": "node --test tests/tour/*.test.js && playwright test",
     "test:mobile": "playwright test mobile.spec.js",
