@@ -114,7 +114,7 @@ console.log(`${length} scripts loaded!`);
 
 ## React
 
-لنتخيل لدينا تطبيق دردشة يحتوي على `` و`` و`` مكوّنًا (مدعومًا بـ [emoji-mart](https://bundlephobia.com/result?p=emoji-mart@3.0.0)، وهو 98KB بعد التصغير وضغط gzip). من الشائع تحميل جميع هذه المكوّنات بشكل عاجل عند التحميل الأولي للصفحة.
+لنتخيل لدينا تطبيق دردشة يحتوي على  و و مكوّنًا (مدعومًا بـ [emoji-mart](https://bundlephobia.com/result?p=emoji-mart@3.0.0)، وهو 98KB بعد التصغير وضغط gzip). من الشائع تحميل جميع هذه المكوّنات بشكل عاجل عند التحميل الأولي للصفحة.
 
 ```javascript
 import MessageList from './MessageList';
@@ -159,7 +159,7 @@ return (
 };
 ```
 
-يمكننا توسيع هذه الفكرة لاستيراد شيفرة مكوّن Emoji Picker فقط عندما ينقر المستخدم على أيقونة Emoji في ``، بدلاً من استيرادها بشكل عاجل عندما يحمّل التطبيق أولًا:
+يمكننا توسيع هذه الفكرة لاستيراد شيفرة مكوّن Emoji Picker فقط عندما ينقر المستخدم على أيقونة Emoji في ، بدلاً من استيرادها بشكل عاجل عندما يحمّل التطبيق أولًا:
 
 ```javascript
 import React, { useState, createElement } from "react";
