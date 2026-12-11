@@ -166,6 +166,12 @@
       "firstSection": "12.1.2"
     },
     {
+      "en": "annotate",
+      "ar": "سجل التغييرات",
+      "firstPage": "v1-mercurial--index",
+      "firstSection": ""
+    },
+    {
       "en": "annotation",
       "ar": "تعليق توضيحي",
       "firstPage": "v1-vistrails--index",
@@ -173,7 +179,7 @@
     },
     {
       "en": "annotations",
-      "ar": "تعليقات شرحية",
+      "ar": "تعليقات توضيحية",
       "firstPage": "v1-mercurial--index",
       "firstSection": "12.2.1"
     },
@@ -700,12 +706,6 @@
       "firstSection": "23.3.5"
     },
     {
-      "en": "byte code",
-      "ar": "شيفرة بايتية",
-      "firstPage": "v1-riak--index",
-      "firstSection": "15.1"
-    },
-    {
       "en": "bytecode",
       "ar": "شيفرة البايت",
       "firstPage": "v2-pypy--index",
@@ -1115,7 +1115,7 @@
     },
     {
       "en": "compilation",
-      "ar": "ترجمة",
+      "ar": "التصريف",
       "firstPage": "v2-mediawiki--index",
       "firstSection": "Caching"
     },
@@ -1133,7 +1133,7 @@
     },
     {
       "en": "compile-time latency",
-      "ar": "زمن الترجمة",
+      "ar": "زمن التصريف",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.4.2"
     },
@@ -1157,13 +1157,13 @@
     },
     {
       "en": "compiler flags",
-      "ar": "رايات المترجم",
+      "ar": "رايات المُصرِّف",
       "firstPage": "v1-cmake--index",
       "firstSection": "5.1"
     },
     {
       "en": "compiler toolkits",
-      "ar": "حزم أدوات المترجمين",
+      "ar": "حزم أدوات المُصرِّفات",
       "firstPage": "v1-intro1--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -1829,7 +1829,7 @@
     },
     {
       "en": "driver",
-      "ar": "مشغِّل بسيط",
+      "ar": "مُشغِّل",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.3.1"
     },
@@ -2122,6 +2122,12 @@
       "firstSection": "External Node Classifier"
     },
     {
+      "en": "facade",
+      "ar": "واجهة مبسّطة",
+      "firstPage": "v2-itk--index",
+      "firstSection": ""
+    },
+    {
       "en": "factorial",
       "ar": "مضروب",
       "firstPage": "v1-riak--index",
@@ -2192,6 +2198,12 @@
       "ar": "أسطول",
       "firstPage": "v1-thousandparsec--index",
       "firstSection": "21.1.1"
+    },
+    {
+      "en": "floating point",
+      "ar": "الفاصلة العائمة",
+      "firstPage": "v2-itk--index",
+      "firstSection": ""
     },
     {
       "en": "flow graphs",
@@ -3053,7 +3065,7 @@
     },
     {
       "en": "Just-In-Time",
-      "ar": "مترجَم في وقت التشغيل",
+      "ar": "التصريف الفوري",
       "firstPage": "v1-llvm--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
@@ -4367,7 +4379,7 @@
     },
     {
       "en": "plugin",
-      "ar": "إضافة خاصة",
+      "ar": "إضافة",
       "firstPage": "v2-yocto--index",
       "firstSection": "The Architecture of Open Source Applications"
     },
