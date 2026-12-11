@@ -1,10 +1,10 @@
 ---
-title: "البث — كيف أنشر المعلومة بسرعة؟"
+title: "Broadcasting – How Can I Quickly Disseminate Information? (البث — كيف أنشر المعلومة بسرعة؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 22: البث — كيف أنشر المعلومة بسرعة؟
+# Chapter 22: Broadcasting – How Can I Quickly Disseminate Information? (الفصل 22: البث — كيف أنشر المعلومة بسرعة؟)
 
 **Christian Scheideler**
 
@@ -131,7 +131,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 وبالطبع يمكن التفكير في استراتيجيات أخرى كثيرة لنشر المعلومة في مجموعة من الناس، والجميع مدعوّون إلى ذلك. وأي استراتيجية كنت ستختارها لو كنت مكان Steffi؟
 
-## المراجع
+## References (المراجع)
 
 1. http://en.wikipedia.org/wiki/Broadcasting_(computing)
    يقدّم هذا المقال من ويكيبيديا مقدمة عن البث وعن الاستراتيجيات المعيارية المستخدمة في هذا المجال.

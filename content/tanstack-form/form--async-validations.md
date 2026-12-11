@@ -1,5 +1,5 @@
 ---
-title: "التحقّق غير المتزامن من الصحة (Async Validations)"
+title: "Async Validations (التحقّق غير المتزامن من الصحة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=3659s"
 ---

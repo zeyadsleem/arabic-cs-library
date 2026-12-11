@@ -1,5 +1,5 @@
 ---
-title: "شيفرات الكتل"
+title: "Block ciphers (شيفرات الكتل)"
 lang: ar
 source: https://www.crypto101.io/
 ---

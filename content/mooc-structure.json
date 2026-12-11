@@ -113,7 +113,7 @@
         },
         {
           "slug": "1-vscode",
-          "title": "محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة",
+          "title": "The Visual Studio Code editor, Python interpreter and built-in debugging tool (محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة)",
           "order": 34
         },
         {
@@ -495,7 +495,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "عن هذه الدورة",
+          "title": "About this course (عن هذه الدورة)",
           "order": 0
         },
         {

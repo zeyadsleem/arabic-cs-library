@@ -1,5 +1,5 @@
 ---
-title: "نظرة عامة على الحزمة"
+title: "The stack overview (نظرة عامة على الحزمة)"
 lang: ar
 source: https://ahastack.dev/aha/1-stack-overview/
 ---

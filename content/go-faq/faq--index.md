@@ -1,5 +1,5 @@
 ---
-title: "الأسئلة الشائعة عن Go"
+title: "Frequently Asked Questions (FAQ) (الأسئلة الشائعة عن Go)"
 lang: ar
 source: https://go.dev/doc/faq
 ---

@@ -1,5 +1,5 @@
 ---
-title: الأمان والتشفير
+title: "Security and Cryptography (الأمان والتشفير)"
 lang: ar
 ---
 

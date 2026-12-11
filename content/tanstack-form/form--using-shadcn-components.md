@@ -1,5 +1,5 @@
 ---
-title: "استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد"
+title: "Using shadcn Components (استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=5718s"
 ---

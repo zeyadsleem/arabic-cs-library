@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّنات حقول قابلة لإعادة الاستخدام"
+title: "Creating Reusable Field Components (بناء مكوّنات حقول قابلة لإعادة الاستخدام)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=6626s"
 ---

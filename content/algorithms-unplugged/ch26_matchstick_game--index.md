@@ -1,10 +1,10 @@
 ---
-title: "استراتيجيات الفوز في لعبة أعواد الثقاب"
+title: "Winning Strategies for a Matchstick Game (استراتيجيات الفوز في لعبة أعواد الثقاب)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 26: استراتيجيات الفوز في لعبة أعواد الثقاب
+# Chapter 26: Winning Strategies for a Matchstick Game (الفصل 26: استراتيجيات الفوز في لعبة أعواد الثقاب)
 
 **Jochen Könemann**
 
@@ -124,7 +124,7 @@ x = Σ_{i=0}^{k} 2^i a_i.
 
 ويُعطى في الفصل 31 مثال أعقد بكثير على البرمجة الديناميكية، إذ تُستعمل الطريقة هناك لحساب مسافة الطفرات (mutation distance) بين سلسلتين وراثيتين.
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. http://en.wikipedia.org/wiki/Nim
    مقالة تتناول لعبة Nim.

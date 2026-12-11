@@ -1,5 +1,5 @@
 ---
-title: "بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام `withFieldGroup`"
+title: "Creating Reusable Group of Fields with withFieldGroup HOC (بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام `withFieldGroup`)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

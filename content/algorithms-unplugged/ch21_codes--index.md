@@ -1,16 +1,16 @@
 ---
-title: "الشيفرات — حماية البيانات من الأخطاء والفقد"
+title: "Codes – Protecting Data Against Errors and Loss (الشيفرات — حماية البيانات من الأخطاء والفقد)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد
+# Chapter 21: Codes – Protecting Data Against Errors and Loss (الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد)
 
 **Michael Mitzenmacher**
 
 جامعة هارفارد (Harvard University)، كامبريدج، الولايات المتحدة الأمريكية
 
-## مقدمة
+## Introduction (مقدمة)
 
 لنفترض أنك بعد لقاء صديق جديد في حفلة أردت أن تحصل على رقم هاتفه المحمول — عشرة أرقام. (وإن كنت أعزب، فلا تتردد في وضع هذه القصة في سياق لقاء شخص مميّز في مقهى أو مكان آخر.) ليس معك هاتفك، فتلجأ إلى أن يكتب صديقك رقم هاتفه على قصاصة ورق قريبة. وللأسف، خطّ صديقك الجديد مشوّش إلى حد ما، والحبر يميل إلى التلطّخ، فتخشى ألّا تتمكّن لاحقًا من قراءة أحد الأرقام، أو أكثر من واحد. ولنفترض أنك إذا لم تستطع قراءة رقم بوضوح فستتعامل معه بوصفه مجهولًا، أو ممحوًّا. قد تقرأ
 
@@ -236,6 +236,6 @@ XOR هنا وXOR هناك، ويختفي عنق الزجاجة! والسحر أ�
 2. كتاب Information Theory, Inference, and Learning Algorithms، لـDavid MacKay، Cambridge University Press، 2003. وتتوفر نسخة منه أيضًا على الإنترنت على http://www.inference.phy.cam.ac.uk/mackay/itila/book.html
 3. كتاب Modern Coding Theory لـTom Richardson وRüdiger Urbanke، صادر عن Cambridge University Press عام 2008.
 
-## شكر وتقدير
+## Acknowledgments (شكر وتقدير)
 
 يتلقّى المؤلف دعمًا من منحة مقدَّمة من مؤسسة العلوم الوطنية الأمريكية (NSF) رقم CCF-0915922.

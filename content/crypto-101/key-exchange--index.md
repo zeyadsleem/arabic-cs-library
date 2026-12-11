@@ -1,5 +1,5 @@
 ---
-title: "تبادل المفاتيح"
+title: "Key exchange (تبادل المفاتيح)"
 lang: ar
 source: https://www.crypto101.io/
 ---

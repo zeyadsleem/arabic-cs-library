@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة بمخطّط Zod (Validating with ZOD)"
+title: "Validating with ZOD (التحقّق من الصحة بمخطّط Zod)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

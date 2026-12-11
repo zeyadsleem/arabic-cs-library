@@ -1,5 +1,5 @@
 ---
-title: "الخلاصة"
+title: "Conclusion (الخلاصة)"
 lang: ar
 source: https://ahastack.dev/aha/5-conclusion/
 ---

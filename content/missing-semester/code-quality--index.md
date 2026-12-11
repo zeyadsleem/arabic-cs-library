@@ -1,5 +1,5 @@
 ---
-title: جودة الشيفرة
+title: "Code Quality (جودة الشيفرة)"
 lang: ar
 ---
 

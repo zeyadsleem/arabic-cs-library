@@ -1,5 +1,5 @@
 ---
-title: "أليس هذا مجرد AJAX؟"
+title: "Is this just AJAX? (أليس هذا مجرد AJAX؟)"
 lang: ar
 source: https://ahastack.dev/faq/6/
 ---

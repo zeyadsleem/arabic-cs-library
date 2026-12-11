@@ -1,5 +1,5 @@
 ---
-title: بيئة التطوير والأدوات
+title: "Development Environment (بيئة التطوير والأدوات)"
 lang: ar
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة على مستوى الحقل (Field Level Validations)"
+title: "Field Level Validations (التحقّق من الصحة على مستوى الحقل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=2651s"
 ---

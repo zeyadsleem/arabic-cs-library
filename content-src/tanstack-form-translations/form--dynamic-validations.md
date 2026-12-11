@@ -1,5 +1,5 @@
 ---
-title: "التحقّق الديناميكي من الصحة (Dynamic Validations)"
+title: "Dynamic Validations (التحقّق الديناميكي من الصحة)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

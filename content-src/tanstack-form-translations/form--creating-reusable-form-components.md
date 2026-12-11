@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّنات نموذج قابلة لإعادة الاستعمال"
+title: "Creating Reusable Form Components (بناء مكوّنات نموذج قابلة لإعادة الاستعمال)"
 ---
 
 ## What we will learn (ماذا سنتعلّم؟)

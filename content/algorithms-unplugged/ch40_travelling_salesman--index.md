@@ -1,16 +1,16 @@
 ---
-title: "مسألة البائع المتجول"
+title: "The Travelling Salesman Problem (مسألة البائع المتجول)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 40: مسألة البائع المتجول
+# Chapter 40: The Travelling Salesman Problem (الفصل 40: مسألة البائع المتجول)
 
 **Stefan Näher**
 
 جامعة ترير (Universität Trier)، ترير، ألمانيا
 
-## مقدمة
+## Introduction (مقدمة)
 
 تُعدّ مسألة البائع المتجول (TSP) من أشهر مسائل الأمثلة في الأمثلة الرياضية المُحسَّنة، وهي من أكثرها دراسة. وتُعرَّف على النحو التالي: على بائع متجول أن يزور n مدينة في رحلة دائرية (تُسمّى غالبًا جولة). فيبدأ في إحدى المدن n، ويزور المدن الباقية كلها واحدة تلو الأخرى، ثم يعود في النهاية إلى نقطة بدايته.
 
@@ -179,7 +179,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 - وفي أسوأ الحالات يبقى حلّ مسألة البائع المتجول صعبًا ويتطلّب عددًا أُسّيًّا من خطوات الحساب.
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. Wikipedia: Travelling Salesman Problem
    http://en.wikipedia.org/wiki/Travelling_Salesman_Problem

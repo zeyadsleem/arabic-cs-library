@@ -1,10 +1,10 @@
 ---
-title: "التجزئة"
+title: "Hashing (التجزئة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 20: التجزئة
+# Chapter 20: Hashing (الفصل 20: التجزئة)
 
 **Christian Schindelhauer**
 

@@ -1,5 +1,5 @@
 ---
-title: "دليل أسلوب Go"
+title: "Go Style Guide (دليل أسلوب Go)"
 lang: ar
 source: https://google.github.io/styleguide/go/guide
 ---

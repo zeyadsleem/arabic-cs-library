@@ -1,5 +1,5 @@
 ---
-title: "تثبيت TanStack Form وإعداد أدوات التطوير"
+title: "Installation (تثبيت TanStack Form وإعداد أدوات التطوير)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=164s"
 ---

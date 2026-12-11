@@ -1,5 +1,5 @@
 ---
-title: "مصادر أخرى"
+title: "Other resources (مصادر أخرى)"
 lang: ar
 source: https://ahastack.dev/examples/3-other-resources/
 ---

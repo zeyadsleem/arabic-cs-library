@@ -1,5 +1,5 @@
 ---
-title: بيئة سطر الأوامر
+title: "Command Line Environment (بيئة سطر الأوامر)"
 lang: ar
 ---
 

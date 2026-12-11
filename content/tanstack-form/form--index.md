@@ -1,5 +1,5 @@
 ---
-title: "مقدمة إلى TanStack Form"
+title: "Introduction (مقدمة إلى TanStack Form)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=0s"
 ---

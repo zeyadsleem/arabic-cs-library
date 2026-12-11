@@ -1,5 +1,5 @@
 ---
-title: "حزمة AHA للوكلاء الذكيين"
+title: "The AHA stack for AI agents (حزمة AHA للوكلاء الذكيين)"
 lang: ar
 source: https://ahastack.dev/aha/7-ai-agents/
 ---

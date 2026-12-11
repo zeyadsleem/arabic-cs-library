@@ -1,5 +1,5 @@
 ---
-title: "التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن"
+title: "Validating with ZOD (Refine and Async) (التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=5082s"
 ---

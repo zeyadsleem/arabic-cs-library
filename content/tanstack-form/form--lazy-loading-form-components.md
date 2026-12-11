@@ -1,5 +1,5 @@
 ---
-title: "التحميل الكسول لمكوّنات النموذج"
+title: "Lazy Loading Form Components (التحميل الكسول لمكوّنات النموذج)"
 lang: ar
 source: "https://www.youtube.com/watch?v=H2T21r5wu3g&t=7482s"
 ---

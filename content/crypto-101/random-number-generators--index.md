@@ -1,5 +1,5 @@
 ---
-title: "مولّدات الأعداد العشوائية"
+title: "Random number generators (مولّدات الأعداد العشوائية)"
 lang: ar
 source: https://www.crypto101.io/
 ---

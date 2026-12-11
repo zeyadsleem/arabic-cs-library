@@ -1,5 +1,5 @@
 ---
-title: "رموز التحقق من الرسالة"
+title: "Message authentication codes (رموز التحقق من الرسالة)"
 lang: ar
 source: https://www.crypto101.io/
 ---

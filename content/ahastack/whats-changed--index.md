@@ -1,5 +1,5 @@
 ---
-title: "ما تغيّر منذ 2024"
+title: "What's changed since 2024 (ما تغيّر منذ 2024)"
 lang: ar
 source: https://ahastack.dev/aha/6-whats-changed/
 ---
