@@ -1,5 +1,5 @@
 ---
-title: "الدوال والتخصيص"
+title: "Functions and return values (الدوال والتخصيص)"
 lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=1683s"
 ---

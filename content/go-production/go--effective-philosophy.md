@@ -1,5 +1,5 @@
 ---
-title: "فلسفة Go وتنسيقها وأسماؤها"
+title: "Introduction to effective go (فلسفة Go وتنسيقها وأسماؤها)"
 lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=0s"
 ---

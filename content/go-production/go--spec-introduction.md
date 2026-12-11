@@ -1,5 +1,5 @@
 ---
-title: "المواصفة: المدخل والتصريحات"
+title: "Introduction and syntax (المواصفة: المدخل والتصريحات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=0s"
 ---

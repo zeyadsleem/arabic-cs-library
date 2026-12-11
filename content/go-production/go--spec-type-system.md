@@ -1,5 +1,5 @@
 ---
-title: "النظام النوعي والأجناس"
+title: "Advanced type system (النظام النوعي والأجناس)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=871s"
 ---

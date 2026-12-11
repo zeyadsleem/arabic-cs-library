@@ -1,5 +1,5 @@
 ---
-title: "التوثيق الرسمي: كيف تقرأه"
+title: "Exploring Go documentation (التوثيق الرسمي: كيف تقرأه)"
 lang: ar
 source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=883s"
 ---

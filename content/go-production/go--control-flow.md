@@ -1,5 +1,5 @@
 ---
-title: "الحلقات والشروط والمفاتيح"
+title: "loops (الحلقات والشروط والمفاتيح)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=5824s"
 ---

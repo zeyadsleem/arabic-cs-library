@@ -1,5 +1,5 @@
 ---
-title: "مشروع القالب: الخطة والحزم"
+title: "Project goal and overview (مشروع القالب: الخطة والحزم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=0s"
 ---

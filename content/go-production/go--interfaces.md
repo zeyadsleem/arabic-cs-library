@@ -1,5 +1,5 @@
 ---
-title: "الواجهات"
+title: "interface (الواجهات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=14534s"
 ---

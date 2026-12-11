@@ -1,5 +1,5 @@
 ---
-title: "الأولويات قبل أن تكتب سطرًا"
+title: "priorities (الأولويات قبل أن تكتب سطرًا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=0s"
 ---

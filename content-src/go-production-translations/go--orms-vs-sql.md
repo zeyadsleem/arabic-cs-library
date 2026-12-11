@@ -1,5 +1,5 @@
 ---
-title: "ORM أم SQL مباشر"
+title: "ORMs vs raw SQL (ORM أم SQL مباشر)"
 ---
 
 ## جدل يومي

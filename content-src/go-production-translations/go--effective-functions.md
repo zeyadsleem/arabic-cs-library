@@ -1,5 +1,5 @@
 ---
-title: "الدوال والتخصيص"
+title: "Functions and return values (الدوال والتخصيص)"
 ---
 
 ## لماذا تُعيد Go أكثر من قيمة

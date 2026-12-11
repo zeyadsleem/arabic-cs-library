@@ -1,5 +1,5 @@
 ---
-title: "القطاعات ودالة append"
+title: "slices (القطاعات ودالة append)"
 lang: ar
 source: "https://www.youtube.com/watch?v=tgGNwG_UxFo&t=8734s"
 ---

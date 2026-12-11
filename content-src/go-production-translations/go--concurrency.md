@@ -1,5 +1,5 @@
 ---
-title: "التزامن"
+title: "concurrency (التزامن)"
 ---
 
 ## goroutine

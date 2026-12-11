@@ -1,5 +1,5 @@
 ---
-title: "التعبيرات والجمل"
+title: "Selectors and expressions (التعبيرات والجمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=3718s"
 ---

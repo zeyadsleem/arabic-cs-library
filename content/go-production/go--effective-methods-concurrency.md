@@ -1,5 +1,5 @@
 ---
-title: "التهيئة والطرائق والتزامن"
+title: "Initialization and init (التهيئة والطرائق والتزامن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=2414s"
 ---
