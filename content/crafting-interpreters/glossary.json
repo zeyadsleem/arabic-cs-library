@@ -1,7 +1,7 @@
 {
   "course": "crafting-interpreters",
   "source": "Crafting Interpreters",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "en": "abstract method",
@@ -743,7 +743,7 @@
     },
     {
       "en": "disassembler",
-      "ar": "مفكّكًا",
+      "ar": "مفكّك",
       "firstPage": "chunks-of-bytecode--index",
       "firstSection": "Chunks of Bytecode"
     },
@@ -953,7 +953,7 @@
     },
     {
       "en": "falsey",
-      "ar": "خاطئًا",
+      "ar": "خاطئ",
       "firstPage": "jumping-back-and-forth--index",
       "firstSection": "Jumping back and Forth"
     },
@@ -1535,7 +1535,7 @@
     },
     {
       "en": "linear scan",
-      "ar": "مسحًا خطّيًا",
+      "ar": "مسح خطّي",
       "firstPage": "local-variables--index",
       "firstSection": "Local Variables"
     },
@@ -2099,7 +2099,7 @@
     },
     {
       "en": "postorder traversal",
-      "ar": "اجتيازًا لاحقًا",
+      "ar": "اجتياز لاحق",
       "firstPage": "a-virtual-machine--index",
       "firstSection": "A Virtual Machine"
     },
@@ -2465,7 +2465,7 @@
     },
     {
       "en": "script",
-      "ar": "نصٍّ برمجيٍّ",
+      "ar": "نصّ برمجيّ",
       "firstPage": "scanning-on-demand--index",
       "firstSection": "Scanning on Demand"
     },
