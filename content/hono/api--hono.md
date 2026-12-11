@@ -22,7 +22,7 @@ export default app // for Cloudflare Workers or Bun
 
 ## الطرق
 
-نسخة من `Hono` يمتلك الدوال التالية.
+نسخة من `Hono` تمتلك الدوال التالية.
 
 - app.**HTTP_METHOD**(\[path,\]handler|middleware...)
 - app.**all**(\[path,\]handler|middleware...)
@@ -52,7 +52,7 @@ app.notFound((c) => {
 })
 ```
 
-الـ `notFound` تُستدعى الطريقة (method) فقط من التطبيق ذي المستوى الأعلى (top-level). لمزيد من المعلومات، راجع هذا [مشكلة](https://github.com/honojs/hono/issues/3465#issuecomment-2381210165).
+الـ `notFound` تُستدعى هذه الطريقة فقط من التطبيق ذي المستوى الأعلى (top-level). لمزيد من المعلومات، راجع هذه [المشكلة](https://github.com/honojs/hono/issues/3465#issuecomment-2381210165).
 
 ## معالجة الأخطاء
 
@@ -68,13 +68,13 @@ app.onError((err, c) => {
 })
 ```
 
-إذا كان لكلٍّ من التطبيق الأب ومساراتِه `onError` المعالجات، تحصل معالجات مستوى المسار على الأولوية.
+إذا كان لدى كلٍّ من التطبيق الأب ومساراته `onError` معالجات، فإن معالجات مستوى المسار تحصل على الأولوية.
 
 ## fire()
 
 **`app.fire()` مهمَل**. استخدم `fire()` من `@hono/service-worker` بدلاً من ذلك. راجع [توثيق Service Worker](https://hono.dev/docs/getting-started/service-worker) لمزيد من التفاصيل.
 
-`app.fire()` يضيف تلقائيًا `fetch` مستمع الأحداث.
+`app.fire()` يضيف تلقائيًا مستمع الحدث العالمي `fetch` .
 
 يمكن أن يكون هذا مفيداً للبيئات التي تلتزم بـ [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)، مثل [Cloudflare Workers غير المعتمدة على وحدات ES](https://developers.cloudflare.com/workers/reference/migrate-to-module-workers/).
 
@@ -144,7 +144,7 @@ test('GET /hello is ok', async () => {
 })
 ```
 
-يمكنك أيضًا تمرير `Request` الكائن:
+يمكنك أيضًا تمرير كائن `Request` كما يلي:
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -184,7 +184,7 @@ const app = new Hono()
 app.mount('/itty-router', ittyRouter.handle)
 ```
 
-بشكل افتراضي، `mount()` يمرّر جديدًا `Request` مع إزالة مسار التثبيت من عنوان URL الخاص به. قدّم `replaceRequest` دالة للتحكم في `Request` يُمرَّر إلى التطبيق المُثبَّت:
+بشكل افتراضي، `mount()` يمرّر كائن `Request` جديدًا بعد إزالة مسار التثبيت من عنوان URL الخاص به. قدّم `replaceRequest` دالة للتحكم في `Request` يُمرَّر إلى التطبيق المُثبَّت:
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -196,7 +196,7 @@ app.mount('/app', handler, {
 })
 ```
 
-لتمرير الأصلي `Request` دون تغيير، اضبط `replaceRequest` إلى `false` كاختصار للدالة أعلاه:
+لتمرير كائن `Request` الأصلي دون تغيير، اضبط `replaceRequest` إلى `false` كاختصار للدالة أعلاه:
 
 ```ts twoslash
 import { Hono } from 'hono'
@@ -210,12 +210,12 @@ app.mount('/app', handler, {
 
 ## الوضع الصارم
 
-الوضع الصارم افتراضيًا `true` ويميّز المسارات التالية.
+الوضع الصارم افتراضيًا هو `true` ويميّز المسارات التالية.
 
 - `/hello`
 - `/hello/`
 
-`app.get('/hello')` لن يتطابق `GET /hello/`.
+`app.get('/hello')` لن يتطابق مع `GET /hello/`.
 
 عند تعيين الوضع الصارم إلى `false`، سيعامل المساران على قدم المساواة.
 
@@ -227,7 +227,7 @@ const app = new Hono({ strict: false })
 
 ## خيار router
 
-الـ `router` يحدِّد الخيار أي موجِّه (router) يُستخدم. الموجِّه الافتراضي هو `SmartRouter`. إذا كنت تريد استخدام `RegExpRouter`، مرّره إلى كائن جديد `Hono` النسخة:
+الـ `router` هو الخيار الذي يحدِّد أي موجِّه (router) يُستخدم. الموجِّه الافتراضي هو `SmartRouter`. إذا كنت تريد استخدام `RegExpRouter`، مرّره إلى نسخة جديدة من `Hono` على النحو التالي:
 
 ```ts twoslash
 import { Hono } from 'hono'
