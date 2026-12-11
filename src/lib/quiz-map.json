@@ -2651,6 +2651,10 @@
     "/book/patterns-dev/vanilla/mediator-pattern/": "quizzes/patterns-dev-vanilla--mediator-pattern.json",
     "/book/patterns-dev/vanilla/mixin-pattern/": "quizzes/patterns-dev-vanilla--mixin-pattern.json",
     "/book/patterns-dev/vanilla/observer-pattern/": "quizzes/patterns-dev-vanilla--observer-pattern.json",
-    "/book/patterns-dev/vanilla/prototype-pattern/": "quizzes/patterns-dev-vanilla--prototype-pattern.json"
+    "/book/patterns-dev/vanilla/prototype-pattern/": "quizzes/patterns-dev-vanilla--prototype-pattern.json",
+    "/book/patterns-dev/vanilla/flyweight-pattern/": "quizzes/patterns-dev-vanilla--flyweight-pattern.json",
+    "/book/patterns-dev/vanilla/loading-sequence/": "quizzes/patterns-dev-vanilla--loading-sequence.json",
+    "/book/patterns-dev/vanilla/proxy-pattern/": "quizzes/patterns-dev-vanilla--proxy-pattern.json",
+    "/book/patterns-dev/vanilla/static-import/": "quizzes/patterns-dev-vanilla--static-import.json"
   }
 }
