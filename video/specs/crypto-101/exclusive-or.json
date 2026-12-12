@@ -1,0 +1,203 @@
+{
+ "id": "crypto-101/exclusive-or",
+ "book": "crypto-101",
+ "title": "Exclusive or (الأو الحصري)",
+ "head_left": "Crypto 101 (تشفير 101)",
+ "head_right": "Chapter by chapter (فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Crypto 101",
+   "eyebrow_en": "",
+   "title": "الأو الحصري",
+   "title_en": "Exclusive or",
+   "title_px": 118,
+   "byline": "اللبنات الأساسية للتشفير",
+   "lede": "معامِل واحد بسيط، يُبنى عليه نظام تشفير كامل، ثم يسقط في الاستعمال.",
+   "stats": [
+    {
+     "value": "9",
+     "label": "أقسام في الصفحة"
+    },
+    {
+     "value": "18",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "crypto-101-exclusive-or-p01",
+   "reveal_at": "auto",
+   "narration": "هذا الدرس عن الأو الحصري، أو XOR: أبسط معامِل في التشفير، وأكثرها استعمالًا. سنرى تعريفه وخصائصه، ثم كيف يُبنى عليه نظام تشفير كامل، ولماذا يسقط مع ذلك في الاستعمال."
+  },
+  {
+   "template": "section",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "ما هو الأو الحصري؟",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "الخرج صحيح إذا اختلف المدخلان",
+    "وخطأ إذا اتفقا",
+    "لا ثالث لهما: صحيح أو خطأ"
+   ],
+   "id": "crypto-101-exclusive-or-p02",
+   "reveal_at": "auto",
+   "narration": "الأو الحصري معامِل منطقي: خرجه صحيح عندما يكون أحد المدخلين صحيحًا، لا كلاهما. فهو يجيب عن سؤال واحد: هل يختلف المدخلان؟ إن اختلفا فالخرج صحيح، وإن اتفقا فالخرج خطأ."
+  },
+  {
+   "template": "section",
+   "kicker": "طريقة ثانية للنظر",
+   "kicker_en": "A second way to see it",
+   "title": "مُقلِب قابل للبرمجة",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "بتّ المفتاح يقرّر: اعكس أو مرّر",
+    "الرمز صليب داخل دائرة",
+    "عكس البتّات يُسمّى قلبها"
+   ],
+   "id": "crypto-101-exclusive-or-p03",
+   "reveal_at": "auto",
+   "narration": "ويمكن النظر إليه كمُقلِب قابل للبرمجة: بتّ واحد من المدخلين يقرّر هل نعكس بتّ الآخر أم نمرّره كما هو. ويُرسم صليبًا داخل دائرة، ويُسمّى عكس البتّات قلبها."
+  },
+  {
+   "template": "section",
+   "kicker": "خصائصه",
+   "kicker_en": "Its properties",
+   "title": "خصائص أربع",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "الترتيب لا يهمّ: تجميع وتبديل",
+    "أيّ بتّ مع نفسه يعطي صفرًا",
+    "أيّ بتّ مع صفر يبقى كما هو"
+   ],
+   "id": "crypto-101-exclusive-or-p04",
+   "reveal_at": "auto",
+   "narration": "خصائصه أربع: الترتيب لا يهمّ، فالتجميع والتبديل جائزان. وأيّ بتّ مع نفسه يعطي صفرًا. وأيّ بتّ مع صفر يبقى كما هو."
+  },
+  {
+   "template": "section",
+   "kicker": "النتيجة المهمة",
+   "kicker_en": "The result that matters",
+   "title": "النتيجة الكبرى",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "إدخال البتّ مرّتين يلغيه",
+    "التشفير وفكّ التشفير عملية واحدة",
+    "المفتاح وحده يفصل بينهما"
+   ],
+   "id": "crypto-101-exclusive-or-p05",
+   "reveal_at": "auto",
+   "narration": "ومنها تخرج النتيجة المهمة: إدخال البتّ نفسه مرّتين يلغيه. أي أنّ a ثم b ثم a تعود b. لذلك تكفي عملية واحدة للتشفير وفكّ التشفير، ومن يملك المفتاح وحده يفكّ."
+  },
+  {
+   "template": "section",
+   "kicker": "على مستوى البتّ",
+   "kicker_en": "At the bit level",
+   "title": "من البتّ إلى العدد",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "المعامل ^ في Python يعمل بتًّا بتًّا",
+    "يكتب العددين بالترميز الثنائي",
+    "ثم يقارن البتّات المتناظرة"
+   ],
+   "id": "crypto-101-exclusive-or-p06",
+   "reveal_at": "auto",
+   "narration": "عمليًا نعمل على أعداد كاملة، فتوفّر اللغات معامِل XOR على مستوى البتّ، وهو في Python المعامل ^. يكتب العددين ثنائيًّا، ثم يجري XOR على البتّات المتناظرة."
+  },
+  {
+   "template": "section",
+   "kicker": "نظام تشفير كامل",
+   "kicker_en": "A complete cryptosystem",
+   "title": "وسادة المرّة الواحدة",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "مفتاح عشوائي بطول الرسالة",
+    "XOR بين النصّ والوسادة",
+    "العملية نفسها تعيد النصّ الصريح"
+   ],
+   "id": "crypto-101-exclusive-or-p07",
+   "reveal_at": "auto",
+   "narration": "من هذا المعامل يُبنى نظام تشفير كامل: وسادة المرّة الواحدة. مفتاحها بتّات عشوائية بطول الرسالة نفسها. تُجرى XOR بين النصّ الصريح والوسادة فيخرج النصّ المشفَّر، وبالعملية نفسها يعود النصّ الصريح."
+  },
+  {
+   "template": "section",
+   "kicker": "أين يسقط الضمان",
+   "kicker_en": "Where the guarantee breaks",
+   "title": "خطأ واحد يكفي",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "عشوائية مزيفة تُبطل الضمان",
+    "استعمال ثانٍ يسرّب النصّين",
+    "XOR للنصّين يلغي المفتاح"
+   ],
+   "id": "crypto-101-exclusive-or-p08",
+   "reveal_at": "auto",
+   "narration": "أمانها مطلق بشرطين: عشوائية حقيقية، واستعمال مرّة واحدة. فإن استُعملت مرّتين، فإن XOR بين النصّين المشفَّرين يلغي المفتاح، ويبقى XOR للنصّين الصريحين، وفيه معلومات عنهما."
+  },
+  {
+   "template": "section",
+   "kicker": "كسر عملي",
+   "kicker_en": "A practical break",
+   "title": "جرّ الحثّات",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "خمّن كلمة شائعة في موضع",
+    "التخمين الصحيح يكشف المفتاح",
+    "فيكشف كل الرسائل في الموضع"
+   ],
+   "id": "crypto-101-exclusive-or-p09",
+   "reveal_at": "auto",
+   "narration": "ومن هنا طريقة كسر عملية: جرّ الحثّات. تخمّن كلمة شائعة في موضع ما. فإن كان التخمين صحيحًا انكشف المفتاح في ذلك الموضع، وانكشفت البتّات في جميع الرسائل الأخرى."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "المشكلات المتبقية",
+   "eyebrow_en": "Remaining problems",
+   "title": "المشكلة الحقيقية",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "المفتاح بطول الرسالة كلها",
+    "تبادل آمن مع كل من تريد",
+    "إدارة المفاتيح هي الصعوبة"
+   ],
+   "id": "crypto-101-exclusive-or-p10",
+   "reveal_at": "auto",
+   "narration": "لماذا لا نستعملها دائمًا؟ لأنها غير عملية: المفتاح بطول كل ما تريد إرساله، ويجب تبادله بأمان مسبقًا مع كل من تريد. فأمانها مطلق، لكن إدارة المفاتيح هي الصعوبة الحقيقية."
+  }
+ ],
+ "provenance": {
+  "page": "content/crypto-101/exclusive-or--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; the words are this spec's, synthesised by the parent from the staged text files"
+ },
+ "version": 1
+}

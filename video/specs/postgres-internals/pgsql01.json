@@ -1,0 +1,206 @@
+{
+ "id": "postgres-internals/pgsql01--index",
+ "book": "postgres-internals",
+ "title": "Database Cluster, Databases, and Tables (عنقود قواعد البيانات والجداول)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 1 · Database Cluster (الفصل الأول: العنقود والجداول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql01--index.md",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "scenes": [
+  {
+   "id": "postgres-internals-pgsql01-p01",
+   "template": "title",
+   "eyebrow": "الفصل الأول · عنقود قواعد البيانات والجداول",
+   "eyebrow_en": "Chapter 1 · Database Cluster, Databases, and Tables",
+   "title": "داخل PostgreSQL",
+   "title_px": 112,
+   "title_en": "The Internals of PostgreSQL",
+   "byline": "تأليف هيرونوبو سوزوكي",
+   "lede": "من دليل واحد على القرص إلى صفحة داخل الجدول: كيف يخزّن PostgreSQL البيانات فعلًا.",
+   "stats": [
+    {
+     "value": "12",
+     "label": "فصلًا"
+    },
+    {
+     "value": "190",
+     "label": "شكلًا"
+    },
+    {
+     "value": "313",
+     "label": "كتلة شيفرة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذا الفصل الأول من كتاب داخل PostgreSQL. نبدأ من أبسط سؤال: أين تُخزَّن البيانات فعلًا؟ لن نكتب استعلامات، بل نفتح الدليل الأساسي وننظر داخل الملفات والصفحات."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p02",
+   "template": "section",
+   "kicker": "القسم 1.1 · الفصل الأول",
+   "title": "عنقود قواعد البيانات",
+   "title_px": 104,
+   "title_en": "Database Cluster",
+   "item_px": 40,
+   "item_pad": 26,
+   "items": [
+    "خادم واحد يدير عنقودًا واحدًا",
+    "قواعد البيانات كائنات معزولة منطقيًا",
+    "كل كائن يحمل معرّف OID",
+    "الكتالوجات تحفظ هذه المعرّفات"
+   ],
+   "reveal_at": "auto",
+   "narration": "أول ما يجب أن يتّضح: عنقود قواعد البيانات في PostgreSQL ليس مجموعة خوادم. خادم واحد يدير عنقودًا واحدًا، وداخله قواعد بيانات معزولة منطقيًا، وكل كائن يحمل معرّفًا اسمه OID، والكتالوجات تحفظ هذه المعرّفات."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p03",
+   "template": "section",
+   "kicker": "القسم 1.2 · الفصل الأول",
+   "title": "الدليل الأساسي",
+   "title_px": 104,
+   "title_en": "Physical Structure",
+   "item_px": 36,
+   "item_pad": 14,
+   "items": [
+    "العنقود كله دليل واحد اسمه PGDATA",
+    "لكل قاعدة دليل فرعي تحت base",
+    "اسم الدليل هو معرّف القاعدة"
+   ],
+   "code": "$ cd $PGDATA\n$ ls -ld base/16384\ndrwx------  213 postgres postgres  7242  8 26 16:33 16384",
+   "code_caption": "قاعدة البيانات sampledb ومعرّفها 16384",
+   "reveal_at": "auto",
+   "narration": "على القرص، العنقود كله دليل واحد اسمه الدليل الأساسي، ويُشار إليه باسم PGDATA. وكل قاعدة بيانات دليل فرعي تحت base، واسم الدليل هو معرّفها. في المثال، القاعدة sampledb لها الدليل 16384، وهو نفس معرّفها."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p04",
+   "template": "section",
+   "kicker": "القسم 1.2.3 · الفصل الأول",
+   "title": "ملف الجدول",
+   "title_px": 88,
+   "title_en": "Table and Index Files",
+   "item_px": 30,
+   "item_pad": 8,
+   "items": [
+    "كل جدول وفهرس ملف واحد",
+    "اسم الملف هو relfilenode",
+    "TRUNCATE يعطي الملف اسمًا جديدًا",
+    "الملف يتجزّأ عند 1 جيجابايت"
+   ],
+   "code": "sampledb=# SELECT pg_relation_filepath('sampletbl');\n pg_relation_filepath\n----------------------\n base/16384/18812\n(1 row)",
+   "code_caption": "المسار بعد TRUNCATE",
+   "reveal_at": "auto",
+   "narration": "داخل دليل القاعدة، كل جدول وكل فهرس ملف واحد، واسم الملف ليس معرّف الكائن بل relfilenode. في المثال يتساويان، لكن TRUNCATE يعطي الملف اسمًا جديدًا، فلا تعتمد على التساوي. والدالة pg_relation_filepath تعطيك المسار الحالي."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p05",
+   "template": "section",
+   "kicker": "التفريعات",
+   "kicker_en": "Relation forks",
+   "title": "الملفات المساعدة",
+   "title_px": 104,
+   "title_en": "Free Space Map and Visibility Map",
+   "item_px": 38,
+   "item_pad": 14,
+   "items": [
+    "خريطة المساحة الحرة تفريع أول",
+    "خريطة الرؤية تفريع ثانٍ",
+    "الفهارس تأخذ الخريطة الحرة وحدها"
+   ],
+   "code": "$ ls -la base/16384/18751*\n-rw------- 1 postgres postgres  8192 Apr 21 10:21 base/16384/18751\n-rw------- 1 postgres postgres 24576 Apr 21 10:18 base/16384/18751_fsm\n-rw------- 1 postgres postgres  8192 Apr 21 10:18 base/16384/18751_vm",
+   "code_caption": "ملف بيانات وخريطتاه",
+   "reveal_at": "auto",
+   "narration": "بجانب كل ملف بيانات ملفان مساعدان: خريطة المساحة الحرة وخريطة الرؤية. يسمّيهما الكتاب تفريعات العلاقة: التفريع صفر هو البيانات، والأول الخريطة الحرة، والثاني خريطة الرؤية. والفهارس تأخذ الحرة وحدها."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p06",
+   "template": "section",
+   "kicker": "القسم 1.2.4 · الفصل الأول",
+   "title": "فضاءات الجداول",
+   "title_px": 104,
+   "title_en": "Tablespaces",
+   "item_px": 36,
+   "item_pad": 12,
+   "items": [
+    "منطقة بيانات خارج الدليل الأساسي",
+    "رابط رمزي في pg_tblspc",
+    "اسم الرابط هو معرّف الفضاء"
+   ],
+   "code": "sampledb=# SELECT pg_relation_filepath('newtbl');\n             pg_relation_filepath\n---------------------------------------------\n pg_tblspc/16386/PG_14_202011044/16384/18894\n(1 row)",
+   "code_caption": "مسار جدول داخل فضاء جداول",
+   "reveal_at": "auto",
+   "narration": "وفضاء الجداول ليس كما في الأنظمة الأخرى. هو منطقة بيانات خارج الدليل الأساسي، يرتبط بها العنقود عبر رابط رمزي في pg_tblspc، واسم الرابط هو معرّف الفضاء. في المثال صار المسار يبدأ من pg_tblspc."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p07",
+   "template": "section",
+   "kicker": "القسم 1.3.1 · الفصل الأول",
+   "title": "صفحة الجدول",
+   "title_px": 88,
+   "title_en": "Internal Page Layout",
+   "item_px": 34,
+   "item_pad": 8,
+   "items": [
+    "سعة الصفحة 8192 بايت",
+    "ترويسة في أعلى الصفحة",
+    "مؤشّرات سطر بطول 4 بايت",
+    "الصفوف تُكدَّس من الأسفل"
+   ],
+   "code": "sampledb=# SELECT ctid, data FROM sampletbl WHERE ctid = '(0,1)';\n ctid  |   data\n-------+-----------\n (0,1) | AAAAAAAAA\n(1 row)",
+   "code_caption": "معرّف الصف: رقم الكتلة ورقم الإزاحة",
+   "reveal_at": "auto",
+   "narration": "الآن إلى داخل الملف. كل ملف بيانات مقسّم إلى صفحات، سعة الصفحة 8192 بايت، وتُرقَّم من صفر. وفي صفحة جدول الكومة ترويسة في الأعلى، ثم مؤشّرات سطر، ثم صفوف تُكدَّس من أسفل الصفحة، وبينها مساحة حرة."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p08",
+   "template": "section",
+   "kicker": "القسم 1.3.2 · الفصل الأول",
+   "title": "الصفوف الضخمة",
+   "title_px": 104,
+   "title_en": "TOAST",
+   "item_px": 40,
+   "item_pad": 26,
+   "items": [
+    "العتبة نحو 2 كيلوبايت",
+    "جدول TOAST وفهرس له",
+    "الجدول الأصلي يحفظ مؤشّرًا فقط"
+   ],
+   "reveal_at": "auto",
+   "narration": "وماذا لو كان الصف أكبر من أن يتّسع في صفحة؟ العتبة نحو 2 كيلوبايت. عندها ينشئ PostgreSQL جدول TOAST وفهرسًا له، ويحفظ في الجدول الأصلي مؤشّرًا فقط، ويبقى الصف مقروءًا."
+  },
+  {
+   "id": "postgres-internals-pgsql01-p09",
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "من العنقود إلى الصف",
+   "title_px": 92,
+   "title_en": "From cluster to tuple",
+   "item_px": 36,
+   "item_pad": 16,
+   "items": [
+    "عنقود ثم قاعدة ثم ملف ثم صفحة ثم صف",
+    "OID للكائن و relfilenode للملف",
+    "TID يصل إلى الصف في صفحته",
+    "مسح تسلسلي أو مسح فهرس"
+   ],
+   "note": "الفصل الأول · داخل PostgreSQL",
+   "reveal_at": "auto",
+   "narration": "خلاصة الفصل: عنقود، ثم قاعدة بيانات، ثم ملف، ثم صفحة، ثم صف. وكل مستوى يُدار بمعرّف، وأشهرها OID وrelfilenode وTID. والقراءة إمّا مسح تسلسلي يمرّ على كل الصفحات، أو مسح فهرس يصل إلى الصفحة مباشرة."
+  }
+ ]
+}

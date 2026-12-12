@@ -48,6 +48,16 @@ LATIN_SEGMENT = re.compile(
 EDGE_NEUTRAL = " \u00ab\u00bb\"'\u2018\u2019\u201c\u201d,\u060c;\u061b:.!?\u061f\u2026"
 
 
+# A range of numbers reverses inside an RTL paragraph ("10-20" reads "20-10").
+# Isolating it in a bdi keeps its own order, the same trick esc_mixed uses for a
+# Latin segment, so a range that reaches the card still reads correctly.
+NUMERIC_RANGE = re.compile(r"\d+\s*[-\u2013\u2014]\s*\d+")
+
+
+def _isolate_ranges(html: str) -> str:
+    return NUMERIC_RANGE.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', html)
+
+
 def esc_mixed(text: str) -> str:
     """Arabic with a Latin token inside it reorders the brackets in RTL, so
     "نداء النظام fork()" renders as ")fork(". Isolate every Latin segment in a
@@ -67,10 +77,10 @@ def esc_mixed(text: str) -> str:
             continue
         start = m.start() + (len(seg) - len(seg.lstrip(EDGE_NEUTRAL)))
         end = start + len(core)
-        out.append(esc(text[pos:start]))
+        out.append(_isolate_ranges(esc(text[pos:start])))
         out.append(f'<bdi dir="ltr">{esc(core)}</bdi>')
         pos = end
-    out.append(esc(text[pos:]))
+    out.append(_isolate_ranges(esc(text[pos:])))
     return "".join(out)
 
 

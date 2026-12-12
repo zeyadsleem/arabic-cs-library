@@ -112,6 +112,10 @@ DECIMAL = re.compile(r"\d+[.,]\d+")
 # "+" and "-" between two numbers with no space are part of one number
 # sequence too ("1,-1", "٢+٢"), which the bidi algorithm keeps together.
 CS_ONLY = set(".,:\u060c\u066b\u066c+-")   # . , : ، ٫ ٬ + -
+# A hyphen or dash between two digit runs is a range, and this Chromium reverses
+# it inside an RTL paragraph: "10-20" renders as "20-10", "15-40" as "40-15".
+# Measured on rendered pixels; the comma form ("299,792,458") stays in order.
+RANGE_DASHES = {"-", "\u2013", "\u2014"}
 
 
 def _flipping_numbers(text):
@@ -123,6 +127,10 @@ def _flipping_numbers(text):
         gap = text[e1:s2]
         if any(ch.isalpha() for ch in gap):
             continue        # a word between them keeps the runs in order
+        if gap.strip() in RANGE_DASHES:
+            # A range. Fails loudly rather than shipping a reversed number: write
+            # it with a word between the numbers ("بين 200 و300") or a comma.
+            return text[s1:e2]
         if gap and all(ch in CS_ONLY for ch in gap):
             continue        # one number sequence, not two numbers
         back = s1 - 1
@@ -154,6 +162,13 @@ def _latin_runs_swapping(text):
             continue
         if not ARABIC_RUN.search(gap):
             return text[a.start():b.end()]
+    return None
+
+
+def _range_swapping(text):
+    """A digit-dash-digit range, which reverses inside an RTL paragraph."""
+    for m in re.finditer(r"\d+\s*[-\u2013\u2014]\s*\d+", text):
+        return m.group(0)
     return None
 
 
@@ -210,11 +225,18 @@ def gate_text(spec):
                     f"between them, or make the item one phrase.")
             flipped = _flipping_numbers(text)
             if flipped:
-                problems.append(
-                    f"{sid}: item {text!r} has numbers separated only by punctuation "
-                    f"({flipped!r}); digits are not isolated in an Arabic run, so the "
-                    f"pair swaps, '51 / 2' reading '2 / 51'. Put a word between them, "
-                    f"or move the arithmetic into the code block.")
+                if re.search(r"\d\s*[-\u2013\u2014]\s*\d", flipped):
+                    problems.append(
+                        f"{sid}: item {text!r} has a number range ({flipped!r}); this "
+                        f"Chromium reverses it in an RTL paragraph, so '10-20' reads "
+                        f"'20-10'. Put a word between the numbers ('بين 10 و20'), or "
+                        f"write it with a comma ('10، 20').")
+                else:
+                    problems.append(
+                        f"{sid}: item {text!r} has numbers separated only by punctuation "
+                        f"({flipped!r}); digits are not isolated in an Arabic run, so the "
+                        f"pair swaps, '51 / 2' reading '2 / 51'. Put a word between them, "
+                        f"or move the arithmetic into the code block.")
         # Only items and a section card's title go through esc_mixed, which is
         # what wraps each Latin token in its own bdi and lets two adjacent ones
         # swap. title_en, kicker_en, the running head, notes and code captions

@@ -1,0 +1,202 @@
+{
+ "id": "hpbn/primer-on-latency-and-bandwidth",
+ "book": "hpbn",
+ "title": "Primer on Latency and Bandwidth (مقدمة في زمن الانتقال وعرض النطاق)",
+ "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+ "head_right": "Chapter by chapter · Chapter 1 (فصلًا فصلًا · الفصل الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.5
+ },
+ "provenance": {
+  "page": "content/hpbn/primer-on-latency-and-bandwidth--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hpbn-latency-bandwidth-p01",
+   "eyebrow": "High Performance Browser Networking",
+   "eyebrow_en": "",
+   "title": "زمن الانتقال وعرض النطاق",
+   "title_en": "Latency and Bandwidth",
+   "title_px": 112,
+   "byline": "الفصل الأول · ثمانية عشر فصلًا",
+   "lede": "ما الذي يحدّد سرعة أي حركة على الشبكة؟ مكوّنان: زمن الانتقال، وعرض النطاق. هذا الفصل يعرّفهما ويقيسهما ويشرح حدود كل منهما.",
+   "stats": [
+    {
+     "value": "160",
+     "label": "ملّي ثانية من نيويورك إلى سيدني"
+    },
+    {
+     "value": "5.1",
+     "label": "ميغابت: المتوسط العالمي أواخر 2015"
+    },
+    {
+     "value": "70",
+     "label": "تيرابت في الثانية لكل ليف"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ من الفصل الأول في كتاب الأداء العالي لشبكات المتصفح. السؤال: ما الذي يجعل حركة الشبكة سريعة أو بطيئة؟ مكوّنان يحكمان كل شيء: زمن الانتقال، وعرض النطاق."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p02",
+   "kicker": "الفصل الأول",
+   "kicker_en": "Chapter 1",
+   "title": "السرعة ميزة",
+   "title_en": "Speed is a feature",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "زمن الانتقال: الوقت من إرسال الحزمة إلى وصولها",
+    "عرض النطاق: أقصى تمرير لمسار اتصال منطقي أو مادي",
+    "الاثنان معًا يحكمان أداء كل حركة على الشبكة"
+   ],
+   "reveal_at": "auto",
+   "narration": "السرعة ميزة، لا رفاهية. وكل حركة على الشبكة يحكمها أمران: زمن الانتقال، وهو الوقت من إرسال الحزمة إلى وصولها، وعرض النطاق، وهو أقصى تمرير لمسار اتصال. الأول يقيس التأخير، والثاني يقيس السعة."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p03",
+   "kicker": "مكوّنات التأخير",
+   "kicker_en": "Where the time goes",
+   "title": "أربعة تأخيرات في كل حزمة",
+   "title_en": "Four delays in every packet",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "تأخير الانتشار propagation: المسافة على سرعة الإشارة",
+    "تأخير الإرسال transmission: طول الحزمة على معدل الرابط",
+    "تأخير المعالجة processing: فحص الترويسة وتحديد الوجهة",
+    "تأخير الانتظار queuing: انتظار الحزمة في المخزن",
+    "الزمن الكلي هو مجموع هذه التأخيرات"
+   ],
+   "reveal_at": "auto",
+   "narration": "وزمن الانتقال ليس رقمًا واحدًا. في كل موجّه أربعة تأخيرات: الانتشار، وهو المسافة على سرعة الإشارة؛ والإرسال، وهو دفع بتات الحزمة إلى الرابط؛ والمعالجة، وهو فحص الترويسة وتحديد الوجهة؛ والانتظار في الطابور. والزمن الكلي مجموعها."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p04",
+   "kicker": "حد فيزيائي",
+   "kicker_en": "A physical limit",
+   "title": "سرعة الضوء",
+   "title_en": "Speed of light",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "في الفراغ: 299,792,458 مترًا في الثانية",
+    "في الليف: نحو 200,000 كيلومتر في الثانية",
+    "نيويورك إلى سيدني: 160 ملّي ثانية في أفضل حال",
+    "وفي الواقع: بين 200 و300 ملّي ثانية",
+    "بعد 100 إلى 200 ملّي ثانية يلاحظ المستخدم التأخير"
+   ],
+   "reveal_at": "auto",
+   "narration": "ولا حزمة تسبق الضوء. سرعة الضوء في الفراغ هي الحد الأعلى، وفي الليف نحو ثلثيها. لذلك تستغرق رحلة ذهاب وإياب بين نيويورك وسيدني مئة وستين ملّي ثانية، وبين مئتين وثلاث مئة في الواقع. والمستخدم يلاحظ التأخير بعد مئة أو مئتي ملّي ثانية."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p05",
+   "kicker": "الميل الأخير",
+   "kicker_en": "The last mile",
+   "title": "زمن الميل الأخير",
+   "title_en": "Last-mile latency",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الألياف من 10 إلى 20 ملّي ثانية، والكابل من 15 إلى 40، وDSL من 30 إلى 65",
+    "المجموع إلى أقرب عقدة: من 10 إلى 65 ملّي ثانية"
+   ],
+   "code": " $> traceroute google.com\n traceroute to google.com (74.125.224.102), 64 hops max, 52 byte packets\n 1 10.1.10.1 (10.1.10.1) 7.120 ms 8.925 ms 1.199 ms \n 2 96.157.100.1 (96.157.100.1) 20.894 ms 32.138 ms 28.928 ms\n 3 x.santaclara.xxxx.com (68.85.191.29) 9.953 ms 11.359 ms 9.686 ms\n 4 x.oakland.xxx.com (68.86.143.98) 24.013 ms 21.423 ms 19.594 ms\n 5 68.86.91.205 (68.86.91.205) 16.578 ms 71.938 ms 36.496 ms\n 6 x.sanjose.ca.xxx.com (68.86.85.78) 17.135 ms 17.978 ms 22.870 ms",
+   "code_caption": "مخرجات traceroute: زمن كل قفزة بالملّي ثانية",
+   "extra_css": ".code pre{font-size:23px}",
+   "reveal_at": "auto",
+   "narration": "والمفارقة أن التأخير الأكبر غالبًا في آخر أميال قليلة، لا في عبور المحيطات. أول قفزاتك إلى مزوّد الخدمة تكلّف عشرات الملّي ثانية. وأداة traceroute تكشف المسار قفزة قفزة، وتقيس زمن كل عقدة."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p06",
+   "kicker": "قلب الشبكة",
+   "kicker_en": "The core",
+   "title": "عرض النطاق في الشبكات الأساسية",
+   "title_en": "Bandwidth in core networks",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الليف أنبوب ضوء: عدة أطوال موجية على ليف واحد",
+    "WDM: أكثر من 400 طول موجي في الليف الواحد",
+    "171 Gbit/s لكل قناة، وأكثر من 70 Tbit/s لكل ليف",
+    "الكابل يحمل عدة خيوط: مئات التيرابيت في الثانية"
+   ],
+   "reveal_at": "auto",
+   "narration": "في قلب الشبكة يبدو عرض النطاق بلا حد. الليف أنبوب ضوء رقيق يحمل مئات الأطوال الموجية معًا عبر التقسيم بالطول الموجي، أي WDM. وبأكثر من أربع مئة قناة، يبلغ الليف الواحد أكثر من سبعين تيرابتًا في الثانية."
+  },
+  {
+   "template": "section",
+   "id": "hpbn-latency-bandwidth-p07",
+   "kicker": "حافة الشبكة",
+   "kicker_en": "The edge",
+   "title": "عرض النطاق عند الحافة",
+   "title_en": "Bandwidth at the network edge",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المتاح لك هو أدنى رابط في المسار، لا أعلاه",
+    "المتوسط العالمي أواخر 2015 كان 5.1 Mbps",
+    "كوريا الجنوبية 20.5، والولايات المتحدة 12.6 Mbps",
+    "فيديو HD واحد يحتاج من 2 إلى 10 Mbps حسب الدقة والترميز"
+   ],
+   "reveal_at": "auto",
+   "narration": "عند حافة الشبكة تتغيّر الصورة. المتاح لك هو أدنى رابط في المسار، لا أعلاه. وفي تقارير Akamai أواخر 2015 كان المتوسط العالمي خمسة فاصلة واحد ميغابت في الثانية فقط، بينما فيديو HD واحد يحتاج من اثنين إلى عشرة."
+  },
+  {
+   "template": "takeaway",
+   "id": "hpbn-latency-bandwidth-p08",
+   "eyebrow": "درس الفصل",
+   "eyebrow_en": "The lesson",
+   "title": "زمن الانتقال هو القيد",
+   "title_en": "Latency is the constraint",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "عرض النطاق ينمو: ألياف أكثر، ومسارات جديدة، وWDM أفضل",
+    "زمن الانتقال محدود بالفيزياء: أفضل تحسّن نحو 30 بالمئة",
+    "قصّر المسافة: CDN، وتخزين مؤقت، وجلب مسبق",
+    "صمّم بميزانية زمنية: مئات الملّي ثوانٍ لا أكثر"
+   ],
+   "reveal_at": "auto",
+   "narration": "عرض النطاق ينمو: مزيد من الألياف، وWDM أفضل. أما زمن الانتقال فمحدود بقانون فيزيائي: نحن أصلًا في ثلثي سرعة الضوء، وأقصى ما نرجوه تحسّن بنحو ثلاثين بالمئة. فالحل أن نقصّر المسافة: CDN قريب، وتخزين مؤقت، وجلب مسبق."
+  },
+  {
+   "template": "closing",
+   "id": "hpbn-latency-bandwidth-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوحدات الأساسية لـ TCP",
+   "title_en": "Building Blocks of TCP",
+   "byline": "الفصل الثاني",
+   "url": "/book/hpbn/building-blocks-of-tcp/index/",
+   "note": "High Performance Browser Networking — Ilya Grigorik",
+   "reveal_at": "auto",
+   "narration": "الخلاصة: السرعة ميزة تُقاس بزمن الانتقال وعرض النطاق معًا. وبعد أن عرفنا المكوّنات والحدود، ننتقل إلى الفصل الثاني: الوحدات الأساسية لبروتوكول TCP."
+  }
+ ]
+}

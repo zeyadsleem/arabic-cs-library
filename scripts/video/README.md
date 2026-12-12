@@ -174,6 +174,13 @@ run and puts the waw on the wrong side), and a `?` in a bilingual running head
 (it reorders to the wrong end of the line). Each message names the scene and
 quotes the offending line, so the fix needs no re-reading of the spec.
 
+A number range never goes into an item as digit-dash-digit. This Chromium
+reverses it inside an RTL paragraph: "10-20" can read "20-10" and "15–40" reads
+"40–15", measured on rendered pixels. The guard fails the build on the shape, and
+`esc_mixed` also wraps any range in `<bdi dir="ltr">` so a range that reaches a
+card still reads in order. Write it with a word between the numbers ("بين 200
+و300") or with a comma ("10، 20").
+
 A bilingual running head carries no Latin token inside an Arabic parenthetical.
 The head is plain-escaped on purpose, so `فهرس SQL` inside `(الفصل الأول: ...)`
 flips the brackets and the colon around the Latin run, exactly the way the item
