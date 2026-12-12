@@ -302,6 +302,16 @@
       "sha256": "e5a8dd55c278088d5f9ade0b5905e0d3a4b811dcb112cfa9dde9f296d31c7d5b",
       "added": "2026-12-12"
     },
+    "/book/kinney/ai-development-setup/index/": {
+      "label": "الفيديو الأول · تهيئة بيئة التطوير بالذكاء الاصطناعي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--ai-development-setup--index.mp4",
+      "poster": "/media/kinney/ai-development-setup--index-poster.jpg",
+      "captions": "/media/kinney/ai-development-setup--index.ar.vtt",
+      "duration": "2:45",
+      "bytes": 4218513,
+      "sha256": "64dd9d90f7cfd9422175610e89c4565d82523b50c5716cda0d813e5cedfb3f3f",
+      "added": "2026-12-12"
+    },
     "/book/kinney/ai-development/plan-implement-verify/": {
       "label": "الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--ai-development--plan-implement-verify.mp4",

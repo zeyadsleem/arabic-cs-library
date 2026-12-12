@@ -1,0 +1,234 @@
+{
+ "id": "kinney/ai-development-setup--index",
+ "book": "kinney",
+ "title": "AI Development Setup (النظام هو ما تصممه)",
+ "head_left": "AI Development Setup (تهيئة البيئة)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 10.2
+ },
+ "scenes": [
+  {
+   "id": "kinney-ai-setup-p01",
+   "template": "title",
+   "eyebrow": "دورة تهيئة بيئة التطوير",
+   "eyebrow_en": "AI Development Setup",
+   "title": "النظام هو ما تصممه",
+   "title_en": "You design the system, not just the code",
+   "title_px": 104,
+   "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
+   "lede": "لماذا صار تصميم ما يحيط بالنموذج أهم من اختيار النموذج نفسه.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "محاور حول النموذج"
+    },
+    {
+     "value": "2",
+     "label": "مستودعان تبدأ منهما"
+    },
+    {
+     "value": "1",
+     "label": "منصة اختبار افتراضية"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذا أول درس في دورة تهيئة بيئة التطوير بالذكاء الاصطناعي. والفكرة التي تدور عليها الدورة كلها: النموذج ليس ما تصممه، بل النظام الذي يحيط به."
+  },
+  {
+   "id": "kinney-ai-setup-p02",
+   "template": "section",
+   "kicker": "المسؤولية",
+   "kicker_en": "Responsibility",
+   "title": "لم تتغيّر المسؤولية",
+   "title_en": "Responsibility did not change",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "قد لا تكتب الشيفرة بنفسك",
+    "أو لا تكتب أيًا منها",
+    "لكنك ما زلت مسؤولًا عن النظام الذي ينتجها",
+    "والنظام نفسه هو ما يستحق التصميم"
+   ],
+   "reveal_at": "auto",
+   "narration": "ربما لم تعد تكتب القدر نفسه من الشيفرة، أو لا تكتب أيًا منها. لكنك ما زلت المسؤول عن النظام الذي ينتجها، وذلك النظام هو الشيء الجدير بالتصميم."
+  },
+  {
+   "id": "kinney-ai-setup-p03",
+   "template": "section",
+   "kicker": "أربعة محاور",
+   "kicker_en": "Four things",
+   "title": "ما يحيط بالنموذج",
+   "title_en": "What surrounds the model",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "الأدوات التي يستطيع الوكيل استخدامها",
+    "المعلومات التي يبدأ بها",
+    "ما يبقى من محادثة إلى التي تليها",
+    "الفحوص التي تحدّد ما إذا أنجز العمل"
+   ],
+   "reveal_at": "auto",
+   "narration": "النموذج هو الجزء الذي يتجادل عليه الجميع، لكن الأهم ما يحيط به: الأدوات التي يستطيع الوكيل استخدامها، والمعلومات التي يبدأ بها، وما يبقى من محادثة إلى التي تليها، والفحوص التي تحدّد ما إذا أنجز العمل."
+  },
+  {
+   "id": "kinney-ai-setup-p04",
+   "template": "section",
+   "kicker": "الفحوص",
+   "kicker_en": "The checks",
+   "title": "الفحص يثبت الإنجاز",
+   "title_en": "The check proves the work",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "ليست مسألة ثقة بالنموذج",
+    "بل مسألة دليل على أن العمل تمّ",
+    "وهي المحور الأهم بين الأربعة"
+   ],
+   "reveal_at": "auto",
+   "narration": "ومن بين هذه الأربعة، الفحوص هي الأهم. ليست مسألة ثقة بالنموذج، بل مسألة دليل على أن العمل تمّ فعلًا."
+  },
+  {
+   "id": "kinney-ai-setup-p05",
+   "template": "section",
+   "kicker": "منصة الاختبار",
+   "kicker_en": "The harness",
+   "title": "ما منصة الاختبار",
+   "title_en": "What a harness is",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "برنامج يلتف حول النموذج",
+    "يمنحه الأدوات والصلاحيات",
+    "ويحدّد السياق الذي يقرّر في ضوئه"
+   ],
+   "reveal_at": "auto",
+   "narration": "وما الذي يربط هذه المحاور؟ ما يسمّى منصة الاختبار: برنامج يلتف حول النموذج، فيمنحه الأدوات والصلاحيات، ويحدّد السياق الذي يقرّر في ضوئه."
+  },
+  {
+   "id": "kinney-ai-setup-p06",
+   "template": "section",
+   "kicker": "السياق",
+   "kicker_en": "Context",
+   "title": "ما يراه النموذج",
+   "title_en": "What the model can see",
+   "title_px": 104,
+   "item_px": 40,
+   "item_pad": 26,
+   "items": [
+    "رسائلك",
+    "وتعليماته",
+    "وكل ملف أو مخرَج أمر حتى الآن"
+   ],
+   "reveal_at": "auto",
+   "narration": "والسياق هو كل ما يستطيع النموذج رؤيته حين يقرّر خطوته التالية: رسائلك، وتعليماته، وكل ملف أو مخرَج أمر حتى الآن."
+  },
+  {
+   "id": "kinney-ai-setup-p07",
+   "template": "section",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "منصتان، ومبدأ واحد",
+   "title_en": "Two harnesses, one principle",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "المنصة الافتراضية في هذه الدورة: Claude",
+    "ومنصة Codex من OpenAI تفعل بعض الأمور مختلفة",
+    "الأدوات تتقارب، فمعظم ما تتعلمه ينتقل"
+   ],
+   "reveal_at": "auto",
+   "narration": "المنصة الافتراضية في هذه الدورة هي Claude Code، وأشير إلى المواضع التي تفعل فيها منصة Codex من OpenAI الأمور بطريقة مختلفة. والأدوات تتقارب بسرعة، فمعظم ما تتعلمه هنا ينتقل إلى أي أداة تستخدمها."
+  },
+  {
+   "id": "kinney-ai-setup-p08",
+   "template": "section",
+   "kicker": "تنبيه",
+   "kicker_en": "A caveat",
+   "title": "الأرقام تتغيّر",
+   "title_en": "The numbers will move",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "ما هنا يعكس الأدوات كما كانت في أكتوبر 2026",
+    "المبادئ ثبتت منذ مدة",
+    "الأرقام المحددة لن تثبت"
+   ],
+   "reveal_at": "auto",
+   "narration": "وتنبيه واحد قبل أن نبدأ: كل ما هنا يعكس الأدوات كما كانت في أكتوبر من عام ألفين وستة وعشرين. المبادئ ثبتت منذ مدة، أما الأرقام المحددة فلن تثبت."
+  },
+  {
+   "id": "kinney-ai-setup-p09",
+   "template": "section",
+   "kicker": "مستودعان",
+   "kicker_en": "Two repositories",
+   "title": "من أين تبدأ",
+   "title_en": "Where to start",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "مستودع Repertoire: مهارات ووكلاء وقطع قابلة لإعادة الاستخدام",
+    "مستودع front-desk: صغير، للتجارب الآمنة",
+    "اعمل fork أو clone له وجرّب فيه بحرية"
+   ],
+   "reveal_at": "auto",
+   "narration": "وإن أردت أمثلة عاملة تستعير منها، ففي مستودع Repertoire مجموعة من المهارات والوكلاء والقطع القابلة لإعادة الاستخدام. وإن أردت مكانًا آمنًا للتجربة، فاعمل fork أو clone لمستودع front-desk الصغير، وأطلق وكيلك فيه بحرية."
+  },
+  {
+   "id": "kinney-ai-setup-p10",
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "ما تحمله معك",
+   "title_en": "What to take away",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "أنت مسؤول عن النظام، لا عن الشيفرة وحدها",
+    "أربعة محاور: أدوات، ومعلومات، وحالة، وفحوص",
+    "الفحص هو ما يثبت الإنجاز",
+    "متى أتقنت المحاور بدّلت النموذج بلا ضجيج"
+   ],
+   "reveal_at": "auto",
+   "narration": "خلاصة الدرس: أنت مسؤول عن النظام الذي ينتج الشيفرة، لا عن الشيفرة وحدها. أربعة محاور تحكمه: الأدوات، والمعلومات التي يبدأ بها، وما يبقى من محادثة، والفحوص. والفحص هو ما يثبت الإنجاز، فمتى أتقنت المحاور بدّلت النموذج بلا ضجيج."
+  },
+  {
+   "id": "kinney-ai-setup-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نحو التفكير المنظومي",
+   "title_en": "Towards Systems Thinking",
+   "title_px": 100,
+   "byline": "القسم التالي في هذه الدورة",
+   "url": "/book/kinney/ai-development-setup/why-systems/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي الدرس الأول. والخطوة التالية هي التفكير المنظومي: أن تنظر إلى الأدوات والفحوص كنظام واحد، لا كخطوات متفرقة."
+  }
+ ],
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--index.md",
+  "page_commit": "33eb46d4affa7b8c9b29cc672858ffe156f19fad",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "version": 1
+}

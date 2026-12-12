@@ -40,3 +40,32 @@ class OneInternalPause(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RunTogether(unittest.TestCase):
+    """Two sentences spoken without a pause must not squeeze each other."""
+
+    TEXT = ("هذه جملة طويلة نسبيًا تشرح الفكرة الأولى بوضوح. "
+            "وهذه جملة ثانية طويلة أيضًا تشرح الفكرة الثانية.")
+
+    def test_no_cue_exceeds_the_rate_limit(self):
+        cues = captions.build_cues([(0.0, 11.0, self.TEXT)], [(6.6, 7.0)])
+        self.assertEqual(len(cues), 2)
+        for start, end, text in cues:
+            self.assertLessEqual(len(text) / (end - start), 20.0 + 1e-6)
+            self.assertGreaterEqual(end - start, 1.1 - 1e-6)
+
+    def test_a_distant_pause_does_not_move_the_boundary(self):
+        # The two sentences are the same length, so the boundary belongs near the
+        # middle of the span. The pause sits at 6.8, more than a second past it,
+        # and snapping to it used to drag the boundary into the second sentence.
+        cues = captions.build_cues([(0.0, 11.0, self.TEXT)], [(6.6, 7.0)])
+        boundary = cues[0][1]
+        self.assertLess(abs(boundary - 5.5), 0.6)
+        self.assertGreater(abs(boundary - 6.8), 1.0)
+
+    def test_cues_still_tile_the_paragraph(self):
+        cues = captions.build_cues([(0.0, 11.0, self.TEXT)], [(6.6, 7.0)])
+        self.assertAlmostEqual(cues[0][0], 0.0)
+        self.assertAlmostEqual(cues[-1][1], 11.0)
+        self.assertAlmostEqual(cues[0][1], cues[1][0])
