@@ -67,6 +67,10 @@ def esc_mixed(text: str) -> str:
     turns "scheme->number" into "scheme-&gt;number", and isolating Latin
     afterwards cuts the entity in half, so the card showed "number;gt&-scheme".
     """
+    # Card text is not markdown, so a backtick would print as itself. Drop it
+    # here as well as in the gate: the contents between the ticks are already a
+    # Latin segment, which the loop below isolates.
+    text = text.replace("`", "")
     out, pos = [], 0
     for m in LATIN_SEGMENT.finditer(text):
         seg = m.group(0)

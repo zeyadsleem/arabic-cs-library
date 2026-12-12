@@ -1,0 +1,225 @@
+{
+ "id": "backend-first-principles/what-is-backend",
+ "book": "backend-first-principles",
+ "title": "What a backend is and how a request reaches it (ما الخلفية وكيف يصل إليها الطلب)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter three · Name to process (الفصل الثالث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/what-is-backend--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-what-is-backend-p01",
+   "eyebrow": "الفصل الثالث · ما الخلفية",
+   "eyebrow_en": "Chapter three · What a backend is",
+   "title": "ما الخلفية وكيف يصل إليها الطلب",
+   "title_en": "What a backend is and how a request reaches it",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "تعريفٌ بسيط، ثم صورةٌ كاملة: طلبٌ واحد من المتصفح إلى الشيفرة.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "قفزات من المتصفح إلى العملية"
+    },
+    {
+     "value": "443 / 80",
+     "label": "المنفذان اللذان يعنيان كل شيء"
+    },
+    {
+     "value": "1",
+     "label": "طلب نتتبّعه خطوة خطوة"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 20,
+   "narration": "نبدأ من التعريف الذي يعرفه كل من كتب سطرًا في الخلفية: خادم يستمع لطلبات HTTP أو WebSocket أو gRPC على منفذ مفتوح، فيخدم ملفات وصورًا وJSON. التعريف صحيح، لكنه لا يُريك الأجزاء."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p02",
+   "kicker": "التعريف التقليدي",
+   "kicker_en": "The textbook definition",
+   "title": "خادم يستمع",
+   "title_en": "A server that listens",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "حاسوب يستمع لطلبات HTTP أو WebSocket أو gRPC",
+    "على منفذ مفتوح يمكن الوصول إليه عبر الإنترنت",
+    "يخدم محتوى: ملفات ثابتة وصورًا و JSON",
+    "تعريف صحيح، لكنه يسمّي كل شيء ولا يفكّك شيئًا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "الخادم في التعريف حاسوب يستمع لطلبات HTTP أو WebSocket أو gRPC على منفذ مفتوح، ويخدم محتوى: ملفات ثابتة وصورًا وJSON. ولاحظ ما يفعله هذا التعريف: يسمّي كل شيء ولا يفكّك شيئًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p03",
+   "kicker": "طريقة الدرس",
+   "kicker_en": "How the lesson works",
+   "title": "طلب واحد من البداية إلى الشيفرة",
+   "title_en": "One request, end to end",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نفتح أدوات الشبكة ونتتبّع كل قفزة",
+    "كل ما بعده في السلسلة تفصيل لقفزة واحدة",
+    "القفزات تُنسى، فالدرس يثبّتها بالعين"
+   ],
+   "reveal_at": 2.2,
+   "duration": 20,
+   "narration": "لذلك لا يشرح الدرس الخلفية بالكلام، بل يتتبّع طلبًا واحدًا من المتصفح إلى الشيفرة، بأدوات الشبكة مفتوحة، وكل قفزة على حدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p04",
+   "kicker": "القفزة الأولى",
+   "kicker_en": "Leap one",
+   "title": "اسم النطاق",
+   "title_en": "The name",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نطاق فرعي يُسأل عنه خادم DNS أولًا",
+    "سجل A يشير إلى عنوان IP",
+    "سجل CNAME يشير إلى اسم نطاق آخر",
+    "في المثال: عنوان IP لخادم EC2 في AWS"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "القفزة الأولى اسم النطاق. نطاق فرعي مثل backend-demo يُسأل عنه خادم DNS أولًا، وسجلاته بسيطة: سجل A يشير إلى عنوان IP، وسجل CNAME يشير إلى اسم نطاق آخر. وفي المثال يشير النطاق الفرعي إلى عنوان IP لخادم EC2 في AWS."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p05",
+   "kicker": "القفزة الثانية",
+   "kicker_en": "Leap two",
+   "title": "الجدار الناري",
+   "title_en": "The firewall",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مجموعة أمان في AWS تحدّد المنافذ المسموح بها",
+    "المنفذ 443 لبروتوكول HTTPS و80 لبروتوكول HTTP",
+    "إن لم يُسمح بهما حجب AWS الطلب قبل الخادم"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "ثم الجدار الناري: مجموعة أمان في AWS تحدّد المنافذ المسموح بها. ومنفذان يعنيان كل شيء هنا: 443 لبروتوكول HTTPS، و80 لبروتوكول HTTP. وإن لم يُسمح بهما حجب AWS الطلب قبل أن يصل إلى الحاسوب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p06",
+   "kicker": "القفزة الثالثة",
+   "kicker_en": "Leap three",
+   "title": "الوكيل العكسي",
+   "title_en": "The reverse proxy",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "خادم يقف أمام خوادم أخرى ويجمع الإعدادات",
+    "nginx يستمع على المنفذ 80 ويعيد التوجيه إلى 443",
+    "شهادة TLS تلقائيًا عبر certbot",
+    "server_name يحدّد النطاق، ثم التحويل إلى 3001"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "ثم الوكيل العكسي: خادم يقف أمام خوادم أخرى ليجمع التحويلات والإعدادات في مكان واحد. nginx يستمع على المنفذ 80 ويعيد التوجيه إلى 443، ويأخذ شهادة TLS تلقائيًا عبر certbot، ثم يقرأ server_name ليعرف النطاق، ويحوّل الطلب إلى المنفذ 3001 حيث يعمل تطبيق Node."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p07",
+   "kicker": "القفزة الأخيرة",
+   "kicker_en": "The last leap",
+   "title": "العملية نفسها",
+   "title_en": "The process itself",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "pm2 يدير عمليتين: للواجهة الأمامية وللخلفية",
+    "localhost:3001/users من داخل الخادم يعطي الاستجابة نفسها",
+    "هذه القفزة هي التي تُنسى عادة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والقفزة الأخيرة هي التي تُنسى عادة: العملية نفسها. pm2 يدير عمليتين، واحدة للواجهة الأمامية وأخرى للخلفية. ولو ناديت localhost:3001/users من داخل الخادم لحصلت على الاستجابة نفسها التي وصلت من الإنترنت."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-what-is-backend-p08",
+   "kicker": "لماذا تهمّ القفزات",
+   "kicker_en": "Why the leaps matter",
+   "title": "أين تبحث حين يتعطّل شيء",
+   "title_en": "Where to look when it breaks",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "خطأ DNS لا يشبه خطأ جدار ناري",
+    "خطأ nginx لا يشبه خطأ التطبيق",
+    "استجابة تصل من الإنترنت ولا تصل من localhost",
+    "من يعرف القفزات يعرف موضع البحث"
+   ],
+   "reveal_at": 2.2,
+   "duration": 30,
+   "narration": "ولماذا يتعلّم المهندس هذا؟ لأن الجواب يظهر حين يخطئ شيء. من يعرف القفزات يعرف أين يبحث: خطأ DNS لا يشبه خطأ جدار ناري، وخطأ nginx لا يشبه خطأ التطبيق، واستجابة تصل من الإنترنت ولا تصل من localhost تعني أن المشكلة في الطبقات بينهما، لا في الشيفرة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-what-is-backend-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الصورة الكاملة لا التعريف",
+   "title_en": "The whole picture, not the definition",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "التعريف يجعلك تكتب شيفرة",
+    "الصورة الكاملة تجعلك تُشغّل نظامًا",
+    "كل درس بعده تفصيل لقفزة واحدة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "الخلاصة أن التعريف الذي يقول خادم يستمع يجعلك تكتب شيفرة، أما الصورة الكاملة فتجعلك تُشغّل نظامًا. وكل درس يأتي بعد هذا سيكون تفصيلًا لواحدة من هذه القفزات."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-what-is-backend-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا نحتاج الخلفية أصلًا",
+   "title_px": 96,
+   "byline": "الفصل الرابع: لماذا نتعلّم هندسة الخلفية من المبادئ الأولى",
+   "url": "/book/backend-first-principles/benefits/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 18,
+   "narration": "ويبقى سؤال مؤجّل: إن كان هذا كل ما تفعله الخلفية، فلماذا نحتاجها أصلًا؟ ولماذا لا نكتب منطقها في الواجهة الأمامية؟ هذا ما يجيب عنه الفصل التالي."
+  }
+ ]
+}

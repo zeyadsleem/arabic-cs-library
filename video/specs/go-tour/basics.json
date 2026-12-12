@@ -1,0 +1,228 @@
+{
+ "id": "go-tour/basics--index",
+ "book": "go-tour",
+ "title": "Packages, variables, and functions (الحزم والمتغيرات والدوال)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 2 · Packages and variables (الفصل الثاني · الحزم والمتغيرات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "scenes": [
+  {
+   "id": "go-tour-basics-p01",
+   "template": "title",
+   "eyebrow": "الوحدة الثانية في الجولة",
+   "eyebrow_en": "The tour's second module",
+   "title": "الحزم والمتغيرات والدوال",
+   "title_en": "Packages, variables, and functions",
+   "title_px": 96,
+   "byline": "سبعة عشر درسًا · أساس كل برنامج Go",
+   "lede": "من الحزمة التي يبدأ منها التنفيذ، إلى الاستيراد والأسماء المصدّرة، ثم الدوال والمتغيرات والأنواع والثوابت.",
+   "stats": [
+    {
+     "value": "17",
+     "label": "درسًا في الوحدة"
+    },
+    {
+     "value": "main",
+     "label": "الحزمة التي يبدأ منها التنفيذ"
+    },
+    {
+     "value": ":=",
+     "label": "صيغة التصريح المختصرة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20.1,
+   "narration": "نبدأ الوحدة الثانية من جولة Go: الأساس الذي يقوم عليه كل برنامج، من الحزم والاستيراد إلى الدوال والمتغيرات والأنواع. سبعة عشر درسًا قصيرة، ونقطة البداية فيها جميعًا حزمة واحدة."
+  },
+  {
+   "id": "go-tour-basics-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · الحزم",
+   "kicker_en": "Lesson 1 · Packages",
+   "title": "كل برنامج يبدأ من حزمة",
+   "title_en": "Every program starts in a package",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل برنامج Go يتكوّن من حزم",
+    "التنفيذ يبدأ في الحزمة main",
+    "اسم الحزمة هو آخر جزء من مسار الاستيراد",
+    "وملفات حزمة math/rand تبدأ بتصريح package"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.1,
+   "narration": "كل برنامج Go يتكوّن من حزم، والتنفيذ يبدأ في الحزمة main. واسم الحزمة هو آخر جزء من مسار الاستيراد، فملفات حزمة math/rand تبدأ بتصريح package، لا باسم المسار كله."
+  },
+  {
+   "id": "go-tour-basics-p03",
+   "template": "section",
+   "kicker": "الدرس الأول · المثال",
+   "kicker_en": "Lesson 1 · The example",
+   "title": "برنامج كامل",
+   "title_en": "A complete program",
+   "title_px": 96,
+   "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"math/rand\"\n)\n\nfunc main() {\n\tfmt.Println(\"My favorite number is\", rand.Intn(10))\n}",
+   "code_caption": "من الصفحة: البرنامج الأول في الوحدة، يستورد fmt وmath/rand",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "هذا أول برنامج في الوحدة، كما هو في الصفحة: يستورد fmt للطباعة وmath/rand للأرقام العشوائية، ثم يطبع في main عددًا عشوائيًا من صفر إلى تسعة."
+  },
+  {
+   "id": "go-tour-basics-p04",
+   "template": "section",
+   "kicker": "الدرس الثاني · الاستيراد",
+   "kicker_en": "Lesson 2 · Imports",
+   "title": "ما تصله من حزمة أخرى",
+   "title_en": "What you can reach from another package",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "صيغة الاستيراد المجمّعة بين قوسين هي الأسلوب المستحسن",
+    "الاسم المصدّر يبدأ بحرف كبير",
+    "Pizza و Pi مصدّران من حزمة math، أما pizza و pi فلا",
+    "من خارج الحزمة لا تصل إلا إلى الأسماء المصدّرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "narration": "ثم الاستيراد: الصيغة المستحسنة تجمع الاستيرادات بين قوسين. والأسماء المصدّرة تبدأ بحرف كبير، مثل Pi في حزمة math، وما لا يبدأ بحرف كبير لا يصل من خارج حزمته."
+  },
+  {
+   "id": "go-tour-basics-p05",
+   "template": "section",
+   "kicker": "الدرس الثالث · الدوال",
+   "kicker_en": "Lesson 3 · Functions",
+   "title": "النوع بعد اسم الوسيط",
+   "title_en": "The type comes after the name",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الدالة تستقبل صفرًا من الوسائط أو أكثر",
+    "النوع يأتي بعد اسم الوسيط",
+    "الوسائط المتجاورة من نوع واحد يُكتب نوعها مرة واحدة",
+    "والدالة ترجع نتيجة أو أكثر، ويمكن تسمية قيم الإرجاع"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.2,
+   "narration": "والدوال تستقبل صفرًا من الوسائط أو أكثر، والنوع يأتي بعد اسم الوسيط، والوسائط المتجاورة من نوع واحد يُكتب نوعها مرة واحدة. والدالة ترجع نتيجة أو أكثر."
+  },
+  {
+   "id": "go-tour-basics-p06",
+   "template": "section",
+   "kicker": "الدرس الثالث · نتائج متعددة",
+   "kicker_en": "Lesson 3 · Multiple results",
+   "title": "دالة ترجع قيمتين",
+   "title_en": "A function that returns two values",
+   "title_px": 96,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc swap(x, y string) (string, string) {\n\treturn y, x\n}\n\nfunc main() {\n\ta, b := swap(\"hello\", \"world\")\n\tfmt.Println(a, b)\n}",
+   "code_caption": "من الصفحة: swap ترجع السلسلتين معكوستين",
+   "reveal_at": "auto",
+   "duration": 15.6,
+   "narration": "هنا ترجع الدالة swap سلسلتين معكوستين، ويستقبلهما main في متغيرين جديدين. الإرجاع المتعدد جزء من صياغة الدالة نفسها، لا حيلة في المُصرِّف."
+  },
+  {
+   "id": "go-tour-basics-p07",
+   "template": "section",
+   "kicker": "الدرس الرابع · المتغيرات",
+   "kicker_en": "Lesson 4 · Variables",
+   "title": "التصريح عن المتغيرات",
+   "title_en": "Declaring variables",
+   "title_px": 92,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "var تصرّح بقائمة متغيرات، والنوع في نهاية التصريح",
+    "والتصريح يكون على مستوى الحزمة أو على مستوى الدالة",
+    "ومع تعبير تهيئة يمكن حذف النوع",
+    "والصيغة المختصرة بديل عن var داخل الدوال وحدها"
+   ],
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "أما المتغيرات فتُصرَّح بـ var، والنوع في نهاية التصريح، على مستوى الحزمة أو الدالة، ومع تعبير تهيئة يُحذف النوع. وداخل الدوال وحدها تستخدم الصيغة المختصرة."
+  },
+  {
+   "id": "go-tour-basics-p08",
+   "template": "section",
+   "kicker": "الدرس الرابع · المثال",
+   "kicker_en": "Lesson 4 · The example",
+   "title": "التصريح المختصر",
+   "title_en": "The short declaration",
+   "title_px": 96,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar i, j int = 1, 2\n\tk := 3\n\tc, python, java := true, false, \"no!\"\n\n\tfmt.Println(i, j, k, c, python, java)\n}",
+   "code_caption": "من الصفحة: تصريح كامل ثم تصريح مختصر في دالة واحدة",
+   "reveal_at": "auto",
+   "duration": 16.2,
+   "narration": "مثال الصفحة: تصريح كامل بـ var، ثم تصريح مختصر لثلاثة متغيرات في سطر واحد. داخل الدالة يعمل الاثنان، وخارجها لا تعمل الصيغة المختصرة."
+  },
+  {
+   "id": "go-tour-basics-p09",
+   "template": "section",
+   "kicker": "الدرس الخامس · الأنواع",
+   "kicker_en": "Lesson 5 · Types",
+   "title": "القيم الصفرية",
+   "title_en": "Zero values",
+   "title_px": 92,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar i int\n\tvar f float64\n\tvar b bool\n\tvar s string\n\tfmt.Printf(\"%v %v %v %q\\n\", i, f, b, s)\n}",
+   "code_caption": "من الصفحة: أربعة متغيرات بلا قيمة ابتدائية، تُطبع بقيمها الصفرية",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "والأنواع الأساسية int وfloat64 وbool وstring. وما يُصرَّح بلا قيمة يأخذ قيمته الصفرية: صفر للعدد، وfalse للمنطقي، وسلسلة فارغة للنص. والتحويل بين الأنواع صريح دائمًا."
+  },
+  {
+   "id": "go-tour-basics-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس أدوات للبداية",
+   "title_en": "Five tools to start with",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الحزمة main هي نقطة البداية",
+    "الأسماء المصدّرة وحدها تعبر بين الحزم",
+    "الدوال ترجع أكثر من قيمة، والنوع بعد الاسم",
+    "var للتصريح، والصيغة المختصرة داخل الدوال",
+    "الأنواع صريحة، والقيم الصفرية مضمونة"
+   ],
+   "note": "بقية الوحدة: استنتاج النوع، والثوابت، والثوابت العددية.",
+   "reveal_at": "auto",
+   "duration": 18.8,
+   "narration": "خمس أدوات تبقى: الحزمة main نقطة البداية، والأسماء المصدّرة وحدها تعبر بين الحزم، والدوال ترجع أكثر من قيمة، ثم var والصيغة المختصرة، وأنواع صريحة وقيم صفرية مضمونة."
+  },
+  {
+   "id": "go-tour-basics-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الأنواع إلى التدفق",
+   "title_en": "From types to flow control",
+   "title_px": 96,
+   "byline": "الوحدة الثالثة · تعليمات التحكم في التدفق",
+   "url": "/book/go-tour/flowcontrol/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "reveal_at": "auto",
+   "duration": 13.0,
+   "narration": "بهذا تنتهي الوحدة الثانية. في التالية ننتقل إلى تعليمات التحكم في التدفق: for وif وswitch، وتأجيل التنفيذ defer."
+  }
+ ],
+ "provenance": {
+  "page": "src/lib/tour/translations/basics.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

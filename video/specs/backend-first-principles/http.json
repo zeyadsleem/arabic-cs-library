@@ -1,0 +1,226 @@
+{
+ "id": "backend-first-principles/http",
+ "book": "backend-first-principles",
+ "title": "What HTTP is, how it evolved, how its messages look (ما HTTP ورسائله)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter five · The protocol (الفصل الخامس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/http--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-http-p01",
+   "eyebrow": "الفصل الخامس · بروتوكول HTTP",
+   "eyebrow_en": "Chapter five · The HTTP protocol",
+   "title": "فهم HTTP",
+   "title_en": "What HTTP is, how it evolved, how its messages look",
+   "title_px": 112,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أول ما تلمسه كل طلب: الوسيط الذي تتكلم به المتصفحات مع الخوادم.",
+   "stats": [
+    {
+     "value": "90%",
+     "label": "من الشيفرة القائمة تستعمله"
+    },
+    {
+     "value": "2",
+     "label": "فكرتان يقوم عليهما البروتوكول"
+    },
+    {
+     "value": "4",
+     "label": "نسخ للبروتوكول"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 20,
+   "narration": "بعد الخريطة وما الخلفية، نبدأ من أول ما تلمسه كل طلب: بروتوكول HTTP. في هذا الفصل يقول المؤلف لماذا نبدأ من هنا، وعلى أي فكرتين يقوم البروتوكول، وكيف تبدو رسائله."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p02",
+   "kicker": "لماذا نبدأ من هنا",
+   "kicker_en": "Why we start here",
+   "title": "الوسيط الذي تتكلم به الشبكة",
+   "title_en": "The language of the web",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الخلفية واسعة، والمؤلف يختار ما تستعمله الأغلبية",
+    "تسعون في المائة من الشيفرة القائمة",
+    "وهو أكثر البروتوكولات استعمالًا بين العميل والخادم"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "الخلفية واسعة، ولو أراد المؤلف أن يشرح كل مكوّن فيها لقضى سنوات. لذلك يختار ما تستعمله الأغلبية، تسعون في المائة من الشيفرة القائمة، ويبدأ بأولها: الوسيط الذي تتكلم به المتصفحات مع الخوادم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p03",
+   "kicker": "الفكرة الأولى",
+   "kicker_en": "The first idea",
+   "title": "انعدام الحالة",
+   "title_en": "Statelessness",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا ذاكرة للبروتوكول في تفاعلاته السابقة",
+    "كل طلب يحمل رؤوسه وعنوان مورده وطريقته",
+    "وبعد أن يردّ الخادم ينسى الطلب",
+    "فالطلب مكتفٍ بذاته"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "الفكرة الأولى انعدام الحالة: لا ذاكرة للبروتوكول في تفاعلاته السابقة. كل طلب يحمل معه كل ما يحتاجه الخادم لمعالجته: الرؤوس، وعنوان المورد، والطريقة. وبعد أن يردّ الخادم ينسى الطلب، فالطلب مكتفٍ بذاته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p04",
+   "kicker": "فائدتان",
+   "kicker_en": "Two gains",
+   "title": "البساطة والتوسّع",
+   "title_en": "Simplicity and scale",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا معلومات جلسة تُخزَّن ولا تعقيد يتبعها",
+    "توزيع الطلبات على عدة خوادم صار سهلًا",
+    "ولو سقط خادم لم تُفقد جلسة",
+    "ونبني الجلسات والرموز حين يلزم أن يبقى التواصل"
+   ],
+   "reveal_at": 2.2,
+   "duration": 28,
+   "narration": "ولانعدام الحالة فائدتان: البساطة، لأن الخادم لا يخزّن معلومات جلسة ولا تعقيدًا يتبعها؛ والتوسّع، فتوزيع الطلبات على عدة خوادم صار سهلًا، ولو سقط خادم لم تُفقد جلسة. ومع ذلك نبني الجلسات والرموز حين يلزم أن يبقى التواصل متصلًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p05",
+   "kicker": "الفكرة الثانية",
+   "kicker_en": "The second idea",
+   "title": "العميل والخادم",
+   "title_en": "Client and server",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العميل متصفح أو تطبيق يبدأ التواصل ويرسل الطلب",
+    "الخادم يستضيف الموارد وينتظر الطلبات",
+    "والقاعدة الثابتة: التواصل يبدأ دائمًا من العميل"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والفكرة الثانية نموذج العميل والخادم: العميل متصفح أو تطبيق يبدأ التواصل ويرسل الطلب، والخادم يستضيف الموارد وينتظر الطلبات. والقاعدة الثابتة أن التواصل يبدأ دائمًا من العميل طلبًا لردّ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p06",
+   "kicker": "تحت الطبقة السابعة",
+   "kicker_en": "Below the application layer",
+   "title": "طبقة التطبيق",
+   "title_en": "The application layer",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "HTTP يعتمد على TCP لأنه لا يضيع الرسائل",
+    "البروتوكول يشترط نقلًا موثوقًا لا يُظهر خطأً",
+    "المهندس الخلفي يعمل في الطبقة السابعة",
+    "وما تحتها شأن هندسة الشبكات"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "ولإرسال طلب واستقبال ردّ يلزم وسيلة اتصال، ولهذا يعتمد HTTP على TCP، لأنه لا يضيع الرسائل. وفي نموذج الطبقات يعمل المهندس الخلفي في الطبقة السابعة، طبقة التطبيق، وما تحتها من مصافحة وتشفير شأن هندسة الشبكات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p07",
+   "kicker": "نسخ البروتوكول",
+   "kicker_en": "Versions",
+   "title": "من النسخة الأولى إلى الثالثة",
+   "title_en": "From 1.0 to 3.0",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "1.0: اتصال جديد مع كل طلب وردّ",
+    "1.1: اتصالات دائمة وترميز القطع",
+    "2.0: تعدّد وتأطير ثنائي وضغط للرؤوس",
+    "3.0: QUIC فوق UDP بلا انسداد في أول السطر"
+   ],
+   "reveal_at": 2.2,
+   "duration": 28,
+   "narration": "ثم نسخ البروتوكول. في النسخة الأولى كان كل طلب يفتح اتصالًا جديدًا. وفي 1.1 جاءت الاتصالات الدائمة وترميز القطع. وفي 2.0 جاء التعدّد والتأطير الثنائي وضغط الرؤوس. وفي 3.0 بُني على QUIC فوق UDP، فقلّ زمن الاستجابة وانتهى الانسداد في أول السطر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-http-p08",
+   "kicker": "الرسالتان",
+   "kicker_en": "The two messages",
+   "title": "سطر البداية والرؤوس والجسم",
+   "title_en": "Start line, headers, body",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "سطر البداية، ثم رأس في كل سطر",
+    "سطر فارغ يعني أن ما قبله قد أُرسل",
+    "ثم الجسم، وهنا JSON في الحالتين",
+    "والجسم أي نوع ينصّ عليه Content-Type"
+   ],
+   "reveal_at": 2.2,
+   "duration": 28,
+   "narration": "ويعرض المؤلف رسالتين مقصودتين بكثرة معطياتهما: رسالة طلب ورسالة ردّ. وفي الاثنتين بنية واحدة: سطر البداية، ثم رؤوس سطرًا لكل رأس، ثم سطر فارغ يعني أن ما قبله قد أُرسل، ثم الجسم. والجسم هنا JSON، لكنه أي نوع ينصّ عليه Content-Type."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-http-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما تحمله كل رسالة",
+   "title_en": "What every message carries",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الطريقة ومسار المورد ونسخة البروتوكول في الطلب",
+    "رمز الحالة وعبارته في الردّ",
+    "وتفاصيل الرؤوس في الدرس التالي"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "سطر البداية في الطلب هو الطريقة ثم مسار المورد ثم نسخة البروتوكول، وفي الردّ هو النسخة ثم رمز الحالة ثم عبارته. وكل ما يلزم تذكّره أن الطرفين ينشئان اتصالًا، وتُرسل الرسائل وتُستقبل."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-http-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرؤوس والأفعال",
+   "title_px": 104,
+   "byline": "القسم التالي: الرؤوس والأفعال في HTTP",
+   "url": "/book/backend-first-principles/http/headers-and-methods/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 18,
+   "narration": "وبقيت تفاصيل الرؤوس والطرق، ثم ما يعنيه كل رمز حالة، ثم CORS والتخزين المؤقت، وهي دروس هذه السلسلة القادمة."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "hono/api--hono",
+ "book": "hono",
+ "title": "App - Hono (التطبيق: Hono)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · App - Hono (فصلًا فصلًا · التطبيق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/api--hono.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-api-p01",
+   "eyebrow": "واجهة البرمجة",
+   "eyebrow_en": "API",
+   "title": "التطبيق: Hono",
+   "title_en": "App - Hono",
+   "title_px": 112,
+   "byline": "الكائن الأول الذي يُستورد ويُستخدم إلى آخر سطر",
+   "lede": "كل ما تبنيه في هونو يبدأ من كائن واحد، واثنتي عشرة دالة عليه.",
+   "stats": [
+    {
+     "value": "12",
+     "label": "دالة على كائن التطبيق"
+    },
+    {
+     "value": "2",
+     "label": "خياران في المنشئ"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "بعد الأدلة ننتقل إلى واجهة البرمجة، ونبدأ من الكائن الأول: التطبيق. يُستورد قبل كل شيء ويُستخدم إلى آخر سطر، وعليه اثنتا عشرة دالة تغطي التوجيه والأخطاء والاختبار. وفهم هذا الكائن يجعل بقية الواجهة تفكّ من نفسها."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p02",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "استيراد ثم كائن",
+   "title_en": "Import, then construct",
+   "title_px": 86,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "يُستورد أولًا، ويُستخدم حتى النهاية",
+    "والمنشئ بلا وسائط يعطيك تطبيقًا جاهزًا",
+    "وتُصدّره كمدخل التطبيق"
+   ],
+   "code": "import { Hono } from 'hono'\n\nconst app = new Hono()\n//...\n\nexport default app // for Cloudflare Workers or Bun",
+   "code_caption": "ستة أسطر من الصفحة نفسها",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:22px}",
+   "narration": "البداية أربعة أسطر: استيراد الكائن، ثم بناء تطبيق بلا وسائط، ثم تصديره كمدخل. هذا التصدير هو ما يعرف به المشغّل من أين يبدأ، سواء كان عمال كلاودفلير أو Bun أو غيرهما."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p03",
+   "kicker": "الطرق",
+   "kicker_en": "Methods",
+   "title": "طرق التوجيه أولًا",
+   "title_en": "The routing methods",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 10,
+   "items": [
+    "طرق HTTP مباشرة، ثم all لكل الطرق، ثم on للطريقة والمسار",
+    "ودالة use للوسائط على مسار"
+   ],
+   "code": "app.HTTP_METHOD([path,]handler|middleware...)\napp.all([path,]handler|middleware...)\napp.on(method|method[], path|path[], handler|middleware...)\napp.use([path,]middleware)\napp.route(path, [app])",
+   "code_caption": "من قائمة الطرق في الصفحة",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:20px}",
+   "narration": "وقسم من هذه الدوال للتوجيه: طرق HTTP بأسمائها، ودالة all لكل الطرق، ودالة on تختار الطريقة والمسار معًا، ودالة use للوسائط، ودالة route التي تدمج تطبيقًا داخل تطبيق. الاختيار بينها مسألة شكل لا قدرة."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p04",
+   "kicker": "غير الموجود",
+   "kicker_en": "Not found",
+   "title": "ردّ 404 بشكلك",
+   "title_en": "Your own 404",
+   "title_px": 86,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "دالة واحدة تُخصّص ردّ الصفحة غير الموجودة",
+    "وتُنادى من التطبيق الأعلى فقط"
+   ],
+   "code": "app.notFound((c) => {\n  return c.text('Custom 404 Message', 404)\n})",
+   "code_caption": "من الصفحة، بلا وسائط إضافية",
+   "reveal_at": "auto",
+   "narration": "وبعد التوجيه تأتي الحالات الخاصة. دالة واحدة تخصّص ردّ الصفحة غير الموجودة، وتأخذ السياق وتعيد نصًّا وحالة. لكن انتبه: تُنادى من التطبيق الأعلى وحده، لا من التطبيقات المدمجة تحته."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p05",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "التقاط ما لم يُلتقط",
+   "title_en": "Uncaught errors",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "يلتقط الخطأ الذي لم يعالجه أحد",
+    "ويعيد ردًّا مخصّصًا",
+    "ومعالج المسار يسبق معالج التطبيق"
+   ],
+   "code": "app.onError((err, c) => {\n  console.error(`${err}`)\n  return c.text('Custom Error Message', 500)\n})",
+   "code_caption": "الشكل كما في هذه الصفحة",
+   "reveal_at": "auto",
+   "narration": "ومعالج الأخطاء يلتقط ما لم يلتقطه أحد: يطبع الخطأ ويعيد ردًّا مخصّصًا. وإن كان للمسار معالجه الخاص، فهو المقدَّم، ومعالج التطبيق يبقى شبكة الأمان الأخيرة."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p06",
+   "kicker": "المدخل",
+   "kicker_en": "The entry point",
+   "title": "fetch هو الباب",
+   "title_en": "fetch is the door",
+   "title_px": 86,
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "دالة fetch هي نقطة الدخول للتطبيق",
+    "وعلى Bun كائن بمنفذ يغلّفها",
+    "وعلى Workers يكفي تصدير التطبيق"
+   ],
+   "code": "export default {\n  fetch(request: Request, env: Env, ctx: ExecutionContext) {\n    return app.fetch(request, env, ctx)\n  },\n}",
+   "code_caption": "الشكل الصريح على عمال كلاودفلير",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:21px}",
+   "narration": "والباب الذي يدخل منه الطلب هو دالة fetch. على عمال كلاودفلير تصدّر كائنًا فيه fetch، وعلى Bun تصدّر كائنًا فيه منفذ ودالة، وأحيانًا يكفي تصدير التطبيق نفسه. الفرق في الغلاف لا في الجوهر."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p07",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "اختبر بلا خادم",
+   "title_en": "Test without a server",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "تمرّر مسارًا أو كائن طلب",
+    "وتعود باستجابة كاملة",
+    "فلا تحتاج خادمًا يعمل لتختبر"
+   ],
+   "code": "test('GET /hello is ok', async () => {\n  const res = await app.request('/hello')\n  expect(res.status).toBe(200)\n})",
+   "code_caption": "من قسم الاختبار في الصفحة",
+   "reveal_at": "auto",
+   "narration": "وأنفع دالة عند الاختبار هي request: تمرّر مسارًا أو كائن طلب كامل، فتعود باستجابة حقيقية. لا خادم يعمل ولا منفذ يُحجز، فالاختبار يبقى سريعًا ويعمل في كل مكان."
+  },
+  {
+   "template": "section",
+   "id": "hono-api-p08",
+   "kicker": "الخيارات",
+   "kicker_en": "Options",
+   "title": "ثلاثة مفاتيح في المنشئ",
+   "title_en": "Three knobs on the constructor",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "strict يفصل /hello عن /hello/ افتراضيًا",
+    "وخيار router يختار الموجّه، والافتراضي SmartRouter",
+    "والأنواع العامة تضبط Bindings للبيئة، ثم Variables للحالة"
+   ],
+   "code": "const app = new Hono({ router: new RegExpRouter() })",
+   "code_caption": "تبديل الموجّه صريح في المنشئ",
+   "reveal_at": "auto",
+   "narration": "وفي المنشئ ثلاثة مفاتيح: الوضع الصارم الذي يفرّق بين مسار ينتهي بشرطة ومسار لا ينتهي بها، وخيار الموجّه الذي يختار التنفيذ والافتراضي فيه ذكي، وأنواع عامة تضبط ما تعطيه البيئة وما تخزّنه في السياق."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-api-p09",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "كائن واحد، حدود واضحة",
+   "title_en": "One object, clear edges",
+   "title_px": 84,
+   "item_px": 35,
+   "item_pad": 18,
+   "items": [
+    "التوجيه والأخطاء والاختبار على كائن واحد",
+    "وكل ما تحته اختيار لا إضافة",
+    "ومن هذا الكائن تُقرأ بقية الواجهة"
+   ],
+   "reveal_at": "auto",
+   "narration": "والدرس أن كائنًا واحدًا يحمل التوجيه والأخطاء والاختبار، وأن كل ما تحته اختيار بين أشكال لا إضافة قدرات. ومن هذا الكائن تُقرأ بقية الواجهة."
+  },
+  {
+   "template": "closing",
+   "id": "hono-api-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هونو لوكلاء البرمجة",
+   "title_en": "Hono for Coding Agents",
+   "title_px": 88,
+   "byline": "الفصل الثامن · الوكلاء",
+   "url": "/book/hono/agents/index/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل الأخير ننظر إلى هونو من الجهة الأخرى: كيف يُقرأ إطار صغير بواجهة معيارية، وما الذي أضافه الفريق ليجعل عمل الوكيل أدق."
+  }
+ ]
+}

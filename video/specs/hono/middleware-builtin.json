@@ -1,0 +1,199 @@
+{
+ "id": "hono/middleware-builtin--index",
+ "book": "hono",
+ "title": "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · Basic auth (فصلًا فصلًا · المصادقة الأساسية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/middleware-builtin--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-middleware-builtin-p01",
+   "eyebrow": "الوسائط المدمجة",
+   "eyebrow_en": "Built-in middleware",
+   "title": "وسيط المصادقة",
+   "title_en": "Basic Auth Middleware",
+   "title_px": 118,
+   "byline": "حماية مسار كامل بكلمة مرور، في سطرين",
+   "lede": "بلا خدمة خارجية، وبلا جلسات، وبلا شيء يعتمد على منصّة بعينها.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "خياران إلزاميان"
+    },
+    {
+     "value": "6",
+     "label": "خيارات بعد الإلزاميين"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا الفصل نتعلّم أول وسيط مدمج: المصادقة الأساسية. سطران يحميان مسارًا كاملًا بكلمة مرور، بلا خدمة خارجية وبلا جلسات، وبلا شيء يعتمد على منصّة بعينها. وهو أبسط وسيط في المكتبة، وأفضل مثال لفهم كيف يعمل الوسيط أصلًا."
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "معيار قديم وراسخ",
+   "title_en": "An old, settled standard",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "المتصفح يرسل اسم المستخدم وكلمة المرور",
+    "والخادم يقارنهما بما عنده",
+    "على منصّات مثل Workers يبدو الأمر معقّدًا",
+    "ومع الوسيط يصير هينًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "الفكرة قديمة وبسيطة: المتصفح يرسل اسم المستخدم وكلمة المرور، والخادم يقارنهما بما عنده. على منصّات مثل Cloudflare Workers يبدو هذا معقّدًا أكثر مما يبدو، ومع هذا الوسيط يصير أمرًا هينًا."
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p03",
+   "kicker": "التركيب",
+   "kicker_en": "Mounting it",
+   "title": "مسار كامل محميّ",
+   "title_en": "A whole path, guarded",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "الاستيراد من مسار منفصل عن النواة",
+    "والتركيب على نمط مسار واحد"
+   ],
+   "code": "import { Hono } from 'hono'\nimport { basicAuth } from 'hono/basic-auth'\n\napp.use(\n  '/auth/*',\n  basicAuth({\n    username: 'hono',\n    password: 'acoolproject',\n  })\n)",
+   "code_caption": "كل طلب تحت المسار المذكور يمرّ على الوسيط أولًا",
+   "reveal_at": "auto",
+   "narration": "نستورد الوسيط من مسار منفصل عن النواة، ثم نركّبه على مسار كامل. كل طلب يقع تحت هذا النمط يمرّ أولًا على الوسيط، فلا يصل إلى المعالج قبل أن يُقبل. وإن فشل التحقّق، يردّ الوسيط وحده، ولا يعرف معالجك أن الطلب جاء.",
+   "extra_css": ".code pre{font-size:22px}"
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p04",
+   "kicker": "التضييق",
+   "kicker_en": "Narrowing it",
+   "title": "مسار واحد وطريقة واحدة",
+   "title_en": "One route, one method",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 12,
+   "items": [
+    "الوسيط على المسار نفسه، لا على ما تحته",
+    "الحذف وحده محميّ، والقراءة مفتوحة"
+   ],
+   "code": "app.get('/auth/page', (c) => {\n  return c.text('Viewing page')\n})\n\napp.delete(\n  '/auth/page',\n  basicAuth({ username: 'hono', password: 'acoolproject' }),\n  (c) => {\n    return c.text('Page deleted')\n  }\n)",
+   "code_caption": "الوسيط بين المسار والمعالج، فلا يمرّ به غيره",
+   "reveal_at": "auto",
+   "narration": "وإن أردت تضييق الحماية أكثر، فضع الوسيط على مسار واحد وطريقة واحدة، لا على كل ما تحته. هنا الحذف وحده محميّ، والقراءة مفتوحة. الوسيط بين المسار والمعالج، فلا يمرّ به غيره.",
+   "extra_css": ".code pre{font-size:22px}"
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p05",
+   "kicker": "القرار",
+   "kicker_en": "Your own check",
+   "title": "أنت من يقبل",
+   "title_en": "You decide who gets in",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 12,
+   "items": [
+    "verifyUser يعطيك القرار",
+    "ترجع true فيُقبل الطلب، وغير ذلك يُرفض"
+   ],
+   "code": "app.use(\n  basicAuth({\n    verifyUser: (username, password, c) => {\n      return (\n        username === 'dynamic-user' && password === 'hono-password'\n      )\n    },\n  })\n)",
+   "code_caption": "دالة واحدة تُرجع منطقيًا، والباقي على الوسيط",
+   "reveal_at": "auto",
+   "narration": "وإن كان لديك مستخدمون في قاعدة بيانات، فالخيار verifyUser يعطيك القرار: تُرجع true فيُقبل الطلب، وغير ذلك يُرفض. والوسيط لا يعرف من أين جئت بالاسم وكلمة المرور.",
+   "extra_css": ".code pre{font-size:22px}"
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p06",
+   "kicker": "الخيارات",
+   "kicker_en": "The options",
+   "title": "قائمة قصيرة",
+   "title_en": "A short list",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاسم وكلمة المرور إلزاميان",
+    "realm يسمّي النطاق في تحدّي المصادقة",
+    "hashFunction يجزّئ المقارنة",
+    "onAuthSuccess ينفّذ شيئًا بعد النجاح"
+   ],
+   "reveal_at": "auto",
+   "narration": "والخيارات قليلة: الاسم وكلمة المرور إلزاميان. ثم realm ليسمّي النطاق في تحدّي المصادقة، وhashFunction لتجزئة المقارنة، وinvalidUserMessage لتصوغ رسالة الرفض، وonAuthSuccess لتنفّذ شيئًا بعد النجاح."
+  },
+  {
+   "template": "section",
+   "id": "hono-middleware-builtin-p07",
+   "kicker": "الوصفة",
+   "kicker_en": "The recipe",
+   "title": "عدة مستخدمين",
+   "title_en": "Several users, one call",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كائن أول يحمل الإعدادات المشتركة",
+    "وبعده كائن لكل مستخدم",
+    "أو ابنِ القائمة من ملف إعدادات",
+    "فلا تبقى كلمات المرور في الشيفرة"
+   ],
+   "reveal_at": "auto",
+   "narration": "ويمكنك تمرير عدة مستخدمين في نداء واحد: كائن أول يحمل الإعدادات المشتركة، وبعده كائنات لكل مستخدم. أو تبنيها من ملف إعدادات، فلا تبقى كلمات المرور في الشيفرة."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-middleware-builtin-p08",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "ترميز لا تشفير",
+   "title_en": "Encoded, not encrypted",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "كلمة المرور تُرسل مرمّزة لا مشفّرة",
+    "فلا تستعملها إلا على HTTPS",
+    "والوسيط يبني على معيار قديم بدل أن يخترع واحدًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "وما يستحق أن يبقى: المصادقة الأساسية ترسل كلمة المرور مرمّزة لا مشفّرة، فلا تستعملها إلا على HTTPS. والوسيط يبني على معيار قديم وراسخ بدل أن يخترع واحدًا."
+  },
+  {
+   "template": "closing",
+   "id": "hono-middleware-builtin-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسائط من طرف ثالث",
+   "title_en": "Third-party middleware",
+   "title_px": 96,
+   "byline": "الفصل الرابع · الوسائط الخارجية",
+   "url": "/book/hono/middleware-third-party/index/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل التالي نخرج من الوسائط المدمجة إلى ما يبنيه الآخرون: المصادقة والتحقّق والمراقبة، في قائمة واحدة طويلة."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "mooc/part-4--1-vscode",
+ "book": "mooc",
+ "title": "The Visual Studio Code editor and the interpreter (المحرر والمفسّر)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-4-1-p01",
+   "eyebrow": "من المتصفح إلى المحرر",
+   "eyebrow_en": "From the browser to an editor",
+   "title": "المحرر والمفسّر",
+   "title_en": "The Editor and the Interpreter",
+   "title_px": 96,
+   "byline": "الجزء 4 · القسم الأول · برمجة بايثون 2026",
+   "lede": "نترك المحرر المدمج في الصفحة: نثبّت محررًا مستقلًّا، ثم نتعلّم المفسّر التفاعلي وأداة التصحيح المدمجة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أدوات في هذا القسم"
+    },
+    {
+     "value": "1",
+     "label": "نقرة واحدة لتشغيل الملف"
+    },
+    {
+     "value": "2",
+     "label": "أمران لإغلاق المفسّر"
+    }
+   ],
+   "narration": "حتى الآن أنجزنا كل التمارين في محرر مدمج داخل صفحة الدورة. هذا مناسب للخطوات الأولى، لكن حان وقت محرر مستقل. في هذا القسم نثبّت Visual Studio Code، ثم نتعلّم المفسّر التفاعلي وأداة التصحيح المدمجة.",
+   "reveal_at": "auto",
+   "duration": 22.4
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p02",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "محرر مستقل",
+   "title_en": "An editor of your own",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "المحرر المدمج يكفي للبداية",
+    "العشرات من المحررات تصلح للبرمجة",
+    "التثبيت: المحرر، ثم إضافة TMC",
+    "الدليل الرسمي يشرح التثبيت والتسليم"
+   ],
+   "narration": "البرمجة في المتصفح مناسبة للبداية، لكن المحرر المستقل يعطي أدوات لا تعطيها الصفحة. عشرات المحررات تصلح، وسنستخدم Visual Studio Code. ثبّت المحرر، ثم إضافة TMC، واختر الدورة بصفة المشروع.",
+   "reveal_at": "auto",
+   "duration": 19.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p03",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "تشغيل الشيفرة",
+   "title_en": "Running your code",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المثلث في الزاوية العليا يشغّل الملف",
+    "برنامج عالق يحتجز الموارد",
+    "المقاطعة توقف أي عملية جارية"
+   ],
+   "code": "mystring = \"Visual Studio CODE\"\nif \"visual studio code\" == mystring.lower():\n    print(\"this was the string I was looking for!\")",
+   "code_caption": "lower توحّد حالة الأحرف قبل المقارنة",
+   "narration": "لتشغيل ملف في المحرر انقر المثلث في الزاوية العليا. وأحيانًا يبقى برنامج يعمل في الخلفية، لأنه ينتظر مُدخَلًا أو يدور في حلقة، فيمنع تشغيل ما بعده. حينها أوقف التنفيذ بمقاطعة العملية الجارية. والمثال هنا يقارن سلسلتين بعد توحيد حالة الأحرف.",
+   "reveal_at": "auto",
+   "duration": 26.3
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p04",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "المفسّر التفاعلي",
+   "title_en": "The interactive interpreter",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ينفّذ السطر فور كتابته",
+    "يعرض قيمة كل تعبير",
+    "الطريقة بلا قيمة لا تطبع شيئًا"
+   ],
+   "code": ">>> numbers = [1,2,3,4,5]\n>>> numbers.reverse()\n>>> numbers\n[5, 4, 3, 2, 1]",
+   "code_caption": "reverse تعدّل القائمة ولا تعيد قيمة",
+   "narration": "أهم أداة بعد المحرر هي المفسّر التفاعلي: تكتب السطر فينفّذه فورًا. لاحظ أن reverse لم تطبع شيئًا، لأنها لا تعيد قيمة، بل تعدّل القائمة نفسها؛ ولهذا كتبنا اسم القائمة لنرى النتيجة.",
+   "reveal_at": "auto",
+   "duration": 20.5
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p05",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "اسأل عن الطرق",
+   "title_en": "Ask for the methods",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "dir تعرض طرق الكائن",
+    "تجاهل ما يبدأ بشرطة سفلية",
+    "جرّب الطريقة في المفسّر"
+   ],
+   "code": ">>> \"TextYteXt\".toupper()\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nAttributeError: 'str' object has no attribute 'toupper'",
+   "code_caption": "اسم خاطئ: المفسّر يقول إنها غير موجودة",
+   "narration": "وإذا تذكرت اسم طريقة تقريبًا، فاسأل المفسّر بدل أن تبحث. الدالة dir تعرض كل الطرق المتاحة، وتجاهل ما يبدأ بشرطتين سفليتين. ثم جرّب الطريقة: هنا toupper خطأ، والصحيح upper.",
+   "reveal_at": "auto",
+   "duration": 19.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p06",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "اقرأ رسالة الخطأ",
+   "title_en": "Reading an error",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "آخر سطر في الرسالة هو نوع الخطأ",
+    "الاسم غير المعرَّف خطأ شائع",
+    "افحص الاسم الذي كتبته"
+   ],
+   "code": ">>> absolute_value(number)\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nNameError: name 'number' is not defined",
+   "code_caption": "الدالة تريد وسيطًا اسمه x",
+   "narration": "ورسالة الخطأ تقرأ من آخر سطر: هنا NameError، أي أن الاسم غير معرَّف. استدعينا الدالة بالاسم number، والدالة تنتظر وسيطًا اسمه x. اقرأ آخر سطر أولًا، ثم ارجع إلى الاسم الذي كتبته.",
+   "reveal_at": "auto",
+   "duration": 21.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-4-1-p07",
+   "kicker": "الجزء 4 · القسم الأول",
+   "kicker_en": "Part 4 · Section 1",
+   "title": "المنقّح المدمج",
+   "title_en": "The built-in debugger",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نقطة توقف توقف التنفيذ عند سطر",
+    "لوحة المتغيّرات تعرض القيم الحالية",
+    "التنفيذ يمضي سطرًا بسطر",
+    "أو استخدم عبارات الطباعة كما اعتدت"
+   ],
+   "narration": "وللمحرر أداة ثالثة: منقّح مرئي. تضع نقطة توقف على سطر، فيتوقف التنفيذ عنده، وتظهر في لوحة المتغيّرات قيمة كل متغيّر نشط، وتمضي سطرًا بسطر. وهو بديل جيد لعبارات الطباعة.",
+   "reveal_at": "auto",
+   "duration": 19.2
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-4-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث أدوات بعد اليوم",
+   "title_en": "Three tools from here on",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "المحرر لكتابة الملفات وتشغيلها",
+    "المفسّر للفحوصات الصغيرة",
+    "المنقّح لرؤية القيم لحظة بلحظة"
+   ],
+   "narration": "لنلخّص. المحرر لكتابة الملفات وتشغيلها، والمفسّر للفحوصات الصغيرة التي لا تستحق ملفًا، والمنقّح لرؤية القيم لحظة بلحظة. جرّب الثلاثة قبل أن تختار ما تعتمد عليه.",
+   "reveal_at": "auto",
+   "duration": 16.6
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-4-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد من الدوال",
+   "title_en": "More functions",
+   "title_px": 96,
+   "byline": "الجزء 4 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-4/2-more-functions/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "صار عندك محرر ومفسّر ومنقّح. في القسم التالي نعود إلى اللغة: المزيد من الدوال، وكيف تُعيد الدالة قيمة، وكيف نستخدمها داخل دوال أخرى.",
+   "reveal_at": "auto",
+   "duration": 15.3
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-4--1-vscode.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

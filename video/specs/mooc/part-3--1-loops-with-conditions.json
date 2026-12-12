@@ -1,0 +1,215 @@
+{
+ "id": "mooc/part-3--1-loops-with-conditions",
+ "book": "mooc",
+ "title": "Loops with Conditions (الحلقات مع الشروط)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 3 · Loops with Conditions (الجزء 3 · الحلقات مع الشروط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-3-1-p01",
+   "eyebrow": "من تكرار دائم إلى شرط",
+   "eyebrow_en": "From endless repetition to a condition",
+   "title": "الحلقات مع الشروط",
+   "title_en": "Loops with Conditions",
+   "title_px": 96,
+   "byline": "الجزء 3 · القسم الأول · برمجة بايثون 2026",
+   "lede": "من حلقة تكرار بلا شرط إلى حلقة بشرط حقيقي: التهيئة، والشرط، والتحديث، ثم سؤال واحد قبل التشغيل.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "خطوات لكل حلقة"
+    },
+    {
+     "value": "1",
+     "label": "تحديث ناقص يكفي للدوران"
+    },
+    {
+     "value": "100",
+     "label": "حدّ في مثال الشرطين"
+    }
+   ],
+   "narration": "في القسم السابق استخدمنا while True وخرجنا بـ break. الآن نجعل الشرط تعبيرًا منطقيًّا حقيقيًّا. يُفحص قبل كل تكرار، وتُنفَّذ الكتلة ما دام صحيحًا، وحين يصبح خاطئًا يمضي البرنامج إلى ما بعد الحلقة.",
+   "reveal_at": "auto",
+   "duration": 21.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p02",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "الحلقة بشرط",
+   "title_en": "A loop with a condition",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الشرط تعبير منطقي",
+    "الكتلة تُنفَّذ ما دام الشرط صحيحًا",
+    "حين يصبح خاطئًا يمضي التنفيذ"
+   ],
+   "code": "a = 1\nwhile a < 5:\n    print(a)\n    a += 1",
+   "code_caption": "الشرط يُفحص قبل كل تكرار",
+   "narration": "نبدأ بأبسط صورة: الشرط أن يكون a أصغر من خمسة. يُفحص الشرط قبل كل تكرار، ويطبع البرنامج a ثم يزيده واحدًا. حين يصبح a خمسة يصير الشرط خاطئًا، فيتوقف التكرار ويمضي التنفيذ بعده.",
+   "reveal_at": "auto",
+   "duration": 21.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p03",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "ثلاث خطوات",
+   "title_en": "Initialisation, condition, update",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التهيئة قبل الدخول إلى الحلقة",
+    "الشرط يحدّد مدة التكرار",
+    "التحديث يقرّب الحلقة من نهايتها"
+   ],
+   "code": "number = int(input(\"Please type in a number: \"))\nwhile number < 10:\n    print(number)\n    number += 1",
+   "code_caption": "تهيئة، ثم شرط، ثم تحديث",
+   "narration": "لكل حلقة ثلاث خطوات: تهيئة قبل الدخول، وهي هنا قراءة العدد؛ ثم شرط يحدّد مدة التكرار؛ ثم تحديث في كل دورة، وهو هنا زيادة العدد واحدًا. التحديث هو الذي يقرّب الحلقة من نهايتها.",
+   "reveal_at": "auto",
+   "duration": 21.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p04",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "حلقة لا نهائية",
+   "title_en": "An endless loop",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "إغفال التحديث يوقف التقدّم",
+    "الشيفرة نفسها تتكرّر بلا نهاية",
+    "لا بد من إيقاف التنفيذ يدويًّا"
+   ],
+   "code": "number = 1\nwhile number < 10:\n    print(number)",
+   "code_caption": "بلا تحديث: يطبع 1 إلى ما لا نهاية",
+   "narration": "وأشهر خطأ إغفال التحديث. هنا لا تتغيّر قيمة number أبدًا، فيبقى الشرط صحيحًا، وتتكرّر القطعة نفسها بلا نهاية حتى توقف التنفيذ. والحل سطر واحد: number += 1.",
+   "reveal_at": "auto",
+   "duration": 17.9
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p05",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "كتابة الشروط",
+   "title_en": "Writing conditions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أي تعبير منطقي شرط صالح",
+    "الشرطان هنا يجب أن يصدقا معًا",
+    "بمُدخَل 28 تنتهي عند 37"
+   ],
+   "code": "while number < 100 and number % 5 != 0:\n    print(number)\n    number += 3",
+   "code_caption": "يطبع كل ثالث عدد حتى يتحقق أحد الشرطين",
+   "narration": "والشرط يمكن أن يكون أي تعبير منطقي، أو دمجًا منه. هنا يطبع البرنامج كل ثالث عدد، ما دام أقل من مئة وغير قابل للقسمة على خمسة. بمُدخَل ثمانية وعشرين تنتهي الحلقة عند سبعة وثلاثين، لأن العدد التالي أربعون.",
+   "reveal_at": "auto",
+   "duration": 25.0
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p06",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "هل تنتهي الحلقة",
+   "title_en": "Will the loop end",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسأل دائمًا: هل تنتهي الحلقة",
+    "الخطوة 2 تتجاوز العدد 10 من الفردي",
+    "بمُدخَل 4 تنتهي عند 8"
+   ],
+   "code": "number = int(input(\"Please type in a number: \"))\nwhile number != 10:\n    print(number)\n    number += 2",
+   "code_caption": "المساواة بالضبط: قد لا تتحقق أبدًا",
+   "narration": "واسأل نفسك دائمًا: هل تنتهي الحلقة؟ هنا الشرط أن يصل العدد إلى عشرة بالضبط، والخطوة اثنان. بمُدخَل أربعة تنتهي الحلقة عند ثمانية، وبمُدخَل فردي لا تتحقق المساواة أبدًا، فتصير الحلقة لا نهائية.",
+   "reveal_at": "auto",
+   "duration": 21.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-1-p07",
+   "kicker": "الجزء 3 · القسم الأول",
+   "kicker_en": "Part 3 · Section 1",
+   "title": "ثبّت المُدخَل",
+   "title_en": "Hard-code the input",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اختبر بمُدخَل ثابت بدل كتابته كل مرة",
+    "ثم أعد قراءة المُدخَل",
+    "هكذا تعزل الخطأ عن الإدخال"
+   ],
+   "code": "# during testing\nlimit = 8  # int(input(\"Upper limit\"))",
+   "code_caption": "من نصائح التصحيح في القسم",
+   "narration": "ومن نصائح التصحيح أن تثبّت المُدخَل في الشيفرة أثناء الاختبار. بدّل قراءة المُدخَل بقيمة ثابتة، فتكفي إعادة التشغيل بدل كتابة العدد في كل مرة. وحين يعمل البرنامج، أعد قراءة المُدخَل.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-3-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات تجعل الحلقة تعمل",
+   "title_en": "Three steps that make a loop work",
+   "title_px": 84,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "تهيئة، ثم شرط، ثم تحديث",
+    "الشرط يُفحص قبل كل تكرار",
+    "وقبل التشغيل: هل ستنتهي؟"
+   ],
+   "narration": "لنلخّص. الحلقة تحتاج تهيئة قبل الدخول، وشرطًا يُفحص قبل كل تكرار، وتحديثًا يقرّبها من النهاية. أضف إلى ذلك سؤالًا واحدًا قبل أن تشغّل: هل ستنتهي؟",
+   "reveal_at": "auto",
+   "duration": 16.6
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-3-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العمل مع السلاسل النصية",
+   "title_en": "Working with strings",
+   "title_px": 88,
+   "byline": "الجزء 3 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-3/2-working-with-strings/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "بهذا تعرف كيف تُبنى الحلقة الشرطية من ثلاث خطوات. في القسم التالي ننتقل إلى السلاسل النصية: كيف نمرّ على حروفها، ونقارن بينها، ونقطّعها.",
+   "reveal_at": "auto",
+   "duration": 15.3
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-3--1-loops-with-conditions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

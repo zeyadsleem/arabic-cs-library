@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/path",
+ "book": "backend-first-principles",
+ "title": "Expectations, story, implementation, production (طريق المهندس: ثلاث مراحل)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter two · The engineer's road (الفصل الثاني: طريق المهندس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/path--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-path-p01",
+   "eyebrow": "الفصل الثاني · طريق المهندس",
+   "eyebrow_en": "Chapter two · The engineer's road",
+   "title": "طريق المهندس: ثلاث مراحل",
+   "title_en": "Expectations, story, implementation, production",
+   "title_px": 92,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "عقدٌ قبل أن نبدأ: ما ستتعلّمه، وبأيّ ترتيب، وكيف تعرف أنك وصلت.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مراحل الطريق"
+    },
+    {
+     "value": "2",
+     "label": "نسختان: Node.js و Go"
+    },
+    {
+     "value": "1",
+     "label": "عقد قبل البداية"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 20,
+   "narration": "هذه الحلقة القصيرة ليست درسًا في التقنية، بل عقدٌ بين السلسلة ومشاهدها: ما الذي ستتعلّمه، وبأيّ ترتيب، وكيف تعرف أنك وصلت."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p02",
+   "kicker": "قبل أن نبدأ",
+   "kicker_en": "Before we start",
+   "title": "عقدٌ لا درس",
+   "title_en": "A contract, not a lesson",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "ليس درسًا في التقنية، بل اتّفاق على الطريق",
+    "ما ستتعلّمه، وبأيّ ترتيب، وكيف تعرف أنك وصلت",
+    "يُقرأ أولًا لأنه يفسّر ترتيب كل ما بعده"
+   ],
+   "reveal_at": 2.2,
+   "duration": 20,
+   "narration": "والترتيب ليس اعتباطًا. الطريق مبنيّ على ثلاث مراحل، ولكل مرحلة شرطها، ومعرفة موضعك منها هي التي تحوّل المشاهدة إلى تقدّم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p03",
+   "kicker": "المرحلة الأولى",
+   "kicker_en": "Stage one",
+   "title": "القصة والفلسفة",
+   "title_en": "The story and the philosophy",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "قصة هندسة الخلفية والفلسفات التي تقف خلفها",
+    "كيف تعمل الأجزاء معًا وكيف تتخاطب الآلات",
+    "الغرض: الصورة الكاملة لنظام إنتاجي"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "المرحلة الأولى هي التي أنت فيها الآن: القصة والفلسفة، والأسئلة الكبيرة، وكيف تعمل الأجزاء معًا وكيف تتخاطب الآلات. الغرض أن ترى الصورة الكاملة لنظام إنتاجي، وأن تُقدّر ما تخفيه عنك اللغات والأطر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p04",
+   "kicker": "شرط المرحلة الأولى",
+   "kicker_en": "The condition",
+   "title": "مهارات تتجاوز الإطار",
+   "title_en": "Skills beyond the framework",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "من يعرف النمط المشترك ينقل معرفته",
+    "من يعرف الإطار وحده يبدأ من الصفر في كل انتقال",
+    "المهارة المستقلة عن اللغة هي ما يُحمل معك"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والشرط الأهم في هذه المرحلة أن تكون المهارات مستقلّة عن اللغة. من يعرف النمط المشترك بين تطبيقات الخلفية ينقل معرفته حين يتغيّر الإطار، ومن يعرف الإطار وحده يبدأ من الصفر في كل انتقال."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p05",
+   "kicker": "المرحلة الثانية",
+   "kicker_en": "Stage two",
+   "title": "التنفيذ",
+   "title_en": "The implementation",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "كيف تجتمع المبادئ في تطبيق واحد",
+    "نسختان: Node.js و Go",
+    "لكل مبدأ فيديو تنفيذ يقابله"
+   ],
+   "reveal_at": 2.2,
+   "duration": 28,
+   "narration": "حين تصفو الأساسيات ويظهر النمط المشترك، يبدأ التنفيذ: كيف تجتمع هذه المبادئ في تطبيق واحد، وكيف تبدو في شيفرة حقيقية. وهنا قرار صريح: نسختان، واحدة بـ Node.js وأخرى بـ Go. ولكل مبدأ فيديو تنفيذ يقابله في السلسلة الأخرى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p06",
+   "kicker": "المرحلة الثالثة",
+   "kicker_en": "Stage three",
+   "title": "مشاريع إنتاجية",
+   "title_en": "Production projects",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "مشاريع كاملة بمعايير الصناعة",
+    "أنظمة من صفر مستخدم إلى مليون",
+    "صيانتها على مدى سنوات هي الاختبار"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "ثم المرحلة التي تُقاس بها السلسلة: مشاريع كاملة من أولها إلى آخرها، بمعايير الصناعة وأفضل ممارساتها. أنظمة تبدأ من صفر مستخدم وتصل إلى مليون، ويستطيع الناس صيانتها على مدى سنوات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-path-p07",
+   "kicker": "كيف تستعمل الدرس",
+   "kicker_en": "How to use it",
+   "title": "ثلاثة قرارات",
+   "title_en": "Three decisions",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "اعرف موضعك: أنت في مرحلة المفاهيم",
+    "اسأل: أي جزء يبقى صحيحًا لو غيّرت اللغة",
+    "الطريق ثلاث مراحل، لا درس واحد"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "ثلاثة قرارات تخرج بها من هذه الدقائق. الأول أن تعرف موضعك: أنت في مرحلة المفاهيم، فلا تتعجّل الشيفرة ولا تحسب غيابها نقصًا. والثاني أن تقرأ كل درس وأنت تسأل: أي جزء من هذا يبقى صحيحًا لو غيّرت اللغة غدًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-path-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "متى تصير مهندس خلفية",
+   "title_en": "When you can call yourself one",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "إذا استوعبت المفاهيم وبنيت المشاريع",
+    "المرحلة الثالثة اختبار ما قبلها",
+    "العقد يُوفى في نهاية الطريق، لا في أوله"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والثالث أن الطريق طويل بثلاث مراحل لا بدرس واحد، وأن المرحلة الثالثة ليست ترفًا، بل هي الاختبار الحقيقي لما قبلها. في نهاية الطريق، إن استوعبت المفاهيم وبنيت المشاريع، تستطيع أن تسمّي نفسك مهندس خلفية."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-path-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما الخلفية وكيف يصل إليها الطلب",
+   "title_px": 96,
+   "byline": "الفصل الثالث: ما الخلفية وكيف تعمل ولماذا نحتاجها",
+   "url": "/book/backend-first-principles/what-is-backend/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 18,
+   "narration": "وهذا كل ما يلزم قبل أن نبدأ. في الفصل التالي ندخل السؤال الأول: ما الخلفية، وكيف يصل إليها الطلب، ولماذا لا تستطيع الواجهة الأمامية أن تحمل منطقها."
+  }
+ ]
+}

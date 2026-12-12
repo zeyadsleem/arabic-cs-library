@@ -1,0 +1,214 @@
+{
+ "id": "mit-6100l/lecture-04-loops-strings-guess-and-check-binary",
+ "book": "mit-6100l",
+ "title": "Lecture 4: Loops over Strings, Guess-and-Check, and Binary (المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 4 of 26 (المحاضرة 4 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.8
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "الحلقات والتخمين",
+   "title_en": "Loops, guess-and-check, and binary",
+   "title_px": 104,
+   "byline": "المحاضرة 4 · د. آنا بيل",
+   "lede": "ثلاثة أشياء تنفتح اليوم: الحلقة على النص، والبحث بالتخمين، وكيف يخزّن الحاسوب الأعداد.",
+   "stats": [
+    {
+     "value": "47",
+     "label": "شريحة في المحاضرة"
+    },
+    {
+     "value": "10",
+     "label": "أسطر لأطول مثال"
+    }
+   ],
+   "id": "mit-6100l-l04-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة الرابعة تجمع ثلاثة موضوعات: الحلقة التي تمرّ على نص، والبحث بالتخمين، وكيف يخزّن الحاسوب الأعداد. ثلاثتها تعود إلى فكرة واحدة: الحلقة تنفّذ خوارزمية."
+  },
+  {
+   "template": "section",
+   "kicker": "الخروج المبكّر",
+   "kicker_en": "Leaving early",
+   "title": "الأمر break",
+   "title_en": "The break statement",
+   "title_px": 100,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يقطع الحلقة من داخلها",
+    "لا ينتظر انتهاء الشرط"
+   ],
+   "code": "mysum = 0\nfor i in range(5, 11, 2):\n    mysum += i\n    if mysum == 5:\n        break\n    mysum += 1\nprint(mysum)",
+   "code_caption": "من الشريحة 4",
+   "id": "mit-6100l-l04-p02",
+   "reveal_at": "auto",
+   "narration": "أحيانًا نريد الخروج من الحلقة قبل نهايتها. الأمر break يقطع الحلقة فورًا. في المثال نجمع أعدادًا، وحين يصل المجموع إلى خمسة نتوقّف، فلا نكمل بقية الدورات."
+  },
+  {
+   "template": "section",
+   "kicker": "السلاسل والحلقات",
+   "kicker_en": "Strings and loops",
+   "title": "الحلقة على النص",
+   "title_en": "Looping over a string",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "المرور على الفهارس بطول النص",
+    "أو المرور على المحارف مباشرة",
+    "الصيغة الأقصر تفحص محرفًا واحدًا"
+   ],
+   "code": "s = \"demo loops - fruit loops\"\nfor char in s:\n    if char in 'iu':\n        print(\"There is an i or u\")",
+   "code_caption": "من الشريحة 6",
+   "id": "mit-6100l-l04-p03",
+   "reveal_at": "auto",
+   "narration": "الحلقة تمرّ على النص محرفًا محرفًا. يمكننا أن نمرّ على الفهارس بـ range وطول النص، أو نمرّ على المحارف مباشرة. والصيغة الأخيرة أقصر: إن كان المحرف من i أو u نطبع."
+  },
+  {
+   "template": "section",
+   "kicker": "التخمين والتحقّق",
+   "kicker_en": "Guess-and-check",
+   "title": "البحث بالتخمين",
+   "title_en": "Searching by guessing",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "خمّن، ثم تحقّق، ثم زد التخمين",
+    "الحلقة هي الخوارزمية كلها"
+   ],
+   "code": "guess = 0\nx = int(input(\"Enter an integer: \"))\nwhile guess**2 < x:\n    guess = guess + 1\nif guess**2 == x:\n    print(\"Square root of\", x, \"is\", guess)\nelse:\n    print(x, \"is not a perfect square\")",
+   "code_caption": "من الشريحة 18",
+   "id": "mit-6100l-l04-p04",
+   "reveal_at": "auto",
+   "narration": "التخمين والتحقّق خوارزمية بسيطة: نخمّن، ثم نتحقّق، ثم نزيد التخمين. هنا نبحث عن الجذر التربيعي: نجرّب الأعداد من صفر، ونتوقّف حين يصبح مربع التخمين أكبر من العدد أو مساويًا له."
+  },
+  {
+   "template": "section",
+   "kicker": "الجذر التكعيبي",
+   "kicker_en": "The cube root",
+   "title": "الجذر التكعيبي",
+   "title_en": "The cube root",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "المدى من صفر إلى العدد",
+    "كل تخمين يُكعَّب ويُقارن",
+    "بلا نتيجة: ليس مكعّبًا كاملًا"
+   ],
+   "code": "cube = int(input(\"Enter an integer: \"))\nfor guess in range(cube+1):\n    if guess**3 == cube:\n        print(\"Cube root of\", cube, \"is\", guess)",
+   "code_caption": "من الشريحة 27",
+   "id": "mit-6100l-l04-p05",
+   "reveal_at": "auto",
+   "narration": "نفس الفكرة بحلقة for: نجرّب كل تخمين في مدى من صفر إلى العدد نفسه، وإن وجدنا تخمينًا مكعّبه يساوي العدد فقد وجدنا الجذر. وإن انتهت الحلقة بلا نتيجة، فالعدد ليس مكعّبًا كاملًا."
+  },
+  {
+   "template": "section",
+   "kicker": "حلقة داخل حلقة",
+   "kicker_en": "A loop inside a loop",
+   "title": "مساحة البحث",
+   "title_en": "The search space",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [],
+   "code": "for alyssa in range(11):\n    for ben in range(11):\n        for cindy in range(11):\n            total = (alyssa + ben + cindy == 10)\n            two_less = (ben == alyssa-2)\n            twice = (cindy == 2*alyssa)\n            if total and two_less and twice:\n                print(f\"Alyssa sold {alyssa} tickets\")\n                print(f\"Ben sold {ben} tickets\")\n                print(f\"Cindy sold {cindy} tickets\")",
+   "code_caption": "من الشريحة 31",
+   "id": "mit-6100l-l04-p06",
+   "reveal_at": "auto",
+   "narration": "حين يكون المجهول أكثر من واحد، نضع حلقة داخل حلقة: كل قيمة لأليسا تُجرَّب مع كل قيم بن، ومع كل زوج كل قيم سيندي. هذا يسمّى مساحة البحث، وكلفتها تتضاعف مع كل مستوى."
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا الثنائية",
+   "kicker_en": "Why binary matters",
+   "title": "عشرة أعشار",
+   "title_en": "Ten tenths",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "العشري لا يُخزَّن بدقّة",
+    "المقارنة التامة تفشل",
+    "الحاسوب يخزّن أقرب عدد"
+   ],
+   "code": "x = 0\nfor i in range(10):\n    x += 0.1\nprint(x == 1)\nprint(x, '==', 10*0.1)",
+   "code_caption": "من الشريحة 37",
+   "id": "mit-6100l-l04-p07",
+   "reveal_at": "auto",
+   "narration": "لماذا يهمّنا التمثيل الثنائي؟ لأن الأعداد العشرية لا تُخزَّن بدقّة. نجمع عشرة أعشار، ونتوقّع واحدًا، فيأتي الاختبار كاذبًا. الحاسوب يخزّن ما يقرب من العدد، لا العدد نفسه."
+  },
+  {
+   "template": "section",
+   "kicker": "التحويل إلى ثنائي",
+   "kicker_en": "Converting to binary",
+   "title": "من العشري إلى الثنائي",
+   "title_en": "From decimal to binary",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اقسم على اثنين وخذ الباقي",
+    "الباقي يُوضع في المقدّمة"
+   ],
+   "code": "result = ''\nif num == 0:\n    result = '0'\nwhile num > 0:\n    result = str(num%2) + result\n    num = num//2",
+   "code_caption": "من الشريحة 44",
+   "id": "mit-6100l-l04-p08",
+   "reveal_at": "auto",
+   "narration": "لتحويل عدد إلى ثنائي نكرّر القسمة على اثنين: نأخذ الباقي، ونضعه في مقدّمة النتيجة، ثم نقسم قسمة صحيحة. الحلقة تتوقّف حين يصبح العدد صفرًا، فيبقى الناتج سلسلة من الآحاد والأصفار."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المحاضرة",
+   "eyebrow_en": "What today added",
+   "title": "ثلاث أفكار تبقى",
+   "title_en": "Three ideas to keep",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "break يقطع الحلقة قبل نهايتها",
+    "التخمين يجرّب حتى يجد أو ينفد",
+    "الثنائي يفسّر أخطاء الأعداد العشرية"
+   ],
+   "id": "mit-6100l-l04-p09",
+   "reveal_at": "auto",
+   "narration": "خلاصة: break يقطع الحلقة قبل نهايتها، والتخمين يجرّب حتى يجد الجواب أو تنفد مساحة البحث. والتمثيل الثنائي يفسّر لماذا تخيب مقارنة الأعداد العشرية."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفاصلة العائمة",
+   "title_en": "Floating point",
+   "title_px": 100,
+   "byline": "المحاضرة 5 · الأعداد العشرية العائمة وطرق التقريب",
+   "url": "/book/mit-6100l/lecture-05/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l04-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة نأخذ الأعداد العشرية العائمة على جدّ: كيف تُخزَّن، ولماذا تخطئ، وكيف نقرّب ونقارن بأمان."
+  }
+ ],
+ "provenance": {
+  "page": "content/mit-6100l/lecture-04--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-04--notes.md"
+ }
+}

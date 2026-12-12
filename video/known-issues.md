@@ -56,3 +56,73 @@ stay as they are, so the page keeps playing.
 Measured 2026-12-12: 42 of 44 cue boundaries in the file sit within 0.05s of a
 pause midpoint in the extracted audio, so the defect is local and the audio is
 the one the captions were timed against.
+
+## Five published videos show a glued Arabic prefix on a card
+
+The render gate now fails a spec whose item glues an Arabic letter to a Latin
+token (`وhono/adapter`, `لـC`). The waw keeps its place, but its final form reads
+as a Latin letter, so the card shows `hono/adapterg` and `CJ`; one space fixes it.
+Thirty-nine items in 29 specs were corrected to the spaced form on 2026-12-12.
+
+These five are the only corrected specs whose video is on a page today. Their
+frames were rendered before the fix, so the glue is still on screen. Each needs
+one re-render and re-upload to match its spec; nothing else about the video is
+wrong, and the debt is recorded here so the rebuild can be batched.
+
+| book | page | asset | label |
+| --- | --- | --- | --- |
+| backend-first-principles | `/book/backend-first-principles/benefits/index/` | `backend-first-principles--benefits--index.mp4` | الفيديو الرابع · ما تكسبه من المبادئ الأولى |
+| backend-first-principles | `/book/backend-first-principles/what-is-backend/index/` | `backend-first-principles--what-is-backend--index.mp4` | الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب |
+| go-tour | `/book/go-tour/flowcontrol/index/` | `go-tour--flowcontrol--index.mp4` | الفيديو الأول · تعليمات التحكم في التدفق |
+| hpbn | `/book/hpbn/primer-on-latency-and-bandwidth/index/` | `hpbn--primer-on-latency-and-bandwidth--index.mp4` | الفيديو الأول · زمن الانتقال وعرض النطاق |
+| mit-6100l | `/book/mit-6100l/lecture-02/index/` | `mit-6100l--lecture-02--index.mp4` | الفيديو الثاني · السلاسل والتفرّع |
+
+Two more things to know about the 29. `fullstack-open-ar`
+(`0-b-fundamentals-of-web-apps`) was built and uploaded as
+`fullstack-open-ar--0-b-fundamentals-of-web-apps.mp4`, but no page plays it, so
+its spec fix lands before anything shows it. The other 23 corrected specs have no
+asset in the release at all: 19 mathematics-for-cs lessons, ostep/cpu-api,
+go-tour/basics and tanstack-form/index. They were fixed ahead of their first
+build, so no video carries them.
+
+Logged 2026-12-12.
+
+## A mux cut off mid audio-raise leaves two files and no poster or captions
+
+If the mux stage dies while it is raising the level, the output directory holds a
+finished-looking `<lesson>.mp4` next to a partial `<lesson>.raise.mp4`, with no
+poster and no captions. Do not try to resume from either: delete both files and
+re-run the mux stage, since the segments are already on disk and the resume
+cache will not redo them.
+
+    $ rm <out>/<lesson>.mp4 <out>/<lesson>.raise.mp4
+    $ python3 scripts/video/build.py --spec ... --out ... --stage mux --resume
+
+The mux stage now refuses this state instead of leaving it to a gate: a leftover
+`<video>.raise.mp4` stops the run before it reuses anything, and a mux that ends
+without a poster fails at the mux. Both messages print the two files to delete
+and the command to re-run.
+
+Reported twice by the worker that built /book/mit-6100l/lecture-05 and
+lecture-06, 2026-12-12.
+
+## hono/guides, one caption cue sits about a second early at 15.1 chars/second
+
+`/book/hono/guides/index/` ships captions where cue 17 runs at 15.1 chars/second
+against the 24 ceiling, so the gate passes it. These clips speak at 10-11
+chars/second, which means one cue probably starts about a second before its
+words. That is under the ceiling, so it is not a caption-layout bug: the sentence
+needs splitting at a clause in the spec and the clip re-voiced, and nobody is
+spending a re-voice on it now. Recorded so the next pass over hono knows.
+
+Measured 2026-12-12, after regenerating the four hono sidecars on main's caption
+rule: concepts 21.1 -> 12.1 chars/second, middleware-builtin cue 11 starts 1.72s
+later, helpers and guides came out byte-identical and were left alone.
+
+## hono/api was rendered before its spec lost the glue
+
+`hono--api--hono.mp4` (2:48, the App lesson) was built from a spec whose cards
+carried two glued items, `وall` and `وVariables`. The spec is corrected now, so a
+rebuild is clean, but the delivered frames still show the waw touching the Latin
+token where it reads as part of it. Either re-render before wiring that page, or
+accept two cards with the glue on screen and let the rebuild batch cover it.

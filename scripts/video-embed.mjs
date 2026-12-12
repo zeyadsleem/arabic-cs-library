@@ -57,6 +57,38 @@ const mb = (bytes) => `${(bytes / 1e6).toFixed(2)} MB`;
 const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'));
 const sha256 = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
+/**
+ * Fetch a release asset and refuse unless it serves what we were told it holds.
+ *
+ * A map entry is a promise that a page plays a video. If the asset is not there
+ * yet, the promise is broken in a way no gate can see: the build is clean, the
+ * page renders, and the player sits on nothing. So the URL is checked here,
+ * before a single byte of the map is touched, and a 404, a short body or a
+ * different hash stops the run.
+ */
+async function verifyRemoteAsset(url, bytes, sha) {
+  let res;
+  try {
+    res = await fetch(url, { redirect: 'follow' });
+  } catch (err) {
+    die(`${url} could not be fetched (${err.message}); nothing written.`);
+  }
+  if (res.status !== 200) {
+    die(`${url} answers ${res.status}${res.status === 404 ? ' (not uploaded yet, or the name is wrong)' : ''}; nothing written.\n`
+      + 'Probe again once the uploader says it is up; an entry that points at nothing is worse than no entry.');
+  }
+  const body = Buffer.from(await res.arrayBuffer());
+  const got = createHash('sha256').update(body).digest('hex');
+  if (bytes && body.length !== bytes) {
+    die(`${url} served ${body.length} bytes, not the ${bytes} we were told; nothing written.`);
+  }
+  if (sha && got !== sha.toLowerCase()) {
+    die(`${url} hashes to ${got}, not the ${sha} we were told; nothing written.\n`
+      + 'The upload may still be in flight, or this is a different build than the one quoted.');
+  }
+  return { bytes: body.length, sha256: got };
+}
+
 function findLesson(bookId, chapterKey, slug) {
   // The site renders from the generated manifest, not from content/library.json
   // (which holds the books but no chapters). Checking the manifest is checking
@@ -95,6 +127,10 @@ function mediaBytes(exclude = []) {
 }
 
 function main() {
+  return mainAsync();
+}
+
+async function mainAsync() {
   const bookId = value('book');
   const chapterKey = value('chapter');
   const slug = value('slug');
@@ -137,6 +173,12 @@ function main() {
   // the captions. --mp4 stays the in-repo form.
   const srcUrl = value('src-url');
   if (srcUrl && !/^https?:\/\//i.test(srcUrl)) die(`--src-url must be an absolute http(s) URL: ${srcUrl}`);
+  const declaredBytes = Number(value('bytes') || 0);
+  const declaredSha = (value('sha') || '').toLowerCase();
+  if (srcUrl && (!declaredBytes || !declaredSha)) {
+    die('--src-url needs --bytes and --sha: this tool fetches the asset and refuses to record a URL it could not verify.\n'
+      + 'A page that plays a missing or different file is worse than a page with no video.');
+  }
   const mp4 = value('mp4');
   if (!srcUrl && (!mp4 || !existsSync(mp4))) die(`--mp4 or --src-url is required (--mp4 must exist; got ${mp4})`);
   if (mp4 && !existsSync(mp4)) die(`--mp4 does not exist: ${mp4}`);
@@ -144,6 +186,14 @@ function main() {
   const vtt = value('vtt');
   if (poster && !existsSync(poster)) die(`--poster does not exist: ${poster}`);
   if (vtt && !existsSync(vtt)) die(`--vtt does not exist: ${vtt}`);
+
+  // Before anything is copied or recorded: the asset has to serve, at the size
+  // and hash we were told, or there is nothing to wire.
+  let verified = null;
+  if (srcUrl) {
+    verified = await verifyRemoteAsset(srcUrl, declaredBytes, declaredSha);
+    console.log(`verified ${srcUrl}: 200, ${verified.bytes} bytes, sha ${verified.sha256.slice(0, 12)}`);
+  }
 
   const mp4Bytes = srcUrl ? Number(value('bytes') || 0) : statSync(mp4).size;
   if (!srcUrl && mp4Bytes > PER_FILE_REPORT_BYTES) {
@@ -229,4 +279,4 @@ function writeMap(map) {
   writeFileSync(MAP_PATH, JSON.stringify(body, null, 2) + '\n');
 }
 
-main();
+main().catch((err) => die(err?.stack || String(err)));

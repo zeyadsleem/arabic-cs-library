@@ -19,6 +19,10 @@ CHROME = os.environ.get("CHROME", "google-chrome")
 SCALE = 1.25          # render at 2400x1350, downscale to 1080p: keeps type crisp
 STAGE = (1920, 1080)
 
+# Bumped whenever the probe measures something new, so a card rendered by an
+# older probe is rendered again instead of passing on a check it never ran.
+PROBE_VERSION = 2
+
 PROBE_JS = r"""
 <script>
 window.addEventListener('load', async () => {
@@ -90,14 +94,31 @@ window.addEventListener('load', async () => {
       line: worst.t.slice(0, 90), lineW: Math.round(worst.w),
     });
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow, leaks, clippedX }));
+  // A running head that wraps to a second line grows past the rule and over the
+  // card, and nothing else sees it: the box gets taller instead of clipping, so
+  // the overflow check passes. Count the visual lines by their top edge.
+  const headLines = [];
+  document.querySelectorAll('.head > div').forEach((el) => {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const tops = new Set();
+    for (const r of range.getClientRects()) {
+      if (r.width > 0.5) tops.add(Math.round(r.top));
+    }
+    if (tops.size > 1) {
+      headLines.push({ text: (el.textContent || '').trim(), lines: tops.size });
+    }
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines }));
 });
 </script>
 """
 
 
 def _inject(html: str) -> str:
-    return html.replace("</body>", PROBE_JS + "</body>")
+    return html.replace("</body>",
+                        PROBE_JS.replace("__PROBE_VERSION__", str(PROBE_VERSION))
+                        + "</body>")
 
 
 def _chrome(args, timeout=90):
@@ -123,9 +144,17 @@ def card_is_stale(out_png: str, html: str) -> bool:
         return True
     try:
         with open(out_png + ".html.sha256", encoding="utf-8") as fh:
-            return fh.read().strip() != card_hash(html)
+            if fh.read().strip() != card_hash(html):
+                return True
     except OSError:
         return True          # no record of what produced it: render it again
+    # The HTML is unchanged, but the probe that looked at it may be older than
+    # the checks the gate now runs.
+    try:
+        with open(out_png + ".probe.json", encoding="utf-8") as fh:
+            return json.load(fh).get("probe") != PROBE_VERSION
+    except (OSError, json.JSONDecodeError):
+        return True
 
 
 def render(html: str, out_png: str, workdir: str, name: str) -> dict:

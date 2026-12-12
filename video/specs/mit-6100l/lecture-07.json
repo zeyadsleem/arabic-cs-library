@@ -1,0 +1,211 @@
+{
+ "id": "mit-6100l/lecture-07-decomposition-abstraction-functions",
+ "book": "mit-6100l",
+ "title": "Lecture 7: Decomposition, Abstraction, and Functions (المحاضرة 7: التفكيك والتجريد والدوال)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 7 of 26 (المحاضرة 7 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.8
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-07--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-07--notes.md"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "التفكيك والدوال",
+   "title_en": "Decomposition, abstraction, and functions",
+   "title_px": 100,
+   "byline": "المحاضرة 7 · د. آنا بيل",
+   "lede": "نكتب البرنامج قطعًا صغيرة لكل قطعة اسم ومعنى، فنفهمها ونختبرها وحدها.",
+   "stats": [
+    {
+     "value": "53",
+     "label": "شريحة في المحاضرة"
+    },
+    {
+     "value": "1",
+     "label": "سطر للدالة الأخيرة"
+    }
+   ],
+   "id": "mit-6100l-l07-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة السابعة عن التفكيك والتجريد والدوال. الفكرة أن نكتب البرنامج قطعًا صغيرة لكل قطعة اسم ومعنى، فنفهمها ونختبرها منفصلة عن بقية البرنامج."
+  },
+  {
+   "template": "section",
+   "kicker": "التجريد",
+   "kicker_en": "Abstraction",
+   "title": "إخفاء التفاصيل",
+   "title_en": "Hiding the details",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "نستعمل الدالة دون قراءة شيفرتها",
+    "نعرف ما تأخذه وما تعيده",
+    "الإخفاء يجعل البرامج الكبيرة ممكنة"
+   ],
+   "code": "max(1,4)\nabs(-3)\nlen(\"mom's spaghetti\")",
+   "code_caption": "من الشريحة 7",
+   "id": "mit-6100l-l07-p02",
+   "reveal_at": "auto",
+   "narration": "التجريد يعني أن نستعمل الشيء دون أن نعرف كيف يعمل. حين نكتب max أو abs أو len لا نرى شيفرتها، بل نعرف فقط ما تأخذه وما تعيده. هذا الإخفاء هو ما يجعل البرامج الكبيرة ممكنة."
+  },
+  {
+   "template": "section",
+   "kicker": "كتابة دالة",
+   "kicker_en": "Writing a function",
+   "title": "التعريف الكامل",
+   "title_en": "The full definition",
+   "title_px": 96,
+   "code": "def is_even( i ):\n    \"\"\"\n    Input: i, a positive int\n    Returns True if i is even, otherwise False\n    \"\"\"\n    if i%2 == 0:\n        return True\n    else:\n        return False",
+   "code_caption": "من الشريحة 13",
+   "id": "mit-6100l-l07-p03",
+   "reveal_at": "auto",
+   "narration": "نكتب الدالة بالكلمة def ثم اسمها ثم المعاملات. ونضع في أوّلها وصفًا بين ثلاث علامات تنصيص: ماذا تأخذ وماذا تعيد. ثم الجسم: إن كان العدد زوجيًا نعيد True، وإلا نعيد False."
+  },
+  {
+   "template": "section",
+   "kicker": "الاختصار",
+   "kicker_en": "The shortcut",
+   "title": "من عشرة أسطر إلى سطر",
+   "title_en": "Ten lines into one",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الشرط يعطي قيمة بوليانية أصلًا",
+    "إعادته مباشرة تغني عن التفرّع",
+    "الوظيفة نفسها بلا تغيير"
+   ],
+   "code": "def is_even( i ):\n    \"\"\"\n    Input: i, a positive int\n    Returns True if i is even, otherwise False\n    \"\"\"\n    return i%2 == 0",
+   "code_caption": "من الشريحة 16",
+   "id": "mit-6100l-l07-p04",
+   "reveal_at": "auto",
+   "narration": "لكن هذا الجسم كله زائد. الشرط يعطي قيمة بوليانية أصلًا، فإعادته مباشرة تغني عن التفرّع. الدالة كلها تصير سطرًا واحدًا، ووظيفتها لم تتغيّر."
+  },
+  {
+   "template": "section",
+   "kicker": "الاستدعاء",
+   "kicker_en": "Calling it",
+   "title": "كيف تستدعي دالة",
+   "title_en": "How to call a function",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الاسم ثم المعامل بين قوسين",
+    "التعريف وحده لا ينفّذ شيئًا",
+    "القيمة المعادة تُربط أو تُطبع"
+   ],
+   "code": "def is_even( i ):\n    return i%2 == 0\n\nis_even(3)",
+   "code_caption": "من الشريحة 20",
+   "id": "mit-6100l-l07-p05",
+   "reveal_at": "auto",
+   "narration": "بعد التعريف نستدعي الدالة باسمها ومعاملها بين قوسين. القيمة التي تعيدها يمكن ربطها باسم أو طباعتها أو استعمالها في تعبير. والتعريف وحده لا ينفّذ شيئًا حتى نستدعي."
+  },
+  {
+   "template": "section",
+   "kicker": "الصندوق الأسود",
+   "kicker_en": "The black box",
+   "title": "ندخل قيمة ونخرج قيمة",
+   "title_en": "In goes a value, out comes one",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نستدعيها بأعداد مختلفة",
+    "لا يهمّنا ما يجري في الداخل"
+   ],
+   "code": "def is_even( i ):\n    print(\"inside is_even\")\n    return i%2 == 0\n\na = is_even(3)\nb = is_even(10)\nc = is_even(123456)",
+   "code_caption": "من الشريحة 28",
+   "id": "mit-6100l-l07-p06",
+   "reveal_at": "auto",
+   "narration": "فكّر في الدالة صندوقًا أسود: نضع فيه قيمة، ونأخذ منه قيمة. يمكننا استدعاؤها ثلاث مرات بأعداد مختلفة، ولا يهمّنا ما يجري في الداخل. هذا ما يعنيه التجريد عمليًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الدالة داخل الحلقة",
+   "kicker_en": "A function inside a loop",
+   "title": "الشيفرة تقرأ كجملة",
+   "title_en": "The code reads like a sentence",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاسم يحمل المعنى",
+    "التفاصيل باقية في مكان واحد",
+    "التغيير يقع في موضع واحد"
+   ],
+   "code": "print(\"Numbers between 1 and 10: even or odd\")\nfor i in range(1,10):\n    if is_even(i):\n        print(i, \"even\")\n    else:\n        print(i, \"odd\")",
+   "code_caption": "من الشريحة 31",
+   "id": "mit-6100l-l07-p07",
+   "reveal_at": "auto",
+   "narration": "وهنا يظهر نفع التفكيك: نستدعي is_even داخل حلقة، فيصير السطر يقرأ كجملة: إن كان العدد زوجيًا اطبع زوجيًا، وإلا اطبع فرديًا. الشيفرة تصف الفكرة لا التفاصيل."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المحاضرة",
+   "eyebrow_en": "What today added",
+   "title": "ثلاث أفكار تبقى",
+   "title_en": "Three ideas to keep",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التجريد يخفي التفاصيل",
+    "الدالة: اسم ومدخلات ومخرج",
+    "التفكيك يقسّم البرنامج قطعًا"
+   ],
+   "id": "mit-6100l-l07-p08",
+   "reveal_at": "auto",
+   "narration": "ثلاث أفكار: التجريد يخفي التفاصيل، والدالة لها اسم ومدخلات ومخرج واحد، والتفكيك يقسّم البرنامج قطعًا لكل منها معنى. ومعًا تجعل البرنامج الطويل مقروءًا."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "كيف تكتب دالة",
+   "eyebrow_en": "How to write one",
+   "title": "على الورق أولًا",
+   "title_en": "Paper first",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "حالة اختبار بسيطة أولًا",
+    "ثم البنية الكبرى والحلقة",
+    "اختبر، وأضف طباعة عند الغموض"
+   ],
+   "id": "mit-6100l-l07-p09",
+   "reveal_at": "auto",
+   "narration": "وحين تكتب دالة، ابدأ بورقة: حالة اختبار بسيطة، ثم بنية كبيرة، ثم حلقة، ثم اختبر. وإن جاءت نتيجة غريبة فأضف جمل طباعة وتتبّع القيم حتى تجد الخطأ."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال ككائنات",
+   "title_en": "Functions as objects",
+   "title_px": 100,
+   "byline": "المحاضرة 8 · الدوال ككائنات (Functions as Objects)",
+   "url": "/book/mit-6100l/lecture-08/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l07-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة نأخذ الدوال أبعد: نتعامل معها ككائنات، نمرّرها كمعاملات ونعيدها من دوال أخرى."
+  }
+ ]
+}

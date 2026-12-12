@@ -1,0 +1,214 @@
+{
+ "id": "kinney/aws--index",
+ "book": "kinney",
+ "title": "Deploying Web Applications on AWS (النشر على AWS، طبقةً طبقة)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.5
+ },
+ "scenes": [
+  {
+   "id": "kinney-aws-p01",
+   "template": "title",
+   "eyebrow": "دورة النشر على السحابة",
+   "eyebrow_en": "Deploying on AWS",
+   "title": "النشر على AWS، طبقة بعد طبقة",
+   "title_en": "Deploying a web app on AWS, layer by layer",
+   "title_px": 92,
+   "byline": "Steve Kinney · الدورة الثالثة في هذا الكتاب",
+   "lede": "من حاوية فارغة إلى تطبيق منشور: الترتيب الذي يجعل كل خدمة مفهومة.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "طبقات في خط الاستضافة"
+    },
+    {
+     "value": "10",
+     "label": "خدمات في المكدّس"
+    },
+    {
+     "value": "1",
+     "label": "تطبيق ختامي"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذه دورة نشر تطبيقات الويب على AWS. الفكرة أن نفهم ما تفعله كل خدمة، ولماذا وُجدت، وكيف تتصل بالمشكلات التي كنّا نحلّها في الواجهة الأمامية."
+  },
+  {
+   "id": "kinney-aws-p02",
+   "template": "section",
+   "kicker": "لماذا هذه الخدمات",
+   "kicker_en": "Why these services",
+   "title": "خدمات مهندس الواجهة",
+   "title_en": "The services a frontend engineer needs",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "التي تهمّ مهندس الواجهة الأمامية أكثر من غيرها",
+    "التي تستخدمها فعلًا لشحن تطبيقك وتوسيعه وتأمينه",
+    "لا دروس من نوع اضغط هنا فقط"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخدمات التي نختارها هي التي تهمّ مهندس الواجهة الأمامية أكثر من غيرها: التي تستخدمها فعلًا لشحن تطبيقك وتوسيعه وتأمينه، بلا كلام مبهم، وبلا دروس من نوع اضغط هنا فقط، لأنها تنهار بمجرد أن تتغيّر وحدة التحكم."
+  },
+  {
+   "id": "kinney-aws-p03",
+   "template": "section",
+   "kicker": "الوثائق",
+   "kicker_en": "The documentation",
+   "title": "الوثائق في متناول يدك",
+   "title_en": "Keep the docs within reach",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "دليل AWS هو المرجع الموثوق",
+    "نشرح السبب أولًا، ثم الصياغة",
+    "وحدات التحكم تتغيّر، والمبدأ يبقى"
+   ],
+   "reveal_at": "auto",
+   "narration": "وأبقِ توثيق AWS ودليل تهيئة واجهة سطر الأوامر في متناول يدك. سنشرح السبب أولًا، والوثائق هي المرجع الموثوق حين تختلف صياغة وحدة التحكم أو واجهة سطر الأوامر."
+  },
+  {
+   "id": "kinney-aws-p04",
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "الترتيب هو الدرس",
+   "title_en": "The order is the lesson",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "أولًا S3 ليستقرّ نموذج التخزين",
+    "ثم النطاقات و DNS",
+    "ثم الشهادة في ACM",
+    "ثم CloudFront ثم Route 53"
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ بالأساسيات بالترتيب الذي يكون منطقيًا فعلًا: التخزين أولًا حتى يستقرّ نموذج S3 في ذهنك، ثم النطاقات وDNS، ثم شهادة ACM، ثم CloudFront وRoute 53، فتتوقّف الشهادة عن أن تكون أمرًا غامضًا."
+  },
+  {
+   "id": "kinney-aws-p05",
+   "template": "section",
+   "kicker": "الموقع العام",
+   "kicker_en": "The public site",
+   "title": "موقع عام، ثم إنتاج",
+   "title_en": "A public site, then production",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "موقع S3 العام أنظف طريقة لرؤية الأجزاء",
+    "نقطة تعلّم عابرة، لا إجابة الإنتاج",
+    "الإنتاج: حاوية خاصة خلف CloudFront"
+   ],
+   "reveal_at": "auto",
+   "narration": "وستنجز أيضًا موقع S3 عامًا، لأنه أنظف طريقة لرؤية الأجزاء المتحركة معزولة. لكن الدورة تعامله كنقطة تعلّم عابرة، لا كإجابة الإنتاج. الإجابة هي حاوية خاصة، وCloudFront في المقدمة، وشهادة، وسجلات توجيه."
+  },
+  {
+   "id": "kinney-aws-p06",
+   "template": "section",
+   "kicker": "التطبيق الختامي",
+   "kicker_en": "The capstone",
+   "title": "تطبيق واحد في كل الطبقات",
+   "title_en": "One app through every layer",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "مفكّرة ملاحظات، تبدأ واجهة ثابتة",
+    "ثم تكسب سلوكًا حقيقيًا في الخلفية",
+    "نفس التطبيق، وطبقات أكثر"
+   ],
+   "reveal_at": "auto",
+   "narration": "وفي النصف الثاني تعود دائمًا إلى التطبيق الختامي: مفكّرة ملاحظات مبنية بـ React وVite، تبدأ واجهة أمامية ثابتة، ثم تكسب تدريجيًا سلوكًا حقيقيًا في الخلفية."
+  },
+  {
+   "id": "kinney-aws-p07",
+   "template": "section",
+   "kicker": "الخلفية",
+   "kicker_en": "The backend",
+   "title": "ما يعمل خلف الواجهة",
+   "title_en": "What runs behind the frontend",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "دالة Lambda لواجهة الملاحظات",
+    "DynamoDB لتخزين ملاحظات المستخدمين",
+    "CloudWatch ليُظهر ما ينكسر عند الاستخدام"
+   ],
+   "reveal_at": "auto",
+   "narration": "تسكن الواجهة على S3 وCloudFront. واجهة الملاحظات تعمل على Lambda خلف API Gateway. ويخزّن DynamoDB ملاحظات المستخدمين. ويحتفظ Secrets Manager بالإعدادات. ويُظهر CloudWatch ما ينكسر حين يبدأ المستخدمون الحقيقيون بالنقر."
+  },
+  {
+   "id": "kinney-aws-p08",
+   "template": "section",
+   "kicker": "ما تخرج به",
+   "kicker_en": "What you leave with",
+   "title": "تطبيق منشور فعلًا",
+   "title_en": "A real deployed app",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "تطبيق شغّال على AWS",
+    "كل طبقة في المكدّس مفهومة",
+    "مهارة تنتقل إلى مشروعك التالي"
+   ],
+   "reveal_at": "auto",
+   "narration": "وبحلول النهاية تكون قد نشرت تطبيقًا حقيقيًا وفهمت كل طبقة من المكدّس الذي بنيته، لا مجرّد أوامر نسختها."
+  },
+  {
+   "id": "kinney-aws-p09",
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "خط الاستضافة",
+   "title_en": "The static hosting pipeline",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "ابدأ من التخزين، ثم الاسم، ثم الشهادة، ثم التوزيع",
+    "الموقع العام للتعلّم، لا للإنتاج",
+    "الإنتاج: حاوية خاصة خلف شبكة توصيل"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة: خط الاستضافة الثابتة يبدأ من التخزين، ثم الاسم، ثم الشهادة، ثم التوزيع. الموقع العام للتعلّم، والإنتاج حاوية خاصة خلف شبكة توصيل."
+  },
+  {
+   "id": "kinney-aws-p10",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء حساب AWS وتأمينه",
+   "title_en": "Creating and Securing an AWS Account",
+   "title_px": 88,
+   "byline": "القسم التالي في هذه الدورة",
+   "url": "/book/kinney/aws/creating-and-securing-an-aws-account/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي النظرة العامة. الخطوة التالية عملية: إنشاء حساب AWS وتأمينه، حتى لا تصيب نفسك في مقتل قبل أن تبدأ."
+  }
+ ],
+ "provenance": {
+  "page": "content/kinney/aws--index.md",
+  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "version": 1
+}

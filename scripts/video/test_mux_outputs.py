@@ -1,0 +1,86 @@
+"""What a finished mux has to have produced, and what a half-finished one leaves.
+
+Run from the repo root: python3 -m unittest scripts.video.test_mux_outputs
+"""
+
+import os
+import tempfile
+import unittest
+
+from scripts.video import build
+
+
+class MuxOutputs(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.video = os.path.join(self.dir, "lesson.mp4")
+        self.poster = os.path.join(self.dir, "poster.jpg")
+        with open(self.video, "wb") as fh:
+            fh.write(b"x" * 20000)
+
+    def test_a_video_with_its_poster_passes(self):
+        with open(self.poster, "wb") as fh:
+            fh.write(b"x" * 1200)
+        build.assert_mux_outputs(self.video, self.poster)   # must not raise
+
+    def test_a_video_with_no_poster_fails(self):
+        with self.assertRaises(SystemExit) as caught:
+            build.assert_mux_outputs(self.video, self.poster)
+        message = str(caught.exception)
+        self.assertIn("no poster", message)
+        self.assertIn(f"rm {self.video}", message)
+        self.assertIn("--stage mux --resume", message)
+
+    def test_a_leftover_raise_is_named_so_both_files_get_deleted(self):
+        leftover = self.video + ".raise.mp4"
+        with open(leftover, "wb") as fh:
+            fh.write(b"x" * 20000)
+        with self.assertRaises(SystemExit) as caught:
+            build.assert_mux_outputs(self.video, self.poster)
+        message = str(caught.exception)
+        self.assertIn("partial raise", message)
+        self.assertIn(f"rm {self.video} {leftover}", message)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class MissingClips(unittest.TestCase):
+    """A missing clip must stop the build, not lay the timeline out on a guess."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.spec = {"scenes": [
+            {"id": "s1", "duration": 12.0},
+            {"id": "s2", "duration": 9.5},
+        ]}
+
+    def test_a_partial_clip_set_refuses_and_names_what_is_missing(self):
+        open(os.path.join(self.dir, "s1.wav"), "wb").write(b"RIFF")
+        with self.assertRaises(SystemExit) as caught:
+            build.plan(self.spec, self.dir)
+        message = str(caught.exception)
+        self.assertIn("1 of 2 narration clips are missing", message)
+        self.assertIn("s2", message)
+        self.assertIn("8% high", message)
+
+    def test_no_audio_dir_plans_from_the_spec(self):
+        durations, clips, has_audio = build.plan(self.spec, None)
+        self.assertEqual(durations, [12.0, 9.5])
+        self.assertEqual(clips, {})
+        self.assertFalse(has_audio)
+
+
+class RefreshDurations(unittest.TestCase):
+    """A reused card keeps its picture, never its old timing."""
+
+    def test_stored_durations_are_replaced_by_the_clips(self):
+        built = [{"id": "s1", "duration": 30.0}, {"id": "s2", "duration": 25.0}]
+        build.refresh_durations(built, [12.5, 9.25])
+        self.assertEqual([b["duration"] for b in built], [12.5, 9.25])
+
+    def test_a_short_built_list_does_not_raise(self):
+        built = [{"id": "s1", "duration": 30.0}]
+        build.refresh_durations(built, [12.5, 9.25])
+        self.assertEqual(built[0]["duration"], 12.5)

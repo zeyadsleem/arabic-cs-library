@@ -154,7 +154,7 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -168,11 +168,37 @@ looked wrong at 100%.
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree
 diagram drawn with box-drawing characters (IBM Plex Mono has no glyph for them,
-so it renders `|` and `=` and reads as a typo), an item whose first character is
-Arabic and whose second is Latin (`وsafeParse`: the bidi algorithm sees one mixed
-run and puts the waw on the wrong side), and a `?` in a bilingual running head
-(it reorders to the wrong end of the line). Each message names the scene and
-quotes the offending line, so the fix needs no re-reading of the spec.
+so it renders `|` and `=` and reads as a typo), an Arabic letter touching a Latin
+token (`وsafeParse`, and the same glue anywhere in the sentence), and a `?` in a
+bilingual running head (it reorders to the wrong end of the line). Each message
+names the scene and quotes the offending line, so the fix needs no re-reading of
+the spec.
+
+A running head is measured for line count on the live page, by the top edge of
+each text rect, because a second line does not clip: the box grows, the rule
+runs through the text and the card is still "fine" to every other check. The
+probe records its own version, so a card measured before a check existed is
+rendered again rather than passing on a record that never looked for it.
+
+The glue shape is worth knowing on sight, because the bidi algorithm is not what
+breaks. The waw stays on the correct side of the token; it simply touches it, and
+its final form reads as a Latin letter, so a card shows `hono/adapterg` for
+`وhono/adapter` and `CJ` for `لـC`. One space fixes both (`و hono/adapter`,
+`لـ C`), and the message says so. A backtick in an item is the other shape: card
+text is not markdown, so the tick prints, and `esc_mixed` drops it as well as the
+gate flagging it.
+
+A sentence boundary is snapped onto a real pause only within a window of the
+sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the
+paragraph's, and every sentence still to come keeps its floor, so one pause cannot
+starve the cue after it. The gate then fails any cue above 24 characters a second.
+
+Narration is written in sentences of about seventy characters, and a sentence
+that would run long is split rather than chained with a comma. The caption layout
+gives every sentence the longer of the readable floor and its own characters over
+twenty per second, and a comma-chained sentence longer than that leaves the
+captions no room: the words are still delivered, but the reader gets one cue where
+two were needed. The layout is the safety net, not the fix.
 
 A number range never goes into an item as digit-dash-digit. This Chromium
 reverses it inside an RTL paragraph: "10-20" can read "20-10" and "15–40" reads

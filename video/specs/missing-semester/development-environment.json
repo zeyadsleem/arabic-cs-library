@@ -1,0 +1,227 @@
+{
+ "id": "missing-semester/development-environment--index",
+ "book": "missing-semester",
+ "chapter": null,
+ "head_left": "The Missing Semester (الفصل المفقود)",
+ "head_right": "Lecture 3 · Development Environment (المحاضرة الثالثة · بيئة التطوير)",
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "next": null,
+ "scenes": [
+  {
+   "id": "missing-semester-development-environment-p01",
+   "template": "title",
+   "eyebrow": "المحاضرة الثالثة",
+   "eyebrow_en": "Lecture 3",
+   "title": "بيئة التطوير",
+   "title_en": "Development Environment",
+   "title_px": 96,
+   "byline": "أربعة محاور · من المحرر إلى خوادم اللغات",
+   "lede": "كيف تبني بيئة تعمل بها: تحرير النصوص بلغة vim، وخوادم اللغات التي تفهم الكود، والذكاء الاصطناعي داخل المحرر، والإضافات.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "محاور في المحاضرة"
+    },
+    {
+     "value": "vim",
+     "label": "محرر نمطي"
+    },
+    {
+     "value": "LSP",
+     "label": "بروتوكول خادم اللغة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ المحاضرة الثالثة: بيئة التطوير. هنا ننتقل من الطرفية إلى المحرر. ونرى كيف تصبح الكتابة والتعديل لغة. وكيف يفهم المحرر الكود معك.",
+   "duration": 18.0
+  },
+  {
+   "id": "missing-semester-development-environment-p02",
+   "template": "section",
+   "kicker": "القسم الأول · بيئتان",
+   "kicker_en": "Section 1 · Two setups",
+   "title": "المحرر المتكامل ومسار الطرفية",
+   "title_en": "IDE or terminal workflow",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "بيئة التطوير مجموعة أدوات، وقلبها تحرير النصوص",
+    "بيئة متكاملة تجمع التلوين والفحص والإكمال في تطبيق واحد",
+    "ومسار طرفية يجمع tmux والمحرر vim والصدفة zsh",
+    "المتكاملة أسهل تعلّمًا، والطرفية أخف وتعمل بلا واجهة"
+   ],
+   "reveal_at": "auto",
+   "narration": "بيئة التطوير مجموعة أدوات، وقلبها تحرير النصوص. بيئة متكاملة مثل VS Code تجمع التلوين والفحص والإكمال في تطبيق واحد. ومسار طرفية يجمع tmux والمحرر vim والصدفة zsh. المتكاملة أسهل تعلّمًا، والطرفية أخف وتعمل حيث لا واجهة رسومية.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-development-environment-p03",
+   "template": "section",
+   "kicker": "القسم الثاني · المحرر",
+   "kicker_en": "Section 2 · The editor",
+   "title": "واجهة vim لغة برمجة",
+   "title_en": "Vim's interface is a language",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "تضغطات المفاتيح أوامر، والأوامر تتركّب معًا",
+    "تجنّب الفأرة لأنها بطيئة، وتجنّب مفاتيح الأسهم",
+    "النتيجة واجهة بين الدماغ والحاسوب بسرعة التفكير",
+    "نمط vim موجود في المحررات الكبيرة وحتى في الصدفة"
+   ],
+   "reveal_at": "auto",
+   "narration": "فلسفة vim أن واجهته لغة برمجة. ضغطات المفاتيح أوامر، والأوامر تتركّب. يتجنّب الفأرة لأنها بطيئة. ويتجنّب مفاتيح الأسهم لأنها تحرّك اليد كثيرًا. ونمط vim موجود في محررات كثيرة، وحتى في الصدفة.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-development-environment-p04",
+   "template": "section",
+   "kicker": "القسم الثالث · الأوضاع",
+   "kicker_en": "Section 3 · Modes",
+   "title": "التحرير النمطي",
+   "title_en": "Modal editing",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "العادي: للتنقل في الملف وإجراء التعديلات",
+    "الإدراج: لإدراج النص",
+    "الاستبدال: لاستبدال النص",
+    "البصري: لتحديد كتل من النص",
+    "سطر الأوامر: لتنفيذ أمر"
+   ],
+   "reveal_at": "auto",
+   "narration": "vim محرر نمطي، ولكل فئة مهام وضع. العادي للتنقل والتعديل، والإدراج لإدراج النص، والاستبدال لاستبداله، والبصري لتحديد الكتل، وسطر الأوامر لتنفيذ أمر. وتبدأ دائمًا من الوضع العادي.",
+   "duration": 19.0
+  },
+  {
+   "id": "missing-semester-development-environment-p05",
+   "template": "section",
+   "kicker": "القسم الرابع · الأفعال",
+   "kicker_en": "Section 4 · Verbs",
+   "title": "أسماء وأفعال وعدّادات",
+   "title_en": "Nouns, verbs and counts",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الأسماء حركات، والأفعال تعدّل ما تصيبه الحركة",
+    "الحرف d يحذف مع الحركة، والحرف c يغيّر",
+    "الحرف x يحذف حرفًا، والحرف s يستبدله",
+    "العدد يكرّر الأمر: ثلاث كلمات أو خمسة أسطر"
+   ],
+   "reveal_at": "auto",
+   "narration": "الحركات أسماء، وأوامر التعديل أفعال. الحرف d يحذف مع الحركة، والحرف c يغيّر، والحرف x يحذف حرفًا. والعدد يكرّر الأمر: ثلاث كلمات أو خمسة أسطر. وتصبح الأوامر ذاكرة عضلية مع التكرار.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-development-environment-p06",
+   "template": "section",
+   "kicker": "القسم الخامس · تجميع كل ذلك",
+   "kicker_en": "Section 5 · Putting it together",
+   "title": "إصلاح برنامج معطوب",
+   "title_en": "Fixing a broken program",
+   "title_px": 84,
+   "code": "def fizz_buzz(limit):\n    for i in range(limit):\n        if i % 3 == 0:\n            print(\"fizz\", end=\"\")\n        if i % 5 == 0:\n            print(\"fizz\", end=\"\")\n        if i % 3 and i % 5:\n            print(i, end=\"\")\n        print()\n\ndef main():\n    fizz_buzz(20)",
+   "code_caption": "من الصفحة: النسخة المعطوبة التي نصلحها بأوامر vim",
+   "reveal_at": "auto",
+   "narration": "لنجمع كل ذلك. هذه نسخة معطوبة من fizz buzz. الدالة main لا تُستدعى أبدًا. والعد يبدأ من صفر بدلًا من واحد. والسطر السادس يطبع fizz حيث يجب buzz. نصلحها بأوامر قصيرة من الوضع العادي.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-development-environment-p07",
+   "template": "section",
+   "kicker": "القسم السادس · الذكاء اللغوي",
+   "kicker_en": "Section 6 · Language servers",
+   "title": "خادم اللغة يفهم الكود",
+   "title_en": "Language servers understand code",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الإضافة في المحرر تتصل بخادم اللغة عبر بروتوكول LSP",
+    "إكمال أفضل، وتوثيق يظهر عند المرور",
+    "القفز إلى التعريف، والعثور على كل المراجع",
+    "تنظيم الاستيراد، والتنبيه إلى المفقود منه"
+   ],
+   "reveal_at": "auto",
+   "narration": "خوادم اللغات هي ما يفهم الكود فعلًا. الإضافة في المحرر تتصل بها عبر بروتوكول LSP. فتحصل على إكمال أفضل، وتوثيق عند المرور، وقفز إلى التعريف، وعثور على كل المراجع، وتنظيم للاستيراد.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-development-environment-p08",
+   "template": "section",
+   "kicker": "القسم السابع · الذكاء الاصطناعي",
+   "kicker_en": "Section 7 · AI help",
+   "title": "ثلاثة أشكال للمساعدة",
+   "title_en": "Three shapes of AI help",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الإكمال التلقائي يقترح عند موضع المؤشر فقط",
+    "الدردشة المضمّنة تعدّل كتلة تحددها",
+    "وكلاء البرمجة يعملون على مهام كاملة"
+   ],
+   "reveal_at": "auto",
+   "narration": "منذ Copilot في عام ألفين وواحد وعشرين دخلت النماذج الكبيرة هندسة البرمجيات. ثلاثة أشكال: الإكمال التلقائي عند المؤشر، والدردشة المضمّنة التي تعدّل كتلة محددة، ووكلاء البرمجة الذين يعملون على مهام كاملة.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-development-environment-p09",
+   "template": "section",
+   "kicker": "القسم الثامن · مثال",
+   "kicker_en": "Section 8 · Inline chat",
+   "title": "استبدال مكتبة بأخرى",
+   "title_en": "Swap a library",
+   "title_px": 84,
+   "code": "from urllib.request import urlopen\n\ndef download_contents(url: str) -> str:\n    with urlopen(url) as response:\n        return response.read().decode('utf-8')",
+   "code_caption": "من الصفحة: نتيجة الدردشة المضمّنة بعد طلب المكتبات المدمجة",
+   "reveal_at": "auto",
+   "narration": "مثال الدردشة المضمّنة. نحدد الأسطر التي تستورد requests، ونطلب استخدام مكتبات بايثون المدمجة. فيقترح النموذج urlopen من urllib بدلًا منها. ويعيد كتابة الدالة كلها على هذا الأساس.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-development-environment-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس قواعد تبقى",
+   "title_en": "Five rules that stay",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "المحرر أداة تفكير، لا حقل كتابة",
+    "أوامر vim تتركّب: أسماء وأفعال وعدد",
+    "خادم اللغة هو ما يفهم الكود",
+    "الذكاء الاصطناعي يقترح، وعليك المراجعة",
+    "أتقن مسارًا واحدًا وألمّ بالآخر"
+   ],
+   "note": "بقية المحاضرة: الحاويات، والتطوير عن بُعد، والتحرير التعاوني، والتمارين.",
+   "reveal_at": "auto",
+   "narration": "خمس قواعد تبقى. المحرر أداة تفكير لا حقل كتابة. وأوامر vim تتركّب. وخادم اللغة هو ما يفهم الكود. والذكاء الاصطناعي يقترح وعليك المراجعة. وأتقن مسارًا واحدًا وألمّ بالآخر.",
+   "duration": 19.0
+  },
+  {
+   "id": "missing-semester-development-environment-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من المحرر إلى التعطّل",
+   "title_en": "From the editor to the bug",
+   "title_px": 96,
+   "byline": "المحاضرة الرابعة · التنقيح والتوصيف",
+   "url": "/book/missing-semester/debugging-profiling/index/",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي المحاضرة الثالثة. في التالية ننتقل إلى التنقيح والتوصيف. كيف تجد الخطأ، وكيف تقيس أين يضيع الوقت.",
+   "duration": 16.0
+  }
+ ]
+}

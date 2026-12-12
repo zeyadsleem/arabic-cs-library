@@ -79,10 +79,24 @@ def drop_scene_work(work, sid):
     from a segment encoded from the old picture: the video would show the old
     card while the render gate compared it against the new PNG.
     """
-    for name in (f"seg-{sid}.mp4", f"seg-{sid}.mp4.part.mp4", f"graph-{sid}.txt"):
+    for name in (f"seg-{sid}.mp4", f"seg-{sid}.mp4.part.mp4", f"seg-{sid}.mp4.key",
+                 f"graph-{sid}.txt"):
         path = os.path.join(work, name)
         if os.path.exists(path):
             os.remove(path)
+
+
+def refresh_durations(built, durations):
+    """Put this run's clip durations on the reused cards.
+
+    The cards are cached; their timing is not. Duration comes from the narration
+    clip, and a spec's per-scene duration is only a staging estimate, so a cached
+    card must never keep the estimate it was first written with.
+    """
+    for i, entry in enumerate(built):
+        if i < len(durations):
+            entry["duration"] = durations[i]
+    return built
 
 
 def plan(spec, audio_dir):
@@ -95,6 +109,19 @@ def plan(spec, audio_dir):
             if os.path.exists(path):
                 clips[scene["id"]] = path
     complete = audio_dir and len(clips) == len(scene_list)
+    if audio_dir and not complete:
+        # The timeline is built from the real clip lengths. Falling back to the
+        # spec's planned duration for the scenes that are missing lays out the
+        # picture on a guess, and the estimates have run 8% high twice: 153.0s
+        # against 166s on mit-6100l lecture-07. Refuse instead.
+        missing = [s["id"] for s in scene_list if s["id"] not in clips]
+        raise SystemExit(
+            f"{len(missing)} of {len(scene_list)} narration clips are missing from {audio_dir}: "
+            f"{', '.join(missing[:6])}{', ...' if len(missing) > 6 else ''}\n"
+            "Every scene's duration comes from its clip, so a missing clip cannot be laid out "
+            "on the spec's planned duration: the estimate is only for staging work, and it has "
+            "been 8% high twice. Make the clip and run again, or run with no --audio-dir for "
+            "cards only.")
     durations = []
     for i, scene in enumerate(scene_list):
         if complete:
@@ -194,6 +221,27 @@ def check_clips(spec, audio_dir):
 GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
 
 
+def assert_mux_outputs(video_path, poster_path):
+    """A mux that produced a video without its poster did not finish.
+
+    The audio raise runs after the picture is finished, so an interrupted mux
+    leaves an mp4 that looks complete, a partial `<video>.raise.mp4` beside it and
+    no poster. Left alone, the next stage reuses the truncated mp4 and the build
+    reports a missing poster somewhere far from the cause. Fail here, where the
+    recovery is one command: delete both files and re-run the mux, since the
+    segments are already built and the resume cache will not redo them.
+    """
+    if os.path.exists(poster_path):
+        return
+    leftover = video_path + ".raise.mp4"
+    files = f"{video_path} {leftover}" if os.path.exists(leftover) else video_path
+    raise SystemExit(
+        f"mux produced no poster for {video_path}: the run stopped before the "
+        f"audio raise finished, so that mp4 is not a finished video."
+        + (f" The partial raise is still there ({leftover})." if os.path.exists(leftover) else "")
+        + f"\n  rm {files}\n  then --stage mux --resume  (the segments are already built)")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -250,6 +298,34 @@ def main(argv=None):
         reused = (len(built) == len(scene_list)
                   and all(os.path.exists(s["a_png"]) for s in built)
                   and all(s.get("b_png") is None or os.path.exists(s["b_png"]) for s in built))
+        # built.json records where the cards are and what they were timed to, but
+        # the timing is not the card's: it comes from the clips. A resumed mux that
+        # kept the stored numbers ran every segment to a duration from an earlier
+        # build (210.0s of picture against 165.4s of narration on
+        # backend-first-principles/routing, where the first pass had no clips).
+        # Refresh it from this run's clips, every time.
+        refresh_durations(built, durations)
+    if reused:
+        # built.json records where the cards are, not what they say. A spec, theme
+        # or font edit changes the HTML without changing the filename, so every
+        # card is re-checked against the HTML this run would render before any of
+        # them is trusted. On mit-6100l a spec edit after a first build left a
+        # stale card in the mux and a stale verdict on disk.
+        for i, scene in enumerate(scene_list):
+            scene = dict(scene)
+            scene["duration"] = durations[i]
+            scene["reveal_at"] = built[i].get("reveal_at") or 0
+            body = scene_lib.build(scene)
+            page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
+            stale = render.card_is_stale(built[i]["a_png"], page_a)
+            if not stale and built[i].get("b_png"):
+                page_b = theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left)
+                stale = render.card_is_stale(built[i]["b_png"], page_b)
+            if stale:
+                print(f"cards: {scene['id']} no longer matches the spec; rebuilding all cards",
+                      flush=True)
+                reused = False
+                break
     if reused:
         print(f"cards: {len(built)} reused from {built_path}", flush=True)
     else:
@@ -297,6 +373,16 @@ def main(argv=None):
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
     poster_path = os.path.join(out_dir, "poster.jpg")
+    # A leftover raise file means an earlier mux died in the audio raise. The mp4
+    # beside it looks complete and is not, so refuse to resume from it and say
+    # what to delete. Twice now this cost a rebuild that started by debugging a
+    # missing poster somewhere else.
+    leftover_raise = video_path + ".raise.mp4"
+    if os.path.exists(leftover_raise):
+        raise SystemExit(
+            f"{leftover_raise} is a partial audio raise from an interrupted mux.\n"
+            f"  rm {video_path} {leftover_raise}\n"
+            f"  then --stage mux --resume  (the segments are already built)")
     vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
     srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
 
@@ -313,7 +399,7 @@ def main(argv=None):
                               "crest_db": round(peak - integrated, 2)})
         except (KeyError, TypeError, ValueError):
             pass
-    muxed = (args.resume and os.path.exists(video_path)
+    muxed = (args.resume and reused and os.path.exists(video_path)
              and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path))
     if muxed:
         print(f"mux: {video_path} reused", flush=True)
@@ -323,6 +409,10 @@ def main(argv=None):
                        crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
+
+    # A mux that stops during the audio raise leaves a complete-looking mp4 and
+    # no poster; say so here rather than letting a later gate find it.
+    assert_mux_outputs(video_path, poster_path)
 
     paragraphs, cursor = [], 0.0
     for scene, dur in zip(scene_list, durations):
@@ -348,7 +438,7 @@ def main(argv=None):
 
     report_path = os.path.join(out_dir, "qc.json")
     previous = {}
-    if args.resume and os.path.exists(report_path):
+    if args.resume and reused and os.path.exists(report_path):
         try:
             previous = json.load(open(report_path, encoding="utf-8"))
         except ValueError:

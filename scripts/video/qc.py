@@ -145,6 +145,12 @@ def _flipping_numbers(text):
 LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9_'’-]*")
 ARABIC_RUN = re.compile(r"[؀-ۿ]+")
 
+# An Arabic letter with a Latin letter straight after it. The waw proclitic is
+# the common case ("وhono/adapter"): its final form touches the token and reads
+# as a Latin letter, so the item shows "hono/adapterg". A space is enough.
+GLUED_LATIN = re.compile(r"[\u0600-\u06FF](?=[A-Za-z])")
+TICK = "`"
+
 
 def _latin_runs_swapping(text):
     """Two Latin runs with no Arabic between them swap places in an RTL
@@ -183,9 +189,11 @@ def gate_text(spec):
 
     - IBM Plex Mono has no box-drawing glyphs, so a tree drawn with \u251c\u2500
       renders as "|" and "=" and reads as a typo. Draw the tree with indentation.
-    - An item whose first character is Arabic and whose second is Latin (the
-      waw glued to a token: "\u0648safeParse") puts the waw on the wrong side of
-      the Latin run, because the bidi algorithm sees one mixed run.
+    - An item where an Arabic letter touches a Latin token ("\u0648safeParse",
+      and the same glue anywhere in the sentence, not only at the start) draws
+      the waw's final form against the token, so "hono/adapter" reads
+      "hono/adapterg".
+    - A backtick in an item is not markdown: the card prints the tick.
     - A "?" in a bilingual running head reorders to the wrong end of the line.
     """
     problems = []
@@ -201,13 +209,19 @@ def gate_text(spec):
                     f"or spell the branch out in words.")
         for item in scene.get("items") or []:
             text = str(item).strip()
-            if (len(text) >= 2 and _is_arabic(text[0])
-                    and text[1].isascii() and text[1].isalpha()):
+            glue = GLUED_LATIN.search(text)
+            if glue:
+                i = glue.start()
                 problems.append(
-                    f"{sid}: item {text!r} glues Arabic {text[0]!r} to Latin "
-                    f"{text[1]!r}; the waw lands on the wrong side of the Latin "
-                    f"run. Put a space between them, or move the Latin token to "
-                    f"its own clause.")
+                    f"{sid}: item {text!r} glues Arabic {text[i]!r} to Latin "
+                    f"{text[i + 1]!r}; the Arabic letter touches the token and "
+                    f"reads as part of it, so 'hono/adapter' shows as "
+                    f"'hono/adapterg'. Put a space between them.")
+            if TICK in text:
+                problems.append(
+                    f"{sid}: item {text!r} has a backtick; card text is not "
+                    f"markdown, so the tick prints. Write the token without "
+                    f"backticks.")
             # Two more shapes the worker found by eye on rendered frames, both of
             # them bidi reordering that no pixel check can see.
             if any(ch in text for ch in "<>"):
@@ -269,6 +283,12 @@ def gate_render(probes):
                             f"record); delete its PNG to re-render it")
         for leak in probe_result.get("leaks", []):
             problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
+        for head in probe_result.get("headLines") or []:
+            problems.append(
+                f"{name}: the running head wraps to {head.get('lines')} lines -> "
+                f"{head.get('text')!r}; the second line grows past the rule and "
+                f"over the card, and nothing clips, so no other check sees it. "
+                f"Shorten it until it holds one line.")
         for item in probe_result.get("clippedX") or []:
             problems.append(
                 f"{name}: a code line is wider than its box -> {item.get('line')!r} "

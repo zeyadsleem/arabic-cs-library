@@ -1,0 +1,209 @@
+{
+  "id": "missing-semester/command-line-environment--index",
+  "book": "missing-semester",
+  "chapter": null,
+  "head_left": "The Missing Semester (الفصل المفقود)",
+  "head_right": "Lecture 2 · Command Line Environment (المحاضرة الثانية · بيئة سطر الأوامر)",
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "next": null,
+  "scenes": [
+    {
+      "id": "missing-semester-command-line-environment-p01",
+      "template": "title",
+      "eyebrow": "المحاضرة الثانية",
+      "eyebrow_en": "Lecture 2",
+      "title": "بيئة سطر الأوامر",
+      "title_en": "Command Line Environment",
+      "title_px": 96,
+      "byline": "أحد عشر قسمًا · من الوسائط إلى الخادم البعيد",
+      "lede": "كيف تتواصل برامج سطر الأوامر مع بعضها: الوسائط، والتدفقات، ومتغيرات البيئة، وأكواد الإرجاع، والإشارات، ثم بيئتك التي تصحبك إلى أي جهاز.",
+      "stats": [
+        {
+          "value": "11",
+          "label": "قسمًا في المحاضرة"
+        },
+        {
+          "value": "stdin",
+          "label": "التدفق القياسي للدخل"
+        },
+        {
+          "value": "|",
+          "label": "عامل الأنبوب"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ المحاضرة الثانية من الفصل المفقود: بيئة سطر الأوامر. هنا لم يعد الغلاف أداة لإطلاق البرامج فحسب، بل لغة كاملة تتواصل بها البرامج، واصطلاحات يتفق عليها الجميع.",
+      "duration": 18.5
+    },
+    {
+      "id": "missing-semester-command-line-environment-p02",
+      "template": "section",
+      "kicker": "القسم الأول · الوسائط",
+      "kicker_en": "Section 1 · Arguments",
+      "title": "الوسائط والعلامات",
+      "title_en": "Arguments and flags",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الوسائط نصوص بسيطة، والبرنامج نفسه هو من يفسّرها",
+        "داخل النص تصل إلى الوسائط برموز خاصة: الأولى، والقائمة الكاملة، والعدد",
+        "العلامة تبدأ بشرطة واحدة أو بشرطتين، والاختصار ls -a يكافئ ls --all",
+        "ترتيب العلامات لا يهم، و ls -la يعطي نتيجة ls -al نفسها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الوسائط نصوص بسيطة يفسّرها البرنامج لا الغلاف. من داخل النص تصل إليها بـ $1، وبالقائمة $@، وبالعدد $#. والعلامات تبدأ بشرطة أو بشرطتين، والترتيب بينها لا يهم.",
+      "duration": 18.5
+    },
+    {
+      "id": "missing-semester-command-line-environment-p03",
+      "template": "section",
+      "kicker": "القسم الأول · التوسيع",
+      "kicker_en": "Section 1 · Globbing",
+      "title": "التوسيع بأنماط المطابقة",
+      "title_en": "Globbing",
+      "title_px": 84,
+      "code": "touch folder/{a,b,c}.py\n# Will expand to\ntouch folder/a.py folder/b.py folder/c.py\n\nconvert image.{png,jpg}\n# Will expand to\nconvert image.png image.jpg\n\n# Globbing techniques can also be combined\nmv *{.py,.sh} folder\n# Will move all *.py and *.sh files",
+      "code_caption": "من الصفحة: أمثلة الأقواس المتعرجة، ودمج الأنماط في أمر واحد",
+      "reveal_at": "auto",
+      "narration": "قبل أن يصل الأمر إلى البرنامج يوسّعه الغلاف. النجمة تطابق أي سلسلة، وعلامة الاستفهام حرفًا واحدًا، والأقواس المتعرجة تُنتج عدة وسائط من نمط واحد، وقد تُدمج الأنماط في أمر واحد.",
+      "duration": 20.5
+    },
+    {
+      "id": "missing-semester-command-line-environment-p04",
+      "template": "section",
+      "kicker": "القسم الثاني · التدفقات",
+      "kicker_en": "Section 2 · Streams",
+      "title": "الأنبوب يشغّل الكل معًا",
+      "title_en": "A pipeline starts at once",
+      "title_px": 84,
+      "code": "$ (sleep 15 && cat numbers.txt) | grep -P '^\\d$' | sort | uniq  &\n[1] 12345\n$ ps | grep -P '(sleep|cat|grep|sort|uniq)'\n  32930 pts/1    00:00:00 sleep\n  32931 pts/1    00:00:00 grep\n  32932 pts/1    00:00:00 sort\n  32933 pts/1    00:00:00 uniq\n  32948 pts/1    00:00:00 grep",
+      "code_caption": "من الصفحة: كل أوامر الأنبوب تبدأ فورًا، وcat ينتظر sleep",
+      "reveal_at": "auto",
+      "narration": "في الأنبوب لا ينتظر برنامجٌ الذي قبله. كل العمليات تُطلق معًا وتُوصل تدفقاتها، فيبدأ grep وsort وuniq فورًا، ولا يبدأ cat إلا بعد انتهاء sleep.",
+      "duration": 17.0
+    },
+    {
+      "id": "missing-semester-command-line-environment-p05",
+      "template": "section",
+      "kicker": "القسم الثاني · إعادة التوجيه",
+      "kicker_en": "Section 2 · Redirection",
+      "title": "أين يذهب كل تدفق",
+      "title_en": "Where each stream goes",
+      "title_px": 84,
+      "code": "# Redirect stdout to a file (overwrite)\necho \"hello\" > output.txt\n\n# Redirect stderr to a file\nls foobar 2> errors.txt\n\n# Redirect both stdout and stderr to the same file\nls foobar &> all_output.txt",
+      "code_caption": "من الصفحة: الخطأ القياسي لا يعبر الأنبوب، ويُكتب إلى ملف أو يُسكت",
+      "reveal_at": "auto",
+      "narration": "لكل برنامج تدفق إدخال وتدفقا إخراج. الخطأ القياسي لا يعبر الأنبوب، لذلك تظل رسالة الخطأ ظاهرة، وتُكتب التدفقات إلى ملفات، ويُسكت الخطأ بإعادة توجيهه إلى /dev/null.",
+      "duration": 18.0
+    },
+    {
+      "id": "missing-semester-command-line-environment-p06",
+      "template": "section",
+      "kicker": "القسم الثالث · متغيرات البيئة",
+      "kicker_en": "Section 3 · Environment",
+      "title": "المتغير نصّ، والاقتباس يفرق",
+      "title_en": "Everything is a string",
+      "title_px": 84,
+      "code": "foo=bar\necho \"$foo\"\n# prints bar\necho '$foo'\n# prints $foo",
+      "code_caption": "من الصفحة: لا مسافة حول علامة المساواة، والاقتباس المزدوج يوسّع والمفرد لا يوسّع",
+      "reveal_at": "auto",
+      "narration": "المتغيرات كلها نصوص، وتُعيَّن بلا مسافة حول علامة المساواة، وإلا قرأها الغلاف أمرًا. والاقتباس المزدوج يوسّع، والمفرد لا يوسّع، ويُصدَّر المتغير بـ export ليرثه كل ابن.",
+      "duration": 18.0
+    },
+    {
+      "id": "missing-semester-command-line-environment-p07",
+      "template": "section",
+      "kicker": "القسم الرابع · أكواد الإرجاع",
+      "kicker_en": "Section 4 · Return codes",
+      "title": "صفر يعني النجاح",
+      "title_en": "Zero means success",
+      "title_px": 84,
+      "code": "# echo will only run if grep succeeds (finds a match)\ngrep -q \"pattern\" file.txt && echo \"Pattern found\"\n\n# echo will only run if grep fails (no match)\ngrep -q \"pattern\" file.txt || echo \"Pattern not found\"",
+      "code_caption": "من الصفحة: && و|| يعملان على كود الإرجاع، وكلاهما قصير الدائرة",
+      "reveal_at": "auto",
+      "narration": "الغلاف يحكم على الأمر من كود إرجاعه: صفر نجاح، وما عداه مشكلة. وعلى هذا يعمل && و||، وكلاهما قصير الدائرة، فتشغّل الأمر التالي على شرط نجاح السابق أو فشله.",
+      "duration": 20.0
+    },
+    {
+      "id": "missing-semester-command-line-environment-p08",
+      "template": "section",
+      "kicker": "القسم الخامس · الإشارات",
+      "kicker_en": "Section 5 · Signals",
+      "title": "الإشارات والمهام",
+      "title_en": "Signals and jobs",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "Ctrl-C يرسل SIGINT، أما Ctrl-Z فيوقف المهمة مؤقتًا بإشارة SIGTSTP",
+        "kill -TERM يطلب إنهاءً لطيفًا، أما SIGKILL فلا يُلتقط أبدًا",
+        "fg و bg ينقلان المهمة بين المقدمة والخلفية، و nohup يحميها من SIGHUP",
+        "trap ينفّذ التنظيف عند الخروج أو عند وصول إشارة"
+      ],
+      "reveal_at": "auto",
+      "narration": "Ctrl-C يرسل إشارة توقف البرنامج، وCtrl-Z يوقفه مؤقتًا ثم يعيده fg أو bg. ولإنهاء لطيف استخدم TERM، فـ KILL لا يُلتقط، وnohup يحمي المهمة من إغلاق الطرفية.",
+      "duration": 18.5
+    },
+    {
+      "id": "missing-semester-command-line-environment-p09",
+      "template": "section",
+      "kicker": "القسم السادس · بيئتك",
+      "kicker_en": "Section 6 · Your environment",
+      "title": "الطرفية التي تبقى معك",
+      "title_en": "A terminal that stays",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "tmux يقسم العمل إلى جلسات ونوافذ ومقاطع، ويفصل الجلسة ثم يلتحق بها",
+        "ملفات النقاط تبدأ بنقطة، ومنها ~/.bashrc وملف ~/.gitconfig",
+        "تُحفظ في مستودع وتُربط بصلات رمزية، فتصحبك إلى أي جهاز",
+        "الاسم المستعار اختصار، ولا يقبل وسائط في وسط الأمر"
+      ],
+      "reveal_at": "auto",
+      "narration": "tmux يضاعف الطرفية إلى جلسات ونوافذ ومقاطع، ويفصل الجلسة ويلتحق بها من أي مكان. وملفات النقاط تحفظ تخصيصك في مستودع وتُربط بصلات رمزية، فتصحبك إلى كل جهاز جديد.",
+      "duration": 19.5
+    },
+    {
+      "id": "missing-semester-command-line-environment-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "خمس أدوات تبقى",
+      "title_en": "Five tools that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الوسائط نصوص يفسّرها البرنامج",
+        "الأنماط تختصر القوائم قبل التنفيذ",
+        "التدفقات تصل البرامج، وإعادة التوجيه توجّهها",
+        "متغيرات البيئة تعدّل السلوك ضمنًا",
+        "كود الإرجاع صفر يعني النجاح"
+      ],
+      "note": "بقية المحاضرة: الأذونات، وملفات SSH، ومُحاكيات الطرفية، والذكاء الاصطناعي في الصدفة.",
+      "reveal_at": "auto",
+      "narration": "خمس أدوات تبقى: الوسائط نصوص يفسّرها البرنامج، والأنماط تختصر القوائم، والتدفقات تصل البرامج، ومتغيرات البيئة تعدّل السلوك ضمنًا، وكود الإرجاع صفر يعني النجاح.",
+      "duration": 16.0
+    },
+    {
+      "id": "missing-semester-command-line-environment-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الطرفية إلى محررك",
+      "title_en": "From the shell to your editor",
+      "title_px": 96,
+      "byline": "المحاضرة الثالثة · بيئة التطوير والأدوات",
+      "url": "/book/missing-semester/development-environment/index/",
+      "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي المحاضرة الثانية. في التالية ننتقل إلى بيئة التطوير: محرر vim كلغة، وخوادم اللغات، والإكمال التلقائي، والبرامج الموصى بها.",
+      "duration": 14.0
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+ "id": "missing-semester/debugging-profiling--index",
+ "book": "missing-semester",
+ "chapter": null,
+ "head_left": "The Missing Semester (الفصل المفقود)",
+ "head_right": "Lecture 4 · Debugging and Profiling (المحاضرة الرابعة · تصفّي الأخطاء والقياس)",
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "next": null,
+ "scenes": [
+  {
+   "id": "missing-semester-debugging-profiling-p01",
+   "template": "title",
+   "eyebrow": "المحاضرة الرابعة",
+   "eyebrow_en": "Lecture 4",
+   "title": "تصفّي الأخطاء والقياس",
+   "title_en": "Debugging and Profiling",
+   "title_px": 88,
+   "byline": "أربعة محاور · من الطباعة إلى رسم اللهب",
+   "lede": "الكود لا يفعل ما تتوقعه، بل ما تخبره به. هنا أدوات سدّ الفجوة: الطباعة والسجلات، وأدوات التصفّي، وتتبّع النظام، ثم القياس.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "محاور في المحاضرة"
+    },
+    {
+     "value": "rr",
+     "label": "تسجيل وإعادة تشغيل"
+    },
+    {
+     "value": "perf",
+     "label": "أداة قياس بالعينات"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ المحاضرة الرابعة: تصفّي الأخطاء والقياس. القاعدة أن الكود لا يفعل ما تتوقعه. بل ما تخبره به أنت. وهنا نتعلم سدّ تلك الفجوة بالأدوات.",
+   "duration": 18.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p02",
+   "template": "section",
+   "kicker": "القسم الأول · الطباعة",
+   "kicker_en": "Section 1 · Printf and logging",
+   "title": "اطبع قبل أن تخمّن",
+   "title_en": "Print before you guess",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الطباعة حول موضع المشكلة أول منهج، ثم التكرار",
+    "وتسجيل السجلات طباعة بمزيد من العناية",
+    "له مستويات خطورة تسمح بتصفية المخرجات",
+    "وحوّل جمل الطباعة إلى سجلات قبل أن تحذفها"
+   ],
+   "reveal_at": "auto",
+   "narration": "المنهج الأول هو الطباعة حول موضع المشكلة. ثم التكرار حتى تفهم السبب. وتسجيل السجلات طباعة بمزيد من العناية. له مستويات خطورة تسمح بتصفية المخرجات. وحوّل جمل الطباعة إلى سجلات قبل أن تحذفها.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p03",
+   "template": "section",
+   "kicker": "القسم الثاني · أدوات التصفّي",
+   "kicker_en": "Section 2 · Debuggers",
+   "title": "حين لا تعرف ما تطبعه",
+   "title_en": "When you don't know what to print",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "تفيد حين لا تعرف المعلومات التي تحتاجها",
+    "أو حين يصعب إعادة إنتاج الخطأ",
+    "توقف التنفيذ عند سطر، وتمر خطوة خطوة",
+    "ومنها gdb أو lldb لأي برنامج ثنائي أصلي"
+   ],
+   "reveal_at": "auto",
+   "narration": "أدوات التصفّي تصبح قيّمة حين لا تعرف ما تحتاج طباعته. أو حين يصعب إعادة إنتاج الخطأ. توقف التنفيذ عند سطر، وتفحص المتغيرات، وتمر خطوة خطوة. ومنها gdb وlldb لأي برنامج ثنائي.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p04",
+   "template": "section",
+   "kicker": "القسم الثالث · التسجيل",
+   "kicker_en": "Section 3 · Record and replay",
+   "title": "أخطاء تختفي عند الملاحظة",
+   "title_en": "Bugs that hide when watched",
+   "title_px": 84,
+   "code": "# سجّل تنفيذ برنامج\nrr record ./my_program\n\n# أعد تشغيل التسجيل (يفتح GDB)\nrr replay",
+   "code_caption": "من الصفحة: تسجيل تنفيذ البرنامج ثم إعادة تشغيله",
+   "reveal_at": "auto",
+   "narration": "أخطاء هيزنبرغ تختفي حين تحاول ملاحظتها. تصفية التسجيل وإعادة التشغيل تحل ذلك. تسجّل التنفيذ مرة، ثم تعيده حتميًا كل مرة. ومع rr يمكنك التصفية إلى الخلف.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p05",
+   "template": "section",
+   "kicker": "القسم الرابع · استدعاءات النظام",
+   "kicker_en": "Section 4 · System calls",
+   "title": "ماذا يطلب برنامجك من النواة",
+   "title_en": "What your program asks the kernel",
+   "title_px": 76,
+   "code": "# تتبّع جميع استدعاءات النظام\nstrace ./my_program\n\n# تتبّع الاستدعاءات المرتبطة بالملفات فقط\nstrace -e trace=file ./my_program",
+   "code_caption": "من الصفحة: strace يعرض كل استدعاء نظام يصدره البرنامج",
+   "reveal_at": "auto",
+   "narration": "أحيانًا تحتاج أن ترى ما يطلبه برنامجك من نظام التشغيل. strace يعرض كل استدعاء نظام. ويمكنك قصره على الملفات، أو تتبّع العمليات الفرعية. وحين تريد حملًا أقل، يجمع bpftrace الإحصاءات داخل النواة.",
+   "duration": 24.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p06",
+   "template": "section",
+   "kicker": "القسم الخامس · الذاكرة",
+   "kicker_en": "Section 5 · Memory",
+   "title": "أخطر الأخطاء وأصعبها",
+   "title_en": "The nastiest bugs",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "أخطاء الذاكرة لا تنهار فورًا، بل تفسد لاحقًا",
+    "المُعقِّمات ميزات مترجم تكشف الخطأ وقت التشغيل",
+    "تجاوز المخزن، والاستخدام بعد التحرير، والتسرّب",
+    "أداة Valgrind تعمل بلا إعادة ترجمة، لكنها أبطأ"
+   ],
+   "reveal_at": "auto",
+   "narration": "أخطاء الذاكرة من أخطر الأخطاء. لا تنهار فورًا، بل تفسد الذاكرة فيظهر الأثر بعد حين. المُعقِّمات ميزات مترجم تكشفها وقت التشغيل. وValgrind يفعل ذلك بلا إعادة ترجمة، لكنه أبطأ.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p07",
+   "template": "section",
+   "kicker": "القسم السادس · القياس",
+   "kicker_en": "Section 6 · Profiling",
+   "title": "ثلاثة أزمنة في أمر واحد",
+   "title_en": "Three clocks in one command",
+   "title_px": 84,
+   "code": "$ time curl https://missing.csail.mit.edu &> /dev/null\nreal\t0m0.272s\nuser\t0m0.079s\nsys\t    0m0.028s",
+   "code_caption": "من الصفحة: الطلب استغرق 300 مللي ثانية، والمعالج 107 فقط",
+   "reveal_at": "auto",
+   "narration": "أبسط قياس هو التوقيت. لكن وقت الساعة الجدارية مضلل. الأمر time يفصل بين الزمن الفعلي، وزمن المستخدم، وزمن النظام. هنا انتظر الطلب الشبكة معظم الوقت.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p08",
+   "template": "section",
+   "kicker": "القسم السابع · المعالج",
+   "kicker_en": "Section 7 · CPU profilers",
+   "title": "عينات أم أثر كامل",
+   "title_en": "Samples or a full trace",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المتتبِّعة تحتفظ بسجل كل استدعاء دالة",
+    "وبالعينات تفحص المكدس دوريًا كل مللي ثانية",
+    "العينات أخف حملًا، وتُفضَّل في الإنتاج"
+   ],
+   "reveal_at": "auto",
+   "narration": "أدوات قياس المعالج نوعان. المتتبِّعة تحتفظ بسجل كل استدعاء دالة. وبالعينات تفحص المكدس كل مللي ثانية. العينات أخف حملًا، وتُفضَّل عمومًا في الإنتاج.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p09",
+   "template": "section",
+   "kicker": "القسم الثامن · التصوّر",
+   "kicker_en": "Section 8 · Flame graphs",
+   "title": "البشر يقرأون الصور أسرع",
+   "title_en": "People read pictures faster",
+   "title_px": 84,
+   "code": "# سجّل ملف تعريف\nperf record -g ./my_program\n# توليد رسم اللهب (يتطلب سكربتات flamegraph)\nperf script | stackcollapse-perf.pl | flamegraph.pl > flamegraph.svg",
+   "code_caption": "من الصفحة: من بيانات perf إلى رسم لهب تفاعلي",
+   "reveal_at": "auto",
+   "narration": "مخرجات القياس أرقام كثيرة، والبشر سيئون في قراءتها. رسم اللهب يعرض الاستدعاءات على المحور الرأسي، والوقت على الأفقي. فترى النقطة الساخنة بنظرة واحدة.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس قواعد تبقى",
+   "title_en": "Five rules that stay",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "اطبع وسجّل قبل أن تخمّن",
+    "أداة التصفّي لما لا تعرف كيف تصل إليه",
+    "أداة rr للسباقات والأخطاء التي تختفي",
+    "عقّم الذاكرة في أثناء التطوير",
+    "وقِس قبل أن تحسّن"
+   ],
+   "note": "بقية المحاضرة: تتبّع الشبكة، والذكاء الاصطناعي في التصفّي، والقياس المعياري.",
+   "reveal_at": "auto",
+   "narration": "خمس قواعد تبقى. اطبع وسجّل قبل أن تخمّن. وأداة التصفّي لما لا تعرف كيف تصل إليه. وrr للسباقات والأخطاء التي تختفي. وعقّم الذاكرة في أثناء التطوير. وقِس قبل أن تحسّن.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-debugging-profiling-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الخطأ إلى التاريخ",
+   "title_en": "From the bug to the history",
+   "title_px": 96,
+   "byline": "المحاضرة الخامسة · التحكم في الإصدارات",
+   "url": "/book/missing-semester/version-control/index/",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي المحاضرة الرابعة. في التالية ننتقل إلى التحكم في الإصدارات. كيف تحفظ تاريخ كودك، وتتعاون عليه مع غيرك.",
+   "duration": 16.0
+  }
+ ]
+}

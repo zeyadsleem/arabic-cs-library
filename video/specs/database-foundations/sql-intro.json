@@ -1,0 +1,242 @@
+{
+ "id": "database-foundations/sql-intro",
+ "book": "database-foundations",
+ "title": "Intro SQL (مقدمة في SQL)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 3 · Intro SQL (الفصل الثالث: مقدمة في SQL)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-3-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "مقدمة في SQL",
+   "title_en": "Intro SQL",
+   "title_px": 108,
+   "byline": "الفصل الثالث",
+   "lede": "أول غوص في قاعدة بيانات حقيقية: تعرّف الجدول، وتنشئه، وتملؤه بصفوف، ثم تسأله أسئلة. كل ما هنا يُعاد شرحه لاحقًا بتفصيل أكبر.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "أعمدة في أول جدول"
+    },
+    {
+     "value": "4",
+     "label": "أنواع بيانات نستعملها"
+    },
+    {
+     "value": "1",
+     "label": "مفتاح أساسي يحمي الصفوف"
+    }
+   ],
+   "duration": 15,
+   "reveal_at": "auto",
+   "narration": "الفصل الثالث: مقدمة في SQL. هنا تغوص في قاعدة بيانات لأول مرة، وتتعلم بنيتها الأساسية وكيفية هيكلة المحتوى ومعالجته."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p02",
+   "kicker": "قبل الشيفرة",
+   "kicker_en": "Before any code",
+   "title": "ما الذي تتبّعه؟",
+   "title_en": "What do you want to track",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "ابدأ بسؤال: ما الذي أريد تتبّعه بالضبط؟",
+    "ولماذا ستُستخدم هذه البيانات؟",
+    "ثم اختر الأعمدة: الرمز والاسم والنقاط واللغة والفصل والمنسّق"
+   ],
+   "duration": 18,
+   "reveal_at": "auto",
+   "narration": "قبل الشيفرة اسأل: ما الذي أريد تتبّعه، ولماذا ستُستخدم البيانات؟ نريد هنا قائمة مقررات برنامج واحد، فنختار الرمز والاسم والنقاط واللغة والفصل والمنسّق."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p03",
+   "kicker": "أنواع البيانات",
+   "kicker_en": "Data types",
+   "title": "لكل عمود نوع",
+   "title_en": "A type for every column",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "رمز المقرر ستة محارف دائمًا، فاختر char",
+    "الاسم طوله غير معروف، فاختر varchar",
+    "النقاط عدد صحيح، ويكفي فيها smallint",
+    "والتاريخ نوعه date بصيغة موحّدة"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "لكل نوع بيانات غرضه. فإن كان العمود نصيًا وطوله ثابت أبدًا، كرمز المقرر ذي المحارف الستة، فنوع char أنسب. وإن كان طوله غير معروف فـvarchar أكفأ، وللأعداد smallint يكفي للنقاط."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p04",
+   "kicker": "المخطط",
+   "kicker_en": "The schema",
+   "title": "قبل الجدول: مخططك",
+   "title_en": "Create your schema first",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "قاعدة البيانات تتكوّن من عدة مخططات",
+    "أنشئ مخططك الخاص في قاعدة بيانات صفّك",
+    "ثم أنشئ الجدول داخله"
+   ],
+   "duration": 17,
+   "reveal_at": "auto",
+   "narration": "الخادم الواحد يحتوي قواعد بيانات كثيرة، وكل قاعدة عدة مخططات. فأنشئ مخططًا جديدًا في قاعدة بيانات صفّك، ثم أنشئ الجدول داخله."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p05",
+   "kicker": "شيفرة الصفحة",
+   "kicker_en": "The page's own code",
+   "title": "إنشاء الجدول",
+   "title_en": "CREATE TABLE",
+   "title_px": 96,
+   "code": "CREATE  TABLE course (\n  code            char(6)  NOT NULL ,\n  credits         smallint  NOT NULL ,\n  name            varchar(100)  NOT NULL ,\n  start_date      date  NOT NULL ,\n  end_date        date ,\n  language        char(2)  NOT NULL ,\n  semester        smallint  NOT NULL ,\n  coordinator     char(8)  NOT NULL ,\n  CONSTRAINT pk_course_code PRIMARY KEY ( code )\n);",
+   "code_caption": "من الفصل الثالث: جدول course بثمانية أعمدة، وشرط المفتاح الأساسي في السطر الأخير",
+   "duration": 19,
+   "reveal_at": "auto",
+   "narration": "هذه شيفرة الصفحة نفسها: ثمانية أعمدة بينها فواصل، ولكل عمود نوعه. والمسافات لا تعني الحاسوب، بل تعني من سيقرأ الشيفرة بعدك. والفاصلة المنقوطة تُنهي الجملة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p06",
+   "kicker": "قراءة الشيفرة",
+   "kicker_en": "Reading it",
+   "title": "شرطان يحرسان الجدول",
+   "title_en": "Two guards",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "شرط عدم الفراغ يجعل القيمة إلزامية في كل صف",
+    "عمود end_date وحده يقبل القيمة الفارغة",
+    "والمفتاح الأساسي يمنع تكرار الرمز"
+   ],
+   "duration": 23,
+   "reveal_at": "auto",
+   "narration": "شرطان يستحقان التوقف: NOT NULL يجعل القيمة إلزامية في كل صف، والعمود الوحيد الذي يقبل الفراغ هو تاريخ الانتهاء لأن المقرر الجاري لا نعرف متى يتوقف. والمفتاح الأساسي يمنع تكرار الرمز."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p07",
+   "kicker": "ملء الجدول",
+   "kicker_en": "Filling it",
+   "title": "إضافة صف",
+   "title_en": "INSERT INTO",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 14,
+   "code": "INSERT INTO u0012047.course\nVALUES ('MBI02H', 6, 'Programming 1',\n        '2022-09-15', NULL, 'nl', 1, 'u0118171');",
+   "code_caption": "من الفصل الثالث: صف كامل بلا أسماء أعمدة، فالقيمة الفارغة تُكتب صراحةً",
+   "items": [
+    "النصوص والتواريخ بين علامات اقتباس مفردة",
+    "الأعداد بلا علامات اقتباس",
+    "والقيمة NULL تُكتب صراحةً حين لا تذكر أسماء الأعمدة"
+   ],
+   "duration": 19,
+   "reveal_at": "auto",
+   "narration": "لإضافة صف نستعمل INSERT. وهنا لم نسرد أسماء الأعمدة، فصارت القيم بالترتيب نفسه، ولذلك وجب كتابة القيمة الفارغة صراحةً. والنصوص والتواريخ بين علامات اقتباس مفردة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p08",
+   "kicker": "خطأ سيرتكبه الجميع",
+   "kicker_en": "The error everyone makes",
+   "title": "أين يذهب الجدول؟",
+   "title_en": "Which schema gets the table",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "كل جدول تنشئه يذهب تلقائيًا إلى المخطط العام",
+    "فيحصل الجميع على خطأ: الجدول موجود بالفعل",
+    "الحل: اكتب اسم مخططك قبل اسم الجدول"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "وهنا خطأ مقصود يرتكبه الجميع مرة: كل جدول تنشئه يذهب إلى المخطط العام المسمّى public، فينجح أول طالب ويحصل من بعده على رسالة بأن الجدول موجود. فاكتب اسم مخططك قبل اسم الجدول."
+  },
+  {
+   "template": "section",
+   "id": "dbf-3-1-p09",
+   "kicker": "السؤال",
+   "kicker_en": "Asking",
+   "title": "الاستعلام بشرط",
+   "title_en": "SELECT with WHERE",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 14,
+   "code": "SELECT *\nFROM u0012047.course\nWHERE coordinator = 'u0012047';",
+   "code_caption": "من الفصل الثالث: النجمة تعني كل الأعمدة، وشرط WHERE ينتقي الصفوف",
+   "items": [
+    "النجمة تعني أعِد الصف كاملًا",
+    "وشرط WHERE يحتفظ بالصفوف التي تحقق الشرط",
+    "والمقارنة النصية حساسة لحالة الأحرف"
+   ],
+   "duration": 18,
+   "reveal_at": "auto",
+   "narration": "وبعد الإدخال تريد أن ترى البيانات. النجمة تعني أعِد الصف كاملًا، ويمكنك تسمية أعمدة بعينها. أما WHERE فيحتفظ بالصفوف التي تحقق الشرط وحده."
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-3-1-p10",
+   "eyebrow": "الحذر",
+   "eyebrow_en": "Careful",
+   "title": "ثلاث جمل تحذف وتعدّل",
+   "title_en": "Three statements that change things",
+   "title_px": 92,
+   "item_px": 30,
+   "item_pad": 12,
+   "items": [
+    "DELETE تحذف صفوفًا من الجدول",
+    "UPDATE تعدّل قيم تلك الصفوف",
+    "وكلتاهما تُستعملان مع شرط WHERE",
+    "أما TRUNCATE فتفرّغ المحتوى وتبقي الجدول",
+    "أما DROP فتحذف الجدول، وما يذهب لا يعود"
+   ],
+   "duration": 19,
+   "reveal_at": "auto",
+   "narration": "بقي النصف الخطر: DELETE تحذف صفوفًا وUPDATE تعدّلها، وكلتاهما مع شرط WHERE. وTRUNCATE تفرّغ المحتوى وتبقي الجدول، أما DROP فتحذف الجدول، وما يذهب لا يعود."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-3-1-p12",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من السؤال إلى البيانات",
+   "title_en": "From question to data",
+   "byline": "الفصل الرابع",
+   "url": "/book/database-foundations/model-vraag-naar-data/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "الآن تعرف كيف تستعلم من جدول موجود، لكن من أين يأتي الجدول؟ الفصل الرابع يبدأ من السؤال، ويرينا كيف تتحوّل الحاجة إلى نموذج بيانات ثم إلى قاعدة بيانات مبنية جيدًا."
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/sql-intro--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

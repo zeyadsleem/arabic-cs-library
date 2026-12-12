@@ -1,0 +1,202 @@
+{
+ "id": "database-foundations/pgadmin",
+ "book": "database-foundations",
+ "title": "Installation of pgAdmin (تثبيت pgAdmin)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 2 · Installation of pgAdmin (الفصل الثاني: تثبيت pgAdmin)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-2-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "تثبيت pgAdmin",
+   "title_en": "Installation of pgAdmin",
+   "title_px": 104,
+   "byline": "الفصل الثاني",
+   "lede": "قبل أن تكتب أول أمر SQL، تحتاج إلى عميل يتصل بخادم قاعدة البيانات. هذا الفصل يجهّز تلك الوصلة، ويضبط ثلاث وصلات جاهزة للعمل.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "وصلات تضبطها في pgAdmin"
+    },
+    {
+     "value": "2",
+     "label": "عميلان ستستعمل أحدهما الآن"
+    },
+    {
+     "value": "1",
+     "label": "وصلة واحدة تُستعمل دائمًا"
+    }
+   ],
+   "duration": 29,
+   "reveal_at": "auto",
+   "narration": "نبدأ الفصل الثاني: تثبيت pgadmin وضبط الاتصال بخادم قاعدة البيانات. في هذا الفصل قدر لا بأس به من الإعدادات، وكثير من الأمور يمكن أن تسوء، وستسوء فعلًا. لكن الفكرة كلها أن تجهّز وصلة عمل قبل أن تكتب أول أمر SQL."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p02",
+   "kicker": "الفكرة قبل التثبيت",
+   "kicker_en": "Before installing",
+   "title": "لماذا خادم؟",
+   "title_en": "Why a server",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "يمكن تثبيت البرمجيات على حاسوبك المحمول",
+    "لكن التطبيقات الأكبر تستعمل خادم قاعدة بيانات",
+    "والخادم يشغّل البرمجيات ويحفظ البيانات"
+   ],
+   "duration": 28,
+   "reveal_at": "auto",
+   "narration": "من الممكن تثبيت برمجيات قواعد البيانات على حاسوبك المحمول. غير أنه بالنسبة إلى التطبيقات الأكبر، يُستخدم عادةً خادم قاعدة بيانات يشغّل البرمجيات. وكل من يحتاج إلى البيانات المخزّنة على الخادم، سواء كان بشرًا أو برمجيات، يتصل به عن بعد."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p03",
+   "kicker": "العلاقة",
+   "kicker_en": "The relationship",
+   "title": "العميل لا يلمس البيانات",
+   "title_en": "The client never touches the data",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تتواصل مع الخادم عبر عميل",
+    "العميل لا يتفاعل مع البيانات نفسها أبدًا",
+    "بل يتفاعل دائمًا عبر الخادم"
+   ],
+   "duration": 27,
+   "reveal_at": "auto",
+   "narration": "وفي هذه الدورة نستعمل خادم PostgreSQL، وتتواصل معه عبر عميل. وهناك عشرات العملاء، وسنستعمل اثنين منهما. والمهم في الشكل الذي تراه أن العميل لا يتفاعل مباشرة مع البيانات نفسها أبدًا، بل يتفاعل دائمًا عبر خادم قاعدة البيانات."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p04",
+   "kicker": "العُدّة",
+   "kicker_en": "The tooling",
+   "title": "عميلان، وواحد يكفي",
+   "title_en": "Two clients, one is enough",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "في الدورة عميلان: pgAdmin وبرنامج DBSchema",
+    "في الدروس الأولى يكفي pgAdmin",
+    "وعميل DBSchema يأتي في فصل لاحق"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "سنستعمل في هذه الدورة عميلين: pgadmin ودي بي سكيما. وفي الدروس الأولى سيكون pgadmin كافيًا تمامًا، ثم نعود إلى العميل الثاني في فصل متأخر حين نحتاج إلى رسم المخططات."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p05",
+   "kicker": "بعد التثبيت",
+   "kicker_en": "After the install",
+   "title": "ثلاث وصلات جاهزة",
+   "title_en": "Three connections",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المنفذ 54321 يبقى كما هو كل عام",
+    "المنفذ 50203 يتغيّر كل عام ويحمل قاعدة صفّك",
+    "المنفذ 60203 هو اتصال التجميع"
+   ],
+   "duration": 30,
+   "reveal_at": "auto",
+   "narration": "بعد تنفيذ خطوات الدليل ينبغي أن تكون لديك ثلاث وصلات. الوصلة عبر المنفذ 54321 تبقى كما هي كل عام، وفيها عدد من قواعد البيانات الأساسية. والوصلة الثانية عبر المنفذ 50203 تُحدَّث كل عام، وعبرها تصل إلى قاعدة بيانات صفّك حيث تنشئ مخططاتك."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p06",
+   "kicker": "الفرق المهم",
+   "kicker_en": "The one that matters",
+   "title": "لماذا التجميع؟",
+   "title_en": "Why pooling",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الوصلة الثالثة تعطي ما تعطيه الثانية بالضبط",
+    "لكن بطريقة لا تنفد فيها اتصالاتك أبدًا",
+    "وهي الوصلة التي تستعملها عمليًا دائمًا"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "والوصلة الثالثة عبر المنفذ 60203 تستعمل التجميع: تمنحك إمكانية الوصول إلى ما يتيحه المنفذ 50203 بالضبط، لكن بطريقة أذكى بحيث لا تنفد اتصالاتك أبدًا. وفي الممارسة العملية، استخدم دائمًا اتصال التجميع هذا."
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-2-1-p07",
+   "eyebrow": "قاعدة عملية",
+   "eyebrow_en": "A working rule",
+   "title": "افتح التجميع أولًا",
+   "title_en": "Open the pooled one first",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "افتح اتصال التجميع لا الاتصال السنوي",
+    "ثم اختر قاعدة بيانات صفّك",
+    "ومنها تنشئ مخططك الجديد"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "خذها قاعدة من الآن: افتح اتصال التجميع لا الاتصال السنوي، ثم اختر قاعدة بيانات صفّك، ومن هناك تنشئ مخططك. كل ما ستفعله في الدروس القادمة يمرّ من هذه النافذة نفسها."
+  },
+  {
+   "template": "section",
+   "id": "dbf-2-1-p08",
+   "kicker": "علامة النجاح",
+   "kicker_en": "How you know it worked",
+   "title": "ما الذي تتحقق منه",
+   "title_en": "What to check",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "ثلاث وصلات ظاهرة في الشريط الجانبي",
+    "قاعدة بيانات صفّك تفتح بلا خطأ",
+    "وقائمة المخططات تُحدَّث بزر الفأرة الأيمن"
+   ],
+   "duration": 26,
+   "reveal_at": "auto",
+   "narration": "كيف تعرف أن الإعداد نجح؟ ثلاث وصلات ظاهرة في الشريط الجانبي، وقاعدة بيانات صفّك تفتح بلا رسالة خطأ، وقائمة المخططات تتحدّث حين تنقر عليها بزر الفأرة الأيمن وتختار التحديث. إن ظهرت هذه الثلاثة فأنت جاهز."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-2-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة في SQL",
+   "title_en": "Intro SQL",
+   "byline": "الفصل الثالث",
+   "url": "/book/database-foundations/sql-intro/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "duration": 20,
+   "reveal_at": "auto",
+   "narration": "بعد أن صار عندك خادم وعميل ووصلة تعمل، ننتقل إلى الفصل الثالث: مقدمة في SQL. وهناك ننشئ أول مخطط وأول جدول، ونملؤه ببيانات حقيقية، ثم نستعلم عنه."
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/sql-pgadmin--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

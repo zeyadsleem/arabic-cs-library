@@ -1,0 +1,202 @@
+{
+ "id": "hono/guides--index",
+ "book": "hono",
+ "title": "Migrating to v5 (الترحيل إلى الإصدار الخامس)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · Migrating to v5 (فصلًا فصلًا · الترحيل إلى v5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/guides--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-guides-p01",
+   "eyebrow": "الأدلة",
+   "eyebrow_en": "Guides",
+   "title": "الترحيل إلى v5",
+   "title_en": "Migrating to v5",
+   "title_px": 112,
+   "byline": "ما ينكسر عند الانتقال من الإصدار الرابع، وكيف تصلحه",
+   "lede": "الإصدار الخامس يُبقي النواة صغيرة، ويحرّك ما حولها إلى حزم مستقلة.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "حزم محوّلات خرجت من النواة"
+    },
+    {
+     "value": "22.12",
+     "label": "أقل إصدار Node.js مطلوب"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا الفصل ننتقل من الفكرة إلى العمل: ما الذي ينكسر عندما ترفع هونو من الإصدار الرابع إلى الخامس، وكيف تصلحه سطرًا بسطر. التغييرات ليست كثيرة، لكن كل واحدة منها تظهر لك عند البناء لا عند القراءة."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p02",
+   "kicker": "قبل أن تبدأ",
+   "kicker_en": "Before you start",
+   "title": "جرّب المرشّح أولًا",
+   "title_en": "Try the candidate first",
+   "title_px": 86,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثبّت الإصدار التالي ثم شغّل اختباراتك",
+    "الحزمة صارت وحدات ES فقط، والحزمة المشتركة أُزيلت",
+    "وعلى Node.js تحتاج 22.12 أو أحدث"
+   ],
+   "code": "npm install hono@next",
+   "code_caption": "أمر واحد يضعك على مرشّح الإصدار الخامس",
+   "reveal_at": "auto",
+   "narration": "تبدأ التجربة بمرشّح الإصدار: ثبّت الإصدار التالي ثم شغّل اختباراتك. أول ما ستلاحظه أن الحزمة صارت وحدات ES فقط، وأن الحزمة القديمة المشتركة أُزيلت. وعلى Node.js تحتاج اثنتين وعشرين نقطة اثني عشر أو أحدث، وهناك يعمل الاستدعاء القديم رغم ذلك."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p03",
+   "kicker": "المحوّلات",
+   "kicker_en": "Adapters",
+   "title": "كل بيئة في حزمة",
+   "title_en": "One package per runtime",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "المحوّل يُستورد من حزمة باسم النطاق",
+    "بقي hono/adapter داخل النواة",
+    "حُذف hono/cloudflare-pages بلا بديل"
+   ],
+   "code": "// Before\nimport { serveStatic } from 'hono/bun'\n\n// After\nimport { serveStatic } from '@hono/bun'",
+   "code_caption": "الاستيراد ينتقل من مسار داخل هونو إلى حزمة مستقلة",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:22px}",
+   "narration": "المحوّلات لم تعد داخل الحزمة. كل بيئة صارت حزمة مستقلة تستورد منها مباشرة، فينتقل الاستيراد من مسار داخل هونو إلى حزمة باسم النطاق. وحزمة صفحات كلاودفلير حُذفت بلا بديل، لأن الطريقة الموصى بها صارت عمال كلاودفلير مع الأصول الثابتة."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p04",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "معالج الخطأ صار وسيطًا",
+   "title_en": "onError takes middleware",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "الشكل القديم كان يستقبل الخطأ أولًا",
+    "والجديد يقرأ الخطأ من السياق",
+    "ويقبل أكثر من وسيط واحد"
+   ],
+   "code": "app.onError((c) => {\n  console.error(c.error)\n  return c.text('Custom Error', 500)\n})",
+   "code_caption": "الشكل الجديد كما في الصفحة",
+   "reveal_at": "auto",
+   "narration": "أول تغيير في الشكل: معالج الأخطاء لم يعد يستقبل الخطأ كوسيط أول، بل وسيطًا عاديًا يقرأ الخطأ من السياق. الشكل الجديد أقرب إلى بقية الوسائط، ويسمح بتمرير أكثر من وسيط واحد."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p05",
+   "kicker": "غير الموجود",
+   "kicker_en": "Not found",
+   "title": "صفحة غير موجودة على مسار",
+   "title_en": "notFound as middleware",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "يُسجَّل على مسار ويقبل عدة وسائط",
+    "والاستجابة تُنهي السلسلة",
+    "والدالة next() تسلّم الدور لمن بعده"
+   ],
+   "code": "app.notFound(\n  '/api/*',\n  async (c, next) => {\n    c.header('x-not-found', 'api')\n    await next()\n  },\n  (c) => c.text('API resource not found', 404)\n)",
+   "code_caption": "مسار، ثم وسيط يضيف ترويسة، ثم المعالج الأخير",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:22px}",
+   "narration": "ومعالج الصفحة غير الموجودة صار بدوره وسيطًا قابلًا للتسجيل على مسار، ويقبل أكثر من وسيط. إن أرجع أحدها استجابة توقّفت السلسلة، وإن نادى التالي انتقل الدور إلى من بعده."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p06",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "الحدود تصبح صريحة",
+   "title_en": "Explicit edges",
+   "title_px": 86,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "استعلام بلا مفتاح قد يعود undefined",
+    "وجسم الطلب يعود unknown حتى تحدّده",
+    "صار c.json يرمي TypeError لقيمة غير قابلة للتحويل"
+   ],
+   "code": "const body = await c.req.json<{ name: string }>()",
+   "code_caption": "النوع يُكتب صراحة، أو يُتحقّق منه بمدقّق",
+   "reveal_at": "auto",
+   "narration": "وفي الأنواع صار الحد صريحًا: استعلام بلا مفتاح قد يعود غير معرّف، وجسم الطلب يعود مجهول النوع حتى تحدّده أنت، وإرجاع قيمة غير قابلة للتحويل إلى JSON صار يرمي خطأ بدل جسم فارغ."
+  },
+  {
+   "template": "section",
+   "id": "hono-guides-p07",
+   "kicker": "المسارات",
+   "kicker_en": "Routes",
+   "title": "النجمة تعني الشيء نفسه",
+   "title_en": "The wildcard, everywhere",
+   "title_px": 82,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "نجمة آخر المقطع تطابق أي شيء، وقد لا تطابق شيئًا",
+    "ونجمة وسط المقطع ليست نجمة أصلًا",
+    "والمقطع الذي هو نجمة وحدها يطابق مقطعًا غير فارغ"
+   ],
+   "reveal_at": "auto",
+   "narration": "والنجمة في المسار تعني الشيء نفسه في كل موجّه: نجمة في آخر المقطع تطابق أي شيء وقد لا تطابق شيئًا، ونجمة في وسطه ليست نجمة أصلًا، والمقطع الذي هو نجمة وحدها يطابق مقطعًا واحدًا غير فارغ."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-guides-p08",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "حدود أوضح، لا فكرة جديدة",
+   "title_en": "Clearer edges, same idea",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "ما كان مضمونًا صار صريحًا",
+    "وما كان مخفيًا في الحزمة صار حزمة تستوردها",
+    "والمهاجرة تُقرأ من الأخطاء لا من القائمة"
+   ],
+   "reveal_at": "auto",
+   "narration": "والدرس الباقي أن الإصدار الخامس لم يغيّر الفكرة، بل ضيّق الحدود: ما كان مضمونًا صار صريحًا، وما كان مخفيًا في الحزمة صار حزمة تستوردها بنفسك."
+  },
+  {
+   "template": "closing",
+   "id": "hono-guides-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهة البرمجة: التطبيق",
+   "title_en": "The API: the app",
+   "title_px": 92,
+   "byline": "الفصل السابع · واجهة البرمجة",
+   "url": "/book/hono/api/hono/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل التالي نفتح واجهة البرمجة: تطبيق هونو نفسه، ما يبنيه لك، وما تعطيه إياه قبل أن تكتب أول مسار."
+  }
+ ]
+}

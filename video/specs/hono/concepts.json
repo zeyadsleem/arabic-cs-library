@@ -1,0 +1,174 @@
+{
+ "id": "hono/concepts--index",
+ "book": "hono",
+ "title": "Philosophy: why Hono exists (الفلسفة: لماذا وُجد هونو)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · Philosophy (فصلًا فصلًا · الفلسفة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/concepts--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-concepts-p01",
+   "eyebrow": "المفاهيم",
+   "eyebrow_en": "Concepts",
+   "title": "فلسفة هونو",
+   "title_en": "Philosophy: why Hono exists",
+   "title_px": 118,
+   "byline": "لماذا بُني إطار جديد على معايير الويب",
+   "lede": "قصة إطار بدأ من حاجة صغيرة، وانتهى بطموح أن يصبح معيارًا.",
+   "stats": [
+    {
+     "value": "0",
+     "label": "أطر عمل مناسبة على Workers يومها"
+    },
+    {
+     "value": "2",
+     "label": "بيئتان تعملان بالشيفرة نفسها"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا الفصل نتوقف عند الفلسفة: لماذا وُجد هونو أصلًا، وما الذي يجعله إطارًا مختلفًا. الفكرة تبدأ من سؤال واحد: كيف نكتب تطبيق ويب يعمل في كل مكان بلا تنازلات؟ والجواب، كما سنرى، ليس في ميزة واحدة، بل في قرارين في البداية."
+  },
+  {
+   "template": "section",
+   "id": "hono-concepts-p02",
+   "kicker": "البداية",
+   "kicker_en": "Where it started",
+   "title": "حاجة بلا إطار",
+   "title_en": "A need with no framework",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "الحاجة: تطبيق ويب على Workers",
+    "لا إطار جيد يعمل هناك يومها",
+    "فبدأ المؤلف يبني إطارًا بنفسه",
+    "والفرصة: تعلّم بناء موجّه على شجرة Trie"
+   ],
+   "reveal_at": "auto",
+   "narration": "البداية بسيطة: أراد المؤلف تطبيق ويب على Workers، ولم يجد إطارًا جيدًا يعمل هناك، فبدأ يبني واحدًا بنفسه. وكانت الفرصة مناسبة لتعلّم بناء موجّه على شجرة Trie، وهي بنية تخزّن المسارات وتسترجعها بسرعة، فيصل الطلب إلى معالجه بأقل عدد من المقارنات."
+  },
+  {
+   "template": "section",
+   "id": "hono-concepts-p03",
+   "kicker": "الأصدقاء",
+   "kicker_en": "The friends",
+   "title": "موجّه أسرع بكثير",
+   "title_en": "A much faster router",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "صديق قدّم موجّهًا فائق السرعة: RegExpRouter",
+    "وصديق آخر بنى وسيط المصادقة الأساسية",
+    "فكبرت النواة بأيدٍ من خارجها"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثم جاء ما لم يكن في الخطة: صديق قدّم موجّهًا فائق السرعة سمّاه RegExpRouter، وآخر بنى وسيط المصادقة الأساسية. هكذا بدأت النواة الصغيرة تكبر بأيدي أشخاص من خارجها، لا بقرار من صاحبها. والدرس أن الإطار الجيد يجذب من يبنيه معك."
+  },
+  {
+   "template": "section",
+   "id": "hono-concepts-p04",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "معايير الويب وحدها",
+   "title_en": "Web Standards only",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "لا واجهات خاصة بمنصّة واحدة",
+    "الشيفرة نفسها تعمل على Deno و Bun",
+    "وحين سُئل: هل يوجد إطار مثل Express على Bun؟",
+    "صار الجواب: لا، ولكن يوجد هونو"
+   ],
+   "reveal_at": "auto",
+   "narration": "والقرار الثاني أنه بُني على معايير الويب وحدها، لا على واجهات خاصة بمنصّة واحدة. لذلك تعمل الشيفرة نفسها على Deno وBun. وحين سُئل: هل يوجد إطار مثل Express على Bun؟ صار الجواب: لا، ولكن يوجد هونو."
+  },
+  {
+   "template": "section",
+   "id": "hono-concepts-p05",
+   "kicker": "المجتمع",
+   "kicker_en": "The community",
+   "title": "نظام بيئي كامل",
+   "title_en": "An ecosystem appears",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "خوادم GraphQL ومصادقة Firebase ووسيط Sentry",
+    "ومحوّل لبيئة Node.js",
+    "كل ما تحتاجه موجود، ولا شيء منه يشوّه النواة"
+   ],
+   "reveal_at": "auto",
+   "narration": "وحدث ما يحدث للأطر الجيدة: صار حول النواة نظام بيئي. أصدقاء يبنون خوادم GraphQL، ومصادقة Firebase، ووسيط Sentry، ومحوّلًا لبيئة Node.js. كل ما تحتاجه موجود، ولا شيء منه يشوّه النواة، لأن الباب واحد: معايير الويب."
+  },
+  {
+   "template": "section",
+   "id": "hono-concepts-p06",
+   "kicker": "الوصف",
+   "kicker_en": "The short version",
+   "title": "ثلاثة أوصاف فقط",
+   "title_en": "Three claims, and no more",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "سريع جدًا في القياسات",
+    "يفتح أبوابًا كثيرة كانت مغلقة",
+    "ويعمل في أي مكان"
+   ],
+   "reveal_at": "auto",
+   "narration": "فصار الوصف ثلاثة أشياء: سريع جدًا، ويفتح أبوابًا كثيرة، ويعمل في أي مكان. ولا واحد من الثلاثة جاء من التسويق، بل من قرارين في البداية: نواة صغيرة، ومعايير مشتركة."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-concepts-p07",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "الطموح أكبر من إطار",
+   "title_en": "Bigger than a framework",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الفكرة ليست إطارًا آخر، بل معيارًا",
+    "معايير الويب تكفي لبناء التطبيق كله",
+    "والباقي يأتي من المجتمع"
+   ],
+   "reveal_at": "auto",
+   "narration": "والطموح المعلن أكبر من إطار: أن يصبح هونو معيارًا لمعايير الويب. أي أن يُبنى التطبيق كله على واجهات الويب المشتركة، ويأتي الباقي من المجتمع. وهذا ما يجعل الفصل التالي عمليًا أكثر: وسيط واحد صغير يوضّح الفكرة كلها."
+  },
+  {
+   "template": "closing",
+   "id": "hono-concepts-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسيط المصادقة الأساسية",
+   "title_en": "The Basic Auth middleware",
+   "title_px": 96,
+   "byline": "الفصل الثالث · الوسائط المدمجة",
+   "url": "/book/hono/middleware-builtin/index/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل التالي نرى أول ما يبنيه المجتمع عمليًا: وسيط المصادقة الأساسية، وكيف يحمي مسارًا كاملًا ببضعة أسطر."
+  }
+ ]
+}

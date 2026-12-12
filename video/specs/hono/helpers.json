@@ -1,0 +1,193 @@
+{
+ "id": "hono/helpers--index",
+ "book": "hono",
+ "title": "Accepts Helper (مساعد Accepts)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · Accepts (فصلًا فصلًا · القبول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/helpers--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-helpers-p01",
+   "eyebrow": "المساعدات",
+   "eyebrow_en": "Helpers",
+   "title": "مساعد Accepts",
+   "title_en": "The Accepts Helper",
+   "title_px": 110,
+   "byline": "قراءة ترويسات القبول في نداء واحد",
+   "lede": "العميل يقول ما يقبله، والمساعد يختار من ذلك ما يفهمه تطبيقك.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "خيارات إلزامية"
+    },
+    {
+     "value": "7",
+     "label": "ترويسات يعرفها النوع"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا الفصل نأخذ مساعدًا صغيرًا يحلّ مشكلة تتكرر في كل تطبيق ويب: قراءة ترويسات القبول. العميل يقول ما يقبله، والمساعد يختار من ذلك ما يفهمه تطبيقك. وهو أصغر مساعد في المكتبة، وأوضحها في بيان فكرة المساعد أصلًا."
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "ما يقبله العميل",
+   "title_en": "What the client accepts",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "كل طلب يحمل ترويسة تقول ما يقبله العميل",
+    "لغات أو ترميزات أو أنواع محتوى",
+    "وقد تحمل عدة قيم بأوزان وترتيب",
+    "وقراءتها باليد تُخطئ غالبًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "كل طلب يحمل ترويسة تقول ما يقبله العميل: لغة، أو ترميز، أو نوع محتوى. وقد تحمل الترويسة عدة قيم بأوزان وترتيب، وقراءتها باليد تُخطئ غالبًا. مساعد Accepts يفعل ذلك بدلًا منك."
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p03",
+   "kicker": "الاستعمال",
+   "kicker_en": "The call",
+   "title": "نداء واحد",
+   "title_en": "One call, one value back",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "تمرّر السياق وإعدادًا من ثلاثة حقول",
+    "وتعود بقيمة واحدة جاهزة للرد"
+   ],
+   "code": "import { accepts } from 'hono/accepts'\n\napp.get('/', (c) => {\n  const accept = accepts(c, {\n    header: 'Accept-Language',\n    supports: ['en', 'ja', 'zh'],\n    default: 'en',\n  })\n  return c.json({ lang: accept })\n})",
+   "code_caption": "أفضل لغة من بين ما قبله العميل، أو الافتراضية",
+   "reveal_at": "auto",
+   "narration": "نستورد المساعد، ثم نمرّر إليه السياق وإعدادًا من ثلاثة حقول. النتيجة قيمة واحدة جاهزة: أفضل لغة يفهمها تطبيقك من بين ما قبله العميل. لاحظ أن الرد كله صار سطرًا واحدًا بعد النداء.",
+   "extra_css": ".code pre{font-size:22px}"
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p04",
+   "kicker": "الإعداد",
+   "kicker_en": "The config",
+   "title": "ثلاثة حقول إلزامية",
+   "title_en": "Three required fields",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 24,
+   "items": [
+    "header: الترويسة التي نقرأها",
+    "supports: القيم التي يدعمها تطبيقك",
+    "default: ما تعود إليه بلا مطابقة"
+   ],
+   "reveal_at": "auto",
+   "narration": "والحقول الثلاثة إلزامية: header تحدّد الترويسة التي نقرأها، وsupports تحدّد القيم التي يدعمها تطبيقك، وdefault ما تعود إليه إذا لم تجد مطابقة. ثلاثة حقول فقط، ولا شيء آخر تحتاج أن تذكره."
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p05",
+   "kicker": "النوع",
+   "kicker_en": "The type",
+   "title": "سبع ترويسات معروفة",
+   "title_en": "Seven known headers",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "اسم وهمي لا يمرّ بلا خطأ"
+   ],
+   "code": "export type AcceptHeader =\n  | 'Accept'\n  | 'Accept-Charset'\n  | 'Accept-Encoding'\n  | 'Accept-Language'\n  | 'Accept-Patch'\n  | 'Accept-Post'\n  | 'Accept-Ranges'",
+   "code_caption": "النوع يحصر الترويسة في سبعة أسماء",
+   "reveal_at": "auto",
+   "narration": "والنوع AcceptHeader يحصر الترويسات في سبع معروفة، فلا تكتب اسمًا وهميًا يمرّ بلا خطأ. وهذا نصف قيمة المساعد: أن يمنعك قبل أن تخطئ، لا بعد أن تكتشف الخطأ في الإنتاج."
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p06",
+   "kicker": "المنطق",
+   "kicker_en": "Your own logic",
+   "title": "دالة المطابقة",
+   "title_en": "Your own match",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "match يستبدل المطابقة الافتراضية بالكامل",
+    "تأخذ القائمة المقبولة والإعدادات",
+    "وتعيد القيمة التي اخترتها"
+   ],
+   "reveal_at": "auto",
+   "narration": "وإن أردت منطقك أنت، فخيار match يستبدل المطابقة الافتراضية بالكامل: تأخذ القائمة المقبولة والإعدادات، وتعيد القيمة التي اخترتها."
+  },
+  {
+   "template": "section",
+   "id": "hono-helpers-p07",
+   "kicker": "الناتج",
+   "kicker_en": "The result",
+   "title": "قيمة واحدة للرد",
+   "title_en": "One value to answer with",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "أفضل قيمة من التي دعمتها",
+    "أو الافتراضية إذا لم يطابق شيء",
+    "فتكمل الرد بها بلا شروط متداخلة"
+   ],
+   "reveal_at": "auto",
+   "narration": "وما يعيده المساعد بسيط: أفضل قيمة من التي دعمتها، أو القيمة الافتراضية إذا لم يطابق شيء. فتكمل الرد بها مباشرة، بلا شروط متداخلة في كل مسار."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-helpers-p08",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "عقد بين طرفين",
+   "title_en": "A contract, read once",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ترويسات القبول عقد بين العميل والخادم",
+    "وقراءتها في مكان واحد أوضح من تكرارها",
+    "ومساعد صغير يوفّر شيفرة أكثر مما يضيف"
+   ],
+   "reveal_at": "auto",
+   "narration": "والدرس الباقي: ترويسات القبول عقد بين العميل والخادم، وقراءتها في مكان واحد أوضح من تكرارها في كل مسار. ومساعد صغير كهذا يوفّر شيفرة أكثر مما يضيف."
+  },
+  {
+   "template": "closing",
+   "id": "hono-helpers-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترحيل إلى الإصدار الخامس",
+   "title_en": "Migrating to v5",
+   "title_px": 88,
+   "byline": "الفصل السادس · الأدلة",
+   "url": "/book/hono/guides/index/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل التالي ننتقل إلى دليل الترحيل: ما الذي تغيّر من الإصدار الرابع إلى الخامس، وكيف تنقل مشروعك إليه خطوة خطوة."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "mit-6100l/lecture-06-bisection-search",
+ "book": "mit-6100l",
+ "title": "Lecture 6: Bisection Search (المحاضرة 6: البحث بالتنصيف)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 6 of 26 (المحاضرة 6 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.8
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-06--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-06--notes.md"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "البحث بالتنصيف",
+   "title_en": "Bisection search",
+   "title_px": 108,
+   "byline": "المحاضرة 6 · د. آنا بيل",
+   "lede": "نصفّ مجال البحث في كل خطوة، فتهبط الكلفة من ملايين التخمينات إلى بضعة عشرات.",
+   "stats": [
+    {
+     "value": "54321",
+     "label": "العدد في المثال"
+    },
+    {
+     "value": "0.01",
+     "label": "إبسيلون المثال"
+    }
+   ],
+   "id": "mit-6100l-l06-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة السادسة عن البحث بالتنصيف. في المحاضرة الماضية كنا نتقدّم خطوة صغيرة بعد خطوة صغيرة. والآن نصفّ مجال البحث في كل خطوة، فنهبط من ملايين التخمينات إلى بضعة عشرات."
+  },
+  {
+   "template": "section",
+   "kicker": "الأساس البطيء",
+   "kicker_en": "The slow baseline",
+   "title": "خطوة بعد خطوة",
+   "title_en": "Step by step",
+   "title_px": 96,
+   "code": "x = 54321\nepsilon = 0.01\nnum_guesses = 0\nguess = 0.0\nincrement = 0.00001\nwhile abs(guess**2 - x) >= epsilon and guess**2 <= x:\n    guess += increment\n    num_guesses += 1\nprint('num_guesses =', num_guesses)\nif abs(guess**2 - x) >= epsilon:",
+   "code_caption": "من الشريحة 17",
+   "id": "mit-6100l-l06-p02",
+   "reveal_at": "auto",
+   "narration": "هذا هو الأساس البطيء: للعدد ثلاثة وخمسين ألفًا وأربعمئة وواحد وعشرين، بخطوة جزء من مئة ألف، تحتاج الحلقة ملايين الدورات. ولا يقترب مربع التخمين من العدد إلا بعدها."
+  },
+  {
+   "template": "section",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "نصف المجال",
+   "title_en": "Halve the interval",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "نبدأ بمجال بين حدّين",
+    "نخمّن وسط المجال",
+    "نستبعد النصف الذي لا يحتوي الجواب"
+   ],
+   "id": "mit-6100l-l06-p03",
+   "reveal_at": "auto",
+   "narration": "الفكرة أننا نعرف حدّين: حدًّا أدنى وحدًّا أعلى للجواب. نخمّن الوسط، ثم نقارن مربعه بالعدد، فنستبعد نصف المجال الذي لا يحتوي الجواب، ونكرّر."
+  },
+  {
+   "template": "section",
+   "kicker": "البرنامج",
+   "kicker_en": "The program",
+   "title": "التنصيف كاملًا",
+   "title_en": "Bisection in full",
+   "title_px": 92,
+   "code": "x = 54321\nepsilon = 0.01\nnum_guesses = 0\nlow = 0\nhigh = x\nguess = (high + low)/2.0\nwhile abs(guess**2 - x) >= epsilon:\n    if guess**2 < x :\n        low = guess\n    else:\n        high = guess\n    guess = (high + low)/2.0\n    num_guesses += 1",
+   "code_caption": "من الشريحة 23",
+   "id": "mit-6100l-l06-p04",
+   "reveal_at": "auto",
+   "narration": "هذا البرنامج الكامل. نبدأ بالحدّ الأدنى صفر والحدّ الأعلى العدد، والتخمين هو الوسط. في كل دورة نقارن مربع التخمين بالعدد، ونحرّك أحد الحدّين إلى التخمين، ثم نخمّن الوسط من جديد."
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا أسرع",
+   "kicker_en": "Why it is faster",
+   "title": "النموّ اللوغاريتمي",
+   "title_en": "Logarithmic growth",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "كل خطوة تنصّف المجال",
+    "عدد الخطوات لوغاريتم حجمه",
+    "من ملايين إلى عشرات"
+   ],
+   "id": "mit-6100l-l06-p05",
+   "reveal_at": "auto",
+   "narration": "لماذا هذا أسرع؟ لأن كل خطوة تحذف نصف الاحتمالات. عدد الخطوات يساوي لوغاريتم حجم المجال، فيصير المليون بضعة عشرات فقط. هذا هو النموّ اللوغاريتمي."
+  },
+  {
+   "template": "section",
+   "kicker": "حالة صغيرة",
+   "kicker_en": "The small case",
+   "title": "بين صفر وواحد",
+   "title_en": "Between zero and one",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [],
+   "code": "x = 0.5\nepsilon = 0.01\nif x >= 1:\n    low = 1.0\n    high = x\nelse:\n    low = x\n    high = 1.0",
+   "code_caption": "من الشريحة 28",
+   "id": "mit-6100l-l06-p06",
+   "reveal_at": "auto",
+   "narration": "لكن التنصيف لا ينجح مع كل قيمة. للعدد بين صفر وواحد، الجذر أكبر من العدد، فالمجال من صفر إلى العدد خاطئ. نضبط الحدّين: إن كان العدد واحدًا أو أكبر، وإلا فمن العدد إلى واحد."
+  },
+  {
+   "template": "section",
+   "kicker": "طريقة أسرع",
+   "kicker_en": "A faster method",
+   "title": "نيوتن-رافسون",
+   "title_en": "Newton-Raphson",
+   "title_px": 92,
+   "code": "epsilon = 0.01\nk = 24.0\nguess = k/2.0\nnum_guesses = 0\nwhile abs(guess*guess - k) >= epsilon:\n    num_guesses += 1\n    guess = guess - (((guess**2) - k)/(2*guess))\nprint('num_guesses = ' + str(num_guesses))\nprint('Square root of ' + str(k) + ' is about ' + str(guess))",
+   "code_caption": "من الشريحة 34",
+   "id": "mit-6100l-l06-p07",
+   "reveal_at": "auto",
+   "narration": "طريقة أخرى أسرع: نيوتن-رافسون. نبدأ بتخمين، ثم نصحّحه بقسمة قيمة الدالة على مشتقّتها. التخمين التالي يساوي التخمين ناقص مربّعه ناقص العدد مقسومًا على ضعف التخمين."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المحاضرة",
+   "eyebrow_en": "What today added",
+   "title": "ثلاث أفكار تبقى",
+   "title_en": "Three ideas to keep",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التنصيف يحذف نصف الاحتمالات",
+    "عدد خطواته لوغاريتمي",
+    "نيوتن-رافسون يقترب بالمشتقّة"
+   ],
+   "id": "mit-6100l-l06-p08",
+   "reveal_at": "auto",
+   "narration": "ثلاث أفكار تبقى: التنصيف يحذف نصف الاحتمالات في كل خطوة، وعدد خطواته لوغاريتمي في حجم المجال. ونيوتن-رافسون يقترب أسرع لأنه يستعمل المشتقّة لا المجال."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "متى ينجح",
+   "eyebrow_en": "When it works",
+   "title": "شرط المجال",
+   "title_en": "The interval has to be right",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مجال معروف الحدّين",
+    "قيمة واحدة للجواب عند كل نقطة",
+    "المجال الخاطئ يعطي جوابًا خاطئًا"
+   ],
+   "id": "mit-6100l-l06-p09",
+   "reveal_at": "auto",
+   "narration": "ومتى ينجح التنصيف؟ يحتاج مجالًا معروف الحدّين، ودالةً تعطي قيمة واحدة لكل نقطة، وإلا فقد يضيع الجواب. والمجال الخاطئ لا يعطي خطأً ظاهرًا، بل يعطي جوابًا خاطئًا بصمت."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التفكيك والدوال",
+   "title_en": "Decomposition and functions",
+   "title_px": 96,
+   "byline": "المحاضرة 7 · التفكيك والتجريد والدوال",
+   "url": "/book/mit-6100l/lecture-07/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l06-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة ننتقل إلى التفكيك والتجريد والدوال: كيف نقسّم البرنامج قطعًا صغيرة يسهل فهمها واختبارها."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "backend-first-principles/benefits",
+ "book": "backend-first-principles",
+ "title": "First principles, language fatigue and tools (ما تكسبه من المبادئ الأولى)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter four · What you gain (الفصل الرابع: ما الذي تكسبه)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/benefits--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-benefits-p01",
+   "eyebrow": "الفصل الرابع · ما الذي تكسبه",
+   "eyebrow_en": "Chapter four · What you gain",
+   "title": "ما تكسبه من المبادئ الأولى",
+   "title_en": "First principles, language fatigue and tools",
+   "title_px": 92,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاثة مواقف يعرفها كل مهندس، وسؤال واحد يجمعها.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "فوائد يسمّيها الفصل"
+    },
+    {
+     "value": "3",
+     "label": "مواقف نبدأ بها"
+    },
+    {
+     "value": "1",
+     "label": "سؤال مشترك بينها"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 20,
+   "narration": "ثلاثة مواقف يعرفها كل مهندس، وسؤال واحد يجمعها. في هذا الفصل يقول المؤلف ما الذي تكسبه فعلًا حين تتعلّم الخلفية من المبادئ الأولى، لا من إطار عمل واحد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p02",
+   "kicker": "ثلاثة مواقف",
+   "kicker_en": "Three situations",
+   "title": "مواقف يعرفها كل مهندس",
+   "title_en": "Situations every engineer meets",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مهندس واجهة يُطلب منه إصلاح خطأ في الخلفية",
+    "مهندس يُطلب منه بناء واجهة برمجية من الصفر",
+    "مهندس خلفية ينتقل إلى لغة أخرى"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "الموقف الأول: مهندس واجهة أمامية يُطلب منه إصلاح خطأ في شيفرة الخلفية، فلا يعرف من أين يبدأ. والثاني: مهندس يُطلب منه بناء واجهة برمجية من الصفر، فلا يعرف كيف يرسم خريطتها في ذهنه. والثالث: مهندس خلفية ينتقل إلى لغة أخرى، فيقضي ساعات في وثائق المكتبات واحدة واحدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p03",
+   "kicker": "السؤال المشترك",
+   "kicker_en": "The shared question",
+   "title": "كيف تنقل ما تعرفه",
+   "title_en": "Carrying what you know",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كيف تنقل ما تعرفه إلى بيئة جديدة",
+    "دون أن تعيد اختراع العجلة",
+    "الجواب: تفكيك النظام إلى مكوّناته العامة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 20,
+   "narration": "والسؤال المشترك: كيف تنقل ما تعرفه إلى بيئة جديدة دون أن تعيد اختراع العجلة؟ الجواب أن تفكيك نظام معقّد إلى مكوّناته الأساسية العامة هو ما يمنحك هذا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p04",
+   "kicker": "الفائدة الأولى",
+   "kicker_en": "Benefit one",
+   "title": "رؤية الصورة الكبيرة",
+   "title_en": "Seeing the big picture",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تفصل أجزاء النظام وتعمل على كل جزء معزولًا",
+    "المنطق، وطبقات التوجيه، واتصالات قاعدة البيانات",
+    "ثم تبدأ التعديل وإصلاح الأخطاء بثقة",
+    "المهندسون الأقدم يرون الخريطة بسرعة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "الفائدة الأولى رؤية الصورة الكبيرة: حين تدخل شيفرة قائمة لا تُغرقك بنيتها، بل تفصل أجزاء النظام وتعمل على كل جزء معزولًا، ثم تبدأ التعديل بثقة. وهي السمة التي تراها في المهندسين الأقدم: ينظرون إلى شيفرة لم يروها فيتكوّن لديهم تصوّر سريع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p05",
+   "kicker": "الفائدة الثانية",
+   "kicker_en": "Benefit two",
+   "title": "تأهيل أسرع في المشاريع",
+   "title_en": "Faster onboarding",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تدخل أي لغة أو إطار عمل وتجد طريقك",
+    "لا تعود بحاجة إلى ساعات من وثائق المكتبات",
+    "التركيب النحوي يصير أمرًا ثانويًا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والثانية تأهيل أسرع: حين تفهم ما وراء الأشياء، كيف يعمل HTTP، وكيف تتعامل قواعد البيانات مع الواجهات، وكيف تمر الطلبات في طبقات الوسيط، تدخل أي لغة أو إطار وتجد طريقك، ويصير التركيب النحوي أمرًا ثانويًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p06",
+   "kicker": "الفائدتان الثالثة والرابعة",
+   "kicker_en": "Benefits three and four",
+   "title": "سرعة وإجهاد أقل",
+   "title_en": "Speed, and less strain",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نسخة أولى بجودة إنتاجية في وقت أقل",
+    "الإجهاد الأكبر: ألا تعرف أي المفاهيم تتعلم بعدها",
+    "من يعرف الطبقات يبدأ بالبنية الصحيحة",
+    "ثم يستهدف كل مكوّن على حدة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والثالثة سرعة أعلى في المشاريع الجديدة، لأنك تبني من فهمٍ لحاجات النظام لا من نسخ درس جاهز. والرابعة إجهاد أقل عند تبديل اللغات: من يعرف الطبقات يبدأ مشروع اللغة الجديدة بالبنية الصحيحة، ويستهدف كل مكوّن على حدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p07",
+   "kicker": "الفائدة الخامسة",
+   "kicker_en": "Benefit five",
+   "title": "اختيار الأداة للعمل",
+   "title_en": "The right tool for the job",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا تلتصق باسم اللغة أو الإطار",
+    "Redis للتخزين المؤقت، و Postgres للعلائقي",
+    "MongoDB لغير المهيكل، و Kafka للتدفق",
+    "الأداة تُختار للعمل لا للعادة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والخامسة اختيار الأداة للعمل لا للعادة: من فهم المشكلات الأساسية يعرف متى يناسب Redis التخزين المؤقت، ومتى يناسب Postgres البيانات العلائقية، ومتى يلزم نظام مثل Kafka للتدفق في الزمن الحقيقي."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-benefits-p08",
+   "kicker": "الفائدة السادسة",
+   "kicker_en": "Benefit six",
+   "title": "فرص عمل أوسع",
+   "title_en": "Wider opportunities",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "من ينقل معرفته بين اللغات يصير متعدد الاستعمالات",
+    "مهندس يفكّر بنفسه، لا محبوس في تقنية واحدة",
+    "ولا تحتاج إلى انتظار سنوات الخبرة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والسادسة فرص عمل أوسع: من ينقل معرفته بين اللغات والأطر يصير متعدد الاستعمالات، وهذا ما يبحث عنه أصحاب العمل، مهندس يفكّر بنفسه ويدخل أي فريق ويبدأ في تقديم قيمة بسرعة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-benefits-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "بوصلة داخلية",
+   "title_en": "An internal compass",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ابدأ التدريب القصد اليوم",
+    "ركّز على ما لا يتغيّر بين الأنظمة",
+    "التوجيه وقواعد البيانات والمصادقة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 24,
+   "narration": "والخلاصة أنك لا تحتاج إلى انتظار سنوات الخبرة. ابدأ التدريب القصد اليوم، وركّز على ما لا يتغيّر بين الأنظمة: التوجيه، وقواعد البيانات، والمصادقة، فتبني بوصلة داخلية تهدي بها نفسك في أي أرض جديدة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-benefits-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فهم HTTP: من هنا تبدأ هندسة الخلفية",
+   "title_px": 88,
+   "byline": "الفصل الخامس: فهم HTTP، الرسائل والرؤوس والأفعال",
+   "url": "/book/backend-first-principles/http/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 18,
+   "narration": "وفي الفصل التالي تبدأ الخريطة الحقيقية، من أول طبقة يلمسها كل طلب: بروتوكول HTTP."
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "mit-6100l/lecture-05-floats-and-approximation",
+ "book": "mit-6100l",
+ "title": "Lecture 5: Floats and Approximation Methods (المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 5 of 26 (المحاضرة 5 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.1
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-05--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-05--notes.md"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "الفاصلة العائمة",
+   "title_en": "Floats and approximation methods",
+   "title_px": 104,
+   "byline": "المحاضرة 5 · د. آنا بيل",
+   "lede": "لماذا يخيب جمع عشرة أعشار، وكيف نكتب خوارزمية تقبل الجواب القريب بدل الدقيق.",
+   "stats": [
+    {
+     "value": "37",
+     "label": "شريحة في المحاضرة"
+    },
+    {
+     "value": "0.1",
+     "label": "عدد لا يُخزَّن بدقّة"
+    }
+   ],
+   "id": "mit-6100l-l05-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة الخامسة عن الأعداد العشرية والتقريب. نبدأ بسؤال صغير: لماذا لا يساوي جمع عشرة أعشار واحدًا في بايثون؟ ثم نكتب خوارزمية تعطي جوابًا قريبًا بما يكفي بدل الجواب الدقيق."
+  },
+  {
+   "template": "section",
+   "kicker": "الكسر في النظام الثنائي",
+   "kicker_en": "A fraction in binary",
+   "title": "كيف يُخزَّن الكسر",
+   "title_en": "How a fraction is stored",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "اضرب في اثنين وخذ الجزء الصحيح",
+    "توقّف حين يصبح الكسر صفرًا",
+    "بلا توقّف: لا تمثيل منتهٍ"
+   ],
+   "code": "x = 0.625\np = 0\nwhile ((2**p)*x)%1 != 0:\n    p += 1\nnum = int(x*(2**p))",
+   "code_caption": "من الشريحة 8",
+   "id": "mit-6100l-l05-p02",
+   "reveal_at": "auto",
+   "narration": "العدد العشري يُخزَّن في النظام الثنائي. لنكتب ستة أعشار وربع: نضرب في اثنين حتى يصبح الكسر صفرًا، ثم نأخذ الجزء الصحيح. العدد 0.625 له تمثيل منتهٍ، ولذلك يُخزَّن بدقّة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "لماذا يخيب الاختبار",
+   "eyebrow_en": "Why the test fails",
+   "title": "البتات منتهية",
+   "title_en": "Bits are finite",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "البتات مجموعة منتهية",
+    "والقيم العشرية لا تنتهي",
+    "فيُخزَّن أقرب عدد ممكن"
+   ],
+   "id": "mit-6100l-l05-p03",
+   "reveal_at": "auto",
+   "narration": "أكثر الأعداد العشرية لا تمثيل ثنائي منتهٍ. والبتات مجموعة منتهية، فلا بد من تخزين أقرب عدد ممكن. لذلك لا يساوي مجموع عشرة أعشار واحدًا بالضبط، ويفشل اختبار المساواة."
+  },
+  {
+   "template": "section",
+   "kicker": "خوارزمية التقريب",
+   "kicker_en": "An approximation algorithm",
+   "title": "التقدّم بخطوة",
+   "title_en": "Stepping toward the answer",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نبدأ من صفر ونزيد الخطوة",
+    "نتوقّف عند مسافة أقل من إبسيلون"
+   ],
+   "code": "x = 36\nepsilon = 0.01\nnum_guesses = 0\nguess = 0.0\nincrement = 0.0001\nwhile abs(guess**2 - x) >= epsilon:\n    guess += increment\n    num_guesses += 1",
+   "code_caption": "من الشريحة 26",
+   "id": "mit-6100l-l05-p04",
+   "reveal_at": "auto",
+   "narration": "بدل التخمين بالقفز على الأعداد الصحيحة، نتقدّم بخطوة صغيرة. نبدأ من صفر، ونزيد الخطوة حتى يصبح مربع التخمين قريبًا من العدد بمسافة أقل من إبسيلون."
+  },
+  {
+   "template": "section",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "عدد كبير",
+   "title_en": "A large number",
+   "title_px": 96,
+   "code": "x = 54321\nepsilon = 0.01\nnumGuesses = 0\nguess = 0.0\nincrement = 0.0001\nwhile abs(guess**2 - x) >= epsilon:\n    guess += increment\n    numGuesses += 1\n    if numGuesses%100000 == 0:\n        print('Current guess =', guess)",
+   "code_caption": "من الشريحة 28",
+   "id": "mit-6100l-l05-p05",
+   "reveal_at": "auto",
+   "narration": "بالأعداد الكبيرة تصبح الكلفة واضحة. للعدد ثلاثة وخمسين ألفًا وأربعمئة وواحد وعشرين، بخطوة عشرة آلاف من الألف، نحتاج ملايين الدورات. والخوارزمية تطبع تقدّمها كل مئة ألف تخمين."
+  },
+  {
+   "template": "section",
+   "kicker": "التجاوز",
+   "kicker_en": "Overshooting",
+   "title": "شرط توقّف ثانٍ",
+   "title_en": "A second stopping condition",
+   "title_px": 92,
+   "code": "x = 54321\nepsilon = 0.01\nnumGuesses = 0\nguess = 0.0\nincrement = 0.0001\nwhile abs(guess**2 - x) >= epsilon and guess**2 <= x:\n    guess += increment\n    numGuesses += 1\nprint('numGuesses =', numGuesses)",
+   "code_caption": "من الشريحة 31",
+   "id": "mit-6100l-l05-p06",
+   "reveal_at": "auto",
+   "narration": "مشكلة أخرى: قد نتجاوز إبسيلون دون أن نجد جوابًا، لأن الخطوة قفزت فوقه. الإصلاح شرط ثانٍ في الحلقة: توقّف أيضًا إذا صار مربع التخمين أكبر من العدد، ثم افحص بعد الحلقة هل وجدت جوابًا."
+  },
+  {
+   "template": "section",
+   "kicker": "مقايضة",
+   "kicker_en": "A trade-off",
+   "title": "الدقة أم الزمن",
+   "title_en": "Precision or time",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "خطوة أصغر: دقة أعلى وتخمينات أكثر",
+    "إبسيلون أصغر: جواب أقرب وكلفة أكبر",
+    "الاختيار قرار تصميم لا تفصيل"
+   ],
+   "id": "mit-6100l-l05-p07",
+   "reveal_at": "auto",
+   "narration": "لا مفرّ من مقايضة: خطوة أصغر تعني دقة أعلى وتخمينات أكثر. وإبسيلون أصغر يعني جوابًا أقرب وكلفة أكبر. اختيار الخطوة والإبسيلون هو اختيار بين الدقة والزمن."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الدروس المستفادة",
+   "eyebrow_en": "Lessons learned",
+   "title": "ثلاثة دروس",
+   "title_en": "Three lessons",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الأعداد العشرية تقريب لا قيمة تامة",
+    "إبسيلون يحدّد ما نعدّه صحيحًا",
+    "الخوارزمية قد تنتهي بلا جواب"
+   ],
+   "id": "mit-6100l-l05-p08",
+   "reveal_at": "auto",
+   "narration": "الدروس المستفادة: الأعداد العشرية تقريب لا قيمة تامة، وإبسيلون يحدّد ما نعدّه صحيحًا، والخوارزمية قد تنتهي بلا جواب إن لم تصل. فحين تتعامل مع أعشار، اسأل دائمًا عن الدقة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المحاضرة",
+   "eyebrow_en": "What today added",
+   "title": "ما يبقى من اليوم",
+   "title_en": "What stays with you",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "البتات تحدّ ما يمكن تخزينه",
+    "التقريب خوارزمية بشرط توقّف",
+    "الخطوة والإبسيلون قرار تصميم"
+   ],
+   "id": "mit-6100l-l05-p09",
+   "reveal_at": "auto",
+   "narration": "خلاصة المحاضرة: البتات تحدّ ما يمكن تخزينه بدقة، والتقريب خوارزمية تحتاج شرط توقّف واضحًا، والخطوة والإبسيلون قرار تصميم. في المحاضرة القادمة نستبدل الخطوة ببحث أذكى."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البحث بالتنصيف",
+   "title_en": "Bisection search",
+   "title_px": 100,
+   "byline": "المحاضرة 6 · البحث بالتنصيف (Bisection Search)",
+   "url": "/book/mit-6100l/lecture-06/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l05-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة نبحث بالتنصيف: نصفّ مجال البحث في كل خطوة، فنصل إلى الجواب أسرع بكثير من التقدّم خطوة خطوة."
+  }
+ ]
+}
