@@ -86,17 +86,33 @@ def drop_scene_work(work, sid):
             os.remove(path)
 
 
-def page_stem(spec):
-    """The filename stem of the page this lesson belongs to, or "".
+CONTENT_ROOTS = ("content/", "content-src/")
 
-    The map's src, the release asset and the page filename all follow this, so the
-    build writes it too: 87 of the 90 wired entries match their page path, and the
-    mooc ids carry hyphens where every one of those names carries an underscore.
+
+def page_stem(spec):
+    """The delivered name stem of the page this lesson belongs to, or "".
+
+    The release asset is the page path under the content root with "/" turned
+    into "--", so the book segment belongs in the stem: the basename alone gave
+    missing-semester/shipping-code a stem of "shipping-code--index" while the map
+    and the release hold "missing-semester--shipping-code--index", and a worker
+    renamed by hand every time. Measured over the specs that carry a page and are
+    wired, this rule reproduces 64 delivered names and the basename reproduces 3.
+    Four delivered names are hand-named the other way, without the book prefix
+    (mckinsey-ar's agents-robots-us, select-star-sql's longtail and questions, and
+    hello-algo's chapter_hello_algo); those need --stem with the name the release
+    holds. A pending row carries that name, so a worker building from a row should
+    pass it rather than trust the derived stem.
     """
     page = ((spec.get("provenance") or {}).get("page") or "").strip()
     if not page.endswith(".md"):
         return ""
-    return os.path.splitext(os.path.basename(page))[0]
+    rel = page[:-3]
+    for root in CONTENT_ROOTS:
+        if rel.startswith(root):
+            rel = rel[len(root):]
+            break
+    return rel.replace("/", "--")
 
 
 def stem_note(spec, stem):
@@ -114,6 +130,25 @@ def stem_note(spec, stem):
     return (f"stem: this build writes {stem}*.mp4, and the page is {page}: the map and "
             f"the release asset follow the page name. Pass --stem {page} if the "
             f"delivered name should match them.")
+
+
+def mux_fingerprint(built, poster_scene, poster_at):
+    """What the mux encoded: every card's own bytes, and where the poster came from.
+
+    Read from the PNGs rather than from the spec, because the cards are what the
+    segments are made of: a theme change or a re-render moves this even when the
+    spec text and every duration are identical.
+    """
+    h = hashlib.sha256()
+    for scene in built:
+        h.update(str(scene.get("id")).encode("utf-8"))
+        for key in ("a_png", "b_png"):
+            path = scene.get(key)
+            if path and os.path.exists(path):
+                with open(path, "rb") as fh:
+                    h.update(hashlib.sha256(fh.read()).digest())
+    h.update(f"poster={poster_scene}@{poster_at}".encode("utf-8"))
+    return h.hexdigest()
 
 
 def render_key():
@@ -497,16 +532,33 @@ def main(argv=None):
                               "crest_db": round(peak - integrated, 2)})
         except (KeyError, TypeError, ValueError):
             pass
+    # A resumed mux used to reuse any mp4 that existed beside a reusable card set,
+    # so a card rebuilt from an edited spec left its old frame in the video and
+    # printed "mux: reused" over it: the reuse test asked whether the cards were
+    # reused, never whether they were the same cards. The record below is what the
+    # last mux actually encoded, and the mp4 is reused only while it still matches.
+    cards_now = mux_fingerprint(built, poster_index, poster_at)
+    mux_record = os.path.join(work, "mux-cards.sha256")
+    cards_before = ""
+    if os.path.exists(mux_record):
+        with open(mux_record, encoding="utf-8") as fh:
+            cards_before = fh.read().strip()
     muxed = (args.resume and reused and os.path.exists(video_path)
-             and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path))
+             and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path)
+             and cards_before == cards_now)
     if muxed:
         print(f"mux: {video_path} reused", flush=True)
     else:
+        if args.resume and reused and cards_before and cards_before != cards_now:
+            print(f"mux: a card or the poster moment changed since {os.path.basename(video_path)} "
+                  f"was built, so the mux runs again", flush=True)
         assemble.build(built, audio_path, video_path, work,
                        poster_scene=poster_index, poster_at=poster_at,
                        crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
+        with open(mux_record, "w", encoding="utf-8") as fh:
+            fh.write(cards_now)
 
     # A mux that stops during the audio raise leaves a complete-looking mp4 and
     # no poster; say so here rather than letting a later gate find it.

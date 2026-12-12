@@ -127,6 +127,17 @@ rebuild is clean, but the delivered frames still show the waw touching the Latin
 token where it reads as part of it. Either re-render before wiring that page, or
 accept two cards with the glue on screen and let the rebuild batch cover it.
 
+## A video label is its position among the chapters that have one
+
+Labels are ordinal + short title ("الفيديو الثالث · المجموعات"), and the ordinal
+counts only the chapters that carry a video, in manifest order: a reader
+scrolling the book meets الأول, الثاني, الثالث in the order the book reads. That
+is why mathematics-for-cs reads 1.1 as الأول, 3.1 as الثاني and 4.1 as الثالث,
+and why hello-algo's opening chapter took الأول from chapter_introduction when it
+arrived. The cost is that inserting a video earlier in a book renumbers the ones
+after it: 95 of 949 chapters have videos, so this will happen. When it does, fix
+it with one relabel pass in manifest order, not with a second convention.
+
 ## A frame sampled at a fixed second can catch a card before its reveal
 
 The build derives `poster.at` from the reveal now, and fails an explicit one that

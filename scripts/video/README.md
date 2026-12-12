@@ -211,6 +211,13 @@ sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the
 paragraph's, and every sentence still to come keeps its floor, so one pause cannot
 starve the cue after it. The gate then fails any cue above 24 characters a second.
 
+A cue that still reads too fast is fixed by re-voicing the clip, not by
+rewording it: the voice is given an audible beat at the sentence boundary, the
+words stay exactly as they were, and the caption then splits on that pause.
+Measured three times now, most recently hello-algo/chapter_hello_algo, whose
+worst cue fell from 33.7 to 19.7 characters a second on identical text. Reword
+only when the re-voice does not move it.
+
 Narration is written in sentences of about seventy characters, and a sentence
 that would run long is split rather than chained with a comma. The caption layout
 gives every sentence the longer of the readable floor and its own characters over
