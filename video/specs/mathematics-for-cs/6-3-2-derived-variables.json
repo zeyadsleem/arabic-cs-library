@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-3-2-derived-variables",
+ "book": "mathematics-for-cs",
+ "title": "Derived Variables (المتغيّرات المشتقّة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.3.2 · الفصل 6",
+   "title": "المتغيّرات المشتقّة",
+   "title_en": "Derived Variables",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "أسنِد قياسًا إلى كل حالة",
+    "وسمّه حجم الحالة",
+    "وأظهر أنه يتناقص"
+   ],
+   "narration": "ضم برهان الانتهاء السابق إيجاد قياس ذي قيم صحيحة غير سالبة نسنِده إلى الحالات، ويمكننا أن نسمي هذا القياس حجم الحالة. ثم أظهرنا أن الحجم يتناقص مع كل انتقال، وبمبدأ الترتيب الجيد لا يمكن أن يتناقص إلى ما لا نهاية.",
+   "id": "mcs-6-3-2-derived-variables-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعميم",
+   "kicker_en": "The generalisation",
+   "title": "أي قيمة مفيدة",
+   "title_en": "Any useful value",
+   "duration": 22,
+   "items": [
+    "لا يلزم أن تكون صحيحة غير سالبة",
+    "ولا أن تتناقص دائمًا",
+    "المهم أن تفيد في التحليل"
+   ],
+   "narration": "وبصيغة أعم، فإن تقنية إسناد قيم إلى الحالات كثيرًا ما تكون مفيدة في تحليل الخوارزميات، ولا يلزم أن تكون أعدادًا صحيحة غير سالبة. وتؤدي دوال الجهد دورًا مشابهًا في الفيزياء، وفي سياق العمليات الحسابية تسمى هذه القيم متغيرات مشتقة.",
+   "id": "mcs-6-3-2-derived-variables-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "كمية الماء، والإحداثي",
+   "title_en": "Water, and a coordinate",
+   "duration": 22,
+   "items": [
+    "في مسألة الجرّتين: مجموع الماء فيهما",
+    "وفي الروبوت: الإحداثي x",
+    "كلاهما متغيّر مشتقّ"
+   ],
+   "narration": "في آلات Die Hard كان يمكن أن ندخل متغيرًا مشتقًا يمثل كمية الماء في الجرتين معًا. وبالمثل في مسألة الروبوت، يعطى موضع الروبوت على المحور الأفقي بمتغير مشتق هو الإحداثي الأول.",
+   "id": "mcs-6-3-2-derived-variables-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قِس لتحكم",
+   "title_en": "Measure to conclude",
+   "duration": 16,
+   "items": [
+    "متغيّر مشتقّ: دالة من الحالات إلى الأعداد",
+    "متناقص تمامًا يعني انتهاءً مضمونًا",
+    "والمتغيّرات المشتقّة أداة تحليل عامة"
+   ],
+   "narration": "خلاصة: المتغير المشتق دالة من الحالات إلى الأعداد. فإذا كان متناقصًا تناقصًا صارمًا على مجموعة مرتبة جيدًا، فإن كل تنفيذ ينتهي. وهذه أداة تحليل عامة لا خاصة بالانتهاء وحده.",
+   "id": "mcs-6-3-2-derived-variables-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-derived-variables.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

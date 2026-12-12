@@ -31,7 +31,11 @@ def _run(cmd, **kw):
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
 
 
-def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=None):
+KEYFRAMES = "keyint=250:min-keyint=25:scenecut=40"
+
+
+def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=None,
+                   crf=18):
     """One scene -> one mp4: A, crossfade to B at reveal_at, dips at both ends."""
     sid = scene["id"]
     out = os.path.join(workdir, f"seg-{sid}.mp4")
@@ -84,9 +88,13 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
             "-filter_complex_script", graph, "-map", "[vout]",
             *( ["-frames:v", str(frames)] if frames else ["-t", f"{dur:.3f}"] ),
             "-r", str(fps),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
             "-pix_fmt", "yuv420p",
-            "-x264-params", "keyint=60:min-keyint=60:scenecut=0", tmp])
+            # A card sits still for 25 to 38 seconds, so a keyframe every two
+            # seconds was paying for seekability this content never uses: on a
+            # 4:50 lesson it was most of the bitrate. Eight seconds, with
+            # scene-cut keyframes kept, halves the file and costs no picture.
+            "-x264-params", KEYFRAMES, tmp])
     res = _run(cmd)
     if res.returncode != 0 or not os.path.exists(tmp):
         raise SystemExit(f"encode failed for {sid}:\n{res.stderr[-1200:]}")
@@ -94,9 +102,9 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
     return out
 
 
-def measure_loudness(audio):
+def measure_loudness(audio, true_peak=-2.0):
     res = _run(["ffmpeg", "-v", "info", "-i", audio, "-af",
-                "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+                f"loudnorm=I=-16:TP={true_peak}:LRA=11:print_format=json", "-f", "null", "-"])
     match = res.stderr[res.stderr.rfind("{"):res.stderr.rfind("}") + 1]
     try:
         return json.loads(match)
@@ -104,12 +112,40 @@ def measure_loudness(audio):
         return {}
 
 
-def concat_and_mux(segments, audio, out_mp4, workdir, total):
+LIMITER_MARGIN_DB = 2.0
+DELIVERED_PEAK_PASSES = 3
+LOUDNESS_TARGET = -16.0
+# Room left under the standard when the level is raised back up: the raise is
+# predicted, the overshoot it causes is not, so the prediction keeps a margin.
+# 0.25 was too tight to be a margin: on hello-algo the raise consumed it exactly
+# and delivered -2.00 dBTP, flush on the standard, passing by luck rather than by
+# margin. 0.40 costs 0.15 dB of level on the lessons that raise.
+RAISE_RESERVE_DB = 0.40
+RAISE_MIN_DB = 0.05
+
+
+def delivered_stats(path):
+    """True peak and integrated loudness of the file as delivered, measured the
+    way the audio gate measures them, so the mux and the gate cannot disagree."""
+    stats = measure_loudness(path)
+    try:
+        return float(stats["input_tp"]), float(stats["input_i"])
+    except (KeyError, TypeError, ValueError):
+        return None, None
+
+
+def delivered_true_peak(path):
+    """The true peak of the file as delivered."""
+    return delivered_stats(path)[0]
+
+
+def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
+                   true_peak=-2.0):
     listing = os.path.join(workdir, "segments.txt")
     with open(listing, "w", encoding="utf-8") as fh:
         for seg in segments:
             fh.write(f"file '{seg}'\n")
-    measured = measure_loudness(audio) if audio else {}
+    measured = measure_loudness(audio, true_peak) if audio else {}
     if audio and str(measured.get("input_i", "")).strip().lstrip("-").startswith("inf"):
         raise SystemExit(
             "the narration track measures -inf LUFS: at least one clip is silent, "
@@ -118,21 +154,93 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total):
     if audio:
         # loudnorm in linear mode does not enforce true peak; a clip whose peak
         # shape overshoots lands above the ceiling. The limiter after it is what
-        # makes TP=-1.5 the number that is actually delivered.
-        ln = "loudnorm=I=-16:TP=-1.5:LRA=11"
+        # makes the target the number that is actually delivered.
+        ln = f"loudnorm=I=-16:TP={true_peak}:LRA=11"
         if measured.get("input_i"):
             ln += (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
                    f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
                    f":offset={measured['target_offset']}")
-        af = ln + ",alimiter=limit=0.794:level=disabled"
-        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
-               "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-               "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-               "-t", f"{total:.3f}", "-movflags", "+faststart", out_mp4]
-    else:
-        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
-               "-map", "0:v", "-c", "copy", "-t", f"{total:.3f}",
-               "-movflags", "+faststart", out_mp4]
+        # The limiter has to leave the AAC encoder room: the encoder overshoots
+        # whatever ceiling it is handed, so limiting to the true-peak target
+        # itself delivers a file above it. How far it overshoots is not a
+        # property of the pipeline: measured on four narrations it was 0.6, 1.6
+        # and 2.1 dB, and the bitrate makes no difference. So the margin is a
+        # starting point, not a guarantee, and what actually closes the gap is
+        # the loop below: encode, measure the delivered file, and if it is over
+        # the standard, take the measured excess plus 0.2 dB out of the gain and
+        # encode the audio again. The picture is copied, never re-encoded, so a
+        # pass costs seconds.
+        limit = round(10 ** ((true_peak - LIMITER_MARGIN_DB) / 20), 4)
+
+        def encode(filters, path):
+            cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
+                   "-i", listing, "-i", audio, "-map", "0:v", "-map", "1:a",
+                   "-c:v", "copy", "-af", filters, "-c:a", "aac",
+                   "-b:a", f"{audio_kbps}k", "-ar", "48000",
+                   "-t", f"{total:.3f}", "-movflags", "+faststart", path]
+            res = _run(cmd)
+            if res.returncode != 0 or not os.path.exists(path):
+                raise SystemExit(f"mux failed:\n{res.stderr[-1200:]}")
+            return path
+
+        def chain(atten_db=0.0, raise_db=0.0):
+            # Order matters. Attenuation goes before the limiter, where it is part
+            # of the peak control. The raise goes after it: a raise in front of the
+            # limiter is shaved straight back (measured: +1.05 dB there bought 0.59
+            # dB of level and moved the peak by 0.02 dB), while after the limiter it
+            # buys all of it. The limiter sits 2 dB under the standard, so the raise
+            # has that much room before anything approaches full scale.
+            pre = f",volume=-{atten_db:.2f}dB" if atten_db > 0.005 else ""
+            post = f",volume={raise_db:+.2f}dB" if abs(raise_db) > 0.005 else ""
+            return ln + pre + f",alimiter=limit={limit}:level=disabled" + post
+
+        atten, peak, level = 0.0, None, None
+        for attempt in range(1, DELIVERED_PEAK_PASSES + 1):
+            encode(chain(atten), out_mp4)
+            peak, level = delivered_stats(out_mp4)
+            if peak is None or peak <= true_peak:
+                if atten > 0:
+                    print(f"audio pass {attempt}: delivered {peak} dBTP after "
+                          f"{atten:.2f} dB of gain reduction", flush=True)
+                break
+            excess = peak - true_peak
+            print(f"audio pass {attempt}: delivered {peak} dBTP, {excess:.2f} dB over "
+                  f"the {true_peak} standard, re-encoding", flush=True)
+            atten += excess + 0.2
+        else:
+            print(f"audio pass {DELIVERED_PEAK_PASSES}: still over the standard, leaving "
+                  f"{peak} dBTP for the audio gate to report", flush=True)
+            return out_mp4
+
+        # The limiter costs integrated loudness: it shaves the peaks and the level
+        # goes down with them (1.10 dB on a narration with a 19.4 dB crest). Handing
+        # loudnorm a true peak below the standard does not fix that, it makes
+        # loudnorm shave more: measured on the same mix at TP -2.0/-3.0/-4.0 the
+        # delivered level was -17.10/-17.20/-17.51 LUFS. What does work is the gain
+        # the file still has room for, so take it back up by the measured deficit,
+        # as far as the standard allows, and keep the raise only if the delivered
+        # file really is under the peak standard.
+        if peak is not None and level is not None and level < LOUDNESS_TARGET:
+            gain = min(LOUDNESS_TARGET - level, (true_peak - peak) - RAISE_RESERVE_DB)
+            if gain >= RAISE_MIN_DB:
+                raised = out_mp4 + ".raise.mp4"
+                encode(chain(atten, gain), raised)
+                peak2, level2 = delivered_stats(raised)
+                if peak2 is not None and peak2 <= true_peak:
+                    os.replace(raised, out_mp4)
+                    print(f"audio level: {level:.2f} LUFS at {peak} dBTP, raised "
+                          f"{gain:.2f} dB to {level2:.2f} LUFS at {peak2} dBTP",
+                          flush=True)
+                else:
+                    if os.path.exists(raised):
+                        os.remove(raised)
+                    print(f"audio level: {level:.2f} LUFS at {peak} dBTP, raising "
+                          f"{gain:.2f} dB would deliver {peak2} dBTP, left as it is",
+                          flush=True)
+        return out_mp4
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
+           "-map", "0:v", "-c", "copy", "-t", f"{total:.3f}",
+           "-movflags", "+faststart", out_mp4]
     res = _run(cmd)
     if res.returncode != 0 or not os.path.exists(out_mp4):
         raise SystemExit(f"mux failed:\n{res.stderr[-1200:]}")
@@ -147,7 +255,8 @@ def poster(video, at, out_jpg):
     return out_jpg
 
 
-def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5):
+def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5,
+          crf=18, audio_kbps=96, true_peak=-2.0):
     """scenes: [{id, a_png, b_png, duration, reveal_at}] in play order."""
     os.makedirs(workdir, exist_ok=True)
     total = round(sum(float(s["duration"]) for s in scenes), 3)
@@ -158,9 +267,11 @@ def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5):
         cum_time = round(cum_time + float(scene["duration"]), 3)
         want = round(cum_time * FPS) - cum_frames
         cum_frames += want
-        segments.append(encode_segment(scene, workdir, total, offset, frames=want))
+        segments.append(encode_segment(scene, workdir, total, offset, frames=want,
+                                       crf=crf))
         offset = cum_time
-    concat_and_mux(segments, audio, out_mp4, workdir, total)
+    concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=audio_kbps,
+                   true_peak=true_peak)
 
     poster_path = None
     if poster_scene is not None:

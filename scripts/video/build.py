@@ -72,6 +72,19 @@ def concat_audio(parts, out, workdir):
     return out
 
 
+def drop_scene_work(work, sid):
+    """A changed card makes its segment stale, so delete the segment.
+
+    Segments cache by scene id, so a re-rendered card would otherwise be spliced
+    from a segment encoded from the old picture: the video would show the old
+    card while the render gate compared it against the new PNG.
+    """
+    for name in (f"seg-{sid}.mp4", f"seg-{sid}.mp4.part.mp4", f"graph-{sid}.txt"):
+        path = os.path.join(work, name)
+        if os.path.exists(path):
+            os.remove(path)
+
+
 def plan(spec, audio_dir):
     """Scene durations, plus the narration track if the clips exist."""
     scene_list = spec["scenes"]
@@ -97,11 +110,23 @@ def plan(spec, audio_dir):
 
 
 def normalise_clip(src, out, sr=48000):
-    """One rate for every clip. The TTS emits 24 kHz; concatenating that after a
-    48 kHz file makes ffmpeg read it at the wrong rate and the track comes out
-    at half length."""
+    """One rate and one crest for every clip.
+
+    One rate because the TTS emits 24 kHz and concatenating that after a 48 kHz
+    file makes ffmpeg read it at the wrong rate, and the track comes out at half
+    length.
+
+    One crest because the TTS can hand back audio clipped at digital full scale.
+    On discrete-math six of nine clips hit 32767, the concatenated narration
+    measured +0.08 dBTP with an 18.7 dB crest, the first mux delivered +1.41
+    dBTP, and the loop had to take 3.61 dB out: the lesson landed at -20 LUFS
+    with no headroom left to raise. Pre-normalising each clip to -16 LUFS with
+    6 dB of peak headroom keeps the crest near 13 dB and costs nothing audible,
+    so the whole track reaches the mux with room to work.
+    """
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-ac", "1",
-                    "-ar", str(sr), "-c:a", "pcm_s16le", out], check=True)
+                    "-ar", str(sr), "-af", "loudnorm=I=-16:TP=-6:LRA=11",
+                    "-c:a", "pcm_s16le", out], check=True)
     return out
 
 
@@ -166,6 +191,9 @@ def check_clips(spec, audio_dir):
                          + "\n  ".join(problems))
 
 
+GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -174,6 +202,25 @@ def main(argv=None):
     ap.add_argument("--audio-dir", help="directory of <scene id>.wav narration clips")
     ap.add_argument("--work", help="scratch directory (defaults to <out>/work)")
     ap.add_argument("--allow-fail", action="store_true", help="write outputs even if a gate fails")
+    ap.add_argument("--crf", type=int, default=18,
+                    help="x264 quality: 18 is the default, because quality leads "
+                         "and the per-file size is reported rather than enforced")
+    ap.add_argument("--audio-kbps", type=int, default=96,
+                    help="AAC bitrate for the mono narration; 96 is the library "
+                         "standard, 192 is a master")
+    ap.add_argument("--true-peak", type=float, default=-2.0,
+                    help="delivered true-peak ceiling in dBTP; the limiter aims 2 dB below it")
+    ap.add_argument("--stage", choices=("all", "cards", "mux", "gates"), default="all",
+                    help="all: everything; cards: only the card PNGs; mux: segments, "
+                         "mux, poster and captions; gates: only the gates named by "
+                         "--gates. A long lesson is cards, then mux, then gates in two "
+                         "or three slices, with --resume between them.")
+    ap.add_argument("--gates", default="",
+                    help="comma list for --stage gates: " + ",".join(GATE_NAMES)
+                         + " (default: every gate not already recorded in qc.json)")
+    ap.add_argument("--resume", action="store_true",
+                    help="reuse the cards and probes in <work>/built.json and "
+                         "probes.json, the muxed file, and the gates already in qc.json")
     args = ap.parse_args(argv)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
@@ -186,56 +233,97 @@ def main(argv=None):
 
     scene_list = spec["scenes"]
     durations, clips, has_audio = plan(spec, args.audio_dir)
+    total = round(sum(durations), 3)
 
     head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
     head_right = spec.get("head_right", theme.DEFAULT_HEAD_RIGHT)
 
-    probes, built = {}, []
-    for i, scene in enumerate(scene_list):
-        scene = dict(scene)
-        scene["duration"] = durations[i]
-        body = scene_lib.build(scene)
-        a_png = os.path.join(png_dir, f"{scene['id']}-A.png")
-        probes[f"{scene['id']}-A"] = render.render(
-            theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left),
-            a_png, work, f"{scene['id']}-A")
-        reveal = scene.get("reveal_at", 0)
-        if reveal == "auto" and has_audio:
-            # The card completes on the first real pause after the voice starts.
-            pauses = caps.detect_silences(clips[scene["id"]])
-            mid = next(((a + b) / 2 for a, b in pauses if (a + b) / 2 > 1.2), None)
-            reveal = round(min(max(mid or 2.2, 1.2), max(durations[i] - 1.0, 1.2)), 3)
-        scene["reveal_at"] = reveal if reveal != "auto" else 0
-        b_png = None
-        if float(scene.get("reveal_at") or 0) > 0:
-            b_png = os.path.join(png_dir, f"{scene['id']}-B.png")
-            probes[f"{scene['id']}-B"] = render.render(
-                theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left),
-                b_png, work, f"{scene['id']}-B")
-        built.append({"id": scene["id"], "a_png": a_png, "b_png": b_png,
-                      "duration": durations[i], "reveal_at": scene.get("reveal_at") or 0,
-                      "narration": scene.get("narration", "")})
+    # The cards are the slow, serial part: one Chrome page per card state. Their
+    # result is written down so a later stage, or a rerun after the 120 second
+    # command window closed, does not pay for them again.
+    built_path = os.path.join(work, "built.json")
+    probes_path = os.path.join(work, "probes.json")
+    built, probes, reused = [], {}, False
+    if args.resume and os.path.exists(built_path) and os.path.exists(probes_path):
+        built = json.load(open(built_path, encoding="utf-8"))
+        probes = json.load(open(probes_path, encoding="utf-8"))
+        reused = (len(built) == len(scene_list)
+                  and all(os.path.exists(s["a_png"]) for s in built)
+                  and all(s.get("b_png") is None or os.path.exists(s["b_png"]) for s in built))
+    if reused:
+        print(f"cards: {len(built)} reused from {built_path}", flush=True)
+    else:
+        built, probes = [], {}
+        for i, scene in enumerate(scene_list):
+            scene = dict(scene)
+            scene["duration"] = durations[i]
+            body = scene_lib.build(scene)
+            a_png = os.path.join(png_dir, f"{scene['id']}-A.png")
+            reveal = scene.get("reveal_at", 0)
+            if reveal == "auto" and has_audio:
+                # The card completes on the first real pause after the voice starts.
+                pauses = caps.detect_silences(clips[scene["id"]])
+                mid = next(((a + b) / 2 for a, b in pauses if (a + b) / 2 > 1.2), None)
+                reveal = round(min(max(mid or 2.2, 1.2), max(durations[i] - 1.0, 1.2)), 3)
+            scene["reveal_at"] = reveal if reveal != "auto" else 0
+            page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
+            b_png, page_b = None, None
+            if float(scene.get("reveal_at") or 0) > 0:
+                b_png = os.path.join(png_dir, f"{scene['id']}-B.png")
+                page_b = theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left)
+            # The card's own HTML decides whether the cache still holds: a spec or
+            # theme edit changes the HTML, not the filename.
+            if render.card_is_stale(a_png, page_a) or (page_b and render.card_is_stale(b_png, page_b)):
+                drop_scene_work(work, scene["id"])
+            probes[f"{scene['id']}-A"] = render.render(page_a, a_png, work, f"{scene['id']}-A")
+            if page_b:
+                probes[f"{scene['id']}-B"] = render.render(page_b, b_png, work, f"{scene['id']}-B")
+            built.append({"id": scene["id"], "a_png": a_png, "b_png": b_png,
+                          "duration": durations[i], "reveal_at": scene.get("reveal_at") or 0,
+                          "narration": scene.get("narration", "")})
+        json.dump(built, open(built_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        json.dump(probes, open(probes_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    audio_path = None
-    if has_audio:
-        audio_path = narration_track(clips, scene_list, durations, work)
+    if args.stage == "cards":
+        print(f"{spec['id']}: {len(built)} card(s) in {png_dir}; next --stage mux")
+        return 0
 
-    # A re-render must never land on the filename the uploader already has: a
-    # replacement is only safe when the new file is obviously new.
+    # The site convention is <chapter>--<slug>.mp4 with no version suffix, so a
+    # rebuild lands on the same name and the URL that already points at the file
+    # survives it. The version is a record, not a filename: it goes in qc.json.
     stem = spec["id"].split("/")[-1]
     version = spec.get("version")
-    if version:
-        stem = f"{stem}-v{version}"
     video_path = os.path.join(out_dir, f"{stem}.mp4")
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
-    assemble.build(built, audio_path, video_path, work,
-                   poster_scene=poster_index, poster_at=poster_cfg.get("at", 1.5))
-    # The uploader wants the poster beside the video, not buried in work/.
     poster_path = os.path.join(out_dir, "poster.jpg")
-    shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
+    vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
+    srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
 
-    total = round(sum(durations), 3)
+    audio_path = narration_track(clips, scene_list, durations, work) if has_audio else None
+    # The narration track's own numbers, recorded so a clipped batch of clips is
+    # visible in qc.json instead of being discovered by a failed audio gate.
+    narration = {"clips": len(clips)}
+    if audio_path:
+        stats = assemble.measure_loudness(audio_path)
+        try:
+            integrated = float(stats["input_i"])
+            peak = float(stats["input_tp"])
+            narration.update({"integrated": integrated, "true_peak": peak,
+                              "crest_db": round(peak - integrated, 2)})
+        except (KeyError, TypeError, ValueError):
+            pass
+    muxed = (args.resume and os.path.exists(video_path)
+             and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path))
+    if muxed:
+        print(f"mux: {video_path} reused", flush=True)
+    else:
+        assemble.build(built, audio_path, video_path, work,
+                       poster_scene=poster_index, poster_at=poster_cfg.get("at", 1.5),
+                       crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
+        # The uploader wants the poster beside the video, not buried in work/.
+        shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
+
     paragraphs, cursor = [], 0.0
     for scene, dur in zip(scene_list, durations):
         text = (scene.get("narration") or "").strip()
@@ -244,53 +332,106 @@ def main(argv=None):
         cursor += dur
     pauses = caps.detect_silences(audio_path) if audio_path else []
     cue_list = caps.build_cues(paragraphs, pauses)
-    vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
-    srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
     open(vtt_path, "w", encoding="utf-8").write(caps.to_vtt(cue_list))
     open(srt_path, "w", encoding="utf-8").write(caps.to_srt(cue_list))
 
-    starts, pngs = [], []
-    offset = 0.0
+    if args.stage == "mux":
+        print(f"{spec['id']}: {total:.2f}s muxed at {os.path.getsize(video_path) / 1e6:.1f} MB, "
+              f"{len(cue_list)} cues; next --stage gates", flush=True)
+        return 0
+
+    starts, pngs, offset = [], [], 0.0
     for scene in built:
         starts.append(offset)
         pngs.append(scene["a_png"])
         offset += scene["duration"]
 
-    report = {
+    report_path = os.path.join(out_dir, "qc.json")
+    previous = {}
+    if args.resume and os.path.exists(report_path):
+        try:
+            previous = json.load(open(report_path, encoding="utf-8"))
+        except ValueError:
+            previous = {}
+    gates = dict(previous.get("gates") or {})
+
+    def run_gate(name):
+        if name == "render":
+            return qc.gate_text(spec) + qc.gate_render(probes)
+        if name == "media":
+            return qc.gate_media(video_path, total, total if has_audio else None,
+                                 segments=len(built))
+        if name == "audio":
+            # The gate compares the delivered file with the standard, not with
+            # whatever ceiling the limiter was handed: lowering --true-peak must
+            # not lower the bar the file has to clear.
+            return qc.gate_audio(video_path) if has_audio else []
+        if name == "cuts":
+            return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
+        if name == "poster":
+            return qc.gate_poster(poster_path)
+        if name == "captions":
+            return qc.gate_captions(caps.qc_cues(cue_list, total))
+        raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
+
+    if args.stage == "all":
+        wanted = list(GATE_NAMES)
+    elif args.gates.strip():
+        wanted = [g.strip() for g in args.gates.split(",") if g.strip()]
+    else:
+        wanted = [g for g in GATE_NAMES if g not in gates]
+    for name in wanted:
+        print(f"gate {name}...", flush=True)
+        gates[name] = run_gate(name)
+
+    pending = [g for g in GATE_NAMES if g not in gates]
+    failures = {k: v for k, v in gates.items() if v}
+    report = dict(previous)
+    report.update({
         "spec": args.spec,
         "video": video_path,
         "duration": total,
         "has_audio": has_audio,
-        "gates": {
-            "render": qc.gate_text(spec) + qc.gate_render(probes),
-            "media": qc.gate_media(video_path, total, total if has_audio else None, segments=len(built)),
-            "audio": qc.gate_audio(video_path) if has_audio else [],
-            "cuts": qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1),
-            "poster": qc.gate_poster(poster_path),
-            "captions": qc.gate_captions(caps.qc_cues(cue_list, total)),
-        },
+        "gates": gates,
+        "pending": pending,
         "font_notes": qc.gate_fonts(probes),
+        "head_notes": qc.head_notes(spec),
         "skipped": [] if has_audio else ["audio gates (no narration clips supplied)"],
         "captions": {"vtt": vtt_path, "srt": srt_path, "cues": len(cue_list)},
         "poster_frame": poster_path,
         "bytes": os.path.getsize(video_path),
+        "size_warning": qc.size_warning(video_path),
+        "narration": narration,
+        "encode": {"crf": args.crf, "audio_kbps": args.audio_kbps,
+                   "true_peak": args.true_peak},
         "sha256": sha256(video_path),
-    }
-    failures = {k: v for k, v in report["gates"].items() if v}
-    report["status"] = "pass" if not failures else "fail"
+        "status": "fail" if failures else ("pass" if not pending else "partial"),
+    })
     report["provenance"] = provenance.collect(spec, args.spec)
     report["version"] = version or 1
 
-    report_path = os.path.join(out_dir, "qc.json")
     with open(report_path, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
 
     print(f"{spec['id']}: {total:.2f}s, {report['bytes'] / 1e6:.1f} MB, "
-          f"{len(cue_list)} cues, audio={'yes' if has_audio else 'none'}")
-    for gate, problems in report["gates"].items():
+          f"{len(cue_list)} cues, audio={'yes' if has_audio else 'none'}, "
+          f"{report['status']}")
+    for gate, problems in gates.items():
         print(f"  {gate}: {'pass' if not problems else 'FAIL'}")
         for problem in problems:
             print("    -", problem)
+    if pending:
+        print("  pending:", ", ".join(pending),
+              "(run --stage gates --resume for the rest)")
+    if report["narration"].get("crest_db") is not None:
+        print(f"  narration: {report['narration']['clips']} clips, "
+              f"{report['narration']['integrated']:.2f} LUFS, "
+              f"{report['narration']['true_peak']:.2f} dBTP, "
+              f"crest {report['narration']['crest_db']:.1f} dB")
+    if report["size_warning"]:
+        print("  size:", report["size_warning"])
+    for note in report["head_notes"]:
+        print("  head:", note)
     if report["font_notes"]:
         print(f"  fonts: {len(report['font_notes'])} reported not loaded "
               f"(not a failure; look at the frames)")

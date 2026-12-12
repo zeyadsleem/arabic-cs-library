@@ -136,14 +136,17 @@ this one, and the number falls with cores.
 | spec id | `<book>/<section>` | `sicp/1-1-elements` |
 | scene id | `<book-slug>-<section>-p<NN>` | `sicp-1-1-p03` |
 | narration clip | `<scene id>.wav` in `--audio-dir` | `sicp-1-1-p03.wav` |
-| video | `<section>.mp4`, or `<section>-v<N>.mp4` when the spec sets `version` | `1-1-elements.mp4` |
+| video | `<section>.mp4`, never a version suffix: the name has to survive a rebuild | `1-1-elements.mp4` |
 | captions | `<same stem>.ar.vtt`, `<same stem>.ar.srt` | `1-1-elements.ar.vtt` |
 | poster | `poster.jpg` in `--out` | `poster.jpg` |
 | gate report | `qc.json` in `--out` | `qc.json` |
 | work | `<out>/work/{png,clips}/`, `<out>/work/seg-<scene id>.mp4` | |
 
-A re-render must never land on the filename an uploader already holds, which is
-what `version` is for: bump it and the file is obviously new.
+A re-render lands on the same filename on purpose: the video is hosted off the
+site now, so the URL is what has to survive a rebuild, and a `-v2` in the name
+would break it. The spec's `version` is still recorded, in `qc.json`, as the
+answer to "which build is this". The cost is that a rebuild overwrites the
+previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 ## The six gates
 
@@ -153,7 +156,7 @@ what `version` is for: bump it and the file is obviously new.
 |---|---|
 | render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
-| audio | loudness off -16 LUFS, true peak above -1.5 dBTP, a track that is barely there, silence longer than 3s |
+| audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
 | poster | a missing or flat poster frame |
 | captions | cues out of order, past the end, too long, or too fast to read |
@@ -171,10 +174,29 @@ run and puts the waw on the wrong side), and a `?` in a bilingual running head
 (it reorders to the wrong end of the line). Each message names the scene and
 quotes the offending line, so the fix needs no re-reading of the spec.
 
+A bilingual running head carries no Latin token inside an Arabic parenthetical.
+The head is plain-escaped on purpose, so `فهرس SQL` inside `(الفصل الأول: ...)`
+flips the brackets and the colon around the Latin run, exactly the way the item
+guard was built to catch in a card's items. Put the Arabic phrase alone in the
+head and the full name, Latin included, on the title card.
+
 A code block clips sideways as well as downwards. A line wider than the box
 leaves the element's bottom edge well inside the frame, so a check that only
 looks at the bottom edge passes a video showing a truncated line; the probe
 measures each line on its own and the gate quotes the one that does not fit.
+
+The poster is taken at 1.6 s into the first scene by default, which is right for
+a card that is complete when it fades in. If the title card reveals something, the
+default catches it before the reveal and the poster shows an empty column where
+the content will be: set `poster.at` past the reveal, as patterns-dev's
+bundle-splitting does at 3.6 s.
+
+Two card defects reached a rehearsal and passed the render gate, so they are
+worth knowing about before the gate is trusted: a 96 px Arabic title overflowed
+its column sideways, and a code card pushed a struct's closing brace off the
+bottom of the frame. Neither is visible to a probe that measures the box it is
+given. For a card with a code block, look at the bottom edge of the frame in the
+rehearsal; for a title at large type, look at the right edge of its column.
 
 Font loading is reported, never enforced. The probe reads the families the page
 actually applies and checks them at the weights the cards use (600, 500, 400);
@@ -187,9 +209,15 @@ Rendering and encoding resume: a killed run leaves the finished cards in
 `work/png/` and the finished segments in `work/seg-*.mp4`, and the next run
 continues from there. Narration already synthesised is not paid for twice.
 
-Two traps. First, the render gate compares the video against the cached cards,
-so it cannot see a card that is stale. After any change to the theme or to how a card
-looks, delete the cache first:
+The card cache is keyed on the card's own HTML: each PNG carries
+`<png>.html.sha256`, and a build that finds different HTML re-renders the card and
+deletes that scene's segment so the picture is re-encoded too. A spec or theme edit
+therefore shows up in the next build, which is what the render gate needs, since it
+compares the video against those PNGs. Verified both ways on a real spec: same spec
+twice reuses the card, one edited title re-renders it and rebuilds the segment.
+
+The manual delete is still the answer for a change the HTML does not capture - a
+font file, or a different Chrome:
 
 ```
 rm -rf <out>/work/png <out>/work/seg-*.mp4
@@ -269,30 +297,198 @@ It reports a render as stale when the page has a newer commit than the one
 recorded, or when anything under `scripts/video` changed after the recorded
 pipeline commit.
 
-## Where the files should live
+## Where the files live
 
-Not in this repository. GitHub Pages caps a published site at 1 GB and a
-repository at a recommended 1 GB, with a 100 GB/month soft bandwidth limit, and
-the site's `static/` tree is already 387 MB. One 12.5 MB overview video fits;
-3,500 of them do not.
+One video per course, hosted in this repo so GitHub Pages serves it and the
+lesson page plays it. Nothing goes to YouTube or an object store for this run.
 
-**Recommendation: a Cloudflare R2 bucket behind a custom subdomain, with the
-site staying on Pages.** R2 charges nothing for egress, which is the cost that
-kills every other host at video scale. Free tier: 10 GB-month of storage, 1M
-Class A and 10M Class B operations, egress free. Beyond it: $0.0185 per GB-month
-for new subscriptions from 2027-01-01 ($0.015 today), $4.50 per million Class A,
-$0.36 per million Class B, egress still free. At 3,500 videos of about 8 MB
-(roughly 90 seconds at 1080p) that is 28 GB stored, 18 GB billable, about
-**$0.33/month**; at the pilot's 5 minutes and 13.6 MB each, 47 GB stored, about
-**$0.70/month**.
+| thing | path | served at |
+|---|---|---|
+| the video | `static/media/<book>/<chapter>--<slug>.mp4` | `/media/<book>/<chapter>--<slug>.mp4` |
+| the poster | `static/media/<book>/<chapter>--<slug>-poster.jpg` | `/media/<book>/<chapter>--<slug>-poster.jpg` |
+| the captions | `static/media/<book>/<chapter>--<slug>.ar.vtt` | `/media/<book>/<chapter>--<slug>.ar.vtt` |
+| the record | `src/lib/video-map.json`, keyed by `/book/<book>/<chapter>/<slug>/` | read by the lesson page |
 
-Sources: <https://developers.cloudflare.com/r2/pricing/>,
-<https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits>.
+The stem is `<chapter>--<slug>` because a slug alone repeats inside a book
+(`index` in every chapter). The map is keyed by the page's URL path, the same
+way `src/lib/quiz-map.json` keys quizzes, so the embed appears without editing
+markdown and cannot drift from the page it belongs to.
 
-The player already takes any URL in a book's `video.src`, so where a file lives
-is one line per book, not a redesign. The SICP overview sits in the repo at
-`static/media/sicp/overview.mp4` because a single file fit and it needed to be
-live that day.
+Two videos are book-level rather than lesson-level, named by the `video` block
+in `content/library.json` rather than by `src/lib/video-map.json`, so
+`check:video` does not size them. Both were brought to the same audio standard
+by hand and their current bytes are what an upload pass should compare against:
+
+| file | sha256 | audio |
+|---|---|---|
+| `static/media/sicp/overview.mp4` | `a1436e3bf829e777b2169cd45cfb6171846f5b63de165e2669fd9dd9a716b0e4` | -17.0 LUFS, -3.4 dBTP |
+| `static/media/crafting-interpreters/scanning.mp4` | `6e367f3975ac02d1d6057bc3ccadb56bffdfa0d7cb22a2970f3eb3c03d83f36f` | -16.7 LUFS, -2.7 dBTP |
+
+Uploads are paused, and when they resume the channel is rebuilt from the repo
+rather than patched one video at a time, so these two are the files that pass
+should publish, not the ones currently on YouTube or archive.org.
+
+A book-level video takes two steps, not one. The `video` block goes in
+`content/library.json`, and then the content build has to be re-run and its
+output committed, because the book page reads `book.video` from
+`src/lib/generated/manifest.json`. A block that is valid JSON, with
+`check:video` passing and no player on the page, is the failure this line
+exists to save someone an hour on: the page renders its header and footer and
+nothing between them. Lesson videos are not affected, because those come from
+`src/lib/video-map.json`, which is hand-maintained and needs no build step.
+
+`src/lib/VideoPlayer.svelte` was already there for the book-level video and is
+reused as is: RTL figure, poster, `<track>` captions in Arabic, a download
+fallback. The lesson page renders it under the `<h1>` when the map has an entry.
+
+## Publishing one lesson video
+
+```
+node scripts/video-embed.mjs \
+  --book sicp --chapter c1-building-abstractions-with-procedures --slug 1-1 \
+  --mp4 /tmp/video/web/1-1-elements-v2.mp4 \
+  --poster /tmp/video/web/poster.jpg \
+  --vtt /tmp/video/web/1-1-elements-v2.ar.vtt \
+  --label "الفيديو الأول · عناصر البرمجة" --duration 5:05
+```
+
+It refuses a lesson that does not exist in `content/library.json` (naming the
+chapters and sections it does have), prints the size when a file is over the
+10 MB line it used to cap at, copies the three files into place, and records the entry. Running it twice with the same
+inputs writes nothing the second time, so `git status` stays clean; running it
+with a new mp4 replaces that one lesson and leaves the rest alone. `--dry-run`
+prints the plan and the entry without touching anything, `--remove` unpublishes.
+
+`node scripts/check-video.mjs` (also `pnpm check:video`, and a CI step) fails on
+an entry with no page, an entry naming a missing file, a poster over its cap, the
+library over the 850 MB total, and any file under `static/media` that no entry
+names. A video over 10 MB is printed as a note.
+
+## The size budget
+
+Quality leads. A lesson is encoded at CRF 18 with 96 kbps mono narration, and the
+delivered true peak is closed on the -2.0 dBTP standard. Whatever that weighs is
+what it weighs: the per-file size is printed by the build and by `check:video`,
+and it never fails either of them. The total is what we watch.
+
+| thing | value | why |
+|---|---|---|
+| one video | reported, never refused | the build and `check:video` both print it; the 5:05 SICP lesson is 9.84 MB at CRF 23 and 16.0 MB as a CRF 17 master, and the CRF 18 figure is printed on the build that makes it |
+| one poster | 400 KB | a 1920x1080 JPEG at quality 2, about 90 KB in practice, and the only per-file number still enforced |
+| all videos | 850 MB | GitHub Pages gives 1 GB for the whole published site, and that is a platform limit rather than a preference. At CRF 18 the 53 books land near 300 MB of media and the site near 750 MB, so it fits with room |
+
+### Above 850 MB: archive.org, not a smaller encode
+
+If the media total passes 850 MB the videos move to archive.org streaming, which
+the owner already has an account for, and the site keeps the player pointed at it:
+`video.src` takes any URL, so it is one line per book, and the repo keeps the
+poster and the captions beside the page. That is the plan, so the ceiling is a
+decision made once rather than a surprise at the end of the library.
+
+The earlier rule capped a file at 10 MB and re-encoded at CRF 25 to fit, which
+bought a size number with picture quality on the largest type in the library.
+Quality first, the per-file size is reported, the total is what we watch.
+
+Audio stays at 96 kbps across the whole library, never 64: a listener notices
+64 kbps narration immediately, and one audio setting across every course is worth
+more than a few hundred kilobytes on one file.
+
+The audio gate measures the delivered file against the fixed -2.0 dBTP standard
+and never against `--true-peak`. That is the rule worth keeping: an encode knob
+that also moves the bar the file has to clear turns a size decision into a
+silent quality regression, and it is how a file at -2.26 dBTP came to fail a
+gate whose standard it met.
+
+### Keyframes are the bigger lever
+
+Segments are encoded with `keyint=250:min-keyint=25:scenecut=40`, so a keyframe
+lands at most every 8 seconds and at every scene cut. A card sits still for 25
+to 38 seconds; a two-second interval (`keyint=60`, the old default) was paying
+for seekability this content never uses, and it was most of the bitrate. On two
+segments of a 4:50 lesson at CRF 23, holding everything else, the change took
+852,604 bytes to 357,248 and 1,097,421 to 430,559, about 60% off, with fine code
+text clean at 2x and no ringing. That is a bigger lever than CRF: 11.0 MB
+becomes about 6.4 MB at CRF 23, and it is what keeps a CRF 18 lesson in the tens
+of megabytes rather than the hundreds.
+
+The cost is seek granularity: inside one card, scrubbing lands on a keyframe up
+to 8 seconds away. That is fine for lesson cards and wrong for fast motion, so
+do not carry this interval to anything that moves.
+
+This applies to renders from here on. The videos already integrated stay as they
+are: re-encoding them would spend a second generation over the same text cards
+for bytes the budget does not need.
+
+CRF 18 is the default: the pilot lesson came out at 16.0 MB for 5:05 as a CRF 17
+master and 9.84 MB at CRF 23 with the same 96 kbps audio. The CRF 18 figure is
+printed by every build (`size:` in the output and `size_warning` in `qc.json`),
+so the number in a report is the number of the file that shipped.
+The audio track is 3.7 MB of that at 305 seconds, so the picture is what moves
+with CRF. Mono narration is speech, so 96 kbps is transparent, and large type on
+flat cards is what CRF 18 buys: the cleanest text the library can carry.
+
+One trap that cost a build: the AAC encoder overshoots whatever ceiling the
+limiter hands it, so limiting to the true-peak target itself delivers a file
+above it. The limiter aims 2 dB below the -2.0 dBTP standard (-4.0 dBFS), but that number
+is a starting point, not a guarantee: the overshoot is a property of the
+narration, not of the pipeline. Measured on four mixes it was 0.6, 1.6, 1.9 and
+2.1 dB, and the bitrate makes no difference (1.64 dB at both 96k and 128k).
+
+So the mux closes the loop instead of predicting it. After the audio is encoded,
+the delivered file is measured with the same meter the gate uses; if it is over
+the standard, the measured excess plus 0.2 dB comes out of the gain and the audio
+is encoded again, up to three passes. The picture is copied and never re-encoded,
+so a pass costs seconds against a minutes-long video encode. The loop prints what
+it did: "audio pass 1: delivered -1.64 dBTP, 0.36 dB over the -2.0 standard,
+re-encoding", then "audio pass 2: delivered -2.12 dBTP after 0.56 dB of gain
+reduction". If three passes cannot land it, the audio gate reports the file
+rather than the build pretending it passed. The gate
+always checks the delivered file against the fixed -2.0 dBTP standard, never
+against the number the limiter was given, so lowering the encode target cannot
+lower the bar the file has to clear.
+
+Every clip is normalised before it is joined: `loudnorm=I=-16:TP=-6:LRA=11`,
+one rate and one crest per clip. The TTS can hand back audio clipped at digital
+full scale, and one clipped batch costs about 4 dB of loudness on the lesson that
+gets it: on discrete-math six of nine clips hit 32767, the joined track measured
++0.08 dBTP with an 18.7 dB crest, the first mux delivered +1.41 dBTP, and the
+loop pulled 3.61 dB out, leaving the lesson at -20 LUFS with nothing left to
+raise. Pre-normalised, the same clip goes from an 18.6 dB crest to 13.4 dB at
+-5.98 dBTP. `qc.json` records the joined track's integrated level, true peak and
+crest under `narration`, so a clipped batch is visible there instead of being
+discovered by a failed gate.
+
+The limiter costs integrated loudness, because it shaves the peaks and the level
+goes down with them: on the 5:05 lesson, whose narration has a 19.4 dB crest, the
+delivered file measured -17.10 LUFS when loudnorm aimed at -16. Handing loudnorm a
+true peak below the standard does not fix that, it makes loudnorm shave more:
+measured on the same mix at TP -2.0, -3.0 and -4.0 the delivered level was
+-17.10, -17.20 and -17.51 LUFS. What works is the gain the file still has room
+for, so the mux raises the level by the measured deficit, bounded by the peak the
+file can still afford (0.40 dB of the standard kept in reserve: 0.25 dB was
+consumed exactly on one lesson and left the file flush on the standard), and keeps the
+raise only if the delivered file really is under it. The same lesson then lands
+at -16.04 LUFS and -2.34 dBTP, every gate passing. The worked example from a
+worker's build is hello-algo: first encode -17.05 LUFS at -2.67 dBTP, the loop
+raised 0.42 dB, delivered -16.63 LUFS at -2.00 dBTP with no hand-tuning. The raise goes after the
+limiter, not before it: in front of the limiter, +1.05 dB bought 0.59 dB of level
+and moved the peak by 0.02 dB, because the limiter shaved it straight back.
+
+The reserve has a cluster of evidence behind it now: three of the four builds
+after it went in delivered -2.48, -2.53 and -2.54 dBTP with no re-encode pass
+(aosabook, go-tasker, patterns-dev). If the constant is ever touched, that
+cluster is what to check it against, together with hello-algo's -2.00 that
+started the change.
+
+If that margin ever moves again, two files are the ones to re-measure before
+trusting it: missing-semester's course-shell and mooc's part 1, both at
+-2.1 dBTP, the least room of the fifteen videos in the repo. Everything else sits
+at -2.3 or lower.
+
+If the library ever needs a video on every lesson rather than one per course,
+in-repo stops working: 3,500 videos at 8 MB is 28 GB. That case wants an R2
+bucket behind a custom subdomain (egress free, about $0.33/month at that size);
+the player takes any URL in `video.src`, so it is a one-line change per book.
 
 ## Rebuilding after a visual change
 

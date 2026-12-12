@@ -1,0 +1,103 @@
+{
+ "id": "mathematics-for-cs/7-6-6-number-labels",
+ "book": "mathematics-for-cs",
+ "title": "Number Labels (العلامات العددية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6.6 · الفصل 7",
+   "title": "العلامات العددية",
+   "title_en": "Number Labels",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "لكل شجرة جزئية علامة عددية",
+    "ودالة شاملة تعطيها",
+    "ومنها أصغر علامة وأكبرها"
+   ],
+   "narration": "سنعرف الآن أشجار البحث تعريفًا رسميًا نوع بيانات عوديًا. ولأشجار البحث علامة عددية على كل شجرة جزئية، أي دالة شاملة من الأشجار إلى الأعداد. ومنها نستخرج أصغر علامة في الشجرة وأكبرها.",
+   "id": "mcs-7-6-6-number-labels-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "شرط الترتيب",
+   "title_en": "The ordering condition",
+   "duration": 24,
+   "items": [
+    "الأوراق أشجار بحث",
+    "وإذا كانت الشجرتان شجرتي بحث",
+    "وكل علامات اليسرى أصغر من العقدة وأصغر من اليمنى",
+    "فالشجرة شجرة بحث"
+   ],
+   "narration": "وتعرف أشجار البحث عوديًا: الأوراق أشجار بحث. وإذا كانت الشجرتان اليسرى واليمنى شجرتي بحث، وكانت كل علامة في اليسرى أصغر من العقدة، وكل علامة في اليمنى أكبر منها، فالشجرة شجرة بحث.",
+   "id": "mcs-7-6-6-number-labels-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "بحث وإدراج بتعريف واحد",
+   "title_en": "Search and insert",
+   "duration": 22,
+   "items": [
+    "تعريف رسمي يفتح باب البرهان",
+    "فنعرّف البحث عوديًّا",
+    "ونبرهن أنه يجد ما يبحث عنه"
+   ],
+   "narration": "وبهذا التعريف الرسمي نستطيع تعريف دالة البحث عوديًّا، ثم البرهان بالاستقراء البنيوي أنها تجد القيمة إن كانت موجودة، وتفشل إن لم تكن. وهذا ما كان مستحيلًا قبل التعريف الدقيق.",
+   "id": "mcs-7-6-6-number-labels-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الترتيب في البنية",
+   "title_en": "Order built in",
+   "duration": 16,
+   "items": [
+    "العلامات هي ما يحمل الترتيب",
+    "وشرط الشجرة يضمنه في كل شجرة جزئية",
+    "فالبحث يقرأ البنية"
+   ],
+   "narration": "خلاصة: العلامات العددية هي ما يحمل الترتيب، وشرط الشجرة يضمنه في كل شجرة جزئية. فالبحث لا يحتاج إلى مسح كل القيم، بل يقرأ البنية نفسها.",
+   "id": "mcs-7-6-6-number-labels-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

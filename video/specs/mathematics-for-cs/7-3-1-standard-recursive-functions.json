@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-3-1-standard-recursive-functions",
+ "book": "mathematics-for-cs",
+ "title": "Standard Recursive Functions (دوال عودية قياسية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.3.1 · الفصل 7",
+   "title": "دوال قياسية",
+   "title_en": "Standard Recursive Functions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "العاملي: مثال على تعريف عودي قصير",
+    "ترميز المجموع: اختصار دقيق",
+    "وكلتاهما تُستعمل كثيرًا لاحقًا"
+   ],
+   "narration": "نبدأ بمثالين قياسيين. دالة العاملي تكتب غالبًا n علامة تعجب، وستراها كثيرًا في الفصول اللاحقة: قيمتها عند صفر واحد، وعند n زائد واحد هي n زائد واحد في قيمتها عند n.",
+   "id": "mcs-7-3-1-standard-recursive-functions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "ترميز المجموع",
+   "kicker_en": "Summation notation",
+   "title": "اختزال دقيق",
+   "title_en": "A precise shorthand",
+   "duration": 22,
+   "items": [
+    "S(n) تختصر مجموع f من ١ إلى n",
+    "S(0) = 0",
+    "و S(n+1) = f(n+1) + S(n)"
+   ],
+   "narration": "وترميز المجموع يختصر مجموع قيم دالة من واحد إلى n. ونستطيع تعريفه عوديًّا بقاعدتين: مجموعه عند صفر صفر، وعند n زائد واحد هو الحد الجديد زائد المجموع السابق. وهذا التعريف هو ما يجعل الصيغ القطعية دقيقة.",
+   "id": "mcs-7-3-1-standard-recursive-functions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا عودي",
+   "kicker_en": "Why recursive",
+   "title": "قيمة تعتمد على قيمة",
+   "title_en": "A value from a value",
+   "duration": 22,
+   "items": [
+    "كل قيمة تُبنى من القيمة السابقة",
+    "والتعريف ينتهي عند الأساس",
+    "فيمكن حساب أي قيمة"
+   ],
+   "narration": "التعريف العودي يعطي كل قيمة بدلالة قيمة أصغر، وينتهي عند الحالة الأساسية. ومن ثم يمكن حساب أي قيمة بعدد محدود من الخطوات، وهذا هو الفرق بين تعريف واضح وتعريف دائري.",
+   "id": "mcs-7-3-1-standard-recursive-functions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدتان لا أكثر",
+   "title_en": "Two rules are enough",
+   "duration": 16,
+   "items": [
+    "أساس واضح",
+    "وقاعدة تبني الجديد من الأصغر",
+    "فتحصل على دالة معرَّفة عند كل نقطة"
+   ],
+   "narration": "خلاصة: أساس واضح وقاعدة تبني الجديد من الأصغر، فتحصل على دالة معرفة عند كل نقطة. وبهذا الشكل تعرف كل الدوال العودية القياسية.",
+   "id": "mcs-7-3-1-standard-recursive-functions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

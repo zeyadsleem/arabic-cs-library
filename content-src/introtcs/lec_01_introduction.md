@@ -396,7 +396,7 @@ The book largely proceeds in linear order, with each chapter building on the pre
 
 * Part II (Uniform Computation / Turing Machines) does not have a strong dependency on Part I (Finite computation / Boolean circuits) and it should be possible to teach them in the reverse order with minor modification. Boolean circuits are used Part III (efficient computation) for results such as $\mathbf{P} \subseteq \mathbf{P_{/poly}}$ and the Cook-Levin Theorem, as well as in Part IV (for $\mathbf{BPP} \subseteq \mathbf{P_{/poly}}$ and derandomization) and Part V (specifically in cryptography and quantum computing).
 
-* All chapters in [advancedpart](#advancedpart){.ref} (Advanced topics) are independent of one another and can be covered in any order.
+* All chapters in [advancedpart](/book/introtcs){.ref} (Advanced topics) are independent of one another and can be covered in any order.
 
 
 A course based on this book can use all of Parts I, II, and III  (possibly skipping over some or all of the $\lambda$ calculus, [godelchap](#godelchap){.ref}, [restrictedchap](#restrictedchap){.ref} or [spacechap](#spacechap){.ref}), and then either cover all or some of Part IV (randomized computation), and add a "sprinkling" of advanced topics from Part V based on student or instructor interest.

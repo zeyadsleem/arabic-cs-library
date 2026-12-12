@@ -126,11 +126,11 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card"
 - `font-bold`: وزن 700 يؤكد على السعر أكثر من اسم المنتج
 - `text-slate-900`: تباين عالٍ للوضوح
 
-## Spacing (التباعد)
+## Spacing (المسافة)
 
-يمكننا إضافة بعض التباعد بين النصوص باستخدام `space-y-4` على الحاوية المحيطة بالنص.
+يمكننا إضافة بعض المسافة بين النصوص باستخدام `space-y-4` على الحاوية المحيطة بالنص.
 
-*التباعد — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/51bdb56d0a9c5316a8d4eaff8720a9b8128c259dd460cb4c6aa1679371b01838.html)*
+*المسافة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/51bdb56d0a9c5316a8d4eaff8720a9b8128c259dd460cb4c6aa1679371b01838.html)*
 
 ```html
 <div class="overflow-hidden rounded-lg bg-white shadow-md">
@@ -147,7 +147,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card"
 </div>
 ```
 
-يضيف `space-y-4` خاصية `margin-top: 1rem (16px)` إلى جميع العناصر التابعة *عدا* الأولى منها. إنه طريقة نظيفة لإنشاء تباعد رأسي متسق دون إضافة هوامش يدويًا إلى كل عنصر. هذا يسهّل أيضًا ضبط التباعد بين جميع العناصر بدلًا من محاولة التبجّح بالهوامش وما شابه.
+يضيف `space-y-4` خاصية `margin-top: 1rem (16px)` إلى جميع العناصر التابعة *عدا* الأولى منها. إنه طريقة نظيفة لإنشاء مسافة رأسية متسقة دون إضافة هوامش يدويًا إلى كل عنصر. هذا يسهّل أيضًا ضبط المسافة بين جميع العناصر بدلًا من محاولة التبجّح بالهوامش وما شابه.
 
 ## Adding hover interactions (إضافة تفاعلات التحويم)
 

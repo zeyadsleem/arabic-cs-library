@@ -118,7 +118,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## Promise (كائن الوعد)
+## Promise (الوعد)
 
 ```json
 {

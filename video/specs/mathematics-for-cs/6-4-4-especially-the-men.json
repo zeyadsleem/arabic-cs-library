@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-4-4-especially-the-men",
+ "book": "mathematics-for-cs",
+ "title": "Especially the Men (والرجال على وجه الخصوص)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.4.4 · الفصل 6",
+   "title": "من المحابى؟",
+   "title_en": "Who Benefits",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "يبدو أن للنساء كل السلطة",
+    "فهنّ يخترن ويرفضن",
+    "وخاطب المرأة لا يتغيّر إلا للأفضل"
+   ],
+   "narration": "من الذي يحابيه طقس التزاوج، الرجال أم النساء؟ يبدو أن للنساء كل السلطة: فهن يخترن كل يوم خاطبهن المفضل ويرفضن الباقين. وفضلًا عن ذلك، خاطب المرأة لا يتغير إلا إلى الأفضل مع تقدم الطقس.",
+   "id": "mcs-6-4-4-especially-the-men-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "منظور الرجل",
+   "kicker_en": "The man view",
+   "title": "إلى الأسوأ دائمًا",
+   "title_en": "Always worse",
+   "duration": 22,
+   "items": [
+    "الرجل يغنّي لتفضيله الأعلى",
+    "حتى تُشطب فينتقل للتالية",
+    "فمنظوره يتدهور"
+   ],
+   "narration": "وبالمثل يظل الرجل يغني للمرأة التي يفضلها على من في قائمته حتى يضطر إلى شطبها، فينتقل عندئذ إلى المرأة التالية في ترتيب تفضيلاته. إذن من منظور الرجل لا تتغير المرأة التي يغني لها إلا إلى الأسوأ. يبدو هذا صفقة رابحة للنساء.",
+   "id": "mcs-6-4-4-especially-the-men-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المفاجأة",
+   "kicker_en": "The surprise",
+   "title": "الرجال هم المحابون",
+   "title_en": "The men win",
+   "duration": 24,
+   "items": [
+    "لكن الأمر ليس كذلك",
+    "فالرجال هم الجنس المحابى بفارق كبير",
+    "والمطابقات المستقرّة قد تكون متعدّدة"
+   ],
+   "narration": "لكنه ليس كذلك. سنظهر أن الرجال هم الجنس المحابى بفارق كبير في ظل طقس التزاوج. ومع أن الطقس ينتج مطابقة مستقرة واحدة، فإن المطابقات المستقرة لا يلزم أن تكون وحيدة. فتبديل أدوار الرجال والنساء كثيرًا ما ينتج مطابقة مستقرة مختلفة.",
+   "id": "mcs-6-4-4-especially-the-men-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "السلطة ليست الحصّة",
+   "title_en": "Power is not the prize",
+   "duration": 16,
+   "items": [
+    "النساء يخترن، لكن الرجال يحصلون على الأفضل",
+    "فالاختيار ليس كل شيء",
+    "والمطابقة ليست فريدة دائمًا"
+   ],
+   "narration": "خلاصة: من يملك سلطة الاختيار لا يحصل بالضرورة على أفضل حصّة. فالنساء يخترن، لكن الرجال يحصلون على أفضل ما يمكنهم الحصول عليه في أي مطابقة مستقرة.",
+   "id": "mcs-6-4-4-especially-the-men-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-especially-the-men.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

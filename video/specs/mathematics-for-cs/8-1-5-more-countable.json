@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-1-5-more-countable",
+ "book": "mathematics-for-cs",
+ "title": "More Countable and Uncountable Sets (المزيد من المجموعات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.1.5 · الفصل 8",
+   "title": "المزيد من المجموعات",
+   "title_en": "More Sets",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "من لمّة واحدة نحصل على أمثلة كثيرة",
+    "الغمر يحفظ عدم القابلية للعدّ",
+    "والعدّ يحفظ القابلية"
+   ],
+   "narration": "ما إن تصبح لدينا بضع مجموعات نعلم أنها قابلة للعد أو غير قابلة للعد، حتى نحصل على أمثلة كثيرة أخرى. فإذا كانت U غير قابلة للعد وA تغمرها، فإن A غير قابلة للعد. وإذا كانت C قابلة للعد وتغمر A، فإن A قابلة للعد.",
+   "id": "mcs-8-1-5-more-countable-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The corollary",
+   "title": "الأعداد الحقيقية",
+   "title_en": "The reals",
+   "duration": 22,
+   "items": [
+    "السلاسل البتية غير قابلة للعدّ",
+    "والأعداد الحقيقية تغمرها",
+    "فالأعداد الحقيقية غير قابلة للعدّ"
+   ],
+   "narration": "فمثلًا، بما أننا نعلم الآن أن مجموعة السلاسل البتية غير المنتهية غير قابلة للعد، فمن خطوة صغيرة أن نستنتج أن مجموعة الأعداد الحقيقية غير قابلة للعد. والبرهان يستعمل التوسع العشري لكل عدد حقيقي.",
+   "id": "mcs-8-1-5-more-countable-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "أدوات لا براهين جديدة",
+   "title_en": "Tools, not new proofs",
+   "duration": 22,
+   "items": [
+    "كل مثال يحتاج برهانًا من الصفر",
+    "لكن اللمّات تختصر الطريق",
+    "والنتائج تتراكم"
+   ],
+   "narration": "قيمة هذه اللمّات أنها تختصر الطريق: فبدل أن تبرهن عدم قابلية العد لكل مجموعة من الصفر، تستعمل غمرًا أو تقابلًا. وهكذا تتراكم النتائج بسرعة في هذا الفصل.",
+   "id": "mcs-8-1-5-more-countable-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الغمر ينقل الحجم",
+   "title_en": "Surjection carries size",
+   "duration": 16,
+   "items": [
+    "الغمر من غير قابل للعدّ: غير قابل للعدّ",
+    "والعدّ إلى مجموعة: قابل للعدّ",
+    "والحقيقيون غير قابلين للعدّ"
+   ],
+   "narration": "خلاصة: الغمر ينقل عدم القابلية للعد، والعد ينقل القابلية. والأعداد الحقيقية غير قابلة للعد، وهذه أول نتيجة ملموسة على الأعداد التي تعرفها.",
+   "id": "mcs-8-1-5-more-countable-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-more-countable-and-uncountable-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

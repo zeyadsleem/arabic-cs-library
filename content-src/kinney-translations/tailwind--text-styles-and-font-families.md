@@ -58,7 +58,7 @@ title: "Text Styles and Font Families (أنماط النص وعائلات الخ
 
 ### Setting Font Size and Line Height Together (ضبط حجم الخط وارتفاع السطر معًا)
 
-يتيح لك Tailwind ضبط حجم الخط و**line height (ارتفاع السطر)** في الوقت نفسه باستخدام صيغة مركّبة مثل `text-<size>/<number>`. فمثلًا، `text-sm/6` يطبّق حجم الخط الصغير مع قيمة ارتفاع سطر محدّدة استنادًا إلى مقياس المسافات لديك. ويمكنك أيضًا استخدام arbitrary values أو الـ **custom properties (الخصائص المخصّصة)** لارتفاع السطر في هذه الصيغة، مثل `text-base/[1.5]` أو `text-lg/(--custom-leading)`.
+يتيح لك Tailwind ضبط حجم الخط و**line height (ارتفاع السطر)** في الوقت نفسه باستخدام صيغة مركّبة مثل `text-<size>/<number>`. فمثلًا، `text-sm/6` يطبّق حجم الخط الصغير مع قيمة ارتفاع سطر محدّدة استنادًا إلى مقياس التباعد لديك. ويمكنك أيضًا استخدام arbitrary values أو الـ **custom properties (الخصائص المخصّصة)** لارتفاع السطر في هذه الصيغة، مثل `text-base/[1.5]` أو `text-lg/(--custom-leading)`.
 
 ### Using Custom Values and Custom Properties (استخدام القيم المخصّصة والخصائص المخصّصة)
 
@@ -278,7 +278,7 @@ title: "Text Styles and Font Families (أنماط النص وعائلات الخ
 
 ### Using Text Indent Utilities (استخدام أصناف المسافة البادئة)
 
-- `indent-<number>`: تضبط المسافة البادئة استنادًا إلى مقياس المسافات (مثل `indent-2`، `indent-8`).
+- `indent-<number>`: تضبط المسافة البادئة استنادًا إلى مقياس التباعد (مثل `indent-2`، `indent-8`).
 - `indent-px`: تضبط مسافة بادئة قدرها 1px.
 - `-indent-<number>`: تضبط مسافة بادئة سالبة.
 - `-indent-px`: تضبط مسافة بادئة قدرها -1px.

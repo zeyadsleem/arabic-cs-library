@@ -1,0 +1,113 @@
+{
+ "id": "mathematics-for-cs/5-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 5 Overview (الاستقراء)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "الاستقراء",
+   "title_en": "Induction",
+   "title_px": 112,
+   "byline": "الفصل الخامس · ثلاثة عشر قسمًا",
+   "lede": "طريقة لإثبات خاصية لكل الأعداد الصحيحة غير السالبة: حالتان فقط، ثم كل الأعداد.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نسختان: عادي وقوي"
+    },
+    {
+     "value": "1",
+     "label": "مبدأ ثبات"
+    },
+    {
+     "value": "13",
+     "label": "قسمًا"
+    }
+   ],
+   "duration": 22,
+   "narration": "الاستقراء طريقة قوية لإثبات أن خاصية ما صحيحة لكل الأعداد الصحيحة غير السالبة. وهو يلعب دورًا مركزيًا في الرياضيات المتقطعة وفي علوم الحاسوب، بل إن استعماله سمة مميزة لهذا النوع من الرياضيات في مقابل الرياضيات المتصلة.",
+   "id": "mcs-5-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محتويات الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "عادي وقوي",
+   "title_en": "Ordinary and strong",
+   "duration": 24,
+   "items": [
+    "الاستقراء العادي وقالبه",
+    "أمثلة، وبرهان خاطئ لنتعلّم منه",
+    "الاستقراء القوي",
+    "فيبوناتشي، وصرف النقود، ولعبة الأكوام",
+    "ومبدأ الثبات"
+   ],
+   "narration": "يقدم هذا الفصل نسختين من الاستقراء: العادي والقوي، ويشرح لماذا تصحان وكيف تستعملان في البراهين. ويقدم كذلك مبدأ الثبات، وهو صيغة من الاستقراء مهيأة خصوصًا للاستدلال على العمليات التي تجري خطوة بعد خطوة.",
+   "id": "mcs-5-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "من الأعداد إلى البرامج",
+   "title_en": "From numbers to programs",
+   "duration": 20,
+   "items": [
+    "خاصية تصحّ عند ٠",
+    "وإذا صحّت عند n صحّت عند n+1",
+    "إذن تصحّ عند كل n"
+   ],
+   "narration": "الفكرة كلها في سطرين: إذا صحت الخاصية عند صفر، وإذا كان صحتها عند عدد تستلزم صحتها عند العدد التالي، فهي صحيحة عند كل عدد. ومن هذا السطر البسيط تبنى براهين عن الجمع والبرامج وأزمنة التشغيل.",
+   "id": "mcs-5-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستقراء العادي",
+   "title_en": "Ordinary Induction",
+   "byline": "القسم ٥.١",
+   "url": "/book/mathematics-for-cs/ch05-induction/sec-ordinary-induction",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "لنبدأ بأول صورة من الاستقراء: الاستقراء العادي.",
+   "id": "mcs-5-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

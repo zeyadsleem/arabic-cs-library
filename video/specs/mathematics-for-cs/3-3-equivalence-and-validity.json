@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/3-3-equivalence-and-validity",
+ "book": "mathematics-for-cs",
+ "title": "Equivalence and Validity (التكافؤ والصلاحية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.3 · الفصل 3",
+   "title": "التكافؤ والصلاحية",
+   "title_en": "Equivalence and Validity",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "هل تقول جملتان الشيء نفسه؟",
+    "عكس النقيض مكافئ",
+    "والعكس ليس كذلك"
+   ],
+   "narration": "هل تقول جملتان الشيء نفسه؟ خذ: إذا كنت جائعًا فأنا نكد، وإذا لم أكن نكدًا فلست جائعًا. نحسم المسألة بإعادة صياغتهما بلغة منطق المقولات ثم مقارنتهما في جدول صدق.",
+   "id": "mcs-3-3-equivalence-and-validity-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "عكس النقيض",
+   "kicker_en": "Contrapositive",
+   "title": "¬Q تستلزم ¬P",
+   "title_en": "The same claim twice",
+   "duration": 22,
+   "items": [
+    "الأولى: P تستلزم Q",
+    "الثانية: ليس Q تستلزم ليس P",
+    "العمودان متطابقان: تكافؤ"
+   ],
+   "narration": "الأولى تقول P تستلزم Q، والثانية تقول ليس Q تستلزم ليس P. وجدول الصدق يبين أن العمودين متطابقان، فالعبارتان متكافئتان: هما مجرد طريقتين مختلفتين لقول الشيء نفسه. وتسمى الثانية عكس النقيض.",
+   "id": "mcs-3-3-equivalence-and-validity-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "العكس",
+   "kicker_en": "The converse",
+   "title": "Q تستلزم P",
+   "title_en": "Not equivalent",
+   "duration": 22,
+   "items": [
+    "عكس الاستلزام ليس مكافئًا له",
+    "يختلف الجدول في صفّين",
+    "خطأ شائع في الكتابة والحوار"
+   ],
+   "narration": "وعلى النقيض، عكس الاستلزام هو Q تستلزم P. وهذا ادعاء مختلف إلى حد بعيد، وجدول الصدق يؤكد الشك: العمودان يختلفان في صفين. والاستلزام وعكسه معًا يكافئان عبارة إذا وفقط إذا.",
+   "id": "mcs-3-3-equivalence-and-validity-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الصلاحية",
+   "kicker_en": "Validity",
+   "title": "صادقة في كل إسناد",
+   "title_en": "True under every assignment",
+   "duration": 22,
+   "items": [
+    "صالحة: صادقة من أجل كل إسناد",
+    "قابلة للإرضاء: صادقة في إسناد واحد على الأقل",
+    "ونفي إحداهما يعطي الأخرى"
+   ],
+   "narration": "والصيغة صالحة إذا كانت صادقة من أجل كل إسناد لقيم الصدق، وقابلة للإرضاء إذا كانت صادقة في إسناد واحد على الأقل. والاثنان مرتبطان: تستطيع اختبار الصلاحية باختبار قابلية إرضاء الصيغة المنفية.",
+   "id": "mcs-3-3-equivalence-and-validity-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "النقيض نعم، والعكس لا",
+   "title_en": "Contrapositive yes, converse no",
+   "duration": 18,
+   "items": [
+    "عكس النقيض يكافئ الاستلزام",
+    "العكس لا يكافئه",
+    "وجدول الصدق هو الحكم"
+   ],
+   "narration": "خلاصة: عكس النقيض يكافئ الاستلزام، والعكس لا يكافئه. وحين تشك في جملتين، اكتب جدول الصدق: العمودان هما الحكم.",
+   "id": "mcs-3-3-equivalence-and-validity-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-equivalence-and-validity.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

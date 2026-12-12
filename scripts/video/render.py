@@ -10,6 +10,7 @@ the live page and returned with the PNG.
 from __future__ import annotations
 
 import json
+import hashlib
 import os
 import re
 import subprocess
@@ -105,14 +106,36 @@ def _chrome(args, timeout=90):
          *args], capture_output=True, text=True, timeout=timeout)
 
 
+def card_hash(html: str) -> str:
+    """The fingerprint of the HTML a card was rendered from."""
+    return hashlib.sha256(html.encode("utf-8")).hexdigest()
+
+
+def card_is_stale(out_png: str, html: str) -> bool:
+    """True when the PNG on disk was made from different HTML.
+
+    Keyed on the HTML, not on the PNG existing. A spec or theme edit changes the
+    HTML but not the filename, so a cache that only asks "is there a PNG" keeps
+    the stale picture - and the render gate cannot see it, because it compares
+    the video against that same stale PNG.
+    """
+    if not os.path.exists(out_png) or os.path.getsize(out_png) <= 20000:
+        return True
+    try:
+        with open(out_png + ".html.sha256", encoding="utf-8") as fh:
+            return fh.read().strip() != card_hash(html)
+    except OSError:
+        return True          # no record of what produced it: render it again
+
+
 def render(html: str, out_png: str, workdir: str, name: str) -> dict:
     """Write the card PNG at 2400x1350 and return the probe result."""
     os.makedirs(workdir, exist_ok=True)
     probe_path = out_png + ".probe.json"
-    if os.path.exists(out_png) and os.path.getsize(out_png) > 20000:
-        # Resumable: the card is already on disk. Return what it measured when
-        # it was rendered, never an empty result - a gate that gets {} reports
-        # pass on a card it did not look at.
+    if not card_is_stale(out_png, html):
+        # Resumable: this exact HTML is already on disk. Return what it measured
+        # when it was rendered, never an empty result - a gate that gets {}
+        # reports pass on a card it did not look at.
         if os.path.exists(probe_path):
             try:
                 return json.load(open(probe_path, encoding="utf-8"))
@@ -148,4 +171,6 @@ def render(html: str, out_png: str, workdir: str, name: str) -> dict:
     os.remove(shot)
     with open(probe_path, "w", encoding="utf-8") as fh:
         json.dump(probe, fh, ensure_ascii=False)
+    with open(out_png + ".html.sha256", "w", encoding="utf-8") as fh:
+        fh.write(card_hash(html))
     return probe

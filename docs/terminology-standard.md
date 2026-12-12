@@ -604,49 +604,25 @@ The test this pair passes is the one the collision gate exists for: could a read
 be misled in one sentence? Here, yes, and that is why this pair was ruled on
 rather than counted.
 
-## Open rulings, waiting on the owner
+## The eight rulings, closed
 
-These are the families the kinney pass could not settle from the source. Each one
-is written with its counts and with what I would pick, so a single sitting can
-close them; the sites are untouched until then.
+The kinney pass left eight families it could not settle from the source. They were closed on 2026-12-12 in the branch that converted them, so each one is now a decision to apply rather than a question to re-open. The counts are sites on kinney's pages, measured before that pass.
 
-**microfrontends (32 sites الواجهات المصغّرة against 15 الواجهات الأمامية الدقيقة).**
-The row says the latter. Proposed: الواجهات المصغّرة, because micro is the head
-word being rendered and الأمامية الدقيقة reads as "precise front-end" to a reader
-who does not already know the English. The 15 sites would move.
+**microfrontends is الواجهات المصغّرة.** 46 sites moved off the front-end phrasings: الواجهات الأمامية الدقيقة (18, three of them carrying a لـ prefix), الواجهات الأمامية المصغّرة (15), واجهات أمامية دقيقة (5), واجهة أمامية دقيقة (3), واجهات أمامية مصغّرة (3), واجهاتك الأمامية الدقيقة (1), واجهاتٍ أمامية مصغّرة (1). The pages already wrote الواجهات المصغّرة 33 times, and the glossary already carried the singular as واجهة مصغّرة. micro is the head word being rendered, and الأمامية الدقيقة reads as a precise front-end to a reader who does not know the English. The rows for microfrontends and micro-frontend moved to the same name.
 
-**React Compiler (2 المصرّف التلقائي against 6 مُصرّف React).** Proposed: مُصرّف
-React. It is a product name, and المصرّف التلقائي describes it rather than naming
-it.
+**React Compiler is مُصرّف React.** Two sites, both the same heading on react-performance--index, moved off المصرّف التلقائي. It is a product name, and المصرّف التلقائي describes it rather than naming it. The row already said مُصرّف React.
 
-**closing (5 خاتمة against 1 الختام in kinney; 78 against 69 library-wide).**
-Proposed: خاتمة. The counts are too close to call on volume, but the five kinney
-headings and the feminine form are what the courses that write a closing section
-use, and الختام elsewhere is mostly "the ending" of something else.
+**closing is خاتمة.** The one الختام, on react-performance--web-workers-with-react, moved to the خاتمة the other four Closing headings already used. Five against one is too close to call on volume, but the feminine form is what the courses that write a closing section use.
 
-**third-party libraries (three phrasings, one site each).** Proposed: مكتبات الطرف
-الثالث, the singular الطرف being the standard Arabic for "third party". Two of the
-three sites also lead with a verb ("dealing with", "working with") the English
-does not have.
+**third-party libraries is مكتبات الطرف الثالث.** الأطراف الثالثة and المكتبات الخارجية moved to the singular الطرف, which is the standard Arabic for third party. Two of the three sites also lead with a verb the English does not have; the prefix stays, under the heading rule below, and only the term moved.
 
-**promise (كائن الوعد against وعدًا).** Proposed: the row becomes الوعد, with
-كائن الوعد where a sentence needs the object. وعدًا is a grammatical form inside a
-sentence, not a name.
+**promise is وعد.** The row's وعدًا was a case ending inside a sentence, not a name, so the row now reads وعد, and the two page sites that used the sentence form moved to الوعد. كائن الوعد stays available where a sentence needs the object.
 
-**panels (الألواح 24 against لوحات 136 library-wide).** Proposed: لوحات, the sound
-plural, since both are correct and the majority is the sound one.
+**panels is لوحات.** The nine الألواح sites moved to لوحات, the name the row and 80 sites already used: the four panels of a trace viewer, the three-panel view, and the VS Code panels. Two of the nine gloss panes rather than panels; they are the same regions of the same page, so they take the same name.
 
-**spacing (التباعد against المسافة).** Proposed: a sense split rather than a
-choice. التباعد is the spacing scale a design system defines; المسافة is the
-distance between two things in a sentence. Tailwind's `space-*` utilities sit on
-the second, its spacing scale on the first.
+**spacing splits by sense.** التباعد is the spacing scale a design system defines, its tokens, and the utility family. المسافة is a concrete distance in a sentence, which is what Tailwind's `space-*` and `gap-*` utilities set. 28 sites moved: 26 that named a concrete distance, with the headings and captions that title them, from التباعد to المسافة, and two مقياس المسافات to مقياس التباعد. The pair is recorded in [term-variants.md](term-variants.md), so the checker reports it as a decision instead of a variant.
 
-**Headings that lead with a verb the English does not have** ("Dealing with event
-handlers", "Understanding diffusion models", "Working with libraries without
-types", "Putting it all together"): the Arabic adds التعامل مع or فهم where the
-English is a bare noun. Proposed: the same treatment as the trailing clause, that
-is accepted heading style, because the shortened form reads worse than the extra
-verb. This is the one proposal that changes a rule rather than a row.
+**A heading may lead with a verb the English does not have.** Accepted heading style, the same treatment as the trailing clause: `### Event handlers (التعامل مع معالجات الأحداث)` keeps its التعامل مع. The shortened form reads worse than the extra verb, and the English half stands beside it. Six headings in kinney have this shape with a bare-noun English half; the larger set where the English carries its own gerund is a faithful translation and was never in question.
 
 ## Two English terms, one Arabic name
 

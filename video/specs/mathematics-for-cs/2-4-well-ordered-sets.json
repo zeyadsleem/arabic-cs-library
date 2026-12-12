@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/2-4-well-ordered-sets",
+ "book": "mathematics-for-cs",
+ "title": "Well Ordered Sets (المجموعات المرتّبة جيّدًا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 2 · The Well Ordering Principle (الفصل الثاني: مبدأ الترتيب الجيّد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 2.4 · الفصل 2",
+   "title": "المجموعات المرتّبة جيّدًا",
+   "title_en": "Well Ordered Sets",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "كل مجموعة جزئية غير خالية لها أصغر عنصر",
+    "أقوى من: للمجموعة أصغر عنصر",
+    "وتنطبق على مجموعات أخرى من الأعداد الحقيقية"
+   ],
+   "narration": "نقول إن مجموعة من الأعداد الحقيقية مرتبة جيدًا إذا كانت لكل مجموعة جزئية غير خالية منها أصغر عنصر. لاحظ الفرق بين شرطين يختلطان كثيرًا: أن يكون للمجموعة أصغر عنصر، وأن تكون مرتبة جيدًا. الثاني أقوى، لأنه يتحدث عن كل المجموعات الجزئية غير الخالية.",
+   "id": "mcs-2-4-well-ordered-sets-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لماذا تهمّ",
+   "kicker_en": "Why it matters",
+   "title": "إثبات أن حسابًا ينتهي",
+   "title_en": "Proving a computation ends",
+   "duration": 22,
+   "items": [
+    "أسنِد قيمة لكل خطوة",
+    "اجعل القيم تتناقص",
+    "فلا سلسلة تنازلية لا نهائية"
+   ],
+   "narration": "يظهر الترتيب الجيد في علوم الحاسوب كثيرًا كطريقة لإثبات أن حسابًا لن يستمر إلى ما لا نهاية. الفكرة أن تسند قيمة إلى كل خطوة، بحيث تتناقص في كل خطوة. فإذا كانت القيم من مجموعة مرتبة جيدًا، فالحساب لا يمكن أن يستمر، لأن استمراره يعطي مجموعة جزئية لا أصغر لها.",
+   "id": "mcs-2-4-well-ordered-sets-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "مثال مضادّ",
+   "kicker_en": "A counterexample",
+   "title": "لها أصغر وليست مرتّبة",
+   "title_en": "Smallest element, not well ordered",
+   "duration": 22,
+   "items": [
+    "الأعداد الجذرية غير السالبة",
+    "لها أصغر عنصر: الصفر",
+    "ومع ذلك الجذرية الموجبة لا أصغر لها"
+   ],
+   "narration": "قد يكون لمجموعة أصغر عنصر ومع ذلك لا تكون مرتبة جيدًا. الأعداد الجذرية غير السالبة مثال: لها أصغر عنصر هو الصفر، لكن لها مجموعات جزئية غير خالية لا أصغر لها، مثل الأعداد الجذرية الموجبة. فمهما اخترت عددًا جذريًا موجبًا وجدت أصغر منه.",
+   "id": "mcs-2-4-well-ordered-sets-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "خاصية لا حدس",
+   "title_en": "A property, not intuition",
+   "duration": 18,
+   "items": [
+    "الترتيب الجيّد يتحدث عن كل المجموعات الجزئية",
+    "ولهذا لا يُستبدل بحدسنا عن «الأعداد الصغيرة»",
+    "وهو أداة إثبات النهاية"
+   ],
+   "narration": "هذا المثال يوضح لماذا لا يكفي في التعريف أن نقول لها أصغر عنصر، ولماذا لا يمكن أن نستبدل مبدأ الترتيب الجيد بحدسنا عن الأعداد الصغيرة. فهو خاصية بنيوية لمجموعات معينة، لا ملاحظة عامة.",
+   "id": "mcs-2-4-well-ordered-sets-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

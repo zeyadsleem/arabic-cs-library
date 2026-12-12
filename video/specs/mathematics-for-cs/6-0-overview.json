@@ -1,0 +1,113 @@
+{
+ "id": "mathematics-for-cs/6-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 6 Overview (آلات الحالة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "آلات الحالة",
+   "title_en": "State Machines",
+   "title_px": 104,
+   "byline": "الفصل السادس · أربعة عشر قسمًا",
+   "lede": "نموذج مجرّد للعمليات التي تجري خطوة خطوة، ومبدأ الثبات لبرهان خصائصها.",
+   "stats": [
+    {
+     "value": "14",
+     "label": "قسمًا"
+    },
+    {
+     "value": "1",
+     "label": "مبدأ ثبات"
+    },
+    {
+     "value": "2",
+     "label": "خاصيتان: صحة وانتهاء"
+    }
+   ],
+   "duration": 22,
+   "narration": "آلات الحالة نموذج مجرد بسيط للعمليات التي تجري خطوة خطوة. ولأن برامج الحاسوب يمكن فهمها على أنها تعرف عمليات متتابعة الخطوات، فلا عجب أن تظهر آلات الحالة في علوم الحاسوب ظهورًا متكررًا، وأن تظهر أيضًا في تصميم الدارات الرقمية ونمذجة العمليات الاحتمالية.",
+   "id": "mcs-6-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفكرة المركزية",
+   "kicker_en": "The central idea",
+   "title": "ثابت محفوظ",
+   "title_en": "A preserved invariant",
+   "duration": 24,
+   "items": [
+    "خاصية تبقى صادقة في كل خطوة",
+    "مثل: ارتفاع الطائرة فوق ١٠٠٠ قدم",
+    "أو حرارة مفاعل دون عتبة الانصهار"
+   ],
+   "narration": "من أهم استعمالات الاستقراء في علوم الحاسوب إثبات أن خاصية مرغوبة تظل صادقة في كل خطوة من خطوات عملية ما. والخاصية التي تحفظ عبر سلسلة من الخطوات تسمى ثابتًا محفوظًا، ومن أمثلتها أن يبقى ارتفاع طائرة فوق ألف قدم، أو أن تبقى حرارة مفاعل دون عتبة الانصهار.",
+   "id": "mcs-6-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محتويات الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "من التعريف إلى الزواج",
+   "title_en": "From definitions to marriage",
+   "duration": 24,
+   "items": [
+    "الحالات والانتقالات",
+    "مبدأ الثبات وروبوت قطري",
+    "ومثال فيلم داي هارد",
+    "الصحة الجزئية والانتهاء",
+    "ومسألة الزواج المستقرّ"
+   ],
+   "narration": "يبدأ الفصل بتعريف آلة الحالة وانتقالاتها، ثم يصوغ مبدأ الثبات ويطبقه على مسألتين: روبوت يتحرك قطرًا على شبكة الأعداد الصحيحة، ومسألة الجرارين في فيلم Die Hard. وبعد ذلك ينتقل إلى الصحة الجزئية والانتهاء، ويختم بمسألة الزواج المستقر.",
+   "id": "mcs-6-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحالات والانتقالات",
+   "title_en": "States and Transitions",
+   "byline": "القسم ٦.١",
+   "url": "/book/mathematics-for-cs/ch06-state-machines/sec-states-and-transitions",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "لنبدأ من التعريف الأدنى: ما آلة الحالة؟",
+   "id": "mcs-6-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

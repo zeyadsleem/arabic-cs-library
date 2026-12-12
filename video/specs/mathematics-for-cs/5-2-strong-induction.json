@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-2-strong-induction",
+ "book": "mathematics-for-cs",
+ "title": "Strong Induction (الاستقراء القوي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.2 · الفصل 5",
+   "title": "الاستقراء القوي",
+   "title_en": "Strong Induction",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "النوعان يثبتان الشيء نفسه",
+    "لكن القوي يفيد حين لا تكفي n وحدها",
+    "بل تحتاج قيمًا أصغر"
+   ],
+   "narration": "هناك تنويع مفيد على الاستقراء يسمى الاستقراء القوي. والقوي والعادي يستعملان للشيء نفسه بالضبط: إثبات محمول لكل الأعداد الصحيحة غير السالبة. لكن القوي يفيد حين لا يتبع برهان صحة المحمول عند n زائد واحد من كونه صادقًا عند n وحده.",
+   "id": "mcs-5-2-strong-induction-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "افترض كل ما سبق",
+   "title_en": "Assume everything below",
+   "duration": 24,
+   "items": [
+    "P(0) صادقة",
+    "ولكل n: P(0) إلى P(n) معًا تستلزم P(n+1)",
+    "إذن P(m) صادقة لكل m"
+   ],
+   "narration": "مبدأ الاستقراء القوي: إذا كانت P عند صفر صادقة، وإذا كان لكل n أن P من صفر إلى n معًا تستلزم P عند n زائد واحد، فإن P صادقة لكل m. والتغيير الوحيد عن العادي أن القوي يسمح لك بافتراضات أكثر في الخطوة الاستقرائية.",
+   "id": "mcs-5-2-strong-induction-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "القالب",
+   "kicker_en": "The template",
+   "title": "نفس القالب",
+   "title_en": "The same template",
+   "duration": 22,
+   "items": [
+    "صرّح بأنه استقراء قوي",
+    "وافترض P(0) إلى P(n) كلها",
+    "والباقي كما في العادي"
+   ],
+   "narration": "قالب براهين الاستقراء القوي مطابق لقالب العادي، إلا في أمرين: أن تصرح بأن برهانك بالاستقراء القوي، وأن تفترض أن P من صفر إلى n كلها صادقة بدلًا من P عند n وحدها.",
+   "id": "mcs-5-2-strong-induction-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "افتراضات أكثر",
+   "title_en": "More to assume",
+   "duration": 16,
+   "items": [
+    "القوي ليس أقوى في النتائج",
+    "لكنه أريح في الخطوة",
+    "واستعمله حين تحتاج قيمًا أصغر من n"
+   ],
+   "narration": "خلاصة: الاستقراء القوي يعطيك افتراضات أكثر عند الخطوة، وهذا يسهل براهين كثيرة. وهو ليس أقوى في النتائج، لكنه أريح في الكتابة، كما سنرى في الأمثلة التالية.",
+   "id": "mcs-5-2-strong-induction-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-strong-induction.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

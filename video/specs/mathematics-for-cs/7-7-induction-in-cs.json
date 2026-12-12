@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-7-induction-in-cs",
+ "book": "mathematics-for-cs",
+ "title": "Induction in Computer Science (الاستقراء في علوم الحاسوب)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.7 · الفصل 7",
+   "title": "الاستقراء في علوم الحاسوب",
+   "title_en": "Induction in Computer Science",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "تقنية قوية واسعة التطبيق",
+    "ولذلك فصلان كاملان",
+    "العادي والقوي على كل ما له حجم"
+   ],
+   "narration": "الاستقراء تقنية برهان قوية واسعة التطبيق، ولهذا أفردنا لها فصلين كاملين. فالاستقراء القوي، وحالته الخاصة الاستقراء العادي، ينطبقان على أي نوع من الأشياء التي لها أحجام صحيحة غير سالبة، وهي أشياء كثيرة جدًا، منها كل العمليات الحسابية المتتابعة الخطوات.",
+   "id": "mcs-7-7-induction-in-cs-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "البنيوي",
+   "kicker_en": "Structural",
+   "title": "ما بعد الأعداد",
+   "title_en": "Beyond counting",
+   "duration": 22,
+   "items": [
+    "يتجاوز عدّ الأعداد",
+    "فيغطي أنواع البيانات العودية",
+    "والحساب العودي"
+   ],
+   "narration": "ثم يتجاوز الاستقراء البنيوي عد الأعداد، فيقدم نهجًا بسيطًا طبيعيًا لبرهان أمور عن أنواع البيانات العودية والحساب العودي. وهذا ما رأيناه في كل أمثلة هذا الفصل.",
+   "id": "mcs-7-7-induction-in-cs-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "أقوى نظريًّا",
+   "title_en": "Stronger in theory",
+   "duration": 22,
+   "items": [
+    "إسناد حجم ثم استقراء عادي ممكن",
+    "لكن براهينه أعقد غالبًا",
+    "والبنيوي أقوى في الأنواع اللانهائية"
+   ],
+   "narration": "وفي حالات كثيرة يمكن تعريف حجم صحيح غير سالب لعنصر معرف عوديًا، كطول سلسلة أو عدد الأشجار الجزئية في شجرة، وهذا يتيح البرهان بالاستقراء العادي. لكن إسناد الأحجام إلى بيانات معرفة عوديًا ينتج غالبًا براهين أعقد من الاستقراء البنيوي. وفي الواقع الاستقراء البنيوي أقوى نظريًا، لكنه لا يكون أقوى إلا في الاستدلال على أنواع البيانات اللانهائية، وهذه القوة الزائدة لا تهم في الممارسة.",
+   "id": "mcs-7-7-induction-in-cs-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اختر الأداة المناسبة",
+   "title_en": "Pick the right tool",
+   "duration": 16,
+   "items": [
+    "استقراء عادي لما له حجم",
+    "وبنيوي لأنواع البيانات العودية",
+    "وكلاهما استقراء في جوهره"
+   ],
+   "narration": "خلاصة: استخدم الاستقراء العادي لما له حجم صحيح غير سالب، والاستقراء البنيوي لأنواع البيانات العودية. وكلاهما في جوهره استقراء واحد، يختلف في الشكل الذي تكتب به برهانك.",
+   "id": "mcs-7-7-induction-in-cs-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-induction-in-computer-science.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

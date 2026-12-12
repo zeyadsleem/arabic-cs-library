@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-8"
 ---
 
+يبدأ المسار المتقدّم من هنا، في محرّر Visual Studio Code. وينتقل الجزء من الكائنات والطرق التي استعملتها سابقًا إلى **classes (الأصناف)** التي تعرّفها بنفسك: تعريف الصنف بالكلمة المفتاحية class، وإعطاؤه طرقًا، ثم قراءة أمثلة أكبر.
+
 **صفحات هذا القسم:**
 
 - [Objects and Methods (الكائنات والطرق)](/book/mooc/part-8/1-objects-and-methods)

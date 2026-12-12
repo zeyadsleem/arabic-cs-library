@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-1-5-challenging-example",
+ "book": "mathematics-for-cs",
+ "title": "A More Challenging Example (مثال أعقد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1.5 · الفصل 5",
+   "title": "مثال أعقد",
+   "title_en": "A More Challenging Example",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 24,
+   "items": [
+    "فناء مربّع ضلعه 2^n",
+    "وفي وسطه مربّع واحد لتمثال",
+    "والبلاط على شكل حرف L يغطي ثلاثة مربّعات"
+   ],
+   "narration": "أثناء بناء مركز ستاتا في معهد ماساتشوستس، وبينما كانت التكاليف تتجاوز الميزانية، طرحت أفكار جامحة لجمع التبرعات. منها بناء فناء مربع كبير مقسم إلى مربعات وحدة، ضلعه اثنان أس n، ويشغل أحد مربعاته الوسطى تمثال لمتبرع محتمل. والشرط ألا تستعمل في الرصف إلا بلاطات على شكل حرف L، تغطي ثلاثة مربعات وحدة.",
+   "id": "mcs-5-1-5-challenging-example-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المبرهنة",
+   "kicker_en": "The theorem",
+   "title": "هل يمكن الرصف؟",
+   "title_en": "Can it be tiled",
+   "duration": 22,
+   "items": [
+    "لكل n يوجد رصف",
+    "يكون فيه التمثال في مربّع مركزي",
+    "والبلاط كله على شكل L"
+   ],
+   "narration": "السؤال: هل يوجد لكل n رصف للفناء ببلاطات على شكل حرف L حول التمثال في المنتصف؟ المبرهنة تقول نعم. وسنحاول أن نبرهنها بالاستقراء، لكن المحاولة الأولى محكوم عليها بالفشل.",
+   "id": "mcs-5-1-5-challenging-example-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا تفشل المحاولة",
+   "kicker_en": "Why the first attempt fails",
+   "title": "الخطوة لا تكفي",
+   "title_en": "The step does not follow",
+   "duration": 24,
+   "items": [
+    "من رصف 2^n إلى رصف 2^(n+1)",
+    "الفناء الأكبر ينقسم إلى أربعة أرباع",
+    "والتمثال في ربع واحد فقط"
+   ],
+   "narration": "المحاولة الأولى تفشل لأن الخطوة الاستقرائية لا تتبع. فناء n زائد واحد ينقسم إلى أربعة أرباع، كل ربع فناء من المرتبة n. لكن التمثال في ربع واحد فقط، والثلاثة الأخرى لا تمثال فيها، فلا تنطبق عليها فرضية الاستقراء. والحل أن نقوّي الفرضية: رصف أي مربع ناقص مربع واحد.",
+   "id": "mcs-5-1-5-challenging-example-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قوِّ فرضيتك",
+   "title_en": "Strengthen the hypothesis",
+   "duration": 18,
+   "items": [
+    "إذا لم تنطبق الفرضية، عمّمها",
+    "الفرضية الأقوى قد تكون أسهل برهانًا",
+    "وهذا درس عام في الاستقراء"
+   ],
+   "narration": "الدرس العام: حين لا تنطبق فرضية الاستقراء على ما تحتاجه، قوّها. فالفرضية الأقوى قد تكون أسهل برهانًا، لأنها تعطيك أكثر مما تحتاج في كل ربع.",
+   "id": "mcs-5-1-5-challenging-example-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-a-more-challenging-example.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

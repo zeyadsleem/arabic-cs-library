@@ -1,0 +1,105 @@
+{
+ "id": "mathematics-for-cs/1-8-proof-by-contradiction",
+ "book": "mathematics-for-cs",
+ "title": "Proof by Contradiction (البرهان بالتناقض)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 1.8 · الفصل 1",
+   "title": "البرهان بالتناقض",
+   "title_en": "Proof by Contradiction",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 20,
+   "items": [
+    "افترض أن المقولة كاذبة",
+    "استنتج أمرًا كذبه معلوم",
+    "إذن المقولة صادقة"
+   ],
+   "narration": "في البرهان بالتناقض، أو البرهان غير المباشر، تبيّن أن المقولة لو كانت كاذبة لصحّ منها أمر كاذب. وبما أن الأمر الكاذب لا يمكن أن يصحّ بحكم التعريف، فلا بد أن تكون المقولة صادقة.",
+   "id": "mcs-1-8-proof-by-contradiction-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "أربع خطوات",
+   "title_en": "Four steps",
+   "duration": 22,
+   "items": [
+    "اكتب: نستخدم البرهان بالتناقض",
+    "افترض أن P كاذبة",
+    "استنتج تناقضًا منطقيًّا",
+    "ثم اكتب: إذن P صادقة"
+   ],
+   "narration": "والطريقة أربع خطوات: اكتب أنك تستخدم البرهان بالتناقض، ثم افترض أن المقولة كاذبة، ثم استنتج أمرًا كذبه معلوم، وأخيرًا اكتب أن هذا تناقض، إذن المقولة لا بد أن تكون صادقة.",
+   "id": "mcs-1-8-proof-by-contradiction-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المثال الأشهر",
+   "kicker_en": "The classic example",
+   "title": "جذر ٢ ليس جذريًّا",
+   "title_en": "The square root of 2 is irrational",
+   "duration": 26,
+   "items": [
+    "الجذري: نسبة بين عددين صحيحين",
+    "افترض أنه كسر في أبسط صورة",
+    "فيظهر عامل مشترك هو ٢: تناقض"
+   ],
+   "code": "sqrt(2) = n / d   (lowest terms)\n2 * d^2 = n^2\n=> n even, d even\n=> contradiction",
+   "code_caption": "مبرهنة ١.٨.١: جذر ٢ عدد غير جذري",
+   "narration": "والمثال الأشهر إثبات أن جذر اثنين عدد غير جذري. تذكّر أن العدد جذري إذا كان نسبة بين عددين صحيحين. افترض أن جذر اثنين يساوي كسرًا في أبسط صورة، وربّع الطرفين، فيصبح n مربعًا يساوي ضعف d مربع. ومنه n من مضاعفات اثنين، ومن ثم n مربع من مضاعفات أربعة، فيكون d من مضاعفات اثنين أيضًا. فالبسط والمقام يشتركان في العامل اثنين، وهذا يناقض كونهما في أبسط صورة.",
+   "id": "mcs-1-8-proof-by-contradiction-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "طريق صالح دائمًا",
+   "title_en": "Always valid, not always first",
+   "duration": 20,
+   "items": [
+    "غير مباشر: التناقض يُبطل الفرض",
+    "يُفضَّل المباشر متى أمكن",
+    "استخدمه حين يستعصي الطريق المباشر"
+   ],
+   "narration": "خلاصة: البرهان بالتناقض طريق صالح دائمًا، لكنه قد يكون ملتفًّا بعض الشيء، فيُفضّل البرهان المباشر متى أمكن. واستخدمه حين يستعصي الطريق المباشر، كما في حالة الجذور.",
+   "id": "mcs-1-8-proof-by-contradiction-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

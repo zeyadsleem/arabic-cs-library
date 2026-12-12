@@ -1,0 +1,207 @@
+{
+  "id": "learn-ocaml/working-environment-index",
+  "book": "learn-ocaml",
+  "title": "The Working Environment (بيئة العمل)",
+  "head_left": "The Working Environment (بيئة العمل)",
+  "head_right": "Learn Programming with OCaml · 1 (الفصل الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.6
+  },
+  "provenance": {
+    "page": "content/learn-ocaml/working-environment--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "title": "بيئة العمل",
+      "title_en": "The Working Environment",
+      "title_px": 118,
+      "byline": "تعلّم البرمجة بلغة OCaml · سيلفان كونشون وجان-كريستوف فيّاتْر",
+      "lede": "قبل أن نكتب أول برنامج، نثبّت الأدوات ونعرف ما يفعله كل واحد منها.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أدوات بعد التثبيت"
+        },
+        {
+          "value": "2",
+          "label": "مصرِّفان"
+        },
+        {
+          "value": "1",
+          "label": "مفسّر تفاعلي"
+        },
+        {
+          "value": "opam",
+          "label": "مدير الحزم"
+        }
+      ],
+      "id": "learn-ocaml-working-environment-p01",
+      "reveal_at": "auto",
+      "narration": "نبدأ الفصل الأول من كتاب تعلّم البرمجة بلغة OCaml. قبل أن نكتب سطرًا واحدًا، نبني بيئة العمل: نثبّت الأدوات، ونعرف ما يفعله كل واحد منها، ثم نترجم أول برنامج ونشغّله.",
+      "eyebrow": "الفصل الأول · بيئة العمل",
+      "eyebrow_en": "Chapter 1 · The working environment"
+    },
+    {
+      "template": "section",
+      "kicker": "بعد التثبيت",
+      "kicker_en": "After the install",
+      "title": "أربع أدوات بين يديك",
+      "title_en": "Four tools in your hands",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "المفسّر ocaml ينفّذ التعابير مباشرة",
+        "المصرِّف ocamlc ينتج كودًا محمولًا",
+        "المصرِّف ocamlopt ينتج كودًا أصليًا أسرع",
+        "مدير الحزم opam يثبّت المكتبات"
+      ],
+      "id": "learn-ocaml-working-environment-p02",
+      "reveal_at": "auto",
+      "narration": "بعد التثبيت تجد أربع أدوات. المفسّر ocaml ينفّذ التعابير مباشرة. والمصرِّف ocamlc ينتج كودًا محمولًا يعمل على أي بنية. والمصرِّف ocamlopt ينتج كودًا أصليًا أسرع. ومدير الحزم opam يثبّت المكتبات ويحدّثها."
+    },
+    {
+      "template": "section",
+      "kicker": "البرنامج الأول",
+      "kicker_en": "The first program",
+      "title": "سطر واحد يكفي",
+      "title_en": "One line is enough",
+      "title_px": 100,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الملف hello.ml يحمل البرنامج",
+        "السطر الواحد برنامج كامل",
+        "print_string تكتب نصًا على الشاشة"
+      ],
+      "code": "let () = print_string \"Hello world!\\n\"",
+      "code_caption": "hello.ml",
+      "id": "learn-ocaml-working-environment-p03",
+      "reveal_at": "auto",
+      "narration": "أول برنامج في الكتاب سطر واحد. هذا بحدّ ذاته برنامج كامل: الدالة print_string تكتب نصًا على الشاشة، والأقواس الفارغة تعني أن البرنامج لا ينتظر وسائط، ثم يبدأ التنفيذ."
+    },
+    {
+      "template": "section",
+      "kicker": "المصرِّف",
+      "kicker_en": "The compiler",
+      "title": "من ملف إلى ملف تنفيذي",
+      "title_en": "From source file to binary",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المصرِّف يقرأ الملف ويكتب ملفًا تنفيذيًا",
+        "الاسم الافتراضي للملف الناتج a.out",
+        "خيار التسمية يضع الاسم الذي تريد"
+      ],
+      "code": "> ocamlc hello.ml\n> ./a.out\nHello world!\n> ocamlc -o hello hello.ml",
+      "code_caption": "من الطرفية",
+      "id": "learn-ocaml-working-environment-p04",
+      "reveal_at": "auto",
+      "narration": "إذا حفظت البرنامج في ملف hello.ml، فترجمه من الطرفية بالأمر ocamlc hello.ml. ينتج المصرِّف ملفًا تنفيذيًا اسمه الافتراضي a.out، وتنفّذه بنقطة وشرطة مائلة. ولتسمية الملف الناتج اسمًا آخر، أضف الخيار المخصّص لذلك قبل اسم الملف."
+    },
+    {
+      "template": "section",
+      "kicker": "البيئة التفاعلية",
+      "kicker_en": "The interactive environment",
+      "title": "المفسّر يجيب فورًا",
+      "title_en": "The toplevel answers at once",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المفسّر يعرض مؤشرًا ينتظر تعبيرًا",
+        "كل تعبير ينتهي بفاصلتين منقوطتين",
+        "النتيجة والنوع يظهران معًا"
+      ],
+      "code": "> ocaml\nOCaml version 4.14.0\n# 1 + 4 * 2;;\n- : int = 9",
+      "code_caption": "تقييم تعبير في المفسّر",
+      "id": "learn-ocaml-working-environment-p05",
+      "reveal_at": "auto",
+      "narration": "وللتجربة السريعة استخدم المفسّر: اكتب ocaml في الطرفية، فيظهر مؤشر ينتظر تعبيرًا. اكتب التعبير منهيًا بفاصلتين منقوطتين، فيعرض المفسّر النتيجة والنوع معًا: واحد زائد أربعة في اثنين يعطي تسعة، من نوع int."
+    },
+    {
+      "template": "section",
+      "kicker": "بيئات البرمجة",
+      "kicker_en": "Programming environments",
+      "title": "حيث تكتب كل يوم",
+      "title_en": "Where you write every day",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "محرّرك المفضّل مع تلوين النحو",
+        "الأداة dune تؤتمت الترجمة",
+        "البديل make مع ملف تهيئة",
+        "بيئات عبر الإنترنت دون تثبيت"
+      ],
+      "code": "> opam install dune",
+      "code_caption": "تثبيت أداة الترجمة",
+      "id": "learn-ocaml-working-environment-p06",
+      "reveal_at": "auto",
+      "narration": "للخروج من المفسّر اكتب أمر الخروج، أو اضغط المفتاحين ctrl و D معًا. وللعمل اليومي هيّئ محرّرك لتلوين النحو وإبراز الأخطاء. والأداة dune تؤتمت الترجمة، ويأتي بديلها make مع ملف تهيئة. وهناك بيئات عبر الإنترنت تغنيك عن التثبيت."
+    },
+    {
+      "template": "section",
+      "kicker": "المكتبات",
+      "kicker_en": "The libraries",
+      "title": "كل شيء عبر مدير الحزم",
+      "title_en": "Everything through the package manager",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكتبات OCaml يثبّتها مدير الحزم",
+        "مكتبة الرسوميات graphics للفصل القادم",
+        "الأمر نفسه لكل مكتبة أخرى"
+      ],
+      "code": "> opam install graphics",
+      "code_caption": "مكتبة الفصل القادم",
+      "id": "learn-ocaml-working-environment-p07",
+      "reveal_at": "auto",
+      "narration": "مكتبات OCaml يثبّتها مدير الحزم. في الفصل القادم سنستخدم مكتبة الرسوميات graphics، وتثبيتها أمر واحد: opam install graphics. والأمر نفسه يعمل مع أي مكتبة أخرى."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "Chapter summary",
+      "title": "ما يبقى من هذا الفصل",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "أربع أدوات تعرف وظيفة كل واحدة",
+        "مصرِّف يترجم، ومفسّر ينفّذ",
+        "مدير حزم يجلب المكتبات"
+      ],
+      "id": "learn-ocaml-working-environment-p08",
+      "reveal_at": "auto",
+      "narration": "ما يبقى من هذا الفصل ثلاثة أشياء: أربع أدوات تعرف وظيفة كل واحدة، ومصرِّف يترجم ومفسّر ينفّذ، ومدير حزم يجلب المكتبات. بهذه الأدوات تصبح جاهزًا لكتابة برامج حقيقية."
+    },
+    {
+      "template": "closing",
+      "eyebrow": "الفصل القادم",
+      "eyebrow_en": "The next chapter",
+      "title": "الخطوات الأولى",
+      "byline": "Chapter 2: First Steps with OCaml (الفصل 2: الخطوات الأولى)",
+      "url": "https://ocaml.org/",
+      "note": "تعلّم البرمجة بلغة OCaml · سيلفان كونشون وجان-كريستوف فيّاتْر",
+      "id": "learn-ocaml-working-environment-p09",
+      "reveal_at": "auto",
+      "narration": "في الفصل القادم نبدأ الخطوات الأولى: التعابير، والقيم، والأنواع، وأولى الدوال. والكتاب متاح مجانًا على موقع OCaml."
+    }
+  ]
+}

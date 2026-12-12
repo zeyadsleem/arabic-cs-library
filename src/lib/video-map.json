@@ -1,0 +1,239 @@
+{
+  "videos": {
+    "/book/aosabook/v1-asterisk/index/": {
+      "label": "الفيديو الأول · أستريسك",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/aosabook--v1-asterisk--index.mp4",
+      "poster": "/media/aosabook/v1-asterisk--index-poster.jpg",
+      "captions": "/media/aosabook/v1-asterisk--index.ar.vtt",
+      "duration": "3:33",
+      "bytes": 5532275,
+      "added": "2026-12-12",
+      "sha256": "66418ce614fb59eb3d7fbececeb7ca2ff5f23f77eba8a66367d409c53b549341"
+    },
+    "/book/backend-first-principles/roadmap/index/": {
+      "label": "الفيديو الأول · خريطة هندسة الخلفية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--roadmap--index.mp4",
+      "poster": "/media/backend-first-principles/roadmap--index-poster.jpg",
+      "captions": "/media/backend-first-principles/roadmap--index.ar.vtt",
+      "duration": "3:31",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 7185742,
+      "sha256": "5f3191f39e8b372838bd653ec30bae2e16511d0ae4387fcb12c31a88f6cf138b",
+      "added": "2026-12-12"
+    },
+    "/book/better-auth/getting-started/index/": {
+      "label": "الفيديو الأول · مقدمة إلى Better Auth",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/better-auth--getting-started--index.mp4",
+      "poster": "/media/better-auth/getting-started--index-poster.jpg",
+      "captions": "/media/better-auth/getting-started--index.ar.vtt",
+      "duration": "2:58",
+      "bytes": 5847724,
+      "sha256": "47dcf15ad13d8e59f109fe7328950704888fcc6dd41b5db93044e1a9a13b1719",
+      "added": "2026-12-12"
+    },
+    "/book/database-foundations/model-data/index/": {
+      "label": "الفيديو الأول · البيانات والمعلومات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/database-foundations--model-data--index.mp4",
+      "poster": "/media/database-foundations/model-data--index-poster.jpg",
+      "captions": "/media/database-foundations/model-data--index.ar.vtt",
+      "duration": "3:57",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 8257585,
+      "sha256": "c54d36c7fc8a2a495525222f8ad794370f44aea7ec42949beb6ac94b5f882766",
+      "added": "2026-12-12"
+    },
+    "/book/devops-roadmap/foundations/introduction/": {
+      "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/devops-roadmap--foundations--introduction.mp4",
+      "poster": "/media/devops-roadmap/foundations--introduction-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--introduction.ar.vtt",
+      "duration": "4:20",
+      "bytes": 9712603,
+      "sha256": "db08b9aafb5809555e56204e1cee306967345e6ad5c7151a2797930ca98fa35a",
+      "added": "2026-12-12"
+    },
+    "/book/dive-into-systems/c0-introduction/index/": {
+      "label": "الفيديو الأول · ما هو نظام الحاسوب؟",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/dive-into-systems--c0-introduction--index.mp4",
+      "poster": "/media/dive-into-systems/c0-introduction--index-poster.jpg",
+      "captions": "/media/dive-into-systems/c0-introduction--index.ar.vtt",
+      "duration": "4:00",
+      "bytes": 5207715,
+      "sha256": "ec6fa638323a641ec8ae78199828d4deb4258970877b8d58d99dc274aef96e7e",
+      "added": "2026-12-12"
+    },
+    "/book/frontend-architecture/foundations/index/": {
+      "label": "الفيديو الأول · مقدمة الكورس",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/frontend-architecture--foundations--index.mp4",
+      "poster": "/media/frontend-architecture/foundations--index-poster.jpg",
+      "captions": "/media/frontend-architecture/foundations--index.ar.vtt",
+      "duration": "2:46",
+      "bytes": 4158527,
+      "added": "2026-12-12",
+      "sha256": "978f8ffeac74c9f0f50b2370563300edde01ffbebcdcef13589e8bebdfde3b77"
+    },
+    "/book/go-tasker/part1/index/": {
+      "label": "الفيديو الأول · نظرة عامة على المشروع",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tasker--part1--index.mp4",
+      "poster": "/media/go-tasker/part1--index-poster.jpg",
+      "captions": "/media/go-tasker/part1--index.ar.vtt",
+      "duration": "3:06",
+      "bytes": 4937572,
+      "added": "2026-12-12",
+      "sha256": "686b0816a6eb5a2aa1aa9fb8d944a9626848c5bc380784864644385ae785b7b4"
+    },
+    "/book/go-tour/welcome/index/": {
+      "label": "الفيديو الأول · مرحبًا، أيها العالم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--welcome--index.mp4",
+      "poster": "/media/go-tour/welcome--index-poster.jpg",
+      "captions": "/media/go-tour/welcome--index.ar.vtt",
+      "duration": "2:59",
+      "bytes": 4245298,
+      "added": "2026-12-12"
+    },
+    "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {
+      "label": "الفيديو الأول · الخوارزميات في كل مكان",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hello-algo--algorithms-are-everywhere.mp4",
+      "poster": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere-poster.jpg",
+      "captions": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere.ar.vtt",
+      "duration": "3:24",
+      "bytes": 5108923,
+      "added": "2026-12-12",
+      "sha256": "bf011daafc970968f9f9ae345b3b8aba41d0fff38ba4a2ee531807847c2adca7"
+    },
+    "/book/hono/getting-started/basic/": {
+      "label": "الفيديو الأول · أول تطبيق بـ Hono",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--getting-started--basic.mp4",
+      "poster": "/media/hono/getting-started--basic-poster.jpg",
+      "captions": "/media/hono/getting-started--basic.ar.vtt",
+      "duration": "4:32",
+      "bytes": 9360311,
+      "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
+      "added": "2026-12-12"
+    },
+    "/book/kinney/ai-development/plan-implement-verify/": {
+      "label": "الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--ai-development--plan-implement-verify.mp4",
+      "poster": "/media/kinney/ai-development--plan-implement-verify-poster.jpg",
+      "captions": "/media/kinney/ai-development--plan-implement-verify.ar.vtt",
+      "duration": "2:53",
+      "bytes": 5997231,
+      "sha256": "c5636e643e9e97ef95d61ccb6dcc9409be548235c14514f586d55670f0585de2",
+      "added": "2026-12-12"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/": {
+      "label": "الفيديو الأول · المقولات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-propositions.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3326014,
+      "sha256": "e16f2f294aa82860c38b6e95925f2c729e92f744b83583e91be51a999e0d1f07",
+      "added": "2026-12-12"
+    },
+    "/book/missing-semester/course-shell/index/": {
+      "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--course-shell--index.mp4",
+      "poster": "/media/missing-semester/course-shell--index-poster.jpg",
+      "captions": "/media/missing-semester/course-shell--index.ar.vtt",
+      "duration": "4:04",
+      "bytes": 8782497,
+      "sha256": "92db33f2f15dbe968e6304a5ff21761c12a8354b0971e5504f76ffa391436462",
+      "added": "2026-12-12"
+    },
+    "/book/mit-6100l/lecture-01/index/": {
+      "label": "الفيديو الأول · مقدمة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-01--index.mp4",
+      "poster": "/media/mit-6100l/lecture-01--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-01--index.ar.vtt",
+      "duration": "4:08",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 7986728,
+      "sha256": "39f62dc03030feed2d8be682126f74096e6ac1828d9e2f8ba549aac7b0d8409e",
+      "added": "2026-12-12"
+    },
+    "/book/mooc/part-1/1-getting-started/": {
+      "label": "الفيديو الأول · البدء",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-1--1-getting-started.mp4",
+      "poster": "/media/mooc/part-1--1-getting-started-poster.jpg",
+      "captions": "/media/mooc/part-1--1-getting-started.ar.vtt",
+      "duration": "2:31",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 5185270,
+      "sha256": "ff11533782672834c1ee3d8703c0feb0e3c4115d67aac37a8d76b4375c7ccc47",
+      "added": "2026-12-12"
+    },
+    "/book/nand2tetris-1/project01/index/": {
+      "label": "الفيديو الأول · المشروع الأول: المنطق البولياني",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/nand2tetris-1--project01--index.mp4",
+      "poster": "/media/nand2tetris-1/project01--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project01--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3118793,
+      "sha256": "be3ccb8db8337961942fea30466db2dca1bb5c2c2dd22efc1fbd4b4a5154871a",
+      "added": "2026-12-12"
+    },
+    "/book/ostep/cpu-intro/index/": {
+      "label": "الفيديو الأول · التجريد: العملية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/ostep--cpu-intro--index.mp4",
+      "poster": "/media/ostep/cpu-intro--index-poster.jpg",
+      "captions": "/media/ostep/cpu-intro--index.ar.vtt",
+      "duration": "6:14",
+      "bytes": 7786338,
+      "sha256": "5128186f66b51cc12e172ac0973785345cb23f4aeed134a7dcf283237aa8904a",
+      "added": "2026-12-12"
+    },
+    "/book/patterns-dev/vanilla/bundle-splitting/": {
+      "label": "الفيديو الأول · تقسيم الحزمة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
+      "poster": "/media/patterns-dev/vanilla--bundle-splitting-poster.jpg",
+      "captions": "/media/patterns-dev/vanilla--bundle-splitting.ar.vtt",
+      "duration": "3:13",
+      "bytes": 4765622,
+      "added": "2026-12-12",
+      "sha256": "b96170e7ab4de4e04e23186e594abd0b5f68e65fddfae201c0ae594886392be6"
+    },
+    "/book/pgexercises/basic/index/": {
+      "label": "الفيديو الأول · استعلامات SQL بسيطة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--basic--index.mp4",
+      "poster": "/media/pgexercises/basic--index-poster.jpg",
+      "captions": "/media/pgexercises/basic--index.ar.vtt",
+      "duration": "4:10",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 8831224,
+      "sha256": "50dc5b4252168c0bf957514685efe4d586fe4c55164f76017509e34fd1190653",
+      "added": "2026-12-12"
+    },
+    "/book/select-star-sql/beazley/index/": {
+      "label": "الفيديو الأول · قضية بيزلي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/select-star-sql--beazley--index.mp4",
+      "poster": "/media/select-star-sql/beazley--index-poster.jpg",
+      "captions": "/media/select-star-sql/beazley--index.ar.vtt",
+      "duration": "3:26",
+      "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 7296692,
+      "sha256": "5f250b5d4f3ebcbc81aecc250dd511cd7af31034283c4022675785b6c537b5cc",
+      "added": "2026-12-12"
+    },
+    "/book/sicp/c1-building-abstractions-with-procedures/index/": {
+      "label": "الفيديو الأول · عناصر البرمجة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/sicp--c1-building-abstractions-with-procedures--index.mp4",
+      "poster": "/media/sicp/c1-building-abstractions-with-procedures--index-poster.jpg",
+      "captions": "/media/sicp/c1-building-abstractions-with-procedures--index.ar.vtt",
+      "duration": "5:05",
+      "bytes": 9835860,
+      "sha256": "3deaddcdaf2662bb29ab6a8eb03123b7a46c21c28e5ab3d20afe37fb8499f3e0",
+      "added": "2026-12-12"
+    },
+    "/book/use-the-index-luke/sql-anatomy/index/": {
+      "label": "الفيديو الأول · تشريح فهرس SQL",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-anatomy--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy--index.ar.vtt",
+      "duration": "3:25",
+      "bytes": 5176587,
+      "added": "2026-12-12",
+      "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
+    }
+  }
+}

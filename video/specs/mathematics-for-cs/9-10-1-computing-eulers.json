@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-10-1-computing-eulers",
+ "book": "mathematics-for-cs",
+ "title": "Computing Euler's Function (حساب دالة أويلر)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.10.1 · الفصل 9",
+   "title": "حساب الدالة",
+   "title_en": "Computing phi",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "RSA يعمل بالقياس حاصل ضرب أوّليين",
+    "فنحتاج φ(pq)",
+    "لعددين أوّليين مختلفين"
+   ],
+   "narration": "يعمل RSA بالحساب بالقياس حاصل ضرب عددين أوليين كبيرين، فنبدأ بشرح أولي لكيفية حساب دالة أويلر عند حاصل الضرب، من أجل عددين أوليين مختلفين.",
+   "id": "mcs-9-10-1-computing-eulers-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الحساب",
+   "kicker_en": "The count",
+   "title": "اطرح المضاعفات",
+   "title_en": "Subtract the multiples",
+   "duration": 24,
+   "items": [
+    "غير الأوّلي نسبيًّا هو من مضاعفات p أو q",
+    "هناك q من مضاعفات p، وp من مضاعفات q",
+    "وصفر وحده مشترك"
+   ],
+   "narration": "بما أن p وq أوليان، فلا بد أن يكون أي عدد غير أولي نسبيًا لحاصل ضربهما من مضاعفات p أو من مضاعفات q. فمن بين الأعداد الواقعة في المدى، وعددها حاصل الضرب، هناك q من مضاعفات p بالضبط، وp من مضاعفات q. وبما أنهما أوليان نسبيًا فالعدد الوحيد المشترك هو صفر. إذن عدد غير الأوّلية نسبيًا هو p زائد q ناقص واحد.",
+   "id": "mcs-9-10-1-computing-eulers-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "(p-1)(q-1)",
+   "title_en": "The formula",
+   "duration": 22,
+   "items": [
+    "φ(pq) = (p-1)(q-1)",
+    "وهذه الصيغة هي ما يستعمله RSA",
+    "ومن لا يعرف p وq لا يستطيع حسابها"
+   ],
+   "narration": "ومنه نحصل على الصيغة: دالة أويلر عند حاصل الضرب تساوي p ناقص واحد في q ناقص واحد. وهذه الصيغة هي ما يستعمله RSA، وهي آمنة لأن من لا يعرف العددين الأوليين لا يستطيع حسابها، حتى لو عرف حاصل ضربهما.",
+   "id": "mcs-9-10-1-computing-eulers-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "صيغة صغيرة تحمل سرًّا",
+   "title_en": "A small formula, a big secret",
+   "duration": 16,
+   "items": [
+    "φ(pq) = (p-1)(q-1)",
+    "سهلة لمن يعرف العوامل",
+    "ومستحيلة عمليًّا لمن لا يعرفها"
+   ],
+   "narration": "خلاصة: الصيغة سهلة لمن يعرف العاملين الأوليين، ومستحيلة عمليًا لمن لا يعرفهما. وهذا الفرق هو بالضبط أمن RSA.",
+   "id": "mcs-9-10-1-computing-eulers-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-computing-eulers-function.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

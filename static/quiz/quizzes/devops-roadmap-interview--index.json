@@ -1,0 +1,23 @@
+{
+  "id": "devops-roadmap/interview/index",
+  "title": "Interview Preparation (التحضير للمقابلات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "scenario",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي نوع من الأسئلة يبدأ المتدرّب بعد الأسئلة الشائعة؟",
+      "options": [
+        "أسئلة قائمة على السيناريو",
+        "أسئلة عن ميزانية السحابة",
+        "أسئلة عن تاريخ أدوات DevOps",
+        "أسئلة تحليل التعقيد الزمني"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة: «وهي التي تبدأ منها بعد أن تنتهي من الأسئلة الشائعة»"
+    }
+  ]
+}

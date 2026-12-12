@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-6-7-avl-insertions",
+ "book": "mathematics-for-cs",
+ "title": "Insertions into AVL Trees (الإدراج في أشجار AVL)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6.7 · الفصل 7",
+   "title": "الإدراج في AVL",
+   "title_en": "Insertion into AVL",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "إدراج قيمة في شجرة AVL",
+    "يُعرَّف عوديًّا كالبحث",
+    "وإن كانت موجودة فلا شيء يُفعل"
+   ],
+   "narration": "يمكن تعريف إجراء إدراج قيمة في شجرة AVL عوديًا على تعريف الشجرة، على نحو يوازي إجراء البحث. فإذا كانت القيمة موجودة أصلًا كشف البحث ذلك، ولم يكن على الإدراج أن يفعل شيئًا.",
+   "id": "mcs-7-6-7-avl-insertions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الخطوة",
+   "kicker_en": "The step",
+   "title": "انزل ثم أعد التركيب",
+   "title_en": "Descend, then rebuild",
+   "duration": 24,
+   "items": [
+    "أدرج في الفرع المناسب",
+    "ثم أعد بناء العقدة",
+    "وعمق الناتج يزيد واحدًا على الأكثر"
+   ],
+   "narration": "وإذا لم تكن القيمة موجودة وجب إدراجها عوديًّا في أحد الفرعين بحسب مقارنتها بالعقدة. وتكون نتيجة الإدراج في الفرع شجرة AVL جديدة تحمل العلامات نفسها مضافًا إليها القيمة، وعمقها أكبر من عمق الفرع بواحد على الأكثر.",
+   "id": "mcs-7-6-7-avl-insertions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "إعادة التوازن",
+   "kicker_en": "Restoring balance",
+   "title": "دورات",
+   "title_en": "Rotations",
+   "duration": 22,
+   "items": [
+    "قد يصير الفرق بين العمقين اثنين",
+    "فنعيد التوازن بدورة",
+    "فيعود الشرط ويبقى البحث لوغاريتميًّا"
+   ],
+   "narration": "وقد يصير الفرق بين عمقي الفرعين اثنين بعد الإدراج، فيعيد الإجراء التوازن بدورة واحدة أو دورتين، فيعود شرط AVL ويبقى البحث لوغاريتميًّا. وهذا هو الثمن الحقيقي للإدراج: عمل محدود عند العقد القليلة التي اختل توازنها.",
+   "id": "mcs-7-6-7-avl-insertions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "إدراج محدود الكلفة",
+   "title_en": "Cheap insertion",
+   "duration": 16,
+   "items": [
+    "إدراج عودي كالبحث",
+    "ودورات لإعادة التوازن",
+    "فالكلفة لوغاريتمية أيضًا"
+   ],
+   "narration": "خلاصة: الإدراج عودي كالبحث، والدورات تعيد التوازن، فتبقى الكلفة لوغاريتمية. وبهذا تكتمل صورة أشجار AVL: بحث وإدراج كلاهما لوغاريتمي.",
+   "id": "mcs-7-6-7-avl-insertions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

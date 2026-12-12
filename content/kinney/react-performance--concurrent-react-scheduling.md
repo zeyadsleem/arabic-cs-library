@@ -231,7 +231,7 @@ function TodoItem({ todo, onToggle }: { todo: Todo; onToggle: (id: string) => vo
 }
 ```
 
-## Third-party libraries (التعامل مع المكتبات الخارجية)
+## Third-party libraries (التعامل مع مكتبات الطرف الثالث)
 
 ليست كل المكتبات مهيّأة للتزامن. فبعضها ينفّذ عمليات تزامنية لا يمكن مقاطعتها:
 

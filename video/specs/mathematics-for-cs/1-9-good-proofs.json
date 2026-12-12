@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/1-9-good-proofs",
+ "book": "mathematics-for-cs",
+ "title": "Good Proofs in Practice (البرهان الجيّد في الممارسة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 1.9 · الفصل 1",
+   "title": "البرهان الجيّد",
+   "title_en": "Good Proofs in Practice",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 22,
+   "items": [
+    "الصحة وحدها لا تكفي",
+    "الوضوح شرط ثانٍ",
+    "والمفهوم هدف متحرّك"
+   ],
+   "narration": "أحد أغراض البرهان إثبات صدق ادعاء بيقين مطلق، والبراهين الطويلة التي تُفحص آليًا تحقق ذلك. لكن البراهين المفهومة للإنسان هي وحدها التي تساعد أحدًا على فهم الموضوع. والنتائج المهمة لا تُفهم تمامًا حتى تُفهم براهينها.",
+   "id": "mcs-1-9-good-proofs-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "قواعد الكتابة",
+   "kicker_en": "Writing rules",
+   "title": "أعلن خطتك",
+   "title_en": "Announce your plan",
+   "duration": 24,
+   "items": [
+    "«نستخدم التحليل إلى حالات»",
+    "تدفّق خطّي، لا فسيفساء",
+    "البرهان مقال، لا حساب"
+   ],
+   "narration": "البرهان الجيد لا يكفي أن يكون صحيحًا منطقيًا، بل يجب أن يكون واضحًا، والصحة والوضوح يسيران معًا في الغالب. فابدأ بإعلان خطتك، وحافظ على تدفق خطي، وتذكّر أن البرهان مقال لا حساب: استخدم جملًا كاملة، وتجنّب الرمزية المفرطة.",
+   "id": "mcs-1-9-good-proofs-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "أخطاء شائعة",
+   "kicker_en": "Common traps",
+   "title": "احذر «الواضح»",
+   "title_en": "Beware of obvious",
+   "duration": 24,
+   "items": [
+    "لا تُرهب القارئ بـ«بجلاء»",
+    "عرّف ترميزك قبل أن تستخدمه",
+    "واختم: اربط النتيجة بنفسك"
+   ],
+   "narration": "ومن الأخطاء الشائعة أن تستخدم عبارات مثل «بجلاء» أو «من الواضح» لتحمل القارئ على قبول أمر يصعب عليك إثباته. وما هو واضح لك ليس بالضرورة واضحًا له. وقدّم ترميزك بعناية، ونظّم البراهين الطويلة، واختم بربط النتيجة بنفسك بدل أن تترك القارئ ليستنتجها.",
+   "id": "mcs-1-9-good-proofs-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "من البرهان إلى النظام",
+   "title_en": "From proof to system",
+   "duration": 24,
+   "items": [
+    "حجج ملوّحة باليد تُسقط أنظمة",
+    "Therac 25: جرعات قاتلة بسبب حالة تسابق",
+    "وفي ٢٠٠٤ أمر خاطئ أوقف أسطول شركتين"
+   ],
+   "narration": "والتشابه بين البرهان الجيد والبرنامج الجيد يتجاوز البنية. فالتفكير الصارم ضروري في تصميم الأنظمة الحرجة: جهاز Therac 25 كان يقدّم علاجًا إشعاعيًا، لكنه كان يقتل مرضى أحيانًا بجرعات هائلة بسبب حالة تسابق في البرمجية. وفي أغسطس ألفين وأربعة، أمر خاطئ واحد إلى نظام حاسوبي تستخدمه يونايتد وأمريكان أوقف أسطول الشركتين بالكامل.",
+   "id": "mcs-1-9-good-proofs-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "يُفهم قبل أن يُقبل",
+   "title_en": "Understood before accepted",
+   "duration": 18,
+   "items": [
+    "أعلن الخطة وحافظ على التدفّق",
+    "الكلمات قبل الرموز",
+    "راجع، بسّط، واختم"
+   ],
+   "narration": "خلاصة: البرهان الجيد يُفهم قبل أن يُقبل. أعلن خطتك، وحافظ على التدفق، وقدّم الكلمات على الرموز، ثم راجع وبسّط واختم.",
+   "id": "mcs-1-9-good-proofs-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

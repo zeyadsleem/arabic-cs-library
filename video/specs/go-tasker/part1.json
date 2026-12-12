@@ -1,0 +1,160 @@
+{
+ "id": "go-tasker/part1--index",
+ "book": "go-tasker",
+ "title": "Project overview (نظرة عامة على المشروع)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Project overview (الجزء الأول · نظرة عامة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "id": "go-tasker-part1-index-p01",
+   "template": "title",
+   "eyebrow": "Production Ready Task Management Backend in Go",
+   "eyebrow_en": "",
+   "title": "نظرة عامة على المشروع",
+   "title_en": "Project overview",
+   "title_px": 112,
+   "byline": "الجزء الأول · الدرس التمهيدي",
+   "lede": "نبني خدمة خلفية كاملة لإدارة المهام بلغة Go، فوق مشروع أساسي جاهز للإنتاج: مهام وتصنيفات وتعليقات ومرفقات، وإحصاءات وبريد ومهام مجدولة.",
+   "stats": [
+    {
+     "value": "50",
+     "label": "درسًا في الدورة"
+    },
+    {
+     "value": "4",
+     "label": "أجزاء"
+    },
+    {
+     "value": "11",
+     "label": "درسًا في الجزء الأول"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذه الدورة نبني خدمة خلفية كاملة لإدارة المهام بلغة Go. والهدف ليس تطبيق مهام آخر، بل مشروع صغير الحجم يمرّ بما تمرّ به خدمة حقيقية: قاعدة بيانات وترحيلات، ونماذج وتحقق، وطبقات مستودع وخدمة ومعالجات، ثم ملفات وبريد ومهام مجدولة، وأخيرًا النشر والاختبارات."
+  },
+  {
+   "id": "go-tasker-part1-index-p02",
+   "template": "section",
+   "kicker": "ماذا نبني",
+   "kicker_en": "What we build",
+   "title": "خدمة واحدة، كل ما تحتاجه",
+   "title_en": "One service, end to end",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "مستخدمون لهم مهام وتصنيفات وتعليقات ومرفقات",
+    "إحصاءات وبريد معاملاتي ومهام مجدولة في الخلفية",
+    "بناء فوق مشروع أساسي جاهز، لا من صفحة بيضاء"
+   ],
+   "reveal_at": "auto",
+   "narration": "ماذا نبني تحديدًا؟ مستخدمون لهم مهام وتصنيفات وتعليقات ومرفقات، ولوحة إحصاءات، وبريد معاملاتي، ومهام مجدولة تُذكّر أصحابها وتلاحق المتأخرات. والمهم أنّ البناء لا يبدأ من صفحة بيضاء: بل فوق مشروع أساسي جاهز فيه خادم Go وواجهة React في مستودع واحد."
+  },
+  {
+   "id": "go-tasker-part1-index-p03",
+   "template": "section",
+   "kicker": "اختيار مقصود",
+   "kicker_en": "A deliberate choice",
+   "title": "منطق بسيط، وبنية غنية",
+   "title_en": "Light domain, rich structure",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مجال معقّد يصرف الانتباه عن بنية المشروع",
+    "تطبيق المهام مفهوم من أول نظرة",
+    "فيذهب الجهد إلى ترابط الوحدات وطبقاتها"
+   ],
+   "reveal_at": "auto",
+   "narration": "ولماذا تطبيق مهام؟ لأنّ المجال المعقّد، كالفوترة أو التأمين، يصرف الانتباه إلى منطق العمل. أمّا تطبيق المهام فمفهوم من أوّل نظرة، فيذهب كلّ الجهد إلى ما يهمّ: كيف تترابط الوحدات، ولماذا وُضعت الطبقات على هذه الصورة، وكيف يمرّ الطلب من المسار إلى المعالج إلى الخدمة إلى المستودع ثمّ إلى قاعدة البيانات."
+  },
+  {
+   "id": "go-tasker-part1-index-p04",
+   "template": "section",
+   "kicker": "ما الذي يجعله مشروع إنتاج؟",
+   "kicker_en": "What makes it production",
+   "title": "طبقات مركّبة صراحة",
+   "title_en": "Middleware, declared not scattered",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "حدّ لعدد الطلبات وسياق يمرّ مع الطلب",
+    "تتبّع موزّع ومعالجة أخطاء موحّدة"
+   ],
+   "code": "type Middlewares struct {\n    Global          *GlobalMiddlewares\n    Auth            *AuthMiddleware\n    ContextEnhancer *ContextEnhancer\n    Tracing         *TracingMiddleware\n    RateLimit       *RateLimitMiddleware\n}",
+   "code_caption": "من مستودع الدورة: رأس طبقات الخادم",
+   "reveal_at": "auto",
+   "narration": "وهنا الفرق الحقيقي: الطبقات ليست خيارات مبثوثة في الملفات، بل مبنية صراحةً عند إنشاء الموجّه. حدّ لعدد الطلبات، وسياق يمرّ مع الطلب، وتتبّع موزّع، ومعالجة أخطاء موحّدة. وإلى جانبها تخزين كائنات متوافق مع S3، وبريد معاملاتي، ومهام مجدولة، وواجهة موثّقة بعقد OpenAPI تُجرَّب من المتصفّح."
+  },
+  {
+   "id": "go-tasker-part1-index-p05",
+   "template": "section",
+   "kicker": "خريطة الدورة",
+   "kicker_en": "The map of the course",
+   "title": "أربعة أجزاء",
+   "title_en": "Four parts",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الجزء الأول: المخطط والترحيلات والنماذج وكائنات النقل",
+    "الجزء الثاني: المستودع والخدمة والمعالجات وعقد الواجهة",
+    "الجزء الثالث: الملفات والبريد والمهام المجدولة",
+    "الجزء الرابع: اختبارات التكامل والنشر والتحقّق منه"
+   ],
+   "reveal_at": "auto",
+   "narration": "والدورة أربعة أجزاء. الأوّل، وهو هذا، يبدأ من المخطط والترحيلات ثمّ النماذج وكائنات النقل والتحقّق. والثاني يبني المستودع والخدمة والمعالجات وعقد الواجهة. والثالث يضيف رفع الملفات والبريد والمهام المجدولة. والرابع يختم باختبارات التكامل والنشر والتحقّق من الخدمة بعده."
+  },
+  {
+   "id": "go-tasker-part1-index-p06",
+   "template": "takeaway",
+   "eyebrow": "الخيط الذي يربط الأجزاء",
+   "eyebrow_en": "The thread through the parts",
+   "title": "مسار الطلب",
+   "title_en": "The path of a request",
+   "title_px": 96,
+   "item_px": 40,
+   "item_pad": 22,
+   "items": [
+    "المسار يستقبل الطلب",
+    "المعالج يتحقّق منه",
+    "الخدمة تحمل منطق العمل",
+    "المستودع يتحدّث مع قاعدة البيانات"
+   ],
+   "reveal_at": "auto",
+   "narration": "واحفظ هذا الخيط: الطلب يدخل من المسار، ويتحقّق منه المعالج، ثمّ يطبّق منطق العمل في الخدمة، ثمّ يصل إلى قاعدة البيانات عبر المستودع. وكلّ جزء من الدورة يضيف طبقة إلى هذا المسار نفسه، فترى المشروع كله مرّة واحدة."
+  },
+  {
+   "id": "go-tasker-part1-index-p07",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نسخ المشروع الأساسي",
+   "title_en": "Cloning the boilerplate",
+   "title_px": 96,
+   "byline": "الجزء الأول · الدرس الثاني",
+   "url": "/book/go-tasker/part1/cloning-the-boilerplate",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب",
+   "reveal_at": "auto",
+   "narration": "في الدرس القادم نبدأ العمل: ننسخ المشروع الأساسي ونهيّئه، ثمّ نعيد تسميته ونضبط متغيّرات البيئة. وعندها يصبح لدينا ما نبني عليه بقيّة الدورة."
+  }
+ ],
+ "provenance": {
+  "page": "content-src/go-tasker/part1--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ }
+}

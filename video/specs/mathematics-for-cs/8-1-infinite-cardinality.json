@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-1-infinite-cardinality",
+ "book": "mathematics-for-cs",
+ "title": "Infinite Cardinality (العددية غير المنتهية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.1 · الفصل 8",
+   "title": "العددية غير المنتهية",
+   "title_en": "Infinite Cardinality",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "كانتور يدرس تقارب متسلسلات فورييه",
+    "فوجد نقاط عدم تقارب لا نهائية",
+    "واحتاج طريقة لمقارنة الأحجام"
+   ],
+   "narration": "في أواخر القرن التاسع عشر كان عالم الرياضيات جورج كانتور يدرس تقارب متسلسلات فورييه، فعثر على متسلسلات أراد أن يقول إنها تتقارب في معظم الأحيان، مع أن نقاط عدم تقاربها عدد غير منته. ولذلك احتاج إلى طريقة لمقارنة حجم المجموعات غير المنتهية.",
+   "id": "mcs-8-1-infinite-cardinality-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعميم",
+   "kicker_en": "The generalisation",
+   "title": "التقابل هو المساواة",
+   "title_en": "A bijection is equality",
+   "duration": 24,
+   "items": [
+    "مجموعتان متساويتا الحجم: يوجد تقابل بينهما",
+    "و A بحجم B إذا وُجدت دالة غامرة",
+    "و A أصغر تمامًا إذا لم تكن بحجم B"
+   ],
+   "narration": "فاهتدى إلى تعميم مبرهنة قواعد التطبيق على المجموعات غير المنتهية: اعتبر مجموعتين غير منتهيتين متساويتي الحجم إذا وجد تقابل بينهما. وعلى المنوال نفسه، تعتبر A بحجم B إذا وجدت دالة غامرة من A إلى B، وتكون A أصغر تمامًا من B عندما لا تكون بحجم B.",
+   "id": "mcs-8-1-infinite-cardinality-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "حدسنا يخوننا",
+   "title_en": "Intuition breaks",
+   "duration": 22,
+   "items": [
+    "إضافة عنصر لمجموعة غير منتهية",
+    "لا تغيّر حجمها",
+    "بخلاف المجموعات المنتهية"
+   ],
+   "narration": "هذا التعريف يخالف الحدس المتعلق بالمجموعات المنتهية: فإضافة عنصر جديد إلى مجموعة غير منتهية لا تكبر حجمها. وهذا ليس خطأً في التعريف، بل هو ما يجعل نظرية المجموعات غير المنتهية مختلفة عن الحساب اليومي.",
+   "id": "mcs-8-1-infinite-cardinality-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قارن بالتقابل",
+   "title_en": "Compare by bijection",
+   "duration": 16,
+   "items": [
+    "الحجم صار علاقة بين مجموعتين",
+    "لا عددًا نعدّه",
+    "وهذا هو أصل كل ما يأتي"
+   ],
+   "narration": "خلاصة: الحجم في المجموعات غير المنتهية علاقة بين مجموعتين، لا عددًا نعدّه. وهذا التعريف هو أصل كل النتائج المذهلة في هذا الفصل.",
+   "id": "mcs-8-1-infinite-cardinality-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-infinite-cardinality.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

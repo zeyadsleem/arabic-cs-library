@@ -1,0 +1,224 @@
+{
+ "id": "aosabook/v1-asterisk",
+ "book": "aosabook",
+ "title": "Asterisk (خادم هاتفي مفتوح المصدر)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+   "title": "Asterisk",
+   "title_px": 112,
+   "byline": "راسل براينت · المجلد الأول، الفصل الأول",
+   "lede": "مكالمات الإنترنت ومكالمات الشبكة التقليدية تدخل نظامًا واحدًا وتخرج منه، والوسائط تعبره لا تمرّ حوله.",
+   "stats": [
+    {
+     "value": "1999",
+     "label": "بداية المشروع"
+    },
+    {
+     "value": "GPLv2",
+     "label": "الرخصة"
+    },
+    {
+     "value": "PBX",
+     "label": "نوع التطبيق"
+    }
+   ],
+   "duration": 20,
+   "id": "aosabook-v1-asterisk-p01",
+   "reveal_at": "auto",
+   "narration": "أستريكس نظام مفتوح المصدر لتطبيقات الهاتف، بدأه مارك سبنسر عام ألف وتسعمئة وتسعة وتسعين. يستقبل مكالمات الإنترنت ومكالمات الشبكة التقليدية ويُخرجها، وهذه القدرة نفسها نقطة قوته."
+  },
+  {
+   "template": "section",
+   "kicker": "المفاهيم المعمارية · القناة",
+   "kicker_en": "Architectural concepts · Channels",
+   "title": "القناة",
+   "title_en": "Channels",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "اتصال بين النظام ونقطة طرفية واحدة",
+    "في الشيفرة: كائن من البنية ast_channel",
+    "مكالمة بين هاتفين: قناتان لا واحدة"
+   ],
+   "duration": 22,
+   "id": "aosabook-v1-asterisk-p02",
+   "reveal_at": "auto",
+   "narration": "نبدأ من الوحدة الأولى: القناة. القناة اتصال بين النظام ونقطة طرفية واحدة، ويمثّلها كائن من البنية ast_channel. مكالمة إلى البريد الصوتي قناة، ومكالمة بين هاتفين قناتان."
+  },
+  {
+   "template": "section",
+   "kicker": "المفاهيم المعمارية · الجسر",
+   "kicker_en": "Architectural concepts · Bridging",
+   "title": "الجسر",
+   "title_en": "Bridging channels",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "الجسر العام يعمل مع أي تقنية، وأقل كفاءة",
+    "الجسر الأصلي طريقة خاصة بالتقنية نفسها",
+    "القرار بينهما: مقارنة مؤشر دالة بلغة C"
+   ],
+   "duration": 24,
+   "id": "aosabook-v1-asterisk-p03",
+   "reveal_at": "auto",
+   "narration": "ربط القناتين يسمّى الجسر. الجسر العام يمرّر كل شيء عبر طبقات التجريد، فيعمل مع أي تقنية، لكنه أقل كفاءة. والجسر الأصلي طريقة خاصة بتقنية واحدة تقصّر الطريق. والقرار بينهما مقارنة مؤشر دالة."
+  },
+  {
+   "template": "section",
+   "kicker": "المفاهيم المعمارية · الإطارات",
+   "kicker_en": "Architectural concepts · Frames",
+   "title": "الإطارات",
+   "title_en": "Frames",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "إطارات الوسائط تحمل الصوت والفيديو",
+    "إطارات الإشارات تحمل أحداث المكالمة",
+    "ولكل إطار نوع فرعي مُرمَّز رقميًّا"
+   ],
+
+   "duration": 22,
+   "id": "aosabook-v1-asterisk-p04",
+   "reveal_at": "auto",
+   "narration": "داخل النظام تنتقل المكالمة في إطارات، وهي كائنات من البنية ast_frame. إطارات الوسائط تحمل الصوت والفيديو، وإطارات الإشارات تحمل أحداث المكالمة: ردًّا، أو انتظارًا، أو ضغطة مفتاح. ولكل إطار نوع فرعي مُرمَّز رقميًّا في ترويسة frame.h."
+  },
+  {
+   "template": "section",
+   "kicker": "تجريدات المكوّنات · النواة",
+   "kicker_en": "Component abstractions · The core",
+   "title": "النواة والمشغّلات",
+   "title_en": "The core and its drivers",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "النواة سجلّ وحدات، لا أكثر",
+    "الوحدات تُحمَّل عند التشغيل وتسجّل ما تنفّذه",
+    "عقد المشغّل في ast_channel_tech"
+   ],
+   "duration": 24,
+   "id": "aosabook-v1-asterisk-p05",
+   "reveal_at": "auto",
+   "narration": "والنواة نفسها سجلّ وحدات، تعرف كيف تُوصل الواجهات ببعضها، والوحدات تُحمَّل عند التشغيل وتسجّل ما تنفّذه. وأهم واجهة مشغّل القنوات، وعقده في ast_channel_tech: طلب، واتصال، وردّ، وقطع، وقراءة وكتابة."
+  },
+  {
+   "template": "section",
+   "kicker": "تجريدات المكوّنات · خطة الاتصال",
+   "kicker_en": "Component abstractions · The dialplan",
+   "title": "خطة الاتصال",
+   "title_en": "The dialplan",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "قواعد التوجيه في extensions.conf",
+    "الامتداد سلسلة تطبيقات تُنفَّذ بالترتيب",
+    "وحين تحتاج قيمة من القناة: دالة مثل CALLERID"
+   ],
+   "code": "exten => 1234,1,Answer()\n    same => n,Playback(demo-congrats)\n    same => n,Hangup()",
+   "code_caption": "امتداد يردّ، ثم يشغّل ملفًّا صوتيًّا، ثم يقطع",
+   "duration": 24,
+   "id": "aosabook-v1-asterisk-p06",
+   "reveal_at": "auto",
+   "narration": "التوجيه في خطة الاتصال داخل extensions.conf. الامتداد سلسلة تطبيقات تُنفَّذ بالترتيب: هذا الامتداد يردّ، ثم يشغّل ملفًّا صوتيًّا، ثم يقطع. وحين تحتاج الخطة قيمة من القناة تستدعي دالة مثل CALLERID."
+  },
+  {
+   "template": "section",
+   "kicker": "تجريدات المكوّنات · الترميز",
+   "kicker_en": "Component abstractions · Codecs",
+   "title": "محوّلات الترميز",
+   "title_en": "Codec translators",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "الأفضل: مرمّز مشترك يتفق عليه الطرفان",
+    "التسجيل أو معالجة الصوت تفرض إعادة الترميز",
+    "المحوّل يعرف الصيغتين، ولا يعرف المكالمة"
+   ],
+   "duration": 24,
+   "id": "aosabook-v1-asterisk-p07",
+   "reveal_at": "auto",
+   "narration": "وقد يصل الصوت بترميز لا يفهمه الطرف الآخر. يحاول النظام أن يتفق الطرفان على مرمّز مشترك، فإن تعذّر، أو احتاج تسجيلًا أو معالجة، أعاد الترميز. والمحوّل يعرف الصيغتين، ولا يعرف المكالمة."
+  },
+  {
+   "template": "section",
+   "kicker": "نموذج التنفيذ · الخيوط",
+   "kicker_en": "Execution model · Threads",
+   "title": "الخيوط",
+   "title_en": "Threads",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "خيط مراقبة ينتظر الطلبات ويصادق عليها",
+    "ثم ينشئ القناة وخيطًا لها",
+    "وفي خيط القناة تُنفَّذ خطة الاتصال"
+   ],
+   "duration": 22,
+   "id": "aosabook-v1-asterisk-p08",
+   "reveal_at": "auto",
+   "narration": "لكل مشغّل قنوات خيط مراقبة ينتظر الطلبات، ويتولّى المصادقة والتحقق من الرقم، ثم ينشئ القناة وخيطًا لها. وفي خيط القناة تُنفَّذ خطة الاتصال، وهو وحده المتحكم في عمرها."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "سيناريو كامل",
+   "eyebrow_en": "A full call scenario",
+   "title": "البريد الصوتي",
+   "title_en": "Checking voicemail",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "المشغّل يستقبل الطلب ويخصّص القناة",
+    "VoicemailMain يقرأ الصوت ويشغّله",
+    "والمحوّل يعيد الترميز إن اختلفت الصيغة",
+    "وعند القطع، تُتلف القناة"
+   ],
+   "note": "كل طبقة لا تعرف الأخرى: البريد الصوتي لا يعرف التقنية، والمحوّل لا يعرف المكالمة.",
+   "duration": 22,
+   "id": "aosabook-v1-asterisk-p09",
+   "reveal_at": "auto",
+   "narration": "والآن اجمع القطع. متصل يطلب بريده الصوتي: المشغّل يستقبل الطلب ويخصّص القناة ويبدأ خيطها. تنفّذ الخطة تطبيق VoicemailMain، فيقرأ الصوت ويشغّله، ويعيد المحوّل الترميز إن لزم. وعندما يقطع، تُتلف القناة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفصل التالي: Audacity",
+   "title_en": "Audacity",
+   "byline": "المجلد الأول · الفصل الثاني",
+   "url": "/book/aosabook/v1-audacity/index",
+   "note": "The Architecture of Open Source Applications — Amy Brown & Greg Wilson",
+   "duration": 14,
+   "id": "aosabook-v1-asterisk-p10",
+   "reveal_at": "auto",
+   "narration": "رأينا كيف تُبنى مكالمة واحدة من قناة وإطار وخطة اتصال وخيط. وفي الفصل التالي ننتقل إلى محرّر الصوت Audacity."
+  }
+ ],
+ "provenance": {
+  "page": "content/aosabook/v1-asterisk--index.md",
+  "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
+  "narration_source": "Achird reading of the narration text in this spec"
+ }
+}

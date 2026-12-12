@@ -2,6 +2,8 @@
   import { bookPath, sectionPath } from '$lib/content.js';
   import { withBase, withBasePath } from '$lib/html.js';
   import quizMap from '$lib/quiz-map.json';
+  import videoMap from '$lib/video-map.json';
+  import VideoPlayer from '$lib/VideoPlayer.svelte';
   import { savePosition } from '$lib/reading.js';
   import { scrollEdges } from '$lib/scroll-edges.js';
   import { goto } from '$app/navigation';
@@ -28,6 +30,10 @@
     return file ? withBasePath(`/quiz/${file}`) : null;
   });
   const isInteractive = $derived(isTour && examples.length > 0);
+  /** This lesson's own video, when one has been published to this page. */
+  const lessonVideo = $derived(
+    videoMap.videos?.[`/book/${book.id}/${chapter.key}/${section.slug}/`] ?? null
+  );
 
   const chapterIndex = $derived(
     book.chapters.findIndex((item) => item.key === chapter.key) + 1
@@ -202,6 +208,10 @@
 
   <article class="reader-sheet" class:reader-sheet--lab={isInteractive}>
     <h1 dir="auto">{section.title}</h1>
+
+    {#if lessonVideo}
+      <VideoPlayer video={lessonVideo} title={section.title} />
+    {/if}
 
     {#if headings.length > 2 && headings.length <= 12}
       <nav class="toc-inline" aria-label="في هذا القسم">

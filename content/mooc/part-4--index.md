@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-4"
 ---
 
+يبدأ الجزء بالانتقال من محرّر المتصفح إلى محرّر Visual Studio Code، ثم يعود إلى الدوال ويعرّف **lists (القوائم)**، وهي أول بنية تحمل قيمًا كثيرة تحت اسم واحد. ويأتي بعدها **definite iteration (التكرار المحدَّد)** بحلقة for، ثم تنسيق أمر الطباعة، وينتهي الجزء بالسلاسل النصية والقوائم معًا.
+
 **صفحات هذا القسم:**
 
 - [The Visual Studio Code editor, Python interpreter and built-in debugging tool (محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة)](/book/mooc/part-4/1-vscode)

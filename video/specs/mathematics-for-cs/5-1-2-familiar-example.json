@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-1-2-familiar-example",
+ "book": "mathematics-for-cs",
+ "title": "A Familiar Example (مثال مألوف)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1.2 · الفصل 5",
+   "title": "مثال مألوف",
+   "title_en": "A Familiar Example",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "صيغة مجموع الأعداد حتى n",
+    "برهناها بالترتيب الجيّد",
+    "والآن بالاستقراء"
+   ],
+   "narration": "لدينا صيغة مجموع الأعداد الصحيحة غير السالبة حتى n، وهي صحيحة لكل الأعداد، فهي إذن من نوع العبارات التي ينطبق عليها الاستقراء مباشرة. سبق أن برهناها بمبدأ الترتيب الجيد، وسنبرهنها الآن بالاستقراء.",
+   "id": "mcs-5-1-2-familiar-example-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المحمول",
+   "kicker_en": "The predicate",
+   "title": "عرّف P(n)",
+   "title_en": "Name the claim",
+   "duration": 22,
+   "items": [
+    "P(n) هي المعادلة نفسها",
+    "فالمبرهنة تصير: P(n) صادقة لكل n",
+    "وعملنا يقلّص إلى حقيقتين"
+   ],
+   "narration": "لكي نبرهن بالاستقراء نعرف المحمول P عند n على أنه المعادلة نفسها. الآن تصير المبرهنة هي الادعاء بأن P صادقة لكل n. وهذا ممتاز، لأن مبدأ الاستقراء يتيح الوصول إلى هذه النتيجة بالضبط، بشرط أن نثبت حقيقتين أبسط.",
+   "id": "mcs-5-1-2-familiar-example-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الحقيقتان",
+   "kicker_en": "The two facts",
+   "title": "الأساس والخطوة",
+   "title_en": "Base and step",
+   "duration": 24,
+   "items": [
+    "P(0) صادقة: مجموع صفر من الحدود يساوي ٠",
+    "ولكل n: P(n) تستلزم P(n+1)",
+    "أضف n+1 إلى الطرفين وبسّط"
+   ],
+   "narration": "الحقيقة الأولى تصح بحسب الاصطلاح القائل إن مجموع صفر من الحدود يساوي صفرًا. أما الثانية فهي استلزام: افترض P عند n، وأضف n زائد واحد إلى الطرفين، وبسّط الطرف الأيمن، فتحصل على الصيغة عند n زائد واحد. وهكذا تقلص عملنا إلى هاتين العبارتين.",
+   "id": "mcs-5-1-2-familiar-example-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "نفس الخطة كل مرة",
+   "title_en": "The same plan every time",
+   "duration": 16,
+   "items": [
+    "افترض P(n) لإثبات P(n+1)",
+    "هذه هي خطة إثبات الاستلزام",
+    "والباقي جبر"
+   ],
+   "narration": "لاحظ أن خطة الخطوة الاستقرائية هي نفس خطة إثبات أي استلزام من القسم الأول: افترض العبارة اليسرى وبرهن اليمنى. والاستقراء لا يغيّر هذه الخطة، بل يضيف إليها أساسًا وحالة أولى.",
+   "id": "mcs-5-1-2-familiar-example-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-a-familiar-example.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

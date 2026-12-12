@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-9-3-decrypting-v2",
+ "book": "mathematics-for-cs",
+ "title": "Decrypting Version 2.0 (فكّ التشفير ٢٫٠)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.9.3 · الفصل 9",
+   "title": "فكّ التشفير",
+   "title_en": "Decrypting 2.0",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "النظير الضربي هو مفتاح الفكّ",
+    "اضرب المشفّر في نظير المفتاح",
+    "فتعود الرسالة الأصلية"
+   ],
+   "narration": "النظائر الضربية هي مفتاح فك التشفير في شفرة تورنغ. وبوجه التحديد يمكننا أن نستعيد الرسالة الأصلية بضرب الرسالة المشفرة في نظير المفتاح في الحلقة النمطية. فالضرب في المفتاح ثم في نظيره يعيد الواحد، فتعود الرسالة.",
+   "id": "mcs-9-9-3-decrypting-v2-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الطريق",
+   "kicker_en": "The route",
+   "title": "المُسحِق يكفي",
+   "title_en": "The pulverizer suffices",
+   "duration": 22,
+   "items": [
+    "إيجاد النظير سهل بالمُسحِق",
+    "بشرط أن يكون للمفتاح نظير",
+    "ولضمان ذلك: اجعل المقياس أوّليًّا"
+   ],
+   "narration": "إذن كل ما نحتاجه لفك تشفير الرسالة هو إيجاد نظير للمفتاح السري، وهذا سيكون سهلًا باستعمال المسحق، بشرط أن يكون للمفتاح نظير. وبما أن المفتاح موجب وأصغر من المقياس، فإحدى الطرق البسيطة لضمان أن المفتاح أولي نسبيًا للمقياس هي أن يكون المقياس عددا أوليًا.",
+   "id": "mcs-9-9-3-decrypting-v2-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "من يملك النظير يقرأ",
+   "title_en": "Whoever has the inverse reads",
+   "duration": 22,
+   "items": [
+    "الفكّ يحتاج النظير فقط",
+    "والنظير يحتاج معرفة المقياس",
+    "فمن يعرف المقياس يقرأ الرسالة"
+   ],
+   "narration": "وهنا يظهر موطن الضعف: الفك يحتاج النظير فقط، والنظير يحتاج معرفة المقياس. فمن يعرف المقياس يستطيع أن يقرأ الرسالة. ولهذا تحتاج الشفرة إلى أن يكون المقياس سريًا أو كبيرًا بحيث لا يمكن تحليله، وهذا ما سيحله RSA بالمفتاح العام.",
+   "id": "mcs-9-9-3-decrypting-v2-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "النظير هو الباب",
+   "title_en": "The inverse is the door",
+   "duration": 16,
+   "items": [
+    "الفكّ ضرب في النظير",
+    "والمُسحِق يجد النظير",
+    "فالسرّ في من يعرف المقياس"
+   ],
+   "narration": "خلاصة: الفك ضرب في النظير، والمسحق يجد النظير، فالسر كله في من يعرف المقياس. وهذه هي الفكرة التي سيبني عليها RSA.",
+   "id": "mcs-9-9-3-decrypting-v2-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-decrypting-version-2.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

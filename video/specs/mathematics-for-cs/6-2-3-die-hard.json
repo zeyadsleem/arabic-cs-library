@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-2-3-die-hard",
+ "book": "mathematics-for-cs",
+ "title": "The Die Hard Example (مثال Die Hard)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.2.3 · الفصل 6",
+   "title": "مثال الجرّتين",
+   "title_en": "The Die Hard Example",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 24,
+   "items": [
+    "جرّة ٥ جالونات وجرّة ٣",
+    "املأا ٤ جالونات بالضبط",
+    "وأونصة زيادة تُفجّر القنبلة"
+   ],
+   "narration": "في فيلم Die Hard 3 مثال طريف على آلة حالة. على الشخصيتين أن تبطل قنبلة: على النافورة جرتان، سعة خمسة جالونات وسعة ثلاثة، والمطلوب أربعة جالونات بالضبط. وأونصة واحدة زيادة أو نقصانًا تفجر القنبلة.",
+   "id": "mcs-6-2-3-die-hard-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "آلة الحالة",
+   "kicker_en": "The state machine",
+   "title": "الحالة زوج من الكميات",
+   "title_en": "A pair of amounts",
+   "duration": 24,
+   "items": [
+    "الحالة: كمية الماء في كل جرّة",
+    "والانتقالات: املأ، أفرغ، اسكب",
+    "ولا قياس على الجرّة"
+   ],
+   "narration": "نصوغ المسألة آلة حالة: الحالة زوج من كميتين، كمية الماء في كل جرة. والانتقالات هي: املأ جرة حتى حافتها، أو أفرغها كلها، أو اسكب من واحدة في الأخرى حتى تمتلئ أو تفرغ. ولا يوجد انتقال يقيس نصف جرة، لأن الشرط الدقة.",
+   "id": "mcs-6-2-3-die-hard-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الثابت",
+   "kicker_en": "The invariant",
+   "title": "مضاعفات ٣",
+   "title_en": "Multiples of three",
+   "duration": 24,
+   "items": [
+    "كل كمية قابلة للبلوغ هي 0 أو 3 أو 5",
+    "ومجموع الماء من مضاعفات ٣",
+    "فالوصول إلى ٤ ممكن، والى ١ أيضًا"
+   ],
+   "narration": "والمفتاح ثابت محفوظ: في كل حالة قابلة للبلوغ، كمية الماء في كل جرة إما صفر أو ثلاثة أو خمسة. وهذا يكفي للحل: املأ الثلاثة واسكبها في الخمسة، ثم املأ الثلاثة واسكب حتى تمتلئ الخمسة، فيبقى في الثلاثة جالون واحد، ثم أفرغ الخمسة واسكب الواحد فيها، ثم املأ الثلاثة واسكبها، فتحصل على أربعة.",
+   "id": "mcs-6-2-3-die-hard-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حالة صغيرة، تحليل كامل",
+   "title_en": "A small machine, a full analysis",
+   "duration": 18,
+   "items": [
+    "اكتب الحالة والانتقالات أولًا",
+    "ثم ابحث عن ثابت",
+    "فالثابت يخبرك ما هو ممكن وما هو مستحيل"
+   ],
+   "narration": "خلاصة: اكتب الحالة والانتقالات أولًا، ثم ابحث عن ثابت محفوظ. فالثابت هو ما يخبرك بما هو ممكن وما هو مستحيل، قبل أن تجرب كل الطرق.",
+   "id": "mcs-6-2-3-die-hard-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-the-die-hard-example.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

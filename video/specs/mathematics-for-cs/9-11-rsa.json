@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-11-rsa",
+ "book": "mathematics-for-cs",
+ "title": "RSA Public Key Encryption (التشفير بالمفتاح العام RSA)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.11 · الفصل 9",
+   "title": "التشفير RSA",
+   "title_en": "RSA",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "Rivest وShamir وAdleman في MIT",
+    "عام ١٩٧٧",
+    "نظام يقوم على علم الأعداد"
+   ],
+   "narration": "لم تعمل شفرة تورنغ كما كان يأمل. غير أن فكرته الجوهرية، اتخاذ علم الأعداد أساسًا للتشفير، نجحت نجاحًا باهرًا في العقود التي تلت موته. ففي عام ألف وتسعمائة وسبعة وسبعين اقترح ريفست وشمير وأدلمان في معهد ماساتشوستس نظامًا شديد الأمان يسمى RSA، يقوم على علم الأعداد.",
+   "id": "mcs-9-11-rsa-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الميزة",
+   "kicker_en": "The advantage",
+   "title": "لا لقاء مسبق",
+   "title_en": "No prior meeting",
+   "duration": 24,
+   "items": [
+    "لا يلزم أن يلتقي المرسل والمستقبل",
+    "للمستقبل مفتاح خاص يحرسه",
+    "ومفتاح عام يوزّعه على أوسع نطاق"
+   ],
+   "narration": "والغرض من المخطط نقل رسائل سرية عبر قنوات اتصال عامة. وكما في شفرات تورنغ، فالرسائل أعداد صحيحة غير سالبة ذات حجم ثابت. وفضلًا عن ذلك، لRSA ميزة كبيرة على الشفرات التقليدية: لا يلزم أن يلتقي المرسل والمستقبل مسبقًا للاتفاق على مفتاح سري. بل يكون لدى المستقبل مفتاح خاص يحرسه حرصًا شديدًا، ومفتاح عام يوزعه على أوسع نطاق ممكن.",
+   "id": "mcs-9-11-rsa-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "العملية",
+   "kicker_en": "The operation",
+   "title": "شفّر بالعام، وفكّ بالخاص",
+   "title_en": "Encrypt public, decrypt private",
+   "duration": 24,
+   "items": [
+    "المرسل يشفّر بالمفتاح العام",
+    "والمستقبل يفكّ بمفتاحه الخاص",
+    "ولا يستطيع أحد آخر الفكّ"
+   ],
+   "narration": "والمرسل الذي يريد أن ينقل رسالة سرية يشفّر رسالته بالمفتاح العام للمستقبل المنتشر على نطاق واسع. ثم يستطيع المستقبل أن يفك تشفير الرسالة الواردة بمفتاحه الخاص المحروس. ومن يعترض الرسالة لا يملك المفتاح الخاص، فلا يستطيع الفك، وهذا هو سر الأمان.",
+   "id": "mcs-9-11-rsa-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "فكرة تورنغ نجحت",
+   "title_en": "Turing idea won",
+   "duration": 16,
+   "items": [
+    "مفتاح عام ومفتاح خاص",
+    "وأمن يقوم على صعوبة التحليل",
+    "وهذا ما يحمي الإنترنت اليوم"
+   ],
+   "narration": "خلاصة: مفتاح عام ومفتاح خاص، وأمن يقوم على صعوبة تحليل حاصل ضرب عددين أوليين. فكرة تورنغ نجحت، ولو بعد موته، وهي اليوم ما يحمي كل معاملة على الإنترنت.",
+   "id": "mcs-9-11-rsa-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-rsa-public-key-encryption.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

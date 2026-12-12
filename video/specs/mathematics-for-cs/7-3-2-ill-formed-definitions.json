@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-3-2-ill-formed-definitions",
+ "book": "mathematics-for-cs",
+ "title": "Ill-formed Function Definitions (تعريفات دوال غير سليمة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.3.2 · الفصل 7",
+   "title": "تعريفات غير سليمة",
+   "title_en": "Ill-formed Definitions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "أخطاء تحدث عند تعريف الدوال عوديًّا",
+    "وأكبر المشكلات: التعريف لا يتبع النوع",
+    "فتصير الصيغة شبيهة بالتعريف وليست منه"
+   ],
+   "narration": "ثمة أخطاء ينبغي الحذر منها عند تعريف الدوال عوديًا. وأكبر المشكلات تحدث حين لا تتبع التعريفات العودية التعريف العودي لنوع البيانات الذي تقوم عليه، فتصير الصيغة شبيهة بتعريف سليم وليست تعريفًا في الحقيقة.",
+   "id": "mcs-7-3-2-ill-formed-definitions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "بلا أساس",
+   "kicker_en": "No base case",
+   "title": "ليس وحيدًا",
+   "title_en": "Not unique",
+   "duration": 24,
+   "items": [
+    "تعريف بلا حالة أساسية",
+    "فأي دالة تحققه، وأي دالة مع ثابت تحققه",
+    "فلا يعرّف شيئًا واحدًا"
+   ],
+   "narration": "المثال الأول تعريف بلا حالة أساسية. فلو حققته دالة ما، لحققته أيضًا دالة نحصل عليها بإضافة ثابت إلى قيمها. إذن لا تعرف المعادلة دالة واحدة تعريفًا وحيدًا، ومن ثم ليست تعريفًا لدالة أصلًا.",
+   "id": "mcs-7-3-2-ill-formed-definitions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "أساس بلا انتهاء",
+   "kicker_en": "A base that never arrives",
+   "title": "نداءات لا تنتهي",
+   "title_en": "Endless calls",
+   "duration": 24,
+   "items": [
+    "تعريف له حالة أساسية",
+    "لكن الخطوة لا تنزل إلى الأصغر",
+    "فالتقييم يستمر بلا نهاية"
+   ],
+   "narration": "والمثال الثاني له حالة أساسية، لكنه لا يحدد الدالة تحديدًا وحيدًا مع ذلك. وأي دالة تساوي صفرًا عند الصفر وتكون ثابتة فيما عدا ذلك تحقق المواصفة. وفي لغة برمجة نموذجية يبدأ تقييم الدالة عند واحد بنداء لها عند اثنين، ثم ثلاثة، فتستمر النداءات بلا نهاية.",
+   "id": "mcs-7-3-2-ill-formed-definitions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الأساس والنزول",
+   "title_en": "Base and descent",
+   "duration": 16,
+   "items": [
+    "لا تعريف عودي بلا أساس",
+    "ولا بدّ أن تنزل كل خطوة",
+    "وإلا فالنتيجة ليست دالة"
+   ],
+   "narration": "خلاصة: لا تعريف عودي بلا أساس، ولا بد أن تنزل كل خطوة إلى حالة أصغر. وإلا فما كتبته ليس دالة، مهما بدا شكله صحيحًا.",
+   "id": "mcs-7-3-2-ill-formed-definitions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-ill-formed-function-definitions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

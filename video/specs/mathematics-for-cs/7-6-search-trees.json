@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-6-search-trees",
+ "book": "mathematics-for-cs",
+ "title": "Search Trees (أشجار البحث)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6 · الفصل 7",
+   "title": "أشجار البحث",
+   "title_en": "Search Trees",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "البحث أكثر العمليات شيوعًا",
+    "والشجرة بنية تدعمه",
+    "بشرط وجود ترتيب على البيانات"
+   ],
+   "narration": "ربما كان البحث في البيانات أكثر العمليات الحسابية شيوعًا، وأشجار البحث بنية بيانات واسعة الاستعمال تدعم البحث الفعال. والفكرة الأساسية بسيطة: إذا كان للبيانات ترتيب، كالترتيب العددي أو الأبجدي، رتبناها في بنية شجرية متفرعة.",
+   "id": "mcs-7-6-search-trees-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "أصغر يسارًا، أكبر يمينًا",
+   "title_en": "Smaller left, larger right",
+   "duration": 24,
+   "items": [
+    "كل قيمة في الفرع الأيسر أصغر من العقدة",
+    "وكل قيمة في الأيمن أكبر",
+    "والشجرة تتفرّع عند كل نقطة"
+   ],
+   "narration": "في المثال يتفرع فرعان عند كل نقطة، وكل القيم في الفرع الأيسر أصغر من القيمة عند نقطة التفريع، وكل القيم في الفرع الأيمن أكبر. وهذا الترتيب هو ما يجعل البحث سريعًا.",
+   "id": "mcs-7-6-search-trees-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "البحث",
+   "kicker_en": "The search",
+   "title": "قارن وانزل",
+   "title_en": "Compare and descend",
+   "duration": 24,
+   "items": [
+    "قارن القيمة المطلوبة بالعقدة",
+    "أصغر: انزل يسارًا، أكبر: يمينًا",
+    "تساوٍ: وُجدت، ولا فروع: ليست هناك"
+   ],
+   "narration": "نبدأ من أعلى نقطة تفريع ونقارن القيمة المطلوبة بقيمة العقدة. فإن كانت أصغر واصلنا في الفرع الأيسر، وإن كانت أكبر واصلنا في الأيمن، وإن تساوت فقد وجدناها. وإن لم تبق فروع، فمعنى ذلك أنها ليست هناك، فيفشل البحث.",
+   "id": "mcs-7-6-search-trees-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الترتيب يشتري السرعة",
+   "title_en": "Order buys speed",
+   "duration": 16,
+   "items": [
+    "كل مقارنة تحذف نصف الشجرة",
+    "فالبحث لوغاريتمي",
+    "وهذا سبب انتشار أشجار البحث"
+   ],
+   "narration": "خلاصة: كل مقارنة تحذف نصف الشجرة تقريبًا، فالبحث لوغاريتمي في الحجم. وهذا هو سبب انتشار أشجار البحث في كل مكان.",
+   "id": "mcs-7-6-search-trees-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

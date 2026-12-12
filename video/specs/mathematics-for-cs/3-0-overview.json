@@ -1,0 +1,113 @@
+{
+ "id": "mathematics-for-cs/3-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 3 Overview (الصيغ المنطقية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "الصيغ المنطقية",
+   "title_en": "Logical Formulas",
+   "title_px": 104,
+   "byline": "الفصل الثالث · ستة أقسام",
+   "lede": "اللغة اليومية غامضة، والرياضيات والبرمجة لا تحتملان الغموض. هذا الفصل يبني لغة دقيقة للحديث عن العلاقات المنطقية.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أقسام"
+    },
+    {
+     "value": "SAT",
+     "label": "مسألة مفتوحة"
+    },
+    {
+     "value": "2",
+     "label": "مكمّمان"
+    }
+   ],
+   "duration": 22,
+   "narration": "من المثير للعجب أن الناس ينجحون في التعامل مع كل هذا الغموض الذي تحمله اللغة اليومية. هل يمكنك أن تأخذ الكعكة والمثلجات معًا أم لا بد أن تختار؟ الخنازير لا تطير، فهل تقول الجملة شيئًا عن أمن حسابك؟ حين نحتاج إلى صياغة الأفكار بدقة، كما في الرياضيات والبرمجة، يصير هذا الغموض مشكلة حقيقية.",
+   "id": "mcs-3-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محتويات الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "من المقولات إلى الصيغ",
+   "title_en": "From propositions to formulas",
+   "duration": 24,
+   "items": [
+    "مقولات من مقولات",
+    "المنطق في برامج الحاسوب",
+    "التكافؤ والصلاحية",
+    "جبر المقولات، ومسألة SAT",
+    "والصيغ المحمولية"
+   ],
+   "narration": "في هذا الفصل نبني لغة للحديث عن العلاقات المنطقية، تستعمل كلمات عادية لكن بتعريفات دقيقة لا لبس فيها. نبدأ من الروابط، ثم نطبقها على الشيفرة، ثم نصل إلى مسألة مفتوحة في علوم الحاسوب.",
+   "id": "mcs-3-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المفاجأة",
+   "kicker_en": "The surprise",
+   "title": "مسألة قد تغيّر العالم",
+   "title_en": "An open problem",
+   "duration": 18,
+   "items": [
+    "في خضمّ تعلّم المنطق",
+    "نصادف أهم مسألة مفتوحة في علوم الحاسوب",
+    "SAT"
+   ],
+   "narration": "والمفاجئ أننا، في خضم تعلم لغة المنطق، سنصادف أهم مسألة مفتوحة في علوم الحاسوب، مسألة قد يغير حلها العالم.",
+   "id": "mcs-3-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقولات من مقولات",
+   "title_en": "Propositions from Propositions",
+   "byline": "القسم ٣.١",
+   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "لنبدأ بأول خطوة: كيف نبني مقولة من مقولات.",
+   "id": "mcs-3-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

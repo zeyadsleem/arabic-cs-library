@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-2-2-fibonacci",
+ "book": "mathematics-for-cs",
+ "title": "Fibonacci Numbers (أعداد فيبوناتشي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.2.2 · الفصل 5",
+   "title": "أعداد فيبوناتشي",
+   "title_en": "Fibonacci Numbers",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "من نماذج النموّ السكاني في القرن الثالث عشر",
+    "وتصف نموّ براعم الأناناس والمخاريط",
+    "وتظهر في تحليل الخوارزميات"
+   ],
+   "narration": "نشأت الأعداد التي تحمل اسم فيبوناتشي من نماذج النمو السكاني التي وضعها الرياضي الإيطالي في مطلع القرن الثالث عشر. ثم تبين أنها تصف نمو كثير من الكميات البيولوجية، وتظهر في علوم الحاسوب حيث تصف نمو بنى بيانات وأزمنة تشغيل خوارزميات.",
+   "id": "mcs-5-2-2-fibonacci-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "اجمع السابقين",
+   "title_en": "Add the two before",
+   "duration": 22,
+   "items": [
+    "ابدأ بـ ٠ و ١",
+    "وكل عدد هو مجموع السابقين",
+    "F(0) = 0 و F(1) = 1"
+   ],
+   "narration": "لتوليد القائمة تبدأ بكتابة صفر وواحد، ثم تضيف عنصرًا جديدًا بجمع العنصرين السابقين. وبصيغة أدق: عدد فيبوناتشي عند صفر يساوي صفرًا، وعند واحد يساوي واحدًا، وعند n يساوي مجموع العددين السابقين. ولما كانت القاعدة تشير إلى القيمتين السابقتين احتجنا إلى معرفة القيمتين الأوليين لكي نبدأ.",
+   "id": "mcs-5-2-2-fibonacci-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "نمط الزوجية",
+   "kicker_en": "The parity pattern",
+   "title": "دورة طولها ثلاثة",
+   "title_en": "A cycle of three",
+   "duration": 24,
+   "items": [
+    "زوجي، فردي، فردي، ثم تتكرّر",
+    "والخصيصة تتعلّق بـF(n) وF(n+2)",
+    "وهنا يلزم استقراء قوي"
+   ],
+   "narration": "من الخصائص البسيطة أن نمط الزوجية والفردية يتكرر في دورة طولها ثلاثة. والتحقق من ذلك يلزمه استقراء قوي، لأن خصائص العدد تعتمد على العددين السابقين لا على واحد فقط. ولهذا نحتاج حالتين أساسيتين، لا واحدة.",
+   "id": "mcs-5-2-2-fibonacci-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حين يعتمد على اثنين",
+   "title_en": "When two matter",
+   "duration": 16,
+   "items": [
+    "تعريف تكراري يحتاج قيمتين للبدء",
+    "وخصائصه تحتاج استقراءً قويًّا",
+    "وحالتان أساسيتان"
+   ],
+   "narration": "خلاصة: التعريف التكراري لأعداد فيبوناتشي يحتاج قيمتين للبدء، وخصائصه تحتاج استقراءً قويًا وحالتين أساسيتين. وهذا أول مثال حقيقي على قوة الاستقراء القوي.",
+   "id": "mcs-5-2-2-fibonacci-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-fibonacci-numbers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

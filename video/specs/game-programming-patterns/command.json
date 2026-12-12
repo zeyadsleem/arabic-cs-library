@@ -1,0 +1,155 @@
+{
+ "id": "game-programming-patterns/command",
+ "book": "game-programming-patterns",
+ "title": "Command (الأمر)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter by chapter · Chapter 3 (فصلًا فصلًا · الفصل 3)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Game Programming Patterns",
+   "eyebrow_en": "",
+   "title": "الأمر",
+   "title_en": "Command",
+   "title_px": 118,
+   "byline": "الفصل الثالث · ضبط الإدخال",
+   "lede": "استدعاء دالة يُغلَّف في كائن، فتصبح الأزرار بيانات، ويصبح التراجع ممكنًا.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أمثلة في الفصل"
+    },
+    {
+     "value": "1",
+     "label": "دالة في الواجهة"
+    },
+    {
+     "value": "26",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "gpp-command-p01",
+   "reveal_at": "auto",
+   "narration": "نمط الأمر من أبسط أنماط هذا الكتاب وأنفعها. فكرته في جملة: استدعاء دالة يصبح كائنًا. وسنراه في ثلاثة مواضع: ضبط أزرار اللاعب، وتوجيه الأمر إلى أي ممثل، والتراجع عن الحركة.",
+   "duration": 22
+  },
+  {
+   "template": "section",
+   "kicker": "الفكرة في جملة",
+   "kicker_en": "The idea in one sentence",
+   "title": "النداء يصبح كائنًا",
+   "title_en": "A function call, reified",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الطلب يُغلَّف في كائن",
+    "النداء يصبح بيانات",
+    "يمكن حفظه وتمريره وتأجيله"
+   ],
+   "id": "gpp-command-p02",
+   "reveal_at": "auto",
+   "narration": "تصف الرباعية النمط بجملة غامضة: غلّف طلبًا في كائن. لكن الفكرة أبسط. الأمر استدعاء دالة جرى تجسيده، أي تحويله إلى بيانات. فبدل أن تنادي الدالة مباشرة، تصنع كائنًا يمثّل النداء، وتضعه في متغيّر، وتمرّره، وتؤجّل تنفيذه. نداء صار شيئًا يمكنك التصرف فيه.",
+   "duration": 30
+  },
+  {
+   "template": "section",
+   "kicker": "المثال الأول",
+   "kicker_en": "First example",
+   "title": "ضبط الإدخال",
+   "title_en": "Configuring input",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "صنف أساسي فيه دالة واحدة",
+    "صنف فرعي لكل إجراء",
+    "معالج الإدخال يحمل أمرًا عند كل زر"
+   ],
+   "code": "class Command\n{\npublic:\n  virtual void execute() = 0;\n};",
+   "code_caption": "واجهة من دالة واحدة: هذا نمط الأمر",
+   "id": "gpp-command-p03",
+   "reveal_at": "auto",
+   "narration": "في كل لعبة جزء يقرأ الإدخال الخام ويترجمه إلى فعل. أبسط تنفيذ ينادي الدالة مباشرة: إن ضُغط الزر، اقفز. وهذا يعمل ما دام الربط ثابتًا، لكن معظم الألعاب تتيح للاعب أن يعيد ترتيب أزراره. فنحوّل النداء إلى كائن: صنف أساسي فيه دالة واحدة اسمها execute، وصنف فرعي لكل إجراء، ومعالج الإدخال يحمل أمرًا عند كل زر.",
+   "duration": 38
+  },
+  {
+   "template": "section",
+   "kicker": "المثال الثاني",
+   "kicker_en": "Second example",
+   "title": "توجيهات للممثلين",
+   "title_en": "Directions for actors",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الأمر لا يعرف من ينفّذه",
+    "execute تستقبل الممثل"
+   ],
+   "code": "class Command\n{\npublic:\n  virtual void execute(GameActor& actor) = 0;\n};\nCommand* cmd = input.handleInput();\nif (cmd) cmd->execute(actor);",
+   "code_caption": "الأمر يُنفَّذ على الممثل الذي نختاره",
+   "id": "gpp-command-p04",
+   "reveal_at": "auto",
+   "narration": "لكن هذا الأمر لا يجعل إلا اللاعب يقفز، لأنه ينادي دالة تعرف وحدها كيف تجده. فنمرّر الممثل نفسه إلى execute. الآن الأمر لا يعرف من ينفّذه، ومعالج الإدخال يعيد الأمر بدل أن ينفّذه فورًا. فيستفيد غير اللاعب أيضًا: الذكاء الاصطناعي يُصدر أوامر إلى أي شخصية، دون أن يعرف شيفرتها.",
+   "duration": 36
+  },
+  {
+   "template": "section",
+   "kicker": "المثال الثالث",
+   "kicker_en": "Third example",
+   "title": "التراجع والإعادة",
+   "title_en": "Undo and redo",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "undo تعكس ما فعلته execute",
+    "الأمر يتذكّر الموضع قبل التنفيذ"
+   ],
+   "code": "// execute\nxBefore_ = unit_->x();\nyBefore_ = unit_->y();\nunit_->moveTo(x_, y_);\n\n// undo\nunit_->moveTo(xBefore_, yBefore_);",
+   "code_caption": "الموضع قبل الحركة يُحفظ داخل الأمر، والتراجع يعيده",
+   "id": "gpp-command-p05",
+   "reveal_at": "auto",
+   "narration": "وأشهر استخدامات النمط التراجع. فإذا كان الكائن قادرًا على العمل، فخطوة صغيرة تجعله قادرًا على نقضه: دالة undo تعكس ما فعلته execute. لكن الأمر يحتاج أن يتذكّر ما كان قبل التنفيذ، فيحفظ الموضع القديم للوحدة. وبقائمة أوامر ومؤشر على الحالي نحصل على تراجع وإعادة بمستويات.",
+   "duration": 34
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ماذا يشتري النمط",
+   "title_en": "What the pattern buys",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "ربط يمكن تغييره بدل استدعاء ثابت",
+    "فصل بين من يقرّر ومن ينفّذ",
+    "تراجع وإعادة بلا تعقيد"
+   ],
+   "note": "وفي لغة فيها إغلاق حقيقي، الأمر ليس أكثر من دالة تُعاد.",
+   "id": "gpp-command-p06",
+   "reveal_at": "auto",
+   "narration": "وفي لغة فيها إغلاق حقيقي، الأمر ليس أكثر من دالة تُعاد. وما يشتريه لك واضح: ربط يمكن تغييره بدل استدعاء ثابت، وفصل بين من يقرّر ومن ينفّذ، وتراجع رخيص.",
+   "duration": 22
+  }
+ ],
+ "provenance": {
+  "page": "content-src/game-programming-patterns/command.md",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "version": 1
+}

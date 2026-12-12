@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-2"
 ---
 
+يعود هذا الجزء إلى **programming terminology (مصطلحات البرمجة)** التي استُعملت في الجزء الأول دون تعريف، ثم يوسّع الجمل الشرطية بـ else و elif، ويبيّن دمج الشروط بالمشغّلين and و or. وينتهي بـ **iteration (التكرار)** وحلقته while، التي تعيد تنفيذ الكتلة نفسها ما دام الشرط صحيحًا.
+
 **صفحات هذا القسم:**
 
 - [Programming Terminology (مصطلحات البرمجة)](/book/mooc/part-2/1-programming_terminology)

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-3-recursive-functions-n",
+ "book": "mathematics-for-cs",
+ "title": "Recursive Functions on N (الدوال العودية على الأعداد الصحيحة غير السالبة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.3 · الفصل 7",
+   "title": "الأعداد نوع عودي",
+   "title_en": "Numbers as a recursive type",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "٠ ينتمي إلى N",
+    "وإذا كان n في N فلاحقه n+1 فيه",
+    "ولا شيء آخر"
+   ],
+   "narration": "يمكن فهم الأعداد الصحيحة غير السالبة بوصفها نوع بيانات عوديًا. فالصفر ينتمي إلى المجموعة، وإذا كان n ينتمي إليها فإن لاحقه n زائد واحد ينتمي إليها. ولا شيء آخر ينتمي إليها.",
+   "id": "mcs-7-3-recursive-functions-n-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The consequence",
+   "title": "الاستقراء العادي حالة خاصة",
+   "title_en": "Ordinary induction is a special case",
+   "duration": 22,
+   "items": [
+    "الاستقراء العادي ليس إلا استقراءً بنيويًّا",
+    "على هذا التعريف العودي",
+    "وهذا يبرّر التعريفات العودية المألوفة"
+   ],
+   "narration": "والمقصود هنا أن نوضح أن الاستقراء العادي ليس إلا حالة خاصة من الاستقراء البنيوي على هذا التعريف العودي. وهذا يبرر أيضًا التعريفات العودية المألوفة للدوال على الأعداد الصحيحة غير السالبة.",
+   "id": "mcs-7-3-recursive-functions-n-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "العاملي والمجموع",
+   "title_en": "Factorial and summation",
+   "duration": 24,
+   "items": [
+    "العاملي: fac(0) = 1",
+    "و fac(n+1) = (n+1) × fac(n)",
+    "والمجموع: S(0) = 0، وS(n+1) = f(n+1) + S(n)"
+   ],
+   "narration": "ومن الأمثلة القياسية دالة العاملي: قيمتها عند صفر واحد، وعند n زائد واحد هي n زائد واحد مضروبًا في قيمتها عند n. ومنها ترميز المجموع: مجموعه عند صفر صفر، وعند n زائد واحد هو الحد الجديد زائد المجموع السابق. وهكذا تُعرَّف الدوال بالرجوع إلى قيمها الأصغر.",
+   "id": "mcs-7-3-recursive-functions-n-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "كل شيء نوع عودي",
+   "title_en": "Everything is a recursive type",
+   "duration": 16,
+   "items": [
+    "حتى الأعداد يمكن تعريفها عوديًّا",
+    "فيصير الاستقراء العادي بنيويًّا",
+    "وتصير التعريفات العودية طبيعية"
+   ],
+   "narration": "خلاصة: حتى الأعداد يمكن تعريفها عوديًا، وعندئذ يصير الاستقراء العادي حالة من الاستقراء البنيوي. وهذا يوحّد ما تعلمناه في الفصل السابق مع ما نتعلمه هنا.",
+   "id": "mcs-7-3-recursive-functions-n-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

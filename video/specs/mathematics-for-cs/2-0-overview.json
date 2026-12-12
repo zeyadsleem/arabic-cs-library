@@ -1,0 +1,111 @@
+{
+ "id": "mathematics-for-cs/2-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 2 Overview (مبدأ الترتيب الجيّد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 2 · The Well Ordering Principle (الفصل الثاني: مبدأ الترتيب الجيّد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "مبدأ الترتيب الجيّد",
+   "title_en": "The Well Ordering Principle",
+   "title_px": 104,
+   "byline": "الفصل الثاني · أربعة أقسام",
+   "lede": "كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. عبارة بسيطة، وقاعدة برهان قوية.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أقسام"
+    },
+    {
+     "value": "WOP",
+     "label": "اختصار المبدأ"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "duration": 22,
+   "narration": "كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. هذه العبارة البسيطة هي مبدأ الترتيب الجيد، وتُختصر إلى WOP. وهي تبدو بديهية إلى حد يخفي قوتها.",
+   "id": "mcs-2-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محكمة الصياغة",
+   "kicker_en": "Every word matters",
+   "title": "لماذا كل شرط؟",
+   "title_en": "Why the conditions",
+   "duration": 24,
+   "items": [
+    "المجموعة غير الخالية: الخالية لا أصغر لها",
+    "أعداد صحيحة غير سالبة: السالبة لا أصغر لها",
+    "والجذرية الموجبة كذلك"
+   ],
+   "narration": "لاحظ كم هي محكمة الصياغة. تشترط أن تكون المجموعة غير خالية، لأن المجموعة الخالية لا تحتوي عنصرًا أصلًا. وتشترط أن تكون من الأعداد الصحيحة غير السالبة، فهي كاذبة لمجموعة الأعداد السالبة، وكاذبة لمجموعة الأعداد الجذرية الموجبة التي لا أصغر لها. إذن يلتقط المبدأ خاصية خاصة بالأعداد الصحيحة غير السالبة وحدها.",
+   "id": "mcs-2-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "قاعدة برهان",
+   "title_en": "A proof rule",
+   "duration": 20,
+   "items": [
+    "أهم قواعد البرهان في الرياضيات المتقطّعة",
+    "يُثبت أن عمليات حاسوبية تنتهي",
+    "وسنستعمله في فصل آلات الحالة"
+   ],
+   "narration": "قد يبدو المبدأ واضحًا، لكن من الصعب أن ترى من الوهلة الأولى لماذا يفيد. والحقيقة أنه يوفر أحد أهم قواعد البرهان في الرياضيات المتقطعة: سنستخدمه لإثبات أن كثيرًا من العمليات الحاسوبية تنتهي ولا تدور إلى ما لا نهاية.",
+   "id": "mcs-2-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "براهين المبدأ",
+   "title_en": "Well ordering proofs",
+   "byline": "القسم ٢.١",
+   "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "وسنعرض قوته في هذا الفصل بأمثلة بسيطة، ثم نستعمله لاحقًا في إثبات أن عمليات كثيرة تنتهي. لنبدأ بأول برهان.",
+   "id": "mcs-2-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch02-well-ordering--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

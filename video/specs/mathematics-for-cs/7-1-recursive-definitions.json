@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-1-recursive-definitions",
+ "book": "mathematics-for-cs",
+ "title": "Recursive Definitions and Structural Induction (التعريفات العودية والاستقراء البنيوي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.1 · الفصل 7",
+   "title": "التعريف العودي",
+   "title_en": "Recursive Definition",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "جزءان: حالة أساسية وحالة مُنشئ",
+    "الأساسية تحدد عناصر معلومة",
+    "والمُنشئ يبني الجديد من القديم"
+   ],
+   "narration": "لتعريفات أنواع البيانات العودية جزءان: الحالة الأساسية، وهي تحدد أن عناصر رياضية معلومة تنتمي إلى نوع البيانات، وحالة المنشئ، وهي تحدد كيف ننشئ عناصر جديدة من عناصر بنيت سابقًا أو من عناصر أساسية.",
+   "id": "mcs-7-1-recursive-definitions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "سلاسل المحارف",
+   "title_en": "Strings",
+   "duration": 24,
+   "items": [
+    "أبجدية A ومحارفها",
+    "السلسلة الفارغة λ تنتمي إلى A*",
+    "وإذا كان a محرفًا وs سلسلة، فa ثم s سلسلة"
+   ],
+   "narration": "جرت العادة أن نعد سلاسل المحارف أمرًا مسلمًا به، لكن من المفيد أن نتعامل معها نوعًا من أنواع البيانات العودية. فلتكن A أبجدية، وعناصرها محارف. السلسلة الفارغة تنتمي إلى النوع، وإذا كان a محرفًا وs سلسلة، فإن وضع a في رأس s يعطي سلسلة جديدة.",
+   "id": "mcs-7-1-recursive-definitions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "البرهان",
+   "kicker_en": "The proof method",
+   "title": "استقراء بنيوي",
+   "title_en": "Structural induction",
+   "duration": 24,
+   "items": [
+    "أثبت الخاصية لكل عنصر أساسي",
+    "وأثبت أنها تُحفظ عند كل مُنشئ",
+    "فيصحّ البرهان لكل عناصر النوع"
+   ],
+   "narration": "والاستقراء البنيوي طريقة لإثبات أن كل عناصر نوع معرف عوديًا تملك خاصية ما. وبرهانه جزءان يقابلان التعريف: أن تبرهن أن كل عنصر أساسي يملك الخاصية، وأن تبرهن أن كل عنصر منشأ يملكها عندما يطبق المنشئ على عناصر تملكها.",
+   "id": "mcs-7-1-recursive-definitions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "التعريف يفرض البرهان",
+   "title_en": "The definition dictates the proof",
+   "duration": 16,
+   "items": [
+    "لكل تعريف عودي برهان بنيوي يقابله",
+    "الأساس للأساس، والمُنشئ للمُنشئ",
+    "ولا حاجة إلى اختراع قالب جديد"
+   ],
+   "narration": "خلاصة: لكل تعريف عودي برهان بنيوي يقابله، جزء بجزء. فلا تحتاج إلى اختراع قالب جديد: اقرأ التعريف واكتب ما يقابله.",
+   "id": "mcs-7-1-recursive-definitions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

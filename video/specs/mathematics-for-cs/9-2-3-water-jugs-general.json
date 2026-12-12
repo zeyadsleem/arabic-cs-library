@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-2-3-water-jugs-general",
+ "book": "mathematics-for-cs",
+ "title": "One Solution for All Water Jug Problems (حلّ واحد لكل المسائل)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.2.3 · الفصل 9",
+   "title": "حلّ واحد للجميع",
+   "title_en": "One Solution for All",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "٣ من مضاعفات قاسم ٢١ و٢٦",
+    "فالمُسحِق يعطي معاملين",
+    "والمعامل قد يكون سالبًا"
+   ],
+   "narration": "تقول النتيجة إن ثلاثة يمكن كتابته تركيبة خطية للعددين واحد وعشرين وستة وعشرين، لأن ثلاثة من مضاعفات القاسم المشترك الأكبر، وهو واحد. إذن سيعطينا المسحق عددين صحيحين، والمعامل قد يكون موجبًا أو سالبًا.",
+   "id": "mcs-9-2-3-water-jugs-general-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الحيلة",
+   "kicker_en": "The trick",
+   "title": "اجعل المعامل موجبًا",
+   "title_en": "Make it positive",
+   "duration": 24,
+   "items": [
+    "زد s بمقدار ٢٦ وأنقص t بمقدار ٢١",
+    "فالقيمة لا تتغيّر",
+    "حتى يصير المعامل موجبًا"
+   ],
+   "narration": "لكن يمكننا بسهولة أن نحول هذه التركيبة إلى تركيبة مكافئة يكون فيها المعامل موجبًا. والحيلة أن نلاحظ أننا لو زدنا المعامل الأول بمقدار ستة وعشرين وأنقصنا الثاني بمقدار واحد وعشرين، لما تغيرت قيمة التعبير إجمالًا. إذن بالتكرار نحصل على تركيبة يكون فيها المعامل موجبًا، ولا بد حينئذ أن يكون الآخر سالبًا.",
+   "id": "mcs-9-2-3-water-jugs-general-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الاستعمال",
+   "kicker_en": "The use",
+   "title": "املأ وأفرغ",
+   "title_en": "Fill and pour",
+   "duration": 22,
+   "items": [
+    "نكرّر الخطوتين s′ مرّة",
+    "نملأ جرّة الـ٢١",
+    "ونسكبها في الـ٢٦ حتى تمتلئ"
+   ],
+   "narration": "ويمكننا الآن أن نكون ثلاثة جالونات بجرتين سعتاهما واحد وعشرون وستة وعشرين: نكرر خطوتين بعدد المرات الموجب، فنملأ جرة الواحد والعشرين، ونسكبها في الستة والعشرين حتى تمتلئ فنسكبها خارجًا، ونكرر. وبعد العدد المطلوب من المرات يبقى في الجرة ثلاثة.",
+   "id": "mcs-9-2-3-water-jugs-general-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من الجبر إلى الجرار",
+   "title_en": "From algebra to jugs",
+   "duration": 16,
+   "items": [
+    "تركيبة خطية واحدة تحلّ المسألة",
+    "والإزاحة تجعلها قابلة للتنفيذ",
+    "وهذا برهان وجودي يصير إجراءً"
+   ],
+   "narration": "خلاصة: تركيبة خطية واحدة تحل المسألة، والإزاحة تجعلها قابلة للتنفيذ بخطوات الجرار. فما كان برهان وجوديًا صار إجراءً عمليًا، وهذا جمال علم الأعداد.",
+   "id": "mcs-9-2-3-water-jugs-general-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-one-solution-for-all-water-jug-problems.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

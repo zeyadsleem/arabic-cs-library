@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/9-5-alan-turing",
+ "book": "mathematics-for-cs",
+ "title": "Alan Turing (آلان تورنغ)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.5 · الفصل 9",
+   "title": "آلان تورنغ",
+   "title_en": "Alan Turing",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "أهمّ شخصية في تاريخ علوم الحاسوب",
+    "وقصته محجوبة لعقود",
+    "بسرّية حكومية ومحظور اجتماعي"
+   ],
+   "narration": "آلان تورنغ أهم شخصية في تاريخ علوم الحاسوب. وظلت قصة حياته الآسرة لعقود محجوبة بسرية حكومية، وبمحظور اجتماعي، بل وبخداعه هو نفسه.",
+   "id": "mcs-9-5-alan-turing-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "البحث",
+   "kicker_en": "The paper",
+   "title": "في سنّ الرابعة والعشرين",
+   "title_en": "At twenty-four",
+   "duration": 24,
+   "items": [
+    "بحث في الأعداد القابلة للحساب",
+    "نمذجة الحاسوب بمصطلحات رياضية",
+    "وبرهان أن مسائل لا يستطيع أي حاسوب حلّها"
+   ],
+   "narration": "في سن الرابعة والعشرين كتب تورنغ بحثًا عنوانه في الأعداد القابلة للحساب، مع تطبيق على مسألة القرار. وكان جوهر البحث طريقة أنيقة لنمذجة الحاسوب بمصطلحات رياضية. وكان ذلك فتحًا، لأنه أتاح جلب أدوات الرياضيات إلى مسائل الحساب. وبمجرد أن صار نموذجه في يده برهن فورًا أن هناك مسائل لا يستطيع أي حاسوب حلها.",
+   "id": "mcs-9-5-alan-turing-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الأعجب",
+   "kicker_en": "The remarkable part",
+   "title": "قبل وجود أي حاسوب",
+   "title_en": "Before any computer existed",
+   "duration": 22,
+   "items": [
+    "كتبه عام ١٩٣٦",
+    "أي قبل عشر سنوات من أول حاسوب إلكتروني",
+    "وأنجز فيه مسألة هيلبرت وأطروحة تشرش-تورنغ"
+   ],
+   "narration": "وبحث تورنغ أعجب من ذلك لأنه كتبه عام ألف وتسعمائة وستة وثلاثين، أي قبل عشر سنوات كاملة من وجود أي حاسوب إلكتروني فعلي. وكلمة القرار في العنوان تشير إلى واحدة من ثمان وعشرين مسألة طرحها هيلبرت عام ألف وتسعمائة تحديًا لرياضيي القرن العشرين، وقد أنجزها تورنغ في البحث نفسه.",
+   "id": "mcs-9-5-alan-turing-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الشفرة",
+   "kicker_en": "The code",
+   "title": "فكرة أقلّ إذهالًا",
+   "title_en": "A less dazzling idea",
+   "duration": 24,
+   "items": [
+    "في خريف ١٩٣٧",
+    "اقترح تشفير الاتصالات بعلم الأعداد",
+    "وكانت الفكرة سخيفة نوعًا ما"
+   ],
+   "narration": "لكن هذا الدرس يدور حول واحدة من أفكار تورنغ الأقل إذهالًا. كانت تتعلق بشفرات، وكانت تتعلق بعلم الأعداد، وكانت سخيفة نوعًا ما. ففي خريف عام ألف وتسعمائة وسبعة وثلاثين كانت ألمانيا النازية تعيد التسلح، وكانت حرب تهدد العالم تبدو وشيكة، فاستشرف تورنغ أن حفظ الأسرار العسكرية سيصير حيويًا، واقترح طريقة لتشفير الاتصالات بعلم الأعداد.",
+   "id": "mcs-9-5-alan-turing-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من النظرية إلى الحرب",
+   "title_en": "From theory to war",
+   "duration": 16,
+   "items": [
+    "علم الأعداد صار أساس التشفير",
+    "والفكرة بدأت سخيفة",
+    "وسنفحص الشفرة التي تركها"
+   ],
+   "narration": "وهذه فكرة ظل صداها يتردد إلى عصرنا، فاليوم يقوم علم الأعداد على أنظمة تشفير بالمفتاح العام والتواقيع الرقمية وأنظمة الدفع الإلكتروني. آسف يا هاردي. وسنفحص الآن الشفرة التي تركها تورنغ وراءه.",
+   "id": "mcs-9-5-alan-turing-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-alan-turing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,186 @@
+{
+ "id": "tanstack-router/router--index",
+ "book": "tanstack-router",
+ "title": "Introduction (مقدمة)",
+ "head_left": "TanStack Router (دورة الموجّه الآمن)",
+ "head_right": "Router chapter · Introduction (الفصل الأول: مقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.5
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "tanstack-router-index-p01",
+   "eyebrow": "TanStack Router Course",
+   "eyebrow_en": "",
+   "title": "مقدمة الدورة",
+   "title_en": "Introduction",
+   "title_px": 112,
+   "byline": "الدرس الأول · أربعة وثلاثون درسًا",
+   "lede": "قبل أن نكتب سطرًا واحدًا من الشيفرة: ما الذي نستخدمه، وما يجعله مختلفًا، وعلى أي مشروع سنبني.",
+   "stats": [
+    {
+     "value": "34",
+     "label": "درسًا في الدورة"
+    },
+    {
+     "value": "100%",
+     "label": "آمن الأنواع"
+    },
+    {
+     "value": "3",
+     "label": "حزم لا بدّ منها"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "هذا أول درس في دورة TanStack Router. قبل أن نكتب سطرًا واحدًا من الشيفرة، نستعرض الموجّه: ما هو، وما الذي يجعله مختلفًا عن بقية موجّهات React، وما الميزات التي سنراها واحدة واحدة في الدروس التالية."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-router-index-p02",
+   "kicker": "الفكرة الأولى",
+   "kicker_en": "The first idea",
+   "title": "موجّه لا إطار عمل",
+   "title_en": "A router, not a framework",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "طبقة تنقّل داخل تطبيقك، لا إطار متكامل",
+    "بنية المشروع وأدوات البناء تبقى ملكك",
+    "وقابلة للترقية إلى إطار عمل كامل"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "أول ما يجب أن تعرفه أن TanStack Router ليس إطار عمل متكامل، بل طبقة تنقّل تجلس داخل تطبيقك أنت. بنية المشروع وأدوات البناء والخادم تبقى ملكك، والمكتبة تتكفّل بشجرة المسارات والتنقّل بينها. ولهذا صُمّمت لتكون قابلة للترقية إلى إطار عمل كامل، وهي فعلًا ما يشغّل إطار Start."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-router-index-p03",
+   "kicker": "الوعد الأساسي",
+   "kicker_en": "The core promise",
+   "title": "آمن الأنواع بالكامل",
+   "title_en": "Fully type-safe",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "كل تنقّل يمرّ على فحص TypeScript",
+    "الاسم والعنوان ونوع المعاملات وشكل النتيجة",
+    "والأنواع تُشتقّ من شجرة المسارات المولَّدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "الوعد الأساسي في المكتبة أن كل عملية تنقّل تمرّ على فحص TypeScript. فلا يكفي أن يعرف المحرّر اسم المسار، بل عنوانه الكامل ونوع معاملاته وشكل ما يعود من التحقّق. والأنواع لا تُكتب يدويًّا: تُشتقّ من شجرة المسارات المولَّدة تلقائيًّا، فتبقى الروابط والتطبيق متوافقَين لأن مصدرهما واحد."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-router-index-p04",
+   "kicker": "ما سنعود إليه",
+   "kicker_en": "What we return to",
+   "title": "الميزات واحدة واحدة",
+   "title_en": "The features, one by one",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تخطيطات متداخلة ومجموعات تخطيط",
+    "توجيه مبني على الملفات من مجلّد routes",
+    "تحميل بالتوازي وجلب مسبق وذاكرة مؤقتة",
+    "وسياق مشترك ودوال محمّل للبيانات"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "ومن هنا تأتي بقية الميزات: تخطيطات متداخلة ومجموعات تخطيط، وتوجيه مبني على الملفات تُولَّد شجرته من مجلّد routes، وتحميل بيانات بالتوازي وجلب مسبق، وذاكرة مؤقتة مدمجة، وتكامل مع TanStack Query، وسياق مشترك للحالة، ودوال محمّل تحمّل بيانات المسار ضمن مساره."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-router-index-p05",
+   "kicker": "الشيفرة التي سنبني عليها",
+   "kicker_en": "The code we build on",
+   "title": "ثلاث حزم لا بدّ منها",
+   "title_en": "Three packages",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "المكتبة وأدوات المطوّر في الاعتماديات",
+    "وإضافة البناء في اعتماديات التطوير"
+   ],
+   "code": "\"@tanstack/react-router\": \"^1.131.28\",\n\"@tanstack/react-router-devtools\": \"^1.131.28\",\n\"@tanstack/router-plugin\": \"^1.131.28\",",
+   "code_caption": "من ملفّ package.json في فرع main",
+   "reveal_at": "auto",
+   "duration": 28,
+   "narration": "والمشروع الذي سنعمل عليه يبدأ بثلاث حزم: المكتبة نفسها، وأدوات المطوّر معها في الاعتماديات، وإضافة البناء التي تولّد شجرة المسارات. لاحظ أن الإضافة تقع في اعتماديات التطوير، فهي تعمل وقت البناء ولا تُشحن مع التطبيق."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-router-index-p06",
+   "kicker": "تسجيل الإضافة",
+   "kicker_en": "Registering the plugin",
+   "title": "الإضافة في إعدادات البناء",
+   "title_en": "The plugin in the build config",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "الإضافة تسبق إضافة React في الترتيب",
+    "ومعامل target يحدّد إطار العمل المستهدف"
+   ],
+   "code": "import { tanstackRouter } from \"@tanstack/router-plugin/vite\";\n\nplugins: [\n  tanstackRouter({ target: \"react\" }),\n  react(),\n]",
+   "code_caption": "من ملفّ vite.config.ts",
+   "reveal_at": "auto",
+   "duration": 28,
+   "narration": "وتُسجَّل الإضافة في ملفّ إعدادات Vite داخل مصفوفة plugins، وتسبق إضافة React في الترتيب، ومعامل target فيها يحدّد إطار العمل المستهدف. وإعدادات TypeScript صارمة، لأن الأمان النوعي لا أثر له إن كان المشروع نفسه متساهلًا في فحص الأنواع."
+  },
+  {
+   "template": "takeaway",
+   "id": "tanstack-router-index-p07",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What stays with you",
+   "title": "موجّه آمن، ومشروع مهيّأ",
+   "title_en": "A type-safe router, a ready project",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "كل تنقّل مفحوص بالأنواع قبل أن يعمل التطبيق",
+    "التخطيطات والتحميل والذاكرة المؤقتة في مكتبة واحدة",
+    "والتوجيه بالملفات يولّد شجرته بنفسه"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "خلاصة الدرس: TanStack Router موجّه آمن الأنواع بالكامل، وليس إطار عمل، ويجمع التخطيطات المتداخلة والتوجيه بالملفات والتحميل بالتوازي والجلب المسبق والذاكرة المؤقتة وسياقًا مشتركًا ودوال محمّل. والمشروع صار مهيّأً لاستقبال الموجّه."
+  },
+  {
+   "template": "closing",
+   "id": "tanstack-router-index-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التثبيت",
+   "title_en": "Installation",
+   "byline": "الدرس الثاني · التثبيت",
+   "url": "/book/tanstack-router/router/installation",
+   "note": "علي علاء · المكتبة العربية لعلوم الحاسوب",
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "والخطوة التالية في الدرس القادم: إنشاء مشروع جديد، وتثبيت الموجّه فيه من الصفر."
+  }
+ ],
+ "provenance": {
+  "page": "content/tanstack-router/router--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -31,7 +31,7 @@ DBSchema *أداة متقدمة لإدارة قواعد البيانات*. وي�
 
 ولـ DBSchema [توثيق جيد](https://dbschema.com/documentation/). وبالمناسبة، نحن نستخدم جزءًا محدودًا فقط من جميع ميزات هذا البرنامج العميل.
 
-## To ‘reverse engineer’ a diagram (إجراء "الهندسة العكسية" لمخطط)
+## To ‘reverse engineer’ a diagram (إجراء "الهندسة العكسية" لمخطط) {#reverse-engineer-a-diagram}
 
 نستخدم DBSchema عادةً كما يلي: ترسم نموذجًا فيزيائيًا ويولّد DBSchema جميع شيفرة SQL لبناء هذا النموذج في PostgreSQL على الخادم.
 
@@ -135,7 +135,7 @@ FROM ‘u0012047’.course; --and likewise for the table lecturer
 
 #### In DBSchema connect to this schema (الاتصال بهذا المخطط في DBSchema)
 
-فعلنا ذلك بالفعل في بداية الفصل، انظر ["الهندسة العكسية"](#One-scheme-‘reverse-engineering’). واختر المخطط الذي أنشأته للتو!
+فعلنا ذلك بالفعل في بداية الفصل، انظر ["الهندسة العكسية"](#reverse-engineer-a-diagram). واختر المخطط الذي أنشأته للتو!
 
 #### Draw the model in DBSchema (رسم النموذج في DBSchema)
 

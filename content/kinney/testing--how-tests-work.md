@@ -100,7 +100,7 @@ test.fails('works with "test" as well', () => {
 });
 ```
 
-سنتحدّث أكثر عن هذا في قسم [اختبار الشيفرة غير المتزامنة](https://stevekinney.com/courses/testing/testing-asynchronous-code)، لكن إذا أعادت شيفرتك **promise (وعدًا)**، فسينتظر Vitest حتى يُحلّ ذلك الوعد.
+سنتحدّث أكثر عن هذا في قسم [اختبار الشيفرة غير المتزامنة](https://stevekinney.com/courses/testing/testing-asynchronous-code)، لكن إذا أعادت شيفرتك **promise (الوعد)**، فسينتظر Vitest حتى يُحلّ ذلك الوعد.
 
 ```typescript
 test('works with "test" as well', () => {

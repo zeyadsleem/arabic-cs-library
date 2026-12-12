@@ -1,0 +1,208 @@
+{
+ "id": "discrete-math/ch_intro--secintro-intro",
+ "book": "discrete-math",
+ "title": "What Is Discrete Mathematics (ما هي الرياضيات المتقطعة)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 0 (الفصل صفر · مقدّمة وتمهيد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-secintro-intro-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "ما هي الرياضيات المتقطعة؟",
+   "title_en": "What Is Discrete Mathematics?",
+   "title_px": 104,
+   "byline": "الفصل صفر · القسم الأول · أوسكار ليفن",
+   "lede": "الرياضيات المتقطعة تدرس الأشياء المنفصلة: المجموعات، والمتتاليات، والعلاقات، والرسوم البيانية. وهذا القسم يعرّف الموضوع بأربع مسائل صغيرة.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "موضوعات رئيسية"
+    },
+    {
+     "value": "750+",
+     "label": "تمرينًا في الكتاب"
+    },
+    {
+     "value": "549",
+     "label": "صفحة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "نبدأ الكتاب من سؤاله الأول: ما هي الرياضيات المتقطعة؟ الكلمة نفسها هي المفتاح، فالمتقطّع هو المنفصل المتميّز، الشيء الذي يمكن عزله عن غيره. وهذا القسم يعرّف الموضوع بأربع مسائل صغيرة، ثم يبيّن أيّ بنى سنستخدمها في بقية الكتاب."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p02",
+   "kicker": "القسم 0.1 · الفصل 0",
+   "title": "منفصل ومتميّز",
+   "title_en": "Separate and distinct",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "المتقطّع: منفصل ومتميّز كلٌّ على حدة",
+    "تعريفه صعب لأن تعريف الرياضيات نفسه صعب",
+    "فالرياضيات ليست كلها متقطعة"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "فما معنى متقطّع؟ القاموس يقول: منفصل ومتميّز، كل جزء على حدة. لكن تعريف الرياضيات المتقطعة صعب، لأن تعريف الرياضيات نفسه صعب. والرياضيات ليست دراسة الأعداد وحدها، فيها الدوال والخطوط والمثلثات والمتجهات."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p03",
+   "kicker": "مثال من الجبر",
+   "kicker_en": "An interval is not discrete",
+   "title": "الفترة ليست متقطعة",
+   "title_en": "Why an interval is continuous",
+   "title_px": 92,
+   "item_px": 30,
+   "item_pad": 10,
+   "code": "f(x) = x^2       x any real number\n\nrange = [0, inf)      not discrete\n  0.5, 0.25, 0.125 ... all in it\n\nrange = {0, 1, 2, 3}  discrete, each apart",
+   "items": [
+    "مدى الدالة التربيعية فترة متصلة",
+    "بين أي عددين فيها أعداد لا نهائية",
+    "والمتقطّع يقفز ولا يتصل"
+   ],
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "خذ دالة بسيطة: f من x تساوي x تربيع، من أجل كل عدد حقيقي. مداها هو الفترة من صفر إلى ما لا نهاية، وهي ليست متقطعة: بين أي عددين فيها أعداد لا نهائية تنتمي إليها أيضًا. أما مدى عدد الأبناء فمنفصل: صفر، واحد، اثنان، ثلاثة، أربعة، ولا أحد لديه واحد فاصلة ثلاثة وعشرين ابنًا."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p04",
+   "kicker": "ما ندرسه في الكتاب",
+   "kicker_en": "Discrete structures",
+   "title": "البنى المتقطعة",
+   "title_en": "Sets, functions, sequences, graphs",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مجموعات (sets) ودوال (functions)",
+    "متتاليات (sequences) وعلاقات (relations)",
+    "ورسوم بيانية (graphs): عُقد وحواف",
+    "دراستها محور هذا الكتاب"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "وهناك كائنات متقطعة كثيرة غير مجموعات الأعداد: المجموعات، والدوال، والمتتاليات، والعلاقات، والرسوم البيانية بمعنى العقد والحواف. ودراسة هذه البنى هي محور الرياضيات المتقطعة وهذا الكتاب، وسبب دراستها أنها تتيح لنا نمذجة مسائل من العالم الحقيقي."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p05",
+   "kicker": "المسألتان الأولى والثانية",
+   "kicker_en": "Counting and sequences",
+   "title": "المصافحات والوجبات",
+   "title_en": "Pairs from a set, and a growing sequence",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 14,
+   "code": "{1, 2, 3}  ->  (1,2) (1,3) (2,3)     3 pairs\n{1, ..., 10}                            45 pairs\n\nhot dogs: 1, 3, 5, 7, ...      plus 2 each time\ncontestant 26:  51           total: 676",
+   "code_caption": "عدّ الأزواج، ثم متتالية تزيد اثنين كل مرة",
+   "items": [
+    "عشرة أشخاص يتصافح كل زوج مرة واحدة",
+    "السؤال: كم زوجًا نكوّن من المجموعة؟",
+    "وكل متسابق يأكل وجبتين أكثر من سابقه"
+   ],
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "ولنشعر بالموضوع بأربع مسائل. الأولى: عشرة أشخاص في حفلة، يتصافح كل واحد مع كل الآخرين مرة واحدة. فكم زوجًا نكوّن من مجموعة من عشرة عناصر؟ الجواب خمس وأربعون. والثانية: متسابقون يأكل كل منهم وجبتين أكثر من سابقه، فكم يأكل السادس والعشرون؟ واحد وخمسون."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p06",
+   "kicker": "المسألتان الثالثة والرابعة",
+   "kicker_en": "Logic and graphs",
+   "title": "الصندوقان والبلدات",
+   "title_en": "Truth values, and roads without crossings",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "صندوقان، وعلى كل منهما رسالة",
+    "لكل عبارة قيمة: صادقة أو كاذبة",
+    "خمس بلدات، وطريق بين كل زوج منها",
+    "هل تُرسم الطرق كلها بلا تقاطع؟"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "والمسألة الثالثة عن المنطق: صندوقان، وعلى كل منهما رسالة، ولا تعرف أيّهما صادقة. ولكل عبارة قيمة واحدة: صادقة أو كاذبة، ولا شيء بينهما. والرابعة عن الرسم البياني: خمس بلدات تريد طريقًا بين كل زوج، بلا تقاطع. ولكل بلدة أربعة طرق، فمجموع الحواف عشرة."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-secintro-intro-p07",
+   "kicker": "خريطة الكتاب",
+   "kicker_en": "The four main topics",
+   "title": "الموضوعات الأربعة",
+   "title_en": "Combinatorics, sequences, logic, graphs",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "التوافيق (combinatorics): كيف نعدّ",
+    "المتتاليات (sequences): كيف تنمو",
+    "المنطق الرمزي (logic): كيف نستدلّ",
+    "نظرية الرسوم (graphs): كيف نمثّل"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "فهذه المسائل الأربع هي الموضوعات الأربعة الرئيسية في الكتاب: التوافيق، أي نظرية الطرق التي تدمج بها الأشياء وكيف نعدّها، ثم المتتاليات، فالمنطق الرمزي، فنظرية الرسوم البيانية. ومنها أيضًا الجبر المجرد ونظرية الأعداد."
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-secintro-intro-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أفضل طريقة أن تمارسها",
+   "title_en": "The best way to learn it is to do it",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المتقطّع: عناصر منفصلة لا متصلة",
+    "والبنى: مجموعات ودوال ومتتاليات ورسوم",
+    "وأفضل طريقة للتعلّم أن تمارسها"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "خلاصة القسم: المتقطّع عناصر منفصلة لا متصلة، والبنى التي سندرسها مجموعات ودوال ومتتاليات وعلاقات ورسوم بيانية. وأفضل طريقة لتعلّم هذا كله أن تمارسها."
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-secintro-intro-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البنى المتقطعة",
+   "title_en": "Discrete Structures",
+   "title_px": 92,
+   "byline": "القسم 0.2 · نظرة سريعة على البنى",
+   "url": "/book/discrete-math/ch_intro/secintro-structures",
+   "note": "Discrete Mathematics: An Open Introduction — Oscar Levin",
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "وفي القسم التالي نلقي نظرة سريعة على أنواع البنى المتقطعة التي سنستخدمها في الكتاب: المجموعات، والدوال، والمتتاليات."
+  }
+ ],
+ "provenance": {
+  "page": "content/discrete-math/ch_intro--secintro-intro.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
