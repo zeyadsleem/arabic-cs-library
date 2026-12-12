@@ -26,18 +26,24 @@ class GluedLatin(unittest.TestCase):
         self.assertEqual(len(found), 1)
         self.assertIn("glues Arabic", found[0])
 
-    def test_the_tatweel_prefix_is_caught_too(self):
-        # "\u0644\u0640C" draws the lam and its tatweel against the C and reads
-        # as "CJ" on the card; a space after the tatweel is the fix.
-        found = qc.gate_text(items("\u0644\u0640C"))
-        self.assertEqual(len(found), 1)
-        self.assertIn("glues Arabic", found[0])
-
     def test_a_space_between_them_passes(self):        self.assertEqual(qc.gate_text(items("\u0648 hono/adapter")), [])
 
     def test_an_arabic_letter_next_to_arabic_is_fine(self):
         self.assertEqual(qc.gate_text(items("\u0648\u0633\u0627\u0626\u0644 \u0627\u0644\u0625\u0631\u062c\u0627\u0639")), [])
 
+    def test_the_tatweel_prefix_passes_on_purpose(self):
+        # "بـJavaScript" is the page's own convention: the tatweel keeps the ب
+        # connected before a Latin glyph, and a rendered poster carrying it reads
+        # correctly. Do not "fix" this gap: only a bare Arabic letter loses its
+        # joining form.
+        for text in ("\u0628\u0640JavaScript", "\u0628\u0640 JavaScript",
+                     "\u0627\u0644\u0639\u0645\u064a\u0644 \u0628\u0640JavaScript\u060c \u0648\u0627\u0644\u062e\u0627\u062f\u0645 \u0628\u0640Rust"):
+            self.assertEqual(qc.gate_text(items(text)), [], text)
+
+    def test_a_bare_waw_still_fails(self):
+        found = qc.gate_text(items("\u0648JavaScript"))
+        self.assertEqual(len(found), 1)
+        self.assertIn("glues Arabic", found[0])
 
 class Backtick(unittest.TestCase):
     def test_a_backtick_in_an_item_is_caught(self):
