@@ -4,14 +4,62 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "CPU",
+      "ar": "معالج",
+      "firstPage": "concurrency--index",
+      "firstSection": ""
+    },
+    {
+      "en": "CSP",
+      "ar": "العمليات التسلسلية المتواصلة",
+      "firstPage": "concurrency--index",
+      "firstSection": ""
+    },
+    {
+      "en": "CTR",
+      "ar": "نمط العدّاد",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Generality"
+    },
+    {
+      "en": "I/O",
+      "ar": "إدخال/إخراج",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
+      "en": "addressable",
+      "ar": "قابل لأخذ عنوان",
+      "firstPage": "methods--index",
+      "firstSection": "Pointers vs. Values"
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
       "en": "arrays",
       "ar": "مصفوفات",
       "firstPage": "data--index",
       "firstSection": "Constructors and composite literals"
     },
     {
+      "en": "basic literal",
+      "ar": "قيمة أساسية",
+      "firstPage": "semicolons--index",
+      "firstSection": ""
+    },
+    {
       "en": "blank identifier",
       "ar": "معرِّف فارغ",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
+      "en": "channel",
+      "ar": "قناة",
       "firstPage": "control-structures--index",
       "firstSection": "for"
     },
@@ -26,6 +74,31 @@
       "ar": "قنوات القنوات",
       "firstPage": "data--index",
       "firstSection": "Allocation with make"
+    },
+    {
+      "en": "closures",
+      "ar": "إغلاقية",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
+      "en": "collection",
+      "ar": "مجموعة",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Interfaces",
+      "note": "the page uses مجموعة for both collection and set; the English term is what separates them"
+    },
+    {
+      "en": "comma operator",
+      "ar": "معامل فاصلة",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
+      "en": "concrete",
+      "ar": "قيمة محدّدة",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Interface conversions and type assertions"
     },
     {
       "en": "constants",
@@ -46,6 +119,48 @@
       "firstSection": "Conversions"
     },
     {
+      "en": "data races",
+      "ar": "مسابقة بيانات",
+      "firstPage": "concurrency--index",
+      "firstSection": ""
+    },
+    {
+      "en": "demultiplexing",
+      "ar": "فصل إشاري",
+      "firstPage": "concurrency--index",
+      "firstSection": "Channels of channels"
+    },
+    {
+      "en": "dot",
+      "ar": "نقطة",
+      "firstPage": "web-server--index",
+      "firstSection": ""
+    },
+    {
+      "en": "enumerated",
+      "ar": "ثابت معدَّد",
+      "firstPage": "initialization--index",
+      "firstSection": "Constants"
+    },
+    {
+      "en": "escaping",
+      "ar": "تهريب",
+      "firstPage": "web-server--index",
+      "firstSection": ""
+    },
+    {
+      "en": "forwarding methods",
+      "ar": "دوال تمرير",
+      "firstPage": "embedding--index",
+      "firstSection": ""
+    },
+    {
+      "en": "function literal",
+      "ar": "دالة حرفية",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
       "en": "generality",
       "ar": "عمومية",
       "firstPage": "control-structures--index",
@@ -62,6 +177,24 @@
       "ar": "خيوط متوازية",
       "firstPage": "concurrency--index",
       "firstSection": "Goroutines"
+    },
+    {
+      "en": "hash",
+      "ar": "تجزئة",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Generality"
+    },
+    {
+      "en": "identifier",
+      "ar": "مُعرِّف",
+      "firstPage": "semicolons--index",
+      "firstSection": ""
+    },
+    {
+      "en": "interface",
+      "ar": "واجهة",
+      "firstPage": "control-structures--index",
+      "firstSection": "Type switch"
     },
     {
       "en": "interface conversions and type assertions",
@@ -88,10 +221,34 @@
       "firstSection": "Interfaces"
     },
     {
+      "en": "label",
+      "ar": "تسمية",
+      "firstPage": "control-structures--index",
+      "firstSection": ""
+    },
+    {
+      "en": "leaky bucket",
+      "ar": "دلوّة متسرّبة",
+      "firstPage": "concurrency--index",
+      "firstSection": "A leaky buffer"
+    },
+    {
       "en": "leaky buffer",
       "ar": "مخزن متسرّب",
       "firstPage": "concurrency--index",
       "firstSection": "A leaky buffer"
+    },
+    {
+      "en": "lexer",
+      "ar": "مُحلِّل",
+      "firstPage": "semicolons--index",
+      "firstSection": ""
+    },
+    {
+      "en": "map",
+      "ar": "خريطة",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
     },
     {
       "en": "maps",
@@ -100,10 +257,28 @@
       "firstSection": "Constructors and composite literals"
     },
     {
+      "en": "marshaling",
+      "ar": "ترميز",
+      "firstPage": "the-blank-identifier--index",
+      "firstSection": "Interface checks"
+    },
+    {
+      "en": "matrices",
+      "ar": "مصفوفات",
+      "firstPage": "data--index",
+      "firstSection": "Slices"
+    },
+    {
       "en": "multiple return values",
       "ar": "عوائد متعددة",
       "firstPage": "functions--index",
       "firstSection": "Multiple return values"
+    },
+    {
+      "en": "mutex",
+      "ar": "قفل",
+      "firstPage": "functions--index",
+      "firstSection": "defer"
     },
     {
       "en": "named result parameters",
@@ -136,10 +311,28 @@
       "firstSection": "Printing"
     },
     {
+      "en": "processes",
+      "ar": "عملية",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
       "en": "redeclaration and reassignment",
       "ar": "إعادة التصريح وإعادة الإسناد",
       "firstPage": "control-structures--index",
       "firstSection": "Redeclaration and reassignment"
+    },
+    {
+      "en": "set",
+      "ar": "مجموعة",
+      "firstPage": "data--index",
+      "firstSection": "Maps"
+    },
+    {
+      "en": "slice",
+      "ar": "شريحة",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
     },
     {
       "en": "slices",
@@ -148,10 +341,46 @@
       "firstSection": "switch"
     },
     {
+      "en": "streaming ciphers",
+      "ar": "تعمية متدفّقة",
+      "firstPage": "interfaces-and-types--index",
+      "firstSection": "Generality"
+    },
+    {
+      "en": "string",
+      "ar": "نص",
+      "firstPage": "control-structures--index",
+      "firstSection": "for"
+    },
+    {
+      "en": "struct",
+      "ar": "بنية",
+      "firstPage": "formatting--index",
+      "firstSection": ""
+    },
+    {
+      "en": "synchronization primitives",
+      "ar": "أدوات تزامن",
+      "firstPage": "concurrency--index",
+      "firstSection": ""
+    },
+    {
+      "en": "threads",
+      "ar": "خيط",
+      "firstPage": "concurrency--index",
+      "firstSection": "Goroutines"
+    },
+    {
       "en": "two-dimensional slices",
       "ar": "شرائح ثنائية البُعد",
       "firstPage": "data--index",
       "firstSection": "Two-dimensional slices"
+    },
+    {
+      "en": "type assertion",
+      "ar": "تأكيد النوع",
+      "firstPage": "control-structures--index",
+      "firstSection": "Type switch"
     },
     {
       "en": "type switch",
