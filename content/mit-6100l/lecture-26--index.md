@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**extras (إضافات)**: **lists in memory (القوائم في الذاكرة)**، و**hashing (التجزئة)**، و**simulations (المحاكاة)**، و**wrap-up (الختام)**.
+**extras (إضافات)**: **lists in memory (القوائم في الذاكرة)**، و**hashing (التجزئة)**، و**simulations (المحاكاة)**، و**wrap-up (ختام المقرر)**.
 
 ## Lecture materials (مواد المحاضرة)
 
