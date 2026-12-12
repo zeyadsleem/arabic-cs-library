@@ -235,10 +235,19 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
             post = f",volume={raise_db:+.2f}dB" if abs(raise_db) > 0.005 else ""
             return ln + pre + f",alimiter=limit={limit}:level=disabled" + post
 
+        # A killed mux must not leave a complete-looking mp4 at the final path.
+        # The raise below encodes a second file and renames it over the first; when
+        # that second encode is interrupted, the pre-raise file stays behind
+        # measuring about 0.2 dB quiet, which is inside the audio gate's band and
+        # passes every other gate. It happened twice on mooc/part-8: the delivered
+        # file read -16.17 LUFS where the raise had been aiming at -16.00, and the
+        # build before it had looked finished. So the picture is encoded to a
+        # temporary name and only renamed into place by the pass we mean to deliver.
+        final = out_mp4 + ".part.mp4"
         atten, peak, level = 0.0, None, None
         for attempt in range(1, DELIVERED_PEAK_PASSES + 1):
-            encode(chain(atten), out_mp4)
-            peak, level = delivered_stats(out_mp4)
+            encode(chain(atten), final)
+            peak, level = delivered_stats(final)
             if peak is None or peak <= true_peak:
                 if atten > 0:
                     print(f"audio pass {attempt}: delivered {peak} dBTP after "
@@ -251,6 +260,7 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
         else:
             print(f"audio pass {DELIVERED_PEAK_PASSES}: still over the standard, leaving "
                   f"{peak} dBTP for the audio gate to report", flush=True)
+            os.replace(final, out_mp4)
             return out_mp4
 
         # The limiter costs integrated loudness: it shaves the peaks and the level
@@ -268,7 +278,7 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
                 encode(chain(atten, gain), raised)
                 peak2, level2 = delivered_stats(raised)
                 if peak2 is not None and peak2 <= true_peak:
-                    os.replace(raised, out_mp4)
+                    os.replace(raised, final)
                     print(f"audio level: {level:.2f} LUFS at {peak} dBTP, raised "
                           f"{gain:.2f} dB to {level2:.2f} LUFS at {peak2} dBTP",
                           flush=True)
@@ -278,6 +288,7 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
                     print(f"audio level: {level:.2f} LUFS at {peak} dBTP, raising "
                           f"{gain:.2f} dB would deliver {peak2} dBTP, left as it is",
                           flush=True)
+        os.replace(final, out_mp4)
         return out_mp4
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
            "-map", "0:v", "-c", "copy", "-t", f"{total:.3f}",

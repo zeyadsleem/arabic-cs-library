@@ -383,6 +383,16 @@
       "sha256": "52954d30d89c5989f3e69f0bcf8e331672731b9002b71ffc63cc86e65675ef1a",
       "added": "2026-12-12"
     },
+    "/book/hello-algo/chapter_computational_complexity/performance_evaluation/": {
+      "label": "الفيديو الرابع · تقييم كفاءة الخوارزمية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hello-algo--chapter_computational_complexity--performance_evaluation.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--performance_evaluation-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--performance_evaluation.ar.vtt",
+      "duration": "3:09",
+      "bytes": 4590336,
+      "sha256": "44c04f1a43b143a551f1a50023edc1c8e40ea169745d8238a777eb604b0d3fbb",
+      "added": "2026-12-12"
+    },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/chapter_hello_algo--index.mp4",
@@ -613,6 +623,16 @@
       "sha256": "f0dade16e4e62d11c8cac625f7b872cd1c2fd2a6389efe7f72afd7c5a5aee4e7",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/beyond-code/index/": {
+      "label": "الفيديو الثامن · ما وراء الشيفرة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--beyond-code--index.mp4",
+      "poster": "/media/missing-semester/beyond-code--index-poster.jpg",
+      "captions": "/media/missing-semester/beyond-code--index.ar.vtt",
+      "duration": "3:04",
+      "bytes": 5056520,
+      "sha256": "00b390461d47eb34dd8b9af06025b43e159a087351ac558e0b8c62b5a2b3d390",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/command-line-environment/index/": {
       "label": "الفيديو الثاني · بيئة سطر الأوامر",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--command-line-environment--index.mp4",
@@ -833,6 +853,16 @@
       "duration": "2:59",
       "bytes": 4712043,
       "sha256": "ad86dd5665d29539dd1795ca0df367691a81f226dac0af3e7ebd92eb80f17856",
+      "added": "2026-12-12"
+    },
+    "/book/mooc/part-8/1-objects-and-methods/": {
+      "label": "الفيديو الثامن · الكائنات والطرق",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-8--1-objects-and-methods.mp4",
+      "poster": "/media/mooc/part-8--1-objects-and-methods-poster.jpg",
+      "captions": "/media/mooc/part-8--1-objects-and-methods.ar.vtt",
+      "duration": "3:12",
+      "bytes": 5389039,
+      "sha256": "5b834b1034a03cd2131e1fb1956ef08f9afeaf4dc8c997908683f5cc7492a863",
       "added": "2026-12-12"
     },
     "/book/nand2tetris-1/project01/index/": {
