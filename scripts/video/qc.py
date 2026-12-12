@@ -207,33 +207,47 @@ def gate_text(spec):
                     f"{line.strip()!r}; IBM Plex Mono has no glyph for it and "
                     f"renders | and = instead. Draw the tree with indentation, "
                     f"or spell the branch out in words.")
-        for item in scene.get("items") or []:
-            text = str(item).strip()
+        # A card's title goes through esc_mixed too, so it can carry the same
+        # defects: "x داخل وx خارج" shipped on a lecture-08 headline because this
+        # loop only looked at items. Titles are checked with the same rules.
+        fields = ([("title", scene.get("title"))] if scene.get("title") else [])
+        fields += [("item", i) for i in (scene.get("items") or [])]
+        for kind, value in fields:
+            text = str(value).strip()
             glue = GLUED_LATIN.search(text)
             if glue:
                 i = glue.start()
                 problems.append(
-                    f"{sid}: item {text!r} glues Arabic {text[i]!r} to Latin "
+                    f"{sid}: {kind} {text!r} glues Arabic {text[i]!r} to Latin "
                     f"{text[i + 1]!r}; the Arabic letter touches the token and "
                     f"reads as part of it, so 'hono/adapter' shows as "
                     f"'hono/adapterg'. Put a space between them.")
             if TICK in text:
                 problems.append(
-                    f"{sid}: item {text!r} has a backtick; card text is not "
+                    f"{sid}: {kind} {text!r} has a backtick; card text is not "
                     f"markdown, so the tick prints. Write the token without "
                     f"backticks.")
+            if kind != "item":
+                # The glue and the backtick are context-free: they look wrong
+                # wherever they sit. The reordering rules below are not. A title
+                # that ends in two Latin words renders in order, because the
+                # Latin runs are adjacent at the end of the line and bidi treats
+                # them as one run: "مقدمة إلى TanStack Form" was measured on
+                # rendered pixels and reads correctly, so firing on it would be a
+                # false positive that costs a rebuild.
+                continue
             # Two more shapes the worker found by eye on rendered frames, both of
             # them bidi reordering that no pixel check can see.
             if any(ch in text for ch in "<>"):
                 problems.append(
-                    f"{sid}: item {text!r} has an angle bracket outside a code card; "
+                    f"{sid}: {kind} {text!r} has an angle bracket outside a code card; "
                     f"bidi leaves it in the RTL paragraph, so the item reorders to "
                     f"'clause> WHERE table> FROM'. Put the snippet in the card's code "
                     f"block, or write it in words.")
             swapping = _latin_runs_swapping(text)
             if swapping:
                 problems.append(
-                    f"{sid}: item {text!r} runs two Latin phrases with no Arabic "
+                    f"{sid}: {kind} {text!r} runs two Latin phrases with no Arabic "
                     f"between them ({swapping!r}); the paragraph direction orders "
                     f"them, so 'order by' reads 'by order'. Put an Arabic word "
                     f"between them, or make the item one phrase.")
@@ -241,13 +255,13 @@ def gate_text(spec):
             if flipped:
                 if re.search(r"\d\s*[-\u2013\u2014]\s*\d", flipped):
                     problems.append(
-                        f"{sid}: item {text!r} has a number range ({flipped!r}); this "
+                        f"{sid}: {kind} {text!r} has a number range ({flipped!r}); this "
                         f"Chromium reverses it in an RTL paragraph, so '10-20' reads "
                         f"'20-10'. Put a word between the numbers ('بين 10 و20'), or "
                         f"write it with a comma ('10، 20').")
                 else:
                     problems.append(
-                        f"{sid}: item {text!r} has numbers separated only by punctuation "
+                        f"{sid}: {kind} {text!r} has numbers separated only by punctuation "
                         f"({flipped!r}); digits are not isolated in an Arabic run, so the "
                         f"pair swaps, '51 / 2' reading '2 / 51'. Put a word between them, "
                         f"or move the arithmetic into the code block.")

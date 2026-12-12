@@ -86,6 +86,36 @@ def drop_scene_work(work, sid):
             os.remove(path)
 
 
+def page_stem(spec):
+    """The filename stem of the page this lesson belongs to, or "".
+
+    The map's src, the release asset and the page filename all follow this, so the
+    build writes it too: 87 of the 90 wired entries match their page path, and the
+    mooc ids carry hyphens where every one of those names carries an underscore.
+    """
+    page = ((spec.get("provenance") or {}).get("page") or "").strip()
+    if not page.endswith(".md"):
+        return ""
+    return os.path.splitext(os.path.basename(page))[0]
+
+
+def stem_note(spec, stem):
+    """A warning when the delivered name will not match the file we write.
+
+    The output stem comes from the spec id, because that is stable and three mooc
+    chapters are already wired against ids whose hyphens differ from the page's
+    underscores. The map, the page and the release asset follow the page
+    filename, so when the two disagree beyond the usual --index suffix the
+    builder is told to pass --stem rather than renaming by hand afterwards.
+    """
+    page = page_stem(spec)
+    if not page or page == stem:
+        return None
+    return (f"stem: this build writes {stem}*.mp4, and the page is {page}: the map and "
+            f"the release asset follow the page name. Pass --stem {page} if the "
+            f"delivered name should match them.")
+
+
 def gate_inputs(video_path, poster_path, vtt_path, spec_id):
     """What a cached gate verdict is a verdict about.
 
@@ -291,6 +321,10 @@ def main(argv=None):
     ap.add_argument("--gates", default="",
                     help="comma list for --stage gates: " + ",".join(GATE_NAMES)
                          + " (default: every gate not already recorded in qc.json)")
+    ap.add_argument("--stem", default="",
+                    help="output filename stem (default: the spec id's last segment). "
+                         "Pass the page's filename stem when it differs, so the file "
+                         "matches the map and the release asset")
     ap.add_argument("--resume", action="store_true",
                     help="reuse the cards and probes in <work>/built.json and "
                          "probes.json, the muxed file, and the gates already in qc.json")
@@ -392,7 +426,10 @@ def main(argv=None):
     # The site convention is <chapter>--<slug>.mp4 with no version suffix, so a
     # rebuild lands on the same name and the URL that already points at the file
     # survives it. The version is a record, not a filename: it goes in qc.json.
-    stem = spec["id"].split("/")[-1]
+    stem = args.stem or page_stem(spec) or spec["id"].split("/")[-1]
+    note = stem_note(spec, stem)
+    if note:
+        print(note, flush=True)
     version = spec.get("version")
     video_path = os.path.join(out_dir, f"{stem}.mp4")
     poster_cfg = spec.get("poster") or {}

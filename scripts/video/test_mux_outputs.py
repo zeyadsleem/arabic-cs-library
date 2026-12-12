@@ -128,3 +128,23 @@ class GateCache(unittest.TestCase):
 
     def test_a_report_with_no_fingerprint_drops_the_cache(self):
         self.assertFalse(build.cached_gates_are_current({"gates": {"media": []}}, self.fingerprint()))
+
+
+class OutputStem(unittest.TestCase):
+    """The name a build writes should be the name the map already points at."""
+
+    def test_the_stem_comes_from_the_page_filename(self):
+        spec = {"id": "mooc/part-2--1-programming-terminology",
+                "provenance": {"page": "content/mooc/part-2--1-programming_terminology.md"}}
+        self.assertEqual(build.page_stem(spec), "part-2--1-programming_terminology")
+        self.assertIsNone(build.stem_note(spec, build.page_stem(spec)))
+
+    def test_no_page_falls_back_to_the_id_without_a_note(self):
+        spec = {"id": "demo/lesson"}
+        self.assertEqual(build.page_stem(spec), "")
+        self.assertIsNone(build.stem_note(spec, "lesson"))
+
+    def test_a_stem_that_disagrees_with_the_page_is_flagged(self):
+        spec = {"id": "demo/lesson", "provenance": {"page": "content/demo/lesson--index.md"}}
+        note = build.stem_note(spec, "lesson")
+        self.assertIn("--stem lesson--index", note)
