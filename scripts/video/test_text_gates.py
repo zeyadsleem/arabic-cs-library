@@ -75,3 +75,17 @@ class ProvenanceGate(unittest.TestCase):
         found = qc.gate_provenance({"id": "demo/lesson"})
         self.assertEqual(len(found), 1)
         self.assertIn("no provenance.page", found[0])
+
+
+class NumericListIsolation(unittest.TestCase):
+    """A comma list of numbers reverses in an RTL card unless it is isolated."""
+
+    def test_a_comma_list_gets_its_own_direction(self):
+        from scripts.video import scenes
+        html = scenes.esc_mixed("القيم [10, 20, 30] في السجل")
+        self.assertIn('<bdi dir="ltr">10, 20, 30</bdi>', html)
+
+    def test_a_version_number_is_not_a_list(self):
+        from scripts.video import scenes
+        html = scenes.esc_mixed("بايثون 3.11 أسرع")
+        self.assertNotIn("bdi", html)

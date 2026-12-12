@@ -53,9 +53,26 @@ EDGE_NEUTRAL = " \u00ab\u00bb\"'\u2018\u2019\u201c\u201d,\u060c;\u061b:.!?\u061f
 # Latin segment, so a range that reaches the card still reads correctly.
 NUMERIC_RANGE = re.compile(r"\d+\s*[-\u2013\u2014]\s*\d+")
 
+# A list of numbers separated by commas reverses the same way, and this one is
+# worse because the result still looks like a list: "[10, 20, 30]" renders with
+# 30 first in an RTL paragraph, which a reader cannot tell from a list that was
+# written backwards. Measured on a rendered card, not assumed. The comma may be
+# Latin or Arabic; the separator must be a comma, so "Python 3.11" and a decimal
+# point are left alone.
+NUMERIC_LIST = re.compile(
+    r"\d+(?:\s*[,،]\s*\d+){1,}")
+
 
 def _isolate_ranges(html: str) -> str:
-    return NUMERIC_RANGE.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', html)
+    """Keep a numeric run in its own direction inside an RTL paragraph.
+
+    A range ("10-20") and a comma list ("10, 20, 30") both read backwards
+    otherwise. Each is wrapped in a bdi with dir="ltr", which the browser treats
+    as its own paragraph for ordering purposes.
+    """
+    for pattern in (NUMERIC_RANGE, NUMERIC_LIST):
+        html = pattern.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', html)
+    return html
 
 
 def esc_mixed(text: str) -> str:

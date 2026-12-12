@@ -140,3 +140,23 @@ class LatePauseInALongParagraph(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NumericRuns(unittest.TestCase):
+    """A numeric run in an RTL cue reads backwards unless it is isolated."""
+
+    def test_a_comma_list_is_isolated(self):
+        out = captions.to_vtt([(0.0, 2.0, "القيم [10, 20, 30] في السجل")])
+        self.assertIn("\u206610, 20, 30\u2069", out)
+
+    def test_a_range_is_isolated(self):
+        out = captions.to_srt([(0.0, 2.0, "بين 10-20 عنصرًا")])
+        self.assertIn("\u206610-20\u2069", out)
+
+    def test_a_version_number_is_left_alone(self):
+        out = captions.to_vtt([(0.0, 2.0, "بايثون 3.11 أسرع")])
+        self.assertNotIn("\u2066", out)
+
+    def test_text_without_numbers_is_unchanged(self):
+        cue = (0.0, 2.0, "لا أرقام هنا")
+        self.assertEqual(captions.to_vtt([cue]).split("\n")[4], "لا أرقام هنا")
