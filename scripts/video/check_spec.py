@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Check a spec's text before you render or mux anything.
 
-    python3 scripts/video/check-spec.py video/specs/mit-6100l/lecture-08.json
-    python3 scripts/video/check-spec.py video/specs/**/*.json --heads
+    python3 scripts/video/check_spec.py video/specs/mit-6100l/lecture-08.json
+    python3 scripts/video/check_spec.py video/specs/**/*.json --heads
 
 Runs the same rules the build's render gate runs, so a defect is caught on the
 spec instead of on a rendered card that then has to be thrown away:
