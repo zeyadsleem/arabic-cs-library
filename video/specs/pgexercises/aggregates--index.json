@@ -1,0 +1,231 @@
+{
+  "id": "pgexercises/aggregates--index",
+  "book": "pgexercises",
+  "title": "Aggregation (التجميع)",
+  "head_left": "pgexercises (تمارين SQL)",
+  "head_right": "Aggregation (التجميع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/pgexercises/aggregates--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "code_source": "The page's own answer blocks for questions 1, 3, 6, 8, 15 and 16; leading tabs rendered as four spaces, SQL text unchanged"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "pgx-a-p01",
+      "eyebrow": "من الفصل الثالث",
+      "eyebrow_en": "From chapter three",
+      "title": "التجميع",
+      "title_px": 96,
+      "title_en": "Aggregation",
+      "byline": "الفصل الثالث · التجميع",
+      "lede": "كيف تطوي صفوفًا كثيرة في قيمة واحدة، ثم تجمّعها في مجموعات، وتصفّيها، وتحسب داخل نوافذ منها.",
+      "stats": [
+        {
+          "value": "22",
+          "label": "تمرينًا في الفصل"
+        },
+        {
+          "value": "5",
+          "label": "دوال تجميعية أساسية"
+        },
+        {
+          "value": "2",
+          "label": "عائلتان: التجميع والنوافذ"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "في هذا الفصل نتعلم التجميع: كيف نطوي صفوفًا كثيرة في قيمة واحدة، ثم كيف نجمّعها في مجموعات، ونصفّيها، ونحسب داخل نوافذ منها."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p02",
+      "kicker": "أبسط دالة",
+      "kicker_en": "The simplest aggregate",
+      "title": "العدّ يطوي الجدول في رقم",
+      "title_px": 84,
+      "title_en": "Counting folds the table into a number",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "الدالة التجميعية تطوي عمودًا في قيمة واحدة",
+        "هذه العبارة تعدّ صفوف جدول المرافق فتعيد تسعة",
+        "والمجموع والمتوسط والأعلى والأدنى تعمل مثلها"
+      ],
+      "code": "select count(*) from cd.facilities;",
+      "code_caption": "سؤال ١: عدّ عدد المرافق",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نبدأ بأبسط دالة تجميعية: العدّ. هذه العبارة تعدّ كل صفوف جدول المرافق، فتعيد رقمًا واحدًا هو تسعة. ودوال أخرى مثل المجموع والمتوسط والأعلى والأدنى تعمل بالطريقة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p03",
+      "kicker": "ثلاث صيغ",
+      "kicker_en": "Three forms",
+      "title": "ماذا تعدّ بالضبط",
+      "title_px": 84,
+      "title_en": "What exactly is counted",
+      "items": [
+        "الصيغة الأولى تعدّ كل صفوف مجموعة النتائج",
+        "والصيغة الثانية تعدّ القيم غير الفارغة في عمود",
+        "والصيغة الثالثة تعدّ القيم المختلفة وحدها"
+      ],
+      "reveal_at": "auto",
+      "duration": 23,
+      "narration": "وللدالة الواحدة ثلاث صيغ: صيغة تعدّ الصفوف كلها، وصيغة تعدّ القيم غير الفارغة في عمود، وصيغة تعدّ القيم المختلفة وحدها. والفرق بينها يظهر فورًا حين يكون في العمود قيم فارغة أو مكرّرة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p04",
+      "kicker": "كتلة التجميع",
+      "kicker_en": "The GROUP BY block",
+      "title": "قيمة لكل مجموعة",
+      "title_px": 84,
+      "title_en": "One value per group",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "الدالة وحدها تعطي قيمة واحدة للجدول كله",
+        "كتلة التجميع تقسم الصفوف بحسب عمود",
+        "فتُشغّل الدالة على كل مجموعة وحدها",
+        "وتنتج صفًا واحدًا لكل قيمة مميزة"
+      ],
+      "code": "select recommendedby, count(*)\n    from cd.members\n    where recommendedby is not null\n    group by recommendedby\norder by recommendedby;",
+      "code_caption": "سؤال ٣: عدد التوصيات لكل عضو",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "لكننا غالبًا لا نريد قيمة واحدة للجدول كله. كتلة التجميع تقسم الصفوف بحسب عمود، وتشغّل الدالة على كل مجموعة وحدها، فينتج صف واحد لكل قيمة مميزة في ذلك العمود."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p05",
+      "kicker": "أكثر من عمود",
+      "kicker_en": "More than one column",
+      "title": "التجميع على عمودين",
+      "title_px": 84,
+      "title_en": "Grouping on two columns",
+      "items": [
+        "التجميع يجوز بأكثر من عمود واحد",
+        "دالة استخراج الشهر تسحب الشهر من الطابع الزمني",
+        "ونجمّع بحسب المرفق والشهر معًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "ويمكن التجميع بأكثر من عمود. هنا نستخرج الشهر من الطابع الزمني، ونجمّع بحسب المرفق والشهر معًا، فينتج صف لكل زوج منهما، بدل صف لكل مرفق وحده."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p06",
+      "kicker": "التصفية بعد التجميع",
+      "kicker_en": "Filtering after grouping",
+      "title": "لماذا لا تكفي كتلة WHERE",
+      "title_px": 84,
+      "title_en": "Why WHERE is not enough",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "كتلة WHERE تصفّي الصفوف قبل التجميع",
+        "وكتلة HAVING تصفّي المجموعات بعد التجميع",
+        "فلا تخلط بينهما في الاستعلام نفسه"
+      ],
+      "code": "select facid, sum(slots) as \"Total Slots\"\n        from cd.bookings\n        group by facid\n        having sum(slots) > 1000\n        order by facid",
+      "code_caption": "سؤال ٨: المرافق التي تجاوزت ألف شريحة",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "ولتصفية ناتج التجميع نفسه نستخدم كتلة HAVING، لا كتلة WHERE. الأولى تصفّي بعد التجميع، والثانية تصفّي الصفوف قبل أن تصل إلى الدالة التجميعية."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p07",
+      "kicker": "دوال النافذة",
+      "kicker_en": "Window functions",
+      "title": "الحساب بلا طيّ الصفوف",
+      "title_px": 84,
+      "title_en": "Compute without folding the rows",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "دالة النافذة تحسب على مجموعة بلا حذف صفوفها",
+        "وتحدد كلمتا التقسيم القسم الذي تُحسب عليه",
+        "فتظهر النتيجة في كل صف من صفوف القسم"
+      ],
+      "code": "select count(*) over(partition by date_trunc('month',joindate)),\n    firstname, surname\n    from cd.members\norder by joindate",
+      "code_caption": "سؤال ١٥: عدد الأعضاء في كل صف",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "ثم تأتي دوال النافذة: الدالة نفسها، لكن بلا طيّ الصفوف. نحدد القسم بكلمتين: PARTITION BY، فيُحسب العدد داخل كل قسم، ويظهر في كل صف من صفوف ذلك القسم."
+    },
+    {
+      "template": "section",
+      "id": "pgx-a-p08",
+      "kicker": "ترتيب داخل النافذة",
+      "kicker_en": "Ordering inside the window",
+      "title": "قائمة مرقّمة بلا فجوات",
+      "title_px": 84,
+      "title_en": "A numbered list with no gaps",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "الترتيب داخل النافذة يمدّها حتى الصف الحالي",
+        "ودالة رقم الصف تعطي ترقيمًا متزايدًا بلا فجوات",
+        "ورقم الصف ليس معرّف العضو ولا يعتمد عليه"
+      ],
+      "code": "select row_number() over(order by joindate), firstname, surname\n    from cd.members\norder by joindate",
+      "code_caption": "سؤال ١٦: قائمة مرقّمة بالأعضاء",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "وبإضافة ترتيب داخل النافذة تتغير حدودها: تمتد من أول القسم إلى الصف الحالي. ودالة رقم الصف تعطينا قائمة مرقّمة بلا فجوات، ورقمها لا علاقة له بمعرّف العضو."
+    },
+    {
+      "template": "takeaway",
+      "id": "pgx-a-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "What this chapter leaves you with",
+      "title": "من الصفوف إلى الجواب",
+      "title_px": 84,
+      "title_en": "From rows to an answer",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "الدالة التجميعية تطوي صفوفًا في قيمة واحدة",
+        "وكتلة التجميع تعيد ترتيب الصفوف مجموعات",
+        "وكتلة HAVING تصفّي المجموعات لا الصفوف",
+        "ودوال النافذة تحسب على مجموعة بلا طيّها"
+      ],
+      "note": "التجميع هو ما ينقلك من حفظ البيانات إلى طرح أسئلة تُبنى عليها قرارات.",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "خلاصة الفصل: الدالة التجميعية تطوي صفوفًا في قيمة واحدة، وكتلة التجميع تعيد ترتيب الصفوف مجموعات، وكتلة HAVING تصفّي المجموعات لا الصفوف، ودوال النافذة تحسب على مجموعة بلا أن تطويها."
+    },
+    {
+      "template": "closing",
+      "id": "pgx-a-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تعديل البيانات",
+      "title_px": 96,
+      "byline": "الفصل الرابع · تعديل البيانات",
+      "url": "/book/pgexercises/updates/index/",
+      "note": "pgexercises",
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "في الفصل التالي ننتقل من القراءة إلى الكتابة: كيف نضيف صفوفًا ونحدّثها ونحذفها، وكيف نحمي التغيير داخل معاملة واحدة. تابع معنا."
+    }
+  ]
+}
