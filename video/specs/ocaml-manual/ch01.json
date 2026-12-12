@@ -1,0 +1,243 @@
+{
+  "id": "ocaml-manual/ch01",
+  "book": "ocaml-manual",
+  "title": "The core language (اللغة الأساسية)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 1 · The core language (الفصل الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/ocaml-manual/ch01--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "ocaml-manual-ch01-p01",
+      "eyebrow": "الفصل الأول",
+      "eyebrow_en": "Chapter 1",
+      "title": "اللغة الأساسية",
+      "title_en": "The core language",
+      "title_px": 118,
+      "byline": "دليل لغة OCaml · INRIA ومساهمو OCaml",
+      "lede": "أول ما يلقاه القارئ في الدليل: جلسة في النظام التفاعلي، ثم الأنواع والدوال والبنى التي يقوم عليها الكتاب كله.",
+      "stats": [
+        {
+          "value": "37",
+          "label": "فصلًا بعد التصدير"
+        },
+        {
+          "value": "11",
+          "label": "قسمًا في هذا الفصل"
+        },
+        {
+          "value": "1158",
+          "label": "صفحة في الدليل"
+        },
+        {
+          "value": "5.5",
+          "label": "إصدار اللغة الموثَّق"
+        }
+      ],
+      "duration": 27.0,
+      "reveal_at": "auto",
+      "narration": "نبدأ من الفصل الأول في دليل لغة OCaml، وهو الفصل الذي يفتح الكتاب: مقدّمة تعليمية إلى اللغة الأساسية. لا يفترض خبرة سابقة بلغات البرمجة الوظيفية، بل خبرة بلغة تقليدية مثل C أو Java."
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p02",
+      "kicker": "القسم 1.1",
+      "kicker_en": "Section 1.1",
+      "title": "المفسّر يجيب فورًا",
+      "title_en": "The toplevel answers at once",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 10,
+      "items": [
+        "العبارة تنتهي بفاصلتين منقوطتين",
+        "النظام يترجم وينفّذ ثم يطبع الناتج",
+        "القيمة والنوع يظهران معًا"
+      ],
+      "code": "# 1 + 2 * 3;;\n\n- : int = 7\n\n# let pi = 4.0 *. atan 1.0;;\n\nval pi : float = 3.14159265358979312",
+      "code_caption": "جلسة في النظام التفاعلي",
+      "duration": 24.0,
+      "reveal_at": "auto",
+      "narration": "نبدأ من النظام التفاعلي. تكتب عبارة تنتهي بفاصلتين منقوطتين، فيترجمها النظام فورًا وينفّذها ويطبع ناتج التقييم. واحد زائد اثنين في ثلاثة يعطي سبعة، والنوع int مكتوب إلى جانب القيمة.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p03",
+      "kicker": "القسم 1.1",
+      "kicker_en": "Section 1.1",
+      "title": "النوع يُستنتج من الاستعمال",
+      "title_en": "The type is inferred from use",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 10,
+      "items": [
+        "لا تصريح بأنواع وسائط الدالة",
+        "النظام يستنتج النوع من طريقة استعمالها",
+        "كل عبارة تحمل قيمة ونوعًا"
+      ],
+      "code": "# let square x = x *. x;;\n\nval square : float -> float = <fun>\n\n# square (sin pi) +. square (cos pi);;\n\n- : float = 1.",
+      "code_caption": "الدالة square ونوعها",
+      "duration": 23.0,
+      "reveal_at": "auto",
+      "narration": "القيمة والنوع يظهران معًا في كل عبارة. عرّفنا هنا الدالة square بلا تصريح بأنواع وسائطها، فاستنتج النظام أنها تأخذ عدد فاصلة وتُعيد عدد فاصلة. هذا هو استدلال الأنواع.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p04",
+      "kicker": "القسم 1.1",
+      "kicker_en": "Section 1.1",
+      "title": "نوعان لا يختلطان",
+      "title_en": "Two types that never mix",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأعداد الصحيحة وأعداد الفاصلة نوعان مختلفان",
+        "لكل نوع معاملاته الحسابية الخاصة",
+        "خلط النوعين خطأ يرفضه المصرِّف"
+      ],
+      "code": "# 1.0 * 2;;\n\nError: The constant 1.0 has type float but an expression was expected of type\n         int",
+      "code_caption": "خطأ يوقفه المصرِّف",
+      "extra_css": ".code pre{font-size:22px}",
+      "duration": 22.0,
+      "reveal_at": "auto",
+      "narration": "لكنّ الأعداد الصحيحة وأعداد الفاصلة نوعان مختلفان، ولكل نوع معاملاته الحسابية. ضرب عدد فاصلة في عدد صحيح ليس تعبيرًا صحيحًا، فيرفضه المصرِّف ويسمّي النوعين المتعارضين."
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p05",
+      "kicker": "القسم 1.2",
+      "kicker_en": "Section 1.2",
+      "title": "القوائم تُبنى ولا تُعدَّل",
+      "title_en": "Lists are built, never edited",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "القوائم والأزواج والمصفوفات جاهزة",
+        "القائمة تُكتب بين قوسين أو تُبنى بالإضافة",
+        "لا تعديل في المكان: كل عملية تبني قائمة جديدة"
+      ],
+      "code": "# let l = [\"is\"; \"a\"; \"tale\"; \"told\"; \"etc.\"];;\n\nval l : string list = [\"is\"; \"a\"; \"tale\"; \"told\"; \"etc.\"]\n\n# \"Life\" :: l;;",
+      "code_caption": "قائمة نصية وإضافة إلى مقدّمتها",
+      "duration": 23.0,
+      "reveal_at": "auto",
+      "narration": "بنى البيانات الجاهزة تشمل القوائم والمصفوفات والأزواج. القائمة تُكتب بين قوسين، أو تُبنى بإضافة عنصر إلى مقدّمة قائمة موجودة. وهي غير قابلة للتعديل: كل عملية تبني قائمة جديدة."
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p06",
+      "kicker": "القسم 1.3",
+      "kicker_en": "Section 1.3",
+      "title": "الدوال قيم كاملة",
+      "title_en": "Functions are values",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 10,
+      "items": [
+        "الدوال تُمرَّر وسائط وتُعاد نتائج",
+        "تركيب دالتين دالة جديدة",
+        "الدالة List.map تعمل على كل عنصر"
+      ],
+      "code": "# let compose f g = fun x -> f (g x);;\n\nval compose : ('a -> 'b) -> ('c -> 'a) -> 'c -> 'b = <fun>\n\n# List.map (fun n -> n * 2 + 1) [0;1;2;3;4];;\n\n- : int list = [1; 3; 5; 7; 9]",
+      "code_caption": "التركيب والتطبيق على قائمة",
+      "duration": 23.0,
+      "reveal_at": "auto",
+      "narration": "الدوال في OCaml قيم كاملة: تُمرَّر وسائط وتُعاد نتائج. الدالة compose تأخذ دالتين وتُعيد دالتهما المركّبة، والدالة List.map تطبّق دالة على كل عنصر وتُعيد قائمة النتائج.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p07",
+      "kicker": "القسم 1.4",
+      "kicker_en": "Section 1.4",
+      "title": "السجلات والمتغيّرات",
+      "title_en": "Records and variants",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 10,
+      "items": [
+        "السجل يجمع حقولًا بأسمائها",
+        "المتغيّر يعدّد الصور الممكنة للقيمة",
+        "كلتاهما تُعرَّف بالتصريح type"
+      ],
+      "code": "# type ratio = {num: int; denom: int};;\n\ntype ratio = { num : int; denom : int; }\n\n# let add_ratio r1 r2 =\n    {num = r1.num * r2.denom + r2.num * r1.denom;\n     denom = r1.denom * r2.denom};;",
+      "code_caption": "سجل لنوع الأعداد النسبية",
+      "duration": 24.0,
+      "reveal_at": "auto",
+      "narration": "ولبنى البيانات التي تعرّفها بنفسك تصريح type. السجل يجمع حقولًا بأسمائها كما في نوع ratio. والمتغيّر يعدّد الصور الممكنة للقيمة، وكل صورة تُبنى ببانٍ يبدأ بحرف كبير.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch01-p08",
+      "kicker": "القسم 1.4",
+      "kicker_en": "Section 1.4",
+      "title": "قيمة أو خطأ أو غياب",
+      "title_en": "A value, an error, or nothing",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الباني يبدأ بحرف كبير ليميّز الحالة",
+        "مطابقة الأنماط تفحص الحالات كلها",
+        "نوع option يمثّل قيمة أو غيابها"
+      ],
+      "code": "# type number = Int of int | Float of float | Error;;\n\n# add_num (Int 123) (Float 3.14159);;\n\n- : number = Float 126.14159",
+      "code_caption": "متغيّر يجمع حالتين وخطأً",
+      "duration": 25.0,
+      "reveal_at": "auto",
+      "narration": "نوع number مثال على المتغيّر: إمّا عدد صحيح، أو عدد فاصلة، أو خطأ. ومطابقة الأنماط تفحص الحالات كلها، فيعرف المصرِّف أنك لم تنسَ حالة. والنوع option يمثّل قيمة أو غيابها بلا استثناء."
+    },
+    {
+      "template": "takeaway",
+      "id": "ocaml-manual-ch01-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "Chapter summary",
+      "title": "ما يبقى من هذا الفصل",
+      "title_en": "What stays with you",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "كل عبارة تحمل قيمة ونوعًا معًا",
+        "النوع يُستنتج من طريقة الاستعمال",
+        "الدوال قيم تُمرَّر وتُعاد",
+        "البنى التي تعرّفها تُصرَّح وتُفحص بالمطابقة"
+      ],
+      "duration": 24.0,
+      "reveal_at": "auto",
+      "narration": "ما يبقى من هذا الفصل أربعة أشياء: كل عبارة تحمل قيمة ونوعًا، والنوع يُستنتج من طريقة الاستعمال، والدوال قيم تُمرَّر وتُعاد، والبنى التي تعرّفها تُصرَّح بـ type وتُفحص بمطابقة الأنماط."
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch01-p10",
+      "eyebrow": "الفصل التالي",
+      "eyebrow_en": "The next chapter",
+      "title": "نظام الوحدات",
+      "byline": "Chapter 2: The module system (الفصل 2: نظام الوحدات)",
+      "url": "https://ocaml.org/manual/5.5/",
+      "note": "دليل لغة OCaml · INRIA ومساهمو OCaml",
+      "duration": 20.0,
+      "reveal_at": "auto",
+      "narration": "هذا الفصل يفتح الكتاب كله. في الفصل الثاني ننتقل إلى نظام الوحدات، وهو ما يبني به OCaml البرامج الكبيرة من أجزاء صغيرة. والدليل كامل على موقع ocaml.org."
+    }
+  ]
+}
