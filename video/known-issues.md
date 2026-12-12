@@ -99,3 +99,16 @@ cache will not redo them.
     $ python3 scripts/video/build.py --spec ... --out ... --stage mux --resume
 
 Reported by the worker that built /book/mit-6100l/lecture-05/index/, 2026-12-12.
+
+## hono/guides, one caption cue sits about a second early at 15.1 chars/second
+
+`/book/hono/guides/index/` ships captions where cue 17 runs at 15.1 chars/second
+against the 24 ceiling, so the gate passes it. These clips speak at 10-11
+chars/second, which means one cue probably starts about a second before its
+words. That is under the ceiling, so it is not a caption-layout bug: the sentence
+needs splitting at a clause in the spec and the clip re-voiced, and nobody is
+spending a re-voice on it now. Recorded so the next pass over hono knows.
+
+Measured 2026-12-12, after regenerating the four hono sidecars on main's caption
+rule: concepts 21.1 -> 12.1 chars/second, middleware-builtin cue 11 starts 1.72s
+later, helpers and guides came out byte-identical and were left alone.

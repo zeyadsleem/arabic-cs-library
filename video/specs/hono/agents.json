@@ -1,0 +1,201 @@
+{
+ "id": "hono/agents--index",
+ "book": "hono",
+ "title": "Hono for Coding Agents (هونو لوكلاء البرمجة)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Chapter by chapter · Hono for Coding Agents (فصلًا فصلًا · الوكلاء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.2
+ },
+ "provenance": {
+  "page": "content-src/hono/agents--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-agents-p01",
+   "eyebrow": "الوكلاء",
+   "eyebrow_en": "Agents",
+   "title": "هونو لوكلاء البرمجة",
+   "title_en": "Hono for Coding Agents",
+   "title_px": 104,
+   "byline": "إطار صغير تعرفه الآلة قبل أن تقرأه",
+   "lede": "الواجهة صغيرة ومبنية على معايير الويب، فمعظمها معروف للوكيل سلفًا.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أوامر تُطبع JSON للوكيل"
+    },
+    {
+     "value": "2",
+     "label": "مهارتين جاهزتين للتركيب"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذا الفصل مختلف عن بقية الأدلة: لا يشرح ميزة في هونو، بل يشرح ما يقدّمه هونو لوكيل البرمجة. والسبب أن واجهته صغيرة ومبنية على معايير الويب، فالوكيل يعرف معظمها قبل أن يقرأ سطرًا. والسؤال هنا: ماذا أضاف الفريق ليجعل عمل الوكيل أدق؟"
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p02",
+   "kicker": "البداية",
+   "kicker_en": "Getting started",
+   "title": "قالب جاهز للوكيل",
+   "title_en": "A template made for it",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "القالب يأتي معه ملف AGENTS.md يشرح كيف يُفحص التطبيق",
+    "ومع أداة سطر الأوامر hono كاعتماد تطوير",
+    "ولا شيء آخر يُضبط"
+   ],
+   "code": "npm create hono@next my-app",
+   "code_caption": "قالب واحد، ثم شغّل وكيلك داخل المشروع",
+   "reveal_at": "auto",
+   "narration": "تبدأ بالأمر المعتاد: أنشئ مشروعًا، ثم شغّل وكيلك داخله. لكن القوالب لم تعد فارغة: معها ملف إرشادات يشرح للوكيل كيف يفحص التطبيق، ومعها أداة سطر أوامر كاعتماد تطوير. لا إعداد إضافي، ولا خطوة تنسى."
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p03",
+   "kicker": "التوثيق",
+   "kicker_en": "Docs as data",
+   "title": "كل صفحة تُقرأ نصًا",
+   "title_en": "Every page is Markdown",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "ترويسة واحدة تطلب الصفحة بصيغة Markdown",
+    "وثلاث قوائم تبدأ منها: ملف llms.txt",
+    "وملف llms-full.txt للتوثيق كله، وملف llms-small.txt لنسخة أقصر"
+   ],
+   "code": "curl -H 'Accept: text/markdown' https://hono.dev/docs/api/routing",
+   "code_caption": "نفس الرابط، بصيغة يقرأها الوكيل مباشرة",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:22px}",
+   "narration": "والتوثيق كله متاح للوكيل بصيغة نصية: ترويسة واحدة في الطلب تعيد الصفحة Markdown بدل صفحة ويب. وللعثور على الصفحة الصحيحة تبدأ من قائمة واحدة تسرد كل صفحة بوصف من سطر، ومعها نسخة كاملة ونسخة مختصرة."
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p04",
+   "kicker": "المهارات",
+   "kicker_en": "Skills",
+   "title": "مهارتان تُركّبان بأمر",
+   "title_en": "Two installable skills",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "مهارة hono تعطي مرجع الواجهة وطريقة اختبار الطلبات",
+    "ومهارة hono-jsx تغطي الواجهة الرسومية",
+    "والتركيب عبر skills.sh أو من سطر أوامر GitHub"
+   ],
+   "code": "npx skills add honojs/skills",
+   "code_caption": "أمر واحد يضع المهارات حيث يقرأها وكيلك",
+   "reveal_at": "auto",
+   "narration": "ثم تأتي المهارات: حزم صغيرة تُعلّم الوكيل عملًا محددًا. واحدة تعطيه مرجع الواجهة وطريقة اختبار الطلبات، وأخرى تغطي بناء الواجهة الرسومية. تُركّب بأمر واحد، من أداة المهارات أو من سطر أوامر GitHub."
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p05",
+   "kicker": "سطر الأوامر",
+   "kicker_en": "The CLI",
+   "title": "افحص التطبيق بلا خادم",
+   "title_en": "Inspect without a server",
+   "title_px": 80,
+   "item_px": 31,
+   "item_pad": 10,
+   "items": [
+    "كل أمر يُطبع JSON، فيُقرأ بلا تخمين"
+   ],
+   "code": "hono routes          # all routes, without reading the source\nhono request /users  # one request, through app.request()\nhono batch -         # many requests with expectations, until \"failed\": 0\nhono snapshot        # the current behavior, as batch lines\nhono diff            # what changed vs the last commit",
+   "code_caption": "خمسة أوامر تغطي الفحص والاختبار والمقارنة",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:19px}",
+   "narration": "والأداة هي القلب: تحمّل تطبيقك مباشرة بلا خادم يعمل. تسرد المسارات، وترسل طلبًا واحدًا عبر واجهة الطلب نفسها، وتشغّل حزمة طلبات مع توقّعات حتى يصل الفشل إلى صفر، وتأخذ لقطة للسلوك الحالي، ثم تقارن ما تغيّر عن آخر التزام."
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p06",
+   "kicker": "الإرشادات",
+   "kicker_en": "AGENTS.md",
+   "title": "سطر واحد يكفي",
+   "title_en": "One line is enough",
+   "title_px": 86,
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "الوكيل يتّبع ما يقوله مشروعك عن طريقة الفحص",
+    "وسطر واحد يحوّله إلى الأداة بدل خادم التطوير",
+    "والباقي يتعلّمه من مساعدة الأمر"
+   ],
+   "code": "## Hono CLI\n\nRun `npx hono --help` first, and use the CLI instead of a dev server.",
+   "code_caption": "من ملف AGENTS.md في الصفحة",
+   "reveal_at": "auto",
+   "extra_css": ".code pre{font-size:21px}",
+   "narration": "ولا تحتاج أكثر من سطر في ملف الإرشادات: أن تستخدم الأداة بدل خادم التطوير، وأن تبدأ بمساعدة الأمر. الوكيل يتعلّم الباقي من هناك. والسطر نفسه يصلح أن تقوله للوكيل مباشرة، لا أن تكتبه فقط."
+  },
+  {
+   "template": "section",
+   "id": "hono-agents-p07",
+   "kicker": "القياس",
+   "kicker_en": "Measured",
+   "title": "يُقاس لا يُدّعى",
+   "title_en": "Measured, not claimed",
+   "title_px": 86,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الفريق يقيس كيف يستخدم الوكلاء هونو فعلًا",
+    "والنتائج منشورة في صفحة مستقلة",
+    "فالتحسين قرار بيانات لا انطباع"
+   ],
+   "reveal_at": "auto",
+   "narration": "وكل هذا لا يُترك للانطباع: الفريق يقيس كيف يستخدم الوكلاء هونو فعلًا، وينشر النتائج في صفحة مستقلة. فما يتحسّن يُعرف بالأرقام، وما لا يتحسّن يُترك."
+  },
+  {
+   "template": "takeaway",
+   "id": "hono-agents-p08",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "التوثيق جزء من الواجهة",
+   "title_en": "Docs are part of the API",
+   "title_px": 84,
+   "item_px": 35,
+   "item_pad": 18,
+   "items": [
+    "ما يقرأه الوكيل صار جزءًا من تصميم الإطار",
+    "والقوالب تحمل الإرشادات لا تُترك للذاكرة",
+    "والقياس يغلق الدائرة"
+   ],
+   "reveal_at": "auto",
+   "narration": "والدرس أن التوثيق صار جزءًا من الواجهة: ما يقرأه الوكيل يُصمَّم كما تُصمَّم الدالة، والقوالب تحمل الإرشادات بدل أن تتركها لذاكرة أحد، والقياس يغلق الدائرة."
+  },
+  {
+   "template": "closing",
+   "id": "hono-agents-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سطر أوامر هونو",
+   "title_en": "Hono CLI",
+   "title_px": 96,
+   "byline": "الفصل الثامن · القسم الثاني",
+   "url": "/book/hono/agents/cli/",
+   "note": "Hono Docs — hono.dev",
+   "reveal_at": "auto",
+   "narration": "وفي القسم التالي نفتح أداة سطر الأوامر نفسها: ما تفعله بكل أمر، وكيف تبني عليها اختبارًا يعمل في كل مرة."
+  }
+ ]
+}
