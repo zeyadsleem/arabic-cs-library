@@ -1,3 +1,2 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
-/book/cryptopals/set-1/index/	cryptopals	cryptopals--set-1--index.mp4	3:46	5584930	8f90ce4fe6ede75a84a99db130dd2c3666204bccd980bfd5da1f9390e55b7ae9	الفيديو الأول · المجموعة التأهيلية: من الست عشري إلى كسر XOR	video/pending-media/cryptopals/cryptopals--set-1--index-poster-99f6a184.jpg	video/pending-media/cryptopals/cryptopals--set-1--index.ar-baad9d5b.vtt	video/specs/cryptopals/set-1.json
