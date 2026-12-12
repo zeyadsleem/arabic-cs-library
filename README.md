@@ -140,6 +140,7 @@ pnpm deploy         # البناء ثم النشر على فرع gh-pages
 ```bash
 pnpm audit:content  # فحص المحتوى: صور مفقودة أو تالفة، صيغ لم تُعرض، آثار نصّ
 pnpm test:content   # اختبارات مسار النشر في المخرجات المولَّدة
+pnpm check:generated # يبني كل كورس من مصادره ويفشل إن تغيّر ملف متتبَّع في content/
 pnpm check:links    # كل رابط داخلي في build/ يجب أن يقابل ملفاً موجوداً
 pnpm test:import    # اختبارات استيراد MIT 6.100L (يحتاج ذاكرة content-src/محلّية)
 ```

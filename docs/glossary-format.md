@@ -102,6 +102,32 @@ Six steps, in this order. Two agents reading them produce the same diff.
 6. **Never rewrite a row to move a count.** If the row is right and the checker disagrees, the
    checker is wrong: it gets fixed on its own branch with a test, and the row stays.
 
+## Which glossaries are generated, and which are hand-authored
+
+`pnpm content` rewrites four course glossaries from `content-src/`. An edit written into
+`content/<course>/glossary.json` for one of these courses looks right in the diff and is gone
+after the next build:
+
+| generated glossary | source of truth |
+| --- | --- |
+| `content/frontend-architecture/glossary.json` | `content-src/frontend-architecture/glossary.json` |
+| `content/hono/glossary.json` | `content-src/hono-glossary.json` |
+| `content/kinney/glossary.json` | `content-src/kinney-glossary.json` plus `content-src/kinney-glossary-part*.json` |
+| `content/mooc/glossary.json` | `content-src/mooc-glossary.json` |
+
+The other 43 course glossaries are hand-authored: `content/<course>/glossary.json` is the source
+of truth for them, and an edit to the file is the edit. `scripts/build-content.mjs` reads every
+glossary and writes none.
+
+So before a headword pass, check which kind of course you are in. For a generated one the edit
+goes in `content-src/`; for the rest it goes in the file.
+
+After any content edit, and before quoting a count: run `pnpm content`, confirm
+`git status --porcelain` is empty, then recount. A number taken before the build is a claim about
+a tree that no longer exists, which is how three kinney pull requests in December reported a count
+that one build reverted. `pnpm check:generated` runs the test that catches this: it builds each
+course from its sources and fails if the committed files change.
+
 ## A glossary that is a heading index is not in the programme
 
 `hpbn` is excluded from the headword pass by decision, not by oversight, and it
