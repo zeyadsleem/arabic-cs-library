@@ -1,0 +1,231 @@
+{
+ "id": "missing-semester/version-control--index",
+ "book": "missing-semester",
+ "chapter": null,
+ "head_left": "The Missing Semester (الفصل المفقود)",
+ "head_right": "Lecture 5 · Version Control (المحاضرة الخامسة · التحكم في الإصدارات)",
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "provenance": {
+  "page": "content/missing-semester/version-control--index.md",
+  "page_commit": "9ccafeb1e736a7477c0dc63adebf1dbb43e7d20b",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "next": null,
+ "scenes": [
+  {
+   "id": "missing-semester-version-control-p01",
+   "template": "title",
+   "eyebrow": "المحاضرة الخامسة",
+   "eyebrow_en": "Lecture 5",
+   "title": "التحكم في الإصدارات",
+   "title_en": "Version Control (Git)",
+   "title_px": 88,
+   "byline": "خمسة أقسام · من اللقطة إلى الأوامر",
+   "lede": "Git يحفظ تاريخ مجلدك كلقطات، ويصل بينها كرسم بياني. نفهم نموذجه أولًا، ثم تصبح الأوامر واضحة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع الكائنات"
+    },
+    {
+     "value": "SHA-1",
+     "label": "تجزئة المحتوى"
+    },
+    {
+     "value": "DAG",
+     "label": "شكل التاريخ"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ المحاضرة الخامسة: التحكم في الإصدارات. سندرس git من الأسفل إلى الأعلى. نبدأ بنموذج البيانات. ثم نفهم الأوامر من خلاله.",
+   "duration": 18.0
+  },
+  {
+   "id": "missing-semester-version-control-p02",
+   "template": "section",
+   "kicker": "القسم الأول · لماذا",
+   "kicker_en": "Section 1 · Why",
+   "title": "اللقطة تحفظ كل شيء",
+   "title_en": "A snapshot keeps everything",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "اللقطة تحفظ الحالة الكاملة للمجلد في لحظة",
+    "وتحفظ معها من أنشأها ورسالته",
+    "وحتى وحدك، تعود إلى نسخة قديمة وتقارن",
+    "ومع الفريق تعرف من غيّر ماذا، وتحلّ التعارض"
+   ],
+   "reveal_at": "auto",
+   "narration": "نظام التحكم في الإصدارات يتتبع التغييرات كلقطات. كل لقطة تحفظ الحالة الكاملة للمجلد. ومعها من أنشأها ورسالته. وحتى وحدك تعود إلى نسخة قديمة وتقارن. ومع الفريق تعرف من غيّر ماذا، وتحلّ التعارض.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-version-control-p03",
+   "template": "section",
+   "kicker": "القسم الثاني · النموذج",
+   "kicker_en": "Section 2 · The data model",
+   "title": "ملف ودليل والتزام",
+   "title_en": "Blob, tree, commit",
+   "title_px": 84,
+   "code": "// a file is a bunch of bytes\ntype blob = array<byte>\n\n// a directory contains named files and directories\ntype tree = map<string, tree | blob>\n\n// a commit has parents, metadata, and the top-level tree\ntype commit = struct {\n    parents: array<commit>\n    author: string\n    message: string\n    snapshot: tree\n}",
+   "code_caption": "من الصفحة: نموذج بيانات Git مكتوبًا ككود زائف",
+   "reveal_at": "auto",
+   "narration": "نموذج البيانات ثلاثة أنواع. الملف blob، وهو مجموعة بايتات. والدليل tree، وهو يربط الأسماء بالملفات والأدلة. والالتزام commit، وله آباء ومؤلف ورسالة ولقطة. هذا كل شيء.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-version-control-p04",
+   "template": "section",
+   "kicker": "القسم الثالث · التاريخ",
+   "kicker_en": "Section 3 · History",
+   "title": "التاريخ رسم لا خط",
+   "title_en": "History is a graph",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "التاريخ رسم موجّه بلا حلقات، لا خطًّا مستقيمًا",
+    "كل لقطة تشير إلى آبائها، وقد يكون لها أكثر من أب",
+    "الدمج يجمع فرعين في لقطة واحدة",
+    "والالتزامات ثابتة، والتعديل ينتج التزامًا جديدًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "التاريخ في git ليس خطًا. بل رسم موجّه بلا حلقات. كل لقطة تشير إلى آبائها. وقد يكون لها أكثر من أب عند الدمج. والالتزامات غير قابلة للتغيير. وأي تعديل ينتج التزامًا جديدًا.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-version-control-p05",
+   "template": "section",
+   "kicker": "القسم الرابع · الكائنات",
+   "kicker_en": "Section 4 · Objects",
+   "title": "كل كائن يعرف باسم تجزئته",
+   "title_en": "Every object is named by its hash",
+   "title_px": 76,
+   "code": "objects = map<string, object>\n\ndef store(object):\n    id = sha1(object)\n    objects[id] = object\n\ndef load(id):\n    return objects[id]",
+   "code_caption": "من الصفحة: تخزين الكائن واسترجاعه بالتجزئة",
+   "reveal_at": "auto",
+   "narration": "كل كائن يُعالج بمحتواه. تجزئة SHA-1 هي اسمه. فتخزينه يعني حساب التجزئة ووضعه في الخريطة. واسترجاعه يعني طلبه بتلك التجزئة.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-version-control-p06",
+   "template": "section",
+   "kicker": "القسم الخامس · المراجع",
+   "kicker_en": "Section 5 · References",
+   "title": "أسماء بدل الأرقام",
+   "title_en": "Names instead of hashes",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الاسم القابل للقراءة يشير إلى تجزئة طويلة",
+    "المراجع تتغيّر، والكائنات ثابتة",
+    "HEAD هو المكان الذي نحن فيه الآن",
+    "والمستودع كله ليس إلا كائنات ومراجع"
+   ],
+   "reveal_at": "auto",
+   "narration": "لا أحد يتذكر أربعين حرفًا سادسًا عشريًا. لذلك يعطي git الأسماء مراجع تشير إلى الالتزامات. المراجع تتغيّر والكائنات ثابتة. وHEAD هو المكان الذي نحن فيه الآن. والمستودع كله ليس إلا كائنات ومراجع.",
+   "duration": 22.0
+  },
+  {
+   "id": "missing-semester-version-control-p07",
+   "template": "section",
+   "kicker": "القسم السادس · التدريج",
+   "kicker_en": "Section 6 · Staging area",
+   "title": "لقطة نظيفة قبل الالتزام",
+   "title_en": "A clean snapshot first",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "حالة مجلد العمل ليست دائمًا ما تريد حفظه",
+    "المنطقة تختار أي تعديل يدخل الالتزام التالي",
+    "فتفصل إصلاح الخلل عن جمل الطباعة"
+   ],
+   "reveal_at": "auto",
+   "narration": "منطقة التدريج تسمح بلقطة نظيفة. تختار أي التعديلات تدخل الالتزام التالي. فتلتزم إصلاح الخلل وحده، وتترك جمل الطباعة خارجه.",
+   "duration": 19.0
+  },
+  {
+   "id": "missing-semester-version-control-p08",
+   "template": "section",
+   "kicker": "القسم السابع · الأوامر",
+   "kicker_en": "Section 7 · Commands",
+   "title": "أربعة أوامر تبدأ بها",
+   "title_en": "Four commands to start",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الأمر init يبدأ مستودعًا جديدًا في مجلدك",
+    "الأمر status يخبرك بما يجري الآن",
+    "الأمر add يضع الملف في منطقة التدريج",
+    "الأمر commit ينشئ لقطة جديدة"
+   ],
+   "reveal_at": "auto",
+   "narration": "أربعة أوامر تبدأ بها. init يبدأ مستودعًا جديدًا. وstatus يخبرك بما يجري الآن. وadd يضع الملف في منطقة التدريج. وcommit ينشئ لقطة جديدة.",
+   "duration": 19.0
+  },
+  {
+   "id": "missing-semester-version-control-p09",
+   "template": "section",
+   "kicker": "القسم الثامن · الفروع",
+   "kicker_en": "Section 8 · Branching",
+   "title": "الفرع اسم لا نسخة",
+   "title_en": "A branch is a name",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الفرع اسم يشير إلى التزام، وليس نسخة من الملفات",
+    "الأمر switch ينقلك بين الفروع",
+    "الأمر merge يجمع فرعين في التاريخ",
+    "الأمر rebase يعيد بناء الرقع على قاعدة جديدة"
+   ],
+   "reveal_at": "auto",
+   "narration": "الفرع ليس نسخة من الملفات. إنه اسم يشير إلى التزام. الأمر switch ينقلك بين الفروع. وmerge يجمع فرعين في التاريخ. وrebase يعيد بناء الرقع على قاعدة جديدة.",
+   "duration": 21.0
+  },
+  {
+   "id": "missing-semester-version-control-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس قواعد تبقى",
+   "title_en": "Five rules that stay",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "اللقطة تحفظ المجلد كله، لا فرقًا واحدًا",
+    "التاريخ رسم موجّه، وكل لقطة تعرف آباءها",
+    "الكائنات ثابتة، والمراجع وحدها تتغيّر",
+    "التدريج يفصل ما تريد أن تلتزم به",
+    "افهم النموذج، تصبح الأوامر واضحة"
+   ],
+   "note": "بقية المحاضرة: المستودعات البعيدة، والتراجع، والأوامر المتقدمة، وGitHub.",
+   "reveal_at": "auto",
+   "narration": "خمس قواعد تبقى. اللقطة تحفظ المجلد كله لا فرقًا واحدًا. والتاريخ رسم موجّه. والكائنات ثابتة والمراجع وحدها تتغيّر. والتدريج يفصل ما تلتزم به. وافهم النموذج تصبح الأوامر واضحة.",
+   "duration": 20.0
+  },
+  {
+   "id": "missing-semester-version-control-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الالتزام إلى النشر",
+   "title_en": "From the commit to shipping",
+   "title_px": 96,
+   "byline": "المحاضرة السادسة · تغليف وشحن الكود",
+   "url": "/book/missing-semester/shipping-code/index/",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي المحاضرة الخامسة. في التالية ننتقل إلى تغليف وشحن الكود. كيف تجهّز ما كتبته ليصل إلى غيرك.",
+   "duration": 16.0
+  }
+ ]
+}

@@ -186,6 +186,12 @@ runs through the text and the card is still "fine" to every other check. The
 probe records its own version, so a card measured before a check existed is
 rendered again rather than passing on a record that never looked for it.
 
+The tatweel form passes on purpose. "بـJavaScript" is how the pages write a
+one-letter Arabic prefix before a Latin word: the tatweel is what keeps the ب
+connected, and a rendered poster carrying it reads correctly. Only a bare Arabic
+letter with nothing between it and the token loses its joining form, so
+"وJavaScript" fails and "بـJavaScript" does not.
+
 The glue shape is worth knowing on sight, because the bidi algorithm is not what
 breaks. The waw stays on the correct side of the token; it simply touches it, and
 its final form reads as a Latin letter, so a card shows `hono/adapterg` for
@@ -193,6 +199,12 @@ its final form reads as a Latin letter, so a card shows `hono/adapterg` for
 `لـ C`), and the message says so. A backtick in an item is the other shape: card
 text is not markdown, so the tick prints, and `esc_mixed` drops it as well as the
 gate flagging it.
+
+A full rebuild is reproducible: re-gating database-foundations/sql-pgadmin across a
+probe-version bump re-rendered every card and every segment and produced a
+bit-for-bit identical mp4 (same sha256, same 4,202,936 bytes, same captions). So a
+rebuild that changes bytes is a real signal rather than noise, and a re-render that
+comes back identical is evidence the change was cosmetic.
 
 A sentence boundary is snapped onto a real pause only within a window of the
 sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the

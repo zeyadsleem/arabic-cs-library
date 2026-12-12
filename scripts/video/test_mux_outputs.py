@@ -126,6 +126,18 @@ class GateCache(unittest.TestCase):
             fh.write(b"w2")
         self.assertFalse(build.cached_gates_are_current(previous, self.fingerprint()))
 
+
+    def test_the_theme_is_part_of_the_fingerprint(self):
+        # A theme merge re-renders every card without changing the video's bytes,
+        # so the fingerprint has to move with the stylesheet.
+        before = self.fingerprint()
+        original = build.theme.CSS
+        try:
+            build.theme.CSS = original + "\n/* a merged theme */"
+            self.assertNotEqual(self.fingerprint(), before)
+        finally:
+            build.theme.CSS = original
+
     def test_a_report_with_no_fingerprint_drops_the_cache(self):
         self.assertFalse(build.cached_gates_are_current({"gates": {"media": []}}, self.fingerprint()))
 

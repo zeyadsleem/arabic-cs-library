@@ -148,7 +148,12 @@ ARABIC_RUN = re.compile(r"[؀-ۿ]+")
 # An Arabic letter with a Latin letter straight after it. The waw proclitic is
 # the common case ("وhono/adapter"): its final form touches the token and reads
 # as a Latin letter, so the item shows "hono/adapterg". A space is enough.
-GLUED_LATIN = re.compile(r"[\u0600-\u06FF](?=[A-Za-z])")
+#
+# The tatweel (U+0640) is excluded on purpose. "بـJavaScript" is the page's own
+# convention: the tatweel is what keeps the ب connected when a Latin glyph
+# follows, and a worker's poster carrying it reads correctly on the frame. Only a
+# bare Arabic letter with nothing between it and the token loses its joining form.
+GLUED_LATIN = re.compile(r"[\u0600-\u063F\u0641-\u06FF](?=[A-Za-z])")
 TICK = "`"
 
 

@@ -81,6 +81,16 @@
       "sha256": "5f3191f39e8b372838bd653ec30bae2e16511d0ae4387fcb12c31a88f6cf138b",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/routing/index/": {
+      "label": "الفيديو السادس · التوجيه: كيف يصل الطلب إلى معالجه",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--routing--index.mp4",
+      "poster": "/media/backend-first-principles/routing--index-poster.jpg",
+      "captions": "/media/backend-first-principles/routing--index.ar.vtt",
+      "duration": "2:47",
+      "bytes": 4232960,
+      "sha256": "432cf0a5d87631866c09e8b6b95a337442bf6c8b4bf2a30da4ab1a118a5b7f55",
+      "added": "2026-12-12"
+    },
     "/book/backend-first-principles/what-is-backend/index/": {
       "label": "الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--what-is-backend--index.mp4",
@@ -502,6 +512,16 @@
       "sha256": "e16f2f294aa82860c38b6e95925f2c729e92f744b83583e91be51a999e0d1f07",
       "added": "2026-12-12"
     },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
+      "label": "الفيديو الثاني · مقولات من مقولات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.ar.vtt",
+      "duration": "3:11",
+      "bytes": 4825916,
+      "sha256": "b46ffc98434cc5cecd49b1c7bc7bf8598f0848b3049e839ab4d30d28adcc2aea",
+      "added": "2026-12-12"
+    },
     "/book/mckinsey-ar/agents-robots-us/index/": {
       "label": "الفيديو الأول · الوكلاء والروبوتات ونحن",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/agents-robots-us--index.mp4",
@@ -550,6 +570,16 @@
       "duration": "3:16",
       "bytes": 5541201,
       "sha256": "07c86ac162df705f3278e554387aa8e819565964a615800e7e129c4412d2c3dd",
+      "added": "2026-12-12"
+    },
+    "/book/missing-semester/version-control/index/": {
+      "label": "الفيديو الخامس · التحكم في الإصدارات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--version-control--index.mp4",
+      "poster": "/media/missing-semester/version-control--index-poster.jpg",
+      "captions": "/media/missing-semester/version-control--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4855946,
+      "sha256": "28e875b879106f78c30fc07c1c4961a34edc4892585411e4562dd85b39cf1d75",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-01/index/": {
@@ -853,6 +883,16 @@
       "duration": "2:59",
       "bytes": 4427358,
       "sha256": "c369a02291adb0cbc14eb75b8dd2717135602a31f8cb6a8a2aed0bb3e78f105e",
+      "added": "2026-12-12"
+    },
+    "/book/select-star-sql/questions/index/": {
+      "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/questions--index.mp4",
+      "poster": "/media/select-star-sql/questions--index-poster.jpg",
+      "captions": "/media/select-star-sql/questions--index.ar.vtt",
+      "duration": "3:02",
+      "bytes": 4679208,
+      "sha256": "728876dd0d4194f130fbe6ac50a7b1b9b7f14be9f9e78cf009c79b9be5364d1a",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
