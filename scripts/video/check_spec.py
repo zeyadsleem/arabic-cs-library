@@ -11,6 +11,9 @@ spec instead of on a rendered card that then has to be thrown away:
           drawing in a code card, two Latin phrases that would swap, a number
           range, a digit pair separated by punctuation, a '?' in a bilingual head.
           Costs nothing: no browser, no ffmpeg.
+  links   a closing card that points at a page the site does not build. Read
+          from src/lib/generated/manifest.json, so it needs a full clone; a spec
+          checked against a bare pipeline clone skips it.
   --heads a running head that wraps to a second line. This one needs a browser,
           because wrapping depends on the fonts and the width, so it is opt-in
           and costs one Chrome run per spec.
@@ -23,6 +26,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import tempfile
 
@@ -31,6 +35,89 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qc        # noqa: E402
 import render    # noqa: E402
 import theme     # noqa: E402
+
+
+MANIFEST = os.path.join("src", "lib", "generated", "manifest.json")
+PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
+PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
+BOOK_URL = re.compile(r"^/book/([^/]+)/$")
+
+
+def load_sections(root="."):
+    """The (book, chapter, slug) triples the site builds, or None without a manifest.
+
+    Read from the generated manifest rather than derived from the content tree,
+    because the manifest is what the site's own links and the video map are keyed
+    by. None means "cannot check here", not "nothing to check".
+    """
+    try:
+        manifest = json.load(open(os.path.join(root, MANIFEST), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    pages = {(s.get("book"), s.get("chapter"), s.get("slug"))
+             for s in manifest.get("sections") or []}
+    books = {b.get("id") for b in manifest.get("books") or []}
+    return pages, books
+
+
+def _suggest(url, pages):
+    """The path the writer probably meant, when a page differs by one segment."""
+    part = PART_URL.match(url)
+    if not part:
+        return ""
+    book, second = part.groups()
+    for candidate in ((book, second, second), (book, second, "index"),
+                      (book, "index", second)):
+        if candidate in pages:
+            return f"; did you mean /book/{candidate[0]}/{candidate[1]}/{candidate[2]}/?"
+    page = PAGE_URL.match(url)
+    if page:
+        book, chapter, slug = page.groups()
+        for candidate in ((book, chapter, "index"), (book, "index", slug)):
+            if candidate in pages:
+                return f"; did you mean /book/{candidate[0]}/{candidate[1]}/{candidate[2]}/?"
+    return ""
+
+
+def check_links(spec, index):
+    """Every card url must name a page the site actually builds.
+
+    A closing card's url is written by hand or assembled from the manifest's
+    chapter and slug. When those two are equal ("index"/"index"), joining them
+    and dropping the repeat yields /book/sql-mystery/index/, one segment short of
+    the real /book/sql-mystery/index/index/. That path is a 404 on the live site,
+    and nothing else in the pipeline looks at a url: the card renders, the gates
+    pass, and the video ships with a dead link at the end.
+
+    Off-site links are left alone: they belong to someone else's server.
+    """
+    if index is None:
+        return []
+    pages, books = index
+    problems = []
+    for scene in spec.get("scenes") or []:
+        raw = (scene.get("url") or "").strip()
+        if not raw or not raw.startswith("/"):
+            continue
+        url = raw if raw.endswith("/") else raw + "/"
+        sid = scene.get("id", "?")
+        page = PAGE_URL.match(url)
+        if page and tuple(page.groups()) in pages:
+            continue
+        book_only = BOOK_URL.match(url)
+        if book_only and book_only.group(1) in books:
+            continue
+        hint = _suggest(url, pages)
+        if book_only:
+            problems.append(f"{sid}: url {raw!r} names no book in the manifest")
+        elif page or PART_URL.match(url):
+            problems.append(
+                f"{sid}: url {raw!r} names no page in the manifest{hint}")
+        else:
+            problems.append(
+                f"{sid}: url {raw!r} is neither /book/<book>/ nor "
+                f"/book/<book>/<chapter>/<slug>/{hint}")
+    return problems
 
 
 def check_heads(spec, workdir, name):
@@ -54,6 +141,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     problems, checked = {}, 0
+    index = load_sections()
     workdir = None
     for path in args.specs:
         try:
@@ -61,7 +149,7 @@ def main(argv=None):
         except (OSError, ValueError) as exc:
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
-        found = list(qc.gate_text(spec))
+        found = list(qc.gate_text(spec)) + check_links(spec, index)
         if args.heads:
             workdir = workdir or tempfile.mkdtemp(prefix="check-spec-")
             found += check_heads(spec, workdir, os.path.basename(path).replace(".json", ""))

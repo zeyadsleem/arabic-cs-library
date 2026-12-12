@@ -189,6 +189,17 @@ include the running-head wrap, which needs a browser). It applies the same text
 rules the build's render gate applies, exits non-zero, and names the scene and
 the offending text, so a defect costs a spec edit instead of a re-render.
 
+It also checks a closing card's `url` against `src/lib/generated/manifest.json`:
+the url has to name a book, or a book/chapter/slug triple, that the site builds.
+That check exists because the manifest's sections carry `chapter` and `slug` and
+no path, so a worker assembling one gets a 404 whenever the two are equal:
+chapter `index` plus slug `index` collapses to `/book/sql-mystery/index/`, one
+segment short of the real `/book/sql-mystery/index/index/`. Two of the 2860
+sections have that shape (sql-mystery and go-style), and nothing else in the
+pipeline looks at a url, so the card renders, every gate passes, and the dead
+link ships at the end of the video. Off-site links are left alone, and a spec
+checked outside a full clone skips the rule rather than failing.
+
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree
 diagram drawn with box-drawing characters (IBM Plex Mono has no glyph for them,
