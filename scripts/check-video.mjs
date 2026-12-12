@@ -125,21 +125,35 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
     });
   };
   const mapKeys = new Set(entries.map(([pagePath]) => pagePath));
+  const specs = [];
   for (const specPath of specWalk('video/specs')) {
-    let spec;
     try {
-      spec = JSON.parse(readFileSync(specPath, 'utf8'));
+      specs.push({ path: specPath, spec: JSON.parse(readFileSync(specPath, 'utf8')) });
     } catch {
-      continue;
+      // an unreadable spec is check_spec's business, not this list's
     }
+  }
+  // A page with a spec is a queue; a page with neither is a promise nobody has
+  // started. The spec names the content file it came from, and a page path maps
+  // back to one: /book/<book>/<chapter>/<slug>/ is content/<book>/<chapter>--<slug>.md.
+  const specPages = new Set(specs.map(({ spec }) => String(spec.provenance?.page || '')));
+  for (const { path: specPath, spec } of specs) {
     for (const scene of spec.scenes || []) {
       const url = String(scene.url || '').trim();
       if (!url.startsWith('/')) continue;
       const target = url.endsWith('/') ? url : `${url}/`;
       if (mapKeys.has(target)) continue;
       const from = String(spec.id || '').split('/')[0];
-      const to = target.startsWith('/book/') ? target.split('/')[2] : '?';
-      awaiting.push({ spec: spec.id || specPath, target, sameBook: from === to });
+      const parts = target.split('/').filter(Boolean);
+      const to = parts[0] === 'book' ? parts[1] : '?';
+      const contentPath = parts.length === 4 && parts[0] === 'book'
+        ? `content/${parts[1]}/${parts[2]}--${parts[3]}.md` : '';
+      awaiting.push({
+        spec: spec.id || specPath,
+        target,
+        sameBook: from === to,
+        hasSpec: specPages.has(contentPath),
+      });
     }
   }
 
@@ -160,8 +174,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       // because there the promise is about a page nobody here is building.
       const same = awaiting.filter((item) => item.sameBook);
       const across = awaiting.filter((item) => !item.sameBook);
+      const unstarted = awaiting.filter((item) => !item.hasSpec);
       console.log(`closing cards pointing at a page with no video yet: ${awaiting.length} `
-        + `(${same.length} next section in the same book, ${across.length} into another book)`);
+        + `(${same.length} next section in the same book, ${across.length} into another book, `
+        + `${unstarted.length} with no spec at all)`);
+      // Only the cross-book cards get a line each: a card pointing at the next
+      // section of its own book is the normal shape, and 46 lines of it would be
+      // a wall nobody reads. --json carries every entry with its hasSpec flag.
       for (const item of across) console.log(`  ${item.spec} -> ${item.target}`);
     }
   } else {
