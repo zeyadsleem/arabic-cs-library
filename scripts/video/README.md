@@ -188,12 +188,10 @@ its final form reads as a Latin letter, so a card shows `hono/adapterg` for
 text is not markdown, so the tick prints, and `esc_mixed` drops it as well as the
 gate flagging it.
 
-A sentence boundary is snapped onto a real pause only when that pause is within
-one second of where the rate-aware layout put it. The window is a constant, not a
-fraction of the paragraph: a window that scaled with the span reached 8.06s on a
-23-second paragraph and moved a boundary 1.75s, so the caption appeared over
-speech that had already moved on. Beyond a second, the layout's own target is the
-better cut.
+A sentence boundary is snapped onto a real pause only within a window of the
+sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the
+paragraph's, and every sentence still to come keeps its floor, so one pause cannot
+starve the cue after it. The gate then fails any cue above 24 characters a second.
 
 Narration is written in sentences of about seventy characters, and a sentence
 that would run long is split rather than chained with a comma. The caption layout

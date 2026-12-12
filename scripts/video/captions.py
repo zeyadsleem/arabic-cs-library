@@ -22,14 +22,6 @@ import sys
 SENTENCE_END = re.compile(r"(?<=[.!?؟])\s+")
 CLAUSE = "،"
 
-# How far a boundary may move to land on a real pause, in seconds, whatever the
-# paragraph's length. A window that scaled with the span (max(1.2, 0.35 * span))
-# let a 23-second paragraph snap a boundary 4.7s, which handed the sentence that
-# followed 1.47s for 58 characters: 39.3 a second on a 24 ceiling, and the cue
-# appeared before it was spoken. A pause further than this from the proportional
-# target is ignored; the target is already the right place to cut.
-SNAP_WINDOW = 1.0
-
 
 def detect_silences(audio: str, noise: str = "-32dB", min_dur: float = 0.22):
     """Return [(start, end)] for every pause ffmpeg finds in the audio."""
@@ -104,45 +96,49 @@ def _nearest_pause(target, pauses, lo, hi, tolerance):
     return best
 
 
-def build_cues(paragraph_cues, pauses, min_cue: float = 1.1, max_cps: float = 20.0):
-    """paragraph_cues: [(start, end, text)] -> sentence-level cues.
-
-    The layout is rate-aware: every cue first claims the time it needs, which is
-    the longer of the readable floor and its own characters divided by `max_cps`,
-    and only the slack is shared out by length. Snapping a boundary onto a real
-    pause is a refinement inside that layout and cannot break either bound, so a
-    pause that sits well away from the sentence boundary is ignored rather than
-    dragging the boundary into the next sentence and squeezing its cue.
-    """
+def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
+               min_share: float = 0.6):
+    """paragraph_cues: [(start, end, text)] -> sentence-level cues."""
     out = []
     for start, end, text in paragraph_cues:
         sentences = split_sentences(text)
         if len(sentences) == 1:
             out.append((start, end, sentences[0]))
             continue
+        total_chars = sum(len(s) for s in sentences) or 1
         span = end - start
-        weights = [len(s) for s in sentences]
-        total_chars = sum(weights) or 1
-        need = [max(min_cue, chars / max_cps) for chars in weights]
-        if sum(need) > span:
-            # The paragraph cannot honour both the floor and the rate. Share the
-            # span by characters: a squeezed cue is better than overlapping ones.
-            need = [span * chars / total_chars for chars in weights]
-        slack = span - sum(need)
-        durs = [need[i] + slack * weights[i] / total_chars for i in range(len(sentences))]
         bounds = [start]
-        for d in durs[:-1]:
-            bounds.append(bounds[-1] + d)
+        elapsed = 0
+        for index, sentence in enumerate(sentences[:-1]):
+            elapsed += len(sentence)
+            target = start + span * elapsed / total_chars
+            # The snap window is the sentence's own share of the paragraph, not
+            # the paragraph's: a window of span*0.35 let one pause six seconds
+            # late carry the boundary with it, and the sentence after it was
+            # left with the 1.1s floor while its text needed 3.5s (45.6
+            # chars/sec on backend-first-principles/path p08).
+            own = span * len(sentence) / total_chars
+            window = max(0.4, 0.45 * own)
+            # Every sentence still to come keeps its own floor, so one boundary
+            # cannot eat another's room. Without this, a paragraph with a single
+            # internal pause snaps both boundaries onto that one pause and the
+            # sentence between them gets the floor instead of its own speech.
+            still_to_come = len(sentences) - index - 2
+            lo = bounds[-1] + min_cue
+            hi = end - min_cue * (still_to_come + 1)
+            snapped = _nearest_pause(target, pauses, lo, max(lo, hi), window)
+            boundary = snapped if snapped is not None else target
+            # Inside the sentence's own share, and inside the window that share
+            # allows. A boundary that is legal but late still starves the cue
+            # after it, which no floor on this cue can see.
+            boundary = min(max(boundary, target - window), target + window)
+            # Then leave the next sentence most of its own share, whatever the
+            # pause it would have liked to land on.
+            next_share = span * len(sentences[index + 1]) / total_chars
+            boundary = min(boundary, end - min_share * next_share)
+            boundary = min(max(boundary, lo), max(lo, hi))
+            bounds.append(boundary)
         bounds.append(end)
-        for i in range(1, len(bounds) - 1):
-            lo = bounds[i - 1] + max(min_cue, need[i - 1])
-            hi = bounds[i + 1] - max(min_cue, need[i])
-            if hi <= lo:
-                continue
-            window = SNAP_WINDOW
-            snapped = _nearest_pause(bounds[i], pauses, lo, hi, window)
-            if snapped is not None:
-                bounds[i] = snapped
         for i, sentence in enumerate(sentences):
             a, b = bounds[i], bounds[i + 1]
             if b - a < 0.2:
