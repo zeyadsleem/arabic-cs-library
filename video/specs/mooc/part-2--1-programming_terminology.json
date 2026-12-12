@@ -1,0 +1,237 @@
+{
+ "id": "mooc/part-2--1-programming-terminology",
+ "book": "mooc",
+ "title": "Programming Terminology (مصطلحات البرمجة)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-2-1-p01",
+   "eyebrow": "قبل أن نسمّي الأشياء",
+   "eyebrow_en": "Before we name things",
+   "title": "مصطلحات البرمجة",
+   "title_en": "Programming Terminology",
+   "title_px": 104,
+   "byline": "الجزء 2 · القسم الأول · برمجة بايثون 2026",
+   "lede": "سبعة مصطلحات تصف ما تكتبه فعلًا: الجملة، والكتلة، والتعبير، والدالة، ونوع البيانات، والصياغة، وتصحيح الأخطاء.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "مصطلحًا في هذا القسم"
+    },
+    {
+     "value": "4",
+     "label": "أنواع بيانات في الجدول"
+    },
+    {
+     "value": "1",
+     "label": "رسالة خطأ تقودك إلى السطر"
+    }
+   ],
+   "narration": "في الجزء الأول كتبنا برامج تعمل، من دون أن نسمّي ما نكتبه. الآن نسمّي الأشياء: statement، وblock، وexpression، وfunction، وdata type، وsyntax، وdebugging. سبعة مصطلحات تفهمها اليوم، فتقرأ الشيفرة أسرع.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p02",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "الجملة",
+   "title_en": "Statement",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "جملة تنفّذ شيئًا واحدًا في العادة",
+    "قد تحتوي جملة أخرى في داخلها",
+    "الطباعة والإسناد مثالان عليها"
+   ],
+   "code": "if name == \"Anna\":\n    print(\"Hi!\")\n    number = 2",
+   "code_caption": "ثلاث جمل: شرطية، وفي داخلها طباعة وإسناد",
+   "narration": "نبدأ بـ statement، أي الجملة: جزء من البرنامج ينفّذ شيئًا، وكثيرًا ما يكون أمرًا واحدًا. print تطبع سطرًا، والإسناد يضع قيمة في متغيّر. وقد تحتوي الجملة جملًا أخرى، كما في جملة if هذه.",
+   "reveal_at": "auto",
+   "duration": 21.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p03",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "الكتلة",
+   "title_en": "Block",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "جمل متتالية على المستوى نفسه",
+    "تُنفَّذ معًا إذا صدق الشرط",
+    "مسافة بادئة واحدة لكل سطر فيها"
+   ],
+   "code": "if age > 17:\n    print(\"You are of age!\")\n    age = age + 1",
+   "code_caption": "الكتلة تبدأ بعد النقطتين",
+   "narration": "وblock، أي الكتلة: جمل متتالية على المستوى نفسه. في جملة if لا تُنفَّذ الكتلة إلا إذا صدق الشرط. وفي Python تُعبَّر بمسافة بادئة واحدة متساوية، وإن اختلفت مسافة سطر واحد تغيّر المعنى أو توقف البرنامج.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p04",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "التعبير",
+   "title_en": "Expression",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "تعبير يُقيَّم فينتج قيمة",
+    "لكل تعبير نوع بيانات",
+    "التعبيرات تُسند إلى متغيّرات"
+   ],
+   "code": "2 + 4 + 3      ->   9        int\n\"abc\" + \"de\"   ->   \"abcde\"    str\n11 / 2         ->   5.5      float\n2 * 5 > 9      ->   True      bool",
+   "code_caption": "من جدول القسم: التعبير، ثم القيمة، ثم النوع",
+   "narration": "وexpression، أي التعبير: جزء من الشيفرة ينتج عنه نوع بيانات. يُقيَّم عند التنفيذ فتصبح له قيمة. جمع الأعداد يعطي int، ودمج النصوص يعطي str، والقسمة float، والمقارنة bool. ولكل تعبير نوع، فيمكن إسناده إلى متغيّر.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p05",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "الدالة",
+   "title_en": "Function",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تأخذ وسائط وتنفّذ وظيفة",
+    "تُستدعى بذكر اسمها",
+    "تعيد قيمة تُستخدم بعدها"
+   ],
+   "code": "name = input(\"Please type in your name: \")",
+   "code_caption": "الوسيط هنا هو الرسالة المعروضة للمستخدم",
+   "narration": "وfunction، أي الدالة: تنفّذ وظيفة، وقد تأخذ وسائط arguments. تُنفَّذ عندما تُستدعى، أي حين تذكرها مع وسائطها. وinput هنا تعيد قيمة: سلسلة تحمل ما كتبه المستخدم، نخزّنها في متغيّر.",
+   "reveal_at": "auto",
+   "duration": 19.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p06",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "نوع البيانات",
+   "title_en": "Data type",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "خصائص أي قيمة في البرنامج",
+    "الدالة type تكشف النوع",
+    "name سلسلة نصية، و result عدد صحيح"
+   ],
+   "code": "name = \"Anna\"\nresult = 100\nprint(type(name))\nprint(type(result))",
+   "code_caption": "السطران الأخيران يطبعان str ثم int",
+   "narration": "ثم data type، أي نوع البيانات: خصائص أي قيمة. نوع name هنا str، ونوع result هو int. والدالة type تطبع النوع إن سألتها، كما في السطرين الأخيرين. ولهذا تنجح عملية على قيمتين وتفشل على غيرها.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p07",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "الصياغة",
+   "title_en": "Syntax",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "قواعد كتابة اللغة",
+    "نقطتان تنهيان سطر if",
+    "الكتلة بعدها بمسافة بادئة"
+   ],
+   "code": "if name == \"Anna\"\n    print(\"Hi!\")",
+   "code_caption": "نقطتان ناقصتان، فيتوقف البرنامج بخطأ صياغة",
+   "narration": "وsyntax، أي الصياغة: قواعد كتابة اللغة. في Python ينتهي سطر if بنقطتين، وتأتي الكتلة بعده بمسافة بادئة. نسينا النقطتين في المثال، فظهر SyntaxError عند السطر الأول. القاعدة شرط ليفهم المفسّر ما كتبت.",
+   "reveal_at": "auto",
+   "duration": 21.1
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-2-1-p08",
+   "kicker": "الجزء 2 · القسم الأول",
+   "kicker_en": "Part 2 · Section 1",
+   "title": "تصحيح الأخطاء",
+   "title_en": "Debugging",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الخلل bug: الصياغة صحيحة والنتيجة خاطئة",
+    "اطبع القيم في منتصف الطريق",
+    "الرسالة تذكر السطر والسبب"
+   ],
+   "code": "daily_wages = hourly_wage * hours\nif day == \"Sunday\":\n    daily_wages * 2",
+   "code_caption": "يحسب ولا يخزّن: القيمة تبقى 120",
+   "narration": "وأخيرًا debugging، أي تصحيح الأخطاء. الخلل bug برنامج صياغته صحيحة ولا يفعل ما تقصده. هنا يضاعف السطر القيمة ولا يخزّنها. أوامر print تكشف أن الشرط صار True وأن الناتج لم يتغيّر، فيصير الإصلاح واضحًا.",
+   "reveal_at": "auto",
+   "duration": 22.4
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-2-1-p09",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "اقرأ الشيفرة بمصطلحاتها",
+   "title_en": "Read code by its terms",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الجملة تنفّذ، والكتلة تجمع الجمل",
+    "التعبير ينتج قيمة لها نوع",
+    "الدالة تُستدعى وتعيد، والصياغة تحدّد ما يُقبل"
+   ],
+   "narration": "لنلخّص: الجملة تنفّذ، والكتلة تجمع الجمل، والتعبير ينتج قيمة لها نوع. الدالة تُستدعى وتعيد، والصياغة تحدّد ما يُقبل. وحين يتوقف البرنامج اقرأ الرسالة أولًا، فهي تقول السطر والسبب.",
+   "reveal_at": "auto",
+   "duration": 18.6
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-2-1-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد عن الجمل الشرطية",
+   "title_en": "More about conditional statements",
+   "title_px": 92,
+   "byline": "الجزء 2 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-2/2-else-elif/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "بهذه المصطلحات يصبح ما يأتي أسهل. في القسم التالي نوسّع الجمل الشرطية بـ else وelif، وندمج الشروط بـ and وor، ثم ندخل الحلقة while. جرّب أن تسمّي كل سطر تكتبه.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-2--1-programming_terminology.md",
+  "page_commit": "0e2de653c7abd52ed03ba9fcf069396247a6a5f5",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
