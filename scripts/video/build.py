@@ -127,9 +127,10 @@ def stem_note(spec, stem):
     page = page_stem(spec)
     if not page or page == stem:
         return None
-    return (f"stem: this build writes {stem}*.mp4, and the page is {page}: the map and "
-            f"the release asset follow the page name. Pass --stem {page} if the "
-            f"delivered name should match them.")
+    return (f"stem: this build writes {stem}*.mp4, and the delivered name is {page}: "
+            f"the map's src and the release asset follow the page path. Pass "
+            f"--stem {page} if the delivered name should match them; if the row's asset "
+            f"was hand-made without the book prefix, pass that name instead.")
 
 
 def mux_fingerprint(built, poster_scene, poster_at):
@@ -386,9 +387,10 @@ def main(argv=None):
                     help="comma list for --stage gates: " + ",".join(GATE_NAMES)
                          + " (default: every gate not already recorded in qc.json)")
     ap.add_argument("--stem", default="",
-                    help="output filename stem (default: the spec id's last segment). "
-                         "Pass the page's filename stem when it differs, so the file "
-                         "matches the map and the release asset")
+                    help="output filename stem (default: the page path under the content "
+                         "root with / written as --, which is what the map's src and the "
+                         "release asset use). Pass the row's asset name minus .mp4 when a "
+                         "delivered name was hand-made without the book prefix")
     ap.add_argument("--resume", action="store_true",
                     help="reuse the cards and probes in <work>/built.json and "
                          "probes.json, the muxed file, and the gates already in qc.json")
