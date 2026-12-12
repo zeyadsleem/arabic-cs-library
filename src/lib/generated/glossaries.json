@@ -53614,7 +53614,7 @@
         "en": "schema",
         "ar": "مخطط",
         "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys--index",
-        "firstSection": "Figure 2.1 Concatenated Index (الشكل 2.1 الفهرس المُسلسل) {#"
+        "firstSection": "Figure 2.1 Concatenated Index (الشكل 2.1 الفهرس المُسلسل)"
       },
       {
         "en": "search condition",
