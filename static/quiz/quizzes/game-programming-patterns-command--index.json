@@ -23,7 +23,7 @@
       "id": "/book/game-programming-patterns/command/index//reflection",
       "type": "multiple-choice",
       "difficulty": 3,
-      "prompt": "ماذا تتيح أنظمة الانعكاس؟",
+      "prompt": "ماذا يتيح الانعكاس؟",
       "options": [
         "توليد الشيفرة الأصلية من الشيفرة البايتية",
         "حذف الأصناف غير المستعملة تلقائيًّا",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "أنواع كقيم: «reflection (أنظمة الانعكاس) في بعض اللغات تتيح لك التعامل مع أنواع برنامجك أمراً وقت التشغيل»"
+      "explanation": "أنواع كقيم: «reflection (الانعكاس) في بعض اللغات تتيح لك التعامل مع أنواع برنامجك أمراً وقت التشغيل»"
     },
     {
       "id": "/book/game-programming-patterns/command/index//gof-list",
