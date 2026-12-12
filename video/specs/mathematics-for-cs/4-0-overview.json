@@ -1,0 +1,113 @@
+{
+ "id": "mathematics-for-cs/4-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 4 Overview (أنواع البيانات الرياضية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "أنواع البيانات الرياضية",
+   "title_en": "Mathematical Data Types",
+   "title_px": 96,
+   "byline": "الفصل الرابع · خمسة أقسام",
+   "lede": "المجموعات، والمتتاليات، والدوال، والعلاقات، وأحجام المجموعات: مفردات ستستخدمها في كل فصل لاحق.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أقسام"
+    },
+    {
+     "value": "2^n",
+     "label": "مجموعات جزئية"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "duration": 22,
+   "narration": "افترضنا حتى الآن أنك تعرف مفاهيم المجموعات والمتتاليات والدوال، واستعملناها استعمالًا غير صوري عدة مرات. في هذا الفصل ننظر إليها بعناية: نراجع التعريفات الأساسية، ونضيف بعضها مثل الصور والصور العكسية، ونختم بطرائق مقارنة أحجام المجموعات.",
+   "id": "mcs-4-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محتويات الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "خمسة أنواع",
+   "title_en": "Five data types",
+   "duration": 24,
+   "items": [
+    "المجموعات ودمجها",
+    "المتتاليات والجداء الديكارتي",
+    "الدوال وتركيبها",
+    "العلاقات الثنائية",
+    "والعددية المنتهية"
+   ],
+   "narration": "نبدأ بالمجموعات: كيف تكتب، وما الرموز الشائعة لمجموعات الأعداد، وكيف نقارن وندمج بالاتحاد والتقاطع والفرق والمتممة. ثم المتتاليات، وهي القوائم المرتبة التي يسمح بتكرار عناصرها، والجداء الديكارتي الذي يصل بين العالمين.",
+   "id": "mcs-4-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "مفردات تعود دائمًا",
+   "title_en": "Vocabulary that returns",
+   "duration": 20,
+   "items": [
+    "الدوال: مجال وصورة وتركيب",
+    "العلاقات: تعميم للدوال",
+    "والعددية: قواعد تربط الأحجام بالخصائص"
+   ],
+   "narration": "ثم الدوال: مجالاتها وصورها ودوالها الجزئية والكلية وتركيبها. وبعدها العلاقات الثنائية، وهي تعميم للدوال يعبر عنه بمخططات أسهم. وينتهي الفصل بالعددية المنتهية وقواعد التطبيق التي تربط أحجام المجموعات بخصائص الدوال بينها.",
+   "id": "mcs-4-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المجموعات",
+   "title_en": "Sets",
+   "byline": "القسم ٤.١",
+   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-sets",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "هذه المفردات كلها ستعود في الفصول التالية، ولا سيما في الفصل الثامن عن المجموعات اللانهائية. لنبدأ بالمجموعات.",
+   "id": "mcs-4-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch04-math-data-types--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

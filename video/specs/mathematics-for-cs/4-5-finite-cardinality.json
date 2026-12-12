@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/4-5-finite-cardinality",
+ "book": "mathematics-for-cs",
+ "title": "Finite Cardinality (العددية المنتهية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 4.5 · الفصل 4",
+   "title": "العددية المنتهية",
+   "title_en": "Finite Cardinality",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "المجموعة المنتهية: عدد عناصر منتهٍ",
+    "وعدديّتها هذا العدد",
+    "وعدد صحيح غير سالب دائمًا"
+   ],
+   "narration": "المجموعة المنتهية هي التي لها عدد منته فقط من العناصر. وهذا العدد هو حجم المجموعة أو عدديتها. وقد تكون المجموعة خالية، أو ذات عنصر واحد، أو أكثر، ومن ثم تكون العددية عددًا صحيحًا غير سالب دائمًا.",
+   "id": "mcs-4-5-finite-cardinality-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "قواعد الأسهم",
+   "kicker_en": "Arrow rules",
+   "title": "من الحجم إلى الخاصية",
+   "title_en": "From size to property",
+   "duration": 26,
+   "items": [
+    "دالة: عدد الأسهم لا يتجاوز حجم المجال",
+    "غامرة: عدد الأسهم لا يقلّ عن حجم المجال المقابل",
+    "فالدالة الغامرة تعني أن حجم A أكبر أو يساوي حجم B"
+   ],
+   "narration": "لنفترض أن R دالة من A إلى B. هذا يعني أن كل عنصر في A يسهم بسهم واحد على الأكثر، فيكون عدد الأسهم على الأكثر عدد عناصر A. وإذا كانت غامرة أيضًا، فللعناصر كلها أسهم داخلة، فلا بد أن يكون عدد الأسهم على الأقل بحجم B. وبجمع المتباينتين نستنتج أن الدالة الغامرة تعني أن حجم A أكبر من أو يساوي حجم B.",
+   "id": "mcs-4-5-finite-cardinality-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "التطبيق",
+   "kicker_en": "The application",
+   "title": "كم مجموعة جزئية؟",
+   "title_en": "How many subsets",
+   "duration": 22,
+   "items": [
+    "لمجموعة من n عنصر 2^n مجموعة جزئية",
+    "تُبرهن بقواعد التطبيق",
+    "ونتيجة تُستخدم في كل الكتاب"
+   ],
+   "narration": "وبقواعد التطبيق هذه نبرهن أن لمجموعة ذات n عنصرًا عددًا من المجموعات الجزئية يساوي اثنين أس n. وهذه النتيجة ستستخدمها كثيرًا، وهي مثال جميل على أن عد الأسهم يثبت حقيقة عن الأعداد.",
+   "id": "mcs-4-5-finite-cardinality-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الأحجام تتكلّم",
+   "title_en": "Sizes talk",
+   "duration": 16,
+   "items": [
+    "العددية: عدد العناصر",
+    "وقواعد التطبيق تربط الأحجام بالخصائص",
+    "و2^n للمجموعات الجزئية"
+   ],
+   "narration": "خلاصة: العددية عدد العناصر، وقواعد التطبيق تربط أحجام المجموعات بخصائص الدوال بينها. وهذه القواعد هي الباب إلى الفصل الثامن، حيث تصير المجموعات لا نهائية.",
+   "id": "mcs-4-5-finite-cardinality-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

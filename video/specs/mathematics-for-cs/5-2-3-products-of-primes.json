@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-2-3-products-of-primes",
+ "book": "mathematics-for-cs",
+ "title": "Products of Primes (حواصل ضرب الأعداد الأوّلية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.2.3 · الفصل 5",
+   "title": "حواصل ضرب الأوّلية",
+   "title_en": "Products of Primes",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "كل عدد أكبر من ١ حاصل ضرب أعداد أوّلية",
+    "برهنّاها سابقًا بالترتيب الجيّد",
+    "والآن بالاستقراء القوي"
+   ],
+   "narration": "يمكننا أن نستعمل الاستقراء القوي لإعادة برهنة المبرهنة التي برهناها سابقًا بمبدأ الترتيب الجيد: كل عدد صحيح أكبر من واحد هو حاصل ضرب أعداد أولية.",
+   "id": "mcs-5-2-3-products-of-primes-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "أوّلي أو حاصل ضرب",
+   "title_en": "Prime or a product",
+   "duration": 26,
+   "items": [
+    "الأساس n = 2: أوّلي، فهو حاصل ضرب بطول واحد",
+    "وإلّا فـn+1 = k × m",
+    "وكل من k وm أصغر، فينطبق عليهما الفرض"
+   ],
+   "narration": "فرضية الاستقراء هي أن n حاصل ضرب أعداد أولية. والحالة الأساسية عند اثنين صادقة، لأنه أولي، فهو حاصل ضرب بطول واحد بحسب الاصطلاح. وفي الخطوة: إن كان العدد أوليًا فهو حاصل ضرب بطول واحد، وإلا فهو حاصل ضرب عددين أصغر منه، وكلاهما يقع في مدى فرضية الاستقراء القوي، فكل منهما حاصل ضرب أعداد أولية، ومنه حاصل ضربهما.",
+   "id": "mcs-5-2-3-products-of-primes-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المقارنة",
+   "kicker_en": "Comparing the two",
+   "title": "طريقان لنتيجة واحدة",
+   "title_en": "Two roads, one result",
+   "duration": 22,
+   "items": [
+    "الترتيب الجيّد: خذ أصغر حالة فاشلة",
+    "الاستقراء القوي: افترض كل ما سبق",
+    "والنتيجة نفسها"
+   ],
+   "narration": "لاحظ أن الطريقين يصلان إلى النتيجة نفسها. الترتيب الجيد يأخذ أصغر حالة فاشلة ويناقضها، والاستقراء القوي يفترض أن كل ما سبق صحيح. وهذا يوضح أن الطرق الثلاث مترابطة، كما سنرى في آخر الفصل.",
+   "id": "mcs-5-2-3-products-of-primes-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "البرهان نفسه بثوب آخر",
+   "title_en": "The same proof in another coat",
+   "duration": 16,
+   "items": [
+    "نتيجة واحدة بثلاث طرق",
+    "والاختيار مسألة راحة",
+    "والقوي يسهل حين تحتاج قيمًا أصغر"
+   ],
+   "narration": "خلاصة: النتيجة نفسها يمكن أن تبرهن بالترتيب الجيد أو بالاستقراء القوي، والاختيار بينهما مسألة راحة في الكتابة. والقوي يسهل حين تحتاج قيمًا أصغر من n.",
+   "id": "mcs-5-2-3-products-of-primes-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-products-of-primes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

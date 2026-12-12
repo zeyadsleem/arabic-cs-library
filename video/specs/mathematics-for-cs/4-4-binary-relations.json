@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/4-4-binary-relations",
+ "book": "mathematics-for-cs",
+ "title": "Binary Relations (العلاقات الثنائية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 4.4 · الفصل 4",
+   "title": "العلاقات الثنائية",
+   "title_en": "Binary Relations",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "علاقة بين شيئين",
+    "أصغر من، والاحتواء، والدالة",
+    "والدالة حالة خاصة منها"
+   ],
+   "narration": "العلاقات الثنائية تعرف علاقات بين شيئين. فمثلًا علاقة أصغر من على الأعداد الحقيقية تربط كل عدد بعدد إذا كان أصغر منه، وعلاقة الاحتواء تربط مجموعة بأخرى إذا كانت جزئية منها. والدالة حالة خاصة من العلاقة الثنائية.",
+   "id": "mcs-4-4-binary-relations-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "مجال ومجال مقابل ورسم",
+   "title_en": "Domain, codomain, graph",
+   "duration": 24,
+   "items": [
+    "مجال، ومجال مقابل",
+    "ومجموعة جزئية من A × B: الرسم البياني",
+    "والدالة تشترط شرطًا إضافيًّا"
+   ],
+   "narration": "تتكون العلاقة من مجال، ومجال مقابل، ومجموعة جزئية من الجداء الديكارتي بينهما تسمى الرسم البياني. والتعريف هو نفسه تعريف الدالة، إلا أنه لا يشترط الشرط الدالي القائل إن لكل عنصر قيمة واحدة.",
+   "id": "mcs-4-4-binary-relations-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "خصائص",
+   "kicker_en": "Properties",
+   "title": "غامرة ومتباينة",
+   "title_en": "Surjective and injective",
+   "duration": 24,
+   "items": [
+    "غامرة: كل عنصر في المجال المقابل له سهم داخل",
+    "متباينة: لا عنصران لهما الصورة نفسها",
+    "تقابل: الاثنان معًا"
+   ],
+   "narration": "وللعلاقات خصائص: تكون دالة إذا كان لكل عنصر سهم واحد على الأكثر، وغامرة إذا كان لكل عنصر في المجال المقابل سهم داخل إليه، ومتباينة إذا لم يكن لعنصرين الصورة نفسها. والتي تجمع الاثنين تسمى تقابلًا.",
+   "id": "mcs-4-4-binary-relations-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الصور العلائقية",
+   "kicker_en": "Relational images",
+   "title": "من مجموعة إلى مجموعة",
+   "title_en": "Images of sets",
+   "duration": 22,
+   "items": [
+    "صورة مجموعة تحت علاقة",
+    "وصورة عكسية لمجموعة",
+    "والدالة حالة خاصة"
+   ],
+   "narration": "ونستطيع أن نتحدث عن صورة مجموعة تحت علاقة، وعن صورتها العكسية. وهذه المفردات تعمم ما رأيناه في الدوال، وستستعملها في الفصل الثامن حين نقارن أحجام المجموعات اللانهائية.",
+   "id": "mcs-4-4-binary-relations-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تعميم الدالة",
+   "title_en": "A generalised function",
+   "duration": 16,
+   "items": [
+    "العلاقة مجموعة أزواج بين مجموعتين",
+    "والدالة علاقة بشرط إضافي",
+    "وغامرة ومتباينة وتقابل صفات لها"
+   ],
+   "narration": "خلاصة: العلاقة مجموعة أزواج بين مجموعتين، والدالة علاقة بشرط إضافي. والغمر والتباين والتقابل صفات تصف كم سهمًا يدخل ويخرج.",
+   "id": "mcs-4-4-binary-relations-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch04-math-data-types--sec-binary-relations.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

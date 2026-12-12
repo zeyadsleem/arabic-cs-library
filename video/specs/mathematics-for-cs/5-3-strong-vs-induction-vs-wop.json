@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/5-3-strong-vs-induction-vs-wop",
+ "book": "mathematics-for-cs",
+ "title": "Strong Induction vs Induction vs Well Ordering (الاستقراء القويّ مقابل الاستقراء مقابل الترتيب الجيّد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.3 · الفصل 5",
+   "title": "ثلاث طرق",
+   "title_en": "Three methods",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الاستقراء القوي يبدو أقوى",
+    "فلماذا نتكبّد العادي؟",
+    "وما علاقة الترتيب الجيّد؟"
+   ],
+   "narration": "يبدو الاستقراء القوي أقوى من العادي فعلًا، فأنت تستطيع أن تفترض أكثر بكثير عند برهنة الخطوة. وبما أن العادي حالة خاصة من القوي، فقد تتساءل: لماذا يتكبد أحد عناء العادي أصلًا؟",
+   "id": "mcs-5-3-strong-vs-induction-vs-wop-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "لا أقوى فعلًا",
+   "title_en": "Not actually stronger",
+   "duration": 24,
+   "items": [
+    "كل برهان قوي يمكن صياغته عاديًّا",
+    "باستبدال الفرضية بفرضية تراكمية",
+    "والبرنامج نفسه يفعلها بلا فهم"
+   ],
+   "narration": "الجواب أن كل ما يمكن برهنته بالقوي يمكن برهنته بالعادي بالبرهان نفسه في جوهره. بل إن برنامجًا بسيطًا لمعالجة النصوص، لا يملك أي قدرة على إثبات المبرهنات، يستطيع أن يعيد تنسيق أي برهان قوي إلى برهان عادي، بمجرد استبدال الفرضية بفرضية تجمع كل ما سبق.",
+   "id": "mcs-5-3-strong-vs-induction-vs-wop-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا نميّز",
+   "kicker_en": "Why distinguish",
+   "title": "الاختيار رسالة",
+   "title_en": "The choice is a message",
+   "duration": 22,
+   "items": [
+    "القوي يشير إلى أن الخطوة تحتاج قيمًا أصغر",
+    "والعادي إلى أنها تتبع من n وحدها",
+    "وهذا ما ينبغي أن يعرفه القارئ"
+   ],
+   "narration": "ومع ذلك يجدر التمييز بين النوعين، لأن اختيارك لأحدهما يشير إلى ما إذا كانت خطوة الاستقراء تتبع مباشرة من حالة n، أم تحتاج حالات أصغر. وهذا أمر ينبغي أن يعرفه قارئك.",
+   "id": "mcs-5-3-strong-vs-induction-vs-wop-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الترتيب الجيّد أيضًا",
+   "kicker_en": "And well ordering",
+   "title": "ثلاثة في واحد",
+   "title_en": "Three in one",
+   "duration": 22,
+   "items": [
+    "الترتيب الجيّد والاستقراء والقوي",
+    "يمكن تحويل أي برهان بينها",
+    "فهي صيغ لمبدأ واحد"
+   ],
+   "narration": "وقد يبدو مفاجئًا أن الأمر نفسه ينطبق على مبدأ الترتيب الجيد، لأن قوالب الاستقراء لا تشبه قالبه. ومع ذلك فهناك طريقة آلية لإعادة تنسيق أي برهان بالاستقراء إلى برهان بالترتيب الجيد، والعكس بالعكس.",
+   "id": "mcs-5-3-strong-vs-induction-vs-wop-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مبدأ واحد بثلاث صور",
+   "title_en": "One principle, three forms",
+   "duration": 16,
+   "items": [
+    "الترتيب الجيّد والاستقراء والقوي",
+    "متكافئة في القوة",
+    "والاختيار أسلوب لا قدرة"
+   ],
+   "narration": "خلاصة: الترتيب الجيد والاستقراء والاستقراء القوي صور لمبدأ واحد، متكافئة في القوة. والاختيار بينها أسلوب في الكتابة، لا زيادة في القدرة.",
+   "id": "mcs-5-3-strong-vs-induction-vs-wop-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

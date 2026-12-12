@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-1-6-faulty-proof",
+ "book": "mathematics-for-cs",
+ "title": "A Faulty Induction Proof (برهان استقرائي خاطئ)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1.6 · الفصل 5",
+   "title": "برهان خاطئ",
+   "title_en": "A Faulty Induction Proof",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "«كل الخيول بلون واحد»",
+    "عبارة كاذبة",
+    "وسنبرهنها بالاستقراء"
+   ],
+   "narration": "إن كنا قد أحسنا في كتابة هذا النص، فمن المفترض أنك تفكر الآن أن الاستقراء ليس صعبًا. وستكون محقًا، مع أنك قد تتعثر أحيانًا. فمثلًا سنستعمل الاستقراء لنبرهن أن كل الخيول بلون واحد، عذرًا.",
+   "id": "mcs-5-1-6-faulty-proof-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الصياغة",
+   "kicker_en": "The restatement",
+   "title": "n حصانًا",
+   "title_en": "n horses",
+   "duration": 22,
+   "items": [
+    "في كل مجموعة من n حصانًا، كل الخيول بلون واحد",
+    "الأساس n = 1: صادق بلا شك",
+    "فأين الخطأ؟"
+   ],
+   "narration": "لم يذكر في الادعاء أي n، فنعيد صياغته: في كل مجموعة من n حصانًا، كل الخيول بلون واحد. وهذه عبارة عن كل الأعداد n أكبر من أو يساوي واحد. والحالة الأساسية صادقة: في مجموعة من حصان واحد لا يوجد إلا حصان واحد، وهو بلون واحد مع نفسه.",
+   "id": "mcs-5-1-6-faulty-proof-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "موضع الخطأ",
+   "kicker_en": "Where the error is",
+   "title": "المجموعتان تتقاطعان؟",
+   "title_en": "Do the subsets overlap",
+   "duration": 24,
+   "items": [
+    "نحذف حصانًا فنحصل على مجموعة من n",
+    "ونحذف آخر فنحصل على ثانية",
+    "والخطوة تحتاج حصانًا مشتركًا"
+   ],
+   "narration": "الخطوة الاستقرائية تنهار عند n يساوي واحدًا. فالمجموعتان اللتان تحصل عليهما بحذف حصان من كل طرف لا تتقاطعان عندما تكون المجموعة من حصانين فقط، فلا يوجد حصان مشترك ينقل اللون من واحدة إلى الأخرى. والبرهان يفترض التقاطع بلا تصريح.",
+   "id": "mcs-5-1-6-faulty-proof-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "افحص كل n",
+   "title_en": "Check every n",
+   "duration": 18,
+   "items": [
+    "الخطوة يجب أن تصحّ لكل n",
+    "بما فيها الحالات الصغيرة",
+    "وإلا فالبرهان بلا أساس"
+   ],
+   "narration": "الخلاصة: الخطوة الاستقرائية يجب أن تصح لكل عدد n، بما فيها الصغيرة. وإذا كانت تنهار عند حالة واحدة، فالبرهان كله لا يقوم، مهما بدا الاستنتاج أنيقًا.",
+   "id": "mcs-5-1-6-faulty-proof-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-a-faulty-induction-proof.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

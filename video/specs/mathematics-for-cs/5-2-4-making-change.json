@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-2-4-making-change",
+ "book": "mathematics-for-cs",
+ "title": "Making Change (صرف النقود)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.2.4 · الفصل 5",
+   "title": "صرف النقود",
+   "title_en": "Making Change",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "قطع بقيمة ٣ وقطع بقيمة ٥",
+    "المبالغ الصغيرة صعبة: ٤ و٧",
+    "وكل مبلغ ٨ أو أكثر ممكن"
+   ],
+   "narration": "بلد إندكتيا لديه قطع نقدية بقيمة ثلاثة سترونغات وقطع بقيمة خمسة. ومع أن الإندكتيين يجدون صعوبة في صرف المبالغ الصغيرة مثل أربعة أو سبعة، فقد تبين أنهم يستطيعون جمع قطع لصرف أي مبلغ لا يقل عن ثمانية.",
+   "id": "mcs-5-2-4-making-change-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "اطرح ٣ وأضف قطعة",
+   "title_en": "Subtract three, add a coin",
+   "duration": 24,
+   "items": [
+    "إذا كان n+1 أكبر من ١٠",
+    "فـn+1-3 لا يقلّ عن ٨",
+    "فيصرفه بالفرض، ويضيف قطعة ٣"
+   ],
+   "narration": "هذه الحقيقة يسهل برهانها بالاستقراء القوي: حين يكون المبلغ أكبر من عشرة، يكون المبلغ ناقص ثلاثة لا يقل عن ثمانية، فيستطيعون بالفرض أن يصرفوه، ثم يضيفون قطعة بقيمة ثلاثة للحصول على المبلغ المطلوب.",
+   "id": "mcs-5-2-4-making-change-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الحالات الصغيرة",
+   "kicker_en": "The small cases",
+   "title": "٨ و٩ و١٠",
+   "title_en": "Eight, nine, ten",
+   "duration": 22,
+   "items": [
+    "٨ = ٣ + ٥",
+    "٩ = ٣ + ٣ + ٣",
+    "١٠ = ٥ + ٥"
+   ],
+   "narration": "ويبقى أمر واحد: التحقق من المبالغ من ثمانية إلى عشرة. وثمانية تصير بقطعة ثلاثة وخمسة، وتسعة بثلاث قطع من ثلاثة، وعشرة بقطعتين من خمسة. وبهذه الحالات الصغيرة يكتمل الأساس، وبالخطوة يكتمل الباقي.",
+   "id": "mcs-5-2-4-making-change-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حالات صغيرة تسند الكل",
+   "title_en": "Small cases hold the rest",
+   "duration": 16,
+   "items": [
+    "اطرح قيمة قطعة واستخدم الفرض",
+    "وتحقّق يدويًّا من الحالات الصغيرة",
+    "فيكتمل البرهان"
+   ],
+   "narration": "خلاصة: في براهين الاستقراء القوي، اطرح قيمة قطعة واستخدم الفرض للمبالغ الكبيرة، ثم تحقق يدويًا من الحالات الصغيرة. وهذا النمط يتكرر في مسائل كثيرة.",
+   "id": "mcs-5-2-4-making-change-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-making-change.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

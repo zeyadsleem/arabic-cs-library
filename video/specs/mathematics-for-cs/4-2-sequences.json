@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/4-2-sequences",
+ "book": "mathematics-for-cs",
+ "title": "Sequences (المتتاليات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 4.2 · الفصل 4",
+   "title": "المتتاليات",
+   "title_en": "Sequences",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 20,
+   "items": [
+    "قائمة من الأشياء",
+    "لها مكوّنات أو أعضاء",
+    "طولها عدد مكوّناتها"
+   ],
+   "narration": "توفر المجموعات طريقة واحدة لتجميع الأشياء، وهناك طريقة أخرى هي المتتالية: قائمة من الأشياء تسمى مكوناتها أو أعضائها. وتوصف المتتاليات القصيرة عادة بسرد عناصرها بين قوسين هلاليين.",
+   "id": "mcs-4-2-sequences-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الفرق عن المجموعة",
+   "kicker_en": "Sets versus sequences",
+   "title": "التكرار والترتيب",
+   "title_en": "Repetition and order",
+   "duration": 24,
+   "items": [
+    "عناصر المتتالية قد تتكرّر",
+    "ولها ترتيب محدَّد",
+    "فـ(a,b,a) متتالية، و{a,b,a} مجموعة"
+   ],
+   "narration": "بين المجموعات والمتتاليات فروق ثلاثة. عناصر المتتالية يمكن أن تتكرر، بخلاف المجموعة. ولعناصرها ترتيب محدد، فالمتتاليتان a,b,c وa,c,b مختلفتان، بينما المجموعتان نفسهما. وتختلف الكتب في ترميز المتتالية الخالية، ونحن نستعمل لها الرمز لامدا.",
+   "id": "mcs-4-2-sequences-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الجداء الديكارتي",
+   "kicker_en": "The Cartesian product",
+   "title": "من مجموعتين إلى متتالية",
+   "title_en": "Pairs and products",
+   "duration": 24,
+   "items": [
+    "S1 × S2: كل المتتاليات بمكوّن أول من S1",
+    "والمتتاليات ذات الطول ٢ تُسمّى أزواجًا",
+    "وS^n جداء n نسخة من S"
+   ],
+   "narration": "وعملية الجداء صلة بين العالمين. فالجداء الديكارتي لمجموعات مجموعة جديدة تتكون من كل المتتاليات التي يؤخذ مكونها الأول من الأولى، والثاني من الثانية، وهكذا. والمتتاليات ذات الطول اثنين تسمى أزواجًا.",
+   "id": "mcs-4-2-sequences-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قائمة مرتّبة",
+   "title_en": "An ordered list",
+   "duration": 16,
+   "items": [
+    "المتتالية: تكرار مسموح وترتيب مؤكَّد",
+    "الجداء الديكارتي يبنيها من مجموعات",
+    "وS^n لجداء n نسخة"
+   ],
+   "narration": "خلاصة: المتتالية قائمة يسمح فيها بالتكرار ويلزم فيها الترتيب، والجداء الديكارتي يبني المتتاليات من مجموعات. وهذه المفردات ستبني منها الدوال والعلاقات.",
+   "id": "mcs-4-2-sequences-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch04-math-data-types--sec-sequences.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

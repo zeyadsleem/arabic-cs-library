@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/4-1-sets",
+ "book": "mathematics-for-cs",
+ "title": "Sets (المجموعات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 4.1 · الفصل 4",
+   "title": "المجموعات",
+   "title_en": "Sets",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "كومة من الأشياء تُسمّى عناصر",
+    "أعداد، أو نقاط، أو مجموعات أخرى",
+    "تُكتب بين قوسين معقوفين"
+   ],
+   "narration": "المجموعة، بعبارة غير صورية، كومة من الأشياء تسمى عناصر المجموعة. ويمكن أن تكون هذه العناصر أي شيء تقريبًا: أعدادًا، أو نقاطًا في الفضاء، أو حتى مجموعات أخرى. والطريقة التقليدية في كتابتها سرد عناصرها بين قوسين معقوفين.",
+   "id": "mcs-4-1-sets-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "ثلاث قواعد",
+   "kicker_en": "Three rules",
+   "title": "لا ترتيب ولا تكرار",
+   "title_en": "No order, no repeats",
+   "duration": 24,
+   "items": [
+    "الترتيب لا أثر له: {x,y} هي {y,x}",
+    "والعنصر إما في المجموعة أو ليس فيها",
+    "و{x,x} هي {x} نفسها"
+   ],
+   "narration": "ثلاث قواعد تحكم الكتابة. الترتيب لا أثر له، فالمجموعتان x وy هي نفسها مكتوبة بطريقتين. والعنصر إما في المجموعة أو غير عنصر فيها، ولا معنى لظهوره أكثر من مرة: كتابة x مرتين ليست إلا الإشارة إلى الأمر ذاته مرتين، فتصبح المجموعة نفسها.",
+   "id": "mcs-4-1-sets-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الدمج",
+   "kicker_en": "Combining sets",
+   "title": "اتحاد وتقاطع",
+   "title_en": "Union and intersection",
+   "duration": 24,
+   "items": [
+    "الاتحاد: عناصر في إحداهما على الأقل",
+    "التقاطع: عناصر في كلتيهما",
+    "والفرق والمتمّمة"
+   ],
+   "narration": "وللمجموعات عمليات: الاتحاد يجمع عناصر إحداهما على الأقل، والتقاطع يحتفظ بما هو في كلتيهما، والفرق يحذف، والمتممة تأخذ ما ليس في المجموعة. وبهذه العمليات نبني مجموعات جديدة من قديمة.",
+   "id": "mcs-4-1-sets-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "مجموعة المجموعات",
+   "kicker_en": "The power set",
+   "title": "كل المجموعات الجزئية",
+   "title_en": "Every subset",
+   "duration": 22,
+   "items": [
+    "مجموعة المجموعات الجزئية لمجموعة",
+    "وعددها 2^n لمجموعة منتهية",
+    "وسنبرهن ذلك لاحقًا في الفصل"
+   ],
+   "narration": "ومن المفاهيم المهمة مجموعة المجموعات الجزئية: مجموعة كل المجموعات الجزئية لمجموعة معطاة. ولمجموعة منتهية عددها اثنان أس n، حيث n عدد عناصرها. وسنبرهن هذه الحقيقة لاحقًا في هذا الفصل.",
+   "id": "mcs-4-1-sets-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "بسيطة ومرنة وحاضرة",
+   "title_en": "Simple, flexible, everywhere",
+   "duration": 18,
+   "items": [
+    "المجموعة: عناصر بلا ترتيب وبلا تكرار",
+    "الاتحاد والتقاطع والفرق والمتمّمة",
+    "وتساوي مجموعتين يُبرهن بسلسلة تكافؤات"
+   ],
+   "narration": "المجموعات بسيطة ومرنة وحاضرة في كل مكان، فلا تكاد تخلو صفحة من الكتاب من ذكر مجموعة. وتساوي مجموعتين يبرهن عادة بسلسلة من إذا وفقط إذا ترد المسألة إلى تكافؤ منطقي.",
+   "id": "mcs-4-1-sets-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch04-math-data-types--sec-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
