@@ -512,6 +512,16 @@
       "sha256": "e16f2f294aa82860c38b6e95925f2c729e92f744b83583e91be51a999e0d1f07",
       "added": "2026-12-12"
     },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
+      "label": "الفيديو الثاني · مقولات من مقولات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.ar.vtt",
+      "duration": "3:11",
+      "bytes": 4825916,
+      "sha256": "b46ffc98434cc5cecd49b1c7bc7bf8598f0848b3049e839ab4d30d28adcc2aea",
+      "added": "2026-12-12"
+    },
     "/book/mckinsey-ar/agents-robots-us/index/": {
       "label": "الفيديو الأول · الوكلاء والروبوتات ونحن",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/agents-robots-us--index.mp4",
