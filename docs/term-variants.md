@@ -59,6 +59,8 @@ Differences that are spelling, not naming, are folded before anything is compare
 | A trailing alif case ending | `أصولاً` / `أصول` |
 | A pronoun clitic on a preposition | `معامَل عليها` / `المُعامَلين عليهما` / `المعامَل عليه` |
 | A pronoun suffix, when the word without it is another name for the same term in the same run | `أصولك` folds onto `أصول`, but `فرعي` keeps its ي |
+| A conjunction و on a word that is not the first, when the name without it is another name for the same term in the same run | `قاعدة وحدود` folds onto `قاعدة حدود`, and `التقسيم والتغلب` onto `تقسيم تغلب`; `الوحدات` keeps its و |
+| A slash between two halves of one name | `قاعدة/حدود` and `القاعدة/الحدود` are the same two words, and the article folds on each half |
 
 The plural is folded in two places only, and this is the one asymmetry worth knowing:
 

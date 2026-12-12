@@ -142,7 +142,10 @@ function normalizeArabic(text) {
     else out += ch;
   }
   return out
-    .replace(/[،؛.,:!?()"'«»\[\]{}]/g, ' ')
+    // A slash joins two names rather than separating them: base/bounds,
+    // التعليمة الواحدة/الخيوط المتعددة. Read as one token, the article on the
+    // second half is never stripped and the pair drifts from its own row.
+    .replace(/[،؛.,:!?()"'«»\[\]{}\/|]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -224,6 +227,22 @@ function isDualForm(text) {
 // فرعي stays فرعي when nothing says فرع. This is the difference between "the
 // same name in a possessive" and "a different word that ends the same way".
 const AR_PRONOUNS = ['ها', 'هم', 'هن', 'كم', 'كن', 'نا', 'ي', 'ك', 'ه'];
+
+// A conjunction joins two names into one: قاعدة وحدود is قاعدة حدود with its و,
+// and التقسيم والتغلب is تقسيم تغلب. It is folded only against a name that
+// already exists for the same term, and never on the first word: وحدات and
+// وصول begin with a و of their own, and a first word has nothing before it to
+// be conjoined to. Without that guard the strip manufactured drift on
+// اختبار الوحدات and turned the mac sense split into a variant.
+function foldConjunction(key, known) {
+  const words = key.split(' ');
+  for (let index = 1; index < words.length; index += 1) {
+    if (words[index].length < 4 || !words[index].startsWith('و')) continue;
+    const candidate = [...words.slice(0, index), words[index].slice(1), ...words.slice(index + 1)].join(' ');
+    if (known.has(candidate)) return candidate;
+  }
+  return key;
+}
 
 function foldPronoun(key, known) {
   const words = key.split(' ');
@@ -472,7 +491,7 @@ function groupNames(records, termOf, arabicOf, whereOf) {
     const known = new Set(bucket.keys());
     const folded = new Map();
     for (const [name, entry] of bucket) {
-      const target = foldPronoun(name, known);
+      const target = foldPronoun(foldConjunction(name, known), known);
       if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), formSites: new Map(), sites: [] });
       const into = folded.get(target);
       into.count += entry.count;
@@ -578,8 +597,14 @@ function analyse(course) {
     if (!entries) continue;
     glossed.add(matchKey(en));
     const entryNames = new Set(entries.map((entry) => arabicKey(entry.ar)));
+    // The conjunction is on either side: the page may write القاعدة والحدود
+    // against the row قاعدة وحدود, or the row may carry it against a bare page.
+    // The row's own name is folded only against a name this term actually has.
+    const knownForEntry = new Set([...entryNames, ...names.map((name) => name.key)]);
+    const entryKeys = new Set(entryNames);
+    for (const key of entryNames) entryKeys.add(foldConjunction(key, knownForEntry));
     const split = splitByTerm.get(matchKey(en));
-    const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames))
+    const strays = names.filter((name) => !entryKeys.has(foldConjunction(foldPronoun(name.key, entryKeys), entryKeys))
       && !(split && split.keys.has(name.key)));
     if (!strays.length) continue;
     const strayDual = strays.filter((name) => name.dual);
