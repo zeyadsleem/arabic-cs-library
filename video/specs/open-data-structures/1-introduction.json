@@ -1,0 +1,228 @@
+{
+ "id": "open-data-structures/1-introduction",
+ "book": "open-data-structures",
+ "title": "Introduction (مقدّمة)",
+ "head_left": "Open Data Structures (بنى البيانات المفتوحة)",
+ "head_right": "Chapter by chapter · Introduction (فصلًا فصلًا · مقدّمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "title": "بنى البيانات المفتوحة",
+   "title_en": "Open Data Structures",
+   "title_px": 104,
+   "byline": "الفصل الأول · مقدّمة · ثمانية أقسام",
+   "lede": "لماذا توجد بنى البيانات أصلًا، وما الواجهات التي تشترك فيها، وكيف نقيس كلفة العملية قبل أن نكتبها.",
+   "stats": [
+    {
+     "value": "14",
+     "label": "فصلًا في الكتاب"
+    },
+    {
+     "value": "8",
+     "label": "أقسام في هذا الفصل"
+    },
+    {
+     "value": "3",
+     "label": "واجهات رئيسية"
+    }
+   ],
+   "id": "ods-1-p01",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "هذا الفصل الأول من كتاب بنى البيانات المفتوحة. لن نكتب بنية بيانات هنا، بل سنقف على الأساس: لماذا توجد بنى البيانات، وما الواجهات التي تشترك فيها، وكيف نقيس كلفة العملية."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.1 · الحاجة إلى الكفاءة",
+   "kicker_en": "Section 1.1 · The need for efficiency",
+   "title": "بنى البيانات حولنا",
+   "title_en": "Data structures are everywhere",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "فتح ملف على القرص",
+    "البحث عن جهة اتصال في الهاتف",
+    "تسجيل الدخول إلى شبكة اجتماعية",
+    "بحث على الويب بين مليارات الصفحات"
+   ],
+   "id": "ods-1-p02",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "ابدأ من يومك. حين تفتح ملفًا، تبحث بنية بيانات نظام الملفات عن كتلته بين مئات الملايين من الكتل. وحين تبحث عن جهة اتصال أو تسجّل الدخول أو تبحث على الويب، يجري الشيء نفسه على نطاق أكبر."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.1 · كلفة التنفيذ البديهي",
+   "kicker_en": "Section 1.1 · The cost of the naive approach",
+   "title": "التنفيذ البديهي",
+   "title_en": "The naive implementation",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "مليون عنصر، ومليون عملية بحث",
+    "كل بحث يفحص كل عنصر",
+    "ألف مليار عملية فحص، نحو ست عشرة دقيقة"
+   ],
+   "code": "boolean contains(T x) {\n  for (int i = 0; i < n; i++)\n    if (a[i].equals(x)) return true;\n  return false;\n}",
+   "code_caption": "بحث خطّي: يمرّ على كل العناصر",
+   "id": "ods-1-p03",
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "السؤال ليس هل نستطيع تنفيذ العملية، بل بكم. مليون عنصر ومليون بحث، وكل بحث يفحص كل العناصر: ألف مليار فحص، نحو ست عشرة دقيقة على معالج سريع. والتنفيذ البديهي لا يتوسّع."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.1 · الحل",
+   "kicker_en": "Section 1.1 · The solution",
+   "title": "الحل: تنظيم البيانات",
+   "title_en": "The solution: organize the data",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "العملية لا تفحص كل عنصر",
+    "البحث الثنائي ينصّف الاحتمالات",
+    "ثلاثون مقارنة بين مليار عنصر"
+   ],
+   "id": "ods-1-p04",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الحل تنظيم أفضل، لا معالج أسرع. رتّب البيانات بحيث لا تفحص العملية كل عنصر. البحث الثنائي ينصّف الاحتمالات في كل مقارنة، فيصل إلى عنصر بين مليار في نحو ثلاثين مقارنة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.2 · الواجهات",
+   "kicker_en": "Section 1.2 · Interfaces",
+   "title": "الواجهة والتنفيذ",
+   "title_en": "Interface and implementation",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الواجهة تصف ما تفعله البنية",
+    "التنفيذ يصف كيف يفعلها",
+    "واجهة واحدة، وتنفيذات كثيرة",
+    "List بالمصفوفة ثم بالمؤشرات"
+   ],
+   "id": "ods-1-p05",
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "قبل البنى نحتاج تمييزًا واحدًا. الواجهة تصف ما تفعله البنية، والتنفيذ يصف كيف. ولهذا توجد تنفيذات كثيرة لواجهة واحدة: قائمة بالمصفوفة في الفصل الثاني، وبالمؤشرات في الثالث، والواجهة واحدة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.2 · ثلاث واجهات",
+   "kicker_en": "Section 1.2 · The three interfaces",
+   "title": "ثلاث واجهات",
+   "title_en": "Three interfaces",
+   "title_px": 112,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "Queue و Stack و Deque: أنظمة انتظار",
+    "USet: مجموعة غير مرتبة من عناصر فريدة",
+    "SSet: مجموعة مرتبة، وبحثها يعيد الخلف"
+   ],
+   "id": "ods-1-p06",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "والكتاب يعتمد ثلاث واجهات. Queue و Stack و Deque أنظمة انتظار. وUSet مجموعة غير مرتبة من عناصر فريدة. وSSet مجموعة مرتبة، وبحثها يعيد أصغر عنصر لا يقل عن المطلوب، لا مجرد مطابقة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.3 · الخلفية الرياضية",
+   "kicker_en": "Section 1.3 · Mathematical background",
+   "title": "الخلفية الرياضية",
+   "title_en": "Mathematical background",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الأسّيات واللوغاريتمات",
+    "ترميز big-Oh للنمو",
+    "المُعاملات والاحتمال",
+    "العشوائية أداة تصميم"
+   ],
+   "id": "ods-1-p07",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ثم مراجعة للأدوات الرياضية: الأسّيات واللوغاريتمات، وترميز big-Oh، والمُعاملات، والاحتمال، والعشوائية. والعشوائية هنا أداة تصميم لا عيب: بنية عشوائية قد تعطي ضمانًا متوقعًا أقوى من بنية حتمية معقّدة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 1.4 · نموذج الحساب",
+   "kicker_en": "Section 1.4 · The model of computation",
+   "title": "نموذج الحساب",
+   "title_en": "The model of computation",
+   "title_px": 112,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "ذاكرة من خلايا، كل خلية كلمة بعرض w بت",
+    "العمليات على الكلمة في زمن ثابت",
+    "عرض الكلمة لا يقل عن لوغاريتم عدد العناصر",
+    "المكان يُقاس بعدد الكلمات"
+   ],
+   "id": "ods-1-p08",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "وللحديث عن الزمن بدقة نحتاج نموذج حساب. الكتاب يستخدم word-RAM: ذاكرة خلايا، كل خلية كلمة بعرض w بت، والعمليات الأساسية على الكلمة في زمن ثابت. والافتراض الوحيد أن عرض الكلمة لا يقل عن لوغاريتم عدد العناصر."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "القسم 1.5 · ما يجب أن يبقى",
+   "eyebrow_en": "Section 1.5 · What should stay",
+   "title": "ثلاثة أزمنة",
+   "title_en": "Three kinds of running time",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "أسوأ الحالات: ضمان لا يُخترق",
+    "الزمن المستهلك: متوسط سلسلة عمليات",
+    "الزمن المتوقع: متوسط احتمالي"
+   ],
+   "note": "الصحة مفترضة في هذا الكتاب؛ وما نقيسه هو الزمن والمكان.",
+   "id": "ods-1-p09",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وما نقيسه ثلاثة أزمنة. أسوأ الحالات ضمان لا يُخترق. والزمن المستهلك متوسط على سلسلة عمليات. والزمن المتوقع متوسط احتمالي يعتمد على خيارات البنية. والصحة مفترضة قبل ذلك كله."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القوائم المعتمدة على المصفوفات",
+   "title_en": "Array-Based Lists",
+   "title_px": 88,
+   "byline": "الفصل الثاني",
+   "url": "/book/open-data-structures/2_Array_Based_Lists/index/",
+   "note": "Open Data Structures — Pat Morin (CC BY 2.5 CA)",
+   "id": "ods-1-p10",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "بهذا لدينا واجهات واضحة، ونموذج حساب، وثلاثة أنواع من الضمانات. وفي الفصل الثاني نبدأ بأول تنفيذ حقيقي: القائمة المعتمدة على المصفوفة، حيث تُترجم الواجهة إلى عمليات وتُحسب كلفتها."
+  }
+ ],
+ "provenance": {
+  "page": "content/open-data-structures/1_Introduction--index.md",
+  "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
