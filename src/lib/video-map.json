@@ -322,6 +322,16 @@
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
       "added": "2026-12-12"
     },
+    "/book/hono/guides/index/": {
+      "label": "الفيديو الأول · الترحيل إلى v5",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--guides--index.mp4",
+      "poster": "/media/hono/guides--index-poster.jpg",
+      "captions": "/media/hono/guides--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4231967,
+      "sha256": "561a044a212b01e737892fb9d2982a9bf6f43a79075e381d7ff14f779ccf0474",
+      "added": "2026-12-12"
+    },
     "/book/hono/helpers/index/": {
       "label": "الفيديو الأول · مساعد Accepts",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--helpers--index.mp4",
@@ -442,6 +452,16 @@
       "sha256": "5bfad808a7ec4a8740b33c932021128669eb50158d7a848b315bf22a79789e85",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/command-line-environment/index/": {
+      "label": "الفيديو الأول · بيئة سطر الأوامر",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--command-line-environment--index.mp4",
+      "poster": "/media/missing-semester/command-line-environment--index-poster.jpg",
+      "captions": "/media/missing-semester/command-line-environment--index.ar.vtt",
+      "duration": "3:02",
+      "bytes": 5558342,
+      "sha256": "997ba96c0094270f0535c6d1146e7c7174704da8037ed7c5f8fce9353aeb705d",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/course-shell/index/": {
       "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--course-shell--index.mp4",
@@ -522,6 +542,16 @@
       "duration": "2:38",
       "bytes": 4271962,
       "sha256": "c6ae7884f9ac8920b4d3695e0854f63f19b9adae76c23d4ee55ac1c9cb36eadc",
+      "added": "2026-12-12"
+    },
+    "/book/mooc/part-4/1-vscode/": {
+      "label": "الفيديو الرابع · المحرر والمفسّر",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-4--1-vscode.mp4",
+      "poster": "/media/mooc/part-4--1-vscode-poster.jpg",
+      "captions": "/media/mooc/part-4--1-vscode.ar.vtt",
+      "duration": "2:40",
+      "bytes": 4456390,
+      "sha256": "aa603288e6ea80f0d77faeb89d42bcca05c87e76a3ace8fcfd842ec3ca02432f",
       "added": "2026-12-12"
     },
     "/book/nand2tetris-1/project01/index/": {
