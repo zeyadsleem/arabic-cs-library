@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-5-1-turings-code-v1",
+ "book": "mathematics-for-cs",
+ "title": "Turing's Code Version 1.0 (شفرة تورنغ ١٫٠)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.5.1 · الفصل 9",
+   "title": "شفرة تورنغ ١٫٠",
+   "title_en": "Turing's Code 1.0",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "حوّل الرسالة إلى عدد صحيح",
+    "كل حرف برقمين: A = 01",
+    "ثم صل الأرقام في عدد ضخم"
+   ],
+   "narration": "التحدي الأول هو تحويل رسالة نصية إلى عدد صحيح حتى نستطيع أن نجري عليها عمليات رياضية. وهذه الخطوة لا يقصد بها أن تجعل الرسالة أصعب قراءة، فتفاصيلها ليست مهمة كثيرًا. وهذه طريقة منها: نستبدل كل حرف برقمين، ثم نصل كل الأرقام ببعضها لتكوين عدد واحد ضخم.",
+   "id": "mcs-9-5-1-turings-code-v1-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الشرط",
+   "kicker_en": "The requirement",
+   "title": "الرسالة عدد أوّلي",
+   "title_en": "The message must be prime",
+   "duration": 22,
+   "items": [
+    "تشترط الشفرة أن يكون العدد أوّليًّا",
+    "فنحشو بأرقام حتى يصير كذلك",
+    "ومبرهنة الأعداد الأوّلية تكفل النجاح"
+   ],
+   "narration": "وتشترط شفرة تورنغ أن تكون الرسالة عددا أوليًا، فقد نحتاج إلى حشو النتيجة ببعض الأرقام الإضافية لجعلها أولية. وتشير مبرهنة الأعداد الأولية إلى أن الحشو بعدد قليل نسبيًا من الأرقام سينجح. فمثلًا إضافة الرقمين واحد وثلاثة يعطي عددا أوليًا.",
+   "id": "mcs-9-5-1-turings-code-v1-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "العملية",
+   "kicker_en": "The operation",
+   "title": "اضرب بالمفتاح",
+   "title_en": "Multiply by the key",
+   "duration": 22,
+   "items": [
+    "المرسل والمستقبل يتفقان على مفتاح سرّي",
+    "عدد أوّلي كبير",
+    "والتشفير ضرب الرسالة في المفتاح"
+   ],
+   "narration": "وهذه طريقة عمل التشفير: في الوصف التالي m هي الرسالة غير المشفرة، وm بقبعة هي المشفرة، وk هو المفتاح. يتفق المرسل والمستقبل مسبقًا على مفتاح سري هو عدد أولي كبير، ثم يضرب المرسل الرسالة في المفتاح، فيحصل على عدد أكبر يرسله.",
+   "id": "mcs-9-5-1-turings-code-v1-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الضرب وحده لا يكفي",
+   "title_en": "Multiplication alone is not enough",
+   "duration": 16,
+   "items": [
+    "الرسالة صارت عددًا",
+    "والمفتاح عدد أوّلي",
+    "وسنرى بعد قليل لماذا تسقط الشفرة"
+   ],
+   "narration": "خلاصة: الرسالة صارت عددا، والمفتاح عددا أوليًا، والتشفير ضرب. لكن الضرب وحده لا يكفي، كما سنرى بعد قليل حين نكسر الشفرة برسالتين.",
+   "id": "mcs-9-5-1-turings-code-v1-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-turings-code-version-1.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

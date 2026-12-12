@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-12-sat-connection",
+ "book": "mathematics-for-cs",
+ "title": "What Has SAT Got to Do with It (ما علاقة SAT بهذا؟)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.12 · الفصل 9",
+   "title": "ما علاقة SAT؟",
+   "title_en": "What Has SAT To Do With It",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "ضرب عددين أوّليين سريع",
+    "وتحليل حاصل الضرب يبدو مستحيلًا",
+    "وعلى هذا الفرق يقوم RSA"
+   ],
+   "narration": "فلماذا ينهار المجتمع، أو على الأقل تنهار شفرات الجميع السرية، إذا وجد اختبار كفء لقابلية الإرضاء كما ادعينا في الفصل الثالث؟ لتفسير ذلك، تذكر أن RSA يمكن إدارته حسابيًا لأن ضرب عددين أوليين سريع، أما تحليل حاصل ضرب عددين أوليين فيبدو مطلبًا قاهرًا ساحقًا.",
+   "id": "mcs-9-12-sat-connection-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الجسر",
+   "kicker_en": "The bridge",
+   "title": "دارة المدقّق",
+   "title_en": "The checking circuit",
+   "duration": 24,
+   "items": [
+    "الدارة الرقمية تُوصف بصيغ قضوية",
+    "بحجم يقارب حجم الدارة",
+    "فاختبار الدارة يكافئ مسألة SAT"
+   ],
+   "narration": "لنبدأ بملاحظة أن الدارة الرقمية يمكن وصفها بمجموعة من الصيغ القضوية بحجم إجمالي يقارب حجم الدارة. إذن فاختبار الدارات من حيث قابلية الإرضاء يكافئ مسألة SAT للصيغ القضوية. وتصميم دارات الضرب الرقمية أمر روتيني تمامًا.",
+   "id": "mcs-9-12-sat-connection-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The consequence",
+   "title": "حلّ SAT يكسر RSA",
+   "title_en": "Solving SAT breaks RSA",
+   "duration": 24,
+   "items": [
+    "دارة مدقّق حاصل ضرب بمدخلات صغيرة",
+    "فإن كان SAT كفوءًا حُلّ التحليل",
+    "وتنهار الشفرات كلها"
+   ],
+   "narration": "فيمكننا بسهولة أن نبني دارة مدقق حاصل ضرب رقمية، لها سلك خرج واحد وأسلاك دخل تمثل عددين وحاصل ضربهما. فإذا وجد اختبار كفء لقابلية الإرضاء، أمكننا أن نجد العاملين بكفاءة، فينهار RSA. ولهذا يهدد حل SAT أمن التشفير كله.",
+   "id": "mcs-9-12-sat-connection-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مسألة واحدة تحمل كل شيء",
+   "title_en": "One problem holds it all",
+   "duration": 16,
+   "items": [
+    "SAT كفوء يعني تحليلًا كفوءًا",
+    "ويعني انهيار التشفير",
+    "ولهذا الجواب مقلق للجميع"
+   ],
+   "narration": "خلاصة: SAT كفوء يعني تحليلًا كفوءًا، ويعني انهيار التشفير. ولهذا فإن الجواب على هذه المسألة، أيًّا كان، سيغير العالم كما قلنا في الفصل الثالث.",
+   "id": "mcs-9-12-sat-connection-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-what-has-sat-got-to-do-with-it.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

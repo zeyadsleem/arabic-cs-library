@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-7-1-ring-zn",
+ "book": "mathematics-for-cs",
+ "title": "The Ring Z_n (حلقة الأعداد الصحيحة النمطية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.7.1 · الفصل 9",
+   "title": "الحلقة Z_n",
+   "title_en": "The Ring Z_n",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "جمع نمطي وضرب نمطي",
+    "نتيجة ثم باقٍ فورًا",
+    "والمجموعة من صفر إلى n"
+   ],
+   "narration": "حان الوقت لنكون أدق بشأن المبدأ العام وسبب صحته. لنبدأ بإدخال ترميز للجمع النمطي يدل على إجراء جمع ثم أخذ الباقي فورًا عند القسمة على n، وكذلك للضرب. والمبدأ العام ليس إلا التطبيق المتكرر للمبرهنة التي تقول إن النتيجة النمطية تساوي النتيجة العادية.",
+   "id": "mcs-9-7-1-ring-zn-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "حلقة",
+   "title_en": "A ring",
+   "duration": 22,
+   "items": [
+    "مجموعة الأعداد من ٠ إلى n-1",
+    "مع العمليتين النمطيتين",
+    "تُسمّى الحلقة Z_n"
+   ],
+   "narration": "وتسمى مجموعة الأعداد الصحيحة في المدى من صفر إلى n ناقص واحد، مع العمليتين النمطيتين، الحلقة زد إن، أي حلقة الأعداد الصحيحة بالقياس n. وبفضل المبرهنة تصح في هذه الحلقة قواعد الحساب المألوفة: الجمع تبادلي وتجميعي، والضرب كذلك، والتوزيع يعمل.",
+   "id": "mcs-9-7-1-ring-zn-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا «حلقة»",
+   "kicker_en": "Why a ring",
+   "title": "قواعد مألوفة",
+   "title_en": "Familiar rules",
+   "duration": 22,
+   "items": [
+    "الجمع والضرب يعملان كالمعتاد",
+    "لكن ليس كل عنصر له نظير ضربي",
+    "وهذا الفرق هو ما يقوم عليه التشفير"
+   ],
+   "narration": "وتسمى حلقة لأن الجمع والضرب يعملان فيها كالمعتاد، لكن ليس كل عنصر فيها له نظير ضربي. وهذا الفرق هو بالضبط ما يقوم عليه التشفير: فوجود النظير أو غيابه هو ما يحدد من يستطيع فك الشفرة.",
+   "id": "mcs-9-7-1-ring-zn-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "عالم صغير بقواعد مألوفة",
+   "title_en": "A small world",
+   "duration": 16,
+   "items": [
+    "الحلقة مجموعة وعمليتان",
+    "وقواعد الجبر تصحّ فيها",
+    "والنظير الضربي هو الاستثناء"
+   ],
+   "narration": "خلاصة: الحلقة مجموعة وعمليتان، وقواعد الجبر تصح فيها، والنظير الضربي هو الاستثناء الذي يهم. وهذا هو العالم الرياضي الذي سيعمل فيه تورنغ وRSA.",
+   "id": "mcs-9-7-1-ring-zn-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-the-ring-zn.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-2-4-gcd-properties",
+ "book": "mathematics-for-cs",
+ "title": "Properties of the GCD (خواص القاسم المشترك الأكبر)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.2.4 · الفصل 9",
+   "title": "خواص القاسم",
+   "title_en": "Properties of the GCD",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "العامل المشترك يخرج",
+    "والقاسم يقسم كل تركيبة خطية",
+    "وإذا كان القاسم واحدًا مع كلٍّ فمع حاصلهما"
+   ],
+   "narration": "قد يفيد أن تكون لدينا بعض حقائق القاسم المشترك الأكبر في المتناول. فأولًا، العامل المشترك يخرج من القاسم: قاسم ك في a وك في b يساوي k في قاسم a وb. وثانيًا، العدد يقسم a وb إذا وفقط إذا قسم قاسمهما الأكبر. وثالثًا، إذا كان قاسم a مع b واحدًا وقاسم a مع c واحدًا، فقاسم a مع حاصل ضربهما واحد.",
+   "id": "mcs-9-2-4-gcd-properties-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الخاصية الرابعة",
+   "kicker_en": "The fourth property",
+   "title": "الاختصار",
+   "title_en": "Cancelling",
+   "duration": 24,
+   "items": [
+    "إذا قسم a حاصل b في c",
+    "وقاسم a وb واحد",
+    "فإن a يقسم c"
+   ],
+   "narration": "والخاصية الرابعة هي أداة الاختصار: إذا قسم a حاصل ضرب b في c، وكان قاسم a وb واحدًا، فإن a يقسم c. وهذه بالضبط الخاصية التي تسمح بالاختصار في الحساب النمطي، وسنحتاجها لبرهان وحدة التحليل.",
+   "id": "mcs-9-2-4-gcd-properties-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا الآن",
+   "kicker_en": "Why now",
+   "title": "لتفادي الدور",
+   "title_en": "To avoid a circle",
+   "duration": 24,
+   "items": [
+    "هذه الخواص تتبع من وحدة التحليل",
+    "لكننا نحتاجها لبرهانها",
+    "فنبرهنها أولًا من التركيب الخطي"
+   ],
+   "narration": "وهذه الخواص نتائج بسيطة أيضًا لكون الأعداد الصحيحة تتحلل إلى عوامل أولية تحللًا وحيدًا. لكننا سنحتاج إلى بعضها لبرهنة وحدة التحليل، فيكون البرهان عليها بالاستناد إلى وحدة التحليل استدلالًا دائريًا. ولهذا نبرهنها أولًا من كون القاسم تركيبة خطية.",
+   "id": "mcs-9-2-4-gcd-properties-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أدوات قبل البناء",
+   "title_en": "Tools before the build",
+   "duration": 16,
+   "items": [
+    "أربع خواص صغيرة",
+    "تُبرهن من التركيب الخطي",
+    "وتفتح باب وحدة التحليل"
+   ],
+   "narration": "خلاصة: أربع خواص صغيرة تبرهن من التركيب الخطي، وتفتح باب وحدة التحليل من غير دوران. وهذا ترتيب البرهان الذي يمنع الاستدلال الدائري.",
+   "id": "mcs-9-2-4-gcd-properties-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-properties-of-the-gcd.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

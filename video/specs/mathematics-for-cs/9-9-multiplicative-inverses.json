@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-9-multiplicative-inverses",
+ "book": "mathematics-for-cs",
+ "title": "Multiplicative Inverses and Cancelling (النظائر الضربية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.9 · الفصل 9",
+   "title": "النظائر الضربية",
+   "title_en": "Multiplicative Inverses",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "النظير: عدد يضرب في x فيعطي ١",
+    "في الجذرية كل عدد غير الصفر له نظير",
+    "وفي الصحيحة ١ و-١ فقط"
+   ],
+   "narration": "النظير الضربي للعدد x هو عدد آخر بحيث يكون حاصل ضربهما واحدا. فمثلًا في الأعداد الجذرية ثلث هو نظير للعدد ثلاثة، لأن حاصل ضربهما واحد. وفي الواقع، باستثناء الصفر وحده، لكل عدد جذري نظير. أما في الأعداد الصحيحة فللعددين واحد وسالب واحد وحدهما نظيران.",
+   "id": "mcs-9-9-multiplicative-inverses-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "في الحلقة",
+   "kicker_en": "In the ring",
+   "title": "بعضها فقط",
+   "title_en": "Only some have one",
+   "duration": 24,
+   "items": [
+    "٢ نظير للعدد ٨ بالقياس ١٥",
+    "ولا نظير للعدد ٣",
+    "والبرهان: اضرب في ٥ فتحصل على ٥ = ٠"
+   ],
+   "narration": "وفي الحلقة النمطية تصير الأمور أعقد قليلًا. فمثلًا اثنان نظير ضربي للعدد ثمانية بالقياس خمسة عشر. ومن جهة أخرى لا نظير ضربي للعدد ثلاثة بالقياس خمسة عشر، ويمكن البرهان بالتناقض: لو وجد نظير، لضربنا الطرفين في خمسة فحصلنا على خمسة تساوي صفرًا، وهو تناقض.",
+   "id": "mcs-9-9-multiplicative-inverses-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "أوّلية نسبية",
+   "title_en": "Coprime",
+   "duration": 22,
+   "items": [
+    "للعدد نظير إذا كان أوّليًّا نسبيًّا للمقياس",
+    "والقاسم المشترك الأكبر هو الحكم",
+    "والمُسحِق يجد النظير"
+   ],
+   "narration": "فبعض الأعداد لها نظائر بالقياس خمسة عشر وبعضها ليس لها. والشرط هو أن يكون العدد أوليًا نسبيًا للمقياس، أي أن يكون قاسمهما المشترك الأكبر واحدا. وحينها يجد المسحق النظير بكفاءة، لأننا نبحث عن تركيبة خطية تساوي واحدا.",
+   "id": "mcs-9-9-multiplicative-inverses-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "القاسم يقرّر",
+   "title_en": "The gcd decides",
+   "duration": 16,
+   "items": [
+    "النظير موجود إذا كان القاسم واحدًا",
+    "والمُسحِق يجده",
+    "ومن لا نظير له لا يمكن فكّ شفرته"
+   ],
+   "narration": "خلاصة: النظير موجود إذا كان القاسم المشترك الأكبر واحدا، والمسحق يجده. ومن لا نظير له لا يمكن فك شفرته، وهذا هو مفتاح أمن RSA كما سنرى.",
+   "id": "mcs-9-9-multiplicative-inverses-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-multiplicative-inverses-and-cancelling.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-10-eulers-theorem",
+ "book": "mathematics-for-cs",
+ "title": "Euler's Theorem (مبرهنة أويلر)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.10 · الفصل 9",
+   "title": "مبرهنة أويلر",
+   "title_en": "Euler's Theorem",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "التشفير يحتاج بواقي قوى كبيرة",
+    "ودالة أويلر φ(n)",
+    "تعدّ الأعداد الأوّلية نسبيًّا لـn"
+   ],
+   "narration": "نظام RSA الذي سنفحصه بعد قليل، وسائر مخططات تشفير الرسائل السرية المعاصرة، تتضمن حساب بواقي أعداد مرفوعة إلى قوى كبيرة. وهناك حقيقة أساسية عن بواقي القوى تتبع من مبرهنة لأويلر في التطابقات. نعرف أولًا دالة أويلر عند n بأنها عدد الأعداد في المدى من صفر إلى n التي هي أولية نسبيًا لn.",
+   "id": "mcs-9-10-eulers-theorem-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "سبعة واثنا عشر",
+   "title_en": "Seven and twelve",
+   "duration": 24,
+   "items": [
+    "φ(7) = 6، لأن كل الأعداد الموجبة دونه أوّلية نسبيًّا",
+    "وφ(12) = 4",
+    "ولأي أوّلي p: φ(p) = p-1"
+   ],
+   "narration": "فمثلًا دالة أويلر عند سبعة تساوي ستة، لأن الأعداد الستة الموجبة كلها في المدى أولية نسبيًا للعدد الأولي سبعة، والعدد صفر وحده ليس كذلك. وكذلك دالة أويلر عند اثني عشر تساوي أربعة، لأن الواحد والخمسة والسبعة وأحد عشر هي الأعداد الوحيدة الأولية نسبيًا لاثني عشر. وبصورة أعم، إذا كان p أوليًا فإن الدالة تساوي p ناقص واحد.",
+   "id": "mcs-9-10-eulers-theorem-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المبرهنة",
+   "kicker_en": "The theorem",
+   "title": "القوة والدالة",
+   "title_en": "Powers and phi",
+   "duration": 24,
+   "items": [
+    "إذا كان القاسم واحدًا",
+    "فإن القوة φ(n) تعطي ١ بالقياس n",
+    "ومنها تُبنى كل التشفيرات"
+   ],
+   "narration": "ومبرهنة أويلر تقول: إذا كان a أوليًا نسبيًا للمقياس n، فإن a مرفوعًا إلى القوة دالة أويلر عند n يعطي واحدا بالقياس n. وهذه هي الحقيقة التي تتيح حساب بواقي القوى الكبيرة بسهولة، وهي أساس كل تشفير بالمفتاح العام.",
+   "id": "mcs-9-10-eulers-theorem-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "دالة تعدّ الأوّلية النسبية",
+   "title_en": "Counting coprimes",
+   "duration": 16,
+   "items": [
+    "φ(n) تعدّ الأعداد الأوّلية نسبيًّا",
+    "وللأوّلي تساوي p-1",
+    "والمبرهنة تربط القوة بالدالة"
+   ],
+   "narration": "خلاصة: دالة أويلر تعد الأعداد الأولية نسبيًا، وللعدد الأولي تساوي p ناقص واحد. والمبرهنة تربط القوة بالدالة، وهذا الربط هو ما يجعل RSA ممكنًا.",
+   "id": "mcs-9-10-eulers-theorem-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-eulers-theorem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

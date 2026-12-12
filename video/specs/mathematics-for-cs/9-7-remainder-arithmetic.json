@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-7-remainder-arithmetic",
+ "book": "mathematics-for-cs",
+ "title": "Remainder Arithmetic (حساب البواقي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.7 · الفصل 9",
+   "title": "حساب البواقي",
+   "title_en": "Remainder Arithmetic",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "خذ الباقي في كل خطوة",
+    "فلا يتضمّن الحساب إلا أعدادًا صغيرة",
+    "وهذا هو المبدأ العام"
+   ],
+   "narration": "تقول لمّة التطابق إن عددين متطابقين إذا وفقط إذا تساوى باقياهما، فيمكننا أن نفهم التطابقات بأن نجري الحساب بالبواقي. وإذا لم نرد إلا باقي القسمة على n لسلسلة من عمليات الجمع والضرب والطرح، فيمكننا أن نأخذ البواقي في كل خطوة، بحيث لا يتضمن الحساب كله إلا أعدادًا في المدى من صفر إلى n.",
+   "id": "mcs-9-7-remainder-arithmetic-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "قوى ضخمة",
+   "title_en": "Huge powers",
+   "duration": 24,
+   "items": [
+    "مثل 44427 أس 3456789",
+    "تمثيله العشري نحو عشرين مليون رقم",
+    "ولا نريد أن نحسبه فعلًا"
+   ],
+   "narration": "فمثلًا لنفترض أننا نريد باقي قسمة عدد ضخم مرفوع إلى قوة هائلة. يبدو هذا مخيفًا حقًا إذا فكرت في حساب القوى ثم أخذ البواقي، فطول التمثيل العشري لذلك العدد يبلغ نحو عشرين مليون رقم، فلا نريد بالتأكيد أن نسلك ذلك الطريق. لكن إذا تذكرنا أن الأس الصحيح إنما يحدد سلسلة من عمليات الضرب، أمكننا أن نأخذ الباقي بعد كل ضرب.",
+   "id": "mcs-9-7-remainder-arithmetic-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "أعداد صغيرة فقط",
+   "title_en": "Only small numbers",
+   "duration": 22,
+   "items": [
+    "كل خطوة تبقى في المدى",
+    "فالحساب سريع",
+    "والنتيجة مطابقة للمطلوب"
+   ],
+   "narration": "والنتيجة أن الحساب لا يتضمن إلا أعدادًا صغيرة، فتصير العملية سريعة جدًا، ومع ذلك تعطي الباقي الصحيح. وهذا هو المبدأ الذي يجعل التشفير ممكنًا: نعمل على أعداد صغيرة ونحن نتحدث عن أعداد هائلة.",
+   "id": "mcs-9-7-remainder-arithmetic-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "خذ الباقي مبكرًا",
+   "title_en": "Reduce early",
+   "duration": 16,
+   "items": [
+    "الباقي في كل خطوة لا يغيّر النتيجة",
+    "ويحفظ الحساب صغيرًا",
+    "وعليه يقوم كل تشفير"
+   ],
+   "narration": "خلاصة: خذ الباقي مبكرًا، فالحساب يبقى صغيرًا والنتيجة لا تتغير. وعلى هذه الفكرة البسيطة يقوم كل تشفير في العالم.",
+   "id": "mcs-9-7-remainder-arithmetic-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-remainder-arithmetic.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

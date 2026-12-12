@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-5-2-breaking-v1",
+ "book": "mathematics-for-cs",
+ "title": "Breaking Turing's Code Version 1.0 (كسر الشفرة ١٫٠)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.5.2 · الفصل 9",
+   "title": "كسر الشفرة ١٫٠",
+   "title_en": "Breaking the Code 1.0",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "رسالتان بالمفتاح نفسه",
+    "يعطي النازيين عددين مشفّرين",
+    "والقاسم المشترك بينهما هو المفتاح"
+   ],
+   "narration": "لننظر في ما يحدث حين يرسل المرسل رسالة ثانية بالشفرة نفسها والمفتاح نفسه. عندئذ يحصل النازيون على رسالتين مشفرتين لينظروا فيهما. والقاسم المشترك الأكبر للرسالتين المشفرتين هو المفتاح السري.",
+   "id": "mcs-9-5-2-breaking-v1-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "duration": 22,
+   "title": "المفتاح عامل مشترك",
+   "title_en": "The key divides both",
+   "items": [
+    "كل رسالة مشفّرة هي الرسالة في المفتاح",
+    "فالمفتاح يقسم كلتيهما",
+    "ويمكن حسابه بكفاءة"
+   ],
+   "narration": "والسبب أن كل رسالة مشفرة هي حاصل ضرب الرسالة الأصلية في المفتاح، فالمفتاح يقسم كلتا الرسالتين. وكما رأينا، يمكن حساب القاسم المشترك الأكبر لعددين بكفاءة عالية بخوارزمية إقليدس. إذن بمجرد إرسال الرسالة الثانية يستطيع النازيون استعادة المفتاح السري وقراءة كل رسالة.",
+   "id": "mcs-9-5-2-breaking-v1-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الاستنتاج",
+   "kicker_en": "The inference",
+   "title": "كان يفكّر في غيرها",
+   "title_en": "He must have meant something else",
+   "duration": 22,
+   "items": [
+    "من غير المرجّح أن يغفل تورنغ هذا",
+    "فيمكننا أن نخمّن",
+    "أنه كان يفكّر في نظام قائم على الحساب النمطي"
+   ],
+   "narration": "ومن غير المرجح أن يكون رياضيًا عبقريًا كتورنغ قد أغفل مشكلة فاقعة كهذه، فيمكننا أن نخمن أنه كان يفكر في نظام مختلف قليلًا، نظام يقوم على الحساب النمطي. وهذا ما سنبنيه في الأقسام التالية.",
+   "id": "mcs-9-5-2-breaking-v1-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "رسالتان تكفيان",
+   "title_en": "Two messages are enough",
+   "duration": 16,
+   "items": [
+    "القاسم المشترك يكشف المفتاح",
+    "فالضرب بلا باقٍ مكشوف",
+    "والحلّ: حساب نمطي"
+   ],
+   "narration": "خلاصة: رسالتان تكفيان لكشف المفتاح، لأن الضرب بلا باقٍ يجعل المفتاح عاملًا مشتركًا ظاهرًا. والحل أن يدخل الحساب النمطي على الخط.",
+   "id": "mcs-9-5-2-breaking-v1-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-breaking-turings-code-version-1.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

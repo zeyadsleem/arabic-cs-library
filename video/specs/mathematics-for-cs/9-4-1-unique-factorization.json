@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-4-1-unique-factorization",
+ "book": "mathematics-for-cs",
+ "title": "Proving Unique Factorization (برهان وحدة التحليل)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.4.1 · الفصل 9",
+   "title": "برهان الوحدة",
+   "title_en": "Proving Uniqueness",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "المبرهنة ليست صعبة",
+    "لكنها تحتاج حقيقتين تمهيديتين",
+    "وأولها لمّة الأوّلي والقسمة"
+   ],
+   "narration": "المبرهنة الأساسية ليست صعبة البرهان، لكننا سنحتاج إلى حقيقتين تمهيديتين. أولاهما: إذا كان p عددًا أوليًا وقسم حاصل ضرب a في b، فإنه يقسم أحدهما.",
+   "id": "mcs-9-4-1-unique-factorization-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الخطر",
+   "kicker_en": "The danger",
+   "title": "برهان دائري",
+   "title_en": "A circular proof",
+   "duration": 24,
+   "items": [
+    "اللمّة تتبع مباشرة من وحدة التحليل",
+    "لكننا نحتاجها لبرهانها",
+    "فالاستدلال بها غشّ"
+   ],
+   "narration": "هذه اللمّة تتبع مباشرة من وحدة التحليل: فالأعداد الأولية في حاصل الضرب هي بالضبط الآتية من a ومن b. لكن البرهان عليها بهذه الطريقة سيكون غشًا، لأننا سنحتاج إلى اللمّة لبرهنة وحدة التحليل، فيكون افتراضها استدلالًا دائريًا.",
+   "id": "mcs-9-4-1-unique-factorization-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "البرهان النظيف",
+   "kicker_en": "The clean proof",
+   "title": "القاسم والتركيب",
+   "title_en": "Gcd and linear combinations",
+   "duration": 24,
+   "items": [
+    "إما أن قاسم a وp هو p",
+    "وإما أنه ١، فيوجد تركيب خطي يساوي ١",
+    "فنضرب في b ونستنتج القسمة"
+   ],
+   "narration": "بل نستعمل خواص القواسم المشتركة الكبرى والتركيبات الخطية. فإحدى الحالتين أن يكون قاسم a وp هو p، فتصح الدعوى. وإلا فالقاسم واحد، لأن قواسم p الموجبة هي واحد وp فقط. وحينئذ يوجد تركيب خطي يساوي واحدًا، فنضربه في b، فيقسم p حاصل الضرب، ومنه يقسم أحد العاملين.",
+   "id": "mcs-9-4-1-unique-factorization-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الترتيب يمنع الدور",
+   "title_en": "Order prevents circles",
+   "duration": 16,
+   "items": [
+    "لمّة الأوّلي تُبرهن بالتركيب الخطي",
+    "لا بوحدة التحليل",
+    "وبهذا يصحّ البرهان"
+   ],
+   "narration": "خلاصة: لمّة الأوّلي تبرهن بالتركيب الخطي لا بوحدة التحليل، وبهذا يصح البرهان ولا يدور على نفسه. وهذا مثال على أن ترتيب الحقائق لا يقل أهمية عن الحقائق نفسها.",
+   "id": "mcs-9-4-1-unique-factorization-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-proving-unique-factorization.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
