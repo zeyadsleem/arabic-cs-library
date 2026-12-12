@@ -19,7 +19,7 @@
  },
  "provenance": {
   "page": "content/backend-first-principles/caching--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent. The three example scenes were split into two cards each after voicing, at the sentence pauses in the clips; the words are unchanged."
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent. Four scenes were split into two cards each after voicing, at the pauses measured in the clips, with the standard inter-scene spacing added to keep each card change in silence. The words are unchanged."
  },
  "version": 1,
  "scenes": [
@@ -79,16 +79,33 @@
    "items": [
     "بكثافة استخدامه",
     "وباحتمال أن يُطلب مرة أخرى",
-    "وبكلفة إعادة حسابه",
-    "فالعمل المتكرر هو أصل الحاجة إليه"
+    "وبكلفة إعادة حسابه"
    ],
    "reveal_at": 2.2,
-   "duration": 31.48,
-   "narration": "والجزء الذي تحتفظ به لا يُختار عشوائيًا: يُختار بكثافة استخدامه، وباحتمال أن يُطلب مرة أخرى، وبكلفة إعادة حسابه. وهذا سبب وجود التخزين المؤقت أصلًا: كل تطبيق يطارد أزمنة استجابة صغيرة يجد نفسه أمام عمل متكرر، إمّا حساب ثقيل وإمّا نقل بيانات ضخمة، فيضع نتيجته قريبة من الطالب."
+   "duration": 24.7,
+   "narration": "والجزء الذي تحتفظ به لا يُختار عشوائيًا: يُختار بكثافة استخدامه، وباحتمال أن يُطلب مرة أخرى، وبكلفة إعادة حسابه. وهذا سبب وجود التخزين المؤقت أصلًا: كل تطبيق يطارد أزمنة استجابة صغيرة يجد نفسه أمام عمل متكرر،"
   },
   {
    "template": "section",
    "id": "backend-first-principles-caching-p04",
+   "kicker": "أصل الحاجة إليه",
+   "kicker_en": "Why it exists at all",
+   "title": "أصل الحاجة إليه",
+   "title_en": "Why it exists at all",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "إمّا حساب ثقيل وإمّا نقل بيانات ضخمة",
+    "فيضع نتيجته قريبة من الطالب"
+   ],
+   "reveal_at": 2.2,
+   "duration": 8.33,
+   "narration": "إمّا حساب ثقيل وإمّا نقل بيانات ضخمة، فيضع نتيجته قريبة من الطالب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p05",
    "kicker": "محرّك البحث",
    "kicker_en": "The search engine",
    "title": "محرّك البحث",
@@ -106,7 +123,7 @@
   },
   {
    "template": "section",
-   "id": "backend-first-principles-caching-p05",
+   "id": "backend-first-principles-caching-p06",
    "kicker": "الإصابة والغياب",
    "kicker_en": "A hit and a miss",
    "title": "الإصابة والغياب",
@@ -125,7 +142,7 @@
   },
   {
    "template": "section",
-   "id": "backend-first-principles-caching-p06",
+   "id": "backend-first-principles-caching-p07",
    "kicker": "منصّة البثّ",
    "kicker_en": "The streaming platform",
    "title": "منصّة البثّ",
@@ -143,7 +160,7 @@
   },
   {
    "template": "section",
-   "id": "backend-first-principles-caching-p07",
+   "id": "backend-first-principles-caching-p08",
    "kicker": "شبكة التوصيل",
    "kicker_en": "The delivery network",
    "title": "شبكة التوصيل",
@@ -162,7 +179,7 @@
   },
   {
    "template": "section",
-   "id": "backend-first-principles-caching-p08",
+   "id": "backend-first-principles-caching-p09",
    "kicker": "المنصّات الاجتماعية",
    "kicker_en": "Social platforms",
    "title": "المنصّات الاجتماعية",
@@ -180,7 +197,7 @@
   },
   {
    "template": "section",
-   "id": "backend-first-principles-caching-p09",
+   "id": "backend-first-principles-caching-p10",
    "kicker": "كل بضع دقائق",
    "kicker_en": "Every few minutes",
    "title": "كل بضع دقائق",
@@ -199,7 +216,7 @@
   },
   {
    "template": "takeaway",
-   "id": "backend-first-principles-caching-p10",
+   "id": "backend-first-principles-caching-p11",
    "title": "ما يبقى",
    "title_en": "What is left",
    "title_px": 96,
@@ -216,7 +233,7 @@
   },
   {
    "template": "closing",
-   "id": "backend-first-principles-caching-p11",
+   "id": "backend-first-principles-caching-p12",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "أين يعيش التخزين المؤقت",
