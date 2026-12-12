@@ -1,0 +1,179 @@
+{
+ "id": "backend-first-principles/rest-design",
+ "book": "backend-first-principles",
+ "title": "REST والموارد: تصميم الواجهة (لماذا يبدأ كل شيء من هنا)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-p01",
+   "title": "تصميم الواجهة",
+   "title_en": "Designing the interface",
+   "title_px": 88,
+   "stats": [
+    {
+     "value": "3",
+     "label": "أسئلة تتكرر في كل فريق"
+    },
+    {
+     "value": "2",
+     "label": "طريقان: المعيار أو الأمثلة"
+    },
+    {
+     "value": "1",
+     "label": "معيار واحد: REST"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 18.13,
+   "narration": "تصميم الواجهة البرمجية عمل ستعود إليه مرارًا في حياتك المهنية، وهذا الدرس كله عن REST، لأنه أكثر المعايير استعمالًا. والسؤال الذي يبدأ منه بسيط: عندي موارد كثيرة، وعندي معيار شائع، فكيف أصل بينهما؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-p02",
+   "kicker": "الأسئلة المتكررة",
+   "kicker_en": "The recurring questions",
+   "title": "الأسئلة المتكررة",
+   "title_en": "The recurring questions",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "هل أحدّث المورد بـ PUT أم بـ PATCH؟",
+    "وأي رمز حالة يليق بهذه الحالة؟",
+    "ولماذا نختلف في ذلك بعد سنوات من وجود المعيار؟"
+   ],
+   "reveal_at": 2.2,
+   "duration": 15.88,
+   "narration": "والحيرة التي نراها في كل فريق أسئلة متكررة: هل أحدّث المورد بـ PUT أم بـ PATCH؟ وأي رمز حالة يليق بهذه الحالة؟ ولماذا نختلف في ذلك بعد سنوات من وجود المعيار؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-p03",
+   "kicker": "سبب الاختلاف",
+   "kicker_en": "Why teams disagree",
+   "title": "سبب الاختلاف",
+   "title_en": "Why teams disagree",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "كثيرون يتعلمون من أمثلة منقوصة",
+    "لا من المعيار نفسه",
+    "فتصير العادة بديلًا عن النص"
+   ],
+   "reveal_at": 2.2,
+   "duration": 11.96,
+   "narration": "والسبب أن كثيرين يتعلمون من أمثلة منقوصة، لا من المعيار نفسه. فتصير العادة بديلًا عن النص، ويظن كل فريق أن ما اعتاده هو القاعدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-p04",
+   "kicker": "من أين جاء",
+   "kicker_en": "Where it came from",
+   "title": "من أين جاء المعيار",
+   "title_en": "Where the standard came from",
+   "title_px": 72,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "من صمّم URI و HTTP و HTML",
+    "وكيف نما الويب أسرع مما حُسب له",
+    "فاحتاج طبقات جديدة تحمل هذا النمو",
+    "ثم جاء عام 2000 بالصيغة المعيارية REST"
+   ],
+   "reveal_at": 2.2,
+   "duration": 18.76,
+   "narration": "يعود المؤلف إلى البداية: من صمّم URI و HTTP و HTML، وكيف أن الويب نما بسرعة أكبر مما حُسب له، فاحتاج إلى طبقات جديدة تحمل هذا النمو. ثم جاء عام 2000 ليعطي هذا كله صيغة معيارية عُرفت بـ REST."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-p05",
+   "kicker": "لماذا نتبع",
+   "kicker_en": "Why follow it",
+   "title": "لماذا نتبع معيارًا",
+   "title_en": "Why we follow a standard",
+   "title_px": 64,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الواجهة ليست لك وحدك",
+    "من يقرأ واجهتك يتوقّع سلوكًا معتادًا",
+    "فإن خالفته قرأ شيفرتك أو جرّب الطلبات واحدًا واحدًا",
+    "وإن تبعته عرف ما يتوقّعه قبل أن يقرأ سطرًا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 19.52,
+   "narration": "لأن الواجهة ليست لك وحدك. من يقرأ واجهتك سيتوقّع سلوكًا معتادًا، فإن خالفته صار عليه أن يقرأ شيفرتك أو يجرّب الطلبات واحدًا واحدًا حتى يفهم. أما إذا اتبعت المعيار، فقد عرف ما يتوقّعه قبل أن يقرأ سطرًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-p06",
+   "kicker": "النص قبل الشيفرة",
+   "kicker_en": "The text before the code",
+   "title": "النص قبل الشيفرة",
+   "title_en": "The text before the code",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "القاعدة تُقرأ قبل أن تُكتب",
+    "والواجهة عقد لا ذوق",
+    "ومن قرأ المعيار لم يحتج أن يجرّب"
+   ],
+   "reveal_at": 2.2,
+   "duration": 12.56,
+   "narration": "ولهذا يُقرأ المعيار قبل أن تُكتب الشيفرة: قاعدة واضحة تُغني عن التجربة، وتجعل الاتفاق على الواجهة اتفاقًا على نص، لا على ذوق كل فريق."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-rest-design-p07",
+   "title": "ما يبقى",
+   "title_en": "What is left",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المعيار يُتعلَّم من نصّه لا من الأمثلة",
+    "والواجهة عقد بينك وبين من يقرأها",
+    "والقرار الصغير يتكرر في كل فريق"
+   ],
+   "reveal_at": 2.2,
+   "duration": 15.12,
+   "narration": "فما يبقى من هذا الدرس ثلاثة: أن المعيار يُتعلَّم من نصّه لا من الأمثلة، وأن الواجهة عقد بينك وبين من يقرأها، وأن القرار الصغير يتكرر في كل فريق."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تسمية الموارد ومساراتها",
+   "title_px": 84,
+   "byline": "القسم التالي: كيف تُسمّى الموارد وتُبنى مساراتها",
+   "url": "/book/backend-first-principles/rest-design/resources-and-paths/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 9.04,
+   "narration": "ويبقى في تصميم الواجهة: تسمية الموارد وبناء مساراتها."
+  }
+ ]
+}

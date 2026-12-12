@@ -633,6 +633,16 @@
       "sha256": "00b390461d47eb34dd8b9af06025b43e159a087351ac558e0b8c62b5a2b3d390",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/code-quality/index/": {
+      "label": "الفيديو التاسع · جودة الشيفرة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--code-quality--index.mp4",
+      "poster": "/media/missing-semester/code-quality--index-poster.jpg",
+      "captions": "/media/missing-semester/code-quality--index.ar.vtt",
+      "duration": "3:03",
+      "bytes": 5166816,
+      "sha256": "c69378b33511fbf909c9e1f91fa87b2b989d85a35119690c29d88d74fcb4780e",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/command-line-environment/index/": {
       "label": "الفيديو الثاني · بيئة سطر الأوامر",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--command-line-environment--index.mp4",
@@ -974,6 +984,16 @@
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
       "bytes": 8831224,
       "sha256": "50dc5b4252168c0bf957514685efe4d586fe4c55164f76017509e34fd1190653",
+      "added": "2026-12-12"
+    },
+    "/book/pgexercises/joins/index/": {
+      "label": "الفصل الثاني · الربط بين الجداول",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--joins--index.mp4",
+      "poster": "/media/pgexercises/joins--index-poster.jpg",
+      "captions": "/media/pgexercises/joins--index.ar.vtt",
+      "duration": "2:46",
+      "bytes": 4298433,
+      "sha256": "b37095666acd2a3ae642d58da7a3889276c4019a5dd091d24b139fdb6ab2d7c1",
       "added": "2026-12-12"
     },
     "/book/postgres-internals/pgsql01/index/": {

@@ -558,6 +558,19 @@ raise. Pre-normalised, the same clip goes from an 18.6 dB crest to 13.4 dB at
 crest under `narration`, so a clipped batch is visible there instead of being
 discovered by a failed gate.
 
+Two traps in that path, both hit by workers writing their own local patches. The
+first: **ffmpeg's `alimiter` takes `limit` as a linear amplitude, not dB.** Passing
+`limit=-2.1dB` is not a limit at all, the true peak comes out above zero, and the
+gain clamp then pulls the loudness down to compensate, so the file looks fixed and
+the ceiling was never enforced. The pipeline passes `limit=0.631` for a -2.0 dBTP
+ceiling, computed as `10 ** ((true_peak - 2.0) / 20)`; a bare number is the
+amplitude, and a value with a `dB` suffix is wrong there. The second: a mux that
+normalises in two passes must not leave the first pass at the final path. A run
+killed during the raise left an mp4 measuring about a fifth of a dB quiet that
+passed every gate, because the audio gate's band is ±1.5 dB wide; the picture now
+goes to `<name>.part.mp4` and is renamed into place only by the pass that is
+meant to be delivered.
+
 The limiter costs integrated loudness, because it shaves the peaks and the level
 goes down with them: on the 5:05 lesson, whose narration has a 19.4 dB crest, the
 delivered file measured -17.10 LUFS when loudnorm aimed at -16. Handing loudnorm a

@@ -147,6 +147,13 @@ def mux_fingerprint(built, poster_scene, poster_at):
             if path and os.path.exists(path):
                 with open(path, "rb") as fh:
                     h.update(hashlib.sha256(fh.read()).digest())
+        # The durations belong here as much as the pictures: a re-voiced clip
+        # changes how long its scene holds, and a resumed mux that only compared
+        # cards printed the new total and reused the old file. On
+        # backend-first-principles/rest-design that read "121.00s muxed" over a
+        # file still 118.47s long, and qc.json recorded a duration the delivered
+        # mp4 did not have. Nothing but ffprobe would have caught it.
+        h.update(f"dur={float(scene.get('duration') or 0):.3f}".encode("utf-8"))
     h.update(f"poster={poster_scene}@{poster_at}".encode("utf-8"))
     return h.hexdigest()
 
