@@ -8601,6 +8601,235 @@
       }
     ]
   },
+  "backend-first-principles": {
+    "course": "backend-first-principles",
+    "source": "Backend from First Principles (Sriniously)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "admin tasks",
+        "ar": "مهام الإدارة",
+        "firstPage": "twelve-factor--logs-and-admin",
+        "firstSection": "One-off processes"
+      },
+      {
+        "en": "append-only ledger",
+        "ar": "سجلّ تراكمي",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "The first benefit: an instant rollback"
+      },
+      {
+        "en": "application layer",
+        "ar": "طبقة التطبيق",
+        "firstPage": "http--index",
+        "firstSection": "The application layer"
+      },
+      {
+        "en": "backing service",
+        "ar": "خدمة مساندة",
+        "firstPage": "twelve-factor--config-and-backing-services",
+        "firstSection": "Attached resources"
+      },
+      {
+        "en": "build",
+        "ar": "بناء",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "Three stages with explicit boundaries"
+      },
+      {
+        "en": "caching",
+        "ar": "تخزين مؤقت",
+        "firstPage": "roadmap--running-in-production",
+        "firstSection": "Caching, queues and search"
+      },
+      {
+        "en": "compression",
+        "ar": "ضغط",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "Compression"
+      },
+      {
+        "en": "config",
+        "ar": "تهيئة",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "Why we go back to the source now"
+      },
+      {
+        "en": "container",
+        "ar": "حاويات",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "What a container solved"
+      },
+      {
+        "en": "content negotiation",
+        "ar": "تفاوض المحتوى",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "Content negotiation"
+      },
+      {
+        "en": "contract",
+        "ar": "عقد",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "Why we go back to the source now"
+      },
+      {
+        "en": "dependencies",
+        "ar": "تبعيات",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "Declare, isolate dependencies"
+      },
+      {
+        "en": "deploy",
+        "ar": "نشرة",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "One codebase tracked in revision control, many deploys"
+      },
+      {
+        "en": "ETag",
+        "ar": "بصمة",
+        "firstPage": "http--caching-and-the-wire",
+        "firstSection": "What caching is"
+      },
+      {
+        "en": "handle",
+        "ar": "مقبض",
+        "firstPage": "twelve-factor--config-and-backing-services",
+        "firstSection": "Attached resources"
+      },
+      {
+        "en": "hot patch",
+        "ar": "ترقيع ساخن",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "The second benefit: no path from production to code"
+      },
+      {
+        "en": "immutable",
+        "ar": "غير قابلة للتغيير",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "The first benefit: an instant rollback"
+      },
+      {
+        "en": "isolation",
+        "ar": "عزل",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "Isolate dependencies"
+      },
+      {
+        "en": "lockfile",
+        "ar": "ملف القفل",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "Declare, isolate dependencies"
+      },
+      {
+        "en": "logs",
+        "ar": "سجلّات",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "Why we go back to the source now"
+      },
+      {
+        "en": "manifest",
+        "ar": "ملف يسرد التبعيات",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "Declare, isolate dependencies"
+      },
+      {
+        "en": "monorepo",
+        "ar": "مستودع واحد لعدة تطبيقات",
+        "firstPage": "twelve-factor--codebase-and-dependencies",
+        "firstSection": "Two explicit limits"
+      },
+      {
+        "en": "preflight",
+        "ar": "طلب ما قبل التنفيذ",
+        "firstPage": "http--cors",
+        "firstSection": "The same-origin policy"
+      },
+      {
+        "en": "process",
+        "ar": "عملية",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "Why we go back to the source now"
+      },
+      {
+        "en": "process formation",
+        "ar": "تشكيلة العمليات",
+        "firstPage": "twelve-factor--concurrency-and-disposability",
+        "firstSection": "Scale out"
+      },
+      {
+        "en": "release",
+        "ar": "إطلاق",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "Three stages with explicit boundaries"
+      },
+      {
+        "en": "reverse proxy",
+        "ar": "وكيل عكسي",
+        "firstPage": "what-is-backend--index",
+        "firstSection": "The seven leaps"
+      },
+      {
+        "en": "run",
+        "ar": "تشغيل",
+        "firstPage": "twelve-factor--build-release-run",
+        "firstSection": "Three stages with explicit boundaries"
+      },
+      {
+        "en": "same-origin policy",
+        "ar": "سياسة الأصل الواحد",
+        "firstPage": "http--cors",
+        "firstSection": "The same-origin policy"
+      },
+      {
+        "en": "secrets",
+        "ar": "أسرار",
+        "firstPage": "twelve-factor--config-and-backing-services",
+        "firstSection": "The exception: secrets"
+      },
+      {
+        "en": "security group",
+        "ar": "مجموعة أمان",
+        "firstPage": "what-is-backend--index",
+        "firstSection": "The seven leaps"
+      },
+      {
+        "en": "snowflake server",
+        "ar": "خادم ندفة ثلج",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "The problem it was written for"
+      },
+      {
+        "en": "software erosion",
+        "ar": "انجراف البرمجيات",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "The problem it was written for"
+      },
+      {
+        "en": "status code",
+        "ar": "رمز الحالة",
+        "firstPage": "http--status-codes",
+        "firstSection": "Why we need a status code"
+      },
+      {
+        "en": "stdout",
+        "ar": "مخرج قياسي",
+        "firstPage": "twelve-factor--logs-and-admin",
+        "firstSection": "The file was only an output format"
+      },
+      {
+        "en": "stream",
+        "ar": "تيّار",
+        "firstPage": "twelve-factor--logs-and-admin",
+        "firstSection": "The file was only an output format"
+      },
+      {
+        "en": "twelve-factor app",
+        "ar": "تطبيق ذو الاثني عشر عاملاً",
+        "firstPage": "twelve-factor--index",
+        "firstSection": "Why we go back to the source now"
+      }
+    ]
+  },
   "crafting-interpreters": {
     "course": "crafting-interpreters",
     "source": "Crafting Interpreters",
