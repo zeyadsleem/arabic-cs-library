@@ -548,12 +548,23 @@ const run = () => {
   );
 
   const glossaries = {};
+  // A glossary row's "where it first appears" label is the title of the section
+  // the term was found in, and an import can leave that title's `{#label}` in it.
+  // The marker names an anchor on the section's own page, which keeps the id, so
+  // the label was the only place it printed: the glossary column showed it.
+  const glossaryTerm = (term) => {
+    if (typeof term.firstSection !== 'string') return term;
+    const firstSection = stripTitleAnchors(term.firstSection);
+    return firstSection === term.firstSection ? term : { ...term, firstSection };
+  };
   for (const entry of fs.readdirSync(contentDir, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
     const glossaryFile = path.join(contentDir, entry.name, 'glossary.json');
     if (!fs.existsSync(glossaryFile)) continue;
     const glossary = JSON.parse(fs.readFileSync(glossaryFile, 'utf8'));
-    glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+    glossary.terms = [...glossary.terms]
+      .sort((a, b) => a.en.localeCompare(b.en))
+      .map(glossaryTerm);
     glossaries[entry.name] = glossary;
   }
   // go-tour keeps its Arabic in src/lib/tour rather than under content/, so its
@@ -563,7 +574,9 @@ const run = () => {
   const tourGlossaryFile = path.join(root, 'src/lib/tour/glossary.json');
   if (fs.existsSync(tourGlossaryFile)) {
     const glossary = JSON.parse(fs.readFileSync(tourGlossaryFile, 'utf8'));
-    glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+    glossary.terms = [...glossary.terms]
+      .sort((a, b) => a.en.localeCompare(b.en))
+      .map(glossaryTerm);
     glossaries['go-tour'] = glossary;
   }
   fs.writeFileSync(
