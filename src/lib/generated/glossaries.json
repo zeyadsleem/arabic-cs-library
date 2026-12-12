@@ -24067,7 +24067,7 @@
       },
       {
         "en": "FIFO",
-        "ar": "الداخل أولا، الخارج أولا",
+        "ar": "وارد أولاً، صادر أولاً",
         "firstPage": "lec_10_efficient_alg--index",
         "firstSection": "Finding the shortest path in a graph"
       },
@@ -24091,7 +24091,7 @@
       },
       {
         "en": "first in last out",
-        "ar": "الأول داخلا الأخير خارجا",
+        "ar": "وارد أولاً، صادر أخيراً",
         "firstPage": "lec_07_other_models--index",
         "firstSection": "All the rest"
       },
@@ -25369,7 +25369,7 @@
       },
       {
         "en": "RAM",
-        "ar": "الذاكرة العشوائية الوصول",
+        "ar": "ذاكرة الوصول العشوائي",
         "firstPage": "lec_07_other_models--index",
         "firstSection": "RAM machines and NAND-RAM"
       },
@@ -35930,7 +35930,7 @@
       },
       {
         "en": "absolute value",
-        "ar": "القيمة المطلقة",
+        "ar": "قيمة مطلقة",
         "firstPage": "lecture-02--transcript",
         "firstSection": "lecture 02 · transcript"
       },
@@ -35948,7 +35948,7 @@
       },
       {
         "en": "accessing objects in memory",
-        "ar": "الوصول إلى الكائنات في الذاكرة",
+        "ar": "وصول إلى الكائنات في الذاكرة",
         "firstPage": "recitations--rec10",
         "firstSection": "recitations rec10"
       },
@@ -35960,7 +35960,7 @@
       },
       {
         "en": "actual parameters",
-        "ar": "المعاملات الفعلية",
+        "ar": "معاملات فعلية",
         "firstPage": "lecture-11--transcript",
         "firstSection": "",
         "note": "المعاملات pairs with the formal parameters name the course settled on"
@@ -36003,7 +36003,7 @@
       },
       {
         "en": "algorithmic complexity",
-        "ar": "التعقيد الخوارزمي",
+        "ar": "تعقيد خوارزمي",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes",
         "note": "the row carried a construct (تعقيد الخوارزمية) where the pages say التعقيد الخوارزمي"
@@ -36151,7 +36151,7 @@
       },
       {
         "en": "assertions",
-        "ar": "التأكيدات",
+        "ar": "تأكيدات",
         "firstPage": "lecture-13--index",
         "firstSection": "",
         "note": "the pages wrote التحقّقات and التوكيدات beside التأكيدات (3 sites)"
@@ -36195,7 +36195,7 @@
       },
       {
         "en": "asymptotic notation",
-        "ar": "التدوين التقاربي",
+        "ar": "تدوين تقاربي",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · notes"
       },
@@ -36219,7 +36219,7 @@
       },
       {
         "en": "average case",
-        "ar": "الحالة المتوسطة",
+        "ar": "حالة متوسطة",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · notes"
       },
@@ -36231,7 +36231,7 @@
       },
       {
         "en": "backslash",
-        "ar": "الشرطة المائلة العكسية",
+        "ar": "شرطة مائلة عكسية",
         "firstPage": "lecture-20--transcript",
         "firstSection": "lecture 20 · transcript"
       },
@@ -36243,7 +36243,7 @@
       },
       {
         "en": "Bar plots",
-        "ar": "الرسوم الشريطية",
+        "ar": "رسوم شريطية",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · notes"
       },
@@ -36279,7 +36279,7 @@
       },
       {
         "en": "behaviors",
-        "ar": "السلوكيات",
+        "ar": "سلوكيات",
         "firstPage": "lecture-17--notes",
         "firstSection": "lecture 17 · notes",
         "note": "the row carried يعرف السلوك, a verb phrase lifted from one sentence rather than a lemma; the pages say السلوكيات"
@@ -36299,7 +36299,7 @@
       },
       {
         "en": "big data",
-        "ar": "البيانات الضخمة",
+        "ar": "بيانات ضخمة",
         "firstPage": "lecture-21--transcript",
         "firstSection": "lecture 21 · transcript"
       },
@@ -36348,14 +36348,14 @@
       },
       {
         "en": "binary",
-        "ar": "النظام الثنائي",
+        "ar": "نظام ثنائي",
         "firstPage": "course--calendar",
         "firstSection": "course calendar",
         "note": "the lecture 4 index said العدد الثنائي against two sites saying النظام الثنائي"
       },
       {
         "en": "binary code",
-        "ar": "الشيفرة الثنائية",
+        "ar": "شيفرة ثنائية",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · notes"
       },
@@ -36452,7 +36452,7 @@
       },
       {
         "en": "blue arrow",
-        "ar": "السهم الأزرق",
+        "ar": "سهم أزرق",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 05 · notes"
       },
@@ -36548,7 +36548,7 @@
       },
       {
         "en": "branches",
-        "ar": "الفروع",
+        "ar": "فروع",
         "firstPage": "lecture-12--notes",
         "firstSection": "",
         "note": "التفرعات is this course's word for branching (التفرع), not for branches"
@@ -36587,7 +36587,7 @@
       },
       {
         "en": "buddies",
-        "ar": "الزملاء المعينون",
+        "ar": "زملاء معينون",
         "firstPage": "problem-sets--ps1",
         "firstSection": "problem-sets ps1"
       },
@@ -36599,14 +36599,14 @@
       },
       {
         "en": "built-in",
-        "ar": "الدالة المدمجة",
+        "ar": "دالة مدمجة",
         "firstPage": "lecture-22--notes",
         "firstSection": "lecture 22 · notes",
         "note": "also written built-in function"
       },
       {
         "en": "Built-in functions",
-        "ar": "الدوال المدمجة",
+        "ar": "دوال مدمجة",
         "firstPage": "lecture-10--transcript",
         "firstSection": "lecture 10 · transcript"
       },
@@ -36661,13 +36661,13 @@
       },
       {
         "en": "calling function",
-        "ar": "الدالة المستدعية",
+        "ar": "دالة مستدعية",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 08 · notes"
       },
       {
         "en": "Calories",
-        "ar": "السعرات الحرارية",
+        "ar": "سعرات حرارية",
         "firstPage": "lecture-20--notes",
         "firstSection": "lecture 20 · notes"
       },
@@ -36691,7 +36691,7 @@
       },
       {
         "en": "cast",
-        "ar": "التحويل",
+        "ar": "تحويل",
         "firstPage": "lecture-01--transcript",
         "firstSection": "lecture 01 · transcript",
         "note": "two sites say التحويل; the row carried the fragment تحويلها"
@@ -36747,7 +36747,7 @@
       },
       {
         "en": "checkoff",
-        "ar": "المراجعة الوجهية",
+        "ar": "مراجعة وجهية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem-sets ps4"
       },
@@ -36868,7 +36868,7 @@
       },
       {
         "en": "clones",
-        "ar": "الاستنساخات",
+        "ar": "استنساخات",
         "firstPage": "lecture-11--transcript",
         "firstSection": "",
         "note": "النسخ already carries instances, so clone needs its own word"
@@ -37045,7 +37045,7 @@
       },
       {
         "en": "compound interest",
-        "ar": "الفائدة المركبة",
+        "ar": "فائدة مركبة",
         "firstPage": "problem-sets--ps1",
         "firstSection": "problem-sets ps1"
       },
@@ -37058,13 +37058,13 @@
       },
       {
         "en": "Computational Complexity",
-        "ar": "التعقيد الحسابي",
+        "ar": "تعقيد حسابي",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript"
       },
       {
         "en": "Computational Simulations",
-        "ar": "المحاكاة الحاسوبية",
+        "ar": "محاكاة حاسوبية",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript"
       },
@@ -37175,7 +37175,7 @@
       },
       {
         "en": "constant time complexity",
-        "ar": "التعقيد الزمني الثابت",
+        "ar": "تعقيد زمني ثابت",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · notes"
       },
@@ -37193,7 +37193,7 @@
       },
       {
         "en": "constructor",
-        "ar": "الباني",
+        "ar": "باني",
         "firstPage": "lecture-18--transcript",
         "firstSection": "lecture 18 · transcript",
         "note": "two different words for one term; الباني has the page majority"
@@ -37267,7 +37267,7 @@
       },
       {
         "en": "core elements of programs",
-        "ar": "العناصر الأساسية للبرامج",
+        "ar": "عناصر أساسية للبرامج",
         "firstPage": "lecture-02--index",
         "firstSection": "lecture 02 · overview"
       },
@@ -37359,7 +37359,7 @@
       },
       {
         "en": "cube root",
-        "ar": "الجذر التكعيبي",
+        "ar": "جذر تكعيبي",
         "firstPage": "lecture-04--exercises",
         "firstSection": "lecture 04 · exercises"
       },
@@ -37493,7 +37493,7 @@
       },
       {
         "en": "declarative knowledge",
-        "ar": "المعرفة التقريرية",
+        "ar": "معرفة تقريرية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes"
       },
@@ -37542,7 +37542,7 @@
       },
       {
         "en": "deep reverse",
-        "ar": "العكس العميق",
+        "ar": "عكس عميق",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -37554,13 +37554,13 @@
       },
       {
         "en": "default behavior",
-        "ar": "السلوك الافتراضي",
+        "ar": "سلوك افتراضي",
         "firstPage": "lecture-18--transcript",
         "firstSection": "lecture 18 · transcript"
       },
       {
         "en": "default parameter",
-        "ar": "المعامل الافتراضي",
+        "ar": "معامل افتراضي",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · notes"
       },
@@ -37913,7 +37913,7 @@
       },
       {
         "en": "Euclidean Distance",
-        "ar": "المسافة الإقليدية",
+        "ar": "مسافة إقليدية",
         "firstPage": "lecture-17--transcript",
         "firstSection": "lecture 17 · transcript"
       },
@@ -37968,19 +37968,19 @@
       },
       {
         "en": "exhaustive search",
-        "ar": "البحث الشامل",
+        "ar": "بحث شامل",
         "firstPage": "lecture-06--notes",
         "firstSection": "lecture 06 · notes"
       },
       {
         "en": "expected outputs",
-        "ar": "المخرجات المتوقعة",
+        "ar": "مخرجات متوقعة",
         "firstPage": "lecture-12--transcript",
         "firstSection": "lecture 12 · transcript"
       },
       {
         "en": "expected value",
-        "ar": "القيمة المتوقعة",
+        "ar": "قيمة متوقعة",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript"
       },
@@ -37992,7 +37992,7 @@
       },
       {
         "en": "experimental data",
-        "ar": "البيانات التجريبية",
+        "ar": "بيانات تجريبية",
         "firstPage": "lecture-26--notes",
         "firstSection": "lecture 26 · notes"
       },
@@ -38036,7 +38036,7 @@
       },
       {
         "en": "extremes",
-        "ar": "القيم القصوى",
+        "ar": "قيم قصوى",
         "firstPage": "lecture-12--notes",
         "firstSection": "lecture 12 · notes",
         "note": "the row's التطرف means extremism; the pages' القيم القصوى is the term"
@@ -38220,7 +38220,7 @@
       },
       {
         "en": "floating point numbers",
-        "ar": "الأعداد ذات الفاصلة العائمة",
+        "ar": "أعداد ذات الفاصلة العائمة",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 05 · notes",
         "note": "الأعداد العشرية names decimal numbers, not floating point; the floats row and the floating point row both say الفاصلة العائمة"
@@ -38283,7 +38283,7 @@
       },
       {
         "en": "formal parameters",
-        "ar": "المعاملات الشكلية",
+        "ar": "معاملات شكلية",
         "firstPage": "lecture-07--notes",
         "firstSection": "",
         "note": "the pages wrote المعاملات الصورية once against المعاملات الشكلية four times"
@@ -38332,7 +38332,7 @@
       },
       {
         "en": "Freshman",
-        "ar": "السنة الأولى",
+        "ar": "سنة أولى",
         "firstPage": "problem-sets--index",
         "firstSection": "problem-sets index"
       },
@@ -38398,7 +38398,7 @@
       },
       {
         "en": "function stub",
-        "ar": "الهيكل الأولي للدالة",
+        "ar": "هيكل أولي للدالة",
         "firstPage": "lecture-20--transcript",
         "firstSection": "lecture 20 · transcript"
       },
@@ -38435,13 +38435,13 @@
       },
       {
         "en": "generative AI",
-        "ar": "الذكاء الاصطناعي التوليدي",
+        "ar": "ذكاء اصطناعي توليدي",
         "firstPage": "instructor-insights--index",
         "firstSection": "instructor-insights index"
       },
       {
         "en": "genomic data",
-        "ar": "البيانات الجينومية",
+        "ar": "بيانات جينومية",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript"
       },
@@ -38486,7 +38486,7 @@
       },
       {
         "en": "global scope",
-        "ar": "النطاق العام",
+        "ar": "نطاق عام",
         "firstPage": "lecture-08--notes",
         "firstSection": "lecture 08 · notes"
       },
@@ -38516,7 +38516,7 @@
       },
       {
         "en": "greatest common divisor",
-        "ar": "القاسم المشترك الأكبر",
+        "ar": "قاسم مشترك أكبر",
         "firstPage": "lecture-18--transcript",
         "firstSection": "lecture 18 · transcript"
       },
@@ -38528,7 +38528,7 @@
       },
       {
         "en": "green arrow",
-        "ar": "السهم الأخضر",
+        "ar": "سهم أخضر",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 05 · notes"
       },
@@ -38552,7 +38552,7 @@
       },
       {
         "en": "guess",
-        "ar": "التخمين",
+        "ar": "تخمين",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes",
         "note": "the row carried تخمينا, a case ending rather than a lemma"
@@ -38572,7 +38572,7 @@
       },
       {
         "en": "halfway hand-in",
-        "ar": "التسليم النصفي",
+        "ar": "تسليم نصفي",
         "firstPage": "recitations--index",
         "firstSection": "recitations index"
       },
@@ -38614,7 +38614,7 @@
       },
       {
         "en": "hardcode",
-        "ar": "التثبيت الصلب",
+        "ar": "تثبيت صلب",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -38790,7 +38790,7 @@
       },
       {
         "en": "immutable structures",
-        "ar": "البنى غير القابلة للتغيير",
+        "ar": "بنى غير قابلة للتغيير",
         "firstPage": "lecture-11--notes",
         "firstSection": "lecture 11 · notes"
       },
@@ -38959,7 +38959,7 @@
       },
       {
         "en": "inductive reasoning",
-        "ar": "الاستدلال الاستقرائي",
+        "ar": "استدلال استقرائي",
         "firstPage": "course--calendar",
         "firstSection": "course calendar"
       },
@@ -39025,13 +39025,13 @@
       },
       {
         "en": "innermost loop",
-        "ar": "الحلقة الداخلية",
+        "ar": "حلقة داخلية",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 04 · notes"
       },
       {
         "en": "input",
-        "ar": "المدخل",
+        "ar": "مدخل",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes",
         "note": "two sites and the row say المدخل; the one الإدخال site is the minority"
@@ -39062,7 +39062,7 @@
       },
       {
         "en": "input/output",
-        "ar": "الإدخال/الإخراج",
+        "ar": "إدخال/الإخراج",
         "firstPage": "course--calendar",
         "firstSection": "course calendar"
       },
@@ -39160,7 +39160,7 @@
       },
       {
         "en": "intermediate steps",
-        "ar": "الخطوات الوسيطة",
+        "ar": "خطوات وسيطة",
         "firstPage": "lecture-12--transcript",
         "firstSection": "lecture 12 · transcript"
       },
@@ -39208,7 +39208,7 @@
       },
       {
         "en": "ints",
-        "ar": "الأعداد الصحيحة",
+        "ar": "أعداد صحيحة",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 03 · notes"
       },
@@ -39276,7 +39276,7 @@
       },
       {
         "en": "iterant",
-        "ar": "العنصر المكرر",
+        "ar": "عنصر مكرر",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 04 · notes"
       },
@@ -39306,13 +39306,13 @@
       },
       {
         "en": "iterative approach",
-        "ar": "النهج التكراري",
+        "ar": "نهج تكراري",
         "firstPage": "lecture-24--transcript",
         "firstSection": "lecture 24 · transcript"
       },
       {
         "en": "iterative functions",
-        "ar": "الدوال التكرارية",
+        "ar": "دوال تكرارية",
         "firstPage": "lecture-09--notes",
         "firstSection": "lecture 09 · notes"
       },
@@ -39330,7 +39330,7 @@
       },
       {
         "en": "Junior",
-        "ar": "السنة الثالثة",
+        "ar": "سنة ثالثة",
         "firstPage": "problem-sets--index",
         "firstSection": "problem-sets index"
       },
@@ -39348,7 +39348,7 @@
       },
       {
         "en": "key insight",
-        "ar": "الرؤية المفتاحية",
+        "ar": "رؤية مفتاحية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes"
       },
@@ -39409,7 +39409,7 @@
       },
       {
         "en": "knowledge of concepts",
-        "ar": "الفهم المفاهيمي",
+        "ar": "فهم مفاهيمي",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes",
         "note": "one site on either side; the row decides"
@@ -39476,7 +39476,7 @@
       },
       {
         "en": "Least Significant Bit",
-        "ar": "البت الأقل أهمية",
+        "ar": "بت أقل أهمية",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem-sets ps5"
       },
@@ -39567,7 +39567,7 @@
       },
       {
         "en": "linked list",
-        "ar": "القائمة المترابطة",
+        "ar": "قائمة مترابطة",
         "firstPage": "lecture-22--transcript",
         "firstSection": "lecture 22 · transcript"
       },
@@ -39630,7 +39630,7 @@
       },
       {
         "en": "logarithmic growth",
-        "ar": "النمو اللوغاريتمي",
+        "ar": "نمو لوغاريتمي",
         "firstPage": "lecture-06--transcript",
         "firstSection": "lecture 06 · transcript"
       },
@@ -39649,7 +39649,7 @@
       },
       {
         "en": "logic errors",
-        "ar": "الأخطاء المنطقية",
+        "ar": "أخطاء منطقية",
         "firstPage": "lecture-12--transcript",
         "firstSection": "lecture 12 · transcript"
       },
@@ -39703,14 +39703,14 @@
       },
       {
         "en": "loops",
-        "ar": "الحلقات",
+        "ar": "حلقات",
         "firstPage": "course--calendar",
         "firstSection": "",
         "note": "the lecture 3 index said التكرارات against three sites saying الحلقات"
       },
       {
         "en": "Lost Woods",
-        "ar": "الغابة الضائعة",
+        "ar": "غابة ضائعة",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 03 · notes",
         "note": "a proper name with one site on either side; the row decides"
@@ -39743,7 +39743,7 @@
       },
       {
         "en": "machine translation",
-        "ar": "الترجمة الآلية",
+        "ar": "ترجمة آلية",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem-sets ps3"
       },
@@ -39761,7 +39761,7 @@
       },
       {
         "en": "magnetic spin",
-        "ar": "الدوران المغناطيسي",
+        "ar": "دوران مغناطيسي",
         "firstPage": "lecture-04--notes",
         "firstSection": "lecture 04 · notes"
       },
@@ -39773,7 +39773,7 @@
       },
       {
         "en": "main program",
-        "ar": "البرنامج الرئيسي",
+        "ar": "برنامج رئيسي",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
       },
@@ -39827,7 +39827,7 @@
       },
       {
         "en": "mathematical operations",
-        "ar": "العمليات الرياضية",
+        "ar": "عمليات رياضية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes"
       },
@@ -39951,13 +39951,13 @@
       },
       {
         "en": "microquiz",
-        "ar": "الاختبار المصغر",
+        "ar": "اختبار مصغر",
         "firstPage": "course--calendar",
         "firstSection": "course calendar"
       },
       {
         "en": "microquizzes",
-        "ar": "الاختبارات المصغرة",
+        "ar": "اختبارات مصغرة",
         "firstPage": "course--index",
         "firstSection": "course index"
       },
@@ -39987,7 +39987,7 @@
       },
       {
         "en": "minimum element",
-        "ar": "العنصر الأصغر",
+        "ar": "عنصر أصغر",
         "firstPage": "lecture-24--notes",
         "firstSection": "lecture 24 · notes"
       },
@@ -40159,7 +40159,7 @@
       },
       {
         "en": "negative coefficients",
-        "ar": "المعاملات السالبة",
+        "ar": "معاملات سالبة",
         "firstPage": "lecture-22--transcript",
         "firstSection": "lecture 22 · transcript"
       },
@@ -40237,7 +40237,7 @@
       },
       {
         "en": "non-numerics",
-        "ar": "القيم غير العددية",
+        "ar": "قيم غير عددية",
         "firstPage": "lecture-16--transcript",
         "firstSection": "lecture 16 · transcript"
       },
@@ -40280,7 +40280,7 @@
       },
       {
         "en": "null value",
-        "ar": "القيمة الفارغة",
+        "ar": "قيمة فارغة",
         "firstPage": "problem-sets--ps1",
         "firstSection": "problem-sets ps1"
       },
@@ -40292,7 +40292,7 @@
       },
       {
         "en": "Numerical computation",
-        "ar": "الحساب العددي",
+        "ar": "حساب عددي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · notes"
       },
@@ -40311,7 +40311,7 @@
       },
       {
         "en": "object oriented programming",
-        "ar": "البرمجة كائنية التوجه",
+        "ar": "برمجة كائنية التوجه",
         "firstPage": "lecture-17--index",
         "firstSection": "lecture 17 · overview",
         "note": "entered twice under a hyphen and a space; the pages write البرمجة كائنية التوجه 6x, so the two rows became one"
@@ -40458,7 +40458,7 @@
       },
       {
         "en": "output",
-        "ar": "المخرج",
+        "ar": "مخرج",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes",
         "note": "two sites and the row say المخرج; the one الإخراج site is the minority"
@@ -40471,7 +40471,7 @@
       },
       {
         "en": "Overengineering",
-        "ar": "الإفراط في الهندسة",
+        "ar": "إفراط في الهندسة",
         "firstPage": "lecture-20--transcript",
         "firstSection": "lecture 20 · transcript"
       },
@@ -40519,7 +40519,7 @@
       },
       {
         "en": "pairwise division",
-        "ar": "القسمة الزوجية",
+        "ar": "قسمة زوجية",
         "firstPage": "lecture-13--transcript",
         "firstSection": "lecture 13 · transcript"
       },
@@ -40710,7 +40710,7 @@
       },
       {
         "en": "primitives",
-        "ar": "الأوليات",
+        "ar": "أوليات",
         "firstPage": "lecture-01--transcript",
         "firstSection": "",
         "note": "أوامر (commands) is not what a primitive is; الأوليات is the course's word, 5 sites"
@@ -40767,7 +40767,7 @@
       },
       {
         "en": "procedures without side effects",
-        "ar": "الإجراءات الخالية من الآثار الجانبية",
+        "ar": "إجراءات خالية من الآثار الجانبية",
         "firstPage": "lecture-16--notes",
         "firstSection": "lecture 16 · notes"
       },
@@ -40821,7 +40821,7 @@
       },
       {
         "en": "protanopia",
-        "ar": "العمى الأحمر",
+        "ar": "عمى أحمر",
         "firstPage": "problem-sets--ps5",
         "firstSection": "problem-sets ps5"
       },
@@ -40939,13 +40939,13 @@
       },
       {
         "en": "random numbers",
-        "ar": "الأعداد العشوائية",
+        "ar": "أعداد عشوائية",
         "firstPage": "lecture-19--transcript",
         "firstSection": "lecture 19 · transcript"
       },
       {
         "en": "random sort",
-        "ar": "الترتيب العشوائي",
+        "ar": "ترتيب عشوائي",
         "firstPage": "lecture-24--transcript",
         "firstSection": "lecture 24 · transcript"
       },
@@ -40982,7 +40982,7 @@
       },
       {
         "en": "real numbers",
-        "ar": "الأعداد الحقيقية",
+        "ar": "أعداد حقيقية",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 05 · notes"
       },
@@ -41021,25 +41021,25 @@
       },
       {
         "en": "recursion on non-numerics",
-        "ar": "الاستدعاء الذاتي على غير الأعداد",
+        "ar": "استدعاء ذاتي على غير الأعداد",
         "firstPage": "recitations--rec8",
         "firstSection": "recitations rec8"
       },
       {
         "en": "recursive algorithm",
-        "ar": "الخوارزمية العودية",
+        "ar": "خوارزمية عودية",
         "firstPage": "lecture-24--transcript",
         "firstSection": "lecture 24 · transcript"
       },
       {
         "en": "recursive algorithms",
-        "ar": "الخوارزميات العودية",
+        "ar": "خوارزميات عودية",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
       },
       {
         "en": "recursive case",
-        "ar": "الحالة العودية",
+        "ar": "حالة عودية",
         "firstPage": "lecture-15--exercises",
         "firstSection": "lecture 15 · exercises"
       },
@@ -41057,7 +41057,7 @@
       },
       {
         "en": "recursive pattern",
-        "ar": "النمط العودي",
+        "ar": "نمط عودي",
         "firstPage": "lecture-15--transcript",
         "firstSection": "lecture 15 · transcript"
       },
@@ -41083,7 +41083,7 @@
       },
       {
         "en": "reduced form",
-        "ar": "الصورة المختزلة",
+        "ar": "صورة مختزلة",
         "firstPage": "lecture-18--transcript",
         "firstSection": "lecture 18 · transcript"
       },
@@ -41113,7 +41113,7 @@
       },
       {
         "en": "regular value",
-        "ar": "القيمة العادية",
+        "ar": "قيمة عادية",
         "firstPage": "lecture-14--notes",
         "firstSection": "lecture 14 · notes"
       },
@@ -41131,7 +41131,7 @@
       },
       {
         "en": "remove and sort",
-        "ar": "الحذف ثم الترتيب",
+        "ar": "حذف ثم ترتيب",
         "firstPage": "lecture-11--exercises",
         "firstSection": "lecture 11 · exercises"
       },
@@ -41241,7 +41241,7 @@
       },
       {
         "en": "running sum",
-        "ar": "المجموع التراكمي",
+        "ar": "مجموع تراكمي",
         "firstPage": "lecture-03--notes",
         "firstSection": "lecture 03 · notes",
         "note": "two sites and the row say التراكمي"
@@ -41335,13 +41335,13 @@
       },
       {
         "en": "scientific method",
-        "ar": "المنهج العلمي",
+        "ar": "منهج علمي",
         "firstPage": "lecture-12--transcript",
         "firstSection": "lecture 12 · transcript"
       },
       {
         "en": "scientific notation",
-        "ar": "الصيغة العلمية",
+        "ar": "صيغة علمية",
         "firstPage": "lecture-22--transcript",
         "firstSection": "lecture 22 · transcript"
       },
@@ -41403,7 +41403,7 @@
       },
       {
         "en": "Senior",
-        "ar": "السنة الرابعة",
+        "ar": "سنة رابعة",
         "firstPage": "problem-sets--index",
         "firstSection": "problem-sets index"
       },
@@ -41452,7 +41452,7 @@
       },
       {
         "en": "shallow copying",
-        "ar": "النسخ السطحي",
+        "ar": "نسخ سطحي",
         "firstPage": "lecture-11--notes",
         "firstSection": "lecture 11 · notes"
       },
@@ -41476,7 +41476,7 @@
       },
       {
         "en": "shell / console",
-        "ar": "الصدفة/وحدة الطرفية",
+        "ar": "صدفة/وحدة طرفية",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes"
       },
@@ -41513,13 +41513,13 @@
       },
       {
         "en": "significant digit",
-        "ar": "الرقم الدال",
+        "ar": "رقم دال",
         "firstPage": "lecture-05--transcript",
         "firstSection": "lecture 05 · transcript"
       },
       {
         "en": "significant digits",
-        "ar": "الأرقام الدالة",
+        "ar": "أرقام دالة",
         "firstPage": "lecture-05--notes",
         "firstSection": "lecture 05 · notes"
       },
@@ -41557,13 +41557,13 @@
       },
       {
         "en": "simple programs",
-        "ar": "البرامج البسيطة",
+        "ar": "برامج بسيطة",
         "firstPage": "lecture-04--index",
         "firstSection": "lecture 04 · overview"
       },
       {
         "en": "simple tests",
-        "ar": "الاختبارات البسيطة",
+        "ar": "اختبارات بسيطة",
         "firstPage": "lecture-01--notes",
         "firstSection": "lecture 01 · notes"
       },
@@ -41582,7 +41582,7 @@
       },
       {
         "en": "sines and cosines",
-        "ar": "الجيب وجيب التمام",
+        "ar": "جيب وجيب تمام",
         "firstPage": "lecture-20--transcript",
         "firstSection": "lecture 20 · transcript"
       },
@@ -41601,7 +41601,7 @@
       },
       {
         "en": "skeleton code",
-        "ar": "الشيفرة الهيكلية",
+        "ar": "شيفرة هيكلية",
         "firstPage": "problem-sets--ps4",
         "firstSection": "problem-sets ps4"
       },
@@ -41668,7 +41668,7 @@
       },
       {
         "en": "Sophomore",
-        "ar": "السنة الثانية",
+        "ar": "سنة ثانية",
         "firstPage": "problem-sets--index",
         "firstSection": "problem-sets index"
       },
@@ -41693,7 +41693,7 @@
       },
       {
         "en": "space efficiency",
-        "ar": "الكفاءة المكانية",
+        "ar": "كفاءة مكانية",
         "firstPage": "lecture-21--notes",
         "firstSection": "lecture 21 · notes"
       },
@@ -41747,7 +41747,7 @@
       },
       {
         "en": "square brackets",
-        "ar": "الأقواس المربعة",
+        "ar": "أقواس مربعة",
         "firstPage": "lecture-02--notes",
         "firstSection": "lecture 02 · notes"
       },
@@ -41777,7 +41777,7 @@
       },
       {
         "en": "standard deviations",
-        "ar": "الانحرافات المعيارية",
+        "ar": "انحرافات معيارية",
         "firstPage": "lecture-26--transcript",
         "firstSection": "lecture 26 · transcript"
       },
@@ -41870,7 +41870,7 @@
       },
       {
         "en": "Stochastic computation",
-        "ar": "الحساب العشوائي",
+        "ar": "حساب عشوائي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · notes"
       },
@@ -41913,7 +41913,7 @@
       },
       {
         "en": "String representation",
-        "ar": "التمثيل النصي",
+        "ar": "تمثيل نصي",
         "firstPage": "lecture-18--exercises",
         "firstSection": "lecture 18 · exercises"
       },
@@ -41925,7 +41925,7 @@
       },
       {
         "en": "strings",
-        "ar": "السلاسل النصية",
+        "ar": "سلاسل نصية",
         "firstPage": "course--calendar",
         "firstSection": "",
         "note": "the pages wrote النصوص twice and سلسلتان نصيتان once; the course's name is السلاسل النصية (11 sites)"
@@ -41962,7 +41962,7 @@
       },
       {
         "en": "sublist",
-        "ar": "القائمة الفرعية",
+        "ar": "قائمة فرعية",
         "firstPage": "lecture-11--transcript",
         "firstSection": "lecture 11 · transcript"
       },
@@ -41980,7 +41980,7 @@
       },
       {
         "en": "subplots",
-        "ar": "الرسوم الفرعية",
+        "ar": "رسوم فرعية",
         "firstPage": "lecture-25--notes",
         "firstSection": "",
         "note": "الأجزاء الفرعية reads as sub-parts, not subplots"
@@ -41999,14 +41999,14 @@
       },
       {
         "en": "substrings",
-        "ar": "السلاسل الفرعية",
+        "ar": "سلاسل فرعية",
         "firstPage": "lecture-01--notes",
         "firstSection": "",
         "note": "no row; السلاسل الفرعية pairs with السلاسل النصية for strings"
       },
       {
         "en": "substructure",
-        "ar": "البنية الفرعية",
+        "ar": "بنية فرعية",
         "firstPage": "lecture-11--transcript",
         "firstSection": "lecture 11 · transcript"
       },
@@ -42186,7 +42186,7 @@
       },
       {
         "en": "textbook",
-        "ar": "الكتاب الدراسي",
+        "ar": "كتاب دراسي",
         "firstPage": "course--readings",
         "firstSection": "course readings"
       },
@@ -42228,7 +42228,7 @@
       },
       {
         "en": "time efficiency",
-        "ar": "الكفاءة الزمنية",
+        "ar": "كفاءة زمنية",
         "firstPage": "lecture-21--notes",
         "firstSection": "lecture 21 · notes"
       },
@@ -42271,7 +42271,7 @@
       },
       {
         "en": "top level",
-        "ar": "المستوى الأعلى",
+        "ar": "مستوى أعلى",
         "firstPage": "lecture-11--transcript",
         "firstSection": "lecture 11 · transcript"
       },
@@ -42455,13 +42455,13 @@
       },
       {
         "en": "unique letters",
-        "ar": "الأحرف الفريدة",
+        "ar": "أحرف فريدة",
         "firstPage": "lecture-04--transcript",
         "firstSection": "lecture 04 · transcript"
       },
       {
         "en": "unique values",
-        "ar": "القيم الفريدة",
+        "ar": "قيم فريدة",
         "firstPage": "lecture-25--transcript",
         "firstSection": "lecture 25 · transcript"
       },
@@ -42578,7 +42578,7 @@
       },
       {
         "en": "visualization",
-        "ar": "التمثيل المرئي",
+        "ar": "تمثيل مرئي",
         "firstPage": "lecture-25--notes",
         "firstSection": "lecture 25 · notes"
       },
@@ -42620,7 +42620,7 @@
       },
       {
         "en": "white space",
-        "ar": "المسافات البيضاء",
+        "ar": "مسافات بيضاء",
         "firstPage": "problem-sets--ps3",
         "firstSection": "problem-sets ps3"
       },

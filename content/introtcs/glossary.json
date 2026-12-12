@@ -1073,7 +1073,7 @@
     },
     {
       "en": "FIFO",
-      "ar": "الداخل أولا، الخارج أولا",
+      "ar": "وارد أولاً، صادر أولاً",
       "firstPage": "lec_10_efficient_alg--index",
       "firstSection": "Finding the shortest path in a graph"
     },
@@ -1097,7 +1097,7 @@
     },
     {
       "en": "first in last out",
-      "ar": "الأول داخلا الأخير خارجا",
+      "ar": "وارد أولاً، صادر أخيراً",
       "firstPage": "lec_07_other_models--index",
       "firstSection": "All the rest"
     },
@@ -2375,7 +2375,7 @@
     },
     {
       "en": "RAM",
-      "ar": "الذاكرة العشوائية الوصول",
+      "ar": "ذاكرة الوصول العشوائي",
       "firstPage": "lec_07_other_models--index",
       "firstSection": "RAM machines and NAND-RAM"
     },
