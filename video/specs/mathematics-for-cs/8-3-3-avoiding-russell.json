@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-3-3-avoiding-russell",
+ "book": "mathematics-for-cs",
+ "title": "Avoiding Russell's Paradox (تجنّب مفارقة راسل)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.3.3 · الفصل 8",
+   "title": "تجنّب المفارقة",
+   "title_en": "Avoiding the Paradox",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "ZFC أبسط من نظام راسل وWhitehead",
+    "وحدسية كمسلَّمات Frege",
+    "مع إضافة تقنية واحدة"
+   ],
+   "narration": "مسلمات ZFC الحديثة لنظرية المجموعات أبسط بكثير من النظام الذي ابتكره راسل ووايتهد أول الأمر لتجنب المفارقة. بل إن مسلمات ZFC بسيطة وحدسية كمسلمات فريجه الأصلية، مع إضافة تقنية واحدة: مسلمة الأساس.",
+   "id": "mcs-8-3-3-avoiding-russell-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "مسلّمة الأساس",
+   "kicker_en": "The foundation axiom",
+   "title": "لا مجموعة تنتمي إلى نفسها",
+   "title_en": "No set contains itself",
+   "duration": 24,
+   "items": [
+    "المجموعات تُبنى من أبسط منها",
+    "فلا مجموعة تنتمي إلى نفسها",
+    "ومن ثم W ليست مجموعة"
+   ],
+   "narration": "الأساس يلتقط الفكرة الحدسية القائلة إن المجموعات لا بد أن تبنى من مجموعات أبسط بطرق قياسية معينة. وعلى وجه الخصوص تتجنب مسلمة الأساس مفارقة تجمع راسل، لأنها تستلزم أن كل مجموعة لا تنتمي إلى نفسها، ومن ثم فذلك التجمع ليس مجموعة.",
+   "id": "mcs-8-3-3-avoiding-russell-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفائدة الأخرى",
+   "kicker_en": "Another payoff",
+   "title": "الاستقراء البنيوي مشروع",
+   "title_en": "Structural induction justified",
+   "duration": 22,
+   "items": [
+    "لأن المجموعات تُبنى من أبسط",
+    "يمكن البرهان عليها بالاستقراء البنيوي",
+    "فالمسلَّمة تبرّر أداة كاملة"
+   ],
+   "narration": "وتبرر مسلمة الأساس أيضًا البراهين على المجموعات بالاستقراء البنيوي، لأن البناء من أبسط هو بالضبط ما يحتاجه الاستقراء البنيوي ليعمل. وهكذا تخدم المسلمة غرضين: تمنع التناقض وتشرعن الأداة.",
+   "id": "mcs-8-3-3-avoiding-russell-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قيد واحد يكفي",
+   "title_en": "One fence is enough",
+   "duration": 16,
+   "items": [
+    "مسلّمة الأساس تمنع الدوران",
+    "وتبرّر الاستقراء البنيوي",
+    "وبها صارت ZFC أساسًا مقبولًا"
+   ],
+   "narration": "خلاصة: مسلمة الأساس تمنع الدوران وتبرر الاستقراء البنيوي، وبها صارت ZFC أساسًا مقبولًا للرياضيات. وهذا مثال على أن قيدًا واحدًا قد يحل مشكلتين.",
+   "id": "mcs-8-3-3-avoiding-russell-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-avoiding-russells-paradox.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

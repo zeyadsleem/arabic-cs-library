@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-3-logic-of-sets",
+ "book": "mathematics-for-cs",
+ "title": "The Logic of Sets (منطق المجموعات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.3 · الفصل 8",
+   "title": "منطق المجموعات",
+   "title_en": "The Logic of Sets",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الاستدلال العفوي في المجموعات محفوف بالمخاطر",
+    "محاولة Frege أُسقطت بثلاثة أسطر",
+    "وهي مفارقة راسل"
+   ],
+   "narration": "يتبين أن الاستدلال العفوي في المجموعات محفوف بالمخاطر. بل إن إحدى أوائل المحاولات لوضع مسلمات دقيقة للمجموعات، وهي محاولة المنطقي فريجه، قد أسقطت بحجة من ثلاثة أسطر تعرف بمفارقة راسل.",
+   "id": "mcs-8-3-logic-of-sets-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المفارقة",
+   "kicker_en": "The paradox",
+   "title": "مجموعة كل ما لا يحوي نفسه",
+   "title_en": "Sets that omit themselves",
+   "duration": 24,
+   "items": [
+    "عرّف W: كل مجموعة لا تنتمي إلى نفسها",
+    "فهل W تنتمي إلى نفسها؟",
+    "إن كانت، فلا. وإن لم تكن، فنعم"
+   ],
+   "narration": "المفارقة قصيرة: لنعرف W مجموعة كل المجموعات التي لا تنتمي إلى نفسها. إذن، بالتعريف، تكون S في W إذا وفقط إذا لم تكن S في S، لكل مجموعة S. ونجعل S هي W نفسها، فنحصل على النتيجة المتناقضة: W في W إذا وفقط إذا لم تكن W في W.",
+   "id": "mcs-8-3-logic-of-sets-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "ضربة للأساس",
+   "title_en": "A blow to the foundations",
+   "duration": 22,
+   "items": [
+    "كانت ضربة مذهلة",
+    "لمساعي إرساء أساس مسلَّماتي",
+    "وولدت مسلَّمات ZFC لاحقًا"
+   ],
+   "narration": "كان ذلك ضربة مذهلة للمساعي الرامية إلى إرساء أساس مسلماتي للرياضيات. فالتعريف العفوي للمجموعات يسمح ببناء هذه المجموعة، ومن ثم لا بد من قيود. ومن هذه القيود ولدت مسلمات ZFC التي ما زالت أساس الرياضيات اليوم.",
+   "id": "mcs-8-3-logic-of-sets-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الحرية تحتاج قيودًا",
+   "title_en": "Freedom needs fences",
+   "duration": 16,
+   "items": [
+    "لا يمكن السماح بكل مجموعة",
+    "وإلا وقعنا في تناقض",
+    "فالمسلَّمات هي الجواب"
+   ],
+   "narration": "خلاصة: لا يمكن السماح ببناء أي مجموعة، وإلا وقعنا في تناقض. فالمسلمات هي الجواب، وهي ما يمنع التعريفات التي تسقط نفسها.",
+   "id": "mcs-8-3-logic-of-sets-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

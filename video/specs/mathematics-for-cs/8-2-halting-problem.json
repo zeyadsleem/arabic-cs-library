@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-2-halting-problem",
+ "book": "mathematics-for-cs",
+ "title": "The Halting Problem (مسألة التوقّف)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.2 · الفصل 8",
+   "title": "مسألة التوقّف",
+   "title_en": "The Halting Problem",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الحجج القُطرية في نظرية الحساب",
+    "تُظهر أن مسائل لا يمكن حلّها",
+    "ولا مفرّ من ذلك"
+   ],
+   "narration": "مع أن أبراج المجموعات غير المنتهية المتزايدة الكبر هي في أحسن الأحوال هم رومانسي لعالم حاسوب، فإن الاستدلال الذي يقود إلى هذه الاستنتاجات يؤدي دورًا حاسمًا في نظرية الحساب. فالحجج القطرية تستعمل لإظهار أن مسائل كثيرة لا يمكن حلها بالحساب، وأنه لا مفر من ذلك.",
+   "id": "mcs-8-2-halting-problem-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السياق",
+   "kicker_en": "The setting",
+   "title": "إجراءات تعمل على برامج",
+   "title_en": "Programs that take programs",
+   "duration": 22,
+   "items": [
+    "الترجمة تأخذ نصّ برنامج",
+    "وتنتج برنامجًا آخر",
+    "والمفسّرات كذلك"
+   ],
+   "narration": "تبدأ الحكاية بتذكير بأن جعل الإجراءات تعمل على البرامج جزء أساسي من تقنية علوم الحاسوب. فالترجمة تعني أخذ نص برنامج مكتوب بلغة عالية المستوى، ثم توليد برنامج من تعليمات منخفضة المستوى يفعل الشيء نفسه. والمفسرات كذلك إجراءات تأخذ نص برنامج.",
+   "id": "mcs-8-2-halting-problem-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المسألة",
+   "kicker_en": "The question",
+   "title": "هل يتوقّف البرنامج؟",
+   "title_en": "Does it halt",
+   "duration": 24,
+   "items": [
+    "هل يوجد إجراء يقرّر لكل برنامج ومدخل",
+    "هل يتوقّف أم يدور بلا نهاية",
+    "والجواب: لا يوجد"
+   ],
+   "narration": "والمسألة: هل يوجد إجراء يقرأ نص أي برنامج ومدخله، ويقرر هل يتوقف البرنامج أم يدور إلى ما لا نهاية؟ والجواب لا. والبرهان بالحجة القطرية نفسها: لو وجد هذا الإجراء لبنينا منه برنامجًا يناقض نفسه، فيدور إن توقف ويتوقف إن دار.",
+   "id": "mcs-8-2-halting-problem-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حدّ للحساب",
+   "title_en": "A limit of computation",
+   "duration": 16,
+   "items": [
+    "مسائل لا يمكن حلّها بأي برنامج",
+    "وليست مسألة صعوبة بل استحالة",
+    "والحجّة قطرية كحجّة كانتور"
+   ],
+   "narration": "خلاصة: مسألة التوقف ليست مسألة صعوبة بل استحالة: لا يوجد برنامج يحلها. وهذه أول نتيجة تضع حدًا لما يمكن أن يحسبه الحاسوب، وهي نتيجة تتبع من الحجة القطرية نفسها.",
+   "id": "mcs-8-2-halting-problem-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-the-halting-problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

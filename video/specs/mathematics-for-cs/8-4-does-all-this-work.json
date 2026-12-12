@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-4-does-all-this-work",
+ "book": "mathematics-for-cs",
+ "title": "Does All This Really Work? (هل يعمل كل هذا حقًّا؟)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.4 · الفصل 8",
+   "title": "هل يعمل كل هذا؟",
+   "title_en": "Does It Really Work",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "حفنة من مسلَّمات ZFC",
+    "يُستنتج منها كل الرياضيات تقريبًا",
+    "يبدو وضعًا ورديًّا"
+   ],
+   "narration": "فهذا هو موقف الرياضيات السائدة اليوم: ثم حفنة من مسلمات ZFC يمكن استنتاج كل شيء آخر في الرياضيات تقريبًا منها منطقيًا. يبدو هذا وضعًا ورديًا، لكن ثم سحائب داكنة عدة توحي بأن جوهر الحقيقة في الرياضيات لم يحسم تمامًا.",
+   "id": "mcs-8-4-does-all-this-work-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السحابة الأولى",
+   "kicker_en": "The first cloud",
+   "title": "ليست منقوشة على حجر",
+   "title_en": "Not carved in stone",
+   "duration": 24,
+   "items": [
+    "Zermelo اختلقها في معظمها",
+    "كان إنسانًا معرَّضًا للخطأ",
+    "فلعله لم يصب كما لم يصب Frege"
+   ],
+   "narration": "أولًا، لم تنقش مسلمات ZFC على الحجر. بل اختلقها تسرميلو في معظمها، وقد يكون منطقيًا لامعًا، لكنه كان إنسانًا معرضًا للخطأ أيضًا. فلعله، مثل فريجه تمامًا، لم يصب في مسلماته، وسيسقطه خلف لراسل يستعمل مسلماته لبرهنة مقولة ونقيضها، وعندئذ تنكسر الرياضيات كما نفهمها.",
+   "id": "mcs-8-4-does-all-this-work-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الاحتمال",
+   "kicker_en": "The possibility",
+   "title": "حدث من قبل",
+   "title_en": "It has happened before",
+   "duration": 22,
+   "items": [
+    "قد يبدو هذا جنونًا",
+    "لكن انهيار فريجه كان واقعًا",
+    "فلا شيء يضمن أن الأساس منيع"
+   ],
+   "narration": "قد يبدو هذا جنونًا، لكنه حدث من قبل: فم система فريجه انهارت بحجة من ثلاثة أسطر. ومع الاتفاق الواسع على أن مسلمات ZFC قادرة على برهنة كل الرياضيات تقريبًا، يبقى السؤال عن الأساس نفسه مفتوحًا.",
+   "id": "mcs-8-4-does-all-this-work-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الأساس ليس منيعًا",
+   "title_en": "The foundation is not immune",
+   "duration": 16,
+   "items": [
+    "مسلَّمات اختارها إنسان",
+    "ولا ضمان ضد تناقض لاحق",
+    "والرياضيات تعمل رغم ذلك"
+   ],
+   "narration": "خلاصة: الأساس ليس منيعًا، لأن مسلماته اختارها إنسان، ولا ضمان ضد تناقض يكتشف لاحقًا. ومع ذلك تعمل الرياضيات، وهذا هو الوضع الذي نعيشه.",
+   "id": "mcs-8-4-does-all-this-work-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-does-all-this-really-work.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

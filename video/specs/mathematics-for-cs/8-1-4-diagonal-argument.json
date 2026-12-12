@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-1-4-diagonal-argument",
+ "book": "mathematics-for-cs",
+ "title": "Diagonal Argument (الحجّة القُطرية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.1.4 · الفصل 8",
+   "title": "الحجّة القُطرية",
+   "title_en": "The Diagonal Argument",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الاسم من مصفوفة مربّعة غير منتهية",
+    "افترض تقابلًا بين N والسلاسل البتية",
+    "ثم اقرأ القطر واقلب بتّاته"
+   ],
+   "narration": "تعرف هذه البراهين بأنها حجج قطرية، بسبب وجود نسخة أكثر حدسية توصف بلغة مصفوفة مربعة غير منتهية. فلنفترض أنه كان ثم تقابل بين الأعداد الطبيعية ومجموعة السلاسل البتية غير المنتهية، ولنعرضه قائمة من السلاسل على ترتيب قابل للعد.",
+   "id": "mcs-8-1-4-diagonal-argument-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "القطر",
+   "kicker_en": "The diagonal",
+   "title": "سلسلة جديدة",
+   "title_en": "A new string",
+   "duration": 24,
+   "items": [
+    "خذ البت في الموضع n من السلسلة n",
+    "واقلب قيمته",
+    "فالسلسلة الجديدة تختلف عن كل سطر"
+   ],
+   "narration": "وما إن نجد طريقة منظمة لهذه القائمة حتى تظهر أي سلسلة معطاة بعد عدد منته من الخطوات. والآن خذ البت الواقع في الموضع n من السلسلة رقم n، واقلب قيمته، واجمعها في سلسلة جديدة. هذه السلسلة تختلف عن كل سطر في موضع واحد على الأقل، فهي ليست في القائمة.",
+   "id": "mcs-8-1-4-diagonal-argument-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "غير قابلة للعدّ",
+   "title_en": "Uncountable",
+   "duration": 22,
+   "items": [
+    "لا تقابل بين N والسلاسل البتية",
+    "فالمجموعة غير قابلة للعدّ",
+    "ومنها نستنتج أن الأعداد الحقيقية كذلك"
+   ],
+   "narration": "إذن لا يوجد تقابل بين الأعداد الطبيعية والسلاسل البتية غير المنتهية، فتكون هذه المجموعة غير قابلة للعد. ومنها نستنتج بخطوة صغيرة أن مجموعة الأعداد الحقيقية غير قابلة للعد أيضًا، بالتوسع العشري.",
+   "id": "mcs-8-1-4-diagonal-argument-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اقلب القطر",
+   "title_en": "Flip the diagonal",
+   "duration": 16,
+   "items": [
+    "حجّة واحدة تخدم في مواضع كثيرة",
+    "وتُستعمل لاحقًا في مسألة التوقّف",
+    "وهي أداة البرهان الأهمّ في الفصل"
+   ],
+   "narration": "خلاصة: اقلب القطر تحصل على عنصر خارج أي قائمة. وهذه الحجة نفسها ستستخدمها بعد قليل في مسألة التوقف، حيث تصير أداة لإثبات أن بعض المسائل لا يمكن حلها بالحساب.",
+   "id": "mcs-8-1-4-diagonal-argument-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-diagonal-argument.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

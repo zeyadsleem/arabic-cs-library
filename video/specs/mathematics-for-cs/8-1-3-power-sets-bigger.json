@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-1-3-power-sets-bigger",
+ "book": "mathematics-for-cs",
+ "title": "Power Sets Are Strictly Bigger (مجموعات القوى أكبر تمامًا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.1.3 · الفصل 8",
+   "title": "مجموعة القوى",
+   "title_en": "Power Sets Are Strictly Bigger",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "اكتشاف كانتور المذهل",
+    "ليست كل اللانهايات متساوية",
+    "ومجموعة القوى أكبر تمامًا دائمًا"
+   ],
+   "narration": "كان اكتشاف كانتور المذهل أن ليست كل المجموعات غير المنتهية متساوية الحجم. وعلى وجه الخصوص برهن أن مجموعة القوى أكبر تمامًا من مجموعتها، من أجل أي مجموعة، منتهية كانت أو غير منتهية.",
+   "id": "mcs-8-1-3-power-sets-bigger-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "مجموعة خارج المدى",
+   "title_en": "A set outside the range",
+   "duration": 24,
+   "items": [
+    "خذ دالة g من A إلى مجموعة قواها",
+    "سنبني مجموعة جزئية ليست في مداها",
+    "فلا تكون g غامرة"
+   ],
+   "narration": "لكي نظهر أن A أصغر تمامًا من مجموعة قواها، علينا أن نظهر أنه إذا كانت g دالة من A إلى مجموعة القواها، فإن g ليست دالة غامرة. ولإظهار ذلك سنجد ببساطة مجموعة جزئية من A ليست في مدى g.",
+   "id": "mcs-8-1-3-power-sets-bigger-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الحيلة",
+   "kicker_en": "The trick",
+   "title": "العناصر التي لا تحوي نفسها",
+   "title_en": "Elements that omit themselves",
+   "duration": 24,
+   "items": [
+    "عرّف المجموعة من العناصر التي لا تنتمي إلى صورتها",
+    "ولو كانت في المدى لتناقضت",
+    "فهذه هي الحجّة القُطرية"
+   ],
+   "narration": "الفكرة أن ننظر، من أجل كل عنصر في A، إلى المجموعة التي تسندها إليه g، ونسأل: هل العنصر عضو في صورتها؟ ثم نعرف مجموعة جديدة من العناصر التي لا تنتمي إلى صورتها. لو كانت هذه المجموعة في مدى g، لكان لها سابق، ولكان السؤال عن عضويته في نفسه يعطي تناقضًا. فهي إذن ليست في المدى.",
+   "id": "mcs-8-1-3-power-sets-bigger-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "سلّم بلا نهاية",
+   "title_en": "An endless ladder",
+   "duration": 16,
+   "items": [
+    "كل مجموعة أصغر من مجموعة قواها",
+    "فلا أكبر مجموعة",
+    "ولكل لانهاية لانهاية أكبر"
+   ],
+   "narration": "خلاصة: كل مجموعة أصغر تمامًا من مجموعة قواها، فلا توجد أكبر مجموعة، ولكل لانهاية لانهاية أكبر منها. وهذا السلّم الذي لا ينتهي هو ما جعل القرن التاسع عشر يمزح بشأن فردوس كانتور.",
+   "id": "mcs-8-1-3-power-sets-bigger-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-power-sets-strictly-bigger.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
