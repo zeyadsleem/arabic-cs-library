@@ -465,6 +465,16 @@
       "sha256": "3deaddcdaf2662bb29ab6a8eb03123b7a46c21c28e5ab3d20afe37fb8499f3e0",
       "added": "2026-12-12"
     },
+    "/book/sql-mystery/walkthrough/index/": {
+      "label": "الفيديو الأول · شرح تفصيلي للمبتدئين",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/sql-mystery--walkthrough--index.mp4",
+      "poster": "/media/sql-mystery/walkthrough--index-poster.jpg",
+      "captions": "/media/sql-mystery/walkthrough--index.ar.vtt",
+      "duration": "2:36",
+      "bytes": 4195466,
+      "sha256": "e47d64c6603a4d9a376b4425be327026846d06067cc3b232444ca02e6448f986",
+      "added": "2026-12-12"
+    },
     "/book/tanstack-form/form/index/": {
       "label": "مقدمة إلى TanStack Form",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/tanstack-form--form--index.mp4",
