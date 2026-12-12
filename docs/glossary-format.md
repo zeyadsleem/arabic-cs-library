@@ -49,8 +49,8 @@ Rules:
   `إغلاقاً`. Where the phrase is an إضافة, the head noun goes bare and its complement keeps its
   article, because that is what makes it one (`صنف الأساس`, `صياغة فوق الصياغة`). An agreeing adjective
   goes bare with its noun (`أشجار مجرّدة`). An adverbial ending stays where removing it breaks the
-  phrase (`مُنمَّطة ديناميكياً`). This applies to every course's glossary; `crafting-interpreters`'
-  542 rows are already in this form.
+  phrase (`مُنمَّطة ديناميكياً`). This applies to every course's glossary, and no course is
+  grandfathered: a row written as the sentence had it is a row to fold.
 
 - **The glossary carries what the book calls the thing, not what a textbook would call it.** SICP calls one construction a "broken heart"; that row belongs in the glossary. Filtering the source's own phrases out makes the glossary wrong about the book. Clean textbook terms can be added alongside as extra rows, never instead of the book's phrase.
 
@@ -74,3 +74,30 @@ The page is generated from the course's `glossary.json` by `scripts/build-conten
 ## What goes in the standard
 
 The terminology standard points here. The one line every agent needs: **collect the pairs you settle while converting, and write them to `content/<course>/glossary.json` in this shape; do not keep them in a PR body, in memory, or in a file of your own invention.**
+
+## Running a headword pass
+
+The rule in one line: **`ar` is the term as a dictionary heads it — the head noun bare, no
+case ending, an agreeing adjective bare with its noun, the complement of an إضافة keeping its
+article — and a row that is a phrase rather than a headword stays a phrase and is listed in the
+pull request.**
+
+Six steps, in this order. Two agents reading them produce the same diff.
+
+1. **Count first, from the tree.** A row needs the pass when `ar` begins with `ال`, ends with a
+   tanwin, or is a phrase rather than a headword. Give the before number in the pull request, per
+   course, and the same number after.
+2. **Work by hand-form, never by substitution.** Strip the head and any agreeing adjective, keep
+   the complement and anything after a preposition, and hand-write any phrase the mechanical rule
+   breaks. A substitution that strips `ال` from `التقاط` breaks a form-VIII masdar; one that
+   strips it from `الذاكرة العشوائية الوصول` leaves Arabic that is not Arabic.
+3. **A row that is a phrase stays a phrase.** The glossary carries what the book calls the thing,
+   so `النوع نفسه من الكائن` and `صنف الأساس` are rows. List them rather than folding them into
+   something the book does not say.
+4. **The pages are not part of this pass.** A row going bare does not change a word on a page: the
+   page's gloss keeps the article and the number its sentence needs, and the checker folds both.
+5. **Run the checkers before and after.** `node scripts/check-term-variants.mjs --all` on both
+   sides, and say in the commit which course moved and why. A pass that changes a course's drift or
+   variant count without naming the row responsible is not finished.
+6. **Never rewrite a row to move a count.** If the row is right and the checker disagrees, the
+   checker is wrong: it gets fixed on its own branch with a test, and the row stays.
