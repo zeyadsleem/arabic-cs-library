@@ -1,0 +1,209 @@
+{
+ "id": "mooc/part-10--1-class-hierarchies",
+ "book": "mooc",
+ "title": "Class Hierarchies (تراكيب الأصناف)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 10 · Class Hierarchies (الجزء 10 · تراكيب الأصناف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 7.384
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-10-1-p01",
+   "eyebrow": "صنف أساسي واحد لصنفين",
+   "eyebrow_en": "One base class for two",
+   "title": "تراكيب الأصناف",
+   "title_en": "Class Hierarchies",
+   "title_px": 96,
+   "byline": "الجزء 10 · القسم الأول · برمجة بايثون 2026",
+   "lede": "الوراثة تعطيك صنفًا أساسيًا واحدًا يحمل المشترك، وأصنافًا مشتقة ترثه وتضيف ما يخصّها وحدها.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "صنفان متشابهان"
+    },
+    {
+     "value": "1",
+     "label": "صنف أساسي مشترك"
+    },
+    {
+     "value": "5%",
+     "label": "زيادة بطاقة Platinum"
+    }
+   ],
+   "narration": "قد تكتب صنفًا، ثم تكتشف أن صنفًا آخر يشاركه معظم خصائصه. الوراثة تعطيك صنفًا أساسيًا واحدًا يحمل المشترك، وأصنافًا مشتقة ترثه وتضيف ما يخصّها. في هذا القسم نكتب الوراثة، ونعيد تعريف طريقة، ونستدعي طريقة الأساس من داخل المشتقة.",
+   "reveal_at": "auto",
+   "duration": 26.24
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p02",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "التكرار في صنفين",
+   "title_en": "The same work twice",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كلٌّ من Student و Teacher يحمل name و email"
+   ],
+   "code": "class Student:\n    def __init__(self, name: str, id: str, email: str, credits: str):\n        self.name = name\n        self.id = id\n        self.email = email\n        self.credits = credits\n\nclass Teacher:\n    def __init__(self, name: str, email: str, room: str,\n                 teaching_years: int):",
+   "code_caption": "الخصائص المشتركة مكتوبة في الصنفين",
+   "narration": "هذان صنفان من الصفحة: Student و Teacher. كل واحد يحمل الاسم والبريد، وتعريفهما شبه متطابق. ولو أردنا تحديث نطاق البريد لاحتجنا دالتين تفعلان الشيء نفسه. هذا تكرار ندفعه مرتين، وكل نسخة منه فرصة جديدة للخطأ.",
+   "reveal_at": "auto",
+   "duration": 23.52
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p03",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "الوراثة",
+   "title_en": "Inheritance",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأساس يحمل المشترك، والمشتق يرثه ويضيف ما يخصّه"
+   ],
+   "code": "class Person:\n    def __init__(self, name: str, email: str):\n        self.name = name\n        self.email = email\n\nclass Student(Person):\n\n    def __init__(self, name: str, id: str, email: str, credits: str):",
+   "code_caption": "اسم الأساس بين قوسين في سطر الترويسة",
+   "narration": "الحل أن ننقل المشترك إلى صنف أساسي اسمه Person يحمل الاسم والبريد. ثم نكتب Student بين قوسين بعد اسم Person، فيرث كل خصائصه. وما يضيفه المشتق يبقى فيه وحده: رقم الطالب ورصيده في Student، والغرفة وسنوات التدريس في Teacher.",
+   "reveal_at": "auto",
+   "duration": 24.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p04",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "ما الذي ورثناه",
+   "title_en": "What the subclass inherits",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الطريقة معرّفة مرة واحدة في Person",
+    "تعمل مع Student و Teacher معًا"
+   ],
+   "code": "saul = Student(\"Saul Student\", \"1234\", \"saul@example.com\", 0)\nsaul.update_email_domain(\"example.edu\")\nprint(saul.email)\n\ntara = Teacher(\"Tara Teacher\", \"tara@example.fi\", \"A123\", 2)\ntara.update_email_domain(\"example.ex\")\nprint(tara.email)",
+   "code_caption": "الطريقة نفسها تخدم الصنفين المشتقين",
+   "narration": "الطريقة المعرّفة في Person تصبح جزءًا من كل صنف مشتق. هنا update_email_domain تغيّر نطاق البريد، فنستدعيها على saul من Student وعلى tara من Teacher. طريقة واحدة، وسلوك واحد، ولا نسخة ثانية تُصان على حدة.",
+   "reveal_at": "auto",
+   "duration": 22.44
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p05",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "إعادة التعريف",
+   "title_en": "Overriding",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "Bookshelf يعيد تعريف add_book",
+    "الموضع يصبح وسيطًا ثالثًا"
+   ],
+   "code": "class Bookshelf(BookContainer):\n    def __init__(self):\n        super().__init__()\n\n    def add_book(self, book: Book, location: int):\n        self.books.insert(location, book)",
+   "code_caption": "list_books تبقى موروثة كما هي",
+   "narration": "وإذا احتاج المشتق سلوكًا مختلفًا، يعيد تعريف الطريقة بالاسم نفسه. Bookshelf يرث BookContainer، لكن add_book عنده تأخذ موضعًا وتُدخل الكتاب فيه. لاحظ أن list_books لم تُلمس، فهي موروثة كما هي.",
+   "reveal_at": "auto",
+   "duration": 19.48
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p06",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "super() تبني الأساس",
+   "title_en": "super() builds the base",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الباني المشتق يستدعي باني الأساس",
+    "ثم يضيف ما لا يعرفه الأساس",
+    "self لا تُمرَّر إلى super()"
+   ],
+   "code": "class Thesis(Book):\n    \"\"\" This class models a graduate thesis \"\"\"\n\n    def __init__(self, name: str, author: str, grade: int):\n        super().__init__(name, author)\n        self.grade = grade",
+   "code_caption": "من صفحة القسم: الاسم والمؤلف من Book، والدرجة من Thesis",
+   "narration": "الباني يحتاج عناية. Bookshelf لا يكرّر بناء القائمة، بل يستدعي باني الأساس بـ super ثم __init__. وفي Thesis نمرّر الاسم والمؤلف إلى باني Book، ثم نضيف الخاصية grade التي لا يعرفها الأساس. وself لا تُمرَّر إلى super، فبايثون تضيفها.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-1-p07",
+   "kicker": "الجزء 10 · القسم الأول",
+   "kicker_en": "Part 10 · Section 1",
+   "title": "الأساس داخل المشتقة",
+   "title_en": "Calling the base method",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "super().calculate_bonus() تحسب الأساس",
+    "ثم نضرب الناتج في 1.05"
+   ],
+   "code": "class PlatinumCard(BonusCard):\n    def __init__(self):\n        super().__init__()\n\n    def calculate_bonus(self):\n        bonus = super().calculate_bonus()\n        bonus = bonus * 1.05\n        return bonus",
+   "narration": "ويمكن للمشتق أن يستدعي الطريقة التي أعاد تعريفها في الأساس. PlatinumCard تحسب المكافأة بـ super، ثم تضرب الناتج في واحد فاصلة صفر خمسة. البطاقة العادية تعطي نحو اثنين وسبعين سنتًا، والبلاتينية تزيد عليها خمسة بالمئة.",
+   "reveal_at": "auto",
+   "duration": 22.96
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-10-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "المشتق يرث، ويضيف، ويستدعي الأساس",
+   "title_en": "Inherit, add, call the base",
+   "title_px": 76,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الصنف المشتق يرث كل خصائص الأساس",
+    "super() تستدعي باني الأساس أو طريقته",
+    "إعادة التعريف تستبدل الطريقة في المشتقة وحدها",
+    "الطريقة الموروثة تعمل على كل الأصناف المشتقة"
+   ],
+   "narration": "الوراثة تنقل خصائص الأساس إلى المشتق كاملة. وsuper تستدعي باني الأساس أو طريقته من داخل المشتقة. وإعادة التعريف تستبدل الطريقة في المشتقة وحدها، بينما تبقى بقية الطرق الموروثة تعمل على الصنفين.",
+   "reveal_at": "auto",
+   "duration": 20.92
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-10-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محددات الوصول",
+   "title_en": "Access modifiers",
+   "title_px": 84,
+   "byline": "الجزء 10 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-10/2-access-modifiers/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "reveal_at": "auto",
+   "duration": 17.36,
+   "narration": "الآن تعرف كيف تبني تراكيب من الأصناف: أساس يحمل المشترك، ومشتقات ترثه وتضيف. في القسم التالي ننتقل إلى محددات الوصول، ونرى كيف نحمي خصائص الصنف من التعديل الخارجي."
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-10--1-class-hierarchies.md",
+  "page_commit": "a5a0ed70ddaaf12fc9303ebe455ab446616f682f",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

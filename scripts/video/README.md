@@ -47,7 +47,9 @@ work/                      cards, segments, staged clips (safe to delete)
 ```
 
 Without `--audio-dir` the picture is built and the visual gates still run; the
-audio gates are reported as skipped. That is a rehearsal, not a video, and a
+audio gates are reported as skipped, `qc.json` records the status as `no-audio`
+rather than `pass`, and the build prints a line saying so. That is a rehearsal,
+not a video, and a
 scene whose `reveal_at` is `"auto"` has nothing to snap to, so it stays in state
 A for its whole duration: the rehearsal shows titles and heads, not the finished
 cards. A numeric `reveal_at` reveals normally, which is how to look at a card
@@ -165,7 +167,7 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line, a spec with no `provenance.page` |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -175,6 +177,12 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
 looked wrong at 100%.
+
+The page check refuses the spec rather than recording the absence. A video with no
+`provenance.page` still muxes and still passes every other gate; the only trace is
+a line in `qc.json` reading `page (none declared)`, which is exactly the kind of
+note nobody reads before an upload. The page is the one field that cannot be
+recovered from the finished mp4, so a spec without it stops the build.
 
 Before muxing, run `python3 scripts/video/check_spec.py <spec>` (add `--heads` to
 include the running-head wrap, which needs a browser). It applies the same text

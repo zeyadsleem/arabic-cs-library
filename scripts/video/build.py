@@ -621,7 +621,8 @@ def main(argv=None):
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
             painted_problems, notes = qc.gate_painted(cards)
             clearance_notes.extend(notes)
-            return qc.gate_text(spec) + qc.gate_render(probes) + painted_problems
+            return (qc.gate_text(spec) + qc.gate_provenance(spec)
+                    + qc.gate_render(probes) + painted_problems)
         if name == "media":
             return qc.gate_media(video_path, total, total if has_audio else None,
                                  segments=len(built))
@@ -675,7 +676,12 @@ def main(argv=None):
         "encode": {"crf": args.crf, "audio_kbps": args.audio_kbps,
                    "true_peak": args.true_peak},
         "sha256": sha256(video_path),
-        "status": "fail" if failures else ("pass" if not pending else "partial"),
+        # A build with no narration is a rehearsal, not a video: the audio gates
+        # never ran, so "pass" would be a claim nothing checked. It reads
+        # "no-audio" and the summary says so in as many words.
+        "status": ("fail" if failures else
+                   "no-audio" if not has_audio else
+                   "pass" if not pending else "partial"),
     })
     report["provenance"] = provenance.collect(spec, args.spec)
     report["version"] = version or 1
@@ -683,6 +689,10 @@ def main(argv=None):
     with open(report_path, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
 
+    if not has_audio:
+        print("no narration: this mp4 is silent and the audio gates did not run. "
+              "It is a rehearsal, not a lesson video; qc.json says no-audio.",
+              flush=True)
     print(f"{spec['id']}: {total:.2f}s, {report['bytes'] / 1e6:.1f} MB, "
           f"{len(cue_list)} cues, audio={'yes' if has_audio else 'none'}, "
           f"{report['status']}")
