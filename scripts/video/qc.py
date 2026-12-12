@@ -414,6 +414,34 @@ def gate_provenance(spec):
             "provenance.page as content/<book>/<page>.md."]
 
 
+CODE_DWELL = 15.0
+
+
+def gate_code_dwell(spec, durations):
+    """A card carrying code has to stay up long enough to read it.
+
+    A scene's length is its clip plus the lead and tail, never the spec's
+    `duration`, which is a staging estimate the timeline ignores. A card whose
+    narration runs 12.7s is therefore on screen for 12.7s however long the spec
+    claims, and a reader still working through the code sees it cut away.
+
+    The house rule is fifteen seconds, reached by padding the clip's tail with
+    silence rather than by slowing or cutting the narration.
+    """
+    problems = []
+    for scene, dur in zip(spec.get("scenes") or [], durations):
+        if not (scene.get("code") or "").strip():
+            continue
+        if dur + 1e-6 >= CODE_DWELL:
+            continue
+        problems.append(
+            f"{scene.get('id', '?')}: a code card is on screen for {dur:.2f}s, under "
+            f"the {CODE_DWELL:.0f}s the house rule asks for. The scene runs for its "
+            f"clip plus the lead and tail, so pad the clip's tail with silence; the "
+            f"narration stays as it is.")
+    return problems
+
+
 def gate_media(video, expected_duration, audio_duration=None, segments=1):
     problems = []
     info = probe(video)

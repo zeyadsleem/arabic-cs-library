@@ -624,8 +624,9 @@ def main(argv=None):
             return (qc.gate_text(spec) + qc.gate_provenance(spec)
                     + qc.gate_render(probes) + painted_problems)
         if name == "media":
-            return qc.gate_media(video_path, total, total if has_audio else None,
-                                 segments=len(built))
+            return (qc.gate_media(video_path, total, total if has_audio else None,
+                                  segments=len(built))
+                    + qc.gate_code_dwell(spec, durations))
         if name == "audio":
             # The gate compares the delivered file with the standard, not with
             # whatever ceiling the limiter was handed: lowering --true-peak must
