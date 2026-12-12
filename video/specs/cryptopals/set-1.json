@@ -1,0 +1,274 @@
+{
+ "id": "cryptopals/set-1",
+ "book": "cryptopals",
+ "title": "The Qualifying Set (المجموعة التأهيلية)",
+ "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+ "head_right": "Set by set · Set 1 (مجموعة بعد مجموعة · المجموعة الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 7.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "تحديات كريبتوبالز",
+   "eyebrow_en": "The Cryptopals Crypto Challenges",
+   "title": "المجموعة التأهيلية",
+   "title_en": "The Qualifying Set",
+   "title_px": 108,
+   "byline": "المجموعة الأولى · ثمانية تحديات",
+   "lede": "من الست عشري إلى base64، ومن XOR الثابت إلى كشف AES في وضع ECB. ثمانية تمارين تُكتب بالشيفرة لا تُقرأ.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "تحديات في المجموعة"
+    },
+    {
+     "value": "8",
+     "label": "مجموعات في الكتاب"
+    },
+    {
+     "value": "66",
+     "label": "تحديًا إجمالًا"
+    }
+   ],
+   "id": "cryptopals-set-1-p01",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "هذه أول مجموعة في تحديات كريبتوبالز، وتسمّى المجموعة التأهيلية. ثمانية تمارين قصيرة، من تحويل الست عشري إلى base64 حتى كشف AES في وضع ECB. الهدف أن تكتب الشيفرة بنفسك."
+  },
+  {
+   "template": "section",
+   "kicker": "المجموعة الأولى · التمهيد",
+   "kicker_en": "Set 1 · Introduction",
+   "title": "لماذا هذه المجموعة",
+   "title_en": "Why start here",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ثمانية تمارين قصيرة",
+    "اثنان أساس لهجمات لاحقة",
+    "لا تتخطَّها لأنها سهلة"
+   ],
+   "id": "cryptopals-set-1-p02",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لماذا نبدأ من هنا؟ لأن هذه المجموعة تنقل المطوّر من قراءة التشفير إلى كتابته. تمارينها قصيرة، لكن اثنين منها أساس لهجمات لاحقة، فلا تتخطَّها لأنها سهلة."
+  },
+  {
+   "template": "section",
+   "kicker": "قاعدة واحدة",
+   "kicker_en": "The one rule",
+   "title": "قاعدة Cryptopals",
+   "title_en": "The Cryptopals rule",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "اعمل على البايتات الخام",
+    "الترميز للعرض فقط",
+    "لا تعمل على السلاسل المرمّزة"
+   ],
+   "id": "cryptopals-set-1-p03",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وأول ما تحمله منها قاعدة واحدة: اعمل دائمًا على البايتات الخام، لا على السلاسل المرمّزة. الست عشري و base64 للعرض فقط، والبايتات تبقى كما هي."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 1",
+   "kicker_en": "Challenge 1",
+   "title": "التحدي الأول",
+   "title_en": "Convert hex to base64",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فك ترميز الست عشري",
+    "ثم ترميز الناتج",
+    "البايت هو الوحدة"
+   ],
+   "code": "bytes = hex_decode(hex_text)\nout   = base64_encode(bytes)",
+   "code_caption": "خطوتان: فك الترميز ثم الترميز",
+   "id": "cryptopals-set-1-p04",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "التحدي الأول: سلسلة ست عشرية معطاة، والمطلوب تحويلها إلى base64. الحل خطوتان: فك ترميز الست عشري إلى بايتات، ثم ترميز البايتات. ولا تعمل على المحارف مباشرة."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 2",
+   "kicker_en": "Challenge 2",
+   "title": "التحدي الثاني",
+   "title_en": "Fixed XOR",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "مخزنان متساويان في الطول",
+    "بايت مع نظيره",
+    "النتيجة جملة مفهومة"
+   ],
+   "code": "1c0111001f010100061a024b53535009181c\n686974207468652062756c6c277320657965\n746865206b696420646f6e277420706c6179",
+   "code_caption": "المدخلان، ثم الناتج المتوقع",
+   "id": "cryptopals-set-1-p05",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "الثاني هو XOR الثابت: دالة تدمج كل بايت مع نظيره في مخزن ثانٍ متساوي الطول. إن صحّت دالتك، فدمج السلسلتين المعطاتين يعطيك الجملة الظاهرة في الشيفرة."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 3",
+   "kicker_en": "Challenge 3",
+   "title": "التحدي الثالث",
+   "title_en": "Single-byte XOR cipher",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مفتاح من بايت واحد",
+    "جرّب المفاتيح كلها",
+    "قيّم الناتج بالتكرار"
+   ],
+   "id": "cryptopals-set-1-p06",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "الثالث شيفرة XOR أحادية البايت: مفتاح من بايت واحد. لا تجرّب المفاتيح بيدك، بل اكتب شيفرة تجرّبها كلها وتقيّم كل ناتج بتكرار المحارف في الإنجليزية."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 4",
+   "kicker_en": "Challenge 4",
+   "title": "التحدي الرابع",
+   "title_en": "Detect single-character XOR",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "سلاسل بطول ستين محرفًا",
+    "واحدة مشفّرة فقط",
+    "شيفرتك تكشفها"
+   ],
+   "id": "cryptopals-set-1-p07",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الرابع يبني على الثالث: في الملف سلاسل بطول ستين محرفًا، واحدة منها فقط شُفّرت بـ XOR أحادي المحرف. شيفرتك السابقة تكفي لكشفها."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 5",
+   "kicker_en": "Challenge 5",
+   "title": "التحدي الخامس",
+   "title_en": "Implement repeating-key XOR",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "المفتاح يتكرر على النص",
+    "ثلاثة بايتات: ICE",
+    "شفّر نصًا معروفًا"
+   ],
+   "code": "Burning 'em, if you ain't quick and nimble\nI go crazy when I hear a cymbal",
+   "code_caption": "النص الصريح، والمفتاح ICE",
+   "id": "cryptopals-set-1-p08",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "الخامس هو XOR متكرر المفتاح. المفتاح ICE، ثلاثة بايتات تتكرر: أول بايت مع I، ثم C، ثم E، ثم يعود إلى I. شفّر نصًا معروفًا وقارن بالمثال."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 6",
+   "kicker_en": "Challenge 6",
+   "title": "التحدي السادس",
+   "title_en": "Break repeating-key XOR",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "جرّب أطوال المفتاح",
+    "قِس مسافة هامنغ",
+    "قسّم النص أعمدة",
+    "كل عمود XOR أحادي"
+   ],
+   "id": "cryptopals-set-1-p09",
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "السادس هو الامتحان الحقيقي: كسر XOR متكرر المفتاح من غير معرفة طوله. جرّب أطوالًا من اثنين إلى أربعين، وقس مسافة هامنغ بين الكتل، واختر الأصغر. مسافة السلسلتين في المثال سبعة وثلاثون. ثم قسّم النص أعمدة، وكسّر كل عمود كأنه XOR أحادي البايت."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 7",
+   "kicker_en": "Challenge 7",
+   "title": "التحدي السابع",
+   "title_en": "AES in ECB mode",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "النص مرمّز بـ base64",
+    "المفتاح ستة عشر محرفًا",
+    "فك التشفير في الشيفرة"
+   ],
+   "code": "cipher = OpenSSL::Cipher.new(\"AES-128-ECB\")\ncipher.decrypt\ncipher.key = \"YELLOW SUBMARINE\"",
+   "code_caption": "AES-128 في وضع ECB",
+   "id": "cryptopals-set-1-p10",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "السابع ينقلك إلى AES. النص مرمّز بـ base64 ومشفّر بـ AES-128 في وضع ECB، بالمفتاح YELLOW SUBMARINE، ستة عشر محرفًا بالضبط. فك التشفير في الشيفرة، لا من سطر الأوامر."
+  },
+  {
+   "template": "section",
+   "kicker": "التحدي 8",
+   "kicker_en": "Challenge 8",
+   "title": "التحدي الثامن",
+   "title_en": "Detect AES in ECB mode",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عديم الحالة وحتمي",
+    "الكتلة نفسها تتكرر",
+    "ابحث عن كتلة متكررة"
+   ],
+   "id": "cryptopals-set-1-p11",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "الثامن يقلب المسألة: نصوص كثيرة، واحد منها فقط بـ ECB. وعلامة ECB أنه حتمي: الكتلة نفسها من النص الصريح تعطي الكتلة نفسها من المشفّر. فابحث عن كتلة متكررة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المجموعة",
+   "eyebrow_en": "In summary",
+   "title": "ما بقي معك",
+   "title_en": "What stays with you",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "اعمل على البايتات",
+    "اكتب الشيفرة لا تقرأ الحل",
+    "احتفظ بها للمجموعات التالية"
+   ],
+   "id": "cryptopals-set-1-p12",
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "خلاصة المجموعة أن التشفير عمل على البايتات: فك ترميز، ودمج، وتنقيط إحصائي، ثم كسر مفتاح متكرر. وهذه الشيفرة ستعود إليها في المجموعات التالية، فاكتبها نظيفة."
+  }
+ ],
+ "provenance": {
+  "page": "content/cryptopals/set-1--index.md",
+  "page_commit": "c5206653c6c9f2aa6838dab06c8c49f1c342f117",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
