@@ -142,5 +142,23 @@
       "sequential scan"
     ],
     "reason": "SeqScan is the plan node's own name for a sequential scan, and both are glossed المسح التسلسلي in the planner and concurrency chapters; the code name and its expansion"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "محلِّل معجمي",
+    "en": [
+      "lexer",
+      "scanner"
+    ],
+    "reason": "a-map-of-the-territory says in one sentence that scanning is also called lexing and picks one for itself, and both are glossed محلِّل معجمي; one act, two English names"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "آلة افتراضية",
+    "en": [
+      "VM",
+      "virtual machine"
+    ],
+    "reason": "VM is the acronym of virtual machine, and classes-and-instances and introduction gloss both آلة افتراضية; one concept, the short form and its expansion"
   }
 ]

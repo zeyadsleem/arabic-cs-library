@@ -10092,6 +10092,12 @@
         "firstSection": "Scanning"
       },
       {
+        "en": "lexer",
+        "ar": "محلِّل معجمي",
+        "firstPage": "inheritance--index",
+        "firstSection": "Inheritance"
+      },
+      {
         "en": "lexical grammar",
         "ar": "قواعد معجمية",
         "firstPage": "scanning--index",
@@ -10108,6 +10114,12 @@
         "ar": "نطاق معجمي",
         "firstPage": "functions--index",
         "firstSection": "Functions"
+      },
+      {
+        "en": "lexing",
+        "ar": "تحليل معجمي",
+        "firstPage": "a-map-of-the-territory--index",
+        "firstSection": "A Map of the Territory"
       },
       {
         "en": "linear probing",
@@ -11003,15 +11015,13 @@
         "en": "scanner",
         "ar": "محلِّل معجمي",
         "firstPage": "a-map-of-the-territory--index",
-        "firstSection": "A Map of the Territory",
-        "note": "also: lexer"
+        "firstSection": "A Map of the Territory"
       },
       {
         "en": "scanning",
         "ar": "تحليل معجمي",
         "firstPage": "a-map-of-the-territory--index",
-        "firstSection": "A Map of the Territory",
-        "note": "also: lexing"
+        "firstSection": "A Map of the Territory"
       },
       {
         "en": "scatter tables",
@@ -11779,8 +11789,7 @@
         "en": "virtual machine",
         "ar": "آلة افتراضية",
         "firstPage": "introduction--index",
-        "firstSection": "Introduction",
-        "note": "also: VM"
+        "firstSection": "Introduction"
       },
       {
         "en": "virtual methods",
@@ -11805,6 +11814,12 @@
         "ar": "نمط زائر",
         "firstPage": "evaluating-expressions--index",
         "firstSection": "Evaluating Expressions"
+      },
+      {
+        "en": "VM",
+        "ar": "آلة افتراضية",
+        "firstPage": "classes-and-instances--index",
+        "firstSection": "Classes and Instances"
       },
       {
         "en": "write barriers",
@@ -51618,6 +51633,12 @@
         "firstSection": "2.2.2. Shared Memory Area"
       },
       {
+        "en": "SeqScan",
+        "ar": "مسح تسلسلي",
+        "firstPage": "pgsql03--index",
+        "firstSection": "3.4.1. How the Executor Performs"
+      },
+      {
         "en": "sequences",
         "ar": "تسلسلات",
         "firstPage": "pgsql01--index",
@@ -51627,8 +51648,7 @@
         "en": "sequential scan",
         "ar": "مسح تسلسلي",
         "firstPage": "pgsql05--index",
-        "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation.",
-        "note": "also: SeqScan"
+        "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation."
       },
       {
         "en": "serialization anomalies",

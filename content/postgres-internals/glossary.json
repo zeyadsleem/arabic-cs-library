@@ -1060,11 +1060,16 @@
       "firstSection": "1.1. Logical Structure of Database Cluster"
     },
     {
+      "en": "SeqScan",
+      "ar": "مسح تسلسلي",
+      "firstPage": "pgsql03--index",
+      "firstSection": "3.4.1. How the Executor Performs"
+    },
+    {
       "en": "sequential scan",
       "ar": "مسح تسلسلي",
       "firstPage": "pgsql05--index",
-      "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation.",
-      "note": "also: SeqScan"
+      "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation."
     },
     {
       "en": "serialization anomalies",

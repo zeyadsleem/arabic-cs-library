@@ -2379,18 +2379,28 @@
       "firstSection": "Evaluating Expressions"
     },
     {
+      "en": "lexer",
+      "ar": "محلِّل معجمي",
+      "firstPage": "inheritance--index",
+      "firstSection": "Inheritance"
+    },
+    {
       "en": "scanner",
       "ar": "محلِّل معجمي",
       "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory",
-      "note": "also: lexer"
+      "firstSection": "A Map of the Territory"
+    },
+    {
+      "en": "lexing",
+      "ar": "تحليل معجمي",
+      "firstPage": "a-map-of-the-territory--index",
+      "firstSection": "A Map of the Territory"
     },
     {
       "en": "scanning",
       "ar": "تحليل معجمي",
       "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory",
-      "note": "also: lexing"
+      "firstSection": "A Map of the Territory"
     },
     {
       "en": "scatter tables",
@@ -3155,11 +3165,16 @@
       "firstSection": "Types of Values"
     },
     {
+      "en": "VM",
+      "ar": "آلة افتراضية",
+      "firstPage": "classes-and-instances--index",
+      "firstSection": "Classes and Instances"
+    },
+    {
       "en": "virtual machine",
       "ar": "آلة افتراضية",
       "firstPage": "introduction--index",
-      "firstSection": "Introduction",
-      "note": "also: VM"
+      "firstSection": "Introduction"
     },
     {
       "en": "virtual methods",
