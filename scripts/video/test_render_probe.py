@@ -156,3 +156,31 @@ class PosterTiming(unittest.TestCase):
     def test_the_sample_stays_inside_the_scene(self):
         at, _ = assemble.poster_sample_at({}, 9.5, 10)
         self.assertLessEqual(at, 9.8)
+
+
+class PosterCheck(unittest.TestCase):
+    """A poster must show the revealed state of its first card."""
+
+    def test_a_poster_matching_the_revealed_card_passes(self):
+        from scripts.video import check_posters as cp
+        self.assertEqual(cp.verdict(400, 600, 12), "post-reveal")
+
+    def test_a_poster_matching_the_pre_reveal_card_fails(self):
+        from scripts.video import check_posters as cp
+        self.assertEqual(cp.verdict(400, 6, 173), "PRE-REVEAL")
+
+    def test_a_card_with_no_reveal_is_not_judged(self):
+        from scripts.video import check_posters as cp
+        self.assertEqual(cp.verdict(3, 2, 2), "no reveal on this card")
+
+    def test_a_poster_that_matches_neither_state_is_unclear(self):
+        from scripts.video import check_posters as cp
+        self.assertEqual(cp.verdict(400, 93, 61), "unclear")
+
+    def test_the_map_key_comes_from_the_page_path(self):
+        from scripts.video import check_posters as cp
+        self.assertEqual(cp.key_for_page("content/missing-semester/shipping-code--index.md"),
+                         "/book/missing-semester/shipping-code/index/")
+        self.assertEqual(cp.key_for_page("content-src/hono/api/hono.md"),
+                         "/book/hono/api/hono/")
+        self.assertIsNone(cp.key_for_page(""))

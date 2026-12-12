@@ -1,0 +1,221 @@
+{
+ "id": "missing-semester/agentic-coding--index",
+ "book": "missing-semester",
+ "chapter": null,
+ "head_left": "The Missing Semester (الفصل المفقود)",
+ "head_right": "Lecture 7 · Agentic Coding (المحاضرة السابعة · البرمجة بالوكلاء)",
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "provenance": {
+  "page": "content/missing-semester/agentic-coding--index.md",
+  "page_commit": "9ccafeb1e736a7477c0dc63adebf1dbb43e7d20b",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "next": null,
+ "scenes": [
+  {
+   "id": "missing-semester-agentic-coding-p01",
+   "template": "title",
+   "eyebrow": "المحاضرة السابعة",
+   "eyebrow_en": "Lecture 7",
+   "title": "البرمجة بالوكلاء",
+   "title_en": "Agentic Coding",
+   "title_px": 88,
+   "byline": "سبعة أقسام · من النموذج إلى المهارات",
+   "lede": "الوكيل نموذج محادثة يملك أدوات. نفهم كيف يعمل، ثم متى نستخدمه، وكيف ندير سياقه، وما الذي يجب أن نحذر منه.",
+   "stats": [
+    {
+     "value": "tools",
+     "label": "أدوات الوكيل"
+    },
+    {
+     "value": "MCP",
+     "label": "بروتوكول"
+    },
+    {
+     "value": "AGENTS",
+     "label": "ملف التعليمات"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ المحاضرة السابعة: البرمجة بالوكلاء. الوكيل نموذج محادثة يملك أدوات، يقرأ الملفات ويكتبها ويستدعي الأوامر.",
+   "duration": 11.68
+  },
+  {
+   "id": "missing-semester-agentic-coding-p02",
+   "template": "section",
+   "kicker": "القسم الأول · الآلية",
+   "kicker_en": "Section 1 · How it works",
+   "title": "كيف يعمل الوكيل",
+   "title_en": "How an agent works",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "النموذج توزيع احتمالي للرمز التالي، والاستدلال عينات منه",
+    "نافذة السياق حدّ ثابت لطول الإدخال والإخراج",
+    "البيئة تفسّر بعض مخرجات النموذج طلباتِ أدوات",
+    "وتعيد نتائج الأدوات إليه في كل استدعاء"
+   ],
+   "reveal_at": "auto",
+   "narration": "النموذج توزيع احتمالي للرمز التالي، والاستدلال عينات منه. ولكل نموذج نافذة سياق ثابتة. والبيئة تفسر بعض مخرجاته طلبات أدوات، ثم تعيد النتائج إليه.",
+   "duration": 14.68
+  },
+  {
+   "id": "missing-semester-agentic-coding-p03",
+   "template": "section",
+   "kicker": "القسم الثاني · الخصوصية",
+   "kicker_en": "Section 2 · Privacy",
+   "title": "بياناتك إلى السحابة",
+   "title_en": "Your data goes to the cloud",
+   "title_px": 80,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "معظم الأدوات الذكية ترسل بياناتك إلى السحابة افتراضيًا",
+    "قد يحصل المزود على نسخة من مستودعك وتفاعلاتك كلها",
+    "النماذج المفتوحة موجودة، لكن تشغيلها محليًا يحتاج عتادًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "معظم الأدوات الذكية ترسل بياناتك إلى السحابة. أحيانًا تعمل البيئة عندك والاستدلال في السحابة. وقد يحصل المزود على نسخة من مستودعك. والنماذج المفتوحة تحتاج عتادًا لتشغيلها محليًا.",
+   "duration": 14.92
+  },
+  {
+   "id": "missing-semester-agentic-coding-p04",
+   "template": "section",
+   "kicker": "القسم الثالث · الاستخدامات",
+   "kicker_en": "Section 3 · Use cases",
+   "title": "ماذا تطلب منه",
+   "title_en": "What to ask it for",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "تنفيذ ميزة بمواصفات جيدة، والتطوير القائم على الاختبار",
+    "إصلاح أخطاء المترجم ومدقق الأنواع والاختبارات",
+    "إعادة الهيكلة ومراجعة الكود وفهم قاعدة كود جديدة",
+    "وحل المهام بأوامر سطر الأوامر بلغة طبيعية"
+   ],
+   "reveal_at": "auto",
+   "narration": "الوكلاء مفيدون في مهام كثيرة. تنفيذ ميزة بمواصفات جيدة، والتطوير القائم على الاختبار. وإصلاح أخطاء المترجم ومدقق الأنواع. وإعادة الهيكلة، ومراجعة الكود، وفهم قاعدة كود جديدة.",
+   "duration": 17.16
+  },
+  {
+   "id": "missing-semester-agentic-coding-p05",
+   "template": "section",
+   "kicker": "القسم الرابع · الوكلاء المتقدمون",
+   "kicker_en": "Section 4 · Advanced agents",
+   "title": "نسخ متوازية وأدوات",
+   "title_en": "Parallel agents and tools",
+   "title_px": 78,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "نسخ متوازية من الوكيل، وأشجار العمل تمنع تداخل تغييراتها",
+    "بروتوكول MCP يربط الوكيل بأدوات خارجية ومستندات",
+    "إدارة السياق تحدد ما يصل إليه الوكيل وما يُغرق نافذته"
+   ],
+   "reveal_at": "auto",
+   "narration": "الوكلاء بطيئون، فيمكن تشغيل نسخ متوازية، وأشجار العمل تمنع تداخل تغييراتها. وبروتوكول MCP يربط الوكيل بأدوات خارجية. وإدارة السياق تحدد ما يصل إليه.",
+   "duration": 16.28
+  },
+  {
+   "id": "missing-semester-agentic-coding-p06",
+   "template": "section",
+   "kicker": "القسم الخامس · السياق",
+   "kicker_en": "Section 5 · Context",
+   "title": "السياق مورد تديره",
+   "title_en": "Context is a resource",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "امسح نافذة السياق للاستفسارات غير المرتبطة",
+    "أعد المحادثة للخلف حين يكون التراجع أنفع من رسالة متابعة",
+    "الضغط يلخص بادئة المحادثة، فتطول المحادثة بلا حد",
+    "ملف AGENTS.md يُحمَّل كاملًا، والمهارات تُحمَّل عند الحاجة"
+   ],
+   "reveal_at": "auto",
+   "narration": "نافذة السياق محدودة، فامسحها للاستفسارات غير المرتبطة. وأعد المحادثة للخلف حين يفيد التراجع. والضغط يلخص بادئة المحادثة. وملف AGENTS.md يُحمَّل كاملًا، والمهارات تُحمَّل عند الحاجة.",
+   "duration": 17.96
+  },
+  {
+   "id": "missing-semester-agentic-coding-p07",
+   "template": "section",
+   "kicker": "القسم السادس · الحذر",
+   "kicker_en": "Section 6 · What to watch",
+   "title": "نماذج لا عقول",
+   "title_en": "Models, not minds",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الأدوات الذكية نماذج احتمالية، لا عقول كعقول البشر",
+    "راجع المخرجات للصحة والأمان، والكود الحرج اكتبه بيدك",
+    "احذر حفر الأرانب ودوامات التصفية والإقناع الخاطئ",
+    "ولا تجعلها عكازًا يغني عن فهمك للكود"
+   ],
+   "reveal_at": "auto",
+   "narration": "الأدوات الذكية تخطئ، فهي نماذج احتمالية لا عقول. راجع مخرجاتها للصحة والأمان. واحذر حفر الأرانب ودوامات التصفية. ولا تجعلها عكازًا يغني عن فهمك.",
+   "duration": 13.64
+  },
+  {
+   "id": "missing-semester-agentic-coding-p08",
+   "template": "section",
+   "kicker": "القسم السابع · البرامج",
+   "kicker_en": "Section 7 · Recommended",
+   "title": "ما تجربه الآن",
+   "title_en": "What to try",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "وكلاء داخل بيئة التطوير، ووكلاء مستقلة من سطر الأوامر",
+    "أشهرها أداة Claude، ثم أداة Codex، ثم وكلاء مفتوحة المصدر",
+    "وتمارين المحاضرة: قارن الكتابة اليدوية بالوكيل، واكتب ملف تعليمات، ووكيلًا فرعيًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "أشهر الوكلاء Claude Code، ثم Codex، ووكلاء مفتوحة المصدر. وتمارين المحاضرة تقارن الكتابة اليدوية بالوكيل، وتطلب ملف تعليمات ووكيلًا فرعيًا.",
+   "duration": 13.52
+  },
+  {
+   "id": "missing-semester-agentic-coding-p09",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس قواعد تبقى",
+   "title_en": "Five rules that stay",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الوكيل نموذج وأدوات ونافذة سياق",
+    "السياق مورد تديره: امسحه، أرجعه، اضغطه",
+    "احسب الخصوصية قبل أن تمنح الوكيل مستودعك",
+    "راجع كل مخرج، فالنموذج يخطئ بثقة",
+    "افهم ما تشغله، ولا تجعل الوكيل عكازًا"
+   ],
+   "note": "بقية المحاضرة: بروتوكول MCP، والوكلاء الفرعيون، والمهارات، وتمارين البرمجة بالإحساس.",
+   "reveal_at": "auto",
+   "narration": "خمس قواعد تبقى. الوكيل نموذج وأدوات وسياق. والسياق مورد تديره. والخصوصية تُحسب قبل الاستخدام. وراجع كل مخرج. وافهم ما تشغله.",
+   "duration": 14.76
+  },
+  {
+   "id": "missing-semester-agentic-coding-p10",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الوكيل إلى ما بعد الشيفرة",
+   "title_en": "Beyond the code",
+   "title_px": 80,
+   "byline": "المحاضرة الثامنة · ما وراء الشيفرة",
+   "url": "/book/missing-semester/beyond-code/index/",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي المحاضرة السابعة. في التالية ننتقل إلى ما وراء الشيفرة. كيف تبني ما هو أكبر من ملف واحد.",
+   "duration": 10.04
+  }
+ ]
+}

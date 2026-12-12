@@ -243,6 +243,17 @@ leaves the element's bottom edge well inside the frame, so a check that only
 looks at the bottom edge passes a video showing a truncated line; the probe
 measures each line on its own and the gate quotes the one that does not fit.
 
+A poster must match the revealed state of its first card. Ten shipped posters
+did not: the reveal is decided by the audio, so a reasonable-looking `poster.at`
+still landed before it, and the thumbnails showed cards with their stats column
+or item list missing. `python3 scripts/video/check_posters.py` compares every
+wired poster with both rendered states of its poster scene and counts differing
+pixels; a post-reveal poster lands 8 to 20 pixels from the revealed card and 150
+to 800 from the pre-reveal one, and `--retake` fixes the ones that fail by
+downloading the asset, finding the reveal, and verifying the new frame before it
+replaces the file. It exits non-zero on a pre-reveal poster, so it can gate a
+release. Nothing in it re-encodes a video: the poster is a sidecar in the repo.
+
 The poster is taken a beat past the poster scene's own reveal (reveal + 0.6 s),
 and at 1.5 s when that scene reveals nothing. A fixed default catches a revealing
 title card before it completes and the poster shows an empty column where the
