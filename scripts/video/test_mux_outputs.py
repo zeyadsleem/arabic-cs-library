@@ -200,6 +200,16 @@ class MuxFingerprint(unittest.TestCase):
         two = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": b}], 0, 3.0)
         self.assertEqual(one, two)
 
+    def test_a_changed_duration_changes_the_fingerprint(self):
+        # A re-voiced clip makes its scene longer without touching a card, and a
+        # mux that reused the old mp4 recorded a duration the file did not have.
+        a = self._card("s1-A.png", b"card one")
+        one = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None,
+                                      "duration": 12.0}], 0, 3.0)
+        two = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None,
+                                      "duration": 14.53}], 0, 3.0)
+        self.assertNotEqual(one, two)
+
     def test_moving_the_poster_moment_changes_the_fingerprint(self):
         a = self._card("s1-A.png", b"card one")
         one = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None}], 0, 1.5)

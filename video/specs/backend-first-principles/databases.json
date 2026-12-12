@@ -1,0 +1,177 @@
+{
+ "id": "backend-first-principles/databases",
+ "book": "backend-first-principles",
+ "title": "لماذا تحتاج الخلفية إلى قاعدة بيانات",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/databases--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-p01",
+   "title": "لماذا قاعدة بيانات",
+   "title_en": "Why a database",
+   "title_px": 88,
+   "stats": [
+    {
+     "value": "3",
+     "label": "ما تحتاجه بعد الحفظ: بحث واتساق وتزامن"
+    },
+    {
+     "value": "2",
+     "label": "وسطان: الذاكرة والقرص"
+    },
+    {
+     "value": "1",
+     "label": "أرض واحدة: التخزين الدائم"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 19.93,
+   "narration": "تخيّل قائمة مهام: تضيف بندًا، وتؤشّر عليه، ثم تغلق التطبيق وتفتحه بعد ساعة فتجد كل شيء في مكانه. أين كانت هذه الحالة في تلك الساعة؟ ليست في ذاكرة البرنامج، لأنها تفرغ عند الإغلاق، إنها في قرص."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-p02",
+   "kicker": "الذاكرة والقرص",
+   "kicker_en": "Memory and disk",
+   "title": "الذاكرة والقرص",
+   "title_en": "Memory and disk",
+   "title_px": 72,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الذاكرة الرئيسية سريعة لكنها صغيرة وتذهب مع الطاقة",
+    "والقرص أبطأ لكنه أكبر بكثير ويبقى",
+    "ولهذا كان التخزين الدائم أرض قواعد البيانات"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.96,
+   "narration": "ويبدأ المؤلف من هذا الفرق: الذاكرة الرئيسية سريعة لكنها صغيرة وتذهب مع الطاقة، والقرص أبطأ لكنه أكبر بكثير ويبقى. ولهذا كان التخزين الدائم هو أرض قواعد البيانات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-p03",
+   "kicker": "كلمة أوسع",
+   "kicker_en": "A wider word",
+   "title": "كلمة أوسع مما تظن",
+   "title_en": "A wider word than you think",
+   "title_px": 64,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "قائمة أسماء أو ملف نصّي كلها صور من حفظ البيانات",
+    "لكن «قاعدة بيانات» تعني القواعد المبنية على القرص",
+    "التي تديرها برمجية متخصصة نيابةً عنك"
+   ],
+   "reveal_at": 2.2,
+   "duration": 19.64,
+   "narration": "وقائمة أسماء، أو ملف نصّي تدوّن فيه ملاحظاتك، كلها صور من حفظ البيانات. لكن حين نقول قاعدة بيانات في هندسة الخلفية، نعني تحديدًا القواعد المبنية على القرص، التي تديرها برمجية متخصصة نيابةً عنك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-p04",
+   "kicker": "ما بعد الحفظ",
+   "kicker_en": "After saving",
+   "title": "ما تحتاجه بعد الحفظ",
+   "title_en": "What you need after saving",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "أن تجد بسرعة",
+    "وأن تمنع البيانات المتناقضة",
+    "وأن تصمد حين يكتب اثنان في اللحظة نفسها"
+   ],
+   "reveal_at": 2.2,
+   "duration": 13.04,
+   "narration": "والفرق ليس في الحفظ وحده، بل في كل ما تحتاجه بعد الحفظ: أن تجد بسرعة، وأن تمنع البيانات المتناقضة، وأن تصمد حين يكتب اثنان في اللحظة نفسها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-p05",
+   "kicker": "برمجية متخصصة",
+   "kicker_en": "A separate program",
+   "title": "لماذا برمجية متخصصة",
+   "title_en": "Why a separate program",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "لأن الملف وحده لا يضمن القيود",
+    "ولا ينسّق بين كتابتين متزامنتين",
+    "ولا يجد بسرعة في بيانات كثيرة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 14.4,
+   "narration": "ولأن الملف وحده لا يضمن القيود، ولا ينسّق بين كتابتين في اللحظة نفسها، ولا يجد بسرعة في بيانات كثيرة، احتجنا برمجية متخصصة تفعل ذلك كله نيابةً عنك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-p06",
+   "kicker": "أين تقع",
+   "kicker_en": "Where it sits",
+   "title": "أين تقع في الطبقات",
+   "title_en": "Where it sits",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "تحت الخدمة والمستودع",
+    "والمستودع هو من يخاطبها",
+    "فلا يرى المعالج قاعدة البيانات مباشرة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.0,
+   "narration": "وفي الطبقات التي عرفناها تقع قاعدة البيانات تحت الخدمة والمستودع: المستودع هو من يخاطبها، فلا يرى المعالج قاعدة البيانات مباشرة، ولا يعرف كيف تُحفظ، بل يسأل عنها فقط."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-p07",
+   "title": "ما يبقى",
+   "title_en": "What is left",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الذاكرة تفنى والقرص يبقى",
+    "والقاعدة ليست مكان الحفظ فقط",
+    "بل ما يجعل البيانات صالحة للاستعمال بعده"
+   ],
+   "reveal_at": 2.2,
+   "duration": 12.0,
+   "narration": "فما يبقى ثلاثة: أن الذاكرة تفنى والقرص يبقى، وأن القاعدة ليست مكان الحفظ فقط، بل ما يجعل البيانات صالحة للاستعمال بعده."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمذجة البيانات",
+   "title_px": 84,
+   "byline": "القسم التالي: كيف تُنمذج البيانات قبل أن تُكتب",
+   "url": "/book/backend-first-principles/databases/data-modeling/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 9.6,
+   "narration": "ويبقى في قواعد البيانات: كيف تُنمذج البيانات قبل أن تُكتب."
+  }
+ ]
+}

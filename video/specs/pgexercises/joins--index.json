@@ -1,0 +1,245 @@
+{
+ "id": "pgexercises/joins--index",
+ "book": "pgexercises",
+ "title": "Joins and Subqueries (عمليات الربط والاستعلامات الفرعية)",
+ "head_left": "pgexercises (تمارين SQL)",
+ "head_right": "Joins (الربط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "provenance": {
+  "page": "content/pgexercises/joins--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "pgx-j-p01",
+   "eyebrow": "من الفصل الثاني",
+   "eyebrow_en": "From chapter two",
+   "title": "عمليات الربط",
+   "title_px": 96,
+   "title_en": "Joins and subqueries",
+   "byline": "الفصل الثاني · عمليات الربط والاستعلامات الفرعية",
+   "lede": "كيف تدمج معلومات مترابطة من جداول متعددة للإجابة عن سؤال واحد، ولماذا لا يكفي جدول واحد.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع ربط في الفصل"
+    },
+    {
+     "value": "8",
+     "label": "تمارين تطبيقية"
+    },
+    {
+     "value": "2",
+     "label": "صيغتان للربط الداخلي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "في هذا الفصل نتعلم الربط: كيف ندمج معلومات مترابطة من جداول متعددة للإجابة عن سؤال واحد. ونغطي الربط الداخلي والخارجي والذاتي، ثم الاستعلامات الفرعية."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p02",
+   "kicker": "لماذا الربط",
+   "kicker_en": "Why joins",
+   "title": "لماذا الربط أصلًا",
+   "title_px": 84,
+   "title_en": "Why joining at all",
+   "items": [
+    "الربط يدمج معلومات مترابطة من جداول متعددة",
+    "وغيابه يدفع إلى تفكيك تسوية البيانات",
+    "فيتعقد الحفاظ على اتساق البيانات داخليًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لماذا الربط أصلًا؟ لأنه يتيح لك دمج معلومات مترابطة من جداول متعددة. والأهم أن غيابه يدفعك إلى تفكيك تسوية البيانات، فيصير الحفاظ على اتساق بياناتك أصعب داخليًا."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p03",
+   "kicker": "النوع الأشهر",
+   "kicker_en": "The common case",
+   "title": "الربط الداخلي",
+   "title_px": 84,
+   "title_en": "The inner join",
+   "items": [
+    "أكثر أنواع الربط استخدامًا",
+    "يدمج جدولين بشرط ربط",
+    "لكل معرّف عضو نبحث عن قيم مطابقة",
+    "وكل تطابق يُنتج صفًا يجمع الجدولين"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "أكثر أنواع الربط استخدامًا هو الربط الداخلي. يدمج جدولين بشرط ربط: لكل معرّف عضو نبحث عن قيم مطابقة، وحيث نجد تطابقًا ننتج صفًا يجمع قيم الجدولين."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p04",
+   "kicker": "من الصفحة",
+   "kicker_en": "From the page",
+   "title": "استعلام الربط الأول",
+   "title_px": 68,
+   "title_en": "The first join query",
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "الربط الداخلي يطابق الصفوف بشرط ON",
+    "والأسماء المستعارة تميّز الأعمدة وتختصر"
+   ],
+   "code": "select bks.starttime\n    from\n        cd.bookings bks\n        inner join cd.members mems\n            on mems.memid = bks.memid\n    where\n        mems.firstname='David'\n        and mems.surname='Farrell';",
+   "code_caption": "إجابة التمرين الأول كما في الصفحة",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وهذا استعلام من الصفحة نفسها: جدول الحجوزات مربوط بجدول الأعضاء على معرّف العضو، ثم نختار وقت البدء لعضو اسمه ديفيد فاريل. ولاحظ الاسمين المستعارين لكل جدول."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p05",
+   "kicker": "ما ينتجه FROM",
+   "kicker_en": "What FROM produces",
+   "title": "ناتج FROM جدول واحد كبير",
+   "title_px": 64,
+   "title_en": "One big table",
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "ناتج الربط جدول واحد كبير",
+    "وتختار SELECT الأعمدة",
+    "وتصفّي WHERE الصفوف",
+    "وقاعدة البيانات تُحسّن التنفيذ في الخفاء"
+   ],
+   "reveal_at": "auto",
+   "duration": 23,
+   "narration": "بعد الربط، ما يعطيه FROM جدول واحد كبير: نختار الأعمدة في SELECT، ونصفّي الصفوف في WHERE، وقاعدة البيانات تتصرف في الخفاء بذكاء أكبر. وهناك صيغة ثانية: جدولان وشرط الربط في WHERE."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p06",
+   "kicker": "الربط الذاتي",
+   "kicker_en": "The self join",
+   "title": "ربط الجدول بنفسه",
+   "title_px": 80,
+   "title_en": "A table joined to itself",
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "يمكن ربط الجدول بنفسه",
+    "عمود recommendedby يشير إلى صف آخر فيه",
+    "ونبحث عن الصف المطابق للمعرّف",
+    "ونستخدم DISTINCT لمنع التكرار"
+   ],
+   "reveal_at": "auto",
+   "duration": 21,
+   "narration": "ويمكنك ربط جدول بنفسه. عمود recommendedby يشير إلى صف في الجدول نفسه، فنأخذ كل صف له موصٍ، ونبحث في الجدول عن الصف المطابق لمعرّفه، ثم نستخدم DISTINCT لمنع التكرار."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p07",
+   "kicker": "البيانات الاختيارية",
+   "kicker_en": "Optional data",
+   "title": "الربط الخارجي",
+   "title_px": 84,
+   "title_en": "The outer join",
+   "item_px": 31,
+   "item_pad": 11,
+   "items": [
+    "يحفظ صفوف الجدول الأيسر كلها",
+    "وإن لم يجد نظيرًا يضع قيم NULL"
+   ],
+   "code": "select\n    mems.firstname as memfname, mems.surname as memsname,\n    recs.firstname as recfname, recs.surname as recsname\n    from\n        cd.members mems\n        left outer join cd.members recs\n            on recs.memid = mems.recommendedby\norder by memsname, memfname;",
+   "code_caption": "إجابة التمرين الرابع كما في الصفحة",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "وللبيانات الاختيارية نستخدم الربط الخارجي الأيسر: إن لم يطابق صف في الجدول الأيسر شيئًا، يُنتج صف إخراج رغم ذلك، بقيم NULL مكان الجدول الأيمن. وهناك أيضًا ربط أيمن، وربط خارجي كامل."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p08",
+   "kicker": "أكثر من ربط",
+   "kicker_en": "More than one join",
+   "title": "أكثر من ربط في استعلام",
+   "title_px": 68,
+   "title_en": "Several joins at once",
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "قد تحتاج أكثر من ربط في استعلام واحد",
+    "الأيسر في الربط الثاني ناتج الربط الأول",
+    "وناتج أي استعلام جدول",
+    "والعامل || يدمج النصوص"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وقد تحتاج أكثر من ربط في استعلام واحد. تذكّر أن الربط يأخذ جدولين ويعطي جدولًا، فالأيسر في الربط الثاني هو ناتج الأول. وناتج أي استعلام جدول أيضًا."
+  },
+  {
+   "template": "section",
+   "id": "pgx-j-p09",
+   "kicker": "استعلام داخل استعلام",
+   "kicker_en": "A query inside a query",
+   "title": "الاستعلامات الفرعية",
+   "title_px": 80,
+   "title_en": "Subqueries",
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "استعلام داخل استعلام",
+    "يُشغَّل لكل صف فيُسمى مترابطًا",
+    "ووضعه في FROM يعطينا عرضًا مضمّنًا",
+    "يحسب التكلفة مرة واحدة بدل مرتين"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وأخيرًا الاستعلامات الفرعية: استعلام داخل استعلام. وهنا يستخدم لمحاكاة ربط خارجي، ولكل صف يُشغَّل مرة فيسمى مترابطًا. ووضعه في FROM يعطينا عرضًا مضمّنًا يحسب التكلفة مرة واحدة."
+  },
+  {
+   "template": "takeaway",
+   "id": "pgx-j-p10",
+   "eyebrow": "خلاصة الفصل",
+   "eyebrow_en": "What this chapter leaves you with",
+   "title": "جدول من جدولين",
+   "title_px": 84,
+   "title_en": "A table from two tables",
+   "item_px": 33,
+   "item_pad": 14,
+   "items": [
+    "الربط يبني جدولًا واحدًا من عدة جداول",
+    "ويُقرأ كدالة تأخذ جدولين وتعطي جدولًا",
+    "والذاتي يقرأ صفًا من صف آخر",
+    "والخارجي يحفظ ما لا نظير له"
+   ],
+   "note": "النموذج العلائقي كله جداول: ناتج كل ربط جدول، وناتج كل استعلام جدول.",
+   "reveal_at": "auto",
+   "duration": 23,
+   "narration": "خلاصة الفصل: الربط يبني جدولًا واحدًا من عدة جداول، ويُقرأ كدالة تأخذ جدولين وتعطي جدولًا. والذاتي يقرأ صفًا من صف آخر، والخارجي يحفظ ما لا نظير له، والفرعي يحلّ محل الربط."
+  },
+  {
+   "template": "closing",
+   "id": "pgx-j-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجميع",
+   "title_px": 96,
+   "byline": "الفصل الثالث · التجميع",
+   "url": "/book/pgexercises/aggregates/index/",
+   "note": "pgexercises",
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "في الفصل التالي ننتقل من الربط إلى التجميع: كيف نعدّ الصفوف ونحسب المجاميع والدوال التجميعية على مجموعات من الصفوف. تابع معنا."
+  }
+ ]
+}
