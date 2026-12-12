@@ -1,2 +1,3 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+/book/networks-systems-approach/ch01/index/	networks-systems-approach	networks-systems-approach--ch01--index.mp4	3:23	5340499	4d44fea4b5d043a536a0d61d8d6d381927847edc590422d620c57d77e0332a08	الفيديو الأول · الأساس	video/pending-media/networks-systems-approach/networks-systems-approach--ch01--index-poster-915e71c7.jpg	video/pending-media/networks-systems-approach/networks-systems-approach--ch01--index.ar-8fc9e86c.vtt	video/specs/networks-systems-approach/ch01.json
