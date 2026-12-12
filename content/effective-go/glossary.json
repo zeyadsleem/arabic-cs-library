@@ -263,12 +263,6 @@
       "firstSection": "Interface checks"
     },
     {
-      "en": "matrices",
-      "ar": "مصفوفات",
-      "firstPage": "data--index",
-      "firstSection": "Slices"
-    },
-    {
       "en": "multiple return values",
       "ar": "عوائد متعددة",
       "firstPage": "functions--index",

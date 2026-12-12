@@ -580,12 +580,6 @@
       "firstSection": "8.3"
     },
     {
-      "en": "counter mode",
-      "ar": "وضع العدّاد",
-      "firstPage": "crypto--index",
-      "firstSection": "3.1.1 Block Ciphers"
-    },
-    {
       "en": "counter mode, CTR",
       "ar": "وضع العدّاد",
       "firstPage": "crypto--index",

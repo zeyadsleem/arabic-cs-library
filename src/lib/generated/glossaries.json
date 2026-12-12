@@ -18865,12 +18865,6 @@
         "firstSection": "Interface checks"
       },
       {
-        "en": "matrices",
-        "ar": "مصفوفات",
-        "firstPage": "data--index",
-        "firstSection": "Slices"
-      },
-      {
         "en": "multiple return values",
         "ar": "عوائد متعددة",
         "firstPage": "functions--index",
@@ -44076,12 +44070,6 @@
         "ar": "شبكات توزيع المحتوى",
         "firstPage": "infra--index",
         "firstSection": "8.3"
-      },
-      {
-        "en": "counter mode",
-        "ar": "وضع العدّاد",
-        "firstPage": "crypto--index",
-        "firstSection": "3.1.1 Block Ciphers"
       },
       {
         "en": "counter mode, CTR",
