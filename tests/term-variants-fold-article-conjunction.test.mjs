@@ -58,3 +58,20 @@ test('a word that begins with و on its own is not a conjunction', () => {
   const result = JSON.parse(out.stdout);
   assert.equal(result.pageVariants.length, 1, 'two names is still two names');
 });
+
+// A case ending can be written with the tanwin after its alif (نصّاً, عدداً)
+// instead of on the letter before it. The alif then arrives before the flag is
+// set, and the name keys as نصا against the row's نص. The single drift site left
+// in crafting-interpreters is this shape.
+test('a tanwin written after its alif is still a case ending', () => {
+  const out = run(['**string (نصّاً)** here.'], [{ en: 'string', ar: 'نصّ' }]);
+  assert.equal(out.status, 0, out.stderr);
+  assert.equal(JSON.parse(out.stdout).driftSites, 0);
+});
+
+test('a word that merely ends in alif keeps it', () => {
+  // هنا is a word, not a case ending: nothing folds its alif away.
+  const out = run(['**here (هنا)** first.', '**here (هن)** second.'], [{ en: 'here', ar: 'هنا' }]);
+  assert.equal(out.status, 1, out.stderr);
+  assert.equal(JSON.parse(out.stdout).pageVariants.length, 1);
+});

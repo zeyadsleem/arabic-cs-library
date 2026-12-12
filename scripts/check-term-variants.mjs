@@ -141,6 +141,11 @@ function normalizeArabic(text) {
     else if (ch === 'ئ') out += 'ي';
     else out += ch;
   }
+  // A tanwin is also written after its alif rather than on the letter before it
+  // (نصّاً, عدداً). The alif then arrives before the flag is set, so the word
+  // keyed as نصا against the row's نص and the case ending read as drift. A case
+  // ending is a case ending in either order, and the alif goes with it.
+  if (tanwin && out.endsWith('ا')) out = out.slice(0, -1);
   return out
     // A slash joins two names rather than separating them: base/bounds,
     // التعليمة الواحدة/الخيوط المتعددة. Read as one token, the article on the
