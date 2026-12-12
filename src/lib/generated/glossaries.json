@@ -8704,7 +8704,7 @@
       },
       {
         "en": "ASTs",
-        "ar": "أشجار مجرّدة",
+        "ar": "أشجار التحليل المجرّد",
         "firstPage": "a-map-of-the-territory--index",
         "firstSection": "A Map of the Territory"
       },
@@ -16290,7 +16290,7 @@
       },
       {
         "en": "binary",
-        "ar": "ثنائية",
+        "ar": "ثنائي",
         "firstPage": "c4-binary--index",
         "firstSection": ""
       },
