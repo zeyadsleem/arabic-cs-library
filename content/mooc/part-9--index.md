@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-9"
 ---
 
+الكائنات في Python قيم كغيرها، وهذا الجزء يعاملها على هذا الأساس: الكائنات في **references (المراجع)**، والكائنات **attributes (خصائص)** لكائنات أخرى، و**encapsulation (التغليف)**، ونطاق الطرق، وخصائص تخصّ الصنف نفسه لا نسخة واحدة منه.
+
 **صفحات هذا القسم:**
 
 - [Objects and References (الكائنات والمراجع)](/book/mooc/part-9/1-objects-and-references)

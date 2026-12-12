@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-11"
 ---
 
+**list comprehensions (إدراكات القوائم)** تبني متتالية في تعبير واحد، ويستعملها هذا الجزء مع القوائم ومع غيرها من المتتاليات، ثم ينتقل إلى **recursion (التعاود)**، أي دالة تستدعي نفسها، وإلى المسائل التي يكون فيها التعاود أبسط طريق إلى الحل.
+
 **صفحات هذا القسم:**
 
 - [List Comprehensions (إدراكات القوائم)](/book/mooc/part-11/1-list-comprehensions)

@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-3"
 ---
 
+تلتقي الحلقات بالسلاسل النصية في هذا الجزء: حلقة while التي يتوقّف تكرارها على شرط، والعمل على السلاسل النصية ودمجها بالمشغّل +، ثم break الذي يوقف الحلقة فورًا. وينتهي الجزء بتعريف **functions (الدوال)** بالكلمة المفتاحية def.
+
 **صفحات هذا القسم:**
 
 - [Loops with Conditions (الحلقات مع الشروط)](/book/mooc/part-3/1-loops-with-conditions)
