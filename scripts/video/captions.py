@@ -96,7 +96,8 @@ def _nearest_pause(target, pauses, lo, hi, tolerance):
     return best
 
 
-def build_cues(paragraph_cues, pauses, min_cue: float = 1.1):
+def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
+               min_share: float = 0.6):
     """paragraph_cues: [(start, end, text)] -> sentence-level cues."""
     out = []
     for start, end, text in paragraph_cues:
@@ -111,6 +112,13 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1):
         for index, sentence in enumerate(sentences[:-1]):
             elapsed += len(sentence)
             target = start + span * elapsed / total_chars
+            # The snap window is the sentence's own share of the paragraph, not
+            # the paragraph's: a window of span*0.35 let one pause six seconds
+            # late carry the boundary with it, and the sentence after it was
+            # left with the 1.1s floor while its text needed 3.5s (45.6
+            # chars/sec on backend-first-principles/path p08).
+            own = span * len(sentence) / total_chars
+            window = max(0.4, 0.45 * own)
             # Every sentence still to come keeps its own floor, so one boundary
             # cannot eat another's room. Without this, a paragraph with a single
             # internal pause snaps both boundaries onto that one pause and the
@@ -118,9 +126,16 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1):
             still_to_come = len(sentences) - index - 2
             lo = bounds[-1] + min_cue
             hi = end - min_cue * (still_to_come + 1)
-            window = max(1.2, span * 0.35)
             snapped = _nearest_pause(target, pauses, lo, max(lo, hi), window)
             boundary = snapped if snapped is not None else target
+            # Inside the sentence's own share, and inside the window that share
+            # allows. A boundary that is legal but late still starves the cue
+            # after it, which no floor on this cue can see.
+            boundary = min(max(boundary, target - window), target + window)
+            # Then leave the next sentence most of its own share, whatever the
+            # pause it would have liked to land on.
+            next_share = span * len(sentences[index + 1]) / total_chars
+            boundary = min(boundary, end - min_share * next_share)
             boundary = min(max(boundary, lo), max(lo, hi))
             bounds.append(boundary)
         bounds.append(end)
