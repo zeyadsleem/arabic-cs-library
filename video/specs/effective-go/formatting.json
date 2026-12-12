@@ -1,0 +1,172 @@
+{
+ "id": "effective-go/formatting",
+ "book": "effective-go",
+ "title": "Formatting (التنسيق)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثاني · التنسيق",
+   "eyebrow_en": "Chapter 2 · Formatting",
+   "title": "التنسيق",
+   "title_en": "Formatting",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "لماذا نترك الآلة تضبط المسافات والأعمدة، ولا نخسر وقتًا في نقاش لا ينتهي.",
+   "stats": [
+    {
+     "value": "16",
+     "label": "قسمًا في الدليل"
+    },
+    {
+     "value": "1",
+     "label": "أداة تنسّق الشيفرة كلها"
+    }
+   ],
+   "id": "effective-go-formatting-p01",
+   "reveal_at": "auto",
+   "narration": "نبدأ من الفصل الثاني في دليل Effective Go، وهو فصل يبدو أبسط الفصول وأقلّها أثرًا، ثم تكتشف أنه أكثرها تحريرًا. موضوعه التنسيق: المسافات البادئة، ومحاذاة الأعمدة، وأين ينتهي السطر. وهو الفصل الذي اختار فيه فريق Go أن يسلّم هذا الشأن كله للآلة."
+  },
+  {
+   "template": "section",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "أكثر ما يُجادل فيه",
+   "title_en": "The most argued, the least consequential",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التنسيق أكثر ما يُجادل فيه وأقلّ ما يُغيّر شيئًا",
+    "الناس يألفون أي نمط، والأفضل ألّا يضطروا",
+    "المطلوب أسلوب واحد، بلا دليل أسلوب طويل"
+   ],
+   "id": "effective-go-formatting-p02",
+   "reveal_at": "auto",
+   "narration": "يبدأ الفصل بتشخيص صريح: مشاكل التنسيق هي الأكثر إثارة للجدل والأقلّ أثرًا. يستطيع الناس أن يألفوا أي نمط تنسيق، لكن الأفضل ألّا يضطروا إلى ذلك، وأن يُقتطع من وقتهم أقلّ في هذا الموضوع إذا التزم الجميع بأسلوب واحد. والسؤال الذي يطرحه الفصل: كيف نبلغ هذه اليوتوبيا دون أن نكتب دليل أسلوب طويلًا ومفصّلًا؟"
+  },
+  {
+   "template": "section",
+   "kicker": "مسار Go",
+   "kicker_en": "Go's route",
+   "title": "الآلة تتولّى الأمر",
+   "title_en": "Let the machine do the formatting",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "gofmt يقرأ برنامج Go ويخرجه بأسلوب معياري",
+    "مسافات بادئة ومحاذاة رأسية من عنده",
+    "التعليقات تبقى، وتُعاد صياغتها عند الحاجة",
+    "ويعمل على مستوى الحزمة، لا على مستوى الملف"
+   ],
+   "id": "effective-go-formatting-p03",
+   "reveal_at": "auto",
+   "narration": "في Go اتُّخذ مسار غير معتاد: نترك الآلة تتولّى معظم مشكلات التنسيق. برنامج gofmt، المتاح أيضًا باسم go fmt، يقرأ برنامج Go ويخرجه بأسلوب معياري من المسافات البادئة والمحاذاة الرأسية، مع الحفاظ على التعليقات وإعادة تنسيقها عند الحاجة. ولاحظ الفرق بين الاسمين: go fmt يعمل على مستوى الحزمة، لا على مستوى ملف المصدر."
+  },
+  {
+   "template": "section",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "حقول البنية والأعمدة",
+   "title_en": "Struct fields, before and after",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "code": "// before gofmt\ntype T struct {\n\tname string // name of the object\n\tvalue int // its value\n}\n\n// after gofmt\ntype T struct {\n\tname    string // name of the object\n\tvalue   int    // its value\n}",
+   "code_caption": "الشيفرة نفسها في الحالتين؛ الذي تغيّر هو المسافات بين الاسم والنوع، فاصطفّت التعليقات",
+   "id": "effective-go-formatting-p04",
+   "reveal_at": "auto",
+   "narration": "مثال الفصل: لا داعي لأن تقضي وقتًا في محاذاة التعليقات فوق حقول بنية struct. اكتب التصريح، ودع gofmt يعيد ترتيب الأعمدة. السطر نفسه، والحقل نفسه، والتعليق نفسه؛ الذي تغيّر هو المسافات بين اسم الحقل ونوعه، حتى تصطفّ التعليقات في عمود واحد. وكل شيفرة Go في الحزم القياسية مطبَّقة التنسيق بـ gofmt."
+  },
+  {
+   "template": "section",
+   "kicker": "تفاصيل تبقى",
+   "kicker_en": "The details left over",
+   "title": "المسافة البادئة وطول السطر",
+   "title_en": "Indentation and line length",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "Tab للمسافة البادئة، وهو ما يخرجه gofmt",
+    "المسافات لا تُستعمل إلا عند الضرورة",
+    "لا حدّ لطول السطر في Go",
+    "إن طال السطر، اطوِه وأضف Tab بادئة"
+   ],
+   "id": "effective-go-formatting-p05",
+   "reveal_at": "auto",
+   "narration": "وتبقّى تفاصيل قليلة. المسافة البادئة: نستخدم Tab، ويخرجه gofmt كذلك افتراضيًا، ولا نستعمل المسافات إلا إذا اضطُّررنا. وطول السطر: لا تضع Go حدًّا لطول السطر، فلا داعي للقلق من تجاوز حدّ بطاقة مثقوبة. وإن بدا لك السطر طويلًا فاطوِه، وأضف Tab بادئة في أوله."
+  },
+  {
+   "template": "section",
+   "kicker": "اللغة تسهّل",
+   "kicker_en": "The language helps",
+   "title": "أقواس أقل وأولوية أوضح",
+   "title_en": "Fewer parentheses, clearer precedence",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بنى التحكم لا تحتاج أقواسًا: if و for و switch",
+    "تسلسل أولويات المعاملات أقصر وأوضح"
+   ],
+   "code": "x<<8 + y<<16",
+   "code_caption": "إزاحة، ثم جمع، ثم إزاحة: المسافات تقول المعنى",
+   "id": "effective-go-formatting-p06",
+   "reveal_at": "auto",
+   "narration": "وتحتاج Go إلى أقواس أقل بكثير مما تحتاجه C و Java: فبنى التحكم، if و for و switch، لا تُقوَّس في صياغتها. والأهم أن تسلسل أولويات المعاملات أقصر وأوضح. انظر إلى هذا التعبير: إزاحة ثمانية بتات، ثم جمع، ثم إزاحة أخرى. في لغات أخرى قد تحتاج إلى قوسين ليقول ما تريد؛ وفي Go يعني ما توحي به المسافات."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "ثلاثة أمور تبقى",
+   "title_en": "Three things to keep",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الآلة تضبط الشكل، وأنت تكتب المعنى",
+    "gofmt مرجع لا خصم: إن خالفك، راجع برنامجك",
+    "أسلوب واحد يوفّر وقت كل من يقرأ"
+   ],
+   "id": "effective-go-formatting-p07",
+   "reveal_at": "auto",
+   "narration": "نلخّص الفصل في ثلاث. الأولى: الآلة تضبط الشكل، وأنت تكتب المعنى، فلم يبقَ للتنسيق نقاش. الثانية: إذا أردت أن تعرف كيف يتعامل gofmt مع تنسيق جديد فشغّله؛ وإن بدا الجواب غير صحيح فأعد ترتيب برنامجك، أو بلّغ عن خلل، بدلًا من الالتفاف حوله. الثالثة: الأسلوب الواحد لا يريح الكاتب وحده، بل يوفّر وقت كل من يقرأ."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "بعد التنسيق",
+   "eyebrow_en": "Next",
+   "title": "من الشكل إلى الكلام",
+   "title_px": 104,
+   "byline": "Effective Go · The Go Authors",
+   "url": "go.dev/doc/effective_go",
+   "note": "الفصل الثالث: التعليقات — ما يجعل التعليق توثيقًا نافعًا، لا تكرارًا للشيفرة.",
+   "id": "effective-go-formatting-p08",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي الفصل الثاني: التنسيق لم يبقَ مسألة ذوق، بل أداة واحدة تعمل على كل حزمة. وفي الفصل التالي ننتقل من الشكل إلى الكلام: التعليقات، وما يجعل التعليق توثيقًا نافعًا لا تكرارًا للشيفرة."
+  }
+ ],
+ "provenance": {
+  "page": "content-src/effective-go/formatting.md",
+  "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "version": 1
+}

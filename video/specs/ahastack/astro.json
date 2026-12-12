@@ -1,0 +1,154 @@
+{
+ "id": "ahastack/astro--index",
+ "book": "ahastack",
+ "title": "Astro (Astro)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter by chapter · Chapter 2 (فصلًا فصلًا · الفصل 2)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.6
+ },
+ "provenance": {
+  "page": "content/ahastack/astro--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "kicker": "الفصل الثاني · الأداة الأولى",
+   "kicker_en": "Chapter 2 · The first tool",
+   "title": "Astro",
+   "title_en": "Astro, the first tool of the stack",
+   "title_px": 112,
+   "item_px": 40,
+   "item_pad": 26,
+   "items": [
+    "أداة واحدة للصفحات والخادم",
+    "لغة قوالب تبني HTML بمكوّنات",
+    "توجيه معتمد على الملفات"
+   ],
+   "id": "ahastack-astro-p01",
+   "reveal_at": "auto",
+   "narration": "نبدأ من الأداة الأولى في حزمة AHA، وهي Astro. اختارها المؤلف لأنها مجرّدة في أنقى صورها، وفي الوقت نفسه مليئة بميزات نافعة. في هذا الدرس نعرف ما الذي تقدّمه لك، وأين تتوقّف، ولماذا تكون نقطة البداية في الحزمة."
+  },
+  {
+   "template": "section",
+   "kicker": "ما تجده جاهزًا",
+   "kicker_en": "What you get out of the box",
+   "title": "ثلاثة أساسيات",
+   "title_en": "Routing, Markdown, templates",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "توجيه معتمد على الملفات",
+    "عرض Markdown مدمج",
+    "لغة قوالب لتصميم HTML"
+   ],
+   "id": "ahastack-astro-p02",
+   "reveal_at": "auto",
+   "narration": "أول ما تعطيه Astro ثلاثة أشياء تستعملها في كل موقع حديث: توجيه معتمد على الملفات، فملف في مجلد الصفحات يصبح مسارًا بلا جدول تكتبه بيدك. وعرض Markdown مدمج، تكتب المحتوى نصًّا فتبنى الصفحة منه. ولغة قوالب جيدة لتصميم HTML بمكوّنات."
+  },
+  {
+   "template": "section",
+   "kicker": "لغة واحدة",
+   "kicker_en": "One language across the stack",
+   "title": "نموذج ذهني واحد",
+   "title_en": "One language, one mental model",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "JavaScript في الخادم وفي المتصفّح",
+    "لا انتقال بين لغتين",
+    "ما تتعلمه في صفحة يعمل في غيرها"
+   ],
+   "id": "ahastack-astro-p03",
+   "reveal_at": "auto",
+   "narration": "والسبب الثاني أن Astro مبنية على JavaScript، فننتهي إلى لغة واحدة ونموذج ذهني واحد عبر الحزمة كلّها. ما تتعلمه في الصفحة يعمل في الخادم، وما تكتبه في الخادم لا يحتاج ترجمة ذهنية عند الانتقال إلى المتصفّح. وهذا وحده يخفّف ما تحمله في رأسك."
+  },
+  {
+   "template": "section",
+   "kicker": "الخادم يبقى خيارك",
+   "kicker_en": "The server is yours",
+   "title": "أي خادم تشاء",
+   "title_en": "Rails, Django, Laravel, or Go",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "خادم كلاسيكي تعرفه، أو خادمك بلغة Go",
+    "التعامل مع ردود HTTP",
+    "قاعدة بيانات عند الحاجة، وأجزاء HTML"
+   ],
+   "id": "ahastack-astro-p04",
+   "reveal_at": "auto",
+   "narration": "والنقطة الثالثة أن الخادم ليس ملك Astro. إن كنت تعرف خادمًا كلاسيكيًا مثل Rails أو Django أو Laravel، أو تحبّ أن تكتب خادمك بلغة Go، فاستعمل ما تشاء. ما تحتاجه الأداة ثلاثة أشياء فقط: التعامل مع ردود HTTP، والتواصل مع قاعدة بيانات عند الحاجة، والردّ بأجزاء HTML بدل صفحات كاملة."
+  },
+  {
+   "template": "section",
+   "kicker": "المكوّنات",
+   "kicker_en": "Components as tags",
+   "title": "المكوّن وسم",
+   "title_en": "A component is a tag",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ملف واحد: مقدّمة، ثم HTML، ثم وسوم",
+    "تشير إليه في صفحتك كوسم واحد"
+   ],
+   "code": "---\nconst title = \"AHA stack\";\n---\n<h1>{title}</h1>\n<Card />",
+   "code_caption": "مكوّن في Astro: مقدّمة، ثم HTML، ثم وسم مكوّن آخر",
+   "id": "ahastack-astro-p05",
+   "reveal_at": "auto",
+   "narration": "وميزتها العملية أن المكوّن فيها وحدة مكتفية بذاتها: ملف واحد فيه مقدّمة JavaScript، ثم HTML، ثم وسوم مكوّنات أخرى. وتشير إلى المكوّن في صفحتك كوسم واحد، كما تشير إلى وسم HTML عادي. وهي مكوّنات بأسلوب React وأطر JavaScript الحديثة، لا مكوّنات الويب القياسية."
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا يحبّها المؤلف",
+   "kicker_en": "Why the author likes it",
+   "title": "سهلة، مرنة، تنمو",
+   "title_en": "Easy, flexible, and it grows",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "سهلة: لا قلعة في رأسك لتفهمها",
+    "مرنة: تصمّمها لاحتياجك ضمن قيود",
+    "تنمو معك: ممتعة صغيرة وكبيرة"
+   ],
+   "id": "ahastack-astro-p06",
+   "reveal_at": "auto",
+   "narration": "ويختم المؤلف بثلاث صفات يحبّها فيها. سهلة الاستعمال: لا تحتاج أن تبني قلعة كاملة في رأسك لتفهم كيف تعمل الأمور. ومرنة: تُصمَّم لتلبّي احتياجك، ضمن قيود واضحة. وتنمو معك: ممتعة في المشروع الصغير، وممتعة أيضًا في نطاق أكبر."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What stays with you",
+   "title": "الأساس الذي نبني عليه",
+   "title_en": "The base the stack stands on",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "أساسيات جاهزة: توجيه، وعرض Markdown، وقوالب",
+    "لغة واحدة من الخادم إلى المتصفّح",
+    "الخادم خيارك، والمكوّن وسم"
+   ],
+   "id": "ahastack-astro-p07",
+   "reveal_at": "auto",
+   "narration": "خلاصة الدرس: Astro تعطيك الأساسيات جاهزة، توجيهًا معتمدًا على الملفات، وعرض Markdown، ولغة قوالب. ولغة واحدة من الخادم إلى المتصفّح، فلا تحمل نموذجين في رأسك. والخادم يبقى خيارك، والمكوّن وسم تكتبه في صفحتك. على هذا الأساس نبني htmx ثم Alpine."
+  }
+ ]
+}

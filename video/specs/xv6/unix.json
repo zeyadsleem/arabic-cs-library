@@ -1,0 +1,230 @@
+{
+ "id": "xv6/unix",
+ "book": "xv6",
+ "title": "Operating system interfaces (واجهات نظام التشغيل)",
+ "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
+ "head_right": "Chapter by chapter · Chapter 1 (فصلًا فصلًا · الفصل الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "xv6-unix-p01",
+   "eyebrow": "xv6: A Simple, Unix-like Teaching Operating System",
+   "eyebrow_en": "",
+   "title": "واجهات نظام التشغيل",
+   "title_en": "Operating system interfaces",
+   "title_px": 112,
+   "byline": "الفصل الأول · ستة أقسام",
+   "lede": "درس من داخل نظام تشغيل حقيقي: ما يطلبه البرنامج من النواة، وكيف تعمل بهذه النداءات صدفة كاملة.",
+   "stats": [
+    {
+     "value": "22",
+     "label": "نداء نظام في الواجهة"
+    },
+    {
+     "value": "6",
+     "label": "أقسام في الفصل"
+    },
+    {
+     "value": "150",
+     "label": "صفحة في الكتاب"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ من أول فصل حقيقي في الكتاب: واجهات نظام التشغيل في xv6. هذا النظام التعليمي الصغير يقدّم الواجهة نفسها التي قدّمها يونكس، ويحاكي تصميمه الداخلي. وسؤالنا في هذا الدرس: ماذا يطلب البرنامج من النواة؟",
+   "duration": 22.6
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p02",
+   "kicker": "مقدمة الفصل",
+   "kicker_en": "Chapter introduction",
+   "title": "النواة ونداء النظام",
+   "title_en": "The kernel and the system call",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "النواة برنامج مميّز يقدّم الخدمات",
+    "كل برنامج عامل عمليّة",
+    "نداء النظام يدخل النواة ثم يعود",
+    "العتاد يرفع الصلاحيّة عند النداء"
+   ],
+   "reveal_at": "auto",
+   "narration": "مهمّة نظام التشغيل أن يشارك الحاسوب بين برامج متعدّدة، وأن يخفي تفاصيل العتاد. فالنواة برنامج مميّز يقدّم الخدمات، وكل برنامج عامل يُسمّى عمليّة، له ذاكرة وتعليمات ومكدّس. وحين تحتاج العمليّة خدمةً تستدعي نداء نظام، فيرفع العتاد مستوى الصلاحيّة، وينفّذ داخل النواة، ثم يعود.",
+   "duration": 28.4
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p03",
+   "kicker": "القسم 1.1",
+   "title": "العمليّة والذاكرة",
+   "title_en": "Processes and memory",
+   "title_px": 100,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "fork ينسخ ذاكرة المنادي",
+    "يعيد معرّف الابن في الأب، وصفرًا في الابن",
+    "exit تنهي وتحرّر الموارد",
+    "wait تنتظر ابنًا وتنسخ حالته"
+   ],
+   "reveal_at": "auto",
+   "narration": "نداء fork ينشئ عمليّة جديدة بنسخة من ذاكرة المنادي، ويعود في الاثنتين: بمعرّف الابن في الأب، وبصفر في الابن. و exit تنهي العمليّة وتحرّر مواردها. و wait ينتظر انتهاء ابن، وينسخ حالة خروجه. والذاكرة منفصلة، فمتغيّر في أحدهما لا يتغيّر في الآخر.",
+   "duration": 27.8
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p04",
+   "kicker": "القسم 1.1 · التنفيذ",
+   "kicker_en": "Section 1.1 · Exec",
+   "title": "استبدال البرنامج",
+   "title_en": "Replacing the program image",
+   "title_px": 104,
+   "item_px": 30,
+   "item_pad": 10,
+   "items": [
+    "اسم الملفّ ومصفوفة المعطيات",
+    "لا يعود عند النجاح",
+    "يبدأ من نقطة الدخول في الملفّ"
+   ],
+   "code": "char *argv[3];\n\nargv[0] = \"echo\";\nargv[1] = \"hello\";\nargv[2] = 0;\nexec(\"/bin/echo\", argv);\nprintf(\"exec error\\n\");",
+   "code_caption": "من مقطوعة exec في الصفحة",
+   "reveal_at": "auto",
+   "narration": "و exec يستبدل صورة العمليّة ببرنامج آخر من نظام الملفّات. يأخذ اسم الملفّ ومصفوفة المعطيات، وحين ينجح لا يعود إلى المنادي، بل تبدأ تعليمات البرنامج الجديد من نقطة الدخول. ولهذا تفصل الصدفة بين fork و exec.",
+   "duration": 23.9
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p05",
+   "kicker": "القسم 1.2",
+   "title": "واصفات الملفّات",
+   "title_en": "File descriptors",
+   "title_px": 104,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "عدد صغير يمثّل كائنًا في النواة",
+    "صفر للمدخل، وواحد للمخرج، واثنان للخطأ",
+    "read و write يحرّكان إزاحة واحدة",
+    "cat لا تدري من أين تقرأ"
+   ],
+   "reveal_at": "auto",
+   "narration": "وواصف الملفّ عدد صغير يمثّل كائنًا تديره النواة، فتصير الملفّات والأنابيب والأجهزة كلّها تيّارات من البايتات. والاصطلاح: صفر للمدخل، وواحد للمخرج، واثنان للخطأ. و read و write يحرّكان إزاحة واحدة، فكل قراءة تكمل من حيث انتهت السابقة.",
+   "duration": 24.6
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p06",
+   "kicker": "القسم 1.2 · الصدفة",
+   "kicker_en": "Section 1.2 · The shell",
+   "title": "إعادة التوجيه",
+   "title_en": "I/O redirection",
+   "title_px": 104,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "الابن يغلق الواصف صفر ويفتح الملفّ",
+    "open يعطي أصغر واصف متاح",
+    "واصفات الأب لا تتغيّر"
+   ],
+   "code": "if(fork() == 0) {\n  close(0);\n  open(\"input.txt\", O_RDONLY);\n  exec(\"cat\", argv);\n}",
+   "code_caption": "من مقطوعة إعادة التوجيه في الصفحة",
+   "reveal_at": "auto",
+   "narration": "وهذا هو سرّ إعادة التوجيه. الصدفة تفرّع ابنًا، ثم يغلق الابن واصف المدخل ويفتح الملفّ، فيأخذ الواصف صفر لأنّ open يعطي أصغر رقم متاح، ثم ينادي exec. فالبرنامج لا يدري أنّه يقرأ من ملفّ لا من لوحة تحكّم.",
+   "duration": 25.2
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p07",
+   "kicker": "القسم 1.3",
+   "title": "الأنابيب",
+   "title_en": "Pipes",
+   "title_px": 112,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مخزن صغير في النواة",
+    "زوج من الواصفات: قراءة وكتابة",
+    "ينظّف نفسه بلا ملفّ مؤقّت",
+    "والمرحلتان تعملان معًا"
+   ],
+   "code": "echo hello world | wc",
+   "code_caption": "خطّ أنبوب من الصفحة",
+   "reveal_at": "auto",
+   "narration": "والأنبوب مخزن صغير في النواة يُعرَض زوجًا من الواصفات، واحد للقراءة وواحد للكتابة. وله على الملفّ المؤقّت ثلاث مزايا: ينظّف نفسه، ويمرّر تيّارات طويلة بلا مساحة قرص، ويُشغّل المرحلتين في الوقت نفسه.",
+   "duration": 21.3
+  },
+  {
+   "template": "section",
+   "id": "xv6-unix-p08",
+   "kicker": "القسم 1.4",
+   "title": "نظام الملفّات",
+   "title_en": "The file system",
+   "title_px": 104,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "شجرة تبدأ من مجلّد الجذر",
+    "عقدة الفهرس لها أسماء متعدّدة",
+    "link اسم آخر، و unlink يحذف الاسم"
+   ],
+   "code": "mkdir(\"/dir\");\nfd = open(\"/dir/file\", O_CREATE|O_WRONLY);\nclose(fd);\nmknod(\"/console\", 1, 1);",
+   "code_caption": "ثلاثة أنواع من الإنشاء",
+   "reveal_at": "auto",
+   "narration": "ونظام الملفّات شجرة تبدأ من الجذر، والملفّ الكامن عقدة فهرس لها أسماء متعدّدة تُسمّى الارتباطات. فنداء mkdir ينشئ مجلّدًا، و open مع O_CREATE ينشئ ملفًّا، و mknod ملفّ جهاز. و link اسم آخر للملفّ نفسه، و unlink يحذف الاسم لا المحتوى.",
+   "duration": 27.2
+  },
+  {
+   "template": "takeaway",
+   "id": "xv6-unix-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "ثلاثة دروس",
+   "title_en": "Three lessons",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "واجهة ضيّقة تمنح عموميّة كبيرة",
+    "واصف الملفّ تجريد يخفي ما وراءه",
+    "فصل fork عن exec أتاح إعادة التوجيه"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثلاثة دروس تبقى معنا: واجهة ضيّقة من نداءات قليلة تمنح عموميّة كبيرة، وواصف الملفّ تجريد يخفي ما وراءه، وفصل fork عن exec هو ما جعل إعادة التوجيه ممكنة.",
+   "duration": 18.8
+  },
+  {
+   "template": "closing",
+   "id": "xv6-unix-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنظيم نظام التشغيل",
+   "title_en": "Operating system organization",
+   "title_px": 96,
+   "byline": "الفصل الثاني",
+   "url": "/book/xv6/first/index/",
+   "note": "xv6: a simple, Unix-like teaching operating system — MIT PDOS",
+   "reveal_at": "auto",
+   "narration": "وفي الفصل التالي ننزل درجة إلى الداخل: كيف ينظّم xv6 نفسه؟ النواة، والعزل، وأوّل عمليّة. تابع معنا.",
+   "duration": 11.7
+  }
+ ],
+ "provenance": {
+  "page": "content/xv6/unix--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
