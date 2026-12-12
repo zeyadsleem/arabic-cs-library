@@ -17,7 +17,7 @@
     },
     {
       "en": "Generators",
-      "ar": "المولّدات",
+      "ar": "مولّدات",
       "firstPage": "correctness--index",
       "firstSection": "8.9.4"
     },
@@ -29,25 +29,25 @@
     },
     {
       "en": "Manipulators",
-      "ar": "المعالِجات",
+      "ar": "معالِجات",
       "firstPage": "correctness--index",
       "firstSection": "8.9.4"
     },
     {
       "en": "partial correctness",
-      "ar": "الصحة الجزئية",
+      "ar": "صحة جزئية",
       "firstPage": "correctness--index",
       "firstSection": "8.7.6"
     },
     {
       "en": "Queries",
-      "ar": "الاستعلامات",
+      "ar": "استعلامات",
       "firstPage": "correctness--index",
       "firstSection": "8.9.4"
     },
     {
       "en": "total correctness",
-      "ar": "الصحة الكلية",
+      "ar": "صحة كلية",
       "firstPage": "correctness--index",
       "firstSection": "8.7.6"
     },
