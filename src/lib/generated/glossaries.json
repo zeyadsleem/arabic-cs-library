@@ -50996,6 +50996,12 @@
         "firstSection": "Figure 7.2. Update a row with HOT"
       },
       {
+        "en": "deparsing",
+        "ar": "فك تحليل",
+        "firstPage": "pgsql04--index",
+        "firstSection": "4"
+      },
+      {
         "en": "Deparsing",
         "ar": "فك التحليل",
         "firstPage": "pgsql04--index",
@@ -51546,6 +51552,12 @@
         "ar": "نقطة إعادة التنفيذ",
         "firstPage": "pgsql09--index",
         "firstSection": "9.1.2. Insertion Operations and Database Recovery"
+      },
+      {
+        "en": "refcount",
+        "ar": "عدّاد تثبيت",
+        "firstPage": "pgsql08--index",
+        "firstSection": "8.2.2.1"
       },
       {
         "en": "relation",
