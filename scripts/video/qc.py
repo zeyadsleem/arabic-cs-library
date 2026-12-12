@@ -19,8 +19,13 @@ FPS_TOLERANCE = 0.05
 SSIM_MIN = 0.90
 LOUDNESS_TARGET = -16.0
 LOUDNESS_TOLERANCE = 1.5
-TRUE_PEAK_MAX = -1.5
+TRUE_PEAK_MAX = -2.0
 SILENCE_MAX = 3.0
+# The per-file size is reported, never enforced: quality leads, and the number
+# we watch is the total. 10 MB is where a lesson is worth mentioning, not where
+# it is refused.
+PER_FILE_REPORT_BYTES = 10_000_000
+
 
 
 def _run(cmd, **kw):
@@ -94,6 +99,64 @@ def poster_stddev(jpg, w=32, h=18):
 BOX_DRAWING = {chr(c) for c in range(0x2500, 0x2580)}   # light, heavy and double rules, plus the diagonals
 
 
+DIGIT_RUN = re.compile(r"\d+")
+# "3.11" is one number, not two: collapse a decimal before counting runs, so a
+# version or a measurement in an item does not read as reordering.
+DECIMAL = re.compile(r"\d+[.,]\d+")
+
+
+# A comma or a full stop with no space around it keeps two digit runs in one
+# number sequence ("3.11", "0,0", "٢.٢.١"), which the bidi algorithm keeps LTR.
+# A space or an operator between them breaks that chain, and the pair then takes
+# the paragraph direction and swaps.
+# "+" and "-" between two numbers with no space are part of one number
+# sequence too ("1,-1", "٢+٢"), which the bidi algorithm keeps together.
+CS_ONLY = set(".,:\u060c\u066b\u066c+-")   # . , : ، ٫ ٬ + -
+
+
+def _flipping_numbers(text):
+    """The pair that swaps, or None. Narrow on purpose: a rule that fires on any
+    two numbers would flag 'Python 3.11' and 'gcd(18, 24) = 6', which render fine
+    because the Latin letters around them start a run that esc_mixed isolates."""
+    runs = [(m.start(), m.end()) for m in DIGIT_RUN.finditer(text)]
+    for (s1, e1), (s2, e2) in zip(runs, runs[1:]):
+        gap = text[e1:s2]
+        if any(ch.isalpha() for ch in gap):
+            continue        # a word between them keeps the runs in order
+        if gap and all(ch in CS_ONLY for ch in gap):
+            continue        # one number sequence, not two numbers
+        back = s1 - 1
+        while back >= 0 and (text[back].isdigit() or not text[back].isalnum()):
+            back -= 1
+        if back >= 0 and text[back].isascii() and text[back].isalpha():
+            continue        # inside a Latin run, which is isolated and safe
+        return text[s1:s2]
+    return None
+
+
+LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9_'’-]*")
+ARABIC_RUN = re.compile(r"[؀-ۿ]+")
+
+
+def _latin_runs_swapping(text):
+    """Two Latin runs with no Arabic between them swap places in an RTL
+    paragraph: an item reading 'order by' renders 'by order'. esc_mixed isolates
+    each run in bdi dir=ltr, but the order of the isolated runs still follows the
+    paragraph, so nothing inside a run can save it."""
+    runs = list(LATIN_RUN.finditer(text))
+    if len(runs) < 2:
+        return None
+    for a, b in zip(runs, runs[1:]):
+        gap = text[a.end():b.start()]
+        # A space alone means two words. Punctuation with no space ("p(n)",
+        # "x/g", "f(x)") means one expression, which renders in order.
+        if gap.strip() or not gap:
+            continue
+        if not ARABIC_RUN.search(gap):
+            return text[a.start():b.end()]
+    return None
+
+
 def _is_arabic(ch):
     return "\u0600" <= ch <= "\u06FF"
 
@@ -130,6 +193,42 @@ def gate_text(spec):
                     f"{text[1]!r}; the waw lands on the wrong side of the Latin "
                     f"run. Put a space between them, or move the Latin token to "
                     f"its own clause.")
+            # Two more shapes the worker found by eye on rendered frames, both of
+            # them bidi reordering that no pixel check can see.
+            if any(ch in text for ch in "<>"):
+                problems.append(
+                    f"{sid}: item {text!r} has an angle bracket outside a code card; "
+                    f"bidi leaves it in the RTL paragraph, so the item reorders to "
+                    f"'clause> WHERE table> FROM'. Put the snippet in the card's code "
+                    f"block, or write it in words.")
+            swapping = _latin_runs_swapping(text)
+            if swapping:
+                problems.append(
+                    f"{sid}: item {text!r} runs two Latin phrases with no Arabic "
+                    f"between them ({swapping!r}); the paragraph direction orders "
+                    f"them, so 'order by' reads 'by order'. Put an Arabic word "
+                    f"between them, or make the item one phrase.")
+            flipped = _flipping_numbers(text)
+            if flipped:
+                problems.append(
+                    f"{sid}: item {text!r} has numbers separated only by punctuation "
+                    f"({flipped!r}); digits are not isolated in an Arabic run, so the "
+                    f"pair swaps, '51 / 2' reading '2 / 51'. Put a word between them, "
+                    f"or move the arithmetic into the code block.")
+        # Only items and a section card's title go through esc_mixed, which is
+        # what wraps each Latin token in its own bdi and lets two adjacent ones
+        # swap. title_en, kicker_en, the running head, notes and code captions
+        # are plain-escaped and read in order, so scanning them would fire on
+        # every English label in the library.
+        if scene.get("template") == "section":
+            swapping = _latin_runs_swapping(str(scene.get("title") or ""))
+            if swapping:
+                problems.append(
+                    f"{sid}: section title {scene.get('title')!r} runs two Latin "
+                    f"phrases with no Arabic between them ({swapping!r}); the card "
+                    f"renders them in paragraph order, so 'order by' reads "
+                    f"'by order'. Put an Arabic word between them, or use one "
+                    f"phrase.")
     for field in ("head_left", "head_right"):
         value = spec.get(field) or ""
         if "?" in value:
@@ -187,7 +286,21 @@ def gate_media(video, expected_duration, audio_duration=None, segments=1):
     return problems
 
 
-def gate_audio(video):
+def size_warning(video, line=PER_FILE_REPORT_BYTES):
+    """The delivered file's size, reported and never failed.
+
+    Quality leads: a lesson is encoded at the quality the standard names and
+    whatever it weighs is what it weighs. What we watch is the total, so this
+    returns a line to print, never a problem for a gate.
+    """
+    size = os.path.getsize(video)
+    if size > line:
+        return (f"{size / 1e6:.2f} MB, over the {line / 1e6:.0f} MB line we used to "
+                f"cap at: reported, not refused")
+    return None
+
+
+def gate_audio(video, true_peak=TRUE_PEAK_MAX):
     problems = []
     stats = loudness(video)
     if stats:
@@ -199,8 +312,8 @@ def gate_audio(video):
         if integrated is not None:
             if abs(integrated - LOUDNESS_TARGET) > LOUDNESS_TOLERANCE:
                 problems.append(f"integrated loudness {integrated} LUFS, target {LOUDNESS_TARGET}")
-            if peak > TRUE_PEAK_MAX:
-                problems.append(f"true peak {peak} dBTP clips (max {TRUE_PEAK_MAX})")
+            if peak > true_peak:
+                problems.append(f"true peak {peak} dBTP clips (max {true_peak})")
     top = max_volume(video)
     if top is not None and top < -12:
         problems.append(f"max volume {top} dB: the narration is barely there")
@@ -238,6 +351,26 @@ def gate_poster(jpg):
 
 def gate_captions(problems):
     return list(problems)
+
+
+def head_notes(spec):
+    """Running heads likely to reorder, reported and never enforced.
+
+    A bilingual head that opens with a numeral flips it to the far end in RTL:
+    "500 Lines or Less (خمسمئة سطر أو أقل)" renders as "Lines or Less 500". The
+    head is plain-escaped by design, so no gate can see it; a note puts it in
+    front of whoever reads the build output instead of leaving it to an eye.
+    """
+    notes = []
+    for key in ("head_left", "head_right"):
+        text = (spec.get(key) or "").strip()
+        if not text or not any(_is_arabic(ch) for ch in text):
+            continue
+        if re.match(r"^\d", text) and re.search(r"[A-Za-z]", text):
+            notes.append(f"{key} opens with a numeral inside a bilingual head: "
+                         f"{text!r} - RTL can flip the numeral to the far end, so put "
+                         f"it inside the Arabic parenthetical")
+    return notes
 
 
 def gate_fonts(probes):

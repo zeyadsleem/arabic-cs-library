@@ -1,0 +1,186 @@
+{
+ "id": "500-lines/blockcode--index",
+ "book": "500-lines",
+ "title": "Blockcode: A visual programming toolkit (بلوك كود: أدوات برمجة بصرية)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Chapter 1 · Blockcode (الفصل الأول · بلوك كود)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.4
+ },
+ "provenance": {
+  "page": "content-src/500-lines/blockcode.md",
+  "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "500-lines-blockcode-p01",
+   "eyebrow": "الكتل بدل النص",
+   "eyebrow_en": "Blocks instead of text",
+   "title": "بلوك كود",
+   "title_en": "Blockcode: A visual programming toolkit",
+   "title_px": 118,
+   "byline": "أدوات برمجة بصرية في خمسمئة سطر",
+   "lede": "لغة برمجة تُبنى بالسحب والإفلات: كتل على الشاشة، ولوحة رسم سلحفاة، وشيفرة كاملة في ثمانية ملفات.",
+   "stats": [
+    {
+     "value": "500",
+     "label": "سطر في المشروع"
+    },
+    {
+     "value": "8",
+     "label": "ملفات مصدر"
+    },
+    {
+     "value": "1",
+     "label": "ملف تتغيّر به اللغة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا الفصل نبني لغة برمجة كاملة للرسم بالسلحفاة، بالسحب والإفلات، في خمسمئة سطر أو أقل. لا نكتب نصًا نحلّله، بل نحرّك كتلًا على الشاشة، ونشاهد البرنامج يعمل مع كل حركة. وفكرة الفصل واحدة: بنية البرنامج يمكن أن تكون هي الواجهة نفسها."
+  },
+  {
+   "template": "section",
+   "id": "500-lines-blockcode-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "فائدة الكتل",
+   "title_en": "Why blocks at all",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الخطأ النحوي يختفي: الكتلة لا تتصل بما لا يناسبها",
+    "كل البنى ظاهرة في القائمة، فلا تحتاج أن تحفظها",
+    "الكتل تُترجم إلى أي لغة بشرية دون أن يتغيّر المعنى"
+   ],
+   "reveal_at": "auto",
+   "narration": "لماذا الكتل أصلًا؟ لأن الخطأ النحوي أول ما يوقف المبتدئ: فاصلة في غير موضعها، فيرفض المترجم البرنامج كله. الكتلة لا تقبل أن تتصل بما لا يناسبها، فيختفي الخطأ النحوي، ويبقى خطأ المعنى، وهو الذي نريد أن نتعلم منه."
+  },
+  {
+   "template": "section",
+   "id": "500-lines-blockcode-p03",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "ملف واحد للسلحفاة",
+   "title_en": "One swappable file",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل ما يخص السلحفاة في ملف واحد",
+    "استبدل الملف فتظهر لغة جديدة",
+    "لا شيء في النواة يعرف السلحفاة",
+    "اللغة هي بيئتها التطويرية"
+   ],
+   "reveal_at": "auto",
+   "narration": "والهيكل بسيط عن قصد: كل ما يخص السلحفاة، الأوامر واللوحة والقلم، في ملف واحد اسمه turtle.js. وما عداه لا يعرف السلحفاة: كتل، وسحب، وقائمة. أستبدل الملف فتظهر لغة جديدة، ولا يتغير سطر في الباقي. واللغة هنا هي بيئتها التطويرية."
+  },
+  {
+   "template": "section",
+   "id": "500-lines-blockcode-p04",
+   "kicker": "المفتاح",
+   "kicker_en": "The key idea",
+   "title": "الشجرة النحوية جاهزة",
+   "title_en": "The tree is already there",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "الكتلة عنصر HTML حقيقي، لا صورة",
+    "شكلها على الشاشة هو الشجرة النحوية",
+    "لكل كتلة اسم، والاسم يدل على دالة"
+   ],
+   "code": "<div class=\"block\" draggable=\"true\" data-name=\"Right\">\n    Right\n    <input type=\"number\" value=\"5\">\n    degrees\n</div>",
+   "code_caption": "كتلة واحدة: اسم، ورقم اختياري، ووحدات",
+   "reveal_at": "auto",
+   "narration": "والمفتاح أن الكتل عناصر HTML حقيقية: شكلها على الشاشة هو نفسه الشجرة النحوية، فلا نحتاج محللًا معجميًا ولا محللًا نحويًا. الشجرة موجودة منذ تسقط الكتلة. ونمر عليها بنمط الزائر: لكل كتلة اسم، والاسم يدل على دالة فنناديها."
+  },
+  {
+   "template": "section",
+   "id": "500-lines-blockcode-p05",
+   "kicker": "التفاعل",
+   "kicker_en": "The interaction",
+   "title": "السحب يصنع اللغة",
+   "title_en": "Dragging makes it a language",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من القائمة إلى البرنامج: نسخة جديدة",
+    "داخل البرنامج: نقل الكتلة",
+    "من البرنامج إلى القائمة: حذف",
+    "من القائمة إلى القائمة: لا شيء"
+   ],
+   "code": "if (dragType === 'script' && dropType === 'menu'){\n    dragTarget.parentElement.removeChild(dragTarget);\n}",
+   "code_caption": "حالة واحدة من أربع، والباقي مثلها",
+   "reveal_at": "auto",
+   "narration": "والسحب هو ما يحوّل هذه العناصر الساكنة إلى لغة. أربع حالات: من القائمة إلى البرنامج فتنسخ، وداخله فتُنقل، وإلى القائمة فتُحذف، ومن القائمة إلى القائمة فلا شيء. ولا فرق حقيقيًا بين كتلة القائمة وكتلة البرنامج: كلتاهما العنصر نفسه."
+  },
+  {
+   "template": "section",
+   "id": "500-lines-blockcode-p06",
+   "kicker": "التشغيل",
+   "kicker_en": "Running it",
+   "title": "تشغيل عند كل تغيير",
+   "title_en": "Run on every change",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "لا نقطة بداية: الصفحة تعمل منذ تُحمّل",
+    "علم واحد يقول إن البرنامج تغيّر",
+    "الإطار التالي ينفّذ الكتل ثم يعيد الجدولة"
+   ],
+   "code": "    if (scriptDirty){\n        scriptDirty = false;\n        Block.run(blocks);\n    }\n    requestAnimationFrame(run);",
+   "code_caption": "من داخل run في menu.js",
+   "reveal_at": "auto",
+   "narration": "ثم التشغيل. لا نقطة بداية هنا كما في البرامج العادية، فالصفحة تعمل منذ تُحمّل. الحيلة علم واحد: إذا تغيّر البرنامج نرفعه، وفي الإطار التالي ننفّذ الكتل، ثم نطلب الإطار التالي. فترى الشيفرة تجري أمامك، والكتلة تُبرز نفسها وهي تعمل."
+  },
+  {
+   "template": "takeaway",
+   "id": "500-lines-blockcode-p07",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "لماذا نسخة صغيرة",
+   "title_en": "Why a small version",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الحالة كلها في عناصر الصفحة",
+    "لا نسخة ثانية في الذاكرة تُزامنها",
+    "أكثر من نصف الشيفرة وتسعين في المئة من العلل كانت في المزامنة",
+    "النسخة الصغيرة تجعل الفشل رخيصًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "وأخيرًا الدرس الباقي. الحالة كلها في عناصر الصفحة، فلا نسخة ثانية في الذاكرة تُزامنها. في النسخة الكاملة قبله كان أكثر من نصف الشيفرة وتسعون في المئة من العلل في المزامنة وحدها. فالنسخة الصغيرة تجعل التجربة رخيصة والفشل مسموحًا."
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-blockcode-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظام تكامل مستمر",
+   "title_en": "A continuous integration system",
+   "title_px": 96,
+   "byline": "الفصل الثاني · خمسمئة سطر أو أقل",
+   "url": "/book/500-lines/ci/index/",
+   "note": "Lines or Less — Amy Brown & Greg Wilson",
+   "reveal_at": "auto",
+   "narration": "بهذا صار عندنا إطار كتل، ولغة سلحفاة تعمل عليه. وفي الفصل التالي ننتقل إلى نظام تكامل مستمر يبني الشيفرة ويختبرها مع كل دفعة."
+  }
+ ]
+}

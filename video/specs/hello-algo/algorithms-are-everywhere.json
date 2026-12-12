@@ -1,0 +1,166 @@
+{
+ "id": "hello-algo/algorithms-are-everywhere",
+ "book": "hello-algo",
+ "title": "Algorithms Are Everywhere (الخوارزميات في كل مكان)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Encounter with Algorithms (لقاء مع الخوارزميات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_introduction--algorithms_are_everywhere.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p01",
+   "kicker": "الدرس الأول في الكتاب",
+   "kicker_en": "The book's first lesson",
+   "title": "الخوارزميات في كل مكان",
+   "title_en": "Algorithms Are Everywhere",
+   "title_px": 88,
+   "item_px": 40,
+   "item_pad": 24,
+   "items": [
+    "كلمة algorithm تستدعي الرياضيات، والواقع أبسط",
+    "أكثر الخوارزميات منطق يومي لا حساب معقّد",
+    "وأنت تستخدمها كل يوم دون أن تسمّيها"
+   ],
+   "reveal_at": "auto",
+   "duration": 27,
+   "narration": "نبدأ من ملاحظة تبدو بسيطة: عندما نسمع كلمة algorithm يذهب الذهن إلى الرياضيات. والحقيقة أن كثيرًا من الخوارزميات لا تتضمّن رياضيات معقّدة، بل تعتمد على منطق بسيط نراه في حياتنا اليومية. هذا الدرس يفتح الكتاب من هذه الزاوية: الخوارزميات حولك الآن."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p02",
+   "kicker": "حقيقة طريفة",
+   "kicker_en": "An interesting fact",
+   "title": "تعلّمتها بلا أن تدري",
+   "title_en": "You already know many algorithms",
+   "title_px": 96,
+   "item_px": 40,
+   "item_pad": 24,
+   "items": [
+    "الادّعاء الطريف: تعرف خوارزميات كثيرة بالفعل",
+    "تعلّمتها بالتجربة لا في محاضرة",
+    "ثلاثة أمثلة من يوم عادي"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وقبل أن نبدأ الدراسة المنهجية، حقيقة تستحقّ التوقّف: أنت تعلّمت خوارزميات كثيرة دون أن تدرك، واعتادت تطبيقها كل يوم. ثلاثة أمثلة من يوم عادي تكفي: قاموس، وأوراق لعب، وباقٍ من فاتورة."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p03",
+   "kicker": "المثال الأول",
+   "kicker_en": "Example 1 · The dictionary",
+   "title": "البحث في القاموس",
+   "title_en": "Looking up a dictionary",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "افتح القاموس عند منتصفه تقريبًا",
+    "قارن الحرف، ثم اترك نصفًا وخذ نصفًا",
+    "هذه هي طريقة البحث الثنائي"
+   ],
+   "code": "open at the middle page\nread the first word there\nif target > word: keep right half\nelse: keep left half\nrepeat until found",
+   "code_caption": "خطوات البحث في القاموس، كما تسردها الصفحة",
+   "reveal_at": "auto",
+   "duration": 40,
+   "narration": "المثال الأول: البحث في القاموس. الكلمات فيه مرتّبة أبجديًّا، وأنت تريد كلمة تبدأ بحرف r. تفتح القاموس عند منتصفه تقريبًا، وتقرأ أول كلمة في الصفحة، ولتكن بحرف m. وبما أن r يأتي بعد m، تتجاهل النصف الأول ويبقى النصف الثاني. وتكرّر ذلك حتى تجد الصفحة. هذه الخطوات هي binary search، والقاموس من منظور بنية البيانات sorted array."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p04",
+   "kicker": "المثال الثاني",
+   "kicker_en": "Example 2 · Playing cards",
+   "title": "ترتيب أوراق اللعب",
+   "title_en": "Organizing playing cards",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "قسّم الورق: قسم مرتّب وقسم غير مرتّب",
+    "خذ ورقة وأدخلها في موضعها الصحيح",
+    "الترتيب بالإدراج فعّال للمجموعات الصغيرة",
+    "وكثير من دوال الترتيب المدمجة تستخدمه"
+   ],
+   "reveal_at": "auto",
+   "duration": 40,
+   "narration": "المثال الثاني: ترتيب أوراق اللعب. تقسم الورق قسمين: مرتّب وغير مرتّب، وتفترض أن الورقة الأولى مرتّبة. ثم تأخذ ورقة من القسم غير المرتّب وتدخلها في موضعها الصحيح، فيكبر القسم المرتّب ورقة بعد ورقة. هذه هي insertion sort، وهي فعّالة جدًّا للمجموعات الصغيرة، وكثير من دوال الترتيب المدمجة تستخدمها داخليًّا."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p05",
+   "kicker": "المثال الثالث",
+   "kicker_en": "Example 3 · Making change",
+   "title": "صرف الباقي",
+   "title_en": "Making change",
+   "title_px": 112,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الباقي واحد وثلاثون من مئة",
+    "خذ أكبر فئة متاحة في كل خطوة",
+    "عشرون، ثم عشرة، ثم واحد"
+   ],
+   "code": "31 = 20 + 10 + 1\n31 - 20 = 11\n11 - 10 = 1\n 1 -  1 = 0",
+   "code_caption": "الفئات المتاحة: عشرون وعشرة وخمسة وواحد",
+   "reveal_at": "auto",
+   "duration": 40,
+   "narration": "المثال الثالث: صرف الباقي. فاتورة بتسعة وستين، تدفع مئة، فيبقى واحد وثلاثون. الفئات المتاحة أصغر من ذلك هي عشرون وعشرة وخمسة وواحد. تأخذ أكبر فئة ممكنة: عشرون، فيبقى أحد عشر. ثم عشرة، فيبقى واحد. ثم واحد، فينتهي الباقي. في كل خطوة اخترت ما يبدو الأفضل في تلك اللحظة، وهذه هي الخوارزمية الجشعة."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-aae-p06",
+   "kicker": "من المطبخ إلى النجوم",
+   "kicker_en": "From cooking to the stars",
+   "title": "كل مشكلة فيها خوارزمية",
+   "title_en": "Almost every problem has one",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "من إعداد وجبة إلى السفر بين النجوم",
+    "الحاسوب يخزّن بنى البيانات في الذاكرة",
+    "والشيفرة تستدعي المعالج لتنفيذ الخطوات"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "من إعداد وجبة إلى السفر بين النجوم، تكاد كل مشكلة تُحلّ بخوارزمية. والحاسوب هو ما يجعل ذلك عمليًّا: يخزّن بنى البيانات في الذاكرة، وتستدعي الشيفرة المعالج ووحدة معالجة الرسومات لتنفيذ الخطوات، فننقل مشكلات الواقع إلى الحاسوب ونحلّها بكفاءة أعلى."
+  },
+  {
+   "template": "takeaway",
+   "id": "hello-algo-aae-p07",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خوارزميات من يومك",
+   "title_en": "Three algorithms from your day",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "القاموس: البحث الثنائي",
+    "الورق: الترتيب بالإدراج",
+    "الباقي: الخوارزمية الجشعة"
+   ],
+   "note": "إذا كانت هذه المفاهيم ما زالت نصف مألوفة، فواصل القراءة؛ هذا الكتاب يرسم الطريق.",
+   "reveal_at": "auto",
+   "duration": 27,
+   "narration": "خلاصة الدرس: القاموس بحث ثنائي، والورق ترتيب بالإدراج، والباقي خوارزمية جشعة. ثلاث خوارزميات تعلّمتها قبل أن تعرف لها اسمًا. وإن كانت هذه المفاهيم ما زالت نصف مألوفة، فهذا سبب وجود هذا الكتاب."
+  }
+ ]
+}

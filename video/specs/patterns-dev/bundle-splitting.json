@@ -1,0 +1,171 @@
+{
+ "id": "patterns-dev/vanilla--bundle-splitting",
+ "book": "patterns-dev",
+ "title": "Bundle Splitting (تقسيم الحزمة)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Web performance (الأداء في الويب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--bundle-splitting.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-bundle-p01",
+   "eyebrow": "أنماط الأداء · الفصل الأول",
+   "eyebrow_en": "Performance patterns · Part one",
+   "title": "تقسيم الحزمة",
+   "title_en": "Bundle Splitting",
+   "title_px": 118,
+   "byline": "Lydia Hallie & Addy Osmani",
+   "lede": "حزمة واحدة كبيرة، أو حزم أصغر تُطلب عند الحاجة: الفرق يظهر في الزمن الذي يمرّ قبل أن يرى المستخدم شيئًا وقبل أن يستطيع التفاعل.",
+   "stats": [
+    {
+     "value": "FCP",
+     "label": "أول رسم للمحتوى"
+    },
+    {
+     "value": "LCP",
+     "label": "أكبر محتوى مرئي"
+    },
+    {
+     "value": "TTI",
+     "label": "الوقت حتى التفاعل"
+    }
+   ],
+   "reveal_at": 2.2,
+   "duration": 22,
+   "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: تقسيم الحزمة. الفكرة تبدو صغيرة: بدل حزمة واحدة كبيرة، نطلب حزمًا أصغر. لكن تحتها زمنان يحسّ بهما المستخدم قبل أن يسمّيهما أحد."
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-bundle-p02",
+   "kicker": "من الشيفرة إلى الحزمة",
+   "kicker_en": "From code to bundle",
+   "title": "كيف تتكوّن الحزمة",
+   "title_en": "How a bundle is made",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "أدوات التجميع مثل Webpack أو Rollup تجمع الشيفرة",
+    "المتصفح يطلب الحزمة ويحمّلها عند الزيارة",
+    "المحرك يحلّل ويترجم أثناء التحميل"
+   ],
+   "reveal_at": 2.4,
+   "duration": 30,
+   "narration": "عندما تبني تطبيق ويب حديثًا، تأخذ أدوات التجميع مثل Webpack أو Rollup شيفرة التطبيق وتجمعها في حزمة واحدة أو أكثر. وعندما يزور المستخدم الموقع تُطلب الحزمة وتُحمَّل لعرض البيانات على الشاشة. ومحرّك JavaScript مثل V8 يحلّل الشيفرة ويترجمها أثناء تحميلها، لكن ذلك لا يعفيك من مسؤولية الزمن."
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-bundle-p03",
+   "kicker": "ما يتحكّم به المطوّر",
+   "kicker_en": "What the developer controls",
+   "title": "زمنان تحت يدك",
+   "title_en": "Two times you control",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "زمن التحميل: الشبكة والطلب",
+    "زمن التنفيذ: التحليل والترجمة والتشغيل",
+    "الخيط الرئيسي لا يُحجب"
+   ],
+   "reveal_at": 2.4,
+   "duration": 28,
+   "narration": "يبقى على المطوّر أن يحسّن خطوتين: زمن التحميل، وزمن التنفيذ. صارت المتصفحات أسرع في التحليل والترجمة، لكنها لم تصبح أسرع في جلب بيانات لا حاجة لها. والأهم أن يبقى التنفيذ قصيرًا حتى لا يُحجب الخيط الرئيسي، فكل تفاعل يمرّ من هناك."
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-bundle-p04",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "الحزمة الأكبر تؤخّر أول رسم",
+   "title_en": "A bigger bundle delays first paint",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "شاشة فارغة أطول مع كل بايت إضافي",
+    "أول رسم يتأخّر مع حجم الحزمة",
+    "FCP و LCP يقيسان ما يراه المستخدم"
+   ],
+   "reveal_at": 2.6,
+   "duration": 30,
+   "narration": "حتى مع البثّ التدريجي، قد يمرّ وقت طويل قبل أن تُرسم أول بكسلات على جهاز المستخدم. وكلما كبرت الحزمة، طال الوقت قبل أن يصل المحرك إلى السطر الذي يُرسم عنده أول محتوى، ويبقى المستخدم أمام شاشة فارغة. هذا التأخير له اسمان في قياسات الويب: First Contentful Paint و Largest Contentful Paint."
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-bundle-p05",
+   "kicker": "التقسيم",
+   "kicker_en": "Splitting",
+   "title": "حزمة أولية وحزمة عند الطلب",
+   "title_en": "One initial bundle, one on demand",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "ما تحتاجه الصفحة أولًا يبقى في الحزمة الأولى",
+    "ما يمكن طلبه لاحقًا يُفصل عنها",
+    "بيانات أقل في الطلب الأول"
+   ],
+   "code": "main.bundle.js\nemoji-picker.bundle.js",
+   "code_caption": "حزمتان بدل حزمة واحدة كبيرة",
+   "reveal_at": 2.6,
+   "duration": 28,
+   "narration": "الحلّ لا يبدأ من الشبكة، بل من الحزمة نفسها. بدل حزمة ضخمة تحمل شيفرة لا يحتاجها العرض الأول، نفصل ما تحتاجه الصفحة فورًا عمّا يمكن طلبه لاحقًا. في مثال الصفحة تُقسَّم الحزمة الكبيرة إلى حزمتين: main.bundle.js و emoji-picker.bundle.js، فيقلّ ما نجلبه في البداية."
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-bundle-p06",
+   "kicker": "التفاعل",
+   "kicker_en": "Interaction",
+   "title": "لا يكفي أن يرى المستخدم",
+   "title_en": "Seeing is not interacting",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الواجهة لا تتفاعل قبل التحميل والتنفيذ",
+    "TTI يقيس الوقت حتى التفاعل",
+    "الشيفرة غير المستخدمة تُجلب وتُحلّل أيضًا"
+   ],
+   "reveal_at": 2.6,
+   "duration": 38,
+   "narration": "لكن أن يرى المستخدم المحتوى ليس الغاية. لا تصبح الواجهة تفاعلية إلا بعد أن تُحمَّل الحزمة وتُنفَّذ، والوقت الذي يمرّ قبل ذلك يسمّى Time To Interactive. ولاحظ أن الحزمة الأكبر لا تعني بالضرورة تنفيذًا أطول: قد تحمل شيفرة لا تُستخدم في هذا التنقّل، ومع ذلك يبقى على المحرك أن يجلبها ويحلّلها ويترجمها قبل أن يظهر شيء. وعلى الأجهزة الضعيفة أو الشبكات البطيئة يظهر الفرق واضحًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "patterns-dev-bundle-p07",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What stays with you",
+   "title": "قسّم الحزمة، ثم قِس",
+   "title_en": "Split the bundle, then measure",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الحزمة الكبيرة تؤخّر الرسم والتفاعل",
+    "قسّم الحزمة وافصل منخفض الأولوية",
+    "لا تجلب في البداية ما لا تحتاجه الصفحة"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26,
+   "narration": "الخلاصة: الحزمة الكبيرة تؤخّر الرسم وأيضًا التفاعل. قسّم الحزمة إلى أجزاء أصغر، وافصل الشيفرة منخفضة الأولوية عن شيفرة العرض الأول، ولا تجلب في البداية ما لا تحتاجه الصفحة، فيصل المستخدم إلى محتوى يراه ويتفاعل معه في وقت أقصر."
+  }
+ ]
+}

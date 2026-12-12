@@ -29,26 +29,47 @@ def esc(text: str) -> str:
     return _html.escape(text, quote=False)
 
 
-# "-" and ">" belong inside a run: splitting "scheme->number" at the
-# arrow leaves the arrow itself in the Arabic run, where RTL reorders it
-# and the card reads "scheme<-number".
-LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]\->!?+*/=%#@:]*)")
+# A Latin segment is the maximal stretch between Arabic characters. Isolating
+# the whole stretch, rather than each word or each token, is what keeps a card
+# in order:
+#   * split at a space, "Claude Code" renders "Code Claude", because each word
+#     becomes its own LTR island and the paragraph orders the islands;
+#   * split inside an expression, "(lambda (x) (+ x 4))" renders reversed,
+#     because the outer parentheses stay in the Arabic run and bidi mirrors
+#     them around the islands.
+# One island per segment, with Arabic between any two islands, cannot reorder.
+ARABIC = re.compile(r"[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]")
+LATIN_SEGMENT = re.compile(
+    r"[^\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+")
+# A quote, a guillemet or a colon that touches a Latin segment belongs to the
+# Arabic sentence around it, not to the segment: pulled inside an LTR span the
+# guillemet in "«n" lands on the wrong side of the n. Parentheses and operators
+# stay in, because "(lambda (x) (+ x 4))" has to be one piece.
+EDGE_NEUTRAL = " \u00ab\u00bb\"'\u2018\u2019\u201c\u201d,\u060c;\u061b:.!?\u061f\u2026"
 
 
 def esc_mixed(text: str) -> str:
     """Arabic with a Latin token inside it reorders the brackets in RTL, so
-    "نداء النظام fork()" renders as ")fork(". Isolate every Latin run in a
-    bidi span so it keeps its own direction.
+    "نداء النظام fork()" renders as ")fork(". Isolate every Latin segment in a
+    bidi span so it keeps its own direction and its own internal order.
 
     Escape each piece of the raw text, never the whole string first: escaping
-    turns "scheme->number" into "scheme-&gt;number", and isolating Latin runs
+    turns "scheme->number" into "scheme-&gt;number", and isolating Latin
     afterwards cuts the entity in half, so the card showed "number;gt&-scheme".
     """
     out, pos = [], 0
-    for m in LATIN_RUN.finditer(text):
-        out.append(esc(text[pos:m.start()]))
-        out.append(f'<bdi dir="ltr">{esc(m.group(0))}</bdi>')
-        pos = m.end()
+    for m in LATIN_SEGMENT.finditer(text):
+        seg = m.group(0)
+        if not re.search(r"[A-Za-z]", seg):
+            continue            # digits and punctuation need no island of their own
+        core = seg.strip(EDGE_NEUTRAL)
+        if not core:
+            continue
+        start = m.start() + (len(seg) - len(seg.lstrip(EDGE_NEUTRAL)))
+        end = start + len(core)
+        out.append(esc(text[pos:start]))
+        out.append(f'<bdi dir="ltr">{esc(core)}</bdi>')
+        pos = end
     out.append(esc(text[pos:]))
     return "".join(out)
 

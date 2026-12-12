@@ -7,6 +7,10 @@ const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
  * @returns {string}
  */
 export const withBasePath = (path) => {
+  // A lesson video can live off the site (archive.org), so an absolute URL has
+  // to pass through untouched: prefixing it with the project base path would
+  // turn a working source into a 404.
+  if (!path || /^(?:[a-z][a-z0-9+.-]*:)?\/\//i.test(path)) return path;
   if (!base || path === base || path.startsWith(`${base}/`)) return path;
   return `${base}${path}`;
 };

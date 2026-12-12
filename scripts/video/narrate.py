@@ -38,7 +38,11 @@ import urllib.request
 
 DEFAULT_MODEL = "gemini-3.8-flash-tts"
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
-WORDS_PER_SECOND = 1.70     # measured on the pilot: 55 words -> 32.4s, 78 -> 46.4s
+# Achird reads Arabic at about 1.55 words a second: the ten clips of the pilot
+# lesson were 473 words in 303.8s, and the mooc and pgexercises lessons came in
+# 10-12% longer than a 1.70 estimate predicted. Estimates only stage work and
+# sanity-check a clip, they never time the picture, so a close number is enough.
+WORDS_PER_SECOND = 1.55
 AUDIO_USD_PER_SECOND = 0.000225   # $9.00 / 1M audio tokens at 25 tokens per second
 TEXT_USD_PER_MTOKEN = 0.50        # through 2026-12-31; doubles on 2027-01-01
 

@@ -1,0 +1,165 @@
+{
+ "id": "frontend-architecture/foundations--index",
+ "book": "frontend-architecture",
+ "title": "Introduction (مقدمة)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Foundations · Lesson 1 (الأساسيات · الدرس الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "frontend-architecture-foundations-p01",
+   "eyebrow": "معمارية الواجهات الأمامية",
+   "eyebrow_en": "Frontend Architecture",
+   "title": "مقدمة الكورس",
+   "title_en": "Introduction",
+   "title_px": 118,
+   "byline": "ماكسي فيريرا · الأساسيات · الدرس الأول من ٣٨",
+   "lede": "لماذا يوجد هذا الكورس، ولمن هو، وما الذي ليس منه. ثلاث نقاط تختصر ما ينتظركم في الوحدات الخمس.",
+   "stats": [
+    {
+     "value": "38",
+     "label": "درسًا في الكورس"
+    },
+    {
+     "value": "5",
+     "label": "وحدات"
+    },
+    {
+     "value": "2:57",
+     "label": "مدة الفيديو الأصلي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 33,
+   "narration": "مرحبًا بكم في كورس أساسيات معمارية الواجهات الأمامية. اسمي ماكسي فيريرا، وسنمرّ في هذا الكورس على ما تحتاجونه لبناء تطبيقات واجهات أمامية متينة وقابلة للتوسّع، اعتمادًا على مبادئ معمارية البرمجيات. هذه هي المقدمة: قبل أن ندخل في المفاهيم، نضع توقّعات واضحة عمّا ينتظركم."
+  },
+  {
+   "template": "section",
+   "id": "frontend-architecture-foundations-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Why this course exists",
+   "title": "فجوة في المصادر",
+   "title_en": "A gap in the sources",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "المصادر التي تشرح المعمارية من منظور الواجهة الأمامية قليلة",
+    "الهدف: مصدر منظّم يُتعلَّم منه بالترتيب",
+    "التركيز على طبقة الواجهة الأمامية وحدها"
+   ],
+   "reveal_at": "auto",
+   "duration": 38,
+   "narration": "الفكرة التي بدأ منها الكورس بسيطة: المصادر التي تشرح معمارية البرمجيات من منظور الواجهات الأمامية قليلة. معظم ما يُكتب في المعمارية موجّه إلى الأنظمة والخدمات الخلفية، فيبقى مطوّر الواجهة أمام مبادئ يسمعها ولا يجد لها طريقًا إلى عمله اليومي. لذلك كان الهدف أن يكون هذا مصدرًا منظّمًا يمكن التعلّم منه بالترتيب، لا مجموعة مقالات متفرقة."
+  },
+  {
+   "template": "section",
+   "id": "frontend-architecture-foundations-p03",
+   "kicker": "الجمهور",
+   "kicker_en": "Who it is for",
+   "title": "لمن هذا الكورس",
+   "title_en": "Who it is for",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "كورس أساسيات: موجّه لمن يبدأون في المجال",
+    "لديك فهم عام لمعنى المعمارية وترغب في ترتيبه",
+    "إن كنت معماريًا متمرّسًا فقد تجده بسيطًا بعض الشيء"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "هذا كورس في الأساسيات، فهو موجّه في المقام الأول لمن يبدأون في المجال، ولمن لديهم فهم عام لمعنى المعمارية ويريدون ترتيبه في صورة واضحة. وإن كنت معماريًا متمرّسًا فقد تجد بعض ما نعرضه بسيطًا بعض الشيء، وهذا مقصود: نحن نبني الأساس أولًا."
+  },
+  {
+   "template": "section",
+   "id": "frontend-architecture-foundations-p04",
+   "kicker": "حدود الكورس",
+   "kicker_en": "Where the course stops",
+   "title": "ما ليس هذا الكورس",
+   "title_en": "What this course is not",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ليس عن الخدمات المصغّرة ولا عن تصميم الأنظمة",
+    "وليس كورس برمجة: الشيفرة تأتي متأخّرة وقليلة",
+    "يُبقي الأمور على مستوى عالٍ في معظم الوقت"
+   ],
+   "reveal_at": "auto",
+   "duration": 40,
+   "narration": "ومن المهم أن نقول ما ليس منه. الكورس في معمارية الواجهات الأمامية، لذلك لن نتحدّث عن الخدمات المصغّرة أو تصميم الأنظمة أو غيرها من موضوعات الخلفية. وهو ليس كورس برمجة أيضًا: سنرى بعض الشيفرة قرب النهاية حين نترجم المعمارية إلى بنية مجلدات ومكوّنات، لكننا سنُبقي الأمور على مستوى عالٍ في معظم الوقت."
+  },
+  {
+   "template": "section",
+   "id": "frontend-architecture-foundations-p05",
+   "kicker": "الأسلوب",
+   "kicker_en": "How it is taught",
+   "title": "نظرية قليلة وتطبيق كثير",
+   "title_en": "Little theory, a lot of practice",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "كل مفهوم يُربط بكيفية تطبيقه في مشروع حقيقي",
+    "مصادر للتعمّق مع كثير من الموضوعات",
+    "فيديو أخير يجمع الكتب والمقالات المفضّلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "أما الأسلوب، فالكورس مقصود أن يكون قصيرًا وحيويًا. سنخفّف الجانب النظري ونركّز على كيف تضعون هذه المفاهيم موضع التطبيق، وستجدون مصادر للتعمّق مع كثير من الموضوعات، وفي الفيديو الأخير قائمة بالكتب والمقالات والمحادثات المفضّلة عندي."
+  },
+  {
+   "template": "takeaway",
+   "id": "frontend-architecture-foundations-p06",
+   "eyebrow": "خلاصة المقدمة",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث نقاط قبل أن نبدأ",
+   "title_en": "Three points before we start",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 18,
+   "items": [
+    "كورس أساسيات، والترتيب فيه مقصود",
+    "الواجهة الأمامية وحدها، لا الخلفية",
+    "قرارات معمارية قبل أن تكون شيفرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "خلاصة المقدمة في ثلاث نقاط: هذا كورس أساسيات، وترتيبه مقصود. نبقى في طبقة الواجهة الأمامية ولا ندخل في الخلفية. وما نبنيه هنا قرارات معمارية قبل أن يكون شيفرة."
+  },
+  {
+   "template": "closing",
+   "id": "frontend-architecture-foundations-p07",
+   "eyebrow": "الدرس التالي",
+   "eyebrow_en": "Next lesson",
+   "title": "ما معمارية البرمجيات؟",
+   "title_en": "What Is Software Architecture?",
+   "title_px": 104,
+   "byline": "الأساسيات · الدرس الثالث من ٣٨",
+   "url": "/book/frontend-architecture/foundations/what-is-software-architecture",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب",
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "بهذا تنتهي المقدمة. في الدرس التالي نبدأ بالسؤال الأول في هذه الوحدة: ما معنى معمارية البرمجيات؟"
+  }
+ ],
+ "provenance": {
+  "page": "content/frontend-architecture/foundations--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
