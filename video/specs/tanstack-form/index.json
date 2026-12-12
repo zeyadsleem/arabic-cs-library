@@ -1,0 +1,239 @@
+{
+ "id": "tanstack-form/index",
+ "book": "tanstack-form",
+ "title": "Introduction (مقدمة إلى TanStack Form)",
+ "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+ "head_right": "Lesson 1 · Introduction (الدرس الأول: المقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "tanstack-form-index-p01",
+   "eyebrow": "TanStack Form Full Course",
+   "eyebrow_en": "",
+   "title": "مقدمة إلى TanStack Form",
+   "title_en": "Introduction",
+   "title_px": 104,
+   "byline": "الدرس الأول · واحد وعشرون درسًا",
+   "lede": "الدرس الأول توجيهٌ لا شيفرة: ما تفعله المكتبة، والتطبيق الذي تبنيه الدورة، وخريطة موضوعاتها، ثم هيكل مشروعٍ جاهزٍ تبني عليه.",
+   "stats": [
+    {
+     "value": "21",
+     "label": "درسًا في الدورة"
+    },
+    {
+     "value": "9",
+     "label": "مجموعات في الخريطة"
+    },
+    {
+     "value": "3",
+     "label": "خصائص تبدأ منها"
+    }
+   ],
+   "duration": 20,
+   "reveal_at": "auto",
+   "narration": "هذا أول درس في الدورة، وهو توجيهٌ أكثر منه شيفرة: ما تفعله المكتبة، والتطبيق الذي تبنيه، وخريطة موضوعاتها، ثم هيكل مشروعٍ يعمل تبني عليه."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p02",
+   "kicker": "ما هي المكتبة",
+   "kicker_en": "What TanStack Form is",
+   "title": "ثلاث خصائص تبدأ منها",
+   "title_en": "Type-safe, UI-free, framework-free",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "آمنة الأنواع: نوع القيم الافتراضية مصدر الحقيقة، واسم الحقل مفتاحٌ فيه",
+    "لا ترسم عنصر الإدخال: تعطيك القيمة ودوالّ الربط وحالة الخطأ",
+    "مستقلّة عن إطار العمل: React وVue وAngular وSvelte"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "ثلاث خصائص: آمنة الأنواع، فنوع القيم الافتراضية مصدر الحقيقة. ومستقلّة عن مكتبة المكوّنات: لا ترسم عنصر الإدخال بل تعطيك القيمة ودوالّ الربط وحالة الخطأ. ومستقلّة عن إطار العمل: تعمل مع React وVue وAngular وSvelte."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p03",
+   "kicker": "لماذا لا تكتبها بنفسك",
+   "kicker_en": "Why not write it yourself",
+   "title": "حالة كل حقل وقرار التوقيت",
+   "title_en": "Field state, and when to validate",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لكل حقل: القيمة، وهل لُمِس، وهل تغيّر عن قيمته الأولى، وما الأخطاء المعلّقة",
+    "أنت تقرّر متى تتحقّق: عند التغيير، أو عند المغادرة، أو عند الإرسال",
+    "التحقّق غير المتزامن: طلبٌ قديم قد يصل بعد أحدث منه فيُفسد الحالة"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "لكل حقل حالاتٌ تتبدّل مع كل ضغطة مفتاح: القيمة، وهل لُمِس، وهل تغيّر، وما الأخطاء المعلّقة. وفوقها قرارك: متى تتحقّق؟ وأصعبها غير المتزامن، حين تتسابق الطلبات وتصل نتيجة قديمة بعد أحدث منها."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p04",
+   "kicker": "الصورة الأولى",
+   "kicker_en": "The first picture",
+   "title": "شكل الاستمارة",
+   "title_en": "The shape of a form",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "code": "const form = useForm({\n  defaultValues: { firstName: \"\" },\n  onSubmit: ({ value }) => save(value),\n})\n\n<form.Field name=\"firstName\" validators={{ onChange: check }}>\n  {(field) => (\n    <input value={field.state.value}\n      onChange={(e) => field.handleChange(e.target.value)} />\n  )}\n</form.Field>",
+   "code_caption": "من صفحة الدرس: من useForm إلى حقل واحد",
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "قبل الغوص يعرض المؤلف استمارة: خُطّاف useForm بالقيم الافتراضية ودالة الإرسال، وحقولٌ يُمرَّر لكل واحد اسمه، وداخلها validators يوزّع التحقّق على التوقيتات. ثم يلاحظ ما سيلاحظه كل قارئ: هذا قدرٌ كبير من الشيفرة لاستمارة بسيطة."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p05",
+   "kicker": "الحزمة التقنية",
+   "kicker_en": "The tech stack",
+   "title": "المشروع الذي تبنيه الدورة",
+   "title_en": "React 19, Tailwind 4, Vite 7",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "React بإصدار 19.1.1، وTailwind بإصدار 4.1.14 عبر إضافة Vite الرسمية",
+    "TypeScript بإصدار 5.9 وVite بإصدار 7.1 مع eslint",
+    "ولا شيء من مكتبة الاستمارات بعد: التثبيت هو الدرس التالي"
+   ],
+   "duration": 20,
+   "reveal_at": "auto",
+   "narration": "المشروع مشروع React جديد مع TypeScript وVite وTailwind، وإصداراته مثبّتة. ولاحظ ما ليس في القائمة: مكتبة الاستمارات نفسها غير مثبّتة بعد، والتثبيت موضوع الدرس التالي."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p06",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "المسار المستعار ونمط الظلام",
+   "title_en": "The alias path and dark mode",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 12,
+   "items": [
+    "المسار @ يعني src: استيراد واحد لا يتغيّر مع عمق الملف",
+    "النمط الداكن يُفعَّل بصنف dark على سلف، لا بوسيط النظام"
+   ],
+   "code": "@import \"tailwindcss\";\n@import \"tw-animate-css\";\n@plugin \"@tailwindcss/forms\";\n\n@custom-variant dark (&:is(.dark *));",
+   "code_caption": "أوّل src/index.css: الأنماط ونمط الظلام",
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "ملف الإعداد يحمل قرارين: الإضافتان React وTailwind، والمسار @ الذي يجعل كل استيراد داخل src يبدأ به بدل سلسلة النقاط. والأنماط تعرّف نمط الظلام بصنف dark على سلف لا بوسيط النظام."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p07",
+   "kicker": "نقطة الدخول",
+   "kicker_en": "The entry point",
+   "title": "من root إلى App",
+   "title_en": "From root to App",
+   "title_px": 92,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الصنف dark على body في index.html هو ما فعّل الواجهة الداكنة"
+   ],
+   "code": "createRoot(document.getElementById(\"root\")!).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n)",
+   "code_caption": "src/main.tsx",
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "الصفحة فيها حاوية root وصنف dark على body، فلا تحتاج إلى مبدّل ثيم. ونقطة الدخول تركّب المكوّن الجذر داخل StrictMode، وهي في التطوير تنفّذ بعض الدوال مرّتين، فإذا نُوديت دالة تحقّق مرّتين فهذا مصدره."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p08",
+   "kicker": "التهيئة",
+   "kicker_en": "Initialising the components",
+   "title": "مكوّنات shadcn ودالة cn",
+   "title_en": "shadcn components and the cn helper",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "components.json يخبر shadcn أين يولّد المكوّنات وكيف يكتب استيراداتها"
+   ],
+   "code": "export function cn(...inputs: ClassValue[]) {\n  return twMerge(clsx(inputs))\n}",
+   "code_caption": "src/lib/utils.ts: دالة واحدة تستعملها في كل مكوّن لاحق",
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "الدورة تستعمل مكوّنات shadcn لأن جزءًا منها لدمج مكتبة مكوّنات حقيقية، وملف components.json يخبر الأداة أين تضع ما تولّده. ودالة cn تجمع الأصناف وتزيل التعارض، ستراها في كل مكوّن."
+  },
+  {
+   "template": "section",
+   "id": "tanstack-form-index-p09",
+   "kicker": "خريطة الدورة",
+   "kicker_en": "The map of the course",
+   "title": "الاستمارة نفسها تُبنى مرارًا",
+   "title_en": "One form, rebuilt layer by layer",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النموذج الأول: كل أشكال البيانات في استمارة تسجيل واحدة",
+    "التحقّق: على مستوى الحقل، ثم الاستمارة، ثم غير المتزامن، ثم الديناميكي",
+    "ثم مخطّط Zod واحد، ثم الشكل بمكوّنات shadcn، ثم useAppForm"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "كل درس يفترض الذي قبله، والاستمارة تُبنى مرارًا وفي كل مرة تُضاف طبقة: النموذج الأول بأشكال البيانات كلها، ثم التحقّق بأربعة أنواع، ثم مخطّط Zod واحد، ثم الشكل بمكوّنات shadcn، وأخيرًا useAppForm."
+  },
+  {
+   "template": "takeaway",
+   "id": "tanstack-form-index-p10",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What the lesson leaves you with",
+   "title": "هيكل تعرف كل سطره",
+   "title_en": "A skeleton you know line by line",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المشروع يعمل: صفحة داكنة بعنوان Hello وحده",
+    "المسار @ ودالة cn وخريطة shadcn جاهزة قبل أول استمارة",
+    "كل درس لاحق يقف على هذه الملفات، فإن تعثّر استيراد فارجع إليها"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "بعد الدرس صار لديك مشروع يعمل: صفحة داكنة بعنوان Hello وحده، ومسار @ مستعار، ودالة cn جاهزة، ولا استمارة بعد. وقيمة الدرس أن كل ما يأتي يقف على هذا الهيكل."
+  },
+  {
+   "template": "closing",
+   "id": "tanstack-form-index-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التثبيت",
+   "title_en": "Installation",
+   "title_px": 104,
+   "byline": "الدرس الثاني من واحد وعشرين",
+   "url": "/book/tanstack-form/form/installation",
+   "note": "TanStack Form Full Course — Ali Alaa",
+   "duration": 16,
+   "reveal_at": "auto",
+   "narration": "في الدرس التالي تُثبَّت مكتبة الاستمارات وأدوات التطوير، فتظهر أيقونة تصحيح تُظهر حالة الاستمارة كاملة."
+  }
+ ],
+ "provenance": {
+  "page": "content/tanstack-form/form--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
