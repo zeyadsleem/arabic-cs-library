@@ -60,6 +60,26 @@
       "sha256": "5555517d54a48c26d9f749265db1a334f0e6ae607a7706888f68da7a461d41d9",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/caching/index/": {
+      "label": "الفيديو الثالث عشر · التخزين المؤقت",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--caching--index.mp4",
+      "poster": "/media/backend-first-principles/caching--index-poster.jpg",
+      "captions": "/media/backend-first-principles/caching--index.ar.vtt",
+      "duration": "3:38",
+      "bytes": 5012626,
+      "sha256": "49492229381fef38e39a9c31a70d28ef86957433aab225b9f4b695301fd0ce43",
+      "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/databases/index/": {
+      "label": "الفيديو الثاني عشر · قواعد البيانات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--databases--index.mp4",
+      "poster": "/media/backend-first-principles/databases--index-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--index.ar.vtt",
+      "duration": "2:00",
+      "bytes": 2963747,
+      "sha256": "71524510e48e6d5bc3aeed278d8de0dba4720ce756a46ecb596a4d9b33775ee3",
+      "added": "2026-12-12"
+    },
     "/book/backend-first-principles/http/index/": {
       "label": "الفيديو الخامس · فهم HTTP",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--http--index.mp4",
@@ -88,6 +108,16 @@
       "duration": "2:31",
       "bytes": 4005710,
       "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
+      "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/rest-design/index/": {
+      "label": "الفيديو الحادي عشر · تصميم REST",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--rest-design--index.mp4",
+      "poster": "/media/backend-first-principles/rest-design--index-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--index.ar.vtt",
+      "duration": "2:00",
+      "bytes": 2954739,
+      "sha256": "1be68155aeae1ccb1064e67e9afe8b0bde31eb6124cae9521fe44cf131fe3966",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/roadmap/index/": {
@@ -663,6 +693,16 @@
       "sha256": "92db33f2f15dbe968e6304a5ff21761c12a8354b0971e5504f76ffa391436462",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/data-wrangling/index/": {
+      "label": "الفيديو العاشر · معالجة وصقل البيانات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--data-wrangling--index.mp4",
+      "poster": "/media/missing-semester/data-wrangling--index-poster.jpg",
+      "captions": "/media/missing-semester/data-wrangling--index.ar.vtt",
+      "duration": "3:40",
+      "bytes": 5693557,
+      "sha256": "a2f9b465723d470ca04f249cc96e0c25827cdef3eedc22b779f99e6c459f1595",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/debugging-profiling/index/": {
       "label": "الفيديو الرابع · تصفّي الأخطاء والقياس",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--debugging-profiling--index.mp4",
@@ -805,6 +845,26 @@
       "sha256": "ff11533782672834c1ee3d8703c0feb0e3c4115d67aac37a8d76b4375c7ccc47",
       "added": "2026-12-12"
     },
+    "/book/mooc/part-10/1-class-hierarchies/": {
+      "label": "الفيديو العاشر · تراكيب الأصناف",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-10--1-class-hierarchies.mp4",
+      "poster": "/media/mooc/part-10--1-class-hierarchies-poster.jpg",
+      "captions": "/media/mooc/part-10--1-class-hierarchies.ar.vtt",
+      "duration": "3:22",
+      "bytes": 5674230,
+      "sha256": "bc0d638943d5844fcdea107fec874708cde4b98bac70bc2375f8e4893956dd16",
+      "added": "2026-12-12"
+    },
+    "/book/mooc/part-11/1-list-comprehensions/": {
+      "label": "الفيديو الحادي عشر · إدراكات القوائم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-11--1-list-comprehensions.mp4",
+      "poster": "/media/mooc/part-11--1-list-comprehensions-poster.jpg",
+      "captions": "/media/mooc/part-11--1-list-comprehensions.ar.vtt",
+      "duration": "3:19",
+      "bytes": 5043490,
+      "sha256": "fb61b8dc50f28778d814b714de37f1b9ad7fc4e67f922da0d3eddf5ffeacf357",
+      "added": "2026-12-12"
+    },
     "/book/mooc/part-2/1-programming_terminology/": {
       "label": "الفيديو الثاني · مصطلحات البرمجة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-2--1-programming_terminology.mp4",
@@ -873,6 +933,16 @@
       "duration": "3:12",
       "bytes": 5389039,
       "sha256": "5b834b1034a03cd2131e1fb1956ef08f9afeaf4dc8c997908683f5cc7492a863",
+      "added": "2026-12-12"
+    },
+    "/book/mooc/part-9/1-objects-and-references/": {
+      "label": "الفيديو التاسع · الكائنات والمراجع",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mooc--part-9--1-objects-and-references.mp4",
+      "poster": "/media/mooc/part-9--1-objects-and-references-poster.jpg",
+      "captions": "/media/mooc/part-9--1-objects-and-references.ar.vtt",
+      "duration": "3:17",
+      "bytes": 5442901,
+      "sha256": "f86bc2c25c54d216a561ed17372907a6abc86da20de74eccb8c97b15d4a5feb9",
       "added": "2026-12-12"
     },
     "/book/nand2tetris-1/project01/index/": {
@@ -975,6 +1045,16 @@
       "added": "2026-12-12",
       "sha256": "b96170e7ab4de4e04e23186e594abd0b5f68e65fddfae201c0ae594886392be6"
     },
+    "/book/pgexercises/aggregates/index/": {
+      "label": "الفيديو الثالث · التجميع",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--aggregates--index.mp4",
+      "poster": "/media/pgexercises/aggregates--index-poster.jpg",
+      "captions": "/media/pgexercises/aggregates--index.ar.vtt",
+      "duration": "3:00",
+      "bytes": 5041090,
+      "sha256": "f7ec7f8cbc9095147322fc8d35288eb597e2503bf121ac774c5f2307f86455a5",
+      "added": "2026-12-12"
+    },
     "/book/pgexercises/basic/index/": {
       "label": "الفيديو الأول · استعلامات SQL بسيطة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--basic--index.mp4",
@@ -987,13 +1067,23 @@
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
-      "label": "الفيديو الأول · الربط بين الجداول",
+      "label": "الفيديو الثاني · الربط بين الجداول",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--joins--index.mp4",
       "poster": "/media/pgexercises/joins--index-poster.jpg",
       "captions": "/media/pgexercises/joins--index.ar.vtt",
       "duration": "2:46",
       "bytes": 4298433,
       "sha256": "b37095666acd2a3ae642d58da7a3889276c4019a5dd091d24b139fdb6ab2d7c1",
+      "added": "2026-12-12"
+    },
+    "/book/pgexercises/updates/index/": {
+      "label": "الفيديو الرابع · تعديل البيانات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--updates--index.mp4",
+      "poster": "/media/pgexercises/updates--index-poster.jpg",
+      "captions": "/media/pgexercises/updates--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4033131,
+      "sha256": "d16bd6606db173d8f48cc533990a72f9c1f591a43e2d846da3b2fcc0225bf4f9",
       "added": "2026-12-12"
     },
     "/book/postgres-internals/pgsql01/index/": {

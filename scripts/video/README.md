@@ -490,6 +490,12 @@ One standing exception: a book whose only video covers a later chapter reads
 الفيديو الأول, because there is no sequence for it to join. When that book's first
 chapter gets a video, relabel the earlier one in the same commit and say so.
 
+pgexercises spent that exception. Its joins video carried الفيديو الأول while it
+was the book's only video; on 2026-12-12 basic, aggregates and updates were wired
+and joins became الفيديو الثاني in the same commit as aggregates, so the book
+never read الأول and الثالث side by side. A book with four videos is a sequence,
+and its ordinals are its chapters'.
+
 ## Publishing one lesson video
 
 ```
