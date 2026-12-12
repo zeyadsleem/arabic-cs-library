@@ -15,12 +15,12 @@
     },
     {
       "en": "A gate",
-      "ar": "البوابة",
+      "ar": "بوابة",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
       "en": "A handoff",
-      "ar": "التسليم",
+      "ar": "تسليم",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "en": "account alias",
-      "ar": "الاسم المستعار للحساب",
+      "ar": "اسم مستعار للحساب",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -90,12 +90,12 @@
     },
     {
       "en": "ACM validation",
-      "ar": "التحقق من ACM",
+      "ar": "تحقق من ACM",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
       "en": "actions",
-      "ar": "الإجراءات",
+      "ar": "إجراءات",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "en": "AWS managed policies",
-      "ar": "السياسات المُدارة من AWS",
+      "ar": "سياسات مُدارة من AWS",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "en": "batching",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -175,12 +175,12 @@
     },
     {
       "en": "break-glass",
-      "ar": "الزجاج المكسور",
+      "ar": "زجاج مكسور",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
       "en": "browser caching",
-      "ar": "التخزين المؤقت للمتصفح",
+      "ar": "تخزين مؤقت للمتصفح",
       "firstPage": "aws--s3-static-site-exercise"
     },
     {
@@ -240,7 +240,7 @@
     },
     {
       "en": "cache control",
-      "ar": "التحكم في الذاكرة المؤقتة",
+      "ar": "تحكم في الذاكرة المؤقتة",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -260,17 +260,17 @@
     },
     {
       "en": "caching",
-      "ar": "التخزين المؤقت",
+      "ar": "تخزين مؤقت",
       "firstPage": "aws--rest-apis-vs-http-apis"
     },
     {
       "en": "capstone app",
-      "ar": "التطبيق الختامي",
+      "ar": "تطبيق ختامي",
       "firstPage": "aws--index"
     },
     {
       "en": "Cascades",
-      "ar": "الشلالات",
+      "ar": "شلالات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "en": "certificate validation",
-      "ar": "التحقّق من الشهادة",
+      "ar": "تحقّق من الشهادة",
       "firstPage": "aws--index"
     },
     {
@@ -330,7 +330,7 @@
     },
     {
       "en": "compaction",
-      "ar": "الضغط",
+      "ar": "ضغط",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "en": "console access",
-      "ar": "الوصول إلى لوحة التحكم",
+      "ar": "وصول إلى لوحة التحكم",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -405,7 +405,7 @@
     },
     {
       "en": "customer managed policies",
-      "ar": "السياسات المُدارة من العميل",
+      "ar": "سياسات مُدارة من العميل",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -455,7 +455,7 @@
     },
     {
       "en": "edge caching",
-      "ar": "التخزين المؤقت على الحافة",
+      "ar": "تخزين مؤقت على الحافة",
       "firstPage": "aws--s3-static-site-solution"
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "en": "explicit deny",
-      "ar": "المنع الصريح",
+      "ar": "منع صريح",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "en": "Files at scale",
-      "ar": "الملفات على نطاق واسع",
+      "ar": "ملفات على نطاق واسع",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -540,12 +540,12 @@
     },
     {
       "en": "Free Tier",
-      "ar": "الطبقة المجانية",
+      "ar": "طبقة مجانية",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
       "en": "gateways",
-      "ar": "البوابات",
+      "ar": "بوابات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -560,7 +560,7 @@
     },
     {
       "en": "governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "en": "handler",
-      "ar": "المعالج",
+      "ar": "معالج",
       "firstPage": "aws--dynamodb-lambda-solution"
     },
     {
@@ -590,7 +590,7 @@
     },
     {
       "en": "headless flags",
-      "ar": "الأعلام بلا واجهة",
+      "ar": "أعلام بلا واجهة",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -600,7 +600,7 @@
     },
     {
       "en": "hooks",
-      "ar": "الخُطّافات",
+      "ar": "خُطّافات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -645,7 +645,7 @@
     },
     {
       "en": "identity-based policies",
-      "ar": "السياسات القائمة على الهوية",
+      "ar": "سياسات قائمة على الهوية",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -765,7 +765,7 @@
     },
     {
       "en": "Limits",
-      "ar": "الحدود",
+      "ar": "حدود",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -800,7 +800,7 @@
     },
     {
       "en": "mod",
-      "ar": "التعديل",
+      "ar": "تعديل",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "en": "noncurrent versions",
-      "ar": "الإصدارات غير الحالية",
+      "ar": "إصدارات غير حالية",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -845,12 +845,12 @@
     },
     {
       "en": "objects",
-      "ar": "الكائنات",
+      "ar": "كائنات",
       "firstPage": "aws--what-is-s3"
     },
     {
       "en": "observability",
-      "ar": "الرصدية",
+      "ar": "رصدية",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -860,7 +860,7 @@
     },
     {
       "en": "optimistic concurrency",
-      "ar": "التزامن المتفائل",
+      "ar": "تزامن متفائل",
       "firstPage": "aws--dynamodb-reading-and-writing-data"
     },
     {
@@ -870,7 +870,7 @@
     },
     {
       "en": "Origin Access Control",
-      "ar": "التحكم في الوصول إلى الأصل",
+      "ar": "تحكم في الوصول إلى الأصل",
       "firstPage": "aws--creating-and-configuring-a-bucket"
     },
     {
@@ -915,7 +915,7 @@
     },
     {
       "en": "plugins",
-      "ar": "الإضافات",
+      "ar": "إضافات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -940,7 +940,7 @@
     },
     {
       "en": "prefix",
-      "ar": "البادئة",
+      "ar": "بادئة",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "en": "principal",
-      "ar": "المبدأ",
+      "ar": "مبدأ",
       "firstPage": "aws--iam-policy-solution"
     },
     {
@@ -1050,12 +1050,12 @@
     },
     {
       "en": "resource-based policies",
-      "ar": "السياسات القائمة على المورد",
+      "ar": "سياسات قائمة على المورد",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "resource-level restrictions",
-      "ar": "القيود على مستوى المورد",
+      "ar": "قيود على مستوى المورد",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
@@ -1065,17 +1065,17 @@
     },
     {
       "en": "Reverse mode",
-      "ar": "الوضع العكسي",
+      "ar": "وضع عكسي",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
       "en": "Rollout",
-      "ar": "الإطلاق التدريجي",
+      "ar": "إطلاق تدريجي",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "root user",
-      "ar": "المستخدم الجذر",
+      "ar": "مستخدم الجذر",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -1130,7 +1130,7 @@
     },
     {
       "en": "service principal",
-      "ar": "المبدأ الخدمي",
+      "ar": "مبدأ خدمي",
       "firstPage": "aws--origin-access-control-for-s3"
     },
     {
@@ -1140,7 +1140,7 @@
     },
     {
       "en": "shadow",
-      "ar": "الظل",
+      "ar": "ظل",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -1165,7 +1165,7 @@
     },
     {
       "en": "skills",
-      "ar": "المهارات",
+      "ar": "مهارات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -1190,7 +1190,7 @@
     },
     {
       "en": "stage",
-      "ar": "المرحلة",
+      "ar": "مرحلة",
       "firstPage": "aws--api-gateway-stages-and-custom-domains"
     },
     {
@@ -1240,7 +1240,7 @@
     },
     {
       "en": "Subagents",
-      "ar": "الوكلاء الفرعيون",
+      "ar": "وكلاء فرعيون",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1255,7 +1255,7 @@
     },
     {
       "en": "The governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1265,7 +1265,7 @@
     },
     {
       "en": "thresholds",
-      "ar": "العتبات",
+      "ar": "عتبات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -1325,7 +1325,7 @@
     },
     {
       "en": "versioning",
-      "ar": "الإصدارات",
+      "ar": "إصدارات",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -1360,7 +1360,7 @@
     },
     {
       "en": "writer",
-      "ar": "الكاتب",
+      "ar": "كاتب",
       "firstPage": "ai-development-setup--sentinels"
     }
   ]

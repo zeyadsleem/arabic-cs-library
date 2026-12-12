@@ -21,12 +21,12 @@
     },
     {
       "en": "A gate",
-      "ar": "البوابة",
+      "ar": "بوابة",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
       "en": "A handoff",
-      "ar": "التسليم",
+      "ar": "تسليم",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "en": "accessible name",
-      "ar": "الاسم المتاح",
+      "ar": "اسم متاح",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -131,7 +131,7 @@
     },
     {
       "en": "account alias",
-      "ar": "الاسم المستعار للحساب",
+      "ar": "اسم مستعار للحساب",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "en": "accuracy",
-      "ar": "الدقة",
+      "ar": "دقة",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "en": "ACM validation",
-      "ar": "التحقق من ACM",
+      "ar": "تحقق من ACM",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -162,18 +162,18 @@
     },
     {
       "en": "actions",
-      "ar": "الإجراءات",
+      "ar": "إجراءات",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
       "en": "actor",
-      "ar": "الفاعل",
+      "ar": "فاعل",
       "firstPage": "self-testing-ai-agents--api-request-context-beyond-storage-state",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "agent",
-      "ar": "الوكيل",
+      "ar": "وكيل",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
@@ -183,12 +183,12 @@
     },
     {
       "en": "AI",
-      "ar": "الذكاء الاصطناعي",
+      "ar": "ذكاء اصطناعي",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
       "en": "alert",
-      "ar": "التنبيه",
+      "ar": "تنبيه",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -221,7 +221,7 @@
     },
     {
       "en": "annotations",
-      "ar": "التعليقات التوضيحية",
+      "ar": "تعليقات توضيحية",
       "firstPage": "self-testing-ai-agents--test-step-tags-annotations",
       "firstSection": "self-testing-ai-agents"
     },
@@ -232,7 +232,7 @@
     },
     {
       "en": "anti-patterns",
-      "ar": "الأنماط المضادة",
+      "ar": "أنماط مضادة",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -249,29 +249,29 @@
     },
     {
       "en": "approach",
-      "ar": "النهج",
+      "ar": "نهج",
       "firstPage": "openclaw--syncing-cookies-to-a-remote-gateway"
     },
     {
       "en": "approvals",
-      "ar": "الموافقات",
+      "ar": "موافقات",
       "firstPage": "openclaw--security-and-approvals"
     },
     {
       "en": "arbitrary value",
-      "ar": "القيمة التعسّفية",
+      "ar": "قيمة تعسّفية",
       "firstPage": "tailwind--caret-and-accent-color",
       "firstSection": "tailwind"
     },
     {
       "en": "arbitrary values",
-      "ar": "القيم التعسّفية",
+      "ar": "قيم تعسّفية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
     {
       "en": "architecture",
-      "ar": "المعمارية",
+      "ar": "معمارية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -282,12 +282,12 @@
     },
     {
       "en": "art direction",
-      "ar": "التوجيه الفني",
+      "ar": "توجيه فني",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
       "en": "assertion",
-      "ar": "التأكيد",
+      "ar": "تأكيد",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
@@ -304,13 +304,13 @@
     },
     {
       "en": "assertions",
-      "ar": "التأكيدات",
+      "ar": "تأكيدات",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "assets",
-      "ar": "الأصول",
+      "ar": "أصول",
       "firstPage": "aws--automating-deploys-with-aws-cli"
     },
     {
@@ -320,30 +320,30 @@
     },
     {
       "en": "asymmetric matchers",
-      "ar": "المطابقات غير المتماثلة",
+      "ar": "مطابقات غير متماثلة",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
     {
       "en": "async handling",
-      "ar": "التعامل غير المتزامن",
+      "ar": "تعامل غير متزامن",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
     {
       "en": "async state",
-      "ar": "الحالة غير المتزامنة",
+      "ar": "حالة غير متزامنة",
       "firstPage": "react-typescript--loading-states-error-handling"
     },
     {
       "en": "asynchronous code",
-      "ar": "الشيفرة غير المتزامنة",
+      "ar": "شيفرة غير متزامنة",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
     {
       "en": "asynchrony",
-      "ar": "اللاتزامن",
+      "ar": "لاتزامن",
       "firstPage": "testing--how-tests-work",
       "firstSection": "testing"
     },
@@ -354,7 +354,7 @@
     },
     {
       "en": "attention",
-      "ar": "الانتباه",
+      "ar": "انتباه",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "en": "attribute",
-      "ar": "السمة",
+      "ar": "سمة",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -411,7 +411,7 @@
     },
     {
       "en": "authentication",
-      "ar": "المصادقة",
+      "ar": "مصادقة",
       "firstPage": "enterprise-ui--authentication-and-authorization"
     },
     {
@@ -426,23 +426,23 @@
     },
     {
       "en": "authorization",
-      "ar": "التخويل",
+      "ar": "تخويل",
       "firstPage": "enterprise-ui--authentication-and-authorization"
     },
     {
       "en": "auto layout",
-      "ar": "التخطيط التلقائي",
+      "ar": "تخطيط تلقائي",
       "firstPage": "figma--creating-a-callout-component"
     },
     {
       "en": "auto-retrying assertions",
-      "ar": "التأكيدات ذاتية الإعادة",
+      "ar": "تأكيدات ذاتية الإعادة",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "automatic batching",
-      "ar": "التجميع التلقائي",
+      "ar": "تجميع تلقائي",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
@@ -457,7 +457,7 @@
     },
     {
       "en": "autoregressive generation",
-      "ar": "التوليد الانحداري التلقائي",
+      "ar": "توليد انحداري تلقائي",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -485,7 +485,7 @@
     },
     {
       "en": "AWS managed policies",
-      "ar": "السياسات المُدارة من AWS",
+      "ar": "سياسات مُدارة من AWS",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -510,17 +510,17 @@
     },
     {
       "en": "backend",
-      "ar": "الواجهة الخلفية",
+      "ar": "واجهة خلفية",
       "firstPage": "openclaw--acpx-runtime-plugin"
     },
     {
       "en": "background sync",
-      "ar": "المزامنة في الخلفية",
+      "ar": "مزامنة في الخلفية",
       "firstPage": "react-performance--service-worker-strategies"
     },
     {
       "en": "backpressure",
-      "ar": "الضغط العكسي",
+      "ar": "ضغط عكسي",
       "firstPage": "react-performance--real-time-scale-strategies"
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "en": "barrel export",
-      "ar": "التصدير البرميلي",
+      "ar": "تصدير برميلي",
       "firstPage": "react-typescript--monorepos-and-shared-ui-types"
     },
     {
@@ -540,12 +540,12 @@
     },
     {
       "en": "base model",
-      "ar": "النموذج الأساسي",
+      "ar": "نموذج أساسي",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "base models",
-      "ar": "النماذج الأساسية",
+      "ar": "نماذج أساسية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -571,7 +571,7 @@
     },
     {
       "en": "batching",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -586,7 +586,7 @@
     },
     {
       "en": "beam search",
-      "ar": "البحث الشُّعاعي",
+      "ar": "بحث شُّعاعي",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -601,7 +601,7 @@
     },
     {
       "en": "benefit",
-      "ar": "الفائدة",
+      "ar": "فائدة",
       "firstPage": "testing--snapshot-testing",
       "firstSection": "testing"
     },
@@ -619,12 +619,12 @@
     },
     {
       "en": "bias",
-      "ar": "التحيّز",
+      "ar": "تحيّز",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "bidirectional attention",
-      "ar": "الأقنعة ثنائية الاتجاه",
+      "ar": "أقنعة ثنائية الاتجاه",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -644,7 +644,7 @@
     },
     {
       "en": "bloat",
-      "ar": "التضخّم",
+      "ar": "تضخّم",
       "firstPage": "react-performance--avoiding-unnecessary-dependencies"
     },
     {
@@ -654,7 +654,7 @@
     },
     {
       "en": "boolean probes",
-      "ar": "المجسّات المنطقية",
+      "ar": "مجسّات منطقية",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
@@ -665,12 +665,12 @@
     },
     {
       "en": "boundaries",
-      "ar": "الحدود",
+      "ar": "حدود",
       "firstPage": "enterprise-ui--streaming-and-suspense-exercise"
     },
     {
       "en": "boundary",
-      "ar": "الحدّ",
+      "ar": "حدّ",
       "firstPage": "enterprise-ui--comlink"
     },
     {
@@ -687,7 +687,7 @@
     },
     {
       "en": "break-glass",
-      "ar": "الزجاج المكسور",
+      "ar": "زجاج مكسور",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -710,12 +710,12 @@
     },
     {
       "en": "browser",
-      "ar": "المتصفح",
+      "ar": "متصفح",
       "firstPage": "enterprise-ui--mock-service-worker"
     },
     {
       "en": "browser caching",
-      "ar": "التخزين المؤقت للمتصفح",
+      "ar": "تخزين مؤقت للمتصفح",
       "firstPage": "aws--s3-static-site-exercise"
     },
     {
@@ -746,7 +746,7 @@
     },
     {
       "en": "budgets",
-      "ar": "الموازنات",
+      "ar": "موازنات",
       "firstPage": "enterprise-ui--performance-budgets"
     },
     {
@@ -771,18 +771,18 @@
     },
     {
       "en": "build-time integration",
-      "ar": "التكامل وقت البناء",
+      "ar": "تكامل وقت البناء",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
       "en": "built-in snippets",
-      "ar": "المقتطفات المدمجة",
+      "ar": "مقتطفات مدمجة",
       "firstPage": "visual-studio-code--snippets-libraries-and-extensions",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "bundle",
-      "ar": "الحزمة",
+      "ar": "حزمة",
       "firstPage": "enterprise-ui--performance-at-scale"
     },
     {
@@ -832,7 +832,7 @@
     },
     {
       "en": "cache control",
-      "ar": "التحكم في الذاكرة المؤقتة",
+      "ar": "تحكم في الذاكرة المؤقتة",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -862,7 +862,7 @@
     },
     {
       "en": "caching",
-      "ar": "التخزين المؤقت",
+      "ar": "تخزين مؤقت",
       "firstPage": "aws--rest-apis-vs-http-apis"
     },
     {
@@ -888,7 +888,7 @@
     },
     {
       "en": "capstone app",
-      "ar": "التطبيق الختامي",
+      "ar": "تطبيق ختامي",
       "firstPage": "aws--index"
     },
     {
@@ -899,17 +899,17 @@
     },
     {
       "en": "Cascades",
-      "ar": "الشلالات",
+      "ar": "شلالات",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "cascading delete",
-      "ar": "الحذف المتتالي",
+      "ar": "حذف متتالي",
       "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
       "en": "catalogs",
-      "ar": "الكتالوجات",
+      "ar": "كتالوجات",
       "firstPage": "enterprise-ui--dependency-management"
     },
     {
@@ -919,7 +919,7 @@
     },
     {
       "en": "causal attention",
-      "ar": "الانتباه السببي",
+      "ar": "انتباه سببي",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -929,7 +929,7 @@
     },
     {
       "en": "causal masks",
-      "ar": "الأقنعة السببية",
+      "ar": "أقنعة سببية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -944,7 +944,7 @@
     },
     {
       "en": "certificate validation",
-      "ar": "التحقّق من الشهادة",
+      "ar": "تحقّق من الشهادة",
       "firstPage": "aws--index"
     },
     {
@@ -995,7 +995,7 @@
     },
     {
       "en": "clarity",
-      "ar": "الوضوح",
+      "ar": "وضوح",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -1012,7 +1012,7 @@
     },
     {
       "en": "classification",
-      "ar": "التصنيف",
+      "ar": "تصنيف",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1022,7 +1022,7 @@
     },
     {
       "en": "classifier-free guidance",
-      "ar": "التوجيه بلا مصنّف",
+      "ar": "توجيه بلا مصنّف",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1032,24 +1032,24 @@
     },
     {
       "en": "clean, well-labelled data",
-      "ar": "البيانات النظيفة جيدة التوسيم",
+      "ar": "بيانات نظيفة جيدة التوسيم",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "cleanup",
-      "ar": "التنظيف",
+      "ar": "تنظيف",
       "firstPage": "testing--spies",
       "firstSection": "testing"
     },
     {
       "en": "clearing",
-      "ar": "المسح",
+      "ar": "مسح",
       "firstPage": "testing--clearing-restoring-and-resetting-mocks",
       "firstSection": "testing"
     },
     {
       "en": "client",
-      "ar": "العميل",
+      "ar": "عميل",
       "firstPage": "self-testing-ai-agents--api-and-ui-hybrid-tests",
       "firstSection": "self-testing-ai-agents"
     },
@@ -1086,12 +1086,12 @@
     },
     {
       "en": "CLS",
-      "ar": "الإزاحة التراكمية للتخطيط",
+      "ar": "إزاحة تراكمية للتخطيط",
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
       "en": "code",
-      "ar": "الشيفرة",
+      "ar": "شيفرة",
       "firstPage": "enterprise-ui--rspack-webpack-and-vite"
     },
     {
@@ -1133,7 +1133,7 @@
     },
     {
       "en": "columns",
-      "ar": "الأعمدة",
+      "ar": "أعمدة",
       "firstPage": "figma--layout-grids"
     },
     {
@@ -1154,7 +1154,7 @@
     },
     {
       "en": "compaction",
-      "ar": "الضغط",
+      "ar": "ضغط",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1169,7 +1169,7 @@
     },
     {
       "en": "compiler",
-      "ar": "المصرّف",
+      "ar": "مصرّف",
       "firstPage": "enterprise-ui--scaling-typescript"
     },
     {
@@ -1194,7 +1194,7 @@
     },
     {
       "en": "components",
-      "ar": "المكوّنات",
+      "ar": "مكوّنات",
       "firstPage": "enterprise-ui--streaming-and-suspense-exercise"
     },
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "en": "composition",
-      "ar": "التكوين",
+      "ar": "تكوين",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1219,22 +1219,22 @@
     },
     {
       "en": "compositor",
-      "ar": "المُركِّب",
+      "ar": "مُركِّب",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
       "en": "compound component",
-      "ar": "المكوّن المركّب",
+      "ar": "مكوّن مركّب",
       "firstPage": "react-typescript--compound-components-and-slots-typing"
     },
     {
       "en": "compound components",
-      "ar": "المكوّنات المركّبة",
+      "ar": "مكوّنات مركّبة",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
       "en": "compound tasks",
-      "ar": "المهام المركّبة",
+      "ar": "مهام مركّبة",
       "firstPage": "visual-studio-code--compound-tasks-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -1260,7 +1260,7 @@
     },
     {
       "en": "concurrent Mode",
-      "ar": "الوضع المتزامن",
+      "ar": "وضع متزامن",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -1280,12 +1280,12 @@
     },
     {
       "en": "conditional",
-      "ar": "المشروطة",
+      "ar": "مشروطة",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "conditional types",
-      "ar": "الأنواع الشرطية",
+      "ar": "أنواع شرطية",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
@@ -1307,12 +1307,12 @@
     },
     {
       "en": "connection preconnect",
-      "ar": "الاتصال المسبق",
+      "ar": "اتصال مسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
       "en": "consistency",
-      "ar": "الاتساق",
+      "ar": "اتساق",
       "firstPage": "testing--testing-with-mock-service-worker",
       "firstSection": "testing"
     },
@@ -1323,12 +1323,12 @@
     },
     {
       "en": "console access",
-      "ar": "الوصول إلى لوحة التحكم",
+      "ar": "وصول إلى لوحة التحكم",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "constraints",
-      "ar": "القيود",
+      "ar": "قيود",
       "firstPage": "figma--constraints"
     },
     {
@@ -1381,7 +1381,7 @@
     },
     {
       "en": "context",
-      "ar": "السياق",
+      "ar": "سياق",
       "firstPage": "full-stack-typescript--trpc-on-the-server"
     },
     {
@@ -1396,12 +1396,12 @@
     },
     {
       "en": "context-free embeddings",
-      "ar": "التضمينات الخالية من السياق",
+      "ar": "تضمينات خالية من السياق",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "contextual typing",
-      "ar": "الكتابة السياقية",
+      "ar": "كتابة سياقية",
       "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
@@ -1411,12 +1411,12 @@
     },
     {
       "en": "contracts",
-      "ar": "العقود",
+      "ar": "عقود",
       "firstPage": "enterprise-ui--testing-strategies-exercise"
     },
     {
       "en": "control",
-      "ar": "التحكم",
+      "ar": "تحكم",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
     },
@@ -1437,12 +1437,12 @@
     },
     {
       "en": "controlled input",
-      "ar": "المكوّن المُتحكَّم به",
+      "ar": "مكوّن مُتحكَّم به",
       "firstPage": "react-typescript--forms-events-and-number-inputs"
     },
     {
       "en": "controlling boundaries",
-      "ar": "التحكّم في الحدود",
+      "ar": "تحكّم في الحدود",
       "firstPage": "react-performance--index"
     },
     {
@@ -1503,12 +1503,12 @@
     },
     {
       "en": "cross-attention",
-      "ar": "الانتباه المتقاطع",
+      "ar": "انتباه متقاطع",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "CSS Anchor Positioning",
-      "ar": "التموضع بالمرساة",
+      "ar": "تموضع بالمرساة",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -1537,7 +1537,7 @@
     },
     {
       "en": "current state",
-      "ar": "الحالة الحالية",
+      "ar": "حالة حالية",
       "firstPage": "react-performance--index"
     },
     {
@@ -1582,7 +1582,7 @@
     },
     {
       "en": "custom properties",
-      "ar": "الخصائص المخصّصة",
+      "ar": "خصائص مخصّصة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -1600,7 +1600,7 @@
     },
     {
       "en": "customer managed policies",
-      "ar": "السياسات المُدارة من العميل",
+      "ar": "سياسات مُدارة من العميل",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -1610,7 +1610,7 @@
     },
     {
       "en": "dark mode",
-      "ar": "الوضع الداكن",
+      "ar": "وضع داكن",
       "firstPage": "figma--variables"
     },
     {
@@ -1651,7 +1651,7 @@
     },
     {
       "en": "debounced validation",
-      "ar": "التحقّق المؤجَّل",
+      "ar": "تحقّق مؤجَّل",
       "firstPage": "react-typescript--forms-actions-and-useactionstate"
     },
     {
@@ -1673,7 +1673,7 @@
     },
     {
       "en": "decisions",
-      "ar": "القرارات",
+      "ar": "قرارات",
       "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
     },
     {
@@ -1688,7 +1688,7 @@
     },
     {
       "en": "decoder-only",
-      "ar": "المفكّك فقط",
+      "ar": "مفكّك فقط",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -1713,17 +1713,17 @@
     },
     {
       "en": "decorator metadata",
-      "ar": "المزيّنات الوصفية",
+      "ar": "مزيّنات وصفية",
       "firstPage": "full-stack-typescript--class-validator-class-transformer-express"
     },
     {
       "en": "deep comparison",
-      "ar": "المقارنة العميقة",
+      "ar": "مقارنة عميقة",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
     },
     {
       "en": "deep equality",
-      "ar": "التساوي العميق",
+      "ar": "تساوي عميق",
       "firstPage": "react-performance--identity-stability-props"
     },
     {
@@ -1733,7 +1733,7 @@
     },
     {
       "en": "deferred values",
-      "ar": "القيم المؤجَّلة",
+      "ar": "قيم مؤجَّلة",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -1784,7 +1784,7 @@
     },
     {
       "en": "dependency-driven closures",
-      "ar": "الإغلاقات المدفوعة بالاعتمادات",
+      "ar": "إغلاقات مدفوعة بالاعتمادات",
       "firstPage": "react-performance--index"
     },
     {
@@ -1799,7 +1799,7 @@
     },
     {
       "en": "deployment",
-      "ar": "النشر",
+      "ar": "نشر",
       "firstPage": "enterprise-ui--deployment-and-release-patterns"
     },
     {
@@ -1836,7 +1836,7 @@
     },
     {
       "en": "details",
-      "ar": "التفاصيل",
+      "ar": "تفاصيل",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1874,13 +1874,13 @@
     },
     {
       "en": "dialog",
-      "ar": "النافذة الحوارية",
+      "ar": "نافذة حوارية",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "diffing",
-      "ar": "المقارنة",
+      "ar": "مقارنة",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -1890,7 +1890,7 @@
     },
     {
       "en": "diffs",
-      "ar": "الفروق",
+      "ar": "فروق",
       "firstPage": "self-testing-ai-agents--visual-regression-as-a-feedback-loop",
       "firstSection": "self-testing-ai-agents"
     },
@@ -1911,18 +1911,18 @@
     },
     {
       "en": "discrete properties",
-      "ar": "الخصائص المتقطّعة",
+      "ar": "خصائص متقطّعة",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "discriminated union",
-      "ar": "الاتحاد المميّز",
+      "ar": "اتحاد مميّز",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
       "en": "discriminated unions",
-      "ar": "الاتحادات المتمايزة",
+      "ar": "اتحادات متمايزة",
       "firstPage": "react-performance--useactionstate-performance"
     },
     {
@@ -1977,7 +1977,7 @@
     },
     {
       "en": "Domain adaptation",
-      "ar": "التكيّف مع المجال",
+      "ar": "تكيّف مع المجال",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1997,7 +1997,7 @@
     },
     {
       "en": "double loading",
-      "ar": "التحميل المزدوج",
+      "ar": "تحميل مزدوج",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
@@ -2017,13 +2017,13 @@
     },
     {
       "en": "dynamic properties",
-      "ar": "الخصائص الديناميكية",
+      "ar": "خصائص ديناميكية",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
     {
       "en": "early stopping",
-      "ar": "الإيقاف المبكر",
+      "ar": "إيقاف مبكر",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2033,18 +2033,18 @@
     },
     {
       "en": "edge caching",
-      "ar": "التخزين المؤقت على الحافة",
+      "ar": "تخزين مؤقت على الحافة",
       "firstPage": "aws--s3-static-site-solution"
     },
     {
       "en": "edge case",
-      "ar": "الحالة الحدّية",
+      "ar": "حالة حدّية",
       "firstPage": "testing--strategies-for-testing-conditional-logic",
       "firstSection": "testing"
     },
     {
       "en": "edge cases",
-      "ar": "الحالات الحدّية",
+      "ar": "حالات حدّية",
       "firstPage": "testing--the-basics",
       "firstSection": "testing"
     },
@@ -2070,7 +2070,7 @@
     },
     {
       "en": "editing",
-      "ar": "التحرير",
+      "ar": "تحرير",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -2085,7 +2085,7 @@
     },
     {
       "en": "efficient transformers",
-      "ar": "المحوّلات الفعّالة",
+      "ar": "محوّلات فعّالة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2100,7 +2100,7 @@
     },
     {
       "en": "emit",
-      "ar": "الإخراج",
+      "ar": "إخراج",
       "firstPage": "react-typescript--tsconfig-deep-dive-react"
     },
     {
@@ -2121,7 +2121,7 @@
     },
     {
       "en": "encoding",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -2187,12 +2187,12 @@
     },
     {
       "en": "environments",
-      "ar": "البيئات",
+      "ar": "بيئات",
       "firstPage": "enterprise-ui--deployment-and-release-patterns"
     },
     {
       "en": "epochs",
-      "ar": "الحقب",
+      "ar": "حقب",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2207,7 +2207,7 @@
     },
     {
       "en": "error",
-      "ar": "الخطأ",
+      "ar": "خطأ",
       "firstPage": "enterprise-ui--observability"
     },
     {
@@ -2227,7 +2227,7 @@
     },
     {
       "en": "errors",
-      "ar": "الأخطاء",
+      "ar": "أخطاء",
       "firstPage": "enterprise-ui--framework-migration-patterns"
     },
     {
@@ -2237,7 +2237,7 @@
     },
     {
       "en": "escaping",
-      "ar": "التهريب",
+      "ar": "تهريب",
       "firstPage": "react-typescript--security-and-escaping-types"
     },
     {
@@ -2317,7 +2317,7 @@
     },
     {
       "en": "exhaustiveness",
-      "ar": "الشمول",
+      "ar": "شمول",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
@@ -2338,7 +2338,7 @@
     },
     {
       "en": "expensive computations",
-      "ar": "الحسابات المكلفة",
+      "ar": "حسابات مكلفة",
       "firstPage": "react-performance--index"
     },
     {
@@ -2348,12 +2348,12 @@
     },
     {
       "en": "explicit deny",
-      "ar": "المنع الصريح",
+      "ar": "منع صريح",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "extensions",
-      "ar": "الإضافات",
+      "ar": "إضافات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -2364,7 +2364,7 @@
     },
     {
       "en": "extractive answering",
-      "ar": "الإجابة الاستخراجية",
+      "ar": "إجابة استخراجية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2402,17 +2402,17 @@
     },
     {
       "en": "fast refresh",
-      "ar": "التحديث السريع",
+      "ar": "تحديث سريع",
       "firstPage": "react-typescript--vite-react-typescript-optimization"
     },
     {
       "en": "fast tokenizers",
-      "ar": "المُرمِّزات السريعة",
+      "ar": "مُرمِّزات سريعة",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "federation",
-      "ar": "الاتحاد",
+      "ar": "اتحاد",
       "firstPage": "enterprise-ui--runtime-composition-exercise"
     },
     {
@@ -2437,12 +2437,12 @@
     },
     {
       "en": "Files at scale",
-      "ar": "الملفات على نطاق واسع",
+      "ar": "ملفات على نطاق واسع",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "filter",
-      "ar": "الفلتر",
+      "ar": "فلتر",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
@@ -2453,13 +2453,13 @@
     },
     {
       "en": "filters",
-      "ar": "الفلاتر",
+      "ar": "فلاتر",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "fine-tuning",
-      "ar": "الضبط الدقيق",
+      "ar": "ضبط دقيق",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2474,25 +2474,25 @@
     },
     {
       "en": "fixture",
-      "ar": "التجهيزة",
+      "ar": "تجهيزة",
       "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "fixtures",
-      "ar": "التجهيزات",
+      "ar": "تجهيزات",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "flakiness",
-      "ar": "التقلّب",
+      "ar": "تقلّب",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "flaky tests",
-      "ar": "الاختبارات المتذبذبة",
+      "ar": "اختبارات متذبذبة",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -2503,13 +2503,13 @@
     },
     {
       "en": "flow",
-      "ar": "التدفّق",
+      "ar": "تدفّق",
       "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "flushSync",
-      "ar": "التحديث الفوري المتزامن",
+      "ar": "تحديث فوري متزامن",
       "firstPage": "react-performance--flushsync-in-react-dom"
     },
     {
@@ -2542,7 +2542,7 @@
     },
     {
       "en": "forward process",
-      "ar": "العملية الأمامية",
+      "ar": "عملية أمامية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2557,7 +2557,7 @@
     },
     {
       "en": "frame",
-      "ar": "الإطار",
+      "ar": "إطار",
       "firstPage": "figma--layers"
     },
     {
@@ -2583,17 +2583,17 @@
     },
     {
       "en": "Free Tier",
-      "ar": "الطبقة المجانية",
+      "ar": "طبقة مجانية",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
       "en": "frozen weights",
-      "ar": "الأوزان المجمّدة",
+      "ar": "أوزان مجمّدة",
       "firstPage": "python-ai--dreambooth"
     },
     {
       "en": "full fine-tuning",
-      "ar": "الضبط الدقيق الكامل",
+      "ar": "ضبط دقيق كامل",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2609,12 +2609,12 @@
     },
     {
       "en": "function overload",
-      "ar": "الحمل الزائد للدالة",
+      "ar": "حمل زائد للدالة",
       "firstPage": "react-typescript--function-overloads-in-react"
     },
     {
       "en": "future-proofing",
-      "ar": "الاستعداد للمستقبل",
+      "ar": "استعداد للمستقبل",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
@@ -2626,13 +2626,13 @@
     },
     {
       "en": "gap",
-      "ar": "الفجوة",
+      "ar": "فجوة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "gaps",
-      "ar": "الفجوات",
+      "ar": "فجوات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -2643,38 +2643,38 @@
     },
     {
       "en": "gate",
-      "ar": "البوابة",
+      "ar": "بوابة",
       "firstPage": "self-testing-ai-agents--accessibility-as-a-quality-gate",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "gateway",
-      "ar": "البوابة",
+      "ar": "بوابة",
       "firstPage": "openclaw--connecting-securely-with-tailscale"
     },
     {
       "en": "gateways",
-      "ar": "البوابات",
+      "ar": "بوابات",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "generated",
-      "ar": "المولَّدة",
+      "ar": "مولَّدة",
       "firstPage": "full-stack-typescript--open-api-swagger-express"
     },
     {
       "en": "generation",
-      "ar": "التوليد",
+      "ar": "توليد",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "generative answering",
-      "ar": "الإجابة التوليدية",
+      "ar": "إجابة توليدية",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "generator",
-      "ar": "المولّد",
+      "ar": "مولّد",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2684,7 +2684,7 @@
     },
     {
       "en": "global objects",
-      "ar": "الكائنات العامة",
+      "ar": "كائنات عامة",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
@@ -2700,7 +2700,7 @@
     },
     {
       "en": "governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -2721,18 +2721,18 @@
     },
     {
       "en": "graph",
-      "ar": "الرسم البياني",
+      "ar": "رسم بياني",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "greedy search",
-      "ar": "البحث الجشع",
+      "ar": "بحث جشع",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "grid",
-      "ar": "الشبكة",
+      "ar": "شبكة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -2756,7 +2756,7 @@
     },
     {
       "en": "grids",
-      "ar": "الشبكات",
+      "ar": "شبكات",
       "firstPage": "figma--layout-grids"
     },
     {
@@ -2766,7 +2766,7 @@
     },
     {
       "en": "groups",
-      "ar": "المجموعات",
+      "ar": "مجموعات",
       "firstPage": "figma--layers"
     },
     {
@@ -2792,28 +2792,28 @@
     },
     {
       "en": "hallucination",
-      "ar": "الهلوسة",
+      "ar": "هلوسة",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "handle",
-      "ar": "المقبض",
+      "ar": "مقبض",
       "firstPage": "self-testing-ai-agents--mocking-browser-apis",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "handler",
-      "ar": "المعالج",
+      "ar": "معالج",
       "firstPage": "aws--dynamodb-lambda-solution"
     },
     {
       "en": "handling special characters",
-      "ar": "التعامل مع الأحرف الخاصة",
+      "ar": "تعامل مع الأحرف الخاصة",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "happy path",
-      "ar": "المسار السعيد",
+      "ar": "مسار سعيد",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -2831,7 +2831,7 @@
     },
     {
       "en": "hardware acceleration",
-      "ar": "التسريع بالعتاد",
+      "ar": "تسريع بالعتاد",
       "firstPage": "react-performance--animation-performance"
     },
     {
@@ -2841,7 +2841,7 @@
     },
     {
       "en": "header",
-      "ar": "الترويسة",
+      "ar": "ترويسة",
       "firstPage": "self-testing-ai-agents--route-based-network-interception",
       "firstSection": "self-testing-ai-agents"
     },
@@ -2852,12 +2852,12 @@
     },
     {
       "en": "headless flags",
-      "ar": "الأعلام بلا واجهة",
+      "ar": "أعلام بلا واجهة",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
       "en": "healer",
-      "ar": "المعالِج",
+      "ar": "معالِج",
       "firstPage": "self-testing-ai-agents--playwright-test-agents",
       "firstSection": "self-testing-ai-agents"
     },
@@ -2868,18 +2868,18 @@
     },
     {
       "en": "Heartbeat",
-      "ar": "النبضة الدورية",
+      "ar": "نبضة دورية",
       "firstPage": "openclaw--automation-ideas"
     },
     {
       "en": "helpers",
-      "ar": "الأدوات المساعدة",
+      "ar": "أدوات مساعدة",
       "firstPage": "self-testing-ai-agents--refactor-shelf-fixtures-solution",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "hidden state",
-      "ar": "الحالة المخفية",
+      "ar": "حالة مخفية",
       "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
@@ -2891,7 +2891,7 @@
     },
     {
       "en": "hierarchy",
-      "ar": "التسلسل الهرمي",
+      "ar": "تسلسل هرمي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -2902,7 +2902,7 @@
     },
     {
       "en": "high temperature",
-      "ar": "الحرارة المرتفعة، 1.5",
+      "ar": "حرارة مرتفعة، 1.5",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2922,7 +2922,7 @@
     },
     {
       "en": "HMR",
-      "ar": "الاستبدال الساخن للوحدات",
+      "ar": "استبدال ساخن للوحدات",
       "firstPage": "react-typescript--vite-react-typescript-optimization"
     },
     {
@@ -2937,12 +2937,12 @@
     },
     {
       "en": "hooks",
-      "ar": "الخُطّافات",
+      "ar": "خُطّافات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
       "en": "host",
-      "ar": "المضيف",
+      "ar": "مضيف",
       "firstPage": "enterprise-ui--runtime-composition-exercise"
     },
     {
@@ -2952,7 +2952,7 @@
     },
     {
       "en": "hot module replacement",
-      "ar": "الاستبدال الحار",
+      "ar": "استبدال حار",
       "firstPage": "enterprise-ui--rspack-webpack-and-vite"
     },
     {
@@ -2974,7 +2974,7 @@
     },
     {
       "en": "hydration",
-      "ar": "الترطيب",
+      "ar": "ترطيب",
       "firstPage": "enterprise-ui--island-architecture"
     },
     {
@@ -3024,7 +3024,7 @@
     },
     {
       "en": "ID",
-      "ar": "المعرّف",
+      "ar": "معرّف",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -3050,12 +3050,12 @@
     },
     {
       "en": "identity-based policies",
-      "ar": "السياسات القائمة على الهوية",
+      "ar": "سياسات قائمة على الهوية",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "iframe",
-      "ar": "الإطار المدمج",
+      "ar": "إطار مدمج",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
@@ -3065,22 +3065,22 @@
     },
     {
       "en": "image-to-image",
-      "ar": "التوليد من صورة إلى صورة",
+      "ar": "توليد من صورة إلى صورة",
       "firstPage": "python-ai--image-to-image"
     },
     {
       "en": "immutable assets",
-      "ar": "الأصول غير القابلة للتغيير",
+      "ar": "أصول غير قابلة للتغيير",
       "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
       "en": "imperative DOM",
-      "ar": "الـ DOM الأمْرِيّة",
+      "ar": "DOM الأمْرِيّة",
       "firstPage": "react-typescript--flushsync-and-imperative-dom"
     },
     {
       "en": "imperative handle",
-      "ar": "المقبض الإجرائي",
+      "ar": "مقبض إجرائي",
       "firstPage": "react-typescript--useref-and-imperative-handles"
     },
     {
@@ -3102,7 +3102,7 @@
     },
     {
       "en": "impure components",
-      "ar": "المكوّنات غير النقية",
+      "ar": "مكوّنات غير نقية",
       "firstPage": "react-performance--index"
     },
     {
@@ -3112,7 +3112,7 @@
     },
     {
       "en": "in-source testing",
-      "ar": "الاختبار داخل المصدر",
+      "ar": "اختبار داخل المصدر",
       "firstPage": "testing--in-source-testing",
       "firstSection": "testing"
     },
@@ -3143,7 +3143,7 @@
     },
     {
       "en": "inference",
-      "ar": "الاستدلال",
+      "ar": "استدلال",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
@@ -3159,24 +3159,24 @@
     },
     {
       "en": "initial value",
-      "ar": "القيمة الأولية",
+      "ar": "قيمة أولية",
       "firstPage": "tailwind--at-property",
       "firstSection": "tailwind"
     },
     {
       "en": "Inspector",
-      "ar": "المفتّش",
+      "ar": "مفتّش",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "instance",
-      "ar": "النسخة",
+      "ar": "نسخة",
       "firstPage": "python-ai--dreambooth"
     },
     {
       "en": "instances",
-      "ar": "النُّسخ",
+      "ar": "نُّسخ",
       "firstPage": "figma--components"
     },
     {
@@ -3186,7 +3186,7 @@
     },
     {
       "en": "instruction fine-tuning",
-      "ar": "الضبط الدقيق بالتعليمات",
+      "ar": "ضبط دقيق بالتعليمات",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -3212,7 +3212,7 @@
     },
     {
       "en": "interactions",
-      "ar": "التفاعلات",
+      "ar": "تفاعلات",
       "firstPage": "figma--creating-a-button-component"
     },
     {
@@ -3222,7 +3222,7 @@
     },
     {
       "en": "interruptible rendering",
-      "ar": "التصيير القابل للمقاطعة",
+      "ar": "تصيير قابل للمقاطعة",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -3242,12 +3242,12 @@
     },
     {
       "en": "islands",
-      "ar": "الجزر",
+      "ar": "جزر",
       "firstPage": "enterprise-ui--island-architecture"
     },
     {
       "en": "isolation",
-      "ar": "العزل",
+      "ar": "عزل",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
     },
@@ -3279,7 +3279,7 @@
     },
     {
       "en": "jobs",
-      "ar": "المهام",
+      "ar": "مهام",
       "firstPage": "enterprise-ui--github-actions"
     },
     {
@@ -3330,7 +3330,7 @@
     },
     {
       "en": "keys",
-      "ar": "المفاتيح",
+      "ar": "مفاتيح",
       "firstPage": "react-performance--index"
     },
     {
@@ -3340,7 +3340,7 @@
     },
     {
       "en": "label",
-      "ar": "التسمية",
+      "ar": "تسمية",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -3371,7 +3371,7 @@
     },
     {
       "en": "lanes",
-      "ar": "المسارات",
+      "ar": "مسارات",
       "firstPage": "react-performance--index"
     },
     {
@@ -3386,7 +3386,7 @@
     },
     {
       "en": "latent",
-      "ar": "التمثيل الكامن",
+      "ar": "تمثيل كامن",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -3406,7 +3406,7 @@
     },
     {
       "en": "latents",
-      "ar": "الكوامن",
+      "ar": "كوامن",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -3416,7 +3416,7 @@
     },
     {
       "en": "layers",
-      "ar": "الطبقات",
+      "ar": "طبقات",
       "firstPage": "figma--getting-started"
     },
     {
@@ -3451,7 +3451,7 @@
     },
     {
       "en": "lazy loading",
-      "ar": "التحميل الكسول",
+      "ar": "تحميل كسول",
       "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
@@ -3461,7 +3461,7 @@
     },
     {
       "en": "learned embeddings",
-      "ar": "التضمينات المتعلَّمة",
+      "ar": "تضمينات متعلَّمة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -3492,7 +3492,7 @@
     },
     {
       "en": "libraries",
-      "ar": "المكتبات",
+      "ar": "مكتبات",
       "firstPage": "figma--publishing-figma-libraries"
     },
     {
@@ -3527,7 +3527,7 @@
     },
     {
       "en": "lighting",
-      "ar": "الإضاءة",
+      "ar": "إضاءة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -3537,7 +3537,7 @@
     },
     {
       "en": "Limits",
-      "ar": "الحدود",
+      "ar": "حدود",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -3570,7 +3570,7 @@
     },
     {
       "en": "linting",
-      "ar": "الفحص الساكن",
+      "ar": "فحص ساكن",
       "firstPage": "react-typescript--setting-up-linting-and-formatting"
     },
     {
@@ -3580,7 +3580,7 @@
     },
     {
       "en": "local storage",
-      "ar": "التخزين المحلي",
+      "ar": "تخزين محلي",
       "firstPage": "react-performance--derived-vs-stored-state"
     },
     {
@@ -3607,22 +3607,22 @@
     },
     {
       "en": "logits processors وwarpers",
-      "ar": "المعالجات والمحوّلات",
+      "ar": "معالجات ومحوّلات",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "logs",
-      "ar": "السجلات",
+      "ar": "سجلات",
       "firstPage": "enterprise-ui--observability"
     },
     {
       "en": "long tasks",
-      "ar": "المهام الطويلة",
+      "ar": "مهام طويلة",
       "firstPage": "react-performance--index"
     },
     {
       "en": "loss",
-      "ar": "الفقد",
+      "ar": "فقد",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -3632,7 +3632,7 @@
     },
     {
       "en": "low temperature",
-      "ar": "الحرارة المنخفضة، 0.2",
+      "ar": "حرارة منخفضة، 0.2",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -3652,12 +3652,12 @@
     },
     {
       "en": "main thread",
-      "ar": "الخيط الرئيسي",
+      "ar": "خيط رئيسي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
       "en": "maintainability",
-      "ar": "القابلية للصيانة",
+      "ar": "قابلية للصيانة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -3678,7 +3678,7 @@
     },
     {
       "en": "mapped types",
-      "ar": "الأنواع المُسقطة",
+      "ar": "أنواع مُسقطة",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
@@ -3693,7 +3693,7 @@
     },
     {
       "en": "markup",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -3704,7 +3704,7 @@
     },
     {
       "en": "masked multi-head self-attention",
-      "ar": "الانتباه الذاتي متعدد الرؤوس المقنّع",
+      "ar": "انتباه ذاتي متعدد الرؤوس المقنّع",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -3714,12 +3714,12 @@
     },
     {
       "en": "masks",
-      "ar": "الأقنعة",
+      "ar": "أقنعة",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
       "en": "matchers",
-      "ar": "المُطابِقات",
+      "ar": "مُطابِقات",
       "firstPage": "testing--testing-library-matchers",
       "firstSection": "testing"
     },
@@ -3730,7 +3730,7 @@
     },
     {
       "en": "max length",
-      "ar": "الطول الأقصى",
+      "ar": "طول أقصى",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -3772,7 +3772,7 @@
     },
     {
       "en": "memoization",
-      "ar": "الحفظ في الذاكرة",
+      "ar": "حفظ في الذاكرة",
       "firstPage": "react-performance--index"
     },
     {
@@ -3802,7 +3802,7 @@
     },
     {
       "en": "memory",
-      "ar": "الذاكرة",
+      "ar": "ذاكرة",
       "firstPage": "react-performance--avoiding-over-memoization"
     },
     {
@@ -3817,7 +3817,7 @@
     },
     {
       "en": "messages",
-      "ar": "الرسائل",
+      "ar": "رسائل",
       "firstPage": "enterprise-ui--broadcast-channel"
     },
     {
@@ -3827,13 +3827,8 @@
     },
     {
       "en": "metrics",
-      "ar": "المقاييس",
+      "ar": "مقاييس",
       "firstPage": "enterprise-ui--observability"
-    },
-    {
-      "en": "micro-frontend",
-      "ar": "الواجهة المصغّرة",
-      "firstPage": "react-performance--micro-frontend-performance"
     },
     {
       "en": "microfrontend",
@@ -3842,7 +3837,7 @@
     },
     {
       "en": "microfrontends",
-      "ar": "الواجهات المصغّرة",
+      "ar": "واجهات مصغّرة",
       "firstPage": "enterprise-ui--build-time-microfrontends"
     },
     {
@@ -3853,27 +3848,27 @@
     },
     {
       "en": "middleware",
-      "ar": "الوسيط",
+      "ar": "وسيط",
       "firstPage": "full-stack-typescript--adding-types-to-express"
     },
     {
       "en": "migration",
-      "ar": "الترحيل",
+      "ar": "ترحيل",
       "firstPage": "enterprise-ui--strangler-fig-introduction"
     },
     {
       "en": "min/max length",
-      "ar": "الحد الأدنى/الأقصى للطول",
+      "ar": "حد أدنى/أقصى للطول",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "mixed precision",
-      "ar": "الدقة المختلطة",
+      "ar": "دقة مختلطة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "mock",
-      "ar": "البديل المُحاكى",
+      "ar": "بديل مُحاكى",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -3885,7 +3880,7 @@
     },
     {
       "en": "mocking",
-      "ar": "المحاكاة",
+      "ar": "محاكاة",
       "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
       "firstSection": "self-testing-ai-agents"
     },
@@ -3897,13 +3892,13 @@
     },
     {
       "en": "mocks",
-      "ar": "البدائل المُحاكاة",
+      "ar": "بدائل مُحاكاة",
       "firstPage": "self-testing-ai-agents--mocking-browser-apis",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "mod",
-      "ar": "التعديل",
+      "ar": "تعديل",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -3924,7 +3919,7 @@
     },
     {
       "en": "modes",
-      "ar": "الأوضاع",
+      "ar": "أوضاع",
       "firstPage": "figma--variables"
     },
     {
@@ -3954,7 +3949,7 @@
     },
     {
       "en": "monitoring",
-      "ar": "المراقبة",
+      "ar": "مراقبة",
       "firstPage": "enterprise-ui--observability"
     },
     {
@@ -3979,13 +3974,13 @@
     },
     {
       "en": "multi-column layouts",
-      "ar": "التخطيطات متعددة الأعمدة",
+      "ar": "تخطيطات متعددة الأعمدة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "multi-head attention",
-      "ar": "الانتباه متعدد الرؤوس",
+      "ar": "انتباه متعدد الرؤوس",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -4001,7 +3996,7 @@
     },
     {
       "en": "mutation",
-      "ar": "الطفرة",
+      "ar": "طفرة",
       "firstPage": "react-typescript--react-query-trpc"
     },
     {
@@ -4011,7 +4006,7 @@
     },
     {
       "en": "mutations",
-      "ar": "الطفرات",
+      "ar": "طفرات",
       "firstPage": "react-performance--apollo-client-optimization"
     },
     {
@@ -4027,12 +4022,12 @@
     },
     {
       "en": "named entity recognition",
-      "ar": "التعرّف على الكيانات المسمّاة",
+      "ar": "تعرّف على الكيانات المسمّاة",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "named export",
-      "ar": "التصدير المسمّى",
+      "ar": "تصدير مسمّى",
       "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
@@ -4075,13 +4070,13 @@
     },
     {
       "en": "nested snippets",
-      "ar": "المقتطفات المتداخلة",
+      "ar": "مقتطفات متداخلة",
       "firstPage": "visual-studio-code--advanced-snippet-techniques-vscode",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "network",
-      "ar": "الشبكة",
+      "ar": "شبكة",
       "firstPage": "enterprise-ui--mock-service-worker"
     },
     {
@@ -4092,7 +4087,7 @@
     },
     {
       "en": "network-level mocking",
-      "ar": "المحاكاة على مستوى الشبكة",
+      "ar": "محاكاة على مستوى الشبكة",
       "firstPage": "testing--testing-with-mock-service-worker",
       "firstSection": "testing"
     },
@@ -4103,12 +4098,12 @@
     },
     {
       "en": "node",
-      "ar": "العقدة",
+      "ar": "عقدة",
       "firstPage": "openclaw--connecting-a-remote-node"
     },
     {
       "en": "noise",
-      "ar": "التشويش",
+      "ar": "تشويش",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -4129,7 +4124,7 @@
     },
     {
       "en": "noncurrent versions",
-      "ar": "الإصدارات غير الحالية",
+      "ar": "إصدارات غير حالية",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -4165,12 +4160,12 @@
     },
     {
       "en": "objects",
-      "ar": "الكائنات",
+      "ar": "كائنات",
       "firstPage": "aws--what-is-s3"
     },
     {
       "en": "observability",
-      "ar": "الرصدية",
+      "ar": "رصدية",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -4180,7 +4175,7 @@
     },
     {
       "en": "offsets",
-      "ar": "الإزاحات",
+      "ar": "إزاحات",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -4206,22 +4201,22 @@
     },
     {
       "en": "optimistic concurrency",
-      "ar": "التزامن المتفائل",
+      "ar": "تزامن متفائل",
       "firstPage": "aws--dynamodb-reading-and-writing-data"
     },
     {
       "en": "optimistic state",
-      "ar": "الحالة المتفائلة",
+      "ar": "حالة متفائلة",
       "firstPage": "react-typescript--useoptimistic-typed-optimism"
     },
     {
       "en": "optimistic update",
-      "ar": "التحديث المتفائل",
+      "ar": "تحديث متفائل",
       "firstPage": "react-typescript--updating-todos-optimistic"
     },
     {
       "en": "optimistic updates",
-      "ar": "التحديثات المتفائلة",
+      "ar": "تحديثات متفائلة",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -4241,7 +4236,7 @@
     },
     {
       "en": "orchestration",
-      "ar": "التنسيق",
+      "ar": "تنسيق",
       "firstPage": "openclaw--subagents-and-orchestration"
     },
     {
@@ -4251,12 +4246,12 @@
     },
     {
       "en": "origin access control",
-      "ar": "التحكم في الوصول إلى الأصل",
+      "ar": "تحكم في الوصول إلى الأصل",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
       "en": "Origin Access Control",
-      "ar": "التحكم في الوصول إلى الأصل",
+      "ar": "تحكم في الوصول إلى الأصل",
       "firstPage": "aws--creating-and-configuring-a-bucket"
     },
     {
@@ -4271,22 +4266,22 @@
     },
     {
       "en": "overfitting",
-      "ar": "الإفراط في التخصيص",
+      "ar": "إفراط في التخصيص",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "overlays",
-      "ar": "التراكبات",
+      "ar": "تراكبات",
       "firstPage": "figma--prototyping"
     },
     {
       "en": "overloads",
-      "ar": "التحميلات الزائدة",
+      "ar": "تحميلات زائدة",
       "firstPage": "react-typescript--prop-combinations-and-unions"
     },
     {
       "en": "oversaturation",
-      "ar": "الإفراط في التشبّع",
+      "ar": "إفراط في التشبّع",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -4296,12 +4291,12 @@
     },
     {
       "en": "ownership",
-      "ar": "الملكية",
+      "ar": "ملكية",
       "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
     },
     {
       "en": "package",
-      "ar": "الحزمة",
+      "ar": "حزمة",
       "firstPage": "enterprise-ui--rsbuild-configuration"
     },
     {
@@ -4311,7 +4306,7 @@
     },
     {
       "en": "padding",
-      "ar": "الحشو",
+      "ar": "حشو",
       "firstPage": "figma--auto-layout"
     },
     {
@@ -4327,7 +4322,7 @@
     },
     {
       "en": "pagination",
-      "ar": "الترقيم الصفحي",
+      "ar": "ترقيم صفحي",
       "firstPage": "react-typescript--fetching-data-usestate"
     },
     {
@@ -4343,7 +4338,7 @@
     },
     {
       "en": "parameters",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -4393,7 +4388,7 @@
     },
     {
       "en": "pending updates",
-      "ar": "التحديثات المعلّقة",
+      "ar": "تحديثات معلّقة",
       "firstPage": "react-performance--index"
     },
     {
@@ -4403,7 +4398,7 @@
     },
     {
       "en": "performance",
-      "ar": "الأداء",
+      "ar": "أداء",
       "firstPage": "enterprise-ui--performance-at-scale"
     },
     {
@@ -4429,12 +4424,12 @@
     },
     {
       "en": "permissions",
-      "ar": "الأذونات",
+      "ar": "أذونات",
       "firstPage": "openclaw--security-and-approvals"
     },
     {
       "en": "perplexity",
-      "ar": "الحيرة",
+      "ar": "حيرة",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -4459,7 +4454,7 @@
     },
     {
       "en": "planner",
-      "ar": "المخطِّط",
+      "ar": "مخطِّط",
       "firstPage": "self-testing-ai-agents--playwright-test-agents",
       "firstSection": "self-testing-ai-agents"
     },
@@ -4475,7 +4470,7 @@
     },
     {
       "en": "plugins",
-      "ar": "الإضافات",
+      "ar": "إضافات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -4500,7 +4495,7 @@
     },
     {
       "en": "polymorphic component",
-      "ar": "المكوّن متعدد الأشكال",
+      "ar": "مكوّن متعدد الأشكال",
       "firstPage": "react-typescript--polymorphic-components-and-as-prop"
     },
     {
@@ -4510,19 +4505,19 @@
     },
     {
       "en": "port",
-      "ar": "المنفذ",
+      "ar": "منفذ",
       "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "ports",
-      "ar": "المنافذ",
+      "ar": "منافذ",
       "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "position",
-      "ar": "الموضع",
+      "ar": "موضع",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
@@ -4532,7 +4527,7 @@
     },
     {
       "en": "positional heads",
-      "ar": "الرؤوس الموضعية",
+      "ar": "رؤوس موضعية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -4562,17 +4557,17 @@
     },
     {
       "en": "precision",
-      "ar": "الإحكام",
+      "ar": "إحكام",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "prefetching",
-      "ar": "الجلب المسبق",
+      "ar": "جلب مسبق",
       "firstPage": "react-typescript--react-query-trpc"
     },
     {
       "en": "prefix",
-      "ar": "البادئة",
+      "ar": "بادئة",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -4582,22 +4577,22 @@
     },
     {
       "en": "preinit",
-      "ar": "التهيئة المسبقة",
+      "ar": "تهيئة مسبقة",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
       "en": "preload",
-      "ar": "التحميل المسبق",
+      "ar": "تحميل مسبق",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
       "en": "prerendering",
-      "ar": "التصيير المسبق",
+      "ar": "تصيير مسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
       "en": "preserving referential equality",
-      "ar": "الحفاظ على المساواة المرجعية",
+      "ar": "حفاظ على المساواة المرجعية",
       "firstPage": "react-performance--index"
     },
     {
@@ -4619,7 +4614,7 @@
     },
     {
       "en": "principal",
-      "ar": "المبدأ",
+      "ar": "مبدأ",
       "firstPage": "aws--iam-policy-solution"
     },
     {
@@ -4629,12 +4624,12 @@
     },
     {
       "en": "prior preservation",
-      "ar": "الحفاظ على المقدّمات",
+      "ar": "حفاظ على المقدّمات",
       "firstPage": "python-ai--dreambooth"
     },
     {
       "en": "priority",
-      "ar": "الأولوية",
+      "ar": "أولوية",
       "firstPage": "react-performance--index"
     },
     {
@@ -4659,12 +4654,12 @@
     },
     {
       "en": "probability distribution",
-      "ar": "التوزيع الاحتمالي",
+      "ar": "توزيع احتمالي",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "probe",
-      "ar": "المسبار",
+      "ar": "مسبار",
       "firstPage": "self-testing-ai-agents--runtime-probes-in-the-development-loop",
       "firstSection": "self-testing-ai-agents"
     },
@@ -4703,12 +4698,12 @@
     },
     {
       "en": "progressive loading",
-      "ar": "التحميل التدريجي",
+      "ar": "تحميل تدريجي",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
       "en": "project",
-      "ar": "المشروع",
+      "ar": "مشروع",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
@@ -4730,13 +4725,13 @@
     },
     {
       "en": "promises",
-      "ar": "الوعود",
+      "ar": "وعود",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
     {
       "en": "prompt",
-      "ar": "التوجيه",
+      "ar": "توجيه",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
@@ -4751,7 +4746,7 @@
     },
     {
       "en": "prompts",
-      "ar": "الأوامر",
+      "ar": "أوامر",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -4766,17 +4761,17 @@
     },
     {
       "en": "properties",
-      "ar": "الخصائص",
+      "ar": "خصائص",
       "firstPage": "figma--creating-a-callout-component"
     },
     {
       "en": "property",
-      "ar": "الخاصية",
+      "ar": "خاصية",
       "firstPage": "figma--component-properties"
     },
     {
       "en": "props",
-      "ar": "الخصائص",
+      "ar": "خصائص",
       "firstPage": "react-performance--index"
     },
     {
@@ -4838,7 +4833,7 @@
     },
     {
       "en": "quadratic blow-up",
-      "ar": "الانفجار التربيعي",
+      "ar": "انفجار تربيعي",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -4848,12 +4843,12 @@
     },
     {
       "en": "quantization",
-      "ar": "التكميم",
+      "ar": "تكميم",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "quarantine",
-      "ar": "الحجر الصحي",
+      "ar": "حجر صحي",
       "firstPage": "self-testing-ai-agents--flaky-test-triage",
       "firstSection": "self-testing-ai-agents"
     },
@@ -4905,12 +4900,12 @@
     },
     {
       "en": "random seeds",
-      "ar": "البذور العشوائية",
+      "ar": "بذور عشوائية",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "randomness",
-      "ar": "العشوائية",
+      "ar": "عشوائية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -4920,7 +4915,7 @@
     },
     {
       "en": "ranked",
-      "ar": "المرتّبة",
+      "ar": "مرتّبة",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
@@ -4999,18 +4994,18 @@
     },
     {
       "en": "real user monitoring",
-      "ar": "المراقبة الحقيقية للمستخدمين",
+      "ar": "مراقبة حقيقية للمستخدمين",
       "firstPage": "react-performance--production-performance-monitoring"
     },
     {
       "en": "realism",
-      "ar": "الواقعية",
+      "ar": "واقعية",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
     {
       "en": "recall",
-      "ar": "الاستدعاء",
+      "ar": "استدعاء",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -5047,7 +5042,7 @@
     },
     {
       "en": "recursive resolvers",
-      "ar": "المحلّلات العودية",
+      "ar": "محلّلات عودية",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
@@ -5070,7 +5065,7 @@
     },
     {
       "en": "reference",
-      "ar": "المرجع",
+      "ar": "مرجع",
       "firstPage": "testing--beyond-strict-equality",
       "firstSection": "testing"
     },
@@ -5096,7 +5091,7 @@
     },
     {
       "en": "regex",
-      "ar": "التعبير النمطي",
+      "ar": "تعبير نمطي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -5118,7 +5113,7 @@
     },
     {
       "en": "regular expressions",
-      "ar": "التعبيرات النمطية",
+      "ar": "تعبيرات نمطية",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
@@ -5165,7 +5160,7 @@
     },
     {
       "en": "rendering",
-      "ar": "التصيير",
+      "ar": "تصيير",
       "firstPage": "enterprise-ui--nanostores"
     },
     {
@@ -5191,17 +5186,17 @@
     },
     {
       "en": "repeated patterns",
-      "ar": "الأنماط المتكرّرة",
+      "ar": "أنماط متكرّرة",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "repetition",
-      "ar": "التكرار",
+      "ar": "تكرار",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "repetition penalties",
-      "ar": "العقوبات",
+      "ar": "عقوبات",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -5217,24 +5212,24 @@
     },
     {
       "en": "reporter",
-      "ar": "المُبلِّغ",
+      "ar": "مُبلِّغ",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "reporters",
-      "ar": "المُبلِّغون",
+      "ar": "مُبلِّغون",
       "firstPage": "testing--vitest-reporters",
       "firstSection": "testing"
     },
     {
       "en": "repositories",
-      "ar": "المستودعات",
+      "ar": "مستودعات",
       "firstPage": "enterprise-ui--index"
     },
     {
       "en": "repository",
-      "ar": "المستودع",
+      "ar": "مستودع",
       "firstPage": "enterprise-ui--turborepo-versus-nx"
     },
     {
@@ -5249,7 +5244,7 @@
     },
     {
       "en": "request",
-      "ar": "الطلب",
+      "ar": "طلب",
       "firstPage": "enterprise-ui--mock-service-worker"
     },
     {
@@ -5259,7 +5254,7 @@
     },
     {
       "en": "requests",
-      "ar": "الطلبات",
+      "ar": "طلبات",
       "firstPage": "enterprise-ui--backends-for-frontends"
     },
     {
@@ -5270,7 +5265,7 @@
     },
     {
       "en": "residual connections",
-      "ar": "الوصلات المتبقية",
+      "ar": "وصلات متبقية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5285,17 +5280,17 @@
     },
     {
       "en": "resource-based policies",
-      "ar": "السياسات القائمة على المورد",
+      "ar": "سياسات قائمة على المورد",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "resource-level restrictions",
-      "ar": "القيود على مستوى المورد",
+      "ar": "قيود على مستوى المورد",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
       "en": "response",
-      "ar": "الاستجابة",
+      "ar": "استجابة",
       "firstPage": "full-stack-typescript--adding-types-to-express-responses"
     },
     {
@@ -5310,7 +5305,7 @@
     },
     {
       "en": "responsive images",
-      "ar": "الصور المتجاوبة",
+      "ar": "صور متجاوبة",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
@@ -5327,7 +5322,7 @@
     },
     {
       "en": "restoring",
-      "ar": "الاستعادة",
+      "ar": "استعادة",
       "firstPage": "testing--clearing-restoring-and-resetting-mocks",
       "firstSection": "testing"
     },
@@ -5349,12 +5344,12 @@
     },
     {
       "en": "Reverse mode",
-      "ar": "الوضع العكسي",
+      "ar": "وضع عكسي",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
       "en": "reverse process",
-      "ar": "العملية العكسية",
+      "ar": "عملية عكسية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -5364,24 +5359,24 @@
     },
     {
       "en": "robustness",
-      "ar": "المتانة",
+      "ar": "متانة",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
     {
       "en": "role",
-      "ar": "الدور",
+      "ar": "دور",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "Rollout",
-      "ar": "الإطلاق التدريجي",
+      "ar": "إطلاق تدريجي",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "root user",
-      "ar": "المستخدم الجذر",
+      "ar": "مستخدم الجذر",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -5391,7 +5386,7 @@
     },
     {
       "en": "rotate",
-      "ar": "الدوران",
+      "ar": "دوران",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
@@ -5402,28 +5397,28 @@
     },
     {
       "en": "routes",
-      "ar": "المسارات",
+      "ar": "مسارات",
       "firstPage": "self-testing-ai-agents--route-based-network-interception",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "rows",
-      "ar": "الصفوف",
+      "ar": "صفوف",
       "firstPage": "figma--layout-grids"
     },
     {
       "en": "rule",
-      "ar": "القاعدة",
+      "ar": "قاعدة",
       "firstPage": "enterprise-ui--writing-eslint-rules"
     },
     {
       "en": "rules",
-      "ar": "القواعد",
+      "ar": "قواعد",
       "firstPage": "enterprise-ui--architectural-linting-exercise"
     },
     {
       "en": "runner",
-      "ar": "المشغّل",
+      "ar": "مشغّل",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
       "firstSection": "self-testing-ai-agents"
     },
@@ -5439,17 +5434,17 @@
     },
     {
       "en": "runtime composition",
-      "ar": "التركيب وقت التشغيل",
+      "ar": "تركيب وقت التشغيل",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
       "en": "runtime integration",
-      "ar": "التكامل وقت التشغيل",
+      "ar": "تكامل وقت التشغيل",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق في وقت التشغيل",
+      "ar": "تحقّق في وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
@@ -5484,7 +5479,7 @@
     },
     {
       "en": "scale",
-      "ar": "التحجيم",
+      "ar": "تحجيم",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
@@ -5505,17 +5500,17 @@
     },
     {
       "en": "schedulers",
-      "ar": "المجدولات",
+      "ar": "مجدولات",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "schema",
-      "ar": "المخطط",
+      "ar": "مخطط",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
       "en": "schemas",
-      "ar": "المخططات",
+      "ar": "مخططات",
       "firstPage": "full-stack-typescript--type-guards-vs-schema-validation"
     },
     {
@@ -5536,7 +5531,7 @@
     },
     {
       "en": "seam",
-      "ar": "الدرز",
+      "ar": "درز",
       "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
       "firstSection": "self-testing-ai-agents"
     },
@@ -5547,12 +5542,12 @@
     },
     {
       "en": "sections",
-      "ar": "الأقسام",
+      "ar": "أقسام",
       "firstPage": "figma--layers"
     },
     {
       "en": "security",
-      "ar": "الأمان",
+      "ar": "أمان",
       "firstPage": "enterprise-ui--frontend-security"
     },
     {
@@ -5568,7 +5563,7 @@
     },
     {
       "en": "seeds",
-      "ar": "البذور",
+      "ar": "بذور",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -5579,12 +5574,12 @@
     },
     {
       "en": "selective hydration",
-      "ar": "الترطيب الانتقائي",
+      "ar": "ترطيب انتقائي",
       "firstPage": "react-performance--optimizing-server-side-rendering"
     },
     {
       "en": "selector",
-      "ar": "المحدِّد",
+      "ar": "محدِّد",
       "firstPage": "react-performance--context-api-performance-pitfalls"
     },
     {
@@ -5594,12 +5589,12 @@
     },
     {
       "en": "self-attention",
-      "ar": "الانتباه الذاتي",
+      "ar": "انتباه ذاتي",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "semantic heads",
-      "ar": "الرؤوس الدلالية",
+      "ar": "رؤوس دلالية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5610,7 +5605,7 @@
     },
     {
       "en": "semantic retrieval",
-      "ar": "الاسترجاع الدلالي",
+      "ar": "استرجاع دلالي",
       "firstPage": "openclaw--demonstrating-openclaw-memory"
     },
     {
@@ -5650,7 +5645,7 @@
     },
     {
       "en": "server",
-      "ar": "الخادم",
+      "ar": "خادم",
       "firstPage": "enterprise-ui--island-architecture"
     },
     {
@@ -5670,7 +5665,7 @@
     },
     {
       "en": "server-side composition",
-      "ar": "التركيب على الخادم",
+      "ar": "تركيب على الخادم",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
@@ -5680,7 +5675,7 @@
     },
     {
       "en": "servers",
-      "ar": "الخوادم",
+      "ar": "خوادم",
       "firstPage": "react-performance--index"
     },
     {
@@ -5690,7 +5685,7 @@
     },
     {
       "en": "service principal",
-      "ar": "المبدأ الخدمي",
+      "ar": "مبدأ خدمي",
       "firstPage": "aws--origin-access-control-for-s3"
     },
     {
@@ -5700,7 +5695,7 @@
     },
     {
       "en": "session",
-      "ar": "الجلسة",
+      "ar": "جلسة",
       "firstPage": "enterprise-ui--authentication-and-authorization"
     },
     {
@@ -5711,7 +5706,7 @@
     },
     {
       "en": "sessions",
-      "ar": "الجلسات",
+      "ar": "جلسات",
       "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
       "firstSection": "self-testing-ai-agents"
     },
@@ -5728,13 +5723,13 @@
     },
     {
       "en": "setup",
-      "ar": "التهيئة",
+      "ar": "تهيئة",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
     {
       "en": "setup and teardown",
-      "ar": "التهيئة والتفكيك",
+      "ar": "تهيئة وتفكيك",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -5752,12 +5747,12 @@
     },
     {
       "en": "shadow",
-      "ar": "الظل",
+      "ar": "ظل",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "shallow comparison",
-      "ar": "المقارنة السطحية",
+      "ar": "مقارنة سطحية",
       "firstPage": "react-performance--index"
     },
     {
@@ -5767,17 +5762,17 @@
     },
     {
       "en": "shared dependencies",
-      "ar": "الاعتمادات المشتركة",
+      "ar": "اعتمادات مشتركة",
       "firstPage": "enterprise-ui--module-federation"
     },
     {
       "en": "shared elements",
-      "ar": "العناصر المشتركة",
+      "ar": "عناصر مشتركة",
       "firstPage": "react-performance--view-transitions-api"
     },
     {
       "en": "shared modules",
-      "ar": "الوحدات المشتركة",
+      "ar": "وحدات مشتركة",
       "firstPage": "enterprise-ui--module-federation"
     },
     {
@@ -5798,7 +5793,7 @@
     },
     {
       "en": "side effects",
-      "ar": "الآثار الجانبية",
+      "ar": "آثار جانبية",
       "firstPage": "react-performance--tree-shaking-optimization"
     },
     {
@@ -5818,7 +5813,7 @@
     },
     {
       "en": "single responsibility",
-      "ar": "المسؤولية الواحدة",
+      "ar": "مسؤولية واحدة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -5829,7 +5824,7 @@
     },
     {
       "en": "sinusoidal encodings",
-      "ar": "الترميزات الجيبية",
+      "ar": "ترميزات جيبية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5855,22 +5850,22 @@
     },
     {
       "en": "skills",
-      "ar": "المهارات",
+      "ar": "مهارات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
       "en": "slicing",
-      "ar": "التقطيع",
+      "ar": "تقطيع",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "sliding windows",
-      "ar": "النوافذ المنزلقة",
+      "ar": "نوافذ منزلقة",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "slot",
-      "ar": "الخانة",
+      "ar": "خانة",
       "firstPage": "react-typescript--compound-components-and-slots-typing"
     },
     {
@@ -5892,24 +5887,24 @@
     },
     {
       "en": "snippet",
-      "ar": "المقتطف",
+      "ar": "مقتطف",
       "firstPage": "visual-studio-code--snippets-regex",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "snippets",
-      "ar": "المقتطفات",
+      "ar": "مقتطفات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "soft delete",
-      "ar": "الحذف الناعم",
+      "ar": "حذف ناعم",
       "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
       "en": "source control",
-      "ar": "التحكّم في الإصدارات",
+      "ar": "تحكّم في الإصدارات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -5925,7 +5920,7 @@
     },
     {
       "en": "sparse attention",
-      "ar": "الانتباه المتناثر",
+      "ar": "انتباه متناثر",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -5936,7 +5931,7 @@
     },
     {
       "en": "special tokens",
-      "ar": "الرموز الخاصة",
+      "ar": "رموز خاصة",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -5961,7 +5956,7 @@
     },
     {
       "en": "spy",
-      "ar": "الجاسوس",
+      "ar": "جاسوس",
       "firstPage": "testing--spies",
       "firstSection": "testing"
     },
@@ -5993,12 +5988,12 @@
     },
     {
       "en": "stage",
-      "ar": "المرحلة",
+      "ar": "مرحلة",
       "firstPage": "aws--api-gateway-stages-and-custom-domains"
     },
     {
       "en": "stale closures",
-      "ar": "الإغلاقات القديمة",
+      "ar": "إغلاقات قديمة",
       "firstPage": "react-performance--usetransition-and-starttransition"
     },
     {
@@ -6008,7 +6003,7 @@
     },
     {
       "en": "standalone mode",
-      "ar": "النمط المستقل",
+      "ar": "نمط مستقل",
       "firstPage": "enterprise-ui--standalone-remotes"
     },
     {
@@ -6018,7 +6013,7 @@
     },
     {
       "en": "standing intents",
-      "ar": "النوايا القائمة",
+      "ar": "نوايا قائمة",
       "firstPage": "openclaw--choosing-an-orchestration-tool"
     },
     {
@@ -6076,7 +6071,7 @@
     },
     {
       "en": "static embeddings",
-      "ar": "التضمينات الساكنة",
+      "ar": "تضمينات ساكنة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -6102,7 +6097,7 @@
     },
     {
       "en": "step",
-      "ar": "الخطوة",
+      "ar": "خطوة",
       "firstPage": "self-testing-ai-agents--test-step-tags-annotations",
       "firstSection": "self-testing-ai-agents"
     },
@@ -6144,17 +6139,17 @@
     },
     {
       "en": "store",
-      "ar": "المخزن",
+      "ar": "مخزن",
       "firstPage": "enterprise-ui--nanostores"
     },
     {
       "en": "stores",
-      "ar": "المخازن",
+      "ar": "مخازن",
       "firstPage": "enterprise-ui--runtime-composition-exercise"
     },
     {
       "en": "streaming",
-      "ar": "التدفق",
+      "ar": "تدفق",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
@@ -6169,19 +6164,19 @@
     },
     {
       "en": "strict equality",
-      "ar": "المساواة الصارمة",
+      "ar": "مساواة صارمة",
       "firstPage": "testing--beyond-strict-equality",
       "firstSection": "testing"
     },
     {
       "en": "strict mode",
-      "ar": "الوضع الصارم",
+      "ar": "وضع صارم",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "strictness",
-      "ar": "الصرامة",
+      "ar": "صرامة",
       "firstPage": "react-typescript--strictness-options-for-react"
     },
     {
@@ -6191,24 +6186,24 @@
     },
     {
       "en": "structural typing",
-      "ar": "الأنواع البنيوية",
+      "ar": "أنواع بنيوية",
       "firstPage": "react-typescript--typescript-structural-typing"
     },
     {
       "en": "stub",
-      "ar": "البديل",
+      "ar": "بديل",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
     {
       "en": "stubs",
-      "ar": "البدائل",
+      "ar": "بدائل",
       "firstPage": "testing--testing-local-storage",
       "firstSection": "testing"
     },
     {
       "en": "style",
-      "ar": "الأسلوب",
+      "ar": "أسلوب",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -6218,7 +6213,7 @@
     },
     {
       "en": "styles",
-      "ar": "الأنماط",
+      "ar": "أنماط",
       "firstPage": "figma--styles"
     },
     {
@@ -6228,18 +6223,18 @@
     },
     {
       "en": "Subagents",
-      "ar": "الوكلاء الفرعيون",
+      "ar": "وكلاء فرعيون",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
       "en": "subgrids",
-      "ar": "الشبكات الفرعية",
+      "ar": "شبكات فرعية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
     {
       "en": "subject",
-      "ar": "الموضوع",
+      "ar": "موضوع",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -6264,12 +6259,12 @@
     },
     {
       "en": "suggestions",
-      "ar": "الاقتراحات",
+      "ar": "اقتراحات",
       "firstPage": "enterprise-ui--writing-eslint-rules"
     },
     {
       "en": "surrogate keys",
-      "ar": "المفاتيح البديلة",
+      "ar": "مفاتيح بديلة",
       "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
@@ -6289,7 +6284,7 @@
     },
     {
       "en": "syntactic heads",
-      "ar": "الرؤوس النحوية",
+      "ar": "رؤوس نحوية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -6319,40 +6314,40 @@
     },
     {
       "en": "tags",
-      "ar": "الوسوم",
+      "ar": "وسوم",
       "firstPage": "self-testing-ai-agents--test-step-tags-annotations",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "task",
-      "ar": "المهمة",
+      "ar": "مهمة",
       "firstPage": "full-stack-typescript--adding-client-side-validation"
     },
     {
       "en": "task performance",
-      "ar": "الأداء الخاص بالمهمة",
+      "ar": "أداء خاص بالمهمة",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "tasks",
-      "ar": "المهام المخصّصة",
+      "ar": "مهام مخصّصة",
       "firstPage": "visual-studio-code--keybindings-for-snippets-vscode",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "TDD",
-      "ar": "التطوير الموجّه بالاختبارات",
+      "ar": "تطوير موجّه بالاختبارات",
       "firstPage": "testing--authentication-example",
       "firstSection": "testing"
     },
     {
       "en": "teams",
-      "ar": "الفرق",
+      "ar": "فرق",
       "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
     },
     {
       "en": "teardown",
-      "ar": "التفكيك",
+      "ar": "تفكيك",
       "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
@@ -6364,7 +6359,7 @@
     },
     {
       "en": "temperature",
-      "ar": "الحرارة",
+      "ar": "حرارة",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -6374,7 +6369,7 @@
     },
     {
       "en": "template literals",
-      "ar": "القوالب النصية",
+      "ar": "قوالب نصية",
       "firstPage": "tailwind--clsx-and-tailwind-merge",
       "firstSection": "tailwind"
     },
@@ -6385,7 +6380,7 @@
     },
     {
       "en": "terminal",
-      "ar": "الطرفية",
+      "ar": "طرفية",
       "firstPage": "self-testing-ai-agents--failure-dossiers-what-agents-actually-need-from-a-red-build",
       "firstSection": "self-testing-ai-agents"
     },
@@ -6397,7 +6392,7 @@
     },
     {
       "en": "test doubles",
-      "ar": "البدائل الاختبارية",
+      "ar": "بدائل اختبارية",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -6454,7 +6449,7 @@
     },
     {
       "en": "testing",
-      "ar": "الاختبار",
+      "ar": "اختبار",
       "firstPage": "enterprise-ui--testing-at-scale"
     },
     {
@@ -6464,7 +6459,7 @@
     },
     {
       "en": "tests",
-      "ar": "الاختبارات",
+      "ar": "اختبارات",
       "firstPage": "enterprise-ui--cicd-pipeline-exercise"
     },
     {
@@ -6490,7 +6485,7 @@
     },
     {
       "en": "text-to-image",
-      "ar": "التوليد من نص إلى صورة",
+      "ar": "توليد من نص إلى صورة",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -6500,7 +6495,7 @@
     },
     {
       "en": "The governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -6510,12 +6505,12 @@
     },
     {
       "en": "theming",
-      "ar": "السمات",
+      "ar": "سمات",
       "firstPage": "figma--variables"
     },
     {
       "en": "third-party compatibility",
-      "ar": "التوافق مع أطراف ثالثة",
+      "ar": "توافق مع أطراف ثالثة",
       "firstPage": "react-performance--index"
     },
     {
@@ -6526,12 +6521,12 @@
     },
     {
       "en": "thresholds",
-      "ar": "العتبات",
+      "ar": "عتبات",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "throttle",
-      "ar": "الخنق",
+      "ar": "خنق",
       "firstPage": "react-performance--index"
     },
     {
@@ -6546,7 +6541,7 @@
     },
     {
       "en": "tight coupling",
-      "ar": "الاقتران المحكم",
+      "ar": "اقتران محكم",
       "firstPage": "react-performance--colocation-of-state"
     },
     {
@@ -6561,7 +6556,7 @@
     },
     {
       "en": "timeline",
-      "ar": "الخط الزمني",
+      "ar": "خط زمني",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
       "firstSection": "self-testing-ai-agents"
     },
@@ -6572,7 +6567,7 @@
     },
     {
       "en": "token",
-      "ar": "الرمز",
+      "ar": "رمز",
       "firstPage": "enterprise-ui--authentication-and-authorization"
     },
     {
@@ -6592,7 +6587,7 @@
     },
     {
       "en": "tokenization",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "python-ai--pipeline-basics"
     },
     {
@@ -6612,7 +6607,7 @@
     },
     {
       "en": "top layer",
-      "ar": "الطبقة العلوية",
+      "ar": "طبقة علوية",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -6628,19 +6623,19 @@
     },
     {
       "en": "trace",
-      "ar": "الأثر",
+      "ar": "أثر",
       "firstPage": "self-testing-ai-agents--triage-three-traces-solution",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "traces",
-      "ar": "التتبّعات",
+      "ar": "تتبّعات",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "tracing",
-      "ar": "التتبّع",
+      "ar": "تتبّع",
       "firstPage": "enterprise-ui--observability"
     },
     {
@@ -6671,12 +6666,12 @@
     },
     {
       "en": "transferables",
-      "ar": "الكائنات القابلة للنقل",
+      "ar": "كائنات قابلة للنقل",
       "firstPage": "react-performance--web-workers-with-react"
     },
     {
       "en": "transform",
-      "ar": "التحويل",
+      "ar": "تحويل",
       "firstPage": "enterprise-ui--codemods-at-scale"
     },
     {
@@ -6686,7 +6681,7 @@
     },
     {
       "en": "transformations",
-      "ar": "التحويلات",
+      "ar": "تحويلات",
       "firstPage": "visual-studio-code--placeholders-and-variables-in-vscode-snippets",
       "firstSection": "visual-studio-code"
     },
@@ -6697,7 +6692,7 @@
     },
     {
       "en": "transforms",
-      "ar": "التحويلات",
+      "ar": "تحويلات",
       "firstPage": "full-stack-typescript--transforms-and-coercion-with-zod"
     },
     {
@@ -6712,12 +6707,12 @@
     },
     {
       "en": "transitions",
-      "ar": "الانتقالات",
+      "ar": "انتقالات",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
       "en": "translate",
-      "ar": "الإزاحة",
+      "ar": "إزاحة",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
@@ -6728,18 +6723,18 @@
     },
     {
       "en": "triage",
-      "ar": "الفرز",
+      "ar": "فرز",
       "firstPage": "self-testing-ai-agents--flaky-test-triage",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "truncation",
-      "ar": "البتر",
+      "ar": "بتر",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "truthiness",
-      "ar": "الصحّة",
+      "ar": "صحّة",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
@@ -6795,7 +6790,7 @@
     },
     {
       "en": "type-level programming",
-      "ar": "البرمجة على مستوى الأنواع",
+      "ar": "برمجة على مستوى الأنواع",
       "firstPage": "react-typescript--typescript-type-level-programming"
     },
     {
@@ -6806,12 +6801,12 @@
     },
     {
       "en": "types",
-      "ar": "الأنواع",
+      "ar": "أنواع",
       "firstPage": "full-stack-typescript--type-stripping"
     },
     {
       "en": "typography",
-      "ar": "الطباعة",
+      "ar": "طباعة",
       "firstPage": "tailwind--dark-mode",
       "firstSection": "tailwind"
     },
@@ -6833,22 +6828,22 @@
     },
     {
       "en": "unconditional prompt",
-      "ar": "الأمر غير المشروط",
+      "ar": "أمر غير مشروط",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "uncontrolled input",
-      "ar": "المكوّن غير المُتحكَّم به",
+      "ar": "مكوّن غير مُتحكَّم به",
       "firstPage": "react-typescript--forms-events-and-number-inputs"
     },
     {
       "en": "underfitting",
-      "ar": "القصور في التخصيص",
+      "ar": "قصور في التخصيص",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "unions",
-      "ar": "الاتحادات",
+      "ar": "اتحادات",
       "firstPage": "full-stack-typescript--advanced-types-with-zod"
     },
     {
@@ -6910,12 +6905,12 @@
     },
     {
       "en": "upscaling",
-      "ar": "التكبير",
+      "ar": "تكبير",
       "firstPage": "python-ai--image-to-image"
     },
     {
       "en": "urgent updates",
-      "ar": "التحديثات العاجلة",
+      "ar": "تحديثات عاجلة",
       "firstPage": "react-performance--index"
     },
     {
@@ -7001,12 +6996,12 @@
     },
     {
       "en": "VAE",
-      "ar": "المُرمِّز التلقائي التغايري",
+      "ar": "مُرمِّز تلقائي تغايري",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "valid dimensions",
-      "ar": "الأبعاد الصالحة",
+      "ar": "أبعاد صالحة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -7026,7 +7021,7 @@
     },
     {
       "en": "validation",
-      "ar": "التحقّق",
+      "ar": "تحقّق",
       "firstPage": "full-stack-typescript--type-guards-vs-schema-validation"
     },
     {
@@ -7046,7 +7041,7 @@
     },
     {
       "en": "values",
-      "ar": "القيم",
+      "ar": "قيم",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -7056,17 +7051,17 @@
     },
     {
       "en": "variant",
-      "ar": "المُبدّل",
+      "ar": "مُبدّل",
       "firstPage": "figma--variants"
     },
     {
       "en": "variants",
-      "ar": "المُبدّلات",
+      "ar": "مُبدّلات",
       "firstPage": "figma--creating-a-callout-component"
     },
     {
       "en": "verifying correct data flow",
-      "ar": "التحقق من تدفق البيانات الصحيح",
+      "ar": "تحقق من تدفق البيانات الصحيح",
       "firstPage": "testing--testing-function-arguments",
       "firstSection": "testing"
     },
@@ -7083,7 +7078,7 @@
     },
     {
       "en": "versioning",
-      "ar": "الإصدارات",
+      "ar": "إصدارات",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -7093,7 +7088,7 @@
     },
     {
       "en": "viewer",
-      "ar": "العارض",
+      "ar": "عارض",
       "firstPage": "self-testing-ai-agents--playwright-trace-viewer",
       "firstSection": "self-testing-ai-agents"
     },
@@ -7104,23 +7099,23 @@
     },
     {
       "en": "views",
-      "ar": "العروض",
+      "ar": "عروض",
       "firstPage": "visual-studio-code--vscode-editor-layout",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "virtual DOM",
-      "ar": "الدوم الافتراضي",
+      "ar": "دوم افتراضي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
       "en": "virtual scrolling",
-      "ar": "التمرير الافتراضي",
+      "ar": "تمرير افتراضي",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
       "en": "virtualization",
-      "ar": "المحاكاة الافتراضية",
+      "ar": "محاكاة افتراضية",
       "firstPage": "react-performance--real-time-data-performance"
     },
     {
@@ -7130,7 +7125,7 @@
     },
     {
       "en": "visual regression",
-      "ar": "الانحدار البصري",
+      "ar": "انحدار بصري",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
@@ -7140,7 +7135,7 @@
     },
     {
       "en": "visual stability",
-      "ar": "الاستقرار البصري",
+      "ar": "استقرار بصري",
       "firstPage": "react-performance--index"
     },
     {
@@ -7150,7 +7145,7 @@
     },
     {
       "en": "warpers",
-      "ar": "المحوّلات",
+      "ar": "محوّلات",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -7196,7 +7191,7 @@
     },
     {
       "en": "weights",
-      "ar": "الأوزان",
+      "ar": "أوزان",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -7212,12 +7207,12 @@
     },
     {
       "en": "when to use",
-      "ar": "التبرير",
+      "ar": "تبرير",
       "firstPage": "react-performance--index"
     },
     {
       "en": "widening",
-      "ar": "التوسيع",
+      "ar": "توسيع",
       "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
@@ -7237,7 +7232,7 @@
     },
     {
       "en": "windowing",
-      "ar": "التصيير النوافذي",
+      "ar": "تصيير نوافذي",
       "firstPage": "react-performance--windowing-and-virtualization"
     },
     {
@@ -7247,12 +7242,12 @@
     },
     {
       "en": "work in progress",
-      "ar": "العمل الجاري",
+      "ar": "عمل جاري",
       "firstPage": "react-performance--index"
     },
     {
       "en": "worker",
-      "ar": "العامل",
+      "ar": "عامل",
       "firstPage": "react-performance--offscreen-canvas-webgl"
     },
     {
@@ -7274,7 +7269,7 @@
     },
     {
       "en": "workers",
-      "ar": "العمال",
+      "ar": "عمال",
       "firstPage": "enterprise-ui--comlink"
     },
     {
@@ -7317,7 +7312,7 @@
     },
     {
       "en": "writer",
-      "ar": "الكاتب",
+      "ar": "كاتب",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -7332,7 +7327,7 @@
     },
     {
       "en": "yielding",
-      "ar": "التنازل",
+      "ar": "تنازل",
       "firstPage": "react-performance--index"
     },
     {
