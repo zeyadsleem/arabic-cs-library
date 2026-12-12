@@ -1012,12 +1012,6 @@
       "firstSection": "3.1"
     },
     {
-      "en": "message authentication code",
-      "ar": "رمز مصادقة الرسالة",
-      "firstPage": "crypto--index",
-      "firstSection": "3.4 Message Authentication"
-    },
-    {
       "en": "message digest",
       "ar": "بصمة الرسالة",
       "firstPage": "crypto--index",
