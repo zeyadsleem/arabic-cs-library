@@ -1,0 +1,213 @@
+{
+ "id": "mooc/part-9--1-objects-and-references",
+ "book": "mooc",
+ "title": "Objects and References (الكائنات والمراجع)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and References (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.253
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-1-p01",
+   "eyebrow": "كائنات صنعناها بأيدينا",
+   "eyebrow_en": "Objects you define yourself",
+   "title": "الكائنات والمراجع",
+   "title_en": "Objects and References",
+   "title_px": 96,
+   "byline": "الجزء 9 · القسم الأول · برمجة بايثون 2026",
+   "lede": "كائن صنفك يعمل كأي كائن في Python: يسكن قائمة، ويُمرَّر وسيطًا، وتصل الدالة والمستدعي إليه معًا.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "صنف واحد نعرّفه"
+    },
+    {
+     "value": "4",
+     "label": "كائنات في قائمة واحدة"
+    },
+    {
+     "value": "20",
+     "label": "رصيدًا مجموعًا في المثال"
+    }
+   ],
+   "narration": "كل قيمة في Python كائن، وأي كائن تنشئه من صنف كتبته بنفسك يعمل تمامًا كأي كائن عادي. اليوم نرى الكائنات تسكن قائمة، وتُمرَّر أوسيطًا، ونفهم لماذا يحتاج التابع إلى self، وكيف يصل المستدعي إلى الكائن نفسه.",
+   "reveal_at": "auto",
+   "duration": 21.08
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p02",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "صنف نعرّفه",
+   "title_en": "A class of our own",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الطريقة __init__ تبني الكائن",
+    "self يحمل ما نبنيه"
+   ],
+   "code": "class CompletedCourse:\n\n    def __init__(self, course_name: str, credits: int,\n                 completion_date: date):\n        self.name = course_name\n        self.credits = credits\n        self.completion_date = completion_date",
+   "code_caption": "ثلاث خصائص تُحفظ في الكائن عند إنشائه",
+   "narration": "نبدأ بالصنف: نكتبه بالكلمة class، وفيه طريقة إنشاء تأخذ القيم التي نريد حفظها. وكل قيمة تُسند إلى خاصية بعد self، فتصير جزءًا من الكائن. وبعد هذا يعمل الكائن كأي كائن في Python، لا فرق.",
+   "reveal_at": "auto",
+   "duration": 20.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p03",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "الكائنات في قائمة",
+   "title_en": "Objects in a list",
+   "title_px": 88,
+   "item_px": 28,
+   "item_pad": 12,
+   "items": [
+    "القائمة تقبل كائنات صنفك",
+    "الحلقة تمرّ على كائن كامل"
+   ],
+   "code": "completed = []\ncompleted.append(CompletedCourse(\"Mathematics 1\", 5,\n                                 date(2020, 3, 11)))\ncompleted.append(CompletedCourse(\"Programming 1\", 6,\n                                 date(2019, 12, 17)))\ncredits = 0\nfor course in completed:\n    credits += course.credits",
+   "code_caption": "قائمة دراسات مكتملة، ثم جمع أرصدتها",
+   "narration": "وبما أن الكائن عادي، يمكن تخزينه في قائمة. هنا نضيف دراستين مكتملتين إلى القائمة، ثم تمرّ الحلقة على كائن كامل في كل دورة، فتقرأ الخاصية بنقطة وتجمع الأرصدة في متغيّر واحد.",
+   "reveal_at": "auto",
+   "duration": 19.64
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p04",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "الكائن وسيطًا",
+   "title_en": "An object as an argument",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الدالة تأخذ مرجعًا إلى الكائن",
+    "التغيير يظهر عند المستدعي"
+   ],
+   "code": "def change_name(student: Student):\n    student.name = \"Saul Student\"\n\nsteve = Student(\"Steve Student\", \"12345\")\nprint(steve)\nchange_name(steve)\nprint(steve)",
+   "code_caption": "من صفحة القسم: الاسم يتغيّر بعد الاستدعاء",
+   "narration": "والكائنات المنشأة من أصنافنا قابلة للتغيير عادة. فحين نمرّر كائنًا إلى دالة، تمرّر الدالة مرجعًا إليه لا نسخة. هنا تغيّر الدالة اسم الطالب، فيظهر التغيير في الدالة الرئيسية أيضًا، لأن الدالتين تنظران إلى الكائن نفسه.",
+   "reveal_at": "auto",
+   "duration": 22.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p05",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "لماذا self",
+   "title_en": "Why self",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "self هو الكائن الذي نعمل عليه",
+    "بدونه لا تصل الطرق إلى البيانات"
+   ],
+   "code": "class Vocabulary:\n    def __init__(self):\n        self.words = []\n\n    def add_word(self, word: str):\n        if not word in self.words:\n            self.words.append(word)",
+   "code_caption": "قائمة الكلمات محفوظة في الخاصية self.words",
+   "narration": "ولننظر في self عن قرب. هذه مفردات تحفظ كلماتها في خاصية داخل الكائن. واسم self إلزامي في طريقة الإنشاء وفي كل طريقة تصل إلى تلك القائمة، لأن self هو الكائن الذي نعمل عليه. ولو حذفناه لما وصلت الطرق إلى القائمة نفسها.",
+   "reveal_at": "auto",
+   "duration": 24.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p06",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "الاستدعاء بنقطة",
+   "title_en": "Calling with a dot",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الكائن يُنشأ باستدعاء الصنف",
+    "كل استدعاء يمرّر الكائن ضمنًا",
+    "التكرار لا يضيف الكلمة مرتين"
+   ],
+   "code": "vocab = Vocabulary()\nvocab.add_word(\"python\")\nvocab.add_word(\"object\")\nvocab.add_word(\"object\")\nvocab.print_vocabulary()",
+   "code_caption": "كلمة مكرّرة مرة واحدة فقط في المخرج",
+   "narration": "وحين نستدعي طريقة، نكتب اسم الكائن ثم نقطة ثم اسم الطريقة، ولا نمرّر self بأنفسنا، فهي تصل إليه ضمنًا. وفي هذا المثال أضفنا الكلمة object مرتين، لكن الطريقة تتحقّق أولًا فلا تضاف مرتين.",
+   "reveal_at": "auto",
+   "duration": 21.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-1-p07",
+   "kicker": "الجزء 9 · القسم الأول",
+   "kicker_en": "Part 9 · Section 1",
+   "title": "كائن يقارن كائنًا",
+   "title_en": "An object compared to an object",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الطريقة تأخذ كائنًا آخر وسيطًا",
+    "self هو صاحب الاستدعاء",
+    "المقارنة تقرأ الخصائص لا غير"
+   ],
+   "code": "central_studio = RealProperty(1, 16, 5500)\ndowntown_two_bedroom = RealProperty(2, 38, 4200)\n\nprint(central_studio.bigger(downtown_two_bedroom))",
+   "code_caption": "من أمثلة التمرين: هل هذا العقار أكبر من ذاك",
+   "narration": "وقد تأخذ الطريقة كائنًا آخر وسيطًا، فتكون المقارنة بين كائنين من الصنف نفسه. هنا نطلب من الاستوديو أن يقول هل هو أكبر من شقة وسط البلد. والطريقة تقرأ خصائص الكائنين، self لصاحب الاستدعاء والوسيط للآخر.",
+   "reveal_at": "auto",
+   "duration": 20.84
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "المرجع يصل إلى الكائن نفسه",
+   "title_en": "The reference reaches the object",
+   "title_px": 84,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "كائن صنفك يعمل كأي كائن في Python",
+    "القائمة تحمله، والحلقة تمرّ عليه كاملًا",
+    "تمرير الكائن يمرّر مرجعًا لا نسخة",
+    "self هو الكائن، والاستدعاء بنقطة"
+   ],
+   "narration": "الخلاصة: كائن صنفك يعمل كأي كائن، فالقائمة تحمله والحلقة تمرّ عليه كاملًا. وتمرير الكائن إلى دالة يمرّر مرجعًا، فيصل التغيير إلى المستدعي. وself هو الكائن الذي تعمل عليه الطريقة، وتستدعيها بنقطة بلا وسيط.",
+   "reveal_at": "auto",
+   "duration": 24.08
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكائنات كخصائص",
+   "title_en": "Objects as attributes",
+   "title_px": 84,
+   "byline": "الجزء 9 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-9/2-objects-as-attributes/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "في القسم التالي نضع كائنًا داخل كائن: خاصية قيمتها كائن من صنف آخر. وهكذا تُبنى الهياكل المركّبة، وتبقى كل طبقة تحمل بياناتها وطرقها، ويصبح تمرير المرجع أساسًا لفهم ما يجري.",
+   "reveal_at": "auto",
+   "duration": 20.6
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--1-objects-and-references.md",
+  "page_commit": "47d3edb8f280cc2789358752f1babcbc258537fa",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

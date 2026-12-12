@@ -354,7 +354,7 @@
       "sha256": "686b0816a6eb5a2aa1aa9fb8d944a9626848c5bc380784864644385ae785b7b4"
     },
     "/book/go-tour/flowcontrol/index/": {
-      "label": "الفيديو الأول · تعليمات التحكم في التدفق",
+      "label": "الفيديو الثالث · تعليمات التحكم في التدفق",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--flowcontrol--index.mp4",
       "poster": "/media/go-tour/flowcontrol--index-poster.jpg",
       "captions": "/media/go-tour/flowcontrol--index.ar.vtt",
@@ -364,7 +364,7 @@
       "added": "2026-12-12"
     },
     "/book/go-tour/moretypes/index/": {
-      "label": "الفيديو الأول · مزيد من الأنواع",
+      "label": "الفيديو الرابع · مزيد من الأنواع",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--moretypes--index.mp4",
       "poster": "/media/go-tour/moretypes--index-poster.jpg",
       "captions": "/media/go-tour/moretypes--index.ar.vtt",
@@ -424,7 +424,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/agents/index/": {
-      "label": "الفيديو الأول · هونو لوكلاء البرمجة",
+      "label": "الفيديو الثامن · هونو لوكلاء البرمجة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--agents--index.mp4",
       "poster": "/media/hono/agents--index-poster.jpg",
       "captions": "/media/hono/agents--index.ar.vtt",
@@ -434,7 +434,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/api/hono/": {
-      "label": "الفيديو الأول · كائن التطبيق App",
+      "label": "الفيديو السابع · كائن التطبيق App",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--api--hono.mp4",
       "poster": "/media/hono/api--hono-poster.jpg",
       "captions": "/media/hono/api--hono.ar.vtt",
@@ -444,7 +444,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/concepts/index/": {
-      "label": "الفيديو الأول · الفلسفة: لماذا وُجد هونو",
+      "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--concepts--index.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
@@ -464,7 +464,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/guides/index/": {
-      "label": "الفيديو الأول · الترحيل إلى v5",
+      "label": "الفيديو السادس · الترحيل إلى v5",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--guides--index.mp4",
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
@@ -474,7 +474,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/helpers/index/": {
-      "label": "الفيديو الأول · مساعد Accepts",
+      "label": "الفيديو الخامس · مساعد Accepts",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--helpers--index.mp4",
       "poster": "/media/hono/helpers--index-poster.jpg",
       "captions": "/media/hono/helpers--index.ar.vtt",
@@ -484,7 +484,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/middleware-builtin/index/": {
-      "label": "الفيديو الأول · البرمجية الوسيطة: Basic Auth",
+      "label": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--middleware-builtin--index.mp4",
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
@@ -524,7 +524,7 @@
       "added": "2026-12-12"
     },
     "/book/kinney/ai-development-setup/index/": {
-      "label": "الفيديو الأول · تهيئة بيئة التطوير بالذكاء الاصطناعي",
+      "label": "الفيديو الثاني · تهيئة بيئة التطوير بالذكاء الاصطناعي",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--ai-development-setup--index.mp4",
       "poster": "/media/kinney/ai-development-setup--index-poster.jpg",
       "captions": "/media/kinney/ai-development-setup--index.ar.vtt",
@@ -544,7 +544,7 @@
       "added": "2026-12-12"
     },
     "/book/kinney/aws/index/": {
-      "label": "الفيديو الأول · النشر على AWS طبقةً طبقة",
+      "label": "الفيديو الثالث · النشر على AWS طبقةً طبقة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--aws--index.mp4",
       "poster": "/media/kinney/aws--index-poster.jpg",
       "captions": "/media/kinney/aws--index.ar.vtt",
@@ -554,7 +554,7 @@
       "added": "2026-12-12"
     },
     "/book/kinney/enterprise-ui/monoliths-microfrontends-and-monorepos/": {
-      "label": "الفيديو الأول · الأنظمة الأحادية والواجهات المصغّرة",
+      "label": "الفيديو الرابع · الأنظمة الأحادية والواجهات المصغّرة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--enterprise-ui--monoliths-microfrontends-and-monorepos.mp4",
       "poster": "/media/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos-poster.jpg",
       "captions": "/media/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.ar.vtt",
@@ -584,7 +584,7 @@
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
-      "label": "الفيديو الثاني · مقولات من مقولات",
+      "label": "الفيديو الثالث · مقولات من مقولات",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.ar.vtt",
@@ -594,7 +594,7 @@
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/": {
-      "label": "الفيديو الثالث · المجموعات",
+      "label": "الفيديو الرابع · المجموعات",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mathematics-for-cs--ch04-math-data-types--sec-sets.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-sets.ar.vtt",
@@ -987,7 +987,7 @@
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
-      "label": "الفصل الثاني · الربط بين الجداول",
+      "label": "الفيديو الأول · الربط بين الجداول",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--joins--index.mp4",
       "poster": "/media/pgexercises/joins--index-poster.jpg",
       "captions": "/media/pgexercises/joins--index.ar.vtt",
