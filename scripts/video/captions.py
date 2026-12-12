@@ -190,17 +190,37 @@ def _stamp(t: float, sep: str = ".") -> str:
     return f"{h:02d}:{m:02d}:{s:02d}{sep}{ms:03d}"
 
 
+# A caption is plain text, so it carries no bdi and the player's own direction
+# decides the order. In an RTL cue a numeric run reads backwards: "[10, 20, 30]"
+# shows 30 first, and the result still looks like an ordinary list, so a reader
+# cannot tell it from one written backwards. Measured on a rendered card and on
+# the isolate characters themselves, which this Chromium honours.
+NUMERIC_RUN = re.compile(r"\d+(?:\s*[-\u2013\u2014]\s*\d+|\s*[,\u060c]\s*\d+)+")
+LRI, PDI = "\u2066", "\u2069"
+
+
+def isolate_numbers(text: str) -> str:
+    """Keep a numeric run in its own direction inside a caption line.
+
+    LRI ... PDI is the character-level form of <bdi dir="ltr">, which is what the
+    cards use. Captions need the characters because a cue cannot carry markup the
+    player is obliged to honour.
+    """
+    return NUMERIC_RUN.sub(lambda m: f"{LRI}{m.group(0)}{PDI}", text)
+
+
 def to_vtt(cues) -> str:
     lines = ["WEBVTT", ""]
     for i, (a, b, text) in enumerate(cues, start=1):
-        lines += [str(i), f"{_stamp(a)} --> {_stamp(b)}", text, ""]
+        lines += [str(i), f"{_stamp(a)} --> {_stamp(b)}", isolate_numbers(text), ""]
     return "\n".join(lines)
 
 
 def to_srt(cues) -> str:
     lines = []
     for i, (a, b, text) in enumerate(cues, start=1):
-        lines += [str(i), f"{_stamp(a, ',')} --> {_stamp(b, ',')}", text, ""]
+        lines += [str(i), f"{_stamp(a, ',')} --> {_stamp(b, ',')}",
+                  isolate_numbers(text), ""]
     return "\n".join(lines)
 
 

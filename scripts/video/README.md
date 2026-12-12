@@ -273,7 +273,17 @@ reverses it inside an RTL paragraph: "10-20" can read "20-10" and "15–40" read
 "40–15", measured on rendered pixels. The guard fails the build on the shape, and
 `esc_mixed` also wraps any range in `<bdi dir="ltr">` so a range that reaches a
 card still reads in order. Write it with a word between the numbers ("بين 200
-و300") or with a comma ("10، 20").
+و300").
+
+A comma list reverses the same way, and that one is worse because it still looks
+like a list: "[10, 20, 30]" renders with 30 first, so a reader has no way to tell
+it from one written backwards. Measured on a rendered card, then measured again
+after the fix. `esc_mixed` now isolates a numeric run of either shape, so a list
+reaches the card in its own order. Captions get the same treatment as characters
+(LRI ... PDI, the character form of `bdi dir="ltr"`), because a cue cannot carry
+markup the player is obliged to honour. A thousands separator inside one number
+("299,792,458") matches the same shape and is isolated too, which changes nothing
+on screen: one number has no order to lose.
 
 A bilingual running head carries no Latin token inside an Arabic parenthetical.
 The head is plain-escaped on purpose, so `فهرس SQL` inside `(الفصل الأول: ...)`
@@ -489,6 +499,12 @@ only video of. Read the book, then label.
 One standing exception: a book whose only video covers a later chapter reads
 الفيديو الأول, because there is no sequence for it to join. When that book's first
 chapter gets a video, relabel the earlier one in the same commit and say so.
+
+pgexercises spent that exception. Its joins video carried الفيديو الأول while it
+was the book's only video; on 2026-12-12 basic, aggregates and updates were wired
+and joins became الفيديو الثاني in the same commit as aggregates, so the book
+never read الأول and الثالث side by side. A book with four videos is a sequence,
+and its ordinals are its chapters'.
 
 ## Publishing one lesson video
 
