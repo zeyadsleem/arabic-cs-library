@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stdout
 
-import check_spec
+from scripts.video import check_spec
 
 
 def write(spec):
