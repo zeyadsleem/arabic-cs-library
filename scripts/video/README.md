@@ -75,6 +75,16 @@ first real pause in that scene's clip), and `narration`. `provenance.page` and
 `provenance.narration_source` are declared in the spec because neither can be
 derived.
 
+A scene that runs long can be split into two or three without re-recording
+anything. Every segment is encoded with a dip through the paper colour at both
+ends, so a cut lands where the picture already goes blank; cut the clip at a
+pause you measured rather than at a fixed second, and put the standard
+inter-scene spacing between the halves, so the dip falls in silence instead of
+mid-voice. A worker took one lesson from 8 scenes to 11 that way, splitting three
+long examples into six at sentence pauses, and the joins are indistinguishable
+from the authored ones. The alternative, a card that holds one idea for ninety
+seconds, is the thing worth avoiding.
+
 ## Models and APIs
 
 One model is called, and only when you ask `narrate.py` to synthesise:

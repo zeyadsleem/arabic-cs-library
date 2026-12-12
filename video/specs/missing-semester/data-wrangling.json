@@ -1,0 +1,232 @@
+{
+ "id": "missing-semester/data-wrangling--index",
+ "book": "missing-semester",
+ "chapter": null,
+ "head_left": "The Missing Semester (الفصل المفقود)",
+ "head_right": "Lecture 10 · Data Wrangling (المحاضرة العاشرة · معالجة وصقل البيانات)",
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "provenance": {
+  "page": "content/missing-semester/data-wrangling--index.md",
+  "page_commit": "9ccafeb1e736a7477c0dc63adebf1dbb43e7d20b",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "next": null,
+ "scenes": [
+  {
+   "id": "missing-semester-data-wrangling-p01",
+   "template": "title",
+   "eyebrow": "المحاضرة العاشرة",
+   "eyebrow_en": "Lecture 10",
+   "title": "معالجة وصقل البيانات",
+   "title_en": "Data Wrangling",
+   "title_px": 80,
+   "byline": "ستة أقسام · من السجل إلى الصيغة",
+   "lede": "نأخذ بيانات بصيغة ما ونحوّلها إلى صيغة أنفع: تصفية وتعبيرات نمطية وعدّ وترتيب، ثم نمرّر الناتج إلى أوامر أخرى.",
+   "stats": [
+    {
+     "value": "sed",
+     "label": "محرر تدفق"
+    },
+    {
+     "value": "awk",
+     "label": "حقول ولغة"
+    },
+    {
+     "value": "xargs",
+     "label": "من قائمة إلى أمر"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نبدأ المحاضرة العاشرة: معالجة وصقل البيانات. نأخذ بيانات بصيغة ما، ونحوّلها إلى صيغة أنفع لنا. وكل مرة تستخدم فيها الأنبوب، فأنت تعالج بيانات.",
+   "duration": 17.8
+  },
+  {
+   "id": "missing-semester-data-wrangling-p02",
+   "template": "section",
+   "kicker": "القسم الأول · من أين نبدأ",
+   "kicker_en": "Section 1 · Where to start",
+   "title": "سجل خادم كامل",
+   "title_en": "A whole server log",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "كل أنبوب يحوّل صيغة إلى صيغة أكثر فائدة",
+    "ابدأ من سجل الخادم كما هو، كاملًا",
+    "وصفِّ على الخادم أولًا، ثم انقل ما بقي",
+    "واحفظ المصفّى في ملف كي لا تعود إلى الشبكة"
+   ],
+   "reveal_at": "auto",
+   "narration": "نحتاج بيانات، وشيئًا نفعله بها. والسجلات حالة جيدة. نبدأ من سجل الخادم كاملًا. ثم نصفّي على الخادم قبل النقل. ونحفظ الناتج في ملف، فلا نعود إلى الشبكة أثناء العمل.",
+   "duration": 18.36
+  },
+  {
+   "id": "missing-semester-data-wrangling-p03",
+   "template": "section",
+   "kicker": "القسم الثاني · محرر التدفق",
+   "kicker_en": "Section 2 · Stream editor",
+   "title": "أمر الاستبدال",
+   "title_en": "The substitution",
+   "title_px": 84,
+   "code": "ssh myserver journalctl\n | grep sshd\n | grep \"Disconnected from\"\n | sed 's/.*Disconnected from //'",
+   "code_caption": "من الصفحة: تصفية السجل ثم حذف البادئة بأمر sed",
+   "reveal_at": "auto",
+   "narration": "أداة sed محرر تدفق. تعطيه أوامر قصيرة تعدل النص. وأشهرها أمر الاستبدال. نطابق بادئة السطر، ونستبدلها بنص فارغ، فيبقى ما بعدها.",
+   "duration": 15.6
+  },
+  {
+   "id": "missing-semester-data-wrangling-p04",
+   "template": "section",
+   "kicker": "القسم الثالث · الأنماط",
+   "kicker_en": "Section 3 · Patterns",
+   "title": "تعبير نمطي بسيط",
+   "title_en": "A simple regex",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "التعبيرات النمطية تمثّل مجموعات من النصوص",
+    "النقطة لأي حرف، والنجمة لصفر أو أكثر",
+    "والزائد لواحد أو أكثر، والقوسان لأي حرف من مجموعة",
+    "والقوسان الدائريان لبديلين أو لمجموعة التقاط"
+   ],
+   "reveal_at": "auto",
+   "narration": "التعبيرات النمطية بنية قوية لمطابقة النص. النقطة تعني أي حرف. والنجمة صفر أو أكثر من المطابقة. والزائد واحد أو أكثر. والقوسان المربعان أي حرف من مجموعة. والقوسان الدائريان بديلان أو مجموعة التقاط.",
+   "duration": 23.96
+  },
+  {
+   "id": "missing-semester-data-wrangling-p05",
+   "template": "section",
+   "kicker": "القسم الرابع · الفخ",
+   "kicker_en": "Section 4 · The trap",
+   "title": "الجشع يخدع",
+   "title_en": "Greed bites",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النجمة والزائد جشعتان: تطابقان أطول نص ممكن",
+    "فاسم مستخدم يحمل العبارة نفسها يخدع النمط",
+    "الحل: طابِق السطر كاملًا حتى نهايته",
+    "أو استخدم صيغة غير جشعة في محرر آخر"
+   ],
+   "reveal_at": "auto",
+   "narration": "النجمة والزائد جشعتان افتراضيًا. فتطابقان أكبر قدر ممكن من النص. ولو كان اسم المستخدم نفسه هو العبارة المطابقة، لخُدعنا. فالحل أن نطابق السطر كاملًا حتى نهايته. أو نستخدم محررًا يدعم المطابقة غير الجشعة.",
+   "duration": 22.12
+  },
+  {
+   "id": "missing-semester-data-wrangling-p06",
+   "template": "section",
+   "kicker": "القسم الخامس · العد والترتيب",
+   "kicker_en": "Section 5 · Count and sort",
+   "title": "كم مرة تكرر؟",
+   "title_en": "How often",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "uniq يدمج الأسطر المتطابقة ويضع عددها",
+    "وخيارات الفرز: رقمي، أو عكسي، أو حسب العمود الأول",
+    "tail يعطي الأكثر شيوعًا بعد الفرز",
+    "paste يحوّل الأسطر إلى قائمة مفصولة بفواصل"
+   ],
+   "reveal_at": "auto",
+   "narration": "الفرز ثم العد يعطينا التكرار. sort يفرز، وuniq -c يدمج المتطابق ويضع عدده. وsort -n يرتب رقميًا. وtail يعطينا الأكثر شيوعًا، وhead الأقل. وpaste يحوّل الأسطر إلى قائمة مفصولة بفواصل.",
+   "duration": 25.64
+  },
+  {
+   "id": "missing-semester-data-wrangling-p07",
+   "template": "section",
+   "kicker": "القسم السادس · awk",
+   "kicker_en": "Section 6 · awk",
+   "title": "حقول ولغة",
+   "title_en": "Fields and a language",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "awk لغة برمجة لمعالجة تدفقات النص",
+    "البرنامج نمط، ثم كتلة تنفَّذ عند مطابقته",
+    "الحقل الأول والثاني من السطر جاهزان للاستخدام",
+    "ويجمع ويحسب ويطبع في كتلتي البداية والنهاية"
+   ],
+   "reveal_at": "auto",
+   "narration": "أداة awk لغة برمجة لمعالجة النصوص. برنامجها نمط، ثم كتلة تنفَّذ عند مطابقته. والحقول جاهزة: الأول والثاني من كل سطر. وتستطيع أن تجمع وتحسب وتطبع في كتلة البداية والنهاية.",
+   "duration": 20.96
+  },
+  {
+   "id": "missing-semester-data-wrangling-p08",
+   "template": "section",
+   "kicker": "القسم السابع · مثال",
+   "kicker_en": "Section 7 · An example",
+   "title": "عدّ الاستخدام الواحد",
+   "title_en": "Counting one-offs",
+   "title_px": 80,
+   "code": " | awk '$1 == 1 && $2 ~ /^c[^ ]*e$/ { print $2 }' | wc -l",
+   "code_caption": "من الصفحة: عدّ الأسماء ذات الاستخدام الواحد",
+   "reveal_at": "auto",
+   "narration": "مثال من الصفحة. النمط يشترط أن يكون العدد واحدًا. وأن يطابق الاسم نمطًا يبدأ وينتهي بحرفين بعينهما. والكتلة تطبع الاسم، ثم نحسب عدد الأسطر.",
+   "duration": 15.88
+  },
+  {
+   "id": "missing-semester-data-wrangling-p09",
+   "template": "section",
+   "kicker": "القسم الثامن · إلى أمر",
+   "kicker_en": "Section 8 · Into a command",
+   "title": "من قائمة إلى وسائط",
+   "title_en": "From a list to arguments",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "آلة حاسبة تقرأ من المدخل القياسي تجمع الأرقام",
+    "وأدوات جاهزة تعطي إحصاءات ورسمًا سريعًا",
+    "xargs يحوّل قائمة إلى وسائط أمر واحد",
+    "فتزيل حزمًا قديمة أو تثبّت قائمة كاملة"
+   ],
+   "reveal_at": "auto",
+   "narration": "الحساب أيضًا داخل الأنبوب. آلة حاسبة تقرأ من المدخل القياسي. وأدوات جاهزة تعطي إحصاءات ورسمًا سريعًا. وxargs يحوّل قائمة إلى وسائط لأمر واحد. فتزيل حزمًا قديمة، أو تثبّت قائمة كاملة.",
+   "duration": 22.44
+  },
+  {
+   "id": "missing-semester-data-wrangling-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس قواعد تبقى",
+   "title_en": "Five rules that stay",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "معالجة البيانات انتقال من صيغة إلى صيغة أنفع",
+    "صفِّ قريبًا من المصدر، واحفظ ما تحتاجه",
+    "الاستبدال والحقول والعدّ أدواتك الأساسية",
+    "التعبيرات النمطية قوية وخادعة، فاحذر الجشع",
+    "والأنابيب تعمل على البيانات الثنائية أيضًا"
+   ],
+   "note": "بقية المحاضرة: مجموعات الالتقاط، والحساب والإحصاءات، وتمارين التعبيرات النمطية.",
+   "reveal_at": "auto",
+   "narration": "خمس قواعد تبقى. معالجة البيانات انتقال من صيغة إلى صيغة أنفع. فصفِّ قريبًا من المصدر، واحفظ ما تحتاجه. والاستبدال والحقول والعد أدواتك. والتعبيرات النمطية قوية وخادعة. والأنابيب تعمل على البيانات الثنائية أيضًا.",
+   "duration": 24.44
+  },
+  {
+   "id": "missing-semester-data-wrangling-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من البيانات إلى خليط المواضيع",
+   "title_en": "Potpourri",
+   "title_px": 78,
+   "byline": "المحاضرة الحادية عشرة · خليط من المواضيع",
+   "url": "/book/missing-semester/potpourri/index/",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+   "reveal_at": "auto",
+   "narration": "بهذا تنتهي المحاضرة العاشرة. في التالية خليط من المواضيع. أدوات صغيرة وحيل تخدمك كل يوم.",
+   "duration": 11.48
+  }
+ ]
+}
