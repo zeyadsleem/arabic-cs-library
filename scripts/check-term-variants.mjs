@@ -154,14 +154,24 @@ const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
 
 function arabicWordKey(word) {
   let w = word;
-  for (const prefix of AR_PREFIXES) {
-    // The bare article is stripped down to two letters, because الصف is a
-    // three-letter word; the longer clitics need three left behind.
-    const floor = prefix === 'ال' ? 2 : 3;
-    if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
-      w = w.slice(prefix.length);
-      break;
+  // The article is stripped twice, as the shared key in
+  // scripts/lib/gloss-shapes.mjs does. Normalising folds آ to ا, so الآلية
+  // becomes الاليه and one strip leaves اليه, which still reads as an article.
+  // Without the second pass the page form الآلية keys as اليه while the row's
+  // آلية keys as يه, and two spellings of one name report as drift.
+  for (let pass = 0; pass < 2; pass += 1) {
+    let stripped = false;
+    for (const prefix of AR_PREFIXES) {
+      // The bare article is stripped down to two letters, because الصف is a
+      // three-letter word; the longer clitics need three left behind.
+      const floor = prefix === 'ال' ? 2 : 3;
+      if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
+        w = w.slice(prefix.length);
+        stripped = true;
+        break;
+      }
     }
+    if (!stripped) break;
   }
   // Sound plurals: the feminine -ات (سجلات / سجل) and the masculine -ون / -ين
   // (متغيّرون / متغيّر). Broken plurals (أدوات / أداة, وكلاء / وكيل) are a
