@@ -154,7 +154,7 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -168,11 +168,19 @@ looked wrong at 100%.
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree
 diagram drawn with box-drawing characters (IBM Plex Mono has no glyph for them,
-so it renders `|` and `=` and reads as a typo), an item whose first character is
-Arabic and whose second is Latin (`وsafeParse`: the bidi algorithm sees one mixed
-run and puts the waw on the wrong side), and a `?` in a bilingual running head
-(it reorders to the wrong end of the line). Each message names the scene and
-quotes the offending line, so the fix needs no re-reading of the spec.
+so it renders `|` and `=` and reads as a typo), an Arabic letter touching a Latin
+token (`وsafeParse`, and the same glue anywhere in the sentence), and a `?` in a
+bilingual running head (it reorders to the wrong end of the line). Each message
+names the scene and quotes the offending line, so the fix needs no re-reading of
+the spec.
+
+The glue shape is worth knowing on sight, because the bidi algorithm is not what
+breaks. The waw stays on the correct side of the token; it simply touches it, and
+its final form reads as a Latin letter, so a card shows `hono/adapterg` for
+`وhono/adapter` and `CJ` for `لـC`. One space fixes both (`و hono/adapter`,
+`لـ C`), and the message says so. A backtick in an item is the other shape: card
+text is not markdown, so the tick prints, and `esc_mixed` drops it as well as the
+gate flagging it.
 
 Narration is written in sentences of about seventy characters, and a sentence
 that would run long is split rather than chained with a comma. The caption layout
