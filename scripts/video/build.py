@@ -116,6 +116,27 @@ def stem_note(spec, stem):
             f"delivered name should match them.")
 
 
+def render_key():
+    """A fingerprint of what the cards are drawn with, not just what they say.
+
+    A theme merge re-renders every card, so a video built minutes earlier is stale
+    while its bytes are unchanged and its gates still pass: they compare the file
+    against the spec's text, and nothing told them the picture moved. Hashing the
+    stylesheet and the fonts' own CSS puts that in the same key as the bytes.
+    """
+    h = hashlib.sha256()
+    h.update(theme.CSS.encode("utf-8"))
+    fonts = os.environ.get("VIDEO_FONTS_CSS") or os.path.join(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+        "video", "fonts.css")
+    try:
+        with open(fonts, "rb") as fh:
+            h.update(fh.read())
+    except OSError:
+        h.update(b"no-fonts-css")
+    return h.hexdigest()
+
+
 def gate_inputs(video_path, poster_path, vtt_path, spec_id):
     """What a cached gate verdict is a verdict about.
 
@@ -126,6 +147,7 @@ def gate_inputs(video_path, poster_path, vtt_path, spec_id):
     """
     h = hashlib.sha256()
     h.update(str(spec_id).encode("utf-8"))
+    h.update(render_key().encode("utf-8"))
     for path in (video_path, poster_path, vtt_path):
         h.update(b"\0")
         try:
