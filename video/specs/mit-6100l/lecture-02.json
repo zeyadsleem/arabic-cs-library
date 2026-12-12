@@ -1,0 +1,212 @@
+{
+ "id": "mit-6100l/lecture-02-strings-io-branching",
+ "book": "mit-6100l",
+ "title": "Lecture 2: Strings, Input/Output, and Branching (المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 2 of 26 (المحاضرة 2 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "السلاسل والتفرّع",
+   "title_en": "Strings, input/output, and branching",
+   "title_px": 112,
+   "byline": "المحاضرة 2 · د. آنا بيل",
+   "lede": "نوع بيانات جديد، ثم قراءة من المستخدم، ثم أوّل قرار يتّخذه البرنامج بنفسه.",
+   "stats": [
+    {
+     "value": "26",
+     "label": "محاضرة في المقرر"
+    },
+    {
+     "value": "6",
+     "label": "مجموعات مسائل"
+    }
+   ],
+   "id": "mit-6100l-l02-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة الثانية من مقرر مقدمة في علوم الحاسوب والبرمجة ببايثون. نضيف اليوم نوع بيانات جديدًا هو السلاسل النصية، ثم نقرأ من المستخدم ونطبع، وننتهي إلى التفرّع: كيف يقرّر البرنامج أيّ كتلة ينفّذ."
+  },
+  {
+   "template": "section",
+   "kicker": "المحاضرة 2 · النصوص",
+   "kicker_en": "Strings",
+   "title": "السلاسل النصية",
+   "title_en": "Strings",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "تسلسل من محارف حسّاس لحالة الأحرف",
+    "بين علامتَي تنصيص، مفردتين أو مزدوجتين",
+    "الجمع يدمج، والضرب في عدد صحيح يكرّر"
+   ],
+   "code": "a = \"me\"\nb = \"myself\"\nc = a + b\nd = a + \" \" + b\nsilly = a * 3",
+   "code_caption": "من الشريحة 4",
+   "id": "mit-6100l-l02-p02",
+   "reveal_at": "auto",
+   "narration": "نبدأ بنوع جديد: السلسلة النصية، وهي تسلسل من محارف، حسّاس لحالة الأحرف، بين علامتَي تنصيص. جمع سلسلتين يدمجهما، وضرب سلسلة في عدد صحيح يكرّرها: a زائد b يعطي memyself، وa في ثلاثة يعطي mememe."
+  },
+  {
+   "template": "section",
+   "kicker": "الوصول إلى المحارف",
+   "kicker_en": "Reaching one character",
+   "title": "الفهرسة والتقطيع",
+   "title_en": "Indexing and slicing",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الفهرسة تبدأ عند الصفر",
+    "الفهرس سالب واحد هو آخر محرف",
+    "التقطيع يأخذ من البداية حتى ما قبل النهاية"
+   ],
+   "code": "s = \"abcdefgh\"\ns[3:6]     # \"def\"\ns[::-1]    # \"hgfedcba\"",
+   "code_caption": "من الشريحة 9",
+   "id": "mit-6100l-l02-p03",
+   "reveal_at": "auto",
+   "narration": "للوصول إلى محرف واحد نضع فهرسه بين قوسين مربّعين، والفهرسة تبدأ عند الصفر، والفهرس سالب واحد آخر محرف. والتقطيع يأخذ جزءًا من السلسلة: بداية ونهاية وخطوة، وخطوة سالبة تقرأ السلسلة معكوسة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خاصية مهمّة",
+   "eyebrow_en": "A property that matters",
+   "title": "السلاسل غير قابلة للتغيير",
+   "title_en": "Strings are immutable",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا يمكن تعديل السلسلة في مكانها",
+    "إسناد محرف واحد داخل سلسلة يعطي خطأ",
+    "البديل: سلسلة جديدة وإعادة ربط"
+   ],
+   "id": "mit-6100l-l02-p04",
+   "reveal_at": "auto",
+   "narration": "السلاسل غير قابلة للتغيير: لا يمكن إسناد محرف واحد داخل سلسلة قائمة، فذلك يعطي خطأ. ما تفعله هو بناء سلسلة جديدة من أجزاء القديمة، ثم إعادة ربط الاسم بها."
+  },
+  {
+   "template": "section",
+   "kicker": "الإدخال والإخراج · الإخراج",
+   "kicker_en": "Input/output · output",
+   "title": "الإخراج: الطباعة",
+   "title_en": "Output: print",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "print تفصل بين الكائنات بمسافة",
+    "الجمع يدمج السلاسل في كائن واحد",
+    "str تحوّل العدد إلى سلسلة نصية"
+   ],
+   "code": "a = \"the\"\nb = 3\nc = \"musketeers\"\nprint(a, b, c)\nprint(a + str(b) + c)",
+   "code_caption": "من الشريحة 14",
+   "id": "mit-6100l-l02-p05",
+   "reveal_at": "auto",
+   "narration": "الإخراج يبدأ من الأمر print: تطبع الكائنات وتفصل بينها بمسافة. وإذا أردت كائنًا واحدًا فادمج السلاسل بعلامة الجمع، لكن الجمع لا يقبل سلسلة وعددًا معًا، فحوّل العدد إلى سلسلة بدالة str أولًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الإدخال والإخراج · الإدخال",
+   "kicker_en": "Input/output · input",
+   "title": "الإدخال: input",
+   "title_en": "Input",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "input تطبع سؤالًا وتنتظر كتابة",
+    "ما تعيده دائمًا سلسلة نصية",
+    "int أو float قبل أي حساب"
+   ],
+   "code": "num1 = input(\"Type a number: \")\nprint(5*num1)\nnum2 = int(input(\"Type a number: \"))\nprint(5*num2)",
+   "code_caption": "من الشريحة 20",
+   "id": "mit-6100l-l02-p06",
+   "reveal_at": "auto",
+   "narration": "الإدخال بالأمر input: تطبع سؤالًا، يكتب المستخدم ويضغط Enter، وتُربط النتيجة بالاسم. والمهم أنها تعيد دائمًا سلسلة نصية، حتى لو كتب رقمًا، فلا بد من التحويل قبل أن تحسب."
+  },
+  {
+   "template": "section",
+   "kicker": "تنسيق النص",
+   "kicker_en": "Formatting text",
+   "title": "السلاسل المنسّقة",
+   "title_en": "f-strings",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "حرف f قبل علامة التنصيص",
+    "الأقواس المعقوفة تحمل تعابير",
+    "تُقيَّم وقت التشغيل وتُدمج في النص"
+   ],
+   "code": "num = 3000\nfraction = 1/3\nprint(f'{num*fraction} is {fraction*100}% of {num}')",
+   "code_caption": "من الشريحة 27",
+   "id": "mit-6100l-l02-p07",
+   "reveal_at": "auto",
+   "narration": "لتجميع نصّ من قيم، ضع حرف f قبل علامة التنصيص، والتعابير داخل أقواس معقوفة. بايثون تقيّمها وقت التشغيل، وتحوّلها إلى نصوص، وتدمجها مع ما حولها، فتصير ثلاثة أسطر سطرًا واحدًا قصيرًا."
+  },
+  {
+   "template": "section",
+   "kicker": "تدفّق التحكّم",
+   "kicker_en": "Control flow",
+   "title": "التفرّع في بايثون",
+   "title_en": "Branching in Python",
+   "title_px": 96,
+   "code": "x = float(input(\"Enter a number for x: \"))\ny = float(input(\"Enter a number for y: \"))\nif x == y:\n    print(\"x and y are equal\")\n    if y != 0:\n        print(\"therefore, x / y is\", x/y)\n    else:\n        print(\"thanks!\")\nelif x < y:\n    print(\"x is smaller\")\nelse:\n    print(\"y is smaller\")",
+   "code_caption": "من الشريحة 44",
+   "id": "mit-6100l-l02-p08",
+   "reveal_at": "auto",
+   "narration": "التفرّع ينفّذ كتلة من الشيفرة حسب قيمة شرط. الأمر if ينفّذ كتلته إذا صدق الشرط، وelif يفحص الشروط بالترتيب وينفّذ أول صادق، وelse ينفّذ إذا لم يصدق شيء. والترتيب مهم: أول شرط صادق يفوز."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "بايثون تفرض الشكل",
+   "eyebrow_en": "Python enforces the shape",
+   "title": "المسافة البادئة",
+   "title_en": "Indentation",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "البنية الدلالية تطابق البنية المرئية",
+    "المسافة البادئة تحدّد كتل الشيفرة",
+    "خطأ في الإزاحة يغيّر المعنى بصمت"
+   ],
+   "id": "mit-6100l-l02-p09",
+   "reveal_at": "auto",
+   "narration": "في بايثون البنية الدلالية تطابق البنية المرئية: المسافة البادئة ليست تنسيقًا، بل هي ما يحدّد كتل الشيفرة. كتلة if تنتهي حين ينتهي إزاحتها، وخطأ في الإزاحة يغيّر معنى البرنامج دون أن يشتكي المفسّر."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التكرار",
+   "title_en": "Iteration",
+   "title_px": 104,
+   "byline": "المحاضرة 3 · التكرار (Iteration)",
+   "url": "/book/mit-6100l/lecture-03/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l02-p10",
+   "reveal_at": "auto",
+   "narration": "بهذا أضفنا السلاسل النصية والإدخال والإخراج والتفرّع. في المحاضرة القادمة نعود إلى مسار البرنامج: الحلقات والتكرار، وكيف نكرّر عملًا حتى يتحقّق شرط."
+  }
+ ],
+ "provenance": {
+  "page": "content/mit-6100l/lecture-02--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-02--notes.md"
+ }
+}
