@@ -343,6 +343,16 @@
       "sha256": "bdef251e0215b2185bf76e65f4a7814a74c4265a8adaa7b637b10da768ba3ff6",
       "added": "2026-12-12"
     },
+    "/book/open-workbook-cryptology/ch01/index/": {
+      "label": "الفيديو الأول · مقدّمات: من شيفرة قيصر إلى القرص الواحد",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/open-workbook-cryptology--ch01--index.mp4",
+      "poster": "/media/open-workbook-cryptology/ch01--index-poster.jpg",
+      "captions": "/media/open-workbook-cryptology/ch01--index.ar.vtt",
+      "duration": "3:18",
+      "bytes": 5033535,
+      "sha256": "cc7bc3d5609ba294ff93043ba8bbce4fd55202180ce625cad12d99a2e18dd8d8",
+      "added": "2026-12-12"
+    },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الأول · التجريد: العملية",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/ostep--cpu-intro--index.mp4",

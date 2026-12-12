@@ -1,0 +1,252 @@
+{
+ "id": "open-workbook-cryptology/ch01",
+ "book": "open-workbook-cryptology",
+ "title": "Preliminaries (مقدّمات)",
+ "head_left": "Open Workbook of Cryptology (كرّاس التشفير المفتوح)",
+ "head_right": "Chapter by chapter (فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "owoc-ch01-p01",
+   "eyebrow": "كرّاس التشفير المفتوح",
+   "eyebrow_en": "Open Workbook of Cryptology",
+   "title": "مقدّمات",
+   "title_en": "Preliminaries",
+   "title_px": 132,
+   "byline": "الفصل الأول · من شيفرة قيصر إلى القرص الواحد",
+   "lede": "أربعة أهداف أمنية، ثم شيفرة قيصر وتحليل التكرارات، ونظام Vigenère، وأخيرًا القرص الواحد الآمن تمامًا.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أهداف أمنية في أوّل الفصل"
+    },
+    {
+     "value": "25",
+     "label": "مفتاحًا في فضاء قيصر"
+    },
+    {
+     "value": "1",
+     "label": "قرص لا يُعاد استخدامه"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "هذا الفصل الأول من كرّاس التشفير المفتوح. نبدأ من جذور الكلمات اليونانية، ثم شيفرة قيصر وتحليل التكرارات، وننتهي عند نظام آمن تمامًا: القرص الواحد."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p02",
+   "kicker": "الجذور اليونانية",
+   "kicker_en": "The Greek roots",
+   "title": "أربع كلمات من جذور يونانية",
+   "title_en": "Four words, four roots",
+   "title_px": 82,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نظام التشفير: خوارزميات تحمي الأسرار",
+    "التشفير: العمل الذي يصنع تلك الأنظمة",
+    "تحليل الشيفرة: العمل الذي يكسرها",
+    "علم التشفير: اجتماع الاثنين معًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "تبدأ الصفحة من جذور يونانية: kryptos سرّي، و logos كلمة، و graph يكتب، و analysis تحليل. ومنها أربع كلمات: نظام التشفير، والتشفير، وتحليل الشيفرة، وعلم التشفير الذي يجمعها."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p03",
+   "kicker": "مسرح صغير",
+   "kicker_en": "A small stage",
+   "title": "أليس وبوب وإيف",
+   "title_en": "Alice, Bob and Eve",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الكتابة فصلت الكلمة عن صاحبها",
+    "قناة عامة قد تراقبها إيف",
+    "لا أحد يتحقّق من هوية الآخر"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وحين تُكتب الكلمة تبقى في العالم وحده، فلا يعرف القارئ من كتبها. نسمّي طرفي الرسالة أليس وبوب، والمتنصّتة إيف، والقناة بينهما عامة."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p04",
+   "kicker": "أربعة أهداف",
+   "kicker_en": "Four goals",
+   "title": "ما نريد أن نضمنه",
+   "title_en": "What security promises",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السرّية: المقصود وحده يفهم الرسالة",
+    "السلامة: الرسالة لم تُبدَّل في الطريق",
+    "التوثيق: نعرف من أرسلها فعلًا",
+    "عدم الإنكار: لا ينفي المرسل ما أرسل"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وللأمان أربعة أهداف: السرّية، فلا يفهم الرسالة إلا المقصود؛ والسلامة، فلا تُبدَّل في الطريق؛ والتوثيق، فيُعرف المرسل؛ وعدم الإنكار، فلا ينفي المرسل ما أرسل."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p05",
+   "kicker": "المصطلحات",
+   "kicker_en": "The vocabulary",
+   "title": "من النص الصريح إلى المشفَّر",
+   "title_en": "Plaintext, cipher, ciphertext",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النص الصريح قبل أي تحويل",
+    "الشيفرة تحوّله إلى نص مشفَّر",
+    "فكّ التشفير يعيد الأصل",
+    "المفتاح مدخل إضافي يبقى سرًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "ونسمّي الرسالة الأصلية النص الصريح، والخوارزمية التي تحوّلها الشيفرة، والناتج النص المشفَّر، والعملية العكسية فكّ التشفير. ويبقى المفتاح مدخلًا إضافيًا لا يعرفه إلا الطرفان."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p06",
+   "kicker": "مبدأ واحد",
+   "kicker_en": "One principle",
+   "title": "مبدأ Kerckhoff",
+   "title_en": "Kerckhoff's principle",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخوارزمية معلنة، والسرّ في المفتاح",
+    "إخفاء الخوارزمية وحده حماقة",
+    "مع عيون كافية تصبح كل العلل سطحية"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وإن كانت الخوارزمية معلنة، فأين السرّ؟ في المفتاح. هذا مبدأ Kerckhoff: الأمن يقوم على سرّية المفتاح لا على سرّية الخوارزمية، ومن أخفى خوارزميته وحده بنى على الأمن بالتعمية."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p07",
+   "kicker": "شيفرة قيصر",
+   "kicker_en": "The Caesar cipher",
+   "title": "إزاحة ثلاثة أحرف",
+   "title_en": "Shift by three",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قيصر استخدم المفتاح ثلاثة",
+    "ROT13 يشفّر ويفكّ التشفير بتحويل واحد",
+    "المفتاح لا يهم إلا بمعيار 26",
+    "فالمفاتيح المعقولة 25 لا 26"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "شيفرة قيصر تزيل المسافات، ثم تزيح كل حرف بعدد ثابت هو المفتاح. استخدم قيصر ثلاثة، وفي العصر الحديث صار ROT13 بثلاثة عشر. والمفتاح لا يهم إلا بمعيار ستة وعشرين، فالمفاتيح خمسة وعشرون."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p08",
+   "kicker": "بلغة Python",
+   "kicker_en": "In Python",
+   "title": "حرف، ثم عدد، ثم حرف",
+   "title_en": "A character, a number, a character",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "لا نجمع مفتاحًا إلى حرف",
+    "نحوّله عددًا، ونزيحه، ثم نعيده",
+    "الباقي بمعيار 26 هو الحيلة"
+   ],
+   "code": ">>> 27 % 26\n1\n>>> chr(ord('a') + 3)\n'c'\n>>> chr((ord(x) - ord('a') + k) % 26 + ord('A'))\n'C'",
+   "code_caption": "من الصفحة: الباقي، ثم التحويل، ثم الإزاحة",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في Python نكتب ذلك في سطر واحد: نحوّل الحرف إلى عدد، ونزيحه داخل المدى من صفر إلى خمسة وعشرين، ثم نعيده حرفًا. والباقي بمعيار ستة وعشرين هو الحيلة كلها."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p09",
+   "kicker": "تحليل الشيفرة",
+   "kicker_en": "Cryptanalysis",
+   "title": "خمسة وعشرون مفتاحًا لا أكثر",
+   "title_en": "Only 25 keys",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فضاء صغير، فالقوة الغاشمة تكفي",
+    "اختيار الفكّ الصحيح حكم بشري",
+    "تحليل التكرارات يؤتمت ذلك الحكم",
+    "نقيس المسافة إلى جدول الإنجليزية"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وفضاء المفاتيح الصغير يجعل القوة الغاشمة ممكنة، لكن اختيار الفكّ الصحيح يبقى حكمًا بشريًا. ويؤتمت تحليل التكرارات ذلك: جدول تكرارات نسبية، ثم مسافة بينه وبين جدول الإنجليزية، ثم الأقرب."
+  },
+  {
+   "template": "section",
+   "id": "owoc-ch01-p10",
+   "kicker": "الدفاع",
+   "kicker_en": "The defence",
+   "title": "من Vigenère إلى القرص الواحد",
+   "title_en": "From Vigenère to the one-time pad",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مفتاح جديد لكل حرف",
+    "قرص بطول الرسالة لا يتكرّر",
+    "آمن من حيث نظرية المعلومات"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وشيفرة Vigenère تغيّر المفتاح مع كل حرف، فتُفسد جداول التكرارات. وإن صار المفتاح بطول الرسالة نفسه، فلدينا قرص واحد، آمن من حيث نظرية المعلومات، لأنه لا يترك لإيف أي نمط."
+  },
+  {
+   "template": "takeaway",
+   "id": "owoc-ch01-p11",
+   "eyebrow": "خلاصة الفصل",
+   "eyebrow_en": "In summary",
+   "title": "الأمان التام ثمنه التوزيع",
+   "title_en": "Perfect secrecy has a price",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "القرص الواحد آمن تمامًا",
+    "إعادة استخدامه تدمّره",
+    "توزيع المفاتيح هو المسألة العملية"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لكن الأمان التام له ثمن: قرص بطول الرسالة، وإعادة استخدامه تدمّره. وهذا ما يجعل توزيع المفاتيح أهم مسألة عملية في التشفير، وأول ما نعود إليه."
+  }
+ ],
+ "provenance": {
+  "page": "content/open-workbook-cryptology/ch01--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
