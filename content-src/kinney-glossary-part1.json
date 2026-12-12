@@ -15,12 +15,12 @@
     },
     {
       "en": "A gate",
-      "ar": "البوابة",
+      "ar": "بوابة",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
       "en": "A handoff",
-      "ar": "التسليم",
+      "ar": "تسليم",
       "firstPage": "ai-development-setup--sentinels"
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "en": "actions",
-      "ar": "الإجراءات",
+      "ar": "إجراءات",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "en": "batching",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "en": "Cascades",
-      "ar": "الشلالات",
+      "ar": "شلالات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -330,7 +330,7 @@
     },
     {
       "en": "compaction",
-      "ar": "الضغط",
+      "ar": "ضغط",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -545,7 +545,7 @@
     },
     {
       "en": "gateways",
-      "ar": "البوابات",
+      "ar": "بوابات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -560,7 +560,7 @@
     },
     {
       "en": "governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "en": "handler",
-      "ar": "المعالج",
+      "ar": "معالج",
       "firstPage": "aws--dynamodb-lambda-solution"
     },
     {
@@ -600,7 +600,7 @@
     },
     {
       "en": "hooks",
-      "ar": "الخُطّافات",
+      "ar": "خُطّافات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -765,7 +765,7 @@
     },
     {
       "en": "Limits",
-      "ar": "الحدود",
+      "ar": "حدود",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -800,7 +800,7 @@
     },
     {
       "en": "mod",
-      "ar": "التعديل",
+      "ar": "تعديل",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -845,12 +845,12 @@
     },
     {
       "en": "objects",
-      "ar": "الكائنات",
+      "ar": "كائنات",
       "firstPage": "aws--what-is-s3"
     },
     {
       "en": "observability",
-      "ar": "الرصدية",
+      "ar": "رصدية",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -915,7 +915,7 @@
     },
     {
       "en": "plugins",
-      "ar": "الإضافات",
+      "ar": "إضافات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -940,7 +940,7 @@
     },
     {
       "en": "prefix",
-      "ar": "البادئة",
+      "ar": "بادئة",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "en": "principal",
-      "ar": "المبدأ",
+      "ar": "مبدأ",
       "firstPage": "aws--iam-policy-solution"
     },
     {
@@ -1140,7 +1140,7 @@
     },
     {
       "en": "shadow",
-      "ar": "الظل",
+      "ar": "ظل",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -1165,7 +1165,7 @@
     },
     {
       "en": "skills",
-      "ar": "المهارات",
+      "ar": "مهارات",
       "firstPage": "ai-development-setup--claude-code-mods"
     },
     {
@@ -1190,7 +1190,7 @@
     },
     {
       "en": "stage",
-      "ar": "المرحلة",
+      "ar": "مرحلة",
       "firstPage": "aws--api-gateway-stages-and-custom-domains"
     },
     {
@@ -1255,7 +1255,7 @@
     },
     {
       "en": "The governor",
-      "ar": "الحاكم",
+      "ar": "حاكم",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -1265,7 +1265,7 @@
     },
     {
       "en": "thresholds",
-      "ar": "العتبات",
+      "ar": "عتبات",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -1325,7 +1325,7 @@
     },
     {
       "en": "versioning",
-      "ar": "الإصدارات",
+      "ar": "إصدارات",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -1360,7 +1360,7 @@
     },
     {
       "en": "writer",
-      "ar": "الكاتب",
+      "ar": "كاتب",
       "firstPage": "ai-development-setup--sentinels"
     }
   ]

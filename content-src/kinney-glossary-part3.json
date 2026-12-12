@@ -145,17 +145,17 @@
     },
     {
       "en": "accuracy",
-      "ar": "الدقة",
+      "ar": "دقة",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "actions",
-      "ar": "الإجراءات",
+      "ar": "إجراءات",
       "firstPage": "react-performance--separating-actions-from-state-two-contexts"
     },
     {
       "en": "agent",
-      "ar": "الوكيل",
+      "ar": "وكيل",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
@@ -175,7 +175,7 @@
     },
     {
       "en": "architecture",
-      "ar": "المعمارية",
+      "ar": "معمارية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -190,7 +190,7 @@
     },
     {
       "en": "assets",
-      "ar": "الأصول",
+      "ar": "أصول",
       "firstPage": "react-performance--index"
     },
     {
@@ -200,7 +200,7 @@
     },
     {
       "en": "attention",
-      "ar": "الانتباه",
+      "ar": "انتباه",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -340,7 +340,7 @@
     },
     {
       "en": "bias",
-      "ar": "التحيّز",
+      "ar": "تحيّز",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "en": "bloat",
-      "ar": "التضخّم",
+      "ar": "تضخّم",
       "firstPage": "react-performance--avoiding-unnecessary-dependencies"
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "en": "classification",
-      "ar": "التصنيف",
+      "ar": "تصنيف",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "en": "compiler",
-      "ar": "المصرّف",
+      "ar": "مصرّف",
       "firstPage": "react-performance--usememo-usecallback-in-react-19"
     },
     {
@@ -535,7 +535,7 @@
     },
     {
       "en": "components",
-      "ar": "المكوّنات",
+      "ar": "مكوّنات",
       "firstPage": "react-performance--index"
     },
     {
@@ -545,7 +545,7 @@
     },
     {
       "en": "composition",
-      "ar": "التكوين",
+      "ar": "تكوين",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -555,7 +555,7 @@
     },
     {
       "en": "compositor",
-      "ar": "المُركِّب",
+      "ar": "مُركِّب",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
@@ -600,7 +600,7 @@
     },
     {
       "en": "conditional",
-      "ar": "المشروطة",
+      "ar": "مشروطة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -625,7 +625,7 @@
     },
     {
       "en": "context",
-      "ar": "السياق",
+      "ar": "سياق",
       "firstPage": "react-performance--index"
     },
     {
@@ -860,7 +860,7 @@
     },
     {
       "en": "details",
-      "ar": "التفاصيل",
+      "ar": "تفاصيل",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -875,7 +875,7 @@
     },
     {
       "en": "diffing",
-      "ar": "المقارنة",
+      "ar": "مقارنة",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -965,7 +965,7 @@
     },
     {
       "en": "editing",
-      "ar": "التحرير",
+      "ar": "تحرير",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -990,7 +990,7 @@
     },
     {
       "en": "emit",
-      "ar": "الإخراج",
+      "ar": "إخراج",
       "firstPage": "react-typescript--tsconfig-deep-dive-react"
     },
     {
@@ -1005,7 +1005,7 @@
     },
     {
       "en": "encoding",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -1020,7 +1020,7 @@
     },
     {
       "en": "epochs",
-      "ar": "الحقب",
+      "ar": "حقب",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1045,7 +1045,7 @@
     },
     {
       "en": "escaping",
-      "ar": "التهريب",
+      "ar": "تهريب",
       "firstPage": "react-typescript--security-and-escaping-types"
     },
     {
@@ -1080,7 +1080,7 @@
     },
     {
       "en": "exhaustiveness",
-      "ar": "الشمول",
+      "ar": "شمول",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
@@ -1205,7 +1205,7 @@
     },
     {
       "en": "generation",
-      "ar": "التوليد",
+      "ar": "توليد",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1215,7 +1215,7 @@
     },
     {
       "en": "generator",
-      "ar": "المولّد",
+      "ar": "مولّد",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1245,7 +1245,7 @@
     },
     {
       "en": "hallucination",
-      "ar": "الهلوسة",
+      "ar": "هلوسة",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -1295,7 +1295,7 @@
     },
     {
       "en": "hydration",
-      "ar": "الترطيب",
+      "ar": "ترطيب",
       "firstPage": "react-performance--optimizing-server-side-rendering"
     },
     {
@@ -1375,7 +1375,7 @@
     },
     {
       "en": "instance",
-      "ar": "النسخة",
+      "ar": "نسخة",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -1425,7 +1425,7 @@
     },
     {
       "en": "keys",
-      "ar": "المفاتيح",
+      "ar": "مفاتيح",
       "firstPage": "react-performance--index"
     },
     {
@@ -1435,7 +1435,7 @@
     },
     {
       "en": "lanes",
-      "ar": "المسارات",
+      "ar": "مسارات",
       "firstPage": "react-performance--index"
     },
     {
@@ -1470,7 +1470,7 @@
     },
     {
       "en": "latents",
-      "ar": "الكوامن",
+      "ar": "كوامن",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1540,7 +1540,7 @@
     },
     {
       "en": "lighting",
-      "ar": "الإضاءة",
+      "ar": "إضاءة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1585,7 +1585,7 @@
     },
     {
       "en": "loss",
-      "ar": "الفقد",
+      "ar": "فقد",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -1650,7 +1650,7 @@
     },
     {
       "en": "masks",
-      "ar": "الأقنعة",
+      "ar": "أقنعة",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -1715,7 +1715,7 @@
     },
     {
       "en": "memory",
-      "ar": "الذاكرة",
+      "ar": "ذاكرة",
       "firstPage": "react-performance--avoiding-over-memoization"
     },
     {
@@ -1790,7 +1790,7 @@
     },
     {
       "en": "mutation",
-      "ar": "الطفرة",
+      "ar": "طفرة",
       "firstPage": "react-typescript--react-query-trpc"
     },
     {
@@ -1800,7 +1800,7 @@
     },
     {
       "en": "mutations",
-      "ar": "الطفرات",
+      "ar": "طفرات",
       "firstPage": "react-performance--apollo-client-optimization"
     },
     {
@@ -1820,7 +1820,7 @@
     },
     {
       "en": "network",
-      "ar": "الشبكة",
+      "ar": "شبكة",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
@@ -1830,7 +1830,7 @@
     },
     {
       "en": "noise",
-      "ar": "التشويش",
+      "ar": "تشويش",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1855,7 +1855,7 @@
     },
     {
       "en": "offsets",
-      "ar": "الإزاحات",
+      "ar": "إزاحات",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -1920,7 +1920,7 @@
     },
     {
       "en": "padding",
-      "ar": "الحشو",
+      "ar": "حشو",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -1940,7 +1940,7 @@
     },
     {
       "en": "parameters",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -1995,7 +1995,7 @@
     },
     {
       "en": "perplexity",
-      "ar": "الحيرة",
+      "ar": "حيرة",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2030,7 +2030,7 @@
     },
     {
       "en": "position",
-      "ar": "الموضع",
+      "ar": "موضع",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
@@ -2065,7 +2065,7 @@
     },
     {
       "en": "precision",
-      "ar": "الإحكام",
+      "ar": "إحكام",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2100,7 +2100,7 @@
     },
     {
       "en": "priority",
-      "ar": "الأولوية",
+      "ar": "أولوية",
       "firstPage": "react-performance--index"
     },
     {
@@ -2150,7 +2150,7 @@
     },
     {
       "en": "prompt",
-      "ar": "التوجيه",
+      "ar": "توجيه",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     {
       "en": "prompts",
-      "ar": "الأوامر",
+      "ar": "أوامر",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2170,7 +2170,7 @@
     },
     {
       "en": "props",
-      "ar": "الخصائص",
+      "ar": "خصائص",
       "firstPage": "react-performance--index"
     },
     {
@@ -2210,7 +2210,7 @@
     },
     {
       "en": "quantization",
-      "ar": "التكميم",
+      "ar": "تكميم",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2240,12 +2240,12 @@
     },
     {
       "en": "randomness",
-      "ar": "العشوائية",
+      "ar": "عشوائية",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "ranked",
-      "ar": "المرتّبة",
+      "ar": "مرتّبة",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
@@ -2275,7 +2275,7 @@
     },
     {
       "en": "recall",
-      "ar": "الاستدعاء",
+      "ar": "استدعاء",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -2360,12 +2360,12 @@
     },
     {
       "en": "repetition",
-      "ar": "التكرار",
+      "ar": "تكرار",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "repetition penalties",
-      "ar": "العقوبات",
+      "ar": "عقوبات",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2445,12 +2445,12 @@
     },
     {
       "en": "schedulers",
-      "ar": "المجدولات",
+      "ar": "مجدولات",
       "firstPage": "python-ai--image-generation"
     },
     {
       "en": "schema",
-      "ar": "المخطّط",
+      "ar": "مخطّط",
       "firstPage": "react-typescript--data-fetching-and-runtime-validation"
     },
     {
@@ -2465,7 +2465,7 @@
     },
     {
       "en": "seeds",
-      "ar": "البذور",
+      "ar": "بذور",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -2475,7 +2475,7 @@
     },
     {
       "en": "selector",
-      "ar": "المحدِّد",
+      "ar": "محدِّد",
       "firstPage": "react-performance--context-api-performance-pitfalls"
     },
     {
@@ -2525,7 +2525,7 @@
     },
     {
       "en": "servers",
-      "ar": "الخوادم",
+      "ar": "خوادم",
       "firstPage": "react-performance--index"
     },
     {
@@ -2580,7 +2580,7 @@
     },
     {
       "en": "slicing",
-      "ar": "التقطيع",
+      "ar": "تقطيع",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2590,7 +2590,7 @@
     },
     {
       "en": "slot",
-      "ar": "الخانة",
+      "ar": "خانة",
       "firstPage": "react-typescript--compound-components-and-slots-typing"
     },
     {
@@ -2700,7 +2700,7 @@
     },
     {
       "en": "streaming",
-      "ar": "التدفق",
+      "ar": "تدفق",
       "firstPage": "react-performance--streaming-ssr-optimization"
     },
     {
@@ -2715,7 +2715,7 @@
     },
     {
       "en": "strictness",
-      "ar": "الصرامة",
+      "ar": "صرامة",
       "firstPage": "react-typescript--strictness-options-for-react"
     },
     {
@@ -2725,7 +2725,7 @@
     },
     {
       "en": "style",
-      "ar": "الأسلوب",
+      "ar": "أسلوب",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2735,7 +2735,7 @@
     },
     {
       "en": "subject",
-      "ar": "الموضوع",
+      "ar": "موضوع",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2795,7 +2795,7 @@
     },
     {
       "en": "temperature",
-      "ar": "الحرارة",
+      "ar": "حرارة",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2850,7 +2850,7 @@
     },
     {
       "en": "throttle",
-      "ar": "الخنق",
+      "ar": "خنق",
       "firstPage": "react-performance--index"
     },
     {
@@ -2890,7 +2890,7 @@
     },
     {
       "en": "tokenization",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -2955,7 +2955,7 @@
     },
     {
       "en": "transitions",
-      "ar": "الانتقالات",
+      "ar": "انتقالات",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -2965,12 +2965,12 @@
     },
     {
       "en": "truncation",
-      "ar": "البتر",
+      "ar": "بتر",
       "firstPage": "python-ai--tokenization"
     },
     {
       "en": "truthiness",
-      "ar": "الصحّة",
+      "ar": "صحّة",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
@@ -3070,7 +3070,7 @@
     },
     {
       "en": "upscaling",
-      "ar": "التكبير",
+      "ar": "تكبير",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -3115,7 +3115,7 @@
     },
     {
       "en": "values",
-      "ar": "القيم",
+      "ar": "قيم",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -3155,7 +3155,7 @@
     },
     {
       "en": "warpers",
-      "ar": "المحوّلات",
+      "ar": "محوّلات",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -3175,7 +3175,7 @@
     },
     {
       "en": "weights",
-      "ar": "الأوزان",
+      "ar": "أوزان",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -3185,12 +3185,12 @@
     },
     {
       "en": "when to use",
-      "ar": "التبرير",
+      "ar": "تبرير",
       "firstPage": "react-performance--index"
     },
     {
       "en": "widening",
-      "ar": "التوسيع",
+      "ar": "توسيع",
       "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
@@ -3215,7 +3215,7 @@
     },
     {
       "en": "worker",
-      "ar": "العامل",
+      "ar": "عامل",
       "firstPage": "react-performance--offscreen-canvas-webgl"
     },
     {
@@ -3230,7 +3230,7 @@
     },
     {
       "en": "yielding",
-      "ar": "التنازل",
+      "ar": "تنازل",
       "firstPage": "react-performance--index"
     },
     {
@@ -3240,7 +3240,7 @@
     },
     {
       "en": "batching",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "python-ai--decoders"
     }
   ],
