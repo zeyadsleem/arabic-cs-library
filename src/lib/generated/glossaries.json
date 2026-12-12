@@ -10099,7 +10099,7 @@
       },
       {
         "en": "lexical grammar",
-        "ar": "قواعدها معجمية",
+        "ar": "القواعد المعجمية",
         "firstPage": "scanning--index",
         "firstSection": "Scanning"
       },
@@ -10995,7 +10995,7 @@
       },
       {
         "en": "runtime",
-        "ar": "بيئة التشغيل",
+        "ar": "وقت التشغيل",
         "firstPage": "introduction--index",
         "firstSection": "Introduction"
       },
@@ -11199,7 +11199,7 @@
       },
       {
         "en": "stack trace",
-        "ar": "تتبّع كامل للمكدّس",
+        "ar": "تتبّع المكدّس",
         "firstPage": "types-of-values--index",
         "firstSection": "Types of Values"
       },
