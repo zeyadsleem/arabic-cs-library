@@ -40,6 +40,16 @@
       "added": "2026-12-12",
       "sha256": "66418ce614fb59eb3d7fbececeb7ca2ff5f23f77eba8a66367d409c53b549341"
     },
+    "/book/backend-first-principles/benefits/index/": {
+      "label": "الفيديو الرابع · ما تكسبه من المبادئ الأولى",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--benefits--index.mp4",
+      "poster": "/media/backend-first-principles/benefits--index-poster.jpg",
+      "captions": "/media/backend-first-principles/benefits--index.ar.vtt",
+      "duration": "3:03",
+      "bytes": 4796676,
+      "sha256": "5555517d54a48c26d9f749265db1a334f0e6ae607a7706888f68da7a461d41d9",
+      "added": "2026-12-12"
+    },
     "/book/backend-first-principles/path/index/": {
       "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--path--index.mp4",
@@ -380,6 +390,16 @@
       "duration": "2:53",
       "bytes": 5997231,
       "sha256": "c5636e643e9e97ef95d61ccb6dcc9409be548235c14514f586d55670f0585de2",
+      "added": "2026-12-12"
+    },
+    "/book/kinney/aws/index/": {
+      "label": "الفيديو الأول · النشر على AWS طبقةً طبقة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--aws--index.mp4",
+      "poster": "/media/kinney/aws--index-poster.jpg",
+      "captions": "/media/kinney/aws--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4002644,
+      "sha256": "63e36c7b02716013ca747faf99454d2f8f1aafb08226f0059d3ed13b1b2608a6",
       "added": "2026-12-12"
     },
     "/book/kinney/enterprise-ui/monoliths-microfrontends-and-monorepos/": {
