@@ -160,5 +160,14 @@
       "virtual machine"
     ],
     "reason": "VM is the acronym of virtual machine, and classes-and-instances and introduction gloss both آلة افتراضية; one concept, the short form and its expansion"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "جامع القمامة الدقيق",
+    "en": [
+      "precise garbage collector",
+      "precise GC"
+    ],
+    "reason": "precise GC is the short form of precise garbage collector, and superclasses:577 and garbage-collection:58 gloss both جامع القمامة الدقيق; one collector, two English names"
   }
 ]

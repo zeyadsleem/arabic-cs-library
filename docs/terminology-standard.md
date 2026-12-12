@@ -730,6 +730,16 @@ records are printed, never silent, and neither is a way to clear a count: the
 page check above comes first, and a pair whose pages write a distinct name is a
 row correction instead.
 
+**Should a duplicate row be merged? No.** The two rows stay and the pair is
+recorded. A merge deletes an English name from the glossary, and the glossary
+page renders only `en`, `ar` and `firstPage`, so the note that was supposed to
+carry the dropped name is invisible to the reader: someone who meets the term on
+a page and looks it up finds nothing, and the page's own gloss is stranded in
+NOT IN THE GLOSSARY. Restoring a row and recording its pair keeps both English
+names findable, and the reason lives where the gate reads it. Four rows merged on
+2026-12-12 were restored for this reason, and it is the pattern for any further
+duplicate.
+
 ### The same question asked of one row: a leading ال that is not the article
 
 Before a row is read as carrying a definite article, read it aloud as a
