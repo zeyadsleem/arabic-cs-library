@@ -86,6 +86,8 @@ sense appears on that page.
 | scale | المقياس | a graduated set of sizes or values | المقياس | the sentence is about a scale a utility reads from, such as "a comprehensive scale of font size utilities"; kinney's text-styles page is the reference |
 | spacing | التباعد | the spacing scale a design system defines, its tokens and the utility family | التباعد | the sentence names the scale, a spacing token or variable, or the utilities as a family |
 | spacing | المسافة | a concrete distance between two things in a sentence | المسافة | the sentence says how far apart two things are, or what a space-* or gap-* utility sets |
+| mac | التحكّم في الوصول إلى الوسيط | Media Access Control: the protocol that arbitrates a shared link | التحكّم في الوصول إلى الوسيط | the sentence is about Ethernet, collisions, or who may transmit on a shared link |
+| mac | رمز مصادقة رسائل | Message Authentication Code: the integrity tag a key produces | رمز مصادقة رسائل | the sentence is about authentication, a tag, or a key rather than about a link |
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant
