@@ -1,3 +1,2 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
-/book/network-security/principles/index/	network-security	network-security--principles--index.mp4	3:17	4919962	13c7860c48d730ccda5c0ace1a8d24386e01963ad70930607ffecbc9f017e0c0	الفيديو الأول · مبادئ تصميم الشبكات	video/pending-media/network-security/network-security--principles--index-poster-eb4bd33b.jpg	video/pending-media/network-security/network-security--principles--index.ar-1f2d0296.vtt	video/specs/network-security/principles.json
