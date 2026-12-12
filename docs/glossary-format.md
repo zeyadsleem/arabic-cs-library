@@ -122,6 +122,13 @@ glossary and writes none.
 So before a headword pass, check which kind of course you are in. For a generated one the edit
 goes in `content-src/`; for the rest it goes in the file.
 
+One count reads as a defect and is not: `postgres-internals` keeps two rows, `التزام` and
+`التزام على مرحلتين`, that begin with `ال`. In both, those two letters open a form-VIII masdar
+(اِفتِعال from لزم), not a definite article, so the row is already bare and the count is counting
+letters. The same reading is behind the `hpbn` row `التقاط الصوت والفيديو عبر getUserMedia`
+above; it is written here too because `postgres-internals` is inside the programme and a reader
+looking for its two rows would not think to look in a section about a course that is out of it.
+
 After any content edit, and before quoting a count: run `pnpm content`, confirm
 `git status --porcelain` is empty, then recount. A number taken before the build is a claim about
 a tree that no longer exists, which is how three kinney pull requests in December reported a count
