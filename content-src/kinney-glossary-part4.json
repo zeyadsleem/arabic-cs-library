@@ -41,7 +41,7 @@
     },
     {
       "en": "accessible name",
-      "ar": "الاسم المتاح",
+      "ar": "اسم متاح",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -65,13 +65,13 @@
     },
     {
       "en": "annotations",
-      "ar": "التعليقات التوضيحية",
+      "ar": "تعليقات توضيحية",
       "firstPage": "self-testing-ai-agents--test-step-tags-annotations",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "anti-patterns",
-      "ar": "الأنماط المضادة",
+      "ar": "أنماط مضادة",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -113,7 +113,7 @@
     },
     {
       "en": "boolean probes",
-      "ar": "المجسّات المنطقية",
+      "ar": "مجسّات منطقية",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
@@ -197,7 +197,7 @@
     },
     {
       "en": "dialog",
-      "ar": "النافذة الحوارية",
+      "ar": "نافذة حوارية",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -293,7 +293,7 @@
     },
     {
       "en": "graph",
-      "ar": "الرسم البياني",
+      "ar": "رسم بياني",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
@@ -323,19 +323,19 @@
     },
     {
       "en": "helpers",
-      "ar": "الأدوات المساعدة",
+      "ar": "أدوات مساعدة",
       "firstPage": "self-testing-ai-agents--refactor-shelf-fixtures-solution",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "hidden state",
-      "ar": "الحالة المخفية",
+      "ar": "حالة مخفية",
       "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
       "en": "hierarchy",
-      "ar": "التسلسل الهرمي",
+      "ar": "تسلسل هرمي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -395,7 +395,7 @@
     },
     {
       "en": "mocks",
-      "ar": "البدائل المُحاكاة",
+      "ar": "بدائل مُحاكاة",
       "firstPage": "self-testing-ai-agents--mocking-browser-apis",
       "firstSection": "self-testing-ai-agents"
     },
@@ -473,7 +473,7 @@
     },
     {
       "en": "quarantine",
-      "ar": "الحجر الصحي",
+      "ar": "حجر صحي",
       "firstPage": "self-testing-ai-agents--flaky-test-triage",
       "firstSection": "self-testing-ai-agents"
     },
@@ -503,7 +503,7 @@
     },
     {
       "en": "regex",
-      "ar": "التعبير النمطي",
+      "ar": "تعبير نمطي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
       "firstSection": "self-testing-ai-agents"
     },
@@ -659,7 +659,7 @@
     },
     {
       "en": "strict mode",
-      "ar": "الوضع الصارم",
+      "ar": "وضع صارم",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
       "firstSection": "self-testing-ai-agents"
     },
@@ -713,7 +713,7 @@
     },
     {
       "en": "timeline",
-      "ar": "الخط الزمني",
+      "ar": "خط زمني",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
       "firstSection": "self-testing-ai-agents"
     },
@@ -749,7 +749,7 @@
     },
     {
       "en": "visual regression",
-      "ar": "الانحدار البصري",
+      "ar": "انحدار بصري",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
       "firstSection": "self-testing-ai-agents"
     },

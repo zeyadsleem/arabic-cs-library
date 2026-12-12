@@ -175,7 +175,7 @@
     },
     {
       "en": "break-glass",
-      "ar": "الزجاج المكسور",
+      "ar": "زجاج مكسور",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -260,12 +260,12 @@
     },
     {
       "en": "caching",
-      "ar": "التخزين المؤقت",
+      "ar": "تخزين مؤقت",
       "firstPage": "aws--rest-apis-vs-http-apis"
     },
     {
       "en": "capstone app",
-      "ar": "التطبيق الختامي",
+      "ar": "تطبيق ختامي",
       "firstPage": "aws--index"
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "en": "explicit deny",
-      "ar": "المنع الصريح",
+      "ar": "منع صريح",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -540,7 +540,7 @@
     },
     {
       "en": "Free Tier",
-      "ar": "الطبقة المجانية",
+      "ar": "طبقة مجانية",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -860,7 +860,7 @@
     },
     {
       "en": "optimistic concurrency",
-      "ar": "التزامن المتفائل",
+      "ar": "تزامن متفائل",
       "firstPage": "aws--dynamodb-reading-and-writing-data"
     },
     {
@@ -1065,17 +1065,17 @@
     },
     {
       "en": "Reverse mode",
-      "ar": "الوضع العكسي",
+      "ar": "وضع عكسي",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
       "en": "Rollout",
-      "ar": "الإطلاق التدريجي",
+      "ar": "إطلاق تدريجي",
       "firstPage": "ai-development-setup--jev"
     },
     {
       "en": "root user",
-      "ar": "المستخدم الجذر",
+      "ar": "مستخدم الجذر",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -1130,7 +1130,7 @@
     },
     {
       "en": "service principal",
-      "ar": "المبدأ الخدمي",
+      "ar": "مبدأ خدمي",
       "firstPage": "aws--origin-access-control-for-s3"
     },
     {
@@ -1240,7 +1240,7 @@
     },
     {
       "en": "Subagents",
-      "ar": "الوكلاء الفرعيون",
+      "ar": "وكلاء فرعيون",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {

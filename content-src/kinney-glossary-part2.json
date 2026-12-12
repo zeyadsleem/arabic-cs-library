@@ -15,7 +15,7 @@
     },
     {
       "en": "AI",
-      "ar": "الذكاء الاصطناعي",
+      "ar": "ذكاء اصطناعي",
       "firstPage": "enterprise-ui--ai-integration-patterns"
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "en": "auto layout",
-      "ar": "التخطيط التلقائي",
+      "ar": "تخطيط تلقائي",
       "firstPage": "figma--creating-a-callout-component"
     },
     {
       "en": "backend",
-      "ar": "الواجهة الخلفية",
+      "ar": "واجهة خلفية",
       "firstPage": "openclaw--acpx-runtime-plugin"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "en": "caching",
-      "ar": "التخزين المؤقت",
+      "ar": "تخزين مؤقت",
       "firstPage": "enterprise-ui--turborepo"
     },
     {
@@ -236,7 +236,7 @@
     },
     {
       "en": "dark mode",
-      "ar": "الوضع الداكن",
+      "ar": "وضع داكن",
       "firstPage": "figma--variables"
     },
     {
@@ -251,7 +251,7 @@
     },
     {
       "en": "decorator metadata",
-      "ar": "المزيّنات الوصفية",
+      "ar": "مزيّنات وصفية",
       "firstPage": "full-stack-typescript--class-validator-class-transformer-express"
     },
     {
@@ -406,7 +406,7 @@
     },
     {
       "en": "Heartbeat",
-      "ar": "النبضة الدورية",
+      "ar": "نبضة دورية",
       "firstPage": "openclaw--automation-ideas"
     },
     {
@@ -426,7 +426,7 @@
     },
     {
       "en": "hot module replacement",
-      "ar": "الاستبدال الحار",
+      "ar": "استبدال حار",
       "firstPage": "enterprise-ui--rspack-webpack-and-vite"
     },
     {
@@ -531,7 +531,7 @@
     },
     {
       "en": "microfrontends",
-      "ar": "الواجهات المصغّرة",
+      "ar": "واجهات مصغّرة",
       "firstPage": "enterprise-ui--build-time-microfrontends"
     },
     {
@@ -706,7 +706,7 @@
     },
     {
       "en": "recursive resolvers",
-      "ar": "المحلّلات العودية",
+      "ar": "محلّلات عودية",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
@@ -821,7 +821,7 @@
     },
     {
       "en": "semantic retrieval",
-      "ar": "الاسترجاع الدلالي",
+      "ar": "استرجاع دلالي",
       "firstPage": "openclaw--demonstrating-openclaw-memory"
     },
     {
@@ -851,12 +851,12 @@
     },
     {
       "en": "shared dependencies",
-      "ar": "الاعتمادات المشتركة",
+      "ar": "اعتمادات مشتركة",
       "firstPage": "enterprise-ui--module-federation"
     },
     {
       "en": "shared modules",
-      "ar": "الوحدات المشتركة",
+      "ar": "وحدات مشتركة",
       "firstPage": "enterprise-ui--module-federation"
     },
     {
@@ -866,7 +866,7 @@
     },
     {
       "en": "standalone mode",
-      "ar": "النمط المستقل",
+      "ar": "نمط مستقل",
       "firstPage": "enterprise-ui--standalone-remotes"
     },
     {
@@ -876,7 +876,7 @@
     },
     {
       "en": "standing intents",
-      "ar": "النوايا القائمة",
+      "ar": "نوايا قائمة",
       "firstPage": "openclaw--choosing-an-orchestration-tool"
     },
     {

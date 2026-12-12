@@ -47,13 +47,13 @@
     },
     {
       "en": "arbitrary value",
-      "ar": "القيمة التعسّفية",
+      "ar": "قيمة تعسّفية",
       "firstPage": "tailwind--caret-and-accent-color",
       "firstSection": "tailwind"
     },
     {
       "en": "arbitrary values",
-      "ar": "القيم التعسّفية",
+      "ar": "قيم تعسّفية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -173,7 +173,7 @@
     },
     {
       "en": "built-in snippets",
-      "ar": "المقتطفات المدمجة",
+      "ar": "مقتطفات مدمجة",
       "firstPage": "visual-studio-code--snippets-libraries-and-extensions",
       "firstSection": "visual-studio-code"
     },
@@ -257,7 +257,7 @@
     },
     {
       "en": "compound tasks",
-      "ar": "المهام المركّبة",
+      "ar": "مهام مركّبة",
       "firstPage": "visual-studio-code--compound-tasks-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -311,7 +311,7 @@
     },
     {
       "en": "CSS Anchor Positioning",
-      "ar": "التموضع بالمرساة",
+      "ar": "تموضع بالمرساة",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -329,7 +329,7 @@
     },
     {
       "en": "custom properties",
-      "ar": "الخصائص المخصّصة",
+      "ar": "خصائص مخصّصة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -401,25 +401,25 @@
     },
     {
       "en": "discrete properties",
-      "ar": "الخصائص المتقطّعة",
+      "ar": "خصائص متقطّعة",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "dynamic properties",
-      "ar": "الخصائص الديناميكية",
+      "ar": "خصائص ديناميكية",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
     {
       "en": "edge case",
-      "ar": "الحالة الحدّية",
+      "ar": "حالة حدّية",
       "firstPage": "testing--strategies-for-testing-conditional-logic",
       "firstSection": "testing"
     },
     {
       "en": "edge cases",
-      "ar": "الحالات الحدّية",
+      "ar": "حالات حدّية",
       "firstPage": "testing--the-basics",
       "firstSection": "testing"
     },
@@ -527,7 +527,7 @@
     },
     {
       "en": "flaky tests",
-      "ar": "الاختبارات المتذبذبة",
+      "ar": "اختبارات متذبذبة",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -563,7 +563,7 @@
     },
     {
       "en": "future-proofing",
-      "ar": "الاستعداد للمستقبل",
+      "ar": "استعداد للمستقبل",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
@@ -587,7 +587,7 @@
     },
     {
       "en": "global objects",
-      "ar": "الكائنات العامة",
+      "ar": "كائنات عامة",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
@@ -629,7 +629,7 @@
     },
     {
       "en": "happy path",
-      "ar": "المسار السعيد",
+      "ar": "مسار سعيد",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -683,7 +683,7 @@
     },
     {
       "en": "initial value",
-      "ar": "القيمة الأولية",
+      "ar": "قيمة أولية",
       "firstPage": "tailwind--at-property",
       "firstSection": "tailwind"
     },
@@ -743,7 +743,7 @@
     },
     {
       "en": "maintainability",
-      "ar": "القابلية للصيانة",
+      "ar": "قابلية للصيانة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -779,7 +779,7 @@
     },
     {
       "en": "mock",
-      "ar": "البديل المُحاكى",
+      "ar": "بديل مُحاكى",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -803,7 +803,7 @@
     },
     {
       "en": "mocks",
-      "ar": "البدائل المُحاكاة",
+      "ar": "بدائل مُحاكاة",
       "firstPage": "testing--testing-local-storage",
       "firstSection": "testing"
     },
@@ -851,7 +851,7 @@
     },
     {
       "en": "nested snippets",
-      "ar": "المقتطفات المتداخلة",
+      "ar": "مقتطفات متداخلة",
       "firstPage": "visual-studio-code--advanced-snippet-techniques-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -1007,7 +1007,7 @@
     },
     {
       "en": "regular expressions",
-      "ar": "التعبيرات النمطية",
+      "ar": "تعبيرات نمطية",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
@@ -1109,7 +1109,7 @@
     },
     {
       "en": "setup and teardown",
-      "ar": "التهيئة والتفكيك",
+      "ar": "تهيئة وتفكيك",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -1127,7 +1127,7 @@
     },
     {
       "en": "single responsibility",
-      "ar": "المسؤولية الواحدة",
+      "ar": "مسؤولية واحدة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -1187,7 +1187,7 @@
     },
     {
       "en": "strict equality",
-      "ar": "المساواة الصارمة",
+      "ar": "مساواة صارمة",
       "firstPage": "testing--beyond-strict-equality",
       "firstSection": "testing"
     },
@@ -1205,13 +1205,13 @@
     },
     {
       "en": "subgrids",
-      "ar": "الشبكات الفرعية",
+      "ar": "شبكات فرعية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
     {
       "en": "tasks",
-      "ar": "المهام المخصّصة",
+      "ar": "مهام مخصّصة",
       "firstPage": "visual-studio-code--keybindings-for-snippets-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -1229,7 +1229,7 @@
     },
     {
       "en": "template literals",
-      "ar": "القوالب النصية",
+      "ar": "قوالب نصية",
       "firstPage": "tailwind--clsx-and-tailwind-merge",
       "firstSection": "tailwind"
     },
@@ -1241,7 +1241,7 @@
     },
     {
       "en": "test doubles",
-      "ar": "البدائل الاختبارية",
+      "ar": "بدائل اختبارية",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -1283,7 +1283,7 @@
     },
     {
       "en": "top layer",
-      "ar": "الطبقة العلوية",
+      "ar": "طبقة علوية",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },

@@ -180,7 +180,7 @@
     },
     {
       "en": "art direction",
-      "ar": "التوجيه الفني",
+      "ar": "توجيه فني",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
@@ -240,7 +240,7 @@
     },
     {
       "en": "automatic batching",
-      "ar": "التجميع التلقائي",
+      "ar": "تجميع تلقائي",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "en": "backpressure",
-      "ar": "الضغط العكسي",
+      "ar": "ضغط عكسي",
       "firstPage": "react-performance--real-time-scale-strategies"
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "en": "barrel export",
-      "ar": "التصدير البرميلي",
+      "ar": "تصدير برميلي",
       "firstPage": "react-typescript--monorepos-and-shared-ui-types"
     },
     {
@@ -290,12 +290,12 @@
     },
     {
       "en": "base model",
-      "ar": "النموذج الأساسي",
+      "ar": "نموذج أساسي",
       "firstPage": "python-ai--fine-tuning"
     },
     {
       "en": "base models",
-      "ar": "النماذج الأساسية",
+      "ar": "نماذج أساسية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "en": "beam search",
-      "ar": "البحث الشُّعاعي",
+      "ar": "بحث شُّعاعي",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -400,7 +400,7 @@
     },
     {
       "en": "caching",
-      "ar": "التخزين المؤقت",
+      "ar": "تخزين مؤقت",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -420,12 +420,12 @@
     },
     {
       "en": "cascading delete",
-      "ar": "الحذف المتتالي",
+      "ar": "حذف متتالي",
       "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
       "en": "causal attention",
-      "ar": "الانتباه السببي",
+      "ar": "انتباه سببي",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -435,7 +435,7 @@
     },
     {
       "en": "causal masks",
-      "ar": "الأقنعة السببية",
+      "ar": "أقنعة سببية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -560,12 +560,12 @@
     },
     {
       "en": "compound component",
-      "ar": "المكوّن المركّب",
+      "ar": "مكوّن مركّب",
       "firstPage": "react-typescript--compound-components-and-slots-typing"
     },
     {
       "en": "compound components",
-      "ar": "المكوّنات المركّبة",
+      "ar": "مكوّنات مركّبة",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
@@ -590,7 +590,7 @@
     },
     {
       "en": "concurrent Mode",
-      "ar": "الوضع المتزامن",
+      "ar": "وضع متزامن",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -605,7 +605,7 @@
     },
     {
       "en": "conditional types",
-      "ar": "الأنواع الشرطية",
+      "ar": "أنواع شرطية",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       "en": "connection preconnect",
-      "ar": "الاتصال المسبق",
+      "ar": "اتصال مسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
@@ -645,7 +645,7 @@
     },
     {
       "en": "contextual typing",
-      "ar": "الكتابة السياقية",
+      "ar": "كتابة سياقية",
       "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
@@ -695,7 +695,7 @@
     },
     {
       "en": "cross-attention",
-      "ar": "الانتباه المتقاطع",
+      "ar": "انتباه متقاطع",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -705,7 +705,7 @@
     },
     {
       "en": "current state",
-      "ar": "الحالة الحالية",
+      "ar": "حالة حالية",
       "firstPage": "react-performance--index"
     },
     {
@@ -765,7 +765,7 @@
     },
     {
       "en": "debounced validation",
-      "ar": "التحقّق المؤجَّل",
+      "ar": "تحقّق مؤجَّل",
       "firstPage": "react-typescript--forms-actions-and-useactionstate"
     },
     {
@@ -785,7 +785,7 @@
     },
     {
       "en": "decoder-only",
-      "ar": "المفكّك فقط",
+      "ar": "مفكّك فقط",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -810,17 +810,17 @@
     },
     {
       "en": "deep comparison",
-      "ar": "المقارنة العميقة",
+      "ar": "مقارنة عميقة",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
     },
     {
       "en": "deep equality",
-      "ar": "التساوي العميق",
+      "ar": "تساوي عميق",
       "firstPage": "react-performance--identity-stability-props"
     },
     {
       "en": "deferred values",
-      "ar": "القيم المؤجَّلة",
+      "ar": "قيم مؤجَّلة",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -900,12 +900,12 @@
     },
     {
       "en": "discriminated union",
-      "ar": "الاتحاد المميّز",
+      "ar": "اتحاد مميّز",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
       "en": "discriminated unions",
-      "ar": "الاتحادات المتمايزة",
+      "ar": "اتحادات متمايزة",
       "firstPage": "react-performance--useactionstate-performance"
     },
     {
@@ -940,7 +940,7 @@
     },
     {
       "en": "double loading",
-      "ar": "التحميل المزدوج",
+      "ar": "تحميل مزدوج",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "en": "early stopping",
-      "ar": "الإيقاف المبكر",
+      "ar": "إيقاف مبكر",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -975,7 +975,7 @@
     },
     {
       "en": "efficient transformers",
-      "ar": "المحوّلات الفعّالة",
+      "ar": "محوّلات فعّالة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -1090,7 +1090,7 @@
     },
     {
       "en": "expensive computations",
-      "ar": "الحسابات المكلفة",
+      "ar": "حسابات مكلفة",
       "firstPage": "react-performance--index"
     },
     {
@@ -1100,17 +1100,17 @@
     },
     {
       "en": "extractive answering",
-      "ar": "الإجابة الاستخراجية",
+      "ar": "إجابة استخراجية",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "fast refresh",
-      "ar": "التحديث السريع",
+      "ar": "تحديث سريع",
       "firstPage": "react-typescript--vite-react-typescript-optimization"
     },
     {
       "en": "fast tokenizers",
-      "ar": "المُرمِّزات السريعة",
+      "ar": "مُرمِّزات سريعة",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -1125,7 +1125,7 @@
     },
     {
       "en": "fine-tuning",
-      "ar": "الضبط الدقيق",
+      "ar": "ضبط دقيق",
       "firstPage": "python-ai--fine-tuning"
     },
     {
@@ -1160,7 +1160,7 @@
     },
     {
       "en": "forward process",
-      "ar": "العملية الأمامية",
+      "ar": "عملية أمامية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -1180,7 +1180,7 @@
     },
     {
       "en": "frozen weights",
-      "ar": "الأوزان المجمّدة",
+      "ar": "أوزان مجمّدة",
       "firstPage": "python-ai--dreambooth"
     },
     {
@@ -1210,7 +1210,7 @@
     },
     {
       "en": "generative answering",
-      "ar": "الإجابة التوليدية",
+      "ar": "إجابة توليدية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -1235,7 +1235,7 @@
     },
     {
       "en": "greedy search",
-      "ar": "البحث الجشع",
+      "ar": "بحث جشع",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -1255,7 +1255,7 @@
     },
     {
       "en": "hardware acceleration",
-      "ar": "التسريع بالعتاد",
+      "ar": "تسريع بالعتاد",
       "firstPage": "react-performance--animation-performance"
     },
     {
@@ -1325,7 +1325,7 @@
     },
     {
       "en": "iframe",
-      "ar": "الإطار المدمج",
+      "ar": "إطار مدمج",
       "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
@@ -1345,7 +1345,7 @@
     },
     {
       "en": "imperative handle",
-      "ar": "المقبض الإجرائي",
+      "ar": "مقبض إجرائي",
       "firstPage": "react-typescript--useref-and-imperative-handles"
     },
     {
@@ -1450,7 +1450,7 @@
     },
     {
       "en": "latent",
-      "ar": "التمثيل الكامن",
+      "ar": "تمثيل كامن",
       "firstPage": "python-ai--image-to-image"
     },
     {
@@ -1500,12 +1500,12 @@
     },
     {
       "en": "lazy loading",
-      "ar": "التحميل الكسول",
+      "ar": "تحميل كسول",
       "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
       "en": "learned embeddings",
-      "ar": "التضمينات المتعلَّمة",
+      "ar": "تضمينات متعلَّمة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -1560,12 +1560,12 @@
     },
     {
       "en": "linting",
-      "ar": "الفحص الساكن",
+      "ar": "فحص ساكن",
       "firstPage": "react-typescript--setting-up-linting-and-formatting"
     },
     {
       "en": "local storage",
-      "ar": "التخزين المحلي",
+      "ar": "تخزين محلي",
       "firstPage": "react-performance--derived-vs-stored-state"
     },
     {
@@ -1575,12 +1575,12 @@
     },
     {
       "en": "logits processors وwarpers",
-      "ar": "المعالجات والمحوّلات",
+      "ar": "معالجات ومحوّلات",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "long tasks",
-      "ar": "المهام الطويلة",
+      "ar": "مهام طويلة",
       "firstPage": "react-performance--index"
     },
     {
@@ -1615,7 +1615,7 @@
     },
     {
       "en": "main thread",
-      "ar": "الخيط الرئيسي",
+      "ar": "خيط رئيسي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
@@ -1630,7 +1630,7 @@
     },
     {
       "en": "mapped types",
-      "ar": "الأنواع المُسقطة",
+      "ar": "أنواع مُسقطة",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
@@ -1660,7 +1660,7 @@
     },
     {
       "en": "max length",
-      "ar": "الطول الأقصى",
+      "ar": "طول أقصى",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -1729,18 +1729,13 @@
       "firstPage": "python-ai--fine-tuning"
     },
     {
-      "en": "micro-frontend",
-      "ar": "الواجهة المصغّرة",
-      "firstPage": "react-performance--micro-frontend-performance"
-    },
-    {
       "en": "min/max length",
       "ar": "الحد الأدنى/الأقصى للطول",
       "firstPage": "python-ai--decoders"
     },
     {
       "en": "mixed precision",
-      "ar": "الدقة المختلطة",
+      "ar": "دقة مختلطة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -1810,7 +1805,7 @@
     },
     {
       "en": "named export",
-      "ar": "التصدير المسمّى",
+      "ar": "تصدير مسمّى",
       "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
@@ -1870,17 +1865,17 @@
     },
     {
       "en": "optimistic state",
-      "ar": "الحالة المتفائلة",
+      "ar": "حالة متفائلة",
       "firstPage": "react-typescript--useoptimistic-typed-optimism"
     },
     {
       "en": "optimistic update",
-      "ar": "التحديث المتفائل",
+      "ar": "تحديث متفائل",
       "firstPage": "react-typescript--updating-todos-optimistic"
     },
     {
       "en": "optimistic updates",
-      "ar": "التحديثات المتفائلة",
+      "ar": "تحديثات متفائلة",
       "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
@@ -1905,7 +1900,7 @@
     },
     {
       "en": "overloads",
-      "ar": "التحميلات الزائدة",
+      "ar": "تحميلات زائدة",
       "firstPage": "react-typescript--prop-combinations-and-unions"
     },
     {
@@ -1930,7 +1925,7 @@
     },
     {
       "en": "pagination",
-      "ar": "الترقيم الصفحي",
+      "ar": "ترقيم صفحي",
       "firstPage": "react-typescript--fetching-data-usestate"
     },
     {
@@ -1975,7 +1970,7 @@
     },
     {
       "en": "pending updates",
-      "ar": "التحديثات المعلّقة",
+      "ar": "تحديثات معلّقة",
       "firstPage": "react-performance--index"
     },
     {
@@ -2040,7 +2035,7 @@
     },
     {
       "en": "positional heads",
-      "ar": "الرؤوس الموضعية",
+      "ar": "رؤوس موضعية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2070,22 +2065,22 @@
     },
     {
       "en": "prefetching",
-      "ar": "الجلب المسبق",
+      "ar": "جلب مسبق",
       "firstPage": "react-typescript--react-query-trpc"
     },
     {
       "en": "preinit",
-      "ar": "التهيئة المسبقة",
+      "ar": "تهيئة مسبقة",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
       "en": "preload",
-      "ar": "التحميل المسبق",
+      "ar": "تحميل مسبق",
       "firstPage": "react-performance--resource-preloading-apis"
     },
     {
       "en": "prerendering",
-      "ar": "التصيير المسبق",
+      "ar": "تصيير مسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
@@ -2120,7 +2115,7 @@
     },
     {
       "en": "probability distribution",
-      "ar": "التوزيع الاحتمالي",
+      "ar": "توزيع احتمالي",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2140,7 +2135,7 @@
     },
     {
       "en": "progressive loading",
-      "ar": "التحميل التدريجي",
+      "ar": "تحميل تدريجي",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
@@ -2200,7 +2195,7 @@
     },
     {
       "en": "quadratic blow-up",
-      "ar": "الانفجار التربيعي",
+      "ar": "انفجار تربيعي",
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
@@ -2235,7 +2230,7 @@
     },
     {
       "en": "random seeds",
-      "ar": "البذور العشوائية",
+      "ar": "بذور عشوائية",
       "firstPage": "python-ai--decoders"
     },
     {
@@ -2355,7 +2350,7 @@
     },
     {
       "en": "repeated patterns",
-      "ar": "الأنماط المتكرّرة",
+      "ar": "أنماط متكرّرة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2380,7 +2375,7 @@
     },
     {
       "en": "residual connections",
-      "ar": "الوصلات المتبقية",
+      "ar": "وصلات متبقية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2400,7 +2395,7 @@
     },
     {
       "en": "responsive images",
-      "ar": "الصور المتجاوبة",
+      "ar": "صور متجاوبة",
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
@@ -2410,7 +2405,7 @@
     },
     {
       "en": "reverse process",
-      "ar": "العملية العكسية",
+      "ar": "عملية عكسية",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -2470,7 +2465,7 @@
     },
     {
       "en": "selective hydration",
-      "ar": "الترطيب الانتقائي",
+      "ar": "ترطيب انتقائي",
       "firstPage": "react-performance--optimizing-server-side-rendering"
     },
     {
@@ -2485,12 +2480,12 @@
     },
     {
       "en": "self-attention",
-      "ar": "الانتباه الذاتي",
+      "ar": "انتباه ذاتي",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "semantic heads",
-      "ar": "الرؤوس الدلالية",
+      "ar": "رؤوس دلالية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2535,12 +2530,12 @@
     },
     {
       "en": "shallow comparison",
-      "ar": "المقارنة السطحية",
+      "ar": "مقارنة سطحية",
       "firstPage": "react-performance--index"
     },
     {
       "en": "shared elements",
-      "ar": "العناصر المشتركة",
+      "ar": "عناصر مشتركة",
       "firstPage": "react-performance--view-transitions-api"
     },
     {
@@ -2550,7 +2545,7 @@
     },
     {
       "en": "side effects",
-      "ar": "الآثار الجانبية",
+      "ar": "آثار جانبية",
       "firstPage": "react-performance--tree-shaking-optimization"
     },
     {
@@ -2565,7 +2560,7 @@
     },
     {
       "en": "sinusoidal encodings",
-      "ar": "الترميزات الجيبية",
+      "ar": "ترميزات جيبية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2585,7 +2580,7 @@
     },
     {
       "en": "sliding windows",
-      "ar": "النوافذ المنزلقة",
+      "ar": "نوافذ منزلقة",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -2600,7 +2595,7 @@
     },
     {
       "en": "soft delete",
-      "ar": "الحذف الناعم",
+      "ar": "حذف ناعم",
       "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
@@ -2610,12 +2605,12 @@
     },
     {
       "en": "sparse attention",
-      "ar": "الانتباه المتناثر",
+      "ar": "انتباه متناثر",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
       "en": "special tokens",
-      "ar": "الرموز الخاصة",
+      "ar": "رموز خاصة",
       "firstPage": "python-ai--tokenization"
     },
     {
@@ -2640,7 +2635,7 @@
     },
     {
       "en": "stale closures",
-      "ar": "الإغلاقات القديمة",
+      "ar": "إغلاقات قديمة",
       "firstPage": "react-performance--usetransition-and-starttransition"
     },
     {
@@ -2680,7 +2675,7 @@
     },
     {
       "en": "static embeddings",
-      "ar": "التضمينات الساكنة",
+      "ar": "تضمينات ساكنة",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2720,7 +2715,7 @@
     },
     {
       "en": "structural typing",
-      "ar": "الأنواع البنيوية",
+      "ar": "أنواع بنيوية",
       "firstPage": "react-typescript--typescript-structural-typing"
     },
     {
@@ -2760,7 +2755,7 @@
     },
     {
       "en": "surrogate keys",
-      "ar": "المفاتيح البديلة",
+      "ar": "مفاتيح بديلة",
       "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
@@ -2775,7 +2770,7 @@
     },
     {
       "en": "syntactic heads",
-      "ar": "الرؤوس النحوية",
+      "ar": "رؤوس نحوية",
       "firstPage": "python-ai--attention-mechanism"
     },
     {
@@ -2860,7 +2855,7 @@
     },
     {
       "en": "tight coupling",
-      "ar": "الاقتران المحكم",
+      "ar": "اقتران محكم",
       "firstPage": "react-performance--colocation-of-state"
     },
     {
@@ -3075,7 +3070,7 @@
     },
     {
       "en": "urgent updates",
-      "ar": "التحديثات العاجلة",
+      "ar": "تحديثات عاجلة",
       "firstPage": "react-performance--index"
     },
     {
@@ -3105,7 +3100,7 @@
     },
     {
       "en": "valid dimensions",
-      "ar": "الأبعاد الصالحة",
+      "ar": "أبعاد صالحة",
       "firstPage": "python-ai--image-generation"
     },
     {
@@ -3125,27 +3120,27 @@
     },
     {
       "en": "virtual DOM",
-      "ar": "الدوم الافتراضي",
+      "ar": "دوم افتراضي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
       "en": "virtual scrolling",
-      "ar": "التمرير الافتراضي",
+      "ar": "تمرير افتراضي",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
       "en": "virtualization",
-      "ar": "المحاكاة الافتراضية",
+      "ar": "محاكاة افتراضية",
       "firstPage": "react-performance--real-time-data-performance"
     },
     {
       "en": "visual regression",
-      "ar": "الانحدار البصري",
+      "ar": "انحدار بصري",
       "firstPage": "self-testing-ai-agents--index"
     },
     {
       "en": "visual stability",
-      "ar": "الاستقرار البصري",
+      "ar": "استقرار بصري",
       "firstPage": "react-performance--index"
     },
     {
@@ -3200,7 +3195,7 @@
     },
     {
       "en": "windowing",
-      "ar": "التصيير النوافذي",
+      "ar": "تصيير نوافذي",
       "firstPage": "react-performance--windowing-and-virtualization"
     },
     {
@@ -3210,7 +3205,7 @@
     },
     {
       "en": "work in progress",
-      "ar": "العمل الجاري",
+      "ar": "عمل جاري",
       "firstPage": "react-performance--index"
     },
     {
