@@ -1,0 +1,211 @@
+{
+ "id": "mit-6100l/lecture-08-functions-as-objects",
+ "book": "mit-6100l",
+ "title": "Lecture 8: Functions as Objects (المحاضرة 8: الدوال ككائنات)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 8 of 26 (المحاضرة 8 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.4
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-08--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-08--notes.md"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "الدوال ككائنات",
+   "title_en": "Functions as objects",
+   "title_px": 104,
+   "byline": "المحاضرة 8 · د. آنا بيل",
+   "lede": "الدالة قيمة كأي قيمة: تُربط باسم، وتُمرَّر معاملًا، ولكل استدعاء نطاقه.",
+   "stats": [
+    {
+     "value": "56",
+     "label": "شريحة في المحاضرة"
+    },
+    {
+     "value": "None",
+     "label": "ما تعيده بلا return"
+    }
+   ],
+   "id": "mit-6100l-l08-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة الثامنة تأخذ الدوال أبعد: الدالة كائن كأي كائن، لها اسم يمكن أن يشير إليها من أكثر من موضع. ونرى ما يعيده return وما لا يعيده، ثم كيف تُمرَّر الدوال كمعاملات.",
+   "duration": 16.16
+  },
+  {
+   "template": "section",
+   "kicker": "return مقابل print",
+   "kicker_en": "return against print",
+   "title": "إعادة أم طباعة",
+   "title_en": "Return or print",
+   "title_px": 96,
+   "code": "def add(x,y):\n    return x+y\n\ndef mult(x,y):\n    print(x*y)\n\nadd(1,2)\nprint(add(2,3))\nmult(3,4)\nprint(mult(4,5))",
+   "code_caption": "من الشريحة 5",
+   "id": "mit-6100l-l08-p02",
+   "reveal_at": "auto",
+   "narration": "أوّل فرق يجب أن يثبت: print تطبع، وreturn تعيد قيمة. الدالة التي تطبع فقط تعيد None، فإن طبعت ناتج استدعائها رأيت None. والدالة التي تعيد يمكن استعمال ناتجها في حساب.",
+   "duration": 17.48
+  },
+  {
+   "template": "section",
+   "kicker": "بلا return",
+   "kicker_en": "Without return",
+   "title": "القيمة الغائبة",
+   "title_en": "The missing value",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السطر يُقيَّم ثم يُهمَل",
+    "القيمة المعادة None"
+   ],
+   "code": "def is_even( i ):\n    \"\"\"\n    Input: i, a positive int\n\n    Does not return anything\n    \"\"\"\n    i%2 == 0",
+   "code_caption": "من الشريحة 3",
+   "id": "mit-6100l-l08-p03",
+   "reveal_at": "auto",
+   "narration": "هذه الدالة تحسب الشرط ولا تعيده. السطر i%2 == 0 يُقيَّم ثم يُهمَل، فتكون القيمة المعادة None. وإن أردت الوضوح فاكتب return None صراحة، فالفرق بين النية والنسيان يصير ظاهرًا.",
+   "duration": 17.96
+  },
+  {
+   "template": "section",
+   "kicker": "الدالة كائن",
+   "kicker_en": "A function is an object",
+   "title": "اسمان لدالة واحدة",
+   "title_en": "Two names, one function",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "الربط لا يستدعي",
+    "أي اسم يستدعيها بنفس النتيجة"
+   ],
+   "code": "def is_even(i):\n    return i%2 == 0\n\nr = 2\npi = 22/7\nmy_func = is_even\na = is_even(3)\nb = my_func(4)",
+   "code_caption": "من الشريحة 29",
+   "id": "mit-6100l-l08-p04",
+   "reveal_at": "auto",
+   "narration": "الدالة كائن: يمكن ربط اسم آخر بها. السطر my_func يساوي is_even لا يستدعيها، بل يجعل الاسمين يشيران إلى الدالة نفسها. وبعدها my_func لعدد أربعة يعمل تمامًا كـ is_even لأربعة.",
+   "duration": 19.08
+  },
+  {
+   "template": "section",
+   "kicker": "النطاق",
+   "kicker_en": "Scope",
+   "title": "لكل استدعاء بيئته",
+   "title_en": "Each call gets its own environment",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نطاق جديد عند كل استدعاء",
+    "القيمة تعود إلى الخارج"
+   ],
+   "code": "def f( x ):\n    x = x + 1\n    print('in f(x): x =', x)\n    return x\n\nx = 3\ny = f( x )",
+   "code_caption": "من الشريحة 17",
+   "id": "mit-6100l-l08-p05",
+   "reveal_at": "auto",
+   "narration": "ولكل استدعاء نطاقه الخاص. حين نستدعي f بالمتغيّر x يبدأ نطاق جديد فيه x المحلي، والقيمة تُعاد إلى الخارج. والمتغيّر داخل الدالة لا يغيّر المتغيّر الذي في الخارج إلا إن أعدته.",
+   "duration": 16.12
+  },
+  {
+   "template": "section",
+   "kicker": "مثال على النطاق",
+   "kicker_en": "A scope example",
+   "title": "x داخل وx خارج",
+   "title_en": "x inside and x outside",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "الدالة أنشأت x خاصًّا بها",
+    "الخارجي بقي كما هو"
+   ],
+   "code": "def f(y):\n    x = 1\n    x += 1\n    print(x)\n\nx = 5\nf(x)\nprint(x)",
+   "code_caption": "من الشريحة 26",
+   "id": "mit-6100l-l08-p06",
+   "reveal_at": "auto",
+   "narration": "في هذا المثال x داخل الدالة يبدأ من واحد ويزيد، فيطبع اثنين. أما x في الخارج فبقي خمسة، لأن الدالة أنشأت x خاصًّا بها عند الإسناد. هذا ما يعنيه النطاق.",
+   "duration": 15.76
+  },
+  {
+   "template": "section",
+   "kicker": "دالة كمعامل",
+   "kicker_en": "A function as a parameter",
+   "title": "نمرّر العملية نفسها",
+   "title_en": "Passing the operation itself",
+   "title_px": 88,
+   "code": "def calc(op, x, y):\n    return op(x,y)\n\ndef add(a,b):\n    return a+b\n\ndef div(a,b):\n    if b != 0:\n        return a/b\n    print(\"Denominator was 0.\")\n\nprint(calc(add, 2, 3))",
+   "code_caption": "من الشريحة 31",
+   "id": "mit-6100l-l08-p07",
+   "reveal_at": "auto",
+   "narration": "وهنا تصير الدوال معاملات: calc تأخذ دالة op وقيمتين، ثم تستدعيها. نمرّر add فتجمع، ولو مرّرنا div لقسمت. الدالة صارت قيمة تُمرَّر، لا نصًّا يُنسخ.",
+   "duration": 16.12
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة النطاق",
+   "eyebrow_en": "What scope gives you",
+   "title": "أسماء معزولة",
+   "title_en": "Isolated names",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لكل استدعاء بيئة جديدة",
+    "الإسناد داخل الدالة محلي",
+    "الاسم الخارجي لا يتغيّر"
+   ],
+   "id": "mit-6100l-l08-p08",
+   "reveal_at": "auto",
+   "narration": "خلاصة النطاق: لكل استدعاء بيئة جديدة، والإسناد داخل الدالة محلي ما لم نعد القيمة، والاسم الخارجي لا يتغيّر. هذا ما يجعل الدوال آمنة في الاستعمال المتكرّر.",
+   "duration": 15.64
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة المحاضرة",
+   "eyebrow_en": "What today added",
+   "title": "ثلاث أفكار تبقى",
+   "title_en": "Three ideas to keep",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "return تعيد، و print تطبع",
+    "الدالة كائن يُربط ويُمرَّر",
+    "النطاق يعزل الأسماء"
+   ],
+   "id": "mit-6100l-l08-p09",
+   "reveal_at": "auto",
+   "narration": "ثلاث أفكار تبقى: return تعيد قيمة وprint تطبع فقط، والدالة كائن يمكن ربطه باسم آخر وتمريره كمعامل، والنطاق يعزل أسماء كل استدعاء عن غيره.",
+   "duration": 13.64
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لامبدا والقوائم",
+   "title_en": "Lambda, tuples, and lists",
+   "title_px": 96,
+   "byline": "المحاضرة 9 · دوال lambda، والصفوف، والقوائم",
+   "url": "/book/mit-6100l/lecture-09/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l08-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة نوسّع الأدوات: دوال lambda، والصفوف، والقوائم، وكيف نتعامل مع تسلسلات من القيم.",
+   "duration": 9.6
+  }
+ ]
+}

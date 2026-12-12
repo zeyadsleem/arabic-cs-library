@@ -46,6 +46,15 @@ if __name__ == "__main__":
     unittest.main()
 
 
+    def test_a_measured_spec_value_still_loses_to_the_clip(self):
+        # The worker now writes measured durations into its specs, so the two
+        # numbers can agree. When they do not, the clip is still the authority:
+        # refresh_durations overwrites unconditionally rather than keeping the
+        # stored value, so the spec can never mask a stale cache entry.
+        built = [{"id": "s1", "duration": 175.0}]      # the spec's old estimate
+        build.refresh_durations(built, [159.11])       # the measured clip
+        self.assertEqual(built[0]["duration"], 159.11)
+
 class MissingClips(unittest.TestCase):
     """A missing clip must stop the build, not lay the timeline out on a guess."""
 
