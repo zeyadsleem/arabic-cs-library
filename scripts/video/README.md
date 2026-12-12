@@ -120,6 +120,7 @@ a 12-core box, so its numbers are not this box's):
 | 20 card states (10 scenes, A and B) | 29s, about 1.5s per card |
 | a 5 second two-scene video, end to end | 16s |
 | a 4:38 ten-scene video, picture only: cards, ten segments, mux, all six gates | 6m07s in total, about 1.3x the video's length: 40s of cards, 290s of x264, 37s of mux and gates |
+| the same lesson with sound: 5m05.3 of video, 48 caption cues, 16.0 MB | 9m08s end to end, about 1.8x the video's length, all six gates passing |
 
 Encode is the cost, not the cards: x264 at 1080p30 runs slower than realtime on
 one core, so budget roughly twice the video's length per video on a box like
@@ -148,7 +149,7 @@ what `version` is for: bump it and the file is obviously new.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, an HTML entity printed as text |
+| render | a font that did not load (silent fallback), text that leaves its box, an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -1.5 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -158,6 +159,15 @@ what `version` is for: bump it and the file is obviously new.
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
 looked wrong at 100%.
+
+The render gate also reads the spec's own text, before any pixels, because three
+shapes got past every visual check and were caught by eye on real specs: a tree
+diagram drawn with box-drawing characters (IBM Plex Mono has no glyph for them,
+so it renders `|` and `=` and reads as a typo), an item whose first character is
+Arabic and whose second is Latin (`وsafeParse`: the bidi algorithm sees one mixed
+run and puts the waw on the wrong side), and a `?` in a bilingual running head
+(it reorders to the wrong end of the line). Each message names the scene and
+quotes the offending line, so the fix needs no re-reading of the spec.
 
 Font loading is reported, never enforced. The probe reads the families the page
 actually applies and checks them at the weights the cards use (600, 500, 400);

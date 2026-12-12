@@ -20,6 +20,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 
@@ -205,7 +206,9 @@ def main(argv=None):
     poster_index = poster_cfg.get("scene", 0)
     assemble.build(built, audio_path, video_path, work,
                    poster_scene=poster_index, poster_at=poster_cfg.get("at", 1.5))
-    poster_path = os.path.join(work, "poster.jpg")
+    # The uploader wants the poster beside the video, not buried in work/.
+    poster_path = os.path.join(out_dir, "poster.jpg")
+    shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
 
     total = round(sum(durations), 3)
     paragraphs, cursor = [], 0.0
@@ -234,7 +237,7 @@ def main(argv=None):
         "duration": total,
         "has_audio": has_audio,
         "gates": {
-            "render": qc.gate_render(probes),
+            "render": qc.gate_text(spec) + qc.gate_render(probes),
             "media": qc.gate_media(video_path, total, total if has_audio else None, segments=len(built)),
             "audio": qc.gate_audio(video_path) if has_audio else [],
             "cuts": qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1),
