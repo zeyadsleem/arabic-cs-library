@@ -43615,6 +43615,12 @@
         "firstSection": "5.3"
       },
       {
+        "en": "Authentication Server, AS",
+        "ar": "خادم مصادقة",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi"
+      },
+      {
         "en": "availability",
         "ar": "توافرية",
         "firstPage": "principles--index",
@@ -43829,6 +43835,12 @@
         "ar": "شبكات توزيع المحتوى",
         "firstPage": "infra--index",
         "firstSection": "8.3"
+      },
+      {
+        "en": "counter mode",
+        "ar": "وضع العدّاد",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1.1 Block Ciphers"
       },
       {
         "en": "counter mode, CTR",
@@ -44251,6 +44263,12 @@
         "firstSection": "4.2"
       },
       {
+        "en": "Key Distribution Center, KDC",
+        "ar": "مركز توزيع المفاتيح",
+        "firstPage": "key-distro--index",
+        "firstSection": "4.2 Distribution of Secret Keys"
+      },
+      {
         "en": "keyed-hash message authentication codes",
         "ar": "مصادقة رسائل بتجزئة مفتاحية",
         "firstPage": "crypto--index",
@@ -44327,6 +44345,12 @@
         "ar": "هجوم اللقاء في المنتصف",
         "firstPage": "crypto--index",
         "firstSection": "3.1"
+      },
+      {
+        "en": "message authentication code",
+        "ar": "رمز مصادقة الرسالة",
+        "firstPage": "crypto--index",
+        "firstSection": "3.4 Message Authentication"
       },
       {
         "en": "Message Authentication Code, MAC",
@@ -44479,16 +44503,34 @@
         "firstSection": "7.6.1"
       },
       {
+        "en": "Pairwise Master Key",
+        "ar": "مفتاح رئيس مزدوج مشترك",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi"
+      },
+      {
         "en": "pairwise transient key",
         "ar": "مفتاح عابر مزدوج",
         "firstPage": "systems--index",
         "firstSection": "7.6.1"
       },
       {
+        "en": "Pairwise Transient Key",
+        "ar": "مفتاح عابر مزدوج",
+        "firstPage": "systems--index",
+        "firstSection": "7.6.1 Wi-Fi"
+      },
+      {
         "en": "passkeys",
         "ar": "مفاتيح مرور",
         "firstPage": "systems--index",
         "firstSection": "7.5"
+      },
+      {
+        "en": "Passkeys",
+        "ar": "مفاتيح مرور",
+        "firstPage": "foreword--index",
+        "firstSection": ""
       },
       {
         "en": "patching",
@@ -44749,6 +44791,12 @@
         "firstSection": "8.1"
       },
       {
+        "en": "Routing Security",
+        "ar": "أمن التوجيه",
+        "firstPage": "infra--index",
+        "firstSection": "8.3 DoS Mitigation"
+      },
+      {
         "en": "secret passphrase",
         "ar": "عبارة مرور سرية",
         "firstPage": "systems--index",
@@ -44933,6 +44981,12 @@
         "ar": "خادم منح التذاكر",
         "firstPage": "authentication--index",
         "firstSection": "5.3.1"
+      },
+      {
+        "en": "Ticket Granting Server, TGS",
+        "ar": "خادم منح التذاكر",
+        "firstPage": "authentication--index",
+        "firstSection": "5.3.1 Kerberos"
       },
       {
         "en": "time to live, TTL",
