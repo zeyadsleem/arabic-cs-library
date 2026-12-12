@@ -1,0 +1,223 @@
+{
+ "book": "hello-algo",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "provenance": {
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "page": "content/hello-algo/chapter_computational_complexity--performance_evaluation.md"
+ },
+ "version": 1,
+ "id": "hello-algo/chapter_computational_complexity--performance_evaluation",
+ "title": "Algorithm Efficiency Evaluation (تقييم كفاءة الخوارزمية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Complexity Analysis (تحليل التعقيد)",
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hello-algo-pe-p01",
+   "eyebrow": "الفصل الرابع · تحليل التعقيد",
+   "eyebrow_en": "Chapter four · Complexity analysis",
+   "title": "تقييم كفاءة الخوارزمية",
+   "title_px": 88,
+   "title_en": "Algorithm Efficiency Evaluation",
+   "byline": "مرحباً بالخوارزميات · krahets",
+   "lede": "قبل أن تقيس الزمن والمساحة، اعرف لماذا نقيس، ولماذا لا يكفي أن تشغّل الشيفرة وتحسب الثواني.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "هدفان بالترتيب"
+    },
+    {
+     "value": "2",
+     "label": "بعدان: زمن ومساحة"
+    },
+    {
+     "value": "2",
+     "label": "طريقتان: اختبار وتقدير"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "قبل أن نقيس الزمن والمساحة، علينا أن نعرف لماذا نقيس أصلًا. هذا الفصل يفتح باب تحليل التعقيد بسؤال عملي: كيف نحكم أن خوارزمية أفضل من أخرى، بلا أن نشغّل الشيفرة ونحسب الثواني؟"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p02",
+   "kicker": "الهدفان",
+   "kicker_en": "The two goals",
+   "title": "هدفان بالترتيب",
+   "title_px": 92,
+   "title_en": "Two goals, in order",
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "إيجاد حل صحيح للمسألة بموثوقية",
+    "ثم السعي إلى الحل الأمثل",
+    "وبعد ضمان الحل تصبح الكفاءة هي المعيار"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "في تصميم الخوارزميات هدفان بالترتيب. الأول أن تحصل على الحل الصحيح بموثوقية داخل نطاق الإدخال المحدد. والثاني أن تسعى إلى الحل الأمثل. وبعد أن يُضمن الحل تصبح كفاءة الخوارزمية هي معيار الجودة."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p03",
+   "kicker": "بعدا الكفاءة",
+   "kicker_en": "The two dimensions",
+   "title": "زمن ومساحة",
+   "title_px": 96,
+   "title_en": "Time and space",
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "الكفاءة الزمنية: طول مدة التشغيل",
+    "الكفاءة المكانية: حجم الذاكرة المشغولة",
+    "والهدف: سريع وموفّر للذاكرة معًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 28,
+   "narration": "والكفاءة بعدان: الكفاءة الزمنية، أي طول المدة التي تستغرقها الخوارزمية في التشغيل، والكفاءة المكانية، أي حجم الذاكرة التي تشغلها. والهدف الجامع أن نصمّم بنى وخوارزميات سريعة وموفّرة للذاكرة معًا."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p04",
+   "kicker": "الطريقة الأولى",
+   "kicker_en": "The first method",
+   "title": "الاختبار الفعلي",
+   "title_px": 92,
+   "title_en": "Actual testing",
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "شغّل الخوارزمية A والخوارزمية B على حاسوب",
+    "وقس زمن التشغيل واستهلاك الذاكرة",
+    "أقرب الطرق إلى السلوك الواقعي"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "أمامنا طريقتان للتقييم. الأولى الاختبار الفعلي: تشغّل الخوارزمية A والخوارزمية B على حاسوب، وتقيس زمن التشغيل واستهلاك الذاكرة. وهي أقرب الطرق إلى السلوك الواقعي، لكن لها قيود كبيرة."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p05",
+   "kicker": "قيود الاختبار",
+   "kicker_en": "Where testing fails",
+   "title": "لماذا لا يكفي التشغيل",
+   "title_px": 76,
+   "title_en": "Where testing breaks down",
+   "item_px": 33,
+   "item_pad": 16,
+   "items": [
+    "يصعب عزل أثر العتاد وبيئة التشغيل",
+    "والخوارزمية المتوازية تحب أنوية أكثر",
+    "واختبار كامل يستهلك موارد هائلة",
+    "وقد ينقلب الحكم مع تغيّر حجم الإدخال"
+   ],
+   "reveal_at": "auto",
+   "duration": 42,
+   "narration": "ما القيود؟ يصعب عزل أثر العتاد: الخوارزمية عالية التوازي تناسبها أنوية أكثر، وكثيفة الذاكرة تناسبها ذاكرة أسرع، فتختلف النتيجة من آلة إلى آلة. واختبار كامل يستهلك موارد هائلة، لأن حجم الإدخال يغيّر الحكم: قد تتقدم A على B في المدى الصغير، وينقلب الترتيب في المدى الكبير."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p06",
+   "kicker": "الطريقة الثانية",
+   "kicker_en": "The second method",
+   "title": "التقدير النظري",
+   "title_px": 92,
+   "title_en": "Theoretical estimation",
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "تحليل التعقيد المقارب: حساب لا تشغيل",
+    "يصف اتجاه نمو الزمن والمساحة",
+    "مع زيادة حجم بيانات الإدخال"
+   ],
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "ولهذا ننتقل إلى الطريقة الثانية: التقدير النظري، ويُسمى تحليل التعقيد المقارب، أو تحليل التعقيد اختصارًا. لا يشغّل شيفرة، بل يصف اتجاه نمو الزمن والمساحة مع زيادة حجم بيانات الإدخال."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p07",
+   "kicker": "قراءة التعريف",
+   "kicker_en": "Reading the definition",
+   "title": "ثلاث نقاط",
+   "title_px": 96,
+   "title_en": "Three points to hold",
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الموارد: تعقيد زمني وتعقيد مكاني",
+    "ومع زيادة الإدخال تُربط الكفاءة بالحجم",
+    "واتجاه النمو: لا القيم بل سرعة النمو"
+   ],
+   "reveal_at": "auto",
+   "duration": 36,
+   "narration": "والتعريف يُفكَّك إلى ثلاث نقاط. موارد الزمن والمساحة تقابلها التعقيد الزمني والتعقيد المكاني. وعبارة «مع زيادة حجم الإدخال» تربط الكفاءة بالحجم. وعبارة «اتجاه النمو» تعني أننا لا نركّز على قيمة زمن محددة، بل على سرعة نموّه."
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-pe-p08",
+   "kicker": "الميزة",
+   "kicker_en": "What it buys you",
+   "title": "لماذا يتغلب التحليل",
+   "title_px": 80,
+   "title_en": "Why analysis wins",
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا يحتاج إلى تشغيل الشيفرة فعليًا",
+    "ومستقل عن بيئة الاختبار والمنصّة",
+    "ويكشف الأداء عند الأحجام الكبيرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "وبذلك يتغلب تحليل التعقيد على عيوب الاختبار الفعلي: لا يحتاج إلى تشغيل الشيفرة، فيوفّر الطاقة، وهو مستقل عن بيئة الاختبار فتصلح نتيجته لكل المنصّات، ويكشف سلوك الخوارزمية عند الأحجام الكبيرة خصوصًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "hello-algo-pe-p09",
+   "eyebrow": "خلاصة الدرس",
+   "eyebrow_en": "What stays with you",
+   "title": "مسطرة لا تُشغّل شيفرة",
+   "title_px": 80,
+   "title_en": "A ruler that runs no code",
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكفاءة معيار بعد ضمان صحة الحل",
+    "والاختبار الفعلي محدود ببيئته وموارده",
+    "وتحليل التعقيد يصف اتجاه النمو"
+   ],
+   "note": "ابدأ بفهم مبدئي للتعقيد قبل أن تغوص في بنى البيانات والخوارزميات.",
+   "reveal_at": "auto",
+   "duration": 34,
+   "narration": "خلاصة الدرس: الكفاءة معيار بعد ضمان صحة الحل، والاختبار الفعلي محدود ببيئته وموارده، وتحليل التعقيد يصف اتجاه النمو فتصدق نتيجته على المنصّات. ولهذا يُنصح بفهم مبدئي للتعقيد قبل التعمّق في بنى البيانات والخوارزميات."
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-pe-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بنى البيانات",
+   "title_px": 104,
+   "byline": "الفصل الخامس · مرحباً بالخوارزميات",
+   "url": "/book/hello-algo/chapter_data_structure/classification_of_data_structure/",
+   "note": "Hello Algo — krahets",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "وفي الفصل التالي ننتقل إلى بنى البيانات: نصنّفها من بُعدين، البنية المنطقية والبنية الفيزيائية، ونرى كيف تُنفَّذ كلها بالمصفوفات والقوائم المترابطة. تابع معنا."
+  }
+ ]
+}
