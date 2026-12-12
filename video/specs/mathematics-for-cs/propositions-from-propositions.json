@@ -1,0 +1,225 @@
+{
+ "id": "mathematics-for-cs/propositions-from-propositions",
+ "book": "mathematics-for-cs",
+ "title": "Propositions from Propositions (مقولات من مقولات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-3-1-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "مقولات من مقولات",
+   "title_en": "Propositions from Propositions",
+   "title_px": 108,
+   "byline": "الفصل الثالث · القسم 3.1",
+   "lede": "نترك ما داخل المقولات، وننظر في كيفية دمجها: ليس، و، أو، إذا وفقط إذا، ويستلزم. هذه هي أدوات الصيغ المنطقية كلها.",
+   "stats": [
+    {
+     "value": "3.1",
+     "label": "القسم الذي يبدأ منه الفصل"
+    },
+    {
+     "value": "6",
+     "label": "عمليات دمج في هذا القسم"
+    },
+    {
+     "value": "4",
+     "label": "أسطر في جدول صدق بمتغيّرين"
+    }
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "ننتقل إلى الفصل الثالث، وفيه نبني لغة دقيقة للمقولات. في هذا القسم لا يهمّنا ما داخل المقولة: أتعلّق بالرياضيات أم بفناء الإغريق، بل بكيفية دمج المقولات بعضها ببعض."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ما داخل المقولة لا يهمّنا",
+   "title_en": "Inside does not matter",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نستبدل المقولات بمتغيّرات مثل P و Q",
+    "المتغيّر المقولي لا يأخذ إلا قيمتي T و F",
+    "ويُسمّى أيضًا متغيّرًا بوليانيًا"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "سنستعمل كثيرًا متغيّرات مثل P و Q بدلًا من مقولات محدّدة. هذه المتغيّرات المقولية لا تأخذ إلا القيمتين: صادقة أو كاذبة. وتُسمّى أيضًا بوليانية، نسبةً إلى جورج بول الذي اخترع هذا الحساب."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p03",
+   "kicker": "العمليات",
+   "kicker_en": "The operations",
+   "title": "ليس، و، أو",
+   "title_en": "NOT, AND, OR",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ليس: تعكس قيمة الصدق",
+    "و: صادقة فقط إذا كانت المقولتان صادقتين",
+    "أو: صادقة إذا صدقت واحدة على الأقل"
+   ],
+   "duration": 26,
+   "reveal_at": "auto",
+   "narration": "ثلاث عمليات تغيّر المقولات أو تدمجها. «ليس» تعكس قيمة الصدق. و«و» صادقة فقط إذا كانت المقولتان صادقتين معًا. و«أو» صادقة إذا صدقت واحدة على الأقل. والمعنى الدقيق يأتي من جدول الصدق."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p04",
+   "kicker": "دقّة خفيّة",
+   "kicker_en": "A quiet detail",
+   "title": "أو لا تستبعد الجمع",
+   "title_en": "Or includes both",
+   "title_px": 92,
+   "item_px": 30,
+   "item_pad": 14,
+   "code": "P  Q  |  P or Q\nT  T  |    T\nT  F  |    T\nF  T  |    T\nF  F  |    F",
+   "code_caption": "من القسم 3.1.1: الصفّ الأول يعني أن «أو» صادقة حتى إذا صدقت المقولتان معًا",
+   "items": [
+    "خذ الكعكة أو المثلّجات تعني الاثنين معًا",
+    "وللاستبعاد تُستعمل أو الحصرية",
+    "وهي العملية المسماة XOR"
+   ],
+   "duration": 30,
+   "reveal_at": "auto",
+   "narration": "ثمّة دقّة خفيّة في «أو». الصفّ الأول من جدولها يقول إنها صادقة حتى إذا صدقت المقولتان معًا. وهذا ليس معنى «أو» في الكلام اليومي. فإذا قال رياضي: خذ الكعكة أو المثلّجات، فهو يعني أن بمقدورك أخذهما معًا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p05",
+   "kicker": "إذا وفقط إذا",
+   "kicker_en": "If and only if",
+   "title": "القيمتان متساويتان",
+   "title_en": "Same truth value",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "صادقة حين تكون المقولتان صادقتين معًا",
+    "أو كاذبتين معًا",
+    "وتُقرأ: P إذا وفقط إذا Q"
+   ],
+   "duration": 24,
+   "reveal_at": "auto",
+   "narration": "عملية إضافية لا تظهر في الكلام العادي: «إذا وفقط إذا». تؤكّد أن للمقولتين قيمة الصدق نفسها، فإمّا أن تكونا صادقتين معًا وإمّا كاذبتين معًا، ولا ثالث. وهذا هو معنى التكافؤ."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p06",
+   "kicker": "يستلزم",
+   "kicker_en": "Implies",
+   "title": "أقلّها وضوحًا",
+   "title_en": "The one that surprises",
+   "title_px": 92,
+   "item_px": 30,
+   "item_pad": 14,
+   "code": "P  Q  |  P implies Q\nT  T  |    T   (tt)\nT  F  |    F   (tf)\nF  T  |    T   (ft)\nF  F  |    T   (ff)",
+   "code_caption": "من القسم 3.1.3: الأسطر موسومة كما في الصفحة",
+   "items": [
+    "صادق تمامًا حين يكون الفرض كاذبًا",
+    "أو حين تكون النتيجة صادقة",
+    "الصلة السببية لا تدخل الحساب"
+   ],
+   "duration": 30,
+   "reveal_at": "auto",
+   "narration": "أقلّ العمليات وضوحًا في معناها التقني هي «يستلزم». ويمكن تلخيص جدولها بالكلمات: يكون الاستلزام صادقًا تمامًا عندما يكون جزء «إذا» كاذبًا أو جزء «فإن» صادقًا. هذه الجملة جديرة بالتذكّر، فحصة كبيرة من المقولات على صورتها."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-3-1-p07",
+   "eyebrow": "المفارقة",
+   "eyebrow_en": "The surprise",
+   "title": "الخنازير لا تطير",
+   "title_en": "The pigs never fly",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إذا طارت الخنازير فلن يُخترق حسابك",
+    "الفرض كاذب، فالاستلزام صادق رياضيًا",
+    "ويُرفض في الكلام اليومي لغياب السبب"
+   ],
+   "duration": 26,
+   "reveal_at": "auto",
+   "narration": "لنجرّب التعريف. المقولة: إذا طارت الخنازير فلن يُخترق حسابك. الخنازير لا تطير، فنحن على سطر فرضه كاذب، والمقولة صادقة رياضيًا. لكننا نرفضها في الكلام اليومي، لأننا نفترض صلة سببية بين الفرض والنتيجة، والاستلزام الرياضي يتجاهلها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-3-1-p08",
+   "kicker": "في المواصفات",
+   "kicker_en": "In a specification",
+   "title": "اثنتا عشرة قاعدة تصير صيغة",
+   "title_en": "Twelve rules, one formula",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لكل حالة قاعدة: إذا كانت الحالة i فالإجراء i",
+    "الصيغة: «و» تجمع الاستلزامات الاثني عشر",
+    "الحالات التي لا تقع فرضها كاذب فتُحسب صادقة"
+   ],
+   "duration": 28,
+   "reveal_at": "auto",
+   "narration": "وهذا التعريف مفيد لا غريب. خذ مواصفة نظام من اثنتَي عشرة قاعدة: إذا كانت المجسّات في الحالة رقم i فإن النظام يتّخذ الإجراء رقم i. الصيغة الواحدة التي تقول إن النظام يطيع المواصفة هي «و» تجمع الاستلزامات الاثني عشر."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-3-1-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "المنطق أداة الحساب",
+   "title_en": "Logic becomes calculation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المتغيّر المقولي قيمته T أو F",
+    "كل عملية تُعرَّف بجدول صدق",
+    "والفرق عن الكلام اليومي في أو ويستلزم"
+   ],
+   "duration": 22,
+   "reveal_at": "auto",
+   "narration": "الخلاصة: المقولة صادقة أو كاذبة، والمتغيّر المقولي يأخذ إحدى القيمتين، وكل عملية تُعرَّف بجدول صدق لا بالحدس. والفرق عن الكلام اليومي يظهر في «أو» وفي «يستلزم» خاصة."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-3-1-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع البيانات الرياضية",
+   "title_en": "Mathematical Data Types",
+   "byline": "الفصل الرابع",
+   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton and Meyer",
+   "duration": 18,
+   "reveal_at": "auto",
+   "narration": "بعد أن صارت لدينا لغة دقيقة لدمج المقولات، ننتقل إلى الفصل الرابع: أنواع البيانات الرياضية. ونبدأ فيه من المجموعات، وهي الأساس الذي تُبنى عليه المتتاليات والدوال والعلاقات."
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
