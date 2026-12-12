@@ -1,2 +1,4 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+# lecture-08: the delivered mp4 was rendered before its spec lost one glued item (وprint). Do not wire it as-is; the worker is re-rendering from the fixed spec and will send a new sha.
+/book/mit-6100l/lecture-08/index/	mit-6100l	mit-6100l--lecture-08--index.mp4	2:39	4063010	26ffcb66af336b3cb437943c511229b76c4aba376a91b3e55b4e4e34145540c2	الفيديو الثامن · الدوال ككائنات	video/pending-media/mit-6100l/mit-6100l--lecture-08--index-09a85547.jpg	video/pending-media/mit-6100l/mit-6100l--lecture-08--index.ar-9dd18574.vtt	video/specs/mit-6100l/lecture-08.json
