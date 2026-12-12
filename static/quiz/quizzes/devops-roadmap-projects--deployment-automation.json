@@ -1,0 +1,39 @@
+{
+  "id": "devops-roadmap/projects/deployment-automation",
+  "title": "Use-Case Project: GitOps Continuous Deployment Automation (مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "single-source",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يجعله GitOps في وصف الصفحة؟",
+      "options": [
+        "أن النشر يبدأ من زرّ في واجهة Argo CD",
+        "أن Git مصدر الحقيقة الوحيد، فلا عمل يدوي غير متتبَّع خارجه",
+        "أن كل تغيير يُختبر قبل الدفع إلى Git",
+        "أن العنقود يقرأ حالة Git بنفسه بلا أداة وسيطة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة: «لا عمل يدوي غير متتبَّع خارج Git، وكل تغيير يُتتبّع عبر Git»"
+    },
+    {
+      "id": "drift",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل Argo CD حين يكتشف انحرافًا عن الحالة المرغوبة؟",
+      "options": [
+        "يوقف النشر حتى يُصلح إنسان الانحراف",
+        "يحاول مواءمة الحالة مع الحالة المرغوبة",
+        "يحوّل النمط التصريحي إلى نمط أمرِي ليطبّقه",
+        "يتراجع إلى آخر إصدار مرقّم في المستودع"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة: «ويكتشف أي انحراف عن الحالة المرغوبة، ويحاول مواءمة الحالة معها»"
+    }
+  ]
+}

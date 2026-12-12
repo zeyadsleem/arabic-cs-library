@@ -2826,6 +2826,15 @@
     "/book/hello-algo/chapter_dynamic_programming/index/": "quizzes/hello-algo-chapter_dynamic_programming--index.json",
     "/book/hello-algo/chapter_greedy/index/": "quizzes/hello-algo-chapter_greedy--index.json",
     "/book/hello-algo/chapter_preface/index/": "quizzes/hello-algo-chapter_preface--index.json",
-    "/book/hello-algo/chapter_appendix/index/": "quizzes/hello-algo-chapter_appendix--index.json"
+    "/book/hello-algo/chapter_appendix/index/": "quizzes/hello-algo-chapter_appendix--index.json",
+    "/book/devops-roadmap/foundations/index/": "quizzes/devops-roadmap-foundations--index.json",
+    "/book/devops-roadmap/general/index/": "quizzes/devops-roadmap-general--index.json",
+    "/book/devops-roadmap/growth/index/": "quizzes/devops-roadmap-growth--index.json",
+    "/book/devops-roadmap/interview/index/": "quizzes/devops-roadmap-interview--index.json",
+    "/book/devops-roadmap/projects/index/": "quizzes/devops-roadmap-projects--index.json",
+    "/book/devops-roadmap/projects/deployment-automation/": "quizzes/devops-roadmap-projects--deployment-automation.json",
+    "/book/devops-roadmap/projects/kubernetes-operator/": "quizzes/devops-roadmap-projects--kubernetes-operator.json",
+    "/book/devops-roadmap/projects/multi-environment-setup/": "quizzes/devops-roadmap-projects--multi-environment-setup.json",
+    "/book/devops-roadmap/projects/release-automation/": "quizzes/devops-roadmap-projects--release-automation.json"
   }
 }
