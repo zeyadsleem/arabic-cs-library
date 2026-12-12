@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-6-modular-arithmetic",
+ "book": "mathematics-for-cs",
+ "title": "Modular Arithmetic (الحساب النمطي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.6 · الفصل 9",
+   "title": "الحساب النمطي",
+   "title_en": "Modular Arithmetic",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "غاوس أدخل مفهوم التطابق",
+    "a يطابق b بالقياس n",
+    "إذا كان n يقسم الفرق بينهما"
+   ],
+   "narration": "في الصفحة الأولى من تحفته في علم الأعداد أدخل غاوس مفهوم التطابق. قال إن a يطابق b بالقياس n إذا وفقط إذا كان n يقسم الفرق بينهما. فمثلًا تسعة وعشرون يطابق خمسة عشر بالقياس سبعة، لأن سبعة يقسم الفرق، وهو أربعة عشر.",
+   "id": "mcs-9-6-modular-arithmetic-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "اللمّة",
+   "kicker_en": "The lemma",
+   "title": "التطابق هو الباقي",
+   "title_en": "Congruence is the remainder",
+   "duration": 24,
+   "items": [
+    "a يطابق b بالقياس n",
+    "إذا وفقط إذا تساوى باقي قسمة كلٍّ منهما على n",
+    "فالتطابق يقارن البواقي لا الأعداد"
+   ],
+   "narration": "وهناك صلة وثيقة بين التطابقات والبواقي: يكون a مطابقًا لb بالقياس n إذا وفقط إذا كان باقي قسمة a على n يساوي باقي قسمة b على n. فالبرهان يستعمل مبرهنة القسمة: الفرق بين العددين من مضاعفات n، والفرق بين الباقيين محصور بين سالب n وn، فالمضاعف الوحيد الممكن هو صفر.",
+   "id": "mcs-9-6-modular-arithmetic-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "حساب على الحلقة",
+   "title_en": "Arithmetic on a ring",
+   "duration": 22,
+   "items": [
+    "الجمع والضرب يعملان على البواقي",
+    "فتصير الحسابات أصغر وأسرع",
+    "وعليها يقوم التشفير"
+   ],
+   "narration": "وأهمية التطابق أنه يتيح حسابًا كاملًا على البواقي: نجمع ونضرب ثم نأخذ الباقي، فتصير الأعداد صغيرة والحسابات سريعة. وهذا الحساب هو ما يقوم عليه نظام RSA للتشفير، كما سنرى بعد قليل.",
+   "id": "mcs-9-6-modular-arithmetic-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قارن البواقي",
+   "title_en": "Compare remainders",
+   "duration": 16,
+   "items": [
+    "التطابق علاقة بين عددين وقياس",
+    "ويكافئ تساوي الباقيين",
+    "ومن هنا يبدأ الحساب النمطي"
+   ],
+   "narration": "خلاصة: التطابق علاقة بين عددين وقياس، ويكافئ تساوي الباقيين. ومن هنا يبدأ الحساب النمطي، الذي سنبني عليه التشفير في بقية الفصل.",
+   "id": "mcs-9-6-modular-arithmetic-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-modular-arithmetic.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
