@@ -1,5 +1,25 @@
 {
   "videos": {
+    "/book/500-lines/blockcode/index/": {
+      "label": "الفيديو الأول · بلوك كود: أدوات برمجة بصرية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/500-lines--blockcode--index.mp4",
+      "poster": "/media/500-lines/blockcode--index-poster.jpg",
+      "captions": "/media/500-lines/blockcode--index.ar.vtt",
+      "duration": "3:11",
+      "bytes": 4894244,
+      "sha256": "24efc42a8fd4cf5a6a1b63876d04be64d580e252db4f59c432822b4e9adb0b29",
+      "added": "2026-12-12"
+    },
+    "/book/ahastack/astro/index/": {
+      "label": "الفيديو الأول · Astro",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/ahastack--astro--index.mp4",
+      "poster": "/media/ahastack/astro--index-poster.jpg",
+      "captions": "/media/ahastack/astro--index.ar.vtt",
+      "duration": "3:08",
+      "bytes": 4435891,
+      "sha256": "a76ca0dff497f5c7dd87e9c7316145f12fa858568d0143ede13e22049cae63e8",
+      "added": "2026-12-12"
+    },
     "/book/aosabook/v1-asterisk/index/": {
       "label": "الفيديو الأول · أستريسك",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/aosabook--v1-asterisk--index.mp4",
@@ -42,6 +62,16 @@
       "sha256": "c54d36c7fc8a2a495525222f8ad794370f44aea7ec42949beb6ac94b5f882766",
       "added": "2026-12-12"
     },
+    "/book/db-design/chapter-1/index/": {
+      "label": "الفيديو الأول · قبل ظهور أنظمة قواعد البيانات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/db-design--chapter-1--index.mp4",
+      "poster": "/media/db-design/chapter-1--index-poster.jpg",
+      "captions": "/media/db-design/chapter-1--index.ar.vtt",
+      "duration": "3:16",
+      "bytes": 4880775,
+      "sha256": "eae9e8afc972e644cff5cf51743ed01cc2ab2595cc4a1b049fc3309f714cd26c",
+      "added": "2026-12-12"
+    },
     "/book/devops-roadmap/foundations/introduction/": {
       "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/devops-roadmap--foundations--introduction.mp4",
@@ -50,6 +80,16 @@
       "duration": "4:20",
       "bytes": 9712603,
       "sha256": "db08b9aafb5809555e56204e1cee306967345e6ad5c7151a2797930ca98fa35a",
+      "added": "2026-12-12"
+    },
+    "/book/discrete-math/ch_intro/secintro-intro/": {
+      "label": "الفيديو الأول · ما هي الرياضيات المتقطعة؟",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/discrete-math--ch_intro--secintro-intro.mp4",
+      "poster": "/media/discrete-math/ch_intro--secintro-intro-poster.jpg",
+      "captions": "/media/discrete-math/ch_intro--secintro-intro.ar.vtt",
+      "duration": "3:48",
+      "bytes": 5893785,
+      "sha256": "3833ee6dc5c690e63373866a2ac606650b943e5a105dcc8ec9816ae7801a5ca6",
       "added": "2026-12-12"
     },
     "/book/dive-into-systems/c0-introduction/index/": {
@@ -62,6 +102,16 @@
       "sha256": "ec6fa638323a641ec8ae78199828d4deb4258970877b8d58d99dc274aef96e7e",
       "added": "2026-12-12"
     },
+    "/book/effective-go/formatting/index/": {
+      "label": "الفيديو الأول · التنسيق: نترك الآلة تضبط الشكل",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/effective-go--formatting--index.mp4",
+      "poster": "/media/effective-go/formatting--index-poster.jpg",
+      "captions": "/media/effective-go/formatting--index.ar.vtt",
+      "duration": "3:51",
+      "bytes": 5541116,
+      "sha256": "e36af481418a6090eec0233ccbd19d0670ca34bf9e8c4f419f05ccafd7b91c12",
+      "added": "2026-12-12"
+    },
     "/book/frontend-architecture/foundations/index/": {
       "label": "الفيديو الأول · مقدمة الكورس",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/frontend-architecture--foundations--index.mp4",
@@ -71,6 +121,26 @@
       "bytes": 4158527,
       "added": "2026-12-12",
       "sha256": "978f8ffeac74c9f0f50b2370563300edde01ffbebcdcef13589e8bebdfde3b77"
+    },
+    "/book/game-programming-patterns/command/index/": {
+      "label": "الفيديو الأول · الأمر: ضبط الإدخال",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/game-programming-patterns--command--index.mp4",
+      "poster": "/media/game-programming-patterns/command--index-poster.jpg",
+      "captions": "/media/game-programming-patterns/command--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3909001,
+      "sha256": "977c6861dda76ec215b8157aa41bff4d373162ba7e1e9c01c7c688bb21747855",
+      "added": "2026-12-12"
+    },
+    "/book/go-production/go/index/": {
+      "label": "الفيديو الأول · مقدمة السلسلة ومنهج التعلّم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-production--go--index.mp4",
+      "poster": "/media/go-production/go--index-poster.jpg",
+      "captions": "/media/go-production/go--index.ar.vtt",
+      "duration": "3:06",
+      "bytes": 4460961,
+      "sha256": "3d015cfb9e3b188bb5b9118a3852dc1b1865d20e8cf3859dc9eae68034eae5cd",
+      "added": "2026-12-12"
     },
     "/book/go-tasker/part1/index/": {
       "label": "الفيديو الأول · نظرة عامة على المشروع",
@@ -111,6 +181,16 @@
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
       "added": "2026-12-12"
     },
+    "/book/introtcs/lec_01_introduction/index/": {
+      "label": "الفيديو الأول · مقدمة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/introtcs--lec_01_introduction--index.mp4",
+      "poster": "/media/introtcs/lec_01_introduction--index-poster.jpg",
+      "captions": "/media/introtcs/lec_01_introduction--index.ar.vtt",
+      "duration": "3:26",
+      "bytes": 5145542,
+      "sha256": "e5a8dd55c278088d5f9ade0b5905e0d3a4b811dcb112cfa9dde9f296d31c7d5b",
+      "added": "2026-12-12"
+    },
     "/book/kinney/ai-development/plan-implement-verify/": {
       "label": "الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--ai-development--plan-implement-verify.mp4",
@@ -119,6 +199,16 @@
       "duration": "2:53",
       "bytes": 5997231,
       "sha256": "c5636e643e9e97ef95d61ccb6dcc9409be548235c14514f586d55670f0585de2",
+      "added": "2026-12-12"
+    },
+    "/book/learn-ocaml/working-environment/index/": {
+      "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/learn-ocaml--working-environment--index.mp4",
+      "poster": "/media/learn-ocaml/working-environment--index-poster.jpg",
+      "captions": "/media/learn-ocaml/working-environment--index.ar.vtt",
+      "duration": "3:04",
+      "bytes": 4780858,
+      "sha256": "15e3a1f677cdea93113fe38208aba2dc96accce45799543bb53e03f9e833bb2c",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/": {
@@ -173,6 +263,16 @@
       "sha256": "be3ccb8db8337961942fea30466db2dca1bb5c2c2dd22efc1fbd4b4a5154871a",
       "added": "2026-12-12"
     },
+    "/book/open-data-structures/1_Introduction/index/": {
+      "label": "الفيديو الأول · مقدّمة: لماذا توجد بنى البيانات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/open-data-structures--1_Introduction--index.mp4",
+      "poster": "/media/open-data-structures/1_Introduction--index-poster.jpg",
+      "captions": "/media/open-data-structures/1_Introduction--index.ar.vtt",
+      "duration": "3:29",
+      "bytes": 5430803,
+      "sha256": "bdef251e0215b2185bf76e65f4a7814a74c4265a8adaa7b637b10da768ba3ff6",
+      "added": "2026-12-12"
+    },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الأول · التجريد: العملية",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/ostep--cpu-intro--index.mp4",
@@ -225,6 +325,26 @@
       "sha256": "3deaddcdaf2662bb29ab6a8eb03123b7a46c21c28e5ab3d20afe37fb8499f3e0",
       "added": "2026-12-12"
     },
+    "/book/tanstack-form/form/index/": {
+      "label": "مقدمة إلى TanStack Form",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/tanstack-form--form--index.mp4",
+      "poster": "/media/tanstack-form/form--index-poster.jpg",
+      "captions": "/media/tanstack-form/form--index.ar.vtt",
+      "duration": "3:36",
+      "bytes": 6054418,
+      "sha256": "bdbeb692123ef64c7a92c07d3ba406ef07d942de0b2fe0085b62e5004f93f33a",
+      "added": "2026-12-12"
+    },
+    "/book/tanstack-router/router/index/": {
+      "label": "الفيديو الأول · مقدمة الدورة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/tanstack-router--router--index.mp4",
+      "poster": "/media/tanstack-router/router--index-poster.jpg",
+      "captions": "/media/tanstack-router/router--index.ar.vtt",
+      "duration": "2:59",
+      "bytes": 4627520,
+      "sha256": "da7bb1d9eacf99fdb7306cb01d6c91f72254da55bb5f43a3382a7730549c07e1",
+      "added": "2026-12-12"
+    },
     "/book/use-the-index-luke/sql-anatomy/index/": {
       "label": "الفيديو الأول · تشريح فهرس SQL",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-anatomy--index.mp4",
@@ -234,6 +354,16 @@
       "bytes": 5176587,
       "added": "2026-12-12",
       "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
+    },
+    "/book/xv6/unix/index/": {
+      "label": "الفيديو الأول · واجهات نظام التشغيل",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/xv6--unix--index.mp4",
+      "poster": "/media/xv6/unix--index-poster.jpg",
+      "captions": "/media/xv6/unix--index.ar.vtt",
+      "duration": "3:49",
+      "bytes": 5844918,
+      "sha256": "570b3fe9080fbcdb9a29f5d1a044a9f8030d195177a7ca09b5bb0b70101db9bb",
+      "added": "2026-12-12"
     }
   }
 }
