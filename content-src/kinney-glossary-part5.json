@@ -77,19 +77,19 @@
     },
     {
       "en": "asymmetric matchers",
-      "ar": "المطابقات غير المتماثلة",
+      "ar": "مطابقات غير متماثلة",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
     {
       "en": "async handling",
-      "ar": "التعامل غير المتزامن",
+      "ar": "تعامل غير متزامن",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
     {
       "en": "asynchronous code",
-      "ar": "الشيفرة غير المتزامنة",
+      "ar": "شيفرة غير متزامنة",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -671,7 +671,7 @@
     },
     {
       "en": "in-source testing",
-      "ar": "الاختبار داخل المصدر",
+      "ar": "اختبار داخل المصدر",
       "firstPage": "testing--in-source-testing",
       "firstSection": "testing"
     },
@@ -815,7 +815,7 @@
     },
     {
       "en": "multi-column layouts",
-      "ar": "التخطيطات متعددة الأعمدة",
+      "ar": "تخطيطات متعددة الأعمدة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
@@ -863,7 +863,7 @@
     },
     {
       "en": "network-level mocking",
-      "ar": "المحاكاة على مستوى الشبكة",
+      "ar": "محاكاة على مستوى الشبكة",
       "firstPage": "testing--testing-with-mock-service-worker",
       "firstSection": "testing"
     },
@@ -1157,7 +1157,7 @@
     },
     {
       "en": "source control",
-      "ar": "التحكّم في الإصدارات",
+      "ar": "تحكّم في الإصدارات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -1217,7 +1217,7 @@
     },
     {
       "en": "TDD",
-      "ar": "التطوير الموجّه بالاختبارات",
+      "ar": "تطوير موجّه بالاختبارات",
       "firstPage": "testing--authentication-example",
       "firstSection": "testing"
     },
@@ -1415,7 +1415,7 @@
     },
     {
       "en": "verifying correct data flow",
-      "ar": "التحقق من تدفق البيانات الصحيح",
+      "ar": "تحقق من تدفق البيانات الصحيح",
       "firstPage": "testing--testing-function-arguments",
       "firstSection": "testing"
     },

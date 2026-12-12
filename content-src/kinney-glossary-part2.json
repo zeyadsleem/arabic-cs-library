@@ -95,7 +95,7 @@
     },
     {
       "en": "build-time integration",
-      "ar": "التكامل وقت البناء",
+      "ar": "تكامل وقت البناء",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
@@ -781,17 +781,17 @@
     },
     {
       "en": "runtime composition",
-      "ar": "التركيب وقت التشغيل",
+      "ar": "تركيب وقت التشغيل",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
       "en": "runtime integration",
-      "ar": "التكامل وقت التشغيل",
+      "ar": "تكامل وقت التشغيل",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
       "en": "runtime validation",
-      "ar": "التحقّق في وقت التشغيل",
+      "ar": "تحقّق في وقت التشغيل",
       "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
     },
     {
@@ -836,7 +836,7 @@
     },
     {
       "en": "server-side composition",
-      "ar": "التركيب على الخادم",
+      "ar": "تركيب على الخادم",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
@@ -1091,7 +1091,7 @@
     },
     {
       "en": "origin access control",
-      "ar": "التحكم في الوصول إلى الأصل",
+      "ar": "تحكم في الوصول إلى الأصل",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     }
   ]

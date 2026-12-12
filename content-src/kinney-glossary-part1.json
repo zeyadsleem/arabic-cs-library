@@ -75,7 +75,7 @@
     },
     {
       "en": "account alias",
-      "ar": "الاسم المستعار للحساب",
+      "ar": "اسم مستعار للحساب",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "en": "ACM validation",
-      "ar": "التحقق من ACM",
+      "ar": "تحقق من ACM",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "en": "AWS managed policies",
-      "ar": "السياسات المُدارة من AWS",
+      "ar": "سياسات مُدارة من AWS",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "en": "browser caching",
-      "ar": "التخزين المؤقت للمتصفح",
+      "ar": "تخزين مؤقت للمتصفح",
       "firstPage": "aws--s3-static-site-exercise"
     },
     {
@@ -240,7 +240,7 @@
     },
     {
       "en": "cache control",
-      "ar": "التحكم في الذاكرة المؤقتة",
+      "ar": "تحكم في الذاكرة المؤقتة",
       "firstPage": "aws--static-website-hosting-on-s3"
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "en": "certificate validation",
-      "ar": "التحقّق من الشهادة",
+      "ar": "تحقّق من الشهادة",
       "firstPage": "aws--index"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "en": "console access",
-      "ar": "الوصول إلى لوحة التحكم",
+      "ar": "وصول إلى لوحة التحكم",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -405,7 +405,7 @@
     },
     {
       "en": "customer managed policies",
-      "ar": "السياسات المُدارة من العميل",
+      "ar": "سياسات مُدارة من العميل",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -455,7 +455,7 @@
     },
     {
       "en": "edge caching",
-      "ar": "التخزين المؤقت على الحافة",
+      "ar": "تخزين مؤقت على الحافة",
       "firstPage": "aws--s3-static-site-solution"
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "en": "Files at scale",
-      "ar": "الملفات على نطاق واسع",
+      "ar": "ملفات على نطاق واسع",
       "firstPage": "ai-development-setup--jev"
     },
     {
@@ -590,7 +590,7 @@
     },
     {
       "en": "headless flags",
-      "ar": "الأعلام بلا واجهة",
+      "ar": "أعلام بلا واجهة",
       "firstPage": "ai-development-setup--the-ralph-loop"
     },
     {
@@ -645,7 +645,7 @@
     },
     {
       "en": "identity-based policies",
-      "ar": "السياسات القائمة على الهوية",
+      "ar": "سياسات قائمة على الهوية",
       "firstPage": "aws--iam-mental-model"
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "en": "noncurrent versions",
-      "ar": "الإصدارات غير الحالية",
+      "ar": "إصدارات غير حالية",
       "firstPage": "aws--s3-versioning-lifecycle-and-cost"
     },
     {
@@ -870,7 +870,7 @@
     },
     {
       "en": "Origin Access Control",
-      "ar": "التحكم في الوصول إلى الأصل",
+      "ar": "تحكم في الوصول إلى الأصل",
       "firstPage": "aws--creating-and-configuring-a-bucket"
     },
     {
@@ -1050,12 +1050,12 @@
     },
     {
       "en": "resource-based policies",
-      "ar": "السياسات القائمة على المورد",
+      "ar": "سياسات قائمة على المورد",
       "firstPage": "aws--iam-mental-model"
     },
     {
       "en": "resource-level restrictions",
-      "ar": "القيود على مستوى المورد",
+      "ar": "قيود على مستوى المورد",
       "firstPage": "aws--principle-of-least-privilege"
     },
     {
