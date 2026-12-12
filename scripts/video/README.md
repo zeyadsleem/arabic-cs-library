@@ -188,6 +188,13 @@ its final form reads as a Latin letter, so a card shows `hono/adapterg` for
 text is not markdown, so the tick prints, and `esc_mixed` drops it as well as the
 gate flagging it.
 
+A sentence boundary is snapped onto a real pause only when that pause is within
+one second of where the rate-aware layout put it. The window is a constant, not a
+fraction of the paragraph: a window that scaled with the span reached 8.06s on a
+23-second paragraph and moved a boundary 1.75s, so the caption appeared over
+speech that had already moved on. Beyond a second, the layout's own target is the
+better cut.
+
 Narration is written in sentences of about seventy characters, and a sentence
 that would run long is split rather than chained with a comma. The caption layout
 gives every sentence the longer of the readable floor and its own characters over

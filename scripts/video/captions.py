@@ -22,6 +22,14 @@ import sys
 SENTENCE_END = re.compile(r"(?<=[.!?؟])\s+")
 CLAUSE = "،"
 
+# How far a boundary may move to land on a real pause, in seconds, whatever the
+# paragraph's length. A window that scaled with the span (max(1.2, 0.35 * span))
+# let a 23-second paragraph snap a boundary 4.7s, which handed the sentence that
+# followed 1.47s for 58 characters: 39.3 a second on a 24 ceiling, and the cue
+# appeared before it was spoken. A pause further than this from the proportional
+# target is ignored; the target is already the right place to cut.
+SNAP_WINDOW = 1.0
+
 
 def detect_silences(audio: str, noise: str = "-32dB", min_dur: float = 0.22):
     """Return [(start, end)] for every pause ffmpeg finds in the audio."""
@@ -131,7 +139,7 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1, max_cps: float = 20
             hi = bounds[i + 1] - max(min_cue, need[i])
             if hi <= lo:
                 continue
-            window = min(0.35, span * 0.10)
+            window = SNAP_WINDOW
             snapped = _nearest_pause(bounds[i], pauses, lo, hi, window)
             if snapped is not None:
                 bounds[i] = snapped
