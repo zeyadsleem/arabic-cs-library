@@ -19,6 +19,11 @@
  *   video-file-orphan      a file in static/media/<book>/ that no entry names
  *                          (a re-encode that renamed the lesson leaves these)
  *
+ * And one list that is not a problem: closing cards whose target page has no
+ * video yet. A card pointing at the next section is right before that section
+ * ships, so this never fails the check; it exists so a card that has been
+ * promising a video-less page for a week is a line someone can read.
+ *
  * The caps live here so the number in the README and the number CI enforces are
  * the same number.
  */
@@ -107,16 +112,58 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
     if (!referenced.has(path)) add('video-file-orphan', '(files)', `${path} is not named by any entry`);
   }
 
-  return { problems, warnings, entries: entries.length, bytes };
+  // Closing cards that point at a page with no video yet. Not a failure: the
+  // page is real and the reader lands on a lesson rather than a 404. It is a
+  // list so that a card one build behind disappears on its own, and a card
+  // pointing at something never finished stays visible.
+  const awaiting = [];
+  const specWalk = (dir) => {
+    if (!existsSync(dir)) return [];
+    return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+      const path = join(dir, entry.name);
+      return entry.isDirectory() ? specWalk(path) : path.endsWith('.json') ? [path] : [];
+    });
+  };
+  const mapKeys = new Set(entries.map(([pagePath]) => pagePath));
+  for (const specPath of specWalk('video/specs')) {
+    let spec;
+    try {
+      spec = JSON.parse(readFileSync(specPath, 'utf8'));
+    } catch {
+      continue;
+    }
+    for (const scene of spec.scenes || []) {
+      const url = String(scene.url || '').trim();
+      if (!url.startsWith('/')) continue;
+      const target = url.endsWith('/') ? url : `${url}/`;
+      if (mapKeys.has(target)) continue;
+      const from = String(spec.id || '').split('/')[0];
+      const to = target.startsWith('/book/') ? target.split('/')[2] : '?';
+      awaiting.push({ spec: spec.id || specPath, target, sameBook: from === to });
+    }
+  }
+
+  return { problems, warnings, awaiting, entries: entries.length, bytes };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const { problems, warnings, entries, bytes } = checkVideo();
+  const { problems, warnings, awaiting = [], entries, bytes } = checkVideo();
   for (const warning of warnings) console.log(`note: ${warning}`);
   if (process.argv.includes('--json')) {
-    console.log(JSON.stringify({ problems, entries, bytes, budget: VIDEO_BUDGET_BYTES }, null, 2));
+    console.log(JSON.stringify({ problems, awaiting, entries, bytes, budget: VIDEO_BUDGET_BYTES }, null, 2));
   } else if (!problems.length) {
     console.log(`videos: ${entries} lesson video(s), ${mb(bytes)} of ${mb(VIDEO_BUDGET_BYTES)}`);
+    if (awaiting.length) {
+      // Most of these are the next section in the same book, which is the normal
+      // shape while a book is half wired: the card points at a real lesson and the
+      // video arrives later. The ones worth reading are cards that leave the book,
+      // because there the promise is about a page nobody here is building.
+      const same = awaiting.filter((item) => item.sameBook);
+      const across = awaiting.filter((item) => !item.sameBook);
+      console.log(`closing cards pointing at a page with no video yet: ${awaiting.length} `
+        + `(${same.length} next section in the same book, ${across.length} into another book)`);
+      for (const item of across) console.log(`  ${item.spec} -> ${item.target}`);
+    }
   } else {
     for (const problem of problems) console.log(`${problem.kind}: ${problem.page} - ${problem.detail}`);
     console.log(`\n${problems.length} problem(s); ${entries} entries, ${mb(bytes)} of ${mb(VIDEO_BUDGET_BYTES)}`);
