@@ -70,5 +70,77 @@
       "displayName"
     ],
     "reason": "display name and displayName are the concept and its React property spelling, and both pages gloss it اسم العرض"
+  },
+  {
+    "course": "aosabook",
+    "ar": "جدول تجزئة",
+    "en": [
+      "hash table",
+      "hashtable"
+    ],
+    "reason": "hashtable is hash table written as one word, and the Mercurial page glosses it جدول تجزئة beside the Graphite page's hash table; one concept in two spellings"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "تتبّع المكدّس",
+    "en": [
+      "stack trace",
+      "stack traces"
+    ],
+    "reason": "stack trace and stack traces are one term in two numbers and both are glossed تتبّع المكدّس; the plural strip splits the second spelling, not the name"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "تحليل معجمي",
+    "en": [
+      "lexing",
+      "scanning"
+    ],
+    "reason": "a-map-of-the-territory says in one sentence that scanning is also called lexing and picks one for itself, and both are glossed التحليل المعجمي; one act, two English names"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "شجرة تحليل",
+    "en": [
+      "parse tree",
+      "syntax tree"
+    ],
+    "reason": "parse tree and syntax tree name the same tree, and representing-code glosses both شجرة التحليل in the same section; the book uses them interchangeably"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "متجه التهيئة",
+    "en": [
+      "initialization vector",
+      "IV"
+    ],
+    "reason": "IV is the acronym of initialization vector, and the stream-ciphers page writes متجه التهيئة for both the acronym and the expansion; one concept"
+  },
+  {
+    "course": "kinney",
+    "ar": "خوادم الأسماء",
+    "en": [
+      "name servers",
+      "nameservers"
+    ],
+    "reason": "nameservers is name servers written as one word, and the two Route 53 pages gloss both خوادم الأسماء; one concept in two spellings"
+  },
+  {
+    "course": "kinney",
+    "ar": "هياكل التحميل",
+    "en": [
+      "skeleton loaders",
+      "skeleton screens"
+    ],
+    "reason": "skeleton loaders and skeleton screens name the same placeholder preview, glossed هياكل التحميل on both pages; two names for one pattern"
+  },
+  {
+    "course": "postgres-internals",
+    "ar": "المسح التسلسلي",
+    "en": [
+      "SeqScan",
+      "sequential scan"
+    ],
+    "reason": "SeqScan is the plan node's own name for a sequential scan, and both are glossed المسح التسلسلي in the planner and concurrency chapters; the code name and its expansion"
   }
 ]

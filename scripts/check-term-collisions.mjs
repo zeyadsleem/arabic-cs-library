@@ -91,14 +91,23 @@ for (let i = 0; i < args.length; i += 1) {
 if (!flags.all && positional.length === 0) usage('Give one or more course names, or --all.');
 
 // Arabic: the differences that are spelling rather than naming.
+//
+// The definite article comes off every word, not only the first. It used to come
+// off the string's start alone, so المسح التسلسلي and مسح تسلسلي were two keys
+// and eight real collisions across the library were invisible to this gate. One
+// article per word and never two: a form-VIII masdar opens with the same two
+// letters (التزام, التقاط), and eating a second one would fold a name onto a
+// shorter, different name. That is the one thing the fold must not do, and
+// tests/term-collision-fold.test.mjs holds both halves.
 function arabicKey(value) {
   return String(value ?? '')
     .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
     .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
     .replace(/\u0649/g, '\u064A')
     .replace(/\u0629/g, '\u0647')
-    .replace(/^(?:و|ف|ب|ك|ل)?(?:ال|لل)/, '')
-    .replace(/\s+/g, ' ')
+    .split(/\s+/)
+    .map((word) => word.replace(/^(?:و|ف|ب|ك|ل)?(?:ال|لل)/, ''))
+    .join(' ')
     .trim();
 }
 
