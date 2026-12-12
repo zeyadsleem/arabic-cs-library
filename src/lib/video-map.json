@@ -51,6 +51,16 @@
       "sha256": "47dcf15ad13d8e59f109fe7328950704888fcc6dd41b5db93044e1a9a13b1719",
       "added": "2026-12-12"
     },
+    "/book/cryptopals/set-1/index/": {
+      "label": "الفيديو الأول · المجموعة التأهيلية: من الست عشري إلى كسر XOR",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/cryptopals--set-1--index.mp4",
+      "poster": "/media/cryptopals/set-1--index-poster.jpg",
+      "captions": "/media/cryptopals/set-1--index.ar.vtt",
+      "duration": "3:46",
+      "bytes": 5584930,
+      "sha256": "8f90ce4fe6ede75a84a99db130dd2c3666204bccd980bfd5da1f9390e55b7ae9",
+      "added": "2026-12-12"
+    },
     "/book/database-foundations/model-data/index/": {
       "label": "الفيديو الأول · البيانات والمعلومات",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/database-foundations--model-data--index.mp4",
@@ -261,6 +271,36 @@
       "duration": "2:18",
       "bytes": 3118793,
       "sha256": "be3ccb8db8337961942fea30466db2dca1bb5c2c2dd22efc1fbd4b4a5154871a",
+      "added": "2026-12-12"
+    },
+    "/book/network-security/principles/index/": {
+      "label": "الفيديو الأول · مبادئ تصميم الشبكات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/network-security--principles--index.mp4",
+      "poster": "/media/network-security/principles--index-poster.jpg",
+      "captions": "/media/network-security/principles--index.ar.vtt",
+      "duration": "3:17",
+      "bytes": 4919962,
+      "sha256": "13c7860c48d730ccda5c0ace1a8d24386e01963ad70930607ffecbc9f017e0c0",
+      "added": "2026-12-12"
+    },
+    "/book/networks-systems-approach/ch01/index/": {
+      "label": "الفيديو الأول · الأساس",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/networks-systems-approach--ch01--index.mp4",
+      "poster": "/media/networks-systems-approach/ch01--index-poster.jpg",
+      "captions": "/media/networks-systems-approach/ch01--index.ar.vtt",
+      "duration": "3:23",
+      "bytes": 5340499,
+      "sha256": "4d44fea4b5d043a536a0d61d8d6d381977847edc590422d620c57d77e0332a08",
+      "added": "2026-12-12"
+    },
+    "/book/ocaml-cs3110/intro/index/": {
+      "label": "الفيديو الأول · مقدّمة: برمجة أفضل بلغة OCaml",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/ocaml-cs3110--intro--index.mp4",
+      "poster": "/media/ocaml-cs3110/intro--index-poster.jpg",
+      "captions": "/media/ocaml-cs3110/intro--index.ar.vtt",
+      "duration": "3:42",
+      "bytes": 5233405,
+      "sha256": "a3ceb8c61be90eb69785f9cc568aacdbda49064bc919b4bb7a308fcb9e1f8e49",
       "added": "2026-12-12"
     },
     "/book/open-data-structures/1_Introduction/index/": {
