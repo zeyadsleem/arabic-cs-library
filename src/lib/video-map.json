@@ -162,6 +162,16 @@
       "sha256": "977c6861dda76ec215b8157aa41bff4d373162ba7e1e9c01c7c688bb21747855",
       "added": "2026-12-12"
     },
+    "/book/go-faq/faq/index/": {
+      "label": "الفيديو الأول · الأسئلة الشائعة: من النشأة إلى الواجهات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-faq--faq--index.mp4",
+      "poster": "/media/go-faq/faq--index-poster.jpg",
+      "captions": "/media/go-faq/faq--index.ar.vtt",
+      "duration": "2:49",
+      "bytes": 4649655,
+      "sha256": "f9aea5bd7c6e48b848d6bdac604e06064e5c874f64b748e2df1fb1c57ffcd6d3",
+      "added": "2026-12-12"
+    },
     "/book/go-production/go/index/": {
       "label": "الفيديو الأول · مقدمة السلسلة ومنهج التعلّم",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-production--go--index.mp4",

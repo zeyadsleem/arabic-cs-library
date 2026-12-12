@@ -1,0 +1,252 @@
+{
+ "id": "go-faq/faq",
+ "book": "go-faq",
+ "title": "Frequently Asked Questions (FAQ) (الأسئلة الشائعة عن Go)",
+ "head_left": "The Go FAQ (الأسئلة الشائعة)",
+ "head_right": "Question by question · The opening (سؤالًا بعد سؤال · البداية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 7.0
+ },
+ "scenes": [
+  {
+   "id": "go-faq-faq-p01",
+   "template": "title",
+   "eyebrow": "من التوثيق الرسمي",
+   "eyebrow_en": "From the official documentation",
+   "title": "الأسئلة الشائعة عن Go",
+   "title_en": "The Go FAQ",
+   "title_px": 96,
+   "byline": "خمسة عشر قسمًا · خمسة وثمانون سؤالًا",
+   "lede": "يجيب مؤلفو اللغة أنفسهم: من النشأة والمبادئ إلى الأنواع والقيم والتزامن والأدوات.",
+   "stats": [
+    {
+     "value": "15",
+     "label": "قسمًا في الصفحة"
+    },
+    {
+     "value": "85",
+     "label": "سؤالًا وجوابًا"
+    },
+    {
+     "value": "2009",
+     "label": "الإصدار العام"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "صفحة الأسئلة الشائعة عن Go، يجيب فيها مؤلفو اللغة أنفسهم عن خمسة وثمانين سؤالًا في خمسة عشر قسمًا. سنقف هنا على افتتاحها: من أين جاءت، ولماذا صُمّمت هكذا، وكيف تُحقَّق واجهاتها."
+  },
+  {
+   "id": "go-faq-faq-p02",
+   "template": "section",
+   "kicker": "القسم الأول · النشأة",
+   "kicker_en": "Section 1 · Origins",
+   "title": "لماذا وُجدت Go",
+   "title_en": "Why Go exists",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "عام 2007: البرمجيات تُكتب بلغة C++ أو Java",
+    "الحواسيب أسرعت والبرمجة لم تتقدم",
+    "المعالجات المتعددة بلا دعم في اللغة",
+    "جمع النفايات شرط لإدارة موارد آمنة"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "في عام ألفين وسبعة كانت البرمجيات الإنتاجية تُكتب بلغة C++ أو Java، والحواسيب أسرع بكثير ممّا كانت حين وُلدت هذه اللغات. وكان واضحًا أن المعالجات المتعددة ستكون القاعدة، وأن إدارة الموارد تحتاج جمع النفايات."
+  },
+  {
+   "id": "go-faq-faq-p03",
+   "template": "section",
+   "kicker": "القسم الأول · التاريخ",
+   "kicker_en": "Section 1 · History",
+   "title": "من السبورة إلى العلن",
+   "title_en": "From a whiteboard to open source",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "21 سبتمبر 2007: الأهداف على السبورة",
+    "يناير 2008: مُصرِّف ينتج شيفرة C",
+    "10 نوفمبر 2009: المشروع علنًا",
+    "اليوم: ملايين المبرمجين حول العالم"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "بدأت الفكرة على السبورة في سبتمبر ألفين وسبعة، وفي يناير ألفين وثمانية بدأ أول مُصرِّف ينتج شيفرة C، وفي نوفمبر ألفين وتسعة صارت Go مفتوحة المصدر."
+  },
+  {
+   "id": "go-faq-faq-p04",
+   "template": "section",
+   "kicker": "القسم الأول · الدافع",
+   "kicker_en": "Section 1 · The motivation",
+   "title": "ثلاثة أهداف معًا",
+   "title_en": "Three goals at once",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تصريف سريع",
+    "تنفيذ سريع",
+    "سهولة برمجة",
+    "Go تجمع الثلاثة في لغة واحدة",
+    "بناء ملف تنفيذي كبير في ثوانٍ"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "كان على المبرمج أن يختار بين تصريف سريع، وتنفيذ سريع، وسهولة في البرمجة. أرادت Go أن تجمع الثلاثة: سهولة لغة مُفسَّرة مع أمان لغة مُصرَّفة، وبناء ملف تنفيذي كبير في ثوانٍ."
+  },
+  {
+   "id": "go-faq-faq-p05",
+   "template": "section",
+   "kicker": "القسم الأول · المبادئ",
+   "kicker_en": "Section 1 · Guiding principles",
+   "title": "مبادئ التصميم",
+   "title_en": "Design principles",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لا تعريفات مسبقة ولا ملفات رأس",
+    "كل شيء يُعرَّف مرة واحدة",
+    "إعلان وتهيئة في خطوة واحدة",
+    "لا هرم أنواع: النوع لا يعلن علاقته",
+    "المفاهيم متعامدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "والقاعدة تقليل الفوضى: لا تعريفات مسبقة ولا ملفات رأس، وكل شيء يُعرَّف مرة واحدة. ولا هرم أنواع: النوع يكون، ولا يعلن علاقته بغيره. والمفاهيم متعامدة."
+  },
+  {
+   "id": "go-faq-faq-p06",
+   "template": "section",
+   "kicker": "القسم الثاني · الاستخدام",
+   "kicker_en": "Section 2 · Usage",
+   "title": "من يستخدم Go",
+   "title_en": "Who uses Go",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "داخل Google: خادم التنزيلات dl.google.com",
+    "مشاريع السحابة: Docker ثم Kubernetes",
+    "خدمات السحابة في Google تعتمد عليها",
+    "هندسة الموثوقية ومعالجة البيانات"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "وهي ليست لغة هامشية. داخل Google تعمل في الإنتاج، ومنها خادم التنزيلات الذي يوزّع متصفح Chrome. وخارجها بُنيت بها Docker ثم Kubernetes."
+  },
+  {
+   "id": "go-faq-faq-p07",
+   "template": "section",
+   "kicker": "القسم الثالث · التصميم",
+   "kicker_en": "Section 3 · Design",
+   "title": "ما لا تجده في Go",
+   "title_en": "What Go leaves out",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لا استثناءات كما في try-catch",
+    "الأخطاء قيم تُعاد وتُفحص",
+    "لا assertions تُستخدم عكازًا",
+    "معالجة الخطأ جزء ظاهر من الشيفرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "ثم قرارات صريحة. لا استثناءات، لأن ربط الأخطاء ببنية تحكم يُنتج شيفرة ملتوية، والأخطاء في Go قيم تُعاد وتُفحص. ولا assertions، لأنها عكاز يتجنّب به المبرمج معالجة الخطأ."
+  },
+  {
+   "id": "go-faq-faq-p08",
+   "template": "section",
+   "kicker": "القسم الرابع · الأنواع",
+   "kicker_en": "Section 4 · Types",
+   "title": "الواجهة بلا هرم",
+   "title_en": "Interfaces without a hierarchy",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لا إعلان مسبق عن علاقة بين نوعين",
+    "النوع يحقق الواجهة بدوالها وحدها",
+    "نوع واحد يحقق واجهات كثيرة",
+    "واجهة من دالة واحدة تكفي"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "وهنا قلب اللغة. لا هرم أنواع ولا إعلان مسبق عن علاقة بين نوعين. النوع يحقق الواجهة بمجرد أن يمتلك دوالها، فيحقق نوع واحد واجهات كثيرة."
+  },
+  {
+   "id": "go-faq-faq-p09",
+   "template": "section",
+   "kicker": "القسم الرابع · التحقق",
+   "kicker_en": "Section 4 · Checking it",
+   "title": "ضمان الواجهة",
+   "title_en": "Guaranteeing the interface",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الإسناد إلى المتغير الفارغ يكفي",
+    "الخطأ يظهر وقت التصريف"
+   ],
+   "code": "type T struct{}\nvar _ I = T{}       // Verify that T implements I.\nvar _ I = (*T)(nil) // Verify that *T implements I.",
+   "code_caption": "من الصفحة: طلب التحقق من المُصرِّف",
+   "reveal_at": "auto",
+   "duration": 26,
+   "narration": "وللتأكد أن نوعك يحقق واجهة، اطلب من المُصرِّف أن يفحص ذلك: أسند القيمة الصفرية للنوع، أو مؤشّرًا إليه، إلى متغير من نوع الواجهة. فإن نقصت دالة ظهر الخطأ وقت التصريف."
+  },
+  {
+   "id": "go-faq-faq-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "ثلاثة خيوط",
+   "title_en": "Three threads",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "لغة وُلدت من تعقيد C++ و Java",
+    "سهولة ديناميكية وأمان ساكن معًا",
+    "الواجهة تُكتسب بالدوال لا بالإعلان"
+   ],
+   "note": "بقية الصفحة: الأنواع والقيم والتزامن والحزم والأدوات.",
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "خلاصة الافتتاح ثلاثة خيوط: لغة وُلدت من تعقيد C++ و Java، وسهولة ديناميكية مع أمان ساكن، وواجهات تُكتسب بالدوال لا بالإعلان."
+  },
+  {
+   "id": "go-faq-faq-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بقية الأسئلة",
+   "title_en": "The rest of the FAQ",
+   "title_px": 104,
+   "byline": "الصفحة نفسها · ثمانون سؤالًا آخر",
+   "url": "/book/go-faq/faq/index/",
+   "note": "The Go FAQ — The Go Authors (CC BY 4.0)",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "بقية الصفحة أمامك: من الأنواع والقيم إلى التزامن والحزم والأدوات، بأجوبة مؤلفي اللغة أنفسهم."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-faq/faq--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
