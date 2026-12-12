@@ -22,7 +22,14 @@ video in the book went through.
 A plain gain move is the whole fix here, and it is capped by the ceiling. Of the
 twenty, six can reach -16.0 exactly and fourteen stop when their true peak reaches
 -2.0 dBTP. So the pass closes the spread from 1.3 dB to about 0.6 dB; it does not
-flatten it to zero. That is the deliberate choice: the alternative is a true-peak
+flatten it to zero.
+
+Those fourteen are not failures of the pass. They stop where the ceiling says to
+stop, which is the standard doing its job: a louder file would carry a true peak
+above -2.0, and that is the one number the book does not bend. One of them,
+`hello-algo/chapter_introduction/algorithms_are_everywhere`, sits at -2.0 dBTP
+already and has zero room, so it is on the list as measured and excluded rather
+than as a file to fix; its gain column reads +0.00 for that reason. That is the deliberate choice: the alternative is a true-peak
 limiter on the final mix, which would shave up to 1.2 dB off the peaks of fourteen
 files and pump the narration, for a level change no listener is harmed by.
 
