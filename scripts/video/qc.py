@@ -148,6 +148,12 @@ def gate_render(probes):
                             f"record); delete its PNG to re-render it")
         for leak in probe_result.get("leaks", []):
             problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
+        for item in probe_result.get("clippedX") or []:
+            problems.append(
+                f"{name}: a code line is wider than its box -> {item.get('line')!r} "
+                f"({item.get('lineW')}px in {item.get('clientW')}px); the block clips "
+                f"it sideways and the bottom edge still looks fine. Wrap the line, "
+                f"shorten it, or split the snippet across two cards.")
         for item in probe_result.get("overflow", []):
             problems.append(
                 f"{name}: text leaves its box -> <{item['tag']} class=\"{item['cls']}\"> "
