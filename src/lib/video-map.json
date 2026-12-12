@@ -211,6 +211,16 @@
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
       "added": "2026-12-12"
     },
+    "/book/how-to-write-go-code/code-organization/index/": {
+      "label": "الفيديو الأول · تنظيم الشيفرة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/how-to-write-go-code--code-organization--index.mp4",
+      "poster": "/media/how-to-write-go-code/code-organization--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/code-organization--index.ar.vtt",
+      "duration": "3:20",
+      "bytes": 4809928,
+      "sha256": "7fc7aa2494595bc43f3ced4e93f72c0cf98193c906ee3e84642fcf9db8c1cf0b",
+      "added": "2026-12-12"
+    },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
       "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hpbn--primer-on-latency-and-bandwidth--index.mp4",
