@@ -262,6 +262,16 @@
       "added": "2026-12-12",
       "sha256": "bf011daafc970968f9f9ae345b3b8aba41d0fff38ba4a2ee531807847c2adca7"
     },
+    "/book/hono/concepts/index/": {
+      "label": "الفيديو الأول · الفلسفة: لماذا وُجد هونو",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--concepts--index.mp4",
+      "poster": "/media/hono/concepts--index-poster.jpg",
+      "captions": "/media/hono/concepts--index.ar.vtt",
+      "duration": "2:30",
+      "bytes": 3667534,
+      "sha256": "f14d6cf917ceb4f67e21d33c08c448631c028bd5611e8b560b7565599cce55da",
+      "added": "2026-12-12"
+    },
     "/book/hono/getting-started/basic/": {
       "label": "الفيديو الأول · أول تطبيق بـ Hono",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--getting-started--basic.mp4",
