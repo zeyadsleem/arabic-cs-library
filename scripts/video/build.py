@@ -86,6 +86,31 @@ def drop_scene_work(work, sid):
             os.remove(path)
 
 
+def gate_inputs(video_path, poster_path, vtt_path, spec_id):
+    """What a cached gate verdict is a verdict about.
+
+    A gate result is only good for the files it looked at. Keying the cache on
+    nothing let a stale PASS survive a rebuild and hide a regression, which is the
+    dangerous direction; the harmless one is a stale FAIL reprinted against a good
+    file. Both go away when the inputs are part of the key.
+    """
+    h = hashlib.sha256()
+    h.update(str(spec_id).encode("utf-8"))
+    for path in (video_path, poster_path, vtt_path):
+        h.update(b"\0")
+        try:
+            with open(path, "rb") as fh:
+                h.update(fh.read())
+        except OSError:
+            h.update(b"missing")
+    return h.hexdigest()
+
+
+def cached_gates_are_current(previous, inputs):
+    """True only when the cached verdicts were reached on these exact inputs."""
+    return bool(previous.get("gates")) and previous.get("gate_inputs") == inputs
+
+
 def refresh_durations(built, durations):
     """Put this run's clip durations on the reused cards.
 
@@ -444,6 +469,12 @@ def main(argv=None):
         except ValueError:
             previous = {}
     gates = dict(previous.get("gates") or {})
+    inputs = gate_inputs(video_path, poster_path, vtt_path, spec.get("id"))
+    if gates and not cached_gates_are_current(previous, inputs):
+        print(f"gates: the video, poster or captions differ from what {os.path.basename(report_path)} "
+              f"recorded, so the {len(gates)} cached verdict(s) are dropped and every gate runs again",
+              flush=True)
+        gates = {}
 
     def run_gate(name):
         if name == "render":
@@ -483,6 +514,7 @@ def main(argv=None):
         "duration": total,
         "has_audio": has_audio,
         "gates": gates,
+        "gate_inputs": inputs,
         "pending": pending,
         "font_notes": qc.gate_fonts(probes),
         "head_notes": qc.head_notes(spec),
