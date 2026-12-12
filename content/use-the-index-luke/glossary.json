@@ -457,7 +457,7 @@
     },
     {
       "en": "function-based index",
-      "ar": "فهرس قائم على دالة",
+      "ar": "فهرس قائم على الدوال",
       "firstPage": "sql-where-clause-functions-case-insensitive-search--index",
       "firstSection": "2.2.1",
       "note": "the pages use FBI as the abbreviation"
