@@ -101,3 +101,26 @@ Six steps, in this order. Two agents reading them produce the same diff.
    variant count without naming the row responsible is not finished.
 6. **Never rewrite a row to move a count.** If the row is right and the checker disagrees, the
    checker is wrong: it gets fixed on its own branch with a test, and the row stays.
+
+## A glossary that is a heading index is not in the programme
+
+`hpbn` is excluded from the headword pass by decision, not by oversight, and it
+stays excluded until it has a glossary built from its terms.
+
+Its rows are not terms. They were built from the book's 264 headings (commit
+64e561a8), so what looks like a headword is a chapter or section title. Folding
+a title into a headword produces a fragment, and three of its 62 rows with `ال`
+break outright:
+
+| row | folded | why it breaks |
+| --- | --- | --- |
+| `التقاط الصوت والفيديو عبر getUserMedia` | `تقاط الصوت...` | the `ال` is the form-VIII masdar's first two letters, not an article |
+| `الدمج والتقطيع` | `دمج والتقطيع` | the second half is a conjunct and needs folding too, and the result is still a fragment |
+| `السرعة ميزة` | `سرعة ميزة` | "Speed Is a Feature" is a sentence, not a term |
+
+Folding the handful of rows that really are terms would be worse than folding
+none: a half-folded heading index reads as a glossary that has been checked.
+
+**The task this implies:** `hpbn` needs a real glossary, built from the terms
+its pages actually gloss rather than from its headings. Until it has one, read
+its row set as a table of contents, and do not count it in headword figures.
