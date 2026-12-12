@@ -96,6 +96,19 @@ def plan(spec, audio_dir):
             if os.path.exists(path):
                 clips[scene["id"]] = path
     complete = audio_dir and len(clips) == len(scene_list)
+    if audio_dir and not complete:
+        # The timeline is built from the real clip lengths. Falling back to the
+        # spec's planned duration for the scenes that are missing lays out the
+        # picture on a guess, and the estimates have run 8% high twice: 153.0s
+        # against 166s on mit-6100l lecture-07. Refuse instead.
+        missing = [s["id"] for s in scene_list if s["id"] not in clips]
+        raise SystemExit(
+            f"{len(missing)} of {len(scene_list)} narration clips are missing from {audio_dir}: "
+            f"{', '.join(missing[:6])}{', ...' if len(missing) > 6 else ''}\n"
+            "Every scene's duration comes from its clip, so a missing clip cannot be laid out "
+            "on the spec's planned duration: the estimate is only for staging work, and it has "
+            "been 8% high twice. Make the clip and run again, or run with no --audio-dir for "
+            "cards only.")
     durations = []
     for i, scene in enumerate(scene_list):
         if complete:

@@ -44,3 +44,29 @@ class MuxOutputs(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MissingClips(unittest.TestCase):
+    """A missing clip must stop the build, not lay the timeline out on a guess."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.spec = {"scenes": [
+            {"id": "s1", "duration": 12.0},
+            {"id": "s2", "duration": 9.5},
+        ]}
+
+    def test_a_partial_clip_set_refuses_and_names_what_is_missing(self):
+        open(os.path.join(self.dir, "s1.wav"), "wb").write(b"RIFF")
+        with self.assertRaises(SystemExit) as caught:
+            build.plan(self.spec, self.dir)
+        message = str(caught.exception)
+        self.assertIn("1 of 2 narration clips are missing", message)
+        self.assertIn("s2", message)
+        self.assertIn("8% high", message)
+
+    def test_no_audio_dir_plans_from_the_spec(self):
+        durations, clips, has_audio = build.plan(self.spec, None)
+        self.assertEqual(durations, [12.0, 9.5])
+        self.assertEqual(clips, {})
+        self.assertFalse(has_audio)
