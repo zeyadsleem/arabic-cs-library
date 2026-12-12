@@ -58,6 +58,7 @@ without paying for narration.
 | input | where it comes from | notes |
 |---|---|---|
 | the spec | `video/specs/<book>/<section>.json`, authored by hand from the lesson page | scenes in order, each with a template, its copy, the narration text and the reveal moment |
+| spec text | `python3 scripts/video/check-spec.py <spec>` before you render or mux | exit 0, no glued letters, no backticks, no head that wraps (`--heads`, needs Chrome) |
 | narration clips | `scripts/video/narrate.py --engine gemini`, or any TTS you trust, dropped in `--audio-dir` | one WAV per scene, named `<scene id>.wav`; 24 kHz or 48 kHz, mono |
 | fonts | `video/fonts/*.woff2` through `video/fonts.css` | self-hosted on purpose: a CDN fallback font is silent and wrong |
 | Chrome | `google-chrome` on `PATH` (`CHROME` overrides) | headless; renders at 1.25x and ffmpeg downscales, which is what keeps Arabic crisp |
@@ -164,6 +165,11 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
 looked wrong at 100%.
+
+Before muxing, run `python3 scripts/video/check-spec.py <spec>` (add `--heads` to
+include the running-head wrap, which needs a browser). It applies the same text
+rules the build's render gate applies, exits non-zero, and names the scene and
+the offending text, so a defect costs a spec edit instead of a re-render.
 
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree
