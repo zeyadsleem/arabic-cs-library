@@ -40,6 +40,16 @@
       "added": "2026-12-12",
       "sha256": "66418ce614fb59eb3d7fbececeb7ca2ff5f23f77eba8a66367d409c53b549341"
     },
+    "/book/backend-first-principles/path/index/": {
+      "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--path--index.mp4",
+      "poster": "/media/backend-first-principles/path--index-poster.jpg",
+      "captions": "/media/backend-first-principles/path--index.ar.vtt",
+      "duration": "2:31",
+      "bytes": 4005710,
+      "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
+      "added": "2026-12-12"
+    },
     "/book/backend-first-principles/roadmap/index/": {
       "label": "الفيديو الأول · خريطة هندسة الخلفية",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--roadmap--index.mp4",
