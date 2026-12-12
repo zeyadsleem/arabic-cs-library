@@ -1,0 +1,227 @@
+{
+  "id": "missing-semester/shipping-code--index",
+  "book": "missing-semester",
+  "chapter": null,
+  "head_left": "The Missing Semester (الفصل المفقود)",
+  "head_right": "Lecture 6 · Shipping Code (المحاضرة السادسة · تغليف الشيفرة ونشرها)",
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "provenance": {
+    "page": "content/missing-semester/shipping-code--index.md",
+    "page_commit": "9ccafeb1e736a7477c0dc63adebf1dbb43e7d20b",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "next": null,
+  "scenes": [
+    {
+      "id": "missing-semester-shipping-code-p01",
+      "template": "title",
+      "eyebrow": "المحاضرة السادسة",
+      "eyebrow_en": "Lecture 6",
+      "title": "تغليف الشيفرة ونشرها",
+      "title_en": "Packaging and Shipping Code",
+      "title_px": 78,
+      "byline": "ثمانية أقسام · من التبعيات إلى النشر",
+      "lede": "الكود الذي يعمل على جهازك ليس بعد منتجًا. نحدد القطعة وما تفترضه عن البيئة، ثم نغلفها وننشرها.",
+      "stats": [
+        {
+          "value": "wheel",
+          "label": "قطعة بايثون"
+        },
+        {
+          "value": "Docker",
+          "label": "صورة الحاوية"
+        },
+        {
+          "value": "PyPI",
+          "label": "سجل الحزم"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ المحاضرة السادسة: تغليف الشيفرة ونشرها. الكود الذي يعمل عندك ليس بعد منتجًا. سنرى ما يلزم ليشغله غيرك.",
+      "duration": 11.68
+    },
+    {
+      "id": "missing-semester-shipping-code-p02",
+      "template": "section",
+      "kicker": "القسم الأول · لماذا",
+      "kicker_en": "Section 1 · Why",
+      "title": "يعمل على جهازي فقط",
+      "title_en": "It works on my machine",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكود الذي يعمل عندك لا يعمل بالضرورة عند غيرك",
+        "لكل منتج متطلبات نشر مختلفة: مكتبة أو أداة أو خدمة",
+        "نحدد القطعة النهائية، والافتراضات التي تفترضها عن البيئة"
+      ],
+      "reveal_at": "auto",
+      "narration": "جعل الكود يعمل كما هو مقصود صعب. وجعله يعمل على جهاز آخر أصعب. ولكل منتج متطلبات نشر مختلفة. لكن النمط واحد: نحدد القطعة، وما تفترضه عن البيئة.",
+      "duration": 14.68
+    },
+    {
+      "id": "missing-semester-shipping-code-p03",
+      "template": "section",
+      "kicker": "القسم الثاني · التبعيات",
+      "kicker_en": "Section 2 · Dependencies",
+      "title": "ماذا يفعل التثبيت",
+      "title_en": "What pip install does",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يبحث عن الحزمة في الفهرس، ويختار القطعة المناسبة للمنصة",
+        "يحل التبعيات غير المباشرة، فيجد إصدارات متوافقة لها جميعًا",
+        "ينزّل القطع ويفك ضغطها وينسخ الملفات إلى مواضعها",
+        "تعارض الإصدارات جحيم التبعيات، وعلاجه عزل كل مشروع في بيئته"
+      ],
+      "reveal_at": "auto",
+      "narration": "حين نثبت حزمة، يبحث المدير عنها في الفهرس. ثم يختار القطعة المناسبة لمنصتك. ثم يحل تبعياتها غير المباشرة. وقد تتعارض الإصدارات، وهذا ما يسمى جحيم التبعيات.",
+      "duration": 16.4
+    },
+    {
+      "id": "missing-semester-shipping-code-p04",
+      "template": "section",
+      "kicker": "القسم الثالث · العزل",
+      "kicker_en": "Section 3 · Isolation",
+      "title": "بيئة لكل مشروع",
+      "title_en": "An environment per project",
+      "title_px": 84,
+      "code": "$ which python\n/usr/bin/python\n$ pwd\n/home/missingsemester\n$ python -m venv venv\n$ source venv/bin/activate\n$ which python",
+      "code_caption": "من الصفحة: إنشاء بيئة افتراضية ثم تفعيلها",
+      "reveal_at": "auto",
+      "narration": "البيئة الافتراضية نسخة مستقلة من اللغة مع حزمها. ننشئها بأمر واحد ثم نفعّلها. فيتغير مسار python إلى داخل البيئة. وهكذا لا تختلط حزم المشروع بحزم النظام.",
+      "duration": 13.96
+    },
+    {
+      "id": "missing-semester-shipping-code-p05",
+      "template": "section",
+      "kicker": "القسم الرابع · التغليف",
+      "kicker_en": "Section 4 · Packaging",
+      "title": "القطعة والعجلة",
+      "title_en": "Artifacts and wheels",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكود المصدري نكتبه ونقرأه، والقطعة مخرجاته المغلفة للتوزيع",
+        "العجلة أرشيف يحمل الملفات والبيانات الوصفية وتعليمات التثبيت",
+        "ويصف ملف المشروع الاسم والإصدار والتبعيات",
+        "عجلة py3-none-any تعمل على أي منصة، وما فيه كود مترجم لمنصة واحدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "نميز بين الكود المصدري والقطعة. القطعة هي المخرج المغلف الجاهز للتثبيت. في بايثون تسمى عجلة، وتحمل الملفات والبيانات الوصفية وتعليمات التثبيت.",
+      "duration": 13.16
+    },
+    {
+      "id": "missing-semester-shipping-code-p06",
+      "template": "section",
+      "kicker": "القسم الخامس · الترقيم",
+      "kicker_en": "Section 5 · Versioning",
+      "title": "ثلاثة أرقام تحمل معنى",
+      "title_en": "Major, minor, patch",
+      "title_px": 80,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "رقم PATCH يصلح خطأً ويحافظ على التوافق",
+        "ورقم MINOR يضيف ميزةً متوافقة",
+        "ورقم MAJOR يكسر التوافق ويطلب تعديل الكود",
+        "وبعض المشاريع تؤرخ إصداراتها بدل أن ترقمها، مثل أوبونتو"
+      ],
+      "note": "المكتبة تقبل نطاق إصدارات، والتطبيق يثبت إصدارات دقيقة، وملف القفل يحفظ الشجرة كلها.",
+      "reveal_at": "auto",
+      "narration": "الترقيم الدلالي ثلاثة أرقام. PATCH يصلح خطأ ويحافظ على التوافق. MINOR يضيف ميزة متوافقة. MAJOR يكسر التوافق ويطلب تعديل الكود. وبعض المشاريع تؤرخ إصداراتها بدل أن ترقمها.",
+      "duration": 18.2
+    },
+    {
+      "id": "missing-semester-shipping-code-p07",
+      "template": "section",
+      "kicker": "القسم السادس · إعادة الإنتاجية",
+      "kicker_en": "Section 6 · Reproducibility",
+      "title": "ملف القفل يثبت الشجرة",
+      "title_en": "The lockfile",
+      "title_px": 80,
+      "code": "$ uv lock\nResolved 12 packages in 45ms\n\n$ cat uv.lock | head -20\nversion = 1\nrequires-python = \">=3.11\"",
+      "code_caption": "من الصفحة: إنشاء ملف القفل ثم قراءته",
+      "reveal_at": "auto",
+      "narration": "التبعيات غير المثبتة تجعل البناء غير قابل للتكرار. ملف القفل يحفظ الشجرة كاملة بإصداراتها. فيعمل كل من يشغل التطبيق على التبعيات نفسها. وللمكتبات نطاقات، وللتطبيقات إصدارات دقيقة.",
+      "duration": 18.08
+    },
+    {
+      "id": "missing-semester-shipping-code-p08",
+      "template": "section",
+      "kicker": "القسم السابع · الحاويات",
+      "kicker_en": "Section 7 · Containers",
+      "title": "صورة تحمل نظام ملفاتها",
+      "title_en": "A container image",
+      "title_px": 80,
+      "code": "FROM python:3.12-slim\nCOPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv\nRUN apt-get update && \\\n    apt-get install -y --no-install-recommends gcc libpq-dev && \\\n    rm -rf /var/lib/apt/lists/*\nCOPY pyproject.toml uv.lock ./\nRUN uv pip install --system -r uv.lock\nCOPY . /app",
+      "code_caption": "من الصفحة: ملف Dockerfile محسّن بنمط الباني",
+      "reveal_at": "auto",
+      "narration": "حين تتجاوز التبعيات مدير الحزم، نلجأ إلى الحاويات. الصورة قطعة تحمل نظام ملفات التطبيق كاملًا. والحاوية مثيل يعمل من تلك الصورة. وتُبنى الصور طبقات، فتتغير الطبقة وما بعدها فقط.",
+      "duration": 17.28
+    },
+    {
+      "id": "missing-semester-shipping-code-p09",
+      "template": "section",
+      "kicker": "القسم الثامن · التشغيل",
+      "kicker_en": "Section 8 · Running it",
+      "title": "من الصورة إلى الخدمة",
+      "title_en": "From image to service",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الإعداد يأتي وقت التشغيل لا في الكود",
+        "نفس الكود ينشر في التطوير والإنتاج، ويتغير الإعداد وحده",
+        "الأسرار لا تدخل التحكم بالإصدارات، بل تُقرأ من البيئة",
+        "الخدمات تعلن في ملف واحد، فتشغلها معًا وتصل بينها بشبكة داخلية",
+        "ثم ننشر الحزمة في سجل، أو نرفع صورة الحاوية إلى سجل الصور"
+      ],
+      "reveal_at": "auto",
+      "narration": "الإعداد لا يوضع في الكود، بل يأتي وقت التشغيل. والأسرار لا تدخل التحكم بالإصدارات. والخدمات تعلن في ملف واحد يشغلها معًا. ثم ننشر الحزمة في سجل، أو نرفع الصورة إلى سجل الصور.",
+      "duration": 18.04
+    },
+    {
+      "id": "missing-semester-shipping-code-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "خمس قواعد تبقى",
+      "title_en": "Five rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "ثبت التبعيات، واعزل كل مشروع في بيئته",
+        "القطعة مخرج مغلف، لا مجرد ملفات في مجلد",
+        "الإصدار وعد بالتوافق، وملف القفل يثبته",
+        "الصورة تحمل البيئة، والحاوية تشغلها",
+        "الإعداد والأسرار خارج الكود"
+      ],
+      "note": "بقية المحاضرة: الإعدادات المفصلة، وتنسيق الخدمات، والنشر إلى السجلات، وتمارين الحاويات.",
+      "reveal_at": "auto",
+      "narration": "خمس قواعد تبقى. ثبّت التبعيات واعزل كل مشروع. والقطعة مخرج مغلف. والإصدار وعد بالتوافق. والصورة تحمل البيئة. والإعداد والأسرار خارج الكود.",
+      "duration": 17.2
+    },
+    {
+      "id": "missing-semester-shipping-code-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من النشر إلى الوكيل",
+      "title_en": "From shipping to agents",
+      "title_px": 96,
+      "byline": "المحاضرة السابعة · البرمجة بالوكلاء",
+      "url": "/book/missing-semester/agentic-coding/index/",
+      "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0)",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي المحاضرة السادسة. في التالية ننتقل إلى البرمجة بالوكلاء. كيف يعمل الوكيل مع الكود، وكيف نستخدمه.",
+      "duration": 9.6
+    }
+  ]
+}

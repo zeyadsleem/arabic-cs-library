@@ -145,11 +145,23 @@ class GateCache(unittest.TestCase):
 class OutputStem(unittest.TestCase):
     """The name a build writes should be the name the map already points at."""
 
-    def test_the_stem_comes_from_the_page_filename(self):
+    def test_the_stem_carries_the_book_segment(self):
         spec = {"id": "mooc/part-2--1-programming-terminology",
                 "provenance": {"page": "content/mooc/part-2--1-programming_terminology.md"}}
-        self.assertEqual(build.page_stem(spec), "part-2--1-programming_terminology")
+        self.assertEqual(build.page_stem(spec), "mooc--part-2--1-programming_terminology")
         self.assertIsNone(build.stem_note(spec, build.page_stem(spec)))
+
+    def test_the_stem_keeps_a_multi_segment_path(self):
+        # hono's pages sit two directories down, and its delivered names carry both.
+        spec = {"id": "hono/api",
+                "provenance": {"page": "content-src/hono/api/hono.md"}}
+        self.assertEqual(build.page_stem(spec), "hono--api--hono")
+
+    def test_the_stem_is_the_page_the_worker_had_to_rename(self):
+        spec = {"id": "missing-semester/shipping-code",
+                "provenance": {"page": "content/missing-semester/shipping-code--index.md"}}
+        self.assertEqual(build.page_stem(spec),
+                         "missing-semester--shipping-code--index")
 
     def test_no_page_falls_back_to_the_id_without_a_note(self):
         spec = {"id": "demo/lesson"}
@@ -159,4 +171,37 @@ class OutputStem(unittest.TestCase):
     def test_a_stem_that_disagrees_with_the_page_is_flagged(self):
         spec = {"id": "demo/lesson", "provenance": {"page": "content/demo/lesson--index.md"}}
         note = build.stem_note(spec, "lesson")
-        self.assertIn("--stem lesson--index", note)
+        self.assertIn("--stem demo--lesson--index", note)
+
+
+class MuxFingerprint(unittest.TestCase):
+    """A resumed mux must not reuse an mp4 whose cards changed under it."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+
+    def _card(self, name, body):
+        path = os.path.join(self.dir, name)
+        with open(path, "wb") as fh:
+            fh.write(body)
+        return path
+
+    def test_a_changed_card_changes_the_fingerprint(self):
+        a = self._card("s1-A.png", b"card one")
+        first = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None}], 0, 3.0)
+        self._card("s1-A.png", b"card one, redrawn")
+        second = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None}], 0, 3.0)
+        self.assertNotEqual(first, second)
+
+    def test_the_same_cards_keep_the_fingerprint(self):
+        a = self._card("s1-A.png", b"card one")
+        b = self._card("s1-B.png", b"card one revealed")
+        one = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": b}], 0, 3.0)
+        two = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": b}], 0, 3.0)
+        self.assertEqual(one, two)
+
+    def test_moving_the_poster_moment_changes_the_fingerprint(self):
+        a = self._card("s1-A.png", b"card one")
+        one = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None}], 0, 1.5)
+        two = build.mux_fingerprint([{"id": "s1", "a_png": a, "b_png": None}], 0, 3.0)
+        self.assertNotEqual(one, two)
