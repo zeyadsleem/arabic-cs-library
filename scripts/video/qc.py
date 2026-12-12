@@ -397,6 +397,23 @@ def gate_painted(cards):
     return problems, notes
 
 
+def gate_provenance(spec):
+    """A spec must say which page it belongs to.
+
+    A delivered video without provenance.page loses its link back to the lesson
+    it belongs to, and the only place that shows is a line in qc.json reading
+    "page (none declared)": a quiet way to ship an orphan. The page is the one
+    field that cannot be recovered from the finished video, so the build refuses
+    the spec instead of recording the absence.
+    """
+    page = ((spec.get("provenance") or {}).get("page") or "").strip()
+    if page:
+        return []
+    return ["spec has no provenance.page: the video would lose its link back to "
+            "the lesson page and qc.json would record 'page (none declared)'. Add "
+            "provenance.page as content/<book>/<page>.md."]
+
+
 def gate_media(video, expected_duration, audio_duration=None, segments=1):
     problems = []
     info = probe(video)

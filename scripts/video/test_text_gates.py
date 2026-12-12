@@ -60,3 +60,18 @@ class Backtick(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProvenanceGate(unittest.TestCase):
+    """A spec with no page would ship an orphan video."""
+
+    def test_a_spec_with_a_page_passes(self):
+        from scripts.video import qc
+        self.assertEqual(qc.gate_provenance(
+            {"provenance": {"page": "content/demo/lesson--index.md"}}), [])
+
+    def test_a_spec_with_no_page_is_refused(self):
+        from scripts.video import qc
+        found = qc.gate_provenance({"id": "demo/lesson"})
+        self.assertEqual(len(found), 1)
+        self.assertIn("no provenance.page", found[0])
