@@ -1,0 +1,225 @@
+{
+ "id": "mit-6100l/lecture-09-lambda-tuples-lists",
+ "book": "mit-6100l",
+ "title": "Lecture 9: Lambda, Tuples and Lists (المحاضرة 9: دوال Lambda والصفوف والقوائم)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 9 of 26 (المحاضرة 9 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.7
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-09--index.md",
+  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-09--notes.md"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "MIT 6.100L",
+   "eyebrow_en": "",
+   "title": "دوال Lambda والصفوف والقوائم",
+   "title_en": "Lambda, tuples and lists",
+   "title_px": 88,
+   "byline": "المحاضرة 9 · د. آنا بيل",
+   "lede": "دالة بلا اسم تُمرَّر حيث تُحتاج، وترتيبان: صف ثابت وقائمة تتغيّر.",
+   "stats": [
+    {
+     "value": "30",
+     "label": "شريحة في المحاضرة"
+    },
+    {
+     "value": "(2,)",
+     "label": "صف من عنصر واحد"
+    }
+   ],
+   "id": "mit-6100l-l09-p01",
+   "reveal_at": "auto",
+   "narration": "المحاضرة التاسعة تجمع ثلاثة أشياء: دوال lambda القصيرة، والصفوف، والقوائم. الثلاثة تعمل معًا: نمرّر دالة صغيرة، ونعيد أكثر من قيمة، ونجمع قيمًا كثيرة في ترتيب واحد.",
+   "duration": 17.32
+  },
+  {
+   "template": "section",
+   "kicker": "دالة مجهولة",
+   "kicker_en": "An anonymous function",
+   "title": "بلا اسم، تعبير واحد",
+   "title_en": "No name, one expression",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاسم اختياري",
+    "الجسم تعبير واحد",
+    "تُكتب حيث تُستعمل"
+   ],
+   "code": "def is_even(x):\n    return x%2==0\n\nlambda x: x%2 == 0",
+   "code_caption": "من الشريحة 3",
+   "id": "mit-6100l-l09-p02",
+   "reveal_at": "auto",
+   "narration": "الدالة المجهولة لا تحتاج اسمًا. السطر lambda x: x%2 == 0 يفعل ما تفعله is_even تمامًا، لكنه تعبير واحد بلا تعريف. نكتبه في المكان الذي نحتاجه فيه فقط.",
+   "duration": 17.8
+  },
+  {
+   "template": "section",
+   "kicker": "الاستدعاء",
+   "kicker_en": "The call",
+   "title": "نمرّرها مباشرة",
+   "title_en": "Passing it straight in",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نفس النتيجة في السطرين",
+    "لا تعريف وسيط"
+   ],
+   "code": "apply( is_even , 10 )\napply( lambda x: x%2 == 0 , 10 )",
+   "code_caption": "من الشريحة 4",
+   "id": "mit-6100l-l09-p03",
+   "reveal_at": "auto",
+   "narration": "ولأنها قيمة، نمرّرها مباشرة: apply مع is_even، وapply مع lambda في السطر التالي. والنتيجة واحدة. هذا هو المعنى العملي للدالة ككائن.",
+   "duration": 12.72
+  },
+  {
+   "template": "section",
+   "kicker": "الصفوف",
+   "kicker_en": "Tuples",
+   "title": "ترتيب ثابت",
+   "title_en": "A fixed order",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 14,
+   "items": [
+    "قوسان وعناصر بفواصل",
+    "عنصر واحد يحتاج فاصلة",
+    "لا يتغيّر بعد إنشائه"
+   ],
+   "code": "te = ()\nts = (2,)\n\nt = (2, \"mit\", 3)",
+   "code_caption": "من الشريحة 15",
+   "id": "mit-6100l-l09-p04",
+   "reveal_at": "auto",
+   "narration": "والصف tuple ترتيب ثابت: قوسان، وعناصر بين فواصل. الصف الفارغ قوسان، وعنصر واحد يحتاج فاصلة بعده وإلا صار عددًا. والصف لا يتغيّر بعد إنشائه.",
+   "duration": 15.36
+  },
+  {
+   "template": "section",
+   "kicker": "إرجاع قيمتين",
+   "kicker_en": "Returning two values",
+   "title": "القسمة تعيد صفًّا",
+   "title_en": "Division returns a tuple",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فهرسة وتقطيع كالنص",
+    "صف داخل صف مسموح"
+   ],
+   "code": "def quotient_and_remainder(x, y):\n    q = x // y\n    r = x % y\n    return (q, r)\n\nboth = quotient_and_remainder(10,3)\n(quot, rem) = quotient_and_remainder(5,2)",
+   "code_caption": "من الشريحة 18",
+   "id": "mit-6100l-l09-p05",
+   "reveal_at": "auto",
+   "narration": "وللصف فهرسة وتقطيع كالنص، ويمكن أن يحمل صفوفًا داخله. ولهذا يصلح لإرجاع أكثر من قيمة: قسمة تعيد الخارج والباقي في صف واحد، فنفكّكه إلى اسمين.",
+   "duration": 15.36
+  },
+  {
+   "template": "section",
+   "kicker": "وسائط متغيّرة",
+   "kicker_en": "A variable number of arguments",
+   "title": "نجمة قبل الاسم",
+   "title_en": "A star before the name",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "args صف يجمع ما مُرّر",
+    "لا نعدّل الدالة لكل عدد"
+   ],
+   "code": "def mean(*args):\n    tot = 0\n    for a in args:\n        tot += a\n    return tot/len(args)",
+   "code_caption": "من الشريحة 21",
+   "id": "mit-6100l-l09-p06",
+   "reveal_at": "auto",
+   "narration": "وإن لم نعرف عدد الوسائط، نكتب نجمة قبل الاسم: args تصير صفًّا يحمل كل ما مُرّر. فتحسب mean المتوسط لأي عدد من الأعداد بلا تعديل.",
+   "duration": 15.36
+  },
+  {
+   "template": "section",
+   "kicker": "القوائم",
+   "kicker_en": "Lists",
+   "title": "ترتيب يتغيّر",
+   "title_en": "An order that changes",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نضيف ونحذف ونعدّل",
+    "المرور بـ for عنصرًا عنصرًا"
+   ],
+   "code": "def list_sum(L):\n    total = 0\n    for i in L:\n        # i is 8 then 3 then 5\n        total += i\n    return total",
+   "code_caption": "من الشريحة 26",
+   "id": "mit-6100l-l09-p07",
+   "reveal_at": "auto",
+   "narration": "والقائمة مثل الصف في الترتيب، لكنها تتغيّر. نضيف ونحذف ونعدّل. والمرور عليها بـ for يعطي العناصر واحدًا واحدًا، فتكتب list_sum دالة تجمع أي قائمة.",
+   "duration": 16.84
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة",
+   "eyebrow_en": "The shape of it",
+   "title": "ثلاثة أنواع في صف واحد",
+   "title_en": "Three ideas, one line",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "lambda دالة بلا اسم",
+    "الصف ثابت والقائمة تتغيّر",
+    "الاثنان ترتيب مفهرس"
+   ],
+   "id": "mit-6100l-l09-p08",
+   "reveal_at": "auto",
+   "narration": "الخلاصة: lambda دالة بلا اسم تُكتب حيث تُستعمل، والصف ثابت والقائمة قابلة للتعديل، والاثنان ترتيب مفهرس نمرّ عليه بـ for.",
+   "duration": 16.6
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما أضفناه",
+   "eyebrow_en": "What today added",
+   "title": "أدوات جديدة",
+   "title_en": "New tools",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "نمرّر دالة كقيمة",
+    "نعيد أكثر من قيمة في صف",
+    "نجمع قيمًا كثيرة في قائمة"
+   ],
+   "id": "mit-6100l-l09-p09",
+   "reveal_at": "auto",
+   "narration": "ثلاث أدوات أضفناها اليوم: تمرير دالة كقيمة، وإرجاع أكثر من قيمة في صف، وجمع قيم كثيرة في قائمة نمرّ عليها.",
+   "duration": 11.76
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القوائم وقابلية التغيير",
+   "title_en": "Lists and mutability",
+   "title_px": 88,
+   "byline": "المحاضرة 10 · القوائم وقابلية التغيير",
+   "url": "/book/mit-6100l/lecture-10/index/",
+   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "id": "mit-6100l-l09-p10",
+   "reveal_at": "auto",
+   "narration": "في المحاضرة القادمة نأخذ القوائم أبعد: ما معنى أن تكون قابلة للتغيير، وكيف يتصرّف الاسمان على القائمة نفسها، وأين يخدعنا ذلك.",
+   "duration": 12.16
+  }
+ ]
+}
