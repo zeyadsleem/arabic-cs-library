@@ -483,7 +483,7 @@
       "added": "2026-12-12"
     },
     "/book/missing-semester/command-line-environment/index/": {
-      "label": "الفيديو الأول · بيئة سطر الأوامر",
+      "label": "الفيديو الثاني · بيئة سطر الأوامر",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--command-line-environment--index.mp4",
       "poster": "/media/missing-semester/command-line-environment--index-poster.jpg",
       "captions": "/media/missing-semester/command-line-environment--index.ar.vtt",
@@ -502,8 +502,18 @@
       "sha256": "92db33f2f15dbe968e6304a5ff21761c12a8354b0971e5504f76ffa391436462",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/debugging-profiling/index/": {
+      "label": "الفيديو الرابع · تصفّي الأخطاء والقياس",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--debugging-profiling--index.mp4",
+      "poster": "/media/missing-semester/debugging-profiling--index-poster.jpg",
+      "captions": "/media/missing-semester/debugging-profiling--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4806921,
+      "sha256": "8d6b96268c8accc9439ee964c2cc37f6451ee3d9d0af51858863e3ff777dabd4",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/development-environment/index/": {
-      "label": "الفيديو الثاني · بيئة التطوير",
+      "label": "الفيديو الثالث · بيئة التطوير",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--development-environment--index.mp4",
       "poster": "/media/missing-semester/development-environment--index-poster.jpg",
       "captions": "/media/missing-semester/development-environment--index.ar.vtt",
