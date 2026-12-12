@@ -40,6 +40,15 @@ echo "==> staging src/lib/generated, content and content-src"
 # looked complete locally.
 git add -A src/lib/generated content content-src
 
+echo "==> in-page anchors: every fragment must land on an element that exists"
+# Library-wide on purpose. A dead in-page anchor is a footnote or cross-reference
+# that jumps nowhere, and it is invisible to every other gate here: the build
+# succeeds, the page renders, and only the reader who clicks finds out. The
+# damage arrives with an import or a split, in a course the push did not touch,
+# so scoping this to the touched courses would miss exactly the case it exists
+# for. It reads the committed sections, which are staged above.
+node scripts/check-anchors.mjs || exit 1
+
 echo "==> heading gate (fatal for the courses this push touches)"
 # The library still carries unswept courses, so the library total is reported,
 # never enforced. What is enforced is that a course you touched does not get

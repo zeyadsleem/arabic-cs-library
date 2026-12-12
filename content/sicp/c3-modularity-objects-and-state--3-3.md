@@ -1181,7 +1181,7 @@ done
   me)
 ```
 
-ويربط `Adder` الجامع الجديد بالموصّلات المعيَّنة ويعيده قيمةً له. والإجراء `me` ، الذي يمثّل الجامع، يعمل بوصفه موزّعًا إلى الإجراءات المحليّة. وتُستخدم «واجهات الصياغة» (syntax interfaces) الآتية (انظر [الحاشية 155](#Footnote-155) في [3.3.4](/book/sicp/c3-modularity-objects-and-state/3-3/#sec-3-3-4)) اقترانًا مع الموزّع:
+ويربط `Adder` الجامع الجديد بالموصّلات المعيَّنة ويعيده قيمةً له. والإجراء `me` ، الذي يمثّل الجامع، يعمل بوصفه موزّعًا إلى الإجراءات المحليّة. وتُستخدم «واجهات الصياغة» (syntax interfaces) الآتية (انظر [الحاشية 155](#fn-27) في [3.3.4](/book/sicp/c3-modularity-objects-and-state/3-3/#sec-3-3-4)) اقترانًا مع الموزّع:
 
 ```scheme
 (define (inform-about-value constraint)
@@ -1449,7 +1449,7 @@ done
 
 [^22]: {#fn-22}If the first item is the final item in the queue, the front pointer will be the empty list after the deletion, which will mark the queue as empty; we needn’t worry about updating the rear pointer, which will still point to the deleted item, because `empty-queue?` looks only at the front pointer.
 
-[^23]: {#fn-23}Be careful not to make the interpreter try to print a structure that contains cycles. (See [Exercise 3.13](#Exercise-3_002e13).)
+[^23]: {#fn-23}Be careful not to make the interpreter try to print a structure that contains cycles. (See [Exercise 3.13](#ex-3-13).)
 
 [^24]: {#fn-24}Because `assoc` uses `equal?`, it can recognize keys that are symbols, numbers, or list structure.
 
@@ -1459,7 +1459,7 @@ done
 
 [^27]: {#fn-27}These procedures are simply syntactic sugar that allow us to use ordinary procedural syntax to access the local procedures of objects. It is striking that we can interchange the role of “procedures” and “data” in such a simple way. For example, if we write `(wire 'get-signal)` we think of `wire` as a procedure that is called with the message `get-signal` as input. Alternatively, writing `(get-signal wire)` encourages us to think of `wire` as a data object that is the input to a procedure `get-signal`. The truth of the matter is that, in a language in which we can deal with procedures as objects, there is no fundamental difference between “procedures” and “data,” and we can choose our syntactic sugar to allow us to program in whatever style we choose.
 
-[^28]: {#fn-28}The agenda is a headed list, like the tables in [3.3.3](#g_t3_002e3_002e3), but since the list is headed by the time, we do not need an additional dummy header (such as the `*table*` symbol used with tables).
+[^28]: {#fn-28}The agenda is a headed list, like the tables in [3.3.3](#sec-3-3-3), but since the list is headed by the time, we do not need an additional dummy header (such as the `*table*` symbol used with tables).
 
 [^29]: {#fn-29}Observe that the `if` expression in this procedure has no `⟨`alternative`⟩` expression. Such a “one-armed `if` statement” is used to decide whether to do something, rather than to select between two expressions. An `if` expression returns an unspecified value if the predicate is false and there is no `⟨`alternative`⟩`.
 
