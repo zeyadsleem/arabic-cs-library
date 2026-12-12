@@ -514,6 +514,16 @@ message: on 2026-12-12 a mechanical reading of the array renumbered 47 labels,
 and thirty single-video books picked up a number from a chapter they were the
 only video of. Read the book, then label.
 
+Several videos inside one chapter share that chapter's ordinal, and this is a
+deliberate exception to "no book repeats an ordinal". mooc part 13 has three
+videos (pygame, animation, and the section after it) and all three read الفيديو
+الثالث عشر, because part 13 is chapter thirteen and the card the viewer is looking
+at says so; the section title is what distinguishes them. Part 14 reads الرابع
+عشر. Numbering them الثالث عشر, الرابع عشر and الخامس عشر counts videos in a book
+whose chapters are the thing being counted, and the label then disagrees with the
+card on screen. Where a book's chapters and its videos are the same count, the two
+readings agree and this costs nothing; where they are not, the chapter wins.
+
 One standing exception: a book whose only video covers a later chapter reads
 الفيديو الأول, because there is no sequence for it to join. When that book's first
 chapter gets a video, relabel the earlier one in the same commit and say so.
