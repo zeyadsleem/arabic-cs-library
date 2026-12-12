@@ -1,0 +1,207 @@
+{
+ "id": "db-performance-at-scale/ch01",
+ "book": "db-performance-at-scale",
+ "title": "A Taste of What You’re Up Against: Two Tales (طعم ما أنت مقبل عليه: حكايتان)",
+ "head_left": "Database Performance at Scale (أداء قواعد البيانات على نطاق واسع)",
+ "head_right": "Chapter 1 · Two Tales (الفصل الأول: حكايتان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 7.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Database Performance at Scale",
+   "eyebrow_en": "",
+   "title": "طعم ما أنت مقبل عليه",
+   "title_en": "A Taste of What You’re Up Against: Two Tales",
+   "title_px": 96,
+   "byline": "الفصل الأول · حكايتان عن الأداء",
+   "lede": "حكايتان خياليتان تُعطيانك فكرة عن التعقيدات التي تواجهها إن كنت جادًّا في تحسين أداء قواعد البيانات.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "حكايتان"
+    },
+    {
+     "value": "Joan",
+     "label": "المشغّلات والمهل"
+    },
+    {
+     "value": "Patrick",
+     "label": "القدرة والنسخ الاحتياطي"
+    }
+   ],
+   "id": "db-performance-at-scale-ch01-p01",
+   "reveal_at": "auto",
+   "narration": "ما الذي قد يكون أكثر متعة من المصارعة مع أداء قواعد البيانات؟ في الحقيقة الكثير. لكن هذا الفصل يقدّم حكايتين خياليتين، تُعطيانك فكرة عمّا ينتظرك إن كنت جادًّا في تحسين الأداء."
+  },
+  {
+   "template": "section",
+   "kicker": "الحكاية الأولى",
+   "kicker_en": "The first tale",
+   "title": "المشغّل أولًا",
+   "title_en": "The driver comes first",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "اختيار سريع لمشغّل غير مدعوم",
+    "كل طلب ثالث ينتهي بخطأ",
+    "العنقود يبلّغ عن حالته السليمة",
+    "غلاف رقيق حول شيفرة قديمة"
+   ],
+   "id": "db-performance-at-scale-ch01-p02",
+   "reveal_at": "auto",
+   "narration": "تبدأ الحكاية مع Joan، التي اختارت أول مشغّل متاح بعد بحث سريع. كان كل طلب ثالث ينتهي بخطأ، مع أن العنقود يبلّغ عن حالته السليمة. والمشغّل نفسه غلاف رقيق حول شيفرة قديمة لا يُعرف مصدرها."
+  },
+  {
+   "template": "section",
+   "kicker": "المهلة",
+   "kicker_en": "The timeout",
+   "title": "مهلة العميل",
+   "title_en": "The client-side timeout",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "مئة طلب جارٍ كحدّ أعلى",
+    "المهلة تنتهي والمشغّل يتخلّى",
+    "قاعدة البيانات ما زالت تعالج",
+    "فيُرسَل مئة طلب أخرى"
+   ],
+   "id": "db-performance-at-scale-ch01-p03",
+   "reveal_at": "auto",
+   "narration": "ثم جاء تطبيق يبدو هادئًا: لا يرسل طلبًا جديدًا إلا حين يقلّ عدد الطلبات الجارية عن مئة. لكن شيئًا كان يضاعف التزامن فجأة. السبب أن مهلة العميل تنتهي، فيتخلّى المشغّل عن الطلب، بينما قاعدة البيانات ما زالت تعالجه."
+  },
+  {
+   "template": "section",
+   "kicker": "إعادة المحاولة",
+   "kicker_en": "The retry",
+   "title": "تزامن يتضاعف",
+   "title_en": "Concurrency doubles",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "سياسة موازنة تُفرط في الاختيار",
+    "إعادة محاولة متعجّلة",
+    "مهلة العميل ضعف مهلة الخادم",
+    "الرصد يكشف القفزة"
+   ],
+   "id": "db-performance-at-scale-ch01-p04",
+   "reveal_at": "auto",
+   "narration": "ومع كل مهلة جديدة يرسل التطبيق مئة طلب أخرى، فيصبح الجاري مئتين. أضف إلى ذلك سياسة موازنة حمل تُفرط في اختيار العقدة الأقل تحميلًا، وسياسة إعادة محاولة متعجّلة. فالحل مهلة عميل تقارب ضعف مهلة الخادم."
+  },
+  {
+   "template": "section",
+   "kicker": "الحكاية الثانية",
+   "kicker_en": "The second tale",
+   "title": "Patrick والقدرة",
+   "title_en": "Patrick and provisioned throughput",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "ألف عميل في الثانية",
+    "عشرة زوّار في اليوم",
+    "فيديو واحد يشعل الطلب",
+    "الحدّ يتوقّف عنده النظام"
+   ],
+   "id": "db-performance-at-scale-ch01-p05",
+   "reveal_at": "auto",
+   "narration": "أما Patrick فبنى متجره على قاعدة بيانات كخدمة بقدرة إنتاجية مخصّصة تخدم ألف عميل في الثانية، بينما كان يزوره عشرة. ثم انتشر مقطع فيديو، فتهافت آلاف المشترين دفعة واحدة، فتوقّف النظام عند حدّ القدرة الإنتاجية."
+  },
+  {
+   "template": "section",
+   "kicker": "أول خسارة",
+   "kicker_en": "The first loss",
+   "title": "طلب يختفي",
+   "title_en": "An order disappears",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لا نسخ احتياطي مجدول",
+    "البيانات على خادم واحد",
+    "نموذج الاتساق يحدّد الثمن",
+    "الاتساق الخطي أو الأفضل جهدًا"
+   ],
+   "id": "db-performance-at-scale-ch01-p06",
+   "reveal_at": "auto",
+   "narration": "وفي أول خسارة، اختفى طلب مدفوع من قاعدة البيانات. لم يكن هناك نسخ احتياطي مجدول، والأسوأ أن البيانات انتهت على خادم واحد بلا نسخ متماثلة. ولكل نظام نموذج اتساق، وعلى التصميم أن يراعيه قبل أن يدفع الثمن."
+  },
+  {
+   "template": "section",
+   "kicker": "قانون ليتل",
+   "kicker_en": "Little’s law",
+   "title": "التزامن والزمن",
+   "title_en": "Concurrency and latency",
+   "title_px": 100,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "القدرة الإنتاجية لها حدّ",
+    "الزيادة ترفع زمن الاستجابة",
+    "المستخدم يستسلم عند بضع ثوانٍ"
+   ],
+   "code": "L = λW",
+   "code_caption": "قانون ليتل: التزامن يساوي القدرة الإنتاجية في زمن الاستجابة",
+   "id": "db-performance-at-scale-ch01-p07",
+   "reveal_at": "auto",
+   "narration": "وحين عاد الارتفاع المفاجئ، تذكّر Patrick قانون ليتل: التزامن يساوي القدرة الإنتاجية مضروبة في زمن الاستجابة. فإذا بلغت القدرة حدّها، ارتفع زمن الاستجابة مع كل زيادة في التزامن، حتى يستسلم المستخدمون."
+  },
+  {
+   "template": "section",
+   "kicker": "الصيانة",
+   "kicker_en": "Maintenance",
+   "title": "نسخ احتياطي في الذروة",
+   "title_en": "A backup at the peak",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "النسخ المجدول يلتقي بالحمل",
+    "الأقراص تمتلئ فجأة",
+    "عمليات الدمج تستهلك الموارد",
+    "جدولة الصيانة في وقت الهدوء"
+   ],
+   "id": "db-performance-at-scale-ch01-p08",
+   "reveal_at": "auto",
+   "narration": "وفي العام التالي، تزامن النسخ الاحتياطي المجدول مع ذروة الحمل السنوية، فامتلأت الأقراص. فليست الأنظمة عاطلة حتى دون طلبات: الصيانة وعمليات الدمج تستهلك الموارد، والأفضل جدولتها في أوقات الهدوء."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "دروس من حكايتين",
+   "title_en": "Lessons from two tales",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مشغّل مدعوم يُختار بعناية",
+    "مهلة عميل ضعف مهلة الخادم",
+    "قدرة تتحمّل الارتفاعات",
+    "اتساق واضح ونسخ احتياطي"
+   ],
+   "id": "db-performance-at-scale-ch01-p09",
+   "reveal_at": "auto",
+   "narration": "الخلاصة: مشغّل مختار بعناية، ومهل متوافقة، وقدرة إنتاجية تتحمّل الارتفاعات، ونموذج اتساق واضح، ونسخ احتياطي لا يتأخّر. هذه دروس حكايتين، وسيأتي تفصيل كل منها في بقية الكتاب."
+  }
+ ],
+ "provenance": {
+  "page": "content/db-performance-at-scale/ch01--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,2 +1,3 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+/book/db-performance-at-scale/ch01/index/	db-performance-at-scale	db-performance-at-scale--ch01--index.mp4	3:12	4747900	840a3d3591a88e0d64434cd45a0678e834b03ff1fd2cfce9e3351fe88b1b1ad4	الفيديو الأول · حكايتان عن الأداء	video/pending-media/db-performance-at-scale/db-performance-at-scale--ch01--index-poster-6b114459.jpg	video/pending-media/db-performance-at-scale/db-performance-at-scale--ch01--index.ar-f016d26d.vtt	video/specs/db-performance-at-scale/ch01.json
