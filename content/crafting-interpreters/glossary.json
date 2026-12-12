@@ -17,7 +17,7 @@
     },
     {
       "en": "actual parameter",
-      "ar": "المعامل الفعليّ",
+      "ar": "معامل فعليّ",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -95,7 +95,7 @@
     },
     {
       "en": "associativity",
-      "ar": "الارتباطية",
+      "ar": "ارتباطية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -113,7 +113,7 @@
     },
     {
       "en": "back end",
-      "ar": "الواجهة الخلفية",
+      "ar": "واجهة خلفية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -167,7 +167,7 @@
     },
     {
       "en": "binary operators",
-      "ar": "العوامل الثنائية",
+      "ar": "عوامل ثنائية",
       "firstPage": "appendix-ii--index",
       "firstSection": "Appendix Ii"
     },
@@ -197,7 +197,7 @@
     },
     {
       "en": "bitwise operators",
-      "ar": "العوامل البتّية",
+      "ar": "عوامل بتّية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -461,7 +461,7 @@
     },
     {
       "en": "compilation (compiling)",
-      "ar": "التصريف",
+      "ar": "تصريف",
       "firstPage": "scanning-on-demand--index",
       "firstSection": "Scanning on Demand"
     },
@@ -983,7 +983,7 @@
     },
     {
       "en": "formal parameters",
-      "ar": "المعاملات الصورية",
+      "ar": "معاملات صورية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -1013,7 +1013,7 @@
     },
     {
       "en": "front end",
-      "ar": "الواجهة الأمامية",
+      "ar": "واجهة أمامية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -1109,7 +1109,7 @@
     },
     {
       "en": "grammar",
-      "ar": "القواعد اللغوية",
+      "ar": "قواعد لغوية",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory",
       "note": "Kept as القواعد اللغوية rather than القواعد: the course uses القواعد for rules in general, so the bare word would blur two senses. 39 page uses against 5 of the shorter form."
@@ -1285,7 +1285,7 @@
     },
     {
       "en": "indirection",
-      "ar": "الوصول غير المباشر",
+      "ar": "وصول غير مباشر",
       "firstPage": "closures--index",
       "firstSection": "Closures"
     },
@@ -1297,7 +1297,7 @@
     },
     {
       "en": "infix",
-      "ar": "الوسطية",
+      "ar": "وسطية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language",
       "note": "The noun form used on the pages (10 uses). The adjective agrees with its noun, as in التعبيرات الوسطية; infix notation is الترميز الوسطي."
@@ -1394,7 +1394,7 @@
     },
     {
       "en": "invariants",
-      "ar": "الشروط الثابتة",
+      "ar": "شروط ثابتة",
       "firstPage": "superclasses--index",
       "firstSection": "Superclasses"
     },
@@ -1466,19 +1466,13 @@
     },
     {
       "en": "lexeme",
-      "ar": "الوحدة المعجمية",
+      "ar": "وحدة معجمية",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
     {
-      "en": "lexer",
-      "ar": "المُحلِّل المعجمي",
-      "firstPage": "inheritance--index",
-      "firstSection": "Inheritance"
-    },
-    {
       "en": "lexical grammar",
-      "ar": "القواعد المعجمية",
+      "ar": "قواعد معجمية",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
@@ -1490,15 +1484,9 @@
     },
     {
       "en": "lexical scope (lexical scoping)",
-      "ar": "النطاق المعجمي",
+      "ar": "نطاق معجمي",
       "firstPage": "functions--index",
       "firstSection": "Functions"
-    },
-    {
-      "en": "lexing",
-      "ar": "تحليل معجمي",
-      "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory"
     },
     {
       "en": "linear probing",
@@ -1568,7 +1556,7 @@
     },
     {
       "en": "logical operators",
-      "ar": "العوامل المنطقية",
+      "ar": "عوامل منطقية",
       "firstPage": "jumping-back-and-forth--index",
       "firstSection": "Jumping back and Forth"
     },
@@ -1676,7 +1664,7 @@
     },
     {
       "en": "methods",
-      "ar": "الطرق",
+      "ar": "طرق",
       "firstPage": "introduction--index",
       "firstSection": "Introduction"
     },
@@ -1826,13 +1814,13 @@
     },
     {
       "en": "operand",
-      "ar": "المعامَل عليه",
+      "ar": "معامَل عليه",
       "firstPage": "jumping-back-and-forth--index",
       "firstSection": "Jumping back and Forth"
     },
     {
       "en": "operands",
-      "ar": "المعامَل عليها",
+      "ar": "معامَل عليها",
       "firstPage": "chunks-of-bytecode--index",
       "firstSection": "Chunks of Bytecode"
     },
@@ -1844,7 +1832,7 @@
     },
     {
       "en": "operator",
-      "ar": "العامل",
+      "ar": "عامل",
       "firstPage": "scanning--index",
       "firstSection": "Scanning"
     },
@@ -1923,7 +1911,7 @@
     },
     {
       "en": "parameters",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "resolving-and-binding--index",
       "firstSection": "Resolving and Binding",
       "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
@@ -2050,7 +2038,7 @@
     },
     {
       "en": "postfix operator",
-      "ar": "العامل اللاحق",
+      "ar": "عامل لاحق",
       "firstPage": "functions--index",
       "firstSection": "Functions"
     },
@@ -2074,7 +2062,7 @@
     },
     {
       "en": "precedence",
-      "ar": "الأسبقية",
+      "ar": "أسبقية",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2266,7 +2254,7 @@
     },
     {
       "en": "recursive descent",
-      "ar": "التحليل النازل التعاودي",
+      "ar": "تحليل نازل تعاودي",
       "firstPage": "a-map-of-the-territory--index",
       "firstSection": "A Map of the Territory"
     },
@@ -2392,15 +2380,17 @@
     },
     {
       "en": "scanner",
-      "ar": "المُحلِّل المعجمي",
+      "ar": "محلِّل معجمي",
       "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory"
+      "firstSection": "A Map of the Territory",
+      "note": "also: lexer"
     },
     {
       "en": "scanning",
-      "ar": "التحليل المعجمي",
+      "ar": "تحليل معجمي",
       "firstPage": "a-map-of-the-territory--index",
-      "firstSection": "A Map of the Territory"
+      "firstSection": "A Map of the Territory",
+      "note": "also: lexing"
     },
     {
       "en": "scatter tables",
@@ -2494,7 +2484,7 @@
     },
     {
       "en": "short-circuit",
-      "ar": "التقييم القصير",
+      "ar": "تقييم قصير",
       "firstPage": "the-lox-language--index",
       "firstSection": "The Lox Language"
     },
@@ -2824,7 +2814,7 @@
     },
     {
       "en": "syntactic sugar",
-      "ar": "السكّر الصياغوي",
+      "ar": "سكّر صياغوي",
       "firstPage": "representing-code--index",
       "firstSection": "Representing Code"
     },
@@ -3058,7 +3048,7 @@
     },
     {
       "en": "unary and binary operators",
-      "ar": "العوامل الأحادية والثنائية",
+      "ar": "عوامل أحادية وثنائية",
       "firstPage": "appendix-i--index",
       "firstSection": "Appendix I"
     },
@@ -3070,7 +3060,7 @@
     },
     {
       "en": "unary operators",
-      "ar": "العوامل الأحادية",
+      "ar": "عوامل أحادية",
       "firstPage": "appendix-ii--index",
       "firstSection": "Appendix Ii"
     },
@@ -3166,9 +3156,10 @@
     },
     {
       "en": "virtual machine",
-      "ar": "الآلة الافتراضية",
+      "ar": "آلة افتراضية",
       "firstPage": "introduction--index",
-      "firstSection": "Introduction"
+      "firstSection": "Introduction",
+      "note": "also: VM"
     },
     {
       "en": "virtual methods",
@@ -3193,12 +3184,6 @@
       "ar": "نمط زائر",
       "firstPage": "evaluating-expressions--index",
       "firstSection": "Evaluating Expressions"
-    },
-    {
-      "en": "VM",
-      "ar": "آلة افتراضية",
-      "firstPage": "classes-and-instances--index",
-      "firstSection": "Classes and Instances"
     },
     {
       "en": "write barriers",
