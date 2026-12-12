@@ -1,0 +1,220 @@
+{
+  "id": "pgexercises/recursive--index",
+  "book": "pgexercises",
+  "title": "Recursive Queries (الاستعلامات التعاودية)",
+  "head_left": "pgexercises (تمارين SQL)",
+  "head_right": "Recursive Queries (الاستعلامات التعاودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/pgexercises/recursive--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "code_source": "The recursive part of the page's own answers to questions 1 and 2, through the CTE's closing paren, leading tabs rendered as four spaces; the final select that joins member names is described in the narration. Question 3's final select line is wider than the code box, so it is taught in items and narration instead"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "pgx-r-p01",
+      "eyebrow": "من الفصل الخامس",
+      "eyebrow_en": "From chapter five",
+      "title": "الاستعلامات التعاودية",
+      "title_px": 84,
+      "title_en": "Recursive queries",
+      "byline": "الفصل الخامس · الاستعلامات التعاودية",
+      "lede": "كيف يستعلم الاستعلام عن نفسه، ولماذا تصلح الشجرة والرسم البياني لهذا النوع من الأسئلة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "تمارين في الفصل"
+        },
+        {
+          "value": "1",
+          "label": "معدّل يفتح التعاود"
+        },
+        {
+          "value": "2",
+          "label": "اتجاهان: صاعد ونازل"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "في هذا الفصل نكتب استعلامًا يستعلم عن نفسه، ونرى لماذا تصلح البيانات الشجرية والرسوم البيانية لهذا النوع من الأسئلة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p02",
+      "kicker": "التعبير الجدولي الشائع",
+      "kicker_en": "Common table expression",
+      "title": "جدول مؤقت له اسم",
+      "title_px": 84,
+      "title_en": "A temporary table with a name",
+      "items": [
+        "التعبير الجدولي الشائع جدول مؤقت داخل الاستعلام",
+        "وتعطيه اسمًا فتستعمله بعده كأنه جدول",
+        "ووجوده يسهّل قراءة الاستعلام الطويل",
+        "والمعدّل التعاودي يجعله يشير إلى نفسه"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "التعبير الجدولي الشائع جدول مؤقت تعطيه اسمًا فتستعمله بعده كأنه جدول، وهذا يسهّل قراءة الاستعلام الطويل. وبإضافة المعدّل التعاودي يصبح التعبير قادرًا على الإشارة إلى نفسه."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p03",
+      "kicker": "الهيكل",
+      "kicker_en": "The shape",
+      "title": "جزء أساس ثم جزء يتكرر",
+      "title_px": 84,
+      "title_en": "A base part, then a repeating part",
+      "item_px": 27,
+      "item_pad": 8,
+      "items": [
+        "الجزء الأول يبدأ الصف الأول من الجدول",
+        "ثم اتحاد كامل يصل به الجزء المتكرر",
+        "والجزء المتكرر يقرأ من التعبير نفسه فيصعد درجة كل دورة"
+      ],
+      "code": "with recursive recommenders(recommender) as (\n    select recommendedby from cd.members where memid = 27\n    union all\n    select mems.recommendedby\n        from recommenders recs\n        inner join cd.members mems\n            on mems.memid = recs.recommender\n)",
+      "code_caption": "سؤال ١: الجزء التعاودي من الحل",
+      "reveal_at": "auto",
+      "duration": 26,
+      "narration": "الهيكل ثلاثة أجزاء: جزء أساس يبدأ الصف الأول، ثم اتحاد كامل، ثم جزء متكرر يقرأ من التعبير نفسه، فيصعد درجة واحدة في كل دورة. ثم يصل الناتج بجدول الأعضاء ليأتي بالأسماء."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p04",
+      "kicker": "التوقف",
+      "kicker_en": "Where it stops",
+      "title": "متى يتوقف التكرار",
+      "title_px": 84,
+      "title_en": "When the repetition stops",
+      "items": [
+        "يتوقف عندما لا يعود الجزء المتكرر بصفوف",
+        "فالشرط هو ما يحدد العمق الذي تبلغه",
+        "والاتحاد الكامل يبقي التكرارات المتماثلة",
+        "والاتحاد وحده يحذفها"
+      ],
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يتوقف التكرار عندما لا يعود الجزء المتكرر بصفوف جديدة، فالشرط هو ما يحدد العمق الذي تبلغه. والاتحاد الكامل يبقي التكرارات المتماثلة، والاتحاد وحده يحذفها."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p05",
+      "kicker": "الاتجاه النازل",
+      "kicker_en": "The other direction",
+      "title": "نفس الهيكل، شرط معكوس",
+      "title_px": 84,
+      "title_en": "Same shape, reversed condition",
+      "item_px": 27,
+      "item_pad": 8,
+      "items": [
+        "نبدأ من العضو ثم ننزل إلى من أوصى بهم",
+        "والجزء المتكرر يربط المُوصي بالعضو",
+        "فالهيكل واحد والاتجاه هو المختلف"
+      ],
+      "code": "with recursive recommendeds(memid) as (\n    select memid from cd.members where recommendedby = 1\n    union all\n    select mems.memid\n        from recommendeds recs\n        inner join cd.members mems\n            on mems.recommendedby = recs.memid\n)",
+      "code_caption": "سؤال ٢: الجزء التعاودي من الحل",
+      "reveal_at": "auto",
+      "duration": 23,
+      "narration": "وللاتجاه النازل نفس الهيكل: نبدأ من العضو ثم ننزل إلى من أوصى بهم، والجزء المتكرر يربط المُوصي بالعضو، ثم يصل النتيجة بالأسماء. فالهيكل واحد، والاتجاه هو المختلف."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p06",
+      "kicker": "أي عضو",
+      "kicker_en": "Any member",
+      "title": "احمل المعلومة معك في كل دورة",
+      "title_px": 76,
+      "title_en": "Carry the fact through every round",
+      "items": [
+        "التعبير الأول يجمع كل الأزواج مرة واحدة",
+        "وكل صف يحمل العضو والمُوصي معًا",
+        "فيصبح السؤال عن أي عضو استعلامًا واحدًا",
+        "بدل أن تكتب استعلامًا لكل عضو"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ولنجعل التعبير يجيب عن أي عضو، نحمّل كل صف العضو والمُوصي معًا، فيصبح السؤال عن أي عضو استعلامًا واحدًا بدل استعلام لكل عضو."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p07",
+      "kicker": "أين تفيد",
+      "kicker_en": "Where it helps",
+      "title": "بيانات على شكل شجرة",
+      "title_px": 84,
+      "title_en": "Data shaped like a tree",
+      "items": [
+        "سلسلة توصيات أو تسلسل إداري",
+        "وشجرة تصنيفات مهما بلغ عمقها",
+        "ورسم بياني تريد استرجاع علاقاته"
+      ],
+      "reveal_at": "auto",
+      "duration": 18,
+      "narration": "هذا النوع من الاستعلامات يفيد مع البيانات الشجرية: سلسلة توصيات، أو تسلسل إداري، أو شجرة تصنيفات مهما بلغ عمقها."
+    },
+    {
+      "template": "section",
+      "id": "pgx-r-p08",
+      "kicker": "تحذير",
+      "kicker_en": "Watch out",
+      "title": "حلقة لا تنتهي",
+      "title_px": 84,
+      "title_en": "A loop that never ends",
+      "items": [
+        "إن لم يتوقف الشرط فلن يتوقف الاستعلام",
+        "وبيانات فيها حلقة تُنتج صفوفًا بلا نهاية",
+        "فافحص اتجاه العلاقة قبل أن تشغّل"
+      ],
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "وإن لم يتوقف الشرط فلن يتوقف الاستعلام، وبيانات فيها حلقة تُنتج صفوفًا بلا نهاية. فافحص اتجاه العلاقة قبل أن تشغّل."
+    },
+    {
+      "template": "takeaway",
+      "id": "pgx-r-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "What this chapter leaves you with",
+      "title": "الشرط هو ما يوقف التكرار",
+      "title_px": 76,
+      "title_en": "The condition is what stops it",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "ابدأ بالصف الذي تعرفه",
+        "ثم اربط كل دورة بما أنتجته التي قبلها",
+        "واجعل الشرط يقرر متى تقف"
+      ],
+      "note": "التعاود ليس سحرًا: هو تكرار منضبط بشرط.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خلاصة الفصل: ابدأ بالصف الذي تعرفه، واربط كل دورة بما أنتجته التي قبلها، واجعل الشرط يقرر متى تقف."
+    },
+    {
+      "template": "closing",
+      "id": "pgx-r-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمل مع الطوابع الزمنية",
+      "title_px": 80,
+      "byline": "الفصل السادس · العمل مع الطوابع الزمنية",
+      "url": "/book/pgexercises/date/index/",
+      "note": "pgexercises",
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "في الفصل التالي نتعامل مع التواريخ والطوابع الزمنية: الحساب بينها، والتقريب، والفواصل الزمنية. تابع معنا."
+    }
+  ]
+}

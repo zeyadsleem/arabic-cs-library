@@ -1086,6 +1086,16 @@
       "sha256": "b37095666acd2a3ae642d58da7a3889276c4019a5dd091d24b139fdb6ab2d7c1",
       "added": "2026-12-12"
     },
+    "/book/pgexercises/recursive/index/": {
+      "label": "الفيديو الخامس · الاستعلامات التعاودية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--recursive--index.mp4",
+      "poster": "/media/pgexercises/recursive--index-poster.jpg",
+      "captions": "/media/pgexercises/recursive--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 4266509,
+      "sha256": "f2141a96cf6628320de1b4ae251529f9a41a5cfbaea56008210892981c3eed2d",
+      "added": "2026-12-12"
+    },
     "/book/pgexercises/updates/index/": {
       "label": "الفيديو الرابع · تعديل البيانات",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/pgexercises--updates--index.mp4",
