@@ -70,3 +70,17 @@ class MissingClips(unittest.TestCase):
         self.assertEqual(durations, [12.0, 9.5])
         self.assertEqual(clips, {})
         self.assertFalse(has_audio)
+
+
+class RefreshDurations(unittest.TestCase):
+    """A reused card keeps its picture, never its old timing."""
+
+    def test_stored_durations_are_replaced_by_the_clips(self):
+        built = [{"id": "s1", "duration": 30.0}, {"id": "s2", "duration": 25.0}]
+        build.refresh_durations(built, [12.5, 9.25])
+        self.assertEqual([b["duration"] for b in built], [12.5, 9.25])
+
+    def test_a_short_built_list_does_not_raise(self):
+        built = [{"id": "s1", "duration": 30.0}]
+        build.refresh_durations(built, [12.5, 9.25])
+        self.assertEqual(built[0]["duration"], 12.5)

@@ -86,6 +86,19 @@ def drop_scene_work(work, sid):
             os.remove(path)
 
 
+def refresh_durations(built, durations):
+    """Put this run's clip durations on the reused cards.
+
+    The cards are cached; their timing is not. Duration comes from the narration
+    clip, and a spec's per-scene duration is only a staging estimate, so a cached
+    card must never keep the estimate it was first written with.
+    """
+    for i, entry in enumerate(built):
+        if i < len(durations):
+            entry["duration"] = durations[i]
+    return built
+
+
 def plan(spec, audio_dir):
     """Scene durations, plus the narration track if the clips exist."""
     scene_list = spec["scenes"]
@@ -285,6 +298,13 @@ def main(argv=None):
         reused = (len(built) == len(scene_list)
                   and all(os.path.exists(s["a_png"]) for s in built)
                   and all(s.get("b_png") is None or os.path.exists(s["b_png"]) for s in built))
+        # built.json records where the cards are and what they were timed to, but
+        # the timing is not the card's: it comes from the clips. A resumed mux that
+        # kept the stored numbers ran every segment to a duration from an earlier
+        # build (210.0s of picture against 165.4s of narration on
+        # backend-first-principles/routing, where the first pass had no clips).
+        # Refresh it from this run's clips, every time.
+        refresh_durations(built, durations)
     if reused:
         # built.json records where the cards are, not what they say. A spec, theme
         # or font edit changes the HTML without changing the filename, so every
