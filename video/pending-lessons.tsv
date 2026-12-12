@@ -1,2 +1,3 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+/book/missing-semester/debugging-profiling/index/	missing-semester	missing-semester--debugging-profiling--index.mp4	2:50	4806921	8d6b96268c8accc9439ee964c2cc37f6451ee3d9d0af51858863e3ff777dabd4	الفيديو الرابع · تصفّي الأخطاء والقياس	video/pending-media/missing-semester/missing-semester--debugging-profiling--index-poster-b12d172c.jpg	video/pending-media/missing-semester/missing-semester--debugging-profiling--index.ar-a101fec1.vtt	video/specs/missing-semester/debugging-profiling.json
