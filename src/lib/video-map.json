@@ -72,6 +72,16 @@
       "sha256": "6e367f3975ac02d1d6057bc3ccadb56bffdfa0d7cb22a2970f3eb3c03d83f36f",
       "added": "2026-12-12"
     },
+    "/book/crafting-interpreters/the-lox-language/index/": {
+      "label": "الفيديو الأول · اللغة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crafting-interpreters--the-lox-language--index.mp4",
+      "poster": "/media/crafting-interpreters/the-lox-language--index-poster.jpg",
+      "captions": "/media/crafting-interpreters/the-lox-language--index.ar.vtt",
+      "duration": "2:40",
+      "bytes": 4563413,
+      "sha256": "aa9eec84310c56108b3107d157ad93aa0986557d420066ab0e840d91fba28b2d",
+      "added": "2026-12-12"
+    },
     "/book/crypto-101/exclusive-or/index/": {
       "label": "الفيديو الأول · الأو الحصري (XOR)",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crypto-101--exclusive-or--index.mp4",
