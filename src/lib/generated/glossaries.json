@@ -10537,7 +10537,7 @@
       },
       {
         "en": "parameter",
-        "ar": "المعامل",
+        "ar": "معامل",
         "firstPage": "the-lox-language--index",
         "firstSection": "The Lox Language",
         "note": "Plural overlaps argument (وسائط). Where a sentence must tell them apart, parameter is وسيط شكلي and argument وسيط فعلي; otherwise the singular وسيط carries the difference."
@@ -25604,7 +25604,7 @@
       },
       {
         "en": "RAM",
-        "ar": "الذاكرة العشوائية الوصول",
+        "ar": "ذاكرة الوصول العشوائي",
         "firstPage": "lec_07_other_models--index",
         "firstSection": "RAM machines and NAND-RAM"
       },

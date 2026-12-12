@@ -784,3 +784,34 @@ And the sentence that defines evaluation, before and after:
 ## Scope and size
 
 2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.
+
+## parameter and argument are two terms
+
+`parameter` is **معامل** and `argument` is **وسيط**. A course that has both
+English terms has both Arabic names, and a gloss that collapses them is wrong
+even when the sentence still reads: the reader loses the distinction the book
+is making. `crafting-interpreters` had `**parameters (وسائطه)**` on
+`resolving-and-binding`, which is the argument's name on the parameter's English
+term, and it is fixed there.
+
+This is a rule, not a one-off. A translator who merges the pair once merges it
+again in the next course, so a pass that finds one of the two glossed with the
+other's name fixes it and says so in the pull request.
+
+## What is not a naming difference: number and gender
+
+A name written in another grammatical number, or with the gender the sentence's
+own noun demands, is the same name. The lemma is what the glossary holds; the
+sentence decides the inflection.
+
+- Number: `**query strings (سلاسل الاستعلام)**` against the row
+  `query string = سلسلة استعلام`, and `**strings (سلسلتان نصيتان)**` for two of
+  them. Both are reported apart as number forms and never fail a run.
+- Gender: `dive-into-systems` glosses `binary` as **ثنائية** in the row and
+  writes `النظام الثنائي` on the page, because النظام is masculine. That is
+  agreement with a noun outside the gloss, not a second name for the term, and
+  it is not drift.
+
+`check-term-variants` folds the dual and the sound plurals. It cannot see the
+gender of a noun outside the gloss, so a site that differs only in agreement is
+left alone by hand and noted here rather than "fixed" on the page.
