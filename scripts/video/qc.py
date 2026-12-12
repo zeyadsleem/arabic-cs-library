@@ -91,6 +91,55 @@ def poster_stddev(jpg, w=32, h=18):
     return var ** 0.5
 
 
+BOX_DRAWING = {chr(c) for c in range(0x2500, 0x2580)}   # light, heavy and double rules, plus the diagonals
+
+
+def _is_arabic(ch):
+    return "\u0600" <= ch <= "\u06FF"
+
+
+def gate_text(spec):
+    """Defects that are visible in the spec's own text, before any pixels.
+
+    Three shapes reached real specs and were caught by eye, not by the gates:
+
+    - IBM Plex Mono has no box-drawing glyphs, so a tree drawn with \u251c\u2500
+      renders as "|" and "=" and reads as a typo. Draw the tree with indentation.
+    - An item whose first character is Arabic and whose second is Latin (the
+      waw glued to a token: "\u0648safeParse") puts the waw on the wrong side of
+      the Latin run, because the bidi algorithm sees one mixed run.
+    - A "?" in a bilingual running head reorders to the wrong end of the line.
+    """
+    problems = []
+    for scene in spec.get("scenes", []):
+        sid = scene.get("id", "?")
+        for line in str(scene.get("code") or "").splitlines():
+            bad = sorted({ch for ch in line if ch in BOX_DRAWING})
+            if bad:
+                problems.append(
+                    f"{sid}: code card uses box-drawing {''.join(bad)!r} in "
+                    f"{line.strip()!r}; IBM Plex Mono has no glyph for it and "
+                    f"renders | and = instead. Draw the tree with indentation, "
+                    f"or spell the branch out in words.")
+        for item in scene.get("items") or []:
+            text = str(item).strip()
+            if (len(text) >= 2 and _is_arabic(text[0])
+                    and text[1].isascii() and text[1].isalpha()):
+                problems.append(
+                    f"{sid}: item {text!r} glues Arabic {text[0]!r} to Latin "
+                    f"{text[1]!r}; the waw lands on the wrong side of the Latin "
+                    f"run. Put a space between them, or move the Latin token to "
+                    f"its own clause.")
+    for field in ("head_left", "head_right"):
+        value = spec.get(field) or ""
+        if "?" in value:
+            problems.append(
+                f"{field} {value!r} contains '?', which reorders to the wrong "
+                f"side of a bilingual RTL head. Drop the question mark or "
+                f"rephrase as a statement.")
+    return problems
+
+
 def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():

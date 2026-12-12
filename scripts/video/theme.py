@@ -1,6 +1,11 @@
 # -*- coding: utf-8 -*-
 """Shared look: design tokens, running head, page shell."""
 
+import os
+
+# scripts/video/theme.py -> the repository root, two levels up.
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1920px;height:1080px;overflow:hidden}
@@ -82,8 +87,11 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
     head = HEAD_TMPL.format(left=head_left, right=head_right)
     if fonts_href is None:
         import os
-        fonts_href = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                  "..", "fonts.css")
+        # The self-hosted faces stay in video/ next to the specs they serve;
+        # the code lives in scripts/video/. Resolve from the repo root, and let
+        # VIDEO_FONTS_CSS override it for a caller that moved the tree.
+        fonts_href = os.environ.get("VIDEO_FONTS_CSS") or os.path.join(
+            REPO_ROOT, "video", "fonts.css")
     return f"""<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8">
 <link rel="stylesheet" href="file://{fonts_href}"><style>{CSS}{extra}{hide}</style></head>
 <body><div class="stage">{head}{body}</div></body></html>"""
