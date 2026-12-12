@@ -108,18 +108,20 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1):
         span = end - start
         bounds = [start]
         elapsed = 0
-        for sentence in sentences[:-1]:
+        for index, sentence in enumerate(sentences[:-1]):
             elapsed += len(sentence)
             target = start + span * elapsed / total_chars
+            # Every sentence still to come keeps its own floor, so one boundary
+            # cannot eat another's room. Without this, a paragraph with a single
+            # internal pause snaps both boundaries onto that one pause and the
+            # sentence between them gets the floor instead of its own speech.
+            still_to_come = len(sentences) - index - 2
+            lo = bounds[-1] + min_cue
+            hi = end - min_cue * (still_to_come + 1)
             window = max(1.2, span * 0.35)
-            snapped = _nearest_pause(target, pauses, start + min_cue,
-                                     end - min_cue, window)
+            snapped = _nearest_pause(target, pauses, lo, max(lo, hi), window)
             boundary = snapped if snapped is not None else target
-            # Never let snapping invert the order or collapse a cue.
-            if boundary - bounds[-1] < min_cue:
-                boundary = bounds[-1] + min_cue
-            if end - boundary < min_cue:
-                boundary = end - min_cue
+            boundary = min(max(boundary, lo), max(lo, hi))
             bounds.append(boundary)
         bounds.append(end)
         for i, sentence in enumerate(sentences):
