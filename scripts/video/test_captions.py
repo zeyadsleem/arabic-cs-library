@@ -153,6 +153,10 @@ class NumericRuns(unittest.TestCase):
         out = captions.to_srt([(0.0, 2.0, "بين 10-20 عنصرًا")])
         self.assertIn("\u206610-20\u2069", out)
 
+    def test_a_signed_pair_keeps_its_sign_inside_the_isolate(self):
+        out = captions.to_vtt([(0.0, 2.0, "من (0,0) إلى (-1,1)")])
+        self.assertIn("\u2066-1,1\u2069", out)
+
     def test_a_version_number_is_left_alone(self):
         out = captions.to_vtt([(0.0, 2.0, "بايثون 3.11 أسرع")])
         self.assertNotIn("\u2066", out)

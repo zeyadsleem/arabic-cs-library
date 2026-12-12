@@ -195,7 +195,8 @@ def _stamp(t: float, sep: str = ".") -> str:
 # shows 30 first, and the result still looks like an ordinary list, so a reader
 # cannot tell it from one written backwards. Measured on a rendered card and on
 # the isolate characters themselves, which this Chromium honours.
-NUMERIC_RUN = re.compile(r"\d+(?:\s*[-\u2013\u2014]\s*\d+|\s*[,\u060c]\s*\d+)+")
+NUMERIC_RUN = re.compile(
+    r"[-\u2212]?\d+(?:\s*[-\u2013\u2014]\s*\d+|\s*[,\u060c]\s*[-\u2212]?\d+)+")
 LRI, PDI = "\u2066", "\u2069"
 
 

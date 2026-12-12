@@ -60,7 +60,7 @@ NUMERIC_RANGE = re.compile(r"\d+\s*[-\u2013\u2014]\s*\d+")
 # Latin or Arabic; the separator must be a comma, so "Python 3.11" and a decimal
 # point are left alone.
 NUMERIC_LIST = re.compile(
-    r"\d+(?:\s*[,،]\s*\d+){1,}")
+    r"[-\u2212]?\d+(?:\s*[,،]\s*[-\u2212]?\d+){1,}")
 
 
 def _isolate_ranges(html: str) -> str:
