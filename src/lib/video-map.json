@@ -82,6 +82,16 @@
       "sha256": "eae9e8afc972e644cff5cf51743ed01cc2ab2595cc4a1b049fc3309f714cd26c",
       "added": "2026-12-12"
     },
+    "/book/db-performance-at-scale/ch01/index/": {
+      "label": "الفيديو الأول · حكايتان عن الأداء",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/db-performance-at-scale--ch01--index.mp4",
+      "poster": "/media/db-performance-at-scale/ch01--index-poster.jpg",
+      "captions": "/media/db-performance-at-scale/ch01--index.ar.vtt",
+      "duration": "3:12",
+      "bytes": 4747900,
+      "sha256": "840a3d3591a88e0d64434cd45a0678e834b03ff1fd2cfce9e3351fe88b1b1ad4",
+      "added": "2026-12-12"
+    },
     "/book/devops-roadmap/foundations/introduction/": {
       "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/devops-roadmap--foundations--introduction.mp4",
