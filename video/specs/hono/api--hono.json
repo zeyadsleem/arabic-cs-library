@@ -78,7 +78,7 @@
    "item_px": 32,
    "item_pad": 10,
    "items": [
-    "طرق HTTP مباشرة، وall للتعميم، وon للاختيار",
+    "طرق HTTP مباشرة، و all للتعميم، و on للاختيار",
     "ودالة use للوسائط على مسار"
    ],
    "code": "app.HTTP_METHOD([path,]handler|middleware...)\napp.all([path,]handler|middleware...)\napp.on(method|method[], path|path[], handler|middleware...)\napp.use([path,]middleware)\napp.route(path, [app])",
@@ -180,7 +180,7 @@
    "items": [
     "strict يفصل /hello عن /hello/ افتراضيًا",
     "وخيار router يختار الموجّه، والافتراضي SmartRouter",
-    "والأنواع العامة تضبط Bindings وVariables"
+    "والأنواع العامة تضبط Bindings و Variables"
    ],
    "code": "const app = new Hono({ router: new RegExpRouter() })",
    "code_caption": "تبديل الموجّه صريح في المنشئ",

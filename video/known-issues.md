@@ -112,3 +112,11 @@ spending a re-voice on it now. Recorded so the next pass over hono knows.
 Measured 2026-12-12, after regenerating the four hono sidecars on main's caption
 rule: concepts 21.1 -> 12.1 chars/second, middleware-builtin cue 11 starts 1.72s
 later, helpers and guides came out byte-identical and were left alone.
+
+## hono/api was rendered before its spec lost the glue
+
+`hono--api--hono.mp4` (2:48, the App lesson) was built from a spec whose cards
+carried two glued items, `وall` and `وVariables`. The spec is corrected now, so a
+rebuild is clean, but the delivered frames still show the waw touching the Latin
+token where it reads as part of it. Either re-render before wiring that page, or
+accept two cards with the glue on screen and let the rebuild batch cover it.
