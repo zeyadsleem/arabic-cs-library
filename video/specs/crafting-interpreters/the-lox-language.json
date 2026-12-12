@@ -1,0 +1,253 @@
+{
+ "id": "crafting-interpreters/the-lox-language",
+ "book": "crafting-interpreters",
+ "title": "The Lox Language (اللّغة Lox)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 3 · The Lox Language (الفصل الثالث: اللّغة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-the-lox-language-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "اللّغة Lox",
+   "title_en": "The Lox Language",
+   "title_px": 112,
+   "byline": "الفصل الثالث · صناعة المفسّرات",
+   "lede": "قبل أن نكتب أوّل سطر من المفسّر، جولة كاملة على اللّغة التي سنبنيها مرّتين: أنواعها، وتعبيراتها، وجملها، ودوالّها، وأصنافها.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أنواع بيانات مدمجة"
+    },
+    {
+     "value": "2",
+     "label": "مفسّران يُبنيان في الكتاب"
+    },
+    {
+     "value": "1",
+     "label": "دالة واحدة في المكتبة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "narration": "هذا الفصل الثالث من كتاب صناعة المفسّرات. وقبل أن نكتب أوّل سطر من المفسّر، نأخذ جولة كاملة على اللّغة التي سنبنيها مرّتين: Lox."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p02",
+   "kicker": "مرحبًا",
+   "kicker_en": "Hello",
+   "title": "أوّل برنامج",
+   "title_en": "Your first program",
+   "title_px": 100,
+   "items": [
+    "صياغة من عائلة C، فتقرأها من النظرة الأولى",
+    "print جملة مدمجة في اللّغة، لا دالة في مكتبة",
+    "والفاصلة المنقوطة تُنهي كلّ جملة"
+   ],
+   "code": "// Your first Lox program!\nprint \"Hello, world!\";",
+   "code_caption": "من نصّ الفصل: أوّل برنامج",
+   "reveal_at": "auto",
+   "duration": 18.1,
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ من أوّل برنامج: print تتبعها نصّ، ثم فاصلة منقوطة. صياغة Lox من عائلة C، فتقرأها من النظرة الأولى، و print هنا جملة مدمجة في اللّغة، لا دالة في مكتبة."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p03",
+   "kicker": "لغة عالية المستوى",
+   "kicker_en": "A high-level language",
+   "title": "عالية المستوى",
+   "title_en": "High level, by design",
+   "title_px": 104,
+   "items": [
+    "تنميط ديناميكي: المتغيّر يحمل قيمة من أيّ نوع",
+    "والخطأ يظهر في وقت التشغيل، لا في التصريف",
+    "وذاكرة تُدار تلقائيًّا بجمع النفايات",
+    "بلا عدّاد مراجع يدوي، وبلا تحرير في كلّ سطر"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.4,
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "Lox لغة عالية المستوى، صغيرة عن قصد. تنميطها ديناميكي: المتغيّر يحمل أيّ نوع، والخطأ يظهر في وقت التشغيل لا في التصريف. وذاكرتها تُدار تلقائيًّا بجمع النفايات، فلا تحرير يدويًّا في كلّ سطر."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p04",
+   "kicker": "أنواع البيانات",
+   "kicker_en": "Data types",
+   "title": "أربعة أنواع فقط",
+   "title_en": "Four built-in types",
+   "title_px": 96,
+   "items": [
+    "Booleans: صحيح وخطأ",
+    "Numbers: أعداد الفاصلة العائمة وحدها",
+    "Strings: بين علامتَي تنصيص",
+    "Nil: لا قيمة"
+   ],
+   "code": "true;  // Not false.\nfalse; // Not *not* false.\n1234;  // An integer.\n\"123\"; // This is a string, not a number.",
+   "code_caption": "قيم حرفية من نصّ الفصل",
+   "reveal_at": "auto",
+   "duration": 16.1,
+   "item_px": 32,
+   "item_pad": 16,
+   "narration": "وكلّ أنواع البيانات أربعة لا غير: قيم منطقية، وأعداد بفاصلة عائمة، ونصوص، و nil التي تعني لا قيمة. وكلّ قيمة في Lox واحدة من هذه الأربع."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p05",
+   "kicker": "التعبيرات",
+   "kicker_en": "Expressions",
+   "title": "التعبيرات والعوامل",
+   "title_en": "Expressions and operators",
+   "title_px": 88,
+   "items": [
+    "عوامل حسابية ثنائية، ونفي أحادي بإشارة السالب",
+    "المقارنة تعمل على الأعداد وحدها",
+    "والتساوي يقارن أيّ نوعين، ولا يساوي بين نوعين مختلفين",
+    "والعاملان المنطقيان يقصّران التقييم"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.4,
+   "item_px": 34,
+   "item_pad": 22,
+   "narration": "التعبيرات تُنتج قيمًا. عوامل حسابية ثنائية، ونفي أحادي بإشارة السالب، ومقارنة تعمل على الأعداد وحدها، وتساوٍ يقارن أيّ نوعين ولا يساوي بين نوعين مختلفين. والعاملان المنطقيان يقصّران التقييم."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p06",
+   "kicker": "الجمل",
+   "kicker_en": "Statements",
+   "title": "الجمل والمتغيّرات",
+   "title_en": "Statements and variables",
+   "title_px": 88,
+   "items": [
+    "الجملة تُنتج أثرًا جانبيًا، لا قيمة",
+    "تعبير وفاصلة منقوطة يصيران جملة تعبيرية",
+    "var تصرّح عن متغيّر، وغياب المُهيّئ يعني nil"
+   ],
+   "code": "var breakfast = \"bagels\";\nprint breakfast; // \"bagels\".\nbreakfast = \"beignets\";\nprint breakfast; // \"beignets\".",
+   "code_caption": "من نصّ الفصل: تصريح وإسناد",
+   "reveal_at": "auto",
+   "duration": 18.1,
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الجملة تُنتج أثرًا جانبيًا لا قيمة. تعبير وفاصلة منقوطة يصيران جملة، والكتلة تجمع جملًا. و var تصرّح عن متغيّر، وإن حذفت المُهيّئ كانت قيمته nil."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p07",
+   "kicker": "تدفّق التحكّم",
+   "kicker_en": "Control flow",
+   "title": "ثلاث جمل من C",
+   "title_en": "Three statements from C",
+   "title_px": 96,
+   "items": [
+    "if تُنفّذ إحدى جملتين بحسب شرط",
+    "while تُكرّر الجسم ما دام الشرط صحيحًا",
+    "for تجمع التهيئة والشرط والخطوة في سطر"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.1,
+   "item_px": 38,
+   "item_pad": 26,
+   "narration": "ولتدفّق التحكّم ثلاث جمل مرفوعة من C: if تُنفّذ إحدى جملتين بحسب شرط، و while تُكرّر الجسم ما دام الشرط صحيحًا، و for تجمع التهيئة والشرط والخطوة."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p08",
+   "kicker": "الدوالّ",
+   "kicker_en": "Functions",
+   "title": "الدوالّ قيم",
+   "title_en": "Functions are values",
+   "title_px": 100,
+   "items": [
+    "fun تُصرّح عن دالة، وجسمها كتلة دائمًا",
+    "الدوالّ من الدرجة الأولى: تُخزَّن وتُمرَّر",
+    "والإغلاق يمسك بالمتغيّرات المحيطة بعد أن تعود الدالة"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.1,
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الدوالّ في Lox من الدرجة الأولى: قيم تُخزَّن في متغيّرات وتُمرَّر. و fun تُصرّح بها. وحين تمسك الدالة بمتغيّرات محيطها بعد أن تعود، فهذا إغلاق."
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-the-lox-language-p09",
+   "kicker": "الأصناف",
+   "kicker_en": "Classes",
+   "title": "الأصناف والوراثة",
+   "title_en": "Classes and inheritance",
+   "title_px": 96,
+   "items": [
+    "class تُصرّح عن صنف وطرقه",
+    "الوراثة المفردة بعامل أصغر من",
+    "super تستدعي طريقة الصنف الأب على نسختك"
+   ],
+   "code": "class Brunch < Breakfast {\n  drink() {\n    print \"How about a Bloody Mary?\";\n  }\n}",
+   "code_caption": "من نصّ الفصل: وراثة مفردة",
+   "reveal_at": "auto",
+   "duration": 16.8,
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "وفي الطريق الآخر أصناف بوراثة مفردة. class تُصرّح بالصنف وطرقه، وعامل أصغر من يحدّد الصنف الأب، و super تستدعي طريقته على نسختك."
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-the-lox-language-p10",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "أربعة أنواع مدمجة، ولا خامس لها",
+    "تنميط ديناميكي وجمع نفايات تلقائي",
+    "تعابير تُنتج قيمًا، وجمل تُنتج أثرًا",
+    "دوالّ من الدرجة الأولى، وأصناف بوراثة مفردة"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.8,
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "هذا كلّ ما في اللّغة: أربعة أنواع، وتنميط ديناميكي وجمع نفايات، وتعبيرات وجمل، ودوالّ من الدرجة الأولى، وأصناف. والباقي كلّه في الكتاب تفصيلٌ لتنفيذ هذه الأفكار."
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-the-lox-language-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التالي: الفحص",
+   "title_en": "Next: scanning",
+   "title_px": 96,
+   "byline": "الفصل الرابع · التحليل المعجمي",
+   "url": "/book/crafting-interpreters/scanning/index",
+   "note": "المصدر الأصلي: Crafting Interpreters لروبرت نايستروم",
+   "reveal_at": "auto",
+   "duration": 9.0,
+   "narration": "والخطوة التالية هي الفحص: كيف يتحوّل نصّ الشيفرة إلى رموز، محرفًا محرفًا."
+  }
+ ],
+ "provenance": {
+  "page": "content/crafting-interpreters/the-lox-language--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

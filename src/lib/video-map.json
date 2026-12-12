@@ -20,6 +20,16 @@
       "sha256": "a76ca0dff497f5c7dd87e9c7316145f12fa858568d0143ede13e22049cae63e8",
       "added": "2026-12-12"
     },
+    "/book/algorithms-unplugged/ch01_binary_search/index/": {
+      "label": "الفيديو الأول · البحث الثنائي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/algorithms-unplugged--ch01_binary_search--index.mp4",
+      "poster": "/media/algorithms-unplugged/ch01_binary_search--index-poster.jpg",
+      "captions": "/media/algorithms-unplugged/ch01_binary_search--index.ar.vtt",
+      "duration": "2:47",
+      "bytes": 4732173,
+      "sha256": "1e0a4df0e89b0a9fd2df6148149edab221a946e8b3acb8ff25b661adea3ba7bc",
+      "added": "2026-12-12"
+    },
     "/book/aosabook/v1-asterisk/index/": {
       "label": "الفيديو الأول · أستريسك",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/aosabook--v1-asterisk--index.mp4",

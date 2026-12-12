@@ -1,2 +1,3 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+/crafting-interpreters/the-lox-language/index/	crafting-interpreters	crafting-interpreters--the-lox-language--index.mp4	2:40	4563413	aa9eec84310c56108b3107d157ad93aa0986557d420066ab0e840d91fba28b2d	الفيديو الأول · اللغة	video/pending-media/crafting-interpreters/crafting-interpreters--the-lox-language--index-poster-1447a7b1.jpg	video/pending-media/crafting-interpreters/crafting-interpreters--the-lox-language--index.ar-fe5373e5.vtt	video/specs/crafting-interpreters/the-lox-language.json
