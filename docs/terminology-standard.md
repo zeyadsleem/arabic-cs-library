@@ -670,6 +670,43 @@ The defect is one Arabic name for two terms a reader has to keep apart in one
 sentence: operator and operand, statement and instruction. The test is whether a
 reader can be misled, not whether the strings differ.
 
+**introtcs, four pairs the headword pass collapsed.** Folding the definite article
+off 224 introtcs headwords made Arabic names identical where only the article had
+separated them. Four of the eight new collisions are homonyms and stay as they
+are, recorded here so a later pass does not split them to satisfy a count.
+
+- `BFS` and `breadth first search` share بحث بالعرض أولا. The acronym and its
+expansion are one term; the course never sets them against each other.
+- `onto` and `surjective` share مغطية. The two English words are synonyms, and the
+course uses them interchangeably in the same lecture.
+- `heads` and `image` share صورة. The face of a coin in the probability lecture and
+the image of a function in the mathematics background are two senses of one Arabic
+word, and no sentence carries both.
+- `arrays` and `matrices` share مصفوفات. Arabic calls both مصفوفة; the course
+distinguishes them by dimension in the sentence, not by name.
+
+## One Arabic name for two terms: introtcs permutation, parity, invariants, substring
+
+**Decided 2026-12-12, not yet applied.** These four are the collisions that can
+mislead, because both English terms live in the same course and a reader meets them
+close together. The names are settled:
+
+- `permutation` is التقليب, against `commutativity`'s التبديل.
+- `parity` is الزوجية, against `equivalence`'s التكافؤ.
+- `invariants` are شروط ثابتة, against `constants`' ثوابت, and it matches the
+  course's existing row for `invariant`, الشرط الثابت.
+- `substring` is سلسلة جزئية, against `partial`'s جزئية.
+
+They are not applied yet, and the reason is worth keeping: تبديل، تكافؤ، ثوابت and
+جزئية each carry their ordinary senses across dozens of sites. التكافؤ alone appears
+on seventeen pages, most of them meaning equivalence, and تبديل covers permutation,
+commutativity and a plain swap. Which English term an occurrence renders can only be
+told by reading it, so the fan-out is a pass of its own, one occurrence at a time.
+A blind replace would rename equivalence wherever parity was meant and the reverse,
+which is the defect this section exists to prevent. Until that pass lands,
+`check-term-collisions` keeps reporting these four pairs, and that is the correct
+state rather than a green bought with a substitution.
+
 ## Build rules that fail silently
 
 These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.
