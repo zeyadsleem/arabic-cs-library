@@ -1,2 +1,3 @@
 # lesson metadata awaiting a release URL. Columns: page, book, asset, duration, bytes, sha256, label, poster, captions, spec
 # poster and captions live in video/pending-media/<book>/ so they survive a sandbox wipe; video-embed copies them into static/media at wiring time.
+/book/mit-6100l/lecture-05/index/	mit-6100l	mit-6100l--lecture-05--index.mp4	2:45	4486649	8f3dd04172c05ffa058454644fd2544c16e830bccaad82aa768ee0f3cc0356d9	الفيديو الخامس · الفاصلة العائمة	video/pending-media/mit-6100l/mit-6100l--lecture-05--index-poster-baa8c107.jpg	video/pending-media/mit-6100l/mit-6100l--lecture-05--index.ar-9a30416b.vtt	video/specs/mit-6100l/lecture-05.json

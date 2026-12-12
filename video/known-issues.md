@@ -86,3 +86,16 @@ go-tour/basics and tanstack-form/index. They were fixed ahead of their first
 build, so no video carries them.
 
 Logged 2026-12-12.
+
+## A mux cut off mid audio-raise leaves two files and no poster or captions
+
+If the mux stage dies while it is raising the level, the output directory holds a
+finished-looking `<lesson>.mp4` next to a partial `<lesson>.raise.mp4`, with no
+poster and no captions. Do not try to resume from either: delete both files and
+re-run the mux stage, since the segments are already on disk and the resume
+cache will not redo them.
+
+    $ rm <out>/<lesson>.mp4 <out>/<lesson>.raise.mp4
+    $ python3 scripts/video/build.py --spec ... --out ... --stage mux --resume
+
+Reported by the worker that built /book/mit-6100l/lecture-05/index/, 2026-12-12.
