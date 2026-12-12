@@ -75,7 +75,7 @@ class MissingClips(unittest.TestCase):
         self.assertIn("8% high", message)
 
     def test_no_audio_dir_plans_from_the_spec(self):
-        durations, clips, has_audio = build.plan(self.spec, None)
+        durations, clips, has_audio, clip_durations = build.plan(self.spec, None)
         self.assertEqual(durations, [12.0, 9.5])
         self.assertEqual(clips, {})
         self.assertFalse(has_audio)

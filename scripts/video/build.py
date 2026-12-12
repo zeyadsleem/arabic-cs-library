@@ -243,9 +243,11 @@ def plan(spec, audio_dir):
             "been 8% high twice. Make the clip and run again, or run with no --audio-dir for "
             "cards only.")
     durations = []
+    clip_durations = {}
     for i, scene in enumerate(scene_list):
         if complete:
             dur = ffprobe_duration(clips[scene["id"]])
+            clip_durations[scene["id"]] = dur
             if i == 0:
                 dur += LEAD
             if i == len(scene_list) - 1:
@@ -253,7 +255,7 @@ def plan(spec, audio_dir):
         else:
             dur = float(scene.get("duration") or 0)
         durations.append(round(dur, 3))
-    return durations, clips, bool(complete)
+    return durations, clips, bool(complete), clip_durations
 
 
 def normalise_clip(src, out, sr=48000):
@@ -405,7 +407,7 @@ def main(argv=None):
     os.makedirs(png_dir, exist_ok=True)
 
     scene_list = spec["scenes"]
-    durations, clips, has_audio = plan(spec, args.audio_dir)
+    durations, clips, has_audio, clip_durations = plan(spec, args.audio_dir)
     total = round(sum(durations), 3)
 
     head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
@@ -626,7 +628,8 @@ def main(argv=None):
         if name == "media":
             return (qc.gate_media(video_path, total, total if has_audio else None,
                                   segments=len(built))
-                    + qc.gate_code_dwell(spec, durations))
+                    + qc.gate_code_dwell(spec, durations, clip_durations,
+                                         clearance_notes))
         if name == "audio":
             # The gate compares the delivered file with the standard, not with
             # whatever ceiling the limiter was handed: lowering --true-peak must

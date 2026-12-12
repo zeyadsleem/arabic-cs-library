@@ -181,6 +181,17 @@ carrying code has to stay up at least fifteen seconds, reached by padding the
 clip's tail with silence; the narration is not slowed down or cut. The media gate
 reports a code card under that floor, and items-only cards follow their narration.
 
+That floor yields to the dead-air gate, and the gate says so rather than leaving it
+to whoever reads this. Padding the tail is silence, and `gate_audio` refuses any
+silence span over 3s, so a card whose clip is 11.56s can reach at most 14.56s
+without failing the audio check. A card that reaches what its clip allows passes,
+with a note in `clearance_notes` recording the measured dwell and the cap; a card
+that is short of its own cap was not padded, and that still fails. The principle:
+the dead-air gate protects a reader from a stalled track, the dwell floor is a
+reading-time heuristic, and where the two conflict the floor gives way. The first
+row to exercise it was pgexercises date, whose code cards land at 14.0s and 14.8s
+because their clips are 11.56s and 11.8s.
+
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
 looked wrong at 100%.
