@@ -31665,7 +31665,7 @@
         "firstPage": "react-performance--identity-stability-props"
       },
       {
-        "en": "reference equality problems",
+        "en": "reference equality issues",
         "ar": "تساوي المراجع",
         "firstPage": "react-performance--usememo-usecallback-in-react-19"
       },

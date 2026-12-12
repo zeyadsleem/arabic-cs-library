@@ -2,13 +2,73 @@
   {
     "course": "use-the-index-luke",
     "ar": "توسع أفقي",
-    "en": ["horizontal scalability", "scale-out"],
+    "en": [
+      "horizontal scalability",
+      "scale-out"
+    ],
     "reason": "the source uses both English terms for the one concept of adding machines; neither Arabic name is ambiguous to a reader"
   },
   {
     "course": "use-the-index-luke",
     "ar": "ذاكرة مؤقتة لخطط التنفيذ",
-    "en": ["execution plan cache", "plan cache"],
+    "en": [
+      "execution plan cache",
+      "plan cache"
+    ],
     "reason": "the source's short form plan cache and its full form name the same cache; the Arabic name is not ambiguous"
+  },
+  {
+    "course": "kinney",
+    "ar": "تحويل",
+    "en": [
+      "transform",
+      "transformation"
+    ],
+    "reason": "the source names the same change transform in a codemod pipeline and transformation in derived state, and both pages gloss it التحويل; one concept in two English spellings"
+  },
+  {
+    "course": "kinney",
+    "ar": "تحويلات",
+    "en": [
+      "transformations",
+      "transforms"
+    ],
+    "reason": "the VS Code snippet chapter writes transformations and the Zod chapter transforms for the same act of changing a value on its way through, and both gloss it التحويلات"
+  },
+  {
+    "course": "kinney",
+    "ar": "خصائص",
+    "en": [
+      "properties",
+      "props"
+    ],
+    "reason": "props is the short form of properties and the book glosses both الخصائص; the Figma page's component properties and the React pages' props are the same idea of a component's declared inputs"
+  },
+  {
+    "course": "kinney",
+    "ar": "تصيير",
+    "en": [
+      "render",
+      "rendering"
+    ],
+    "reason": "render and rendering name the same act, the testing chapter writing render and the enterprise-UI chapters rendering, and both gloss it تصيير"
+  },
+  {
+    "course": "kinney",
+    "ar": "تساوي المراجع",
+    "en": [
+      "reference equality",
+      "reference equality issues"
+    ],
+    "reason": "reference equality and the page's own heading Reference equality issues name one problem and both gloss it تساوي المراجع; the second row was corrected to the English its page writes"
+  },
+  {
+    "course": "kinney",
+    "ar": "اسم العرض",
+    "en": [
+      "display name",
+      "displayName"
+    ],
+    "reason": "display name and displayName are the concept and its React property spelling, and both pages gloss it اسم العرض"
   }
 ]
