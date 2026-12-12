@@ -11,7 +11,7 @@
     },
     {
       "en": "Cron",
-      "ar": "العمليات المجدولة",
+      "ar": "عمليات مجدولة",
       "firstPage": "part3--index",
       "firstSection": "What is left of the project"
     },
@@ -29,13 +29,13 @@
     },
     {
       "en": "Handlers",
-      "ar": "المعالجات",
+      "ar": "معالجات",
       "firstPage": "part2--index",
       "firstSection": "Where do we start?"
     },
     {
       "en": "migrations",
-      "ar": "الترحيلات",
+      "ar": "ترحيلات",
       "firstPage": "part2--index",
       "firstSection": "Where do we start?"
     },
@@ -47,7 +47,7 @@
     },
     {
       "en": "parameter",
-      "ar": "المعامل",
+      "ar": "معامل",
       "firstPage": "part2--sql-query",
       "firstSection": "The query"
     },
@@ -65,25 +65,25 @@
     },
     {
       "en": "Repositories",
-      "ar": "المستودعات",
+      "ar": "مستودعات",
       "firstPage": "part2--index",
       "firstSection": "Where do we start?"
     },
     {
       "en": "Routes",
-      "ar": "المسارات",
+      "ar": "مسارات",
       "firstPage": "part2--index",
       "firstSection": "Where do we start?"
     },
     {
       "en": "Services",
-      "ar": "الخدمات",
+      "ar": "خدمات",
       "firstPage": "part2--index",
       "firstSection": "Where do we start?"
     },
     {
       "en": "transactions",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "part4--observability-and-final-review",
       "firstSection": "The dashboard"
     },

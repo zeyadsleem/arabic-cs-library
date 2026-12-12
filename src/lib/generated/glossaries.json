@@ -20114,7 +20114,7 @@
       },
       {
         "en": "Cron",
-        "ar": "العمليات المجدولة",
+        "ar": "عمليات مجدولة",
         "firstPage": "part3--index",
         "firstSection": "What is left of the project"
       },
@@ -20132,13 +20132,13 @@
       },
       {
         "en": "Handlers",
-        "ar": "المعالجات",
+        "ar": "معالجات",
         "firstPage": "part2--index",
         "firstSection": "Where do we start?"
       },
       {
         "en": "migrations",
-        "ar": "الترحيلات",
+        "ar": "ترحيلات",
         "firstPage": "part2--index",
         "firstSection": "Where do we start?"
       },
@@ -20150,7 +20150,7 @@
       },
       {
         "en": "parameter",
-        "ar": "المعامل",
+        "ar": "معامل",
         "firstPage": "part2--sql-query",
         "firstSection": "The query"
       },
@@ -20168,25 +20168,25 @@
       },
       {
         "en": "Repositories",
-        "ar": "المستودعات",
+        "ar": "مستودعات",
         "firstPage": "part2--index",
         "firstSection": "Where do we start?"
       },
       {
         "en": "Routes",
-        "ar": "المسارات",
+        "ar": "مسارات",
         "firstPage": "part2--index",
         "firstSection": "Where do we start?"
       },
       {
         "en": "Services",
-        "ar": "الخدمات",
+        "ar": "خدمات",
         "firstPage": "part2--index",
         "firstSection": "Where do we start?"
       },
       {
         "en": "transactions",
-        "ar": "المعاملات",
+        "ar": "معاملات",
         "firstPage": "part4--observability-and-final-review",
         "firstSection": "The dashboard"
       },
@@ -45503,7 +45503,7 @@
       },
       {
         "en": "Generators",
-        "ar": "المولّدات",
+        "ar": "مولّدات",
         "firstPage": "correctness--index",
         "firstSection": "8.9.4"
       },
@@ -45515,25 +45515,25 @@
       },
       {
         "en": "Manipulators",
-        "ar": "المعالِجات",
+        "ar": "معالِجات",
         "firstPage": "correctness--index",
         "firstSection": "8.9.4"
       },
       {
         "en": "partial correctness",
-        "ar": "الصحة الجزئية",
+        "ar": "صحة جزئية",
         "firstPage": "correctness--index",
         "firstSection": "8.7.6"
       },
       {
         "en": "Queries",
-        "ar": "الاستعلامات",
+        "ar": "استعلامات",
         "firstPage": "correctness--index",
         "firstSection": "8.9.4"
       },
       {
         "en": "total correctness",
-        "ar": "الصحة الكلية",
+        "ar": "صحة كلية",
         "firstPage": "correctness--index",
         "firstSection": "8.7.6"
       },
