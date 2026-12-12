@@ -110,6 +110,7 @@ and stays red: this table is a decision, not a way to silence one.
 - **A file name, a link, or a bracketed index entry.** A candidate has to be a pair in parentheses on both sides, and neither half may be a bracket, a markdown link, a file name or longer than the word limit. A bolded image alt text and a bolded index link are the two that showed up in the field.
 - **Order.** A gloss written Arabic-first is counted, but its order is not reported as a defect. Fixing gloss order is a separate pass.
 - **Terms missing from the glossary.** They are listed as a gap under NOT IN THE GLOSSARY, never as a conflict: a course that has not settled a term yet has not contradicted itself.
+- **A dual beside a plural or a singular.** `خوارزميتين` against `الخوارزميات`, `الدالتين المساعدتين` against `الدوال المساعدة`: the same name in another grammatical number, which the standard treats as one name. A name every one of whose sites writes the dual is listed apart under DUAL FORMS with its own sites, and it neither counts as a variant nor as drift. It is read before the plural strip, which would otherwise eat the dual's own ending. `بيتا` is four letters and is not a dual.
 - **A page that writes the entry's term in the other number.** `query strings` glossed `سلاسل الاستعلام` against the entry `query string = سلسلة استعلام` is the same name in another number, so it is listed apart under NUMBER FORMS and never fails the run.
 
 ## Reading the result

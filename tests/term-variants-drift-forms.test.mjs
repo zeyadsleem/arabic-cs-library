@@ -62,3 +62,54 @@ test('the printed report does not show one spelling with the group total', () =>
   assert.match(out.stdout, /1x\s+قيمةُ حارسٍ/);
   assert.doesNotMatch(out.stdout, /3x\s+قيمة حارس/, 'the total must not be printed against one spelling');
 });
+
+// The dual is the same name in another grammatical number, not a second name.
+// mit-6100l's twenty-five page-variant sites were four groups of it.
+function dualFixture() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tv-dual-'));
+  fs.writeFileSync(path.join(dir, 'page.md'), [
+    '# page',
+    '',
+    '**algorithm (الخوارزميات)** first.',
+    '',
+    '**algorithm (الخوارزميات)** second.',
+    '',
+    '**algorithm (خوارزميتين)** third.',
+    '',
+  ].join('\n'));
+  const glossary = path.join(dir, 'glossary.json');
+  fs.writeFileSync(glossary, JSON.stringify({ course: 'fx', terms: [{ en: 'algorithm', ar: 'خوارزمية' }] }));
+  return { dir, glossary };
+}
+
+test('a dual beside a plural is not a variant, and it is reported apart', () => {
+  const { dir, glossary } = dualFixture();
+  const out = spawnSync(
+    process.execPath,
+    [path.join(root, 'scripts/check-term-variants.mjs'), 'fx', '--pages', dir, '--glossary', glossary, '--json'],
+    { encoding: 'utf8' },
+  );
+  assert.equal(out.status, 0, out.stderr);
+  const result = JSON.parse(out.stdout);
+  assert.equal(result.pageVariants.length, 0, 'one name in two numbers is not two names');
+  assert.equal(result.variantSites, 0);
+  assert.deepEqual(result.dualForms.map((row) => [row.en, row.names[0].raw]), [['algorithm', 'خوارزميتين']]);
+});
+
+test('a word that only ends like a dual is still a different name', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tv-dual-neg-'));
+  fs.writeFileSync(path.join(dir, 'page.md'), '# page\n\n**algorithm (بيتا)** first.\n\n**algorithm (الخوارزميات)** second.\n');
+  const glossary = path.join(dir, 'glossary.json');
+  fs.writeFileSync(glossary, JSON.stringify({ course: 'fx', terms: [{ en: 'algorithm', ar: 'خوارزمية' }] }));
+  const out = spawnSync(
+    process.execPath,
+    [path.join(root, 'scripts/check-term-variants.mjs'), 'fx', '--pages', dir, '--glossary', glossary, '--json'],
+    { encoding: 'utf8' },
+  );
+  // Two names is a conflict, so the run exits 1: the point is that بيتا was not
+  // taken for a dual and quietly excused.
+  assert.equal(out.status, 1, out.stderr);
+  const result = JSON.parse(out.stdout);
+  assert.equal(result.pageVariants.length, 1, 'بيتا is four letters and not a dual');
+  assert.equal(result.dualForms.length, 0);
+});

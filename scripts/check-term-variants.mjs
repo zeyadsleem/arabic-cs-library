@@ -204,6 +204,21 @@ function arabicKey(text) {
     .join(' ');
 }
 
+// A dual is the same name in the other grammatical number, not a second name
+// (docs/term-variants.md). It is read before the plural strip, because that
+// strip eats the dual's own ending: الدالتين keys as دالت against داله.
+const AR_DUAL_SUFFIXES = ['تان', 'تين', 'تا', 'تي'];
+
+function isDualForm(text) {
+  return normalizeArabic(text)
+    .split(' ')
+    .some((word) => {
+      const bare = word.replace(/^(وال|فال|بال|كال|لل|ال)/, '');
+      // The short endings need a longer word: بيتا (beta) is not a dual.
+      return bare.length >= 5 && AR_DUAL_SUFFIXES.some((suffix) => bare.endsWith(suffix));
+    });
+}
+
 // Pronouns are folded only against a name that already exists for the same
 // term, never on their own: أصولك folds onto أصول when both are in the run, and
 // فرعي stays فرعي when nothing says فرع. This is the difference between "the
@@ -396,7 +411,7 @@ function extractSites(files, maxWords, withHeadings) {
         // A numbered heading leads with its section number: 1.1.6 Conditional…
         const english = paren[1].replace(/^[\d.]+\s+/, '');
         const gloss = splitGloss(english, paren[2], maxWords);
-        if (gloss) sites.push({ ...gloss, ...where, kind: 'heading' });
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'heading', dual: isDualForm(gloss.ar) });
         continue;
       }
       BOLD_GLOSS.lastIndex = 0;
@@ -404,7 +419,7 @@ function extractSites(files, maxWords, withHeadings) {
       let rest = line;
       while ((match = BOLD_GLOSS.exec(line))) {
         const gloss = splitGloss(match[1], match[2], maxWords);
-        if (gloss) sites.push({ ...gloss, ...where, kind: 'prose' });
+        if (gloss) sites.push({ ...gloss, ...where, kind: 'prose', dual: isDualForm(gloss.ar) });
       }
       // Everything the bold pass has already read, plus inline code, comes out
       // before italics are looked for.
@@ -416,7 +431,7 @@ function extractSites(files, maxWords, withHeadings) {
           const paren = /^(.*?)\s*\(\s*([^()]+?)\s*\)\s*$/.exec(italics[1]);
           if (!paren) continue;
           const gloss = splitGloss(paren[1], paren[2], maxWords);
-          if (gloss) sites.push({ ...gloss, ...where, kind: 'italic' });
+          if (gloss) sites.push({ ...gloss, ...where, kind: 'italic', dual: isDualForm(gloss.ar) });
         }
       }
     }
@@ -484,6 +499,9 @@ function groupNames(records, termOf, arabicOf, whereOf) {
           count: value.count,
           sites: value.sites,
           forms,
+          // Only a name every one of whose sites writes the dual is a dual: a
+          // name that appears in both numbers is not settled by a suffix.
+          dual: value.sites.length > 0 && value.sites.every((site) => site.dual),
         };
       })
       .sort((a, b) => b.count - a.count || a.raw.localeCompare(b.raw, 'ar'));
@@ -528,11 +546,19 @@ function analyse(course) {
     sites,
     (site) => englishKey(site.en),
     (site) => site.ar,
-    (site) => ({ file: site.file, line: site.line, raw: tidy(site.ar), kind: site.kind }),
+    (site) => ({ file: site.file, line: site.line, raw: tidy(site.ar), kind: site.kind, dual: site.dual }),
   );
   const pageVariants = [];
+  const dualForms = [];
   for (const [en, names] of pageGroups) {
-    if (names.length > 1 && !settled(en, names)) pageVariants.push({ en, names });
+    if (names.length <= 1 || settled(en, names)) continue;
+    const dual = names.filter((name) => name.dual);
+    const rest = names.filter((name) => !name.dual);
+    // A dual beside a plural or a singular is one name in another number. It
+    // says nothing about which name the pages agree on, so it is not a variant;
+    // it is listed apart with its own sites.
+    if (dual.length && rest.length) dualForms.push({ en, names: dual });
+    if (rest.length > 1) pageVariants.push({ en, names: rest });
   }
 
   // 3. The pages against the glossary.
@@ -556,10 +582,14 @@ function analyse(course) {
     const strays = names.filter((name) => !entryNames.has(foldPronoun(name.key, entryNames))
       && !(split && split.keys.has(name.key)));
     if (!strays.length) continue;
+    const strayDual = strays.filter((name) => name.dual);
+    const strayOther = strays.filter((name) => !name.dual);
+    if (strayDual.length) dualForms.push({ en, entry: [...new Set(entries.map((entry) => entry.ar))], names: strayDual });
+    if (!strayOther.length) continue;
     const row = {
       en,
       entry: [...new Set(entries.map((entry) => entry.ar))],
-      names: strays,
+      names: strayOther,
     };
     // A page that writes the entry's term in the other number is answering a
     // different question: سلاسل الاستعلام for `query strings` does not disagree
@@ -579,6 +609,18 @@ function analyse(course) {
   glossaryConflicts.sort(bySize);
   drift.sort(bySize);
   numberForms.sort(bySize);
+  // A dual reaches this list twice: once from the page-variant group and once
+  // from the drift group, which is the same site read two ways.
+  const seenDual = new Set();
+  const uniqueDual = dualForms.filter((row) => {
+    const id = `${row.en}|${row.names.map((name) => name.raw).join('|')}`;
+    if (seenDual.has(id)) return false;
+    seenDual.add(id);
+    return true;
+  });
+  dualForms.length = 0;
+  dualForms.push(...uniqueDual);
+  dualForms.sort(bySize);
   unglossed.sort(bySize);
 
   return {
@@ -601,6 +643,8 @@ function analyse(course) {
     driftSites: drift.reduce((n, row) => n + siteCount(row), 0),
     numberForms,
     numberSites: numberForms.reduce((n, row) => n + siteCount(row), 0),
+    dualForms,
+    dualSites: dualForms.reduce((n, row) => n + siteCount(row), 0),
     unglossed,
     conflict: glossaryConflicts.length > 0 || pageVariants.length > 0,
   };
@@ -650,6 +694,7 @@ function printReport(result) {
   console.log(`english terms with 2+ arabic names on the pages: at least ${result.pageVariants.length} (${result.variantSites} sites; gloss sites only, prose not counted)`);
   if (result.glossaryTerms) console.log(`gloss sites that disagree with their glossary entry: ${result.driftSites} in ${result.drift.length} terms`);
   if (result.glossaryTerms) console.log(`  (plus ${result.numberSites} sites in ${result.numberForms.length} terms that write the entry's term in the other number, reported apart)`);
+  if (result.dualSites) console.log(`  (plus ${result.dualSites} sites in ${result.dualForms.length} terms written in the dual, the same name in another number, reported apart)`);
 
   if (result.senseSplits.length) {
     console.log(`\nSENSES THAT SPLIT: ${result.senseSplits.length} term(s) with two names by decision (docs/term-variants.md)`);
@@ -663,6 +708,7 @@ function printReport(result) {
   printRows('PAGE VARIANTS: one term, two names', result.pageVariants, flags.limit, flags.raw, true);
   printRows('DRIFT: the pages name it something the glossary does not', result.drift, flags.limit, true, true);
   printRows('NUMBER FORMS: the entry\'s term written in the other number', result.numberForms, flags.limit, flags.raw, true);
+  printRows('DUAL FORMS: the same name in the other number, not a second name', result.dualForms, flags.limit, true, true);
 
   if (result.glossaryTerms && result.unglossed.length) {
     console.log(`\nNOT IN THE GLOSSARY: ${result.unglossed.length} glossed terms have no entry (a gap, not a conflict)`);
