@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/3-1-propositions-from-propositions",
+ "book": "mathematics-for-cs",
+ "title": "Propositions from Propositions (مقولات من مقولات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.1 · الفصل 3",
+   "title": "مقولات من مقولات",
+   "title_en": "Propositions from Propositions",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "ليس، و، أو",
+    "يستلزم، وإذا وفقط إذا",
+    "ننظر في الشكل لا في المحتوى"
+   ],
+   "narration": "في الإنجليزية نستطيع أن نعدّل المقولات وندمجها ونربط بعضها ببعض بكلمات مثل ليس، و، أو، ويستلزم. ولن نعنى بما يجري داخل المقولات، بل بكيفية دمجها وربطها. لذلك نستعمل متغيرات مثل P وQ بدلًا من مقولات محددة.",
+   "id": "mcs-3-1-propositions-from-propositions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المتغيّرات المقولية",
+   "kicker_en": "Propositional variables",
+   "title": "قيمتان فقط",
+   "title_en": "True or false",
+   "duration": 20,
+   "items": [
+    "P و Q تأخذ T أو F",
+    "وتُسمّى بوليانية نسبة إلى جورج بول",
+    "الحرف يختصر الجملة الطويلة"
+   ],
+   "narration": "المتغيرات المقولية لا تأخذ، شأنها شأن المقولات، إلا القيمتين: صادقة وكاذبة. وتسمى أيضًا المتغيرات البوليانية نسبة إلى مخترعها، عالم الرياضيات في القرن التاسع عشر جورج بول.",
+   "id": "mcs-3-1-propositions-from-propositions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "جداول الصدق",
+   "kicker_en": "Truth tables",
+   "title": "المعنى الدقيق",
+   "title_en": "Definitions by table",
+   "duration": 24,
+   "items": [
+    "ليس: تعكس القيمة",
+    "و: صادقة فقط إذا صدق الطرفان",
+    "أو: صادقة إذا صدق أحدهما"
+   ],
+   "narration": "يمكن تحديد المعنى الرياضي الدقيق لهذه الكلمات بجداول الصدق. فليس تعكس قيمة الصدق. و«و» لا تكون صادقة إلا إذا صدق الطرفان. و«أو» تكون صادقة إذا صدق أحدهما على الأقل. وجدول الصدق يبين قيمة المقولة من أجل كل تشكيلة ممكنة.",
+   "id": "mcs-3-1-propositions-from-propositions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الاستلزام",
+   "kicker_en": "Implication",
+   "title": "الفرض الكاذب",
+   "title_en": "A false hypothesis",
+   "duration": 24,
+   "items": [
+    "P تستلزم Q كاذبة في حالة واحدة",
+    "P صادقة وQ كاذبة",
+    "فإذا كان الفرض كاذبًا فالاستلزام صادق"
+   ],
+   "narration": "والاستلزام له حالة واحدة يكون فيها كاذبًا: أن تكون P صادقة وQ كاذبة. أما إذا كان الفرض كاذبًا فالاستلزام صادق، أيًا كانت Q. وهذا يخالف حدسنا اللغوي، ولهذا نحدد المعنى بالجدول لا بالاستعمال الشائع.",
+   "id": "mcs-3-1-propositions-from-propositions-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "لغة بلا لبس",
+   "title_en": "A language without ambiguity",
+   "duration": 18,
+   "items": [
+    "الروابط تُعرَّف بجداول الصدق",
+    "الاستلزام ليس سببية",
+    "الفرض الكاذب يجعل الاستلزام صادقًا"
+   ],
+   "narration": "خلاصة: الروابط المنطقية تُعرَّف بجداول الصدق، والاستلزام ليس علاقة سببية بل قيمة صدق. وتذكّر أن الفرض الكاذب يجعل الاستلزام صادقًا.",
+   "id": "mcs-3-1-propositions-from-propositions-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

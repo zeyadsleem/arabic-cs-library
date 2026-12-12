@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/3-4-algebra-of-propositions",
+ "book": "mathematics-for-cs",
+ "title": "The Algebra of Propositions (جبر المقولات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.4 · الفصل 3",
+   "title": "جبر المقولات",
+   "title_en": "The Algebra of Propositions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "كل صيغة تكافئ صورة فصلية عادية DNF",
+    "حرف: متغيّر أو نفيه",
+    "عبارة عطف: عطف حروف لمتغيّرات متمايزة"
+   ],
+   "narration": "كل صيغة مقولية تكافئ مجموع حواصل ضرب، أو ما يسمى الصورة الفصلية العادية، وتُرمز إليها بـDNF. والحرف هو المتغير المقولي أو نفيه، وعبارة العطف عطف حروف تتعلق بمتغيرات متمايزة.",
+   "id": "mcs-3-4-algebra-of-propositions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "من الجدول إلى الصيغة",
+   "kicker_en": "From the table to the formula",
+   "title": "اقرأ DNF مباشرة",
+   "title_en": "Read it off the truth table",
+   "duration": 22,
+   "items": [
+    "خذ الصفوف التي تكون فيها الصيغة صادقة",
+    "لكل صف: عبارة عطف",
+    "ثم اربطها بـ«أو»"
+   ],
+   "narration": "ويمكنك أن تقرأ DNF لأي صيغة مقولية مباشرة من جدول صدقها: خذ الصفوف التي تكون فيها الصيغة صادقة، واكتب لكل صف عبارة عطف، ثم اربط العبارات بـ«أو». فتحصل على صيغة مكافئة بلا تفكير كثير.",
+   "id": "mcs-3-4-algebra-of-propositions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "قوانين الجبر",
+   "kicker_en": "The laws",
+   "title": "تبسيط بالجبر",
+   "title_en": "Simplify algebraically",
+   "duration": 22,
+   "items": [
+    "قوانين التوزيع والإدماص",
+    "وقوانين دي مورجان",
+    "وتُستخدم لتبسيط الصيغ"
+   ],
+   "narration": "وللمقولات جبر كامل: قوانين التوزيع، والإدماص، وقوانين دي مورجان، وغيرها. وبها تبسط الصيغ دون كتابة جداول صدق، وهي الطريقة التي تعمل بها أدوات التحقق من الدارات.",
+   "id": "mcs-3-4-algebra-of-propositions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "صورة معيارية",
+   "title_en": "A normal form",
+   "duration": 18,
+   "items": [
+    "DNF صورة معيارية لكل صيغة",
+    "تُقرأ من جدول الصدق",
+    "والجبر يبسّط بلا جداول"
+   ],
+   "narration": "خلاصة: لكل صيغة صورة فصلية عادية، تُقرأ من جدول الصدق أو تُشتق بالجبر. وهذه الصورة المعيارية هي ما يجعل المقارنة والتبسيط ممكنين آليًا.",
+   "id": "mcs-3-4-algebra-of-propositions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

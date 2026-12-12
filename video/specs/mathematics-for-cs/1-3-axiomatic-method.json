@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/1-3-axiomatic-method",
+ "book": "mathematics-for-cs",
+ "title": "The Axiomatic Method (المنهج المسلَّماتي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 1.3 · الفصل 1",
+   "title": "المنهج المسلَّماتي",
+   "title_en": "The Axiomatic Method",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 20,
+   "items": [
+    "إقليدس، الإسكندرية، نحو ٣٠٠ قبل الميلاد",
+    "خمس افتراضات عن الهندسة دون برهان",
+    "ومنها يُبنى الباقي"
+   ],
+   "narration": "كيف نعرف أن مقولة صادقة؟ إقليدس، في الإسكندرية نحو عام ثلاثمائة قبل الميلاد، أعطى الإجراء المعياري: ابدأ بافتراضات لا تحتاج إلى برهان. اختار خمسًا عن الهندسة، منها أن بين كل نقطتين قطعة مستقيمة.",
+   "id": "mcs-1-3-axiomatic-method-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "تعريفان",
+   "kicker_en": "Two definitions",
+   "title": "المسلَّمة والبرهان",
+   "title_en": "Axiom and proof",
+   "duration": 22,
+   "items": [
+    "المسلَّمة: مقولة تُقبل دون برهان",
+    "البرهان: سلسلة استنتاجات تنتهي بالمطلوب",
+    "كل خطوة من مسلَّمة أو مما سبق إثباته"
+   ],
+   "narration": "المقولات التي تُقبل هكذا تُسمّى مسلَّمات. والبرهان سلسلة من الاستنتاجات المنطقية تبدأ من المسلَّمات ومن عبارات سبق إثباتها، وتنتهي بالمقولة المطلوبة. وقد كتبتَ كثيرًا من هذه البراهين في حصّة الهندسة.",
+   "id": "mcs-1-3-axiomatic-method-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "أسماء الأدوار",
+   "kicker_en": "Three roles",
+   "title": "مبرهنة، مُعينة، نتيجة",
+   "title_en": "Theorem, lemma, corollary",
+   "duration": 24,
+   "items": [
+    "المبرهنة: مقولة صادقة مهمّة",
+    "المُعينة: مقولة تمهيدية تُفيد فيما بعد",
+    "النتيجة: تُستنتج من مبرهنة بخطوات قليلة"
+   ],
+   "narration": "وللمقولة المثبتة أسماء بحسب دورها في البناء. المبرهنة مقولة صادقة مهمّة، والمُعينة مقولة تمهيدية تفيد في إثبات ما بعدها، والنتيجة تُستنتج من مبرهنة بخطوات منطقية قليلة. وهذه الحدود ليست دقيقة: مُعينة جيدة قد تكون أهمّ من المبرهنة التي استُخدمت لإثباتها.",
+   "id": "mcs-1-3-axiomatic-method-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "إلى اليوم",
+   "kicker_en": "Still the standard",
+   "title": "حفنة من المسلَّمات",
+   "title_en": "ZFC",
+   "duration": 20,
+   "items": [
+    "منهج إقليدس ما زال أساس الرياضيات",
+    "مسلَّمات تسِرميلو-فرانكل مع الاختيار",
+    "تكفي في الجوهر لاستنتاج الرياضيات كلها"
+   ],
+   "narration": "ومنهج إقليدس ما زال أساس الرياضيات حتى اليوم. وحفنة من المسلَّمات، تُسمّى مسلَّمات تسيرميلو-فرانكل مع مسلَّمة الاختيار، مع قليل من قواعد الاستنتاج، تكفي في الجوهر لاستنتاج الرياضيات كلها. وسنفحصها في الفصل الثامن.",
+   "id": "mcs-1-3-axiomatic-method-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "نبدأ بما لا يُبرهن",
+   "title_en": "Start from what is accepted",
+   "duration": 16,
+   "items": [
+    "مسلَّمات تُقبل دون برهان",
+    "البرهان: استنتاجات تنتهي بالمطلوب",
+    "مبرهنة ومُعينة ونتيجة: أدوار لا مراتب"
+   ],
+   "narration": "خلاصة: كل بناء رياضي يبدأ من مسلَّمات تُقبل دون برهان، ثم يتقدّم بالبرهان خطوة خطوة. والمبرهنة والمُعينة والنتيجة أسماء لدور المقولة في البناء، لا مراتب في الصعوبة.",
+   "id": "mcs-1-3-axiomatic-method-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

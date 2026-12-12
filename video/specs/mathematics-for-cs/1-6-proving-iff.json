@@ -1,0 +1,121 @@
+{
+ "id": "mathematics-for-cs/1-6-proving-iff",
+ "book": "mathematics-for-cs",
+ "title": "Proving an If and Only If (إثبات «إذا وفقط إذا»)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 1.6 · الفصل 1",
+   "title": "إذا وفقط إذا",
+   "title_en": "If and Only If",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 20,
+   "items": [
+    "عبارتان متكافئتان منطقيًّا",
+    "تُختصر غالبًا إلى iff",
+    "مثال: تطابق مثلثين بضلعين وزاوية"
+   ],
+   "narration": "تؤكد مبرهنات كثيرة أن عبارتين متكافئتان منطقيًا: إحداهما تصح إذا وفقط إذا صحت الأخرى. ومن الأمثلة مثال معروف منذ آلاف السنين: لمثلثين نفس أطوال الأضلاع إذا وفقط إذا تساوى طولا ضلعين والزاوية المحصورة بينهما. والعبارة تُختصر غالبًا إلى iff.",
+   "id": "mcs-1-6-proving-iff-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الطريقة الأولى",
+   "kicker_en": "Method one",
+   "title": "استلزامان",
+   "title_en": "Prove both directions",
+   "duration": 22,
+   "items": [
+    "«P إذا وفقط إذا Q» تعني استلزامين",
+    "أولًا: نبيّن أن P تستلزم Q",
+    "ثم: نبيّن أن Q تستلزم P"
+   ],
+   "narration": "الطريقة الأولى تعتمد على أن «P إذا وفقط إذا Q» مكافئة لاستلزامين معًا. فاكتب أنك ستثبت الاتجاهين، ثم بيّن أولًا أن P تستلزم Q، وبعدها أن Q تستلزم P. وكل اتجاه تُنجزه بإحدى طريقتي القسم السابق.",
+   "id": "mcs-1-6-proving-iff-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الطريقة الثانية",
+   "kicker_en": "Method two",
+   "title": "سلسلة تكافؤات",
+   "title_en": "A chain of equivalences",
+   "duration": 22,
+   "items": [
+    "P مكافئة لثانية، والثانية لثالثة",
+    "وهكذا حتى تصل إلى Q",
+    "تحتاج بديهة أكثر، وقد تخرج أقصر"
+   ],
+   "narration": "الطريقة الثانية تبني سلسلة من الاستلزامات الثنائية الاتجاه: P مكافئة لعبارة ثانية، وهذه مكافئة لثالثة، حتى تصل إلى Q. تتطلب هذه الطريقة أحيانًا بديهة أكثر من الأولى، لكن النتيجة قد تكون برهانًا قصيرًا أنيقًا.",
+   "id": "mcs-1-6-proving-iff-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "الانحراف المعياري صفرًا",
+   "title_en": "Standard deviation is zero",
+   "duration": 24,
+   "items": [
+    "صفر إذا وفقط إذا كانت كل القيم تساوي المتوسط",
+    "مربّعات الأعداد الحقيقية غير سالبة",
+    "مجموع غير سالب يساوي صفرًا: كل حد صفر"
+   ],
+   "narration": "مثال يوضح قوة السلسلة: الانحراف المعياري لمتتالية يساوي صفرًا إذا وفقط إذا كانت كل القيم مساوية للمتوسط. نبدأ من كون الانحراف صفرًا، ونسير بتكافؤات: الجذر صفر إذا وفقط إذا كان المجموع صفرًا، والحدود غير سالبة، فمجموعها صفر إذا وفقط إذا كان كل حد صفرًا، أي كل قيمة تساوي المتوسط.",
+   "id": "mcs-1-6-proving-iff-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اتجاهان أو سلسلة",
+   "title_en": "Two directions or one chain",
+   "duration": 18,
+   "items": [
+    "«إذا وفقط إذا» تساوي استلزامين",
+    "أو سلسلة تكافؤات تنتهي بالمطلوب",
+    "اختر الطريقة بحسب المادة"
+   ],
+   "narration": "خلاصة: «إذا وفقط إذا» تُبرهن باتجاهين، أو بسلسلة تكافؤات تنتهي بالمطلوب. والاختيار بينهما يعتمد على المادة: إن رأيت السلسلة فاستخدمها، وإلا فاثبت الاتجاهين.",
+   "id": "mcs-1-6-proving-iff-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,104 @@
+{
+ "id": "mathematics-for-cs/3-2-logic-in-programs",
+ "book": "mathematics-for-cs",
+ "title": "Propositional Logic in Programs (منطق المقولات في برامج الحاسوب)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.2 · الفصل 3",
+   "title": "المنطق في الشيفرة",
+   "title_en": "Logic in code",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "|| تعني «أو»",
+    "&& تعني «و»",
+    "والشرط يُقيَّم قبل تنفيذ ما بعده"
+   ],
+   "code": "if (x > 0 || (x <= 0 && y > 100))\n    // rest of the body",
+   "code_caption": "شيفرة بلغة C أو Java",
+   "narration": "تظهر المقولات والروابط المنطقية في برامج الحاسوب في كل حين. في هذه الشيفرة، الرمز || يعني أو، والرمز && يعني و، ولا تُنفذ بقية التعليمات إلا إذا كانت المقولة التالية لكلمة if صادقة.",
+   "id": "mcs-3-2-logic-in-programs-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "تحليل الشرط",
+   "kicker_en": "Breaking it down",
+   "title": "مقولتان أبسط",
+   "title_en": "Two simpler propositions",
+   "duration": 22,
+   "items": [
+    "A: x > 0",
+    "B: y > 100",
+    "فالشرط A أو (ليس A و B)"
+   ],
+   "narration": "بتدقيق أكبر نجد أن التعبير الكبير مبني من مقولتين أبسط: A تعني أن x أكبر من صفر، وB تعني أن y أكبر من مئة. فيصبح الشرط: A أو أن (ليس A و B).",
+   "id": "mcs-3-2-logic-in-programs-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "جدول الصدق",
+   "kicker_en": "The truth table",
+   "title": "العمودان متطابقان",
+   "title_en": "The columns match",
+   "duration": 24,
+   "items": [
+    "نملأ الأعمدة خطوة خطوة",
+    "آخر عمودين متطابقان",
+    "إذن التعبيران متكافئان"
+   ],
+   "narration": "يحسب جدول الصدق أن التعبير الأكثر تعقيدًا له دائمًا قيمة الصدق نفسها لتعبير أبسط: A أو B. نبدأ بعمودي A وB، ثم نملأ عمود «و»، ثم عمود «أو». وبما أن العمودين المميزين متطابقان، فالتعبيران متكافئان.",
+   "id": "mcs-3-2-logic-in-programs-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تبسيط بلا تغيير",
+   "title_en": "Simpler, same behaviour",
+   "duration": 20,
+   "items": [
+    "استبدل الشرط بتعبير أبسط مكافئ",
+    "السلوك نفسه، والشيفرة أوضح",
+    "التكافؤ يُثبت بجدول صدق أو بالحالات"
+   ],
+   "narration": "إذن يمكننا تبسيط قطعة الشيفرة دون تغيير سلوك البرنامج، باستبدال التعبير المعقد بتعبير أبسط مكافئ له. ويمكن التحقق من التكافؤ بجدول الصدق، أو بالاستدلال بالحالات: A صادقة أو كاذبة.",
+   "id": "mcs-3-2-logic-in-programs-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-propositional-logic-in-programs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

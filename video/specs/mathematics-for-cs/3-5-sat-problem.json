@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/3-5-sat-problem",
+ "book": "mathematics-for-cs",
+ "title": "The SAT Problem (مسألة SAT)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.5 · الفصل 3",
+   "title": "مسألة SAT",
+   "title_en": "The SAT Problem",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "هل الصيغة قابلة للإرضاء؟",
+    "المسألة العامة تُسمّى SAT",
+    "وجدول الصدق يغرق سريعًا"
+   ],
+   "narration": "تحديد ما إذا كانت مقولة معقدة قابلة للإرضاء ليس بالأمر السهل. والمسألة العامة في تقرير ذلك تسمى SAT. وأحد الأساليب بناء جدول صدق، لكنه يغرق سريعًا، لأن الجداول تنمو نموًا أسيًا مع عدد المتغيرات.",
+   "id": "mcs-3-5-sat-problem-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السؤال المفتوح",
+   "kicker_en": "The open question",
+   "title": "هل توجد طريقة أسرع؟",
+   "title_en": "Is there a fast algorithm",
+   "duration": 24,
+   "items": [
+    "هل يوجد إجراء كثير الحدود؟",
+    "بدلًا من النمو الأُسّي 2^n",
+    "لا أحد يعرف"
+   ],
+   "narration": "فهل ثم حلاً أكفأ لـSAT؟ وبالأخص، هل ثم إجراء عبقري يحدده في عدد خطوات ينمو نموًا كثير الحدود، بدلًا من النمو الأسي؟ لا أحد يعرف، والكثير جدًا معلق على الجواب.",
+   "id": "mcs-3-5-sat-problem-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "حلٌّ يغيّر العالم",
+   "title_en": "A world-changing answer",
+   "duration": 24,
+   "items": [
+    "يحلّ فورًا مسائل الجدولة والتوجيه والدارات",
+    "ويفكّ التشفير: الإنترنت يصير غير آمن",
+    "ولهذا يُنتظر الجواب بقلق"
+   ],
+   "narration": "والكثير معلق على الجواب: حل كفؤ لـSAT يستلزم فورًا حلولًا كفؤة لمسائل مهمة في الجدولة والتوجيه وتوزيع الموارد والتحقق من الدارات. لكنه سيحدث فوضى أيضًا، لأن فك تشفير الرسائل سيصير مهمة سهلة، فتصير المعاملات المالية على الإنترنت غير آمنة.",
+   "id": "mcs-3-5-sat-problem-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أهم مسألة مفتوحة",
+   "title_en": "The open problem",
+   "duration": 18,
+   "items": [
+    "SAT: هل الصيغة قابلة للإرضاء؟",
+    "الأساليب الساذجة أسّية",
+    "وحلّالات SAT العملية تعمل جيدًا"
+   ],
+   "narration": "ومع ذلك حدث تقدم مثير في حلالات SAT العملية، مثل التحقق من الدارات الرقمية، فهي تجد إسنادات مرضية بكفاءة مذهلة. لكن السؤال النظري ما زال مفتوحًا، وهو أهم مسألة مفتوحة في علوم الحاسوب.",
+   "id": "mcs-3-5-sat-problem-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
